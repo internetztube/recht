@@ -13,81 +13,78 @@ language_status: "official"
 # Insolvenzordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12039475","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 1","id":"NOR40117908","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-I. Konkursordnung (KO).
-**Erster Teil.**
-Konkursrecht.
-**Erstes Hauptstück.**
-Wirkungen der Konkurseröffnung.
-**Erster Abschnitt.**
-Allgemeine Vorschriften.
-Wirkung der Konkurseröffnung.
-§1.
-(1) Durch Eröffnung des Konkurses wird das gesamte, der Exekution unterworfene Vermögen, das dem Gemeinschuldner zu dieser Zeit gehört oder das er während des Konkurses erlangt (Konkursmasse), dessen freier Verfügung entzogen. Lottogewinste und Spareinlagen bei der Postsparkasse gehören zur Konkursmasse.
-(2) Die Konkursmasse ist nach den Vorschriften der Konkursordnung in Verwahrung und Verwaltung zu nehmen und zur gemeinschaftlichen Befriedigung der Konkursgläubiger zu verwenden.
-(3) (Anm.: aufgehoben durch BGBl.I Nr.114/1997)
+**Erster Teil**
+**Insolvenzrecht**
+**Erstes Hauptstück**
+**Wirkungen der Eröffnung eines Insolvenzverfahrens**
+**Erster Abschnitt**
+**Allgemeine Vorschriften**
+**Insolvenzverfahren (Sanierungs- und Konkursverfahren)**
+§ 1. Bei Zahlungsunfähigkeit oder Überschuldung (§§ 66 und 67) ist auf Antrag ein Insolvenzverfahren zu eröffnen. Die Bestimmungen dieses Bundesgesetzes sind, soweit nichts anderes angegeben ist, auf Sanierungsverfahren und Konkursverfahren anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12039476","since":"1997-09-13","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40117909","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-Beginn der Wirkung.
-§2.
-(1) Die Rechtswirkungen der Konkurseröffnung treten mit Beginn des Tages ein, der der öffentlichen Bekanntmachung des Inhalts des Konkursedikts folgt.
-(2) Wird bei Rechtskraft eines Beschlusses, mit dem die Bestätigung des Ausgleichs versagt oder das Ausgleichsverfahren eingestellt wird, von Amts wegen der Konkurs eröffnet (§69 Abs.1 und 2 AO), so ist er im Eröffnungsbeschluß als Anschlußkonkurs zu bezeichnen; die nach der Konkursordnung nach dem Tag des Antrags auf Konkurseröffnung oder vom Tag der Konkurseröffnung zu berechnenden Fristen sind vom Tag des Ausgleichsantrags oder vom Tag der Eröffnung des Ausgleichsverfahrens zu berechnen. Auf die Eröffnung des Konkurses von Amts wegen nach Einstellung der Überwachung der Ausgleichserfüllung oder des fortgesetzten Verfahrens sind die Bestimmungen über den Anschlußkonkurs nicht anzuwenden.
-(3) Wird zugleich mit der Abweisung des Antrages auf Eröffnung des Ausgleichsverfahrens von Amts wegen der Konkurs eröffnet (§3, Absatz 3, AO), so sind die nach der Konkursordnung vom Tage des Antrages auf Konkurseröffnung zu berechnenden Fristen vom Tage des Antrages auf Eröffnung des Ausgleichsverfahrens zu berechnen.
+**Beginn der Wirkung, Insolvenzmasse**
+**§ 2.**
+(1) Die Rechtswirkungen der Eröffnung des Insolvenzverfahrens treten mit Beginn des Tages ein, der der öffentlichen Bekanntmachung des Inhalts des Insolvenzedikts folgt.
+(2) Durch Eröffnung des Insolvenzverfahrens wird das gesamte der Exekution unterworfene Vermögen, das dem Schuldner zu dieser Zeit gehört oder das er während des Insolvenzverfahrens erlangt (Insolvenzmasse), dessen freier Verfügung entzogen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 29/2010)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12023244","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 3","id":"NOR40118382","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Rechtshandlungen des Gemeinschuldners.**
-**§3.**
-(1) Rechtshandlungen des Gemeinschuldners nach der Konkurseröffnung, welche die Konkursmasse betreffen, sind den Konkursgläubigern gegenüber unwirksam. Dem anderen Teil ist die Gegenleistung zurückzustellen, soweit sich die Masse durch sie bereichern würde.
-(2) Durch Zahlung einer Schuld an den Gemeinschuldner nach der Konkurseröffnung wird der Verpflichtete nicht befreit, es sei denn, daß das Geleistete der Konkursmasse zugewendet worden ist oder daß dem Verpflichteten zur Zeit der Leistung die Konkurseröffnung nicht bekannt war und daß die Unkenntnis nicht auf einer Außerachtlassung der gehörigen Sorgfalt beruht (bekannt sein mußte).
+**Rechtshandlungen des Schuldners.**
+**§ 3.**
+(1) Rechtshandlungen des Schuldners nach der Eröffnung des Insolvenzverfahrens, welche die Insolvenzmasse betreffen, sind den Insolvenzgläubigern gegenüber unwirksam. Dem anderen Teil ist die Gegenleistung zurückzustellen, soweit sich die Masse durch sie bereichern würde.
+(2) Durch Zahlung einer Schuld an den Schuldner nach der Eröffnung des Insolvenzverfahrens wird der Verpflichtete nicht befreit, es sei denn, daß das Geleistete der Insolvenzmasse zugewendet worden ist oder daß dem Verpflichteten zur Zeit der Leistung die Eröffnung des Insolvenzverfahrens nicht bekannt war und daß die Unkenntnis nicht auf einer Außerachtlassung der gehörigen Sorgfalt beruht (bekannt sein mußte).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12023245","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 4","id":"NOR40118383","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Erwerb durch Erbschaft, Vermächtnisoder Zuwendung unter Lebenden.**
-**§4.**
-(1) Der Masseverwalter kann an Stelle des Gemeinschuldners Erbschaften mit dem Vorbehalte der Rechtswohltat des Inventars antreten.
-(2) Tritt er eine Erbschaft nicht an oder lehnt er ein Vermächtnis oder die Annahme einer unentgeltlichen Zuwendung unter Lebenden ab, so scheidet das Recht aus der Konkursmasse aus.
+**Erwerb durch Erbschaft, Vermächtnis oder Zuwendung unter Lebenden.**
+**§ 4.**
+(1) Der Insolvenzverwalter kann an Stelle des Schuldners Erbschaften mit dem Vorbehalte der Rechtswohltat des Inventars antreten.
+(2) Tritt er eine Erbschaft nicht an oder lehnt er ein Vermächtnis oder die Annahme einer unentgeltlichen Zuwendung unter Lebenden ab, so scheidet das Recht aus der Insolvenzmasse aus.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12037256","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 5","id":"NOR40118384","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Unterhalt des Gemeinschuldners und seiner Familie**
-**§5.**
-(1) Der Gemeinschuldner hat keinen Anspruch auf Unterhalt aus der Masse. Was der Gemeinschuldner durch eigene Tätigkeit erwirbt oder was ihm während des Konkurses unentgeltlich zugewendet wird, ist ihm zu überlassen, soweit es zu einer bescheidenen Lebensführung für ihn und für diejenigen, die gegen ihn einen gesetzlichen Anspruch auf Unterhalt haben, unerläßlich ist.
-(2) Soweit dem Gemeinschuldner nichts zu überlassen ist, hat der Masseverwalter mit Zustimmung des Gläubigerausschusses ihm und seiner Familie das zu gewähren, was zu einer bescheidenen Lebensführung unerläßlich ist; jedoch ist der Gemeinschuldner aus der Masse nicht zu unterstützen, soweit er nach seinen Kräften zu einem Erwerb durch eigene Tätigkeit imstande ist.
-(3) Wohnt der Gemeinschuldner in einem zur Konkursmasse gehörigen Hause, so sind auf die Überlassung und Räumung der Wohnung des Gemeinschuldners die Vorschriften des §105 E. O. sinngemäß anzuwenden.
-(4) Das Konkursgericht hat dem Gemeinschuldner die Miet- und sonstigen Nutzungsrechte an Wohnungen zur freien Verfügung zu überlassen, wenn sie Wohnräume betreffen, die für den Gemeinschuldner und die mit ihm im gemeinsamen Haushalt lebenden Familienangehörigen unentbehrlich sind.
+**Unterhalt des Schuldners und seiner Familie**
+**§ 5.**
+(1) Der Schuldner hat keinen Anspruch auf Unterhalt aus der Masse. Was der Schuldner durch eigene Tätigkeit erwirbt oder was ihm während des Insolvenzverfahrens unentgeltlich zugewendet wird, ist ihm zu überlassen, soweit es zu einer bescheidenen Lebensführung für ihn und für diejenigen, die gegen ihn einen gesetzlichen Anspruch auf Unterhalt haben, unerläßlich ist.
+(2) Soweit dem Schuldner nichts zu überlassen ist, hat der Insolvenzverwalter mit Zustimmung des Gläubigerausschusses ihm und seiner Familie das zu gewähren, was zu einer bescheidenen Lebensführung unerläßlich ist; jedoch ist der Schuldner aus der Masse nicht zu unterstützen, soweit er nach seinen Kräften zu einem Erwerb durch eigene Tätigkeit imstande ist.
+(3) Wohnt der Schuldner in einem zur Insolvenzmasse gehörigen Hause, so sind auf die Überlassung und Räumung der Wohnung des Schuldners die Vorschriften des § 105 E. O. sinngemäß anzuwenden.
+(4) Das Insolvenzgericht hat dem Schuldner die Miet- und sonstigen Nutzungsrechte an Wohnungen zur freien Verfügung zu überlassen, wenn sie Wohnräume betreffen, die für den Schuldner und die mit ihm im gemeinsamen Haushalt lebenden Familienangehörigen unentbehrlich sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12023247","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 6","id":"NOR40118385","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Wirkung in Ansehung von Rechtsstreitigkeiten**
-**§6.**
-(1) Rechtsstreitigkeiten, welche die Geltendmachung oder Sicherstellung von Ansprüchen auf das zur Konkursmasse gehörige Vermögen bezwecken, können nach der Konkurseröffnung gegen den Gemeinschuldner weder anhängig noch fortgesetzt werden.
-(2) Rechtsstreitigkeiten über Absonderungsansprüche und über Ansprüche auf Aussonderung nicht zur Konkursmasse gehöriger Sachen können auch nach der Konkurseröffnung, jedoch nur gegen den Masseverwalter anhängig gemacht und fortgesetzt werden.
-(3) Rechtsstreitigkeiten über Ansprüche, die das zur Konkursmasse gehörige Vermögen überhaupt nicht betreffen, insbesondere über Ansprüche auf persönliche Leistungen des Gemeinschuldners, können auch während des Konkurses gegen den Gemeinschuldner oder von ihm anhängig gemacht und fortgesetzt werden.
+**§ 6.**
+(1) Rechtsstreitigkeiten, welche die Geltendmachung oder Sicherstellung von Ansprüchen auf das zur Insolvenzmasse gehörige Vermögen bezwecken, können nach der Eröffnung des Insolvenzverfahrens gegen den Schuldner weder anhängig noch fortgesetzt werden.
+(2) Rechtsstreitigkeiten über Absonderungsansprüche und über Ansprüche auf Aussonderung nicht zur Insolvenzmasse gehöriger Sachen können auch nach der Eröffnung des Insolvenzverfahrens, jedoch nur gegen den Insolvenzverwalter anhängig gemacht und fortgesetzt werden.
+(3) Rechtsstreitigkeiten über Ansprüche, die das zur Insolvenzmasse gehörige Vermögen überhaupt nicht betreffen, insbesondere über Ansprüche auf persönliche Leistungen des Schuldners, können auch während des Insolvenzverfahrens gegen den Schuldner oder von ihm anhängig gemacht und fortgesetzt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12023248","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 7","id":"NOR40118386","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Unterbrechung und Wiederaufnahme in anhängigenRechtsstreitigkeiten§7.**
-(1) Alle anhängigen Rechtsstreitigkeiten, in denen der Gemeinschuldner Kläger oder Beklagter ist, mit Ausnahme der in §6, Absatz 3, bezeichneten Streitigkeiten, werden durch die Konkurseröffnung unterbrochen. Auf Streitgenossen des Gemeinschuldners wirkt die Unterbrechung nur dann, wenn sie mit dem Gemeinschuldner eine einheitliche Streitpartei bilden (§14 ZP. O.).
-(2) Das Verfahren kann vom Masseverwalter, von den Streitgenossen des Gemeinschuldners und vom Gegner aufgenommen werden.
-(3) Bei Rechtsstreitigkeiten über Ansprüche, die der Anmeldung im Konkurse unterliegen, kann das Verfahren vor Abschluß der Prüfungstagsatzung nicht aufgenommen werden. An Stelle des Masseverwalters können auch Konkursgläubiger, die die Forderung bei der Prüfungstagsatzung bestritten haben, das Verfahren aufnehmen.
+**Unterbrechung und Wiederaufnahme in anhängigen Rechtsstreitigkeiten**
+**§ 7.**
+(1) Alle anhängigen Rechtsstreitigkeiten, in denen der Schuldner Kläger oder Beklagter ist, mit Ausnahme der in § 6, Absatz 3, bezeichneten Streitigkeiten, werden durch die Eröffnung des Insolvenzverfahrens unterbrochen. Auf Streitgenossen des Schuldners wirkt die Unterbrechung nur dann, wenn sie mit dem Schuldner eine einheitliche Streitpartei bilden (§ 14 Z P. O.).
+(2) Das Verfahren kann vom Insolvenzverwalter, von den Streitgenossen des Schuldners und vom Gegner aufgenommen werden.
+(3) Bei Rechtsstreitigkeiten über Ansprüche, die der Anmeldung im Insolvenzverfahren unterliegen, kann das Verfahren vor Abschluß der Prüfungstagsatzung nicht aufgenommen werden. An Stelle des Insolvenzverwalters können auch Insolvenzgläubiger, die die Forderung bei der Prüfungstagsatzung bestritten haben, das Verfahren aufnehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12023249","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 8","id":"NOR40118387","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Ablehnung des Eintrittes in den Rechtsstreit.**
-**§8.**
-(1) Lehnt der Masseverwalter den Eintritt in einen Rechtsstreit ab, in dem der Gemeinschuldner Kläger ist oder in dem gegen den Gemeinschuldner der Anspruch auf Aussonderung nicht zur Konkursmasse gehöriger Sachen geltend gemacht wird, so scheiden der Anspruch oder die vom Aussonderungskläger beanspruchten Sachen aus der Konkursmasse aus.
-(2) Es gilt als Ablehnung des Masseverwalters, wenn er nicht binnen einer vom Prozeßgerichte bestimmten Frist erklärt, in den Rechtsstreit einzutreten.
-(3) Das Verfahren kann in diesem Falle vom Gemeinschuldner, von dessen Streitgenossen und vom Gegner aufgenommen werden.
+**§ 8.**
+(1) Lehnt der Insolvenzverwalter den Eintritt in einen Rechtsstreit ab, in dem der Schuldner Kläger ist oder in dem gegen den Schuldner der Anspruch auf Aussonderung nicht zur Insolvenzmasse gehöriger Sachen geltend gemacht wird, so scheiden der Anspruch oder die vom Aussonderungskläger beanspruchten Sachen aus der Insolvenzmasse aus.
+(2) Es gilt als Ablehnung des Insolvenzverwalters, wenn er nicht binnen einer vom Prozeßgerichte bestimmten Frist erklärt, in den Rechtsstreit einzutreten.
+(3) Das Verfahren kann in diesem Falle vom Schuldner, von dessen Streitgenossen und vom Gegner aufgenommen werden.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40073763","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
@@ -96,83 +93,101 @@ Beginn der Wirkung.
 § 8a. Die Bestimmungen betreffend Rechtsstreitigkeiten im Sinne dieses Bundesgesetzes gelten sinngemäß für Außerstreitverfahren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12023250","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 9","id":"NOR40118389","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Verjährung**
-**§9.**
-(1) Durch die Anmeldung im Konkurs wird die Verjährung der angemeldeten Forderung unterbrochen. Die Verjährung der Forderung gegen den Gemeinschuldner beginnt von neuem mit dem Ablauf des Tages, an dem der Beschluß über die Aufhebung des Konkurses rechtskräftig geworden ist.
+**§ 9.**
+(1) Durch die Anmeldung im Insolvenzverfahren wird die Verjährung der angemeldeten Forderung unterbrochen. Die Verjährung der Forderung gegen den Schuldner beginnt von neuem mit dem Ablauf des Tages, an dem der Beschluß über die Aufhebung des Insolvenzverfahrens rechtskräftig geworden ist.
 (2) Wird ein Anspruch bei der Prüfungstagsatzung bestritten, so gilt die Verjährung vom Tage der Anmeldung bis zum Ablauf der für die Geltendmachung des Anspruches bestimmten Frist als gehemmt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12023251","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 10","id":"NOR40118390","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Absonderungsrechte und ihnen gleichgestellte Rechte.**
-**§10.**
-(1) Nach der Konkurseröffnung kann wegen einer Forderung gegen den Gemeinschuldner an den zur Konkursmasse gehörigen Sachen kein richterliches Pfand- oder Befriedigungsrecht erworben werden.
-(2) Zurückbehaltungsrechte sind im Konkurs wie Pfandrechte zu behandeln.
-(3) Soweit in der Konkursordnung nichts anderes bestimmt ist, gelten die für Absonderungsgläubiger getroffenen Bestimmungen auch für persönliche Gläubiger, die zur Sicherung ihrer Ansprüche bestimmte Vermögensstücke des Gemeinschuldners, insbesondere Buchforderungen, erworben haben.
+**§ 10.**
+(1) Nach der Eröffnung des Insolvenzverfahrens kann wegen einer Forderung gegen den Schuldner an den zur Insolvenzmasse gehörigen Sachen kein richterliches Pfand- oder Befriedigungsrecht erworben werden.
+(2) Zurückbehaltungsrechte sind im Insolvenzverfahren wie Pfandrechte zu behandeln.
+(3) Soweit in der Insolvenzordnung nichts anderes bestimmt ist, gelten die für Absonderungsgläubiger getroffenen Bestimmungen auch für persönliche Gläubiger, die zur Sicherung ihrer Ansprüche bestimmte Vermögensstücke des Schuldners, insbesondere Buchforderungen, erworben haben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12023252","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 11","id":"NOR40117910","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Wirkung der Konkurseröffnung aufAbsonderungs- und Aussonderungsrechte.**
-**§11.**
-(1) Absonderungsrechte sowie Rechte auf Aussonderung nicht zur Konkursmasse gehöriger Sachen werden durch die Konkurseröffnung nicht berührt.
-(2) Die Erfüllung eines Aussonderungsanspruchs, die die Fortführung des Unternehmens gefährden könnte, kann vor Ablauf von neunzig Tagen ab der Konkurseröffnung nicht gefordert werden; das gilt nicht, wenn die Erfüllung zur Abwendung schwerer persönlicher oder wirtschaftlicher Nachteile des Berechtigten unerläßlich ist und eine Zwangsvollstreckung in anderes Vermögen des Schuldners zu einer vollständigen Befriedigung des Gläubigers nicht geführt hat oder voraussichtlich nicht führen wird. Diese Bestimmungen sind auch auf Ansprüche auf abgesonderte Befriedigung aus bestimmten Sachen anzuwenden.
-(3) Das Exekutionsgericht hat auf Antrag des Masseverwalters oder auf Ersuchen des Konkursgerichts ein Exekutionsverfahren wegen eines Aussonderungs- oder eines Absonderungsanspruchs, ausgenommen die Begründung eines richterlichen Pfand- oder Befriedigungsrechts, so weit und so lange aufzuschieben, als der Berechtigte Erfüllung nicht verlangen kann. Die Frist des §256 Abs.2 EO verlängert sich um die Zeit der Aufschiebung. Das aufgeschobene Exekutionsverfahren ist nach Ablauf der Aufschiebungsfrist nur auf Antrag des Berechtigten wieder aufzunehmen.
+**Wirkung der Eröffnung des Insolvenzverfahrens auf Absonderungs- und Aussonderungsrechte.**
+**§ 11.**
+(1) Absonderungsrechte sowie Rechte auf Aussonderung nicht zur Insolvenzmasse gehöriger Sachen werden durch die Eröffnung des Insolvenzverfahrens nicht berührt.
+(2) Die Erfüllung eines Aussonderungsanspruchs, die die Fortführung des Unternehmens gefährden könnte, kann vor Ablauf von sechs Monaten ab der Eröffnung des Insolvenzverfahrens nicht gefordert werden; das gilt nicht, wenn die Erfüllung zur Abwendung schwerer persönlicher oder wirtschaftlicher Nachteile des Berechtigten unerläßlich ist und eine Zwangsvollstreckung in anderes Vermögen des Schuldners zu einer vollständigen Befriedigung des Gläubigers nicht geführt hat oder voraussichtlich nicht führen wird. Diese Bestimmungen sind auch auf Ansprüche auf abgesonderte Befriedigung aus bestimmten Sachen anzuwenden.
+(3) Das Exekutionsgericht hat auf Antrag des Insolvenzverwalters oder auf Ersuchen des Insolvenzgerichts ein Exekutionsverfahren wegen eines Aussonderungs- oder eines Absonderungsanspruchs, ausgenommen die Begründung eines richterlichen Pfand- oder Befriedigungsrechts, so weit und so lange aufzuschieben, als der Berechtigte Erfüllung nicht verlangen kann. Die Frist des § 256 Abs. 2 EO verlängert sich um die Zeit der Aufschiebung. Das aufgeschobene Exekutionsverfahren ist nach Ablauf der Aufschiebungsfrist nur auf Antrag des Berechtigten wieder aufzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12023253","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 12","id":"NOR40117911","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§12.**
-(1) Absonderungsrechte, die in den letzten sechzig Tagen vor der Konkurseröffnung durch Exekution zur Befriedigung oder Sicherstellung neu erworben worden sind, mit Ausnahme der für öffentliche Abgaben erworbenen Absonderungsrechte, erlöschen durch die Konkurseröffnung; sie leben jedoch wieder auf, wenn der Konkurs gemäß §166 aufgehoben wird. Bei der zwangsweisen Pfandrechtsbegründung nach §208 EO entscheidet der Tag der Einleitung des Versteigerungsverfahrens.
-(2) Ist lediglich auf Grund eines solchen Absonderungsrechtes die Verwertung beantragt worden, so ist auf Ersuchen des Konkursgerichts oder auf Antrag des Masseverwalters das Verwertungsverfahren einzustellen. Die in §256, Absatz 2, E. O. für das Erlöschen des Pfandrechtes festgesetzte Frist ist zugunsten dieses Absonderungsrechtes im Falle seines Wiederauflebens bis zum Ablaufe des Tages gehemmt, an dem der Beschluß über die Aufhebung des Konkurses rechtskräftig geworden ist.
-(3) Ist bei einer vor oder nach der Konkurseröffnung durchgeführten Verwertung ein Erlös erzielt worden, so ist der auf ein solches Absonderungsrecht entfallende Teil in die Konkursmasse einzubeziehen.
+**§ 12.**
+(1) Absonderungsrechte, die in den letzten sechzig Tagen vor der Eröffnung des Insolvenzverfahrens durch Exekution zur Befriedigung oder Sicherstellung neu erworben worden sind, mit Ausnahme der für öffentliche Abgaben erworbenen Absonderungsrechte, erlöschen durch die Eröffnung des Insolvenzverfahrens; sie leben jedoch wieder auf, wenn das Insolvenzverfahren gemäß § 123a aufgehoben wird. Bei der zwangsweisen Pfandrechtsbegründung nach § 208 EO entscheidet der Tag der Einleitung des Versteigerungsverfahrens.
+(2) Ist lediglich auf Grund eines solchen Absonderungsrechtes die Verwertung beantragt worden, so ist auf Ersuchen des Insolvenzgerichts oder auf Antrag des Insolvenzverwalters das Verwertungsverfahren einzustellen. Die in § 256, Absatz 2, E. O. für das Erlöschen des Pfandrechtes festgesetzte Frist ist zugunsten dieses Absonderungsrechtes im Falle seines Wiederauflebens bis zum Ablaufe des Tages gehemmt, an dem der Beschluß über die Aufhebung des Insolvenzverfahrens rechtskräftig geworden ist.
+(3) Ist bei einer vor oder nach der Eröffnung des Insolvenzverfahrens durchgeführten Verwertung ein Erlös erzielt worden, so ist der auf ein solches Absonderungsrecht entfallende Teil in die Insolvenzmasse einzubeziehen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12039477","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 12a","id":"NOR40117912","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Einkünfte aus einem Arbeitsverhältnis**
-§12a. (1) Aus- oder Absonderungsrechte, die vor Konkurseröffnung durch Abtretung bzw. Verpfändung einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erworben worden sind, erlöschen zwei Jahre nach Ablauf des Kalendermonats, in den die Konkurseröffnung fällt.
-(2) Nur für den in Abs.1 bezeichneten Zeitraum kann der Drittschuldner gegen die Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion eine Forderung aufrechnen, die ihm gegen den Gemeinschuldner zusteht. §§19 und 20 bleiben unberührt.
-(3) Absonderungsrechte, die vor Konkurseröffnung durch Exekution zur Befriedigung oder Sicherstellung einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erworben worden sind, erlöschen mit Ablauf des zur Zeit der Konkurseröffnung laufenden Kalendermonats. Wird der Konkurs nach dem 15. Tag des Monats eröffnet, so erlischt das Absonderungsrecht erst mit Ablauf des folgenden Kalendermonats.
-(4) Aus- und Absonderungsrechte nach Abs.1 und 3 leben wieder auf, wenn
-- 1. der Konkurs nach §§139, 166 oder 167 aufgehoben wird oder
+§ 12a. (1) Aus- oder Absonderungsrechte, die vor Eröffnung des Insolvenzverfahrens durch Abtretung bzw. Verpfändung einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erworben worden sind, erlöschen zwei Jahre nach Ablauf des Kalendermonats, in den die Eröffnung des Insolvenzverfahrens fällt.
+(2) Nur für den in Abs. 1 bezeichneten Zeitraum kann der Drittschuldner gegen die Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion eine Forderung aufrechnen, die ihm gegen den Schuldner zusteht. §§ 19 und 20 bleiben unberührt.
+(3) Absonderungsrechte, die vor Eröffnung des Insolvenzverfahrens durch Exekution zur Befriedigung oder Sicherstellung einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erworben worden sind, erlöschen mit Ablauf des zur Zeit der Eröffnung des Insolvenzverfahrens laufenden Kalendermonats. Wird das Insolvenzverfahren nach dem 15. Tag des Monats eröffnet, so erlischt das Absonderungsrecht erst mit Ablauf des folgenden Kalendermonats.
+(4) Aus- und Absonderungsrechte nach Abs. 1 und 3 leben wieder auf, wenn
+- 1. das Insolvenzverfahren nach §§ 123a, 123b und 139 aufgehoben wird oder
 - 2. die gesicherte Forderung wieder auflebt oder
 - 3. das Abschöpfungsverfahren vorzeitig eingestellt wird oder
 - 4. die Restschuldbefreiung nicht erteilt oder widerrufen wird.
-(5) Aus- und Absonderungsrechte nach Abs.1 und 3, die zugunsten einer von der Restschuldbefreiung ausgenommenen Forderung erworben worden sind, leben auch bei Erteilung der Restschuldbefreiung wieder auf.
-(6) Das Gericht hat dem Drittschuldner den Zeitpunkt des Erlöschens und auf Antrag des Gläubigers das Wiederaufleben der Rechte nach Abs.1 und 3 mitzuteilen.
+(5) Aus- und Absonderungsrechte nach Abs. 1 und 3, die zugunsten einer von der Restschuldbefreiung ausgenommenen Forderung erworben worden sind, leben auch bei Erteilung der Restschuldbefreiung wieder auf.
+(6) Das Gericht hat dem Drittschuldner den Zeitpunkt des Erlöschens und auf Antrag des Gläubigers das Wiederaufleben der Rechte nach Abs. 1 und 3 mitzuteilen.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40045376","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 12b","id":"NOR40117913","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Sicherheiten für Forderungen aus Eigenkapital ersetzendenLeistungen**
-§12b. Ab- oder Aussonderungsrechte, die aus dem Vermögen des Schuldners für eine diesem gewährte Eigenkapital ersetzende Leistung erworben wurden, und Ab- oder Aussonderungsrechte, die aus dem Vermögen des Schuldners für eine diesem früher erbrachte Leistung in einem Zeitpunkt erworben wurden, in dem diese Eigenkapital ersetzend gewesen wäre, erlöschen mit Konkurseröffnung. Sie leben jedoch wieder auf, wenn der Konkurs gemäß §166 aufgehoben wird. §12 Abs.1 letzter Satz und Abs.2 und 3 gelten sinngemäß.
+**Sicherheiten für Forderungen aus Eigenkapital ersetzenden Leistungen**
+§ 12b. Ab- oder Aussonderungsrechte, die aus dem Vermögen des Schuldners für eine diesem gewährte Eigenkapital ersetzende Leistung erworben wurden, und Ab- oder Aussonderungsrechte, die aus dem Vermögen des Schuldners für eine diesem früher erbrachte Leistung in einem Zeitpunkt erworben wurden, in dem diese Eigenkapital ersetzend gewesen wäre, erlöschen mit Eröffnung des Insolvenzverfahrens. Sie leben jedoch wieder auf, wenn das Insolvenzverfahren gemäß § 123a aufgehoben wird. § 12 Abs. 1 letzter Satz und Abs. 2 und 3 gelten sinngemäß.
+
+## § 12c
+<!-- {"label":"§ 12c","id":"NOR40118024","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Räumungsexekution**
+§ 12c. Auf Antrag des Insolvenzverwalters ist eine Exekution zur Räumung eines Bestandobjekts, in dem das Unternehmen betrieben wird, wegen Nichtzahlung des Bestandzinses in der Zeit vor Eröffnung des Insolvenzverfahrens aufzuschieben bis
+- 1. das Unternehmen geschlossen wird,
+- 2. der Schuldner den Sanierungsplan zurückzieht oder das Gericht den Antrag zurückweist,
+- 3. der Sanierungsplan in der Sanierungsplantagsatzung abgelehnt und die Tagsatzung nicht erstreckt wurde,
+- 4. dem Sanierungsplan die Bestätigung versagt wurde oder
+- 5. die Forderung des Bestandgebers nach § 156a wieder auflebt.
+Wird die Forderung mit dem im Sanierungsplan festgesetzten Betrag rechtzeitig voll befriedigt, so ist die Räumungsexekution auf Antrag einzustellen. Das Bestandverhältnis gilt als fortgesetzt.
+
+## § 12d
+<!-- {"label":"§ 12d","id":"NOR40118025","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Zwangsverwaltung**
+§ 12d. Die Zwangsverwaltung eines Unternehmens, einer Liegenschaft, eines Superädifikats oder eines Liegenschaftsanteils erlischt mit Ablauf des zur Zeit der Eröffnung des Insolvenzverfahrens laufenden Kalendermonats. Wird das Insolvenzverfahren nach dem 15. Tag des Monats eröffnet, so erlischt die Zwangsverwaltung erst mit Ablauf des folgenden Kalendermonats.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12023254","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 13","id":"NOR40118391","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Grundbücherliche Eintragungen.**
-**§13.**
-Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbewegliche Sachen können auch nach der Konkurseröffnung bewilligt und vollzogen werden, wenn sich der Rang der Eintragung nach einem vor der Konkurseröffnung liegenden Tage richtet.
+**§ 13.**
+Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbewegliche Sachen können auch nach der Eröffnung des Insolvenzverfahrens bewilligt und vollzogen werden, wenn sich der Rang der Eintragung nach einem vor der Eröffnung des Insolvenzverfahrens liegenden Tage richtet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12023255","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 14","id":"NOR40118392","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Unbestimmte und betagte Forderungen.**
-**§14.**
-(1) Forderungen, die nicht auf eine Geldleistung gerichtet sind oder deren Geldbetrag unbestimmt oder nicht in inländischer Währung festgesetzt ist, sind nach ihrem Schätzwert in inländischer Währung zur Zeit der Konkurseröffnung geltend zu machen.
-(2) Betagte Forderungen gelten im Konkurse als fällig.
-(3) Betagte unverzinsliche Forderungen können nur in dem Betrage geltend gemacht werden, der mit Hinzurechnung der gesetzlichen Zinsen für die Zeit von der Konkurseröffnung bis zur Fälligkeit dem vollen Betrage der Forderung gleichkommt.
+**§ 14.**
+(1) Forderungen, die nicht auf eine Geldleistung gerichtet sind oder deren Geldbetrag unbestimmt oder nicht in inländischer Währung festgesetzt ist, sind nach ihrem Schätzwert in inländischer Währung zur Zeit der Eröffnung des Insolvenzverfahrens geltend zu machen.
+(2) Betagte Forderungen gelten im Insolvenzverfahren als fällig.
+(3) Betagte unverzinsliche Forderungen können nur in dem Betrage geltend gemacht werden, der mit Hinzurechnung der gesetzlichen Zinsen für die Zeit von der Eröffnung des Insolvenzverfahrens bis zur Fälligkeit dem vollen Betrage der Forderung gleichkommt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12023256","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 15","id":"NOR40118393","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Forderungen auf wiederkehrende Leistungen.**
-**§15.**
-(1) Forderungen auf Entrichtung von Renten, Ruhe- und Unterhaltsgeldern oder anderen wiederkehrenden Leistungen von bestimmter Dauer sind unter Abzug der in §14 Abs.3 bezeichneten Zwischenzinsen zusammenzurechnen.
-(2) Forderungen der in Absatz 1 bezeichneten Art von unbestimmter Dauer sind nach ihrem Schätzwert zur Zeit der Konkurseröffnung geltend zu machen.
+**§ 15.**
+(1) Forderungen auf Entrichtung von Renten, Ruhe- und Unterhaltsgeldern oder anderen wiederkehrenden Leistungen von bestimmter Dauer sind unter Abzug der in § 14 Abs. 3 bezeichneten Zwischenzinsen zusammenzurechnen.
+(2) Forderungen der in Absatz 1 bezeichneten Art von unbestimmter Dauer sind nach ihrem Schätzwert zur Zeit der Eröffnung des Insolvenzverfahrens geltend zu machen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12023257","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
@@ -182,571 +197,586 @@ Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbeweglich
 (1) Wer eine bedingte Forderung hat, kann das Begehren auf Sicherstellung der Zahlung für den Fall des Eintrittes der aufschiebenden oder des Nichteintrittes der auflösenden Bedingung, wenn aber die Bedingung auflösend ist und wenn er für den Fall, daß die Bedingung eintritt, Sicherheit leistet, das Begehren auf Zahlung stellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12023258","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 17","id":"NOR40118394","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Rechte der Mitschuldner und Bürgen gegen die Konkursmasse**
-**§17.**
-(1) Mitschuldner zur ungeteilten Hand und Bürgen des Gemeinschuldners können im Konkurs das Begehren auf Ersatz der vor oder nach der Konkurseröffnung von ihnen auf die Forderung geleisteten Zahlungen stellen, soweit ihnen ein Rückgriff gegen den Gemeinschuldner zusteht.
-(2) In Ansehung der Zahlungen, die sie infolge ihrer Haftung etwa künftig treffen könnten, bleibt ihnen vorbehalten, ihre Ansprüche im Konkurs für den Fall anzumelden, daß die Forderung von dem Gläubiger im Konkurs nicht geltend gemacht wird.
-(3) Nach der Konkurseröffnung können Mitverpflichtete des Gemeinschuldners die Forderung vom Gläubiger oder von einem Nachmanne, der gegen sie Rückgriff nehmen kann, einlösen.
+**Rechte der Mitschuldner und Bürgen gegen die Insolvenzmasse**
+**§ 17.**
+(1) Mitschuldner zur ungeteilten Hand und Bürgen des Schuldners können im Insolvenzverfahren das Begehren auf Ersatz der vor oder nach der Eröffnung des Insolvenzverfahrens von ihnen auf die Forderung geleisteten Zahlungen stellen, soweit ihnen ein Rückgriff gegen den Schuldner zusteht.
+(2) In Ansehung der Zahlungen, die sie infolge ihrer Haftung etwa künftig treffen könnten, bleibt ihnen vorbehalten, ihre Ansprüche im Insolvenzverfahren für den Fall anzumelden, daß die Forderung von dem Gläubiger im Insolvenzverfahren nicht geltend gemacht wird.
+(3) Nach der Eröffnung des Insolvenzverfahrens können Mitverpflichtete des Schuldners die Forderung vom Gläubiger oder von einem Nachmanne, der gegen sie Rückgriff nehmen kann, einlösen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12023259","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 18","id":"NOR40118395","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Rechte der Gläubiger gegen Mitverpflichtete**
-**§18.**
-(1) Haften dem Gläubiger mehrere Personen für dieselbe Forderung zur ungeteilten Hand, so kann der Gläubiger bis zu seiner vollen Befriedigung gegen jeden Schuldner, der sich in Konkurs befindet, den ganzen Betrag der zur Zeit der Konkurseröffnung noch ausständigen Forderung geltend machen.
+**§ 18.**
+(1) Haften dem Gläubiger mehrere Personen für dieselbe Forderung zur ungeteilten Hand, so kann der Gläubiger bis zu seiner vollen Befriedigung gegen jeden Schuldner, der sich im Insolvenzverfahren befindet, den ganzen Betrag der zur Zeit der Eröffnung des Insolvenzverfahrens noch ausständigen Forderung geltend machen.
 (2) Wenn sich nach der vollen Befriedigung des Gläubigers ein Überschuß ergibt, so findet bis zur Höhe dieses Überschusses das Rückgriffsrecht nach den allgemeinen gesetzlichen Bestimmungen statt.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40045377","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 18a","id":"NOR40118396","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Eigenkapital ersetzende Gesellschaftersicherheiten**
-§18a. Liegen die Voraussetzungen des §16 EKEG vor, so können Konkursgläubiger nur den Ausfall oder, solange dieser nicht endgültig feststeht, den mutmaßlichen Ausfall geltend machen.
+§ 18a. Liegen die Voraussetzungen des § 16 EKEG vor, so können Insolvenzgläubiger nur den Ausfall oder, solange dieser nicht endgültig feststeht, den mutmaßlichen Ausfall geltend machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12023260","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 19","id":"NOR40118397","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Aufrechnung.**
-**§19.**
-(1) Forderungen, die zur Zeit der Konkurseröffnung bereits aufrechenbar waren, brauchen im Konkurs nicht geltend gemacht zu werden.
-(2) Die Aufrechnung wird dadurch nicht ausgeschlossen, daß die Forderung des Gläubigers oder des Gemeinschuldners zur Zeit der Konkurseröffnung noch bedingt oder betagt, oder daß die Forderung des Gläubigers nicht auf eine Geldleistung gerichtet war. Die Forderung des Gläubigers ist zum Zwecke der Aufrechnung nach §§14 und 15 zu berechnen. Ist die Forderung des Gläubigers bedingt, so kann das Gericht die Zulässigkeit der Aufrechnung von einer Sicherheitsleistung abhängig machen.
+**§ 19.**
+(1) Forderungen, die zur Zeit der Eröffnung des Insolvenzverfahrens bereits aufrechenbar waren, brauchen im Insolvenzverfahren nicht geltend gemacht zu werden.
+(2) Die Aufrechnung wird dadurch nicht ausgeschlossen, daß die Forderung des Gläubigers oder des Schuldners zur Zeit der Eröffnung des Insolvenzverfahrens noch bedingt oder betagt, oder daß die Forderung des Gläubigers nicht auf eine Geldleistung gerichtet war. Die Forderung des Gläubigers ist zum Zwecke der Aufrechnung nach §§ 14 und 15 zu berechnen. Ist die Forderung des Gläubigers bedingt, so kann das Gericht die Zulässigkeit der Aufrechnung von einer Sicherheitsleistung abhängig machen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40087243","since":"2007-04-26","amended_by":"BGBl. I Nr. 18/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40117914","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§20.**
-(1) Die Aufrechnung ist unzulässig, wenn ein Konkursgläubiger erst nach der Konkurseröffnung Schuldner der Konkursmasse geworden oder wenn die Forderung gegen den Gemeinschuldner erst nach der Konkurseröffnung erworben worden ist. Das Gleiche gilt, wenn der Schuldner die Gegenforderung zwar vor der Konkurseröffnung erworben hat, jedoch zur Zeit des Erwerbes von der Zahlungsunfähigkeit des Gemeinschuldners Kenntnis hatte oder Kenntnis haben mußte.
-(2) Die Aufrechnung ist jedoch zulässig, wenn der Schuldner die Gegenforderung früher als sechs Monate vor der Konkurseröffnung erworben hat oder wenn er zur Forderungsübernahme verpflichtet war und bei Eingehung dieser Verpflichtung von der Zahlungsunfähigkeit des Gemeinschuldners weder Kenntnis hatte noch Kenntnis haben mußte.
-(3) Ferner können auch die Ansprüche aufgerechnet werden, die nach der Konkurseröffnung auf Grund der §§21 bis 25 entstehen oder nach §41, Absatz 2, wieder aufleben.
-(4) Aufrechenbar sind auch Forderungen aus Verträgen, die auf Grund der Eröffnung des Konkurses aufgelöst worden sind, über
-- 1. in der Anlage 2 zu §22 BWG genannte besondere außerbilanzmäßige Finanzgeschäfte, einschließlich derivativer Instrumente für den Transfer von Kreditrisiken,
-- 2. verkaufte Zinssatz-, Währungs-, Edelmetall-, Rohstoff-, Aktien- und sonstige Wertpapieroptionen sowie Optionen auf Indices,
-- 3. Pensionsgeschäfte (§50 Abs.1 BWG) und umgekehrte Pensionsgeschäfte des Wertpapier-Handelsbuches (§2 Z46 BWG) und
-- 4. Wertpapierverleih- und Wertpapierleihgeschäfte des Wertpapier-Handelsbuches (§2 Z45 und 47 BWG),
-wenn vereinbart wurde, daß diese Verträge bei Eröffnung des Konkurses über das Vermögen eines Vertragspartners aufgelöst werden oder vom anderen Teil aufgelöst werden können und daß alle wechselseitigen Forderungen daraus aufzurechnen sind.
+**§ 20.**
+(1) Die Aufrechnung ist unzulässig, wenn ein Insolvenzgläubiger erst nach der Eröffnung des Insolvenzverfahrens Schuldner der Insolvenzmasse geworden oder wenn die Forderung gegen den Schuldner erst nach der Eröffnung des Insolvenzverfahrens erworben worden ist. Das Gleiche gilt, wenn der Schuldner die Gegenforderung zwar vor der Eröffnung des Insolvenzverfahrens erworben hat, jedoch zur Zeit des Erwerbes von der Zahlungsunfähigkeit des Schuldners Kenntnis hatte oder Kenntnis haben mußte.
+(2) Die Aufrechnung ist jedoch zulässig, wenn der Schuldner die Gegenforderung früher als sechs Monate vor der Eröffnung des Insolvenzverfahrens erworben hat oder wenn er zur Forderungsübernahme verpflichtet war und bei Eingehung dieser Verpflichtung von der Zahlungsunfähigkeit des Schuldners weder Kenntnis hatte noch Kenntnis haben mußte.
+(3) Ferner können auch die Ansprüche aufgerechnet werden, die nach der Eröffnung des Insolvenzverfahrens auf Grund der §§ 21 bis 25 entstehen oder nach § 41, Absatz 2, wieder aufleben.
+(4) Aufrechenbar sind auch Forderungen aus Verträgen, die auf Grund der Eröffnung des Insolvenzverfahrens aufgelöst worden sind, über
+- 1. in der Anlage 2 zu § 22 BWG genannte besondere außerbilanzmäßige Finanzgeschäfte, einschließlich derivativer Instrumente für den Transfer von Kreditrisiken,
+- 2. verkaufte Zinssatz-, Währungs-, Edelmetall-, Rohstoff-, Aktien- und sonstige Wertpapieroptionen sowie Optionen auf Indices und Handelsgeschäfte mit börsennotierten Waren und Rohstoffen im Sinne des § 1 Abs. 4 Börsegesetz, BGBl. Nr. 555/1989, soweit dieses nicht der Deckung des Eigenbedarfs dient, sondern ein reines Handelsgeschäft ist,
+- 2a. Handelsgeschäfte mit börsennotierten Waren und Rohstoffen im Sinne des § 1 Abs. 4 Börsegesetz, BGBl. Nr. 555/1989, soweit sie nicht der Deckung des Eigenbedarfs dienen, sondern reine Handelsgeschäfte sind,
+- 3. Pensionsgeschäfte (§ 50 Abs. 1 BWG) und umgekehrte Pensionsgeschäfte des Wertpapier-Handelsbuches (§ 2 Z 46 BWG) und
+- 4. Wertpapierverleih- und Wertpapierleihgeschäfte des Wertpapier-Handelsbuches (§ 2 Z 45 und 47 BWG),
+wenn vereinbart wurde, daß diese Verträge bei Eröffnung des Insolvenzverfahrens über das Vermögen eines Vertragspartners aufgelöst werden oder vom anderen Teil aufgelöst werden können und daß alle wechselseitigen Forderungen daraus aufzurechnen sind.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12039478","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 21","id":"NOR40117915","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-Erfüllung von zweiseitigen Rechtsgeschäften.
-a) im allgemeinen.
-§21.
-(1) Ist ein zweiseitiger Vertrag von dem Gemeinschuldner und dem anderen Teil zur Zeit der Konkurseröffnung noch nicht oder nicht vollständig erfüllt worden, so kann der Masseverwalter entweder an Stelle des Gemeinschuldners den Vertrag erfüllen und vom anderen Teil Erfüllung verlangen oder vom Vertrag zurücktreten.
-(2) Der Masseverwalter muß sich darüber spätestens binnen einer vom Konkursgericht auf Antrag des anderen Teiles zu bestimmenden Frist erklären, widrigens angenommen wird, daß der Masseverwalter vom Geschäfte zurücktritt. Die vom Konkursgericht zu bestimmende Frist darf frühestens drei Tage nach der Berichtstagsatzung enden. Im Falle des Rücktrittes kann der andere Teil den Ersatz des ihm verursachten Schadens als Konkursgläubiger verlangen.
-(3) Ist der andere Teil zur Vorausleistung verpflichtet, so kann er seine Leistung bis zur Bewirkung oder Sicherstellung der Gegenleistung verweigern, wenn ihm zur Zeit des Vertragsabschlusses die schlechten Vermögensverhältnisse des Gemeinschuldners nicht bekannt sein mußten.
-(4) Sind die geschuldeten Leistungen teilbar und hat der Gläubiger die ihm obliegende Leistung zur Zeit der Konkurseröffnung bereits teilweise erbracht, so ist er mit dem der Teilleistung entsprechenden Betrag seiner Forderung auf die Gegenleistung Konkursgläubiger.
+**Erfüllung von zweiseitigen Rechtsgeschäften.**
+**a) im allgemeinen.**
+**§ 21.**
+(1) Ist ein zweiseitiger Vertrag von dem Schuldner und dem anderen Teil zur Zeit der Eröffnung des Insolvenzverfahrens noch nicht oder nicht vollständig erfüllt worden, so kann der Insolvenzverwalter entweder an Stelle des Schuldners den Vertrag erfüllen und vom anderen Teil Erfüllung verlangen oder vom Vertrag zurücktreten.
+(2) Der Insolvenzverwalter muß sich darüber spätestens binnen einer vom Insolvenzgericht auf Antrag des anderen Teiles zu bestimmenden Frist erklären, widrigens angenommen wird, daß der Insolvenzverwalter vom Geschäfte zurücktritt. Die vom Insolvenzgericht zu bestimmende Frist darf frühestens drei Tage nach der Berichtstagsatzung enden. Im Falle des Rücktrittes kann der andere Teil den Ersatz des ihm verursachten Schadens als Insolvenzgläubiger verlangen. Ist der Schuldner zu einer nicht in Geld bestehenden Leistung verpflichtet, mit deren Erfüllung er in Verzug ist, so muss sich der Insolvenzverwalter unverzüglich nach Einlangen des Ersuchens des Vertragspartners, längstens aber innerhalb von fünf Arbeitstagen erklären. Erklärt er sich nicht binnen dieser Frist, so wird angenommen, dass er vom Geschäft zurücktritt.
+(3) Ist der andere Teil zur Vorausleistung verpflichtet, so kann er seine Leistung bis zur Bewirkung oder Sicherstellung der Gegenleistung verweigern, wenn ihm zur Zeit des Vertragsabschlusses die schlechten Vermögensverhältnisse des Schuldners nicht bekannt sein mußten.
+(4) Sind die geschuldeten Leistungen teilbar und hat der Gläubiger die ihm obliegende Leistung zur Zeit der Eröffnung des Insolvenzverfahrens bereits teilweise erbracht, so ist er mit dem der Teilleistung entsprechenden Betrag seiner Forderung auf die Gegenleistung Insolvenzgläubiger.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12023263","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 22","id":"NOR40118416","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-b) Fixgeschäfte.
-§22.
-(1) War die Ablieferung von Waren, die einen Markt- oder Börsenpreis haben, genau zu einer festbestimmten Zeit oder binnen einer fest bestimmten Frist bedungen und tritt die Zeit oder der Ablauf der Frist erst nach der Konkurseröffnung ein, so kann nicht Erfüllung verlangt, sondern nur Schadenersatz wegen Nichterfüllung gefordert werden.
-(2) Der Betrag des Schadenersatzes besteht in dem Unterschied zwischen dem Kaufpreis und dem Markt- oder Börsenpreis, der an dem Erfüllungsort oder an dem für diesen maßgebenden Handelsplatz für die am zweiten Werktage nach der Konkurseröffnung mit der bedungenen Erfüllungszeit geschlossenen Geschäfte besteht.
+**b) Fixgeschäfte.**
+**§ 22.**
+(1) War die Ablieferung von Waren, die einen Markt- oder Börsenpreis haben, genau zu einer festbestimmten Zeit oder binnen einer fest bestimmten Frist bedungen und tritt die Zeit oder der Ablauf der Frist erst nach der Eröffnung des Insolvenzverfahrens ein, so kann nicht Erfüllung verlangt, sondern nur Schadenersatz wegen Nichterfüllung gefordert werden.
+(2) Der Betrag des Schadenersatzes besteht in dem Unterschied zwischen dem Kaufpreis und dem Markt- oder Börsenpreis, der an dem Erfüllungsort oder an dem für diesen maßgebenden Handelsplatz für die am zweiten Werktage nach der Eröffnung des Insolvenzverfahrens mit der bedungenen Erfüllungszeit geschlossenen Geschäfte besteht.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12023264","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 23","id":"NOR40117916","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-c) Bestandverträge.
-§23.
-(1) Hat der Gemeinschuldner eine Sache in Bestand genommen, so kann der Masseverwalter oder der Bestandgeber, unbeschadet des Anspruches auf Ersatz des verursachten Schadens, den Vertrag unter Einhaltung der gesetzlichen oder der vereinbarten kürzeren Kündigungsfrist kündigen.
-(2) Ist der Bestandzins im vorhinein entrichtet worden, so wird die Kündigung des Bestandgebers erst mit dem Ablaufe der Zeit wirksam, für die der Zins bezahlt worden ist.
+**c) Bestandverträge.**
+**§ 23.**
+Hat der Schuldner eine Sache in Bestand genommen, so kann der Insolvenzverwalter, unbeschadet des Anspruches auf Ersatz des verursachten Schadens, den Vertrag unter Einhaltung der gesetzlichen oder der vereinbarten kürzeren Kündigungsfrist kündigen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12023265","since":"1915-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40118417","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§24.
-(1) Hat der Gemeinschuldner eine Sache in Bestand gegeben, so tritt der Masseverwalter in den Vertrag ein. Eine aus dem öffentlichen Buche nicht ersichtliche Vorauszahlung des Bestandzinses kann dem Masseverwalter, unbeschadet des Anspruches auf Ersatz des verursachten Schadens, nur für die Zeit eingewendet werden, bis zu der das Bestandverhältnis im Falle unverzüglicher Kündigung unter Einhaltung der vereinbarten oder, in Ermangelung einer solchen, der gesetzlichen Kündigungsfrist dauern würde.
-(2) Jede Veräußerung der Bestandsache im Konkurse hat auf das Bestandverhältnis die Wirkung einer notwendigen Veräußerung.
+**§ 24.**
+(1) Hat der Schuldner eine Sache in Bestand gegeben, so tritt der Insolvenzverwalter in den Vertrag ein. Eine aus dem öffentlichen Buche nicht ersichtliche Vorauszahlung des Bestandzinses kann dem Insolvenzverwalter, unbeschadet des Anspruches auf Ersatz des verursachten Schadens, nur für die Zeit eingewendet werden, bis zu der das Bestandverhältnis im Falle unverzüglicher Kündigung unter Einhaltung der vereinbarten oder, in Ermangelung einer solchen, der gesetzlichen Kündigungsfrist dauern würde.
+(2) Jede Veräußerung der Bestandsache im Insolvenzverfahren hat auf das Bestandverhältnis die Wirkung einer notwendigen Veräußerung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12039479","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 25","id":"NOR40117917","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **d) Arbeitsverträge**
-§25. (1) Ist der Gemeinschuldner Arbeitgeber und ist das Arbeitsverhältnis bereits angetreten worden, so kann es
-- 1. im Schuldenregulierungsverfahren innerhalb eines Monats nach Konkurseröffnung,
+§ 25. (1) Ist der Schuldner Arbeitgeber, so übt der Insolvenzverwalter die Rechte und Pflichten des Arbeitgebers aus. Ist das Arbeitsverhältnis bereits angetreten worden, so kann es
+- 1. im Schuldenregulierungsverfahren innerhalb eines Monats nach Eröffnung des Schuldenregulierungsverfahrens,
 - 2. sonst innerhalb eines Monats nach
   - a) öffentlicher Bekanntmachung des Beschlusses, mit dem die Schließung des Unternehmens oder eines Unternehmensbereichs angeordnet, bewilligt oder festgestellt wird, oder
-  - b) der Berichtstagsatzung, es sei denn, das Gericht hat dort die Fortführung des Unternehmens auf einstweilen unbestimmte Zeit beschlossen,
-vom Arbeitnehmer durch vorzeitigen Austritt, wobei die Konkurseröffnung als wichtiger Grund gilt, und vom Masseverwalter unter Einhaltung der gesetzlichen, kollektivvertraglichen oder der zulässigerweise vereinbarten kürzeren Kündigungsfrist unter Bedachtnahme auf die gesetzlichen Kündigungsbeschränkungen gelöst werden.
-(1a) Bei Arbeitnehmern mit besonderem gesetzlichem Kündigungsschutz ist die Frist des Abs.1 gewahrt, wenn die Klage bzw. der Antrag auf Zustimmung zur Kündigung durch den Masseverwalter fristgerecht eingebracht worden ist. Gleiches gilt auch für die Anzeigeverpflichtung nach §45a AMFG.
-(1b) Wurde nicht die Schließung des gesamten Unternehmens, sondern nur eines Unternehmensbereichs angeordnet, bewilligt oder festgestellt, so stehen das Austrittsrecht und das Kündigungsrecht nach Abs.1 nur den Arbeitnehmern bzw. nur in Bezug auf die Arbeitnehmer zu, die in dem betroffenen Unternehmensbereich beschäftigt sind. Hat das Gericht in der Berichtstagsatzung die Fortführung des Unternehmens auf einstweilen unbestimmte Zeit beschlossen, so kann der Masseverwalter nur Arbeitnehmer, die in einzuschränkenden Bereichen beschäftigt sind, innerhalb eines Monats nach der Berichtstagsatzung nach Abs.1 kündigen.
-(2) Wird das Arbeitsverhältnis nach Abs.1 gelöst, so kann der Arbeitnehmer den Ersatz des verursachten Schadens als Konkursforderung verlangen.
-(3) Bestimmungen besonderer Gesetze über den Einfluß der Konkurseröffnung auf das Arbeitsverhältnis bleiben unberührt.
+  - b) der Berichtstagsatzung, es sei denn, das Gericht hat dort die Fortführung des Unternehmens beschlossen, oder
+- 3. im vierten Monat nach Eröffnung des Insolvenzverfahrens, wenn bis dahin keine Berichtstagsatzung stattgefunden hat und die Fortführung des Unternehmens nicht in der Insolvenzdatei bekannt gemacht wurde,
+vom Arbeitnehmer durch vorzeitigen Austritt, wobei die Eröffnung des Insolvenzverfahrens als wichtiger Grund gilt, und vom Insolvenzverwalter unter Einhaltung der gesetzlichen, kollektivvertraglichen oder der zulässigerweise vereinbarten kürzeren Kündigungsfrist unter Bedachtnahme auf die gesetzlichen Kündigungsbeschränkungen gelöst werden.
+(1a) Bei Arbeitnehmern mit besonderem gesetzlichem Kündigungsschutz ist die Frist des Abs. 1 gewahrt, wenn die Klage bzw. der Antrag auf Zustimmung zur Kündigung durch den Insolvenzverwalter fristgerecht eingebracht worden ist. Gleiches gilt auch für die Anzeigeverpflichtung nach § 45a AMFG.
+(1b) Wurde nicht die Schließung des gesamten Unternehmens, sondern nur eines Unternehmensbereichs angeordnet, bewilligt oder festgestellt, so stehen das Austrittsrecht und das Kündigungsrecht nach Abs. 1 nur den Arbeitnehmern bzw. nur in Bezug auf die Arbeitnehmer zu, die in dem betroffenen Unternehmensbereich beschäftigt sind. Hat das Gericht in der Berichtstagsatzung die Fortführung des Unternehmens beschlossen, so kann der Insolvenzverwalter nur Arbeitnehmer, die in einzuschränkenden Bereichen beschäftigt sind, innerhalb eines Monats nach der Berichtstagsatzung nach Abs. 1 kündigen. Dem gekündigten Arbeitnehmer steht ein Austrittsrecht nach Abs. 1 zu.
+(1c) Im Sanierungsverfahren mit Eigenverwaltung kann der Schuldner Arbeitnehmer, die in einzuschränkenden Bereichen beschäftigt sind, überdies innerhalb eines Monats nach der öffentlichen Bekanntmachung des Eröffnungsbeschlusses mit Zustimmung des Sanierungsverwalters nach Abs. 1 kündigen, wenn die Aufrechterhaltung des Arbeitsverhältnisses das Zustandekommen oder die Erfüllbarkeit des Sanierungsplans oder die Fortführung des Unternehmens gefährden könnte. Dem gekündigten Arbeitnehmer steht ein Austrittsrecht nach Abs. 1 zu. Abs. 1a zweiter Satz ist nicht anzuwenden.
+(2) Wird das Arbeitsverhältnis nach Abs. 1 gelöst, so kann der Arbeitnehmer den Ersatz des verursachten Schadens als Insolvenzforderung verlangen.
+(3) Nach Eröffnung des Insolvenzverfahrens ist ein Austritt unwirksam, wenn er nur darauf gestützt wird, dass dem Arbeitnehmer das vor Eröffnung des Insolvenzverfahrens zustehende Entgelt ungebührlich geschmälert oder vorenthalten wurde.
+(4) Bestimmungen besonderer Gesetze über den Einfluß der Eröffnung des Insolvenzverfahrens auf das Arbeitsverhältnis bleiben unberührt.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12160179","since":"1934-09-01","amended_by":"BGBl. Nr. 178/1934"} -->
+<!-- {"label":"§ 25a","id":"NOR40117918","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§25a. Auf Vereinbarungen, wodurch die Anwendung der §§21 bis 25 im voraus ausgeschlossen oder beschränkt wird, können sich die Vertragsteile nicht berufen.
+**Auflösung von Verträgen durch Vertragspartner des Schuldners**
+§ 25a. (1) Wenn die Vertragsauflösung die Fortführung des Unternehmens gefährden könnte, können Vertragspartner des Schuldners mit dem Schuldner geschlossene Verträge bis zum Ablauf von sechs Monaten nach Eröffnung des Insolvenzverfahrens nur aus wichtigem Grund auflösen. Nicht als wichtiger Grund gilt
+- 1. eine Verschlechterung der wirtschaftlichen Situation des Schuldners und
+- 2. Verzug des Schuldners mit der Erfüllung von vor Eröffnung des Insolvenzverfahrens fällig gewordenen Forderungen.
+(2) Die Beschränkungen des Abs.1 gelten nicht,
+- 1. wenn die Auflösung des Vertrags zur Abwendung schwerer persönlicher oder wirtschaftlicher Nachteile des Vertragspartners unerlässlich ist,
+- 2. bei Ansprüchen auf Auszahlung von Krediten und
+- 3. bei Arbeitsverträgen.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR40118026","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Unwirksame Vereinbarungen**
+§ 25b. (1) Auf Vereinbarungen, wodurch die Anwendung der §§ 21 bis 25a im Verhältnis zwischen Gläubiger und Schuldner im voraus ausgeschlossen oder beschränkt wird, können sich die Vertragsteile nicht berufen.
+(2) Die Vereinbarung eines Rücktrittsrechts oder der Vertragsauflösung für den Fall der Eröffnung eines Insolvenzverfahrens ist unzulässig, außer bei Verträgen nach § 20 Abs. 4.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12023267","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 26","id":"NOR40118418","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-Aufträge und Anträge.
-§26.
-(1) Ein vom Gemeinschuldner erteilter Auftrag erlischt mit der Konkurseröffnung.
-(2) Anträge, die vor der Konkurseröffnung vom Gemeinschuldner noch nicht angenommen worden sind, bleiben aufrecht, sofern nicht ein anderer Wille des Antragstellers aus den Umständen hervorgeht.
-(3) An Anträge des Gemeinschuldners, die vor der Konkurseröffnung noch nicht angenommen worden sind, ist der Masseverwalter nicht gebunden.
+**Aufträge und Anträge.**
+**§ 26.**
+(1) Ein vom Schuldner erteilter Auftrag erlischt mit der Eröffnung des Insolvenzverfahrens.
+(2) Anträge, die vor der Eröffnung des Insolvenzverfahrens vom Schuldner noch nicht angenommen worden sind, bleiben aufrecht, sofern nicht ein anderer Wille des Antragstellers aus den Umständen hervorgeht.
+(3) An Anträge des Schuldners, die vor der Eröffnung des Insolvenzverfahrens noch nicht angenommen worden sind, ist der Insolvenzverwalter nicht gebunden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40045378","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 26a","id":"NOR40118419","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-e) Gebrauchsüberlassung durch Gesellschafter
-§26a. Wurde dem Schuldner von einem nach dem EKEG erfassten Gesellschafter eine Sache zum Gebrauch überlassen, so kann die Sache vor Ablauf von einem Jahr ab der Konkurseröffnung nicht zurückgefordert werden, wenn dadurch die Fortführung des Unternehmens gefährdet wäre. §11 Abs.3 gilt sinngemäß.
+**e) Gebrauchsüberlassung durch Gesellschafter**
+§ 26a. Wurde dem Schuldner von einem nach dem EKEG erfassten Gesellschafter eine Sache zum Gebrauch überlassen, so kann die Sache vor Ablauf von einem Jahr ab der Eröffnung des Insolvenzverfahrens nicht zurückgefordert werden, wenn dadurch die Fortführung des Unternehmens gefährdet wäre. § 11 Abs. 3 gilt sinngemäß.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12023268","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 27","id":"NOR40118420","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Zweiter Abschnitt.**
-**Anfechtung der vor Konkurseröffnungvorgenommenen Rechtshandlungen.**
+**Anfechtung der vor Eröffnung des Insolvenzverfahrens vorgenommenen Rechtshandlungen.**
 **Anfechtungsrecht.**
 **§ 27.**
-Rechtshandlungen, die vor der Konkurseröffnung vorgenommen worden sind und das Vermögen des Gemeinschuldners betreffen, können nach den Bestimmungen dieses Abschnittes angefochten und den Konkursgläubigern gegenüber als unwirksam erklärt werden.
+Rechtshandlungen, die vor der Eröffnung des Insolvenzverfahrens vorgenommen worden sind und das Vermögen des Schuldners betreffen, können nach den Bestimmungen dieses Abschnittes angefochten und den Insolvenzgläubigern gegenüber als unwirksam erklärt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12023269","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 28","id":"NOR40118421","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anfechtung.**
-**a)wegen Benachteiligungsabsicht.**
-**§28.**
+**a) wegen Benachteiligungsabsicht.**
+**§ 28.**
 Anfechtbar sind:
-- 1. Alle Rechtshandlungen, die der Gemeinschuldner in der dem anderen Teile bekannten Absicht, seine Gläubiger zu benachteiligen, in den letzten zehn Jahren vor der Konkurseröffnung vorgenommen hat;
-- 2. alle Rechtshandlungen, durch welche die Gläubiger des Gemeinschuldners benachteiligt werden und die er in den letzten zwei Jahren vor der Konkurseröffnung vorgenommen hat, wenn dem anderen Teile die Benachteiligungsabsicht bekannt sein mußte;
-- 3. alle Rechtshandlungen, durch welche die Gläubiger des Gemeinschuldners benachteiligt werden und die er in den letzten zwei Jahren vor der Konkurseröffnung gegenüber seinem Ehegatten - vor oder während der Ehe - oder gegenüber anderen nahen Angehörigen oder zugunsten der genannten Personen vorgenommen hat, es sei denn, daß dem anderen Teile zur Zeit der Vornahme der Rechtshandlung eine Benachteiligungsabsicht des Gemeinschuldners weder bekannt war noch bekannt sein mußte;
-  - b) wegen Vermögensverschleuderung.
-- 4. die im letzten Jahre vor der Konkurseröffnung vom Gemeinschuldner eingegangenen Kauf-, Tausch- und Lieferungsverträge, sofern der andere Teil in dem Geschäfte eine die Gläubiger benachteiligende Vermögensverschleuderung erkannte oder erkennen mußte.
+- 1. Alle Rechtshandlungen, die der Schuldner in der dem anderen Teile bekannten Absicht, seine Gläubiger zu benachteiligen, in den letzten zehn Jahren vor der Eröffnung des Insolvenzverfahrens vorgenommen hat;
+- 2. alle Rechtshandlungen, durch welche die Gläubiger des Schuldners benachteiligt werden und die er in den letzten zwei Jahren vor der Eröffnung des Insolvenzverfahrens vorgenommen hat, wenn dem anderen Teile die Benachteiligungsabsicht bekannt sein mußte;
+- 3. alle Rechtshandlungen, durch welche die Gläubiger des Schuldners benachteiligt werden und die er in den letzten zwei Jahren vor der Eröffnung des Insolvenzverfahrens gegenüber seinem Ehegatten vor oder während der Ehe oder gegenüber anderen nahen Angehörigen oder zugunsten der genannten Personen vorgenommen hat, es sei denn, daß dem anderen Teile zur Zeit der Vornahme der Rechtshandlung eine Benachteiligungsabsicht des Schuldners weder bekannt war noch bekannt sein mußte;
+**b) wegen Vermögensverschleuderung.**
+- 4. die im letzten Jahre vor der Eröffnung des Insolvenzverfahrens vom Schuldner eingegangenen Kauf-, Tausch- und Lieferungsverträge, sofern der andere Teil in dem Geschäfte eine die Gläubiger benachteiligende Vermögensverschleuderung erkannte oder erkennen mußte.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40108889","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"§ 29","id":"NOR40118422","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anfechtung unentgeltlicher und ihnen gleichgestellter Verfügungen.**
-**§29.**
-Anfechtbar sind folgende, in den letzten zwei Jahren vor der Konkurseröffnung vorgenommene Rechtshandlungen:
-- 1. unentgeltliche Verfügungen des Gemeinschuldners, soweit es sich nicht um die Erfüllung einer gesetzlichen Verpflichtung, um gebräuchliche Gelegenheitsgeschenke oder um Verfügungen in angemessener Höhe handelt, die zu gemeinnützigen Zwecken gemacht wurden oder durch die einer sittlichen Pflicht oder Rücksichten des Anstandes entsprochen worden ist;
-- 2. der Erwerb von Sachen des Gemeinschuldners zufolge obrigkeitlicher Verfügung, wenn das Entgelt aus den Mitteln des Gemeinschuldners geleistet worden ist. Sind diese Sachen von nahen Angehörigen des Gemeinschuldners erworben worden, so wird vermutet, daß das Entgelt aus den Mitteln des Gemeinschuldners geleistet worden ist.
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 75/2009)
+**§ 29.**
+Anfechtbar sind folgende, in den letzten zwei Jahren vor der Eröffnung des Insolvenzverfahrens vorgenommene Rechtshandlungen:
+- 1. unentgeltliche Verfügungen des Schuldners, soweit es sich nicht um die Erfüllung einer gesetzlichen Verpflichtung, um gebräuchliche Gelegenheitsgeschenke oder um Verfügungen in angemessener Höhe handelt, die zu gemeinnützigen Zwecken gemacht wurden oder durch die einer sittlichen Pflicht oder Rücksichten des Anstandes entsprochen worden ist;
+- 2. der Erwerb von Sachen des Schuldners zufolge obrigkeitlicher Verfügung, wenn das Entgelt aus den Mitteln des Schuldners geleistet worden ist. Sind diese Sachen von nahen Angehörigen des Schuldners erworben worden, so wird vermutet, daß das Entgelt aus den Mitteln des Schuldners geleistet worden ist.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 75/2009)
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12023271","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 30","id":"NOR40118423","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-Anfechtung wegen Begünstigung.
-§30.
-(1) Anfechtbar ist eine nach Eintritt der Zahlungsunfähigkeit oder nach dem Antrage auf Konkurseröffnung oder in den letzten sechzig Tagen vorher vorgenommene Sicherstellung oder Befriedigung eines Gläubigers:
+**Anfechtung wegen Begünstigung.**
+**§ 30.**
+(1) Anfechtbar ist eine nach Eintritt der Zahlungsunfähigkeit oder nach dem Antrage auf Eröffnung des Insolvenzverfahrens oder in den letzten sechzig Tagen vorher vorgenommene Sicherstellung oder Befriedigung eines Gläubigers:
 - 1. wenn der Gläubiger eine Sicherstellung oder Befriedigung erlangt hat, die er nicht oder nicht in der Art oder nicht in der Zeit zu beanspruchen hatte, es sei denn, daß er durch diese Rechtshandlung vor den anderen Gläubigern nicht begünstigt worden ist;
-- 2. wenn die Sicherstellung oder Befriedigung zugunsten naher Angehöriger vorgenommen worden ist, es sei denn, daß diesen die Absicht des Gemeinschuldners, sie vor den anderen Gläubigern zu begünstigen, weder bekannt war noch bekannt sein mußte;
-- 3. wenn sie zugunsten anderer als der unter Z2 genannten Personen vorgenommen worden ist und diesen die Absicht des Gemeinschuldners, sie vor den anderen Gläubigern zu begünstigen, bekannt war oder bekannt sein mußte.
-(2) Die Anfechtung ist ausgeschlossen, wenn die Begünstigung früher als ein Jahr vor der Konkurseröffnung stattgefunden hat.
+- 2. wenn die Sicherstellung oder Befriedigung zugunsten naher Angehöriger vorgenommen worden ist, es sei denn, daß diesen die Absicht des Schuldners, sie vor den anderen Gläubigern zu begünstigen, weder bekannt war noch bekannt sein mußte;
+- 3. wenn sie zugunsten anderer als der unter Z 2 genannten Personen vorgenommen worden ist und diesen die Absicht des Schuldners, sie vor den anderen Gläubigern zu begünstigen, bekannt war oder bekannt sein mußte.
+(2) Die Anfechtung ist ausgeschlossen, wenn die Begünstigung früher als ein Jahr vor der Eröffnung des Insolvenzverfahrens stattgefunden hat.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12023272","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 31","id":"NOR40117919","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anfechtung wegen Kenntnis der Zahlungsunfähigkeit**
-**§31.**
-(1) Anfechtbar sind folgende, nach Eintritt der Zahlungsunfähigkeit oder nach dem Antrage auf Konkurseröffnung vorgenommene Rechtshandlungen:
-- 1. Rechtshandlungen, durch die ein naher Angehöriger des Gemeinschuldners für seine Konkursforderung Sicherstellung oder Befriedigung erlangt, und alle vom Gemeinschuldner mit diesen Personen eingegangenen, für die Gläubiger nachteiligen Rechtsgeschäfte, es sei denn, daß dem nahen Angehörigen die Zahlungsunfähigkeit oder der Eröffnungsantrag weder bekannt war noch bekannt sein mußte;
-- 2. Rechtshandlungen, durch die eine anderer Konkursgläubiger Sicherstellung oder Befriedigung erlangt, und alle vom Gemeinschuldner mit anderen Personen eingegangenen, für die Gläubiger nachteiligen Rechtsgeschäfte, wenn dem anderen Teil die Zahlungsunfähigkeit oder der Eröffnungsantrag bekannt war oder bekannt sein mußte.
-(2) War zur Zeit der Vornahme der nach Absatz 1 anfechtbaren Rechtshandlung oder des Geschäftes ein öffentlich bekannt gemachtes Ausgleichsverfahren über das Vermögen des Gemeinschuldners anhängig, so kann sich der andere Teil auf die Unkenntnis der Zahlungsunfähigkeit nicht berufen.
-(3) Rechtshandlungen des Gemeinschuldners oder des für ihn handelnden Ausgleichsverwalters während eines Ausgleichsverfahrens, die nach den Bestimmungen der Ausgleichsordnung zur Fortführung des Geschäftes gestattet sind, können nicht nach Absatz 1 angefochten werden.
-(4) Die Anfechtung ist ausgeschlossen, wenn die anfechtbaren Rechtshandlungen früher als sechs Monate vor der Konkurseröffnung vorgenommen worden sind.
+**§ 31.**
+(1) Anfechtbar sind folgende, nach Eintritt der Zahlungsunfähigkeit oder nach dem Antrage auf Eröffnung des Insolvenzverfahrens vorgenommene Rechtshandlungen:
+- 1. Rechtshandlungen, durch die ein naher Angehöriger des Schuldners für seine Insolvenzforderung Sicherstellung oder Befriedigung erlangt, und alle vom Schuldner mit diesen Personen eingegangenen, für die Gläubiger nachteiligen Rechtsgeschäfte, es sei denn, dass dem nahen Angehörigen bei der Sicherstellung oder Befriedigung oder bei einem unmittelbar nachteiligen Rechtsgeschäft die Zahlungsunfähigkeit oder der Eröffnungsantrag weder bekannt war noch bekannt sein musste und dass bei einem sonst nachteiligen Rechtsgeschäft zudem der Eintritt eines Nachteils objektiv nicht vorhersehbar war;
+- 2. Rechtshandlungen, durch die ein anderer Insolvenzgläubiger Sicherstellung oder Befriedigung erlangt, und alle vom Schuldner mit anderen Personen eingegangenen, für die Gläubiger unmittelbar nachteiligen Rechtsgeschäfte, wenn dem anderen Teil die Zahlungsunfähigkeit oder der Eröffnungsantrag bekannt war oder bekannt sein musste,
+- 3. alle vom Schuldner mit anderen Personen eingegangenen, für die Gläubiger nachteiligen Rechtsgeschäfte, wenn dem anderen Teil die Zahlungsunfähigkeit oder der Eröffnungsantrag bekannt war oder bekannt sein musste und der Eintritt eines Nachteils für die Insolvenzmasse objektiv vorhersehbar war. Eine solche objektive Vorhersehbarkeit liegt insbesondere dann vor, wenn ein Sanierungskonzept offensichtlich untauglich war.
+(2) Die Anfechtung ist ausgeschlossen, wenn die anfechtbaren Rechtshandlungen früher als sechs Monate vor der Eröffnung des Insolvenzverfahrens vorgenommen worden sind.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40073764","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 32","id":"NOR40118424","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§32.**
-(1) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Gemeinschuldner oder dessen Ehegatten in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl- und Pflegekinder sowie Personen, die mit dem Gemeinschuldner in außerehelicher Gemeinschaft leben. Außereheliche Verwandtschaft ist der ehelichen gleichzustellen.
-(2) Ist der Gemeinschuldner eine juristische Person, eine Personengesellschaft oder ein sonstiges parteifähiges Gebilde, so gelten
+**§ 32.**
+(1) Als nahe Angehörige sind der Ehegatte und Personen anzusehen, die mit dem Schuldner oder dessen Ehegatten in gerader Linie oder bis zum vierten Grad der Seitenlinie verwandt oder verschwägert sind, ferner Wahl- und Pflegekinder sowie Personen, die mit dem Schuldner in außerehelicher Gemeinschaft leben. Außereheliche Verwandtschaft ist der ehelichen gleichzustellen.
+(2) Ist der Schuldner eine juristische Person, eine Personengesellschaft oder ein sonstiges parteifähiges Gebilde, so gelten
 - 1. die Mitglieder des Leitungs- oder Aufsichtsorgans,
 - 2. die unbeschränkt haftenden Gesellschafter sowie
-- 3. Gesellschafter im Sinne des §5 EKEG
-als nahe Angehörige des Schuldners. Das Gleiche gilt für solche Personen, auf die dies im letzten Jahr vor der Konkurseröffnung zugetroffen hat, sowie für die in Abs.1 aufgezählten nahen Angehörigen aller dieser Personen.
+- 3. Gesellschafter im Sinne des § 5 EKEG
+als nahe Angehörige des Schuldners. Das Gleiche gilt für solche Personen, auf die dies im letzten Jahr vor der Eröffnung des Insolvenzverfahrens zugetroffen hat, sowie für die in Abs. 1 aufgezählten nahen Angehörigen aller dieser Personen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12023274","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 33","id":"NOR40118425","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Wechsel- und Scheckzahlungen.**
-**§33.**
-(1) Wechselzahlungen des Gemeinschuldners können auf Grund der §§30, Z2 und 3, und 31, Absatz 1, nicht zurückgefordert werden, wenn nach Wechselrecht der Empfänger bei Verlust des Wechselanspruches gegen andere Wechselschuldner zur Annahme der Zahlung verpflichtet war.
+**§ 33.**
+(1) Wechselzahlungen des Schuldners können auf Grund der §§ 30, Z 2 und 3, und 31, Absatz 1, nicht zurückgefordert werden, wenn nach Wechselrecht der Empfänger bei Verlust des Wechselanspruches gegen andere Wechselschuldner zur Annahme der Zahlung verpflichtet war.
 (2) Doch kann der Anfechtungsberechtigte die Erstattung der gezahlten Wechselsumme vom letzten Rückgriffsverpflichteten oder, wenn dieser den Wechsel für Rechnung eines Dritten begeben hatte, von dem Dritten verlangen, wenn dem letzten Rückgriffsverpflichteten oder dem Dritten zur Zeit, als er den Wechsel begab oder begeben ließ, die Begünstigungsabsicht, die Zahlungsunfähigkeit oder der Eröffnungsantrag bekannt war oder bekannt sein mußte.
 (3) Die vorstehenden Bestimmungen sind auf Scheckzahlungen sinngemäß anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12023275","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 34","id":"NOR40118426","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Einzelverkäufe.**
-**§34.**
-Leistungen auf Grund von Einzelverkäufen beweglicher Sachen im gewerbemäßigen Betriebe des Gemeinschuldners können nur unter den Voraussetzungen des §28, Z1 bis 3, angefochten werden.
+**§ 34.**
+Leistungen auf Grund von Einzelverkäufen beweglicher Sachen im gewerbemäßigen Betriebe des Schuldners können nur unter den Voraussetzungen des § 28, Z 1 bis 3, angefochten werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12023276","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 35","id":"NOR40118427","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Exekution und Anfechtung.**
-**§35.**
-Die Anfechtung wird dadurch nicht ausgeschlossen, daß für die anzufechtende Handlung ein Exekutionstitel erworben oder daß sie durch Exekution bewirkt worden ist. Wird die Rechtshandlung für unwirksam erklärt, so erlischt den Konkursgläubigern gegenüber auch die Wirksamkeit des Exekutionstitels.
+**§ 35.**
+Die Anfechtung wird dadurch nicht ausgeschlossen, daß für die anzufechtende Handlung ein Exekutionstitel erworben oder daß sie durch Exekution bewirkt worden ist. Wird die Rechtshandlung für unwirksam erklärt, so erlischt den Insolvenzgläubigern gegenüber auch die Wirksamkeit des Exekutionstitels.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12023277","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 36","id":"NOR40118428","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anfechtung von Unterlassungen.**
-**§36.**
-Als Rechtshandlungen sind auch Unterlassungen des Gemeinschuldners anzusehen, durch die er ein Recht verliert oder durch die gegen ihn vermögensrechtliche Ansprüche begründet, erhalten oder gesichert werden. Das gleiche gilt für die Unterlassung der Antretung einer Erbschaft.
+**§ 36.**
+Als Rechtshandlungen sind auch Unterlassungen des Schuldners anzusehen, durch die er ein Recht verliert oder durch die gegen ihn vermögensrechtliche Ansprüche begründet, erhalten oder gesichert werden. Das gleiche gilt für die Unterlassung der Antretung einer Erbschaft.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12023278","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 37","id":"NOR40117920","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anfechtungsbefugnis.**
 **Anhängige Rechtsstreitigkeiten.**
-**§37.**
-(1) Das Anfechtungsrecht wird vom Masseverwalter ausgeübt.
-(2) Anfechtungsansprüche, die von Konkursgläubigern außerhalb des Konkurses erhoben worden sind, sowie Exekutionen auf Grund von Titeln, die von Konkursgläubigern für ihre Anfechtungsansprüche erwirkt worden sind, können während des Konkurses nur vom Masseverwalter verfolgt werden. Aus dem, was infolge solcher Ansprüche in die Konkursmasse gelangt, sind dem Gläubiger die Prozeßkosten vorweg zu ersetzen.
-(3) Sind über Anfechtungsklagen von Gläubigern Rechtsstreitigkeiten noch anhängig, so werden sie durch die Konkurseröffnung unterbrochen. Der Masseverwalter kann an Stelle des Gläubigers in den Rechtsstreit eintreten oder den Eintritt ablehnen. Auf die Ablehnung findet die Bestimmung des §8, Absatz 2, Anwendung.
-(4) Lehnt der Masseverwalter den Eintritt in den Rechtsstreit ab, so kann das Verfahren von den Parteien nur in Ansehung der Prozeßkosten aufgenommen und fortgesetzt werden. Durch die Ablehnung wird das Recht des Masseverwalters, nach den Bestimmungen der Konkursordnung anzufechten, nicht ausgeschlossen.
+**§ 37.**
+(1) Das Anfechtungsrecht wird vom Insolvenzverwalter ausgeübt.
+(2) Anfechtungsansprüche, die von Insolvenzgläubigern außerhalb des Insolvenzverfahrens erhoben worden sind, sowie Exekutionen auf Grund von Titeln, die von Insolvenzgläubigern für ihre Anfechtungsansprüche erwirkt worden sind, können während des Insolvenzverfahrens nur vom Insolvenzverwalter verfolgt werden. Aus dem, was infolge solcher Ansprüche in die Insolvenzmasse gelangt, sind dem Gläubiger die Prozeßkosten vorweg zu ersetzen.
+(3) Sind über Anfechtungsklagen von Gläubigern Rechtsstreitigkeiten noch anhängig, so werden sie durch die Eröffnung des Insolvenzverfahrens unterbrochen. Der Insolvenzverwalter kann an Stelle des Gläubigers in den Rechtsstreit eintreten oder den Eintritt ablehnen. Auf die Ablehnung findet die Bestimmung des § 8, Absatz 2, Anwendung.
+(4) Lehnt der Insolvenzverwalter den Eintritt in den Rechtsstreit ab, so kann das Verfahren von den Parteien nur in Ansehung der Prozeßkosten aufgenommen und fortgesetzt werden. Durch die Ablehnung wird das Recht des Insolvenzverwalters, nach den Bestimmungen dieses Bundesgesetzes anzufechten, nicht ausgeschlossen.
 (5) Die Bestimmungen der Absätze 1 bis 4 gelten nicht für Anfechtungsansprüche, die Absonderungsgläubigern nach der Anfechtungsordnung zur Wahrung ihres Rechtes auf abgesonderte Befriedigung und zur Bestreitung des Anspruches eines anderen Absonderungsgläubigers auf dieselbe Sache zustehen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12023279","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 38","id":"NOR40118429","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anfechtungsgegner.**
-**§38.**
+**§ 38.**
 (1) Die gegen den Erblasser begründete Anfechtung ist auch gegen den Erben zulässig.
 (2) Gegen einen anderen Rechtsnachfolger oder Rechtsnehmer ist die gegen seinen Rechtsvorgänger begründete Anfechtung nur zulässig:
 - 1. wenn ihm zur Zeit seines Erwerbes Umstände bekannt waren oder bekannt sein mußten, die das Anfechtungsrecht gegen seinen Vorgänger begründen;
 - 2. wenn sein Erwerb auf einer unentgeltlichen Verfügung seines Vorgängers beruht;
-- 3. wenn er ein naher Angehöriger des Gemeinschuldners ist, es sei denn, daß ihm zur Zeit seines Erwerbes die Umstände, die das Anfechtungsrecht gegen seinen Vorgänger begründen, weder bekannt waren noch bekannt sein mußten.
+- 3. wenn er ein naher Angehöriger des Schuldners ist, es sei denn, daß ihm zur Zeit seines Erwerbes die Umstände, die das Anfechtungsrecht gegen seinen Vorgänger begründen, weder bekannt waren noch bekannt sein mußten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12023280","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 39","id":"NOR40118430","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Inhalt des Anfechtungsanspruches.**
-**§39.**
-(1) Was durch die anfechtbare Handlung dem Vermögen des Gemeinschuldners entgangen oder daraus veräußert oder aufgegeben worden ist, muß zur Konkursmasse geleistet werden; ist dies nicht tunlich, so ist Ersatz zu leisten.
+**§ 39.**
+(1) Was durch die anfechtbare Handlung dem Vermögen des Schuldners entgangen oder daraus veräußert oder aufgegeben worden ist, muß zur Insolvenzmasse geleistet werden; ist dies nicht tunlich, so ist Ersatz zu leisten.
 (2) Der zur Leistung Verpflichtete ist als unredlicher Besitzer anzusehen, dessen Erbe jedoch nur dann, wenn ihm die Umstände, die das Anfechtungsrecht gegen den Erblasser begründen, bekannt waren oder bekannt sein mußten.
 (3) Der gutgläubige Empfänger einer unentgeltlichen Leistung hat diese nur soweit zu erstatten, als er durch sie bereichert ist, es sei denn, daß sein Erwerb auch als entgeltlicher anfechtbar wäre.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12023281","since":"1915-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40118431","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§40.**
-Haben dritte Personen an Sachen, die zurückzustellen sind, unanfechtbare Rechte erworben, so ist derjenige, während dessen Besitz die Belastung stattgefunden hat, zum Ersatze des Schadens an die Konkursmasse verpflichtet, wenn sein Erwerb anfechtbar war. Die Bestimmung des §39, Absatz 3, findet Anwendung.
+**§ 40.**
+Haben dritte Personen an Sachen, die zurückzustellen sind, unanfechtbare Rechte erworben, so ist derjenige, während dessen Besitz die Belastung stattgefunden hat, zum Ersatze des Schadens an die Insolvenzmasse verpflichtet, wenn sein Erwerb anfechtbar war. Die Bestimmung des § 39, Absatz 3, findet Anwendung.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12023282","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 41","id":"NOR40118432","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Ansprüche des Anfechtungsgegners.**
-**§41.**
-(1) Der Anfechtungsgegner kann die Zurückstellung seiner Gegenleistung aus der Konkursmasse verlangen, soweit sie in dieser noch unterscheidbar vorhanden ist oder soweit die Masse um ihren Wert bereichert ist.
-(2) Eine weitergehende Forderung auf Erstattung der Gegenleistung sowie die infolge Erstattung einer anfechtbaren Leistung an die Masse wieder auflebende Forderung können nur als Konkursforderungen geltend gemacht werden.
+**§ 41.**
+(1) Der Anfechtungsgegner kann die Zurückstellung seiner Gegenleistung aus der Insolvenzmasse verlangen, soweit sie in dieser noch unterscheidbar vorhanden ist oder soweit die Masse um ihren Wert bereichert ist.
+(2) Eine weitergehende Forderung auf Erstattung der Gegenleistung sowie die infolge Erstattung einer anfechtbaren Leistung an die Masse wieder auflebende Forderung können nur als Insolvenzforderungen geltend gemacht werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12023283","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 42","id":"NOR40118433","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Unzulässigkeit der Aufrechnung.**
-**§42.**
-Gegen den Anfechtungsanspruch kann eine Forderung an den Gemeinschuldner nicht aufgerechnet werden.
+**§ 42.**
+Gegen den Anfechtungsanspruch kann eine Forderung an den Schuldner nicht aufgerechnet werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40073770","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 43","id":"NOR40118434","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Geltendmachung des Anfechtungsrechtes.**
-**§43.**
+**§ 43.**
 (1) Die Anfechtung kann durch Klage oder Einrede geltend gemacht werden.
-(2) Die Anfechtung durch Klage muß bei sonstigem Erlöschen des Anspruches binnen Jahresfrist nach der Konkurseröffnung geltend gemacht werden. Die Frist ist ab Annahme eines Ausgleichsvorschlags bis zum Eintritt der Rechtskraft des Beschlusses, mit dem die Bestätigung versagt wird, gehemmt.
+(2) Die Anfechtung durch Klage muß bei sonstigem Erlöschen des Anspruches binnen Jahresfrist nach der Eröffnung des Insolvenzverfahrens geltend gemacht werden. Die Frist ist ab Annahme eines Sanierungsplanvorschlags bis zum Eintritt der Rechtskraft des Beschlusses, mit dem die Bestätigung versagt wird, gehemmt.
 (3) Der Anfechtungsberechtigte kann beim Prozeßgericht um die Anmerkung der Klage bei den bücherlichen Einlagen ansuchen, bei denen die Durchführung des Anfechtungsanspruches Eintragungen erfordert.
 (4) Diese Anmerkung hat zur Folge, daß das Urteil über die Anfechtungsklage auch gegen Personen wirkt, die nach der Anmerkung bücherliche Rechte erworben haben.
-(5) Soweit das Anfechtungsrecht vom Masseverwalter oder von den Konkursgläubigern nach §189 ausgeübt wird, ist das Konkursgericht zur Verhandlung und Entscheidung über Anfechtungsklagen ausschließlich zuständig; dies gilt nicht, wenn der Masseverwalter in einen anhängigen Rechtsstreit eintritt (§37 Abs.3).
+(5) Soweit das Anfechtungsrecht vom Insolvenzverwalter oder von den Insolvenzgläubigern nach § 189 ausgeübt wird, ist das Insolvenzgericht zur Verhandlung und Entscheidung über Anfechtungsklagen ausschließlich zuständig; dies gilt nicht, wenn der Insolvenzverwalter in einen anhängigen Rechtsstreit eintritt (§ 37 Abs. 3).
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12023285","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 44","id":"NOR40118435","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Zweites Hauptstück.**
-**Ansprüche im Konkurse.**
+**Ansprüche im Insolvenzverfahren.**
 **Aussonderungsansprüche.**
-**§44.**
-(1) Befinden sich in der Konkursmasse Sachen, die dem Gemeinschuldner ganz oder zum Teile nicht gehören, so ist das dingliche oder persönliche Recht auf Aussonderung nach den allgemeinen Rechtsgrundsätzen zu beurteilen.
-(2) Ist eine solche Sache nach der Konkurseröffnung veräußert worden, so kann der Berechtigte, unbeschadet weitergehender Ersatzansprüche, die Aussonderung des bereits geleisteten Entgeltes aus der Masse, wenn aber das Entgelt noch nicht geleistet worden ist, die Abtretung des Rechtes auf das ausstehende Entgelt verlangen.
-(3) Sind dem Gemeinschuldner oder dem Masseverwalter Auslagen zu vergüten, die für die zurückzustellende Sache oder zur Erzielung des Entgeltes aufgewendet worden sind, so sind sie vom Aussonderungsberechtigten Zug um Zug zu ersetzen.
+**§ 44.**
+(1) Befinden sich in der Insolvenzmasse Sachen, die dem Schuldner ganz oder zum Teile nicht gehören, so ist das dingliche oder persönliche Recht auf Aussonderung nach den allgemeinen Rechtsgrundsätzen zu beurteilen.
+(2) Ist eine solche Sache nach der Eröffnung des Insolvenzverfahrens veräußert worden, so kann der Berechtigte, unbeschadet weitergehender Ersatzansprüche, die Aussonderung des bereits geleisteten Entgeltes aus der Masse, wenn aber das Entgelt noch nicht geleistet worden ist, die Abtretung des Rechtes auf das ausstehende Entgelt verlangen.
+(3) Sind dem Schuldner oder dem Insolvenzverwalter Auslagen zu vergüten, die für die zurückzustellende Sache oder zur Erzielung des Entgeltes aufgewendet worden sind, so sind sie vom Aussonderungsberechtigten Zug um Zug zu ersetzen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12023286","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 45","id":"NOR40118436","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Verfolgungsrecht**
-**§45.**
-Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort an den Gemeinschuldner abgesendet und von diesem noch nicht vollständig bezahlt worden sind, zurückfordern, es sei denn, daß sie schon vor der Konkurseröffnung am Ablieferungsorte angekommen und in die Gewahrsame des Gemeinschuldners oder einer anderen Person für ihn gelangt sind (Verfolgungsrecht).
+**§ 45.**
+Der Verkäufer oder Einkaufskommissionär kann Waren, die von einem anderen Ort an den Schuldner abgesendet und von diesem noch nicht vollständig bezahlt worden sind, zurückfordern, es sei denn, daß sie schon vor der Eröffnung des Insolvenzverfahrens am Ablieferungsorte angekommen und in die Gewahrsame des Schuldners oder einer anderen Person für ihn gelangt sind (Verfolgungsrecht).
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12040940","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 46","id":"NOR40117921","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Masseforderungen**
-§46. (1) Masseforderungen sind:
-- 1. die Kosten des Konkursverfahrens;
-- 2. alle Auslagen, die mit der Erhaltung, Verwaltung und Bewirtschaftung der Masse verbunden sind, einschließlich der Forderungen von Fonds und anderen gemeinsamen Einrichtungen der Arbeitnehmer und der Arbeitgeber, sofern deren Leistungen Arbeitnehmern als Entgelt oder gleich diesem zugute kommen, sowie der die Masse treffenden Steuern, Gebühren, Zölle, Beiträge zur Sozialversicherung und anderen öffentlichen Abgaben, wenn und soweit der die Abgabepflicht auslösende Sachverhalt während des Konkursverfahrens verwirklicht wird. Hiezu gehören auch die nach persönlichen Verhältnissen des Gemeinschuldners bemessenen öffentlichen Abgaben; soweit jedoch diese Abgaben nach den verwaltungsbehördlichen Feststellungen auf ein anderes als das für die Konkursmasse nach der Konkurseröffnung erzielte Einkommen entfallen, ist dieser Teil auszuscheiden. Inwieweit im Konkurs eines Unternehmers die im ersten Satz bezeichneten Forderungen von Fonds und von anderen gemeinsamen Einrichtungen sowie die auf Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) entfallenden öffentlichen Abgaben Masseforderungen sind, richtet sich nach der Einordnung der Arbeitnehmerforderung;
-- 3. Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) auf laufendes Entgelt (einschließlich Sonderzahlungen) für die Zeit nach der Konkurseröffnung;
+§ 46. Masseforderungen sind:
+- 1. die Kosten des Insolvenzverfahrens;
+- 2. alle Auslagen, die mit der Erhaltung, Verwaltung und Bewirtschaftung der Masse verbunden sind, einschließlich der Forderungen von Fonds und anderen gemeinsamen Einrichtungen der Arbeitnehmer und der Arbeitgeber, sofern deren Leistungen Arbeitnehmern als Entgelt oder gleich diesem zugute kommen, sowie der die Masse treffenden Steuern, Gebühren, Zölle, Beiträge zur Sozialversicherung und anderen öffentlichen Abgaben, wenn und soweit der die Abgabepflicht auslösende Sachverhalt während des Insolvenzverfahrens verwirklicht wird. Hiezu gehören auch die nach persönlichen Verhältnissen des Gemeinschuldners bemessenen öffentlichen Abgaben; soweit jedoch diese Abgaben nach den verwaltungsbehördlichen Feststellungen auf ein anderes als das für die Insolvenzmasse nach der Eröffnung des Insolvenzverfahrens erzielte Einkommen entfallen, ist dieser Teil auszuscheiden. Inwieweit im Insolvenzverfahren eines Unternehmers die im ersten Satz bezeichneten Forderungen von Fonds und von anderen gemeinsamen Einrichtungen sowie die auf Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) entfallenden öffentlichen Abgaben Masseforderungen sind, richtet sich nach der Einordnung der Arbeitnehmerforderung;
+- 3. Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) auf laufendes Entgelt (einschließlich Sonderzahlungen) für die Zeit nach der Eröffnung des Insolvenzverfahrens;
 - 3a. Beendigungsansprüche, wenn
-  - a) das Beschäftigungsverhältnis vor Konkurseröffnung eingegangen worden ist und danach, jedoch nicht nach §25, durch den Masseverwalter oder - wenn die Beendigung auf eine Rechtshandlung oder ein sonstiges Verhalten des Masseverwalters, insbesondere die Nichtzahlung des Entgelts, zurückzuführen ist - durch den Arbeitnehmer (die arbeitnehmerähnliche Person) gelöst wird;
-  - b) das Beschäftigungsverhältnis während des Konkursverfahrens vom Masseverwalter neu eingegangen wird;
-- 4. unbeschadet der Z3 und des §21 Abs.4 Ansprüche auf Erfüllung zweiseitiger Verträge, in die der Masseverwalter eingetreten ist;
-- 5. unbeschadet der Z3 alle Ansprüche aus Rechtshandlungen des Masseverwalters;
+  - a) das Beschäftigungsverhältnis vor Eröffnung des Insolvenzverfahrens eingegangen worden ist und danach, jedoch nicht nach § 25, durch den Insolvenzverwalter oder wenn die Beendigung auf eine Rechtshandlung oder ein sonstiges Verhalten des Insolvenzverwalters, insbesondere die Nichtzahlung des Entgelts, zurückzuführen ist durch den Arbeitnehmer (die arbeitnehmerähnliche Person) gelöst wird; das gilt auch, wenn nach Eintritt der Masseunzulänglichkeit Entgelt nicht bezahlt wird;
+  - b) das Beschäftigungsverhältnis während des Insolvenzverfahrens vom Insolvenzverwalter neu eingegangen wird;
+- 4. unbeschadet der Z 3 und des § 21 Abs. 4 Ansprüche auf Erfüllung zweiseitiger Verträge, in die der Insolvenzverwalter eingetreten ist;
+- 5. unbeschadet der Z 3 alle Ansprüche aus Rechtshandlungen des Insolvenzverwalters;
 - 6. die Ansprüche aus einer grundlosen Bereicherung der Masse;
-- 7. die Kosten einer einfachen Bestattung des Gemeinschuldners;
+- 7. die Kosten einer einfachen Bestattung des Schuldners;
 - 8. die Belohnung der bevorrechteten Gläubigerschutzverbände.
-(2) Wird der Konkurs als Anschlußkonkurs eröffnet, so sind Masseforderungen die in Abs.1 sowie die in §23 Abs.1 AO bezeichneten Forderungen und Forderungen aus Rechtshandlungen des Schuldners oder des für ihn handelnden Ausgleichsverwalters, die ihnen nach der Ausgleichsordnung zur Fortführung des Unternehmens gestattet sind.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12039481","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 47","id":"NOR40117922","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§47.**
-(1) Aus der Konkursmasse sind vor allem die Masseforderungen, und zwar aus der Masse, auf die sie sich beziehen, zu berichtigen.
+**§ 47.**
+(1) Aus der Insolvenzmasse sind vor allem die Masseforderungen, und zwar aus der Masse, auf die sie sich beziehen, zu berichtigen.
 (2) Können die Masseforderungen nicht vollständig befriedigt werden, so sind sie nacheinander wie folgt zu zahlen:
-- 1. die unter §46 Abs.1 Z1 fallenden, vom Masseverwalter vorschußweise bestrittenen Barauslagen,
-- 2. die übrigen Kosten des Verfahrens nach §46 Abs.1 Z1 sowie, wenn der Konkurs als Anschlußkonkurs eröffnet wird, die Forderungen nach §23 Abs.1 Z1 AO,
-- 3. der von Dritten erlegte Kostenvorschuß, soweit er zur Deckung der Kosten des Konkursverfahrens benötigt wurde,
+- 1. die unter § 46 Abs. 1 Z 1 fallenden, vom Insolvenzverwalter vorschußweise bestrittenen Barauslagen,
+- 2. die übrigen Kosten des Verfahrens nach § 46 Abs. 1 Z 1,
+- 3. der von Dritten erlegte Kostenvorschuß, soweit er zur Deckung der Kosten des Insolvenzverfahrens benötigt wurde,
 - 4. die Forderungen der Arbeitnehmer (arbeitnehmerähnlichen Personen) auf laufendes Entgelt, soweit sie nicht nach dem Insolvenz-Entgeltsicherungsgesetz gesichert sind,
 - 5. Beendigungsansprüche der Arbeitnehmer (arbeitnehmerähnlichen Personen), soweit sie nicht nach dem Insolvenz Entgeltsicherungsgesetz gesichert sind, und
 - 6. die übrigen Masseforderungen.
 Innerhalb gleicher Gruppen sind die Masseforderungen verhältnismäßig zu befriedigen. Geleistete Zahlungen können nicht zurückgefordert werden.
-(3) Im Zweifel, ob sich Masseforderungen auf die gemeinschaftliche oder auf eine besondere Masse beziehen, gilt das erste. Darüber entscheidet das Konkursgericht nach Vornahme der erforderlichen Erhebungen (§173, Absatz 5) unter Ausschluß des Rechtsweges.
+(3) Im Zweifel, ob sich Masseforderungen auf die gemeinschaftliche oder auf eine besondere Masse beziehen, gilt das erste. Darüber entscheidet das Insolvenzgericht nach Vornahme der erforderlichen Erhebungen (§ 254 Abs. 5) unter Ausschluß des Rechtsweges.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12023289","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 48","id":"NOR40117923","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Absonderungsansprüche.**
-**§48.**
-(1) Gläubiger, die Ansprüche auf abgesonderte Befriedigung aus bestimmten Sachen des Gemeinschuldners haben (Absonderungsgläubiger), schließen, soweit ihre Forderungen reichen, die Konkursgläubiger von der Zahlung aus diesen Sachen (Sondermassen) aus.
-(2) Was nach Befriedigung der Absonderungsgläubiger von den Sondermassen übrig bleibt, fließt in die gemeinschaftliche Konkursmasse.
-(3) Absonderungsgläubiger, denen zugleich ein persönlicher Anspruch gegen den Gemeinschuldner zusteht, können ihre Forderung gleichzeitig als Konkursgläubiger geltend machen.
-(4) Das dem Bestandgeber nach §1101 a. b. G. B. zustehende Pfandrecht kann in Ansehung des Bestandzinses für eine frühere Zeit als das letzte Jahr vor der Konkurseröffnung nicht geltend gemacht werden. Diese Bestimmung findet auf das Pfandrecht des Verpächters landwirtschaftlicher Liegenschaften keine Anwendung.
+**§ 48.**
+(1) Gläubiger, die Ansprüche auf abgesonderte Befriedigung aus bestimmten Sachen des Schuldners haben (Absonderungsgläubiger), schließen, soweit ihre Forderungen reichen, die Insolvenzgläubiger von der Zahlung aus diesen Sachen (Sondermassen) aus. Während des Insolvenzverfahrens anfallende Zinsen können bis zum Ablauf von sechs Monaten ab der Verfahrenseröffnung nur in der für die vertragsgemäße Zahlung vereinbarten Höhe geltend gemacht werden. Sind für die vertragsgemäße Zahlung keine Zinsen vereinbart, sind die gesetzlichen Zinsen maßgebend. Die Beschränkung entfällt, wenn das Insolvenzverfahren nach § 123a aufgehoben wird.
+(2) Was nach Befriedigung der Absonderungsgläubiger von den Sondermassen übrig bleibt, fließt in die gemeinschaftliche Insolvenzmasse.
+(3) Absonderungsgläubiger, denen zugleich ein persönlicher Anspruch gegen den Schuldner zusteht, können ihre Forderung gleichzeitig als Insolvenzgläubiger geltend machen.
+(4) Das dem Bestandgeber nach § 1101 a. b. G. B. zustehende Pfandrecht kann in Ansehung des Bestandzinses für eine frühere Zeit als das letzte Jahr vor der Eröffnung des Insolvenzverfahrens nicht geltend gemacht werden. Diese Bestimmung findet auf das Pfandrecht des Verpächters landwirtschaftlicher Liegenschaften keine Anwendung.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12023290","since":"1915-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40118437","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§49.**
+**§ 49.**
 (1) Aus den Nutzungen sowie aus dem Erlös einer zur Sondermasse gehörigen Sache sind vor den Absonderungsgläubigern die Kosten der besonderen Verwaltung, Verwertung und Verteilung der Sondermasse zu berichtigen.
-(2) Für die Rangordnung der Ansprüche, die aus den Sondermassen zu befriedigen sind, gelten bei allen Veräußerungen im Konkurse die Vorschriften der Exekutionsordnung.
+(2) Für die Rangordnung der Ansprüche, die aus den Sondermassen zu befriedigen sind, gelten bei allen Veräußerungen im Insolvenzverfahren die Vorschriften der Exekutionsordnung.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12023291","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 50","id":"NOR40118438","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Gemeinschaftliche Konkursmasse**
-§50. Soweit das Konkursvermögen nicht zur Befriedigung der Masseforderungen und der Ansprüche der Absonderungsberechtigten verwendet wird, bildet es die gemeinschaftliche Konkursmasse, aus der die Konkursforderungen, unbeschadet der §§56 und 57, nach dem Verhältnis ihrer Beträge zu befriedigen sind.
+**Gemeinschaftliche Insolvenzmasse**
+§ 50. Soweit das Insolvenzvermögen nicht zur Befriedigung der Masseforderungen und der Ansprüche der Absonderungsberechtigten verwendet wird, bildet es die gemeinschaftliche Insolvenzmasse, aus der die Insolvenzforderungen, unbeschadet der §§ 56 und 57, nach dem Verhältnis ihrer Beträge zu befriedigen sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12160330","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 51","id":"NOR40117924","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Konkursforderungen**
-§51. (1) Konkursforderungen sind Forderungen von Gläubigern, denen vermögensrechtliche Ansprüche an den Gemeinschuldner zur Zeit der Konkurseröffnung zustehen (Konkursgläubiger).
-(2) Konkursforderungen sind auch
-- 1. aus dem Gesetz gebührende Unterhaltsansprüche für die Zeit nach der Eröffnung des Konkurses, soweit der Gemeinschuldner als Erbe des Unterhaltspflichtigen haftet;
+**Insolvenzforderungen**
+§ 51. (1) Insolvenzforderungen sind Forderungen von Gläubigern, denen vermögensrechtliche Ansprüche an den Schuldner zur Zeit der Eröffnung des Insolvenzverfahrens zustehen (Insolvenzgläubiger).
+(2) Insolvenzforderungen sind auch
+- 1. aus dem Gesetz gebührende Unterhaltsansprüche für die Zeit nach der Eröffnung des Insolvenzverfahrens, soweit der Schuldner als Erbe des Unterhaltspflichtigen haftet;
 - 2. Ansprüche aus der Beendigung des Beschäftigungsverhältnisses
-  - a) nach §25 oder
-  - b) wenn die Auflösungserklärung vor Konkurseröffnung rechtswirksam abgegeben wurde oder
-  - c) wenn das Beschäftigungsverhältnis nach Konkurseröffnung nicht nach §25 vom Arbeitnehmer (arbeitnehmerähnliche Person) gelöst wird und dies nicht auf eine Rechtshandlung oder ein sonstiges Verhalten des Masseverwalters zurückzuführen ist.
+  - a) nach § 25, auch wenn während der Kündigungsfrist das Arbeitsverhältnis wegen Nichtzahlung des Entgelts beendet wurde, oder
+  - b) wenn die Auflösungserklärung vor Eröffnung des Insolvenzverfahrens rechtswirksam abgegeben wurde oder
+  - c) wenn das Beschäftigungsverhältnis nach Eröffnung des Insolvenzverfahrens nicht nach § 25 vom Arbeitnehmer (arbeitnehmerähnliche Person) gelöst wird und dies nicht auf eine Rechtshandlung oder ein sonstiges Verhalten des Insolvenzverwalters zurückzuführen ist.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12023295","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 54","id":"NOR40118439","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Nebengebühren und Ersatzforderungen.**
-**§54.**
-(1) Die bis zur Konkurseröffnung entstandenen Nebengebühren stehen mit den Forderungen im gleichen Range.
-(2) Forderungen auf Ersatz einer für den Gemeinschuldner bezahlten Schuld genießen den Rang der bezahlten Forderung.
+**§ 54.**
+(1) Die bis zur Eröffnung des Insolvenzverfahrens entstandenen Nebengebühren stehen mit den Forderungen im gleichen Range.
+(2) Forderungen auf Ersatz einer für den Schuldner bezahlten Schuld genießen den Rang der bezahlten Forderung.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40070466","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 56","id":"NOR40118440","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Forderungen von Unternehmensgläubigern**
-§56. Forderungen von Unternehmensgläubigern, denen die Rechte des Ehegatten des Gemeinschuldners aus den Ehepakten nach §36 UGB nachstehen, sind mit dem Betrage zu berücksichtigen, der auf sie ohne Rücksicht auf die Ehepakte aus der Konkursmasse entfallen würde. Der Mehrbetrag, der dadurch den Unternehmensgläubigern zukommt, ist aus dem Anteil zuzuweisen, der dem Ehegatten des Gemeinschuldners als Konkursgläubiger für den Anspruch aus den Ehepakten gebührt.
+§ 56. Forderungen von Unternehmensgläubigern, denen die Rechte des Ehegatten des Schuldners aus den Ehepakten nach § 36 UGB nachstehen, sind mit dem Betrage zu berücksichtigen, der auf sie ohne Rücksicht auf die Ehepakte aus der Insolvenzmasse entfallen würde. Der Mehrbetrag, der dadurch den Unternehmensgläubigern zukommt, ist aus dem Anteil zuzuweisen, der dem Ehegatten des Schuldners als Insolvenzgläubiger für den Anspruch aus den Ehepakten gebührt.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40070467","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 57","id":"NOR40117925","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Forderungen der Gesellschaftsgläubiger gegeneinen persönlich haftenden Gesellschafter**
-§57. Gläubiger einer eingetragenen Personengesellschaft sind im Konkurs gegen einen persönlich haftenden Gesellschafter, wenn auch über das Vermögen der eingetragenen Personengesellschaft der Konkurs oder das Ausgleichsverfahren eröffnet ist, nur mit dem Betrag zu berücksichtigen, der durch die anderweitige Geltendmachung nicht befriedigt wird. Auf die Begünstigungen, die dem Gesellschafter auf Grund eines Zwangsausgleichs oder Ausgleichs der Gesellschaft zustatten kommen, ist Bedacht zu nehmen.
+**Forderungen der Gesellschaftsgläubiger gegen einen unbeschränkt haftenden Gesellschafter**
+§ 57. Gläubiger einer eingetragenen Personengesellschaft sind im Insolvenzverfahren gegen einen unbeschränkt haftenden Gesellschafter, wenn auch über das Vermögen der eingetragenen Personengesellschaft ein Insolvenzverfahren eröffnet ist, nur mit dem Betrag zu berücksichtigen, der durch die anderweitige Geltendmachung nicht befriedigt wird. Auf die Begünstigungen, die dem Gesellschafter aufgrund eines Sanierungsplans der Gesellschaft zustatten kommen, ist Bedacht zu nehmen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40045380","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 57a","id":"NOR40118441","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Nachrangige Forderungen**
-§57a. (1) Nach den Konkursforderungen sind die Forderungen aus Eigenkapital ersetzenden Leistungen zu befriedigen.
-(2) Die nachrangigen Forderungen sind wie Konkursforderungen durchzusetzen. Sie sind jedoch nur anzumelden, wenn das Konkursgericht besonders zur Anmeldung dieser Forderungen auffordert. Das Konkursgericht hat eine solche Aufforderung zu erlassen, sobald zu erwarten ist, dass es zu einer - wenn auch nur teilweisen - Befriedigung nachrangiger Forderungen kommen wird. Die besondere Aufforderung ist öffentlich bekannt zu machen und den Gläubigern, die nachrangige Forderungen haben und deren Anschrift bekannt ist, zuzustellen. Bei der Anmeldung solcher Forderungen ist auf den Nachrang hinzuweisen. Die Rechte der Konkursgläubiger werden durch die Befugnisse der Gläubiger mit nachrangigen Forderungen nicht berührt.
+§ 57a. (1) Nach den Insolvenzforderungen sind die Forderungen aus Eigenkapital ersetzenden Leistungen zu befriedigen.
+(2) Die nachrangigen Forderungen sind wie Insolvenzforderungen durchzusetzen. Sie sind jedoch nur anzumelden, wenn das Insolvenzgericht besonders zur Anmeldung dieser Forderungen auffordert. Das Insolvenzgericht hat eine solche Aufforderung zu erlassen, sobald zu erwarten ist, dass es zu einer wenn auch nur teilweisen Befriedigung nachrangiger Forderungen kommen wird. Die besondere Aufforderung ist öffentlich bekannt zu machen und den Gläubigern, die nachrangige Forderungen haben und deren Anschrift bekannt ist, zuzustellen. Bei der Anmeldung solcher Forderungen ist auf den Nachrang hinzuweisen. Die Rechte der Insolvenzgläubiger werden durch die Befugnisse der Gläubiger mit nachrangigen Forderungen nicht berührt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12023299","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 58","id":"NOR40118442","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-Ausgeschlossene Ansprüche.
-§58.
-Als Konkursforderungen können nicht geltend gemacht werden:
-- 1. die seit der Konkurseröffnung laufenden Zinsen von Konkursforderungen sowie Kosten, die den einzelnen Gläubigern aus ihrer Teilnahme am Verfahren erwachsen;
+**Ausgeschlossene Ansprüche.**
+**§ 58.**
+Als Insolvenzforderungen können nicht geltend gemacht werden:
+- 1. die seit der Eröffnung des Insolvenzverfahrens laufenden Zinsen von Insolvenzforderungen sowie Kosten, die den einzelnen Gläubigern aus ihrer Teilnahme am Verfahren erwachsen;
 - 2. Geldstrafen wegen strafbarer Handlungen jeder Art;
-- 3. Ansprüche aus Schenkungen und im Verlassenschaftskonkurse auch Ansprüche aus Vermächtnissen.
+- 3. Ansprüche aus Schenkungen und im Verlassenschaftsinsolvenzverfahren auch Ansprüche aus Vermächtnissen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12023300","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 59","id":"NOR40117926","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Drittes Hauptstück.**
-**Wirkungen der Aufhebung des Konkurses.**
-**Rechte des Gemeinschuldners nach Konkursaufhebung.**
-**§59.**
-Durch den rechtskräftigen Beschluß des Konkursgerichtes, daß der Konkurs aufgehoben wird, tritt der Gemeinschuldner wieder in das Recht, über sein Vermögen frei zu verfügen.
+**Wirkungen der Aufhebung des Insolvenzverfahrens.**
+**Rechte des Schuldners nach Aufhebung des Insolvenzverfahrens**
+§ 59. Durch den rechtskräftigen Beschluss des Insolvenzgerichts, dass der Sanierungsplan oder der Zahlungsplan bestätigt, das Abschöpfungsverfahren eingeleitet oder aus sonstigen Gründen das Insolvenzverfahren aufgehoben wird, tritt der Schuldner wieder in das Recht, über sein Vermögen frei zu verfügen, soweit dieses Bundesgesetz nicht eine Einschränkung festlegt.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40073771","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 60","id":"NOR40118443","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Rechte der Gläubiger nach Konkursaufhebung**
+**Rechte der Gläubiger nach Aufhebung des Insolvenzverfahrens**
 **a) Klagerecht**
-**§60.**
-(1) Konkursgläubiger können, gleichviel ob sie ihre Forderungen im Konkurs angemeldet haben oder nicht, ihre unberichtigten Forderungen auf das zur freien Verfügung bleibende oder nach der Konkursaufhebung erworbene Vermögen des Schuldners geltend machen. Ist der Konkurs infolge Bestätigung eines Zwangsausgleichs aufgehoben (§152b Abs.2), so gilt dies auch für Massegläubiger.
-(2) Wenn der Gemeinschuldner eine Konkursforderung nicht ausdrücklich bestritten hat, bindet ihre Feststellung die Gerichte und, wenn besondere Gesetze nichts anderes bestimmen, auch die Verwaltungsbehörden. Leistungsklagen über solche Forderungen bleiben zulässig; jedoch sind dem unterlegenen Beklagten die Prozeßkosten zu ersetzen, es sei denn, er hat die Abweisung des Klagebegehrens beantragt oder der Kläger benötigt das Urteil zur Zwangsvollstreckung in einem Staat, der Auszüge aus dem Anmeldungsverzeichnis eines österreichischen Gerichtes nicht als Exekutionstitel anerkennt.
+**§ 60.**
+(1) Insolvenzgläubiger können, gleichviel ob sie ihre Forderungen im Insolvenzverfahren angemeldet haben oder nicht, ihre unberichtigten Forderungen auf das zur freien Verfügung bleibende oder nach der Aufhebung des Insolvenzverfahrens erworbene Vermögen des Schuldners geltend machen. Ist das Insolvenzverfahren infolge Bestätigung eines Sanierungsplans aufgehoben (§ 152b Abs. 2), so gilt dies auch für Massegläubiger.
+(2) Wenn der Schuldner eine Insolvenzforderung nicht ausdrücklich bestritten hat, bindet ihre Feststellung die Gerichte und, wenn besondere Gesetze nichts anderes bestimmen, auch die Verwaltungsbehörden. Leistungsklagen über solche Forderungen bleiben zulässig; jedoch sind dem unterlegenen Beklagten die Prozeßkosten zu ersetzen, es sei denn, er hat die Abweisung des Klagebegehrens beantragt oder der Kläger benötigt das Urteil zur Zwangsvollstreckung in einem Staat, der Auszüge aus dem Anmeldungsverzeichnis eines österreichischen Gerichtes nicht als Exekutionstitel anerkennt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12023302","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 61","id":"NOR40118444","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **b) Exekutionsrecht**
-§61. Wenn eine Forderung im Konkurs festgestellt und vom Gemeinschuldner nicht ausdrücklich bestritten worden ist, kann wegen dieser Forderung auch auf Grund der Eintragung in das Anmeldungsverzeichnis auf das zur freien Verfügung bleibende oder nach der Konkursaufhebung erworbene Vermögen des Gemeinschuldners Exekution geführt werden. Bestehen zugunsten derselben Forderung mehrere Exekutionstitel und ist auf Grund eines von ihnen die Exekution bewilligt worden, so ist während der Dauer des hierauf beruhenden Exekutionsverfahrens die Bewilligung der Exekution auf Grund eines anderen Exekutionstitels unzulässig; eine dennoch bewilligte Exekution ist von Amts wegen oder auf Antrag ohne Vernehmung der Parteien einzustellen.
+§ 61. Wenn eine Forderung im Insolvenzverfahren festgestellt und vom Schuldner nicht ausdrücklich bestritten worden ist, kann wegen dieser Forderung auch auf Grund der Eintragung in das Anmeldungsverzeichnis auf das zur freien Verfügung bleibende oder nach der Aufhebung des Insolvenzverfahrens erworbene Vermögen des Schuldners Exekution geführt werden. Bestehen zugunsten derselben Forderung mehrere Exekutionstitel und ist auf Grund eines von ihnen die Exekution bewilligt worden, so ist während der Dauer des hierauf beruhenden Exekutionsverfahrens die Bewilligung der Exekution auf Grund eines anderen Exekutionstitels unzulässig; eine dennoch bewilligte Exekution ist von Amts wegen oder auf Antrag ohne Vernehmung der Parteien einzustellen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12023303","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 62","id":"NOR40118445","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Vorbehalt für den Zwangsausgleich.**
-**§62.**
-Durch die Bestimmungen der §§59 bis 61 werden die rechtlichen Folgen der Aufhebung des Konkurses durch Zwangsausgleich nicht berührt.
+**Vorbehalt für den Sanierungsplan.**
+**§ 62.**
+Durch die Bestimmungen der §§ 59 bis 61 werden die rechtlichen Folgen der Aufhebung des Insolvenzverfahrens durch Sanierungsplan nicht berührt.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12023304","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 63","id":"NOR40117927","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Zweiter Teil.**
-**Konkursverfahren.**
-**Erstes Hauptstück.**
-**Der ordentliche Konkurs.**
-**Erster Abschnitt.**
-**Gerichtsbarkeit im Konkurse.**
+**Zweiter Teil**
+**Insolvenzverfahren**
+**Erstes Hauptstück**
+**Allgemeine Vorschriften**
+**Erster Abschnitt**
+**Gerichtsbarkeit im Insolvenzverfahren**
 **Zuständigkeit.**
-**§63.**
-(1) Für das Konkursverfahren ist der Gerichtshof erster Instanz (Konkursgericht) zuständig, in dessen Sprengel der Gemeinschuldner sein Unternehmen betreibt oder mangels eines solchen seinen gewöhnlichen Aufenthalt hat.
-(2) Betreibt der Gemeinschuldner im Inland kein Unternehmen und hat er im Inland keinen gewöhnlichen Aufenthalt, so ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel sich eine Niederlassung, mangels einer solchen Vermögen des Gemeinschuldners befindet.
-(3) Sind mehrere Gerichte zuständig, so entscheidet das Zuvorkommen mit der Eröffnung des Konkurses.
+**§ 63.**
+(1) Für das Insolvenzverfahren ist der Gerichtshof erster Instanz (Insolvenzgericht) zuständig, in dessen Sprengel der Schuldner sein Unternehmen betreibt oder mangels eines solchen seinen gewöhnlichen Aufenthalt hat.
+(2) Betreibt der Schuldner im Inland kein Unternehmen und hat er im Inland keinen gewöhnlichen Aufenthalt, so ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel sich eine Niederlassung, mangels einer solchen Vermögen des Schuldners befindet.
+(3) Sind mehrere Gerichte zuständig, so entscheidet das Zuvorkommen mit der Eröffnung des Insolvenzverfahrens.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12023305","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 64","id":"NOR40118446","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§64. Das Handelsgericht Wien ist Konkursgericht für den Bereich des Landesgerichts für Zivilrechtssachen Wien.
+§ 64. Das Handelsgericht Wien ist Insolvenzgericht für den Bereich des Landesgerichts für Zivilrechtssachen Wien.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40070468","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 65","id":"NOR40118447","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§65.**
-Soll gleichzeitig mit der Eröffnung des Konkurses über das Vermögen einer eingetragenen Personengesellschaft oder im Laufe eines solchen Konkursverfahrens der Konkurs über das Privatvermögen eines persönlich haftenden Gesellschafters eröffnet werden, so ist das Gericht zuständig, bei dem das Verfahren im Gesellschaftskonkurs anhängig ist.
+**§ 65.**
+Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen einer eingetragenen Personengesellschaft oder im Laufe eines solchen Insolvenzverfahrens das Insolvenzverfahren über das Privatvermögen eines unbeschränkt haftenden Gesellschafters eröffnet werden, so ist das Gericht zuständig, bei dem das Verfahren im Gesellschaftsinsolvenzverfahren anhängig ist.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12039482","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 66","id":"NOR40118448","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Zweiter Abschnitt.**
-**Konkurseröffnung.**
+**Eröffnung des Insolvenzverfahrens.**
 **Erster Unterabschnitt**
 **Allgemeine Voraussetzungen**
 **Zahlungsunfähigkeit.**
-**§66.**
-(1) Die Eröffnung des Konkurses setzt voraus, daß der Schuldner zahlungsunfähig ist.
+**§ 66.**
+(1) Die Eröffnung des Insolvenzverfahrens setzt voraus, daß der Schuldner zahlungsunfähig ist.
 (2) Zahlungsunfähigkeit ist insbesondere anzunehmen, wenn der Schuldner seine Zahlungen einstellt.
 (3) Zahlungsunfähigkeit setzt nicht voraus, daß Gläubiger andrängen. Der Umstand, daß der Schuldner Forderungen einzelner Gläubiger ganz oder teilweise befriedigt hat oder noch befriedigen kann, begründet für sich allein nicht die Annahme, daß er zahlungsfähig ist.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40070469","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 67","id":"NOR40117928","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Überschuldung.**
-**§67.**
-(1) Die Eröffnung des Konkurses über eingetragene Personengesellschaften, bei denen kein persönlich haftender Gesellschafter eine natürliche Person ist, über das Vermögen juristischer Personen und über Verlassenschaften findet, soweit besondere Gesetze nichts anderes bestimmen, auch bei Überschuldung statt.
-(2) Die auf die Zahlungsunfähigkeit sich beziehenden Vorschriften der Konkursordnung gelten in diesen Fällen sinngemäß auch für die Überschuldung.
-(3) Bei der Prüfung, ob rechnerische Überschuldung vorliegt, sind Verbindlichkeiten - auch solche aus Eigenkapital ersetzenden Leistungen - dann nicht zu berücksichtigen, wenn der Gläubiger erklärt, dass er Befriedigung erst nach Beseitigung eines negativen Eigenkapitals (§225 Abs.1 HGB) oder im Fall der Liquidation nach Befriedigung aller Gläubiger begehrt und dass wegen dieser Verbindlichkeiten kein Insolvenzverfahren eröffnet zu werden braucht.
+**§ 67.**
+(1) Die Eröffnung des Insolvenzverfahrens über eingetragene Personengesellschaften, bei denen kein unbeschränkt haftender Gesellschafter eine natürliche Person ist, über das Vermögen juristischer Personen und über Verlassenschaften findet, soweit besondere Gesetze nichts anderes bestimmen, auch bei Überschuldung statt.
+(2) Die auf die Zahlungsunfähigkeit sich beziehenden Vorschriften dieses Bundesgesetzes gelten in diesen Fällen sinngemäß auch für die Überschuldung.
+(3) Bei der Prüfung, ob rechnerische Überschuldung vorliegt, sind Verbindlichkeiten auch solche aus Eigenkapital ersetzenden Leistungen dann nicht zu berücksichtigen, wenn der Gläubiger erklärt, dass er Befriedigung erst nach Beseitigung eines negativen Eigenkapitals (§ 225 Abs. 1 HGB) oder im Fall der Liquidation nach Befriedigung aller Gläubiger begehrt und dass wegen dieser Verbindlichkeiten kein Insolvenzverfahren eröffnet zu werden braucht.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40070472","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 68","id":"NOR40118449","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§68. Nach der Auflösung einer juristischen Person oder einer eingetragenen Personengesellschaft ist die Eröffnung eines Konkurses zulässig, solange das Vermögen nicht verteilt ist.
+§ 68. Nach der Auflösung einer juristischen Person oder einer eingetragenen Personengesellschaft ist die Eröffnung eines Insolvenzverfahrens zulässig, solange das Vermögen nicht verteilt ist.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40070476","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 69","id":"NOR40117929","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Antrag des Schuldners**
-**§69.**
-(1) Auf Antrag des Schuldners ist der Konkurs sofort zu eröffnen. Die vom Schuldner an das Gericht erstattete Anzeige von der Zahlungseinstellung gilt als Antrag. Im Beschluss auf Eröffnung des Konkurses ist jedenfalls das Vorliegen der Voraussetzungen für die örtliche Zuständigkeit zu begründen.
-(2) Liegen die Voraussetzungen für die Konkurseröffnung (§§66 und 67) vor, so ist diese ohne schuldhaftes Zögern, spätestens aber sechzig Tage nach dem Eintritt der Zahlungsunfähigkeit zu beantragen. Schuldhaft verzögert ist der Antrag nicht, wenn die Eröffnung eines Ausgleichsverfahrens sorgfältig betrieben worden ist.
-(2a) Bei einer durch eine Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben oder ähnliche Katastrophe vergleichbarer Tragweite) eingetretenen Zahlungsunfähigkeit verlängert sich die Frist des Abs.2 auf 120 Tage.
-(3) Die Verpflichtung nach Abs.2 trifft natürliche Personen, die persönlich haftenden Gesellschafter und Liquidatoren einer eingetragenen Personengesellschaft und die organschaftlichen Vertreter juristischer Personen. Ist eine solche Person nicht voll handlungsfähig, so trifft diese Verpflichtung ihre gesetzlichen Vertreter. Ist ein zur Vertretung Berufener seinerseits eingetragene Personengesellschaft oder juristische Person oder setzt sich die Verbindung in dieser Art fort, so gilt der erste Satz entsprechend.
-(4) Geht der Antrag nicht von allen natürlichen Personen aus, deren Antragspflicht sich aus Abs.3 ergibt, so sind die übrigen über den Antrag zu vernehmen. Ist ein Einverständnis über den Antrag nicht zu erzielen oder die rechtzeitige Vernehmung nicht möglich, so ist der Konkurs nur dann zu eröffnen, wenn die Zahlungsunfähigkeit glaubhaft gemacht wird. Gleiches gilt, wenn die Eröffnung des Konkurses über eine Verlassenschaft nicht von allen Erben beantragt wird.
-(5) Die Konkursgläubiger können Schadenersatzansprüche wegen einer Verschlechterung der Konkursquote infolge einer Verletzung der Verpflichtung nach Abs.2 erst nach Rechtskraft der Aufhebung des Konkurses geltend machen.
+**§ 69.**
+(1) Auf Antrag des Schuldners ist das Insolvenzverfahren sofort zu eröffnen. Die vom Schuldner an das Gericht erstattete Anzeige von der Zahlungseinstellung gilt als Antrag. Im Beschluss auf Eröffnung des Insolvenzverfahrens ist jedenfalls das Vorliegen der Voraussetzungen für die örtliche Zuständigkeit zu begründen.
+(2) Liegen die Voraussetzungen für die Eröffnung des Insolvenzverfahrens (§§ 66 und 67) vor, so ist diese ohne schuldhaftes Zögern, spätestens aber sechzig Tage nach dem Eintritt der Zahlungsunfähigkeit zu beantragen. Schuldhaft verzögert ist der Antrag nicht, wenn die Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung sorgfältig betrieben worden ist.
+(2a) Bei einer durch eine Naturkatastrophe (Hochwasser, Lawine, Schneedruck, Erdrutsch, Bergsturz, Orkan, Erdbeben oder ähnliche Katastrophe vergleichbarer Tragweite) eingetretenen Zahlungsunfähigkeit verlängert sich die Frist des Abs. 2 auf 120 Tage.
+(3) Die Verpflichtung nach Abs. 2 trifft natürliche Personen, die unbeschränkt haftenden Gesellschafter und Liquidatoren einer eingetragenen Personengesellschaft und die organschaftlichen Vertreter juristischer Personen. Ist eine solche Person nicht voll handlungsfähig, so trifft diese Verpflichtung ihre gesetzlichen Vertreter. Ist ein zur Vertretung Berufener seinerseits eingetragene Personengesellschaft oder juristische Person oder setzt sich die Verbindung in dieser Art fort, so gilt der erste Satz entsprechend.
+(4) Geht der Antrag nicht von allen natürlichen Personen aus, deren Antragspflicht sich aus Abs. 3 ergibt, so sind die übrigen über den Antrag zu vernehmen. Ist ein Einverständnis über den Antrag nicht zu erzielen oder die rechtzeitige Vernehmung nicht möglich, so ist das Insolvenzverfahren nur dann zu eröffnen, wenn die Zahlungsunfähigkeit glaubhaft gemacht wird. Gleiches gilt, wenn die Eröffnung des Insolvenzverfahrens über eine Verlassenschaft nicht von allen Erben beantragt wird.
+(5) Die Insolvenzgläubiger können Schadenersatzansprüche wegen einer Verschlechterung der Insolvenzquote infolge einer Verletzung der Verpflichtung nach Abs. 2 erst nach Rechtskraft der Aufhebung des Insolvenzverfahrens geltend machen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40045383","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 70","id":"NOR40117930","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Antrag eines Gläubigers**
 **§70.**
-(1) Auf Antrag eines Gläubigers ist der Konkurs unverzüglich zu eröffnen, wenn er glaubhaft macht, dass er eine - wenngleich nicht fällige - Konkursforderung oder Forderung aus einer Eigenkapital ersetzenden Leistung hat und dass der Schuldner zahlungsunfähig ist. Der Gläubiger braucht jedoch die Zahlungsunfähigkeit nicht glaubhaft zu machen, wenn er die Konkurseröffnung während der Anhängigkeit oder innerhalb vierzehn Tagen nach der Einstellung eines nicht nach §65 AO fortgesetzten Ausgleichsverfahrens beantragt.
-(2) Der Antrag ist dem Schuldner zu eigenen Handen zuzustellen. Eine Belehrung über die Abwendung des Konkurses durch einen Ausgleichsantrag und über dessen Wesen ist anzuschließen. Das Gericht hat den Schuldner und sonstige Auskunftspersonen (§173 Abs.5) zu vernehmen, wenn es rechtzeitig möglich ist; jedoch ist der Antrag ohne Anhörung sofort abzuweisen, wenn er offenbar unbegründet ist, insbesondere, wenn die Glaubhaftmachung nicht erbracht ist, oder wenn er offenbar mißbräuchlich gestellt ist. Zur Vernehmung bestimmte Tagsatzungen dürfen nur von Amts wegen erstreckt werden.
-(3) Ein vom Gläubiger zurückgezogener Antrag auf Konkurseröffnung kann unter Berufung auf dieselbe Forderung nicht vor Ablauf von sechs Monaten erneuert werden.
-(4) Bei der Entscheidung über den Konkurseröffnungsantrag ist nicht zu berücksichtigen, daß der Gläubiger den Konkursantrag zurückgezogen hat oder daß die Forderung des Gläubigers nach dem Konkursantrag befriedigt worden ist. Wenn der Schuldner eine solche Befriedigung oder das Vorliegen einer Stundungsvereinbarung mit dem Gläubiger bescheinigt, so reicht dies allein nicht aus, um das Vorliegen der Zahlungsunfähigkeit zu entkräften. Weist das Gericht den Konkursantrag dennoch ab, so ist der Beschluß auch den bevorrechteten Gläubigerschutzverbänden zuzustellen.
+(1) Auf Antrag eines Gläubigers ist das Insolvenzverfahren unverzüglich zu eröffnen, wenn er glaubhaft macht, dass er eine - wenngleich nicht fällige - Insolvenzforderung oder Forderung aus einer Eigenkapital ersetzenden Leistung hat und dass der Schuldner zahlungsunfähig ist.
+(2) Der Antrag ist dem Schuldner zu eigenen Handen zuzustellen. Eine Belehrung über die Eröffnung eines Sanierungsverfahrens bei rechtzeitiger Vorlage eines Sanierungsplans ist anzuschließen. Das Gericht hat den Schuldner und sonstige Auskunftspersonen (§254 Abs.5) zu vernehmen, wenn es rechtzeitig möglich ist; jedoch ist der Antrag ohne Anhörung sofort abzuweisen, wenn er offenbar unbegründet ist, insbesondere, wenn die Glaubhaftmachung nicht erbracht ist, oder wenn er offenbar missbräuchlich gestellt ist. Zur Vernehmung bestimmte Tagsatzungen dürfen nur von Amts wegen und nicht zum Zwecke des Abschlusses von Ratenvereinbarungen erstreckt werden.
+(3) Ein vom Gläubiger zurückgezogener Antrag auf Eröffnung des Insolvenzverfahrens kann unter Berufung auf dieselbe Forderung nicht vor Ablauf von sechs Monaten erneuert werden.
+(4) Bei der Entscheidung über den Antrag auf Eröffnung eines Insolvenzverfahrens ist nicht zu berücksichtigen, daß der Gläubiger den Antrag auf Eröffnung eines Insolvenzverfahrens zurückgezogen hat oder daß die Forderung des Gläubigers nach dem Antrag auf Eröffnung eines Insolvenzverfahrens befriedigt worden ist. Wenn der Schuldner eine solche Befriedigung oder das Vorliegen einer Stundungsvereinbarung mit dem Gläubiger bescheinigt, so reicht dies allein nicht aus, um das Vorliegen der Zahlungsunfähigkeit zu entkräften. Weist das Gericht den Antrag auf Eröffnung eines Insolvenzverfahrens dennoch ab, so ist der Beschluß auch den bevorrechteten Gläubigerschutzverbänden zuzustellen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12039485","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 71","id":"NOR40117931","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Kostendeckendes Vermögen**
-§71. (1) Weitere Voraussetzung für die Eröffnung des Konkurses ist das Vorhandensein kostendeckenden Vermögens.
-(2) Kostendeckendes Vermögen liegt vor, wenn das Vermögen des Schuldners zumindest ausreicht, um die Anlaufkosten des Konkursverfahrens zu decken. Das Vermögen muß weder sofort noch ohne Aufwand verwertbar sein.
+§ 71. (1) Weitere Voraussetzung für die Eröffnung des Insolvenzverfahrens ist das Vorhandensein kostendeckenden Vermögens.
+(2) Kostendeckendes Vermögen liegt vor, wenn das Vermögen des Schuldners zumindest ausreicht, um die Anlaufkosten des Insolvenzverfahrens zu decken. Das Vermögen muß weder sofort noch ohne Aufwand verwertbar sein.
 (3) Bei Prüfung, ob kostendeckendes Vermögen vorhanden ist, kann das Gericht auch Stellungnahmen der bevorrechteten Gläubigerschutzverbände einholen oder Vollstreckungsorgane mit Ermittlungen beauftragen.
-(4) Der Schuldner hat bei seiner Einvernahme ein Vermögensverzeichnis vorzulegen und vor Gericht zu unterfertigen (§§100, 101). Darin hat der Schuldner auch Auskunft über Anfechtungsansprüche zu geben.
+(4) Der Schuldner hat bei seiner Einvernahme ein Vermögensverzeichnis vorzulegen und vor Gericht zu unterfertigen (§§ 100a, 101). Darin hat der Schuldner auch Auskunft über Anfechtungsansprüche zu geben.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR12160331","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 71a","id":"NOR40118450","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Eröffnung trotz Fehlens kostendeckenden Vermögens**
-§71a. (1) Fehlt es an einem zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögen, so ist der Konkurs dennoch zu eröffnen, wenn der Antragsteller auf Anordnung des Gerichts innerhalb einer bestimmten Frist einen von diesem zu bestimmenden Betrag zur Deckung der Kosten vorschußweise erlegt. Die Anordnung des Kostenvorschusses erfolgt durch Beschluß; dieser ist auch jedem bevorrechteten Gläubigerschutzverband zuzustellen. Er ist nicht abgesondert anfechtbar und nicht vollstreckbar. Einen solchen Kostenvorschuß kann das Gericht auch dann fordern, wenn das Vermögen in einem Anfechtungsanspruch oder sonstigen Ansprüchen und Forderungen besteht.
+§ 71a. (1) Fehlt es an einem zur Deckung der Kosten des Insolvenzverfahrens voraussichtlich hinreichenden Vermögen, so ist das Insolvenzverfahren dennoch zu eröffnen, wenn der Antragsteller auf Anordnung des Gerichts innerhalb einer bestimmten Frist einen von diesem zu bestimmenden Betrag zur Deckung der Kosten vorschußweise erlegt. Die Anordnung des Kostenvorschusses erfolgt durch Beschluß; dieser ist auch jedem bevorrechteten Gläubigerschutzverband zuzustellen. Er ist nicht abgesondert anfechtbar und nicht vollstreckbar. Einen solchen Kostenvorschuß kann das Gericht auch dann fordern, wenn das Vermögen in einem Anfechtungsanspruch oder sonstigen Ansprüchen und Forderungen besteht.
 (2) Wenn der Vorschuß nicht rechtzeitig erlegt wird, ist der Antrag mangels kostendeckenden Vermögens abzuweisen; darauf ist der Antragsteller zugleich mit der Anordnung aufmerksam zu machen.
 (3) Der Antragsteller kann den rechtzeitig als Kostenvorschuß geleisteten Betrag nur als Masseforderung geltend machen.
 
 ## § 71b
-<!-- {"label":"§ 71b","id":"NOR40030115","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 71b","id":"NOR40117932","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Abweisung mangels kostendeckenden Vermögens**
-§71b. (1) Wird der Konkurs mangels kostendeckenden Vermögens nicht eröffnet, so hat der Spruch des Beschlusses einen Hinweis darauf zu enthalten. Der Beschluss und der Eintritt der Rechtskraft dieses Beschlusses sind öffentlich bekannt zu machen. In einem binnen sechs Monaten nach öffentlicher Bekanntmachung der Rechtskraft des Beschlusses eingebrachten Konkursantrag hat der Antragsteller zu bescheinigen, dass nunmehr Vermögen vorhanden ist, oder sich bereit zu erklären, einen Kostenvorschuss nach §71a zu erlegen.
-(2) Der Schuldner hat auf Antrag eines Gläubigers ein Vermögensverzeichnis vorzulegen und vor Gericht zu unterfertigen (§§100, 101). Kommt hiebei Vermögen zum Vorschein, so kann ungeachtet des Abs.1 dritter Satz und des §70 Abs.3 die Konkurseröffnung neuerlich beantragt werden.
-(3) Wird auf Grund eines Rekurses der Beschluß, mit dem der Konkurs mangels kostendeckenden Vermögens nicht eröffnet wurde, dahin abgeändert, daß der Konkursantrag abgewiesen wird, so ist die Eintragung in der Insolvenzdatei zu löschen.
+§ 71b. (1) Wird das Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet, so hat der Spruch des Beschlusses einen Hinweis darauf und auf die Zahlungsunfähigkeit des Schuldners zu enthalten. Der Beschluss und der Eintritt der Rechtskraft dieses Beschlusses sind öffentlich bekannt zu machen. In einem binnen sechs Monaten nach öffentlicher Bekanntmachung der Rechtskraft des Beschlusses eingebrachten Antrag auf Eröffnung eines Insolvenzverfahrens hat der Antragsteller zu bescheinigen, dass nunmehr Vermögen vorhanden ist, oder sich bereit zu erklären, einen Kostenvorschuss nach § 71a zu erlegen.
+(2) Der Schuldner hat auf Antrag eines Gläubigers ein Vermögensverzeichnis vorzulegen und vor Gericht zu unterfertigen (§§ 100a, 101). Kommt hiebei Vermögen zum Vorschein, so kann ungeachtet des Abs. 1 dritter Satz und des § 70 Abs. 3 die Eröffnung des Insolvenzverfahrens neuerlich beantragt werden.
+(3) Wird auf Grund eines Rekurses der Beschluß, mit dem das Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet wurde, dahin abgeändert, daß der Antrag auf Eröffnung eines Insolvenzverfahrens abgewiesen wird, so ist die Eintragung in der Insolvenzdatei zu löschen.
 
 ## § 71c
-<!-- {"label":"§ 71c","id":"NOR12039486","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 71c","id":"NOR40118451","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Rechtsmittel**
-§71c. (1) Beschlüsse des Gerichtes, womit der Konkurs eröffnet oder der Antrag auf Konkurseröffnung abgewiesen wird, können von allen Personen, deren Rechte dadurch berührt werden, sowie von den bevorrechteten Gläubigerschutzverbänden angefochten werden.
-(2) Rechtsmittel gegen Beschlüsse, womit der Konkurs eröffnet wird, haben keine aufschiebende Wirkung.
+§ 71c. (1) Beschlüsse des Gerichtes, womit das Insolvenzverfahren eröffnet oder der Antrag auf Eröffnung des Insolvenzverfahrens abgewiesen wird, können von allen Personen, deren Rechte dadurch berührt werden, sowie von den bevorrechteten Gläubigerschutzverbänden angefochten werden.
+(2) Rechtsmittel gegen Beschlüsse, womit das Insolvenzverfahren eröffnet wird, haben keine aufschiebende Wirkung.
 
 ## § 71d
-<!-- {"label":"§ 71d","id":"NOR12039487","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 71d","id":"NOR40117933","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Rückgriff auf zur Konkursantragstellung verpflichtete Personen**
-§71d. Wer einen Kostenvorschuß geleistet hat, kann diesen Betrag von jeder Person verlangen, die nach §69 verpflichtet war, die Eröffnung des Konkursverfahrens zu beantragen, und die den Antrag schuldhaft nicht gestellt hat. Der Anspruch verjährt in drei Jahren nach Aufhebung des Konkurses.
+**Rückgriff**
+§ 71d. (1) Wer einen Kostenvorschuß geleistet hat, kann diesen Betrag von jeder Person verlangen, die nach § 69 verpflichtet war, die Eröffnung des Insolvenzverfahrens zu beantragen, und die den Antrag schuldhaft nicht gestellt hat. Der Anspruch verjährt in drei Jahren nach Aufhebung des Insolvenzverfahrens.
+(2) Wer einen Kostenvorschuss geleistet hat, kann diesen Betrag unabhängig von den Voraussetzungen des Abs. 1 von jeder Person verlangen, die gemäß § 72a oder § 72d zur Leistung eines Kostenvorschusses verpflichtet gewesen wäre. Über diese Verpflichtung zum Ersatz des Kostenvorschusses hat das Insolvenzgericht auf Antrag mit Beschluss zu entscheiden. Auf diesen Beschluss ist § 72b Abs. 4 und 5 sinngemäß anzuwenden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12039488","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 72","id":"NOR40118452","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Zweiter Unterabschnitt**
 **Sonderbestimmungen für juristische Personen**
 **Fehlen kostendeckenden Vermögens**
-§72. (1) Fehlt es bei einer juristischen Person an einem kostendeckenden Vermögen, so ist der Konkurs auch dann zu eröffnen, wenn
+§ 72. (1) Fehlt es bei einer juristischen Person an einem kostendeckenden Vermögen, so ist das Insolvenzverfahren auch dann zu eröffnen, wenn
 - 1. die organschaftlichen Vertreter dieser juristischen Person einen Betrag zur Deckung der Kosten vorschußweise erlegen oder
 - 2. feststeht, daß die organschaftlichen Vertreter über Vermögen verfügen, das zur Deckung der Kosten ausreicht.
-(2) Der Antrag des Gläubigers ist erst dann nach §71a Abs.2 abzuweisen, wenn die organschaftlichen Vertreter weder einen Kostenvorschuß erlegen noch ein Vermögen feststeht, aus dem er hereingebracht werden kann.
+(2) Der Antrag des Gläubigers ist erst dann nach § 71a Abs. 2 abzuweisen, wenn die organschaftlichen Vertreter weder einen Kostenvorschuß erlegen noch ein Vermögen feststeht, aus dem er hereingebracht werden kann.
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR40021805","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 72a","id":"NOR40118453","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Organschaftliche Vertreter**
-§72a. (1) Die organschaftlichen Vertreter einer juristischen Person sind zur Leistung eines Kostenvorschusses für die Anlaufkosten, höchstens jedoch zu 4000 Euro, zur ungeteilten Hand verpflichtet.
-(2) Zur Leistung dieses Kostenvorschusses sind auch sämtliche Personen, die innerhalb der letzten drei Monate vor der Einbringung des Antrags auf Konkurseröffnung organschaftliche Vertreter des Schuldners waren, verpflichtet, nicht jedoch Notgeschäftsführer.
+§ 72a. (1) Die organschaftlichen Vertreter einer juristischen Person sind zur Leistung eines Kostenvorschusses für die Anlaufkosten, höchstens jedoch zu 4 000 Euro, zur ungeteilten Hand verpflichtet.
+(2) Zur Leistung dieses Kostenvorschusses sind auch sämtliche Personen, die innerhalb der letzten drei Monate vor der Einbringung des Antrags auf Eröffnung des Insolvenzverfahrens organschaftliche Vertreter des Schuldners waren, verpflichtet, nicht jedoch Notgeschäftsführer.
 
 ## § 72b
-<!-- {"label":"§ 72b","id":"NOR12039490","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 72b","id":"NOR40118454","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Kostenvorschuß und Vermögensverzeichnis der organschaftlichen Vertreter**
-§72b. (1) Das Gericht hat die organschaftlichen Vertreter aufzufordern, binnen 14 Tagen einen vom Gericht festzulegenden Betrag zu zahlen und ein Vermögensverzeichnis über ihre Vermögenslage vorzulegen. Die Verpflichtung zur Vorlage des Vermögensverzeichnisses entfällt, wenn der Vorschuß geleistet wird. Dies ist den organschaftlichen Vertretern mitzuteilen. Der Beschluß über die Leistung des Vorschusses ist sofort vollstreckbar.
+§ 72b. (1) Das Gericht hat die organschaftlichen Vertreter aufzufordern, binnen 14 Tagen einen vom Gericht festzulegenden Betrag zu zahlen und ein Vermögensverzeichnis über ihre Vermögenslage vorzulegen. Die Verpflichtung zur Vorlage des Vermögensverzeichnisses entfällt, wenn der Vorschuß geleistet wird. Dies ist den organschaftlichen Vertretern mitzuteilen. Der Beschluß über die Leistung des Vorschusses ist sofort vollstreckbar.
 (2) Der organschaftliche Vertreter hat auf Anordnung des Gerichts das Vermögensverzeichnis vor Gericht zu unterfertigen.
-(3) Verfügen die organschaftlichen Vertreter über Vermögen, das die Anlaufkosten für das Konkursverfahren der juristischen Person deckt, so hat der Masseverwalter den Kostenvorschuß von ihnen hereinzubringen. Das Gericht kann einstweilige Vorkehrungen nach §73 zu Lasten dieser Personen treffen.
+(3) Verfügen die organschaftlichen Vertreter über Vermögen, das die Anlaufkosten für das Insolvenzverfahren der juristischen Person deckt, so hat der Insolvenzverwalter den Kostenvorschuß von ihnen hereinzubringen. Das Gericht kann einstweilige Vorkehrungen nach § 73 zu Lasten dieser Personen treffen.
 (4) Der dem organschaftlichen Vertreter erteilte Auftrag zum Erlag eines Kostenvorschusses und zur Vorlage und Unterfertigung eines Vermögensverzeichnisses kann von diesem nur insoweit angefochten werden als er die sich aus der Organstellung ergebende Verpflichtung bestreitet.
 (5) Rechtsmittel gegen Beschlüsse, womit dem organschaftlichen Vertreter ein Auftrag zum Erlag eines Kostenvorschusses und zur Vorlage und Unterfertigung eines Vermögensverzeichnisses erteilt wird, haben keine aufschiebende Wirkung.
 
@@ -756,146 +786,152 @@ Soll gleichzeitig mit der Eröffnung des Konkurses über das Vermögen einer ein
 **Rückforderungsansprüche der organschaftlichen Vertreter**
 § 72c. Der organschaftliche Vertreter kann den als Kostenvorschuß geleisteten Betrag nur als Masseforderung geltend machen.
 
+## § 72d
+<!-- {"label":"§ 72d","id":"NOR40118027","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Gesellschafter**
+§ 72d. Neben den organschaftlichen Vertretern ist auch ein Gesellschafter, dessen Anteil an der Gesellschaft mehr als 50 % beträgt, zur Leistung eines Kostenvorschusses verpflichtet. Die §§ 72 bis 72c gelten für diesen Gesellschafter entsprechend.
+
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12039492","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 73","id":"NOR40118455","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Dritter Unterabschnitt**
 **Verfügungen des Gerichts**
 **Einstweilige Vorkehrungen**
-§73. (1) Wenn der Konkurs nicht sofort eröffnet werden kann und der Antrag nicht offenbar unbegründet ist, hat das Konkursgericht zur Sicherung der Masse, insbesondere zur Unterbindung anfechtbarer Rechtshandlungen und zur Sicherung der Fortführung eines Unternehmens dienliche einstweilige Vorkehrungen nach Erhebungen anzuordnen.
+§ 73. (1) Wenn das Insolvenzverfahren nicht sofort eröffnet werden kann und der Antrag nicht offenbar unbegründet ist, hat das Insolvenzgericht zur Sicherung der Masse, insbesondere zur Unterbindung anfechtbarer Rechtshandlungen und zur Sicherung der Fortführung eines Unternehmens dienliche einstweilige Vorkehrungen nach Erhebungen anzuordnen.
 (2) Dem Schuldner können insbesondere Rechtshandlungen, die nicht zum gewöhnlichen Unternehmensbetrieb gehören, das Veräußern oder Belasten von Liegenschaften, das Bestellen von Absonderungsrechten, das Eingehen von Bürgschaften und unentgeltliche Verfügungen überhaupt oder doch ohne Zustimmung des Richters oder eines von ihm bestellten einstweiligen Verwalters verboten werden.
-(3) Einstweilige Vorkehrungen sind in den öffentlichen Büchern und Registern anzumerken. Entgegenstehende Rechtshandlungen sind den Gläubigern gegenüber unwirksam, wenn der Dritte das Verbot kannte oder kennen mußte oder wenn er selbst die Konkurseröffnung beantragt hat.
-(4) Einstweilige Vorkehrungen sind aufzuheben, wenn der Konkurs nicht eröffnet wird oder wenn sich die Verhältnisse sonst so geändert haben, daß es ihrer nicht mehr bedarf. Sie erlöschen mit der Konkurseröffnung, soweit sie das Gericht nicht als Sicherungsmaßnahmen (§78) aufrechterhält.
+(3) Einstweilige Vorkehrungen sind in den öffentlichen Büchern und Registern anzumerken. Entgegenstehende Rechtshandlungen sind den Gläubigern gegenüber unwirksam, wenn der Dritte das Verbot kannte oder kennen mußte oder wenn er selbst die Eröffnung des Insolvenzverfahrens beantragt hat.
+(4) Einstweilige Vorkehrungen sind aufzuheben, wenn das Insolvenzverfahren nicht eröffnet wird oder wenn sich die Verhältnisse sonst so geändert haben, daß es ihrer nicht mehr bedarf. Sie erlöschen mit der Eröffnung des Insolvenzverfahrens, soweit sie das Gericht nicht als Sicherungsmaßnahmen (§ 78) aufrechterhält.
 (5) Über Rekurse gegen Beschlüsse, mit denen einstweilige Vorkehrungen angeordnet, geändert oder aufgehoben werden, entscheidet das Gericht zweiter Instanz endgültig.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40105071","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 74","id":"NOR40117934","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Bekanntmachung der Eröffnung des Konkurses.**
-**§74.**
-(1) Die Eröffnung des Konkurses ist durch ein Edikt öffentlich bekanntzumachen.
+**Bekanntmachung der Eröffnung des Insolvenzverfahrens.**
+**§ 74.**
+(1) Die Eröffnung des Insolvenzverfahrens ist durch ein Edikt öffentlich bekanntzumachen, wobei das Verfahren ausdrücklich entweder als Konkursverfahren oder als Sanierungsverfahren zu bezeichnen ist.
 (2) Das Edikt hat zu enthalten:
 - 1. Bezeichnung des Gerichtes;
-- 2. Namen (Firma) und Wohnort des Gemeinschuldners sowie Sitz des Unternehmens (der Niederlassung), gegebenenfalls die Firmenbuchnummer und das Geburtsdatum;
-- 3. Namen, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse des Masseverwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Masseverwaltung vertritt;
+- 2. Namen (Firma) und Wohnort des Schuldners sowie Sitz des Unternehmens (der Niederlassung), gegebenenfalls die Firmenbuchnummer, die ZVR-Zahl und das Geburtsdatum;
+- 3. Namen, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse des Insolvenzverwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Insolvenzverwaltung vertritt;
 - 3a. ob dem Schuldner die Eigenverwaltung zusteht;
 - 4. Ort, Zeit und Zweck der ersten Gläubigerversammlung mit der Aufforderung an die Gläubiger, die Belege für die Glaubhaftmachung ihrer Forderungen mitzubringen;
-- 5. die Aufforderung an die Konkursgläubiger, ihre Forderungen innerhalb einer bestimmten Frist anzumelden;
+- 5. die Aufforderung an die Insolvenzgläubiger, ihre Forderungen innerhalb einer bestimmten Frist anzumelden;
 - 5a. die Aufforderung an die Aussonderungsberechtigten und Absonderungsgläubiger an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion, ihre Aussonderungs- oder Absonderungsrechte innerhalb der Anmeldungsfrist geltend zu machen;
 - 6. eine kurze Belehrung über die Folgen einer Versäumung der Anmeldungsfrist;
 - 7. Ort und Zeit der allgemeinen Prüfungstagsatzung.
-(3) Die erste Gläubigerversammlung ist in der Regel nicht über 14 Tage, die allgemeine Prüfungstagsatzung in der Regel auf 60 bis 90 Tage nach der Konkurseröffnung und die Anmeldungsfrist in der Regel auf 14 Tage vor der allgemeinen Prüfungstagsatzung anzuordnen.
+(3) Die erste Gläubigerversammlung ist in der Regel nicht über 14 Tage, die allgemeine Prüfungstagsatzung in der Regel auf 60 bis 90 Tage nach der Eröffnung des Insolvenzverfahrens und die Anmeldungsfrist in der Regel auf 14 Tage vor der allgemeinen Prüfungstagsatzung anzuordnen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40030117","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 75","id":"NOR40118456","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§75. (1) Ausfertigungen des Ediktes sind zuzustellen:
-- 1. jedem Konkursgläubiger, dessen Anschrift bekannt ist;
+§ 75. (1) Ausfertigungen des Ediktes sind zuzustellen:
+- 1. jedem Insolvenzgläubiger, dessen Anschrift bekannt ist;
 - 2. jedem im Unternehmen errichteten Organ der Belegschaft.
-- 3. auf die nach den zur Verfügung stehenden technischen Mitteln schnellste Art der Oesterreichischen Nationalbank, wenn der Konkurs vom Gerichtshof erster Instanz eröffnet wurde.
-(2) Ausfertigungen des Ediktes sind, wenn der Gemeinschuldner Unternehmer ist, der für ihn und der für seine Arbeitnehmer zuständigen gesetzlichen Interessenvertretung zuzustellen. Hat der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) bereits vorgelegt, so sind sie anzuschließen.
+- 3. auf die nach den zur Verfügung stehenden technischen Mitteln schnellste Art der Oesterreichischen Nationalbank, wenn das Insolvenzverfahren vom Gerichtshof erster Instanz eröffnet wurde.
+(2) Ausfertigungen des Ediktes sind, wenn der Schuldner Unternehmer ist, der für ihn und der für seine Arbeitnehmer zuständigen gesetzlichen Interessenvertretung zuzustellen. Hat der Schuldner das Vermögensverzeichnis und die Bilanz (§ 100) bereits vorgelegt, so sind sie anzuschließen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12040942","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 76","id":"NOR40118457","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anhörung der gesetzlichen Interessenvertretungen und des Landesarbeitsamts**
-§76. Die gesetzlichen Interessenvertretungen (§75 Abs.2) und das Bundesamt für Soziales und Behindertenwesen sowie die Landesgeschäftsstelle des Arbeitsmarktservice können sich innerhalb dreier Wochen über die im §81a Abs.1 bezeichneten Umstände äußern. Die Äußerungen sind dem Masseverwalter und dem Gläubigerausschuß zur Kenntnis zu bringen. Wenn die hiefür notwendigen Abschriften beigebracht werden, sind die Äußerungen auf Verlangen der Äußerungsberechtigten auch den Gläubigern zuzustellen.
+§ 76. Die gesetzlichen Interessenvertretungen (§ 75 Abs. 2) und das Bundesamt für Soziales und Behindertenwesen sowie die Landesgeschäftsstelle des Arbeitsmarktservice können sich innerhalb dreier Wochen über die im § 81a Abs. 1 bezeichneten Umstände äußern. Die Äußerungen sind dem Insolvenzverwalter und dem Gläubigerausschuß zur Kenntnis zu bringen. Wenn die hiefür notwendigen Abschriften beigebracht werden, sind die Äußerungen auf Verlangen der Äußerungsberechtigten auch den Gläubigern zuzustellen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12023318","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 77","id":"NOR40118458","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Anmerkung der Konkurseröffnung.**
-**§77.**
-Das Konkursgericht hat zu veranlassen, daß die Konkurseröffnung im öffentlichen Buche bei den Liegenschaften und Forderungen des Gemeinschuldners und erforderlichenfalls auch in den Schiffs- und Patentregistern sowie in den gegen den Gemeinschuldner aufgenommenen Pfändungsprotokollen unter Ersichtlichmachung des Tages der Konkurseröffnung angemerkt wird.
+**Anmerkung der Eröffnung des Insolvenzverfahrens.**
+**§ 77.**
+Das Insolvenzgericht hat zu veranlassen, daß die Eröffnung des Insolvenzverfahrens im öffentlichen Buche bei den Liegenschaften und Forderungen des Schuldners und erforderlichenfalls auch in den Schiffs- und Patentregistern sowie in den gegen den Schuldner aufgenommenen Pfändungsprotokollen unter Ersichtlichmachung des Tages der Eröffnung des Insolvenzverfahrens angemerkt wird.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR40059871","since":"2005-01-01","amended_by":"BGBl. I Nr. 152/2004"} -->
+<!-- {"label":"§ 77a","id":"NOR40117935","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Eintragungen und Löschungen im Firmenbuch**
-§ 77a. (1) Ist die Firma des Gemeinschuldners im Firmenbuch eingetragen, so hat das Konkursgericht folgende Eintragungen im Firmenbuch zu veranlassen:
-- 1. die Konkurseröffnung unter Angabe ihres Tages;
-- 2. die Aufhebung des Konkurses, sofern es sich nicht um den Fall des § 79 handelt;
-- 3. die Art der Überwachung der Ausgleichserfüllung;
+§ 77a. (1) Ist die Firma des Schuldners im Firmenbuch eingetragen, so hat das Insolvenzgericht folgende Eintragungen im Firmenbuch zu veranlassen:
+- 1. die Eröffnung des Konkurs- oder Sanierungsverfahrens unter Angabe, ob dem Schuldner die Eigenverwaltung zusteht, sowie die Änderung der Bezeichnung von Sanierungs- auf Konkursverfahren und die Entziehung der Eigenverwaltung, jeweils unter Angabe ihres Tages;
+- 2. die Aufhebung des Insolvenzverfahrens, sofern es sich nicht um den Fall des § 79 handelt;
+- 3. die Art der Überwachung der Erfüllung des Sanierungsplans;
 - 4. einstweilige Vorkehrungen nach § 73;
-- 5. den Namen des Masseverwalters, des besonderen Verwalters nach § 86 und des vertretungsbefugten oder ermächtigten Sachwalters nach § 157;
-- 6. die Ablehnung der Konkurseröffnung mangels hinreichenden Vermögens;
-- 7. die Zurückweisung des Antrags auf Eröffnung des Konkurses gemäß § 63.
-(2) Ändern sich die in Abs. 1 Z 3 bis 5 angeführten Tatsachen oder wird der Konkurs nach § 79 aufgehoben, so hat das Konkursgericht die Löschung dieser Eintragungen im Firmenbuch zu veranlassen. Nach Ablauf von fünf Jahren nach Aufhebung des Konkurses hat das Firmenbuchgericht sämtliche Eintragungen nach Abs. 1 Z 1 bis 5 auf Antrag des Schuldners zu löschen.
+- 5. den Namen des Sanierungs- oder Masseverwalters, des besonderen Verwalters nach § 86 und des Treuhänders;
+- 6. die Nichteröffnung eines Insolvenzverfahrens mangels kostendeckenden Vermögens;
+- 7. die Zurückweisung des Antrags auf Eröffnung des Insolvenzverfahrens gemäß § 63.
+(2) Ändern sich die in Abs. 1 Z 3 bis 5 angeführten Tatsachen oder wird das Insolvenzverfahren nach § 79 aufgehoben, so hat das Insolvenzgericht die Löschung dieser Eintragungen im Firmenbuch zu veranlassen. Nach Ablauf von fünf Jahren ab Aufhebung des Insolvenzverfahrens oder nach einem beschlussmäßigen Ausschluss der Einsicht in die Insolvenzdatei wegen Erfüllung des Sanierungsplans oder des Zahlungsplans hat das Firmenbuchgericht sämtliche Eintragungen nach Abs. 1 Z 1 bis 5 auf Antrag des Schuldners zu löschen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12036404","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 78","id":"NOR40117936","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Sicherungsmaßnahmen und Benachrichtigungen von der Konkurseröffnung**
-§78. (1) Zugleich mit der Konkurseröffnung hat das Konkursgericht alle Maßnahmen zu treffen, die zur Sicherung der Masse und zur Fortführung eines Unternehmens dienlich sind. Vor dessen Schließung hat es den Masseverwalter und den Gläubigerausschuß sowie, wenn es rechtzeitig möglich ist, den Gemeinschuldner und sonstige Auskunftspersonen (§173 Abs.5) zu vernehmen.
-(2) Das Gericht hat zugleich mit der Konkurseröffnung die Post- und Telegraphendienststellen, die Flugplätze, Bahnhöfe und Schiffsstationen, die nach Lage der Wohnung und der Betriebsstätte in Betracht kommen, von der Konkurseröffnung zu benachrichtigen. Solange es keinen gegenteiligen Beschluß faßt, haben diese Stellen dem Masseverwalter alle Sendungen auszuhändigen, die sonst dem Gemeinschuldner auszufolgen wären. Das gilt nicht für die mit der Post beförderten gerichtlichen oder sonstigen amtlichen Briefsendungen, sofern sie mit einem auf die Zulässigkeit der Zustellung trotz der Postsperre hinweisenden amtlichen Vermerk versehen sind.
-(3) Der Masseverwalter darf die ihm ausgehändigten Sendungen öffnen. Er hat gerichtliche und sonstige amtliche Schriftstücke, die die Masse nicht berühren, mit einem auf die Anhängigkeit des Konkursverfahrens hinweisenden Vermerk zurückzusenden. Ansonsten hat der Masseverwalter dem Gemeinschuldner Einsicht in die an diesen gerichteten Mitteilungen zu gewähren und ihm die Sendungen, die die Masse nicht berühren, unverzüglich auszufolgen.
-(4) Kreditinstitute und Verwahrungsanstalten, bei denen der Gemeinschuldner allein oder gemeinsam mit anderen ein Depot, ein Guthaben, ein Konto oder ein Schrankfach hat, sind von der Konkurseröffnung mit dem Auftrag zu benachrichtigen, Verfügungen hierüber nur mit Zustimmung des Gerichtes zu vollziehen.
-(5) Steht der Gemeinschuldner im öffentlichen Dienst, so ist dessen vorgesetzte Dienstbehörde von der Konkurseröffnung zu benachrichtigen.
+**Sicherungsmaßnahmen und Benachrichtigungen von der Eröffnung des Insolvenzverfahrens**
+§ 78. (1) Zugleich mit der Eröffnung des Insolvenzverfahrens hat das Insolvenzgericht alle Maßnahmen zu treffen, die zur Sicherung der Masse und zur Fortführung eines Unternehmens dienlich sind. Vor dessen Schließung hat es den Insolvenzverwalter und den Gläubigerausschuß sowie, wenn es rechtzeitig möglich ist, den Schuldner und sonstige Auskunftspersonen (§ 254 Abs. 5) zu vernehmen.
+(2) Das Gericht hat zugleich mit der Eröffnung des Insolvenzverfahrens die Post- und Telegraphendienststellen, die Flugplätze, Bahnhöfe und Schiffsstationen, die nach Lage der Wohnung und der Betriebsstätte in Betracht kommen, von der Eröffnung des Insolvenzverfahrens zu benachrichtigen. Solange es keinen gegenteiligen Beschluß faßt, haben diese Stellen dem Insolvenzverwalter alle Sendungen auszuhändigen, die sonst dem Schuldner auszufolgen wären. Das gilt nicht für die mit der Post beförderten gerichtlichen oder sonstigen amtlichen Briefsendungen, sofern sie mit einem auf die Zulässigkeit der Zustellung trotz der Postsperre hinweisenden amtlichen Vermerk versehen sind.
+(3) Der Insolvenzverwalter darf die ihm ausgehändigten Sendungen öffnen. Er hat gerichtliche und sonstige amtliche Schriftstücke, die die Masse nicht berühren, mit einem auf die Anhängigkeit des Insolvenzverfahrens hinweisenden Vermerk zurückzusenden. Ansonsten hat der Insolvenzverwalter dem Schuldner Einsicht in die an diesen gerichteten Mitteilungen zu gewähren und ihm die Sendungen, die die Masse nicht berühren, unverzüglich auszufolgen.
+(4) Kreditinstitute und Verwahrungsanstalten, bei denen der Schuldner allein oder gemeinsam mit anderen ein Depot, ein Guthaben, ein Konto oder ein Schrankfach hat, sind von der Eröffnung des Insolvenzverfahrens mit dem Auftrag zu benachrichtigen, Verfügungen hierüber nur mit Zustimmung des Gerichtes zu vollziehen.
+(5) Steht der Schuldner im öffentlichen Dienst, so ist dessen vorgesetzte Dienstbehörde von der Eröffnung des Insolvenzverfahrens zu benachrichtigen.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40030118","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 78a","id":"NOR40118459","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Verständigung der Arbeitnehmer**
-§78a. Der Masseverwalter hat die Arbeitnehmer des Gemeinschuldners unverzüglich von der Konkurseröffnung zu verständigen, wenn sie nicht bereits vom Konkursgericht verständigt worden sind oder die Konkurseröffnung nicht allgemein bekannt ist.
+§ 78a. Der Insolvenzverwalter hat die Arbeitnehmer des Schuldners unverzüglich von der Eröffnung des Insolvenzverfahrens zu verständigen, wenn sie nicht bereits vom Insolvenzgericht verständigt worden sind oder die Eröffnung des Insolvenzverfahrens nicht allgemein bekannt ist.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40030119","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 79","id":"NOR40118460","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Bekanntmachung der Aufhebung des Konkurses**
-§79. (1) Ist der Beschluss, mit dem der Konkurs eröffnet worden ist, auf Grund eines Rekurses rechtskräftig abgeändert worden, so ist dies in derselben Weise öffentlich bekannt zu machen, wie die Eröffnung des Konkurses.
-(2) Die Beendigung der Wirkungen der Konkurseröffnung ist den Behörden und Stellen mitzuteilen, die gemäß §§75 und 78 von der Konkurseröffnung benachrichtigt worden sind.
-(3) Gleichzeitig ist zu veranlassen, daß die gemäß §77 vollzogenen Anmerkungen der Konkurseröffnung und die Eintragung in die Insolvenzdatei gelöscht und alle die freie Verfügung des Gemeinschuldners beschränkenden Maßnahmen aufgehoben werden.
+**Bekanntmachung der Aufhebung des Insolvenzverfahrens**
+§ 79. (1) Ist der Beschluss, mit dem das Insolvenzverfahren eröffnet worden ist, auf Grund eines Rekurses rechtskräftig abgeändert worden, so ist dies in derselben Weise öffentlich bekannt zu machen, wie die Eröffnung des Insolvenzverfahrens.
+(2) Die Beendigung der Wirkungen der Eröffnung des Insolvenzverfahrens ist den Behörden und Stellen mitzuteilen, die gemäß §§ 75 und 78 von der Eröffnung des Insolvenzverfahrens benachrichtigt worden sind.
+(3) Gleichzeitig ist zu veranlassen, daß die gemäß § 77 vollzogenen Anmerkungen der Eröffnung des Insolvenzverfahrens und die Eintragung in die Insolvenzdatei gelöscht und alle die freie Verfügung des Schuldners beschränkenden Maßnahmen aufgehoben werden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40030121","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 80","id":"NOR40117937","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Dritter Abschnitt.**
-**Organe des Konkursverfahrens.**
-**Masseverwalter**
-§80. (1) Das Konkursgericht hat bei der Eröffnung des Verfahrens von Amts wegen einen Masseverwalter zu bestellen. Lehnt der Bestellte die Übernahme der Tätigkeit ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Gericht von Amts wegen eine andere Person zum Masseverwalter zu bestellen; die Bestellung eines anderen Masseverwalters ist öffentlich bekanntzumachen.
-(2) Zum Masseverwalter ist eine unbescholtene, verlässliche und geschäftskundige Person zu bestellen, die Kenntnisse im Konkurs- und Ausgleichswesen hat.
-(3) Die in Aussicht genommene Person muss in Konkursverfahren, die Unternehmen betreffen, ausreichende Fachkenntnisse des Wirtschaftsrechts oder der Betriebswirtschaft haben oder eine erfahrene Persönlichkeit des Wirtschaftslebens sein. Wenn der Konkurs ein Unternehmen betrifft, das im Hinblick auf seine Größe, seinen Standort, seine wirtschaftlichen Verflechtungen oder aus anderen gleich wichtigen Gründen von wirtschaftlicher Bedeutung ist, ist eine im Konkurs- und Ausgleichswesen besonders erfahrene Person heranzuziehen. Erforderliche Anfragen des Gerichts über diese Eigenschaften sind von den Behörden und den zuständigen gesetzlichen Interessenvertretungen umgehend zu beantworten.
-(4) Der Masseverwalter erhält eine Bestellungsurkunde.
-(5) Zum Masseverwalter kann auch eine juristische Person bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei Ausübung der Masseverwaltung vertritt.
+**Organe des Insolvenzverfahrens.**
+**Insolvenzverwalter**
+§ 80. (1) Das Insolvenzgericht hat bei der Eröffnung des Verfahrens von Amts wegen einen Insolvenzverwalter zu bestellen. Lehnt der Bestellte die Übernahme der Tätigkeit ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Gericht von Amts wegen eine andere Person zum Insolvenzverwalter zu bestellen; die Bestellung eines anderen Insolvenzverwalters ist öffentlich bekanntzumachen.
+(2) Zum Insolvenzverwalter ist eine unbescholtene, verlässliche und geschäftskundige Person zu bestellen, die Kenntnisse im Insolvenzwesen hat.
+(3) Die in Aussicht genommene Person muss in Insolvenzverfahren, die Unternehmen betreffen, ausreichende Fachkenntnisse des Wirtschaftsrechts oder der Betriebswirtschaft haben oder eine erfahrene Persönlichkeit des Wirtschaftslebens sein. Wenn das Insolvenzverfahren ein Unternehmen betrifft, das im Hinblick auf seine Größe, seinen Standort, seine wirtschaftlichen Verflechtungen oder aus anderen gleich wichtigen Gründen von wirtschaftlicher Bedeutung ist, ist eine im Insolvenzwesen besonders erfahrene Person heranzuziehen. Erforderliche Anfragen des Gerichts über diese Eigenschaften sind von den Behörden und den zuständigen gesetzlichen Interessenvertretungen umgehend zu beantworten.
+(4) Der Insolvenzverwalter erhält eine Bestellungsurkunde.
+(5) Zum Insolvenzverwalter kann auch eine juristische Person bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei Ausübung der Insolvenzverwaltung vertritt.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR40030123","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 80a","id":"NOR40118461","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Auswahl des Masseverwalters**
-§80a. (1) Das Konkursgericht hat eine für den jeweiligen Einzelfall geeignete Person auszuwählen, die eine zügige Durchführung des Konkursverfahrens gewährleistet. Dabei hat das Gericht insbesondere das Vorhandensein einer hinreichenden Kanzleiorganisation und einer zeitgemäßen technischen Ausstattung sowie die Belastung mit anhängigen Insolvenzverfahren zu berücksichtigen.
+**Auswahl des Insolvenzverwalters**
+§ 80a. (1) Das Insolvenzgericht hat eine für den jeweiligen Einzelfall geeignete Person auszuwählen, die eine zügige Durchführung des Insolvenzverfahrens gewährleistet. Dabei hat das Gericht insbesondere das Vorhandensein einer hinreichenden Kanzleiorganisation und einer zeitgemäßen technischen Ausstattung sowie die Belastung mit anhängigen Insolvenzverfahren zu berücksichtigen.
 (2) Bei der Auswahl hat das Gericht weiters zu berücksichtigen:
 - 1. allfällige besondere Kenntnisse, insbesondere der Betriebswirtschaft sowie des Insolvenz-, Steuer- und Arbeitsrechts,
-- 2. die bisherige Tätigkeit der in Aussicht genommenen Person als Masseverwalter und
+- 2. die bisherige Tätigkeit der in Aussicht genommenen Person als Insolvenzverwalter und
 - 3. deren Berufserfahrung.
-(3) Erfüllt keine der in die Insolvenzverwalterliste aufgenommenen Personen diese Anforderungen oder ist keine bereit, die Masseverwaltung zu übernehmen, oder ist eine besser geeignete, zur Übernahme bereite Person nicht in die Liste eingetragen, so kann das Konkursgericht eine nicht in die Insolvenzverwalterliste eingetragene Person auswählen.
+(3) Erfüllt keine der in die Insolvenzverwalterliste aufgenommenen Personen diese Anforderungen oder ist keine bereit, die Insolvenzverwaltung zu übernehmen, oder ist eine besser geeignete, zur Übernahme bereite Person nicht in die Liste eingetragen, so kann das Insolvenzgericht eine nicht in die Insolvenzverwalterliste eingetragene Person auswählen.
 
 ## § 80b
-<!-- {"label":"§ 80b","id":"NOR40030125","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 80b","id":"NOR40118462","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Unabhängigkeit des Masseverwalters**
-§80b. (1) Der Masseverwalter muss vom Gemeinschuldner und von den Gläubigern unabhängig sein. Er darf kein naher Angehöriger (§32) und kein Konkurrent des Gemeinschuldners sein und auch nicht in einem vorangegangenen Reorganisationsverfahren Reorganisationsprüfer gewesen sein.
-(2) Der Masseverwalter hat Umstände, die geeignet sind, seine Unabhängigkeit in Zweifel zu ziehen, unverzüglich dem Gericht anzuzeigen. Er hat dem Konkursgericht jedenfalls bekannt zu geben, dass er
-- 1. den Gemeinschuldner, dessen nahe Angehörige (§32) oder organschaftliche Vertreter vertritt oder berät oder dies innerhalb von fünf Jahren vor Konkurseröffnung getan hat,
-- 2. einen Gläubiger des Gemeinschuldners vertritt oder berät oder einen Gläubiger gegen den Gemeinschuldner innerhalb von drei Jahren vor Konkurseröffnung vertreten oder beraten hat oder
+**Unabhängigkeit des Insolvenzverwalters**
+§ 80b. (1) Der Insolvenzverwalter muss vom Schuldner und von den Gläubigern unabhängig sein. Er darf kein naher Angehöriger (§ 32) und kein Konkurrent des Schuldners sein und auch nicht in einem vorangegangenen Reorganisationsverfahren Reorganisationsprüfer gewesen sein.
+(2) Der Insolvenzverwalter hat Umstände, die geeignet sind, seine Unabhängigkeit in Zweifel zu ziehen, unverzüglich dem Gericht anzuzeigen. Er hat dem Insolvenzgericht jedenfalls bekannt zu geben, dass er
+- 1. den Schuldner, dessen nahe Angehörige (§ 32) oder organschaftliche Vertreter vertritt oder berät oder dies innerhalb von fünf Jahren vor Eröffnung des Insolvenzverfahrens getan hat,
+- 2. einen Gläubiger des Schuldners vertritt oder berät oder einen Gläubiger gegen den Schuldner innerhalb von drei Jahren vor Eröffnung des Insolvenzverfahrens vertreten oder beraten hat oder
 - 3. einen unmittelbaren Konkurrenten oder vom Verfahren wesentlich Betroffenen vertritt oder berät.
-(3) Ist der Masseverwalter eine juristische Person, so hat diese das Vorliegen einer Vertretung oder Beratung nach Abs.2 Z1 bis 3 auch hinsichtlich der Gesellschafter, der zur Vertretung nach außen berufenen sowie der maßgeblich an dieser juristischen Person beteiligten Personen dem Konkursgericht bekannt zu geben.
-(4) Die vom Masseverwalter bekannt gegebenen Umstände sind in der ersten Gläubigerversammlung zu erörtern; bei späterer Bekanntgabe in einer zu diesem Zweck vom Gericht einberufenen Gläubigerversammlung.
+(3) Ist der Insolvenzverwalter eine juristische Person, so hat diese das Vorliegen einer Vertretung oder Beratung nach Abs. 2 Z 1 bis 3 auch hinsichtlich der Gesellschafter, der zur Vertretung nach außen berufenen sowie der maßgeblich an dieser juristischen Person beteiligten Personen dem Insolvenzgericht bekannt zu geben.
+(4) Die vom Insolvenzverwalter bekannt gegebenen Umstände sind in der ersten Gläubigerversammlung zu erörtern; bei späterer Bekanntgabe in einer zu diesem Zweck vom Gericht einberufenen Gläubigerversammlung.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12039498","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 81","id":"NOR40118463","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Pflichten und Verantwortlichkeit des Masseverwalters.**
-**§81.**
-(1) Der Masseverwalter hat die durch den Gegenstand seiner Geschäftsführung gebotene Sorgfalt (§1299 ABGB) anzuwenden und über seine Verwaltung genaue Rechnung zu legen.
+**Pflichten und Verantwortlichkeit des Insolvenzverwalters.**
+**§ 81.**
+(1) Der Insolvenzverwalter hat die durch den Gegenstand seiner Geschäftsführung gebotene Sorgfalt (§ 1299 ABGB) anzuwenden und über seine Verwaltung genaue Rechnung zu legen.
 (2) Gegenüber den Sonderinteressen einzelner Beteiligter hat er die gemeinsamen Interessen zu wahren.
-(3) Der Masseverwalter ist allen Beteiligten für Vermögensnachteile, die er ihnen durch pflichtwidrige Führung seines Amtes verursacht, verantwortlich.
-(4) Der Masseverwalter hat die ihm zugewiesenen Tätigkeiten selbst auszuüben. Für einzelne Tätigkeiten, insbesondere die Prüfung der Bücher, die Schätzung des Anlage- und Umlaufvermögens und die vorausschauende Beurteilung der Erfolgsaussichten einer Unternehmensfortführung kann er Dritte mit Zustimmung des Gerichtes heranziehen. Diese darf nur erteilt werden, wenn die betreffende Tätigkeit besondere Schwierigkeiten bietet, der zu Betrauende zur Erfüllung der Aufgabe geeignet und verläßlich ist und eine wesentliche Schmälerung der Masse nicht zu gewärtigen ist. Unter diesen Voraussetzungen kann das Gericht auch von Amts wegen oder auf Antrag des Masseverwalters oder des Gläubigerausschusses die Prüfung durch Sachverständige anordnen. Gegen diesen Beschluß ist kein Rechtsmittel zulässig.
+(3) Der Insolvenzverwalter ist allen Beteiligten für Vermögensnachteile, die er ihnen durch pflichtwidrige Führung seines Amtes verursacht, verantwortlich.
+(4) Der Insolvenzverwalter hat die ihm zugewiesenen Tätigkeiten selbst auszuüben. Für einzelne Tätigkeiten, insbesondere die Prüfung der Bücher, die Schätzung des Anlage- und Umlaufvermögens und die vorausschauende Beurteilung der Erfolgsaussichten einer Unternehmensfortführung kann er Dritte mit Zustimmung des Gerichtes heranziehen. Diese darf nur erteilt werden, wenn die betreffende Tätigkeit besondere Schwierigkeiten bietet, der zu Betrauende zur Erfüllung der Aufgabe geeignet und verläßlich ist und eine wesentliche Schmälerung der Masse nicht zu gewärtigen ist. Unter diesen Voraussetzungen kann das Gericht auch von Amts wegen oder auf Antrag des Insolvenzverwalters oder des Gläubigerausschusses die Prüfung durch Sachverständige anordnen. Gegen diesen Beschluß ist kein Rechtsmittel zulässig.
 
 ## § 81a
-<!-- {"label":"§ 81a","id":"NOR12039499","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 81a","id":"NOR40117938","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Tätigkeit des Masseverwalters**
-§81a. (1) Der Masseverwalter hat sich unverzüglich genaue Kenntnis zu verschaffen über
+**Tätigkeit des Insolvenzverwalters**
+§ 81a. (1) Der Insolvenzverwalter hat sich unverzüglich genaue Kenntnis zu verschaffen über
 - 1. die wirtschaftliche Lage,
 - 2. die bisherige Geschäftsführung,
 - 3. die Ursachen des Vermögensverfalls,
@@ -903,305 +939,310 @@ Das Konkursgericht hat zu veranlassen, daß die Konkurseröffnung im öffentlich
 - 5. das Vorliegen von Haftungserklärungen Dritter und
 - 6. alle für die Entschließung der Gläubiger wichtigen Umstände.
 (2) Er hat ferner unverzüglich den Stand der Masse zu ermitteln, für die Einbringung und Sicherstellung der Aktiven sowie für die Feststellung der Schulden, insbesondere durch Prüfung der angemeldeten Ansprüche, zu sorgen und Rechtsstreitigkeiten, die die Masse ganz oder teilweise betreffen, zu führen.
-(3) Der Masseverwalter hat unverzüglich zu prüfen, ob das Unternehmen fortgeführt oder wieder eröffnet werden kann. Er hat spätestens bis zur Berichtstagsatzung zu prüfen, ob
-- 1. eine befristete Fortführung oder eine Fortführung auf einstweilen unbestimmte Zeit möglich ist und
-- 2. ob ein Zwangsausgleich dem gemeinsamen Interesse der Konkursgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird.
+(3) Der Insolvenzverwalter hat unverzüglich zu prüfen, ob das Unternehmen fortgeführt oder wieder eröffnet werden kann. Er hat spätestens bis zur Berichtstagsatzung zu prüfen, ob
+- 1. eine Fortführung möglich ist und
+- 2. ob ein Sanierungsplan dem gemeinsamen Interesse der Insolvenzgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40021806","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 82","id":"NOR40117939","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Entlohnung des Masseverwalters**
-§82. (1) Der Masseverwalter hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Die Entlohnung beträgt in der Regel
-von den ersten 22000Euro der Bemessungsgrundlage .......... 20%,
-von dem Mehrbetrag bis zu 100000Euro .............................. 15%,
-von dem Mehrbetrag bis zu 500000Euro .............................. 10%,
-von dem Mehrbetrag bis zu 1000000Euro ............................ 8%,
-von dem Mehrbetrag bis zu 2000000Euro ............................ 6%,
-von dem Mehrbetrag bis zu 3000000Euro ............................ 4%,
-von dem Mehrbetrag bis zu 6000000Euro ............................ 2%,
-und von dem darüber hinausgehenden Betrag .......................... 1%,
-mindestens jedoch 2000 Euro.
-(2) Bemessungsgrundlage nach Abs.1 ist der bei der Verwertung erzielte Bruttoerlös, um dessen Einbringlichmachung sich der Masseverwalter verdient gemacht hat, einschließlich der bei Verwertung von Sondermassen der Konkursmasse zufließenden Beträge und unter Abzug der Beträge, die aus der Masse an den Masseverwalter oder an Dritte (§81 Abs.4) geleistet wurden.
-(3) Für die Fortführung des Unternehmens gebührt dem Masseverwalter ab Vorlage des Kostenvoranschlags eine besondere Entlohnung, die den vom Masseverwalter nach §125a angesprochenen Betrag nicht um mehr als 15% überschreiten darf.
-(4) Der Masseverwalter kann den Ersatz von Auslagen, die ihm dadurch erwachsen sind, daß er Dritte (§81 Abs.4) heranzieht, nur verlangen, wenn das Gericht zugestimmt hat.
+**Entlohnung des Insolvenzverwalters**
+§ 82. (1) Der Insolvenzverwalter hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Die Entlohnung beträgt in der Regel
+- von den ersten 22 000 Euro der Bemessungsgrundlage 20%,
+- von dem Mehrbetrag bis zu 100 000 Euro 15%,
+- von dem Mehrbetrag bis zu 500 000 Euro 10%,
+- von dem Mehrbetrag bis zu 1 000 000 Euro 8%,
+- von dem Mehrbetrag bis zu 2 000 000 Euro 6%,
+- von dem Mehrbetrag bis zu 3 000 000 Euro 4%,
+- von dem Mehrbetrag bis zu 6 000 000 Euro 2%,
+- und von dem darüber hinausgehenden Betrag 1%,
+mindestens jedoch 2 000 Euro.
+(2) Bemessungsgrundlage nach Abs. 1 ist der bei der Verwertung erzielte Bruttoerlös, um dessen Einbringlichmachung sich der Insolvenzverwalter verdient gemacht hat, einschließlich der bei Verwertung von Sondermassen der Insolvenzmasse zufließenden Beträge und unter Abzug der Beträge, die aus der Masse an den Insolvenzverwalter oder an Dritte (§ 81 Abs. 4) geleistet wurden.
+(3) Für die Fortführung des Unternehmens gebührt dem Insolvenzverwalter bei Vorlage des Kostenvoranschlags längstens innerhalb eines Monats ab Eröffnung des Insolvenzverfahrens, sonst ab Vorlage eine besondere Entlohnung, die den vom Insolvenzverwalter nach § 125a angesprochenen Betrag nicht um mehr als 15% überschreiten darf.
+(4) Der Insolvenzverwalter kann den Ersatz von Auslagen, die ihm dadurch erwachsen sind, daß er Dritte (§ 81 Abs. 4) heranzieht, nur verlangen, wenn das Gericht zugestimmt hat.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR40021807","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 82a","id":"NOR40118464","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Entlohnung bei Zwangsausgleich**
-§ 82a. (1) Bei Annahme eines Zwangsausgleichs beträgt die Entlohnung des Masseverwalters in der Regel
-von den ersten 50 000 Euro des zur Befriedigung der Konkursgläubiger erforderlichen Betrags ..... 4%,
-von dem Mehrbetrag bis zu 500 000 Euro .......................................................................................... 3%,
-von dem Mehrbetrag bis zu 1 500 000 Euro ....................................................................................... 2%,
-und von dem darüber hinausgehenden Betrag .................................................................................... 1%,
+**Entlohnung bei Sanierungsplan**
+§ 82a. (1) Bei Annahme eines Sanierungsplans beträgt die Entlohnung des Insolvenzverwalters in der Regel
+| von den ersten 50 000 Euro des zur Befriedigung der Insolvenzgläubiger erforderlichen Betrags | 4%, |
+| von dem Mehrbetrag bis zu 500 000 Euro | 3%, |
+| von dem Mehrbetrag bis zu 1 500 000 Euro | 2%, |
+| und von dem darüber hinausgehenden Betrag | 1%, |
 mindestens jedoch 2 000 Euro.
-(2) Wurden auch Erlöse im Sinn des § 82 erzielt, so gebührt dem Masseverwalter auch eine Entlohnung nach § 82. Die Mindestentlohnung nach § 82 Abs. 1 steht ihm jedoch nicht zu.
+(2) Wurden auch Erlöse im Sinn des § 82 erzielt, so gebührt dem Insolvenzverwalter auch eine Entlohnung nach § 82. Die Mindestentlohnung nach § 82 Abs. 1 steht ihm jedoch nicht zu.
 
 ## § 82b
-<!-- {"label":"§ 82b","id":"NOR12040946","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 82b","id":"NOR40118465","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Erhöhung der Entlohnung**
-§82b. Die Regelentlohnung nach §§82 und 82a erhöht sich, soweit dies unter Berücksichtigung außergewöhnlicher Umstände geboten ist, und zwar insbesondere im Hinblick auf
+§ 82b. Die Regelentlohnung nach §§ 82 und 82a erhöht sich, soweit dies unter Berücksichtigung außergewöhnlicher Umstände geboten ist, und zwar insbesondere im Hinblick auf
 - 1. die Größe und Schwierigkeit des Verfahrens,
 - 2. den mit der Bearbeitung der Arbeitsverhältnisse verbundenen besonderen Aufwand,
 - 3. den mit der Prüfung der Aus- und Absonderungsrechte verbundenen besonderen Aufwand oder
-- 4. den für die Konkursgläubiger erzielten besonderen Erfolg.
+- 4. den für die Insolvenzgläubiger erzielten besonderen Erfolg.
 
 ## § 82c
-<!-- {"label":"§ 82c","id":"NOR12040947","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 82c","id":"NOR40118466","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Verminderung der Entlohnung**
-§82c. Die Regelentlohnung nach §§82 und 82a vermindert sich, soweit dies unter Berücksichtigung außergewöhnlicher Umstände geboten ist, und zwar insbesondere im Hinblick auf
+§ 82c. Die Regelentlohnung nach §§ 82 und 82a vermindert sich, soweit dies unter Berücksichtigung außergewöhnlicher Umstände geboten ist, und zwar insbesondere im Hinblick auf
 - 1. die Einfachheit des Verfahrens,
 - 2. die geringe Anzahl der Arbeitnehmer,
-- 3. die Tatsache, daß der Masseverwalter auf bestehende Strukturen des gemeinschuldnerischen Unternehmens zurückgreifen konnte oder
-- 4. die Tatsache, daß der erzielte Erfolg nicht auf die Tätigkeit des Masseverwalters zurückzuführen war, sondern auf Leistungen des Gemeinschuldners oder Dritter.
+- 3. die Tatsache, daß der Insolvenzverwalter auf bestehende Strukturen des gemeinschuldnerischen Unternehmens zurückgreifen konnte oder
+- 4. die Tatsache, daß der erzielte Erfolg nicht auf die Tätigkeit des Insolvenzverwalters zurückzuführen war, sondern auf Leistungen des Schuldners oder Dritter.
 
 ## § 82d
-<!-- {"label":"§ 82d","id":"NOR40021808","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 82d","id":"NOR40118467","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Entlohnung bei Verwertung einer Sondermasse**
-§82d. Für die besondere Verwaltung, Verwertung und Verteilung einer Sondermasse gebührt dem Masseverwalter eine besondere Entlohnung. Sie beträgt in der Regel
-- 1. bei gerichtlicher Veräußerung von den ersten 250000Euro des bei der Verwertung der Sondermasse erzielten, nicht in die gemeinschaftliche Konkursmasse fließenden Erlöses ...... 3%,
-von dem Mehrbetrag bis zu 1000000Euro ............................................................................. 2%,
-und von dem darüber hinausgehenden Betrag ........................................................................... 1%;
-- 2. bei anderer Verwertungsart von den ersten 250000Euro des bei der Verwertung der Sondermasse erzielten, nicht in die gemeinschaftliche Konkursmasse fließenden Erlöses ..… 4%,
-von dem Mehrbetrag bis zu 1000000Euro ......................................................................... 2,75%,
-und von dem darüber hinausgehenden Betrag ........................................................................ 1,5%.
-§§82b und 82c gelten sinngemäß.
+§ 82d. Für die besondere Verwaltung, Verwertung und Verteilung einer Sondermasse gebührt dem Insolvenzverwalter eine besondere Entlohnung. Sie beträgt in der Regel
+| 1. | bei gerichtlicher Veräußerung von den ersten 250 000 Euro des bei der Verwertung der Sondermasse erzielten, nicht in die gemeinschaftliche Insolvenzmasse fließenden Erlöses ....................................................................... | 3%, |
+| von dem Mehrbetrag bis zu 1 000 000 Euro ......................................................... | 2%, |
+| und von dem darüber hinausgehenden Betrag ...................................................... | 1%; |
+| 2. | bei anderer Verwertungsart von den ersten 250 000 Euro des bei der Verwertung der Sondermasse erzielten, nicht in die gemeinschaftliche Insolvenzmasse fließenden Erlöses ……………………………………………... | 4%, |
+| von dem Mehrbetrag bis zu 1 000 000 Euro ......................................................... | 2,75%, |
+| und von dem darüber hinausgehenden Betrag ...................................................... | 1,5%. |
+§§ 82b und 82c gelten sinngemäß.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40030127","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 83","id":"NOR40118468","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Befugnisse des Masseverwalters.**
-**§83.**
-(1) Im Verhältnis zu Dritten ist der Masseverwalter, außer in den Fällen des §117, kraft seiner Bestellung befugt, alle Rechtsgeschäfte und Rechtshandlungen vorzunehmen, welche die Erfüllung der Obliegenheiten seines Amtes mit sich bringt, insoweit nicht das Konkursgericht im einzelnen Fall eine Beschränkung der Befugnisse des Masseverwalters verfügt und dem Dritten bekannt gegeben hat.
-(2) Bedarf der Masseverwalter eines besonderen Ausweises zur Vornahme eines Geschäftes oder einer Rechtshandlung, so ist ihm vom Konkursgericht von Fall zu Fall eine Ermächtigungsurkunde auszufertigen.
+**Befugnisse des Insolvenzverwalters.**
+**§ 83.**
+(1) Im Verhältnis zu Dritten ist der Insolvenzverwalter, außer in den Fällen des § 117, kraft seiner Bestellung befugt, alle Rechtsgeschäfte und Rechtshandlungen vorzunehmen, welche die Erfüllung der Obliegenheiten seines Amtes mit sich bringt, insoweit nicht das Insolvenzgericht im einzelnen Fall eine Beschränkung der Befugnisse des Insolvenzverwalters verfügt und dem Dritten bekannt gegeben hat.
+(2) Bedarf der Insolvenzverwalter eines besonderen Ausweises zur Vornahme eines Geschäftes oder einer Rechtshandlung, so ist ihm vom Insolvenzgericht von Fall zu Fall eine Ermächtigungsurkunde auszufertigen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12023326","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 84","id":"NOR40118469","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Überwachung des Masseverwalters**
-§84. (1) Das Konkursgericht hat die Tätigkeit des Masseverwalters zu überwachen. Es kann ihm schriftlich oder mündlich Weisungen erteilen, Berichte und Aufklärungen einholen, Rechnungen oder sonstige Schriftstücke einsehen und die erforderlichen Erhebungen vornehmen. Das Gericht kann anordnen, daß der Masseverwalter über bestimmte Fragen Weisungen des Gläubigerausschusses einholt.
-(2) Kommt der Masseverwalter seinen Obliegenheiten nicht oder nicht rechtzeitig nach, so kann ihn das Gericht zur pünktlichen Erfüllung seiner Pflichten durch Geldstrafen anhalten und in dringenden Fällen auf seine Kosten und Gefahr zur Besorgung einzelner Geschäfte einen besonderen Verwalter bestellen.
-(3) Über Beschwerden eines Gläubigers, eines Mitglieds des Gläubigerausschusses oder des Gemeinschuldners gegen einzelne Maßnahmen oder das Verhalten des Masseverwalters entscheidet das Konkursgericht. Gegen dessen Entscheidung ist kein Rechtsmittel zulässig.
+**Überwachung des Insolvenzverwalters**
+§ 84. (1) Das Insolvenzgericht hat die Tätigkeit des Insolvenzverwalters zu überwachen. Es kann ihm schriftlich oder mündlich Weisungen erteilen, Berichte und Aufklärungen einholen, Rechnungen oder sonstige Schriftstücke einsehen und die erforderlichen Erhebungen vornehmen. Das Gericht kann anordnen, daß der Insolvenzverwalter über bestimmte Fragen Weisungen des Gläubigerausschusses einholt.
+(2) Kommt der Insolvenzverwalter seinen Obliegenheiten nicht oder nicht rechtzeitig nach, so kann ihn das Gericht zur pünktlichen Erfüllung seiner Pflichten durch Geldstrafen anhalten und in dringenden Fällen auf seine Kosten und Gefahr zur Besorgung einzelner Geschäfte einen besonderen Verwalter bestellen.
+(3) Über Beschwerden eines Gläubigers, eines Mitglieds des Gläubigerausschusses oder des Schuldners gegen einzelne Maßnahmen oder das Verhalten des Insolvenzverwalters entscheidet das Insolvenzgericht. Gegen dessen Entscheidung ist kein Rechtsmittel zulässig.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12023327","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 85","id":"NOR40118470","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Stellvertreter des Masseverwalters.**
-**§85.**
-Aus Zweckmäßigkeitsgründen kann ein Stellvertreter des Masseverwalters bestellt werden, der ihn im Falle der Verhinderung zu vertreten hat. Auf den Stellvertreter sind die für den Masseverwalter geltenden Bestimmungen anzuwenden.
+**Stellvertreter des Insolvenzverwalters.**
+**§ 85.**
+Aus Zweckmäßigkeitsgründen kann ein Stellvertreter des Insolvenzverwalters bestellt werden, der ihn im Falle der Verhinderung zu vertreten hat. Auf den Stellvertreter sind die für den Insolvenzverwalter geltenden Bestimmungen anzuwenden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40030142","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 86","id":"NOR40118471","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Besondere Verwalter.**
-**§86.**
-(1) Das Konkursgericht kann dem Masseverwalter besondere Verwalter beigeben, wenn
+**§ 86.**
+(1) Das Insolvenzgericht kann dem Insolvenzverwalter besondere Verwalter beigeben, wenn
 - 1. es der Umfang des Geschäfts erfordert,
   - a) für bestimmte Zweige der Verwaltung, insbesondere für die Verwaltung von unbeweglichem Vermögen,
   - b) für einzelne Tätigkeiten, insbesondere für solche, die besonderer Kenntnisse oder Fähigkeiten bedürfen,
-- 2. dem Masseverwalter die Unabhängigkeit gegenüber einem Gläubiger (§80b Abs.2 Z2) fehlt.
-Die Rechte und Pflichten solcher Verwalter richten sich innerhalb ihres Geschäftskreises nach den für den Masseverwalter geltenden Bestimmungen.
-(2) Ist jedoch schon vor der Konkurseröffnung die Zwangsverwaltung erwirkt worden, so ist der Zwangsverwalter, wenn nicht überwiegende Gründe die Bestellung einer anderen Person notwendig machen, zum besonderen Verwalter zu bestellen.
-(3) Haben Absonderungsgläubiger die Zwangsverwaltung erst nach der Konkurseröffnung erwirkt, so ist dem schon bestellten besonderen Verwalter in der Regel auch das Amt des Zwangsverwalters zu übertragen.
+- 2. dem Insolvenzverwalter die Unabhängigkeit gegenüber einem Gläubiger (§ 80b Abs. 2 Z 2) fehlt.
+Die Rechte und Pflichten solcher Verwalter richten sich innerhalb ihres Geschäftskreises nach den für den Insolvenzverwalter geltenden Bestimmungen.
+(2) Ist jedoch schon vor der Eröffnung des Insolvenzverfahrens die Zwangsverwaltung erwirkt worden, so ist der Zwangsverwalter, wenn nicht überwiegende Gründe die Bestellung einer anderen Person notwendig machen, zum besonderen Verwalter zu bestellen.
+(3) Haben Absonderungsgläubiger die Zwangsverwaltung erst nach der Eröffnung des Insolvenzverfahrens erwirkt, so ist dem schon bestellten besonderen Verwalter in der Regel auch das Amt des Zwangsverwalters zu übertragen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40030157","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 87","id":"NOR40118472","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Enthebung des Masseverwalters**
-§87. (1) Das Konkursgericht kann den Masseverwalter aus wichtigen Gründen von Amts wegen oder auf Antrag entheben.
-(2) Ein Enthebungsantrag kann jederzeit vom Gemeinschuldner oder von jedem Mitglied des Gläubigerausschusses gestellt werden. Die erste und jede spätere zur Verhandlung dieses Gegenstands einberufene Gläubigerversammlung (§91 Abs.1) können die Enthebung beantragen. Der Enthebungsantrag ist zu begründen.
-(3) Vor der Entscheidung hat das Gericht die Mitglieder des Gläubigerausschusses, und, wenn tunlich, den Masseverwalter zu vernehmen.
+**Enthebung des Insolvenzverwalters**
+§ 87. (1) Das Insolvenzgericht kann den Insolvenzverwalter aus wichtigen Gründen von Amts wegen oder auf Antrag entheben.
+(2) Ein Enthebungsantrag kann jederzeit vom Schuldner oder von jedem Mitglied des Gläubigerausschusses gestellt werden. Die erste und jede spätere zur Verhandlung dieses Gegenstands einberufene Gläubigerversammlung (§ 91 Abs. 1) können die Enthebung beantragen. Der Enthebungsantrag ist zu begründen.
+(3) Vor der Entscheidung hat das Gericht die Mitglieder des Gläubigerausschusses, und, wenn tunlich, den Insolvenzverwalter zu vernehmen.
 
 ## § 87a
-<!-- {"label":"§ 87a","id":"NOR12040949","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 87a","id":"NOR40118473","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Belohnung der bevorrechteten Gläubigerschutzverbände**
-§87a. (1) Die bevorrechteten Gläubigerschutzverbände haben für ihre Tätigkeit zur Unterstützung des Gerichts sowie für die Vorbereitung eines Zwangsausgleichs bzw. für die Ermittlung und Sicherung des Vermögens zum Vorteil aller Gläubiger einen Anspruch auf Belohnung zuzüglich Umsatzsteuer. Diese beträgt für alle am Verfahren teilnehmenden bevorrechteten Gläubigerschutzverbände gemeinsam in der Regel
-- 1. 10% der dem Masseverwalter nach §§82 bis 82c zugesprochenen Nettoentlohnung, wenn es zu einer Verteilung an die Konkursgläubiger kommt, und
-- 2. 15% der dem Masseverwalter nach §§82 bis 82c zugesprochenen Nettoentlohnung bei Annahme eines Zwangsausgleichs.
+§ 87a. (1) Die bevorrechteten Gläubigerschutzverbände haben für ihre Tätigkeit zur Unterstützung des Gerichts sowie für die Vorbereitung eines Sanierungsplans bzw. für die Ermittlung und Sicherung des Vermögens zum Vorteil aller Gläubiger einen Anspruch auf Belohnung zuzüglich Umsatzsteuer. Diese beträgt für alle am Verfahren teilnehmenden bevorrechteten Gläubigerschutzverbände gemeinsam in der Regel
+- 1. 10% der dem Insolvenzverwalter nach §§ 82 bis 82c zugesprochenen Nettoentlohnung, wenn es zu einer Verteilung an die Insolvenzgläubiger kommt, und
+- 2. 15% der dem Insolvenzverwalter nach §§ 82 bis 82c zugesprochenen Nettoentlohnung bei Annahme eines Sanierungsplans.
 (2) Die Belohnung ist unter den bevorrechteten Gläubigerschutzverbänden in der Regel wie folgt aufzuteilen:
 - 1. 30% der Belohnung sind gleichteilig aufzuteilen;
 - 2. 70% der Belohnung sind nach Anzahl der vom jeweiligen bevorrechteten Gläubigerschutzverband vertretenen Gläubiger unter denjenigen bevorrechteten Gläubigerschutzverbänden aufzuteilen, die nicht überwiegend Gläubiger vertreten, deren Forderungen kraft Gesetzes großteils auf eine Garantieeinrichtung übergegangen sind.
-(3) Von der Regelbelohnung kann das Gericht unter sinngemäßer Anwendung der §§82b und 82c abweichen.
+(3) Von der Regelbelohnung kann das Gericht unter sinngemäßer Anwendung der §§ 82b und 82c abweichen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40030170","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 88","id":"NOR40118474","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Gläubigerausschuß**
-§88. (1) Das Gericht hat unverzüglich dem Masseverwalter von Amts wegen oder auf Antrag der ersten oder einer späteren zur Verhandlung dieses Gegenstands einberufenen Gläubigerversammlung (§91 Abs.1) einen Gläubigerausschuß von drei bis sieben Mitgliedern (hievon eines für die Belange der Arbeitnehmer) beizuordnen, wenn die Eigenart oder der besondere Umfang des Unternehmens des Gemeinschuldners dies geboten erscheinen läßt. Im Fall einer beabsichtigten Veräußerung oder Verpachtung nach §117 Abs.1 Z1 oder 2 hat das Gericht dem Masseverwalter stets einen Gläubigerausschuss beizuordnen. Hiebei ist, wenn tunlich, auf Vorschläge der Gläubiger, der im Unternehmen errichteten Organe der Belegschaft sowie der gesetzlichen und der freiwilligen Interessenvertretungen der Gläubiger (einschließlich der bevorrechteten Gläubigerschutzverbände) Bedacht zu nehmen. Organe der Belegschaft und gesetzliche Interessenvertretungen sind, wenn es rechtzeitig möglich ist, jedenfalls zu vernehmen; erforderliche Anfragen des Gerichtes sind von den gesetzlichen Interessenvertretungen umgehend zu beantworten. Die Beiordnung des Gläubigerausschusses und die Namen der Mitglieder sind öffentlich bekannt zu machen.
+§ 88. (1) Das Gericht hat unverzüglich dem Insolvenzverwalter von Amts wegen oder auf Antrag der ersten oder einer späteren zur Verhandlung dieses Gegenstands einberufenen Gläubigerversammlung (§ 91 Abs. 1) einen Gläubigerausschuß von drei bis sieben Mitgliedern (hievon eines für die Belange der Arbeitnehmer) beizuordnen, wenn die Eigenart oder der besondere Umfang des Unternehmens des Schuldners dies geboten erscheinen läßt. Im Fall einer beabsichtigten Veräußerung oder Verpachtung nach § 117 Abs. 1 Z 1 oder 2 hat das Gericht dem Insolvenzverwalter stets einen Gläubigerausschuss beizuordnen. Hiebei ist, wenn tunlich, auf Vorschläge der Gläubiger, der im Unternehmen errichteten Organe der Belegschaft sowie der gesetzlichen und der freiwilligen Interessenvertretungen der Gläubiger (einschließlich der bevorrechteten Gläubigerschutzverbände) Bedacht zu nehmen. Organe der Belegschaft und gesetzliche Interessenvertretungen sind, wenn es rechtzeitig möglich ist, jedenfalls zu vernehmen; erforderliche Anfragen des Gerichtes sind von den gesetzlichen Interessenvertretungen umgehend zu beantworten. Die Beiordnung des Gläubigerausschusses und die Namen der Mitglieder sind öffentlich bekannt zu machen.
 (2) Zu Mitgliedern des Gläubigerausschusses können auch physische und juristische Personen, die nicht Gläubiger sind, sowie Dienststellen der Gebietskörperschaften bestellt werden. Jedes Mitglied kann sich bei der Erfüllung seiner Pflichten auf eigene Gefahr und Kosten vertreten lassen.
-(3) Das Gericht hat Mitglieder des Gläubigerausschusses von Amts wegen oder auf Antrag der ersten oder einer späteren zur Verhandlung dieses Gegenstands einberufenen Gläubigerversammlung (§91 Abs.1) aus wichtigen Gründen, insbesondere, wenn sie ihren Obliegenheiten nicht oder nicht rechtzeitig nachkommen, zu entheben.
+(3) Das Gericht hat Mitglieder des Gläubigerausschusses von Amts wegen oder auf Antrag der ersten oder einer späteren zur Verhandlung dieses Gegenstands einberufenen Gläubigerversammlung (§ 91 Abs. 1) aus wichtigen Gründen, insbesondere, wenn sie ihren Obliegenheiten nicht oder nicht rechtzeitig nachkommen, zu entheben.
 (4) Lehnt ein Mitglied des Gläubigerausschusses die Übernahme der Tätigkeit ab, wird es seines Amtes enthoben oder fällt es sonst weg, so hat das Gericht eine andere Person zum Mitglied des Gläubigerausschusses zu bestellen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40030172","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 89","id":"NOR40118475","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Pflichten, Verantwortlichkeit und Belohnung des Gläubigerausschusses.**
-**§89.**
-(1) Der Gläubigerausschuß hat die Pflicht, den Masseverwalter zu überwachen und zu unterstützen. Er hat die Kasse des Masseverwalters durch wenigstens zwei seiner Mitglieder von Zeit zu Zeit und jedesmal, wenn dies das Konkursgericht anordnet, prüfen zu lassen.
-(2) Die Mitglieder des Gläubigerausschusses dürfen zur Konkursmasse gehörige Sachen selbst oder durch Dritte anders als durch Übernahmsantrag oder bei einer öffentlichen Versteigerung nur mit Genehmigung der Gläubigerversammlung an sich bringen. Sie sind allen Beteiligten für Vermögensnachteile, die sie durch Übertretung dieser Vorschrift oder sonst durch pflichtwidriges Verhalten verursachen, verantwortlich und können vom Konkursgericht durch Ordnungsstrafen zur Erfüllung ihrer Pflichten angehalten werden.
-(3) Der Gläubigerausschuss ist vom Konkursgericht oder vom Masseverwalter schriftlich einzuberufen, wobei in den Fällen des §117 auch der Gemeinschuldner mit dem Hinweis zu verständigen ist, dass ihm eine Teilnahme an der Sitzung freisteht. Die Einberufung kann jedes Mitglied des Gläubigerausschusses unter Darlegung der Gründe beantragen; der Gläubigerausschuß ist insbesondere einzuberufen, wenn es von der Mehrheit des Gläubigerausschusses beantragt wird. Zu einem Beschluß bedarf es so vieler Stimmen, als der Mehrheit aller Mitglieder des Gläubigerausschusses entspricht. Die Abstimmung kann auf schriftlichem Weg stattfinden. In eigener Sache kann niemand mitstimmen.
+**§ 89.**
+(1) Der Gläubigerausschuß hat die Pflicht, den Insolvenzverwalter zu überwachen und zu unterstützen. Er hat die Kasse des Insolvenzverwalters durch wenigstens zwei seiner Mitglieder von Zeit zu Zeit und jedesmal, wenn dies das Insolvenzgericht anordnet, prüfen zu lassen.
+(2) Die Mitglieder des Gläubigerausschusses dürfen zur Insolvenzmasse gehörige Sachen selbst oder durch Dritte anders als durch Übernahmsantrag oder bei einer öffentlichen Versteigerung nur mit Genehmigung der Gläubigerversammlung an sich bringen. Sie sind allen Beteiligten für Vermögensnachteile, die sie durch Übertretung dieser Vorschrift oder sonst durch pflichtwidriges Verhalten verursachen, verantwortlich und können vom Insolvenzgericht durch Ordnungsstrafen zur Erfüllung ihrer Pflichten angehalten werden.
+(3) Der Gläubigerausschuss ist vom Insolvenzgericht oder vom Insolvenzverwalter schriftlich einzuberufen, wobei in den Fällen des § 117 auch der Schuldner mit dem Hinweis zu verständigen ist, dass ihm eine Teilnahme an der Sitzung freisteht. Die Einberufung kann jedes Mitglied des Gläubigerausschusses unter Darlegung der Gründe beantragen; der Gläubigerausschuß ist insbesondere einzuberufen, wenn es von der Mehrheit des Gläubigerausschusses beantragt wird. Zu einem Beschluß bedarf es so vieler Stimmen, als der Mehrheit aller Mitglieder des Gläubigerausschusses entspricht. Die Abstimmung kann auf schriftlichem Weg stattfinden. In eigener Sache kann niemand mitstimmen.
 (4) Jedes Mitglied des Gläubigerausschusses, das mit seiner Auffassung nicht durchdringt, kann einen Minderheitsbericht abfassen und dem Gericht vorlegen.
-(5) Den Mitgliedern des Gläubigerausschusses gebührt keine Belohnung, wohl aber der Ersatz ihrer notwendigen Auslagen. Werden ihnen jedoch durch Verfügung des Konkursgerichts oder Beschluß des Gläubigerausschusses besondere Geschäfte übertragen, so kann ihnen mit Genehmigung des Konkursgerichts eine besondere Vergütung gewährt werden.
+(5) Den Mitgliedern des Gläubigerausschusses gebührt keine Belohnung, wohl aber der Ersatz ihrer notwendigen Auslagen. Werden ihnen jedoch durch Verfügung des Insolvenzgerichts oder Beschluß des Gläubigerausschusses besondere Geschäfte übertragen, so kann ihnen mit Genehmigung des Insolvenzgerichts eine besondere Vergütung gewährt werden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12023332","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 90","id":"NOR40118476","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Rechte des Konkursgerichtes beim Mangel eines Gläubigerausschusses §90.**
-Solange ein Gläubigerausschuß nicht bestellt ist, hat das Konkursgericht die dem Gläubigerausschuß zugewiesenen Obliegenheiten. Wenn die Zustimmung des Gläubigerausschusses vorgeschrieben ist, kann das Konkursgericht den Beschluß der Gläubigerversammlung einholen.
+**Rechte des Insolvenzgerichtes beim Mangel eines Gläubigerausschusses**
+**§ 90.**
+Solange ein Gläubigerausschuß nicht bestellt ist, hat das Insolvenzgericht die dem Gläubigerausschuß zugewiesenen Obliegenheiten. Wenn die Zustimmung des Gläubigerausschusses vorgeschrieben ist, kann das Insolvenzgericht den Beschluß der Gläubigerversammlung einholen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12023333","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 91","id":"NOR40118477","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Gläubigerversammlung.**
-**§91.**
-(1) Die Gläubigerversammlung wird vom Konkursgericht einberufen und geleitet. Sie ist insbesondere einzuberufen, wenn es vom Masseverwalter, vom Gläubigerausschuß oder von wenigstens zwei Konkursgläubigern, deren Forderungen nach Schätzung des Konkursgerichts den vierten Teil der Konkursforderungen erreichen, unter Angabe des Verhandlungsgegenstandes beantragt wird.
+**§ 91.**
+(1) Die Gläubigerversammlung wird vom Insolvenzgericht einberufen und geleitet. Sie ist insbesondere einzuberufen, wenn es vom Insolvenzverwalter, vom Gläubigerausschuß oder von wenigstens zwei Insolvenzgläubigern, deren Forderungen nach Schätzung des Insolvenzgerichts den vierten Teil der Insolvenzforderungen erreichen, unter Angabe des Verhandlungsgegenstandes beantragt wird.
 (2) Die Einberufung ist unter Angabe des Verhandlungsgegenstandes öffentlich bekanntzumachen. Die öffentliche Bekanntmachung kann entfallen, wenn in einer Gläubigerversammlung die Fortsetzung der Verhandlung unter Festsetzung von Ort, Tag und Stunde angeordnet wird.
 (3) Über Gegenstände, deren Verhandlung nicht in dieser Weise angekündigt worden ist, können Beschlüsse nicht gefaßt werden; hiervon ist jedoch der Beschluß über den Antrag auf Einberufung einer neuen Gläubigerversammlung ausgenommen.
 
 ## § 91a
-<!-- {"label":"§ 91a","id":"NOR12039500","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 91a","id":"NOR40118478","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Berichtstagsatzung**
-§91a. Das Gericht hat eine Gläubigerversammlung, in der die Entscheidung über die weitere Vorgangsweise (Fortführung oder Schließung des Unternehmens, Zwangsausgleich) getroffen werden soll, anzuberaumen, wenn das Unternehmen noch nicht geschlossen wurde. Diese Tagsatzung kann mit der allgemeinen Prüfungstagsatzung verbunden werden. Sie hat spätestens 90 Tage nach Eröffnung des Konkurses stattzufinden. Sie kann auch den Zweck der ersten Gläubigerversammlung erfüllen, die in diesem Fall entfällt. Sie ist, wenn sie gleichzeitig mit der Eröffnung des Konkurses angeordnet wird, im Edikt, sonst gesondert, öffentlich bekanntzumachen.
+§ 91a. Das Gericht hat eine Gläubigerversammlung, in der die Entscheidung über die weitere Vorgangsweise (Fortführung oder Schließung des Unternehmens, Sanierungsplan) getroffen werden soll, anzuberaumen, wenn das Unternehmen noch nicht geschlossen wurde. Diese Tagsatzung kann mit der allgemeinen Prüfungstagsatzung verbunden werden. Sie hat spätestens 90 Tage nach Eröffnung des Insolvenzverfahrens stattzufinden. Sie kann auch den Zweck der ersten Gläubigerversammlung erfüllen, die in diesem Fall entfällt. Sie ist, wenn sie gleichzeitig mit der Eröffnung des Insolvenzverfahrens angeordnet wird, im Edikt, sonst gesondert, öffentlich bekanntzumachen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12023334","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 92","id":"NOR40117940","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Stimmrecht bei der Gläubigerversammlung.**
-**§92.**
-(1) Zur Beschlußfähigkeit einer nach Abhaltung der Prüfungstagsatzung stattfindenden Gläubigerversammlung ist die Anwesenheit von wenigstens zwei Konkursgläubigern erforderlich, deren stimmberechtigte Forderungen den vierten Teil der Konkursforderungen erreichen.
-(2) Zu Beschlüssen und zu Anträgen nach §87 Abs.2 sowie nach §88 Abs.1 und 3 bedarf es der absoluten Mehrheit der Stimmen, die nach dem Betrag der Forderungen zu berechnen ist.
-(3) Sofern in der Konkursordnung nichts anderes bestimmt ist, sind nur die Stimmen der bei der Gläubigerversammlung erschienenen Konkursgläubiger zu zählen.
-(4) Mit Ausnahme von Anträgen (Abs.2) kann in eigener Sache niemand mitstimmen.
+**Beschlusserfordernisse in der Gläubigerversammlung**
+§ 92. (1) Beschlüsse und Anträge bedürfen der absoluten Mehrheit der Stimmen, die nach dem Betrag der Forderungen zu berechnen ist.
+(2) Es sind nur die Stimmen der bei der Gläubigerversammlung erschienenen Insolvenzgläubiger zu zählen.
+(3) Ein Mitstimmen in eigener Sache ist nur bei Anträgen möglich.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40070479","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 93","id":"NOR40117941","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§93.**
-(1) Zur Teilnahme an den Abstimmungen berechtigen die festgestellten Konkursforderungen.
-(2) Inwieweit ein Stimmrecht für Forderungen zu gewähren ist, die noch nicht geprüft, die bestritten oder bedingt sind, entscheidet nach vorläufiger Prüfung und Einvernehmung der Parteien das Konkursgericht.
-(3) Das Gleiche gilt von Forderungen der Absonderungsgläubiger und der Gläubiger einer eingetragenen Personengesellschaft im Konkurse eines persönlich haftenden Gesellschafters. Das Stimmrecht wird nur für den Teil der Forderungen gewährt, der voraussichtlich durch die anderweitige Geltendmachung nicht gedeckt ist.
-(4) Ein Rechtsmittel gegen die Entscheidung ist unzulässig, doch kann die Entscheidung auf Antrag abgeändert werden.
+**Stimmrecht bei der Gläubigerversammlung**
+§ 93. (1) Zur Teilnahme an den Abstimmungen berechtigen die festgestellten Insolvenzforderungen.
+(2) Für Forderungen der Absonderungsgläubiger und der Gläubiger einer eingetragenen Personengesellschaft im Insolvenzverfahren eines unbeschränkt haftenden Gesellschafters wird ein Stimmrecht nur gewährt, soweit der Gläubiger dies begehrt, und nur für den Teil der Forderung, der voraussichtlich durch die anderweitige Geltendmachung nicht gedeckt ist.
+(3) Gläubiger, deren Forderungen noch nicht geprüft, die bestritten oder bedingt sind, sowie Gläubiger im Sinne des Abs. 2 nehmen zunächst an der Abstimmung teil.
+(4) Stellt sich heraus, dass das Ergebnis der Abstimmung verschieden ist, je nachdem ob und inwieweit die von einem der in Abs. 3 genannten Gläubiger abgegebene Stimme gezählt wird oder nicht, so hat das Insolvenzgericht nach vorläufiger Prüfung und Einvernehmung der Parteien zu entscheiden, ob und inwieweit die Stimme dieses Gläubigers zu zählen ist. Ein Rechtsmittel gegen die Entscheidung ist unzulässig, doch kann die Entscheidung auf Antrag bei einer späteren Abstimmung abgeändert werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12023336","since":"1915-01-01"} -->
+<!-- {"label":"§ 94","id":"NOR40117942","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§94.**
-Konkursgläubigern, die erst nach der Konkurseröffnung die Forderung durch Abtretung erworben haben, gebührt kein Stimmrecht, es sei denn, daß sie die Forderung auf Grund eines vor der Konkurseröffnung eingegangenen Verpflichtungsverhältnisses übernommen haben.
+**Forderungserwerb durch Abtretung**
+§ 94. Insolvenzgläubigern, die erst nach der Eröffnung des Insolvenzverfahrens die Forderung durch rechtsgeschäftliche Abtretung erworben haben, gebührt kein Stimmrecht, es sei denn, dass sie die Forderung aufgrund eines vor der Eröffnung des Insolvenzverfahrens eingegangenen Verpflichtungsverhältnisses übernommen haben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40030174","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 95","id":"NOR40118479","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Aufhebung von Beschlüssen**
-**§95.**
-(1) Die Beschlüsse des Gläubigerausschusses sind vom Masseverwalter dem Konkursgericht unverzüglich mitzuteilen.
-(2) Das Konkursgericht hat einen Beschluss des Gläubigerausschusses oder der Gläubigerversammlung von Amts wegen oder auf Antrag des Masseverwalters oder jedes Mitglieds des Gläubigerausschusses binnen acht Tagen aufzuheben, wenn er dem gemeinsamen Interesse der Konkursgläubiger widerspricht oder andere gleich gewichtige Gründe vorliegen.
+**§ 95.**
+(1) Die Beschlüsse des Gläubigerausschusses sind vom Insolvenzverwalter dem Insolvenzgericht unverzüglich mitzuteilen.
+(2) Das Insolvenzgericht hat einen Beschluss des Gläubigerausschusses oder der Gläubigerversammlung von Amts wegen oder auf Antrag des Insolvenzverwalters oder jedes Mitglieds des Gläubigerausschusses binnen acht Tagen aufzuheben, wenn er dem gemeinsamen Interesse der Insolvenzgläubiger widerspricht oder andere gleich gewichtige Gründe vorliegen.
 (3) In dringenden Fällen kann das Gericht zur Unterbindung eines offenbaren Nachteils den Beschluß des Gläubigerausschusses oder der Gläubigerversammlung durch eine andere Verfügung ersetzen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40045384","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 96","id":"NOR40118480","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Vierter Abschnitt.**
-**Feststellung der Konkursmasse.**
+**Feststellung der Insolvenzmasse.**
 **Inventar und Schätzung.**
-**§96.**
-(1) Über die Masse ist, wenn möglich unter Zuziehung des Gemeinschuldners, vom Masseverwalter unverzüglich ein Inventar zu errichten. Das Konkursgericht kann die zur Durchführung dieser Maßnahmen erforderlichen Anordnungen treffen; es kann von Amts wegen oder auf Antrag des Masseverwalters ein Vollstreckungsorgan mit der Errichtung des Inventars betrauen, sofern voraussichtlich Gegenstände zur Masse gehören, die nach Abs.2 von diesem geschätzt werden können.
-(2) Mit der Errichtung des Inventars ist in der Regel die Schätzung zu verbinden; sie kann jedoch aus Zweckmäßigkeitsgründen vom Konkursgericht aufgeschoben werden. Die Zuziehung eines Sachverständigen zum Zwecke der Schätzung genügt; auch diese Zuziehung kann entfallen, wenn Mitglieder des Gläubigerausschusses die Bewertung mit Genehmigung des Konkursgerichts selbst vornehmen. Wohnungseinrichtungsstücke und sonstige Gegenstände minderen und allgemein bekannten Werts können auch von dem mit der Inventarisierung betrauten Vollstreckungsorgan geschätzt werden.
+**§ 96.**
+(1) Über die Masse ist, wenn möglich unter Zuziehung des Schuldners, vom Insolvenzverwalter unverzüglich ein Inventar zu errichten. Das Insolvenzgericht kann die zur Durchführung dieser Maßnahmen erforderlichen Anordnungen treffen; es kann von Amts wegen oder auf Antrag des Insolvenzverwalters ein Vollstreckungsorgan mit der Errichtung des Inventars betrauen, sofern voraussichtlich Gegenstände zur Masse gehören, die nach Abs. 2 von diesem geschätzt werden können.
+(2) Mit der Errichtung des Inventars ist in der Regel die Schätzung zu verbinden; sie kann jedoch aus Zweckmäßigkeitsgründen vom Insolvenzgericht aufgeschoben werden. Die Zuziehung eines Sachverständigen zum Zwecke der Schätzung genügt; auch diese Zuziehung kann entfallen, wenn Mitglieder des Gläubigerausschusses die Bewertung mit Genehmigung des Insolvenzgerichts selbst vornehmen. Wohnungseinrichtungsstücke und sonstige Gegenstände minderen und allgemein bekannten Werts können auch von dem mit der Inventarisierung betrauten Vollstreckungsorgan geschätzt werden.
 (3) Auf Schätzungen unbeweglicher Sachen sind die Vorschriften der Exekutionsordnung sinngemäß anzuwenden.
-(4) (Anm.: aufgehoben durch BGBl.I Nr.92/2003)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 92/2003)
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12023339","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 97","id":"NOR40118481","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **a) bei fremden Sachen und Sachen in fremdem Gewahrsame.**
-**§97.**
+**§ 97.**
 (1) Sachen, von denen es zweifelhaft ist, ob sie in die Masse gehören, sind in das Inventar aufzunehmen; die von dritten Personen erhobenen Ansprüche sind anzumerken.
-(2) Wer Sachen, die zur Konkursmasse gehören, in seiner Gewahrsame hat, ist, sobald er von der Konkurseröffnung Kenntnis erlangt, bei sonstiger Haftung für den durch sein Verschulden verursachten Schaden verpflichtet, dies dem Masseverwalter anzuzeigen sowie die Verzeichnung und Abschätzung zu gestatten.
-(3) Wer im letzten Jahre vor der Konkurseröffnung Buchforderungen des Gemeinschuldners erworben hat, ist verpflichtet, auf Verlangen des Masseverwalters ein Verzeichnis dieser Forderungen zur Verfügung zu stellen sowie Abrechnungen über die jeweils darauf eingegangenen Beträge zu erteilen.
-(4) Das Konkursgericht kann die zur Durchführung dieser Maßnahmen erforderlichen Anordnungen treffen.
+(2) Wer Sachen, die zur Insolvenzmasse gehören, in seiner Gewahrsame hat, ist, sobald er von der Eröffnung des Insolvenzverfahrens Kenntnis erlangt, bei sonstiger Haftung für den durch sein Verschulden verursachten Schaden verpflichtet, dies dem Insolvenzverwalter anzuzeigen sowie die Verzeichnung und Abschätzung zu gestatten.
+(3) Wer im letzten Jahre vor der Eröffnung des Insolvenzverfahrens Buchforderungen des Schuldners erworben hat, ist verpflichtet, auf Verlangen des Insolvenzverwalters ein Verzeichnis dieser Forderungen zur Verfügung zu stellen sowie Abrechnungen über die jeweils darauf eingegangenen Beträge zu erteilen.
+(4) Das Insolvenzgericht kann die zur Durchführung dieser Maßnahmen erforderlichen Anordnungen treffen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12023340","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 98","id":"NOR40118482","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **b) bei Erbschaften.**
-**§98.**
-(1) Ist dem Gemeinschuldner noch vor der Konkurseröffnung eine Erbschaft angefallen und bis zum Tage der Konkurseröffnung noch nicht eingeantwortet worden, so ist in das Inventar über die Konkursmasse nur dasjenige aufzunehmen, was dem Gemeinschuldner nach dem Ergebnisse der Verlassenschaftsabhandlung zukommt.
-(2) Wird auch über die Erbschaft der Konkurs eröffnet, so ist dieser als abgesonderter Konkurs zu verhandeln.
-(3) Die vorstehenden Bestimmungen sind auch auf Erbschaften anzuwenden, die dem Gemeinschuldner erst während des Konkurses anfallen.
+**§ 98.**
+(1) Ist dem Schuldner noch vor der Eröffnung des Insolvenzverfahrens eine Erbschaft angefallen und bis zum Tage der Eröffnung des Insolvenzverfahrens noch nicht eingeantwortet worden, so ist in das Inventar über die Insolvenzmasse nur dasjenige aufzunehmen, was dem Schuldner nach dem Ergebnisse der Verlassenschaftsabhandlung zukommt.
+(2) Wird auch über die Erbschaft das Insolvenzverfahren eröffnet, so ist dieser als abgesondertes Insolvenzverfahren zu verhandeln.
+(3) Die vorstehenden Bestimmungen sind auch auf Erbschaften anzuwenden, die dem Schuldner erst während des Insolvenzverfahrens anfallen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12023341","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 99","id":"NOR40118483","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Verpflichtung des Gemeinschuldners.**
-**§99.**
-Der Gemeinschuldner ist verpflichtet, dem Masseverwalter alle zur Geschäftsführung erforderlichen Aufklärungen zu erteilen.
+**Verpflichtung des Schuldners.**
+**§ 99.**
+Der Schuldner ist verpflichtet, dem Insolvenzverwalter alle zur Geschäftsführung erforderlichen Aufklärungen zu erteilen.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40070481","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 100","id":"NOR40117943","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Vermögensverzeichnis und Bilanz.**
-**§100.**
-(1) Das Konkursgericht hat einen Gemeinschuldner, der vor der Konkurseröffnung ein genaues Vermögensverzeichnis nicht überreicht hat, zu dessen unverzüglicher Vorlage anzuhalten. Vom Vermögensverzeichnis sind so viele gleichlautende Abschriften (Ablichtungen) vorzulegen, daß die Verständigungen (§75) bewirkt, eine Abschrift dem Masseverwalter zugeleitet und eine weitere für die Gerichtsakten zurückbehalten werden kann; das gilt auch für etwa überreichte Bilanzen.
-(2) In dem Verzeichnis sind die einzelnen Vermögensstücke und Forderungen mit der Angabe, ob und wieweit sie einbringlich sind, sowie alle Schulden unter Angabe der Adressen der Gläubiger und des zwischen ihnen und dem Gemeinschuldner etwa bestehenden Verhältnisses naher Angehörigkeit (§32) anzuführen.
-(3) Hat der Gemeinschuldner eine Bilanz vorgelegt, so ist sie vom Masseverwalter zu prüfen und zu berichtigen. Andernfalls kann das Konkursgericht dem Masseverwalter auftragen, unter Beobachtung der Vorschriften des §96, Absatz 2, selbst eine Bilanz aufzustellen.
-(4) Der Gemeinschuldner muß das Verzeichnis oder die von ihm vorgelegte Bilanz eigenhändig unterschreiben und sich zugleich bereiterklären, vor dem Konkursgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand richtig und vollständig seien und daß er von seinem Vermögen nichts verschwiegen habe.
-(5) Sobald der Aktivstand durch das Inventar richtiggestellt ist, hat der Gemeinschuldner das Vermögensverzeichnis vor dem Konkursgericht auf Antrag des Masseverwalters oder eines Konkursgläubigers oder auf Anordnung des Konkursgerichts zu unterfertigen. Zu dieser Tagsatzung sind der Masseverwalter, die Mitglieder des Gläubigerausschusses und der Antragsteller zu laden.
-(6) Ist eine Verlassenschaft, eine eingetragene Personengesellschaft oder eine juristische Person Gemeinschuldner, so bestimmt das Konkursgericht, ob alle oder welche von den Erben, persönlich haftenden Gesellschaftern oder Liquidatoren oder von den zur Vertretung der juristischen Person berechtigten Personen das Vermögensverzeichnis vor dem Konkursgericht zu unterfertigen haben.
+**§ 100.**
+(1) Das Insolvenzgericht hat einen Schuldner, der vor der Eröffnung des Insolvenzverfahrens ein genaues Vermögensverzeichnis nicht überreicht hat, zu dessen unverzüglicher Vorlage anzuhalten. Vom Vermögensverzeichnis sind so viele gleichlautende Abschriften (Ablichtungen) vorzulegen, daß die Verständigungen (§ 75) bewirkt, eine Abschrift dem Insolvenzverwalter zugeleitet und eine weitere für die Gerichtsakten zurückbehalten werden kann; das gilt auch für etwa überreichte Bilanzen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 29/2010)
+(3) Hat der Schuldner eine Bilanz vorgelegt, so ist sie vom Insolvenzverwalter zu prüfen und zu berichtigen. Andernfalls kann das Insolvenzgericht dem Insolvenzverwalter auftragen, unter Beobachtung der Vorschriften des § 96, Absatz 2, selbst eine Bilanz aufzustellen.
+(4) Der Schuldner muß das Verzeichnis oder die von ihm vorgelegte Bilanz eigenhändig unterschreiben und sich zugleich bereiterklären, vor dem Insolvenzgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand richtig und vollständig seien und daß er von seinem Vermögen nichts verschwiegen habe.
+(5) Sobald der Aktivstand durch das Inventar richtiggestellt ist, hat der Schuldner das Vermögensverzeichnis vor dem Insolvenzgericht auf Antrag des Insolvenzverwalters oder eines Insolvenzgläubigers oder auf Anordnung des Insolvenzgerichts zu unterfertigen. Zu dieser Tagsatzung sind der Insolvenzverwalter, die Mitglieder des Gläubigerausschusses und der Antragsteller zu laden.
+(6) Ist eine Verlassenschaft, eine eingetragene Personengesellschaft oder eine juristische Person Schuldner, so bestimmt das Insolvenzgericht, ob alle oder welche von den Erben, unbeschränkt haftenden Gesellschaftern oder Liquidatoren oder von den zur Vertretung der juristischen Person berechtigten Personen das Vermögensverzeichnis vor dem Insolvenzgericht zu unterfertigen haben.
+
+## § 100a
+<!-- {"label":"§ 100a","id":"NOR40118028","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Inhalt des Vermögensverzeichnisses**
+§ 100a. (1) In das Vermögensverzeichnis sind die einzelnen Vermögensstücke (Aktiven) und Verbindlichkeiten (Passiven) unter Anführung ihres Betrages oder Wertes aufzunehmen. Bei Forderungen ist die Person des Schuldners, bei Verbindlichkeiten die Person des Gläubigers, bei beiden sind der Schuldgrund, der Zeitpunkt der Fälligkeit und etwa bestehende Sicherheiten anzugeben. Bei Forderungen ist weiter anzuführen, ob und inwieweit sie vermutlich einbringlich sein werden. Ist eine Forderung oder eine Schuld streitig, so ist dies anzugeben. Bei Verbindlichkeiten, die dem Gläubiger ein Recht auf abgesonderte Befriedigung gewähren, ist die Höhe des mutmaßlichen Ausfalles anzugeben. Ist ein Gläubiger oder ein Schuldner naher Angehöriger (§ 32) des Insolvenzschuldners, so ist darauf hinzuweisen, ebenso wenn ein Gläubiger oder Schuldner ein Angestellter des Insolvenzschuldners ist oder mit ihm in einem Gesellschafts- oder anderem Gemeinschaftsverhältnis steht; das Gesellschafts- oder Gemeinschaftsverhältnis ist genau zu bezeichnen. Bei allen Gläubigern und Schuldnern ist die Anschrift anzugeben.
+(2) In das Vermögensverzeichnis hat der Schuldner eine Erklärung darüber beizufügen, ob innerhalb der letzten zwei Jahre vor Stellung des Antrags zwischen ihm und seinen nahen Angehörigen eine Vermögensauseinandersetzung stattgefunden hat, ferner ob und welche Verfügungen über Vermögensgegenstände er innerhalb der letzten zwei Jahre vor Stellung des Antrags zugunsten seiner nahen Angehörigen vorgenommen hat. Unentgeltliche Verfügungen bleiben, soweit sie gemäß § 29 Z 1 der Anfechtung entzogen sind, außer Betracht.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12023343","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 101","id":"NOR40118484","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Maßregeln in Ansehung der Person des Gemeinschuldners.**
-**§101.**
-(1) Das Konkursgericht kann den Gemeinschuldner zwangsweise vorführen lassen, wenn er Ladungen nicht Folge leistet. Desgleichen kann es den Gemeinschuldner in Haft nehmen, wenn er die im §99 bezeichnete Pflicht beharrlich und ohne hinreichenden Grund nicht erfüllt, wenn er dem Auftrag zur Vorlage des Vermögensverzeichnisses oder zur Unterfertigung desselben vor dem Konkursgericht nicht nachkommt, oder wenn dies zur Sicherung der Masse oder zur Hintanhaltung von Umtrieben notwendig ist, durch welche die Gläubiger geschädigt werden können.
-(2) Die Haft ist nach den Bestimmungen der §§360 bis 366 E.O. zu vollziehen. Die Gesamtdauer der nach der Konkurseröffnung verhängten Haft darf sechs Monate nicht übersteigen. Die Vollzugs- und Verpflegungskosten gehören zu den Kosten des Konkursverfahrens.
+**Maßregeln in Ansehung der Person des Schuldners.**
+**§ 101.**
+(1) Das Insolvenzgericht kann den Schuldner zwangsweise vorführen lassen, wenn er Ladungen nicht Folge leistet. Desgleichen kann es den Schuldner in Haft nehmen, wenn er die im § 99 bezeichnete Pflicht beharrlich und ohne hinreichenden Grund nicht erfüllt, wenn er dem Auftrag zur Vorlage des Vermögensverzeichnisses oder zur Unterfertigung desselben vor dem Insolvenzgericht nicht nachkommt, oder wenn dies zur Sicherung der Masse oder zur Hintanhaltung von Umtrieben notwendig ist, durch welche die Gläubiger geschädigt werden können.
+(2) Die Haft ist nach den Bestimmungen der §§ 360 bis 366 E.O. zu vollziehen. Die Gesamtdauer der nach der Eröffnung des Insolvenzverfahrens verhängten Haft darf sechs Monate nicht übersteigen. Die Vollzugs- und Verpflegungskosten gehören zu den Kosten des Insolvenzverfahrens.
 (3) Vor der Beschlußfassung über die Haft oder deren Aufhebung ist, soweit dies tunlich ist, der Gläubigerausschuß zu vernehmen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12023344","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 102","id":"NOR40117944","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Fünfter Abschnitt.**
 **Feststellung der Ansprüche.**
 **Geltendmachung der Forderungen.**
-**§102.**
-(1) Die Konkursgläubiger haben ihre Forderungen, auch wenn darüber ein Rechtsstreit anhängig ist, nach den folgenden Vorschriften im Konkurs geltend zu machen.
-(2) Wird ein Konkurs als Anschlußkonkurs (§2, Absatz 2) eröffnet, so gelten die im vorangegangenen Ausgleichsverfahren angemeldeten Forderungen auch im Konkurse als angemeldet, wenn in der Anmeldung die vom Gläubiger für den Fall eines nachfolgenden Konkurses in Anspruch genommene Rangordnung angegeben war.
+**§ 102.**
+Die Insolvenzgläubiger haben ihre Forderungen, auch wenn darüber ein Rechtsstreit anhängig ist, nach den folgenden Vorschriften im Insolvenzverfahren geltend zu machen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12023345","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 103","id":"NOR40118485","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Inhalt der Anmeldung.**
-**§103.**
+**§ 103.**
 (1) In der Anmeldung sind der Betrag der Forderung und die Tatsachen, auf die sie sich gründet, sowie die in Anspruch genommene Rangordnung anzugeben und die Beweismittel zu bezeichnen, die zum Nachweise der behaupteten Forderung beigebracht werden können.
 (2) Bei Forderungen, über die ein Rechtsstreit anhängig ist, hat die Anmeldung auch die Angabe des Prozeßgerichtes und des Aktenzeichens zu enthalten.
-(3) Absonderungsgläubiger, die ihre Forderungen auch als Konkursgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
+(3) Absonderungsgläubiger, die ihre Forderungen auch als Insolvenzgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40105072","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 104","id":"NOR40117945","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Einbringung und Behandlung der Anmeldungen.**
-**§104.**
-(1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Entgelt beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Entgelt-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte, Stück der Forderungsanmeldung ist anzuschließen.
-(2) Mit der Anmeldung im Konkurs einer eingetragenen Personengesellschaft kann die Anmeldung derselben Forderung im Konkurs der Gesellschafter vereinigt werden.
+**§ 104.**
+(1) Die Forderungen sind beim Insolvenzgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Entgelt beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Entgelt-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte, Stück der Forderungsanmeldung ist anzuschließen.
+(2) Mit der Anmeldung im Insolvenzverfahren einer eingetragenen Personengesellschaft kann die Anmeldung derselben Forderung im Insolvenzverfahren der Gesellschafter vereinigt werden.
 (3) Schriftliche, nicht elektronisch eingebrachte Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen.
-(4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen oder der im elektronischen Rechtsverkehr eingebrachten Anmeldungen sowie Abschriften der Beilagen sind dem Masseverwalter zuzustellen. Im Anschlußkonkurs hat der Ausgleichsverwalter die früher bezeichneten, ihm vom Ausgleichsgericht zugestellten Schriftstücke dem Masseverwalter zu übergeben.
+(4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen oder der im elektronischen Rechtsverkehr eingebrachten Anmeldungen sowie Abschriften der Beilagen sind dem Insolvenzverwalter zuzustellen.
 (5) Die Beteiligten können in die Anmeldungen und deren Beilagen Einsicht nehmen.
-(6) Der Masseverwalter hat die Forderungen nach der beanspruchten Rangordnung in ein Verzeichnis einzutragen, das dem Konkursgerichte vorzulegen ist.
+(6) Der Insolvenzverwalter hat die Forderungen nach der beanspruchten Rangordnung in ein Verzeichnis einzutragen, das dem Insolvenzgerichte vorzulegen ist.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12023347","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 105","id":"NOR40118486","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Prüfungsverhandlung.**
-**§105.**
-(1) Zur Prüfungstagsatzung haben der Masseverwalter und der Gemeinschuldner zu erscheinen. Die Geschäftsbücher und Aufzeichnungen des Gemeinschuldners sind, soweit tunlich, mitzubringen.
+**§ 105.**
+(1) Zur Prüfungstagsatzung haben der Insolvenzverwalter und der Schuldner zu erscheinen. Die Geschäftsbücher und Aufzeichnungen des Schuldners sind, soweit tunlich, mitzubringen.
 (2) Die angemeldeten Forderungen sind nach ihrer Rangordnung, bei gleicher Rangordnung nach der Reihenfolge der Anmeldung zu prüfen.
-(3) Der Masseverwalter hat bei jeder angemeldeten Forderung eine bestimmte Erklärung über ihre Richtigkeit und Rangordnung abzugeben; Vorbehalte des Masseverwalters bei Abgabe dieser Erklärung sind unzulässig.
-(4) Der Gemeinschuldner kann die Richtigkeit, aber nicht die Rangordnung angemeldeter Forderungen bestreiten.
-(5) Konkursgläubiger, deren Forderung festgestellt oder deren Stimmrecht anerkannt wird, können die Richtigkeit und Rangordnung angemeldeter Forderungen bestreiten.
+(3) Der Insolvenzverwalter hat bei jeder angemeldeten Forderung eine bestimmte Erklärung über ihre Richtigkeit und Rangordnung abzugeben; Vorbehalte des Insolvenzverwalters bei Abgabe dieser Erklärung sind unzulässig.
+(4) Der Schuldner kann die Richtigkeit, aber nicht die Rangordnung angemeldeter Forderungen bestreiten.
+(5) Insolvenzgläubiger, deren Forderung festgestellt oder deren Stimmrecht anerkannt wird, können die Richtigkeit und Rangordnung angemeldeter Forderungen bestreiten.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12023348","since":"1915-01-01"} -->
@@ -1212,12 +1253,12 @@ Der Gemeinschuldner ist verpflichtet, dem Masseverwalter alle zur Geschäftsfüh
 (3) Nach Ablauf der Anmeldungsfrist angemeldete Forderungen sind, soweit tunlich, in die Verhandlung einzubeziehen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40073772","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 107","id":"NOR40118487","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Nachträgliche Anmeldungen.**
-**§107.**
-(1) Für Forderungen, die erst nach Ablauf der Anmeldungsfrist angemeldet und in der allgemeinen Prüfungstagsatzung nicht verhandelt worden sind, ist eine besondere Prüfungstagsatzung anzuordnen. §105, Absatz 1, findet Anwendung. Forderungen, die später als 14 Tage vor der Tagsatzung zur Prüfung der Schlußrechnung angemeldet werden, sind nicht zu beachten.
-(2) Das Konkursgericht hat die Gläubiger zu dieser besonderen Prüfungstagsatzung durch öffentliche Bekanntmachung oder besonders zu laden. Für die mit dieser Ladung und der Erklärung des Masseverwalters verbundenen Kosten hat jeder Gläubiger, der die Anmeldefrist versäumt hat, dem Masseverwalter 50Euro zuzüglich Umsatzsteuer zu ersetzen, es sei denn, eine frühere Anmeldung war dem Gläubiger nicht möglich. Dies hat er in der Anmeldung zu behaupten und spätestens in der nachträglichen Prüfungstagsatzung zu bescheinigen.
+**§ 107.**
+(1) Für Forderungen, die erst nach Ablauf der Anmeldungsfrist angemeldet und in der allgemeinen Prüfungstagsatzung nicht verhandelt worden sind, ist eine besondere Prüfungstagsatzung anzuordnen. § 105, Absatz 1, findet Anwendung. Forderungen, die später als 14 Tage vor der Tagsatzung zur Prüfung der Schlußrechnung angemeldet werden, sind nicht zu beachten.
+(2) Das Insolvenzgericht hat die Gläubiger zu dieser besonderen Prüfungstagsatzung durch öffentliche Bekanntmachung oder besonders zu laden. Für die mit dieser Ladung und der Erklärung des Insolvenzverwalters verbundenen Kosten hat jeder Gläubiger, der die Anmeldefrist versäumt hat, dem Insolvenzverwalter 50 Euro zuzüglich Umsatzsteuer zu ersetzen, es sei denn, eine frühere Anmeldung war dem Gläubiger nicht möglich. Dies hat er in der Anmeldung zu behaupten und spätestens in der nachträglichen Prüfungstagsatzung zu bescheinigen.
 (3) Gläubiger, über deren Forderungen erst bei einer besonderen Prüfungstagsatzung verhandelt wird, können früher geprüfte Forderungen nicht bestreiten.
 
 ## § 108
@@ -1229,295 +1270,308 @@ Der Gemeinschuldner ist verpflichtet, dem Masseverwalter alle zur Geschäftsfüh
 (2) Das Verzeichnis gilt als Bestandteil des bei der Prüfungstagsatzung aufzunehmenden Protokolles. Die Gläubiger können beglaubigte Auszüge verlangen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12023351","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 109","id":"NOR40117946","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Feststellung der Forderungen.**
-**§109.**
-(1) Eine Forderung gilt im Konkurs als festgestellt, wenn sie vom Masseverwalter anerkannt und von keinem hierzu berechtigten Konkursgläubiger bestritten worden ist.
-(2) Eine vom Gemeinschuldner ausgehende Bestreitung ist in dem Anmeldungsverzeichnis anzumerken; sie hat jedoch für den Konkurs keine rechtliche Wirkung.
-(3) Im Anschlußkonkurs ist der Schuldner an seine im Ausgleichsverfahren über die Forderungen abgegebenen Erklärungen gebunden. Hat er eine Erklärung nicht abgegeben, so kann er auch im Konkurs die Forderung nicht mehr bestreiten.
+**§ 109.**
+(1) Eine Forderung gilt im Insolvenzverfahren als festgestellt, wenn sie vom Insolvenzverwalter anerkannt und von keinem hierzu berechtigten Insolvenzgläubiger bestritten worden ist.
+(2) Eine vom Schuldner ausgehende Bestreitung ist in dem Anmeldungsverzeichnis anzumerken; sie hat jedoch für das Insolvenzverfahren keine rechtliche Wirkung.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 29/2010)
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40073773","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 110","id":"NOR40117947","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Bestrittene Forderungen.**
-**§110.**
-(1) Gläubiger, deren Forderungen in Ansehung der Richtigkeit oder Rangordnung streitig geblieben sind, können deren Feststellung, sofern der streitige Rechtsweg zulässig ist, mit Klage geltend machen, die gegen alle Bestreitenden zu richten ist (§14 ZPO). Das Klagebegehren kann nur auf den Grund, der in der Anmeldung und bei der Prüfungstagsatzung angegeben worden ist, gestützt und nicht auf einen höheren als den dort angegebenen Betrag gerichtet werden.
+**§ 110.**
+(1) Gläubiger, deren Forderungen in Ansehung der Richtigkeit oder Rangordnung streitig geblieben sind, können deren Feststellung, sofern der streitige Rechtsweg zulässig ist, mit Klage geltend machen, die gegen alle Bestreitenden zu richten ist (§ 14 ZPO). Das Klagebegehren kann nur auf den Grund, der in der Anmeldung und bei der Prüfungstagsatzung angegeben worden ist, gestützt und nicht auf einen höheren als den dort angegebenen Betrag gerichtet werden.
 (2) Wird eine vollstreckbare Forderung bestritten, so hat der Bestreitende seinen Widerspruch mittels Klage geltend zu machen.
-(3) Gehört die Sache nicht auf den streitigen Rechtsweg, so hat über die Richtigkeit der Forderung das zuständige Gericht bzw. die zuständige Behörde zu entscheiden; über die Rangordnung entscheidet das Konkursgericht.
-(4) Das Konkursgericht hat die Fristen zu bestimmen, innerhalb deren der Anspruch geltend zu machen ist, und die Beteiligten auf die Folgen einer Versäumung dieser Frist (§§131, Absatz 3, 134, Absatz 2, 167, Absatz 2) aufmerksam zu machen. Die Frist muß wenigstens einen Monat betragen.
-(5) Konkursgläubiger, deren Forderungen in Ansehung der Richtigkeit oder Rangordnung streitig geblieben sind und die bei der Prüfungstagsatzung nicht anwesend waren, sind vom Konkursgericht in Kenntnis zu setzen, in wie weit ihre Forderungen bestritten worden sind.
+(3) Gehört die Sache nicht auf den streitigen Rechtsweg, so hat über die Richtigkeit der Forderung das zuständige Gericht bzw. die zuständige Behörde zu entscheiden; über die Rangordnung entscheidet das Insolvenzgericht.
+(4) Das Insolvenzgericht hat die Fristen zu bestimmen, innerhalb deren der Anspruch geltend zu machen ist, und die Beteiligten auf die Folgen einer Versäumung dieser Frist (§ 123b Abs. 2, § 131 Abs. 3, § 134 Abs. 2) aufmerksam zu machen. Die Frist muß wenigstens einen Monat betragen.
+(5) Insolvenzgläubiger, deren Forderungen in Ansehung der Richtigkeit oder Rangordnung streitig geblieben sind und die bei der Prüfungstagsatzung nicht anwesend waren, sind vom Insolvenzgericht in Kenntnis zu setzen, in wie weit ihre Forderungen bestritten worden sind.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12037732","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 111","id":"NOR40118488","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Zuständigkeit für Klagen wegen bestrittener Forderungen.**
-**§111.**
-(1) Zur Verhandlung und Entscheidung von Rechtsstreitigkeiten über die Richtigkeit und die Rangordnung von Konkursforderungen ist ausschließlich das Konkursgericht zuständig. Dies gilt nicht für Arbeitsrechtssachen nach §50 ASGG.
+**§ 111.**
+(1) Zur Verhandlung und Entscheidung von Rechtsstreitigkeiten über die Richtigkeit und die Rangordnung von Insolvenzforderungen ist ausschließlich das Insolvenzgericht zuständig. Dies gilt nicht für Arbeitsrechtssachen nach § 50 ASGG.
 (2) Die allgemeinen Vorschriften über die Zuständigkeit der Gerichte für Klagen wegen Ansprüche auf Aussonderung, Absonderung oder auf Grund von Masseforderungen werden nicht berührt.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR12023354","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 112","id":"NOR40118489","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Wirkung der Entscheidung.**
-**§112.**
-(1) Rechtskräftige Entscheidungen über die Richtigkeit und Rangordnung der bestrittenen Ansprüche sind gegenüber allen Konkursgläubigern wirksam.
-(2) Die Kosten des Rechtsstreites sind als Massekosten zu behandeln, insoweit der Masseverwalter an der Bestreitung teilgenommen hat. Das Prozeßgericht kann jedoch dem Masseverwalter den Rückersatz der Kosten des Rechtsstreites an die Konkursmasse auferlegen, wenn er mutwillig bestritten oder Prozeß geführt hat.
-(3) Hat der Masseverwalter an dem Rechtsstreite nicht teilgenommen, so haben die bestreitenden Gläubiger auf die Vergütung der Kosten aus der Konkursmasse so weit Anspruch, als durch die Führung des Rechtsstreites der Konkursmasse ein Vorteil zugewendet worden ist.
+**§ 112.**
+(1) Rechtskräftige Entscheidungen über die Richtigkeit und Rangordnung der bestrittenen Ansprüche sind gegenüber allen Insolvenzgläubigern wirksam.
+(2) Die Kosten des Rechtsstreites sind als Massekosten zu behandeln, insoweit der Insolvenzverwalter an der Bestreitung teilgenommen hat. Das Prozeßgericht kann jedoch dem Insolvenzverwalter den Rückersatz der Kosten des Rechtsstreites an die Insolvenzmasse auferlegen, wenn er mutwillig bestritten oder Prozeß geführt hat.
+(3) Hat der Insolvenzverwalter an dem Rechtsstreite nicht teilgenommen, so haben die bestreitenden Gläubiger auf die Vergütung der Kosten aus der Insolvenzmasse so weit Anspruch, als durch die Führung des Rechtsstreites der Insolvenzmasse ein Vorteil zugewendet worden ist.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR12023355","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 113","id":"NOR40118490","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anwendbarkeit der Vorschriften auf anhängige Rechtssachen.**
-**§113.**
-Die Bestimmungen der §§110 und 112 gelten auch für die Fortsetzung und Entscheidung der gegen den Gemeinschuldner vor der Konkurseröffnung anhängig gewesenen und unterbrochenen Rechtsstreitigkeiten.
+**§ 113.**
+Die Bestimmungen der §§ 110 und 112 gelten auch für die Fortsetzung und Entscheidung der gegen den Schuldner vor der Eröffnung des Insolvenzverfahrens anhängig gewesenen und unterbrochenen Rechtsstreitigkeiten.
 
 ## § 113a
-<!-- {"label":"§ 113a","id":"NOR40030179","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 113a","id":"NOR40131987","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-Geltendmachung von Aus- oder Absonderungsrechten an Einkünften aus
-einem Arbeitsverhältnis
-§ 113a. (1) Aussonderungsberechtigte und Absonderungsgläubiger an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion haben ihre Aussonderungs- oder Absonderungsrechte schriftlich oder mündlich zu Protokoll beim Konkursgericht geltend zu machen. Dabei ist der Betrag der dem Ab- oder Aussonderungsrecht zugrunde liegenden Forderung und die Tatsachen, auf die sich diese Forderung sowie das Ab- oder Aussonderungsrecht gründen, anzugeben sowie die Beweismittel zu bezeichnen, die zum Nachweis der behaupteten Forderung sowie des Ab- oder Aussonderungsrechts beigebracht werden können. § 103 Abs. 2 und § 104 Abs. 3 bis 5 gelten sinngemäß.
+**Geltendmachung von Aus- oder Absonderungsrechten an Einkünften aus einem Arbeitsverhältnis**
+§ 113a. (1) Aussonderungsberechtigte und Absonderungsgläubiger an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion haben ihre Aussonderungs- oder Absonderungsrechte schriftlich oder mündlich zu Protokoll beim Insolvenzgericht geltend zu machen. Dabei ist der Betrag der dem Ab- oder Aussonderungsrecht zugrunde liegenden Forderung und die Tatsachen, auf die sich diese Forderung sowie das Ab- oder Aussonderungsrecht gründen, anzugeben sowie die Beweismittel zu bezeichnen, die zum Nachweis der behaupteten Forderung sowie des Ab- oder Aussonderungsrechts beigebracht werden können. § 103 Abs. 2 und § 104 Abs. 3 bis 5 gelten sinngemäß.
 (2) Aussonderungs- und Absonderungsrechte an einer Forderung auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erlöschen, wenn sie nicht bis zur Abstimmung über einen Zahlungsplan geltend gemacht worden sind. Muss die Zahlungsplantagsatzung wegen der Geltendmachung eines solchen Rechts erstreckt werden, so gilt hinsichtlich der Kosten § 107 Abs. 2 sinngemäß.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12039504","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 114","id":"NOR40118491","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Sechster Abschnitt.**
 **Verfügungen über das Massevermögen und Rechnungslegung.**
-**Geschäftsführung durch den Masseverwalter**
-§114. (1) Der Masseverwalter hat das zur Konkursmasse gehörige Vermögen zu verwalten und zu verwerten. Geld, das zur Berichtigung der Masseforderungen nicht benötigt wird, hat der Masseverwalter bis zur Verteilung unverzüglich sicher und bestmöglich fruchtbringend anzulegen. Er hat bei allen wichtigen Vorkehrungen die Äußerung des Gläubigerausschusses einzuholen, insbesondere, wenn es sich um die freiwillige Veräußerung beweglicher Sachen, die nicht durch die Fortführung des Unternehmens veranlaßt wird, um die gerichtliche Geltendmachung von Forderungen, deren Einbringlichkeit zweifelhaft ist, die Erhebung von Anfechtungsklagen und den Eintritt in Anfechtungsprozesse, die zur Zeit der Konkurseröffnung anhängig sind, oder um die Aufnahme von Darlehen und Krediten handelt. Der Gemeinschuldner ist zu vernehmen, wenn es rechtzeitig möglich ist.
-(2) In dringenden Fällen kann das Gericht gestatten, daß der Masseverwalter solche Vorkehrungen ohne Vernehmung trifft.
-(3) (Anm.: aufgehoben durch BGBl.I Nr.114/1997)
-(4) (Anm.: aufgehoben durch BGBl.I Nr.114/1997)
+**Geschäftsführung durch den Insolvenzverwalter**
+§ 114. (1) Der Insolvenzverwalter hat das zur Insolvenzmasse gehörige Vermögen zu verwalten und zu verwerten. Geld, das zur Berichtigung der Masseforderungen nicht benötigt wird, hat der Insolvenzverwalter bis zur Verteilung unverzüglich sicher und bestmöglich fruchtbringend anzulegen. Er hat bei allen wichtigen Vorkehrungen die Äußerung des Gläubigerausschusses einzuholen, insbesondere, wenn es sich um die freiwillige Veräußerung beweglicher Sachen, die nicht durch die Fortführung des Unternehmens veranlaßt wird, um die gerichtliche Geltendmachung von Forderungen, deren Einbringlichkeit zweifelhaft ist, die Erhebung von Anfechtungsklagen und den Eintritt in Anfechtungsprozesse, die zur Zeit der Eröffnung des Insolvenzverfahrens anhängig sind, oder um die Aufnahme von Darlehen und Krediten handelt. Der Schuldner ist zu vernehmen, wenn es rechtzeitig möglich ist.
+(2) In dringenden Fällen kann das Gericht gestatten, daß der Insolvenzverwalter solche Vorkehrungen ohne Vernehmung trifft.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 114/1997)
 
 ## § 114a
-<!-- {"label":"§ 114a","id":"NOR12040950","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 114a","id":"NOR40117948","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Fortführung des Unternehmens**
-§114a. (1) Der Masseverwalter hat das Unternehmen bis zur Berichtstagsatzung fortzuführen, es sei denn, es ist offenkundig, daß eine Fortführung des Unternehmens zu einer Erhöhung des Ausfalls führen wird, den die Konkursgläubiger erleiden. Solange das Unternehmen fortgeführt wird, kann es nur als Ganzes und nur dann veräußert werden, wenn der Verkauf offenkundig dem gemeinsamen Interesse der Konkursgläubiger entspricht.
-(2) Der Masseverwalter kann ein Unternehmen oder einzelne Unternehmensbereiche nur nach Bewilligung durch das Konkursgericht schließen oder wiedereröffnen. Vor der Beschlußfassung hierüber hat das Gericht den Gläubigerausschuß sowie, wenn es rechtzeitig möglich ist, auch den Gemeinschuldner und sonstige Auskunftspersonen (§173 Abs.5) zu vernehmen. Waren das Unternehmen oder einzelne Unternehmensbereiche zur Zeit der Konkurseröffnung bereits geschlossen, bestehen aber noch aufrechte Arbeitsverhältnisse und kommt es zu keiner Wiedereröffnung, so hat das Gericht dies mit Beschluß festzustellen.
-(3) Beschlüsse des Gerichts über die Schließung, die Wiedereröffnung und die Feststellung, daß das bereits geschlossene Unternehmen geschlossen bleibt, sind, wenn sie gleichzeitig mit der Eröffnung des Konkurses gefaßt werden, im Edikt, sonst gesondert, öffentlich bekanntzumachen.
-(4) Können ein Unternehmen oder einzelne Unternehmensbereiche nicht fortgeführt werden, so hat der Gläubigerausschuß auf Vorschlag des Masseverwalters und mit Genehmigung des Gerichts die für die Beteiligten günstigste Art der Verwertung des Unternehmens oder einzelner Unternehmensbereiche zu bestimmen; hiebei ist stets zu prüfen, ob statt der Abwicklung des Vermögens eine andere Art der Verwertung, insbesondere die Gesamtveräußerung des Unternehmens oder einzelner Unternehmensbereiche, vorteilhafter ist.
+§ 114a. (1) Der Insolvenzverwalter hat das Unternehmen bis zur Berichtstagsatzung fortzuführen, es sei denn, es ist offenkundig, daß eine Fortführung des Unternehmens zu einer Erhöhung des Ausfalls führen wird, den die Insolvenzgläubiger erleiden. Solange das Unternehmen fortgeführt wird, kann es nur als Ganzes und nur dann veräußert werden, wenn der Verkauf offenkundig dem gemeinsamen Interesse der Insolvenzgläubiger entspricht.
+(2) Der Insolvenzverwalter kann ein Unternehmen oder einzelne Unternehmensbereiche nur nach Bewilligung durch das Insolvenzgericht schließen oder wiedereröffnen. Vor der Beschlußfassung hierüber hat das Gericht den Gläubigerausschuß sowie, wenn es rechtzeitig möglich ist, auch den Schuldner und sonstige Auskunftspersonen (§ 254 Abs. 5) zu vernehmen. Waren das Unternehmen oder einzelne Unternehmensbereiche zur Zeit der Eröffnung des Insolvenzverfahrens bereits geschlossen, bestehen aber noch aufrechte Arbeitsverhältnisse und kommt es zu keiner Wiedereröffnung, so hat das Gericht dies mit Beschluß festzustellen.
+(3) Beschlüsse des Gerichts über die Schließung, die Wiedereröffnung und die Feststellung, daß das bereits geschlossene Unternehmen geschlossen bleibt, sind, wenn sie gleichzeitig mit der Eröffnung des Insolvenzverfahrens gefaßt werden, im Edikt, sonst gesondert, öffentlich bekanntzumachen.
+(4) Können ein Unternehmen oder einzelne Unternehmensbereiche nicht fortgeführt werden, so hat der Gläubigerausschuß auf Vorschlag des Insolvenzverwalters und mit Genehmigung des Gerichts die für die Beteiligten günstigste Art der Verwertung des Unternehmens oder einzelner Unternehmensbereiche zu bestimmen; hiebei ist stets zu prüfen, ob statt der Abwicklung des Vermögens eine andere Art der Verwertung, insbesondere die Gesamtveräußerung des Unternehmens oder einzelner Unternehmensbereiche, vorteilhafter ist.
 
 ## § 114b
-<!-- {"label":"§ 114b","id":"NOR40030182","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 114b","id":"NOR40117949","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Inhalt der Berichtstagsatzung**
-§114b. (1) Der Masseverwalter hat in der Berichtstagsatzung zu berichten, ob die Voraussetzungen für eine sofortige Schließung des gesamten Unternehmens oder einzelner Unternehmensbereiche, eine auf bestimmte Zeit befristete Fortführung oder eine Fortführung auf einstweilen unbestimmte Zeit gegeben sind sowie ob ein Zwangsausgleich dem gemeinsamen Interesse der Konkursgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird. In der Begründung seines Berichts hat der Masseverwalter in einer der Größe und Bedeutung des Falles angemessenen Weise auf die Markt-, Unternehmens- und Finanzlage einzugehen.
-(2) Sind die Voraussetzungen für eine Fortführung auf einstweilen unbestimmte Zeit gegeben und entspricht ein Zwangsausgleich, dessen Erfüllung voraussichtlich möglich ist, dem gemeinsamen Interesse der Konkursgläubiger, so hat das Konkursgericht nach Anhörung der Konkursgläubiger mit Beschluß die Fortführung auszusprechen und dem Gemeinschuldner auf dessen Antrag eine Frist zum Zwangsausgleichsantrag einzuräumen. Gegen diesen Beschluß ist kein Rechtsmittel zulässig. Die Frist darf 14 Tage nicht übersteigen. Währenddessen darf das Unternehmen nicht verwertet werden. Der Beschluss auf Fortführung ist öffentlich bekannt zu machen.
+§ 114b. (1) Der Insolvenzverwalter hat in der Berichtstagsatzung zu berichten, ob die Voraussetzungen für eine sofortige Schließung des gesamten Unternehmens oder einzelner Unternehmensbereiche beziehungsweise für eine Fortführung gegeben sind sowie ob ein Sanierungsplan dem gemeinsamen Interesse der Insolvenzgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird. In der Begründung seines Berichts hat der Insolvenzverwalter in einer der Größe und Bedeutung des Falles angemessenen Weise auf die Markt-, Unternehmens- und Finanzlage einzugehen.
+(2) Sind die Voraussetzungen für eine Fortführung gegeben, so hat das Insolvenzgericht nach Anhörung der Insolvenzgläubiger mit Beschluss die Fortführung auszusprechen; entspricht überdies ein Sanierungsplan, dessen Erfüllung voraussichtlich möglich ist, dem gemeinsamen Interesse der Insolvenzgläubiger, so hat es auch dem Schuldner auf dessen Antrag eine Frist zum Sanierungsplanantrag einzuräumen. Gegen diese Beschlüsse ist kein Rechtsmittel zulässig. Die Frist darf 14 Tage nicht übersteigen. Währenddessen darf das Unternehmen nicht verwertet werden. Die Beschlüsse sind öffentlich bekannt zu machen.
 
 ## § 114c
-<!-- {"label":"§ 114c","id":"NOR12039507","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 114c","id":"NOR40117950","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Zwangsausgleichsvorschlag**
-§114c. (1) Ist der Zwangsausgleichsantrag fristgerecht und zulässig, so hat das Gericht eine Zwangsausgleichstagsatzung auf längstens sechs Wochen anzuordnen. Das Unternehmen ist erst zu verwerten, wenn der Zwangsausgleichsvorschlag nicht innerhalb von 90 Tagen angenommen wird oder wenn er nicht mehr dem gemeinsamen Interesse der Konkursgläubiger entspricht oder wenn die Voraussetzungen für eine Fortführung auf einstweilen unbestimmte Zeit nicht mehr gegeben sind.
-(2) Danach ist mit der Verwertung des Unternehmens nur dann innezuhalten, wenn der Zwangsausgleichsvorschlag auch mit den wirtschaftlichen Verhältnissen des Gemeinschuldners nicht im Widerspruch steht und im Hinblick auf das bisherige Ergebnis des Verfahrens, insbesondere die Abstimmung über den zuletzt vorgelegten Zwangsausgleichsvorschlag, zu erwarten ist, daß er von den Gläubigern angenommen werden wird.
+**Sanierungsplanvorschlag**
+§ 114c. (1) Ist der Sanierungsplanantrag fristgerecht und zulässig, so hat das Gericht eine Sanierungsplantagsatzung auf längstens sechs Wochen anzuordnen. Das Unternehmen ist erst zu verwerten, wenn der Sanierungsplanvorschlag nicht innerhalb von 90 Tagen angenommen wird oder wenn er nicht mehr dem gemeinsamen Interesse der Insolvenzgläubiger entspricht oder wenn die Voraussetzungen für eine Fortführung nicht mehr gegeben sind.
+(2) Danach ist mit der Verwertung des Unternehmens nur dann innezuhalten, wenn der Sanierungsplanvorschlag auch mit den wirtschaftlichen Verhältnissen des Schuldners nicht im Widerspruch steht und im Hinblick auf das bisherige Ergebnis des Verfahrens, insbesondere die Abstimmung über den zuletzt vorgelegten Sanierungsplanvorschlag, zu erwarten ist, daß er von den Gläubigern angenommen werden wird.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12039508","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 115","id":"NOR40117951","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Schließung und Wiedereröffnung des Unternehmens**
-§115. (1) Das Konkursgericht darf die Schließung eines Unternehmens nur anordnen oder bewilligen (§78 Abs.1, §114a Abs.2), wenn auf Grund der Erhebungen feststeht, daß anders eine Erhöhung des Ausfalls, den die Konkursgläubiger erleiden, nicht vermeidbar ist. Wird bei der Vernehmung glaubhaft gemacht, daß innerhalb vierzehn Tagen die Voraussetzungen zur Abwendung des Nachteils, der den Konkursgläubigern droht, geschaffen sein werden, insbesondere, daß eine Erklärung nach Abs.2 abgegeben werden wird, so ist die Beschlußfassung bis zum Ablauf dieser Frist auszusetzen.
-(2) Als vermeidbar ist die Erhöhung des Ausfalls jedenfalls dann anzusehen, wenn sich eine oder mehrere Personen in gegenüber dem Gericht abgegebenen schriftlichen Erklärungen ausdrücklich verpflichten, den Konkursgläubigern in betraglich und zeitlich ausreichendem Umfang für den Ausfall zu haften, den diese auf Grund der Fortführung erleiden können, und keine Bedenken gegen die Einhaltung dieser Verpflichtungen bestehen. Die Verpflichtung ist als ausreichend anzusehen, wenn ihr ein nicht vor dem Ablauf des dritten auf die Konkurseröffnung folgenden Monats endender Fortführungszeitraum zugrunde liegt und wenn sie für diesen Zeitraum dem anteiligen Betrag entspricht, der sich aus der Ermittlung des ordentlichen Betriebserfolgs der letzten zwölf Monate vor der Konkurseröffnung, wenn jedoch der Konkurs als Anschlußkonkurs eröffnet wurde, vor der Eröffnung des Ausgleichsverfahrens (Vorverfahrens), ergibt.
-(3) Die Wiedereröffnung eines Unternehmens darf das Konkursgericht nur anordnen oder bewilligen, wenn bei dieser eine Erhöhung des Ausfalls voraussichtlich vermeidbar ist; Abs.1 und 2 sind entsprechend anzuwenden.
-(4) Das Konkursgericht hat die Schließung eines Unternehmens jedenfalls ein Jahr nach Konkurseröffnung anzuordnen oder zu bewilligen, wenn nicht innerhalb dieser Frist ein Zwangsausgleichsvorschlag angenommen wurde. Die Frist ist auf Antrag des Masseverwalters zu erstrecken, wenn die Schließung dem gemeinsamen Interesse der Gläubiger widerspricht oder andere gleich wichtige Gründe vorliegen. Die Frist kann auch mehrmals, jedoch höchstens insgesamt um ein Jahr erstreckt werden.
+§ 115. (1) Das Insolvenzgericht darf die Schließung eines Unternehmens nur anordnen oder bewilligen (§ 78 Abs. 1, § 114a Abs. 2), wenn auf Grund der Erhebungen feststeht, daß anders eine Erhöhung des Ausfalls, den die Insolvenzgläubiger erleiden, nicht vermeidbar ist. Wird bei der Vernehmung glaubhaft gemacht, daß innerhalb vierzehn Tagen die Voraussetzungen zur Abwendung des Nachteils, der den Insolvenzgläubigern droht, geschaffen sein werden, insbesondere, daß eine Erklärung nach Abs. 2 abgegeben werden wird, so ist die Beschlußfassung bis zum Ablauf dieser Frist auszusetzen.
+(2) Als vermeidbar ist die Erhöhung des Ausfalls jedenfalls dann anzusehen, wenn sich eine oder mehrere Personen in gegenüber dem Gericht abgegebenen schriftlichen Erklärungen ausdrücklich verpflichten, den Insolvenzgläubigern in betraglich und zeitlich ausreichendem Umfang für den Ausfall zu haften, den diese auf Grund der Fortführung erleiden können, und keine Bedenken gegen die Einhaltung dieser Verpflichtungen bestehen. Die Verpflichtung ist als ausreichend anzusehen, wenn ihr ein nicht vor dem Ablauf des dritten auf die Eröffnung des Insolvenzverfahrens folgenden Monats endender Fortführungszeitraum zugrunde liegt und wenn sie für diesen Zeitraum dem anteiligen Betrag entspricht, der sich aus der Ermittlung des ordentlichen Betriebserfolgs der letzten zwölf Monate vor der Eröffnung des Insolvenzverfahrens ergibt.
+(3) Die Wiedereröffnung eines Unternehmens darf das Insolvenzgericht nur anordnen oder bewilligen, wenn bei dieser eine Erhöhung des Ausfalls voraussichtlich vermeidbar ist; Abs. 1 und 2 sind entsprechend anzuwenden.
+(4) Das Insolvenzgericht hat die Schließung eines Unternehmens jedenfalls ein Jahr nach Eröffnung des Insolvenzverfahrens anzuordnen oder zu bewilligen, wenn nicht innerhalb dieser Frist ein Sanierungsplanvorschlag angenommen wurde. Die Frist ist auf Antrag des Insolvenzverwalters um höchstens ein Jahr zu erstrecken, wenn die Schließung dem gemeinsamen Interesse der Gläubiger widerspricht oder andere gleich wichtige Gründe vorliegen. Die Frist kann auch mehrmals, jedoch höchstens insgesamt um zwei Jahre erstreckt werden.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40030183","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 116","id":"NOR40118492","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Dem Konkursgericht mitzuteilende Geschäfte**
-§116. (1) Der Masseverwalter hat dem Konkursgericht mindestens acht Tage im Vorhinein folgende Geschäfte zusammen mit der Äußerung des Gläubigerausschusses mitzuteilen:
+**Dem Insolvenzgericht mitzuteilende Geschäfte**
+§ 116. (1) Der Insolvenzverwalter hat dem Insolvenzgericht mindestens acht Tage im Vorhinein folgende Geschäfte zusammen mit der Äußerung des Gläubigerausschusses mitzuteilen:
 - 1. den Abschluss von Vergleichen,
 - 2. das Anerkenntnis von strittigen Aussonderungs-, Absonderungs- und Aufrechnungsansprüchen sowie von strittigen Masseforderungen,
-- 3. die Erhebung von Anfechtungsklagen und den Eintritt in Anfechtungsprozesse, die zur Zeit der Konkurseröffnung anhängig sind,
-- 4. die Erfüllung oder Aufhebung von zweiseitigen Verträgen, die vom Gemeinschuldner und dem anderen Teil zur Zeit der Konkurseröffnung noch nicht oder nicht vollständig erfüllt worden sind.
-(2) Der Mitteilung bedarf es nicht, wenn der Wert 100000Euro nicht übersteigt.
+- 3. die Erhebung von Anfechtungsklagen und den Eintritt in Anfechtungsprozesse, die zur Zeit der Eröffnung des Insolvenzverfahrens anhängig sind,
+- 4. die Erfüllung oder Aufhebung von zweiseitigen Verträgen, die vom Schuldner und dem anderen Teil zur Zeit der Eröffnung des Insolvenzverfahrens noch nicht oder nicht vollständig erfüllt worden sind.
+(2) Der Mitteilung bedarf es nicht, wenn der Wert 100 000 Euro nicht übersteigt.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40030184","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 117","id":"NOR40118493","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Genehmigungspflichtige Geschäfte**
-§117. (1) Der Genehmigung des Gläubigerausschusses und des Konkursgerichts bedürfen ohne Rücksicht auf den Wert des Gegenstands folgende Geschäfte:
-- 1. die Veräußerung oder Verpachtung des Unternehmens des Gemeinschuldners oder seines Anteils an einem Unternehmen im Sinne des §228 Abs.1 und 2 HGB,
+§ 117. (1) Der Genehmigung des Gläubigerausschusses und des Insolvenzgerichts bedürfen ohne Rücksicht auf den Wert des Gegenstands folgende Geschäfte:
+- 1. die Veräußerung oder Verpachtung des Unternehmens des Schuldners oder seines Anteils an einem Unternehmen im Sinne des § 228 Abs. 1 und 2 HGB,
 - 2. die Veräußerung oder Verpachtung des gesamten beweglichen Anlage- und Umlaufvermögens oder eines für den Betrieb notwendigen Teils davon und
 - 3. die freiwillige Veräußerung oder Verpachtung einer unbeweglichen Sache.
-(2) Der Masseverwalter hat die beabsichtigte Veräußerung oder Verpachtung öffentlich bekannt zu machen, insbesondere durch Aufnahme in die Ediktsdatei für 14 Tage.
+(2) Der Insolvenzverwalter hat die beabsichtigte Veräußerung oder Verpachtung öffentlich bekannt zu machen, insbesondere durch Aufnahme in die Ediktsdatei für 14 Tage.
 (3) Die Genehmigung setzt voraus, dass seit dem Beginn der Bekanntmachung der beabsichtigten Veräußerung oder Verpachtung mindestens 14 Tage, oder wenn bei Aufschub der Genehmigung das Verkaufsobjekt beträchtlich an Wert verlieren würde, acht Tage vergangen sind.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40030185","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 118","id":"NOR40117952","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Äußerung des Gemeinschuldners**
-§118. (1) Der Masseverwalter hat dem Gemeinschuldner Gelegenheit zu geben, sich zu den in den §§116 und 117 bezeichneten Angelegenheiten zu äußern und das Ergebnis oder die einer solchen Äußerung entgegenstehenden Hindernisse dem Gläubigerausschuss und dem Konkursgericht mitzuteilen.
-(2) Das Konkursgericht hat dem Gemeinschuldner, soweit dies rechtzeitig möglich und im Hinblick auf Abs.1 noch geboten ist, Gelegenheit zur Äußerung (§175 Abs.3) zu geben.
+**Äußerung des Schuldners**
+§ 118. (1) Der Insolvenzverwalter hat dem Schuldner Gelegenheit zu geben, sich zu den in den §§ 116 und 117 bezeichneten Angelegenheiten zu äußern und das Ergebnis oder die einer solchen Äußerung entgegenstehenden Hindernisse dem Gläubigerausschuss und dem Insolvenzgericht mitzuteilen.
+(2) Das Insolvenzgericht hat dem Schuldner, soweit dies rechtzeitig möglich und im Hinblick auf Abs. 1 noch geboten ist, Gelegenheit zur Äußerung (§ 259 Abs. 3) zu geben.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40030186","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 119","id":"NOR40118494","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Gerichtliche Veräußerung.**
-**§119.**
-(1) Die zur Konkursmasse gehörenden Sachen sind nur dann gerichtlich zu veräußern, wenn dies auf Antrag des Masseverwalters vom Konkursgericht beschlossen wird.
+**§ 119.**
+(1) Die zur Insolvenzmasse gehörenden Sachen sind nur dann gerichtlich zu veräußern, wenn dies auf Antrag des Insolvenzverwalters vom Insolvenzgericht beschlossen wird.
 (2) Auf gerichtliche Veräußerungen sind die Vorschriften der Exekutionsordnung mit nachstehenden Abweichungen sinngemäß anzuwenden:
-- 1. dem Masseverwalter kommt die Stellung eines betreibenden Gläubigers zu;
-- 2. §200 Z3 EO, wonach vor Ablauf eines halben Jahres seit dem Antrag auf Einstellung eine neue Versteigerung nicht beantragt werden kann, sowie die Frist zum Antrag auf Änderung der gesetzlichen Versteigerungsbedingungen nach §146 Abs.2 EO und die Zweijahresfrist des §151 Abs.3 EO sind nicht anzuwenden;
-- 3. die Einhaltung der in §140 Abs.1 und §169 Abs.2 EO bestimmten Zwischenfristen für die Vornahme der Schätzung und der Versteigerung ist nicht erforderlich;
-- 4. der Kostenersatz des Masseverwalters für die Veräußerung einer Sondermasse richtet sich nach §82d.
+- 1. dem Insolvenzverwalter kommt die Stellung eines betreibenden Gläubigers zu;
+- 2. § 200 Z 3 EO, wonach vor Ablauf eines halben Jahres seit dem Antrag auf Einstellung eine neue Versteigerung nicht beantragt werden kann, sowie die Frist zum Antrag auf Änderung der gesetzlichen Versteigerungsbedingungen nach § 146 Abs. 2 EO und die Zweijahresfrist des § 151 Abs. 3 EO sind nicht anzuwenden;
+- 3. die Einhaltung der in § 140 Abs. 1 und § 169 Abs. 2 EO bestimmten Zwischenfristen für die Vornahme der Schätzung und der Versteigerung ist nicht erforderlich;
+- 4. der Kostenersatz des Insolvenzverwalters für die Veräußerung einer Sondermasse richtet sich nach § 82d.
 (3) Bei einer gerichtlichen Veräußerung hat das Exekutionsgericht die Veräußerung und die Verteilung des Erlöses unter die Absonderungsgläubiger vorzunehmen.
-(4) Der Masseverwalter kann in jedes gegen den Gemeinschuldner im Zuge befindliche Zwangsvollstreckungsverfahren als betreibender Gläubiger eintreten.
-(5) Der Gläubigerausschuß kann mit Genehmigung des Konkursgerichts beschließen, daß von der Veräußerung von Forderungen, deren Eintreibung keinen ausreichenden Erfolg verspricht, und von der Veräußerung von Sachen unbedeutenden Wertes abzusehen sei und daß diese Forderungen und Sachen dem Gemeinschuldner zur freien Verfügung überlassen werden.
+(4) Der Insolvenzverwalter kann in jedes gegen den Schuldner im Zuge befindliche Zwangsvollstreckungsverfahren als betreibender Gläubiger eintreten.
+(5) Der Gläubigerausschuß kann mit Genehmigung des Insolvenzgerichts beschließen, daß von der Veräußerung von Forderungen, deren Eintreibung keinen ausreichenden Erfolg verspricht, und von der Veräußerung von Sachen unbedeutenden Wertes abzusehen sei und daß diese Forderungen und Sachen dem Schuldner zur freien Verfügung überlassen werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12023362","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 120","id":"NOR40118495","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Veräußerung von Sachen, an denen ein Absonderungsrecht besteht.**
-**§120.**
-(1) Sind Sachen des Gemeinschuldners mit Pfandrecht belastet, so kann der Masseverwalter sie jederzeit durch Bezahlung der Pfandschuld einlösen und bei unbeweglichen Sachen durch Bezahlung der Pfandschuld in das Pfandrecht eintreten. Diese Bestimmung findet sinngemäß auf andere Absonderungsrechte Anwendung.
-(2) Sachen, an denen ein Absonderungsrecht besteht, können anders als durch gerichtliche Veräußerung nur verwertet werden, wenn der Masseverwalter den Absonderungsberechtigten von der beabsichtigten Veräußerung verständigt hat, und der Berechtigte nicht innerhalb vierzehn Tagen wirksam Widerspruch erhoben hat. Der Widerspruch ist wirksam, wenn der Absonderungsberechtigte glaubhaft macht, daß die gerichtliche Veräußerung für ihn erheblich vorteilhafter wäre. Über den Widerspruch entscheidet das Konkursgericht. Bei der Anwendung dieser Bestimmungen steht die Veräußerung einer Sache, die einen Markt- oder Börsenpreis hat, der gerichtlichen Veräußerung gleich, wenn die Veräußerung zum laufenden Preis erfolgt. Der Masseverwalter kann die Sache in dringenden Fällen, insbesondere wenn ihre Entwertung zu besorgen ist, mit Genehmigung des Konkursgerichts anders als durch gerichtliche Veräußerung verwerten. Gegen die nach diesen Bestimmungen ergehenden Beschlüsse ist kein Rechtsmittel zulässig.
-(3) Befinden sich solche Sachen in der Gewahrsame von Absonderungsgläubigern, deren Forderungen fällig sind, so kann das Konkursgericht auf Antrag des Masseverwalters nach Einvernehmung der Absonderungsgläubiger eine angemessene Frist bestimmen, innerhalb deren sie die Sache verwerten müssen. Wird die Sache innerhalb dieser Frist nicht verwertet, so kann das Konkursgericht deren Herausgabe zur Verwertung anordnen. Ein Rechtsmittel gegen diesen Beschluß ist unzulässig.
-(4) Die Vorschriften des Absatzes 3 finden auch auf Gläubiger Anwendung, die befugt sind, sich aus dem Pfande ohne gerichtliche Dazwischenkunft zu befriedigen; Anstalten, denen diese Befugnis auf Grund ihrer gesetzlich festgestellten oder staatlich genehmigten Satzungen zusteht, sind jedoch nur zur Erteilung der vom Masseverwalter geforderten Auskünfte verpflichtet.
+**§ 120.**
+(1) Sind Sachen des Schuldners mit Pfandrecht belastet, so kann der Insolvenzverwalter sie jederzeit durch Bezahlung der Pfandschuld einlösen und bei unbeweglichen Sachen durch Bezahlung der Pfandschuld in das Pfandrecht eintreten. Diese Bestimmung findet sinngemäß auf andere Absonderungsrechte Anwendung.
+(2) Sachen, an denen ein Absonderungsrecht besteht, können anders als durch gerichtliche Veräußerung nur verwertet werden, wenn der Insolvenzverwalter den Absonderungsberechtigten von der beabsichtigten Veräußerung verständigt hat, und der Berechtigte nicht innerhalb vierzehn Tagen wirksam Widerspruch erhoben hat. Der Widerspruch ist wirksam, wenn der Absonderungsberechtigte glaubhaft macht, daß die gerichtliche Veräußerung für ihn erheblich vorteilhafter wäre. Über den Widerspruch entscheidet das Insolvenzgericht. Bei der Anwendung dieser Bestimmungen steht die Veräußerung einer Sache, die einen Markt- oder Börsenpreis hat, der gerichtlichen Veräußerung gleich, wenn die Veräußerung zum laufenden Preis erfolgt. Der Insolvenzverwalter kann die Sache in dringenden Fällen, insbesondere wenn ihre Entwertung zu besorgen ist, mit Genehmigung des Insolvenzgerichts anders als durch gerichtliche Veräußerung verwerten. Gegen die nach diesen Bestimmungen ergehenden Beschlüsse ist kein Rechtsmittel zulässig.
+(3) Befinden sich solche Sachen in der Gewahrsame von Absonderungsgläubigern, deren Forderungen fällig sind, so kann das Insolvenzgericht auf Antrag des Insolvenzverwalters nach Einvernehmung der Absonderungsgläubiger eine angemessene Frist bestimmen, innerhalb deren sie die Sache verwerten müssen. Wird die Sache innerhalb dieser Frist nicht verwertet, so kann das Insolvenzgericht deren Herausgabe zur Verwertung anordnen. Ein Rechtsmittel gegen diesen Beschluß ist unzulässig.
+(4) Die Vorschriften des Absatzes 3 finden auch auf Gläubiger Anwendung, die befugt sind, sich aus dem Pfande ohne gerichtliche Dazwischenkunft zu befriedigen; Anstalten, denen diese Befugnis auf Grund ihrer gesetzlich festgestellten oder staatlich genehmigten Satzungen zusteht, sind jedoch nur zur Erteilung der vom Insolvenzverwalter geforderten Auskünfte verpflichtet.
 
 ## § 120a
-<!-- {"label":"§ 120a","id":"NOR40030187","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 120a","id":"NOR40118496","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Aufschiebung des Exekutionsverfahrens**
-§120a. (1) Das Exekutionsgericht hat auf Antrag des Masseverwalters oder auf Ersuchen des Konkursgerichts ein Exekutionsverfahren aufzuschieben, wenn eine andere Verwertung in Aussicht genommen ist (§120 Abs.2), es sei denn, die Verfahrensfortsetzung ist für den Absonderungsgläubiger zur Abwendung schwerer wirtschaftlicher Nachteile unerlässlich. Ein solcher Antrag oder ein solches Ersuchen kann hinsichtlich eines eingeleiteten Exekutionsverfahrens nur einmal gestellt werden. Die Frist des §256 Abs.2 EO verlängert sich um die Dauer der Aufschiebung.
-(2) Das Exekutionsgericht hat bei Veräußerung der Sache das Exekutionsverfahren auf Ersuchen des Konkursgerichts einzustellen, sonst nach einem vom Konkursgericht als wirksam erkannten Widerspruch des Absonderungsgläubigers oder nach Ablauf von 90 Tagen ab Einlangen des Aufschiebungsantrags oder des Ersuchens des Konkursgerichts beim Exekutionsgericht auf Antrag des Absonderungsgläubigers fortzusetzen.
+§ 120a. (1) Das Exekutionsgericht hat auf Antrag des Insolvenzverwalters oder auf Ersuchen des Insolvenzgerichts ein Exekutionsverfahren aufzuschieben, wenn eine andere Verwertung in Aussicht genommen ist (§ 120 Abs. 2), es sei denn, die Verfahrensfortsetzung ist für den Absonderungsgläubiger zur Abwendung schwerer wirtschaftlicher Nachteile unerlässlich. Ein solcher Antrag oder ein solches Ersuchen kann hinsichtlich eines eingeleiteten Exekutionsverfahrens nur einmal gestellt werden. Die Frist des § 256 Abs. 2 EO verlängert sich um die Dauer der Aufschiebung.
+(2) Das Exekutionsgericht hat bei Veräußerung der Sache das Exekutionsverfahren auf Ersuchen des Insolvenzgerichts einzustellen, sonst nach einem vom Insolvenzgericht als wirksam erkannten Widerspruch des Absonderungsgläubigers oder nach Ablauf von 90 Tagen ab Einlangen des Aufschiebungsantrags oder des Ersuchens des Insolvenzgerichts beim Exekutionsgericht auf Antrag des Absonderungsgläubigers fortzusetzen.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR12039511","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 121","id":"NOR40118497","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Rechnungslegung.**
-**§121.**
-(1) Der Masseverwalter hat auf jedesmalige Anordnung des Konkursgerichts, spätestens aber bei Beendigung seiner Tätigkeit, diesem Rechnung zu legen und erforderlichen Falles einen die Rechnung erläuternden Bericht zu erstatten.
-(2) Das Konkursgericht hat die Rechnung zu prüfen und erforderlichen Falles deren Richtigstellung oder Ergänzung durch den Masseverwalter zu veranlassen. Es kann zur Prüfung Sachverständige oder einzelne Mitglieder des Gläubigerausschusses zuziehen.
-(3) Zur Verhandlung über die Rechnung ist eine Tagsatzung anzuordnen, die öffentlich bekanntzumachen ist und zu der der Masseverwalter, dessen Nachfolger, die Mitglieder des Gläubigerausschusses, der Gemeinschuldner und sämtliche Konkursgläubiger mit dem Bemerken zu laden sind, daß sie in die Rechnung Einsicht nehmen und allfällige Bemängelungen bei der Tagsatzung oder vorher durch Schriftsatz vorbringen können.
+**§ 121.**
+(1) Der Insolvenzverwalter hat auf jedesmalige Anordnung des Insolvenzgerichts, spätestens aber bei Beendigung seiner Tätigkeit, diesem Rechnung zu legen und erforderlichen Falles einen die Rechnung erläuternden Bericht zu erstatten.
+(2) Das Insolvenzgericht hat die Rechnung zu prüfen und erforderlichen Falles deren Richtigstellung oder Ergänzung durch den Insolvenzverwalter zu veranlassen. Es kann zur Prüfung Sachverständige oder einzelne Mitglieder des Gläubigerausschusses zuziehen.
+(3) Zur Verhandlung über die Rechnung ist eine Tagsatzung anzuordnen, die öffentlich bekanntzumachen ist und zu der der Insolvenzverwalter, dessen Nachfolger, die Mitglieder des Gläubigerausschusses, der Schuldner und sämtliche Insolvenzgläubiger mit dem Bemerken zu laden sind, daß sie in die Rechnung Einsicht nehmen und allfällige Bemängelungen bei der Tagsatzung oder vorher durch Schriftsatz vorbringen können.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40030189","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 122","id":"NOR40117953","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Genehmigung oder Bemänglung.**
-**§122.**
-(1) Die Rechnung ist vom Konkursgericht zu genehmigen, wenn nach dem Ergebnisse der Prüfung ein Bedenken dagegen nicht obwaltet und Bemänglungen nicht vorgebracht worden sind oder wenn bei der Tagsatzung eine Einigung erzielt worden ist.
-(2) Andernfalls entscheidet das Konkursgericht nach Vornahme der erforderlichen Erhebungen (§173, Abs.5) unter Ausschluß des Rechtsweges.
-(3) Die Entscheidung ist öffentlich bekannt zu machen und dem Masseverwalter sowie dem Gemeinschuldner zuzustellen. Eine Verständigung der Gläubiger findet nur statt, wenn Bemängelungen Folge gegeben worden ist. Sonst sind nur die Gläubiger zu verständigen, deren Bemängelungen verworfen worden sind.
+**Genehmigung oder Bemängelung**
+§ 122. (1) Die Rechnung ist vom Insolvenzgericht zu genehmigen, wenn nach dem Ergebnis der Prüfung dagegen keine Bedenken bestehen und Bemängelungen nicht vorgebracht wurden.
+(2) Andernfalls entscheidet das Insolvenzgericht nach Vornahme der erforderlichen Erhebungen (§ 254 Abs. 5) unter Ausschluss des Rechtsweges.
+(3) Die Entscheidung ist öffentlich bekannt zu machen und dem Insolvenzverwalter sowie dem Schuldner zuzustellen. Eine Verständigung der Gläubiger findet nur statt, wenn Bemängelungen Folge gegeben worden ist. Sonst sind nur die Gläubiger zu verständigen, deren Bemängelungen verworfen worden sind.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR12023365","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 123","id":"NOR40117954","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Gesonderte Rechnung.**
-**§123.**
-Ist der Masseverwalter zugleich als Zwangsverwalter bestellt, so hat er über diese Verwaltung nach den Vorschriften der Exekutionsordnung gesondert Rechnung zu legen.
+**Siebenter Abschnitt**
+**Aufhebung des Insolvenzverfahrens**
+**Bekanntmachung und Verständigungen**
+§ 123. (1) Der Beschluss über die Aufhebung des Insolvenzverfahrens ist öffentlich bekanntzumachen. Der Eintritt der Rechtskraft des Beschlusses über die Aufhebung des Insolvenzverfahrens ist in der Insolvenzdatei anzumerken.
+(2) Für die Aufhebung des Insolvenzverfahrens gilt im Übrigen § 79 Abs. 2 und 3.
+
+## § 123a
+<!-- {"label":"§ 123a","id":"NOR40118029","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Aufhebung des Insolvenzverfahrens mangels Vermögens**
+§ 123a. Kommt im Lauf des Insolvenzverfahrens hervor, dass das Vermögen zur Deckung der Kosten des Insolvenzverfahrens nicht hinreicht, so ist das Insolvenzverfahren aufzuheben. Die Aufhebung unterbleibt, wenn ein angemessener Kostenvorschuss geleistet wird.
+
+## § 123b
+<!-- {"label":"§ 123b","id":"NOR40118030","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Aufhebung des Insolvenzverfahrens mit Einverständnis der Gläubiger**
+§ 123b. (1) Das Insolvenzverfahren ist aufzuheben, wenn nach Ablauf der Anmeldungsfrist alle Insolvenzgläubiger, die Forderungen angemeldet haben, und alle Massegläubiger der Aufhebung zustimmen.
+(2) Der ausdrücklichen Zustimmung eines Gläubigers bedarf es nicht, wenn seine Forderung befriedigt oder beim Insolvenzverwalter sichergestellt worden ist oder wenn bei bestrittenen Forderungen die Klagefrist abgelaufen und die Klage nicht spätestens an dem Tag, an dem die Aufhebung des Insolvenzverfahrens beantragt wird, angebracht worden ist.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR12023366","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 124","id":"NOR40117955","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Siebenter Abschnitt.**
-**Verteilung der Masse.**
 **Befriedigung der Massegläubiger.**
-**§124.**
+**§ 124.**
 (1) Die Massegläubiger sind ohne Rücksicht auf den Stand des Verfahrens zu befriedigen, sobald ihre Ansprüche feststehen und fällig sind.
-(2) Der Masseverwalter hat dafür zu sorgen, daß die erforderlichen Beträge rechtzeitig verfügbar sind.
-(3) Bei Verweigerung oder Verzögerung der Leistung können die Massegläubiger sich an das Konkursgericht um Abhilfe wenden oder ihre Ansprüche mit Klage gegen den Masseverwalter geltend machen.
+(2) Der Insolvenzverwalter hat dafür zu sorgen, daß die erforderlichen Beträge rechtzeitig verfügbar sind.
+(3) Bei Verweigerung oder Verzögerung der Leistung können die Massegläubiger sich an das Insolvenzgericht um Abhilfe wenden oder ihre Ansprüche mit Klage gegen den Insolvenzverwalter geltend machen.
 
 ## § 124a
-<!-- {"label":"§ 124a","id":"NOR40030191","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 124a","id":"NOR40117956","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Masseunzulänglichkeit**
-§124a. (1) Reicht die Konkursmasse nicht aus, um die Masseforderungen zu erfüllen, so hat dies der Masseverwalter unverzüglich dem Konkursgericht anzuzeigen und mit der Befriedigung der Massegläubiger innezuhalten. Er darf jedoch solche Rechtshandlungen vornehmen, die zur Verwaltung und zur Verwertung geboten sind. Daraus herrührende Masseforderungen sind unverzüglich zu befriedigen.
-(2) Das Konkursgericht hat die Masseunzulänglichkeit öffentlich bekannt zu machen. Ab diesem Zeitpunkt kann an den zur Konkursmasse gehörenden Sachen nur mehr wegen Masseforderungen nach Abs.1 dritter Satz ein richterliches Pfand- oder Befriedigungsrecht erworben werden.
-(3) Nach der Verwertung hat der Masseverwalter dem Konkursgericht einen Verteilungsentwurf im Sinne des §47 Abs.2 vorzulegen. Nach Durchführung der Verteilung hat das Konkursgericht den Konkurs aufzuheben (§166).
-(4) Können die Masseforderungen auf Grund geänderter Umstände wieder erfüllt werden, so hat der Masseverwalter dies dem Konkursgericht unverzüglich anzuzeigen. Ab der vom Konkursgericht zu veranlassenden öffentlichen Bekanntmachung der Massezulänglichkeit hat der Masseverwalter wieder nach §124 Abs.1 vorzugehen. Abs.2 zweiter Satz ist nicht mehr anzuwenden.
+§ 124a. (1) Reicht die Insolvenzmasse nicht aus, um die Masseforderungen zu erfüllen, so hat dies der Insolvenzverwalter unverzüglich dem Insolvenzgericht anzuzeigen und mit der Befriedigung der Massegläubiger innezuhalten. Er darf jedoch solche Rechtshandlungen vornehmen, die zur Verwaltung und zur Verwertung geboten sind. Daraus herrührende Masseforderungen sind unverzüglich zu befriedigen.
+(2) Das Insolvenzgericht hat die Masseunzulänglichkeit öffentlich bekannt zu machen. Ab diesem Zeitpunkt kann an den zur Insolvenzmasse gehörenden Sachen nur mehr wegen Masseforderungen nach Abs. 1 dritter Satz ein richterliches Pfand- oder Befriedigungsrecht erworben werden.
+(3) Nach der Verwertung hat der Insolvenzverwalter dem Insolvenzgericht einen Verteilungsentwurf im Sinne des § 47 Abs. 2 vorzulegen. Nach Durchführung der Verteilung hat das Insolvenzgericht das Insolvenzverfahren aufzuheben (§ 123a).
+(4) Können die Masseforderungen auf Grund geänderter Umstände wieder erfüllt werden, so hat der Insolvenzverwalter dies dem Insolvenzgericht unverzüglich anzuzeigen. Ab der vom Insolvenzgericht zu veranlassenden öffentlichen Bekanntmachung der Massezulänglichkeit hat der Insolvenzverwalter wieder nach § 124 Abs. 1 vorzugehen. Abs. 2 zweiter Satz ist nicht mehr anzuwenden.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40073774","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 125","id":"NOR40118498","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Insbesondere:**
-**a) Ansprüche des Masseverwalters.**
-**§125.**
-(1) Der Masseverwalter hat bei Beendigung seiner Tätigkeit, bei sonstigem Verluste spätestens in der Tagsatzung zur Prüfung der Schlussrechnung, seine Ansprüche auf Entlohnung sowie auf Ersatz der Barauslagen beim Konkursgericht geltend zu machen. Dabei hat er die für die Bemessung der Entlohnung maßgebenden Umstände, insbesondere die Bemessungsgrundlage für die Entlohnung und die Verdienstlichkeit seiner Tätigkeit, nachvollziehbar darzustellen. Das Konkursgericht kann dem Masseverwalter jederzeit auftragen, seine Ansprüche bekanntzugeben.
-(2) Über die Ansprüche des Masseverwalters hat das Konkursgericht nach Einvernehmung des Gläubigerausschusses und des Gemeinschuldners zu entscheiden. Es hat die Entlohnung entsprechend den Bestimmungen der §§82, 82a, 82b und 82c mit einem Pauschalbetrag festzusetzen. Die Entscheidung ist dem Masseverwalter, dem Gemeinschuldner und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung mit Rekurs anfechten. Die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls ist den anderen Rekursberechtigten zuzustellen. Diese können binnen 14 Tagen ab Zustellung des Rekurses eine Rekursbeantwortung anbringen. Das Gericht zweiter Instanz entscheidet endgültig.
-(3) Auf die Ansprüche des Masseverwalters können vom Konkursgericht nach Einvernehmung des Gläubigerausschusses Vorschüsse bewilligt werden.
-(4) Kosten des Masseverwalters, die er anläßlich der gerichtlichen Veräußerung von Sachen und der Verteilung des Erlöses beim Exekutionsgerichte zu beanspruchen hat, sind von diesem festzusetzen.
-(5) Vereinbarungen des Masseverwalters mit dem Gemeinschuldner oder den Gläubigern über die Höhe der Entlohnung und des Barauslagenersatzes sind ungültig.
+**a) Ansprüche des Insolvenzverwalters.**
+**§ 125.**
+(1) Der Insolvenzverwalter hat bei Beendigung seiner Tätigkeit, bei sonstigem Verluste spätestens in der Tagsatzung zur Prüfung der Schlussrechnung, seine Ansprüche auf Entlohnung sowie auf Ersatz der Barauslagen beim Insolvenzgericht geltend zu machen. Dabei hat er die für die Bemessung der Entlohnung maßgebenden Umstände, insbesondere die Bemessungsgrundlage für die Entlohnung und die Verdienstlichkeit seiner Tätigkeit, nachvollziehbar darzustellen. Das Insolvenzgericht kann dem Insolvenzverwalter jederzeit auftragen, seine Ansprüche bekanntzugeben.
+(2) Über die Ansprüche des Insolvenzverwalters hat das Insolvenzgericht nach Einvernehmung des Gläubigerausschusses und des Schuldners zu entscheiden. Es hat die Entlohnung entsprechend den Bestimmungen der §§ 82, 82a, 82b und 82c mit einem Pauschalbetrag festzusetzen. Die Entscheidung ist dem Insolvenzverwalter, dem Schuldner und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung mit Rekurs anfechten. Die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls ist den anderen Rekursberechtigten zuzustellen. Diese können binnen 14 Tagen ab Zustellung des Rekurses eine Rekursbeantwortung anbringen. Das Gericht zweiter Instanz entscheidet endgültig.
+(3) Auf die Ansprüche des Insolvenzverwalters können vom Insolvenzgericht nach Einvernehmung des Gläubigerausschusses Vorschüsse bewilligt werden.
+(4) Kosten des Insolvenzverwalters, die er anläßlich der gerichtlichen Veräußerung von Sachen und der Verteilung des Erlöses beim Exekutionsgerichte zu beanspruchen hat, sind von diesem festzusetzen.
+(5) Vereinbarungen des Insolvenzverwalters mit dem Schuldner oder den Gläubigern über die Höhe der Entlohnung und des Barauslagenersatzes sind ungültig.
 
 ## § 125a
-<!-- {"label":"§ 125a","id":"NOR12040955","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 125a","id":"NOR40118499","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Voraussichtliche Entlohnung bei Unternehmensfortführung**
-§125a. (1) Will der Masseverwalter für die Fortführung des Unternehmens eine zusätzliche Entlohnung beanspruchen, so hat er spätestens in der Berichtstagsatzung einen Kostenvoranschlag vorzulegen, in dem er die erforderlichen Tätigkeiten und die voraussichtliche Entlohnung je Monat darzulegen hat. Werden zusätzliche Tätigkeiten erforderlich und will der Masseverwalter eine gegenüber dem früheren Kostenvoranschlag um mehr als 15% höhere Entlohnung beanspruchen, so hat er einen weiteren Kostenvoranschlag vorzulegen. §125 Abs.1 Satz 2, Abs.2 und Abs.5 ist sinngemäß anzuwenden.
+§ 125a. (1) Will der Insolvenzverwalter für die Fortführung des Unternehmens eine zusätzliche Entlohnung beanspruchen, so hat er spätestens in der Berichtstagsatzung einen Kostenvoranschlag vorzulegen, in dem er die erforderlichen Tätigkeiten und die voraussichtliche Entlohnung je Monat darzulegen hat. Werden zusätzliche Tätigkeiten erforderlich und will der Insolvenzverwalter eine gegenüber dem früheren Kostenvoranschlag um mehr als 15% höhere Entlohnung beanspruchen, so hat er einen weiteren Kostenvoranschlag vorzulegen. § 125 Abs. 1 Satz 2, Abs. 2 und Abs. 5 ist sinngemäß anzuwenden.
 (2) Der Gläubigerausschuß ist zum Kostenvoranschlag einzuvernehmen, wenn dieser nicht in der Berichtstagsatzung erörtert wird.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12023368","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 126","id":"NOR40118500","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **b) Ansprüche der Mitglieder des Gläubigerausschusses**
-§126. Über die Höhe des von den Mitgliedern des Gläubigerausschusses beanspruchten Barauslagenersatzes oder einer besonderen Vergütung (§89 Abs.5) hat das Konkursgericht nach Vernehmung des Masseverwalters zu entscheiden. §125 Abs.2 und 5 ist sinngemäß anzuwenden.
+§ 126. Über die Höhe des von den Mitgliedern des Gläubigerausschusses beanspruchten Barauslagenersatzes oder einer besonderen Vergütung (§ 89 Abs. 5) hat das Insolvenzgericht nach Vernehmung des Insolvenzverwalters zu entscheiden. § 125 Abs. 2 und 5 ist sinngemäß anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40073775","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 127","id":"NOR40118501","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **c) Ansprüche der bevorrechteten Gläubigerschutzverbände**
-§127. (1) Über die Ansprüche der bevorrechteten Gläubigerschutzverbände hat das Konkursgericht nach Vernehmung des Masseverwalters und des Gläubigerausschusses zu entscheiden. §125 Abs.1, Abs.2 und Abs.5 ist mit der Maßgabe sinngemäß anzuwenden, dass Regelbelohnung (§87a Abs.1 und 2) ohne ziffernmäßig bestimmtes Begehren beantragt werden kann.
-(2) Die Entscheidung ist dem Gläubigerschutzverband, dem Gemeinschuldner, dem Masseverwalter und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung durch Rekurs anfechten; das Gericht zweiter Instanz entscheidet endgültig.
+§ 127. (1) Über die Ansprüche der bevorrechteten Gläubigerschutzverbände hat das Insolvenzgericht nach Vernehmung des Insolvenzverwalters und des Gläubigerausschusses zu entscheiden. § 125 Abs. 1, Abs. 2 und Abs. 5 ist mit der Maßgabe sinngemäß anzuwenden, dass Regelbelohnung (§ 87a Abs. 1 und 2) ohne ziffernmäßig bestimmtes Begehren beantragt werden kann.
+(2) Die Entscheidung ist dem Gläubigerschutzverband, dem Schuldner, dem Insolvenzverwalter und allen Mitgliedern des Gläubigerausschusses zuzustellen. Sie können die Entscheidung durch Rekurs anfechten; das Gericht zweiter Instanz entscheidet endgültig.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40041857","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 128","id":"NOR40117957","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Befriedigung der Konkursgläubiger.**
-**§128.**
-(1) Mit der Befriedigung der Konkursgläubiger kann erst nach der allgemeinen Prüfungstagsatzung begonnen werden.
-(2) Verteilungen an die Konkursgläubiger haben so oft stattzufinden, als ein hinreichendes Massevermögen vorhanden ist.
-(2a) Hat ein Konkursgläubiger im Rahmen eines ausländischen Insolvenzverfahrens eine Quote seiner Forderung erlangt, so nimmt er an der Verteilung erst dann teil, wenn die anderen Konkursgläubiger die gleiche Quote erlangt haben.
-(3) Die Verteilung hat der Masseverwalter nach Einvernehmung des Gläubigerausschusses und mit Zustimmung des Konkursgerichts vorzunehmen.
+**Zweites Hauptstück**
+**Verteilung**
+**Befriedigung der Insolvenzgläubiger.**
+**§ 128.**
+(1) Mit der Befriedigung der Insolvenzgläubiger kann erst nach der allgemeinen Prüfungstagsatzung begonnen werden.
+(2) Verteilungen an die Insolvenzgläubiger haben so oft stattzufinden, als ein hinreichendes Massevermögen vorhanden ist.
+(2a) Hat ein Insolvenzgläubiger im Rahmen eines ausländischen Insolvenzverfahrens eine Quote seiner Forderung erlangt, so nimmt er an der Verteilung erst dann teil, wenn die anderen Insolvenzgläubiger die gleiche Quote erlangt haben.
+(3) Die Verteilung hat der Insolvenzverwalter nach Einvernehmung des Gläubigerausschusses und mit Zustimmung des Insolvenzgerichts vorzunehmen.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR12039513","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 129","id":"NOR40118502","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Formlose Verteilung und Verteilungsentwurf.**
-**§129.**
-(1) In einfachen Fällen kann das Konkursgericht die vom Masseverwalter mit Zustimmung des Gläubigerausschusses vorgeschlagene Verteilung ohne vorhergehende Verständigung der Gläubiger genehmigen.
-(2) Trägt das Konkursgericht Bedenken, einer solchen Verteilung zuzustimmen, oder handelt es sich um schwierigere Verteilungen, insbesondere um Berücksichtigung von Konkursgläubigern, die nur mit dem Ausfalle ihrer Forderungen zu befriedigen sind, so hat der Masseverwalter einen vom Gläubigerausschuß genehmigten Verteilungsentwurf vorzulegen.
+**§ 129.**
+(1) In einfachen Fällen kann das Insolvenzgericht die vom Insolvenzverwalter mit Zustimmung des Gläubigerausschusses vorgeschlagene Verteilung ohne vorhergehende Verständigung der Gläubiger genehmigen.
+(2) Trägt das Insolvenzgericht Bedenken, einer solchen Verteilung zuzustimmen, oder handelt es sich um schwierigere Verteilungen, insbesondere um Berücksichtigung von Insolvenzgläubigern, die nur mit dem Ausfalle ihrer Forderungen zu befriedigen sind, so hat der Insolvenzverwalter einen vom Gläubigerausschuß genehmigten Verteilungsentwurf vorzulegen.
 (3) Im Verteilungsentwurfe sind sämtliche Forderungen in ihrer Rangordnung, ferner das zur Verteilung verfügbare Vermögen und die Beträge anzuführen, die auf jede einzelne Forderung entfallen.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40030195","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 130","id":"NOR40117958","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Entscheidung über den Verteilungsentwurf.**
-**§130.**
-(1) Das Konkursgericht hat die Vorlage des Verteilungsentwurfs nach dessen Prüfung und allfälliger Berichtigung und die darin vorgesehene Verteilungsquote öffentlich bekannt zu machen und den Gemeinschuldner sowie die Gläubiger davon mit dem Beifügen zu verständigen, dass es ihnen freisteht, Einsicht zu nehmen und binnen 14 Tagen ihre Erinnerungen anzubringen. Zugleich ist ihnen und dem Masseverwalter sowie den Mitgliedern des Gläubigerausschusses die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
-(2) Der Verteilungsentwurf ist vom Konkursgericht zu genehmigen, wenn nach dem Ergebnisse der Prüfung ein Bedenken dagegen nicht obwaltet und wenn Erinnerungen nicht vorgebracht oder bei der Tagsatzung zurückgezogen worden sind.
-(3) Andernfalls entscheidet das Konkursgericht nach Vornahme der erforderlichen Erhebungen (§173, Abs.5) unter Ausschluß des Rechtsweges.
-(4) Die Entscheidung ist öffentlich bekanntzumachen und dem Masseverwalter sowie dem Gemeinschuldner zuzustellen. Eine Verständigung der Gläubiger findet nur statt, wenn Erinnerungen Folge gegeben worden ist. Sonst sind nur die Gläubiger zu verständigen, deren Erinnerungen verworfen worden sind.
+**§ 130.**
+(1) Das Insolvenzgericht hat die Vorlage des Verteilungsentwurfs nach dessen Prüfung und allfälliger Berichtigung und die darin vorgesehene Verteilungsquote öffentlich bekannt zu machen und den Schuldner sowie die Gläubiger davon mit dem Beifügen zu verständigen, dass es ihnen freisteht, Einsicht zu nehmen und binnen 14 Tagen ihre Erinnerungen anzubringen. Zugleich ist ihnen und dem Insolvenzverwalter sowie den Mitgliedern des Gläubigerausschusses die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
+(2) Der Verteilungsentwurf ist vom Insolvenzgericht zu genehmigen, wenn nach dem Ergebnisse der Prüfung ein Bedenken dagegen nicht obwaltet und wenn Erinnerungen nicht vorgebracht oder bei der Tagsatzung zurückgezogen worden sind.
+(3) Andernfalls entscheidet das Insolvenzgericht nach Vornahme der erforderlichen Erhebungen (§ 254 Abs. 5) unter Ausschluß des Rechtsweges.
+(4) Die Entscheidung ist öffentlich bekanntzumachen und dem Insolvenzverwalter sowie dem Schuldner zuzustellen. Eine Verständigung der Gläubiger findet nur statt, wenn Erinnerungen Folge gegeben worden ist. Sonst sind nur die Gläubiger zu verständigen, deren Erinnerungen verworfen worden sind.
 (5) Beträge, deren Auszahlung von der Entscheidung über die Erinnerungen abhängig ist, sind bis zur Rechtskraft der Entscheidung bei Gericht zu erlegen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR12023373","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 131","id":"NOR40118503","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Berücksichtigung bestrittener Forderungen bei der Verteilung.**
-**§131.**
+**§ 131.**
 (1) Sind Forderungen bestritten, so können Verteilungen auf die im Range gleichstehenden Forderungen stattfinden, wenn der auf die bestrittene Forderung entfallende Betrag bei Gericht erlegt wird.
 (2) Ist der volle Betrag der bestrittenen Forderung erlegt worden, so können Verteilungen auf Forderungen stattfinden, die der bestrittenen Forderung im Range nachstehen.
-(3) Bestrittene Forderungen sind jedoch nur zu berücksichtigen, wenn die Frist zur Erhebung der Klage (§110, Absatz 4) noch offen oder wenn die Klage spätestens an dem Tage eingebracht worden ist, an dem der Masseverwalter den Antrag auf Verteilung gestellt hat.
+(3) Bestrittene Forderungen sind jedoch nur zu berücksichtigen, wenn die Frist zur Erhebung der Klage (§ 110, Absatz 4) noch offen oder wenn die Klage spätestens an dem Tage eingebracht worden ist, an dem der Insolvenzverwalter den Antrag auf Verteilung gestellt hat.
 (4) Vollstreckbare Forderungen gelten nur dann als bestritten, wenn der Bestreitende innerhalb der Frist seinen Widerspruch mit Klage geltend gemacht hat.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40070487","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 132","id":"NOR40117959","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Berücksichtigung der Absonderungs- und Ausfallsgläubiger bei der Verteilung.**
-**§132.**
-(1) Konkursgläubiger, die zugleich Absonderungsgläubiger sind, sind bei Verteilungen, die der Verteilung des Erlöses aus der Sondermasse vorhergehen, mit dem ganzen Betrage ihrer Forderungen zu berücksichtigen.
+**§ 132.**
+(1) Insolvenzgläubiger, die zugleich Absonderungsgläubiger sind, sind bei Verteilungen, die der Verteilung des Erlöses aus der Sondermasse vorhergehen, mit dem ganzen Betrage ihrer Forderungen zu berücksichtigen.
 (2) Stellt sich bei der nachfolgenden Verteilung des Erlöses aus der Sondermasse heraus, daß der Gläubiger bei der Verteilung mehr erhalten hat, als der nach der Höhe des tatsächlichen Ausfalles zu bemessende Anteil beträgt, so ist der Mehrbetrag unmittelbar aus der Sondermasse an die allgemeine Masse zurückzustellen.
-(3) Die vorstehenden Bestimmungen gelten sinngemäß auch für die Forderungen der Gläubiger einer im Konkurse befindlichen eingetragenen Personengesellschaft, die ihre Forderungen zugleich im Konkurs eines persönlich haftenden Gesellschafters angemeldet haben.
-(4) Konkursgläubiger, die zur Sicherung ihrer Ansprüche bestimmte Vermögensstücke des Gemeinschuldners, insbesondere Buchforderungen erworben haben oder denen für ihre Forderung ein Pfandrecht an einem nicht im Inlande gelegenen unbeweglichen Vermögen des Gemeinschuldners zusteht, sind nur mit dem Betrage des mutmaßlichen Ausfalles zu berücksichtigen. Die Höhe dieses Ausfalles ist von dem Konkursgläubiger bis zum Ablaufe der für die Anbringung von Erinnerungen festgesetzten Frist dem Masseverwalter glaubhaft zu machen und vom Konkursgericht zu genehmigen.
-(5) Die Bestimmungen des Absatzes 2 gelten auch für die im Absatz 4 genannten Konkursgläubiger. Wenn sie jedoch bei der Verteilung weniger erhalten haben, als der nach der Höhe des tatsächlichen Ausfalles zu bemessende Anteil beträgt, ist ihnen der Unterschied aus der Masse zu vergüten.
+(3) Die vorstehenden Bestimmungen gelten sinngemäß auch für die Forderungen der Gläubiger einer im Insolvenzverfahren befindlichen eingetragenen Personengesellschaft, die ihre Forderungen zugleich im Insolvenzverfahren eines unbeschränkt haftenden Gesellschafters angemeldet haben.
+(4) Insolvenzgläubiger, die zur Sicherung ihrer Ansprüche bestimmte Vermögensstücke des Schuldners, insbesondere Buchforderungen erworben haben oder denen für ihre Forderung ein Pfandrecht an einem nicht im Inlande gelegenen unbeweglichen Vermögen des Schuldners zusteht, sind nur mit dem Betrage des mutmaßlichen Ausfalles zu berücksichtigen. Die Höhe dieses Ausfalles ist von dem Insolvenzgläubiger bis zum Ablaufe der für die Anbringung von Erinnerungen festgesetzten Frist dem Insolvenzverwalter glaubhaft zu machen und vom Insolvenzgericht zu genehmigen.
+(5) Die Bestimmungen des Absatzes 2 gelten auch für die im Absatz 4 genannten Insolvenzgläubiger. Wenn sie jedoch bei der Verteilung weniger erhalten haben, als der nach der Höhe des tatsächlichen Ausfalles zu bemessende Anteil beträgt, ist ihnen der Unterschied aus der Masse zu vergüten.
+(6) Bei der Berechnung des Ausfalls haben die nach Eröffnung des Insolvenzverfahrens anfallenden Zinsen und Kosten außer Betracht zu bleiben.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12023375","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 133","id":"NOR40118504","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Erlag bei Gericht.**
-**§133.**
-(1) Beträge, die auf bestrittene Forderungen sowie auf Forderungen entfallen, die nur auf Sicherheitsleistung gerichtet oder die gemäß §132, Absatz 4, nur mit dem Ausfalle zu befriedigen sind, hat der Masseverwalter bei Gericht zu erlegen.
+**§ 133.**
+(1) Beträge, die auf bestrittene Forderungen sowie auf Forderungen entfallen, die nur auf Sicherheitsleistung gerichtet oder die gemäß § 132, Absatz 4, nur mit dem Ausfalle zu befriedigen sind, hat der Insolvenzverwalter bei Gericht zu erlegen.
 (2) Das Gleiche gilt von Beträgen, die auf bedingte Forderungen entfallen, es sei denn, daß die Bedingung auflösend ist und daß der Gläubiger Sicherheit leistet.
 
 ## § 134
@@ -1529,563 +1583,629 @@ Ist der Masseverwalter zugleich als Zwangsverwalter bestellt, so hat er über di
 (2) Ein solcher Anspruch steht den Gläubigern nicht zu, deren Forderungen wegen nicht rechtzeitiger Anbringung der Klage (§ 131, Absatz 3) bei der Verteilung unberücksichtigt geblieben sind.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR12023377","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 135","id":"NOR40118505","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Vollzug der Verteilung.**
-**§135.**
-Der Vollzug jeder Verteilung ist dem Konkursgericht vom Masseverwalter nachzuweisen.
+**§ 135.**
+Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nachzuweisen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR12023378","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 136","id":"NOR40118506","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Schlußverteilung.**
-**§136.**
-(1) Ist die Masse vollständig verwertet und über sämtliche bestrittenen Forderungen endgültig entschieden, so ist nach Feststellung der Ansprüche des Masseverwalters und Genehmigung der Schlußrechnung die Schlußverteilung vorzunehmen.
-(2) Die Schlußverteilung kann nur auf Grund eines Verteilungsentwurfes im Sinne des §129, Absatz 2 und 3, stattfinden.
-(3) Auf die Schlußverteilung und das Verfahren sind die Vorschriften der §§130 bis 135 anzuwenden.
+**§ 136.**
+(1) Ist die Masse vollständig verwertet und über sämtliche bestrittenen Forderungen endgültig entschieden, so ist nach Feststellung der Ansprüche des Insolvenzverwalters und Genehmigung der Schlußrechnung die Schlußverteilung vorzunehmen.
+(2) Die Schlußverteilung kann nur auf Grund eines Verteilungsentwurfes im Sinne des § 129, Absatz 2 und 3, stattfinden.
+(3) Auf die Schlußverteilung und das Verfahren sind die Vorschriften der §§ 130 bis 135 anzuwenden.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR12023379","since":"1915-01-01"} -->
+<!-- {"label":"§ 137","id":"NOR40117960","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§137.**
+**§ 137.**
 (1) Die Schlußverteilung darf nicht deshalb aufgeschoben werden, weil noch nicht feststeht, ob und inwieweit Sicherstellungsbeträge zur Deckung von Forderungen an die Masse zurückfallen werden.
-(2) Ist der Eintritt einer Bedingung so unwahrscheinlich, daß die bedingte Forderung gegenwärtig keinen Vermögenswert hat, so ist von dem gerichtlichen Erlage des auf die Forderung entfallenden Betrages Umgang zu nehmen.
-(3) Gläubiger, die gemäß §132, Absatz 4, nur mit dem Ausfalle ihrer Forderung zu befriedigen sind, werden bei der Schlußverteilung nur dann berücksichtigt, wenn die Höhe ihres Ausfalles dem Masseverwalter vor Ablauf der für die Erinnerungen festgesetzten Frist nachgewiesen und vom Konkursgericht genehmigt worden ist.
+(2) Ist der Eintritt einer Bedingung so unwahrscheinlich, dass die bedingte Forderung gegenwärtig keinen Vermögenswert hat, so ist der auf die Forderung entfallende Betrag nicht gerichtlich zu erlegen.
+(3) Gläubiger, die gemäß § 132, Absatz 4, nur mit dem Ausfalle ihrer Forderung zu befriedigen sind, werden bei der Schlußverteilung nur dann berücksichtigt, wenn die Höhe ihres Ausfalles dem Insolvenzverwalter vor Ablauf der für die Erinnerungen festgesetzten Frist nachgewiesen und vom Insolvenzgericht genehmigt worden ist.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40021810","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 138","id":"NOR40118507","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Nach der Schlußverteilung freiwerdendes oder zum Vorschein kommendes Konkursvermögen.**
-**§138.**
-(1) Wenn nach dem Vollzuge der Schlußverteilung Beträge, die bei Gericht erlegt worden sind, für die Masse frei werden oder wenn sonst bezahlte Beträge in die Masse zurückfließen, so sind sie auf Grund des Schlußverteilungsentwurfes vom Masseverwalter mit Genehmigung des Konkursgerichts zu verteilen. Der Nachweis darüber ist dem Konkursgericht vorzulegen.
-(2) Das Gleiche gilt, wenn nach der Schlußverteilung oder nach der Aufhebung des Konkurses Vermögensstücke ermittelt werden, die zur Konkursmasse gehören.
-(3) Das Konkursgericht kann von einer nachträglichen Verteilung nach allfälliger Einvernehmung des Masseverwalters und des Gläubigerausschusses absehen und den zur Verfügung stehenden Betrag dem Gemeinschuldner überlassen, wenn dies mit Rücksicht auf die Geringfügigkeit des Betrages und die Kosten einer nachträglichen Verteilung entsprechend erscheint.
-(4) Konkursgläubiger, die weniger als 10Euro erhalten würden, sind nicht zu berücksichtigen. Dieser Betrag erhöht die den anderen Konkursgläubigern zukommenden Beträge.
+**Nach der Schlußverteilung freiwerdendes oder zum Vorschein kommendes Insolvenzvermögen.**
+**§ 138.**
+(1) Wenn nach dem Vollzuge der Schlußverteilung Beträge, die bei Gericht erlegt worden sind, für die Masse frei werden oder wenn sonst bezahlte Beträge in die Masse zurückfließen, so sind sie auf Grund des Schlußverteilungsentwurfes vom Insolvenzverwalter mit Genehmigung des Insolvenzgerichts zu verteilen. Der Nachweis darüber ist dem Insolvenzgericht vorzulegen.
+(2) Das Gleiche gilt, wenn nach der Schlußverteilung oder nach der Aufhebung des Insolvenzverfahrens Vermögensstücke ermittelt werden, die zur Insolvenzmasse gehören.
+(3) Das Insolvenzgericht kann von einer nachträglichen Verteilung nach allfälliger Einvernehmung des Insolvenzverwalters und des Gläubigerausschusses absehen und den zur Verfügung stehenden Betrag dem Schuldner überlassen, wenn dies mit Rücksicht auf die Geringfügigkeit des Betrages und die Kosten einer nachträglichen Verteilung entsprechend erscheint.
+(4) Insolvenzgläubiger, die weniger als 10 Euro erhalten würden, sind nicht zu berücksichtigen. Dieser Betrag erhöht die den anderen Insolvenzgläubigern zukommenden Beträge.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR12040957","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 139","id":"NOR40117961","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Aufhebung des Konkurses.**
-**§139.**
-(1) Ist der Vollzug der Schlußverteilung nachgewiesen, so ist der Konkurs vom Konkursgerichte aufzuheben.
-(2) Für die Aufhebung des Konkurses gelten die Vorschriften des §79. Der Eintritt der Rechtskraft des Beschlusses über die Aufhebung des Konkurses nach dieser und den sonstigen Bestimmungen ist in der Insolvenzdatei anzumerken.
+**Aufhebung des Insolvenzverfahrens**
+§ 139. Ist der Vollzug der Schlussverteilung nachgewiesen, so ist das Insolvenzverfahren vom Insolvenzgericht aufzuheben.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR12039517","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 140","id":"NOR40117962","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Achter Abschnitt.**
-**Zwangsausgleich.**
-**Antrag und Einleitung des Verfahrens.**
-**§140.**
-(1) Der Gemeinschuldner (§164, Absatz 1) kann im Laufe des Konkursverfahrens den Antrag auf Abschließung eines Zwangsausgleiches stellen. Im Antrage ist anzugeben, in welcher Weise die Gläubiger befriedigt oder sichergestellt werden sollen.
-(2) Wird ein solcher Antrag gestellt und vom Konkursgerichte nicht als unzulässig zurückgewiesen, so kann das Konkursgericht nach Einvernehmung des Masseverwalters und des Gläubigerausschusses anordnen, daß mit der Verwertung der Konkursmasse bis zur Beschlußfassung durch die Gläubigerversammlung innegehalten wird.
-(3) (Anm.: aufgehoben durch BGBl.I Nr.114/1997)
+**Drittes Hauptstück**
+**Sanierungsplan**
+**Erster Abschnitt**
+**Allgemeines**
+**Antrag auf Abschluss eines Sanierungsplans**
+§ 140. (1) Der Schuldner kann bereits zugleich mit dem Antrag auf Eröffnung des Insolvenzverfahrens oder danach bis zur Aufhebung des Insolvenzverfahrens den Abschluss eines Sanierungsplans beantragen. Im Antrag ist anzugeben, in welcher Weise die Gläubiger befriedigt oder sichergestellt werden sollen.
+(2) Wird der Antrag vom Insolvenzgericht nicht als unzulässig zurückgewiesen, so kann das Insolvenzgericht nach Einvernehmung des Insolvenzverwalters und des Gläubigerausschusses anordnen, dass mit der Verwertung der Insolvenzmasse bis zur Beschlussfassung durch die Gläubigerversammlung innegehalten wird.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40045385","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 141","id":"NOR40117963","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Unzulässigkeit des Ausgleichsverfahrens**
-§141. Der Antrag ist unzulässig:
-- 1. solange der Gemeinschuldner flüchtig ist oder wenn er nach Eintritt der Zahlungsunfähigkeit wegen betrügerischer Krida rechtskräftig verurteilt worden ist;
-- 2. solange der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) trotz Auftrag nicht vorgelegt und nicht vor dem Konkursgericht unterfertigt hat;
-- 3. wenn der Inhalt des Ausgleichsvorschlags gegen die §§149 bis 151 oder gegen zwingende Rechtsvorschriften verstößt oder wenn den Konkursgläubigern nicht angeboten wird, innerhalb von zwei Jahren vom Tag der Annahme des Ausgleichsvorschlags mindestens 20% der Forderungen zu bezahlen. Natürliche Personen, die kein Unternehmen betreiben, müssen anbieten, mindestens 30% der Forderungen zu bezahlen, wenn sie eine Zahlungsfrist von über zwei Jahren in Anspruch nehmen; diese darf jedoch fünf Jahre nicht übersteigen;
-- 4. wenn der Gemeinschuldner den Zwangsausgleich mißbräuchlich vorschlägt, insbesondere, wenn der Antrag offenbar Verschleppungszwecken dient;
-- 5. wenn die Erfüllung des Ausgleichs voraussichtlich nicht möglich sein wird, wobei Forderungen aus Eigenkapital ersetzenden Leistungen nicht zu berücksichtigen sind;
-- 6. wenn vor weniger als zehn Jahren ein Abschöpfungsverfahren eingeleitet wurde.
+**Inhalt und Unzulässigkeit des Sanierungsplans**
+§ 141. (1) Den Insolvenzgläubigern muss angeboten werden, die Quote innerhalb von längstens zwei Jahren vom Tag der Annahme des Sanierungsplans zu zahlen. Die Quote hat mindestens 20 % der Forderungen zu betragen. Natürliche Personen, die kein Unternehmen betreiben, können eine Zahlungsfrist von über zwei Jahren in Anspruch nehmen; diese Zahlungsfrist darf jedoch fünf Jahre nicht übersteigen.
+(2) Der Antrag ist unzulässig:
+- 1. solange der Schuldner flüchtig ist;
+- 2. wenn der Schuldner nach Eintritt der Zahlungsunfähigkeit wegen betrügerischer Krida rechtskräftig verurteilt worden ist;
+- 3. solange der Schuldner trotz Auftrag das Vermögensverzeichnis nicht vorgelegt und nicht vor dem Insolvenzgericht unterfertigt hat;
+- 4. wenn der Inhalt des Vorschlags gegen die §§ 149 bis 151 oder gegen zwingende Rechtsvorschriften verstößt;
+- 5. wenn der Schuldner den Sanierungsplan missbräuchlich vorschlägt, insbesondere wenn der Antrag offenbar Verschleppungszwecken dient;
+- 6. wenn die Erfüllung des Sanierungsplans offensichtlich nicht möglich sein wird, wobei Forderungen aus Eigenkapital ersetzenden Leistungen nicht zu berücksichtigen sind.
+(3) Ist der Schuldner eine juristische Person, so ist Abs. 2 mit der Besonderheit anzuwenden, dass
+- 1. die Voraussetzungen des Abs. 2 Z 1 und 3 auf alle organschaftlichen Vertreter zutreffen müssen und
+- 2. die Voraussetzung des Abs. 2 Z 2 auf zumindest einen der organschaftlichen Vertreter zutreffen muss.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR12023384","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 142","id":"NOR40117964","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Vorprüfung.**
-**§142.**
-Das Konkursgericht kann einen Ausgleichsantrag nach Einvernehmung des Masseverwalters und des Gläubigerausschusses zurückweisen:
-- 1. wenn der Gemeinschuldner in den letzten fünf Jahren in Konkurs verfallen war oder wenn der Konkurs nur mangels eines hinreichenden Vermögens nicht eröffnet worden ist;
-- 2. wenn in dieser Zeit ein nach der Ausgleichsordnung eröffnetes Ausgleichsverfahren eingestellt oder beendigt worden ist;
-- 3. wenn es infolge der Beschaffenheit oder des Mangels geschäftlicher Aufzeichnungen des Gemeinschuldners nicht möglich ist, einen hinreichenden Überblick über dessen Vermögenslage zu gewinnen;
-- 4. wenn ein Zwangsausgleichsantrag von den Gläubigern abgelehnt oder vom Gemeinschuldner nach der öffentlichen Bekanntmachung der Ausgleichstagsatzung zurückgezogen oder wenn der Zwangsausgleich vom Gerichte nicht bestätigt worden ist.
+**Vorprüfung**
+§ 142. Das Insolvenzgericht kann einen Sanierungsplanantrag nach Einvernehmung des Insolvenzverwalters und des Gläubigerausschusses zurückweisen:
+- 1. wenn über das Vermögen des Schuldners in den letzten fünf Jahren ein Insolvenzverfahren eröffnet worden ist oder wenn innerhalb dieser Frist das Insolvenzverfahren mangels eines kostendeckenden Vermögens nicht eröffnet worden ist;
+- 2. wenn es infolge der Beschaffenheit oder des Mangels geschäftlicher Aufzeichnungen des Schuldners nicht möglich ist, einen hinreichenden Überblick über dessen Vermögenslage zu gewinnen;
+- 3. wenn ein Sanierungsplan von den Gläubigern abgelehnt oder vom Schuldner nach der öffentlichen Bekanntmachung der Sanierungsplantagsatzung zurückgezogen oder wenn der Sanierungsplan vom Gericht nicht bestätigt worden ist.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR12023385","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 143","id":"NOR40117965","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Berechtigung zur Stimmführung.**
-**§143.**
+**§ 143.**
 (1) Gläubigern, deren Rechte durch den Inhalt des Ausgleiches keinen Abbruch erleiden, gebührt kein Stimmrecht.
-(2) Konkursgläubigern, die nach Eintritt der Zahlungsunfähigkeit die Forderung durch Abtretung erworben haben, gebührt für diese Forderung kein Stimmrecht, wenn dagegen von einem stimmberechtigten Konkursgläubiger, der seine Forderung innerhalb der Anmeldungsfrist angemeldet hat, Widerspruch erhoben wird. Diesen Widerspruch kann derjenige, der die Stimme beansprucht, durch den Nachweis entkräften, daß dem Widersprechenden die Einlösung seiner Forderung unter gleich günstigen Bedingungen, wie sie dem Abtretenden gewährt worden sind, vor der Prüfungstagsatzung unter Setzung einer achttägigen Frist schriftlich angeboten worden ist und daß diese Bedingungen der wirtschaftlichen Lage des Gemeinschuldners unmittelbar vor der Konkurseröffnung oder, wenn die Forderung früher abgetreten worden ist, dessen wirtschaftlicher Lage zur Zeit der Abtretung entsprochen haben.
-(3) Die Bestimmungen des Abs.2 finden keine Anwendung, wenn der Konkursgläubiger die Forderung auf Grund eines vor Eintritt der Zahlungsunfähigkeit eingegangenen Verpflichtungsverhältnisses übernommen hat.
-(4) Im übrigen gelten die Vorschriften des §93 über das Stimmrecht.
+(2) Im übrigen gelten die Vorschriften des § 93 über das Stimmrecht.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR12023386","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 144","id":"NOR40117966","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§144.**
-(1) Mehreren Konkursgläubigern, denen eine Forderung gemeinschaftlich zusteht oder deren Forderungen bis zum Eintritte der Zahlungsunfähigkeit des Gemeinschuldners eine einzige Forderung gebildet haben, gebührt nur eine Stimme. Diese Vorschrift ist sinngemäß anzuwenden, wenn an der Forderung des Konkursgläubigers ein Pfandrecht besteht.
-(2) Die mehreren Personen müssen sich über die Ausübung des Stimmrechtes einigen.
-(3) Einem Gläubiger, der mehrere Forderungen angemeldet hat, gebührt nur eine Stimme. Für eine Forderung, die er nach Eintritt der Zahlungsunfähigkeit des Gemeinschuldners durch Abtretung erworben hat, gebührt ihm, soweit ihm dafür gemäß §143 Abs.2 überhaupt ein Stimmrecht zusteht, auch die Stimme des Gläubigers, dem die Forderung vor Eintritt der Zahlungsunfähigkeit des Gemeinschuldners zustand.
+**Gemeinschaftliche Forderung**
+§ 144. (1) Mehreren Insolvenzgläubigern, denen eine Forderung gemeinschaftlich zusteht oder deren Forderungen bis zur Eröffnung des Insolvenzverfahrens eine einheitliche Forderung gebildet haben, gebührt nur eine Stimme. Diese Vorschrift ist sinngemäß anzuwenden, wenn an der Forderung des Insolvenzgläubigers ein Pfandrecht besteht.
+(2) Die mehreren Personen müssen sich über die Ausübung des Stimmrechts einigen.
+(3) Einem Gläubiger, der mehrere Forderungen angemeldet hat, gebührt nur eine Stimme. Für eine Forderung, die er nach Eröffnung des Insolvenzverfahrens durch Abtretung erworben hat, gebührt ihm, soweit ihm dafür gemäß § 94 überhaupt ein Stimmrecht zusteht, auch die Stimme des Gläubigers, dem die Forderung vor Eröffnung des Insolvenzverfahrens zustand.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40073776","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 145","id":"NOR40117967","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Ausgleichstagsatzung.**
-**§145.**
-(1) Die Tagsatzung zur Verhandlung und Beschlußfassung über den Ausgleich kann nicht vor Abhaltung der Prüfungstagsatzung stattfinden. Mit ihr ist die Rechnungslegungstagsatzung (§121 Abs.3) zu verbinden.
-(2) Die Tagsatzung ist öffentlich bekannt zu machen. Außerdem sind der Gemeinschuldner und die Personen, die sich zur Übernahme einer Haftung für seine Verbindlichkeiten bereit erklären, ferner der Masseverwalter, die Mitglieder des Gläubigerausschusses und die übrigen stimmberechtigten Konkursgläubiger besonders zu laden. Gleichzeitig ist den Konkursgläubigern je eine Abschrift des Ausgleichsantrags, die der Gemeinschuldner beizubringen hat, zuzustellen und der wesentliche Inhalt des Ausgleichsvorschlags öffentlich bekannt zu machen.
-(3) Der Gemeinschuldner hat bei der Tagsatzung persönlich zu erscheinen. Seine Vertretung durch einen Bevollmächtigten ist nur zulässig, wenn er durch wichtige Gründe am persönlichen Erscheinen verhindert ist und wenn das Ausbleiben vom Konkursgericht als gerechtfertigt erklärt wird. Andernfalls gilt der Ausgleichsantrag als zurückgezogen.
-(4) Ändert der Gemeinschuldner bei der Tagsatzung den Ausgleichsvorschlag oder unterbreitet er einen neuen Vorschlag, so hat das Gericht, wenn nicht alle stimmberechtigten Konkursgläubiger anwesend sind, die Abstimmung hierüber nur zuzulassen, wenn der geänderte oder der neue Ausgleichsvorschlag für die Konkursgläubiger nicht ungünstiger ist.
-(5) Als nicht ungünstiger ist ein Vorschlag des Gemeinschuldners, sein Vermögen innerhalb einer im Ausgleich zu bestimmenden Frist Sachwaltern der Konkursgläubiger zur Ausgleichserfüllung zu übergeben, dann anzusehen, wenn
-- 1. zu erwarten ist, daß die Konkursgläubiger die zuletzt angebotene Quote insgesamt erhalten werden und
-- 2. nach dem Vorschlag des Gemeinschuldners der Ausfall, den sie erleiden (§156), wenn diese Quote bei Beendigung der Tätigkeit der Sachwalter nicht erreicht sein sollte, nicht den auf die Quote noch fehlenden Betrag umfaßt.
+**Sanierungsplantagsatzung**
+§ 145. (1) Die Tagsatzung zur Verhandlung und Beschlussfassung über den Sanierungsplan darf nicht vor der Prüfungstagsatzung stattfinden. Sie ist mit der Rechnungslegungstagsatzung (§ 121 Abs. 3) zu verbinden.
+(2) Die Tagsatzung ist öffentlich bekannt zu machen. Außerdem sind der Schuldner und die Personen, die sich zur Übernahme einer Haftung für seine Verbindlichkeiten bereit erklären, sowie der Insolvenzverwalter, die Mitglieder des Gläubigerausschusses und die übrigen stimmberechtigten Insolvenzgläubiger besonders zu laden. Gleichzeitig ist den Insolvenzgläubigern je eine Abschrift des Antrages auf Abschluss eines Sanierungsplans, die der Schuldner beizubringen hat, zuzustellen und der wesentliche Inhalt des Sanierungsplans öffentlich bekannt zu machen.
+(3) Der Schuldner hat an der Tagsatzung persönlich teilzunehmen. Seine Vertretung durch einen Bevollmächtigten ist nur zulässig, wenn er aus wichtigen Gründen verhindert ist und das Insolvenzgericht sein Ausbleiben für gerechtfertigt erklärt. Andernfalls gilt der Antrag auf Abschluss eines Sanierungsplans als zurückgezogen.
 
 ## § 145a
-<!-- {"label":"§ 145a","id":"NOR40073777","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 145a","id":"NOR40117968","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Änderung des Sanierungsplans**
+§ 145a. Ändert der Schuldner bei der Tagsatzung den Sanierungsplan oder unterbreitet er einen neuen Vorschlag, so hat das Insolvenzgericht, wenn nicht alle stimmberechtigten Insolvenzgläubiger anwesend sind, die Abstimmung hierüber nur zuzulassen, wenn der geänderte oder der neue Vorschlag für die Insolvenzgläubiger nicht ungünstiger ist.
+
+## § 145b
+<!-- {"label":"§ 145b","id":"NOR40118031","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Besonderheiten der Rechnungslegung**
-§145a. (1) Der Masseverwalter hat
-- 1. dem Konkursgericht spätestens 14 Tage vor der Ausgleichstagsatzung Rechnung zu legen und
-- 2. in der Ausgleichstagsatzung die Rechnung zu ergänzen.
-(2) Für den Zeitraum bis zum Eintritt der Rechtskraft der Bestätigung des Ausgleichs hat der Masseverwalter nur dann eine weitere ergänzende Rechnung zu legen, wenn der Schuldner dies in der Zwangsausgleichstagsatzung beantragt oder das Konkursgericht dies binnen 4 Wochen ab Eintritt der Rechtskraft der Bestätigung verlangt. Das Gericht hat über diese ergänzende Rechnung nur zu entscheiden, wenn der Schuldner binnen 14 Tagen Bemängelungen erhebt. Eine Verhandlung über die ergänzende Rechnung kann unterbleiben.
+§ 145b. (1) Der Insolvenzverwalter hat
+- 1. dem Insolvenzgericht spätestens 14 Tage vor der Sanierungsplantagsatzung Rechnung zu legen und
+- 2. in der Sanierungsplantagsatzung die Rechnung zu ergänzen.
+(2) Für den Zeitraum bis zum Eintritt der Rechtskraft der Bestätigung des Sanierungsplans hat der Insolvenzverwalter nur dann eine weitere ergänzende Rechnung zu legen, wenn der Schuldner dies in der Sanierungsplantagsatzung beantragt oder das Insolvenzgericht dies binnen vier Wochen ab Eintritt der Rechtskraft der Bestätigung verlangt. Das Gericht hat über diese ergänzende Rechnung nur zu entscheiden, wenn der Schuldner binnen 14 Tagen Bemängelungen erhebt. Eine Verhandlung über die ergänzende Rechnung kann unterbleiben.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR12023388","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 146","id":"NOR40117969","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§146.**
-Vor Beginn der Abstimmung hat der Masseverwalter über die wirtschaftliche Lage und die bisherige Geschäftsführung des Gemeinschuldners sowie über die Ursachen seines Vermögensverfalles und über die voraussichtlichen Ergebnisse einer Durchführung des Konkursverfahrens zu berichten.
+**Bericht des Insolvenzverwalters**
+§ 146. Vor Beginn der Abstimmung hat der Insolvenzverwalter über die wirtschaftliche Lage und die bisherige Geschäftsführung des Schuldners sowie über die Ursachen seines Vermögensverfalls und über die voraussichtlichen Ergebnisse einer Durchführung des Insolvenzverfahrens zu berichten.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40030197","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 147","id":"NOR40117970","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Erfordernisse für die Annahme des Antrages.**
-**§147.**
-(1) Zur Annahme des Ausgleichsantrags ist erforderlich, daß die Mehrheit der bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger dem Antrag zustimmt und daß die Gesamtsumme der Forderungen der zustimmenden Konkursgläubiger wenigstens drei Viertel der Gesamtsumme der Forderungen der bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger beträgt. §92 Abs.1 ist nicht anzuwenden. Die Annahme des Ausgleichsantrags ist öffentlich bekannt zu machen.
-(2) Wird nur eine der Mehrheiten erreicht, so kann der Gemeinschuldner bis zum Schlusse der Tagsatzung begehren, daß bei einer neuerlichen Tagsatzung abermals abgestimmt wird.
-(3) Die Gläubiger sind an ihre Erklärungen bei der ersten Tagsatzung nicht gebunden.
+**Erfordernisse für die Annahme des Sanierungsplans**
+§ 147. (1) Zur Annahme des Sanierungsplans ist erforderlich, dass die Mehrheit der bei der Tagsatzung anwesenden stimmberechtigten Insolvenzgläubiger dem Antrag zustimmt und dass die Gesamtsumme der Forderungen der zustimmenden Insolvenzgläubiger mehr als die Hälfte der Gesamtsumme der Forderungen der bei der Tagsatzung anwesenden stimmberechtigten Insolvenzgläubiger beträgt. Die Annahme des Sanierungsplans und dessen wesentlicher Inhalt sind öffentlich bekannt zu machen.
+(2) Wird nur eine der Mehrheiten erreicht, so kann der Schuldner bis zum Schluss der Tagsatzung begehren, dass bei einer neuerlichen Tagsatzung abermals abgestimmt wird.
+(3) Im Falle einer neuerlichen Tagsatzung sind die Gläubiger an ihre Erklärungen bei der ersten Tagsatzung nicht gebunden.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR12023390","since":"1925-03-10","amended_by":"BGBl. Nr. 87/1925"} -->
+<!-- {"label":"§ 148","id":"NOR40117971","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§148.**
-Die nahen Angehörigen des Gemeinschuldners (§32) sowie Rechtsnachfolger, die deren Forderungen nicht früher als sechs Monate vor der Konkurseröffnung erworben haben, werden bei Berechnung der Mehrheit der Konkursgläubiger und deren Forderungen bei Berechnung der Gesamtsumme der Forderungen nur mitgezählt, wenn sie gegen den Antrag stimmen. Sofern sie die Forderung nach Eintritt der Zahlungsunfähigkeit des Gemeinschuldners von jemandem erworben haben, der kein naher Angehöriger des Gemeinschuldners ist, findet diese Bestimmung keine Anwendung.
+**Nahe Angehörige**
+§ 148. Die nahen Angehörigen des Schuldners (§ 32) sowie Rechtsnachfolger, die deren Forderungen nicht früher als sechs Monate vor der Eröffnung des Insolvenzverfahrens erworben haben, werden bei Berechnung der Mehrheit der Insolvenzgläubiger und deren Forderungen bei Berechnung der Gesamtsumme der Forderungen nur mitgezählt, wenn sie gegen den Vorschlag stimmen. Sofern sie die Forderung nach Eintritt der Zahlungsunfähigkeit des Schuldners von jemandem erworben haben, der kein naher Angehöriger des Schuldners ist, ist diese Bestimmung nicht anzuwenden.
 
 ## § 148a
-<!-- {"label":"§ 148a","id":"NOR12039520","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 148a","id":"NOR40117972","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Erstreckung der Ausgleichstagsatzung**
-§148a. (1) Die Ausgleichstagsatzung kann erstreckt werden
-- 1. im Fall des §147 Abs.2 oder
-- 2. wenn das Gericht die Abstimmung über den bei der Tagsatzung geänderten oder neuen zulässigen Ausgleichsvorschlag nicht zugelassen hat oder
-- 3. wenn zu erwarten ist, daß die Erstreckung der Ausgleichstagsatzung zur Annahme des Ausgleichsvorschlags führen wird.
-(2) Die neuerliche Tagsatzung ist vom Konkursgericht sofort festzusetzen, mündlich bekanntzugeben und öffentlich bekanntzumachen. Wird in der neuerlichen Tagsatzung über einen geänderten oder neuen Vorschlag abgestimmt, so ist bei der öffentlichen Bekanntmachung darauf hinzuweisen und dessen wesentlicher Inhalt anzugeben.
+**Erstreckung der Sanierungsplantagsatzung**
+§ 148a. (1) Die Sanierungsplantagsatzung kann erstreckt werden
+- 1. im Fall des § 147 Abs. 2 oder
+- 2. wenn das Gericht die Abstimmung über den bei der Tagsatzung geänderten oder neuen zulässigen Vorschlag nicht zugelassen hat oder
+- 3. wenn zu erwarten ist, dass die Erstreckung der Tagsatzung zur Annahme des Vorschlags führen wird.
+(2) Die neuerliche Tagsatzung ist vom Insolvenzgericht sofort festzusetzen, mündlich bekanntzugeben und öffentlich bekanntzumachen. Wird in der neuerlichen Tagsatzung über einen geänderten oder neuen Vorschlag abgestimmt, so ist bei der öffentlichen Bekanntmachung darauf hinzuweisen und dessen wesentlicher Inhalt anzugeben.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12040958","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 149","id":"NOR40117973","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Rechte der Aussonderungsberechtigten und Absonderungsgläubiger.**
-**§149.**
-(1) Die Ansprüche der Aussonderungsberechtigten und der Absonderungsgläubiger werden durch den Ausgleich nicht berührt. Gläubiger, deren Forderungen durch Absonderungsrechte zum Teil gedeckt sind, nehmen mit dem Ausfall am Zwangsausgleichsverfahren teil; solange dieser jedoch nicht endgültig feststeht, sind sie bei der Zwangsausgleichserfüllung mit dem mutmaßlichen Ausfall zu berücksichtigen. §66 AO gilt sinngemäß.
-(2) Für die Ansprüche des Masseverwalters gilt §125.
+**Rechte der Aussonderungsberechtigten und Absonderungsgläubiger**
+§ 149. (1) Die Ansprüche der Aussonderungsberechtigten und der Absonderungsgläubiger werden durch den Sanierungsplan nicht berührt. Wird der Sanierungsplan bestätigt, so sind die gesicherten Forderungen mit dem Wert der Sache begrenzt, an der Absonderungsrechte bestehen. Gläubiger, deren Forderungen durch Absonderungsrechte zum Teil gedeckt sind, nehmen mit dem Ausfall (§ 132 Abs. 6) am Sanierungsplanverfahren teil; solange dieser jedoch nicht endgültig feststeht, sind sie bei der Erfüllung des Sanierungsplans mit dem mutmaßlichen Ausfall zu berücksichtigen.
+(2) Für die Ansprüche des Insolvenzverwalters gilt § 125.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40073778","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 150","id":"NOR40117974","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Rechte der Masse- und Konkursgläubiger.**
-**§150.**
-(1) Massegläubiger müssen voll befriedigt werden.
-(2) Konkursgläubiger müssen, unbeschadet der sinngemäßen Anwendung des §56, im Ausgleich gleich behandelt werden. Eine ungleiche Behandlung ist nur zulässig, wenn die Mehrheit der zurückgesetzten, bei der Tagsatzung anwesenden stimmberechtigten Konkursgläubiger zustimmt und die Gesamtsumme der Forderungen der zustimmenden Konkursgläubiger wenigstens drei Viertel der Gesamtsumme der Forderungen der bei der Tagsatzung anwesenden zurückgesetzten Konkursgläubiger beträgt.
-(3) Beträge, die auf bestrittene Forderungen entfallen, sind in demselben Ausmaße und unter den gleichen Bedingungen, die für die Bezahlung unbestrittener Forderungen im Ausgleiche festgesetzt worden sind, sicherzustellen, wenn die Frist zur Anbringung der Klage noch offen ist oder wenn die Klage bis zur Ausgleichstagsatzung angebracht worden ist.
-(4) Eine Sicherstellung in diesem Umfange hat auch stattzufinden, wenn die Forderung nur vom Gemeinschuldner bestritten worden ist. Der sichergestellte Betrag wird frei, wenn der Gläubiger nicht innerhalb der vom Konkursgericht bestimmten Frist wegen der bestrittenen Forderung die Klage angebracht oder das bereits anhängige Verfahren wieder aufgenommen hat.
-(5) Eine Vereinbarung des Gemeinschuldners oder anderer Personen mit einem Gläubiger, wodurch diesem vor Abschluß des Zwangsausgleiches oder in der Zeit zwischen dem Abschluß und der Rechtskraft des Bestätigungsbeschlusses besondere Vorteile eingeräumt werden, ist ungültig. Was auf Grund einer ungültigen Vereinbarung oder auf Grund eines zur Verdeckung einer solchen Vereinbarung eingegangenen Verpflichtungsverhältnisses geleistet worden ist, kann, unbeschadet weitergehender Ersatzansprüche, binnen drei Jahren zurückgefordert werden. Als ein besonderer Vorteil ist es nicht anzusehen, wenn einem Gläubiger für die Abtretung seiner Forderung ein Entgelt gewährt wird, das der wirtschaftlichen Lage des Gemeinschuldners unmittelbar vor der Konkurseröffnung oder, wenn die Forderung früher abgetreten worden ist, dessen wirtschaftlicher Lage zur Zeit der Abtretung entsprochen hat.
+**Rechte der Masse- und Insolvenzgläubiger**
+§ 150. (1) Massegläubiger müssen voll befriedigt werden.
+(2) Insolvenzgläubiger müssen, unbeschadet der sinngemäßen Anwendung des § 56, im Sanierungsplan gleich behandelt werden. Eine ungleiche Behandlung ist nur zulässig, wenn die Mehrheit der zurückgesetzten, bei der Tagsatzung anwesenden stimmberechtigten Insolvenzgläubiger zustimmt und die Gesamtsumme der Forderungen der zustimmenden Insolvenzgläubiger wenigstens drei Viertel der Gesamtsumme der Forderungen der bei der Tagsatzung anwesenden zurückgesetzten Insolvenzgläubiger beträgt.
+(3) Beträge, die auf bestrittene Forderungen entfallen, sind in demselben Ausmaß und unter den gleichen Bedingungen, die für die Bezahlung unbestrittener Forderungen im Sanierungsplan festgesetzt worden sind, sicherzustellen, wenn die Frist zur Anbringung der Klage noch offen ist oder wenn die Klage bis zur Sanierungsplantagsatzung angebracht worden ist.
+(4) Eine Sicherstellung in diesem Umfang hat auch stattzufinden, wenn die Forderung nur vom Schuldner bestritten worden ist. Der sichergestellte Betrag wird frei, wenn der Gläubiger nicht innerhalb der vom Insolvenzgericht bestimmten Frist wegen der bestrittenen Forderung die Klage angebracht oder das bereits anhängige Verfahren wieder aufgenommen hat.
+
+## § 150a
+<!-- {"label":"§ 150a","id":"NOR40118032","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Sonderbegünstigungen**
+§ 150a. Eine Vereinbarung des Schuldners oder anderer Personen mit einem Gläubiger, wodurch diesem vor Abschluss des Sanierungsplans oder in der Zeit zwischen dem Abschluss und dem Eintritt der Rechtskraft des Bestätigungsbeschlusses besondere Vorteile eingeräumt werden, ist ungültig. Was aufgrund einer ungültigen Vereinbarung oder aufgrund eines zur Verdeckung einer solchen Vereinbarung eingegangenen Verpflichtungsverhältnisses geleistet worden ist, kann, unbeschadet weitergehender Ersatzansprüche, binnen drei Jahren zurückgefordert werden. Als ein besonderer Vorteil ist es nicht anzusehen, wenn einem Gläubiger für die Abtretung seiner Forderung ein Entgelt gewährt wird, das der wirtschaftlichen Lage des Schuldners unmittelbar vor der Eröffnung des Insolvenzverfahrens oder, wenn die Forderung früher abgetreten worden ist, dessen wirtschaftlicher Lage zur Zeit der Abtretung entsprochen hat.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR12023394","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 151","id":"NOR40117975","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Rechte der Gläubiger gegen Mitverpflichtete.**
-**§151.**
-Die Rechte der Konkursgläubiger gegen Bürgen oder Mitschuldner des Gemeinschuldners sowie gegen Rückgriffsverpflichtete können ohne ausdrückliche Zustimmung der Berechtigten durch den Ausgleich nicht beschränkt werden.
+**Rechte der Gläubiger gegen Mitverpflichtete**
+§ 151. Die Rechte der Insolvenzgläubiger gegen Bürgen oder Mitschuldner des Schuldners sowie gegen Rückgriffsverpflichtete können ohne ausdrückliche Zustimmung der Berechtigten durch den Sanierungsplan nicht beschränkt werden.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40030199","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 152","id":"NOR40117976","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Gerichtliche Bestätigung des Ausgleiches.**
-**§152.**
-(1) Der Ausgleich bedarf der Bestätigung durch das Konkursgericht.
-(2) Die Entscheidung des Konkursgerichts über die Bestätigung des Ausgleichs ist allen Konkursgläubigern und den übrigen Beteiligten zuzustellen. Wird der Ausgleich bestätigt, so hat die Entscheidung dessen wesentliche Bestimmungen anzugeben.
-(3) Die Entscheidung über die Bestätigung ist öffentlich bekannt zu machen.
+**Gerichtliche Bestätigung des Sanierungsplans**
+§ 152. (1) Der Sanierungsplan bedarf der Bestätigung durch das Insolvenzgericht.
+(2) Wird der Sanierungsplan bestätigt, so hat der Beschluss dessen wesentliche Bestimmungen anzugeben.
+(3) Der Beschluss über die Bestätigung ist öffentlich bekannt zu machen und allen Insolvenzgläubigern und den übrigen Beteiligten zuzustellen. Gegen den Beschluss ist weder eine Nichtigkeitsklage noch eine Wiederaufnahmsklage zulässig.
 
 ## § 152a
-<!-- {"label":"§ 152a","id":"NOR40073779","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 152a","id":"NOR40117977","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Voraussetzungen der Bestätigung**
-§152a. (1) Die Bestätigung ist erst zu erteilen, wenn
-- 1. die Entlohnung des Masseverwalters und die Belohnungen der Gläubigerschutzverbände vom Gericht bestimmt sowie gezahlt oder beim Masseverwalter sichergestellt sind und
-- 2. alle fälligen und feststehenden sonstigen Masseforderungen gezahlt sind sowie die bei Gericht oder einer Verwaltungsbehörde geltend gemachten Masseforderungen, von deren Geltendmachung der Masseverwalter in Kenntnis gesetzt wurde, sichergestellt sind und
-- 3. im Ausgleich vorgesehene Bedingungen für die Bestätigung erfüllt sind.
-(2) Über das Vorliegen der in Abs.1 genannten Voraussetzungen hat der Masseverwalter über Aufforderung des Konkursgerichts zu berichten, hinsichtlich jener in Abs.1 Z1 und 2 jedenfalls in der Zwangsausgleichstagsatzung.
+§ 152a. (1) Die Bestätigung ist erst zu erteilen, wenn
+- 1. die Entlohnung des Insolvenzverwalters und die Belohnungen der Gläubigerschutzverbände vom Gericht bestimmt sowie gezahlt oder beim Insolvenzverwalter sichergestellt sind und
+- 2. alle fälligen und feststehenden sonstigen Masseforderungen gezahlt sind sowie die bei Gericht oder einer Verwaltungsbehörde geltend gemachten Masseforderungen, von deren Geltendmachung der Insolvenzverwalter in Kenntnis gesetzt wurde, sichergestellt sind und
+- 3. im Sanierungsplan vorgesehene Bedingungen für die Bestätigung erfüllt sind.
+(2) Über das Vorliegen der in Abs. 1 genannten Voraussetzungen hat der Insolvenzverwalter über Aufforderung des Insolvenzgerichts zu berichten, hinsichtlich jener in Abs. 1 Z 1 und 2 jedenfalls in der Sanierungsplantagsatzung.
 
 ## § 152b
-<!-- {"label":"§ 152b","id":"NOR40073780","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 152b","id":"NOR40117978","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Konkursaufhebung**
-§152b. (1) Wird der Ausgleich bestätigt, so ist zugleich auch über die vom Masseverwalter gelegte Rechnung abzusprechen (§122).
-(2) Der Konkurs ist mit Eintritt der Rechtskraft der Bestätigung aufgehoben. Dies ist gemeinsam mit dem Eintritt der Rechtskraft der Bestätigung in der Insolvenzdatei anzumerken.
-(3) Soweit der Ausgleich nichts anderes bestimmt, tritt der Gemeinschuldner wieder in das Recht, über sein Vermögen frei zu verfügen.
-(4) Für die Aufhebung des Konkurses gilt im Übrigen §79.
+**Aufhebung des Insolvenzverfahrens**
+§ 152b. (1) Wird der Sanierungsplan bestätigt, so ist zugleich auch über die vom Insolvenzverwalter gelegte Rechnung abzusprechen (§ 122).
+(2) Das Insolvenzverfahren ist mit Eintritt der Rechtskraft der Bestätigung aufgehoben. Dies ist gemeinsam mit dem Eintritt der Rechtskraft der Bestätigung in der Insolvenzdatei anzumerken.
+(3) Soweit der Sanierungsplan nichts anderes bestimmt, tritt der Schuldner wieder in das Recht, über sein Vermögen frei zu verfügen.
+(4) Für die Aufhebung des Insolvenzverfahrens gilt im Übrigen § 79 Abs. 2 und 3.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12023396","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 153","id":"NOR40117979","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Versagung der Bestätigung.**
-**§153.**
-Die Bestätigung ist zu versagen:
-- 1. wenn ein Grund vorliegt, aus dem der Antrag auf Abschließung eines Zwangsausgleiches unzulässig ist (§141);
-- 2. wenn die für das Verfahren und den Abschluß des Ausgleiches geltenden Vorschriften nicht beobachtet worden sind, es sei denn, daß diese Mängel nachträglich behoben werden können oder nach der Sachlage nicht erheblich sind;
-- 3. wenn der Ausgleich durch eine gegen die Vorschrift des §150, Absatz 5, verstoßende Begünstigung eines Gläubigers zustande gebracht worden ist.
+**Zwingende Versagung der Bestätigung**
+§ 153. Die Bestätigung ist zu versagen, wenn
+- 1. ein Grund vorliegt, aus dem der Antrag auf Abschluss eines Sanierungsplans unzulässig ist (§ 141);
+- 2. die für das Verfahren und den Abschluss des Sanierungsplans geltenden Vorschriften nicht beobachtet worden sind, es sei denn, dass diese Mängel nachträglich behoben werden können oder nach der Sachlage nicht erheblich sind;
+- 3. der Sanierungsplan durch eine gegen § 150a verstoßende Begünstigung eines Gläubigers zustande gebracht worden ist.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40045386","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 154","id":"NOR40117980","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**§154.**
-Die Bestätigung kann versagt werden:
-- 1. wenn die dem Gemeinschuldner im Ausgleich gewährten Begünstigungen in Widerspruch mit dessen Verhältnissen stehen oder wenn der Ausgleich dem gemeinsamen Interesse der Konkursgläubiger widerspricht, wobei Forderungen aus Eigenkapital ersetzenden Leistungen nicht zu berücksichtigen sind;
-- 2. wenn die Konkursgläubiger weniger als 30% ihrer Forderungen in zwei Jahren oder weniger als 40% ihrer Forderungen in einer längeren Frist erhalten und dieses Ergebnis darauf zurückzuführen ist, daß der Gemeinschuldner seinen Vermögensverfall durch Unredlichkeit, Leichtsinn oder übermäßigen Aufwand für seine Lebenshaltung verursacht oder beschleunigt hat oder daß er die Anmeldung des Konkurses verzögert hat.
+**Versagung der Bestätigung nach Ermessen**
+§ 154. Die Bestätigung kann versagt werden, wenn
+- 1. die dem Schuldner im Sanierungsplan gewährten Begünstigungen in Widerspruch mit dessen Verhältnissen stehen;
+- 2. der Sanierungsplan dem gemeinsamen Interesse der Insolvenzgläubiger widerspricht, wobei Forderungen aus Eigenkapital ersetzenden Leistungen nicht zu berücksichtigen sind;
+- 3. die Insolvenzgläubiger weniger als 30% ihrer Forderungen erhalten und dieses Ergebnis darauf zurückzuführen ist, dass der Schuldner seinen Vermögensverfall durch Unredlichkeit, Leichtsinn oder übermäßigen Aufwand für seine Lebenshaltung verursacht oder beschleunigt hat oder dass er den Antrag auf Eröffnung eines Insolvenzverfahrens verzögert hat.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40073781","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
-
-**Rechtsmittel.**
-§155. (1) Gegen die Bestätigung des Ausgleichs kann Rekurs erhoben werden:
-- 1. von jedem Beteiligten, der dem Ausgleich nicht ausdrücklich zugestimmt hat,
-- 2. von jedem Mitschuldner und Bürgen des Gemeinschuldners,
-- 3. vom Massegläubiger bei Nichtvorliegen der in §152a Abs.1 Z1 und 2 genannten Voraussetzungen.
-(2) Gegen die Versagung der Bestätigung des Ausgleichs kann Rekurs erhoben werden:
-- 1. vom Gemeinschuldner,
-- 2. von jedem Konkursgläubiger, der dem Ausgleich nicht widersprochen hat.
-
-## § 156
-<!-- {"label":"§ 156","id":"NOR12037261","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
-
-**Rechtswirkung des Ausgleiches.**
-**§156.**
-(1) Durch den rechtskräftig bestätigten Ausgleich wird der Gemeinschuldner von der Verbindlichkeit befreit, seinen Gläubigern den Ausfall, den sie erleiden, nachträglich zu ersetzen oder für die sonst gewährte Begünstigung nachträglich aufzukommen, gleichviel ob sie am Konkursverfahren oder an der Abstimmung über den Ausgleich teilgenommen oder gegen den Ausgleich gestimmt haben oder ob ihnen ein Stimmrecht überhaupt nicht gewährt worden ist.
-(2) In gleicher Weise wird der Gemeinschuldner gegenüber den Bürgen und anderen Rückgriffsberechtigten befreit.
-(3) Entgegenstehende Bestimmungen im Ausgleiche sind nur soweit gültig, als sie den Erfordernissen des §150 über die gleiche Behandlung der Gläubiger nicht widersprechen.
-(4) Der Nachlaß und die sonstigen Begünstigungen, die der Ausgleich gewährt, werden für diejenigen Gläubiger hinfällig, gegenüber welchen der Schuldner mit der Erfüllung des Ausgleichs in Verzug gerät. Ein solcher Verzug ist erst anzunehmen, wenn der Schuldner eine fällige Verbindlichkeit trotz einer vom Gläubiger unter Einräumung einer mindestens vierzehntägigen Nachfrist an ihn gerichteten schriftlichen Mahnung nicht gezahlt hat. Die Verzugsfolgen nach dem ersten Satz treten nicht ein, wenn der Schuldner im Fall eines Ausgleichs nach §145 Abs.5 innerhalb der in diesem bestimmten Frist das Vermögen übergeben hat, selbst wenn er nach Beendigung der Tätigkeit der Sachwalter mit der Entrichtung des Betrages in Verzug gerät, für den er wegen Nichterreichung der Quote weiter haftet. Im Ausgleich kann anderes bestimmt werden; jedoch kann vom zweiten Satz nicht zum Nachteil des Schuldners abgewichen werden. Ist die Ausgleichsquote in Raten zu zahlen, deren Laufzeit ein Jahr übersteigt, so ist ein Verzug erst dann anzunehmen, wenn der Schuldner eine seit mindestens sechs Wochen fällige Verbindlichkeit trotz einer vom Gläubiger unter Einräumung einer mindestens vierzehntägigen Nachfrist an ihn gerichteten schriftlichen Mahnung nicht gezahlt hat.
-(5) Die Wirkung des Wiederauflebens erstreckt sich jedoch nicht auf Forderungen, die zur Zeit der eingetretenen Säumnis mit dem im Ausgleich festgesetzten Betrage voll befriedigt waren; andere Forderungen sind mit dem Bruchteile als getilgt anzusehen, der dem Verhältnis des bezahlten Betrages zu dem nach dem Ausgleich zu zahlenden Betrage entspricht. Die Rechte, die der Ausgleich den Gläubigern gegenüber dem Gemeinschuldner oder dritten Personen einräumt, bleiben unberührt.
-(6) Gläubiger, deren Forderungen nur aus Verschulden des Gemeinschuldners im Ausgleiche unberücksichtigt geblieben sind, können nach Aufhebung des Konkurses die Bezahlung ihrer Forderungen im vollen Betrage vom Gemeinschuldner verlangen.
-(7) Die in §58, Z1, bezeichneten Forderungen können nach Abschluß des Ausgleiches nicht mehr geltend gemacht werden. Die in §58, Z2 und 3, bezeichneten Forderungen werden durch den Ausgleich nicht berührt.
-
-## § 156a
-<!-- {"label":"§ 156a","id":"NOR12023400","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-**Exekution**
-§156a. (1) Soweit eine Forderung im Konkurs festgestellt und vom Gemeinschuldner nicht ausdrücklich bestritten worden ist, kann nach rechtskräftiger Bestätigung des Zwangsausgleichs auch auf Grund der Eintragung in das Anmeldungsverzeichnis zur Hereinbringung der nach Maßgabe des Ausgleichs geschuldeten Beträge gegen die Personen, die sich als Mitschuldner oder als Bürgen und Zahler zur Erfüllung des Ausgleichs verpflichtet haben, Exekution geführt werden, wenn sich diese Personen in einer gegenüber dem Konkursgericht abgegebenen schriftlichen Erklärung ausdrücklich verpflichtet haben, die von ihnen übernommenen Verbindlichkeiten bei Vermeidung unmittelbarer Zwangsvollstreckung zu erfüllen. §61 letzter Satz ist anzuwenden.
-(2) Macht der Gläubiger die Rechte geltend, die ihm bei Verzug des Schuldners zustehen, so bedarf es zur Bewilligung der Exekution nicht des Nachweises, daß sich der Schuldner im Verzug befindet.
-(3) Soweit auf Grund einer Eintragung in das Anmeldungsverzeichnis gegen die nach Abs.1 Verpflichteten Exekution geführt werden kann, gilt §60 Abs.2 auch für sie.
-
-## § 157
-<!-- {"label":"§ 157","id":"NOR40073782","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
-
-**Bestätigung des Ausgleichs bei Überwachung durch einen Sachwalter**
-§157. (1) Wenn sich der Schuldner im Ausgleich bis zu dessen Erfüllung oder bis zum Eintritt einer im Ausgleich festgesetzten Bedingung der Überwachung durch eine im Ausgleich bezeichnete Person als Sachwalter der Gläubiger unterworfen hat, ist §152a nicht anzuwenden.
-(2) Für die Überwachung gelten die §§157a bis 157c und 157g, im Fall der Übergabe von Vermögen an Sachwalter auch die §§157e und
-157f. Von den Bestimmungen über die Rechnungslegung (§157e Abs.4) kann nicht zum Nachteil des Gemeinschuldners oder der Gläubiger abgewichen werden.
-
-## § 157a
-<!-- {"label":"§ 157a","id":"NOR40073783","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
-
-**Überwachung der Ausgleichserfüllung durch Sachwalter der Gläubiger**
-**Kundmachung, Rechte, Pflichten und Ansprüche**
-§157a. (1) Auf die Überwachung ist in der Bekanntmachung über die Bestätigung des Ausgleichs hinzuweisen. Das Konkursgericht hat zu veranlassen, dass die Art der Überwachung in den öffentlichen Büchern und Registern (§77) angemerkt wird.
-(2) Während der Dauer der Überwachung kann das Konkursgericht auf Antrag des Sachwalters Maßnahmen zur Sicherung des Vermögens des Schuldners (§78) erlassen, abändern und aufheben, wenn das zur Sicherung des Vermögens, zur Erfüllung des Ausgleichs oder zur Fortführung des Unternehmens des Schuldners zweckmäßig ist. Insbesondere kann das Gericht dem Schuldner bestimmte Rechtshandlungen während der Dauer des Verfahrens überhaupt oder doch ohne Zustimmung des Sachwalters verbieten.
-(3) Der Schuldner bedarf zum Veräußern oder Belasten von Liegenschaften, zum Bestellen von Absonderungsrechten, zum Eingehen von Bürgschaften, zu unentgeltlichen Verfügungen und zu Rechtshandlungen, die nicht zum gewöhnlichen Unternehmensbetrieb gehören, der Zustimmung des Sachwalters. Der Schuldner muß aber auch eine zum gewöhnlichen Unternehmensbetrieb gehörende sonstige Rechtshandlung unterlassen, wenn der Sachwalter dagegen Einspruch erhebt. Der Sachwalter kann insbesondere verlangen, daß alle einlaufenden Gelder nur von ihm übernommen werden und vorkommende Zahlungen und andere Verpflichtungen nur von ihm zu leisten sind.
-(4) Rechtshandlungen, die der Schuldner entgegen den Abs.2 und 3 ohne Zustimmung oder gegen den Einspruch des Sachwalters vorgenommen hat, sind den Gläubigern gegenüber unwirksam, wenn der Dritte wußte oder wissen mußte, daß sie über den gewöhnlichen Geschäftsbetrieb hinausgehen und daß der Sachwalter seine Zustimmung nicht erteilt oder daß er Einspruch gegen die Vornahme erhoben hat.
-(5) Der Sachwalter darf die Geschäftsräume des Schuldners betreten und dort Nachforschungen anstellen. Der Schuldner hat dem Sachwalter Einsicht in seine Bücher und Schriften zu gestatten; er und seine Bediensteten und Beauftragten haben dem Sachwalter alle erforderlichen Auskünfte zu geben.
-
-## § 157b
-<!-- {"label":"§ 157b","id":"NOR12040960","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
-
-§157b. (1) Im Verhältnis zu Dritten ist der Sachwalter zu allen Rechtsgeschäften und Rechtshandlungen befugt, welche die Erfüllung der mit seinen Aufgaben verbundenen Obliegenheiten mit sich bringt, soweit nicht das Konkursgericht im einzelnen Fall eine Beschränkung der Befugnisse verfügt und dem Dritten bekanntgegeben hat.
-(2) Der Sachwalter hat die durch den Gegenstand seiner Geschäftsführung gebotene Sorgfalt (§1299 ABGB) anzuwenden; §81 Abs.2 und 3 gilt entsprechend.
-(3) Der Sachwalter hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Obliegt es dem Sachwalter nicht, Vermögen des Schuldners zu verwerten, so beträgt die Entlohnung in der Regel 10% der dem Masseverwalter zugesprochenen Entlohnung; sonst ist die Entlohnung in sinngemäßer Anwendung des §82 Abs.1 zu bemessen. §§82b, 82c sowie 125 Abs.1, 2, 3 und 5 sind entsprechend anzuwenden, wobei insbesondere auch zu berücksichtigen ist, ob der Ausgleich erfüllt worden ist.
-
-## § 157c
-<!-- {"label":"§ 157c","id":"NOR40030201","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
-
-**Überwachung und Enthebung des Sachwalters**
-§157c. (1) Das Konkursgericht hat den Sachwalter zu überwachen; §84 ist entsprechend anzuwenden.
-(2) Das Gericht kann den Sachwalter aus wichtigen Gründen entheben;§35 Abs.2 und 3 AO ist entsprechend anzuwenden.
-(3) Lehnt der Sachwalter die Übernahme der Tätigkeit ab, wird er seines Amtes enthoben oder fällt er sonst weg, so hat das Konkursgericht einen anderen Sachwalter zu bestellen. Die Bestellung eines anderen Sachwalters ist öffentlich bekanntzumachen; §80 Abs.2, 3 und 5 sowie §80b sind entsprechend anzuwenden.
-
-## § 157e
-<!-- {"label":"§ 157e","id":"NOR40070490","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
-
-**Rechtsstellung des Sachwalters bei Übergabe von Vermögen**
-§157e. (1) Der Schuldner kann dem Sachwalter erteilte Ermächtigungen zur Verwaltung und zur Verwertung des Vermögens bis zur Beendigung der Tätigkeit des Sachwalters nicht widerrufen.
-(2) Die Vorschriften des bürgerlichen Rechtes und des Unternehmensrechts über die Haftung des Vermögensübernehmers sind auf den übernehmenden Sachwalter nicht anzuwenden.
-(3) Rechtshandlungen des Schuldners, die das übergebene Vermögen betreffen, sind Gläubigern und Dritten gegenüber unwirksam, soweit ihn der Sachwalter hiezu nicht ermächtigt hat.
-(4) Der Sachwalter hat dem Gericht jährlich zu der im Ausgleich bezeichneten Zeit und überdies nach Beendigung seiner Tätigkeit Rechnung zu legen und erforderlichenfalls einen die Rechnung erläuternden Bericht zu erstatten; §121 Abs.2 und 3 sowie §122 sind entsprechend anzuwenden.
-
-## § 157f
-<!-- {"label":"§ 157f","id":"NOR12023407","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-§157f. (1) Rechtskräftige Entscheidungen aus den von Sachwaltern oder gegen diese geführten Prozessen über Angelegenheiten, die das übergebene Vermögen betreffen, wirken auch gegenüber dem Schuldner.
-(2) Ein Konkurs, der während der Überwachung eröffnet wird, erfaßt solches Vermögen nicht, das gemäß dem Ausgleich einem Sachwalter übergeben worden ist; es ist jedoch in den Konkurs einzubeziehen, wenn die Überwachung eingestellt wird. Der Zwangsvollstreckung unterliegt dieses Vermögen, sofern es von ihr auch dann getroffen würde, wenn ein Ausgleichsverfahren anhängig wäre; jedoch beginnt mit dem Eintritt der Rechtskraft der Ausgleichsbestätigung neuerlich eine Frist von neunzig Tagen (§11 Abs.2) zu laufen.
-(3) Ist im Ausgleich vorgesehen, daß zur Sicherung der Erfüllung eine Hypothek bestellt werden soll, so ist sie in der Weise einzutragen, daß die Gläubiger ohne nähere Angabe als Berechtigte bezeichnet werden. Die alleinige Berechtigung des jeweiligen Sachwalters, über die Hypothek mit Wirkung für und gegen die Gläubiger zu verfügen, ist anzumerken. Er ist auf seinen Antrag vom Konkursgericht mit Beschluß zur gerichtlichen Verwertung der Liegenschaft zu ermächtigen; der Schuldner und jeder Sachwalter sind vor der Beschlußfassung zu vernehmen. Gibt das Gericht dem Antrag statt, so kommt dem Sachwalter die Stellung eines betreibenden Gläubigers zu; §119 Abs.2 bis 4 ist entsprechend anzuwenden.
-
-## § 157g
-<!-- {"label":"§ 157g","id":"NOR40073784","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
-
-**Beendigung und Einstellung**
-§157g. (1) Die Überwachung ist auf Antrag des Schuldners oder des Sachwalters durch das Konkursgericht auf Kosten des Schuldners für beendigt zu erklären, wenn der Schuldner oder der Sachwalter glaubhaft macht, daß der Ausgleich erfüllt oder daß die festgesetzte Bedingung eingetreten ist. Der Beschluß, mit dem das Verfahren für beendigt erklärt wird, ist nach dem Eintritt seiner Rechtskraft öffentlich bekanntzumachen; §79 ist entsprechend anzuwenden.
-(2) Die Überwachung ist einzustellen,
-- 1. wenn innerhalb von vierzehn Tagen nach Ablauf der letzten im Ausgleich bestimmten Zahlungsfrist kein Antrag nach Abs.1 vorliegt oder wenn der Antrag abgelehnt wird;
-- 2. wenn der Schuldner Verfügungsbeschränkungen (§157a Abs.2 und 3) so zuwiderhandelt, daß das Ziel der Überwachung gefährdet wird;
-- 3. wenn sich herausstellt, daß die Überwachung nicht zu einer Beendigung führen wird; der Sachwalter ist zu einer solchen Anzeige verpflichtet, sobald er den Eintritt dieses Einstellungsgrunds zu besorgen hat. Dies gilt nicht, wenn der Schuldner dem Sachwalter die Ermächtigung zur Verwaltung und zur Verwertung des Vermögens erteilte.
-(3) Hat der Schuldner einem Sachwalter Vermögen übergeben (§157e), so tritt diesbezüglich an die Stelle der Zahlungsfrist die Frist von zwei Jahren vom Tag der Annahme des Ausgleichs. Das Konkursgericht hat die Überwachung auf Antrag des Sachwalters zu erstrecken, wenn dies dem überwiegenden Interesse der Beteiligten entspricht. Die Frist kann auch mehrmals, jedoch höchstens insgesamt um drei Jahre erstreckt werden. Der Antrag muß vor Ablauf der Frist angebracht werden; sie läuft nicht vor dem Eintritt der Rechtskraft der über den Antrag ergangenen Entscheidung ab. Vor der Entscheidung ist auch der Schuldner zu vernehmen.
-(4) (Anm.: aufgehoben durch BGBl.I Nr.8/2006)
-(5) Beruht die Einstellung auf Abs.2 Z3, so hat das Konkursgericht nach dem Eintritt der Rechtskraft des Einstellungsbeschlusses von Amts wegen darüber zu entscheiden, ob der Konkurs neuerlich zu eröffnen ist; §69 Abs.2 bis 4 AO sind anzuwenden. Auf die nach Abs.2 Z1 und 2 ergehenden Einstellungsbeschlüsse ist Abs.1 letzter Satz anzuwenden.
-(6) Über Rekurse gegen Beschlüsse über die Beendigung oder die Einstellung der Überwachung entscheidet das Oberlandesgericht endgültig.
-
-## § 158
-<!-- {"label":"§ 158","id":"NOR40073785","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
-
-**Nichtigkeit des Ausgleiches.**
-**§158.**
-(1) Die Verurteilung des Gemeinschuldners wegen betrügerischer Krida hebt, wenn sie innerhalb zweier Jahre nach der Bestätigung des Ausgleiches rechtskräftig wird, für alle Gläubiger den im Ausgleich gewährten Nachlaß sowie die sonstigen Begünstigungen auf, ohne den Verlust der Rechte nach sich zu ziehen, die ihnen der Ausgleich gegenüber dem Gemeinschuldner oder dritten Personen einräumt.
-(2) Ist hinreichendes Vermögen vorhanden oder wird ein angemessener Kostenvorschuß (§71a Abs.1) geleistet, so ist das Konkursverfahren auf Antrag eines Konkursgläubigers wieder aufzunehmen.
-(3) Die Vorschriften der §§74 bis 78 über die Bekanntmachung und die Anmerkung der Konkurseröffnung sowie über die Benachrichtigungen von der Konkurseröffnung finden auf die Wiederaufnahme des Konkurses Anwendung.
-
-## § 159
-<!-- {"label":"§ 159","id":"NOR12023410","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-**Verfahren bei Wiederaufnahme des Konkurses.**
-**§159.**
-(1) An dem wieder aufgenommenen Konkurse nehmen auch die Gläubiger teil, deren Ansprüche zwischen der Aufhebung und der Wiederaufnahme des Konkurses entstanden sind.
-(2) Konkursgläubiger, für die der Zwangsausgleich wirksam war, nehmen an dem wieder aufgenommenen Konkurse mit dem noch nicht getilgten Betrage ihrer ursprünglichen Forderungen teil.
-(3) Das Konkursverfahren ist, soweit dies notwendig ist, zu wiederholen. Früher geprüfte Forderungen sind nicht neuerlich zu prüfen.
-
-## § 160
-<!-- {"label":"§ 160","id":"NOR12023411","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-**Wirkung der Wiederaufnahme auf die Anfechtung und Aufrechnung.**
-**§160.**
-(1) Für die Anfechtung von Rechtshandlungen, die zwischen der Aufhebung und der Wiederaufnahme des Konkurses vorgenommen worden sind, sowie für die in dieser Zeit entstandenen Aufrechnungsansprüche gilt, wenn nicht inzwischen Zahlungsunfähigkeit eingetreten ist, als Eintritt der Zahlungsunfähigkeit der Tag des ersten strafgerichtlichen Erkenntnisses, das die Verurteilung des Gemeinschuldners enthält.
-(2) Die Frist für die gerichtliche Geltendmachung des Anfechtungsrechtes ist für die Zeit von der Bestätigung des Zwangsausgleiches bis zur Wiederaufnahme des Konkurses gehemmt.
-
-## § 161
-<!-- {"label":"§ 161","id":"NOR12023412","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-**Unwirksamerklärung des Ausgleiches.**
-**§161.**
-(1) Ist der Ausgleich durch betrügerische Handlungen oder durch unzulässige Einräumung besonderer Vorteile an einzelne Gläubiger zustande gebracht worden, ohne daß die Voraussetzungen des §158 vorliegen, so kann jeder Konkursgläubiger innerhalb dreier Jahre nach rechtskräftiger Bestätigung des Ausgleiches mit Klage den Anspruch auf Bezahlung des Ausfalles oder auf Unwirksamerklärung der sonst gewährten Begünstigung geltend machen, ohne die Rechte zu verlieren, die ihm der Ausgleich gegenüber dem Gemeinschuldner oder dritten Personen einräumt.
-(2) Dieser Anspruch steht nur Konkursgläubigern zu, die an den betrügerischen Handlungen oder an den unzulässigen Abmachungen nicht teilgenommen haben und ohne Verschulden außerstande waren, die zur Klage berechtigenden Tatsachen im Bestätigungsverfahren geltend zu machen.
-
-## § 162
-<!-- {"label":"§ 162","id":"NOR12023413","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-**Zuständigkeit.**
-**§162.**
-Die Vorschriften des §111 gelten auch nach der Aufhebung des Konkurses für die Ansprüche der Gläubiger gegen den Gemeinschuldner auf Grund der §§150 und 161.
-
-## § 163
-<!-- {"label":"§ 163","id":"NOR12023414","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-**Neuerlicher Konkurs.**
-**§163.**
-(1) Wird vor vollständiger Erfüllung des Ausgleiches ein neuerlicher Konkurs eröffnet, ohne daß die Voraussetzungen des §158 vorliegen, so sind die früheren Konkursgläubiger nicht verpflichtet, das im guten Glauben Bezogene zurückzuerstatten.
-(2) Ihre Forderungen sind jedoch als vollständig getilgt anzusehen, wenn sie mit dem im Ausgleich festgesetzten Betrage befriedigt worden sind; andernfalls ist die Forderung nur mit dem Bruchteil als getilgt anzusehen, der dem Verhältnis des bezahlten Betrages zu dem nach dem Ausgleiche zu zahlenden Betrage entspricht.
-(3) Die vorstehenden Bestimmungen gelten sinngemäß auch dann, wenn ein Konkurs vor vollständiger Erfüllung eines im Ausgleichsverfahren geschlossenen Ausgleiches eröffnet wird.
-
-## § 164
-<!-- {"label":"§ 164","id":"NOR40070491","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
-
-**Ausgleich im Konkurs einer eingetragenen Personengesellschaft oder Verlassenschaft.**
-**§164.**
-(1) Ist der Schuldner eine eingetragene Personengesellschaft oder eine Verlassenschaft, so kann der Ausgleich nur mit Zustimmung sämtlicher persönlich haftenden Gesellschafter oder sämtlicher Erben geschlossen werden.
-(2) Die Rechtswirkungen des Ausgleiches kommen, soweit im Ausgleich nichts anderes bestimmt ist, einem jeden solchen Gesellschafter oder Erben gegenüber den Gesellschaftsgläubigern oder Erbschaftsgläubigern zustatten.
-
-## § 164a
-<!-- {"label":"§ 164a","id":"NOR40070492","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
-
-**Haftung eines ausgeschiedenen persönlich haftenden Gesellschafters**
-§ 164a. Der Ausgleich einer eingetragenen Personengesellschaft oder eines Schuldners, der das Unternehmen einer solchen ohne Liquidation mit Aktiven und Passiven übernommen hat, begrenzt auch den Umfang der auf dem Gesetz beruhenden Haftung eines aus der eingetragenen Personengesellschaft bereits ausgeschiedenen persönlich haftenden Gesellschafters. Zu dessen Nachteil kann hievon im Ausgleich nicht abgewichen werden.
-
-## § 165
-<!-- {"label":"§ 165","id":"NOR40070493","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
-
-**Ausgleich im Konkurs eines persönlich haftenden Gesellschafters.**
-**§165.**
-(1) Ist nur über das Privatvermögen eines persönlich haftenden Gesellschafters einer eingetragenen Personengesellschaft der Konkurs eröffnet worden und in diesem ein Ausgleich zustande gekommen, so wird hiedurch der Gesellschafter von einer weitergehenden Haftung für die Gesellschaftsschulden frei.
-(2) Ist gleichzeitig mit dem Konkurs über das Gesellschaftsvermögen ein Konkurs oder ein Ausgleichsverfahren über das Privatvermögen eines persönlich haftenden Gesellschafters anhängig, so werden durch den Ausgleich des Gesellschafters die Forderungen der Gesellschaftsgläubiger so weit getroffen, als sie in diesem Konkurs nach §57 oder in diesem Ausgleichsverfahren nach §27 AO überhaupt zu berücksichtigen sind.
-
-## § 166
-<!-- {"label":"§ 166","id":"NOR12040961","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
-
-**Neunter Abschnitt.**
-**Anderweitige Aufhebung des Konkurses.**
-**Aufhebung des Konkurses mangels Vermögens**
-§166. Kommt im Laufe des Konkursverfahrens hervor, daß das Vermögen zur Deckung der Kosten des Konkursverfahrens nicht hinreicht, so ist der Konkurs aufzuheben. Die Aufhebung unterbleibt, wenn ein angemessener Kostenvorschuß geleistet wird.
-
-## § 167
-<!-- {"label":"§ 167","id":"NOR12023419","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-**Aufhebung des Konkurses mit Einverständnis der Gläubiger.**
-**§167.**
-(1) Der Konkurs ist aufzuheben, wenn nach Ablauf der Anmeldungsfrist alle Massegläubiger und alle Konkursgläubiger, die Forderungen angemeldet haben, der Aufhebung zustimmen.
-(2) Der ausdrücklichen Zustimmung eines Gläubigers bedarf es nicht, wenn seine Forderung befriedigt oder sichergestellt worden ist oder wenn bei bestrittenen Forderungen die Klagefrist abgelaufen und die Klage nicht spätestens an dem Tage, an dem die Aufhebung des Konkurses beantragt wird, angebracht worden ist.
-
-## § 168
-<!-- {"label":"§ 168","id":"NOR12040962","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
-
-**Verfügungen bei Aufhebung des Konkurses.**
-**§168.**
-Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschriften des §79.
-
-## § 169
-<!-- {"label":"§ 169","id":"NOR40021812","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
-
-**Zweites Hauptstück.**
-**Geringfügige Konkurse.**
-**Geringfügigkeit der Konkurse.**
-**§169.**
-(1) Als geringfügig ist ein Konkurs anzusehen, wenn das zur Konkursmasse gehörige Vermögen voraussichtlich nicht mehr als 50000Euro beträgt.
-(2) Ob ein Konkurs als geringfügig anzusehen ist, entscheidet das Konkursgericht bei der Konkurseröffnung. Die Entscheidung kann, wenn erhebliche Vorteile für das Ergebnis des Konkursverfahrens zu erwarten sind, noch im Laufe des ordentlichen Konkursverfahrens getroffen werden.
-(3) Stellt sich heraus, daß der Konkurs nicht als geringfügig anzusehen ist, so ist der nach Abs.1 gefaßte Beschluß abzuändern.
-(4) Rechtsmittel gegen die Entscheidung des Konkursgerichtes über die Art des Verfahrens sind unzulässig.
-
-## § 170
-<!-- {"label":"§ 170","id":"NOR12040963","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
-
-**Abweichungen vom ordentlichen Verfahren**
-§170. Vom ordentlichen Verfahren kann in folgenden Punkten abgewichen werden:
-- 1. §92 Abs.1 ist nicht anzuwenden;
-- 2. bei der allgemeinen Prüfungstagsatzung kann gleichzeitig über alle der Beschlußfassung der Gläubigerversammlung unterliegenden Fragen und, soweit dies zweckmäßig ist, auch über die Verteilung der Konkursmasse verhandelt werden.
-
-## § 171
-<!-- {"label":"§ 171","id":"NOR12023423","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-**Drittes Hauptstück.**
-**Allgemeine Verfahrensbestimmungen.**
-**Anwendung der Prozeßgesetze**
-§171. Soweit in der Konkursordnung nichts anderes angeordnet ist, sind auf das Verfahren die Jurisdiktionsnorm, die Zivilprozeßordnung und ihre Einführungsgesetze sinngemäß anzuwenden.
-
-## § 172
-<!-- {"label":"§ 172","id":"NOR12037733","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
-
-**Besondere Verfahrensvorschriften**
-§172. (1) Die Gerichtsbarkeit im Verfahren vor dem Konkursgericht übt in erster Instanz ein Mitglied des Gerichtes als Einzelrichter aus.
-(2) Vereinbarungen über die Zuständigkeit der Gerichte sind unwirksam.
-(3) Gläubiger können sich auch durch einen bevorrechteten Gläubigerschutzverband vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Konkurses und im Verfahren erster Instanz kann sich der Gläubigerschutzverband, wenn er nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines seiner Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Läßt sich ein Gläubiger zur Erhebung eines Rekurses durch einen Gläubigerschutzverband vertreten, so muß das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein. Satzungsgemäß berufenen Organen der bevorrechteten Gläubigerschutzverbände sowie ihren Bevollmächtigten ist auch dann, wenn die Bevollmächtigung durch einen Gläubiger nicht ausgewiesen ist, die Einsichtnahme in die Konkursakten zu gestatten (§219 Abs.2 ZPO), ohne daß ein rechtliches Interesse glaubhaft gemacht werden muß.
-(4) Durch einen Bevollmächtigten seiner gesetzlichen Interessenvertretung oder seiner freiwilligen kollektivvertragsfähigen Berufsvereinigung kann sich ein Gläubiger im gleichen Umfang wie durch einen bevorrechteten Gläubigerschutzverband vertreten lassen, wenn ein Rechtsstreit über die Forderung eine Arbeitsrechtssache nach §50 ASGG wäre.
-
-## § 173
-<!-- {"label":"§ 173","id":"NOR40030206","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
-
-§173. (1) Nicht anzuwenden sind die Bestimmungen über
-- 1. die Prozesskosten,
-- 2. die Sicherheitsleistung,
-- 3. das Ruhen des Verfahrens,
-- 4. die verhandlungsfreie Zeit,
-- 5. die Zustellung zwischen Rechtsanwälten nach §112 ZPO bei schriftlichen Forderungsanmeldungen und Anträgen auf Abschluss eines Zwangsausgleichs und
-- 6. die Vertretung durch Rechtsanwälte, soweit §172 Abs.3 dritter Satz nichts anderes bestimmt.
-(2) Anträge können durch Schriftsatz angebracht oder mündlich zu Protokoll erklärt werden. §§432 und 435 ZPO sind anzuwenden.
-(3) Für mündliche Verhandlungen gilt §59 EO.
-(4) Die gerichtlichen Entscheidungen können, soweit die Konkursordnung nichts anderes bestimmt, ohne vorhergehende mündliche Verhandlung ergehen.
-(5) Das Gericht hat alle für seine Beurteilung erheblichen Tatsachen von Amts wegen zu erheben und festzustellen; es hat hiezu alle geeigneten Erhebungen, insbesondere durch Vernehmung von Auskunftspersonen, zu pflegen und Beweise aufzunehmen. Auskunftsperson kann auch jedes im Unternehmen errichtete Organ der Belegschaft sein; die Bestimmungen über die Vertretung solcher Organe in gerichtlichen Verfahren sind anzuwenden.
-(6) Gerichtliche Verfügungen sind vollstreckbar.
-
-## § 173a
-<!-- {"label":"§ 173a","id":"NOR12039526","since":"2000-01-01"} -->
-
-**Öffentliche Bekanntmachung**
-§173a. Die öffentliche Bekanntmachung von Schriftstücken und Beschlüssen erfolgt durch Aufnahme in die Insolvenzdatei (§14 IEG).
-
-## § 174
-<!-- {"label":"§ 174","id":"NOR12039527","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
-
-**Verständigungen.**
-**§174.**
-(1) Die Verständigung einzelner Personen kann auch durch Umtaufschreiben stattfinden.
-(2) Ist neben der öffentlichen Bekanntmachung eine besondere Zustellung vorgeschrieben, so treten, auch wenn die Zustellung unterblieben ist, die Folgen der Zustellung schon durch die öffentliche Bekanntmachung ein.
-(3) Im Konkurs von Unternehmen mit einer ungewöhnlich großen Anzahl von Gläubigern kann nach Ermessen des Gerichts die besondere Zustellung an die Gläubiger unterbleiben, wenn der wesentliche Inhalt des zuzustellenden Schriftstücks öffentlich bekanntgemacht wird; doch ist auch in diesem Fall, wenn es sich um Entscheidungen handelt, den Gläubigern, die es verlangen, eine Ausfertigung zuzustellen.
-
-## § 174a
-<!-- {"label":"§ 174a","id":"NOR40059872","since":"2005-01-01"} -->
-
-**Zustellung bei unbekanntem Aufenthalt**
-§ 174a. (1) Ist die Feststellung einer Abgabestelle nicht möglich, so kann die Zustellung an einen im Firmenbuch eingetragenen Rechtsträger und dessen Organe ohne Bestellung eines Kurators durch Aufnahme in die Ediktsdatei erfolgen (§ 115 ZPO). Auch alle weiteren Zustellungen können durch Aufnahme in die Ediktsdatei erfolgen. Hierauf ist in der Bekanntmachung hinzuweisen.
-(2) Ist der Beschluss in der Insolvenzdatei öffentlich bekannt zu machen (§ 173a), so kann die zusätzliche Aufnahme in die Ediktsdatei entfallen. In der Ediktsdatei ist auf die Bekanntmachung in der Insolvenzdatei hinzuweisen.
-(3) Werden Daten eines Verfahrens in die Insolvenzdatei aufgenommen, so sind die nach Abs. 1 in die Ediktsdatei aufgenommenen Daten zu löschen, sobald die Einsicht in die Insolvenzdatei nicht mehr zu gewähren ist (§ 14 IEG); sonst nach einem Jahr nach deren Eintragung.
-
-## § 175
-<!-- {"label":"§ 175","id":"NOR12023428","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
-
-**Fristen, Versäumnis.**
-**§175.**
-(1) Die in der Konkursordnung bestimmten Fristen sind unerstreckbar.
-(2) Anträge, Erklärungen und Einwendungen, zu deren Anbringung eine Tagsatzung bestimmt ist, können von den nicht erschienenen, gehörig geladenen Personen nachträglich nicht mehr vorgebracht werden.
-(3) Das Gericht kann jeden Beteiligten unter Setzung einer angemessenen Frist zur Äußerung über einen Antrag auffordern und im Fall der Nichtäußerung annehmen, daß der Beteiligte diesem keine Einwendungen entgegensetzt. Die Aufforderung hat einen Hinweis auf diese Rechtsfolge zu enthalten.
-(4) Eine Wiedereinsetzung in den vorigen Stand findet weder gegen die Versäumung einer Tagsatzung noch gegen die Versäumung einer Frist statt.
-
-## § 176
-<!-- {"label":"§ 176","id":"NOR40105073","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 155","id":"NOR40117981","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Rekurs**
-§176. (1) Die Rekursfrist beträgt vierzehn Tage.
-(2) In Rekursen können neue Tatsachen, soweit sie bereits zur Zeit der Beschlußfassung in erster Instanz entstanden waren, und neue Beweismittel angeführt werden.
-(3) Das Gericht kann einem Rekurs außer in den in §522 ZPO bezeichneten Fällen selbst stattgeben, wenn die Verfügung oder Entscheidung ohne Nachteil eines Beteiligten geändert werden kann.
-(4) §521a ZPO ist – soweit in diesem Gesetz nichts anderes angeordnet ist – nicht anzuwenden.
+§ 155. (1) Gegen die Bestätigung des Sanierungsplans kann Rekurs erhoben werden von
+- 1. jedem Beteiligten, der dem Sanierungsplan nicht ausdrücklich zugestimmt hat,
+- 2. jedem Mitschuldner und Bürgen des Schuldners,
+- 3. Massegläubigern bei Nichtvorliegen der in § 152a Abs. 1 Z 1 und 2 genannten Voraussetzungen.
+(2) Gegen die Versagung der Bestätigung des Sanierungsplans kann Rekurs erhoben werden:
+- 1. vom Schuldner,
+- 2. von jedem Insolvenzgläubiger, der dem Sanierungsplan nicht widersprochen hat.
 
-## § 177
-<!-- {"label":"§ 177","id":"NOR12039528","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+## § 156
+<!-- {"label":"§ 156","id":"NOR40117982","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Strafanzeige**
-§177. Das Konkursgericht hat dem Staatsanwalt Anzeige zu erstatten, wenn
-- 1. der Schuldner oder die organschaftlichen Vertreter einer juristischen Person die Vorlage des Vermögensverzeichnisses (§§71 und 100) oder dessen Unterfertigung vor dem Konkursgericht verweigern oder
-- 2. der Gemeinschuldner flüchtig wird oder
-- 3. sonst der Verdacht einer vom Gemeinschuldner begangenen strafbaren Handlung vorliegt.
+**Rechtswirkungen des Sanierungsplans**
+§ 156. (1) Durch den rechtskräftig bestätigten Sanierungsplan wird der Schuldner von der Verbindlichkeit befreit, seinen Gläubigern den Ausfall, den sie erleiden, nachträglich zu ersetzen oder für die sonst gewährte Begünstigung nachträglich aufzukommen, gleichviel ob sie am Insolvenzverfahren oder an der Abstimmung über den Sanierungsplan teilgenommen oder gegen den Sanierungsplan gestimmt haben oder ob ihnen ein Stimmrecht überhaupt nicht gewährt worden ist.
+(2) In gleicher Weise wird der Schuldner gegenüber den Bürgen und anderen Rückgriffsberechtigten befreit.
+(3) Entgegenstehende Bestimmungen im Sanierungsplan sind nur soweit gültig, als sie den Erfordernissen des § 150 über die gleiche Behandlung der Gläubiger nicht widersprechen.
+(4) Gläubiger, deren Forderungen nur aus Verschulden des Schuldners im Sanierungsplan unberücksichtigt geblieben sind, können nach Aufhebung des Insolvenzverfahrens die Bezahlung ihrer Forderungen im vollen Betrag vom Schuldner verlangen.
+(5) Die in § 58 Z 1 bezeichneten Forderungen können nach Abschluss des Sanierungsplans nicht mehr geltend gemacht werden. Die in § 58 Z 2 und 3 bezeichneten Forderungen werden durch den Sanierungsplan nicht berührt.
 
-## § 178
-<!-- {"label":"§ 178","id":"NOR12037734","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+## § 156a
+<!-- {"label":"§ 156a","id":"NOR40117983","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Rechtsstreitigkeiten**
+**Verzug**
+§ 156a. (1) Der Nachlass und die sonstigen Begünstigungen, die der Sanierungsplan gewährt, werden für diejenigen Gläubiger hinfällig, gegenüber welchen der Schuldner mit der Erfüllung des Sanierungsplans in Verzug gerät.
+(2) Ein solcher Verzug ist erst anzunehmen, wenn der Schuldner eine fällige Verbindlichkeit trotz einer vom Gläubiger unter Einräumung einer mindestens vierzehntägigen Nachfrist an ihn gerichteten schriftlichen Mahnung nicht gezahlt hat. Ist der Schuldner eine natürliche Person, die kein Unternehmen betreibt, und ist die Sanierungsplanquote in Raten zu zahlen, deren Laufzeit ein Jahr übersteigt, so ist ein Verzug erst dann anzunehmen, wenn er eine seit mindestens sechs Wochen fällige Verbindlichkeit trotz einer vom Gläubiger unter Einräumung einer mindestens vierzehntägigen Nachfrist an ihn gerichteten schriftlichen Mahnung nicht gezahlt hat.
+(3) Die Wirkung des Wiederauflebens erstreckt sich nicht auf Forderungen, die zur Zeit der eingetretenen Säumnis mit dem im Sanierungsplan festgesetzten Betrag voll befriedigt waren; andere Forderungen sind mit dem Bruchteile als getilgt anzusehen, der dem Verhältnis des bezahlten Betrags zu dem nach dem Sanierungsplan zu zahlenden Betrag entspricht. Die Rechte, die der Sanierungsplan den Gläubigern gegenüber dem Schuldner oder dritten Personen einräumt, bleiben unberührt.
+(4) Im Sanierungsplan kann von Abs. 1 bis 3 nicht zum Nachteil des Schuldners abgewichen werden, von Abs. 3 erster Satz kann jedoch abgewichen werden, wenn in den letzten fünf Jahren vor Eröffnung des Insolvenzverfahrens ein Sanierungsplan abgeschlossen worden ist.
+
+## § 156b
+<!-- {"label":"§ 156b","id":"NOR40118033","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Vorläufige Feststellung der Höhe bestrittener und des Ausfalls teilweise gedeckter Forderungen**
+§ 156b. (1) Ist das Bestehen oder die Höhe einer Insolvenzforderung oder bei einer teilweise gedeckten Forderung die Höhe des Ausfalls strittig und liegt darüber keine Entscheidung nach § 93 vor, so hat das Insolvenzgericht auf Antrag des Schuldners oder des Gläubigers die mutmaßliche Höhe der bestrittenen Forderung oder des Ausfalls vorläufig festzustellen. Gegen diese Entscheidung ist kein Rechtsmittel zulässig.
+(2) Die für den Fall des Verzugs in der Erfüllung des Sanierungsplans vorgesehenen Rechtsfolgen (§ 156a) können den Schuldner jedenfalls dann nicht treffen, wenn er
+- 1. bestrittene Forderungen bis zur endgültigen Feststellung des Bestehens oder der Höhe der Forderung in dem Ausmaß durch Erlag bei Gericht sichergestellt hat, das einer vom Insolvenzgericht gemäß Abs. 1 oder § 93 getroffenen Entscheidung entspricht, oder
+- 2. teilweise gedeckte Forderungen bis zur endgültigen Feststellung der Höhe des Ausfalls in dem Ausmaß beglichen hat, das einer vom Insolvenzgericht gemäß Abs. 1 oder § 93 getroffenen Entscheidung entspricht.
+(3) Nach endgültiger Feststellung der Höhe der bestrittenen Forderung oder des Ausfalls hat der Schuldner, der bis dahin die Forderung in dem sich aus der Entscheidung des Insolvenzgerichts ergebenden geringeren Ausmaß bei der Erfüllung des Sanierungsplans berücksichtigt hat, das Fehlende nachzuzahlen.
+(4) Verzug in der Erfüllung des Sanierungsplans ist jedoch erst anzunehmen, wenn der Schuldner den Fehlbetrag trotz einer vom Gläubiger unter Einräumung einer mindestens vierzehntägigen Nachfrist an ihn gerichteten schriftlichen Mahnung nicht gezahlt hat. Ergibt aber die endgültige Feststellung, dass der Schuldner zuviel gezahlt hat, so hat er nur insoweit Anspruch auf den Mehrbetrag, als der Gläubiger durch die vom Schuldner geleisteten Zahlungen mehr erhalten hat, als die gesamte ihm nach dem Sanierungsplan zustehende, wenn auch noch nicht fällige Forderung beträgt.
+
+## § 156c
+<!-- {"label":"§ 156c","id":"NOR40118034","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Exekution**
+§ 156c. (1) Soweit eine Forderung im Insolvenzverfahren festgestellt und vom Schuldner nicht ausdrücklich bestritten worden ist, kann nach rechtskräftiger Bestätigung des Sanierungsplans auch aufgrund der Eintragung in das Anmeldungsverzeichnis zur Hereinbringung der nach Maßgabe des Sanierungsplans geschuldeten Beträge gegen die Personen, die sich als Mitschuldner oder als Bürgen und Zahler zur Erfüllung des Sanierungsplans verpflichtet haben, Exekution geführt werden, wenn sich diese Personen in einer gegenüber dem Insolvenzgericht abgegebenen schriftlichen Erklärung ausdrücklich verpflichtet haben, die von ihnen übernommenen Verbindlichkeiten bei Vermeidung unmittelbarer Zwangsvollstreckung zu erfüllen. § 61 letzter Satz ist anzuwenden.
+(2) Macht der Gläubiger die Rechte geltend, die ihm bei Verzug des Schuldners zustehen, so bedarf es zur Bewilligung der Exekution nicht des Nachweises, dass sich der Schuldner im Verzug befindet.
+(3) Soweit aufgrund einer Eintragung in das Anmeldungsverzeichnis gegen die nach Abs. 1 Verpflichteten Exekution geführt werden kann, gilt § 60 Abs. 2 auch für sie.
+
+## § 157
+<!-- {"label":"§ 157","id":"NOR40117984","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Zweiter Abschnitt**
+**Überwachung durch einen Treuhänder**
+**Allgemeine Vorschrift**
+§ 157. (1) Wenn sich der Schuldner im Sanierungsplan bis zu dessen Erfüllung oder bis zum Eintritt einer im Sanierungsplan festgesetzten Bedingung der Überwachung durch eine im Sanierungsplan bezeichnete Person als Treuhänder der Gläubiger unterworfen hat, gelten die §§ 157a bis 157f, im Fall der Übergabe von Vermögen an einen Treuhänder auch die §§ 157g bis 157m. Zum Nachteil des Schuldners oder der Gläubiger kann insbesondere von den Bestimmungen über die Rechnungslegung nicht abgewichen werden.
+(2) Auf die Art der Überwachung ist in der Bekanntmachung über die Bestätigung des Sanierungsplans hinzuweisen. Das Insolvenzgericht hat zu veranlassen, dass die Art der Überwachung in den öffentlichen Büchern und Registern (§ 77) angemerkt wird.
+
+## § 157a
+<!-- {"label":"§ 157a","id":"NOR40117985","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Sicherungsmaßnahmen**
+§ 157a. Während der Dauer der Überwachung kann das Insolvenzgericht auf Antrag des Treuhänders oder Schuldners Maßnahmen zur Sicherung des Vermögens des Schuldners erlassen, abändern und aufheben, wenn das zur Sicherung des Vermögens, zur Erfüllung des Sanierungsplans oder zur Fortführung des Unternehmens des Schuldners zweckmäßig ist. Insbesondere kann das Gericht dem Schuldner bestimmte Rechtshandlungen während der Dauer des Verfahrens überhaupt oder doch ohne Zustimmung des Treuhänders verbieten.
+
+## § 157b
+<!-- {"label":"§ 157b","id":"NOR40117986","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Treuhänder**
+§ 157b. (1) Die Stellung des Treuhänders richtet sich nach §§ 171 und 172.
+(2) Im Verhältnis zu Dritten ist der Treuhänder zu allen Rechtsgeschäften und Rechtshandlungen befugt, welche die Erfüllung der mit seinen Aufgaben verbundenen Obliegenheiten mit sich bringt, soweit nicht das Insolvenzgericht im einzelnen Fall eine Beschränkung der Befugnisse verfügt und dem Dritten bekanntgegeben hat.
+(3) Der Treuhänder darf die Geschäftsräume des Schuldners betreten und dort Nachforschungen anstellen. Der Schuldner hat dem Treuhänder Einsicht in seine Bücher und Schriften zu gestatten; er und seine Bediensteten und Beauftragten haben dem Treuhänder alle erforderlichen Auskünfte zu geben.
+(4) Der Treuhänder hat die durch den Gegenstand seiner Geschäftsführung gebotene Sorgfalt (§ 1299 ABGB) anzuwenden; § 81 Abs. 2 und 3 gilt entsprechend.
+(5) §§ 84 und 87 gelten entsprechend, § 87 jedoch mit der Maßgabe, dass die Enthebung von jedem Insolvenzgläubiger beantragt werden kann. Lehnt der Treuhänder die Übernahme der Tätigkeit ab, wird er enthoben oder fällt er sonst weg, so hat das Insolvenzgericht einen anderen Treuhänder zu bestellen. Die Bestellung eines anderen Treuhänders ist öffentlich bekanntzumachen; bei Bestellung eines anderen Treuhänders sind § 80 Abs. 2, 3 und 5 sowie § 80b entsprechend anzuwenden.
+
+## § 157c
+<!-- {"label":"§ 157c","id":"NOR40117987","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Entlohnung des Treuhänders**
+§ 157c. (1) Der Treuhänder hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen.
+(2) Die Entlohnung des Treuhänders beträgt in der Regel 10% der dem Insolvenzverwalter zugesprochenen Entlohnung; §§ 82b, 82c sowie 125 Abs. 1, 2, 3 und 5 sind entsprechend anzuwenden, wobei insbesondere auch zu berücksichtigen ist, ob der Sanierungsplan erfüllt worden ist.
+
+## § 157d
+<!-- {"label":"§ 157d","id":"NOR40118035","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Beendigung**
+§ 157d. (1) Die Überwachung ist auf Antrag des Schuldners oder des Treuhänders durch das Insolvenzgericht auf Kosten des Schuldners für beendet zu erklären, wenn der Schuldner oder der Treuhänder glaubhaft macht, dass der Sanierungsplan erfüllt oder dass die festgesetzte Bedingung eingetreten ist.
+(2) Der Beschluss, mit dem das Verfahren für beendet erklärt wird, ist öffentlich bekanntzumachen; § 79 Abs. 2 und 3 ist entsprechend anzuwenden. Der Eintritt der Rechtskraft des Beschlusses ist in der Insolvenzdatei anzumerken.
+(3) Über Rekurse gegen Beschlüsse über die Beendigung der Überwachung entscheidet das Gericht zweiter Instanz endgültig.
+
+## § 157e
+<!-- {"label":"§ 157e","id":"NOR40117988","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Einstellung**
+§ 157e. (1) Die Überwachung ist einzustellen, wenn
+- 1. innerhalb von vierzehn Tagen nach Ablauf der letzten im Sanierungsplan bestimmten Zahlungsfrist kein Antrag nach § 157d vorliegt oder wenn der Antrag abgelehnt wird;
+- 2. der Schuldner Verfügungsbeschränkungen so zuwiderhandelt, dass das Ziel der Überwachung gefährdet wird.
+(2) Die Überwachung ist weiters einzustellen, wenn sich herausstellt, dass die Überwachung nicht zu einer Beendigung führen wird; der Treuhänder ist zu einer solchen Anzeige verpflichtet, sobald er den Eintritt dieses Einstellungsgrunds zu besorgen hat.
+
+## § 157f
+<!-- {"label":"§ 157f","id":"NOR40117989","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Einstellungsbeschluss**
+§ 157f. (1) Der Beschluss, mit dem das Verfahren eingestellt wird, ist öffentlich bekanntzumachen; § 79 Abs. 2 und 3 ist entsprechend anzuwenden.
+(2) Das Insolvenzgericht hat unmittelbar nach Eintritt der Rechtskraft des Einstellungsbeschlusses nach § 157e Abs. 2 von Amts wegen darüber zu entscheiden, ob das Insolvenzverfahren neuerlich zu eröffnen ist. Wird das Insolvenzverfahren eröffnet, so ist der Eröffnungsbeschluss gemeinsam mit der Anmerkung des Eintritts der Rechtskraft des Einstellungsbeschlusses bekanntzumachen. Die Wirkungen der Überwachung enden, wenn das Insolvenzverfahren von Amts wegen eröffnet wird, mit Beginn des Tages, der der öffentlichen Bekanntmachung des Insolvenzedikts folgt. Wird das Insolvenzverfahren nicht eröffnet, so tritt der Schuldner mit der öffentlichen Bekanntmachung des Eintritts der Rechtskraft des Einstellungsbeschlusses wieder in sein Recht, über sein Vermögen frei zu verfügen.
+
+## § 157g
+<!-- {"label":"§ 157g","id":"NOR40117990","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Dritter Abschnitt**
+**Vermögensübergabe**
+**Rechtsstellung des Treuhänders bei Übergabe von Vermögen**
+§ 157g. (1) Der Schuldner kann dem Treuhänder erteilte Ermächtigungen zur Verwaltung und zur Verwertung des Vermögens bis zur Beendigung der Tätigkeit des Treuhänders nicht widerrufen.
+(2) Die Vorschriften des bürgerlichen Rechtes und des Unternehmensrechts über die Haftung des Vermögensübernehmers sind auf den übernehmenden Treuhänder nicht anzuwenden.
+(3) Rechtshandlungen des Schuldners, die das übergebene Vermögen betreffen, sind Gläubigern gegenüber unwirksam, soweit ihn der Treuhänder hiezu nicht ermächtigt hat.
+(4) Der Treuhänder hat dem Gericht jährlich zu der im Sanierungsplan bezeichneten Zeit und überdies auf jedesmalige Anordnung des Gerichts sowie nach Beendigung seiner Tätigkeit Rechnung zu legen und erforderlichenfalls einen die Rechnung erläuternden Bericht zu erstatten; § 121 Abs. 2 und 3 sowie § 122 sind entsprechend anzuwenden. Mangels einer Regelung im Sanierungsplan hat der Treuhänder innerhalb von 14 Tagen nach Abschluss jedes Rechnungsjahrs Rechnung zu legen. Das erste Rechnungsjahr läuft bis zum Ende des Kalendermonats, in das der Beginn seiner Treuhandschaft gefallen ist.
+
+## § 157h
+<!-- {"label":"§ 157h","id":"NOR40118036","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+§ 157h. (1) Rechtskräftige Entscheidungen aus den vom Treuhänder oder gegen diesen geführten Prozessen über Angelegenheiten, die das übergebene Vermögen betreffen, wirken auch gegenüber dem Schuldner.
+(2) Ein Insolvenzverfahren, das während der Überwachung eröffnet wird, erfasst solches Vermögen nicht, das gemäß dem Sanierungsplan einem Treuhänder übergeben worden ist; es ist jedoch in das Insolvenzverfahren einzubeziehen, wenn die Überwachung eingestellt wird. Der Zwangsvollstreckung unterliegt dieses Vermögen, sofern es von ihr auch dann getroffen würde, wenn ein Insolvenzverfahren anhängig wäre; jedoch beginnt mit dem Eintritt der Rechtskraft der Bestätigung des Sanierungsplans neuerlich eine Frist von sechs Monaten (§ 11 Abs. 2) zu laufen.
+(3) Ist im Sanierungsplan vorgesehen, dass zur Sicherung der Erfüllung eine Hypothek bestellt werden soll, so ist sie in der Weise einzutragen, dass die Gläubiger ohne nähere Angabe als Berechtigte bezeichnet werden. Die alleinige Berechtigung des jeweiligen Treuhänders, über die Hypothek mit Wirkung für und gegen die Gläubiger zu verfügen, ist anzumerken. Das Insolvenzgericht hat dem Treuhänder auf dessen Antrag und nach Einvernahme des Schuldners die gerichtliche Verwertung der Liegenschaft zu bewilligen; dem Treuhänder kommt die Stellung eines betreibenden Gläubigers zu; § 119 Abs. 2 bis 4 ist entsprechend anzuwenden.
+
+## § 157i
+<!-- {"label":"§ 157i","id":"NOR40118037","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Vierter Abschnitt**
+**Sanierungsplan mit Übergabe von Vermögen zur Verwertung**
+**Allgemeine Vorschriften**
+§ 157i. (1) Der Schuldner kann im Sanierungsplan auch vorschlagen, sein Vermögen an einen Treuhänder zur Verwertung zu übergeben. Hiebei kann auch vorgesehen werden, dass der Treuhänder bestimmt zu bezeichnende Ansprüche geltend zu machen hat, aus deren Beträgen die Insolvenzgläubiger zu befriedigen sind; insbesondere die Hereinbringung offener Forderungen und Anfechtungsansprüche.
+(2) Soweit der Schuldner einem Treuhänder Vermögen zur Verwertung übergeben hat, beträgt diesbezüglich die Zahlungsfrist zwei Jahre vom Tag der Annahme des Sanierungsplans. Das Insolvenzgericht hat die Überwachung auf Antrag des Treuhänders zu erstrecken, wenn dies dem überwiegenden Interesse der Beteiligten entspricht. Die Frist kann auch mehrmals, jedoch höchstens insgesamt um drei Jahre erstreckt werden. Der Antrag muss vor Ablauf der Frist angebracht werden; sie läuft nicht vor dem Eintritt der Rechtskraft der über den Antrag ergangenen Entscheidung ab. Vor der Entscheidung ist auch der Schuldner zu vernehmen. Die Entscheidung über die Verlängerung ist öffentlich bekanntzumachen. Über Rekurse gegen Beschlüsse über die Verlängerung der Überwachung entscheidet das Gericht zweiter Instanz endgültig.
+
+## § 157j
+<!-- {"label":"§ 157j","id":"NOR40118038","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Abstimmung**
+§ 157j. Die Abstimmung in der gleichen Tagsatzung ist auch dann zuzulassen, wenn
+- 1. der Schuldner in der Tagsatzung den Vorschlag derart abändert, dass er sein gesamtes Vermögen innerhalb einer im Sanierungsplan zu bestimmenden Frist einem Treuhänder der Insolvenzgläubiger zur Erfüllung übergibt,
+- 2. zu erwarten ist, dass die Insolvenzgläubiger die zuletzt angebotene Quote insgesamt erhalten werden, und
+- 3. nach dem Vorschlag der Ausfall, den die Insolvenzgläubiger erleiden (§ 156), wenn diese Quote bei Beendigung der Tätigkeit des Treuhänders nicht erreicht sein sollte, nicht den auf die Quote noch fehlenden Betrag umfasst.
+
+## § 157k
+<!-- {"label":"§ 157k","id":"NOR40118039","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Entlohnung des Treuhänders**
+§ 157k. (1) Die Entlohnung des Treuhänders ist in sinngemäßer Anwendung des § 82 Abs. 1 zu bemessen.
+(2) §§ 82b, 82c sowie 125 Abs. 1, 2, 3 und 5 sind entsprechend anzuwenden, wobei insbesondere auch zu berücksichtigen ist, ob der Sanierungsplan erfüllt worden ist.
+
+## § 157l
+<!-- {"label":"§ 157l","id":"NOR40118040","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Einstellung**
+§ 157l. Bei einem Sanierungsplan mit Übergabe von Vermögen zur Verwertung gilt § 157e Abs. 2 nicht.
+
+## § 157m
+<!-- {"label":"§ 157m","id":"NOR40118041","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Verzug in der Erfüllung**
+§ 157m. Die Verzugsfolgen nach § 156a treten nicht ein, wenn der Schuldner innerhalb der im Sanierungsplan bestimmten Frist sein gesamtes Vermögen übergeben hat, selbst wenn er nach Beendigung der Tätigkeit des Treuhänders mit der Entrichtung des Betrags in Verzug gerät, für den er wegen Nichterreichung der Quote weiter haftet.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR40117991","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Fünfter Abschnitt**
+**Nichtigkeit und Unwirksamerklärung des Sanierungsplans**
+**Nichtigkeit des Sanierungsplans**
+§ 158. (1) Die Verurteilung des Schuldners wegen betrügerischer Krida hebt, wenn sie innerhalb zweier Jahre nach der Bestätigung des Sanierungsplans rechtskräftig wird, für alle Gläubiger den im Sanierungsplan gewährten Nachlass sowie die sonstigen Begünstigungen auf, ohne den Verlust der Rechte nach sich zu ziehen, die ihnen der Sanierungsplan gegenüber dem Schuldner oder dritten Personen einräumt.
+(2) Das Insolvenzgericht hat von Amts wegen oder auf Antrag eines Insolvenzgläubigers die Nichtigkeit festzustellen. Der Beschluss ist öffentlich bekannt zu machen. Ist kostendeckendes Vermögen vorhanden oder wird ein angemessener Kostenvorschuss (§ 71a Abs. 1) geleistet, so ist das Insolvenzverfahren auf Antrag eines Insolvenzgläubigers wieder aufzunehmen.
+(3) Die Vorschriften der §§ 74 bis 78 über die Bekanntmachung und die Anmerkung der Insolvenzeröffnung sowie über die Benachrichtigungen von der Insolvenzeröffnung sind auf die Wiederaufnahme des Insolvenzverfahrens anzuwenden.
+
+## § 159
+<!-- {"label":"§ 159","id":"NOR40117992","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Verfahren bei Wiederaufnahme des Insolvenzverfahrens**
+§ 159. (1) An dem wieder aufgenommenen Insolvenzverfahren nehmen auch die Gläubiger teil, deren Ansprüche zwischen der Aufhebung und der Wiederaufnahme des Insolvenzverfahrens entstanden sind.
+(2) Insolvenzgläubiger, für die der Sanierungsplan wirksam war, nehmen an dem wieder aufgenommenen Insolvenzverfahren mit dem noch nicht getilgten Betrag ihrer ursprünglichen Forderungen teil.
+(3) Das Insolvenzverfahren ist, soweit dies notwendig ist, zu wiederholen. Früher geprüfte Forderungen sind nicht neuerlich zu prüfen.
+
+## § 160
+<!-- {"label":"§ 160","id":"NOR40117993","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Wirkung der Wiederaufnahme auf die Anfechtung und Aufrechnung**
+§ 160. (1) Für die Anfechtung von Rechtshandlungen, die zwischen der Aufhebung und der Wiederaufnahme des Insolvenzverfahrens vorgenommen worden sind, sowie für die in dieser Zeit entstandenen Aufrechnungsansprüche gilt, wenn nicht inzwischen Zahlungsunfähigkeit eingetreten ist, als Eintritt der Zahlungsunfähigkeit der Tag des ersten strafgerichtlichen Erkenntnisses, das die Verurteilung des Schuldners enthält.
+(2) Die Frist für die gerichtliche Geltendmachung des Anfechtungsrechts ist für die Zeit von der Bestätigung des Sanierungsplans bis zur Wiederaufnahme des Insolvenzverfahrens gehemmt.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR40117994","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Unwirksamerklärung des Sanierungsplans**
+§ 161. (1) Ist der Sanierungsplan durch betrügerische Handlungen oder durch unzulässige Einräumung besonderer Vorteile an einzelne Gläubiger zustande gebracht worden, ohne dass die Voraussetzungen des § 158 vorliegen, so kann jeder Insolvenzgläubiger innerhalb dreier Jahre nach Eintritt der Rechtskraft der Bestätigung des Sanierungsplans mit Klage den Anspruch auf Bezahlung des Ausfalls oder auf Unwirksamerklärung der sonst gewährten Begünstigung geltend machen, ohne die Rechte zu verlieren, die ihm der Sanierungsplan gegenüber dem Schuldner oder dritten Personen einräumt.
+(2) Dieser Anspruch steht nur Insolvenzgläubigern zu, die an den betrügerischen Handlungen oder an den unzulässigen Abmachungen nicht teilgenommen haben und ohne Verschulden außerstande waren, die zur Klage berechtigenden Tatsachen im Bestätigungsverfahren geltend zu machen.
+
+## § 162
+<!-- {"label":"§ 162","id":"NOR40117995","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
 **Zuständigkeit**
-§178. Vor das Konkursgericht können gebracht werden:
-- 1. Klagen über Ansprüche auf Aussonderung und auf Absonderung;
-- 2. Klagen über Masseforderungen;
-- 3. Klagen über Ansprüche aus pflichtwidrigem Verhalten eines Masseverwalters, eines Mitgliedes des Gläubigerausschusses, eines Sachverständigen und eines Sachwalters, gleichviel, ob das Konkursverfahren noch anhängig ist oder nicht;
-- 4. Klagen über Ansprüche aus Erklärungen Dritter, mit denen diese die Haftung für Nachteile übernommen haben, die Konkursgläubigern aus dem Unterbleiben der Schließung eines Unternehmens erwachsen können.
+§ 162. Für den Anspruch des Gläubigers gegen den Schuldner aufgrund von § 150a oder § 161 ist das Insolvenzgericht zuständig.
 
-## § 179
-<!-- {"label":"§ 179","id":"NOR12037735","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+## § 163
+<!-- {"label":"§ 163","id":"NOR40117996","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Verfahren**
-§179. Für Rechtsstreitigkeiten, die vor das Konkursgericht gehören oder gemäß §178 vor dieses gebracht werden, gelten folgende Abweichungen:
-- 1. im Verfahren erster Instanz entscheidet ohne Rücksicht auf den Wert des Streitgegenstandes ein Mitglied des Gerichtes als Einzelrichter;
-- 2. die Bestimmungen über das Verfahren vor den Bezirksgerichten sind anzuwenden, es sei denn, die Klage fiele auch ansonsten in die sachliche Zuständigkeit eines Gerichtshofs;
-- 3. (Anm.: aufgehoben durch BGBl. Nr.624/1994)
-- 4. die §§171 bis 177 sind nicht anzuwenden.
+**Neuerliches Insolvenzverfahren**
+§ 163. (1) Wird vor vollständiger Erfüllung des Sanierungsplans neuerlich ein Insolvenzverfahren eröffnet, ohne dass die Voraussetzungen des § 158 vorliegen, so sind die früheren Insolvenzgläubiger nicht verpflichtet, das im guten Glauben Bezogene zurückzuerstatten.
+(2) Ihre Forderungen sind jedoch als vollständig getilgt anzusehen, wenn sie mit dem im Sanierungsplan festgesetzten Betrag befriedigt worden sind; andernfalls ist die Forderung nur mit dem Bruchteil als getilgt anzusehen, der dem Verhältnis des bezahlten Betrages zu dem nach dem Sanierungsplan zu zahlenden Betrag entspricht.
 
-## § 181
-<!-- {"label":"§ 181","id":"NOR12037262","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+## § 164
+<!-- {"label":"§ 164","id":"NOR40117997","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Sechster Abschnitt**
+**Sonderbestimmungen für eingetragene Personengesellschaften**
+**Insolvenzverfahren einer eingetragenen Personengesellschaft oder Verlassenschaft**
+§ 164. (1) Ist der Schuldner eine eingetragene Personengesellschaft oder eine Verlassenschaft, so kann der Sanierungsplan nur mit Zustimmung sämtlicher unbeschränkt haftenden Gesellschafter oder sämtlicher Erben geschlossen werden.
+(2) Die Rechtswirkungen des Sanierungsplans kommen, soweit im Sanierungsplan nichts anderes bestimmt ist, einem jeden solchen Gesellschafter oder Erben gegenüber den Gesellschaftsgläubigern oder Erbschaftsgläubigern zustatten.
+
+## § 164a
+<!-- {"label":"§ 164a","id":"NOR40117998","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Haftung eines ausgeschiedenen unbeschränkt haftenden Gesellschafters**
+§ 164a. Der Sanierungsplan einer eingetragenen Personengesellschaft oder eines Schuldners, der das Unternehmen einer solchen ohne Liquidation mit Aktiven und Passiven übernommen hat, begrenzt auch den Umfang der auf dem Gesetz beruhenden Haftung eines aus der eingetragenen Personengesellschaft bereits ausgeschiedenen unbeschränkt haftenden Gesellschafters. Zu dessen Nachteil kann hievon im Sanierungsplan nicht abgewichen werden.
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR40117999","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Sanierungsplan eines unbeschränkt haftenden Gesellschafters**
+§ 165. (1) Ist nur über das Privatvermögen eines unbeschränkt haftenden Gesellschafters einer eingetragenen Personengesellschaft ein Insolvenzverfahren eröffnet worden und in diesem Verfahren ein Sanierungsplan zustande gekommen, so wird hiedurch der Gesellschafter von einer weitergehenden Haftung für die Gesellschaftsschulden frei.
+(2) Ist gleichzeitig mit dem Insolvenzverfahren über das Gesellschaftsvermögen ein Insolvenzverfahren über das Privatvermögen eines unbeschränkt haftenden Gesellschafters anhängig, so werden durch den Sanierungsplan des Gesellschafters die Forderungen der Gesellschaftsgläubiger so weit getroffen, als sie in diesem Insolvenzverfahren nach § 57 überhaupt zu berücksichtigen sind.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR40118000","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Dritter Teil**
+**Sanierungsverfahren**
+**Anwendungsbereich**
+§ 166. Ist der Schuldner eine natürliche Person, die ein Unternehmen betreibt, eine juristische Person, eine Personengesellschaft oder eine Verlassenschaft, so gelten die Bestimmungen dieses und des Vierten Teils.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR40118001","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Antrag**
+§ 167. (1) Das Insolvenzverfahren ist als Sanierungsverfahren zu bezeichnen, wenn der Schuldner
+- 1. dessen Eröffnung sowie
+- 2. unter Anschluss eines zulässigen Sanierungsplans die Annahme eines Sanierungsplans beantragt und dieser Antrag vom Gericht nicht zugleich mit der Eröffnung des Insolvenzverfahrens zurückgewiesen wird.
+(2) Das Sanierungsverfahren kann auch bei drohender Zahlungsunfähigkeit eröffnet werden, jedoch nicht während eines Konkursverfahrens über das Vermögen des Schuldners.
+(3) Die Bezeichnung ist auf Konkursverfahren abzuändern, wenn
+- 1. der Insolvenzverwalter angezeigt hat, dass die Insolvenzmasse nicht ausreicht, um die Masseforderungen zu erfüllen, oder
+- 2. der Schuldner den Sanierungsplanantrag zurückzieht oder das Gericht den Antrag zurückweist oder
+- 3. der Sanierungsplan in der Sanierungsplantagsatzung abgelehnt und die Tagsatzung nicht erstreckt wurde oder
+- 4. dem Sanierungsplan vom Gericht die Bestätigung versagt wurde.
+(4) Die Änderung der Bezeichnung auf Konkursverfahren ist öffentlich bekannt zu machen. Gegen die Bezeichnung und deren Änderung ist kein Rekurs zulässig; die Bezeichnung kann jedoch auf Antrag oder von Amts wegen vom Gericht berichtigt werden.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR40118002","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Anberaumung der Sanierungsplantagsatzung**
+§ 168. (1) Das Gericht hat zugleich mit der Eröffnung die Sanierungsplantagsatzung in der Regel auf 60 bis 90 Tage anzuordnen. Sie kann mit der Prüfungstagsatzung verbunden werden.
+(2) Das Unternehmen ist erst zu verwerten, wenn der Sanierungsplanvorschlag nicht innerhalb von 90 Tagen nach Eröffnung des Verfahrens angenommen wird.
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR40118003","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Vierter Teil**
+**Sanierungsverfahren mit Eigenverwaltung unter Aufsicht eines Verwalters**
+**Voraussetzungen**
+§ 169. (1) Im Sanierungsverfahren steht dem Schuldner die Verwaltung der Insolvenzmasse unter Aufsicht eines Insolvenzverwalters (Sanierungsverwalters) nach den Bestimmungen des Vierten Teils zu (Eigenverwaltung), wenn er vor dessen Eröffnung
+- 1. folgende Urkunden vorgelegt hat:
+  - a) einen Sanierungsplan, in dem den Insolvenzgläubigern angeboten wird, innerhalb von längstens zwei Jahren vom Tag der Annahme des Sanierungsplans mindestens 30% der Forderungen zu zahlen;
+  - b) ein genaues Vermögensverzeichnis;
+  - c) eine aktuelle und vollständige Übersicht über den Vermögens- und Schuldenstand, in der die Bestandteile des Vermögens auszuweisen und zu bewerten und die Verbindlichkeiten mit dem Rückzahlungsbetrag anzusetzen und aufzugliedern sind (Status);
+  - d) eine Gegenüberstellung der voraussichtlichen Einnahmen und Ausgaben für die folgenden 90 Tage, aus der sich ergibt, wie die für die Fortführung des Unternehmens und die Bezahlung der Masseforderungen notwendigen Mittel aufgebracht und verwendet werden sollen (Finanzplan), und
+  - e) ein Verzeichnis der nach §§ 75 und 145 Abs. 2 zu Verständigenden sowie
+- 2. der Antrag folgende Angaben enthält:
+  - a) darüber, wie die zur Erfüllung des Sanierungsplans nötigen Mittel aufgebracht werden sollen,
+  - b) über die Anzahl der Beschäftigten und über deren im Unternehmen errichteten Organe und
+  - c) über die zur Erfüllung des Sanierungsplans nötigen Reorganisationsmaßnahmen, insbesondere Finanzierungsmaßnahmen.
+(2) Ist der Schuldner nach Unternehmensrecht verpflichtet, Jahresabschlüsse aufzustellen, so hat er diese vorzulegen. Betreibt er sein Unternehmen länger als drei Jahre, so genügt die Vorlage für die letzten drei Jahre.
+(3) Der Schuldner hat das Vermögensverzeichnis eigenhändig zu unterschreiben und sich zugleich bereitzuerklären, vor dem Gericht zu unterfertigen, dass seine Angaben über den Aktiv- und Passivstand richtig und vollständig seien und dass er von seinem Vermögen nichts verschwiegen habe.
+(4) Der Schuldner hat die Angaben nach Abs. 1, soweit zumutbar, zu belegen.
+(5) Fehlt im Antrag das gesetzlich vorgeschriebene Vorbringen oder sind ihm nicht alle vorgeschriebenen Urkunden angeschlossen, so ist der Schriftsatz zur Verbesserung zurückzustellen. Wird der Antrag nicht fristgerecht verbessert, so ist das Sanierungsverfahren nach dem Dritten Teil oder der Konkurs zu eröffnen.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR40118004","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Entziehung der Eigenverwaltung**
+§ 170. (1) Das Gericht hat dem Schuldner die Eigenverwaltung zu entziehen und einen Masseverwalter zu bestellen, wenn
+- 1. Umstände bekannt sind, die erwarten lassen, dass die Eigenverwaltung zu Nachteilen für die Gläubiger führen wird, insbesondere wenn der Schuldner Mitwirkungs- oder Auskunftspflichten verletzt, Verfügungsbeschränkungen oder überhaupt den Interessen der Gläubiger zuwiderhandelt, die Voraussetzungen des § 169 nicht vorliegen, der Finanzplan nicht eingehalten werden kann, die Angaben im Status unrichtig sind oder der Schuldner die Masseforderungen nicht pünktlich erfüllt;
+- 2. die Voraussetzungen des § 167 Abs. 3 erfüllt sind;
+- 3. der Sanierungsplan nicht innerhalb von 90 Tagen nach Eröffnung des Verfahrens von den Gläubigern angenommen wurde oder
+- 4. der Schuldner dies beantragt.
+(2) Die Entziehung der Eigenverwaltung ist öffentlich bekannt zu machen; die Rechtswirkungen treten mit Beginn des Tages ein, der der öffentlichen Bekanntmachung folgt.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR40118005","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Umfang der Eigenverwaltung**
+§ 171. (1) Der Schuldner ist bei Eigenverwaltung berechtigt, alle Rechtshandlungen vorzunehmen. Der Genehmigung des Sanierungsverwalters bedürfen Rechtshandlungen, die nicht zum gewöhnlichen Unternehmensbetrieb gehören, sowie der Rücktritt, die Kündigung oder die Auflösung der Verträge nach §§ 21, 23 und 25. Der Schuldner muss aber auch eine zum gewöhnlichen Unternehmensbetrieb gehörende Handlung unterlassen, wenn der Sanierungsverwalter dagegen Einspruch erhebt.
+(2) Von der Eröffnung des Verfahrens an bedarf der Schuldner zur Schließung oder Wiedereröffnung seines Unternehmens der Bewilligung des Gerichts; § 115 ist entsprechend anzuwenden.
+(3) Rechtshandlungen, die der Schuldner entgegen Abs. 1 ohne Zustimmung oder gegen Einspruch des Sanierungsverwalters vorgenommen hat, sind den Gläubigern gegenüber unwirksam, wenn der Dritte wusste oder wissen musste, dass sie über den gewöhnlichen Unternehmensbetrieb hinausgehen und dass der Sanierungsverwalter seine Zustimmung nicht erteilt oder dass er Einspruch gegen die Vornahme erhoben hat.
+
+## § 172
+<!-- {"label":"§ 172","id":"NOR40118006","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Beschränkung der Eigenverwaltung**
+§ 172. (1) Dem Sanierungsverwalter sind vorbehalten:
+- 1. die Anfechtung von Rechtshandlungen nach den §§ 27 bis 43, wobei das durch die anfechtbare Handlung dem Vermögen des Schuldners Entgangene an den Sanierungsverwalter zu leisten und zur Befriedigung der Gläubiger zu verwenden ist,
+- 2. die Forderungsprüfung nach §§ 102 ff,
+- 3. die Mitteilung der Geschäfte nach § 116,
+- 4. der Abschluss der Geschäfte nach § 117,
+- 5. die gerichtliche Veräußerung nach § 119,
+- 6. die Veräußerung von Sachen, an denen ein Absonderungsrecht besteht, nach § 120 und
+- 7. die Aufschiebung des Exekutionsverfahrens nach § 120a.
+(2) Das Gericht kann dem Schuldner bestimmte Rechtshandlungen überhaupt oder doch ohne Zustimmung des Sanierungsverwalters verbieten, soweit dies notwendig ist, um Nachteile für die Gläubiger zu vermeiden. Die Beschränkungen sind, wenn sie gleichzeitig mit der Eröffnung des Sanierungsverfahrens angeordnet werden, mit der Eröffnung, sonst gesondert öffentlich bekanntzumachen und in jedem Fall in den öffentlichen Büchern und Registern anzumerken. In dringenden Fällen kann die Anordnung der Sanierungsverwalter treffen.
+(3) Soweit der Schuldner zu Rechtshandlungen nicht befugt ist, hat der Sanierungsverwalter an dessen Stelle tätig zu werden. Zur Verwertung bedarf der Sanierungsverwalter der Zustimmung des Schuldners.
+
+## § 173
+<!-- {"label":"§ 173","id":"NOR40118007","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Prozessführungsbefugnis**
+§ 173. Der Schuldner ist in Angelegenheiten der Eigenverwaltung zur Führung von Rechtsstreitigkeiten und sonstigen Verfahren befugt.
+
+## § 174
+<!-- {"label":"§ 174","id":"NOR40118008","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Masseforderungen**
+§ 174. Masseforderungen sind – unbeschadet des § 46 – auch Forderungen aus Rechtshandlungen des Schuldners, zu denen er nach § 171 berechtigt ist.
+
+## § 175
+<!-- {"label":"§ 175","id":"NOR40118009","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Unterhalt**
+§ 175. Der Schuldner darf die vorhandenen Mittel nur insoweit für sich verbrauchen, als es zu einer bescheidenen Lebensführung für ihn und seine Familie unerlässlich ist.
+
+## § 176
+<!-- {"label":"§ 176","id":"NOR40118010","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Sonderregelungen**
+§ 176. Bei Eigenverwaltung des Schuldners gilt Folgendes:
+- 1. Der Schuldner ist berechtigt, alle Sendungen nach § 78 Abs. 2 entgegenzunehmen; § 78 Abs. 4 ist nicht anzuwenden.
+- 2. Ein Inventar ist nicht zu errichten.
+- 3. § 8 ist in Angelegenheiten der Eigenverwaltung nicht anzuwenden.
+- 4. Der Sanierungsverwalter ist zur Rechnungslegung nur insoweit verpflichtet, als er Handlungen nicht nur überwacht, sondern selbst vornimmt.
+
+## § 177
+<!-- {"label":"§ 177","id":"NOR40118011","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Befugnisse des Sanierungsverwalters**
+§ 177. (1) Im Verhältnis zu Dritten ist der Sanierungsverwalter zu allen Rechtsgeschäften und Rechtshandlungen befugt, welche die Erfüllung der mit seinen Aufgaben verbundenen Obliegenheiten mit sich bringt, soweit nicht das Insolvenzgericht im einzelnen Fall eine Beschränkung der Befugnisse verfügt und dem Dritten bekanntgegeben hat.
+(2) Der Sanierungsverwalter hat die durch den Gegenstand seiner Geschäftsführung gebotene Sorgfalt (§ 1299 ABGB) anzuwenden; § 81 Abs. 2 und 3 gilt entsprechend.
+(3) Der Sanierungsverwalter hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. §§ 82, 82a, 82b, 82c, 82d sowie 125 und 125a sind anzuwenden, wobei dem Sanierungsverwalter für die Überwachung der Fortführung eine besondere Entlohnung nach § 82 Abs. 3 gebührt. Ist der Sanierungsverwalter nicht zur Rechnungslegung verpflichtet und findet keine Schlussrechnungstagsatzung statt, so ist die Sanierungsplantagsatzung für die Frist des § 125 Abs. 1 maßgebend.
+
+## § 178
+<!-- {"label":"§ 178","id":"NOR40118012","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Aufgaben des Sanierungsverwalters**
+§ 178. (1) Der Sanierungsverwalter hat die Überprüfung der wirtschaftlichen Lage des Schuldners unverzüglich nach seiner Bestellung zu beginnen und die Geschäftsführung des Schuldners sowie die Ausgaben für dessen Lebensführung zu überwachen.
+(2) Der Sanierungsverwalter hat spätestens bis zur ersten Gläubigerversammlung, sofern keine gesonderte erste Gläubigerversammlung stattfindet, bis zur Berichtstagsatzung über die wirtschaftliche Lage des Schuldners und darüber zu berichten, ob
+- 1. der Finanzplan eingehalten werden kann,
+- 2. der Sanierungsplan erfüllbar ist und
+- 3. Gründe zur Entziehung der Eigenverwaltung vorliegen.
+(3) Abschriften schriftlicher Berichte des Sanierungsverwalters sind den Mitgliedern des Gläubigerausschusses und erforderlichenfalls den Gläubigern zu übersenden.
+(4) Dritte können sich gegenüber dem Sanierungsverwalter auf eine zugunsten des Schuldners bestehende Verpflichtung zur Verschwiegenheit nicht berufen, soweit der Schuldner der Einholung von Auskünften durch den Sanierungsverwalter zugestimmt oder auf Antrag des Sanierungsverwalters das Gericht die mangelnde Zustimmung mit Beschluss ersetzt hat. Die mangelnde Zustimmung darf nur ersetzt werden, wenn der Sanierungsverwalter ein rechtliches Interesse an der Auskunft glaubhaft macht. Gegen den Beschluss, mit dem die mangelnde Zustimmung ersetzt wird, ist kein Rechtsmittel zulässig.
+
+## § 179
+<!-- {"label":"§ 179","id":"NOR40118013","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Tagsatzungen**
+§ 179. (1) Die erste Gläubigerversammlung oder die Berichtstagsatzung hat in der Regel innerhalb von 3 Wochen ab Eröffnung des Sanierungsverfahrens stattzufinden.
+(2) Vor Beginn der Abstimmung in der Sanierungsplantagsatzung hat der Schuldner vor dem Gericht auf Antrag des Sanierungsverwalters oder eines Gläubigers oder auf Anordnung des Gerichts zu unterfertigen, dass seine Angaben im Vermögensverzeichnis über den Aktiv- und Passivstand richtig und vollständig seien und dass er von seinem Vermögen nichts verschwiegen habe.
+
+## § 180
+<!-- {"label":"§ 180","id":"NOR40118042","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Fünfter Teil**
+**Konkursverfahren**
+**Bezeichnung**
+§ 180. (1) Liegen die Voraussetzungen des § 167 Abs. 1 nicht vor, so heißt das Insolvenzverfahren Konkursverfahren.
+(2) Die Konkursmasse ist vom Masseverwalter, wenn es nicht zu einem Sanierungsplan kommt, zur gemeinschaftlichen Befriedigung der Konkursgläubiger zu verwenden.
+
+## § 180a
+<!-- {"label":"§ 180a","id":"NOR40118043","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Geringfügigkeit des Konkurses**
+§ 180a. Wenn das zur Konkursmasse gehörende Vermögen voraussichtlich nicht mehr als 50 000 Euro beträgt (geringfügiger Konkurs), kann bei der allgemeinen Prüfungstagsatzung gleichzeitig über alle der Beschlussfassung der Gläubigerversammlung unterliegenden Fragen und, soweit dies zweckmäßig ist, auch über die Verteilung der Konkursmasse verhandelt werden.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR40118014","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Sechster Teil**
 **Sonderbestimmungen für natürliche Personen**
 **Erstes Hauptstück**
-**Konkurs- und Schuldenregulierungsverfahren**
+**Insolvenz- und Schuldenregulierungsverfahren**
 **Anwendungsbereich**
-§181. Ist der Schuldner eine natürliche Person, so gelten die Bestimmungen des ordentlichen Verfahrens mit den in §§182 bis 216 festgelegten Besonderheiten.
+§ 181. Ist der Schuldner eine natürliche Person, so gelten die Bestimmungen des ordentlichen Verfahrens mit den in §§ 182 bis 216 festgelegten Besonderheiten.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR12037263","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 182","id":"NOR40118508","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Zuständigkeit**
-§182. Betreibt der Schuldner kein Unternehmen, so ist Konkursgericht das zum Zeitpunkt der Antragstellung örtlich zuständige Bezirksgericht; in Wien das Bezirksgericht, das für Exekutionssachen nach dem Bezirksgerichts-Organisationsgesetz für Wien zuständig ist (Schuldenregulierungsverfahren).
+§ 182. Betreibt der Schuldner kein Unternehmen, so ist Insolvenzgericht das zum Zeitpunkt der Antragstellung örtlich zuständige Bezirksgericht; in Wien das Bezirksgericht, das für Exekutionssachen nach dem Bezirksgerichts-Organisationsgesetz für Wien zuständig ist (Schuldenregulierungsverfahren).
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40091652","since":"2008-01-01","amended_by":"BGBl. I Nr. 73/2007"} -->
+<!-- {"label":"§ 183","id":"NOR40131988","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Antrag des Schuldners**
-§ 183. (1) Wenn es an einem zur Deckung der Kosten des Insolvenzverfahrens voraussichtlich hinreichenden Vermögen fehlt, ist der Konkursantrag aus diesem Grund nicht abzuweisen, wenn der Schuldner
-- 1. ein genaues Vermögensverzeichnis vorlegt, das Vermögensverzeichnis eigenhändig unterschrieben hat und sich zugleich bereit erklärt, vor dem Konkursgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand vollständig sind und daß er von seinem Vermögen nichts verschwiegen hat,
+§ 183. (1) Wenn es an einem zur Deckung der Kosten des Insolvenzverfahrens voraussichtlich hinreichenden Vermögen fehlt, ist der Antrag auf Eröffnung eines Insolvenzverfahrens aus diesem Grund nicht abzuweisen, wenn der Schuldner
+- 1. ein genaues Vermögensverzeichnis vorlegt, das Vermögensverzeichnis eigenhändig unterschrieben hat und sich zugleich bereit erklärt, vor dem Insolvenzgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand vollständig sind und daß er von seinem Vermögen nichts verschwiegen hat,
 - 2. einen zulässigen Zahlungsplan vorlegt, dessen Annahme beantragt und bescheinigt, daß er den Zahlungsplan erfüllen wird, und
 - 3. bescheinigt, dass seine Einkünfte die Kosten des Verfahrens voraussichtlich decken werden.
 (2) Betreibt der Schuldner kein Unternehmen, so muss er auch bescheinigen, dass ein außergerichtlicher Ausgleich, insbesondere vor einer anerkannten Schuldenberatungsstelle oder einem bevorrechteten Gläubigerschutzverband, gescheitert ist oder gescheitert wäre.
@@ -2094,12 +2214,12 @@ Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschrifte
 (5) Solange die Voraussetzungen nach Abs. 1 vorliegen, ist § 166 nicht anzuwenden.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR40030209","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 184","id":"NOR40118509","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Verfahrenskosten**
-§184. (1) Soweit die Kosten eines nach §183 eröffneten Verfahrens, sobald sie feststehen und fällig sind, nicht aus der Masse bezahlt werden können, sind sie vorläufig aus Amtsgeldern zu zahlen. Gleiches gilt für die Kosten eines Verfahrens, bei dem das Vorliegen der Voraussetzungen nach §183 festgestellt wird, und für die Kosten eines nach §195a fortgesetzten Verfahrens.
+§ 184. (1) Soweit die Kosten eines nach § 183 eröffneten Verfahrens, sobald sie feststehen und fällig sind, nicht aus der Masse bezahlt werden können, sind sie vorläufig aus Amtsgeldern zu zahlen. Gleiches gilt für die Kosten eines Verfahrens, bei dem das Vorliegen der Voraussetzungen nach § 183 festgestellt wird, und für die Kosten eines nach § 195a fortgesetzten Verfahrens.
 (2) Die aus Amtsgeldern gezahlten Beträge sind dem Bund unmittelbar
-- 1. aus der Konkursmasse und
+- 1. aus der Insolvenzmasse und
 - 2. im Abschöpfungsverfahren aus den Beträgen, die der Treuhänder durch Abtretung der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erlangt, und aus sonstigen Leistungen des Schuldners oder Dritter, die der Treuhänder erhält,
 zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Der Schuldner ist mit Beschluß zur Nachzahlung der Beträge zu verpflichten, die vorläufig aus Amtsgeldern gezahlt und dem Bund noch nicht ersetzt wurden, soweit und sobald er ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Drei Jahre nach Beendigung oder Einstellung des Abschöpfungsverfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
@@ -2116,114 +2236,114 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Der Schuldner hat die Angaben nach Abs. 1, soweit zumutbar, zu belegen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40030212","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 186","id":"NOR40118510","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Eigenverwaltung**
-§186. (1) Im Schuldenregulierungsverfahren steht dem Schuldner, sofern das Gericht nicht anderes bestimmt, die Verwaltung der Konkursmasse zu (Eigenverwaltung).
-(2) Das Gericht hat dem Schuldner die Eigenverwaltung zu entziehen und einen Masseverwalter zu bestellen, wenn
+§ 186. (1) Im Schuldenregulierungsverfahren steht dem Schuldner, sofern das Gericht nicht anderes bestimmt, die Verwaltung der Insolvenzmasse zu (Eigenverwaltung).
+(2) Das Gericht hat dem Schuldner die Eigenverwaltung zu entziehen und einen Insolvenzverwalter zu bestellen, wenn
 - 1. die Vermögensverhältnisse des Schuldners nicht überschaubar sind, insbesondere wegen der Zahl der Gläubiger und der Höhe der Verbindlichkeiten, oder
 - 2. Umstände bekannt sind, die erwarten lassen, daß die Eigenverwaltung zu Nachteilen für die Gläubiger führen wird, oder
 - 3. der Schuldner nicht ein genaues Vermögensverzeichnis vorgelegt hat.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12039531","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 187","id":"NOR40118511","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Umfang der Eigenverwaltung - Verfügungsrecht des Schuldners**
-§187. (1) Bei Eigenverwaltung des Schuldners gilt folgendes:
-- 1. Der Schuldner ist berechtigt, alle Sendungen nach §78 Abs.2 entgegenzunehmen.
-- 2. Die Vorschriften über die Erfüllung von Rechtsgeschäften gelten mit der Maßgabe, daß an die Stelle des Masseverwalters der Schuldner tritt.
-- 3. Verfügungen des Schuldners über Gegenstände der Konkursmasse sind nur wirksam, wenn das Konkursgericht zustimmt. §3 Abs.1 gilt entsprechend.
-- 4. Verbindlichkeiten, die der Schuldner nach Konkurseröffnung begründet, sind nur dann aus der Konkursmasse zu erfüllen, wenn das Konkursgericht der Begründung der Verbindlichkeit zustimmt. Dies gilt auch im Fall der Z2.
+**Umfang der Eigenverwaltung Verfügungsrecht des Schuldners**
+§ 187. (1) Bei Eigenverwaltung des Schuldners gilt folgendes:
+- 1. Der Schuldner ist berechtigt, alle Sendungen nach § 78 Abs. 2 entgegenzunehmen.
+- 2. Die Vorschriften über die Erfüllung von Rechtsgeschäften gelten mit der Maßgabe, daß an die Stelle des Insolvenzverwalters der Schuldner tritt.
+- 3. Verfügungen des Schuldners über Gegenstände der Insolvenzmasse sind nur wirksam, wenn das Insolvenzgericht zustimmt. § 3 Abs. 1 gilt entsprechend.
+- 4. Verbindlichkeiten, die der Schuldner nach Eröffnung des Insolvenzverfahrens begründet, sind nur dann aus der Insolvenzmasse zu erfüllen, wenn das Insolvenzgericht der Begründung der Verbindlichkeit zustimmt. Dies gilt auch im Fall der Z 2.
 - 5. Der Schuldner ist nicht zur Empfangnahme des pfändbaren Teils der Einkünfte aus einem Arbeitsverhältnis oder sonstiger wiederkehrender Leistungen mit Einkommensersatzfunktion berechtigt. Er darf darüber auch nicht verfügen.
-- 6. Dem Schuldner steht nicht das Recht zu, die Zwangsversteigerung oder die Zwangsverwaltung einer unbeweglichen Sache der Konkursmasse zu betreiben.
-(2) Die Zustimmung nach Abs.1 Z3 und 4 kann allgemein für bestimmte Arten von Rechtshandlungen erteilt werden.
+- 6. Dem Schuldner steht nicht das Recht zu, die Zwangsversteigerung oder die Zwangsverwaltung einer unbeweglichen Sache der Insolvenzmasse zu betreiben.
+(2) Die Zustimmung nach Abs. 1 Z 3 und 4 kann allgemein für bestimmte Arten von Rechtshandlungen erteilt werden.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR12037269","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 188","id":"NOR40118512","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Feststellung der Forderungen**
-§188. (1) Bei Eigenverwaltung hat der Schuldner in der Prüfungstagsatzung bei jeder angemeldeten Forderung eine bestimmte Erklärung über ihre Richtigkeit abzugeben; Vorbehalte des Schuldners bei Abgabe dieser Erklärungen sind unzulässig. Die vom Schuldner abgegebenen Erklärungen hat das Gericht im Anmeldungsverzeichnis anzumerken. Gibt der Schuldner zu einer Forderung keine Erklärung ab, so gilt die Forderung als anerkannt.
-(2) Eine Forderung gilt im Konkurs als festgestellt, wenn sie vom Schuldner anerkannt und von keinem hiezu berechtigten Konkursgläubiger bestritten worden ist.
+§ 188. (1) Bei Eigenverwaltung hat der Schuldner in der Prüfungstagsatzung bei jeder angemeldeten Forderung eine bestimmte Erklärung über ihre Richtigkeit abzugeben; Vorbehalte des Schuldners bei Abgabe dieser Erklärungen sind unzulässig. Die vom Schuldner abgegebenen Erklärungen hat das Gericht im Anmeldungsverzeichnis anzumerken. Gibt der Schuldner zu einer Forderung keine Erklärung ab, so gilt die Forderung als anerkannt.
+(2) Eine Forderung gilt im Insolvenzverfahren als festgestellt, wenn sie vom Schuldner anerkannt und von keinem hiezu berechtigten Insolvenzgläubiger bestritten worden ist.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12037270","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 189","id":"NOR40118513","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Konkursanfechtung**
-§189. Zur Anfechtung von Rechtshandlungen nach den §§27 bis 43 ist jeder Konkursgläubiger berechtigt. Aus dem Erlangten sind dem Konkursgläubiger die ihm entstandenen Kosten vorweg zu erstatten. Hat die Gläubigerversammlung den Konkursgläubiger mit der Anfechtung beauftragt, so sind diesem die entstandenen Kosten, soweit sie nicht aus dem Erlangten gedeckt werden können, aus der Konkursmasse zu ersetzen.
+§ 189. Zur Anfechtung von Rechtshandlungen nach den §§ 27 bis 43 ist jeder Insolvenzgläubiger berechtigt. Aus dem Erlangten sind dem Insolvenzgläubiger die ihm entstandenen Kosten vorweg zu erstatten. Hat die Gläubigerversammlung den Insolvenzgläubiger mit der Anfechtung beauftragt, so sind diesem die entstandenen Kosten, soweit sie nicht aus dem Erlangten gedeckt werden können, aus der Insolvenzmasse zu ersetzen.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40045387","since":"2004-01-01","amended_by":"BGBl. I Nr. 92/2003"} -->
+<!-- {"label":"§ 190","id":"NOR40118514","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Bestellung eines Masseverwalters**
-§190. (1) Ein Masseverwalter ist nicht zu bestellen, wenn dem Schuldner Eigenverwaltung zusteht.
-(2) Das Gericht kann für einzelne, mit besonderen Schwierigkeiten verbundene Tätigkeiten von Amts wegen oder auf Antrag eines Konkursgläubigers oder des Schuldners einen Masseverwalter mit einem auf diese Tätigkeiten beschränkten Geschäftskreis bestellen.
-(3) Die nach diesem Gesetz dem Masseverwalter zugewiesenen Obliegenheiten sind, soweit ein Masseverwalter nicht bestellt ist und auch der Schuldner hiezu nicht befugt ist, vom Gericht wahrzunehmen. Insbesondere kann das Konkursgericht eine unbewegliche Sache der Konkursmasse selbst veräußern oder das hiefür zuständige Exekutionsgericht um die gerichtliche Veräußerung ersuchen. Mit der Errichtung des Inventars kann das Gericht unabhängig von den Voraussetzungen des §96 Abs.1 Vollstreckungsorgane beauftragen.
+**Bestellung eines Insolvenzverwalters**
+§ 190. (1) Ein Insolvenzverwalter ist nicht zu bestellen, wenn dem Schuldner Eigenverwaltung zusteht.
+(2) Das Gericht kann für einzelne, mit besonderen Schwierigkeiten verbundene Tätigkeiten von Amts wegen oder auf Antrag eines Insolvenzgläubigers oder des Schuldners einen Insolvenzverwalter mit einem auf diese Tätigkeiten beschränkten Geschäftskreis bestellen.
+(3) Die nach diesem Gesetz dem Insolvenzverwalter zugewiesenen Obliegenheiten sind, soweit ein Insolvenzverwalter nicht bestellt ist und auch der Schuldner hiezu nicht befugt ist, vom Gericht wahrzunehmen. Insbesondere kann das Insolvenzgericht eine unbewegliche Sache der Insolvenzmasse selbst veräußern oder das hiefür zuständige Exekutionsgericht um die gerichtliche Veräußerung ersuchen. Mit der Errichtung des Inventars kann das Gericht unabhängig von den Voraussetzungen des § 96 Abs. 1 Vollstreckungsorgane beauftragen.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40021814","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 191","id":"NOR40118515","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Entlohnung des Masseverwalters und der bevorrechteten Gläubigerschutzverbände**
-§191. (1) Die Entlohnung des Masseverwalters beträgt mindestens 750 Euro.
-(2) Für die Belohnung der bevorrechteten Gläubigerschutzverbände gilt §87a Abs.1 Satz 1.
+**Entlohnung des Insolvenzverwalters und der bevorrechteten Gläubigerschutzverbände**
+§ 191. (1) Die Entlohnung des Insolvenzverwalters beträgt mindestens 750 Euro.
+(2) Für die Belohnung der bevorrechteten Gläubigerschutzverbände gilt § 87a Abs. 1 Satz 1.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40091655","since":"2008-01-01","amended_by":"BGBl. I Nr. 73/2007"} -->
+<!-- {"label":"§ 192","id":"NOR40118516","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Vertretung des Schuldners durch eine anerkannte Schuldenberatungsstelle**
-§192. Schuldner können sich im Schuldenregulierungsverfahren auch durch eine anerkannte Schuldenberatungsstelle vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Konkurses und im Verfahren erster Instanz kann sich die anerkannte Schuldenberatungsstelle, wenn sie nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines ihrer Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Lässt sich ein Schuldner zur Erhebung eines Rekurses durch eine anerkannte Schuldenberatungsstelle vertreten, so muss das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein.
+§ 192. Schuldner können sich im Schuldenregulierungsverfahren auch durch eine anerkannte Schuldenberatungsstelle vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Insolvenzverfahrens und im Verfahren erster Instanz kann sich die anerkannte Schuldenberatungsstelle, wenn sie nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines ihrer Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Lässt sich ein Schuldner zur Erhebung eines Rekurses durch eine anerkannte Schuldenberatungsstelle vertreten, so muss das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR12037274","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 193","id":"NOR40118015","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Zweites Hauptstück**
 **Zahlungsplan**
 **Antrag**
-§193. (1) Der Schuldner kann im Lauf des Konkursverfahrens den Antrag auf Annahme eines Zahlungsplans stellen. Soweit nichts anderes angeordnet ist, gelten hiefür die Bestimmungen über den Zwangsausgleich.
-(2) Die Tagsatzung zur Verhandlung und Beschlußfassung über den Zahlungsplan darf nicht vor Verwertung des Vermögens des Schuldners stattfinden. Die Tagsatzung kann mit der Verteilungstagsatzung verbunden werden.
+§ 193. (1) Der Schuldner kann im Lauf des Insolvenzverfahrens den Antrag auf Annahme eines Zahlungsplans stellen. Soweit nichts anderes angeordnet ist, gelten hiefür die Bestimmungen über den Sanierungsplan.
+(2) Die Tagsatzung zur Verhandlung und Beschlussfassung über den Zahlungsplan darf nicht vor Verwertung des Vermögens des Schuldners stattfinden. Die in § 250 Abs. 1 Z 2 EO genannten Gegenstände sind erst nach Nichtannahme oder Versagung der Bestätigung des Zahlungsplans zu verwerten. Die Tagsatzung kann mit der Verteilungstagsatzung verbunden werden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR12037275","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 194","id":"NOR40118517","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Inhalt und Unzulässigkeit des Zahlungsplans**
-§194. (1) Der Schuldner muß den Konkursgläubigern mindestens eine Quote anbieten, die seiner Einkommenslage in den folgenden fünf Jahren entspricht. Die Zahlungsfrist darf sieben Jahre nicht übersteigen.
+§ 194. (1) Der Schuldner muß den Insolvenzgläubigern mindestens eine Quote anbieten, die seiner Einkommenslage in den folgenden fünf Jahren entspricht. Die Zahlungsfrist darf sieben Jahre nicht übersteigen.
 (2) Der Antrag auf Annahme eines Zahlungsplans ist unzulässig, wenn
 - 1. der Schuldner flüchtig ist oder
-- 2. der Schuldner trotz Auftrag das Vermögensverzeichnis nicht vorgelegt oder vor dem Konkursgericht nicht unterfertigt hat oder
-- 3. der Inhalt des Zahlungsplans gegen die §§149 bis 151 oder gegen zwingende Rechtsvorschriften verstößt oder
+- 2. der Schuldner trotz Auftrag das Vermögensverzeichnis nicht vorgelegt oder vor dem Insolvenzgericht nicht unterfertigt hat oder
+- 3. der Inhalt des Zahlungsplans gegen die §§ 149 bis 151 oder gegen zwingende Rechtsvorschriften verstößt oder
 - 4. vor weniger als zehn Jahren ein Abschöpfungsverfahren eingeleitet wurde.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR12037276","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 195","id":"NOR40118016","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Versagung der Bestätigung des Zahlungsplans**
-§195. Dem Zahlungsplan ist die Bestätigung zu versagen, wenn
-- 1. ein Grund vorliegt, aus dem der Antrag auf Annahme des Zahlungsplans unzulässig ist (§194 Abs.2), oder
+§ 195. Dem Zahlungsplan ist die Bestätigung zu versagen, wenn
+- 1. ein Grund vorliegt, aus dem der Antrag auf Annahme des Zahlungsplans unzulässig ist (§ 194 Abs. 2), oder
 - 2. die für das Verfahren und die Annahme des Zahlungsplans geltenden Vorschriften nicht beachtet worden sind, es sei denn, daß diese Mängel nachträglich behoben werden können oder nach der Sachlage nicht erheblich sind, oder
-- 3. wenn der Zahlungsplan durch eine gegen §150 Abs.5 verstoßende Begünstigung eines Gläubigers zustande gebracht worden ist.
+- 3. wenn der Zahlungsplan durch eine gegen § 150a verstoßende Begünstigung eines Gläubigers zustande gebracht worden ist.
 
 ## § 195a
-<!-- {"label":"§ 195a","id":"NOR40030214","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 195a","id":"NOR40118518","since":"2010-07-01"} -->
 
 **Verbesserter Zahlungsplan**
-§195a. (1) Der Konkurs ist nach Ablehnung eines Zahlungsplans durch die Gläubiger auf Antrag des Schuldners mit Beschluss fortzusetzen, wenn er bescheinigt, dass
+§ 195a. (1) Das Insolvenzverfahren ist nach Ablehnung eines Zahlungsplans durch die Gläubiger auf Antrag des Schuldners mit Beschluss fortzusetzen, wenn er bescheinigt, dass
 - 1. seine Einkünfte die Kosten des Verfahrens voraussichtlich decken werden und
 - 2. innerhalb von zwei Jahren eine Verbesserung seiner Einkommenslage zu erwarten ist. Dies ist insbesondere anzunehmen, wenn der Schuldner derzeit auf Karenz ist oder den Präsenzdienst bzw. Zivildienst leistet, wenn der Abschluss einer beruflichen (Zusatz)Ausbildung durch den Schuldner bevorsteht oder ein arbeitsloser Schuldner die Voraussetzungen für einen Pensionsbezug erwirbt.
-(2) Der Schuldner hat einen solchen Antrag spätestens in der Zahlungsplantagsatzung zu stellen. Im Beschluss, mit dem die Fortsetzung des Konkursverfahrens ausgesprochen wird, ist auch eine angemessene, zwei Jahre nicht übersteigende Frist zur Vorlage eines geänderten oder neuen Zahlungsplans zu bestimmen. Der Beschluss ist öffentlich bekannt zu machen.
+(2) Der Schuldner hat einen solchen Antrag spätestens in der Zahlungsplantagsatzung zu stellen. Im Beschluss, mit dem die Fortsetzung des Insolvenzverfahrens ausgesprochen wird, ist auch eine angemessene, zwei Jahre nicht übersteigende Frist zur Vorlage eines geänderten oder neuen Zahlungsplans zu bestimmen. Der Beschluss ist öffentlich bekannt zu machen.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40073786","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 196","id":"NOR40118519","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Aufhebung des Konkurses - Nichtigkeit des Zahlungsplans**
-§196. (1) Der Konkurs ist mit Eintritt der Rechtskraft der Bestätigung des Zahlungsplans aufgehoben. Dies ist gemeinsam mit dem Eintritt der Rechtskraft der Bestätigung in der Insolvenzdatei anzumerken.
+**Aufhebung des Insolvenzverfahrens Nichtigkeit des Zahlungsplans**
+§ 196. (1) Das Insolvenzverfahren ist mit Eintritt der Rechtskraft der Bestätigung des Zahlungsplans aufgehoben. Dies ist gemeinsam mit dem Eintritt der Rechtskraft der Bestätigung in der Insolvenzdatei anzumerken.
 (2) Zahlt der Schuldner die Masseforderungen nicht binnen einer vom Gericht angemessen festzusetzenden Frist, die drei Jahre nicht übersteigen darf, so ist der Zahlungsplan nichtig. Die Nichtigkeit des Zahlungsplans tritt erst dann ein, wenn der Schuldner die Masseforderungen trotz Aufforderung unter Einräumung einer mindestens vierwöchigen Nachfrist nicht gezahlt hat. Die Aufforderung hat einen Hinweis auf diese Rechtsfolge zu enthalten.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40030217","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 197","id":"NOR40118017","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Berücksichtigung nicht angemeldeter Forderungen**
-§197. (1) Konkursgläubiger, die ihre Forderungen bei Abstimmung über den Zahlungsplan nicht angemeldet haben, haben Anspruch auf die nach dem Zahlungsplan zu zahlende Quote nur insoweit, als diese der Einkommens- und Vermögenslage des Schuldners entspricht. §156 Abs.6 bleibt unberührt.
-(2) Ob die zu zahlende Quote der nachträglich hervorgekommenen Forderung der Einkommens- und Vermögenslage des Schuldners entspricht, hat das Konkursgericht auf Antrag vorläufig zu entscheiden (§66 AO).
-(3) Zu Gunsten eines Konkursgläubigers, der seine Forderung nicht angemeldet hat, kann die Exekution nur so weit stattfinden, als ein Beschluss nach Abs.2 ergangen ist. Der Gläubiger hat dem Exekutionsantrag auch eine Ausfertigung des Beschlusses nach Abs.2 samt Bestätigung der Vollstreckbarkeit anzuschließen oder darzulegen, dass er die Forderung angemeldet hat. Eine entgegen dem ersten Satz bewilligte Exekution ist von Amts wegen oder auf Antrag ohne Vernehmung der Parteien einzustellen.
+§ 197. (1) Insolvenzgläubiger, die ihre Forderungen bei Abstimmung über den Zahlungsplan nicht angemeldet haben, haben Anspruch auf die nach dem Zahlungsplan zu zahlende Quote nur insoweit, als diese der Einkommens- und Vermögenslage des Schuldners entspricht. § 156 Abs. 4 bleibt unberührt.
+(2) Ob die zu zahlende Quote der nachträglich hervorgekommenen Forderung der Einkommens- und Vermögenslage des Schuldners entspricht, hat das Insolvenzgericht auf Antrag vorläufig zu entscheiden (§ 156b).
+(3) Zu Gunsten eines Insolvenzgläubigers, der seine Forderung nicht angemeldet hat, kann die Exekution nur so weit stattfinden, als ein Beschluss nach Abs. 2 ergangen ist. Der Gläubiger hat dem Exekutionsantrag auch eine Ausfertigung des Beschlusses nach Abs. 2 samt Bestätigung der Vollstreckbarkeit anzuschließen oder darzulegen, dass er die Forderung angemeldet hat. Eine entgegen dem ersten Satz bewilligte Exekution ist von Amts wegen oder auf Antrag ohne Vernehmung der Parteien einzustellen.
 
 ## § 198
 <!-- {"label":"§ 198","id":"NOR12037279","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
@@ -2235,35 +2355,35 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (2) Die Forderungen leben erst bei Versagung der Bestätigung des Zahlungsplans und Abweisung des Antrags auf Einleitung des Abschöpfungsverfahrens auf.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR12037280","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 199","id":"NOR40118520","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Drittes Hauptstück**
 **Abschöpfungsverfahren mit Restschuldbefreiung**
 **Antrag des Schuldners**
-§199. (1) Der Schuldner kann im Lauf des Konkursverfahrens, spätestens mit dem Antrag auf Annahme eines Zahlungsplans, die Durchführung des Abschöpfungsverfahrens mit Restschuldbefreiung beantragen.
+§ 199. (1) Der Schuldner kann im Lauf des Insolvenzverfahrens, spätestens mit dem Antrag auf Annahme eines Zahlungsplans, die Durchführung des Abschöpfungsverfahrens mit Restschuldbefreiung beantragen.
 (2) Der Schuldner hat dem Antrag die Erklärung beizufügen, daß er den pfändbaren Teil seiner Forderungen auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion für die Zeit von sieben Jahren nach Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, an einen vom Gericht zu bestellenden Treuhänder abtritt. Hat der Schuldner diese Forderungen bereits vorher an einen Dritten abgetreten oder verpfändet, so ist in der Erklärung darauf hinzuweisen.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40073787","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 200","id":"NOR40118521","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Entscheidung des Konkursgerichts**
-§200. (1) Über den Antrag auf Durchführung des Abschöpfungsverfahrens ist erst zu entscheiden, wenn einem Zahlungsplan, obwohl er zulässig gewesen ist und die für das Verfahren geltenden Vorschriften beachtet worden sind, die Bestätigung versagt wurde. Anträge auf Durchführung des Abschöpfungsverfahrens, über die die Entscheidung nach Satz 1 ausgesetzt war, gelten mit dem Eintritt der Rechtskraft der Entscheidung über die Bestätigung des Zahlungsplans als nicht gestellt.
-(2) Unmittelbar vor Beschlußfassung ist eine Tagsatzung abzuhalten, die öffentlich bekanntzumachen ist und zu der der Masseverwalter, die Mitglieder des Gläubigerausschusses, die Konkursgläubiger und der Schuldner zu laden sind. In der Tagsatzung hat das Gericht zu berichten, ob Einleitungshindernisse nach §201 Abs.1 Z1, 5 und 6 vorliegen. Diese Tagsatzung soll mit der Tagsatzung zur Verhandlung und Beschlußfassung über den Zahlungsplan verbunden werden.
-(3) Der Beschluß ist öffentlich bekanntzumachen und dem Masseverwalter, den Mitgliedern des Gläubigerausschusses, den Konkursgläubigern und dem Schuldner zuzustellen.
-(4) Der Konkurs ist mit Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, aufgehoben. Dies ist gemeinsam mit dem Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, in der Insolvenzdatei anzumerken. Für die Aufhebung des Konkurses gilt im Übrigen §79.
+**Entscheidung des Insolvenzgerichts**
+§ 200. (1) Über den Antrag auf Durchführung des Abschöpfungsverfahrens ist erst zu entscheiden, wenn einem Zahlungsplan, obwohl er zulässig gewesen ist und die für das Verfahren geltenden Vorschriften beachtet worden sind, die Bestätigung versagt wurde. Anträge auf Durchführung des Abschöpfungsverfahrens, über die die Entscheidung nach Satz 1 ausgesetzt war, gelten mit dem Eintritt der Rechtskraft der Entscheidung über die Bestätigung des Zahlungsplans als nicht gestellt.
+(2) Unmittelbar vor Beschlußfassung ist eine Tagsatzung abzuhalten, die öffentlich bekanntzumachen ist und zu der der Insolvenzverwalter, die Mitglieder des Gläubigerausschusses, die Insolvenzgläubiger und der Schuldner zu laden sind. In der Tagsatzung hat das Gericht zu berichten, ob Einleitungshindernisse nach § 201 Abs. 1 Z 1, 5 und 6 vorliegen. Diese Tagsatzung soll mit der Tagsatzung zur Verhandlung und Beschlußfassung über den Zahlungsplan verbunden werden.
+(3) Der Beschluß ist öffentlich bekanntzumachen und dem Insolvenzverwalter, den Mitgliedern des Gläubigerausschusses, den Insolvenzgläubigern und dem Schuldner zuzustellen.
+(4) Das Insolvenzverfahren ist mit Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, aufgehoben. Dies ist gemeinsam mit dem Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, in der Insolvenzdatei anzumerken. Für die Aufhebung des Insolvenzverfahrens gilt im Übrigen § 79.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40030219","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 201","id":"NOR40118522","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Einleitungshindernisse**
-§201. (1) Der Antrag auf Durchführung des Abschöpfungsverfahrens ist nur abzuweisen, wenn
-- 1. der Schuldner wegen einer Straftat nach den §§156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder
-- 2. der Schuldner während des Konkursverfahrens Auskunfts- oder Mitwirkungspflichten nach diesem Gesetz vorsätzlich oder grob fahrlässig verletzt hat oder
-- 3. der Schuldner innerhalb von drei Jahren vor dem Antrag auf Konkurseröffnung vorsätzlich oder grob fahrlässig die Befriedigung der Konkursgläubiger dadurch vereitelt oder geschmälert hat, daß er unverhältnismäßig Verbindlichkeiten begründet oder Vermögen verschleudert hat, oder
-- 4. der Schuldner vorsätzlich oder grob fahrlässig schriftlich unrichtige oder unvollständige Angaben über seine wirtschaftlichen Verhältnisse oder die wirtschaftlichen Verhältnisse der von ihm als Organ vertretenen juristischen Person gemacht hat, um die einer Konkursforderung zugrundeliegende Leistung zu erhalten, und der Gläubiger daran nicht vorsätzlich mitgewirkt hat oder
-- 5. dem Zahlungsplan nach §195 Z3 die Bestätigung versagt wurde oder
-- 6. vor weniger als 20 Jahren vor dem Antrag auf Konkurseröffnung ein Abschöpfungsverfahren eingeleitet wurde.
-(2) Das Gericht hat die Einleitung des Abschöpfungsverfahrens nur auf Antrag eines Konkursgläubigers abzuweisen. Der Konkursgläubiger hat den Abweisungsgrund glaubhaft zu machen.
+§ 201. (1) Der Antrag auf Durchführung des Abschöpfungsverfahrens ist nur abzuweisen, wenn
+- 1. der Schuldner wegen einer Straftat nach den §§ 156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder
+- 2. der Schuldner während des Insolvenzverfahrens Auskunfts- oder Mitwirkungspflichten nach diesem Gesetz vorsätzlich oder grob fahrlässig verletzt hat oder
+- 3. der Schuldner innerhalb von drei Jahren vor dem Antrag auf Eröffnung des Insolvenzverfahrens vorsätzlich oder grob fahrlässig die Befriedigung der Insolvenzgläubiger dadurch vereitelt oder geschmälert hat, daß er unverhältnismäßig Verbindlichkeiten begründet oder Vermögen verschleudert hat, oder
+- 4. der Schuldner vorsätzlich oder grob fahrlässig schriftlich unrichtige oder unvollständige Angaben über seine wirtschaftlichen Verhältnisse oder die wirtschaftlichen Verhältnisse der von ihm als Organ vertretenen juristischen Person gemacht hat, um die einer Insolvenzforderung zugrundeliegende Leistung zu erhalten, und der Gläubiger daran nicht vorsätzlich mitgewirkt hat oder
+- 5. dem Zahlungsplan nach § 195 Z 3 die Bestätigung versagt wurde oder
+- 6. vor weniger als 20 Jahren vor dem Antrag auf Eröffnung des Insolvenzverfahrens ein Abschöpfungsverfahren eingeleitet wurde.
+(2) Das Gericht hat die Einleitung des Abschöpfungsverfahrens nur auf Antrag eines Insolvenzgläubigers abzuweisen. Der Insolvenzgläubiger hat den Abweisungsgrund glaubhaft zu machen.
 
 ## § 202
 <!-- {"label":"§ 202","id":"NOR40030221","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
@@ -2274,80 +2394,79 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Zum Treuhänder kann auch ein bevorrechteter Gläubigerschutzverband bestellt werden.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40030222","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 203","id":"NOR40118523","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Rechtsstellung des Treuhänders**
-§203. (1) Der Treuhänder hat dem Drittschuldner die Abtretung mitzuteilen. Er hat die Beträge, die er durch die Abtretung erlangt, und sonstige Leistungen des Schuldners oder Dritter von seinem Vermögen getrennt zu halten, fruchtbringend anzulegen und am Ende des Kalenderjahres binnen acht Wochen an die Gläubiger zu verteilen. Hiebei sind
+§ 203. (1) Der Treuhänder hat dem Drittschuldner die Abtretung mitzuteilen. Er hat die Beträge, die er durch die Abtretung erlangt, und sonstige Leistungen des Schuldners oder Dritter von seinem Vermögen getrennt zu halten, fruchtbringend anzulegen und am Ende des Kalenderjahres binnen acht Wochen an die Gläubiger zu verteilen. Hiebei sind
 - 1. die Masseforderungen,
 - 2. die Kosten des Abschöpfungsverfahrens und hierauf
-- 3. die Forderungen der Konkursgläubiger
-nach den für das Konkursverfahren geltenden Bestimmungen zu befriedigen.
-(2) Das Gericht kann auf Antrag der Gläubigerversammlung dem Treuhänder zusätzlich die Aufgabe übertragen, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Die dadurch entstehenden Kosten müssen voraussichtlich gedeckt sein oder bevorschußt werden. Der Treuhänder hat die Konkursgläubiger unverzüglich zu benachrichtigen, wenn er einen Verstoß gegen diese Obliegenheiten feststellt.
+- 3. die Forderungen der Insolvenzgläubiger
+nach den für das Insolvenzverfahren geltenden Bestimmungen zu befriedigen.
+(2) Das Gericht kann auf Antrag der Gläubigerversammlung dem Treuhänder zusätzlich die Aufgabe übertragen, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Die dadurch entstehenden Kosten müssen voraussichtlich gedeckt sein oder bevorschußt werden. Der Treuhänder hat die Insolvenzgläubiger unverzüglich zu benachrichtigen, wenn er einen Verstoß gegen diese Obliegenheiten feststellt.
 (3) Der Treuhänder hat dem Gericht und auf Aufforderung des Schuldners auch diesem
 - 1. jährlich,
 - 2. nach Ablauf der Abtretungserklärung und
 - 3. bei Beendigung seiner Tätigkeit
 Rechnung zu legen.
-(4) §§84 und 87 gelten entsprechend, §87 jedoch mit der Maßgabe, daß die Enthebung von jedem Konkursgläubiger beantragt werden kann.
+(4) §§ 84 und 87 gelten entsprechend, § 87 jedoch mit der Maßgabe, daß die Enthebung von jedem Insolvenzgläubiger beantragt werden kann.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40073788","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 204","id":"NOR40118524","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Vergütung des Treuhänders**
-| §204. (1) Die Vergütung des Treuhänders beträgt in der Regel von den ersten 44000Euro der auf Grund der Abtretung oder von sonstigem erfassten Vermögen einlangenden Beträge …….. | 6%, |
-| von dem Mehrbetrag bis zu 100000Euro ........................................................................................... | 4% |
+| § 204. (1) Die Vergütung des Treuhänders beträgt in der Regel von den ersten 44 000 Euro der auf Grund der Abtretung oder von sonstigem erfassten Vermögen einlangenden Beträge ……... | 6%, |
+| von dem Mehrbetrag bis zu 100 000 Euro ........................................................................................... | 4% |
 | und von dem darüber hinausgehenden Betrag ..................................................................................... | 2%, |
-mindestens jedoch 10Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuhänder kann diese Vergütung von den nach §203 Abs.1 eingehenden Beträgen einbehalten.
-(2) §§82b und 82c sind anzuwenden. Ein Erhöhungsgrund liegt auch dann vor, wenn dem Treuhänder die Aufgabe übertragen wurde, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Bei einem Antrag auf Erhöhung oder Herabsetzung entscheidet über die Vergütung das Konkursgericht. §125 ist anzuwenden.
+mindestens jedoch 10 Euro monatlich, jeweils zuzüglich Umsatzsteuer. Der Treuhänder kann diese Vergütung von den nach § 203 Abs. 1 eingehenden Beträgen einbehalten.
+(2) §§ 82b und 82c sind anzuwenden. Ein Erhöhungsgrund liegt auch dann vor, wenn dem Treuhänder die Aufgabe übertragen wurde, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Bei einem Antrag auf Erhöhung oder Herabsetzung entscheidet über die Vergütung das Insolvenzgericht. § 125 ist anzuwenden.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR12039534","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 205","id":"NOR40118525","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Änderung des unpfändbaren Betrags der Einkünfte aus einem Arbeitsverhältnis**
-§205. (1) Auf Antrag des Treuhänders, eines Konkursgläubigers oder des Schuldners hat das Konkursgericht die Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach §292 EO zusammenzurechnen, den unpfändbaren Freibetrag nach §292a EO zu erhöhen oder nach §292b EO herabzusetzen.
-(2) Der Beschluß nach Abs.1 ist öffentlich bekanntzumachen und dem Treuhänder, dem Drittschuldner, dem Schuldner und dem Antragsteller zuzustellen.
+§ 205. (1) Auf Antrag des Treuhänders, eines Insolvenzgläubigers oder des Schuldners hat das Insolvenzgericht die Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion nach § 292 EO zusammenzurechnen, den unpfändbaren Freibetrag nach § 292a EO zu erhöhen oder nach § 292b EO herabzusetzen.
+(2) Der Beschluß nach Abs. 1 ist öffentlich bekanntzumachen und dem Treuhänder, dem Drittschuldner, dem Schuldner und dem Antragsteller zuzustellen.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12037287","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 206","id":"NOR40118526","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Gleichbehandlung der Konkursgläubiger**
-§206. (1) Exekutionen einzelner Konkursgläubiger in das Vermögen des Schuldners sind während des Abschöpfungsverfahrens nicht zulässig.
-(2) Eine Vereinbarung des Schuldners oder anderer Personen mit einem Konkursgläubiger, wodurch diesem besondere Vorteile eingeräumt werden, ist ungültig. Was auf Grund einer ungültigen Vereinbarung oder auf Grund eines zur Verdeckung einer solchen Vereinbarung eingegangenen Verpflichtungsverhältnisses geleistet worden ist, kann, unbeschadet weitergehender Ersatzansprüche, binnen drei Jahren nach Beendigung oder Einstellung des Abschöpfungsverfahrens zurückgefordert werden.
-(3) Gegen die Forderung auf die Bezüge, die von der Abtretungserklärung erfaßt werden, kann der Drittschuldner eine Forderung gegen den Schuldner nur aufrechnen, soweit er bei einer Fortdauer des Konkurses nach §§19 und 20 zur Aufrechnung berechtigt wäre.
+**Gleichbehandlung der Insolvenzgläubiger**
+§ 206. (1) Exekutionen einzelner Insolvenzgläubiger in das Vermögen des Schuldners sind während des Abschöpfungsverfahrens nicht zulässig.
+(2) Eine Vereinbarung des Schuldners oder anderer Personen mit einem Insolvenzgläubiger, wodurch diesem besondere Vorteile eingeräumt werden, ist ungültig. Was auf Grund einer ungültigen Vereinbarung oder auf Grund eines zur Verdeckung einer solchen Vereinbarung eingegangenen Verpflichtungsverhältnisses geleistet worden ist, kann, unbeschadet weitergehender Ersatzansprüche, binnen drei Jahren nach Beendigung oder Einstellung des Abschöpfungsverfahrens zurückgefordert werden.
+(3) Gegen die Forderung auf die Bezüge, die von der Abtretungserklärung erfaßt werden, kann der Drittschuldner eine Forderung gegen den Schuldner nur aufrechnen, soweit er bei einer Fortdauer des Insolvenzverfahrens nach §§ 19 und 20 zur Aufrechnung berechtigt wäre.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40030226","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 207","id":"NOR40118527","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Berücksichtigung nicht angemeldeter Forderungen während des Abschöpfungsverfahrens**
-§207. (1) Konkursgläubiger, die ihre Forderungen nicht angemeldet haben, sind bei den Verteilungen nur dann zu berücksichtigen, wenn ihre Forderungen feststehen und die Konkursgläubiger dies dem Treuhänder angezeigt haben.
-(2) Für die Forderungsprüfung nach Abs.1 haben die Konkursgläubiger dem Treuhänder 50Euro zuzüglich Umsatzsteuer zu ersetzen. Der Treuhänder kann diese Vergütung von den an den betreffenden Konkursgläubiger auszuzahlenden Beträgen einbehalten.
+§ 207. (1) Insolvenzgläubiger, die ihre Forderungen nicht angemeldet haben, sind bei den Verteilungen nur dann zu berücksichtigen, wenn ihre Forderungen feststehen und die Insolvenzgläubiger dies dem Treuhänder angezeigt haben.
+(2) Für die Forderungsprüfung nach Abs. 1 haben die Insolvenzgläubiger dem Treuhänder 50 Euro zuzüglich Umsatzsteuer zu ersetzen. Der Treuhänder kann diese Vergütung von den an den betreffenden Insolvenzgläubiger auszuzahlenden Beträgen einbehalten.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR12037289","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 208","id":"NOR40118528","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Konkurseröffnung während des Abschöpfungsverfahrens**
-§208. Wird während des Abschöpfungsverfahrens ein Konkurs eröffnet, so fällt das Vermögen, das vom Abschöpfungsverfahren erfaßt wird, nicht in die Konkursmasse. Dieses Vermögen ist auch der Exekution insoweit entzogen, als der Schuldner es dem Treuhänder herausgibt. Auf Antrag des Schuldners ist die Exekution einzustellen, wenn er zustimmt, daß die in Exekution gezogene Sache dem Treuhänder ausgefolgt wird.
+**Eröffnung des Insolvenzverfahrens während des Abschöpfungsverfahrens**
+§ 208. Wird während des Abschöpfungsverfahrens ein Insolvenzverfahren eröffnet, so fällt das Vermögen, das vom Abschöpfungsverfahren erfaßt wird, nicht in die Insolvenzmasse. Dieses Vermögen ist auch der Exekution insoweit entzogen, als der Schuldner es dem Treuhänder herausgibt. Auf Antrag des Schuldners ist die Exekution einzustellen, wenn er zustimmt, daß die in Exekution gezogene Sache dem Treuhänder ausgefolgt wird.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40030228","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 209","id":"NOR40118529","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Aus- und Absonderungsberechtigte**
-§209. (1) Solange der Ausfall bei einem Aus- oder Absonderungsrecht auf zukünftig fällig werdende Forderungen nicht feststeht, hat der Konkursgläubiger dem Treuhänder 14 Tage vor Ende des Kalenderjahres eine Aufstellung über die offene Forderung zu übersenden, widrigenfalls er bei dieser Verteilung nicht berücksichtigt wird. §132 Abs.2 ist erst nach Erlöschen des Aus- oder Absonderungsrechts anzuwenden.
-(2) Nach dem Erlöschen des Aus- oder Absonderungsrechts hat der Treuhänder die Forderung des Konkursgläubigers so lange nicht zu berücksichtigen, bis er eine Aufstellung über den Ausfall erhält. Der Drittschuldner hat das vorzeitige Erlöschen des Aus- oder Absonderungsrechts nach §12a dem Konkursgläubiger und dem Treuhänder mitzuteilen.
+§ 209. (1) Solange der Ausfall bei einem Aus- oder Absonderungsrecht auf zukünftig fällig werdende Forderungen nicht feststeht, hat der Insolvenzgläubiger dem Treuhänder 14 Tage vor Ende des Kalenderjahres eine Aufstellung über die offene Forderung zu übersenden, widrigenfalls er bei dieser Verteilung nicht berücksichtigt wird. § 132 Abs. 2 ist erst nach Erlöschen des Aus- oder Absonderungsrechts anzuwenden.
+(2) Nach dem Erlöschen des Aus- oder Absonderungsrechts hat der Treuhänder die Forderung des Insolvenzgläubigers so lange nicht zu berücksichtigen, bis er eine Aufstellung über den Ausfall erhält. Der Drittschuldner hat das vorzeitige Erlöschen des Aus- oder Absonderungsrechts nach § 12a dem Insolvenzgläubiger und dem Treuhänder mitzuteilen.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR12037291","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 210","id":"NOR40118530","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Obliegenheiten des Schuldners**
-§210. (1) Dem Schuldner obliegt es, während der Rechtswirksamkeit der Abtretungserklärung
+§ 210. (1) Dem Schuldner obliegt es, während der Rechtswirksamkeit der Abtretungserklärung
 - 1. eine angemessene Erwerbstätigkeit auszuüben oder, wenn er ohne Beschäftigung ist, sich um eine solche zu bemühen und keine zumutbare Tätigkeit abzulehnen;
 - 2. Vermögen, das er von Todes wegen oder mit Rücksicht auf ein künftiges Erbrecht oder durch unentgeltliche Zuwendung erwirbt, herauszugeben;
 - 3. jeden Wechsel des Wohnsitzes oder des Drittschuldners unverzüglich dem Gericht und dem Treuhänder anzuzeigen;
-- 4. keine von der Abtretungserklärung erfaßten Bezüge und kein von
-Z 2 erfaßtes Vermögen zu verheimlichen oder dessen Erwerb zu unterlassen;
+- 4. keine von der Abtretungserklärung erfaßten Bezüge und kein von Z 2 erfaßtes Vermögen zu verheimlichen oder dessen Erwerb zu unterlassen;
 - 5. dem Gericht und dem Treuhänder auf Verlangen Auskunft über seine Erwerbstätigkeit bzw. seine Bemühungen um eine solche sowie über seine Bezüge und sein Vermögen zu erteilen;
 - 6. Zahlungen zur Befriedigung der Gläubiger nur an den Treuhänder zu leisten;
-- 7. keinem Konkursgläubiger besondere Vorteile (§206 Abs.2) einzuräumen und
+- 7. keinem Insolvenzgläubiger besondere Vorteile (§ 206 Abs. 2) einzuräumen und
 - 8. keine neuen Schulden einzugehen, die er bei Fälligkeit nicht bezahlen kann.
 (2) Soweit der Schuldner eine selbständige Tätigkeit ausübt, obliegt es ihm, die Gläubiger jedenfalls so zu stellen, als würde er eine angemessene unselbständige Erwerbstätigkeit ausüben. Es darf ihm jedoch nicht mehr verbleiben, als wenn er Einkünfte aus einem Arbeitsverhältnis in der Höhe des Gewinns aus der selbständigen Tätigkeit hätte.
 
@@ -2360,50 +2479,50 @@ Z 2 erfaßtes Vermögen zu verheimlichen oder dessen Erwerb zu unterlassen;
 (3) Erscheint der ordnungsgemäß geladene Schuldner ohne genügende Entschuldigung nicht zu seiner Einvernahme oder lehnt er die Erteilung der Auskunft ab, so ist das Verfahren von Amts wegen unabhängig vom Vorliegen der Voraussetzungen nach § 211 Abs. 1 Z 2 vorzeitig einzustellen. Die Ladung hat einen Hinweis auf diese Rechtsfolge zu enthalten. Hat der Schuldner über die Erfüllung seiner Obliegenheiten Auskunft erteilt, so hat das Gericht dem Treuhänder eine Protokollsabschrift zu übermitteln.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40030234","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
+<!-- {"label":"§ 211","id":"NOR40118531","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Vorzeitige Einstellung des Abschöpfungsverfahrens**
-§211. (1) Das Gericht hat auf Antrag eines Konkursgläubigers das Abschöpfungsverfahren vorzeitig einzustellen, wenn der Schuldner
-- 1. wegen einer Straftat nach den §§156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder die Obliegenheit nach §210 Abs.1 Z8 verletzt oder
-- 2. eine seiner Obliegenheiten verletzt und dadurch die Befriedigung der Konkursgläubiger beeinträchtigt; dies gilt nicht, wenn den Schuldner kein Verschulden trifft.
-Der Antrag kann nur binnen eines Jahres nach dem Zeitpunkt gestellt werden, in dem die Verurteilung bzw. die Obliegenheitsverletzung dem Konkursgläubiger bekanntgeworden ist. Er ist abzuweisen, wenn die Voraussetzungen der Z2 nicht glaubhaft gemacht werden.
-(2) Vor der Entscheidung über den Antrag nach Abs.1 Z2 sind der Treuhänder und der Schuldner zu vernehmen. Der Schuldner hat über die Erfüllung seiner Obliegenheiten Auskunft zu erteilen. Erscheint der ordnungsgemäß geladene Schuldner ohne genügende Entschuldigung nicht zu seiner Einvernahme oder lehnt er die Erteilung der Auskunft ab, so ist das Verfahren vorzeitig einzustellen. Die Ladung hat einen Hinweis auf diese Rechtsfolge zu enthalten.
+§ 211. (1) Das Gericht hat auf Antrag eines Insolvenzgläubigers das Abschöpfungsverfahren vorzeitig einzustellen, wenn der Schuldner
+- 1. wegen einer Straftat nach den §§ 156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder die Obliegenheit nach § 210 Abs. 1 Z 8 verletzt oder
+- 2. eine seiner Obliegenheiten verletzt und dadurch die Befriedigung der Insolvenzgläubiger beeinträchtigt; dies gilt nicht, wenn den Schuldner kein Verschulden trifft.
+Der Antrag kann nur binnen eines Jahres nach dem Zeitpunkt gestellt werden, in dem die Verurteilung bzw. die Obliegenheitsverletzung dem Insolvenzgläubiger bekanntgeworden ist. Er ist abzuweisen, wenn die Voraussetzungen der Z 2 nicht glaubhaft gemacht werden.
+(2) Vor der Entscheidung über den Antrag nach Abs. 1 Z 2 sind der Treuhänder und der Schuldner zu vernehmen. Der Schuldner hat über die Erfüllung seiner Obliegenheiten Auskunft zu erteilen. Erscheint der ordnungsgemäß geladene Schuldner ohne genügende Entschuldigung nicht zu seiner Einvernahme oder lehnt er die Erteilung der Auskunft ab, so ist das Verfahren vorzeitig einzustellen. Die Ladung hat einen Hinweis auf diese Rechtsfolge zu enthalten.
 (3) Das Gericht hat das Abschöpfungsverfahren bei Tod des Schuldners von Amts wegen vorzeitig einzustellen.
 (4) Der Beschluß über die vorzeitige Einstellung des Verfahrens ist öffentlich bekanntzumachen.
-(5) Mit Eintritt der Rechtskraft der Entscheidung enden die Wirksamkeit der Abtretungserklärung, das Amt des Treuhänders und die Beschränkung der Rechte der Konkursgläubiger.
+(5) Mit Eintritt der Rechtskraft der Entscheidung enden die Wirksamkeit der Abtretungserklärung, das Amt des Treuhänders und die Beschränkung der Rechte der Insolvenzgläubiger.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12037293","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 212","id":"NOR40118532","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Wiederaufnahme des Konkursverfahrens**
-§212. Wird das Abschöpfungsverfahren vorzeitig eingestellt und ist hinreichendes Vermögen vorhanden oder wird ein angemessener Kostenvorschuß geleistet, so ist das Konkursverfahren auf Antrag eines Konkursgläubigers wieder aufzunehmen.
+**Wiederaufnahme des Insolvenzverfahrens**
+§ 212. Wird das Abschöpfungsverfahren vorzeitig eingestellt und ist hinreichendes Vermögen vorhanden oder wird ein angemessener Kostenvorschuß geleistet, so ist das Insolvenzverfahren auf Antrag eines Insolvenzgläubigers wieder aufzunehmen.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR40073789","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 213","id":"NOR40118533","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Beendigung des Abschöpfungsverfahrens - Entscheidung über die Restschuldbefreiung**
-§213. (1) Das Gericht hat das Abschöpfungsverfahren für beendet zu erklären, wenn
-- 1. drei Jahre der Laufzeit der Abtretungserklärung verstrichen sind und die Konkursgläubiger während des Konkurs- und Abschöpfungsverfahrens zumindest 50% der Forderungen erhalten haben oder
-- 2. die Laufzeit der Abtretungserklärung abgelaufen ist und die Konkursgläubiger während des Konkurs- und Abschöpfungsverfahrens zumindest 10% der Forderungen erhalten haben.
-Es hat gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist. Die Entscheidung ist, wenn ein Antrag eines Konkursgläubigers auf vorzeitige Einstellung vorliegt, bis zum Eintritt der Rechtskraft dieses Beschlusses ausgesetzt. Im Fall der Z1 enden mit Eintritt der Rechtskraft der Entscheidung die Wirksamkeit der Abtretungserklärung und das Amt des Treuhänders.
-(2) Ist die Laufzeit der Abtretungserklärung abgelaufen, ohne daß die Konkursgläubiger während des Konkurs- und Abschöpfungsverfahrens zumindest 10% der Forderungen erhalten haben, dann hat das Gericht auf Antrag des Schuldners nach Billigkeit zu entscheiden, ob das Abschöpfungsverfahren beendet und der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist. Dies kann insbesondere ausgesprochen werden, wenn die Konkursgläubiger während des Konkurs- und Abschöpfungsverfahrens nur geringfügig weniger als 10% der Forderungen erhalten haben oder diese Quote nur wegen der Verfahrenskosten unterschritten wurde.
-(3) Wenn es nicht der Billigkeit entspricht, daß der Schuldner nach Abs.2 von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit wird, kann das Gericht das Abschöpfungsverfahren für beendet erklären, die Entscheidung über die Restschuldbefreiung bis zu drei Jahren aussetzen und festlegen, inwieweit der Schuldner den sich auf die 10% Quote ergebenden offenen Forderungsbetrag einzelner oder aller Verbindlichkeiten noch erfüllen muß, damit er von den nicht erfüllten Verbindlichkeiten befreit ist. Bei der Entscheidung ist insbesondere zu berücksichtigen, ob
-- 1. der Konkursgläubiger vom Schuldner vor Konkurseröffnung oder von einem Mitschuldner oder Bürgen bereits einen Teil seiner Forderung erhalten hat,
+**Beendigung des Abschöpfungsverfahrens Entscheidung über die Restschuldbefreiung**
+§ 213. (1) Das Gericht hat das Abschöpfungsverfahren für beendet zu erklären, wenn
+- 1. drei Jahre der Laufzeit der Abtretungserklärung verstrichen sind und die Insolvenzgläubiger während des Insolvenz- und Abschöpfungsverfahrens zumindest 50% der Forderungen erhalten haben oder
+- 2. die Laufzeit der Abtretungserklärung abgelaufen ist und die Insolvenzgläubiger während des Insolvenz- und Abschöpfungsverfahrens zumindest 10% der Forderungen erhalten haben.
+Es hat gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist. Die Entscheidung ist, wenn ein Antrag eines Insolvenzgläubigers auf vorzeitige Einstellung vorliegt, bis zum Eintritt der Rechtskraft dieses Beschlusses ausgesetzt. Im Fall der Z 1 enden mit Eintritt der Rechtskraft der Entscheidung die Wirksamkeit der Abtretungserklärung und das Amt des Treuhänders.
+(2) Ist die Laufzeit der Abtretungserklärung abgelaufen, ohne daß die Insolvenzgläubiger während des Insolvenz- und Abschöpfungsverfahrens zumindest 10% der Forderungen erhalten haben, dann hat das Gericht auf Antrag des Schuldners nach Billigkeit zu entscheiden, ob das Abschöpfungsverfahren beendet und der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist. Dies kann insbesondere ausgesprochen werden, wenn die Insolvenzgläubiger während des Insolvenz- und Abschöpfungsverfahrens nur geringfügig weniger als 10% der Forderungen erhalten haben oder diese Quote nur wegen der Verfahrenskosten unterschritten wurde.
+(3) Wenn es nicht der Billigkeit entspricht, daß der Schuldner nach Abs. 2 von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit wird, kann das Gericht das Abschöpfungsverfahren für beendet erklären, die Entscheidung über die Restschuldbefreiung bis zu drei Jahren aussetzen und festlegen, inwieweit der Schuldner den sich auf die 10% Quote ergebenden offenen Forderungsbetrag einzelner oder aller Verbindlichkeiten noch erfüllen muß, damit er von den nicht erfüllten Verbindlichkeiten befreit ist. Bei der Entscheidung ist insbesondere zu berücksichtigen, ob
+- 1. der Insolvenzgläubiger vom Schuldner vor Eröffnung des Insolvenzverfahrens oder von einem Mitschuldner oder Bürgen bereits einen Teil seiner Forderung erhalten hat,
 - 2. die Zahlungen die Höhe des Kapitals ohne Zinsen und Kosten erreichen,
-- 3. die der Konkursforderung zugrunde liegende Leistung keinen Vermögensvorteil für den Schuldner oder die von ihm als Organ vertretene Gesellschaft brachte,
-- 4. der Konkursgläubiger bei Einräumung des Kredits oder Abschluß des Abzahlungsgeschäfts wußte oder wissen mußte, daß der Schuldner die Forderung bei Fälligkeit nicht zahlen kann.
-Exekutionen der Konkursgläubiger sind bis zur Entscheidung über die Restschuldbefreiung nur in diesem Umfang zulässig. Bei Nachweis der fristgerechten Zahlungen hat das Gericht auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist.
-(4) Wenn es nicht der Billigkeit entspricht, eine Entscheidung nach Abs.3 zu treffen, kann das Gericht das Abschöpfungsverfahren um höchstens drei Jahre verlängern, wenn der Schuldner die Erklärung nach §199 Abs.2 für die Dauer der Verlängerung abgibt. Nach Ablauf der Frist hat das Gericht bei Vorliegen der Voraussetzungen des Abs.1 das verlängerte Abschöpfungsverfahren für beendet zu erklären und gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Konkursgläubigern befreit ist.
-(5) Vor der Entscheidung nach Abs.2 bis 4 sind der Treuhänder und die Konkursgläubiger zu vernehmen.
+- 3. die der Insolvenzforderung zugrunde liegende Leistung keinen Vermögensvorteil für den Schuldner oder die von ihm als Organ vertretene Gesellschaft brachte,
+- 4. der Insolvenzgläubiger bei Einräumung des Kredits oder Abschluß des Abzahlungsgeschäfts wußte oder wissen mußte, daß der Schuldner die Forderung bei Fälligkeit nicht zahlen kann.
+Exekutionen der Insolvenzgläubiger sind bis zur Entscheidung über die Restschuldbefreiung nur in diesem Umfang zulässig. Bei Nachweis der fristgerechten Zahlungen hat das Gericht auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist.
+(4) Wenn es nicht der Billigkeit entspricht, eine Entscheidung nach Abs. 3 zu treffen, kann das Gericht das Abschöpfungsverfahren um höchstens drei Jahre verlängern, wenn der Schuldner die Erklärung nach § 199 Abs. 2 für die Dauer der Verlängerung abgibt. Nach Ablauf der Frist hat das Gericht bei Vorliegen der Voraussetzungen des Abs. 1 das verlängerte Abschöpfungsverfahren für beendet zu erklären und gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist.
+(5) Vor der Entscheidung nach Abs. 2 bis 4 sind der Treuhänder und die Insolvenzgläubiger zu vernehmen.
 (6) Der Beschluß über die Beendigung des Abschöpfungsverfahrens und über das Ausmaß der Restschuldbefreiung ist öffentlich bekanntzumachen.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR12037295","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 214","id":"NOR40118534","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Wirkung der Restschuldbefreiung**
-§214. (1) Wird die Restschuldbefreiung erteilt, so wirkt sie gegen alle Konkursgläubiger. Dies gilt auch für Gläubiger, die ihre Forderungen nicht angemeldet haben, und für Forderungen nach §58 Z1.
-(2) Die Rechte der Konkursgläubiger gegen Bürgen oder Mitschuldner des Schuldners sowie gegen Rückgriffsverpflichtete werden durch die Restschuldbefreiung nicht berührt. Der Schuldner wird jedoch gegenüber den Bürgen und anderen Rückgriffsberechtigten in gleicher Weise befreit wie gegenüber den Konkursgläubigern.
-(3) Wird ein Konkursgläubiger befriedigt, obwohl er auf Grund der Restschuldbefreiung keine Befriedigung zu beanspruchen hat, so begründet dies keine Pflicht zur Rückgabe des Erlangten.
+§ 214. (1) Wird die Restschuldbefreiung erteilt, so wirkt sie gegen alle Insolvenzgläubiger. Dies gilt auch für Gläubiger, die ihre Forderungen nicht angemeldet haben, und für Forderungen nach § 58 Z 1.
+(2) Die Rechte der Insolvenzgläubiger gegen Bürgen oder Mitschuldner des Schuldners sowie gegen Rückgriffsverpflichtete werden durch die Restschuldbefreiung nicht berührt. Der Schuldner wird jedoch gegenüber den Bürgen und anderen Rückgriffsberechtigten in gleicher Weise befreit wie gegenüber den Insolvenzgläubigern.
+(3) Wird ein Insolvenzgläubiger befriedigt, obwohl er auf Grund der Restschuldbefreiung keine Befriedigung zu beanspruchen hat, so begründet dies keine Pflicht zur Rückgabe des Erlangten.
 
 ## § 215
 <!-- {"label":"§ 215","id":"NOR12037296","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
@@ -2415,25 +2534,25 @@ Exekutionen der Konkursgläubiger sind bis zur Entscheidung über die Restschuld
 nicht berührt.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR12037297","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 216","id":"NOR40118535","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Widerruf der Restschuldbefreiung**
-§216. (1) Auf Antrag eines Konkursgläubigers hat das Gericht die Erteilung der Restschuldbefreiung zu widerrufen, wenn sich nachträglich herausstellt, daß der Schuldner eine seiner Obliegenheiten vorsätzlich verletzt und dadurch die Befriedigung der Konkursgläubiger erheblich beeinträchtigt hat.
-(2) Der Antrag kann nur innerhalb von zwei Jahren nach Eintritt der Rechtskraft der Entscheidung über die Restschuldbefreiung gestellt werden. Er ist abzuweisen, wenn nicht glaubhaft gemacht wird, daß die Voraussetzungen des Abs.1 vorliegen und daß der Konkursgläubiger bis zum Ende der Laufzeit der Abtretungserklärung keine Kenntnis von ihnen hatte.
+§ 216. (1) Auf Antrag eines Insolvenzgläubigers hat das Gericht die Erteilung der Restschuldbefreiung zu widerrufen, wenn sich nachträglich herausstellt, daß der Schuldner eine seiner Obliegenheiten vorsätzlich verletzt und dadurch die Befriedigung der Insolvenzgläubiger erheblich beeinträchtigt hat.
+(2) Der Antrag kann nur innerhalb von zwei Jahren nach Eintritt der Rechtskraft der Entscheidung über die Restschuldbefreiung gestellt werden. Er ist abzuweisen, wenn nicht glaubhaft gemacht wird, daß die Voraussetzungen des Abs. 1 vorliegen und daß der Insolvenzgläubiger bis zum Ende der Laufzeit der Abtretungserklärung keine Kenntnis von ihnen hatte.
 (3) Vor der Entscheidung über den Antrag sind der Treuhänder und der Schuldner zu vernehmen.
 (4) Die Entscheidung, mit der die Restschuldbefreiung widerrufen wird, ist öffentlich bekanntzumachen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40041861","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 217","id":"NOR40118018","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Vierter Teil**
+**Siebenter Teil**
 **Internationales Insolvenzrecht**
 **Erstes Hauptstück**
 **Völkerrecht und Rechtsakte der Europäischen Gemeinschaften**
 **Erster Abschnitt**
 **Allgemeines**
 **Grundsatz**
-§217. Die Bestimmungen des Vierten Teils der Konkursordnung sind nur anzuwenden, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Gemeinschaften, insbesondere nach der Verordnung (EG) Nr.1346/2000 vom 29.Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung), anderes bestimmt ist.
+§ 217. Die Bestimmungen des Vierten Teils der Insolvenzordnung sind nur anzuwenden, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Gemeinschaften, insbesondere nach der Verordnung (EG) Nr. 1346/2000 vom 29. Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung), anderes bestimmt ist.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR40041862","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
@@ -2464,10 +2583,10 @@ nicht berührt.
 § 220. Für Sicherungsmaßnahmen nach Art. 38 der EU-Insolvenzverordnung ist das in § 63 bezeichnete Gericht zuständig.
 
 ## § 220a
-<!-- {"label":"§ 220a","id":"NOR40073790","since":"2006-03-01","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 220a","id":"NOR40118536","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Haupt-, Partikular- oder Sekundärverfahren**
-§220a. Im Anwendungsbereich der EU-Insolvenzverordnung hat das Gericht in der Entscheidung über die Konkurseröffnung auszusprechen, ob es sich um ein Haupt-, Partikular- oder Sekundärverfahren im Sinne der EU-Insolvenzverordnung handelt. Dies ist im Konkursedikt öffentlich bekannt zu machen.
+§ 220a. Im Anwendungsbereich der EU-Insolvenzverordnung hat das Gericht in der Entscheidung über die Eröffnung des Insolvenzverfahrens auszusprechen, ob es sich um ein Haupt-, Partikular- oder Sekundärverfahren im Sinne der EU-Insolvenzverordnung handelt. Dies ist im Insolvenzverfahrensedikt öffentlich bekannt zu machen.
 
 ## § 221
 <!-- {"label":"§ 221","id":"NOR40041865","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
@@ -2596,55 +2715,55 @@ so richtet sich die Wirksamkeit dieser Rechtshandlung nach dem Recht des Staates
 (2) Erfolgt die Leistung vor der öffentlichen Bekanntmachung im Staat der Leistung, so wird bis zum Beweis des Gegenteils vermutet, dass dem Leistenden die Eröffnung nicht bekannt war. Erfolgt die Leistung nach der Bekanntmachung, so wird bis zum Beweis des Gegenteils vermutet, dass dem Leistenden die Eröffnung bekannt war. Bei Liquidationsverfahren über Kreditinstitute (§ 243) ist die öffentliche Bekanntmachung nach § 247 maßgebend.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR40041880","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 236","id":"NOR40118537","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Zweiter Abschnitt**
-**Österreichische Konkursverfahren**
+**Österreichische Insolvenzverfahren**
 **Ausübung von Gläubigerrechten**
-§236. Jeder Gläubiger hat das Recht, seine Forderungen im Konkurs geltend zu machen (§102).
+§ 236. Jeder Gläubiger hat das Recht, seine Forderungen im Insolvenzverfahren geltend zu machen (§ 102).
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR40041881","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 237","id":"NOR40118538","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Auslandsvermögen**
-§237. (1) Die Wirkungen eines in Österreich eröffneten Konkurses erstrecken sich auch auf im Ausland gelegenes Vermögen, es sei denn,
+§ 237. (1) Die Wirkungen eines in Österreich eröffneten Insolvenzverfahrens erstrecken sich auch auf im Ausland gelegenes Vermögen, es sei denn,
 - 1. der Mittelpunkt der hauptsächlichen Interessen des Schuldners liegt in einem anderen Staat,
 - 2. in diesem Staat wurde ein Insolvenzverfahren eröffnet und
 - 3. in dieses Insolvenzverfahren ist das Auslandsvermögen einbezogen.
-(2) Der Schuldner ist verpflichtet, in Abstimmung mit dem Masseverwalter an der Verwertung ausländischen Vermögens, auf das sich die Konkurswirkungen erstrecken, mitzuwirken.
-(3) Erlangt ein Gläubiger nach Konkurseröffnung durch Verwertung von im Ausland gelegenem Vermögen Befriedigung, so hat er vorbehaltlich der §§222 und 224 das Erlangte abzüglich seiner zur zweckentsprechenden Rechtsverfolgung notwendigen Aufwändungen an die Konkursmasse herauszugeben.
+(2) Der Schuldner ist verpflichtet, in Abstimmung mit dem Insolvenzverwalter an der Verwertung ausländischen Vermögens, auf das sich die Konkurswirkungen erstrecken, mitzuwirken.
+(3) Erlangt ein Gläubiger nach Eröffnung des Insolvenzverfahrens durch Verwertung von im Ausland gelegenem Vermögen Befriedigung, so hat er vorbehaltlich der §§ 222 und 224 das Erlangte abzüglich seiner zur zweckentsprechenden Rechtsverfolgung notwendigen Aufwändungen an die Insolvenzmasse herauszugeben.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40041882","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 238","id":"NOR40118539","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Vertreter des Masseverwalters**
-§238. Der Masseverwalter kann Personen bestellen, die ihn bei der Konkursabwicklung im Ausland vertreten.
+**Vertreter des Insolvenzverwalters**
+§ 238. Der Insolvenzverwalter kann Personen bestellen, die ihn bei der Konkursabwicklung im Ausland vertreten.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR40041883","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 239","id":"NOR40118540","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Koordination**
-§239. (1) Das Konkursgericht oder der Masseverwalter hat dem ausländischen Insolvenzverwalter unverzüglich alle Umstände mitzuteilen, die für die Durchführung des ausländischen Verfahrens Bedeutung haben können.
-(2) Das Konkursgericht oder der Masseverwalter hat dem ausländischen Insolvenzverwalter Gelegenheit zu geben, Vorschläge für die Verwertung oder sonstige Verwendung des inländischen Vermögens zu unterbreiten. Ein Zwangsausgleich ist dem ausländischen Insolvenzverwalter zur Stellungnahme zuzuleiten.
+§ 239. (1) Das Insolvenzgericht oder der Insolvenzverwalter hat dem ausländischen Insolvenzverwalter unverzüglich alle Umstände mitzuteilen, die für die Durchführung des ausländischen Verfahrens Bedeutung haben können.
+(2) Das Insolvenzgericht oder der Insolvenzverwalter hat dem ausländischen Insolvenzverwalter Gelegenheit zu geben, Vorschläge für die Verwertung oder sonstige Verwendung des inländischen Vermögens zu unterbreiten. Ein Sanierungsplan ist dem ausländischen Insolvenzverwalter zur Stellungnahme zuzuleiten.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40041884","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 240","id":"NOR40118541","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Dritter Abschnitt**
 **Anerkennung ausländischer Verfahren**
 **Grundsatz**
-§240. (1) Die Wirkungen eines in einem anderen Staat eröffneten Insolvenzverfahrens und die in einem solchen Verfahren ergangenen Entscheidungen werden in Österreich anerkannt, wenn
+§ 240. (1) Die Wirkungen eines in einem anderen Staat eröffneten Insolvenzverfahrens und die in einem solchen Verfahren ergangenen Entscheidungen werden in Österreich anerkannt, wenn
 - 1. der Mittelpunkt der hauptsächlichen Interessen des Schuldners im anderen Staat liegt und
 - 2. das Insolvenzverfahren in den Grundzügen einem österreichischen vergleichbar ist, insbesondere österreichische Gläubiger wie Gläubiger aus dem Staat der Verfahrenseröffnung behandelt werden.
 (2) Die Anerkennung unterbleibt, soweit
-- 1. in Österreich ein Konkurs- oder Ausgleichsverfahren eröffnet wurde oder einstweilige Vorkehrungen angeordnet wurden oder
+- 1. in Österreich ein Insolvenz- oder Ausgleichsverfahren eröffnet wurde oder einstweilige Vorkehrungen angeordnet wurden oder
 - 2. die Anerkennung zu einem Ergebnis führt, das den Grundwertungen der österreichischen Rechtsordnung offensichtlich widerspricht.
-(3) Ein ausländisches Insolvenzverfahren steht der Eröffnung und Durchführung eines österreichischen Konkurs- oder Ausgleichsverfahrens nicht entgegen.
+(3) Ein ausländisches Insolvenzverfahren steht der Eröffnung und Durchführung eines österreichischen Insolvenz- oder Ausgleichsverfahrens nicht entgegen.
 (4) Die Bewilligung der Exekution auf Grund von Akten und Urkunden, die
-1.zur Durchführung des Insolvenzverfahrens erforderlich,
+- 1. zur Durchführung des Insolvenzverfahrens erforderlich,
 - 2. im anderen Staat vollstreckbar und
-- 3. nach Abs.1 und 2 in Österreich anzuerkennen sind,
-setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 86 EO für vollstreckbar erklärt wurden. Für andere Akte und Urkunden richtet sich die Bewilligung der Exekution nach den §§79 ff EO.
+- 3. nach Abs. 1 und 2 in Österreich anzuerkennen sind,
+setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 86 EO für vollstreckbar erklärt wurden. Für andere Akte und Urkunden richtet sich die Bewilligung der Exekution nach den §§ 79 ff EO.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR40041885","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
@@ -2655,10 +2774,11 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 (3) Der Insolvenzverwalter hat sich durch eine beglaubigte Abschrift der Entscheidung, durch die er bestellt worden ist, oder durch eine andere von der Behörde oder dem Gericht des Bestellungsstaates ausgestellte Bescheinigung auszuweisen, wobei eine Übersetzung in die deutsche Sprache verlangt werden kann.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40041886","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 242","id":"NOR40118019","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Bekanntmachungen und Registereintragungen**
-§242. Auf ausländische Insolvenzverfahren, deren Wirkungen nach §240 anzuerkennen sind, sind die §§218 und 219 entsprechend anzuwenden. Der die Bekanntmachung oder Eintragung begehrende Verwalter hat das Vorliegen der Anerkennungsvoraussetzung nach §240 Abs.1 Z1 durch eine öffentliche Urkunde nachzuweisen. Behauptet der Schuldner, dass die Voraussetzungen für eine Anerkennung nicht gegeben sind, so entscheidet das in §63 bezeichnete Gericht.
+§ 242. (1) Auf ausländische Insolvenzverfahren, deren Wirkungen nach § 240 anzuerkennen sind, sind die §§ 218 und 219 entsprechend anzuwenden. Der die Bekanntmachung oder Eintragung begehrende Verwalter hat das Vorliegen der Anerkennungsvoraussetzung nach § 240 Abs. 1 Z 1 durch eine öffentliche Urkunde nachzuweisen. Behauptet der Schuldner, dass die Voraussetzungen für eine Anerkennung nicht gegeben sind, so entscheidet das in § 63 bezeichnete Gericht.
+(2) Auf Antrag des ausländischen Insolvenzverwalters ist vom Handelsgericht Wien die Fortführung des Unternehmens öffentlich bekannt zu machen.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR40121824","since":"2003-04-19","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2672,43 +2792,43 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 (2) Auf Kreditinstitute und Versicherungsunternehmen mit Sitz außerhalb des EWR sind §§ 244 bis 251 dann anzuwenden, wenn in zumindest einem EWR-Staat eine Zweigstelle oder eine Zweigniederlassung besteht.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR40041888","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 244","id":"NOR40118542","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Internationale Zuständigkeit**
-§244. (1) Zur Konkurseröffnung über das Vermögen von im EWR zugelassenen Kreditinstituten oder im EWR zugelassenen Versicherungsunternehmen sind die österreichischen Gerichte nur dann zuständig, wenn die Kreditinstitute gemäß §1 Abs.1 BWG bzw. die Versicherungsunternehmen gemäß §1 Abs.1 VAG in Österreich zugelassen sind.
-(2) Zur Konkurseröffnung über das Vermögen von Kreditinstituten und Versicherungsunternehmen mit Sitz außerhalb des EWR sind die österreichischen Gerichte nur dann zuständig, wenn eine Zweigstelle oder eine Zweigniederlassung in Österreich besteht.
+§ 244. (1) Zur Eröffnung des Insolvenzverfahrens über das Vermögen von im EWR zugelassenen Kreditinstituten oder im EWR zugelassenen Versicherungsunternehmen sind die österreichischen Gerichte nur dann zuständig, wenn die Kreditinstitute gemäß § 1 Abs. 1 BWG bzw. die Versicherungsunternehmen gemäß § 1 Abs. 1 VAG in Österreich zugelassen sind.
+(2) Zur Eröffnung des Insolvenzverfahrens über das Vermögen von Kreditinstituten und Versicherungsunternehmen mit Sitz außerhalb des EWR sind die österreichischen Gerichte nur dann zuständig, wenn eine Zweigstelle oder eine Zweigniederlassung in Österreich besteht.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR40041889","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 245","id":"NOR40118543","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Koordination**
-§245. Wird sowohl in Österreich der Konkurs als auch in einem anderen EWR-Staat ein Liquidationsverfahren über das Vermögen eines Kreditinstitutes oder Versicherungsunternehmens mit Sitz außerhalb des EWR eröffnet, von dem in beiden EWR-Staaten Zweigstellen oder Zweigniederlassungen bestehen, so haben das österreichische Konkursgericht und der Masseverwalter ihr Vorgehen mit den ausländischen Behörden, Gerichten und Liquidatoren abzustimmen.
+§ 245. Wird sowohl in Österreich das Insolvenzverfahren als auch in einem anderen EWR-Staat ein Liquidationsverfahren über das Vermögen eines Kreditinstitutes oder Versicherungsunternehmens mit Sitz außerhalb des EWR eröffnet, von dem in beiden EWR-Staaten Zweigstellen oder Zweigniederlassungen bestehen, so haben das österreichische Insolvenzgericht und der Insolvenzverwalter ihr Vorgehen mit den ausländischen Behörden, Gerichten und Liquidatoren abzustimmen.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR40041890","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 246","id":"NOR40118544","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Zustellung des Konkursediktes**
-§246. (1) Eine Ausfertigung des Konkursediktes ist unverzüglich auch der Finanzmarktaufsichtsbehörde (FMA) zuzustellen. Die FMA hat bei einem Konkurs über das Vermögen eines Versicherungsunternehmens unverzüglich die Aufsichtsbehörden (Art.2 lit.h der Richtlinie 2001/17/EG) aller anderen EWR-Staaten, bei einem Konkurs über das Vermögen eines Kreditinstitutes unverzüglich die zuständigen Behörden (Art.2 4. Teilstrich der Richtlinie 2001/24/EG) jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat oder eine Dienstleistung erbringt, von der Konkurseröffnung und den Wirkungen des Konkurses zu unterrichten. Bei einem Konkurs über das Vermögen eines Kreditinstituts mit Sitz außerhalb des EWR sind jedoch nur die zuständigen Behörden jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat, zu verständigen.
-(2) Den bekannten Gläubigern, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen EWR-Staat haben, ist - selbst wenn die Voraussetzungen des §174 Abs.3 vorliegen - eine Ausfertigung des Konkursedikts zuzustellen. Dem Konkursedikt ist eine Belehrung anzuschließen, die in sämtlichen Amtssprachen des EWR mit den Worten “Aufforderung zur Anmeldung einer Forderung. Fristen beachten!” überschrieben sein muss und in der anzugeben ist, ob die bevorrechteten oder dinglich gesicherten Gläubiger ihre Forderungen anmelden müssen. Die Belehrung hat weiters einen Hinweis auf die Insolvenzdatei zu enthalten.
-(3) Ist der Gläubiger Inhaber einer Versicherungsforderung, so hat die Belehrung in der Amtssprache des EWR-Staats zu erfolgen, in dem der Gläubiger seinen gewöhnlichen Aufenthalt, seinen Wohnsitz oder seinen Sitz hat, und auch Angaben zu den allgemeinen Wirkungen des Konkursverfahrens auf die Versicherungsverträge zu enthalten. Insbesondere hat sie den Zeitpunkt anzugeben, ab dem Versicherungsverträge oder -geschäfte keine Rechtswirkung mehr entfalten, und die Rechte und Pflichten des Versicherten in Bezug auf den betreffenden Vertrag bzw. das betreffende Geschäft zu nennen.
+**Zustellung des Insolvenzediktes**
+§ 246. (1) Eine Ausfertigung des Insolvenzediktes ist unverzüglich auch der Finanzmarktaufsichtsbehörde (FMA) zuzustellen. Die FMA hat bei einem Insolvenzverfahren über das Vermögen eines Versicherungsunternehmens unverzüglich die Aufsichtsbehörden (Art. 2 lit. h der Richtlinie 2001/17/EG) aller anderen EWR-Staaten, bei einem Insolvenzverfahren über das Vermögen eines Kreditinstitutes unverzüglich die zuständigen Behörden (Art. 2 4. Teilstrich der Richtlinie 2001/24/EG) jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat oder eine Dienstleistung erbringt, von der Eröffnung des Insolvenzverfahrens und den Wirkungen des Insolvenzverfahrens zu unterrichten. Bei einem Insolvenzverfahren über das Vermögen eines Kreditinstituts mit Sitz außerhalb des EWR sind jedoch nur die zuständigen Behörden jener EWR-Staaten, in denen das Kreditinstitut eine Zweigstelle hat, zu verständigen.
+(2) Den bekannten Gläubigern, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen EWR-Staat haben, ist – selbst wenn die Voraussetzungen des § 174 Abs. 3 vorliegen – eine Ausfertigung des Insolvenzedikts zuzustellen. Dem Insolvenzedikt ist eine Belehrung anzuschließen, die in sämtlichen Amtssprachen des EWR mit den Worten “Aufforderung zur Anmeldung einer Forderung. Fristen beachten!” überschrieben sein muss und in der anzugeben ist, ob die bevorrechteten oder dinglich gesicherten Gläubiger ihre Forderungen anmelden müssen. Die Belehrung hat weiters einen Hinweis auf die Insolvenzdatei zu enthalten.
+(3) Ist der Gläubiger Inhaber einer Versicherungsforderung, so hat die Belehrung in der Amtssprache des EWR-Staats zu erfolgen, in dem der Gläubiger seinen gewöhnlichen Aufenthalt, seinen Wohnsitz oder seinen Sitz hat, und auch Angaben zu den allgemeinen Wirkungen des Insolvenzverfahrens auf die Versicherungsverträge zu enthalten. Insbesondere hat sie den Zeitpunkt anzugeben, ab dem Versicherungsverträge oder -geschäfte keine Rechtswirkung mehr entfalten, und die Rechte und Pflichten des Versicherten in Bezug auf den betreffenden Vertrag bzw. das betreffende Geschäft zu nennen.
 
 ## § 247
-<!-- {"label":"§ 247","id":"NOR40041891","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 247","id":"NOR40118020","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Bekanntmachungen im Ausland**
-§247. Der Masseverwalter hat das Konkursedikt im Amtsblatt der Europäischen Gemeinschaften und bei Konkursen über das Vermögen von Kreditinstituten auch in mindestens jeweils zwei überregionalen Zeitungen jener Staaten bekannt zu machen, in denen das Kreditinstitut eine Zweigstelle hat oder Dienstleistungen erbringt. Bei Konkursen über das Vermögen von Kreditinstituten mit Sitz außerhalb des EWR ist das Konkursedikt nur im Amtsblatt der Europäischen Gemeinschaften bekannt zu machen. Bei Konkursen über das Vermögen von Versicherungsunternehmen ist in der Bekanntmachung darauf hinzuweisen, dass österreichisches Recht anwendbar ist.
+§ 247. Der Insolvenzverwalter hat das Insolvenzedikt im Amtsblatt der Europäische Union und bei Insolvenzverfahren über das Vermögen von Kreditinstituten auch in mindestens jeweils zwei überregionalen Zeitungen jener Staaten bekannt zu machen, in denen das Kreditinstitut eine Zweigstelle hat oder Dienstleistungen erbringt. Bei Insolvenzverfahren über das Vermögen von Kreditinstituten mit Sitz außerhalb des EWR ist das Insolvenzedikt nur im Amtsblatt der Europäische Union bekannt zu machen. Bei Insolvenzverfahren über das Vermögen von Versicherungsunternehmen ist in der Bekanntmachung darauf hinzuweisen, dass österreichisches Recht anwendbar ist.
 
 ## § 248
-<!-- {"label":"§ 248","id":"NOR40041892","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 248","id":"NOR40118545","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Eintragung in öffentliche Register**
-§248. Der Masseverwalter ist berechtigt, die Eintragung der Konkurseröffnung in das Grundbuch, das Handelsregister und alle sonstigen öffentlichen Register in den übrigen EWR-Staaten zu verlangen.
+§ 248. Der Insolvenzverwalter ist berechtigt, die Eintragung der Eröffnung des Insolvenzverfahrens in das Grundbuch, das Handelsregister und alle sonstigen öffentlichen Register in den übrigen EWR-Staaten zu verlangen.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR40041893","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 249","id":"NOR40118546","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Sprache der Forderungsanmeldungen**
-§249. Jeder Gläubiger, der seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz in einem anderen EWR-Staat hat, kann seine Forderung in der Amtssprache dieses Staates anmelden und erläutern. In diesem Fall muss die Anmeldung die Überschrift “Anmeldung einer Forderung” in deutscher Sprache tragen. Bei Konkursen über das Vermögen von Kreditinstituten kann vom Gläubiger eine Übersetzung der Anmeldung verlangt werden.
+§ 249. Jeder Gläubiger, der seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz in einem anderen EWR-Staat hat, kann seine Forderung in der Amtssprache dieses Staates anmelden und erläutern. In diesem Fall muss die Anmeldung die Überschrift „Anmeldung einer Forderung“ in deutscher Sprache tragen. Bei Insolvenzverfahren über das Vermögen von Kreditinstituten kann vom Gläubiger eine Übersetzung der Anmeldung verlangt werden.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR40041894","since":"2003-04-19","amended_by":"BGBl. I Nr. 36/2003"} -->
@@ -2725,24 +2845,228 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 § 251. Auf Antrag des Verwalters, des Liquidators oder auf Ersuchen jeder Behörde oder jedes Gerichts des Herkunftsmitgliedstaats ist die Eröffnung eines Liquidationsverfahrens in die Insolvenzdatei, das Grundbuch und das Firmenbuch einzutragen. §§ 218 und 219 sind entsprechend anzuwenden.
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR40041858","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 252","id":"NOR40118044","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Fünfter Teil**
-**Schluß- und Übergangsbestimmungen**
-**Vollziehung**
-§252. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Justiz betraut.
+**Achter Teil**
+**Allgemeine Verfahrensbestimmungen**
+**Anwendung der Prozessgesetze**
+§ 252. Soweit in diesem Bundesgesetz nichts anderes angeordnet ist, sind auf das Verfahren die Jurisdiktionsnorm, die Zivilprozessordnung und ihre Einführungsgesetze sinngemäß anzuwenden.
 
 ## § 253
-<!-- {"label":"§ 253","id":"NOR40041859","since":"2003-07-01","amended_by":"BGBl. I Nr. 36/2003"} -->
+<!-- {"label":"§ 253","id":"NOR40118045","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-**Verweisungen**
-§253. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+**Zuständigkeit und Vertretung**
+§ 253. (1) Die Gerichtsbarkeit im Verfahren vor dem Insolvenzgericht übt in erster Instanz ein Mitglied des Gerichts als Einzelrichter aus.
+(2) Vereinbarungen über die Zuständigkeit der Gerichte sind unwirksam.
+(3) Gläubiger können sich auch durch einen bevorrechteten Gläubigerschutzverband vertreten lassen. Die Berufung auf die erteilte Bevollmächtigung ersetzt deren urkundlichen Nachweis. Zur Stellung eines Antrags auf Eröffnung des Insolvenzverfahrens und im Verfahren erster Instanz kann sich der Gläubigerschutzverband, wenn er nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines seiner Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Lässt sich ein Gläubiger zur Erhebung eines Rekurses durch einen Gläubigerschutzverband vertreten, so muss das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein. Satzungsgemäß berufenen Organen der bevorrechteten Gläubigerschutzverbände sowie ihren Bevollmächtigten ist auch dann, wenn die Bevollmächtigung durch einen Gläubiger nicht ausgewiesen ist, die Einsichtnahme in die Insolvenzakten zu gestatten (§ 219 Abs. 2 ZPO), ohne dass ein rechtliches Interesse glaubhaft gemacht werden muss.
+(4) Durch einen Bevollmächtigten seiner gesetzlichen Interessenvertretung oder seiner freiwilligen kollektivvertragsfähigen Berufsvereinigung kann sich ein Gläubiger im gleichen Umfang wie durch einen bevorrechteten Gläubigerschutzverband vertreten lassen, wenn ein Rechtsstreit über die Forderung eine Arbeitsrechtssache nach § 50 ASGG wäre.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40108890","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"§ 254","id":"NOR40118046","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+§254. (1) Nicht anzuwenden sind die Bestimmungen über
+- 1. die Prozesskosten,
+- 2. das Erfordernis einer Sicherheitsleistung,
+- 3. das Ruhen des Verfahrens,
+- 4. die verhandlungsfreie Zeit,
+- 5. die Zustellung zwischen Rechtsanwälten nach §112 ZPO bei schriftlichen Forderungsanmeldungen und Anträgen auf Abschluss eines Sanierungsplans und
+- 6. die Vertretung durch Rechtsanwälte, soweit §253 Abs.3 vierter Satz nichts anderes bestimmt.
+(2) Anträge können durch Schriftsatz angebracht oder mündlich zu Protokoll erklärt werden. §§432 und 435 ZPO sind anzuwenden.
+(3) Für mündliche Verhandlungen gilt §59 EO.
+(4) Die gerichtlichen Entscheidungen können, soweit dieses Bundesgesetz nichts anderes bestimmt, ohne vorhergehende mündliche Verhandlung ergehen.
+(5) Das Gericht hat alle für seine Beurteilung erheblichen Tatsachen von Amts wegen zu erheben und festzustellen; es hat hiezu alle geeigneten Erhebungen, insbesondere durch Vernehmung von Auskunftspersonen, zu pflegen und Beweise aufzunehmen. Auskunftsperson kann auch jedes im Unternehmen errichtete Organ der Belegschaft sein; die Bestimmungen über die Vertretung solcher Organe in gerichtlichen Verfahren sind anzuwenden.
+(6) Gerichtliche Verfügungen sind vollstreckbar.
+
+## § 255
+<!-- {"label":"§ 255","id":"NOR40118047","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Öffentliche Bekanntmachung**
+§ 255. Die öffentliche Bekanntmachung von Schriftstücken und Beschlüssen erfolgt durch Aufnahme in die Insolvenzdatei.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR40118048","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Insolvenzdatei**
+§ 256. (1) In die Ediktsdatei sind die Daten aufzunehmen, die nach diesem Bundesgesetz öffentlich bekanntzumachen sind (Insolvenzdatei).
+(2) Die Einsicht in die Insolvenzdatei ist nicht mehr zu gewähren, wenn ein Jahr vergangen ist seit
+- 1. der Aufhebung des Insolvenzverfahrens nach §§ 123a, 123b und 139,
+- 2. Ablauf der im Sanierungsplan vorgesehenen Zahlungsfrist, wenn dessen Erfüllung nicht überwacht wird,
+- 3. Beendigung oder Einstellung der Überwachung des Sanierungsplans,
+- 4. Ablauf der im Zahlungsplan vorgesehenen Zahlungsfrist oder
+- 5. der vorzeitigen Einstellung oder Beendigung des Abschöpfungsverfahrens.
+(3) Auf Antrag des Schuldners ist die Einsicht in die Insolvenzdatei bereits dann nicht mehr zu gewähren, wenn der rechtskräftig bestätigte Sanierungsplan oder Zahlungsplan erfüllt worden ist. Der Schuldner hat die Erfüllung urkundlich nachzuweisen. Mit der Prüfung der Erfüllung kann das Gericht einen Sachverständigen beauftragen, dessen Kosten vom Schuldner zu tragen sind. Über die Einsicht entscheidet das Gericht mit unanfechtbarem Beschluss.
+(4) Die Einsicht in die Eintragung der mangels kostendeckenden Vermögens nicht eröffneten Insolvenzverfahren ist nach drei Jahren nach der Eintragung nicht mehr zu gewähren.
+
+## § 257
+<!-- {"label":"§ 257","id":"NOR40118049","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Verständigungen**
+§ 257. (1) Die Verständigung einzelner Personen kann auch durch Umlaufschreiben stattfinden.
+(2) Ist neben der öffentlichen Bekanntmachung eine besondere Zustellung vorgeschrieben, so treten, auch wenn die Zustellung unterblieben ist, die Folgen der Zustellung schon durch die öffentliche Bekanntmachung ein.
+(3) Im Insolvenzverfahren von Unternehmen mit einer ungewöhnlich großen Anzahl von Gläubigern kann nach Ermessen des Gerichts die besondere Zustellung an die Gläubiger unterbleiben, wenn der wesentliche Inhalt des zuzustellenden Schriftstücks öffentlich bekanntgemacht wird; doch ist auch in diesem Fall, wenn es sich um Entscheidungen handelt, den Gläubigern, die es verlangen, eine Ausfertigung zuzustellen.
+
+## § 258
+<!-- {"label":"§ 258","id":"NOR40118050","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Zustellung bei unbekanntem Aufenthalt**
+§ 258. (1) Ist die Feststellung einer Abgabestelle nicht möglich, so kann die Zustellung an einen im Firmenbuch eingetragenen Rechtsträger und dessen Organe ohne Bestellung eines Kurators durch Aufnahme in die Ediktsdatei erfolgen (§ 115 ZPO). Auch alle weiteren Zustellungen können durch Aufnahme in die Ediktsdatei erfolgen. Hierauf ist in der Bekanntmachung hinzuweisen.
+(2) Ist der Beschluss in der Insolvenzdatei öffentlich bekannt zu machen (§ 255), so kann die zusätzliche Aufnahme in die Ediktsdatei entfallen. In der Ediktsdatei ist auf die Bekanntmachung in der Insolvenzdatei hinzuweisen.
+(3) Werden Daten eines Verfahrens in die Insolvenzdatei aufgenommen, so sind die nach Abs. 1 in die Ediktsdatei aufgenommenen Daten zu löschen, sobald die Einsicht in die Insolvenzdatei nicht mehr zu gewähren ist; sonst nach einem Jahr nach deren Eintragung.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR40118051","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Fristen, Versäumnis**
+§ 259. (1) Die in diesem Bundesgesetz bestimmten Fristen sind unerstreckbar.
+(2) Anträge, Erklärungen und Einwendungen, zu deren Anbringung eine Tagsatzung bestimmt ist, können von den nicht erschienenen, gehörig geladenen Personen nachträglich nicht mehr vorgebracht werden.
+(3) Das Gericht kann jeden Beteiligten unter Setzung einer angemessenen Frist zur Äußerung über einen Antrag auffordern und im Fall der Nichtäußerung annehmen, dass der Beteiligte diesem keine Einwendungen entgegensetzt. Die Aufforderung hat einen Hinweis auf diese Rechtsfolge zu enthalten.
+(4) Eine Wiedereinsetzung in den vorigen Stand findet weder gegen die Versäumung einer Tagsatzung noch gegen die Versäumung einer Frist statt.
+
+## § 260
+<!-- {"label":"§ 260","id":"NOR40118052","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Rekurs**
+§ 260. (1) Die Rekursfrist beträgt 14 Tage.
+(2) In Rekursen können neue Tatsachen, soweit sie bereits zur Zeit der Beschlussfassung in erster Instanz entstanden waren, und neue Beweismittel angeführt werden.
+(3) Das Gericht kann einem Rekurs außer in den in § 522 ZPO bezeichneten Fällen selbst stattgeben, wenn die Verfügung oder Entscheidung ohne Nachteil eines Beteiligten geändert werden kann.
+(4) § 521a ZPO ist – soweit in diesem Bundesgesetz nichts anderes angeordnet ist – nicht anzuwenden.
+(5) Die Rekursentscheidung ist öffentlich bekannt zu machen, wenn die Entscheidung des Insolvenzgerichts öffentlich bekannt zu machen war und nicht zur Gänze bestätigt worden ist.
+(6) Ist das Rekursverfahren mehrseitig, so ist die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls dem Schuldner und dem Insolvenzverwalter durch das Insolvenzgericht zuzustellen. Das Einlangen des Rekurses ist in der Insolvenzdatei öffentlich bekanntzumachen. Die Rekursgegner können binnen 14 Tagen ab der Bekanntmachung beim Insolvenzgericht eine Rekursbeantwortung einbringen.
+
+## § 261
+<!-- {"label":"§ 261","id":"NOR40118053","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Strafanzeige**
+§ 261. Das Insolvenzgericht hat der Staatsanwaltschaft Anzeige zu erstatten, wenn
+- 1. der Schuldner, die organschaftlichen Vertreter einer juristischen Person oder die Gesellschafter nach § 72d die Vorlage des Vermögensverzeichnisses (§§ 71 und 100) oder dessen Unterfertigung vor dem Insolvenzgericht verweigern oder
+- 2. der Schuldner flüchtig ist oder
+- 3. sonst der Verdacht einer vom Schuldner begangenen strafbaren Handlung vorliegt.
+
+## § 262
+<!-- {"label":"§ 262","id":"NOR40118054","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Rechtsstreitigkeiten Zuständigkeit**
+§ 262. Vor das Insolvenzgericht können gebracht werden:
+- 1. Klagen über Ansprüche auf Aussonderung und auf Absonderung;
+- 2. Klagen über Masseforderungen;
+- 3. Klagen über Ansprüche aus pflichtwidrigem Verhalten eines Insolvenzverwalters, eines Mitgliedes des Gläubigerausschusses, eines Sachverständigen und eines Treuhänders, gleichviel, ob das Insolvenzverfahren noch anhängig ist oder nicht;
+- 4. Klagen über Ansprüche aus Erklärungen Dritter, mit denen diese die Haftung für Nachteile übernommen haben, die Insolvenzgläubigern aus dem Unterbleiben der Schließung eines Unternehmens erwachsen können.
+
+## § 263
+<!-- {"label":"§ 263","id":"NOR40118055","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Verfahren**
+§ 263. Für Rechtsstreitigkeiten, die vor das Insolvenzgericht gehören oder gemäß § 262 vor dieses gebracht werden, gelten folgende Abweichungen:
+- 1. im Verfahren erster Instanz entscheidet ohne Rücksicht auf den Wert des Streitgegenstandes ein Mitglied des Gerichts als Einzelrichter;
+- 2. die Bestimmungen über das Verfahren vor den Bezirksgerichten sind anzuwenden, es sei denn, die Klage fiele auch sonst in die sachliche Zuständigkeit eines Gerichtshofs;
+- 3. die §§ 252 bis 261 sind nicht anzuwenden.
+
+## § 264
+<!-- {"label":"§ 264","id":"NOR40118056","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Neunter Teil**
+**Begleitregelungen**
+**Vorabentscheidungsersuchen**
+§ 264. Einem Vorabentscheidungsersuchen kommt keine aufschiebende Wirkung zu.
+
+## § 265
+<!-- {"label":"§ 265","id":"NOR40118057","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Geschäftsverteilung in Insolvenzsachen**
+§ 265. (1) In jeweils einer einzigen Abteilung sind zu vereinigen:
+- 1. Sanierungsverfahren, Konkursverfahren, Anträge auf Eröffnung eines Insolvenzverfahrens und Reorganisationsverfahren nach dem URG;
+- 2. Rechtsstreitigkeiten, die vor das Insolvenzgericht gehören, oder vor dieses gemäß § 262 gebracht werden können.
+(2) Die in Abs. 1 bezeichneten Angelegenheiten sind nur dann jeweils mehr als einer Abteilung zuzuweisen, wenn diese mit solchen bereits ausgelastet ist; die zusätzliche Anzahl der Abteilungen soll so gering wie möglich sein. Müssen mehrere solche Abteilungen gebildet werden, so sind die Geschäfte unter ihnen so zu verteilen, dass
+- 1. nicht nach der Art des Insolvenzverfahrens (Abs. 1 Z 1) unterschieden wird; die Verteilung nach den Namen der Schuldner oder nach örtlich abgegrenzten Gebieten ist zulässig;
+- 2. alle mit dem Insolvenzverfahren eines Schuldners zusammenhängenden Rechtsstreitigkeiten (Abs. 1 Z 2) derselben Fachabteilung zufallen; eine Unterscheidung danach, ob der Rechtsstreit mit einem Konkursverfahren oder einem Sanierungsverfahren zusammenhängt, ist unzulässig.
+(3) Die für die in Abs. 2 genannten Angelegenheiten einmal angenommenen Verteilungsgründe sollen tunlichst beibehalten werden.
+(4) Bei den Gerichten zweiter Instanz sind die in Abs. 1 genannten Geschäfte nach denselben Grundsätzen wie bei den Gerichten erster Instanz zu verteilen.
+
+## § 266
+<!-- {"label":"§ 266","id":"NOR40118058","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Bevorrechtung eines Gläubigerschutzverbands**
+§ 266. (1) Der Bundesminister für Justiz hat bei Bedarf, insbesondere unter Berücksichtigung der Erfordernisse eines umfassenden, wirksamen Schutzes der Gläubigerinteressen, deren zweckmäßigen Wahrnehmung in den Verfahren nach den Insolvenzgesetzen und einer damit verbundenen Unterstützung der Gerichte, Vereinen auf deren Antrag mit Verordnung die Stellung eines bevorrechteten Gläubigerschutzverbandes zuzuerkennen.
+(2) Ein Gläubigerschutzverband muss verlässlich, in seinem Wirken auf ganz Österreich ausgerichtet und imstande sein, die Aufgaben nach Abs. 1 zu erfüllen; er darf nicht auf Gewinn gerichtet sein. Er muss zahlreiche Mitglieder haben, oder es müssen ihm Mitglieder angehören, die, ohne selbst auf Gewinn gerichtet zu sein, die Interessen einer großen Anzahl von Gläubigern vertreten.
+(3) Wird ein neuer Gläubigerschutzverband zugelassen, so ist in der Verordnung ein sechsmonatiger Zeitraum bis zum Inkrafttreten der Verordnung zu bestimmen.
+(4) Das Vorrecht erlischt mit der Auflösung des Gläubigerschutzverbands. Der Bundesminister für Justiz hat das Erlöschen mit Verordnung festzustellen.
+(5) Der Bundesminister für Justiz hat das Vorrecht mit Verordnung zu entziehen, wenn die Voraussetzungen wegfallen, unter denen es erteilt worden ist.
+
+## § 267
+<!-- {"label":"§ 267","id":"NOR40118059","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Anerkennung einer Schuldenberatungsstelle**
+§ 267. (1) Eine Schuldenberatungsstelle ist auf Antrag mit Bescheid als anerkannte Schuldenberatungsstelle zu bevorrechten, wenn sie
+- 1. nicht auf Gewinn gerichtet ist,
+- 2. die Beratung unentgeltlich anbietet,
+- 3. verlässlich ist, insbesondere finanziell abgesichert und auf Dauer ausgerichtet,
+- 4. eine ausreichende Anzahl an Schuldnern berät, um im Geschäftsjahr durchschnittlich mindestens drei Schuldenberater ganztägig zu beschäftigen,
+- 5. über eine an den Erfordernissen eines zeitgemäßen Qualitätsmanagements ausgerichtete Organisation verfügt und
+- 6. sich seit mindestens zwei Jahren für Schuldner kostenlos auf dem Gebiet der Schuldenberatung erfolgreich betätigt.
+Über die Bevorrechtung hat der Präsident jenes Oberlandesgerichts zu entscheiden, in dessen Sprengel die Schuldenberatungsstelle ihren Sitz hat. Vor der Entscheidung ist eine Stellungnahme der Dachorganisation der Schuldenberatungsstellen einzuholen. Gegen die Bevorrechtung steht auch der Dachorganisation ein Rechtsmittel zu.
+(2) Ist eine Schuldenberatungsstelle als anerkannte Schuldenberatungsstelle bevorrechtet, so hat sie
+- 1. im Rahmen der Überprüfung von Beschwerdefällen der Dachorganisation der Schuldenberatungsstellen mit Zustimmung des Schuldners Einsicht in die zu dem jeweiligen Fall geführten Unterlagen zu gewähren,
+- 2. die Eckdaten ihrer Tätigkeit laufend zu erheben, insbesondere die Anzahl der Erstkontakte und Erstberatungen, die Verteilung nach Geschlecht, die Verschuldungshöhe, die Arbeitssituation, die Anzahl und das Ergebnis außergerichtlicher Ausgleiche sowie beantragter Schuldenregulierungsverfahren, und die Erhebungsergebnisse der Dachorganisation der Schuldenberatungsstellen zur Verfügung zu stellen und
+- 3. das Schuldenberatungszeichen (§ 268) zu führen.
+(3) Der Präsident des Oberlandesgerichts hat einer Schuldenberatungsstelle das Vorrecht mit Bescheid zu entziehen, wenn sie die Voraussetzungen des Abs. 1 nicht mehr erfüllt oder eine Pflicht des Abs. 2 verletzt. Die Dachorganisation der Schuldenberatungsstellen hat dem Präsidenten des Oberlandesgerichts unverzüglich über das Vorliegen von Entziehungsgründen zu berichten.
+(4) Das Vorrecht erlischt mit der Auflösung der Schuldenberatungsstelle. Der Präsident des Oberlandesgerichts hat das Erlöschen mit Bescheid festzustellen.
+(5) Der Präsident des Oberlandesgerichts hat die Erteilung, die Entziehung oder das Erlöschen des Vorrechts nach Eintritt der Rechtskraft unverzüglich dem Bundesministerium für Justiz zur Kundmachung in der Ediktsdatei mitzuteilen.
+(6) Die Erteilung, die Entziehung und das Erlöschen des Vorrechts werden mit dem Ablauf des Tages der Kundmachung wirksam.
+
+## § 268
+<!-- {"label":"§ 268","id":"NOR40118060","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Schuldenberatungszeichen**
+§ 268. (1) Das Schuldenberatungszeichen besteht aus dem Wappen der Republik Österreich (Bundeswappen) und der Wortfolge „Staatlich anerkannte Schuldenberatung“; es ist in der Anlage A festgelegt.
+(2) Das Schuldenberatungszeichen darf nur von Schuldenberatungsstellen, die gemäß § 267 Abs. 1 als anerkannte Schuldenberatungsstellen bevorrechtet sind, und von der Dachorganisation der Schuldenberatungsstellen geführt werden. Die Dachorganisation hat bei Führung des Schuldenberatungszeichens einen Zusatz anzufügen, der auf ihre Funktion als Dachorganisation hinweist.
+(3) Wer ein Schuldenberatungszeichen führt, ohne dazu berechtigt zu sein (Abs. 2), begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3000 Euro zu bestrafen. Eine Verwaltungsübertretung liegt nicht vor, wenn die Tat den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+
+## § 269
+<!-- {"label":"§ 269","id":"NOR40118061","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Insolvenzverwalterliste**
+§ 269. (1) Die Insolvenzverwalterliste hat Textfelder für folgende Angaben zu enthalten:
+- 1. Name, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse;
+- 2. Ausbildung;
+- 3. berufliche Laufbahn;
+- 4. eingetragen in eine Berufsliste (seit wann) oder Art der Berufserfahrung (seit wann);
+- 5. besondere Fachkenntnisse (in wirtschaftlichen Belangen);
+- 6. besondere Branchenkenntnisse;
+- 7. Infrastruktur
+  - a) Gesamtzahl der Mitarbeiter,
+  - b) Zahl der Mitarbeiter mit Insolvenzpraxis,
+  - c) Zahl der Mitarbeiter mit juristischer Ausbildung,
+  - d) Zahl der Mitarbeiter mit betriebswirtschaftlicher Ausbildung,
+  - e) EDV-Insolvenzprogramm,
+  - f) Haftpflichtversicherung als Insolvenzverwalter;
+- 8. Erfahrung als Insolvenzverwalter (insbesondere Anzahl der Bestellungen sowie Umsatz, Mitarbeiteranzahl und Fortbetriebsdauer der Unternehmen im Insolvenzverfahren);
+- 9. angestrebter örtlicher Tätigkeitsbereich;
+- 10. bei juristischen Personen
+  - a) Vertretung bei Ausübung der Insolvenzverwaltung samt Angaben nach Z 1 bis 6,
+  - b) Gesellschafter und wirtschaftlich Beteiligte.
+(2) Die Insolvenzverwalterliste ist als allgemein zugängliche Datenbank vom Oberlandesgericht Linz für ganz Österreich zu führen.
+(3) Die an der Insolvenzverwaltung interessierten Personen haben sich selbst in die Insolvenzverwalterliste einzutragen. Sie können die Angaben auch jederzeit selbst ändern.
+(4) § 89j Abs. 5 GOG ist anzuwenden.
+
+## § 270
+<!-- {"label":"§ 270","id":"NOR40118021","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Zehnter Teil**
+**Schluß- und Übergangsbestimmungen**
+**Vollziehung**
+§ 270. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Justiz betraut.
+
+## § 271
+<!-- {"label":"§ 271","id":"NOR40118022","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Verweisungen**
+§ 271. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 272
+<!-- {"label":"§ 272","id":"NOR40118023","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Inkrafttreten**
-§254. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft.
+§272. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft.
 (2) §20 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.753/1996 tritt mit 1.Jänner 1997 in Kraft.
 (3) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.88/2001 tritt mit 1.August 2001 in Kraft.
 (4) §56, §57, §65, §67 Abs.1, §68, §69 Abs.3, §93 Abs.3, §100 Abs.6, §104 Abs.2, §132 Abs.3, §157e Abs.2, §164 Abs.1, §164a und §165 Abs.1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl.I Nr.120/2005, treten mit 1.Jänner 2007 in Kraft.
@@ -2750,6 +3074,58 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§82 bis 8
 (6) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2008 tritt mit 1.Juli 2008 in Kraft.
 (7) §176 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.30/2009 tritt mit 1.April 2009 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31.März 2009 liegt.
 (8)Die Aufhebungen des §29 Z3 und des §55 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 treten mit 1.Jänner 2010 in Kraft; §29 Z 3 ist auf Rechtshandlungen weiterhin anzuwenden, die vor dem 1. Jänner 2010 vorgenommen werden, §55 auf davor gewährte Heiratsgüter.
+
+## § 273
+<!-- {"label":"§ 273","id":"NOR40118062","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Inkrafttretens- und Übergangsbestimmungen zum IRÄG 2010**
+§ 273. (1) Die Änderungen dieses Bundesgesetzes durch das Insolvenzrechtsänderungsgesetz 2010, BGBl. I Nr. 29/2010, treten mit 1. Juli 2010 in Kraft. Sie sind – soweit die folgenden Absätze nichts anderes bestimmen – auf Insolvenzverfahren (Konkursverfahren, Sanierungsverfahren) anzuwenden, die nach dem 30. Juni 2010 eröffnet oder wieder aufgenommen (§ 158 Abs. 2) werden.
+(2) Auf Anschlusskonkurse, die auf vor dem 1. Juli 2010 eröffnete Ausgleichsverfahren folgen, sind – soweit die Abs. 5 und 6 nichts anderes vorsehen – die bisher geltenden Bestimmungen weiterhin anzuwenden.
+(3) §§ 69, 70, 71, 71b, 71d und 72d in der Fassung des Insolvenzrechtsänderungsgesetzes 2010 sind auf Anträge auf Eröffnung eines Insolvenzverfahrens, die nach dem 30. Juni 2010 bei Gericht einlangen, anzuwenden.
+(4) § 31 in der Fassung des Insolvenzrechtsänderungsgesetzes 2010 ist auf Rechtshandlungen und Rechtsgeschäfte anzuwenden, die nach dem 30. Juni 2010 vorgenommen bzw. eingegangen werden.
+(5) §§ 140 bis 146 und 148 bis 165 in der Fassung des Insolvenzrechtsänderungsgesetzes 2010 sind anzuwenden, wenn der Antrag auf Annahme eines Sanierungsplans nach dem 30. Juni 2010 bei Gericht einlangt. § 142 Z 2 in der bisher geltenden Fassung ist auf Verfahren, die vor dem 1. Juli 2015 eröffnet werden, weiterhin anzuwenden.
+(6) §§ 92 bis 94, 147 und 193 Abs. 2 in der Fassung des Insolvenzrechtsänderungsgesetzes 2010 sind anzuwenden, wenn die Tagsatzung nach dem 30. Juni 2010 stattfindet. § 77a Abs. 2 letzter Satz und § 256 Abs. 3 in der Fassung des Insolvenzrechtsänderungsgesetzes 2010 sind auf Anträge auf Nichtgewährung der Einsicht anzuwenden, die nach dem 30. Juni 2010 bei Gericht einlangen.
+(7) § 25b in der Fassung des Insolvenzrechtsänderungsgesetzes 2010 ist auch auf vor dem 1. Juli 2010 abgeschlossene Vereinbarungen anzuwenden.
+(8) § 115 Abs. 4, §§ 242 und 252 bis 263 in der Fassung des Insolvenzrechtsänderungsgesetzes 2010 sind auch auf am 30. Juni 2010 anhängige Verfahren anzuwenden.
+
+## § 274
+<!-- {"label":"§ 274","id":"NOR40118063","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Weitergeltung von Bevorrechtungen**
+§ 274. (1) Die auf § 11 IEG beruhenden Bevorrechtungen gelten als Bevorrechtungen nach § 266 in der Fassung des Insolvenzrechtsänderungsgesetzes 2010 weiter.
+(2) Die auf § 12 IEG beruhenden Bevorrechtungen gelten als Bevorrechtungen nach § 267 in der Fassung des Insolvenzrechtsänderungsgesetzes 2010 weiter. Die Anlage A des IEG wird als Anlage zur Insolvenzordnung übernommen.
+
+## § 275
+<!-- {"label":"§ 275","id":"NOR40118064","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+**Ersetzung von Begriffen und Verweisen**
+§ 275. (1) Soweit die Bestimmungen dieses Bundesgesetzes durch das Insolvenzrechtsänderungsgesetz 2010 nicht geändert werden, werden folgende Begriffe in diesem Bundesgesetz (auch in den Überschriften), in der grammatikalisch jeweils richtigen Form und dem dazu passenden bestimmten oder unbestimmten Artikel, ersetzt:
+- 1. Konkurseröffnung durch Eröffnung des Insolvenzverfahrens,
+- 2. Konkursmasse durch Insolvenzmasse,
+- 3. Konkursgläubiger durch Insolvenzgläubiger,
+- 4. Konkurs und Konkursverfahren durch Insolvenzverfahren,
+- 5. Konkursgericht durch Insolvenzgericht,
+- 6. Konkursforderung durch Insolvenzforderung,
+- 7. Konkursvermögen durch Insolvenzvermögen,
+- 8. Konkursantrag und Konkurseröffnungsantrag durch Antrag auf Eröffnung eines Insolvenzverfahrens,
+- 9. Konkursaufhebung durch Aufhebung des Insolvenzverfahrens,
+- 10. Konkursquote durch Insolvenzquote,
+- 11. Konkursedikt durch Insolvenzedikt,
+- 12. Gesellschaftskonkurs durch Gesellschaftsinsolvenzverfahren,
+- 13. Konkursantragstellung durch Insolvenzantragstellung,
+- 14. Masseverwalter durch Insolvenzverwalter,
+- 15. Masseverwaltung durch Insolvenzverwaltung,
+- 16. Verlassenschaftskonkurs durch Verlassenschaftsinsolvenzverfahren,
+- 17. Zwangsausgleich durch Sanierungsplan,
+- 18. Zwangsausgleichsvorschlag und Ausgleichsvorschlag durch Sanierungsplanvorschlag,
+- 19. Zwangsausgleichsantrag durch Sanierungsplanantrag,
+- 20. Zwangsausgleichstagsatzung durch Sanierungsplantagsatzung,
+- 21. Ausgleichserfüllung durch Erfüllung des Sanierungsplans,
+- 22. Sachwalter durch Treuhänder,
+- 23. Gemeinschuldner durch Schuldner,
+- 24. persönlich haftender Gesellschafter durch unbeschränkt haftender Gesellschafter und
+- 25. Konkursordnung durch Insolvenzordnung.
+(2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen der Konkursordnung verwiesen ist, wird das Zitat „Konkursordnung“ durch das Zitat „Insolvenzordnung“ und das Zitat „KO“ durch das Zitat „IO“ ersetzt.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
@@ -2938,3 +3314,8 @@ Z 3 (§ 66 Abs. 2 EO), 63 Z 6 (§ 138 Abs. 4 KO) sowie Art. 94 Z 7, 8, 13, 17 un
 - 23. Der Art. 63 Z 7 (§ 169 Abs. 1 KO) ist auf Verfahren (Konkurs, Anschlusskonkurs) anzuwenden, die nach dem 31. Dezember 2001 eröffnet werden.
 - 24. Der Art. 63 Z 9 (§ 204 Abs. 1 KO) ist auf Tätigkeiten anzuwenden, die nach dem 31. Dezember 2001 erbracht werden.
 (Anm.: Z 25 bis 30 betreffen andere Rechtsvorschriften)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40237147","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+
+/Dokumente/Bundesnormen/NOR40237147/image001.png
