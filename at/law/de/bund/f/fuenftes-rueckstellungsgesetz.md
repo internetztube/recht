@@ -76,9 +76,9 @@ language_status: "official"
 (4) Anteilsberechtigten, die mindestens die einfache Stimmenmehrheit besitzen, sowie den persönlich haftenden Gesellschaftern einer Kommanditgesellschaft auf Aktien ist auf ihr Verlangen das zu verwertende Vermögen um einen angemessenen Preis, der durch gerichtliche Schätzung nach den Bestimmungen des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen zu ermitteln ist, zu überlassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40008089","since":"1949-08-14"} -->
+<!-- {"label":"§ 9","id":"NOR40118670","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§ 9. (1) Aus dem Erlös sind vorerst die Barauslagen und die Entlohnung für die Mühewaltung des Sachwalters [§ 12, Abs. (2)] zu bezahlen. Sodann sind aus dem Erlös die Forderungen unter sinngemäßer Anwendung der Bestimmungen der Konkursordnung zu befriedigen.
+§ 9. (1) Aus dem Erlös sind vorerst die Barauslagen und die Entlohnung für die Mühewaltung des Sachwalters [§ 12, Abs. (2)] zu bezahlen. Sodann sind aus dem Erlös die Forderungen unter sinngemäßer Anwendung der Bestimmungen der Insolvenzordnung zu befriedigen.
 (2) Der nach Befriedigung der Forderungen verbleibende Erlös ist an die Anteilsberechtigten nach Maßgabe ihrer Anteile zu verteilen. Eine Gegenleistung nach § 8, Abs. (2), ist dem Anteilsberechtigten anzurechnen. Beträge, die auf Anteilsberechtigte entfallen, die unbekannt oder unbekannten Aufenthaltes sind, sind bei Gericht zu erlegen.
 (3) Der Sachwalter hat der Rückstellungskommission einen Verteilungsplan vorzulegen. Sie hat den Verteilungsplan durch vier Wochen zur Einsicht für die zur Anmeldung nach § 3, Abs. (1), Berechtigten aufzulegen und in der „Wiener Zeitung“ den Tag kundzumachen, an dem er aufgelegt wurde; mit dem Tag der Verlautbarung beginnt der Lauf der genannten Frist.
 (4) Innerhalb dieser Frist können die zur Einsicht Berechtigten [Abs. (3)] bei der Rückstellungskommission Einwendungen gegen den Verteilungsplan, insbesondere über den Bestand und die Höhe der angemeldeten Forderungen, erheben.

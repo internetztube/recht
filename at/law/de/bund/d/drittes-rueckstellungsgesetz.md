@@ -73,10 +73,10 @@ language_status: "official"
 (2) Hinsichtlich anderer bücherlich sichergestellter öffentlicher Abgaben oder Steuerstrafen, die während der deutschen Besetzung Österreichs vorgeschrieben worden sind, ist auf Antrag die Wiederaufnahme des Verfahrens zu bewilligen. Dem Antrag kommt aufschiebende Wirkung zu. Anhängige Exekutionen sind aufzuschieben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40008000","since":"1947-03-28"} -->
+<!-- {"label":"§ 10","id":"NOR40118669","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
-§10. (1) Von den in §9 nicht genannten, im Grundbuch mit einem Range nach der Entziehung eingetragenen dinglichen Rechten bleiben bestehen:
-- a) Pfandrechte für Beträge, die für notwendige oder nützliche Aufwendungen oder zugunsten des Eigentümers oder seiner nahen Angehörigen (§32 Konkursordnung) verwendet worden sind, sowie darauf eingetragene Rechte,
+§ 10. (1) Von den in § 9 nicht genannten, im Grundbuch mit einem Range nach der Entziehung eingetragenen dinglichen Rechten bleiben bestehen:
+- a) Pfandrechte für Beträge, die für notwendige oder nützliche Aufwendungen oder zugunsten des Eigentümers oder seiner nahen Angehörigen (§ 32 Insolvenzordnung) verwendet worden sind, sowie darauf eingetragene Rechte,
 - b) Pfandrechte für Forderungen in der Höhe der vom geschädigten Eigentümer dem Erwerber geschuldeten Leistungen,
 - c) Grunddienstbarkeiten und Reallasten.
 (2) Alle anderen mit einem Range zwischen Entziehung und Rückstellung eingetragenen dinglichen Rechte Dritter erlöschen.
