@@ -280,7 +280,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (4) Die Schulfahrtbeihilfe wird für ein Schuljahr nur einmal, nach Ablauf des Unterrichtsjahres gewährt.
 
 ## § 30f
-<!-- {"label":"§ 30f","id":"NOR40124779","since":"2009-08-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 30f","id":"NOR40124757","since":"2010-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 30f. (1) Der Bundesminister für Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Schüler zur und von der Schule ersetzt, wenn sich die Verkehrsunternehmen verpflichten, einen Fahrausweis zur freien Beförderung der Schüler gegen Nachweis eines geleisteten Eigenanteiles des Schülers am Fahrpreis in Höhe von 19,6 € für jedes Schuljahr an den Schüler auszugeben, wobei der nach Abs. 3 vom Schüler geleistete Eigenanteil für dieses Schuljahr anzurechnen ist. Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
 (2) Der Fahrpreisersatz darf nur für Fahrten zwischen der Wohnung im Inland und der Schule sowie nur für Schüler/innen geleistet werden, für die eine Schulbestätigung im Sinne des § 30e Abs. 3 beigebracht wird, und für die, sofern sie volljährig sind, weiterhin Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Schüler/innen, die weder die österreichische Staatsbürgerschaft noch die Staatsbürgerschaft einer EWR-Vertragspartei oder der Schweiz besitzen, überdies davon abhängig zu machen, dass eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Schüler/die Schülerin Familienbeihilfe bezogen wird. Für die Erlangung der Schülerfreifahrt ist überdies ein Antrag des Erziehungsberechtigten erforderlich, wenn der Schüler/die Schülerin minderjährig ist.
@@ -299,7 +299,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 30h
-<!-- {"label":"§ 30h","id":"NOR40124780","since":"2009-08-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 30h","id":"NOR40124759","since":"2010-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 30h. (1) Zu Unrecht bezogene Schulfahrtbeihilfe ist zurückzuzahlen.
 (2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet das nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers gemäß § 17a Abs. 4 AVOG örtlich zuständige Finanzamt, wobei von der Festsetzung eines Ersatzes ganz oder teilweise Abstand genommen werden kann, wenn der Ersatz im Einzelfall den Betrag von 100 € nicht übersteigt. Gegen die Entscheidung des Finanzamtes ist die Berufung an den unabhängigen Finanzsenat zulässig. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
@@ -426,7 +426,7 @@ wenn diese von der Schule als für den Unterricht erforderlich bestimmt wurden.
 (4) Über strittige Ansprüche eines Schülers/einer Schülerin auf ein Schulbuch sowie über die Verpflichtung eines Schulerhalters zur Ausgabe eines Schulbuches entscheidet das für die Schule, die der Schüler/die Schülerin besucht, zuständige Finanzamt nach Anhörung der Schulbehörde erster Instanz. Die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind sinngemäß anzuwenden.
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR40124782","since":"2009-08-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 31d","id":"NOR40124768","since":"2010-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 31d. (1) Die den Schülern zur Verfügung gestellten Schulbücher gehen in das Eigentum der Schüler über.
 (2) Die Schüler (die Erziehungsberechtigten) können der Schule freiwillig Schulbücher für die Wiederverwendung zur Verfügung stellen. Dies erfolgt nach Richtlinien, die vom Schulforum bzw. vom Schulgemeinschaftsausschuß gemäß dem Schulunterrichtsgesetz festzulegen sind. Die Schüler haben bis spätestens zum Ende des Kalenderjahres der Schule mitzuteilen, welche Schulbücher sie der Wiederverwendung zur Verfügung stellen werden.
@@ -754,9 +754,9 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 42a. Das Bundesministerium für Familie, Jugend und Konsumentenschutz kann die Arbeitslöhne bestimmter Dienstnehmer von der Beitragsgrundlage für den Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfen ausnehmen, wenn die Dienstnehmer von einem Dienstgeber im Ausland zur Dienstleistung in das Inland entsendet wurden oder die Dienstnehmer von einem Dienstgeber im Inland zur Dienstleistung in das Ausland entsendet wurden und die Dienstnehmer vom Anspruch auf die Familienbeihilfe gemäß § 4 ausgeschlossen sind.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40093334","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"§ 43","id":"NOR40115693","since":"2010-07-01","amended_by":"BGBl. I Nr. 9/2010"} -->
 
-§ 43. (1) Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das Finanzamt zu entrichten. Arbeitslöhne, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für das vorangegangene Kalendermonat gewährt werden, sind dem vorangegangenen Kalendermonat zuzurechnen. Werden Arbeitslöhne für das Vorjahr nach dem 15. Jänner bis zum 15. Februar ausgezahlt, ist der Dienstgeberbeitrag bis zum 15. Februar abzuführen. Die sachliche Zuständigkeit richtet sich nach den für die Abfuhr der Lohnsteuer maßgebenden Vorschriften. Für die örtliche Zuständigkeit gilt § 57 Abs. 2 der Bundesabgabenordnung, wobei der Dienstgeberbeitrag in den Fällen, in denen der Dienstgeber im Bundesgebiet keine Betriebsstätte (§ 81 des Einkommensteuergesetzes 1988) hat, an das Finanzamt zu leisten ist, in dessen Bereich der Dienstnehmer überwiegend beschäftigt ist.
+§ 43. (1) Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das Finanzamt zu entrichten. Arbeitslöhne, die regelmäßig wiederkehrend bis zum 15. Tag eines Kalendermonats für das vorangegangene Kalendermonat gewährt werden, sind dem vorangegangenen Kalendermonat zuzurechnen. Werden Arbeitslöhne für das Vorjahr nach dem 15. Jänner bis zum 15. Februar ausgezahlt, ist der Dienstgeberbeitrag bis zum 15. Februar abzuführen. Die sachliche Zuständigkeit richtet sich nach den für die Abfuhr der Lohnsteuer maßgebenden Vorschriften. Für die Erhebung des Dienstgeberbeitrages ist örtlich das Wohnsitz-, Betriebs- oder Lagefinanzamt zuständig, wobei der Dienstgeberbeitrag in den Fällen, in denen der Dienstgeber im Bundesgebiet keine Betriebsstätte (§ 81 des Einkommensteuergesetzes 1988) hat, an das Finanzamt zu leisten ist, in dessen Bereich der Dienstnehmer überwiegend beschäftigt ist.
 (2) Die Bestimmungen über den Steuerabzug vom Arbeitslohn (Lohnsteuer) finden sinngemäß Anwendung.
 
 ## § 44
