@@ -40,7 +40,7 @@ language_status: "official"
 - 13. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40078455","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40118735","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Allgemeine Eintragungen**
 § 3. (1) Bei allen Rechtsträgern sind einzutragen:
@@ -59,7 +59,7 @@ language_status: "official"
 - 12. bei Abwicklung (Liquidation) Name und Geburtsdatum der Abwickler (Liquidatoren) sowie der Beginn und die Art ihrer Vertretungsbefugnis;
 - 13. die im Exekutions- und Insolvenzrecht zur Eintragung in das Firmenbuch vorgesehenen Verfügungsbeschränkungen, deren Aufhebung und die Namen der gesetzlichen Vertreter;
 - 14. die Abweisung eines Antrags auf Eröffnung des Konkurses mangels hinreichenden Vermögens;
-- 14a. die Zurückweisung des Antrags auf Eröffnung des Konkurses gemäß § 63 KO;
+- 14a. die Zurückweisung des Antrags auf Eröffnung des Konkurses gemäß § 63 IO;
 - 15. Vorgänge, durch die ein Betrieb oder Teilbetrieb übertragen wird sowie deren Rechtsgrund; die Eintragungen sind sowohl beim Erwerber als auch beim Veräußerer vorzunehmen;
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
 (2) Bei der Eintragung natürlicher Personen ist auch deren Anschrift ersichtlich zu machen.
@@ -131,13 +131,13 @@ bei eingetragenen Personengesellschaften außerdem:
 § 9. Bei allen Rechtsträgern mit Ausnahme der Einzelunternehmer sind die Auflösung und Fortsetzung, bei eingetragene Personengesellschaften die Auflösung auch dann, wenn gleichzeitig ein neuer Rechtsträger eingetragen wird, einzutragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40061650","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40118736","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Änderungen (Löschungen)**
 § 10. (1) Änderungen eingetragener Tatsachen sind, unbeschadet sonstiger gesetzlicher Vorschriften, beim Gericht unverzüglich anzumelden; das Gericht hat die Eintragungen entsprechend zu ändern, im Fall ihrer Unzulässigkeit zu löschen.
 (2) Ist oder wird eine Eintragung in das Firmenbuch wegen Mangels einer wesentlichen Voraussetzung unzulässig, so kann sie das Gericht von Amts wegen löschen.
 (3) Liegen bei einer Aktiengesellschaft die Voraussetzungen des § 216 Abs. 1 AktG vor, so hat das Gericht die Nichtigkeit der Gesellschaft einzutragen. Dies gilt sinngemäß auch für Gesellschaften mit beschränkter Haftung.
-(4) Das Gericht hat die Eintragung nach § 3 Z 14a auf Antrag oder von Amts wegen zu löschen, wenn glaubhaft gemacht wird, dass die Voraussetzungen für die Zurückweisung nach § 63 KO nicht gegeben waren oder nicht mehr gegeben sind.
+(4) Das Gericht hat die Eintragung nach § 3 Z 14a auf Antrag oder von Amts wegen zu löschen, wenn glaubhaft gemacht wird, dass die Voraussetzungen für die Zurückweisung nach § 63 IO nicht gegeben waren oder nicht mehr gegeben sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12035637","since":"1991-01-01"} -->
