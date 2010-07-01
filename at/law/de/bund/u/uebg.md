@@ -290,15 +290,15 @@ Bei den Tatbeständen gemäß Z 1 bis 5 sind dem Rechtsträger die mit ihm gemei
 - 4. bei Abschluss oder Auflösung eines Stimmbindungsvertrags die Willensbildung in der Zielgesellschaft nicht von einem anderen Rechtsträger oder einer anderen Gruppe von Rechtsträgern beherrscht werden kann.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40078268","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 25","id":"NOR40118804","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Anzeigepflicht bei kontrollierender Beteiligung**
 § 25. (1) Keine Angebotspflicht, aber eine Pflicht zur Anzeige des Sachverhalts an die Übernahmekommission besteht, wenn
 - 1. bei Erlangen einer mittelbaren kontrollierenden Beteiligung (§ 22 Abs. 3) der Buchwert der unmittelbaren Beteiligung an der Zielgesellschaft weniger als 25 vom Hundert des buchmäßigen Nettoaktivvermögens des die unmittelbare Beteiligung haltenden Rechtsträgers beträgt;
 - 2. Aktien zu bloßen Sanierungszwecken oder zur Sicherung von Forderungen erworben werden;
 - 3. die für das Entstehen einer kontrollierenden Beteiligung erforderliche Zahl an Stimmrechten nur vorübergehend oder unbeabsichtigt überschritten wird, sofern die Überschreitung unverzüglich rückgängig gemacht wird;
-- 4. Aktien durch Schenkung zwischen Angehörigen (§ 32 Abs. 1 KO), Erbgang oder Teilung von Vermögen aus Anlass einer Scheidung, Aufhebung oder Nichtigerklärung einer Ehe erworben werden;
-- 5. Aktien auf einen anderen Rechtsträger übertragen werden, an dem mittelbar oder unmittelbar neben den bisherigen Gesellschaftern ausschließlich deren Angehörige (§ 32 Abs. 1 KO) beteiligt sind; dasselbe gilt für die Übertragung auf eine Privatstiftung, auf deren Geschäftsführung die Angehörigen einen beherrschenden Einfluss ausüben können;
+- 4. Aktien durch Schenkung zwischen Angehörigen (§ 32 Abs. 1 IO), Erbgang oder Teilung von Vermögen aus Anlass einer Scheidung, Aufhebung oder Nichtigerklärung einer Ehe erworben werden;
+- 5. Aktien auf einen anderen Rechtsträger übertragen werden, an dem mittelbar oder unmittelbar neben den bisherigen Gesellschaftern ausschließlich deren Angehörige (§ 32 Abs. 1 IO) beteiligt sind; dasselbe gilt für die Übertragung auf eine Privatstiftung, auf deren Geschäftsführung die Angehörigen einen beherrschenden Einfluss ausüben können;
 - 6. der Beteiligte innerhalb von fünf Monaten ab Erlangen der kontrollierenden Beteiligung die übrigen Aktionäre nach dem GesAusG aus der Gesellschaft ausschließt, wenn die Abfindung nicht niedriger als der nach § 26 zu bietende Angebotspreis ist und auch dem höchsten Preis entspricht, der bis zur Eintragung dieses Beschlusses in das Firmenbuch vom Beteiligten für die entsprechenden Aktien bezahlt oder vereinbart wurde.
 Die Anzeige hat unverzüglich, spätestens aber innerhalb von 20 Börsetagen ab Erlangen der kontrollierenden Beteiligung zu erfolgen.
 (2) Die Übernahmekommission kann in den in Abs. 1 Z 1 und 2 genannten Fällen innerhalb eines Monats ab Anzeige auch die Stellung eines Pflichtangebots an die Inhaber von Beteiligungspapieren der Zielgesellschaft anordnen, wenn dies erforderlich ist, um nach den tatsächlichen Verhältnissen des Einzelfalls eine Gefährdung der Vermögensinteressen der Inhaber von Beteiligungspapieren der Zielgesellschaft zu vermeiden. Sieht die Übernahmekommission von der Anordnung eines Pflichtangebots ab, so kann sie ihre Entscheidung von Bedingungen oder Auflagen abhängig machen; dafür kommen insbesondere das Verbot des Hinzuerwerbs von Anteilen, der Verkauf von Anteilen, das Ruhen von Stimmrechten, die Wahl einer Mehrheit unabhängiger Aufsichtsratsmitglieder oder Berichtspflichten gegenüber der Hauptversammlung beziehungsweise der Übernahmekommission in Betracht.
