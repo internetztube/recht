@@ -303,7 +303,7 @@ Die Abgabe von Salben, Pasten, weichen Seifen, Gallerten, gepressten Zäpfchen u
 Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Versicherungsträger verrechnet, so ist die Zeit der Inanspruchnahme der Apotheke auf dem Rezept zu vermerken und vom Expedienten die Unterschrift beizusetzen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40114212","since":"2010-01-01","amended_by":"BGBl. II Nr. 467/2009"} -->
+<!-- {"label":"Anl. 2","id":"NOR40118365","since":"2010-07-01","amended_by":"BGBl. II Nr. 160/2010"} -->
 
 **Anlage B**
 | Arzneimittel | Gramm | Cent |
@@ -344,16 +344,16 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Althaeae sirupus | 10 | 20 |
 | Aluminiumacetattartrat *) | 10 |
 | Aluminiumchlorid Hexahydrat | 10 | 56 |
-| Aluminiumkaliumsulfat (krist.) | 10 | 13 |
+| Aluminiumkaliumsulfat (krist.) | 10 | 14 |
 | Aluminiumkaliumsulfat (pulv.) | 10 | 24 |
 | Aluminiumoxid / Wasserhaltiges | 10 | 83 |
 | Aluminiumsulfat | 10 | 49 |
 | Ambroxolhydrochlorid | 1 |
-| Ameisensäure 26 % | 10 | 36 |
-| Ameisensäure 98 % | 10 | 127 |
+| Ameisensäure 26 % | 10 | 25 |
+| Ameisensäure 98 % | 10 | 83 |
 | Ameisensäurelösung / Alkoholische | 10 | 16 |
 | Aminobenzoesäure / (4-Amino...) | 10 |
-| Ammoniakemulsion | 100 | 952 |
+| Ammoniakemulsion | 100 | 812 |
 | Ammoniak-Kampferemulsion | 100 | 1060 |
 | Ammoniak-Lösung 11 % | 100 | 94 |
 | Ammoniak-Lösung / Konzentrierte | 10 | 11 |
@@ -377,8 +377,8 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Anisi fructus | 10 | 28 |
 | Anisi fructus (pulv.) | 10 | 53 |
 | Anisi spiritus compositus | 10 | 17 |
-| Anisi spiritus (3 %o) *) | 10 | 10 |
-| Anisi stellati aetheroleum | 1 | 29 |
+| Anisi spiritus (3 %o) *) | 10 | 12 |
+| Anisi stellati aetheroleum | 1 | 32 |
 | Anisi stellati fructus | 10 | 48 |
 | Anserinae herba *) | 10 | 39 |
 | Anserinae tinctura (1 : 5 ) *) | 10 | 35 |
@@ -387,10 +387,10 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Aqua carminativa | 10 | 30 |
 | Aqua carminativa regia | 10 | 34 |
 | Arachidis oleum hydrogenatum | 10 | 44 |
-| Arachidis oleum raffinatum | 10 | 52 |
-| Arnicae flos | 10 | 142 |
+| Arachidis oleum raffinatum | 10 | 40 |
+| Arnicae flos | 10 | 185 |
 | Arnicae radix | 10 | 753 |
-| Arnicae tinctura | 10 | 40 |
+| Arnicae tinctura | 10 | 47 |
 | Aromatische Salbe | 10 | 90 |
 | Artemisiae herba *) | 10 | 23 |
 | Artemisiae radix *) | 10 | 91 |
@@ -401,12 +401,12 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Atropinsulfat | 0,1 | 144 |
 | Aurantii amari epicarpii et mesocarpii tinctura | 10 | 33 |
 | Aurantii amari epicarpium et mesocarpium | 10 | 30 |
-| Aurantii amari extractum fluidum | 10 | 124 |
+| Aurantii amari extractum fluidum | 10 | 83 |
 | Aurantii amari floris aetheroleum / siehe Neroli aetheroleum | 0,1 |
 | Aurantii amari floris aqua *) | 10 | 20 |
 | Aurantii amari flos | 10 | 174 |
 | Aurantii amari folium *) | 10 | 61 |
-| Aurantii amari pericarpii aetheroleum *) | 1 | 10 |
+| Aurantii amari pericarpii aetheroleum *) | 1 | 8 |
 | Aurantii amari sirupus | 10 | 27 |
 | Aurantii dulcis aetheroleum | 1 | 12 |
 | Avocado oleum *) | 10 | 77 |
@@ -416,21 +416,21 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Bariumsulfat | 100 | 139 |
 | Basilici herba *) | 10 | 37 |
 | Basunguent | 10 | 20 |
-| Belladonnae folii extractum siccum normatum | 1 | 201 |
-| Belladonnae folii tinctura normata | 10 | 280 |
+| Belladonnae folii extractum siccum normatum | 1 | 312 |
+| Belladonnae folii tinctura normata | 10 | 344 |
 | Belladonnae folium | 10 | 60 |
 | Belladonnae pulvis normatus | 10 |
 | Belladonnae radix | 10 | 68 |
 | Bellidis flos *) | 10 | 59 |
 | Bentonit | 10 | 310 |
 | Benzaldehyd *) | 10 |
-| Benzalkoniumchlorid | 0,1 | 12 |
+| Benzalkoniumchlorid | 0,1 | 17 |
 | Benzin | 100 | 168 |
 | Benzocain | 1 | 42 |
 | Benzoe tonkinensis | 1 | 16 |
-| Benzoesäure | 10 | 58 |
+| Benzoesäure | 10 | 67 |
 | Benzois tonkinensis tinctura | 10 | 61 |
-| Benzylalkohol | 1 | 22 |
+| Benzylalkohol | 1 | 16 |
 | Benzylbenzoat | 10 | 146 |
 | Benzylnicotinat *) | 1 | 219 |
 | Benzylpenicillin-Benzathin | 1 |
@@ -439,9 +439,9 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Benzylpenicillin-Procain | 1 |
 | Benzylsalicylat *) | 1 |
 | Berberidis radicis cortex *) | 10 | 51 |
-| Bergamottae aetheroleum *) | 1 | 103 |
+| Bergamottae aetheroleum *) | 1 | 90 |
 | Betacarotin | 0,1 |
-| Betainhydrochlorid | 1 | 49 |
+| Betainhydrochlorid | 1 | 54 |
 | Betamethasonvalerat | 0,01 |
 | Betamethason-V 1,22 % Cordes (R) RK | 1 | 85 |
 | Betulae folium | 10 | 22 |
@@ -463,7 +463,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Bufexamac | 1 | 244 |
 | Bursae pastoris herba *) | 10 | 22 |
 | Cacao oleum | 10 | 75 |
-| Cajeputi aetheroleum rectificatum *) | 1 | 44 |
+| Cajeputi aetheroleum rectificatum *) | 1 | 50 |
 | Calami aetheroleum *) | 1 | 382 |
 | Calami radix (decorticata) *) | 10 | 46 |
 | Calami rhizoma | 10 | 30 |
@@ -483,7 +483,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Calciumfluorid *) | 1 |
 | Calciumgluconat | 10 | 101 |
 | Calciumglycerophosphat | 10 | 264 |
-| Calciumhydrogenphosphat-Dihydrat | 10 | 42 |
+| Calciumhydrogenphosphat-Dihydrat | 10 | 53 |
 | Calciumhydroxid | 10 | 17 |
 | Calciumhydroxidlösung | 100 | 544 |
 | Calciumlactat-Pentahydrat | 10 | 44 |
@@ -514,7 +514,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Carrageen | 10 | 68 |
 | Carvi aetheroleum | 1 | 79 |
 | Carvi fructus | 10 | 22 |
-| Carvi fructus (pulv.) | 10 | 44 |
+| Carvi fructus (pulv.) | 10 | 49 |
 | Carvi spiritus (3 %o) *) | 10 | 13 |
 | Caryophylli floris aetheroleum | 1 | 29 |
 | Caryophylli flos | 10 | 49 |
@@ -580,20 +580,20 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Cinnamomi cortex | 10 | 69 |
 | Cinnamomi cortex (pulv.) | 10 | 68 |
 | Cinnamomi corticis tinctura | 10 | 42 |
-| Cinnamomi zeylanici corticis aetheroleum | 0,1 | 27 |
+| Cinnamomi zeylanici corticis aetheroleum | 0,1 | 24 |
 | Citri pericarpium *) | 10 | 30 |
 | Citronellae Spiritus (3 %o) *) | 10 | 10 |
-| Citronellae aetheroleum | 1 | 27 |
+| Citronellae aetheroleum | 1 | 24 |
 | Citronensäure-Monohydrat | 10 | 11 |
 | Clioquinol | 1 | 166 |
 | Clobetasol 0,5 % Cordes (R) RK | 1 | 96 |
 | Clotrimazol | 0,1 | 18 |
 | Clotrimazol 10 % Cordes (R) RK | 1 | 47 |
-| Cocainhydrochlorid | 0,1 | 364 |
+| Cocainhydrochlorid | 0,1 | 448 |
 | Coccionella *) | 10 | 438 |
 | Cochleariae herba *) | 10 | 95 |
 | Codein | 0,1 |
-| Codeinhydrochlorid-Dihydrat | 0,1 | 41 |
+| Codeinhydrochlorid-Dihydrat | 0,1 | 45 |
 | Codeinphosphat-Hemihydrat | 0,1 | 36 |
 | Coffein | 1 | 12 |
 | Coffeincitrat | 1 | 10 |
@@ -601,7 +601,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Coffein-Natriumbenzoat | 1 | 7 |
 | Coffein-Natriumsalicylat | 1 | 14 |
 | Colae extractum | 1 | 45 |
-| Colae extractum fluidum | 10 | 972 |
+| Colae extractum fluidum | 10 | 1282 |
 | Colae semen | 10 | 29 |
 | Colae semen (pulv.) | 10 | 35 |
 | Colae tinctura *) | 10 | 33 |
@@ -610,7 +610,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Colombo radix *) | 10 | 114 |
 | Colophonium | 100 | 371 |
 | Condurango cortex | 10 | 40 |
-| Condurango extractum fluidum | 10 | 566 |
+| Condurango extractum fluidum | 10 | 701 |
 | Condurango tinctura *) | 10 | 33 |
 | Convolvuli herba *) | 10 | 47 |
 | Cordes (R) Basis | 10 | 196 |
@@ -665,12 +665,12 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Dulcamarae stipes *) | 10 | 54 |
 | Ebuli radix *) | 10 | 31 |
 | Echinaceae angustifolii herba *) | 10 | 48 |
-| Einfache Salbe | 10 | 154 |
+| Einfache Salbe | 10 | 187 |
 | Eisen / Gepulvertes *) | 10 | 84 |
 | Eisenammoniumcitrat *) | 1 |
 | Eisenglycerophosphat *) | 1 | 13 |
 | Eisenlactat *) | 10 |
-| Eisenlösung / Aromatische | 100 | 508 |
+| Eisenlösung / Aromatische | 100 | 385 |
 | Eisenzucker | 10 | 53 |
 | Eisen(III)-chloridlösung | 10 | 16 |
 | Eisen(III)-chlorid-Hexahydrat | 10 | 26 |
@@ -687,7 +687,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Ephedrin-Hemihydrat | 0,1 |
 | Epinephrinhydrogentartrat | 0,01 | 24 |
 | Epinephrinhydrogentartrat-Lösung 0,1 % | 1 | 40 |
-| Equiseti herba | 10 | 16 |
+| Equiseti herba | 10 | 18 |
 | Ergocalciferol | 0,01 |
 | Ergometrinmaleat | 0,01 |
 | Ergotamintartrat | 0,01 |
@@ -737,10 +737,10 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Fagi pix | 10 | 23 |
 | Filipendulae ulmariae herba | 10 | 24 |
 | Flufenaminsäure *) | 1 |
-| Fluorescein-Natrium | 0,1 | 21 |
+| Fluorescein-Natrium | 0,1 | 24 |
 | Foeniculi amari fructus | 10 | 25 |
-| Foeniculi amari fructus aetheroleum | 1 | 62 |
-| Foeniculi amari fructus (pulv.) | 10 | 29 |
+| Foeniculi amari fructus aetheroleum | 1 | 53 |
+| Foeniculi amari fructus (pulv.) | 10 | 36 |
 | Foeniculi aqua | 10 | 22 |
 | Foeniculi sirupus *) | 10 | 21 |
 | Foeniculi spiritus (3 %o) *) | 10 | 12 |
@@ -749,7 +749,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Formaldehyd-Seifenlösung | 100 |
 | Fragariae folium *) | 10 | 27 |
 | Frangulae cortex | 10 | 23 |
-| Frangulae cortex (pulv.) | 10 | 33 |
+| Frangulae cortex (pulv.) | 10 | 40 |
 | Frangulae corticis extractum fluidum | 10 |
 | Frangulae corticis extractum siccum normatum | 1 |
 | Fructose | 10 | 22 |
@@ -760,8 +760,8 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Galactose | 10 |
 | Galangae radix *) | 10 | 46 |
 | Galeopsidis herba *) | 10 | 38 |
-| Galla | 10 | 76 |
-| Gallae tinctura | 10 | 41 |
+| Galla | 10 | 102 |
+| Gallae tinctura | 10 | 49 |
 | Gaultheriae aetheroleum *) | 1 | 242 |
 | Gel Cordes (R) | 10 | 204 |
 | Gelatine (pulv.) | 10 | 55 |
@@ -769,9 +769,9 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Gentamicin 1 % Cordes (R) RK | 1 | 48 |
 | Gentianae extractum | 1 |
 | Gentianae radix | 10 | 58 |
-| Gentianae radix (pulv.) | 10 | 77 |
+| Gentianae radix (pulv.) | 10 | 85 |
 | Gentianae tinctura | 10 | 37 |
-| Geranii aetheroleum *) | 1 | 170 |
+| Geranii aetheroleum *) | 1 | 152 |
 | Ginseng radix | 10 | 434 |
 | Gips / Gebrannter | 100 | 60 |
 | Glucose / Wasserfreie | 10 |
@@ -786,7 +786,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Glycerolmonostearat 40-55 | 10 | 123 |
 | Glyceroltrinitrat-Lösung | 1 |
 | Glycin | 1 |
-| Graminis flos *) | 100 | 146 |
+| Graminis flos *) | 100 | 167 |
 | Graminis rhizoma | 10 | 29 |
 | Griseofulvin | 1 |
 | Guaiaci lignum *) | 10 | 30 |
@@ -841,14 +841,14 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Inositol / myo-Inositol | 1 | 31 |
 | Iod | 1 | 23 |
 | Iodlösung / Wässerige | 10 | 12 |
-| Iodoform | 1 | 81 |
-| Iod-Iodatlösung | 10 | 34 |
+| Iodoform | 1 | 90 |
+| Iod-Iodatlösung | 10 | 574 |
 | Iod-Lösung / Ethanolhaltige | 10 | 20 |
 | Ipecacuanhae extractum fluidum normatum | 1 |
 | Ipecacuanhae pulvis normatus | 1 |
-| Ipecacuanhae radix | 1 | 47 |
+| Ipecacuanhae radix | 1 | 59 |
 | Ipecacuanhae sirupus *) | 10 | 60 |
-| Ipecacuanhae tinctura normata | 10 | 465 |
+| Ipecacuanhae tinctura normata | 10 | 512 |
 | Iridis radix (pulv.) *) | 10 | 98 |
 | Iridis radix *) | 10 | 96 |
 | Isoniazid | 1 | 155 |
@@ -876,7 +876,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Kaliumhydrogentartrat | 10 | 120 |
 | Kaliumhydroxid | 10 | 47 |
 | Kaliumhydroxydlösung 10 % | 100 | 95 |
-| Kaliumiodid | 1 | 24 |
+| Kaliumiodid | 1 | 27 |
 | Kaliummonohydrogenphosphat | 10 | 161 |
 | Kaliumnatriumtartrat - Tetrahydrat | 10 | 61 |
 | Kaliumnitrat | 10 | 74 |
@@ -890,11 +890,11 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Kalk / Gebrannter *) | 100 |
 | Kalkemulsion | 100 | 1228 |
 | Kieselerde / Gereinigte *) | 10 | 18 |
-| Kölnischwasser *) | 10 | 40 |
+| Kölnischwasser *) | 10 | 34 |
 | Kohlegranulat | 10 | 147 |
 | Kollodium | 10 | 91 |
 | Kollodium / Elastisches | 10 | 90 |
-| Kondurangowein | 100 | 748 |
+| Kondurangowein | 100 | 899 |
 | Kühlsalbe | 10 | 53 |
 | Kupferacetat *) | 1 |
 | Kupferoxid *) | 1 |
@@ -945,7 +945,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Lupuli flos | 10 | 56 |
 | Lupuli glandula *) | 1 | 32 |
 | Lycopodium | 10 | 89 |
-| Macrogol 400 | 10 | 59 |
+| Macrogol 400 | 10 | 52 |
 | Macrogol 1500 | 10 | 30 |
 | Macrogol 4000 | 10 | 30 |
 | Macrogolsalbe | 10 | 57 |
@@ -974,12 +974,12 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Mannae sirupus *) | 10 | 23 |
 | Mannitol | 10 | 31 |
 | Marrubii herba | 10 | 40 |
-| Masticis solutio composita | 10 | 526 |
+| Masticis solutio composita | 10 | 589 |
 | Mastix | 1 | 58 |
 | Mate folium *) | 10 | 26 |
 | Matricariae aetheroleum | 0,1 | 82 |
 | Matricariae aqua *) | 10 | 36 |
-| Matricariae extractum fluidum | 10 | 408 |
+| Matricariae extractum fluidum | 10 | 449 |
 | Matricariae flos | 10 | 26 |
 | Matricariae tinctura | 10 | 30 |
 | Maydis amylum | 10 | 13 |
@@ -990,10 +990,10 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Melissae spiritus compositus | 10 | 12 |
 | Menadion | 0,1 |
 | Menthae crispae folium *) | 10 | 49 |
-| Menthae piperitae aetheroleum | 1 | 46 |
+| Menthae piperitae aetheroleum | 1 | 36 |
 | Menthae piperitae aqua | 10 | 22 |
 | Menthae piperitae folium | 10 | 34 |
-| Menthae piperitae spiritus | 10 | 58 |
+| Menthae piperitae spiritus | 10 | 47 |
 | Menthae piperitae tinctura *) | 10 | 33 |
 | Menthol | 1 | 22 |
 | Menthol / Racemisches | 1 | 15 |
@@ -1025,10 +1025,10 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Monobromcampher *) | 1 |
 | Morphinhydrochlorid | 0,1 | 46 |
 | Myristicae arillus *) | 1 | 11 |
-| Myristicae fragantis aetheroleum | 1 | 116 |
+| Myristicae fragantis aetheroleum | 1 | 91 |
 | Myristicae semen *) | 1 | 6 |
 | Myrrha | 10 | 35 |
-| Myrrhae tinctura | 10 | 64 |
+| Myrrhae tinctura | 10 | 72 |
 | Myrtilli folium *) | 10 | 34 |
 | Myrtilli fructus siccus | 10 | 74 |
 | Naphazolinhydrochlorid | 0,1 | 29 |
@@ -1041,7 +1041,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Natriumbenzoat | 10 | 13 |
 | Natriumbromid | 10 | 95 |
 | Natriumcarbonat-Decahydrat | 10 | 35 |
-| Natriumcarbonat-Monohydrat | 10 | 68 |
+| Natriumcarbonat-Monohydrat | 10 | 57 |
 | Natriumcetylstearylsulfat | 10 |
 | Natriumchlorid | 10 | 3 |
 | Natriumcitrat | 10 | 29 |
@@ -1053,12 +1053,12 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Natriumglycerophosphat / Wasserhaltiges | 1 | 25 |
 | Natriumglycerophosphat-Lösung 50 % *) | 1 | 13 |
 | Natriumglycocholat *) | 1 |
-| Natriumhydrogencarbonat | 100 | 32 |
+| Natriumhydrogencarbonat | 100 | 36 |
 | Natriumhydrogensulfit / Getrocknetes | 10 | 7 |
 | Natriumhydroxid | 10 | 12 |
 | Natriumhydroxydlösung 30 % | 10 | 8 |
 | Natriumhydroxydlösung 7 % | 100 | 58 |
-| Natriumiodid | 1 | 28 |
+| Natriumiodid | 1 | 45 |
 | Natriummetabisulfit | 10 |
 | Natriummonohydrogenphosphat / Wasserfreies | 10 |
 | Natriummonohydrogenphosphat-Dodecahydrat | 10 | 25 |
@@ -1067,7 +1067,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Natriumsalicylat | 10 | 152 |
 | Natriumsilicat *) | 1 |
 | Natriumsulfat / Wasserfreies | 10 | 16 |
-| Natriumsulfat-Decahydrat | 10 | 14 |
+| Natriumsulfat-Decahydrat | 10 | 17 |
 | Natriumsulfid *) | 10 | 35 |
 | Natriumsulfit-Heptahydrat | 10 |
 | Natriumtetraborat | 10 | 40 |
@@ -1091,12 +1091,12 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Olivae oleum raffinatum | 10 |
 | Olivae oleum virginum | 10 | 46 |
 | Ononidis radix | 10 | 24 |
-| Opii tinctura normata | 10 | 648 |
+| Opii tinctura normata | 10 | 716 |
 | Opodeldok | 100 | 367 |
 | Opodeldok / Flüssiger *) | 10 | 28 |
 | Origani cretici aetheroleum *) | 1 |
 | Origani herba | 10 | 24 |
-| Orthosiphonis folium | 10 | 28 |
+| Orthosiphonis folium | 10 | 33 |
 | Oryzae amylum | 10 | 30 |
 | Oxedrintartrat | 1 |
 | Oxymetazolinhydrochlorid | 0,01 |
@@ -1119,12 +1119,12 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Pepsinwein *) | 100 | 295 |
 | Permethrin 25% RK Infectopharm (R) | 1 | 199 |
 | Pethidinhydrochlorid | 0,1 |
-| Petrolether *) | 10 | 58 |
+| Petrolether *) | 10 | 109 |
 | Petroselini aetheroleum *) | 1 |
 | Petroselini fructus *) | 10 | 23 |
 | Petroselini radix *) | 10 | 41 |
 | Phaseoli fructus sine seminibus *) | 10 | 23 |
-| Phenazon | 1 | 17 |
+| Phenazon | 1 | 23 |
 | Phenazonsalicylat | 1 |
 | Phenazon-Coffeincitrat | 1 | 29 |
 | Pheniraminmaleat | 1 |
@@ -1155,15 +1155,15 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Pimpinellae tinctura *) | 10 | 39 |
 | Pinaceae pix | 10 |
 | Pini abietis aetheroleum *) | 1 | 89 |
-| Pini pumilionis aetheroleum | 1 | 48 |
+| Pini pumilionis aetheroleum | 1 | 43 |
 | Pini resina *) | 10 | 113 |
-| Pini silvestris aetheroleum | 1 | 40 |
-| Pini turiones *) | 10 | 33 |
+| Pini silvestris aetheroleum | 1 | 29 |
+| Pini turiones *) | 10 | 37 |
 | Piperis albi fructus *) | 10 | 51 |
 | Piperis nigri fructus | 10 | 39 |
 | Piperis nigri fructus (pulv.) | 10 | 40 |
 | Piroxicam | 0,1 |
-| Plantaginis extractum fluidum *) | 10 | 100 |
+| Plantaginis extractum fluidum *) | 10 | 84 |
 | Plantaginis lanceolatae folium | 10 | 24 |
 | Plantaginis ovatae semen | 10 | 31 |
 | Plantaginis ovatae seminis tegumentum | 10 | 33 |
@@ -1195,7 +1195,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Propylgallat | 0,1 |
 | Propylthiouracil | 1 |
 | Propyl-4-hydroxybenzoat | 1 | 11 |
-| Propyphenazon (gran.) | 1 | 15 |
+| Propyphenazon (gran.) | 1 | 20 |
 | Propyphenazon (pulv.) | 1 | 22 |
 | Proxyphyllin | 1 |
 | Pruni spinosae flos *) | 10 | 45 |
@@ -1216,14 +1216,14 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Ratanhiae radix | 10 | 33 |
 | Ratanhiae tinctura | 10 | 34 |
 | Reserpin | 0,01 |
-| Resorcin | 1 | 19 |
+| Resorcin | 1 | 22 |
 | Rhamni catharticae fructus *) | 10 |
 | Rhamni purshianae cortex | 10 | 68 |
 | Rhamni purshianae extractum fluidum *) | 10 |
 | Rhamni purshianae extractum *) | 1 |
-| Rhei extractum | 1 | 154 |
+| Rhei extractum | 1 | 219 |
 | Rhei radix | 10 | 33 |
-| Rhei radix (pulv.) | 10 | 54 |
+| Rhei radix (pulv.) | 10 | 60 |
 | Rhei tinctura aquosa *) | 10 | 28 |
 | Rhei tinctura vinosa *) | 10 | 45 |
 | Rhois aromaticae tinctura *) | 10 | 38 |
@@ -1231,7 +1231,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Ricini oleum hydrogenatum | 10 |
 | Ricini oleum virginum | 10 | 23 |
 | Rifamycin-Natrium | 1 |
-| Ringelblumensalbe *) | 10 | 74 |
+| Ringelblumensalbe *) | 10 | 88 |
 | Rizinusölemulsion *) | 100 |
 | Rosae aqua *) | 10 | 20 |
 | Rosae arteficiale aetheroleum *) | 1 | 32 |
@@ -1241,7 +1241,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Rosmarini folium | 10 | 22 |
 | Rosmarini spiritus *) | 10 | 11 |
 | Rosmarinsalbe *) | 10 | 212 |
-| Rubi Idaei folium *) | 10 | 22 |
+| Rubi Idaei folium *) | 10 | 24 |
 | Rubi Idaei sirupus *) | 10 | 17 |
 | Rubi fruticosi folium *) | 10 | 22 |
 | Rusci tinctura aetherea *) | 10 | 53 |
@@ -1253,15 +1253,15 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Saccharose | 10 | 7 |
 | Salicis cortex | 10 | 34 |
 | Salicis cortex (pulv.) | 10 | 24 |
-| Salicylsäure | 10 | 42 |
+| Salicylsäure | 10 | 48 |
 | Salicylsäureamid | 10 | 285 |
 | Salicylsäurephenylester | 1 | 26 |
 | Salicylsäure-Kollodium *) | 10 | 91 |
 | Salicylspiritus 1 % *) | 100 | 100 |
 | Salicyl-Zinkpaste | 10 | 30 |
 | Salpetersäure | 100 | 277 |
-| Salviae aetheroleum *) | 1 | 112 |
-| Salviae extractum fluidum *) | 10 | 275 |
+| Salviae aetheroleum *) | 1 | 74 |
+| Salviae extractum fluidum *) | 10 | 314 |
 | Salviae officinalis folium | 10 | 18 |
 | Salviae tinctura | 10 | 30 |
 | Salzsäure 10 % | 10 | 6 |
@@ -1282,8 +1282,8 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Schwefelkalklösung | 100 | 213 |
 | Schwefelsäure | 100 | 243 |
 | Schwefelsäure 9 % | 100 | 54 |
-| Schwefelsalbe / Zusammengesetzte | 10 | 66 |
-| Schweineschmalz | 10 | 152 |
+| Schwefelsalbe / Zusammengesetzte | 10 | 75 |
+| Schweineschmalz | 10 | 189 |
 | Scolopendrii herba *) | 10 | 77 |
 | Scopolaminhydrobromid | 0,01 | 66 |
 | Sebexol Basic Rezepturgrundlage | 10 | 57 |
@@ -1299,7 +1299,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Sennae fructus acutifoliae | 10 | 27 |
 | Sennae fructus angustifoliae | 10 | 26 |
 | Serpylli herba | 10 | 39 |
-| Serpylli herba (pulv.) | 10 | 48 |
+| Serpylli herba (pulv.) | 10 | 57 |
 | Sesami oleum raffinatum | 10 | 30 |
 | Silber / Kolloidales Silber zum äußerlichen Gebrauch | 0,1 | 66 |
 | Silberacetat | 0,1 |
@@ -1329,11 +1329,11 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Species cholagogae | 10 | 33 |
 | Species diureticae | 10 | 32 |
 | Species laxantes | 10 | 40 |
-| Species laxantes St. Germain *) | 10 | 47 |
+| Species laxantes St. Germain *) | 10 | 51 |
 | Species majales | 10 | 32 |
 | Species pectorales | 10 | 41 |
 | Species sedativae | 10 | 50 |
-| Species urologicae | 10 | 28 |
+| Species urologicae | 10 | 31 |
 | Spicae aetheroleum *) | 1 | 88 |
 | Stearinsäure | 10 | 26 |
 | Stearylalkohol | 1 | 5 |
@@ -1346,7 +1346,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Strophanthin (k-Strophanthin) | 0,01 |
 | Süßwein (roter) | 100 |
 | Süßwein (weißer) | 100 | 100 |
-| Süßwein / Südlicher | 100 | 222 |
+| Süßwein / Südlicher | 100 | 263 |
 | Sulfadiazin | 1 | 90 |
 | Sulfadiazin-Natrium | 1 |
 | Sulfadimidin | 1 | 14 |
@@ -1384,28 +1384,28 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Theophyllin-Monohydrat | 1 |
 | Thiaminchloridhydrochlorid | 1 | 27 |
 | Thymi aetheroleum | 1 | 99 |
-| Thymi extractum fluidum | 10 | 83 |
+| Thymi extractum fluidum | 10 | 46 |
 | Thymi herba | 10 | 24 |
-| Thymi sirupus | 10 | 33 |
-| Thymi sirupus compositus | 10 | 35 |
+| Thymi sirupus | 10 | 26 |
+| Thymi sirupus compositus | 10 | 27 |
 | Thymol | 1 | 47 |
 | Tiliae flos | 10 | 45 |
 | Tinctura amara | 10 | 38 |
 | Tinctura aromatica | 10 | 40 |
 | Tinctura carminativa *) | 10 | 102 |
 | Titandioxid | 10 | 116 |
-| Tocopherolacetat / (alpha-Tocoph....) | 1 | 59 |
+| Tocopherolacetat / (alpha-Tocoph....) | 1 | 69 |
 | Tolazolinhydrochlorid | 1 |
 | Tolbutamid | 1 |
 | Ton / Roter *) | 10 | 20 |
-| Ton / Weißer | 10 | 22 |
+| Ton / Weißer | 10 | 25 |
 | Tormentillae rhizoma | 10 | 46 |
 | Tormentillae tinctura | 10 | 37 |
-| Tosylchloramid-Natrium | 10 | 265 |
-| Tragant (pulv.) | 1 | 33 |
+| Tosylchloramid-Natrium | 10 | 442 |
+| Tragant (pulv.) | 1 | 38 |
 | Triamcinolonacetonid | 0,01 |
 | Tricalciumphosphat | 10 | 43 |
-| Trichloressigsäure | 1 | 38 |
+| Trichloressigsäure | 1 | 42 |
 | Triglyceride / Mittelkettige | 10 | 80 |
 | Trigonella foenugraeci semen | 10 | 21 |
 | Trigonella foenugraeci semen (pulv.) | 10 | 24 |
@@ -1413,7 +1413,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Tritici aestivi oleum raffinatum | 10 |
 | Tritici aestivi oleum virginale | 10 |
 | Tritici amylum | 10 | 29 |
-| Tritici furfur *) | 100 | 109 |
+| Tritici furfur *) | 100 | 126 |
 | Trolamin | 10 | 34 |
 | Trometamol | 1 | 120 |
 | Tubocurarinchlorid | 0,001 |
@@ -1428,7 +1428,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Urticae herba *) | 10 |
 | Urticae radix *) | 10 | 23 |
 | Urticae tinctura (1 : 5) *) | 10 | 30 |
-| Uvae ursi folium | 10 | 31 |
+| Uvae ursi folium | 10 | 36 |
 | Uvae ursi folium (pulv.) | 10 | 43 |
 | Valerianae aetheroleum *) | 1 |
 | Valerianae extractum fluidum *) | 10 | 976 |
@@ -1440,9 +1440,9 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Vanillae fructus *) | 1 | 49 |
 | Vanillae tinctura *) | 10 | 134 |
 | Vanillin | 1 | 26 |
-| Vaselin / Gelbes | 10 | 13 |
+| Vaselin / Gelbes | 10 | 12 |
 | Vaselin / Weißes | 10 | 11 |
-| Verbasci flos | 10 | 69 |
+| Verbasci flos | 10 | 78 |
 | Verbenae herba | 10 | 22 |
 | Veronicae herba *) | 10 | 25 |
 | Viburni prunifolii cortex *) | 10 | 80 |
@@ -1451,7 +1451,7 @@ Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Vers
 | Vini gallici spiritus 60 % *) | 10 | 11 |
 | Violae herba cum floris | 10 | 24 |
 | Violae odoratae flos *) | 10 |
-| Violae odoratae herba *) | 10 | 70 |
+| Violae odoratae herba *) | 10 | 78 |
 | Violae odoratae radix *) | 10 | 124 |
 | Visci albi tinctura *) | 10 | 30 |
 | Visci herba *) | 10 | 18 |
