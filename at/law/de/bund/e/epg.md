@@ -366,7 +366,7 @@ Müsste der Exekutionstitel im Ausland erwirkt oder müssten die angeführten Ex
 (4) Im Fall des Abs. 2 ist für den Unterhaltsanspruch nach § 21 Abs. 1 nicht ausschlaggebend, welcher eingetragene Partner die Nichtigkeitsklage erhoben hat.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40112744","since":"2010-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40118903","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **7. Abschnitt**
 **Sinngemäß anwendbares Bundesrecht**
@@ -378,7 +378,7 @@ Müsste der Exekutionstitel im Ausland erwirkt oder müssten die angeführten Ex
 - 5. § 26 Gerichtsorganisationsgesetz, RGBl. Nr. 217/1896;
 - 6. § 6a GmbH-Gesetz, RGBl. Nr. 58/1906;
 - 7. §§ 3, 10, 14, 15 Kleingartengesetz, BGBl. Nr. 6/1959;
-- 8. §§ 28, 32, 56 Konkursordnung, RGBl. Nr. 337/1914;
+- 8. §§ 28, 32, 56 Insolvenzordnung, RGBl. Nr. 337/1914;
 - 9. § 25a Konsumentenschutzgesetz, BGBl. Nr. 140/1979;
 - 10. §§ 12, 14, 46 Mietrechtsgesetz, BGBl. Nr. 520/1981;
 - 11. § 1 Notariatsaktsgesetz, RGBl. Nr. 76/1871;
