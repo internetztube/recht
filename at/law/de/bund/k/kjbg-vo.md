@@ -73,11 +73,16 @@ in einem Maße ausgesetzt sind, daß Eignungsuntersuchungen und Folgeuntersuchun
 - 3. Arbeiten mit explosionsgefährlichen Arbeitsstoffen; erlaubt ist die Bereitstellung für Verkauf, Transport und Verwendung pyrotechnischer Gegenstände der Klassen I und II gemäß §§ 2 bis 4 des Pyrotechnikgesetzes, BGBl. Nr. 282/1974.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12115115","since":"1999-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40119740","since":"2010-07-09","amended_by":"BGBl. II Nr. 221/2010"} -->
 
 **Arbeiten unter physikalischen Einwirkungen**
-§4. (1) Verboten sind Arbeiten unter Einwirkung von für Jugendliche gesundheitsgefährlichen Vibrationen und gesundheitsgefährlichen nichtionisierenden Strahlen, die durch Arbeitsvorgänge entstehen; erlaubt nach 18 Monaten Ausbildung, unter Aufsicht.
-(2) Verboten sind Arbeiten in Strahlenbereichen ionisierender Strahlung im Sinne des §2 lit.a und g des Strahlenschutzgesetzes, BGBl. Nr.227/1969.
+§ 4. (1) Für Jugendliche verboten sind Arbeiten, bei denen der Auslösegrenzwert für Vibrationen bei beruflicher Exposition gemäß § 4 der Verordnung über den Schutz der Arbeitnehmer/innen vor der Gefährdung durch Lärm und Vibrationen (VOLV), BGBl. II Nr. 22/2006, zuletzt geändert durch BGBl. II Nr. 302/2009, überschritten wird.
+(2) Verboten sind Arbeiten
+- 1. unter Einwirkung von elektromagnetischen Feldern im Frequenzbereich von 0 Hz bis 300 GHz in Bereichen, in denen die Referenzwerte (Auslösewerte) für berufliche Exposition nach dem Stand der Technik überschritten sind;
+- 2. mit Lasereinrichtungen der Klassen 3R, 3B und 4;
+- 3. unter Verwendung von Lampen der Risikogruppe 3 oder Leuchten (Gehäuse) mit vergleichbarem Risiko im Hinblick auf künstliche inkohärente optische Strahlung.
+(3) Abs. 2 gilt nicht für Jugendliche nach 18 Monaten Ausbildung und bei Durchführung der Arbeiten unter Aufsicht.
+(4) Verboten sind Arbeiten in Strahlenbereichen ionisierender Strahlung im Sinn des Strahlenschutzgesetzes, BGBl. Nr. 227/1969 in der geltenden Fassung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12115116","since":"1999-01-01"} -->
