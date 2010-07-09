@@ -82,11 +82,12 @@ language_status: "official"
 § 9. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40094450","since":"2008-01-10","amended_by":"BGBl. II Nr. 5/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40121474","since":"2010-07-09","amended_by":"BGBl. II Nr. 220/2010"} -->
 
 **In-Kraft-Treten und Übergangsbestimmung**
-§10. (1) Diese Verordnung tritt mit 1.Jänner 2005, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
-(2) §6 Abs.1 und 2 in der Fassung des BGBl.II Nr.5/2008 tritt mit 1.Jänner 2008 in Kraft.
+§ 10. (1) Diese Verordnung tritt mit 1. Jänner 2005, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
+(2) § 6 Abs. 1 und 2 in der Fassung des BGBl. II Nr. 5/2008 tritt mit 1. Jänner 2008 in Kraft.
+(3) § 3 Abs. 3 in der Fassung des BGBl. II Nr. 220/2010 tritt mit 1. August 2010 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40059964","since":"2005-01-01"} -->
