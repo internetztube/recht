@@ -88,15 +88,14 @@ language_status: "official"
 - 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40075183","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40119777","since":"2010-07-09","amended_by":"BGBl. II Nr. 221/2010"} -->
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
 - 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der Verordnung über Grenzwerte für Arbeitsstoffe und krebserzeugende Arbeitsstoffe,
 - 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 40 Abs. 4 ASchG,
-- 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen:
-a tief hw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen) a tief w,8h
-= 0,5 m/s2) überschreiten.
+- 3. Vibrationen, die einen Auslösewert (Hand-Arm-Vibrationen:ahw,8h = 2,5 m/s2 und Ganzkörper-Vibrationen) aw,8h = 0,5 m/s2) überschreiten,
+- 4. inkohärente künstliche optische Strahlung oder kohärente optische Strahlung (LASER), durch die Expositionsgrenzwerte nach § 3 der Verordnung optische Strahlung – VOPST, BGBl. II Nr. 221/2010 überschritten werden.
 (2) Im Falle des Abs. 1 Z 1 und 2 gilt § 2 Abs. 2 sinngemäß.
 (3) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen
 - 1. die regelmäßig Nachtarbeit leisten oder
@@ -130,14 +129,14 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (2) Dies gilt nicht für Tätigkeiten unter Einwirkungen gemäß § 2 Abs. 1.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40075184","since":"2006-01-26","amended_by":"BGBl. II Nr. 22/2006"} -->
+<!-- {"label":"§ 8","id":"NOR40119778","since":"2010-07-09","amended_by":"BGBl. II Nr. 221/2010"} -->
 
 **Information der Arbeitnehmer/innen**
 § 8. (1) Arbeitgeber/innen sind verpflichtet, jeden Arbeitnehmer/jede Arbeitnehmerin vor Aufnahme der Beschäftigung mit einer Tätigkeit, für die diese Verordnung Untersuchungen vorsieht, zu informieren,
 - 1. daß vor Aufnahme der Tätigkeit sowie bei Fortdauer der Tätigkeit Gesundheitsuntersuchungen auf Kosten des Arbeitgebers/der Arbeitgeberin durchgeführt werden müssen, damit eine Beschäftigung erfolgen kann,
 - 2. ob es sich um sonstige besondere Untersuchungen handelt, denen sich Arbeitnehmer/innen auf eigenen Wunsch unterziehen können, und
 - 3. über die Zeitabstände der Folgeuntersuchungen bzw. der wiederkehrenden Untersuchungen.
-(2) Wenn bei einer Untersuchung gemäß § 4 Abs. 3 oder gemäß § 5 Abs. 1 Z 3 bei einem/einer Arbeitnehmer/in eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeber/innen, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmer/innen verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
+(2) Wenn bei einer Untersuchung gemäß § 4 Abs. 3 oder gemäß § 5 Abs. 1 Z 3 und 4 bei einem/einer Arbeitnehmer/in eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeber/innen, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmer/innen verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40090967","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
@@ -172,154 +171,63 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (11) Der Titel der Verordnung und die § 2 Abs. 1 und 2, § 3 Abs. 1 Z 2, § 3b samt Überschrift, § 6 Abs. 6 und 7, § 6a samt Überschrift, § 7 Abs. 1, § 9, Anlage 1 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 224/2007 treten sechs Monate nach dem der Kundmachung folgenden Monatsersten in Kraft. Abs. 10 bleibt unberührt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40090969","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
+<!-- {"label":"Anl. 1","id":"NOR40119779","since":"2010-07-09","amended_by":"BGBl. II Nr. 221/2010"} -->
 
 **Anlage 1**
 **Zeitabstände der ärztlichen Untersuchungen**
 **(ausgenommen Verkürzungen nach Anlage 2)**
-Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
-Zeitabstände
-(ausgenommen Verkürzungen
-Anlage 2)
-____________________________________________________________________
-1.1. Blei, seine Legierungen oder 3 Monate
-Verbindungen Rostschutzarbeiten *1):
-4 Wochen
-Spritzlackierarbeiten:
-6 Monate
-____________________________________________________________________
-1.2. Bleitetraethyl oder 6 Monate
-Bleitetramethyl
-____________________________________________________________________
-2. Quecksilber oder seine 6 Monate
-anorganischen Verbindungen
-____________________________________________________________________
-3. Arsen oder seine Verbindungen 1 Jahr
-____________________________________________________________________
-4. Mangan oder seine Verbindungen 6 Monate
-____________________________________________________________________
-5. Cadmium oder seine Verbindungen 1 Jahr
-____________________________________________________________________
-6. Chrom-VI-Verbindungen 1 Jahr
-____________________________________________________________________
-7. Cobalt oder seine Verbindungen 1 Jahr
-____________________________________________________________________
-8. Nickel oder seine Verbindungen 1 Jahr
-____________________________________________________________________
-9. Aluminiumstaub oder 1 Jahr
-aluminiumhältiger Schweißrauch
-____________________________________________________________________
-10. Quarz- oder asbesthaltiger Staub 2 Jahre
-oder Hartmetallstaub für die
-Röntgenuntersuchung:
-4 Jahre
-____________________________________________________________________
-11. Schweißrauch 2 Jahre
-____________________________________________________________________
-12. Fluor oder seine anorganischen 1 Jahr
-Verbindungen für die
-Röntgenuntersuchung:
-3 Jahre
-____________________________________________________________________
-13. Rohparaffin, Teer, Teeröle, 2 Jahre
-Anthracen, Pech oder Ruß *2)
-____________________________________________________________________
-14. Benzol 3 Monate
-für die Blutuntersuchung:
-1 Jahr, für
-hochexponierte Personen:
-6 Monate
-____________________________________________________________________
-15. Toluol 6 Monate
-für die Blutuntersuchung:
-1 Jahr
-____________________________________________________________________
-16. Xylole 6 Monate
-____________________________________________________________________
-17. Trichlormethan (Chloroform), 6 Monate
-Trichlorethen (Trichlorethylen),
-Tetrachlormethan
-(Tetrachlorkohlenstoff),
-Tetrachlorethan, Tetrachlorethen
-(Perchlorethylen) oder
-Chlorbenzole
-____________________________________________________________________
-18. Kohlenstoffdisulfid 6 Monate
-(Schwefelkohlenstoff) für die Ergometrie:
-1 Jahr
-____________________________________________________________________
-19. Dimethylformamid 6 Monate
-____________________________________________________________________
-20. Ethylenglykoldinitrat 1 Jahr
-(Nitroglykol) oder
-Glyzerintrinitrat
-(Nitroglyzerin)
-____________________________________________________________________
-21. Aromatische Nitro- und 6 Monate
-Aminoverbindungen
-____________________________________________________________________
-22. Phosphorsäureester 6 Monate oder
-am Ende der Saison *3)
-____________________________________________________________________
-23. Rohbaumwoll-, Rohhanf- oder 1 Jahr
-Rohflachsstaub
-____________________________________________________________________
-24. Isocyanate 1 Jahr
-____________________________________________________________________
-25. Gasrettungsdienste, Grubenwehren 1 Jahr
-sowie deren ortskundige
-Führer/innen, Tragen schwerer
-Atemschutzgeräte (mehr als 5 kg)
-____________________________________________________________________
-26. Den Organismus besonders 2 Jahre
-belastende Hitze
-____________________________________________________________________
-27. Herabgesetzte 2 Jahre
-Sauerstoffkonzentration (unter
-17 Vol%, nicht unter 15 Vol%)
-____________________________________________________________________
-28. Arbeitnehmer/innen unter 21 Jahren 1 Jahr
-unter Tage im Bergbau
-____________________________________________________________________
-Teil II: Untersuchungen bei Lärmeinwirkung (§ 4)
-Zeitabstände
-(ausgenommen Verkürzungen
-Anlage 2)
-____________________________________________________________________
-Lärm 5 Jahre
-____________________________________________________________________
-Teil III: Sonstige besondere Untersuchungen (§ 5)
-Zeitabstände
-(ausgenommen Verkürzungen
-Anlage 2)
-____________________________________________________________________
-1. Krebserzeugende Arbeitsstoffe 5 Jahre
-____________________________________________________________________
-2. Biologische Arbeitsstoffe der 1 Jahr
-Gruppen 2, 3 oder 4
-____________________________________________________________________
-3. Vibrationen (Hand-Arm-Vibrationen 4 Jahre
-oder Ganzkörpervibrationen)
-____________________________________________________________________
-4. Nachtarbeit 2 Jahre,
-für Arbeitnehmer/innen
-nach Vollendung des
-50. Lebensjahres oder
-nach 10 Jahren als
-Nachtarbeitnehmer/in
-1 Jahr
-____________________________________________________________________
-____________________________________________________________________
-*1) Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
-*2) Ruß mit hohem Anteil an polyzyklischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass eine Gesundheitsgefährdung bestehen könnte. *3) Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 6 Monate dauern.
+**Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)**
+| Zeitabstände (ausgenommen Verkürzungen Anlage 2) |
+| 1.1. | Blei, seine Legierungen oder Verbindungen | 3 Monate Rostschutzarbeiten 1: 4 Wochen Spritzlackierarbeiten: 6 Monate |
+| 1.2. | Bleitetraethyl oder Bleitetramethyl | 6 Monate |
+| 2. | Quecksilber oder seine anorganischen Verbindungen | 6 Monate |
+| 3. | Arsen oder seine Verbindungen | 1 Jahr |
+| 4. | Mangan oder seine Verbindungen | 6 Monate |
+| 5. | Cadmium oder seine Verbindungen | 1 Jahr |
+| 6. | Chrom-VI-Verbindungen | 1 Jahr |
+| 7. | Cobalt oder seine Verbindungen | 1 Jahr |
+| 8. | Nickel oder seine Verbindungen | 1 Jahr |
+| 9. | Aluminiumstaub oder aluminiumhältiger Schweißrauch | 1 Jahr |
+| 10. | Quarz- oder asbesthaltiger Staub oder Hartmetallstaub | 2 Jahre für die Röntgenuntersuchung: 4 Jahre |
+| 11. | Schweißrauch | 2 Jahre |
+| 12. | Fluor oder seine anorganischen Verbindungen | 1 Jahr für die Röntgenuntersuchung: 3 Jahre |
+| 13. | Rohparaffin, Teer, Teeröle, Anthracen, Pech oder Ruß2 | 2 Jahre |
+| 14. | Benzol | 3 Monate für die Blutuntersuchung: 1 Jahr, für hochexponierte Personen: 6 Monate |
+| 15. | Toluol | 6 Monate für die Blutuntersuchung: 1 Jahr |
+| 16. | Xylole | 6 Monate |
+| 17. | Trichlormethan (Chloroform), Trichlorethen (Trichlorethylen), Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan, Tetrachlorethen (Perchlorethylen) oder Chlorbenzole | 6 Monate |
+| 18. | Kohlenstoffdisulfid (Schwefelkohlenstoff) | 6 Monate für die Ergometrie: 1 Jahr |
+| 19. | Dimethylformamid | 6 Monate |
+| 20. | Ethylenglykoldinitrat (Nitroglykol) oder Glyzerintrinitrat (Nitroglyzerin) | 1 Jahr |
+| 21. | Aromatische Nitro- und Aminoverbindungen | 6 Monate |
+| 22. | Phosphorsäureester | 6 Monate oder am Ende der Saison3 |
+| 23. | Rohbaumwoll-, Rohhanf- oder Rohflachsstaub | 1 Jahr |
+| 24. | Isocyanate | 1 Jahr |
+| 25. | Gasrettungsdienste, Grubenwehren sowie deren ortskundige Führer/innen, Tragen schwerer Atemschutzgeräte (mehr als 5 kg) | 1 Jahr |
+| 26. | Den Organismus besonders belastende Hitze | 2 Jahre |
+| 27. | Herabgesetzte Sauerstoffkonzentration (unter 17 Vol%, nicht unter 15 Vol%) | 2 Jahre |
+| 28. | Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau | 1 Jahr |
+1 Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
+2 Ruß mit hohem Anteil an polyzyklischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass eine Gesundheitsgefährdung bestehen könnte.
+3 Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 6 Monate dauern.
+**Teil II: Untersuchungen bei Lärmeinwirkung (§ 4)**
+| Zeitabstände (ausgenommen Verkürzungen Anlage 2) |
+| Lärm | 5 Jahre |
+**Teil III: Sonstige besondere Untersuchungen (§ 5)**
+| Zeitabstände (ausgenommen Verkürzungen Anlage 2) |
+| 1. | Krebserzeugende Arbeitsstoffe | 5 Jahre |
+| 2. | Biologische Arbeitsstoffe der Gruppen 2, 3 oder 4 | 1 Jahr |
+| 3. | Vibrationen (Hand-Arm-Vibrationen oder Ganzkörpervibrationen) | 4 Jahre |
+| 4. | Nachtarbeit | 2 Jahre, für Arbeitnehmer/innen nach Vollendung des 50. Lebensjahres oder nach 10 Jahren als Nachtarbeitnehmer/in 1 Jahr |
+| 5. | Künstliche optische Strahlung | 2 Jahre |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40090970","since":"2008-03-01","amended_by":"BGBl. II Nr. 224/2007"} -->
+<!-- {"label":"Anl. 2","id":"NOR40121834","since":"2010-07-09","amended_by":"BGBl. II Nr. 221/2010"} -->
 
 **Anlage 2**
-**Richtlinien zur Durchführung der ärztlichen Untersuchungen**
-**Inhaltsverzeichnis**
-**Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)**
+Richtlinien zur Durchführung der ärztlichen Untersuchungen
+Inhaltsverzeichnis
+Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
 - 1. Blei, seine Legierungen oder Verbindungen, Bleitetraethyl oder Bleitetramethyl
 - 2. Quecksilber oder seine anorganischen Verbindungen
 - 3. Arsen oder seine Verbindungen
@@ -348,16 +256,17 @@ ____________________________________________________________________
 - 26. Hitze
 - 27. Herabgesetzte Sauerstoffkonzentration
 - 28. Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau
-**Teil II: Untersuchungen bei Lärmeinwirkung (§ 4)**
+Teil II: Untersuchungen bei Lärmeinwirkung (§ 4)
 - 1. Eignungsuntersuchung
 - 2. Wiederkehrende Untersuchung
-**Teil III: Sonstige besondere Untersuchungen (§ 5)**
+Teil III: Sonstige besondere Untersuchungen (§ 5)
 - 1. Krebserzeugende Arbeitsstoffe
 - 2. Biologische Arbeitsstoffe der Gruppen 2, 3 oder 4
 - 3. Vibrationen
 - 4. Nachtarbeit
+- 5. Künstliche optische Strahlung
 **Teil IV: Regressionsgleichungen und standardisierter Fragebogen**
-**Rohbaumwoll-, Rohhanf- oder Rohflachsstaub**
+Rohbaumwoll-, Rohhanf- oder Rohflachsstaub
 - 1. Regressionsgleichungen
 - 2. Standardisierter Fragebogen Rohbaumwoll-, Rohhanf- oder Rohflachsstaub
 **Teil I**
@@ -366,8 +275,8 @@ ____________________________________________________________________
 **1.1. BLEI, seine Legierungen oder Verbindungen:**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
-Beschwerden oder Erkrankungen im Bereich des hämatopoetischen und des gastrointestinalen Systems
-(insbesondere Hautblässe, Abgeschlagenheit, Appetitlosigkeit, Obstipation, Koliken),
+Beschwerden oder Erkrankungen im Bereich des hämatopoetischen und des gastrointestinalen
+Systems (insbesondere Hautblässe, Abgeschlagenheit, Appetitlosigkeit, Obstipation, Koliken),
 der Nieren,
 des peripheren und zentralen Nervensystems (Konzentrationsstörungen, Kopfschmerzen,
 Vergesslichkeit, Sensibilitätsstörungen und Muskelschwäche),
@@ -452,8 +361,8 @@ stärkere Verwirrtheitszustände.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
 der Tätigkeit und den Expositionsbedingungen,
-der Verwendung von technischen und persönlichen Schutzmaßnahmen
-(insbesondere bei Hautkontakt),
+der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei
+Hautkontakt),
 dem Status der Gefahreninformation und der Unterweisung.
 Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
 **c. Befunderhebung:**
@@ -626,7 +535,7 @@ Vergesslichkeit,
 Schwäche,
 Schwindel,
 häufige Infekte der Atemwege,
-Hinweise für Episoden eines „Metall-Dampf-Fiebers“.
+Hinweise für Episoden eines “Metall-Dampf-Fiebers”.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
 der Tätigkeit und den Expositionsbedingungen,
@@ -751,8 +660,8 @@ Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnes
 Es ist besonders zu fragen nach:
 Erkrankungen im Bereich der Atmungsorgane (Husten, insbesondere nächtlich oder chronisch
 therapieresistent, Atemnot, blutiger Auswurf, chronischer therapieresistenter Schnupfen),
-der Haut (chronische Ekzeme, schlecht heilende Wunden, wiederkehrende Hautentzündungen, eventuell.
-mit Streuherden, Sensibilisierung),
+der Haut (chronische Ekzeme, schlecht heilende Wunden, wiederkehrende Hautentzündungen,
+eventuell. mit Streuherden, Sensibilisierung),
 des Gastrointestinaltraktes (Übelkeit, Durchfälle, Gastritis, Magenulcera),
 Allgemeinsymptomen wie Appetitverlust, ungewollter Gewichtsabnahme und Nachtschweiß.
 **b. Arbeitsanamnese:**
@@ -809,8 +718,8 @@ Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnes
 **7. Einwirkung durch COBALT oder seine Verbindungen**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu fragen nach:
-Chronischen Ekzemen oder wiederkehrenden Hautausschlägen an exponierten Körperstellen, eventuell
-mit Streuherden,
+Chronischen Ekzemen oder wiederkehrenden Hautausschlägen an exponierten Körperstellen,
+eventuell mit Streuherden,
 chronisch wiederkehrendem Schnupfen,
 Husten, Atemnot, blutigem Auswurf,
 Appetitverlust, ungewollter Gewichtsabnahme,
@@ -861,8 +770,8 @@ Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnes
 **8. Einwirkung durch NICKEL oder seine Verbindungen**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu fragen nach:
-Chronischen Ekzemen oder wiederkehrenden Hautausschlägen an exponierten Körperstellen, eventuell
-mit Streuherden,
+Chronischen Ekzemen oder wiederkehrenden Hautausschlägen an exponierten Körperstellen,
+eventuell mit Streuherden,
 Behinderung der Nasenatmung, blutigem Nasensekret,
 Husten, Atemnot, blutigem Auswurf,
 Appetitverlust, ungewollter Gewichtsabnahme,
@@ -913,8 +822,8 @@ Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsnamnese
 Aluminiumhaltiger Schweißrauch liegt vor, wenn Aluminiummetall oder Aluminiumlegierungen geschweißt werden.
 **a. Allgemeine Anamnese, Beschwerden:**
 Besonders zu berücksichtigen sind:
-Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach solchen,
-sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen,
+Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach
+solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen,
 Häufigkeit des Auftretens von Husten, nächtlicher Husten,
 Kurzatmigkeit, auffällige Leistungsminderung, Ödeme, Herzrhythmusstörungen
 **b. Arbeitsanamnese:**
@@ -950,7 +859,8 @@ Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung d
 Bei Überschreiten des zulässigen Grenzwertes für Aluminium im Harn.
 Nichteignung:
 Eine Eignung für die oben angeführten Tätigkeiten ist im Allgemeinen nicht gegeben oder eingeschränkt bei:
-Missbildungen, chronischen Entzündungen, Deformierungen des Brustkorbes oder der Wirbelsäule, nach Lungenoperationen oder Lungenverletzungen,
+Missbildungen, chronischen Entzündungen, Deformierungen des Brustkorbes oder der Wirbelsäule,
+nach Lungenoperationen oder Lungenverletzungen,
 chronisch-obstruktiver Bronchitis, Bronchialasthma, Emphysem,
 sonstigen Störungen der Lungenfunktion,
 aktiver Tuberkulose, ausgedehnten inaktiven Tuberkuloseformen,
@@ -961,11 +871,12 @@ ein Jahr,
 bei Eignung mit vorzeitiger Folgeuntersuchung:
 sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
 Bei der vorzeitigen Folgeuntersuchung ist neben der Anamnese, der Arbeitsanamnese und der allgemeinen ärztlichen Untersuchung nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
-**10. Einwirkung durch QUARZ- oder ASBESTHALTIGEN STAUB oder HARTMETALLSTAUB**
+**10. Einwirkung durch QUARZ- oder ASBESTHALTIGEN STAUB**
+**oder HARTMETALLSTAUB**
 **a. Allgemeine Anamnese, Beschwerden:**
 Besonders zu berücksichtigen sind:
-Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach solchen,
-sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen,
+Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach
+solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen,
 Häufigkeit des Auftretens von Husten, nächtlicher Husten,
 Kurzatmigkeit, auffällige Leistungsminderung, Ödeme, Herzrhythmusstörungen.
 **b. Arbeitsanamnese:**
@@ -997,16 +908,16 @@ Eignung mit vorzeitiger Folgeuntersuchung:
 Eine wesentliche Beeinträchtigung der Lungenfunktion, die bei der Beurteilung der Eignung zu berücksichtigen ist, liegt jedenfalls vor, wenn nach mehrmaliger Messung der beste gemessene Wert den für den/die Untersuchte/n maßgebenden Sollwert um 20% unterschreitet, bzw. den MEF50-Sollwert um 50% unterschreitet.
 Nichteignung:
 Eine Eignung für die oben angeführten Tätigkeiten ist im Allgemeinen nicht gegeben oder eingeschränkt bei:
-Missbildungen, chronischen Entzündungen und Pleuraschwarten, Deformierungen des Brustkorbes
-oder der Wirbelsäule,
+Missbildungen, chronischen Entzündungen und Pleuraschwarten, Deformierungen des
+Brustkorbes oder der Wirbelsäule,
 nach Lungenoperationen oder Lungenverletzungen,
 chronisch-obstruktiver Bronchitis, Bronchialasthma, Emphysem,
 sonstigen Störungen der Lungenfunktion,
 aktiver Tuberkulose, ausgedehnten inaktiven Tuberkuloseformen,
 manifester oder vorzeitig zu erwartender Herzinsuffizienz,
 röntgenologisch eindeutiger Staublunge,
-anderen fibrotischen oder granulomatösen Veränderungen der Lunge, sofern diese die Funktion der
-Atmungsorgane wesentlich beeinträchtigen.
+anderen fibrotischen oder granulomatösen Veränderungen der Lunge, sofern diese die Funktion
+der Atmungsorgane wesentlich beeinträchtigen.
 Eine röntgenologisch eindeutige Staublungenerkrankung liegt vor, wenn die im genannten Klassifikationsschema angeführten typischen Veränderungen erkennbar sind und der nach der Staubexposition in Betracht kommenden Staublungenerkrankungen zugeordnet werden können. Hinsichtlich der Silikose müssen auf der Röntgenaufnahme zumindest punktförmige Schatten (p-Form) in einer Durchsetzungsdichte (Streuung) von mindestens 2/1 oder 1/2 und in einer Verteilung auf mehr als ein Lungenfeld erkennbar sein, hinsichtlich der Asbestose unregelmäßige Streifenschatten (s, t-förmig) in einer Durchsetzungsdichte von zumindest 1/1 und in einer vorwiegend auf die Mittel- und Unterfelder beschränkten Verteilung erkennbar sein.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
@@ -1017,8 +928,8 @@ Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungen
 **11. Einwirkung durch SCHWEISSRAUCH**
 **a. Allgemeine Anamnese, Beschwerden:**
 Besonders zu berücksichtigen sind:
-Erkrankungen, Operationen oder Verletzungen der Atmungsorgane
-sowie Restzustände nach solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen.
+Erkrankungen, Operationen oder Verletzungen der Atmungsorgane sowie Restzustände nach
+solchen, sofern diese die Funktion der Atmungsorgane wesentlich beeinträchtigen.
 Häufigkeit des Auftretens von Husten, nächtlicher Husten,
 Kurzatmigkeit, auffällige Leistungsminderung, Ödeme, Herzrhythmusstörungen
 **b. Arbeitsanamnese:**
@@ -1079,7 +990,7 @@ der Tätigkeit und den Expositionsbedingungen,
 der Verwendung von technischen und persönlichen Schutzmaßnahmen,
 dem Status der Gefahreninformation und der Unterweisung.
 Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
-**c.Befunderhebung:**
+**c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Besonders ist zu achten auf:
 Zustand der Zähne,
@@ -1087,7 +998,7 @@ Reizerscheinungen in den Atemwegen und Augen,
 chronischer Husten,
 vermehrter Auswurf,
 Atemnot.
-Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter ist die ganze Zahnoberfläche kreideweiß oder braun verfärbt bzw. zeigt sie braune Flecken oder Streifen („mottled teeth“).
+Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter ist die ganze Zahnoberfläche kreideweiß oder braun verfärbt bzw. zeigt sie braune Flecken oder Streifen (“mottled teeth”).
 Röntgenuntersuchung :
 Die Röntgenuntersuchung ist in Abständen von drei Jahren durchzuführen.
 * Röntgenaufnahme der Beckenknochen
@@ -1140,8 +1051,8 @@ Hautveränderungen, die für eine Hautkrebsentstehung von Bedeutung sind.
 Nichteignung:
 Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Stoffe verbunden sind, die Hautkrebs verursachen können, ist im Allgemeinen nicht gegeben bei:
 ausgedehnter Vitiligo,
-in allen Fällen, in welchen bereits einmal ein Hautkrebs im Bereich der frei getragenen Körperstellen
-vorlag.
+in allen Fällen, in welchen bereits einmal ein Hautkrebs im Bereich der frei getragenen
+Körperstellen vorlag.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 zwei Jahre;
@@ -1205,7 +1116,8 @@ Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 drei Monate, für die Blutuntersuchung ein Jahr bzw. sechs Monate für hochexponierte Personen
 wie z. B. Beschäftigte in Kokereien;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
-sechs Wochen, für die Blutuntersuchung sechs Monate bzw. drei Monate für hochexponierte Personen, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist. Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
+sechs Wochen, für die Blutuntersuchung sechs Monate bzw. drei Monate für
+hochexponierte Personen, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist. Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, der die vorzeitige Folgeuntersuchung begründet hat.
 **15. Einwirkung durch TOLUOL**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf
@@ -1327,8 +1239,8 @@ sechs Monate;
 bei Eignung mit vorzeitiger Folgeuntersuchung:
 drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand erforderlich ist.
 **17. Einwirkung durch TRICHLORMETHAN (Chloroform), TRICHLORETHEN (Trichlorethylen), TETRACHLORMETHAN (Tetrachlorkohlenstoff), TETRACHLORETHAN, TETRACHLORETHEN (Perchlorethylen) oder CHLORBENZOL**
-**17.1. Einwirkung durch TRICHLORETHEN oder TETRACHLORETHEN (Tri- oder**
-Perchlorethylen):
+**17.1. Einwirkung durch TRICHLORETHEN oder TETRACHLORETHEN**
+(Tri- oder Perchlorethylen):
 Bei Beschäftigten in Chemisch-Reinigungen ist davon auszugehen, dass sie keiner Per-Einwirkung, die eine Untersuchungspflicht begründet, ausgesetzt sind.
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf Beschwerden im Bereich des zentralen, peripheren und vegetativen Nervensystems, wie:
@@ -1363,7 +1275,7 @@ Zu berücksichtigen sind:
 Motorik,
 Sensibilität,
 Verhalten der Sehnenreflexe.
-Bei Arbeiten mit Trichlorethen (Trichlorethylen) ist auf Zeichen einer „Tri-Sucht“ besonders zu achten.
+Bei Arbeiten mit Trichlorethen (Trichlorethylen) ist auf Zeichen einer “Tri-Sucht” besonders zu achten.
 Harn:
 Die Harnprobe ist nach Ablauf einer Arbeitswoche, am Ende des Arbeitstages abzunehmen (der Zeitpunkt der Abnahme der Harnprobe ist anzugeben).
 * Gesamtprotein (z. B. mittels Harnstreifen)
@@ -1405,8 +1317,7 @@ Seh- und Hörstörungen,
 Beklemmungen,
 Klagen über Herzunruhe,
 psycho-vegetative Übererregbarkeit.
-Weitere Zeichen einer erhöhten Einwirkung durch
-Halogenkohlenwasserstoffe können sein:
+Weitere Zeichen einer erhöhten Einwirkung durch Halogenkohlenwasserstoffe können sein:
 Appetitlosigkeit,
 Gewichtsabnahme,
 sonstige Magen-Darmstörungen,
@@ -1498,8 +1409,7 @@ Eignung mit vorzeitiger Folgeuntersuchung:
 Wenn bei der Ergometrie eine Leistung von weniger als 70% des Normwertes vorliegt oder bei Überschreiten des zulässigen Grenzwertes für TTCA im Harn.
 Nichteignung:
 Eine Eignung für Tätigkeiten, die mit einer Einwirkung durch Kohlenstoffdisulfid (Schwefelkohlenstoff) verbunden sind, ist im Allgemeinen nicht gegeben bei ausgeprägten:
-Erkrankungen des peripheren und zentralen Nervensystems, insbesondere mit
-Polyneuritischen
+Erkrankungen des peripheren und zentralen Nervensystems, insbesondere mit Polyneuritischen
 Erscheinungen,
 nachgewiesener Coronarsklerose,
 Herzrhythmusstörungen,
@@ -1602,7 +1512,7 @@ der Tätigkeit und den Expositionsbedingungen,
 der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere bei Hautkontakt),
 dem Status der Gefahreninformation und der Unterweisung.
 Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchzuführen.
-Bei Erhebung der Arbeitsvorgeschichte ist zu berücksichtigen, dass in „Nitrolacken“ keine Nitroverbindungen, jedoch Toluol und Xylole enthalten sind.
+Bei Erhebung der Arbeitsvorgeschichte ist zu berücksichtigen, dass in “Nitrolacken” keine Nitroverbindungen, jedoch Toluol und Xylole enthalten sind.
 **c. Befunderhebung:**
 Allgemeine ärztliche Untersuchung:
 Es ist besonders zu achten auf Zeichen einer Zyanose (Methämoglobinbildung) an Nägeln, Ohren und Nasenspitze.
@@ -1635,7 +1545,7 @@ Als noch zulässige Grenzwerte sind anzusehen:
 | Basophile: | bis 200/ml |
 | Monozyten: | bis 800/ml |
 | Lymphozyten: | 1.000 – 5.500/ml |
-| Leberfunktionsprüfung: | SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I + GGT 100 U/I |
+| Leberfunktionsprüfung | SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I + GGT 100 U/I |
 Eignung mit vorzeitiger Folgeuntersuchung:
 Bei Unterschreiten bzw. Überschreiten der zulässigen Grenzwerte im Blut (ausgenommen Differentialblutbild), bei positiver Webster Probe oder bei positivem Ergebnis der zytologischen Harnuntersuchung PAP III-IV.
 Nichteignung:
@@ -1788,9 +1698,10 @@ Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, d
 **25. GASRETTUNGSDIENSTE, GRUBENWEHREN sowie deren ortskundige Führer/innen, Tragen schwerer ATEMSCHUTZGERÄTE (mehr als 5 kg)**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
-Erkrankungen und Beschwerden von Seiten des Herz-Kreislaufsystems (Angina pectoris, Herzinfarkt,
-Claudicatio intermittens, atypische Herzschmerzen),
-Erkrankungen des zentralen und peripheren Nervensystems, Bewusstseins- und Gleichgewichtsstörungen,
+Erkrankungen und Beschwerden von Seiten des Herz-Kreislaufsystems (Angina pectoris,
+Herzinfarkt, Claudicatio intermittens, atypische Herzschmerzen),
+Erkrankungen des zentralen und peripheren Nervensystems,
+Bewusstseins- und Gleichgewichtsstörungen,
 Anfallsleiden,
 Klaustrophobie,
 Erkrankungen der Atmungsorgane,
@@ -1830,8 +1741,8 @@ Vorliegen einer absoluten oder relativen Kontraindikation für die Ergometrie,
 Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter Lungenfunktion,
 Unterschreitung von 100% des entsprechenden Normwertes in der Ergometrie bei der
 Eignungsuntersuchung,
-wiederholter Unterschreitung von 100% des entsprechenden Normwertes in der Ergometrie bei einer
-Folgeuntersuchung,
+wiederholter Unterschreitung von 100% des entsprechenden Normwertes in der Ergometrie bei
+einer Folgeuntersuchung,
 Epilepsie,
 insulinpflichtiger Diabetes,
 hochgradiger Beeinträchtigung des Sehvermögens und des Hörvermögens.
@@ -1855,7 +1766,8 @@ Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung ist durchz
 Allgemeine ärztliche Untersuchung:
 Dabei ist die Herz-Kreislauf-Funktion besonders zu berücksichtigen.
 Ergometrie:
-Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker bzw. der Entwicklung einer koronaren Herzkrankheit ist die symptomlimitierte Ergometrie nach den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie durchzuführen. Für die Belastungsprüfung ist das Fahrradergometer heranzuziehen. Zur Beurteilung der Messwerte sind die in den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie angeführten Normwerte heranzuziehen.
+Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung Koronarkranker bzw. der Entwicklung einer koronaren Herzkrankheit ist die symptomlimitierte Ergometrie nach den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie durchzuführen. Für die Belastungsprüfung ist das Fahrradergometer heranzuziehen.
+Zur Beurteilung der Messwerte sind die in den Richtlinien der Österreichischen Arbeitsgemeinschaft für Ergometrie angeführten Normwerte heranzuziehen.
 Auf die Kontraindiaktionen für die Ergometrie und die Kriterien für den Abbruch der Belastung ist besonders zu achten. Wegen der zirkadianen Schwankungen der Leistungsfähigkeit ist die Ergometrie am Vormittag durchzuführen. Die Uhrzeit ist auf dem Untersuchungsformular festzuhalten.
 Das Erreichen der Normwerte darf nicht dazu führen, dass routinemäßig die Belastung bei Erreichen dieses Wertes abgebrochen wird, da nur eine symptomlimitierte Ergometrie zum Ausschluss von Koronarkranken geeignet ist; aus dem Erreichen kann daher nicht automatisch die Eignung für Hitzearbeit resultieren.
 **d. Beurteilung:**
@@ -1867,8 +1779,8 @@ Vorliegen einer absoluten oder relativen Kontraindikation für die Ergometrie,
 nachgewiesener Arteriosklerose,
 arterieller Verschlusskrankheit,
 hochgradiger Fettleibigkeit (Broca-Index über 130%) in der Eignungsuntersuchung,
-wiederholter Unterschreitung von 70% des entsprechenden Normwertes in der Ergometrie bei einer
-Folgeuntersuchung.
+wiederholter Unterschreitung von 70% des entsprechenden Normwertes in der Ergometrie bei
+einer Folgeuntersuchung.
 **e. Zeitabstand:**
 Der Zeitabstand zwischen den Untersuchungen beträgt bei Eignung:
 zwei Jahre;
@@ -1878,12 +1790,12 @@ sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabsta
 **(unter 17 Volumsprozent, nicht unter 15 Volumsprozent)**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu achten auf:
-Beschwerden von Seiten des Herz-Kreislaufsystems und der Atmungsorgane (Atemnot beim Stiegensteigen
-oder bei alltäglichen Verrichtungen, nächtliche Atembeschwerden wie z. B. auch Hustenanfälle),
-Erkrankungen von Seiten des Herz-Kreislaufsystems (Angina pectoris, Herzinfarkt, Claudicatio intermittens,
-Schlaganfall, hämodynamisch wirksame Vitien, pulmonale Hypertonie),
-Erkrankungen der Atmungsorgane (chronisch obstruktive Atemwegserkrankungen, Asthma bronchiale,
-interstitielle Lungenerkrankungen mit einer Beeinträchtigung der Diffusion),
+Beschwerden von Seiten des Herz-Kreislaufsystems und der Atmungsorgane (Atemnot beim
+Stiegensteigen oder bei alltäglichen Verrichtungen, nächtliche Atembeschwerden wie z. B. auch Hustenanfälle),
+Erkrankungen von Seiten des Herz-Kreislaufsystems (Angina pectoris, Herzinfarkt, Claudicatio
+intermittens, Schlaganfall, hämodynamisch wirksame Vitien, pulmonale Hypertonie),
+Erkrankungen der Atmungsorgane (chronisch obstruktive Atemwegserkrankungen, Asthma
+bronchiale, interstitielle Lungenerkrankungen mit einer Beeinträchtigung der Diffusion),
 Erkrankungen des Blutes (Anämie, Sichelzellanämie).
 Gezielt ist zu fragen nach Symptomen einer Höhenkrankheit und Beschwerden, die beim Aufenthalt in den Räumen mit Sauerstoff reduzierter Atmosphäre auftreten (Kopfschmerzen, Atemnot, Übelkeit).
 **b. Arbeitsanamnese:**
@@ -1956,8 +1868,8 @@ Bei vorzeitiger Nachuntersuchung ist nur jener Untersuchungsbefund zu erheben, d
 **(sofern nicht andere Eignungs- und Folgeuntersuchungen vorgesehen sind)**
 **a. Allgemeine Anamnese, Beschwerden:**
 Es ist besonders zu fragen nach:
-Erkrankungen und Beschwerden von Seiten des Herz-Kreislaufsystems, der Atmungsorgane und des
-Muskel-Skelett-Apparates,
+Erkrankungen und Beschwerden von Seiten des Herz-Kreislaufsystems, der Atmungsorgane und
+des Muskel-Skelett-Apparates,
 Bewusstseins- und Gleichgewichtsstörungen,
 Anfallsleiden,
 Klaustrophobie.
@@ -2090,7 +2002,8 @@ Es ist besonders zu achten auf:
 chronische Erkrankungen, die die Abwehrmechanismen des Körpers nachhaltig schwächen (z. B.
 bestehende Krebserkrankungen, Zustand nach Milzentfernung),
 Behandlung mit Immunsupressiva, Zytostatika und ionisierenden Strahlen,
-systemische Behandlung mit Corticosteroiden oder Antibiotika, Infektionskrankheiten,
+systemische Behandlung mit Corticosteroiden oder Antibiotika,
+Infektionskrankheiten,
 akute oder chronische Hauterkrankungen.
 **b. Arbeitsanamnese:**
 Es ist gezielt zu fragen nach:
@@ -2112,8 +2025,7 @@ Lungenfunktion:
 * VK
 * FEV 1
 * MEF50
-Bei unklaren Fällen kann eine fachärztliche Abklärung angezeigt
-sein.
+Bei unklaren Fällen kann eine fachärztliche Abklärung angezeigt sein.
 **d. Zeitabstand:**
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt ein Jahr.
 **3. Einwirkung durch VIBRATIONEN**
@@ -2122,25 +2034,25 @@ Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt ein Jahr.
 Es ist besonders zu achten auf folgende Veränderungen und Symptome:
 degenerative Veränderungen im Bereich der Lendenwirbelsäule (L4/L5, L5/S1) nach langjähriger
 sitzender Tätigkeit auf vertikal schwingenden Arbeitsgeräten,
-akute (Lumbago) oder chronisch rezidivierende Schmerzen im lumbosakralen Bereich (vor allem in den
-letzten 12 Monaten),
+akute (Lumbago) oder chronisch rezidivierende Schmerzen im lumbosakralen Bereich (vor allem in
+den letzten 12 Monaten),
 Schmerzcharakter (dumpf, brennend, ziehend, stechend, ausstrahlend, z. B. ein- oder beidseitige
 Schmerzausstrahlung in die Oberschenkelmuskulatur, Häufigkeit),
 Bewegungseinschränkungen, Kraftverminderung und Sensibilitätsstörungen,
-teilweise positives Lasèguezeichen, ischialgiforme Fehlhaltung, segmentale Reflexabschwächungen und
-motorische Störungen,
+teilweise positives Lasèguezeichen, ischialgiforme Fehlhaltung, segmentale
+Reflexabschwächungen und motorische Störungen,
 langjähriger Zigarettenkonsum,
-akute Störungen des allgemeinen Wohlbefindens (Übelkeit und Bewusstseinstörungen), die besonders bei
-tieffrequenten ( 0,5 Hz) Schwingungen, die auch als sog. Kinetosen bezeichnet werden, auftreten können,
+akute Störungen des allgemeinen Wohlbefindens (Übelkeit und Bewusstseinstörungen), die
+besonders bei tieffrequenten ( 0,5 Hz) Schwingungen, die auch als sog. Kinetosen bezeichnet werden, auftreten können,
 funktionelle und organische Magenerkrankungen.
 **b. Arbeitsanamnese:**
 Es ist besonders zu achten auf:
 Dauer der aktuellen und vergangenen Einwirkung von Ganzkörper-Vibrationen,
 Art der Maschinen, tägliche und gesamte Expositionsdauer in Jahren,
-Arbeitspositionen (wie z. B. gebückte oder verdrehte Körperhaltung, Knien oder Hocken, dauerndes
-Stehen, Arbeiten mit Händen über Schulterhöhe, dauernde sitzende Tätigkeit),
-zusätzliche Aufgaben mit manueller Lastenhandhabung und andere Belastungen der Wirbelsäule, Mehrfachbelastungen wie Lärm, Schichtarbeit, sowie starke psychische Belastungen, die das Auftreten
-von Magen-Darm-Erkrankungen begünstigen,
+Arbeitspositionen (wie z. B. gebückte oder verdrehte Körperhaltung, Knien oder Hocken,
+dauerndes Stehen, Arbeiten mit Händen über Schulterhöhe, dauernde sitzende Tätigkeit),
+zusätzliche Aufgaben mit manueller Lastenhandhabung und andere Belastungen der Wirbelsäule, Mehrfachbelastungen wie Lärm, Schichtarbeit, sowie starke psychische Belastungen, die das
+Auftreten von Magen-Darm-Erkrankungen begünstigen,
 Arbeitsunfälle und Operationen.
 **c. Klinische Untersuchungen:**
 | * | Blutdruck |
@@ -2149,33 +2061,32 @@ Arbeitsunfälle und Operationen.
 | Rumpfextension, Rumpfflexion, laterale Rumpfflexion, Rotation links/rechts, |
 | * | Prüfung der Nervenirritationen |
 | Lasègue Test (bei liegender Person passives Heben des gestreckten Beines im Hüftgelenk; L4 – S1), |
-| * | Prüfung von Hypästhesien im Dermatom L4 – S1, |
+| * | Prüfung von Hypästhesien im Dermatom L4 - S1, |
 | * | Prüfung von motorischen Störungen (Tonusabschwächungen oder |
 | einseitige Umfangsminderungen im Bereich M. quadriceps, M. extensor hallucis longus, M. triceps surae), |
-| * | Prüfung von Reflexabschwächungen (Patellarsehnenreflex L3 – L4, Achillessehnenreflex S1). |
+| * | Prüfung von Reflexabschwächungen (Patellarsehnenreflex L3 - L4, Achillessehnenreflex S1). |
 **d. Zeitabstand:**
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt vier Jahre.
 **3.2. HAND-ARM-Vibrationen:**
 **a. Anamnese:**
 Es ist besonders zu achten auf folgende Veränderungen und Symptome:
-Vorliegen peripherer Durchblutungsstörungen und Nervenfunktionsstörungen im Bereich der Hände, wie
-eine beginnende Durchblutungsstörung im Sinne eines primären und sekundären Raynaud-Syndroms oder von Sensibilitätsstörungen der Haut,
+Vorliegen peripherer Durchblutungsstörungen und Nervenfunktionsstörungen im Bereich der
+Hände, wie eine beginnende Durchblutungsstörung im Sinne eines primären und sekundären Raynaud-Syndroms oder von Sensibilitätsstörungen der Haut,
 Symptome irreversibler, degenerativer Veränderungen von Knorpel und Knochen an Hand- und
 Armgelenken wobei die schmerzfreie Funktionsweise der Hand-, Ellbogen- und Schultergelenke einzubeziehen ist,
 vorübergehende Ermüdungs- und Reizerscheinungen im Hand-Arm-Bereich,
 Gelenkschmerzen zunächst bei Arbeitsbeginn, später auch in Ruhe,
-kalte, steife und gefühllose Finger, wodurch es zu einer Behinderung der feinmotorischen Tätigkeit
-kommt,
-Gefäßspasmen: Minuten bis Stunden anhaltende distal beginnende zyanotische oder typischerweise weiße
-Verfärbung (Weißfingerkrankheit) bevorzugt des 2. bis 5. Fingers, provoziert durch Kälte (z. B. im Freien, im Schwimmbad) oder Emotionen, anfallsartig auftretend, Schmerzen nach dem Anfall (durch Dilatation der Gefäße).
+kalte, steife und gefühllose Finger, wodurch es zu einer Behinderung der feinmotorischen
+Tätigkeit kommt,
+Gefäßspasmen: Minuten bis Stunden anhaltende distal beginnende zyanotische oder
+typischerweise weiße Verfärbung (Weißfingerkrankheit) bevorzugt des 2. bis 5. Fingers, provoziert durch Kälte (z. B. im Freien, im Schwimmbad) oder Emotionen, anfallsartig auftretend, Schmerzen nach dem Anfall (durch Dilatation der Gefäße).
 Bei Schmerzsymptomatik ist der Beginn, das Intensitätsmuster und Einflussfaktoren (Kälte, Schlaf, körperliche Anstrengung und Nikotineinfluss) zu erheben.
 **b. Arbeitsanamnese:**
 Es ist besonders zu achten auf:
 Dauer der aktuellen täglichen, wöchentlichen und gesamten jährlichen Expositionsdauer,
 Art der Tätigkeit, Art der Maschinen (Arbeitsgeräte),
-ob eine starke Ankopplung der Hände
-an die vibrierenden Handgriffe und ob die Schwingbelastung
-vorwiegend in Unterarmrichtung besteht,
+ob eine starke Ankopplung der Hände an die vibrierenden Handgriffe und ob die
+Schwingbelastung vorwiegend in Unterarmrichtung besteht,
 zusätzliche Einflussfaktoren auf die Durchblutung, wie Kälte oder Hitze,
 Arbeitsunfälle und Operationen.
 **c. Klinische Untersuchungen:**
@@ -2189,7 +2100,8 @@ Alle Untersuchungen sind bei Zimmertemperatur durchzuführen.
 | Prüfung der Sensibilität der betroffenen Finger (2. – 5.) |
 | * | Abklärung von Dys-, Hyp- und Parästhesien (Finger bamstig, taub, gefühllos) und Schmerzen, Ausschluss einer Makroangiopathie durch Tasten aller arteriellen Armpulse (Allentest), Vergleich der Grobkraft beidseits (gegebenenfalls Handdynamometrie zur Verlaufskontrolle), auffällige Muskelatrophien. |
 Kaltwasser Provokationstest:
-Dazu ist erforderlich eine Einrichtung zur automatischen Aufrechterhaltung der Temperatur über die komplette Messzeit, auch bei mehreren Probanden/Probandinnen (Thermostat) sowie ein kalibriertes Messgerät (z. B. Infrarotthermometer). Die Untersuchungsperson muss vor der Untersuchung in unbelastetem Zustand sein (noch keine Vibrationsbelastung am Tag der Untersuchung).
+Dazu ist erforderlich eine Einrichtung zur automatischen Aufrechterhaltung der Temperatur über die komplette Messzeit, auch bei mehreren Probanden/Probandinnen (Thermostat) sowie ein kalibriertes Messgerät (z. B. Infrarotthermometer).
+Die Untersuchungsperson muss vor der Untersuchung in unbelastetem Zustand sein (noch keine Vibrationsbelastung am Tag der Untersuchung).
 | * | Messung an den Fingerkuppen vor Untersuchungsbeginn |
 | * | Kaltwasserexposition: 2 Minuten mit Wassertemperatur 10,0 bis 12,0 °C |
 | * | danach vorsichtiges Abtrocknen unter Vermeiden von Reibung |
@@ -2226,27 +2138,27 @@ für Arbeitnehmer/innen nach Vollendung des 50. Lebensjahres oder nach 10 Jahren
 **1. REGRESSIONSGLEICHUNGEN**
 **TABELLE 1**
 | Regressionsgleichungen |
-| Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m |
+| Männer: n = 4.928, 18 - 90 Jahre, 1,44 - 2,00 m |
 | r2 | se |
 | FVC | = -11.606 + 8172H – 0.0339 A x H + 1.2869 In(A) | 0.594 | 0.628 |
 | FEV1 | = -8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
-| /Dokumente/Bundesnormen/NOR40090970/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159 A – 0,000248 A2 | 0.312 | 0.269 |
-| /Dokumente/Bundesnormen/NOR40090970/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213 A – 0.000283 A2 | 0.193 | 0.300 |
-| /Dokumente/Bundesnormen/NOR40090970/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125 A – 0.000218 A2 | 0.206 | 0.314 |
-| /Dokumente/Bundesnormen/NOR40090970/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
-| FEV1 % FVC | = 101.99 – 1.191H2 – 3.962 In (A) | 0.257 | 5.45 |
-| TLC = (1.134 + 0.0053A)VC | se = 1.36se (VC) |
+| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A - 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img4is.png | = 1.314 + 0.898In(H) - 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
+| TLC = (1.134 + 0.0053A)VC | se = 1.36se(VC) |
 **TABELLE 2**
 | Regressionsgleichungen |
-| Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m |
+| Frauen: n= 6.633, 16 - 90 Jahre, 1,40 - 1,90 m |
 | r2 | se |
 | FVC | = -10. 815 + 6.640H – 0.0408 A x H + 1.7293 In(A) | 0.658 | 0.450 |
 | FEV1 | = -6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
-| /Dokumente/Bundesnormen/NOR40090970/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172 A2 | 0.391 | 0.236 |
-| /Dokumente/Bundesnormen/NOR40090970/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179 A2 | 0.295 | 0.247 |
-| /Dokumente/Bundesnormen/NOR40090970/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140 A2 | 0.304 | 0.268 |
-| /Dokumente/Bundesnormen/NOR40090970/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036 A2 | 0.545 | 0.212 |
-| FEV1% FVC | = 118.993 – 3.0320H 2 – 6.9053 In(A) | 0.249 | 5.318 |
+| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40121834/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A - 0.000036A2 | 0.545 | 0.212 |
+| FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 | TLC = (1.2413 + 0.0036A)VC | se 136se (VC) |
 | H = Größe [m], A = Alter[J] |
 | r2 = Bestimmheitsgrad, se= Standardabweichung der Regression |
@@ -2254,101 +2166,125 @@ für Arbeitnehmer/innen nach Vollendung des 50. Lebensjahres oder nach 10 Jahren
 **ROHBAUMWOLL-, ROHHANF- ODER ROHFLACHSSTAUB**
 | Name ................................ | Versicherungsnummer ..................... |
 | Vorname ............................. | Geburtsdatum ............................ |
-| Plz./Wohnort ......................... | Männlich | □ |
-| Str./Nr. ............................ | Weiblich | □ |
+| Plz./Wohnort ......................... | Männlich | ◻ |
+| Str./Nr. ............................ | Weiblich | ◻ |
 **Berufsvorgeschichte:**
 Haben Sie jemals gearbeitet in:
-| Kohlenbergwerken | □ | Asbestbetrieben | □ |
-| anderen Bergbauen | □ | Hanf- u. Juteverarbeitung | □ |
-| Steinbrüchen u. ähnl. | □ | anderen Staubberufen | □ |
-| Gießereien, Eisen- u. Stahlwerken | □ | anderen Baumwollbetrieben | □ |
-Wenn „ja“, in welchem
-| Betrieb | Abteilung | von – bis | Jahre |
+| Kohlenbergwerken | ◻ | Asbestbetrieben | ◻ |
+| anderen Bergbauen | ◻ | Hanf- u. Juteverarbeitung | ◻ |
+| Steinbrüchen u. ähnl. | ◻ | anderen Staubberufen | ◻ |
+| Gießereien, Eisen- u. Stahlwerken | ◻ | anderen Baumwollbetrieben | ◻ |
+Wenn ”ja”, in welchem
+| Betrieb | Abteilung | von - bis | Jahre |
 | derzeit |
 Krankheitsvorgeschichte:
 1. An welcher der folgenden Krankheiten haben Sie jemals gelitten?
 | Ja | Nein | Ja | Nein |
-| Bronchitis | □ | □ | Bronchialasthma | □ | □ |
-| Lungenentzündung | □ | □ | Andere Lungenerkrankungen | □ | □ |
-| Rippenfellentzündung | □ | □ | Herz-Kreislauf-Erkrankungen | □ | □ |
-| Tuberkulose | □ | □ |
-1. An welcher der folgenden Krankheiten haben Sie jemals gelitten?
+| Bronchitis | ◻ | ◻ | Bronchialasthma | ◻ | ◻ |
+| Lungenentzündung | ◻ | ◻ | Andere Lungenerkrankungen | ◻ | ◻ |
+| Rippenfellentzündung | ◻ | ◻ | Herz-Kreislauf-Erkrankungen | ◻ | ◻ |
+| Tuberkulose | ◻ | ◻ |
 | 2. Hatten Sie in den vergangenen drei Jahren irgendeine Lungenerkrankung, welche | Ja | Nein |
-| Arbeitsunfähigkeit bedingt hat oder einen Krankenhausaufenthalt notwendig machte? | □ | □ |
-| Wenn „ja“: |
+| Arbeitsunfähigkeit bedingt hat oder einen Krankenhausaufenthalt notwendig machte? | ◻ | ◻ |
+| Wenn ”ja”: |
 | Jahr | Krankheitsdauer | Auswurf | Ärztliche Diagnose |
 | weniger als 1 Woche | 1 Woche oder mehr | ja/nein |
 | Ja | Nein |
-| 3. Gibt es Lungenerkrankungen in Ihrer Familie? | □ | □ |
-| Wenn „ja“, welche: |
+| 3. Gibt es Lungenerkrankungen in Ihrer Familie? | ◻ | ◻ |
+| Wenn ”ja”, welche: |
 Husten:
 | nie | geleg. | öfter | meistens |
-| 4. Husten Sie in der Früh beim Aufstehen (z. B. nach der | □ | □ | □ | □ |
+| 4. Husten Sie in der Früh beim Aufstehen (z.B. nach der | ◻ | ◻ | ◻ | ◻ |
 | ersten Zigarette)? |
-| 5. Husten Sie beim Gang ins Freie? | □ | □ | □ | □ |
-| 6. Husten Sie während der Nacht? | □ | □ | □ | □ |
-| 7. Husten Sie während des Tages? | □ | □ | □ | □ |
-| 8. Husten Sie an einem oder an mehreren bestimmten | □ | □ | □ | □ |
-| Tagen in d. Woche? | □ | □ | □ | □ |
-| Wenn „öfter“ oder „meistens“: |
+| 5. Husten Sie beim Gang ins Freie? | ◻ | ◻ | ◻ | ◻ |
+| 6. Husten Sie während der Nacht? | ◻ | ◻ | ◻ | ◻ |
+| 7. Husten Sie während des Tages? | ◻ | ◻ | ◻ | ◻ |
+| 8. Husten Sie an einem oder an mehreren bestimmten | ◻ | ◻ | ◻ | ◻ |
+| Tagen in d. Woche? | ◻ | ◻ | ◻ | ◻ |
+| Wenn ”öfter” oder ”meistens”: |
 | 9. Welche(r) Tag(e) ist (sind) das? |
 | Mo | Di | Mi | Do | Fr | Sa | So |
-| □ | □ | □ | □ | □ | □ | □ |
+| ◻ | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ |
 **Auswurf:**
 | nie | geleg. | öfter | meistens |
-| 10. Haben Sie Auswurf in der Früh beim Aufstehen | □ | □ | □ | □ |
-| (z. B. nach der ersten Zigarette)? |
-| 11. Haben Sie Auswurf beim Gang ins Freie? | □ | □ | □ | □ |
-| 12. Haben Sie Auswurf während der Nacht? | □ | □ | □ | □ |
-| 13. Haben Sie Auswurf während des Tages? | □ | □ | □ | □ |
-| 14. Haben sie in den vergangenen Jahren drei Wochen oder |
-| länger an | Ja | Nein |
-| Husten bzw. Auswurf gelitten? | □ | □ |
-| Wenn „ja“: |
-| 15. Leiden Sie in einem Jahr drei Monate oder länger an | □ | □ |
-| Husten und Auswurf? |
+| 10. Haben Sie Auswurf in der Früh beim Aufstehen | ◻ | ◻ | ◻ | ◻ |
+| (z.B. nach der ersten Zigarette)? |
+| 11. Haben Sie Auswurf beim Gang ins Freie? | ◻ | ◻ | ◻ | ◻ |
+| 12. Haben Sie Auswurf während der Nacht? | ◻ | ◻ | ◻ | ◻ |
+| 13. Haben Sie Auswurf während des Tages? | ◻ | ◻ | ◻ | ◻ |
+| 14. Haben sie in den vergangenen Jahren drei Wochen oder länger | Ja | Nein |
+| an Husten bzw. Auswurf gelitten? | ◻ | ◻ |
+| Wenn ”ja”: |
+| 15. Leiden Sie in einem Jahr drei Monate oder länger an Husten und Auswurf? | ◻ | ◻ |
 Atemnot (Beklemmung)
-| – ohne erkältet (verkühlt) zu sein: |
+| - ohne erkältet (verkühlt) zu sein: |
 | nie | geleg. | öfter | meistens |
-| 16. Haben Sie ein Gefühl der Beklemmung oder Atemnot? | □ | □ | □ | □ |
-| Wenn „öfter“ oder „meistens“: |
-| 17. Haben Sie diese Beschwerden nur an einem oder | nein | manchmal | immer |
-| mehreren bestimmtenTagen in der Woche? | □ | □ | □ |
-| Wenn „manchmal“ oder „immer“: |
-| 18. An welchem Tag der Woche treten diese | Mo | Di | Mi | Do | Fr | Sa | So |
-| Beschwerden auf? | □ | □ | □ | □ | □ | □ | □ |
+| 16. Haben Sie ein Gefühl der Beklemmung oder Atemnot? | ◻ | ◻ | ◻ | ◻ |
+| Wenn ”öfter” oder ”meistens”: |
+| 17. Haben Sie diese Beschwerden nur an einem oder mehreren | nein | manchmal | immer |
+| bestimmtenTagen in der Woche? | ◻ | ◻ | ◻ |
+| Wenn ”manchmal” oder ”immer”: |
+| 18. An welchem Tag der Woche treten diese Beschwerden | Mo | Di | Mi | Do | Fr | Sa | So |
+| auf? | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ | ◻ |
 | 19. Zu welcher Zeit treten am Montag diese Beschwerden auf |
-| und wie lange dauern sie an? | Von ...................... bis ...................... |
+| und wie lange dauern sie an? | Von ................... bis .................. |
 | 20. Zu welcher Zeit treten am Dienstag Beschwerden auf |
-| und wie lange dauern sie an? | Von ...................... bis ...................... |
+| und wie lange dauern sie an? | Von ................... bis .................. |
 | 21. Leiden Sie an Kurzatmigkeit, wenn Sie rasch in der Ebene gehen oder bei kleinen Steigungen? |
 | Nein | Ja |
-| □ | □ |
-| 22. Leiden Sie an Kurzatmigkeit, wenn Sie mit anderen Leuten im üblichen Tempo in der Ebene |
-| gehen? |
+| ◻ | ◻ |
+| 22. Leiden Sie an Kurzatmigkeit, wenn Sie mit anderen Leuten im üblichen Tempo in der Ebene gehen? |
 | Nein | Ja |
-| □ | □ |
+| ◻ | ◻ |
 | 23. Müssen Sie wegen Kurzatmigkeit auf einer für Sie üblichen Strecke stehen bleiben? |
 | Nein | Ja |
-| □ | □ |
+| ◻ | ◻ |
 | 24. Leiden Sie an Kurzatmigkeit beim Waschen bzw. Ankleiden? |
 | Nein | Ja |
-| □ | □ |
-| □ | □ | □ | □ | □ |
+| ◻ | ◻ |
+| ◻ | ◻ | ◻ | ◻ | ◻ |
 | 1 | 2 | 3 | 4 | 5 | Beurteilungsgrad |
 **Wettereinfluss:**
 | nie | geleg. | öfter | meistens |
-| 25. Hat das Wetter einen Einfluss auf Ihre Atmung? | □ | □ | □ | □ |
-| 26. Verursacht Ihnen ein bestimmtes Wetter Kurzatmigkeit? | □ | □ | □ | □ |
+| 25. Hat das Wetter einen Einfluss auf Ihre Atmung? | ◻ | ◻ | ◻ | ◻ |
+| 26. Verursacht Ihnen ein bestimmtes Wetter Kurzatmigkeit? | ◻ | ◻ | ◻ | ◻ |
 **Rauchen:**
-| 27. Rauchen Sie derzeit oder haben Sie erst kürzlich | Ja | Nein |
-| (bis ca. ein Monat) aufgehört zu rauchen? | □ | □ |
+| 27. Rauchen Sie derzeit oder haben Sie erst kürzlich (bis ca. ein Monat) | Ja | Nein |
+| aufgehört zu rauchen? | ◻ | ◻ |
 | Zigaretten am Tag | ................... |
 | Zigarren am Tag | ................... |
 | Wie viele Jahre rauchen Sie schon? | ................... |
 | 28. Haben Sie früher geraucht? | Ja | Nein |
-| □ | □ |
+| ◻ | ◻ |
 | Zigaretten am Tag | ................... |
 | Zigarren am Tag | ................... |
 | Wie viele Jahre haben Sie geraucht? | ................... |
 | Wann haben Sie aufgehört zu rauchen? | ................... |
+**5. Einwirkung durch künstliche OPTISCHE STRAHLUNG**
+**a. Allgemeine Anamnese, Beschwerden:**
+Es ist besonders zu achten auf:
+Episoden von Juckreiz, Hautrötungen und das Auftreten von anderen Hauteffloreszenzen an exponierten Körperstellen,
+Vergrößerungen und Veränderungen von Hauteffloreszenzen oder Juckreiz an Hauteffloreszenzen,
+„Verblitzen“, starke Blendungen bei der Arbeit, Episoden von Augenrötungen, Veränderungen des Sehfeldes, Flimmern, Fleckensehen, Schleiersehen, Farbsehveränderungen, Skotome.
+Besonders zu berücksichtigen sind:
+eine besondere Empfindlichkeit gegenüber UV-Bestrahlung (Hautphototyp I nach Fitzpatrick; Personen mit photinduzierten (Anm.: richtig: photoinduzierten) oder photoaggravierten Dermatosen),
+eine deutliche Veränderung von Muttermalen, Pigmentveränderungen,
+maligne Melanome oder nicht-melanozytären Hauttumore (Basaliom, Plattenepithelkarzinom) in der Anamnese,
+ein genetisch bedingtes, erhöhtes Risiko an UV-induzierten Hauttumoren zu erkranken (z.B. Basalzellnävussydrom, Nävuszellnävussyndrom),
+der Einfluss von phototoxischen/photoallergischen/immunsuppresiven Medikamenten oder phototoxischen/photoallergischen Arbeitsstoffen,
+Auftreten von chronischen durch optische Strahlung induzierten Augenerscheinungen (z.B. Pterygium conjunctivae, Photokonkunktivitis (Anm.: richtig: Photokonjunktivitis), Photokeratitis, Linsentrübung).
+**b. Arbeitsanamnese:**
+Es ist gezielt zu fragen nach:
+der Tätigkeit und den Expositionsbedingungen (Expositionshöhe, Expositionsdauer),
+der zeitlichen Abfolge von beruflicher Exposition durch optische Strahlung und dem Auftreten von Symptomen an der Haut und an den Augen,
+der Verwendung von technischen und persönlichen Schutzmaßnahmen (insbesondere Schutzbrillen, Schutzbekleidung und Hautschutzmitteln),
+dem Status der Gefahreninformation und der Unterweisung in Schutzmaßnahmen.
+Eine gezielte Beratung hinsichtlich Belastungen, Arbeitsgestaltung und Schutzmaßnahmen ist durchzuführen.
+**c. Befunderhebung:**
+**Ällgemeine (Anm.: richtig: Allgemeine) ärztliche Untersuchung:**
+Inspektion beruflich exponierter Hautareale,
+Inspektion des äußeren Auges, zentrale Visusprüfung, Amsler-Test,
+ophthalmoskopische Untersuchung des Augenhintergrundes beidseits.
+Bei entsprechenden anamnestischen Hinweisen sowie bei pathologischen Befunden und bei Veränderungen von Muttermalen können weiterführende fachärztliche Untersuchungen angezeigt sein.
+**d. Zeitabstand:**
+Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt zwei Jahre.
