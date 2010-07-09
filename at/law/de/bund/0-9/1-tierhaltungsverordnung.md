@@ -50,12 +50,13 @@ language_status: "official"
 § 5. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40059896","since":"2005-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40120251","since":"2010-07-09","amended_by":"BGBl. II Nr. 219/2010"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
-§6. (1) Diese Verordnung tritt zugleich mit 1.Jänner 2005, jedoch nicht vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
-(2) Für die Anforderungen an Betreuungspersonen nach §3 und an sonstige sachkundige Personen nach §4 gilt §44 Abs.11 TSchG.
-(3) Für die bauliche Ausstattung und Haltungsvorrichtungen gelten nach Maßgabe des §44 Abs.4 und 5 TSchG die in den Anlagen 1 bis 11 jeweils angeführten Übergangsbestimmungen.
+§ 6. (1) Diese Verordnung tritt zugleich mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
+(2) Für die Anforderungen an Betreuungspersonen nach § 3 und an sonstige sachkundige Personen nach § 4 gilt § 44 Abs. 11 TSchG.
+(3) Für die bauliche Ausstattung und Haltungsvorrichtungen gelten nach Maßgabe des § 44 Abs. 4 und 5 TSchG die in den Anlagen 1 bis 11 jeweils angeführten Übergangsbestimmungen.
+(4) § 2, Anlage 1 Punkt 2.10. sowie Anlage 9 in der Fassung BGBl. II Nr. 219/2010 treten mit 1. August 2010 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40059897","since":"2005-01-01"} -->
