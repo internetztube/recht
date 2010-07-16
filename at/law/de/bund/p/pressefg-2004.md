@@ -193,7 +193,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut. Die Vollziehung des § 12a Abs. 1 erster Satz obliegt dem Bundesminister für Finanzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40105940","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40119178","since":"2010-07-16","amended_by":"BGBl. I Nr. 42/2010"} -->
 
 **Übergangsbestimmungen und In-Kraft-Treten**
 § 17. (1) Die Förderungsrichtlinien gemäß § 4 Abs. 6 für den Beobachtungszeitraum des Jahres 2003 sind spätestens bis 15. März 2004 zu veröffentlichen.
@@ -201,3 +201,4 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (3) Abweichend von § 2 Abs. 1 Z 5 erfüllt eine Wochenzeitung die allgemeinen Förderungsvoraussetzungen für den Beobachtungszeitraum des Jahres 2003 auch dann, wenn in diesem Zeitraum nur ein hauptberuflich tätiger Journalist beschäftigt wurde.
 (4) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Die für die Bestellung der Mitglieder der Presseförderungskommission notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieses Bundesgesetzes getroffen werden. Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Presseförderungsgesetz 1985, BGBl. Nr. 228/1985, in der Fassung BGBl. I Nr. 194/1999 außer Kraft.
 (5) §§ 12a und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Jänner 2009 in Kraft. Abweichend von § 12a Abs. 1 ist der für das Jahr 2009 zustehende Betrag per 30. Juni 2009 zu überweisen.
+(6) § 3 und § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2010 treten mit 1. Jänner 2010 in Kraft.
