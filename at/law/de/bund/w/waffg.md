@@ -605,10 +605,10 @@ Der Versuch ist strafbar.
 (6) Ausnahmebewilligungen gemäß § 11 Abs. 2 des Waffengesetzes 1986 behalten ihre Gültigkeit. Beziehen sich diese Bewilligungen auch auf den Besitz verbotener Waffen, so gilt dies nur bis zum Ablauf eines Jahres nach Inkrafttreten dieses Bundesgesetzes. In diesen Fällen stellt die Behörde auf Antrag eine entsprechende Waffenbesitzkarte gemäß Anlage 2 aus, wenn nicht wesentliche Änderungen in den Voraussetzungen, die zur Erteilung der Ausnahmebewilligung geführt haben, eingetreten sind. Bis zur Rechtskraft der Entscheidung ist der Betroffene zum Besitz berechtigt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12066095","since":"1997-07-01"} -->
+<!-- {"label":"§ 58","id":"NOR40119263","since":"2010-07-16","amended_by":"BGBl. I Nr. 43/2010"} -->
 
 **Sonstige Übergangsbestimmungen**
-§ 58. (1) Menschen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits im Besitz einer oder mehrerer meldepflichtiger Waffen sind, haben bis zum Ablauf eines Jahres nach Inkrafttreten dieses Bundesgesetzes eine diese Waffen betreffende Meldung im Sinne des § 30 zu erstatten. § 32 Abs. 1 letzter Satz gilt diesfalls nicht.
+§ 58. (1) Der Bundesminister für Inneres legt durch Verordnung den Zeitpunkt fest, ab dem die Registrierungspflicht gemäß § 33 eintritt.
 (2) Menschen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes zwar im Besitz von Repetierflinten oder halbautomatischen Schußwaffen, aber nicht im Besitz eines Waffenpasses oder einer Waffenbesitzkarte sind, haben dies der Behörde binnen eines Jahres ab Inkrafttreten anzuzeigen. Die Behörde hat dem Betroffenen, sofern er das 21. Lebensjahr vollendet hat und verläßlich ist, die Ausstellung eines Waffenpasses jedoch nicht in Betracht kommt, auf Grund der Anzeige die Bewilligung zum Besitz der genehmigungspflichtigen Waffen durch die Ausstellung einer Waffenbesitzkarte zu erteilen. Ist er zwar Inhaber eines Waffenpasses oder einer Waffenbesitzkarte, aber wird durch die nunmehr genehmigungspflichtigen Waffen die Anzahl der Waffen überschritten, die er besitzen darf, so gilt die Anzeige als Antrag auf Erweiterung der Anzahl der erlaubten Waffen. Jedenfalls gilt der bisherige Besitz als Rechtfertigung für vier dieser Waffen. Kann der Besitzer für eine darüber hinaus gehende Anzahl solcher Waffen keine Rechtfertigung anführen, so ist ihm der Besitz dieser Waffen dennoch zu bewilligen, aber auf diese Waffen zu beschränken. Innerhalb dieses Jahres oder bis zur Rechtskraft der Entscheidung ist der Betroffene zum Besitz oder Führen dieser Waffen in dem Umfang berechtigt, in dem er dies vor Inkrafttreten dieses Bundesgesetzes war.
 (3) Abs. 2 gilt für Menschen, die das 18. Lebensjahr vollendet haben mit der Maßgabe, daß die Behörde diesfalls die Befugnis zum Besitz durch einen Vermerk in der Waffenbesitzkarte so zu beschränken hat, daß der Inhaber Faustfeuerwaffen bis zur Vollendung des 21. Lebensjahres nicht besitzen darf.
 (4) Menschen, für die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits eine Waffenbesitzkarte ausgestellt worden ist, haben für den weiteren Besitz ihrer genehmigungspflichtigen Waffen bis zur nächsten sie betreffenden Überprüfung gemäß § 25 gegenüber der Behörde eine Rechtfertigung (§ 22) abzugeben. Vermögen sie für den weiteren Besitz - trotz entsprechender Aufforderung - keine Rechtfertigung vorzubringen, so hat die Behörde die Waffenbesitzkarte zu entziehen. Die Bestimmungen des § 25 Abs. 4 und 5 gelten.
@@ -649,7 +649,7 @@ Der Versuch ist strafbar.
   - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für wirtschaftliche Angelegenheiten und für auswärtige Angelegenheiten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40095990","since":"2008-01-05","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 62","id":"NOR40119266","since":"2010-07-16","amended_by":"BGBl. I Nr. 43/2010"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 62. (1) Dieses Bundesgesetz tritt am 1. Juli 1997 in Kraft. Gleichzeitig treten das Waffengesetz 1986, BGBl. Nr. 443, sowie das Waffengesetz-Übergangsrecht 1986, BGBl. Nr. 443, und Artikel II der 2. Waffengesetznovelle 1994, BGBl. Nr. 1107, außer Kraft.
@@ -660,6 +660,7 @@ Der Versuch ist strafbar.
 (6) Die §§ 41, 47 Abs. 5, 50 Abs. 1a und 3 und 51 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2002 treten mit 1. Oktober 2002 in Kraft.
 (7) § 47 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit 1. Jänner 2005 in Kraft.
 (8) § 55 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 tritt mit 1. Juli 2008 in Kraft.
+(9) Die §§ 2 Abs. 1 und 3, 6, 8 Abs. 7, 9 samt Überschrift, 11 Abs. 2, 12 Abs. 4, 6 und 8, 13 Abs. 1 und 1a, § 16a samt Überschrift, die Überschrift des 3. Abschnitts, §§ 17 Abs. 2 und 3, 18 Abs. 2, 3, 3a, 3b, 4 und 5, die Überschrift des 4. Abschnitts, § 19 Abs. 1, die Überschrift des § 20, §§ 20 Abs. 1 und 3, 21 Abs. 1, 2, 3, 5 und 6, 22 Abs. 1, 23 Abs. 1, 2, 2a und 3, 24, 25 Abs. 3, 4 und 5, die Überschrift des § 28, §§ 28 Abs. 1, 2, 3, 6 und 7, 29, die Überschrift des 5. Abschnitts, §§ 30 bis 34 samt Überschriften, die Überschrift des § 35, §§ 35 Abs. 1, 2 und 3, 36 Abs. 2, 3 und 4, 37 Abs. 1, 2, 3, 7 und 8, 39 samt Überschrift, 40 Abs. 1 und 3, 41a samt Überschrift, §§ 42 Abs. 3, 5 und 8, 42a, 43 Abs. 1, 3, 4 und 7, 44, 45, 46, 47 Abs. 2 und 4, 48 Abs. 3, 50 Abs. 1, 51 Abs. 1 und 2, 52 Abs. 1, 54 Abs. 3, 55, 56 Abs. 1, 57 Abs. 6, §§ 58 Abs. 2 bis 4 und 58a samt Überschriften, §§ 59, 61 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2010 treten mit dem gemäß § 58 Abs. 1 festgelegten Zeitpunkt, spätestens jedoch am 1. Jänner 2015 in Kraft; gleichzeitig treten § 26 und die Anlagen 1 bis 9 außer Kraft.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033894","since":"2002-08-14"} -->
