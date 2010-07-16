@@ -161,7 +161,7 @@ Im Falle der beabsichtigten Ablegung der Teilprüfung über den Fachbereich in F
 § 11b. Prüfungskandidaten, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 118/2008 bereits zur Berufsreifeprüfung zugelassen wurden, sind berechtigt, die Berufsreifeprüfung nach der zum Zeitpunkt der Zulassung geltenden Rechtslage zu absolvieren oder im Wege über den Vorsitzenden der zulassenden Prüfungskommission eine neuerliche Zulassung nach Maßgabe der Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2008 zu begehren. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 118/2008 noch nicht zugelassene Prüfungskadidaten sind berechtigt, bis zum Ablauf des 31. Dezember 2008 den Antrag zu stellen, die Berufsreifeprüfung nach der am 31. August 2008 geltenden Rechtslage zu absolvieren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40100912","since":"2008-08-09","amended_by":"BGBl. I Nr. 118/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40119274","since":"2010-07-16","amended_by":"BGBl. I Nr. 45/2010"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -169,12 +169,13 @@ Im Falle der beabsichtigten Ablegung der Teilprüfung über den Fachbereich in F
 (3) § 1 Abs. 1, § 3 Abs. 1 Z 4, § 3 Abs. 2, § 4 Abs. 1 erster Satz und Abs. 5, § 6 Abs. 1a, § 8 Abs. 1 und 2, § 9a samt Überschrift, § 10, § 11a, § 13 sowie die Anlagen 1 und 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2000 treten mit 1. September 2000 in Kraft; § 4 Abs. 2 Z 2 tritt mit Ablauf des 31. August 2000 außer Kraft.
 (4) § 1 Abs. 1 Z 5, 6, 7 und 8, § 3 Abs. 3, § 4 Abs. 2 Z 5 und Abs. 3, § 6 Abs. 4, § 7 Abs. 1, § 8 samt Überschrift, § 8a samt Überschrift, § 8b samt Überschrift, § 9, § 9a Abs. 1 sowie § 11 samt Überschrift und die Änderung der Anlage 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten mit 1. März 2006 in Kraft. Gemäß § 8 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 91/2005 anerkannte Lehrgänge zur Vorbereitung auf die Berufsreifeprüfung gelten für die Dauer der Anerkennung als Lehrgänge im Sinne des neuen § 8.
 (5) § 1 Abs. 1 Z 4, 5 und 8 bis 10, § 3 Abs. 1 Z 1, Abs. 1a und 3, § 4 Abs. 2 und 3, § 6 Abs. 1a, § 7 Abs. 1 und 5, § 8 Abs. 1, 3 und 4, § 8a Abs. 1, 3, 4 und 5, § 8b Abs. 2, § 9, § 11 Abs. 1 sowie § 11b samt Überschrift dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2008 treten mit 1. September 2008 in Kraft.
+(6) § 1 Abs. 1 Z 10 und § 8 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2010 treten mit 1. September 2010 in Kraft.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40009442","since":"2000-09-01","amended_by":"BGBl. I Nr. 52/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40119275","since":"2010-07-16","amended_by":"BGBl. I Nr. 45/2010"} -->
 
 **Vollziehung**
-§ 13. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
+§ 13. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht, Kunst und Kultur betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40009443","since":"2000-09-01","amended_by":"BGBl. I Nr. 52/2000"} -->
