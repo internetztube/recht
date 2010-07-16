@@ -122,11 +122,6 @@ Ihm gehören an:
 (5) Sollten die zur Förderung periodischer Druckschriften vorgesehenen Mittel den Gesamtbetrag der nach Abs. 2 zu gewährenden Zuwendungen übersteigen, so können die Förderungsbeträge entsprechend erhöht werden.
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40048072","since":"2004-01-01"} -->
-
-§ 11. Die KommAustria hat dem Bundeskanzler in einem schriftlichen Bericht die für die Förderungsvergabe maßgeblichen Gründe darzulegen. Der Bundeskanzler hat den Förderbericht dem Hauptausschuss des Nationalrates jährlich, spätestens bis 31. März des folgenden Haushaltsjahres, vorzulegen.
-
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40048073","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
 
