@@ -165,11 +165,11 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 (5) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Schulbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Reife- und Diplom-, Diplom- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40113328","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40119278","since":"2010-07-16","amended_by":"BGBl. I Nr. 46/2010"} -->
 
 **Besondere Schulbeihilfe für Schüler höherer Schulen für Berufstätige im Prüfungsstadium**
 § 10. (1) Besondere Schulbeihilfe gebührt Studierenden an höheren Schulen für Berufstätige, die sich zum Zweck der Vorbereitung auf die abschließende Prüfung gegen Entfall der Bezüge beurlauben lassen oder jede Berufstätigkeit nachweislich einstellen, sofern sie sich durch eine zumindest einjährige Berufstätigkeit selbst erhalten haben.
-(1a) Die besondere Schulbeihilfe beträgt 715 Euro monatlich. Sie erhöht sich bei verheirateten oder in eingetragener Partnerschaft lebenden Schülern, wenn der Ehepartner oder eingetragenen Partner keine Einkünfte im Sinne dieses Bundesgesetzes bezieht, um 335 Euro, ferner für jedes Kind, für das der Schüler auf Grund einer gesetzlichen Verpflichtung Unterhalt leistet, um 127 Euro.
+(1a) Die besondere Schulbeihilfe beträgt 715 € monatlich. Sie erhöht sich bei verheirateten oder in eingetragener Partnerschaft lebenden Schülern, wenn der Ehepartner oder eingetragene Partner keine Einkünfte im Sinne dieses Bundesgesetzes bezieht, um 335 €, ferner für jedes Kind, für das der Schüler auf Grund einer gesetzlichen Verpflichtung Unterhalt leistet, um 127 €.
 (1b) Die besondere Schulbeihilfe gebührt für sechs Monate, während derer keine Berufstätigkeit ausgeübt wird.
 (2) Die Berechnung der besonderen Schulbeihilfe nach Wochen ist zulässig, wobei 4,3 Wochen als Monat zählen.
 (3) Die besondere Schulbeihilfe ist auf Antrag in Teilbeträgen zu gewähren, sofern die Prüfungsvorschrift die Ablegung der mündlichen Reifeprüfung in Teilen zu verschiedenen Terminen vorsieht.
@@ -200,21 +200,21 @@ An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines El
 (2) § 11 Abs. 6 findet Anwendung.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40113329","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40119279","since":"2010-07-16","amended_by":"BGBl. I Nr. 46/2010"} -->
 
 **Erhöhung und Verminderung der Grundbeträge für die Schulbeihilfe und die Heimbeihilfe**
 § 12. (1) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen oder vermindern sich nach Maßgabe der Abs. 2 bis 8; steht nur die Schulbeihilfe oder nur die Heimbeihilfe zu, erhöht bzw. vermindert sich der jeweilige Grundbetrag nur um die Hälfte der sich aus den Abs. 2 bis 8 ergebenden Beträge.
-(2) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich um insgesamt 1 172 Euro, wenn
+(2) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich um insgesamt 1 172 €, wenn
 - 1. die leiblichen Eltern (Wahleltern) des Schülers verstorben sind oder
 - 2. der Schüler eine unter § 9 Abs. 1 bzw. unter § 11 Abs. 1 fallende Schule besucht und sich vor der ersten Zuerkennung einer Schul- oder Heimbeihilfe durch eigene Einkünfte im Sinne dieses Bundesgesetzes vier Jahre zur Gänze selbst erhalten hat, oder
 - 3. der Studierende eine Schule für Berufstätige besucht und sich durch eigene Einkünfte im Sinne dieses Bundesgesetzes zur Gänze selbst erhält oder einen Präsenz-, Ausbildungs- oder Zivildienst leistet oder
-- 4. der Schüler verheiratet ist oder in eingetragener Partnerschaft lebt und weder mit einem leiblichen Elternteil (Wahlelternteil) noch mit einem leiblichen Elternteil (Wahlelternteil) seines Ehepartners im gemeinsamen Haushalt lebt.
+- 4. der Schüler verheiratet ist oder in eingetragener Partnerschaft lebt und weder mit einem leiblichen Elternteil (Wahlelternteil) noch mit einem leiblichen Elternteil (Wahlelternteil) seines Ehepartners oder eingetragenen Partners im gemeinsamen Haushalt lebt.
 Zeiten eines Präsenz-, Ausbildungs- oder Zivildienstes sind für die Dauer des Selbsterhaltes gemäß Z 2 und 3 jedenfalls zu berücksichtigen.
-(3) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um insgesamt 1 298 Euro, sofern es sich beim Schüler um ein erheblich behindertes Kind im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, handelt.
-(4) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um 404 Euro, wenn der Schüler die für die Beurteilung des günstigen Schulerfolges gemäß § 8 maßgebende Schulstufe unter Anwendung des § 22 Abs. 2 lit. g des Schulunterrichtsgesetzes mit Auszeichnung abgeschlossen hat. Ein ausgezeichneter Schulerfolg in den Schulen für den medizinisch-technischen Fachdienst ist gegeben, wenn die Prüfungsergebnisse im jeweils vorangegangenen Jahr der Ausbildung im Sinne der Vorschriften über die Leistungsbeurteilung für eine Schulstufe mit ,ausgezeichnet` zu bewerten sind.
+(3) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um insgesamt 1 298 €, sofern es sich beim Schüler um ein erheblich behindertes Kind im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, handelt.
+(4) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um 404 €, wenn der Schüler die für die Beurteilung des günstigen Schulerfolges gemäß § 8 maßgebende Schulstufe unter Anwendung des § 22 Abs. 2 lit. g des Schulunterrichtsgesetzes mit Auszeichnung abgeschlossen hat. Ein ausgezeichneter Schulerfolg in den Schulen für den medizinisch-technischen Fachdienst ist gegeben, wenn die Prüfungsergebnisse im jeweils vorangegangenen Jahr der Ausbildung im Sinne der Vorschriften über die Leistungsbeurteilung für eine Schulstufe mit ,ausgezeichnet` zu bewerten sind.
 (5) Die Grundbeträge für die Schul- und Heimbeihilfe vermindern sich um
 - 1. die gemäß Abs. 6 zu errechnende zumutbare Unterhaltsleistung der leiblichen Eltern (Wahleltern), sofern nicht Abs. 2 Z 2 oder 3 anzuwenden ist;
-- 2. die 2 090 Euro übersteigende Hälfte
+- 2. die 2 090 € übersteigende Hälfte
   - a) der Bemessungsgrundlage für ein eigenes Einkommen (einschließlich Waisenpension) des Schülers und/oder
   - b) der auf Grund eines Exekutionstitels gemäß Abs. 7 bestimmten Unterhaltsleistung oder der tatsächlichen Unterhaltsleistung unter Bedachtnahme auf Unterhaltsvorschüsse, die der Schüler erlangt hat oder erlangen könnte (§§ 3 ff. des Unterhaltsvorschußgesetzes, BGBl. Nr. 250/1976);
 - 3. die gemäß Abs. 8 zu errechnende zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners des Schülers.
@@ -228,29 +228,29 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (7) Sofern die leiblichen Eltern (Wahleltern) nicht in Wohngemeinschaft leben und ein Elternteil (Wahlelternteil) auf Grund eines Exekutionstitels gegenüber dem Schüler zur Unterhaltsleistung verpflichtet ist, entfällt auf Antrag die Berücksichtigung seines Einkommens gemäß Abs. 6 und ist bezüglich dieser Unterhaltsleistung Abs. 5 Z 2 anzuwenden. Einer Unterhaltsleistung im Sinne des ersten Satzes sind ein Vorschuss auf Grund des Unterhaltsvorschussgesetzes sowie ein Antrag auf Festsetzung der Unterhaltsleistung gleich zu halten.
 (8) Als zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners sind 30 Prozent des 4 263 übersteigenden Teiles der Bemessungsgrundlage anzusehen.
 (9) Als jeweilige Bemessungsgrundlage ist das Einkommen der leiblichen Eltern (Wahleltern) des Schülers, sowie des Ehegatten oder eingetragenen Partners des Schülers gemäß §§ 4 bis 6 abzüglich nachstehender Absetzbeträge für die folgenden Personen, für die entweder der Schüler, einer seiner leiblichen Elternteile (Wahlelternteile) oder sein Ehegatte oder eingetragener Partner kraft Gesetzes Unterhalt leistet, anzusehen:
-- 1. für jede noch nicht schulpflichtige Person 2 442 Euro;
+- 1. für jede noch nicht schulpflichtige Person 2 442 €;
 - 2. für jede schulpflichtige Person bis einschließlich zur
-- 8. Schulstufe 2 984 Euro;
-- 3. für jede Person nach Absolvierung der 8. Schulstufe mit Ausnahme der in Z 4 genannten 3 970 Euro;
-- 4. für jede Person, die nach Absolvierung der 8. Schulstufe eine der im § 9 Abs. 1 bzw. im § 11 Abs. 1 genannten Schulen besucht, wenn die Voraussetzungen des § 11 Abs. 1 zutreffen, sowie für jede Person, die eine der im § 3 des Studienförderungsgesetzes 1992 genannten Anstalten als ordentlicher Hörer (Studierender) besucht oder einem solchen gemäß §§ 4 und 5 des Studienförderungsgesetzes 1992 gleichgestellt ist, 4 966 Euro;
-- 5. für jedes erheblich behinderte Kind im Sinne des Familienlastenausgleichsgesetzes 1967 weitere 2 008 Euro.
-Die Absetzbeträge vermindern sich um das 1 447 Euro übersteigende Einkommen dieser Person. Für den Schüler selbst steht kein Absetzbetrag zu. Für den zweiten Elternteil ist jedenfalls ein Absetzbetrag in der Höhe gemäß Z 3 zu berücksichtigen. Leben die Eltern (Wahleltern) nicht in Wohngemeinschaft und sind beide kraft Gesetzes unterhaltspflichtig, so vermindert jedenfalls die Hälfte der obigen Absetzbeträge das Einkommen jedes Eltern(Wahleltern)teiles. Diese Bestimmung findet im Falle des Abs. 7 bezüglich des zur Unterhaltsleistung Verpflichteten keine Anwendung.
+- 8. Schulstufe 2 984 €;
+- 3. für jede Person nach Absolvierung der 8. Schulstufe mit Ausnahme der in Z 4 genannten 3 970 €;
+- 4. für jede Person, die nach Absolvierung der 8. Schulstufe eine der im § 9 Abs. 1 bzw. im § 11 Abs. 1 genannten Schulen besucht, wenn die Voraussetzungen des § 11 Abs. 1 zutreffen, sowie für jede Person, die eine der im § 3 des Studienförderungsgesetzes 1992 genannten Anstalten als ordentlicher Hörer (Studierender) besucht oder einem solchen gemäß §§ 4 und 5 des Studienförderungsgesetzes 1992 gleichgestellt ist, 4 966 €;
+- 5. für jedes erheblich behinderte Kind im Sinne des Familienlastenausgleichsgesetzes 1967 weitere 2 008 €.
+Die Absetzbeträge vermindern sich um das 1 447 € übersteigende Einkommen dieser Person. Für den Schüler selbst steht kein Absetzbetrag zu. Für den zweiten Elternteil ist jedenfalls ein Absetzbetrag in der Höhe gemäß Z 3 zu berücksichtigen. Leben die Eltern (Wahleltern) nicht in Wohngemeinschaft und sind beide kraft Gesetzes unterhaltspflichtig, so vermindert jedenfalls die Hälfte der obigen Absetzbeträge das Einkommen jedes Eltern(Wahleltern)teiles. Diese Bestimmung findet im Falle des Abs. 7 bezüglich des zur Unterhaltsleistung Verpflichteten keine Anwendung.
 (10) Als Freibeträge sind zu berücksichtigen:
 - 1. bei den Eltern sowie dem Ehegatten oder eingetragenen Partner des Schülers,
-  - a) wenn Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 zur Berechnung herangezogen werden, jeweils 1 797 Euro;
-  - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit. a herangezogen werden, bei diesem 2 550 Euro;
-- 2. beim Schüler, seinen Eltern und seinem Ehegatten oder eingetragenen Partner, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 5 Z 1 und 3 zur Berechnung herangezogen werden, jeweils weitere 1 631 Euro.
+  - a) wenn Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 zur Berechnung herangezogen werden, jeweils 1 797 €;
+  - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit. a herangezogen werden, bei diesem 2 550 €;
+- 2. beim Schüler, seinen Eltern und seinem Ehegatten oder eingetragenen Partner, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 5 Z 1 und 3 zur Berechnung herangezogen werden, jeweils weitere 1 631 €.
 Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 nicht überschreiten.
 (11) (Anm.: aufgehoben durch BGBl. Nr. 640/1994)
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR40087596","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40119280","since":"2010-07-16","amended_by":"BGBl. I Nr. 46/2010"} -->
 
 **Zuständigkeit**
-§13. Zuständig ist in Beihilfenangelegenheiten von Schülern
-- 1. an Zentrallehranstalten (§3 Abs.4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr.240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht, Kunst und Kultur;
-- 2. an den nicht unter Z1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur;
-- 3. an den Schulen für den medizinisch-technischen Fachdienst in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Gesundheit, Familie und Jugend;
+§ 13. Zuständig ist in Beihilfenangelegenheiten von Schülern
+- 1. an Zentrallehranstalten (§ 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht, Kunst und Kultur;
+- 2. an den nicht unter Z 1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur;
+- 3. an den Schulen für den medizinisch-technischen Fachdienst in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Gesundheit;
 - 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 14
@@ -374,41 +374,44 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 - 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004, S 77, in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004, S. 35.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR40087599","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40119281","since":"2010-07-16","amended_by":"BGBl. I Nr. 46/2010"} -->
 
-§25. Mit der Vollziehung sind betraut:
-- 1. des §1 Abs.2 und des §21 Abs.6 erster Satz der Bundesminister für Justiz,
-- 2. des §15 Abs.5, des §21 Abs.6 zweiter Satz und des §22 der Bundesminister für Finanzen,
-- 3. hinsichtlich der Schulen für den medizinisch-technischen Fachdienst der Bundesminister für Gesundheit, Familie und Jugend und
+§ 25. Mit der Vollziehung sind betraut:
+- 1. des § 1 Abs. 2 und des § 21 Abs. 6 erster Satz der Bundesminister für Justiz,
+- 2. des § 15 Abs. 5, des § 21 Abs. 6 zweiter Satz und des § 22 der Bundesminister für Finanzen,
+- 3. hinsichtlich der Schulen für den medizinisch-technischen Fachdienst der Bundesminister für Gesundheit und
 - 4. im übrigen der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40113331","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40119282","since":"2010-07-16","amended_by":"BGBl. I Nr. 46/2010"} -->
 
-§26. (1) §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
-(2) §1 Abs.7, §3, §4 Abs.2, §5 Z2, §6, §9 Abs.1, §10, §11 Abs.2, §12 Abs.2 bis 6 und 8 bis 10, §18 Abs.2 und 3 sowie §24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.640/1994 treten mit 1.September 1994 in Kraft.
-(3) Die Aufhebung des §7, §9 Abs.4, §11 Abs.5 und des §12 Abs.11 durch das Bundesgesetz BGBl. Nr.640/1994 erfolgt mit 1.September 1994.
-(4) §1 Abs.1 und 2, §11a, §14 Abs.1 und §18 Abs.2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr.853/1995 treten mit 1.September 1995 in Kraft.
-(5) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.34/1997 treten wie folgt in Kraft:
-- 1. §1 Abs.2, §8 Abs.4, §9 Abs.5, §11 Abs.1 und 6, §13, (Anm.: es fehlt der Entfall §14 Abs.5 letzter Satz), §15 Abs.1 und 5 sowie §25 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
-- 2. §1 Abs.2a, §8 Abs.2, §12 Abs.4, §16 Abs.1, §18 Abs.1, 2 und 3, §24b sowie der Entfall des §8 Abs.3 mit 1.März 1997 und 3. §1 Abs.1 und 4 sowie §2 Abs.5 mit 1.September 1997.
-(6) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.54/1999 treten wie folgt in Kraft bzw. außer Kraft:
-- 1. §14 Abs.4 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
-- 2. §1 samt Überschrift, §1a samt Überschrift, §1b samt Überschrift, §2 Abs.1 und 5, §3 Abs.6, §4 Abs.1 und 4, §5 Z1, §8 Abs.1 Z1 und Abs.4 Z2 lit.a, §9 Abs.1, 1a und 3, §10 Abs.1, 1a, 1b, 4 und 5, §11 Abs.1, 2 und 4, §11a Abs.1 und 2, die Überschrift des §12, §12 Abs.2, 3, 4, 5, 6, 8, 9 und 10, §15 Abs.5, §18 Abs.2, §20a samt Überschrift sowie §25 Z1 und 2 treten mit 1.September 1999 in Kraft,
-- 3. §24a und §24b treten mit Ablauf des 31.August 1999 außer Kraft.
-(7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.75/2001 treten wie folgt in Kraft bzw. außer Kraft:
-- 1. §13 Z1, 2, 3 und 4 sowie §25 Z3 und 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
-- 2. §3 Abs.6, §4 Abs.4, §9 Abs.1a und 3, §10 Abs.1a, §11 Abs.2 und 4, §11a Abs.1, §12 Abs.2, 3, 4, 5 Z2 sowie Abs.6, 8, 9 und 10, §20a, §23 sowie §23a treten mit 1.September 2001 in Kraft,
-- 3. §16 Abs.3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
-(8) §15 Abs.1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-(9) §1a Z2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.20/2006 tritt mit 1.Jänner 2006 in Kraft.
-(10) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Budgetbegleitgesetzes2007, BGBl.I Nr.24, treten wie folgt in Kraft bzw. außer Kraft:
-- 1. §2 Abs.5, §13, §18 Abs.4 sowie §25 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
-- 2. §4 Abs.4, §9 Abs.1a, §10 Abs.1a, §11 Abs.2, §11a Abs.1, §12 Abs.2 bis 10 sowie §20a treten mit 1.September 2007 in Kraft,
-- 3. §11 Abs.1 Z2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
-(11) §3 Abs.1 und6, §12 Abs.5,8 und9, §10 Abs.1a, §12 Abs.2,9 und10 sowie §17 Abs.1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1.Jänner2010 in Kraft.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+§ 26. (1) § 1 Abs. 7, § 3 Abs. 2, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 9 und 11, § 13, § 16 Abs. 2, § 18 Abs. 2 sowie § 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
+(2) § 1 Abs. 7, § 3, § 4 Abs. 2, § 5 Z 2, § 6, § 9 Abs. 1, § 10, § 11 Abs. 2, § 12 Abs. 2 bis 6 und 8 bis 10, § 18 Abs. 2 und 3 sowie § 24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 640/1994 treten mit 1. September 1994 in Kraft.
+(3) Die Aufhebung des § 7, § 9 Abs. 4, § 11 Abs. 5 und des § 12 Abs. 11 durch das Bundesgesetz BGBl. Nr. 640/1994 erfolgt mit 1. September 1994.
+(4) § 1 Abs. 1 und 2, § 11a, § 14 Abs. 1 und § 18 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995 treten mit 1. September 1995 in Kraft.
+(5) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 34/1997 treten wie folgt in Kraft:
+- 1. § 1 Abs. 2, § 8 Abs. 4, § 9 Abs. 5, § 11 Abs. 1 und 6, § 13, (Anm.: es fehlt der Entfall § 14 Abs. 5 letzter Satz), § 15 Abs. 1 und 5 sowie § 25 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
+- 2. § 1 Abs. 2a, § 8 Abs. 2, § 12 Abs. 4, § 16 Abs. 1, § 18 Abs. 1, 2 und 3, § 24b sowie der Entfall des § 8 Abs. 3 mit 1. März 1997 und 3. § 1 Abs. 1 und 4 sowie § 2 Abs. 5 mit 1. September 1997.
+(6) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 54/1999 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 14 Abs. 4 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 1 samt Überschrift, § 1a samt Überschrift, § 1b samt Überschrift, § 2 Abs. 1 und 5, § 3 Abs. 6, § 4 Abs. 1 und 4, § 5 Z 1, § 8 Abs. 1 Z 1 und Abs. 4 Z 2 lit. a, § 9 Abs. 1, 1a und 3, § 10 Abs. 1, 1a, 1b, 4 und 5, § 11 Abs. 1, 2 und 4, § 11a Abs. 1 und 2, die Überschrift des § 12, § 12 Abs. 2, 3, 4, 5, 6, 8, 9 und 10, § 15 Abs. 5, § 18 Abs. 2, § 20a samt Überschrift sowie § 25 Z 1 und 2 treten mit 1. September 1999 in Kraft,
+- 3. § 24a und § 24b treten mit Ablauf des 31. August 1999 außer Kraft.
+(7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2001 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 13 Z 1, 2, 3 und 4 sowie § 25 Z 3 und 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 3 Abs. 6, § 4 Abs. 4, § 9 Abs. 1a und 3, § 10 Abs. 1a, § 11 Abs. 2 und 4, § 11a Abs. 1, § 12 Abs. 2, 3, 4, 5 Z 2 sowie Abs. 6, 8, 9 und 10, § 20a, § 23 sowie § 23a treten mit 1. September 2001 in Kraft,
+- 3. § 16 Abs. 3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(8) § 15 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(9) § 1a Z 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2006 tritt mit 1. Jänner 2006 in Kraft.
+(10) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten wie folgt in Kraft bzw. außer Kraft:
+- 1. § 2 Abs. 5, § 13, § 18 Abs. 4 sowie § 25 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 4 Abs. 4, § 9 Abs. 1a, § 10 Abs. 1a, § 11 Abs. 2, § 11a Abs. 1, § 12 Abs. 2 bis 10 sowie § 20a treten mit 1. September 2007 in Kraft,
+- 3. § 11 Abs. 1 Z 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(11) § 3 Abs. 1a und 6, § 12 Abs. 5, 8 und 9, § 10 Abs. 1a, § 12 Abs. 2, 9 und 10 sowie § 17 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(12) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2010 treten wie folgt in Kraft:
+- 1. § 10 Abs. 1a, § 12 Abs. 2 Z 4, § 13 Z 3, § 25 Z 3 und § 26 Abs. 11 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 1b Abs. 3, 3a und 3b sowie § 8 Abs. 3 treten mit 1. September 2010 in Kraft.
+_____________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161656","since":"1989-01-01"} -->
