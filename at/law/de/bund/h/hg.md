@@ -769,7 +769,7 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 
 **Verleihung des akademischen Grades bzw. der akademischen Bezeichnung nach Abschluss von Studiengängen und Hochschullehrgängen**
 § 65. (1) Der Rektor bzw. die Rektorin der Pädagogischen Hochschule hat Studierenden von Lehramtsstudien nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen und nach Ablieferung der positiv beurteilten wissenschaftlich-berufsfeldbezogenen Bachelorarbeit den akademischen Grad „Bachelor of Education (BEd)“ von Amts wegen zu verleihen.
-(2) Der Rektor bzw. die Rektorin der Pädagogischen Hochschule hat Studierenden von Hochschullehrgängen nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen den festgelegten akademischen Mastergrad bzw. die festgelegte akademische Bezeichnung von Amts wegen zu verleihen.
+(2) Der Rektor bzw. die Rektorin der Pädagogischen Hochschule hat Studierenden von Hochschullehrgängen nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen den festgelegten akademischen Mastergrad bzw. die festgelegte akademische Bezeichnung durch einen schriftlichen Bescheid unverzüglich, jedoch spätestens einen Monat nach Erfüllung aller Voraussetzungen von Amts wegen zu verleihen.
 (3) Zur Unterstützung der internationalen Mobilität ist der Urkunde über die Verleihung eine englischsprachige Übersetzung anzuschließen, wobei die Benennung der Pädagogischen Hochschule und des ausstellenden Organs sowie der akademische Grad nicht zu übersetzen sind.
 (4) Die Urkunde über die Verleihung hat jedenfalls folgende Angaben zu enthalten:
 - 1. den Familiennamen und die Vornamen, allenfalls den Geburtsnamen,
