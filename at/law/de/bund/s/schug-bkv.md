@@ -725,7 +725,7 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40078434","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 69","id":"NOR40119719","since":"2010-07-20","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -736,6 +736,7 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 - 3. §§ 33 bis 37 und §§ 39 bis 41 jeweils samt Überschrift, die Überschrift des § 69a sowie § 69a Abs. 1 treten mit 1. April 2000 in Kraft.
 (4) § 27 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt mit 1. September 2006 in Kraft.
 (5) § 5 Abs. 1 Z 2 in der Fassung dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2006 tritt mit 1. September 2006 in Kraft.
+(6) Das Inhaltsverzeichnis, § 4 Z 4 und 5, § 5 Abs. 3, § 6 samt Überschrift, § 7 Abs. 1, § 9 Abs. 1, § 11 samt Überschrift, § 12 samt Überschrift, § 13 samt Überschrift, § 14 Abs. 1 und 2, § 15 Abs. 2, § 16 Abs. 2, § 17 Abs. 3, § 18 Abs. 4, § 19 Abs. 1, § 21 samt Überschrift, § 22 Abs. 1 und 3, § 23 Abs. 1, 2, 4, 6, 7 und 8, § 23a samt Überschrift, § 24 samt Überschrift, § 25 samt Überschrift, die Überschrift des 6. Abschnittes, § 26, § 27 samt Überschrift, § 28 samt Überschrift, § 30 samt Überschrift, § 32 Abs. 1 und 2, § 34 Abs. 2 Z 2, § 35 Abs. 2 Z 1 und Abs. 4, § 36 Abs. 1, § 37 Abs. 2 Z 5, § 38 Abs. 4, § 39 Abs. 2 Z 5 und Abs. 3, § 42 Abs. 1, 2, 3, 4, 5, § 43 Abs. 1, § 45 samt Überschrift, § 47 Abs. 2, § 52 samt Überschrift, § 54 Abs. 2 und 4, § 56 Abs. 2, § 57 Abs. 1, 2 und 4, § 58 Abs. 4, § 62 Abs. 1 und 3, § 67, § 69 Abs. 5 sowie § 70 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2010 treten mit 1. September 2010 in Kraft und finden an den einzelnen in den Anwendungsbereich dieses Bundesgesetzes fallenden Schulen nach Maßgabe einer auf die konkreten technischen und organisatorischen Gegebenheiten am Schulstandort abstellenden Verordnung der Bundesministerin für Unterricht, Kunst und Kultur ab dem Schuljahr 2010/11 oder ab dem Schuljahr 2011/12 Anwendung; § 29 samt Überschrift, § 50, § 57 Abs. 3 sowie § 69a samt Überschrift treten mit Ablauf des 31. August 2010 außer Kraft, finden jedoch nach Maßgabe der genannten Verordnung auf einzelne Schulen noch bis zum Ablauf des 31. August 2011 Anwendung.
 
 ## § 69a
 <!-- {"label":"§ 69a","id":"NOR12128712","since":"2000-04-01"} -->
