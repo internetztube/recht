@@ -98,8 +98,9 @@ bis zu 58000€ zu bestrafen.
 **Umsetzungshinweis**
 §10. Durch die Bestimmungen der §§1 bis 4, 6 bis 9 sowie §11 dieses Bundesgesetzes wird Art.3a der Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr.L298 vom 17.Oktober 1989,S 23, in der Fassung der Richtlinie 97/36/EG, ABl. Nr.202 vom 30.Juli 1997,S 60, umgesetzt.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40019571","since":"2001-08-01"} -->
+## § 12
+<!-- {"label":"§ 12","id":"NOR40119614","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **In-Kraft-Treten**
-§11. Dieses Bundesgesetz tritt am 1.August 2001 in Kraft.
+§ 12. (1) Dieses Bundesgesetz tritt am 1. August 2001 in Kraft.
+(2) §§ 1, 3, 5, 6, 7, 8, 9, 10 und 11 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft.
