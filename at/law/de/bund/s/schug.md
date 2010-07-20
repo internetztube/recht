@@ -1318,11 +1318,11 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (2) Auf Schulversuche gemäß Abs. 1 findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, daß die Anzahl der Klassen an öffentlichen Schulen, an denen diese Schulversuche durchgeführt werden, 25% der Anzahl der Klassen an öffentlichen Schulen im Bundesgebiet nicht übersteigen.
 
 ## § 78b
-<!-- {"label":"§ 78b","id":"NOR40111531","since":"2009-09-01","amended_by":"BGBl. I Nr. 112/2009"} -->
+<!-- {"label":"§ 78b","id":"NOR40119638","since":"2010-07-20","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **Schulversuche zur teilzentralen Reifeprüfung, gesetzliche Verankerung standardisierter Prüfungsformen**
 §78b. (1) An allgemein bildenden höheren Schulen sind in den Schuljahren 2009/10 bis 2012/13 neue Formen der Reifeprüfung gemäß dem Abschnitt 8a zu erproben. Auf solche Schulversuche findet §7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
-(2) An berufsbildenden höheren Schulen sowie an höheren Anstalten der Lehrer- und Erzieherbildung sind in den Schuljahren 2010/11 bis 2013/14 neue Formen der Reifeprüfung im Sinne des Abschnitt 8a zu erproben. Auf solche Schulversuche findet §7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht. Bis spätestens zum Beginn des Schuljahres 2014/15 ist die gesetzliche Grundlage für die Durchführung teilzentraler Formen der Reife- und Diplomprüfung ab dem Haupttermin 2015 zu schaffen, wobei auf Mathematik (unter Berücksichtigung der jeweiligen lehrplanmäßigen Anforderungen), Deutsch (an der Zweisprachigen Bundeshandelsakademie in Klagenfurt weiters: Slowenisch) und Erste lebende Fremdsprache abzustellen ist und diese Bestimmungen auch der Anerkennung von Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung gemäß § 8 des Bundesgesetzes über die Berufsreifeprüfung zu Grunde zu legen sind.
+(2) An berufsbildenden höheren Schulen sowie an höheren Anstalten der Lehrer- und Erzieherbildung sind in den Schuljahren 2010/11 bis 2013/14 neue Formen der Reife- und Diplomprüfung gemäß dem Abschnitt 8 zu erproben. Auf solche Schulversuche findet §7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht. Die Bestimmungen des Abschnitts8 und deren Anwendung auf Teilprüfungen der Berufsreifeprüfung an anerkannten Lehrgängen gemäß §8 des Bundesgesetzes über die Berufsreifeprüfung, welche ab 1. April 2015 abgelegt werden, sind der Anerkennung von Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung zu Grunde zu legen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12121799","since":"1986-09-06"} -->
@@ -1361,7 +1361,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40111520","since":"2009-11-18","amended_by":"BGBl. I Nr. 112/2009"} -->
+<!-- {"label":"§ 82","id":"NOR40119639","since":"2010-07-20","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1422,6 +1422,13 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (5m) § 3 Abs. 3 sowie § 23 Abs. 1a und 1c dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2008 treten mit 1. Jänner 2008 in Kraft.
 (5n) § 17 Abs. 1a, § 19 Abs. 2a und § 42 Abs. 6 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2008 treten mit 1. September 2008 in Kraft. § 19 Abs. 2b tritt mit Ablauf des 31. August 2008 außer Kraft.
 (5o) § 22 Abs. 8, § 23 Abs. 1a, die Überschrift des 8. Abschnitts und Abschnitt 8a (§§ 42a bis 42j) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2009 treten mit 1. September 2013 in Kraft und finden (mit Ausnahme des § 23 Abs. 1a) auf Reifeprüfungen ab dem Haupttermin 2014 Anwendung. § 11 Abs. 3a, § 36 Abs. 3, § 37 Abs. 2, § 64 Abs. 2 Z 1 lit. m, § 71 Abs. 2 lit. f und § 78b samt Überschrift in der Fassung des genannten Bundesgesetzes treten mit 1. September 2009 in Kraft.
+(5p) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010 treten wie folgt in bzw. außer Kraft:
+- 1. § 14 Abs. 2 und 5, § 15 Abs. 1 und 5, § 51 Abs. 2, § 78b Abs. 1 und § 82b samt Überschrift treten mit 1. September 2010 in Kraft,
+- 2. die Überschrift des Abschnitts 8 sowie die §§ 34 bis 36, 36a und 37 bis 41 sowie 71 Abs. 2 lit. f treten mit 1. September 2010 in Kraft und finden abweichend von diesem Zeitpunkt
+  - a) hinsichtlich der allgemein bildenden höheren Schulen auf Reifeprüfungen mit Haupttermin ab 2014 und
+  - b) hinsichtlich der berufsbildenden mittleren und höheren Schulen sowie der höheren Anstalten der Lehrerbildung und der Erzieherbildung auf abschließende Prüfungen mit Haupttermin ab 2015 Anwendung,
+- 3. § 23 Abs. 1a und § 41a samt Überschrift treten mit 1. September 2013 in Kraft,
+- 4. die Überschrift des Abschnitts 8a sowie die §§ 42a bis 42i jeweils samt Überschrift treten mit Ablauf des 31. August 2010 außer Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
@@ -1431,15 +1438,12 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 § 82a. Abweichend von § 33 Abs. 2 lit. f ist ein Schüler, der die erste Stufe einer berufsbildenden mittleren oder höheren Schule oder einer höheren Anstalt der Lehrerbildung und der Erzieherbildung mit vier oder mehr „Nicht genügend“ in Pflichtgegenständen abgeschlossen hat, zum Wiederholen dieser ersten Stufe berechtigt, wenn alle Aufnahmsbewerber für diese erste Stufe an der betreffenden Schule gemäß § 5 aufgenommen werden können.
 
 ## § 82b
-<!-- {"label":"§ 82b","id":"NOR12128694","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 82b","id":"NOR40119640","since":"2010-07-20","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **Übergangsrecht zum 8. Abschnitt**
-§82b. (1) Für die Durchführung der abschließenden Prüfung (der Wiederholung der abschließenden Prüfung) sowie von Zusatzprüfungen zur Reifeprüfung finden hinsichtlich jener Schüler, die im Hauptprüfungstermin des Schuljahres 1998/99 zum Antreten zur Prüfung berechtigt waren, die Bestimmungen der §§34 bis 41 in der am 1.Mai 1999 geltenden Fassung Anwendung.
-(2) Abweichend von §36 Abs.2 Z1 und 2 haben im Schuljahr 1999/2000 die Hauptprüfungen stattzufinden:
-- 1. für das erstmalige Antreten innerhalb der letzten zehn Wochen des Unterrichtsjahres (Haupttermin),
-- 2. im Übrigen innerhalb der ersten sechs Wochen eines jeden Semesters und innerhalb der letzten zehn Wochen des Unterrichtsjahres.
-(3) Bis zum Ablauf des 31.März 2000 lautet §37 Abs.8:
-„(8) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.“
+§ 82b. (1) Die §§ 34 bis 36 (ausgenommen Abs. 2 Z 2), 36a und 37 bis 41 sowie 71 Abs. 2 lit. f in der Fassung vor der Novelle BGBl. I Nr. 52/2010 finden auf abschließende Prüfungen bis zum Wirksamwerden der korrespondierenden Bestimmungen gemäß § 82 Abs. 5p Z 2 sowie auf die Wiederholung von solchen abschließenden Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin Anwendung.
+(2) § 36 Abs. 2 Z 2 der Fassung vor der Novelle BGBl. I Nr. 52/2010 lautet für den in Abs. 1 genannten Anwendungszeitraum wie folgt:
+- „2. im Übrigen innerhalb der ersten sieben Wochen des Schuljahres, innerhalb von sieben Wochen nach den Weihnachtsferien und innerhalb der letzten neuen Wochen des Unterrichtsjahres.“
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40019440","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
