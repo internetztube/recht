@@ -479,14 +479,14 @@ nicht betraut werden.
 (11) Der Bundeskanzler hat nach Bestellung der Mitglieder gemäß Abs. 10 siebzehn weitere Mitglieder aus den eingelangten Vorschlägen zu den in Abs. 4 genannten Bereichen bzw. Gruppen zu bestellen, wobei für jeden Bereich ein Mitglied zu bestellen ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40019619","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40119468","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Funktionsdauer, Vorsitz und Beschlussfassung**
 § 29. (1) Die Funktionsperiode des Publikumsrates dauert vier Jahre vom Tag seines ersten Zusammentrittes an gerechnet, jedenfalls aber bis zu dem Tag, an dem der neue Publikumsrat zusammentritt.
 (2) Der Publikumsrat gibt sich seine Geschäftsordnung selbst. Er wählt aus seiner Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter.
 (3) Der Publikumsrat ist vom Vorsitzenden, im Verhinderungsfall von seinem Stellvertreter wenigstens dreimal jährlich, ansonsten binnen 14 Tagen, wenn dies wenigstens ein Viertel seiner Mitglieder oder ein Viertel der Mitglieder des Stiftungsrates verlangt, zu einer Sitzung einzuberufen.
 (4) Der Publikumsrat fasst seine Beschlüsse bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit der einfachen Mehrheit der abgegebenen Stimmen. Für Beschlüsse gemäß § 41 Abs. 1 ist eine Zweidrittelmehrheit erforderlich. Die für den Stiftungsrat geltenden Bestimmungen zur Feststellung der Beschlussfähigkeit bei Nichtbestellung und über die Vertretung im Fall der Verhinderung bei einer Sitzung gelten sinngemäß.
-(5) Hat ein Mitglied des Publikumsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet, so hat die nach seiner Anhörung der Publikumsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist unverzüglich für den Rest der Funktionsperiode ein neues Mitglied zu bestellen.
+(5) Hat ein Mitglied des Publikumsrates drei aufeinander folgenden Einladungen zu einer Sitzung ohne genügende Entschuldigung keine Folge geleistet oder tritt bei einem Mitglied nachträglich ein Ausschlussgrund gemäß § 28 Abs. 2 ein, so hat die nach seiner Anhörung der Publikumsrat durch Beschluss festzustellen. Diese Feststellung hat den Verlust der Mitgliedschaft zur Folge und es ist unverzüglich für den Rest der Funktionsperiode ein neues Mitglied zu bestellen.
 (6) Scheidet ein Mitglied des Publikumsrates vor Ablauf seiner Funktionsperiode aus seiner Funktion, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen. Scheidet ein gemäß § 28 Abs. 6 bis 10 oder Abs. 11 bestelltes Mitglied vorzeitig aus, so hat der Bundeskanzler die Einrichtungen bzw. Gruppen des vom ausgeschiedenen Mitglied vertretenen Bereiches zur Erstattung von Vorschlägen aufzufordern. Die Vorschläge sind ohne Verzug zu erstatten. Aus den eingelangten Vorschlägen hat der Bundeskanzler ein Mitglied zu bestellen.
 
 ## § 30
