@@ -13,17 +13,18 @@ language_status: "official"
 # Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40080480","since":"2006-07-29"} -->
+<!-- {"label":"§ 1","id":"NOR40121163","since":"2010-07-23","amended_by":"BGBl. II Nr. 246/2010"} -->
 
 **Zielgruppe**
-§1. (1) Für
+§ 1. (1) Für
 - 1. Diplom-Sozialbetreuer/Diplom-Sozialbetreuerinnen mit dem Schwerpunkt Behindertenbegleitung,
-- 2. Fach-Sozialbetreuer/Fach-Sozialbetreuerinnen mit dem Schwerpunkt Behindertenbegleitung und
-- 3. Heimhelfer/Heimhelferinnen, soweit dieser Beruf in den landesrechtlichen Vorschriften vorgesehen ist,
+- 2. Fach-Sozialbetreuer/Fach-Sozialbetreuerinnen mit dem Schwerpunkt Behindertenbegleitung,
+- 3. Heimhelfer/Heimhelferinnen, soweit dieser Beruf in den landesrechtlichen Vorschriften vorgesehen ist, und
+- 4. Personen, die im Rahmen eines Dienstverhältnisses zu Trägern von Einrichtungen der Behindertenbetreuung, die behördlich bewilligt sind oder der behördlichen Aufsicht unterliegen, behinderte Menschen in multiprofessionellen Teams, deren Aufgabe die ganzheitliche Begleitung und Betreuung der behinderten Menschen ist, betreuen,
 ist ein Ausbildungsmodul „Unterstützung bei der Basisversorgung“ einzurichten.
 (2) Zu einem Ausbildungsmodul „Unterstützung bei der Basisversorgung“ dürfen nur
-- 1. Personen gemäß Abs.1 Z1 bis 3 oder
-- 2. Personen, die in Ausbildung zu einem Sozialbetreuungsberuf gemäß Abs.1 Z1 bis 3 stehen,
+- 1. Personen gemäß Abs. 1 Z 1 bis 4 oder
+- 2. Personen, die in Ausbildung zu einem Sozialbetreuungsberuf gemäß Abs. 1 Z 1 bis 3 stehen,
 durch den Rechtsträger der Ausbildung zugelassen werden.
 
 ## § 2
@@ -136,10 +137,11 @@ wurde, hat der/die Ausbildungsteilnehmer/Ausbildungsteilnehmerin das Ausbildungs
 (3) Das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ darf höchstens einmal, im Fall des Abs. 2 Z 3 höchstens zweimal wiederholt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40080492","since":"2006-07-29"} -->
+<!-- {"label":"§ 13","id":"NOR40121164","since":"2010-07-23","amended_by":"BGBl. II Nr. 246/2010"} -->
 
 **Zeugnis**
-§13. (1) Personen, die das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ positiv abgeschlossen haben, ist ein Zeugnis nach dem Muster der Anlage 2 auszustellen. Die nicht zutreffenden geschlechtsspezifischen Bezeichnungen sind zu streichen. Es ist zulässig, Zeugnisse nur mit den jeweils erforderlichen geschlechtsspezifischen Bezeichnungen auszustellen.
+§ 13. (1) Personen, die das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ positiv abgeschlossen haben, ist ein Zeugnis nach dem Muster der Anlage 2 auszustellen. Die nicht zutreffenden geschlechtsspezifischen Bezeichnungen sind zu streichen. Es ist zulässig, Zeugnisse nur mit den jeweils erforderlichen geschlechtsspezifischen Bezeichnungen auszustellen.
+(1a) Bei der Ausstellung des Zeugnisses für Personen gemäß § 1 Abs. 1 Z 4 hat der Verweis auf die Berufsbezeichnung zu entfallen.
 (2) Die Ausstellung des Zeugnisses mittels automationsunterstützter Datenverarbeitung ist zulässig. Die Datenverarbeitungsregisternummer (DVR-Nummer) ist nur im Fall einer automationsunterstützten Datenverarbeitung anzuführen.
 (3) Das Zeugnis ist von der Leitung des Ausbildungsmoduls zu unterzeichnen und mit dem Rundsiegel der Ausbildungseinrichtung zu versehen.
 
