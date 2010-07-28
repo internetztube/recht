@@ -981,7 +981,7 @@ ZPO;
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40111619","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 98","id":"NOR40119935","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **FÜNFTES HAUPTSTÜCK**
 **Schluß- und Übergangsbestimmungen**
@@ -1009,6 +1009,7 @@ ZPO;
 (21) §§20 und 81 sowie die Änderungen in Anlage 1 in der Fassung des Bundesgesetzes BGBl.I Nr.30/2009 treten mit 1.April 2009 in Kraft.
 (22) § 81 tritt mit 1. August 2009 in Kraft.
 (22) §72 Z3 in der Fassung des Bundesgesetzes BGBl.I Nr.116/2009 tritt mit 1.Jänner 2010 in Kraft.
+(23) §7 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.58/2010 tritt mit 1.August 2010 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
