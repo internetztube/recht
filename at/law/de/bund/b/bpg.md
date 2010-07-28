@@ -370,7 +370,7 @@ vorsehen, bleiben unberührt.
 (9) Artikel V Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 tritt mit 1. Jänner 1997 in Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40104853","since":"2009-03-26","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"Art. 6","id":"NOR40120158","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Artikel VI**
 **Inkrafttreten und Vollziehung**
@@ -383,6 +383,7 @@ vorsehen, bleiben unberührt.
 - 7. Die §§ 2 Z 1, 3 Abs. 1 Z 1, 5 Abs. 2 Z 2 und Abs. 5, Abschnitt 2a, 7 Abs. 3 Z 1, 13 Abs. 1 Z 2, 17 Abs. 2 und 18 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 treten mit 23. September 2005 in Kraft.
 - 8. § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
 - 9. § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 tritt mit 1. April 2009 in Kraft.
+- 10. Die §§ 7 Abs. 6a und 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft. § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 gilt für Insolvenzverfahren, die nach dem 31. Juli 2010 eröffnet oder wieder aufgenommen werden.
 (2) Mit der Vollziehung sind betraut:
 - 1. hinsichtlich Artikel I § 4, § 11 Abs. 1 Satz 1 und 2 sowie Abs. 2 und § 12 Abs. 2 der Bundesminister für Justiz;
 - 2. hinsichtlich Artikel I § 11 Abs. 3 der Bundesminister für Finanzen;
