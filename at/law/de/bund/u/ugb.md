@@ -5551,7 +5551,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40114068","since":"2009-12-31","amended_by":"BGBl. I Nr. 140/2009"} -->
+<!-- {"label":"§ 906","id":"NOR40120189","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Inkrafttreten**
 §906. (1) §17 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.158/1998 tritt mit 1.Jänner 1999 in Kraft.
@@ -5575,6 +5575,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (19) Die §§229 Abs.4 bis 7, 243b Abs. 2, 244 Abs. 1 und 275 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft. §243b Abs. 2 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2009 beginnen.
 (20) § 189 Abs. 1 Z 2 und Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2009 treten mit 1. Jänner 2010 in Kraft und sind in dieser Fassung auf Jahresabschlüsse für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2009 beginnen. Für den Eintritt und den Entfall der Rechtsfolgen des § 189 Abs. 1 Z 2 sind die geänderten Werte auch für Beobachtungszeiträume nach §189 Abs. 2 anzuwenden, die vor diesem Zeitpunkt liegen.
 (21) Die §§ 198 Abs.3, 203 Abs. 5, 207, 210, 226 Abs. 1 und 2, 231 Abs. 2 Z 7 lit. a, 249 Abs. 2 und 261 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2009 treten mit 1. Jänner 2010 in Kraft und sind auf Jahresabschlüsse (Konzernabschlüsse) für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2009 beginnen. Für Aktivposten nach § 198 Abs. 3, die in Geschäftsjahren, die vor dem 1.Jänner 2010 begonnen haben, ausgewiesen worden sind, sind die §§ 198 Abs. 3, 210, 226 Abs. 1 und 2 und 231 Abs. 2 Z 7 lit. a in der bis dahin geltenden Fassung weiter anzuwenden.
+(20) Die §§34 Abs.1 und Abs.5, 38 Abs.5, 131 Z3 und 5, 136 Abs.2, 141 Abs. und 3 (Anm.: richtig: 141 Abs. 1 und 3), 143 Abs.1, 144 Abs.1, 145 Abs.1 und 2, 146 Abs.3, 171 Abs.2, 187 Abs.1 und 2, die Überschrift vor §188, §188 Abs. 1 und 2 sowie §§370 Abs.1, 888 und 889 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.58/2010 treten mit 1.August 2010 in Kraft. §144 Abs.1 in der Fassung des Bundesgesetzes BGBl.INr.58/2010 ist anzuwenden, wenn das Insolvenzverfahren nach dem 30.Juni 2010 eröffnet oder wieder aufgenommen (§158 Abs.2 IO) wurde.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->

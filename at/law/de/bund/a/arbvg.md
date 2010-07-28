@@ -2814,7 +2814,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40112829","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 264","id":"NOR40119790","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2852,9 +2852,9 @@ zu erfolgen hat.
 (19) §40 Abs.4e, §113 Abs.2 Z12, Abs.4 Z11, Abs.5 Z11, §134 Abs.1 Z3, §230 Abs.2 Z2 sowie die Bestimmungen des VIII. Teiles in der Fassung des Bundesgesetzes BGBl.I Nr.77/2007 treten mit 15.Dezember 2007 in Kraft.
 (20)§§21 Abs.1 und27 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.74/2009 treten mit 1.August 2009 in Kraft.
 (21)§53 Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.135/2009 tritt mit 1.Jänner 2010 in Kraft.
+(22) §176 Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.58/2010 tritt mit 1.August 2010 in Kraft.
 ---------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
-zu einem späteren Zeitpunkt erfolgen
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062844","since":"2005-02-16"} -->

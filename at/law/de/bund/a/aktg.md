@@ -2450,7 +2450,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40109420","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 262","id":"NOR40119933","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2476,6 +2476,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (18) Beschlüsse, mit denen die Satzung an das Aktienrechts-Änderungsgesetz 2009, BGBl. I Nr. 71/2009, angepasst wird, dürfen bereits vor dessen Inkrafttreten zur Eintragung in das Firmenbuch angemeldet werden; sie dürfen jedoch nicht vor diesem Zeitpunkt wirksam werden.
 (19) Bis 31. Dezember 2016 kann in der Einberufung der Hauptversammlung festgelegt werden, dass die Gesellschaft Depotbestätigungen und Erklärungen gemäß § 114 Abs. 1 vierter Satz auch per Telefax entgegennimmt. Eine solche Festlegung, die auch unabhängig von der Einberufung einer Hauptversammlung getroffen werden kann, gilt für den Zeitraum bis zur Einberufung der nächsten Hauptversammlung, sofern sie durchgehend auf der Internetseite der Gesellschaft zugänglich ist.
 (20) Bis 31. Dezember 2011 kann in der Einberufung der Hauptversammlung einer börsenotierten Gesellschaft festgelegt werden, dass die Gesellschaft Depotbestätigungen und Erklärungen gemäß § 114 Abs. 1 vierter Satz entgegen § 10a Abs. 3 zweiter Satz nicht über ein international verbreitetes, besonders gesichertes Kommunikationsnetz der Kreditinstitute entgegennimmt, dessen Teilnehmer eindeutig identifiziert werden können, sofern sie dafür einen anderen elektronischen Kommunikationsweg eröffnet. Eine solche Festlegung, die auch unabhängig von der Einberufung einer Hauptversammlung getroffen werden kann, gilt für den Zeitraum bis zur Einberufung der nächsten Hauptversammlung, sofern sie durchgehend auf der Internetseite der Gesellschaft zugänglich ist.
+(21) Die §§43, 56 Abs.2, 78Abs.2, 84 Abs.4 und 5, 101 Abs.1, 178 Abs.1, 187 Abs.2, 203 Abs.1 Z3 und 4, 204, 205 Abs.1, 215 Abs.2, 225m Abs.6 und 226 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.58/2010 treten mit 1. August 2010 in Kraft. §215 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.58/2010 ist anzuwenden, wenn das Insolvenzverfahren nach dem 30.Juni 2010 eröffnet oder wieder aufgenommen (§158 Abs.2 IO) wurde. §225m Abs.6 in der Fassung des Bundesgesetzes BGBl.I Nr.58/2010 ist, mit Ausnahme des vorletzten Satzes, auf Verfahren anzuwenden, in denen der Antrag auf Überprüfung des Umtauschverhältnisses nach dem 31.Juli 2010 bei Gericht eingelangt ist. §225m Abs.6 vorletzter Satz in der Fassung des Bundesgesetzes BGBl.I Nr.58/2010 ist anzuwenden, wenn das Gutachten gemäß §225g Abs.1 nach dem 31. Juli 2010 erstattet wurde.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->

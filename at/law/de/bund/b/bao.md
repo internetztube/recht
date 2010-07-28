@@ -2488,7 +2488,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40118965","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 323","id":"NOR40119916","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2521,6 +2521,7 @@ Die §§212 Abs.2 und 212a Abs.9 in der Fassung des Bundesgesetzes BGBl.I Nr.180
 (23) §188 Abs.4 lit.c in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 ist erstmals auf Feststellungen anzuwenden, die das Jahr 2008 betreffen. §214 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, ist erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2009 entstanden ist. Die §§201 und 302, jeweils in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009 treten mit 1.November 2009 in Kraft. §239a in der Fassung des Bundesgesetzes BGBl.I Nr.20/2009, ist erstmals auf Abgaben (§3 in der Fassung vor dem Bundesgesetz, BGBl.I Nr.20/2009) anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember 2000 entstanden ist.
 (24) Die §§51, 52a bis 68 sowie die §§71 bis 75 treten mit 1.Juli2010 außer Kraft. §63 ist weiterhin für die Erhebung der Erbschafts- und Schenkungssteuer anzuwenden.
 (25) §118 in der Fassung des Bundesgesetzes BGBl.I Nr.34/2010 tritt mit 1.Jänner2011 in Kraft.
+(26) §14 Abs.2 tritt mit 1.Juli 2010 in Kraft. §14 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.58/2010 ist anzuwenden, wenn das Insolvenzverfahren nach dem 30.Juni 2010 eröffnet wurde. Davon unberührt ist §14 Abs.2 in der Fassung vor dem Bundesgesetz BGBl.I Nr.58/2010 für Insolvenzverfahren, die vor dem 1.Juli eröffnet werden, anzuwenden.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->

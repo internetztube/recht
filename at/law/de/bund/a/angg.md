@@ -417,7 +417,7 @@ Unberührt bleiben:
 - 2. Die Bestimmungen des Gesetzes vom 30. Juli 1919, St. G. Bl. Nr. 410, betreffend die Schaffung einer Gehaltskasse zur Sicherung von Dienstaltersbezügen der in den öffentlichen und Anstaltsapotheken angestellten Pharmazeuten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40075900","since":"2006-03-17","amended_by":"BGBl. I Nr. 35/2006"} -->
+<!-- {"label":"Art. 10","id":"NOR40119879","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Artikel X.**
 (1) Dieses Gesetz tritt am 1. Juli 1921 in Wirksamkeit. Es findet auf die an diesem Tage bestehenden Dienstverhältnisse auch dann Anwendung, wenn die Kündigung nach Kundmachung des Gesetzes erfolgt ist.
@@ -431,6 +431,7 @@ Unberührt bleiben:
 - 8. § 23 Abs. 1a und 8 und § 23a Abs. 3, 4 und 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2004 treten mit 1. Juli 2004 in Kraft.
 - 9. § 23a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 tritt mit 1. Jänner 2005 in Kraft.
 - 10. § 36 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2006 tritt mit dem der Kundmachung folgenden Tag in Kraft und gilt für nach dem In-Kraft-Treten dieses Bundesgesetzes neu abgeschlossene Vereinbarungen über eine Konkurrenzklausel.
+- 11. Die §§ 30 Abs. 4 und 31 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 ______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
