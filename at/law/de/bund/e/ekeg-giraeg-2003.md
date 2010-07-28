@@ -163,10 +163,11 @@ Für die Einlage gilt Abs. 1 entsprechend.
 § 17. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40045374","since":"2004-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40120155","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **In-Kraft-Treten**
-§ 18. Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Es ist auf Sachverhalte anzuwenden, die nach dem 31. Dezember 2003 verwirklicht werden.
+§ 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Es ist auf Sachverhalte anzuwenden, die nach dem 31. Dezember 2003 verwirklicht werden.
+(2) Die §§ 14 Abs. 1 und 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40045375","since":"2004-01-01"} -->
