@@ -1693,13 +1693,14 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (3) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende Verordnungen (Satzungen), die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung BGBl. Nr. 661/1994 erlassen wurden, bleiben aufrecht, soweit sie nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40094188","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 150","id":"NOR40120696","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Inkrafttreten**
 § 150. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
 (Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 62, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (3) Mit Inkrafttreten dieses Bundesgesetzes treten mit Ausnahme der in § 149 Abs. 3 angeführten Bestimmungen das Handelskammergesetz, BGBl. Nr. 182/1946, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 661/1994, und das Handelskammermitgliedergesetz, BGBl. Nr. 161/1947, außer Kraft.
-(4) Verordnungen auf Grund dieses Bundesgesetzes können bereits mit dem seiner Kundmachung folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
+(4) § 73 Abs. 5 und § 73 Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes, frühestens jedoch mit 1. August 2010 in Kraft.
+(5) Verordnungen auf Grund dieses Bundesgesetzes können bereits mit dem seiner Kundmachung folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40078119","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
