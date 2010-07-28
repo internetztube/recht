@@ -1538,7 +1538,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40078526","since":"2006-06-24","amended_by":"BGBl. I Nr. 95/2006"} -->
+<!-- {"label":"§ 191c","id":"NOR40119971","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1549,6 +1549,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (7) § 5b Abs. 2 Z 3, § 43 Abs. 3 bis 5 und § 176 Abs. 2a und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
 (8) Die §§ 165a, 174 sowie 176 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2006 treten mit 1. Jänner 2007 in Kraft. Sie sind auf Versicherungsverträge anzuwenden, die nach dem 31. Dezember 2006 geschlossen werden.
 (9) Die §§ 178b Abs. 5 und 178n in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2006 treten mit 1. Dezember 2007 in Kraft. Sie sind auf Versicherungsverträge anzuwenden, die nach dem 30. November 2007 geschlossen werden.
+(10) §§ 14 Abs. 1, 43 Abs. 5, 77, 157 und 177 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft. Sie sind in Ansehung von Insolvenzverfahren anzuwenden, die nach dem 31. Juli 2010 bei Gericht anhängig werden; in Ansehung von bereits zuvor begonnenen Konkurs- und Ausgleichsverfahren sind die bis zum Ablauf des 31. Juli 2010 bestehenden Vorschriften weiter anzuwenden.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
