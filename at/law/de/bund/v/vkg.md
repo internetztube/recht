@@ -315,7 +315,7 @@ RDG.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40052601","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40120141","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -333,6 +333,7 @@ RDG.
 - 2. Vater (Adoptiv- oder Pflegevater), wenn er oder die Mutter (Adoptiv- oder Pflegemutter) des Kindes sich am 1. Juli 2004 in Teilzeitbeschäftigung nach diesem Bundesgesetz, dem MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes befindet, wobei eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach dem Bundesgesetz BGBl. I Nr. 64/2004 frühestens nach Ablauf der ursprünglich vereinbarten Teilzeitbeschäftigung angetreten werden kann;
 - 3. Vater, wenn sich die Mutter des Kindes am 1. Juli 2004 in einem Beschäftigungsverbot nach § 5 Abs. 1 und 2 MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes befindet;
 - 4. Vater, wenn sich die Mutter des Kindes am 1. Juli 2004 im Anschluss an die Frist nach § 5 Abs. 1 und 2 MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes einen Gebührenurlaub verbraucht oder durch Krankheit oder Unglücksfall an der Dienstleistung verhindert ist und Karenz oder Teilzeitbeschäftigung nach dem MSchG, gleichartigen österreichischen Rechtsvorschriften oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaates des Europäischen Wirtschaftsraumes bereits geltend gemacht hat, wobei eine Teilzeitbeschäftigung oder eine Änderung der Lage der Arbeitszeit nach dem Bundesgesetz BGBl. I Nr. 64/2004 frühestens nach Ablauf der Karenz bzw. der ursprünglich vereinbarten Teilzeitbeschäftigung angetreten werden kann.
+(12) § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 tritt mit 1. August 2010 in Kraft.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
