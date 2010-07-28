@@ -1797,6 +1797,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 **Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 137/2009**
 § 207f. § 104a in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2009 tritt mit 1. Juli 2010 in Kraft.
 
+## § 207g
+<!-- {"label":"§ 207g","id":"NOR40120171","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+
+**Inkrafttreten des Bundesgesetzes BGBl. I Nr. 58/2010**
+§ 207g. Die §§ 25 Abs. 1 und 154 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
