@@ -216,13 +216,14 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 (2) Die Strafbarkeit gemäß Abs. 1 wird unter den Voraussetzungen des § 167 StGB durch tätige Reue aufgehoben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40109023","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40119965","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 5. Teil:
 **In-Kraft-Treten**
 § 19. (1) § 8 Abs. 3, § 9 Abs. 1 und 2 und § 11 in der Fassung des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, treten mit 20. Mai 2006 in Kraft und sind auf Spaltungen anzuwenden, bei denen der Spaltungsbeschluss (§ 8) nach diesem Zeitpunkt gefasst wurde. Auf Spaltungen, bei denen der Spaltungsbeschluss vor diesem Zeitpunkt gefasst wurde, ist das Spaltungsgesetz in der vor In-Kraft-Treten des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, geltenden Fassung weiter anzuwenden.
 (2) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 tritt mit 1. Juni 2008 in Kraft und ist auf die Bestellung von Prüfern nach dem 31. Mai 2008 anzuwenden.
 (3) Die §§ 3 Abs. 1, 4 Abs. 1, 5 Abs. 5, 6 Abs. 1 und 7 Abs. 1, 2 und 5 und § 8 Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft und sind auf Spaltungen anzuwenden, wenn die Gesellschafterversammlung nach dem 31. Juli 2009 einberufen wird oder wenn bei einer Gesellschaft mit beschränkter Haftung die zur Beschlussfassung notwendigen Unterlagen nach dem 31. Juli 2009 an die Gesellschafter übersendet werden. Auf Spaltungen, bei denen vor diesem Zeitpunkt die Gesellschafterversammlung einberufen wurde oder die Unterlagen an die Gesellschafter übersendet wurden, sind die bisher geltenden Bestimmungen weiter anzuwenden.
+(4) § 15 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 tritt mit 1. August 2010 in Kraft.
 
 ## Art. 11 § 1
 <!-- {"label":"Art. 11 § 1","id":"NOR40098053","since":"2008-05-08"} -->
