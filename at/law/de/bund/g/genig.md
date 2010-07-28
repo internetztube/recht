@@ -131,9 +131,9 @@ Während des Konkursverfahrens kann auch der Masseverwalter eine Generalversamml
 Ein Ausgleichsverfahren ist auch bei Erwerbs- und Wirtschaftsgenossenschaften zulässig. Die Bestimmung des § 16 findet sinngemäß Anwendung. Im Vermögensverzeichnisse (§ 2 Ausgl. O.) sind auch die Beträge, mit denen die einzelnen Genossenschafter für die Deckung eines Abganges haften, und die voraussichtlich aus der Haftung einbringlichen Beträge anzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12023458","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
+<!-- {"label":"§ 18","id":"NOR40120716","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 18.
+**§ 18.**
 (1) Diese Verordnung tritt am ersten Tage des auf ihre Kundmachung folgenden Monates in Wirksamkeit.
 (2) Sie findet auch auf bereits eröffnete, am Tage der Kundmachung der Verordnung aber noch nicht beendete Konkurse von Genossenschaften Anwendung; doch gelten die Bestimmungen des § 3, Absatz 3, für Genossenschafter nicht, deren Haftung an diesem Tage bereits erloschen war.
-(Anm.: Abs. 3 aufgehoben durch Art. IV Z 2, BGBl. Nr. 371/1982)
+(3) Die §§ 1, 2, 3 Abs. 2 und 4, §§ 6, 7 Abs. 2, § 8 Abs. 2 und 3, §§ 9, 15 und 17 in der durch das Bundesgesetz BGBl. I Nr. 58/2010 geänderten Fassung treten mit 1. August 2010 in Kraft.
