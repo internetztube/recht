@@ -3687,7 +3687,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40118572","since":"2010-06-16","amended_by":"BGBl. I Nr. 37/2010"} -->
+<!-- {"label":"§ 107","id":"NOR40119869","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3761,6 +3761,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (65) § 21h samt Überschrift, § 23 Abs. 7 Z 2, § 25 Abs. 11 Z 6, § 73a, § 79 Abs. 2, § 102a Abs. 1, § 102a Abs. 2, § 102a Abs. 7, § 103e Z 6 und § 103l in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 treten mit 1. Jänner 2010 in Kraft. Anlage 2 zu Artikel I § 43, Teil 2, Position III. in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 tritt mit 31. Dezember 2009 in Kraft.
 (66) § 3 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 tritt hinsichtlich der Änderung des Datums mit dem der Kundmachung folgenden Tag in Kraft. § 3 Abs. 1 Z 9 hinsichtlich der Änderung des Verweises, § 3 Abs. 3 Z 1, § 11 Abs. 5 Z 1, § 13 Abs. 4 Z 1 und Abs. 5 Z 1, § 17 Abs. 1, § 34 Abs. 2 und 3, die Überschrift vor § 35, § 98 Abs. 3 Z 3 und 9 und § 103m in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 treten mit 11. Juni 2010 in Kraft. § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 tritt mit 1. Jänner 2011 in Kraft. § 33, § 35 Abs. 1 Z 1 lit. c und d und Abs. 2, § 98 Abs. 3 Z 4 bis 7 und 11 treten mit Ablauf des 10. Juni 2010 außer Kraft.
 (67) § 2 Z 72, § 3 Abs. 1 Z 3, § 32 Abs. 4 Z 1 und 3, § 39 Abs. 2b, § 40 Abs. 2, § 40 Abs. 2d und Abs. 3, Abs. 4 Z 1 und Abs. 8, die Überschrift vor § 40a und § 40a, § 40b Abs. 1, § 41 Abs. 1, Abs. 2, Abs. 3b, Abs. 4 und Abs. 8, § 42 Abs. 1 und Abs. 4 Z 3, § 77 Abs. 5, § 78 Abs. 9, § 93 Abs. 3 Z 4, § 98 Abs. 5, § 99 Abs. 1 und 2 und § 108 Z3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2010 treten mit 1. Juli 2010 in Kraft. § 98 Abs. 2 Z 6 und § 99 Z 8 treten mit Ablauf des 30. Juni 2010 außer Kraft.
+(68) § 5 Abs. 1 Z 6, § 28a Abs. 3 Z 1, § 82 Abs. 1 und § 93a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
