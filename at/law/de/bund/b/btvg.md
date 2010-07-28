@@ -207,7 +207,7 @@ language_status: "official"
 begeht – sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt – eine Verwaltungsübertretung und ist im Fall der Z 1 mit einer Geldstrafe bis zu 14 000 Euro, in den Fällen der Z 2 und 3 mit einer solchen bis zu 28 000 Euro zu bestrafen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40097199","since":"2008-07-01","amended_by":"BGBl. I Nr. 56/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40119943","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Inkrafttreten, Verweisungen und Vollziehungsklausel**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft. Es ist auf nach seinem Inkrafttreten geschlossene Bauträgerverträge über Bauvorhaben anzuwenden, bei denen der Baubeginn nach dem 30. November 1996 der Baubehörde angezeigt worden ist.
@@ -216,3 +216,4 @@ begeht – sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Hand
 (4) Die §§ 1, 14, 17 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (5) § 1 in der in Abs. 4 genannten Fassung ist auf Bauträgerverträge anzuwenden, die nach dem 31. Dezember 2001 abgeschlossen worden sind. § 17 in der in Abs. 4 genannten Fassung ist auf strafbare Handlungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.
 (6) Die §§ 1, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14 und 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2008 treten mit 1. Juli 2008 in Kraft. Sie sind auf Bauträgerverträge anzuwenden, die nach dem 30. Juni 2008 abgeschlossen werden.
+(7) Die §§ 9 Abs. 4, 12 Abs. 3 und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
