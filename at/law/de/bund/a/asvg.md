@@ -5834,9 +5834,23 @@ aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder
 
 **2. UNTERABSCHNITT.**
 **Gemeinsame Bestimmungen für das Verfahren in Verwaltungs- und in Leistungssachen vor den Versicherungsträgern.**
-**Anwendung des Allgemeinen Verwaltungsverfahrensgesetzes.**
-§ 357. (1) Für das Verfahren vor den Versicherungsträgern in Leistungssachen und in Verwaltungssachen gelten entsprechend die nachstehenden Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172: § 6 über die Wahrnehmung der Zuständigkeit mit der Maßgabe, daß § 361 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes unberührt bleibt, § 7 über die Befangenheit von Verwaltungsorganen, § 8 über Beteiligte, Parteien, § 9 über Rechts- und Handlungsfähigkeit, §§ 10 bis 12 über Vertreter, §§ 13 bis 17a über Anbringen, Rechtsbelehrung, Niederschriften, Aktenvermerke und Akteneinsicht, § 18 Abs. 1, 2 und 4 über Erledigungen, §§ 21 und 22 über Zustellungen, §§ 32 und 33 über Fristen, § 38 über die Beurteilung von Vorfragen, § 58, §§ 59 bis 61 und § 62 Abs. 4 über Inhalt und Form der Bescheide, §§ 69 und 70 über Wiederaufnahme des Verfahrens, §§ 71 und 72 über Wiedereinsetzung in den vorigen Stand.
-(2) Die in Abs. 1 angeführte Bestimmung des § 18 Abs. 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1950 ist mit der Maßgabe anzuwenden, daß Ausfertigungen, die mittels elektronischer Datenverarbeitungsanlagen hergestellt werden, weder einer Unterschrift noch einer Beglaubigung bedürfen.
+**Anwendung des AVG**
+§ 357. Auf das Verfahren der Versicherungsträger in Leistungssachen und in Verwaltungssachen sind die folgenden Bestimmungen des AVG anzuwenden:
+- – § 6 über die Wahrnehmung der Zuständigkeit, und zwar so, dass § 361 Abs. 4 dieses Bundesgesetzes unberührt bleibt,
+- – § 7 über die Befangenheit von Verwaltungsorganen,
+- – § 8 über Beteiligte und Parteien,
+- – § 9 über die Rechts- und Handlungsfähigkeit,
+- – die §§ 10 bis 12 über die VertreterInnen,
+- – die §§ 13 bis 17a über Anbringen, Rechtsbelehrung, Niederschriften, Aktenvermerke und Akteneinsicht,
+- – § 18 Abs. 1 bis 4 über Erledigungen,
+- – die §§ 21 und 22 über Zustellungen,
+- – die §§ 32 und 33 über Fristen,
+- – § 38 über Vorfragen,
+- – § 39a über DolmetscherInnen und ÜbersetzerInnen, soweit es sich um solche für die Gebärdensprache handelt,
+- – § 53b über Gebühren der nichtamtlichen DolmetscherInnen, soweit es sich um solche für die Gebärdensprache handelt,
+- – die §§ 58, 59 bis 61a und 62 Abs. 4 über den Inhalt und die Form der Bescheide,
+- – die §§ 69 und 70 über die Wiederaufnahme des Verfahrens sowie
+- – die §§ 71 und 72 über die Wiedereinsetzung in den vorigen Stand.
 
 ## § 358
 <!-- {"label":"§ 358","id":"NOR40027935","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
@@ -6065,7 +6079,7 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 <!-- {"label":"§ 417","id":"NOR40121059","since":"2010-08-01"} -->
 
 **Nichtigerklärung von Bescheiden.**
-§ 417. (1) Bescheide der Versicherungsträger in Verwaltungssachen und der Landeshauptmänner, die den gesetzlichen Bestimmungen über die Versicherungspflicht, über die Berechtigung zur Weiter- und Selbstversicherung, über die Versicherungs(Leistungs)zugehörigkeit oder die Versicherungs(Leistungs)zuständigkeit widersprechen, können im Sinne des § 68 Abs. 4 lit. d AVG. 1950, BGBl. Nr. 172, als nichtig erklärt werden.
+§ 417. (1) Bescheide der Versicherungsträger in Verwaltungssachen und der Landeshauptmänner, die den gesetzlichen Bestimmungen über die Versicherungspflicht, über die Berechtigung zur Weiter- und Selbstversicherung, über die Versicherungs(Leistungs)zugehörigkeit oder die Versicherungs(Leistungs)zuständigkeit widersprechen, können im Sinne des § 68 Abs. 4 lit. d AVG als nichtig erklärt werden.
 (2) Zur Wahrnehmung der Nichtigkeit der Bescheide der Versicherungsträger ist die unmittelbare Aufsichtsbehörde berufen.
 (3) Die zur Wahrnehmung der Nichtigkeit berufene Behörde kann im Falle der Nichtigkeit in der Sache selbst entscheiden.
 (4) Im Falle der Nichtigerklärung findet keine Nachzahlung und kein Rückersatz von Versicherungsbeiträgen oder Versicherungsleistungen statt. Zeiten, für die bis zur Zustellung des Bescheides über die Nichtigerklärung Beiträge zur Pensionsversicherung geleistet worden sind, gelten als Beitragszeiten dieser Versicherung.
