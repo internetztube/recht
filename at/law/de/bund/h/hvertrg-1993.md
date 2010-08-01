@@ -180,16 +180,16 @@ language_status: "official"
 (4) Sofern die Parteien nicht etwas anderes vereinbart haben, ist die Kündigung nur zum Ende eines Kalendermonats zulässig.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12036559","since":"1993-03-01"} -->
+<!-- {"label":"§ 22","id":"NOR40119936","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Vorzeitige Auflösung**
-§22. (1) Der Vertretungsvertrag kann jederzeit ohne Einhaltung einer Kündigungsfrist von jedem Teil aus wichtigem Grund gelöst werden.
+§ 22. (1) Der Vertretungsvertrag kann jederzeit ohne Einhaltung einer Kündigungsfrist von jedem Teil aus wichtigem Grund gelöst werden.
 (2) Als ein wichtiger Grund, der den Unternehmer zur vorzeitigen Lösung des Vertragsverhältnisses berechtigt, ist insbesondere anzusehen:
 - 1. wenn der Handelsvertreter unfähig wird, seine Tätigkeit auszuüben;
-- 2. wenn sich der Handelsvertreter einer Handlung schuldig macht, die ihn des Vertrauens des Unternehmers unwürdig erscheinen läßt, insbesondere wenn er entgegen der Bestimmung des §7 eine Belohnung annimmt, wenn er dem Unternehmer Aufträge übermittelt, die nicht erteilt worden sind, oder wenn er ihn sonst in wesentlichen geschäftlichen Angelegenheiten in Irrtum führt;
+- 2. wenn sich der Handelsvertreter einer Handlung schuldig macht, die ihn des Vertrauens des Unternehmers unwürdig erscheinen läßt, insbesondere wenn er entgegen der Bestimmung des § 7 eine Belohnung annimmt, wenn er dem Unternehmer Aufträge übermittelt, die nicht erteilt worden sind, oder wenn er ihn sonst in wesentlichen geschäftlichen Angelegenheiten in Irrtum führt;
 - 3. wenn der Handelsvertreter während einer den Umständen nach erheblichen Zeit es unterläßt oder sich weigert, für den Unternehmer tätig zu sein, oder wenn er andere wesentliche Vertragsbestimmungen verletzt;
 - 4. wenn der Handelsvertreter sich Tätlichkeiten oder erhebliche Ehrverletzungen gegen den Unternehmer zuschulden kommen läßt;
-- 5. wenn über das Vermögen des Handelsvertreters der Konkurs eröffnet wird.
+- 5. wenn über das Vermögen des Handelsvertreters das Konkursverfahren eröffnet wird.
 (3) Als ein wichtiger Grund, der den Handelsvertreter zur vorzeitigen Auflösung des Vertragsverhältnisses berechtigt, ist insbesondere anzusehen:
 - 1. wenn er unfähig wird, seine Tätigkeit auszuüben, oder
 - 2. wenn der Unternehmer
@@ -227,11 +227,11 @@ language_status: "official"
 § 25. Eine Vereinbarung, durch die der Handelsvertreter für die Zeit nach Beendigung des Vertragsverhältnisses in seiner Erwerbstätigkeit beschränkt wird, ist unwirksam.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12036563","since":"1993-03-01"} -->
+<!-- {"label":"§ 26","id":"NOR40119937","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Konkurs des Unternehmers**
-§26. (1) Durch die Eröffnung des Konkurses über das Vermögen des Unternehmers wird das Vertragsverhältnis gelöst. Der Handelsvertreter ist jedoch verpflichtet, bei Gefahr im Verzug seine Tätigkeit so lange fortzusetzen, bis anderweitige Vorsorge getroffen werden kann.
-(2) Wird das Vertragsverhältnis durch die Konkurseröffnung vor Ablauf der bestimmten Zeit gelöst, für die es eingegangen war, oder war im Vertrag eine Kündigungsfrist vereinbart, so kann der Handelsvertreter den Ersatz des ihm verursachten Schadens verlangen.
+§ 26. (1) Durch die Eröffnung des Konkursverfahrens über das Vermögen des Unternehmers wird das Vertragsverhältnis gelöst. Der Handelsvertreter ist jedoch verpflichtet, bei Gefahr im Verzug seine Tätigkeit so lange fortzusetzen, bis anderweitige Vorsorge getroffen werden kann.
+(2) Wird das Vertragsverhältnis durch die Eröffnung des Konkursverfahrens vor Ablauf der bestimmten Zeit gelöst, für die es eingegangen war, oder war im Vertrag eine Kündigungsfrist vereinbart, so kann der Handelsvertreter den Ersatz des ihm verursachten Schadens verlangen.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40078446","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
@@ -250,13 +250,13 @@ language_status: "official"
 (4) Abweichend von den §§ 14 und 15 hat die Abrechnung der Provisionsansprüche durch den Versicherer längstens einen Monat nach der Entstehung des Provisionsanspruchs zu erfolgen. Die Fälligkeit tritt an dem Tag ein, an dem die Abrechnung erfolgt oder spätestens zu erfolgen hat.
 
 ## § 26c
-<!-- {"label":"§ 26c","id":"NOR40078448","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 26c","id":"NOR40119938","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Folge- und Betreuungsprovision**
-§26c. (1) Auch nach Beendigung des Vertragsverhältnisses mit dem Unternehmer gebühren dem Versicherungsvertreter die vereinbarten Provisionen aus den von ihm vermittelten oder wesentlich erweiterten Versicherungsverträgen (Folgeprovisionen), wenn und soweit der Versicherungsnehmer die geschuldete Prämie weiter zahlt oder weiter hätte zahlen müssen, hätte der Versicherer seine Verpflichtung erfüllt. Wenn der Versicherer aus gerechtfertigten Gründen den Versicherungsvertrag beendet oder die Versicherungsprämie betragsmäßig herabsetzt, entfällt beziehungsweise vermindert sich der Anspruch auf Folgeprovision entsprechend. §24 Abs.3 gilt sinngemäß.
+§ 26c. (1) Auch nach Beendigung des Vertragsverhältnisses mit dem Unternehmer gebühren dem Versicherungsvertreter die vereinbarten Provisionen aus den von ihm vermittelten oder wesentlich erweiterten Versicherungsverträgen (Folgeprovisionen), wenn und soweit der Versicherungsnehmer die geschuldete Prämie weiter zahlt oder weiter hätte zahlen müssen, hätte der Versicherer seine Verpflichtung erfüllt.
 (2) Ist der Versicherungsvertreter nach einer mit dem Unternehmer getroffenen schriftlichen Vereinbarung zur Betreuung von Versicherungsnehmern verpflichtet und erhält er dafür eine Provision (Betreuungsprovision) oder ein entsprechendes sonstiges Entgelt, besteht kein Anspruch auf Fortzahlung dieser Provision oder dieses Entgelts nach Beendigung des Vertragsverhältnisses zwischen Versicherungsvertreter und Unternehmer.
-(3) Die Höhe der Betreuungsprovision oder des sonstigen Entgelts ist ebenfalls schriftlich zu vereinbaren. Besteht keine solche Vereinbarung und ist der Versicherungsvertreter nach Abs.2 zur Betreuung des Versicherungsnehmers verpflichtet, gilt eine angemessene Betreuungsprovision oder ein angemessenes Entgelt als vereinbart.
-(4) Der Unternehmer ist berechtigt, den Anspruch auf Folgeprovision durch eine Abschlagszahlung abzugelten. Bei der Berechnung dieser Abschlagszahlung ist von der durchschnittlichen Restlaufzeit der Verträge auszugehen, wobei das außerordentliche Kündigungsrecht nach §8 Abs.3 VersVG und sonstige Auflösungsgründe des Versicherungsvertrags zu berücksichtigen sind.
+(3) Die Höhe der Betreuungsprovision oder des sonstigen Entgelts ist ebenfalls schriftlich zu vereinbaren. Besteht keine solche Vereinbarung und ist der Versicherungsvertreter nach Abs. 2 zur Betreuung des Versicherungsnehmers verpflichtet, gilt eine angemessene Betreuungsprovision oder ein angemessenes Entgelt als vereinbart.
+(4) Der Unternehmer ist berechtigt, den Anspruch auf Folgeprovision durch eine Abschlagszahlung abzugelten. Bei der Berechnung dieser Abschlagszahlung ist von der durchschnittlichen Restlaufzeit der Verträge auszugehen, wobei das außerordentliche Kündigungsrecht nach § 8 Abs. 3 VersVG und sonstige Auflösungsgründe des Versicherungsvertrags zu berücksichtigen sind.
 
 ## § 26d
 <!-- {"label":"§ 26d","id":"NOR40078449","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->

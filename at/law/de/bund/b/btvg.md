@@ -108,13 +108,13 @@ language_status: "official"
 (5) Leistungen aus einer Garantie oder Versicherung können nur von der Entrichtung der Zahlungen des Erwerbers auf das in dieser Sicherheit genannte Konto abhängig gemacht werden. Die Inanspruchnahme einer solchen Sicherheit durch den Erwerber gilt jedenfalls als Auflösung des Vertrags. Leistungen aus einer solchen Sicherheit werden spätestens mit der Löschung der zugunsten des Erwerbers erfolgten Grundbuchseintragungen fällig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40097187","since":"2008-07-01","amended_by":"BGBl. I Nr. 56/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40119940","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Grundbücherliche Sicherstellung**
 § 9. (1) Der Erwerber aus einem Bauträgervertrag über den Erwerb des Eigentums, des Wohnungseigentums oder des Baurechts kann auch durch eine ausreichende bücherliche Sicherstellung des Rechtserwerbs auf der zu bebauenden Liegenschaft in Verbindung mit der Zahlung nach Ratenplan (§ 10) gesichert werden.
 (2) Bei einem Bauträgervertrag über den Erwerb von Wohnungseigentum stellt die Anmerkung der Einräumung von Wohnungseigentum gemäß § 40 Abs. 2 WEG 2002 eine ausreichende bücherliche Sicherstellung des Erwerbers dar.
 (3) Sofern nicht etwas anderes vereinbart worden ist (§ 4 Abs. 1 Z 6), muss weiter die Lastenfreiheit der Liegenschaft hergestellt oder die künftige Lastenfreiheit gesichert sein. Zwischen dem Hypothekargläubiger und dem Bauträger muss zugunsten des Erwerbers vereinbart sein, dass die Liegenschaft oder der Anteil des Erwerbers freigestellt wird. Davon können nur jene Teile des Preises ausgenommen werden, die der Erwerber trotz Fälligkeit noch nicht entrichtet hat.
-(4) Die Parteien können im Bauträgervertrag die Zahlung nach Ratenplan A oder nach Ratenplan B (§ 10 Abs. 2 Z 1 und 2) vereinbaren. Bei Zahlung nach Ratenplan A hat der Bauträger eine zusätzliche Garantie oder Versicherung eines der in § 8 Abs. 3 genannten Rechtsträgers beizubringen, sofern der Erwerb der Deckung des dringenden Wohnbedürfnisses des Erwerbers oder eines nahen Angehörigen dienen soll. Diese Zusatzsicherheit muss alle vermögenswerten Nachteile sichern, die dem Erwerber aus der Verzögerung oder der Einstellung des Bauvorhabens aufgrund der Eröffnung eines Konkurs- oder Ausgleichsverfahrens über das Vermögen des Bauträgers oder aufgrund der Abweisung eines Antrags auf Eröffnung eines Konkursverfahrens mangels kostendeckenden Vermögens erwachsen. Ihre Höhe muss mindestens 10 vom Hundert des vom Erwerber zu entrichtenden Preises betragen.
+(4) Die Parteien können im Bauträgervertrag die Zahlung nach Ratenplan A oder nach Ratenplan B (§ 10 Abs. 2 Z 1 und 2) vereinbaren. Bei Zahlung nach Ratenplan A hat der Bauträger eine zusätzliche Garantie oder Versicherung eines der in § 8 Abs. 3 genannten Rechtsträgers beizubringen, sofern der Erwerb der Deckung des dringenden Wohnbedürfnisses des Erwerbers oder eines nahen Angehörigen dienen soll. Diese Zusatzsicherheit muss alle vermögenswerten Nachteile sichern, die dem Erwerber aus der Verzögerung oder der Einstellung des Bauvorhabens aufgrund der Eröffnung eines Insolvenzverfahrens über das Vermögen des Bauträgers oder der Nichteröffnung eines solchen Verfahrens mangels kostendeckenden Vermögens erwachsen. Ihre Höhe muss mindestens 10 vom Hundert des vom Erwerber zu entrichtenden Preises betragen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40097190","since":"2008-07-01","amended_by":"BGBl. I Nr. 56/2008"} -->
@@ -151,14 +151,14 @@ language_status: "official"
 (3) Das Pfandrecht nach Abs. 1 und 2 kann auch auf einen Höchstbetrag lauten, bis zu dem die Deckung reichen soll.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40097192","since":"2008-07-01","amended_by":"BGBl. I Nr. 56/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40119941","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Bestellung eines Treuhänders**
 § 12. (1) Der Bauträger ist verpflichtet, spätestens bei der Unterfertigung des Bauträgervertrags einen Treuhänder zu bestellen, dessen Tätigkeit erst mit dem Ende der Sicherungspflicht des Bauträgers (§ 7 Abs. 5) dem jeweiligen Erwerber gegenüber endet. Auf die Bestellung des Treuhänders kann nur verzichtet werden, wenn für alle allfälligen Rückforderungsansprüche des Erwerbers eine schuldrechtliche Sicherung (§ 8) bestellt wird.
 (2) Als Treuhänder kann nur ein Rechtsanwalt (eine Rechtsanwalts-Partnerschaft) oder ein Notar bestellt werden.
 (3) Der Treuhänder hat außer den Verpflichtungen aus diesem Bundesgesetz, aus anderen Vorschriften oder aus Vertrag insbesondere die Pflicht,
 - 1. den Erwerber über die Natur des Vertrags und die wesentlichen Vertragspunkte in rechtlicher Hinsicht zu belehren, insbesondere
-  - a. über die nach dem Vertrag zur Verfügung stehenden Möglichkeiten der Sicherung (§ 7) einschließlich der jeweiligen Rechtsfolgen für den Fall der Eröffnung eines Konkurs- oder Ausgleichsverfahrens über das Vermögen des Bauträgers sowie
+  - a. über die nach dem Vertrag zur Verfügung stehenden Möglichkeiten der Sicherung (§ 7) einschließlich der jeweiligen Rechtsfolgen für den Fall der Eröffnung eines Insolvenzverfahrens über das Vermögen des Bauträgers sowie
   - b. über den Haftrücklass (§ 4 Abs. 4) und seine Rechtsfolgen, und
 - 2. die Erfüllung der Sicherungspflicht des Bauträgers nach diesem Bundesgesetz zu überwachen und
 - 3. dem Erwerber über die von ihm entgegengenommenen Zahlungen entweder laufend, mindestens aber jährlich nach Abschluß des Kalenderjahrs spätestens zum 31. Jänner des Folgejahrs Rechnung zu legen und
@@ -191,10 +191,10 @@ language_status: "official"
 § 15. Rückforderungsansprüche des Erwerbers nach § 14 und aus anderen Rechtsgründen richten sich auch dann gegen den Bauträger, wenn der Erwerber entsprechend dem Bauträgervertrag Zahlungen an Dritte geleistet hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12039330","since":"1997-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40119942","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Abtretung von Ansprüchen auf Grund mangelhafter Leistung**
-§ 16. Ist die Durchsetzung von Gewährleistungs- und Schadenersatzansprüchen auf Grund mangelhafter Leistung gegen den Bauträger durch Eröffnung des Konkurses über sein Vermögen oder aus anderen Gründen unmöglich oder erheblich erschwert, so kann der Erwerber die Abtretung der dem Bauträger gegen Dritte zustehenden Gewährleistungs- und Schadenersatzansprüche auf Grund mangelhafter Leistung verlangen. Der Rechtsübergang tritt mit dem Einlangen des auf die Abtretung gerichteten schriftlichen Verlangens des Erwerbers beim Bauträger ein; für den Dritten gelten die §§ 1395 und 1396 ABGB.
+§ 16. Ist die Durchsetzung von Gewährleistungs- und Schadenersatzansprüchen auf Grund mangelhafter Leistung gegen den Bauträger durch Eröffnung des Insolvenzverfahrens über sein Vermögen oder aus anderen Gründen unmöglich oder erheblich erschwert, so kann der Erwerber die Abtretung der dem Bauträger gegen Dritte zustehenden Gewährleistungs- und Schadenersatzansprüche auf Grund mangelhafter Leistung verlangen. Der Rechtsübergang tritt mit dem Einlangen des auf die Abtretung gerichteten schriftlichen Verlangens des Erwerbers beim Bauträger ein; für den Dritten gelten die §§ 1395 und 1396 ABGB.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40021386","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
