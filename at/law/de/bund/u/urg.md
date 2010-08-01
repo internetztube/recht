@@ -23,10 +23,10 @@ language_status: "official"
 (3) Reorganisationsbedarf ist insbesondere bei einer vorausschauend feststellbaren wesentlichen und nachhaltigen Verschlechterung der Eigenmittelquote anzunehmen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12039429","since":"1997-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40119976","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Ausnahmen**
-§ 2. Dieses Bundesgesetz ist auf Kreditinstitute, Pensionskassen, Versicherungsunternehmen und Wertpapierunternehmen nicht anzuwenden.
+§ 2. Dieses Bundesgesetz ist auf Kreditinstitute, Pensionskassen, Versicherungsunternehmen, Wertpapierunternehmen und Finanzinstitute wie insbesondere Leasinggesellschaften nicht anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12039430","since":"1997-10-01"} -->
@@ -100,7 +100,7 @@ language_status: "official"
 (2) Der Beschluß ist dem Unternehmer zuzustellen. Je eine Ausfertigung ist den in den Reorganisationsplan einbezogenen Personen zu übersenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40118800","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40119977","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Einstellung des Verfahrens**
 § 13. (1) Das Gericht hat das Reorganisationsverfahren einzustellen, wenn
@@ -110,7 +110,7 @@ language_status: "official"
 - 4. der Unternehmer seine Mitwirkungspflichten verletzt oder
 - 5. der Reorganisationsprüfer in seinem Gutachten nicht zu dem Ergebnis gelangt, daß der Reorganisationsplan zweckmäßig ist und gute Aussichten auf dessen Verwirklichung bestehen.
 (2) Der Beschluß ist dem Unternehmer zuzustellen. Je eine Ausfertigung ist den in den Reorganisationsplan einbezogenen Personen zu übersenden.
-(3) Vor Fassung des Beschlusses nach Abs. 1 Z 1 ist der Unternehmer anzuhören. Der Beschluß hat eine Belehrung über die Pflicht des Unternehmers nach § 69 Abs. 2 IO sowie über die Abwendung des Konkurses durch einen Ausgleichsantrag und über dessen Wesen zu enthalten. Je eine Ausfertigung ist samt dem Bericht des Reorganisationsprüfers auch den bevorrechteten Gläubigerschutzverbänden zu übersenden.
+(3) Vor Fassung des Beschlusses nach Abs. 1 Z 1 ist der Unternehmer anzuhören. Der Beschluss hat eine Belehrung über die Pflicht des Unternehmers nach § 69 Abs. 2 IO sowie über die Eröffnung eines Sanierungsverfahrens bei rechtzeitiger Vorlage eines Sanierungsplans zu enthalten. Je eine Ausfertigung des Beschlusses ist samt dem Bericht des Reorganisationsprüfers auch den bevorrechteten Gläubigerschutzverbänden zu übersenden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12039441","since":"1997-10-01"} -->
@@ -135,18 +135,18 @@ language_status: "official"
 § 16. Die bevorrechteten Gläubigerschutzverbände haben an den Unternehmer Anspruch auf Ersatz ihrer Auslagen, die sie für die Vorbereitung des Reorganisationsplans zum Vorteil aller Gläubiger aufgewendet haben, wenn sie vom Unternehmer zu diesem Zweck beigezogen worden sind. Sie haben diesen Anspruch innerhalb von vier Monaten nach Einleitung des Reorganisationsverfahrens beim Gericht anzumelden. Dieses hat über den Anspruch der bevorrechteten Gläubigerschutzverbände nach Anhörung des Unternehmers zu entscheiden. Es hat durch einen vollstreckbaren Beschluß dem Unternehmer die Zahlung an die bevorrechteten Gläubigerschutzverbände aufzutragen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40118801","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40119978","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Anwendung der Insolvenzordnung und der Zivilprozeßordnung**
-§ 17. Soweit in diesem Bundesgesetz nichts anderes angeordnet ist, sind auf das Verfahren die allgemeinen Verfahrensbestimmungen der Insolvenzordnung, ausgenommen § 172 Abs. 3 Satz 4, sowie die Zivilprozeßordnung sinngemäß anzuwenden.
+§ 17. Soweit in diesem Bundesgesetz nichts anderes angeordnet ist, sind auf das Verfahren die allgemeinen Verfahrensbestimmungen der Insolvenzordnung, ausgenommen § 253 Abs. 3 Satz 5, sowie die Zivilprozeßordnung sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40118802","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40119979","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **3. Abschnitt**
 **Wirkungen des Verfahrens**
 **Anfechtungsfristen**
-§ 18. Die für die Anfechtung nach der Insolvenzordnung vom Tag der Konkurseröffnung zu berechnenden Fristen werden um die Dauer des Reorganisationsverfahrens verlängert, wenn es während der Anfechtungsfrist eingestellt worden ist.
+§ 18. Die für die Anfechtung nach der Insolvenzordnung vom Tag der Eröffnung des Insolvenzverfahrens zu berechnenden Fristen werden um die Dauer des Reorganisationsverfahrens verlängert, wenn es während der Anfechtungsfrist eingestellt worden ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12039446","since":"1997-10-01"} -->
@@ -155,11 +155,11 @@ language_status: "official"
 § 19. Die Vereinbarung eines Rücktrittsrechts, der Vertragsauflösung oder der Fälligkeit eines zugezählten Kredits für den Fall der Einleitung eines Reorganisationsverfahrens ist unzulässig.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40118803","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40119980","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Anfechtbarkeit von Überbrückungs- und Reorganisationsmaßnahmen**
 § 20. (1) Überbrückungsmaßnahmen sind Rechtshandlungen während des Verfahrens zur Aufrechterhaltung des gewöhnlichen Geschäftsbetriebs, Reorganisationsmaßnahmen Rechtshandlungen, die im Reorganisationsplan, auf Grund dessen das Verfahren aufgehoben worden ist, beschrieben sind und während des Verfahrens, binnen 30 Tagen nach dessen Aufhebung oder danach, solange ein Reorganisationsprüfer bestellt ist, vorgenommen werden.
-(2) Überbrückungsmaßnahmen, denen der Reorganisationsprüfer zugestimmt hat, und Reorganisationsmaßnahmen können nach §§ 28, 30 und 31 IO nur auf Grund von Umständen angefochten werden, die dem Reorganisationsprüfer nicht bekannt gewesen sind. Die Anfechtung setzt überdies voraus, daß der Anfechtungsgegner die Benachteiligung eines anderen Gläubigers bzw. seine Begünstigung und die entsprechende Absicht des Gemeinschuldners bzw. die Zahlungsunfähigkeit gekannt hat. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus den genannten Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
+(2) Überbrückungsmaßnahmen, denen der Reorganisationsprüfer zugestimmt hat, und Reorganisationsmaßnahmen können nach §§ 28, 30 und 31 IO nur auf Grund von Umständen angefochten werden, die dem Reorganisationsprüfer nicht bekannt gewesen sind. Die Anfechtung setzt überdies voraus, daß der Anfechtungsgegner die Benachteiligung eines anderen Gläubigers bzw. seine Begünstigung und die entsprechende Absicht des Schuldners bzw. die Zahlungsunfähigkeit gekannt hat. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus den genannten Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
 (3) Überbrückungsmaßnahmen, die für die ersten 30 Tage nach Einleitung des Verfahrens ohne Zustimmung des Reorganisationsprüfers vorgenommen werden, können nicht deshalb nach der Insolvenzordnung angefochten werden, weil der Anfechtungsgegner die Zahlungsunfähigkeit kennen mußte. Gleiches gilt für Befriedigungen und Sicherstellungen von Forderungen aus diesen Maßnahmen, solange ein Reorganisationsprüfer bestellt war.
 
 ## § 21
@@ -169,12 +169,12 @@ language_status: "official"
 § 21. Reorganisationsmaßnahmen unterliegen nicht den Bestimmungen des Eigenkapitalersatzrechts.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40070519","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40119981","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **4. Abschnitt**
 **Haftungsbestimmungen**
 **Voraussetzungen der Haftung**
-§ 22. (1) Wird über das Vermögen einer prüfpflichtigen juristischen Person, die ein Unternehmen betreibt, der Konkurs oder der Anschlußkonkurs eröffnet, so haften die Mitglieder des vertretungsbefugten Organs gegenüber der juristischen Person zur ungeteilten Hand, jedoch je Person nur bis zu 100 000 Euro, für die durch die Konkursmasse nicht gedeckten Verbindlichkeiten, wenn sie innerhalb der letzten zwei Jahre vor dem Konkurs- oder Ausgleichsantrag
+§ 22. (1) Wird über das Vermögen einer prüfpflichtigen juristischen Person, die ein Unternehmen betreibt, ein Insolvenzverfahren eröffnet, so haften die Mitglieder des vertretungsbefugten Organs gegenüber der juristischen Person zur ungeteilten Hand, jedoch je Person nur bis zu 100 000 Euro, für die durch die Insolvenzmasse nicht gedeckten Verbindlichkeiten, wenn sie innerhalb der letzten zwei Jahre vor dem Antrag auf Eröffnung eines Insolvenzverfahrens
 - 1. einen Bericht des Abschlußprüfers erhalten haben, wonach die Eigenmittelquote (§ 23) weniger als 8% und die fiktive Schuldentilgungsdauer (§ 24) mehr als 15 Jahre beträgt (Vermutung des Reorganisationsbedarfs), und nicht unverzüglich ein Reorganisationsverfahren beantragt oder nicht gehörig fortgesetzt haben oder
 - 2. einen Jahresabschluß nicht oder nicht rechtzeitig aufgestellt oder nicht unverzüglich den Abschlußprüfer mit dessen Prüfung beauftragt haben.
 (2) Abs. 1 gilt auch für unternehmerisch tätige eingetragene Personengesellschaften, bei denen kein persönlich haftender Gesellschafter mit Vertretungsbefugnis eine natürliche Person ist. Es haften die Mitglieder des vertretungsbefugten Organs des persönlich haftenden Gesellschafters mit Vertretungsbefugnis.
@@ -223,10 +223,10 @@ language_status: "official"
 § 27. Die Haftung entfällt, wenn bewiesen wird, daß die Insolvenz aus anderen Gründen als wegen der Unterlassung der Reorganisation eingetreten ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12039454","since":"1997-10-01"} -->
+<!-- {"label":"§ 28","id":"NOR40119982","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Geltendmachung der Haftung**
-§ 28. (1) Der Anspruch nach § 22 und nach § 25 kann nur vom Masseverwalter für die Konkursmasse geltend gemacht werden.
+§ 28. (1) Der Anspruch nach § 22 und nach § 25 kann nur vom Masse- oder Sanierungsverwalter für die Insolvenzmasse geltend gemacht werden.
 (2) Die juristische Person kann auf den Anspruch nicht verzichten. Gegen den Anspruch kann nicht mit Forderungen an die juristische Person aufgerechnet werden.
 
 ## § 29
