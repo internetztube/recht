@@ -164,7 +164,7 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 (3) Der Geschäftsbetrieb darf erst nach Bewilligung des Geschäftsplanes (§ 20 Abs. 4) aufgenommen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40062575","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40119887","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 § 9. Die Konzession ist zu erteilen, wenn
 - 1. weder die Satzung noch der Geschäftsplan Bestimmungen enthalten, welche die Erfüllung der Verpflichtungen der Pensionskasse oder die ordnungsgemäße Verwaltung der Pensionskasse nicht gewährleisten;
@@ -177,7 +177,7 @@ Ein Bilanzverlust ist von den Eigenmitteln in Abzug zu bringen.
 - 6. der Sitz der Pensionskasse und ihre Hauptverwaltung im Inland liegen;
 - 7. die Pensionskasse in der Rechtsform einer Aktiengesellschaft betrieben wird;
 - 8. (Anm.: aufgehoben durch BGBl. I Nr. 126/1998)
-- 9. bei keinem Mitglied des Vorstandes ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 3, 5 und 6 GewO 1994 vorliegt und über das Vermögen keines der Mitglieder des Vorstandes beziehungsweise keines anderen Rechtsträgers als einer natürlichen Person, auf deren Geschäfte einem Mitglied des Vorstandes maßgebender Einfluss zusteht oder zugestanden ist, der Konkurs eröffnet wurde, es sei denn, im Rahmen des Konkursverfahrens ist es zum Abschluss eines Zwangsausgleiches gekommen, der erfüllt wurde;
+- 9. bei keinem Mitglied des Vorstandes ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 3, 5 und 6 GewO 1994 vorliegt und über das Vermögen keines der Mitglieder des Vorstandes beziehungsweise keines anderen Rechtsträgers als einer natürlichen Person, auf deren Geschäfte einem Mitglied des Vorstandes maßgebender Einfluss zusteht oder zugestanden ist, der Konkurs eröffnet wurde, es sei denn, im Rahmen des Konkursverfahrens ist es zum Abschluss eines Sanierungsplanes gekommen, der erfüllt wurde;
 - 10. gegen kein Mitglied des Vorstandes eine gerichtliche Voruntersuchung wegen einer vorsätzlichen, mit mehr als einjähriger Feiheitsstrafe (Anm.: richtig: Freiheitsstrafe) bedrohten Handlung eingeleitet worden ist, bis zur Rechtskraft der Entscheidung, die das Strafverfahren beendet;
 - 11. die Mitglieder des Vorstandes auf Grund ihrer Vorbildung fachlich geeignet sind und die für den Betrieb der Pensionskasse erforderlichen Eigenschaften und Erfahrungen haben; die fachliche Eignung eines Mitgliedes des Vorstandes setzt voraus, daß dieser in ausreichendem Maße theoretische und praktische Kenntnisse in den beantragten Geschäften gemäß § 1 Abs. 2 sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung einer
   - a) überbetrieblichen Pensionskasse ist anzunehmen, wenn eine zumindest dreijährige leitende Tätigkeit im Pensionskassen-, Bank- oder Versicherungswesen nachgewiesen wird;
@@ -873,11 +873,11 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 (4) Die FMA hat die Gliederung der Quartalsausweise durch Verordnung festzusetzen; bei der Erlassung dieser Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen Bedacht zu nehmen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40118730","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40119888","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Insolvenz**
-§ 37. (1) Über das Vermögen einer Pensionskasse kann ein Ausgleichsverfahren oder ein Vorverfahren nicht eröffnet werden.
-(2) Im Konkurs einer Pensionskasse findet ein Zwangsausgleich nicht statt.
+§ 37. (1) Über das Vermögen einer Pensionskasse kann ein Sanierungsverfahren nicht eröffnet werden.
+(2) Im Konkurs einer Pensionskasse findet ein Sanierungsplanantrag nicht statt.
 (3) Der Antrag auf Eröffnung des Konkurses kann nur von der FMA gestellt werden. § 70 der Insolvenzordnung ist anzuwenden.
 (4) Die einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögenswerte bilden im Konkurs eine Sondermasse (§ 48 Abs. 1 der Insolvenzordnung).
 (5) Durch die Konkurseröffnung enden die Vertragsverhältnisse aus den Pensionskassenverträgen.
