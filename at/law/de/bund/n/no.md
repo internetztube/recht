@@ -213,13 +213,13 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (2) Der Eintritt dieser Rechtsfolge ist durch das Bundesministerium für Justiz nach Anhörung der Notariatskammer festzustellen. Zugleich ist die Enthebung vom bisherigen Amt auszusprechen. Die Notariatskammer hat dem Bundesministerium für Justiz anzuzeigen, wenn die Frist nach dem ersten Absatz nicht eingehalten wurde.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40072128","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40119957","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§. 19. (1) Das Amt eines Notars erlischt:
+§ 19. (1) Das Amt eines Notars erlischt:
 - a) der dem Bundesministerium für Justiz und der Notariatskammer anzuzeigenden, unwiderruflichen und unbedingten Zurücklegung zu einem bestimmten Zeitpunkt;
 - b) durch den Übertritt zur Rechtsanwaltschaft oder zu einem nach § 7 Abs. 1 mit dem Notariat nicht vereinbaren Amt;
 - c) durch den Verlust der österreichischen Staatsbürgerschaft;
-- d) durch die rechtskräftige Eröffnung eines Insolvenzverfahrens oder die rechtskräftige Abweisung eines Antrags auf Eröffnung eines Konkursverfahrens mangels kostendeckenden Vermögens;
+- d) durch die rechtskräftige Eröffnung eines Insolvenzverfahrens oder dessen rechtskräftige Nichteröffnung mangels kostendeckenden Vermögens;
 - e) mit Ablauf des 31. Jänner nach dem Kalenderjahr, in dem der Notar das 70. Lebensjahr vollendet hat;
 - f) durch eine von einem inländischen Gericht ausgesprochene Verurteilung wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe;
 - g) durch die rechtskräftige Bestellung eines Sachwalters oder infolge der bleibenden Unfähigkeit zur Führung des Notariats wegen körperlicher oder geistiger Gebrechen (§ 183);
@@ -1563,13 +1563,13 @@ zu übermitteln.
 (3) In den von der Österreichischen Notariatskammer nach § 140b Abs. 5 zu erlassenden Richtlinien sind unter Bedachtnahme auf die technischen und personellen Möglichkeiten auch die Art der speicherbaren Privaturkunden und der Zeitpunkt der Aufnahme des Betriebs des Urkundenarchivs und der Speicherungspflicht zu regeln.
 
 ## § 140f
-<!-- {"label":"§ 140f","id":"NOR40045532","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 140f","id":"NOR40119958","since":"2010-08-01"} -->
 
-§ 140f. (1) Das “Teilzeitnutzungsregister des österreichischen Notariats” dient der Registrierung der von den Notaren übernommenen Treuhandschaften nach § 10 des Teilzeitnutzungsgesetzes, BGBl. I Nr. 32/1997. Einzutragen sind der Notar, der Eigentümer der Liegenschaft, an der Teilzeitnutzungsrechte bestehen, der Betreiber der Teilzeitnutzungsanlage, das Datum der Nutzungsverträge, die Erwerber der Teilzeitnutzungsrechte, das Ausmaß der Nutzungsrechte (§ 4 Abs. 3 Z 1 lit. a TNG), die Dauer der Nutzungsrechte (§ 4 Abs. 3 Z 1 lit. c TNG) und der Hinweis auf die Reallast des Betreibens der Teilzeitnutzungsanlage nach § 10 Abs. 1 oder die Treuhänderhypothek nach § 10 Abs. 2 TNG.
+§ 140f. (1) Das ,,Teilzeitnutzungsregister des österreichischen Notariats” dient der Registrierung der von den Notaren übernommenen Treuhandschaften nach § 10 des Teilzeitnutzungsgesetzes, BGBl. I Nr. 32/1997. Einzutragen sind der Notar, der Eigentümer der Liegenschaft, an der Teilzeitnutzungsrechte bestehen, der Betreiber der Teilzeitnutzungsanlage, das Datum der Nutzungsverträge, die Erwerber der Teilzeitnutzungsrechte, das Ausmaß der Nutzungsrechte (§ 4 Abs. 3 Z 1 lit. a TNG), die Dauer der Nutzungsrechte (§ 4 Abs. 3 Z 1 lit. c TNG) und der Hinweis auf die Reallast des Betreibens der Teilzeitnutzungsanlage nach § 10 Abs. 1 oder die Treuhänderhypothek nach § 10 Abs. 2 TNG.
 (2) Jeder Notar ist bei Übernahme einer Treuhandschaft gemäß § 10 TNG nach Maßgabe der von der Österreichischen Notariatskammer hiezu erlassenen Richtlinie zur Eintragung der im Abs. 1 genannten Daten, insbesondere unter Angabe des Namens und Geburtsdatums der am Nutzungsvertrag beteiligten natürlichen Personen bzw. des Firmenwortlauts der beteiligten juristischen Personen, im Teilzeitnutzungsregister verpflichtet.
 (3) Der Notar hat den Eigentümer der Liegenschaft und den Betreiber der Teilzeitnutzungsanlage von der Eintragung zu verständigen und jedem Erwerber eine Bestätigung über die Eintragung seines Nutzungsrechts auszufolgen. Die Österreichische Notariatskammer hat jedem der Genannten die Einsichtnahme in das für die jeweilige Teilzeitnutzungsanlage geführte Verzeichnis zu ermöglichen.
 (4) Die Österreichische Notariatskammer hat die registrierten Daten
-- a) bei Anfragen von Verlassenschafts-, Pflegschafts- und Konkursgerichten sowie öffentlichen Notaren als Gerichtskommissär an diese und
+- a) bei Anfragen von Verlassenschafts-, Pflegschafts- und Insolvenzgerichten sowie öffentlichen Notaren als Gerichtskommissär an diese und
 - b) zu Kontrollzwecken an Notare auf deren Verlangen hinsichtlich der von ihnen eingetragenen Daten zu übermitteln.
 (5) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Abfrage des Teilzeitnutzungsregisters (Abfrage nach eingetragenen Objekten, nach Betreibern und Treuhändern), mit Ausnahme des Verzeichnisses der Nutzungsberechtigten, im automationsunterstützten Datenverkehr befugt.
 (6) In den von der Österreichischen Notariatskammer nach § 140b Abs. 4 zu erlassenden Richtlinien ist auch der nach Maßgabe der technischen und personellen Möglichkeiten festzusetzende Zeitpunkt der Aufnahme des Betriebs des Teilzeitnutzungsregisters und der Eintragungspflicht zu regeln.
