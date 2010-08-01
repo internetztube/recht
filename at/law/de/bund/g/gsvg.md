@@ -79,7 +79,7 @@ wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsve
 (5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40110400","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40120880","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 4. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -286,7 +286,7 @@ sowie Personen, die aus der Versicherung gemäß lit. a einen bescheidmäßig zu
 (3) Die Dauer der Selbstversicherung darf die in § 116 Abs. 7 jeweils angegebenen Höchstgrenzen für die Berücksichtigung als Ersatzzeiten nicht überschreiten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40060131","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40120881","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **4. Unterabschnitt**
 **Formalversicherung**
@@ -706,7 +706,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 § 34b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40114576","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 35","id":"NOR40120884","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Verzugszinsen**
 § 35. (1) Die Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, mit dem Ablauf des Kalendermonates fällig, für den sie zu leisten sind. Der Beitragsschuldner hat auf seine Gefahr und Kosten die Beiträge an den Versicherungsträger unaufgefordert einzuzahlen. Sie bilden mit den Beiträgen zur Unfallversicherung eine einheitliche Schuld. Soweit der Versicherungsträger Beiträge für die Allgemeine Unfallversicherungsanstalt (§ 250) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Verzugszinsen, sonstigen Nebengebühren (§ 37 Abs. 2), Gerichts- und Justizverwaltungsgebühren sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
@@ -747,7 +747,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (4) Der dem/der Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen (einschließlich der Sonderzahlungen) nach diesem Bundesgesetz, dem ASVG, BSVG und B-KUVG aufzuteilen. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem ASVG, der Sozialversicherungsanstalt der Bauern und der Versicherungsanstalt öffentlich Bediensteter.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40021914","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 37","id":"NOR40120885","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Verfahren zur Eintreibung der Beiträge**
 § 37. (1) Dem Versicherungsträger ist zur Eintreibung nicht rechtzeitig entrichteter Beiträge die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
@@ -756,10 +756,10 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (4) Als Nebengebühren kann der Versicherungsträger in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen; der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt ein Halbes vom Hundert des einzutreibenden Betrages, mindestens jedoch 1,45 €. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Beiträge dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen. Die vorgeschriebenen und eingehobenen Verwaltungskostenersätze verbleiben dem Versicherungsträger.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12098513","since":"1979-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40120143","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren**
-§ 38. (1) Für die Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sind die jeweils geltenden Vorschriften der Konkurs- und der Ausgleichsordnung maßgebend.
+**Behandlung der Beiträge im Insolvenzverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren**
+§ 38. (1) Für die Behandlung der Beiträge im Insolvenzverfahren sind die Vorschriften der Insolvenzordnung maßgebend.
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von gewerblichen Unternehmungen, Handelsbetrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahr vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
 
 ## § 39
@@ -769,11 +769,11 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 § 39. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412 des Allgemeinen Sozialversicherungsgesetzes) gegeben.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40118712","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40120144","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Verjährung der Beiträge**
-§40. (1) Das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen verjährt binnen drei Jahren vom Tag der Fälligkeit der Beiträge. Diese Verjährungsfrist der Feststellung verlängert sich jedoch auf fünf Jahre, wenn der Versicherte die Erstattung einer Anmeldung bzw. Änderungsmeldung oder Angaben über das Versicherungsverhältnis bzw. über die Grundlagen für die Berechnung der Beiträge unterlassen oder unrichtige Angaben über das Versicherungsverhältnis bzw. über die Grundlagen für die Berechnung der Beiträge gemacht hat, die er bei gehöriger Sorgfalt als unrichtig hätte erkennen müssen. Die Verjährung des Feststellungsrechtes wird durch jede zum Zwecke der Feststellung getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Zahlungspflichtige hievon in Kenntnis gesetzt wird. Die Verjährung ist gehemmt, solange ein Verfahren in Verwaltungssachen bzw. vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Pflichtversicherung oder die Feststellung der Verpflichtung zur Zahlung von Beiträgen anhängig ist.
-(2) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung), unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle des Konkurses oder Ausgleiches des Beitragsschuldners gelten die einschlägigen Vorschriften der Insolvenzordnung und der Ausgleichsordnung.
+§ 40. (1) Das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen verjährt binnen drei Jahren vom Tag der Fälligkeit der Beiträge. Diese Verjährungsfrist der Feststellung verlängert sich jedoch auf fünf Jahre, wenn der Versicherte die Erstattung einer Anmeldung bzw. Änderungsmeldung oder Angaben über das Versicherungsverhältnis bzw. über die Grundlagen für die Berechnung der Beiträge unterlassen oder unrichtige Angaben über das Versicherungsverhältnis bzw. über die Grundlagen für die Berechnung der Beiträge gemacht hat, die er bei gehöriger Sorgfalt als unrichtig hätte erkennen müssen. Die Verjährung des Feststellungsrechtes wird durch jede zum Zwecke der Feststellung getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Zahlungspflichtige hievon in Kenntnis gesetzt wird. Die Verjährung ist gehemmt, solange ein Verfahren in Verwaltungssachen bzw. vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Pflichtversicherung oder die Feststellung der Verpflichtung zur Zahlung von Beiträgen anhängig ist.
+(2) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung), unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle der Eröffnung eines Insolvenzverfahrens über das Vermögen des Beitragsschuldners/der Beitragsschuldnerin gelten die einschlägigen Vorschriften der Insolvenzordnung.
 (3) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
 
 ## § 40a
@@ -785,7 +785,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (3) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind jedoch ausgeschlossen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12098516","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 41","id":"NOR40120886","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Rückforderung ungebührlich entrichteter Beiträge**
 § 41. (1) Zu Ungebühr entrichtete Beiträge können, soweit im folgenden nichts anderes bestimmt wird, zurückgefordert werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung. Der Lauf der Verjährung des Rückforderungsrechtes wird durch Einleitung eines Verwaltungsverfahrens zur Herbeiführung einer Entscheidung, aus der sich die Ungebührlichkeit der Beitragsentrichtung ergibt, bis zu einem Anerkenntnis durch den Versicherungsträger bzw. bis zum Eintritt der Rechtskraft der Entscheidung im Verwaltungsverfahren unterbrochen.
@@ -998,7 +998,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 § 59. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40071085","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 60","id":"NOR40120888","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 60. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -1135,7 +1135,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, in der am
 (2) Wird wahrgenommen, daß Waisenpensionen oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschaftsgerichtes einen anderen Zahlungsempfänger bestellen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12098553","since":"1990-07-01","amended_by":"BGBl. Nr. 295/1990"} -->
+<!-- {"label":"§ 76","id":"NOR40120889","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Rückforderung zu Unrecht erbrachter Leistungen**
 § 76. (1) Der Versicherungsträger hat zu Unrecht erbrachte Geldleistungen sowie den Aufwand für zu Unrecht erbrachte Sachleistungen zurückzufordern, wenn der Leistungsempfänger bzw. Zahlungsempfänger (§ 75) den Bezug (die Erbringung) durch bewußt unwahre Angaben, bewußte Verschweigung maßgebender Tatsachen oder Verletzung der Meldevorschriften und der Auskunftspflicht (§§ 18 bis 20 und 22) herbeigeführt hat oder wenn der Leistungsempfänger bzw. Zahlungsempfänger (§ 75) erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Geldleistungen sind ferner zurückzufordern, wenn und soweit sich wegen eines nachträglich festgestellten Anspruches auf Weiterleistung der Geld- und Sachbezüge herausstellt, daß sie zu Unrecht erbracht wurden.
@@ -1310,7 +1310,7 @@ in Anspruch zu nehmen. Für die Höhe des jeweiligen Zusatzbeitrages gilt Abs. 1
 (3) Der Versicherungsträger hat jährlich bis zum 31. März des Folgejahres, erstmals für das Kalenderjahr 2002 bis zum 31. März 2003, dem Bundesminister für soziale Sicherheit und Generationen einen Bericht darüber vorzulegen, ob und wie die Einnahmen- und Risikostruktur des Versicherungsträgers durch die Optionsmöglichkeit nach Abs. 1 und 2 beeinflusst werden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40061378","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
+<!-- {"label":"§ 86","id":"NOR40120891","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Kostenbeteiligung**
 § 86. (1) Für die vom Versicherungsträger gewährten Sachleistungen mit Ausnahme der Anstaltspflege hat der Versicherte, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, den in der Satzung festgesetzten Kostenanteil zu entrichten. Die Höhe des Kostenanteils ist durch die Satzung unter Bedachtnahme auf
@@ -1994,7 +1994,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 (10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 127b
-<!-- {"label":"§ 127b","id":"NOR40110421","since":"2008-04-18","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 127b","id":"NOR40120895","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 § 127b. (1) Überschreitet in einem Kalenderjahr bei einer oder mehreren die Pflichtversicherung nach dem ASVG begründenden Beschäftigungen und einer oder mehreren die Pflichtversicherung begründenden selbständigen Erwerbstätigkeiten nach diesem Bundesgesetz die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach den Abs. 2 und 3. Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG.
@@ -4321,7 +4321,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Abweichend von § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 203% im Kalenderjahr 2004 der Prozentsatz von 216%.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40102070","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 298","id":"NOR40120905","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 298. (1) Es treten in Kraft:
