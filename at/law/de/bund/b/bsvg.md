@@ -726,7 +726,7 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 § 35. Der Versicherungsträger hat dem Beitragsschuldner auf Verlangen schriftlich mitzuteilen, ob und in welcher Höhe Rückstände an Beiträgen, Beitragszuschlägen und Nebengebühren aushaften.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40022054","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 36","id":"NOR40120833","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Verfahren zur Eintreibung der Beiträge**
 § 36. (1) Dem Versicherungsträger ist zur Eintreibung nicht rechtzeitig entrichteter Beiträge die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
@@ -735,19 +735,19 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (4) Als Nebengebühren kann der Versicherungsträger in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen; der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt ein Halbes vom Hundert des einzutreibenden Betrages, mindestens jedoch 1,45 €. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Beiträge dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen. Die vorgeschriebenen und eingehobenen Verwaltungskostenersätze verbleiben dem Versicherungsträger.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40006055","since":"1979-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40120159","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren**
-§ 37. (1) Für die Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sind die jeweils geltenden Vorschriften der Konkurs- und der Ausgleichsordnung maßgebend.
+**Behandlung der Beiträge im Insolvenzverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren**
+§ 37. (1) Für die Behandlung der Beiträge im Insolvenzverfahren sind die Vorschriften der Insolvenzordnung maßgebend.
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von land- und forstwirtschaftlichen Betrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40118710","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40120160","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Sicherung der Beiträge; Haftung für Beitragsschuldigkeiten**
 § 38. (1) Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412 des Allgemeinen Sozialversicherungsgesetzes) gegeben.
 (2) Wird ein Betrieb übereignet, so haftet der Erwerber für Beiträge, die sein Vorgänger zu zahlen gehabt hätte, unbeschadet der fortdauernden Haftung des Vorgängers sowie der Haftung des Betriebsnachfolgers nach § 1409 ABGB unter Bedachtnahme auf § 1409a ABGB und der Haftung des Erwerbers nach § 25 des Handelsgesetzbuches für die Zeit von höchstens zwölf Monaten vom Tag des Erwerbes zurückgerechnet. Im Fall einer Anfrage beim Versicherungsträger haftet er jedoch nur mit dem Betrag, der ihm als Rückstand ausgewiesen worden ist.
-(3) Abs. 2 gilt nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Konkursmasse, im Wege des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger.
+(3) Abs. 2 gilt nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Insolvenzmasse oder im Wege der Überwachung der SchuldnerInnen durch TreuhänderInnen der GläubigerInnen.
 (4) Geht der Betrieb auf
 - 1. einen Angehörigen des Betriebsvorgängers gemäß Abs. 5,
 - 2. eine am Betrieb des Vorgängers wesentlich beteiligte Person gemäß Abs. 6 oder
@@ -765,12 +765,12 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (8) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Gesellschaft, Kommanditgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40118711","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40120161","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Verjährung der Beiträge**
 § 39. (1) Das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen verjährt bei Beitragsschuldnern und Beitragsmithaftenden binnen drei Jahren vom Tag der Fälligkeit der Beiträge. Diese Verjährungsfrist der Feststellung verlängert sich jedoch auf fünf Jahre, wenn der Pflichtversicherte die Erstattung einer Anmeldung bzw. Änderungsmeldung oder Angaben über die Grundlagen für die Berechnung der Beiträge unterlassen oder unrichtige Angaben über die Grundlagen für die Berechnung der Beiträge gemacht hat, die er bei gehöriger Sorgfalt als unrichtig hätte erkennen müssen. Die Verjährung des Feststellungsrechtes wird durch jede zum Zwecke der Feststellung getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Zahlungspflichtige hievon in Kenntnis gesetzt wird. Die Verjährung ist gehemmt, solange ein Verfahren in Verwaltungssachen bzw. vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Pflichtversicherung oder die Feststellung der Verpflichtung zur Zahlung von Beiträgen anhängig ist.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 113/1986)
-(3) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung) unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle des Konkurses oder Ausgleiches des Beitragsschuldners gelten die einschlägigen Vorschriften der Insolvenzordnung und der Ausgleichsordnung.
+(3) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung) unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle der Eröffnung eines Insolvenzverfahrens über das Vermögen des Beitragsschuldners/der Beitragsschuldnerin gelten die einschlägigen Vorschriften der Insolvenzordnung.
 (4) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
 
 ## § 39a
@@ -782,7 +782,7 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (3) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind ausgeschlossen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40006058","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+<!-- {"label":"§ 40","id":"NOR40120834","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Rückforderung ungebührlich entrichteter Beiträge**
 § 40. (1) Zu Ungebühr entrichtete Beiträge können, soweit im folgenden nichts anderes bestimmt wird, zurückgefordert werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung. Der Lauf der Verjährung des Rückforderungsrechtes wird durch Einleitung eines Verwaltungsverfahrens zur Herbeiführung einer Entscheidung, aus der sich die Ungebührlichkeit der Beitragsentrichtung ergibt, bis zu einem Anerkenntnis durch den Versicherungsträger bzw. bis zum Eintritt der Rechtskraft der Entscheidung im Verwaltungsverfahren unterbrochen.
@@ -805,7 +805,7 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 § 41a. Der Versicherungsträger und das Bundesministerium für soziale Sicherheit und Generationen sowie das Bundesministerium für Gesundheit und Frauen haben die Versicherten (LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Der Versicherungsträger hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für soziale Sicherheit und Generationen bzw. des Bundesministeriums für Gesundheit und Frauen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für soziale Sicherheit und Generationen bzw. das Bundesministerium für Gesundheit und Frauen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend. Der Versicherungsträger ist verpflichtet, in seinen Informations- und Aufklärungsschriften auch fachbezogene Informationen und Aufklärungen des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz bzw. des Bundesministeriums für Gesundheit und Frauen zu veröffentlichen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40027114","since":"2001-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"§ 42","id":"NOR40120835","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Unterstützungsfonds**
 § 42. (1) Der Versicherungsträger kann einen Unterstützungsfonds anlegen.
@@ -946,7 +946,7 @@ mit dem Anpassungsfaktor (§45) zu vervielfachen. Lit.b ist nicht anzuwenden, we
 §55. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes2001 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40071174","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 56","id":"NOR40120837","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 56. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -1103,7 +1103,7 @@ so tritt an die Stelle der Voraussetzung nach Abs. 4 das Erfordernis einer gemei
 (9) Der Ehegatte/die Ehegattin oder der/die eingetragene PartnerIn des/der Pensionsberechtigten kann auf eine bereits erwirkte Auszahlung nach Abs. 4 verzichten und einen ausgesprochenen Verzicht widerrufen. Verzicht und Widerruf bedürfen zu ihrer Rechtswirksamkeit der schriftlichen Form und werden mit dem Letzten des dem Einlangen der Verzichtserklärung bzw. mit dem Ersten des dem Einlangen der Widerrufserklärung beim Versicherungsträger zweitfolgenden Kalendermonates wirksam.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40006093","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
+<!-- {"label":"§ 72","id":"NOR40120838","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Rückforderung zu Unrecht erbrachter Leistungen**
 § 72. (1) Der Versicherungsträger hat zu Unrecht erbrachte Geldleistungen, sowie den Aufwand für zu Unrecht gewährte Heilbehelfe und Anstaltspflege zurückzufordern, wenn der Leistungsempfänger bzw. Zahlungsempfänger (§ 71) den Bezug durch bewußt unwahre Angaben, bewußte Verschweigung maßgebender Tatsachen oder Verletzung der Meldevorschriften und der Auskunftspflicht (§§ 16 bis 18 und 20) herbeigeführt hat oder wenn der Leistungsempfänger bzw. Zahlungsempfänger (§ 71) erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Geldleistungen sind ferner zurückzufordern, wenn und soweit sich wegen eines nachträglich festgestellten Anspruches auf Weiterleistung der Geld- und Sachbezüge herausstellt, daß sie zu Unrecht erbracht wurden.
@@ -1233,7 +1233,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40114620","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 80","id":"NOR40120839","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
@@ -1880,7 +1880,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 (10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40110656","since":"2008-04-18","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 118b","id":"NOR40120841","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 §118b. (1) Überschreitet in einem Kalenderjahr
@@ -3319,7 +3319,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (6) Bedienstete eines Versicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40110685","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 186","id":"NOR40120847","since":"2010-08-01"} -->
 
 **Bestellung der VersicherungsvertreterInnen**
 § 186. (1) Die VersicherungsvertreterInnen sind nach den Abs. 2 und 2a in die Verwaltungskörper des Versicherungsträgers zu entsenden, und zwar unter Bedachtnahme auf ihre fachliche Eignung und auf das Erreichen der Geschlechterparität in den Verwaltungskörpern durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern. Stichtag für die Entsendung ist der 1. Juli des dem Beginn der Amtsdauer (§ 190) vorangegangenen Kalenderjahres.
@@ -3698,7 +3698,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40120848","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 217","id":"NOR40120857","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Mitwirkung von Behörden und gesetzlichen beruflichen Vertretungen**
 § 217. (1) Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben. Die Auskunftspflicht der Finanzämter erstreckt sich nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden ersichtlich sind.
@@ -4712,7 +4712,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) § 26 Abs. 1a in der Fassung der Z 3 tritt rückwirkend mit Ablauf des 31. März 2003 außer Kraft.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40102077","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 287","id":"NOR40120852","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Schlussbestimmungen zu Art.75 Teil 2 des Budgetbegleitgesetzes 2003, BGBl.I Nr.71**
 §287. (1) Es treten in Kraft:
