@@ -154,11 +154,6 @@ Auch alle von Organen der Europäischen Union den nationalen Parlamenten der Mit
 (8) Der Präsident des Bundesrates hat für die unverzügliche Übermittlung der Stellungnahmen an den Bundeskanzler, den Bundesminister für auswärtige Angelegenheiten und an das zuständige Mitglied der Bundesregierung zu sorgen. Wenn der EU-Ausschuß nichts anderes beschließt, sind Stellungnahmen weiters an alle Mitglieder des Bundesrates, den Präsidenten des Nationalrates, die Landtage, die Landeshauptmänner sowie an die in Österreich gewählten Mitglieder des Europäischen Parlaments zu verteilen.
 (9) Über die Verhandlungen des EU-Ausschusses werden - sofern der Ausschuß nicht anderes beschließt oder ein Verlangen gemäß § 13a Abs. 2 gestellt wurde - auszugsweise Darstellungen verfaßt, welche dem Amtlichen Protokoll angeschlossen werden. Auszugsweise Darstellungen über öffentliche Teile von Verhandlungen sind als Beilage zu den Stenographischen Protokollen herauszugeben.
 
-## § 13c
-<!-- {"label":"§ 13c","id":"NOR40117702","since":"2010-05-13","amended_by":"BGBl. I Nr. 27/2010"} -->
-
-§13c. In Angelegenheiten des Subsidiaritätsprüfungsverfahrens gemäß dem Vertrag von Lissabon ermächtigt der Bundesrat den EU-Ausschuss, in seinem Namen begründete Stellungnahmen zu beschließen, die der Präsident gemäß § 7 Abs. 3 der Europäischen Kommission übermittelt.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12012500","since":"1988-07-01"} -->
 
