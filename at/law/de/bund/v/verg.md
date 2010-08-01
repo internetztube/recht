@@ -260,20 +260,20 @@ language_status: "official"
 § 23. Für Verbindlichkeiten des Vereins haftet der Verein mit seinem Vermögen. Organwalter und Vereinsmitglieder haften persönlich nur dann, wenn sich dies aus anderen gesetzlichen Vorschriften oder auf Grund persönlicher rechtsgeschäftlicher Verpflichtung ergibt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40070363","since":"2007-01-01","amended_by":"BGBl. I Nr. 124/2005"} -->
+<!-- {"label":"§ 24","id":"NOR40119862","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-Haftung von Organwaltern und Rechnungsprüfern gegenüber dem Verein
-§24. (1) Verletzt ein Mitglied eines Vereinsorgans unter Missachtung der Sorgfalt eines ordentlichen und gewissenhaften Organwalters seine gesetzlichen oder statutarischen Pflichten oder rechtmäßige Beschlüsse eines zuständigen Vereinsorgans, so haftet es dem Verein für den daraus entstandenen Schaden nach den §§1293 ff ABGB; dies gilt sinngemäß auch für Rechnungsprüfer. Bei der Beurteilung des Sorgfaltsmaßstabs ist eine Unentgeltlichkeit der Tätigkeit zu berücksichtigen. Vereinsmitglieder sind in ihrer Eigenschaft als Teilnehmer der Mitgliederversammlung keine Organwalter.
+**Haftung von Organwaltern und Rechnungsprüfern gegenüber dem Verein**
+§ 24. (1) Verletzt ein Mitglied eines Vereinsorgans unter Missachtung der Sorgfalt eines ordentlichen und gewissenhaften Organwalters seine gesetzlichen oder statutarischen Pflichten oder rechtmäßige Beschlüsse eines zuständigen Vereinsorgans, so haftet es dem Verein für den daraus entstandenen Schaden nach den §§ 1293 ff ABGB; dies gilt sinngemäß auch für Rechnungsprüfer. Bei der Beurteilung des Sorgfaltsmaßstabs ist eine Unentgeltlichkeit der Tätigkeit zu berücksichtigen. Vereinsmitglieder sind in ihrer Eigenschaft als Teilnehmer der Mitgliederversammlung keine Organwalter.
 (2) Organwalter können insbesondere schadenersatzpflichtig werden, wenn sie schuldhaft
 - 1. Vereinsvermögen zweckwidrig verwendet,
 - 2. Vereinsvorhaben ohne ausreichende finanzielle Sicherung in Angriff genommen,
 - 3. ihre Verpflichtungen betreffend das Finanz- und Rechnungswesen des Vereins missachtet,
-- 4. die Eröffnung des Konkursverfahrens über das Vereinsvermögen nicht rechtzeitig beantragt,
+- 4. die Eröffnung des Insolvenzverfahrens über das Vereinsvermögen nicht rechtzeitig beantragt,
 - 5. im Fall der Auflösung des Vereins dessen Abwicklung behindert oder vereitelt oder
 - 6. ein Verhalten, das Schadenersatzpflichten des Vereins gegenüber Vereinsmitgliedern oder Dritten ausgelöst hat, gesetzt
 haben.
 (3) Die Ersatzpflicht tritt nicht ein, wenn die Handlung auf einem seinem Inhalt nach gesetzmäßigen und ordnungsgemäß zustande gekommenen Beschluss eines zur Entscheidung statutengemäß zuständigen Vereinsorgans beruht. Die Ersatzpflicht entfällt jedoch nicht, wenn der Organwalter dieses Vereinsorgan irregeführt hat.
-(4) Für Rechnungsprüfer gelten die Haftungshöchstgrenzen des §275 Abs.2 UGB sinngemäß.
+(4) Für Rechnungsprüfer gelten die Haftungshöchstgrenzen des § 275 Abs. 2 UGB sinngemäß.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40029836","since":"2002-07-01"} -->
@@ -284,10 +284,10 @@ haben.
 (3) Dringt im Fall des Abs. 2 der Verein mit den erhobenen Ansprüchen nicht oder nicht zur Gänze durch, so tragen die betreffenden Mitglieder die aus der Rechtsverfolgung erwachsenden Kosten nach außen zur ungeteilten Hand (Gesamtschuldner) und im Innenverhältnis, sofern nicht anderes vereinbart ist, zu gleichen Teilen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40029837","since":"2002-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR40119863","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Verzicht auf Ersatzansprüche durch den Verein**
-§26. Ein Verzicht auf oder ein Vergleich über Ersatzansprüche des Vereins gegen Organwalter oder Prüfer ist Gläubigern des Vereins gegenüber unwirksam. Anderes gilt nur, wenn der Ersatzpflichtige zahlungsunfähig oder überschuldet ist und sich zur Abwendung oder Beseitigung des Konkurses mit seinen Gläubigern vergleicht.
+§ 26. Ein Verzicht auf oder ein Vergleich über Ersatzansprüche des Vereins gegen Organwalter oder Prüfer ist Gläubigern des Vereins gegenüber unwirksam. Anderes gilt nur, wenn der Ersatzpflichtige zahlungsunfähig oder überschuldet ist und sich zur Überwindung der Zahlungsunfähigkeit oder Überschuldung mit seinen Gläubigern vergleicht.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40029838","since":"2002-07-01"} -->
