@@ -21,10 +21,10 @@ language_status: "official"
 § 1. Ziel dieses Bundesgesetzes ist es, die Diskriminierung von Menschen mit Behinderungen zu beseitigen oder zu verhindern und damit die gleichberechtigte Teilhabe von Menschen mit Behinderungen am Leben in der Gesellschaft zu gewährleisten und ihnen eine selbstbestimmte Lebensführung zu ermöglichen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40066739","since":"2006-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40120693","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Geltungsbereich**
-§ 2. (1) Die Bestimmungen dieses Bundesgesetzes gelten für die Verwaltung des Bundes einschließlich dessen Tätigkeit als Träger von Privatrechten.
+§ 2. (1) Die Bestimmungen dieses Bundesgesetzes gelten für die Verwaltung des Bundes einschließlich der von ihm zu beaufsichtigenden Selbstverwaltung und einschließlich dessen Tätigkeit als Träger von Privatrechten.
 (2) Die Bestimmungen dieses Bundesgesetzes gelten weiters für Rechtsverhältnisse einschließlich deren Anbahnung und Begründung sowie für die Inanspruchnahme oder Geltendmachung von Leistungen außerhalb eines Rechtsverhältnisses, soweit es jeweils um den Zugang zu und die Versorgung mit Gütern und Dienstleistungen geht, die der Öffentlichkeit zur Verfügung stehen, und die unmittelbare Regelungskompetenz des Bundes gegeben ist.
 (3) Ausgenommen vom Geltungsbereich dieses Bundesgesetzes ist der in § 7a des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, geregelte Schutz vor Diskriminierung in der Arbeitswelt.
 
