@@ -65,12 +65,6 @@ Unberührt bleiben:
 - 5. die Vorschrift des Artikels 315 des Handelsgesetzbuches über den Gerichtsstand für Klagen auf Verkauf zurückgehaltener Gegenstände;
 - 6. die Vorschriften des Justizministerialerlasses vom 21. August 1856, R. G. Bl. Nr. 150, über den Gerichtsstand der unehelichen und Findelkinder nach ihrem Austritte aus der Versorgung durch eine öffentliche Anstalt. Für Kinder, welche im Auslande wohnenden Personen in Pflege übergeben werden, bleibt jedoch das Gericht, in dessen Sprengel die Findelanstalt gelegen ist, zur Bestellung des Vormundes und zur Besorgung aller Geschäfte der Vormundschaftsbehörde zuständig.
 
-## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12020758","since":"1895-09-23"} -->
-
-**Artikel VII.**
-Die Vorschriften der Concursordnung über die Gerichtsbarkeit im Concurse und insbesondere die Bestimmungen darüber, inwiefern Klagen beim Concursgerichte zu erheben sind, inwieweit die Zuständigkeit des Concursgerichtes eine ausschließliche ist und in welchen Fällen ein durch die Concurseröffnung unterbrochenes anhängiges Verfahren bei dem Concursgerichte wieder aufzunehmen ist, bleiben in Wirksamkeit.
-
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12020759","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
