@@ -113,11 +113,11 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 § 8. Für die Anpassung der Leistungen nach diesem Bundesgesetz gelten die entsprechenden Bestimmungen des ASVG.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40110393","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40120608","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Wegfall der Alterspension**
 § 9. (1) Die Korridorpension (§ 4 Abs. 2) und die Schwerarbeitspension (§ 4 Abs. 3) fallen in dem Zeitraum weg, in dem die leistungsbeziehende Person vor dem Monatsersten nach der Erreichung des Regelpensionsalters eine Erwerbstätigkeit ausübt, die eine Pflichtversicherung in der Pensionsversicherung begründet oder aus der sie ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt. Dies gilt nicht für Zeiträume, in denen eine Pflichtversicherung nach § 4 Abs. 6 Z 1 bis 4 besteht. Als Zeiten einer Erwerbstätigkeit im Sinne des ersten Satzes gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
-(2) Zum Monatsersten nach der Erreichung des Regelpensionsalters ist die Leistung von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um 0,312% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(2) Zum Monatsersten nach der Erreichung des Regelpensionsalters ist die Leistung mit Ausnahme eines besonderen Steigerungsbetrages nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG – von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um 0,312% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40060234","since":"2005-01-01"} -->
@@ -172,7 +172,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (3) Die Übertragung der Teilgutschrift ist längstens bis zur Vollendung des 7. Lebensjahres des Kindes bei jenem Pensionsversicherungsträger zu beantragen, dem die antragstellende Person leistungszugehörig ist. Dem Antrag muss eine Vereinbarung der Eltern (Stiefeltern, Wahleltern, Pflegeeltern) über die Übertragung zugrunde liegen. Ein Widerruf der Übertragung ist unzulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40120609","since":"2007-07-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40120613","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **ABSCHNITT 4**
 **Parallelrechnung**
