@@ -254,18 +254,18 @@ ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchn
 (2) Soweit der im Absatz 1 genannte Zeitraum drei Monate nicht übersteigt, kann der Dienstnehmer das ganze für diese Zeit gebührende Entgelt ohne Abzug sofort, den Rest zur vereinbarten oder gesetzlichen Zeit fordern. Der Anspruch auf die dem Dienstnehmer gebührende Abfertigung (§§ 22 und 22a) bleibt unberührt.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12092534","since":"1923-11-01"} -->
+<!-- {"label":"§ 30","id":"NOR40119791","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 § 30. (1) Ist der Dienstnehmer unter der ausdrücklichen Bedingung des Dienstantrittes an einem bestimmten Tag oder nur für die Zeit eines vorübergehenden Bedarfes aufgenommen worden, so kann der Dienstgeber vom Vertrage zurücktreten, wenn der Dienstnehmer aus welchem Grunde immer den Dienst an dem bestimmten Tage nicht antritt.
 (2) Außer diesem Falle kann der Dienstgeber vor Antritt des Dienstes vom Vertrage zurücktreten, wenn der Dienstnehmer, ohne durch ein unabwendbares Hindernis gehindert zu sein, den Dienst zur vereinbarten Zeit nicht antritt oder wenn sich infolge eines unabwendbaren Hindernisses der Dienstantritt um mehr als vierzehn Tage verzögert. Das gleiche gilt, wenn ein Grund vorliegt, der den Dienstgeber zur vorzeitigen Entlassung des Dienstnehmers berechtigt.
 (3) Der Dienstnehmer kann vor Antritt des Dienstes vom Vertrage zurücktreten, wenn ein Grund vorliegt, der ihn zum vorzeitigen Austritt aus dem Dienstverhältnisse berechtigt. Das gleiche gilt, wenn sich der Dienstantritt infolge Verschuldens des Dienstgebers oder infolge eines diesen treffenden Zufalles um mehr als vierzehn Tage verzögert. Tritt der Dienstnehmer im letzteren Falle ungeachtet der Verzögerung den Dienst an, so gebührt ihm das Entgelt von dem Tage, an dem der Dienst hätte angetreten werden sollen.
-(4) Wird vor Antritt des Dienstes über das Vermögen des Dienstgebers der Konkurs eröffnet, so kann sowohl der Masseverwalter als der Dienstnehmer vom Vertrage zurücktreten.
+(4) Wird vor Antritt des Dienstes über das Vermögen des Dienstgebers das Insolvenzverfahren eröffnet, so kann sowohl der Masseverwalter, im Sanierungsverfahren mit Eigenverwaltung der Dienstgeber mit Zustimmung des Sanierungsverwalters, als auch der Dienstnehmer vom Vertrag zurücktreten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12092535","since":"1923-11-01"} -->
+<!-- {"label":"§ 31","id":"NOR40119792","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 § 31. (1) Ist der Dienstgeber ohne wichtigen Grund vom Vertrage zurückgetreten oder hat er durch sein schuldbares Verhalten dem Dienstnehmer zum Rücktritte begründeten Anlaß gegeben, so hat er dem Dienstnehmer das Entgelt zu ersetzen, das diesem für den Zeitraum gebührt, der bei ordnungsmäßiger Kündigung durch den Dienstgeber vom Tage des Dienstantrittes bis zur Beendigung des Dienstverhältnisses hätte verstreichen müssen. Wenn das Dienstverhältnis auf bestimmte Zeit eingegangen wurde, hat der Dienstgeber dem Dienstnehmer, falls die vereinbarte Dienstdauer drei Monate nicht übersteigt, das für die ganze Dauer entfallende Entgelt, falls die vereinbarte Dienstdauer dagegen drei Monate übersteigt, den für drei Monate entfallenden Teilbetrag des Entgeltes zu ersetzen. Soweit das Entgelt Naturalbezüge umfaßt, ist deren Wert in Geld zu vergüten. Allfällige, weitere Schadenersatzansprüche werden durch die vorstehenden Bestimmungen nicht berührt.
-(2) Die gleichen Ansprüche stehen dem Dienstnehmer zu, wenn der Masseverwalter vom Vertrage zurückgetreten ist.
+(2) Die gleichen Ansprüche stehen dem Dienstnehmer zu, wenn der Masseverwalter oder der Dienstgeber mit Zustimmung des Sanierungsverwalters vom Vertrag zurückgetreten ist.
 (3) Ist der Dienstnehmer ohne wichtigen Grund vom Vertrage zurückgetreten oder hat er durch sein schuldbares Verhalten dem Dienstgeber zum Rücktritte begründeten Anlaß gegeben, so kann der Dienstgeber Schadenersatz verlangen.
 
 ## § 32
