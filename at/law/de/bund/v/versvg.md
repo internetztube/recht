@@ -148,9 +148,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 13. Wird über das Vermögen des Versicherers der Konkurs eröffnet, so endet das Versicherungsverhältnis mit dem Ablauf eines Monates seit der Konkurseröffnung; bis zu diesem Zeitpunkt bleibt es der Konkursmasse gegenüber wirksam. Soweit die gesetzlichen Bestimmungen über die Beaufsichtigung der privaten Versicherungsunternehmungen besondere Vorschriften über die Wirkungen der Konkurseröffnung enthalten, hat es bei diesen Vorschriften sein Bewenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12026428","since":"1959-04-06"} -->
+<!-- {"label":"§ 14","id":"NOR40119966","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 14. (1) Der Versicherer kann sich für den Fall der Eröffnung des Konkurses oder des Ausgleichsverfahrens über das Vermögen des Versicherungsnehmers die Befugnis ausbedingen, das Versicherungsverhältnis mit einer Frist von einem Monat zu kündigen.
+§ 14. (1) Der Versicherer kann sich für den Fall der Eröffnung des Insolvenzverfahrens über das Vermögen des Versicherungsnehmers die Befugnis ausbedingen, das Versicherungsverhältnis mit einer Frist von einem Monat zu kündigen.
 (2) Das gleiche gilt für den Fall, daß die Zwangsverwaltung der versicherten Liegenschaft bewilligt wird.
 
 ## § 15
@@ -366,7 +366,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 42. Auf eine Vereinbarung, die von den Vorschriften der §§ 37 bis 41a zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40118690","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40119967","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Viertes Kapitel.**
 **Versicherungsagenten.**
@@ -378,7 +378,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 - 4. Prämien nebst Zinsen und Kosten anzunehmen, sofern er sich im Besitz einer vom Versicherer unterzeichneten Prämienrechnung befindet; zur Unterzeichnung genügt eine Nachbildung der eigenhändigen Unterschrift.
 (3) Hat ein Versicherungskunde dem Versicherungsagenten einen für den Versicherer bestimmten Geldbetrag gezahlt, so gilt die Zahlung als direkt an den Versicherer erfolgt. Geldbeträge, die der Versicherer dem Versicherungsagenten zur Weiterleitung an den Versicherungsnehmer zahlt, gelten erst dann als an den Versicherungsnehmer gezahlt, wenn dieser sie tatsächlich erhält.
 (4) Der Versicherungsagent hat gegenüber dem Versicherungskunden die Pflicht, die Informationen gemäß § 137f Abs. 7 bis 8 und § 137g der GewO 1994 unter Beachtung des § 137h der GewO 1994 zu erteilen.
-(5) Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 IO und § 21 AO.
+(5) Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 IO.
 
 ## § 43a
 <!-- {"label":"§ 43a","id":"NOR12037680","since":"1995-01-01"} -->
@@ -594,9 +594,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Der Versicherer ist zur Zahlung an den Versicherungsnehmer nur verpflichtet, wenn dieser ihm gegenüber nachweist, daß der Versicherte seine Zustimmung zur Versicherung erteilt hat.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12026497","since":"1959-04-06"} -->
+<!-- {"label":"§ 77","id":"NOR40119968","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 77. Der Versicherungsnehmer ist nicht verpflichtet, dem Versicherten oder, falls über das Vermögen des Versicherten der Konkurs eröffnet ist, der Konkursmasse den Versicherungsschein auszuliefern, bevor er wegen der ihm gegen den Versicherten in bezug auf die versicherte Sache zustehenden Ansprüche befriedigt ist. Er kann sich für diese Ansprüche aus der Entschädigungsforderung gegen den Versicherer und nach der Einziehung der Forderung aus der Entschädigungssumme vor dem Versicherten und dessen Gläubigern befriedigen.
+§ 77. Der Versicherungsnehmer ist nicht verpflichtet, dem Versicherten oder, falls über das Vermögen des Versicherten ein Insolvenzverfahren eröffnet ist, dem Insolvenzverwalter beziehungsweise dem Treuhänder der Gläubiger den Versicherungsschein auszuliefern, bevor er wegen der ihm gegen den Versicherten in Bezug auf die versicherte Sache zustehenden Ansprüche befriedigt ist. Er kann sich für diese Ansprüche aus der Entschädigungsforderung gegen den Versicherer und nach der Einziehung der Forderung aus der Entschädigungssumme vor dem Versicherten und dessen Gläubigern befriedigen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12026498","since":"1959-04-06"} -->
@@ -1075,9 +1075,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Sind mehrere Dritte vorhanden und übersteigen ihre Forderungen aus der die Verantwortlichkeit des Versicherungsnehmers begründenden Tatsache die Versicherungssumme, so hat der Versicherer nach Maßgabe des Abs. 2 die Forderungen nach dem Verhältnis ihrer Beträge zu berichtigen. Ist hiebei die Versicherungssumme erschöpft, so kann sich ein Dritter, der bei der Verteilung nicht berücksichtigt worden ist, nachträglich auf die Vorschrift des Abs. 1 nicht berufen, wenn der Versicherer mit der Geltendmachung dieser Ansprüche entschuldbarer Weise nicht gerechnet hat.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR12026580","since":"1959-04-06"} -->
+<!-- {"label":"§ 157","id":"NOR40119969","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 157. Ist über das Vermögen des Versicherungsnehmers der Konkurs eröffnet, so kann der Dritte wegen des ihm gegen den Versicherungsnehmer zustehenden Anspruches abgesonderte Befriedigung aus der Entschädigungsforderung des Versicherungsnehmers verlangen.
+§ 157. Ist über das Vermögen des Versicherungsnehmers ein Insolvenzverfahren eröffnet, so kann der Dritte wegen des ihm gegen den Versicherungsnehmer zustehenden Anspruches abgesonderte Befriedigung aus der Entschädigungsforderung des Versicherungsnehmers verlangen.
 
 ## § 158
 <!-- {"label":"§ 158","id":"NOR12037695","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
@@ -1311,11 +1311,11 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (6) Der Vermittler hat in den Fällen des Abs. 5 Anspruch auf jenen Teil der Provision samt Nebengebühren, der dem Verhältnis zwischen der tatsächlichen Laufzeit (Prämienzahlungsdauer) und dem Zeitraum von fünf Jahren oder der vereinbarten kürzeren Laufzeit (Prämienzahlungsdauer) entspricht. Eine Vereinbarung, wonach dem Vermittler ein höherer Provisionsanspruch zusteht, ist unwirksam. Der Vermittler hat dem Versicherer eine Provision insoweit zurückzuzahlen, als sie das Ausmaß des anteiligen Provisionsanspruchs übersteigt.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12026615","since":"1959-04-06"} -->
+<!-- {"label":"§ 177","id":"NOR40119970","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 177. (1) Wird auf den Versicherungsanspruch Zwangsvollstreckung geführt oder wird über das Vermögen des Versicherungsnehmers der Konkurs eröffnet, so kann der namentlich bezeichnete Bezugsberechtigte mit Zustimmung des Versicherungsnehmers an dessen Stelle in den Versicherungsvertrag eintreten. Tritt der Bezugsberechtigte ein, so hat er die Forderungen der betreibenden Gläubiger oder der Konkursmasse bis zur Höhe des Betrages zu befriedigen, dessen Zahlung der Versicherungsnehmer im Falle der Kündigung des Versicherungsvertrages vom Versicherer verlangen kann.
+§ 177.(1) Wird auf den Versicherungsanspruch Zwangsvollstreckung geführt oder wird über das Vermögen des Versicherungsnehmers ein Insolvenzverfahren eröffnet, so kann der namentlich bezeichnete Bezugsberechtigte mit Zustimmung des Versicherungsnehmers an dessen Stelle in den Versicherungsvertrag eintreten. Tritt der Bezugsberechtigte ein, so hat er die Forderungen der betreibenden Gläubiger oder der Insolvenzmasse bis zur Höhe des Betrages zu befriedigen, dessen Zahlung der Versicherungsnehmer im Falle der Kündigung des Versicherungsvertrages vom Versicherer verlangen kann.
 (2) Ist ein Bezugsberechtigter nicht oder nicht namentlich bezeichnet, so steht das gleiche Recht dem Ehegatten und den Kindern des Versicherungsnehmers zu.
-(3) Der Eintritt erfolgt durch Anzeige an den Versicherer. Die Anzeige kann nur innerhalb eines Monates erfolgen, nachdem der Eintrittsberechtigte von der Pfändung Kenntnis erlangt hat oder der Konkurs eröffnet worden ist.
+(3) Der Eintritt erfolgt durch Anzeige an den Versicherer. Die Anzeige kann nur innerhalb eines Monates erfolgen, nachdem der Eintrittsberechtigte von der Pfändung Kenntnis erlangt hat oder das Insolvenzverfahren eröffnet worden ist.
 
 ## § 177a
 <!-- {"label":"§ 177a","id":"NOR12026616","since":"1959-04-06"} -->
