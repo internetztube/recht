@@ -299,20 +299,20 @@ Als ein wichtiger Grund, der den Dienstgeber zur vorzeitigen Entlassung berechti
 (2) Soweit der im Absatz 1 genannte Zeitraum drei Monate nicht übersteigt, kann der Angestellte das ganze für diese Zeit gebührende Entgelt ohne Abzug sofort, den Rest zur vereinbarten oder gesetzlichen (§ 15) Zeit fordern. Der Anspruch auf die dem Angestellten gebührende Abfertigung (§§ 23 und 23a) bleibt unberührt.
 
 ## Art. 1 § 30
-<!-- {"label":"Art. 1 § 30","id":"NOR12092399","since":"1921-07-01"} -->
+<!-- {"label":"Art. 1 § 30","id":"NOR40119877","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **§ 30.**
 (1) Ist der Angestellte unter der ausdrücklichen Bedingung aufgenommen, daß er den Dienst genau an einem festbestimmten Tage anzutreten hat, so kann der Dienstgeber vom Vertrage zurücktreten, wenn der Angestellte, aus welchem Grund immer, den Dienst an dem bestimmten Tage nicht antritt.
 (2) Außer diesem Falle kann der Dienstgeber vor Antritt des Dienstes vom Vertrage zurücktreten, wenn der Angestellte, ohne durch ein unabwendbares Hindernis gehindert zu sein, den Dienst an dem vereinbarten Tage nicht antritt oder wenn sich infolge eines unabwendbaren Hindernisses der Dienstantritt um mehr als vierzehn Tage verzögert. Das gleiche gilt, wenn ein Grund vorliegt, der den Dienstgeber zur vorzeitigen Entlassung des Angestellten berechtigt.
 (3) Der Angestellte kann vor Antritt des Dienstes vom Vertrage zurücktreten, wenn ein Grund vorliegt, der ihn zum vorzeitigen Austritt aus dem Dienstverhältnisse berechtigt. Das gleiche gilt, wenn sich der Dienstantritt infolge Verschuldens des Dienstgebers oder infolge eines diesen treffenden Zufalles um mehr als vierzehn Tage verzögert. Tritt der Angestellte im letzteren Fall ungeachtet der Verzögerung den Dienst an, so gebührt ihm das Entgelt von dem Tage, an dem der Dienst hätte angetreten werden sollen.
-(4) Wird vor Antritt des Dienstes über das Vermögen des Dienstgebers der Konkurs eröffnet, so kann sowohl der Masseverwalter als der Angestellte vom Vertrage zurücktreten.
+(4) Wird vor Antritt des Dienstes über das Vermögen des Dienstgebers das Insolvenzverfahren eröffnet, so kann sowohl der Masseverwalter, im Sanierungsverfahren mit Eigenverwaltung der Dienstgeber mit Zustimmung des Sanierungsverwalters, als auch der Angestellte vom Vertrag zurücktreten.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12092400","since":"1921-07-01"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40119878","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **§ 31.**
 (1) Ist der Dienstgeber ohne wichtigen Grund vom Vertrage zurückgetreten oder hat er durch sein schuldbares Verhalten dem Angestellten zum Rücktritte begründeten Anlaß gegeben, so hat er dem Angestellten das Entgelt zu ersetzen, das diesem für den Zeitraum gebührt, der bei ordnungsmäßiger Kündigung durch den Dienstgeber vom Tage des Dienstantrittes bis zur Beendigung des Dienstverhältnisses hätte verstreichen müssen. Wenn das Dienstverhältnis auf bestimmte Zeit eingegangen wurde, hat der Dienstgeber dem Angestellten, falls die vereinbarte Dienstdauer drei Monate nicht übersteigt, das für die ganze Dauer entfallende Entgelt, falls die vereinbarte Dienstdauer dagegen drei Monate übersteigt, den für drei Monate entfallenden Teilbetrag des Entgeltes zu ersetzen. Allfällige weitere Schadenersatzansprüche werden durch die vorstehenden Bestimmungen nicht berührt.
-(2) Die gleichen Ansprüche stehen dem Angestellten zu, wenn der Masseverwalter vom Vertrage zurückgetreten ist.
+(2) Die gleichen Ansprüche stehen dem Angestellten zu, wenn der Masseverwalter oder der Dienstgeber mit Zustimmung des Sanierungsverwalters vom Vertrag zurückgetreten ist.
 (3) Ist der Angestellte ohne wichtigen Grund vom Vertrage zurückgetreten oder hat er durch sein schuldbares Verhalten dem Dienstgeber zum Rücktritte begründeten Anlaß gegeben, so kann der Dienstgeber Schadenersatz verlangen.
 
 ## Art. 1 § 32

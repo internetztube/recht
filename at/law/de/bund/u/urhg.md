@@ -314,11 +314,11 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (3) Durch die Vorschrift des Absatzes 2 werden andere Rechte, den Vertrag aufzuheben, nicht berührt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40118665","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 32","id":"NOR40120142","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**Konkurs und Ausgleich.**
-§32. (1) Hat der Urheber einem anderen das ausschließliche Recht eingeräumt, ein Werk zu vervielfältigen und zu verbreiten, und wird gegen den Werknutzungsberechtigten das Ausgleichsverfahren oder über sein Vermögen der Konkurs eröffnet, so wird die Anwendung der Vorschriften der Ausgleichsordnung und der Insolvenzordnung über noch nicht erfüllte zweiseitige Verträge dadurch nicht ausgeschlossen, daß der Urheber dem Werknutzungsberechtigten das zu vervielfältigende Werkstück schon vor der Eröffnung des Ausgleichverfahrens oder des Konkurses übergeben hat.
-(2) Ist zur Zeit der Eröffnung des Ausgleichsverfahrens oder des Konkurses mit der Vervielfältigung des Werkes noch nicht begonnen worden, so kann der Urheber vom Vertrag zurücktreten. Auf Antrag des Schuldners oder Masseverwalters hat der Ausgleichs- oder Konkurskommissär eine Frist zu bestimmen, nach deren Ablauf der Urheber den Rücktritt nicht mehr erklären kann.
+**Eröffnung eines Insolvenzverfahrens**
+§ 32. (1) Hat der Urheber einem anderen das ausschließliche Recht eingeräumt, ein Werk zu vervielfältigen und zu verbreiten, und wird über das Vermögen des Werknutzungsberechtigten ein Insolvenzverfahren eröffnet, so wird die Anwendung der Vorschriften der Insolvenzordnung über noch nicht erfüllte zweiseitige Verträge dadurch nicht ausgeschlossen, dass der Urheber dem Werknutzungsberechtigten das zu vervielfältigende Werkstück schon vor der Eröffnung des Insolvenzverfahrens übergeben hat.
+(2) Ist zur Zeit der Eröffnung des Insolvenzverfahrens mit der Vervielfältigung des Werkes noch nicht begonnen worden, so kann der Urheber vom Vertrag zurücktreten. Auf Antrag des Schuldners oder des Insolvenzverwalters hat das Insolvenzgericht eine Frist zu bestimmen, nach deren Ablauf der Urheber den Rücktritt nicht mehr erklären kann.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12024434","since":"1953-10-14","amended_by":"BGBl. Nr. 106/1953"} -->

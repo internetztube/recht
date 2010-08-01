@@ -350,10 +350,10 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 42. Für die Ersatzpflicht des Gründungsprüfers gilt § 275 Abs. 1 bis 4 UGB sinngemäß.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40109172","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 43","id":"NOR40119920","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Verzicht und Vergleich**
-§43. Die Gesellschaft kann auf Ersatzansprüche gegen die Gründer, die neben diesen haftenden Personen und gegen die Mitglieder des Vorstands und des Aufsichtsrats (§§39 bis 41) erst nach fünf Jahren seit der Eintragung der Gesellschaft in das Firmenbuch und nur dann verzichten oder sich darüber vergleichen, wenn die Hauptversammlung zustimmt und nicht eine Minderheit, deren Anteile zwanzig vom Hundert des Grundkapitals erreichen, widerspricht. Die zeitliche Beschränkung gilt nicht, wenn der Ersatzpflichtige zahlungsunfähig ist und sich zur Abwendung oder Beseitigung des Konkurses mit seinen Gläubigern vergleicht.
+§ 43. Die Gesellschaft kann auf Ersatzansprüche gegen die Gründer, die neben diesen haftenden Personen und gegen die Mitglieder des Vorstands und des Aufsichtsrats (§§ 39 bis 41) erst nach fünf Jahren seit der Eintragung der Gesellschaft in das Firmenbuch und nur dann verzichten oder sich darüber vergleichen, wenn die Hauptversammlung zustimmt und nicht eine Minderheit, deren Anteile zwanzig vom Hundert des Grundkapitals erreichen, widerspricht. Die zeitliche Beschränkung gilt nicht, wenn der Ersatzpflichtige zahlungsunfähig oder überschuldet ist und sich zur Überwindung der Zahlungsunfähigkeit oder Überschuldung mit seinen Gläubigern vergleicht.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40109173","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -456,11 +456,11 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 55. Für wiederkehrende Leistungen, zu denen die Aktionäre nach der Satzung neben den Einlagen auf das Grundkapital verpflichtet sind, darf eine den Wert der Leistungen nicht übersteigende Vergütung ohne Rücksicht darauf gezahlt werden, ob die Jahresbilanz einen Bilanzgewinn ergibt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40109187","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 56","id":"NOR40119921","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Haftung der Aktionäre beim Empfang verbotener Zahlungen**
-§56. (1) Die Aktionäre haften den Gläubigern für die Verbindlichkeiten der Gesellschaft, soweit sie entgegen den Vorschriften dieses Bundesgesetzes Zahlungen von der Gesellschaft empfangen haben. Dies gilt nicht, soweit sie Beträge in gutem Glauben als Gewinnanteile bezogen haben.
-(2) Ist über das Vermögen der Gesellschaft der Konkurs eröffnet, so übt während dessen Dauer der Masseverwalter das Recht der Gesellschaftsgläubiger gegen die Aktionäre (Abs.1) aus.
+§ 56. (1) Die Aktionäre haften den Gläubigern für die Verbindlichkeiten der Gesellschaft, soweit sie entgegen den Vorschriften dieses Bundesgesetzes Zahlungen von der Gesellschaft empfangen haben. Dies gilt nicht, soweit sie Beträge in gutem Glauben als Gewinnanteile bezogen haben.
+(2) Ist über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet, so übt während dessen Dauer der Masse- oder Sanierungsverwalter das Recht der Gesellschaftsgläubiger gegen die Aktionäre (Abs. 1) aus.
 (3) Die Gesellschaft kann Beträge nicht zurückfordern, die Aktionäre in gutem Glauben als Gewinnanteile bezogen haben.
 (4) Die Ansprüche nach diesen Vorschriften verjähren in fünf Jahren seit dem Empfang der Zahlung.
 
@@ -664,10 +664,11 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 77. Den Vorstandsmitgliedern kann für ihre Tätigkeit eine Beteiligung am Gewinn gewährt werden, die in einem Anteil am Jahresüberschuß zu bestehen hat.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40109212","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 78","id":"NOR40119922","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Grundsätze für die Bezüge der Vorstandsmitglieder**
-§78. (1) Der Aufsichtsrat hat dafür zu sorgen, daß die Gesamtbezüge der Vorstandsmitglieder (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art) in einem angemessenen Verhältnis zu den Aufgaben des einzelnen Vorstandsmitglieds und zur Lage der Gesellschaft stehen. Dies gilt sinngemäß für Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art. (2) Wird über das Vermögen der Gesellschaft der Konkurs eröffnet und kündigt der Masseverwalter den Anstellungsvertrag eines Vorstandsmitglieds, so kann dieses Ersatz für den ihm durch die Aufhebung des Dienstverhältnisses entstehenden Schaden nur für zwei Jahre seit dem Ablauf des Dienstverhältnisses verlangen.
+§ 78. (1) Der Aufsichtsrat hat dafür zu sorgen, daß die Gesamtbezüge der Vorstandsmitglieder (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art) in einem angemessenen Verhältnis zu den Aufgaben des einzelnen Vorstandsmitglieds und zur Lage der Gesellschaft stehen. Dies gilt sinngemäß für Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art.
+(2) Wird über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet und der Anstellungsvertrag eines Vorstandsmitglieds gemäß § 25 IO aufgelöst, so kann dieses Ersatz für den ihm durch die Aufhebung des Dienstverhältnisses entstehenden Schaden nur für zwei Jahre seit dem Ablauf des Dienstverhältnisses verlangen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40109213","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -706,10 +707,10 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 83. Ergibt sich bei Aufstellung der Jahresbilanz oder einer Zwischenbilanz oder ist anzunehmen, daß ein Verlust in der Höhe des halben Grundkapitals besteht, so hat der Vorstand unverzüglich die Hauptversammlung einzuberufen und dieser davon Anzeige zu machen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40109218","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 84","id":"NOR40119923","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Sorgfaltspflicht und Verantwortlichkeit der Vorstandsmitglieder**
-§84. (1) Die Vorstandsmitglieder haben bei ihrer Geschäftsführung die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters anzuwenden. Über vertrauliche Angaben haben sie Stillschweigen zu bewahren.
+§ 84. (1) Die Vorstandsmitglieder haben bei ihrer Geschäftsführung die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters anzuwenden. Über vertrauliche Angaben haben sie Stillschweigen zu bewahren.
 (2) Vorstandsmitglieder, die ihre Obliegenheiten verletzen, sind der Gesellschaft zum Ersatz des daraus entstehenden Schadens als Gesamtschuldner verpflichtet. Sie können sich von der Schadenersatzpflicht durch den Gegenbeweis befreien, daß sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewendet haben.
 (3) Die Vorstandsmitglieder sind namentlich zum Ersatz verpflichtet, wenn entgegen diesem Bundesgesetz
 - 1. Einlagen an die Aktionäre zurückgewährt,
@@ -720,8 +721,8 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 - 6. Zahlungen geleistet werden, nachdem die Zahlungsunfähigkeit der Gesellschaft eingetreten ist oder sich ihre Überschuldung ergeben hat; dies gilt nicht von Zahlungen, die auch nach diesem Zeitpunkt mit der Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters vereinbar sind,
 - 7. Kredit gewährt wird,
 - 8. bei der bedingten Kapitalerhöhung außerhalb des festgesetzten Zwecks oder vor der vollen Leistung des Gegenwerts Bezugsaktien ausgegeben werden.
-(4) Der Gesellschaft gegenüber tritt die Ersatzpflicht nicht ein, wenn die Handlung auf einem gesetzmäßigen Beschluß der Hauptversammlung beruht. Dadurch, daß der Aufsichtsrat die Handlung gebilligt hat, wird die Ersatzpflicht nicht ausgeschlossen. Die Gesellschaft kann erst nach fünf Jahren seit der Entstehung des Anspruchs und nur dann auf Ersatzansprüche verzichten oder sich darüber vergleichen, wenn die Hauptversammlung zustimmt und nicht eine Minderheit, deren Anteile zwanzig vom Hundert des Grundkapitals erreichen, widerspricht. Die zeitliche Beschränkung gilt nicht, wenn der Ersatzpflichtige zahlungsunfähig ist und sich zur Abwendung oder Beseitigung des Konkurses mit seinen Gläubigern vergleicht.
-(5) Der Ersatzanspruch der Gesellschaft kann auch von den Gläubigern der Gesellschaft geltend gemacht werden, soweit sie von dieser keine Befriedigung erlangen können. Dies gilt jedoch in anderen Fällen als denen des Abs.3 nur dann, wenn die Vorstandsmitglieder die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters gröblich verletzt haben; Abs.2 Satz 2 gilt sinngemäß. Den Gläubigern gegenüber wird die Ersatzpflicht weder durch einen Verzicht oder Vergleich der Gesellschaft noch dadurch aufgehoben, daß die Handlung auf einem Beschluß der Hauptversammlung beruht oder der Aufsichtsrat die Handlung gebilligt hat. Ist über das Vermögen der Gesellschaft der Konkurs eröffnet, so übt während dessen Dauer der Masseverwalter das Recht der Gläubiger gegen die Vorstandsmitglieder aus.
+(4) Der Gesellschaft gegenüber tritt die Ersatzpflicht nicht ein, wenn die Handlung auf einem gesetzmäßigen Beschluß der Hauptversammlung beruht. Dadurch, daß der Aufsichtsrat die Handlung gebilligt hat, wird die Ersatzpflicht nicht ausgeschlossen. Die Gesellschaft kann erst nach fünf Jahren seit der Entstehung des Anspruchs und nur dann auf Ersatzansprüche verzichten oder sich darüber vergleichen, wenn die Hauptversammlung zustimmt und nicht eine Minderheit, deren Anteile zwanzig vom Hundert des Grundkapitals erreichen, widerspricht. Die zeitliche Beschränkung gilt nicht, wenn der Ersatzpflichtige zahlungsunfähig oder überschuldet ist und sich zur Überwindung der Zahlungsunfähigkeit oder Überschuldung mit seinen Gläubigern vergleicht.
+(5) Der Ersatzanspruch der Gesellschaft kann auch von den Gläubigern der Gesellschaft geltend gemacht werden, soweit sie von dieser keine Befriedigung erlangen können. Dies gilt jedoch in anderen Fällen als denen des Abs. 3 nur dann, wenn die Vorstandsmitglieder die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters gröblich verletzt haben; Abs. 2 Satz 2 gilt sinngemäß. Den Gläubigern gegenüber wird die Ersatzpflicht weder durch einen Verzicht oder Vergleich der Gesellschaft noch dadurch aufgehoben, daß die Handlung auf einem Beschluß der Hauptversammlung beruht oder der Aufsichtsrat die Handlung gebilligt hat. Ist über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet, so übt während dessen Dauer der Masse- oder Sanierungsverwalter das Recht der Gläubiger gegen die Vorstandsmitglieder aus.
 (6) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
 ## § 85
@@ -896,10 +897,10 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (4) Für die Aufhebung der Ersatzpflicht gegenüber der Gesellschaft gilt sinngemäß § 84 Abs. 4 Satz 3 und 4.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40109238","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 101","id":"NOR40119924","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Ersatzansprüche der Gläubiger**
-§101. (1) Die Ersatzpflicht besteht auch gegenüber den Gläubigern der Gesellschaft, soweit sie von dieser keine Befriedigung erlangen können. Den Gläubigern gegenüber wird die Ersatzpflicht durch einen Verzicht oder Vergleich der Gesellschaft nicht aufgehoben. Ist über das Vermögen der Gesellschaft der Konkurs eröffnet, so übt während dessen Dauer der Masseverwalter das Recht der Gläubiger aus.
+§ 101. (1) Die Ersatzpflicht besteht auch gegenüber den Gläubigern der Gesellschaft, soweit sie von dieser keine Befriedigung erlangen können. Den Gläubigern gegenüber wird die Ersatzpflicht durch einen Verzicht oder Vergleich der Gesellschaft nicht aufgehoben. Ist über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet, so übt während dessen Dauer der Masse- oder Sanierungsverwalter das Recht der Gläubiger aus.
 (2) Die Ansprüche aus den Vorschriften dieses Abschnittes verjähren in fünf Jahren.
 (3) Die Vorschriften dieses Abschnittes gelten nicht, wenn gesellschaftsfremde Sondervorteile durch Stimmrechtsausübung verfolgt werden.
 
@@ -1542,10 +1543,10 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 § 177. Mit der Eintragung des Beschlusses über die Herabsetzung des Grundkapitals ist das Grundkapital herabgesetzt.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40109299","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 178","id":"NOR40119925","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Gläubigerschutz**
-§178. (1) Den Gläubigern, deren Forderungen begründet worden sind, bevor die Eintragung des Beschlusses bekanntgemacht worden ist, muß, wenn sie sich binnen sechs Monaten nach der Bekanntmachung zu diesem Zweck melden, Sicherheit geleistet werden, soweit sie nicht Befriedigung verlangen können. Die Gläubiger sind in der Bekanntmachung der Eintragung auf dieses Recht hinzuweisen. Das Recht, Sicherheitsleistung zu verlangen, steht solchen Gläubigern nicht zu, die im Fall des Konkurses ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihren Schutz errichteten und staatlich überwachten Deckungsmasse haben.
+§ 178. (1) Den Gläubigern, deren Forderungen begründet worden sind, bevor die Eintragung des Beschlusses bekanntgemacht worden ist, muß, wenn sie sich binnen sechs Monaten nach der Bekanntmachung zu diesem Zweck melden, Sicherheit geleistet werden, soweit sie nicht Befriedigung verlangen können. Die Gläubiger sind in der Bekanntmachung der Eintragung auf dieses Recht hinzuweisen. Das Recht, Sicherheitsleistung zu verlangen, steht solchen Gläubigern nicht zu, die im Insolvenzverfahren ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihren Schutz errichteten und staatlich überwachten Deckungsmasse haben.
 (2) Zahlungen an die Aktionäre dürfen auf Grund der Herabsetzung des Grundkapitals erst geleistet werden, nachdem seit der Bekanntmachung der Eintragung sechs Monate verstrichen sind und nachdem den Gläubigern, die sich rechtzeitig gemeldet haben, Befriedigung oder Sicherheit gewährt worden ist. Auch eine Befreiung der Aktionäre von der Verpflichtung zur Leistung von Einlagen wird nicht vor dem bezeichneten Zeitpunkt und nicht vor Befriedigung oder Sicherstellung der Gläubiger wirksam, die sich rechtzeitig gemeldet haben.
 (3) Das Recht der Gläubiger, Sicherheitsleistung zu verlangen, ist unabhängig davon, ob Zahlungen an die Aktionäre auf Grund der Herabsetzung des Grundkapitals geleistet werden.
 
@@ -1605,11 +1606,11 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 § 186. Die Beträge, die aus der Auflösung der Rücklagen und aus der Kapitalherabsetzung gewonnen werden, dürfen in die gebundenen Rücklagen nur eingestellt werden, soweit diese zehn vom Hundert des Grundkapitals nicht übersteigen; als Grundkapital gilt dabei der Nennbetrag, der sich durch die Herabsetzung ergibt, mindestens aber der nach § 7 zulässige Mindestnennbetrag. Bei der Bemessung der zulässigen Höhe bleiben Beträge, die nach der Beschlußfassung über die Kapitalherabsetzung nach § 229 Abs. 2 Z 2 bis 4 UGB in die gebundenen Rücklagen einzustellen sind, auch dann außer Betracht, wenn ihre Zahlung auf einem Beschluß beruht, der zugleich mit dem Beschluß über die Kapitalherabsetzung gefaßt wird.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR40109308","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 187","id":"NOR40119926","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Gewinnausschüttung. Gläubigerschutz**
-§187. (1) Gewinn darf nicht ausgeschüttet werden, bevor die gebundenen Rücklagen zehn vom Hundert des Grundkapitals erreicht haben; als Grundkapital gilt dabei der Nennbetrag, der sich durch die Herabsetzung ergibt, mindestens aber der nach §7 zulässige Mindestnennbetrag.
-(2) Die Zahlung eines Gewinnanteils von mehr als vier vom Hundert des Grundkapitals ist erst für ein Geschäftsjahr zulässig, das später als zwei Jahre nach der Beschlußfassung über die Kapitalherabsetzung beginnt. Dies gilt nicht, wenn die Gläubiger, deren Forderungen vor der Veröffentlichung der Eintragung des Beschlusses begründet worden waren, befriedigt oder sichergestellt sind, soweit sie sich binnen sechs Monaten nach der Veröffentlichung des Jahresabschlusses, auf Grund dessen die Gewinnverteilung beschlossen ist, zu diesem Zweck gemeldet haben; einer Sicherstellung von Gläubigern bedarf es nicht, denen im Fall des Konkurses ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und staatlich überwachten Deckungsmasse zusteht. Die Gläubiger sind in der Veröffentlichung des Jahresabschlusses oder in einer gesonderten Bekanntmachung gemäß §18 auf das Recht, Befriedigung oder Sicherstellung zu verlangen, hinzuweisen.
+§ 187. (1) Gewinn darf nicht ausgeschüttet werden, bevor die gebundenen Rücklagen zehn vom Hundert des Grundkapitals erreicht haben; als Grundkapital gilt dabei der Nennbetrag, der sich durch die Herabsetzung ergibt, mindestens aber der nach § 7 zulässige Mindestnennbetrag.
+(2) Die Zahlung eines Gewinnanteils von mehr als vier vom Hundert des Grundkapitals ist erst für ein Geschäftsjahr zulässig, das später als zwei Jahre nach der Beschlußfassung über die Kapitalherabsetzung beginnt. Dies gilt nicht, wenn die Gläubiger, deren Forderungen vor der Veröffentlichung der Eintragung des Beschlusses begründet worden waren, befriedigt oder sichergestellt sind, soweit sie sich binnen sechs Monaten nach der Veröffentlichung des Jahresabschlusses, auf Grund dessen die Gewinnverteilung beschlossen ist, zu diesem Zweck gemeldet haben; einer Sicherstellung von Gläubigern bedarf es nicht, denen im Insolvenzverfahren ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und staatlich überwachten Deckungsmasse zusteht. Die Gläubiger sind in der Veröffentlichung des Jahresabschlusses oder in einer gesonderten Bekanntmachung gemäß § 18 auf das Recht, Befriedigung oder Sicherstellung zu verlangen, hinzuweisen.
 (3) Die Beträge, die aus der Auflösung von Rücklagen und aus der Kapitalherabsetzung gewonnen sind, dürfen auch nach diesen Vorschriften nicht als Gewinn ausgeschüttet werden.
 
 ## § 188
@@ -1756,7 +1757,7 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 (3) Für die Klage auf Feststellung der Nichtigkeit eines Jahresabschlusses gegen die Gesellschaft gilt § 201 sinngemäß.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40109345","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 203","id":"NOR40119927","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **ACHTER TEIL**
 **Auflösung und Nichtigkeit der Gesellschaft**
@@ -1765,26 +1766,26 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 **Erster Unterabschnitt**
 **Auflösungsgründe und Anmeldung**
 **Auflösungsgründe**
-§203. (1) Die Aktiengesellschaft wird aufgelöst:
+§ 203. (1) Die Aktiengesellschaft wird aufgelöst:
 - 1. durch Ablauf der in der Satzung bestimmten Zeit;
 - 2. durch Beschluß der Hauptversammlung; dieser bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt. Die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen;
-- 3. durch die Eröffnung des Konkurses über das Vermögen der Gesellschaft;
-- 4. mit der Rechtskraft des Beschlusses, durch den die Eröffnung des Konkurses mangels eines zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögens abgelehnt wird.
+- 3. durch die Eröffnung des Konkursverfahrens über das Vermögen der Gesellschaft;
+- 4. mit der Rechtskraft des Beschlusses, durch den das Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet oder aufgehoben wird.
 (2) Dieser Abschnitt gilt auch, wenn die Aktiengesellschaft aus anderen Gründen aufgelöst wird.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40109346","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 204","id":"NOR40119928","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Anmeldung und Eintragung der Auflösung**
-§204. Der Vorstand hat die Auflösung der Gesellschaft zur Eintragung in das Firmenbuch anzumelden. Die Eröffnung und die Ablehnung der Eröffnung des Konkurses (§203 Abs.1 Z3 und 4) hat das Gericht von Amts wegen einzutragen.
+§ 204. Der Vorstand hat die Auflösung der Gesellschaft zur Eintragung in das Firmenbuch anzumelden. Die Eröffnung des Konkursverfahrens und die Nichteröffnung oder Aufhebung des Insolvenzverfahrens mangels kostendeckenden Vermögens (§ 203 Abs. 1 Z 3 und 4) hat das Gericht von Amts wegen einzutragen.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40109347","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 205","id":"NOR40119929","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Zweiter Unterabschnitt**
 **Abwicklung**
 **Notwendigkeit der Abwicklung**
-§205. (1) Nach der Auflösung der Gesellschaft findet die Abwicklung statt, wenn nicht über das Vermögen der Gesellschaft der Konkurs eröffnet ist.
+§ 205. (1) Nach der Auflösung der Gesellschaft findet die Abwicklung statt, wenn nicht über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet ist.
 (2) Bis zum Schluß der Abwicklung sind die Vorschriften der vorausgehenden Teile anzuwenden, soweit sich aus diesem Unterabschnitt oder aus dem Zweck der Abwicklung nichts anderes ergibt.
 
 ## § 206
@@ -1864,11 +1865,11 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 (4) Stellt sich nachträglich heraus, daß weitere Abwicklungsmaßnahmen nötig sind, so hat auf Antrag eines Beteiligten das Gericht die bisherigen Abwickler neu zu bestellen oder andere Abwickler zu berufen.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40118693","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 215","id":"NOR40119930","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**ortsetzung einer aufgelösten Gesellschaft**
-§215. (1) Ist eine Aktiengesellschaft durch Zeitablauf oder durch Beschluß der Hauptversammlung aufgelöst worden, so kann die Hauptversammlung, solange noch nicht mit der Verteilung des Vermögens unter die Aktionäre begonnen ist, die Fortsetzung der Gesellschaft beschließen. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt; die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
-(2) Gleiches gilt, wenn die Gesellschaft durch die Eröffnung des Konkurses aufgelöst, der Konkurs aber nach Abschluß eines Zwangsausgleichs (§157 Insolvenzordnung) oder mangels Teilnahme oder Vermögens (§166 Insolvenzordnung) oder mit Einverständnis der Gläubiger (§167 Insolvenzordnung) aufgehoben worden ist.
+**Fortsetzung einer aufgelösten Gesellschaft**
+§ 215. (1) Ist eine Aktiengesellschaft durch Zeitablauf oder durch Beschluß der Hauptversammlung aufgelöst worden, so kann die Hauptversammlung, solange noch nicht mit der Verteilung des Vermögens unter die Aktionäre begonnen ist, die Fortsetzung der Gesellschaft beschließen. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt; die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
+(2) Gleiches gilt, wenn die Gesellschaft durch die Eröffnung des Konkursverfahrens aufgelöst, das Konkursverfahren aber durch Bestätigung eines Sanierungsplans (§ 152 IO) oder mit Einverständnis der Gläubiger (§ 123b IO) aufgehoben worden ist.
 (3) Die Abwickler haben die Fortsetzung der Gesellschaft zur Eintragung in das Firmenbuch anzumelden; sie haben bei der Anmeldung nachzuweisen, daß noch nicht mit der Verteilung des Vermögens der Gesellschaft unter die Aktionäre begonnen worden ist.
 (4) Der Fortsetzungsbeschluß hat keine Wirkung, bevor er in das Firmenbuch des Sitzes der Gesellschaft eingetragen worden ist.
 
@@ -2131,27 +2132,27 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (3) Entsprechen die in den Verschmelzungsberichten (§ 220a), den Prüfungsberichten (§ 220b) oder den Berichten der Aufsichtsräte (§ 220c) enthaltenen Erläuterungen des Umtauschverhältnisses oder der baren Zuzahlungen nicht den gesetzlichen Bestimmungen, so ist ein Antrag gemäß § 225c Abs. 2 jedenfalls als zur zweckentsprechenden Rechtsverfolgung gestellt anzusehen (Abs. 1) und hat die übernehmende Gesellschaft überdies die Kosten der rechtsfreundlichen Vertretung der antragstellenden Aktionäre bis zu jenem Zeitpunkt zur Gänze zu tragen, ab dem diese voraussehen konnten, daß sie einen nicht zweckentsprechenden Verfahrensaufwand verursachen.
 
 ## § 225m
-<!-- {"label":"§ 225m","id":"NOR40109384","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 225m","id":"NOR40119931","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Bestellung, Verschwiegenheitspflicht und Vergütungsansprüche der Mitglieder des Gremiums**
-§225m. (1) Zu Mitgliedern des Gremiums dürfen nur Personen bestellt werden, die das 75. Lebensjahr noch nicht vollendet haben und die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
+§ 225m. (1) Zu Mitgliedern des Gremiums dürfen nur Personen bestellt werden, die das 75. Lebensjahr noch nicht vollendet haben und die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
 (2) Der Bundesminister für Justiz hat zu bestellen:
 - 1. den Vorsitzenden und zumindest einen Stellvertreter, die Richter des Ruhestands sein müssen;
-- 2. nach Einholung eines Vorschlags des Präsidiums der Kammer der Wirtschaftstreuhänder zwei Beisitzer und eine ausreichende Anzahl von Ersatzmitgliedern, die die Befugnisse eines Wirtschaftsprüfers und Steuerberaters haben oder diese Befugnisse höchstens zehn Jahre vor ihrer Ernennung durch Verzicht gemäß §42 Abs.1 lit.a WTBO verloren haben müssen;
+- 2. nach Einholung eines Vorschlags des Präsidiums der Kammer der Wirtschaftstreuhänder zwei Beisitzer und eine ausreichende Anzahl von Ersatzmitgliedern, die die Befugnisse eines Wirtschaftsprüfers und Steuerberaters haben oder diese Befugnisse höchstens zehn Jahre vor ihrer Ernennung durch Verzicht gemäß § 42 Abs. 1 lit. a WTBO verloren haben müssen;
 - 3. für den Fall der Beteiligung von börsenotierten Gesellschaften an der Verschmelzung:
   - a) nach Einholung eines Vorschlags der Bundesarbeitskammer einen weiteren Beisitzer und zumindest ein Ersatzmitglied,
   - b) nach Einholung eines Vorschlags der Wirtschaftskammer Österreich einen weiteren Beisitzer und zumindest ein Ersatzmitglied.
 (3) Die Mitglieder des Gremiums werden für eine einheitliche Funktionsperiode von fünf Jahren bestellt; ihre Wiederbestellung ist zulässig. Die Funktionsperiode von Mitgliedern, die innerhalb der einheitlichen Funktionsperiode bestellt worden sind, endet mit deren Ablauf.
-(4) Der Bundesminister für Justiz hat ein Gremiumsmitglied seiner Funktion zu entheben, wenn die Voraussetzungen für seine Bestellung gemäß Abs.1 nicht mehr gegeben sind; statt des enthobenen Gremiumsmitglieds ist ein anderes Mitglied zu bestellen.
+(4) Der Bundesminister für Justiz hat ein Gremiumsmitglied seiner Funktion zu entheben, wenn die Voraussetzungen für seine Bestellung gemäß Abs. 1 nicht mehr gegeben sind; statt des enthobenen Gremiumsmitglieds ist ein anderes Mitglied zu bestellen.
 (5) Die Mitglieder des Gremiums sind zur Verschwiegenheit verpflichtet und bei Ausübung ihrer Tätigkeit an keine Weisungen gebunden; alle ihnen aus ihrer Tätigkeit im Rahmen des Gremiums bekanntgewordenen Tatsachen dürfen sie nur zur Erfüllung ihrer Aufgaben verwerten.
-(6) Für jede angefangene halbe Stunde einer Sitzung des Gremiums haben der Vorsitzende und der Berichterstatter einen Anspruch auf eine Vergütung im Betrag von 146 Euro, die übrigen Mitglieder des Gremiums einen solchen im Betrag von 73 Euro. Die Vergütungen für das Gremium bilden Verfahrenskosten im Sinn des §225l Abs.1.
+(6) Für jede angefangene halbe Stunde einer Sitzung des Gremiums haben der Vorsitzende und der Berichterstatter einen Anspruch auf eine Vergütung im Betrag von 160 Euro, die übrigen Mitglieder des Gremiums einen solchen im Betrag von 80 Euro. Für die Erstattung eines Gutachtens gemäß § 225g Abs. 1 steht den Mitgliedern des Gremiums überdies ein Betrag von insgesamt 2500 Euro, im Fall der Beteiligung einer börsenotierten Gesellschaft von insgesamt 4000 Euro zu; der Vorsitzende hat einen Vorschlag für die Verteilung dieses Betrags auf einzelne oder alle Mitglieder entsprechend ihrem individuellen Zeitaufwand für die Vorbereitung des Gutachtens zu erstatten. Die Vergütungen für das Gremium bilden Verfahrenskosten im Sinn des § 225l Abs. 1.
 
 ## § 226
-<!-- {"label":"§ 226","id":"NOR12038745","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 226","id":"NOR40119932","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Gläubigerschutz**
-§226. (1) Den Gläubigern der beteiligten Gesellschaften ist, wenn sie sich binnen sechs Monaten nach der Veröffentlichung der Eintragung der Verschmelzung zu diesem Zwecke melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können; dieses Recht steht den Gläubigern jedoch nur zu, wenn sie glaubhaft machen, daß durch die Verschmelzung die Erfüllung ihrer Forderung gefährdet wird. Die Gläubiger sind in der Veröffentlichung der Eintragung auf dieses Recht hinzuweisen.
-(2) Das Recht, Sicherheitsleistung zu verlangen, steht solchen Gläubigern nicht zu, die im Fall des Konkurses ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und behördlich überwachten Deckungsmasse haben.
+§ 226. (1) Den Gläubigern der beteiligten Gesellschaften ist, wenn sie sich binnen sechs Monaten nach der Veröffentlichung der Eintragung der Verschmelzung zu diesem Zwecke melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können; dieses Recht steht den Gläubigern jedoch nur zu, wenn sie glaubhaft machen, daß durch die Verschmelzung die Erfüllung ihrer Forderung gefährdet wird. Die Gläubiger sind in der Veröffentlichung der Eintragung auf dieses Recht hinzuweisen.
+(2) Das Recht, Sicherheitsleistung zu verlangen, steht solchen Gläubigern nicht zu, die im Insolvenzverfahren ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und behördlich überwachten Deckungsmasse haben.
 (3) Den Inhabern von Schuldverschreibungen und Genußrechten sind gleichwertige Rechte zu gewähren oder die Änderung der Rechte oder das Recht selbst angemessen abzugelten.
 
 ## § 227

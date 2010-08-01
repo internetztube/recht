@@ -13,16 +13,16 @@ language_status: "official"
 # Exekutionsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40118650","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40120032","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-Erster Theil.
-Execution.
+**Erster Theil.**
+**Execution.**
 **Erster Abschnitt.**
-Allgemeine Bestimmungen.
-Erster Titel.
-Execution aus inländischen Acten und Urkunden.
-Executionstitel.
-§. 1.
+**Allgemeine Bestimmungen.**
+**Erster Titel.**
+**Execution aus inländischen Acten und Urkunden.**
+**Executionstitel.**
+**§. 1.**
 Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im Geltungsgebiete dieses Gesetzes errichteten Acte und Urkunden:
 - 1. Endurtheile und andere in Streitsachen ergangene Urtheile, Beschlüsse und Bescheide der Civilgerichte, wenn ein weiterer Rechtszug dawider ausgeschlossen oder doch ein die Execution hemmendes Rechtsmittel nicht gewährt ist;
 - 2. Zahlungsaufträge, die im Mandats- und Wechselverfahren sowie im Amtshaftungsverfahren erlassen wurden, wenn gegen sie nicht rechtzeitig Einwendungen erhoben worden sind;
@@ -30,18 +30,18 @@ Executionstitel im Sinne des gegenwärtigen Gesetzes sind die nachfolgenden im G
 - 4. gerichtliche Aufkündigungen eines Bestandvertrages über Grundstücke, Gebäude und andere unbewegliche oder gesetzlich für unbeweglich erklärte Sachen, über Schiffmühlen und auf Schiffen errichtete Bauwerke, wenn gegen die Aufkündigung nicht rechtzeitig Einwendungen erhoben worden sind, sowie unter der gleichen Voraussetzung die gerichtlichen Aufträge zur Übergabe oder Übernahme des Bestandgegenstandes;
 - 5. Vergleiche, welche über privatrechtliche Ansprüche vor Civil- oder Strafgerichten abgeschlossen wurden;
 - 6. in Verfahren außer Streitsachen ergangene Beschlüsse, soweit sie nach den dafür geltenden Vorschriften vollstreckbar sind;
-- 7. die im Konkurs- oder Ausgleichsverfahren ergangenen rechtskräftigen gerichtlichen Beschlüsse und die amtlichen Eintragungen in das im Konkurs- oder Ausgleichsverfahren angelegte Anmeldungsverzeichnis, soweit sie nach §61 der Insolvenzordnung oder §54 der Ausgleichsordnung vollstreckbar sind;
+- 7. die im Insolvenzverfahren ergangenen rechtskräftigen gerichtlichen Beschlüsse und die amtlichen Eintragungen in das im Insolvenzverfahren angelegte Anmeldungsverzeichnis, soweit sie nach § 61 IO vollstreckbar sind;
 - 8. rechtskräftige Erkenntnisse der Strafgerichte, welche über die Kosten des Strafverfahrens oder über die privatrechtlichen Ansprüche ergehen oder eine bestellte Sicherheit für verfallen erklären;
 - 9. rechtskräftige Beschlüsse und Entscheidungen der Civil- und Strafgerichte, wodurch gegen Parteien oder deren Vertreter Geldstrafen oder Geldbußen verhängt werden;
 - 10. Entscheidungen über privatrechtliche Ansprüche, welche von Verwaltungsbehörden oder anderen hiezu berufenen öffentlichen Organen gefällt wurden und einem die Execution hemmenden Rechtszuge nicht mehr unterworfen sind, sofern die Execution durch gesetzliche Bestimmungen den Gerichten überwiesen ist;
-- 11. Bescheide der Versicherungsträger (§66 ASGG), mit denen Leistungen zuerkannt oder zurückgefordert werden;
+- 11. Bescheide der Versicherungsträger (§ 66 ASGG), mit denen Leistungen zuerkannt oder zurückgefordert werden;
 - 12. in Angelegenheiten des öffentlichen Rechtes ergangene rechtskräftige Erkenntnisse des Reichsgerichtes, der Verwaltungsbehörden oder anderer hiezu berufener öffentlicher Organe, sofern die Execution durch gesetzliche Bestimmungen den Gerichten überwiesen ist;
 - 13. die über direkte Steuern, Gebühren und Sozialversicherungsbeiträge sowie über Landes-, Bezirks- und Gemeindezuschläge ausgefertigten, nach den darüber bestehenden Vorschriften vollstreckbaren Zahlungsaufträge und Rückstandsausweise;
-- 14. rechtskräftige Entscheidungen der in Z10 und 12 genannten Behörden und öffentlichen Organe, durch welche Geldstrafen oder Geldbußen verhängt werden oder der Ersatz der Kosten eines Verfahrens auferlegt wird, soferne die Execution durch gesetzliche Bestimmungen den Gerichten überwiesen ist;
+- 14. rechtskräftige Entscheidungen der in Z 10 und 12 genannten Behörden und öffentlichen Organe, durch welche Geldstrafen oder Geldbußen verhängt werden oder der Ersatz der Kosten eines Verfahrens auferlegt wird, soferne die Execution durch gesetzliche Bestimmungen den Gerichten überwiesen ist;
 - 15. Vergleiche, welche vor einem Gemeindevermittlungsamte, vor Polizeibehörden oder vor anderen zur Aufnahme von Vergleichen berufenen öffentlichen Organen abgeschlossen wurden, falls denselben durch die bestehenden Vorschriften die Wirkung eines gerichtlichen Vergleiches beigelegt ist;
 - 16. die einer Anfechtung vor einer höheren schiedsgerichtlichen Instanz nicht mehr unterliegenden Sprüche von Schiedsrichtern und Schiedsgerichten und die vor diesen abgeschlossenen Vergleiche;
-- 17. die im §. 3 des Gesetzes vom 25.Juli 1871, R. G. Bl. Nr.75, bezeichneten Notariatsacte;
-- 18. (Anm.: Aufgehoben durch Art.V, Z1, lit.c, BGBl. Nr.135/1983)
+- 17. die im §. 3 des Gesetzes vom 25. Juli 1871, R. G. Bl. Nr. 75, bezeichneten Notariatsacte;
+- 18. (Anm.: aufgehoben durch Art. V, Z 1, lit. c, BGBl. Nr. 135/1983)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40066123","since":"2005-07-06","amended_by":"BGBl. I Nr. 68/2005"} -->

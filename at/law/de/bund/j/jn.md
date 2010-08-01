@@ -368,13 +368,13 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 § 40a. In welchem Verfahren eine Rechtssache zu behandeln und zu erledigen ist, richtet sich nicht nach der Bezeichnung durch die Partei, sondern nach dem Inhalt des Begehrens und des Vorbringens der Partei. Ist zweifelhaft, welches Verfahren anzuwenden ist, so hat das Gericht darüber zu entscheiden; dieser Beschluß ist selbständig anfechtbar.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12020819","since":"1898-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40119946","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Prüfung der Zuständigkeit.**
 **§. 41.**
 (1) Sobald eine Rechtssache der streitigen oder freiwilligen Gerichtsbarkeit bei einem Gerichte anhängig wird, hat dasselbe seine Zuständigkeit von amtswegen zu prüfen.
 (2) Diese Prüfung erfolgt in bürgerlichen Streitsachen auf Grund der Angaben des Klägers, dafern diese nicht dem Gerichte bereits als unrichtig bekannt sind.
-(3) In nicht streitigen bürgerlichen Rechtssachen jedoch, ferner im Executionsverfahren, sowie bei Erlassung einstweiliger Verfügungen und bei Eröffnung des Concurses hat das Gericht, ohne an die Angaben der Parteien gebunden zu sein, die für die Zuständigkeit maßgebenden Verhältnisse von amtswegen zu untersuchen. Es kann zu diesem Zwecke von den Betheiligten alle nöthigen Aufklärungen fordern.
+(3) In nicht streitigen bürgerlichen Rechtssachen jedoch, ferner im Executionsverfahren, sowie bei Erlassung einstweiliger Verfügungen und bei Eröffnung eines Insolvenzverfahrens hat das Gericht, ohne an die Angaben der Parteien gebunden zu sein, die für die Zuständigkeit maßgebenden Verhältnisse von amtswegen zu untersuchen. Es kann zu diesem Zwecke von den Betheiligten alle nöthigen Aufklärungen fordern.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12039777","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
@@ -396,10 +396,10 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (3) Wenn über die Streitsache der Einzelrichter eines Gerichtshofes zu entscheiden hat (§ 7a), kann die Einrede der Unzuständigkeit nicht darauf gestützt werden, daß für die Streitsache ein anderer Gerichtshof sachlich zuständig ist. Ebenso kann in Streitsachen, die vor ein Bezirksgericht gehören, die Einrede der Unzuständigkeit nicht darauf gestützt werden, daß für die Streitsache ein anderes Bezirksgericht sachlich zuständig ist.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12039779","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 44","id":"NOR40119947","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **§. 44.**
-(1) Ist für eine zur nichtstreitigen Gerichtsbarkeit gehörige Rechtssache, ferner im Exekutionsverfahren, im Verfahren bei Erlassung einstweiliger Verfügungen sowie im Konkursverfahren ein anderes als das angerufene Gericht sachlich oder örtlich zuständig, so hat letzteres seine Unzuständigkeit in jeder Lage des Verfahrens von Amts wegen oder auf Antrag durch Beschluß auszusprechen und, sofern ihm die Bestimmung des zuständigen Gerichts nach den Verhältnissen des einzelnen Falles möglich ist, die Rechtssache an das örtlich oder sachlich zuständige Gericht zu überweisen.
+(1) Ist für eine zur nichtstreitigen Gerichtsbarkeit gehörige Rechtssache, ferner im Exekutionsverfahren, im Verfahren bei Erlassung einstweiliger Verfügungen sowie im Insolvenzverfahren ein anderes als das angerufene Gericht sachlich oder örtlich zuständig, so hat letzteres seine Unzuständigkeit in jeder Lage des Verfahrens von Amts wegen oder auf Antrag durch Beschluß auszusprechen und, sofern ihm die Bestimmung des zuständigen Gerichts nach den Verhältnissen des einzelnen Falles möglich ist, die Rechtssache an das örtlich oder sachlich zuständige Gericht zu überweisen.
 (2) Von diesem ohne vorhergehende mündliche Verhandlung zu fassenden Überweisungsbeschluß sind die Parteien durch das Gericht zu verständigen, an das die Sache überwiesen worden ist.
 (3) Das Gericht, welches seine Unzuständigkeit ausgesprochen hat, ohne einen Überweisungsbeschluß zu fassen, kann bis zum Eintritt der Rechtskraft jenes Ausspruches alle zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthigen Verfügungen treffen.
 

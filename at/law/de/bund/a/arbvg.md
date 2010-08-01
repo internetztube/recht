@@ -1941,7 +1941,7 @@ notwendigen Voraussetzungen zu schaffen und die erforderlichen Mittel bereitzust
 § 175. Die Organe der Arbeitnehmerschaft (§ 173 Abs. 1) und die zentrale Leitung haben mit dem Willen zur Verständigung unter Beachtung ihrer jeweiligen Rechte und gegenseitigen Verpflichtungen zusammenzuarbeiten.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12112291","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 176","id":"NOR40119789","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Begriff der Unternehmensgruppe**
 §176. (1) Als Unternehmensgruppe im Sinne des V. Teiles gilt jede Gruppe von Unternehmen, die aus einem herrschenden und den von diesem abhängigen Unternehmen besteht.
@@ -1953,7 +1953,7 @@ notwendigen Voraussetzungen zu schaffen und die erforderlichen Mittel bereitzust
 (4) Wenn mehrere Unternehmen einer Unternehmensgruppe die in Abs.3 genannten Kriterien erfüllen, so gilt das Unternehmen, das das in Abs.3 Z1 genannte Kriterium erfüllt, als herrschendes Unternehmen. Wenn keines der Unternehmen das in Abs.3 Z1 genannte Kriterium erfüllt, so gilt das Unternehmen, das das in Abs.3 Z2 genannte Kriterium erfüllt, als herrschendes Unternehmen, wenn auch keines der Unternehmen das in Abs.3 Z2 genannte Kriterium erfüllt, so gilt das Unternehmen, das das in Abs.3 Z3 genannte Kriterium erfüllt, als herrschendes Unternehmen.
 (5) Den Stimm- und Ernennungsrechten des herrschenden Unternehmens sind die Rechte aller abhängigen Unternehmen sowie aller natürlichen und juristischen Personen, die zwar in eigenem Namen, aber für Rechnung des herrschenden oder eines anderen abhängigen Unternehmens handeln, hinzuzurechnen.
 (6) Keine herrschenden Unternehmen sind Kreditinstitute, sonstige Finanzinstitute sowie Versicherungs- und Beteiligungsgesellschaften im Sinne des Art.3 Abs.5 lit.a und c der Verordnung (EWG) Nr.4064/89 des Rates über die Kontrolle von Unternehmenszusammenschlüssen.
-(7) Ein beherrschender Einfluß ist nicht allein schon auf Grund der Tatsache gegeben, daß eine beauftragte Person ihre Funktionen gemäß den für die Liquidation, den Konkurs, den Ausgleich oder ein ähnliches Verfahren geltenden Bestimmungen ausübt.
+(7) Ein beherrschender Einfluss ist nicht allein schon aufgrund der Tatsache gegeben, dass eine beauftragte Person ihre Funktionen gemäß den für die Liquidation, das Insolvenzverfahren oder ein ähnliches Verfahren geltenden Bestimmungen ausübt.
 (8) Maßgebend für die Feststellung, ob ein Unternehmen ein herrschendes Unternehmen ist, ist das Recht des Mitgliedstaates, in dem das Unternehmen seinen Sitz hat. Wenn das herrschende Unternehmen nicht in einem Mitgliedstaat ansässig ist, so kommt das Recht jenes Mitgliedstaates zur Anwendung, in dem das als Vertreter benannte Unternehmen oder, in Ermangelung eines solchen, in dem das Unternehmen, das die höchste Anzahl von Arbeitnehmern in den Mitgliedstaaten aufweist, liegt.
 (9) Abs.2 und 3 sind nicht anzuwenden, wenn ein Unternehmen, das dem Recht eines anderen Mitgliedstaates unterliegt, nach diesem Recht als herrschendes Unternehmen gilt, weil es ein vorrangiges Kriterium im Sinne des Abs.4 erfüllt oder den Beweis erbringt, daß es in sonstiger Weise einen beherrschenden Einfluß ausüben kann.
 (10) Wenn eine Unternehmensgruppe andere Unternehmensgruppen im Sinne von §171 Abs.1 Z2 umfaßt, ist der Europäische Betriebsrat auf der Ebene des die übergeordnete Unternehmensgruppe beherrschenden Unternehmens zu errichten.

@@ -232,18 +232,18 @@ Die Gesellschaft wird durch die von den Geschäftsführern in ihrem Namen geschl
 § 24a. Geschäftsführer sind der Gesellschaft gegenüber für die Dauer von fünf Jahren nach Beendigung ihrer Organstellung verpflichtet, im Rahmen des Zumutbaren Auskunft über die Geschäfte und Vermögenswerte der Gesellschaft aller Art zu geben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12023012","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 25","id":"NOR40119917","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§25.
+**§ 25.**
 (1) Die Geschäftsführer sind der Gesellschaft gegenüber verpflichtet, bei ihrer Geschäftsführung die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden.
 (2) Geschäftsführer, die ihre Obliegenheiten verletzen, haften der Gesellschaft zur ungeteilten Hand für den daraus entstandenen Schaden.
 (3) Insbesondere sind sie zum Ersatze verpflichtet, wenn
 - 1. gegen die Vorschriften dieses Gesetzes oder des Gesellschaftsvertrages Gesellschaftsvermögen verteilt wird, namentlich Stammeinlagen oder Nachschüsse an Gesellschafter gänzlich oder teilweise zurückgegeben, Zinsen oder Gewinnanteile ausgezahlt, für die Gesellschaft eigene Geschäftsanteile erworben, zum Pfande genommen oder eingezogen werden;
-- 2. nach dem Zeitpunkte, in dem sie die Eröffnung des Konkurses zu begehren verpflichtet waren, Zahlungen geleistet werden.
+- 2. nach dem Zeitpunkte, in dem sie die Eröffnung des Insolvenzverfahrens zu begehren verpflichtet waren, Zahlungen geleistet werden.
 (4) Ein Geschäftsführer haftet der Gesellschaft auch für den ihr aus einem Rechtsgeschäfte erwachsenen Schaden, das er mit ihr im eigenen oder fremden Namen abgeschlossen hat, ohne vorher die Zustimmung des Aufsichtsrates oder, wenn kein Aufsichtsrat besteht, sämtlicher übriger Geschäftsführer erwirkt zu haben.
 (5) Soweit der Ersatz zur Befriedigung der Gläubiger erforderlich ist, wird die Verpflichtung der Geschäftsführer dadurch nicht aufgehoben, daß sie in Befolgung eines Beschlusses der Gesellschafter gehandelt haben.
 (6) Die Ersatzansprüche verjähren in fünf Jahren.
-(7) Auf diese Ersatzansprüche finden die Bestimmungen des §10, Absatz 6, Anwendung.
+(7) Auf diese Ersatzansprüche finden die Bestimmungen des § 10, Absatz 6, Anwendung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12023013","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -861,18 +861,18 @@ Der Erwerb und die Pfandnahme eigener Geschäftsanteile durch die Gesellschaft i
 (5) Die Ansprüche der Gesellschaft verjähren in fünf Jahren, sofern sie nicht beweist, daß der Ersatzpflichtige die Widerrechtlichkeit der Zahlung kannte.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12023126","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 84","id":"NOR40119918","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **III. Hauptstück.**
-Auflösung.
+**Auflösung.**
 **Erster Abschnitt.**
-Auflösung.
-§84.
+**Auflösung.**
+**§ 84.**
 (1) Die Gesellschaft mit beschränkter Haftung wird aufgelöst:
 - 1. durch Ablauf der im Gesellschaftsvertrage bestimmten Zeit;
 - 2. durch Beschluß der Gesellschafter, welcher der notariellen Beurkundung bedarf;
-- 3. durch Beschluß auf Fusion mit einer Aktiengesellschaft oder einer anderen Gesellschaft mit beschränkter Haftung (§96);
-- 4. durch Eröffnung des Konkurses;
+- 3. durch Beschluß auf Fusion mit einer Aktiengesellschaft oder einer anderen Gesellschaft mit beschränkter Haftung (§ 96);
+- 4. durch die Eröffnung des Konkursverfahrens oder mit der Rechtskraft eines Beschlusses, durch den das Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet oder aufgehoben wird;
 - 5. durch Verfügung der Verwaltungsbehörde;
 - 6. durch Beschluß des Handelsgerichtes.
 (2) Im Gesellschaftsvertrage können weitere Auflösungsgründe festgesetzt sein.

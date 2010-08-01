@@ -1267,10 +1267,10 @@ language_status: "official"
 § 297. Eben so gehören zu den unbeweglichen Sachen diejenigen, welche auf Grund und Boden in der Absicht aufgeführt werden, daß sie stets darauf bleiben sollen, als: Häuser und andere Gebäude mit dem in senkrechter Linie darüber befindlichen Luftraume; ferner: nicht nur Alles, was erd- mauer- niet- und nagelfest ist, als: Braupfannen, Branntweinkessel und eingezimmerte Schränke, sondern auch diejenigen Dinge, die zum anhaltenden Gebrauche eines Ganzen bestimmt sind: z. B. Brunneneimer, Seile, Ketten, Löschgeräthe und dergleichen.
 
 ## § 297a
-<!-- {"label":"§ 297a","id":"NOR12018023","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 297a","id":"NOR40120163","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Maschinen.**
-§297a. Werden mit einer unbeweglichen Sache Maschinen in Verbindung gebracht, so gelten sie nicht als Zugehör, wenn mit Zustimmung des Eigentümers der Liegenschaft im öffentlichen Buch angemerkt wird, daß die Maschinen Eigentum eines anderen sind. Werden sie als Ersatz an Stelle solcher Maschinen angebracht, die als Zugehör anzusehen waren, so ist zu dieser Anmerkung auch die Zustimmung der früher eingetragenen bücherlich Berechtigten erforderlich. Die Anmerkung verliert mit Ablauf von fünf Jahren nach der Eintragung ihre Wirkung; durch das Konkurs- oder Zwangsversteigerungsverfahren wird der Ablauf der Frist gehemmt.
+§ 297a. Werden mit einer unbeweglichen Sache Maschinen in Verbindung gebracht, so gelten sie nicht als Zugehör, wenn mit Zustimmung des Eigentümers der Liegenschaft im öffentlichen Buch angemerkt wird, daß die Maschinen Eigentum eines anderen sind. Werden sie als Ersatz an Stelle solcher Maschinen angebracht, die als Zugehör anzusehen waren, so ist zu dieser Anmerkung auch die Zustimmung der früher eingetragenen bücherlich Berechtigten erforderlich. Die Anmerkung verliert mit Ablauf von fünf Jahren nach der Eintragung ihre Wirkung; durch das Insolvenz- oder Zwangsversteigerungsverfahren wird der Ablauf der Frist gehemmt.
 
 ## § 298
 <!-- {"label":"§ 298","id":"NOR12018024","since":"1812-01-01"} -->
@@ -5291,10 +5291,10 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 § 1023. Die von einem Körper (Gemeinschaft) ausgestellten und übernommenen Vollmachten werden durch die Erlöschung der Gemeinschaft aufgehoben.
 
 ## § 1024
-<!-- {"label":"§ 1024","id":"NOR12018753","since":"1812-01-01"} -->
+<!-- {"label":"§ 1024","id":"NOR40120164","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**oder Concurs.**
-§1024. Verfällt der Machtgeber in Concurs; so sind alle Handlungen, die der Gewalthaber nach Kundmachung des Concurses im Nahmen des Concurs-Schuldners unternommen hat, ohne Rechtskraft. Eben so erklärt die Verhängung des Concurses über das Vermögen des Machthabers schon an und für sich die ertheilte Vollmacht für aufgehoben.
+**oder ein Insolvenzverfahren**
+§ 1024. Wird über das Vermögen des Machtgebers das Insolvenzverfahren eröffnet, so sind Vertretungshandlungen des Machthabers ab der Bekanntmachung der Insolvenzeröffnung nicht rechtswirksam. Durch die Eröffnung des Insolvenzverfahrens über das Vermögen des Machthabers erlischt dessen Vollmacht.
 
 ## § 1025
 <!-- {"label":"§ 1025","id":"NOR12018754","since":"1812-01-01"} -->
@@ -5957,10 +5957,10 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (4) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 ## § 1161
-<!-- {"label":"§ 1161","id":"NOR40118645","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 1161","id":"NOR40120165","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**Konkurs.**
-§1161. Welche Wirkungen die Eröffnung des Konkurses über das Vermögen des Dienstgebers auf das Dienstverhältnis hat, bestimmt die Insolvenzordnung.
+**Insolvenzverfahren**
+§ 1161. Welche Wirkungen die Eröffnung des Insolvenzverfahrens über das Vermögen des Dienstgebers auf das Dienstverhältnis hat, bestimmt die Insolvenzordnung.
 
 ## § 1162
 <!-- {"label":"§ 1162","id":"NOR12018898","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -6991,9 +6991,9 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1355. Der Bürge kann in der Regel erst dann belanget werden, wenn der Hauptschuldner auf des Gläubigers gerichtliche oder außergerichtliche Einmahnung seine Verbindlichkeit nicht erfüllet hat.
 
 ## § 1356
-<!-- {"label":"§ 1356","id":"NOR12019101","since":"1812-01-01"} -->
+<!-- {"label":"§ 1356","id":"NOR40120166","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§1356. Der Bürge kann aber, selbst wenn er sich ausdrücklich nur für den Fall verbürget hat, daß der Hauptschuldner zu zahlen unvermögend sey, zuerst belanget werden, wenn der Hauptschuldner in Concurs verfallen, oder wenn er zur Zeit, als die Zahlung geleistet werden sollte, unbekannten Aufenthaltes, und der Gläubiger keiner Nachlässigkeit zu beschuldigen ist.
+§ 1356. Der Bürge kann aber, selbst wenn er sich ausdrücklich nur für den Fall verbürget hat, daß der Hauptschuldner zu zahlen unvermögend sey, zuerst belanget werden, wenn über das Vermögen des Hauptschuldners das Insolvenzverfahren eröffnet wurde oder wenn der Hauptschuldner zu der Zeit, als die Zahlung geleistet werden sollte, unbekannten Aufenthaltes, und der Gläubiger keiner Nachlässigkeit zu beschuldigen ist.
 
 ## § 1357
 <!-- {"label":"§ 1357","id":"NOR12019102","since":"1812-01-01"} -->
@@ -7296,9 +7296,9 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (3) Entgegenstehende Vereinbarungen zwischen Veräußerer und Übernehmer zum Nachteile der Gläubiger sind diesen gegenüber unwirksam.
 
 ## § 1409a
-<!-- {"label":"§ 1409a","id":"NOR12019155","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 1409a","id":"NOR40120167","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§1409a. Wer ein Vermögen oder ein Unternehmen im Weg der Zwangsvollstreckung, des Konkurses, des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger erwirbt, haftet nicht nach §1409 Abs.1 und 2.
+§ 1409a. Wer ein Vermögen oder ein Unternehmen im Weg eines Zwangsvollstreckungsverfahrens, eines Insolvenzverfahrens oder einer Überwachung des Schuldners durch einen Treuhänder der Gläubiger erwirbt, haftet nicht nach § 1409 Abs. 1 und 2.
 
 ## § 1410
 <!-- {"label":"§ 1410","id":"NOR12019156","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -7458,9 +7458,9 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1438. Wenn Forderungen gegenseitig zusammentreffen, die richtig, gleichartig, und so beschaffen sind, daß eine Sache, die dem Einen als Gläubiger gebührt, von diesem auch als Schuldner dem Andern entrichtet werden kann; so entsteht, in so weit die Forderungen sich gegen einander ausgleichen, eine gegenseitige Aufhebung der Verbindlichkeiten (Compensation), welche schon für sich die gegenseitige Zahlung bewirket.
 
 ## § 1439
-<!-- {"label":"§ 1439","id":"NOR12019185","since":"1812-01-01"} -->
+<!-- {"label":"§ 1439","id":"NOR40120168","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§1439. Zwischen einer richtigen und nicht richtigen, so wie zwischen einer fälligen und noch nicht fälligen Forderung findet die Compensation nicht Statt. In wie fern gegen eine Concurs-Masse die Compensation Statt finde, wird in der Gerichtsordnung bestimmt.
+§ 1439. Zwischen einer richtigen und nicht richtigen, so wie zwischen einer fälligen und noch nicht fälligen Forderung findet die Compensation nicht Statt. In wie fern gegen eine Insolvenzmasse die Compensation Statt finde, wird in der Insolvenzordnung bestimmt.
 
 ## § 1440
 <!-- {"label":"§ 1440","id":"NOR12019186","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->

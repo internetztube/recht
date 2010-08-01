@@ -245,14 +245,14 @@ language_status: "official"
 (4) Die Abs. 1 bis 3 finden keine Anwendung, soweit Sondervorschriften bestehen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40069803","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40120174","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Anmeldung und Eintragung von Änderungen**
-§34. (1) Jede Änderung der nach §33 Abs.2 einzutragenden Tatsachen oder der Satzung, die Auflösung der juristischen Person, falls sie nicht die Folge der Eröffnung des Konkurses ist, sowie die Personen der Liquidatoren und die besonderen Bestimmungen über ihre Vertretungsbefugnis sind zur Eintragung in das Firmenbuch anzumelden.
-(2) Bei der Eintragung einer Änderung der Satzung genügt, soweit nicht die Änderung die im §33 Abs.2 bezeichneten Angaben betrifft, die Bezugnahme auf die bei dem Gericht eingereichten Urkunden über die Änderung.
+§ 34. (1) Jede Änderung der nach § 33 Abs. 2 einzutragenden Tatsachen oder der Satzung, die Auflösung der juristischen Person, falls sie nicht die Folge der Eröffnung des Konkursverfahrens ist, sowie die Personen der Liquidatoren und die besonderen Bestimmungen über ihre Vertretungsbefugnis sind zur Eintragung in das Firmenbuch anzumelden.
+(2) Bei der Eintragung einer Änderung der Satzung genügt, soweit nicht die Änderung die im § 33 Abs. 2 bezeichneten Angaben betrifft, die Bezugnahme auf die bei dem Gericht eingereichten Urkunden über die Änderung.
 (3) Die Anmeldung hat durch den Vorstand oder, sofern die Eintragung erst nach der Anmeldung der ersten Liquidatoren geschehen soll, durch die Liquidatoren zu erfolgen.
 (4) Die Eintragung gerichtlich bestellter Vorstandsmitglieder oder Liquidatoren geschieht von Amtswegen.
-(5) Im Falle des Konkurses finden die Vorschriften des §32 Anwendung.
+(5) Im Falle eines Insolvenzverfahrens finden die Vorschriften des § 31 Anwendung.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40069804","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -277,17 +277,17 @@ language_status: "official"
 § 37. Wer in seinen Rechten dadurch verletzt wird, daß ein anderer eine Firma unbefugt gebraucht, kann von diesem die Unterlassung des Gebrauchs der Firma verlangen. Ein nach sonstigen Vorschriften begründeter Anspruch auf Schadensersatz bleibt unberührt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40098001","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
+<!-- {"label":"§ 38","id":"NOR40120175","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Vierter Abschnitt**
-Unternehmensübergang
+**Unternehmensübergang**
 **Übernahme der Rechtsverhältnisse des Veräußerers durch den Erwerber, Haftung von Veräußerer und Erwerber**
-§38. (1) Wer ein unter Lebenden erworbenes Unternehmen fortführt, übernimmt, sofern nichts anderes vereinbart ist, zum Zeitpunkt des Unternehmensübergangs die unternehmensbezogenen, nicht höchstpersönlichen Rechtsverhältnisse des Veräußerers mit den bis dahin entstandenen Rechten und Verbindlichkeiten. Für unternehmensbezogene Verbindlichkeiten des Veräußerers bestellte Sicherheiten bleiben für diese Verbindlichkeiten aufrecht. Der Veräußerer haftet nach Maßgabe des §39 für die unternehmensbezogenen Verbindlichkeiten fort.
+§ 38. (1) Wer ein unter Lebenden erworbenes Unternehmen fortführt, übernimmt, sofern nichts anderes vereinbart ist, zum Zeitpunkt des Unternehmensübergangs die unternehmensbezogenen, nicht höchstpersönlichen Rechtsverhältnisse des Veräußerers mit den bis dahin entstandenen Rechten und Verbindlichkeiten. Für unternehmensbezogene Verbindlichkeiten des Veräußerers bestellte Sicherheiten bleiben für diese Verbindlichkeiten aufrecht. Der Veräußerer haftet nach Maßgabe des § 39 für die unternehmensbezogenen Verbindlichkeiten fort.
 (2) Der Dritte kann der Übernahme seines Vertragsverhältnisses binnen dreier Monate nach Mitteilung davon sowohl gegenüber dem Veräußerer als auch gegenüber dem Erwerber widersprechen; in der Mitteilung ist er auf das Widerspruchsrecht hinzuweisen. Dies gilt auch für den Besteller einer für unternehmensbezogene Verbindlichkeiten des Veräußerers gewährten Sicherheit. Im Falle eines wirksamen Widerspruchs besteht das Vertragsverhältnis mit dem Veräußerer fort.
 (3) Wurde dem Dritten nicht nachweislich mitgeteilt, ob das Vertragsverhältnis vom Erwerber übernommen wurde, oder kann dieser Übernahme noch widersprochen werden, so kann er sowohl gegenüber dem Veräußerer als auch gegenüber dem Erwerber auf das Vertragsverhältnis bezogene Erklärungen abgeben und seine Verbindlichkeiten erfüllen. Dies gilt auch für den Besteller einer für unternehmensbezogene Verbindlichkeiten des Veräußerers gewährten Sicherheit.
 (4) Werden unternehmensbezogene Rechtsverhältnisse des Veräußerers vom Erwerber nicht übernommen, so haftet er dennoch für die damit verbundenen Verbindlichkeiten. Dies gilt auch, wenn der Erwerber nur einzelne Verbindlichkeiten des Veräußerers nicht übernimmt. Eine davon abweichende Vereinbarung über die Haftung ist einem Dritten gegenüber nur wirksam, wenn sie beim Unternehmensübergang in das Firmenbuch eingetragen, auf verkehrsübliche Weise bekannt gemacht oder dem Dritten vom Veräußerer oder vom Erwerber mitgeteilt wurde.
-(5) Wird ein Unternehmen im Weg der Zwangsvollstreckung, des Konkurses, des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger erworben, so finden diese Bestimmungen keine Anwendung.
-(5a) Nicht als Erwerb eines Unternehmens im Sinn des Abs.1 gilt die Fortführung im Weg der Pacht, der Leihe, der Fruchtnießung, des Rechtes des Gebrauchs und der Beendigung dieser Verträge. Auch in diesen Fällen kann jedoch ein Dritter oder ein Sicherheitenbesteller gegenüber dem neuen Unternehmer Erklärungen in Bezug auf ein zum früheren Unternehmer bestehendes, unternehmensbezogenes und nicht höchstpersönliches Vertragsverhältnis abgeben und seine Verbindlichkeiten erfüllen, solange ihm die Fortführung des Unternehmens im Weg der Pacht, der Leihe, der Fruchtnießung, des Rechtes des Gebrauchs oder der Beendigung dieser Verträge nicht bekannt ist.
+(5) Wird ein Unternehmen im Weg eines Zwangsvollstreckungsverfahrens, eines Insolvenzverfahrens oder einer Überwachung des Schuldners durch einen Treuhänder der Gläubiger erworben, so finden diese Bestimmungen keine Anwendung.
+(5a) Nicht als Erwerb eines Unternehmens im Sinn des Abs. 1 gilt die Fortführung im Weg der Pacht, der Leihe, der Fruchtnießung, des Rechtes des Gebrauchs und der Beendigung dieser Verträge. Auch in diesen Fällen kann jedoch ein Dritter oder ein Sicherheitenbesteller gegenüber dem neuen Unternehmer Erklärungen in Bezug auf ein zum früheren Unternehmer bestehendes, unternehmensbezogenes und nicht höchstpersönliches Vertragsverhältnis abgeben und seine Verbindlichkeiten erfüllen, solange ihm die Fortführung des Unternehmens im Weg der Pacht, der Leihe, der Fruchtnießung, des Rechtes des Gebrauchs oder der Beendigung dieser Verträge nicht bekannt ist.
 (6) Eine durch andere Bestimmungen begründete Haftung oder Übernahme von Rechtsverhältnissen durch den Erwerber bleibt unberührt.
 
 ## § 39
@@ -586,17 +586,17 @@ Unternehmensübergang
 (2) Eine entgegenstehende Vereinbarung ist Dritten gegenüber unwirksam.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40069847","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 131","id":"NOR40120176","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-Vierter Titel.
+**Vierter Titel.**
 **Auflösung der Gesellschaft und Ausscheiden von Gesellschaftern.**
 **Auflösungsgründe**
-§131. Die offene Gesellschaft wird aufgelöst:
+§ 131. Die offene Gesellschaft wird aufgelöst:
 - 1. durch den Ablauf der Zeit, für welche sie eingegangen ist;
 - 2. durch Beschluß der Gesellschafter;
-- 3. durch die Eröffnung des Konkurses über das Vermögen der Gesellschaft oder durch die rechtskräftige Ablehnung der Eröffnung mangels Masse;
+- 3. durch die Eröffnung des Konkursverfahrens über das Vermögen der Gesellschaft oder durch die rechtskräftige Nichteröffnung oder Aufhebung des Insolvenzverfahrens mangels kostendeckenden Vermögens;
 - 4. durch den Tod eines Gesellschafters, sofern sich aus dem Gesellschaftsvertrag nichts anderes ergibt;
-- 5. durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters oder durch die rechtskräftige Ablehnung der Eröffnung mangels Masse;
+- 5. durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters oder durch die rechtskräftige Nichteröffnung oder Aufhebung des Insolvenzverfahrens mangels kostendeckenden Vermögens;
 - 6. durch Kündigung und durch gerichtliche Entscheidung.
 
 ## § 132
@@ -627,11 +627,11 @@ Vierter Titel.
 § 135. Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht ist, auf Grund eines nicht bloß vorläufig vollstreckbaren Schuldtitels die Pfändung und Überweisung des Anspruchs auf dasjenige erwirkt, was dem Gesellschafter bei der Auseinandersetzung zukommt, so kann er die Gesellschaft ohne Rücksicht darauf, ob sie für bestimmte oder unbestimmte Zeit eingegangen ist, sechs Monate vor dem Ende des Geschäftsjahrs für diesen Zeitpunkt kündigen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40069852","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 136","id":"NOR40120177","since":"2010-08-01"} -->
 
 **Einstweilige Fortführung**
-§136. (1) Wird die Gesellschaft durch den Tod eines Gesellschafters aufgelöst, so sind die übrigen Gesellschafter bei Gefahr im Verzug zur einstweiligen Fortführung der zu besorgenden Geschäfte verpflichtet, bis anderweitig Vorsorge getroffen werden kann. Die Gesellschaft gilt insoweit als fortbestehend.
-(2) Dies gilt auch im Fall der Auflösung der Gesellschaft durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters oder durch die rechtskräftige Ablehnung der Eröffnung mangels Masse.
+§ 136. (1) Wird die Gesellschaft durch den Tod eines Gesellschafters aufgelöst, so sind die übrigen Gesellschafter bei Gefahr im Verzug zur einstweiligen Fortführung der zu besorgenden Geschäfte verpflichtet, bis anderweitig Vorsorge getroffen werden kann. Die Gesellschaft gilt insoweit als fortbestehend.
+(2) Dies gilt auch im Fall der Auflösung der Gesellschaft durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters oder durch die rechtskräftige Nichteröffnung oder Aufhebung des Insolvenzverfahrens mangels kostendeckenden Vermögens.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40069853","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -667,12 +667,12 @@ Vierter Titel.
 (2) Für die Auseinandersetzung zwischen der Gesellschaft oder dem allein verbleibenden Gesellschafter (Abs. 1 letzter Satz) und dem ausgeschlossenen Gesellschafter ist die Vermögenslage der Gesellschaft in dem Zeitpunkt maßgebend, in dem die Klage auf Ausschließung erhoben wird.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40069857","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 141","id":"NOR40120178","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Fortsetzungsbeschluss**
-§141. (1) Die Gesellschafter können bei Auflösung der Gesellschaft, wenn sie nicht in Folge der Eröffnung des Konkurses über das Vermögen der Gesellschaft eintritt (§144), deren Fortbestand beschließen. In den Fällen des §131 Z4, 5 oder 6 erster Fall steht dieses Recht den verbleibenden Gesellschaftern zu.
-(2) Im Fall der Kündigung durch einen Privatgläubiger (§135) scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahrs aus der Gesellschaft aus.
-(3) Im Fall der Eröffnung des Konkurses über das Vermögen eines Gesellschafters ist Abs.1 mit der Maßgabe anzuwenden, dass eine Erklärung gegenüber dem Masseverwalter zu erfolgen hat und der Gemeinschuldner mit dem Zeitpunkt der Konkurseröffnung als aus der Gesellschaft ausgeschieden gilt.
+§ 141. (1) Die Gesellschafter können bei Auflösung der Gesellschaft, wenn sie nicht in Folge der Eröffnung des Konkursverfahrens über das Vermögen der Gesellschaft eintritt (§ 144), deren Fortbestand beschließen. In den Fällen des § 131 Z 4, 5 oder 6 erster Fall steht dieses Recht den verbleibenden Gesellschaftern zu.
+(2) Im Fall der Kündigung durch einen Privatgläubiger (§ 135) scheidet der betreffende Gesellschafter mit dem Ende des Geschäftsjahrs aus der Gesellschaft aus.
+(3) Im Fall der Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters ist Abs. 1 mit der Maßgabe anzuwenden, dass eine Erklärung gegenüber dem Masseverwalter zu erfolgen hat und der Schuldner mit dem Zeitpunkt der Konkurseröffnung als aus der Gesellschaft ausgeschieden gilt.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40069858","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -682,36 +682,36 @@ Vierter Titel.
 (2) Der ausscheidende Gesellschafter ist in sinngemäßer Anwendung der §§ 137 und 138 abzufinden.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40069860","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 143","id":"NOR40120179","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Anmeldung von Auflösung und Ausscheiden**
-§143. (1) Die Auflösung der Gesellschaft ist, wenn sie nicht in Folge der Eröffnung des Konkurses über das Vermögen der Gesellschaft eintritt, von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
+§ 143. (1) Die Auflösung der Gesellschaft ist, wenn sie nicht in Folge der Eröffnung des Konkursverfahrens über das Vermögen der Gesellschaft eintritt, von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
 (2) Das Gleiche gilt von dem Ausscheiden eines Gesellschafters aus der Gesellschaft.
 (3) Ist anzunehmen, dass der Tod eines Gesellschafters die Auflösung oder das Ausscheiden zur Folge gehabt hat, so kann die Eintragung auch ohne Mitwirkung der Erben bei der Anmeldung erfolgen, soweit einer solchen Mitwirkung besondere Hindernisse entgegenstehen.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40069862","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 144","id":"NOR40120180","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Fortsetzung nach Insolvenz der Gesellschaft**
-§144. (1) Ist die Gesellschaft durch die Eröffnung des Konkurses über ihr Vermögen aufgelöst, der Konkurs aber nach Abschluß eines Zwangsausgleichs aufgehoben oder auf Antrag der Gemeinschuldnerin eingestellt, so können die Gesellschafter die Fortsetzung der Gesellschaft beschließen.
+§ 144. (1) Ist die Gesellschaft durch die Eröffnung des Konkursverfahrens über ihr Vermögen aufgelöst, das Insolvenzverfahren aber durch Bestätigung eines Sanierungsplans (§ 152 IO) oder mit Einverständnis der Gläubiger (§ 123b IO) aufgehoben worden, so können die Gesellschafter die Fortsetzung der Gesellschaft beschließen.
 (2) Die Fortsetzung ist von sämtlichen Gesellschaftern zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40069867","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 145","id":"NOR40120181","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-Fünfter Titel.
-Liquidation der Gesellschaft.
+**Fünfter Titel.**
+**Liquidation der Gesellschaft.**
 **Notwendigkeit der Liquidation**
-§145. (1) Nach der Auflösung der Gesellschaft findet die Liquidation statt, sofern nicht eine andere Art der Auseinandersetzung von den Gesellschaftern vereinbart oder über das Vermögen der Gesellschaft der Konkurs eröffnet ist.
-(2) Ist die Gesellschaft durch Kündigung des Gläubigers eines Gesellschafters oder durch die Eröffnung des Konkurses über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Gläubigers oder des Masseverwalters unterbleiben.
+§ 145. (1) Nach der Auflösung der Gesellschaft findet die Liquidation statt, sofern nicht eine andere Art der Auseinandersetzung von den Gesellschaftern vereinbart oder über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet ist.
+(2) Ist die Gesellschaft durch Kündigung des Gläubigers eines Gesellschafters oder durch die Eröffnung des Konkursverfahrens über das Vermögen eines Gesellschafters aufgelöst, so kann die Liquidation nur mit Zustimmung des Gläubigers oder des Masseverwalters unterbleiben.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40069870","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 146","id":"NOR40120182","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Bestellung der Liquidatoren**
-§146. (1) Die Liquidation erfolgt, sofern sie nicht durch Beschluß der Gesellschafter oder durch den Gesellschaftsvertrag einzelnen Gesellschaftern oder anderen Personen übertragen ist, durch sämtliche Gesellschafter als Liquidatoren. Mehrere Erben eines Gesellschafters haben einen gemeinsamen Vertreter zu bestellen.
-(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Sprengel die Gesellschaft ihren Sitz hat; das Gericht kann in einem solchen Falle Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern im Falle des §135 auch der Gläubiger, durch den die Kündigung erfolgt ist.
-(3) Ist über das Vermögen eines Gesellschafters der Konkurs eröffnet, so tritt der Masseverwalter an die Stelle des Gesellschafters.
+§ 146. (1) Die Liquidation erfolgt, sofern sie nicht durch Beschluß der Gesellschafter oder durch den Gesellschaftsvertrag einzelnen Gesellschaftern oder anderen Personen übertragen ist, durch sämtliche Gesellschafter als Liquidatoren. Mehrere Erben eines Gesellschafters haben einen gemeinsamen Vertreter zu bestellen.
+(2) Auf Antrag eines Beteiligten kann aus wichtigen Gründen die Ernennung von Liquidatoren durch das Gericht erfolgen, in dessen Sprengel die Gesellschaft ihren Sitz hat; das Gericht kann in einem solchen Falle Personen zu Liquidatoren ernennen, die nicht zu den Gesellschaftern gehören. Als Beteiligter gilt außer den Gesellschaftern im Falle des § 135 auch der Gläubiger, durch den die Kündigung erfolgt ist.
+(3) Ist über das Vermögen eines Gesellschafters das Konkursverfahren eröffnet oder das Sanierungsverfahren eröffnet und dem Gesellschafter die Eigenverwaltung entzogen, so tritt der Insolvenzverwalter an die Stelle des Gesellschafters.
 
 ## § 147
 <!-- {"label":"§ 147","id":"NOR40069872","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -885,11 +885,11 @@ Liquidation der Gesellschaft.
 § 170. Der Kommanditist ist als solcher nicht befugt, die Gesellschaft zu vertreten.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40069911","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 171","id":"NOR40120183","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Haftung des Kommanditisten**
-§171. (1) Der Kommanditist haftet den Gläubigern der Gesellschaft bis zur Höhe der im Firmenbuch eingetragenen Haftsumme unmittelbar; die Haftung ist ausgeschlossen, soweit die Einlage geleistet ist. Auf Verlangen hat der Kommanditist den Gläubigern über die Höhe der geleisteten Einlage binnen angemessener Frist Auskunft zu geben.
-(2) Ist über das Vermögen der Gesellschaft der Konkurs eröffnet, so wird während der Dauer des Verfahrens das den Gesellschaftsgläubigern nach Abs.1 zustehende Recht durch den Masseverwalter ausgeübt.
+§ 171. (1) Der Kommanditist haftet den Gläubigern der Gesellschaft bis zur Höhe der im Firmenbuch eingetragenen Haftsumme unmittelbar; die Haftung ist ausgeschlossen, soweit die Einlage geleistet ist. Auf Verlangen hat der Kommanditist den Gläubigern über die Höhe der geleisteten Einlage binnen angemessener Frist Auskunft zu geben.
+(2) Ist über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet, so übt während dessen Dauer der Masse- oder Sanierungsverwalter das Recht der Gesellschaftsgläubiger nach Abs. 1 aus.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR40069912","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -1001,18 +1001,18 @@ Liquidation der Gesellschaft.
 (3) Er kann am Schluß jedes Geschäftsjahrs Rechenschaft über die inzwischen beendigten Geschäfte, Auszahlung des ihm gebührenden Betrags und Auskunft über den Stand der noch schwebenden Geschäfte verlangen.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR40069924","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 187","id":"NOR40120184","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Konkurs des Inhabers**
-§187. (1) Wird über das Vermögen des Inhabers des Unternehmens der Konkurs eröffnet, so kann der stille Gesellschafter wegen der Einlage, soweit sie den Betrag des auf ihn fallenden Anteils am Verlust übersteigt, seine Forderung als Konkursgläubiger geltend machen.
-(2) Ist die Einlage noch nicht zur Gänze geleistet worden, so hat sie der stille Gesellschafter bis zu dem Betrag, welcher zur Deckung seines Anteils am Verlust erforderlich ist, zur Konkursmasse einzuzahlen.
+§ 187. (1) Wird über das Vermögen des Inhabers des Unternehmens das Konkursverfahren eröffnet, so kann der stille Gesellschafter wegen der Einlage, soweit sie den Betrag des auf ihn fallenden Anteils am Verlust übersteigt, seine Forderung als Insolvenzgläubiger geltend machen.
+(2) Ist die Einlage zum Zeitpunkt der Eröffnung des Konkursverfahrens noch nicht zur Gänze geleistet worden, so hat sie der stille Gesellschafter bis zu dem Betrag, welcher zur Deckung seines Anteils am Verlust erforderlich ist, zur Insolvenzmasse einzuzahlen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40118653","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 188","id":"NOR40120185","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**Anfechtung im Konkurs**
-§188. (1) Ist auf Grund einer in dem letzten Jahr vor der Eröffnung des Konkurses zwischen dem Inhaber des Unternehmens und dem stillen Gesellschafter getroffenen Vereinbarung diesem die Einlage ganz oder teilweise zurückgewährt oder sein Anteil an dem entstandenen Verlust ganz oder teilweise erlassen worden, so kann die Rückgewähr oder der Erlaß vom Masseverwalter angefochten werden. Es begründet keinen Unterschied, ob die Rückgewähr oder der Erlaß unter Auflösung der Gesellschaft stattgefunden hat oder nicht.
-(2) Die Anfechtung ist ausgeschlossen, wenn der Konkurs in Umständen seinen Grund hat, die erst nach der Vereinbarung der Rückgewähr oder des Erlasses eingetreten sind.
+**Anfechtung im Insolvenzverfahren**
+§ 188. (1) Ist auf Grund einer in dem letzten Jahr vor der Eröffnung des Insolvenzverfahrens zwischen dem Inhaber des Unternehmens und dem stillen Gesellschafter getroffenen Vereinbarung diesem die Einlage ganz oder teilweise zurückgewährt oder sein Anteil an dem entstandenen Verlust ganz oder teilweise erlassen worden, so kann die Rückgewähr oder der Erlaß vom Masse- oder Sanierungsverwalter angefochten werden. Es begründet keinen Unterschied, ob die Rückgewähr oder der Erlaß unter Auflösung der Gesellschaft stattgefunden hat oder nicht.
+(2) Die Anfechtung ist ausgeschlossen, wenn das Insolvenzverfahren in Umständen seinen Grund hat, die erst nach der Vereinbarung der Rückgewähr oder des Erlasses eingetreten sind.
 (3) Die Vorschriften der Insolvenzordnung über die Geltendmachung der Anfechtung und deren Wirkung finden Anwendung.
 
 ## § 189
@@ -2385,13 +2385,13 @@ Aktiengesellschaften haben die Angabe gemäß § 225 Abs. 5 zu machen.
 (4) Der Schuldner kann die Ausübung des Zurückbehaltungsrechts durch Sicherheitsleistung abwenden. Die Sicherheitsleistung durch Bürgen ist ausgeschlossen.
 
 ## § 370
-<!-- {"label":"§ 370","id":"NOR40069976","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 370","id":"NOR40120186","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Außerordentliches Zurückbehaltungsrecht**
-§370. (1) Das Zurückbehaltungsrecht kann auch wegen nicht fälliger Forderungen geltend gemacht werden:
-- 1. wenn über das Vermögen des Schuldners der Konkurs eröffnet ist oder der Schuldner seine Zahlungen eingestellt hat;
+§ 370. (1) Das Zurückbehaltungsrecht kann auch wegen nicht fälliger Forderungen geltend gemacht werden:
+- 1. wenn über das Vermögen des Schuldners das Konkursverfahren eröffnet ist oder der Schuldner seine Zahlungen eingestellt hat;
 - 2. wenn eine Zwangsvollstreckung in das Vermögen des Schuldners ohne Erfolg versucht ist.
-(2) Der Geltendmachung des Zurückbehaltungsrechts steht die Anweisung des Schuldners oder die Übernahme der Verpflichtung, in einer bestimmten Weise mit dem Gegenstande zu verfahren, nicht entgegen, sofern die im Abs.1 Nr.1, 2 bezeichneten Tatsachen erst nach der Übergabe des Gegenstandes oder nach der Übernahme der Verpflichtung dem Gläubiger bekannt werden.
+(2) Der Geltendmachung des Zurückbehaltungsrechts steht die Anweisung des Schuldners oder die Übernahme der Verpflichtung, in einer bestimmten Weise mit dem Gegenstande zu verfahren, nicht entgegen, sofern die im Abs. 1 Nr. 1, 2 bezeichneten Tatsachen erst nach der Übergabe des Gegenstandes oder nach der Übernahme der Verpflichtung dem Gläubiger bekannt werden.
 
 ## § 371
 <!-- {"label":"§ 371","id":"NOR40069977","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -5438,14 +5438,14 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (3) Der Versicherer ist zur Zahlung an den Versicherungsnehmer nur verpflichtet, wenn dieser ihm gegenüber nachweist, daß der Versicherte seine Zustimmung zu der Versicherung erteilt hat.
 
 ## § 888
-<!-- {"label":"§ 888","id":"NOR12022425","since":"1939-03-01"} -->
+<!-- {"label":"§ 888","id":"NOR40120187","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§888. Der Versicherungsnehmer ist nicht verpflichtet, die Police dem Versicherten oder den Gläubigern oder der Konkursmasse des Versicherten auszuliefern, bevor er wegen der gegen den Versicherten in bezug auf den versicherten Gegenstand ihm zustehenden Ansprüche befriedigt ist. Im Falle eines Schadens kann der Versicherungsnehmer sich wegen dieser Ansprüche aus der Forderung, welche gegen den Versicherer begründet ist, und nach Einziehung der Versicherungsgelder aus den letzteren vorzugsweise vor dem Versicherten und vor dessen Gläubigern befriedigen.
+§ 888. Der Versicherungsnehmer ist nicht verpflichtet, die Police dem Versicherten oder den Gläubigern oder der Insolvenzmasse des Versicherten auszuliefern, bevor er wegen der gegen den Versicherten in bezug auf den versicherten Gegenstand ihm zustehenden Ansprüche befriedigt ist. Im Falle eines Schadens kann der Versicherungsnehmer sich wegen dieser Ansprüche aus der Forderung, welche gegen den Versicherer begründet ist, und nach Einziehung der Versicherungsgelder aus den letzteren vorzugsweise vor dem Versicherten und vor dessen Gläubigern befriedigen.
 
 ## § 889
-<!-- {"label":"§ 889","id":"NOR12022426","since":"1939-03-01"} -->
+<!-- {"label":"§ 889","id":"NOR40120188","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§889. (1) Der Versicherer macht sich dem Versicherungsnehmer verantwortlich, wenn er, während sich dieser noch im Besitze der Police befindet, durch Zahlungen, die er dem Versicherten oder den Gläubigern oder der Konkursmasse des Versicherten leistet, oder durch Verträge, die er mit ihnen schließt, das im §888 bezeichnete Recht des Versicherungsnehmers beeinträchtigt.
+§ 889. (1) Der Versicherer macht sich dem Versicherungsnehmer verantwortlich, wenn er, während sich dieser noch im Besitze der Police befindet, durch Zahlungen, die er dem Versicherten oder den Gläubigern oder der Insolvenzmasse des Versicherten leistet, oder durch Verträge, die er mit ihnen schließt, das im § 888 bezeichnete Recht des Versicherungsnehmers beeinträchtigt.
 (2) Inwiefern sich der Versicherer einem Dritten, welchem Rechte aus der Police eingeräumt sind, dadurch verantwortlich macht, daß er über diese Rechte Verträge schließt oder Versicherungsgelder zahlt, ohne sich die Police zurückgeben zu lassen oder sie mit der erforderlichen Bemerkung zu versehen, bestimmt sich nach den Vorschriften des bürgerlichen Rechtes.
 
 ## § 890

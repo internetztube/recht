@@ -1609,14 +1609,14 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 - 5. Jahresabschlüsse, zu deren Erstellung er verpflichtet ist, zu erstellen unterlässt oder auf eine solche Weise oder so spät erstellt, dass ein zeitnaher Überblick über seine wahre Vermögens-, Finanz- und Ertragslage erheblich erschwert wird.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12029706","since":"1975-01-01"} -->
+<!-- {"label":"§ 160","id":"NOR40119953","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**Umtriebe während einer Geschäftsaufsicht, im Ausgleichsverfahren oder im Konkursverfahren**
-§160. (1) Mit Freiheitsstrafe bis zu einem Jahr ist zu bestrafen:
-- 1. wer eine nicht zu Recht bestehende Forderung oder eine Forderung in einem nicht zu Recht bestehenden Umfang oder Rang geltend macht, um dadurch einen ihm nicht zustehenden Einfluß im Konkurs- oder Ausgleichsverfahren zu erlangen;
+**Umtriebe während einer Geschäftsaufsicht oder im Insolvenzverfahren**
+§ 160. (1) Mit Freiheitsstrafe bis zu einem Jahr ist zu bestrafen:
+- 1. wer eine nicht zu Recht bestehende Forderung oder eine Forderung in einem nicht zu Recht bestehenden Umfang oder Rang geltend macht, um dadurch einen ihm nicht zustehenden Einfluß im Insolvenzverfahren zu erlangen;
 - 2. ein Gläubiger, der für die Ausübung seines Stimmrechts in einem bestimmten Sinn oder für das Unterlassen der Ausübung seines Stimmrechts für sich oder einen Dritten einen Vermögensvorteil annimmt oder sich versprechen läßt, und auch wer einem Gläubiger zu diesem Zweck einen Vermögensvorteil gewährt oder verspricht;
-- 3. ein Gläubiger, der für die Zustimmung zu einem Ausgleich im Ausgleichsverfahren oder zu einem Zwangsausgleich ohne Zustimmung der übrigen Gläubiger für sich oder einen Dritten einen Sondervorteil annimmt oder sich versprechen läßt, und auch wer einem Gläubiger zu diesem Zweck einen Sondervorteil gewährt oder verspricht.
-(2) Ebenso sind eine zur Geschäftsaufsicht bestellte Person, der Ausgleichsverwalter, ein Mitglied des Beirats im Ausgleichsverfahren, der Masseverwalter und ein Mitglied des Gläubigerausschusses im Konkurs zu bestrafen, die für sich oder einen Dritten zum Nachteil der Gläubiger einen ihnen nicht gebührenden Vermögensvorteil annehmen oder sich versprechen lassen.
+- 3. ein Gläubiger, der für die Zustimmung zum Abschluss eines Sanierungsplans ohne Zustimmung der übrigen Gläubiger für sich oder einen Dritten einen Sondervorteil annimmt oder sich versprechen läßt, und auch wer einem Gläubiger zu diesem Zweck einen Sondervorteil gewährt oder verspricht.
+(2) Ebenso sind eine zur Geschäftsaufsicht bestellte Person, der Insolvenzverwalter und ein Mitglied des Gläubigerausschusses im Insolvenzverfahren zu bestrafen, die für sich oder einen Dritten zum Nachteil der Gläubiger einen ihnen nicht gebührenden Vermögensvorteil annehmen oder sich versprechen lassen.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR40110125","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->

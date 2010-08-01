@@ -1105,11 +1105,10 @@ Wenn die geladenen Rechtsnachfolger oder einzelne derselben bei der Tagsatzung e
 (3) Um eine solche Aufnahme zu bewirken, kann auch der Gegner die Ladung des gesetzlichen Vertreters der processunfähig gewordenen Partei oder des neuen gesetzlichen Vertreters beantragen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12020292","since":"1898-01-01"} -->
+<!-- {"label":"§ 159","id":"NOR40119959","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-Concurseröffnung.
-§. 159.
-Inwiefern bei Eröffnung des Concurses über das Vermögen einer Partei eine Unterbrechung des Verfahrens eintritt, wird durch die Concursordnung bestimmt.
+**Insolvenzeröffnung**
+§ 159. Inwiefern bei Eröffnung eines Insolvenzverfahrens über das Vermögen einer Partei das Verfahren unterbrochen wird, bestimmt die Insolvenzordnung.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12020293","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -2731,11 +2730,11 @@ Ist eine Sache zu besichtigen, welche sich nach den Angaben des Beweisführers i
 Parteien, in Ansehung deren Vernehmung oder Beeidigung einer der Ausschließungsgründe des § 320 vorliegt, dürfen nicht zum Zwecke der Beweisführung abgehört werden.
 
 ## § 373
-<!-- {"label":"§ 373","id":"NOR40070449","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 373","id":"NOR40119960","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§. 373.
+**§. 373.**
 (1) Wird der Rechtsstreit von dem gesetzlichen Vertreter eines Pflegebefohlenen geführt, so bleibt es dem Ermessen des Gerichtes überlassen, die Vernehmung des gesetzlichen Vertreters oder, sofern dies nach §. 372 statthaft erscheint, des Pflegebefohlenen oder beider zu verfügen.
-(2) Ist eine Concursmasse Processpartei, so kann das Gericht die Vernehmung des Verwalters der Concursmasse oder des Gemeinschuldners oder beider anordnen.
+(2) Ist über das Vermögen einer Partei ein Insolvenzverfahren eröffnet und betrifft der Rechtsstreit einen in die Insolvenzmasse fallenden Anspruch, so können der Schuldner oder der Insolvenzverwalter oder beide als Partei vernommen werden.
 (3) In Rechtsstreitigkeiten einer offene Gesellschaft sind alle Gesellschafter, in Rechtsstreitigkeiten einer Commanditgesellschaft alle persönlich haftenden Gesellschafter und, wenn der Rechtsstreit von einer anderen Gesellschaft, einer Genossenschaft, einer Gemeinde, einem Vereine oder sonst von einem nicht zu den physischen Personen gehörigen Rechtssubjecte geführt wird, dessen gesetzliche Vertreter in Bezug auf die Vernehmung als Partei zu behandeln.
 (4) Können hienach oder, weil auf Seiten einer Partei Streitgenossen auftreten, mehrere Personen vernommen werden, so hat das Gericht zu bestimmen, ob alle oder welche unter diesen Personen abzuhören sind.
 
@@ -4122,13 +4121,13 @@ Besondere Arten des Verfahrens.
 (5) Das für das Europäische Bagatellverfahren zuständige Gericht erster Instanz ist auch für die Überprüfung nach Art.18 der Verordnung zuständig; hiefür gelten die §§149 und 153 entsprechend. Erklärt das Gericht das Urteil nach Art.18 der Verordnung für nichtig, so tritt der Rechtsstreit in die Lage zurück, in der er sich vor dem zur Nichtigerklärung führenden Verfahrensschritt befunden hat.
 
 ## § 555
-<!-- {"label":"§ 555","id":"NOR40105055","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 555","id":"NOR40119961","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Zweiter Abschnitt**
 **Verfahren in Wechselstreitigkeiten**
-§555. (1) Wenn sich die mit der Klage geltend gemachte Forderung auf einen Wechsel gründet, der alle Erfordernisse der Gültigkeit besitzt und gegen dessen Echtheit sich keine Bedenken ergeben, und wenn zugleich mit der Klage außer dem Wechsel auch der Protest und die quittierte Rechnung, soweit diese Urkunden im einzelnen Fall zur Begründung der klägerischen Ansprüche erforderlich sind, in Urschrift vorgelegt werden, kann die klagende Partei begehren, dass der beklagten Partei aufgetragen werde, binnen der Notfrist von vierzehn Tagen bei sonstiger Exekution die Wechselschuld samt den ausgewiesenen Nebenforderungen und den angesprochenen und vom Richter bestimmten Kosten zu bezahlen oder Einwendungen dagegen zu erheben (Zahlungsauftrag).
-(2) Ist eine Wechselerklärung von einem Machthaber unterschrieben, so kann der Zahlungsauftrag nur erlassen werden, wenn außer den in Abs.1 bezeichneten Urkunden die Vollmacht des Machtgebers beigebracht wird.
-(3) Abs.1 und 2 gelten auch für die Geltendmachung von Rückgriffsansprüchen vor Verfall des Wechsels, wenn die in den Art.43 und 44 Wechselgesetz weiters hiefür geforderten Voraussetzungen durch glaubwürdige, der Klage in Urschrift beigelegte Urkunden nachgewiesen sind. Zum Nachweis der Eröffnung des Konkursverfahrens (Ausgleichsverfahrens, der Geschäftsaufsicht) genügt die Vorlage einer der im Art.44 Abs.6 Wechselgesetz angeführten Bekanntmachungen.
+§ 555. (1) Wenn sich die mit der Klage geltend gemachte Forderung auf einen Wechsel gründet, der alle Erfordernisse der Gültigkeit besitzt und gegen dessen Echtheit sich keine Bedenken ergeben, und wenn zugleich mit der Klage außer dem Wechsel auch der Protest und die quittierte Rechnung, soweit diese Urkunden im einzelnen Fall zur Begründung der klägerischen Ansprüche erforderlich sind, in Urschrift vorgelegt werden, kann die klagende Partei begehren, dass der beklagten Partei aufgetragen werde, binnen der Notfrist von vierzehn Tagen bei sonstiger Exekution die Wechselschuld samt den ausgewiesenen Nebenforderungen und den angesprochenen und vom Richter bestimmten Kosten zu bezahlen oder Einwendungen dagegen zu erheben (Zahlungsauftrag).
+(2) Ist eine Wechselerklärung von einem Machthaber unterschrieben, so kann der Zahlungsauftrag nur erlassen werden, wenn außer den in Abs. 1 bezeichneten Urkunden die Vollmacht des Machtgebers beigebracht wird.
+(3) Abs. 1 und 2 gelten auch für die Geltendmachung von Rückgriffsansprüchen vor Verfall des Wechsels, wenn die in den Art. 43 und 44 Wechselgesetz weiters hiefür geforderten Voraussetzungen durch glaubwürdige, der Klage in Urschrift beigelegte Urkunden nachgewiesen sind. Zum Nachweis der Eröffnung des Insolvenzverfahrens (der Geschäftsaufsicht) genügt die Vorlage einer der in Art. 44 Abs. 6 des Wechselgesetzes 1955 angeführten Bekanntmachungen.
 
 ## § 556
 <!-- {"label":"§ 556","id":"NOR40105059","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->

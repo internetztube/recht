@@ -71,7 +71,7 @@ language_status: "official"
 § 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40110479","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40120990","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **ABSCHNITT II.**
 **Umfang der Versicherung.**
@@ -110,7 +110,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40113250","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40120991","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -1440,7 +1440,7 @@ monatlich für jeden Familienangehörigen gemäß § 123 des im Präsenz- oder A
 § 57a. Für Lehrlinge, die sich in einem aufrechten Lehrverhältnis befinden, ist jener Teil des allgemeinen Beitrages nach § 51 Abs. 1 Z 1 und des Zusatzbeitrages nach § 51b Abs. 1, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den Versicherten und auf den Dienstgeber/Dienstgeberin sowie der Ergänzungsbeitrag nach § 51e, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den/die Versicherte/n entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40034213","since":"2005-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 58","id":"NOR40120999","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Beitragsvorauszahlung**
 § 58. (1) Die allgemeinen Beiträge sind am letzten Tag des Kalendermonates fällig, in den das Ende des Beitragszeitraumes fällt, sofern die Beiträge nicht gemäß Abs. 4 vom Träger der Krankenversicherung dem Beitragsschuldner vorgeschrieben werden. Die gemäß Abs. 4 vorgeschriebenen Beiträge sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig. Die Satzung kann, sofern sie einen anderen als den im § 44 Abs. 2 erster Satz bezeichneten Beitragszeitraum bestimmt und für den Fall, daß durch Vereinbarung mit dem Dienstgeber ein abweichender Beitragszeitraum festgelegt wird, vorsehen, daß die Beiträge am letzten Tag des Beitragszeitraumes fällig werden. Die Fälligkeit der Sonderbeiträge wird durch die Satzung des Versicherungsträgers geregelt.
@@ -1510,7 +1510,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (4) Der zur Entgegennahme der Beiträge berechtigte Träger der Unfall- oder Pensionsversicherung kann die Verzugszinsen herabsetzen oder nachsehen, wenn den Träger der Krankenversicherung an der verspäteten Abfuhr kein Verschulden trifft.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40021931","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 64","id":"NOR40121000","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Verfahren zur Eintreibung der Beiträge.**
 § 64. (1) Den Versicherungsträgern ist zur Eintreibung nicht rechtzeitig entrichteter Beiträge die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
@@ -1519,10 +1519,10 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (4) Als Nebengebühren kann der Versicherungsträger in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen; der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt ein Halbes vom Hundert des einzutreibenden Betrages, mindestens jedoch 1,45 €. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Beiträge dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen. Die vorgeschriebenen und eingehobenen Verwaltungskostenersätze verbleiben dem Versicherungsträger, der das Verfahren durchgeführt hat.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12093519","since":"1956-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40119798","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren.**
-§ 65. (1) Für die Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sind die jeweils geltenden Vorschriften der Konkurs- und der Ausgleichsordnung maßgebend.
+**Behandlung der Beiträge im Insolvenzverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren.**
+§ 65. (1) Für die Behandlung der Beiträge im Insolvenzverfahren sind die Vorschriften der Insolvenzordnung maßgebend.
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von gewerblichen Unternehmungen, Handelsbetrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
 
 ## § 66
@@ -1532,14 +1532,14 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 § 66. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt, der nach § 58 Abs. 6 berufen ist, die Beitragsforderung rechtlich geltend zu machen. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412) gegeben.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40118686","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 67","id":"NOR40119799","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Haftung für Beitragsschuldigkeiten.**
 § 67. (1) Wenn mehrere Dienstgeber im Einvernehmen dieselbe Person, wenn auch gegen gesondertes Entgelt, in einer die Pflichtversicherung begründenden Weise beschäftigen, haften sie zur ungeteilten Hand für die Beiträge, denen das Gesamtentgelt zugrunde zu legen ist.
 (2) Dienstgeber, die auf gemeinsame Rechnung einen Betrieb führen, haften zur ungeteilten Hand für die anläßlich dieser Betriebsführung auflaufenden Beiträge, gleichviel, ob sie die Arbeiten nach einem einheitlichen Plan gemeinsam durchführen (Mitunternehmer) oder ob jeder von ihnen einen bestimmten Teil der gesamten Arbeiten selbständig durchführt (Teilunternehmer).
 (3) Fällt einem anderen als dem Dienstgeber die wirtschaftliche Gefahr des Betriebes (der Verwaltung, des Haushaltes, der Tätigkeit) oder der erzielte Gewinn vorwiegend zu, so haften beide zur ungeteilten Hand für die fällig gewordenen Beiträge.
 (4) Wird ein Betrieb übereignet, so haftet der Erwerber für Beiträge, die sein Vorgänger zu zahlen gehabt hätte, unbeschadet der fortdauernden Haftung des Vorgängers sowie der Haftung des Betriebsnachfolgers nach § 1409 ABGB unter Bedachtnahme auf § 1409a ABGB und der Haftung des Erwerbers nach § 38 des Unternehmensgesetzbuches (UGB), dRGBl. S. 219/1897, für die Zeit von höchstens zwölf Monaten vom Tag des Erwerbes zurückgerechnet. Im Fall einer Anfrage beim Versicherungsträger haftet er jedoch nur mit dem Betrag, der ihm als Rückstand ausgewiesen worden ist.
-(5) Abs. 4 gilt nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Konkursmasse, im Wege des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger.
+(5) Abs. 4 gilt nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Insolvenzmasse oder im Wege der Überwachung der SchuldnerInnen durch TreuhänderInnen der GläubigerInnen.
 (6) Geht der Betrieb auf
 - 1. einen Angehörigen des Betriebsvorgängers gemäß Abs. 7,
 - 2. eine am Betrieb des Vorgängers wesentlich beteiligte Person gemäß Abs. 8 oder
@@ -1556,34 +1556,34 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (10) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Gesellschaft, Kommanditgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40118687","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 67a","id":"NOR40120588","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Haftung bei Beauftragung zur Erbringung von Bauleistungen**
-§67a. (1) Wird die Erbringung von Bauleistungen nach §19 Abs.1a des Umsatzsteuergesetzes1994 von einem Unternehmen (Auftrag gebendes Unternehmen) an ein anderes Unternehmen (beauftragtes Unternehmen) ganz oder teilweise weitergegeben, so haftet das Auftrag gebende Unternehmen für alle Beiträge und Umlagen (§58 Abs.6), die das beauftragte Unternehmen an österreichische Krankenversicherungsträger abzuführen hat oder für die es nach dieser Bestimmung haftet, bis zum Höchstausmaß von 20% des geleisteten Werklohnes, wenn kein Befreiungsgrund nach Abs.3 vorliegt.
-(2) Die Haftung nach Abs.1 tritt mit dem Zeitpunkt der Zahlung des Werklohnes ein und umfasst alle vom beauftragten Unternehmen zu entrichtenden Beiträge und Umlagen, die bis zum Ende jenes Kalendermonates fällig werden, in dem die Leistung des Werklohnes erfolgt. Als Werklohn gilt das gesamte für die Erfüllung des Auftrages zu leistende Entgelt; als Leistung des Werklohnes gilt auch jede Teilleistung dieses Entgeltes; als Leistung gilt insbesondere auch die Erfüllung durch Aufrechnung seitens des Auftrag gebenden Unternehmens oder des beauftragten Unternehmens. Die Haftung kann geltend gemacht werden, wenn zur Hereinbringung der in Abs.1 genannten Beiträge und Umlagen erfolglos Exekution geführt wurde oder bezüglich des beauftragten Unternehmens ein Insolvenztatbestand nach §1 IESG vorliegt. Die Haftung besteht unbeschadet von Ansprüchen nach §13a IESG.
-(3) Die Haftung nach Abs.1 entfällt,
-- 1. wenn das beauftragte Unternehmen zum Zeitpunkt der Leistung des Werklohnes in der Gesamtliste der haftungsfreistellenden Unternehmen (HFU-Gesamtliste) nach §67b Abs.6 geführt wird oder
-- 2. - wenn Z1 nicht zutrifft - das Auftrag gebende Unternehmen 20% des zu leistenden Werklohnes (Haftungsbetrag) gleichzeitig mit der Leistung des Werklohnes an das Dienstleistungszentrum (§67c) überweist.
-Als Leistungszeitpunkt nach Z1 gilt der Kalendertag, an dem die entscheidende Rechtshandlung zur Erfüllung der Werklohnschuld gesetzt wurde; den Zeitpunkt der entscheidenden Rechtshandlung hat das Auftrag gebende Unternehmen nachzuweisen. Abweichend davon ist der dem Leistungszeitpunkt vorangehende Kalendertag maßgeblich, wenn an diesem die elektronische Einsichtnahme in die HFU-Gesamtliste erfolgte und die tagesgleiche Erteilung des Auftrages zur Zahlung des Werklohnes unmöglich oder unzumutbar war.
-(4) Die Überweisung nach Abs.3 Z2 wirkt gegenüber dem beauftragten Unternehmen schuldbefreiend; sie gilt als Drittleistung und unterliegt nicht dem Zweiten Abschnitt des Ersten Teiles/Erstes Hauptstück der Insolvenzordnung. Der Überweisungsdatensatz bzw. die elektronische Überweisung ist mit dem Vermerk „AGH“ zu versehen und hat folgende Daten zu enthalten:
+§ 67a. (1) Wird die Erbringung von Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 von einem Unternehmen (Auftrag gebendes Unternehmen) an ein anderes Unternehmen (beauftragtes Unternehmen) ganz oder teilweise weitergegeben, so haftet das Auftrag gebende Unternehmen für alle Beiträge und Umlagen (§ 58 Abs. 6), die das beauftragte Unternehmen an österreichische Krankenversicherungsträger abzuführen hat oder für die es nach dieser Bestimmung haftet, bis zum Höchstausmaß von 20 % des geleisteten Werklohnes, wenn kein Befreiungsgrund nach Abs. 3 vorliegt.
+(2) Die Haftung nach Abs. 1 tritt mit dem Zeitpunkt der Zahlung des Werklohnes ein und umfasst alle vom beauftragten Unternehmen zu entrichtenden Beiträge und Umlagen, die bis zum Ende jenes Kalendermonates fällig werden, in dem die Leistung des Werklohnes erfolgt. Als Werklohn gilt das gesamte für die Erfüllung des Auftrages zu leistende Entgelt; als Leistung des Werklohnes gilt auch jede Teilleistung dieses Entgeltes; als Leistung gilt insbesondere auch die Erfüllung durch Aufrechnung seitens des Auftrag gebenden Unternehmens oder des beauftragten Unternehmens. Die Haftung kann geltend gemacht werden, wenn zur Hereinbringung der in Abs. 1 genannten Beiträge und Umlagen erfolglos Exekution geführt wurde oder bezüglich des beauftragten Unternehmens ein Insolvenztatbestand nach § 1 IESG vorliegt. Die Haftung besteht unbeschadet von Ansprüchen nach § 13a IESG.
+(3) Die Haftung nach Abs. 1 entfällt,
+- 1. wenn das beauftragte Unternehmen zum Zeitpunkt der Leistung des Werklohnes in der Gesamtliste der haftungsfreistellenden Unternehmen (HFU-Gesamtliste) nach § 67b Abs. 6 geführt wird oder
+- 2. - wenn Z 1 nicht zutrifft - das Auftrag gebende Unternehmen 20 % des zu leistenden Werklohnes (Haftungsbetrag) gleichzeitig mit der Leistung des Werklohnes an das Dienstleistungszentrum (§ 67c) überweist.
+Als Leistungszeitpunkt nach Z 1 gilt der Kalendertag, an dem die entscheidende Rechtshandlung zur Erfüllung der Werklohnschuld gesetzt wurde; den Zeitpunkt der entscheidenden Rechtshandlung hat das Auftrag gebende Unternehmen nachzuweisen. Abweichend davon ist der dem Leistungszeitpunkt vorangehende Kalendertag maßgeblich, wenn an diesem die elektronische Einsichtnahme in die HFU-Gesamtliste erfolgte und die tagesgleiche Erteilung des Auftrages zur Zahlung des Werklohnes unmöglich oder unzumutbar war.
+(4) Die Überweisung nach Abs. 3 Z 2 wirkt gegenüber dem beauftragten Unternehmen schuldbefreiend; sie gilt als Drittleistung und unterliegt nicht dem Zweiten Abschnitt des Ersten Hauptstückes des Ersten Teiles der Insolvenzordnung. Der Überweisungsdatensatz bzw. die elektronische Überweisung ist mit dem Vermerk „AGH“ zu versehen und hat folgende Daten zu enthalten:
 - 1. den Firmennamen und die Adresse des Auftrag gebenden Unternehmens,
 - 2. die DienstgeberInnennummer sowie den Firmennamen des beauftragten Unternehmens und
 - 3. das Datum und die Nummer der Rechnung über den Werklohn.
-(5) Das Dienstleistungszentrum (§67c) hat die bei ihm eingelangten Haftungsbeträge unverzüglich an den oder die für die Beitragseinhebung zuständigen Krankenversicherungsträger weiterzuleiten. Sind mehrere Krankenversicherungsträger zuständig, so sind die Haftungsbeträge im Verhältnis der Zahl der versicherten Personen, die im Weiterleitungszeitpunkt auf die jeweiligen DienstgeberInnenkonten (Beitragskonten) des beauftragten Unternehmens entfallen, aufzuteilen. Das Nähere ist durch Richtlinien des Hauptverbandes zu regeln.
-(6) Guthaben auf einem Beitragskonto des beauftragten Unternehmens, die sich auf Grund der Überweisung von Haftungsbeträgen nach Abs.3 Z2 ergeben, sind auf schriftlichen Antrag, der an das Dienstleistungszentrum (§67c) zu richten ist, durch den jeweils zuständigen Krankenversicherungsträger auszuzahlen. Dem Antrag ist insbesondere dann nicht stattzugeben, wenn am Letzten des Kalendermonats nach dem Einlangen des Antrages beim Dienstleistungszentrum (§67c)
+(5) Das Dienstleistungszentrum (§ 67c) hat die bei ihm eingelangten Haftungsbeträge unverzüglich an den oder die für die Beitragseinhebung zuständigen Krankenversicherungsträger weiterzuleiten. Sind mehrere Krankenversicherungsträger zuständig, so sind die Haftungsbeträge im Verhältnis der Zahl der versicherten Personen, die im Weiterleitungszeitpunkt auf die jeweiligen DienstgeberInnenkonten (Beitragskonten) des beauftragten Unternehmens entfallen, aufzuteilen. Das Nähere ist durch Richtlinien des Hauptverbandes zu regeln.
+(6) Guthaben auf einem Beitragskonto des beauftragten Unternehmens, die sich auf Grund der Überweisung von Haftungsbeträgen nach Abs. 3 Z 2 ergeben, sind auf schriftlichen Antrag, der an das Dienstleistungszentrum (§ 67c) zu richten ist, durch den jeweils zuständigen Krankenversicherungsträger auszuzahlen. Dem Antrag ist insbesondere dann nicht stattzugeben, wenn am Letzten des Kalendermonats nach dem Einlangen des Antrages beim Dienstleistungszentrum (§ 67c)
 - 1. nicht alle Beitragskonten des beauftragten Unternehmens ausgeglichen sind oder
 - 2. eine oder mehrere Beitragsnachweisungen fehlen oder
 - 3. die vorliegenden Beitragsnachweisungen in auffälligem Widerspruch zur Zahl der versicherten Personen stehen, die beim beauftragten Unternehmen beschäftigt sind, oder
 - 4. die Höhe des Werklohnes in auffälligem Widerspruch zur Zahl der versicherten Personen steht, es sei denn, das beauftragte Unternehmen weist nach, dass
   - a) für die Erbringung der Bauleistung nur die entsprechende Zahl von Dienstnehmern und Dienstnehmerinnen notwendig war oder
-  - b) ein weiteres Unternehmen ganz oder teilweise mit der Erbringung der Leistungen beauftragt wurde und hinsichtlich dieser Beauftragung ein Haftungsbefreiungsgrund nach Abs.3 vorliegt.
-Wird dem Antrag nicht stattgegeben, so ist das Guthaben mit offenen Beitragsschulden des beauftragten Unternehmens sowie mit Ansprüchen gegenüber dem beauftragten Unternehmen auf Grund einer Haftung nach Abs.1 zu verrechnen.
-(7) Zum Zweck der Antragstellung nach Abs.6 haben die DienstgeberInnen das Recht, auf elektronischem Weg uneingeschränkt und kostenlos Einsicht in ihr Beitragskonto zu nehmen.
-(8) Die Auftrag gebenden Unternehmen haben den Krankenversicherungsträgern wahrheitsgemäß längstens binnen 14 Tagen Auskunft über die von ihnen beauftragten Unternehmen und über die weitergegebenen Bauleistungen zu erteilen. Erteilt ein auskunftspflichtiges Unternehmen keine Auskunft, so gilt es, so lange die erforderliche Auskunft nicht erteilt wird, bezüglich der weitergegebenen Bauleistungen jedenfalls als Auftrag gebendes Unternehmen aller nachfolgend beauftragten Unternehmen, wenn gegen diese Unternehmen zur Hereinbringung von Beiträgen und Umlagen erfolglos Exekution geführt wurde oder bezüglich dieser Unternehmen ein Insolvenztatbestand nach §1 IESG vorliegt, es sei denn, dass ein Haftungsbefreiungsgrund nach Abs.3 nachgewiesen werden kann.
-(9) Die Auftrag gebenden Unternehmen haben den gehörig ausgewiesenen Bediensteten der Krankenversicherungsträger während der Betriebszeit Einsicht in alle Geschäftsbücher und Belege sowie sonstige Aufzeichnungen zu gewähren, die für die Haftung nach Abs.1 von Bedeutung sind.
-(10) Die Haftung des Auftrag gebenden Unternehmens nach Abs.1 erstreckt sich auf jedes weitere beauftragte Unternehmen, wenn die Auftragserteilung als Rechtsgeschäft anzusehen ist, das darauf abzielt, die Haftung zu umgehen (Umgehungsgeschäft), und das Auftrag gebende Unternehmen dies wusste oder auf Grund offensichtlicher Hinweise ernsthaft für möglich halten musste und sich damit abfand.
-(11) Liegen Gründe für die Annahme eines Umgehungsgeschäftes nach Abs.10 vor, so haben die Auftrag gebenden Unternehmen auf Anfrage durch die Krankenversicherungsträger binnen 14 Tagen alle Auskünfte über die weitergegebenen Bauleistungen zu erteilen, soweit diese Auskünfte nicht vom beauftragten Unternehmen innerhalb von 14 Tagen gegeben werden.
-(12) Die Abgabenbehörden des Bundes, die örtliche Baupolizei sowie die Baustellenkoordinatoren und –koordinatorinnen haben den Krankenversicherungsträgern auf deren Anfrage Auskunft über alle für die Geltendmachung der Haftung nach Abs.1 maßgebenden Umstände zu erteilen, soweit ihnen diese aus ihrer Vollzugstätigkeit bekannt sind. Die Baustellenkoordinatoren und –koordinatorinnen haben darüber hinaus besondere Aufzeichnungen über die ArbeitgeberInnen und die auf der Baustelle tätigen Selbständigen zu führen.
+  - b) ein weiteres Unternehmen ganz oder teilweise mit der Erbringung der Leistungen beauftragt wurde und hinsichtlich dieser Beauftragung ein Haftungsbefreiungsgrund nach Abs. 3 vorliegt.
+Wird dem Antrag nicht stattgegeben, so ist das Guthaben mit offenen Beitragsschulden des beauftragten Unternehmens sowie mit Ansprüchen gegenüber dem beauftragten Unternehmen auf Grund einer Haftung nach Abs. 1 zu verrechnen.
+(7) Zum Zweck der Antragstellung nach Abs. 6 haben die DienstgeberInnen das Recht, auf elektronischem Weg uneingeschränkt und kostenlos Einsicht in ihr Beitragskonto zu nehmen.
+(8) Die Auftrag gebenden Unternehmen haben den Krankenversicherungsträgern wahrheitsgemäß längstens binnen 14 Tagen Auskunft über die von ihnen beauftragten Unternehmen und über die weitergegebenen Bauleistungen zu erteilen. Erteilt ein auskunftspflichtiges Unternehmen keine Auskunft, so gilt es, so lange die erforderliche Auskunft nicht erteilt wird, bezüglich der weitergegebenen Bauleistungen jedenfalls als Auftrag gebendes Unternehmen aller nachfolgend beauftragten Unternehmen, wenn gegen diese Unternehmen zur Hereinbringung von Beiträgen und Umlagen erfolglos Exekution geführt wurde oder bezüglich dieser Unternehmen ein Insolvenztatbestand nach § 1 IESG vorliegt, es sei denn, dass ein Haftungsbefreiungsgrund nach Abs. 3 nachgewiesen werden kann.
+(9) Die Auftrag gebenden Unternehmen haben den gehörig ausgewiesenen Bediensteten der Krankenversicherungsträger während der Betriebszeit Einsicht in alle Geschäftsbücher und Belege sowie sonstige Aufzeichnungen zu gewähren, die für die Haftung nach Abs. 1 von Bedeutung sind.
+(10) Die Haftung des Auftrag gebenden Unternehmens nach Abs. 1 erstreckt sich auf jedes weitere beauftragte Unternehmen, wenn die Auftragserteilung als Rechtsgeschäft anzusehen ist, das darauf abzielt, die Haftung zu umgehen (Umgehungsgeschäft), und das Auftrag gebende Unternehmen dies wusste oder auf Grund offensichtlicher Hinweise ernsthaft für möglich halten musste und sich damit abfand.
+(11) Liegen Gründe für die Annahme eines Umgehungsgeschäftes nach Abs. 10 vor, so haben die Auftrag gebenden Unternehmen auf Anfrage durch die Krankenversicherungsträger binnen 14 Tagen alle Auskünfte über die weitergegebenen Bauleistungen zu erteilen, soweit diese Auskünfte nicht vom beauftragten Unternehmen innerhalb von 14 Tagen gegeben werden.
+(12) Die Abgabenbehörden des Bundes, die örtliche Baupolizei sowie die Baustellenkoordinatoren und –koordinatorinnen haben den Krankenversicherungsträgern auf deren Anfrage Auskunft über alle für die Geltendmachung der Haftung nach Abs. 1 maßgebenden Umstände zu erteilen, soweit ihnen diese aus ihrer Vollzugstätigkeit bekannt sind. Die Baustellenkoordinatoren und –koordinatorinnen haben darüber hinaus besondere Aufzeichnungen über die ArbeitgeberInnen und die auf der Baustelle tätigen Selbständigen zu führen.
 (13) Ansprüche aus der Haftung der Auftrag gebenden Unternehmen sind im Zivilrechtsweg vor den zur Ausübung der Gerichtsbarkeit in Handelssachen berufenen Gerichten geltend zu machen.
 
 ## § 67b
@@ -1623,11 +1623,11 @@ Die Verwaltungsbehörden des Bundes, der Länder und der Gemeinden sind verpflic
 § 67d. Der Bundesminister für Soziales und Konsumentenschutz hat bis zum 31. Oktober jedes Jahres erstmals im Jahr 2010, wenn die AuftraggeberInnenhaftung nach § 635 Abs. 1 bis spätestens 1. April 2009 in Kraft tritt, sonst erstmals im Jahr 2011 zu prüfen, ob die im vorangegangenen Kalenderjahr eingegangenen Haftungsbeträge in ihrer Gesamtheit unter Berücksichtigung der Auszahlungen nach § 67a Abs. 6 annähernd den in diesem Kalenderjahr uneinbringlichen Beiträgen nach § 67a Abs. 1 entsprechen, wobei Beitragsrückstände von Unternehmen, die mehr als die Hälfte des vorangegangenen Kalenderjahres in der HFU-Liste geführt wurden, außer Betracht bleiben. Liegt keine annähernde Entsprechung vor, so hat der Bundesminister für Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit den in § 67a Abs. 1 und 3 genannten Prozentsatz durch Verordnung bis zum Ablauf des 31. Dezember des jeweiligen Kalenderjahres so zu ändern, dass die Haftungsbeträge den uneinbringlichen Beiträgen nach § 67a Abs. 1 entsprechen. Zu diesem Zweck hat das Dienstleistungszentrum (§ 67c) dem Bundesminister für Soziales und Konsumentenschutz bis zum 31. Juli jedes Jahres eine Aufstellung der im vorangegangenen Kalenderjahr eingegangenen Haftungsbeträge, erfolgten Auszahlungen nach § 67a Abs. 6 und uneinbringlichen Beiträge nach § 67a Abs. 2 sowie der Beitragsrückstände von Unternehmen, die mehr als die Hälfte des vorangegangenen Kalenderjahres in der HFU-Liste geführt wurden, zu übermitteln. Vor der Herstellung des Einvernehmens zu dieser Verordnung ist der Bundesministerin für Gesundheit, Familie und Jugend Gelegenheit zur Stellungnahme zu geben. Eine Änderung des Prozentsatzes wird erst mit dem ersten Beitragszeitraum des folgenden Kalenderjahres wirksam.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40118688","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 68","id":"NOR40119801","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Verjährung der Beiträge.**
 § 68. (1) Das Recht auf Feststellung der Verpflichtung zur Zahlung von Beiträgen verjährt bei Beitragsschuldnern und Beitragsmithaftenden binnen drei Jahren vom Tag der Fälligkeit der Beiträge. Hat der Dienstgeber Angaben über Versicherte bzw. über deren Entgelt nicht innerhalb der in Betracht kommenden Meldefristen gemacht, so beginnt die Verjährungsfrist erst mit dem Tage der Meldung zu laufen. Diese Verjährungsfrist der Feststellung verlängert sich jedoch auf fünf Jahre, wenn der Dienstgeber oder eine sonstige meldepflichtige Person (§ 36) keine oder unrichtige Angaben bzw. Änderungsmeldungen über die bei ihm beschäftigten Personen bzw. über deren jeweiliges Entgelt (auch Sonderzahlungen im Sinne des § 49 Abs. 2) gemacht hat, die er bei gehöriger Sorgfalt als notwendig oder unrichtig hätte erkennen müssen. Die Verjährung des Feststellungsrechtes wird durch jede zum Zwecke der Feststellung getroffene Maßnahme in dem Zeitpunkt unterbrochen, in dem der Zahlungspflichtige hievon in Kenntnis gesetzt wird. Die Verjährung ist gehemmt, solange ein Verfahren in Verwaltungssachen bzw. vor den Gerichtshöfen des öffentlichen Rechtes über das Bestehen der Pflichtversicherung oder die Feststellung der Verpflichtung zur Zahlung von Beiträgen anhängig ist.
-(2) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung) unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle des Konkurses oder Ausgleiches des Beitragsschuldners gelten die einschlägigen Vorschriften der Insolvenzordnung und der Ausgleichsordnung.
+(2) Das Recht auf Einforderung festgestellter Beitragsschulden verjährt binnen zwei Jahren nach Verständigung des Zahlungspflichtigen vom Ergebnis der Feststellung. Die Verjährung wird durch jede zum Zwecke der Hereinbringung getroffene Maßnahme, wie zum Beispiel durch Zustellung einer an den Zahlungspflichtigen gerichteten Zahlungsaufforderung (Mahnung) unterbrochen; sie wird durch Bewilligung einer Zahlungserleichterung gehemmt. Bezüglich der Unterbrechung oder Hemmung der Verjährung im Falle der Eröffnung eines Insolvenzverfahrens über das Vermögen des Beitragsschuldners/der Beitragsschuldnerin gelten die einschlägigen Vorschriften der Insolvenzordnung.
 (3) Sind fällige Beiträge durch eine grundbücherliche Eintragung gesichert, so kann innerhalb von 30 Jahren nach erfolgter Eintragung gegen die Geltendmachung des dadurch erworbenen Pfandrechtes die seither eingetretene Verjährung des Rechtes auf Einforderung der Beiträge nicht geltend gemacht werden.
 
 ## § 68a
@@ -1639,7 +1639,7 @@ Die Verwaltungsbehörden des Bundes, der Länder und der Gemeinden sind verpflic
 (3) Alle für die Entrichtung von Beiträgen geltenden Bestimmungen gelten auch für die Nachentrichtung verjährter Beiträge, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist; Einbringungsmaßnahmen bei Nichtzahlung der verjährten Beiträge sind jedoch ausgeschlossen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12093523","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 69","id":"NOR40121001","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Rückforderung ungebührlich entrichteter Beiträge**
 § 69. (1) Zu Ungebühr entrichtete Beiträge können, soweit im folgenden nichts anderes bestimmt wird, zurückgefordert werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung. Der Lauf der Verjährung des Rückforderungsrechtes wird durch Einleitung eines Verwaltungsverfahrens zur Herbeiführung einer Entscheidung, aus der sich die Ungebührlichkeit der Beitragsentrichtung ergibt, bis zu einem Anerkenntnis durch den Versicherungsträger bzw. bis zum Eintritt der Rechtskraft der Entscheidung im Verwaltungsverfahren unterbrochen.
@@ -1650,7 +1650,7 @@ Die Verwaltungsbehörden des Bundes, der Länder und der Gemeinden sind verpflic
 (6) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Versicherten zu, soweit er die Beiträge selbst getragen hat, im übrigen dem Dienstgeber.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40097542","since":"2008-04-18","amended_by":"BGBl. I Nr. 58/2008"} -->
+<!-- {"label":"§ 70","id":"NOR40121002","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 §70. (1) Überschreitet in einem Kalenderjahr
@@ -2042,7 +2042,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (2) Das Ruhen gemäß Abs. 1 tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Arbeitsunfähigkeit gebührte.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40070976","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 91","id":"NOR40121006","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 §91. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -2173,7 +2173,7 @@ Die im §1 Z4 lit.c des Teilpensionsgesetzes, BGBl.I Nr.138/1997, in der am 31.D
 (2) Wird wahrgenommen, daß Waisenrenten oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann der Versicherungsträger mit Zustimmung des Pflegschaftsgerichtes einen anderen Zahlungsempfänger bestellen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12093572","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 107","id":"NOR40121008","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Rückforderung zu Unrecht erbrachter Leistungen.**
 § 107. (1) Der Versicherungsträger hat zu Unrecht erbrachte Geldleistungen sowie Aufwendungen für Heilbehelfe und Anstaltspflege und an Stelle von Sachleistungen erbrachte Kostenersätze beziehungsweise bare Leistungen (§§ 131, 131a, 132 und 150) zurückzufordern, wenn der Zahlungsempfänger (§ 106) beziehungsweise der Leistungsempfänger den Bezug durch bewußt unwahre Angaben, bewußte Verschweigung maßgebender Tatsachen oder Verletzung der Meldevorschriften (§ 40) herbeigeführt hat oder wenn der Zahlungsempfänger (§ 106) beziehungsweise der Leistungsempfänger erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte. Geldleistungen sind ferner zurückzufordern, wenn und soweit sich wegen eines nachträglich festgestellten Anspruches auf Weiterleistung der Geld- und Sachbezüge herausstellt, daß sie zu Unrecht erbracht wurden.
@@ -5049,7 +5049,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 310. Mit der Leistung des Überweisungsbetrages nach § 308 Abs. 1 dieses Bundesgesetzes oder nach § 172 Abs. 1 GSVG oder nach § 164 Abs. 1 BSVG bzw. mit der Erstattung der Beiträge nach § 308 Abs. 3 dieses Bundesgesetzes oder nach § 172 Abs. 3 GSVG oder nach § 164 Abs. 3 BSVG erlöschen unbeschadet des § 100 Abs. 1 lit. c alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erfließen, für die der Überweisungsbetrag geleistet oder die Beiträge erstattet wurden.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR40114501","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 311","id":"NOR40121035","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **2. UNTERABSCHNITT.**
 **Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis.**
@@ -5065,7 +5065,7 @@ In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberecht
 (5) Der Überweisungsbetrag beträgt für jeden in einem nach diesem Bundesgesetz pensionsversicherungsfreien oder nach früherem Recht rentenversicherungsfreien Dienstverhältnis zugebrachten Monat 7 vH des auf den Monat entfallenden Entgeltes (§ 49). Der Berechnung des Überweisungsbetrages für die Monate, in denen Anspruch auf volles Entgelt bestand, ist das letzte volle Monatsentgelt zugrunde zu legen, auf das der Dienstnehmer zum Zeitpunkt seines Ausscheidens aus dem pensionsversicherungsfreien Dienstverhältnis Anspruch hatte oder gehabt hätte; der Berechnung des Überweisungsbetrages für die Monate, in denen gemäß § 13 des Gehaltsgesetzes 1956 oder einer gleichartigen bundes- oder landesgesetzlichen Bestimmung die Monatsbezüge gekürzt waren, ist der entsprechend gekürzte letzte Monatsbezug zugrunde zu legen, auf den der Dienstnehmer im Zeitpunkt seines Ausscheidens aus dem pensionsversicherungsfreien Dienstverhältnis Anspruch hatte oder gehabt hätte. Der Überweisungsbetrag ist jedoch höchstens von dem Betrag von 130,81 €, wenn das Ausscheiden vor dem 1. August 1954 erfolgte bzw. bei späterem Ausscheiden höchstens vom 30fachen der im Zeitpunkt des Ausscheidens in Geltung gestandenen Höchstbeitragsgrundlage in der Pensionsversicherung (§ 45 Abs. 1) zu berechnen. Der Hundertsatz ermäßigt sich auf 1 für Zeiten einer Beschäftigung im Sinne des § 229 Abs. 1 Z. 1 lit. a und b, wenn diese Zeiten bei früherem Wirksamkeitsbeginn dieses Bundesgesetzes im Sinne des § 308 Abs. 2 pensionsversicherungsfrei gewesen wären. War der Dienstnehmer unmittelbar vor seinem Ausscheiden aus dem pensionsversicherungsfreien Dienstverhältnis gegen Entfall des Entgeltes beurlaubt, so ist der Berechnung des Überweisungsbetrages das letzte volle Monatsentgelt zugrunde zu legen, auf das der Dienstnehmer vor seiner Beurlaubung Anspruch hatte. Kürzungen des Entgeltes, insbesondere aus Anlaß einer Suspendierung, sind bei der Berechnung des Überweisungsbetrages nicht zu berücksichtigen. Der Überweisungsbetrag erhöht sich unbeschadet der Bestimmungen des § 175 des Gewerblichen Sozialversicherungsgesetzes und des § 167 des Bauern-Sozialversicherungsgesetzes um einen aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis an den Dienstgeber geleisteten Überweisungsbetrag sowie um aus demselben Anlaß vom Dienstnehmer geleistete besondere Pensionsbeiträge; ein solcher Überweisungsbetrag und solche besonderen Pensionsbeiträge sind mit dem für das Jahr ihrer Zahlung an den Dienstgeber geltenden Aufwertungsfaktor (§ 108c) aufzuwerten. Zeiten, während derer kein Anspruch auf Entgelt aus dem Dienstverhältnis bestanden hat, sind bei der Berechnung des Überweisungsbetrages nur dann zu berücksichtigen, wenn diese Zeiten für die Bemessung des Ruhegenusses angerechnet wurden. Soweit während einer Zeit, die der Berechnung des Überweisungsbetrages zugrunde gelegt wird, vom Dienstgeber Beiträge zur Weiterversicherung in der Pensionsversicherung entrichtet wurden, sind diese auf den Überweisungsbetrag anzurechnen.
 
 ## § 312
-<!-- {"label":"§ 312","id":"NOR40034272","since":"2004-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 312","id":"NOR40121036","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Fälligkeit der Überweisungsbeträge**
 §312. Die Überweisungsbeträge sind binnen 18 Monaten nach dem Ausscheiden aus dem pensionsversicherungsfreien Dienstverhältnis zu leisten bzw. zurückzuzahlen; wird jedoch ein Antrag auf eine Pension aus der gesetzlichen Pensionsversicherung gestellt, so sind die Überweisungsbeträge unverzüglich zu leisten bzw. zurückzuzahlen. §309 letzter Satz gilt entsprechend.
@@ -5459,7 +5459,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (2) Im Verfahren nach §345 ist Abs.1 mit der Maßgabe anzuwenden, dass zwei Beisitzer/Beisitzerinnen auf Vorschlag der Österreichischen Zahnärztekammer bestellt werden, wobei Angehörige und Arbeitnehmer/Arbeitnehmerinnen jener Landeszahnärztekammer nach dem Zahnärztekammergesetz, BGBl.I Nr.154/2005, die dem Gesamtvertrag unterliegt, auf dem der streitgegenständliche Einzelvertrag beruht, nicht Beisitzer/Beisitzerin sein dürfen.
 
 ## § 344
-<!-- {"label":"§ 344","id":"NOR12093884","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
+<!-- {"label":"§ 344","id":"NOR40121075","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Paritätische Schiedskommission**
 § 344. (1) Zur Schlichtung und Entscheidung von Streitigkeiten, die in rechtlichem oder tatsächlichem Zusammenhang mit dem Einzelvertrag stehen, ist im Einzelfall in jedem Land eine paritätische Schiedskommission zu errichten. Antragsberechtigt im Verfahren vor dieser Behörde sind die Parteien des Einzelvertrages.
@@ -5506,7 +5506,7 @@ Wird ein Mitglied enthoben, ist sein Stellvertreter für die Dauer eines laufend
 (7) Entscheidungen der Bundesschiedskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungswege.
 
 ## § 347
-<!-- {"label":"§ 347","id":"NOR40049786","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 347","id":"NOR40121078","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Allgemeine Bestimmungen über die Kommissionen.**
 § 347. (1) Für die Vorsitzenden der in den §§ 345, 345a und 346 genannten Kommissionen ist je ein Stellvertreter, für die Mitglieder dieser Kommissionen sind je zwei Stellvertreter von den gleichen Organen und auf die gleiche Weise zu bestellen wie jene. Als Mitglieder der Kommissionen können auch Funktionäre und Arbeitnehmer der jeweiligen gesetzlichen Interessenvertretungen bestellt (entsendet) werden.
@@ -5586,7 +5586,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (3) Organisation und Verfahren des Schlichtungsausschusses sind im Gesamtvertrag unter Berücksichtigung der in den §§ 577 ff. der Zivilprozeßordnung festgelegten Grundsätze zu regeln. Der Vorsitzende des Schlichtungsausschusses muß ein aktiver Richter sein, der vom Präsidenten des Oberlandesgerichtes Wien zu nominieren ist. Entscheidungen des Schlichtungsausschusses in jenen Fällen, in denen die Bundesschiedskommission nicht angerufen wurde, sind Exekutionstitel im Sinne des § 1 Z 16 der Exekutionsordnung.
 
 ## § 348f
-<!-- {"label":"§ 348f","id":"NOR12093895","since":"1986-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
+<!-- {"label":"§ 348f","id":"NOR40121050","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Verfahren der Bundesschiedskommission**
 § 348f. (1) Soweit in diesem Abschnitt nichts anderes bestimmt ist, gelten die §§ 346 und 347 auch für das Verfahren und die Zusammensetzung der Bundesschiedskommission bei ihren Entscheidungen nach diesem Abschnitt. § 38 des Allgemeinen Verwaltungsverfahrensgesetzes ist im Verfahren nach § 348c Abs. 3 allerdings nur mit der Maßgabe anzuwenden, daß die Bundesschiedskommission ihr Verfahren nicht bis zur Entscheidung einer Vorfrage unterbrechen kann. Die Beisitzer der Interessenvertretung in der Bundesschiedskommission sind stets von der Österreichischen Apothekerkammer zu berufen.
@@ -5822,7 +5822,7 @@ aufzuheben, wenn der Hauptverband im Verfahren sein Ermessen überschritten oder
 § 356. Zur Entscheidung von Streitigkeiten aus Abschnitt IV des Fünften Teiles, betreffend Schadenersatz und Haftung, sind die ordentlichen Gerichte berufen.
 
 ## § 357
-<!-- {"label":"§ 357","id":"NOR40023727","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 357","id":"NOR40121054","since":"2010-08-01"} -->
 
 **2. UNTERABSCHNITT.**
 **Gemeinsame Bestimmungen für das Verfahren in Verwaltungs- und in Leistungssachen vor den Versicherungsträgern.**
@@ -5949,7 +5949,7 @@ Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der 
 nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres verlangt, für das die Anpassung (Vervielfachung) vorgenommen wurde.
 
 ## § 368
-<!-- {"label":"§ 368","id":"NOR40080732","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 368","id":"NOR40121057","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Frist für die Bescheiderteilung.**
 § 368. (1) Bescheide über Anträge auf Zuerkennung von Leistungen aus der Krankenversicherung sind binnen zwei Wochen nach der Einbringung des Antrages, Bescheide über die Feststellung von Leistungen aus der Unfallversicherung binnen sechs Monaten nach dem Einlangen der Unfallmeldung (nach dem Einlangen des Antrages), Bescheide über Anträge auf Zuerkennung von Leistungen aus der Pensionsversicherung sowie über die Feststellung von Versicherungs- und Schwerarbeitszeiten außerhalb des Leistungsfeststellungsverfahrens binnen sechs Monaten nach dem Einlangen des Antrages an den Anspruchswerber zu erlassen. Zeiten, während derer das Verfahren gemäß § 38 zweiter Satz AVG. 1950, BGBl. Nr. 172, ausgesetzt ist, werden in diese Fristen nicht eingerechnet.
@@ -6037,7 +6037,7 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 § 414. Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem für die Versicherung maßgebenden Beschäftigungsort, bei selbständig Erwerbstätigen nach dem Standort des Betriebes, bei dem Fehlen eines solchen nach dem im Inland gelegenen Wohnsitz (Sitz) der einschreitenden Partei, wenn auch dieser mangelt, nach dem Sitz der belangten Partei; ist belangte Partei ein Versicherungsträger, bei dem Landesstellen (Landesgeschäftsstellen) eingerichtet sind, so ist der Standort der Landesstelle (Landesgeschäftsstelle) maßgebend.
 
 ## § 415
-<!-- {"label":"§ 415","id":"NOR40049824","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 415","id":"NOR40121058","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Rechtszug an das Bundesministerium für soziale Verwaltung.**
 § 415. (1) Die Berufung ist in Angelegenheiten der Kranken-, Unfall- und Pensionsversicherung an das Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz zu richten und steht in den Fällen des § 413 Abs. 1 Z. 2 allgemein, in den Fällen des § 413 Abs. 1 Z. 1 jedoch nur zu, wenn über die Versicherungspflicht, ausgenommen in den Fällen des § 11 Abs. 2 erster Satz, oder die Berechtigung zur Weiter- oder Selbstversicherung entschieden worden ist. Soweit die Geschäftsfälle Angelegenheiten der Kranken- und Unfallversicherung berühren, hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz regelmäßig der Bundesministerin für Gesundheit und Frauen hierüber zu berichten.
@@ -6054,7 +6054,7 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 § 416. Streitigkeiten zwischen Versicherungsträgern in Verwaltungssachen, die nicht die Versicherungs-(Leistungs)Zugehörigkeit oder Versicherungs-(Leistungs)Zuständigkeit betreffen, und Streitigkeiten zwischen dem Hauptverband und den Versicherungsträgern entscheidet unter Ausschluss eines Bescheidrechtes der beteiligten Versicherungsträger der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz, soweit es sich jedoch um Angelegenheiten der Kranken- und Unfallversicherung handelt, die Bundesministerin für Gesundheit und Frauen. In Angelegenheiten, die in den Wirkungsbereich beider Bundesminister fallen, entscheidet der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen. Durch die Einleitung eines Verfahrens zur Entscheidung über Zahlungsverpflichtungen betreffende Streitigkeiten werden diese Zahlungsverpflichtungen nicht gehemmt.
 
 ## § 417
-<!-- {"label":"§ 417","id":"NOR12093967","since":"1956-01-01"} -->
+<!-- {"label":"§ 417","id":"NOR40121059","since":"2010-08-01"} -->
 
 **Nichtigerklärung von Bescheiden.**
 § 417. (1) Bescheide der Versicherungsträger in Verwaltungssachen und der Landeshauptmänner, die den gesetzlichen Bestimmungen über die Versicherungspflicht, über die Berechtigung zur Weiter- und Selbstversicherung, über die Versicherungs(Leistungs)zugehörigkeit oder die Versicherungs(Leistungs)zuständigkeit widersprechen, können im Sinne des § 68 Abs. 4 lit. d AVG. 1950, BGBl. Nr. 172, als nichtig erklärt werden.
@@ -9068,7 +9068,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (8) § 135a Abs. 4 in der am 31. März 2003 geltenden Fassung ist für das Kalenderjahr 2003 weiterhin anzuwenden.
 
 ## § 607
-<!-- {"label":"§ 607","id":"NOR40102062","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 607","id":"NOR40121066","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Schlussbestimmungen zu Art. 73 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 607. (1) Es treten in Kraft:
