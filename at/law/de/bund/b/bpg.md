@@ -186,7 +186,7 @@ Für die Dauer einer Bildungskarenz nach § 11 des Arbeitsvertragsrechts-Anpassu
 - 3. auch die Prämien des Arbeitgebers übernehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40062789","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40120156","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **ABSCHNITT 3**
 **Direkte Leistungszusage**
@@ -207,7 +207,7 @@ Für die Dauer einer Bildungskarenz nach § 11 des Arbeitsvertragsrechts-Anpassu
 (4) Hat der Arbeitnehmer für den Erwerb einer Anwartschaft eigene Zahlungen geleistet, so werden diese Zahlungen einschließlich der darauf entfallenden Verzinsung durch den Rechnungszinsfuß in der Höhe von 6% jedenfalls unverfallbar und sind ihm auf Verlangen nach Beendigung des Arbeitsverhältnisses zurückzuzahlen.
 (5) Gibt der Arbeitnehmer binnen sechs Monaten keine Erklärung über die Verwendung seines Unverfallbarkeitsbetrages ab, ist die Leistungszusage bei Eintritt des Leistungsfalles zu erfüllen (Abs. 3 Z 4).
 (6) Sofern der Unverfallbarkeitsbetrag ungeachtet allfälliger Anteile aus eigenen Zahlungen des Arbeitnehmers im Zeitpunkt der Beendigung des Arbeitsverhältnisses den sich aus § 1 Abs. 2 und 2a PKG jeweils ergebenden Betrag nicht übersteigt, kann der Arbeitnehmer abgefunden werden; über sein Verlangen ist er abzufinden.
-(6a) Als Forderung im Konkurs oder Ausgleich kann der Unverfallbarkeitsbetrag ohne betragliche Beschränkung ausbezahlt werden.
+(6a) Als Forderung im Insolvenzverfahren kann der Unverfallbarkeitsbetrag ohne betragliche Beschränkung ausbezahlt werden.
 (7) Die Abtretung oder Verpfändung von Anwartschaften im Sinne der §§ 7 und 8 ist rechtsunwirksam. Für die Pfändung gilt die Exekutionsordnung.
 
 ## § 8
@@ -242,10 +242,10 @@ Für die Dauer einer Bildungskarenz nach § 11 des Arbeitsvertragsrechts-Anpassu
 § 10. Wurde die Wertanpassung weder ausgeschlossen noch etwas anderes vereinbart, so sind Leistungen aus direkten Leistungszusagen vom Arbeitgeber jährlich mit dem Anpassungsfaktor gemäß § 108f des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, aufzuwerten. Diese Anpassung kann unterbleiben, wenn die wirtschaftliche Lage des Unternehmens eine Wertanpassung nicht erlaubt und in Betrieben, in denen ein zuständiger Betriebsrat besteht, eine Beratung mit diesem Betriebsrat erfolgt ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40118733","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40120157","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Wertpapierdeckung und Insolvenz**
-§ 11. (1) Sofern für direkte Leistungszusagen Pensionsrückstellungen nach § 211 Abs. 2 Handelsgesetzbuch, dRGBl. Nr. 219/1897, zu bilden sind, sind diese in dem sich nach den Vorschriften des § 14 Abs. 7 Einkommensteuergesetz 1988 unter Berücksichtigung des § 116 Abs. 4 EStG 1988 ergebenden Ausmaß mit Wertpapieren zu decken. Die Wertpapiere bilden im Konkurs des Arbeitgebers eine zur Konkursmasse gehörende Sondermasse (§ 48 Abs. 1 der Insolvenzordnung) für die Ansprüche der Anwartschafts- und Leistungsberechtigten aus einer direkten Leistungszusage. Die Ansprüche der Anwartschafts- und Leistungsberechtigten sind im Ausgleichsverfahren insoweit bevorrechtete Forderungen (§ 23 Abs. 1 der Ausgleichsordnung), als sie durch nach Satz 1 vorgeschriebene Wertpapiere zu decken oder soweit darüber hinaus Wertpapiere für diese Zwecke tatsächlich vorhanden sind.
+§ 11. (1) Sofern für direkte Leistungszusagen Pensionsrückstellungen nach § 211 Abs. 2 des Unternehmensgesetzbuches (UGB), dRGBl. Nr. 219/1897, zu bilden sind, sind diese in dem sich nach den Vorschriften des § 14 Abs. 7 Einkommensteuergesetz 1988 (EStG 1988), BGBl. Nr. 400, unter Berücksichtigung des § 116 Abs. 4 EStG 1988 ergebenden Ausmaß mit Wertpapieren zu decken. Die Wertpapiere bilden im Insolvenzverfahren des Arbeitgebers eine Sondermasse (§ 48 Abs. 1 der Insolvenzordnung - IO -, RGBl. Nr. 337/1914) für die Ansprüche der Anwartschafts- und Leistungsberechtigten aus einer direkten Leistungszusage.
 (2) Die Wertpapierdeckung darf nur zur Befriedigung der Ansprüche der Anwartschafts- und Leistungsberechtigten aus der direkten Leistungszusage vermindert werden, wobei das in Abs. 1 geforderte Ausmaß nicht unterschritten werden darf. Die Wertpapiere im Sinne des Abs. 1 sind außer zur Befriedigung der Ansprüche der Anwartschafts- und Leistungsberechtigten der Exekution entzogen.
 (3) Im Falle einer Insolvenz des Arbeitgebers gebührt der Erlös aus der Veräußerung der Wertpapiere insoweit dem Insolvenz-Entgelt-Fonds, als die Ansprüche gegen den Arbeitgeber gemäß § 11 Insolvenz-Entgeltsicherungsgesetz (IESG), BGBl. Nr. 324/1977, auf den Insolvenz-Entgelt-Fonds übergehen. Der übrige Verkaufserlös steht den Anwartschafts- und Leistungsberechtigten, insoweit ihre Ansprüche nicht nach § 11 IESG auf den Insolvenz-Entgelt-Fonds übergehen, entsprechend der Höhe ihrer Unverfallbarkeitsbeträge oder Leistungsansprüche zu.
 (4) Die Wertpapiere im Sinne des Abs. 1 sind bei einer inländischen Bank, die zum Betrieb des Depotgeschäftes berechtigt ist (§ 1 Abs. 1 Z 5 Bankwesengesetz, BGBl. Nr. 532/1993), zu verwahren.
