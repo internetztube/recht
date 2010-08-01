@@ -40,7 +40,7 @@ language_status: "official"
 - 13. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40118735","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40119954","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Allgemeine Eintragungen**
 § 3. (1) Bei allen Rechtsträgern sind einzutragen:
@@ -58,8 +58,8 @@ language_status: "official"
 - 11. die Dauer des Unternehmens, wenn sie begrenzt ist;
 - 12. bei Abwicklung (Liquidation) Name und Geburtsdatum der Abwickler (Liquidatoren) sowie der Beginn und die Art ihrer Vertretungsbefugnis;
 - 13. die im Exekutions- und Insolvenzrecht zur Eintragung in das Firmenbuch vorgesehenen Verfügungsbeschränkungen, deren Aufhebung und die Namen der gesetzlichen Vertreter;
-- 14. die Abweisung eines Antrags auf Eröffnung des Konkurses mangels hinreichenden Vermögens;
-- 14a. die Zurückweisung des Antrags auf Eröffnung des Konkurses gemäß § 63 IO;
+- 14. Eintragungen im Insolvenzverfahren gemäß § 77a Abs.1 IO;
+- 14a. (Anm.: aufgehoben durch BGBl. I Nr. 58/2010)
 - 15. Vorgänge, durch die ein Betrieb oder Teilbetrieb übertragen wird sowie deren Rechtsgrund; die Eintragungen sind sowohl beim Erwerber als auch beim Veräußerer vorzunehmen;
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
 (2) Bei der Eintragung natürlicher Personen ist auch deren Anschrift ersichtlich zu machen.
@@ -339,12 +339,12 @@ bei eingetragenen Personengesellschaften außerdem:
 § 36. Für die Abfrage aus dem Firmenbuch können zur Sicherung des ordnungsgemäßen Betriebs Auflagen erteilt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12040975","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
+<!-- {"label":"§ 39","id":"NOR40119955","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **4. ABSCHNITT**
 **Bestimmungen über die Löschung vermögensloser Gesellschaften**
-**Auflösung zufolge Ablehnung des Konkurses mangels Masse**
-§ 39. (1) Jede in das Firmenbuch einzutragende Gesellschaft ist außer den in anderen Gesetzen genannten Fällen mit Rechtskraft des Beschlusses aufgelöst, durch den ein Konkurs mangels eines zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögens nicht eröffnet wird.
+**Auflösung zufolge Nichteröffnung oder Aufhebung des Insolvenzverfahrens mangels kostendeckenden Vermögens**
+§ 39. (1) Jede in das Firmenbuch einzutragende Gesellschaft ist außer den in anderen Gesetzen genannten Fällen mit der Rechtskraft des Beschlusses aufgelöst, durch den das Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet oder aufgehoben wird.
 (2) Die Auflösung ist von Amts wegen in das Firmenbuch einzutragen.
 
 ## § 40
