@@ -490,12 +490,11 @@ Die Geschäftseinrichtung der Gerichtskanzlei ist im Verordnungswege zu bestimme
 (Anm.: aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12000134","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 59","id":"NOR40119794","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§. 59.
-Soweit nicht gesetzliche Vorschriften im einzelnen entgegenstehen, können der Gerichtskanzlei auch die in Strafsachen, sowie die in Sachen der streitigen und nicht streitigen Gerichtsbarkeit und namentlich im Concurs- und Executionsverfahren vorgeschriebenen Benachrichtigungen von Verwaltungs- und anderen Behörden und Organen, sowie andere nicht mit Rechtsanwendung verbundene Expeditionen und die bei Ausübung der Gerichtsbarkeit vorkommenden Acte und Verrichtungen des äußeren Geschäftsganges übertragen werden.
-(Anm.: Aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
-(Anm.: Aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
+**§. 59.**
+Soweit nicht gesetzliche Vorschriften im einzelnen entgegenstehen, können der Gerichtskanzlei auch die in Strafsachen, sowie die in Sachen der streitigen und nicht streitigen Gerichtsbarkeit und namentlich im Insolvenz- und Executionsverfahren vorgeschriebenen Benachrichtigungen von Verwaltungs- und anderen Behörden und Organen, sowie andere nicht mit Rechtsanwendung verbundene Expeditionen und die bei Ausübung der Gerichtsbarkeit vorkommenden Acte und Verrichtungen des äußeren Geschäftsganges übertragen werden.
+(Anm.: aufgehoben durch Art. VI Z 5 BG, BGBl. Nr. 222/1929)
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12000135","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -677,11 +676,11 @@ Ausfertigung gerichtlicher Erledigungen.
 (2) Für die Verhängung und Verwendung der Ordnungsstrafen gelten die Bestimmungen der Civilprocessordnung über Strafen (§. 220).
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12000164","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
+<!-- {"label":"§ 88","id":"NOR40119795","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-Zustellung.
-§. 88.
-Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im Concursverfahren sind in gleicher Weise wie die Zustellungen in bürgerlichen Rechtsstreitigkeiten, und zwar von amtswegen zu bewirken.
+**Zustellung.**
+**§. 88.**
+Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im Insolvenzverfahren sind in gleicher Weise wie die Zustellungen in bürgerlichen Rechtsstreitigkeiten, und zwar von amtswegen zu bewirken.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12012869","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
