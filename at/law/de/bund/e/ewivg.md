@@ -85,10 +85,10 @@ language_status: "official"
 (2) Die Abberufung der Geschäftsführer kann im Gründungsvertrag oder durch einstimmigen Beschluß der Mitglieder abweichend von Abs. 1 geregelt werden.
 
 ## Art. 1 § 9
-<!-- {"label":"Art. 1 § 9","id":"NOR12086708","since":"1995-10-01"} -->
+<!-- {"label":"Art. 1 § 9","id":"NOR40119993","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Konkurseröffnung über das Vermögen eines Mitglieds**
-§9. Wird über das Vermögen eines Mitglieds der Konkurs eröffnet, so scheidet dieses mit dem Zeitpunkt der Eröffnung des Konkurses aus der Vereinigung aus. Der Gründungsvertrag oder ein einstimmiger Beschluß der Mitglieder kann etwas anderes vorsehen.
+§ 9. Wird über das Vermögen eines Mitglieds das Konkursverfahren eröffnet, so scheidet dieses mit dem Zeitpunkt der Eröffnung des Konkursverfahrens aus der Vereinigung aus. Der Gründungsvertrag oder ein einstimmiger Beschluß der Mitglieder kann etwas anderes vorsehen.
 
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR40070302","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -104,10 +104,10 @@ language_status: "official"
 (2) Auf die Auswahl der Abwickler ist Art. 19 Abs. 1 zweiter Satz der EWIV-Verordnung sinngemäß anzuwenden.
 
 ## Art. 1 § 12
-<!-- {"label":"Art. 1 § 12","id":"NOR12086711","since":"1995-10-01"} -->
+<!-- {"label":"Art. 1 § 12","id":"NOR40119994","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-**Eröffnung des Konkursverfahrens**
-§12. Jeder Geschäftsführer und jeder Abwickler ist verpflichtet, bei Vorliegen der Voraussetzungen die Konkurseröffnung zu beantragen, jedes Mitglied ist hiezu berechtigt.
+**Eröffnung des Insolvenzverfahrens**
+§ 12. Jeder Geschäftsführer und jeder Abwickler ist verpflichtet, bei Vorliegen der Voraussetzungen die Eröffnung des Insolvenzverfahrens zu beantragen, jedes Mitglied ist hiezu berechtigt.
 
 ## Art. 1 § 13
 <!-- {"label":"Art. 1 § 13","id":"NOR12086712","since":"1995-10-01"} -->

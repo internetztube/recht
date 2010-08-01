@@ -13,26 +13,26 @@ language_status: "official"
 # Genossenschaftsinsolvenzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12023441","since":"1918-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40120707","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 1.
-(1) Ist über das Vermögen einer Genossenschaft der Konkurs eröffnet worden und reicht das Vermögen zur Deckung der Forderungen der Konkursgläubiger nicht hin, so ist der Abgang von den Genossenschaftern nach den folgenden Bestimmungen zu decken. Ein unmittelbarer Anspruch gegen die Genossenschafter auf Deckung des Abganges steht den Genossenschaftsgläubigern auch bei Genossenschaften mit unbeschränkter Haftung nicht zu.
-(2) Die Forderungen ausgeschiedener Genossenschafter auf Auszahlung ihres Guthabens (§§ 55, Absatz 2, und 79 Gen. G.) können als Konkursforderungen nicht geltend gemacht werden.
+**§ 1.**
+(1) Ist über das Vermögen einer Genossenschaft das Konkursverfahren eröffnet worden und reicht das Vermögen zur Deckung der Forderungen der Konkursgläubiger nicht hin, so ist der Abgang von den Genossenschaftern nach den folgenden Bestimmungen zu decken. Ein unmittelbarer Anspruch gegen die Genossenschafter auf Deckung des Abganges steht den Genossenschaftsgläubigern auch bei Genossenschaften mit unbeschränkter Haftung nicht zu.
+(2) Die Forderungen ausgeschiedener Genossenschafter auf Auszahlung ihres Guthabens (§ 55 Abs. 3 und § 79 GenG) können als Insolvenzforderungen nicht geltend gemacht werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12023442","since":"1918-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40120708","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 2.
-Der Masseverwalter hat nach Durchführung der Prüfungsverhandlung (§ 105 K. O.) die Genossenschafter zur Leistung der Nachschüsse aufzufordern, die zur Deckung des Abganges erforderlich sind. Der Abgang ist durch die Aufstellung einer Beitragsberechnung zu ermitteln, in der die Verbindlichkeiten der Genossenschaft und die voraussichtlichen Kosten des Konkursverfahrens (§ 46, Z. 1, K. O.) dem Genossenschaftsvermögen mit Ausnahme der zur Zeit der Auflösung der Genossenschaft noch nicht fälligen Forderungen gegen die Genossenschafter auf Volleinzahlung ihrer Geschäftsanteile gegenüberzustellen sind.
+**§ 2.**
+Der Masseverwalter hat nach Durchführung der Prüfungsverhandlung (§ 105 IO) die Genossenschafter zur Leistung der Nachschüsse aufzufordern, die zur Deckung des Abganges erforderlich sind. Der Abgang ist durch die Aufstellung einer Beitragsberechnung zu ermitteln, in der die Verbindlichkeiten der Genossenschaft und die voraussichtlichen Kosten des Konkursverfahrens (§ 46 Z 1 IO) dem Genossenschaftsvermögen mit Ausnahme der zur Zeit der Auflösung der Genossenschaft noch nicht fälligen Forderungen gegen die Genossenschafter auf Volleinzahlung ihrer Geschäftsanteile gegenüberzustellen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12023443","since":"1918-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40120709","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 3.
+**§ 3.**
 (1) Zur Deckung des Abganges sind zunächst die zur Volleinzahlung der Geschäftsanteile erforderlichen, zur Zeit der Auflösung der Genossenschaft noch nicht fälligen Beträge, und zwar nach dem Verhältnis, in dem die Genossenschafter nach dem Statut an dem Verluste der Genossenschaft teilzunehmen haben, nötigenfalls bis zu ihrer vollen Höhe einzufordern.
-(2) Reichen die in Absatz 1 bezeichneten Beträge zur Deckung des Abganges nicht aus, so sind die Genossenschafter zur Leistung von Nachschüssen, nötigenfalls bis zur vollen Höhe ihrer Haftung (§§ 2, 53 und 76 Gen. G.), und zwar nach dem Verhältnisse der Geschäftsanteile heranzuziehen, wenn das Statut keine andere Verteilung des Verlustes verordnet.
+(2) Reichen die in Absatz 1 bezeichneten Beträge zur Deckung des Abganges nicht aus, so sind die Genossenschafter zur Leistung von Nachschüssen, nötigenfalls bis zur vollen Höhe ihrer Haftung (§§ 2, 53 und 79 GenG), und zwar nach dem Verhältnisse der Geschäftsanteile heranzuziehen, wenn das Statut keine andere Verteilung des Verlustes verordnet.
 (3) Nachschußpflichtig sind die Genossenschafter, deren Haftung zur Zeit der Auflösung der Genossenschaft noch nicht erloschen war. Genossenschafter, die durch Übertragung ihrer Geschäftsanteile ganz oder teilweise ausschieden, sind überdies nur insoweit nachschußpflichtig, als der auf sie entfallende Nachschußbetrag vom Erwerber des Geschäftsanteiles nicht hereingebracht werden kann.
-(4) Hat ein vor der Auflösung der Genossenschaft ausgeschiedener Genossenschafter auf Grund der mit ihm nach dem Ausscheiden gepflogenen Auseinandersetzung (§§ 55, Absatz 2, 76 Gen. G.) einen Beitrag zur Deckung eines Verlustes der Genossenschaft geleistet, so ist dieser Betrag auf den von ihm zu zahlenden Nachschuß anzurechnen.
+(4) Hat ein vor der Auflösung der Genossenschaft ausgeschiedener Genossenschafter auf Grund der mit ihm nach dem Ausscheiden gepflogenen Auseinandersetzung (§ 55 Abs. 3 und § 79 GenG) einen Beitrag zur Deckung eines Verlustes der Genossenschaft geleistet, so ist dieser Betrag auf den von ihm zu zahlenden Nachschuß anzurechnen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12023444","since":"1918-04-01"} -->
@@ -49,36 +49,35 @@ Der Masseverwalter hat nach Durchführung der Prüfungsverhandlung (§ 105 K. O.
 (2) Die Beitragsberechnung ist dem Konkursgerichte zur Genehmigung vorzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12023446","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 6","id":"NOR40120710","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 6.
-(1) Das Konkursgericht hat nach Prüfung und allfälliger Berichtigung der Beitragsberechnung durch eine Kundmachung zu verlautbaren, daß die in die Beitragsberechnung aufgenommenen Genossenschafter und die Konkursgläubiger die Beitragsberechnung bei ihm oder beim Masseverwalter einsehen, von ihr Abschrift nehmen und dagegen binnen vierzehn Tagen ihre Erinnerungen anbringen können. Zugleich ist die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
-(2) Die Kundmachung ist in der für die genossenschaftlichen Bekanntmachungen bestimmten Form, nach Ermessen des Konkursgerichts auch in sonst geeigneter Weise zu veröffentlichen und nach dieser Veröffentlichung durch Anschlag bei Gericht zu verlautbaren. Der Vorstand und der Aufsichtsrat der Genossenschaft, der Masseverwalter, die Mitglieder des Gläubigerausschusses und alle in Anspruch genommenen Genossenschafter sind überdies unmittelbar zu benachrichtigen.
-(3) Die rechtliche Folge der Benachrichtigung tritt durch den Anschlag bei Gericht ein.
+**§ 6.**
+(1) Das Konkursgericht hat nach Prüfung und allfälliger Berichtigung der Beitragsberechnung in der Insolvenzdatei öffentlich bekanntzumachen, dass die in die Beitragsberechnung aufgenommenen Genossenschafter und die Konkursgläubiger die Beitragsberechnung bei ihm oder beim Masseverwalter einsehen, von ihr Abschrift nehmen und dagegen binnen 14 Tagen ihre Erinnerung anbringen können. Zugleich ist die Tagsatzung bekanntzugeben, bei der über allfällige Erinnerungen verhandelt werden wird.
+(2) Der Vorstand und der Aufsichtsrat der Genossenschaft, der Masseverwalter, die Mitglieder des Gläubigerausschusses und alle in Anspruch genommenen Genossenschafter sind überdies unmittelbar zu benachrichtigen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 58/2010)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12023447","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"§ 7","id":"NOR40120711","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 7.
+**§ 7.**
 (1) Die Beitragsberechnung ist vom Konkursgericht zu genehmigen, wenn nach dem Ergebnisse der Prüfung kein Bedenken dagegen obwaltet und wenn Erinnerungen nicht vorgebracht oder bei der Tagsatzung zurückgezogen worden sind.
-(2) Andernfalls entscheidet das Konkursgericht, unter Ausschluß des Rechtsweges, erforderlichenfalls nach Vornahme von Erhebungen (§ 173, Absatz 5, K. O.) und nach entsprechender Berichtigung der Beitragsberechnung. Diese Berichtigung kann das Konkursgericht entweder selbst vornehmen oder dem Masseverwalter auftragen.
+(2) Andernfalls entscheidet das Konkursgericht, unter Ausschluß des Rechtsweges, erforderlichenfalls nach Vornahme von Erhebungen (§ 254 Abs. 5 IO) und nach entsprechender Berichtigung der Beitragsberechnung. Diese Berichtigung kann das Konkursgericht entweder selbst vornehmen oder dem Masseverwalter auftragen.
 (3) Erinnerungen, womit ein Genossenschafter beantragt, ihn in der Beitragsberechnung überhaupt nicht oder mit einem geringeren Betrage zu berücksichtigen, weil er ganz oder zum Teil außerstande sei, den auf ihn entfallenden Betrag zu leisten, sind unzulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12023448","since":"1918-04-01"} -->
+<!-- {"label":"§ 8","id":"NOR40120712","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 8.
+**§ 8.**
 (1) Ausfertigungen der mit der gerichtlichen Genehmigung versehenen Beitragsberechnung sind dem Masseverwalter und dem Vorstande zuzustellen. Eine weitere Ausfertigung ist bei Gericht zur Einsicht der Beteiligten bereitzuhalten.
-(2) In dem Beschluß über die Genehmigung, der gemäß § 6, Absatz 2, zu verlautbaren ist, sind die Genossenschafter und die Konkursgläubiger aufmerksam zu machen, daß die genehmigte Beitragsberechnung bei Gericht, beim Masseverwalter und beim Vorstand eingesehen werden kann.
-(3) Die gerichtlich genehmigte Beitragsberechnung ist nach Ablauf des vierzehnten Tages, vom Anschlage bei Gericht an, vollstreckbar.
+(2) In dem Beschluß über die Genehmigung, der in der Insolvenzdatei öffentlich bekanntzumachen ist, sind die Genossenschafter und die Konkursgläubiger aufmerksam zu machen, daß die genehmigte Beitragsberechnung bei Gericht, beim Masseverwalter und beim Vorstand eingesehen werden kann.
+(3) Die gerichtlich genehmigte Beitragsberechnung ist nach Ablauf des 14. Tages, von der öffentlichen Bekanntmachung an, vollstreckbar.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12023449","since":"1918-04-01"} -->
+<!-- {"label":"§ 9","id":"NOR40120713","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 9.
-(1) Die Genossenschafter können die genehmigte Beitragsberechnung durch Rekurs (§ 176 K. O.) anfechten, wenn sie den Anfechtungsgrund spätestens bei der Tagsatzung (§ 6) geltend gemacht haben oder ohne Verschulden außerstande waren, ihn rechtzeitig geltend zu machen.
-(2) Der Rekurs ist binnen vierzehn Tagen vom Anschlage des Genehmigungsbeschlusses bei Gericht an einzubringen.
-(3) Infolge der Erhebung des Rekurses kann die Aufschiebung der Exekution angeordnet werden.
+**§ 9.**
+(1) Die Genossenschafter können die genehmigte Beitragsberechnung durch Rekurs anfechten.
+(2) Infolge der Erhebung des Rekurses kann die Aufschiebung der Exekution angeordnet werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12023450","since":"1918-04-01"} -->
@@ -112,11 +111,11 @@ Der Pflicht zur Zahlung von Beträgen, die zur Deckung des Abganges eingefordert
 Auf Grund der Zahlung von Beiträgen, die gemäß der Beitragsberechnung geleistet wurden, können Rückgriffsrechte gegen andere Genossenschafter nicht geltend gemacht werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40118661","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40120714","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 15.
-(1) Die Bestimmungen dieser Verordnung finden sinngemäß Anwendung, wenn die Konkurseröffnung mangels einer Mehrheit von Gläubigern oder eines hinreichenden Vermögens unterbleibt oder der Konkurs aus einem dieser Gründe aufgehoben wird. In diesem Falle haben die Liquidatoren oder der Vorstand die sonst dem Masseverwalter obliegenden Aufgaben zu erfüllen. Das Registergericht kann an ihrer Stelle von Amts wegen oder auf Antrag andere Personen mit diesen Obliegenheiten betrauen.
-(2) Wegen nicht ausreichender Deckung der Kosten des Konkursverfahrens (§ 72 Abs. 2 und § 166 Abs. 2 IO) darf der Konkurs nur dann unterbleiben oder aufgehoben werden, wenn die Kosten voraussichtlich auch in den Nachschüssen der Genossenschafter (§ 2) keine Deckung finden.
+**§ 15.**
+(1) Die Bestimmungen dieses Bundesgesetzes sind sinngemäß anzuwenden, wenn die Eröffnung des Insolvenzverfahrens mangels eines kostendeckenden Vermögens unterbleibt oder das Insolvenzverfahren aus diesem Grund aufgehoben wird. In diesem Falle haben die Liquidatoren oder der Vorstand die sonst dem Masseverwalter obliegenden Aufgaben zu erfüllen. Das Registergericht kann an ihrer Stelle von Amts wegen oder auf Antrag andere Personen mit diesen Obliegenheiten betrauen.
+(2) Wegen nicht ausreichender Deckung der Kosten des Konkursverfahrens (§§ 71 und 123a IO) darf das Konkursverfahren nur dann unterbleiben oder aufgehoben werden, wenn die Kosten voraussichtlich auch in den Nachschüssen der Genossenschafter (§ 2) keine Deckung finden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12023456","since":"1918-04-01"} -->
@@ -125,10 +124,10 @@ Auf Grund der Zahlung von Beiträgen, die gemäß der Beitragsberechnung geleist
 Während des Konkursverfahrens kann auch der Masseverwalter eine Generalversammlung der Genossenschaft einberufen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12023457","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 17","id":"NOR40120715","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
-§ 17.
-Ein Ausgleichsverfahren ist auch bei Erwerbs- und Wirtschaftsgenossenschaften zulässig. Die Bestimmung des § 16 findet sinngemäß Anwendung. Im Vermögensverzeichnisse (§ 2 Ausgl. O.) sind auch die Beträge, mit denen die einzelnen Genossenschafter für die Deckung eines Abganges haften, und die voraussichtlich aus der Haftung einbringlichen Beträge anzugeben.
+**§ 17.**
+Ein Sanierungsverfahren ist auch bei Erwerbs- und Wirtschaftsgenossenschaften zulässig. Die Bestimmung des § 16 findet sinngemäß Anwendung. Im Vermögensverzeichnisse (§ 169 IO) sind auch die Beträge, mit denen die einzelnen Genossenschafter für die Deckung eines Abganges haften, und die voraussichtlich aus der Haftung einbringlichen Beträge anzugeben.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40120716","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
