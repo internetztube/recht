@@ -362,7 +362,7 @@ Artikel 23b. (1) Öffentlich Bediensteten ist, wenn sie sich um ein Mandat im Eu
 (3) Insoweit dieses Bundesverfassungsgesetz die Unvereinbarkeit von Funktionen mit der Zugehörigkeit oder mit der ehemaligen Zugehörigkeit zum Nationalrat vorsieht, sind diese Funktionen auch mit der Zugehörigkeit oder mit der ehemaligen Zugehörigkeit zum Europäischen Parlament unvereinbar.
 
 ## Art. 23c
-<!-- {"label":"Art. 23c","id":"NOR40045750","since":"2004-01-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+<!-- {"label":"Art. 23c","id":"NOR40119803","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
 
 Artikel23c. (1) Die österreichische Mitwirkung an der Ernennung von Mitgliedern der Kommission, des Gerichtshofes, des Gerichtes erster Instanz, des Rechnungshofes, des Verwaltungsrates der Europäischen Investitionsbank, des Wirtschafts- und Sozialausschusses sowie des Ausschusses der Regionen im Rahmen der Europäischen Union obliegt der Bundesregierung.
 (2) Für die Mitglieder der Kommission, des Gerichtshofes, des Gerichtes erster Instanz, des Rechnungshofes und des Verwaltungsrates der Europäischen Investitionsbank hat die Bundesregierung dabei das Einvernehmen mit dem Hauptausschuss des Nationalrates herzustellen. Die Bundesregierung hat den Hauptausschuss des Nationalrates und den Bundespräsidenten gleichzeitig von der von ihr beabsichtigten Entscheidung zu unterrichten.
@@ -371,7 +371,7 @@ Artikel23c. (1) Die österreichische Mitwirkung an der Ernennung von Mitgliedern
 (5) Von den gemäß Abs.3 und 4 namhaft gemachten Mitgliedern hat die Bundesregierung den Nationalrat zu unterrichten. Von den gemäß Abs.2, 3 und 4 namhaft gemachten Mitgliedern hat die Bundesregierung den Bundesrat zu unterrichten.
 
 ## Art. 23d
-<!-- {"label":"Art. 23d","id":"NOR12015126","since":"1995-01-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+<!-- {"label":"Art. 23d","id":"NOR40119804","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
 
 Artikel23d. (1) Der Bund hat die Länder unverzüglich über alle Vorhaben im Rahmen der Europäischen Union, die den selbständigen Wirkungsbereich der Länder berühren oder sonst für sie von Interesse sein könnten, zu unterrichten und ihnen Gelegenheit zur Stellungnahme zu geben. Solche Stellungnahmen sind an das Bundeskanzleramt zu richten. Gleiches gilt für die Gemeinden, soweit der eigene Wirkungsbereich oder sonstige wichtige Interessen der Gemeinden berührt werden. Die Vertretung der Gemeinden obliegt in diesen Angelegenheiten dem Österreichischen Städtebund und dem Österreichischen Gemeindebund (Art.115 Abs.3).
 (2) Liegt dem Bund eine einheitliche Stellungnahme der Länder zu einem Vorhaben im Rahmen der Europäischen Union vor, das Angelegenheiten betrifft, in denen die Gesetzgebung Landessache ist, so ist der Bund bei Verhandlungen und Abstimmungen in der Europäischen Union an diese Stellungnahme gebunden. Der Bund darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen. Der Bund hat diese Gründe den Ländern unverzüglich mitzuteilen.
@@ -380,7 +380,7 @@ Artikel23d. (1) Der Bund hat die Länder unverzüglich über alle Vorhaben im Ra
 (5) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Rechtsakten im Rahmen der europäischen Integration erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach und wird dies von einem Gericht im Rahmen der Europäischen Union gegenüber Österreich festgestellt, so geht die Zuständigkeit zu solchen Maßnahmen, insbesondere zur Erlassung der notwendigen Gesetze, auf den Bund über. Eine gemäß dieser Bestimmung vom Bund getroffene Maßnahme, insbesondere ein solcherart erlassenes Gesetz oder eine solcherart erlassene Verordnung, tritt außer Kraft, sobald das Land die erforderlichen Maßnahmen getroffen hat.
 
 ## Art. 23e
-<!-- {"label":"Art. 23e","id":"NOR40045751","since":"2004-01-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+<!-- {"label":"Art. 23e","id":"NOR40119805","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
 
 Artikel23e. (1) Das zuständige Mitglied der Bundesregierung hat den Nationalrat und den Bundesrat unverzüglich über alle Vorhaben im Rahmen der Europäischen Union zu unterrichten und ihnen Gelegenheit zur Stellungnahme zu geben.
 (2) Liegt dem zuständigen Mitglied der Bundesregierung eine Stellungnahme des Nationalrates zu einem Vorhaben im Rahmen der Europäischen Union vor, das durch Bundesgesetz umzusetzen ist oder das auf die Erlassung eines unmittelbar anwendbaren Rechtsaktes gerichtet ist, der Angelegenheiten betrifft, die bundesgesetzlich zu regeln wären, so ist es bei Verhandlungen und Abstimmungen in der Europäischen Union an diese Stellungnahme gebunden. Es darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen.
@@ -390,12 +390,52 @@ Artikel23e. (1) Das zuständige Mitglied der Bundesregierung hat den Nationalrat
 (6) Liegt dem zuständigen Mitglied der Bundesregierung eine Stellungnahme des Bundesrates zu einem Vorhaben im Rahmen der Europäischen Union vor, das zwingend durch ein Bundesverfassungsgesetz umzusetzen ist, das nach Art.44 Abs.2 der Zustimmung des Bundesrates bedürfte, so ist es bei Verhandlungen und Abstimmungen in der Europäischen Union an diese Stellungnahme gebunden. Es darf davon nur aus zwingenden außen- und integrationspolitischen Gründen abweichen. Die Wahrnehmung der Zuständigkeiten des Bundesrates gemäß Abs.1 und diesem Absatz wird durch die Geschäftsordnung des Bundesrates näher geregelt. Dabei kann insbesondere geregelt werden, inwieweit für die Behandlung von Vorhaben im Rahmen der Europäischen Union anstelle des Bundesrates ein hiezu bestimmter Ausschuss zuständig ist und die Wahrnehmung der Zuständigkeiten gemäß Abs.1 und diesem Absatz dem Bundesrat selbst vorbehalten ist.
 
 ## Art. 23f
-<!-- {"label":"Art. 23f","id":"NOR40094599","since":"2008-01-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+<!-- {"label":"Art. 23f","id":"NOR40119806","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
 
 Artikel23f. (1) Österreich wirkt an der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union auf Grund des Titels V des Vertrages über die Europäische Union in der Fassung des Vertrages von Nizza mit. Dies schließt die Mitwirkung an Aufgaben gemäß Art.17 Abs.2 dieses Vertrages sowie an Maßnahmen ein, mit denen die Wirtschaftsbeziehungen zu einem oder mehreren dritten Ländern ausgesetzt, eingeschränkt oder vollständig eingestellt werden. Auf Beschlüsse des Europäischen Rates über eine gemeinsame Verteidigung ist Art.50 Abs.4 sinngemäß anzuwenden.
 (2) Für Beschlüsse im Rahmen der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union auf Grund des Titels V sowie für Beschlüsse im Rahmen der polizeilichen und justitiellen Zusammenarbeit in Strafsachen auf Grund des Titels VI des Vertrages über die Europäische Union in der Fassung des Vertrages von Nizza gilt Art.23e Abs.2 bis 5.
 (3) Bei Beschlüssen betreffend friedenserhaltende Aufgaben sowie Kampfeinsätze bei der Krisenbewältigung einschließlich friedensschaffender Maßnahmen sowie bei Beschlüssen gemäß Art.17 des Vertrages über die Europäische Union in der Fassung des Vertrages von Nizza betreffend die schrittweise Festlegung einer gemeinsamen Verteidigungspolitik ist das Stimmrecht im Einvernehmen zwischen dem Bundeskanzler und dem für auswärtige Angelegenheiten zuständigen Bundesminister auszuüben.
 (4) Eine Zustimmung zu Maßnahmen gemäß Abs.3 darf, wenn der zu fassende Beschluss eine Verpflichtung Österreichs zur Entsendung von Einheiten oder einzelnen Personen bewirken würde, nur unter dem Vorbehalt gegeben werden, dass es diesbezüglich noch der Durchführung des für die Entsendung von Einheiten oder einzelnen Personen in das Ausland verfassungsrechtlich vorgesehenen Verfahrens bedarf.
+
+## Art. 23g
+<!-- {"label":"Art. 23g","id":"NOR40119809","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+
+Artikel 23g. (1) Der Nationalrat und der Bundesrat können zu einem Entwurf eines Gesetzgebungsakts im Rahmen der Europäischen Union in einer begründeten Stellungnahme darlegen, weshalb der Entwurf nicht mit dem Subsidiaritätsprinzip vereinbar ist.
+(2) Der Nationalrat und der Bundesrat können vom zuständigen Bundesminister eine Äußerung zur Vereinbarkeit von Entwürfen gemäß Abs. 1 mit dem Subsidiaritätsprinzip verlangen, die im Regelfall innerhalb von zwei Wochen nach Einlangen des Verlangens vorzulegen ist.
+(3) Der Bundesrat hat die Landtage unverzüglich über alle Entwürfe gemäß Abs. 1 zu unterrichten und ihnen Gelegenheit zur Stellungnahme zu geben. Bei Beschlussfassung einer begründeten Stellungnahme gemäß Abs. 1 hat der Bundesrat die Stellungnahmen der Landtage zu erwägen und die Landtage über solche Beschlüsse zu unterrichten.
+
+## Art. 23h
+<!-- {"label":"Art. 23h","id":"NOR40119810","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+
+Artikel 23h. (1) Der Nationalrat und der Bundesrat können beschließen, dass gegen einen Gesetzgebungsakt im Rahmen der Europäischen Union beim Gerichtshof der Europäischen Union Klage wegen Verstoßes gegen das Subsidiaritätsprinzip erhoben wird.
+(2) Das Bundeskanzleramt übermittelt die Klage im Namen des Nationalrates oder des Bundesrates unverzüglich an den Gerichtshof der Europäischen Union.
+
+## Art. 23i
+<!-- {"label":"Art. 23i","id":"NOR40119811","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+
+Artikel 23i. (1) Das österreichische Mitglied im Europäischen Rat darf einer Initiative gemäß Art. 48 Abs. 7 des Vertrags über die Europäische Union in der Fassung des Vertrags von Lissabon nur dann zustimmen, wenn es der Nationalrat mit Zustimmung des Bundesrates auf Grund eines Vorschlages der Bundesregierung dazu ermächtigt hat. Diese Beschlüsse des Nationalrates und des Bundesrates bedürfen jeweils der Anwesenheit von mindestens der Hälfte der Mitglieder und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
+(2) Soweit nach dem Recht der Europäischen Union für die nationalen Parlamente die Möglichkeit der Ablehnung einer Initiative oder eines Vorschlages betreffend
+- 1. den Übergang von der Einstimmigkeit zur qualifizierten Mehrheit oder
+- 2. den Übergang von einem besonderen Gesetzgebungsverfahren zum ordentlichen Gesetzgebungsverfahren
+vorgesehen ist, kann der Nationalrat mit Zustimmung des Bundesrates diese Initiative oder diesen Vorschlag innerhalb der nach dem Recht der Europäischen Union vorgesehenen Fristen ablehnen.
+(3) Beschlüsse des Rates, durch die neue Kategorien von Eigenmitteln der Europäischen Union eingeführt werden, bedürfen der Genehmigung des Nationalrates und der Zustimmung des Bundesrates; Art. 50 Abs. 4 zweiter Satz ist sinngemäß anzuwenden. Andere Beschlüsse des Rates, mit denen Bestimmungen über das System der Eigenmittel der Europäischen Union festgelegt werden, bedürfen der Genehmigung des Nationalrates. Art. 23e Abs. 2 gilt sinngemäß.
+(4) Auf andere Beschlüsse des Europäischen Rates oder des Rates, die nach dem Recht der Europäischen Union erst nach Zustimmung der Mitgliedstaaten im Einklang mit ihren jeweiligen verfassungsrechtlichen Vorschriften in Kraft treten, ist Art. 50 Abs. 4 sinngemäß anzuwenden.
+(5) Beschlüsse des Nationalrates und des Bundesrates nach diesem Artikel sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen.
+
+## Art. 23j
+<!-- {"label":"Art. 23j","id":"NOR40119812","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+
+Artikel 23j. (1) Österreich wirkt an der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union auf Grund des Titels V Kapitel 1 und 2 des Vertrags über die Europäische Union in der Fassung des Vertrags von Lissabon mit, der in Art. 3 Abs. 5 und in Art. 21 Abs. 1 insbesondere die Wahrung beziehungsweise Achtung der Grundsätze der Charta der Vereinten Nationen vorsieht. Dies schließt die Mitwirkung an Aufgaben gemäß Art. 43 Abs. 1 dieses Vertrags sowie an Maßnahmen ein, mit denen die Wirtschafts- und Finanzbeziehungen zu einem oder mehreren Drittländern ausgesetzt, eingeschränkt oder vollständig eingestellt werden. Auf Beschlüsse des Europäischen Rates über eine gemeinsame Verteidigung ist Art. 50 Abs. 4 sinngemäß anzuwenden.
+(2) Für Beschlüsse im Rahmen der Gemeinsamen Außen- und Sicherheitspolitik der Europäischen Union auf Grund des Titels V Kapitel 2 des Vertrags über die Europäische Union in der Fassung des Vertrags von Lissabon gilt Art. 23e Abs. 3 sinngemäß.
+(3) Bei Beschlüssen über die Einleitung einer Mission außerhalb der Europäischen Union, die Aufgaben der militärischen Beratung und Unterstützung, Aufgaben der Konfliktverhütung und der Erhaltung des Friedens oder Kampfeinsätze im Rahmen der Krisenbewältigung einschließlich Frieden schaffender Maßnahmen und Operationen zur Stabilisierung der Lage nach Konflikten umfasst, sowie bei Beschlüssen gemäß Art. 42 Abs. 2 des Vertrags über die Europäische Union in der Fassung des Vertrags von Lissabon betreffend die schrittweise Festlegung einer gemeinsamen Verteidigungspolitik ist das Stimmrecht im Einvernehmen zwischen dem Bundeskanzler und dem für auswärtige Angelegenheiten zuständigen Bundesminister auszuüben.
+(4) Eine Zustimmung zu Maßnahmen gemäß Abs. 3 darf, wenn der zu fassende Beschluss eine Verpflichtung Österreichs zur Entsendung von Einheiten oder einzelnen Personen bewirken würde, nur unter dem Vorbehalt gegeben werden, dass es diesbezüglich noch der Durchführung des für die Entsendung von Einheiten oder einzelnen Personen in das Ausland verfassungsrechtlich vorgesehenen Verfahrens bedarf.
+
+## Art. 23k
+<!-- {"label":"Art. 23k","id":"NOR40119813","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+
+Artikel 23k. (1) Nähere Bestimmungen zu den Art. 23e, 23f Abs. 1, 2 und 4 sowie 23g bis 23j treffen das Bundesgesetz über die Geschäftsordnung des Nationalrates und die Geschäftsordnung des Bundesrates.
+(2) Die Zuständigkeiten des Nationalrates nach den Art. 23e, 23f Abs. 4, 23g und 23j Abs. 2 obliegen dessen Hauptausschuss. Das Bundesgesetz über die Geschäftsordnung des Nationalrates kann vorsehen, dass der Hauptausschuss einen ständigen Unterausschuss wählt, für den Art. 55 Abs. 3 sinngemäß gilt. Der Hauptausschuss kann diesem ständigen Unterausschuss Zuständigkeiten nach dem ersten Satz übertragen. Eine solche Übertragung kann jederzeit ganz oder teilweise widerrufen werden. Durch das Bundesgesetz über die Geschäftsordnung des Nationalrates können Zuständigkeiten des Hauptausschusses nach dem ersten Satz dem Nationalrat oder dem ständigen Unterausschuss des Hauptausschusses gemäß dem zweiten Satz übertragen werden.
+(3) Zuständigkeiten des Bundesrates nach den Art. 23e, 23f Abs.4 und 23g können durch die Geschäftsordnung des Bundesrates einem von diesem zu wählenden Ausschuss übertragen werden.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40045753","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -864,7 +904,7 @@ Artikel 72. (1) Die Mitglieder der Bundesregierung werden vor Antritt ihres Amte
 (3) Diese Bestimmungen sind auch auf die Fälle des Art. 71 sinngemäß anzuwenden.
 
 ## Art. 73
-<!-- {"label":"Art. 73","id":"NOR40086394","since":"2007-02-23","amended_by":"BGBl. I Nr. 57/2010"} -->
+<!-- {"label":"Art. 73","id":"NOR40119807","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
 
 Artikel73. (1) Im Falle der zeitweiligen Verhinderung eines Bundesministers beauftragt dieser im Einvernehmen mit einem anderen Bundesminister diesen, einen ihm beigegebenen Staatssekretär oder einen leitenden Beamten des betreffenden Bundesministeriums mit seiner Vertretung; eine solche Beauftragung mit der Vertretung ist dem Bundespräsidenten und dem Bundeskanzler zur Kenntnis zu bringen. Ein Aufenthalt in einem anderen Mitgliedstaat der Europäischen Union gilt nicht als Verhinderung. Ist ein Bundesminister nicht in der Lage, einen Vertretungsauftrag im Sinne des ersten Satzes zu erteilen, so beauftragt der Bundeskanzler im Einvernehmen mit dem Vizekanzler einen anderen Bundesminister, einen dem verhinderten Bundesminister beigegebenen Staatssekretär oder einen leitenden Beamten des betreffenden Bundesministeriums mit dessen Vertretung; eine solche Beauftragung mit der Vertretung ist dem Bundespräsidenten zur Kenntnis zu bringen. Der Vertreter eines Bundesministers trägt die gleiche Verantwortung wie ein Bundesminister (Art.76).
 (2) Der jeweils zuständige Bundesminister kann die Befugnis, an den Tagungen des Rates der Europäischen Union teilzunehmen und in diesem Rahmen zu einem bestimmten Vorhaben die Verhandlungen zu führen und die Stimme abzugeben, einem anderen Bundesminister oder einem Staatssekretär übertragen.
