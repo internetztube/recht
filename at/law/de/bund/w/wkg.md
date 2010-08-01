@@ -804,7 +804,7 @@ Hiezu gehören insbesondere:
 (5) Die Organisationen der gewerblichen Wirtschaft unterliegen bei Erfüllung der ihnen übertragenen Aufgaben nicht dem 3. Abschnitt des E-Commerce-Gesetzes, BGBl. I Nr. 152/2001.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40025927","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 73","id":"NOR40120695","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **3. Hauptstück**
 **Wahlen**
@@ -817,11 +817,11 @@ Hiezu gehören insbesondere:
 (4) Ausgeschlossen vom Wahlrecht und seiner Ausübung nach Abs. 3 sind alle physischen Personen,
 - 1. die das 18. Lebensjahr noch nicht vollendet haben;
 - 2. die vom Wahlrecht in den Nationalrat ausgeschlossen sind oder bei Besitz der Staatsbürgerschaft ausgeschlossen wären.
-(5) Ausgeschlossen vom Wahlrecht sind ferner alle physischen und juristischen Personen und sonstigen Rechtsträger, über deren Vermögen ein Konkursverfahren eröffnet ist oder bei denen innerhalb der letzten zwei Jahre ein Antrag auf Eröffnung des Konkursverfahrens mangels Vermögens abgewiesen wurde.
+(5) Ausgeschlossen vom Wahlrecht sind ferner alle physischen und juristischen Personen und sonstigen Rechtsträger, über deren Vermögen ein Insolvenzverfahren mit Ausnahme eines Sanierungsverfahrens mit Eigenverwaltung eröffnet ist oder bei denen innerhalb der letzten zwei Jahre ein Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet oder aufgehoben wurde.
 (6) Wählbar sind alle wahlberechtigten Personen, wenn die das Wahlrecht begründende Berechtigung durch den Wahlwerber, die juristische Person oder den sonstigen Rechtsträger, deren Vertreter gewählt werden soll, ausgeübt wird. Ein Ruhen der Berechtigung gilt als Nichtausübung; zur Ausübung eines Saisonbetriebes berechtigte Personen sind jedoch wählbar, wenn die Berechtigung in den letzten zwölf Monaten vor dem Stichtag wenigstens zeitweise ausgeübt wurde und sie in der Wählerliste eingetragen sind.
 (7) Von der Wählbarkeit ausgeschlossen sind alle
 - 1. wahlberechtigten Personen, die weder die österreichische Staatsbürgerschaft noch eine solche gemäß Art. I des Anpassungsprotokolles zum Abkommen über den Europäischen Wirtschaftsraum, BGBl. Nr. 910/1993, oder eine andere Staatsbürgerschaft besitzen, die im Falle der Gegenseitigkeit der österreichischen Staatsbürgerschaft gleich zu halten ist,
-- 2. physischen und juristischen Personen sowie sonstige Rechtsträger, über deren Vermögen ein Konkurs- oder hinsichtlich derer ein Ausgleichsverfahren eröffnet ist oder bei denen innerhalb der letzten zwei Jahre ein Antrag auf Eröffnung des Konkursverfahrens mangels Vermögens abgewiesen wurde.
+- 2. physischen und juristischen Personen sowie sonstige Rechtsträger, über deren Vermögen ein Insolvenzverfahren eröffnet ist oder bei denen innerhalb der letzten zwei Jahre ein Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet oder aufgehoben wurde.
 (8) Gegenseitigkeit gemäß Abs. 7 liegt vor, wenn österreichische Staatsbürger hinsichtlich der Wählbarkeit für Funktionen in vergleichbaren Organisationen des betreffenden Staates mit dessen Staatsbürgern gleich behandelt werden. Die Vergleichbarkeit ist insbesondere nach dem Zweck der Mitgliedschaft und den Aufgaben zu beurteilen. Das Erweiterte Präsidium der Bundeskammer stellt mit Beschluss fest, mit welchen Staaten Gegenseitigkeit besteht.
 (9) Die Wiederwahl in ein- und dieselbe Funktion als Einzelorgan, ausgenommen die eines Obmann-Stellvertreters eines Fachverbandes und einer Fachgruppe, ist nur zulässig, wenn die betreffende Funktion bis zum Stichtag gemäß § 85 Abs. 6 insgesamt nicht länger als 180 Monate ausgeübt wurde.
 
