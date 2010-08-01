@@ -319,10 +319,10 @@ und die mit dem Kind im selben Haushalt lebt, hat Anspruch auf Karenz.
 (5) Die Dienstnehmerin hat ihrem Dienstgeber den Wegfall des gemeinsamen Haushaltes mit dem Kind unverzüglich bekannt zu geben und über Verlangen des Dienstgebers ihren Dienst wieder anzutreten.
 
 ## § 15g
-<!-- {"label":"§ 15g","id":"NOR40022211","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 15g","id":"NOR40119796","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Recht auf Information**
-§15g. Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Betriebsgeschehnisse, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere Konkurs, Ausgleich, betriebliche Umstrukturierungen und Weiterbildungsmaßnahmen zu informieren.
+§ 15g. Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Betriebsgeschehnisse, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere Insolvenzverfahren, betriebliche Umstrukturierungen und Weiterbildungsmaßnahmen zu informieren.
 
 ## § 15h
 <!-- {"label":"§ 15h","id":"NOR40052559","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
