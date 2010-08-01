@@ -244,11 +244,11 @@ language_status: "official"
 § 30. Mit Beendigung der gesetzlichen Vertretung des Jugendwohlfahrtsträgers gehen die noch nicht eingebrachten Unterhaltsforderungen des Kindes von Gesetzes wegen für die Zeit, für die die Vorschüsse bewilligt worden sind, und im Ausmaß der noch nicht zurückgezahlten Vorschüsse auf den Bund über; die Unterhaltsbeiträge sind bis zur Höhe der gewährten Vorschüsse an den Präsidenten des Oberlandesgerichts zu erbringen; sonst geleistete Zahlungen befreien nicht von der Schuld.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12033675","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
+<!-- {"label":"§ 31","id":"NOR40119952","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Eintreibung durch den Bund**
 § 31. (1) Soweit der Unterhaltsschuldner keine schuldbefreienden Zahlungen leistet, hat der Präsident des Oberlandesgerichts die Forderung zwangsweise hereinzubringen.
-(2) Der Bund tritt von Gesetzes wegen mit Beendigung der gesetzlichen Vertretung durch den Jugendwohlfahrtsträger bis zur Höhe der gewährten Vorschüsse in anhängige Exekutions-, Konkurs- oder Ausgleichsverfahren gegen den Unterhaltsschuldner sowie in einen allenfalls anhängigen Rechtsstreit gegen den Drittschuldner anstelle des Kindes ein.
+(2) Der Bund tritt von Gesetzes wegen mit Beendigung der gesetzlichen Vertretung durch den Jugendwohlfahrtsträger bis zur Höhe der gewährten Vorschüsse in anhängige Exekutions- oder Insolvenzverfahren gegen den Unterhaltsschuldner sowie in einen allenfalls anhängigen Rechtsstreit gegen den Drittschuldner anstelle des Kindes ein.
 (3) Führen sowohl der Bund als auch das Kind, dieses wegen einer nicht auf den Bund übergegangenen Unterhaltsforderung, auf denselben Gegenstand Exekution, so gilt für die Befriedigung ihrer Forderungen die Rangordnung des § 27 Abs. 1.
 (4) Der Präsident des Oberlandesgerichts kann die Finanzprokuratur ersuchen, den Bund in gerichtlichen Verfahren zu vertreten.
 
