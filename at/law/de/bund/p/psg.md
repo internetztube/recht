@@ -313,13 +313,13 @@ language_status: "official"
 § 34. Eine Privatstiftung kann vom Stifter nur dann widerrufen werden, wenn er sich den Widerruf in der Stiftungserklärung vorbehalten hat. Einem Stifter, der eine juristische Person ist, kann ein Widerruf nicht vorbehalten werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12037041","since":"1993-09-01"} -->
+<!-- {"label":"§ 35","id":"NOR40119948","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Auflösung**
 § 35. (1) Die Privatstiftung wird aufgelöst, sobald
 - 1. die in der Stiftungserklärung vorgesehene Dauer abgelaufen ist;
-- 2. über das Vermögen der Privatstiftung der Konkurs eröffnet worden ist;
-- 3. der Beschluß, durch den die Eröffnung des Konkurses mangels eines zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögens abgelehnt wird, Rechtskraft erlangt hat;
+- 2. über das Vermögen der Privatstiftung das Konkursverfahren eröffnet worden ist;
+- 3. der Beschluss über die Nichteröffnung eines Insolvenzverfahrens mangels kostendeckenden Vermögens Rechtskraft erlangt hat;
 - 4. der Stiftungsvorstand einen einstimmigen Auflösungsbeschluß gefaßt hat;
 - 5. das Gericht die Auflösung beschlossen hat.
 (2) Der Stiftungsvorstand hat einen einstimmigen Auflösungsbeschluß zu fassen, sobald
