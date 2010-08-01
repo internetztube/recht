@@ -215,14 +215,14 @@ language_status: "official"
 (3) Durch öffentliche Bekanntmachung (§ 25 Zustellgesetz) ist zuzustellen, wenn das Gericht das Vorliegen der dafür erforderlichen Voraussetzungen für wahrscheinlich erachtet. Edikte sind in der in § 117 Abs. 2 ZPO angeordneten Weise bekannt zu machen. Darüber hinaus kann von Amts wegen oder auf Antrag eine ortsübliche Bekanntmachung angeordnet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40118869","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40120169","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Unterbrechung des Verfahrens**
-§25. (1) Das Verfahren wird unterbrochen, wenn
+§ 25. (1) Das Verfahren wird unterbrochen, wenn
 - 1. die unvertretene Partei stirbt oder die Fähigkeit verliert, selbständig vor Gericht als Partei zu handeln;
 - 2. der gesetzliche Vertreter der Partei stirbt oder die Vertretungsbefugnis verliert, und die Partei weder selbständig vor Gericht handeln kann, noch durch eine mit Prozessvollmacht ausgestattete Person vertreten ist;
 - 3. der Rechtsanwalt oder Notar stirbt oder die Fähigkeit verliert, die Vertretung der Partei fortzuführen, soweit eine solche Vertretung gesetzlich geboten ist;
-- 4. der Konkurs über das Vermögen einer Partei eröffnet wird, sofern die Bestimmungen der Insolvenzordnung dies vorsehen;
+- 4. ein Insolvenzverfahren über das Vermögen einer Partei eröffnet wird, sofern die Bestimmungen der Insolvenzordnung dies vorsehen;
 - 5. das Gericht infolge eines Krieges oder eines anderen vergleichbar schwerwiegenden Ereignisses seine Amtstätigkeit einstellt.
 (2) Das Verfahren kann ganz oder zum Teil von Amts wegen oder auf Antrag unterbrochen werden, wenn
 - 1. eine Vorfrage über das Bestehen oder Nichtbestehen eines Rechtsverhältnisses den Gegenstand eines anderen anhängigen oder eines von Amts wegen einzuleitenden Verfahrens vor einem Gericht oder einer Verwaltungsbehörde bildet, die Lösung der Vorfrage im anhängigen Verfahren nicht ohne einen erheblichen Verfahrensaufwand möglich und mit der Unterbrechung keine unzumutbare Verzögerung verbunden ist,
@@ -1382,12 +1382,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Auf Antrag hat das Gericht denjenigen, deren Anspruch nach der Aktenlage bescheinigt ist, die Ermächtigung zu erteilen, das Verlassenschaftsvermögen ganz oder zu bestimmten Teilen zu übernehmen, dazu gehörende Rechte geltend zu machen oder aufzugeben, über erhaltene Leistungen rechtswirksam zu quittieren und Löschungserklärungen auszustellen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40118870","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 154","id":"NOR40120170","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Überlassung an Zahlungs statt**
-§154. (1) Das Gericht hat die Aktiven einer überschuldeten Verlassenschaft auf Antrag den Gläubigern zu überlassen, wenn nicht schon eine unbedingte Erbantrittserklärung oder ein Antrag auf Überlassung als erblos vorliegt und kein Verlassenschaftskonkurs eröffnet wurde.
+§ 154. (1) Das Gericht hat die Aktiven einer überschuldeten Verlassenschaft auf Antrag den Gläubigern zu überlassen, wenn nicht schon eine unbedingte Erbantrittserklärung oder ein Antrag auf Überlassung als erblos vorliegt und kein Verlassenschaftsinsolvenzverfahren eröffnet wurde.
 (2) Das Vermögen ist zu verteilen:
-- 1. zunächst in sinngemäßer Anwendung der §§46 und 47 IO;
+- 1. zunächst in sinngemäßer Anwendung der §§ 46 und 47 IO;
 - 2. sodann an den Sachwalter des Verstorbenen, soweit ihm für das letzte Jahr Beträge zuerkannt wurden;
 - 3. schließlich an alle übrigen Gläubiger, jeweils im Verhältnis der Höhe ihrer unbestrittenen oder durch unbedenkliche Urkunden bescheinigten Forderungen.
 
