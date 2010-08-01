@@ -25,13 +25,13 @@ language_status: "official"
 § 2. Unbeschadet der Kontrollanforderungen des § 35 Abs. 2 und 4 TSchG sind bei Wahrnehmung von Verstößen gegen Tierschutzrechtsvorschriften bei den betreffenden Tierhaltern in den darauffolgenden drei Jahren Nachkontrollen durchzuführen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40059956","since":"2005-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40121473","since":"2010-08-01","amended_by":"BGBl. II Nr. 220/2010"} -->
 
 **Kontrolle von landwirtschaftlichen Betrieben**
-§3. (1) Die Behörde gemäß §33 Abs.1 TSchG hat mindestens 2% der landwirtschaftlichen tierhaltenden Betriebe auf die Einhaltung der Tierschutzrechtsvorschriften zu kontrollieren. Bei Wahrnehmung von Verstößen gegen Tierschutzvorschriften ist bei den betreffenden Tierhaltern nach Herstellung des gesetzlichen Zustandes eine Nachkontrolle im darauffolgenden Jahr durchzuführen.
-(2) Kontrollen, die im Rahmen von Qualitätsprogrammen auf Grund anderer Rechtsvorschriften durchgeführt werden, sowie Verdachts- und Nachkontrollen sind in die Mindestquote gemäß Abs.1 nicht einzurechnen.
-(3) Die Auswahl der zu kontrollierenden Betriebe hat auf Grund einer Risikoanalyse zu erfolgen. Dabei sind insbesondere die Anzahl und Art der gehaltenen Tiere, die Produktionsweisen und Haltungsformen, die Teilnahme an Eigenkontrollsystemen, die Ergebnisse bereits erfolgter behördlicher und anderer Kontrollen sowie sonstige von den Betrieben zur Verfügung zu stellende Informationen über die Tierhaltung und auf Grund der Vollziehung anderer Bundesgesetze oder Landesgesetze verfügbare Informationen, die Aufschluss über die Einhaltung der Tierschutzrechtsvorschriften geben können, zu berücksichtigen.
-(4) Landwirtschaftliche Tierhaltungsbetriebe haben der Behörde auf Aufforderung zur Ermöglichung einer Risikoanalyse die gemäß §3 Abs.3 erforderlichen Informationen über den Haltungsbetrieb zu übermitteln, sofern diese nicht von anderen Einrichtungen zur Verfügung gestellt werden können.
+§ 3. (1) Die Behörde gemäß § 33 Abs. 1 TSchG hat mindestens 2% der landwirtschaftlichen tierhaltenden Betriebe auf die Einhaltung der Tierschutzrechtsvorschriften zu kontrollieren. Bei Wahrnehmung von Verstößen gegen Tierschutzvorschriften ist bei den betreffenden Tierhaltern nach Herstellung des gesetzlichen Zustandes eine Nachkontrolle im darauffolgenden Jahr durchzuführen.
+(2) Kontrollen, die im Rahmen von Qualitätsprogrammen auf Grund anderer Rechtsvorschriften durchgeführt werden, sowie Verdachts- und Nachkontrollen sind in die Mindestquote gemäß Abs. 1 nicht einzurechnen.
+(3) Die Auswahl der zu kontrollierenden Betriebe hat auf Grund einer Risikoanalyse zu erfolgen. Dabei sind insbesondere die Anzahl und Art der gehaltenen Tiere, die Produktionsweisen und Haltungsformen, die Teilnahme an Eigenkontrollsystemen, Meldungen gemäß § 2 Abs. 2 Z 4 der 1. Tierhaltungsverordnung, die Ergebnisse bereits erfolgter behördlicher und anderer Kontrollen sowie sonstige von den Betrieben zur Verfügung zu stellende Informationen über die Tierhaltung und auf Grund der Vollziehung anderer Bundesgesetze oder Landesgesetze verfügbare Informationen, die Aufschluss über die Einhaltung der Tierschutzrechtsvorschriften geben können, zu berücksichtigen.
+(4) Landwirtschaftliche Tierhaltungsbetriebe haben der Behörde auf Aufforderung zur Ermöglichung einer Risikoanalyse die gemäß § 3 Abs. 3 erforderlichen Informationen über den Haltungsbetrieb zu übermitteln, sofern diese nicht von anderen Einrichtungen zur Verfügung gestellt werden können.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40059957","since":"2005-01-01"} -->
