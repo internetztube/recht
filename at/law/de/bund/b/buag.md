@@ -56,7 +56,7 @@ Parkettlegerbetriebe;
 (4) In den Geltungsbereich dieses Bundesgesetzes sind auf gemeinsamen Antrag der gesetzlichen Interessenvertretung der Arbeitgeber und des Österreichischen Gewerkschaftsbundes, Gewerkschaft Bau-Holz, durch Verordnung des Bundesministers für Arbeit und Soziales andere Betriebsarten einzubeziehen, wenn in diesen die für die Urlaubshaltung, die Entstehung des Abfertigungsanspruchs und die Beschäftigung an Winterfeiertagen maßgebenden Beschäftigungsbedingungen in ähnlicher Weise gestaltet sind wie in den in Abs. 1, 2 und 2a aufgezählten Betriebsarten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40040256","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 3","id":"NOR40119890","since":"2010-08-01","amended_by":"BGBl. I Nr. 59/2010"} -->
 
 §3. (1) Betriebe, in denen sowohl Tätigkeiten, die ihrer Art nach in den Tätigkeitsbereich der Betriebe nach §2 fallen, als auch Tätigkeiten verrichtet werden, die ihrer Art nach nicht in diese Tätigkeitsbereiche fallen, unterliegen als Mischbetriebe nach Maßgabe der Abs.2 bis 5 den Bestimmungen dieses Bundesgesetzes. Ausgenommen sind Betriebe, in denen die Tätigkeiten im Sinne des §2 ausschließlich für den eigenen Betrieb vorgenommen werden.
 (2) In Mischbetrieben, in denen entsprechend den unterschiedlichen Tätigkeiten nach Abs.1 eine organisatorische Trennung in Betriebsabteilungen besteht, unterliegen diejenigen Arbeitnehmer den Bestimmungen dieses Bundesgesetzes, die in Betriebsabteilungen beschäftigt werden, in denen Tätigkeiten verrichtet werden, die ihrer Art nach in die Tätigkeitsbereiche der Betriebe nach §2 fallen.
@@ -182,11 +182,11 @@ Parkettlegerbetriebe;
 (2) Der Anspruch auf Abfindung verfällt, wenn er nicht innerhalb von drei Jahren nach Beendigung des letzten Arbeitsverhältnisses, auf das dieses Bundesgesetz Anwendung findet, bei der Urlaubs- und Abfertigungskasse geltend gemacht wird. Bei rechtzeitiger Geltendmachung des Anspruches auf Abfindung verjährt der Anspruch auf die Leistung nach einem Zeitraum von dreißig Jahren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40040267","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 12","id":"NOR40119883","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Pfändungsschutz**
-§12. (1) Das von der Urlaubs- und Abfertigungskasse dem Arbeitgeber gemäß §8 Abs.3 überwiesene Urlaubsentgelt ist der Exekution entzogen, soweit sie nicht den Rückzahlungsanspruch der Urlaubs- und Abfertigungskasse auf dieses Urlaubsentgelt (§8 Abs.6 und 7) betrifft. Eine ungeachtet dieser Bestimmung vorgenommene Pfändung ist vom Arbeitgeber unverzüglich, spätestens aber innerhalb von drei Tagen der Urlaubs- und Abfertigungskasse mitzuteilen.
-(2) Die in Abs.1 genannten Urlaubsentgelte genießen im Ausgleichsverfahren ein Vorrecht (§23 der Ausgleichsordnung, RGBl. Nr.337/1914) und bilden im Konkursverfahren eine Sondermasse. Aus dieser Sondermasse ist der Rückzahlungsanspruch der Urlaubs- und Abfertigungskasse auf diese Urlaubsentgelte zu berichtigen.
+§ 12. (1) Das von der Urlaubs- und Abfertigungskasse dem Arbeitgeber gemäß § 8 Abs. 3 überwiesene Urlaubsentgelt ist der Exekution entzogen, soweit sie nicht den Rückzahlungsanspruch der Urlaubs- und Abfertigungskasse auf dieses Urlaubsentgelt (§ 8 Abs. 6 und 7) betrifft. Eine ungeachtet dieser Bestimmung vorgenommene Pfändung ist vom Arbeitgeber unverzüglich, spätestens aber innerhalb von drei Tagen der Urlaubs- und Abfertigungskasse mitzuteilen.
+(2) Die in Abs. 1 genannten Urlaubsentgelte bilden im Insolvenzverfahren eine Sondermasse. Aus dieser Sondermasse ist der Rückzahlungsanspruch der Urlaubs- und Abfertigungskasse auf diese Urlaubsentgelte zu berichtigen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40040268","since":"1973-01-01"} -->
@@ -477,10 +477,10 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (8) Der Urlaubs- und Abfertigungskasse ist zur Eintreibung nicht rechtzeitig entrichteter Zuschläge die Einbringung im Verwaltungswege gewährt (§3 Abs.3 Verwaltungsvollstreckungsgesetz1950).
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40118701","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 25a","id":"NOR40119884","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 § 25a. (1) Wird ein Betrieb übereignet, so haftet der Erwerber für Zuschläge, die sein Vorgänger zu zahlen gehabt hätte, unbeschadet der fortdauernden Haftung des Vorgängers sowie der Haftung des Betriebsnachfolgers nach § 1409 ABGB unter Bedachtnahme auf § 1409a ABGB und der Haftung des Erwerbers nach § 25 des Handelsgesetzbuches für die Zeit von höchstens zwölf Monaten vom Tag des Erwerbes zurückgerechnet. Im Fall einer Anfrage bei der Urlaubs- und Abfertigungskasse haftet er jedoch nur mit dem Betrag, der ihm als Rückstand ausgewiesen worden ist. Leistet der Betriebsnachfolger der Aufforderung der Urlaubs- und Abfertigungskasse, den Rückstand seines Vorgängers binnen 14 Tagen zu bezahlen, nicht Folge, so hat die Urlaubs- und Abfertigungskasse einen Rückstandsausweis auszufertigen. § 25 Abs. 3 bis 8 gilt sinngemäß.
-(2) Abs. 1 gilt nicht bei einem Erwerb aus einer Konkursmasse oder im Zuge eines Vollstreckungsverfahrens.
+(2) Abs. 1 gilt nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Insolvenzmasse oder im Wege der Überwachung der Schuldner durch Treuhänder der Gläubiger.
 (3) Geht der Betrieb auf
 - 1. einen Angehörigen des Betriebsvorgängers gemäß Abs. 4,
 - 2. eine am Betrieb des Vorgängers wesentlich beteiligte Person gemäß Abs. 5 oder
@@ -491,7 +491,7 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 - 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie, und zwar auch dann, wenn die Schwägerschaft auf einer unehelichen Geburt beruht;
 - 4. die Wahl(Pflege)eltern und die Wahl(Pflege)kinder;
 - 5. der Lebensgefährte;
-- 6. unbeschadet der Z 2 die im § 32 Abs. 2 der Insolvenzordnung genannten Personen.
+- 6. unbeschadet der Z 2 die in § 32 Abs. 2 der Insolvenzordnung (IO), RGBl. Nr. 337/1914, genannten Personen.
 (5) Eine Person ist an einem Betrieb wesentlich beteiligt, wenn sie zu mehr als einem Viertel Anteil am Betriebskapital hat. Bei der Beurteilung des Anteiles am Betriebskapital ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Die §§ 22 bis 24 der Bundesabgabenordnung sind sinngemäß anzuwenden.
 (6) Stehen Wirtschaftsgüter, die einem Betrieb dienen, nicht im Eigentum des Betriebsinhabers, sondern im Eigentum einer der im Abs. 4 genannten Personen, so haftet der Eigentümer der Wirtschaftsgüter mit diesen Gütern für die Zuschläge, solange er nicht nachweist, daß er die Zuschlagsschulden nicht kannte bzw. trotz seiner Stellung im Betrieb nicht kennen konnte.
 (7) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Zuschlagsschuldnern für die von diesen zu entrichtenden Zuschläge insoweit, als die Zuschläge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend. § 25 Abs. 3 bis 8 gilt sinngemäß.
