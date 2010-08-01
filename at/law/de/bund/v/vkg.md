@@ -100,10 +100,10 @@ language_status: "official"
 (3) Die §§ 10 Abs. 3 bis 7 und 13 MSchG, sowie für Heimarbeiter § 31 Abs. 3 MSchG sind anzuwenden. Eine Entlassung kann nur nach Zustimmung des Gerichts ausgesprochen werden. § 12 Abs. 2 und 4 MSchG ist anzuwenden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40022230","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 7a","id":"NOR40120140","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Recht auf Information**
-§ 7a. Während einer Karenz hat der Arbeitgeber den Arbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen des karenzierten Arbeitnehmers berühren, insbesondere Konkurs, Ausgleich, betriebliche Umstrukturierungen und Weiterbildungsmaßnahmen zu informieren.
+§ 7a. Während einer Karenz hat der Arbeitgeber den Arbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen des karenzierten Arbeitnehmers berühren, insbesondere Insolvenzverfahren, betriebliche Umstrukturierungen und Weiterbildungsmaßnahmen zu informieren.
 
 ## § 7b
 <!-- {"label":"§ 7b","id":"NOR40022231","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
