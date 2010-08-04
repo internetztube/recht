@@ -13,30 +13,32 @@ language_status: "official"
 # Burgenländische Vergabe-Pauschalgebührenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40007774","since":"2007-05-05"} -->
+<!-- {"label":"§ 1","id":"LBG40010483","since":"2010-08-04","amended_by":"LGBl. Nr. 44/2010"} -->
 
-**§ 1**
 **Gebührensätze**
-(1) Die von der Antragstellerin oder vom Antragsteller für den Antrag auf Nachprüfung gemäß § 3 Abs. 1, auf Feststellung gemäß § 12 Abs. 1 oder auf Erlassung einer einstweiligen Verfügung gemäß § 8 Abs. 1 Bgld. VergRSG bei Antragstellung zu entrichtende Pauschalgebühr beträgt bei
-| 1. | Direktvergaben | 200 Euro |
-| 2. | Direkte Zuschlagserteilung im Oberschwellenbereich | 600 Euro |
-| 3. | Direkte Zuschlagserteilung im Unterschwellenbereich | 300 Euro |
-| 4. | Verhandlungsverfahren ohne vorherige Bekanntmachung im Unterschwellenbereich |
-| a) Bauaufträge | 400 Euro |
-| b) Liefer- und Dienstleistungsaufträge | 300 Euro |
-| c) Geistige Dienstleistungen | 350 Euro |
-| 5. | Nicht offene Verfahren ohne vorherige Bekanntmachung im Unterschwellenbereich |
-| a) Bauaufträge | 600 Euro |
-| b) Liefer- und Dienstleistungsaufträge | 350 Euro |
-| 6. | Sonstige Verfahren im Unterschwellenbereich |
-| a) Bauaufträge | 2 500 Euro |
-| b) Liefer- und Dienstleistungsaufträge | 800 Euro |
-| 7. | Sonstige Verfahren im Oberschwellenbereich |
-| a) Bauaufträge | 5 000 Euro |
-| b) Liefer- und Dienstleistungsaufträge | 1 600 Euro |
+§ 1. (1) Für Anträge auf Nachprüfung gemäß § 3 Abs. 1, auf Feststellung gemäß § 12 Abs. 1 und 2 oder auf Erlassung einer einstweiligen Verfügung gemäß § 8 Abs. 1 Bgld. VergRSG, hat die Antragstellerin oder der Antragsteller nach Maßgabe der folgenden Bestimmungen jeweils eine Pauschalgebühr zu entrichten:
+| Direktvergaben | 208 € |
+| Direkte Zuschlagserteilungen im Oberschwellenbereich | 623 € |
+| Direkte Zuschlagserteilungen im Unterschwellenbereich | 311 € |
+| Verhandlungsverfahren ohne vorherige Bekanntmachung im Unterschwellenbereich |
+| Bauaufträge | 415 € |
+| Liefer- und Dienstleistungsaufträge | 311 € |
+| Geistige Dienstleistungen | 363 € |
+| Nicht offene Verfahren ohne vorherige Bekanntmachung im Unterschwellenbereich |
+| Bauaufträge | 623 € |
+| Liefer- und Dienstleistungsaufträge | 363 € |
+| Sonstige Verfahren im Unterschwellenbereich |
+| Bauaufträge | 2 594 € |
+| Liefer- und Dienstleistungsaufträge | 830 € |
+| Sonstige Verfahren im Oberschwellenbereich |
+| Bauaufträge | 5 188 € |
+| Liefer- und Dienstleistungsaufträge | 1 660 € |
 (2) Die von der Antragstellerin oder vom Antragsteller für den Antrag auf Erlassung einer einstweiligen Verfügung zu entrichtende Pauschalgebühr beträgt 50 % der jeweils im Abs. 1 angeführten Gebühr.
 (3) Werden im Rahmen desselben Vergabeverfahrens mehrere unterschiedliche Schritte der Auftraggeberin oder des Auftraggebers von derselben Unternehmerin oder demselben Unternehmer jeweils gesondert mit unterschiedlichen Nachprüfungs- oder Feststellungsanträgen angefochten, so ist nur der erste Nachprüfungs- oder Feststellungsantrag gemäß Abs. 1 voll zu vergebühren. Für jeden weiteren Nachprüfungs- oder Feststellungsantrag beträgt die Pauschalgebühr 80 % der jeweils in Abs. 1 angeführten Gebühr.
 (4) Bezieht sich ein Antrag im Sinne des Abs. 1 lediglich auf die Vergabe eines Loses, dessen geschätzter Auftragswert den jeweiligen Oberschwellenwert, nicht erreicht, so ist lediglich die Pauschalgebühr für das dem Los entsprechende Vergabeverfahren im Unterschwellenbereich zu entrichten.
+(5) Die von der Antragstellerin oder vom Antragsteller für Anträge auf Nachprüfung der Ausschreibungs- oder Wettbewerbsunterlagen oder der Aufforderung zur Abgabe eines Teilnahmeantrags zu entrichtende Pauschalgebühr beträgt 25 % der jeweils gemäß Abs. 1 festgesetzten Gebühr.
+(6) Hat eine Antragstellerin oder ein Antragsteller zum selben Vergabeverfahren bereits einen Antrag auf Nachprüfung der Ausschreibungs- oder Wettbewerbsunterlagen oder der Aufforderung zur Abgabe eines Teilnahmeantrags eingebracht, so bemisst sich die für jeden weiteren Antrag auf Nachprüfung der Ausschreibungs- oder Wettbewerbsunterlagen oder der Aufforderung zur Abgabe eines Teilnahmeantrags zu entrichtende Gebühr gemäß Abs. 3 nach der gemäß Abs. 5 reduzierten Gebühr.
+(7) Die Gebührensätze gemäß Abs. 2 bis 7 sind auf ganze Eurobeträge ab- oder aufzurunden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40007775","since":"2007-05-05"} -->
@@ -47,9 +49,10 @@ language_status: "official"
 (2) Die über die Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind durch den Unabhängigen Verwaltungssenat nach Maßgabe der vorhandenen technischorganisatorischen Voraussetzungen festzulegen und entsprechend bekannt zu geben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40007776","since":"2007-05-05"} -->
+<!-- {"label":"§ 3","id":"LBG40010484","since":"2010-08-04","amended_by":"LGBl. Nr. 44/2010"} -->
 
 **§ 3**
 **In-Kraft-Treten, Außer-Kraft-Treten**
 (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit In-Kraft-Treten dieser Verordnung LGBl. Nr. 31/2007 tritt die Bgld. Pauschalgebührenverordnung, LGBl. Nr. 52/2003, außer Kraft.
+(3) § 1 Abs. 1 und Abs. 5 bis 7 in der Fassung der Verordnung LGBl. Nr. 44/2010 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
