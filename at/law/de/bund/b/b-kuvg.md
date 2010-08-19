@@ -2643,6 +2643,16 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 223. (1) Die §§ 68 Abs. 2, 152 Abs. 1 und 4 sowie 155 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
 (2) § 53a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt rückwirkend mit 1. August 2009 in Kraft.
 
+## § 224
+<!-- {"label":"§ 224","id":"NOR40120578","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Schlussbestimmung zu Art.7 des Bundesgesetzes BGBl.I Nr.61/2010**
+§224. Es treten in Kraft:
+- 1. mit 1.September 2010 der §53 Z3 in der Fassung des Bundesgesetzes BGBl.I Nr.61/2010;
+- 2. rückwirkend mit 1.Jänner 2010 §114a in der Fassung des Bundesgesetzes BGBl.I Nr.61/2010;
+- 3. rückwirkend mit 1.Jänner 2003 die §§19 Abs.1 Z1 lit.d und Z2, 26 Abs.1 lit.c und 93 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.61/2010;
+- 4. rückwirkend mit 20.April 2002 die §§62 Abs.5, 66 Abs.4 und 159a in der Fassung des Bundesgesetzes BGBl.I Nr.61/2010.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
