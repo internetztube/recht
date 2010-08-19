@@ -47,35 +47,6 @@ language_status: "official"
 (6) Das Filminstitut hat seine Aufgaben nach den Grundsätzen der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit zu erfüllen.
 (7) Ein Rechtsanspruch auf Förderung besteht nicht. Das Filminstitut hat die Gewährung von Förderungen von Auflagen und fachlichen Voraussetzungen abhängig zu machen.
 
-## § 2a
-<!-- {"label":"§ 2a","id":"NOR40059214","since":"2005-01-01"} -->
-
-**Österreichischer Filmrat**
-§2a. (1) Unter dem Vorsitz des Bundeskanzlers oder des von ihm bestimmten Vertreters wird der Österreichische Filmrat eingerichtet.
-(2) Der Österreichische Filmrat hat insbesondere die Aufgabe, die Bundesregierung über grundsätzliche Fragen der Filmpolitik und des öffentlichen Förderungswesens des österreichischen Films zu beraten und entsprechende Empfehlungen an die Bundesregierung abzugeben. Darüber hinaus soll der Österreichische Filmrat allen beteiligten Interessensvertretern als Koordinierungsgremium dienen.
-(3) Dem Österreichischen Filmrat gehören an:
-- a) der Bundeskanzler,
-- b) der Vizekanzler,
-- c) zwei Vertreter des Dachverbandes der Filmschaffenden,
-- d) ein Vertreter des Verbandes der Filmregisseure Österreichs,
-- e) zwei Vertreter des Verbandes Österreichischer Filmproduzenten,
-- f) je ein Vertreter der Gewerkschaft Kunst, Medien, Freie Berufe und der Wirtschaftskammer Österreich, Fachverband der Audiovisions- und Filmindustrie,
-- g) je ein Vertreter des Österreichischen Rundfunks und des Verbandes Österreichischer Privatsender,
-- h) der Direktor des Österreichischen Filminstitutes, der Verantwortliche für den im Österreichischen Filminstitut angesiedelten MEDIA Desk sowie der Geschäftsführer des Fachbereichs Rundfunk der Rundfunk und Telekom Regulierungs-GmbH,
-- i) der Geschäftsführer der Austrian Film Commission,
-- j) zwei Vertreter der Länder,
-- k) drei weitere vom Bundeskanzler zu benennende Experten aus dem Bereich des Filmwesens.
-(4) Die Mitglieder des Österreichischen Filmrates nach Abs.3 lit.c bis k werden vom Bundeskanzler für die Dauer von drei Jahren bestellt. Hinsichtlich der Mitglieder nach Abs.3 lit.c bis g und j sind die entsprechenden Stellen zur Benennung von Vertretern aufzufordern. Wiederbestellungen sind zulässig.
-(5) Die Sitzungen des Österreichischen Filmrates sind vom Direktor des Österreichischen Filminstitutes zumindest einmal jährlich schriftlich einzuberufen.
-(6) Der Österreichische Filmrat hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist das Österreichische Filminstitut betraut. Beschlüsse des Österreichischen Filmrates werden bei Anwesenheit von zumindest der Hälfte der Mitglieder mit einfacher Mehrheit gefasst.
-(7) Die Tätigkeit im Österreichischen Filmrat ist ehrenamtlich.
-(8) Die Funktionsperiode der Mitglieder gemäß Abs.3 lit.c bis k endet
-- a) durch Zeitablauf,
-- b) durch Tod,
-- c) durch Abberufung,
-- d) durch Verzicht auf die Funktion.
-(9) In den Fällen des Abs.8 lit.b bis d hat der Bundeskanzler für die restliche Dauer der Funktionsperiode unter sinngemäßer Anwendung des Abs.4 ein neues Mitglied zu bestellen.
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12120654","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
 
@@ -87,30 +58,31 @@ language_status: "official"
 (2) Im Jahresvoranschlag sind Förderungsmittel für die Förderung von Nachwuchsfilmen angemessen vorzusehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40059215","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40120955","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Organe des Filminstitutes**
-§4. Die Organe des Filminstitutes sind der Aufsichtsrat (§5), die Projektkommission (§6) und der Direktor (§7).
+§ 4. Die Organe des Filminstitutes sind der Aufsichtsrat (§ 5), die Projektkommission (§ 6) und die Direktorin/der Direktor (§ 7).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40059229","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40120956","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Aufsichtsrat**
-§5. (1) Der Aufsichtsrat besteht aus
-- a) je einem Vertreter des Bundeskanzleramtes, des Bundesministeriums für Wirtschaft und Arbeit, des Bundesministeriums für Finanzen sowie der Finanzprokuratur,
-- b) je einem Vertreter der Gewerkschaft Kunst, Medien, Freie Berufe und der Wirtschaftskammer Österreich, Fachverband der Audiovisions- und Filmindustrie,
+§ 5. (1) Der Aufsichtsrat besteht aus
+- a) einer/einem von der Bundesministerin/vom Bundesminister für Unterricht, Kunst und Kultur zu bestellenden Vorsitzenden, einer weiteren Vertreterin/einem weiteren Vertreter des Bundesministeriums für Unterricht, Kunst und Kultur und je einer Vertreterin/einem Vertreter des Bundesministeriums für Wirtschaft, Familie und Jugend, des Bundesministeriums für Finanzen sowie der Finanzprokuratur,
+- b) je einer Vertreterin/einem Vertreter der Gewerkschaft Kunst, Medien, Sport, freie Berufe und der Wirtschaftskammer Österreich, Fachverband der Audiovisions- und Filmindustrie,
 - c) fünf fachkundigen Vertretern des österreichischen Filmwesens, die über eine maßgebliche Praxiserfahrung verfügen und aus den Bereichen Produktion, Regie, Drehbuch und Vermarktung kommen.
-- d) (Anm.: aufgehoben durch BGBl.I Nr.170/2004)
-(2) Die in Abs.1 lit.a genannten Mitglieder sind vom Bundeskanzler bzw. von den zuständigen Bundesministern zu entsenden. Die in Abs.1 lit.b und c bezeichneten Vertreter sind vom Bundeskanzler zu ernennen; und zwar die in Abs.1 lit.b angeführten Vertreter auf Vorschlag der in diesen Bestimmungen genannten Rechtsträger. Vor der Ernennung der Vertreter gemäß Abs.1 lit.c haben die allgemein anerkannten Interessensgemeinschaften des Filmwesens jeweils drei fachkundige Vertreter namhaft zu machen, wobei Dachorganisationen ihre Einzelverbände vertreten. Der Bundeskanzler hat rechtzeitig vor Ablauf der Funktionsperiode oder unverzüglich nach Ausscheiden eines Mitgliedes gemäß Abs.4 zur Ausübung des Entsenderechtes, des Vorschlagsrechtes oder zur Namhaftmachung aufzufordern. Wird binnen zwei Monaten nach Aufforderung durch den Bundeskanzler das Entsenderecht oder das Vorschlagsrecht nicht ausgeübt oder werden keine fachkundigen Vertreter namhaft gemacht, so verringert sich auf die Dauer der Nichtausübung die Mitgliederzahl des Aufsichtsrates um die Anzahl der nicht entsandten, nicht zur Ernennung vorgeschlagenen Mitglieder oder der nicht namhaft gemachten fachkundigen Vertreter.
-(3) Das vom Bundeskanzler entsendete Mitglied ist Vorsitzender des Aufsichtsrates, eines der vom Bundesminister für Finanzen entsendeten Mitglieder für den Fall der Verhinderung des Vorsitzenden dessen erster Stellvertreter, das vom Bundesminister für wirtschaftliche Angelegenheiten entsendete Mitglied dessen zweiter Stellvertreter. Der Vorsitzende oder dessen Stellvertreter haben insbesondere die Rechte und Pflichten des Filminstitutes als Arbeitgeber gegenüber dem Direktor wahrzunehmen.
-(4) Die Mitglieder des Aufsichtsrates werden jeweils für einen Zeitraum von drei Jahren bestellt; Wiederbestellungen sind zulässig. Im Falle des Ausscheidens eines Aufsichtsratsmitglieds im Sinne des Abs.2 ist das neue Mitglied für die restliche Dauer der Funktionsperiode zu bestellen. Ein Mitglied des Aufsichtsrates ist vorzeitig von seiner Funktion zu entheben, wenn
-- a) ein Mitglied gemäß Abs.1 lit.b und c dies beantragt,
-- b) das Mitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist,
+- d) (Anm.: aufgehoben durch BGBl. I Nr. 170/2004)
+(2) Die in Abs. 1 lit. a genannten Mitglieder sind von den zuständigen Bundesministerinnen/Bundesministern zu entsenden. Die in Abs. 1 lit. b und c bezeichneten Vertreterinnen/Vertreter sind von der Bundesministerin/dem Bundesminister für Unterricht, Kunst und Kultur zu ernennen; und zwar die in Abs. 1 lit. b angeführten Vertreterinnen/Vertreter auf Vorschlag der in diesen Bestimmungen genannten Rechtsträger. Vor der Ernennung der Vertreterinnen/Vertreter gemäß Abs. 1 lit. c haben die allgemein anerkannten Interessensgemeinschaften des Filmwesens jeweils drei fachkundige Vertreterinnen/Vertreter namhaft zu machen, wobei Dachorganisationen ihre Einzelverbände vertreten. Die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur hat rechtzeitig vor Ablauf der Funktionsperiode oder unverzüglich nach Ausscheiden eines Mitgliedes gemäß Abs. 4 zur Ausübung des Entsenderechtes, des Vorschlagsrechtes oder zur Namhaftmachung aufzufordern. Wird binnen zwei Monaten nach Aufforderung durch die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur das Entsenderecht oder das Vorschlagsrecht nicht ausgeübt oder werden keine fachkundigen Vertreter namhaft gemacht, so verringert sich auf die Dauer der Nichtausübung die Mitgliederzahl des Aufsichtsrates um die Anzahl der nicht entsandten, nicht zur Ernennung vorgeschlagenen Mitglieder oder der nicht namhaft gemachten fachkundigen Vertreterinnen/Vertreter.
+(2a) Bei der Entsendung und Ernennung der Mitglieder des Aufsichtsrats ist für ein ausgewogenes Geschlechterverhältnis zu sorgen.
+(3) Im Falle der Verhinderung der/des Vorsitzenden ist das zweite von der Bundesministerin/vom Bundesminister für Unterricht, Kunst und Kultur entsendete Mitglied erste Stellvertreterin/erster Stellvertreter, eines der von der Bundesministerin/vom Bundesminister für Finanzen entsendeten Mitglieder zweite Stellvertreterin/zweiter Stellvertreter und das von der Bundesministerin/vom Bundesminister für Wirtschaft, Familie und Jugend entsendete Mitglied dritte Stellvertreterin/dritter Stellvertreter. Die/der Vorsitzende oder deren Stellvertreterinnen/dessen Stellvertreter haben insbesondere die Rechte und Pflichten des Filminstitutes als Arbeitgeber gegenüber der Direktorin/dem Direktor wahrzunehmen.
+(4) Die Mitglieder des Aufsichtsrates werden jeweils für einen Zeitraum von drei Jahren bestellt; Wiederbestellungen sind zulässig. Im Falle des Ausscheidens eines Aufsichtsratsmitglieds im Sinne des Abs. 2 ist das neue Mitglied für die restliche Dauer der Funktionsperiode zu bestellen. Ein Mitglied des Aufsichtsrates ist vorzeitig von seiner Funktion zu entheben, wenn
+- a) ein Mitglied gemäß Abs. 1 lit. b und c dies beantragt,
+- b) das Mitglied aufgrund einer schweren, dauerhaften Erkrankung nicht mehr in der Lage ist, die Funktion auszuüben,
 - c) das Mitglied sich einer groben Pflichtverletzung schuldig macht oder
 - d) jene Stelle, auf deren Vorschlag das Mitglied bestellt wurde, die Enthebung beantragt.
-Die Enthebung der Mitglieder gemäß Abs.1 lit.a erfolgt durch den jeweils nach Abs.2 zuständigen Bundeskanzler oder Bundesminister. Die übrigen Mitglieder werden vom Bundeskanzler enthoben, wobei im Falle von Mitgliedern gemäß Abs.1 lit.b und c vor der Enthebung die vorschlagende oder die namhaftmachende Stelle zu hören ist.
-(5) Die Sitzungen des Aufsichtsrates sind vom Vorsitzenden schriftlich, mittels Telekopie oder auf andere, einen Empfangsnachweis sicherstellende, technische Art mindestens halbjährlich, ferner über Antrag des Direktors oder eines in Abs.1 lit.a genannten Mitgliedes oder über Antrag von fünf in Abs.1 lit.b und c genannten Mitgliedern, unter Bekanntgabe der Tagesordnung nachweislich einzuberufen. Zwischen der Einberufung der Sitzung und dem Tag der Sitzung muß, außer bei Gefahr in Verzug, ein Zeitraum von mindestens zwei Wochen liegen. In begründeten Ausnahmefällen sind Rundlaufbeschlüsse zulässig. Näheres ist in der Geschäftsordnung festzulegen.
-(6) Der Aufsichtsrat ist beschlußfähig, wenn alle Mitglieder ordnungsgemäß einberufen wurden und mehr als die Hälfte der Mitglieder - darunter der Vorsitzende oder einer seiner Stellvertreter - anwesend sind. Der Aufsichtsrat faßt seine Beschlüsse mit einfacher Stimmenmehrheit, wobei das Stimmrecht persönlich auszuüben und Stimmenthaltung unzulässig ist. Bei Stimmengleichheit gibt die Stimme des den Vorsitz Führenden den Ausschlag. Gegen die Mehrheit der in Abs.1 lit.a genannten Mitglieder sind Beschlußfassungen gemäß Abs.8 lit.a, b, c, f und g sowie gemäß §6 Abs.7 unzulässig.
+Die Enthebung der Mitglieder gemäß Abs. 1 lit. a erfolgt durch die/den jeweils nach Abs. 2 zuständige Bundesministerin/zuständigen Bundesminister. Die übrigen Mitglieder werden von der Bundesministerin/vom Bundesminister für Unterricht, Kunst und Kultur enthoben, wobei im Falle von Mitgliedern gemäß Abs. 1 lit. b und c vor der Enthebung die vorschlagende oder die namhaftmachende Stelle zu hören ist.
+(5) Die Sitzungen des Aufsichtsrates sind von der Vorsitzenden/vom Vorsitzenden schriftlich, mittels Telekopie oder auf andere, einen Empfangsnachweis sicherstellende, technische Art mindestens halbjährlich, ferner über Antrag der Direktorin/des Direktors oder eines in Abs. 1 lit. a genannten Mitgliedes oder über Antrag von fünf in Abs. 1 lit. b und c genannten Mitgliedern, unter Bekanntgabe der Tagesordnung nachweislich einzuberufen. Zwischen der Einberufung der Sitzung und dem Tag der Sitzung muß, außer bei Gefahr in Verzug, ein Zeitraum von mindestens zwei Wochen liegen. In begründeten Ausnahmefällen sind Rundlaufbeschlüsse zulässig. Näheres ist in der Geschäftsordnung festzulegen.
+(6) Der Aufsichtsrat ist beschlußfähig, wenn alle Mitglieder ordnungsgemäß einberufen wurden und mehr als die Hälfte der Mitglieder - darunter die Vorsitzende/der Vorsitzende oder eine/einer ihrer/seiner Stellvertreterinnen/Stellvertreter - anwesend sind. Der Aufsichtsrat faßt seine Beschlüsse mit einfacher Stimmenmehrheit, wobei das Stimmrecht persönlich auszuüben und Stimmenthaltung unzulässig ist. Bei Stimmengleichheit gibt die Stimme des den Vorsitz Führenden den Ausschlag. Gegen die Mehrheit der in Abs. 1 lit. a genannten Mitglieder sind Beschlußfassungen gemäß Abs. 8 lit. a, b, c, f und g sowie gemäß § 6 Abs. 7 unzulässig.
 (7) Die Funktion eines Aufsichtsratsmitgliedes ruht bei Beratungen und Beschlußfassungen über Tagesordnungspunkte,
 - a) die im Zusammenhang mit der Förderung eines Vorhabens stehen, für die das Mitglied selbst oder eine juristische Person, deren Organ oder Mitarbeiter das Mitglied ist, als Förderungswerber auftritt oder
 - b) bei denen wirtschaftliche Interessen des Mitgliedes berührt werden.
@@ -118,74 +90,74 @@ Die Enthebung der Mitglieder gemäß Abs.1 lit.a erfolgt durch den jeweils nach 
 - a) Die Festlegung der Geschäftsordnung für die Organe des Filminstituts,
 - b) die Festlegung der Richtlinien für die Gewährung von Förderungen,
 - c) die Genehmigung des Jahresvoranschlages, insbesondere der budgetären Gewichtung der einzelnen Förderungsbereiche, einschließlich des Stellenplanes und des Rechnungsabschlusses,
-- d) die Genehmigung der Gewährung von Förderungen, deren Förderungssumme bei Förderungen nach dem Projektprinzip im Einzelfall 10vH, bei Kumulation von Förderungen nach dem Erfolgsprinzip und dem Projektprinzip im Einzelfall 15vH der im jeweiligen Jahresvoranschlag ausgewiesenen Förderungsmittel übersteigt,
+- d) die Genehmigung der Gewährung von Förderungen, deren Förderungssumme bei Förderungen nach dem Projektprinzip im Einzelfall 10 vH, bei Kumulation von Förderungen nach dem Erfolgsprinzip und dem Projektprinzip im Einzelfall 15 vH der im jeweiligen Jahresvoranschlag ausgewiesenen Förderungsmittel übersteigt,
 - e) die Genehmigung des Widerrufes einer bereits gewährten Förderung,
 - f) die Genehmigung des Abschlusses von Rechtsgeschäften, die eine dauernde oder mehrjährige finanzielle Belastung des Filminstituts zur Folge haben, sowie die Genehmigung einer unbefristeten Vollmacht, für das Filminstitut zu handeln,
 - g) die Genehmigung des Verzichtes auf Forderungen,
 - h) die Genehmigung von Angelegenheiten des Filminstitutspersonals betreffende Rechtshandlungen, soweit sich der Aufsichtsrat diese vorbehalten hat,
-- i) die Erstellung von Vorschlägen zur Bestellung des Direktors,
-- j) die laufende Überwachung und Überprüfung der Tätigkeit des Direktors und der Projektkommission,
-- k) die Beschlußfassung über den vom Direktor jährlich gemäß §7 Abs.4 lit.h vorzulegenden Tätigkeitsbericht und
-- l) die jährliche Evaluierung der Förderungsziele anhand des Berichts gemäß §7 Abs.4 lit.i zum künstlerischen und wirtschaftlichen Erfolg der geförderten Filme,
-- m) die Genehmigung der Beiziehung von sachkundigen Dritten durch den Direktor zur Vorbereitung und Erfüllung seiner Aufgaben.
-(9) In den Fällen des §5 Abs.8 lit.d und e hat der Aufsichtsrat dem Förderungswerber eine schriftliche Begründung für die Gewährung bzw. den Widerruf der Gewährung zu geben, die auch im Tätigkeitsbericht aufzunehmen ist.
-(10) Über die Beratungen und Beschlüsse des Aufsichtsrates ist ein Protokoll zu führen, das vom Vorsitzenden und einem von ihm zu bestellenden Schriftführer zu unterfertigen ist.
-(11) Der Direktor nimmt an den Sitzungen des Aufsichtsrates mit beratender Stimme teil. Der Vorsitzende entscheidet über die zusätzliche Teilnahme filminstitutsfremder Personen (Sachverständige, Auskunftspersonen und dergleichen).
-(12) Den Mitgliedern des Aufsichtsrates gemäß Abs.1 lit.b und c stehen für die Teilnahme an den Sitzungen ein Sitzungsgeld zu. Die Höhe des Sitzungsgeldes wird vom Aufsichtsrat in der Geschäftsordnung festgelegt und bedarf der Zustimmung des Bundeskanzlers.
-(13) Zur Erfüllung der Obliegenheiten kann sich der Aufsichtsrat externer Fachleute bedienen. Bei der Genehmigung des Rechnungsabschlusses und bei der Evaluierung gemäß Abs.8 lit.l hat der Aufsichtsrat zur Beratung externe Fachleute heranzuziehen.
+- i) die Erstellung von Vorschlägen zur Bestellung der Direktorin/des Direktors,
+- j) die laufende Überwachung und Überprüfung der Tätigkeit der Direktorin/des Direktors und der Projektkommission,
+- k) die Beschlußfassung über den von der Direktorin/vom Direktor jährlich gemäß § 7 Abs. 4 lit. h vorzulegenden Tätigkeitsbericht und
+- l) die jährliche Evaluierung der Förderungsziele anhand des Berichts gemäß § 7 Abs. 4 lit. i zum künstlerischen und wirtschaftlichen Erfolg der geförderten Filme,
+- m) die Genehmigung der Beiziehung von sachkundigen Dritten durch die Direktorin/den Direktor zur Vorbereitung und Erfüllung seiner Aufgaben.
+(9) In den Fällen des § 5 Abs. 8 lit. d und e hat der Aufsichtsrat dem Förderungswerber eine schriftliche Begründung für die Gewährung bzw. den Widerruf der Gewährung zu geben, die auch im Tätigkeitsbericht aufzunehmen ist.
+(10) Über die Beratungen und Beschlüsse des Aufsichtsrates ist ein Protokoll zu führen, das von der Vorsitzenden/vom Vorsitzenden und einer von ihr/ihm zu bestellenden Schriftführerin/Schriftführer zu unterfertigen ist.
+(11) Die Direktorin/der Direktor nimmt an den Sitzungen des Aufsichtsrates mit beratender Stimme teil. Die Vorsitzende/der Vorsitzende entscheidet über die zusätzliche Teilnahme filminstitutsfremder Personen (Sachverständige, Auskunftspersonen und dergleichen).
+(12) Den Mitgliedern des Aufsichtsrates gemäß Abs. 1 lit. b und c steht für die Teilnahme an den Sitzungen ein Sitzungsgeld zu. Die Höhe des Sitzungsgeldes wird vom Aufsichtsrat in der Geschäftsordnung festgelegt und bedarf der Zustimmung der Bundesministerin/des Bundesministers für Unterricht, Kunst und Kultur.
+(13) Zur Erfüllung der Obliegenheiten kann sich der Aufsichtsrat externer Fachleute bedienen. Bei der Genehmigung des Rechnungsabschlusses und bei der Evaluierung gemäß Abs. 8 lit. l hat der Aufsichtsrat zur Beratung externe Fachleute heranzuziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40059241","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40120957","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Projektkommission, Auswahl der zu fördernden Vorhaben**
-§6. (1) Die Projektkommission besteht aus dem Direktor und vier sachkundigen Mitgliedern. Die sachkundigen Mitglieder sollen über eine maßgebliche und aktuelle Praxiserfahrung verfügen. Für die sachkundigen Mitglieder sind mindestens vier Ersatzmitglieder zu bestellen, die im Verhinderungsfall oder bei Befangenheit die Mitglieder vertreten. Sowohl bei den fachkundigen Mitgliedern als auch bei den Ersatzmitgliedern sollen jedenfalls die Bereiche Produktion, Regie, Drehbuch und Vermarktung vertreten sein. Die Bestellung der fachkundigen Mitglieder (Ersatzmitglieder) erfolgt durch den Bundeskanzler auf Vorschlag des Direktors für einen Zeitraum von höchstens drei Jahren. Für eine angemessene Vertretung der Frauen ist Sorge zu tragen. Nach Ablauf des Bestellungszeitraumes bleiben jedoch die fachkundigen Mitglieder (Ersatzmitglieder) bis zur Bestellung eines neuen Mitglieds, längstens jedoch drei Monate, in der Funktion. Ein fachkundiges Mitglied darf unmittelbar nach Ablauf seiner Funktionsperiode zum Ersatzmitglied, nicht jedoch erneut zum Mitglied bestellt werden. Sie sind an Weisungen nicht gebunden. Der stimmberechtigte Direktor führt den Vorsitz.
-(2) Die Mitglieder (Ersatzmitglieder) der Projektkommission dürfen nicht gleichzeitig dem Aufsichtsrat oder einer sonstigen mit Angelegenheiten der Filmförderung befassten Einrichtung einer Gebietskörperschaft angehören. Auf die Mitglieder der Projektkommission findet §5 Abs.7 mit der Maßgabe Anwendung, dass im Falle des Ruhens der Funktion ein Ersatzmitglied an die Stelle des Mitglieds tritt. Die fachkundigen Mitglieder (Ersatzmitglieder) sind bei Vorliegen einer der Gründe gemäß §5 Abs.4 lit.a bis d vom Bundeskanzler von ihrer Funktion vorzeitig zu entheben. Im Falle des Ausscheidens eines Mitgliedes (Ersatzmitgliedes) der Projektkommission ist ein neues Mitglied (Ersatzmitglied) gemäß Abs.1 für die restliche Dauer der Funktionsperiode zu bestellen.
-(3) Der Projektkommission obliegt es unter den eingereichten Vorhaben, die diesem Bundesgesetz und den Förderungsrichtlinien (§14) entsprechen, diejenigen Vorhaben auszuwählen, die nach dem Projektprinzip förderungswürdig sind. Die Projektkommission hat im Zuge der Entscheidungsfindung die Ansuchen der Förderungswerber zu erörtern und den Förderungswerber zu hören, soweit dies zur Erörterung seines Ansuchens erforderlich ist. Die Projektkommission hat ihre Entscheidungen schriftlich zu begründen.
-(4) Die Sitzungen der Projektkommission sind vom Direktor einzuberufen. §5 Abs.5 gilt sinngemäß.
-(5) Die Projektkommission ist bei Anwesenheit dreier Mitglieder einschließlich des Direktors beschlussfähig. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefasst, wobei das Stimmrecht persönlich auszuüben ist. Stimmenthaltung ist unzulässig. Im Falle von Stimmengleichheit gibt die Stimme des Direktors den Ausschlag. In begründeten Ausnahmefällen sind Rundlaufbeschlüsse zulässig. Näheres ist in der Geschäftsordnung festzulegen.
-(6) Die Projektkommission hat innerhalb von drei Monaten nach ordnungsgemäßer Antragstellung durch den Förderungswerber beim Filminstitut über Förderungsanträge zu entscheiden. Der Förderungswerber ist von der Förderungsentscheidung und von der Begründung der Projektkommission vom Direktor unverzüglich längstens aber binnen vier Wochen nach der Förderungsentscheidung schriftlich zu benachrichtigen.
+§ 6. (1) Die Projektkommission besteht aus der Direktorin/dem Direktor und vier sachkundigen Mitgliedern. Die sachkundigen Mitglieder sollen über eine maßgebliche und aktuelle Praxiserfahrung verfügen. Für die sachkundigen Mitglieder sind mindestens vier Ersatzmitglieder zu bestellen, die im Verhinderungsfall oder bei Befangenheit die Mitglieder vertreten. Sowohl bei den fachkundigen Mitgliedern als auch bei den Ersatzmitgliedern sollen jedenfalls die Bereiche Produktion, Regie, Drehbuch und Vermarktung vertreten sein. Die Bestellung der fachkundigen Mitglieder (Ersatzmitglieder) erfolgt durch die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur auf Vorschlag der Direktorin/des Direktors für einen Zeitraum von höchstens drei Jahren. Für eine angemessene Vertretung der Frauen ist Sorge zu tragen. Nach Ablauf des Bestellungszeitraumes bleiben jedoch die fachkundigen Mitglieder (Ersatzmitglieder) bis zur Bestellung eines neuen Mitglieds, längstens jedoch drei Monate, in der Funktion. Ein fachkundiges Mitglied darf unmittelbar nach Ablauf seiner Funktionsperiode zum Ersatzmitglied, nicht jedoch erneut zum Mitglied bestellt werden. Sie sind an Weisungen nicht gebunden. Die/der stimmberechtigte Direktorin/Direktor führt den Vorsitz.
+(2) Die Mitglieder (Ersatzmitglieder) der Projektkommission dürfen nicht gleichzeitig dem Aufsichtsrat oder einer sonstigen mit Angelegenheiten der Filmförderung befassten Einrichtung einer Gebietskörperschaft angehören. Auf die Mitglieder der Projektkommission findet § 5 Abs. 7 mit der Maßgabe Anwendung, dass im Falle des Ruhens der Funktion ein Ersatzmitglied an die Stelle des Mitglieds tritt. Die fachkundigen Mitglieder (Ersatzmitglieder) sind bei Vorliegen einer der Gründe gemäß § 5 Abs. 4 lit. a bis d von der Bundesministerin/vom Bundesminister für Unterricht, Kunst und Kultur von ihrer Funktion vorzeitig zu entheben. Im Falle des Ausscheidens eines Mitgliedes (Ersatzmitgliedes) der Projektkommission ist ein neues Mitglied (Ersatzmitglied) gemäß Abs. 1 für die restliche Dauer der Funktionsperiode zu bestellen.
+(3) Der Projektkommission obliegt es unter den eingereichten Vorhaben, die diesem Bundesgesetz und den Förderungsrichtlinien (§ 14) entsprechen, diejenigen Vorhaben auszuwählen, die nach dem Projektprinzip förderungswürdig sind. Die Projektkommission hat im Zuge der Entscheidungsfindung die Ansuchen der Förderungswerber zu erörtern und den Förderungswerber zu hören, soweit dies zur Erörterung seines Ansuchens erforderlich ist. Die Projektkommission hat ihre Entscheidungen schriftlich zu begründen.
+(4) Die Sitzungen der Projektkommission sind von der Direktorin/vom Direktor einzuberufen. § 5 Abs. 5 gilt sinngemäß.
+(5) Die Projektkommission ist bei Anwesenheit dreier Mitglieder einschließlich der Direktorin/des Direktors beschlussfähig. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefasst, wobei das Stimmrecht persönlich auszuüben ist. Stimmenthaltung ist unzulässig. Im Falle von Stimmengleichheit gibt die Stimme der Direktorin/des Direktors den Ausschlag. In begründeten Ausnahmefällen sind Rundlaufbeschlüsse zulässig. Näheres ist in der Geschäftsordnung festzulegen.
+(6) Die Projektkommission hat innerhalb von drei Monaten nach ordnungsgemäßer Antragstellung durch den Förderungswerber beim Filminstitut über Förderungsanträge zu entscheiden. Der Förderungswerber ist von der Förderungsentscheidung und von der Begründung der Projektkommission von der Direktorin/vom Direktor unverzüglich längstens aber binnen vier Wochen nach der Förderungsentscheidung schriftlich zu benachrichtigen.
 (7) Den fachkundigen Mitgliedern (Ersatzmitgliedern) der Projektkommission stehen für die Teilnahme an den Sitzungen Sitzungsgelder zu, deren Höhe entsprechend des mit der Sitzung verbundenen Aufwandes vom Aufsichtsrat in der Geschäftsordnung festzulegen ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40059243","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40120958","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
-**Direktor**
-§7. (1) Der Direktor ist vom Bundeskanzler nach Anhörung des Aufsichtsrates für die Dauer von höchstens fünf Jahren zu bestellen. Die Bestellung kann widerrufen werden, wenn ein wichtiger Grund vorliegt. Ein solcher Grund ist insbesondere bei grober Pflichtverletzung und Unfähigkeit zur ordnungsgemäßen Geschäftsführung gegeben. Wiederholte Bestellungen sind zulässig, wobei eine Wiederbestellung spätestens sechs Monate vor Ablauf der Funktionsperiode zu erfolgen hat. Vor der Bestellung eines neuen Direktors ist jedenfalls eine öffentliche Ausschreibung durchzuführen.
-(2) Zum Direktor können nur österreichische Staatsbürger bestellt werden, die durch ihre Tätigkeit im Filmwesen ausreichend über jene einschlägigen fachlichen Kenntnisse verfügen, die Voraussetzung für die ordnungsgemäße Erfüllung der Aufgaben nach Abs.4 sind.
-(3) Der Direktor ist durch Dienstvertrag anzustellen.
-(4) Der Direktor ist für alle Angelegenheiten des Filminstituts zuständig, sofern im Filmförderungsgesetz nichts Besonderes geregelt ist. Er vertritt das Filminstitut - unbeschadet der Bestimmung des §5 Abs.3 zweiter Satz - gerichtlich und außergerichtlich. Ihm obliegen insbesondere auch folgende Aufgaben:
+**Direktorin/Direktor**
+§ 7. (1) Die Direktorin/der Direktor ist von der Bundesministerin/vom Bundesminister für Unterricht, Kunst und Kultur nach Anhörung des Aufsichtsrates für die Dauer von höchstens fünf Jahren zu bestellen. Die Bestellung kann widerrufen werden, wenn ein wichtiger Grund vorliegt. Ein solcher Grund ist insbesondere bei grober Pflichtverletzung und Unfähigkeit zur ordnungsgemäßen Geschäftsführung gegeben. Wiederholte Bestellungen sind zulässig, wobei eine Wiederbestellung spätestens sechs Monate vor Ablauf der Funktionsperiode zu erfolgen hat. Vor der Bestellung einer/s neuen Direktorin/Direktors ist jedenfalls eine öffentliche Ausschreibung durchzuführen.
+(2) Zur Direktorin/zum Direktor können nur österreichische Staatsbürger bestellt werden, die durch ihre Tätigkeit im Filmwesen ausreichend über jene einschlägigen fachlichen Kenntnisse verfügen, die Voraussetzung für die ordnungsgemäße Erfüllung der Aufgaben nach Abs. 4 sind.
+(3) Die Direktorin/der Direktor ist durch Dienstvertrag anzustellen.
+(4) Die Direktorin/der Direktor ist für alle Angelegenheiten des Filminstituts zuständig, sofern im Filmförderungsgesetz nichts Besonderes geregelt ist. Er vertritt das Filminstitut - unbeschadet der Bestimmung des § 5 Abs. 3 zweiter Satz - gerichtlich und außergerichtlich. Ihm obliegen insbesondere auch folgende Aufgaben:
 - a) die Prüfung und Vorbereitung der Ansuchen für die Behandlung durch die Projektkommission und die Vorlage aller Förderungsansuchen, die nach dem Projektprinzip gefördert werden sollen, an die Projektkommission;
 - b) die Durchführung der Referenzfilmförderung;
 - c) der Abschluss der Förderungsvereinbarungen mit den Förderungswerbern;
 - d) die Vorbereitung der Sitzungen des Aufsichtsrates;
-- e) die Antragstellung an den Aufsichtsrat in den Angelegenheiten des §5 Abs.8 lit.a bis h;
+- e) die Antragstellung an den Aufsichtsrat in den Angelegenheiten des § 5 Abs. 8 lit. a bis h;
 - f) die Durchführung der Beschlüsse des Aufsichtsrates und der Projektkommission;
 - g) die laufende Überwachung und Überprüfung der widmungsgemäßen Verwendung der gewährten Förderungen;
-- h) die Vorlage des Tätigkeitsberichtes über die Förderungsentscheidungen des abgeschlossenen Geschäftsjahres bis längstens 31.März des folgenden Jahres an den Aufsichtsrat;
+- h) die Vorlage des Tätigkeitsberichtes über die Förderungsentscheidungen des abgeschlossenen Geschäftsjahres bis längstens 31. März des folgenden Jahres an den Aufsichtsrat;
 - i) die Vorlage eines jährlichen Berichts über den künstlerischen und wirtschaftlichen Erfolg der geförderten Filme, insbesondere anhand von Besucherzahlen, relevanten Festivalerfolgen und Vermarktungsergebnissen, an den Aufsichtsrat zum Zweck der jährlichen Evaluierung der Förderungsziele;
 - j) die Antragstellung an den Aufsichtsrat in allen Fragen der Förderungsrichtlinien;
 - k) die Wahrnehmung der internationalen Beziehungen im Bereich des Filmwesens.
-Der Direktor hat ordnungsgemäß eingebrachte Förderungsansuchen, die in die Zuständigkeit der Projektkommission fallen, so rechtzeitig dieser vorzulegen und deren Sitzung einzuberufen, dass innerhalb der Frist gemäß §6 Abs.6 entschieden werden kann. Bei der Wahrnehmung der Aufgaben gemäß Abs.4 lit.c ist der Direktor an die Auswahl der Projektkommission der nach dem Projektprinzip zu fördernden Vorhaben gebunden. Ihm obliegt jedoch die Entscheidung über die Höhe der Förderungsmittel für die ausgewählten Vorhaben, die schriftlich zu begründen ist.
-(5) Der Direktor hat die Geschäfte des Filminstitutes hauptberuflich und mit der Sorgfalt eines ordentlichen Kaufmannes zu führen.
-Bei Abschluß des Dienstvertrages hat sich der Bundeskanzler auszubedingen, daß der Direktor
+Die Direktorin/der Direktor hat ordnungsgemäß eingebrachte Förderungsansuchen, die in die Zuständigkeit der Projektkommission fallen, so rechtzeitig dieser vorzulegen und deren Sitzung einzuberufen, dass innerhalb der Frist gemäß § 6 Abs. 6 entschieden werden kann. Bei der Wahrnehmung der Aufgaben gemäß Abs. 4 lit. c ist die Direktorin/der Direktor an die Auswahl der Projektkommission der nach dem Projektprinzip zu fördernden Vorhaben gebunden. Ihm obliegt jedoch die Entscheidung über die Höhe der Förderungsmittel für die ausgewählten Vorhaben, die schriftlich zu begründen ist.
+(5) Die Direktorin/der Direktor hat die Geschäfte des Filminstitutes hauptberuflich und mit der Sorgfalt einer ordentlichen Unternehmerin/eines ordentlichen Unternehmers zu führen.
+Bei Abschluß des Dienstvertrages hat sich die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur auszubedingen, daß die Direktorin/der Direktor
 - a) nicht gleichzeitig in der Filmwirtschaft ein Gewerbe betreibt und ein anderes Gewerbe nur mit Genehmigung des Aufsichtsrates betreiben darf,
 - b) in der Filmwirtschaft keine Geschäfte für eigene oder fremde Rechnung tätigt,
 - c) an keinem Unternehmen als Gesellschafter beteiligt ist, das auf dem Gebiet der Filmwirtschaft tätig ist,
 - d) keine sonstige Tätigkeit ausübt, die geeignet ist, Mißtrauen gegen seine Unparteilichkeit bei der Erfüllung seiner Aufgaben zu erwecken,
 - e) einschlägige ehrenamtliche Tätigkeiten nur mit Genehmigung des Aufsichtsrates ausübt.
-(6) Bei längerfristiger Verhinderung des Direktors hat der Aufsichtsrat eines seiner im §5 Abs.1 lit.a genannten Mitglieder mit der vorübergehenden Geschäftsführung zu betrauen. In diesem Fall ruht dessen Funktion als Mitglied des Aufsichtsrates.
+(6) Bei längerfristiger Verhinderung der Direktorin/des Direktors hat der Aufsichtsrat eines seiner im § 5 Abs. 1 lit. a genannten Mitglieder mit der vorübergehenden Geschäftsführung zu betrauen. In diesem Fall ruht dessen Funktion als Mitglied des Aufsichtsrates.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40059244","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40120959","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Verschwiegenheitspflicht**
-§8. Die Mitglieder des Aufsichtsrates und der Projektkommission, der Direktor und die Dienstnehmer des Filminstitutes sind verpflichtet, die ihnen bei der Ausübung ihrer Tätigkeit bekannt gewordenen Tatsachen, außer in den Fällen dienstlicher Berichterstattung oder der Anzeige strafbarer Handlungen, geheimzuhalten; sie haben sich der Verwertung der ihnen zur Kenntnis gelangten Betriebs- und Geschäftsgeheimnisse zu enthalten. Diese Pflichten gelten auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses.
+§ 8. Die Mitglieder des Aufsichtsrates und der Projektkommission, die Direktorin/der Direktor und die Dienstnehmer des Filminstitutes sind verpflichtet, die ihnen bei der Ausübung ihrer Tätigkeit bekannt gewordenen Tatsachen, außer in den Fällen dienstlicher Berichterstattung oder der Anzeige strafbarer Handlungen, geheimzuhalten; sie haben sich der Verwertung der ihnen zur Kenntnis gelangten Betriebs- und Geschäftsgeheimnisse zu enthalten. Diese Pflichten gelten auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12120660","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40120960","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Aufsicht**
-§9. Das Filminstitut wird bei seiner Tätigkeit und Gebarung vom Bundeskanzler beaufsichtigt. Die Aufsicht umfaßt die Obsorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat die Beschlüsse der Organe des Filminstitutes aufzuheben, wenn sie bestehenden gesetzlichen Bestimmungen widersprechen. Die Organe des Filminstitutes sind in einem solchen Fall verpflichtet, den der Rechtsauffassung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen. Dem Kunstbericht (§10 des Kunstförderungsgesetzes, BGBl. Nr.146/1988) ist ein Bericht des Filminstitutes über die Förderungstätigkeit des entsprechenden Kalenderjahres anzuschließen.
+§ 9. Das Filminstitut wird bei seiner Tätigkeit und Gebarung von der Bundesministerin/vom Bundesminister für Unterricht, Kunst und Kultur beaufsichtigt. Die Aufsicht umfaßt die Obsorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat die Beschlüsse der Organe des Filminstitutes aufzuheben, wenn sie bestehenden gesetzlichen Bestimmungen widersprechen. Die Organe des Filminstitutes sind in einem solchen Fall verpflichtet, den der Rechtsauffassung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen. Dem Kunstbericht (§ 10 des Kunstförderungsgesetzes, BGBl. Nr. 146/1988) ist ein Bericht des Filminstitutes über die Förderungstätigkeit des entsprechenden Kalenderjahres anzuschließen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40059245","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
@@ -198,60 +170,44 @@ Bei Abschluß des Dienstvertrages hat sich der Bundeskanzler auszubedingen, daß
 (5) Im Rahmen der erfolgsabhängigen Filmförderung (Referenzfilmförderung) werden nicht rückzahlbare Zuschüsse (Referenzmittel) gewährt. Vom Förderungsempfänger an das Filminstitut zurückzuzahlende Förderungsmittel im Rahmen der Herstellungsförderung können in Referenzmittel umgewandelt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40059246","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40120961","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Förderungsvoraussetzungen**
-§11. (1) Förderungen dürfen nur unter folgenden Voraussetzungen gewährt werden:
-- a) Der Förderungswerber muss die österreichische Staatsbürgerschaft besitzen und einen Wohnsitz im Inland haben. Ist der Förderungswerber eine juristische Person oder eine Personengesellschaft des Handelsrechts, so muss sie ihren Sitz im Inland haben, oder, sofern sie ihren Sitz in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, eine Zweigniederlassung oder Betriebsstätte im Inland haben und die Verantwortung für die Durchführung des Filmvorhabens tragen. Ist der Förderungswerber oder der Mithersteller eine juristische Person oder eine Personengesellschaft des Handelsrechts, so hat das Filminstitut vertraglich sicherzustellen, dass deren geschäftsführende Organe für alle Verpflichtungen des Förderungswerbers persönlich mithaften.
+§ 11. (1) Förderungen dürfen nur unter folgenden Voraussetzungen gewährt werden:
+- a) Der Förderungswerber muss die österreichische Staatsbürgerschaft besitzen und einen Wohnsitz im Inland haben. Ist der Förderungswerber eine juristische Person oder eine Personengesellschaft des Unternehmensrechts, so muss sie ihren Sitz im Inland haben, oder, sofern sie ihren Sitz in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat, eine Zweigniederlassung oder Betriebsstätte im Inland haben und die Verantwortung für die Durchführung des Filmvorhabens tragen. Ist der Förderungswerber oder der Mithersteller eine juristische Person oder eine Personengesellschaft des Unternehmensrechts, so hat das Filminstitut vertraglich sicherzustellen, dass deren geschäftsführende Organe für alle Verpflichtungen des Förderungswerbers persönlich mithaften.
 - b) Das Vorhaben muß ohne die Gewährung einer Förderung undurchführbar oder nur in unzureichendem Umfang durchführbar sein.
-- c) Im Falle der Herstellungsförderung im Sinne des §2 Abs.5 lit.c hat der Förderungswerber an den vom Filminstitut anerkannten Herstellungskosten des Filmvorhabens einen Eigenanteil zu tragen, der durch keine vom Filminstitut oder einer österreichischen Gebietskörperschaft oder einer anderen österreichischen Körperschaft öffentlichen Rechts gewährte Förderung finanziert sein darf. Der Eigenanteil hat dem Umfang des Vorhabens und den Möglichkeiten des Förderungswerbers angemessen zu sein. Der Eigenanteil kann durch Eigenmittel des Förderungswerbers, dem Förderungswerber darlehensweise überlassene Mittel sowie sämtliche, aus Vorverkäufen und Rechtegarantien erzielten Erlöse und durch ausgewiesene Lizenzanteile mitfinanzierender Fernsehveranstalter erbracht werden, soweit die daraus erfließenden Mittel zur Herstellung des Vorhabens zur Verfügung stehen und die Übertragung eine angemessene Vermarktung gewährleistet. Im Rahmen des Eigenanteiles sind Eigenleistungen insbesondere Leistungen, die der Hersteller als kreativer Produzent, Herstellungsleiter, Regisseur, Person in einer Hauptrolle oder als Kameramann zur Herstellung des Films erbringt. Weitere anerkannte Eigenleistungen sowie die Bewertungsgrundsätze sind in den Förderungsrichtlinien (§14) festzulegen. Bei einer internationalen Koproduktion ist der Eigenanteil von dem vom österreichischen Filmhersteller zu finanzierenden Herstellungskostenanteil zu berechnen.
+- c) Im Falle der Herstellungsförderung im Sinne des § 2 Abs. 5 lit. c hat der Förderungswerber an den vom Filminstitut anerkannten Herstellungskosten des Filmvorhabens einen Eigenanteil zu tragen, der durch keine vom Filminstitut oder einer österreichischen Gebietskörperschaft oder einer anderen österreichischen Körperschaft öffentlichen Rechts gewährte Förderung finanziert sein darf. Der Eigenanteil hat dem Umfang des Vorhabens und den Möglichkeiten des Förderungswerbers angemessen zu sein. Der Eigenanteil kann durch Eigenmittel des Förderungswerbers, dem Förderungswerber darlehensweise überlassene Mittel sowie sämtliche, aus Vorverkäufen und Rechtegarantien erzielten Erlöse und durch ausgewiesene Lizenzanteile mitfinanzierender Fernsehveranstalter erbracht werden, soweit die daraus erfließenden Mittel zur Herstellung des Vorhabens zur Verfügung stehen und die Übertragung eine angemessene Vermarktung gewährleistet. Im Rahmen des Eigenanteiles sind Eigenleistungen insbesondere Leistungen, die der Hersteller als kreativer Produzent, Herstellungsleiter, Regisseur, Person in einer Hauptrolle oder als Kameramann zur Herstellung des Films erbringt. Weitere anerkannte Eigenleistungen sowie die Bewertungsgrundsätze sind in den Förderungsrichtlinien (§ 14) festzulegen. Bei einer internationalen Koproduktion ist der Eigenanteil von dem vom österreichischen Filmhersteller zu finanzierenden Herstellungskostenanteil zu berechnen.
 - d) Das zu fördernde Vorhaben muß einen österreichischen Film oder eine österreichisch-ausländische Gemeinschaftsproduktion betreffen.
 - e) Der Förderungswerber muß sich verpflichten, das Gleichbehandlungsgesetz zu beachten und den Anordnungen der Gleichbehandlungskommission nachzukommen.
-- f) Der Förderungswerber ist zu verpflichten, dem Filminstitut die für die Beurteilung des Erreichens des Förderungszieles im Sinne dieses Gesetzes und für die Berichtslegung gemäß §7 Abs.4 lit.h erforderlichen Auskünfte zu erteilen und Unterlagen, insbesondere über die Zahl der Besucher, die Kosten und Erlöse der nach diesem Gesetz geförderten Filme, vorzulegen.
+- f) Der Förderungswerber ist zu verpflichten, dem Filminstitut die für die Beurteilung des Erreichens des Förderungszieles im Sinne dieses Gesetzes und für die Berichtslegung gemäß § 7 Abs. 4 lit. h erforderlichen Auskünfte zu erteilen und Unterlagen, insbesondere über die Zahl der Besucher, die Kosten und Erlöse der nach diesem Gesetz geförderten Filme, vorzulegen.
 (2) Ein Film gilt als österreichischer Film im Sinne dieses Bundesgesetzes, wenn
-- a) ein in Abs.1 lit.a genannter Förderungswerber den Film im eigenen Namen und für eigene Rechnung herstellt und die Verantwortung für die Durchführung des Filmvorhabens trägt,
+- a) ein in Abs. 1 lit. a genannter Förderungswerber den Film im eigenen Namen und für eigene Rechnung herstellt und die Verantwortung für die Durchführung des Filmvorhabens trägt,
 - b) die bei der Herstellung des Films oder des österreichischen Anteils des Films künstlerisch oder organisatorisch entscheidungsberechtigten Personen die österreichische Staatsbürgerschaft besitzen und der übrige Mitarbeiterstab überwiegend aus österreichischen Staatsbürgern besteht,
 - c) eine Endfassung des Films in der deutschen Sprache hergestellt wird, abgesehen von Dialog- oder Gesangstellen, für die das Drehbuch handlungsbedingt die Verwendung einer Fremdsprache vorschreibt und
 - d) der Film, abgesehen von thematisch notwendigen Aufnahmen im Ausland, in Österreich gedreht wird.
 (3) Als österreichischer Film im Sinne dieses Bundesgesetzes gilt auch eine österreichisch-ausländische internationale Koproduktion, wenn
-- a) einer der Partner der internationalen Koproduktion die Voraussetzungen nach Abs.1 lit.a erfüllt und das Vorhaben den Bestimmungen eines diesbezüglichen zwischenstaatlichen Filmabkommens entspricht. Liegt ein solches Abkommen nicht vor, hat die österreichische finanzielle, künstlerische und technische Beteiligung jeweils mindestens 30vH zu betragen. Das Filminstitut kann in begründeten Ausnahmefällen eine geringere Beteiligung akzeptieren.
-- b) die Voraussetzungen des Abs.2 lit.c erfüllt werden und
-- c) hinsichtlich der Voraussetzungen des Abs.2 lit.b und d die zwischenstaatlichen Filmabkommen eingehalten oder, falls ein solches Abkommen nicht vorliegt, diese Voraussetzungen im Verhältnis der österreichischen und ausländischen finanziellen Beteiligungen erfüllt werden.
+- a) einer der Partner der internationalen Koproduktion die Voraussetzungen nach Abs. 1 lit. a erfüllt und das Vorhaben den Bestimmungen eines diesbezüglichen zwischenstaatlichen Filmabkommens entspricht. Liegt ein solches Abkommen nicht vor, hat die österreichische finanzielle, künstlerische und technische Beteiligung jeweils mindestens 30 vH zu betragen. Das Filminstitut kann in begründeten Ausnahmefällen eine geringere Beteiligung akzeptieren.
+- b) die Voraussetzungen des Abs. 2 lit. c erfüllt werden und
+- c) hinsichtlich der Voraussetzungen des Abs. 2 lit. b und d die zwischenstaatlichen Filmabkommen eingehalten oder, falls ein solches Abkommen nicht vorliegt, diese Voraussetzungen im Verhältnis der österreichischen und ausländischen finanziellen Beteiligungen erfüllt werden.
 (4) Als österreichischer Film im Sinne dieses Bundesgesetzes gilt auch ein ausländischer Film, bei dem sich der österreichische Beitrag auf eine finanzielle Beteiligung beschränkt, wenn
 - a) dadurch das Filmvorhaben in seiner kulturellen Identität gestärkt wird und das Filmvorhaben eine anerkannte technische und künstlerische Qualität aufweist,
-- b) es sich um eine Minderheitsbeteiligung (mindestens 10vH der Gesamtherstellungskosten) handelt,
+- b) es sich um eine Minderheitsbeteiligung (mindestens 10 vH der Gesamtherstellungskosten) handelt,
 - c) das Filmvorhaben die Bedingungen für die Erlangung des Ursprungszeugnisses nach der Gesetzgebung jenes Staates, in dem der Mehrheitsproduzent seinen Sitz hat, aufweist,
 - d) der Vertrag zwischen den Koproduzenten Bestimmungen über die Aufteilung der Verwertungserlöse enthält und
 - e) hinsichtlich der Gewährung von Förderungen die Gegenseitigkeit mit den Staaten verbürgt ist, in denen die anderen am Filmvorhaben beteiligten Filmhersteller ihren Unternehmenssitz haben.
-(5) Bei einer internationale Koproduktion (Abs.3 und 4) darf das Filminstitut unter Prüfung des Gesamtvorhabens nur den österreichischen finanziellen Anteil fördern.
+(5) Bei einer internationale Koproduktion (Abs. 3 und 4) darf das Filminstitut unter Prüfung des Gesamtvorhabens nur den österreichischen finanziellen Anteil fördern.
 (6) Eine Förderung kann nicht gewährt werden, wenn das Vorhaben gegen die Verfassung oder gegen die Gesetze verstößt.
 (7) Von der Förderung sind Filme, die im Auftrag hergestellt werden, ausgenommen.
-(8) Der Aufsichtsrat kann in künstlerisch und sozial begründeten Ausnahmefällen von den Voraussetzungen des Abs.2 lit.b Nachsicht erteilen, wenn es sich um Personen mit fremder Staatsangehörigkeit oder Staatenlose, die ihren ständigen Wohnsitz im Inland haben, oder um Flüchtlinge im Sinne der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr.55/1955, handelt.
+(8) Der Aufsichtsrat kann in künstlerisch und sozial begründeten Ausnahmefällen von den Voraussetzungen des Abs. 2 lit. b Nachsicht erteilen, wenn es sich um Personen mit fremder Staatsangehörigkeit oder Staatenlose, die ihren ständigen Wohnsitz im Inland haben, oder um Flüchtlinge im Sinne der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, handelt.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40059247","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
+<!-- {"label":"§ 11a","id":"NOR40120962","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Bildträger- und Fernsehnutzungsrechte**
-§11a. (1) Wer Mittel aus der Projektfilm- oder Referenzfilmförderung in Anspruch nimmt, darf den geförderten Film oder Teile desselben zum Schutz der einzelnen Verwertungsstufen vor Ablauf der folgenden Sperrfristen weder durch Bildträger im Inland oder in deutscher Sprachfassung im Ausland noch im Fernsehen oder in sonstiger Weise auswerten lassen oder auswerten:
-- a) Die Sperrfrist für die Bildträgerauswertung beträgt sechs Monate nach Beginn der regulären Filmtheaterauswertung im Inland (reguläre Erstaufführung).
-- b) Die Sperrfrist für die Auswertung durch individuelle Zugriffs- und Abrufdienste für einzelne Filme („Video-on-Demand“ und „Near-Video-on-Demand“) oder für ein festgelegtes Filmprogrammangebot gegen Entgelt („Pay-per-View“) beträgt zwölf Monate nach regulärer Erstaufführung.
-- c) Die Sperrfrist für die Auswertung durch Bezahlfernsehen beträgt 18 Monate nach regulärer Erstaufführung.
-- d) Die Sperrfrist für die Auswertung durch frei zugängliches Fernsehen beträgt 24 Monate nach regulärer Erstaufführung.
-(2) Sofern filmwirtschaftliche Belange nicht entgegenstehen, kann das Filminstitut auf begründetes Ersuchen des Herstellers die in Abs.1 aufgeführten Sperrfristen verkürzen. Die Sperrfristen können folgendermaßen verkürzt werden:
-- a) für die Bildträgerauswertung bis auf fünf Monate nach regulärer Erstaufführung,
-- b) für die Auswertung durch individuelle Zugriffs- und Abrufdienste für einzelne Filme oder für ein festgelegtes Filmprogrammangebot gegen Entgelt bis auf sechs Monate nach regulärer Erstaufführung,
-- c) für die Auswertung durch Bezahlfernsehen bis auf zwölf Monate nach regulärer Erstaufführung,
-- d) für die Auswertung durch frei zugängliches Fernsehen bis auf 18 Monate nach regulärer Erstaufführung.
-(3) Sofern filmwirtschaftliche Belange nicht entgegenstehen, kann der Aufsichtsrat in Ausnahmefällen auf begründetes Ersuchen des Herstellers die Sperrfristen folgendermaßen verkürzen:
-- a) für die Bildträgerauswertung bis auf vier Monate nach regulärer Erstaufführung,
-- b) für die Auswertung durch individuelle Zugriffs- und Abrufdienste für einzelne Filme oder für ein festgelegtes Filmprogrammangebot gegen Entgelt bis auf vier Monate nach regulärer Erstaufführung,
-- c) für die Auswertung durch Bezahlfernsehen bis auf sechs Monate nach regulärer Erstaufführung,
-- d) für die Auswertung durch frei zugängliches Fernsehen bis auf sechs Monate nach regulärer Erstaufführung. Für Filme, die unter Mitwirkung eines Fernsehveranstalters hergestellt worden sind, kann in Ausnahmefällen die Sperrfrist auf sechs Monate nach Abnahme durch den Fernsehveranstalter verkürzt werden.
-(4) Die Sperrfristen dürfen nicht mehr verkürzt werden, wenn bereits vor der Entscheidung über die Fristverkürzung mit der Auswertung des Films in der beantragten Verwertungsstufe begonnen wurde.
-(5) Bei im besonderen öffentlichen und filmwirtschaftlichen Interesse liegenden Filmen mit besonders hohen Herstellungskosten und überdurchschnittlich hoher Finanzierungsbeteiligung eines Fernsehveranstalters kann das Filminstitut mit Zustimmung des Aufsichtsrates eine Sperrfristverkürzung schon vor Drehbeginn beschließen.
-(6) Werden die Sperrfristen verletzt, ist die Förderungszusage zu widerrufen oder zurückzunehmen. Bereits ausgezahlte Förderungsmittel sind zurückzufordern.
-(7) Das Filminstitut kann im Einzelfall auf begründetes Ersuchen des Förderungsempfängers von den Maßnahmen nach Abs.6 ganz oder teilweise absehen, wenn dies unter Berücksichtigung des Schutzzwecks der Sperrfristen im Hinblick auf Art und Zeitpunkt der Auswertung sowie die zu ihrer Einhaltung getroffenen Vorkehrungen gerechtfertigt erscheint. Dies gilt entsprechend, wenn die Förderungsmittel noch nicht bewilligt oder ausgezahlt wurden. Einzelheiten kann der Aufsichtsrat durch eine Richtlinie regeln.
-(8) Eine geringfügige ausschnittsweise Nutzung zu Werbe- und Promotionszwecken für den geförderten Film selbst gilt nicht als Sperrfristverletzung.
+§ 11a. (1) Wer Förderungsmittel in Anspruch nimmt, darf den geförderten Film vor Ablauf der in den Förderungsrichtlinien (§ 14) festzulegenden Sperrfristen nicht auswerten oder auswerten lassen, wobei eine Staffelung unter Berücksichtigung der aktuellen Entwicklungen und der bestmöglichen Verwertung des geförderten Films in Bezug auf die Auswertungsart zu erfolgen hat. In den Förderungsrichtlinien ist jedenfalls vorzusehen, dass nach Beginn der regulären Filmtheaterauswertung im Inland (reguläre Erstaufführung) eine Sperrfrist von sechs Monaten nicht unterschritten werden darf. Die Förderungsrichtlinien können eine Verkürzung dieser Mindestsperrfrist nach Maßgabe der im ersten Satz enthaltenen Bedingungen vorsehen, sofern filmwirtschaftliche Belange nicht entgegenstehen.
+(2) Werden Sperrfristen verletzt, ist die Förderungszusage zu widerrufen. Bereits ausgezahlte Förderungsmittel sind zurückzufordern.
+(3) Der Aufsichtsrat kann im Einzelfall auf begründetes Ersuchen des Förderungsempfängers von den Maßnahmen nach Abs. 2 ganz oder teilweise absehen, wenn dies unter Berücksichtigung des Schutzzwecks der Sperrfristen im Hinblick auf Art und Zeitpunkt der Auswertung sowie der zu ihrer Einhaltung getroffenen Vorkehrungen gerechtfertigt erscheint.
+(4) Eine geringfügige ausschnittsweise Nutzung insbesondere zu Werbe- und Promotionszwecken für den geförderten Film selbst gilt nicht als Sperrfristverletzung.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40059248","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
@@ -278,33 +234,33 @@ Bei Abschluß des Dienstvertrages hat sich der Bundeskanzler auszubedingen, daß
 (2) Die Berufsförderung hat insbesondere auf die Möglichkeit der Gewinnung internationaler Erfahrungswerte durch den Förderungswerber und deren Auswertung im Inland Bedacht zu nehmen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40059249","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40120963","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Förderungsrichtlinien**
-§14. (1) Die Voraussetzungen für die Gewährung von Förderungen sind, soweit sie nicht durch dieses Bundesgesetz bestimmt werden, durch vom Aufsichtsrat zu beschließende Förderungsrichtlinien, die in geeigneter Weise öffentlich bekanntzumachen sind, zu regeln.
-(2) In die Förderungsrichtlinien sind insbesondere die Anforderungen an die Antragstellung, die Pflichten des Förderungsempfängers, die Bedingungen der Rückzahlung von Förderungsmitteln, von Förderungsverzichten, der Referenzfilmförderung sowie der Verwertungsförderung, die Grundsätze für den Nachweis der ordnungsgemäßen Verwendung der Förderungsmittel und die Möglichkeiten zur Prüfung dieses Nachweises aufzunehmen.
+§ 14. (1) Die Voraussetzungen für die Gewährung von Förderungen sind, soweit sie nicht durch dieses Bundesgesetz bestimmt werden, durch vom Aufsichtsrat zu beschließende Förderungsrichtlinien, die in geeigneter Weise öffentlich bekanntzumachen sind, zu regeln.
+(2) In die Förderungsrichtlinien sind insbesondere die Anforderungen an die Antragstellung, die Pflichten des Förderungsempfängers, die Bedingungen der Rückzahlung von Förderungsmitteln, von Förderungsverzichten, der Referenzfilmförderung sowie der Verwertungsförderung, die Grundsätze für den Nachweis der ordnungsgemäßen Verwendung der Förderungsmittel und die Möglichkeiten zur Prüfung dieses Nachweises sowie die Festlegung der Nutzungsrechte und Sperrfristen aufzunehmen.
 (3) Die Förderungsmittel sind ausschließlich für den bestimmten Förderungszweck zu verwenden. Ansprüche auf Gewährung oder Auszahlung von Förderungsmitteln können weder abgetreten noch gepfändet werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12120666","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+<!-- {"label":"§ 15","id":"NOR40120964","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Widerruf einer Förderung**
-§15. (1) Das Filminstitut hat sich auszubedingen, daß die Auszahlung von bereits zuerkannten Förderungen zu unterbleiben hat, wenn
+§ 15. (1) Das Filminstitut hat sich auszubedingen, daß die Auszahlung von bereits zuerkannten Förderungen zu unterbleiben hat, wenn
 - a) die ordnungsgemäße Finanzierung des Vorhabens nicht gewährleistet ist,
 - b) bei der Finanzierung oder Durchführung des Vorhabens die Grundsätze sparsamer Wirtschaftsführung verletzt worden sind,
-- c) der Umfang der Förderungen die um den Eigenanteil (§11 Abs.1 lit.c) verringerte Höhe der Herstellungskosten des geförderten Vorhabens übersteigt.
+- c) der Umfang der Förderungen die um den Eigenanteil (§ 11 Abs. 1 lit. c) verringerte Höhe der Herstellungskosten des geförderten Vorhabens übersteigt.
 (2) Anläßlich der Gewährung einer Förderung hat sich das Filminstitut auszubedingen, daß ein noch nicht zurückgezahltes Darlehen oder ein bedingt rückzahlbarer Zuschuß nach Kündigung vorzeitig fällig wird oder ein ansonsten nicht rückzahlbarer Zuschuß rückzuerstatten ist, wenn
 - a) das Filminstitut über wesentliche Umstände getäuscht oder unvollständig unterrichtet worden ist,
 - b) das Vorhaben durch ein Verschulden des Förderungsempfängers nicht oder nicht vollständig oder nicht rechtzeitig durchgeführt worden ist,
 - c) Förderungsmittel ganz oder teilweise widmungswidrig verwendet, vorgesehene Berichte nicht erstattet, Nachweise nicht beigebracht, Prüfungen der Nachweise verhindert oder Auflagen aus Verschulden des Förderungsempfängers nicht eingehalten worden sind, oder
-- d) soweit der Umfang der Förderungsmittel die um den Eigenanteil (§11 Abs.1 lit.c) verringerte Höhe der Herstellungskosten des geförderten Vorhabens übersteigt.
-(3) Das Filminstitut hat sich auszubedingen, daß Darlehen oder Zuschüsse die aus dem in Abs.2 lit.a bis c genannten Gründen zurückzuzahlen sind, vom Tag der Auszahlung an vom Förderungsempfänger mit 3 Prozent über dem Diskontsatz der Oesterreichischen Nationalbank pro Jahr zu verzinsen sind.
+- d) soweit der Umfang der Förderungsmittel die um den Eigenanteil (§ 11 Abs. 1 lit. c) verringerte Höhe der Herstellungskosten des geförderten Vorhabens übersteigt.
+(3) Das Filminstitut hat sich auszubedingen, dass Darlehen oder Zuschüsse, die aus den in Abs. 2 lit. a bis c genannten Gründen zurückzuzahlen sind, vom Tag der Auszahlung an vom Förderungsempfänger mit 3 Prozent über dem Basiszinsatz pro Jahr zu verzinsen sind. Dabei ist der Basiszinssatz, der am letzten Kalendertag eines Halbjahres gilt, für das nächste Halbjahr maßgebend.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12120667","since":"1998-01-31","amended_by":"BGBl. I Nr. 34/1998"} -->
+<!-- {"label":"§ 16","id":"NOR40120965","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Beratung und Vertretung durch die Finanzprokuratur**
-§16. Unbeschadet der Rechte und Pflichten der Organe des Filminstituts ist dieses berechtigt, gegen Entgelt in allen Rechtsangelegenheiten die Beratung und Vertretung durch die Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr.172/1945, in Anspruch zu nehmen.
+§ 16. Unbeschadet der Rechte und Pflichten der Organe des Filminstituts ist dieses berechtigt, gegen Entgelt in allen Rechtsangelegenheiten die Beratung und Vertretung durch die Finanzprokuratur gemäß dem Finanzprokuraturgesetz, BGBl. I Nr. 110/2008, in Anspruch zu nehmen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40059250","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
@@ -325,7 +281,7 @@ Bei Abschluß des Dienstvertrages hat sich der Bundeskanzler auszubedingen, daß
 (6) Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40059252","since":"2005-01-01","amended_by":"BGBl. I Nr. 170/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40120966","since":"2010-08-19","amended_by":"BGBl. I Nr. 74/2010"} -->
 
 **Vollziehung**
-§19. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des §5 Abs.1 lit.a, Abs.2 und Abs.4 der jeweils für die Entsendung zuständige Bundesminister, hinsichtlich der §§16 und 17 der Bundesminister für Finanzen und im Übrigen der Bundeskanzler betraut.
+§ 19. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 5 Abs. 1 lit. a, Abs. 2, Abs. 2a und Abs. 4 die/der jeweils für die Entsendung zuständige Bundesministerin/Bundesminister, hinsichtlich der §§ 16 und 17 die/der Bundesministerin/Bundesminister für Finanzen und im Übrigen die Bundesministerin/der Bundesminister Unterricht, Kunst und Kultur betraut.
