@@ -41,11 +41,14 @@ language_status: "official"
 (3) Jeder zur selbständigen Ausübung des Berufes berechtigte Arzt ist befugt, ärztliche Zeugnisse auszustellen und ärztliche Gutachten zu erstatten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40080317","since":"2007-01-01","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40120368","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-§ 3. (1) Die selbstständige Ausübung des ärztlichen Berufes ist ausschließlich Ärzten für Allgemeinmedizin und approbierten Ärzten sowie Fachärzten vorbehalten. Die selbstständige Ausübung des ärztlichen Berufes ist auch als Gruppenpraxis in der Rechtsform einer offenen Gesellschaft zulässig.
+§ 3. (1) Die selbstständige Ausübung des ärztlichen Berufes ist ausschließlich Ärzten für Allgemeinmedizin und approbierten Ärzten sowie Fachärzten vorbehalten.
 (2) Die selbständige Ausübung des ärztlichen Berufes besteht in der eigenverantwortlichen Ausführung der im § 2 Abs. 2 und 3 umschriebenen Tätigkeiten, gleichgültig, ob solche Tätigkeiten freiberuflich oder im Rahmen eines Dienstverhältnisses ausgeübt werden.
-(3) Die in Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt befindlichen Ärzte (Turnusärzte) sind lediglich zur unselbstständigen Ausübung der im § 2 Abs. 2 und 3 umschriebenen Tätigkeiten in den gemäß §§ 9 bis 11 als Ausbildungsstätten anerkannten Einrichtungen, im Rahmen von Lehrpraxen bzw. Lehrgruppenpraxen oder in Lehrambulatorien unter Anleitung und Aufsicht der ausbildenden Ärzte berechtigt. Sofern krankenanstaltenrechtliche Organisationsvorschriften keine dauernde Anwesenheit eines Facharztes erfordern, können Turnusärzte, die bereits über die entsprechenden Kenntnisse und Fertigkeiten verfügen, vorübergehend auch ohne Aufsicht eines für die Ausbildung verantwortlichen Facharztes tätig werden.
+(3) Die in Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt befindlichen Ärzte (Turnusärzte) sind lediglich zur unselbstständigen Ausübung der im § 2 Abs. 2 und 3 umschriebenen Tätigkeiten in den gemäß §§ 9 bis 11 als Ausbildungsstätten anerkannten Einrichtungen, im Rahmen von Lehrpraxen bzw. Lehrgruppenpraxen oder in Lehrambulatorien unter Anleitung und Aufsicht der ausbildenden Ärzte berechtigt. Sofern krankenanstaltenrechtliche Organisationsvorschriften keine dauernde Anwesenheit eines Facharztes erfordern, können Turnusärzte vorübergehend auch ohne Aufsicht eines für die Ausbildung verantwortlichen Facharztes an einer Abteilung oder sonstigen Organisationseinheit für ein Sonderfach tätig werden, sofern sie bereits
+- 1. im Rahmen des Turnus in dem betreffenden Sonderfach hinreichend ausgebildet worden sind, und
+- 2. über die für ein vorübergehendes Tätigwerden ohne Aufsicht entsprechenden Kenntnisse und Fertigkeiten verfügen,
+wobei ein gleichzeitiges Tätigwerden für mehr als eine Abteilung oder Organisationseinheit unzulässig ist.
 (4) Anderen als den in den Abs. 1 und 3 Genannten ist jede Ausübung des ärztlichen Berufes verboten.
 
 ## § 3a
@@ -162,13 +165,13 @@ zu unterziehen und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 (6) Nach Maßgabe zwischenstaatlicher Übereinkommen können sich auch Personen, die nicht die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer der übrigen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum besitzen, aber die im § 4 Abs. 2 Z 2 bis 5 und Abs. 3 Z 1 angeführten Erfordernisse erfüllen, der Ausbildung zum Arzt für Allgemeinmedizin unterziehen. Sie bedürfen hiefür keiner Bewilligung gemäß § 35.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40114434","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40120369","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-**Ausbildung zum Facharzt**
+**Ausbildung zum Facharzt und Ausbildung in einem Additivfach**
 § 8. (1) Personen, die die Erfordernisse für die unselbständige Ausübung des ärztlichen Berufes als Turnusarzt erfüllen und beabsichtigen, sich einem Teilgebiet der Medizin als Sonderfach zur selbständigen Betätigung als Facharzt zuzuwenden, haben sich
 - 1. sofern die Verordnung gemäß § 24 Abs. 1 nicht anderes bestimmt, einer mindestens sechsjährigen praktischen Ausbildung zum Facharzt (Turnus zum Facharzt) in anerkannten Ausbildungsstätten, Lehrpraxen, Lehrgruppenpraxen und Lehrambulatorien im Rahmen von Arbeitsverhältnissen sowie
 - 2. der Facharztprüfung
-zu unterziehen und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26). Die Ausbildung ist, soweit Abs. 2 nicht anderes bestimmt, in den für das jeweilige Sonderfach anerkannten Ausbildungsstätten und im Hauptfach auf einer genehmigten Ausbildungsstelle, insbesondere in Standardkrankenanstalten sowie in Schwerpunkt- oder Zentralkrankenanstalten, zu absolvieren. Darüber hinaus kann eine ergänzende spezielle Ausbildung auf einem Teilgebiet eines Sonderfaches in der Dauer von mindestens drei Jahren, die in den für das jeweilige Teilgebiet des betreffenden Sonderfaches anerkannten Ausbildungsstätten und im bezeichnungsrelevanten Teilgebiet des betreffenden Sonderfaches auf einer genehmigten Ausbildungsstelle zu erfolgen hat, absolviert werden. Bei einer ergänzenden speziellen Ausbildung auf dem Teilgebiet eines Sonderfaches handelt es sich um eine spezielle Ausbildung im Rahmen eines Sonderfaches (Additivfach).
+zu unterziehen und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26). Die Ausbildung ist, soweit Abs. 2 nicht anderes bestimmt, in den für das jeweilige Sonderfach anerkannten Ausbildungsstätten und im Hauptfach auf einer genehmigten Ausbildungsstelle, insbesondere in Standardkrankenanstalten sowie in Schwerpunkt- oder Zentralkrankenanstalten, zu absolvieren. Darüber hinaus kann eine ergänzende spezielle Ausbildung auf einem Teilgebiet eines Sonderfaches in der Dauer von mindestens drei Jahren, die in den für das jeweilige Teilgebiet des betreffenden Sonderfaches anerkannten Ausbildungsstätten und im bezeichnungsrelevanten Teilgebiet des betreffenden Sonderfaches auf einer genehmigten Ausbildungsstelle zu erfolgen hat, absolviert werden. Bei einer ergänzenden speziellen Ausbildung auf dem Teilgebiet eines Sonderfaches handelt es sich um eine spezielle Ausbildung im Rahmen eines Sonderfaches (Additivfach). Die Ausbildung in Additivfächern, die einen besonderen Bezug zur Allgemeinmedizin aufweisen, steht auch Ärzten für Allgemeinmedizin unter Anwendung des § 11 offen.
 (2) Soweit es mit der Erreichung des Ausbildungszieles vereinbar ist, kann ein Teil der Facharztausbildung, insgesamt bis zur Höchstdauer von zwölf Monaten, in anerkannten Lehrpraxen freiberuflich tätiger Fachärzte, in für die Ausbildung zum Facharzt anerkannten Lehrgruppenpraxen oder anerkannten Lehrambulatorien absolviert werden.
 (3) Die Durchführung und Organisation der Facharztprüfung obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Facharztprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 (4) Nach Maßgabe zwischenstaatlicher Übereinkommen können sich auch Personen, die nicht
@@ -679,13 +682,13 @@ aufgenommen werden.
 (9) Der „Leitende Notarzt“ ist gegenüber den am Einsatz beteiligten Ärzten und Sanitätspersonen weisungsbefugt und hat zur Kennzeichnung Schutzkleidung mit der Aufschrift „Leitender Notarzt“ zu tragen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40071971","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 41","id":"NOR40120370","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Amtsärzte, Polizeiärzte, Militärärzte**
 § 41. (1) Amtsärzte sind die bei den Sanitätsbehörden hauptberuflich tätigen Ärzte, die behördliche Aufgaben zu vollziehen haben. Als Amtsärzte gelten auch die Arbeitsinspektionsärzte gemäß § 17 Abs. 1 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27.
 (2) Polizeiärzte sind Amtsärzte, die für eine Bundespolizeidirektion, eine Sicherheitsdirektion oder das Bundesministerium für Inneres auf Grund einer vertraglichen Vereinbarung oder eines öffentlichen rechtlichen Dienstverhältnisses tätig werden.
 (3) Militärärzte sind die als Offiziere des militärmedizinischen Dienstes sowie die auf Grund eines Vertrages oder auf Grund einer Einberufung zum Präsenz- oder Ausbildungsdienst beim Bundesheer tätigen Ärzte.
-(4) Dieses Bundesgesetz ist auf Amtsärzte hinsichtlich ihrer amtsärztlichen Tätigkeit nicht anzuwenden.
+(4) Dieses Bundesgesetz ist auf Amtsärzte hinsichtlich ihrer amtsärztlichen Tätigkeit nicht anzuwenden. Dies gilt nicht für Polizeiärzte in Ausübung kurativer Tätigkeiten für die Dienstbehörde.
 (5) Übt ein Amtsarzt neben seinem amtsärztlichen Beruf eine ärztliche Tätigkeit als Arzt für Allgemeinmedizin, approbierter Arzt oder Facharzt aus, so unterliegt er hinsichtlich dieser Tätigkeit diesem Bundesgesetz.
 (6) Die Dienstbehörde ist verpflichtet, die Namen sämtlicher in ihrem Bereich tätigen Amtsärzte sowie auch jede nicht nur vorübergehende Änderung des Dienstortes von Amtsärzten der Ärztekammer mitzuteilen.
 (7) Militärärzte sind hinsichtlich der Anwendung dieses Bundesgesetzes den Amtsärzten insoweit gleichgestellt, als sie als Amtssachverständige der Militärbehörden tätig sind; Abs. 6 ist jedoch auf Militärärzte im Falle eines Einsatzes des Bundesheeres gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, nicht anzuwenden.
@@ -698,7 +701,7 @@ aufgenommen werden.
 (2) Die Tätigkeit gemäß Abs. 1 darf sich längstens über sechs Monate erstrecken. Eine Verlängerung ist nicht zulässig. Nach Beendigung einer solchen Tätigkeit kann von einer weiteren Einladung im Sinne des Abs. 1 erst nach Ablauf eines Jahres Gebrauch gemacht werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40106874","since":"2007-10-20","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 43","id":"NOR40120371","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Berufsbezeichnungen**
 § 43. (1) Ärztliche Berufsbezeichnungen dürfen - unbeschadet der besonderen Vorschriften über die Führung solcher Berufsbezeichnungen als Amtstitel - nur nach Maßgabe der nachfolgenden Bestimmungen geführt werden.
@@ -706,7 +709,7 @@ aufgenommen werden.
 (3) Jede Bezeichnung oder Titelführung im allgemeinen Verkehr, die geeignet ist, die Berechtigung zur Ausübung des ärztlichen Berufes oder einzelner Zweige dieses Berufes vorzutäuschen, ist verboten.
 (4) Der Bezeichnung der ärztlichen Berufstätigkeit dürfen neben den amtlich verliehenen Titeln nur nachstehende, der Wahrheit entsprechende Zusätze beigefügt werden:
 - 1. auf die gegenwärtige Verwendung hinweisende Zusätze,
-- 2. auf eine spezielle Ausbildung im Rahmen eines Sonderfaches hinweisende Zusätze,
+- 2. auf eine Ausbildung in einem Additivfach hinweisende Zusätze,
 - 3. von der Österreichischen Ärztekammer verliehene oder anerkannte Diplome über die erfolgreiche Absolvierung einer fachlichen Fortbildung,
 - 4. in- und ausländische Titel und Würden, sofern sie zur Verwechslung mit inländischen Amts- oder Berufstiteln geeignet sind, jedoch nur mit Bewilligung des zuständigen Bundesministers oder in der von diesem festgelegten Form.
 (5) Die Abs. 1 und 2 gelten nicht für im Ausland zur Ausübung des ärztlichen Berufes Berechtigte, die sich nur vorübergehend und nicht zum Zweck der Ausübung des ärztlichen Berufes im Inland aufhalten.
@@ -751,15 +754,15 @@ aufgenommen werden.
 § 48. Der Arzt darf die Erste Hilfe im Falle drohender Lebensgefahr nicht verweigern.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40106880","since":"2009-07-16","amended_by":"BGBl. I Nr. 62/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40120372","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Behandlung der Kranken und Betreuung der Gesunden**
-§ 49. (1) Ein Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen anerkannter Fortbildungsprogramme der Ärztekammern in den Bundesländern oder der Österreichischen Ärztekammer oder im Rahmen anerkannter ausländischer Fortbildungsprogramme fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften und der fachspezifischen Qualitätsstandards das Wohl der Kranken und den Schutz der Gesunden zu wahren.
+§ 49. (1) Ein Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen anerkannter Fortbildungsprogramme der Ärztekammern in den Bundesländern oder der Österreichischen Ärztekammer oder im Rahmen anerkannter ausländischer Fortbildungsprogramme fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften und der fachspezifischen Qualitätsstandards, insbesondere aufgrund des Gesundheitsqualitätsgesetzes (GQG), BGBl. I Nr. 179/2004, das Wohl der Kranken und den Schutz der Gesunden zu wahren.
 (2) Der Arzt hat seinen Beruf persönlich und unmittelbar, allenfalls in Zusammenarbeit mit anderen Ärzten auszuüben. Zur Mithilfe kann er sich jedoch Hilfspersonen bedienen, wenn diese nach seinen genauen Anordnungen und unter seiner ständigen Aufsicht handeln.
-(2a) Ärzte und Gruppenpraxen haben regelmäßig eine umfassende Evaluierung der Qualität durchzuführen und die jeweiligen Ergebnisse der Österreichischen Ärztekammer nach Maßgabe der technischen Ausstattung im Wege der elektronischen Datenfernübertragung zu übermitteln.
-(2b) Ergibt die Evaluierung oder Kontrolle eine unmittelbare Gefährdung der Gesundheit oder unterbleibt aus Gründen, die der Arzt oder die Gruppenpraxis zu vertreten hat, die Evaluierung gemäß Abs. 2a, so stellt dies als schwerwiegende Berufspflichtverletzung einen Kündigungsgrund im Sinne des § 343 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, dar. Gleiches gilt auch im Falle des Unterbleibens einer ersten Evaluierung bis zum Ablauf des 31. Dezember 2008.
+(2a) Ärzte und Gruppenpraxen haben regelmäßig eine umfassende Evaluierung der Qualität durchzuführen und die jeweiligen Ergebnisse der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH nach Maßgabe der technischen Ausstattung im Wege der elektronischen Datenfernübertragung zu übermitteln.
+(2b) Ergibt die Evaluierung oder Kontrolle eine unmittelbare Gefährdung der Gesundheit oder unterbleibt aus Gründen, die der Arzt oder die Gruppenpraxis zu vertreten hat, die Evaluierung gemäß Abs. 2a, so stellt dies als schwerwiegende Berufspflichtverletzung auch einen Kündigungsgrund im Sinne des § 343 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, dar, sofern die fachspezifischen Qualitätsstandards im Hinblick auf die Prozess- oder Strukturqualität betroffen sind.
 (3) Der Arzt kann im Einzelfall an Angehörige anderer Gesundheitsberufe oder in Ausbildung zu einem Gesundheitsberuf stehende Personen ärztliche Tätigkeiten übertragen, sofern diese vom Tätigkeitsbereich des entsprechenden Gesundheitsberufes umfasst sind. Er trägt die Verantwortung für die Anordnung. Die ärztliche Aufsicht entfällt, sofern die Regelungen der entsprechenden Gesundheitsberufe bei der Durchführung übertragener ärztlicher Tätigkeiten keine ärztliche Aufsicht vorsehen.
-(4) Die in Ausbildung stehenden Studenten der Medizin sind zur unselbständigen Ausübung der im Abs. 5 genannten Tätigkeiten unter Anleitung und Aufsicht der ausbildenden Ärzte berechtigt. Eine Vertretung dieser Ärzte durch Turnusärzte ist zulässig, wenn der Leiter der Abteilung, in deren Bereich die Ausbildung von Turnusärzten erfolgt, schriftlich bestätigt, daß diese Turnusärzte über die hiefür erforderlichen medizinischen Kenntnisse und Erfahrungen verfügen.
+(4) Die in Ausbildung stehenden Studenten der Medizin (Diplom- und Doktoratsstudium) sind, sofern sie vertrauenswürdig und gesundheitlich geeignet sind, zur unselbständigen Ausübung der im Abs. 5 genannten Tätigkeiten unter Anleitung und Aufsicht der ausbildenden Ärzte berechtigt. Eine Vertretung dieser Ärzte durch Turnusärzte ist zulässig, wenn der Leiter der Abteilung, in deren Bereich die Ausbildung von Turnusärzten erfolgt, schriftlich bestätigt, daß diese Turnusärzte über die hiefür erforderlichen medizinischen Kenntnisse und Erfahrungen verfügen.
 (5) Tätigkeiten im Sinne des Abs. 4 sind:
 - 1. Erhebung der Anamnese,
 - 2. einfache physikalische Krankenuntersuchung einschließlich Blutdruckmessung,
@@ -833,25 +836,98 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 (3) Ordinations- und Apparategemeinschaften dürfen unbeschadet von Abs. 2 darüber hinaus auch zwischen den im Abs. 1 genannten Ärzten und einer Gruppenpraxis in der Rechtsform einer offenen Gesellschaft begründet werden.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40080322","since":"2007-01-01","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 52a","id":"NOR40120373","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-**Gruppenpraxen**
-§ 52a. (1) Die Zusammenarbeit von Ärzten kann weiters auch als selbstständig berufsbefugte (§ 3 Abs. 1) Gruppenpraxis erfolgen. Eine Gruppenpraxis kann auch mit einem Angehörigen des zahnärztlichen Berufs oder Dentistenberufs errichtet werden; in diesem Fall richtet sich die Frage der Berufsberechtigung auch nach dem Zahnärztegesetz.
-(2) Die Berufsbefugnis einer Gruppenpraxis ergibt sich aus der Berufsbefugnis der an der Gruppenpraxis als persönlich haftende Gesellschafter beteiligten Ärzte, Zahnärzte und Dentisten. Unter den Gesellschaftern mit gleicher Fachrichtung ist die freie Arztwahl des Patienten zu gewährleisten.
-(3) Die Zusammenarbeit als Gruppenpraxis hat in der Rechtsform einer offenen Gesellschaft im Sinne des § 105 des Bundesgesetzes über besondere zivilrechtliche Vorschriften für Unternehmen (Unternehmensgesetzbuch - UGB), BGBl. I Nr. 120/2005, zu erfolgen.
-(4) Der Gruppenpraxis dürfen nur zur selbstständigen Berufsausübung berechtigte Ärzte, Zahnärzte und Dentisten als persönlich haftende Gesellschafter angehören. Andere Personen dürfen der Gruppenpraxis nicht als Gesellschafter angehören und daher am Umsatz oder Gewinn nicht beteiligt sein.
-(5) Jeder Gesellschafter ist allein zur Geschäftsführung und Vertretung befugt. Die vorübergehende Einstellung oder Untersagung der Berufsausübung bis zur Dauer von sechs Monaten hindert Ärzte nicht an der Zugehörigkeit zur Gesellschaft, wohl aber an der Vertretung und an der Geschäftsführung.
-(6) Über Fragen der Ausübung eines bestimmten Berufes (Abs. 2) entscheiden ausschließlich die entsprechend berufsbefugten Gesellschafter. Gegen den Willen jener Gesellschafter, die über die den Gegenstand einer Entscheidung überwiegend betreffende Berufsberechtigung verfügen, darf keine Entscheidung getroffen werden. Alle Gesellschafter müssen ihre Rechte in eigenem Namen und für eigene Rechnung innehaben. Die treuhändige Übertragung und Ausübung von Gesellschaftsrechten ist unzulässig. Die selbstständige Ausübung des ärztlichen Berufes darf nicht an eine Weisung oder Zustimmung der Gesellschafter (Gesellschafterversammlung) gebunden werden.
-(7) Die Tätigkeit der Gesellschaft muss auf die Ausübung des ärztlichen, zahnärztlichen oder Dentistenberufes einschließlich der erforderlichen Hilfstätigkeiten und die Verwaltung des Gesellschaftervermögens beschränkt sein.
-(8) Eine Gruppenpraxis kann nur einen Berufssitz im Bundesgebiet haben. Jeder Sitz einer Gruppenpraxis ist auch gleichzeitig Berufssitz der an ihr beteiligten Ärzte.
-(9) In der Firma der Gruppenpraxis sind jedenfalls der Name eines Gesellschafters und die in der Gruppenpraxis vertretenen Fachrichtungen anzuführen.
-(10) Soweit in diesem Bundesgesetz auf Ärzte bzw. Ärzte für Allgemeinmedizin, approbierte Ärzte bzw. Fachärzte abgestellt wird, sind die jeweiligen Bestimmungen auf Gruppenpraxen gegebenenfalls sinngemäß anzuwenden.
+**Zusammenarbeit im Rahmen von Gruppenpraxen**
+§ 52a. (1) Die Zusammenarbeit von Ärzten, insbesondere zum Zweck der ambulanten öffentlichen Gesundheitsversorgung, kann weiters auch als selbstständig berufsbefugte Gruppenpraxis in der Rechtsform einer
+- 1. offenen Gesellschaft im Sinne des § 105 des Unternehmensgesetzbuches (UGB), BGBl. I Nr. 120/2005, oder
+- 2. Gesellschaft mit beschränkter Haftung (GmbH) im Sinne des GmbH-Gesetzes (GmbHG), RGBl. Nr. 58/1906,
+erfolgen.
+(2) In der Firma der Gruppenpraxis sind jedenfalls der Name eines Gesellschafters und die in der Gruppenpraxis durch die Gesellschafter vertretenen Fachrichtungen anzuführen. Gesellschafter von Gruppenpraxen sind ausschließlich Mitglieder der Ärztekammern in den Bundesländern
+(3) Eine Gruppenpraxis darf keine Organisationsdichte und struktur einer Krankenanstalt in der Betriebsform eines selbständigen Ambulatoriums gemäß § 2 Abs. 1 Z 5 KAKuG aufweisen. In diesem Sinne gelten folgende Rahmenbedingungen:
+- 1. Der Gruppenpraxis dürfen als Gesellschafter nur zur selbstständigen Berufsausübung berechtigte Ärzte angehören.
+- 2. Andere natürliche Personen und juristische Personen dürfen der Gruppenpraxis nicht als Gesellschafter angehören und daher nicht am Umsatz oder Gewinn beteiligt werden.
+- 3. Die Übertragung und Ausübung von übertragenen Gesellschaftsrechten ist unzulässig.
+- 4. Die Berufsbefugnis der Gruppenpraxis ergibt sich aus der Berufsberechtigung der an der Gruppenpraxis als Gesellschafter beteiligten Ärzte.
+- 5. Die Tätigkeit der Gruppenpraxis muss auf die
+  - a) Ausübung von Tätigkeiten im Rahmen der Berufsbefugnis der Gruppenpraxis einschließlich Hilfstätigkeiten und mit der Berufsbefugnis der Gruppenpraxis im direkten Zusammenhang stehende Tätigkeiten von Angehörigen anderer Gesundheitsberufe sowie
+  - b) Verwaltung des Gesellschaftsvermögens
+beschränkt werden.
+- 6. Jeder Gesellschafter ist maßgeblich zur persönlichen Berufsausübung in der Gesellschaft verpflichtet.
+- 7. Unzulässig sind
+  - a) die Anstellung von Gesellschaftern und anderen Ärzten sowie
+  - b) das Eingehen sonstiger zivil- oder arbeitsrechtlicher Beziehungen der Gesellschaft oder der Gesellschafter zu anderen Ärzten oder Gesellschaften, insbesondere durch den Abschluss von freien Dienstverträgen, Werkverträgen und Leiharbeitsverhältnissen, zum Zweck der Erbringung ärztlicher Leistungen in der Gruppenpraxis, die über das Ausmaß einer vorübergehenden Vertretung, insbesondere aufgrund von Fortbildung, Krankheit und Urlaub, hinausgeht.
+- 8. Eine Anstellung von Angehörigen anderer Gesundheitsberufe ist nur in einem Ausmaß zulässig, das keine Regelung in einer Anstaltsordnung erfordert. Wenn das Verhältnis zwischen den Gesellschaftern und den Vollzeitäquivalenten der angestellten Angehörigen anderer Gesundheitsberufe, ausgenommen Ordinationsgehilfen, die Verhältniszahl 1:5 übersteigt oder wenn die Zahl der angestellten Angehörigen anderer Gesundheitsberufe, ausgenommen Ordinationsgehilfen, die Zahl 30 übersteigt, wird das Vorliegen eines selbständigen Ambulatoriums vermutet. Bei Sonderfächern mit hohem Technisierungsgrad wie Medizinische und Chemische Labordiagnostik, Physikalische Medizin und Allgemeine Rehabilitation sowie Radiologie tritt auch bei Übersteigen der genannten Zahlen die Vermutung des Vorliegens eines selbständigen Ambulatoriums solange nicht ein, als die ärztliche Verantwortung für die ärztliche Leistung für einen bestimmten Behandlungsfall bei einem bestimmten Gesellschafter liegt.
+- 9. Die Berufsausübung der Gesellschafter darf nicht an eine Weisung oder Zustimmung der Gesellschafter (Gesellschafterversammlung) gebunden werden.
+- 10. Über Fragen der Berufsausübung entscheiden ausschließlich die entsprechend berufsberechtigten Gesellschafter. Gegen den Willen jener Gesellschafter, die über die den Gegenstand einer Entscheidung überwiegend betroffene Berufsberechtigung verfügen, darf keine Entscheidung getroffen werden.
+- 11. Für die Patienten ist die freie Arztwahl unter den Gesellschaftern derselben Fachrichtung zu gewährleisten.
+(4) Eine Gruppenpraxis darf im Bundesgebiet nur einen Berufssitz haben, der zugleich Berufssitz der an ihr beteiligten Ärzte ist. Darüber hinaus darf eine Gruppenpraxis in Form einer Vertragsgruppenpraxis unter nachfolgenden Voraussetzungen mehrere in die Ärzteliste einzutragende Standorte im Bundesgebiet haben:
+- 1. Die Anzahl der Standorte darf die Anzahl der an der Gruppenpraxis beteiligten Gesellschafter nicht überschreiten.
+- 2. Einer der Standorte muss zum Berufssitz der Gruppenpraxis erklärt werden.
+- 3. Jeder Gesellschafter darf zwar unbeschadet des § 45 Abs. 3 an sämtlichen Standorten der Gruppenpraxis seinen Beruf ausüben, in diesem Fall jedoch keinen sonstigen Berufssitz haben.
+- 4. Es kann eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden.
+(5) Im Gesellschaftsvertrag ist zu bestimmen, ob und welche Gesellschafter zur Geschäftsführung und Vertretung berechtigt sind. Zum Abschluss von Behandlungsverträgen für die Gesellschaft ist jeder Gesellschafter berechtigt. Die vorübergehende Einstellung oder Untersagung der Berufsausübung bis zur Dauer von sechs Monaten hindert Ärzte nicht an der Zugehörigkeit zur Gesellschaft, wohl aber an der Vertretung und an der Geschäftsführung.
+(6) Jeder Gesellschafter ist, insbesondere durch eine entsprechende Gestaltung des Gesellschaftsvertrags, zur Einhaltung der Bestimmungen dieses Bundesgesetzes, insbesondere der Anmeldungspflicht nach § 29 Abs. 1 Z 7 einschließlich der Vorlage des Gesellschaftsvertrages und gegebenenfalls des Bescheids über die Zulassung als Gruppenpraxis gemäß § 52c verpflichtet. Jeder Gesellschafter ist für die Erfüllung seiner Berufs- und Standespflicht persönlich verantwortlich, diese Verantwortung kann weder durch den Gesellschaftsvertrag noch durch Beschlüsse der Gesellschafter oder Geschäftsführungsmaßnahmen eingeschränkt oder aufgehoben werden.
+(7) Soweit in diesem Bundesgesetz auf Ärzte, Ärzte für Allgemeinmedizin, approbierte Ärzte oder Fachärzte abgestellt wird, sind die jeweiligen Bestimmungen auf Gruppenpraxen gegebenenfalls anzuwenden.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40022869","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 52b","id":"NOR40120374","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-§ 52b. (1) Jeder einer Gruppenpraxis angehörende persönlich haftende Gesellschafter hat, insbesondere durch eine entsprechende Gestaltung des Gesellschaftsvertrages, für die Einhaltung der Bestimmungen dieses Bundesgesetzes, insbesondere der Anmeldungspflicht nach § 29 Abs. 1 Z 7 zu sorgen.
-(2) Er ist für die Erfüllung seiner Berufs- und Standespflicht persönlich verantwortlich, diese Verantwortung kann weder durch den Gesellschaftsvertrag noch durch Beschlüsse der Gesellschafter oder Geschäftsführungsmaßnahmen eingeschränkt oder aufgehoben werden.
+**Gründung von Gruppenpraxen**
+§ 52b. (1) Die Gründung einer Gruppenpraxis setzt die
+- 1. Eintragung in das Firmenbuch,
+- 2. Zulassung durch den Landeshauptmann gemäß § 52c, sofern nicht
+  - a) jeder Gesellschafter bereits einen Einzelvertrag mit der örtlich zuständigen Gebietskrankenkasse hat oder die zu gründende Gruppenpraxis bereits im Stellenplan vorgesehen ist und die Voraussetzungen des Abs. 2 einschließlich der nachweislichen Befassung der Landesgesundheitsplattform im Rahmen eines Ausschusses vorliegen oder
+  - b) die Gruppenpraxis ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen zu erbringen beabsichtigt, sowie
+- 3. Eintragung in die Ärzteliste
+voraus.
+(2) Die Gründung einer Gruppenpraxis gemäß Abs. 1 Z 2 lit. a hat nach Maßgabe des jeweiligen Regionalen Strukturplans Gesundheit (RSG) zu erfolgen und bedarf einer schriftlichen Anzeige an den zuständigen Landeshauptmann über eine wechselseitige schriftliche Zusage zwischen der Gesellschaft oder Vorgesellschaft und der örtlich zuständigen Gebietskrankenkasse über einen unter Bedachtnahme auf den jeweiligen RSG abzuschließenden Gruppenpraxis-Einzelvertrag (§ 342a ASVG in Verbindung mit § 342 ASVG) hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten). Mit der Anzeige hat der Landeshauptmann unverzüglich die jeweilige Landesgesundheitsplattform im Rahmen eines Ausschusses zu befassen. Die Gründung einer Gruppenpraxis, die im Stellenplan bereits vorgesehen ist, deren Gesellschafter aber nicht bereits über einen Einzelvertrag mit der örtlich zuständigen Gebietskrankenkasse verfügen (Abs. 1 Z 2 lit. a zweiter Satzteil), ist überdies der gesetzlichen Interessenvertretung privater Krankenanstalten des betreffenden Bundeslandes anzuzeigen.
+(3) Die Gruppenpraxis darf ihre ärztliche Tätigkeit nur nach Eintragung in die Ärzteliste, die gegebenenfalls erst nach Zulassung gemäß § 52c oder Befassung der Landesgesundheitsplattform im Rahmen eines Ausschusses gemäß Abs. 2 letzter Satz erfolgen darf, aufnehmen.
+(4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der Patient vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 52c zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
+
+## § 52c
+<!-- {"label":"§ 52c","id":"NOR40120385","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
+§ 52c. (1) Der Landeshauptmann hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 52b beabsichtigt, unter Wahrung der Zielsetzung
+- 1. der Aufrechterhaltung einer qualitativ hochwertigen, ausgewogenen und allgemein zugänglichen ambulanten Gesundheitsversorgung und
+- 2. des finanziellen Gleichgewichts des Systems der sozialen Sicherheit
+diese als Gruppenpraxis zur Leistungserbringung im Rahmen der ambulanten öffentlichen Gesundheitsversorgung bei Vorliegen der Voraussetzungen des Abs. 2 mit Bescheid zuzulassen. Dabei ist im Rahmen des Antrags durch Auflagen der Versorgungsauftrag der Gruppenpraxis hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten) zu bestimmen.
+(2) Eine Gesellschaft oder Vorgesellschaft ist als Gruppenpraxis zuzulassen, wenn unter Berücksichtigung der Ergebnisse der Planungen des jeweiligen RSG hinsichtlich
+- 1. der örtlichen Verhältnisse (regionale rurale oder urbane Bevölkerungsstruktur und Besiedlungsdichte) und der für die ambulante öffentliche Gesundheitsversorgung bedeutsamen Verkehrsverbindungen,
+- 2. des Inanspruchnahmeverhaltens und der Auslastung von bestehenden Leistungsanbietern, die sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen, durch Patienten,
+- 3. der durchschnittlichen Belastung bestehender Leistungsanbieter gemäß Z 2 sowie
+- 4. der Entwicklungstendenzen in der Medizin
+eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden kann.
+(3) Der Landeshauptmann hat im Rahmen des Zulassungsverfahrens
+- 1. ein Gutachten der Gesundheit Österreich GmbH oder eines vergleichbaren Planungsinstituts einzuholen sowie
+- 2. eine begründete Stellungnahme der jeweiligen Landesgesundheitsplattform über das Vorliegen der Kriterien gemäß Abs. 2 zu Grunde zu legen.
+(4) Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde gemäß Art. 131 Abs. 2 B-VG haben auch
+- 1. die betroffenen Sozialversicherungsträger,
+- 2. die örtlich zuständige Landesärztekammer sowie
+- 3. die gesetzliche Interessenvertretung privater Krankenanstalten.
+(5) Gegen Bescheide gemäß Abs. 1, 6 und 7 ist eine Berufung unzulässig.
+(6) Wesentliche Änderungen des Leistungsangebots (Abs. 1) bedürfen der Zulassung durch den Landeshauptmann unter Anwendung der Abs. 1 bis 5.
+(7) Der Landeshauptmann hat unter größtmöglicher Schonung wohl erworbener Rechte Bescheide zurückzunehmen oder abzuändern, wenn sich
+- 1. die für die Zulassung maßgeblichen Umstände geändert haben oder
+- 2. nachträglich hervorkommt, dass eine erforderliche Voraussetzung schon ursprünglich nicht bestanden hat oder
+- 3. die Auflagen des Zulassungsbescheids nach erfolglosem Verstreichen einer zur Einhaltung der Auflagen gesetzten Frist nicht eingehalten werden.
+Die Nichteinhaltung von Auflagen gemäß Z 3 stellt eine Berufspflichtverletzung gemäß § 49 Abs. 1 dar.
+(8) Der Landeshauptmann hat der Österreichischen Ärztekammer die Zurücknahme eines Bescheids gemäß Abs. 7 unverzüglich mitzuteilen. Die Österreichische Ärztekammer hat umgehend die Streichung der Gruppenpraxis aus der Ärzteliste durchzuführen.
+
+## § 52d
+<!-- {"label":"§ 52d","id":"NOR40120386","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Berufshaftpflichtversicherung**
+§ 52d. (1) Eine freiberufliche ärztliche Tätigkeit darf erst nach Abschluss und Nachweis einer Berufshaftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer aufgenommen werden.
+(2) Die Mindestversicherungssumme hat für jeden Versicherungsfall zur Deckung der aus der ärztlichen Berufsausübung entstehenden Schadenersatzansprüche 2 000 000 Euro zu betragen. Eine Haftungshöchstgrenze darf pro einjähriger Versicherungsperiode bei einer Gruppenpraxis in der Rechtsform einer Gesellschaft mit beschränkter Haftung das Fünffache der Mindestversicherungssumme, bei sonstiger freiberuflicher ärztlicher Tätigkeit das Dreifache der Mindestversicherungssumme nicht unterschreiten. Bei der Festlegung der Versicherungsbedingungen sind die fachspezifischen Prämien zu berücksichtigen.
+(3) Bei einer Gruppenpraxis in Rechtsform einer Gesellschaft mit beschränkter Haftung hat die Versicherung auch Schadenersatzansprüche zu decken, die gegen einen Arzt auf Grund seiner Gesellschafterstellung bestehen. Besteht die Berufshaftpflichtversicherung nicht oder nicht im vorgeschriebenen Umfang, so haften neben der Gruppenpraxis in Rechtsform einer Gesellschaft mit beschränkter Haftung auch die Gesellschafter unabhängig davon, ob ihnen ein Verschulden vorzuwerfen ist, persönlich in Höhe des fehlenden Versicherungsschutzes.
+(4) Die Versicherung ist während der gesamten Dauer der ärztlichen Berufsausübung aufrecht zu erhalten. Der Österreichischen Ärztekammer ist
+- 1. im Zuge der Eintragung in die Ärzteliste der Abschluss sowie
+- 2. jederzeit auf Verlangen das Bestehen
+eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind verpflichtet, der Österreichischen Ärztekammer unaufgefordert und umgehend den Abschluss des Versicherungsvertrags sowie jeden Umstand, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, zu melden. Die Versicherer sind verpflichtet, auf Verlangen der Österreichischen Ärztekammer über solche Umstände Auskunft zu erteilen.
+(5) Der Ausschluss oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig. Die Versicherer sind verpflichtet, der Österreichischen Ärztekammer unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen über solche Umstände Auskunft zu erteilen.
+(6) Der geschädigte Dritte kann den ihm zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrages auch gegen den Versicherer geltend machen. Der Versicherer und der ersatzpflichtige Versicherte haften als Gesamtschuldner.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40022870","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
@@ -917,7 +993,7 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 (2) Für den Fall des Bestehens einer Haftpflichtversicherung begründet die Mitwirkung des ersatzpflichtigen Versicherungsnehmers an der objektiven Sachverhaltsfeststellung keine Obliegenheitsverletzung, die zur Leistungsfreiheit des Versicherers führt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40114443","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 59","id":"NOR40120390","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Erlöschen und Ruhen der Berechtigung zur Berufsausübung, Streichung aus der Ärzteliste**
 § 59. (1) Die Berechtigung zur Ausübung des ärztlichen Berufes erlischt:
@@ -927,7 +1003,7 @@ berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht a
 - 4. auf Grund eines Disziplinarerkenntnisses, mit dem die Berufsausübung befristet untersagt worden ist,
 - 5. auf Grund eines Disziplinarerkenntnisses, mit dem die Streichung aus der Ärzteliste ausgesprochen worden ist, oder
 - 6. auf Grund eines Verzichtes auf die Berufsausübung.
-(2) Die Gründe für das Erlöschen der Berechtigung nach Abs. 1 sind auch von Amts wegen wahrzunehmen. Die Mitwirkungspflicht der Partei in Verfahren betreffend das Erlöschen der Berufsberechtigung bezieht sich insbesondere auf die Befolgung von Anordnungen hinsichtlich fachlicher Begutachtungen der gesundheitlichen Eignung.
+(2) Die Gründe für das Erlöschen der Berechtigung nach Abs. 1 sind auch von Amts wegen wahrzunehmen. Die Mitwirkungspflicht der Partei in Verfahren betreffend das Erlöschen der Berufsberechtigung bezieht sich insbesondere auf die Befolgung von Anordnungen hinsichtlich fachlicher Begutachtungen der gesundheitlichen Eignung. Der Präsident der Österreichischen Ärztekammer kann bei einer Beeinträchtigung der gesundheitlichen Eignung oder Vertrauenswürdigkeit zum Zweck der Sicherstellung der Erfüllung der Berufspflichten mit Bescheid Auflagen, Bedingungen oder Befristungen vorschreiben. Werden die vorgeschriebenen Auflagen, Bedingungen oder Befristungen ungerechtfertigt nicht erfüllt, so führt dies zum Wegfall der gesundheitlichen Eignung oder Vertrauenswürdigkeit.
 (3) In den Fällen des Abs. 1 Z 1, 2 und 5 sowie im Fall des Abs. 1 Z 4, wenn die Berufsausübung für eine Frist von mehr als drei Monaten untersagt worden ist, hat der Präsident der Österreichischen Ärztekammer die Streichung aus der Ärzteliste durchzuführen und mit Bescheid festzustellen, dass eine Berechtigung zur Ausübung des ärztlichen Berufes nicht besteht. In den Fällen des Abs. 1 Z 3 und 6 hat der Präsident der Österreichischen Ärztekammer die Streichung aus der Ärzteliste durchzuführen und den Arzt von der Streichung zu verständigen. Wird der ursprünglich bestandene Mangel einer für die ärztliche Berufsausübung erforderlichen Voraussetzung nachträglich offenbar, so hat der Präsident der Österreichischen Ärztekammer mit Bescheid festzustellen, dass eine Berechtigung zur Ausübung des ärztlichen Berufes nicht bestanden hat.
 (4) Sofern Verfahren gemäß Abs. 3 die Erfordernisse des Abs. 1 Z 1 und 2 betreffen, ist bei Ärzten für Allgemeinmedizin, approbierten Ärzten sowie Fachärzten, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausüben, auch die vorgesetzte Dienststelle zu hören.
 (5) Wer die Berechtigung zur Ausübung des ärztlichen Berufes nicht mehr besitzt, kann, sobald er die Erfordernisse gemäß § 4 neuerlich nachzuweisen in der Lage ist, die Wiederaufnahme der Berufsausübung unter Einhaltung des § 27 anmelden.
@@ -1400,12 +1476,15 @@ vorzulegen. Zur Unterstützung im Zusammenhang mit der Einhebung der Kammerumlag
 Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstgrenzen der zulässigen Ausgaben, wobei für jeden Monat ein Zwölftel dieser Ausgabenansätze als Grundlage dient. Die zur Erfüllung von Verpflichtungen erforderlichen Ausgaben sind jedoch nach Maßgabe ihrer Fälligkeit zu leisten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40071999","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 91","id":"NOR40120376","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 § 91. (1) Zur Bestreitung des Sachaufwandes, des Aufwandes für die Organe, des Personalaufwandes und der anderen finanziellen Erfordernisse für die Durchführung der den Ärztekammern übertragenen Aufgaben (§ 84), ausgenommen für den Wohlfahrtsfonds, sowie zur Erfüllung der gegenüber der Österreichischen Ärztekammer bestehenden Umlageverpflichtung heben die Ärztekammern von sämtlichen Kammerangehörigen die Kammerumlage ein.
 (2) Die Kurienversammlung kann zur Bestreitung der finanziellen Erfordernisse für kurienspezifische Maßnahmen eine Kurienumlage von den Kurienmitgliedern einheben.
-(3) Die Umlagen sind unter Bedachtnahme auf die wirtschaftliche Leistungsfähigkeit und unter Berücksichtigung der Art der Berufsausübung der Kammerangehörigen festzusetzen. Die Höchstgrenze der Kammerumlage beträgt 3 vH der Einnahmen aus ärztlicher Tätigkeit. Die Umlagenordnung kann einen Mindestsatz für die Kammerumlage vorsehen.
-(4) Die Umlagenordnung hat nähere Bestimmungen, insbesondere über die Festsetzung und Entrichtung der Kammerumlage und der monatlichen oder vierteljährlichen Vorauszahlungen sowie über die Einbehalte der Kammerumlage und Vorauszahlungen vom Kassenhonorar durch die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten bei Vertragsärzten, vorzusehen. Die Umlagenordnung kann vorsehen, daß Kammerangehörige, die den ärztlichen Beruf nicht ausschließlich in einem Dienstverhältnis ausüben, verpflichtet sind, alljährlich bis zu einem in der Umlagenordnung zu bestimmenden Zeitpunkt schriftlich alle für die Errechnung der Kammerumlage erforderlichen Angaben zu machen und auf Verlangen die geforderten Nachweise über die Richtigkeit dieser Erklärung vorzulegen; wenn dieser Verpflichtung nicht rechtzeitig und vollständig entsprochen wird, erfolgt die Vorschreibung auf Grund einer Schätzung; diese ist unter Berücksichtigung aller für die Errechnung der Kammerumlage bedeutsamen Umstände vorzunehmen. Für diesen Fall kann die Umlagenordnung die Zahlung eines einmaligen Säumniszuschlages, der 10 vH der festzusetzenden Kammerumlage nicht übersteigen darf und bei dessen Festsetzung alle bedeutsamen Umstände, insbesondere die wirtschaftliche Leistungsfähigkeit des Kammerangehörigen, zu berücksichtigen sind, vorsehen.
+(3) Die Umlagen sind unter Bedachtnahme auf die
+- 1. wirtschaftliche Leistungsfähigkeit anhand der Einnahmen (Umsätze) und/oder Einkünfte sowie
+- 2. Art der Berufsausübung
+der Kammerangehörigen festzusetzen, wobei die Höhe der Umlagen betragsmäßig oder in Relation zu einer Bemessungsgrundlage festgesetzt werden kann. Bei Beteiligung eines Kammerangehörigen an einer Gruppenpraxis kann bei der Bemessungsgrundlage ein dem Geschäftsanteil an der Gruppenpraxis entsprechender Anteil am Umsatz (Umsatzanteil) oder ein entsprechender Anteil am Bilanzgewinn – unabhängig von dessen Ausschüttung – berücksichtigt werden. Die Höchstgrenze der Kammerumlage beträgt 3 vH der Einnahmen (Einkünfte) aus ärztlicher Tätigkeit einschließlich der Umsatzanteile an Gruppenpraxen. Die Umlagenordnung kann einen Mindestsatz für die Kammerumlage vorsehen. Näheres ist in der Umlagenordnung zu regeln. Für den Fall einer verspäteten Entrichtung der Kammerumlage durch Kammerangehörige kann die Umlagenordnung die Vorschreibung von angemessenen Mahnspesen vorsehen.
+(4) Die Umlagenordnung hat nähere Bestimmungen, insbesondere über die Festsetzung und Entrichtung der Kammerumlage und der monatlichen oder vierteljährlichen Vorauszahlungen sowie über die Einbehalte der Kammerumlage und Vorauszahlungen vom Kassenhonorar durch die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten bei Vertragsärzten, vorzusehen. Die Umlagenordnung kann vorsehen, daß Kammerangehörige verpflichtet sind, alljährlich bis zu einem in der Umlagenordnung zu bestimmenden Zeitpunkt schriftlich alle für die Errechnung der Kammerumlage erforderlichen Angaben zu machen und auf Verlangen die geforderten Nachweise über die Richtigkeit dieser Erklärung vorzulegen; wenn dieser Verpflichtung nicht rechtzeitig und vollständig entsprochen wird, erfolgt die Vorschreibung auf Grund einer Schätzung; diese ist unter Berücksichtigung aller für die Errechnung der Kammerumlage bedeutsamen Umstände vorzunehmen. Für diesen Fall kann die Umlagenordnung die Zahlung eines einmaligen Säumniszuschlages, der 10 vH der festzusetzenden Kammerumlage nicht übersteigen darf und bei dessen Festsetzung alle bedeutsamen Umstände, insbesondere die wirtschaftliche Leistungsfähigkeit des Kammerangehörigen, zu berücksichtigen sind, vorsehen.
 (5) Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeanstalten haben die Kammerumlagen, die in der jeweiligen Umlagenordnung als Eurobeträge oder Prozentsätze ausgewiesen sind, bei den Honorarabrechnungen einzubehalten und sie längstens bis zum 15. Tag nach Fälligkeit der Honorarzahlung an die zuständige Ärztekammer abzuführen, sofern dies in der Umlagenordnung vorgesehen ist. Sie haben den Ärztekammern über deren Verlangen zur Überprüfung der Berechnung der Kammerumlagen im Einzelfall das arztbezogene Kassenhonorar, die arztbezogenen Fallzahlen sowie eine Aufschlüsselung des Bruttoumsatzes eines Arztes nach den jeweiligen Einzelleistungen zu übermitteln. Eine Übermittlung dieser Daten durch die Ärztekammer ist unzulässig.
 (6) Die Kammerumlagen sind bei Kammerangehörigen, die den ärztlichen Beruf ausschließlich im Dienstverhältnis ausüben, vom Dienstgeber einzubehalten und spätestens bis zum 15. Tag nach Ablauf des Kalendermonates an die zuständige Ärztekammer abzuführen. Über Verlangen der Ärztekammer sind vom Dienstgeber die zur Feststellung der Bemessungsgrundlage der Kammerumlage erforderlichen Daten zu übermitteln. Eine Weitergabe dieser Daten durch die Ärztekammer an Dritte ist unzulässig.
 (7) Erste Instanz für das Verfahren über die Kammerumlage gemäß Abs. 1 ist der Präsident. Gegen Beschlüsse des Präsidenten steht den Betroffenen das Recht der Beschwerde an den Vorstand zu.
@@ -1596,11 +1675,15 @@ Gruppenkrankenversicherungen, die die Voraussetzungen des § 5 des Gewerblichen 
 (3) Die Finanzierung der Versorgungsleistungen ist nach dem Umlageverfahren, dem Kapitaldeckungsverfahren, dem Anwartschaftsdeckungsverfahren oder nach anderen anerkannten versicherungsmathematischen Verfahren auszurichten.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40072013","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 109","id":"NOR40120377","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 § 109. (1) Die Kammerangehörigen sind nach Maßgabe der folgenden Bestimmungen verpflichtet, Beiträge zum Wohlfahrtsfonds jener Ärztekammer zu leisten, in deren Bereich sie zuerst den ärztlichen oder zahnärztlichen Beruf aufgenommen haben, solange diese Tätigkeit aufrecht ist. Übt ein Kammerangehöriger seinen Beruf im Bereich mehrerer Ärztekammern aus, so bleibt er Mitglied im Wohlfahrtsfonds jener Ärztekammer, in deren Bereich er zuerst die Berufstätigkeit aufgenommen hat, solange diese Tätigkeit in dem betreffenden Bundesland aufrecht ist. Eine Unterbrechung dieser Tätigkeit für weniger als sechs Monate sowie eine ärztliche Tätigkeit im Bereich einer anderen Ärztekammer oder im Ausland auf Grund dienstrechtlicher Vorschriften (§ 68 Abs. 4 letzter Satz) gilt diesbezüglich als ununterbrochene Berufsausübung. Nimmt er seine ärztliche Tätigkeit gleichzeitig im Bereich mehrerer Ärztekammern auf, so obliegt ihm die Wahl, zu welchem Wohlfahrtsfonds er seine Beiträge leistet.
-(2) Bei der Festsetzung der Höhe der für den Wohlfahrtsfonds bestimmten Beiträge ist auf die wirtschaftliche Leistungsfähigkeit sowie auf die Art der Berufsausübung der beitragspflichtigen Kammerangehörigen Bedacht zu nehmen. Die Höhe der Beiträge kann betragsmäßig oder in Relation zu einer Bemessungsgrundlage festgesetzt werden. Als Bemessungsgrundlage können die Einnahmen, die Einkünfte oder beides herangezogen werden. Näheres ist in der Beitragsordnung zu regeln.
-(3) Die Höhe der Beiträge zum Wohlfahrtsfonds darf 18 vH der jährlichen Einnahmen aus ärztlicher oder zahnärztlicher Tätigkeit nicht übersteigen.
+(2) Bei der Festsetzung der Höhe der für den Wohlfahrtsfonds bestimmten Beiträge ist auf die
+- 1. Leistungsansprüche,
+- 2. wirtschaftliche Leistungsfähigkeit anhand der Einnahmen (Umsätze) und/oder Einkünfte sowie
+- 3. Art der Berufsausübung
+der beitragspflichtigen Kammerangehörigen Bedacht zu nehmen. Die Höhe der Beiträge kann betragsmäßig oder in Relation zu einer Bemessungsgrundlage festgesetzt werden. Bei Beteiligung eines Arztes oder Zahnarztes an einer Gruppenpraxis kann bei der Bemessungsgrundlage ein dem Geschäftsanteil an der Gruppenpraxis entsprechender Anteil am Umsatz (Umsatzanteil) oder ein entsprechender Anteil am Bilanzgewinn – unabhängig von dessen Ausschüttung – berücksichtigt werden. Näheres ist in der Beitragsordnung zu regeln. Für den Fall einer verspäteten Entrichtung der Beiträge durch Kammerangehörige kann die Beitragsordnung die Vorschreibung von angemessenen Mahnspesen vorsehen.
+(3) Die Höhe der Beiträge zum Wohlfahrtsfonds darf 18 vH der jährlichen Einnahmen aus ärztlicher und/oder zahnärztlicher Tätigkeit einschließlich der Umsatzanteile an Gruppenpraxen nicht übersteigen.
 (4) Die Satzung kann vorsehen, daß ein Kammerangehöriger durch Übernahme der Verpflichtung zur Leistung von höheren als in der Beitragsordnung oder im Abs. 3 vorgesehenen Beiträgen den Anspruch auf entsprechend höhere Leistungen erwerben kann.
 (5) Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben die Wohlfahrtsfondsbeiträge, die in der jeweiligen Beitragsordnung als Eurobeträge oder Prozentsätze ausgewiesen sind, bei den Honorarabrechnungen einzubehalten und sie personenbezogen längstens bis zum 15. Tag nach Fälligkeit der Honorarzahlung an die zuständige Ärztekammer abzuführen, sofern dies in der Beitragsordnung vorgesehen ist. Die Beitragsordnung hat nähere Bestimmungen, insbesondere über die Festsetzung und Entrichtung der Wohlfahrtsfondsbeiträge und der monatlichen oder vierteljährlichen Vorauszahlungen sowie über die Einbehalte der Wohlfahrtsfondsbeiträge und Vorauszahlungen vom Kassenhonorar durch die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeeinrichtungen bei Vertragsärzten oder Vertragszahnärzten, vorzusehen. Die gesetzlichen Sozialversicherungsträger und Krankenfürsorgeeinrichtungen haben den Ärztekammern über deren Verlangen zur Überprüfung der Berechnung der Wohlfahrtsfondsbeiträge im Einzelfall das arzt- oder zahnarztbezogene Kassenhonorar, die arzt- oder zahnarztbezogenen Fallzahlen sowie eine Aufschlüsselung des Bruttoumsatzes eines Arztes oder Zahnarztes nach den jeweiligen Einzelleistungen zu übermitteln. Eine Übermittlung dieser Daten durch die Ärztekammern an Dritte ist unzulässig. Die Beitragsordnung kann nähere Bestimmungen vorsehen, dass die Kammerangehörigen verpflichtet sind, alljährlich bis zu einem in der Beitragsordnung zu bestimmenden Zeitpunkt schriftlich alle für die Errechnung der Beiträge zum Wohlfahrtsfonds erforderlichen Angaben zu machen und auf Verlangen die geforderten Nachweise über die Richtigkeit dieser Erklärung vorzulegen.
 (6) Bei der Festsetzung des Wohlfahrtsfondsbeitrages für Kammerangehörige, die den ärztlichen oder zahnärztlichen Beruf in einem Dienstverhältnis ausüben, dient als Bemessungsgrundlage jedenfalls der monatliche Bruttogrundgehalt. Zu diesem gehören nicht die Zulagen und Zuschläge im Sinne des § 68 EStG 1988 und die sonstigen Bezüge nach § 67 EStG 1988.
@@ -1700,7 +1783,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (2) Der Wirkungskreis gemäß Abs. 1 gliedert sich in einen eigenen und einen übertragenen Wirkungsbereich.
 
 ## § 117b
-<!-- {"label":"§ 117b","id":"NOR40114468","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 117b","id":"NOR40120378","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Eigener Wirkungsbereich**
 § 117b. (1) Die Österreichische Ärztekammer ist berufen, im eigenen Wirkungsbereich insbesondere folgende Aufgaben wahrzunehmen:
@@ -1732,7 +1815,8 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
   - c) Organisation und Durchführung von Fortbildungsveranstaltungen, wobei auch Fortbildungsveranstaltungen über Arzneimittelökonomie gemeinsam mit gesetzlichen Krankenversicherungsträgern durchzuführen sind, sowie
   - d) Einrichtung, Organisation und Durchführung von strukturierten Weiterbildungen;
 hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Akademie der Ärzte bedienen,
-- 22. Qualitätssicherung der ärztlichen Berufsausübung durch Durchführung qualitätssichernder Maßnahmen, soweit diese im überwiegenden Interesse der Ärzte gelegen sind (Evaluierung gemäß § 49 Abs. 2a) sowie
+- 22. Qualitätssicherung der ärztlichen Berufsausübung durch Durchführung qualitätssichernder Maßnahmen, soweit diese im überwiegenden Interesse der Ärzte gelegen sind (Selbstevaluierung gemäß § 49 Abs. 2a), wobei sich die Österreichische Ärztekammer bei der Aufgabenerfüllung hilfsweise der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH (ÖQMed) bedienen kann,
+- 22a. Abschluss von für die jeweiligen Versicherungsverträge verbindlichen Rahmenbedingungen für Haftpflichtversicherungen gemäß § 52d mit dem Fachverband der Versicherungsunternehmen, sowie
 - 23. disziplinäre Verfolgung von Verletzungen der ärztlichen Berufspflichten und von Beeinträchtigungen des Ansehens der Ärzteschaft durch Ärzte einschließlich der Führung eines Disziplinarregisters, in das jede in Rechtskraft erwachsene Disziplinarstrafe unter Angabe der Personaldaten des betroffenen Arztes sowie der Daten des verurteilenden Erkenntnisses einzutragen sind.
 (2) Im eigenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung insbesondere nachfolgender Verordnungen und sonstiger genereller Beschlüsse:
 - 1. Satzung,
@@ -1757,7 +1841,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40114469","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 117c","id":"NOR40120379","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
@@ -1765,7 +1849,12 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 2. Durchführung von Verfahren gemäß §§ 32, 33 und 35 einschließlich der Verfahren zur Eintragung in die und Austragung aus der Ärzteliste, der diesbezüglichen Führung der Ärzteliste und der sonstigen damit im Zusammenhang stehenden Besorgung von Verwaltungsangelegenheiten,
 - 3. Durchführung von Verfahren zur Prüfung der Gleichwertigkeit der ärztlichen Qualifikation von Personen, die eine Bewilligung gemäß §§ 32 oder 33 anstreben,
 - 4. Besorgung von Verwaltungsangelegenheiten im Zusammenhang mit der Erbringung ärztlicher Dienstleistungen gemäß § 37 samt Eintragung in die Ärzteliste und Austragung aus der Ärzteliste gemäß § 37 Abs. 9,
-- 5. Qualitätssicherung der ärztlichen Berufsausübung im Hinblick auf überwiegende Interessen der Allgemeinheit, ausgenommen im Bereich der Fortbildung, insbesondere durch Errichtung einer Gesellschaft für Qualitätssicherung (Österreichische Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH) zur Erarbeitung und Durchführung qualitätssichernder Maßnahmen.
+- 5. Qualitätssicherung der ärztlichen Berufsausübung ausgenommen im Bereich der Fortbildung, im Hinblick auf überwiegende Interessen der Allgemeinheit durch
+  - a) Erarbeitung und Durchführung qualitätssichernder Maßnahmen zur Hebung der Struktur-, Prozess- und Ergebnisqualität,
+  - b) Qualitätsevaluierung mit Ausnahme der Selbstevaluierung gemäß § 49 Abs. 2a,
+  - c) Qualitätskontrolle sowie
+  - d) Führung eines Qualitätsregisters.
+Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen.
 (2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
 - 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 9 bis 11, 13, 32, 33, 35 und 37 und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß §§ 32, 33 oder 35,
 - 2. Verordnung über die für die Ausbildungsfächer in der Ausbildung zum Arzt für Allgemeinmedizin, für die Hauptfächer der Sonderfächer und für die Additivfächer erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten und über die nähere Ausgestaltung der Nebenfächer der Sonderfächer (§ 24 Abs. 2),
@@ -1774,7 +1863,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 5. Ärzteliste-Verordnung (§ 29 Abs. 3) hinsichtlich Personen mit Bewilligungen gemäß §§ 32, 33 oder 35 und Dienstleistungserbringer gemäß § 37,
 - 6. Verordnung über die Eignungsprüfung gemäß § 37 Abs. 11,
 - 7. Verordnung über die Ausgestaltung der ärztlichen Berufspflichten, insbesondere der Aufklärungs- und Dokumentationspflicht,
-- 8. Verordnung über die ärztliche Qualitätssicherung (§ 118c) sowie
+- 8. Verordnung über die ärztliche Qualitätssicherung (§ 118c); zur Erarbeitung von Empfehlungen für die Gestaltung und regelmäßige Anpassung der Verordnung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen; sowie
 - 9. Verordnung über die Visitationen (§ 128a Abs. 5 Z 3).
 
 ## § 117d
@@ -1808,35 +1897,110 @@ ermächtigt.
 (3) Näheres hat die Österreichische Ärztekammer in der Satzung oder in einer gesonderten Verordnung zu regeln, in der auch festzulegen ist, dass für vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 122/2006 erlittene Schäden Leistungen aus dem Solidarfonds zu erbringen sind.
 
 ## § 118a
-<!-- {"label":"§ 118a","id":"NOR40114454","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 118a","id":"NOR40120380","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-**Gesellschaft für Qualitätssicherung**
-§ 118a. (1) Die Österreichische Ärztekammer hat eine Gesellschaft für Qualitätssicherung zu errichten, die in der Rechtsform einer Gesellschaft mit beschränkter Haftung nach dem Gesetz vom 6. März 1906 über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz - GmbHG), RGBl. Nr. 58/1906, zu führen ist.
-(2) Zu den Aufgaben der Gesellschaft zählen insbesondere:
-- 1. die Ausarbeitung von fachspezifischen Qualitätskriterien einschließlich Kriterien für die Struktur- und Prozessqualität, allenfalls im Zusammenwirken mit inländischen Fachgesellschaften,
-- 2. die Qualitätsevaluierung mittels fachspezifischer Evaluierungsbögen unter Nutzung der elektronischen Datenübertragung nach Maßgabe der technischen Ausstattung,
-- 3. die Qualitätskontrolle sowie
-- 4. die Führung eines Qualitätsregisters.
-(3) Die Meldungen gemäß § 49 Abs. 2a sowie die Ergebnisse der Evaluierung und Kontrolle sind in ein Qualitätsregister aufzunehmen und zu anonymisieren.
-(4) Wird im Rahmen der Qualitätsevaluierung ein Mangel festgestellt, so hat die Gesellschaft für Qualitätssicherung - erforderlichenfalls unter Setzung einer angemessenen Frist - den Arzt oder die Gruppenpraxis zur Behebung des Mangels aufzufordern. Anschließend ist eine Kontrolle der Mängelbehebung durchzuführen. Wird dem Mängelbehebungsauftrag nicht nachgekommen, so hat die Gesellschaft Disziplinaranzeige beim Disziplinaranwalt der Österreichischen Ärztekammer zu erstatten.
-(5) Auf Anfrage eines gesetzlichen Krankenversicherungsträgers sowie einer Krankenfürsorgeeinrichtung sind die Ergebnisse der Evaluierung eines Vertragsarztes oder einer Vertragsgruppenpraxis dem anfragenden Vertragspartner bekannt zu geben. Von Kontrollen ärztlicher Ordinationsstätten oder Gruppenpraxen sind der anfragende gesetzliche Krankenversicherungsträger oder die anfragende Krankenfürsorgeeinrichtung zu informieren, wobei diesen das Recht zusteht, einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen. Im Falle mehrerer anfragenden gesetzlichen Krankenversicherungsträger bzw. Krankenfürsorgeeinrichtungen steht diesen das Recht zu, gemeinsam einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen.
-(6) Die Ergebnisse der Evaluierung und Kontrolle sind dem Bundesminister für Gesundheit und Frauen anonymisiert zur Verfügung zu stellen.
+**Österreichische Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH**
+§ 118a. Die Österreichische Ärztekammer hat eine Gesellschaft für Qualitätssicherung zu errichten, die in der Rechtsform einer Gesellschaft mit beschränkter Haftung nach dem Gesetz vom 6. März 1906 über Gesellschaften mit beschränlter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, zu führen ist. Der Präsident und der Finanzreferent der Österreichischen Ärztekammer haben in der Generalversammlung der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH (ÖQMed) die Österreichische Ärztekammer als Alleingesellschafter zu vertreten. Die Generalversammlung hat keine inhaltlichen Kompetenzen im Bereich der Qualitätssicherung. Der Geschäftsführung, die aus einem Geschäftsführer zu bestehen hat und von der Generalversammlung zu bestellen ist, obliegt auch die rechtsgeschäftliche Vertretung der ÖQMed. Die Geschäftsführung hat in allen Organen der ÖQMed Sitz- und Antragsrecht, jedoch kein Stimmrecht.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40049288","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
+<!-- {"label":"§ 118b","id":"NOR40120381","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-**Wissenschaftlicher Beirat für Qualitätssicherung**
-§ 118b. (1) Die Gesellschaft hat neben den nach dem GmbHG verpflichtend vorgesehenen Organen auch einen wissenschaftlichen Beirat einzurichten. Der Beirat berät die Organe der Gesellschaft und die Organe der Österreichischen Ärztekammer in der Wahrnehmung ihrer gesetzlichen Aufgaben in der Qualitätssicherung.
-(2) Der wissenschaftliche Beirat ist paritätisch durch den Bundesminister für Gesundheit und Frauen und die Österreichische Ärztekammer mit Fachleuten zu besetzen, die über hinreichende Erfahrung auf dem Gebiet der Qualitätssicherung verfügen. Der Bundesminister für Gesundheit und Frauen und die Österreichische Ärztekammer haben dabei jeweils zumindest eine Person zu bestimmen, die über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt.
-(3) Der wissenschaftliche Beirat hat aus seinen Reihen mit absoluter Mehrheit einen Vorsitzenden und in einem gesonderten Wahlgang einen Stellvertreter zu wählen. Fällt die Wahl des Vorsitzenden auf ein vom Bundesminister für Gesundheit und Frauen nominiertes Mitglied, hat der Stellvertreter aus dem Kreis der von der Österreichischen Ärztekammer nominierten Mitglieder gewählt zu werden. Fällt die Wahl des Vorsitzenden auf ein von der Österreichischen Ärztekammer nominiertes Mitglied, hat der Stellvertreter aus dem Kreis der vom Bundesminister für Gesundheit und Frauen nominierten Mitglieder gewählt zu werden. Bei Abstimmungen mit Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (Dirimierungsrecht).
-(4) Der Vorsitzende des wissenschaftlichen Beirats ist den Sitzungen der Generalversammlung der Gesellschaft beizuziehen. Dabei kommt ihm ein Antragsrecht aber kein Stimmrecht zu.
+**Wissenschaftlicher Beirat**
+§ 118b. (1) Die ÖQMed hat neben den nach dem GmbHG verpflichtend vorzusehenden Organen auch einen Wissenschaftlichen Beirat einzurichten. Der Wissenschaftliche Beirat hat die Organe der ÖQMed und der Österreichischen Ärztekammer in der Wahrnehmung ihrer gesetzlichen Aufgaben in der Qualitätssicherung zu beraten. Der Wissenschaftliche Beirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt.
+(2) Der Wissenschaftliche Beirat besteht aus
+- 1. einem Vertreter der Gesundheit Österreich GmbH, der den Vorsitz führt, und einem weiteren Vertreter der Gesundheit Österreich GmbH,
+- 2. zwei Vertretern des Bundesministers für Gesundheit,
+- 3. einem von der Verbindungsstelle der Bundesländer bestellten Vertreter der Bundesländer,
+- 4. zwei Vertretern des Hauptverbandes der österreichischen Sozialversicherungsträger,
+- 5. einem vom Bundesminister für Gesundheit bestellten Experten, der über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt,
+- 6. einem Vertreter der Bundessektion Ärzte für Allgemeinmedizin,
+- 7. einem Vertreter der Bundessektion Fachärzte,
+- 8. einem Vertreter der Bundeskurie der niedergelassenen Ärzte,
+- 9. einem Vertreter der Österreichischen Akademie der Ärzte,
+- 10. einem Vertreter der Österreichischen Ärztekammer als Gesellschafter der ÖQMed für Qualitätssicherung,
+- 11. einem von der Universitätskonferenz bestellten Vertreter der Medizinischen Universitäten,
+- 12. einem Vertreter der Bundesarbeitskammer sowie
+- 13. einem Vertreter der gesetzlichen Interessenvertretung privater Krankenanstalten,
+die, sofern nicht anderes bestimmt wird, von der betreffenden Einrichtung entsandt werden und über hinreichende Erfahrung auf dem Gebiet der Qualitätssicherung verfügen sollen. Die Entsendung der Vertreter sowie deren Stellvertreter für den Fall ihrer Verhinderung ist der ÖQMed unverzüglich schriftlich mitzuteilen.
+(3) Das Zusammentreten des Wissenschaftlichen Beirats wird durch die Unterlassung einer Entsendung nicht gehindert.
+(4) Die Mitglieder des Wissenschaftlichen Beirats haben aus ihrem Kreis einen Stellvertreter des Vorsitzenden zu wählen.
+(5) Alle Mitglieder des Wissenschaftlichen Beirats sind antrags- und stimmberechtigt. Bei Abstimmungen mit Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (Dirimierungsrecht).
+(6) Die Kosten für die Teilnahme der Mitglieder des Wissenschaftlichen Beirats haben die entsendenden Einrichtungen selbst zu tragen.
+(7) Der Wissenschaftliche Beirat ist vom Vorsitzenden nach Bedarf oder auf Wunsch eines Mitglieds gemäß Abs. 2 Z 1, 2, 3 oder 10 einzuberufen.
+(8) Zu den Aufgaben des Wissenschaftlichen Beirats gemäß Abs. 1 gehört insbesondere die Erstattung von Empfehlungen für die Erbringung ärztlicher Leistungen
+- 1. im niedergelassenen Bereich einschließlich Gruppenpraxen und
+- 2. in Krankenanstalten in der Betriebsform selbständiger Ambulatorien einschließlich Ambulatorien der sozialen Krankenversicherung
+hinsichtlich der inhaltlichen Gestaltung der Qualitätskriterien sowie des Prozesses der Qualitätsevaluierung und Qualitätskontrolle.
 
 ## § 118c
-<!-- {"label":"§ 118c","id":"NOR40114455","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 118c","id":"NOR40120382","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Verordnung zur Qualitätssicherung der ärztlichen Versorgung**
-§ 118c. (1) Die Österreichische Ärztekammer hat nach Befassung des wissenschaftlichen Beirats für Qualitätssicherung sowie der Bundeskurie der niedergelassenen Ärzte die zu evaluierenden Kriterien (§ 118a Abs. 2 Z 1), die Kontrolle der Evaluierungsergebnisse, die Kriterien für die diesbezügliche elektronische Datenübermittlung sowie das von der Gesellschaft zu führende Qualitätsregister durch Verordnung jeweils für eine Geltungsdauer von fünf Jahren zu regeln. Diese Verordnung ist im Sinne des § 49 laufend weiter zu entwickeln. Die Verordnung ist regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die genannten Erfordernisse anzupassen.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 144/2009)
+§ 118c. (1) Die Österreichische Ärztekammer hat nach Befassung des Wissenschaftlichen Beirats und auf Grundlage seiner Empfehlung sowie nach Befassung der Bundeskurie der niedergelassenen Ärzte durch Verordnung
+- 1. die zu evaluierenden Kriterien,
+- 2. das Verfahren zur Evaluierung und Kontrolle durch die ÖQMed unter Beachtung der Verfahrensgrundsätze des § 118e sowie
+- 3. das von der ÖQMed zu führende Qualitätsregister
+für eine Geltungsdauer von fünf Jahren zu regeln.
+(2) Die Österreichische Ärztekammer hat im Fall der Absicht, bei der Ausgestaltung der Verordnung von der Empfehlung des Wissenschaftlichen Beirats abzuweichen, diesen Umstand dem Wissenschaftlichen Beirat und dem Bundesminister für Gesundheit unverzüglich schriftlich mitzuteilen und umfassend zu begründen. Der Bundesminister für Gesundheit hat erforderlichenfalls geeignete Maßnahmen gemäß § 195g Abs. 2, insbesondere eine nochmalige Befassung und Einholung einer Stellungnahme des Wissenschaftlichen Beirats, zu veranlassen.
+(3) Die Österreichische Ärztekammer hat die Inhalte der Verordnung im Sinne des § 49 laufend weiter zu entwickeln und die Verordnung erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer anzupassen.
+
+## § 118d
+<!-- {"label":"§ 118d","id":"NOR40120387","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Evaluierungsbeirat**
+§ 118d. (1) Die ÖQMed hat neben den nach dem GmbHG verpflichtend vorzusehenden Organen auch einen Evaluierungsbeirat einzurichten Der Evaluierungsbeirat hat auf der Grundlage der Verordnung zur Qualitätssicherung der ärztlichen Verordnung gemäß § 118c die Organe der ÖQMed bei der Planung, Durchführung und praxisgerechten Umsetzung der Evaluierung und Kontrolle, gegebenenfalls auch bei der Beurteilung individueller Evaluierungsergebnisse, zu unterstützen. Der Evaluierungsbeirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt.
+(2) Der Evaluierungsbeirat besteht aus einem Plenum und Evaluierungsausschüssen, die in den Bundesländern nach regionalen Erfordernissen einzurichten sind.
+(3) Das Plenum des Evaluierungsbeirats ist für die Erfüllung jener Aufgaben gemäß Abs. 1 zuständig, die von bundesländerübergreifender Relevanz sind.
+(4) Die Evaluierungsausschüsse in den Bundesländern sind für individuelle Evaluierungen, insbesondere gemäß § 118e Abs. 1 dritter Satz, zuständig.
+(5) Das Plenum des Evaluierungsbeirats besteht aus
+- 1. einem Vertreter der Österreichischen Ärztekammer, der den Vorsitz führt, und einem weiteren Vertreter der Österreichischen Ärztekammer,
+- 2. je einem Vertreter der Ärztekammern in den Bundesländern,
+- 3. einem Vertreter des Bundesministers für Gesundheit,
+- 4. einem von der Verbindungsstelle der Bundesländer bestellten Vertreter der Bundesländer,
+- 5. einem Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
+- 6. je einem Vertreter der Gebietskrankenkassen,
+- 7. einem Vertreter der Sozialversicherungsanstalt der Bauern,
+- 8. einem Vertreter der Sozialversicherungsanstalt der gewerblichen Wirtschaft,
+- 9. einem Vertreter der Versicherungsanstalt für Eisenbahnen und Bergbau,
+- 10. einem Vertreter der Versicherungsanstalt öffentlich Bediensteter,
+- 11. einem Vertreter der Gesundheit Österreich GmbH,
+- 12. einem vom Bundesminister für Gesundheit bestellten Experten, der über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt,
+- 13. einem Vertreter der Bundesarbeitskammer sowie
+- 14. einem Vertreter der gesetzlichen Interessenvertretung privater Krankenanstalten,
+die, sofern nicht anderes bestimmt wird, von der betreffenden Einrichtung entsandt werden und über hinreichende Erfahrung auf dem Gebiet der Qualitätssicherung verfügen sollen. Die Entsendung der Vertreter sowie deren Stellvertreter für den Fall ihrer Verhinderung ist der ÖQMed unverzüglich schriftlich mitzuteilen.
+(6) Die Mitglieder des Plenums des Evaluierungsbeirats haben aus ihrem Kreis mit absoluter Mehrheit einen Stellvertreter des Vorsitzenden zu wählen.
+(7) Ein Evaluierungsausschuss besteht aus
+- 1. einem Vertreter der Österreichischen Ärztekammer, der den Vorsitz führt,
+- 2. einem Vertreter der Ärztekammer des betreffenden Bundeslandes,
+- 3. einem Vertreter des Bundesministers für Gesundheit,
+- 4. einem Vertreter der betreffenden Gebietskrankenkasse,
+- 5. einem gemeinsamen Vertreter der im Abs. 5 Z 6 bis 9 genannten Versicherungsträger,
+- 6. einem Vertreter der Gesundheit Österreich GmbH,
+- 7. einem vom Bundesminister für Gesundheit bestellten Experten, der über Erfahrung auf dem Gebiet der Wahrnehmung von Patienteninteressen verfügt,
+- 8. einem Vertreter der Arbeitskammer des betreffenden Bundeslandes sowie
+- 9. einem Vertreter der gesetzlichen Interessenvertretung privater Krankenanstalten des betreffenden Bundeslandes,
+die, sofern nicht anderes bestimmt wird, von der betreffenden Einrichtung entsandt werden und über hinreichende Erfahrung auf dem Gebiet der Qualitätssicherung verfügen sollen. Die Entsendung der Vertreter sowie deren Stellvertreter für den Fall ihrer Verhinderung ist der ÖQMed unverzüglich schriftlich mitzuteilen.
+(8) Die Mitglieder des Evaluierungsausschusses haben aus ihrem Kreis mit absoluter Mehrheit einen Stellvertreter des Vorsitzenden zu wählen.
+(9) Das Zusammentreten des Plenums und der Evaluierungsausschüsse wird durch die Unterlassung einer Entsendung nicht gehindert.
+(10) Alle Mitglieder des Plenums und der Evaluierungsausschüsse sind antrags- und stimmberechtigt. Bei Abstimmungen mit Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (Dirimierungsrecht).
+(11) Die Kosten für die Teilnahme der Mitglieder des Plenums und der Evaluierungsausschüsse haben die entsendenden Einrichtungen zu tragen.
+
+## § 118e
+<!-- {"label":"§ 118e","id":"NOR40120388","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Verfahrensgrundsätze zur Evaluierung und Kontrolle**
+§ 118e. (1) Sofern in der Verordnung gemäß § 118c kein kürzeres Intervall bestimmt wird, hat die ÖQMed zumindest alle fünf Jahre und darüber hinaus im Anlassfall unter Einbindung des Evaluierungsbeirats eine Evaluierung der niedergelassenen Ärzte einschließlich Gruppenpraxen mittels fachspezifischer Evaluierungsbögen unter Nutzung der elektronischen Datenübertragung nach Maßgabe der technischen Ausstattung (Selbstevaluierung gemäß § 49 Abs. 2a) durchzuführen. Die ÖQMed hat die Ergebnisse der Selbstevaluierung stichprobenartig durch Besuche der Ordinationsstätten sowie Sitze und Standorte von Gruppenpraxen zu überprüfen. Unabhängig von den durch Selbstevaluierung initiierten Besuchen der Ordinationsstätten sowie Sitze und Standorte von Gruppenpraxen hat die ÖQMed solche Besuche auch aufgrund begründeter Anregungen
+- 1. der Österreichischen Ärztekammer,
+- 2. der Ärztekammern in den Bundesländern,
+- 3. der Sozialversicherungsträger,
+- 4. des Hauptverbandes der österreichischen Sozialversicherungsträger,
+- 5. der Vertreter von Patienteninteressen sowie
+- 6. der Behörden
+durchzuführen (spezifische Evaluierung). Zur Teilnahme am Besuch von Ordinationsstätten sowie Sitze und Standorte von Gruppenpraxen ist auch ein Vertreter von Patienteninteressen berechtigt.
+(2) Wenn im Rahmen der Evaluierung gemäß Abs. 1 ein Mangel in der Prozess- und/oder Strukturqualität festgestellt wird, hat die ÖQMed – erforderlichenfalls unter Setzung einer angemessenen Frist – den Arzt oder die Gruppenpraxis zur Behebung des Mangels aufzufordern. Die Kontrolle der Mängelbehebung hat erforderlichenfalls auch durch Besuche der Ordinationsstätten sowie Sitze und Standorte von Gruppenpraxen gemäß Abs. 3 stattzufinden, insbesondere wenn im Zusammenhang mit der Kontrolle ein Vertragskündigungsverfahren aufgrund von Mängeln in der Prozess- und/oder Strukturqualität in Aussicht genommen wird. Wenn dem Mängelbehebungsauftrag nicht nachgekommen wird, hat die ÖQMed für Qualitätssicherung unverzüglich Disziplinaranzeige beim Disziplinaranwalt der Österreichischen Ärztekammer zu erstatten. Sofern ein Mangel hygienische Anforderungen gemäß § 56 Abs. 1 Z 1 betrifft, hat die ÖQMed darüber zusätzlich die zuständige Bezirksverwaltungsbehörde unverzüglich schriftlich zu verständigen.
+(3) Die ÖQMed hat das Ergebnis der Evaluierung einschließlich beabsichtigter und durchgeführter Kontrollen eines Vertragsarztes oder einer Vertragsgruppenpraxis jenen gesetzlichen Krankenversicherungsträgern sowie Krankenfürsorgeeinrichtungen unaufgefordert schriftlich bekannt zu geben, die Vertragspartner des Vertragsarztes oder der Vertragsgruppenpraxis sind, wobei diese berechtigt sind, einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen. Im Falle mehrerer Vertragspartner sind diese berechtigt, gemeinsam einen Arzt der betreffenden Fachrichtung zur Teilnahme an der Kontrolle zu bestimmen.
+(4) Die Selbstevaluierungsbögen sowie die Ergebnisse der Evaluierung und Kontrolle sind in ein Qualitätsregister aufzunehmen und zu anonymisieren.
+(5) Die Ergebnisse der Evaluierung und Kontrolle sind dem Bundesminister für Gesundheit anonymisiert zur Verfügung zu stellen.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12142757","since":"1998-11-11"} -->
@@ -1880,7 +2044,7 @@ ermächtigt.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40114456","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 122","id":"NOR40120383","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 § 122. Der Vollversammlung obliegt
 - 1. die Wahl des Präsidenten, des ersten Vizepräsidenten, des Finanzreferenten und des stellvertretenden Finanzreferenten, jeweils aus dem Kreis der Präsidenten der Ärztekammern,
@@ -1888,7 +2052,7 @@ ermächtigt.
 - 3. die Festsetzung einer Schlichtungsordnung,
 - 4. die Festsetzung der Satzung, einer Geschäftsordnung, einer Umlagenordnung sowie einer Dienstordnung für das Personal der Österreichischen Ärztekammer,
 - 5. die Festsetzung einer Diäten- und Reisegebührenordnung (Tag- und Nächtigungsgelder, Fahrtkostenersatz) einschließlich Gebühren (feste Aufwandsentschädigungen, Sitzungsgelder, Bearbeitungsgebühren) für Funktionäre, Referenten und sonstige Beauftragte der Österreichischen Ärztekammer sowie für die nach diesem Bundesgesetz bestellten Disziplinarorgane,
-- 6. die Beschlussfassung über die Verordnungen gemäß § 117 Abs. 2 Z 4 bis 11 und § 117c Abs. 2 Z 1 bis 9,
+- 6. die Beschlussfassung über die Verordnungen gemäß § 117b Abs. 2 Z 4 bis 11 und § 117c Abs. 2 Z 1 bis 9,
 - 7. die Beschlussfassung in allen Angelegenheiten, die in die Zuständigkeit des Vorstandes gemäß § 123 Abs. 3 fallen und deren Entscheidung sich die Vollversammlung vorbehalten hat, oder die der Kammervorstand der Vollversammlung auf Grund ihrer besonderen Wichtigkeit vorlegt.
 
 ## § 123
@@ -1904,11 +2068,12 @@ ermächtigt.
 (5) Der Vorstand ist mindestens sechsmal pro Jahr einzuberufen. Hinsichtlich der Besorgung von dringenden Geschäften ist § 81 Abs. 8, hinsichtlich der Protokollführung § 79 Abs. 7 sinngemäß anzuwenden.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40072033","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
+<!-- {"label":"§ 124","id":"NOR40120384","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Ausschüsse**
 § 124. (1) Der Vorstand kann beratende Ausschüsse für bestimmte Angelegenheiten einrichten.
 (2) Für alle mit der Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt und deren Fortbildung zusammenhängenden Fragen ist jedenfalls vom Vorstand ein Bildungsausschuß einzurichten. Mitglieder dieses Ausschusses können nur ordentliche Mitglieder einer Ärztekammer sein. Die Festsetzung der Zahl der Ausschußmitglieder erfolgt durch den Vorstand. Nähere Vorschriften über die Struktur und Aufgaben des Bildungsausschusses sind durch die Satzung festzulegen.
+(3) Für mit der Prüfung der Vertrauenswürdigkeit (§ 4 Abs. 2 Z 3 in Verbindung mit § 59) zusammenhängende Fragen kann vom Vorstand ein beratender Ausschuss (Ehrenrat) eingerichtet werden. Die Mitglieder und Ersatzmitglieder werden vom Vorstand nominiert. Nähere Vorschriften über die Struktur und Aufgaben des Ehrenrates sind durch die Satzung festzulegen.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40114458","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -2906,6 +3071,19 @@ in Kraft.
 - 3. aufsichtsbehördliche Entscheidungen betreffend jene Beschlüsse der Ärztekammern in den Bundesländern und der Österreichischen Ärztekammer, die vor Ablauf des 31. Dezember 2009 gefasst werden.
 (3) Die gemäß § 82 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2009 eingerichteten Ausbildungskommissionen gelten bis zum Ablauf der zum 31.12.2009 bestehenden Funktionsperiode als beratende Ausschüsse gemäß § 82 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2009.
 (4) Die Österreichische Ärztekammer hat vor dem 1. Jänner 2010 erlassene Verordnungen bis längstens 31. Dezember 2014 neu zu erlassen.
+
+## § 230
+<!-- {"label":"§ 230","id":"NOR40120389","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Schlussbestimmungen zur 14. Ärztegesetz-Novelle**
+§ 230. (1) Anträge auf Durchführung eines Zulassungsverfahrens gemäß § 52c in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 sind ohne Vorliegen eines nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 61/2010 geschlossenen Gesamtvertrags für Gruppenpraxen mit der örtlich zuständigen Gebietskrankenkasse zurückzuweisen, sofern nicht Abs. 2 zur Anwendung kommt.
+(2) Sofern eine Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 52b in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 beabsichtigt, bereits über eine wechselseitige schriftliche Zusage über den Abschluss eines Sonder-Einzelvertrags gemäß § 342a Abs. 5 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 mit der örtlich zuständigen Gebietskrankenkasse verfügt, kann ein Zulassungsverfahren gemäß § 52c in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 auch ohne Vorliegen eines Gesamtvertrags für Gruppenpraxen durchgeführt werden.
+(3) Gruppenpraxen, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 61/2010 in die Ärzteliste eingetragen sind, bleiben von §§ 52b Abs. 1 bis 3 sowie 52c in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 auch bei einem Wechsel der Rechtsform, der dem zuständigen Landeshauptmann anzuzeigen ist, unberührt.
+(4) Ärzte und Gruppenpraxen, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 61/2010 in die Ärzteliste eingetragen sind, haben den Nachweis der Berufshaftpflichtversicherung für die freiberufliche ärztliche Tätigkeit gemäß § 52d längstens binnen einem Jahr ab dem Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 61/2010 zu erbringen. § 52d Abs. 4 dritter und vierter Satz gilt sinngemäß.
+(5) Die Funktionsdauer des Wissenschaftlichen Beirats gemäß § 118b in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2009 endet mit dem ersten Zusammentreten des Wissenschaftlichen Beirats gemäß § 118b in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010.
+(6) § 2 des Wirtschaftskammergesetzes 1998, BGBl. I Nr. 103, ist für den Geltungsbereich dieses Bundesgesetzes nicht anzuwenden.
+(7) Ausfertigungen von Organen der Österreichischen Ärztekammer sowie der Ärztekammern in den Bundesländern, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen als durch das Organ genehmigt, von dem die Ausfertigung stammt. Die Bestimmung gilt auch für die vor ihrem Inkrafttreten hergestellten Ausfertigungen.
+(8) Der Bundesminister für Gesundheit hat die Auswirkungen der Verpflichtung zum Abschluss einer Berufshaftpflichtversicherung bis zum Ablauf des Jahres 2012 zu evaluieren und dem Nationalrat darüber zu berichten. Die Österreichische Ärztekammer und der Fachverband der Versicherungsunternehmen sind verpflichtet, dem Bundesminister für Gesundheit die dafür notwendigen Daten bekannt zu geben, wobei der Fachverband der Versicherungsunternehmen auch die Entwicklung auf dem Gebiet der Erbringung zahnärztlicher Leistungen und auf dem Gebiet der Krankenanstalten zu berücksichtigen hat.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
