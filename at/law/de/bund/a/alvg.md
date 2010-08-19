@@ -947,7 +947,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40115362","since":"2010-01-14","amended_by":"BGBl. I Nr. 5/2010"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40120691","since":"2010-08-19","amended_by":"BGBl. I Nr. 64/2010"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1055,6 +1055,10 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (103) § 27 Abs. 2, 4 und 5 sowie § 82 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 treten mit 1. September 2009 in Kraft und gelten für Ansprüche auf Altersteilzeitgeld auf Grund von Vereinbarungen, deren Laufzeit nach dem 31. August 2009 beginnt. Für Ansprüche auf Altersteilzeitgeld, die auf Grund von Vereinbarungen, deren Laufzeit vor dem 1. September 2009 begonnen hat, vor dem Ablauf des 31. August 2009 geltend gemacht wurden, gilt § 27 mit Ausnahme des Abs. 3 in der bisher anzuwendenden Fassung weiter, hinsichtlich der Zahlungsweise und der Anpassung an Lohnerhöhungen jedoch mit der Maßgabe, dass diese ab 1. Jänner 2010 entsprechend den im § 27 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 vorgesehenen Regelungen zu erfolgen hat.
 (104) § 17 und § 46 Abs. 1 und Abs. 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2010 treten mit 1. Juli 2010 in Kraft.
 (105) § 12 Abs. 3 lit. d und Abs. 6 lit. d, § 20 Abs. 5, § 34 sowie § 36 Abs. 2 und Abs. 3 lit. B in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(106) § 17 Abs. 1 und § 46 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2010 treten mit 1. August 2010 in Kraft. § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2010 tritt hinsichtlich der Nichtbeseitigung eines Anspruches auf Wochengeld rückwirkend mit 1. August 2009 und hinsichtlich der übrigen Regelungen mit 1. August 2010 in Kraft und gilt für Personen, auf die § 8 Abs. 1 Z 2 lit. b ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 anzuwenden ist, hinsichtlich des Anspruches auf Krankenversicherung und Pensionsversicherung sowie hinsichtlich der übrigen Personen nur für nach dem Ablauf des 31. Dezember 2010 geltend gemachte Ansprüche auf Krankenversicherung.
+(107) § 35 und § 36 Abs. 1, 2 und 3 lit. B lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2010 treten mit 1. September 2010 in Kraft.
+(108) § 12 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2010 tritt mit 1. September 2010 in Kraft.
+(109) § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010 tritt rückwirkend mit 1. Juli 2010 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40095449","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
