@@ -82,8 +82,9 @@ language_status: "official"
 (3) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
 
 ## Art. 3 § 12
-<!-- {"label":"Art. 3 § 12","id":"NOR40060093","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"Art. 3 § 12","id":"NOR40120394","since":"2010-08-19","amended_by":"BGBl. I Nr. 63/2010"} -->
 
-§12. (1) Die §§1 bis 5 in der Fassung des Bundesgesetzes BGBl.I Nr.103/2001 treten mit 1.Jänner 2002 in Kraft.
-(2) Für Ansprüche auf Karenzhilfe auf Grund von Geburten vor dem 1.Jänner 2002 und hinsichtlich der Abgabe für ausbezahlte Zuschüsse zur Karenzhilfe sind die §§1 bis 5 in der Fassung des BGBl.I Nr.61/1997 weiter anzuwenden.
-(3) Die §§1 Abs.3, 2 Abs.1 und 7 in der Fassung des Bundesgesetzes BGBl.I Nr.142/2004 treten mit 1.Jänner 2005 in Kraft.
+§ 12. (1) Die §§ 1 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) Für Ansprüche auf Karenzhilfe auf Grund von Geburten vor dem 1. Jänner 2002 und hinsichtlich der Abgabe für ausbezahlte Zuschüsse zur Karenzhilfe sind die §§ 1 bis 5 in der Fassung des BGBl. I Nr. 61/1997 weiter anzuwenden.
+(3) Die §§ 1 Abs. 3, 2 Abs. 1 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten mit 1. Jänner 2005 in Kraft.
+(4) § 1 Abs. 3, § 2 Abs. 1 und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2010 treten mit 1. Juli 2010 in Kraft.
