@@ -4853,6 +4853,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 4. rückwirkend mit 1. Jänner 2005 die §§ 3 Abs. 4 Z 2 und 172 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010.
 (2) § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Juli 2010 liegt.
 
+## § 335
+<!-- {"label":"§ 335","id":"NOR40120907","since":"2010-08-19","amended_by":"BGBl. I Nr. 64/2010"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 64/2010**
+§ 335. § 58 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2010 tritt mit 1. September 2010 in Kraft.
+
 ## § 336
 <!-- {"label":"§ 336","id":"NOR40120145","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
