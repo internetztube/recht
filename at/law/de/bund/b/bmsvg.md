@@ -877,7 +877,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40114704","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 73","id":"NOR40120652","since":"2010-08-19","amended_by":"BGBl. I Nr. 72/2010"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -893,13 +893,14 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (11) § 7 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft.
 (12) Das Inhaltsverzeichnis sowie § 71a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
 (13) § 14 Abs. 5 und § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(14) § 30 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2010 tritt mit 31. Dezember 2010 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40080985","since":"2006-08-12"} -->
+<!-- {"label":"Art. 1","id":"NOR40120653","since":"2010-08-19"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 141/2006, zu § 30, BGBl. I Nr. 100/2002)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2006/48/EG des Europäischen Parlamentes und des Rates über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. Nr. L 177 vom 30.06.2006, S. 1) und der Richtlinie 2006/49/EG des Europäischen Parlamentes und des Rates über die angemessene Eigenkapitalausstattung von Wertpapierfirmen und Kreditinstituten (ABl. Nr. L 177 vom 30.06.2006, S. 201).
+**(Anm.: aus BGBl. I Nr. 72/2010, zu § 30, BGBl. I Nr. 100/2002)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/111/EG des Europäischen Parlaments und des Rates vom 16. September 2009 zur Änderung der Richtlinien 2006/48/EG, 2006/49/EG und 2007/64/EG hinsichtlich Zentralorganisationen zugeordneter Banken, bestimmter Eigenmittelbestandteile, Großkredite, Aufsichtsregelungen und Krisenmanagement (ABl. Nr. L 302 vom 17.11.2009, S. 97) sowie der Richtlinie 2009/83/EG der Kommission vom 27. Juli 2009 zur Änderung bestimmter Anhänge der Richtlinie 2006/48/EG des Europäischen Parlaments und des Rates mit technischen Bestimmungen über das Risikomanagement (ABl. Nr. L 196 vom 28.07.2009, S. 14) und der Richtlinie 2009/27/EG der Kommission vom 7. April 2009 zur Änderung bestimmter Anhänge der Richtlinie 2006/49/EG des Europäischen Parlaments und des Rates hinsichtlich technischer Vorschriften für das Risikomanagement (ABl. Nr. L 94 vom 08.04.2009, S. 97).
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061645","since":"2004-12-31"} -->
