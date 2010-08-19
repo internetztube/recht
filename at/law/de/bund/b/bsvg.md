@@ -5272,6 +5272,18 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmung zu Art. 24 des Bundesgesetzes BGBl. I Nr. 135/2009**
 § 322. Die §§ 2 Abs. 1 Z 3 sowie Abs. 2, 2a Überschrift sowie Abs. 1 und 2, 2b Überschrift sowie Abs. 1 und 2, 3 Abs. 1 Z 2, 8 Abs. 3, 9 Abs. 8a, 11 Abs. 1 Z 2, 23 Abs. 3a, 6 und 10, 27 Abs. 2 und 3, 38 Abs. 5 Z 1, 54 Abs. 5, 64 Abs. 1 lit. b, 68 Abs. 5, 71 Abs. 4 und 7 bis 9, 73 Abs. 1, 78 Abs. 2 Z 1 sowie Abs. 6a und 6b, 80 Abs. 2, 106 Abs. 4a, 125 Abs. 3, 128 samt Überschrift, 139a Abs. 1 Z 1 und Abs. 3, 140 Abs. 2, 3 und 7, 141 Abs. 1 lit. a sublit. aa und lit. b sowie Abs. 4, 142 Abs. 4, 144 Abs. 4, 149n Abs. 3 und 5, 149q, 149t samt Überschrift, 151 Abs. 1 und 2, 156 Abs. 2 und 182 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
+## § 325
+<!-- {"label":"§ 325","id":"NOR40120858","since":"2010-08-19","amended_by":"BGBl. I Nr. 62/2010"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 62/2010 (36. Novelle)**
+§ 325. (1) Es treten in Kraft:
+- 1. mit 1. August 2010 die §§ 36 Abs. 1, 40 Abs. 2, 42 Abs. 2 Z 3, 56 Abs. 1 und 1a, 72 Abs. 4, 80 Abs. 6, 118b Abs. 4, 164 Abs. 1a, 217 Abs. 2 Z 6 und 7 sowie zweiter und letzter Satz sowie Abs. 2b und 287 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 2. rückwirkend mit 1. Jänner 2010 die §§ 103 Abs. 1 Z 3 lit. a, 126, 217 Abs. 2 Z 2 und Abs. 2a, 217a Abs. 1, 217b Überschrift, Abs. 1 Z 1 sowie Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 3. rückwirkend mit 1. August 2009 die §§ 2 Abs. 4 lit. b, 3 Abs. 2, 23 Abs. 1 Z 3 und 4 sowie Abs. 4 und 4a Z 1, 23b Abs. 1, 30 Abs. 2 und 33 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 4. rückwirkend mit 1. Jänner 2009 § 140 Abs. 4 lit. p in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 5. rückwirkend mit 1. Jänner 2005 die §§ 4a Abs. 2 Z 2 und 164 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010.
+(2) § 186 Abs. 2b tritt mit Ablauf des 31. Juli 2010 außer Kraft.
+
 ## § 327
 <!-- {"label":"§ 327","id":"NOR40120162","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
