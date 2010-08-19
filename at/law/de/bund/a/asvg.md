@@ -5082,7 +5082,11 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 <!-- {"label":"§ 313","id":"NOR40121037","since":"2010-08-19","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Wirkung der Zahlung der Überweisungsbeträge**
-§ 313. Die in den an einen Versicherungsträger nach § 311 dieses Bundesgesetzes, nach § 175 des Gewerblichen Sozialversicherungsgesetzes bzw. nach § 167 des Bauern-Sozialversicherungsgesetzes geleisteten bzw. zurückgezahlten Überweisungsbeträgen sowie die in den aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer geleisteten besonderen Pensionsbeiträgen berücksichtigten vollen Monate gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, sofern diese Monate in dem Überweisungsbetrag als Versicherungsmonate im Sinne dieses Bundesgesetzes berücksichtigt worden waren.
+§ 313. (1) Volle Monate, die berücksichtigt sind
+- 1. in den an einen Versicherungsträger nach § 311 dieses Bundesgesetzes oder nach § 175 GSVG oder nach § 167 BSVG geleisteten oder zurückgezahlten Überweisungsbeträgen sowie
+- 2. in den aus Anlass der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer oder der Dienstnehmerin geleisteten besonderen Pensionsbeiträgen,
+gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Überweisungsbetrag als solche berücksichtigt wurden.
+(2) Versicherungsmonate nach Abs. 1 werden erst ab dem 61. Kalendermonat nach dem Austritt aus dem pensionsversicherungsfreien Dienstverhältnis leistungswirksam, spätestens aber ab dem Monatsersten nach der Erreichung des Anfallsalters nach § 4 Abs. 2 APG. Dies gilt nicht bei Anspruch auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit nach diesem Bundesgesetz oder aus dem Versicherungsfall der dauernden Erwerbsunfähigkeit nach dem GSVG oder BSVG oder aus dem Versicherungsfall des Todes, wenn kein Anspruch auf Ruhe- oder Versorgungsgenuss besteht. Fällt der Zeitpunkt der Erreichung des Anfallsalters nach § 4 Abs. 2 APG selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 
 ## § 314
 <!-- {"label":"§ 314","id":"NOR12093845","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
@@ -9933,6 +9937,23 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 1. Einzelverträge mit einer Gruppenpraxis dürfen – abgesehen von der Bestimmung der Z 2 – nach In-Kraft-Treten des § 342a nur auf Grundlage von Gesamtverträgen nach § 342a Abs. 1 bis 4 oder eines Sonder-Einzelvertrages nach einheitlichen Grundsätzen nach § 342a Abs. 5 abgeschlossen werden. Gesamtverträge nach § 342a Abs. 1 bis 4 haben auch Regelungen über die Auswirkungen solcher Gesamtverträge auf bestehende Einzelverträge von Gruppenpraxen zu enthalten.
 - 2. Einzelverträge mit einer Gruppenpraxis in der Rechtsform einer offenen Gesellschaft dürfen nach In-Kraft-Treten des § 342a so lange auf Grundlage von zu diesem Zeitpunkt geltenden Gesamtverträgen abgeschlossen werden, bis Gesamtverträge nach § 342a Abs. 1 bis 4 abgeschlossen sind.
 - 3. Im Falle des Wechsels der Rechtsform einer Gruppenpraxis in die Rechtsform einer Gesellschaft mit beschränkter Haftung erlischt der Einzelvertrag, wenn kein Gruppenpraxis-Gesamtvertrag nach § 342a Abs. 1 bis 4 anwendbar ist.
+
+## § 653
+<!-- {"label":"§ 653","id":"NOR40121082","since":"2010-08-19","amended_by":"BGBl. I Nr. 62/2010"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 62/2010 (73. Novelle)**
+§ 653. (1) Es treten in Kraft:
+- 1. mit 1. August 2010 die §§ 4 Abs. 4 lit. a, 5 Abs. 1 Z 15 und 16, 58 Abs. 5, 64 Abs. 1, 69 Abs. 2, 70 Abs. 4, 91 Abs. 1 und 1a, 107 Abs. 4, 311 Abs. 1 bis 3 und 5 bis 9, 312, 344 Abs. 3, 347 Abs. 4 und 6, 348f Abs. 1, 357 samt Überschrift, 368 Abs. 1, 415 Abs. 2a Z 2, 417 Abs. 1 und 607 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 2. rückwirkend mit 1. Juli 2010 § 351b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 3. rückwirkend mit 1. Jänner 2010 die §§ 31a Abs. 7, 222 Abs. 1 Z 3 lit. a, 257, 360 Abs. 6, 459a Abs. 1 Z 2, 459b Abs. 1, 459c Überschrift, Abs. 1 Z 1, Abs. 2 und 4 sowie 460d in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 4. rückwirkend mit 1. Jänner 2009 § 292 Abs. 4 lit. p in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 5. rückwirkend mit 1. Jänner 2005 die §§ 8 Abs. 1a Z 2, 238 Abs. 3 Z 4, 243 Abs. 1 Z 1 und Abs. 2 sowie 308 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010.
+(2) § 7 Z 4 lit. b tritt rückwirkend mit Ablauf des 31. Dezember 2004 außer Kraft.
+(3) Auf Personen, die vor dem 1. Jänner 1955 geboren sind, sind die §§ 238 Abs. 3 Z 4 sowie 243 Abs. 1 Z 1 und Abs. 2 in der am 31. Dezember 2004 geltenden Fassung weiterhin anzuwenden.
+(4) § 313 in der am 31. Juli 2010 geltenden Fassung ist weiterhin anzuwenden, wenn
+- 1. der Austritt aus dem pensionsversicherungsfreien Dienstverhältnis vor Ablauf des Tages der Kundmachung des zitierten Bundesgesetzes erklärt wird und
+- 2. diese Erklärung innerhalb von 6 Monaten nach Kundmachung des zitierten Bundesgesetzes wirksam wird, es sei denn, der Austritt wurde bereits vor dem 1. Juni 2010 erklärt.
+(5) Auf das Verfahren der Versicherungsträger ist § 18 AVG in Verbindung mit § 357 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010 bis zum Ablauf des 31. Dezember 2010 so anzuwenden, dass schriftliche Ausfertigungen von elektronisch erstellten Erledigungen oder in Form von elektronischen Dokumenten keiner Unterschrift, Beglaubigung oder Amtssignatur bedürfen.
 
 ## § 655
 <!-- {"label":"§ 655","id":"NOR40119802","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
