@@ -2653,6 +2653,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 - 3. rückwirkend mit 1.Jänner 2003 die §§19 Abs.1 Z1 lit.d und Z2, 26 Abs.1 lit.c und 93 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.61/2010;
 - 4. rückwirkend mit 20.April 2002 die §§62 Abs.5, 66 Abs.4 und 159a in der Fassung des Bundesgesetzes BGBl.I Nr.61/2010.
 
+## § 226
+<!-- {"label":"§ 226","id":"NOR40120579","since":"2010-08-19","amended_by":"BGBl. I Nr. 64/2010"} -->
+
+**Schlussbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 64/2010**
+§ 226. § 35 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2010 tritt mit 1. September 2010 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
