@@ -189,33 +189,34 @@ zu enthalten.
 Bei Änderungen von Fachhochschul-Bachelorstudiengängen, die die Anforderungen der Verordnung gemäß Abs. 2 nur geringfügig betreffen, kann der Fachhochschulrat von der Befassung der Sachverständigen absehen, sofern die Bundesministerin/der Bundesminister für Gesundheit, Familie und Jugend diesem zustimmt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40097177","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40120585","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-**Qualifikationsnachweis - EWR**
-§12. (1) Folgende Qualifikationsnachweise, die einer/einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als Qualifikationsnachweis der Hebamme nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen:
+**Qualifikationsnachweis – EWR**
+§ 12. (1) Folgende Qualifikationsnachweise, die einer/einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als Qualifikationsnachweis der Hebamme nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen:
 - 1. Ausbildungsnachweise der Hebamme gemäß Anhang V Nummer 5.5.2. der Richtlinie 2005/36/EG, die den Modalitäten des Artikels 41 der Richtlinie entsprechen;
-- 2. Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel23 Abs.1, 2, 3, 4, 5 oder 6 oder Artikel43 Abs.1 oder 2 der Richtlinie 2005/36/EG;
-- 3. polnische bzw. rumänische Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel43 Abs.3 oder 4 bzw. Artikel43a der Richtlinie 2005/36/EG;
-- 4. Ausbildungsnachweise der Hebamme gemäß Artikel10 lit.b der Richtlinie 2005/36/EG;
-- 5. außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellte Ausbildungsnachweise der Hebamme (Drittlanddiplome) einschließlich einer Bescheinigung gemäß Artikel3 Abs.3 der Richtlinie 2005/36/EG.
+- 2. Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel 23 Abs. 1, 2, 3, 4, 5 oder 6 oder Artikel 43 Abs. 1 oder 2 der Richtlinie 2005/36/EG;
+- 3. polnische bzw. rumänische Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel 43 Abs. 3 oder 4 bzw. Artikel 43a der Richtlinie 2005/36/EG;
+- 4. Ausbildungsnachweise der Hebamme gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
+- 5. außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellte Ausbildungsnachweise der Hebamme (Drittlanddiplome) einschließlich einer Bescheinigung gemäß Artikel 3 Abs. 3 der Richtlinie 2005/36/EG.
 (2) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl.I Nr.100/2005, verfügen oder
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreicherinnen/Österreichern zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß §54 NAG verfügen,
+- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
+- 2. als Angehörige von gemeinschaftsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreicherinnen/Österreichern zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
+- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status einer/eines Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status einer/eines subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben,
 sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
-(3) Die Bundesministerin/Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs.1 Z1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
-(4) Das Österreichische Hebammengremium hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs.2, denen ein Qualifikationsnachweis gemäß Abs.1 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung als Hebamme zu erteilen.
+(3) Die Bundesministerin/Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
+(4) Das Österreichische Hebammengremium hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 2, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung als Hebamme zu erteilen.
 (5) Die Antragstellerin/Der Antragsteller hat
-- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs.2 einen Nachweis des Aufenthaltstitels,
+- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs. 2 einen Nachweis des Aufenthaltstitels,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
 - 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
 - 5. einen Nachweis eines Wohnsitzes oder einer/eines Zustellungsbevollmächtigten in Österreich
-vorzulegen. Nachweise gemäß Z3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat die Antragstellerin/der Antragsteller die Behörde umgehend zu benachrichtigen.
+vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat die Antragstellerin/der Antragsteller die Behörde umgehend zu benachrichtigen.
 (6) Das Österreichische Hebammengremium hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat
-- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs.1 Z1 bis 3) innerhalb von drei Monaten und
-- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs.1 Z4 und 5), innerhalb von vier Monaten
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs. 1 Z 1 bis 3) innerhalb von drei Monaten und
+- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 1 Z 4 und 5), innerhalb von vier Monaten
 nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(7) Gegen Bescheide des Österreichischen Hebammengremiums gemäß Abs.4 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes, in dessen Bereich der Wohnsitz der Antragstellerin/des Antragstellers oder der/des Zustellungsbevollmächtigten gelegen ist, offen.
+(7) Gegen Bescheide des Österreichischen Hebammengremiums gemäß Abs. 4 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes, in dessen Bereich der Wohnsitz der Antragstellerin/des Antragstellers oder der/des Zustellungsbevollmächtigten gelegen ist, offen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40097179","since":"2008-07-01","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -249,14 +250,15 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 ist eine Berufung nicht zulässig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12137391","since":"1994-04-29"} -->
+<!-- {"label":"§ 18","id":"NOR40120586","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Berufsausübung**
-§18. Eine Berufsausübung kann
+§ 18. Eine Berufsausübung kann
 - 1. freiberuflich und/oder
 - 2. im Dienstverhältnis zu einer Krankenanstalt und/oder
 - 3. im Dienstverhältnis zu Einrichtungen der Geburtsvorbereitung und -nachbetreuung und/oder
-- 4. im Dienstverhältnis zu freiberuflich tätigen Ärztinnen/Ärzten
+- 4. im Dienstverhältnis zu freiberuflich tätigen Ärztinnen/Ärzten und/oder
+- 5. im Dienstverhältnis zu Gruppenpraxen gemäß § 52a ÄrzteG 1998
 erfolgen.
 
 ## § 19
@@ -837,14 +839,15 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 (3) Ergänzungsausbildungen, die gemäß § 14 Abs. 6 in der Fassung vor der Novelle BGBl. I Nr. 57/2008 im Rahmen der Nostrifikation vorgeschrieben wurden, dürfen nach der vor diesem Zeitpunkt geltenden Rechtslage absolviert werden und sind bis spätestens 31. Dezember 2010 abzuschließen.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40097197","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 61b","id":"NOR40120587","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-Umsetzung von Gemeinschaftsrecht
-§61b. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr.L255 vom 30.09.2005S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr.L363 vom 20.12.2006S. 141;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr.L114 vom 30.04.2002S. 6, BGBl.III Nr.133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr.L89 vom 28.03.2006S. 30, BGBl.III Nr.162/2006;
-- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr.L16 vom 23.01.2004S. 44;
-- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr.1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr.L158 vom 30.04.2004S. 77, in der berichtigten Fassung, ABl. Nr.L229 vom 29.06.2004S. 35;
+**Umsetzung von Gemeinschaftsrecht**
+§ 61b. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
+- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
+- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
+- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
 in österreichisches Recht umgesetzt.
 
 ## § 61c

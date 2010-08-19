@@ -172,10 +172,10 @@ language_status: "official"
 - k) “Desinfektionsgehilfe” - “Desinfektionsgehilfin” (§ 44 lit. k).
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40037540","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
+<!-- {"label":"§ 52","id":"NOR40120606","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **V. Teil.**
-Gemeinsame Bestimmungen.
+**Gemeinsame Bestimmungen.**
 **1. Hauptstück**
 **Berufsmäßige Ausübung des Krankenpflegefachdienstes, des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste**
 § 52. (1) Zur Ausübung eines in diesem Bundesgesetz geregelten Berufes sind berechtigt:
@@ -189,7 +189,7 @@ Gemeinsame Bestimmungen.
 (3) Eine Berufsausübung gemäß Abs. 1 und 2 darf nur
 - 1. im Dienstverhältnis zu einer Krankenanstalt oder
 - 2. im Dienstverhältnis zu sonstigen unter ärztlicher Leitung oder Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
-- 3. im Dienstverhältnis zu freiberuflich tätigen Ärzt(inn)en
+- 3. im Dienstverhältnis zu freiberuflich tätigen Ärzt(inn)en oder Gruppenpraxen gemäß § 52a ÄrzteG 1998
 erfolgen.
 (4) Freiberuflich darf nur der Krankenpflegefachdienst (§ 5) mit Bewilligung des auf Grund des Berufssitzes des (der) Bewerbers(in) zuständigen Landeshauptmannes ausgeübt werden. Die Bewilligung ist zu erteilen, wenn der (die) Bewerber(in) innerhalb der letzten zehn Jahre diesen Beruf befugtermaßen durch zwei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung in einem Dienstverhältnis gemäß Abs. 3 ausgeübt hat. Die Berechtigung zur freiberuflichen Berufsausübung ist zu entziehen, wenn die Berechtigung zur Berufsausübung gemäß § 56 zurückgenommen wird. Für die freiberufliche Ausübung des Krankenpflegefachdienstes ist ein Berufssitz in Österreich erforderlich. Berufssitz ist der Ort, an dem oder von dem aus die freiberufliche Tätigkeit regelmäßig ausgeübt wird. Jede Änderung des Berufssitzes ist dem Landeshauptmann anzuzeigen.
 (5) Die Ausübung des Berufes als Pflegehelfer(in) darf weiters im Rahmen von Institutionen, die Hauskrankenpflege anbieten, jeweils unter der Führung diplomierter Krankenpflegepersonen erfolgen. Die Berechtigung zur Ausübung des Berufes als Stationsgehilfe (Stationsgehilfin) erlischt mit Ablauf des 31. Dezember 1995.
@@ -197,7 +197,7 @@ erfolgen.
 (7) Eine der im § 44 angeführten Tätigkeiten in den Sanitätshilfsdiensten darf berufsmäßig bereits vor Ablegung der in den §§ 45 bis 50 vorgesehenen kursmäßigen Ausbildung ausgeübt werden. Die erfolgreiche Absolvierung dieser Ausbildung ist innerhalb von zwei Jahren ab Berufsantritt nachzuweisen. Kann nach Ablauf der zweijährigen Frist die erfolgreiche Absolvierung der Ausbildung nicht nachgewiesen werden, erlischt die Berechtigung zur weiteren berufsmäßigen Ausübung der Tätigkeit im Sanitätshilfsdienst. Die Unterbrechung einer Tätigkeit in den Sanitätshilfsdiensten infolge Präsenzdienstleistung nach dem Wehrgesetz 1990, BGBl. Nr. 305, in der jeweils geltenden Fassung, infolge Ableistung des Zivildienstes gemäß Zivildienstgesetz 1986, BGBl. Nr. 679, in der jeweils geltenden Fassung, infolge Karenzurlaubes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung, oder infolge einer länger als drei Monate dauernden Erkrankung hemmt den Lauf der zweijährigen Frist.
 (8) Ein bis zum Ablauf des 31. Dezember 2003 ausgestelltes Zeugnis über den erfolgreichen Abschluss des ersten Ausbildungsjahres im gehobenen Dienst für Gesundheits- und Krankenpflege berechtigt zur berufsmäßigen Ausübung der im § 44 lit. g genannten Tätigkeit. Ein ausgestelltes Zeugnis über den erfolgreichen Abschluss des ersten Ausbildungsjahres im gehobenen Dienst für Gesundheits- und Krankenpflege berechtigt zur berufsmäßigen Ausübung der im § 44 lit. f genannten Tätigkeit.
 (9) Personen, die zur freiberuflichen Ausübung gemäß Abs. 4 berechtigt sind, sowie Personen, die im Rahmen von Institutionen, die Hauskrankenpflege anbieten, gemäß Abs. 5 tätig sind, ist auf Antrag von der nach dem Wohnsitz des (der) Antragstellers (Antragstellerin) zuständigen Bezirksverwaltungsbehörde ein mit Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§§ 23, 43 i Abs. 2) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
-(10) (Anm.: Tritt mit 1. Juli 2002 außer Kraft)
+(Anm.: Abs. 10 mit Ablauf des 1. Juli 2002 außer Kraft getreten)
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR12130882","since":"1994-01-01"} -->
@@ -239,36 +239,37 @@ zu beschränken.
 (4) Personen, deren ausländische Urkunde über eine erfolgreich abgeschlossene Ausbildung im Krankenpflegefachdienst gemäß § 52b Abs. 2 unter Bedingungen bescheidmäßig nostrifiziert wurde, oder denen eine Bestätigung gemäß § 52c Abs. 2 ausgestellt wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides oder ab Ausstellung der Bestätigung im Rahmen eines Dienstverhältnisses als Pflegehelfer(in) die erforderliche Ergänzungsausbildung machen. Diese Frist ist nicht verlängerbar.
 
 ## § 52e
-<!-- {"label":"§ 52e","id":"NOR40097364","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 52e","id":"NOR40120607","since":"2010-08-19"} -->
 
 **Zulassung zur Berufsausübung - EWR**
-§52e. (1) Qualifikationsnachweise im medizinisch-technischen Fachdienst und in den Sanitätshilfsdiensten, die einem (einer) Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr.L255 vom 30.09.2005S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr.L363 vom 20.12.2006S. 141, anzuerkennen.
-(2) Einem Qualifikationsnachweis gemäß Abs.1 gleichgestellt ist ein einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im medizinisch-technischen Fachdienst oder einem Sanitätshilfsdienst (Drittlanddiplom), sofern sein (seine) Inhaber(in)
+§ 52e. (1) Qualifikationsnachweise im medizinisch-technischen Fachdienst und in den Sanitätshilfsdiensten, die einem (einer) Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141, anzuerkennen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis im medizinisch-technischen Fachdienst oder einem Sanitätshilfsdienst (Drittlanddiplom), sofern sein (seine) Inhaber(in)
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des medizinisch-technischen Fachdienstes bzw. des entsprechenden Sanitätshilfsdienstes berechtigt ist und
-- 2. eine Bescheinigung des Staates gemäß Z1 darüber vorlegt, dass er (sie) drei Jahre den medizinisch-technischen Fachdienst bzw. den entsprechenden Sanitätshilfsdienst im Hoheitsgebiet dieses Staates ausgeübt hat.
+- 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er (sie) drei Jahre den medizinisch-technischen Fachdienst bzw. den entsprechenden Sanitätshilfsdienst im Hoheitsgebiet dieses Staates ausgeübt hat.
 (3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl.I Nr.100/2005, verfügen oder
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern(-innen) zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß §54 NAG verfügen,
+- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
+- 2. als Angehörige von gemeinschaftsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern(-innen) zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
+- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines (einer) Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines (einer) subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben,
 sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
-(4) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs.3, denen ein Qualifikationsnachweis gemäß Abs.1 ausgestellt wurde, der einem Zeugnis oder Diplom gemäß Art.11 lit.b bis e der Richtlinie 2005/36/EG bzw. bei Sanitätshilfsdiensten auch einem Befähigungsnachweis gemäß Artikel11 lit.a der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung im medizinisch-technischen Fachdienst bzw. im entsprechenden Sanitätshilfsdienst zu erteilen.
+(4) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, der einem Zeugnis oder Diplom gemäß Art. 11 lit. b bis e der Richtlinie 2005/36/EG bzw. bei Sanitätshilfsdiensten auch einem Befähigungsnachweis gemäß Artikel 11 lit. a der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung im medizinisch-technischen Fachdienst bzw. im entsprechenden Sanitätshilfsdienst zu erteilen.
 (5) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem (der) Antragsteller(in) zu.
-(6) Ein Anpassungslehrgang gemäß Abs.5 ist die Ausübung
+(6) Ein Anpassungslehrgang gemäß Abs. 5 ist die Ausübung
 - 1. des medizinisch-technischen Fachdienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Angehörigen des entsprechenden gehobenen medizinisch-technischen Dienstes oder eines (einer) entsprechend qualifizierten Arztes (Ärztin) bzw.
 - 2. des entsprechenden Sanitätshilfsdienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, des entsprechenden gehobenen medizinisch-technischen Dienstes oder eines (einer) entsprechend qualifizierten Arztes (Ärztin),
 hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist, und ist zu bewerten.
-(7) Eine Eignungsprüfung gemäß Abs.5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des (der) Antragstellers(-in) betreffende Prüfung, mit der die Fähigkeit des (der) Antragstellers(-in), in Österreich den medizinisch-technischen Fachdienst bzw. den entsprechenden Sanitätshilfsdienst auszuüben, beurteilt wird.
+(7) Eine Eignungsprüfung gemäß Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des (der) Antragstellers(-in) betreffende Prüfung, mit der die Fähigkeit des (der) Antragstellers(-in), in Österreich den medizinisch-technischen Fachdienst bzw. den entsprechenden Sanitätshilfsdienst auszuüben, beurteilt wird.
 (8) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der (die) Bundesminister(in) für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
 (9) Der (Die) Antragsteller(in) hat
-- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs.3 einen Nachweis des Aufenthaltstitels,
+- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs. 3 einen Nachweis des Aufenthaltstitels,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
 - 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
 - 5. einen Nachweis eines Wohnsitzes oder Zustellungsbevollmächtigten in Österreich
-vorzulegen. Nachweise gemäß Z3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller (in) die Behörde umgehend zu benachrichtigen.
+vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller (in) die Behörde umgehend zu benachrichtigen.
 (10) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(11) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs.5 die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der (die) Antragsteller(in) berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
-- 1. neue Nachweise gemäß Abs.9 Z3 und 4 und
-- 2. bei Änderungen aktualisierte Nachweise gemäß Abs.9 Z1 und 5
+(11) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs. 5 die Vorschreibung von Ausgleichmaßnahmen erfordern, ist der (die) Antragsteller(in) berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
+- 1. neue Nachweise gemäß Abs. 9 Z 3 und 4 und
+- 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 9 Z 1 und 5
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 
 ## § 53
