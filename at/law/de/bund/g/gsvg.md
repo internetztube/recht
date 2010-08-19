@@ -4836,6 +4836,17 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmung zu Art. 23 des Bundesgesetzes BGBl. I Nr. 135/2009**
 § 331. Die §§ 8 Abs. 3 Z 2 und Abs. 3, 10 Abs. 1 Z 3, 11a samt Überschrift, 12 Abs. 8a, 27 Abs. 4a, 30 Abs. 2, 58 Abs. 5, 68 Abs. 1 lit. b, 72 Abs. 4, 77 Abs. 1, 83 Abs. 2 Z 1 sowie Abs. 8 und 8a, 115 Abs. 4a, 134 Abs. 3, 137 samt Überschrift, 148a Abs. 1 Z 1 und Abs. 3, 149 Abs. 2, 3 und 7, 150 Abs. 1 lit. a sublit. aa und lit. b sowie Abs. 4, 151 Abs. 4, 153 Abs. 4, 159 Abs. 1 und 2 sowie 164 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
+## § 334
+<!-- {"label":"§ 334","id":"NOR40120911","since":"2010-08-19","amended_by":"BGBl. I Nr. 62/2010"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 62/2010 (36. Novelle)**
+§ 334. (1) Es treten in Kraft:
+- 1. mit 1. August 2010 die §§ 4 Abs. 1 Z 6 lit. b und Z 7, 14 Abs. 1, 35 Abs. 3 und 4, 35c samt Überschrift, 37 Abs. 1 und 2, 41 Abs. 2, 60 Abs. 1 und 1a, 76 Abs. 4, 86 Abs. 4, 127b Abs. 4 und 298 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 2. rückwirkend mit 1. Jänner 2010 die §§ 25 Abs. 4a, 112 Abs. 1 Z 3 lit. a, 135, 229a Abs. 1 Z 1, 229b Abs. 1 Z 2, 229c Abs. 1 und 229d Überschrift, Abs. 1 Z 1 sowie Abs. 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 3. rückwirkend mit 1. Jänner 2009 § 149 Abs. 4 lit. p in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 4. rückwirkend mit 1. Jänner 2005 die §§ 3 Abs. 4 Z 2 und 172 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010.
+(2) § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Juli 2010 liegt.
+
 ## § 336
 <!-- {"label":"§ 336","id":"NOR40120145","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
