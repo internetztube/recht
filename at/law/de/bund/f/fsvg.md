@@ -257,6 +257,12 @@ Der Antrag muß bis längstens 1. August 1997 bei der Sozialversicherungsanstalt
 **Schlussbestimmung zu Art. 10 des Bundesgesetzes BGBl. I Nr. 155/2005**
 § 21i. Die §§ 2 Abs. 2, 5 Z 1 und 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
 
+## § 21j
+<!-- {"label":"§ 21j","id":"NOR40120581","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Schlussbestimmung zu Art. 8 des Bundesgesetzes BGBl. I Nr. 61/2010**
+§ 21j. § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 tritt mit 1. September 2010 in Kraft.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
