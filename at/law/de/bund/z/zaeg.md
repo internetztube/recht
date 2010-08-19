@@ -33,12 +33,13 @@ language_status: "official"
 in österreichisches Recht umgesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40070376","since":"2006-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40120485","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Geltungsbereich**
-§3. (1) Der zahnärztliche Beruf darf nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
-(2) Auf die Ausübung des zahnärztlichen Berufs findet die Gewerbeordnung1994, BGBl. Nr.194, keine Anwendung.
-(3) Nachbarschaftshilfe und Hilfeleistungen in der Familie und sowie die der Gewerbeordnung1994 unterliegenden Tätigkeiten der Zahntechniker/Zahntechnikerinnen werden durch dieses Bundesgesetz nicht berührt.
+§ 3. (1) Der zahnärztliche Beruf darf nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
+(2) Auf die Ausübung des zahnärztlichen Berufs findet die Gewerbeordnung 1994, BGBl. Nr. 194, keine Anwendung.
+(3) Nachbarschaftshilfe und Hilfeleistungen in der Familie und sowie die der Gewerbeordnung 1994 unterliegenden Tätigkeiten der Zahntechniker/Zahntechnikerinnen werden durch dieses Bundesgesetz nicht berührt.
+(4) § 2 Wirtschaftskammergesetz 1998, BGBl. I Nr. 103, ist für den Geltungsbereich dieses Bundesgesetzes nicht anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40097411","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -370,17 +371,96 @@ bestehen.
 (2) Ordinations- und Apparategemeinschaften dürfen auch zwischen freiberuflich tätigen Angehörigen des zahnärztlichen Berufs und einer Gruppenpraxis im Sinne des § 26 begründet werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40097419","since":"2007-01-01","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 26","id":"NOR40120486","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-**Gruppenpraxen**
-§26. (1) Die Zusammenarbeit von freiberuflich tätigen Angehörigen des zahnärztlichen Berufs im Sinne des §24 Abs.1 kann auch als selbständig berufsbefugte Gruppenpraxis erfolgen, die in der Rechtsform einer offenen Gesellschaft im Sinne des §105 Unternehmensgesetzbuch (UGB), BGBl.I Nr.120/2005, zu errichten ist. Einer Gruppenpraxis dürfen nur zur selbständigen Berufsausübung berechtigte Angehörige des zahnärztlichen Berufs sowie Ärzte/Ärztinnen als persönlich haftende Gesellschafter/Gesellschafterinnen angehören. Andere Personen dürfen der Gruppenpraxis nicht als Gesellschafter/Gesellschafterinnen angehören und daher am Umsatz oder Gewinn nicht beteiligt sein.
-(2) Die Berufsbefugnis einer Gruppenpraxis ergibt sich aus der Berufsbefugnis der an der Gruppenpraxis als persönlich haftende Gesellschafter/Gesellschafterinnen beteiligten Berufsangehörigen. Sofern eine Gruppenpraxis auch mit Ärzten/Ärztinnen errichtet wird, richtet sich die Frage der Berufsbefugnis auch nach dem Ärztegesetz1998 – ÄrzteG1998, BGBl.I Nr.169.
-(3) Jeder/Jede Gesellschafter/Gesellschafterin ist allein zur Geschäftsführung und Vertretung befugt. Eine Untersagung der Berufsausübung (§§46 f) bis zur Dauer von sechs Monaten hindert die Berufsangehörigen nicht an der Zugehörigkeit zur Gesellschaft, wohl aber an der Vertretung und an der Geschäftsführung.
-(4) Über Fragen der Ausübung eines bestimmten Berufs (Abs.2) entscheiden ausschließlich die entsprechend berufsbefugten Gesellschafter/Gesellschafterinnen. Gegen den Willen jener Gesellschafter/Gesellschafterinnen, die über die den Gegenstand einer Entscheidung überwiegend betreffende Berufsberechtigung verfügen, darf keine Entscheidung getroffen werden. Alle Gesellschafter/Gesellschafterinnen müssen ihre Rechte in eigenem Namen und auf eigene Rechnung innehaben. Die treuhändige Übertragung und Ausübung von Gesellschaftsrechten ist unzulässig. Die selbständige Ausübung des zahnärztlichen Berufs darf nicht an eine Weisung oder Zustimmung der Gesellschafter/Gesellschafterinnen (Gesellschafterversammlung) gebunden werden.
-(5) Die Tätigkeit der Gesellschaft muss auf die Ausübung des zahnärztlichen bzw. ärztlichen Berufs einschließlich der erforderlichen Hilfstätigkeiten und die Verwaltung des Gesellschaftervermögens beschränkt sein.
-(6) Eine Gruppenpraxis kann nur einen Berufssitz im Bundesgebiet haben. Jeder Sitz einer Gruppenpraxis ist auch gleichzeitig Berufssitz der an ihr beteiligten Berufsangehörigen.
-(7) In der Firma der Gruppenpraxis sind jedenfalls der Name eines/einer Gesellschafters/Gesellschafterin und die in der Gruppenpraxis vertretenen Berufs- bzw. Fachrichtungen anzuführen.
-(8) Jeder/Jede einer Gruppenpraxis als persönlich haftender/haftende Gesellschafter/Gesellschafterin angehörende Angehörige des zahnärztlichen Berufs hat, insbesondere durch eine entsprechende Gestaltung des Gesellschaftsvertrags, für die Einhaltung der Bestimmungen dieses Bundesgesetzes, insbesondere der Meldepflicht gemäß §14 Abs.1 Z4, zu sorgen. Er/Sie ist für die Erfüllung seiner/ihrer Berufs- und Standespflichten persönlich verantwortlich, diese Verantwortung kann weder durch den Gesellschaftsvertrag noch durch Beschlüsse der Gesellschafter/Gesellschafterinnen oder Geschäftsführungsmaßnahmen eingeschränkt oder aufgehoben werden.
+**Zusammenarbeit im Rahmen von Gruppenpraxen**
+§ 26. (1) Die Zusammenarbeit von freiberuflich tätigen Angehörigen des zahnärztlichen Berufs, insbesondere zum Zweck der ambulanten öffentlichen Gesundheitsversorgung, kann weiters auch als selbständig berufsbefugte Gruppenpraxis in der Rechtsform einer
+- 1. offenen Gesellschaft im Sinne des § 105 Unternehmensgesetzbuch (UGB), BGBl. I Nr. 120/2005, oder
+- 2. Gesellschaft mit beschränkter Haftung (GmbH) im Sinne des GmbH-Gesetzes (GmbHG), RGBl. Nr. 58/1906,
+erfolgen.
+(2) In der Firma der Gruppenpraxis ist jedenfalls der Name eines/einer Gesellschafters/Gesellschafterin anzuführen. Gesellschafter/Gesellschafterinnen von Gruppenpraxen sind ausschließlich Mitglieder der Österreichischen Zahnärztekammer.
+(3) Eine Gruppenpraxis darf keine Organisationsdichte und -struktur einer Krankenanstalt in der Betriebsform eines selbständigen Ambulatoriums gemäß § 2 Abs. 1 Z 5 Krankenanstalten und Kuranstaltengesetz (KAKuG), BGBl. Nr. 1/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010, aufweisen. In diesem Sinne gelten folgende Rahmenbedingungen:
+- 1. Der Gruppenpraxis dürfen als Gesellschafter/Gesellschafterinnen nur zur selbständigen Berufsausübung berechtigte Angehörige des zahnärztlichen Berufs angehören.
+- 2. Andere natürliche Personen und juristische Personen dürfen der Gruppenpraxis nicht als Gesellschafter/Gesellschafterinnen angehören und daher nicht am Umsatz oder Gewinn beteiligt werden.
+- 3. Die Übertragung und Ausübung von übertragenen Gesellschaftsrechten ist unzulässig.
+- 4. Die Tätigkeit der Gruppenpraxis muss auf die
+  - a) Ausübung von Tätigkeiten im Rahmen der Berufsbefugnis der Gruppenpraxis einschließlich Hilfstätigkeiten sowie
+  - b) Verwaltung des Gesellschaftsvermögens
+beschränkt werden.
+- 5. Jeder Gesellschafter ist maßgeblich zur persönlichen Berufsausübung in der Gesellschaft verpflichtet.
+- 6. Unzulässig sind
+  - a) die Anstellung von Gesellschaftern/Gesellschafterinnen und anderen Angehörigen des zahnärztlichen Berufs sowie
+  - b) das Eingehen sonstiger zivil- oder arbeitsrechtlicher Beziehungen der Gesellschaft oder der Gesellschafter/Gesellschafterinnen zu anderen Angehörigen des zahnärztlichen Berufs oder Gesellschaften, insbesondere durch den Abschluss von freien Dienstverträgen, Werkverträgen und Leiharbeitsverhältnissen, zum Zweck der Erbringung zahnärztlichen Leistungen in der Gruppenpraxis, die über das Ausmaß einer vorübergehenden Vertretung, insbesondere auf Grund von Fortbildung, Krankheit und Urlaub, hinausgeht.
+- 7. Eine Anstellung von Angehörigen anderer Gesundheitsberufe ist nur in einem Ausmaß zulässig, das keine Regelung in einer Anstaltsordnung erfordert. Wenn das Verhältnis zwischen den Gesellschaftern/Gesellschafterinnen und den Vollzeitäquivalenten der angestellten Angehörigen anderer Gesundheitsberufe die Verhältniszahl 1:5 übersteigt oder wenn die Zahl der angestellten Angehörigen anderer Gesundheitsberufe die Zahl 30 übersteigt, wird das Vorliegen eines selbständigen Ambulatoriums vermutet. Bei Übersteigen der genannten Zahlen tritt die Vermutung des Vorliegens eines selbständigen Ambulatoriums solange nicht ein, als die zahnärztliche Verantwortung für die zahnärztliche Leistung für einen bestimmten Behandlungsfall bei einem/einer bestimmten Gesellschafter/Gesellschafterin liegt.
+- 8. Die Berufsausübung der Gesellschafter/Gesellschafterinnen darf nicht an eine Weisung oder Zustimmung der Gesellschafter/Gesellschafterinnen (Gesellschafterversammlung) gebunden werden.
+- 9. Für die Patienten/Patientinnen ist die freie Wahl des/der Behandlers/Behandlerin unter den Gesellschaftern/Gesellschafterinnen zu gewährleisten.
+(4) Eine Gruppenpraxis darf im Bundesgebiet nur einen Berufssitz haben, der zugleich Berufssitz der an ihr beteiligten Angehörigen des zahnärztlichen Berufs ist. Darüber hinaus darf eine Gruppenpraxis in Form einer Vertragsgruppenpraxis unter nachfolgenden Voraussetzungen mehrere in die Zahnärzteliste einzutragende Standorte im Bundesgebiet haben:
+- 1. Die Anzahl der Standorte darf die Anzahl der an der Gruppenpraxis beteiligten Gesellschafter/Gesellschafterinnen nicht überschreiten.
+- 2. Einer der Standorte muss zum Berufssitz der Gruppenpraxis erklärt werden.
+- 3. Jeder/Jede Gesellschafter/Gesellschafterin darf zwar unbeschadet des § 27 Abs. 2 an sämtlichen Standorten der Gruppenpraxis seinen Beruf ausüben, in diesem Fall jedoch keinen sonstigen Berufssitz haben.
+- 4. Es kann eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden.
+(5) Im Gesellschaftsvertrag ist zu bestimmen, ob und welche Gesellschafter/Gesellschafterinnen zur Geschäftsführung und Vertretung berechtigt sind. Zum Abschluss von Behandlungsverträgen für die Gesellschaft ist jeder/jede Gesellschafter/Gesellschafterin berechtigt. Die vorübergehende Untersagung (§§ 46 f) oder Unterbrechung der Berufsausübung bis zur Dauer von sechs Monaten hindert Angehörige des zahnärztlichen Berufs nicht an der Zugehörigkeit zur Gesellschaft, wohl aber an der Vertretung und an der Geschäftsführung.
+(6) Jeder/Jede Gesellschafter/Gesellschafterin ist, insbesondere durch eine entsprechende Gestaltung des Gesellschaftsvertrags, zur Einhaltung der Bestimmungen dieses Bundesgesetzes, insbesondere der Meldepflicht nach § 14 einschließlich der Vorlage des Gesellschaftsvertrages und gegebenenfalls des Bescheids über die Zulassung als Gruppenpraxis gemäß § 26b verpflichtet. Jeder/Jede Gesellschafter/Gesellschafterin ist für die Erfüllung seiner/ihrer Berufs- und Standespflicht persönlich verantwortlich, diese Verantwortung kann weder durch den Gesellschaftsvertrag noch durch Beschlüsse der Gesellschafter/Gesellschafterinnen oder Geschäftsführungsmaßnahmen eingeschränkt oder aufgehoben werden.
+(7) Soweit in diesem Bundesgesetz auf Angehörige des zahnärztlichen Berufs abgestellt wird, sind die jeweiligen Bestimmungen auf Gruppenpraxen gegebenenfalls anzuwenden.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40120488","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Gründung von Gruppenpraxen**
+§ 26a. (1) Die Gründung einer Gruppenpraxis setzt die
+- 1. Eintragung in das Firmenbuch und
+- 2. Zulassung durch den/die Landeshauptmann/Landeshauptfrau gemäß § 26b, sofern nicht
+  - a) jeder/jede Gesellschafter/Gesellschafterin bereits einen Einzelvertrag mit der örtlich zuständigen Gebietskrankenkasse hat oder die zu gründende Gruppenpraxis bereits im Stellenplan vorgesehen ist und die Voraussetzungen des Abs. 2 einschließlich der nachweislichen Befassung der Landesgesundheitsplattform im Rahmen eines Ausschusses vorliegen oder
+  - b) die Gruppenpraxis ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen zu erbringen beabsichtigt,
+voraus.
+(2) Die Gründung einer Gruppenpraxis gemäß Abs. 1 Z 2 lit. a hat nach Maßgabe des Regionalen Strukturplans Gesundheit (RSG) zu erfolgen und bedarf einer schriftlichen Anzeige an den/die zuständigen/zuständige Landeshauptmann/Landeshauptfrau über eine wechselseitige schriftliche Zusage zwischen der Gesellschaft oder Vorgesellschaft und der örtlich zuständigen Gebietskrankenkasse über einen unter Bedachtnahme auf den jeweiligen RSG abzuschließenden Gruppenpraxis-Einzelvertrag (§ 342a ASVG in Verbindung mit § 342 ASVG) hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten). Mit der Anzeige hat der/die Landeshauptmann/Landeshauptfrau unverzüglich die jeweilige Landesgesundheitsplattform im Rahmen eines Ausschusses zu befassen. Die Gründung einer Gruppenpraxis, die im Stellenplan bereits vorgesehen ist, deren Gesellschafter aber nicht bereits über einen Einzelvertrag mit der örtlich zuständigen Gebietskrankenkasse verfügen (Abs. 1 Z 2 lit. a zweiter Satzteil), ist überdies der gesetzlichen Interessenvertretung privater Krankenanstalten des betreffenden Bundeslandes anzuzeigen.
+(3) Die Gruppenpraxis darf ihre zahnärztliche Tätigkeit nur nach Eintragung in die Zahnärzteliste, die gegebenenfalls erst nach Zulassung gemäß § 26b erfolgen darf, aufnehmen.
+(4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der/die Patient/Patientin vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 26b zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40120489","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
+§ 26b. (1) Der/Die Landeshauptmann/Landeshauptfrau hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 26a beabsichtigt, zur Wahrung der Zielsetzung der
+- 1. Aufrechterhaltung einer qualitativ hochwertigen, ausgewogenen und allgemein zugänglichen ambulanten Gesundheitsversorgung und
+- 2. Wahrung des finanziellen Gleichgewichts des Systems der sozialen Sicherheit
+diese als Gruppenpraxis zur Leistungserbringung im Rahmen der ambulanten öffentlichen Gesundheitsversorgung bei Vorliegen der Voraussetzungen des Abs. 2 mit Bescheid zuzulassen. Dabei ist im Rahmen des Antrags durch Auflagen der Versorgungsauftrag der Gruppenpraxis hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten) zu bestimmen.
+(2) Eine Gesellschaft oder Vorgesellschaft ist als Gruppenpraxis zuzulassen, wenn unter Berücksichtigung der Ergebnisse der Planungen des jeweiligen RSG hinsichtlich
+- 1. der örtlichen Verhältnisse (regionale rurale oder urbane Bevölkerungsstruktur und Besiedlungsdichte) und der für die ambulante öffentliche Gesundheitsversorgung bedeutsamen Verkehrsverbindungen,
+- 2. des Inanspruchnahmeverhaltens und der Auslastung von bestehenden Leistungsanbietern, die sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen, durch Patienten/Patientinnen,
+- 3. der durchschnittlichen Belastung bestehender Leistungsanbieter gemäß Z 2 sowie
+- 4. der Entwicklungstendenzen in der Zahnmedizin.
+eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden kann.
+(3) Der/Die Landeshauptmann/Landeshauptfrau hat im Rahmen des Zulassungsverfahrens
+- 1. ein Gutachten der Gesundheit Österreich GmbH oder eines vergleichbaren Planungsinstituts einzuholen sowie
+- 2. eine begründete Stellungnahme der jeweiligen Landesgesundheitsplattform über das Vorliegen der Kriterien gemäß Abs. 2 zugrundezulegen.
+(4) Parteistellung im Sinne des § 8 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, und das Recht der Beschwerde gemäß Art. 131 Abs. 2 Bundes-Verfassungsgesetz (B-VG), BGBl. Nr. 1/1930, haben auch
+- 1. die betroffenen Sozialversicherungsträger,
+- 2. die Österreichische Zahnärztekammer sowie
+- 3. die gesetzliche Interessenvertretung privater Krankenanstalten.
+(5) Wesentliche Änderungen des Leistungsangebots (Abs. 1) bedürfen der Zulassung durch den/die Landeshauptmann/Landeshauptfrau unter Anwendung der Abs. 1 bis 4.
+(6) Der/Die Landeshauptmann/Landeshauptfrau hat unter größtmöglicher Schonung erworbener Rechte Bescheide zurückzunehmen oder abzuändern, wenn sich
+- 1. die für die Zulassung maßgeblichen Umstände geändert haben oder
+- 2. nachträglich hervorkommt, dass eine erforderliche Voraussetzung schon ursprünglich nicht bestanden hat oder
+- 3. die Auflagen des Zulassungsbescheids nach erfolglosem Verstreichen einer zur Einhaltung der Auflagen gesetzten Frist nicht eingehalten werden.
+Die Nichteinhaltung von Auflagen gemäß Z 3 ist eine Berufspflichtverletzung.
+(7) Der/Die Landeshauptmann/Landeshauptfrau hat der Österreichischen Zahnärztekammer die Zurücknahme eines Bescheids gemäß Abs. 6 unverzüglich mitzuteilen. Diese hat umgehend die Streichung der Gruppenpraxis aus der Zahnärzteliste durchzuführen.
+(8) Gegen Bescheide gemäß 1, 5 und 6 ist eine Berufung nicht zulässig.
+
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR40120490","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Berufshaftpflichtversicherung**
+§ 26c. (1) Eine freiberufliche zahnärztliche Tätigkeit darf erst nach Abschluss und Nachweis einer Berufshaftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer aufgenommen werden.
+(2) Die Mindestversicherungssumme hat für jeden Versicherungsfall zur Deckung der aus der zahnärztlichen Berufsausübung entstehenden Schadenersatzansprüche 2 000 000 Euro zu betragen. Eine Haftungshöchstgrenze darf pro einjähriger Versicherungsperiode bei einer Gruppenpraxis in der Rechtsform einer Gesellschaft mit beschränkter Haftung das Fünffache der Mindestversicherungssumme, bei sonstiger freiberuflicher zahnärztlicher Tätigkeit das Dreifache der Mindestversicherungssumme nicht unterschreiten.
+(3) Bei einer Gruppenpraxis in Rechtsform einer Gesellschaft mit beschränkter Haftung hat die Versicherung auch Schadenersatzansprüche zu decken, die gegen einen Arzt aufgrund seiner Gesellschafterstellung bestehen. Besteht die Berufshaftpflichtversicherung nicht oder nicht im vorgeschriebenen Umfang, so haften neben der Gruppenpraxis in Rechtsform einer Gesellschaft mit beschränkter Haftung auch die Gesellschafter/Gesellschafterinnen unabhängig davon, ob ihnen ein Verschulden vorzuwerfen ist, persönlich in Höhe des fehlenden Versicherungsschutzes.
+(4) Die Versicherung ist während der gesamten Dauer der zahnärztlichen Berufsausübung aufrecht zu erhalten. Der Österreichischen Zahnärztekammer ist
+- 1. im Zuge der Eintragung in die Zahnärzteliste der Abschluss sowie
+- 2. jederzeit auf Verlangen das Bestehen
+eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind verpflichtet, der Österreichischen Zahnärztekammer unaufgefordert und umgehend den Abschluss des Versicherungsvertrags sowie jeden Umstand, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, zu melden. Die Versicherer sind verpflichtet, auf Verlangen der Österreichischen Zahnärztekammer über solche Umstände Auskunft zu erteilen.
+(5) Der Ausschluss oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig. Die Versicherer sind verpflichtet, der Österreichischen Zahnärztekammer unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen über solche Umstände Auskunft zu erteilen.
+(6) Der/Die geschädigte Dritte kann den ihm/ihr zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrags auch gegen den Versicherer geltend machen. Der Versicherer und der/die ersatzpflichtige Versicherte haften als Gesamtschuldner.
+(7) Die Österreichische Zahnärztekammer hat mit dem Fachverband der Versicherungsunternehmen für die jeweiligen Haftpflichtversicherungsverträge verbindliche Rahmenbedingungen abzuschließen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40070400","since":"2006-01-01"} -->
@@ -826,13 +906,16 @@ nach den Bestimmungen des Ärztegesetzes 1998 bleiben auch nach In-Kraft-Treten 
 ist verboten.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40070433","since":"2006-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR40120487","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Berufsberechtigung**
-§60. (1) Zur Ausübung des Dentistenberufs sind Personen berechtigt, die folgende Erfordernisse erfüllen:
-- 1. die allgemeinen Berufsausübungserfordernisse gemäß §6 Abs.1 Z1 bis 4,
-- 2. einen Qualifikationsnachweis gemäß §61 und
+§ 60. (1) Zur Ausübung des Dentistenberufs sind Personen berechtigt, die folgende Erfordernisse erfüllen:
+- 1. die allgemeinen Berufsausübungserfordernisse gemäß § 6 Abs. 1 Z 1 bis 4,
+- 2. einen Qualifikationsnachweis gemäß § 61 und
 - 3. die Eintragung in die Zahnärzteliste als Dentist/Dentistin.
+(2) Für Gruppenpraxen gemäß § 26, denen als Gesellschafter/Gesellschafterinnen ein/eine oder mehrere Dentisten/Dentistinnen angehören, gelten über die entsprechenden Regelungen dieses Bundesgesetzes hinaus folgende Bestimmungen:
+- 1. In der Firma der Gruppenpraxis sind auch die in der Gruppenpraxis durch die Gesellschafter/Gesellschafterinnen vertretenen Berufe anzuführen.
+- 2. Die Berufsbefugnis der Gruppenpraxis ergibt sich aus der Berufsberechtigung der an der Gruppenpraxis als Gesellschafter/Gesellschafterinnen beteiligten Angehörigen des zahnärztlichen Berufs und Dentisten/Dentistinnen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40070434","since":"2006-01-01"} -->
@@ -911,6 +994,15 @@ ist verboten.
 **Anhängige Verfahren**
 § 71. (1) Mit Ablauf des 31. Dezember 2005 anhängige Verfahren gemäß §§ 28, 32, 33, 35 und 35a ÄrzteG 1998, in der Fassung der 6. Ärztegesetz-Novelle, die Angehörige des zahnärztlichen Berufs betreffen, sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 (2) Mit Ablauf des 31. Dezember 2005 anhängige Verfahren gemäß §§ 22, 27, 29, 30, 37, 56, 58a, 59, 62 und 63 ÄrzteG 1998, in der Fassung der 6. Ärztegesetz-Novelle, die Angehörige des zahnärztlichen Berufs betreffen, sind mit 1. Jänner 2006 nach den entsprechenden Bestimmungen dieses Bundesgesetzes fortzusetzen und abzuschließen.
+
+## § 71a
+<!-- {"label":"§ 71a","id":"NOR40120491","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Übergangsbestimmung zu Gruppenpraxen**
+§ 71a. (1) Anträge auf Durchführung eines Zulassungsverfahrens gemäß § 26b in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 sind ohne Vorliegen eines nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 61/2010 abgeschlossenen Gesamtvertrags für Gruppenpraxen mit der örtlich zuständigen Gebietskrankenkasse zurückzuweisen, sofern nicht Abs. 2 zur Anwendung kommt.
+(2) Sofern eine Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 beabsichtigt, bereits über eine wechselseitige schriftliche Zusage über den Abschluss eines Gruppenpraxis-Einzelvertrags gemäß § 342a Abs. 5 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 mit der örtlich zuständigen Gebietskrankenkasse verfügt, kann ein Zulassungsverfahren gemäß § 26b in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 auch ohne Vorliegen eines Gesamtvertrags für Gruppenpraxen durchgeführt werden.
+(3) Gruppenpraxen, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 61/2010 in die Zahnärzteliste eingetragen sind, bleiben von § 26a Abs. 1 bis 3 und § 26b in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 auch bei einem Wechsel der Rechtsform, der dem/der Landeshauptmann/Landeshauptfrau anzuzeigen ist, unberührt.
+(4) Angehörige des zahnärztlichen Berufs, Dentisten/Dentistinnen und Gruppenpraxen, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 61/2010 in die Zahnärzteliste eingetragen sind, haben den Nachweis der Berufshaftpflichtversicherung für die freiberufliche zahnärztliche Tätigkeit gemäß § 26c längstens binnen einem Jahr ab dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 61/2010 zu erbringen. § 26c Abs. 4 dritter und vierter Satz gilt sinngemäß.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40097428","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
