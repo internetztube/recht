@@ -4293,7 +4293,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40118692","since":"2010-06-16","amended_by":"BGBl. I Nr. 38/2010"} -->
+<!-- {"label":"§ 514","id":"NOR40120414","since":"2010-08-19","amended_by":"BGBl. I Nr. 64/2010"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4308,6 +4308,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (7a) Die Regelungen über die Zuständigkeit der KStA für die Verfolgung von strafbaren Handlungen gemäß § 20a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2009 gelten für strafbare Handlungen, die nach dem 1. September 2009 begangen wurden. Für vor diesem Zeitpunkt begangene strafbare Handlungen besteht eine Zuständigkeit der KStA nur nach Maßgabe des Abs. 3. Abweichend von Abs. 6 kann die KStA Verfahren wegen strafbarer Handlungen, die vor dem 1. Jänner 2009 begangen wurden und die ihr nach dem 1. September 2009 abgetreten wurden, der zuständigen Staatsanwaltschaft abtreten.
 (8) Die Bestimmungen der §§ 26 Abs. 3, 28a Abs. 1 und 70 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2009, treten mit 1. Jänner 2010 in Kraft.
 (9) Die Bestimmung des § 116 in der Fassung des Bundesgesetzes, BGBl. I Nr. 38/2010, tritt mit 1. Juli 2010 in Kraft.
+(10) Die Bestimmungen der §§ 153 Abs. 3 und 4, 172 Abs. 1 und 2, 172a, 173a, 174 Abs. 3 Z 8, 176 Abs. 1 Z 2 und 266 in der Fassung des Bundesgesetzes, BGBl. I Nr. 64/2010, treten mit 1. September 2010 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

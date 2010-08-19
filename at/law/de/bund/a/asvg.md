@@ -9963,6 +9963,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 2. diese Erklärung innerhalb von 6 Monaten nach Kundmachung des zitierten Bundesgesetzes wirksam wird, es sei denn, der Austritt wurde bereits vor dem 1. Juni 2010 erklärt.
 (5) Auf das Verfahren der Versicherungsträger ist § 18 AVG in Verbindung mit § 357 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010 bis zum Ablauf des 31. Dezember 2010 so anzuwenden, dass schriftliche Ausfertigungen von elektronisch erstellten Erledigungen oder in Form von elektronischen Dokumenten keiner Unterschrift, Beglaubigung oder Amtssignatur bedürfen.
 
+## § 654
+<!-- {"label":"§ 654","id":"NOR40121068","since":"2010-08-19","amended_by":"BGBl. I Nr. 64/2010"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 64/2010**
+§ 654. § 89 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2010 tritt mit 1. September 2010 in Kraft.
+
 ## § 655
 <!-- {"label":"§ 655","id":"NOR40119802","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
