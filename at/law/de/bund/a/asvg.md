@@ -5079,7 +5079,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 (2) Abweichend von Abs. 1 erster Satz sind die Überweisungsbeträge in Fällen, in denen die Leistungswirksamkeit der Versicherungsmonate erst ab dem 61. Kalendermonat nach dem Austritt aus dem pensionsversicherungsfreien Dienstverhältnis eintritt (§ 313 Abs. 2), bis zu diesem Zeitpunkt zu leisten bzw. zurückzuzahlen.
 
 ## § 313
-<!-- {"label":"§ 313","id":"NOR12093844","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 313","id":"NOR40121037","since":"2010-08-19","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Wirkung der Zahlung der Überweisungsbeträge**
 § 313. Die in den an einen Versicherungsträger nach § 311 dieses Bundesgesetzes, nach § 175 des Gewerblichen Sozialversicherungsgesetzes bzw. nach § 167 des Bauern-Sozialversicherungsgesetzes geleisteten bzw. zurückgezahlten Überweisungsbeträgen sowie die in den aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer geleisteten besonderen Pensionsbeiträgen berücksichtigten vollen Monate gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, sofern diese Monate in dem Überweisungsbetrag als Versicherungsmonate im Sinne dieses Bundesgesetzes berücksichtigt worden waren.
@@ -9607,7 +9607,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (2) § 162 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 ist auf Versicherungsfälle der Mutterschaft anzuwenden, die nach dem 30. Juni 2005 eintreten. § 162 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 ist darüber hinaus dann anzuwenden, wenn eine Neuberechnung des Wochengeldes spätestens bis zum Ablauf des 31. Dezember 2005 beantragt wird.
 
 ## § 625
-<!-- {"label":"§ 625","id":"NOR40114531","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 625","id":"NOR40121067","since":"2010-08-19","amended_by":"BGBl. I Nr. 63/2010"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 132/2005 (65. Novelle)**
 § 625. (1) Es treten in Kraft:
@@ -9916,6 +9916,23 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 
 **Schlussbestimmung zu Art. 22 des Bundesgesetzes BGBl. I Nr. 135/2009**
 § 650. Die §§ 19 Abs. 1 Z 2, 49 Abs. 3 Z 11, 67 Abs. 7 Z 1, 76 Abs. 2 und 3, 89 Abs. 5, 100 Abs. 1 lit. b, 107a Abs. 1, 121 Abs. 4 Z 7 lit. c und d, 123 Abs. 2 Z 1 sowie Abs. 7, 7a und 7b, 124 Abs. 1, 197 Abs. 2, 213 Abs. 1, 216 samt Überschrift, 217, 259 samt Überschrift, 269 Abs. 1 Z 1 und Abs. 3, 281 Abs. 2, 292 Abs. 2, 3 und 8, 293 Abs. 1 lit. a sublit. aa und lit. b sowie Abs. 4, 294 Abs. 4, 296 Abs. 4, 306 Abs. 2, 311 Abs. 3 lit. b, 360 Abs. 5 Z 3 und 408 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+
+## § 652
+<!-- {"label":"§ 652","id":"NOR40121081","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 61/2010 (72. Novelle)**
+§ 652. (1) Es treten in Kraft:
+- 1. mit 1. September 2010 die §§ 8 Abs. 1 Z 3 lit. l, 10 Abs. 5 erster Satz, 28 Z 2 lit. a, 32h samt Überschrift, 37 erster Satz, 74 Abs. 5, 120, 125 Abs. 1, 131 Abs. 1 und 5, 138 Abs. 1, 162 Abs. 1 und 3, 175 Abs. 4, 177 Abs. 3, 181b samt Überschrift, 192 samt Überschrift, 195 Abs. 7, 203 Abs. 2, 204 Abs. 4, 210 Abs. 1 erster Satz, 212 Abs. 3, 319a Abs. 2, 335 Abs. 3, die Überschrift des Abschnittes II des sechsten Teiles und die Überschriften des ersten, zweiten und dritten Unterabschnittes, 342 Abs. 2 und 2a Z 4, 342a samt Überschrift, 343 Abs. 1, 1a, 1b und 1c sowie Abs. 2 bis 4, 343d, 344 Abs. 2 und 3, 345 Abs. 1, 347 Abs. 4a erster und zweiter Satz, 349 Abs. 2c und 363 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010;
+- 2. rückwirkend mit 1. Jänner 2010 die §§ 104 Abs. 5, 199 Abs. 2, 214 Abs. 4, 216, 346 Abs. 6 und 351h Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010;
+- 3. rückwirkend mit 20. April 2002 die §§ 23 Abs. 6, 133 Abs. 5, 144 Abs. 4, 339 Abs. 1, 460e und 538d Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010.
+(2) Die §§ 342 Abs. 3 und 343 Abs. 5 treten mit Ablauf des 31. August 2010 außer Kraft.
+(3) § 347 Abs. 4a dritter und vierter Satz treten mit dem Zeitpunkt in Kraft, den der Bundesminister für Gesundheit durch Verordnung festsetzt, frühestens jedoch mit 1. Jänner 2011. Die Erlassung der Verordnung ist daran gebunden, dass die Österreichische Ärztekammer oder der Hauptverband darlegen, dass den Kommissionen nach den §§ 344, 345, 345a und 346 für die Beurteilung der Einhaltung der Vertragspflichten keine geeigneten Parameter zur Verfügung stehen.
+(4) Der Bundesminister für Gesundheit hat dafür zu sorgen, dass die Österreichische Ärztekammer bei der Entwicklung sektorenübergreifender Abrechnungsmodelle für den ambulanten Bereich eingebunden wird. Die Gruppenpraxen sind verpflichtet, Art und Umfang der Abrechnung ihrer Leistungen spätestens mit Ablauf des 31. Dezember 2013 auf Grundlage einer einheitlichen elektronischen Diagnosen- und Leistungsdokumentation durchzuführen.
+(5) § 125 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010 ist auf jene Versicherungsfälle anzuwenden, die nach dem 1. November 2010 eingetreten sind. Der Hauptverband hat jeweils zum 31. Oktober der Jahre 2011 bis 2013 eine Evaluierung der Aufwendungen, die durch die Neubildung der Bemessungsgrundlage für freie Dienstnehmer/Dienstnehmerinnen nach § 125 Abs. 1 entstanden sind, vorzunehmen. Der jährliche Evaluierungsbericht ist dem Bundesminister für Gesundheit vorzulegen.
+(6) Als Übergangsbestimmungen für das Vertragspartnerrecht gilt Folgendes:
+- 1. Einzelverträge mit einer Gruppenpraxis dürfen – abgesehen von der Bestimmung der Z 2 – nach In-Kraft-Treten des § 342a nur auf Grundlage von Gesamtverträgen nach § 342a Abs. 1 bis 4 oder eines Sonder-Einzelvertrages nach einheitlichen Grundsätzen nach § 342a Abs. 5 abgeschlossen werden. Gesamtverträge nach § 342a Abs. 1 bis 4 haben auch Regelungen über die Auswirkungen solcher Gesamtverträge auf bestehende Einzelverträge von Gruppenpraxen zu enthalten.
+- 2. Einzelverträge mit einer Gruppenpraxis in der Rechtsform einer offenen Gesellschaft dürfen nach In-Kraft-Treten des § 342a so lange auf Grundlage von zu diesem Zeitpunkt geltenden Gesamtverträgen abgeschlossen werden, bis Gesamtverträge nach § 342a Abs. 1 bis 4 abgeschlossen sind.
+- 3. Im Falle des Wechsels der Rechtsform einer Gruppenpraxis in die Rechtsform einer Gesellschaft mit beschränkter Haftung erlischt der Einzelvertrag, wenn kein Gruppenpraxis-Gesamtvertrag nach § 342a Abs. 1 bis 4 anwendbar ist.
 
 ## § 655
 <!-- {"label":"§ 655","id":"NOR40119802","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
