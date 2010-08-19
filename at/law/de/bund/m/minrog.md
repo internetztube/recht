@@ -1003,7 +1003,7 @@ enthalten muß. Bezieht sich der Abschlußbetriebsplan auf die Einstellung der T
 (3) Wesentliche Änderungen und Ergänzungen der Betriebspläne, besonders das Durchführen anderer als der ursprünglich vorgesehenen oder zusätzlichen Arbeiten oder Maßnahmen, bedürfen der Genehmigung der Behörde. Eine wesentliche Änderung eines Gewinnungsbetriebsplanes liegt vor, wenn die im § 116 Abs. 1 angeführten Schutzinteressen, in den Fällen des § 80 auch die in § 83 angeführten Schutzinteressen, beeinträchtigt werden. Ein Ansuchen um Genehmigung einer wesentlichen Änderung eines Gewinnungsbetriebsplanes hat die im § 113 Abs. 1 angeführten Angaben soweit zu enthalten, als dies zur Beurteilung der Auswirkungen der beabsichtigten Änderung auf die im § 116 Abs. 1 angeführten Schutzinteressen, in den Fällen des § 80 auch auf die in § 83 angeführten Schutzinteressen, erforderlich ist. Dem Ansuchen sind in den Fällen des § 80 die im § 80 Abs. 2 angeführten Unterlagen und in den Fällen des § 112 Abs. 1 zweiter Satz die im § 113 Abs. 2 angeführten Unterlagen anzuschließen, soweit diese jeweils für die beabsichtigte Änderung von Belang sind. Der Abs. 1 zweiter Satz und der Abs. 2 gelten sinngemäß. Für die Genehmigung einer wesentlichen Änderung eines Gewinnungsbetriebsplanes gilt in den Fällen des § 112 Abs. 1 zweiter Satz der § 116 sinngemäß; in den Fällen des § 80 gelten die §§ 81, 83 und 116 mit Ausnahme des Abs. 10 sinngemäß.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40078188","since":"2006-07-01","amended_by":"BGBl. I Nr. 84/2006"} -->
+<!-- {"label":"§ 116","id":"NOR40120501","since":"2010-08-19","amended_by":"BGBl. I Nr. 65/2010"} -->
 
 **Genehmigung von Gewinnungsbetriebsplänen**
 § 116. (1) Gewinnungsbetriebspläne sind, erforderlichenfalls unter Festsetzung von Bedingungen und Auflagen, wenn nötig auch nur befristet, zu genehmigen, wenn
@@ -1016,11 +1016,19 @@ enthalten muß. Bezieht sich der Abschlußbetriebsplan auf die Einstellung der T
 - 7. keine Gefährdung von dem Genehmigungswerber nicht zur Benützung überlassenen Sachen und keine über das zumutbare Maß hinausgehende Beeinträchtigung der Umwelt und von Gewässern (§ 119 Abs. 5) zu erwarten ist,
 - 8. die vorgesehenen Maßnahmen zur Sicherung der Oberflächennutzung nach Beendigung des Abbaus als ausreichend anzusehen sind und
 - 9. beim Aufschluß und/oder Abbau keine Abfälle entstehen werden, die nach dem besten Stand der Technik vermeidbar oder nicht verwertbar sind. Soweit eine Vermeidung oder Verwertung der Abfälle wirtschaftlich nicht zu vertreten ist, muß gewährleistet sein, daß die entstehenden Abfälle ordnungsgemäß entsorgt werden.
-(2) Soweit es sich nicht um den Aufschluss, den Abbau, das Speichern in geologischen Strukturen oder um untertägige Arbeiten handelt, gilt zusätzlich zu Abs. 1 Folgendes:
-- 1. Die für den zu genehmigenden Gewinnungsbetriebsplan in Betracht kommenden Bestimmungen einer auf Grund des § 10 IG-L erlassenen Verordnung sind anzuwenden.
-- 2. Sofern die vom Gewinnungsbetriebsplan oder einer emissionserhöhenden Änderung eines Gewinnungsbetriebsplanes erfasste Fläche in einem Gebiet liegt, in dem bereits eine Überschreitung eines Grenzwertes gemäß Anlage 1, 2 oder 5b IG-L oder einer Verordnung gemäß § 3 Abs. 3 IG-L vorliegt oder durch die Genehmigung zu erwarten ist, ist die Genehmigung nur dann zu erteilen, wenn
-  - a) die Emissionen durch die im Gewinnungsbetriebsplan vorgesehenen Arbeiten keinen relevanten Beitrag zur Immissionsbelastung leisten oder
-  - b) der zusätzliche Beitrag durch emissionsbegrenzende Auflagen im technisch möglichen und wirtschaftlich zumutbaren Ausmaß beschränkt wird und die zusätzlichen Emissionen erforderlichenfalls durch Maßnahmen zur Senkung der Immissionsbelastung, insbesondere auf Grund eines Programms gemäß § 9a IG-L oder eines Maßnahmenkatalogs gemäß § 10 des Immissionsschutzgesetzes - Luft in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2003, ausreichend kompensiert werden, sodass in einem realistischen Szenario langfristig keine weiteren Grenzwertüberschreitungen anzunehmen sind, sobald diese Maßnahmen wirksam geworden sind.
+(2) Soweit es sich nicht um den Aufschluss, den Abbau oder das Speichern in geologischen Strukturen oder um untertägige Arbeiten handelt, gilt zusätzlich zu Abs. 1 Folgendes: Die für den zu genehmigenden Gewinnungsbetriebsplan in Betracht kommenden Bestimmungen einer Verordnung gemäß § 10 des Immissionsschutzgesetzes-Luft (IG-L), BGBl. I Nr. 115/1997, in der jeweils geltenden Fassung, sind anzuwenden. Sofern die vom Gewinnungsbetriebsplan oder einer emissionserhöhenden Änderung eines Gewinnungsbetriebsplanes erfasste Fläche in einem Gebiet liegt, in dem bereits mehr als 35 Überschreitungen des Tagesmittelwertes für PM10 gemäß Anlage 1a zum IG-L oder eine Überschreitung
+- - des um 10 μg/m3 erhöhten Jahresmittelwertes für Stickstoffdioxid gemäß Anlage 1a zum IG-L,
+- - des Jahresmittelwertes für PM10 gemäß Anlage 1a zum IG-L,
+- - des Jahresmittelwertes für PM2,5 gemäß Anlage 1b zum IG-L,
+- - eines in einer Verordnung gemäß § 3 Abs. 5 IG-L festgelegten Immissionsgrenzwertes,
+- - des Halbstundenmittelwertes für Schwefeldioxid gemäß Anlage 1a zum IG-L,
+- - des Tagesmittelwertes für Schwefeldioxid gemäß Anlage 1a zum IG-L,
+- - des Halbstundenmittelwertes für Stickstoffdioxid gemäß Anlage 1a zum IG-L,
+- - des Grenzwertes für Blei in PM10 gemäß Anlage 1a zum IG-L oder
+- - eines Grenzwertes gemäß Anlage 5b zum IG-L
+vorliegt oder durch die im Gewinnungsbetriebsplan vorgesehenen Arbeiten zu erwarten ist, ist die Genehmigung nur dann zu erteilen, wenn
+- 1. die Emissionen durch die im Gewinnungsbetriebsplan vorgesehenen Arbeiten keinen relevanten Beitrag zur Immissionsbelastung leisten oder
+- 2. der zusätzliche Beitrag durch emissionsbegrenzende Auflagen im technisch möglichen und wirtschaftlich zumutbaren Ausmaß beschränkt wird und die zusätzlichen Emissionen erforderlichenfalls durch Maßnahmen zur Senkung der Immissionsbelastung, insbesondere auf Grund eines Programms gemäß § 9a IG-L oder eines Maßnahmenkatalogs gemäß § 10 des Immissionsschutzgesetzes-Luft in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2003, ausreichend kompensiert werden, so dass in einem realistischen Szenario langfristig keine weiteren Überschreitungen der in diesem Absatz angeführten Werte anzunehmen sind, sobald diese Maßnahmen wirksam geworden sind.
 (3) Parteien im Genehmigungsverfahren sind:
 - 1. der Genehmigungswerber,
 - 2. die Eigentümer der Grundstücke, auf deren Oberfläche der Aufschluß und/oder der Abbau erfolgt,
@@ -1067,7 +1075,7 @@ enthalten muß. Bezieht sich der Abschlußbetriebsplan auf die Einstellung der T
 § 118. Unter einer Bergbauanlage ist jedes für sich bestehende, örtlich gebundene und künstlich geschaffene Objekt zu verstehen, das den im § 2 Abs. 1 angeführten Tätigkeiten zu dienen bestimmt ist.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40078189","since":"2006-07-01","amended_by":"BGBl. I Nr. 84/2006"} -->
+<!-- {"label":"§ 119","id":"NOR40120502","since":"2010-08-19","amended_by":"BGBl. I Nr. 65/2010"} -->
 
 **Bewilligung von Bergbauanlagen**
 § 119. (1) Zur Herstellung (Errichtung) von obertägigen Bergbauanlagen sowie von Zwecken des Bergbaus dienenden von der Oberfläche ausgehende Stollen, Schächten, Bohrungen mit Bohrlöchern ab 300 m Tiefe und Sonden ab 300 m Tiefe ist eine Bewilligung der Behörde einzuholen. Das Ansuchen um Erteilung einer Herstellungs-(Errichtungs)Bewilligung hat zu enthalten:
@@ -1085,9 +1093,19 @@ Im Bedarfsfall kann die Behörde weitere Ausfertigungen verlangen.
 - 3. nach dem Stand der medizinischen und der sonst in Betracht kommenden Wissenschaften keine Gefährdung des Lebens oder der Gesundheit und keine unzumutbare Belästigung von Personen zu erwarten ist,
 - 4. keine Gefährdung von dem Bewilligungswerber nicht zur Benützung überlassenen Sachen und keine über das zumutbare Maß hinausgehende Beeinträchtigung der Umwelt und von Gewässern (Abs. 5) zu erwarten ist,
 - 5. entweder beim Betrieb der Bergbauanlage keine Abfälle entstehen werden, die nach dem besten Stand der Technik vermeidbar oder nicht verwertbar sind, oder – soweit eine Vermeidung oder Verwertung der Abfälle wirtschaftlich nicht zu vertreten ist – gewährleistet ist, dass die entstehenden Abfälle ordnungsgemäß entsorgt werden, und
-- 6. bei Aufbereitungsanlagen mit Emissionsquellen in einem Gebiet, in dem bereits eine Überschreitung eines Grenzwertes gemäß Anlage 1, 2 oder 5b IG-L oder einer Verordnung gemäß § 3 Abs. 3 IG-L vorliegt oder durch die Bewilligung zu erwarten ist,
-  - a) die Emissionen der Aufbereitungsanlage keinen relevanten Beitrag zur Immissionsbelastung leisten oder
-  - b) der zusätzliche Beitrag durch emissionsbegrenzende Auflagen im technisch möglichen und wirtschaftlich zumutbaren Ausmaß beschränkt wird und die zusätzlichen Emissionen erforderlichenfalls durch Maßnahmen zur Senkung der Immissionsbelastung, insbesondere auf Grund eines Programms gemäß § 9a IG-L oder eines Maßnahmenkatalogs gemäß § 10 des Immissionsschutzgesetzes - Luft in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2003, ausreichend kompensiert werden, sodass in einem realistischen Szenario langfristig keine weiteren Grenzwertüberschreitungen anzunehmen sind, sobald diese Maßnahmen wirksam geworden sind.
+- 6. Die für die zu bewilligende Aufbereitungsanlage mit Emissionsquellen in Betracht kommenden Bestimmungen einer Verordnung gemäß § 10 des Immissionsschutzgesetzes- Luft (IG-L), BGBl. I Nr. 115/1997, in der jeweils geltenden Fassung, sind anzuwenden. Bei Aufbereitungsanlagen mit Emissionsquellen in einem Gebiet, in dem bereits mehr als 35 Überschreitungen des Tagesmittelwertes für PM10 gemäß Anlage 1a zum IG-L oder eine Überschreitung
+- - des um 10 μg/m3 erhöhten Jahresmittelwertes für Stickstoffdioxid gemäß Anlage 1a zum IG-L,
+- - des Jahresmittelwertes für PM10 gemäß Anlage 1a zum IG-L,
+- - des Jahresmittelwertes für PM2,5 gemäß Anlage 1b zum IG-L,
+- - eines in einer Verordnung gemäß § 3 Abs. 5 IG-L festgelegten Immissionsgrenzwertes,
+- - des Halbstundenmittelwertes für Schwefeldioxid gemäß Anlage 1a zum IG-L,
+- - des Tagesmittelwertes für Schwefeldioxid gemäß Anlage 1a zum IG-L,
+- - des Halbstundenmittelwertes für Stickstoffdioxid gemäß Anlage 1a zum IG-L,
+- - des Grenzwertes für Blei in PM10 gemäß Anlage 1a zum IG-L oder
+- - eines Grenzwertes gemäß Anlage 5b zum IG-L
+vorliegt oder durch die Bewilligung zu erwarten ist, ist die Bewilligung nur dann zu erteilen, wenn
+- 1. die Emissionen der Anlage keinen relevanten Beitrag zur Immissionsbelastung leisten oder
+- 2. der zusätzliche Beitrag durch emissionsbegrenzende Auflagen im technisch möglichen und wirtschaftlich zumutbaren Ausmaß beschränkt wird und die zusätzlichen Emissionen erforderlichenfalls durch Maßnahmen zur Senkung der Immissionsbelastung, insbesondere auf Grund eines Programms gemäß § 9a IG-L oder eines Maßnahmenkatalogs gemäß § 10 des Immissionsschutzgesetzes-Luft in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2003, ausreichend kompensiert werden, so dass in einem realistischen Szenario langfristig keine weiteren Überschreitungen der in diesem Absatz angeführten Werte anzunehmen sind, sobald diese Maßnahmen wirksam geworden sind.
 Die Auflagen haben auch Maßnahmen zu umfassen, um schwere Unfälle (Abs. 1 Z 6) zu vermeiden und Auswirkungen von schweren Unfällen zu begrenzen oder zu beseitigen. Bei der Bewilligung ist auf öffentliche Interessen (Abs. 7) Bedacht zu nehmen. Bestehen Zweifel hinsichtlich der Erfüllung von Auflagen, ist die Leistung einer angemessenen Sicherstellung zu verlangen. Bei Aufbereitungsanlagen mit Emissionsquellen sind die in Betracht kommenden Bestimmungen einer auf Grund des § 10 IG-L erlassenen Verordnung anzuwenden.
 (4) Unter einer Gefährdung von Sachen ist die Möglichkeit einer bloßen Minderung des Verkehrswertes der Sache nicht zu verstehen.
 (5) Eine über das zumutbare Maß hinausgehende Beeinträchtigung der Umwelt liegt hinsichtlich Bergbauzwecken dienender Grundstücke vor, wenn sie das nach den örtlichen Verhältnissen gewöhnliche Maß erheblich überschreitet. Für benachbarte Grundstücke gilt § 109 Abs. 3 sinngemäß. Den Immissionsschutz betreffende Rechtsvorschriften bleiben hievon unberührt. Das zumutbare Maß der Beeinträchtigung von Gewässern ergibt sich aus den wasserrechtlichen Vorschriften.
@@ -1164,10 +1182,10 @@ Keine Abfallentsorgungsanlagen sind Abbauhohlräume, in die der bergbauliche Abf
 (6) „Unverschmutzter Boden“ ist Boden, der bei der Gewinnung mineralischer Rohstoffe von der obersten Schicht des Erdreichs entfernt wird und nach bundesrechtlichen und gemeinschaftsrechtlichen Vorschriften als nicht verschmutzt gilt.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40078190","since":"2006-07-01","amended_by":"BGBl. I Nr. 84/2006"} -->
+<!-- {"label":"§ 120","id":"NOR40120503","since":"2010-08-19","amended_by":"BGBl. I Nr. 65/2010"} -->
 
 **Sanierungskonzept für Bergbauanlagen**
-§ 120. (1) Die Behörde hat dem Bergbauberechtigten, der eine obertägige Bergbauanlage betreibt, die in einem Sanierungsgebiet liegt und von Anordnungen einer Verordnung gemäß § 10 des Immissionsschutzgesetzes - Luft, in der jeweils geltenden Fassung, betroffen ist, mit Bescheid aufzutragen, zur Erfüllung dieser Anordnungen innerhalb einer dem hiefür erforderlichen Zeitaufwand angemessenen Frist ein Sanierungskonzept für die Bergbauanlage vorzulegen.
+§ 120. (1) Die Behörde hat dem Bergbauberechtigten, der eine obertägige Bergbauanlage betreibt, die in einem Sanierungsgebiet liegt und von Anordnungen einer Verordnung gemäß § 10 des Immissionsschutzgesetzes Luft, in der jeweils geltenden Fassung, betroffen ist, erforderlichenfalls mit Bescheid aufzutragen, zur Erfüllung dieser Anordnungen innerhalb einer dem hiefür erforderlichen Zeitaufwand angemessenen Frist ein Sanierungskonzept für die Bergbauanlage vorzulegen.
 (2) Ist das vom Bergbauberechtigten vorgelegte Sanierungskonzept zur Erfüllung dieser Anforderungen geeignet, ist es von der Behörde –
 erforderlichenfalls unter Vorschreibung von Auflagen – zu genehmigen. Gleichzeitig ist dem Bergbauberechtigten die Verwirklichung des genehmigten Konzeptes innerhalb der Sanierungsfrist aufzutragen, die sich aus der Verordnung gemäß § 10 IG-L oder aus dem Programm gemäß § 9a IG-L ergibt.
 (3) § 119 ist auf Änderungen der Bergbauanlage zur Umsetzung des Sanierungskonzeptes nicht anzuwenden.
@@ -2207,7 +2225,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (3) Die von einer in der Anlage 3 der Gewerbeordnung 1994 angeführten Aufbereitungsanlage ausgehenden Lärmemissionen sind als Lden (Tag-Abend-Nacht-Lärmindex) und als Lnight (Nachtlärmindex) im Sinne der Verordnung gemäß § 11 Bundes-LärmG jeweils an der Aufbereitungsanlagengrenze anzugeben. Die Angabe des jeweiligen Wertes ist nur für jene Punkte der Aufbereitungsanlagengrenze erforderlich, an denen der Lden den Wert von 55 dB, A-bewertet, und bzw. oder der Lnight den Wert von 50 dB, A-bewertet, erreicht bzw. übersteigt; sonst genügt die begründete Angabe, dass der Lden den Wert von 55 dB, A-bewertet, und bzw. oder der Lnight den Wert von 50 dB, A-bewertet, unterschreitet. Es sind auf Verlangen der Behörde die für die Ausbreitungsrechnung erforderlichen weiteren schalltechnischen auf die Aufbereitungsanlage bezogenen Angaben (zB Schallleistungspegel, Schalldruckpegel, Emissionspunkte und Angaben über auf dem Betriebsgelände befindliche relevante Schallhindernisse) anzugeben.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40111541","since":"2009-11-18","amended_by":"BGBl. I Nr. 115/2009"} -->
+<!-- {"label":"§ 223","id":"NOR40120504","since":"2010-08-19","amended_by":"BGBl. I Nr. 65/2010"} -->
 
 **Inkrafttreten**
 § 223. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1999 in Kraft.
@@ -2236,6 +2254,7 @@ S. 13, zuletzt geändert durch die Richtlinie 2003/105/EG, ABl. Nr. L 345 vom 31
 - 2. im Begriff sind, die Stilllegung nach den für die Stilllegung bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 115/2009 geltenden Rechtsvorschriften abzuschließen,
 sind die §§ 114 Abs. 2, 117a, 119a und 119b nicht anzuwenden, wenn diese Abfallentsorgungsanlagen bis zum 31. Dezember 2010 tatsächlich stillgelegt sein werden.
 (20) Durch das Bundesgesetz BGBl. I Nr. 115/2009 wird die Richtlinie 2006/21/EG über die Bewirtschaftung von Abfällen aus der mineralgewinnenden Industrie und zur Änderung der Richtlinie 2004/35/EG, ABl. Nr. L 102 vom 11.04.2006 S. 15, umgesetzt.
+(21) §§ 116 Abs. 2, 119 Abs. 3 Z 6 und § 120 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2010, treten am Tag nach der Veröffentlichung im Bundesgesetzblatt in Kraft.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40026510","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
