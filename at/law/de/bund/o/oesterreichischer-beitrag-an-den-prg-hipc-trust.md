@@ -21,3 +21,8 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR40104730","since":"2009-03-26"} -->
 
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40120305","since":"2010-08-19","amended_by":"BGBl. I Nr. 71/2010"} -->
+
+§ 3. Der Gesetzestitel und der § 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2010 treten mit 26. März 2009 in Kraft.
