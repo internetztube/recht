@@ -5272,6 +5272,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmung zu Art. 24 des Bundesgesetzes BGBl. I Nr. 135/2009**
 § 322. Die §§ 2 Abs. 1 Z 3 sowie Abs. 2, 2a Überschrift sowie Abs. 1 und 2, 2b Überschrift sowie Abs. 1 und 2, 3 Abs. 1 Z 2, 8 Abs. 3, 9 Abs. 8a, 11 Abs. 1 Z 2, 23 Abs. 3a, 6 und 10, 27 Abs. 2 und 3, 38 Abs. 5 Z 1, 54 Abs. 5, 64 Abs. 1 lit. b, 68 Abs. 5, 71 Abs. 4 und 7 bis 9, 73 Abs. 1, 78 Abs. 2 Z 1 sowie Abs. 6a und 6b, 80 Abs. 2, 106 Abs. 4a, 125 Abs. 3, 128 samt Überschrift, 139a Abs. 1 Z 1 und Abs. 3, 140 Abs. 2, 3 und 7, 141 Abs. 1 lit. a sublit. aa und lit. b sowie Abs. 4, 142 Abs. 4, 144 Abs. 4, 149n Abs. 3 und 5, 149q, 149t samt Überschrift, 151 Abs. 1 und 2, 156 Abs. 2 und 182 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 
+## § 323
+<!-- {"label":"§ 323","id":"NOR40120856","since":"2010-08-19","amended_by":"BGBl. I Nr. 63/2010"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 63/2010**
+§ 323. Die §§ 140 Abs. 4 lit. c und 141 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2010 treten mit 1. September 2010 in Kraft.
+
 ## § 325
 <!-- {"label":"§ 325","id":"NOR40120858","since":"2010-08-19","amended_by":"BGBl. I Nr. 62/2010"} -->
 
