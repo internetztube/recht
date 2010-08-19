@@ -505,7 +505,7 @@ Bei Änderungen von Fachhochschul-Bachelorstudiengängen, die die Anforderungen 
 zu enthalten.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40113501","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 28a","id":"NOR40120582","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **EWR-Berufszulassung**
 § 28a. (1) Qualifikationsnachweise im gehobenen Dienst für Gesundheits- und Krankenpflege, die einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
@@ -514,7 +514,7 @@ zu enthalten.
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege im Hoheitsgebiet dieses Staates ausgeübt hat.
 (3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
 - 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen,
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen, oder
+- 2. als Angehörige von gemeinschaftsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
 - 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben,
 sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
 (4) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß §§ 29 oder 30 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege zu erteilen.
@@ -636,7 +636,7 @@ zu beschränken.
 (7) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 6 ist eine Berufung nicht zulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40099829","since":"2009-01-01","amended_by":"BGBl. I Nr. 101/2008"} -->
+<!-- {"label":"§ 35","id":"NOR40120583","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Berufsausübung**
 § 35. (1) Eine Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege kann
@@ -644,6 +644,7 @@ zu beschränken.
 - 2. im Dienstverhältnis zu einer Krankenanstalt,
 - 3. im Dienstverhältnis zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
 - 4. im Dienstverhältnis zu freiberuflich tätigen Ärzten,
+- 4a. im Dienstverhältnis zu Gruppenpraxen gemäß § 52a ÄrzteG 1998,
 - 5. im Dienstverhältnis zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten
 - 6. im Dienstverhältnis zu einer physischen Person und
 - 7. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
@@ -1463,13 +1464,14 @@ gelten die Regelungen über die Ausbildung in der Pflegehilfe.
 (5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegehilfe entsteht erst mit Eintragung.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40099830","since":"2009-01-01","amended_by":"BGBl. I Nr. 101/2008"} -->
+<!-- {"label":"§ 90","id":"NOR40120584","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Berufsausübung**
 § 90. (1) Eine Berufsausübung in der Pflegehilfe kann im Dienstverhältnis
 - 1. zu einer Krankenanstalt,
 - 2. zum Träger sonstiger unter ärztlicher oder pflegerischer Leitung oder Aufsicht stehender Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Nachsorge, der Behindertenbetreuung, der Betreuung pflegebedürftiger Menschen oder der Gewinnung von Blut oder Blutbestandteilen dienen oder die andere Gesundheitsdienste und soziale Dienste anbieten,
 - 3. zu freiberuflich tätigen Ärzten,
+- 3a. zu Gruppenpraxen gemäß § 52a ÄrzteG 1998,
 - 4. zu freiberuflich tätigen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
 - 5. zu Einrichtungen oder Gebietskörperschaften, die Hauskrankenpflege anbieten, und
 - 6. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
