@@ -984,6 +984,12 @@ weniger als 5% oder weniger als 36 Monate beträgt. Der Ruhebezug ist im Fall de
 **Entfall der Anpassung der Ruhebezüge für das Jahr 2010**
 § 49r. Die in den §§ 31, 34 Abs. 4, 44 Abs. 1 und 44k vorgesehene Anwendung des § 41 Abs. 2 und 3 des Pensionsgesetzes 1965 entfällt bis 31. Dezember 2010.
 
+## Art. 8b § 49s
+<!-- {"label":"Art. 8b § 49s","id":"NOR40120310","since":"2010-08-19","amended_by":"BGBl. I Nr. 76/2010"} -->
+
+**Entfall der Anpassung der Ruhebezüge für das Jahr 2011**
+§ 49s. Die in den §§ 31, 34 Abs. 4, 44 Abs. 1 und 44k vorgesehene Anwendung des § 41 Abs. 2 und 3 des Pensionsgesetzes 1965 entfällt bis 31. Dezember 2011.
+
 ## Art. 9 § 50
 <!-- {"label":"Art. 9 § 50","id":"NOR12016246","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
