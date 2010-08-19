@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Bankwesengesetzes, des Wertpapieraufsichtsgesetzes 2007 und der Gewerbeordnung sind auf die Tätigkeiten der ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40093713","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40120553","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -41,22 +41,22 @@ language_status: "official"
 (4) Die Österreichische Bundesfinanzierungsagentur hat nach Aufforderung durch den Bundesminister für Finanzen im Namen und für Rechnung des Bundes unter Beachtung der Ziele gemäß § 2 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986,
 - 1. Kreditoperationen für Länder durchzuführen und abzuschließen und ihnen sodann aus diesen Mitteln Darlehen zu gewähren,
 - 2. Währungstauschverträge abzuschließen, um sodann Verträge mit Ländern einzugehen, um Verpflichtungen aus Kreditoperationen dieser Länder durch inhaltliche Überbindung der Forderungen und Verpflichtungen aus diesen Währungstauschverträgen nachträglich zu ändern.
-(5) Die ÖBFA kann auch im Namen und auf Rechnung sonstiger Rechtsträger, an denen der Bund mehrheitlich beteiligt ist, oder für deren Kreditoperationen der Bund auf Grund einer Ermächtigung im Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 B-VG die Haftung als Bürge und Zahler gemäß § 1357 ABGB oder in Form von Garantien übernehmen darf, die Durchführung von Kreditoperationen besorgen.
+(5) Die ÖBFA kann auch im Namen und auf Rechnung sonstiger Rechtsträger, an denen der Bund mehrheitlich beteiligt ist, oder für deren Kreditoperationen der Bund aufgrund einer Ermächtigung im Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 B-VG die Haftung als Bürge und Zahler gemäß § 1357 ABGB oder in Form von Garantien übernehmen darf, die Verwaltung und Abwicklung von Krediten, die Durchführung von Veranlagungen, Kontendispositionen, des Zahlungsverkehrs, sowie von sonstigen Finanzoperationen besorgen.
 (6) Die ÖBFA hat im Namen und auf Rechnung des Bundes die Finanzierung der Sonderdotation für die Forschungsmilliarde durchzuführen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12051470","since":"1992-12-05"} -->
+<!-- {"label":"§ 3","id":"NOR40120554","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
 
 **Vorstand**
-§ 3. (1) Der Vorstand der ÖBFA besteht aus mindestens zwei vom Bundesminister für Finanzen zu bestellenden Geschäftsführern. Zu Geschäftsführern dürfen nur in den Bereichen des Kredit- oder des Haushaltswesens fachkundige Personen bestellt werden.
+§ 3. (1) Der Vorstand der ÖBFA besteht aus mindestens zwei vom Bundesminister für Finanzen zu bestellenden Geschäftsführern. Zu Geschäftsführern dürfen nur in den Bereichen des Kredit- oder des Haushaltswesens fachkundige Personen bestellt werden. Bei keinem der Geschäftsführer darf ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 3, 5 und 6 GewO 1994, vorliegen. Der Geschäftsführer muss über geordnete wirtschaftliche Verhältnisse verfügen und es dürfen keine Tatsachen vorliegen, aus denen sich Zweifel an seiner persönlichen Zuverlässigkeit ergeben.
 (2) Der Bundesminister für Finanzen kann den Geschäftsführern der ÖBFA Weisungen betreffend die Besorgungen der Aufgaben gemäß § 2 Abs. 1 erteilen.
 (3) Der Bundesminister für Finanzen hat die Bestellung zum Geschäftsführer zu widerrufen, wenn ein Geschäftsführer eine Weisung gemäß Abs. 2 nicht befolgt. In diesen Fällen ist unverzüglich ein neuer Geschäftsführer zu bestellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40043752","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40120555","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
 
 § 4. (1) Jeder der Geschäftsführer ist für sich alleine zur Geschäftsführung berufen. Wenn einer der Geschäftsführer gegen die Vornahme einer zur Geschäftsführung gehörenden Handlung Widerspruch erhebt, so muß dieselbe vorerst unterbleiben und ist die Entscheidung des Aufsichtsrates einzuholen.
-(2) In den folgenden Angelegenheiten hat die Vornahme von Handlungen der Geschäftsführung einstimmig mit Zustimmung des Aufsichtsrates zu erfolgen:
+(2) Die Geschäftsführung hat für folgende Handlungen die Zustimmung des Aufsichtsrates einzuholen:
 - 1. Auswahl der Währungen und Finanzierungsinstrumente,
 - 2. Auswahl der Verzinsungsform,
 - 3. Beurteilung (Rating) der Vertragspartner bei Währungstauschverträgen,
@@ -87,12 +87,13 @@ language_status: "official"
 § 7. Der Bund hat die Aufwendungen der ÖBFA unter Einrechnung allfällig geleisteter Vorschüsse in dem Ausmaß abzudecken, in dem diese die Erträge der ÖBFA übersteigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12051475","since":"1992-12-05"} -->
+<!-- {"label":"§ 8","id":"NOR40120556","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
 
 § 8. (1) Der Bundesminister für Finanzen ist berechtigt,
 - 1. von der ÖBFA Auskünfte über alle Geschäftsfälle und die Vorlage von Ausweisen in bestimmter Form und Gliederung zu verlangen,
-- 2. jederzeit in die Bücher, Schriftstücke und Datenträger der ÖBFA Einschau zu nehmen und hiezu auch Überprüfungen an Ort und Stelle vorzunehmen und
-- 3. den Abschlußprüfer der ÖBFA und sonstige sachkundige Personen mit Überprüfungen im Sinne der Z 2 zu beauftragen.
+- 2. jederzeit in die Bücher, Schriftstücke und Datenträger der ÖBFA Einschau zu nehmen und hiezu auch Überprüfungen an Ort und Stelle vorzunehmen,
+- 3. den Abschlussprüfer der ÖBFA und sonstige sachkundige Personen gegen Kostenersatz durch die ÖBFA mit Überprüfungen im Sinne der Z 2 zu beauftragen und
+- 4. die interne Revision des Bundesministers für Finanzen mit der Prüfung der ÖBFA gegen Kostenersatz durch diese zu beauftragen.
 (2) Der geprüfte Jahresabschluß und der Prüfungsbericht über den Jahresabschluß mit Anhang und Lagebericht sind dem Bundesminister für Finanzen binnen sechs Monaten nach Ablauf des Geschäftsjahres zu übermitteln.
 (3) Die ÖBFA hat eine Innenrevision einzurichten und kann sich dabei eines Wirtschaftstreuhänders bedienen.
 
@@ -101,6 +102,12 @@ language_status: "official"
 
 § 9. Die ÖBFA ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechts zu behandeln, die im Rahmen ihres gesetzlichen Aufgabenbereiches keine Erwerbszwecke verfolgt. Die Durchführung der Aufgaben gemäß § 2 und die damit verbundenen Rechtsgeschäfte unterliegen nicht den bundesgesetzlich geregelten Abgaben und Gebühren.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40120558","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 9a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12051477","since":"1992-12-05"} -->
 
@@ -108,7 +115,7 @@ language_status: "official"
 § 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40104856","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40120557","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
 
 § 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 185/1993 tritt mit 1. Jänner 1993 in Kraft.
@@ -117,6 +124,7 @@ language_status: "official"
 (5) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am Tage nach der Kundmachung dieses Bundesgesetzes in Kraft.
 (6) § 2 Abs. 2 und 5, § 4 Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 (7) § 1 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 tritt mit 1. April 2009 in Kraft.
+(8) § 1 Abs. 2 und 3, § 4 Abs. 1 und 1a sowie § 4 Abs. 2 Z 6 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2010 treten mit 1. Oktober 2010 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40104857","since":"2009-03-26"} -->
