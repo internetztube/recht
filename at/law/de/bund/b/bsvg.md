@@ -5290,6 +5290,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 5. rückwirkend mit 1. Jänner 2005 die §§ 4a Abs. 2 Z 2 und 164 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010.
 (2) § 186 Abs. 2b tritt mit Ablauf des 31. Juli 2010 außer Kraft.
 
+## § 326
+<!-- {"label":"§ 326","id":"NOR40120854","since":"2010-08-19","amended_by":"BGBl. I Nr. 64/2010"} -->
+
+**Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 64/2010**
+§ 326. § 54 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2010 tritt mit 1. September 2010 in Kraft.
+
 ## § 327
 <!-- {"label":"§ 327","id":"NOR40120162","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
 
