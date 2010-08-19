@@ -78,30 +78,31 @@ Bei Änderung von Fachhochschul-Bachelorstudiengängen, die die Anforderungen de
 § 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag von der auf Grund des Hauptwohnsitzes zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40097350","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 6b","id":"NOR40120603","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Zulassung zur Berufsausübung - EWR**
-§6b. (1) Qualifikationsnachweise in den gehobenen medizinisch-technischen Diensten, die einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
-(2) Einem Qualifikationsnachweis gemäß Abs.1 gleichgestellt ist ein einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in einem gehobenen medizinisch-technischen Dienst (Drittlanddiplom), sofern sein(e) Inhaber(in)
+§ 6b. (1) Qualifikationsnachweise in den gehobenen medizinisch-technischen Diensten, die einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist ein einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellter Ausbildungsnachweis in einem gehobenen medizinisch-technischen Dienst (Drittlanddiplom), sofern sein(e) Inhaber(in)
 - 1. in einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft zur Ausübung des entsprechenden gehobenen medizinisch-technischen Dienstes berechtigt ist und
-- 2. eine Bescheinigung des Staates gemäß Z1 darüber vorlegt, dass er (sie) drei Jahre den entsprechenden gehobenen medizinisch-technischen Dienst im Hoheitsgebiet dieses Staates rechtmäßig ausgeübt hat.
+- 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er (sie) drei Jahre den entsprechenden gehobenen medizinisch-technischen Dienst im Hoheitsgebiet dieses Staates rechtmäßig ausgeübt hat.
 (3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
-- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl.I Nr.100/2005, verfügen oder
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern(-innen) zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß §54 NAG verfügen,
+- 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
+- 2. als Angehörige von gemeinschaftsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern(-innen) zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
+- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines (einer) Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines (einer) subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben,
 sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
-(4) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs.3, denen ein Qualifikationsnachweis gemäß Abs.1 ausgestellt wurde, der einem Diplom gemäß Artikel11 lit.c, d oder e der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung im entsprechenden gehobenen medizinisch-technischen Dienst zu erteilen.
-(5) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs (§6c) oder einer Eignungsprüfung (§6d) zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem (der) Antragsteller(in) zu.
+(4) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, der einem Diplom gemäß Artikel 11 lit. c, d oder e der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung im entsprechenden gehobenen medizinisch-technischen Dienst zu erteilen.
+(5) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs (§ 6c) oder einer Eignungsprüfung (§ 6d) zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem (der) Antragsteller(in) zu.
 (6) Der (Die) Antragsteller(in) hat
-- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs.3 einen Nachweis des Aufenthaltstitels,
+- 1. einen Nachweis der Staatsangehörigkeit sowie bei Drittstaatsangehörigen gemäß Abs. 3 einen Nachweis des Aufenthaltstitels,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
 - 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
 - 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit und
 - 5. einen Nachweis eines Wohnsitzes oder eines (einer) Zustellungsbevollmächtigten in Österreich
-vorzulegen. Nachweise gemäß Z3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller(in) die Behörde umgehend zu benachrichtigen.
+vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller(in) die Behörde umgehend zu benachrichtigen.
 (7) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
-(8) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs.5 die Vorschreibung von Ausgleichsmaßnahmen erfordern, ist der (die) Antragsteller(in) berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
-- 1. neue Nachweise gemäß Abs.6 Z3 und 4 und
-- 2. bei Änderungen aktualisierte Nachweise gemäß Abs.6 Z1 und 5
+(8) Werden im Rahmen des Verfahrens wesentliche Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation festgestellt, die gemäß Abs. 5 die Vorschreibung von Ausgleichsmaßnahmen erfordern, ist der (die) Antragsteller(in) berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Das Verfahren ist auf Antrag fortzusetzen. Bei einer Aussetzung des Verfahrens von länger als sechs Monaten sind bei Antragstellung auf Fortsetzung des Verfahrens zusätzlich zu den ergänzenden Qualifikationsnachweisen und Nachweisen über Berufserfahrung
+- 1. neue Nachweise gemäß Abs. 6 Z 3 und 4 und
+- 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 6 Z 1 und 5
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 
 ## § 6c
@@ -144,20 +145,21 @@ zu beurteilen. Ein Anpassungslehrgang oder eine Eignungsprüfung, der bzw. die m
 (3) Der (Die) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen das Fachhochschulkollegium des Fachhochschul-Bachelorstudiengangs bzw. an fachhochschulischen Einrichtungen der Fachhochschulrat hat jährlich spätestens bis zum 15. März des jeweils folgenden Kalenderjahrs einen Bericht an den (die) Bundesminister(in) für Gesundheit, Familie und Jugend über die Anzahl der erfolgreich bzw. nicht erfolgreich absolvierten Anpassungslehrgänge und Eignungsprüfungen zu erstatten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40099832","since":"2009-01-01","amended_by":"BGBl. I Nr. 101/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40120604","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Berufsausübung**
-§7. (1) Eine Berufsausübung darf freiberuflich oder
+§ 7. (1) Eine Berufsausübung darf freiberuflich oder
 - 1. im Dienstverhältnis zum Träger einer Krankenanstalt oder
 - 2. im Dienstverhältnis zum Träger sonstiger unter ärztlicher Leitung bzw. ärztlicher Aufsicht stehenden Einrichtungen, die der Vorbeugung, Feststellung oder Heilung von Krankheiten oder der Betreuung pflegebedürftiger Personen dienen, oder
 - 3. im Dienstverhältnis zu freiberuflich tätigen Ärzten (Ärztinnen) oder
-- 4. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl.I Nr.101/2008
+- 4. im Dienstverhältnis zu Gruppenpraxen gemäß § 52a ÄrzteG 1998
+- 4. im Dienstverhältnis zur Justizbetreuungsagentur gemäß Justizbetreuungsagenturgesetz, BGBl. I Nr. 101/2008
 erfolgen.
 (2) Der Diätdienst und ernährungsmedizinische Beratungsdienst darf auch im Dienstverhältnis zu einem (einer) Gastgewerbetreibenden und zu Einrichtungen der Forschung, Wissenschaft und Industrie ausgeübt werden.
 (3) Der physiotherapeutische Dienst, der Diätdienst und ernährungsmedizinische Beratungsdienst, der ergotherapeutische Dienst und der logopädisch-phoniatrisch-audiologische Dienst dürfen auch
 - 1. im Dienstverhältnis zu nicht unter ärztlicher Leitung oder Aufsicht stehenden Einrichtungen erfolgen oder
 - 2. im Dienstverhältnis zu Privatpersonen ausgeübt werden,
-sofern dieser Tätigkeit eine Meldung gemäß §7a Abs.2 zugrunde liegt.
+sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
 (4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
 
 ## § 7a
@@ -704,14 +706,15 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 betraut.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40097360","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 35a","id":"NOR40120605","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Umsetzung von Gemeinschaftsrecht**
-§35a. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr.L255 vom 30.09.2005S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr.L363 vom 20.12.2006S. 141;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr.L114 vom 30.04.2002S. 6, BGBl.III Nr.133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr.L89 vom 28.03.2006S. 30, BGBl.III Nr.162/2006;
-- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr.L16 vom 23.01.2004S. 44;
-- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr.1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr.L158 vom 30.04.2004S. 77, in der berichtigten Fassung, ABl. Nr.L229 vom 29.06.2004S. 35;
+§ 35a. Durch dieses Bundesgesetz werden
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
+- 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
+- 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
+- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
 in österreichisches Recht umgesetzt.
 
 ## § 35b
