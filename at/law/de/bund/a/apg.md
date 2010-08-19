@@ -270,6 +270,14 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 83/2009 (5. Novelle)**
 § 21. § 9 Abs. 1 und 2 sowie die Anlage 2 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009 treten mit 1. August 2009 in Kraft.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR40120614","since":"2010-08-19","amended_by":"BGBl. I Nr. 62/2010"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 62/2010 (6. Novelle)**
+§ 22. Es treten in Kraft:
+- 1. mit 1. August 2010 die §§ 9 Abs. 2 sowie 15 Abs. 2 Z 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
+- 2. rückwirkend mit 1. Jänner 2005 § 15 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
