@@ -440,7 +440,7 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 (8) Die FMA hat der Europäischen Kommission Anzahl und Art jener Fälle mitzuteilen, in denen sie die Übermittlung von Angaben gemäß Abs. 3 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40117770","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40120618","since":"2010-08-19","amended_by":"BGBl. I Nr. 72/2010"} -->
 
 **Finanzinstitute aus Mitgliedstaaten in Österreich**
 § 11. (1) Die in den Nummern 2 bis 14 des Anhangs I zur Richtlinie 2006/48/EG angeführten Tätigkeiten dürfen in Österreich von einem Finanzinstitut im Sinne von Art. 4 Nummer 5 der Richtlinie 2006/48/EG mit Sitz in einem Mitgliedstaat über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit es auf Grund der Vorschriften des Sitzstaates dazu berechtigt ist und folgende Voraussetzungen erfüllt werden:
@@ -467,7 +467,7 @@ Das Finanzinstitut hat der FMA jede Änderung der Angaben nach Z 4 bis 6 schrift
 - 3. Tätigkeiten nach § 1 Abs. 2 Z 1 erbringen, haben unbeschadet der Z 2 auch § 75 einzuhalten.
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 (6) Finanzinstitute gemäß Abs. 1, die in Österreich im Wege des freien Dienstleistungsverkehrs
-- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 33 bis 41 und 94 einzuhalten;
+- 1. Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 oder 15 bis 17 erbringen, haben die §§ 34 bis 41 und 94 einzuhalten;
 - 2. Tätigkeiten nach § 1 Abs. 2 erbringen, haben die §§ 39 Abs. 3, 40 und 41 einzuhalten.
 In gleicher Weise sind je nach der ausgeübten Geschäftstätigkeit die übrigen in § 69 genannten Bundesgesetze und die auf Grund der vorgenannten Bestimmungen erlassenen Verordnungen und Bescheide einzuhalten.
 
@@ -3637,6 +3637,14 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 
 § 103m. Auf Kreditverträge und Kreditierungen, die vor dem 11. Juni 2010 geschlossen beziehungsweise gewährt wurden, ist § 33 in der Fassung vor BGBl. I Nr. 28/2010 weiter anzuwenden, soweit nicht in § 29 Abs. 3 erster Satz Verbraucherkreditgesetz –VKrG, BGBl. I Nr. 28/2010, für diese Kreditverträge und Kreditierungen die Anwendung entsprechender Bestimmungen des Verbraucherkreditgesetzes vorgesehen ist.
 
+## § 103n
+<!-- {"label":"§ 103n","id":"NOR40120647","since":"2010-08-19","amended_by":"BGBl. I Nr. 72/2010"} -->
+
+§ 103n. Nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 72/2010 gelten folgende Übergangsbestimmungen:
+- 1. bis 6. (Anm.: Treten mit 31.12.2010 in Kraft)
+- 7. (zu § 79 Abs. 4b Z 3):
+Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b Z 3 für das FMA-Geschäftsjahr 2011 unter Berücksichtigung von § 3 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2010 bis zum 30. November 2010 zu übermitteln.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3687,7 +3695,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40119869","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 107","id":"NOR40120646","since":"2010-08-19","amended_by":"BGBl. I Nr. 72/2010"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3762,6 +3770,7 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 (66) § 3 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 tritt hinsichtlich der Änderung des Datums mit dem der Kundmachung folgenden Tag in Kraft. § 3 Abs. 1 Z 9 hinsichtlich der Änderung des Verweises, § 3 Abs. 3 Z 1, § 11 Abs. 5 Z 1, § 13 Abs. 4 Z 1 und Abs. 5 Z 1, § 17 Abs. 1, § 34 Abs. 2 und 3, die Überschrift vor § 35, § 98 Abs. 3 Z 3 und 9 und § 103m in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 treten mit 11. Juni 2010 in Kraft. § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 tritt mit 1. Jänner 2011 in Kraft. § 33, § 35 Abs. 1 Z 1 lit. c und d und Abs. 2, § 98 Abs. 3 Z 4 bis 7 und 11 treten mit Ablauf des 10. Juni 2010 außer Kraft.
 (67) § 2 Z 72, § 3 Abs. 1 Z 3, § 32 Abs. 4 Z 1 und 3, § 39 Abs. 2b, § 40 Abs. 2, § 40 Abs. 2d und Abs. 3, Abs. 4 Z 1 und Abs. 8, die Überschrift vor § 40a und § 40a, § 40b Abs. 1, § 41 Abs. 1, Abs. 2, Abs. 3b, Abs. 4 und Abs. 8, § 42 Abs. 1 und Abs. 4 Z 3, § 77 Abs. 5, § 78 Abs. 9, § 93 Abs. 3 Z 4, § 98 Abs. 5, § 99 Abs. 1 und 2 und § 108 Z3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2010 treten mit 1. Juli 2010 in Kraft. § 98 Abs. 2 Z 6 und § 99 Z 8 treten mit Ablauf des 30. Juni 2010 außer Kraft.
 (68) § 5 Abs. 1 Z 6, § 28a Abs. 3 Z 1, § 82 Abs. 1 und § 93a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
+(69) Der III., XIV. und XXIV. Abschnitt der Gliederung, § 2 Z 9c, Z 23 lit. h und Z 57c, § 3 Abs. 8, § 18 samt Überschrift, § 21b Abs. 3 Z 5, § 21b Abs. 4a, § 21g Abs. 1 und 5, § 22b Abs. 9 Z 3 und Abs. 10, § 22d Abs. 1, 2, 10 und 11, § 22f Abs. 3 bis 9, § 22l Abs. 3, § 23 Abs. 1 Z 2 und 3a, Abs. 4a und 4b, 14 und 17, § 24 Abs. 2, § 25 Abs. 2, § 27, § 29a Abs. 3, Anlage 2 zu § 43 (Anm.: von Novelle nicht betroffen), § 69 Abs. 4 und 5, § 69b Z 7 bis 9, § 70 Abs. 2, 4b, 4c und 11, § 73 Abs. 1 Z 19, § 74 Abs. 3 Z 1, § 75 Abs. 1 Z 5, § 77 Abs. 5, 8 und 9, § 77a, §§ 77b und 77c samt Überschriften, § 97 Abs. 1 Z 6, § 98 Abs. 2 Z 4b und 7, § 103e Z 12, § 103f Z 2, § 103n Z 1 bis 6 und § 105 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2010 treten mit 31. Dezember 2010 in Kraft. § 103e Z 14 tritt mit Ablauf des 30. Dezember 2010 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3779,11 +3788,11 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40107626","since":"2009-07-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40120649","since":"2010-08-19"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 66/2009, zu den §§ 1, 2, 3, 4, 9, 23, 34, 37, 40, 69a, 70, 73, 93, 93a, 94, 98, 103e, 103j, 103k und 105, BGBl. Nr. 532/1993)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/64/EG des Europäischen Parlaments und des Rates vom 13. November 2007 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG (ABl. Nr. L 319 vom 5.12. 2007, S. 1) und der Richtlinie 2009/14/EG des Europäischen Parlaments und des Rates vom 11. März 2009 zur Änderung der Richtlinie 94/19/EG über Einlagensicherungssysteme im Hinblick auf die Deckungssumme und die Auszahlungsfrist (ABl. Nr. L 68 vom 13.3.2009, S. 3).
+**(Anm.: aus BGBl. I Nr. 72/2010, zu den §§ 2, 3, 11, 18, 21b, 21g, 22b, 22d, 22f, 22l, 23, 24, 25, 27, 29a, 69, 69b, 70, 73, 74, 75, 77, 77a, 77b, 77c, 97, 98, 103e, 103f, 103n und 105, BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/111/EG des Europäischen Parlaments und des Rates vom 16. September 2009 zur Änderung der Richtlinien 2006/48/EG, 2006/49/EG und 2007/64/EG hinsichtlich Zentralorganisationen zugeordneter Banken, bestimmter Eigenmittelbestandteile, Großkredite, Aufsichtsregelungen und Krisenmanagement (ABl. Nr. L 302 vom 17.11.2009, S. 97) sowie der Richtlinie 2009/83/EG der Kommission vom 27. Juli 2009 zur Änderung bestimmter Anhänge der Richtlinie 2006/48/EG des Europäischen Parlaments und des Rates mit technischen Bestimmungen über das Risikomanagement (ABl. Nr. L 196 vom 28.07.2009, S. 14) und der Richtlinie 2009/27/EG der Kommission vom 7. April 2009 zur Änderung bestimmter Anhänge der Richtlinie 2006/49/EG des Europäischen Parlaments und des Rates hinsichtlich technischer Vorschriften für das Risikomanagement (ABl. Nr. L 94 vom 08.04.2009, S. 97).
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
