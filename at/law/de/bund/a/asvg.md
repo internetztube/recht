@@ -9639,7 +9639,8 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
   - a) denen die Sachverhaltsfeststellung in Melde-, Versicherungs- und Beitragsangelegenheiten sowie in Leistungssachen überwiegend durch Erhebungen an Ort und Stelle, z. B. in Betrieben der DienstgeberInnen, übertragen ist;
   - b) denen die Überprüfung der Einhaltung der Melde- und Beitragspflicht nach § 42 Abs. 1 eigenverantwortlich obliegt;
   - c) die nach § 41a dieses Bundesgesetzes in Verbindung mit § 86 Abs. 1 EStG 1988 mit der Sozialversicherungs-, Lohn- und Kommunalsteuerprüfung betraut sind;
-- 5. im Bereich der Sozialversicherungsanstalt der gewerblichen Wirtschaft, der Sozialversicherungsanstalt der Bauern und der Versicherungsanstalt für Eisenbahnen und Bergbau die anteiligen Aufwendungen für die Einführung der EDVAnwendung nach Abs. 15 in den Jahren 2010 und 2011.
+- 5. im Bereich der Sozialversicherungsanstalt der gewerblichen Wirtschaft, der Sozialversicherungsanstalt der Bauern und der Versicherungsanstalt für Eisenbahnen und Bergbau die anteiligen Aufwendungen für die Einführung der EDVAnwendung nach Abs. 15 in den Jahren 2010 und 2011;
+- 6. bei den Gebietskrankenkassen und beim Hauptverband der Aufwand für die Vollziehung im Zusammenhang mit der Krankenversicherung der durch die Verordnung nach § 9 in die Krankenversicherung einbezogenen Bezieher und Bezieherinnen einer Leistung der Bedarfsorientierten Mindestsicherung.
 (13) Pensionen, Abfertigungen und Sterbegelder sowie Miete und Leasingaufwendungen, die bereits nach Abs. 9 abgezogen wurden, können im Rahmen der Fusionskosten nach Abs. 12 Z 1 nicht mehr berücksichtigt werden.
 (14) Für den Hauptverband sind die Abs. 9 bis 13 so anzuwenden, dass der Vergleich des Verwaltungsaufwandes des Hauptverbandes ab dem Geschäftsjahr 2005 bis zum Geschäftsjahr 2011 mit dem jährlichen Verwaltungszielwert unter Heranziehung des der Kopfquotenberechnung nach Abs. 9 zugrunde liegenden Basiswertes zu erfolgen hat, wobei der jährliche Verwaltungszielwert aus dem ab dem Geschäftsjahr 2004 um die Inflationsrate des jeweils vorangegangenen Jahres erhöhten Basiswert des Jahres 2004 besteht. Der Verbandsvorstand hat der Trägerkonferenz über eine Zielwertverfehlung zu berichten.
 (15) Im Bereich der Pensionsversicherungsanstalt erhöht der Aufwand für die Einführung einer einheitlichen prozessoptimierten und trägerübergreifenden EDVAnwendung zur Abwicklung des Kerngeschäftes der Pensionsversicherungsträger den jeweiligen jährlichen Verwaltungszielwert nach Abs. 9, und zwar im Geschäftsjahr 2010 in der Höhe von 5 % und im Geschäftsjahr 2011 in der Höhe von 5,4 %.
@@ -9920,6 +9921,13 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 
 **Schlussbestimmung zu Art. 22 des Bundesgesetzes BGBl. I Nr. 135/2009**
 § 650. Die §§ 19 Abs. 1 Z 2, 49 Abs. 3 Z 11, 67 Abs. 7 Z 1, 76 Abs. 2 und 3, 89 Abs. 5, 100 Abs. 1 lit. b, 107a Abs. 1, 121 Abs. 4 Z 7 lit. c und d, 123 Abs. 2 Z 1 sowie Abs. 7, 7a und 7b, 124 Abs. 1, 197 Abs. 2, 213 Abs. 1, 216 samt Überschrift, 217, 259 samt Überschrift, 269 Abs. 1 Z 1 und Abs. 3, 281 Abs. 2, 292 Abs. 2, 3 und 8, 293 Abs. 1 lit. a sublit. aa und lit. b sowie Abs. 4, 294 Abs. 4, 296 Abs. 4, 306 Abs. 2, 311 Abs. 3 lit. b, 360 Abs. 5 Z 3 und 408 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+
+## § 651
+<!-- {"label":"§ 651","id":"NOR40121071","since":"2010-08-19","amended_by":"BGBl. I Nr. 63/2010"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 63/2010**
+§ 651. (1) Die §§ 75, 75a samt Überschrift, 292 Abs. 4 lit. c und 293 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2010 treten mit 1. September 2010 in Kraft.
+(2) Der Bundesminister für Gesundheit überweist bis spätestens 31. Dezember 2010 an den Hauptverband als Vorauszahlung einen Betrag von 7 Millionen Euro für die Unterschiedsbeträge nach § 75a Abs. 1 und 2 der Monate September bis Dezember 2010. Die Endabrechnung erfolgt nach Vorliegen des endgültigen Gebarungsergebnisses, spätestens bis zum 31. Oktober 2011.
 
 ## § 652
 <!-- {"label":"§ 652","id":"NOR40121081","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
