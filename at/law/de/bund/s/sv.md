@@ -559,24 +559,25 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (8) Die vom Bundesministerium für Gesundheit, Familie und Jugend gemäß § 22 in der Fassung der Verordnung BGBl. II Nr. 314/2005 in fortlaufender Nummerierung aufgelegten Vignetten für die Suchtgift-Einzelverschreibung und für die Suchtgift-Dauerverschreibung behalten auch nach Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 166/2008 bis zum Ablauf des 30. Juni 2009 ihre Gültigkeit und können unterschiedslos zur Kennzeichnung eines Rezepts als Suchtgift-Einzelverschreibung oder Suchtgift-Dauerverschreibung verwendet werden. Restbestände der nicht zur Verwendung gelangenden Vignetten sind bis zum Ablauf des 15. Juli 2009 zu vernichten.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40113832","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40121305","since":"2010-08-21","amended_by":"BGBl. II Nr. 264/2010"} -->
 
 **Anhang I**
-**I.1. Stoffe und Zubereitungen gemäß §2 Abs.1 Suchtmittelgesetz:**
+**I.1. Stoffe und Zubereitungen gemäß § 2 Abs. 1 Suchtmittelgesetz:**
 **I.1.a. Folgende Drogen und daraus hergestellte Extrakte, Tinkturen und andere Zubereitungen:**
 Cannabis (Marihuana)
-- Blüten- oder Fruchtstände der zur Gattung Cannabis gehörenden Pflanzen, denen das Harz nicht entzogen worden ist ausgenommen sind
+Blüten- oder Fruchtstände der zur Gattung Cannabis gehörenden Pflanzen, denen das Harz nicht entzogen worden ist ausgenommen sind
 - - jene der Verwendung für gewerbliche Zwecke dienenden Blüten- und Fruchtstände jener Hanfsorten, die
-  - 1. im Gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten gemäß Artikel18 der Richtlinie 70/457/EWG des Rates vom 29.September 1970, ABl. Nr.L225S 1, in der geltenden Fassung oder
-  - 2. in der geltenden Fassung des Anhangs B zu Artikel3 Abs.1 der Verordnung (EWG) Nr.1164/1989 der Kommission vom 28.April 1989, ABl. Nr.L121S 4, oder
-  - 3. in der Sortenliste gemäß §65 Saatgutgesetz1997, BGBl.I Nr.72/1997, in der geltenden Fassung, angeführt sind und deren Gehalt an Tetrahydrocannabinol 0,3% nicht übersteigt, sofern ein Mißbrauch als Suchtgift ausgeschlossen ist, sowie
-  - - die nicht mit Blüten- oder Fruchtständen vermengten Samen und Blätter der zur Gattung Cannabis gehördenden (Anm.: richtig: gehörenden) Pflanzen
+  - 1. im Gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten gemäß Artikel 18 der Richtlinie 70/457/EWG des Rates vom 29. September 1970, ABl. Nr. L 225 S 1, in der geltenden Fassung oder
+  - 2. in der geltenden Fassung des Anhangs B zu Artikel 3 Abs. 1 der Verordnung (EWG) Nr. 1164/1989 der Kommission vom 28. April 1989, ABl. Nr. L 121 S 4, oder
+  - 3. in der Sortenliste gemäß § 65 Saatgutgesetz 1997, BGBl. I Nr. 72/1997, in der geltenden Fassung,
+angeführt sind und deren Gehalt an Tetrahydrocannabinol 0,3% nicht übersteigt, sofern ein Mißbrauch als Suchtgift ausgeschlossen ist, sowie
+- - die nicht mit Blüten- oder Fruchtständen vermengten Samen und Blätter der zur Gattung Cannabis gehördenden (Anm.: richtig: gehörenden) Pflanzen
 Cannabisharz (Haschisch)
-- das abgesonderte Harz der zur Gattung Cannabis gehörenden Pflanzen
+das abgesonderte Harz der zur Gattung Cannabis gehörenden Pflanzen
 Cocablätter; ausgenommen sind jene zur Aromatisierung von Lebensmitteln dienenden Extrakte aus Cocablättern, denen das Cocain, Ecgonin und alle anderen Ecgonin-Alkaloide entzogen worden sind (decocainierte Extrakte). Als decocainiert gilt ein Extrakt, dessen Gehalt an Cocain, Ecgonin oder anderen Ecgonin-Alkaloiden in Summe 1,25 ppm oder 1,25 Milligramm pro Liter oder Kilogramm nicht übersteigt. Ausgenommen sind ferner die mit einem decocainierten Extrakt aromatisierten Lebensmittel, wenn der Gehalt an Cocain, Ecgonin oder anderen Ecgonin-Alkaloiden in Summe 1,25 ppm oder 1,25 Milligramm pro Liter oder Kilogramm des Lebensmittels nicht übersteigt
 Hanf siehe Cannabis
 Mohnstrohkonzentrat
-- das Produkt, das bei der Behandlung von Mohnstroh zum Zwecke der Konzentration seiner Alkaloide erhalten wurde
+das Produkt, das bei der Behandlung von Mohnstroh zum Zwecke der Konzentration seiner Alkaloide erhalten wurde
 Opium, Rohopium
 der geronnene Saft der zur Art Papaver somniferum gehörenden Pflanzen
 **I.1.b. Folgende Stoffe:**
@@ -638,6 +639,7 @@ Levacetylmethadol
 Levomethorphan, ausgenommen Dextromethorphan
 Levomoramid
 Levophenacylmorphan
+Levo-(R(-)) Methadon (Polamidon)
 Levorphanol
 Metazocin
 Methadon
@@ -691,7 +693,7 @@ Trimeperidin
 die Isomere der unter I.1.b. angeführten Suchtgifte die Ester, Äther und Molekülverbindungen der unter I.1.b. angeführten Suchtgifte
 die Salze der unter I.1.b. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 sämtliche Zubereitungen der unter I.1.b. angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
-**I.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach I.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§2 Abs.3 Suchtmittelgesetz):**
+**I.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach I.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):**
 Levacetylmethadol
 Monoacetylmorphin, 6-Acetyl-Morphin
 Remifentanil
@@ -769,10 +771,10 @@ Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40105913","since":"2009-06-16","amended_by":"BGBl. II Nr. 173/2009"} -->
+<!-- {"label":"Anl. 5","id":"NOR40121306","since":"2010-08-21","amended_by":"BGBl. II Nr. 264/2010"} -->
 
 **Anhang V**
-V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§2 Abs.2 Suchtmittelgesetz):
+**V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
 N-Äthyl MDA
 Brolamfetamin, DOB
 Cathinon
@@ -803,24 +805,23 @@ Tenocyclidin, TCP
 Tetrahydrocannabinol, die folgenden Isomere 6a (10a), 6a (7), 7, 8, 9, 10, 9 (11) und deren stereochemischen Varianten
 TMA
 die Isomere der unter V.1. angeführten Suchtgifte
-die Ester, Äther und Molekülverbindungen der unter V.1. angeführten
-Suchtgifte
+die Ester, Äther und Molekülverbindungen der unter V.1. angeführten Suchtgifte
 die Salze der unter V.1. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
-V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach V.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§2 Abs.3 Suchtmittelgesetz):
+**V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach V.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):**
 2C-I
 2C-T-2
 2C-T-7
 Benzylpiperazin (BZP)
 MBDB
 MDE
+4-Methyl-Methcathinon
 4-MTA
 PMMA
 TMA-2
 THCA
 die Isomere der unter V.2. angeführten Suchtgifte
-die Ester, Äther und Molekülverbindungen der unter V.2. angeführten
-Suchtgifte
+die Ester, Äther und Molekülverbindungen der unter V.2. angeführten Suchtgifte
 die Salze der unter V.2. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt.
 
