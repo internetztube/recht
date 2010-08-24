@@ -13,36 +13,37 @@ language_status: "official"
 # Verbot von Streumunition
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40095968","since":"2008-01-08"} -->
+<!-- {"label":"§ 1","id":"NOR40105119","since":"2010-08-24","amended_by":"BGBl. I Nr. 41/2009"} -->
 
 **Begriffsbestimmungen**
-§1. Im Sinne dieses Bundesgesetzes bedeutet
-- 1. „Streumunition“ Behälter von Explosivstoff enthaltender Submunition, die dazu bestimmt sind, die Submunition über ein Gebiet zu verteilen, um sie vor, beim oder nach dem Aufprall zur Detonation zu bringen, nicht jedoch Leucht- oder Nebelmunition, pyrotechnische Sätze oder Munition, die für das Absprengen von Lawinen verwendet wird.
-- 2. „Vermittlung“ ein Vorgang, bei dem ein österreichischer Staatsbürger oder eine juristische Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft mit Sitz im Inland oder eine andere Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft, die vom Inland aus tätig wird,
+§ 1. Im Sinne dieses Bundesgesetzes bedeutet
+- 1. „Übereinkommen“ das Übereinkommen über Streumunition
+- 2. „Streumunition“ konventionelle Munition gemäß Art. 2 Z 2 des Übereinkommens
+- 3. „Vermittlung“ ein Vorgang, bei dem ein österreichischer Staatsbürger oder eine juristische Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft mit Sitz im Inland oder eine andere Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft, die vom Inland aus tätig wird,
   - a) Verhandlungen über ein Rechtsgeschäft führt, das die Verbringung von Streumunition aus einem Drittstaat in einen anderen Drittstaat betrifft, oder
   - b) veranlasst, dass ein solches Rechtsgeschäft zu Stande kommt, oder
   - c) Streumunition kauft oder verkauft, wenn dadurch dessen Verbringung von einem Drittstaat in einen anderen Drittstaat bewirkt wird, oder
   - d) veranlasst, dass in ihrem Eigentum befindliche Streumunition von einem Drittstaat in einen anderen Drittstaat verbracht wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40095969","since":"2008-01-08"} -->
+<!-- {"label":"§ 2","id":"NOR40105120","since":"2010-08-24","amended_by":"BGBl. I Nr. 41/2009"} -->
 
 **Verbote**
-§2. Die Entwicklung, die Herstellung, die Beschaffung, der Verkauf, die Vermittlung, die Ein-, Ausund Durchfuhr, der Gebrauch und der Besitz von Streumunition sind verboten.
+§ 2. Die Entwicklung, die Herstellung, der Erwerb, die Überlassung, die Vermittlung, die Ein-, Ausund Durchfuhr, der Gebrauch und der Besitz von Streumunition sind verboten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40095970","since":"2008-01-08"} -->
+<!-- {"label":"§ 3","id":"NOR40105121","since":"2010-08-24","amended_by":"BGBl. I Nr. 41/2009"} -->
 
 **Einschränkungen**
-§3. Nicht unter das Verbot gemäß §2 fällt
-- 1. Streumunition, die ausschließlich zu Ausbildungszwecken im Bundesheer oder im Bereich des Entminungsdienstes und Entschärfungsdienstes vorgesehen ist;
-- 2. die Ein-, Aus- und Durchfuhr, der Besitz und die Lagerung von Streumunition zur umgehenden Delaborierung oder anderweitigen Vernichtung.
+§ 3. Nicht unter das Verbot gemäß § 2 fallen
+- 1. der Erwerb, die Einfuhr, der Besitz und der Gebrauch von Streumunition ausschließlich zu Ausbildungszwecken im Bundesheer oder im Bereich des Entminungsdienstes und Entschärfungsdienstes sowie die Aus- und Durchfuhr von Streumunition an einen anderen Vertragsstaat des Übereinkommens ausschließlich zum Zweck der militärischen Ausbildung oder der Entminung und Entschärfung;
+- 2. der Erwerb, die Überlassung, die Einfuhr, der Besitz und die Lagerung von Streumunition zur umgehenden Delaborierung oder anderweitigen Vernichtung sowie die Aus- und Durchfuhr von Streumunition an einen anderen Vertragsstaat des Übereinkommens zu diesen Zwecken.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40095971","since":"2008-01-08"} -->
+<!-- {"label":"§ 4","id":"NOR40105122","since":"2010-08-24","amended_by":"BGBl. I Nr. 41/2009"} -->
 
 **Vernichtung**
-§4. Bestehende Vorräte an gemäß §2 verbotener Streumunition sind binnen eines Monats nach dem Inkrafttreten dieses Bundesgesetzes dem Bundesministerium für Landesverteidigung zu melden und durch dieses bis längstens drei Jahre nach dem Inkrafttreten dieses Bundesgesetzes gegen Kostenersatz zu vernichten.
+§ 4. Bestehende Vorräte an gemäß § 2 verbotener Streumunition sind binnen eines Monats nach dem Inkrafttreten dieses Bundesgesetzes dem Bundesministerium für Landesverteidigung und Sport zu melden und durch dieses bis längstens drei Jahre nach dem Inkrafttreten dieses Bundesgesetzes gegen Kostenersatz zu vernichten. Für Streumunition, die aus der Zeit vor dem Jahre 1955 stammt, besteht die ohne unnötigen Aufschub nachzukommende Meldepflicht gegenüber dem Bundesministerium für Inneres im Wege einer Sicherheits- oder Militärdienststelle, dem gemäß § 42 Abs. 5 des Waffengesetzes, BGBl. I Nr. 12/1997, die weitere Sicherung und Vernichtung dieser Streumunition obliegt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40095972","since":"2008-01-08"} -->
