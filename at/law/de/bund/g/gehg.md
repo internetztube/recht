@@ -3374,7 +3374,7 @@ vorgesehene Wertsicherung.
 (2) Wird der Antrag bis spätestens 30. Juni 2008 gestellt, ist die besoldungsrechtliche Stellung mit Wirksamkeit vom 1. Juli 2007 zu verbessern. Wird der Antrag nach Ablauf des 30. Juni 2008 gestellt, wird die Verbesserung der besoldungsrechtlichen Stellung mit dem Monatsersten wirksam, der dem Tag der Antragstellung folgt.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40120967","since":"2004-05-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 113","id":"NOR40125737","since":"2010-08-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Vorrückungsstichtag**
 §113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
@@ -5122,7 +5122,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40115439","since":"2010-01-14","amended_by":"BGBl. I Nr. 6/2010"} -->
+<!-- {"label":"§ 175","id":"NOR40120974","since":"2010-08-31","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Inkrafttreten**
 §175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5452,6 +5452,7 @@ Die Aufhebung des §53 tritt mit 1.März 2002 in Kraft. §121 Abs.8 tritt mit Ab
 - 7. §59a Abs.1 mit 1.September 2010.
 (64) §30 Abs.4a und 4b, §74 Abs.4a und 4b und §91 Abs.4a und 4b in der Fassung des Bundesgesetzes BGBl.I Nr.153/2009 treten mit 1. Jänner 2010 in Kraft und mit Ablauf des 31.Dezember 2011 außer Kraft. Erklärungen für das Kalenderjahr 2010 können abweichend von §30 Abs.4a, §74 Abs.4a und §91 Abs.4a bis zum 31.März 2010 abgegeben werden.
 (65) §22b samt Überschrift in der Fassung des Bundesgesetzes BGBl.I Nr. 6/2010 tritt mit 1.Jänner 2013 in Kraft.
+(66) §8, §12 Abs.1 und 1a, §42 Abs.3, §113 Abs.10 und 12 bis 14 sowie §158 Abs.3 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 treten mit 1.Jänner 2004 in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
