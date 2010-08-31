@@ -2766,7 +2766,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 81a. § 25 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist auf Vorschüsse anzuwenden, um die ab dem 1. Jänner 2003 angesucht wird. Auf Vorschüsse, um die vor diesem Zeitpunkt angesucht wurde, ist § 25 in der bis zum 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40121818","since":"2004-05-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 82","id":"NOR40125783","since":"2010-08-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Übergangsbestimmungen zu §26**
 §82. (1) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr.242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
@@ -2832,10 +2832,11 @@ Zuständig ist in beiden Fällen jene Personalstelle, die zuletzt für die Vertr
 nicht auf die dreijährige Verjährungsfrist des § 18a dieses Bundesgesetzes anzurechnen.
 
 ## § 82b
-<!-- {"label":"§ 82b","id":"NOR40089041","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 82b","id":"NOR40121160","since":"2010-08-31","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Erholungsurlaub**
-§82b. §27a Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.53/2007 ist auf Dienstverhältnisse anzuwenden, die nach In-Kraft-Treten dieser Bestimmung begründet werden.
+§82b. (1) §27a Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.53/2007 ist auf Dienstverhältnisse anzuwenden, die nach In-Kraft-Treten dieser Bestimmung begründet werden.
+(2) Vertragsbediensteten, die bis zum 31.Dezember 2010 einen Urlaubsanspruch gemäß §27a Abs.1 Z2 im Ausmaß von 240 Stunden erworben haben, bleibt dieses Urlaubsausmaß auch nach Inkrafttreten des §27a Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 gewahrt.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40019881","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -3222,7 +3223,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40115593","since":"2010-01-14","amended_by":"BGBl. I Nr. 6/2010"} -->
+<!-- {"label":"§ 100","id":"NOR40121161","since":"2010-08-31","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 §100. (1) Es treten in Kraft:
@@ -3425,6 +3426,9 @@ mit 30.September 2001,
 - 3. §39 Abs.3 mit 1.September 2010.
 (54) §73 Abs.3a und 3b in der Fassung des Bundesgesetzes BGBl.I Nr.153/2009 tritt mit 1.Jänner 2010 in Kraft und mit Ablauf des 31.Dezember 2011 außer Kraft. Erklärungen für das Kalenderjahr 2010 können abweichend von §73 Abs.3a bis zum 31.März 2010 abgegeben werden.
 (55) §2e Abs.1 und §79a in der Fassung des Bundesgesetzes BGBl.I Nr.6/2010 treten mit 1.Jänner 2013 in Kraft.
+(56) In der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 treten in Kraft:
+- 1. §3 Abs.3, §19, §26 Abs.1 und 1a, §49v Abs.2 und §82 Abs.10 und 12 bis 14 sowie der Entfall der §§11 Abs.3, 14 Abs.3, 61 Abs.3 und 71 Abs.4 mit 1.Jänner 2004,
+- 2. §27a Abs.1, 7 und 8 und §27b Abs.1 sowie der Entfall des §27a Abs.5 und 6 mit 1.Jänner 2011.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
