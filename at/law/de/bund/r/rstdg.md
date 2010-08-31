@@ -2540,7 +2540,7 @@ Es beträgt:
 § 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 65 und 78e BDG 1979.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40115704","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 207","id":"NOR40120936","since":"2010-08-31","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **5. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2657,6 +2657,17 @@ mit 1. Jänner 2002.
 (50) Art. IV Abs. 4, § 75c Abs. 7 und § 75e Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (51) Art. IIa Abs. 2, § 57a samt Überschrift, § 66 Abs. 1, § 67, § 68, § 73 zweiter und dritter Satz, § 75c Abs. 3 und 4, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 190Abs. 1. § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 treten mit 1. Jänner 2010 in Kraft.
 (52) § 72 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 tritt mit 1. Jänner 2010 in Kraft. Auf Richterinnen und Richter, die bis zum 31. Dezember 2009 Urlaubsansprüche nach § 72 Abs. 1 Z 4 in der bis zum 31. Dezember 2009 gültigen Fassung erworben haben, ist § 72 Abs. 1 Z 4 in der bis zum 31. Dezember 2009 gültigen Fassung weiterhin anzuwenden.
+(53) In der Fassung des Bundesgesetzes BGBl. I Nr. 82/2010 treten in Kraft:
+- 1. § 66 Abs. 2, § 168 Abs. 3, mit 1. Jänner 2004,
+- 2. § 190 Abs. 3 und § 197 Abs. 3 mit 1. Jänner 2008,
+- 3. § 72 Abs. 1 und § 72a Abs. 1 sowie der Entfall des § 72 Abs. 2 und 3 mit 1. Jänner 2011.
+(54) Richterinnen und Richtern, deren Urlaubsanspruch nach § 72 Abs. 1 in einer vor dem 31. Dezember 2010 geltenden Fassung, allenfalls in Verbindung mit Abs. 52, am 31. Dezember 2010 216 oder 240 Stunden beträgt, bleibt dieses Urlaubsausmaß auch nach Inkrafttreten des § 72 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2010 gewahrt.
+(55) Auf Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte, die keinen Antrag nach § 113 Abs. 10 GehG stellen,
+- 1. sind
+  - a) die §§ 66 Abs. 2, 168 Abs. 3 dieses Bundesgesetzes, § 12 Abs. 1 GehG und für die Zeit vom 1. Jänner 2004 bis zum Ablauf des 31. Dezember 2007 § 42 Abs. 3 und § 158 Abs. 3 GehG weiterhin in der am 31. Dezember 2003 geltenden Fassung anzuwenden und
+  - b) die §§ 190 Abs. 3 und 197 Abs. 3 weiterhin in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007
+anzuwenden und
+- 2. ist § 12 Abs. 1a GehG nicht anzuwenden.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40093743","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
