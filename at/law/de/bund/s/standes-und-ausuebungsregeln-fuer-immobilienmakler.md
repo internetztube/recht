@@ -64,11 +64,12 @@ language_status: "official"
 - 7. unlautere Kundenabwerbung betreiben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12087133","since":"1996-06-29"} -->
+<!-- {"label":"§ 6","id":"NOR40121307","since":"2010-09-01","amended_by":"BGBl. II Nr. 268/2010"} -->
 
 **Inserate**
-§6. (1) Aus Inseraten muß hervorgehen, daß sie von einem Immobilienmakler stammen. Ein Hinweis auf eine Provisionspflicht des Auftraggebers und auf die Höhe der Provision ist abweichend von §4 Abs.1 Z2 nicht erforderlich.
+§ 6. (1) Aus Inseraten muß hervorgehen, daß sie von einem Immobilienmakler stammen. Ein Hinweis auf eine Provisionspflicht des Auftraggebers und auf die Höhe der Provision ist abweichend von § 4 Abs. 1 Z 2 nicht erforderlich.
 (2) Machen Immobilienmakler Kaufpreisangaben in Inseraten, so ist im Falle der Angabe einer Anzahlung auf die Höhe der laufenden Rückzahlung sowie auf den Gesamtbetrag hinzuweisen.
+(3) In Inseraten über Mietwohnungen haben Immobilienmakler Angaben über die monatliche Belastung in Form der Gesamtbelastung sowie – sofern es sich nicht um einen Pauschalmietzins handelt – Angaben über den Hauptmietzins, die Betriebs- und Heizkostenakonti und die Umsatzsteuer zu machen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12087134","since":"1996-06-29"} -->
@@ -165,29 +166,28 @@ darf den im Abs. 2 jeweils angeführten Höchstbetrag nicht übersteigen.
 (2) Der Höchstbetrag gemäß Abs. 1 Z 2 darf höchstens von einem Baurechtszins für 45 Jahre berechnet werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12087146","since":"1996-06-29"} -->
+<!-- {"label":"§ 19","id":"NOR40121308","since":"2010-09-01","amended_by":"BGBl. II Nr. 268/2010"} -->
 
-**Vermittlung von Bestandverträgen**
-§19. (1) Die Provision oder sonstige Vergütung für die Vermittlung der Haupt- oder Untermiete von Geschäftsräumen aller Art (Lokalen, Verkaufsräumen, Magazinen, Garagen, Werkstätten, Arbeits-, Büro- oder Kanzleiräumen, Lager- und Einstellplätzen usw.) und der Haupt- oder Untermiete von Wohnungen und Einfamilienhäusern darf den Betrag des dreifachen monatlichen Bruttomietzinses (§24) nicht übersteigen.
-(2) Die Beschränkung des Abs.1 hinsichtlich des Höchstbetrages der Provision oder sonstigen Vergütung gilt nicht, wenn die Vermittlung der Miete von Wohnungen zum Zwecke der Unterbringung von Mietern erfolgt, denen eine Ersatzwohnung zur Verfügung gestellt wird, sofern der Immobilienmakler nur mit dem ihn beauftragenden Eigentümer oder Bauorganisator eine Vereinbarung über eine Provision oder sonstige Vergütung trifft.
+**Vergütung bei der Vermittlung von Mietverträgen über Geschäftsräume**
+§ 19. (1) Die mit dem Mieter vereinbarte Provision oder sonstige Vergütung für die Vermittlung eines unbefristeten oder auf mehr als drei Jahre befristeten Haupt- oder Untermietvertrages über Geschäftsräume aller Art (Lokale, Verkaufsräume, Magazine, Garagen, Werkstätten, Arbeits-, Büro- oder Kanzleiräume, Lager- und Einstellplätze usw.) darf den Betrag des dreifachen monatlichen Bruttomietzinses (§ 24) nicht übersteigen. Ist der Mietvertrag auf mindestens zwei, jedoch nicht mehr als drei Jahre befristet, so darf die Vergütung den Betrag des zweifachen monatlichen Bruttomietzinses nicht übersteigen. Ist der Mietvertrag auf weniger als zwei Jahre befristet, so darf die Vergütung den Betrag des einfachen monatlichen Bruttomietzinses nicht übersteigen.
+(2) Die mit dem Vermieter vereinbarte Provision oder sonstige Vergütung für die Vermittlung eines befristeten oder unbefristeten Haupt- oder Untermietvertrages über Geschäftsräume darf den Betrag des dreifachen monatlichen Bruttomietzinses nicht übersteigen.
+(3) Wird für den Fall einer Verlängerung eines befristeten Mietvertrages über Geschäftsräume aller Art eine weitere Provision oder sonstige Vergütung vereinbart und beträgt die Mietdauer insgesamt höchstens drei Jahre, so darf die weitere Provision oder sonstige Vergütung jenen Betrag nicht übersteigen, der die zuerst vereinbarte Provision oder sonstige Vergütung auf jenen Betrag ergänzt, der unter Berücksichtigung der gesamten Vertragsdauer den jeweils festgelegten Höchstbetrag der Provision oder sonstigen Vergütung bildet. Wird für den Fall einer Verlängerung eines befristeten Mietvertrages über Geschäftsräume aller Art eine weitere Provision oder sonstige Vergütung vereinbart und beträgt die Mietdauer insgesamt mehr als drei Jahre oder wird für den Fall der Umwandlung des befristeten in einen unbefristeten Mietvertrag eine weitere Provision oder sonstige Vergütung vereinbart, so darf sowohl die mit dem Mieter als auch die mit dem Vermieter vereinbarte weitere Provision oder sonstige Vergütung jenen Betrag nicht übersteigen, der die zuerst vereinbarte Provision oder sonstige Vergütung auf den dreifachen monatlichen Bruttomietzins ergänzt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12087147","since":"1996-06-29"} -->
+<!-- {"label":"§ 20","id":"NOR40121309","since":"2010-09-01","amended_by":"BGBl. II Nr. 268/2010"} -->
 
-**Vermittlung befristeter Mietverhältnisse**
-§20. (1) Die mit dem Mieter vereinbarte Provision oder sonstige Vergütung für die Vermittlung eines kürzer als auf zwei Jahre befristeten Mietverhältnisses darf den Betrag des einfachen monatlichen Bruttomietzinses nicht übersteigen.
-(2) Die mit dem Mieter vereinbarte Provision oder sonstige Vergütung für die Vermittlung eines mindestens auf zwei Jahre, jedoch höchstens auf drei Jahre befristeten Mietverhältnisses darf den Betrag des zweifachen monatlichen Bruttomietzinses nicht übersteigen.
-(3) Wird für den Fall einer Verlängerung eines befristeten Mietverhältnisses eine weitere Provision oder sonstige Vergütung vereinbart und beträgt die Mietdauer insgesamt mindestens zwei Jahre, jedoch nicht mehr als drei Jahre, so darf die weitere Provision oder sonstige Vergütung jenen Betrag nicht übersteigen, der die zuerst vereinbarte Provision oder sonstige Vergütung auf den zweifachen monatlichen Bruttomietzins ergänzt. Wird für den Fall einer Verlängerung eines befristeten Mietverhältnisses eine weitere Provision oder sonstige Vergütung vereinbart und beträgt die Mietdauer insgesamt mehr als drei Jahre oder wird für den Fall der Umwandlung des befristeten in ein unbefristetes Mietverhältnis eine
-weitere Provision oder sonstige Vergütung vereinbart, so darf die
-weitere Provision oder sonstige Vergütung jenen Betrag nicht übersteigen, der die zuerst vereinbarte Provision oder sonstige Vergütung auf den dreifachen monatlichen Bruttomietzins ergänzt.
+**Vergütung bei der Vermittlung von Mietverträgen über Wohnungen und Einfamilienhäuser**
+§ 20. (1) Die mit dem Mieter vereinbarte Provision oder sonstige Vergütung für die Vermittlung eines unbefristeten oder auf mehr als drei Jahre befristeten Haupt- oder Untermietvertrages über eine Wohnung oder ein Einfamilienhaus darf den Betrag des zweifachen monatlichen Bruttomietzinses (§ 24) nicht übersteigen. Ist der Mietvertrag auf nicht mehr als drei Jahre befristet, so darf die Vergütung den Betrag des einfachen monatlichen Bruttomietzinses nicht übersteigen.
+(2) Die mit dem Vermieter vereinbarte Provision oder sonstige Vergütung für die Vermittlung eines befristeten oder unbefristeten Haupt- oder Untermietvertrages über eine Wohnung oder ein Einfamilienhaus darf den Betrag des dreifachen monatlichen Bruttomietzinses nicht übersteigen. Dies gilt nicht für die Vermittlung eines Mietvertrages über Wohnungen, die Mietern als Ersatzwohnungen zur Verfügung gestellt werden, sofern der Immobilienmakler nur mit dem ihn beauftragenden Eigentümer oder Bauorganisator eine Vereinbarung über eine Provision oder sonstige Vergütung trifft.
+(3) Wird für den Fall einer Verlängerung eines befristeten Mietvertrages über eine Wohnung oder ein Einfamilienhaus eine weitere Provision oder sonstige Vergütung vereinbart, so darf die weitere Provision oder sonstige Vergütung jenen Betrag nicht übersteigen, der die zuerst vereinbarte Provision oder sonstige Vergütung auf jenen Betrag ergänzt, der unter Berücksichtigung der gesamten Vertragsdauer den Höchstbetrag der Provision oder sonstigen Vergütung bildet, höchstens jedoch einem halben monatlichen Bruttomietzins entspricht. Wird für den Fall der Umwandlung des befristeten Mietvertrages über eine Wohnung oder ein Einfamilienhaus in einen unbefristeten Mietvertrag eine weitere Provision oder sonstige Vergütung vereinbart, so darf sowohl die mit dem Mieter als auch die mit dem Vermieter vereinbarte weitere Provision oder sonstige Vergütung jenen Betrag nicht übersteigen, der die zuerst vereinbarte Provision oder sonstige Vergütung auf den Höchstbetrag nach § 20 Abs. 1 oder Abs. 2 ergänzt, höchstens jedoch einem halben monatlichen Bruttomietzins entspricht.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12087148","since":"1996-06-29"} -->
+<!-- {"label":"§ 21","id":"NOR40121310","since":"2010-09-01","amended_by":"BGBl. II Nr. 268/2010"} -->
 
-**Vermittlung von Mietverhältnissen durch Hausverwalter**
-§21. (1) Vermittelt ein Immobilienverwalter ein Mietverhältnis an einer Wohnung, die in einem Haus gelegen ist, mit dessen Verwaltung er betraut ist, so darf die Provision oder sonstige Vergütung den Betrag des zweifachen monatlichen Bruttomietzinses nicht übersteigen.
-(2) Vermittelt ein Immobilienverwalter ein gemäß §20 Abs.1 oder 2 befristetes Mietverhältnis an einer Wohnung, die in einem von ihm verwalteten Haus gelegen ist, so gelten die im §20 Abs.1 oder 2 genannten Höchstbeträge.
-(3) Vermittelt ein Immobilienverwalter ein Mietverhältnis an einer Wohnung, an der Wohnungseigentum besteht, und ist der Auftraggeber nicht Mehrheitseigentümer der Liegenschaft, so gelten die in den §§19 und 20 genannten Höchstbeträge.
+**Vergütung bei der Vermittlung von Mietverträgen durch Hausverwalter**
+§ 21. (1) Vermittelt ein Immobilienverwalter einen Mietvertrag über eine Wohnung, die in einem Haus gelegen ist, mit dessen Verwaltung er betraut ist, so darf die mit dem Mieter vereinbarte Provision oder sonstige Vergütung die Hälfte der nach § 20 Abs. 1 zu berechnenden Beträge nicht übersteigen. § 20 Abs. 3 ist sinngemäß anzuwenden. Die mit dem Vermieter vereinbarte Provision oder sonstige Vergütung darf den Betrag des zweifachen monatlichen Bruttomietzinses nicht übersteigen.
+(2) Vermittelt ein Immobilienverwalter einen kürzer als auf zwei Jahre befristeten Mietvertrag über eine Wohnung, die in einem von ihm verwalteten Haus gelegen ist, so darf die mit dem Vermieter vereinbarte Provision oder sonstige Vergütung den Betrag des einfachen monatlichen Bruttomietzinses nicht übersteigen.
+(3) Abs. 1 und 2 sind nicht anzuwenden, wenn an der vermittelten Wohnung Wohnungseigentum besteht und der Auftraggeber nicht Mehrheitseigentümer der Liegenschaft ist.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12087149","since":"1996-06-29"} -->
@@ -234,10 +234,10 @@ weitere Provision oder sonstige Vergütung jenen Betrag nicht übersteigen, der 
 (3) Die mit dem Verpächter und mit dem Vorpächter vereinbarte Provision oder sonstige Vergütung für die Vermittlung einer Abgeltung für Investitionen oder Einrichtungsgegenstände darf jeweils fünf Prozent des vom Pächter hiefür geleisteten Betrages nicht übersteigen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12087154","since":"1996-06-29"} -->
+<!-- {"label":"§ 27","id":"NOR40121311","since":"2010-09-01","amended_by":"BGBl. II Nr. 268/2010"} -->
 
-**Vermittlung sonstiger Gebrauchs- und Nutzungsrechte**
-§27. Die Provision oder sonstige Vergütung für eine nicht unter die §§18 bis 26 fallende Vermittlung von Verträgen, aus denen ein Nutzungs- oder Gebrauchsrecht an Geschäftsräumen aller Art oder an Wohnungen oder Einfamilienhäusern erfließt, darf den Betrag des dreifachen monatlichen Bruttoentgeltes nicht übersteigen. §19 Abs.2 sowie §§20 bis 22 und 24 sind sinngemäß anzuwenden.
+**Vergütung bei der Vermittlung sonstiger Gebrauchs- und Nutzungsrechte**
+§ 27. Die mit dem Überlasser vereinbarte Provision oder sonstige Vergütung für eine nicht unter die §§ 18 bis 26 fallende Vermittlung von Verträgen, aus denen ein Nutzungs- oder Gebrauchsrecht an Geschäftsräumen aller Art oder an Wohnungen oder Einfamilienhäusern erfließt, darf den Betrag des dreifachen monatlichen Bruttoentgeltes nicht übersteigen. Die mit dem Gebrauchs- oder Nutzungsberechtigten vereinbarte Provision oder sonstige Vergütung für eine nicht unter die §§ 18 bis 26 fallende Vermittlung von Verträgen, aus denen ein Nutzungs- oder Gebrauchsrecht an Wohnungen oder Einfamilienhäusern erfließt, darf den Betrag des zweifachen monatlichen Bruttoentgeltes nicht übersteigen. §§ 20 bis 22 und 24 sind sinngemäß anzuwenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40121312","since":"2010-08-26","amended_by":"BGBl. II Nr. 268/2010"} -->
@@ -247,3 +247,9 @@ weitere Provision oder sonstige Vergütung jenen Betrag nicht übersteigen, der 
 § 28. (1) Gleichzeitig mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 16. Juni 1978, BGBl. Nr. 323, über Ausübungsregeln für Immobilienmakler, zuletzt geändert durch die Verordnung BGBl. Nr. 66/1994, außer Kraft.
 (2) § 15 Abs. 2 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 490/2001 tritt mit 1. Jänner 2002 in Kraft.
 (3) Die §§ 6 Abs. 3 19, 20, 21, 27 und 29 samt Überschriften in der Fassung der Verordnung BGBl. II Nr. 268/2010 treten mit 1. September 2010 in Kraft.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40121313","since":"2010-09-01","amended_by":"BGBl. II Nr. 268/2010"} -->
+
+**Übergangsbestimmungen**
+§ 29. Auf die im Zeitpunkt des Inkrafttretens der Verordnung BGBl. II Nr. 268/2010 bereits vereinbarten Provisionen und sonstigen Vergütungen sind die bisherigen Vorschriften weiterhin anzuwenden.
