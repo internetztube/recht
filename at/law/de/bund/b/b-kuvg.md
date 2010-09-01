@@ -601,6 +601,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (2) Das Ruhen von Rentenansprüchen nach diesem Bundesgesetz tritt nicht ein, wenn
 - 1. die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt,
 - 2. der Auslandsaufenthalt auf dienstlichem Auftrag beruht oder in einem Kalenderjahr zwei Monate nicht überschreitet.
+(2a) Das Ruhen von Leistungsansprüchen tritt ferner in den Fällen des Abs. 1 erster und zweiter Satz nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes oder die Untersuchungshaft durch Hausarrest nach § 173a der Strafprozessordnung 1975 vollzogen wird.
 (3) Im Falle des Auslandsaufenthaltes tritt ferner das Ruhen nicht ein, wenn
 - 1. durch ein zwischenstaatliches Übereinkommen oder durch eine Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, zur Wahrung der Gegenseitigkeit anderes bestimmt wird;
 - 2. die Versicherungsanstalt dem Anspruchsberechtigten die Zustimmung zum Auslandsaufenthalt erteilt. Die Zustimmung ist zu erteilen, wenn
