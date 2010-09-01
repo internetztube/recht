@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Kranken-, Unfall- und Pensionsversicherung einiger Gruppen im Inland freiberuflich selbständig Erwerbstätiger nach Maßgabe der folgenden Bestimmungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40071657","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40120580","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Pflichtversicherung**
 § 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
@@ -30,7 +30,7 @@ language_status: "official"
 (2) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Unfall- und Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
 - 1. die ordentlichen Kammerangehörigen einer Ärztekammer, wenn sie freiberuflich tätig und nicht als Wohnsitzärzte (§ 47 des Ärztegesetzes 1998, BGBl. I Nr. 169) in die Ärzteliste eingetragen sind;
 - 2. die Mitglieder der Österreichischen Zahnärztekammer, ausgenommen Angehörige des Dentistenberufs, wenn sie freiberuflich tätig und nicht als Wohnsitzzahnärzte/Wohnsitzzahnärztinnen (§ 29 des Zahnärztegesetzes, BGBl. I Nr. 126/2005) in die Zahnärzteliste eingetragen sind.
-Als freiberufliche Tätigkeit gilt auch die Behandlung von Pfleglingen der Sonderklasse im Sinne des § 49 Abs. 3 Z 26 ASVG.
+Eine freiberufliche Tätigkeit ist auch eine Tätigkeit im Rahmen einer Gruppenpraxis nach § 52a Abs. 1 Z 1 ÄrzteG 1998 bzw. nach § 26 Abs. 1 Z 1 ZÄG oder als (geschäftsführender) Gesellschafter einer Gruppenpraxis nach § 52a Abs. 1 Z 2 ÄrzteG 1998 bzw. nach § 26 Abs. 1 Z 2 ZÄG. Als freiberufliche Tätigkeit gilt auch die Behandlung von Pfleglingen der Sonderklasse im Sinne des § 49 Abs. 3 Z 26 ASVG.
 (3) Die Pflichtversicherung in der Pensionsversicherung besteht nur, wenn sie das 15. Lebensjahr vollendet haben.
 
 ## § 3
