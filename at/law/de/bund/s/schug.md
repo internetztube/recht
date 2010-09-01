@@ -229,27 +229,35 @@ Zuständig für die Annahme der Anmeldung und für die Untersagung ist der Schul
 (4) Während der individuellen Berufs(bildungs)orientierung sind die Schüler in einem ihrem Alter, ihrer geistigen und körperlichen Reife sowie den sonstigen Umständen entsprechenden Ausmaß zu beaufsichtigen. Die Festlegung geeigneter Aufsichtspersonen hat unter Anwendung des § 44a auf Vorschlag der Erziehungsberechtigten bzw. derjenigen Einrichtung zu erfolgen, die der Schüler zum Zweck der individuellen Berufs(bildungs)orientierung zu besuchen beabsichtigt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40019401","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 14","id":"NOR40119622","since":"2010-09-01","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **Unterrichtsmittel**
-§14. (1) Unterrichtsmittel sind Hilfsmittel, die der Unterstützung oder der Bewältigung von Teilaufgaben des Unterrichtes und zur Sicherung des Unterrichtsertrages dienen.
-(2) Unterrichtsmittel müssen nach Inhalt und Form dem Lehrplan der betreffenden Schulstufe entsprechen und nach Material, Darstellung und sonstiger Ausstattung zweckmäßig und für die Schüler der betreffenden Schulstufe geeignet sein.
+§ 14. (1) Unterrichtsmittel sind Hilfsmittel, die der Unterstützung oder der Bewältigung von Teilaufgaben des Unterrichtes und zur Sicherung des Unterrichtsertrages dienen.
+(2) Unterrichtsmittel müssen nach Inhalt und Form dem Lehrplan der betreffenden Schulstufe sowie der Kompetenzorientierung der Schulart (Bildungsstandards, abschließende Prüfung) entsprechen. Sie haben nach Material, Darstellung und sonstiger Ausstattung zweckmäßig und für die Schüler der betreffenden Schulstufe geeignet zu sein.
 (3) Der zuständige Bundesminister kann nach den Erfordernissen für die Erfüllung des Lehrplanes der einzelnen Schularten durch Verordnung bestimmen, mit welchen Unterrichtsmitteln der Schulerhalter eine Schule mindestens auszustatten hat (Grundausstattung mit Unterrichtsmitteln).
-(4) Der Lehrer darf nur solche Unterrichtsmittel im Unterricht einsetzen, die nach dem Ergebnis seiner gewissenhaften Prüfung den Voraussetzungen nach Abs.2 entsprechen oder vom zuständigen Bundesminister als für den Unterrichtsgebrauch geeignet erklärt worden sind (Abs.5).
-(5) Auf Antrag des Urhebers, Herausgebers, Verlegers oder Herstellers hat der zuständige Bundesminister ein Unterrichtsmittel als für den Unterrichtsgebrauch geeignet zu erklären, wenn es den Voraussetzungen nach Abs.2 entspricht. Diese Eignungserklärung darf sich nicht auf Lesestoffe (Originaltexte der Literatur) oder auf Arbeitsmittel (Behelfe zum Schreiben, Zeichnen, Messen, Rechnen und für den praktischen Unterricht sowie Fachskizzen) beziehen.
+(4) Der Lehrer darf nur solche Unterrichtsmittel im Unterricht einsetzen, die nach dem Ergebnis seiner gewissenhaften Prüfung den Voraussetzungen nach Abs. 2 entsprechen oder vom zuständigen Bundesminister als für den Unterrichtsgebrauch geeignet erklärt worden sind (Abs. 5).
+(5) Auf Antrag des Urhebers, Herausgebers, Verlegers oder Herstellers hat der zuständige Bundesminister ein Unterrichtsmittel als für den Unterrichtsgebrauch geeignet zu erklären, wenn es den Voraussetzungen nach Abs. 2 entspricht und dessen Anschaffung und Einsatz im Unterricht wirtschaftlich, sparsam sowie zweckmäßig ist. Diese Eignungserklärung darf sich nicht auf Lesestoffe (Originaltexte der Literatur) oder auf Arbeitsmittel (Behelfe zum Schreiben, Zeichnen, Messen, Rechnen und für den praktischen Unterricht sowie Fachskizzen) beziehen.
 (6) Das Schulforum bzw., wo ein solches nicht eingerichtet ist, die Schulkonferenz (in Schulen, die in Fachabteilungen gegliedert sind, die Abteilungskonferenz) hat festzulegen, mit welchen Unterrichtsmitteln (ausgenommen Lesestoffe und Arbeitsmittel) die Schüler auszustatten sind. Der Klassenvorstand hat den Schülern bis zum Ende des Unterrichtsjahres die im nächsten Schuljahr erforderlichen Unterrichtsmittel bekanntzugeben.
 (7) Das Schulforum bzw. der Schulgemeinschaftsausschuß können Richtlinien über die Wiederverwendung von Schulbüchern in der Schule erstellen.
 (8) Die vorstehenden Absätze sind auf Unterrichtsmittel für den Religionsunterricht nicht anzuwenden.
 (9) Mit welchen Lesestoffen und Arbeitsmitteln die Schüler auszustatten sind, hat der Lehrer nach den Erfordernissen für die Erfüllung des Lehrplanes festzulegen, wobei er aus didaktischen Gründen oder zum Zweck der Arbeitsvereinfachung auch Richtlinien hinsichtlich der Art, Größe und Ausstattung von Arbeitsmitteln geben kann.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40019402","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40119623","since":"2010-09-01","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **Eignungserklärung von Unterrichtsmitteln**
-§15. (1) Bevor der zuständige Bundesminister ein Unterrichtsmittel als für den Unterrichtsgebrauch geeignet erklärt (§14 Abs.5), hat er ein Gutachten einer Gutachterkommission über das Vorliegen der Voraussetzungen nach §14 Abs.2 einzuholen, sofern es sich nicht um Hörfunk- oder Fernsehsendungen handelt, an deren Herstellung ein Vertreter des zuständigen Bundesministeriums als Berater teilgenommen hat.
+§ 15. (1) Bevor der zuständige Bundesminister ein Unterrichtsmittel als für den Unterrichtsgebrauch geeignet erklärt (§ 14 Abs. 5), hat er ein Gutachten einer Gutachterkommission
+- 1. über das Vorliegen der Voraussetzungen nach § 14 Abs. 2,
+- 2. zur Feststellung der Zweckmäßigkeit des Einsatzes des Unterrichtsmittels im Unterricht und
+- 3. zur Feststellung, auf welche Weise das Unterrichtsmittel zur Erlangung von fächerübergreifenden Bildungszielen und Kompetenzen im Sinne der Aufgaben der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) beiträgt,
+einzuholen, sofern es sich nicht um Hörfunk- oder Fernsehsendungen handelt, an deren Herstellung ein Vertreter des zuständigen Bundesministeriums als Berater teilgenommen hat.
 (2) Zum Zweck der Abgabe der Gutachten hat der zuständige Bundesminister Sachverständige in Gutachterkommissionen zu berufen, die für einen oder mehrere Unterrichtsgegenstände einer oder mehrerer Schularten zuständig sind. Die Berufung hat jeweils auf die Dauer von vier Jahren zu erfolgen. Jede Gutachterkommission hat ihren Vorsitzenden aus ihrer Mitte zu wählen.
 (3) Der Vorsitzende hat jeden Geschäftsfall einem oder mehreren Mitgliedern der Gutachterkommission zuzuweisen (Berichterstatter) oder beim zuständigen Bundesminister die Beiziehung eines nicht der Kommission angehörenden Sachverständigen als Berichterstatter mit beratender Stimme zu beantragen, wenn dies wegen der Art des Geschäftsfalles oder zur Beschleunigung des Verfahrens notwendig erscheint. Die Beschlüsse der Gutachterkommissionen werden mit unbedingter Stimmenmehrheit gefaßt, bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Bei Beschlüssen, die mit einer geringeren als der Zweidrittelmehrheit gefaßt werden, ist dem Gutachten auch die Stellungnahme der Minderheit anzuschließen, wenn diese den Anschluß ihres Votums (Minderheitsvotum) verlangt.
 (4) Die näheren Bestimmungen über die Zahl der Mitglieder und den Geschäftsbereich der einzelnen Kommissionen sowie über die Geschäftsbehandlung hat der zuständige Bundesminister durch Verordnung nach den Erfordernissen einer möglichst gründlichen, zeit- und kostensparenden Erstellung der Gutachten zu regeln.
+(5) Der zuständige Bundesminister kann durch Verordnung ein gegenüber Abs. 1 bis 4 abgekürztes Verfahren vorsehen, wenn
+- 1. es sich um Aktualisierungen oder Neuauflagen von bereits als geeignet erklärten Unterrichtsmitteln handelt oder
+- 2. keine zureichende Aussicht auf Feststellung der Eignung des Unterrichtsmittels nach den Kriterien des § 14 Abs. 2 oder des § 15 Abs. 1 Z 2 oder 3 besteht.
+Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzten Verfahren nach Z 2 kann der Urheber, Herausgeber, Verleger oder Hersteller einen nochmaligen Antrag gemäß § 14 Abs. 5 stellen, der einem Verfahren gemäß Abs. 1 bis 4 zuzuführen ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12126563","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
@@ -577,23 +585,23 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (8) Für Privatschulen gelten die vorstehenden Bestimmungen mit der Maßgabe, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12128671","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 34","id":"NOR40119626","since":"2010-09-01","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **8. Abschnitt**
 **Abschließende Prüfungen, Externistenprüfungen**
-**Abschließende Prüfungen**
-§34. (1) Abschließende Prüfungen bestehen aus
-- 1. einer Hauptprüfung oder
-- 2. einer Vorprüfung und einer Hauptprüfung.
-(2) Vorprüfungen bestehen aus mündlichen, schriftlichen, grafischen und/oder praktischen Prüfungen oder aus einer Fachbereichsarbeit.
-(3) Hauptprüfungen bestehen aus
-- 1. einer Klausurprüfung, die schriftliche, grafische und/oder praktische Arbeiten umfasst, und
-- 2. einer mündlichen Prüfung.
-Die Klausurprüfung oder einzelne Klausurarbeiten können auch in Form einer vom Prüfungskandidaten oder von mehreren Prüfungskandidaten gemeinsam als eigenständige Arbeit zu erstellenden Diplom- bzw. Abschlussarbeit durchgeführt werden.
-(4) Der zuständige Bundesminister hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplan sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung die Prüfungsform gemäß Abs.1 bis 3 festzulegen.
+**Form und Umfang der abschließenden Prüfungen**
+§ 34. (1) Die abschließende Prüfung besteht aus
+- 1. einer Vorprüfung und einer Hauptprüfung oder
+- 2. einer Hauptprüfung.
+(2) Die Vorprüfung besteht aus schriftlichen, mündlichen und/oder praktischen Prüfungen.
+(3) Die Hauptprüfung besteht aus
+- 1. einer abschließenden Arbeit (einschließlich deren Präsentation und Diskussion), die selbständig und außerhalb der Unterrichtszeit zu erstellen ist (in höheren Schulen auf vorwissenschaftlichem Niveau; mit Abschluss- oder Diplomcharakter),
+- 2. einer Klausurprüfung, die schriftliche, grafische und/oder praktische Klausurarbeiten und allfällige mündliche Kompensationsprüfungen umfasst, und
+- 3. einer mündlichen Prüfung, die mündliche Teilprüfungen umfasst.
+(4) Der zuständige Bundesminister hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12128672","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40153333","since":"2010-09-01","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Prüfungskommission**
 §35. (1) Vorsitzender der Prüfungskommission der Hauptprüfung der abschließenden Prüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) sowie der Vorprüfung in Form einer Fachbereichsarbeit ist der nach der Geschäftsverteilung des Amtes des Landesschulrates zuständige Landesschulinspektor oder ein anderer von der Schulbehörde erster Instanz zu bestellender Experte der betreffenden Schulart (zB Schulleiter, Abteilungsvorstand). Im Falle der Verhinderung des Vorsitzenden erfolgt die Vorsitzführung durch den Schulleiter oder einen von diesem zu bestellenden Vertreter. Vorsitzender der Prüfungskommission der Vorprüfung (ausgenommen die Vorprüfung in Form einer Fachbereichsarbeit) ist der Schulleiter oder ein von ihm zu bestellender Vertreter.
@@ -607,7 +615,7 @@ Setzt sich ein Prüfungsgebiet aus mehreren Unterrichtsgegenständen zusammen od
 (4) Für einen Beschluss der Prüfungskommission ist - sofern im §38 nicht anderes angeordnet wird - die Anwesenheit des Vorsitzenden und von zumindest zwei Dritteln der übrigen Mitglieder sowie die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Der Vorsitzende stimmt nicht mit, entscheidet jedoch im Falle der Stimmengleichheit.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40111516","since":"2009-09-01","amended_by":"BGBl. I Nr. 112/2009"} -->
+<!-- {"label":"§ 36","id":"NOR40169671","since":"2010-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Prüfungstermine**
 §36. (1) Die Prüfungstermine der Vorprüfungen sind nach den Aufgaben und dem Lehrplan der betreffenden Schulart durch Verordnung des zuständigen Bundesministers festzulegen.
@@ -618,7 +626,7 @@ Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer Ferialpraxis e
 (3) Die konkreten Prüfungstermine für die Vor- und die Hauptprüfung sind unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse durch die Schulbehörde erster Instanz oder, im Falle einer bundesweit einheitlichen Durchführung der abschließenden Prüfung oder von Teilen derselben durch den zuständigen Bundesminister festzulegen.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40074704","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 36a","id":"NOR40169675","since":"2010-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Zulassung zur Prüfung**
 §36a. (1) Zur Ablegung der Hauptprüfung sind alle Prüfungskandidaten berechtigt, die die letzte lehrplanmäßig vorgesehene Schulstufe erfolgreich abgeschlossen haben; im Falle des §25 Abs.1 letzter Satz ist der Prüfungskandidat berechtigt, im Rahmen der abschließenden Prüfung eine Prüfung (Jahresprüfung) aus dem mit „Nicht genügend” beurteilten Pflichtgegenstand abzulegen. Weiters sind zur Ablegung der Hauptprüfung jene Prüfungskandidaten berechtigt, die die letzte lehrplanmäßig vorgesehene Schulstufe nicht erfolgreich abgeschlossen haben und in dieser Schulstufe in höchstens einem Pflichtgegenstand nicht oder mit „Nicht genügend” beurteilt worden sind; diesfalls hat der Prüfungskandidat im Rahmen der abschließenden Prüfung eine Prüfung (Jahresprüfung) aus dem betreffenden Pflichtgegenstand abzulegen. Sofern die folgenden Bestimmungen nicht anderes anordnen, finden auf die Durchführung von Jahresprüfungen §37 Abs.1, 3 und 7 sowie §40 sinngemäß Anwendung. Die Jahresprüfung ist insoweit nicht abzulegen, als der betreffende Pflichtgegenstand ein Prüfungsgebiet der Hauptprüfung bildet.
@@ -626,7 +634,7 @@ Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer Ferialpraxis e
 (3) Die erstmalige Zulassung zum Antreten zur Vorprüfung sowie zur Hauptprüfung im Haupttermin erfolgt von Amts wegen. Auf Antrag des Prüfungskandidaten ist dieser zum erstmaligen Antreten zur abschließenden Prüfung zu einem späteren Termin zuzulassen, wenn wichtige Gründe dies rechtfertigen. Als wichtiger Grund gilt jedenfalls das beabsichtigte Antreten zur Nachtragsprüfung gemäß §20 oder zur Wiederholungsprüfung gemäß §23, wobei eine Zulassung zur Hauptprüfung in unmittelbarem Anschluss an die Wiederholungsprüfung nur dann zulässig ist, wenn diese Prüfung erfolgreich absolviert wurde. Jede Zulassung zu einer Wiederholung von Teilprüfungen erfolgt auf Antrag des Prüfungskandidaten, wobei ein nicht gerechtfertigtes Fernbleiben von der Prüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) zu einem Verlust der betreffenden Wiederholungsmöglichkeit (§40 Abs.1) führt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40111517","since":"2009-09-01","amended_by":"BGBl. I Nr. 112/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40169677","since":"2010-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 §37. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit der Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
@@ -646,21 +654,22 @@ Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leist
 (7) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40074705","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 38","id":"NOR40119631","since":"2010-09-01","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **Beurteilung der Leistungen bei der Prüfung**
-§38. (1) Die Leistungen des Prüfungskandidaten bei den einzelnen Klausurarbeiten der Vorprüfung und der Hauptprüfung sind auf Grund eines Antrages des Prüfers von der jeweiligen Prüfungskommission (§35) unter Anwendung des §18 Abs.2 bis 4 und 6 zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie der Klausurprüfung). Die Leistungen des Prüfungskandidaten bei den einzelnen mündlichen Teilprüfungen der Vorprüfung und der Hauptprüfung sind auf Grund eines Antrages des Prüfers von der jeweiligen Prüfungskommission (§35) unter Anwendung des §18 Abs.2 bis 4 und 6 am Ende jedes Prüfungstages (Prüfungshalbtages), an dem der Prüfungskandidat die Prüfung beendet hat, zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie der mündlichen Prüfung), wobei abweichend von §35 Prüfer ausschließlich von Klausurarbeiten von der Anwesenheitsverpflichtung ausgenommen sind und kein Stimmrecht haben.
-(2) Sofern Prüfungsgebiete im Rahmen einer Vorprüfung und im Rahmen der Hauptprüfung bzw. im Rahmen der Klausurprüfung und im Rahmen der mündlichen Prüfung abgelegt wurden, hat die Prüfungskommission der Hauptprüfung auf Grund der gemäß Abs.1 festgesetzten Teilbeurteilungen die Beurteilung der Leistungen des Prüfungskandidaten in den einzelnen Prüfungsgebieten festzusetzen. Im Übrigen gelten die gemäß Abs.1 festgesetzten Teilbeurteilungen als Beurteilungen im betreffenden Prüfungsgebiet. Die Beurteilung erfolgt unter Anwendung des §18 Abs.2 bis 4 und 6 am Ende jedes Prüfungstages (Prüfungshalbtages), an dem der Prüfungskandidat die abschließende Prüfung beendet hat, wobei abweichend von §35 Prüfer ausschließlich von Teilprüfungen der Klausurprüfung von der Anwesenheitsverpflichtung ausgenommen sind und kein Stimmrecht haben.
-(3) Auf Grund der gemäß Abs.1 und 2 festgesetzten Beurteilung der Leistungen in den Prüfungsgebieten hat der Vorsitzende über die Gesamtbeurteilung der abschließenden Prüfung zu entscheiden. Die abschließende Prüfung ist
-- 1. „mit ausgezeichnetem Erfolg bestanden”, wenn mindestens die Hälfte der Prüfungsgebiete mit „Sehr gut” und die übrigen Prüfungsgebiete mit „Gut” beurteilt werden; Beurteilungen mit „Befriedigend” hindern diese Feststellung nicht, wenn dafür mindestens gleich viele Beurteilungen mit „Sehr gut” über die Hälfte der Prüfungsgebiete hinaus vorliegen;
-- 2. „mit gutem Erfolg bestanden”, wenn keines der Prüfungsgebiete schlechter als mit „Befriedigend” beurteilt wird und im Übrigen mindestens gleich viele Prüfungsgebiete mit „Sehr gut” wie mit „Befriedigend” beurteilt werden;
-- 3. „bestanden”, wenn kein Prüfungsgebiet mit „Nicht genügend” beurteilt wird und die Voraussetzungen nach Z1 und 2 nicht gegeben sind;
-- 4. „nicht bestanden”, wenn die Leistungen in einem oder mehreren Prüfungsgebieten oder in der Jahresprüfung mit „Nicht genügend” beurteilt werden.
-(4) Die Beurteilung der Leistungen bei der Jahresprüfung erfolgt unter sinngemäßer Anwendung der Abs.1 und 2, wobei abweichend von §35 der Lehrer des betreffenden Pflichtgegenstandes in der betreffenden Klasse (Prüfer der Jahresprüfung) stimmberechtigt ist und positive Beurteilungen von Teilprüfungen eines Prüfungsgebietes, das dem Pflichtgegenstand der Jahresprüfung entspricht, bei der Festlegung der Beurteilung der Jahresprüfung mit einzubeziehen sind. Bei positiver Beurteilung der Jahresprüfung ist die für den betreffenden Pflichtgegenstand neu festzusetzende Jahresbeurteilung unter Einbeziehung der mit “Nicht genügend” beurteilten Jahresleistungen mit “Befriedigend” oder mit “Genügend” festzulegen.
-(5) Die Beurteilung der Leistungen gemäß Abs.1 bis 4 erfolgt unter Ausschluss der Öffentlichkeit.
+§ 38. (1) Die Leistungen des Prüfungskandidaten bei den einzelnen Teilprüfungen sowie der Prüfungsgebiete der Vorprüfung sind auf Grund von begründeten Anträgen der Prüfer von der jeweiligen Prüfungskommission der Vorprüfung (§ 35 Abs. 1 und 3) zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie Beurteilung der Prüfungsgebiete der Vorprüfung).
+(2) Die Leistungen des Prüfungskandidaten bei der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1 (einschließlich der Präsentation und Diskussion) sind auf Grund eines begründeten Antrages des Prüfers der abschließenden Arbeit von der jeweiligen Prüfungskommission der Hauptprüfung (§ 35 Abs. 2 und 3) zu beurteilen (Beurteilung der abschließenden Arbeit).
+(3) Die Leistungen des Prüfungskandidaten bei den einzelnen Klausurarbeiten im Rahmen der Klausurprüfung sind auf Grund von begründeten Anträgen der Prüfer der Klausurarbeiten von der jeweiligen Prüfungskommission der Hauptprüfung (§ 35 Abs. 2 und 3) zu beurteilen, wobei eine positive Beurteilung einer Klausurarbeit jedenfalls als Beurteilung im Prüfungsgebiet der Klausurprüfung gilt. Eine negative Beurteilung einer Klausurarbeit gilt dann als Beurteilung im Prüfungsgebiet, wenn der Prüfungskandidat nicht im selben Prüfungstermin eine zusätzliche mündliche Kompensationsprüfung ablegt (Beurteilungen der Prüfungsgebiete der Klausurprüfung). Bei standardisierten Prüfungsgebieten der Klausurprüfung gemäß § 37 Abs. 2 Z 3, deren Aufgabenstellungen durch den zuständigen Bundesminister bestimmt werden, haben die Beurteilungsanträge der Prüfer sowie die Beurteilung durch die Prüfungskommission nach Maßgabe von zentralen Korrektur- und Beurteilungsanleitungen des zuständigen Bundesministers zu erfolgen.
+(4) Die Leistungen des Prüfungskandidaten bei den einzelnen Prüfungsgebieten der mündlichen Prüfung der Hauptprüfung sind auf Grund von begründeten einvernehmlichen Anträgen der Prüfer bzw. der Prüfer und Beisitzer von der jeweiligen Prüfungskommission der Hauptprüfung (§ 35 Abs. 2 und 3) zu beurteilen (Beurteilungen der Prüfungsgebiete der mündlichen Prüfung).
+(5) Sofern im Rahmen einer Vorprüfung Teilprüfungen abgelegt wurden, hat die Prüfungskommission der Vorprüfung auf Grund der gemäß Abs. 1 festgesetzten Teilbeurteilungen die Beurteilung der Leistungen des Prüfungskandidaten in diesen Prüfungsgebieten festzusetzen. Sofern im Rahmen der Klausurprüfung bei negativer Beurteilung einer Klausurarbeit eine zusätzliche mündliche Kompensationsprüfung abgelegt wurde, hat die Prüfungskommission der Hauptprüfung auf Grund der Teilbeurteilung der Klausurarbeit mit „Nicht genügend“ und der Teilbeurteilung der mündlichen Kompensationsprüfung die Beurteilung der Leistungen des Prüfungskandidaten im betreffenden Prüfungsgebiet mit „Befriedigend“, „Genügend“ oder „Nicht genügend“ festzusetzen.
+(6) Die Beurteilungen gemäß Abs. 1 bis 5 haben unter Anwendung des § 18 Abs. 2 bis 4 und 6 unter Ausschluss der Öffentlichkeit zu erfolgen. Auf Grund der gemäß Abs. 1 bis 5 festgesetzten Beurteilungen der Leistungen in den Prüfungsgebieten der Vorprüfung und der Hauptprüfung hat der Vorsitzende der Prüfungskommissionen der Hauptprüfung über die Gesamtbeurteilung der abschließenden Prüfung zu entscheiden. Die abschließende Prüfung ist
+- 1. „mit ausgezeichnetem Erfolg bestanden“, wenn mindestens die Hälfte der Prüfungsgebiete mit „Sehr gut“ und die übrigen Prüfungsgebiete mit „Gut“ beurteilt werden; Beurteilungen mit „Befriedigend“ hindern diese Feststellung nicht, wenn dafür mindestens gleich viele Beurteilungen mit „Sehr gut“ über die Hälfte der Prüfungsgebiete hinaus vorliegen;
+- 2. „mit gutem Erfolg bestanden“, wenn keines der Prüfungsgebiete schlechter als mit „Befriedigend“ beurteilt wird und im Übrigen mindestens gleich viele Prüfungsgebiete mit „Sehr gut“ wie mit „Befriedigend“ beurteilt werden;
+- 3. „bestanden“, wenn kein Prüfungsgebiet mit „Nicht genügend“ beurteilt wird und die Voraussetzungen nach Z 1 und 2 nicht gegeben sind;
+- 4. „nicht bestanden“ wenn die Leistungen in einem oder mehreren Prüfungsgebieten mit „Nicht genügend“ beurteilt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12128677","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 39","id":"NOR40169678","since":"2010-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Prüfungszeugnisse**
 §39. (1) Die Leistungen des Prüfungskandidaten bei der Vorprüfung - mit Ausnahme der Vorprüfung in Form einer Fachbereichsarbeit - sind in einem Vorprüfungszeugnis zu beurkunden. Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist in einem Zeugnis über die abschließende Prüfung zu beurkunden.
@@ -677,7 +686,7 @@ Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leist
 (4) Der zuständige Bundesminister hat durch Verordnung die näheren Bestimmungen über die Gestaltung der Zeugnisformulare zu treffen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12128678","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 40","id":"NOR40169436","since":"2010-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Wiederholung von Teilprüfungen**
 §40. (1) Wurde die Beurteilung der abschließenden Prüfung mit „nicht bestanden“ festgesetzt (§38 Abs.3 Z4), so ist der Prüfungskandidat höchstens drei Mal zur Wiederholung der negativ beurteilten Teilprüfungen zuzulassen.
@@ -687,7 +696,7 @@ Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leist
 (5) Der Schulleiter hat auf Antrag des Prüfungskandidaten diesem einen konkreten Prüfungstermin zuzuweisen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12128679","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 41","id":"NOR40169437","since":"2010-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
 
 **Zusatzprüfungen**
 §41. (1) Der Prüfungskandidat ist berechtigt, im Rahmen der abschließenden Prüfung an einer höheren Schule Zusatzprüfungen zur Reifeprüfung abzulegen, wenn solche gesetzlich vorgesehen sind und an der Schule geeignete Prüfer zur Verfügung stehen. Die Zulassung zur Zusatzprüfung erfolgt auf Antrag des Prüfungskandidaten. Der Prüfungskommission (§35) gehört in diesem Fall auch der Prüfer des Prüfungsgebietes der Zusatzprüfung an; er hat jedoch nur hinsichtlich dieses Prüfungsgebietes Stimmrecht, sofern er nicht ohnehin Mitglied der Prüfungskommission ist. Die Beurteilung der Leistungen des Prüfungskandidaten bei der Zusatzprüfung hat keinen Einfluss auf die Gesamtbeurteilung der abschließenden Prüfung gemäß §38 Abs.3; sie ist jedoch, sofern die Zusatzprüfung bestanden wird, im Prüfungszeugnis (§39) zu beurkunden.
@@ -801,14 +810,14 @@ Diese Personen (zB Erziehungsberechtigte) werden funktionell als Bundesorgane t�
 § 50. Die §§ 43 bis 49 sind auf nicht schulpflichtige außerordentliche Schüler sinngemäß anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40067438","since":"2005-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 51","id":"NOR40119636","since":"2010-09-01","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **10. ABSCHNITT**
 **FUNKTIONEN DES LEHRERS; LEHRERKONFERENZEN**
 **Lehrer**
-§51. (1) Der Lehrer hat das Recht und die Pflicht, an der Gestaltung des Schullebens mitzuwirken. Seine Hauptaufgabe ist die dem §17 entsprechende Unterrichts- und Erziehungsarbeit. Er hat den Unterricht sorgfältig vorzubereiten.
-(2) Außer den ihm obliegenden unterrichtlichen, erzieherischen und administrativen Aufgaben hat der Lehrer erforderlichenfalls die Funktionen eines Klassenvorstandes, Werkstätten- oder Bauhofleiters, Kustos, Fachkoordinators sowie eines Mitgliedes einer Prüfungskommission zu übernehmen, an den Lehrerkonferenzen teilzunehmen und erforderliche Fort- und Weiterbildungsangebote zu besuchen.
-(3) Der Lehrer hat nach der jeweiligen Diensteinteilung die Schüler in der Schule auch 15 Minuten vor Beginn des Unterrichtes, in den Unterrichtspausen - ausgenommen die zwischen dem Vormittags- und dem Nachmittagsunterricht liegende Zeit - und unmittelbar nach Beendigung des Unterrichtes beim Verlassen der Schule sowie bei allen Schulveranstaltungen und schulbezogenen Veranstaltungen innerhalb und außerhalb des Schulhauses zu beaufsichtigen, soweit dies nach dem Alter und der geistigen Reife der Schüler erforderlich ist. Hiebei hat er insbesondere auf die körperliche Sicherheit und auf die Gesundheit der Schüler zu achten und Gefahren nach Kräften abzuwehren. Dies gilt sinngemäß für den Betreuungsteil an ganztägigen Schulformen, wobei an die Stelle des Unterrichtes der Betreuungsteil tritt.
+§ 51. (1) Der Lehrer hat das Recht und die Pflicht, an der Gestaltung des Schullebens mitzuwirken. Seine Hauptaufgabe ist die dem § 17 entsprechende Unterrichts- und Erziehungsarbeit. Er hat den Unterricht sorgfältig vorzubereiten.
+(2) Außer den ihm obliegenden unterrichtlichen, erzieherischen und administrativen Aufgaben (zB Durchführung von Standardüberprüfungen) hat der Lehrer erforderlichenfalls die Funktionen eines Klassenvorstandes, Werkstätten- oder Bauhofleiters, Kustos, Fachkoordinators sowie eines Mitgliedes einer Prüfungskommission zu übernehmen, an den Lehrerkonferenzen teilzunehmen und erforderliche Fort- und Weiterbildungsangebote zu besuchen.
+(3) Der Lehrer hat nach der jeweiligen Diensteinteilung die Schüler in der Schule auch 15 Minuten vor Beginn des Unterrichtes, in den Unterrichtspausen ausgenommen die zwischen dem Vormittags- und dem Nachmittagsunterricht liegende Zeit und unmittelbar nach Beendigung des Unterrichtes beim Verlassen der Schule sowie bei allen Schulveranstaltungen und schulbezogenen Veranstaltungen innerhalb und außerhalb des Schulhauses zu beaufsichtigen, soweit dies nach dem Alter und der geistigen Reife der Schüler erforderlich ist. Hiebei hat er insbesondere auf die körperliche Sicherheit und auf die Gesundheit der Schüler zu achten und Gefahren nach Kräften abzuwehren. Dies gilt sinngemäß für den Betreuungsteil an ganztägigen Schulformen, wobei an die Stelle des Unterrichtes der Betreuungsteil tritt.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12126602","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
@@ -1208,29 +1217,29 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 - f) die Rechtsmittelbelehrung, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40111519","since":"2009-09-01","amended_by":"BGBl. I Nr. 112/2009"} -->
+<!-- {"label":"§ 71","id":"NOR40119637","since":"2010-09-01","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **Berufung**
-§71. (1) Gegen Entscheidungen in den Angelegenheiten des §70 Abs.1 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (nach Maßgabe der technischen Möglichkeiten auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
+§ 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (nach Maßgabe der technischen Möglichkeiten auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
 (2) Gegen die Entscheidung,
-- a) daß die Einstufungs-, Aufnahms- oder Eignungsprüfung nicht bestanden worden ist (§§3, 8, 28 bis 31),
-- b) betreffend den Wechsel von Schulstufen in der Grundstufe I der Volksschule (§17 Abs.5),
-- c) daß der Schüler zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat (Entscheidung gemäß §20 Abs.6, Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen, jeweils in Verbindung mit §25),
-- d) daß die Aufnahmsprüfung gemäß §31b Abs.4 nicht bestanden worden ist,
-- e) daß der Schüler auf der nächsten Schulstufe eine niedrigere Leistungsgruppe zu besuchen hat oder daß sein Antrag auf Umstufung in die höhere Leistungsgruppe für die nächste Schulstufe abgelehnt wird (§31c Abs.6),
-- f) daß eine Reifeprüfung, eine Reife- und Diplomprüfung, eine Diplomprüfung, eine Abschlußprüfung, eine Zusatzprüfung oder eine Externistenprüfung nicht bestanden worden ist (§§ 37 Abs. 5, 38, 41, 42),
-- g) dass dem Ansuchen gemäß §26a nicht vollinhaltlich stattgegeben wurde,
+- a) daß die Einstufungs-, Aufnahms- oder Eignungsprüfung nicht bestanden worden ist (§§ 3, 8, 28 bis 31),
+- b) betreffend den Wechsel von Schulstufen in der Grundstufe I der Volksschule (§ 17 Abs. 5),
+- c) daß der Schüler zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat (Entscheidung gemäß § 20 Abs. 6, Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen, jeweils in Verbindung mit § 25),
+- d) daß die Aufnahmsprüfung gemäß § 31b Abs. 4 nicht bestanden worden ist,
+- e) daß der Schüler auf der nächsten Schulstufe eine niedrigere Leistungsgruppe zu besuchen hat oder daß sein Antrag auf Umstufung in die höhere Leistungsgruppe für die nächste Schulstufe abgelehnt wird (§ 31c Abs. 6),
+- f) daß eine Reifeprüfung, eine Reife- und Diplomprüfung, eine Diplomprüfung, eine Abschlußprüfung, eine Zusatzprüfung oder eine Externistenprüfung nicht bestanden worden ist (§§ 38, 41, 42),
+- g) dass dem Ansuchen gemäß § 26a nicht vollinhaltlich stattgegeben wurde,
 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (nach Maßgabe der technischen Möglichkeiten auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter (der Vorsitzende der Prüfungskommission) hat die Berufung unter Anschluß einer Stellungnahme der Lehrer (Prüfer), auf deren Beurteilungen sich die Entscheidung gründet, sowie unter Anschluß aller sonstigen Beweismittel unverzüglich der Schulbehörde erster Instanz vorzulegen.
 (3) Die Frist für die Einbringung der Berufung beginnt im Falle der mündlichen Verkündung der Entscheidung mit dieser, im Falle der schriftlichen Ausfertigung der Entscheidung jedoch mit der Zustellung.
-(4) Die Schulbehörde erster Instanz hat in den Fällen des Abs.2, insoweit sich die Berufung auf behauptete unrichtige Beurteilungen mit „Nicht genügend” stützt, diese zu überprüfen. Wenn die Unterlagen nicht zur Feststellung, daß eine auf „Nicht genügend” lautende Beurteilung unrichtig oder richtig war, ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einer kommissionellen Prüfung (Abs.5) zuzulassen. Die Überprüfung der Beurteilungen bzw. die Zulassung zur kommissionellen Prüfung hat auch dann zu erfolgen, wenn deren Ergebnis keine Grundlage für eine Änderung der angefochtenen Entscheidung gibt.
-(5) Für die Durchführung der kommissionellen Prüfung gelten die Bestimmungen über die Wiederholungsprüfung (§23 Abs.6) mit der Maßgabe, dass
+(4) Die Schulbehörde erster Instanz hat in den Fällen des Abs. 2, insoweit sich die Berufung auf behauptete unrichtige Beurteilungen mit „Nicht genügend” stützt, diese zu überprüfen. Wenn die Unterlagen nicht zur Feststellung, daß eine auf „Nicht genügend” lautende Beurteilung unrichtig oder richtig war, ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einer kommissionellen Prüfung (Abs. 5) zuzulassen. Die Überprüfung der Beurteilungen bzw. die Zulassung zur kommissionellen Prüfung hat auch dann zu erfolgen, wenn deren Ergebnis keine Grundlage für eine Änderung der angefochtenen Entscheidung gibt.
+(5) Für die Durchführung der kommissionellen Prüfung gelten die Bestimmungen über die Wiederholungsprüfung (§ 23 Abs. 6) mit der Maßgabe, dass
 - 1. die Prüfung unter dem Vorsitz eines Schulaufsichtsbeamten oder eines von diesem bestimmten Vertreters stattzufinden hat und
 - 2. der Vorsitzende den Lehrer, der den betreffenden Unterrichtsgegenstand in der betreffenden Klasse unterrichtet hat, oder einen anderen für den betreffenden Unterrichtsgegenstand (das Prüfungsgebiet) lehrbefähigten Lehrer als Prüfer und einen weiteren Lehrer als Beisitzer zu bestellen hat.
 Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht zu Stande kommt, entscheidet der Vorsitzende.
 (6) Der der Berufung stattgebenden oder diese abweisenden Entscheidung ist die Beurteilung zugrunde zu legen, die die Behörde nach der Überprüfung bzw. die Prüfungskommission nach der Durchführung der Prüfung für richtig hält. Sofern diese Beurteilung nicht auf „Nicht genügend” lautet, ist ein Zeugnis auszustellen, das diese Beurteilung enthält.
-(7) Im Berufungsverfahren gegen die Entscheidung der Schulbehörde erster Instanz darf eine kommissionelle Prüfung im Sinne der Abs.4 und 5 nicht wiederholt werden.
-(8) In den Fällen des §70 Abs.1 und des §71 Abs.2 lit.a, lit.b, lit.c nach Ablegung von einer oder zwei Wiederholungsprüfung(en) oder nach Ablegung einer Nachtragsprüfung, lit.d, lit.e und lit.g ist gegen die Entscheidung der Schulbehörde erster Instanz ein ordentliches Rechtsmittel nicht zulässig. In den Fällen des §71 Abs.2 lit.c (sofern nicht der erste Satz Anwendung findet) und lit.f sowie in den Fällen der Beendigung des Schulbesuches (§33) geht der Instanzenzug der Verwaltung bis zur Schulbehörde zweiter Instanz, gegen deren Entscheidung kein ordentliches Rechtsmittel zulässig ist.
-(9) Gegen Entscheidungen, die weder im Abs.1 noch im Abs.2 genannt werden, noch in erster Instanz von einer Schulbehörde zu treffen sind, ist eine Berufung nicht zulässig.
+(7) Im Berufungsverfahren gegen die Entscheidung der Schulbehörde erster Instanz darf eine kommissionelle Prüfung im Sinne der Abs. 4 und 5 nicht wiederholt werden.
+(8) In den Fällen des § 70 Abs. 1 und des § 71 Abs. 2 lit. a, lit. b, lit. c nach Ablegung von einer oder zwei Wiederholungsprüfung(en) oder nach Ablegung einer Nachtragsprüfung, lit. d, lit. e und lit. g ist gegen die Entscheidung der Schulbehörde erster Instanz ein ordentliches Rechtsmittel nicht zulässig. In den Fällen des § 71 Abs. 2 lit. c (sofern nicht der erste Satz Anwendung findet) und lit. f sowie in den Fällen der Beendigung des Schulbesuches (§ 33) geht der Instanzenzug der Verwaltung bis zur Schulbehörde zweiter Instanz, gegen deren Entscheidung kein ordentliches Rechtsmittel zulässig ist.
+(9) Gegen Entscheidungen, die weder im Abs. 1 noch im Abs. 2 genannt werden, noch in erster Instanz von einer Schulbehörde zu treffen sind, ist eine Berufung nicht zulässig.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12121797","since":"1986-09-06"} -->
@@ -1318,7 +1327,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (2) Auf Schulversuche gemäß Abs. 1 findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, daß die Anzahl der Klassen an öffentlichen Schulen, an denen diese Schulversuche durchgeführt werden, 25% der Anzahl der Klassen an öffentlichen Schulen im Bundesgebiet nicht übersteigen.
 
 ## § 78b
-<!-- {"label":"§ 78b","id":"NOR40119638","since":"2010-07-20","amended_by":"BGBl. I Nr. 52/2010"} -->
+<!-- {"label":"§ 78b","id":"NOR40119641","since":"2010-09-01","amended_by":"BGBl. I Nr. 52/2010"} -->
 
 **Schulversuche zur teilzentralen Reifeprüfung, gesetzliche Verankerung standardisierter Prüfungsformen**
 §78b. (1) An allgemein bildenden höheren Schulen sind in den Schuljahren 2009/10 bis 2012/13 neue Formen der Reifeprüfung gemäß dem Abschnitt 8a zu erproben. Auf solche Schulversuche findet §7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
