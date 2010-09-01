@@ -298,12 +298,12 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, weitergibt oder ausstellt
 **2. Abschnitt**
 **Besondere Bestimmungen**
 **Tierhaltungsverordnung**
-§ 24. (1) Unter Berücksichtigung der Zielsetzung und der sonstigen Bestimmungen dieses Bundesgesetzes sowie unter Bedachtnahme auf den anerkannten Stand der wissenschaftlichen Erkenntnisse und die ökonomischen Auswirkungen hat der Bundesminister für Gesundheit in Bezug auf Tiere gemäß Z 1 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für die Haltung
+§ 24. (1) Unter Berücksichtigung der Zielsetzung und der sonstigen Bestimmungen dieses Bundesgesetzes sowie unter Bedachtnahme auf den anerkannten Stand der wissenschaftlichen Erkenntnisse und die ökonomischen Auswirkungen hat der Bundesminister für Gesundheit, in Bezug auf Tiere gemäß Z 1 im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für die Haltung
 - 1. von Pferden und Pferdeartigen, Schweinen, Rindern, Schafen, Ziegen, Schalenwild, Lamas, Kaninchen, Hausgeflügel, Straußen und Nutzfischen sowie
 - 2. anderer Wirbeltiere
 durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Haltungsbedingungen und erforderlichenfalls Bestimmungen hinsichtlich zulässiger Eingriffe sowie sonstiger zusätzlicher Haltungsanforderungen zu erlassen.
 (2) Für Tierarten, deren Haltung einer Bewilligung bedarf, jedoch nicht durch Verordnung geregelt ist, hat die Behörde aus Anlass eines Antrages (§ 23 Z 1) eine Stellungnahme des Tierschutzrates (§ 42) über die nach dem anerkannten Stand der wissenschaftlichen Erkenntnisse einzuhaltenden Mindestanforderungen einzuholen. Der Bundesminister für Gesundheit hat die Stellungnahme des Tierschutzrates nach Anhörung des Vollzugsbeirates (§ 42a) in den Amtlichen Veterinärnachrichten (AVN) zu verlautbaren. Liegt eine solche Verlautbarung vor, so hat die Behörde keine Stellungnahme des Tierschutzrates einzuholen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 35/2008)
+(3) Durch Verordnung kann der Bundesminister für Gesundheit unter Berücksichtigung der Zielsetzungen und der sonstigen Bestimmungen dieses Bundesgesetzes sowie unter Bedachtnahme auf den anerkannten Stand der wissenschaftlichen Erkenntnisse nähere Bestimmungen über die Ausbildung und das Verhaltenstraining von Hunden festlegen.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR40120770","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
@@ -313,7 +313,7 @@ durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Hal
 (2) Zum Zwecke der Zurückführung entlaufener, ausgesetzter oder zurückgelassener Hunde auf ihren Halter sind folgende Daten (Stammdaten) gemäß Abs. 4 und 6 zu melden und zu erfassen:
 - 1. personenbezogene Daten des Halters, ist dieser nicht mit dem Eigentümer des Tieres ident, ebenso die des Eigentümers:
   - a) Name,
-  - b) Nummer eines amtlichen Lichtbildausweises,
+  - b) Art und Nummer eines amtlichen Lichtbildausweises,
   - c) Zustelladresse,
   - d) Kontaktdaten,
   - e) Geburtsdatum;
@@ -329,7 +329,7 @@ durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Hal
   - g) fakultativ: Nummer eines allfällig vorhandenen Heimtierausweises,
   - h) fakultativ: Datum der letzten Tollwutimpfung unter Angabe des Impfstoffes, falls vorhanden.
 (3) Alle im Bundesgebiet gehaltenen Hunde, sind mittels eines zifferncodierten, elektronisch ablesbaren Microchips auf Kosten des Halters von einem Tierarzt kennzeichnen zu lassen. Welpen sind spätestens mit einem Alter von drei Monaten, jedenfalls aber vor der ersten Weitergabe so zu kennzeichnen. Hunde, die in das Bundesgebiet eingebracht werden, müssen entsprechend den veterinärrechtlichen Bestimmungen gekennzeichnet sein. Die Kennzeichnung gemäß dem ersten Satz kann unterbleiben, wenn der Hund bereits durch einen funktionsfähigen Microchip gekennzeichnet wurde.
-(4) Jeder Halter von Hunden gemäß Abs. 3 ist verpflichtet sein Tier binnen eines Monats nach der Kennzeichnung, Einreise oder Weitergabe unter Angabe der Daten gemäß Abs. 2 Z 1 und Z 2 lit. a bis e zu melden. Weiters können die Daten gemäß Abs. 2 Z 2 lit. f und g gemeldet werden. Die Eingabe der Meldung erfolgt über ein elektronisches Portal:
+(4) Jeder Halter von Hunden gemäß Abs. 3 ist verpflichtet sein Tier binnen eines Monats nach der Kennzeichnung, Einreise oder Übernahme jedenfalls aber vor einer Weitergabe unter Angabe der Daten gemäß Abs. 2 Z 1 und Z 2 lit. a bis f zu melden. Weiters können die Daten gemäß Abs. 2 Z 2 lit. g und h gemeldet werden. Die Eingabe der Meldung erfolgt über ein elektronisches Portal:
 - 1. vom Halter selbst oder
 - 2. nach Meldung der Daten durch den Halter an die Behörde durch diese oder
 - 3. im Auftrag des Halters durch den freiberuflich tätigen Tierarzt, der die Kennzeichnung oder Impfung vornimmt oder durch eine sonstige Meldestelle.
@@ -384,7 +384,7 @@ durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Hal
 - 2. die Veranstaltung nicht unter veterinärbehördlicher Aufsicht steht oder
 - 3. es sich nicht um eine Präsentation der Ausbildung von Diensthunden oder Dienstpferden des Bundesheeres oder von Diensthunden der Sicherheitsexekutive oder von Tieren von sozialen oder medizinischen Einrichtungen, die im öffentlichen Interesse liegen, handelt oder
 - 4. es sich nicht um Prüfungen von österreichischen Verbänden und Vereinen handelt.
-Eine Bewilligung der Verwendung oder Mitwirkung kann auch als Dauerbewilligung erteilt werden. In einem solchen Fall gilt die Bewilligung für das gesamte Bundesgebiet und ist die jeweilige Verwendung oder Mitwirkung der jeweils örtlich zuständigen Behörde rechtzeitig, spätestens jedoch zwei Wochen vor der Veranstaltung, anzuzeigen. Die Zuständigkeit für Maßnahmen nach § 23 Z 5 richtet sich nach dem jeweiligen Veranstaltungsort.
+Eine Bewilligung der Verwendung oder Mitwirkung kann von der Behörde, in deren Sprengel die Tiere gewöhnlich gehalten werden, auch als Dauerbewilligung erteilt werden. In einem solchen Fall gilt die Bewilligung für das gesamte Bundesgebiet und ist die jeweilige Verwendung oder Mitwirkung der jeweils örtlich zuständigen Behörde rechtzeitig, spätestens jedoch zwei Wochen vor der Veranstaltung, anzuzeigen. Die Zuständigkeit für Maßnahmen nach § 23 Z 5 richtet sich nach dem jeweiligen Veranstaltungsort.
 (2) Der Antrag auf Erteilung der Bewilligung muss mindestens vier Wochen vor dem Tag der geplanten Veranstaltung bei der Behörde einlangen und hat eine Auflistung aller mitgeführten Tiere (Arten und Anzahl) zu enthalten und die Haltung der Tiere sowie die Art ihrer Verwendung darzulegen.
 (3) Der Bundesminister für Gesundheit hat für nach Abs. 1 bewilligungspflichtige Tierausstellungen, Tierschauen, Tiermärkte und Tierbörsen unter Bedachtnahme auf die Zielsetzungen und die sonstigen Bestimmungen dieses Bundesgesetzes sowie des anerkannten Standes der wissenschaftlichen Erkenntnisse durch Verordnung nähere Bestimmungen hinsichtlich Meldung, Dauer, Haltung der Tiere während der Veranstaltung sowie Aufzeichnungsverpflichtungen zu erlassen.
 (4) Bei Veranstaltungen nach Abs. 1 und der damit verbundenen Tierhaltung sind die in diesem Bundesgesetz und in den darauf gegründeten Verordnungen festgelegten Mindestanforderungen sowie die allenfalls erteilten Bedingungen und Auflagen einzuhalten.
@@ -416,7 +416,7 @@ Eine Bewilligung der Verwendung oder Mitwirkung kann auch als Dauerbewilligung e
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40121314","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
-**Haltung von Tieren im Rahmen gewerblicher Tätigkeiten**
+**Haltung von Tieren im Rahmen gewerblicher Tätigkeiten oder zum Zwecke der Zucht und des Verkaufs**
 § 31. (1) Die Haltung von Tieren im Rahmen einer gewerblichen Tätigkeit (§ 1 der Gewerbeordnung, BGBl. Nr. 194/1994) bedarf einer Bewilligung nach § 23.
 (2) In jeder Betriebsstätte, in der Tiere im Rahmen einer gewerblichen Tätigkeit gehalten werden, muss eine ausreichende Anzahl von Personen mit Kenntnissen über artgemäße Tierhaltung regelmäßig und dauernd tätig sein. In Tierhandlungen sind diese Personen verpflichtet, Kunden über die tiergerechte Haltung und die erforderlichen Impfungen der zum Verkauf angebotenen Tiere zu beraten sowie über allfällige Bewilligungspflichten zu informieren. Die Erfüllung dieser Verpflichtung muss der Behörde, etwa in Form der Bereithaltung entsprechender Informationsangebote, glaubhaft gemacht werden können. Bei der Abgabe von Hunden oder Katzen ist eine solche Information auch vom Züchter durchzuführen.
 (3) Der Bundesminister für Gesundheit hat im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung Vorschriften über die Haltung von Tieren im Rahmen gewerblicher Tätigkeiten, insbesondere auch über die von den mit der Tierhaltung beschäftigten Personen nachzuweisende Ausbildung, zu erlassen.
