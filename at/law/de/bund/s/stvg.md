@@ -318,14 +318,14 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 - 12. über die bedingte Entlassung und die damit zusammenhängenden Anordnungen, über den Widerruf der bedingten Entlassung und darüber, daß die bedingte Entlassung endgültig geworden ist, soweit in den §§ 179 und 180 nichts anderes bestimmt wird (§§ 46, 48 bis 53 und 56 des Strafgesetzbuches).
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40114280","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40120395","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
 
 **Gerichtliches Verfahren**
 § 17. (1) Das Gericht hat vor jeder Entscheidung eine Äußerung des Anstaltsleiters, der Staatsanwaltschaft sowie des Verurteilten einzuholen.
 (2) Soweit der Sachverhalt im Hinblick auf den Gesundheitszustand oder die Wesensart des Verurteilten nicht genügend geklärt erscheint, sind vor der Entscheidung auch der in der Anstalt tätige Arzt, Psychotherapeut oder Psychologe und erforderlichenfalls auch andere ärztliche, psychotherapeutische oder psychologische Sachverständige zu hören.
 (3) Für das Verfahren des Vollzugsgerichts gelten, soweit im Einzelnen nicht anderes angeordnet wird, die Bestimmungen der StPO sinngemäß. Der Verurteilte hat die Rechte des Beschuldigten. Der Beschluss ist dem Verurteilten stets selbst bekannt zu machen, eine Ausfertigung des Beschlusses jedoch auf sein Verlangen auch seinem Verteidiger zuzustellen, wodurch für diesen die Frist zur Erhebung einer Beschwerde (§ 88 Abs. 1 StPO) ausgelöst wird.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 109/2007)
-(5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos.
+(5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9, 10 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40078626","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
@@ -1024,7 +1024,7 @@ geöffnet werden. Gelesen werden dürfen solche Schreiben nur in den Fällen der
 (4) Vor und nach jeder Ausführung oder Überstellung ist der Strafgefangene zu durchsuchen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40114285","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 99","id":"NOR40120396","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
 
 **Unterbrechung der Freiheitsstrafe**
 § 99. (1) Ist ein Strafgefangener nach der Art und dem Beweggrund der strafbaren Handlung, derentwegen er verurteilt worden ist, sowie nach seinem Lebenswandel vor der Anhaltung und seiner Aufführung während dieser weder für die Sicherheit des Staates, noch für die der Person oder des Eigentums besonders gefährlich, so ist ihm auf seinen Antrag eine Unterbrechung der Freiheitsstrafe in der Dauer von höchstens acht Tagen zu gewähren,
@@ -1037,7 +1037,8 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (2) Die Unterbrechung ist zu widerrufen, wenn der Verurteilte versucht, sich dem weiteren Strafvollzug zu entziehen, wenn begründete Besorgnis besteht, daß er dies versuchen werde, oder wenn der dringende Verdacht besteht, daß er aufs neue eine gerichtlich strafbare Handlung begangen habe oder begehen werde.
 (3) Der Verurteilte hat die Strafe spätestens mit Ablauf des Zeitraumes, für den die Unterbrechung bewilligt worden ist, wieder anzutreten. Kommt er dieser Verpflichtung nicht nach, so hat der Anstaltsleiter die Vorführung zu veranlassen.
 (4) Die Zeit der Unterbrechung ist in die Strafzeit einzurechnen. Wird jedoch die Unterbrechung widerrufen oder tritt der Verurteilte die Strafe nicht rechtzeitig wieder an, so ist die außerhalb der Strafhaft verbrachte Zeit in die Strafzeit nicht einzurechnen.
-(5) Die Entscheidung über die Unterbrechung der Freiheitsstrafe und den Widerruf steht dem Anstaltsleiter zu. Wird die Unterbrechung widerrufen, hat der Anstaltsleiter zugleich die sofortige Vorführung zu veranlassen. Soweit dies zur Beurteilung der Voraussetzungen des Abs. 1 erster Satz zweckmäßig erscheint, ist vor der Entscheidung über die Unterbrechung und ihren Widerruf eine Äußerung der Begutachtungs- und Evaluationsstelle für Gewalt- und Sexualstraftäter einzuholen. Soweit dies nach der Person des Strafgefangenen und seiner Entwicklung erforderlich ist, um die Einhaltung der Bestimmungen des Abs. 1 zweiter Satz, Abs. 2 und 3 zu sichern, ist die Unterbrechung nur unter Auflagen und Bedingungen zu gestatten und sind nach Maßgabe ihrer Verfügbarkeit in der Anstalt und dem Stand der Technik entsprechende und geeignete Mittel der elektronischen Aufsicht anzuordnen.
+(5) Die Entscheidung über die Unterbrechung der Freiheitsstrafe und den Widerruf steht dem Anstaltsleiter zu. Wird die Unterbrechung widerrufen, hat der Anstaltsleiter zugleich die sofortige Vorführung zu veranlassen. Soweit dies zur Beurteilung der Voraussetzungen des Abs. 1 erster Satz zweckmäßig erscheint, ist vor der Entscheidung über die Unterbrechung und ihren Widerruf eine Äußerung der Begutachtungs- und Evaluationsstelle für Gewalt- und Sexualstraftäter einzuholen. Soweit dies nach der Person des Strafgefangenen und seiner Entwicklung erforderlich ist, um die Einhaltung der Bestimmungen des Abs. 1 zweiter Satz, Abs. 2 und 3 zu sichern, ist die Unterbrechung nur unter Auflagen und Bedingungen zu gestatten und sind nach Maßgabe ihrer Verfügbarkeit in der Anstalt angemessene, technisch geeignete Mittel der elektronischen Aufsicht anzuordnen.
+(5a) Die Bundesministerin für Justiz ist ermächtigt, durch Verordnung Richtlinien über die Art und die Durchführung der elektronischen Aufsicht zu erlassen.
 (6) Die Entscheidung über die Nichteinrechnung der Zeit der Unterbrechung oder der außerhalb der Strafe verbrachten Zeit in die Strafzeit (Abs. 4) steht dem Vollzugsgericht zu (§ 16 Abs. 2 Z 3).
 
 ## § 99a
@@ -1554,6 +1555,46 @@ Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12).
 
 **Berechnung von Fristen**
 § 156a. Wird die Strafhaft in unmittelbarem Anschluß an die Untersuchungshaft vollzogen, so ist für die Berechnung der Fristen nach den §§ 154 Abs. 2 und 156 die gemäß den §§ 38 und 66 des Strafgesetzbuches anzurechnende Zeit der Vorhaft der Strafzeit hinzuzurechnen.
+
+## § 156b
+<!-- {"label":"§ 156b","id":"NOR40120398","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+
+**FÜNFTER ABSCHNITT**
+**Strafvollzug durch elektronisch überwachten Hausarrest**
+**Grundsätze des Strafvollzugs durch elektronisch überwachten Hausarrest**
+§ 156b. (1) Der Vollzug der Strafe in Form des elektronisch überwachten Hausarrests bedeutet, dass der Strafgefangene sich in seiner Unterkunft aufzuhalten, einer geeigneten Beschäftigung (insbesondere einer Erwerbstätigkeit, einer Ausbildung, der Kinderbetreuung, gemeinnütziger Arbeit oder einer vergleichbaren der Wiedereingliederung dienenden Tätigkeit) nachzugehen und sich angemessenen Bedingungen seiner Lebensführung außerhalb der Anstalt (Abs. 2) zu unterwerfen hat. Dem Strafgefangenen ist es untersagt, die Unterkunft außer zur Ausübung seiner Beschäftigung, zur Beschaffung des notwendigen Lebensbedarfs, zur Inanspruchnahme notwendiger medizinischer Hilfe oder aus sonstigen in den Bedingungen genannten Gründen zu verlassen. Er ist durch geeignete Mittel der elektronischen Aufsicht zu überwachen und soweit zu betreuen, als dies zur Erreichung des erzieherischen Strafzwecks erforderlich ist.
+(2) Die Bedingungen sollen eine den Zwecken des Strafvollzugs dienende Lebensführung sicherstellen und insbesondere die in der Unterkunft zu verbringenden Zeiten sowie die Beschäftigungszeiten, welche tunlichst der Normalarbeitszeit zu entsprechen haben, festlegen. Die Bundesministerin für Justiz ist ermächtigt, durch Verordnung Richtlinien für die Gestaltung der Bedingungen der Lebensführung außerhalb der Anstalt sowie über die Art und die Durchführung der elektronischen Überwachung, einschließlich der Festlegung jener Justizanstalten, die über Einrichtungen zur elektronischen Aufsicht zu verfügen haben, zu erlassen.
+(3) Der Strafgefangene hat die mit Verordnung der Bundesministerin für Justiz festzusetzenden Kosten des elektronischen Hausarrests zu ersetzen. Diese Verpflichtung entfällt, soweit durch ihre Erfüllung der zu einer einfachen Lebensführung notwendige Unterhalt des Strafgefangenen und der Personen, zu deren Unterhalt er verpflichtet ist, gefährdet wäre. Die Kosten sind monatlich im Nachhinein bis zum Fünften des Folgemonats zu entrichten. Die Verpflichtung zum Kostenersatz bildet einen gesonderten Ausspruch der Bewilligung (§ 156d Abs. 2).
+(4) Die §§ 1 bis 3, 4 bis 20, 22, 26, 27, 30 Abs. 1, 32a, 35, 36 Abs. 1, 64 Abs. 2 letzter Satz, 72, 99, 99a, 102 Abs. 1, 102a, 103 Abs. 4 bis Abs. 6, 104 bis 106, 107, 108, 109 Z 1, 4 und 5, 110, 113 bis 116a, 118, 119 bis 122, 123, 126 Abs. 2 Z 4, 133, 144 Abs. 2, 145, 146 Abs. 1, 147, 148, 149 Abs. 1, Abs. 4 und Abs.5, 152, 152a, 153, 154 Abs. 2, 156 Abs. 1 erster Satz, 156a, 179, 179a, 180 und 180a gelten sinngemäß.
+
+## § 156c
+<!-- {"label":"§ 156c","id":"NOR40120399","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+
+**Bewilligung und Widerruf**
+§ 156c. (1) Der Vollzug einer zeitlichen Freiheitsstrafe in Form des elektronisch überwachten Hausarrests ist auf Antrag des Strafgefangenen oder auf Grund eines schon vor Strafantritt zulässigen Antrags des Verurteilten zu bewilligen, wenn
+- 1. die zu verbüßende oder noch zu verbüßende Strafzeit zwölf Monate nicht übersteigt oder nach sinngemäßer Anwendung des § 145 Abs. 2 voraussichtlich nicht übersteigen wird,
+- 2. der Rechtsbrecher im Inland
+  - a. über eine geeignete Unterkunft verfügt,
+  - b. einer geeigneten Beschäftigung nachgeht,
+  - c. Einkommen bezieht, mit dem er seinen Lebensunterhalt bestreiten kann,
+  - d. Kranken- und Unfallversicherungsschutz genießt,
+- 3. die schriftliche Einwilligung der mit ihm im gemeinsamen Haushalt lebenden Personen vorliegt, und
+- 4. nach Prüfung der Wohnverhältnisse, des sozialen Umfelds und allfälliger Risikofaktoren sowie bei Einhaltung der Bedingungen (§ 156b Abs. 2) anzunehmen ist, dass der Rechtsbrecher diese Vollzugsform nicht missbrauchen wird.
+(2) Die Anhaltung im elektronisch überwachten Hausarrest ist zu widerrufen, wenn
+- 1. eine für ihre Anordnung notwendige Voraussetzung wegfällt, wobei § 145 Abs. 3 sinngemäß gilt,
+- 2. der Strafgefangene eine Anordnung oder eine ihm auferlegte Bedingung entweder in schwerwiegender Weise oder trotz einer förmlicher Mahnung nicht einhält,
+- 3. der Strafgefangene länger als einen Monat mit der Zahlung des Kostenbeitrags in Verzug ist, wobei eine neuerliche Bewilligung nicht in Betracht kommt, bevor der rückständige Kostenbeitrag entrichtet worden ist,
+- 4. der Strafgefangene erklärt, die Bedingungen nicht mehr einhalten zu können, oder
+- 5. gegen den Strafgefangenen der dringende Verdacht besteht, eine vorsätzliche gerichtlich strafbare Handlung während des elektronisch überwachten Hausarrests oder eine vorsätzliche oder fahrlässige gerichtlich strafbare Handlung, deren Aburteilung nach Abs. 1 Z 4 einer Bewilligung des Strafvollzugs durch elektronisch überwachten Hausarrest entgegenstehen würde, begangen zu haben oder sich dem weiteren Strafvollzug entziehen zu wollen.
+
+## § 156d
+<!-- {"label":"§ 156d","id":"NOR40120400","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+
+**Zuständigkeit und Verfahren**
+§ 156d. (1) Die Entscheidungen über die Anhaltung im elektronisch überwachten Hausarrest und den Widerruf stehen dem Leiter der Justizanstalt zu, in der die Freiheitsstrafe im Zeitpunkt der Antragstellung vollzogen wird oder in der sie zu vollziehen wäre, wenn die Unterkunft des Strafgefangenen oder Verurteilten im Sprengel desjenigen Landesgerichtes gelegen ist, in dem auch die Justizanstalt liegt, und diese über Einrichtungen zur elektronischen Überwachung verfügt (§ 156b Abs. 2). Wird der Strafgefangene in einer anderen Anstalt angehalten, kommt die Entscheidung über die Anhaltung im elektronisch überwachten Hausarrest der Vollzugsdirektion zu, die im Falle der Genehmigung des Antrags zugleich die erforderliche Strafvollzugsortsänderung zu verfügen hat. § 135 Abs. 2 erster Satz letzter Halbsatz und zweiter Satz sowie Abs. 3 ist sinngemäß anzuwenden.
+(2) Zugleich mit der Bewilligung des Vollzugs der Strafe in Form des elektronisch überwachten Hausarrests sind dem Strafgefangenen die Bedingungen seiner Lebensführung außerhalb der Anstalt (§ 156b Abs. 2) sowie der von ihm zu entrichtende Betrag des Kostenersatzes (§ 156b Abs. 3) aufzuerlegen und ihm erforderlichenfalls Betreuung durch eine in der Sozialarbeit erfahrene Person (§ 29c Bewährungshilfegesetz in der Fassung BGBl. I Nr. 64/2010) zu gewähren.
+(3) Wurde der Rechtsbrecher wegen einer im § 52a Abs. 1 StGB genannten strafbaren Handlung verurteilt, so ist vor Entscheidung zur Prüfung der Voraussetzungen des § 156c Abs. 1 Z 4 eine Äußerung der Begutachtungs- und Evaluationsstelle für Gewalt- und Sexualstraftäter einzuholen.
+(4) Kann über den Antrag eines Verurteilten nicht innerhalb der Frist des § 3 Abs. 2 entschieden werden, so ist die Anordnung des Strafvollzuges bis zur rechtskräftigen Entscheidung vorläufig zu hemmen, wenn der Antrag nicht offenbar aussichtslos ist. Wird dem Antrag stattgegeben, hat sich die Aufnahme auf die in den §§ 131 Abs. 1 sowie 132 Abs. 4 und 7 vorgesehenen Maßnahmen zu beschränken.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR12028320","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
