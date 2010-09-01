@@ -13,32 +13,28 @@ language_status: "official"
 # Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen; Bekanntmachung der Lehrpläne für den Religionsunterricht
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40129071","since":"2009-09-01","amended_by":"BGBl. II Nr. 323/2009"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40129072","since":"2010-09-01","amended_by":"BGBl. II Nr. 323/2009"} -->
 
 § 1. Für die nachstehend genannten technischen, gewerblichen und kunstgewerblichen Fachschulen werden die in der jeweils angeführten Anlage enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
-- 1. Fachschule für Bautechnik - Ausbildungszweig: Maurer und Zimmerer (Anlagen 1A und 1A.1.1)
-- 2. Fachschule für Tischlerei (Anlagen 1A und 1A.1.2)
+- 1. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
+- 2. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
 - 3. Fachschule für Zimmerer (Anlagen 1A und 1A.1.3)
 - 4. Fachschule für Holzwirtschaft und Sägetechnik (Anlagen 1A und 1A.1.4)
-- 5. Fachschule für Chemie - Ausbildungszweig: Technische Chemie (Anlagen 1A und 1A.2.1)
-- 6. Fachschule für Chemie - Ausbildungszweig: Biochemie und Biotechnologie (Anlagen 1A und 1A.2.2)
+- 5. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
+- 6. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
 - 7. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
-- 8. Fachschule für Elektrotechnik (Anlagen 1A und 1A.3.1)
-- 9. Fachschule für Elektronik (Anlagen 1A und 1A.3.2)
-- 10. Fachschule für Maschinenbau - Ausbildungszweig: Allgemeiner Maschinenbau (Anlagen 1A und 1A.4.1)
-- 11. Fachschule für Maschinenbau - Ausbildungszweig:
-Kraftfahrzeugbau (Anlagen 1A und 1A.4.2)
-- 12. Fachschule für Maschinenbau - Ausbildungszweig:
-Fertigungstechnik (Anlagen 1A und 1A.4.3)
+- 8. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
+- 9. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
+- 10. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
+- 11. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
+- 12. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
 - 13. Fachschule für Feinwerktechnik (Anlagen 1A und 1A.6.1)
 - 14. Fachschule für Uhrmacher (Anlagen 1A und 1A.6.2)
 - 15. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 16. Fachschule für Mikroelektronik (Anlagen 1A und 1A.6.4)
-- 17. Fachschule für Reproduktions- und Drucktechnik -
-Ausbildungszweig: Druckformentechnik (Anlagen 1A und 1A.6.5)
-- 18. Fachschule für Reproduktions- und Drucktechnik -
-Ausbildungszweig: Drucktechnik (Anlagen 1A und 1A.6.6)
-- 19. Fachschule für Flugtechnik (Anlage 1A und 1A.6.7)
+- 17. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
+- 18. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
+- 19. (Anm.: aufgehoben durch BGBl. II Nr. 106/2009)
 - 20. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 21. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 22. Fachschule für Textiltechnik - Ausbildungszweig: Wirkerei und Strickerei (Anlagen 1B und 1B.5.2)
