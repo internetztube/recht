@@ -154,10 +154,10 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - k) unter Richtwert jene Klassenschülerzahl, welche durch landesausführungsgesetzliche Regelungen unter Bedachtnahme auf Über- und Unterschreitungen anzustreben ist. Der Richtwert bildet zugleich eine der Grundlagen für die im Rahmen der Stellenpläne vom Bund zur Verfügung zu stellenden Ressourcen, die bei Überschreitung des Richtwertes auch für andere Maßnahmen der Förderung am jeweiligen Schulstandort zum Einsatz kommen können.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40100875","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 8a","id":"NOR40119284","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
-§ 8a. (1) Der zuständige Bundesminister hat für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, insbesondere in Klassen mit einer Klassenschülerzahl von mehr als 30 Schülern, sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
+§ 8a. (1) Der zuständige Bundesminister hat für die öffentlichen Schulen, ausgenommen Schulen für Berufstätige mit modularer Unterrichtsorganisation, unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, insbesondere in Klassen mit einer Klassenschülerzahl von mehr als 30 Schülern, sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
 - a) bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand zu führen ist,
 - b) bei welcher Mindestzahl von Anmeldungen ein Freigegenstand oder eine unverbindliche Übung zu führen und beim Unterschreiten welcher Mindestzahl von teilnehmenden Schülern ein solcher Unterrichtsgegenstand ab dem Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist,
 - c) bei welcher Mindestzahl von Schülern ein Förderunterricht abzuhalten ist,
@@ -167,16 +167,18 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - g) bei welcher Mindestzahl von Schülern mit mangelnder Kenntnis der Unterrichtssprache Sprachförderkurse zu führen sind.
 Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
 (2) Wenn den Schulbehörden erster Instanz für die Schulen ihres Aufsichtsbereiches ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Erlassung von Verordnungen im Sinne des Abs. 1 der Schulbehörde erster Instanz, soweit keine verordnungsmäßige Regelung durch den zuständigen Bundesminister erfolgt ist (regionale Festlegung von Eröffnungs- und Teilungszahlen). Wenn ein Rahmen für die einsetzbaren Lehrerwochenstunden der einzelnen Schule zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch die Schulbehörde erster Instanz oder den zuständigen Bundesminister erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen). An Praxisschulen gemäß § 33a Abs. 1 obliegt die Regelung im Sinne des Abs. 1 gemäß § 33a Abs. 3 dem Rektor der Pädagogischen Hochschule, soweit keine verordnungsmäßige Regelung durch den zuständigen Bundesminister erfolgt ist (hochschulautonome Festlegung von Eröffnungs- und Teilungszahlen).
+(2a) An Schulen für Berufstätige mit modularer Unterrichtsorganisation hat der Schulleiter die in Abs. 1 und 2 genannten Bestimmungen zu erlassen.
 (3) (Grundsatzbestimmung) Anstelle der Abs. 1 und 2 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, die dort genannten Bestimmungen zu erlassen. Hiebei hat sich die Ausführungsgesetzgebung an den für die Erstellung der Stellenpläne (Art. IV Abs. 2 des Bundesverfassungsgesetzes BGBl. Nr. 215/1962) vorgegebenen Grundsätzen zu orientieren. Die diesbezüglichen Regelungen können an durch die Ausführungsgesetzgebung zu bestimmenden Behörden oder an die Schulen übertragen werden. Sofern eine Übertragung an die Schulen erfolgt, ist die Zuständigkeit zur Regelung dem Schulforum oder dem Schulgemeinschaftsausschuß zu übertragen.
 (Anm.: Abs. 3a aufgehoben durch BGBl. I Nr. 113/2006)
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40079534","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 8b","id":"NOR40119285","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Führung des Unterrichtsgegenstandes Bewegung und Sport**
 § 8b. (1) Der Unterricht in Bewegung und Sport ist ab der 5. Schulstufe getrennt nach Geschlechtern zu erteilen. Bei nach Geschlechtern getrennter Unterrichtserteilung können Schüler mehrerer Klassen zusammengefasst werden, soweit hierdurch die festgelegte Klassenschülerhöchstzahl nicht überschritten wird.
 (2) Im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in den sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung der Schulbehörde erster Instanz der Unterricht im Pflichtgegenstand Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht im Pflichtgegenstand Bewegung und Sport erteilt werden könnte. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
+(2a) Die Bestimmungen der Abs. 1 und 2 finden an Schulen für Berufstätige mit modularer Unterrichtsorganisation insofern nicht Anwendung, als sie sich auf die Organisation des Unterrichts in Klassen beziehen.
 (3) (Grundsatzbestimmung) Anstelle des Abs. 1 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, zu bestimmen,
 - 1. ab welcher Schulstufe der öffentlichen Volksschulen und der öffentlichen Sonderschulen in Bewegung und Sport der Unterricht getrennt nach Geschlechtern zu erteilen ist, wobei im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport der Unterricht auch ohne Trennung nach Geschlechtern für zulässig erklärt werden kann, und
 - 2. dass an den übrigen öffentlichen Pflichtschulen der Unterricht in Bewegung und Sport getrennt nach Geschlechtern zu erteilen ist, wobei dem Abs. 2 entsprechende Regelungen getroffen werden können.
@@ -212,7 +214,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen- oder schulübergreifende Tagesbetreuung jedenfalls ab 15 angemeldeten Schülern zu führen ist.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40119429","since":"2010-06-16","amended_by":"BGBl. I Nr. 44/2010"} -->
+<!-- {"label":"§ 8e","id":"NOR40119286","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Sprachförderkurse**
 §8e. (1) In den Schuljahren 2008/09 und 2009/10 können Sprachförderkurse eingerichtet werden, die die Aufgabe haben, Schülern von Volksschulen, Hauptschulen und Polytechnischen Schulen, die gemäß §4 Abs.2 lit.a des Schulunterrichtsgesetzes, BGBl. Nr.472/1986, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen wurden, jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen. Sie dauern ein Unterrichtsjahr und können nach Erreichen der erforderlichen Sprachkompetenz durch einzelne Schüler auch nach kürzerer Dauer beendet werden.
@@ -521,12 +523,12 @@ Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu be
 (2) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf, die in die Unterstufe einer allgemeinbildenden höheren Schule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der allgemeinbildenden höheren Schule anzustreben sind.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12126509","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 35","id":"NOR40119287","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 35. Aufbau der allgemeinbildenden höheren Schulen**
 (1) Die allgemeinbildenden höheren Schulen mit Unter- und Oberstufe schließen an die 4. Stufe der Volksschule an und umfassen acht Schulstufen (5. bis 12. Schulstufe); die Unterstufe und die Oberstufe umfassen je vier Schulstufen.
 (2) Das Oberstufenrealgymnasium schließt an die 8. Schulstufe an und umfaßt eine vierjährige Oberstufe (9. bis 12. Schulstufe). Eine einjährige Übergangsstufe kann eingerichtet werden.
-(3) Jeder Schulstufe hat eine Klasse zu entsprechen.
+(3) Jeder Schulstufe hat eine Klasse zu entsprechen. An Sonderformen für Berufstätige mit modularer Unterrichtsorganisation sind die lehrplanmäßig vorgesehenen Unterrichtsgegenstände der einzelnen Semester als Module zu führen.
 (4) Die Bestimmungen der Abs. 1 und 2 gelten nicht für die im § 37 Abs. 1 Z. 1 und 2 vorgesehenen Sonderformen.
 (4a) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von nicht behinderten Schülern und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Klassen der Unterstufe der allgemeinbildenden höheren Schule und Sonderschulklassen gemeinsam geführt werden.
 (5) Allgemeinbildende höhere Schulen mit Unter- und Oberstufe können mit ganztägiger Unterstufe geführt werden.
@@ -570,10 +572,10 @@ Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den ander
 (5) Der Lehrplan des Werkschulheims hat sich nach dem Lehrplan einer der in den § 36 genannten Formen zu richten, wobei zur Erfüllung der Aufgaben des Werkschulheims im Sinne des § 37 Abs. 6 in einem ergänzenden Lehrplan die schulmäßige Ausbildung in einem Handwerk vorzusehen ist; dabei sind die Vorschriften über den Lehrplan der entsprechenden berufsbildenden mittleren Schulen (Teil B Abschnitt II) sinngemäß anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40074656","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 40","id":"NOR40119288","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Aufnahmsvoraussetzungen**
-§ 40. (1) Die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule setzt voraus, daß die vierte Stufe der Volksschule erfolgreich abgeschlossen wurde und die Beurteilung in Deutsch, Lesen sowie Mathematik für die vierte Schulstufe mit „Sehr gut“ oder „Gut“ erfolgte; die Beurteilung mit „Befriedigend“ in diesen Pflichtgegenständen steht der Aufnahme nicht entgegen, sofern die Schulkonferenz der Volksschule feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der allgemeinbildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben eine Aufnahmsprüfung abzulegen. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule für die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule voraus.
+§ 40. (1) Die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule setzt voraus, daß die vierte Stufe der Volksschule erfolgreich abgeschlossen wurde und die Beurteilung in Deutsch, Lesen, Schreiben sowie Mathematik für die vierte Schulstufe mit „Sehr gut“ oder „Gut“ erfolgte; die Beurteilung mit „Befriedigend“ in diesen Pflichtgegenständen steht der Aufnahme nicht entgegen, sofern die Schulkonferenz der Volksschule feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der allgemeinbildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben eine Aufnahmsprüfung abzulegen. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule für die Aufnahme in die 1. Klasse einer allgemeinbildenden höheren Schule voraus.
 (2) Schüler der Hauptschule, deren Jahreszeugnis für die 1., 2. oder 3. Klasse den Vermerk enthält, daß sie im nächsten Unterrichtsjahr in den leistungsdifferenzierten Pflichtgegenständen die höchste Leistungsgruppe zu besuchen haben, und in den übrigen Pflichtgegenständen eine Beurteilung aufweist, die nicht schlechter als „Befriedigend“ ist, sind berechtigt, zu Beginn des folgenden Schuljahres in die 2., 3. bzw. 4. Klasse einer allgemeinbildenden höheren Schule überzutreten. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen; eine Aufnahmsprüfung entfällt, sofern das Jahreszeugnis die Feststellung enthält, daß die Schulstufe „mit ausgezeichnetem Erfolg“ abgeschlossen wurde (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986). Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf in die 2., 3. oder 4. Klasse einer allgemeinbildenden höheren Schule den Besuch der vorhergehenden Stufe der Haupt- oder Sonderschule voraus.
 (3) Schüler der 4. Klasse der Hauptschule und Schüler der Polytechnischen Schule auf der 9. Schulstufe, deren Jahreszeugnis in den leistungsdifferenzierten Pflichtgegenständen in der höchsten Leistungsgruppe eine positive Beurteilung oder in der mittleren Leistungsgruppe keine schlechtere Beurteilung als „Gut“ und in den übrigen Pflichtgegenständen eine Beurteilung aufweist, die nicht schlechter als „Befriedigend“ ist, sind berechtigt, am Beginn des folgenden Schuljahres in die 5. Klasse einer allgemein bildenden höheren Schule überzutreten; die Beurteilung eines leistungsdifferenzierten Pflichtgegenstandes in der mittleren Leistungsgruppe mit „Befriedigend“ steht der Aufnahme nicht entgegen, sofern die Klassenkonferenz feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der Oberstufe der allgemein bildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzungen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen; eine Aufnahmsprüfung entfällt, sofern das Jahreszeugnis die Feststellung enthält, daß die Schulstufe „mit ausgezeichnetem Erfolg“ abgeschlossen wurde (§ 22 Abs. 2 lit. g des Schulunterrichtsgesetzes). Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird.
 (4) Schüler der Volksschuloberstufe haben vor Aufnahme in die allgemeinbildende höhere Schule eine Aufnahmsprüfung abzulegen.
@@ -588,21 +590,21 @@ Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den ander
 (2) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des zuständigen Bundesministers zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung aus den Unterrichtsgegenständen Latein, Griechisch oder Darstellende Geometrie abzulegen sind.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12126513","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 42","id":"NOR40119289","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
-§ 42. Lehrer.
-(1) Der Unterricht in den Klassen der allgemeinbildenden höheren Schulen ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen; für einzelne Unterrichtsgegenstände dürfen mit ihrer Zustimmung auch Lehrer eingesetzt werden, die keine besondere Ausbildung zur sonderpädagogischen Förderung besitzen.
+**§ 42. Lehrer.**
+(1) Der Unterricht in den Klassen der allgemein bildenden höheren Schulen und in den Modulen der Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen; für einzelne Unterrichtsgegenstände dürfen mit ihrer Zustimmung auch Lehrer eingesetzt werden, die keine besondere Ausbildung zur sonderpädagogischen Förderung besitzen.
 (2) Für jede allgemeinbildende höhere Schule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
 (2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher bestellt werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer und für die individuelle Lernzeit und die Freizeit die erforderlichen Lehrer oder Erzieher zu bestellen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40100890","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 43","id":"NOR40119290","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 43. Klassenschülerzahl.**
-(1) Die Klassenschülerzahl an der allgemein bildenden höheren Schule darf in der Unterstufe 25 und in der Oberstufe 30 nicht übersteigen und soll jeweils 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
+(1) Die Klassenschülerzahl an der allgemein bildenden höheren Schule darf in der Unterstufe 25 und in der Oberstufe 30 nicht übersteigen und soll jeweils 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden. An Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist die Zahl der ein Modul besuchenden Studierenden unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen, wobei für die Höchstzahl der Studierenden in einem Modul die Bestimmungen über die Klassenschülerhöchstzahl in der Oberstufe von Tagesformen gelten.
 (1a) Sofern in Klassen der allgemeinbildenden höheren Schulen ein integrativer Unterricht von Kindern mit und ohne sonderpädagogischem Förderbedarf erfolgt, sind im Durchschnitt (bezogen auf das Bundesland) mindestens fünf Schüler mit sonderpädagogischem Förderbedarf zu unterrichten. Bei der Feststellung der Klassenschülerzahl gemäß Abs. 1 zählt jedes Kind mit sonderpädagogischem Förderbedarf doppelt.
-(2) Für die Wahlpflichtgegenstände sind ab der 10. Schulstufe Schülergruppen zu bilden. Eine Schülergruppe darf nur geführt werden, wenn sich auf der betreffenden Schulstufe einer Schule mindestens 5 Schüler für den betreffenden Pflichtgegenstand angemeldet haben. Die Gesamtzahl der Schülergruppen an einer Schule darf die vierfache Anzahl der an dieser Schule geführten Klassen ab der 10. Schulstufe nicht übersteigen. Die Schülergruppen können klassenübergreifend geführt werden. Auf der 10. und 11. Schulstufe dürfen Schülergruppen nur insoweit gebildet werden, als gesichert ist, daß die Schüler der 12. Schulstufe das vorgeschriebene Gesamtstundenausmaß an Wahlpflichtgegenständen erfüllen können. Ferner ist darauf zu achten, daß für die Schüler entsprechend deren Interessen ein möglichst differenziertes Angebot an Wahlpflichtgegenständen besteht. Wenn ein Wahlpflichtgegenstand wegen Nichterreichens der Mindestschülerzahl an einer Schule nicht geführt werden kann, darf der betreffende Wahlpflichtgegenstand schulübergreifend bei einer Anmeldung von mindestens 5 Schülern geführt werden, sofern das Einvernehmen der beteiligten Schulleiter hergestellt ist; in diesem Fall darf die Gesamtzahl der Schülergruppen der Schulen, aus denen Schüler an diesem Wahlpflichtgegenstand teilnehmen, die sich aus dem dritten Satz dieses Absatzes ergebende Zahl an Schülergruppen nicht übersteigen.
+(2) Für die Wahlpflichtgegenstände sind ab der 10. Schulstufe Schülergruppen zu bilden. Eine Schülergruppe darf nur geführt werden, wenn sich auf der betreffenden Schulstufe einer Schule mindestens 5 Schüler für den betreffenden Pflichtgegenstand angemeldet haben. Die Gesamtzahl der Schülergruppen an einer Schule darf die vierfache Anzahl der an dieser Schule geführten Klassen ab der 10. Schulstufe nicht übersteigen. Die Schülergruppen können klassenübergreifend geführt werden. Auf der 10. und 11. Schulstufe dürfen Schülergruppen nur insoweit gebildet werden, als gesichert ist, daß die Schüler der 12. Schulstufe das vorgeschriebene Gesamtstundenausmaß an Wahlpflichtgegenständen erfüllen können. Ferner ist darauf zu achten, daß für die Schüler entsprechend deren Interessen ein möglichst differenziertes Angebot an Wahlpflichtgegenständen besteht. Wenn ein Wahlpflichtgegenstand wegen Nichterreichens der Mindestschülerzahl an einer Schule nicht geführt werden kann, darf der betreffende Wahlpflichtgegenstand schulübergreifend bei einer Anmeldung von mindestens 5 Schülern geführt werden, sofern das Einvernehmen der beteiligten Schulleiter hergestellt ist; in diesem Fall darf die Gesamtzahl der Schülergruppen der Schulen, aus denen Schüler an diesem Wahlpflichtgegenstand teilnehmen, die sich aus dem dritten Satz dieses Absatzes ergebende Zahl an Schülergruppen nicht übersteigen. An Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist die Zahl der Studierenden einer Gruppe eines Wahlpflichtgegenstandes unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 323/1993)
 
 ## § 45
@@ -693,11 +695,11 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (2) Zur Vorbereitung auf die Berufsreifeprüfung sind interessierte Schüler nach Möglichkeit durch Differenzierungsmaßnahmen im Unterricht und durch Freigegenstände zu fördern.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12127758","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 53","id":"NOR40119291","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 53. Aufbau der berufsbildenden mittleren Schulen.**
 (1) Die berufsbildenden mittleren Schulen schließen an die 8. Schulstufe an und umfassen je nach ihrer Art eine bis vier Schulstufen (9., 10., 11. und 12. Schulstufe).
-(2) Jeder Schulstufe hat eine Klasse zu entsprechen.
+(2) Jeder Schulstufe hat eine Klasse zu entsprechen. An Sonderformen für Berufstätige mit modularer Unterrichtsorganisation sind die lehrplanmäßig vorgesehenen Unterrichtsgegenstände der einzelnen Semester als Module zu organisieren.
 (3) Die Bestimmung des Abs. 1 gilt nicht für die in den folgenden Bestimmungen vorgesehenen Sonderformen sowie für die Fachschulen für Sozialberufe.
 
 ## § 54
@@ -727,18 +729,18 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden mittleren Schule Abweichungen vom Lehrplan festzulegen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40100891","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 56","id":"NOR40119292","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 56. Lehrer.**
-(1) Der Unterricht in den Klassen der berufsbildenden mittleren Schulen ist durch Fachlehrer zu erteilen.
+(1) Der Unterricht in den Klassen der berufsbildenden mittleren Schulen und in den Modulen der Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
 (2) Für jede berufsbildende mittlere Schule sind, sofern sie nicht nach § 54 Abs. 2 einer berufsbildenden höheren Schule eingegliedert ist, ein Leiter sowie die erforderlichen Lehrer, im Falle der Gliederung in Fachabteilungen auch Abteilungsvorstände zu bestellen.
 (3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können in der Fachschule für Sozialberufe bei Bedarf Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12118466","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 57","id":"NOR40119293","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Klassenschülerzahl**
-§ 57. Die Klassenschülerzahl an einer berufsbildenden mittleren Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
+§ 57. Die Klassenschülerzahl an einer berufsbildenden mittleren Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden. An Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist die Zahl der ein Modul besuchenden Studierenden unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen, wobei für die Höchstzahl der Studierenden in einem Modul die Bestimmungen über die Klassenschülerhöchstzahl von Tagesformen gelten.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12126518","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -753,7 +755,7 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (5) Die Ausbildung an den gewerblichen, technischen und kunstgewerblichen Fachschulen wird durch die Abschlußprüfung beendet.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40100892","since":"2009-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 59","id":"NOR40119294","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 59. Sonderformen der gewerblichen, technischen und kunstgewerblichen Fachschulen sowie gewerbliche und technische Lehrgänge und Kurse.**
 (1) Als Sonderformen der gewerblichen, technischen und kunstgewerblichen Fachschulen können geführt werden:
@@ -764,8 +766,8 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 - 2. Vorbereitungslehrgänge, die ein oder zwei Semester umfassen,
   - a) zur Vorbereitung zum Eintritt in den III. Jahrgang einer Höheren technischen oder gewerblichen Lehranstalt oder in einen Aufbaulehrgang entsprechender Fachrichtung ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen und eine Lehrabschlußprüfung in einem der Fachrichtung entsprechenden Lehrberuf erfolgreich abgelegt haben;
   - b) zur Vorbereitung zum Eintritt in eine Höhere technische oder gewerbliche Lehranstalt für Berufstätige ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen haben. Der zuständige Bundesminister hat durch Verordnung zu bestimmen, daß Personen, die eine Lehrabschlußprüfung in einem der Fachrichtung entsprechenden Lehrberuf abgelegt und den Vorbereitungslehrgang erfolgreich abgeschlossen haben, zum Eintritt in den II. Jahrgang einer Höheren technischen oder gewerblichen Lehranstalt für Berufstätige berechtigt sind, sofern dies im Hinblick auf den Lehrabschluß und die Lehrpläne des betreffenden Vorbereitungslehrganges und der betreffenden Fachrichtung der Höheren technischen oder gewerblichen Lehranstalt für Berufstätige gerechtfertigt ist. Schüler, die eine Werkmeisterschule erfolgreich abgeschlossen haben und durch einen zusätzlichen Unterricht die Kenntnisse eines Vorbereitungslehrganges nachweisen, sind den Absolventen des betreffenden Vorbereitungslehrganges gleichgestellt;
-- 3. gewerbliche, technische und kunstgewerbliche Fachschulen für Berufstätige, welche in Semester zu gliedern sind.
-Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abgesehen von der Eignungsprüfung für kunstgewerbliche Meisterschulen (Z 1 lit. c) – die Ablegung einer Aufnahmsprüfung nicht erforderlich. In Vorbereitungslehrgänge können auch Berufsschüler nach erfolgreichem Abschluß der 1. Klasse der Berufsschule aufgenommen werden. Die Sonderformen können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
+- 3. gewerbliche, technische und kunstgewerbliche Fachschulen für Berufstätige, welche in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren sind.
+Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abgesehen von der Eignungsprüfung für kunstgewerbliche Meisterschulen (Z 1 lit. c) – die Ablegung einer Aufnahmsprüfung nicht erforderlich. In Vorbereitungslehrgänge können auch Berufsschüler nach erfolgreichem Abschluß der 1. Klasse der Berufsschule aufgenommen werden. Die Sonderformen können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
 (2) Für die Lehrpläne der in Abs. 1 genannten Sonderformen sind die Bestimmungen des § 58 Abs. 4 nach den Erfordernissen der betreffenden Ausbildung sinngemäß anzuwenden. Die Lehrpläne der Vorbereitungslehrgänge gemäß Abs. 1 Z 2 lit. b haben für Bewerber, die keine Lehrabschlußprüfung in einem entsprechenden Lehrberuf erfolgreich abgelegt oder keine einschlägige Fachschule oder Werkmeisterschule erfolgreich abgeschlossen haben, einen zusätzlichen praktischen Unterricht vorzusehen.
 (2a) Die Ausbildung an den gewerblichen Meisterschulen (Abs. 1 Z 1 lit. a), an den Werkmeisterschulen und Bauhandwerkerschulen (Abs. 1 Z 1 lit. b) sowie an den kunstgewerblichen Meisterschulen (Abs. 1 Z 1 lit. c) wird durch die Abschlußprüfung beendet.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 20/1998)
@@ -781,14 +783,14 @@ Für die Aufnahme in die unter diesen Absatz fallenden Sonderformen ist – abge
 (3) Die Ausbildung an den Handelsschulen wird durch die Abschlußprüfung beendet.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12127764","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 61","id":"NOR40119295","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 61. Sonderformen der Handelsschule und kaufmännische Lehrgänge und Kurse.**
 (1) Als Sonderformen der Handelsschule können geführt werden:
-- a) Handelsschulen für Berufstätige, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Personen, die die achte Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Handelsschule zu führen. Für den Lehrplan sind die Bestimmungen des § 60 Abs. 2 anzuwenden.
+- a) Handelsschulen für Berufstätige, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Personen, die die achte Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Handelsschule zu führen. Sie sind bei modularer Unterrichtsorganisation in Modulen zu organisieren. Für den Lehrplan sind die Bestimmungen des § 60 Abs. 2 anzuwenden.
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 20/1998)
 (Anm.: lit. c aufgehoben durch BGBl. I Nr. 20/1998)
-- d) Vorbereitungslehrgänge zur Vorbereitung zum Eintritt in den III. Jahrgang einer Handelsakademie oder in den III. Jahrgang einer Handelsakademie für Berufstätige oder in einen Aufbaulehrgang kaufmännischer Art ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen und die Lehrabschlußprüfung in einem Lehrberuf kaufmännischer Richtung erfolgreich abgelegt haben, mit der Dauer von einem Jahr. In Vorbereitungslehrgänge können auch Berufsschüler nach erfolgreichem Abschluß der 1. Klasse der Berufsschule aufgenommen werden. Die Vorbereitungslehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern. Für den Lehrplan sind die Bestimmungen des § 60 Abs. 2 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden.
+- d) Vorbereitungslehrgänge zur Vorbereitung zum Eintritt in den III. Jahrgang einer Handelsakademie oder in den III. Jahrgang einer Handelsakademie für Berufstätige oder in einen Aufbaulehrgang kaufmännischer Art ohne Aufnahmsprüfung für Personen, die die achte Schulstufe erfolgreich abgeschlossen und die Lehrabschlußprüfung in einem Lehrberuf kaufmännischer Richtung erfolgreich abgelegt haben, mit der Dauer von einem Jahr. In Vorbereitungslehrgänge können auch Berufsschüler nach erfolgreichem Abschluß der 1. Klasse der Berufsschule aufgenommen werden. Die Vorbereitungslehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren. Für den Lehrplan sind die Bestimmungen des § 60 Abs. 2 nach den Erfordernissen der Ausbildung sinngemäß anzuwenden.
 Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
 (2) Ferner können Handelsschulen oder einzelne ihrer Klassen als Sonderform unter Bedachtnahme auf eine entsprechende Berufsausbildung körperbehinderter Personen geführt werden, für deren Lehrplan die Bestimmungen des § 60 Abs. 2 sinngemäß anzuwenden sind.
 
@@ -805,25 +807,26 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 (4) Die Ausbildung an den dreijährigen Fachschulen für wirtschaftliche Berufe wird durch die Abschlußprüfung beendet.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40100893","since":"2009-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 62a","id":"NOR40119296","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Sonderform der Fachschule für wirtschaftliche Berufe**
-§62a. Fachschulen für wirtschaftliche Berufe können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern sind.
+§ 62a. Fachschulen für wirtschaftliche Berufe können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren sind. Sie haben die Aufgabe, Personen, welche die 8. Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Fachschule für wirtschaftliche Berufe zu führen. Für den Lehrplan sind die Bestimmungen des § 62 Abs. 3 anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40019377","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 63","id":"NOR40119297","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
-**§63. Fachschulen für Sozialberufe**
+**§ 63. Fachschulen für Sozialberufe**
 (1) Die Fachschulen für Sozialberufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen unter praktischer Einführung in die Berufstätigkeit der Erwerbung der Fachkenntnisse für die Ausübung eines Berufes auf sozialen Gebieten.
 (2) Die Aufnahme in eine ein- oder zweijährige Fachschule für Sozialberufe setzt die Erfüllung der allgemeinen Schulpflicht, die Aufnahme in eine dreijährige Fachschule für Sozialberufe setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Für die Aufnahme in eine ein- oder zweijährige Fachschule für Sozialberufe ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
 (3) Der zuständige Bundesminister hat durch Verordnung die Vollendung eines höheren Aufnahmealters zu bestimmen, sofern dies wegen der für die betreffende Fachschule für Sozialberufe notwendige körperliche oder geistige Reife erforderlich ist. Ferner kann der zuständige Bundesminister als Aufnahmevoraussetzung den erfolgreichen Besuch einer oder mehrerer Klassen einer anderen Schulart oder eine Praxis vorsehen, sofern der Lehrplan auf ein derartiges Wissen oder Können aufbaut.
-(4) In den Lehrplänen (§6) der Fachschulen für Sozialberufe sind neben den im §55a Abs.1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen fachtheoretischen, rechtlichen, praktischen, berufskundlichen und musischen Pflichtgegenstände sowie Praktika vorzusehen.
+(4) In den Lehrplänen (§ 6) der Fachschulen für Sozialberufe sind neben den im § 55a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen fachtheoretischen, rechtlichen, praktischen, berufskundlichen und musischen Pflichtgegenstände sowie Praktika vorzusehen.
+(5) Die Ausbildung an den Fachschulen für Sozialberufe wird durch die Abschlussprüfung beendet.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR12127765","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 63a","id":"NOR40119298","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Sonderform der Fachschule für Sozialberufe**
-§63a. Fachschulen für Sozialberufe können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern sind.
+§ 63a. Fachschulen für Sozialberufe können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren sind. Sie haben die Aufgabe, Personen, welche die 8. Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Fachschule für Sozialberufe zu führen. Für den Lehrplan sind die Bestimmungen des § 63 Abs. 4 anzuwenden.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12118475","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
@@ -851,11 +854,11 @@ Bundes-Werkmeisterschule.
 § 65. Die berufsbildenden höheren Schulen haben die Aufgabe, den Schülern eine höhere allgemeine und fachliche Bildung zu vermitteln, die sie zur Ausübung eines gehobenen Berufes auf technischem, gewerblichem, kunstgewerblichem, kaufmännischem oder hauswirtschaftlichem und sonstigem wirtschaftlichen Gebiet befähigt und sie zugleich zur Universitätsreife zu führen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12127766","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 66","id":"NOR40119299","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 66. Aufbau der berufsbildenden höheren Schulen.**
 (1) Die berufsbildenden höheren Schulen schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe).
-(2) Jeder Schulstufe hat ein Jahrgang, sofern die Schulstufe ein Semester umfaßt, eine Klasse zu entsprechen.
+(2) Jeder Schulstufe hat ein Jahrgang, sofern die Schulstufe ein Semester umfaßt, eine Klasse zu entsprechen.An Sonderformen für Berufstätige mit modularer Unterrichtsorganisation sind die lehrplanmäßig vorgesehenen Unterrichtsgegenstände der einzelnen Semester als Module zu organisieren.
 (3) Die Bestimmung des Abs. 1 gilt nicht für die berufsbildenden höheren Schulen für Berufstätige, Aufbaulehrgänge und Kollegs.
 
 ## § 67
@@ -895,18 +898,18 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer berufsbildenden höheren Schule berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des zuständigen Bundesministers zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12118481","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
+<!-- {"label":"§ 70","id":"NOR40119300","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 70. Lehrer.**
-(1) Der Unterricht in den Klassen der berufsbildenden höheren Schulen ist durch Fachlehrer zu erteilen.
+(1) Der Unterricht in den Klassen der berufsbildenden höheren Schulen und in den Modulen der Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
 (2) Für jede berufsbildende höhere Schule sind ein Leiter und die erforderlichen Lehrer sowie im Falle der Gliederung in Fachabteilungen Abteilungsvorstände zu bestellen.
 (3) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12118482","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 71","id":"NOR40119301","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Klassenschülerzahl**
-§ 71. Die Klassenschülerzahl an einer berufsbildenden höheren Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
+§ 71. Die Klassenschülerzahl an einer berufsbildenden höheren Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden. An Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist die Zahl der ein Modul besuchenden Studierenden unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen, wobei für die Höchstzahl der Studierenden in einem Modul die Bestimmungen über die Klassenschülerhöchstzahl von Tagesformen gelten.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12126530","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -920,17 +923,17 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (5) In den Lehrplänen (§ 6) für die einzelnen Fachrichtungen der Höheren technischen und gewerblichen Lehranstalten sind neben den im § 68a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen fremdsprachlichen, mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen und rechtlichen Pflichtgegenstände sowie Pflichtpraktika vorzusehen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12127768","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 73","id":"NOR40119302","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 73. Sonderformen der Höheren technischen und gewerblichen Lehranstalten.**
 (1) Als Sonderformen der Höheren technischen und gewerblichen Lehranstalten können geführt werden:
-- a) Höhere technische und gewerbliche Lehranstalten für Berufstätige, welche die Aufgabe haben, in einem achtsemestrigen Bildungsgang Personen, die das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden und eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Höheren technischen oder gewerblichen Lehranstalt zu führen. Voraussetzung für die Aufnahme ist ferner
+- a) Höhere technische und gewerbliche Lehranstalten für Berufstätige, welche die Aufgabe haben, in einem achtsemestrigen Bildungsgang Personen, die das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden und eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Höheren technischen oder gewerblichen Lehranstalt zu führen. Sie sind bei modularer Unterrichtsorganisation in Modulen zu organisieren. Voraussetzung für die Aufnahme ist ferner
   - 1. die erfolgreiche Ablegung der Lehrabschlußprüfung in einem entsprechenden Lehrberuf oder
   - 2. der erfolgreiche Abschluß einer einschlägigen Fachschule oder
   - 3. der erfolgreiche Abschluß einer einschlägigen Werkmeisterschule oder
   - 4. für Bewerber, die weder eine Lehrabschlußprüfung in einem entsprechenden Lehrberuf erfolgreich abgelegt noch eine einschlägige Fachschule oder Werkmeisterschule erfolgreich abgeschlossen haben, ist der erfolgreiche Besuch des Vorbereitungslehrganges (§ 59 Abs. 1 Z 2 lit. b) mit praktischem Unterricht Aufnahmsvoraussetzung.
-- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Fachschule oder einen Vorbereitungslehrgang gleicher oder verwandter Fachrichtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Höheren technischen oder gewerblichen Lehranstalt zu führen. Der Ausbildungsgang wird durch eine Reife- und Diplomprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
-- c) Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen ergänzend das Bildungsgut einer Höheren technischen oder gewerblichen Lehranstalt zu vermitteln. Voraussetzung für die Aufnahme ist die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule anderer Art oder einer sonstigen höheren Schule. Der Ausbildungsgang wird durch eine Diplomprüfung abgeschlossen, die auf jene Unterrichtsgegenstände und Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind; wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen. Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
+- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Fachschule oder einen Vorbereitungslehrgang gleicher oder verwandter Fachrichtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Höheren technischen oder gewerblichen Lehranstalt zu führen. Der Ausbildungsgang wird durch eine Reife- und Diplomprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
+- c) Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen ergänzend das Bildungsgut einer Höheren technischen oder gewerblichen Lehranstalt zu vermitteln. Voraussetzung für die Aufnahme ist die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule anderer Art oder einer sonstigen höheren Schule. Der Ausbildungsgang wird durch eine Diplomprüfung abgeschlossen, die auf jene Unterrichtsgegenstände und Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind; wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen. Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 20/1998)
 (2) Die Lehrpläne der Höheren technischen und gewerblichen Lehranstalten für Berufstätige (Abs. 1 lit. a) und der Aufbaulehrgänge (Abs. 1 lit. b) haben sich unter Bedachtnahme auf die besondere Aufgabe dieser Schulen im wesentlichen nach den Lehrplänen gemäß § 72 Abs. 5 zu richten, wobei der Werkstättenunterricht oder sonstige praktische Unterricht entfallen kann. Für die Lehrpläne der Kollegs (Abs. 1 lit. c) gelten die Bestimmungen des § 72 Abs. 5 mit der Maßgabe, daß der Unterricht auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits in dem vor dem Besuch des Kollegs zurückgelegten Bildungsgang vorgesehen sind.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 20/1998)
@@ -945,13 +948,13 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (2) In den Lehrplänen (§ 6) der Handelsakademie sind neben den im § 68a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen und rechtlichen Pflichtgegenstände vorzusehen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12127769","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 75","id":"NOR40119303","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 75. Sonderformen der Handelsakademie.**
 (1) Als Sonderformen der Handelsakademie können geführt werden:
-- a) Handelsakademien für Berufstätige, welche die Aufgabe haben, in einem achtsemestrigen Bildungsgang Personen, die das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden und eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel einer Handelsakademie zu führen.
-- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Handelsschule oder einen Vorbereitungslehrgang kaufmännischer Richtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Handelsakademie zu führen. Der Ausbildungsgang wird durch eine Reife- und Diplomprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
-- c) Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen ergänzend das Bildungsgut einer Handelsakademie zu vermitteln. Voraussetzung für die Aufnahme ist die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule anderer Art oder einer sonstigen höheren Schule. Der Ausbildungsgang wird durch eine Diplomprüfung abgeschlossen, die auf jene Unterrichtsgegenstände und Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind; wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen. Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
+- a) Handelsakademien für Berufstätige, welche die Aufgabe haben, in einem achtsemestrigen Bildungsgang Personen, die das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden und eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel einer Handelsakademie zu führen. Sie sind bei modularer Unterrichtsorganisation in Modulen zu organisieren.
+- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Handelsschule oder einen Vorbereitungslehrgang kaufmännischer Richtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Handelsakademie zu führen. Der Ausbildungsgang wird durch eine Reife- und Diplomprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
+- c) Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen ergänzend das Bildungsgut einer Handelsakademie zu vermitteln. Voraussetzung für die Aufnahme ist die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule anderer Art oder einer sonstigen höheren Schule. Der Ausbildungsgang wird durch eine Diplomprüfung abgeschlossen, die auf jene Unterrichtsgegenstände und Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind; wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen. Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 20/1998)
 (2) Die Lehrpläne der Handelsakademie für Berufstätige (Abs. 1 lit. a) und Aufbaulehrgänge (Abs. 1 lit. b) haben sich unter Bedachtnahme auf die besondere Aufgabe dieser Schule im wesentlichen nach den Lehrplänen gemäß § 74 Abs. 2 zu richten. Für die Lehrpläne des Kollegs (Abs. 1 lit. c) gelten die Bestimmungen des § 74 Abs. 2 mit der Maßgabe, daß der Unterricht auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits in dem vor dem Besuch des Kollegs zurückgelegten Bildungsgang vorgesehen sind.
 (3) Ferner können Handelsakademien oder einzelne ihrer Jahrgänge als Sonderform unter Bedachtnahme auf eine entsprechende Berufsausbildung körperbehinderter Personen geführt werden, für deren Lehrplan die Bestimmungen des § 74 Abs. 2 sinngemäß anzuwenden sind.
@@ -964,13 +967,13 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (2) In den Lehrplänen (§ 6) der Höheren Lehranstalt für wirtschaftliche Berufe sind neben den im § 68a Abs. 1 genannten Pflichtgegenständen eine weitere lebende Fremdsprache, Musikerziehung, Bildnerische Erziehung sowie die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen, rechtlichen und berufskundlichen Pflichtgegenstände sowie Pflichtpraktika vorzusehen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12127770","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 77","id":"NOR40119304","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 77. Sonderformen der Höheren Lehranstalt für wirtschaftliche Berufe.**
 (1) Als Sonderformen der Höheren Lehranstalt für wirtschaftliche Berufe können geführt werden:
-- a) Höhere Lehranstalten für wirtschaftliche Berufe für Berufstätige, welche die Aufgabe haben, in einem achtsemestrigen Bildungsgang Personen, die das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden und eine Berufsausbildung abgeschlossen haben oder in das Berufsleben (einschließlich der Tätigkeit im eigenen Haushalt) eingetreten sind, zum Bildungsziel der Höheren Lehranstalt für wirtschaftliche Berufe zu führen. Voraussetzung für die Aufnahme ist ferner eine mindestens zweijährige facheinschlägige praktische Tätigkeit (einschließlich der Tätigkeit im eigenen Haushalt).
-- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Fachschule oder einen Vorbereitungslehrgang gleicher oder verwandter Richtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Höheren Lehranstalt für wirtschaftliche Berufe zu führen. Der Ausbildungsgang wird durch eine Reife- und Diplomprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern.
-- c) Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen ergänzend das Bildungsgut einer Höheren Lehranstalt für wirtschaftliche Berufe zu vermitteln. Voraussetzung für die Aufnahme ist die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule anderer Art oder einer sonstigen höheren Schule. Der Ausbildungsgang wird durch eine Diplomprüfung abgeschlossen, die auf jene Unterrichtsgegenstände und Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind; wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen. Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
+- a) Höhere Lehranstalten für wirtschaftliche Berufe für Berufstätige, welche die Aufgabe haben, in einem achtsemestrigen Bildungsgang Personen, die das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden und eine Berufsausbildung abgeschlossen haben oder in das Berufsleben (einschließlich der Tätigkeit im eigenen Haushalt) eingetreten sind, zum Bildungsziel der Höheren Lehranstalt für wirtschaftliche Berufe zu führen. Sie sind bei modularer Unterrichtsorganisation in Modulen zu organisieren. Voraussetzung für die Aufnahme ist ferner eine mindestens zweijährige facheinschlägige praktische Tätigkeit (einschließlich der Tätigkeit im eigenen Haushalt).
+- b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Fachschule oder einen Vorbereitungslehrgang gleicher oder verwandter Richtung erfolgreich abgeschlossen haben, zum Bildungsziel einer Höheren Lehranstalt für wirtschaftliche Berufe zu führen. Der Ausbildungsgang wird durch eine Reife- und Diplomprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
+- c) Kollegs, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen ergänzend das Bildungsgut einer Höheren Lehranstalt für wirtschaftliche Berufe zu vermitteln. Voraussetzung für die Aufnahme ist die erfolgreiche Ablegung der Reifeprüfung einer berufsbildenden höheren Schule anderer Art oder einer sonstigen höheren Schule. Der Ausbildungsgang wird durch eine Diplomprüfung abgeschlossen, die auf jene Unterrichtsgegenstände und Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits durch den vor dem Besuch des Kollegs zurückgelegten Bildungsgang nachgewiesen sind; wird das Kolleg auf Grund einer Studienberechtigungsprüfung (§ 8c) besucht, hat die Diplomprüfung Unterrichtsgegenstände und Lehrstoffe des berufsbildenden Ausbildungsbereiches des Kollegs zu umfassen. Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 20/1998)
 (2) Die Lehrpläne der Höheren Lehranstalten für wirtschaftliche Berufe für Berufstätige (Abs. 1 lit. a) und Aufbaulehrgänge (Abs. 1 lit. b) haben sich unter Bedachtnahme auf die besondere Aufgabe dieser Schule im wesentlichen nach den Lehrplänen gemäß § 76 Abs. 2 zu richten. Für die Lehrpläne des Kollegs (Abs. 1 lit. c) gelten die Bestimmungen des § 76 Abs. 2 mit der Maßgabe, daß der Unterricht auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im wesentlichen bereits in dem vor dem Besuch des Kollegs zurückgelegten Bildungsgang vorgesehen sind.
 (3) Ferner können Höhere Lehranstalten für wirtschaftliche Berufe oder einzelne ihrer Jahrgänge als Sonderform unter Bedachtnahme auf eine entsprechende Berufsausbildung körperbehinderter Personen geführt werden, für deren Lehrplan die Bestimmungen des § 76 Abs. 2 sinngemäß anzuwenden sind.
@@ -1000,13 +1003,13 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (2) An den Bildungsanstalten für Kindergartenpädagogik können Schüler auch zu Erziehern an Horten ausgebildet werden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12118506","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 95","id":"NOR40119305","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Aufbau der Bildungsanstalten für Kindergartenpädagogik**
 § 95. (1) Die Bildungsanstalten für Kindergartenpädagogik schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe), wobei jeder Schulstufe eine Klasse zu entsprechen hat.
 (2) Jeder Bildungsanstalt für Kindergartenpädagogik ist ein Übungskindergarten, allenfalls auch ein Übungshort einzugliedern. Darüber hinaus sind geeignete Kindergärten, allenfalls auch Horte, als Besuchskindergärten bzw. Besuchshorte vorzusehen.
-(3) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Lehrgänge für Sonderkindergartenpädagogik eingerichtet werden. Diese Lehrgänge können auch als Schulen für Berufstätige unter allfälliger entsprechender Verlängerung der Ausbildungsdauer geführt werden.
-(3a) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zum beruflichen Bildungsziel der Bildungsanstalt für Kindergartenpädagogik gemäß § 94 Abs. 1 zu führen. Die Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
+(3) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Lehrgänge für Sonderkindergartenpädagogik eingerichtet werden. Diese Lehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
+(3a) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zum beruflichen Bildungsziel der Bildungsanstalt für Kindergartenpädagogik gemäß § 94 Abs. 1 zu führen. Diese Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
 (4) Die Bildungsanstalten für Kindergartenpädagogik sind höhere Schulen.
 
 ## § 96
@@ -1039,18 +1042,18 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (5) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung“ oder die „Befähigungsprüfung“ abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung“ bzw. die „Diplomprüfung“ gemäß Abs. 1 bis 3 gleichgestellt.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40100894","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 99","id":"NOR40119306","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Lehrer**
-§ 99. (1) Der Unterricht in den Klassen der Bildungsanstalten für Kindergartenpädagogik ist durch Fachlehrer zu erteilen.
+§ 99. (1) Der Unterricht in den Klassen der Bildungsanstalten für Kindergartenpädagogik und in den Modulen der Lehrgänge und Kollegs für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
 (2) Für jede Bildungsanstalt für Kindergartenpädagogik sind ein Leiter, ein Abteilungsvorstand für den Übungskindergarten und den Übungshort und die erforderlichen weiteren Lehrer, für einen eingegliederten Übungskindergarten die erforderlichen Übungskindergärtner und für einen allenfalls eingegliederten Übungshort die erforderlichen Übungshorterzieher zu bestellen.
 (3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können bei Bedarf Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12118511","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 100","id":"NOR40119307","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Klassenschülerzahl**
-§100. Die Klassenschülerzahl an einer Bildungsanstalt für Kindergartenpädagogik darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
+§ 100. Die Klassenschülerzahl an einer Bildungsanstalt für Kindergartenpädagogik darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden. An Lehrgängen und Kollegs für Berufstätige mit modularer Unterrichtsorganisation ist die Zahl der ein Modul besuchenden Studierenden unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen, wobei für die Höchstzahl der Studierenden in einem Modul die Bestimmungen über die Klassenschülerhöchstzahl von Tagesformen gelten.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12118512","since":"1985-09-01"} -->
@@ -1067,13 +1070,13 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 § 102. Die Bildungsanstalten für Sozialpädagogik haben die Aufgabe, die Schüler zu Erziehern heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Erziehungsaufgaben in Horten, Heimen, Tagesheimstätten und im Betreuungsteil ganztägiger Schulformen sowie in der außerschulischen Jugendarbeit zu erfüllen, und sie zugleich zur Universitätsreife zu führen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12127776","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
+<!-- {"label":"§ 103","id":"NOR40119308","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Aufbau der Bildungsanstalten für Sozialpädagogik**
-§103. (1) Die Bildungsanstalten für Sozialpädagogik schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe), wobei jeder Schulstufe eine Klasse zu entsprechen hat.
+§ 103. (1) Die Bildungsanstalten für Sozialpädagogik schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe), wobei jeder Schulstufe eine Klasse zu entsprechen hat.
 (2) Für jede Bildungsanstalt für Sozialpädagogik sind geeignete Einrichtungen zum Zwecke der praktischen Einführung in die Berufstätigkeit vorzusehen.
-(3) An Bildungsanstalten für Sozialpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zu Erziehern auszubilden. Ferner können nach Bedarf Lehrgänge zur Ausbildung von Erziehern zu Sondererziehern eingerichtet werden. Die Kollegs und Lehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden.
-(4) Bildungsanstalten für Sozialpädagogik, welche außer den im §102 angeführten Aufgaben auch Aufgaben einer Tatsachenforschung auf dem Gebiete der Erziehung in Schülerheimen, Horten und Tagesheimstätten sowie in der außerschulischen Jugendarbeit übernehmen sowie Lehrgänge zur Ausbildung von Sondererziehern durchführen, sind als „Institut für Sozialpädagogik“ zu bezeichnen.
+(3) An Bildungsanstalten für Sozialpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zu Erziehern auszubilden. Ferner können nach Bedarf Lehrgänge zur Ausbildung von Erziehern zu Sondererziehern eingerichtet werden. Die Kollegs und Lehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
+(4) Bildungsanstalten für Sozialpädagogik, welche außer den im § 102 angeführten Aufgaben auch Aufgaben einer Tatsachenforschung auf dem Gebiete der Erziehung in Schülerheimen, Horten und Tagesheimstätten sowie in der außerschulischen Jugendarbeit übernehmen sowie Lehrgänge zur Ausbildung von Sondererziehern durchführen, sind als „Institut für Sozialpädagogik“ zu bezeichnen.
 (5) Die Bildungsanstalten für Sozialpädagogik sind höhere Schulen.
 
 ## § 104
@@ -1106,18 +1109,18 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 (5) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung“ oder die „Befähigungsprüfung“ abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung“ bzw. die „Diplomprüfung“ gemäß Abs. 1 bis 3 gleichgestellt.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40100895","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 107","id":"NOR40119309","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 107. Lehrer.**
-(1) Der Unterricht in den Klassen der Bildungsanstalten für Sozialpädagogik ist durch Fachlehrer zu erteilen.
+(1) Der Unterricht in den Klassen der Bildungsanstalten für Sozialpädagogik und in den Modulen der Kollegs und Lehrgänge für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
 (2) Für jede Bildungsanstalt für Sozialpädagogik sind ein Leiter und die erforderlichen weiteren Lehrer und Erzieher zu bestellen. An Bildungsanstalten für Sozialpädagogik, denen ein Übungsschülerheim oder ein Übungshort eingegliedert ist, ist ein Abteilungsvorstand zu bestellen, dem im Falle eines angeschlossenen Schülerheimes für Schüler der Bildungsanstalt auch die Unterstützung des Schulleiters in den Angelegenheiten dieses Schülerheimes obliegt.
 (3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können bei Bedarf Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR12118519","since":"1993-09-01","amended_by":"BGBl. Nr. 512/1993"} -->
+<!-- {"label":"§ 108","id":"NOR40119310","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **Klassenschülerzahl**
-§108. Die Klassenschülerzahl an einer Bildungsanstalt für Sozialpädagogik darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden.
+§ 108. Die Klassenschülerzahl an einer Bildungsanstalt für Sozialpädagogik darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die Schulbehörde erster Instanz zu entscheiden. An Kollegs und Lehrgängen für Berufstätige mit modularer Unterrichtsorganisation ist die Zahl der ein Modul besuchenden Studierenden unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen, wobei für die Höchstzahl der Studierenden in einem Modul die Bestimmungen über die Klassenschülerhöchstzahl von Tagesformen gelten.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12118520","since":"1993-09-01"} -->
