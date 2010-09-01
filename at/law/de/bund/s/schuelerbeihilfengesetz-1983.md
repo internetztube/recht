@@ -50,22 +50,24 @@ Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowi
 - 4. Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955.
 
 ## Art. 2 § 1b
-<!-- {"label":"Art. 2 § 1b","id":"NOR12128487","since":"1999-09-01","amended_by":"BGBl. I Nr. 54/1999"} -->
+<!-- {"label":"Art. 2 § 1b","id":"NOR40119276","since":"2010-09-01","amended_by":"BGBl. I Nr. 46/2010"} -->
 
 **Begriffsbestimmungen**
-§1b. (1) Als Polytechnische Schulen, mittlere Schulen und höhere Schulen im Sinne dieses Bundesgesetzes gelten
-- 1. die entsprechenden öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen einer im Schulorganisationsgesetz, BGBl. Nr.242/1962, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr.175/1966, geregelten Schulart einschließlich der Sonderformen der mittleren und höheren Schulen,
-- 2. die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten land- und forstwirtschaftlichen Fachschulen im Sinne des Art.14a Abs.2 lit.c des Bundes-Verfassungsgesetzes und des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr.320/1975,
-- 3. die Forstfachschulen im Sinne des Forstgesetzes1975, BGBl. Nr.440,
-- 4. die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen im Sinne des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr.140/1974,
-- 5. die den mittleren und höheren Schulen vergleichbaren mit dem Öffentlichkeitsrecht ausgestatteten Privatschulen mit Organisationsstatut (§14 Abs.2 des Privatschulgesetzes, BGBl. Nr.244/1962),
+§ 1b. (1) Als Polytechnische Schulen, mittlere Schulen und höhere Schulen im Sinne dieses Bundesgesetzes gelten
+- 1. die entsprechenden öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen einer im Schulorganisationsgesetz, BGBl. Nr. 242/1962, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten Schulart einschließlich der Sonderformen der mittleren und höheren Schulen,
+- 2. die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten land- und forstwirtschaftlichen Fachschulen im Sinne des Art. 14a Abs. 2 lit. c des Bundes-Verfassungsgesetzes und des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975,
+- 3. die Forstfachschulen im Sinne des Forstgesetzes 1975, BGBl. Nr. 440,
+- 4. die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen im Sinne des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr. 140/1974,
+- 5. die den mittleren und höheren Schulen vergleichbaren mit dem Öffentlichkeitsrecht ausgestatteten Privatschulen mit Organisationsstatut (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962),
 jeweils unter der Voraussetzung, dass sie entweder in einem Unterrichtsjahr mindestens acht Monate mit mindestens 30 Wochenstunden oder in mehreren Unterrichtsjahren insgesamt mindestens 1 200 Unterrichtsstunden, hievon in jedem vollen Unterrichtsjahr jedoch mindestens 500 Unterrichtsstunden, in den Pflichtgegenständen umfassen.
 (2) Wenn für eine Privatschule
 - 1. erstmals um das Öffentlichkeitsrecht angesucht wurde oder
-- 2. im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen und nicht gemäß §16 Abs.1 des Privatschulgesetzes entzogen worden ist sowie für das laufende Schuljahr um die Verleihung des Öffentlichkeitsrechtes angesucht wurde,
+- 2. im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen und nicht gemäß § 16 Abs. 1 des Privatschulgesetzes entzogen worden ist sowie für das laufende Schuljahr um die Verleihung des Öffentlichkeitsrechtes angesucht wurde,
 ist sie bei der Anwendung dieses Bundesgesetzes so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
-(3) An in Semester gegliederten Schulen (Schularten, Schulformen) entspricht ein Semester einer Schulstufe im Sinne dieses Bundesgesetzes.
-(4) Schüler, die nur wegen mangelnder Kenntnis der Unterrichtssprache (§3 Abs.1 lit.b des Schulunterrichtsgesetzes, BGBl. Nr.472/1986, oder gleichartige Bestimmung) oder wegen Zulassung zur Ablegung einer Einstufungsprüfung (§3 Abs.6 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§29 Abs.5 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) als außerordentliche Schüler aufgenommen wurden, sind ordentlichen Schülern gleichgestellt. Ferner sind jene außerordentlichen Schüler ordentlichen Schülern gleichgestellt, die alle Pflichtgegenstände besuchen, ausgenommen jene, deren Besuch in Folge einer Behinderung ausgeschlossen ist, sofern die besuchten Pflichtgegenstände beurteilt werden und das Ausmaß dieser Pflichtgegenstände die in Abs.1 angeführte Mindestzahl an Wochen- bzw. Unterrichtsstunden erreicht.
+(3) Sofern in diesem Bundesgesetz von Schülern die Rede ist, sind darunter auch Studierende an Schulen für Berufstätige zu verstehen.
+(3a) An in Semester gegliederten Schulen (Schularten, Schulformen), ausgenommen an Schulen für Berufstätige mit modularer Unterrichtsorganisation, entspricht ein Semester einer Schulstufe im Sinne dieses Bundesgesetzes.
+(3b) An Schulen für Berufstätige mit modularer Unterrichtsorganisation entsprechen Module über Pflichtgegenstände und verbindliche Übungen in einem Gesamtausmaß, wie es der durchschnittlichen Gesamtwochenstundenzahl von Pflichtgegenständen und verbindlichen Übungen eines Semesters der Ausbildung entspricht, einer Schulstufe im Sinne dieses Bundesgesetzes. Jede innerhalb der Gesamtwochenstundenzahl der Ausbildung erfolgte tatsächliche Über- oder Unterschreitung der durchschnittlichen Gesamtwochenstundenzahl in einem Halbjahr bildet die Grundlage für das prozentuelle Ausmaß der Gewährung der Beihilfe.
+(4) Schüler, die nur wegen mangelnder Kenntnis der Unterrichtssprache (§ 3 Abs. 1 lit. b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, oder gleichartige Bestimmung) oder wegen Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) als außerordentliche Schüler aufgenommen wurden, sind ordentlichen Schülern gleichgestellt. Ferner sind jene außerordentlichen Schüler ordentlichen Schülern gleichgestellt, die alle Pflichtgegenstände besuchen, ausgenommen jene, deren Besuch in Folge einer Behinderung ausgeschlossen ist, sofern die besuchten Pflichtgegenstände beurteilt werden und das Ausmaß dieser Pflichtgegenstände die in Abs. 1 angeführte Mindestzahl an Wochen- bzw. Unterrichtsstunden erreicht.
 
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR40087588","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
@@ -138,16 +140,16 @@ des Schülers, seiner Eltern und seines Ehegatten.
 - 3. bei Einkünften aus selbständiger Arbeit oder Gewerbebetrieb 10 Prozent dieser Einkünfte.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR12128492","since":"1999-09-01","amended_by":"BGBl. I Nr. 54/1999"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40119277","since":"2010-09-01","amended_by":"BGBl. I Nr. 46/2010"} -->
 
 **Günstiger Schulerfolg**
-§8. (1) Der günstige Schulerfolg ist gegeben:
+§ 8. (1) Der günstige Schulerfolg ist gegeben:
 - 1. für die Schulbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 2,9 hat,
 - 2. für die Heimbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 3,1 hat.
-(2) Beim Besuch einer Schule für Berufstätige ist der günstige Schulerfolg für das erste Semester gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs.1 entspricht.
-(3) (Anm.: aufgehoben durch BGBl.I Nr.34/1997)
+(2) Beim Besuch einer Schule für Berufstätige ist der günstige Schulerfolg für das erste Semester gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs. 1 entspricht.
+(3) Abweichend von Abs. 1 erfolgt an Schulen für Berufstätige mit modularer Unterrichtsorganisation der Nachweis des günstigen Schulerfolges durch Zeugnisse über Module und bezieht sich der Notendurchschnitt auf die Module über Pflichtgegenstände.
 (4) An den Schulen für den medizinisch-technischen Fachdienst ist der Nachweis des günstigen Schulerfolges zu erbringen:
-- 1. im ersten Jahr der Ausbildung durch Vorlage eines Jahreszeugnisses über die neunte Schulstufe, das den Bestimmungen des Abs.1 entspricht;
+- 1. im ersten Jahr der Ausbildung durch Vorlage eines Jahreszeugnisses über die neunte Schulstufe, das den Bestimmungen des Abs. 1 entspricht;
 - 2. im zweiten bzw. dritten Jahr der Ausbildung durch Vorlage einer Bestätigung der Schulleitung über die jeweils im vorangegangenen Jahr der Ausbildung abgelegten Einzelprüfungen, deren Notendurchschnitt
   - a) für die Schulbeihilfe nicht schlechter als 2,9,
   - b) für die Heimbeihilfe nicht schlechter als 3,1 sein darf;
