@@ -1208,14 +1208,14 @@ sinngemäß anzuwenden.
 (3) (Anm.: aufgehoben durch BGBl. Nr. 522/1995)
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12110782","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 39","id":"NOR40115544","since":"2010-09-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
 **Einreihung in das Entlohnungsschema I L**
 §39. (1) Die Vertragslehrer sind, sofern im §42b nicht anderes bestimmt ist, in das Entlohnungsschema I L einzureihen.
 (2) Im Dienstvertrag ist die Anzahl der Werteinheiten (Stunden)
 - 1. der gesicherten Verwendung und
 - 2. der nicht gesicherten Verwendung getrennt festzulegen.
-(3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als sieben Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
+(3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als fünf Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40089035","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
