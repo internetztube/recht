@@ -594,7 +594,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (2) Im Falle des Abs. 1 gebühren den im Inland wohnenden bedürftigen Angehörigen des Versicherten, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend von diesem bestritten wurde und nicht ihre Beteiligung an der in Abs. 1 bezeichneten gerichtlich strafbaren Handlung durch rechtskräftiges Strafurteil festgestellt ist, bei Zutreffen der übrigen Voraussetzungen die Hinterbliebenenrenten; es ist hiebei anzunehmen, daß der Tod des Versehrten als Folge eines Dienstunfalles eingetreten sei, doch dürfen diese Hinterbliebenenrenten bei Lebzeiten des Versehrten zeitlich und der Höhe nach das Ausmaß der verwirkten Leistungen nicht übersteigen. Die Leistungsansprüche der Hinterbliebenen nach dem Ableben des Versehrten werden hiedurch nicht berührt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12117800","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40120569","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 35. (1) Die Leistungsansprüche ruhen, solange der Anspruchsberechtigte eine Freiheitsstrafe verbüßt oder in den Fällen der §§ 21 Abs. 2, 22 und 23 des Strafgesetzbuches in einer der dort genannten Anstalten angehalten wird. Für die Dauer der Untersuchungshaft ruhen die Leistungsansprüche in der Krankenversicherung. Geldleistungen ruhen überdies, solange sich der Anspruchsberechtigte im Ausland aufhält.
@@ -766,13 +766,13 @@ gewährt werden.
 Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft werden auch die notwendigen Reise(Fahrt)- und Transportkosten (§§ 82 und 83) gewährt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40110472","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 53","id":"NOR40120570","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Eintritt des Versicherungsfalles**
 § 53. Der Versicherungsfall gilt als eingetreten:
 - 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist des regelwidrigen Körper- oder Geisteszustandes, der die Krankenbehandlung notwendig macht;
 - 2. im Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit (§ 84) mit dem Beginn der durch eine Krankheit im Sinne der Z 1 herbeigeführten Arbeitsunfähigkeit;
-- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem Karenzgeldgesetz (KGG) sowie bei Versicherten gemäß § 43 Abs. 2 KGG in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem diese auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
+- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem diese auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
 
 ## § 53a
 <!-- {"label":"§ 53a","id":"NOR40114682","since":"2009-08-01","amended_by":"BGBl. I Nr. 147/2009"} -->
