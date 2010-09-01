@@ -13,7 +13,7 @@ language_status: "official"
 # Berufsreifeprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40100901","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40119272","since":"2010-09-01","amended_by":"BGBl. I Nr. 45/2010"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Personen ohne Reifeprüfung können nach Maßgabe dieses Bundesgesetzes durch die Ablegung der Berufsreifeprüfung die mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen erwerben, wenn sie eine der nachstehend genannten Prüfungen bzw. Ausbildungen erfolgreich abgelegt bzw. absolviert haben:
@@ -26,7 +26,7 @@ language_status: "official"
 - 7. Befähigungsprüfung gemäß § 22 der Gewerbeordnung 1994, BGBl. Nr. 194,
 - 8. land- und forstwirtschaftliche Meisterprüfung gemäß § 12 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990,
 - 9. Dienstprüfung gemäß § 28 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979 bzw. § 67 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86/1948, in Verbindung mit § 28 BDG 1979 für eine entsprechende oder höhere Einstufung in die Verwendungs- bzw. Entlohnungsgruppen A 4, D, E 2b, W 2, M BUO 2, d oder die Bewertungsgruppe v4/2, jeweils gemeinsam mit einer tatsächlich im Dienstverhältnis verbrachten Dienstzeit von mindestens drei Jahren nach Vollendung des 18. Lebensjahres,
-- 10. erfolgreicher Abschluss des III. Jahrganges einer berufsbildenden höheren Schule oder der 3. Klasse einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss des 4. Semesters einer als Schule für Berufstätige geführten Sonderform der genannten Schularten.
+- 10. erfolgreicher Abschluss des III. Jahrganges einer berufsbildenden höheren Schule oder der 3. Klasse einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss des 4. Semesters einer als Schule für Berufstätige geführten Sonderform bzw. aller Module über Pflichtgegenstände der ersten vier Semester einer mit modularer Unterrichtsorganisation geführten Schule für Berufstätige der genannten Schularten.
 (2) Zu den mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen zählen insbesondere die Berechtigung zum Besuch von Kollegs, Akademien, Fachhochschul-Studiengängen, Hochschulen und Universitäten sowie die Erfüllung der Ernennungserfordernisse gemäß Z 2.11 der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333.
 (3) Die Berufsreifeprüfung ist eine Externistenprüfung im Sinne des § 42 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in seiner jeweils geltenden Fassung. Soweit im Folgenden nicht anderes bestimmt wird, gelten die Vorschriften über Externistenprüfungen.
 
@@ -96,10 +96,16 @@ Im Falle der beabsichtigten Ablegung der Teilprüfung über den Fachbereich in F
 (5) Über die Gesamtbeurteilung der einzelnen Teilprüfungen ist ein Zeugnis auszustellen, wobei im Zeugnis über die Teilprüfung im Fachbereich gemäß § 3 Abs. 1 Z 4 die Themenstellung dieser Prüfung und im Falle der Ablegung der Teilprüfung über den Fachbereich in Form einer projektorientierten Arbeit gemäß § 3 Abs. 3 Z 2 das Thema der Projektarbeit anzugeben ist. Zeugnisse über die einzelnen Teilprüfungen sind nicht auszustellen, sofern alle Teilprüfungen im Rahmen eines Prüfungstermines abgelegt werden und sofort ein Zeugnis über die Berufsreifeprüfung gemäß § 9 ausgestellt werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40100906","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40119273","since":"2010-09-01","amended_by":"BGBl. I Nr. 45/2010"} -->
 
 **Lehrgänge zur Vorbereitung auf die Berufsreifeprüfung**
-§ 8. (1) Auf Antrag einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, oder einer öffentlichen Schule im Rahmen der Teilrechtsfähigkeit kann der zuständige Bundesminister einen Lehrgang als zur Vorbereitung auf die Berufsreifeprüfung geeignet anerkennen. Die Anerkennung hat zu erfolgen, wenn der vorzulegende Lehr- oder Studienplan von seinen Anforderungen her jenen von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten höheren Schulen gleichwertig ist und die Vortragenden sowie die Prüfer über eine facheinschlägige, zum Unterricht nach den Anforderungen einer berufsbildenden höheren Schule befähigende Qualifikation verfügen. Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkeit der Abschlüsse erforderlich ist, kompetenzbasierte Curricula für die Vorbereitung zu den einzelnen Teilprüfungen verordnen, welche den anerkannten Lehrgängen zu Grunde zu legen sind.
+§ 8. (1) Auf Antrag einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, oder einer öffentlichen Schule im Rahmen der Teilrechtsfähigkeit kann der zuständige Bundesminister einen Lehrgang als zur Vorbereitung auf die Berufsreifeprüfung geeignet anerkennen. Die Anerkennung hat zu erfolgen, wenn der vorzulegende Lehr- oder Studienplan von seinen Anforderungen her jenen von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten höheren Schulen gleichwertig ist und die Vortragenden sowie die Prüfer über eine facheinschlägige, zum Unterricht nach den Anforderungen einer berufsbildenden höheren Schule befähigende Qualifikation verfügen. Als Vortragende in Lehrgängen zur Vorbereitung auf die Teilprüfung „Fachbereich“ kommen auch Personen in Betracht, welche über eines der nachstehend genannten Lehrämter verfügen:
+- 1. Lehramt für Berufsschulen, Fachgruppe II (für fachtheoretische Unterrichtsgegenstände),
+- 2. Lehramt für den technisch-gewerblichen Fachbereich an berufsbildenden mittleren und höheren Schulen, Fachgruppe A (für fachtheoretische Unterrichtsgegenstände an berufsbildenden mittleren Schulen),
+- 3. Lehramt für den Fachbereich Ernährung an berufsbildenden mittleren und höheren Schulen,
+- 4. Lehramt für den Fachbereich Information und Kommunikation an berufsbildenden mittleren und höheren Schulen,
+- 5. Lehramt für land- und forstwirtschaftliche Berufs- und Fachschulen und für den Fachbereich Agrar und Umwelt an höheren land- und forstwirtschaftlichen Schulen.
+Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkeit der Abschlüsse erforderlich ist, kompetenzbasierte Curricula für die Vorbereitung zu den einzelnen Teilprüfungen verordnen, welche den anerkannten Lehrgängen zu Grunde zu legen sind.
 (2) Die Anerkennung des Lehrgangs als zur Vorbereitung auf die Berufsreifeprüfung geeignet erfolgt im Hinblick auf den eingereichten, einer gesetzlich geregelten höheren Schulart zuordenbaren, Lehr- oder Studienplan auf die Dauer von höchstens fünf Jahren und ist bei Änderung oder Neuerlassung desselben neu zu beantragen.
 (3) Die Anerkennung erfolgt durch Bescheid. Vor der Anerkennung ist der Landesschulrat zu hören. Die Anerkennung ist gemeinsam mit dem Lehr- oder Studienplan oder mit dem verordneten Curriculum, der bzw. das dem anerkannten Lehrgang zu Grunde liegt, durch den Rechtsträger gemäß Abs. 1 auf geeignete Weise kund zu machen.
 
