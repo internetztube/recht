@@ -192,7 +192,7 @@ Auf Beschäftigungsverhältnisse, die mit Dienstleistungsscheck entlohnt werden,
   - e) die ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40121224","since":"2009-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40121072","since":"2010-09-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -258,7 +258,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40094974","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40120994","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beginn der Pflichtversicherung.**
 § 10. (1) Die Pflichtversicherung der Dienstnehmer, der Personen hinsichtlich einer geringfügigen Beschäftigung nach § 5 Abs. 2, der in § 4 Abs. 4 bezeichneten Personen, ferner der gemäß § 4 Abs. 1 Z 9, 10 und 13 Pflichtversicherten, der gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen, der in einem Lehr- oder Ausbildungsverhältnis stehenden Personen, der Personen, denen eine Leistung der beruflichen Ausbildung gewährt wird, sowie der Heimarbeiter und der diesen gleichgestellten Personen beginnt unabhängig von der Erstattung einer Anmeldung mit dem Tag des Beginnes der Beschäftigung bzw. des Lehr- oder Ausbildungsverhältnisses. Für das Ausscheiden aus einem öffentlich-rechtlichen Dienstverhältnis, ohne daß dem Ausgeschiedenen ein Ruhegenuß und seinen Hinterbliebenen ein Versorgungsgenuß aus dem Dienstverhältnis zusteht, gilt hinsichtlich des Beginnes der Pflichtversicherung nach diesem Bundesgesetz die Bestimmung des § 11 Abs. 5 entsprechend.
@@ -266,7 +266,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (2) Die Pflichtversicherung der selbständig Erwerbstätigen und ihrer Familienangehörigen (§ 8 Abs. 1 Z 3 lit. a), der fachkundigen Laienrichter und der fachmännischen Laienrichter sowie der Schöffen und der Geschworenen (§ 8 Abs. 1 Z 3 lit. k), der Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen Ausbildungslehrgängen sowie der Lehrenden bei solchen Lehrgängen, und der Volontäre (§ 8 Abs. 1 Z. 3 lit. c) sowie der Mitglieder der Organe der gesetzlichen beruflichen Vertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Dienstnehmer und der Dienstgeber (§ 8 Abs. 1 Z. 3 lit. g) beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit bzw. bei nicht fristgerecht erstatteter Meldung (§ 18 GSVG) durch die gemäß § 2 Abs. 1 Z 4 GSVG pflichtversicherten Personen nach Ablauf des Tages, an dem die Meldung beim Versicherungsträger einlangt. Die Pflichtversicherung der im § 3 Abs. 1 Z 2 GSVG genannten Personen beginnt nach Ablauf des Tages, an dem die Meldung beim Versicherungsträger einlangt.
 (3) Die Pflichtversicherung der Vorstandsmitglieder (Geschäftsleiter), der Versicherungsvertreter und der Beiratsmitglieder (§ 8 Abs. 1 Z 3 lit. e) sowie der im § 8 Abs. 1 Z 3 lit. j genannten Personen beginnt mit der Erteilung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit bzw. der Bestellung zum öffentlichen Verwalter, Vorstandsmitglied (Geschäftsleiter), Versicherungsvertreter, Kommissions- oder Beiratsmitglied.
 (4) Die Pflichtversicherung der Angehörigen der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie (§ 8 Abs. 1 Z. 3 lit. d) beginnt mit dem Tage der Aufnahme der versicherungspflichtigen Tätigkeit.
-(5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 12 und 8 Abs. 1 Z 1 lit. c und e, Z 3 lit. h und i sowie Z 4 und 5 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient (§ 8 Abs. 1 Z 3 lit. c) und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
+(5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 12 und 8 Abs. 1 Z 1 lit. c und e, Z 3 lit. h, i und l sowie Z 4 und 5 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient (§ 8 Abs. 1 Z 3 lit. c), und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
 (6) Die Krankenversicherung der Pensionisten (§ 8 Abs. 1 Z 1 lit. a, b und d) beginnt mit dem Tage des Anfalls der Pension, die Krankenversicherung der Übergangsgeldbezieher (§ 8 Abs. 1 Z 1 lit. a) beginnt mit dem Tage, ab dem das Übergangsgeld gebührt.
 (6a) Die Krankenversicherung der KinderbetreuungsgeldbezieherInnen (§ 8 Abs. 1 Z 1 lit. f) beginnt mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (6b) Die Pensionsversicherung nach § 8 Abs. 1 Z 2 beginnt
@@ -633,13 +633,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. die Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgänge der Sozialversicherungsträger sowie der Standes- und Interessenvertretungen, alle diese, soweit sie für die Dienstnehmer und Dienstgeber in der Land- und Forstwirtschaft in Betracht kommen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40055096","since":"2005-01-01","amended_by":"BGBl. I Nr. 106/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40120996","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Sachliche Zuständigkeit der Träger der Unfallversicherung.**
 § 28. Zur Durchführung der Unfallversicherung sind sachlich zuständig:
 - 1. die Allgemeine Unfallversicherungsanstalt, soweit nicht einer der unter Z. 2 und 3 genannten Versicherungsträger zuständig ist;
 - 2. die Sozialversicherungsanstalt der Bauern (§ 13 des Bauern-Sozialversicherungsgesetzes) für
-  - a) die gemäß § 3 des Bauern-Sozialversicherungsgesetzes in der Unfallversicherung pflichtversicherten selbständig Erwerbstätigen und ihre teilversicherten Familienangehörigen, soweit es sich nicht um eine Teilversicherung nach § 8 Abs. 1 Z. 3 lit. h und i handelt, sowie die gemäß § 8 Abs. 1 Z. 3 lit. d teilversicherten Angehörigen von Orden, Kongregationen und Anstalten,
+  - a) die gemäß § 3 des Bauern-Sozialversicherungsgesetzes in der Unfallversicherung pflichtversicherten selbständig Erwerbstätigen und ihre teilversicherten Familienangehörigen, soweit es sich nicht um eine Teilversicherung nach § 8 Abs. 1 Z 3 lit. h, i und l handelt, sowie die gemäß § 8 Abs. 1 Z. 3 lit. d teilversicherten Angehörigen von Orden, Kongregationen und Anstalten,
 (Anm.: lit. b aufgehoben durch Art. 7 Z 33, BGBl. I Nr. 139/1997)
   - c) die öffentlichen Verwalter eines land(forst)wirtschaftlichen Betriebes (§ 7 Z. 3 lit. c),
   - d) die Versicherungsvertreter in den Verwaltungskörpern der Sozialversicherungsanstalt der Bauern und die Mitglieder der Beiräte gemäß den §§ 201 ff. des Bauern-Sozialversicherungsgesetzes,
@@ -932,6 +932,12 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 § 32g. (1) Ein Mitglied der Controllinggruppe (oder dessen StellvertreterIn) ist seines Amtes zu entheben, wenn einer der in § 423 Abs. 1 Z 1, 2, 4 und 5 genannten Enthebungsgründe sinngemäß vorliegt. Die Enthebung des/der Vorsitzenden (ihres/ihrer StellvertreterIn) erfolgt durch die Aufsichtsbehörde, die der sonstigen Mitglieder (ihrer StellvertreterInnen) durch den Vorsitzenden/die Vorsitzende der Controllinggruppe. § 423 Abs. 3, 4, 7 und 8 sind sinngemäß anzuwenden.
 (2) Eine Verletzung der sich aus diesem Unterabschnitt ergebenden Berichtspflichten gilt als Pflichtverletzung im Sinne des § 423 Abs. 1 Z 2.
 
+## § 32h
+<!-- {"label":"§ 32h","id":"NOR40121073","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Vertragspartner-Analyse**
+§ 32h. Die Krankenversicherungsträger haben gemeinsam die Auswirkungen der Vertragspartner-Regelungen einem Controlling durch eine strukturierte Analyse jedenfalls mit dem Ziel zu unterziehen, eine Vergleichbarkeit der Kennzahlen (Benchmarking) zu ermöglichen.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40088141","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
 
@@ -997,10 +1003,10 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 (3) Die im § 4 Abs. 1 Z 6 genannten Vorstandsmitglieder (Geschäftsleiter) sowie die den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen (§ 4 Abs. 1 Z. 7) haben die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten. Die Bestimmungen der §§ 33 Abs. 1 und 34 Abs. 1 sind hiebei entsprechend anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40094980","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 37","id":"NOR40120998","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Meldung nur unfallversicherter Personen**
-§37. Für die Meldungen der nur in der Unfallversicherung pflichtversicherten mit Ausnahme der im §7 Z3 lit.a und b und der im §8 Abs.1 Z3 lit.a, h und i genannten Personen sind die Grundsätze der §§33 bis 35 und 36 Abs.3 mit der Maßgabe entsprechend anzuwenden, daß die Meldungen beim zuständigen Träger der Unfallversicherung zu erstatten sind. Für die nach §8 Abs.1 Z3 lit.a in der Unfallversicherung Pflichtversicherten sind die Meldungen beim Träger der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen zu erstatten, wobei die Bestimmungen der §§18 und 21 des Gewerblichen Sozialversicherungsgesetzes entsprechend anzuwenden sind. Das Nähere wird in der Satzung des Trägers der Unfallversicherung bestimmt.
+§ 37. Für die Meldungen der nur in der Unfallversicherung pflichtversicherten mit Ausnahme der im § 7 Z 3 lit. a und b und der im § 8 Abs. 1 Z 3 lit. a, h, i und l genannten Personen sind die Grundsätze der §§ 33 bis 35 und 36 Abs. 3 mit der Maßgabe entsprechend anzuwenden, daß die Meldungen beim zuständigen Träger der Unfallversicherung zu erstatten sind. Für die nach § 8 Abs. 1 Z 3 lit. a in der Unfallversicherung Pflichtversicherten sind die Meldungen beim Träger der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen zu erstatten, wobei die Bestimmungen der §§ 18 und 21 des Gewerblichen Sozialversicherungsgesetzes entsprechend anzuwenden sind. Das Nähere wird in der Satzung des Trägers der Unfallversicherung bestimmt.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR12093480","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
@@ -1711,7 +1717,7 @@ der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlung
 Der Hauptverband hat die vorschußweise einlangenden Beiträge nach dem 20. eines jeden Kalendermonates vorläufig nach einem Schlüssel aufzuteilen und an die zuständigen Träger der Krankenversicherung zu überweisen, der jährlich bis zum 30. November für das Folgejahr nach den gleichen Grundsätzen wie der endgültige Schlüssel nach den jeweils aktuellsten Daten festzusetzen ist. Der Ausgleich ist innerhalb von zwei Monaten nach dem Inkrafttreten der jeweiligen Verordnung vorzunehmen. Hinsichtlich der Bevorschussung der Beiträge gemäß Abs. 2 zweiter und dritter Satz und des Ausgleiches für ein Kalenderjahr ist entsprechend vorzugehen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40113252","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 74","id":"NOR40121003","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Beiträge für Teilversicherte in der Unfallversicherung.**
 § 74. (1) Der Beitrag beläuft sich für den Kalendermonat
@@ -1726,7 +1732,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 - 4. für die nach § 8 Abs. 1 Z. 3 lit. g teilversicherten Mitglieder der Organe der gesetzlichen beruflichen Vertretungen (kollektivvertragsfähigen Berufsvereinigungen) von der in Betracht kommenden gesetzlichen beruflichen Vertretung (kollektivvertragsfähigen Berufsvereinigung);
 - 5. für die nach § 8 Abs. 1 Z 3 lit. j teilversicherten Personen vom Bund.
 (4) Auf die Beiträge nach Abs. 1 und 2 sind die Bestimmungen des § 55 über die Dauer der Beitragspflicht, des § 59 über die Verzugszinsen, des § 62 über die Mitteilung von Beitragsrückständen und Beitragsabrechnung, der §§ 64 bis 67 über die Eintreibung und Sicherung der Beiträge sowie die sonstigen Bestimmungen über Beiträge der §§ 68 und 69 entsprechend anzuwenden.
-(5) Als Beitrag für die gemäß § 8 Abs. 1 Z 3 lit. h und i teilversicherten Personen hat die Allgemeine Unfallversicherungsanstalt zuzüglich zu dem aus Mitteln des Familienlastenausgleichsfonds zu leistenden Beitrag jährlich den Betrag bereitzustellen, der zur Deckung des Aufwandes der Unfallversicherung für diese Personen notwendig ist.
+(5) Als Beitrag für die gemäß § 8 Abs. 1 Z 3 lit. h, i und l teilversicherten Personen hat die Allgemeine Unfallversicherungsanstalt zuzüglich zu dem aus Mitteln des Familienlastenausgleichsfonds zu leistenden Beitrag jährlich den Betrag bereitzustellen, der zur Deckung des Aufwandes der Unfallversicherung für diese Personen notwendig ist.
 (6) Als Beitrag für die nach § 8 Abs. 1 Z 3 lit. k teilversicherten Personen hat der Bund jährlich im Voraus einen Pauschbetrag in der Höhe von 20 353,86 € an die Allgemeine Unfallversicherungsanstalt zu überweisen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 
 ## § 74a
@@ -1738,7 +1744,7 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 (3) Die Fälligkeit des Beitrages nach Abs. 1 ist unter Bedachtnahme auf die besonderen Verhältnisse der in Betracht kommenden Versichertengruppen in der Satzung der Allgemeinen Unfallversicherungsanstalt zu regeln.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12093531","since":"1956-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR40121004","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
 
 **Aufbringung der Mittel im Falle der Einbeziehung in die Teilversicherung durch Verordnung.**
 § 75. Die Aufbringung der Mittel in der Krankenversicherung der nach § 9 in diese Versicherung einbezogenen Personen wird durch Verordnung in der Weise geregelt, daß die Aufwendungen des Versicherungsträgers unter Berücksichtigung eines angemessenen Anteiles an den Verwaltungskosten durch Beiträge der Körperschaften, auf deren Antrag die Einbeziehung in die Versicherung vorgenommen wurde, oder durch Beiträge der Körperschaften privaten Rechtes, der die einbezogenen Versicherten angehören, voraussichtlich gedeckt werden. Die in die Versicherung einbezogenen Personen selbst können, soweit ein ihnen gewährtes Entgelt eine ausreichende Beitragsgrundlage abgibt, gleichfalls zur Beitragsleistung herangezogen werden.
@@ -2008,7 +2014,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (3) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40114485","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 89","id":"NOR40121005","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 89. (1) Die Leistungsansprüche ruhen
@@ -2475,13 +2481,13 @@ gewährt werden.
 § 119. Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles (§§ 175 und 176) oder um eine Berufskrankheit (§ 177) handelt.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40110966","since":"2009-08-19","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 120","id":"NOR40121009","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Eintritt des Versicherungsfalles.**
 § 120. Der Versicherungsfall gilt als eingetreten:
 - 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist des regelwidrigen Körper- oder Geisteszustandes, der die Krankenbehandlung notwendig macht;
 - 2. im Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit mit dem Beginn der durch eine Krankheit im Sinne der Z. 1 herbeigeführten Arbeitsunfähigkeit;
-- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG, KGG oder KBGG sowie bei Versicherten nach § 43 Abs. 2 KGG in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Der Versicherungsfall der Mutterschaft gilt auch mit Beginn eines Beschäftigungsverbotes nach § 13a Abs. 5 Tabakgesetz als eingetreten.
+- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Der Versicherungsfall der Mutterschaft gilt auch mit Beginn eines Beschäftigungsverbotes nach § 13a Abs. 5 Tabakgesetz als eingetreten.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 609/1987)
 
 ## § 120a
@@ -2597,10 +2603,10 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Ist der Rentner (§ 8 Abs. 1 Z. 1) oder ein Angehöriger des Rentners (§ 123) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40034218","since":"2002-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 125","id":"NOR40121010","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Bemessungsgrundlage.**
-§ 125. (1) Bemessungsgrundlage für das Krankengeld ist der für die Beitragsermittlung heranzuziehende und auf einen Kalendertag entfallende Arbeitsverdienst, der dem (der) Versicherten in jenem Beitragszeitraum (§ 44 Abs. 2) gebührte, der dem Ende des vollen Entgeltanspruches voranging; liegt ein solcher Beitragszeitraum nicht vor, so ist der laufende Beitragszeitraum maßgebend. Lohn- und Gehaltserhöhungen auf Grund von Normen kollektiver Rechtsgestaltung sind zu berücksichtigen.
+§ 125. (1) Bemessungsgrundlage für das Krankengeld ist der für die Beitragsermittlung heranzuziehende und auf einen Kalendertag entfallende Arbeitsverdienst, der dem/der Versicherten in jenem Beitragszeitraum (§ 44 Abs. 2) gebührte, der dem Ende des vollen Entgeltanspruches voranging; bei freien Dienstnehmern/Dienstnehmerinnen ist die Bemessungsgrundlage aus dem Durchschnitt der drei letzten Beitragszeiträume zu bilden. Liegen solche Beitragszeiträume nicht vor, so ist der laufende Beitragszeitraum maßgebend. Lohn- und Gehaltserhöhungen auf Grund von Normen kollektiver Rechtsgestaltung sind zu berücksichtigen.
 (2) Die Satzung kann bestimmen, daß bei der Ermittlung der Bemessungsgrundlage für einzelne Gruppen von Versicherten, wie zum Beispiel für Beschäftigte bei Dienstgebern, mit denen Vereinbarungen über die Form der Abrechnung der Beiträge getroffen werden, und für ganz oder teilweise nicht nach Zeit entlohnte Dienstnehmer ein anderer Beitragszeitraum als der im Abs. 1 bezeichnete oder daß mehrere dem Versicherungsfall vorangegangene Beitragszeiträume herangezogen werden.
 (3) Die Sonderzahlungen nach § 49 Abs. 2 sind bei der Bemessung der Barleistungen der Krankenversicherung in der Weise zu berücksichtigen, daß die Bemessungsgrundlage nach Abs. 1 und 2 um einen durch die Satzung des Versicherungsträgers allgemein festzusetzenden Hundertsatz erhöht wird; der Hundertsatz kann einheitlich oder gesondert für bestimmte Gruppen von Versicherten unter Bedachtnahme auf den Durchschnittswert der für die Beitragsbemessung heranzuziehenden Sonderzahlungen (§ 54 Abs. 1) festgesetzt werden. Werden jedoch die Sonderzahlungen auf Grund einer Festsetzung gemäß § 54 Abs. 2 mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt, so ist die Bemessungsgrundlage nach Abs. 1 oder 2 um den gleichen Hundertsatz zu erhöhen, der der Berechnung des Sonderbeitrages zugrunde gelegt worden ist.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 588/1981)
@@ -2645,14 +2651,14 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (4) Die im Abs. 3 als Ersatz der Kosten für Heilmittel und ärztliche Hilfe für den Kalendertag der Behandlungszeit vorgesehenen Höchstsätze werden für jene Zeit verdoppelt, in welcher der Anspruch des Versicherten auf Krankengeld gemäß § 143 Abs. 1 Z. 3 zur Gänze ruht.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40071456","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 131","id":"NOR40121011","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Erstattung von Kosten der Krankenbehandlung.**
-§ 131. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe) in Anspruch, so gebührt ihm der Ersatz der Kosten dieser Krankenbehandlung im Ausmaß von 80 vH des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner des Versicherungsträgers von diesem aufzuwenden gewesen wäre. Wird die Vergütung für die Tätigkeit des entsprechenden Vertragspartners nicht nach den erbrachten Einzelleistungen bestimmt, hat die Satzung des Versicherungsträgers Pauschbeträge für die Kostenerstattung festzusetzen.
+§ 131. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers zur Erbringung der Sachleistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe) in Anspruch, so gebührt ihm der Ersatz der Kosten dieser Krankenbehandlung im Ausmaß von 80 vH des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner des Versicherungsträgers von diesem aufzuwenden gewesen wäre. Wird die Vergütung für die Tätigkeit des entsprechenden Vertragspartners nicht nach den erbrachten Einzelleistungen oder nicht nach Fallpauschalen, wenn diese einer erbrachten Einzelleistung gleichkommen, bestimmt, so hat die Satzung des Versicherungsträgers Pauschbeträge für die Kostenerstattung festzusetzen.
 (2) Durch die Satzung des Versicherungsträgers sind für die Fälle der Inanspruchnahme einer Ersatzleistung nach Abs. 1 nähere Bestimmungen über das Verfahren zur Feststellung des Versicherungsfalles, insbesondere des Beginnes und des Endes der durch die Krankheit verursachten Arbeitsunfähigkeit, zu treffen. Durch die Krankenordnung kann die Erstattung von Kosten der Krankenbehandlung ausgeschlossen werden, wenn der Versicherte in demselben Versicherungsfall einen Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) des Versicherungsträgers in Anspruch nimmt.
 (3) Bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen kann der/die nächsterreichbare Arzt/Ärztin, Zahnarzt/Zahnärztin (Dentist/Dentistin) oder die nächsterreichbare Gruppenpraxis, erforderlichenfalls auch die nächsterreichbare Krankenanstalt in Anspruch genommen werden, falls ein/eine Vertragsarzt/Vertragsärztin, Vertragszahnarzt/Vertragszahnärztin (Vertragsdentist/Vertragsdentistin), eine Vertrags-Gruppenpraxis, eine Vertragskrankenanstalt oder eine eigene Einrichtung des Versicherungsträgers für die ärztliche Hilfe (Anstaltspflege) nicht rechtzeitig die notwendige Hilfe leisten kann. Der Versicherungsträger hat in solchen Fällen für die dem Versicherten tatsächlich erwachsenen Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Ersatz zu leisten. Darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner (§ 338) oder eine eigene Einrichtung (Vertragseinrichtung) des Versicherungsträgers heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
 (4) Bergungskosten und die Kosten der Beförderung bis ins Tal werden bei Unfällen in Ausübung von Sport und Touristik nicht ersetzt.
-(5) Für Leistungen eines approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
+(5) Für Leistungen eines approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998) besteht nur dann Anspruch auf Kostenerstattung, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 225 vom 30. 9. 2005 S. 22, das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
 (6) Wenn die flächendeckende Versorgung der Versicherten durch Verträge nicht in ausreichendem Maße gesichert ist, so kann in der Satzung des Versicherungsträgers das Ausmaß des Ersatzes der Kosten der Krankenbehandlung gemäß Abs. 1 mit mehr als 80 vH, höchstens jedoch mit 100 vH des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner des Versicherungsträgers von diesem aufzuwenden gewesen wäre, festgesetzt werden. Die flächendeckende Versorgung ist im Regelfall dann anzunehmen, wenn Gesamtverträge nach dem Sechsten Teil bestehen.
 
 ## § 131a
@@ -2791,12 +2797,12 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40094992","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 138","id":"NOR40121013","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
 **Anspruchsberechtigung.**
-§ 138. (1) Pflichtversicherte sowie aus der Pflichtversicherung ausgeschiedene nach § 122 Anspruchsberechtigte, diese jedoch nur in den ersten drei Wochen dieser Anspruchsberechtigung, haben aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit vom vierten Tag der Arbeitsunfähigkeit an Anspruch auf Krankengeld.
+§ 138. (1) Pflichtversicherte sowie aus der Pflichtversicherung ausgeschiedene nach § 122 Anspruchsberechtigte, diese jedoch nur in den ersten drei Wochen dieser Anspruchsberechtigung, haben aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit vom vierten Tag der Arbeitsunfähigkeit an Anspruch auf Krankengeld. § 122 Abs. 2 Z 2 letzter Satz ist nicht anzuwenden.
 (2) Vom Anspruch auf Krankengeld sind ausgeschlossen:
 - a) Lehrlinge ohne Entgelt,
 - b) die gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen sowie die gemäß § 4 Abs. 1 Z. 4 und 5 und gemäß § 7 Z. 1 lit. e pflichtversicherten, in Ausbildung stehenden Personen ohne Bezüge,
@@ -3074,12 +3080,12 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40113262","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 162","id":"NOR40121015","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Wochengeld.**
-§ 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG, KGG oder KBGG sowie Versicherte nach § 43 Abs. 2 KGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
+§ 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
 (2) Die Achtwochenfrist vor der voraussichtlichen Entbindung gemäß Abs. 1 wird auf Grund eines ärztlichen Zeugnisses berechnet. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die im Abs. 1 vorgesehene Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Falle bis zu dem Zeitpunkt, in dem das Beschäftigungsverbot nach den Vorschriften des Mutterschutzrechtes endet.
-(3) Das Wochengeld gebührt in der Höhe des auf den Kalendertag entfallenden Teiles des durchschnittlichen in den letzten 13 Wochen (bei Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, in den letzten drei Kalendermonaten) vor dem Eintritt des Versicherungsfalles der Mutterschaft gebührenden Arbeitsverdienstes, vermindert um die gesetzlichen Abzüge; die auf diesen Zeitraum entfallenden Sonderzahlungen sind nach Maßgabe des Abs. 4 zu berücksichtigen. Für Dienstnehmerinnen nach § 4 Abs. 4 ist das tägliche Nettoeinkommen unter Zugrundelegung des im ersten Satz genannten Arbeitsverdienstes nach § 21 Abs. 3 zweiter Satz AlVG zu berechnen. Wurde von Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, lediglich im Kalendermonat des Eintrittes des Versicherungsfalles der Mutterschaft ein Arbeitsverdienst erzielt, so gilt dieser für die Ermittlung des durchschnittlichen in den letzten drei Kalendermonaten gebührenden Arbeitsverdienstes als im letzten vollen Kalendermonat vor dem Eintritt des Versicherungsfalles erzielt. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum auch Zeiten des Bezuges einer Leistung nach dem KBGG, nach dem Arbeitslosenversicherungsgesetz 1977 oder nach dem Karenzgeldgesetz, so gilt für diese Zeiten als Arbeitsverdienst jenes Wochengeld, das auf Grund des Abs. 3a Z 2 in Verbindung mit Abs. 5 Z 3, des Arbeitslosenversicherungsgesetzes 1977 oder des Karenzgeldgesetzes beim Eintritt des Versicherungsfalles der Mutterschaft während des Leistungsbezuges gebührt hätte. Bei Versicherten, deren Lehrverhältnis während des genannten Zeitraumes geendet hat, ist, wenn es für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes der Arbeitsverdienst im letzten Beitragszeitraum, vermindert um die gesetzlichen Abzüge, heranzuziehen. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum
+(3) Das Wochengeld gebührt in der Höhe des auf den Kalendertag entfallenden Teiles des durchschnittlichen in den letzten 13 Wochen (bei Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, in den letzten drei Kalendermonaten) vor dem Eintritt des Versicherungsfalles der Mutterschaft gebührenden Arbeitsverdienstes, vermindert um die gesetzlichen Abzüge; die auf diesen Zeitraum entfallenden Sonderzahlungen sind nach Maßgabe des Abs. 4 zu berücksichtigen. Für Dienstnehmerinnen nach § 4 Abs. 4 ist das tägliche Nettoeinkommen unter Zugrundelegung des im ersten Satz genannten Arbeitsverdienstes nach § 21 Abs. 3 zweiter Satz AlVG zu berechnen. Wurde von Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, lediglich im Kalendermonat des Eintrittes des Versicherungsfalles der Mutterschaft ein Arbeitsverdienst erzielt, so gilt dieser für die Ermittlung des durchschnittlichen in den letzten drei Kalendermonaten gebührenden Arbeitsverdienstes als im letzten vollen Kalendermonat vor dem Eintritt des Versicherungsfalles erzielt. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum auch Zeiten des Bezuges einer Leistung nach dem KBGG oder nach dem Arbeitslosenversicherungsgesetz 1977, so gilt für diese Zeiten als Arbeitsverdienst jenes Wochengeld, das auf Grund des Abs. 3a Z 2 in Verbindung mit Abs. 5 Z 3 oder auf Grund des Arbeitslosenversicherungsgesetzes 1977 beim Eintritt des Versicherungsfalles der Mutterschaft während des Leistungsbezuges gebührt hätte. Bei Versicherten, deren Lehrverhältnis während des genannten Zeitraumes geendet hat, ist, wenn es für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes der Arbeitsverdienst im letzten Beitragszeitraum, vermindert um die gesetzlichen Abzüge, heranzuziehen. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum
 - a) Zeiten der im § 11 Abs. 3 bezeichneten Art,
 - b) Zeiten, während derer die Versicherte infolge Krankheit, eines mutterschutzrechtlichen Beschäftigungsverbotes oder Kurzarbeit nicht das volle Entgelt bezogen hat oder
 - c) Zeiten, während deren die Versicherte nach den §§ 14a oder 14b AVRAG oder einer gleichartigen Regelung zum Zwecke der Sterbebegleitung eines (einer) nahen Verwandten oder der Begleitung eines schwersterkrankten Kindes nicht das volle oder kein Arbeitsentgelt bezogen hat,
@@ -3165,7 +3171,7 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 120 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 203).
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40070980","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 175","id":"NOR40121016","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Arbeitsunfall.**
 § 175. (1) Arbeitsunfälle sind Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der die Versicherung begründenden Beschäftigung ereignen.
@@ -3185,7 +3191,7 @@ Zuschüsse zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung n
 - 2. bei der Arbeit in der Land- oder Forstwirtschaft und im Haushalt der ständig im Betrieb beschäftigten Dienstnehmer, die als Entgelt vom Betriebsinhaber Grundstücke oder sonstige Betriebsmittel zur eigenen land(forst)wirtschaftlichen Erzeugung erhalten und aus dieser Erzeugung einen wesentlichen Teil ihres Unterhaltes bestreiten;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 31/1973)
 - 4. bei Arbeiten, die im Zusammenhang mit der Errichtung, dem Umbau und der Reparatur von Gebäuden, die dem land(forst)wirtschaftlichen Betrieb dienen, verrichtet werden, sowie bei Arbeiten im Rahmen der Nachbarschaftshilfe für einen anderen land(forst)wirtschaftlichen Betrieb.
-(4) In der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i sind Arbeitsunfälle Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der die Versicherung begründenden Schul(Universitäts)ausbildung ereignen. Abs. 2 Z 1, 2, 5, 6, 7 und 9 sowie Abs. 6 sind entsprechend anzuwenden.
+(4) In der Unfallversicherung nach § 8 Abs. 1 Z 3 lit. h, i und l sind Arbeitsunfälle Unfälle, die sich im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der die Versicherung begründenden Schul(Universitäts)ausbildung oder dem die Versicherung begründenden Besuch einer institutionellen Kinderbetreuungseinrichtung ereignen. Abs. 2 Z 1, 2, 5, 6, 7 und 9 sowie Abs. 6 sind entsprechend anzuwenden.
 (5) In der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i gelten als Arbeitsunfälle auch Unfälle, die sich ereignen:
 - 1. bei der Teilnahme an Schulveranstaltungen, schulbezogenen Veranstaltungen sowie individuellen Berufs(bildungs)orientierungen nach den §§ 13, 13a und 13b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986;
 - 2. bei der Ausübung einer im Rahmen des Lehrplanes bzw. der Studienordnung vorgeschriebenen oder üblichen praktischen Tätigkeit;
@@ -3223,12 +3229,12 @@ und von der/dem Erziehungsberechtigten eine Zustimmung sowie die Bestätigung ü
 (5) § 175 Abs. 2 Z. 1 und Abs. 6 sind entsprechend anzuwenden.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12115886","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 177","id":"NOR40121017","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Berufskrankheiten.**
 § 177. (1) Als Berufskrankheiten gelten die in der Anlage 1 zu diesem Bundesgesetz bezeichneten Krankheiten unter den dort angeführten Voraussetzungen, wenn sie durch Ausübung der die Versicherung begründenden Beschäftigung in einem in Spalte 3 der Anlage bezeichneten Unternehmen verursacht sind. Hautkrankheiten gelten nur dann als Berufskrankheiten, wenn und solange sie zur Aufgabe schädigender Tätigkeiten zwingen. Dies gilt nicht, wenn die Hautkrankheit eine Erscheinungsform einer Allgemeinerkrankung ist, die durch Aufnahme einer oder mehrerer der in der Anlage 1 angeführten schädigenden Stoffe in den Körper verursacht wurde.
 (2) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zu diesem Bundesgesetz enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn der Träger der Unfallversicherung auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministers für soziale Verwaltung.
-(3) In der Unfallversicherung der gemäß § 8 Abs. 1 Z. 3 lit. h und i Teilversicherten stehen die Schul(Universitäts)ausbildung (§ 175 Abs. 4) und die in § 175 Abs. 5 und § 176 Abs. 1 Z 11 und 12 angeführten Tätigkeiten einer Beschäftigung im Sinne der Abs. 1 und 2 gleich.
+(3) In der Unfallversicherung der nach § 8 Abs. 1 Z 3 lit. h, i und l Teilversicherten stehen die Schul(Universitäts)ausbildung, der Besuch einer institutionellen Kinderbetreuungseinrichtung im letzten Jahr vor Schulpflicht (§ 175 Abs. 4) und die in § 175 Abs. 5 und § 176 Abs. 1 Z 11 und 12 angeführten Tätigkeiten einer Beschäftigung im Sinne der Abs. 1 und 2 gleich.
 
 ## § 178
 <!-- {"label":"§ 178","id":"NOR40034243","since":"2003-01-01","amended_by":"BGBl. I Nr. 140/2002"} -->
@@ -3276,14 +3282,14 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 (2) Abs. 1 gilt entsprechend für die Ermittlung der Bemessungsgrundlage in den Fällen des § 176, wenn der Verletzte oder Getötete zur Zeit des Eintrittes des Versicherungsfalles in der Unfallversicherung versichert war. Wenn der Versicherungsfall in Ausübung der den Mitgliedern der im § 176 Abs. 1 Z. 7 genannten Körperschaften (Vereinigungen) obliegenden Pflichten eingetreten ist, gilt im Falle einer zu diesem Zeitpunkt bestehenden Zusatzversicherung gemäß § 22a als Bemessungsgrundlage das 1½-fache des sich nach § 181 Abs. 1 jeweils ergebenden Betrages, sofern sich nicht aus der Anwendung der §§ 178 bis 181 eine höhere Bemessungsgrundlage ergibt.
 
 ## § 181b
-<!-- {"label":"§ 181b","id":"NOR40113264","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 181b","id":"NOR40121018","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-**Bemessungsgrundlage in der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i**
-§ 181b. Für die gemäß § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage für Barleistungen,
-- a) die nach Vollendung des 15., aber vor Vollendung des 18. Lebensjahres gebühren, ein Betrag von 8 702,16 €;
-- b) die nach Vollendung des 18., aber vor Vollendung des 24. Lebensjahres gebühren, ein Betrag von 11 604,00 €;
-- c) die nach Vollendung des 24. Lebensjahres gebühren, ein Betrag von 17 405,68 €.
-An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. Die Bemessungsgrundlage nach § 180 hat für die gemäß § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten außer Betracht zu bleiben.
+**Bemessungsgrundlage in der Unfallversicherung nach §8 Abs.1 Z3 lit.h, i und l**
+§181b. Für die nach §8 Abs.1 Z3 lit.h, i und l in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage für Barleistungen,
+- a) die nach Vollendung des 15., aber vor Vollendung des 18. Lebensjahres gebühren, ein Betrag von 8702,16€;
+- b) die nach Vollendung des 18., aber vor Vollendung des 24. Lebensjahres gebühren, ein Betrag von 11604,00€;
+- c) die nach Vollendung des 24. Lebensjahres gebühren, ein Betrag von 17405,68€.
+An die Stelle dieser Beträge treten ab 1.Jänner eines jeden Jahres die unter Bedachtnahme auf §108 Abs.6 mit dem jeweiligen Anpassungsfaktor (§108f) vervielfachten Beträge. Die Bemessungsgrundlage nach §180 hat für die nach §8 Abs.1 Z3 lit.h, i und l in der Unfallversicherung Teilversicherten außer Betracht zu bleiben.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12093671","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -3387,10 +3393,10 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (2) Der Träger der Unfallversicherung kann die Gewährung der sonst vom Träger der Krankenversicherung zu erbringenden Leistungen der im § 189 Abs. 2 bezeichneten Art jederzeit an sich ziehen. Er tritt dann hinsichtlich dieser Leistungen dem Versehrten und seinen Angehörigen gegenüber in alle Pflichten und Rechte des Trägers der Krankenversicherung ein. Der Träger der Unfallversicherung hat in diesen Fällen dem Träger der Krankenversicherung anzuzeigen, daß er von einem bestimmten Tage an die Heilbehandlung gewährt; von diesem Zeitpunkt an hat der Versehrte gegen den Träger der Krankenversicherung keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR12093683","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+<!-- {"label":"§ 192","id":"NOR40121019","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
-**Unfallheilbehandlung für selbständig Erwerbstätige, deren mitversicherte Angehörige sowie für Schüler und Studenten**
-§ 192. Die gemäß § 7 Z. 2 lit. b teilversicherten Zwischenmeister (Stückmeister), die gemäß § 7 Z. 3 lit. c teilversicherten öffentlichen Verwalter, die gemäß den §§ 8 und 19 Unfallversicherten, die selbständig erwerbstätig sind, sowie ihre im Betrieb tätigen gemäß § 19 Abs. 1 Z. 2 versicherten Angehörigen, ferner die gemäß § 8 Abs. 1 Z. 3 lit. h und i dieses Bundesgesetzes teilversicherten Schüler und Studenten, die gemäß den §§ 3 und 11 Abs. 1 Z. 1 des Bauern-Sozialversicherungsgesetzes Unfallversicherten sowie die gemäß § 11 Abs. 1 Z. 2 des Bauern-Sozialversicherungsgesetzes versicherten Angehörigen erhalten die Heilbehandlung gemäß § 191 erst vom Beginn des dritten Monats nach dem Eintritt des Versicherungsfalles an. Der Träger der Unfallversicherung kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit durch die Satzung bestimmen, ob, unter welchen Voraussetzungen und inwieweit schon von einem früheren Zeitpunkt an Heilbehandlung nach § 191 oder an deren Stelle Geldleistungen zu gewähren sind.
+**Unfallheilbehandlung für bestimmte Gruppen von Teilversicherten**
+§ 192. Die gemäß § 7 Z. 2 lit. b teilversicherten Zwischenmeister (Stückmeister), die gemäß § 7 Z. 3 lit. c teilversicherten öffentlichen Verwalter, die gemäß den §§ 8 und 19 Unfallversicherten, die selbständig erwerbstätig sind, sowie ihre im Betrieb tätigen gemäß § 19 Abs. 1 Z. 2 versicherten Angehörigen, ferner die nach § 8 Abs. 1 Z 3 lit. h, i und l dieses Bundesgesetzes Teilversicherten, die gemäß den §§ 3 und 11 Abs. 1 Z. 1 des Bauern-Sozialversicherungsgesetzes Unfallversicherten sowie die gemäß § 11 Abs. 1 Z. 2 des Bauern-Sozialversicherungsgesetzes versicherten Angehörigen erhalten die Heilbehandlung gemäß § 191 erst vom Beginn des dritten Monats nach dem Eintritt des Versicherungsfalles an. Der Träger der Unfallversicherung kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit durch die Satzung bestimmen, ob, unter welchen Voraussetzungen und inwieweit schon von einem früheren Zeitpunkt an Heilbehandlung nach § 191 oder an deren Stelle Geldleistungen zu gewähren sind.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR12093684","since":"1956-01-01"} -->
@@ -3411,7 +3417,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 § 194a. Der Träger der Unfallversicherung kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit durch die Satzung bestimmen, ob, unter welchen Voraussetzungen und inwieweit Versehrten, für die kein Anspruch auf Leistungen aus einer gesetzlichen Krankenversicherung besteht und die die Unfallheilbehandlung nicht in Anspruch genommen haben, an deren Stelle Geldleistungen zu gewähren sind.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40016391","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 195","id":"NOR40121020","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Familien- und Taggeld bei Gewährung von Anstaltspflege**
 § 195. (1) Gewährt der Träger der Unfallversicherung als Unfallheilbehandlung Pflege in einer Kranken-, Kur- oder sonstigen Anstalt oder gewährt ein Träger der Krankenversicherung Anstaltspflege wegen der Folgen eines Arbeitsunfalles oder wegen einer Berufskrankheit, so gebührt dem Versehrten Familiengeld für seine Angehörigen (§ 123 Abs. 2, 4 und 7) bzw. Taggeld nach Maßgabe der Abs. 2 bis 6. Das Familiengeld kann unmittelbar den Angehörigen ausgezahlt werden.
@@ -3420,7 +3426,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Familiengeld und Taggeld gebühren nicht, wenn und solange der (die) Versehrte eine Pension aus der gesetzlichen Pensionsversicherung oder mehr als 50% der vollen Geld- und Sachbezüge (§ 49 Abs. 1) vor dem Eintritt der Arbeitsunfähigkeit (weiter) bezieht. Bezieht der Versehrte 50 v. H. der vollen Geld- und Sachbezüge weiter, gebührt Familiengeld bzw. Taggeld zur Hälfte. Eine Erhöhung der Geld- und Sachbezüge, die nach dem Beginn der Arbeitsunfähigkeit auf Grund gesetzlicher oder kollektivvertraglicher Regelungen eintritt, hat außer Betracht zu bleiben.
 (5) Bei Versehrten, die nach den Bestimmungen dieses Bundesgesetzes krankenversichert und vom Anspruch auf Krankengeld nicht ausgeschlossen (§ 138 Abs. 2) sind, fällt das Familiengeld bzw. das Taggeld mit Beginn der 27. Woche nach Eintritt des Versicherungsfalles an.
 (6) Trifft der Bezug von Krankengeld aus einer gesetzlichen Krankenversicherung mit einem Anspruch auf Familiengeld bzw. Taggeld zusammen, so ruht dieser Anspruch in der Höhe des Bezuges von Krankengeld aus der Krankenversicherung; hiebei ist einem solchen Bezug die Zeit, für die gemäß § 138 Abs. 1 Anspruch auf Krankengeld nicht besteht, sowie die Zeit, für die ein Anspruch auf Krankengeld ruht, gleichzuhalten.
-(7) Die in der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i Teilversicherten sind vom Anspruch auf Familien- und Taggeld ausgeschlossen.
+(7) Die in der Unfallversicherung nach § 8 Abs. 1 Z 3 lit. h, i und l Teilversicherten sind vom Anspruch auf Familien- und Taggeld ausgeschlossen.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12093688","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
@@ -3496,20 +3502,20 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Hat der Versehrte die Hilfsmittel selbst beschafft oder instandsetzen lassen, so gebührt ihm, wenn die Beschaffung oder Instandsetzung erforderlich und zweckmäßig war, der Ersatz in dem Betrage, den der Träger der Unfallversicherung hätte aufwenden müssen.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40070981","since":"2005-09-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 203","id":"NOR40121022","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Anspruch auf Versehrtenrente.**
 § 203. (1) Anspruch auf Versehrtenrente besteht, wenn die Erwerbsfähigkeit des Versehrten durch die Folgen eines Arbeitsunfalles oder eine Berufskrankheit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus um mindestens 20 v. H. vermindert ist; die Versehrtenrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 20 v. H.
-(2) Wegen Arbeitsunfällen der gemäß § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten sowie wegen einer Berufskrankheit im Sinne des § 177 Abs. 2 und 3 besteht, außer in den Fällen des § 175 Abs. 5 Z 2, nur dann Anspruch auf Versehrtenrente, wenn die dadurch bewirkte Minderung der Erwerbsfähigkeit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus mindestens 50 v. H. beträgt; die Versehrtenrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 50 vH.
+(2) Wegen Arbeitsunfällen der nach § 8 Abs. 1 Z 3 lit. h, i und l in der Unfallversicherung Teilversicherten sowie wegen einer Berufskrankheit im Sinne des § 177 Abs. 2 und 3 besteht, außer in den Fällen des § 175 Abs. 5 Z 2, nur dann Anspruch auf Versehrtenrente, wenn die dadurch bewirkte Minderung der Erwerbsfähigkeit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus mindestens 50 v. H. beträgt; die Versehrtenrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 50 vH.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40080750","since":"2005-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 204","id":"NOR40121023","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Anfall der Versehrtenrente.**
 § 204. (1) Besteht für eine durch einen Arbeitsunfall oder eine Berufskrankheit verursachte Arbeitsunfähigkeit ein Anspruch auf Krankengeld aus der Krankenversicherung, so fällt die Versehrtenrente mit dem Tage nach dem Wegfall des Krankengeldes, spätestens mit der 27. Woche nach dem Eintritt des Versicherungsfalles an.
 (2) Den in der Unfallversicherung gemäß § 7 Z. 2 lit. a und Z. 3 lit. b teilversicherten Personen, sofern sie keinen Anspruch auf Krankengeld haben (§ 472 Abs. 3 erster Satz), fällt die Versehrtenrente vom Tage nach dem Wegfall der durch den Arbeitsunfall oder die Berufskrankheit verursachten Arbeitsunfähigkeit, wenn aber der Gehaltsbezug früher eingestellt wird, vom Tage nach dessen Einstellung an.
 (3) Bei den im § 192 angeführten Versicherten fällt die Versehrtenrente mit dem Beginn des dritten Monates nach dem Eintritt des Versicherungsfalles an. Die Satzung kann bestimmen, daß die Versehrtenrente bei Gefährdung des Lebensunterhaltes auch zu einem früheren Zeitpunkt nach dem Eintritt des Versicherungsfalles anfällt.
-(4) Bei den in der Unfallversicherung gemäß § 8 Abs. 1 Z. 3 lit. h und i Teilversicherten fällt die Versehrtenrente mit dem Zeitpunkt an, in dem der Schulbesuch voraussichtlich abgeschlossen gewesen und der Eintritt in das Erwerbsleben erfolgt wäre.
+(4) Bei den in der Unfallversicherung nach § 8 Abs. 1 Z 3 lit. h, i und l Teilversicherten fällt die Versehrtenrente mit dem Zeitpunkt an, in dem der Schulbesuch voraussichtlich abgeschlossen gewesen und der Eintritt in das Erwerbsleben erfolgt wäre.
 (5) In allen übrigen Fällen fällt die Versehrtenrente mit dem Tage nach dem Eintritt des Versicherungsfalles an.
 
 ## § 205
@@ -3554,21 +3560,21 @@ ihrer Versehrtenrente oder der Summe ihrer Versehrtenrenten.
 (2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann der Träger der Unfallversicherung den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 203 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40070982","since":"2005-09-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 210","id":"NOR40121024","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Entschädigung aus mehreren Versicherungsfällen**
-§210. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz mindestens 20% (bei den nach §8 Abs.1 Z3 lit.h und i teilversicherten Schülern und Studenten, außer in den Fällen des §175 Abs.5 Z2, ferner bei Mitberücksichtigung einer Berufskrankheit im Sinne des §177 Abs.2 mindestens 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an eine Gesamtrente festzustellen. Eine abgefundene Versehrtenrente ist bei der Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrunde gelegten Minderung der Erwerbsfähigkeit entspricht.
-(2) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung nach diesem Bundesgesetz zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung zu erbringen. Ist die Gesamtrente nach dem B-KUVG zu bilden, so gilt §108 Abs.4 B-KUVG.
+§ 210. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz mindestens 20% (bei den nach § 8 Abs. 1 Z 3 lit. h, i und l Teilversicherten, außer in den Fällen des § 175 Abs. 5 Z 2, ferner bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 177 Abs. 2 mindestens 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an eine Gesamtrente festzustellen. Eine abgefundene Versehrtenrente ist bei der Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrunde gelegten Minderung der Erwerbsfähigkeit entspricht.
+(2) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung nach diesem Bundesgesetz zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung zu erbringen. Ist die Gesamtrente nach dem B-KUVG zu bilden, so gilt § 108 Abs. 4 B-KUVG.
 (3) Wird das rentenbegründende Gesamtausmaß der Minderung der Erwerbsfähigkeit für die erstmalige Feststellung einer Dauerrente oder einer Gesamtrente zwar nicht aus Versicherungsfällen nach diesem Bundesgesetz, aber unter Berücksichtigung
-- a) eines Dienstunfalles oder einer Berufskrankheit nach den §§90 bis 92 B-KUVG oder
-- b) einer anerkannten Schädigung nach dem KOVG1957 oder nach dem HVG oder nach dem Opferfürsorgegesetz oder
+- a) eines Dienstunfalles oder einer Berufskrankheit nach den §§ 90 bis 92 B-KUVG oder
+- b) einer anerkannten Schädigung nach dem KOVG 1957 oder nach dem HVG oder nach dem Opferfürsorgegesetz oder
 - c) einer anerkannten Schädigung nach dem Verbrechensopfergesetz oder
-- d) eines Unfalles oder einer Krankheit nach §76 Abs.2 bis 4 des Strafvollzugsgesetzes oder
+- d) eines Unfalles oder einer Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes oder
 - e) von Schäden, für die nach Maßgabe des Impfschadengesetzes Entschädigung zu leisten ist, oder
 - f) von Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind, oder
-- g) eines Arbeitsunfalles oder einer Berufskrankheit nach den §§148c bis 148e BSVG
+- g) eines Arbeitsunfalles oder einer Berufskrankheit nach den §§ 148c bis 148e BSVG
 erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag ab dem Zeitpunkt, in dem eine Dauerrente (Gesamtrente) spätestens festzustellen gewesen wäre, gesondert zu entschädigen.
-(4) Bis zur Feststellung einer Gesamtrente nach Abs.1 ist der letzte Versicherungsfall gesondert zu entschädigen, wenn und solange er eine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß (§203) verursacht hat. Hat der neuerliche Versicherungsfall für sich allein keine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß verursacht, so ist dieser Versicherungsfall rückwirkend unter Bedachtnahme auf §204 zu entschädigen, wenn er zum Zeitpunkt der Feststellung der Gesamtrente zu einer Erhöhung der Gesamtminderung der Erwerbsfähigkeit um mindestens 5% geführt hat. Dies gilt jeweils auch, wenn nur ein Versicherungsfall (Arbeitsunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der im Abs.3 angeführten gesetzlichen Vorschriften vorangegangen ist.
+(4) Bis zur Feststellung einer Gesamtrente nach Abs. 1 ist der letzte Versicherungsfall gesondert zu entschädigen, wenn und solange er eine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß (§ 203) verursacht hat. Hat der neuerliche Versicherungsfall für sich allein keine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß verursacht, so ist dieser Versicherungsfall rückwirkend unter Bedachtnahme auf § 204 zu entschädigen, wenn er zum Zeitpunkt der Feststellung der Gesamtrente zu einer Erhöhung der Gesamtminderung der Erwerbsfähigkeit um mindestens 5% geführt hat. Dies gilt jeweils auch, wenn nur ein Versicherungsfall (Arbeitsunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der im Abs. 3 angeführten gesetzlichen Vorschriften vorangegangen ist.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12093705","since":"1986-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
@@ -3579,12 +3585,12 @@ erreicht, so sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag
 (3) In den Fällen des Abs. 1 können außerdem berufliche und soziale Maßnahmen der Rehabilitation gewährt werden. Die §§ 198 bis 201a sind entsprechend anzuwenden.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40113265","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 212","id":"NOR40121025","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Versehrtengeld aus der Unfallversicherung.**
 § 212. (1) Der Träger der Unfallversicherung kann bis zum Ablauf eines Jahres nach dem Eintritt des Versicherungsfalles an Stelle der Versehrtenrente Versehrtengeld gewähren, wenn zu erwarten ist, daß über diese Zeit hinaus eine Versehrtenrente nicht gebührt. Besteht kein Anspruch auf Versehrtenrente, kann der Träger der Unfallversicherung für die Dauer der durch den Arbeitsunfall oder die Berufskrankheit verursachten Arbeitsunfähigkeit Versehrtengeld gewähren, wenn und solange der Versehrte keinen Anspruch auf Krankengeld aus der Krankenversicherung hat und keinen Arbeitsverdienst oder keine Einkünfte aus der die Versicherung begründenden Beschäftigung bezieht.
 (2) Das Versehrtengeld wird für Personen, die nach diesem Bundesgesetz krankenversichert sind, in der Höhe des sonst dem Versicherten in der Krankenversicherung gemäß § 141 gebührenden Krankengeldes gewährt; das Versehrtengeld ist auf Ersuchen des Unfallversicherungsträgers vom zuständigen Krankenversicherungsträger gegen Ersatz auszuzahlen. Für andere Versehrte beträgt das tägliche Versehrtengeld den 60. Teil eines Zwölftels der Bemessungsgrundlage in der Unfallversicherung. § 208 gilt entsprechend.
-(3) Die nach § 8 Abs. 1 Z. 3 lit. h und i teilversicherten Schüler und Studenten, außer in den Fällen des § 175 Abs. 5 Z 2, erhalten als einmalige Leistung ein Versehrtengeld, wenn die Folgen eines Arbeitsunfalles oder einer Berufskrankheit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus eine Minderung der Erwerbsfähigkeit von mindestens 20 v. H. verursachen. Dieses Versehrtengeld wird nach dem Grad der nach Abschluß der Heilbehandlung bestehenden Minderung der Erwerbsfähigkeit bemessen und beträgt bei einer Minderung der Erwerbsfähigkeit von
+(3) Die nach § 8 Abs. 1 Z 3 lit. h, i und l Teilversicherten, außer in den Fällen des § 175 Abs. 5 Z 2, erhalten als einmalige Leistung ein Versehrtengeld, wenn die Folgen eines Arbeitsunfalles oder einer Berufskrankheit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus eine Minderung der Erwerbsfähigkeit von mindestens 20 v. H. verursachen. Dieses Versehrtengeld wird nach dem Grad der nach Abschluß der Heilbehandlung bestehenden Minderung der Erwerbsfähigkeit bemessen und beträgt bei einer Minderung der Erwerbsfähigkeit von
 20 vH bis unter 30 vH 604,12 €,
 30 vH bis unter 40 vH 1 314,10 €,
 40 vH 2 425,77 €,
@@ -4766,7 +4772,7 @@ zu überweisen. Die Zahlung hat bis zum 10. Jänner des jeweiligen Jahres zu erf
 § 291j. Der aus der Vollziehung der Bestimmungen über den Fonds erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40121032","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 292","id":"NOR40121070","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
@@ -4805,7 +4811,7 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (14) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40114497","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 293","id":"NOR40121033","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
 
 Richtsätze
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -5156,11 +5162,11 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
 
 ## § 319a
-<!-- {"label":"§ 319a","id":"NOR40049778","since":"2005-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 319a","id":"NOR40121038","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Besonderer Pauschbetrag**
 § 319a. (1) Die Ersatzansprüche im Verhältnis zwischen den Gebietskrankenkassen, Betriebskrankenkassen – ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe – sowie der Versicherungsanstalt für Eisenbahnen und Bergbau, soweit nicht Abs. 6 anzuwenden ist, zu der Allgemeinen Unfallversicherungsanstalt werden durch die Zahlung eines jährlichen Pauschbetrages abgegolten; zwischen diesen Versicherungsträgern sind die Bestimmungen der §§ 315 bis 319 nicht anzuwenden.
-(2) Der Pauschbetrag wird für das Kalenderjahr 1975 mit 255,1 Millionen Schilling festgesetzt. An die Stelle dieses Betrages tritt für jedes folgende Kalenderjahr ein vom Hauptverband festgesetzter Betrag. Bei der Festsetzung des Pauschbetrages sind die Veränderungen der Aufwendungen der im Abs. 1 genannten Krankenversicherungsträger für die Leistungen aus dem Versicherungsfall der Krankheit und aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit des vorangegangenen Jahres gegenüber dem zweitvorangegangenen Jahr zu berücksichtigen. Dabei sind die Aufwendungen für die Leistungen aus dem Versicherungsfall der Krankheit um die Überweisungen gemäß § 447f zu vermindern. Desgleichen ist auf die Aufwendungen für die Unfallversicherung der Teilversicherten gemäß § 8 Abs. 1 Z 3 lit. h und i sowie auf die Auswirkungen des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974, auf die Aufwendungen für Leistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit entsprechend Bedacht zu nehmen. Der Pauschbetrag ist im Internet zu verlautbaren.
+(2) Der Pauschbetrag wird für das Kalenderjahr 1975 mit 255,1 Millionen Schilling festgesetzt. An die Stelle dieses Betrages tritt für jedes folgende Kalenderjahr ein vom Hauptverband festgesetzter Betrag. Bei der Festsetzung des Pauschbetrages sind die Veränderungen der Aufwendungen der im Abs. 1 genannten Krankenversicherungsträger für die Leistungen aus dem Versicherungsfall der Krankheit und aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit des vorangegangenen Jahres gegenüber dem zweitvorangegangenen Jahr zu berücksichtigen. Dabei sind die Aufwendungen für die Leistungen aus dem Versicherungsfall der Krankheit um die Überweisungen gemäß § 447f zu vermindern. Desgleichen ist auf die Aufwendungen für die Unfallversicherung der Teilversicherten nach § 8 Abs. 1 Z 3 lit. h, i und l sowie auf die Auswirkungen des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974, auf die Aufwendungen für Leistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit entsprechend Bedacht zu nehmen. Der Pauschbetrag ist im Internet zu verlautbaren.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 775/1974)
 (5) Der Pauschbetrag ist monatlich im vorhinein mit einem Zwölftel dem Hauptverband zu überweisen; dieser hat die einlangenden Beträge nach einem Schlüssel unter Berücksichtigung der Zahl der Versicherten und der eingetretenen Arbeitsunfälle bei den im Abs. 1 genannten Krankenversicherungsträgern auf diese aufzuteilen.
 (6) Die Bestimmungen der Abs. 1 und 2 sind auf die Versicherungsanstalt für Eisenbahnen und Bergbau, soweit diese Anstalt sowohl Träger der Krankenversicherung als auch Träger der Unfallversicherung für Personen nach § 28 Z 3 lit. a bis c ist, mit der Maßgabe entsprechend anzuwenden, daß der aus Mitteln der Unfallversicherung für Personen nach § 28 Z 3 lit. a bis c zu leistende jährliche Pauschbetrag für das Kalenderjahr 1975 10,7 Millionen Schilling zu betragen hat. Bei der Festsetzung des Pauschbetrages für die folgenden Kalenderjahre sind die Aufwendungen der von der Versicherungsanstalt durchgeführten Krankenversicherung zu berücksichtigen.
@@ -5320,12 +5326,12 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (5) Hat der Dienstgeber oder ein ihm gemäß § 333 Abs. 4 Gleichgestellter den Arbeitsunfall nicht vorsätzlich herbeigeführt, so kann der Träger der Sozialversicherung auf den Ersatz ganz oder teilweise verzichten, wenn die wirtschaftlichen Verhältnisse des Verpflichteten dies begründen.
 
 ## § 335
-<!-- {"label":"§ 335","id":"NOR40080751","since":"2007-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 335","id":"NOR40121039","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Schadenersatzpflicht und Haftung bei juristischen Personen.**
 § 335. (1) Die Bestimmungen der §§ 333 und 334 sind auch anzuwenden, wenn der Dienstgeber eine juristische Person, eine offene Gesellschaft oder eine Kommanditgesellschaft ist und der Arbeitsunfall oder die Berufskrankheit vorsätzlich – bei der Anwendung des § 334 auch grob fahrlässig – durch ein Mitglied des geschäftsführenden Organes der juristischen Person oder durch einen unbeschränkt haftenden Gesellschafter/eine unbeschränkt haftende Gesellschafterin einer offenen Gesellschaft oder einer Kommanditgesellschaft verursacht worden ist.
 (2) Im Falle des Abs. 1 haften mit der juristischen Person als Dienstgeber die Mitglieder des geschäftsführenden Organes oder die zur Geschäftsführung berechtigten Personen zur ungeteilten Hand, sofern die betreffenden Mitglieder des geschäftsführenden Organes beziehungsweise die zur Geschäftsführung berechtigten Personen den Arbeitsunfall vorsätzlich oder im Falle des § 334 auch grob fahrlässig verursacht haben.
-(3) Bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4, 5 und 8) sowie bei den gemäß § 8 Abs. 1 Z. 3 lit. c, h und i in der Unfallversicherung Teilversicherten steht für die Anwendung der Abs. 1 und 2 sowie der §§ 333 und 334 der Träger der Einrichtung, in der die Ausbildung beziehungsweise die Rehabilitation oder Gesundheitsvorsorge erfolgt, dem Dienstgeber gleich.
+(3) Bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4, 5 und 8) sowie bei den nach § 8 Abs. 1 Z 3 lit. c, h, i und l in der Unfallversicherung Teilversicherten steht für die Anwendung der Abs. 1 und 2 sowie der §§ 333 und 334 der Träger der Einrichtung, in der die Ausbildung, die institutionelle Kinderbetreuung beziehungsweise die Rehabilitation oder Gesundheitsvorsorge erfolgt, dem Dienstgeber gleich.
 
 ## § 336
 <!-- {"label":"§ 336","id":"NOR12093874","since":"1956-01-01"} -->
@@ -5362,10 +5368,12 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Ein nach Abs. 1 erzieltes Einvernehmen ist schriftlich festzuhalten.
 
 ## § 340
-<!-- {"label":"§ 340","id":"NOR40023711","since":"2001-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 340","id":"NOR40121041","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **ABSCHNITT II.**
-**Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den Ärzten.**
+**Beziehungen der Träger der Sozialversicherung (Hauptverband) zu den Ärztinnen/Ärzten und Zahnärztinnen/Zahnärzten**
+**1. Unterabschnitt**
+**Ärztinnen/Ärzte**
 **Ärzteausschüsse.**
 § 340. (1) Zur Beratung von grundsätzlichen Fragen, welche die Beziehungen zwischen den Trägern der Sozialversicherung und den freiberuflich tätigen Ärzten oder Gruppenpraxen betreffen, insbesondere zur Beratung der Gesamtverträge gemäß § 341, ist ein Bundes-Ärzteausschuß einzurichten, dem in gleicher Zahl Vertreter der Österreichischen Ärztekammer und des Hauptverbandes angehören.
 (2) Zur Beratung von Fragen, die sich bei der Durchführung der abgeschlossenen Verträge im Bereich der einzelnen Länder ergeben, ist in jedem Bundesland ein Landes-Ärzteausschuß einzurichten, dem in gleicher Zahl Vertreter der Ärztekammer des betreffenden Landes und der in diesem Land tätigen Träger der Krankenversicherung angehören.
@@ -5387,7 +5395,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (4) Für Verträge zwischen den Trägern der Unfall- und Pensionsversicherung und den freiberuflich tätigen Ärzten oder den Gruppenpraxen zum Zwecke der Leistungserbringung (§ 338 Abs. 2 erster Satz) gelten unbeschadet der Bestimmungen des § 343b die Abs. 1 und 3 entsprechend.
 
 ## § 342
-<!-- {"label":"§ 342","id":"NOR40114519","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 342","id":"NOR40121042","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Inhalt der Gesamtverträge.**
 § 342. (1) Die zwischen dem Hauptverband und den Ärztekammern abzuschließenden Gesamtverträge haben nach Maßgabe der nachfolgenden Bestimmungen insbesondere folgende Gegenstände zu regeln:
@@ -5402,22 +5410,34 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 8. die Verlautbarung des Gesamtvertrages und seiner Abänderungen;
 - 9. Regelungen über die Sicherstellung eines behindertengerechten Zuganges zu Vertrags-Gruppenpraxen nach den Bestimmungen der ÖNORM B 1600 „Barrierefreies Bauen“ sowie der ÖNORM B 1601 „Spezielle Baulichkeiten für behinderte und alte Menschen;
 - 10. die Festlegung einer Altersgrenze (längstens bis zur Vollendung des 70. Lebensjahres) für die Beendigung der Einzelverträge von Vertragsärztinnen und Vertragsärzten (persönlich haftenden Gesellschafterinnen/Gesellschaftern einer Vertrags-Gruppenpraxis) sowie möglicher Ausnahmen davon bei drohender ärztlicher Unterversorgung. Kommt keine Einigung über eine Altersgrenze zustande, so gilt das vollendete 70. Lebensjahr als Altersgrenze.
-(2) Die Vergütung der Tätigkeit von Vertragsärzten und Vertrags-Gruppenpraxen ist grundsätzlich nach Einzelleistungen zu vereinbaren. Die Vereinbarungen über die Vergütung der ärztlichen Leistungen sind in Honorarordnungen zusammenzufassen; diese bilden einen Bestandteil der Gesamtverträge. Die Gesamtverträge sollen eine Begrenzung der Ausgaben der Träger der Krankenversicherung für die vertragsärztliche Tätigkeit (einschließlich der Rückvergütungen bei Inanspruchnahme der wahlärztlichen Hilfe [§ 131]) bzw. für die Tätigkeit von Vertrags-Gruppenpraxen einschließlich der Rückvergütungen bei Inanspruchnahme von Wahl-Gruppenpraxen enthalten.
+(2) Die Vergütung der Tätigkeit von Vertragsärztinnen und Vertragsärzten ist nach Einzelleistungen oder nach Pauschalmodellen zu vereinbaren. Die Vereinbarungen über die Vergütung der ärztlichen Leistungen sind jeweils in den Honorarordnungen für Einzelordinationen und für Gruppenpraxen zusammenzufassen; diese bilden einen Bestandteil der jeweiligen Gesamtverträge. Die Gesamtverträge sollen eine Begrenzung der Ausgaben der Träger der Krankenversicherung für die vertragsärztliche Tätigkeit (einschließlich der Rückvergütungen bei Inanspruchnahme der wahlärztlichen Hilfe [§ 131]) bzw. für die Tätigkeit von Vertrags-Gruppenpraxen einschließlich der Rückvergütungen bei Inanspruchnahme von Wahl-Gruppenpraxen enthalten.
 (2a) Bei der Vereinbarung der Honorarordnungen sind von den Gesamtvertragspartnern mit der Zielsetzung einer qualitativ hochwertigen Versorgung, einer nachhaltig ausgeglichenen Gebarung des Trägers der Krankenversicherung und einer angemessenen Honorarentwicklung folgende Kriterien anzuwenden:
 - 1. Die Entwicklung der Beitragseinnahmen des Krankenversicherungsträgers, wobei gesetzlich für andere Zwecke gebundene Beitragsanhebungen nicht zu berücksichtigen sind;
 - 2. die wirtschaftliche Leistungsfähigkeit des Krankenversicherungsträgers ohne Berücksichtigung der eigenen Einrichtungen und der Verwaltungskosten;
 - 3. die gesamtwirtschaftliche Situation (einschließlich Lohn- und Gehaltsentwicklungen);
-- 4. die allgemeine Kostenentwicklung bei den Vertragsärztinnen und -ärzten (Vertrags-Gruppenpraxen);
+- 4. die allgemeine Kostenentwicklung getrennt nach Vertragsärztinnen/Vertragsärzten sowie Vertrags-Gruppenpraxen;
 - 5. die Auswirkung von Mengensteigerungen der ärztlichen Leistungen (Leistungen von Gruppenpraxen) auf die Ausgaben des Krankenversicherungsträgers;
 - 6. die Ausgabenentwicklung des Krankenversicherungsträgers mit Ausnahme jener Leistungen, die nicht in Zusammenhang mit der vertragsärztlichen Hilfe stehen;
 - 7. der Stand der ärztlichen Wissenschaft und Erfahrung sowie die Auswirkungen der demographischen Entwicklung und der Veränderungen der Morbidität;
 - 8. die im Rahmen der Planung der Gesundheitsversorgungsstruktur beschlossenen Qualitätsvorgaben.
-(3) Die vorherige Zustimmung der Gesamtvertragspartner ist erforderlich, wenn
-- 1. ein oder mehrere Gesellschafter nach dem Zeitpunkt des Vertragsabschlusses mit einer Vertrags-Gruppenpraxis zusätzlich in diese aufgenommen werden oder
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 61/2010)
+
+## § 342a
+<!-- {"label":"§ 342a","id":"NOR40121074","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+
+**Sonderregelungen für Gruppenpraxen**
+§ 342a. (1) Ergänzend zu den §§ 341 und 342 sind in den Gesamtverträgen für Vertrags-Gruppenpraxen spezielle Regelungen im Hinblick auf deren spezifische Versorgungsaufgaben (insbesondere hinsichtlich Öffnungszeiten und Leistungsspektren) und Honorierung vorzusehen.
+(2) Art und Umfang der Abrechnung der Tätigkeit von Gruppenpraxen sind unbeschadet des § 342 Abs. 2 auf Grundlage einer einheitlichen elektronischen Diagnosen- und Leistungsdokumentation zu vereinbaren. Leistungen von Gruppenpraxen, in denen mehrere Fachrichtungen vertreten sind, sind jedenfalls nach Pauschalmodellen (zB Fallpauschalen) zu honorieren. Dabei sind das Leistungsspektrum und die durch die Organisation als Gesellschaft allenfalls möglichen Wirtschaftlichkeitspotentiale (Synergieeffekte) zu berücksichtigen.
+(3) Die vorherige Zustimmung der Gesamtvertragsparteien ist erforderlich, wenn nach dem Zeitpunkt des Vertragsabschlusses mit einer Vertrags-Gruppenpraxis
+- 1. ein/eine Gesellschafter/in oder mehrere Gesellschafter/innen
+  - a) zusätzlich in diese aufgenommen werden oder
+  - b) unter Mitnahme der Planstelle aus der Gesellschaft ausscheiden oder
 - 2. sich eine Änderung hinsichtlich der medizinischen Fachgebiete, die von der Vertrags-Gruppenpraxis vertreten werden, ergibt.
+(4) Schließen sich Vertragsärztinnen/Vertragsärzte zu einer Gruppenpraxis auf Grund des § 52b Abs. 1 Z 2 lit. a des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998, oder des § 26a Abs. 1 Z 2 lit. a des Zahnärztegesetzes (ZÄG), BGBl. I Nr. 126/2005, zusammen, so erlöschen ihre bisherigen Einzelverträge. An die Stelle der Einzelverträge tritt ein Gruppenpraxis-Einzelvertrag oder ein Sonder-Einzelvertrag nach Abs. 5. Dieser hat der zwischen den Vertragsärzten/Vertragsärztinnen und der jeweiligen Gebietskrankenkasse abgegebenen wechselseitigen schriftlichen Zusage zu entsprechen. Im Falle des Ausscheidens eines Gesellschafters/einer Gesellschafterin unter Mitnahme der Planstelle aus der Gesellschaft (Abs. 3 Z 1 lit. b) lebt der erloschene Einzelvertrag wieder auf.
+(5) Ist für eine Gruppenpraxis kein Gruppenpraxis-Gesamtvertrag anwendbar, so können zur Sicherstellung oder Verbesserung des Sachleistungsangebotes vom Hauptverband unter Bedachtnahme auf die Regionalen Strukturpläne Gesundheit (RSG) für die Träger der Krankenversicherung Sonder-Einzelverträge mit Gruppenpraxen nach einheitlichen Grundsätzen abgeschlossen werden. Ein solcher Sonder-Einzelvertrag bedarf der Zustimmung des Krankenversicherungsträgers, für den er abgeschlossen wird, und der zuständigen Ärztekammer. Der Sonder-Einzelvertrag hat insbesondere die Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten sowie das Leistungsspektrum festzulegen.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR40114520","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 343","id":"NOR40123301","since":"2010-09-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Aufnahme der Ärzte in den Vertrag und Auflösung des Vertragsverhältnisses.**
 § 343. (1) Die Auswahl der Vertragsärzte und der Vertrags-Gruppenpraxen und der Abschluß der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt oder der Gruppenpraxis erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Zu diesem Zweck sind auf Vorschlag der Österreichischen Ärztekammer durch Verordnung des Bundesministers für soziale Sicherheit und Generationen verbindliche Kriterien für die Reihung der Bewerber (Bewerberinnen) um Einzelverträge festzulegen (Reihungskriterien). Dabei sind auch die fachliche Eignung der Bewerber (Bewerberinnen) und die zeitliche Reihenfolge der Bewerbungen um Einzelverträge zu berücksichtigen; die Reihungskriterien haben jedenfalls dem Gleichheitsgebot, der Erwerbsausübungs- und Niederlassungsfreiheit sowie den Bestimmungen der Europäischen Menschenrechtskonvention, BGBl. Nr. 210/1958, zu entsprechen. Vor Erlassung dieser Verordnung ist der Hauptverband anzuhören. Diese Einzelverträge sind sodann für alle Gebiets- und Betriebskrankenkassen sowie für die Sozialversicherungsanstalt der Bauern wirksam. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z. 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen zu ihrer Wirksamkeit der Zustimmung des Hauptverbandes und der zuständigen Ärztekammer, bei Nichteinigung der Zustimmung des Hauptverbandes und der Österreichischen Ärztekammer. Mit approbierten Ärzten (§ 44 Abs. 1 des Ärztegesetzes 1998) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt hat gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
@@ -5455,8 +5475,10 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (3) Im übrigen gelten die Bestimmungen der §§ 338 bis 351 sinngemäß, soweit in den Abs. 1 und 2 nichts anderes bestimmt ist.
 
 ## § 343c
-<!-- {"label":"§ 343c","id":"NOR40071511","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 343c","id":"NOR40121225","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
+**2. Unterabschnitt**
+**Zahnärztinnen/Zahnärzte**
 **Gesamtvertrag über den Tätigkeitsumfang der Zahnambulatorien und über Richttarife für den festsitzenden Zahnersatz**
 § 343c. (1) Zwischen dem Hauptverband und der Österreichischen Zahnärztekammer ist ein Gesamtvertrag abzuschließen, der
 - 1. den Tätigkeitsumfang der Zahnambulatorien, soweit dieser über den in den Satzungen und Verträgen (§ 341) festgesetzten Tätigkeitsumfang hinausgeht, eingrenzt und
@@ -5464,14 +5486,14 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (2) Die gemäß Abs. 1 Z 2 festgesetzten Richttarife sind für alle in einem Vertragsverhältnis stehenden freiberuflich tätigen Zahnärzte/Zahnärztinnen und Dentisten/Dentistinnen oder Vertrags-Gruppenpraxen verbindlich.
 
 ## § 343d
-<!-- {"label":"§ 343d","id":"NOR40071512","since":"2006-01-01","amended_by":"BGBl. I Nr. 155/2005"} -->
+<!-- {"label":"§ 343d","id":"NOR40123302","since":"2010-09-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Zahnärzte/Zahnärztinnen**
 §343d. (1) Auf die Beziehungen zwischen den Trägern der Krankenversicherung und den Angehörigen des zahnärztlichen Berufs nach dem Zahnärztegesetz finden die Bestimmungen dieses Abschnittes mit der Maßgabe Anwendung, dass an die Stelle der Österreichischen Ärztekammer und der Ärztekammern die Österreichische Zahnärztekammer tritt.
 (2) Im Verfahren nach §345 ist Abs.1 mit der Maßgabe anzuwenden, dass zwei Beisitzer/Beisitzerinnen auf Vorschlag der Österreichischen Zahnärztekammer bestellt werden, wobei Angehörige und Arbeitnehmer/Arbeitnehmerinnen jener Landeszahnärztekammer nach dem Zahnärztekammergesetz, BGBl.I Nr.154/2005, die dem Gesamtvertrag unterliegt, auf dem der streitgegenständliche Einzelvertrag beruht, nicht Beisitzer/Beisitzerin sein dürfen.
 
 ## § 344
-<!-- {"label":"§ 344","id":"NOR40121075","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 344","id":"NOR40121076","since":"2010-09-01","amended_by":"BGBl. I Nr. 62/2010"} -->
 
 **Paritätische Schiedskommission**
 §344. (1) Zur Schlichtung und Entscheidung von Streitigkeiten, die in rechtlichem oder tatsächlichem Zusammenhang mit dem Einzelvertrag stehen, ist im Einzelfall in jedem Land eine paritätische Schiedskommission zu errichten. Antragsberechtigt im Verfahren vor dieser Behörde sind die Parteien des Einzelvertrages.
@@ -5480,10 +5502,10 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (4) Gegen einen Bescheid der paritätischen Schiedskommission kann Berufung an die Landesberufungskommission erhoben werden.
 
 ## § 345
-<!-- {"label":"§ 345","id":"NOR40034274","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 345","id":"NOR40121047","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Landesberufungskommission**
-§ 345. (1) Für jedes Land ist auf Dauer eine Landesberufungskommission zu errichten. Diese besteht aus einem Richter als Vorsitzendem und vier Beisitzern. Der Vorsitzende ist vom Bundesminister für Justiz zu bestellen; der Vorsitzende muss ein Richter sein, der im Zeitpunkt seiner Bestellung bei einem Gerichtshof in Arbeits- und Sozialrechtssachen tätig ist. Je zwei Beisitzer sind vom Bundesminister für Justiz auf Vorschlag der Österreichischen Ärztekammer und des Hauptverbandes zu bestellen. Versicherungsvertreter(innen) und Arbeitnehmer(innen) jenes Versicherungsträgers sowie Angehörige und Arbeitnehmer(innen) jener Ärztekammer, die Vertragsparteien des Gesamtvertrages sind, auf dem der streitgegenständliche Einzelvertrag beruht, dürfen im jeweiligen Verfahren nicht Beisitzer sein.
+§ 345. (1) Für jedes Land ist auf Dauer eine Landesberufungskommission zu errichten. Diese besteht aus einem Richter als Vorsitzendem und vier Beisitzern. Der Vorsitzende ist vom Bundesminister für Justiz zu bestellen; der Vorsitzende muss ein Richter sein, der im Zeitpunkt seiner Bestellung bei einem Gerichtshof in Arbeits- und Sozialrechtssachen tätig ist. Je zwei Beisitzer sind vom Bundesminister für Justiz auf Vorschlag der Österreichischen Ärztekammer und des Hauptverbandes zu bestellen. Versicherungsvertreter(innen) und Arbeitnehmer(innen) jenes Versicherungsträgers sowie Angehörige und Arbeitnehmer(innen) jener Ärztekammer, die Vertragsparteien des Gesamtvertrages sind, auf dem der streitgegenständliche Einzelvertrag beruht, dürfen im jeweiligen Verfahren nicht Beisitzer(in) sein; das Gleiche gilt für Personen, die bei der Erarbeitung der Richtline nach § 347 Abs. 4a mitgewirkt haben, wenn in einem Verfahren die Richtline anzuwenden ist.
 (2) Die Landesberufungskommission ist zuständig:
 - 1. zur Entscheidung über Berufungen gegen Bescheide der paritätischen Schiedskommission und
 - 2. zur Entscheidung auf Grund von Devolutionsanträgen gemäß § 344 Abs. 3.
@@ -5518,7 +5540,7 @@ Wird ein Mitglied enthoben, ist sein Stellvertreter für die Dauer eines laufend
 (7) Entscheidungen der Bundesschiedskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungswege.
 
 ## § 347
-<!-- {"label":"§ 347","id":"NOR40121078","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 347","id":"NOR40123303","since":"2010-09-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Allgemeine Bestimmungen über die Kommissionen.**
 § 347. (1) Für die Vorsitzenden der in den §§ 345, 345a und 346 genannten Kommissionen ist je ein Stellvertreter, für die Mitglieder dieser Kommissionen sind je zwei Stellvertreter von den gleichen Organen und auf die gleiche Weise zu bestellen wie jene. Als Mitglieder der Kommissionen können auch Funktionäre und Arbeitnehmer der jeweiligen gesetzlichen Interessenvertretungen bestellt (entsendet) werden.
@@ -5611,7 +5633,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 § 348g. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Hauptverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40114523","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 349","id":"NOR40121051","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **ABSCHNITT IV**
 **Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu anderen Vertragspartnern.**
@@ -5620,6 +5642,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (2) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen klinischen Psychologen bzw. den freiberuflich tätigen Psychotherapeuten werden durch je einen Gesamtvertrag mit beruflichen Interessenvertretungen der klinischen Psychologen, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychologenbeirates (§ 20 Abs. 1 Z 8 des Psychologengesetzes), sowie beruflichen Interessenvertretungen der Psychotherapeuten, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychotherapiebeirates (§ 21 Abs. 1 Z 9 des Psychotherapiegesetzes) vom Bundesminister für Gesundheit, Sport und Konsumentenschutz mit Bescheid festgestellt worden ist, geregelt. Hiebei finden die §§ 341, 342 und 343 Abs. 1 bis 3 mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammer die jeweilige freiwillige berufliche Interessenvertretung tritt. Stehen keine Gesamtverträge in Geltung, können für die Träger der Krankenversicherung vom Hauptverband Einzelverträge mit freiberuflich tätigen klinischen Psychologen bzw. mit freiberuflich tätigen Psychotherapeuten nach einheitlichen Grundsätzen abgeschlossen werden. Diese Einzelverträge bedürfen der Zustimmung des Trägers der Krankenversicherung, für den sie abgeschlossen werden.
 (2a) Die Beziehungen zwischen den Trägern der Krankenversicherung und den in § 149 Abs. 3 genannten Krankenanstalten werden durch Gesamtverträge geregelt, die für diese Krankenanstalten von der in Betracht kommenden gesetzlichen Interessenvertretung abzuschließen sind.
 (2b) Die Beziehungen zwischen den Trägern der Krankenversicherung und jenen Krankenanstalten, die ambulante Untersuchungen mit Großgeräten im Sinne des von der Bundesgesundheitskommission im Rahmen des Österreichischen Strukturplans Gesundheit (ÖSG) beschlossenen Großgeräteplanes in der jeweils geltenden Fassung durchführen, werden hinsichtlich dieser Leistungen durch Gesamtverträge geregelt. Diese Gesamtverträge, welche die in § 342 Abs. 1 aufgezählten Gegenstände in sinngemäßer Anwendung zu regeln haben, werden für die genannten Krankenanstalten von der in Betracht kommenden gesetzlichen Interessenvertretung abgeschlossen. § 342 Abs. 2a ist sinngemäß anzuwenden.
+(2c) Die Beziehungen zwischen den Trägern der Krankenversicherung und Krankenanstalten nach § 2 Abs. 1 Z 5 KAKuG können hinsichtlich bestimmter medizinischer Sonderfächer oder Teile dieser durch Gesamtverträge geregelt werden. Abs. 2b letzter und vorletzter Satz sind anzuwenden.
 (3) Die Beziehungen zwischen den Sozialversicherungsträgern und anderen Vertragspartnern/Vertragspartnerinnen als Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Gruppenpraxen, Dentisten/Dentistinnen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen bzw. freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen und Krankenanstalten können durch Gesamtverträge geregelt werden. Hiebei finden die Bestimmungen des § 341 mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammer die zuständige gesetzliche berufliche Vertretung tritt. § 342 Abs. 2a ist sinngemäß anzuwenden.
 (4) Sieht ein gemäß Abs. 3 abgeschlossener Gesamtvertrag vor, daß ohne Abschluß von Einzelverträgen die im Gesamtvertrag angeführten Verbandsangehörigen die Sachleistungen für Rechnung der Träger der Krankenversicherung zu erbringen haben, dann regelt der Gesamtvertrag selbst mit verbindlicher Wirkung die Beziehungen zwischen den Verbandsangehörigen und den Versicherungsträgern.
 (5) Bei den Vereinbarungen über die Vergütungen der Tätigkeiten sind die im Rahmen der Planung der Gesundheitsversorgungsstruktur beschlossenen Qualitätsvorgaben einzubeziehen.
@@ -5925,7 +5948,7 @@ eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherung
 (2) Abs. 1 ist entsprechend anzuwenden, wenn mangels entsprechender Minderung der Arbeitsfähigkeit ein Antrag auf Zuerkennung einer Invaliditäts-, Berufsunfähigkeits-, Knappschafts- oder Knappschaftsvollpension abgelehnt oder eine solche Pension entzogen worden ist.
 
 ## § 363
-<!-- {"label":"§ 363","id":"NOR40080754","since":"2006-07-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 363","id":"NOR40121056","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Unfallmeldung**
 § 363. (1) Die Dienstgeber und die sonstigen meldepflichtigen Personen oder Stellen (§§ 33 bis 37, 39) haben jeden Arbeitsunfall, durch den eine unfallversicherte Person getötet oder mehr als drei Tage völlig oder teilweise arbeitsunfähig geworden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung auf einem von diesem aufzulegenden Vordruck in dreifacher Ausfertigung zu melden. Auf die gleiche Weise haben die meldepflichtigen Personen (Stellen) die Berufskrankheit eines Unfallversicherten binnen fünf Tagen nach dem Beginn der Krankheit (§ 120 Z. 1) dem zuständigen Träger der Unfallversicherung zu melden. Im Falle einer Arbeitskräfteüberlassung obliegen diese Meldepflichten dem/der Beschäftiger/Beschäftigerin nach § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes.
@@ -5936,7 +5959,7 @@ eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherung
 - 3. an die zuständige Land- und Forstwirtschaftsinspektion, wenn der Unfall (die Berufskrankheit) den Dienstnehmer eines Betriebes betraf, der nach dem Landarbeitsgesetz 1984, BGBl. Nr. 287, in der jeweils geltenden Fassung dem Wirkungsbereich der Land- und Forstwirtschaftsinspektion unterliegt.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 1/2002)
 Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der Unfallversicherung dem Arbeitsinspektionsarzt beim Zentralarbeitsinspektorat unverzüglich zu übersenden.
-(4) Die im § 8 Abs. 1 Z. 3 lit. h und i genannten Schulen, Lehranstalten und Universitäten haben jeden Unfall im Sinne des § 175 Abs. 4 oder 5 bzw. § 176 Abs. 1 Z 11 oder 12, durch den eine nach § 8 Abs. 1 Z. 3 lit. h oder i unfallversicherte Person getötet oder körperlich geschädigt worden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung auf einem von diesem aufzulegenden Vordruck in dreifacher Ausfertigung zu melden. Auf die gleiche Weise haben die meldepflichtigen Stellen die Berufskrankheit eines nach § 8 Abs. 1 Z. 3 lit. h und i in der Unfallversicherung Teilversicherten binnen fünf Tagen nach dem Beginn der Krankheit (§ 120 Z. 1) dem zuständigen Träger der Unfallversicherung zu melden.
+(4) Die im § 8 Abs. 1 Z 3 lit. h, i und l genannten Schulen, Lehranstalten, Universitäten und institutionellen Kinderbetreuungseinrichtungen haben jeden Unfall im Sinne des § 175 Abs. 4 oder 5 bzw. § 176 Abs. 1 Z 11 oder 12, durch den eine nach § 8 Abs. 1 Z 3 lit. h, i oder l unfallversicherte Person getötet oder körperlich geschädigt worden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung auf einem von diesem aufzulegenden Vordruck in dreifacher Ausfertigung zu melden. Auf die gleiche Weise haben die meldepflichtigen Stellen die Berufskrankheit eines nach § 8 Abs. 1 Z 3 lit. h, i und l in der Unfallversicherung Teilversicherten binnen fünf Tagen nach dem Beginn der Krankheit (§ 120 Z. 1) dem zuständigen Träger der Unfallversicherung zu melden.
 
 ## § 364
 <!-- {"label":"§ 364","id":"NOR40049809","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -9930,7 +9953,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (2) Der Bundesminister für Gesundheit überweist bis spätestens 31. Dezember 2010 an den Hauptverband als Vorauszahlung einen Betrag von 7 Millionen Euro für die Unterschiedsbeträge nach § 75a Abs. 1 und 2 der Monate September bis Dezember 2010. Die Endabrechnung erfolgt nach Vorliegen des endgültigen Gebarungsergebnisses, spätestens bis zum 31. Oktober 2011.
 
 ## § 652
-<!-- {"label":"§ 652","id":"NOR40121081","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 652","id":"NOR40123305","since":"2010-09-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 61/2010 (72. Novelle)**
 § 652. (1) Es treten in Kraft:
