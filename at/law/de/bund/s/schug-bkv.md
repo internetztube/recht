@@ -33,17 +33,19 @@ language_status: "official"
 § 3. Personenbezogene Bezeichnungen in diesem Bundesgesetz sowie in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen erfassen Männer und Frauen gleichermaßen, außer es ist ausdrücklich anderes angeordnet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12128695","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40119678","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Begriffsbestimmungen**
 § 4. Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - 1. unter einem Semester das Semester im Sinne des Schulzeitgesetzes 1985, BGBl. Nr. 77, sowie ein allenfalls von diesem abweichender Zeitraum, in dem Lehrgänge geführt werden,
 - 2. unter einem Halbjahr der einem Semester entsprechende Zeitraum,
 - 3. unter abschließender Prüfung die Reifeprüfung, die Reife- und Diplomprüfung, die Diplomprüfung und die Abschlußprüfung,
-- 4. unter Unterricht unter Einbeziehung von Formen des Fernunterrichtes das selbständige Erarbeiten von Lerninhalten durch die Studierenden in Individualphasen sowie das gemeinsame Erarbeiten von Lerninhalten im Klassenverband (Sozialphasen).
+- 4. unter Unterricht unter Einbeziehung von Formen des Fernunterrichtes das selbständige Erarbeiten von Lerninhalten durch die Studierenden in Individualphasen sowie das gemeinsame Erarbeiten von Lerninhalten in Sozialphasen,
+- 5. unter Modulen lehrplanmäßig in einem Semester vorgesehene Unterrichtsgegenstände.
+Sofern in anderen Rechtsvorschriften auf Klassen an Schulen für Berufstätige abgestellt wird, gilt für jedes Halbjahr die Zahl der Studierenden geteilt durch 23 als eine Klasse im Sinne dieser Bestimmungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40078433","since":"2006-09-01","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40119679","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **2. ABSCHNITT**
 **Aufnahme in die Schule**
@@ -53,28 +55,27 @@ language_status: "official"
 - 2. die Eignung für die betreffende Schulart besitzt, zu deren Feststellung im Zweifelsfalle ein Gutachten des Schularztes oder des Amtsarztes einzuholen ist, und
 - 3. nicht den Besuch einer gleichen Ausbildung gemäß § 32 Abs. 1 Z 1 und 3 bis 5 dieses Bundesgesetzes beendet hat.
 (2) Der im Schulorganisationsgesetz als Aufnahmsvoraussetzung vorgeschriebene erfolgreiche Abschluß der 8. Schulstufe bzw. die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht sind gegeben, wenn die Voraussetzungen für die Aufnahme in die 1. Stufe einer mittleren oder einer höheren Schule gemäß § 28 Abs. 3 bis 5 des Schulunterrichtsgesetzes gegeben sind.
-(3) Aufnahmsbewerber in ein weiterführendes Semester sind innerhalb einer vom Schulleiter nach Anhörung des Studierenden festzusetzenden Frist zu einer Einstufungsprüfung über den Lehrstoff der vorhergehenden Semester der betreffenden Ausbildung zuzulassen. Die Ablegung der Einstufungsprüfung kann insoweit entfallen, als der Studierende nachweist, daß er die Lerninhalte der betreffenden Semester erfüllt. Der Nachweis kann erfolgen:
-- 1. bei lehrplanmäßig abgeschlossenen Pflichtgegenständen durch die Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder eines Externistenprüfungszeugnisses und
-- 2. bei lehrplanmäßig nicht abgeschlossenen Pflichtgegenständen auch durch entsprechende Leistungen im Rahmen des Unterrichtes.
-Die Feststellung über den Entfall von Einstufungsprüfungen trifft der den Unterrichtsgegenstand unterrichtende Lehrer. § 23 Abs. 2 bis 9 findet sinngemäß Anwendung.
+(3) Aufnahmsbewerber in ein weiterführendes Semester sind innerhalb einer vom Schulleiter nach Anhörung des Studierenden festzusetzenden Frist zu einer Einstufungsprüfung über den Lehrstoff sämtlicher Module über Pflichtgegenstände der vorhergehenden Semester der betreffenden Ausbildung zuzulassen. Die Ablegung von Einstufungsprüfungen kann insoweit entfallen, als der Studierende nachweist, dass er die Lerninhalte der betreffenden Module erfüllt. Der Nachweis kann erfolgen:
+- 1. bei Modulen über lehrplanmäßig abgeschlossene Pflichtgegenstände durch die Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder eines Externistenprüfungszeugnisses und
+- 2. bei Modulen über lehrplanmäßig nicht abgeschlossene Pflichtgegenstände auch durch entsprechende Leistungen im Rahmen des Unterrichtes.
+Die Feststellung über den Entfall von Einstufungsprüfungen trifft der das betreffende Modul unterrichtende Lehrer. § 23 Abs. 2 bis 9 finden Anwendung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12126932","since":"1997-03-01"} -->
+<!-- {"label":"§ 6","id":"NOR40119680","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Aufnahme als außerordentlicher Studierender**
 § 6. (1) Als außerordentlicher Studierender ist aufzunehmen, wer
-- 1. die Voraussetzungen gemäß § 5 Abs. 1 nicht erfüllt und
-- 2. wichtige in seiner Person liegende Gründe, die die Aufnahme rechtfertigen, nachweisen kann.
-(2) Die Aufnahme als außerordentlicher Studierender ist nur dann zulässig, wenn alle als ordentliche Studierende in Betracht kommenden Aufnahmsbewerber aufgenommen worden sind.
-(3) Die Aufnahme kann für alle oder einzelne Unterrichtsgegenstände erfolgen. Zum Besuch einzelner Unterrichtsgegenstände dürfen außerordentliche Studierende nur dann aufgenommen werden, wenn dadurch keine Klassen- oder Gruppenteilung erforderlich ist.
-(4) Abs. 2 und Abs. 3 zweiter Satz gelten nicht für Privatschulen, für deren Personalaufwand der Bund keinen Beitrag leistet.
-(5) Studierende, die als ordentliche Studierende nicht zum Aufsteigen berechtigt sind, dürfen in ein höheres Semester der gleichen Ausbildung nicht als außerordentliche Studierende aufgenommen werden.
+- 1. die Aufnahme zum Besuch einzelner Module anstrebt oder
+- 2. die Voraussetzungen gemäß § 5 Abs. 1 nicht erfüllt und wichtige in seiner Person liegende Gründe, die die Aufnahme rechtfertigen, nachweisen kann.
+(2) Zum Besuch einzelner Module gemäß Abs. 1 Z 1 dürfen außerordentliche Studierende nur unter Beachtung der Bestimmungen des § 32 Abs. 1 Z 5 aufgenommen werden. Weiters dürfen dadurch keine zusätzlichen Raum-, Ausstattungs- und Personalaufwendungen verursacht werden.
+(3) Die Aufnahme als außerordentlicher Studierender gemäß Abs. 1 Z 2 ist nur dann zulässig, wenn alle als ordentliche Studierende in Betracht kommenden Aufnahmsbewerber aufgenommen worden sind.
+(4) Abs. 2 zweiter Satz und Abs. 3 gelten nicht für Privatschulen, für deren Personalaufwand der Bund keinen Beitrag leistet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12126933","since":"1997-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR40119681","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Aufnahmsverfahren**
-§ 7. (1) Für die Aufnahme hat der Schulleiter eine Frist zur Anmeldung festzulegen und für jedes Semester in geeigneter Weise bekanntzumachen. Eine Aufnahme von nach der Frist angemeldeten Studierenden ist zulässig, wenn dadurch keine Klassenteilung erforderlich ist.
+§ 7. (1) Für die Aufnahme hat der Schulleiter eine Frist zur Anmeldung festzulegen und für jedes Halbjahr in geeigneter Weise bekanntzumachen. Eine Aufnahme von nach der Frist angemeldeten Studierenden ist zulässig, wenn dadurch keine zusätzlichen Raum-, Ausstattungs- oder Personalaufwendungen verursacht werden.
 (2) Über die Aufnahme der angemeldeten Aufnahmsbewerber hat der Schulleiter zu entscheiden. Die Aufnahme ist durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzumachen. Der Schulgemeinschaftsausschuß hat für den Fall, daß nicht alle Aufnahmsbewerber aufgenommen werden können, für alle Studierende in gleicher Weise geltende Aufnahmekriterien festzulegen. Die Ablehnung der Aufnahme darf nur nach diesen Kriterien erfolgen und ist dem Aufnahmsbewerber schriftlich unter Angabe der Gründe mitzuteilen.
 (3) Abweichend von Abs. 1 erfolgt die Aufnahme in das Realgymnasium für Berufstätige an der Theresianischen Militärakademie durch Zuweisung eines Studienplatzes durch den Schulerhalter. Die Zuweisung ist nur dann rechtswirksam, wenn der Aufnahmsbewerber die gesetzlichen Aufnahmsvoraussetzungen erfüllt.
 (4) Die vorstehenden Absätze gelten nicht für Privatschulen. Die Aufnahme in eine Privatschule erfolgt durch einen Vertrag des bürgerlichen Rechts zwischen dem Studierenden und dem Privatschulerhalter. Wird jedoch ein Aufnahmsbewerber trotz Nichterfüllung der schulrechtlichen Aufnahmsvoraussetzungen aufgenommen, so ist der Aufnahmevertrag rechtsunwirksam.
@@ -88,10 +89,10 @@ Die Feststellung über den Entfall von Einstufungsprüfungen trifft der den Unte
 § 8. Die Prüfungstermine für gesetzlich vorgeschriebene Aufnahms- und Eignungsprüfungen sind vom Schulleiter festzusetzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12126935","since":"1997-03-01"} -->
+<!-- {"label":"§ 9","id":"NOR40119682","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Durchführung der Aufnahms- und Eignungsprüfungen**
-§ 9. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben und den lehrplanmäßigen Anforderungen der einzelnen Schularten (Schulformen, Fachrichtungen) die Prüfungsgebiete sowie die Prüfungsformen der Aufnahms- und Eignungsprüfungen sowie nähere Durchführungsbestimmungen festzulegen.
+§ 9. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und den lehrplanmäßigen Anforderungen der einzelnen Schularten (Schulformen, Fachrichtungen) die Prüfungsgebiete sowie die Prüfungsformen der Aufnahms- und Eignungsprüfungen sowie nähere Durchführungsbestimmungen festzulegen.
 (2) Zur Durchführung der Prüfung hat der Schulleiter die erforderliche Zahl von Lehrern als Prüfer zu bestellen.
 
 ## § 10
@@ -104,53 +105,53 @@ Die Feststellung über den Entfall von Einstufungsprüfungen trifft der den Unte
 (4) Die erfolgreiche Ablegung einer Aufnahms- und Eignungsprüfung berechtigt hinsichtlich der jeweiligen Ausbildung zur Aufnahme in alle Schulen derselben Schulart (Schulform, Fachrichtung).
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12126937","since":"1997-03-01"} -->
+<!-- {"label":"§ 11","id":"NOR40119683","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **4. ABSCHNITT**
 **Unterrichtsordnung**
-**Klassenbildung, Lehrfächerverteilung**
-§ 11. (1) Die Studierenden sind vom Schulleiter unter Beachtung der Vorschriften über die Schulorganisation in Klassen einzuteilen (Klassenbildung).
-(2) Der Schulleiter hat für jedes Semester die lehrplanmäßigen Wochenstunden der Unterrichtsgegenstände den einzelnen Lehrern unter Beachtung pädagogischer und didaktischer Grundsätze, unter Bedachtnahme auf die Vorschriften über die Lehrverpflichtung und über die Lehrbefähigung sowie unter Berücksichtigung allfälliger hiemit vereinbarer Wünsche von Lehrern zuzuweisen (Lehrfächerverteilung).
+**Modulbildung, Lehrfächerverteilung**
+§ 11. (1) Die Studierenden sind vom Schulleiter unter Bedachtnahme auf die Vorschriften der Schulorganisation sowie allfälliger vom Lehrplan abweichender individueller Modulwahlen der Studierenden (§ 12) in Module einzuteilen (Modulbildung).
+(2) Der Schulleiter hat für jedes Halbjahr die lehrplanmäßigen Wochenstunden der Module den einzelnen Lehrern unter Beachtung pädagogischer und didaktischer Grundsätze, unter Bedachtnahme auf die Vorschriften über die Lehrverpflichtung und über die Lehrbefähigung sowie unter Berücksichtigung allfälliger hiermit vereinbarer Wünsche von Lehrern zuzuweisen (Lehrfächerverteilung).
 (3) Die Lehrfächerverteilung ist der Schulbehörde erster Instanz zur Kenntnis zu bringen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12126938","since":"1997-03-01"} -->
+<!-- {"label":"§ 12","id":"NOR40119684","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
-**Stundenplan**
-§ 12. (1) Der Schulleiter hat einen Plan über die Aufteilung der in den jeweiligen Semestern lehrplanmäßig vorgesehenen Unterrichtsgegenstände auf die einzelnen Unterrichtsstunden (Stundenplan) zu erstellen und in geeigneter Weise kundzumachen.
-(2) Der Schulleiter hat, wenn dies aus didaktischen oder anderen wichtigen Gründen (zB bei Verhinderung des Lehrers) erforderlich ist, vorübergehende Änderungen des Stundenplanes (Stundentausch, Fachsupplierung, Entfall von Unterrichtsstunden) anzuordnen. Die Studierenden sind von jeder Änderung des Stundenplanes rechtzeitig in Kenntnis zu setzen.
+**Stundenplan, individuelle Modulwahl**
+§ 12. (1) Der Schulleiter hat einen Plan über die Aufteilung der in den jeweiligen Semestern lehrplanmäßig vorgesehenen Unterrichtsgegenstände auf die einzelnen Unterrichtsstunden zu erstellen und in geeigneter Weise kundzumachen (Stundenplan).
+(2) Die Studierenden sowie Aufnahmsbewerber können binnen einer vom Schulleiter festzulegenden Frist vom Lehrplan des betreffenden Semesters abweichende Module wählen, wenn diese im betreffenden Halbjahr geführt werden (individuelle Modulwahl). Der Schulleiter hat weiters festzulegen, ob oder welche Module der Ausbildung erfolgreich abgeschlossen sein müssen, um ein Modul unter Abweichung vom Lehrplan rechtsgültig wählen und besuchen zu können. Individuelle Modulwahlen sind bei der Modulbildung (§ 11) zu berücksichtigen.
+(3) Der Schulleiter hat, wenn dies aus didaktischen oder anderen wichtigen Gründen (zB bei Verhinderung des Lehrers) erforderlich ist, vorübergehende Änderungen des Stundenplanes (Stundentausch, Fachsupplierung, Entfall von Unterrichtsstunden) anzuordnen. Die Studierenden sind von jeder Änderung des Stundenplanes rechtzeitig in Kenntnis zu setzen.
+(4) Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie findet Abs. 2 nicht Anwendung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12126939","since":"1997-03-01"} -->
+<!-- {"label":"§ 13","id":"NOR40119685","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Pflichtgegenstände und verbindliche Übungen**
-§ 13. (1) Soweit alternative Pflichtgegenstände vorgesehen sind, haben die Studierenden zwischen diesen innerhalb einer vom Schulleiter einzuräumenden Frist zu wählen. Wenn die Wahl nicht innerhalb dieser Frist getroffen wird, hat der Schulleiter dem Studierenden nach Einräumung eines Anhörungsrechtes einen der alternativen Pflichtgegenstände zuzuweisen. Die Wahl bzw. die Zuweisung gilt für alle Semester, in denen der Pflichtgegenstand lehrplanmäßig geführt wird.
-(2) Bei späterem Wechsel eines alternativen Pflichtgegenstandes ist innerhalb einer vom Schulleiter festzusetzenden Frist eine Einstufungsprüfung über den Lehrstoff der vorhergehenden Semester des neu gewählten alternativen Pflichtgegenstandes abzulegen. § 5 Abs. 3 zweiter bis fünfter Satz findet Anwendung.
-(3) Wird ein vom Studierenden begonnener alternativer Pflichtgegenstand in einem weiterführenden Semester nicht geführt, so kann der Studierende
-- 1. einen gegebenenfalls geführten Freigegenstand besuchen oder
-- 2. Externistenprüfungen (§ 42) über die folgenden Semester ablegen.
-(4) Abs. 1 bis 3 gelten sinngemäß, wenn in einem Pflichtgegenstand Wahlmöglichkeiten bestehen (zB Lebende Fremdsprache, Instrumentalunterricht).
-(5) Der Schulleiter hat einen Studierenden auf seinen Antrag von der Teilnahme an einzelnen Pflichtgegenständen und verbindlichen Übungen zu befreien,
-- 1. wenn dieser aus gesundheitlichen Gründen daran nicht teilnehmen kann, oder
-- 2. wenn der Studierende
-  - a) durch Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule, Hochschule oder eines Externistenprüfungszeugnisses nachweist, daß er das Bildungsziel des betreffenden Pflichtgegenstandes erlangt hat bzw. einen der betreffenden verbindlichen Übung entsprechenden Unterrichtsgegenstand besucht hat,
-  - b) ein Kolloquium (§ 23) über den Lehrstoff des betreffenden Pflichtgegenstandes mit Erfolg ablegt oder
-  - c) an berufsbildenden mittleren oder höheren Schulen nach erfolgreicher Ablegung einer Lehrabschlußprüfung eine Befreiung vom praktischen Unterricht in jenen Werkstätten beantragt, deren Lehrstoff durch die Ausbildung im Lehrberuf nachgewiesen wird.
-Eine Befreiung gemäß Z 1 ist nur zulässig, wenn die Bildungsaufgaben einschließlich der mit dem Besuch verbundenen Berechtigungen grundsätzlich auch ohne den Besuch des betreffenden Pflichtgegenstandes oder der betreffenden verbindlichen Übung erreicht werden kann; wenn dies nicht der Fall ist, ist eine Befreiung nur mit der Auflage eines Kolloquiums im Sinne der Z 2 lit. b zulässig, sofern nach der Bildungsaufgabe des betreffenden Unterrichtsgegenstandes der Nachweis durch ein Kolloquium erfolgen kann.
+§ 13. (1) Soweit alternative Pflichtgegenstände vorgesehen sind, haben die Studierenden zwischen diesen innerhalb einer vom Schulleiter einzuräumenden Frist zu wählen. Wenn die Wahl nicht innerhalb dieser Frist getroffen wird, hat der Schulleiter dem Studierenden nach Einräumung eines Anhörungsrechtes einen der alternativen Pflichtgegenstände zuzuweisen. Die Wahl bzw. die Zuweisung gilt vorbehaltlich der nachstehenden Absätze für das gesamte Studium.
+(2) Bei späterem Wechsel eines alternativen Pflichtgegenstandes ist innerhalb einer vom Schulleiter festzusetzenden Frist eine Einstufungsprüfung über den Lehrstoff der vorhergehenden Semester des neu gewählten alternativen Pflichtgegenstandes abzulegen. § 23 Abs. 2 bis 9 finden Anwendung.
+(3) Wird ein vom Studierenden begonnener alternativer Pflichtgegenstand in einem späteren Halbjahr nicht geführt, so kann der Studierende
+- 1. einen gegebenenfalls angebotenen Freigegenstand besuchen oder
+- 2. Modulprüfungen (§ 23a) oder Externistenprüfungen (§ 42) ablegen.
+(4) Abs. 1 und 2 gelten sinngemäß, wenn in einem Pflichtgegenstand Wahlmöglichkeiten bestehen (zB Lebende Fremdsprache, Instrumentalunterricht).
+(5) Der Schulleiter hat einen Studierenden auf seinen Antrag von der Teilnahme an einzelnen Pflichtgegenständen und verbindlichen Übungen zu befreien, wenn dieser
+- 1. aus gesundheitlichen Gründen daran nicht teilnehmen kann, oder
+- 2. durch Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule, einer Hochschule oder Universität oder eines Externistenprüfungszeugnisses nachweist, dass er das Bildungsziel des betreffenden Pflichtgegenstandes erreicht hat bzw. einen der betreffenden verbindlichen Übung entsprechenden Unterrichtsgegenstand besucht hat, oder
+- 3. an berufsbildenden mittleren oder höheren Schulen nach erfolgreicher Ablegung einer Lehrabschlussprüfung eine Befreiung vom praktischen Unterricht in jenen Werkstätten beantragt, deren Lehrstoff durch die Ausbildung im Lehrberuf nachgewiesen wird.
+Eine Befreiung gemäß Z 1 ist nur zulässig, wenn die Bildungsziele einschließlich der mit dem Besuch verbundenen Berechtigungen grundsätzlich auch ohne den Besuch des betreffenden Pflichtgegenstandes oder der betreffenden verbindlichen Übung erreicht werden können; wenn dies nicht der Fall ist, ist eine Befreiung nur mit der Auflage eines Kolloquiums zulässig, sofern nach der Bildungsaufgabe des betreffenden Unterrichtsgegenstandes der Nachweis durch ein Kolloquium erfolgen kann.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12126940","since":"1997-03-01"} -->
+<!-- {"label":"§ 14","id":"NOR40119686","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Freigegenstände, unverbindliche Übungen und Förderunterricht**
-§ 14. (1) Die Studierenden können sich innerhalb einer vom Schulleiter festzusetzenden Frist zur Teilnahme an Freigegenständen und unverbindlichen Übungen anmelden. Die Anmeldung gilt nur für das betreffende Semester.
-(2) Sofern ein Förderunterricht vorgesehen ist, können sich Studierende nach Feststellung der Förderungsbedürftigkeit durch den den betreffenden Pflichtgegenstand unterrichtenden Lehrer oder zur Vorbereitung auf eine Einstufungsprüfung zur Teilnahme am Förderunterricht anmelden.
+§ 14. (1) Die Studierenden können sich innerhalb einer vom Schulleiter festzusetzenden Frist zur Teilnahme an Freigegenständen und unverbindlichen Übungen anmelden. Die Anmeldung gilt nur für das betreffende Halbjahr.
+(2) Sofern ein Förderunterricht vorgesehen ist, können sich Studierende nach Feststellung der Förderungsbedüftigkeit durch den das betreffende Modul unterrichtenden Lehrer zur Teilnahme am Förderunterricht anmelden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12126941","since":"1997-03-01"} -->
+<!-- {"label":"§ 15","id":"NOR40119687","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Schulveranstaltungen**
 § 15. (1) Schulveranstaltungen dienen der Ergänzung des lehrplanmäßigen Unterrichtes durch unmittelbaren und anschaulichen Kontakt zum beruflichen, wirtschaftlichen, gesellschaftlichen und kulturellen Leben, durch die Förderung der musischen Anlagen der Studierenden und durch die körperliche Ertüchtigung.
-(2) Für die Durchführung von Schulveranstaltungen stehen fünf Tage pro Semester, am Realgymnasium für Berufstätige an der Theresianischen Militärakademie jedoch zehn Tage pro Semester zur Verfügung, welche nach der Anzahl der Semester zusammengefaßt und während der gesamten Ausbildung beliebig konsumiert werden können.
+(2) Für die Durchführung von Schulveranstaltungen stehen fünf Tage pro Halbjahr, am Realgymnasium für Berufstätige an der Theresianischen Militärakademie jedoch zehn Tage pro Halbjahr zur Verfügung, welche nach der Anzahl der Halbjahre zusammengefasst und während der gesamten Ausbildung beliebig konsumiert werden können.
 (3) Die näheren Festlegungen (Art, Dauer, Durchführungsbestimmungen, Entscheidungskompetenzen) werden durch den Schulgemeinschaftsausschuß getroffen. Hiebei ist auf die Gewährleistung der Sicherheit der Studierenden und auf die Berufstätigkeit der Studierenden Bedacht zu nehmen.
 (4) An Schulveranstaltungen können auch andere geeignete Begleitpersonen, die nicht in einem Dienstverhältnis zum Bund stehen, teilnehmen.
 (5) Schulveranstaltungen dürfen nicht durchgeführt werden, wenn
@@ -161,14 +162,14 @@ Eine Befreiung gemäß Z 1 ist nur zulässig, wenn die Bildungsaufgaben einschli
 - 5. eine ausreichende finanzielle Bedeckung nicht gegeben ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12126942","since":"1997-03-01"} -->
+<!-- {"label":"§ 16","id":"NOR40119688","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Unterrichtsmittel**
 § 16. (1) Unterrichtsmittel sind im Hinblick auf den Lehrplan nach Material, Darstellung und sonstiger Ausstattung zweckmäßige und geeignete Hilfsmittel, die der Unterstützung oder der Bewältigung von Teilaufgaben des Unterrichtes und zur Sicherung des Unterrichtsertrages dienen.
-(2) Der Lehrer darf nur solche Unterrichtsmittel im Unterricht einsetzen, die nach dem Ergebnis seiner gewissenhaften Prüfung den Anforderungen nach Abs. 1 entsprechen oder vom Bundesminister für Unterricht und kulturelle Angelegenheiten als den Anforderungen des Abs. 1 entsprechend für den Unterrichtsgebrauch geeignet erklärt worden sind.
+(2) Der Lehrer darf nur solche Unterrichtsmittel im Unterricht einsetzen, die nach dem Ergebnis seiner gewissenhaften Prüfung den Anforderungen nach Abs. 1 entsprechen oder vom zuständigen Bundesminister als den Anforderungen des Abs. 1 entsprechend für den Unterrichtsgebrauch geeignet erklärt worden sind.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12126943","since":"1997-03-01"} -->
+<!-- {"label":"§ 17","id":"NOR40119689","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Unterrichtssprache**
 § 17. (1) Unterrichtssprache ist die deutsche Sprache.
@@ -179,11 +180,11 @@ Eine Befreiung gemäß Z 1 ist nur zulässig, wenn die Bildungsaufgaben einschli
 (3) Darüber hinaus kann die Schulbehörde erster Instanz auf Antrag des Schulleiters die Verwendung einer lebenden Fremdsprache als Unterrichtssprache in einer öffentlichen Schule anordnen, wenn dies
 - 1. wegen der Zahl von fremdsprachigen Personen, die sich in Österreich aufhalten, oder
 - 2. zur besseren Ausbildung in Fremdsprachen
-zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 des Schulorganisationsgesetzes nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen.
+zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 des Schulorganisationsgesetzes nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Module beziehen.
 (4) Abs. 3 findet auf Privatschulen mit der Maßgabe Anwendung, daß das Ansuchen vom Privatschulerhalter zu stellen ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12126944","since":"1997-03-01"} -->
+<!-- {"label":"§ 18","id":"NOR40119690","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **5. ABSCHNITT**
 **Unterrichtsarbeit und Studierendenbeurteilung**
@@ -197,13 +198,13 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 5. jeden Studierenden zu den seinen Anlagen entsprechenden besten Leistungen zu führen und
 - 6. den Ertrag des Unterrichts als Grundlage weiterer Bildung zu sichern und durch entsprechende Übungen zu festigen.
 (3) Zur Ergänzung der Unterrichtsarbeit sind den Studierenden Übungen zur Festigung des Lehrstoffes zu empfehlen, deren Erledigung im freien Ermessen der Studierenden liegt.
-(4) Sofern in den Lehrplänen die Einbeziehung von Formen des Fernunterrichtes vorgesehen ist, sind Lerninhalte festzulegen, die von den Studierenden auf der Grundlage der Unterrichtsarbeit (Sozialphase) sowie von zur Verfügung gestelltem Lernmaterial in der Individualphase selbständig zu erarbeiten sind. Die von den Studierenden in der Individualphase erarbeiteten Lerninhalte sind in die Sozialphase so einzubeziehen, daß alle Studierenden im Klassenverband daraus Nutzen ziehen können.
+(4) Sofern in den Lehrplänen die Einbeziehung von Formen des Fernunterrichtes vorgesehen ist, sind Lerninhalte festzulegen, die von den Studierenden auf der Grundlage der Unterrichtsarbeit (Sozialphase) sowie von zur Verfügung gestelltem Lernmaterial in der Individualphase selbständig zu erarbeiten sind. Die von den Studierenden in der Individualphase erarbeiteten Lerninhalte sind in die Sozialphase so einzubeziehen, daß alle Studierenden der Sozialphase daraus Nutzen ziehen können.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12126945","since":"1997-03-01"} -->
+<!-- {"label":"§ 19","id":"NOR40119691","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Leistungsfeststellung**
-§ 19. (1) Der Lehrer hat den Zeitpunkt, die Form, den Umfang und die Dauer von Leistungsfeststellungen nach den Anforderungen des Lehrplanes, den Erfordernissen des Unterrichtsgegenstandes sowie dem Stand des Unterrichtes festzulegen. Die Terminisierung von schriftlichen Leistungsfeststellungen hat durch die betreffenden Lehrer in koordinierter Weise zu erfolgen; die Terminisierung von lehrplanmäßig vorgesehenen Schularbeiten ist den Studierenden innerhalb der ersten drei Wochen eines Semesters bekanntzugeben.
+§ 19. (1) Der Lehrer hat den Zeitpunkt, die Form, den Umfang und die Dauer von Leistungsfeststellungen nach den Anforderungen des Lehrplanes, den Erfordernissen des Unterrichtsgegenstandes sowie dem Stand des Unterrichtes festzulegen. Die Terminisierung von schriftlichen Leistungsfeststellungen hat durch die betreffenden Lehrer in koordinierter Weise zu erfolgen; die Terminisierung von lehrplanmäßig vorgesehenen Schularbeiten ist den Studierenden innerhalb der ersten drei Wochen eines Halbjahres bekanntzugeben.
 (2) Eine Leistungsfeststellung ist insoweit nicht durchzuführen, als feststeht, daß der Studierende wegen einer körperlichen Behinderung eine entsprechende Leistung nicht erbringen kann oder durch die Leistungsfeststellung gesundheitlich gefährdet ist.
 
 ## § 20
@@ -227,103 +228,99 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (6) Studierende, die aus gesundheitlichen Gründen eine Leistung nicht erbringen können, sind unter Bedachtnahme auf diese Beeinträchtigung zu beurteilen, soweit die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12126947","since":"1997-03-01"} -->
+<!-- {"label":"§ 21","id":"NOR40119692","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
-**Leistungsbeurteilung für ein Semester**
-§ 21. (1) Die Beurteilung der Leistungen eines Studierenden in einem Unterrichtsgegenstand für ein ganzes Semester erfolgt durch den Lehrer des betreffenden Unterrichtsgegenstandes unter Zugrundelegung aller in dem betreffenden Semester erbrachten Leistungen.
-(2) Wenn der Lehrer eine sichere Leistungsbeurteilung nicht treffen kann, so hat er spätestens innerhalb der letzten zwei Wochen des Semesters eine Leistungsfeststellung (§ 19) anzuordnen. Tritt der Studierende zu dieser Leistungsfeststellung nicht an, so ist er in diesem Unterrichtsgegenstand für das betreffende Semester nicht zu beurteilen.
-(3) Auf Wunsch des Studierenden ist einmal im Semester eine Leistungsfeststellung (§ 19) durchzuführen. Das Ansuchen ist so zeitgerecht zu stellen, daß die Durchführung der Prüfung möglich ist.
+**Modulbeurteilung**
+§ 21. (1) Die Beurteilung der Leistungen eines Studierenden in einem Modul erfolgt durch den Lehrer des betreffenden Moduls unter Zugrundelegung aller im betreffenden Modul erbrachten Leistungen.
+(2) Wenn der Lehrer eine sichere Leistungsbeurteilung nicht treffen kann, so hat er spätestens innerhalb der letzten zwei Wochen des Halbjahres eine Leistungsfeststellung (§ 19) anzuordnen. Tritt der Studierende zu dieser Leistungsfeststellung nicht an, so ist er in diesem Modul nicht zu beurteilen.
+(3) Auf Wunsch des Studierenden ist in jedem Modul eine Leistungsfeststellung (§ 19) durchzuführen. Das Ansuchen ist so zeitgerecht zu stellen, dass die Durchführung der Prüfung möglich ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12126948","since":"1997-03-01"} -->
+<!-- {"label":"§ 22","id":"NOR40119693","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Information der Studierenden**
-§ 22. (1) Die Beurteilungen einzelner Leistungen sind dem Studierenden unverzüglich nach Auswertung einer Leistungsfeststellung durch den Lehrer des betreffenden Unterrichtsgegenstandes bekanntzugeben.
+§ 22. (1) Die Beurteilungen einzelner Leistungen sind dem Studierenden unverzüglich nach Auswertung einer Leistungsfeststellung durch den Lehrer des betreffenden Moduls bekanntzugeben.
 (2) Der Lehrer hat jeden Studierenden auf sein Verlangen über dessen Leistungsstand zu informieren.
-(3) Wenn die Leistungen des Studierenden auf Grund der bisher erbrachten Leistungen in einem Pflichtgegenstand nicht oder mit „Nicht genügend“ zu beurteilen wären, ist ihm dies unverzüglich mitzuteilen und vom Klassenvorstand, vom unterrichtenden Lehrer oder vom Studienkoordinator Gelegenheit zu einem beratenden Gespräch zu geben. Dabei sind insbesondere leistungsfördernde Maßnahmen zur Vermeidung dieser negativen Beurteilung zu beraten.
+(3) Wenn die Leistungen des Studierenden auf Grund der bisher erbrachten Leistungen in einem Modul nicht oder mit „Nicht genügend“ zu beurteilen wären, ist ihm dies unverzüglich mitzuteilen und vom unterrichtenden Lehrer oder vom Studienkoordinator Gelegenheit zu einem beratenden Gespräch zu geben. Dabei sind insbesondere leistungsfördernde Maßnahmen zur Vermeidung dieser negativen Beurteilung zu beraten.
 (4) Die Verständigungen gemäß Abs. 1 bis 3 haben ausschließlich Informationscharakter.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12126949","since":"1997-03-01"} -->
+<!-- {"label":"§ 23","id":"NOR40119694","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Kolloquien**
-§ 23. (1) Jeder Studierende, der in einem oder in mehreren Pflichtgegenständen für das Semester nicht oder mit „Nicht genügend“ beurteilt wurde, ist berechtigt, in diesen Pflichtgegenständen außerhalb des lehrplanmäßigen Unterrichtes ein Kolloquium abzulegen.
-(2) Prüfer ist der den Unterrichtsgegenstand zuletzt unterrichtende Lehrer oder im Verhinderungsfall ein vom Schulleiter (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellender fachkundiger Lehrer.
+§ 23. (1) Jeder Studierende, der in einem oder in mehreren Modulen nicht oder mit „Nicht genügend“ beurteilt wurde, ist berechtigt, in diesen Pflichtgegenständen außerhalb des lehrplanmäßigen Unterrichtes ein Kolloquium abzulegen.
+(2) Prüfer ist der das Modul zuletzt unterrichtende Lehrer oder im Verhinderungsfall ein vom Schulleiter (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellender fachkundiger Lehrer.
 (3) Die Prüfungstermine für Kolloquien sind auf Antrag des Studierenden vom Prüfer anzuberaumen. Einem Terminwunsch ist nach Möglichkeit zu entsprechen.
-(4) Die Aufgabenstellungen sowie die Prüfungsformen in den einzelnen Prüfungsgebieten sind durch den Prüfer (die Prüfer) festzusetzen, wobei die Form der schriftlichen Prüfung neben der mündlichen Prüfung nur in Unterrichtsgegenständen zulässig ist, hinsichtlich derer im Lehrplan Schularbeiten vorgesehen sind.
+(4) Die Aufgabenstellungen sowie die Prüfungsformen sind durch den Prüfer (die Prüfer) festzusetzen, wobei die Form der schriftlichen Prüfung neben der mündlichen Prüfung nur im Fall lehrplanmäßig vorgesehener Schularbeiten zulässig ist.
 (5) Das Kolloquium hat den Lehrstoff des betreffenden Unterrichtsgegenstandes für den Zeitraum, auf den sich das Kolloquium bezieht, zu umfassen.
-(6) Die Beurteilung der Leistungen des Studierenden beim Kolloquium erfolgt durch den Prüfer und ist als Leistungsbeurteilung für das ganze (die jeweiligen) Semester festzusetzen. § 20 Abs. 3 bis 6 findet Anwendung.
-(7) Eine einmalige Wiederholung eines negativ beurteilten Kolloquiums ist zulässig. Die vorstehenden Absätze finden Anwendung.
-(8) Jedem Studierenden ist die Teilnahme an Kolloquien als Zuhörer möglich. Der Prüfer (Abs. 3) hat Zuhörer von der weiteren Teilnahme auszuschließen, wenn durch diese eine Störung im Ablauf des Kolloquiums eintritt.
+(6) Die Beurteilung der Leistungen des Studierenden beim Kolloquium erfolgt durch den Prüfer und ist als Leistungsbeurteilung für das Modul bzw. für die Module festzusetzen. § 20 Abs. 3 bis 6 findet Anwendung.
+(7) Wegen vorgetäuschter Leistungen nicht beurteilte oder mit „Nicht genügend“ beurteilte Kolloquien dürfen höchstens zwei Mal wiederholt werden. Die vorstehenden Absätze finden Anwendung.
+(8) Jedem Studierenden ist die Teilnahme an Kolloquien als Zuhörer möglich. Der Prüfer (Abs. 2) hat Zuhörer von der weiteren Teilnahme auszuschließen, wenn durch diese eine Störung im Ablauf des Kolloquiums eintritt.
 (9) Der Prüfer hat Aufzeichnungen zu führen über die beim Kolloquium gestellten Fragen, die erteilten Beurteilungen sowie allfällige besondere Vorkommnisse, die zu einer negativen Beurteilung führen.
 
-## § 24
-<!-- {"label":"§ 24","id":"NOR12126950","since":"1997-03-01"} -->
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40119721","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
-**Semesterzeugnis, Abschlußzeugnis**
-§ 24. (1) Am Ende eines erfolgreich abgeschlossenen Semesters ist dem Studierenden ein Zeugnis über das betreffende Semester (Semesterzeugnis) auszustellen. Wurde das Semester nicht erfolgreich abgeschlossen, ist dem Studierenden auf seinen Antrag ein Semesterzeugnis auszustellen.
-(2) Wurde ein Semester nach Ablegung von Kolloquien oder nach Wiederholung des Semesters oder von Pflichtgegenständen erfolgreich abgeschlossen, ist ein Semesterzeugnis auszustellen, das die Beurteilung der Leistungen beim Kolloquium bzw. - im Falle der Wiederholung - die jeweils bessere Beurteilung der Pflichtgegenstände enthält.
-(3) Das Semesterzeugnis hat insbesondere zu enthalten:
+**Modulprüfungen**
+§ 23a. Über einzelne Module kann auf Antrag des Studierenden auch ohne Besuch des Moduls bis zum Ende des Halbjahres, welches von seiner Zahl dem vorletzten Semester der Ausbildung entspricht, eine Modulprüfung abgelegt werden. Prüfer ist ein vom Schulleiter (bei Abteilungsgliederung an berufsbildenden Schulen vom Abteilungsvorstand) zu bestellender fachkundiger Lehrer. § 23 Abs. 3 bis 6, 8 und 9 finden Anwendung. Eine Wiederholung von Modulprüfungen ist nicht zulässig.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40119695","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+
+**Zeugnisse**
+§ 24. (1) Dem Studierenden ist am Ende jedes Halbjahres ein Zeugnis über alle in diesem Halbjahr absolvierten Module und auf seinen Antrag ein Zeugnis über sämtliche zu einem bestimmten Zeitpunkt erfolgreich oder nicht erfolgreich abgeschlossene Module auszustellen.
+(2) Jedes Zeugnis hat insbesondere zu enthalten:
 - 1. die Bezeichnung der Schule,
 - 2. die Personalien des Studierenden,
 - 3. die Bezeichnung des Lehrplanes, nach dem unterrichtet wurde,
-- 4. das besuchte Semester,
-- 5. die Unterrichtsgegenstände des betreffenden Semesters,
-- 6. bei Pflichtgegenständen und Freigegenständen die Beurteilung der darin erbrachten Leistungen (§ 21),
-- 7. einen Teilnahmevermerk bei verbindlichen und unverbindlichen Übungen,
-- 8. einen Vermerk über eine allfällige Befreiung von der Teilnahme an Pflichtgegenständen und verbindlichen Übungen,
-- 9. einen Vermerk über eine allfällige Ablegung einer vorgezogenen Teilprüfung (§ 35 Abs. 4) und über die Beurteilung der/des Prüfungsgebiete/s,
-- 10. einen Vermerk über die Berechtigung oder die Nichtberechtigung zum Aufsteigen in das nächsthöhere Semester und
-- 11. Ort und Datum der Ausstellung, Unterschrift des Schulleiters (bei Abteilungsgliederung des Abteilungsvorstandes) und des Klassenvorstandes, Rundsiegel der Schule.
-(4) Im Zeitpunkt des erfolgreichen Abschlusses des letzten Semesters (§ 27) ist ein Abschlußzeugnis auszustellen, wenn nicht gemäß § 39 Abs. 1 ein Zeugnis über eine abschließende Prüfung ausgestellt wird. In das Abschlußzeugnis können Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen) aufgenommen werden.
-(5) Für die Zeugnisformulare für Semester- und Abschlußzeugnisse sind die für öffentliche Schulen vorgesehenen Unterdruckpapiere zu verwenden.
+- 4. die Module (Unterrichtsgegenstand, Semester, Wochenstunden),
+- 5. die Modulbeurteilungen,
+- 6. Teilnahmevermerke bei verbindlichen und unverbindlichen Übungen,
+- 7. Vermerke über eine allfällige Befreiung von der Teilnahme an Pflichtgegenständen und verbindlichen Übungen,
+- 8. einen Vermerk über eine allfällige Ablegung einer vorgezogenen Teilprüfung (§ 35 Abs. 4) und über die Beurteilung im Prüfungsgebiet bzw. in den Prüfungsgebieten,
+- 9. Ort und Datum der Ausstellung, Unterschrift des Schulleiters (bei Abteilungsgliederung des Abteilungsvorstandes), Rundsiegel der Schule.
+(3) Im Zeitpunkt des erfolgreichen Abschlusses aller Module über die lehrplanmäßigen Pflichtgegenstände und der Teilnahme an verbindlichen Übungen ist ein Abschlusszeugnis auszustellen, wenn nicht gemäß § 39 Abs. 1 ein Zeugnis über eine abschließende Prüfung ausgestellt wird. In das Abschlusszeugnis können Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen) aufgenommen werden.
+(4) Für die Formulare von Zeugnissen sind die für öffentliche Schulen vorgesehenen Unterdruckpapiere zu verwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12128696","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 25","id":"NOR40119696","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Schulbesuchsbestätigung**
-§ 25. (1) Wenn ein Studierender vor Ablauf eines Semesters aus einer Schule ausscheidet, ist auf seinen Antrag eine Schulbesuchsbestätigung auszustellen.
-(2) Die Schulbesuchsbestätigung hat einen Hinweis auf das vorzeitige Ausscheiden aus der Schule zu enthalten. Die Leistungsbeurteilung (§ 20) bezieht sich auf die vom Studierenden bis zum Ausscheiden aus der Schule erbrachten Leistungen.
-(3) § 24 Abs. 3 und 5 findet Anwendung.
+§ 25. (1) Auf Antrag eines Studierenden ist ihm der Besuch der Schule zu bestätigen (Schulbesuchsbestätigung).
+(2) Im Falle des Ausscheidens aus der Schule hat die Schulbesuchsbestätigung einen Hinweis auf das Ausscheiden aus der Schule zu enthalten.
+(3) § 24 Abs. 2 Z 1 bis 3 und 9 sowie Abs. 4 finden Anwendung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12128697","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 26","id":"NOR40119697","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **6. ABSCHNITT**
-**Aufsteigen, Wiederholen**
+**Aufsteigen, Erfolgreicher Abschluss, Wiederholen, Anrechnungen**
 **Aufsteigen**
-§ 26. (1) Ein Studierender ist zum Aufsteigen in das nächste Semester berechtigt. Dies gilt nicht, wenn er
+§ 26. (1) Ein Studierender ist zum Aufsteigen in das nächste Semester berechtigt. Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie ist ein Studierender nicht zum Aufsteigen berechtigt, wenn er
 - 1. über Pflichtgegenstände, in denen er im unmittelbar vorangegangenen Semester nicht oder mit „Nicht genügend“ beurteilt worden ist, keinen positiven Abschluss eines Kolloquiums nachweisen kann und
 - 2. an allgemein bildenden höheren Schulen für Berufstätige außerdem in mehr als drei Pflichtgegenständen nicht oder mit „Nicht genügend“ beurteilt wurde.
 (2) Über die Nichtberechtigung zum Aufsteigen hat der Schulleiter schriftlich zu entscheiden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40067441","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 27","id":"NOR40119698","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
-**Erfolgreicher Abschluß des letzten Semesters**
-§ 27. (1) Das letzte Semester einer Ausbildung ist erfolgreich abgeschlossen, wenn die Leistungen des Studierenden in allen Pflichtgegenständen der gesamten Ausbildung positiv beurteilt worden sind.
-(2) Wenn ein Studierender an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Kindergartenpädagogik oder für Sozialpädagogik in Kindergarten-, Hort- oder Heimpraxis oder Leibeserziehung oder Bewegungserziehung; Bewegung und Sport mehr als das Vierfache der wöchentlichen Stundenzahl eines Pflichtgegenstandes in einem Semester ohne eigenes Verschulden versäumt, ist ihm Gelegenheit zu geben, die in diesem Pflichtgegenstand geforderten Kenntnisse und Fertigkeiten durch ein Kolloquium nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Bei Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen des Kolloquiums ist der Studierende in diesem Pflichtgegenstand für das betreffende Semester nicht zu beurteilen.
-(3) Über den nicht erfolgreichen Abschluß des letzten Semesters hat der Schulleiter schriftlich zu entscheiden, sofern der Studierende nicht gemäß § 36 Abs. 1 zur abschließenden Prüfung zugelassen wird.
+**Erfolgreicher Abschluss**
+§ 27. (1) Eine Ausbildung, die nicht mit einer abschließenden Prüfung beendet wird, ist erfolgreich abgeschlossen, wenn jedes Modul (vorbehaltlich einer allfälligen Befreiung gemäß § 13 Abs. 4 oder einer Anrechnung gemäß § 30) positiv beurteilt wurde. Alle übrigen Ausbildungen sind mit dem erfolgreichen Abschluss der abschließenden Prüfung erfolgreich abgeschlossen.
+(2) Wenn ein Studierender an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Kindergartenpädagogik oder für Sozialpädagogik in Kindergarten-, Hort- oder Heimpraxis oder Leibeserziehung oder Bewegungserziehung; Bewegung und Sport mehr als das Vierfache der wöchentlichen Stundenzahl eines Moduls ohne eigenes Verschulden versäumt, ist ihm Gelegenheit zu geben, die in diesem Modul geforderten Kenntnisse und Fertigkeiten durch ein Kolloquium nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Bei Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen des Kolloquiums ist der Studierende in diesem Modul nicht zu beurteilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12126954","since":"1997-03-01"} -->
+<!-- {"label":"§ 28","id":"NOR40119699","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
-**Wiederholen von Semestern und von Pflichtgegenständen**
-§ 28. (1) Ein Studierender, der in einem Pflichtgegenstand für das Semester nicht oder mit „Nicht genügend“ beurteilt wurde, ist zum höchstens zweimaligen Wiederholen des betreffenden Semesters oder des nicht oder mit „Nicht genügend“ beurteilten Pflichtgegenstandes berechtigt. Eine dritte Wiederholung kann auf Ansuchen des Studierenden vom Schulleiter bei Vorliegen wichtiger Gründe bewilligt werden.
-(2) Wenn das betreffende Semester im folgenden Halbjahr nicht geführt wird, dann ist der Studierende berechtigt, das unmittelbar vorangegangene Semester freiwillig zu wiederholen, sofern dadurch eine Klassen- oder Gruppenteilung nicht erforderlich wird.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12126955","since":"1997-03-01"} -->
-
-**Überspringen eines Semesters**
-§ 29. (1) Ein Studierender ist auf sein Ansuchen in das übernächste Semester aufzunehmen, wenn er auf Grund seiner außergewöhnlichen Leistungen die Voraussetzungen zur erfolgreichen Teilnahme am Unterricht im übernächsten Semester aufweist. Pflichtgegenstände, die in dem zu überspringenden Semester abgeschlossen werden, gelten als nicht beurteilt; § 26 Abs. 1 Z 1 findet Anwendung.
-(2) Über das Ansuchen des Studierenden entscheidet eine aus den Lehrern der Klasse bestehende Lehrerkonferenz. Dem Studierenden ist im Rahmen der Beratung über seinen Antrag durch die Lehrerkonferenz Gelegenheit zur Stellungnahme zu geben.
+**Wiederholen**
+§ 28. (1) Ein nicht erfolgreich abgeschlossenes Modul darf auf Antrag höchstens ein Mal in einem weiteren Halbjahr besucht werden. Werden die Leistungen in diesem Modul nach dessen Wiederholung nicht oder mit „Nicht genügend“ beurteilt, so entfällt die zweite Wiederholungsmöglichkeit eines allenfalls negativ beurteilten Kolloquiums.
+(2) In besonders berücksichtigungswürdigen Fällen kann der Schulleiter eine weitere Wiederholung eines gemäß Abs. 1 besuchten und nicht erfolgreich abgeschlossenen Moduls bewilligen. Werden die Leistungen in diesem Modul abermals nicht oder mit „Nicht genügend“ beurteilt, so entfallen sämtliche Wiederholungsmöglichkeiten eines allenfalls negativ beurteilten Kolloquiums.
+(3) Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie ist ein Studierender, der in einem Modul nicht oder mit „Nicht genügend” beurteilt wurde, ist zum höchstens zweimaligen Wiederholen des betreffenden Semesters oder des nicht oder mit „Nicht genügend” beurteilten Moduls berechtigt. Eine dritte Wiederholung kann auf Ansuchen des Studierenden vom Schulleiter bei Vorliegen wichtiger Gründe bewilligt werden. Wenn das betreffende Modul im folgenden Halbjahr nicht geführt wird, dann ist der Studierende berechtigt, das unmittelbar vorangegangene Semester freiwillig zu wiederholen, sofern dadurch zusätzliche Raum-, Ausstattungs- und Personalressourcen nicht erforderlich werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12126956","since":"1997-03-01"} -->
+<!-- {"label":"§ 30","id":"NOR40119700","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
-**Übertritt in eine andere Schulart (Schulform, Fachrichtung, Ausbildung)**
-§ 30. Für den Übertritt in ein höheres Semester einer anderen Schulart (Schulform, Fachrichtung, Ausbildung) ist neben der Erfüllung der gesetzlichen Voraussetzungen der Nachweis des erfolgreichen Abschlusses aller Pflichtgegenstände der vorangegangenen Semester der angestrebten Ausbildung erforderlich. § 5 Abs. 3 findet Anwendung.
+**Anrechnungen beim Übertritt in eine andere Schulart (Schulform, Fachrichtung, Ausbildung)**
+§ 30. Der Schulleiter hat einen Studierenden auf seinen Antrag von der Teilnahme an einzelnen Modulen zu befreien, wenn dieser durch Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule, einer Hochschule oder Universität oder eines Externistenprüfungszeugnisses nachweist, dass er das Bildungsziel des betreffenden Moduls erlangt hat.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12126957","since":"1997-03-01"} -->
@@ -334,16 +331,18 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 § 31. Die Höchstdauer des Schulbesuches beträgt das Zweifache der vorgesehenen Ausbildungsdauer.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12126958","since":"1997-03-01"} -->
+<!-- {"label":"§ 32","id":"NOR40119701","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Beendigung des Schulbesuches**
 § 32. (1) Die Eigenschaft als Studierender einer Ausbildung endet:
-- 1. mit erfolgreichem Abschluß des lehrplanmäßig vorgesehenen letzten Semesters (§ 27) der betreffenden Ausbildung,
+- 1. mit erfolgreichem Abschluss (§ 27) der betreffenden Ausbildung,
 - 2. mit dem Zeitpunkt einer schriftlich gegenüber der Schulleitung erklärten Abmeldung vom Schulbesuch,
-- 3. mit dem Zeitpunkt, in dem feststeht, daß ein Studierender im Falle des Weiterbesuches die gemäß § 31 zulässige Höchstdauer des Schulbesuches überschreitet,
-- 4. bei ungerechtfertigtem Fernbleiben vom Unterricht gemäß § 45 Abs. 1 Z 1 sowie dem ungenützten Ablauf der zweiwöchigen Frist seit der Zustellung einer schriftlichen Aufforderung zur Rechtfertigung gemäß § 45 Abs. 1 Z 2 oder
-- 5. mit dem Eintritt der Rechtskraft eines Ausschlusses (§ 46 Abs. 1).
-(2) Der Zeitpunkt der Beendigung des Schulbesuches ist auf dem Semesterzeugnis (§ 24) bzw. auf der Schulbesuchsbestätigung (§ 25) ersichtlich zu machen.
+- 3. mit dem Zeitpunkt, in dem feststeht, dass ein Studierender im Falle des Weiterbesuches die gemäß § 31 zulässige Höchstdauer des Schulbesuches überschreitet,
+- 4. mit dem Ende eines Halbjahres, wenn nicht in diesem und in dem vorangegangenen Halbjahr Module im Mindestausmaß von 10 Wochenstunden erfolgreich abgeschlossen wurden, sofern dies nicht auf rücksichtswürdige Gründe zurückzuführen ist,
+- 5. mit dem Zeitpunkt, in dem die Leistungen des Studierenden bei der letztmöglichen Ablegung oder Wiederholung eines Kolloquiums nicht oder mit „Nicht genügend“ beurteilt wurden,
+- 6. bei Fernbleiben vom Unterricht mit dem ungenützten Ablauf der zweiwöchigen Frist seit der Zustellung der schriftlichen Aufforderung gemäß § 45, sofern diese nicht aus rücksichtswürdigen Gründen unterblieben ist oder
+- 7. mit dem Eintritt der Rechtskraft eines Ausschlusses (§ 46 Abs. 1).
+(2) Der Zeitpunkt der Beendigung des Schulbesuches ist dem Studierenden mittels schriftlicher Entscheidung nachweislich mitzuteilen und auf dem Zeugnis (§ 24) bzw. auf der Schulbesuchsbestätigung (§ 25) ersichtlich zu machen.
 (3) Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie endet die Eigenschaft als Studierender bei Entzug des Studienplatzes durch den Schulerhalter.
 (4) Auf Privatschulen finden die vorstehenden Absätze mit der Maßgabe Anwendung, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
@@ -364,39 +363,39 @@ Die Klausurprüfung oder einzelne Klausurarbeiten können auch in Form einer vom
 (4) Der zuständige Bundesminister hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplan sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung die Prüfungsform gemäß Abs. 1 bis 3 festzulegen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12128700","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 34","id":"NOR40119702","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Prüfungskommission**
 § 34. (1) Vorsitzender der Prüfungskommission der Hauptprüfung der abschließenden Prüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) sowie der Vorprüfung in Form einer Fachbereichsarbeit ist der nach der Geschäftsverteilung des Amtes des Landesschulrates zuständige Landesschulinspektor oder ein anderer von der Schulbehörde erster Instanz zu bestellender Experte der betreffenden Schulart (zB Schulleiter, Abteilungsvorstand). Im Falle der Verhinderung des Vorsitzenden erfolgt die Vorsitzführung durch den Schulleiter oder einen von diesem zu bestellenden Vertreter. Vorsitzender der Prüfungskommission der Vorprüfung (ausgenommen die Vorprüfung in Form einer Fachbereichsarbeit) ist der Schulleiter oder ein von ihm zu bestellender Vertreter.
 (2) Neben dem Vorsitzenden sind Mitglieder der jeweiligen Prüfungskommission:
 - 1. der Schulleiter oder der zuständige Abteilungsvorstand, sofern der Schulleiter nicht gemäß Abs. 1 Vorsitzender ist, bei der Hauptprüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) und
-- 2. jene Lehrer, die einen Unterrichtsgegenstand in der betreffenden Klasse unterrichtet haben, der ein Prüfungsgebiet der Vorprüfung (Mitglieder der Prüfungskommission der Vorprüfung), der vorgezogenen Teilprüfung (Mitglieder der Prüfungskommission der vorgezogenen Teilprüfung) bzw. der Hauptprüfung (Mitglieder der Prüfungskommission der Hauptprüfung) des betreffenden Prüfungskandidaten bildet (Prüfer).
+- 2. jene Lehrer, die den betreffenden Unterrichtsgegenstand unterrichtet haben, der ein Prüfungsgebiet der Vorprüfung (Mitglieder der Prüfungskommission der Vorprüfung), der vorgezogenen Teilprüfung (Mitglieder der Prüfungskommission der vorgezogenen Teilprüfung) bzw. der Hauptprüfung (Mitglieder der Prüfungskommission der Hauptprüfung) des betreffenden Prüfungskandidaten bildet (Prüfer).
 Setzt sich ein Prüfungsgebiet aus mehreren Unterrichtsgegenständen zusammen oder wurde ein Unterrichtsgegenstand von mehreren Lehrern unterrichtet, so hat der Schulleiter einen, wenn es die fachlichen Anforderungen erfordern, jedoch höchstens zwei der unterrichtenden Lehrer als Prüfer zu bestellen; im Prüfungsgebiet „Projekt“ an berufsbildenden höheren Schulen oder bei der Durchführung der Prüfung in Form einer Diplom- oder Abschlussarbeit können auch mehr als zwei der unterrichtenden Lehrer zu Prüfern bestellt werden.
 (3) Wenn ein Prüfer (Abs. 2) verhindert ist, hat der Schulleiter einen Vertreter zu bestellen.
 (4) Für einen Beschluss der Prüfungskommission ist - sofern im § 38 nicht anderes angeordnet wird - die Anwesenheit des Vorsitzenden und von zumindest zwei Dritteln der übrigen Mitglieder sowie die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Der Vorsitzende stimmt nicht mit, entscheidet jedoch im Falle der Stimmengleichheit.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12128701","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 35","id":"NOR40119703","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Prüfungstermine**
 § 35. (1) Die Prüfungstermine der Vorprüfungen sind nach den Aufgaben und dem Lehrplan der betreffenden Schulart durch Verordnung des zuständigen Bundesministers festzulegen.
 (2) Hauptprüfungen haben stattzufinden:
-- 1. für das erstmalige Antreten innerhalb der letzten acht Wochen des letzten Semesters (Haupttermin),
+- 1. für das erstmalige Antreten innerhalb der letzten acht Wochen eines Halbjahres (Haupttermin),
 - 2. im Übrigen innerhalb der ersten sechs Wochen des Schuljahres und innerhalb der letzten acht Wochen eines Halbjahres.
 Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer Ferialpraxis erforderlich ist, kann der zuständige Bundesminister durch Verordnung von Z 1 und 2 abweichende Termine für die Hauptprüfung festlegen. Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung haben mindestens drei Wochen zu liegen.
-(3) Der Schulleiter hat - gegebenenfalls nach Herstellung des Einvernehmens mit dem Vorsitzenden - unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse die konkreten Prüfungstermine für die Vor- und die Hauptprüfung festzulegen.
-(4) Unter Bedachtnahme auf den Lehrplan können einzelne Teilprüfungen der Klausurprüfung bzw. der mündlichen Prüfung auf Antrag des Studierenden vor dem Haupttermin (Abs. 2 Z 1) abgelegt werden (vorgezogene Teilprüfungen), wenn die entsprechenden Pflichtgegenstände positiv abgeschlossen wurden. Prüfungstermin ist der Termin gemäß Abs. 2 am Ende desjenigen Semesters, in dem der Pflichtgegenstand abgeschlossen wurde. § 40 findet sinngemäß Anwendung.
+(3) Der Schulleiter hat – gegebenenfalls nach Herstellung des Einvernehmens mit dem Vorsitzenden – unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse die konkreten Prüfungstermine für die Vor- und die Hauptprüfung festzulegen.
+(4) Unter Bedachtnahme auf den Lehrplan können einzelne Teilprüfungen der Klausurprüfung bzw. der mündlichen Prüfung auf Antrag des Studierenden vor dem Haupttermin (Abs. 2 Z 1) abgelegt werden (vorgezogene Teilprüfungen), wenn die entsprechenden Pflichtgegenstände positiv abgeschlossen wurden. Prüfungstermin ist der Termin gemäß Abs. 2 am Ende desjenigen Halbjahres, in dem der Pflichtgegenstand abgeschlossen wurde. § 40 findet sinngemäß Anwendung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12128702","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 36","id":"NOR40119704","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Zulassung zur Prüfung**
-§ 36. (1) Zur Ablegung der Hauptprüfung sind vorbehaltlich der Bestimmungen des § 35 Abs. 4 alle Prüfungskandidaten berechtigt, die das letzte lehrplanmäßig vorgesehene Semester erfolgreich abgeschlossen haben (§ 27) oder die in diesem Semester in höchstens einem Pflichtgegenstand nicht oder mit „Nicht genügend“ beurteilt worden sind; diesfalls hat der Prüfungskandidat im Rahmen der abschließenden Prüfung eine Prüfung (Semesterprüfung) aus dem betreffenden Pflichtgegenstand abzulegen. Sofern die folgenden Bestimmungen nicht anderes anordnen, finden auf die Durchführung von Semesterprüfungen § 37 Abs. 1, 3 und 7 sowie § 40 sinngemäß Anwendung. Die Semesterprüfung ist insoweit nicht abzulegen, als der betreffende Pflichtgegenstand ein Prüfungsgebiet der Hauptprüfung bildet.
+§ 36. (1) Zur Ablegung der Hauptprüfung sind vorbehaltlich der Bestimmungen des § 35 Abs. 4 alle Prüfungskandidaten berechtigt, die sämtliche Module der Ausbildung erfolgreich abgeschlossen haben oder die in ihrem letzten Halbjahr in höchstens einem Modul nicht oder mit ”Nicht genügend” beurteilt worden sind; diesfalls hat der Prüfungskandidat im Rahmen der abschließenden Prüfung eine Prüfung (Modulprüfung) aus dem betreffenden Pflichtgegenstand abzulegen. Soweit die folgenden Bestimmungen nicht anderes anordnen, finden auf die Durchführung von Modulprüfungen im Rahmen der abschließenden Prüfung § 37 Abs. 1, 3 und 7 sowie § 40 sinngemäß Anwendung. Die Modulprüfung ist insoweit nicht abzulegen, als der betreffende Pflichtgegenstand ein Prüfungsgebiet der Hauptprüfung bildet.
 (2) Besteht eine abschließende Prüfung aus einer verpflichtenden Vorprüfung und einer Hauptprüfung, so ist die erfolgreiche Ablegung der Vorprüfung eine zusätzliche Voraussetzung für die Berechtigung zur Ablegung der Hauptprüfung. Wurde eine nicht verpflichtende Vorprüfung nicht oder mit „Nicht genügend“ beurteilt, ist zur Gewährleistung der Gleichwertigkeit der Prüfungsform (§ 33 Abs. 4) eine entsprechende Änderung der gewählten Prüfungsform vorzusehen. In diesem Fall ist der Prüfungskandidat bei der Hauptprüfung zum Haupttermin zur Ablegung der Klausurprüfung und jener mündlichen Teilprüfungen, die durch die Änderung der Prüfungsform nicht betroffen sind, zuzulassen; zu den Teilprüfungen, die von der Änderung der Prüfungsform betroffen sind, ist der Prüfungskandidat auf seinen Antrag zum Antreten in einem späteren Termin (§ 35 Abs. 2 Z 2) berechtigt.
 (3) Jede Zulassung zum Antreten zur abschließenden Prüfung (einschließlich zur Wiederholung von Teilprüfungen) erfolgt auf Antrag des Prüfungskandidaten, wobei ein nicht gerechtfertigtes Fernbleiben von einer Wiederholung einer Teilprüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) zu einem Verlust der betreffenden Wiederholungsmöglichkeit (§ 40 Abs. 1) führt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12128704","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 37","id":"NOR40119705","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 § 37. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit der Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
@@ -405,7 +404,7 @@ Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer Ferialpraxis e
 - 2. für die einzelnen Prüfungsgebiete der Vorprüfung und der mündlichen Prüfung (mündliche Teilprüfungen) durch den Prüfer mit Zustimmung des Vorsitzenden der Prüfungskommission,
 - 3. für die Fachbereichsarbeit im Rahmen der Vorprüfung sowie für Themen einer Diplom- oder Abschlussarbeit im Rahmen der Klausurprüfung durch den Prüfer im Einvernehmen mit dem Prüfungskandidaten und der Schulbehörde erster Instanz,
 - 4. im Falle des Abs. 6 Z 1 auf Vorschlag des Prüfers durch die Schulbehörde erster Instanz oder im Falle der organisatorischen Undurchführbarkeit durch den Schulleiter im Einvernehmen mit dem Prüfer und
-- 5. für Semesterprüfungen durch den Prüfer.
+- 5. für Modulprüfungen durch den Prüfer.
 (3) Die Prüfung ist so zu gestalten, dass der Prüfungskandidat bei der Lösung der Aufgaben seine Kenntnisse des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann.
 (4) Bei der Fachbereichsarbeit im Rahmen der Vorprüfung sowie der Diplom- oder Abschlussarbeit im Rahmen der Klausurprüfung ist in einem gegenüber Abs. 3 erhöhten Ausmaß auf die Selbständigkeit der Leistungen des Prüfungskandidaten zu achten. Während deren Erstellung ist der Prüfungskandidat kontinuierlich vom Prüfer zu betreuen.
 (5) Der Prüfungskandidat ist berechtigt, zur mündlichen Prüfung anzutreten, wenn die Klausurprüfung erfolgreich beendet ist oder nicht mehr als zwei Klausurarbeiten der Klausurprüfung mit „Nicht genügend“ beurteilt wurden; sofern es sich hiebei ausschließlich um schriftliche Klausurarbeiten handelt, hat der Prüfungskandidat bei der mündlichen Prüfung jeweils eine zusätzliche mündliche Teilprüfung abzulegen, wenn sie nicht ohnehin Prüfungsteile der mündlichen Prüfung sind. Wurden mehr als zwei Klausurarbeiten der Klausurprüfung mit „Nicht genügend“ beurteilt, so ist die Gesamtbeurteilung der abschließenden Prüfung mit „nicht bestanden“ festzusetzen. Bei der Anwendung dieses Absatzes bleiben gemäß § 35 Abs. 4 vorgezogen abgelegte Teilprüfungen außer Betracht.
@@ -416,7 +415,7 @@ Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leist
 (7) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung sowie von vorgezogenen Teilprüfungen von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12128705","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 38","id":"NOR40119706","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Beurteilung der Leistungen bei der Prüfung**
 § 38. (1) Die Leistungen des Prüfungskandidaten bei den einzelnen Klausurarbeiten der Vorprüfung, der vorgezogenen Teilprüfung und der Hauptprüfung sind auf Grund eines Antrages des Prüfers von der jeweiligen Prüfungskommission (§ 34) unter Anwendung des § 20 Abs. 3 bis 6 zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie der Klausurprüfung). Die Leistungen des Prüfungskandidaten bei den einzelnen mündlichen Teilprüfungen der Vorprüfung, der vorgezogenen Teilprüfung und der Hauptprüfung sind auf Grund eines Antrages des Prüfers von der jeweiligen Prüfungskommission (§ 34) unter Anwendung des § 20 Abs. 3 bis 6 am Ende jedes Prüfungstages (Prüfungshalbtages), an dem der Prüfungskandidat die Prüfung beendet hat, zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie der mündlichen Prüfung), wobei abweichend von § 34 Prüfer ausschließlich von Klausurarbeiten von der Anwesenheitsverpflichtung ausgenommen sind und kein Stimmrecht haben.
@@ -426,24 +425,24 @@ Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leist
 - 2. „mit gutem Erfolg bestanden“, wenn keines der Prüfungsgebiete schlechter als mit „Befriedigend“ beurteilt wird und im Übrigen mindestens gleich viele Prüfungsgebiete mit „Sehr gut“ wie mit „Befriedigend“ beurteilt werden;
 - 3. „bestanden“, wenn kein Prüfungsgebiet mit „Nicht genügend“ beurteilt wird und die Voraussetzungen nach Z 1 und 2 nicht gegeben sind;
 - 4. „nicht bestanden“, wenn die Leistungen in einem oder mehreren Prüfungsgebieten oder in der Semesterprüfung mit „Nicht genügend“ beurteilt werden.
-(4) Die Beurteilung der Leistungen bei der Semesterprüfung erfolgt unter sinngemäßer Anwendung des Abs. 1 und 2, wobei abweichend von § 34 der Lehrer des betreffenden Pflichtgegenstandes in der betreffenden Klasse (Prüfer der Semesterprüfung) stimmberechtigt ist. Die Beurteilung der Leistungen des Studierenden bei der Semesterprüfung bzw. im Falle des § 36 Abs. 1 letzter Satz in dem der Semesterprüfung entsprechenden Prüfungsgebiet (Teil des Prüfungsgebietes) ist als Leistungsbeurteilung für das ganze Semester festzulegen.
+(4) Die Beurteilung der Leistungen bei der Modulprüfung erfolgt unter sinngemäßer Anwendung des Abs. 1 und 2, wobei abweichend von § 34 der Lehrer des betreffenden Moduls (Prüfer der Modulprüfung) stimmberechtigt ist. Die Beurteilung der Leistungen des Studierenden bei der Modulprüfung bzw. im Falle des § 36 Abs. 1 letzter Satz in dem der Modulprüfung entsprechenden Prüfungsgebiet (Teil des Prüfungsgebietes) ist als Leistungsbeurteilung für das betreffende Modul festzulegen.
 (5) Die Beurteilung der Leistungen gemäß Abs. 1 bis 4 erfolgt unter Ausschluss der Öffentlichkeit.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12128706","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 39","id":"NOR40119707","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Prüfungszeugnisse**
-§ 39. (1) Die Leistungen des Prüfungskandidaten bei der Vorprüfung - mit Ausnahme der Vorprüfung in Form einer Fachbereichsarbeit - und auf Antrag des Studierenden auch bei vorgezogenen Teilprüfungen der Hauptprüfung sind in einem Vorprüfungszeugnis bzw. in einem Zeugnis über die vorgezogene Teilprüfung der Hauptprüfung zu beurkunden. Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist in einem Zeugnis über die abschließende Prüfung zu beurkunden.
+§ 39. (1) Die Leistungen des Prüfungskandidaten bei der Vorprüfung – mit Ausnahme der Vorprüfung in Form einer Fachbereichsarbeit – und auf Antrag des Studierenden auch bei vorgezogenen Teilprüfungen der Hauptprüfung sind in einem Vorprüfungszeugnis bzw. in einem Zeugnis über die vorgezogene Teilprüfung der Hauptprüfung zu beurkunden. Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist in einem Zeugnis über die abschließende Prüfung zu beurkunden.
 (2) Das Zeugnis gemäß Abs. 1 hat insbesondere zu enthalten:
 - 1. die Bezeichnung der Schule (Schulart, Schulform, Fachrichtung);
 - 2. die Personalien des Prüfungskandidaten;
 - 3. die Bezeichnung des Lehrplanes, nach dem unterrichtet wurde;
 - 4. die Beurteilung der Leistungen in den einzelnen Prüfungsgebieten, bei der Hauptprüfung auch die Gesamtbeurteilung der Leistungen gemäß § 38 Abs. 3;
-- 5. die Beurteilung der Leistungen einer allfälligen Semesterprüfung mit „Nicht genügend“;
+- 5. die Beurteilung der Leistungen einer allfälligen Modulprüfung mit „Nicht genügend“;
 - 6. allenfalls die Entscheidung über die Zulässigkeit einer Wiederholung von Teilprüfungen (§ 40);
 - 7. allenfalls Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen);
 - 8. Ort und Datum der Ausstellung, Unterschrift des Vorsitzenden der Prüfungskommission sowie des Schulleiters (oder des Abteilungsvorstandes), Rundsiegel der Schule.
-(3) Im Falle der Neufestlegung der Semesterbeurteilung gemäß § 38 Abs. 4 zumindest mit „Genügend“ ist dem Prüfungskandidaten auf sein Verlangen ein neues Semesterzeugnis auszustellen.
+(3) Im Falle der Neufestlegung der Modulbeurteilung gemäß § 38 Abs. 4 zumindest mit „Genügend“ ist dem Prüfungskandidaten auf sein Verlangen ein Zeugnis auszustellen.
 (4) Für die Zeugnisformulare über abschließende Prüfungen sind die für öffentliche Schulen vorgesehenen Unterdruckpapiere zu verwenden.
 
 ## § 40
@@ -465,18 +464,18 @@ Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leist
 (3) Die §§ 34 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12128709","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 42","id":"NOR40119708","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Externistenprüfungen**
 § 42. (1) Sofern vergleichbare Lehrpläne entsprechender Tagesformen nicht bestehen, können Externistenprüfungen abgelegt werden
-- 1. über den Lehrstoff einzelner Unterrichtsgegenstände,
+- 1. über den Lehrstoff einzelner oder aller Module von Unterrichtsgegenständen,
 - 2. über einzelne Semester,
-- 3. über eine Ausbildung, sofern nicht Z 4 in Betracht kommt, oder
+- 3. über eine Ausbildung, sofern nicht Z 3 in Betracht kommt, oder
 - 4. als Prüfungen, die einer abschließenden Prüfung entsprechen.
-(2) Externistenprüfungen gemäß Abs. 1 Z 1 umfassen den gesamten Lehrstoff des betreffenden Unterrichtsgegenstandes während einzelner oder aller Semester der Ausbildungsdauer.
-(3) Externistenprüfungen gemäß Abs. 1 Z 2 umfassen den Lehrstoff aller Pflichtgegenstände der jeweiligen Ausbildung während des betreffenden Semesters.
-(4) Externistenprüfungen gemäß Abs. 1 Z 3 umfassen den Lehrstoff aller Pflichtgegenstände der betreffenden Ausbildung während der gesamten Ausbildungsdauer.
-(5) Auf Externistenprüfungen gemäß Abs. 1 Z 4 finden die §§ 33 und 37 Anwendung. Vor dem Antritt zur Externistenprüfung sind Zulassungsprüfungen über den Lehrstoff aller Pflichtgegenstände der betreffenden Ausbildung abzulegen, die nicht Prüfungsgebiete der Vor- oder der Hauptprüfung sind. Zulassungsprüfungen sind vor einem vom Schulleiter zu bestimmenden Lehrer als Prüfer abzulegen.
+(2) Externistenprüfungen gemäß Abs. 1 Z 1 umfassen den gesamten Lehrstoff des bzw. der Module des betreffenden Unterrichtsgegenstandes.
+(3) Externistenprüfungen gemäß Abs. 1 Z 2 umfassen den gesamten Lehrstoff aller Module über Pflichtgegenstände der jeweiligen Ausbildung im betreffenden Semester.
+(4) Externistenprüfungen gemäß Abs. 1 Z 3 umfassen den Lehrstoff aller Module über Pflichtgegenstände der betreffenden Ausbildung.
+(5) Auf Externistenprüfungen gemäß Abs. 1 Z 4 finden die §§ 33 und 37 Anwendung. Vor dem Antritt zur Externistenprüfung sind Zulassungsprüfungen über den Lehrstoff aller Module aller Pflichtgegenstände der betreffenden Ausbildung abzulegen, die nicht Prüfungsgebiete der Vor- oder der Hauptprüfung sind. Zulassungsprüfungen sind vor einem vom Schulleiter zu bestimmenden Lehrer als Prüfer abzulegen.
 (6) Externistenprüfungen gemäß
 - 1. Abs. 1 Z 1 sind vor einem vom Schulleiter zu bestimmenden Lehrer als Prüfer,
 - 2. Abs. 1 Z 2 und 3 sind vor einer Prüfungskommission unter Vorsitz des Schulleiters oder eines von ihm bestimmten Lehrers als Vorsitzenden, der als Prüfer je ein für jedes Prüfungsgebiet vom Schulleiter zu bestellender Lehrer angehört,
@@ -490,12 +489,12 @@ abzulegen.
 (12) Über die Durchführung der Externistenprüfung ist ein Prüfungsprotokoll zu führen. Die §§ 20, 24, 35, 36 und 38 bis 40 finden sinngemäß Anwendung.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12126969","since":"1997-03-01"} -->
+<!-- {"label":"§ 43","id":"NOR40119709","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **9. ABSCHNITT**
 **Schulordnung**
 **Pflichten der Studierenden**
-§ 43. (1) Die Studierenden sind verpflichtet, durch ihre Mitarbeit und ihre Einordnung in die Gemeinschaft der Klasse und der Schule mitzuhelfen, die Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) zu erfüllen und die Unterrichtsarbeit (§ 18) zu fördern. Sie haben den Unterricht regelmäßig und pünktlich zu besuchen, an Schulveranstaltungen teilzunehmen und die notwendigen Unterrichtsmittel mitzubringen.
+§ 43. (1) Die Studierenden sind verpflichtet, durch ihre Mitarbeit und ihre Einordnung in die Schulgemeinschaft mitzuhelfen, die Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) zu erfüllen und die Unterrichtsarbeit (§ 18) zu fördern. Sie haben den Unterricht regelmäßig und pünktlich zu besuchen, an Schulveranstaltungen teilzunehmen und die notwendigen Unterrichtsmittel mitzubringen.
 (2) Abs. 1 bezieht sich bei Fernstudierenden nur auf die Sozialphase.
 (3) Der Studierende hat die für die Führung der Amtsschriften der Schule erforderlichen Dokumente vorzulegen und Auskünfte zu geben sowie erhebliche Änderungen dieser Angaben unverzüglich der Schule mitzuteilen.
 (4) Der Vertrag über die Aufnahme in die Privatschule (§ 7 Abs. 3) kann von den Abs. 1 bis 3 abweichende oder zusätzliche Bestimmungen enthalten.
@@ -508,14 +507,10 @@ abzulegen.
 (2) Die Hausordnung ist durch Anschlag in der Schule kundzumachen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12126971","since":"1997-03-01"} -->
+<!-- {"label":"§ 45","id":"NOR40119710","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Fernbleiben von der Schule**
-§ 45. (1) Ein Studierender gilt als gemäß § 32 Abs. 1 Z 4 vom Schulbesuch abgemeldet,
-- 1. wenn er länger als zwei Wochen ununterbrochen dem gesamten Unterricht fernbleibt, ohne sein Fernbleiben zu begründen, und
-- 2. wenn auf schriftliche Aufforderung hin eine Mitteilung, weiterhin Studierender der Schule bleiben zu wollen, innerhalb von zwei Wochen nicht bei der Schule eintrifft.
-Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung an die Schule aus rücksichtswürdigen Gründen unterblieben ist.
-(2) Abs. 1 Z 1 findet auf Fernstudierende nur hinsichtlich der Sozialphase Anwendung.
+§ 45. Wenn ein Studierender länger als zwei Wochen ununterbrochen dem gesamten Unterricht in den Sozialphasen fernbleibt, ohne sein Fernbleiben zu begründen, ist er schriftlich aufzufordern, innerhalb von zwei Wochen sein Fernbleiben zu rechtfertigen und eine Erklärung darüber abzugeben, ob er Studierender der Schule bleiben will.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12126972","since":"1997-03-01"} -->
@@ -526,13 +521,13 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 (3) Der Ausschluß ist von der Schulbehörde erster Instanz, die ihn rechtskräftig ausgesprochen hat, auf Antrag des Studierenden einzuschränken oder aufzuheben, wenn und soweit die Gründe für seine Verhängung weggefallen sind oder der mit der Verhängung angestrebte Sicherungszweck auf andere Weise erreicht werden kann.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12126973","since":"1997-03-01"} -->
+<!-- {"label":"§ 47","id":"NOR40119711","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **10. ABSCHNITT**
 **Funktionen des Lehrers; Lehrerkonferenzen**
 **Lehrer**
 § 47. (1) Der Lehrer hat das Recht und die Pflicht, an der Gestaltung des Schullebens mitzuwirken. Seine Hauptaufgabe ist die Unterrichts- und Bildungsarbeit (§ 18).
-(2) Außer den ihm obliegenden unterrichtlichen (einschließlich Bildungsarbeit) und administrativen Aufgaben hat der Lehrer erforderlichenfalls die Funktion eines Klassenvorstandes oder eines Mitgliedes einer Prüfungskommission zu übernehmen und an den Lehrerkonferenzen teilzunehmen.
+(2) Außer den ihm obliegenden unterrichtlichen (einschließlich Bildungsarbeit) und administrativen Aufgaben hat der Lehrer erforderlichenfalls besondere Funktionen (zB eines Studienkoordinators oder eines Mitgliedes einer Prüfungskommission) zu übernehmen, an den Lehrerkonferenzen teilzunehmen und erforderliche Fort- und Weiterbildungsangebote zu besuchen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12126974","since":"1997-03-01"} -->
@@ -546,18 +541,6 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 **Werkstättenleiter und Bauhofleiter**
 § 49. An berufsbildenden mittleren und höheren Schulen hat der Schulleiter, soweit es die Gegebenheiten der betreffenden Schule erfordern, Lehrer mit der Leitung der Werkstätten (des Bauhofes) zu betrauen. Sie haben für die Betriebsführung, den geordneten Ausbildungsablauf im Werkstättenunterricht und die Beschaffung der erforderlichen Materialien zu sorgen.
 
-## § 50
-<!-- {"label":"§ 50","id":"NOR12126976","since":"1997-03-01"} -->
-
-**Klassenvorstand**
-§ 50. (1) Der Schulleiter hat für jede Klasse einen Lehrer dieser Klasse als Klassenvorstand zu bestellen.
-(2) Dem Klassenvorstand obliegt für seine Klasse in Zusammenarbeit mit den anderen Lehrern
-- 1. die Abstimmung der Unterrichtsarbeit auf die Leistungssituation der Klasse und die Belastbarkeit der Studierenden,
-- 2. die Koordination der Bildungsarbeit,
-- 3. die Beratung der Studierenden in unterrichtlicher Hinsicht,
-- 4. die Wahrnehmung der erforderlichen organisatorischen Aufgaben und
-- 5. die Führung der Amtsschriften.
-
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12126977","since":"1997-03-01"} -->
 
@@ -569,10 +552,11 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 (2) Dem Fachvorstand obliegt die Betreuung einer Gruppe fachlicher Unterrichtsgegenstände in Unterordnung unter den Schulleiter.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12126978","since":"1997-03-01"} -->
+<!-- {"label":"§ 52","id":"NOR40119712","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Studienkoordinator**
-§ 52. Studienkoordinatoren haben die Studierenden von mehrjährigen Schulformen in allgemeinen Studienangelegenheiten zu betreuen und die pädagogische Arbeit unter Bedachtnahme auf besondere Situationen der Studierenden (insbesondere auch bei Fernunterricht) zu koordinieren. An welchen Schulformen Studienkoordinatoren zu bestellen sind, hat der Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung unter Bedachtnahme auf die besonderen Aufgaben, die Studierendenzahl und sonstige Funktionsträger festzulegen. Die Bestellung obliegt dem Schulleiter.
+§ 52. (1) Studienkoordinatoren haben die Studierenden von mehrjährigen Schulformen in allgemeinen Studienangelegenheiten zu betreuen, unterrichtsorganisatorische Aufgaben wahrzunehmen, die gesamte Bildungsarbeit in den Studiengängen zu koordinieren und die jeweiligen Amtsschriften zu führen. An welchen Schulformen Studienkoordinatoren zu bestellen sind, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung unter Bedachtnahme auf die besonderen Aufgaben, die Studierendenzahl und sonstige Funktionsträger festzulegen. Die Bestellung obliegt dem Schulleiter.
+(2) Studienkoordinatoren haben die Studierenden bei allen individuellen Entscheidungen der Schullaufbahn, insbesondere auch bei der Inskription von Modulen, beim Fernunterricht sowie bei elektronisch geleiteten Lernformen zu beraten und durch geeignete Maßnahmen zu unterstützen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12126979","since":"1997-03-01"} -->
@@ -585,13 +569,13 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 (5) In Schulen, in denen ein Lehrer zur Unterstützung des Schulleiters bestellt wird, obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit der pädagogischen Arbeit in der Schule stehen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12126980","since":"1997-03-01"} -->
+<!-- {"label":"§ 54","id":"NOR40119713","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Lehrerkonferenzen**
 § 54. (1) Lehrerkonferenzen sind zur Erfüllung der ihnen durch die Rechtsvorschriften übertragenen Aufgaben und zur Beratung gemeinsamer Fragen der Unterrichts- und Bildungsarbeit oder der beruflichen Fortbildung der Lehrer durchzuführen.
-(2) Je nach Aufgabe der Lehrerkonferenz setzt sie sich aus den Lehrern der Schule, einer Klasse, eines Unterrichtsgegenstandes oder in anderer Weise zusammen.
+(2) Je nach Aufgabe der Lehrerkonferenz setzt sie sich aus den Lehrern der Schule, eines Unterrichtsgegenstandes oder in anderer Weise zusammen.
 (3) Der Schulleiter oder ein von ihm beauftragter Lehrer führt den Vorsitz in den Lehrerkonferenzen. Dem Vorsitzenden obliegt die Einberufung der Lehrerkonferenz. Eine Lehrerkonferenz ist einzuberufen, wenn dies ein Drittel der für die Teilnahme jeweils in Betracht kommenden Lehrer verlangt.
-(4) Für den Beschluß einer Lehrerkonferenz ist die Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Dem Vorsitzenden und jedem Mitglied kommt eine Stimme zu. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Stimmübertragungen sind ungültig. Stimmenthaltung ist außer bei Vorliegen von in § 7 AVG, BGBl. Nr. 51/1991, genannten Befangenheitsgründen unzulässig. Über den Verlauf einer Lehrerkonferenz ist eine schriftliche Aufzeichnung zu führen.
+(4) Für den Beschluß einer Lehrerkonferenz sind die Anwesenheit von mindestens zwei Dritteln ihrer Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Dem Vorsitzenden und jedem Mitglied kommt eine Stimme zu. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. Stimmübertragungen sind ungültig. Stimmenthaltung ist außer bei Vorliegen von in § 7 AVG, BGBl. Nr. 51/1991, genannten Befangenheitsgründen unzulässig. Über den Verlauf einer Lehrerkonferenz ist eine schriftliche Aufzeichnung zu führen.
 (5) Die Vertreter der Studierenden im Schulgemeinschaftsausschuß haben das Recht auf Teilnahme an den Beratungen der Lehrerkonferenzen, ausgenommen Lehrerkonferenzen über dienstrechtliche Angelegenheiten der Lehrer. Bei der Antragstellung auf Ausschluß eines Studierenden von der Schule (§ 46 Abs. 1) haben die Studierendenvertreter auch das Recht auf Mitentscheidung.
 
 ## § 55
@@ -603,26 +587,26 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 § 55. Der Studierende hat außer den sonst gesetzlich festgelegten Rechten das Recht, sich im Rahmen der Förderung der Unterrichtsarbeit (§ 43) an der Gestaltung des Unterrichtes und der Wahl der Unterrichtsmittel zu beteiligen; ferner hat er das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12126982","since":"1997-03-01"} -->
+<!-- {"label":"§ 56","id":"NOR40119714","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Studierendenvertreter**
 § 56. (1) Zur Interessenvertretung und zur Mitgestaltung des Schullebens sind an jeder Schule Studierendenvertreter zu bestellen.
-(2) Studierendenvertreter sind der Klassensprecher (für den Bereich der Klasse), der Schulsprecher (für alle Angelegenheiten der Schule) und zwei Sprecher der Studierenden im Schulgemeinschaftsausschuß.
+(2) Studierendenvertreter sind der Schulsprecher (für alle Angelegenheiten der Schule), vier weitere Studierendenvertreter zur Unterstützung des Schulsprechers und zwei Sprecher der Studierenden im Schulgemeinschaftsausschuss.
 (3) Für jeden Studierendenvertreter ist ein Stellvertreter zu wählen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12126983","since":"1997-03-01"} -->
+<!-- {"label":"§ 57","id":"NOR40119715","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Wahl der Studierendenvertreter**
-§ 57. (1) Die Studierendenvertreter (§ 56 Abs. 2) sind von den Studierenden in gleicher, unmittelbarer, geheimer und persönlicher Wahl für eine Funktionsdauer von zwei bis höchstens vier Semestern zu wählen. Aktiv und passiv zur Wahl berechtigt sind die ordentlichen Studierenden.
-(2) Die Wahl der Klassensprecher und der Schulsprecher erfolgt mittels Mehrheitswahl. Die Wahl der beiden Sprecher der Studierenden im Schulgemeinschaftsausschuß sowie der Stellvertreter (§ 56 Abs. 3) erfolgt mittels Verhältniswahl. Der Schulleiter hat die für die Durchführung der Wahl erforderlichen Vorkehrungen zu treffen.
-(3) Der Klassensprecher und sein Stellvertreter werden von den Studierenden der Klasse aus dem Klassenverband gewählt.
-(4) Der Schulsprecher und sein Stellvertreter sowie die Sprecher der Studierenden im Schulgemeinschaftsausschuß und deren Stellvertreter werden von den Studierenden der Schule aus dem Schulverband gewählt.
+§ 57. (1) Die Studierendenvertreter (§ 56 Abs. 2) und deren Stellvertreter (§ 56 Abs. 3) sind von den Studierenden in gleicher, unmittelbarer, geheimer und persönlicher Wahl für eine Funktionsdauer von zwei bis höchstens vier Halbjahren zu wählen. Aktiv und passiv zur Wahl berechtigt sind die ordentlichen Studierenden.
+(2) Die Wahl der Schulsprecher erfolgt mittels Mehrheitswahl. Die Wahl der vier weiteren Studierendenvertreter, der beiden Sprecher der Studierenden im Schulgemeinschaftsausschuss sowie der Stellvertreter (§ 56 Abs. 3) erfolgt mittels Verhältniswahl. Der Schulleiter hat die für die Durchführung der Wahl erforderlichen Vorkehrungen zu treffen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 53/2010)
+(4) Die Studierendenvertreter (§ 56 Abs. 2) und deren Stellvertreter (§ 56 Abs. 3) werden von den Studierenden der Schule aus dem Schulverband gewählt.
 (5) Die Wahlen der Studierendenvertreter (§ 56 Abs. 2) und der Stellvertreter (§ 56 Abs. 3) haben unter der Leitung eines vom Schulleiter zu beauftragenden Studierenden möglichst zu einem Termin außerhalb der Unterrichtszeit stattzufinden.
 (6) Über die Anfechtung einer Wahl entscheidet der Schulleiter. Gegen die Entscheidung ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12126984","since":"1997-03-01"} -->
+<!-- {"label":"§ 58","id":"NOR40119716","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Schulgemeinschaftsausschuß**
 § 58. (1) In jeder Schule ist zur Förderung und Festigung der Schulgemeinschaft (§ 2) ein Schulgemeinschaftsausschuß zu bilden.
@@ -632,7 +616,7 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 - 3. die Verwendung von der Schule zur Verwaltung übertragenen Budgetmitteln,
 - 4. Baumaßnahmen im Bereich der Schule.
 (3) Dem Schulgemeinschaftsausschuß gehören der Schulleiter (als Vorsitzender), drei Vertreter der Lehrer, der Schulsprecher und die zwei Sprecher der Studierenden im Schulgemeinschaftsausschuß an. An Privatschulen gehört dem Schulgemeinschaftsausschuß weiters ein Vertreter des Schulerhalters an.
-(4) Die Vertreter der Lehrer sowie je eines Stellvertreters sind von der Schulkonferenz aus dem Kreis der an der betreffenden Schule tätigen Lehrer in gleicher, unmittelbarer, geheimer und persönlicher Wahl zu wählen. Die Wahl erfolgt mittels Verhältniswahl. Der Schulleiter hat die für die Durchführung der Wahl erforderlichen Vorkehrungen zu treffen. Die Funktionsdauer beträgt zwei Semester; die Schulkonferenz kann beschließen, daß die Wahl der Vertreter der Lehrer für die Dauer von vier Semestern erfolgt. § 57 Abs. 5 und 6 findet sinngemäß Anwendung.
+(4) Die Vertreter der Lehrer sowie je eines Stellvertreters sind von der Schulkonferenz aus dem Kreis der an der betreffenden Schule tätigen Lehrer in gleicher, unmittelbarer, geheimer und persönlicher Wahl zu wählen. Die Wahl erfolgt mittels Verhältniswahl. Der Schulleiter hat die für die Durchführung der Wahl erforderlichen Vorkehrungen zu treffen. Die Funktionsdauer beträgt zwei Halbjahre; die Schulkonferenz kann beschließen, daß die Wahl der Vertreter der Lehrer für die Dauer von vier Halbjahren erfolgt. § 57 Abs. 5 und 6 findet sinngemäß Anwendung.
 (5) Jedem Vertreter der Lehrer und jedem Vertreter der Studierenden kommt eine beschließende Stimme zu. Stimmenthaltung ist unzulässig. Der Schulleiter und an Privatschulen der Vertreter des Schulerhalters haben keine beschließende Stimme. Erforderlichenfalls können andere Personen als Sachverständige mit beratender Stimme eingeladen und Unterausschüsse eingerichtet werden.
 (6) Der Schulgemeinschaftsausschuß ist beschlußfähig, wenn der Schulleiter und mehr als die Hälfte der übrigen Mitglieder sowie mindestens je ein Vertreter der Studierenden und der Lehrer anwesend sind. Für einen Beschluß ist die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit entscheidet der Schulleiter.
 (7) Der Schulleiter hat für die Durchführung der gefaßten Beschlüsse des Schulgemeinschaftsausschusses zu sorgen; hält er einen derartigen Beschluß für rechtswidrig oder aus organisatorischen Gründen nicht durchführbar, hat er diesen auszusetzen und die Weisung der Schulbehörde erster Instanz einzuholen.
@@ -671,12 +655,12 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 - 6. die Rechtsmittelbelehrung, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12126988","since":"1997-03-01"} -->
+<!-- {"label":"§ 62","id":"NOR40119717","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Berufung**
-§ 62. (1) Gegen die Entscheidungen gemäß § 61 ist, sofern ein Rechtsmittel nicht ausgeschlossen ist, die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich, telegraphisch oder mittels Telekopie innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter hat die Berufung unter Anschluß aller zur Verfügung stehenden Beweismittel unverzüglich der Schulbehörde erster Instanz vorzulegen.
+§ 62. (1) Gegen die Entscheidungen gemäß § 61 ist, sofern ein Rechtsmittel nicht ausgeschlossen ist, die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter hat die Berufung unter Anschluß aller zur Verfügung stehenden Beweismittel unverzüglich der Schulbehörde erster Instanz vorzulegen.
 (2) Die Frist für die Einbringung der Berufung beginnt im Falle der mündlichen Verkündung der Entscheidung mit dieser, im Falle der schriftlichen Ausfertigung der Entscheidung jedoch mit der Zustellung.
-(3) In den Fällen, in denen nach Ablegung eines Kolloquiums gegen die Nichtberechtigung zum Aufsteigen bzw. gegen den nicht erfolgreichen Abschluß des letzten Semesters Berufung eingebracht wird, hat die Schulbehörde erster Instanz die behauptete unrichtige Beurteilung des Kolloquiums mit „Nicht genügend“ zu überprüfen. Wenn die Unterlagen zur Feststellung, daß eine auf „Nicht genügend“ lautende Beurteilung unrichtig oder richtig war, nicht ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einem neuerlichen Kolloquium, dem ein Vertreter der Schulbehörde erster Instanz beizuwohnen hat, zuzulassen; gleiches gilt, wenn der Berufungswerber noch kein Kolloquium abgelegt hat.
+(3) In den Fällen, in denen nach Ablegung eines Kolloquiums gegen die Beendigung des Schulbesuches (§ 32) Berufung eingebracht wird, hat die Schulbehörde erster Instanz die behauptete unrichtige Beurteilung des Kolloquiums mit „Nicht genügend” bzw. die Nichtbeurteilung des Kolloquiums wegen vorgetäuschter Leistungen zu überprüfen. Wenn die Unterlagen zur Feststellung, dass eine Nichtbeurteilung oder eine auf „Nicht genügend” lautende Beurteilung unrichtig oder richtig war, nicht ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einem neuerlichen Kolloquium, dem ein Vertreter der Schulbehörde erster Instanz beizuwohnen hat, zuzulassen.
 (4) Gegen eine Entscheidung der Schulbehörde erster Instanz ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 63
@@ -712,10 +696,10 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 § 66. Verordnungen auf Grund dieses Bundesgesetzes, die sich nur auf einzelne Schulen beziehen, sind abweichend von den sonst geltenden Bestimmungen über die Kundmachung von Verordnungen einen Monat lang durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12126993","since":"1997-03-01"} -->
+<!-- {"label":"§ 67","id":"NOR40119718","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Freiheit von Stempelgebühren und Verwaltungsabgaben**
-§ 67. Ansuchen, Bestätigungen, Bescheide und Zeugnisse auf Grund dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen sind - ausgenommen im Verfahren nach § 42 und § 64 sowie anläßlich einer Eignungserklärung von Unterrichtsmitteln durch den Bundesminister für Unterricht und kulturelle Angelegenheiten - von allen Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
+§ 67. Ansuchen, Bestätigungen, Bescheide und Zeugnisse auf Grund dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen sind – ausgenommen im Verfahren nach § 42 und § 64 sowie anläßlich einer Eignungserklärung von Unterrichtsmitteln durch den zuständigen Bundesminister – von allen Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12126994","since":"1997-03-01"} -->
@@ -725,7 +709,7 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40119719","since":"2010-07-20","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 69","id":"NOR40119722","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -738,18 +722,8 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 (5) § 5 Abs. 1 Z 2 in der Fassung dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2006 tritt mit 1. September 2006 in Kraft.
 (6) Das Inhaltsverzeichnis, § 4 Z 4 und 5, § 5 Abs. 3, § 6 samt Überschrift, § 7 Abs. 1, § 9 Abs. 1, § 11 samt Überschrift, § 12 samt Überschrift, § 13 samt Überschrift, § 14 Abs. 1 und 2, § 15 Abs. 2, § 16 Abs. 2, § 17 Abs. 3, § 18 Abs. 4, § 19 Abs. 1, § 21 samt Überschrift, § 22 Abs. 1 und 3, § 23 Abs. 1, 2, 4, 6, 7 und 8, § 23a samt Überschrift, § 24 samt Überschrift, § 25 samt Überschrift, die Überschrift des 6. Abschnittes, § 26, § 27 samt Überschrift, § 28 samt Überschrift, § 30 samt Überschrift, § 32 Abs. 1 und 2, § 34 Abs. 2 Z 2, § 35 Abs. 2 Z 1 und Abs. 4, § 36 Abs. 1, § 37 Abs. 2 Z 5, § 38 Abs. 4, § 39 Abs. 2 Z 5 und Abs. 3, § 42 Abs. 1, 2, 3, 4, 5, § 43 Abs. 1, § 45 samt Überschrift, § 47 Abs. 2, § 52 samt Überschrift, § 54 Abs. 2 und 4, § 56 Abs. 2, § 57 Abs. 1, 2 und 4, § 58 Abs. 4, § 62 Abs. 1 und 3, § 67, § 69 Abs. 5 sowie § 70 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2010 treten mit 1. September 2010 in Kraft und finden an den einzelnen in den Anwendungsbereich dieses Bundesgesetzes fallenden Schulen nach Maßgabe einer auf die konkreten technischen und organisatorischen Gegebenheiten am Schulstandort abstellenden Verordnung der Bundesministerin für Unterricht, Kunst und Kultur ab dem Schuljahr 2010/11 oder ab dem Schuljahr 2011/12 Anwendung; § 29 samt Überschrift, § 50, § 57 Abs. 3 sowie § 69a samt Überschrift treten mit Ablauf des 31. August 2010 außer Kraft, finden jedoch nach Maßgabe der genannten Verordnung auf einzelne Schulen noch bis zum Ablauf des 31. August 2011 Anwendung.
 
-## § 69a
-<!-- {"label":"§ 69a","id":"NOR12128712","since":"2000-04-01"} -->
-
-**Übergangsrecht zum 8. Abschnitt**
-§ 69a. (1) Für die Durchführung der abschließenden Prüfung (der Wiederholung der abschließenden Prüfung) sowie von Zusatzprüfungen zur Reifeprüfung finden hinsichtlich jener Studierenden, die im Hauptprüfungstermin des Wintersemesters 1999/2000 zum Antreten zur Prüfung berechtigt waren, die Bestimmungen der §§ 33 bis 41 in der am 1. Mai 1999 geltenden Fassung Anwendung.
-(2) Bis zum Ablauf des 31. März 2000 wird dem § 33 Abs. 3 folgender Satz angefügt:
-„Die Klausurprüfung oder einzelne Klausurarbeiten können auch in Form einer vom Prüfungskandidaten oder von mehreren Prüfungskandidaten gemeinsam als eigenständige Arbeit zu erstellenden Diplom- bzw. Abschlussarbeit durchgeführt werden.“
-(3) Bis zum Ablauf des 31. März 2000 lautet § 37 Abs. 6:
-„(6) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung sowie von vorgezogenen Teilprüfungen von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.“
-
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12126996","since":"1997-03-01"} -->
+<!-- {"label":"§ 70","id":"NOR40119720","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
 
 **Vollziehung**
-§ 70. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 67 der Bundesminister für Finanzen, hinsichtlich des § 52 der Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Unterricht und kulturelle Angelegenheiten betraut.
+§ 70. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 67 der Bundesminister für Finanzen, hinsichtlich des § 52 der Bundesminister für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Unterricht, Kunst und Kultur betraut.
