@@ -299,16 +299,16 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 (7) Die Tätigkeit der Vertrauenspersonen ist eine ehrenamtliche.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40093667","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 29","id":"NOR40120417","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
 
 **SECHSTER ABSCHNITT**
-**Mitwirkung am Tatausgleich sowie Vermittlung bei gemeinnützigen Leistungen sowie Schulungen und Kursen**
+**Mitwirkung am Tatausgleich, Vermittlung von gemeinnützigen Leistungen und Schulungen und Kursen sowie Betreuung während des Strafvollzugs durch elektronisch überwachten Hausarrest**
 **Allgemeine Bestimmungen**
-§ 29. (1) Am Tatausgleich (§ 204 der Strafprozessordnung) sowie an der Vermittlung und Durchführung von gemeinnützigen Leistungen, Schulungen und Kursen (§ 51 des Strafgesetzbuches) wirken auch Beamte und Vertragsbedienstete des Planstellenbereichs Bewährungshilfe des Bundesministeriums für Justiz mit.
+§ 29. (1) Am Tatausgleich (§ 204 der Strafprozessordnung), an der Vermittlung und Durchführung von gemeinnützigen Leistungen, Schulungen und Kursen (§ 51 des Strafgesetzbuches) sowie Betreuung während des Strafvollzugs durch elektronisch überwachten Hausarrest (§§ 156b Abs. 1 und 156d Abs. 2 des Strafvollzugsgesetzes) wirken auch Beamte und Vertragsbedienstete des Planstellenbereichs Bewährungshilfe des Bundesministeriums für Justiz mit.
 (2) Soweit die Besorgung der im Abs. 1 erwähnten Aufgaben nicht einer privaten Vereinigung übertragen wird, ist am Sitz eines in Strafsachen tätigen Landesgerichts für den Sprengel des Landesgerichts eine Dienststelle für den Tatausgleich zu errichten und zu erhalten. Soweit dies wirtschaftlich geboten und mit der Wahrnehmung der Aufgaben nach Abs. 1 vereinbar erscheint, können Dienststellen geschaffen werden, die mehrere Sprengel von Landesgerichten umfassen.
 (3) Soweit sich aus den Bestimmungen dieses Abschnitts nichts anderes ergibt, gelten die Vorschriften des ersten und dritten Abschnitts dieses Bundesgesetzes sowie § 21 sinngemäß.
 (4) Auf Ersuchen der Staatsanwaltschaft oder des Gerichts hat sich der Leiter der zuständigen Dienst- oder Geschäftsstelle für den Tatausgleich dazu zu äußern, welche Vorgangsweise nach dem 11. Hauptstück der Strafprozessordnung zweckmäßig wäre (§ 208 Abs. 1 StPO).
-(5) Ersucht die Staatsanwaltschaft oder das Gericht um die Mitwirkung eines Konfliktreglers (§ 204 Abs. 3 StPO), so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für den Tatausgleich, ersucht die Staatsanwaltschaft oder das Gericht um die Mitwirkung eines Vermittlers (§§ 201 Abs. 4 und 203 Abs. 3 StPO), so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für Bewährungshilfe einen solchen zu bestellen.
+(5) Ersucht die Staatsanwaltschaft oder das Gericht um die Mitwirkung eines Konfliktreglers (§ 204 Abs. 3 StPO), so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für den Tatausgleich, ersucht die Staatsanwaltschaft oder das Gericht um die Mitwirkung eines Vermittlers (§§ 201 Abs. 4 und 203 Abs. 3 StPO) oder die Justizanstalt um Betreuung während des Strafvollzugs durch elektronisch überwachten Hausarrest (§ 156d Abs. 2 StVG), so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für Bewährungshilfe einen solchen zu bestellen.
 
 ## § 29a
 <!-- {"label":"§ 29a","id":"NOR40093668","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
@@ -331,11 +331,19 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 (4) Für die Tätigkeit des Vermittlers gilt § 29a Abs. 4 und 5 sinngemäß.
 
 ## § 29c
-<!-- {"label":"§ 29c","id":"NOR40079556","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 29c","id":"NOR40120420","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+
+**Betreuung während des Strafvollzugs durch elektronisch überwachten Hausarrest**
+§ 29c. (1) An der Betreuung des Strafgefangenen während des Strafvollzugs durch elektronisch überwachten Hausarrest wirken auf Ersuchen der Justizanstalten in der Sozialarbeit erfahrene Personen als Betreuer mit.
+(2) Der Betreuer unterrichtet den Strafgefangenen über das Wesen des Strafvollzugs durch elektronisch überwachten Hausarrest und unterstützt den Beschuldigten bei der Einhaltung der ihm auferlegten Bedingungen (§ 156b Abs. 2 StVG).
+(3) Für die Tätigkeit des Betreuers sind die Bestimmungen des Zweiten und Dritten Abschnittes sinngemäß anzuwenden.
+
+## § 29d
+<!-- {"label":"§ 29d","id":"NOR40120418","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
 
 **Siebenter Abschnitt**
 **Einrichtungen für Entlassenenhilfe**
-§ 29c. (1) Die Einrichtung und der Betrieb von Stellen, in denen Personen nach ihrer Entlassung aus dem Vollzug einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bei ihren Bemühungen um die Erlangung weiterer Hilfen zur Vermittlung von Unterkunft und Arbeit sowie überhaupt um die Wiedereingliederung in das Leben in Freiheit mit Rat und Tat unterstützt werden, und die Betreuung solcher Personen sind vom Bund zu fördern. Die Förderung hat zu erfolgen:
+§ 29d. (1) Die Einrichtung und der Betrieb von Stellen, in denen Personen nach ihrer Entlassung aus dem Vollzug einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bei ihren Bemühungen um die Erlangung weiterer Hilfen zur Vermittlung von Unterkunft und Arbeit sowie überhaupt um die Wiedereingliederung in das Leben in Freiheit mit Rat und Tat unterstützt werden, und die Betreuung solcher Personen sind vom Bund zu fördern. Die Förderung hat zu erfolgen:
 - a) durch die Gewährung von Zuschüssen nach Maßgabe der hiefür nach dem jeweiligen Bundesfinanzgesetz verfügbaren Bundesmittel, wobei anzustreben ist, dass aus Mitteln anderer Gebietskörperschaften jeweils gleich hohe Zuschüsse geleistet werden;
 - b) dadurch, dass den Stellen geeignete Beamte und Vertragsbedienstete des Planstellenbereichs Bewährungshilfe des Bundesministeriums für Justiz (§ 26 Abs. 1 des Bewährungshilfegesetzes) zur Verfügung gestellt werden.
 Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
