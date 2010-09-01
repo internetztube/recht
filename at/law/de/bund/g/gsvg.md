@@ -981,7 +981,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 (4) Das Erfordernis eines rechtskräftigen Strafurteiles entfällt, wenn ein solches wegen des Todes, der Abwesenheit oder eines anderen in der betreffenden Person liegenden Grundes nicht gefällt werden kann.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40114544","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 58","id":"NOR40120887","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
 
 **Ruhen der Leistungsansprüche bei Haft und Auslandsaufenthalt**
 § 58. (1) Die Leistungsansprüche ruhen
@@ -2355,7 +2355,7 @@ gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40120897","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 149","id":"NOR40120908","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -2366,7 +2366,7 @@ gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
 (4) Bei Anwendung der Abs. 1 bis 3 haben außer Betracht zu bleiben:
 - a) die Wohnbeihilfen nach dem Wohnbauförderungsgesetz 1968, BGBl. Nr. 280/1967 bzw. nach dem Wohnungsverbesserungsgesetz, BGBl. Nr. 426/1969, und vom Bund, den Ländern oder Gemeinden zur Erleichterung der Tragung des Mietzinsaufwandes (der Mietzinsmehrbelastung) gewährte Beihilfen (Abgeltungsbeträge);
 - b) die Beihilfen nach den besonderen Vorschriften über den Familienlastenausgleich sowie die Beihilfen nach dem Studienförderungsgesetz 1992 und dem Schülerbeihilfengesetz;
-- c) die Kinderzuschüsse sowie die Renten(Pensions)sonderzahlungen aus der Sozialversicherung;
+- c) die Kinderzuschüsse sowie die Renten(Pensions)sonderzahlungen aus der Sozialversicherung, die Kinderzuschüsse aus der Pensionsversicherung jedoch nur dann, wenn sich der Richtsatz nach § 150 Abs. 1 zweiter Satz nicht erhöht, oder für jedes Kind, für das eine solche Richtsatzerhöhung gebührt, nur in der Höhe des 29,07 € übersteigenden Betrages;
 - d) Einkünfte, die wegen des besonderen körperlichen Zustandes gewährt werden (Pflegegeld, Blindenzulagen, Schwerstbeschädigtenzulagen, Zuschüsse zu den Kosten für Diätverpflegung und dergleichen);
 - e) Bezüge aus Unterhaltsansprüchen privater Art, die gemäß § 151 berücksichtigt werden;
 - f) Bezüge aus Leistungen der Sozialhilfe und der freien Wohlfahrtspflege;
@@ -2397,9 +2397,9 @@ Anm. 2: für 2010: 184,88 €
 Anm. 3: für 2010: 51,00 €)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40114554","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 150","id":"NOR40120898","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
 
-**Richtsätze**
+Richtsätze
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
   - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1),
@@ -2410,18 +2410,53 @@ Anm. 3: für 2010: 51,00 €)
 falls beide Elternteile verstorben sind 412,54 € (Anm. 4),
   - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 5),
 falls beide Elternteile verstorben sind 726,00 € (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 78,29 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
 (2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 156a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 156a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten oder eingetragene PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch Z 68 BGBl. Nr. 412/1996)
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 450/2009 für 2010: 1 175,45 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 1 189,56 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 1 221,68 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 1 255,89 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 1 286,03 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 1 307,89 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 1 323,58 €
 Anm. 2: für 2010: 783,99 €
+für 2011: 793,40 €
+für 2012: 814,82 €
+für 2013: 837,63 €
+für 2014: 857,73 €
+für 2015: 872,31 €
+für 2016: 882,78 €
 Anm. 3: für 2010: 288,36 €
+für 2011: 291,82 €
+für 2012: 299,70 €
+für 2013: 308,09 €
+für 2014: 315,48 €
+für 2015: 320,84 €
+für 2016: 324,69 €
 Anm. 4: für 2010: 432,97 €
+für 2011: 438,17 €
+für 2012: 450,00 €
+für 2013: 462,60 €
+für 2014: 473,70 €
+für 2015: 481,75 €
+für 2016: 487,53 €
 Anm. 5: für 2010: 512,41 €
-Anm. 6: für 2010: 82,16 €)
+für 2011: 518,56 €
+für 2012: 532,56 €
+für 2013: 547,47 €
+für 2014: 560,61 €
+für 2015: 570,14 €
+für 2016: 576,98 €
+Anm. 6: für 2011: 122,41 €
+für 2012: 125,72 €
+für 2013: 129,24 €
+für 2014: 132,34 €
+für 2015: 134,59 €
+für 2016: 136,21 €)
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40114555","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
