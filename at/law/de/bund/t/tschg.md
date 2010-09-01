@@ -64,7 +64,7 @@ in der jeweils geltenden Fassung nicht berührt.
 - 14. Zucht: vom Menschen kontrollierte Fortpflanzung von Tieren durch gemeinsames Halten geschlechtsreifer Tiere verschiedenen Geschlechts, gezielte Anpaarung oder das Heranziehen eines bestimmten Tieres zum Decken oder durch Anwendung anderer Techniken der Reproduktionsmedizin.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40096409","since":"2008-02-01","amended_by":"BGBl. I Nr. 35/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40120763","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
 **Verbot der Tierquälerei**
 § 5. (1) Es ist verboten, einem Tier ungerechtfertigt Schmerzen, Leiden oder Schäden zuzufügen oder es in schwere Angst zu versetzen.
@@ -107,9 +107,7 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, weitergibt oder ausstellt
 - 3. Maßnahmen, die zur fachgerechten Schädlingsbekämpfung oder zur Bekämpfung von Seuchen unerlässlich sind,
 - 4. Maßnahmen der Ausbildung von Diensthunden der Sicherheitsexekutive und des Bundesheeres, bei denen von besonders geschulten Personen unter Wahrung der Verhältnismäßigkeit Korallenhalsbänder angewendet werden. Unter einem Korallenhalsband ist ein Metallgliederhalsband mit Kehlkopfschutz mit schräg nach innen gerichteten abgerundeten metallenen Fortsätzen mit einem Drahtdurchmesser von mindestens 3,5 mm zu verstehen.
 (4) Das In-Verkehr-Bringen, der Erwerb und der Besitz von Gegenständen, die gemäß Abs. 2 Z 3 lit. a nicht verwendet werden dürfen, ist verboten. Ausgenommen sind der Erwerb und der Besitz von Korallenhalsbändern für die in Abs. 3 Z 4 genannten Zwecke.
-(5) Durch Verordnung
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 35/2008)
-- 2. hat der Bundesminister für Gesundheit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Inneres und dem Bundesminister für Landesverteidigung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden der Sicherheitsexekutive bzw. des Bundesheeres festzulegen.
+(5) Der Bundesminister für Gesundheit hat durch Verordnung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden - hinsichtlich der Sicherheitsexekutive im Einvernehmen mit dem Bundesminister für Inneres und hinsichtlich des Bundesheeres im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport - festzulegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40055111","since":"2005-01-01"} -->
@@ -284,18 +282,18 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, weitergibt oder ausstellt
 (2) Diese Bestimmung schließt nicht die Anwendung von Verfahren aus, die nur geringe oder vorübergehende Beeinträchtigungen des Wohlbefindens verursachen. Der Bundesminister für Gesundheit kann, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unter Berücksichtigung der Ziele und sonstigen Bestimmungen dieses Bundesgesetzes sowie des anerkannten Standes wissenschaftlicher Erkenntnisse durch Verordnung regeln, welche Methoden und Verfahren zur Zucht von Tieren jedenfalls verboten sind.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40055128","since":"2005-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40120768","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
 **Bewilligungen**
 § 23. Für Bewilligungen gelten, soweit nicht anderes bestimmt ist, die folgenden Bestimmungen:
-- 1. Die Behörde hat Bewilligungen nur auf Antrag zu erteilen.
+- 1. Die Behörde hat Bewilligungen nur auf Antrag zu erteilen. Örtlich zuständig für die Bewilligung ist die Behörde, in deren Sprengel die bewilligungspflichtige Haltung, Mitwirkung oder Verwendung von Tieren stattfindet oder stattfinden soll.
 - 2. Die Bewilligung ist zu erteilen, wenn die beantragte Tierhaltung den Bestimmungen dieses Bundesgesetzes und der auf dessen Grundlage erlassenen Verordnungen sowie dem anerkannten Stand der wissenschaftlichen Erkenntnisse entspricht und kein Tierhaltungsverbot entgegensteht.
 - 3. Bewilligungen können erforderlichenfalls befristet oder unter Auflagen oder unter Bedingungen erteilt werden.
 - 4. Eine befristete Bewilligung ist auf Antrag des Bewilligungsinhabers zu verlängern, wenn der Antrag vor Ablauf der Frist eingebracht wird und die Voraussetzungen für die Erteilung der Bewilligung weiterhin gegeben sind. Erforderlichenfalls sind die Bedingungen oder Auflagen (Z 3) abzuändern.
 - 5. Stellt die Behörde fest, dass die Tierhaltung nicht mehr den Bewilligungsvoraussetzungen entspricht oder die vorgeschriebenen Auflagen oder Bedingungen nicht eingehalten werden, hat sie mit Bescheid die zur Erreichung des rechtmäßigen Zustandes notwendigen Maßnahmen vorzuschreiben und dem Bewilligungsinhaber den Entzug der Bewilligung anzudrohen. Kommt der Bewilligungsinhaber innerhalb der im Bescheid festgesetzten Frist den Vorschreibungen nicht nach, hat die Behörde die Bewilligung zu entziehen. Die betroffenen Tiere sind abzunehmen und solchen Vereinigungen, Institutionen oder Personen zu übergeben, die Gewähr für eine diesem Bundesgesetz entsprechende Haltung bieten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40120769","since":"2010-08-19","amended_by":"BGBl. I Nr. 80/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40120785","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
 **2. Abschnitt**
 **Besondere Bestimmungen**
@@ -308,7 +306,7 @@ durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Hal
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 35/2008)
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40121316","since":"2010-08-19","amended_by":"BGBl. I Nr. 80/2010"} -->
+<!-- {"label":"§ 24a","id":"NOR40120770","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
 **Kennzeichnung und Registrierung von Hunden**
 § 24a. (1) Der Bundesminister für Gesundheit stellt zum Zwecke der Zurückführung entlaufener, ausgesetzter oder zurückgelassener Hunde auf ihren Halter für die Registrierung und Verwaltung der in Abs. 2 angeführten Daten im Sinne einer überregionalen Zusammenarbeit eine länderübergreifende Datenbank zur Verfügung. Er kann zu diesem Zweck bestehende elektronische Register heranziehen. Der Bundesminister für Gesundheit ist für diese Datenbank Auftraggeber gemäß § 4 Z 4 DSG 2000.
@@ -378,7 +376,7 @@ durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Hal
 (6) § 26 Abs. 3 gilt sinngemäß.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40121315","since":"2010-08-19","amended_by":"BGBl. I Nr. 80/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40120774","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
 **Verwendung von Tieren bei sonstigen Veranstaltungen**
 § 28. (1) Die Verwendung von Tieren bei sonstigen Veranstaltungen sowie die Mitwirkung von Tieren bei Film- und Fernsehaufnahmen bedarf einer behördlichen Bewilligung nach § 23, soweit
@@ -416,7 +414,7 @@ Eine Bewilligung der Verwendung oder Mitwirkung kann auch als Dauerbewilligung e
 (8) Die Ausfolgung von Tieren im Sinne des Abs. 1 an Personen, die ein Eigentumsrecht an diesen Tieren geltend machen, bedarf der Zustimmung der Behörde.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40120776","since":"2010-08-19","amended_by":"BGBl. I Nr. 80/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40121314","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
 **Haltung von Tieren im Rahmen gewerblicher Tätigkeiten**
 § 31. (1) Die Haltung von Tieren im Rahmen einer gewerblichen Tätigkeit (§ 1 der Gewerbeordnung, BGBl. Nr. 194/1994) bedarf einer Bewilligung nach § 23.
@@ -526,13 +524,16 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (7) Eine Verwaltungsübertretung liegt nicht vor, wenn eine in Abs. 1 bis 3 bezeichnete Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40055144","since":"2005-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40120779","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
 **Verbot der Tierhaltung**
-§ 39. (1) Die Behörde kann einer Person, die vom Gericht wegen Tierquälerei wenigstens einmal oder von der Verwaltungsbehörde wegen Verstoßes gegen die §§ 5, 6, 7 oder 8 mehr als einmal rechtskräftig bestraft wurde, die Haltung von Tieren aller oder bestimmter Arten für einen bestimmten Zeitraum oder auf Dauer verbieten, soweit dies mit Rücksicht auf das bisherige Verhalten der betreffenden Person erforderlich ist, damit eine Tierquälerei oder ein Verstoß gegen die §§ 5, 6, 7 oder 8 in Zukunft voraussichtlich verhindert wird. Dies gilt in gleicher Weise, wenn die Bestrafung nur wegen Fehlens der Zurechnungsfähigkeit unterblieben ist.
+§ 39. (1) Die Behörde kann einer Person, die vom Gericht wegen Tierquälerei wenigstens einmal oder von der Verwaltungsbehörde wegen Verstoßes gegen die §§ 5, 6, 7 oder 8 mehr als einmal rechtskräftig bestraft wurde, die Haltung von Tieren aller oder bestimmter Arten für einen bestimmten Zeitraum oder auf Dauer verbieten, soweit dies mit Rücksicht auf das bisherige Verhalten der betreffenden Person erforderlich ist, damit eine Tierquälerei oder ein Verstoß gegen die §§ 5, 6, 7 oder 8 in Zukunft voraussichtlich verhindert wird. Dies gilt in gleicher Weise, wenn die Bestrafung nur wegen Fehlens der Zurechnungsfähigkeit unterblieben oder die Staatsanwaltschaft auf Grund diversioneller Maßnahmen (§ 198 StPO) von der Strafverfolgung zurückgetreten ist.
 (2) Die Behörde kann ein solches Verbot lediglich androhen, wenn dies voraussichtlich ausreicht, um die betreffende Person in Zukunft von einer Tierquälerei oder von einem Verstoß gegen die §§ 5, 6, 7 oder 8 abzuhalten.
 (3) Wird ein Tier entgegen einem Verbot nach Abs. 1 gehalten, so hat es die Behörde ohne vorausgegangenes Verfahren abzunehmen und für seine vorläufige Verwahrung und Betreuung zu sorgen. Sie hat überdies den Verfall des Tieres auszusprechen.
-(4) Die Gerichte haben die nach dem Wohnsitz des Täters örtlich zuständige Bezirksverwaltungsbehörde von rechtskräftigen Verurteilungen gemäß § 222 StGB in Kenntnis zu setzen. Von der Einstellung eines Verfahrens wegen Verdacht des Verstoßes gegen § 222 StGB haben die Gerichte und die Staatsanwaltschaft die örtlich zuständige Bezirksverwaltungsbehörde dann in Kenntnis zu setzen, wenn der Verdacht eines Verstoßes gegen verwaltungsrechtliche Tierschutzbestimmungen besteht.
+(4) Die Gerichte haben die nach dem Wohnsitz des Täters örtlich zuständige Bezirksverwaltungsbehörde von rechtskräftigen Verurteilungen gemäß § 222 StGB in Kenntnis zu setzen. Von der Einstellung eines Verfahrens wegen Verdachtes des Verstoßes gegen § 222 StGB haben die Gerichte und die Staatsanwaltschaft die örtliche zuständige Bezirksverwaltungsbehörde dann in Kenntnis zu setzen, wenn
+- 1. die Einstellung auf Grund diversioneller Erledigung erfolgt ist, oder
+- 2. der Verdacht eines Verstoßes gegen verwaltungsrechtliche Tierschutzbestimmungen besteht.
+(5) Tierhaltungsverbote gemäß Abs. 1 gelten für das gesamte Bundesgebiet. Die Behörde ist verpflichtet, Tierhaltungsverbote der zuständigen Landesregierung zu melden. Die Landesregierungen haben einander unverzüglich von rechtskräftigen Bescheiden über Tierhaltungsverbote sowie deren allfällige Aufhebung in Kenntnis zu setzen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40055145","since":"2005-01-01"} -->
@@ -555,13 +556,30 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (7) Der Tierschutzombudsmann darf während seiner Funktionsperiode keine Tätigkeiten ausüben, die mit seinen Obliegenheiten unvereinbar oder geeignet sind, den Anschein der Befangenheit hervorzurufen.
 (8) Die Funktionsperiode des Tierschutzombudsmannes endet durch Ablauf der Bestellungsdauer, durch Verzicht oder durch begründete Abberufung.
 
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40120786","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
+
+**Tierschutzkommission, Tierschutzarbeitsplan und Tierschutzbericht**
+§ 41a. (1) Beim Bundesminister für Gesundheit wird eine Tierschutzkommission (Kommission) eingerichtet, die aus je einem Vertreter der im Nationalrat vertretenen politischen Parteien sowie vier vom Bundesminister für Gesundheit bestellten Experten, von denen zwei vom Bundesminister für Gesundheit und zwei vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nominiert werden, besteht.
+(2) Die Mitgliedschaft zur Kommission ist ein unentgeltliches Ehrenamt.
+(3) Den Vorsitz in der Kommission führt ein Vertreter des Bundesministers für Gesundheit.
+(4) Die Kommission hat ihre Tätigkeit durch eine Geschäftsordnung zu regeln.
+(5) Empfehlungen der Kommission sind in Anwesenheit von mindestens zwei Dritteln der Mitglieder mit zwei Drittel Mehrheit der abgegebenen Stimmen zu beschließen.
+(6) Die Kommission hat folgende Aufgaben:
+- 1. Beratung des Bundesministers für Gesundheit in Fragen des Tierschutzes;
+- 2. Empfehlungen an den Bundesminister für Gesundheit hinsichtlich Strategien zur Weiterentwicklung des Tierschutzes;
+- 3. Empfehlungen hinsichtlich politischer Schwerpunktsetzung für den Arbeitsplan des Bundesministers für Gesundheit gemäß Abs. 9.
+(7) Die Kommission ist berechtigt den Tierschutzrat mit der Ausarbeitung von Grundlagen zur Erfüllung der in Abs. 6 genannten Aufgaben zu beauftragen. Weiters ist die Kommission berechtigt, alle zur Erfüllung ihrer Aufgaben notwendigen Unterlagen, die beim Bundesminister für Gesundheit aufliegen, anzufordern wobei ihr vom Bundesminister oder über dessen Auftrag vom Tierschutzrat alle ihm verfügbaren einschlägigen Unterlagen zu überlassen sind.
+(8) Mit Zustimmung des Bundesministers für Gesundheit kann die Kommission weitere Experten mit beratender Stimme zu den Beratungen beiziehen, soweit dies für die Behandlung bestimmter Sachfragen erforderlich ist.
+(9) Der Bundesminister für Gesundheit erstellt einen mehrjährigen Arbeitsplan für sämtliche Belange des Tierschutzes und legt alle zwei Jahre dem Nationalrat einen Tierschutzbericht vor.
+
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40096422","since":"2008-02-01","amended_by":"BGBl. I Nr. 35/2008"} -->
+<!-- {"label":"§ 42","id":"NOR40120781","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
 **Tierschutzrat, Tierschutzbericht**
-§ 42. (1) Beim Bundesministerium für Gesundheit, Familie und Jugend wird ein Tierschutzrat (im Folgenden: Rat) eingerichtet.
+§ 42. (1) Beim Bundesministerium für Gesundheit wird ein Tierschutzrat (im Folgenden: Rat) eingerichtet.
 (2) Dem Rat haben als Mitglieder anzugehören:
-- 1. ein Vertreter des Bundesministeriums für Gesundheit, Familie und Jugend,
+- 1. ein Vertreter des Bundesministeriums für Gesundheit,
 - 2. ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
 - 3. ein je Land namhaft gemachter Tierschutzombudsmann,
 - 4. je ein Vertreter der Wirtschaftskammer Österreich, der Bundesarbeitskammer, der Präsidentenkonferenz der Landwirtschaftskammern und der österreichischen Tierärztekammer,
@@ -572,26 +590,46 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 - 9. ein Vertreter der Österreichischen Zoo-Organisation,
 - 10. ein Vertreter des Verbandes Österreichischer Tierschutzvereine,
 - 11. ein Vertreter der Tierschutzorganisation, die Österreich in der Eurogroup for Animals vertritt,
-- 12. die leitenden Fachorgane der Bundesländer, die mit dem Vollzug des TSchG betraut sind (Landesveterinärdirektoren).
-(3) Die Vertreter werden dem Bundesminister für Gesundheit, Familie und Jugend namhaft gemacht. Für jedes Mitglied des Tierschutzrates ist ein Stellvertreter namhaft zu machen, der das Mitglied bei dessen Verhinderung zu vertreten hat. Eine natürliche Person darf nur eine Mitgliedschaft ausüben. Die Vertreter gemäß Abs. 2 Z 4 bis 11 sowie deren Stellvertreter sind vom Bundesminister für Gesundheit, Familie und Jugend für eine Amtsdauer von fünf Jahren als Mitglieder zu bestellen. Der Bundesminister für Gesundheit, Familie und Jugend kann die Bestellung der namhaft gemachten Mitglieder sowie deren Vertreter nur verweigern oder sie ihres Amtes entheben, wenn
-- 1. die Bestellungsvoraussetzungen nach Abs. 2 nicht oder nicht mehr mehr vorliegen oder
-- 2. das Mitglied oder die entsendende Stelle dies beantragt oder
-- 3. nicht in der Lage ist, die Verpflichtungen, die sein Amt mit sich bringt, ordnungsgemäß zu erfüllen.
-(4) Der Bundesminister für Gesundheit, Familie und Jugend bestellt den Vorsitzenden und dessen Stellvertreter im Einvernehmen mit dem Bundesminister für Justiz und nach Anhörung des Rates. Der Vorsitzende und dessen Stellvertreter des Beirates werden auf vier Jahre bestellt. Eine Wiederbestellung ist möglich. Eine vorzeitige Abberufung des Vorsitzenden und dessen Stellvertreters erfolgt durch den Bundesminister für Gesundheit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Justiz und nach Anhörung des Rates.
-(4a) Zu einem Beschluss des Rates ist die Anwesenheit von mehr als der Hälfte der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Der Bundesminister für Gesundheit, Familie und Jugend erlässt die Geschäftsordnung auf Vorschlag des Rates durch Verordnung. Es können weitere Experten, die dem Rat nicht angehören, zu Beratungen beigezogen werden, entgeltliche Beratung allerdings nur mit Zustimmung des Bundesministers für Gesundheit, Familie und Jugend.
+- 12. (Anm.: aufgehoben durch BGBl. I Nr. 80/2010)
+(3) Eine natürliche Person darf nur eine Mitgliedschaft ausüben. Für jedes Mitglied des Tierschutzrates ist ein Stellvertreter vorzusehen, der das Mitglied bei dessen Verhinderung zu vertreten hat. Die Vertreter gemäß Abs. 2 Z 1 bis 4 sowie deren Stellvertreter werden dem Bundesminister für Gesundheit namhaft gemacht. Die Nominierung der Vertreter gemäß Abs. 2 Z 5 bis 11 sowie deren Stellvertreter erfolgt in Form von Dreiervorschlägen durch die jeweils genannten Einrichtungen. Der Bundesminister für Gesundheit bestellt auf Grund der eingebrachten Dreiervorschläge die Vertreter gemäß Abs. 2 Z 5 bis 11 sowie deren Stellvertreter als Mitglieder für eine Amtsdauer von fünf Jahren. Der Bundesminister für Gesundheit kann die Mitglieder ihres Amtes entheben, wenn
+- 1. die Bestellungsvoraussetzungen nach Abs. 2 nicht mehr vorliegen oder
+- 2. das Mitglied dies beantragt oder
+- 3. das Mitglied nicht in der Lage ist, die Verpflichtungen, die sein Amt mit sich bringt, ordnungsgemäß zu erfüllen.
+(4) Der Bundesminister für Gesundheit bestellt den Vorsitzenden und dessen Stellvertreter nach Anhörung des Rates. Der Vorsitzende und dessen Stellvertreter werden auf vier Jahre bestellt. Eine Wiederbestellung ist möglich. Eine vorzeitige Abberufung des Vorsitzenden und dessen Stellvertreters erfolgt durch den Bundesminister für Gesundheit und nach Anhörung des Rates.
+(4a) Zu einem Beschluss des Rates ist die Anwesenheit von mehr als der Hälfte der Mitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Der Bundesminister für Gesundheit erlässt die Geschäftsordnung durch Verordnung. Es können weitere Experten, die dem Rat nicht angehören, zu Beratungen beigezogen werden, entgeltliche Beratung allerdings nur mit Zustimmung des Bundesministers für Gesundheit.
 (5) Die Tätigkeit der Mitglieder im Rat ist ehrenamtlich. Allfällige Reisekosten sind den Mitgliedern des Rates oder deren Stellvertretern bzw. beigezogenen Experten nach der höchsten Gebührenstufe der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen.
-(6) Die im Bundesministerium für Gesundheit, Familie und Jugend eingerichtete Geschäftsstelle des Rates dient der Unterstützung des Vorsitzenden. Anfragen an den Tierschutzrat sowie Anfragen hinsichtlich Informationen über die Tätigkeiten und Beschlüsse des Tierschutzrates sind an das Bundesministerium für Gesundheit, Familie und Jugend zu richten.
-(7) Zu den Aufgaben des Tierschutzrates zählen:
-- 1. Beratung des Bundesministers für Gesundheit, Familie und Jugend in Fragen des Tierschutzes,
-- 2. Erstellen von Stellungnahmen zu Verordnungsentwürfen auf Grund dieses Bundesgesetzes,
-- 3. Erarbeitung von Richtlinien, die für eine einheitliche Vollziehung dieses Bundesgesetzes in den Ländern notwendig sind,
-- 4. Beantwortung von Anfragen und Formulierung von Empfehlungen, die sich aus dem Vollzug dieses Bundesgesetzes ergeben,
-- 5. Evaluierung des Vollzugs dieses Bundesgesetzes sowie Erarbeiten von Vorschlägen zur Verbesserung des Vollzugs,
-- 6. Erstellung eines zu veröffentlichenden Berichtes über die Tätigkeit des Tierschutzrates.
-- 7. Abgabe von Stellungnahmen zu Verordnungsentwürfen aufgrund des Tiertransportgesetzes 2007 sowie Erarbeitung von Richtlinien für die praktische Umsetzung der Verordnung (EG) Nr. 1/2005.
+(6) Die im Bundesministerium für Gesundheit eingerichtete Geschäftsstelle des Rates dient der Unterstützung des Vorsitzenden. Anfragen an den Tierschutzrat sowie Anfragen hinsichtlich Informationen über die Tätigkeiten und Beschlüsse des Tierschutzrates sind an das Bundesministerium für Gesundheit zu richten.
+(7) Die Aufgaben des Tierschutzrates sind:
+- 1. Beratung der Kommission und des Bundesministers für Gesundheit in Fragen des Tierschutzes,
+- 2. Erstellung und Abgabe von Stellungnahmen zu Verordnungsentwürfen auf Grund dieses Bundesgesetzes,
+- 3. Erstellung und Abgabe von Stellungnahmen zu Verordnungsentwürfen auf Grund des Tiertransportgesetzes 2007,
+- 4. Erstellung von Stellungnahmen und Unterlagen im Auftrag des Bundesministers für Gesundheit oder der Kommission,
+- 5. Ausarbeitung von Entscheidungsgrundlagen aufgrund wissenschaftlicher und praktischer Erkenntnisse und Abgabe wissenschaftlicher Stellungnahmen, Empfehlungen und Antworten im Auftrag des Bundesministers für Gesundheit im Bereich des Tierschutzes unter Berücksichtigung europarechtlicher Vorgaben, ökonomischer Gegebenheiten und praktischer Umsetzungsmöglichkeiten,
+- 6. Erstellung eines jährlichen Berichtes über die Entwicklungen der wissenschaftlichen Erkenntnisse unter besonderer Berücksichtigung der internationalen Vorgehensweise,
+- 7. Erstattung von Vorschlägen über inhaltliche Schwerpunkte für einen Arbeitsplan gemäß § 41a Abs. 9,
+- 8. Erstellung eines zu veröffentlichenden Berichtes über die Tätigkeit des Tierschutzrates.
 (8) Die Organe der Länder sind verpflichtet, dem Rat auf Verlangen alle zur Besorgung seiner Aufgaben erforderlichen Auskünfte zu erteilen.
-(9) Vom Bundesminister für Gesundheit, Familie und Jugend können Stellungnahmen gemäß Abs. 7 Z 2 und Richtlinien gemäß Abs. 7 Z 3 nach Anhörung des Tierschutzrates in den Amtlichen Veterinärnachrichten kundgemacht werden.
-(10) Der Bundesminister für Gesundheit, Familie und Jugend hat dem Nationalrat nach Befassung des Tierschutzrates alle zwei Jahre einen Tierschutzbericht vorzulegen.
+(9) Vom Bundesminister für Gesundheit können Stellungnahmen gemäß Abs. 7 Z 2 und gemäß Abs. 7 Z 3 nach Anhörung des Tierschutzrates in den Amtlichen Veterinärnachrichten kundgemacht werden.
+(10) (Anm.: aufgehoben durch BGBl. I Nr. 80/2010)
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40120787","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
+
+**Vollzugsbeirat**
+§ 42a. (1) Beim Bundesminister für Gesundheit wird ein Vollzugsbeirat eingerichtet.
+(2) Dem Vollzugsbeirat haben als Mitglieder anzugehören:
+- 1. je ein Vertreter des Bundesministeriums für Gesundheit und des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 2. die leitenden Fachorgane der Bundesländer, die mit dem Vollzug des Tierschutzgesetzes betraut sind (Landesveterinärdirektoren);
+- 3. der Tierschutzombudsmann des Bundeslandes, welches in der Landeshauptmännerkonferenz jeweils den Vorsitz führt, als Sprecher der Tierschutzombudsmänner.
+Die Mitglieder werden dem Bundesminister für Gesundheit namhaft gemacht; für jedes Mitglied ist ein Stellvertreter namhaft zu machen, der das Mitglied bei dessen Verhinderung zu vertreten hat. Eine natürliche Person darf nur eine Mitgliedschaft ausüben. Der Vorsitzende des Tierschutzrates (§ 42) ist zu den Sitzungen des Vollzugsbeirates beizuziehen; er besitzt beratende Funktion und hat kein Stimmrecht.
+(3) Die Tätigkeit der Mitglieder im Vollzugsbeirat ist ehrenamtlich. Allfällige Reisekosten sind den Mitgliedern des Vollzugsbeirates nach der höchsten Gebührenstufe der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen.
+(4) Den Vorsitz im Vollzugsbeirat führt das leitende Fachorgan des Bundeslandes, welches in der Landeshauptmännerkonferenz jeweils den Vorsitz führt.
+(5) Der Vollzugsbeirat hat seine Tätigkeit durch eine Geschäftsordnung zu regeln.
+(6) Beschlüsse des Beirates sind in Anwesenheit von mindestens zwei Dritteln der Mitglieder mit zwei Drittel der abgegebenen Stimmen zu beschließen.
+(7) Die Aufgaben des Vollzugsbeirates sind:
+- 1. Erarbeitung von Richtlinien, die für die einheitliche Vollziehung dieses Bundesgesetzes in den Ländern notwendig sind;
+- 2. Erarbeitung von Richtlinien für den den Vollzug des Tierschutzes beim Transport;
+- 3. Erstattung von Vorschlägen für den mehrjährigen Arbeitsplan des Bundesministers für Gesundheit gemäß § 41a Abs. 9 aus Sicht des Vollzuges.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40055148","since":"2005-01-01"} -->
@@ -649,20 +687,18 @@ ____________________________________________________________________
 § 45. Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten. Durchführungsmaßnahmen, die für eine mit dem In-Kraft-Treten der neuen bundesgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind, können von demselben Tag an gesetzt werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40055151","since":"2005-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40120783","since":"2010-09-01","amended_by":"BGBl. I Nr. 80/2010"} -->
 
 **Umsetzungshinweis**
 § 46. Dieses Bundesgesetz dient der Umsetzung folgender Rechtsakte der Europäischen Gemeinschaft:
-- 1. Richtlinie 91/629/EWG über Mindestanforderungen für den Schutz von Kälbern, ABl. Nr. L 340 vom 11.12.1991 S. 28, in der Fassung der Richtlinie 97/2/EG, ABl. Nr. L 25 vom 28.01.1997
-S. 24, der Entscheidung 97/182/EG, ABl. Nr. L 76 vom 18.03.1997
-S. 30 und der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05.2003 S. 1,
-- 2. Richtlinie 91/630/EWG über Mindestanforderungen für den Schutz von Schweinen, ABl. Nr. L 340 vom 11.12.1991 S. 33, in der Fassung der Richtlinie 2001/88/EG, ABl. Nr. L 316 vom 01.12.2001 S. 1, der Richtlinie 2001/93/EG, ABl. Nr. L 316 vom 01.12.2001 S. 36 und der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05.2003 S. 1,
+- 1. Richtlinie 2008/119/EG über Mindestanforderungen für den Schutz von Kälbern, ABl. Nr. L 10 vom 15.1.2009 S. 7,
+- 2. Richtlinie 2008/120/EG über Mindestanforderungen für den Schutz von Schweinen, ABl. Nr. L 47 vom 18.2.2009 S. 5,
 - 3. Richtlinie 93/119/EG über den Schutz von Tieren zum Zeitpunkt der Schlachtung oder Tötung, ABl. Nr. L 340 vom 31.12.1993
 S. 21, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05.2003 S. 1,
-- 4. Richtlinie 98/58/EG über den Schutz landwirtschaftlicher Nutztiere, ABl. Nr. L 221 vom 08.08.1998 S. 23, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05.2003
-S. 1,
+- 4. Richtlinie 98/58/EG über den Schutz landwirtschaftlicher Nutztiere, ABl. Nr. L 221 vom 08.08.1998 S. 23, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05.2003 S. 1,
 - 5. Richtlinie 1999/22/EG über die Haltung von Wildtieren in Zoos, ABl. Nr. L 94 vom 09.04.1999 S. 24,
-- 6. Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen, ABl. Nr. L 203 vom 03.08.1999 S. 53, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05.2003 S. 1.
+- 6. Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen, ABl. Nr. L 203 vom 03.08.1999 S. 53, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05.2003 S. 1,
+- 7. Richtlinie 2007/43/EG mit Mindestvorschriften zum Schutz von Masthühnern, ABl. L 182 vom 12.7.2007 S. 19.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40055152","since":"2005-01-01"} -->
