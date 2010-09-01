@@ -989,6 +989,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 - 2. in der Krankenversicherung überdies für die Dauer der Untersuchungshaft;
 - 3. in der Pensionsversicherung überdies, solange sich der Anspruchsberechtigte im Ausland aufhält.
 (2) Das Ruhen von Pensionsansprüchen gemäß Abs. 1 tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt oder der Auslandsaufenthalt in einem Kalenderjahr nicht zwei Monate überschreitet.
+(2a) Das Ruhen von Leistungsansprüchen tritt ferner in den Fällen des Abs. 1 Z 1 und 2 nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes oder die Untersuchungshaft durch Hausarrest nach § 173a der Strafprozessordnung 1975 vollzogen wird.
 (3) Im Falle des Abs. 1 Z. 3 tritt ferner das Ruhen nicht ein,
 - 1. wenn durch ein zwischenstaatliches Übereinkommen oder durch eine Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, zur Wahrung der Gegenseitigkeit anderes bestimmt wird;
 - 2. wenn der Versicherungsträger dem Anspruchsberechtigten die Zustimmung zum Auslandsaufenthalt erteilt;
