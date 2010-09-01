@@ -451,10 +451,12 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 (4) Die laufenden Geschäfte des Behindertenausschusses hat die Landesstelle des Bundesamtes für Soziales und Behindertenwesen zu führen.
 
 ## Art. 2 § 13a
-<!-- {"label":"Art. 2 § 13a","id":"NOR12116783","since":"1999-01-13","amended_by":"BGBl. I Nr. 17/1999"} -->
+<!-- {"label":"Art. 2 § 13a","id":"NOR40120865","since":"2010-09-01"} -->
 
 **Berufungskommission**
-§ 13a. Beim Bundesministerium für Arbeit, Gesundheit und Soziales wird die Berufungskommission errichtet, die in den von diesem Bundesgesetz bestimmten Fällen (§ 19a Abs. 2a) zu entscheiden hat. Die Berufungskommission hat in Senaten zu entscheiden. Die Anzahl der Senate ist vom Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Justiz nach Maßgabe der zu erledigenden Geschäftsfälle durch Verordnung zu bestimmen.
+§ 13a. (1) Beim Bundesministerium für Arbeit, Gesundheit und Soziales wird die Berufungskommission errichtet, die in den von diesem Bundesgesetz bestimmten Fällen (§ 19a Abs. 2a) zu entscheiden hat. Die Berufungskommission hat in Senaten zu entscheiden. Die Anzahl der Senate ist vom Bundesminister für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Justiz nach Maßgabe der zu erledigenden Geschäftsfälle durch Verordnung zu bestimmen.
+(2) Die Mitglieder der Berufungskommission sind gemäß Art. 20 Abs. 2 B-VG bei der Ausübung ihres Amtes an keine Weisungen gebunden.
+(3) Die Berufungskommission unterliegt der Aufsicht des Bundesministers für Arbeit, Soziales und Konsumentenschutz. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann sich im Rahmen seines Aufsichtrechtes von der Berufungskommission über alle Gegenstände der Geschäftsführung unterrichten lassen.
 
 ## Art. 2 § 13b
 <!-- {"label":"Art. 2 § 13b","id":"NOR40035640","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -514,7 +516,7 @@ Wird ein Mitglied seines Amtes enthoben, so ist solange sein Stellvertreter hera
 (8) Entscheidungen der Berufungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungswege. Die Beschwerde an den Verwaltungsgerichtshof ist zulässig.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40097809","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40120866","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
 
 **Feststellung der Begünstigung**
 § 14. (1) Als Nachweis für die Zugehörigkeit zum Kreis der begünstigten Behinderten gilt der letzte rechtskräftige Bescheid über die Einschätzung des Grades der Minderung der Erwerbsfähigkeit mit mindestens 50 vH
@@ -523,7 +525,7 @@ Wird ein Mitglied seines Amtes enthoben, so ist solange sein Stellvertreter hera
 - c) eines Landeshauptmannes (des Bundesministers für Arbeit, Gesundheit und Soziales) in Verbindung mit der Amtsbescheinigung gemäß § 4 des Opferfürsorgegesetzes;
 - d) in Vollziehung der landesgesetzlichen Unfallfürsorge (§ 3 Z 2 Beamten-Kranken- und Unfallversicherungsgesetz, BGBl. Nr. 200/1967).
 Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt zugleich als Feststellung des Grades der Behinderung. Die Zugehörigkeit zum Personenkreis der begünstigten Behinderten (§ 2) auf Grund der in lit. a bis d genannten Nachweise erlischt mit Ablauf des dritten Monates, der dem Eintritt der Rechtskraft des jeweiligen Bescheides bzw. Urteiles folgt, sofern nicht der begünstigte Behinderte innerhalb dieser Frist gegenüber dem Bundesamt für Soziales und Behindertenwesen erklärt, weiterhin dem Personenkreis der nach diesem Bundesgesetz begünstigten Behinderten angehören zu wollen.
-(2) Liegt ein Nachweis im Sinne des Abs. 1 nicht vor, hat auf Antrag des Behinderten das Bundesamt für Soziales und Behindertenwesen unter Mitwirkung von ärztlichen Sachverständigen den Grad der Behinderung einzuschätzen und bei Zutreffen der im § 2 Abs. 1 angeführten sonstigen Voraussetzungen die Zugehörigkeit zum Kreis der nach diesem Bundesgesetz begünstigten Behinderten (§ 2) sowie den Grad der Behinderung (Abs. 3) festzustellen. Hinsichtlich der ärztlichen Sachverständigen ist § 90 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, anzuwenden. Die Begünstigungen nach diesem Bundesgesetz werden mit dem Zutreffen der Voraussetzungen, frühestens mit dem Tag des Einlangens des Antrages beim Bundesamt für Soziales und Behindertenwesen wirksam. Sie werden jedoch mit dem Ersten des Monates wirksam, in dem der Antrag eingelangt ist, wenn dieser unverzüglich nach dem Eintritt der Behinderung (Abs. 3) gestellt wird. Die Begünstigungen erlöschen mit Ablauf des Monates, der auf die Zustellung des Bescheides folgt, mit dem der Wegfall der Voraussetzungen für die Zugehörigkeit zum Kreis der begünstigten Behinderten rechtskräftig ausgesprochen wird.
+(2) Liegt ein Nachweis im Sinne des Abs. 1 nicht vor, hat auf Antrag des Menschen mit Behinderung das Bundesamt für Soziales und Behindertenwesen unter Mitwirkung von ärztlichen Sachverständigen den Grad der Behinderung nach den Bestimmungen der Einschätzungsverordnung (BGBl. II Nr. 261/2010) einzuschätzen und bei Zutreffen der im § 2 Abs. 1 angeführten sonstigen Voraussetzungen die Zugehörigkeit zum Kreis der nach diesem Bundesgesetz begünstigten Behinderten (§ 2) sowie den Grad der Behinderung festzustellen. Hinsichtlich der ärztlichen Sachverständigen ist § 90 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, anzuwenden. Die Begünstigungen nach diesem Bundesgesetz werden mit dem Zutreffen der Voraussetzungen, frühestens mit dem Tag des Einlangens des Antrages beim Bundesamt für Soziales und Behindertenwesen wirksam. Sie werden jedoch mit dem Ersten des Monates wirksam, in dem der Antrag eingelangt ist, wenn dieser unverzüglich nach dem Eintritt der Behinderung (Abs. 3) gestellt wird. Die Begünstigungen erlöschen mit Ablauf des Monates, der auf die Zustellung des Bescheides folgt, mit dem der Wegfall der Voraussetzungen für die Zugehörigkeit zum Kreis der begünstigten Behinderten rechtskräftig ausgesprochen wird.
 (3) Der Bundesminister für Arbeit, Gesundheit und Soziales ist ermächtigt, nach Anhörung des Bundesbehindertenbeirates gemäß § 8 BBG durch Verordnung nähere Bestimmungen über die Feststellung des Grades der Behinderung festzulegen. Diese Bestimmungen haben die Auswirkungen der Funktionsbeeinträchtigungen auf das allgemeine Erwerbsleben zu berücksichtigen und auf den Stand der medizinischen Wissenschaft Bedacht zu nehmen.
 (4) Ein Antrag, der bei einer nicht zuständigen Behörde oder einem Sozialversicherungsträger eingebracht wird, ist unverzüglich an das Bundesamt für Soziales und Behindertenwesen weiterzuleiten. Der Antrag gilt als zu dem Zeitpunkt beim Bundesamt für Soziales und Behindertenwesen eingebracht, an dem er bei der nicht zuständigen Behörde eingelangt ist.
 (5) Anträge von begünstigten Behinderten (§ 2) auf Neufestsetzung des Grades der Behinderung wegen Änderung des Leidenszustandes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit der letzten rechtskräftigen Feststellung noch kein Jahr verstrichen ist. Dies gilt nicht, wenn eine offenkundige Änderung des Leidenszustandes glaubhaft geltend gemacht wird.
@@ -763,26 +765,25 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 § 25a. Durch die Bestimmungen der §§ 6 Abs. 1a, 7a bis 7r sowie 24a bis 24f dieses Bundesgesetzes wird die Richtlinie 2000/78/EG des Rates vom 27. November 2000 zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303, für den Bereich der Menschen mit Behinderungen im Rahmen der Gesetzgebungskompetenz des Bundes umgesetzt.
 
 ## Art. 3 § 26
-<!-- {"label":"Art. 3 § 26","id":"NOR40066806","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 3 § 26","id":"NOR40120868","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
 
 **Vollziehung**
 § 26. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - a) hinsichtlich der Bestimmungen des Art. I des Bundesgesetzes vom 27. September 1988, BGBl. Nr. 721 und des § 19a Abs. 1 (Verfassungsbestimmungen) die Bundesregierung;
-- b) hinsichtlich der Bestimmungen des § 7b Abs. 2 der Bundesminister für Wirtschaft und Arbeit;
-- c) hinsichtlich der Bestimmungen der §§ 7b bis 7k und 7o, soweit es Angelegenheiten des Bundesdienstes betrifft, die Bundesregierung;
-- d) hinsichtlich der Bestimmungen der §§ 7l bis 7n die Bundesregierung;
-- e) hinsichtlich des § 7r die Länder;
-- f) hinsichtlich der Bestimmungen des § 16 Abs. 3 und des § 23, soweit sie Verwaltungsabgaben betreffen, der Bundeskanzler;
-- g) hinsichtlich der Bestimmungen des § 18 Abs. 2 bis 4 der Bundesminister für Justiz;
-- h) hinsichtlich der Bestimmungen des § 23, soweit sie bundesgesetzlich geregelte Gebühren und Verkehrsteuern betreffen, der Bundesminister für Finanzen und
-- i) hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz,
-- j) mit der Wahrnehmung der dem Bund nach Art. 15 Abs. 8 B VG hinsichtlich der §§ 24a bis 24f zustehenden Rechte ist der Bundesminister für Wirtschaft und Arbeit betraut.
+- b) hinsichtlich der Bestimmungen der §§ 7b bis 7k und 7o, soweit es Angelegenheiten des Bundesdienstes betrifft, die Bundesregierung;
+- c) hinsichtlich der Bestimmungen der §§ 7l bis 7n die Bundesregierung;
+- d) hinsichtlich des § 7r die Länder;
+- e) hinsichtlich der Bestimmungen des § 16 Abs. 3 und des § 23, soweit sie Verwaltungsabgaben betreffen, der Bundeskanzler;
+- f) hinsichtlich der Bestimmungen des § 18 Abs. 2 bis 4 der Bundesminister für Justiz;
+- g) hinsichtlich der Bestimmungen des § 23, soweit sie bundesgesetzlich geregelte Gebühren und Verkehrsteuern betreffen, der Bundesminister für Finanzen und
+- h) hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.
 
 ## Art. 3 § 27
-<!-- {"label":"Art. 3 § 27","id":"NOR40035654","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 3 § 27","id":"NOR40120869","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
 
 **Übergangsbestimmungen**
-§ 27. (1) Bis zum Inkrafttreten der Verordnung gemäß § 14 Abs. 3 sind für die Einschätzung des Grades der Behinderung die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, mit der Maßgabe sinngemäß anzuwenden, daß Gesundheitsschädigungen mit einem Ausmaß von weniger als 20 vH außer Betracht zu lassen sind, sofern eine solche Gesundheitsschädigung im Zusammenwirken mit einer anderen Gesundheitsschädigung keine wesentliche Funktionsbeeinträchtigung verursacht.
+§ 27. (1) In am 1. September 2010 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Einschätzung des Grades der Behinderung die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, mit der Maßgabe anzuwenden, dass Gesundheitsschädigungen mit einem Ausmaß von weniger als 20 vH außer Betracht zu lassen sind, sofern eine solche Gesundheitsschädigung im Zusammenwirken mit einer anderen Gesundheitsschädigung keine wesentliche Funktionsbeeinträchtigung verursacht. Dies gilt bis 31. August 2013 auch für Verfahren nach § 14, sofern zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes ein rechtskräftiger Bescheid, mit dem über die Zugehörigkeit zum Personenkreis der begünstigten Behinderten abgesprochen wurde oder ein rechtskräftiger Bescheid nach den Bestimmungen der §§ 40ff des Bundesbehindertengesetzes vorliegt.
+(1a) Im Falle eines Antrages auf Neufestsetzung des Grades der Behinderung nach Ablauf des 31. August 2013 hat die Einschätzung unter Zugrundelegung der Bestimmungen der Einschätzungsverordnung (BGBl. II Nr. 261/2010) zu erfolgen. Im Falle einer von Amts wegen durchgeführten Nachuntersuchung bleibt – bei objektiv unverändertem Gesundheitszustand – der festgestellte Grad der Behinderung unberührt.
 (2) Nachweise der Begünstigung im Sinne des § 14 Abs. 1 in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung, die bis zum 31. Dezember 1998 in Rechtskraft erwachsen sind, werden durch das Inkrafttreten des Bundesgesetzes BGBl. I Nr. 17/1999 nicht berührt.
 (3) § 8 Abs. 4 ist auf Anträge auf Zustimmung zur Kündigung anzuwenden, die ab dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 17/1999 eingebracht werden.
 (4) Die Bestimmung des § 8 Abs. 6 lit.b findet auf jene Dienstverhältnisse Anwendung, die nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 17/1999 neu begründet werden.
