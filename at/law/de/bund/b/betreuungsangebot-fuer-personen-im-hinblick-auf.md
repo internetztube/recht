@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40117423","since":"2010-04-23","amended_by":"BGBl. II Nr. 121/2010"} -->
+<!-- {"label":"Art. 1","id":"NOR40121591","since":"2010-09-09","amended_by":"BGBl. II Nr. 290/2010"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -115,8 +115,7 @@ language_status: "official"
 | Psychosozialer Dienst Amstetten |
 | Hauptplatz 37 |
 | 3300 Amstetten |
-| Suchtberatung der Caritas |
-| Psychosozialer Dienst Krems |
+| Suchtberatung der Caritas Psychosozialer Dienst Krems |
 | Bahnzeile 1 |
 | 3500 Krems |
 | Suchtberatung der Caritas |
@@ -132,23 +131,40 @@ language_status: "official"
 | Landstraße 29 |
 | 3910 Zwettl |
 | Stationäres Betreuungsangebot |
-| Anton-Proksch-Institut |
-| Langzeittherapiestation Mödling |
+| Anton-Proksch-Institut Langzeittherapiestation Mödling |
 | Husarentempelgasse 3 |
 | 2340 Mödling |
 | Landesklinikum Mostviertel Amstetten/Mauer |
 | Drogenstation Pavillon 9 |
 | Hausmeningerstraße 221 |
 | 3362 Mauer/Amstetten |
-| Verein Grüner Kreis |
-| 2872 Mönichkirchen Nr.25 |
-| Zukunftsschmiede Voggeneder GmbH |
-| Therapeutische Einrichtung zur Rehabilitation |
-| und Integration ehemaliger drogen-, alkohol- und |
-| medikamentenabhängiger Personen |
-| Rauchengern Nr.8 |
-| 3021 Pressbaum |
-| Verwaltung: 1130 Wien, Bergenstammgasse 9b/8 |
+| Verein Grüner Kreis – „Berghof“ |
+| Königsberg 10 |
+| 2842 Thomasberg |
+| Verein Grüner Kreis – „Binder“ |
+| Mönichkirchen Nr. 99 |
+| 2872 Mönichkirchen |
+| Verein Grüner Kreis – „Ettlhof“ |
+| Spratzau 32 |
+| 2813 Lichtenegg |
+| Verein Grüner Kreis – „Marienhof“ |
+| Ausschlag-Zöbern 3-5 |
+| 2870 Aspang |
+| Verein Grüner Kreis – „Meierhof“ |
+| Unternberg 38 |
+| 2870 Aspang |
+| Verein Grüner Kreis – „Treinthof“ |
+| Hosien 3 |
+| 2851 Krumbach |
+| Verein Grüner Kreis – „Villa“ |
+| Maierhöfenstraße 18 |
+| 2851 Krumbach |
+| Verein Grüner Kreis – „Waldheimat“ |
+| Unterhöfen 92 |
+| 2872 Mönichkirchen |
+| Zukunftsschmiede Voggeneder GmbH Therapeutische Einrichtung zur Rehabilitation und Integration ehemaliger drogen-, alkohol-, und medikamentenabhängiger Personen |
+| Rauchengern Nr. 8 |
+| 3021 Pressbaum Verwaltung: 1130 Wien, Bergenstammgasse 9b/8 |
 - 4. in Oberösterreich:
 Ambulantes Betreuungsangebot
 Circle Jugend- und Drogenberatungsstelle Richard-Wagner-Straße 3
@@ -239,11 +255,11 @@ Wagner-Jauregg-Weg 15
 | 8071 Hausmannstätten |
 | Landesnervenklinik Sigmund Freud |
 | Abteilung für Abhängigkeitserkrankungen |
-| Wagner Jauregg-Platz 13 |
+| Wagner Jauregg - Platz 13 |
 | 8053 Graz |
 | Sozialmedizinisches Zentrum Liebenau |
 | Verein für praktische Sozialmedizin |
-| Liebenauer Hauptstraße 102 - 104a |
+| Liebenauer Hauptstraße 102 – 104a |
 | 8041 Graz |
 | Verein für psychische und soziale Lebensberatung |
 | Drogenberatung |
@@ -260,8 +276,11 @@ Wagner-Jauregg-Weg 15
 | Stationäres Betreuungsangebot |
 | Landesnervenklinik Sigmund Freud |
 | Abteilung für Abhängigkeitserkrankungen |
-| Wagner Jauregg-Platz 13 |
+| Wagner Jauregg – Platz 13 |
 | 8053 Graz |
+| Verein Grüner Kreis – „Johnsdorf“ |
+| Johnsdorf 1 |
+| 8350 Fehring |
 - 7. in Tirol:
 | Ambulantes Betreuungsangebot |
 | Ambulante Suchtpräventionsstelle der |
