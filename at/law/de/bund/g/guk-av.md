@@ -13,22 +13,21 @@ language_status: "official"
 # Gesundheits- und Krankenpflege-Ausbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12143455","since":"1999-06-19"} -->
+<!-- {"label":"§ 1","id":"NOR40121710","since":"2010-09-14","amended_by":"BGBl. II Nr. 296/2010"} -->
 
 **1. Abschnitt**
 **Ausbildung**
-Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege,
-Allgemeines
-§1. (1) Die Ausbildung in einem gehobenen Dienst für Gesundheits- und Krankenpflege dauert drei Jahre und umfaßt mindestens 4 600 Stunden in Theorie und Praxis.
+**Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, Allgemeines**
+§ 1. (1) Die Ausbildung in einem gehobenen Dienst für Gesundheits- und Krankenpflege dauert drei Jahre und umfaßt mindestens 4 600 Stunden in Theorie und Praxis.
 (2) Die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege findet an Schulen für allgemeine Gesundheits- und Krankenpflege statt.
 (3) Die spezielle Grundausbildung in der Kinder- und Jugendlichenpflege findet an Schulen für Kinder- und Jugendlichenpflege statt.
 (4) Die spezielle Grundausbildung in der psychiatrischen Gesundheits- und Krankenpflege findet an Schulen für psychiatrische Gesundheits- und Krankenpflege statt.
 (5) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter. Die weibliche Form von „Krankenpfleger“ lautet „Krankenschwester“.
-(6) Sofern in dieser Verordnung auf Bundesgesetze verwiesen wird, beziehen sich diese Verweisungen auf folgende Fassungen:
-- 1. Mutterschutzgesetz1979, BGBl. Nr.221, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.123/1998,
-- 2. Eltern-Karenzurlaubsgesetz, BGBl. Nr.651/1989, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.123/1998,
-- 3. Wehrgesetz1990, BGBl. Nr.305, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.121/1998,
-- 4. Zivildienstgesetz1986, BGBl. Nr.679, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.29/1998.
+(6) Sofern in dieser Verordnung auf nachstehende Bundesgesetze verwiesen wird, sind sie in folgender Fassung anzuwenden:
+- 1. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010,
+- 2. Mutterschutzgesetz 1979, BGBl. Nr. 221, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010,
+- 3. Wehrgesetz 2001, BGBl. I Nr. 146, in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009,
+- 4. Zivildienstgesetz 1986, BGBl. Nr. 679, in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2009.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12143456","since":"1999-06-19"} -->
@@ -182,20 +181,20 @@ Ausgenommen hievon sind Zeiten der theoretischen Ausbildung im schulautonomen Be
 - 2. dies zur Erreichung der Ausbildungsziele erforderlich ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12143467","since":"1999-06-19"} -->
+<!-- {"label":"§ 13","id":"NOR40121711","since":"2010-09-14","amended_by":"BGBl. II Nr. 296/2010"} -->
 
 **Unterbrechung der Ausbildung**
-§13. (1) Die Ausbildung ist vorbehaltlich Abs.2 ohne Unterbrechung durchzuführen.
+§ 13. (1) Die Ausbildung ist vorbehaltlich Abs. 2 ohne Unterbrechung durchzuführen.
 (2) Eine Unterbrechung der Ausbildung ist aus folgenden Gründen zulässig:
-- 1. für Zeiträume, für die das Mutterschutzgesetz1979 in den §§3 Abs.1 bis 3 und 5 Abs.1 und 2 Beschäftigungsverbote vorsieht, und zwar auch dann, wenn die Schülerin nicht in einem Dienstverhältnis steht,
-- 2. für Zeiträume, für die das Mutterschutzgesetz1979, das Eltern-Karenzurlaubsgesetz oder vergleichbare österreichische Rechtsvorschriften einen Karenzurlaub vorsehen, und zwar auch dann, wenn die Schüler nicht in einem Dienstverhältnis stehen,
-- 3. für Zeiten des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz1990 oder des Zivildienstes nach den §§2, 21 und 21a Zivildienstgesetz1986,
+- 1. für Zeiträume, für die das Mutterschutzgesetz 1979 Beschäftigungsverbote vorsieht, und zwar auch dann, wenn die Schülerin nicht in einem Dienstverhältnis steht,
+- 2. für Zeiträume, für die gesetzlich eine Karenz vorgesehen ist, und zwar auch dann, wenn die Schüler nicht in einem Dienstverhältnis stehen,
+- 3. für Zeiten des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 1990 oder des Zivildienstes nach den §§ 2, 21 und 21a Zivildienstgesetz 1986,
 - 4. aus schwerwiegenden gesundheitlichen, persönlichen oder familiären Gründen oder
-- 5. zur Teilnahme an einem Vermittlungs- oder Austauschprogramm gemäß Abs.7 letzter Satz.
-(3) Über das Vorliegen eines Grundes gemäß Abs.2 Z4 oder 5 entscheidet der Direktor.
-(4) Eine Unterbrechung gemäß Abs.2 Z4 oder 5 ist höchstens bis zur Dauer eines Jahres möglich.
-(5) Ein Schüler, der aus einem der in Abs.2 genannten Gründe die Ausbildung unterbrochen hat, ist berechtigt, die Ausbildung nach Ablauf der gesetzlich oder gemäß Abs.4 festgelegten Zeiten zum ehestmöglichen Zeitpunkt fortzusetzen. Der Zeitpunkt der Fortsetzung der Ausbildung ist entsprechend den organisatorischen Möglichkeiten vom Direktor festzusetzen.
-(6) Die Ausbildung ist in jenem Stand fortzusetzen, in dem sie unterbrochen wurde. Ist dies aus organisatorischen Gründen nicht möglich oder mit längeren für den Schüler nicht zumutbaren Wartezeiten verbunden, ist §12 Abs.3 Z1 und 2 und Abs.8 anzuwenden, sofern hiedurch die Erreichung der Ausbildungsziele nicht gefährdet wird. Ist die Erreichung der Ausbildungsziele gefährdet, ist das Ausbildungsjahr zu wiederholen. Positiv absolvierte Einzelprüfungen, Teilprüfungen von Einzelprüfungen und Praktika sind gemäß §12 Abs.6 anzurechnen.
+- 5. zur Teilnahme an einem Vermittlungs- oder Austauschprogramm gemäß Abs. 7 letzter Satz.
+(3) Über das Vorliegen eines Grundes gemäß Abs. 2 Z 4 oder 5 entscheidet der Direktor.
+(4) Eine Unterbrechung gemäß Abs. 2 Z 4 oder 5 ist höchstens bis zur Dauer eines Jahres möglich.
+(5) Ein Schüler, der aus einem der in Abs. 2 genannten Gründe die Ausbildung unterbrochen hat, ist berechtigt, die Ausbildung nach Ablauf der gesetzlich oder gemäß Abs. 4 festgelegten Zeiten zum ehestmöglichen Zeitpunkt fortzusetzen. Der Zeitpunkt der Fortsetzung der Ausbildung ist entsprechend den organisatorischen Möglichkeiten vom Direktor festzusetzen.
+(6) Die Ausbildung ist in jenem Stand fortzusetzen, in dem sie unterbrochen wurde. Ist dies aus organisatorischen Gründen nicht möglich oder mit längeren für den Schüler nicht zumutbaren Wartezeiten verbunden, ist § 12 Abs. 3 Z 1 und 2 und Abs. 8 anzuwenden, sofern hiedurch die Erreichung der Ausbildungsziele nicht gefährdet wird. Ist die Erreichung der Ausbildungsziele gefährdet, ist das Ausbildungsjahr zu wiederholen. Positiv absolvierte Einzelprüfungen, Teilprüfungen von Einzelprüfungen und Praktika sind gemäß § 12 Abs. 6 anzurechnen.
 (7) Die Teilnahme an einem Vermittlungs- oder Austauschprogramm an einer österreichischen oder staatlich anerkannten ausländischen Ausbildungseinrichtung oder die Teilnahme an einer Vermittlungs- oder Austauschmaßnahme im Rahmen eines gemeinschaftlichen europäischen Berufsbildungsprogramms gelten nicht als Unterbrechung der Ausbildung, sofern die Erreichung des Ausbildungszieles gewährleistet ist. Die Entscheidung über die Vereinbarkeit der Teilnahme mit den Ausbildungszielen obliegt dem Direktor. Ist die Teilnahme mit den Ausbildungszielen nicht vereinbar, bewirkt diese die Unterbrechung der Ausbildung.
 
 ## § 14
@@ -723,12 +722,15 @@ mit der Note „nicht genügend“ oder mit „nicht bestanden“ beurteilt werd
 (2) Legt ein Schüler die gemäß § 50 Abs. 4 zu überarbeitende oder neu vorzulegende schriftliche Fachbereichsarbeit nicht innerhalb der festgelegten Frist vor, sind das dritte Ausbildungsjahr einschließlich der Praktika und Einzelprüfungen sowie die gesamte Diplomprüfung zu wiederholen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12143506","since":"1999-06-19"} -->
+<!-- {"label":"§ 52","id":"NOR40121712","since":"2010-09-14","amended_by":"BGBl. II Nr. 296/2010"} -->
 
 **Diplom**
-§52. (1) Über eine erfolgreich abgelegte Diplomprüfung ist ein Diplom gemäß der Anlage 19 (Anm.: Anlage nicht direkt darstellbar) auszustellen.
+§ 52. (1) Über eine erfolgreich abgelegte Diplomprüfung
+- 1. der Ausbildung in der allgemeinen Gesundheits- und Krankenpflege ist ein Diplom gemäß der Anlage 19 und
+- 2. der Ausbildung in der Kinder- und Jugendlichenpflege oder in der psychiatrischen Gesundheits- und Krankenpflege ist ein Diplom gemäß der Anlage 20
+auszustellen.
 (2) Das Diplom hat
-- 1. die Gesamtbeurteilung der Diplomprüfung gemäß §47,
+- 1. die Gesamtbeurteilung der Diplomprüfung gemäß § 47,
 - 2. die Berechtigung zur Ausübung des entsprechenden gehobenen Dienstes für Gesundheits- und Krankenpflege und
 - 3. die Berufsbezeichnung
 zu enthalten.
@@ -1041,7 +1043,7 @@ zu beurteilen.
 (Anm.: Anlage 14 als PDF dokumentiert.)
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR12143542","since":"1999-06-19"} -->
+<!-- {"label":"Anl. 15","id":"NOR40121713","since":"2010-09-14","amended_by":"BGBl. II Nr. 296/2010"} -->
 
 **Anlage 15**
 Rundsiegel der Schule für
@@ -1051,19 +1053,20 @@ Frau/Herr ......................................................................
 geboren am .............................................................. in ...............................................................................
 hat den gemäß Bescheid des Bundesministers für ......................................................................................
 vom .................................................., Zahl ..................................................................., vorgeschriebenen
-Anpassungslehrgang gemäß der Verordnung über die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege (GuK-AV), BGBl. II Nr.179/1999,
-| mit - ohne 1) Erfolg |
+Anpassungslehrgang gemäß der Verordnung über die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege (GuK-AV), BGBl. II Nr. 179/1999,
+| mit – ohne 1) Erfolg |
 absolviert und nachstehende Beurteilung erlangt.
 | Fachbereich/Sachgebiet/Unterrichtsfach | Stunden | Beurteilung/Teilnahme 2) | Wh. 3) |
-Diese Bestätigung berechtigt nur im Zusammenhang mit dem oa. Bescheid zur Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege.
+Diese Bestätigung berechtigt nicht zur Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege.
 | ..................., am ................... |
 | Die Direktorin/Der Direktor: |
+_________________________
 1) Nicht Zutreffendes streichen.
-2) „ausgezeichnet bestanden“, „gut bestanden“, „bestanden“, „nicht bestanden“; „erfolgreich teilgenommen“, „nicht genügend“ (5) gemäß §27 Abs.7 GuK-AV - Zutreffendes einfügen.
-3) Wiederholung gemäß §66 Abs.1 GuK-AV - Bei Zutreffen ankreuzen.
+2) „ausgezeichnet bestanden“, „gut bestanden“, „bestanden“, „nicht bestanden“; „erfolgreich teilgenommen“, „nicht genügend“ (5) gemäß § 27 Abs. 7 GuK-AV – Zutreffendes einfügen.
+3) Wiederholung gemäß § 66 Abs. 1 GuK-AV – Bei Zutreffen ankreuzen.
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR12143543","since":"1999-06-19"} -->
+<!-- {"label":"Anl. 16","id":"NOR40121714","since":"2010-09-14","amended_by":"BGBl. II Nr. 296/2010"} -->
 
 **Anlage 16**
 Rundsiegel der Schule für
@@ -1073,19 +1076,19 @@ Frau/Herr ......................................................................
 geboren am .................................................................. in ………………………………..............................
 hat den gemäß Bescheid des Bundesministers für ..........................................................................................
 vom ..............................................................., Zahl ............................................................, vorgeschriebene
-Eignungsprüfung gemäß der Verordnung über die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege (GuK-AV), BGBl. II Nr.179/1999,
-| mit - ohne 1) Erfolg |
+Eignungsprüfung gemäß der Verordnung über die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege (GuK-AV), BGBl. II Nr. 179/1999,
+| mit – ohne 1) Erfolg |
 absolviert und nachstehende Beurteilung erlangt.
 | Sachgebiet/Unterrichtsfach | Beurteilung 2) | 1. Wh. 3) | 2. Wh. 4) |
-Diese Bestätigung berechtigt nur im Zusammenhang mit dem oa. Bescheid zur Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege.
+Diese Bestätigung berechtigt nicht zur Berufsausübung im gehobenen Dienst für Gesundheits- und Krankenpflege.
 | ......................, am ...................... |
 | Für die Prüfungskommission: |
 | Die/Der Vorsitzende: | Die Direktorin/Der Direktor: |
 ____________________
 1) Nicht Zutreffendes streichen.
-2) „sehr gut“ (1), „gut“ (2), „befriedigend“ (3), „genügend“ (4), „nicht genügend“ (5) - Zutreffendes einfügen.
-3) Erste Wiederholungsprüfung gemäß §66 Abs.2 GuK-AV - Bei Zutreffen ankreuzen.
-4) Zweite Wiederholungsprüfung gemäß §66 Abs.2 GuK-AV - Bei Zutreffen ankreuzen.
+2) „sehr gut“ (1), „gut“ (2), „befriedigend“ (3), „genügend“ (4), „nicht genügend“ (5) – Zutreffendes einfügen.
+3) Erste Wiederholungsprüfung gemäß § 66 Abs. 2 GuK-AV – Bei Zutreffen ankreuzen.
+4) Zweite Wiederholungsprüfung gemäß § 66 Abs. 2 GuK-AV – Bei Zutreffen ankreuzen.
 
 ## Anl. 17
 <!-- {"label":"Anl. 17","id":"NOR12143544","since":"1999-06-19"} -->
@@ -1102,30 +1105,15 @@ ____________________
 (Anm.: Anlage 18 als PDF dokumentiert.)
 
 ## Anl. 19
-<!-- {"label":"Anl. 19","id":"NOR12143546","since":"1999-06-19"} -->
+<!-- {"label":"Anl. 19","id":"NOR40121715","since":"2010-09-14","amended_by":"BGBl. II Nr. 296/2010"} -->
 
 **Anlage 19**
-Rundsiegel der Schule für
-Gesundheits- und Krankenpflege
 **DIPLOM**
-Frau/Herr .......................…………………………………………………………….....................................
-geboren am ............…………….………………….......... in .........................................................................
-hat die Ausbildung in der ............................................................................................................................ 1)
-gemäß der Verordnung über die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege (GuK-AV), BGBl.II Nr.179/1999, absolviert und die Diplomprüfung
-| mit ..................... Erfolg 2) |
-bestanden.
-Sie/Er hat hiemit die Berechtigung zur Berufsausübung in der
-.................................................................................................................................................................... 1)
-erlangt und ist zur Führung der Berufsbezeichnung
-……………………………………………………………….................................................................... 3)
-berechtigt.
-Die absolvierte Ausbildung und das Diplom entsprechen der Richtlinie 77/452/EWG. *4)
-| ......................, am .......................... |
-| Für die Prüfungskommission: |
-| Die/Der Vorsitzende: |
-| Die/Der medizinisch-wissenschaftliche Leiterin/Leiter: | Die Direktorin/Der Direktor: |
-_________________________________
-1) „allgemeinen Gesundheits- und Krankenpflege“, „Kinder- und Jugendlichenpflege“, „psychiatrischen Gesundheits- und Krankenpflege“ - Zutreffendes einfügen.
-2) „ausgezeichnetem“, „gutem“ - Zutreffendes einfügen. Nicht Zutreffendes streichen.
-3) „Diplomierte Gesundheits- und Krankenschwester/Diplomierter Gesundheits- und Krankenpfleger“, „Diplomierte Kinderkrankenschwester/Diplomierter Kinderkrankenpfleger“, „Diplomierte psychiatrische Gesundheits- und Krankenschwester/Diplomierter psychiatrischer Gesundheits- und Krankenpfleger“ - Zutreffendes einfügen.
-4) Gilt nur für die allgemeine Gesundheits- und Krankenpflege. - Nicht Zutreffendes streichen.
+(Anm.: Anlage 19 als PDF dokumentiert.)
+
+## Anl. 20
+<!-- {"label":"Anl. 20","id":"NOR40121716","since":"2010-09-14","amended_by":"BGBl. II Nr. 296/2010"} -->
+
+**Anlage 20**
+**DIPLOM**
+(Anm.: Anlage 20 als PDF dokumentiert.)
