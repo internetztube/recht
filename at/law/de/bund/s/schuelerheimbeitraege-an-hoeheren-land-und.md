@@ -36,13 +36,13 @@ language_status: "official"
 § 4. Werden in einzelnen Fällen Lern- und Arbeitsmittelbeiträge eingehoben, so haben diese kostendeckend zu sein.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40109679","since":"2009-09-01","amended_by":"BGBl. II Nr. 277/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40121937","since":"2010-09-16","amended_by":"BGBl. II Nr. 299/2010"} -->
 
 **Punktewert, Inkrafttreten**
-§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von 1,182 Euro.
+§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von 1,193 Euro.
 (2) Ergeben sich bei der Berechnung durch die Punktewerte Centbeträge, so sind Beträge auf volle 10-Cent-Beträge auf- oder abzurunden. Hierbei werden Beträge bis 4 Cent abgerundet, Beträge ab 5 Cent aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40109680","since":"2009-09-01","amended_by":"BGBl. II Nr. 277/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40121938","since":"2010-09-16","amended_by":"BGBl. II Nr. 299/2010"} -->
 
-§ 6. § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 277/2009 tritt mit 1. September 2009 in Kraft.
+§ 6. § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 299/2010 tritt mit dem der Verlautbarung im Bundesgesetzblatt folgenden Tag in Kraft.
