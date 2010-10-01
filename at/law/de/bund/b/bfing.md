@@ -13,12 +13,12 @@ language_status: "official"
 # Bundesfinanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40104855","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40120552","since":"2010-10-01","amended_by":"BGBl. I Nr. 67/2010"} -->
 
 **Österreichische Bundesfinanzierungsagentur**
 § 1. (1) (Verfassungsbestimmung) Der Bundesminister für Finanzen ist ermächtigt, zur Durchführung der in § 2 bezeichneten Aufgaben eine Gesellschaft mit beschränkter Haftung zu gründen, die zur Gänze im Eigentum des Bundes steht. Der Sitz der Gesellschaft mit beschränkter Haftung ist Wien. Das Stammkapital beträgt eine Million Schilling.
-(2) Die Gesellschaft mit beschränkter Haftung führt die Firma „Österreichische Bundesfinanzierungsagentur” (ÖBFA) und ist berechtigt, das Bundeswappen zu führen. Eine Gründermehrheit ist nicht erforderlich. Das GmbH-Gesetz ist auf die ÖBFA mit Ausnahme des § 5 Abs. 2 GmbH-Gesetz nach Maßgabe der Bestimmungen dieses Bundesgesetzes anzuwenden. § 30j Abs. 5 des GmbH-Gesetzes findet auf von der ÖBFA gemäß § 2 im Namen und auf Rechnung des Bundes zu besorgende Aufgaben keine Anwendung.
-(3) Die Bestimmungen des Bankwesengesetzes, des Wertpapieraufsichtsgesetzes 2007 und der Gewerbeordnung sind auf die Tätigkeiten der ÖBFA nicht anzuwenden.
+(2) Die Gesellschaft mit beschränkter Haftung führt die Firma „Österreichische Bundesfinanzierungsagentur“ (ÖBFA) und ist berechtigt, das Bundeswappen zu führen. Eine Gründermehrheit ist nicht erforderlich. Das GmbH-Gesetz ist auf die ÖBFA mit Ausnahme des § 5 Abs. 2 GmbH-Gesetz nach Maßgabe der Bestimmungen dieses Bundesgesetzes anzuwenden. § 30j Abs. 5 des GmbH-Gesetzes findet auf von der ÖBFA gemäß § 2 im Namen und auf Rechnung des Bundes zu besorgende Aufgaben keine Anwendung. Im Gesellschaftsvertrag ist die Einzelvertretungsmacht, eine Einzelprokura oder eine Einzelhandlungsvollmacht für den gesamten Geschäftsbetrieb auszuschließen.
+(3) Die Bestimmungen des Bankwesengesetzes BWG, BGBl. Nr. 532/1993, finden mit Ausnahme des § 39 Abs. 1 und 2 BWG sowie der §§ 40 bis 41 BWG keine Anwendung. Ebenso sind die Bestimmungen des Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, und die Bestimmungen der Gewerbeordnung 1994 GewO 1994, BGBl. Nr. 194/1994, auf die Tätigkeiten der ÖBFA nicht anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40120553","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
@@ -53,7 +53,7 @@ language_status: "official"
 (3) Der Bundesminister für Finanzen hat die Bestellung zum Geschäftsführer zu widerrufen, wenn ein Geschäftsführer eine Weisung gemäß Abs. 2 nicht befolgt. In diesen Fällen ist unverzüglich ein neuer Geschäftsführer zu bestellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40120555","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40120559","since":"2010-10-01","amended_by":"BGBl. I Nr. 67/2010"} -->
 
 § 4. (1) Jeder der Geschäftsführer ist für sich alleine zur Geschäftsführung berufen. Wenn einer der Geschäftsführer gegen die Vornahme einer zur Geschäftsführung gehörenden Handlung Widerspruch erhebt, so muß dieselbe vorerst unterbleiben und ist die Entscheidung des Aufsichtsrates einzuholen.
 (2) Die Geschäftsführung hat für folgende Handlungen die Zustimmung des Aufsichtsrates einzuholen:
