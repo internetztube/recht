@@ -53,7 +53,7 @@ wobei die Einrechnung nur einem Lehrer gebührt.
 (12) In dem dem Beginn des Studienjahres vorangehenden Kalendermonat obliegt dem Lehrpersonal an den Pädagogischen Hochschulen an der Stelle der Unterrichtsverpflichtung die Wahrnehmung von den in § 18 Abs. 5 des Hochschulgesetzes 2005 vorgesehenen Aufgaben, die Vorbereitung des Studienbetriebes sowie die Betreuung der Studierenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40089150","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40139751","since":"2010-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -70,21 +70,15 @@ wobei die Einrechnung nur einem Lehrer gebührt.
 - 2. gewerblichen, technischen und kunstgewerblichen Fachschulen mit Ausnahme der Fachschulen für Bekleidungsgewerbe und
 - 3. der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundeshandelsschule Wien III
 vermindert sich um je eine Wochenstunde der Lehrverpflichtungsgruppe I für jede ihnen unterstehende Klasse, höchstens jedoch um 14 Wochenstunden der Lehrverpflichtungsgruppe I.
-(6) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände, die nicht unter Abs. 5 fallen, und der Fachvorstände gemäß § 58 Abs. 1 Z 16 bis 18 des Gehaltsgesetzes 1956 vermindert sich um zwei Wochenstunden der Lehrverpflichtungsgruppe V und zusätzlich um je eine Wochenstunde der Lehrverpflichtungsgruppe V für jede ihnen unterstehende Klasse, höchstens jedoch um 18 Wochenstunden der Lehrverpflichtungsgruppe V.
+(6) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände, die nicht unter Abs. 5 fallen, und der Fachvorstände gemäß § 58 Abs. 1 Z 11 bis 13 des Gehaltsgesetzes 1956 vermindert sich um zwei Wochenstunden der Lehrverpflichtungsgruppe V und zusätzlich um je eine Wochenstunde der Lehrverpflichtungsgruppe V für jede ihnen unterstehende Klasse, höchstens jedoch um 18 Wochenstunden der Lehrverpflichtungsgruppe V.
 (7) Rektoren, Vizerektoren und Institutsleiter an Pädagogischen Hochschulen sind von der Unterrichtserteilung befreit.
 (7a) Leiter von Pädagogischen Hochschulen eingegliederten Praxisschulen mit mehr als sieben Klassen sind von der Unterrichtserteilung befreit. Sie sind jedoch verpflichtet, an einer Praxisschule mit acht oder neun Klassen abwesende Praxisschullehrer bis zum Ausmaß von zwei Unterrichtsstunden sowie an einer Praxisschule mit zehn bis zwölf Klassen abwesende Praxisschullehrer bis zum Ausmaß von einer Unterrichtsstunde pro Woche zu vertreten. Hiefür gebührt ihnen abweichend von § 61 des Gehaltsgesetzes 1956 keine Vergütung. Die Unterrichtsverpflichtung des Leiters einer Praxisschule mit weniger als acht Klassen vermindert sich beim Leiter einer als Praxisschule eingerichteten Volksschule um eine Wochenstunde für die Leitung der Schule sowie um jeweils eine weitere Wochenstunde für jede an der Schule geführte Klasse sowie beim Leiter einer als Praxisschule eingerichteten Hauptschule um zwei Wochenstunden für die Leitung der Schule sowie um jeweils 1,5 weitere Wochenstunden für jede an der Schule geführte Klasse.
 (8) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an den Bildungsanstalten für Kindergartenpädagogik beträgt die nachstehend angeführte Anzahl von Wochenstunden der Lehrverpflichtungsgruppe III:
--------------------------------------------------------------------
-Gruppenanzahl! Klassenanzahl an Bildungsanstalten für
-des Übungs- ! Kindergartenpädagogik
-kindergartens!-----------------------------------------------------
-(-horts) ! bis 6 Klassen ! 7 bis 10 Klassen ! ab 11 Klassen
--------------!-----------------------------------------------------
-Gruppen ! Wochenstunden
--------------!------------------------------------------------------
-bis 3 ! 8 ! 7 ! 6
--------------!-----------------!--------------------!---------------
-4 und mehr ! 7 ! 6 ! 5
+| Gruppenanzahl des Übungskindergartens (-horts) | Klassenanzahl an Bildungsanstalten für Kindergartenpädagogik |
+| bis 6 Klassen | 7 bis 10 Klassen | ab 11 Klassen |
+| Gruppen | Wochenstunden |
+| bis 3 | 8 | 7 | 6 |
+| 4 und mehr | 7 | 6 | 5 |
 (9) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an den Bildungsanstalten für Sozialpädagogik beträgt elf, an Instituten für Sozialpädagogik zehn Wochenstunden der Lehrverpflichtungsgruppe III.
 (10) Das Ausmaß der Lehrverpflichtung der Abteilungsvorstände an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern vermindert sich um
 - 1. 8 Wochenstunden der Lehrverpflichtungsgruppe III, wenn der Abteilungsvorstand Kurse in der Dauer von nicht mehr als 150 Kurstagen zu betreuen hat,
