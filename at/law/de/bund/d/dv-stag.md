@@ -73,35 +73,36 @@ language_status: "official"
 (9) Die Dienstaufsicht des Bundesministeriums für Justiz sowie die innere Revision nach einer Revisionsordnung des Bundesministeriums für Justiz bleiben unberührt.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR40094313","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR40121939","since":"2010-10-01","amended_by":"BGBl. II Nr. 300/2010"} -->
 
 **DRITTER ABSCHNITT**
 **Behandlung der Strafsachen**
 **Besondere Bestimmungen über die Behandlung von Berichten und Anzeigen**
-§8. (1) Die Staatsanwaltschaft hat alle ihr zugehenden Anzeigen und Berichte wegen strafbarer Handlungen, deren Begehung nicht nur auf Verlangen des Opfers zu verfolgen ist, entgegenzunehmen und ein Tagebuch anzulegen. Unter einem hat sie einen Ermittlungsakt (§34c StAG) anzulegen, es sei denn, dass ein Verfahren ohne weitere Ermittlungen gemäß §197 Abs.2 StPO unverzüglich abgebrochen werden kann. Bei Erstberichten und Neuanzeigen ist aus dem Register mit Hilfe der Namenverzeichnisse zu ermitteln, ob gegen den oder die Beschuldigten bei dieser Staatsanwaltschaft bereits ein Strafverfahren anhängig und die gemeinsame Führung (§26 Abs.1 StPO) möglich ist. Berichte, die einen oder mehrere Beschuldigte betreffen, gegen den oder die bereits ein Strafverfahren anhängig ist, sind zu diesem Verfahren zu nehmen. Sie sind nur dann im Register unter einer neuen Zahl einzutragen, wenn von vornherein klar ist, dass eine gemeinsame Verfahrensführung nicht oder nicht mehr möglich ist.
-(2) Werden Anzeigen mündlich vorgebracht, so hat der Staatsanwalt, wenn er sie für begründet hält oder wenn der Anzeiger darauf besteht, über die Anzeige einen Amtsvermerk aufzunehmen. Sodann ist gemäß §4 Abs.2 zu verfahren. Gleiches gilt, wenn Anzeigen samt Ermächtigung zur Verfolgung wegen strafbarer Handlungen, deren Begehung sonst nur auf Verlangen des Opfers verfolgt werden kann, gegen Jugendliche (§44 Abs.1 des Jugendgerichtsgesetzes1988) mündlich vorgebracht werden, wenn dies aus pädagogischen Gründen oder um berechtigter, über das Vergeltungsbedürfnis hinausgehender Interessen des Opfers willen geboten ist.
-(3) Wird eine Anzeige fernmündlich erstattet, so ist zunächst dahin zu wirken, dass sie schriftlich ausgeführt, elektronisch übermittelt oder zu Protokoll gegeben werde. Ist ein solcher Versuch aussichts- oder erfolglos, so ist nach Abs.2 vorzugehen.
+§ 8. (1) Die Staatsanwaltschaft hat alle ihr zugehenden Anzeigen und Berichte wegen strafbarer Handlungen, deren Begehung nicht nur auf Verlangen des Opfers zu verfolgen ist, entgegenzunehmen und nach Maßgabe des § 34 Abs. 1 StAG ein Tagebuch und unter einem einen Ermittlungsakt (§ 34c StAG) anzulegen. Bei Erstberichten und Neuanzeigen ist aus dem Register mit Hilfe der Namenverzeichnisse zu ermitteln, ob gegen den oder die Beschuldigten bei dieser Staatsanwaltschaft bereits ein Strafverfahren anhängig und die gemeinsame Führung (§ 26 Abs. 1 StPO) möglich ist. Berichte, die einen oder mehrere Beschuldigte betreffen, gegen den oder die bereits ein Strafverfahren anhängig ist, sind zu diesem Verfahren zu nehmen. Sie sind nur dann im Register unter einer neuen Zahl einzutragen, wenn von vornherein klar ist, dass eine gemeinsame Verfahrensführung nicht oder nicht mehr möglich ist.
+(2) Werden Anzeigen mündlich vorgebracht, so hat der Staatsanwalt, wenn er sie für begründet hält oder wenn der Anzeiger darauf besteht, über die Anzeige einen Amtsvermerk aufzunehmen. Sodann ist gemäß § 4 Abs. 2 zu verfahren. Gleiches gilt, wenn Anzeigen samt Ermächtigung zur Verfolgung wegen strafbarer Handlungen, deren Begehung sonst nur auf Verlangen des Opfers verfolgt werden kann, gegen Jugendliche (§ 44 Abs. 1 des Jugendgerichtsgesetzes 1988) mündlich vorgebracht werden, wenn dies aus pädagogischen Gründen oder um berechtigter, über das Vergeltungsbedürfnis hinausgehender Interessen des Opfers willen geboten ist.
+(3) Wird eine Anzeige fernmündlich erstattet, so ist zunächst dahin zu wirken, dass sie schriftlich ausgeführt, elektronisch übermittelt oder zu Protokoll gegeben werde. Ist ein solcher Versuch aussichts- oder erfolglos, so ist nach Abs. 2 vorzugehen.
 (4) Fällt die weitere Behandlung einer Anzeige oder eines Berichts in die Zuständigkeit einer anderen Staatsanwaltschaft, so ist der Ermittlungsakt an diese abzutreten.
 
 ## Art. 1 § 8a
-<!-- {"label":"Art. 1 § 8a","id":"NOR40094314","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 8a","id":"NOR40121940","since":"2010-10-01","amended_by":"BGBl. II Nr. 300/2010"} -->
 
 **Führung des Ermittlungsakts**
-§8a. (1) Wird ein Ermittlungsakt angelegt, so sind in diesem in einem Aktendeckel nach StPOForm. A1 (rote Farbe) zu führenden Akt alle Berichte und Geschäftsstücke, die dieselbe Sache betreffen, auf Bogen und Blättern im amtlich eingeführten Papierausmaß zu vereinigen; Haftsachen sind mit dem Wort „Haft“ zu kennzeichnen. Geschäftsstücke, die aus mehr als einem Bogen bestehen, sind zu heften. Es gilt der Grundsatz der Aktenbildung nach der Zeitfolge, der in einer Aktenübersicht (StPOForm. AÜ1) darzustellen ist. Werden Mappen gebildet (Abs.7), so ist deren Gegenstand und Bezeichnung durch eine Mappenübersicht (StPOForm. MÜ1) auszuweisen.
+§ 8a. (1) Wird ein Ermittlungsakt angelegt, so sind in diesem in einem Aktendeckel nach StPOForm. A1 (rote Farbe) zu führenden Akt alle Berichte und Geschäftsstücke, die dieselbe Sache betreffen, auf Bogen und Blättern im amtlich eingeführten Papierausmaß zu vereinigen; Haftsachen sind mit dem Wort „Haft“ zu kennzeichnen. Geschäftsstücke, die aus mehr als einem Bogen bestehen, sind zu heften. Es gilt der Grundsatz der Aktenbildung nach der Zeitfolge, der in einer Aktenübersicht (StPOForm. AÜ1) darzustellen ist. Werden Mappen gebildet (Abs. 7), so ist deren Gegenstand und Bezeichnung durch eine Mappenübersicht (StPOForm. MÜ1) auszuweisen.
 (2) Der Aktendeckel des Ermittlungsaktes ist auf der Vorderseite
 - 1. mit der Bezeichnung der zuständigen Staatsanwaltschaft, dem Aktenzeichen der Staatsanwaltschaft und des Gerichts, dem Namen und Geburtsdatum des Beschuldigten, der gesetzlichen Kurzbezeichnung der zur Last gelegten Tat sowie dem Namen des Verteidigers zu versehen;
 - 2. in Haftsachen mit dem Wort „Haft“ in roter Farbe zu kennzeichnen, wobei der Zeitpunkt der Festnahme, des Ablaufs einer Haftfrist und das Ende der Untersuchungshaft jeweils unter Anführung des genauen Datums zu vermerken und stets zu aktualisieren sind (nach Beendigung der Haft ist dieser Vermerk zu streichen). Ausschreibungen zur Aufenthaltsermittlung oder zur Festnahme und deren Widerruf sind unter Angabe der entsprechenden Ordnungsnummer samt Seitenzahl einzutragen und bei Widerruf zu streichen.
 - 3. in Verfahren wegen strafbarer Handlungen, zu deren Begehungszeit der Beschuldigte
   - a) Jugendlicher war, mit einem farbigen „J“, oder
   - b) Junger Erwachsener war, mit einem farbigen „JE“ zu kennzeichnen.
-(3) Auf der Rückseite des Aktendeckels sind Vermerke (Name bzw. Aktenzahl und Datum) über den Anschluss von Privatbeteiligten, psychosoziale und juristische Prozessbegleitung, sonstige Vertreter (§73 StPO) sowie über Rechtsmittelentscheidungen, einschließlich gerichtlicher Entscheidungen über Anträge gemäß §§106, 108 und 195 StPO zu setzen.
-(4) Auf der Innenseite des Aktendeckels sind die im Laufe des Verfahrens entstehenden Gebühren und Kosten sowie die Anordnung zu deren Auszahlung zu verzeichnen. Wenn in einem Ermittlungsverfahren Gegenstände oder Vermögenswerte beschlagnahmt worden sind (§§109 Z2, 115 StPO), ist der Vermerk „Beschlagnahme ON ...“ (es folgt die Angabe der Ordnungsnummer, unter der die Gegenstände, das Verzeichnis der Gegenstände oder die Erlagsberichte der Verwahrungsstelle im Akt liegen, allenfalls nach Bezeichnung der Mappe) anzubringen; dieser Vermerk ist durchzustreichen, sobald über alle Gegenstände oder Vermögenswerte die notwendigen Anordnungen getroffen und durchgeführt sind.
+(3) Auf der Rückseite des Aktendeckels sind Vermerke (Name bzw. Aktenzahl und Datum) über den Anschluss von Privatbeteiligten, psychosoziale und juristische Prozessbegleitung, sonstige Vertreter (§ 73 StPO) sowie über Rechtsmittelentscheidungen, einschließlich gerichtlicher Entscheidungen über Anträge gemäß §§ 106, 108 und 195 StPO zu setzen.
+(3a) Wird ein aus dem elektronischen Register erzeugtes Einlageblatt verwendet, so ist die Vorderseite des Aktendeckels mit der zuständigen Staatsanwaltschaft, dem Aktenzeichen der Staatsanwaltschaft und des Gerichts, und in Haftsachen mit dem Wort „Haft“ in roter Farbe, sowie mit dem Namen und dem Geburtsdatum des festgenommenen Beschuldigten zu bezeichnen; Vermerke nach Abs. 2 Z 2 sind weiter zu führen. Auf der Rückseite des Aktendeckels können Vermerke entfallen.
+(4) Auf der Innenseite des Aktendeckels sind die im Laufe des Verfahrens entstehenden Gebühren und Kosten sowie die Anordnung zu deren Auszahlung zu verzeichnen. Wenn in einem Ermittlungsverfahren Gegenstände oder Vermögenswerte beschlagnahmt worden sind (§§ 109 Z 2, 115 StPO), ist der Vermerk „Beschlagnahme ON ...“ (es folgt die Angabe der Ordnungsnummer, unter der die Gegenstände, das Verzeichnis der Gegenstände oder die Erlagsberichte der Verwahrungsstelle im Akt liegen, allenfalls nach Bezeichnung der Mappe) anzubringen; dieser Vermerk ist durchzustreichen, sobald über alle Gegenstände oder Vermögenswerte die notwendigen Anordnungen getroffen und durchgeführt sind.
 (5) Jedes Geschäftsstück ist rechts oben mit der Ordnungsnummer (ON) und – soweit vorhanden – davor mit dem Buchstaben der entsprechenden Mappe zu versehen. Seiten sind innerhalb jeder Ordnungsnummer jeweils mit der Zahl „1“ beginnend unter ausschließlicher Verwendung ungerader Zahlen für die Vorderseiten zu nummerieren. Eine durchgehende Nummerierung der Seiten des gesamten Aktes findet nicht statt. Das bei der ersten Vernehmung einer Person aufgenommene Protokoll ist bei einer späteren Vernehmung fortzusetzen, auch wenn inzwischen andere Aktenstücke zum Akt genommen worden sind.
-(6) Für den Verkehr mit dem Gericht im Ermittlungsverfahren und für die Anordnungen gegenüber der Kriminalpolizei ist ein Anordnungs- und Bewilligungsbogen (§15a) zu führen.
+(6) Für den Verkehr mit dem Gericht im Ermittlungsverfahren und für die Anordnungen gegenüber der Kriminalpolizei ist ein Anordnungs- und Bewilligungsbogen (§ 15a) zu führen.
 (7) Berichte und Geschäftsstücke können je nach Umfang des Aktes nach thematischen Kriterien (zB Anordnungs- und Bewilligungsbogen, Haftangelegenheiten, Gebühren und Kosten, Berichte, Beweismittel, Verschlusssachen, etc.) in Mappen vereinigt werden, die - inhaltlich chronologisch - grundsätzlich in einem Umschlag in weißer Farbe (StPOForm. M1) zu führen sind, der mit einem Großbuchstaben zu kennzeichnen ist. Wird eine Mappe für den Anordnungs- und Bewilligungsbogen angelegt, so ist diese in einem Umschlag in blauer Farbe (StPOForm. M2) zu führen und mit „A“ zu kennzeichnen. Eine für Haftangelegenheiten angelegte Mappe ist in einem Umschlag in roter Farbe (StPOForm. M3) zu führen und mit „H“ zu kennzeichnen und eine für Gebühren- und Kostenangelegenheiten angelegte Mappe in einem Umschlag in gelber Farbe (StPOForm. M4) zu führen und mit „G“ zu kennzeichnen.
-(8) Werden für umfangreichere Akten Aktenbände gebildet, so sind der Anordnungs- und Bewilligungsbogen, die Aktenübersicht und – soweit vorhanden – die Mappenübersicht stets im jeweils letzten Aktenband zu führen. Gleiches gilt für die Mappe für Haftangelegenheiten. Werden Mappen in anderen Aktenbänden geführt oder diesen angeschlossen, so ist dies in der Mappenübersicht und am Aktendeckel des betreffenden Bandes ersichtlich zu machen.
-(9) Wird ein Verfahren in ein anderes einbezogen (§26 StPO), so wird dessen Ermittlungsakt unter einer besonderen Ordnungsnummer oder als eigene Mappe dem Akt des Verfahrens, zu dem die gemeinsame Führung angeordnet wird, einverleibt, dem auch die Geschäftsstücke einzuordnen sind, die zum einbezogenen Verfahren einlangen. Bei der Trennung von Verfahren (§27 StPO) ist nur dann ein neuer Ermittlungsakt anzulegen, wenn mehrere Strafverfahren gleichzeitig durchzuführen sind und daher an mehr als einer Stelle ein Ermittlungsakt benötigt wird. In diesem Falle sind die Geschäftsstücke, welche das getrennte Verfahren betreffen, dem ursprünglichen Ermittlungsakt zu entnehmen (in der Aktenübersicht zu vermerken), bzw. allenfalls hievon die nötigen Auszüge oder Kopien herzustellen.
-(10) Im Übrigen gelten die allgemeinen Vorschriften für die Bildung von Akten, insbesondere §§371 bis 384 der Geschäftsordnung für die Gerichte erster und zweiter Instanz (Geo.) sinngemäß.
+(8) Werden für umfangreichere Akten Aktenbände gebildet, so sind der Anordnungs- und Bewilligungsbogen, die Aktenübersicht und – soweit vorhanden – die Mappenübersicht oder das Einlageblatt stets im jeweils letzten Aktenband zu führen. Gleiches gilt für die Mappe für Haftangelegenheiten. Werden Mappen in anderen Aktenbänden geführt oder diesen angeschlossen, so ist dies in der Mappenübersicht und am Aktendeckel des betreffenden Bandes ersichtlich zu machen.
+(9) Wird ein Verfahren in ein anderes einbezogen (§ 26 StPO), so wird dessen Ermittlungsakt unter einer besonderen Ordnungsnummer oder als eigene Mappe dem Akt des Verfahrens, zu dem die gemeinsame Führung angeordnet wird, einverleibt, dem auch die Geschäftsstücke einzuordnen sind, die zum einbezogenen Verfahren einlangen. Bei der Trennung von Verfahren (§ 27 StPO) ist nur dann ein neuer Ermittlungsakt anzulegen, wenn mehrere Strafverfahren gleichzeitig durchzuführen sind und daher an mehr als einer Stelle ein Ermittlungsakt benötigt wird. In diesem Falle sind die Geschäftsstücke, welche das getrennte Verfahren betreffen, dem ursprünglichen Ermittlungsakt zu entnehmen (in der Aktenübersicht zu vermerken), bzw. allenfalls hievon die nötigen Auszüge oder Kopien herzustellen.
+(10) Im Übrigen gelten die allgemeinen Vorschriften für die Bildung von Akten, insbesondere §§ 371 bis 384 der Geschäftsordnung für die Gerichte erster und zweiter Instanz (Geo.) sinngemäß.
 
 ## Art. 1 § 11
 <!-- {"label":"Art. 1 § 11","id":"NOR40094315","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
@@ -159,14 +160,14 @@ language_status: "official"
 (3) Wird der Ermittlungsakt an Behörden, Dienststellen oder Sachverständige zur Einsicht übermittelt, so ist der Anordnungs- und Bewilligungsbogen für die Dauer der Übermittlung zum Tagebuch der Staatsanwaltschaft zu nehmen. Im Fall der Rechtshilfe gegenüber anderen Staatsanwaltschaften und Gerichten ist eine Kopie des Anordnungs- und Bewilligungsbogens zum Tagebuch zu nehmen; auf gleiche Weise kann bei umfangreicheren Akten vorgegangen werden, wenn der Ermittlungsakt dem Gericht im Sinne von Abs. 1 übermittelt wird.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR40094322","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40121941","since":"2010-10-01","amended_by":"BGBl. II Nr. 300/2010"} -->
 
 **VIERTER ABSCHNITT**
 **Innerbehördlicher Geschäftsgang**
 **Tagebuch**
-§16. (1) Das gemäß §34 Abs.1 StAG anzulegende Tagebuch ist nach StPOForm. StA 1 zu führen. Haft- und Berichtssachen sind auf dem Tagebuch mit den Worten „Haft” und „Bericht” zu bezeichnen. Eine besondere Bezeichnung auf dem Tagebuch ist auch für andere Arten von Strafsachen, zB „A” (Auslieferungssachen), „J” (Jugendstrafsachen), „Med” (Mediensachen), „Mil” (Militärstrafsachen), „SM“ (Suchtmittelstrafsachen), zulässig.
-(2) Abgesehen von den gemäß §34 StAG erforderlichen Angaben, sind in das Tagebuch nur jene Eintragungen aufzunehmen, die notwendig sind, um eine rasche Übersicht über Ablauf und Fortgang des Verfahrens zu ermöglichen (zB Datum des Einlangens von Schriftstücken, Berichten und des Ermittlungs- oder Gerichtsaktes sowie dessen Übermittlung an das Gericht; Datum und Bezeichnung der getroffenen Erledigung).
-(3) Alle Eintragungen in der Anordnungsspalte des Tagebuches sind vom Staatsanwalt und im Falle der Revision auch vom Gruppenleiter oder Leiter der Staatsanwaltschaft zu unterzeichnen. Erledigungsentwürfe sind dem mit der Revision betrauten Organ im Tagebuch vorzulegen; die von ihm gefertigte Urschrift ist zum Ermittlungsakt (Anordnungs- und Bewilligungsbogen) zu nehmen.
+§ 16. (1) Das gemäß § 34 Abs. 1 StAG anzulegende Tagebuch ist nach StPOForm. StA 1 zu führen. Haft- und Berichtssachen sind auf dem Tagebuch mit den Worten „Haft“ und „Bericht“ zu bezeichnen. Eine besondere Bezeichnung auf dem Tagebuch ist auch für andere Arten von Strafsachen, zB „A“ (Auslieferungssachen), „J“ (Jugendstrafsachen), „Med“ (Mediensachen), „Mil“ (Militärstrafsachen), „SM“ (Suchtmittelstrafsachen), zulässig.
+(2) Abgesehen von den gemäß § 34 StAG erforderlichen Angaben, sind in das Tagebuch nur jene Eintragungen aufzunehmen, die notwendig sind, um eine rasche Übersicht über Ablauf und Fortgang des Verfahrens zu ermöglichen (zB Datum des Einlangens von Schriftstücken, Berichten und des Ermittlungs- oder Gerichtsaktes sowie dessen Übermittlung an das Gericht; Datum und Bezeichnung der getroffenen Erledigung).
+(3) Alle Eintragungen in der Anordnungsspalte des Tagebuches sind vom Staatsanwalt und im Falle der Revision auch vom Gruppenleiter oder Leiter der Staatsanwaltschaft zu unterzeichnen. Erledigungsentwürfe sind, soweit ein Tagebuch geführt wird, dem mit der Revision betrauten Organ im Tagebuch vorzulegen; die von ihm gefertigte Urschrift ist zum Ermittlungsakt (Anordnungs- und Bewilligungsbogen) zu nehmen.
 
 ## Art. 1 § 17
 <!-- {"label":"Art. 1 § 17","id":"NOR40094323","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
@@ -286,7 +287,7 @@ language_status: "official"
 (7) Bei jeder Oberstaatsanwaltschaft und Staatsanwaltschaft ist in einem Buch oder Heft eine vollständige Sammlung der Abdrucke aller in Verwendung stehenden Stampiglien laufend zu führen und jährlich zu erneuern.
 
 ## Art. 1 § 27
-<!-- {"label":"Art. 1 § 27","id":"NOR40094336","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 27","id":"NOR40122387","since":"2010-10-01","amended_by":"BGBl. II Nr. 330/2010"} -->
 
 **Aufbewahrungsfristen**
 §27. (1) Sofern im folgenden nichts anderes bestimmt ist, sind Akten, Tagebücher, Behelfe und Unterlagen nach 50 Jahren auszuscheiden.
@@ -440,13 +441,14 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 396/2007)
 
 ## Art. 1 § 43
-<!-- {"label":"Art. 1 § 43","id":"NOR40094381","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 43","id":"NOR40121943","since":"2010-10-01","amended_by":"BGBl. II Nr. 300/2010"} -->
 
 **Erledigungen**
-§43. Alle schriftlichen Erledigungen des Bezirksanwalts, ausgenommen der Schriftverkehr mit dem Aufsichtsstaatsanwalt, haben im Kopf der Erledigung die Adresse der Staatsanwaltschaft oder des zuständigen Bezirkgerichts zu enthalten und sind mit einer Unterfertigungsstampiglie folgenden Wortlauts zu versehen:
-„Staatsanwaltschaft ....
-Der Bezirksanwalt Geschäftsabteilung [Nr.].
-**Vor- und Familienname (Bezirksanwalt) oder (Bezirksanwältin)“.**
+§ 43. Alle schriftlichen Erledigungen des Bezirksanwaltes, ausgenommen der Schriftverkehr mit dem Aufsichtsstaatsanwalt, haben im Kopf der Erledigung die Adresse der Staatsanwaltschaft zu enthalten und sind mit einer Unterfertigungsstampiglie folgenden Wortlautes zu versehen:
+| „Staatsanwaltschaft …. |
+| Geschäftsabteilung [Nr.]. |
+| Vor- und Familien-/Nachname |
+| (Bezirksanwalt) oder (Bezirksanwältin)“ |
 
 ## Art. 1 § 44
 <!-- {"label":"Art. 1 § 44","id":"NOR40094382","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
@@ -458,10 +460,10 @@ Der Bezirksanwalt Geschäftsabteilung [Nr.].
 (4) Hat der Bezirksanwalt in der Hauptverhandlung ein Rechtsmittel angemeldet, so hat er dies unverzüglich dem Staatsanwalt mit einer kurzen Begründung zu berichten. Soll das Rechtsmittel ausgeführt werden, so kann der Staatsanwalt den Bezirksanwalt beauftragen, einen Rechtsmittelentwurf (§ 42 Abs. 3 letzter Satz) vorzulegen.
 
 ## Art. 1 § 46
-<!-- {"label":"Art. 1 § 46","id":"NOR40094383","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 46","id":"NOR40121944","since":"2010-10-01","amended_by":"BGBl. II Nr. 300/2010"} -->
 
 **Ermittlungsakt und Registerführung**
-§46. Ist für den Bezirksanwalt keine eigene Geschäftsstelle eingerichtet, so hat er deren Aufgaben, insbesondere die Führung von Ermittlungsakt, Tagebuch und Register zu übernehmen.
+§ 46. Ist für den Bezirksanwalt keine eigene Geschäftsabteilung eingerichtet, so hat er deren Aufgaben, insbesondere die Führung von Ermittlungsakt, Tagebuch und Register zu übernehmen.
 
 ## Art. 1 § 47
 <!-- {"label":"Art. 1 § 47","id":"NOR12011631","since":"1986-07-01"} -->
