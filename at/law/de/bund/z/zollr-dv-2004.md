@@ -13,11 +13,11 @@ language_status: "official"
 # Durchführung des Zollrechts
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40087933","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40122063","since":"2010-10-01","amended_by":"BGBl. II Nr. 314/2010"} -->
 
 **Abschnitt A**
-**Kontrollbefugnisse (§9 Abs.1 ZollR-DG)**
-§1. Die Einfuhr- und Ausfuhrkontrollen nach den Bestimmungen des Qualitätsklassengesetzes hinsichtlich von Obst, Gemüse, Hühnereiern, Bruteiern und Küken sowie Geflügelfleisch sind durch die in der Verordnung des Bundesministers für Land- und Forstwirtschaft über die Durchführung der Qualitätskontrolle, BGBl. Nr.576/1995 in der geltenden Fassung, festgelegten Zollstellen vorzunehmen.
+**Kontrollbefugnisse (§ 9 Abs. 1 ZollR-DG)**
+§ 1. Die Einfuhr- und Ausfuhrkontrollen nach den Bestimmungen des Vermarktungsnormengesetzes hinsichtlich von Obst, Gemüse, Hühnereiern, Bruteiern und Küken sowie Geflügelfleisch sind durch die in der Vermarktungsnormen-Kontrollverordnung, BGBl. II Nr. 281/2010 in der geltenden Fassung, festgelegten Zollstellen vorzunehmen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40087934","since":"2007-07-01"} -->
@@ -60,15 +60,15 @@ Abschnitt C
 § 7. Der Inhalt der Zollwertanmeldung (Vordruck D.V.1) kann automationsunterstützt nachgebildet werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40102042","since":"2008-12-01","amended_by":"BGBl. II Nr. 368/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40122064","since":"2010-10-01"} -->
 
-**Zu Art.230 Buchstabe d ZK-DVO**
-§8. Die nachstehend angeführten Waren werden gemäß §50 Abs.3 ZollR-DG von der Verpflichtung nach Art.38 Abs.1 Buchstabe a ZK befreit und gelten unbeschadet des Art.235 ZK-DVO durch eine Willensäußerung im Sinne des Art.233 Buchstabe b ZK-DVO als zur Überführung in den zollrechtlich freien Verkehr angemeldet:
+**Zu Art. 230 Buchstabe d ZK-DVO**
+§ 8. Die nachstehend angeführten Waren werden gemäß § 50 Abs. 3 ZollR-DG von der Verpflichtung nach Art. 38 Abs. 1 Buchstabe a ZK befreit und gelten unbeschadet des Art. 235 ZK-DVO durch eine Willensäußerung im Sinne des Art. 233 Buchstabe b ZK-DVO als zur Überführung in den zollrechtlich freien Verkehr angemeldet:
 - 1. wenn sie auf einer Zollstraße, über einen Zollflugplatz oder im Rahmen eines zugelassenen Nebenwegverkehrs eingeführt werden:
   - a) gesetzliche Zahlungsmittel und Wertpapiere im Verkehr zwischen Geldinstituten;
   - b) menschliche Organe, menschliches Blut, Frauenmilch;
   - c) Waren, die zur Hilfeleistung bei Elementarereignissen oder Unglücksfällen eingeführt werden, wobei jedoch im Zollgebiet verbleibende Waren unverzüglich einer Zollstelle anzuzeigen sind;
-  - d) Waren des Kapitels I Titel VI bis zu einem Gesamtwert von 22 Euro, XI, XIX, XXIV, XXVII und XXIX ZBefrVO;
+  - d) Waren des Titels II Kapitel V bis zu einem Gesamtwert von 22 Euro, X, XX, XXV, XXVIII, XXX;
 - 2. die Kleidung und die darin oder am Körper üblicherweise mitgeführten abgabenfreien Gegenstände, wenn sie von Reisenden außerhalb von Zollstraßen oder eines zugelassenen Nebenwegverkehrs eingebracht werden;
 - 3. in Leitungen beförderte elektrische Energie und in Leitungen befördertes Wasser zur Eigenversorgung des Betreibers der Leitung.
 
@@ -159,22 +159,22 @@ Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, di
 § 20. Bei Zollkontingenten und Zollplafonds ist bei der Berechnung der Abgaben der Kontingentzollsatz bzw. der Plafondzollsatz anzuwenden. Bei Zollkontingenten ist außerdem eine Sicherheitsleistung gemäß Art. 190 Abs. 1 ZK zu erheben. Die Sicherheitsleistung ist in Höhe der Differenz zwischen den Abgaben, berechnet nach dem Kontingentzollsatz und den Abgaben, berechnet nach dem nächst günstigeren Zollsatz, der außerhalb des Kontingents vorgesehen ist und für den die Voraussetzungen erfüllt sind, zu erheben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40087941","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40122065","since":"2010-10-01","amended_by":"BGBl. II Nr. 314/2010"} -->
 
-§21. Zollkontingentanträge, bei denen auf Grund der Kontingenterschöpfung der Kontingentzollsatz nicht oder nur teilweise zur Anwendung kommt, sind vom Zollamt Linz Wels in Evidenz zu nehmen, wenn die Antragstellung vor der Veröffentlichung der Erschöpfung in der automatisierten Datenbank des Gebrauchszolltarifs erfolgt ist. Die Evidenznahme ist vom Zollamt Linz Wels im Rahmen der Nacherhebung oder bei Anträgen gemäß §15 Z3 dem Antragsteller bekannt zu geben, ansonsten in der Zollanmeldung zu vermerken. Wird ein bereits erschöpftes Zollkontingent wieder eröffnet, sind Kontingentanträge, die vom Zollamt Linz Wels in Evidenz genommen wurden, von Amts wegen vor der jeweiligen Ziehung an die Kommission zu übermitteln.
+§ 21. Zollkontingentanträge, bei denen auf Grund der Kontingenterschöpfung der Kontingentzollsatz nicht oder nur teilweise zur Anwendung kommt, sind vom Zollamt Linz Wels in Evidenz zu nehmen, wenn die Antragstellung vor der Veröffentlichung der Erschöpfung in der automatisierten Datenbank des Gebrauchszolltarifs erfolgt ist. Die Evidenznahme ist vom Zollamt Linz Wels im Rahmen der Nacherhebung oder bei Anträgen gemäß § 15 Z 3 dem Antragsteller bekannt zu geben, ansonsten in der Zollanmeldung zu vermerken. Wird ein bereits erschöpftes Zollkontingent wieder eröffnet, sind Kontingentanträge, die vom Zollamt Linz Wels in Evidenz genommen wurden, von Amts wegen vor der jeweiligen Ziehung an die Europäische Kommission zu übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40051824","since":"2004-05-01"} -->
+<!-- {"label":"§ 22","id":"NOR40122066","since":"2010-10-01","amended_by":"BGBl. II Nr. 314/2010"} -->
 
-§22. Die Zollkontingente und Zollplafonds sind im Österreichischen Gebrauchszolltarif angeführt. Der von der Kommission bekannt gegebene Stand über die Eröffnung, Wiedereröffnung oder Erschöpfung von Kontingenten bzw. über die Nichtanwendung von Zollplafonds ist in der automatisierten Datenbank des Gebrauchszolltarifs (§45 Abs.3 ZollR-DG) enthalten. Soweit dieser Stand nicht durch Verordnung festgelegt wird, ist die automatisierte Datenbank des Gebrauchszolltarifs verbindlich.
+§ 22. Die Zollkontingente und Zollplafonds sind im Österreichischen Gebrauchszolltarif angeführt. Der von der Europäischen Kommission bekannt gegebene Stand über die Eröffnung, Wiedereröffnung oder Erschöpfung von Kontingenten bzw. über die Nichtanwendung von Zollplafonds ist in der automatisierten Datenbank des Gebrauchszolltarifs (§ 45 Abs. 3 ZollR-DG) enthalten. Soweit dieser Stand nicht durch Verordnung festgelegt wird, ist die automatisierte Datenbank des Gebrauchszolltarifs verbindlich.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40087942","since":"2007-07-01","amended_by":"BGBl. II Nr. 144/2007"} -->
+<!-- {"label":"§ 23","id":"NOR40122067","since":"2010-10-01","amended_by":"BGBl. II Nr. 314/2010"} -->
 
-§23. (1) Bei Waren, die einer gemeinschaftlichen Überwachung nach Art.308d ZK-DVO unterliegen, ist bei Überführung in den zollrechtlich freien Verkehr und bei der Ausfuhr in der Zollanmeldung die laufende Nummer der gemeinschaftlichen Überwachung sowie die Menge der Ware in der durch Verordnung festgelegten Einheit anzugeben. Im Falle des Art.76 Abs.1 Buchstabe c ZK sind diese Angaben in die Meldung an das Zollamt Linz Wels aufzunehmen.
-(2) Die Zollanmeldung oder die Meldung ist in gleicher Weise wie jene mit Zollkontingent- oder Zollplafondanträgen an das Zollamt Linz Wels zu übermitteln (§17 Abs.1 bis 2), wobei jedoch im Falle des Art.76 Abs.1 Buchstabe c ZK die Meldung stets am Tag der Anschreibung in der Buchführung zu übermitteln ist.
-(3) Die Meldung nach Abs.2 unterbleibt bei Zollanmeldungen nach Art.76 Abs.1 Buchstabe c ZK, sofern die in der die gemeinschaftliche Überwachung anordnenden Verordnung festgelegte Frist nicht kürzer ist als die Frist, innerhalb derer die ergänzende Anmeldung abzugeben ist.
-(4) Das Zollamt Linz Wels hat alle eingehenden Zollanmeldungen oder Meldungen in Evidenz zu nehmen und die jeweiligen Gesamtmengen zu den festgelegten Zeitpunkten der Kommission zu melden.
+§ 23. (1) Bei Waren, die einer gemeinschaftlichen Überwachung nach Art. 308d ZK-DVO unterliegen, ist bei Überführung in den zollrechtlich freien Verkehr und bei der Ausfuhr in der Zollanmeldung die laufende Nummer der gemeinschaftlichen Überwachung sowie die Menge der Ware in der durch Verordnung festgelegten Einheit anzugeben. Im Falle des Art. 76 Abs. 1 Buchstabe c ZK sind diese Angaben in die Meldung an das Zollamt Linz Wels aufzunehmen.
+(2) Die Zollanmeldung oder die Meldung ist in gleicher Weise wie jene mit Zollkontingent- oder Zollplafondanträgen an das Zollamt Linz Wels zu übermitteln (§ 17 Abs. 1 bis 2), wobei jedoch im Falle des Art. 76 Abs. 1 Buchstabe c ZK die Meldung stets am Tag der Anschreibung in der Buchführung zu übermitteln ist.
+(3) Die Meldung nach Abs. 2 unterbleibt bei Zollanmeldungen nach Art. 76 Abs. 1 Buchstabe c ZK, sofern die in der die gemeinschaftliche Überwachung anordnenden Verordnung festgelegte Frist nicht kürzer ist als die Frist, innerhalb derer die ergänzende Anmeldung abzugeben ist.
+(4) Das Zollamt Linz Wels hat alle eingehenden Zollanmeldungen oder Meldungen in Evidenz zu nehmen und die jeweiligen Gesamtmengen zu den festgelegten Zeitpunkten der Europäischen Kommission zu melden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40051826","since":"2004-05-01"} -->
@@ -185,46 +185,46 @@ Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, di
 (2) Für die Einreihung bestimmter Waren zur Verwendung als Saatgut (ex Pos. 0701 und 0712 sowie ex Kap. 10 und 12) ist vom Antragsteller als Nachweis eine vom Bundesamt für Ernährungssicherheit bestätigte Einfuhranzeige gemäß Saatgutgesetz 1997 vorzulegen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40081669","since":"2006-09-01","amended_by":"BGBl. II Nr. 333/2006"} -->
+<!-- {"label":"§ 25","id":"NOR40122068","since":"2010-10-01","amended_by":"BGBl. II Nr. 314/2010"} -->
 
 Abschnitt G
-Gesonderte Feststellung der Einfuhrabgabenfreiheit (§87 Abs.2 ZollR-DG)
-§25. (1) Die Feststellung der Einfuhrabgabenfreiheit erfolgt bei nachstehenden Titeln des Kapitels I ZBefrVO mit gesonderter Entscheidung (§87 Abs.1 Z1 lit.a ZollR-DG):
-- 1. Titel I, soweit
+**Gesonderte Feststellung der Einfuhrabgabenfreiheit (§ 87 Abs. 2 ZollR-DG)**
+§ 25. (1) Die Feststellung der Einfuhrabgabenfreiheit erfolgt bei nachstehenden Kapiteln des Titels I ZBefrVO mit gesonderter Entscheidung (§ 87 Abs. 1 Z 1 lit. a ZollR-DG):
+- 1. Kapitel I, soweit
   - a) es sich um motorisierte Beförderungsmittel handelt,
   - b) der Antragsteller
-  - i) vor der Übersiedlung bereits einen Wohnsitz im Zollgebiet der Gemeinschaft hatte, oder
-    - ii) nach der Übersiedlung einen Wohnsitz außerhalb des Zollgebiets der Gemeinschaft beibehält,
+    - i) vor der Übersiedlung bereits einen Wohnsitz im Zollgebiet der Europäischen Union hatte, oder
+    - ii) nach der Übersiedlung einen Wohnsitz außerhalb des Zollgebiets der Europäischen Union beibehält,
 oder
   - c) der Antrag durch den Beteiligten vor Begründung des gewöhnlichen Wohnsitzes im Anwendungsgebiet gestellt wird;
-- 2. Titel II, III und IV;
-- 3. Titel V, soweit es sich um Waren handelt, deren Gesamtwert pro Sendung die Wertschwelle für die Abgabe einer statistischen Anmeldung in der Einfuhr übersteigt;
-- 4. Titel VIII;
-- 5. Titel XII, soweit es sich um Waren des Anhangs II der ZBefrVO, andere wissenschaftliche Instrumente oder Apparate gem. Art.52 und 53 ZBefrVO, oder Ausrüstungen für wissenschaftliche Forschung gemäß Art.59a ZBefrVO handelt;
-- 6. Titel XIII, XIVa und XIVb;
-- 7. Titel XVI, soweit es sich um Waren handelt, die zugunsten Behinderter eingeführt werden und nicht im Anhang III der ZBefrVO enthalten sind;
-- 8. Titel XVIII, soweit die Waren an eine von den zuständigen Behörden zum abgabenfreien Empfang derartiger Gegenstände ermächtigte gemeinnützige Vereinigung übermittelt werden, und
-- 9. Titel XXI.
+- 2. Kapitel II und III;
+- 3. Kapitel IV, soweit es sich um Waren handelt, deren Gesamtwert pro Sendung die Wertschwelle für die Abgabe einer statistischen Anmeldung in der Einfuhr übersteigt;
+- 4. Kapitel VII;
+- 5. Kapitel XI, soweit es sich um Waren des Anhangs II der ZBefrVO, andere wissenschaftliche Instrumente oder Apparate gem. Art. 44 und 45 ZBefrVO, oder Ausrüstungen für wissenschaftliche Forschung gemäß Art. 51 ZBefrVO handelt;
+- 6. Kapitel XII, XIV und XV;
+- 7. Kapitel XVII, soweit es sich um Waren handelt, die zugunsten Behinderter eingeführt werden und nicht im Anhang III der ZBefrVO enthalten sind;
+- 8. Kapitel XIX, soweit die Waren an eine von den zuständigen Behörden zum abgabenfreien Empfang derartiger Gegenstände ermächtigte gemeinnützige Vereinigung übermittelt werden, und
+- 9. Kapitel XXII.
 (2) Sonstige Fälle der Feststellung der Einfuhrabgabenfreiheit mit gesonderter Entscheidung sind:
-- 1. die in §89 Abs.1 lit.a ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen, soweit es sich um motorisierte Beförderungsmittel handelt;
-- 2. die in §89 Abs.1 lit.b ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen, soweit es sich um Waren im Sinne von Art.1 Abs.2 Buchstabe c zweiter Anstrich ZBefrVO, ausgenommen Fahrräder, handelt;
-- 3. die in §89 Abs.1 lit.c und in §90 ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen;
-- 4. die in völkerrechtlichen Verträgen im Sinne von Art.133 Abs.1 Buchstabe b ZBefrVO vorgesehenen Einfuhrabgabenbefreiungen;
-- 5. die in völkerrechtlichen Verträgen im Sinne von Art.133 Abs.1 Buchstabe c bis g ZBefrVO vorgesehenen Einfuhrabgabenbefreiungen, ausgenommen
+- 1. die in § 89 Abs. 1 lit. a ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen, soweit es sich um motorisierte Beförderungsmittel handelt;
+- 2. die in § 89 Abs. 1 lit. b ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen, soweit es sich um Waren im Sinne von Art. 2 Abs. 1 Buchstabe c) ii) ZBefrVO, ausgenommen Fahrräder, handelt;
+- 3. die in § 89 Abs. 1 lit. c und in § 90 ZollR-DG vorgesehenen Einfuhrabgabenbefreiungen;
+- 4. die in völkerrechtlichen Verträgen im Sinne von Art. 128 Abs. 1 Buchstabe b) ZBefrVO vorgesehenen Einfuhrabgabenbefreiungen;
+- 5. die in völkerrechtlichen Verträgen im Sinne von Art. 128 Abs. 1 Buchstabe c bis g ZBefrVO vorgesehenen Einfuhrabgabenbefreiungen, ausgenommen
   - a) Buchstabe e bei Waren zum Ge- oder Verbrauch bei Elementarereignissen oder Unglücksfällen oder im Rahmen von Übungen für solche Fälle;
   - b) Buchstabe f, und
-  - c) Buchstabe g, soweit es sich um Waren im Sinne von §91 Abs.1 ZollR-DG handelt.
-- 6. die in internationalen Vereinbarungen im Sinne von Art.133 Abs.2 ZBefrVO oder in anderen völkerrechtlichen Verträgen vorgesehenen Einfuhrabgabenbefreiungen.
+  - c) Buchstabe g, soweit es sich um Waren im Sinne von § 91 Abs. 1 ZollR-DG handelt.
+- 6. die in internationalen Vereinbarungen im Sinne von Art. 128 Abs. 2 ZBefrVO oder in anderen völkerrechtlichen Verträgen vorgesehenen Einfuhrabgabenbefreiungen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40081670","since":"2006-09-01","amended_by":"BGBl. II Nr. 333/2006"} -->
+<!-- {"label":"§ 26","id":"NOR40122069","since":"2010-10-01","amended_by":"BGBl. II Nr. 314/2010"} -->
 
-§26. (1) Eine gesonderte Entscheidung nach §25 Abs.2 Z1 und 4 ist nicht erforderlich für Waren, die zum Verkauf in Commissary shops an zutrittsberechtigte Personen bestimmt sind.
-(2) Eine gesonderte Entscheidung nach §25 Abs.2 Z4 ist nicht erforderlich für Waren zum dienstlichen Gebrauch von internationalen Organisationen mit Sitz im Anwendungsgebiet, ausgenommen motorisierte Beförderungsmittel.
-(3) Eine gesonderte Entscheidung nach §25 Abs.2 Z4 und 6 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch von Angehörigen internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet, denen Einfuhrabgabenfreiheit im Umfang von §89 Abs.1 lit.b ZollR-DG zusteht, soweit es sich nicht um Waren im Sinne von Art.1 Abs.2 Buchstabe c zweiter Anstrich ZBefrVO, ausgenommen Fahrräder, handelt.
-(4) Eine gesonderte Entscheidung nach §25 Abs.2 Z4 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch anderer als in Abs.3 genannter Angehöriger internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet hinsichtlich folgender, in den jeweiligen Amtssitzabkommen enthaltener Befreiungen für:
-- 1. Einrichtungsgegenstände und persönliche Habe (Hausrat im Sinne von Art.1 Abs.2 Buchstabe c erster Anstrich bzw. Buchstabe d ZBefrVO) in einem oder mehreren getrennten Transporten innerhalb von 12 Monaten seit dem ersten Dienstantritt,
-- 2. nach Ablauf der in Z1 genannten Frist notwendige Ergänzungen des Hausrates im Sinne von Z1, sofern der Gesamtwarenwert je Sendung den Betrag von 350Euro nicht übersteigt.
+§ 26. (1) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 1 und 4 ist nicht erforderlich für Waren, die zum Verkauf in Commissary shops an zutrittsberechtigte Personen bestimmt sind.
+(2) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 ist nicht erforderlich für Waren zum dienstlichen Gebrauch von internationalen Organisationen mit Sitz im Anwendungsgebiet, ausgenommen motorisierte Beförderungsmittel.
+(3) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 und 6 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch von Angehörigen internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet, denen Einfuhrabgabenfreiheit im Umfang von § 89 Abs. 1 lit. b ZollR-DG zusteht, soweit es sich nicht um Waren im Sinne von Art. 2 Abs. 1 Buchstabe c) ii), ausgenommen Fahrräder, handelt.
+(4) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch anderer als in Abs. 3 genannter Angehöriger internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet hinsichtlich folgender, in den jeweiligen Amtssitzabkommen enthaltener Befreiungen für:
+- 1. Einrichtungsgegenstände und persönliche Habe (Hausrat im Sinne von Art. 2 Abs. 1 Buchstabe c) i) bzw. Buchstabe d ZBefrVO in einem oder mehreren getrennten Transporten innerhalb von 12 Monaten seit dem ersten Dienstantritt,
+- 2. nach Ablauf der in Z 1 genannten Frist notwendige Ergänzungen des Hausrates im Sinne von Z 1, sofern der Gesamtwarenwert je Sendung den Betrag von 350 Euro nicht übersteigt.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40051829","since":"2004-05-01"} -->
