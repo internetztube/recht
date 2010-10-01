@@ -13,30 +13,35 @@ language_status: "official"
 # KommAustria-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40017138","since":"2001-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40119377","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **1. Abschnitt**
-**Kommunikationsbehörde Austria und Bundeskommunikationssenat**
-§ 1. (1) Zur Verwaltungsführung in Angelegenheiten der Rundfunkregulierung wird die Kommunikationsbehörde Austria (“KommAustria”) eingerichtet.
-(2) Zur Kontrolle der Verwaltung in Angelegenheiten der Rundfunkregulierung und zur Rechtsaufsicht über den Österreichischen Rundfunk wird der Bundeskommunikationssenat eingerichtet.
+**Regulierungsbehörde**
+**Kommunikationsbehörde Austria**
+§ 1. (1) Zur Verwaltungsführung und Besorgung der Regulierungsaufgaben im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien einschließlich der Aufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften, ist die Kommunikationsbehörde Austria („KommAustria“) eingerichtet.
+(2) Der KommAustria obliegt weiters die Förderungsverwaltung für Medien nach Maßgabe bundesgesetzlicher Vorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40089236","since":"2007-08-01","amended_by":"BGBl. I Nr. 52/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40119378","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Aufgaben und Ziele der KommAustria**
-§ 2. (1) Die Verwaltungsführung im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
-- 1. Zuordnungs- und Zulassungsverfahren nach dem PrR-G und dem PrTV-G,
-- 2. Verfahren zur Mitbenützung von Sendeanlagen gemäß § 7 ORF-G, § 15 PrR-G und § 19 PrTV-G,
-- 3. Vorbereitung und Einführung von digitalem Rundfunk nach dem 6. Abschnitt des PrTV-G,
-- 4. Erteilung von Bewilligungen zum Betrieb der für die Veranstaltung von Rundfunk notwendigen technischen Einrichtungen sowie Frequenzverwaltung nach dem TKG 2003,
+§ 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
+- 1. Zuordnungs- und Zulassungsverfahren nach dem PrR-G, BGBl. I Nr. 32/2001, und dem AMD-G, BGBl. I Nr. 84/2001,
+- 2. Verfahren zur Mitbenützung von Sendeanlagen nach § 8 ORF-G, BGBl. I Nr. 83/2001,
+- 3. Vorbereitung, Einführung und Weiterentwicklung von digitalem Rundfunk,
+- 4. Erteilung von Bewilligungen zum Betrieb der für die Veranstaltung von Rundfunk notwendigen technischen Einrichtungen sowie Frequenzverwaltung nach dem TKG 2003, BGBl. I Nr. 70,
 - 5. sonstige Verfahren gemäß § 120 TKG 2003,
-- 6. Wahrnehmung der Rechtsaufsicht über private Rundfunkveranstalter sowie Verwaltungsstrafverfahren nach den Bestimmungen des PrR-G und des PrTV-G sowie nach dem ZuKG,
-- 7. Beobachtung
-  - a) der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-Gesetz durch den ORF und seine Tochtergesellschaften,
-  - b) der Einhaltung der Bestimmungen der §§ 34 bis 46 des PrTV-G sowie der §§ 19 und 20 des PrR-G durch private Rundfunkveranstalter.
-Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern Auswertungen von Sendungen, die Werbung beinhalten, durchzuführen und binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung, jene Ergebnisse, bei denen sie eine Verletzung der in lit. a oder lit. b genannten Bestimmungen vermutet, dem ORF (seiner Tochtergesellschaft) oder dem privaten Rundfunkveranstalter zur Stellungnahme binnen einer Frist von zwei Wochen zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahme hat die KommAustria bei begründetem Verdacht einer Verletzung dieser Bestimmungen diese im Falle des ORF (seiner Tochtergesellschaft) beim Bundeskommunikationssenat anzuzeigen (§ 11a), im Falle eines privaten Rundfunkveranstalters die Verletzung von Amts wegen weiter zu verfolgen,
-- 8. Verfahren nach dem KartellG und dem WettbewerbsG, soweit der KommAustria die Stellung einer Amtspartei zukommt.
-(2) Durch die gemäß Abs. 1 wahrzunehmenden Aufgaben der KommAustria sollen folgende Ziele erreicht werden:
+- 6. Wahrnehmung der Rechtsaufsicht über private Rundfunkveranstalter und Mediendiensteanbieter sowie Verwaltungsstrafverfahren nach den Bestimmungen des PrR-G und des AMD-G,
+- 7. Beobachtung der Einhaltung der Bestimmungen des 3. Abschnitts des ORF-Gesetzes sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-G durch den Österreichischen Rundfunk und seine Tochtergesellschaften sowie der Einhaltung der Bestimmungen der §§ 31 bis 38 und 42a bis 45 AMD-G und der §§ 19 und 20 PrR-G durch private Rundfunkveranstalter und Mediendiensteanbieter. Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest aber monatlichen Abständen bei allen Rundfunkveranstaltern und Mediendiensteanbietern Auswertungen von Sendungen und Mediendiensten, die kommerzielle Kommunikation beinhalten, durchzuführen. Im Fall des Österreichischen Rundfunks sind auch die Online-Angebote erfasst. Binnen vier Wochen, gerechnet vom Zeitpunkt der Ausstrahlung der Sendung oder der Bereitstellung, sind jene Ergebnisse, bei denen sie eine Verletzung der genannten Bestimmungen vermutet, dem Österreichischen Rundfunk (seiner Tochtergesellschaft) oder dem privaten Rundfunkveranstalter bzw. Mediendiensteanbieter zur Stellungnahme binnen einer Frist von zwei Wochen zu übermitteln. Unter Berücksichtigung der eingelangten Stellungnahme hat die KommAustria bei begründetem Verdacht die Verletzung von Amts wegen weiter zu verfolgen,
+- 8. Verfahren nach dem KartG 2005, BGBl. I Nr. 61, und dem WettbewerbsG, BGBl. I Nr. 62/2002, soweit der KommAustria die Stellung einer Amtspartei zukommt,
+- 9. Wahrnehmung der Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften sowie Führen von Verwaltungsstrafverfahren nach Maßgabe des ORF-Gesetzes,
+- 10. Wahrnehmung der Aufgaben nach dem FERG, BGBl. I Nr. 85/2001,
+- 11. Verwaltungsstrafverfahren nach dem ZuKG, BGBl. I Nr. 60/2000.
+(2) Die Förderungsverwaltung im Bereich der Medien im Sinne des § 1 Abs. 2 umfasst die der KommAustria durch gesonderte gesetzliche Bestimmungen übertragenen Aufgaben, insbesondere:
+- 1. Verwaltung und Vergabe der Mittel nach dem PresseFG 2004, BGBl. I Nr. 136/2003,
+- 2. Verwaltung und Vergabe der Mittel nach Abschnitt II des PubFG, BGBl. Nr. 369/2004,
+- 3. Verwaltung und Vergabe der Mittel nach § 33.
+(3) Durch die gemäß Abs. 1 wahrzunehmenden Aufgaben der KommAustria sollen folgende Ziele erreicht werden:
 - 1. die Förderung des Marktzutritts neuer Anbieter;
 - 2. die Sicherung der Meinungsvielfalt und Förderung der Qualität der Rundfunkprogramme einschließlich der technischen Voraussetzungen für ihre Verbreitung;
 - 3. die Entwicklung von technischen und ökonomischen Konzepten für einen dualen Rundfunkmarkt in Österreich;
@@ -46,102 +51,263 @@ Zur Erfüllung dieser Aufgabe hat die KommAustria in regelmäßigen, zumindest a
 - 7. die Schaffung und Bewahrung einer modernen und qualitativ hoch stehenden Kommunikationsinfrastruktur zur Förderung der Standortqualität auf hohem Niveau.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40073972","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40119379","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
-**Organisation der KommAustria**
-§ 3. (1) Die KommAustria besteht aus einem Behördenleiter, zwei Stellvertretern und der sonst für die Erfüllung ihrer Aufgaben nach § 2 Abs. 1 sowie der Aufgaben nach dem PresseFG 2004, dem PubFG 1984 und dem VerwGesG 2005 erforderlichen Anzahl an Mitarbeitern.
-(2) Der Bestellung des Behördenleiters und der beiden Stellvertreter hat eine Ausschreibung zur allgemeinen Bewerbung nach § 3 des Ausschreibungsgesetzes 1989 voranzugehen.
-(3) Die KommAustria ist eine dem Bundeskanzler unmittelbar nachgeordnete Behörde. Sie bildet hinsichtlich ihrer Geschäftsgebarung nach außen hin eine selbstständige Behörde. Alle Erledigungen der Behörde in Angelegenheiten der Rundfunkregulierung haben unter der Bezeichnung „Kommunikationsbehörde Austria (KommAustria)“ zu ergehen.
-(4) Sitz der KommAustria ist Wien.
+**Einrichtung und Mitglieder der KommAustria**
+§ 3. (1) Die KommAustria besteht aus fünf Mitgliedern, und zwar dem Vorsitzenden, einem Vorsitzenden-Stellvertreter sowie drei weiteren Mitgliedern. Alle Mitglieder üben ihre Tätigkeit hauptberuflich aus. Zum Mitglied kann nur bestellt werden, wer das Studium der Rechtwissenschaften oder die rechts- oder staatswissenschaftlichen Studien abgeschlossen hat und über fünfjährige juristische Berufserfahrung verfügt.
+(2) Der Vorsitzende, der Vorsitzende-Stellvertreter und die weiteren Mitglieder werden vom Bundespräsidenten auf Vorschlag der Bundesregierung für die Dauer von sechs Jahren bestellt. Eine Weiterbestellung ist zulässig. Dem Vorschlag hat eine Ausschreibung zur allgemeinen Bewerbung voranzugehen. Die Ausschreibung ist vom Bundeskanzler zu veranlassen und im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
+(3) (Verfassungsbestimmung) Der Vorschlag der Bundesregierung bedarf des Einvernehmens mit dem Hauptausschuss des Nationalrates.
+(4) Nach Ablauf der Funktionsperiode führen die bisherigen Mitglieder die Geschäfte bis zur konstituierenden Sitzung der neubestellten Mitglieder fort.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40054432","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+<!-- {"label":"§ 4","id":"NOR40119380","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
-**Rundfunkbeirat**
-§ 4. (1) Zur Beratung der KommAustria wird ein Rundfunkbeirat eingerichtet, dem vor der Erteilung von Zulassungen und Genehmigung von Programmänderungen Gelegenheit zur Stellungnahme zu geben ist.
-(2) Der Rundfunkbeirat besteht aus sechs Mitgliedern, die von der Bundesregierung für die Dauer von sechs Jahren ernannt werden. Hinsichtlich eines Mitgliedes hat die Bundesregierung Bestellungsvorschläge der Länder einzuholen. Die Mitglieder haben ausreichende rechtliche, betriebswirtschaftliche, technische oder kommunikationswissenschaftliche Kenntnisse aufzuweisen.
-(3) Die Tätigkeit im Rundfunkbeirat ist ehrenamtlich. Den Mitgliedern sind die Reisespesen zu ersetzen. Die Kosten des Rundfunkbeirats sind von der RTR-GmbH (§ 5) zu tragen.
-(4) Der Rundfunkbeirat hat aus seiner Mitte einen Vorsitzenden und einen Stellvertreter für die Dauer von sechs Jahren zu wählen.
-(5) Der Rundfunkbeirat hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTR-GmbH betraut. Die Sitzungen sind nicht öffentlich.
-(6) Beschlüsse im Rundfunkbeirat werden bei Anwesenheit der Hälfte der Mitglieder mit einfacher Mehrheit gefasst.
-(7) Die Einberufung des Rundfunkbeirats erfolgt durch den Leiter der KommAustria.
-(8) Die Funktionsperiode der Mitglieder endet
-- 1. durch Zeitablauf,
-- 2. durch Tod,
-- 3. durch Abberufung,
-- 4. durch Verzicht auf die Funktion.
+**Unvereinbarkeit**
+§ 4. (1) In der KommAustria dürfen nicht tätig sein:
+- 1. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, ferner Personen, die in einem Dienstverhältnis zu einer politischen Partei stehen oder eine leitende Funktion in einer Bundes- oder Landesorganisation einer politischen Partei bekleiden, Personen die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen bzw. einem solchen zur Dienstleistung zugewiesen sind, parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes sowie Volksanwälte und der Präsident des Rechnungshofes;
+- 2. Personen, die in einem Dienstverhältnis zu einem Rechtsträger der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG) stehen;
+- 3. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in § 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, genannten Organs des Bundes oder eines Landes;
+- 4. Personen, die in einem Organ des Österreichischen Rundfunks tätig sind;
+- 5. Personen, die in einem Dienst-, Auftrags- oder Gesellschaftsverhältnis zum Österreichischen Rundfunk oder seinen Tochtergesellschaften, zu einem anderen Rundfunkveranstalter oder zu einem sonstigen Medienunternehmen stehen und Personen, die in einem rechtlichen Naheverhältnis zu jenen stehen, die eine Tätigkeit der KommAustria in Anspruch nehmen oder von dieser betroffen sind;
+- 6. Personen, die mit der Interessensvertretung von Medienunternehmen betraut sind, insbesondere aufgrund eines Auftrags- oder Dienstverhältnisses zu einer gesetzlichen Interessensvertretung oder einer sonstigen Interessensvereinigung;
+- 7. Personen, die eine der in Z 1 bis 6 genannten Tätigkeiten und Funktionen innerhalb des letzten Jahres ausgeübt haben.
+(2) Die Mitglieder dürfen für die Dauer ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes oder die Vermutung einer Befangenheit hervorrufen könnte oder die sie an der Erfüllung ihrer dienstlichen Aufgaben behindert oder wesentliche dienstliche Interessen gefährdet.
+(3) Die Mitglieder sind verpflichtet, Tätigkeiten, die sie neben ihrer Tätigkeit in der Behörde ausüben, unverzüglich dem Vorsitzenden zur Kenntnis zu bringen. Der Vorsitzende selbst hat eine solche Tätigkeit dem Bundeskanzler zur Kenntnis zu bringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40063558","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40119413","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
-**Organisation der RTR-GmbH**
-§ 5. (1) Zur Unterstützung der KommAustria und der Telekom-Control-Kommission sowie zur Erfüllung sonstiger gesetzlicher Aufgaben ist eine Gesellschaft mit der Firma „Rundfunk und Telekom Regulierungs-GmbH“ (RTR-GmbH) eingerichtet. Der Sitz der Gesellschaft ist Wien. Die Gesellschaft ist nicht gewinnorientiert. Die Gesellschaft hat zwei Geschäftsführer, einen Geschäftsführer für den Fachbereich Rundfunk und einen Geschäftsführer für den Fachbereich Telekommunikation. Der Geschäftsführer für den Rundfunkbereich wird vom Bundeskanzler und der Geschäftsführer für den Telekommunikationsbereich vom Bundesminister für Verkehr, Innovation und Technologie bestellt. Die Gesellschaft wird in den fachlichen Angelegenheiten dieser Bereiche vom zuständigen Geschäftsführer allein geleitet, in den übrigen Angelegenheiten von beiden Geschäftsführern gemeinsam. Allfällige Kapitalerhöhungen sind im Einvernehmen zwischen dem Bundeskanzler, dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Finanzen vorzunehmen. Die Anteile der Gesellschaft sind zu hundert Prozent dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundeskanzler im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie.
+**Erlöschen der Mitgliedschaft und Neubestellung**
+§ 5. (1) Die Mitgliedschaft erlischt:
+- 1. durch Zeitablauf,
+- 2. bei Tod,
+- 3. bei Verzicht,
+- 4. bei Verlust der Wählbarkeit zum Nationalrat,
+- 5. mit der Feststellung der Vollversammlung, dass das Mitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist,
+- 6. mit der Feststellung der Vollversammlung, dass das Mitglied eine grobe Pflichtverletzung begangen hat,
+- 7. mit der Feststellung der Vollversammlung, dass eine Unvereinbarkeit gemäß § 4 vorliegt.
+(2) Scheidet ein Mitglied aus Gründen gemäß Abs. 1 Z 2 bis 7 aus, so ist unter Anwendung des § 3 unverzüglich ein neues Mitglied für den Rest der Funktionsperiode zu bestellen.
+(3) Im Fall der Neubestellung von Mitgliedern nach Abs. 2 hat die Bundesregierung zu ihrem Vorschlag eine Stellungnahme der KommAustria einzuholen. Die KommAustria hat die Stellungnahme unter Berücksichtigung datenschutzrechtlicher Erfordernisse in geeigneter Weise zu veröffentlichen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40119383","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Stellung der Mitglieder**
+§ 6. (1) Die Mitglieder sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
+(2) Die Mitglieder sind entsprechend Art. 20 Abs. 3 B-VG zur Verschwiegenheit verpflichtet.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40119414","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Vorsitzender und Stellvertreter**
+§ 7. (1) Der Vorsitzende vertritt die KommAustria nach außen. Er kann diese Zuständigkeit, insbesondere die Befugnis zur Genehmigung bestimmter Arten von Erledigungen, an andere Mitglieder nach Maßgabe der Geschäftsordnung übertragen.
+(2) Der Vorsitzende-Stellvertreter vertritt den Vorsitzenden im Falle dessen Verhinderung. Bei vorzeitigem Ausscheiden des Vorsitzenden ist für den Rest der Funktionsperiode unverzüglich ein neuer Vorsitzender gemäß § 3 Abs. 2 zu bestellen.
+(3) Der Vorsitzende weist die anfallenden Geschäftsstücke gemäß der Geschäftsordnung und der Geschäftsverteilung zu.
+(4) Dem Vorsitzenden obliegt es, bei voller Wahrung der Unabhängigkeit der Mitglieder auf eine möglichst einheitliche Rechtsprechung und Vollzugspraxis hinzuwirken.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40119415","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Innere Einrichtung**
+§ 8. Die KommAustria wird in der Vollversammlung, in Senaten oder durch einzelne Mitglieder tätig.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40119416","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Vollversammlung**
+§ 9. (1) Die Vollversammlung besteht aus allen Mitgliedern. Die Vollversammlung ist bei Anwesenheit von mindestens drei Mitgliedern beschlussfähig und entscheidet mit einfacher Mehrheit der anwesenden Mitglieder. Eine Stimmenthaltung ist unzulässig.
+(2) Die konstituierende Sitzung und alle weiteren Sitzungen werden vom Vorsitzenden einberufen.
+(3) Die Vollversammlung hat folgende Aufgaben:
+- 1. Erlassung und Änderung der Geschäftsordnung und der Geschäftsverteilung;
+- 2. Wahl der Senatsvorsitzenden und der Senatsmitglieder;
+- 3. Beschlussfassung über den Tätigkeitsbericht der KommAustria;
+- 4. Abgabe von Stellungnahmen zu Angelegenheiten von grundsätzlicher Bedeutung, die in den Vollziehungsbereich der KommAustria fallen;
+- 5. Abberufung von Mitgliedern gemäß § 5.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40119417","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Senate**
+§ 10. (1) Durch die Geschäftsordnung ist die zur Erfüllung der gesetzlichen Aufgaben erforderliche Anzahl von Senaten einzurichten.
+(2) Jeder Senat besteht aus drei Mitgliedern, wobei entweder der Vorsitzende oder der Vorsitzende-Stellvertreter den Vorsitz führen (Senatsvorsitzende). Die Festlegung erfolgt durch die Vollversammlung im Rahmen der Geschäftsordnung und der Geschäftsverteilung.
+(3) Die Führung der laufenden Geschäfte der Senate besorgt der jeweilige Senatsvorsitzende. Als laufende Geschäfte gelten nach Maßgabe der Geschäftsordnung insbesondere jene Erledigungen, die der Vorbereitung einer Entscheidung oder Stellungnahme der KommAustria in den einen Senat betreffenden Angelegenheiten dienen, die Einholung von für die Beschlussfassung erforderlichen Auskünften und Informationen, die Durchführung des notwendigen Schriftverkehrs mit Antragstellern, sonstigen Personen und Einrichtungen und die Erlassung von verfahrensleitenden Verfügungen, soweit sie nicht verfahrensbeendend wirken. Der Senatsvorsitzende leitet mündliche Verhandlungen, handhabt die Sitzungspolizei, verkündet gegebenenfalls den Bescheid und unterfertigt das Verhandlungsprotokoll sowie die Urschrift des Bescheides. Er entscheidet über die Gebühren für Zeugen und Beteiligte sowie über die Festsetzung von Gebühren für nichtamtliche Sachverständige und nichtamtliche Dolmetscher. Der Senatsvorsitzende entscheidet auch über Anträge auf Zuerkennung der aufschiebenden Wirkung, die im Zusammenhang mit Anträgen auf Wiedereinsetzung in den vorigen Stand gestellt werden.
+(4) Die Senatsvorsitzenden können nach Maßgabe der Geschäftsordnung die Führung der laufenden Geschäfte auch anderen Mitgliedern übertragen, soweit sie Angelegenheiten betreffen, in denen diese Mitglieder mit der Erarbeitung von Erledigungsentwürfen betraut sind (Berichterstatter).
+(5) Die Senate entscheiden bei Anwesenheit aller Mitglieder mit einfacher Mehrheit. Eine Stimmenthaltung ist unzulässig.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40119418","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Einzelmitglieder**
+§ 11. Nach Maßgabe der nachfolgenden Bestimmungen werden einzelne Angelegenheiten von den Mitgliedern als Einzelmitglieder besorgt.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40119419","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Geschäftsordnung und Geschäftsverteilung**
+§ 12. (1) Die Vollversammlung hat eine Geschäftsordnung zu erlassen. Darin sind insbesondere die Aufgabenbereiche der Einzelmitglieder und der Senate, einschließlich ihrer Zusammensetzung, sowie die Einberufung und der Ablauf von Sitzungen der Vollversammlung und der Senate näher zu regeln.
+(2) Die Verteilung der Geschäfte ist durch eine am Beginn jedes Kalenderjahres festzulegende Geschäftsverteilung zu regeln.
+(3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40119420","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Zuständigkeit**
+§ 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
+(2) Die Verteilung der Aufgaben auf Einzelmitglieder oder Senate durch die Geschäftsordnung und die Geschäftsverteilung (§ 12) hat sich nach den folgenden Absätzen und nach der fachlichen Qualifikation der Mitglieder zu richten.
+(3) Folgende Angelegenheiten sind jedenfalls durch Senate zu erledigen:
+- 1. Zuordnungs- und Zulassungsverfahren nach dem PrR-G und nach dem AMD-G, sofern es sich um Mehrparteienverfahren handelt;
+- 2. Verfahren zur Mitbenutzung von Sendeanlagen;
+- 3. Rechtsaufsicht über Rundfunkveranstalter, Mediendiendiensteanbieter (Anm.: richtig: Mediendiensteanbieter) und Multiplex-Betreiber, mit Ausnahme der Aufgaben hinsichtlich der Einhaltung der Werbebestimmungen (§ 2 Abs. 1 Z 7);
+- 4. Verfahren aufgrund von Beschwerden (§ 25 PrR-G, § 61 AMD-G);
+- 5. Angelegenheiten der Frequenzverwaltung im Bereich des Rundfunks, einschließlich Überprüfung von Zuordnungen und Entzugsverfahren;
+- 6. Planung und Umsetzung der Digitalisierung, einschließlich der Erarbeitung des Digitalisierungskonzepts und Erstellung des Digitalisierungsberichts;
+- 7. Wettbewerbsregulierung von Rundfunknetzen nach dem TKG 2003 sowie sonstige Aufgaben nach dem TKG 2003;
+- 8. Erteilung der fernmelderechtlichen Bewilligungen für Rundfunk nach dem TKG 2003, sofern es sich um Mehrparteienverfahren handelt;
+- 9. Verfahren hinsichtlich Verbreitungsaufträgen in Kabelnetzen;
+- 10. Wahrnehmung der Aufgaben in Verfahren nach dem KartellG und dem WettbewerbsG;
+- 11. Wahrnehmung der Aufgaben nach dem Verbraucherbehörden-Kooperationsgesetz;
+- 12. Wahrnehmung der behördlichen Aufgaben nach dem FERG;
+- 13. Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften nach Maßgabe des ORF-Gesetzes mit Ausnahme der Aufgaben hinsichtlich der Einhaltung der Werbebestimmungen (§ 2 Abs. 1 Z 7), insbesondere
+  - a) Verfahren betreffend die Einhaltung der Programmgrundsätze und des Objektivitätsgebots;
+  - b) Angelegenheiten des Unternehmensgegenstandes und der Erfüllung der gesetzlichen Aufträge;
+  - c) Einsprüche gegen Listen für Redakteurssprecherwahlen;
+  - d) Angelegenheiten der Organe des Österreichischen Rundfunks und ihrer Beschlüsse;
+  - e) Angelegenheiten des Wettbewerbsverhaltens des Österreichischen Rundfunks und der wirtschaftlichen Gebarung, soweit diese durch das ORF-Gesetz der Regulierungsbehörde zugewiesen ist;
+  - f) sonstige Verfahren über Beschwerden und Anträge.
+(4) Folgende Angelegenheiten sind jedenfalls durch Einzelmitglieder zu erledigen:
+- 1. bei elektronischen Audiomedien und elektronischen audiovisuelle Medien:
+  - a) Zuordnungs- und Zulassungsverfahren nach dem PrR-G und AMD-G, sofern es sich um Einparteienverfahren handelt;
+  - b) Rechtsaufsicht im Rahmen der Werbebeobachtung (§ 2 Abs. 1 Z 7), einschließlich der Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften;
+  - c) Angelegenheiten der anzeigepflichtigen Dienste außerhalb der Rechtsaufsicht;
+  - d) Erteilung der fernmelderechtlichen Bewilligungen für Rundfunk nach dem TKG 2003, soweit es sich um Einparteienverfahren handelt;
+  - e) Bewilligung von Versuchsbetrieben, Ereignis- und Ausbildungsrundfunk;
+  - f) Festsetzung der Finanzierungsbeiträge durch Bescheid.
+- 2. Medienförderung:
+  - a) Vertriebsförderung (Abschnitt II PresseFG 2004);
+  - b) Regionalförderung (Abschnitt III PresseFG 2004);
+  - c) Qualitätsförderung/Zukunftssicherung (Abschnitt IV PresseFG 2004);
+  - d) Publizistikförderung (Abschnitt II PubFG);
+(5) Soweit Angelegenheiten aufgrund der vorstehenden Absätze nicht ausdrücklich der Zuständigkeit eines Einzelmitgliedes oder eines Senates zugeordnet werden, ist in der Geschäftsordnung die Zuständigkeit eines Senates vorzusehen. Ergibt sich in einem anhängigen Verfahren vor einem Einzelmitglied zu einem späteren Zeitpunkt die Zuständigkeit eines Senates, ist das Verfahren vor dem Senat fortzuführen.
+(6) Die Zuständigkeitsverteilung in Verwaltungsstrafverfahren folgt der Zuständigkeitsverteilung in Abs. 3 und Abs. 4 Z 1.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40119421","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Dienst- und Besoldungsrecht**
+§ 14. (1) Durch die Bestellung zum Mitglied der KommAustria wird für die Dauer der Funktionsperiode ein privatrechtliches Dienstverhältnis zum Bund begründet, sofern noch kein solches besteht. Wird ein Bundesbeamter zum Mitglied bestellt, so ist er im Rahmen seines bereits bestehenden Dienstverhältnisses auf die Dauer der Mitgliedschaft gegen Entfall der Bezüge beurlaubt. Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
+(2) Auf das privatrechtliche Dienstverhältnis gemäß Abs. 1 ist das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86, mit Ausnahme der §§ 29g bis 29i anzuwenden, sofern nicht in diesem Bundesgesetz Abweichendes bestimmt ist. Das nach Abs. 1 begründete Dienstverhältnis endet mit Erlöschen der Mitgliedschaft gemäß § 5 Abs. 1.
+(3) Mit dem Vorsitzenden schließt für den Bund der Bundeskanzler, für die übrigen Mitglieder der Vorsitzende der KommAustria den Dienstvertrag ab. Die Dienstgeberfunktion des Bundes gegenüber dem Vorsitzenden übt der Bundeskanzler, gegenüber den übrigen Mitgliedern der KommAustria der Vorsitzende aus.
+(4) Es gebühren
+- 1. dem Vorsitzenden ein fixes Monatsentgelt in Höhe des Gehalts eines Richters der Gehaltsgruppe R3, Gehaltsstufe 6, nach § 66 RStDG;
+- 2. dem Vorsitzenden-Stellvertreter ein fixes Monatsentgelt in Höhe des Gehalts eines Richters der Gehaltsgruppe R2, Gehaltsstufe 6, nach § 66 RStDG;
+- 3. den übrigen Mitgliedern ein fixes Monatsentgelt in Höhe des Gehalts eines Richters der Gehaltsgruppe R2, Gehaltsstufe 5, nach § 66 RStDG.
+(5) Mit dem jeweiligen Monatsentgelt gelten sämtliche zeit- und mengenmäßigen Mehrleistungen als abgegolten. 13,65 % des fixen Monatsentgelts gelten als Abgeltung für zeitliche Mehrleistungen.
+(6) Für Mitglieder, deren bestehendes Dienstverhältnis durch die Bestellung zum Mitglied karenziert wurde, gilt der bisherige Vorrückungsstichtag für das Ausmaß des Erholungsurlaubs und für die Gewährung einer Jubiläumszuwendung weiter. Die Gewährung einer Jubiläumszuwendung im vertraglichen Dienstverhältnis schließt die Gewährung einer solchen im karenzierten Beamtendienstverhältnis aus demselben Anlass aus. Bei der Berechnung der Dauer des Dienstverhältnisses gemäß § 24 VBG sind die im karenzierten Beamtendienstverhältnis zurückgelegten Zeiten heranziehen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40119422","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Kontrolle**
+§ 15. (1) Der Bundeskanzler ist befugt, sich über alle Gegenstände der Geschäftsführung zu unterrichten und alle einschlägigen Auskünfte zu verlangen.
+(2) Die Finanzgebarung der KommAustria unterliegt der Prüfung durch den Rechnungshof.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40119382","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**2. Abschnitt**
+**Rundfunk und Telekom Regulierungs-GmbH**
+**Einrichtung und Organisation der RTR-GmbH**
+§ 16. (1) Zur Unterstützung der KommAustria, der Telekom-Control-Kommission und der Post-Control-Kommission sowie zur Erfüllung sonstiger gesetzlicher Aufgaben ist eine Gesellschaft mit der Firma „Rundfunk und Telekom Regulierungs-GmbH“ (RTR-GmbH) eingerichtet. Der Sitz der Gesellschaft ist Wien. Die Gesellschaft ist nicht gewinnorientiert. Die Gesellschaft hat zwei Geschäftsführer, einen Geschäftsführer für den Fachbereich Medien und einen Geschäftsführer für den Fachbereich Telekommunikation und Post. Der Geschäftsführer für den Fachbereich Medien wird vom Bundeskanzler, der Geschäftsführer für den Fachbereich Telekommunikation und Post vom Bundesminister für Verkehr, Innovation und Technologie bestellt. Die Gesellschaft wird in den fachlichen Angelegenheiten der jeweiligen Bereiche vom zuständigen Geschäftsführer allein geleitet, in den übrigen Angelegenheiten von beiden Geschäftsführern gemeinsam. Allfällige Kapitalerhöhungen sind im Einvernehmen zwischen dem Bundeskanzler, dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Finanzen vorzunehmen. Die Anteile der Gesellschaft sind zu hundert Prozent dem Bund vorbehalten. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundeskanzler im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie.
 (2) Die RTR-GmbH hat alle Vorkehrungen zu treffen, um ihre Aufgaben erfüllen zu können und der KommAustria sowie der Telekom-Control-Kommission die Erfüllung von deren Aufgaben zu ermöglichen.
 (3) Die RTR-GmbH ist als Arbeitgeber kollektivvertragsfähig.
 (4) Die RTR-GmbH ist von der Körperschaftsteuer befreit.
-(5) Dem Aufsichtsrat der RTR-GmbH haben je ein Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie anzugehören.
+(5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
-## § 5a
-<!-- {"label":"§ 5a","id":"NOR40073973","since":"2006-07-01"} -->
+## § 17
+<!-- {"label":"§ 17","id":"NOR40119423","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Aufgaben der RTR-GmbH**
-§ 5a. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria in Angelegenheiten der Rundfunkregulierung. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben (§ 2 Abs. 1) und Ziele (§ 2 Abs. 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
-- 1. die administrative Unterstützung der KommAustria in Verwaltungsverfahren sowie die Information der Öffentlichkeit über die Tätigkeiten der KommAustria und der RTR-GmbH,
-- 2. die fachliche Unterstützung der KommAustria in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt in diesem Bereich insbesondere die Erstellung technischer und wirtschaftlicher Gutachten, die Durchführung von Berechnungen des Versorgungsvermögens und Störpotentials von Übertragungskapazitäten, die Durchführung von Qualitätsmessungen, die Betreuung internationaler Koordinierungsverfahren und die Vorbereitung und Auswertung der Ergebnisse internationaler Konferenzen,
-- 3. die Unterstützung der KommAustria bei der Einführung von digitalem Rundfunk in Österreich gemäß dem 6. Abschnitt des PrTV-G, insbesondere die organisatorische Betreuung der Digitalen Plattform Austria, die Vorbereitung der Erstellung und Veröffentlichung eines Digitalisierungskonzeptes sowie der jährlichen Digitalisierungsberichte, die Erstellung technischer Gutachten und die Durchführung von Berechnungen für die frequenztechnische Planung, die Vorbereitung der Ausschreibung der Multiplex-Plattform und der Zulassungsverfahren.
-(2) Die RTR-GmbH bildet den Geschäftsapparat der Telekom-Control-Kommission. Dabei unterstützt sie die Telekom-Control-Kommission unter deren fachlicher Leitung bei der Erfüllung und Erreichung der der Telekom-Control-Kommission gesetzlich übertragenen Aufgaben (§ 117 TKG 2003) und Ziele (§ 1 Abs. 2 TKG 2003) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Telekom-Control-Kommission und der RTR-GmbH.
-(3) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation weiters die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem TKG 2003, nach § 7 ECG und nach dem KartellG.
-(4) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation weiters die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem SigG.
-(5) Die RTR-GmbH nimmt darüber hinaus unter der Verantwortung des Geschäftsführers für den Fachbereich Rundfunk folgende Tätigkeiten eigenständig wahr:
-- 1. Verwaltung und Vergabe der Mittel aus dem Digitalisierungsfonds (§§ 9a bis 9e KOG),
-- 2. Verwaltung und Vergabe der Mittel aus dem Fernsehfilmförderungsfonds (§§ 9f bis 9h KOG).
-Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und Personalaufwands erfolgt jeweils aus den Mitteln der genannten Fonds.
-(6) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 9.
+§ 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
+- 1. die administrative Unterstützung in Verwaltungsverfahren sowie die Information der Öffentlichkeit über die Tätigkeiten der KommAustria und der RTR-GmbH;
+- 2. die fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt in diesem Bereich insbesondere die Erstellung technischer und wirtschaftlicher Gutachten, die Durchführung von Berechnungen des Versorgungsvermögens und Störpotentials von Übertragungskapazitäten, die Durchführung von Qualitätsmessungen, die Betreuung internationaler Koordinierungsverfahren und die Vorbereitung und Auswertung der Ergebnisse internationaler Konferenzen;
+- 3. die Unterstützung bei der Digitalisierung des Rundfunks in Österreich gemäß dem 6. Abschnitt des AMD-G, insbesondere die organisatorische Betreuung der Digitalen Plattform Austria, die Vorbereitung der Erstellung und Veröffentlichung eines Digitalisierungskonzeptes sowie der Digitalisierungsberichte, die Erstellung technischer Gutachten und die Durchführung von Berechnungen für die frequenztechnische Planung, die Vorbereitung der Ausschreibung der Multiplex-Plattform und der Zulassungsverfahren;
+- 4. die fachliche und administrative Unterstützung in allen Angelegenheiten der Verwaltung und der Vergabe von Fördermitteln nach § 2 Abs. 2.
+(2) Die RTR-GmbH bildet den Geschäftsapparat der Telekom-Control-Kommission. Dabei unterstützt sie die Telekom-Control-Kommission unter deren fachlicher Leitung und Weisung bei der Erfüllung der der Telekom-Control-Kommission gesetzlich übertragenen Aufgaben (§ 117 TKG 2003) und Ziele (§ 1 Abs. 2 TKG 2003) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Telekom-Control-Kommission und der RTR-GmbH.
+(3) (Anm.: Tritt mit 1.1.2011 in Kraft.)
+(4) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem TKG 2003, dem Postmarktgesetz, BGBl. I Nr. 123/2009, nach § 7 ECG, BGBl. I Nr. 152/2000, und nach dem KartG 2005.
+(5) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem Signaturgesetz, BGBl. I Nr. 190/1999.
+(6) Die RTR-GmbH nimmt unter der Verantwortung des Geschäftsführers für den Fachbereich Medien folgende Tätigkeiten eigenständig wahr:
+- 1. Verwaltung und Vergabe der Mittel aus dem Digitalisierungsfonds;
+- 2. Verwaltung und Vergabe der Mittel aus dem Fernsehfonds Austria;
+- 3. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung des nichtkommerziellen Rundfunks;
+- 4. Verwaltung und Vergabe der Mittel aus dem Fonds zur Förderung des privaten Rundfunks.
+Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 4 entstehenden Sach- und Personalaufwands erfolgt ausschließlich aus den Mitteln der jeweiligen Fonds.
+(7) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 20.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR40113807","since":"2010-01-01","amended_by":"BGBl. I Nr. 134/2009"} -->
+## § 18
+<!-- {"label":"§ 18","id":"NOR40119424","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
-**Aufsicht**
-§ 6. (1) Unbeschadet der Rechte der Generalversammlung gemäß dem GmbH-Gesetz, RGBl. Nr. 58/1906, obliegt die Aufsicht über die Tätigkeit der RTR-GmbH, soweit es sich um fachliche Angelegenheiten im Rundfunkbereich handelt, dem Bundeskanzler und soweit es sich um fachliche Angelegenheiten im Telekommunikationsbereich handelt dem Bundesminister für Verkehr, Innovation und Technologie. Das jeweilige oberste Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen in schriftlicher Form erteilen.
-(2) Den in Abs. 1 genannten obersten Organen sind im Rahmen ihrer Aufsichtsrechte von der Geschäftsführung der RTR-GmbH alle zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen und die entsprechenden Unterlagen zu übermitteln.
-(3) Im Rahmen ihrer Tätigkeit für die Telekom-Control-Kommission ist das Personal der RTR-GmbH an die fachlichen Weisungen des Vorsitzenden oder des in der Geschäftsordnung der Telekom-Control-Kommission bezeichneten Mitglieds gebunden.
-(3a) Die Bundesministerin für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
-(4) Im Rahmen ihrer Tätigkeit für die KommAustria ist das Personal an die fachlichen Weisungen des Leiters dieser Behörde gebunden.
-(5) Der Bundesminister für Verkehr, Innovation und Technologie kann die Bestellung zum Geschäftsführer für den Fachbereich Telekommunikation widerrufen, wenn dieser seine Weisung gemäß Abs. 1 nicht befolgt oder eine Auskunft gemäß Abs. 2 nicht erteilt. Der Bundeskanzler kann die Bestellung zum Geschäftsführer für den Fachbereich Rundfunk widerrufen, wenn dieser Geschäftsführer seine Weisung gemäß Abs. 1 oder eine Weisung des Leiters der KommAustria nicht befolgt oder eine Auskunft gemäß Abs. 2 nicht erteilt. § 16 des GmbH-Gesetzes wird dadurch nicht berührt.
+**Aufträge und Aufsicht**
+§ 18. (1) Im Rahmen ihrer Tätigkeit für die KommAustria ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden und der Mitglieder gebunden.
+(2) Im Rahmen ihrer Tätigkeit für die Telekom-Control-Kommission sowie die Post-Control-Kommission ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden oder des in der Geschäftsordnung der Telekom-Control-Kommission sowie der Post-Control-Kommission bezeichneten Mitglieds gebunden.
+(3) Unbeschadet der Rechte der Generalversammlung und des Aufsichtsrates gemäß dem GmbH-Gesetz, RGBl. Nr. 58/1906, obliegt die Aufsicht über die Tätigkeit der RTR-GmbH
+- 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien handelt, dem Vorsitzenden der KommAustria;
+- 2. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der von der RTR-GmbH im Fachbereich Medien eigenständig wahrzunehmenden Aufgaben handelt, dem Bundeskanzler;
+- 3. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Telekommunikations- und Postbereich handelt, dem Bundesminister für Verkehr, Innovation und Technologie.
+Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen erteilen; im Fall der Z 2 und 3 sind diese schriftlich zu erteilen und zu veröffentlichen.
+(4) Den in Abs. 3 genannten Organen sind im Rahmen ihrer Aufsichtsrechte von der Geschäftsführung der RTR-GmbH alle zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen und die entsprechenden Unterlagen zu übermitteln.
+(5) Der Bundesminister für Verkehr, Innovation und Technologie kann die Bestellung zum Geschäftsführer für den Fachbereich Telekommunikation und Post widerrufen, wenn dieser seine Weisung gemäß Abs. 3 nicht befolgt oder eine Auskunft gemäß Abs. 4 nicht erteilt. Der Bundeskanzler kann die Bestellung zum Geschäftsführer für den Fachbereich Medien widerrufen, wenn dieser eine Weisung gemäß Abs. 3 nicht befolgt oder eine Auskunft gemäß Abs. 4 nicht erteilt. § 16 des GmbH-Gesetzes, RGBl. Nr. 58/1906, wird dadurch nicht berührt.
+(6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40073974","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
+## § 19
+<!-- {"label":"§ 19","id":"NOR40119384","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
-**Transparenz**
-§ 7. (1) Entscheidungen der KommAustria in Angelegenheiten der Rundfunkregulierung und des Bundeskommunikationssenates (§ 11) von grundsätzlicher Bedeutung sowie Weisungen gemäß § 6 Abs. 1 sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
-(2) Die Geschäftsführung der RTR-GmbH hat jährlich einen Tätigkeitsbericht zu erstellen. In diesem Bericht sind insbesondere die Aufgaben, die Personalentwicklung und die aufgewendeten Finanzmittel darzustellen. Der Bericht ist vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie dem Nationalrat vorzulegen und darüber hinaus in geeigneter Weise zu veröffentlichen.
+**Transparenz und Berichterstattung**
+§ 19. (1) Entscheidungen der KommAustria, der RTR-GmbH und des Bundeskommunikationssenates sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
+(2) Die KommAustria, die Telekom-Control-Kommission und die RTR-GmbH haben jährlich über ihre Tätigkeiten zu berichten und die Ergebnisse in einem gemeinsamen Tätigkeitsbericht (Kommunikationsbericht) zusammenzufassen.
+(3) Der Bericht hat jeweils einen Abschnitt zu enthalten:
+- 1. über die Tätigkeit der KommAustria;
+- 2. über die Tätigkeit der Telekom-Control-Kommission;
+- 3. über die Aufgaben und Tätigkeiten, die Personalentwicklung und die aufgewendeten Finanzmittel der RTR-GmbH, getrennt nach Fachbereichen;
+- 4. zur Erfüllung der Berichtspflicht nach § 34 Abs. 2 TKG 2003;
+- 5. über die Vergabe der Mittel einschließlich eines Rechnungsabschlusses
+  - a. aus dem Digitalisierungsfonds;
+  - b. aus dem Fernsehfonds Austria;
+  - c. aus dem Fonds zur Förderung des nichtkommerziellen Rundfunks;
+  - d. aus dem Fonds zur Förderung des privaten Rundfunks;
+- 6. gegebenenfalls über den Fortgang der Arbeiten im Bereich der Digitalisierung (§ 21 AMD-G).
+(4) Der Bericht ist dem Bundeskanzler und dem Bundesminister für Verkehr, Innovation und Technologie jährlich bis zum 30. Juni zu übermitteln. Der Bericht ist vom Bundeskanzler, hinsichtlich jener Angelegenheiten, die in die Zuständigkeit des Bundesministers für Verkehr, Innovation und Technologie fallen, im Einvernehmen mit diesem, dem Nationalrat vorzulegen. Im Anschluss ist der Bericht durch die RTR-GmbH in geeigneter Weise zu veröffentlichen.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40063560","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+## § 20
+<!-- {"label":"§ 20","id":"NOR40119385","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Kompetenzzentrum**
-§ 9. (1) Die RTR-GmbH hat unter Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit die Aufgabe eines Kompetenzzentrums für Angelegenheiten der Branchen Rundfunk und Telekommunikation zu erfüllen. Die Ausgaben für das Kompetenzzentrum sind jährlich mit maximal 10 vH des branchenspezifischen Gesamtaufwandes des Fachbereiches Rundfunk und maximal 10 vH des branchenspezifischen Gesamtaufwandes des Fachbereiches Telekommunikation begrenzt.
+§ 20. (1) Die RTR-GmbH hat unter Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit die Aufgabe eines Kompetenzzentrums für Angelegenheiten der Branchen Medien und Telekommunikation zu erfüllen. Die Ausgaben für das Kompetenzzentrum sind jährlich mit maximal 10 vH des branchenspezifischen Gesamtaufwandes des Fachbereiches Rundfunk und maximal 10 vH des branchenspezifischen Gesamtaufwandes des Fachbereiches Telekommunikation begrenzt.
 (2) Die Aufgabe eines Kompetenzzentrums im Fachbereich Rundfunk umfasst insbesondere die nachstehenden Tätigkeiten:
-- 1. Durchführung von Analysen zu Angelegenheiten, die in Zusammenhang mit den von der KommAustria zu erfüllenden Aufgaben stehen, durch Vergabe von Studien oder durch Erstellung von Gutachten insbesondere zu Fragen betreffend die Frequenzplanung und Frequenzoptimierung, die Einführung von digitalem Rundfunk in Österreich, die nationalen und europäischen Werberegelungen, den Minderjährigen- und Jugendschutz, den Zugang zu Kommunikationsnetzen und -diensten sowie zu Fragen betreffend die neuen Technologien und Dienste wie auch die Marktverhältnisse,
-- 2. Dokumentation und Bereitstellung von Informationen für die Öffentlichkeit, unter anderem durch Publikationen und Fachveranstaltungen sowie Veröffentlichungen auf der Website,
-- 3. Mitwirkung an Ausbildungsmaßnahmen für Mitarbeiter von Rundfunkunternehmen.
-(3) Die Aufgabe eines Kompetenzzentrums im Fachbereich Telekommunikation umfasst insbesondere die nachstehenden Tätigkeiten:
-- 1. Durchführung von Analysen zu Angelegenheiten, die in Zusammenhang mit den von der Telekom-Control-Kommission und der RTR-GmbH zu erfüllenden Aufgaben stehen, durch Vergabe von Studien oder durch Erstellung von Gutachten, insbesondere zu Fragen betreffend die Qualität, den Preis, das Kundenservice und die Leistungsmerkmale von Kommunikationsnetzen und -diensten und den Zugang zu diesen, über den Einsatz neuer Technologien und Dienste sowie über die Marktverhältnisse,
+- 1. Durchführung von Analysen zu Angelegenheiten, die in Zusammenhang mit den von der KommAustria zu erfüllenden Aufgaben stehen, durch Vergabe von Studien oder durch Erstellung von Gutachten insbesondere zu Fragen betreffend die Frequenzplanung und Frequenzoptimierung, die Einführung von digitalem Rundfunk in Österreich, die nationalen und europäischen Werberegelungen, den Minderjährigen- und Jugendschutz, den Zugang zu Kommunikationsnetzen und diensten sowie zu Fragen betreffend die neuen Technologien und Dienste wie auch die Marktverhältnisse,
 - 2. Dokumentation und Bereitstellung von Informationen für die Öffentlichkeit, unter anderem durch Publikationen und Fachveranstaltungen sowie Veröffentlichungen auf der Website.
-(4) Darüber hinaus ist es Aufgabe der RTR-GmbH im Rahmen des Kompetenzzentrums unter der gemeinsamen Verantwortung der Geschäftsführer der Fachbereiche Rundfunk und Telekommunikation bereichsübergreifende Analysen, Publikationen und Fachveranstaltungen, insbesondere zu Fragen der Konvergenz der Branchen Rundfunk und Telekommunikation durchzuführen. Die Finanzierung dieser Tätigkeiten hat anteilig entsprechend dem Verhältnis der branchenspezifischen Gesamtaufwendungen zueinander zu erfolgen.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 50/2010)
+(3) Die Aufgabe eines Kompetenzzentrums im Fachbereich Telekommunikation umfasst insbesondere die nachstehenden Tätigkeiten:
+- 1. Durchführung von Analysen zu Angelegenheiten, die in Zusammenhang mit den von der Telekom-Control-Kommission und der RTR-GmbH zu erfüllenden Aufgaben stehen, durch Vergabe von Studien oder durch Erstellung von Gutachten, insbesondere zu Fragen betreffend die Qualität, den Preis, das Kundenservice und die Leistungsmerkmale von Kommunikationsnetzen und diensten und den Zugang zu diesen, über den Einsatz neuer Technologien und Dienste sowie über die Marktverhältnisse,
+- 2. Dokumentation und Bereitstellung von Informationen für die Öffentlichkeit, unter anderem durch Publikationen und Fachveranstaltungen sowie Veröffentlichungen auf der Website.
+(4) Darüber hinaus ist es Aufgabe der RTR-GmbH im Rahmen des Kompetenzzentrums unter der gemeinsamen Verantwortung der beiden Geschäftsführer bereichsübergreifende Analysen, Publikationen und Fachveranstaltungen, insbesondere zu Fragen der Konvergenz der Branchen Rundfunk und Telekommunikation durchzuführen. Die Finanzierung dieser Tätigkeiten hat anteilig entsprechend dem Verhältnis der branchenspezifischen Gesamtaufwendungen zueinander zu erfolgen.
+(5) Tätigkeiten der RTR-GmbH im Rahmen des Kompetenzzentrums nach den vorstehenden Absätzen bedürfen, soweit sie mit dem Aufgabenbereich der KommAustria oder der Telekom-Control-Kommission in Zusammenhang stehen, für ihre Durchführung des vorherigen Einvernehmens mit dem Vorsitzenden der KommAustria oder dem Vorsitzenden der Telekom-Control-Kommission. Die Vorsitzenden sind berechtigt, den Geschäftsführern im jeweiligen Fachbereich Aufträge zur Erfüllung von Tätigkeiten im Rahmen des Kompetenzzentrums zu erteilen.
+(6) Die Geschäftsführer haben dem Aufsichtsrat jährlich eine nach Fachbereichen getrennte und hinsichtlich der Tätigkeiten nach Abs. 4 gemeinsame Jahresplanung für die im Rahmen des Kompetenzzentrums durchzuführenden Tätigkeiten zur Genehmigung vorzulegen. Diese ist vom Aufsichtsrat insbesondere auf die Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu prüfen. Die Geschäftsführer haben dem Aufsichtsrat regelmäßig über die Durchführung der Tätigkeiten im Rahmen des Kompetenzzentrums zu berichten.
 
-## § 9a
-<!-- {"label":"§ 9a","id":"NOR40105928","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+## § 21
+<!-- {"label":"§ 21","id":"NOR40119386","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
+**3. Abschnitt**
+**Förderungen**
 **Digitalisierungsfonds, Ziele, Aufbringung der Mittel**
-§ 9a. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards in Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 0,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Digitalisierungsfonds” nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe der folgenden Bestimmungen zu verwalten.
-(2) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen des Abs. 1 und der §§ 9b bis 9e in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
+§ 21. (1) Zur Förderung digitaler Übertragungstechniken und digitaler Anwendungen auf Basis europäischer Standards in Zusammenhang mit Rundfunkprogrammen sind der RTR-GmbH jährlich 0,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Digitalisierungsfonds“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe der folgenden Bestimmungen zu verwalten.
+(2) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen des Abs. 1 und der §§ 22 bis 25 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
 
-## § 9b
-<!-- {"label":"§ 9b","id":"NOR40054435","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+## § 22
+<!-- {"label":"§ 22","id":"NOR40119387","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Verwendung der Mittel**
-§ 9b. Die Mittel gemäß § 9a können insbesondere für folgende Zwecke verwendet werden:
+§ 22. Die Mittel gemäß § 21 können insbesondere für folgende Zwecke verwendet werden:
 - 1. Durchführung wissenschaftlicher Studien und Analysen zu technischen, wirtschaftlichen programmbezogenen und konsumentenorientierten Fragen im Zusammenhang mit der Einführung der digitalen Übertragung von Rundfunkprogrammen;
 - 2. Förderung von Pilotversuchen und Forschungsvorhaben zur digitalen Übertragung von Rundfunkprogrammen;
 - 3. Entwicklung von Programmen und Zusatzdiensten wie insbesondere Elektronische Programmführer, Navigatoren, interaktive und mobile Anwendungen, die den programmlichen und interaktiven Zusatznutzen der digitalen Übertragung deutlich machen und über herkömmliche Rundfunkanwendungen hinausgehen;
@@ -152,11 +318,11 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 - 8. Maßnahmen zur Schaffung finanzieller Anreize für Konsumenten, die frühzeitig auf den digitalen Empfang von Rundfunkprogrammen umsteigen;
 - 9. Finanzierung des Aufwandes der KommAustria und der RTR-GmbH zur Erstellung und Umsetzung des Digitalisierungskonzepts (§ 21 PrTV-G).
 
-## § 9c
-<!-- {"label":"§ 9c","id":"NOR40054436","since":"2004-08-01","amended_by":"BGBl. I Nr. 97/2004"} -->
+## § 23
+<!-- {"label":"§ 23","id":"NOR40119388","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Richtlinien über die Gewährung von Mitteln**
-§ 9c. (1) Die RTR-GmbH hat als Grundlage für die Vergabe von Förderungen Richtlinien zu erstellen, die in geeigneter Weise bekannt zu machen sind. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über:
+§ 23. (1) Die RTR-GmbH hat als Grundlage für die Vergabe von Förderungen Richtlinien zu erstellen, die in geeigneter Weise bekannt zu machen sind. Die Erstellung der Richtlinien hat im Einvernehmen mit der KommAustria und dem Bundeskanzler zu erfolgen. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über:
 - 1. Gegenstand der Förderung bzw. Mittelvergabe;
 - 2. förderbare Kosten;
 - 3. persönliche und sachliche Voraussetzungen (Qualifikationen) für die Gewährung von Mitteln;
@@ -169,55 +335,61 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 - 6. Vertragsmodalitäten (Förderungsverträge, Werkverträge, Dienstverträge).
 (2) Die Vergabe der Mittel erfolgt durch die RTR-GmbH nach Maßgabe der Richtlinien und im Einklang mit dem gemäß § 21 PrTV-G zu erstellenden Digitalisierungskonzept. Die Mittel sind technologieneutral unter Berücksichtigung aller Verbreitungswege und Plattformen für digitalen Rundfunk zu vergeben. Vor der Vergabe ist auch der KommAustria Gelegenheit zur Stellungnahme zu geben. Bei der Verwendung der Mittel ist auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Bedacht zu nehmen. Die Geschäfte sind mit der Sorgfalt eines ordentlichen Kaufmanns zu führen.
 (3) Auf die Gewährung von Förderungen aus dem Digitalisierungsfonds besteht kein Rechtsanspruch. Die Höhe der Förderungsmittel für einzelne eingereichte Projekte ist in den Richtlinien unter Bedachtnahme auf die Zielsetzungen dieses Bundesgesetzes pauschaliert oder in Beitragssätzen von höchstens 50% der Kosten festzulegen. Eine Kumulierung mit anderen Förderungen aus Bundesmitteln ist ausgeschlossen.
-(4) Über die Verwendung der Mittel ist von der RTR-GmbH jährlich bis 30. März des folgenden Jahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Der Bundeskanzler kann jederzeit die widmungsgemäße Verwendung der Mittel überprüfen und Auskünfte über die Mittelvergabe sowie Berichte dazu verlangen. Der Bericht der RTR-GmbH ist jährlich vom Bundeskanzler dem Nationalrat vorzulegen.
+(4) Der Bundeskanzler kann jederzeit die widmungsgemäße Verwendung der Mittel überprüfen und Auskünfte über die Mittelvergabe sowie Berichte dazu verlangen.
 (5) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 
-## § 9d
-<!-- {"label":"§ 9d","id":"NOR40042841","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+## § 24
+<!-- {"label":"§ 24","id":"NOR40119389","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Allgemeine Voraussetzungen für die Gewährung von Förderungen**
-§ 9d. (1) Die Gewährung von Mitteln aus dem Fonds setzt voraus, dass
+§ 24. (1) Die Gewährung von Mitteln aus dem Fonds setzt voraus, dass
 - 1. die Maßnahme den Anforderungen der Richtlinien entspricht,
 - 2. die Finanzierung des zu fördernden Projekts unter Berücksichtigung anderer Zuschüsse und Finanzierungen sichergestellt ist,
-- 3. im Fall der Finanzierung von Studien nach § 9b Z 1 und im Fall von Förderungen nach Z 2 und 3 die Ergebnisse der Studien, Pilotversuche, Forschungsvorhaben und Programmentwicklungen der Öffentlichkeit zugänglich gemacht werden, soweit dem nicht berechtigte Interessen des Förderungswerbers entgegenstehen.
+- 3. im Fall der Finanzierung von Studien nach § 22 Z 1 und im Fall von Förderungen nach Z 2 und 3 die Ergebnisse der Studien, Pilotversuche, Forschungsvorhaben und Programmentwicklungen der Öffentlichkeit zugänglich gemacht werden, soweit dem nicht berechtigte Interessen des Förderungswerbers entgegenstehen.
 (2) Über zugesagte Mittel kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise verfügt werden.
 (3) Der Förderungswerber hat regelmäßig über den Verlauf des Projekts zu berichten. Die Richtlinien können Einschränkungen oder Erweiterungen dieser Berichtspflicht auf bestimmte Fälle, in denen die Förderung eine bestimmte Höhe oder das Projekt eine bestimmte Zeitdauer über- oder unterschreiten, vorsehen.
 (4) Die RTR-GmbH kann die Gewährung von Mitteln von weiteren Nachweisen und fachlichen Voraussetzungen abhängig machen. Derartige Nachweise und Voraussetzungen sind in den Richtlinien näher auszuführen. Die Richtlinien haben ferner nähere Bestimmungen über allfällige Anforderungen an den Sitz oder Wohnsitz von Förderungswerbern im Inland oder in einer Vertragspartei des Abkommens über den EWR zu enthalten.
 (5) Förderungen sind an den Nachweis der widmungsgemäßen und der die Grundsätze sparsamer und zweckmäßiger Wirtschaftsführung beachtenden Verwendung zu binden. Die Verwendung kann von der RTR-GmbH laufend überprüft werden. Der RTR-GmbH sind hiezu die erforderlichen Unterlagen vorzulegen und die entsprechenden Auskünfte zu erteilen.
 
-## § 9e
-<!-- {"label":"§ 9e","id":"NOR40042842","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+## § 25
+<!-- {"label":"§ 25","id":"NOR40119390","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Besondere Voraussetzungen**
-§ 9e. In den Richtlinien können für die einzelnen Verwendungszwecke besondere Voraussetzungen wie insbesondere bestimmte Nachweise über das Vorliegen besonderer Erfahrungen, Befugnisse oder Fähigkeiten für die Gewährung von Mitteln oder ein Mindestmaß für den Eigenanteil festgelegt werden.
+§ 25. In den Richtlinien können für die einzelnen Verwendungszwecke besondere Voraussetzungen wie insbesondere bestimmte Nachweise über das Vorliegen besonderer Erfahrungen, Befugnisse oder Fähigkeiten für die Gewährung von Mitteln oder ein Mindestmaß für den Eigenanteil festgelegt werden.
 
-## § 9f
-<!-- {"label":"§ 9f","id":"NOR40105929","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+## § 26
+<!-- {"label":"§ 26","id":"NOR40119391","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
-**Fernsehfilmförderungsfonds, Ziele, Aufbringung der Mittel**
-§ 9f. (1) Zur Unterstützung der Produktion von Fernsehfilmen, -serien und -dokumentationen sind der RTR-GmbH jährlich 13,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen.
-(2) Die Mittel gemäß Abs. 1 sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Fernsehfilmförderungsfonds” nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk für die Förderung der Herstellung von Fernsehproduktionen nach Maßgabe der folgenden Bestimmungen zu verwenden.
-(3) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen der Abs. 1 und 2 und der §§ 9g sowie 9h in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen. Aus den für die Zwecke der Fernsehproduktion zur Verfügung stehenden Mitteln sind auch der Personal- und Sachaufwand der RTR-GmbH für die Besorgung der Geschäfte nach den §§ 9f bis 9h zu bestreiten.
+**Fernsehfonds Austria, Ziele, Aufbringung der Mittel**
+§ 26. (1) Zur Unterstützung der Produktion von Fernsehfilmen (einschließlich Fernsehserien, reihen und dokumentationen) sind der RTR-GmbH jährlich 13,5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in vier gleich hohen Teilbeträgen per 30. März, 30. Juni, 30. September und 30. Dezember zu überweisen.
+(2) Die Mittel gemäß Abs. 1 sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fernsehfonds Austria“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk für die Förderung der Herstellung von Fernsehproduktionen nach Maßgabe der folgenden Bestimmungen zu verwenden.
+(3) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen der Abs. 1 und 2 und der §§ 27 und 28 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen. Aus den für die Zwecke der Fernsehproduktion zur Verfügung stehenden Mitteln sind auch der Personal- und Sachaufwand der RTR-GmbH für die Besorgung der Geschäfte nach den §§ 26 bis 28 zu bestreiten.
 
-## § 9g
-<!-- {"label":"§ 9g","id":"NOR40042844","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+## § 27
+<!-- {"label":"§ 27","id":"NOR40119392","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Besondere Bestimmungen für die Richtlinien zur Fernsehfilmförderung**
-§ 9g. (1) Für die Gewährung von Förderungen und die Erstellung von Richtlinien gelten die § 9c mit der Maßgabe, dass das Stellungnahmerecht der KommAustria entfällt, § 9d sowie § 9e sinngemäß, soweit nicht im Folgenden Abweichendes bestimmt wird.
+§ 27. (1) Für die Gewährung von Förderungen und die Erstellung von Richtlinien gelten § 23 mit der Maßgabe, dass die Herstellung des Einvernehmens sowie das Stellungnahmerecht der KommAustria entfallen, § 24 sowie § 25 sinngemäß, soweit nicht im Folgenden Abweichendes bestimmt ist.
 (2) Die Förderungen sind in Form nicht rückzahlbarer Zuschüsse für Projekte unabhängiger Produzenten zur Verfügung zu stellen. Die Richtlinien haben auf Grund von Kriterien wie insbesondere der Eigentumsverhältnisse an der Produktionsgesellschaft, der Kontrolle der Produktion, dem Umfang der ein und demselben Fernsehveranstalter gelieferten Programme und dem Eigentum an Verwertungsrechten festzulegen, unter welchen Voraussetzungen ein Produzent als von Rundfunkveranstaltern unabhängig anzusehen ist. Ein Produzent gilt insbesondere dann nicht als unabhängig, wenn eine Mehrheitsbeteiligung eines Fernsehveranstalters am Produktionsunternehmen vorliegt. Eine Mehrheitsbeteiligung liegt jedenfalls dann vor, wenn ein einzelner Fernsehveranstalter (über direkte oder indirekte Beteiligungen) mehr als 25% der Anteile oder Stimmrechte hält oder wenn zwei oder mehrere Fernsehveranstalter zusammen mehr als 50% der Anteile oder Stimmrechte halten.
-(3) Die Richtlinien haben besondere Bedingungen für die Gewährung von Förderungen festzulegen, indem sie insbesondere Anforderungen an Förderungswerber, Pflichten des Förderungsempfängers, die konkrete Verwendung der Förderung, die maximale Förderungshöhe getrennt nach den Kategorien Fernsehfilm, -serie und -dokumentation, einen erforderlichen Eigenanteil, Zeitpunkt und Form der Auszahlung näher regeln. Von der Förderung sind jedenfalls Industrie-, Image- oder Werbefilme ausgenommen. In den Richtlinien können für die Gewährung von Förderungen auch Bedingungen hinsichtlich einer Mindestlänge des zu fördernden Films festgelegt werden.
+(3) Die Richtlinien haben besondere Bedingungen für die Gewährung von Förderungen festzulegen, indem sie insbesondere Anforderungen an Förderungswerber, Pflichten des Förderungsempfängers, die konkrete Verwendung der Förderung, die maximale Förderungshöhe getrennt nach Förderkategorien, einen erforderlichen Eigenanteil, Zeitpunkt und Form der Auszahlung näher regeln. Von der Förderung sind jedenfalls Industrie-, Image- oder Werbefilme ausgenommen. In den Richtlinien können für die Gewährung von Förderungen auch Bedingungen hinsichtlich einer Mindestlänge des zu fördernden Films festgelegt werden.
 (4) Förderungen nach diesen Bestimmungen können mit Förderungen anderer Institutionen oder Gebietskörperschaften (ausgenommen Förderungen von anderer Seite aus Bundesmitteln) kumuliert werden.
 (5) Die Richtlinien haben nähere Regelungen über die Voraussetzungen und das Ausmaß der Förderung für Gemeinschaftsproduktionen (Koproduktionen), wie insbesondere über die Mindestanzahl der an einer Produktion finanziell beteiligten (natürlichen oder juristischen) Personen zu enthalten. In die Richtlinien können auch Bestimmungen aufgenommen werden, die die Gewährung einer Förderung davon abhängig machen, dass ein bestimmter Anteil der Arbeiten im Inland durchgeführt werden muss. Derartige Bedingungen dürfen nur für maximal 80% des Produktionsbudgets eines geförderten Werks vorgesehen werden. Die Höhe der Förderung kann maximal 20% des Produktionsbudgets betragen.
-(6) Der nach Abs. 1 in Verbindung mit § 9c Abs. 4 zu erstellende Bericht der RTR-GmbH hat auch Daten über die Entwicklung im Bereich der Fernsehfilmproduktion zu enthalten.
+(6) Abweichend vom vorstehenden Absatz kann die Höhe der Förderung in Ausnahmefällen auf höchstens 30 % des Produktionsbudgets angehoben werden, wenn die Zielsetzungen der Förderung in besonderem Maße erfüllt werden, beispielsweise durch das Vorliegen eines herausragenden österreichischen Beschäftigungseffektes, die Umsetzung technischer Innovationen bei der Produktion oder besondere Verwertungs- und Vermarktungsmaßnahmen. Die RTR-GmbH hat in den Richtlinien nähere Bedingungen festzulegen; insbesondere können prozentuelle sowie betragsmäßige Höchstgrenzen für die Anhebung der Förderung bei Erfüllung der genannten Kriterien festgelegt werden. Der Förderungswerber hat entsprechende Nachweise über die Erfüllung der Voraussetzungen vorzulegen.
+(7) Zusätzlich zu den Produktionskosten und über die in Abs. 5 und 6 genannten Höchstgrenzen hinaus, können folgende Maßnahmen gefördert werden:
+- 1. Herstellung einer barrierefreien Fassung für hör- oder sehbehinderte Personen;
+- 2. Herstellung fremdsprachiger Fassungen;
+- 3. Präsentation der Produktion bei internationalen Filmfestivals, Filmmessen und Wettbewerben.
+Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit 50 % der tatsächlich angefallenen und nachgewiesenen Kosten der Maßnahme beschränkt. Die RTR-GmbH hat in den Richtlinien nähere Bedingungen festzulegen; insbesondere sind betragsmäßige Höchstgrenzen für die geförderten Maßnahmen festzulegen. Die Förderung darf im Hinblick auf diese Maßnahmen nicht davon abhängig gemacht werden, dass ein bestimmter Anteil der Arbeiten im Inland durchgeführt werden muss.
+(8) Der nach Abs. 1 in Verbindung mit § 23 Abs. 4 zu erstellende Bericht der RTR-GmbH hat auch Daten über die Entwicklung im Bereich der Fernsehfilmproduktion zu enthalten.
 
-## § 9h
-<!-- {"label":"§ 9h","id":"NOR40042845","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+## § 28
+<!-- {"label":"§ 28","id":"NOR40119393","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Fachbeirat**
-§ 9h. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus dem Fonds an Förderungswerber und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
+§ 28. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus dem Fonds an Förderungswerber und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
 (2) Dem Fachbeirat obliegt es, eine Stellungnahme zu den eingereichten Vorhaben im Hinblick auf die Förderungswürdigkeit abzugeben. Zu diesem Zweck kann der Fachbeirat jederzeit den Förderungswerber anhören. Der Fachbeirat hat eine begründete schriftliche Stellungnahme abzugeben.
 (3) Der Fachbeirat besteht aus fünf fachkundigen Mitgliedern, die vom Bundeskanzler für die Dauer von drei Jahren ernannt werden. Die Mitglieder haben fachkundige Personen aus dem Filmwesen zu sein und über mehrjährige einschlägige Praxis zu verfügen. Sie sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
-(4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind aus den unter dem Titel Fernsehfilmförderungsfonds zur Verfügung stehenden Mitteln zu bestreiten.
+(4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind aus den unter dem Titel Fernsehfonds Austria zur Verfügung stehenden Mitteln zu bestreiten.
 (5) Der Fachbeirat hat aus seiner Mitte einen Vorsitzenden zu wählen. Er hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTR-GmbH betraut. Die Sitzungen sind nicht öffentlich. Beschlüsse werden bei Anwesenheit von mindestens drei Mitgliedern mit einfacher Mehrheit gefasst. Mitglieder, die in einem Arbeits- oder Gesellschaftsverhältnis oder in einer sonstigen Geschäftsbeziehung zu einem Förderungswerber stehen oder bei denen im Hinblick auf eine bestimmte Angelegenheit sonst wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen, haben sich der Mitwirkung an der Erörterung und Beschlussfassung des Fachbeirats über die Stellungnahme zu enthalten.
 (6) Die Funktionsperiode der Mitglieder endet
 - 1. durch Zeitablauf,
@@ -225,60 +397,59 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 und 2 entstehenden Sach- und 
 - 3. durch Abberufung,
 - 4. durch Verzicht auf die Funktion.
 
-## § 9i
-<!-- {"label":"§ 9i","id":"NOR40105930","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+## § 29
+<!-- {"label":"§ 29","id":"NOR40119394","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Fonds zur Förderung des nichtkommerziellen Rundfunks**
-§ 9i. (1) Zur Förderung des privaten nichtkommerziellen Rundfunks und seiner Inhalte sind der RTR-GmbH jährlich 1 Million Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Fonds zur Förderung des nichtkommerziellen Rundfunks” nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieses Bundesgesetzes zu verwenden.
+§ 29. (1) Zur Förderung des privaten nichtkommerziellen Rundfunks und seiner Inhalte sind der RTR-GmbH jährlich 3 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung „Fonds zur Förderung des nichtkommerziellen Rundfunks“ nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieses Bundesgesetzes zu verwenden.
 (2) Die Mittel dienen der Förderung des nichtkommerziellen Rundfunks innerhalb der österreichischen Medienlandschaft sowie seiner Unterstützung in der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung der Bevölkerung leistet. Die Mittel können nach Maßgabe der zu erstellenden Richtlinien insbesondere für die Förderung des Programmangebotes durch finanzielle Unterstützung der Herstellung und Erstausstrahlung von Sendungen oder der Förderung von Projekten, welche zur Herstellung und Ausstrahlung von Sendungen führen, ferner für die Förderung der facheinschlägigen Aus- und Weiterbildung der programmgestaltenden, kaufmännischen und rundfunktechnischen Mitarbeiter von Veranstaltern oder für die Förderung der Durchführung und Verbesserung qualitativer und quantitativer Reichweitenerhebungen und vergleichbarer Datenerhebungen von oder im Auftrag von Veranstaltern verwendet werden.
-(3) Aus den Mitteln des Fonds können nur nichtkommerzielle Hörfunkveranstalter nach dem Privatradiogesetz und nichtkommerzielle Rundfunkveranstalter nach dem Privatfernsehgesetz („Veranstalter“) gefördert werden, ebenso nichtkommerzielle Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Programm ausstrahlen. Nichtkommerzielle Veranstalter sind solche, die nicht auf Gewinn ausgerichtet sind und deren Programm keine Werbung beinhaltet und die einen offenen Zugang der Allgemeinheit zur Gestaltung von Sendungen ihres Programms gewährleisten. Von der Förderung ausgeschlossen sind nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 PrTV-G oder § 8 Z 4 PrR-G ausgeschlossen wären.
+(3) Aus den Mitteln des Fonds können nur nichtkommerzielle Hörfunkveranstalter nach dem PrR-G und nichtkommerzielle Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso nichtkommerzielle Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Nichtkommerzielle Veranstalter sind solche, die nicht auf Gewinn ausgerichtet sind und deren Programm keine Werbung beinhaltet und die einen offenen Zugang der Allgemeinheit zur Gestaltung von Sendungen ihres Programms gewährleisten. Von der Förderung ausgeschlossen sind nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
 
-## § 9j
-<!-- {"label":"§ 9j","id":"NOR40105931","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+## § 30
+<!-- {"label":"§ 30","id":"NOR40119395","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Fonds zur Förderung des privaten Rundfunks**
-§ 9j. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 5 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Fonds zur Förderung des privaten Rundfunks” (“Privatrundfunkfonds”) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
-(2) Die Mittel dienen der Förderung des österreichischen dualen Rundfunksystems, der Vielfalt des privaten, hierbei auch des lokalen und regionalen Programmangebots innerhalb der österreichischen Medienlandschaft sowie der Unterstützung der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung der Bevölkerung leistet. § 9i Abs. 2 zweiter Satz ist anzuwenden.
-(3) Aus den Mitteln des Privatrundfunksfonds können Hörfunkveranstalter nach dem Privatradiogesetz und Rundfunkveranstalter nach dem Privatfernsehgesetz (“Veranstalter”) gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Programm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 9i Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 PrTV-G oder § 8 Z 4 PrR-G ausgeschlossen wären.
-(4) Die Förderung in Bezug auf Programme,
-- 1. die Teleshopping- und Eigenwerbeprogramme im Sinne des § 45 PrTV-G darstellen, oder
+§ 30. (1) Zur Förderung der Vielfalt der privaten Rundfunkprogramme und ihrer Inhalte sind der RTR-GmbH jährlich 15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu überweisen, wobei 50 vH der Mittel per 30. März und jeweils 25 vH der Mittel per 30. September und per 30. Dezember zu überweisen sind. Diese Mittel sind von der RTR-GmbH unter einem Konto mit der Bezeichnung “Fonds zur Förderung des privaten Rundfunks” (“Privatrundfunkfonds”) nutzbringend anzulegen und vom Geschäftsführer für den Fachbereich Rundfunk nach Maßgabe dieser Bestimmung und der hierzu erlassenen Richtlinien zu verwenden.
+(2) Die Mittel dienen der Förderung des österreichischen dualen Rundfunksystems, der Vielfalt des privaten, hierbei auch des lokalen und regionalen Programmangebots innerhalb der österreichischen Medienlandschaft sowie der Unterstützung der Erbringung eines vielfältigen und hochwertigen Programmangebots, welches insbesondere einen Beitrag zur Förderung der österreichischen Kultur, des österreichischen und europäischen Bewusstseins sowie der Information und Bildung der Bevölkerung leistet. § 29 Abs. 2 zweiter Satz ist anzuwenden.
+(3) Aus den Mitteln des Privatrundfunksfonds können Hörfunkveranstalter nach dem PrR-G und Fernsehveranstalter nach dem AMD-G, die audiovisuelle Rundfunkprogramme im Sinne des Artikels I Abs. 1 des Bundesverfassungsgesetzes über die Sicherung der Unabhängigkeit des Rundfunks veranstalten (Veranstalter), gefördert werden, ebenso Veranstalter, die nicht der österreichischen Rechtshoheit unterliegen, aber ein speziell auf österreichisches Publikum ausgerichtetes Rundfunkprogramm ausstrahlen. Von der Förderung ausgeschlossen sind Veranstalter im Sinne des § 29 Abs. 3 sowie nicht der österreichischen Rechtshoheit unterliegende Veranstalter, die von der Veranstaltung von Rundfunk nach § 10 Abs. 2 Z 4 AMD-G oder § 8 Z 4 PrR-G ausgeschlossen wären. Im Rahmen der Ausbildungsförderung können auch Rechtsträger von Veranstaltern gefördert werden.
+(4) Die Förderung in Bezug auf Programme und Sendungen,
+- 1. die Teleshopping- und Eigenwerbeprogramme im Sinne des § 45 AMD-G darstellen, oder
 - 2. die nicht im Sinne von § 3 Abs. 2 FERG frei zugänglich sind, oder
 - 3. die überwiegend aus Sendungen zur Vermittlung von Erotik oder Sendungen mit Darstellungen sexueller Handlungen bestehen, oder
 - 4. für welche die Veranstalter über eine Zulassung verfügen, welche auf eine Dauer von weniger als einem Jahr befristet ist,
 ist nicht zulässig.
 
-## § 9k
-<!-- {"label":"§ 9k","id":"NOR40105932","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+## § 31
+<!-- {"label":"§ 31","id":"NOR40119396","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Richtlinien und gemeinsame Bestimmungen**
-§ 9k. (1) Die RTR-GmbH hat als Grundlage für die Vergabe der Förderungen aus den Fonds nach § 9i und § 9j jeweils eigene Richtlinien zu erstellen, die in geeigneter Weise zu veröffentlichen sind.
+§ 31. (1) Die RTR-GmbH hat als Grundlage für die Vergabe der Förderungen aus den Fonds nach § 29 und § 30 jeweils eigene Richtlinien zu erstellen, die in geeigneter Weise zu veröffentlichen sind.
 (2) Die Richtlinien haben in Konkretisierung der Bestimmungen dieses Bundesgesetzes Regelungen zu enthalten über:
 - 1. Gegenstand der Förderung und Mittelvergabe, wobei insbesondere zu regeln ist, aus welchen zusätzlichen Kriterien sich die Förderfähigkeit von Inhalten ergibt. Die Richtlinien können dabei insbesondere nach den Bereichen Hörfunk und Fernsehen differenzieren;
 - 2. förderbare direkte Kosten und Gemeinkosten sowie Regelungen über die Kostenrechnungsmethoden zur anteilsmäßigen Zuordnung von Gemeinkosten;
 - 3. persönliche und sachliche Voraussetzungen (Qualifikationen) für die Gewährung von Mitteln;
 - 4. Ausmaß und Art der Förderung;
 - 5. Verfahren;
-  - a) Ansuchen (Art, Inhalt, Ausstattung der Unterlagen, Sicherstellungen) ;
+  - a) Ansuchen (Art, Inhalt, Ausstattung der Unterlagen, Sicherstellungen);
   - b) Auszahlungsmodus sowie die Möglichkeit, in berücksichtigungswürdigen Fällen eine Vorauszahlung auf eine zugesagte Inhalteförderung zu erhalten;
   - c) Berichtslegung (Kontrollrechte), Abrechnung, Endüberprüfung;
   - d) Einstellung und Rückforderung der Förderung;
 - 6. Vertragsmodalitäten (Förderungsverträge, Werkverträge, Dienstverträge).
 (3) Die Richtlinien können auch weitere Bestimmungen darüber enthalten, ob und gegebenenfalls welche Sendungen nicht gefördert werden.
 (4) Die Richtlinien können auch sonst an den Kosten orientierte prozentmäßige Begrenzungen des Förderungsausmaßes bestimmen sowie Regelungen darüber enthalten, welche Einnahmen von diesen Kosten in Abzug zu bringen sind. Gemeinkosten können nach einem anerkannten Kostenrechnungsverfahren den anfallenden direkten Kosten zugerechnet werden.
-(5) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach § 9i und § 9j in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen. Aus den jeweils zur Verfügung gestellten Mitteln sind auch der Personal- und Sachaufwand der RTR-GmbH für die Besorgung der Geschäfte zu bestreiten.
+(5) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach § 29 und § 30 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen. Aus den jeweils zur Verfügung gestellten Mitteln sind auch der Personal- und Sachaufwand der RTR-GmbH für die Besorgung der Geschäfte zu bestreiten.
 (6) Auf die Gewährung einer Förderung besteht kein Rechtsanspruch. Eine Förderung darf nur auf Grundlage eines zwischen der RTR-GmbH als Vertreterin des Bundes und dem Antragsteller abgeschlossenen Vertrags gewährt werden, welcher den gesetzlichen Vorgaben und den erlassenen Richtlinien zu entsprechen hat.
-(7) Über die Verwendung der Mittel ist von der RTR-GmbH jährlich bis 30. März des folgenden Jahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Der Bericht ist jährlich vom Bundeskanzler dem Nationalrat vorzulegen.
-(8) Bei der Verwendung der Mittel ist auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Bedacht zu nehmen. Die Geschäfte sind mit der Sorgfalt eines ordentlichen Kaufmanns zu führen.
-(9) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage für die Zwecke der Förderung zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
+(7) Bei der Verwendung der Mittel ist auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Bedacht zu nehmen. Die Geschäfte sind mit der Sorgfalt eines ordentlichen Kaufmanns zu führen.
+(8) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage für die Zwecke der Förderung zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 
-## § 9l
-<!-- {"label":"§ 9l","id":"NOR40105933","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+## § 32
+<!-- {"label":"§ 32","id":"NOR40119397","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Fachbeirat**
-§ 9l. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus den beiden Fonds nach § 9i und § 9j und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
+§ 32. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus den beiden Fonds nach § 29 und § 30 und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
 (2) Die RTR-GmbH hat vor Entscheidung über ein Förderungsansuchen eine Äußerung des Beirates einzuholen, welcher zur Erfüllung der Förderungsvoraussetzungen und weiterer, in den Richtlinien aufgestellter Förderkriterien Stellung zu nehmen hat. Zu diesem Zweck kann der Fachbeirat jederzeit den Förderungswerber anhören. Der Fachbeirat hat eine begründete schriftliche Stellungnahme abzugeben.
 (3) Der Fachbeirat besteht aus fünf fachkundigen Mitgliedern, die von der Bundesregierung für die Dauer von drei Jahren ernannt werden. Die Mitglieder haben fachkundige Personen aus dem Rundfunkbereich zu sein und über mehrjährige einschlägige Praxis zu verfügen. Die Mitglieder sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
-(4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind je zur Hälfte aus den für die beiden Fonds nach § 9i und § 9j zur Verfügung stehenden Mitteln zu bestreiten.
+(4) Die Tätigkeit im Fachbeirat ist ehrenamtlich. Den Mitgliedern sind angemessene Reisekosten zu ersetzen. Die Kosten des Fachbeirats sind je zur Hälfte aus den für die beiden Fonds nach § 29 und § 30 zur Verfügung stehenden Mitteln zu bestreiten.
 (5) Der Fachbeirat hat aus seiner Mitte eine/n Vorsitzende/n zu wählen. Er hat sich eine Geschäftsordnung zu geben. Mit der Geschäftsführung ist die RTR-GmbH betraut. Die Sitzungen sind nicht öffentlich. Beschlüsse werden bei Anwesenheit von mindestens drei Mitgliedern mit einfacher Mehrheit gefasst. Mitglieder, die in einem Arbeits- oder Gesellschaftsverhältnis oder in einer sonstigen Geschäftsbeziehung zu einem Förderungswerber stehen oder bei denen im Hinblick auf eine bestimmte Angelegenheit sonst wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen, haben sich der Mitwirkung an der Erörterung und Beschlussfassung des Fachbeirats über die Stellungnahme zu enthalten.
 (6) Die Funktionsperiode der Mitglieder endet
 - 1. durch Zeitablauf,
@@ -286,81 +457,74 @@ ist nicht zulässig.
 - 3. durch Abberufung,
 - 4. durch Verzicht auf die Funktion.
 
-## § 9m
-<!-- {"label":"§ 9m","id":"NOR40105934","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+## § 33
+<!-- {"label":"§ 33","id":"NOR40119398","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Fonds zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation**
-§ 9m. (1) Zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation sind der KommAustria jährlich 0,05 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der KommAustria unter einem Konto mit der Bezeichnung „Fonds zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation“ nutzbringend anzulegen und nach Maßgabe der folgenden Bestimmungen zu verwalten.
+§ 33. (1) Zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation sind der KommAustria jährlich 0,05 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der KommAustria unter einem Konto mit der Bezeichnung „Fonds zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation“ nutzbringend anzulegen und nach Maßgabe der folgenden Bestimmungen zu verwalten.
 (2) Die KommAustria hat einer anerkannten Einrichtung der Selbstkontrolle im Bereich der kommerziellen Kommunikation in Medien im Sinne der Gewährleistung der Unabhängigkeit dieser Einrichtung und zur Sicherstellung der Wahrnehmung ihrer satzungsgemäßen Aufgaben sowie einer wirksamen Durchsetzung ihrer Entscheidungen und Beschlüsse auf Ansuchen zur Deckung der angefallenen Kosten jährlich einen Zuschuss im Ausmaß des in Abs. 1 genannten Betrages, zuzüglich allfälliger Rücklagen und Zinsen, zu gewähren. Als anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten. Das Ansuchen hat Nachweise über die in Erfüllung der Aufgaben angefallenen Kosten zu enthalten. Die KommAustria hat Richtlinien zu erstellen, die insbesondere nähere Regelungen über Form und Inhalt von Ansuchen sowie Fristen für die Einbringung derartiger Ansuchen zu enthalten haben.
 (3) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene, aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 (4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 des Rechnungshofgesetzes.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR40063563","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+## § 34
+<!-- {"label":"§ 34","id":"NOR40119400","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
+**4. Abschnitt**
+**Finanzierung der Tätigkeiten**
 **Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Telekommunikation**
-§ 10. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 5a Abs. 2 und 3 sowie Abs. 6 entstehenden Aufwandes der RTR-GmbH im Fachbereich Telekommunikation dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von jährlich 2 Millionen Euro ist der RTR-GmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Über die Verwendung dieser Mittel ist von der RTR-GmbH jährlich bis 30. April des Folgejahres dem Bundesminister für Verkehr, Innovation und Technologie zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTR-GmbH darf jährlich höchstens 6 Millionen Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2007 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
+§ 34. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 17 Abs. 2 und 4 sowie Abs. 7 entstehenden Aufwandes der RTR-GmbH betreffend die Telekommunikationsbranche dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von jährlich 2 Millionen Euro ist der RTR-GmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Über die Verwendung dieser Mittel ist von der RTR-GmbH jährlich bis 30. April des Folgejahres dem Bundesminister für Verkehr, Innovation und Technologie zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTR-GmbH darf jährlich höchstens 6 Millionen Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2007 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2005 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
 (2) Die Finanzierungsbeiträge sind von der Telekommunikationsbranche zu leisten. Die Branche Telekommunikation umfasst jene Bereitsteller, die nach § 15 TKG 2003 zur Anzeige verpflichtet sind, soweit es sich nicht um die Bereitstellung von Kommunikationsnetzen und -diensten zur Verbreitung von Rundfunk und Rundfunkzusatzdiensten handelt (Beitragspflichtige).
 (3) Die Finanzierungsbeiträge sind im Verhältnis des jeweiligen Umsatzes des Beitragspflichtigen zum branchenspezifischen Gesamtumsatz zu bemessen und einzuheben, wobei alle im Inland aus der Erbringung von Telekommunikationsdiensten erzielten Umsätze für die Berechnung heranzuziehen sind.
 (4) Die Einnahmen gemäß Abs. 1 fließen der RTR-GmbH zu. Die Summe der Einnahmen aus den eingehobenen Finanzierungsbeiträgen hat möglichst der Höhe des Finanzierungsaufwandes für die Aufgaben der RTR-GmbH abzüglich des Zuschusses aus dem Bundeshaushalt zu entsprechen. Allfällige Überschüsse oder Fehlbeträge des Vorjahres sind bei der Festlegung der Finanzierungsbeiträge im darauf folgenden Jahr zu berücksichtigen. Bei der Verwendung der Einnahmen sind die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit einzuhalten. Die RTR-GmbH hat jeweils bis zum 10. Dezember ein Budget mit den Planwerten für das kommende Jahr zu erstellen und auf ihrer Website zu veröffentlichen. Den Beitragspflichtigen ist Gelegenheit einzuräumen, zu diesem Budget Stellung zu nehmen.
 (5) Beträge, die nach § 111 TKG 2003 abgeschöpft wurden, werden auf die von den übrigen Beitragspflichtigen zu leistenden Finanzierungsbeiträge angerechnet. Die Anrechnung erfolgt höchstens bis zur Höhe des im entsprechenden Jahr geschuldeten Finanzierungsbeitrags jedes Beitragspflichtigen. Mit allenfalls nach dieser Anrechnung verbleibenden Restbeträgen ist gemäß Abs. 4 dritter Satz zu verfahren.
-(6) Die Telekom-Control-Kommission kann aus Gründen der Verwaltungsökonomie, insbesondere wenn der Aufwand für die Einhebung von Finanzierungsbeiträgen von Beitragspflichtigen in grobem Missverhältnis zu den von ihnen zu entrichtenden Beiträgen stehen würde, durch Verordnung eine Umsatzgrenze festlegen, bei deren Unterschreitung durch einen Beitragspflichtigen dessen Umsätze nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes berücksichtigt werden. Diese Beitragspflichtigen werden nicht zur Leistung des Finanzierungsbeitrages herangezogen. Vor Erlassung der Verordnung ist den Beitragspflichtigen Gelegenheit zur Stellungnahme zu geben.
+(6) Unterschreitet der voraussichtliche Finanzierungsbeitrag eines Beitragspflichtigen den Betrag von 300 Euro, ist von diesem Beitragspflichtigen kein Finanzierungsbeitrag einzuheben und werden dessen Umsätze nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes berücksichtigt. Dieser Betrag vermindert und erhöht sich ab dem Jahr 2012 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2005 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
 (7) Die Beitragspflichtigen haben jeweils bis spätestens 15. Jänner der RTR-GmbH ihre für das laufende Jahr geplanten Umsätze zu melden. Erfolgt trotz Aufforderung und Setzung einer angemessenen Nachfrist keine Meldung der geplanten Umsätze, hat die RTR-GmbH den voraussichtlichen Umsatz des Beitragspflichtigen zu schätzen.
-(8) Der branchenspezifische Aufwand der RTR-GmbH ist unter Bedachtnahme auf die Stellungnahmen der Beitragspflichtigen nach Abs. 4 und unter Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit spätestens bis Ende Februar jeden Jahres von der RTR-GmbH festzustellen und in geeigneter Weise zu veröffentlichen. Ebenso ist der branchenspezifische Gesamtumsatz auf Basis der nach Abs. 7 erfolgten Meldungen der Beitragspflichtigen und der allfälligen Schätzungen der RTR-GmbH zu berechnen und zu veröffentlichen.
+(8) Der branchenspezifische Aufwand der RTR-GmbH ist unter Bedachtnahme auf die Stellungnahmen der Beitragspflichtigen nach Abs. 4 und unter Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit spätestens bis Ende Februar jeden Jahres von der RTR-GmbH festzustellen und in geeigneter Weise zu veröffentlichen. Zugleich hat die RTR-GmbH jene Umsatzschwelle zu veröffentlichen, bei deren Unterschreitung (Abs. 6) kein Finanzierungsbeitrag einzuheben ist. Ebenso ist der branchenspezifische Gesamtumsatz auf Basis der nach Abs. 7 erfolgten Meldungen der Beitragspflichtigen und der allfälligen Schätzungen der RTR-GmbH zu berechnen und zu veröffentlichen.
 (9) Den Beitragspflichtigen sind die Finanzierungsbeiträge auf Basis der veröffentlichten Schätzungen in vier Teilbeträgen jeweils zum Ende eines Quartals von der RTR-GmbH vorzuschreiben und von diesen an die RTR-GmbH zu entrichten. Die Beitragspflichtigen können auch auf die quartalsmäßige Vorschreibung zugunsten einer jährlichen Vorschreibung verzichten. Bei Beiträgen, die voraussichtlich den Betrag von 1.000 Euro unterschreiten, kann die RTR-GmbH von einer quartalsmäßigen Vorschreibung zugunsten einer jährlichen Vorschreibung Abstand nehmen. In diesem Fall ist der Finanzierungsbeitrag zum Ende des ersten Quartals zu entrichten, der daraus entstehende Zinsvorteil ist dem betroffenen Beitragspflichtigen anzurechnen.
 (10) Die Beitragspflichtigen haben jeweils bis spätestens 31. Mai des Folgejahres ihre tatsächlich erzielten Umsätze der RTR-GmbH zu melden. Umsatzdaten, deren tatsächliche Höhe mit zumutbarem Aufwand nicht erhoben werden kann, sind von der RTR-GmbH zu schätzen.
 (11) Die RTR-GmbH hat den tatsächlichen branchenspezifischen Aufwand sowie den tatsächlichen branchenspezifischen Gesamtumsatz jeweils bis zum 30. September des Folgejahres festzustellen und zu veröffentlichen. Vor Veröffentlichung des tatsächlichen branchenspezifischen Aufwandes sowie des tatsächlichen branchenspezifischen Gesamtumsatzes ist den Beitragspflichtigen Gelegenheit zur Stellungnahme zu geben.
 (12) Nach der Veröffentlichung des tatsächlichen branchenspezifischen Aufwands und des tatsächlichen branchenspezifischen Gesamtumsatzes hat die RTR-GmbH geleistete Finanzierungsbeiträge allenfalls gutzuschreiben oder eine Nachforderung zu stellen.
 (13) Für den Fall, dass ein Unternehmen der Verpflichtung zur Entrichtung des Finanzierungsbeitrages nicht oder nicht ordnungsgemäß nachkommt, hat die Telekom-Control-Kommission die Entrichtung des Finanzierungsbeitrages mit Bescheid vorzuschreiben. Ebenso sind Gutschriften und Nachforderungen iSd Abs. 12 auf Antrag bescheidmäßig festzustellen.
 (14) Zur Ermittlung der Finanzierungsbeiträge sind der RTR-GmbH, der Telekom-Control-Kommission sowie den von ihr beauftragten Wirtschaftsprüfern auf Verlangen Auskünfte zu erteilen und in begründeten Fällen und im erforderlichen Ausmaß Einschau in die Aufzeichnungen und Bücher zu gewähren.
+(15) Die RTR-GmbH hat den gesamten Aktivitätsaufwand samt Nebenkosten der Telekom-Control-Kommission zu tragen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Telekommunikationsbranche zu berücksichtigen.
 
-## § 10a
-<!-- {"label":"§ 10a","id":"NOR40073975","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
+## § 35
+<!-- {"label":"§ 35","id":"NOR40119401","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
-**Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Rundfunk**
-§ 10a. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 5a Abs. 1 Z 1 und 2 sowie Abs. 6 im Fachbereich Rundfunk entstehenden Aufwandes der RTR-GmbH sowie des mit der Erfüllung der Aufgaben der KommAustria nach § 2 Abs. 1 Z 1 bis 2 und 4 bis 8 entstehenden Aufwandes der KommAustria (Abs. 14) dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 0,75 Millionen Euro jährlich ist der RTR-GmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen und ist aus Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG aufzubringen. Über die Verwendung dieser Mittel ist von der RTR-GmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTR-GmbH darf jährlich höchstens 2,25 Millionen Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2007 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
-(2) Die Finanzierungsbeiträge sind von der Branche Rundfunk zu leisten. Die Branche Rundfunk umfasst die in Österreich niedergelassenen Rundfunkveranstalter (Beitragspflichtige).
-(3) Die Finanzierungsbeiträge sind im Verhältnis des jeweiligen Umsatzes des Beitragspflichtigen zum branchenspezifischen Gesamtumsatz zu bemessen und einzuheben, wobei alle im Inland aus der Veranstaltung von Rundfunk mit Ausnahme des Programmentgelts (§ 31 ORF-G) erzielten Umsätze für die Berechnung heranzuziehen sind.
+**Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Medien**
+§ 35. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 1 und 2, Z 4 bis 11 sowie Abs. 2 entstehenden Aufwandes der KommAustria (Abs. 14) sowie des in Erfüllung der Aufgaben nach § 17 Abs. 1 Z 1, 2 und 4 sowie Abs. 7 entstehenden Aufwandes der RTR-GmbH im Fachbereich Medien dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 1 211 550 Euro jährlich ist der RTR-GmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen und ist aus Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG aufzubringen. Über die Verwendung dieser Mittel ist von der KommAustria und der RTR-GmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTR-GmbH darf jährlich höchstens 2 888 450 Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2012 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2005 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
+(2) Die Finanzierungsbeiträge sind von der Branche Medien zu leisten. Die Branche Medien umfasst den Österreichischen Rundfunk, die in Österreich niedergelassenen Rundfunkveranstalter und die nach dem AMD-G zur Anzeige verpflichteten Mediendiensteanbieter (Beitragspflichtige).
+(3) Die Finanzierungsbeiträge sind im Verhältnis des jeweiligen Umsatzes des Beitragspflichtigen zum branchenspezifischen Gesamtumsatz zu bemessen und einzuheben, wobei mit Ausnahme des Programmentgelts (§ 31 ORF-G) alle im Inland aus der Veranstaltung von Rundfunk und dem Anbieten eines Mediendienstes erzielten Umsätze für die Berechnung heranzuziehen sind.
 (4) Die Einnahmen gemäß Abs. 1 fließen der RTR-GmbH zu. Die Summe der Einnahmen aus den eingehobenen Finanzierungsbeiträgen hat möglichst der Höhe des Finanzierungsaufwandes für die Aufgaben der RTR-GmbH abzüglich der Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu entsprechen. Allfällige Überschüsse oder Fehlbeträge des Vorjahres sind bei der Festlegung der Finanzierungsbeiträge im darauf folgenden Jahr zu berücksichtigen. Bei der Verwendung der Einnahmen sind die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit einzuhalten. Die RTR-GmbH hat jeweils bis zum 10. Dezember ein Budget mit den Planwerten für das kommende Jahr zu erstellen und auf ihrer Website zu veröffentlichen. Den Beitragspflichtigen ist Gelegenheit einzuräumen, zu diesem Budget Stellung zu nehmen.
-(5) Die KommAustria kann aus Gründen der Verwaltungsökonomie, insbesondere wenn der Aufwand für die Einhebung von Finanzierungsbeiträgen von Beitragspflichtigen in grobem Missverhältnis zu den von ihnen zu entrichtenden Beiträgen stehen würde, durch Verordnung eine Umsatzgrenze festlegen, bei deren Unterschreitung durch einen Beitragspflichtigen dessen Umsätze nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes berücksichtigt werden. Diese Beitragspflichtigen werden nicht zur Leistung des Finanzierungsbeitrages herangezogen. Vor Erlassung der Verordnung ist den Beitragspflichtigen Gelegenheit zur Stellungnahme zu geben.
+(5) Unterschreitet der voraussichtliche Finanzierungsbeitrag eines Beitragspflichtigen den Betrag von 235 Euro, ist von diesem Beitragspflichtigen kein Finanzierungsbeitrag einzuheben und werden dessen Umsätze nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes berücksichtigt. Dieser Betrag vermindert und erhöht sich ab dem Jahr 2012 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2005 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
 (6) Die Beitragspflichtigen haben jeweils bis spätestens 15. Jänner der RTR-GmbH ihre für das laufende Jahr geplanten Umsätze zu melden. Erfolgt trotz Aufforderung und Setzung einer angemessenen Nachfrist keine Meldung der geplanten Umsätze, hat die RTR-GmbH den voraussichtlichen Umsatz des Beitragspflichtigen zu schätzen.
-(7) Der branchenspezifische Aufwand der RTR-GmbH ist unter Bedachtnahme auf die Stellungnahmen der Beitragspflichtigen nach Abs. 4 und unter Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit spätestens bis Ende Februar jeden Jahres von der RTR-GmbH festzustellen und in geeigneter Weise zu veröffentlichen. Ebenso ist der branchenspezifische Gesamtumsatz auf Basis der nach Abs. 6 erfolgten Meldungen der Beitragspflichtigen und der allfälligen Schätzungen der RTR-GmbH zu berechnen und zu veröffentlichen.
+(7) Der branchenspezifische Aufwand der RTR-GmbH ist unter Bedachtnahme auf die Stellungnahmen der Beitragspflichtigen nach Abs. 4 und unter Einhaltung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit spätestens bis Ende Februar jeden Jahres von der RTR-GmbH festzustellen und in geeigneter Weise zu veröffentlichen. Zugleich hat die RTR-GmbH jene Umsatzschwelle zu veröffentlichen, bei deren Unterschreitung (Abs. 5) kein Finanzierungsbeitrag einzuheben ist. Ebenso ist der branchenspezifische Gesamtumsatz auf Basis der nach Abs. 6 erfolgten Meldungen der Beitragspflichtigen und der allfälligen Schätzungen der RTR-GmbH zu berechnen und zu veröffentlichen.
 (8) Den Beitragspflichtigen sind die Finanzierungsbeiträge auf Basis der veröffentlichten Schätzungen in vier Teilbeträgen jeweils zum Ende eines Quartals von der RTR-GmbH vorzuschreiben und von diesen an die RTR-GmbH zu entrichten. Die Beitragspflichtigen können auch auf die quartalsmäßige Vorschreibung zugunsten einer jährlichen Vorschreibung verzichten. Bei Beiträgen, die voraussichtlich den Betrag von 1.000 Euro unterschreiten, kann die RTR-GmbH von einer quartalsmäßigen Vorschreibung zugunsten einer jährlichen Vorschreibung Abstand nehmen. In diesem Fall ist der Finanzierungsbeitrag zum Ende des ersten Quartals zu entrichten, der daraus entstehende Zinsvorteil ist dem betroffenen Beitragspflichtigen anzurechnen.
 (9) Die Beitragspflichtigen haben jeweils bis spätestens 31. Mai des Folgejahres ihre tatsächlich erzielten Umsätze der RTR-GmbH zu melden. Umsatzdaten, deren tatsächliche Höhe mit zumutbarem Aufwand nicht erhoben werden kann, sind von der RTR-GmbH zu schätzen.
 (10) Die RTR-GmbH hat den tatsächlichen branchenspezifischen Aufwand sowie den tatsächlichen branchenspezifischen Gesamtumsatz jeweils bis zum 30. September des Folgejahres festzustellen und zu veröffentlichen. Vor Veröffentlichung des tatsächlichen branchenspezifischen Aufwandes sowie des tatsächlichen branchenspezifischen Gesamtumsatzes ist den Beitragspflichtigen Gelegenheit zur Stellungnahme zu geben.
 (11) Nach der Veröffentlichung des tatsächlichen branchenspezifischen Aufwands und des tatsächlichen branchenspezifischen Gesamtumsatzes hat die RTR-GmbH geleistete Finanzierungsbeiträge allenfalls gutzuschreiben oder eine Nachforderung zu stellen.
-(12) Für den Fall, dass ein Rundfunkveranstalter der Verpflichtung zur Entrichtung des Finanzierungsbeitrages nicht oder nicht ordnungsgemäß nachkommt, hat die KommAustria die Entrichtung des Finanzierungsbeitrages mit Bescheid vorzuschreiben. Ebenso sind Gutschriften und Nachforderungen im Sinne des Abs. 11 auf Antrag bescheidmäßig festzustellen.
+(12) Für den Fall, dass ein Beitragspflichtiger der Verpflichtung zur Entrichtung des Finanzierungsbeitrages nicht oder nicht ordnungsgemäß nachkommt, hat die KommAustria die Entrichtung des Finanzierungsbeitrages mit Bescheid vorzuschreiben. Ebenso sind Gutschriften und Nachforderungen im Sinne des Abs. 11 auf Antrag bescheidmäßig festzustellen.
 (13) Zur Ermittlung der Finanzierungsbeiträge sind der RTR-GmbH, der KommAustria sowie den von ihr beauftragten Wirtschaftsprüfern auf Verlangen Auskünfte zu erteilen und in begründeten Fällen und im erforderlichen Ausmaß Einschau in die Aufzeichnungen und Bücher zu gewähren.
-(14) Für die in der KommAustria tätigen Bediensteten hat die RTR-GmbH dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Branche der Veranstaltung von Rundfunk zu berücksichtigen. Für die in der KommAustria tätigen Beamten ist dem Bund außerdem ein Beitrag zur Deckung des Pensionsaufwandes in Höhe von 31,8 vH des Aufwandes an Aktivbezügen zu leisten. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten einbehaltenen Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Beamten gemäß § 22 des Gehaltsgesetzes 1956 ändert sich der Prozentsatz des Deckungsbeitrags im gleichen Ausmaß. Die Bestimmungen der vorstehenden Sätze dieses Absatzes gelten nicht für die in Angelegenheiten der Vollziehung des PresseFG 2004, des Abschnittes II des PubFG 1984 und des VerwGesG 2005 tätigen Bediensteten der KommAustria.
+(14) Für die in der KommAustria tätigen Mitglieder hat die RTR-GmbH dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Branche Medien zu berücksichtigen.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40113808","since":"2010-01-01","amended_by":"BGBl. I Nr. 134/2009"} -->
+## § 36
+<!-- {"label":"§ 36","id":"NOR40119427","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
-**2. Abschnitt**
+**5. Abschnitt**
 **Bundeskommunikationssenat**
-**Aufgaben**
-§ 11. (1) Zur Kontrolle der Entscheidungen der KommAustria in Angelegenheiten der Rundfunkregulierung sowie zur Rechtsaufsicht über den Österreichischen Rundfunk wird beim Bundeskanzleramt der Bundeskommunikationssenat eingerichtet.
-(2) Der Bundeskommunikationssenat entscheidet in oberster Instanz
-- 1. über Rechtsmittel gegen Entscheidungen der KommAustria, mit Ausnahme von Rechtsmitteln in Verwaltungsstrafsachen,
-- 2. über Beschwerden, Anträge sowie in Verfahren wegen Verwaltungsübertretungen auf Grund der Bestimmungen des ORF-Gesetzes.
+**Einrichtung und Aufgaben**
+§ 36. (1) Zur Kontrolle der Verwaltungsführung bei der Besorgung der Regulierungsaufgaben nach § 1 Abs. 1 durch die KommAustria ist beim Bundeskanzleramt der Bundeskommunikationssenat eingerichtet.
+(2) Der Bundeskommunikationssenat entscheidet in oberster Instanz über Rechtsmittel gegen Entscheidungen der KommAustria in den genannten Angelegenheiten (§ 2 Abs. 1 Z 1 bis 10), mit Ausnahme von Rechtsmitteln in Verwaltungsstrafsachen.
 (3) Die Entscheidungen des Bundeskommunikationssenats unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Gegen Entscheidungen des Bundeskommunikationssenats ist die Anrufung des Verwaltungsgerichtshofes zulässig.
-(4) Der Bundeskommunikationssenat ist gegenüber der KommAustria in Angelegenheiten der Rundfunkregulierung sachlich in Betracht kommende Oberbehörde im Sinne der das Verfahren regelnden Vorschriften.
+(4) Der Bundeskommunikationssenat ist gegenüber der KommAustria in Angelegenheiten der Regulierung der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sachlich in Betracht kommende Oberbehörde im Sinne der das Verfahren regelnden Vorschriften. Soweit in Bundesgesetzen der KommAustria in erster Instanz Aufgaben und Rechte als Regulierungsbehörde zugewiesen sind, stehen diese auch dem Bundeskommunikationssenat im Rahmen der Wahrnehmung seiner Aufgaben nach Abs. 1, 2 und 4 zu.
 (5) Sitz des Bundeskommunikationssenats ist Wien.
-(6) Der Bundeskanzler ist befugt, sich über alle Gegenstände der Geschäftsführung des Bundeskommunikationssenates zu unterrichten.
+(6) Der Bundeskanzler ist befugt, sich über alle Gegenstände der Geschäftsführung des Bundeskommunikationssenats zu unterrichten.
 
-## § 11a
-<!-- {"label":"§ 11a","id":"NOR40089237","since":"2007-08-01"} -->
-
-**Anzeige beim Bundeskommunikationssenat**
-§ 11a. (1) Der Bundeskommunikationssenat hat über Anzeige der KommAustria über Verletzungen der Bestimmungen der §§ 13 bis 17 ORF-Gesetz sowie der werberechtlichen Bestimmungen der §§ 9 bis 9b und 18 ORF-Gesetz zu entscheiden. Dazu kann er die KommAustria anhören.
-(2) § 36 Abs. 5 und 10 ORF-Gesetz sind mit der Maßgabe anzuwenden, dass die Aufzeichnungen der KommAustria auf Anforderung zur Verfügung zu stellen sind.
-(3) Im Fall der Erstattung einer Anzeige ist diese von der KommAustria innerhalb von vier Wochen gerechnet vom Zeitpunkt der Zustellung der Ergebnisse zur Stellungnahme (§ 2 Abs. 1 Z 7) einzubringen.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR40017149","since":"2001-04-01"} -->
+## § 37
+<!-- {"label":"§ 37","id":"NOR40119404","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Zusammensetzung und Mitglieder**
-§ 12. (1) Der Bundeskommunikationssenat besteht aus fünf Mitgliedern, von denen drei dem Richterstand angehören müssen. Die Mitglieder des Bundeskommunikationssenats sind in Ausübung ihres Amtes unabhängig und an keine Weisungen und Aufträge gebunden. Der Bundeskommunikationssenat wählt aus dem Kreis der dem Richterstand angehörenden Mitglieder einen Vorsitzenden und einen Vorsitzenden Stellvertreter.
+§ 37. (1) Der Bundeskommunikationssenat besteht aus fünf Mitgliedern, von denen drei dem Richterstand angehören müssen. Die Mitglieder des Bundeskommunikationssenats sind in Ausübung ihres Amtes unabhängig und an keine Weisungen und Aufträge gebunden. Der Bundeskommunikationssenat wählt aus dem Kreis der dem Richterstand angehörenden Mitglieder einen Vorsitzenden und einen Vorsitzenden Stellvertreter.
 (2) Die Mitglieder des Bundeskommunikationssenates ernennt der Bundespräsident auf Vorschlag der Bundesregierung für die Dauer von sechs Jahren. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen, welches bei Verhinderung eines Mitgliedes an dessen Stelle tritt.
 (3) Für jedes der drei richterlichen Mitglieder (Ersatzmitglieder) ist die Bundesregierung an Besetzungsvorschläge, bestehend aus jeweils drei dem Richterstand angehörenden und alphabetisch gereihten Personen, gebunden, und zwar an
 - a) einen Besetzungsvorschlag des Präsidenten des Obersten Gerichtshofes,
@@ -372,43 +536,58 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (7) Scheidet ein Mitglied wegen Todes, freiwillig oder gemäß Abs. 6 vorzeitig aus, so wird das betreffende Ersatzmitglied Mitglied des Bundeskommunikationssenats und es ist unter Anwendung der Abs. 2, 3 und 4 bis zum Ablauf der Funktionsperiode der Mitglieder ein neues Ersatzmitglied zu bestellen.
 (8) Die Mitglieder des Bundeskommunikationssenats haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld, das von der Bundesregierung durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der vom Bundeskommunikationssenat zu besorgenden Aufgaben festzusetzen ist.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40017150","since":"2001-04-01"} -->
+## § 38
+<!-- {"label":"§ 38","id":"NOR40119405","since":"2010-10-01"} -->
 
 **Entscheidungsfindung**
-§ 13. Der Bundeskommunikationssenat entscheidet bei Anwesenheit aller Mitglieder mit Zweidrittelmehrheit. Stimmenthaltung ist unzulässig.
+§ 38. Der Bundeskommunikationssenat entscheidet bei Anwesenheit aller Mitglieder mit Zweidrittelmehrheit. Stimmenthaltung ist unzulässig.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40073977","since":"2006-07-01","amended_by":"BGBl. I Nr. 9/2006"} -->
+## § 39
+<!-- {"label":"§ 39","id":"NOR40119406","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
+**6. Abschnitt**
+**Verfahrensvorschriften, Schluss- und Übergangsbestimmungen**
 **Verfahrensvorschriften**
-§ 14. (1) Die KommAustria, der Bundeskommunikationssenat, die Telekom-Control-Kommission und die RTR-GmbH wenden das AVG, in Verwaltungsstrafsachen das VStG und das VVG an, sofern die Bundesgesetze, die von ihnen zu vollziehen sind, nichts anderes bestimmen. Rechtsmittel gegen Entscheidungen der KommAustria nach § 7 ORF-G, nach den §§ 11, 12, 15, 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den §§ 13, 14, 15, 19, 20, 25 Abs. 5 und 6, §§ 26, 27, 27a und 27b PrTV-G sowie nach § 120 TKG 2003 haben abweichend von § 64 AVG keine aufschiebende Wirkung. Der Bundeskommunikationssenat kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigungen für den Berufungswerber ein unverhältnismäßiger Nachteil verbunden wäre.
-(2) Dem Generaldirektor des Österreichischen Rundfunks oder einem von ihm bestellten Vertreter kommt im Verfahren vor dem Bundeskommunikationssenat, soweit es sich um ein Verfahren auf Grund der Bestimmungen des ORF-Gesetzes handelt, jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
-(3) Bei Beschwerden an den Bundeskommunikationssenat werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
+§ 39. (1) Die KommAustria, der Bundeskommunikationssenat, die Telekom-Control-Kommission und die RTR-GmbH wenden das AVG, in Verwaltungsstrafsachen das VStG und das VVG an, sofern die Bundesgesetze, die von ihnen zu vollziehen sind, nichts anderes bestimmen. Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G sowie nach § 120 TKG 2003 haben abweichend von § 64 AVG keine aufschiebende Wirkung. Der Bundeskommunikationssenat kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Berufungswerber ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
+(2) Dem Generaldirektor des Österreichischen Rundfunks oder einem von ihm bestellten Vertreter kommt im Verfahren vor der KommAustria und vor dem Bundeskommunikationssenat, soweit es sich um ein Verfahren auf Grund der Bestimmungen des ORF-Gesetzes handelt, jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
+(3) Bei Beschwerden an die KommAustria werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
+(4) Bei der Beurteilung von behaupteten Verletzungen der werberechtlichen Bestimmungen der §§ 34, 37 bis 42 und 46 AMD-G sowie des 3. Abschnitts des ORF-Gesetzes ist auf die Spruchpraxis allgemein anerkannter unabhängiger Selbstregulierungseinrichtungen Bedacht zu nehmen. Als allgemein anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR40063566","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+## § 40
+<!-- {"label":"§ 40","id":"NOR40119428","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Großverfahren**
+§ 40. (1) Sind an einem Verfahren vor einer der in § 39 Abs. 1 genannten Regulierungsbehörden voraussichtlich mehr als 100 Personen beteiligt, so kann die Behörde die Einleitung des Verfahrens durch Edikt kundmachen.
+(2) Wurde die Einleitung eines Verfahrens mit Edikt kundgemacht, so hat dies zur Folge, dass jemand seine Stellung als Partei verliert, wenn er nicht innerhalb einer Frist von sechs Wochen ab Veröffentlichung des Edikts seine Betroffenheit schriftlich glaubhaft macht. § 42 Abs. 3 AVG ist sinngemäß anzuwenden.
+(3) Das Edikt hat zu enthalten:
+- 1. die Beschreibung des Verfahrensgegenstandes;
+- 2. die Frist gemäß Abs. 2;
+- 3. den Hinweis auf die Rechtsfolgen des Abs. 2;
+- 4. gegebenenfalls den Hinweis, dass das Verfahren unter Zuhilfenahme von elektronischen Kommunikationswegen geführt wird und somit sämtliche Kundmachungen und Zustellungen im Verfahren durch Edikt auf der Website der Regulierungsbehörde vorgenommen werden;
+- 5. gegebenenfalls den Hinweis, dass die Regulierungsbehörde den Parteien Akteneinsicht auch elektronisch gewähren kann.
+(4) Die Regulierungsbehörde kann eine mündliche Verhandlung durch Edikt anberaumen, wenn die Einleitung des Verfahrens mit Edikt kundgemacht worden ist oder gleichzeitig kundgemacht wird. Es gelten die Rechtsfolgen des § 42 Abs. 1 AVG. § 44e Abs. 1 und 2 AVG sind anzuwenden.
+(5) Das Edikt zur Verfahrenseinleitung sowie das Edikt zur Anberaumung einer mündlichen Verhandlung sind auf der Website der Regulierungsbehörde kundzumachen.
+(6) Wurde die Einleitung eines Verfahrens mit Edikt kundgemacht, können sämtliche Kundmachungen und Zustellungen im Verfahren durch Edikt auf der Website der Regulierungsbehörde vorgenommen werden.
+(7) Die Verfahren können unter Zuhilfenahme von elektronischen Kommunikationswegen geführt werden.
+(8) Die Regulierungsbehörde kann die Akteneinsicht auch elektronisch gewähren.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40119407","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Verwaltungsstrafen**
-§ 15. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
+§ 41. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR40017153","since":"2001-04-01"} -->
+## § 42
+<!-- {"label":"§ 42","id":"NOR40119408","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Verweisungen**
-§ 16. Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
+§ 42. Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
 
-## § 16a
-<!-- {"label":"§ 16a","id":"NOR40063567","since":"2005-01-01","amended_by":"BGBl. I Nr. 21/2005"} -->
+## § 43
+<!-- {"label":"§ 43","id":"NOR40119409","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 16a. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40105937","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
-
-**Vollziehung**
-§ 18. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung der § 9a Abs. 1 erster Satz, § 9f Abs. 1 erster Satz, § 9i Abs. 1 erster Satz, § 9j Abs. 1 erster Satz, § 9m Abs. 1 erster Satz, § 10 Abs. 1 zweiter Satz und § 10a Abs. 1 zweiter Satz obliegt dem Bundesminister für Finanzen.
+§ 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40119410","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -451,3 +630,9 @@ entfallen.
 (8) Abweichend von § 29 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 sind der RTR-GmbH im Jahr 2011 2 Millionen Euro und im Jahr 2012 2,5 Millionen Euro zu überweisen. Abweichend von § 30 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 sind der RTR-GmbH im Jahr 2011 10 Millionen Euro und im Jahr 2012 12,5 Millionen Euro zu überweisen.
 (9) Abweichend von § 10a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2009 und abweichend von § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 gilt für das Jahr 2010, dass der RTRGmbH insgesamt Mittel aus dem Bundeshaushalt in Höhe von 797 775 Euro zu überweisen sind und die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTR-GmbH 2 202 225 Euro nicht überschreiten darf. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 50/2010 hat die RTR-GmbH dem Bundesministerium für Finanzen den Differenzbetrag zwischen den bereits nach § 10a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2009 überwiesenen und dem nach dem vorstehenden Satz zu leistenden Mitteln aus dem Bundeshaushalt rückzuüberweisen. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 50/2010 hat die RTR-GmbH weiters den branchenspezifischen Aufwand unter Berücksichtigung dieses Absatzes neu festzusetzen und unter sinngemäßer Anwendung der Bestimmungen des § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 die Finanzierungsbeiträge neu festzusetzen. Gutschriften und Nachforderungen sind bei einer der folgenden Vorschreibungen entsprechend zu berücksichtigen. Abweichend von § 35 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 gilt für das Jahr 2010 ein Betrag von 215 Euro.
 (10) Die Schwellenwertverordnung Telekommunikation 2004 – SVO-TK 2004 vom 1. März 2004, öffentlich zugänglich gemacht auf der Website der RTR-GmbH, die Schwellenwertverordnung Telekommunikation 2005 – SVO-TK 2005, kundgemacht am 22. März 2005 im Amtsblatt zur Wiener Zeitung, die 2. Schwellenwertverordnung Telekommunikation 2005 – 2. SVO-TK 2005, kundgemacht am 31. Mai 2005 im Amtsblatt zur Wiener Zeitung, sowie die Schwellenwertverordnung Telekommunikation 2006 – SVO-TK 2006, kundgemacht am 7. März 2006 durch Auflage zur Einsicht bei der RTR-GmbH, werden aufgehoben. Beitragspflichtige, bei denen der Finanzierungsbeitrag im Jahr 2004 den Betrag von 300 Euro unterschritten hätte, haben für das Jahr 2004 keinen Finanzierungsbeitrag zu leisten und werden deren Umsätze nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes des Jahres 2004 berücksichtigt. Beitragspflichtige, bei denen der Finanzierungsbeitrag in den Jahren 2005 bis 2010 den Betrag von 290 Euro unterschritten hätte, sind nicht zur Leistung des Finanzierungsbeitrages heranzuziehen und werden deren Umsätze in dem betreffenden Jahr nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes berücksichtigt.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40119412","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Vollziehung**
+§ 46. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung der § 21 Abs. 1 erster Satz, § 26 Abs. 1 erster Satz, § 29 Abs. 1 erster Satz, § 30 Abs. 1 erster Satz, § 33 Abs. 1 erster Satz, § 34 Abs. 1 zweiter Satz, § 34a Abs. 1 zweiter Satz und § 35 Abs. 1 zweiter Satz obliegt dem Bundesminister für Finanzen.
