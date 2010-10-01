@@ -1682,19 +1682,12 @@ gemäß § 49 Abs. 2,
 - 6. den Abteilungsvorständen an technischen, gewerblichen und kunstgewerblichen Lehranstalten,
 - 7. den Abteilungsvorständen an höheren land- und forstwirtschaftlichen Lehranstalten,
 - 8. den Abteilungsvorständen an den Schulen zur Ausbildung von Leibeserziehern und Sportlehrern,
-- 9. den Abteilungsleitern an Pädagogischen Akademien und Religionspädagogischen Akademien für ein Lehramt,
-- 10. den Abteilungsleitern an Pädagogischen Akademien und Religionspädagogischen Akademien für die schulpraktische Ausbildung,
-- 11. den Abteilungsleitern für die Übungsschulen, die Pädagogischen Akademien eingegliedert sind,
-- 12. den Abteilungsleitern an Berufspädagogischen Akademien,
-- 13. den Abteilungsvorständen (Abteilungsleitern) an Privatschulen mit eigenem Organisationsstatut gemäß § 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, die mit Pädagogischen Instituten nach Bildungshöhe, Bildungsaufgabe und Organisationsstruktur vergleichbar sind,
-- 14. den Abteilungsvorständen für Übungskindergärten und Übungshorte, die Bildungsanstalten für Kindergartenpädagogik eingegliedert sind,
-- 15. den Abteilungsvorständen für Übungsschülerheime und Übungshorte, die Bildungsanstalten für Sozialpädagogik eingegliedert sind,
-- 16. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Berufe, an höheren Lehranstalten für Mode und Bekleidungstechnik und an höheren Lehranstalten für Tourismus (höheren Lehranstalten für Fremdenverkehrsberufe),
-- 17. den Fachvorständen an selbständig geführten Fachschulen für Mode und Bekleidungstechnik und an Fachschulen für Mode und Bekleidungstechnik, die einer anderen Lehranstalt als einer höheren Lehranstalt für Mode und Bekleidungstechnik eingegliedert sind,
-- 18. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind.
-(2) Die Dienstzulage beträgt:
-- 1. für den Inhaber der im Abs. 1 Z 1 bis 10 und 12 bis 18 angeführten Funktion zwei Drittel der Dienstzulage, die in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre;
-- 2. für den Inhaber der im Abs. 1 Z 11 angeführten Funktion 600,5 €.
+- 9. den Abteilungsvorständen für Übungskindergärten und Übungshorte, die Bildungsanstalten für Kindergartenpädagogik eingegliedert sind,
+- 10. den Abteilungsvorständen für Übungsschülerheime und Übungshorte, die Bildungsanstalten für Sozialpädagogik eingegliedert sind,
+- 11. den Fachvorständen an mittleren und höheren Lehranstalten für wirtschaftliche Berufe, an höheren Lehranstalten für Mode und Bekleidungstechnik und an höheren Lehranstalten für Tourismus (höheren Lehranstalten für Fremdenverkehrsberufe),
+- 12. den Fachvorständen an selbständig geführten Fachschulen für Mode und Bekleidungstechnik und an Fachschulen für Mode und Bekleidungstechnik, die einer anderen Lehranstalt als einer höheren Lehranstalt für Mode und Bekleidungstechnik eingegliedert sind,
+- 13. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind.
+(2) Die Dienstzulage gemäß Abs. 1 beträgt zwei Drittel der Dienstzulage, die dem Inhaber der Funktion in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 165/2005)
 (4) Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 72,5 €. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 132,8 €.
 (5) Den nachstehend angeführten Lehrern der Verwendungsgruppe L 3 gebührt eine Dienstzulage:
@@ -3671,21 +3664,6 @@ Bezüglich dieser Nebenleistungen sind mit Wirksamkeit vom 1. September 2001 ent
 - 4. Land- und forstwirtschaftliche Landesvertragslehrer abweichend von § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969,
 nicht anzuwenden.
 (4) Durch die Vergütung für die Führung der Klassenvorstandsgeschäfte gemäß den §§ 61c und 61e Abs. 1 Z 1 und Abs. 2 Z 1 gilt diese Tätigkeit als abgegolten. Die bisher dafür gewährte Belohnung entfällt mit Ende des Schuljahres 2000/01.
-
-## § 116b
-<!-- {"label":"§ 116b","id":"NOR40115390","since":"2007-10-01"} -->
-
-**Lehrer an Akademien**
-§ 116b. (1) Auf Lehrer, die auf Planstellen für leitende Funktionen ernannt sind und deren Leitungsfunktionen gemäß § 84 Abs. 5 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, enden, ist § 113e Abs. 1 mit der Maßgabe anzuwenden, dass an Stelle der Funktionszulage die Dienstzulagen gemäß § 57 Abs. 1 und 9 und gemäß § 58 Abs. 1 Z 9 bis 12 treten. Eine weitere Erhöhung gemäß § 57 Abs. 3 und 4 findet nicht statt. § 59d in der bis 30. September 2007 geltenden Fassung ist nicht anzuwenden. Der Anspruch auf diese Weiterzahlung endet spätestens mit Ablauf des 30. September 2010. Er endet vorzeitig zu dem Zeitpunkt, mit dem eine der folgenden Maßnahmen wirksam wird:
-- 1. Betrauung des Lehrers mit der Funktion eines Institutsleiters (§ 16 des Hochschulgesetzes 2005),
-- 2. Ernennung auf eine Planstelle für leitende Funktionen im Schulwesen (§ 207 Abs. 2 BDG 1979) oder Betrauung mit einer solchen Funktion,
-- 3. Ernennung auf eine Planstelle eines Schul- oder Fachinspektors oder Betrauung mit der Funktion eines Schul- oder Fachinspektors (§ 71),
-- 4. Überstellung in eine andere Besoldungsgruppe und
-- 5. Betrauung des Lehrers mit der Leitung einer Praxisschule gemäß § 22 Abs. 1 des Hochschulgesetzes 2005.
-Die Lehrverpflichtung richtet sich nach der tatsächlichen Verwendung.
-(2) Lehrern, die auf Planstellen für leitende Funktionen ernannt sind und deren Leitungsfunktionen gemäß § 85 Abs. 3 des Hochschulgesetzes 2005, enden, gebühren die Dienstzulagen gemäß § 57 Abs. 1 und 9 und gemäß § 58 Abs. 1 Z 9, 10 und 13 weiter. Eine weitere Erhöhung gemäß § 57 Abs. 3 und 4 findet nicht statt. § 59d in der bis 30. September 2007 geltenden Fassung ist nicht anzuwenden. Abs. 1 vierter bis sechster Satz ist anzuwenden.
-(3) Die am 30. September 2007 einer Pädagogischen Akademie, Berufspädagogischen Akademie, Agrarpädagogischen Akademie oder Religionspädagogischen Akademie, einem Pädagogischen Institut oder Religionspädagogischen Institut zur dauernden Dienstleistung zugewiesenen Bundeslehrer der Verwendungsgruppe L PA (der Entlohnungsgruppe l pa) gelten ab 1. Oktober 2007 als Lehrer der Verwendungsgruppe L PH (der Entlohnungsgruppe l ph).
-(4) Lehrer gemäß Abs. 1 und 2, denen ab 1. Oktober 2007 eine Dienstzulage gemäß § 59 Abs. 2 gebührt, erhalten diese bis zum 30. September 2010 in der Höhe, die sich gemäß Abs. 1 oder 2 ohne die Wirksamkeit einer Maßnahme nach Abs. 1 Z 1 oder 5 ergibt.
 
 ## § 116c
 <!-- {"label":"§ 116c","id":"NOR40072682","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
