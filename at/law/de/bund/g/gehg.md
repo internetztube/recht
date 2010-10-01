@@ -1671,7 +1671,7 @@ gemäß § 49 Abs. 2,
 (11) Die Dienstzulage eines Leiters, dessen Funktion gemäß §207k BDG1979 oder §26a LDG1984 oder §26a LLDG1985 endet, gebührt im Ausmaß von 50vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs.2 in Verbindung mit Abs.3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs.3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40115023","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 58","id":"NOR40139622","since":"2010-10-01","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -3623,14 +3623,6 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. D
 Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Dienstalterszulage außer Betracht zu lassen.
 (3) Einem Staatsanwalt, der dem im Abs.1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Staatsanwalt mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 340,7€.
 (4) (Anm.: aufgehoben durch BGBl.I Nr.5/1999)
-
-## § 114a
-<!-- {"label":"§ 114a","id":"NOR40034649","since":"2002-09-01"} -->
-
-UNTERABSCHNITT B
-Lehrer
-Dienstzulage gemäß § 58 Abs. 1
-§ 114a. Auf Lehrer, die mit Wirksamkeit vor dem 1. September 2002 zu Abteilungsvorständen (Abteilungsleitern) an Pädagogischen Akademien und Religionspädagogischen Akademien für Übungsschulen, die Pädagogischen Akademien eingegliedert sind, ernannt oder betraut worden sind, ist § 58 Abs. 2 in der bis zum 31. August 2002 geltenden Fassung weiter anzuwenden, wenn es für sie günstiger ist.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40115389","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
