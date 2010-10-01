@@ -86,6 +86,13 @@ Parkettlegerbetriebe;
 - g) Zeiten einer Ausbildung in einer Bauhandwerkerschule gemäß § 59 Schulorganisationsgesetz, BGBl. Nr. 435/1995, in der jeweils geltenden Fassung.
 (4) Zeiten nach Abs. 3 sind für die Bemessung der Urlaubsdauer nur insoweit anzurechnen, als sie nicht bereits als Beschäftigungszeiten gemäß Abs. 1 berücksichtigt wurden.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40108455","since":"2010-10-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+
+§ 4a. (1) Abweichend von § 4 Abs. 1 erwirbt der Arbeitnehmer für Beschäftigungszeiten, die im Zeitpunkt ihrer Geltendmachung gegenüber der Urlaubs- und Abfertigungskasse oder sonstigen Feststellung durch die Urlaubs- und Abfertigungskasse länger als acht volle Zuschlagszeiträume zurückliegen, nur insoweit einen Anspruch auf Urlaub, als der Arbeitgeber die dafür gebührenden Zuschläge zum Lohn entrichtet. Der Ablauf der Anwartschaftsperiode wird durch Anwartschaftswochen, für die keine Zuschläge entrichtet werden, nicht gehemmt.
+(2) Abweichend von § 4 Abs. 2 erwirbt der Arbeitnehmer für Beschäftigungszeiten, die im Zeitpunkt ihrer Geltendmachung gegenüber der Urlaubs- und Abfertigungskasse oder sonstigen Feststellung durch die Urlaubs- und Abfertigungskasse länger als acht volle Zuschlagszeiträume zurückliegen, nur insoweit einen Anspruch auf Anwartschaften, als der Arbeitgeber die dafür gebührenden Zuschläge zum Lohn entrichtet.
+(3) Der Anspruchsverlust nach Abs. 1 und 2 tritt nicht ein, wenn der Arbeitnehmer nachweist, dass er aus von ihm nicht zu vertretenden berücksichtigungswürdigen Gründen an der rechtzeitigen Geltendmachung von Beschäftigungszeiten gegenüber der Urlaubs- und Abfertigungskasse gehindert war. Ein berücksichtigungswürdiger Grund liegt dann nicht vor, wenn der Anspruchsverlust nach Abs. 1 und 2 dadurch verursacht wird, dass es der Arbeitnehmer unterlässt, sich über bestehende Ansprüche und deren Geltendmachung zu informieren.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40108435","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
 
@@ -141,7 +148,7 @@ Parkettlegerbetriebe;
 (3) Der Arbeitnehmer hat dem Arbeitgeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Arbeitnehmer zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederantritt des Dienstes hat der Arbeitnehmer ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Arbeitnehmer während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Arbeitnehmer diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40108436","since":"2010-04-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40108456","since":"2010-10-01","amended_by":"BGBl. I Nr. 70/2009"} -->
 
 **Urlaubsentgelt**
 §8. (1) Dem Arbeitnehmer gebührt bei Antritt des Urlaubes ein Urlaubsentgelt (Urlaubsgeld zuzüglich Urlaubszuschuß), das den in der Anwartschaftsperiode erworbenen Anwartschaften (§4 Abs.2) und der Dauer des Urlaubes entspricht. Dies gilt sinngemäß bei Antritt eines Urlaubs nach §4 Abs.1a. Fällt in die Anwartschaftsperiode eine kollektivvertragliche Lohnerhöhung, so sind für die Berechnung aller Anwartschaften dieser Anwartschaftsperiode jene Zuschlagswerte heranzuziehen, die sich auf Grund der Lohnerhöhung ergeben. Der Anspruch auf das Urlaubsentgelt richtet sich gegen die Urlaubs- und Abfertigungskasse.
@@ -240,23 +247,24 @@ ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchn
 (9) Beschäftigungszeiten nach diesem Bundesgesetz, die nicht gemäß § 23 Abs. 1 Angestelltengesetz für eine Abfertigung berücksichtigt werden, sind einem Anspruch auf Abfertigung nach diesem Bundesgesetz zugrunde zu legen. Die Übernahme in ein dem Angestelltengesetz unterliegendes Beschäftigungsverhältnis gilt als Beendigung im Sinne des § 13a Abs. 1 Z 6.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40058982","since":"2005-01-01","amended_by":"BGBl. I Nr. 143/2004"} -->
+<!-- {"label":"§ 13c","id":"NOR40108437","since":"2010-10-01","amended_by":"BGBl. I Nr. 70/2009"} -->
 
-§13c. (1) Erfüllt ein Arbeitnehmer die Voraussetzungen des §13b, so sind für den Erwerb eines Abfertigungsanspruches anzurechnen
-- 1. die Beschäftigungszeiten nach §13b,
-- 2. alle diesen nachfolgenden Beschäftigungszeiten gemäß §5 sowie
-- 3. die gemäß §4 Abs.3 anzurechnenden Zeiten.
-(2) Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes sind jedoch sowohl für die Erfüllung der Voraussetzung des §13b als auch für die Anrechnung gemäß Abs.1 nur heranzuziehen, wenn der Grundwehr- oder Ausbildungs- oder ordentliche Zivildienst während eines aufrechten Arbeitsverhältnisses geleistet wurde und die Art der Auflösung dieses Arbeitsverhältnisses nicht gemäß Abs.4 Z1 bis 4 erfolgte.
-(3) Eine Kalenderwoche ist, ausgenommen in den Fällen der Anrechnung gemäß §4 Abs.3, als Beschäftigungswoche zu berücksichtigen, wenn sie die Voraussetzungen des §6 erfüllt.
-(4) Beschäftigungszeiten aus einem Arbeitsverhältnis bleiben sowohl für die Erfüllung der Voraussetzungen des §13b als auch bei der Anrechnung gemäß Abs.1 unberücksichtigt, wenn dieses Arbeitsverhältnis durch
+§ 13c. (1) Erfüllt ein Arbeitnehmer die Voraussetzungen des § 13b, so sind für den Erwerb eines Abfertigungsanspruches anzurechnen
+- 1. die Beschäftigungszeiten nach § 13b,
+- 2. alle diesen nachfolgenden Beschäftigungszeiten gemäß § 5 sowie
+- 3. die gemäß § 4 Abs. 3 anzurechnenden Zeiten.
+Beschäftigungszeiten, die im Zeitpunkt ihrer Geltendmachung gegenüber der Urlaubs- und Abfertigungskasse oder sonstigen Feststellung durch die Urlaubs- und Abfertigungskasse länger als acht volle Zuschlagszeiträume zurückliegen, sind nur dann anzurechnen, wenn der Arbeitgeber die dafür gebührenden Zuschläge zum Lohn entrichtet. § 4a Abs. 3 gilt sinngemäß.
+(2) Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes sind jedoch sowohl für die Erfüllung der Voraussetzung des § 13b als auch für die Anrechnung gemäß Abs. 1 nur heranzuziehen, wenn der Grundwehr- oder Ausbildungs- oder ordentliche Zivildienst während eines aufrechten Arbeitsverhältnisses geleistet wurde und die Art der Auflösung dieses Arbeitsverhältnisses nicht gemäß Abs. 4 Z 1 bis 4 erfolgte.
+(3) Eine Kalenderwoche ist, ausgenommen in den Fällen der Anrechnung gemäß § 4 Abs. 3, als Beschäftigungswoche zu berücksichtigen, wenn sie die Voraussetzungen des § 6 erfüllt.
+(4) Beschäftigungszeiten aus einem Arbeitsverhältnis bleiben sowohl für die Erfüllung der Voraussetzungen des § 13b als auch bei der Anrechnung gemäß Abs. 1 unberücksichtigt, wenn dieses Arbeitsverhältnis durch
 - 1. Einvernehmen zwischen Arbeitgeber und Arbeitnehmer,
 - 2. Kündigung seitens des Arbeitnehmers,
 - 3. vorzeitigen Austritt des Arbeitnehmers ohne wichtigen Grund oder
 - 4. Entlassung aus Verschulden des Arbeitnehmers
 aufgelöst wird, soweit im folgenden nicht anderes bestimmt ist.
-(5) Endet ein Arbeitsverhältnis in den Fällen des §13a Abs.1 Z1 bis 5 sowie Z7 bis 10 durch Kündigung seitens des Arbeitnehmers, so sind die Beschäftigungszeiten aus diesem Arbeitsverhältnis sowohl für die Erfüllung der Voraussetzung des §13b als auch bei der Anrechnung gemäß Abs.1 zu berücksichtigen.
-(6) Zeiten eines Lehrverhältnisses sind dann zu berücksichtigen, wenn die Zahl der Beschäftigungswochen einschließlich der Lehrzeit 364 Beschäftigungswochen beträgt. Überdies muß der Arbeitnehmer nach Vollendung der Lehrzeit die Voraussetzung des §13b erfüllen, es sei denn, diese wurde bereits in einem dem Lehrverhältnis vorangegangenen Arbeitsverhältnis erbracht. Zur Erfüllung der Voraussetzung des §13b in einem Arbeitsverhältnis nach Vollendung der Lehrzeit sind Beschäftigungszeiten aus einem unmittelbar vor dem Lehrverhältnis liegenden Arbeitsverhältnis zum selben Arbeitgeber heranzuziehen. Sofern die Lehrzeit bei Berechnung eines Abfertigungsanspruches gemäß §13d unberücksichtigt geblieben ist, gilt §13e Abs.2 sinngemäß.
-(7) Der Arbeitgeber hat der Urlaubs- und Abfertigungskasse im Rahmen der Meldung gemäß §22 die zur Beurteilung der Anrechnung nach Abs.1 erforderlichen Angaben mitzuteilen.
+(5) Endet ein Arbeitsverhältnis in den Fällen des § 13a Abs. 1 Z 1 bis 5 sowie Z 7 bis 10 durch Kündigung seitens des Arbeitnehmers, so sind die Beschäftigungszeiten aus diesem Arbeitsverhältnis sowohl für die Erfüllung der Voraussetzung des § 13b als auch bei der Anrechnung gemäß Abs. 1 zu berücksichtigen.
+(6) Zeiten eines Lehrverhältnisses sind dann zu berücksichtigen, wenn die Zahl der Beschäftigungswochen einschließlich der Lehrzeit 364 Beschäftigungswochen beträgt. Überdies muß der Arbeitnehmer nach Vollendung der Lehrzeit die Voraussetzung des § 13b erfüllen, es sei denn, diese wurde bereits in einem dem Lehrverhältnis vorangegangenen Arbeitsverhältnis erbracht. Zur Erfüllung der Voraussetzung des § 13b in einem Arbeitsverhältnis nach Vollendung der Lehrzeit sind Beschäftigungszeiten aus einem unmittelbar vor dem Lehrverhältnis liegenden Arbeitsverhältnis zum selben Arbeitgeber heranzuziehen. Sofern die Lehrzeit bei Berechnung eines Abfertigungsanspruches gemäß § 13d unberücksichtigt geblieben ist, gilt § 13e Abs. 2 sinngemäß.
+(7) Der Arbeitgeber hat der Urlaubs- und Abfertigungskasse im Rahmen der Meldung gemäß § 22 die zur Beurteilung der Anrechnung nach Abs. 1 erforderlichen Angaben mitzuteilen.
 
 ## § 13d
 <!-- {"label":"§ 13d","id":"NOR40040272","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
@@ -308,14 +316,15 @@ Die Summe der Zahl der Monatsentgelte aus zwei- oder mehrmaliger Geltendmachung 
 (4) Die Urlaubs- und Abfertigungskasse hat auf Grund der Meldungen nach § 22 die Winterfeiertagsvergütung nach Maßgabe des Abs. 3 für alle von einem Arbeitgeber beschäftigten Arbeitnehmer zu errechnen. Als Vergütung für die vom Arbeitgeber für die Feiertagsentgelte zu leistenden Sozialversicherungsbeiträge und gesetzlichen Abgaben (Nebenleistungen) steht diesem ein Pauschbetrag von 17% der überwiesenen Winterfeiertagsvergütung zu. Der errechnete Refundierungsbetrag samt Pauschbetrag ist mit Forderungen der Urlaubs- und Abfertigungskasse zu verrechnen; bestehen keine Forderungen, so ist der Refundierungsbetrag an den Arbeitgeber auszuzahlen.
 
 ## § 13j
-<!-- {"label":"§ 13j","id":"NOR40088246","since":"2007-10-01","amended_by":"BGBl. I Nr. 35/2007"} -->
+<!-- {"label":"§ 13j","id":"NOR40108438","since":"2010-10-01","amended_by":"BGBl. I Nr. 70/2009"} -->
 
 **Ersatzweiser Anspruch des Arbeitnehmers**
 §13j. (1) Arbeitnehmer, deren Arbeitsverhältnis, das dem Geltungsbereich der Winterfeiertagsregelung unterliegt, vor oder während der Winterfeiertage beendet wird und die keinen Anspruch auf Feiertagsentgelt aus einem anderen, nicht dem Geltungsbereich der Winterfeiertagsregelung unterliegenden Arbeitsverhältnis haben, haben Anspruch auf Abgeltung der Winterfeiertage gegenüber der Urlaubs- und Abfertigungskasse unter folgenden Voraussetzungen:
 - 1. Der Anspruch besteht nur für jene Winterfeiertage, für die kein Refundierungsanspruch des Arbeitgebers nach §13i besteht; §13i Abs.2 letzter Satz ist anzuwenden.
 - 2. Für die Berechnung der Winterfeiertagsvergütung gilt §13i Abs.2 mit der Maßgabe, daß von der Vergütung ein Pauschalsatz von 30% pro Tag abzuziehen ist.
 - 3. Der Arbeitnehmer muß in dem den Winterfeiertagen vorangehenden Kalenderjahr - das ist das Kalenderjahr, in das die Winterfeiertage des Monats Dezember fallen - mindestens 26 Anwartschaftswochen (§6) erworben haben.
-- 4. Hat der Arbeitnehmer in dem den Winterfeiertagen vorangehenden Kalenderjahr weniger als 26 Anwartschaftswochen, mindestens aber 14 Anwartschaftswochen erworben, so hat er Anspruch auf aliquote Abgeltung der Winterfeiertage. Der aliquote Anspruch beträgt bei 14 bis 19 Anwartschaftswochen 50% und bei 20 bis 25 Anwartschaftswochen 75% der Vergütung gemäß Z1 und 2. Der Anspruch auf Winterfeiertagsvergütung in einem Kalenderjahr ist jedenfalls mit dem Anspruch nach Z1 begrenzt.
+- 4. Hat der Arbeitnehmer in dem den Winterfeiertagen vorangehenden Kalenderjahr weniger als 26 Anwartschaftswochen, mindestens aber 14 Anwartschaftswochen erworben, so hat er Anspruch auf aliquote Abgeltung der Winterfeiertage. Der aliquote Anspruch beträgt bei 14 bis 19 Anwartschaftswochen 50% und bei 20 bis 25 Anwartschaftswochen 75% der Vergütung gemäß Z1 und 2. Der Anspruch auf Winterfeiertagsvergütung in einem Kalenderjahr ist jedenfalls mit dem Anspruch nach Z1 begrenzt;
+- 5. Anwartschaftswochen (Z3 oder 4), die im Zeitpunkt ihrer Geltendmachung gegenüber der Urlaubs- und Abfertigungskasse oder sonstigen Feststellung durch die Urlaubs- und Abfertigungskasse länger als acht volle Zuschlagszeiträume zurückliegen, sind nur insoweit zu berücksichtigen, als der Arbeitgeber die dafür gebührenden Zuschläge zum Lohn entrichtet. §4a Abs.3 gilt sinngemäß.
 (2) Der ersatzweise Anspruch auf Winterfeiertagsvergütung ist von der Urlaubs- und Abfertigungskasse auf Grund der Meldungen nach §22 festzustellen und an den Arbeitnehmer auf dessen Antrag, jedenfalls aber mit dem nach den Winterfeiertagen nächstfolgenden Urlaubsentgelt bzw. -abfindung auszuzahlen. Bei Auszahlung mit dem Urlaubsentgelt gebührt dem Arbeitgeber auch für die Winterfeiertagsvergütung der Pauschbetrag nach §13i Abs.4 zweiter Satz.
 (3) Die Urlaubs- und Abfertigungskasse, Sachbereich Winterfeiertagsvergütung, hat einen Beitrag an die Gebarung Arbeitsmarktpolitik zu zahlen, der der Summe der Abschläge gemäß Abs.1 Z2 in einem Geschäftsjahr entspricht. Der Beitrag ist mit Abschluß des Geschäftsjahres (1.April) zu entrichten.
 
