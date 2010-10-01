@@ -55,14 +55,15 @@ language_status: "official"
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40120559","since":"2010-10-01","amended_by":"BGBl. I Nr. 67/2010"} -->
 
-§ 4. (1) Jeder der Geschäftsführer ist für sich alleine zur Geschäftsführung berufen. Wenn einer der Geschäftsführer gegen die Vornahme einer zur Geschäftsführung gehörenden Handlung Widerspruch erhebt, so muß dieselbe vorerst unterbleiben und ist die Entscheidung des Aufsichtsrates einzuholen.
+§ 4. (1) Vorstandsbeschlüsse erfolgen mit einfacher Mehrheit. Kommt infolge Stimmengleichheit kein Beschluss zustande oder erfolgt in Handlungen gemäß Abs. 3 kein einstimmiger Beschluss, hat der Vorstand den Aufsichtsrat und den Bundesminister für Finanzen zu informieren.
+(1a) Der Vorstand führt die Geschäfte nach Maßgabe der Gesetze, des Gesellschaftsvertrages und der vom Aufsichtsrat zu genehmigenden Geschäftsordnung. Im Gesellschaftsvertrag ist die Einzelvertretungsmacht, eine Einzelprokura oder eine Einzelhandlungsvollmacht für den gesamten Geschäftsbetrieb auszuschließen. Die Vertretung der Gesellschaft erfolgt durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinsam mit einem Prokuristen.
 (2) Die Geschäftsführung hat für folgende Handlungen die Zustimmung des Aufsichtsrates einzuholen:
 - 1. Auswahl der Währungen und Finanzierungsinstrumente,
 - 2. Auswahl der Verzinsungsform,
 - 3. Beurteilung (Rating) der Vertragspartner bei Währungstauschverträgen,
 - 4. Neustrukturierungs- und Umschuldungsmaßnahmen,
 - 5. monatliche Festsetzung der Liquidität des Bundes,
-- 6. Festlegung der Veranlagungsrichtlinien und des Ratings der Schuldner bei Agenden gemäß § 2 Abs. 1 Z 2 bis 4 und
+- 6. Festlegung der Risikomanagement-Richtlinien (einschließlich adäquater Steuerungsmechanismen für alle relevanten Risikoarten, insbesondere auch die Risikoarten Kreditrisiko, Marktrisiko, Rechtsrisiko, operationelles Risiko und Reputationsrisiko), der Veranlagungsrichtlinien und des Ratings der Schuldner bei Agenden gemäß § 2 Abs. 1 Z 2 bis 5,
 - 7. die Durchführung sonstiger Kreditoperationen.
 (3) Der Vorstand hat dem Bundesminister für Finanzen und dem Aufsichtsrat jährlich Bericht über die Erfüllung der Aufgaben der ÖBFA gemäß § 2 Abs. 1 sowie vierteljährlich Zwischenbericht jeweils binnen vier Wochen nach Ablauf des Berichtszeitraumes zu erstatten.
 
