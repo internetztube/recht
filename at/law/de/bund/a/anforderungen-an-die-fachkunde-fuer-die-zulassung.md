@@ -21,18 +21,18 @@ language_status: "official"
 (3) Der Nachweis der erforderlichen Fachkunde auf dem Gebiet der Analytik und Datenaudit berechtigt zur Prüfung aller Branchengruppen gemäß § 3. Der Nachweis der erforderlichen Fachkunde auf dem Gebiet der Verfahrenstechnik muss in mindestens einer der Branchengruppen gemäß § 3 erbracht werden und berechtigt zur Prüfung der Anlagen der Branchengruppe, für die der Nachweis erbracht wurde.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40063660","since":"2005-04-16","amended_by":"BGBl. II Nr. 101/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40122247","since":"2010-10-12","amended_by":"BGBl. II Nr. 325/2010"} -->
 
 **Einzelprüfer**
 § 2. (1) Abweichend von § 1 sind Einzelprüfer berechtigt, Anlagen zu prüfen,
-- 1. deren Zuteilung 25.000 t CO tief 2 pro Jahr nicht übersteigt,
-- 2. die nicht als Verbrennungsanlage oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, gelten,
+- 1. deren Zuteilung 25 000 t CO2 bzw. CO2-Äquivalente pro Jahr nicht übersteigt,
+- 2. die nicht als Verbrennungsanlage oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der jeweils geltenden Fassung, gelten,
 - 3. die ausschließlich eine der Tätigkeiten nach Anhang 1 Z 1, 6, 7, 8, 9 oder 10 EZG durchführen.
 (2) § 1 Abs. 3 zweiter Satz gilt sinngemäß auch für Einzelprüfer.
-(3) Auf begründeten Antrag eines Anlageninhabers kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einzelfall genehmigen, dass eine Anlage, deren Zuteilung 50.000 t CO tief 2 pro Jahr nicht übersteigt und die die Voraussetzungen gemäß Abs. 1 Z 2 und 3 erfüllt, von einem Einzelprüfer geprüft werden kann, wenn dadurch keine geringere Prüfungsgenauigkeit zu befürchten ist und eine Prüfung durch eine unabhängige Prüfeinrichtung wirtschaftlich nicht zumutbar ist.
+(3) Auf begründeten Antrag eines Anlageninhabers kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einzelfall genehmigen, dass eine Anlage, deren Zuteilung 50 000 t CO2 bzw. CO2-Äquivalente pro Jahr nicht übersteigt und die die Voraussetzungen gemäß Abs. 1 Z 2 und 3 erfüllt, von einem Einzelprüfer geprüft werden kann, wenn dadurch keine geringere Prüfungsgenauigkeit zu befürchten ist und eine Prüfung durch eine unabhängige Prüfeinrichtung wirtschaftlich nicht zumutbar ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40058172","since":"2004-11-10"} -->
+<!-- {"label":"§ 3","id":"NOR40122248","since":"2010-10-12","amended_by":"BGBl. II Nr. 325/2010"} -->
 
 **Branchengruppen**
 § 3. Es gibt folgende Branchengruppen:
@@ -40,27 +40,25 @@ language_status: "official"
 - 2. Branchengruppe 2: Mineralölraffinerien (Anhang 1 Z 2 EZG);
 - 3. Branchengruppe 3: Eisenmetallerzeugung und -verarbeitung: Röst- und Sinteranlagen, Eisen und Stahlproduktion inkl. Kokereien (Anhang 1 Z 3 bis 5 EZG);
 - 4. Branchengruppe 4: Mineralverarbeitende Industrie: Herstellung von Zementklinker, Kalk, Glas, sowie von keramischen Erzeugnissen (Anhang 1 Z 6 bis 8 EZG);
-- 5. Branchengruppe 5: Herstellung von Zellstoff, Papier, Pappe oder Karton (Anhang 1 Z 9 und 10 EZG).
+- 5. Branchengruppe 5: Herstellung von Zellstoff, Papier, Pappe oder Karton (Anhang 1 Z 9 und 10 EZG);
+- 6. Branchengruppe 6: Herstellung von Salpetersäure, Glyoxal, Glyoxylsäure oder Adipinsäure in Bezug auf N2O-Emissionen (§ 2 Abs. 2 EZG).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40058173","since":"2004-11-10"} -->
+<!-- {"label":"§ 4","id":"NOR40122249","since":"2010-10-12","amended_by":"BGBl. II Nr. 325/2010"} -->
 
 **Allgemeine Kenntnisse**
-§ 4. Zum Nachweis der Fachkunde sind von allen leitenden Prüfern, Experten für Fachbereiche und Einzelprüfer folgende Kenntnisse nachzuweisen:
+§ 4. Zum Nachweis der Fachkunde sind von allen leitenden Prüfern, Experten für Fachbereiche und Einzelprüfern folgende Kenntnisse nachzuweisen:
 - 1. Deutsch- und Englischkenntnisse in Wort und Schrift sowie Kenntnisse der elektronischen Datenverarbeitung;
 - 2. Grundzüge der Auditierung von Daten, Informationen und Kontrollsystemen;
 - 3. Rechtliche und normative Grundlagen
   - a) Emissionszertifikategesetz, BGBl. I Nr. 46/2004 in der jeweils geltenden Fassung, und Verordnungen zum EZG,
-  - b) Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates, ABl. Nr. L 275 vom 25.Oktober 2003 S. 32,
-  - c) Entscheidung der Kommission 2004/156/EG zur Festlegung von Leitlinien für Überwachung und Berichterstattung betreffend Treibhausgasemissionen gemäß der Richtlinie 2003/87/EG, ABl. Nr. L 59 vom 26. Februar 2004, S. 1, Anhang I,
-  - d) für ein standardisiertes und sicheres System von Registern gemäß Artikel 19 (3) der Richtlinie 2003/87/EG und Artikel 6
-(1) der Entscheidung 280/2004/EG relevanten Regelungen,
-  - e) Grundzüge der Richtlinie 96/61/EG des Rates über die integrierte Vermeidung und Verminderung von Umweltverschmutzung, ABl. Nr. L 257 vom 10. Oktober 1996
-S. 26ff und Entscheidung der Kommission 2000/479/EG über den Aufbau eines europäischen Schadstoffemissionsregisters
-(EPER),
-  - f) Grundzüge der IPCC 1996 Revised Guidelines for National GHG Inventories und IPCC Good Practice Guidance and Uncertainty Management in National GHG Inventories, UNFCCC reporting guidelines,
-  - g) Grundzüge der Verordnung 761/2001/EG über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS), ABl. Nr. L 114 vom 24. April 2001 S. 1;
-- 4. CO tief 2-Emissionsbestimmung
+  - b) Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG, ABl. Nr. L 275 vom 25. Oktober 2003 S. 32, in der Fassung der Richtlinie 2009/29/EG, ABl. Nr. L 140 vom 5. Juni 2009 S. 63,
+  - c) Entscheidung 2007/589/EG zur Festlegung von Leitlinien für Überwachung und Berichterstattung betreffend Treibhausgasemissionen gemäß der Richtlinie 2003/87/EG, ABl. Nr. L 229 vom 31. August 2007 S. 1, zuletzt geändert durch Entscheidung 2010/345/EU vom 8. Juni 2010 zur Änderung der Entscheidung 2007/589/EG zur Einbeziehung von Überwachungs- und Berichterstattungsleitlinien für Treibhausgasemissionen aus der Abscheidung, dem Transport und der geologischen Speicherung von Kohlendioxid, ABl. Nr. L 155 vom 22. Juni 2010 S. 34,
+  - d) Verordnung (EG) Nr. 2216/2004 über ein standardisiertes und sicheres Registrierungssystem gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates sowie der Entscheidung 280/2004/EG des Europäischen Parlaments und des Rates, ABl. Nr. L 386 vom 29. Dezember 2004 S. 1, in der Fassung der Verordnung (EG) 916/2007, ABl. Nr. L 200 vom 1. August 2007 S. 5, sowie die Verordnung Nr. 994/2008 über ein standardisiertes und sicheres Registrierungssystem gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates sowie der Entscheidung 280/2004/EG des Europäischen Parlaments und des Rates, ABl. Nr. L 271 vom 11. Oktober 2008 S. 3,
+  - e) Grundzüge der Richtlinie 2008/1/EG über die integrierte Vermeidung und Verminderung von Umweltverschmutzung, ABl. Nr. L 24 vom 29. Jänner 2008 S. 8, und der Verordnung 166/2006/EG über die Schaffung eines Europäischen Schadstofffreisetzungs- und -verbringungsregisters und zur Änderung der Richtlinien 91/689/EWG und 96/61/EG des Rates, ABl. Nr. L 33 vom 04. Februar 2006 S. 1,
+  - f) Grundzüge der IPCC 1996 und 2006 Revised Guidelines for National GHG Inventories und IPCC Good Practice Guidance and Uncertainty Management in National GHG Inventories, UNFCCC reporting guidelines,
+  - g) Grundzüge der Verordnung (EG) 1221/2009 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG, ABl. Nr. L 342 vom 22. Dezember 2009 S. 1;
+- 4. Emissionsbestimmung von Treibhausgasen
   - a) Grundlagen der Überwachung von Emissionen,
   - b) Bestimmung mittels kontinuierlicher Messungen,
   - c) Bestimmung mittels Berechnungen.
@@ -80,20 +78,20 @@ S. 26ff und Entscheidung der Kommission 2000/479/EG über den Aufbau eines europ
 (2) Als Nachweis der Fachkunde für Analytik gilt jedenfalls die Zulassung als Ziviltechniker für dieses Fachgebiet gemäß dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994 in der jeweils geltenden Fassung, eine Akkreditierung für dieses Fachgebiet gemäß dem Akkreditierungsgesetz, BGBl. Nr. 468/1992 in der jeweils geltenden Fassung, oder eine entsprechende ausländische Zulassung oder Akkreditierung. Als Nachweis der Fachkunde hinsichtlich Abs. 1 Z 3 und 4 gilt jedenfalls die Zulassung als leitender Umweltgutachter oder Einzelgutachter gemäß dem Umweltmanagementgesetz, BGBl. I Nr. 96/2001, in der jeweils geltenden Fassung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40058175","since":"2004-11-10"} -->
+<!-- {"label":"§ 6","id":"NOR40122250","since":"2010-10-12","amended_by":"BGBl. II Nr. 325/2010"} -->
 
 **Erforderliche Fachkunde für Verfahrenstechnik**
 § 6. (1) Zum Nachweis der Fachkunde für den Bereich Verfahrenstechnik sind Kenntnisse auf folgenden Gebieten nachzuweisen:
-- 1. Entscheidung der Kommission 2004/156/EG, je nach angestrebter Branchengruppe relevante Anhänge;
+- 1. Entscheidung der Kommission 2007/589/EG, zuletzt geändert durch Entscheidung 2010/345/EU, je nach angestrebter Branchengruppe relevante Anhänge;
 - 2. Verfahrenstechnik
   - a) branchenübergreifende Kenntnisse: Allgemeine Verfahrenstechnik, einschlägige industriell eingesetzte Mess- und Dosiereinrichtungen für feste, flüssige und gasförmige Stoffe, Prozessleitsysteme, industrielle Datenerfassung, Feuerungsanlagen, Energienetze,
-  - b) branchenspezifische Kenntnisse zu den Branchengruppen gemäß § 3, spezifische Kenntnisse der Verfahrenstechnik der jeweiligen Herstellungsprozesse in einem Umfang, der ausreicht, um zu erkennen, ob alle Quellen vollständig erfasst und die Berechnungsgrundlagen plausibel sind, insbesondere Kenntnis der einschlägigen BVT-Referenzdokumente, die im Rahmen des Informationsaustausches nach Artikel 16 Abs. 2 der Richtlinie 96/61/EG erstellt wurden;
+  - b) branchenspezifische Kenntnisse zu den Branchengruppen gemäß § 3, spezifische Kenntnisse der Verfahrenstechnik der jeweiligen Herstellungsprozesse in einem Umfang, der ausreicht, um zu erkennen, ob alle Quellen vollständig erfasst und die Berechnungsgrundlagen plausibel sind, insbesondere Kenntnis der einschlägigen BVT-Referenzdokumente, die im Rahmen des Informationsaustausches nach Artikel 17 Abs. 2 der Richtlinie 2008/1/EG erstellt wurden;
 - 3. geeignetes abgeschlossenes Universitäts- bzw. Fachhochschulstudium gemäß § 10;
 - 4. geeignete berufliche Kenntnisse und Erfahrungen. Als solche gelten jedenfalls Kenntnisse und Erfahrungen, die im Rahmen einer mindestens vierjährigen Tätigkeit
-  - a) als Planer oder Gutachter in einem Ingenieurbüro oder technischen Büro für Verfahrenstechnik, das in Bereichen gemäß Anhang 1 EZG tätig ist oder
+  - a) als Planer oder Gutachter in einem Ingenieurbüro oder technischen Büro für Verfahrenstechnik, das in Bereichen gemäß Anhang 1 EZG bzw. gemäß § 2 Abs. 2 EZG tätig ist oder
   - b) im Rahmen einer wissenschaftlichen Forschungs- und Lehrtätigkeit im Bereich Verfahrenstechnik, oder
   - c) in einer Fachstelle der Bundes-, Landes- oder Bezirksverwaltungsbehörden, die dem Bereich Verfahrenstechnik zuzuordnen ist, oder
-  - d) in einem Industriebetrieb, der eine Tätigkeit gemäß Anhang 1 EZG ausübt, in einer Funktion im Bereich Energietechnik, Forschung und Entwicklung, Prozessoptimierung, etc.
+  - d) in einem Industriebetrieb, der eine Tätigkeit gemäß Anhang 1 EZG bzw. gemäß § 2 Abs. 2 EZG ausübt, in einer Funktion im Bereich Energietechnik, Forschung und Entwicklung, Prozessoptimierung, etc.
 erworben wurden.
 (2) Als Nachweis der Fachkunde hinsichtlich Abs. 1 Z 2 lit. a, Z 3 und 4 gilt jedenfalls die Zulassung als Ziviltechniker für dieses Fachgebiet gemäß dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994 in der jeweils geltenden Fassung, eine Akkreditierung für dieses Fachgebiet gemäß dem Akkreditierungsgesetz, BGBl. Nr. 468/1992 in der jeweils geltenden Fassung, oder eine entsprechende ausländische Zulassung oder Akkreditierung. Als Nachweis der Fachkunde hinsichtlich Abs. 1 Z 3 und 4 gilt jedenfalls die Zulassung als leitender Umweltgutachter oder Einzelgutachter gemäß dem Umweltmanagementgesetz, BGBl. I Nr. 96/2001, in der jeweils geltenden Fassung.
 
@@ -104,15 +102,15 @@ erworben wurden.
 § 7. Zum Nachweis der Fachkunde für den Bereich Datenaudit ist die Berechtigung zur Ausübung der Tätigkeit eines Steuerberaters, Buchprüfers oder Wirtschaftsprüfers gemäß dem Wirtschaftstreuhandberufegesetz, BGBl. I Nr. 58/1999 in der jeweils geltenden Fassung, oder eine vergleichbare ausländische Berechtigung geeignet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40058177","since":"2004-11-10"} -->
+<!-- {"label":"§ 8","id":"NOR40122251","since":"2010-10-12","amended_by":"BGBl. II Nr. 325/2010"} -->
 
 **Erforderliche Fachkunde für leitende Prüfer**
 § 8. (1) Zum Nachweis der Fachkunde als leitender Prüfer sind Kenntnisse auf folgenden Gebieten nachzuweisen:
 - 1. Qualitätskontrolle und Qualitätssicherung;
 - 2. rechtliche und normative Grundlagen
-  - a) Entscheidung der Kommission 2004/156/EG in ihrer Gesamtheit,
+  - a) Entscheidung der Kommission 2007/589/EG, zuletzt geändert durch Entscheidung 2010/345/EU, in ihrer Gesamtheit,
   - b) relevante ISO-Normen,
-  - c) Verordnung 761/2001/EG über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS), ABl. Nr. L 114 vom 24. April 2001 S.1;
+  - c) Verordnung (EG) 1221/2009 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG, ABl. Nr. L 342 vom 22. Dezember 2009 S. 1;
 - 3. Auditerfahrung für Managementsysteme;
 - 4. geeignetes abgeschlossenes Universitäts- bzw. Fachhochschulstudium gemäß § 10;
 - 5. geeignete berufliche Kenntnisse und Erfahrungen
@@ -123,15 +121,15 @@ erworben wurden.
 (2) Als Nachweis der Fachkunde gemäß Abs. 1 Z 1 und 3 gilt jedenfalls die Zulassung als leitender Umweltgutachter oder Einzelgutachter gemäß dem Umweltmanagementgesetz, BGBl. I Nr. 96/2001, in der jeweils geltenden Fassung, oder eine vierjährige Tätigkeit als Auditor für Managementsysteme. Als Nachweis der Fachkunde gemäß Abs. 1 Z 4 und 5 gilt jedenfalls die Zulassung als leitender Umweltgutachter oder Einzelgutachter gemäß dem Umweltmanagementgesetz, BGBl. I Nr. 96/2001, in der jeweils geltenden Fassung. Als Nachweis der Fachkunde gemäß Abs. 1 Z 4 und 5 gilt jedenfalls die Zulassung als Ziviltechniker für eines dieser Fachgebiete gemäß dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994 in der jeweils geltenden Fassung, oder eine entsprechende ausländische Zulassung. Als Nachweis der Fachkunde gemäß Abs. 1 Z 1, 4 und 5 gilt jedenfalls eine Akkreditierung für eines dieser Fachgebiete gemäß dem Akkreditierungsgesetz, BGBl. Nr. 468/1992 in der jeweils geltenden Fassung, oder eine entsprechende ausländische Akkreditierung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40058178","since":"2004-11-10"} -->
+<!-- {"label":"§ 9","id":"NOR40122253","since":"2010-10-12","amended_by":"BGBl. II Nr. 325/2010"} -->
 
 **Erforderliche Fachkunde für Einzelprüfer**
 § 9. (1) Zum Nachweis der Fachkunde als Einzelprüfer sind Kenntnisse auf folgenden Gebieten nachzuweisen:
 - 1. Qualitätskontrolle und Qualitätssicherung;
 - 2. rechtliche und normative Grundlagen
-  - a) Entscheidung der Kommission 2004/156/EG in ihrer Gesamtheit,
+  - a) Entscheidung der Kommission 2007/589/EG, zuletzt geändert durch Entscheidung 2010/345/EU, in ihrer Gesamtheit,
   - b) relevante ISO-Normen
-  - c) Verordnung 761/2001/EG über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS), ABl. Nr. L 114 vom 24. April 2001 S.1;
+  - c) Verordnung (EG) 1221/2009 über die freiwillige Beteiligung von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG, ABl. Nr. L 342 vom 22. Dezember 2009 S. 1;
 - 3. spezielle Kenntnisse für Einzelprüfer
   - a) Analytik gemäß § 5 Abs. 1 Z 2,
   - b) Verfahrenstechnik gemäß § 6 Abs. 1 Z 2,
@@ -146,14 +144,14 @@ erworben wurden.
 (3) Die Zulassung als Einzelprüfer gilt gleichzeitig als Zulassung als leitender Prüfer sowie als Experte für Analytik, wenn geeignete berufliche Kenntnisse und Erfahrungen gemäß § 5 Abs. 1 Z 4 nachgewiesen werden, als Experte für Verfahrenstechnik, wenn geeignete berufliche Kenntnisse und Erfahrungen gemäß § 6 Abs. 1 Z 4 nachgewiesen werden, oder als Experte für Datenaudit, wenn geeignete berufliche Kenntnisse und Erfahrungen gemäß § 7 nachgewiesen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40058179","since":"2004-11-10"} -->
+<!-- {"label":"§ 10","id":"NOR40122252","since":"2010-10-12","amended_by":"BGBl. II Nr. 325/2010"} -->
 
 **Geeignetes Universitäts- bzw. Fachhochschulstudium**
 § 10. (1) Als geeignetes abgeschlossenes Universitätsstudium gilt eines der folgenden Studien oder eine im Ausland erworbene gleichwertige Universitätsausbildung:
-- 1. Ingenieurwissenschaftliches Studium gemäß § 54 Abs. 1 Universitätsgesetz 2002, BGBl. I Nr. 120, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/2004, oder
-- 2. Naturwissenschaftliches Studium gemäß § 54 Abs. 1 Universitätsgesetz 2002, BGBl. I Nr. 120, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/2004, oder
-- 3. Individuelles Studium gemäß § 55 Universitätsgesetz, BGBl. I Nr. 120, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 96/2004, als Verbindung von Fachgebieten im Rahmen der in Z 1 und 2 angeführten Studien.
-(2) Als geeignetes abgeschlossenes Fachhochschulstudium gilt ein vom Fachhochschulrat gemäß § 6 Abs. 2 Z 1 des Fachhochschul-Studiengesetzes, BGBl. Nr. 340/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 110/2003, akkreditierter Ingenieurwissenschaftlicher oder Naturwissenschaftlicher Fachhochschul-Studiengang oder eine im Ausland erworbene gleichwertige Ausbildung.
+- 1. Ingenieurwissenschaftliches Studium gemäß § 54 Abs. 1 Universitätsgesetz 2002, BGBl. I Nr. 120, in der jeweils geltenden Fassung, oder
+- 2. Naturwissenschaftliches Studium gemäß § 54 Abs. 1 Universitätsgesetz 2002, BGBl. I Nr. 120, in der jeweils geltenden Fassung, oder
+- 3. Individuelles Studium gemäß § 55 Universitätsgesetz 2002, BGBl. I Nr. 120, in der jeweils geltenden Fassung, als Verbindung von Fachgebieten im Rahmen der in Z 1 und 2 angeführten Studien.
+(2) Als geeignetes abgeschlossenes Fachhochschulstudium gilt ein vom Fachhochschulrat gemäß § 6 Abs. 2 Z 1 des Fachhochschul-Studiengesetzes, BGBl. Nr. 340/1993, in der jeweils geltenden Fassung, akkreditierter Ingenieurwissenschaftlicher oder Naturwissenschaftlicher Fachhochschul-Studiengang oder eine im Ausland erworbene gleichwertige Ausbildung.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40058180","since":"2004-11-10"} -->
