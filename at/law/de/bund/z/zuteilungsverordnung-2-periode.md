@@ -13,10 +13,10 @@ language_status: "official"
 # Zuteilungsverordnung 2. Periode
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40091394","since":"2007-10-13"} -->
+<!-- {"label":"§ 1","id":"NOR40122239","since":"2010-10-12","amended_by":"BGBl. II Nr. 326/2010"} -->
 
 **Gesamtzahl der Emissionszertifikate**
-§ 1. Die Gesamtzahl der Emissionszertifikate für die Periode 2008 bis 2012 beträgt 153 649 530. Das entspricht den erwarteten Emissionen der betroffenen Anlagen (Business as usual) abzüglich eines Klimaschutzbeitrags von durchschnittlich 7 429 270 Tonnen Kohlenstoffdioxid pro Jahr. Die gemäß § 13 Abs. 5 zweiter Satz EZG aus der Gesamtmenge der Emissionszertifikate aufgebrachte fixe Reserve für neue Marktteilnehmer beträgt 1 536 500 Emissionszertifikate. 2 000 000 Emissionszertifikate sind gemäß § 14 Abs. 2 EZG zu versteigern. Es werden somit für die Periode 2008 bis 2012 insgesamt 150 113 030 Emissionszertifikate kostenlos an bestehende Anlagen gemäß § 13 Abs. 1 zweiter Satz EZG zugeteilt.
+§ 1. Die Gesamtzahl der Emissionszertifikate für die Periode 2008 bis 2012 beträgt 154 369 470. Das entspricht den erwarteten Emissionen der betroffenen Anlagen (Business as usual) abzüglich eines Klimaschutzbeitrags von durchschnittlich 7 482 455 Tonnen Kohlenstoffdioxid-Äquivalent pro Jahr. Die gemäß § 13 Abs. 5 zweiter Satz EZG aus der Gesamtmenge der Emissionszertifikate aufgebrachte fixe Reserve für neue Marktteilnehmer beträgt 1 536 500 Emissionszertifikate. 2 000 000 Emissionszertifikate sind gemäß § 14 Abs. 2 EZG zu versteigern. Es werden somit für die Periode 2008 bis 2012 insgesamt 150 832 970 Emissionszertifikate kostenlos an bestehende Anlagen gemäß § 13 Abs. 1 zweiter Satz EZG zugeteilt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40091395","since":"2007-10-13"} -->
@@ -76,6 +76,18 @@ Die Faktoren der Formel werden folgendermaßen definiert:
 - 3. Der Erfüllungsfaktor der Anlage (EF Anlage) dient dazu, die Zahl der auf Anlagenebene kostenlos zugeteilten Emissionszertifikate mit den der Branche kostenlos zugeteilten Emissionszertifikaten in Übereinstimmung zu bringen. Der Erfüllungsfaktor der Anlage wird nach folgender Formel berechnet:
 EF Anlage = Gratiszuteilung Branche / ∑Anlagen Allokationsbasis Anlagen * PF Anlagen
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40122241","since":"2010-10-12","amended_by":"BGBl. II Nr. 326/2010"} -->
+
+**Zuteilung für Anlagen zur Herstellung von Salpetersäure**
+§ 4a. Abweichend von § 4 wird für Anlagen zur Herstellung von Salpetersäure, die gemäß § 2 Abs. 3 Z 2 EZG in den Zuteilungsplan und in diese Verordnung einbezogen werden, eine kostenfreie Zuteilung nach der folgenden Formel vorgenommen:
+Gratiszuteilung Anlage = HNO3-Produktion Anlage * Referenzwert * GWP N2O * EF opt-in Anlagen
+Die Faktoren der Formel werden folgendermaßen definiert:
+- 1. Als HNO3-Produktion der Anlage gilt die durchschnittlich produzierte Menge an reiner Salpetersäure (HNO3) im Basiszeitraum 2002 bis 2005 in Tonnen.
+- 2. Als Referenzwert wird für die Jahre 2010 und 2011 ein Wert von 1,5 kg N2O pro Tonne reiner Salpetersäure und für 2012 ein Wert von 1,3 kg N2O pro Tonne reiner Salpetersäure herangezogen.
+- 3. GWP N2O bezeichnet das Globale Erwärmungspotenzial von Distickstoffoxid (N2O) im Verhältnis zu Kohlenstoffdioxid (CO2), welches 310 t CO2-Äquivalent pro Tonne N2O beträgt.
+- 4. Der Erfüllungsfaktor EF opt-in Anlagen beträgt 0,977.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40091398","since":"2007-10-13"} -->
 
@@ -84,17 +96,20 @@ EF Anlage = Gratiszuteilung Branche / ∑Anlagen Allokationsbasis Anlagen * PF A
 (3) Anlagen oder Anlagenerweiterungen, bei denen gemäß § 13 Abs. 1 vierter Satz EZG hinsichtlich des Abschlusses des Genehmigungsverfahrens sowie des Zeitpunkts der Inbetriebnahme maßgebliche Unsicherheiten bestehen, sind als neue Marktteilnehmer im Sinne des § 3 Z 5 EZG nach Vorliegen der anlagenrechtlichen Genehmigung auf Antrag des Inhabers aus der Reserve gemäß § 6 zu behandeln.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40091399","since":"2007-10-13"} -->
+<!-- {"label":"§ 6","id":"NOR40122240","since":"2010-10-12","amended_by":"BGBl. II Nr. 326/2010"} -->
 
 **Zuteilung aus der Reserve**
 § 6. (1) Die Berechnung der Menge der Emissionszertifikate, die für neue Marktteilnehmer gemäß § 3 Z 5 EZG jährlich ab dem Jahr der Inbetriebnahme der Anlage kostenlos zugeteilt werden, hat nach den Vorgaben des § 13 Abs. 1 letzter Satz EZG zu erfolgen. Es ist dabei folgende Formel anzuwenden:
-Gratiszuteilung tief Anlage = Allokationsbasis tief Anlage * PF tief Anlage * EF tief Neue Marktteilnehmer
+Gratiszuteilung Anlage = Allokationsbasis Anlage * PF Anlage * EF Neue Marktteilnehmer
 Die Faktoren der Formel werden folgendermaßen definiert:
 - 1. Die Allokationsbasis der Anlage ist unter sinngemäßer Anwendung von § 13 Abs. 1 letzter Satz EZG festzulegen. Dabei sind gegebenenfalls Auswirkungen auf bestehende Anlagenteile bzw. Anlagen desselben Inhabers, sofern diese mit der Neuanlage bzw. Anlagenerweiterung in technischem oder wirtschaftlichem Verbund stehen, zu berücksichtigen. Es sind für die Branchen jeweils charakteristische Inbetriebsetzungsphasen („Hochfahrkurven“) zu berücksichtigen. Für den weiteren Betriebsverlauf sind im Sinne einer möglichst realistischen Einschätzung der Anlage hinsichtlich der Kapazitätsauslastung, welcher die genehmigte Kapazität zugrunde liegt, folgende Faktoren heranzuziehen:
   - a) die durchschnittliche Kapazitätsauslastung im Branchendurchschnitt anhand der für die Jahre 2002 bis 2005 gemäß § 12a EZG gemeldeten Daten oder anderer veröffentlichter statistischer Daten, und
   - b) die zu erwartende Kapazitätsauslastung der Anlage, welche mit nachvollziehbaren Annahmen zu unterlegen ist.
-- 2. Zur Festlegung des Potentialfaktors der Anlage (PF tief Anlage) sind § 4 Z 2 und Anhang 2 und 3 sinngemäß anzuwenden.
-- 3. Der Erfüllungsfaktor für neue Marktteilnehmer (EF tief Neue Marktteilnehmer) berücksichtigt im Sinne der Wettbewerbsneutralität im Vergleich zu bestehenden Anlagen den Versteigerungsanteil und den Reservefaktor im Sinne von § 2 Abs. 1 und wird daher mit 0,977 festgelegt.
+- 2. Zur Festlegung des Potentialfaktors der Anlage (PF Anlage) sind § 4 Z 2 und Anhang 2 und 3 sinngemäß anzuwenden.
+- 3. Der Erfüllungsfaktor für neue Marktteilnehmer (EF Neue Marktteilnehmer) berücksichtigt im Sinne der Wettbewerbsneutralität im Vergleich zu bestehenden Anlagen den Versteigerungsanteil und den Reservefaktor im Sinne von § 2 Abs. 1 und wird daher mit 0,977 festgelegt.
+(1a) Abweichend von Abs. 1 erfolgt für Anlagen zur Herstellung von Salpetersäure, die als neue Marktteilnehmer gelten, die Berechnung der Menge der Emissionszertifikate nach der folgenden Formel:
+Gratiszuteilung Anlage = HNO3-Produktion Anlage * Referenzwert * GWP N2O * EF neue Marktteilnehmer
+Als Referenzwert wird ein Wert von 0,12 kg N2O pro Tonne reiner Salpetersäure (100% HNO3) herangezogen. Der Faktor HNO3-Produktion Anlage ist unter sinngemäßer Anwendung von Abs. 1 Z 1 festzulegen.
 (2) Nicht vollständige Betriebsjahre sind aliquot zu berücksichtigen, wobei aus der Situation zum Zeitpunkt der Antragstellung der erwartbare Zeitpunkt der Inbetriebnahme einzuschätzen ist.
 (3) Falls die fixe Reserve in der in § 1 angegebenen Höhe, zuzüglich jener Zertifikate, die gemäß § 17 Abs. 3 und 4 EZG der Reserve zuzuführen sind oder in der Reserve verbleiben, nicht ausreicht, um die Zuteilung an neue Marktteilnehmer zu bedecken, so sind nach Maßgabe des § 13 Abs. 5 EZG die erforderlichen Zertifikate aufzubringen und den neuen Marktteilnehmern kostenlos zur Verfügung zu stellen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft veröffentlicht mit Jahresende 2012 Angaben darüber, wie viele Zertifikate gemäß § 13 Abs. 5 dritter bis fünfter Satz EZG während der Periode 2008 bis 2012 aufgebracht wurden und in welchem Ausmaß diese jeweils den einzelnen Sektoren zugeflossen sind.
 (4) Anträge auf Zuteilung aus der Reserve können bis längstens 1. Oktober 2012 gestellt werden. Anträge, die bis dahin beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eingelangt sind, sind bis längstens 20. November 2012 mit Bescheid zu erledigen.
@@ -107,9 +122,9 @@ Die Faktoren der Formel werden folgendermaßen definiert:
 § 7. In der Periode 2008 bis 2012 können zur Erfüllung der Verpflichtungen gemäß § 18 EZG zertifizierte Emissionsreduktionen und Emissionsreduktionseinheiten in Höhe von in Summe bis zu 10% der kostenlos zugeteilten Emissionszertifikaten je Anlage gemäß Anhang 1 bzw. der kostenlos aus der Reserve zugeteilten Emissionszertifikate für neue Marktteilnehmer gemäß § 6 verwendet werden, wobei die Verteilung auf einzelne Jahre der Handelsperiode 2008 bis 2012 durch die Inhaber frei gestaltbar ist.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40091401","since":"2007-10-13"} -->
+<!-- {"label":"Anl. 1","id":"NOR40122242","since":"2010-10-12","amended_by":"BGBl. II Nr. 326/2010"} -->
 
-**Anlage 1**
+**Anhang 1**
 | Codes | Anlagenname | Kostenlose Zuteilung 2008 – 2012 |
 | Sektor Elektrizitätswirtschaft | 37.992.016 |
 | EEW001 | Energie AG OÖ KW Riedersbach | 2.185.700 |
@@ -348,7 +363,9 @@ Die Faktoren der Formel werden folgendermaßen definiert:
 | IMS198 | Magna Steyr Werk 2 Graz | 60.480 |
 | IMS199 | Teich AG Weinburg | 54.340 |
 | IMS200 | Energie-Contracting Steyr | 120.255 |
-________________________________
+| Anlagen gemäß § 4a („Opt-in“) | 719 940 |
+| ICH227 | Borealis Agrolinz Melamine Salpetersäureanlage | 719 940 |
+___________________
 1 Zuteilung nach Antrag aus Reserve gemäß § 6
 
 ## Anl. 2
