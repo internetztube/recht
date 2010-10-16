@@ -963,7 +963,7 @@ zu wählen.
 (9) Auf vermögensrechtliche Ansprüche auf Grund dieses Bundesgesetzes kann vom Anspruchsberechtigten jederzeit verzichtet werden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40104172","since":"2009-02-12","amended_by":"BGBl. I Nr. 5/2009"} -->
+<!-- {"label":"§ 76c","id":"NOR40122110","since":"2010-10-16","amended_by":"BGBl. I Nr. 83/2010"} -->
 
 § 76c. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -990,6 +990,7 @@ zu wählen.
 (23) (Verfassungsbestimmung) (Anm.: Erster und zweiter Satz durch Art. 2 § 2 Abs. 1 Z 6 und Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.) Die §§ 5 Abs. 5 und 75b in der Fassung vor BGBl. I Nr. 106/2005 (ZDG-Novelle 2005) gelten für vor diesem Zeitpunkt mit Bescheid erlassene Waffenverbote weiter.
 (24) § 28 Abs. 4 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2006 tritt mit 1. Februar 2006 in Kraft.
 (25) § 28 Abs. 2 und 4 in der Fassung BGBl. I Nr. 5/2009 tritt mit 1. Jänner 2009 in Kraft.
+(26) Die §§ 3 Abs. 2, 4 Abs. 1 Z 1 bis 3, 4 Abs. 5, 5 Abs. 1, 3 und 5, 6 Abs. 2, 3 und 5, 6b, 7 Abs. 4, 7a, 8 Abs. 1 und 3, 9 Abs. 1, 12, 13 Abs. 1 Z 2 und Abs. 4, 15 Abs. 2 Z 2 bis 4, 16 samt Überschrift, 19a Abs. 2, 20, 22 Abs. 1a, 23 Abs. 4, 23a Abs. 1 und 4a, 23b, 23c Abs. 3, 25 Abs. 1 Z 4, 27 Abs. 3, 28a Abs. 1, 1a und 2, 32 Abs. 2 und 5, 33, 34 Abs. 1 bis 3, 37d Abs. 2, 39 Abs. 1 Z 2 und Abs. 4, 48 Abs. 3, 53, 57a, 58 Abs. 1a, 60 samt Überschrift, 66, 70 und 76b Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2010, treten mit 1. November 2010 in Kraft. Gleichzeitig treten die §§ 4 Abs. 5a, 7 Abs. 3, 12 Abs. 2, 13 Abs. 5, 19b, 37e, 43 Abs. 2 Z 3 und 4, die Überschrift des § 61 sowie § 69 außer Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
