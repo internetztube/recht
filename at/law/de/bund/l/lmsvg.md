@@ -437,14 +437,14 @@ sicherzustellen.
 §37. Um sich einen Überblick über den Stand der Einhaltung der lebensmittelrechtlichen Vorschriften zu verschaffen, insbesondere um bestimmte Fragestellungen abzuklären, können die Bundesministerin für Gesundheit und Frauen oder der Landeshauptmann Monitoringaktionen (Beobachtungen gemäß Art.2 Z8 der Verordnung (EG) Nr.882/2004) anordnen. Bei Probenahme im Rahmen von Monitoringaktionen ist abweichend von §36 Abs.2 nur eine Probe zu entnehmen. Monitoringproben ziehen unmittelbar keine Maßnahmen gemäß §39 sowie keine Beschlagnahme gemäß §41 nach sich. Die Aufsichtsorgane sind unverzüglich von der für die Untersuchung zuständigen Stelle über Ergebnisse, die auf den Verdacht eines Verstoßes gegen die lebensmittelrechtlichen Vorschriften schließen lassen, zu informieren.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40080938","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
+<!-- {"label":"§ 38","id":"NOR40122298","since":"2010-10-20","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **Pflichten der Unternehmer**
 §38. (1) Unternehmer sind verpflichtet,
 - 1. Kontrollvorgänge gemäß den §§35, 53, 54 und 55 zu dulden.
-- 2. die Aufsichtsorgane in Ausübung der Aufgaben im Rahmen dieses Hauptstückes bestmöglich zu unterstützen, ihnen Personen, die mit dem Unternehmen vertraut sind, beizustellen und ihnen den verantwortlichen Beauftragten gemäß §9 VStG im Rahmen der Verpflichtungen gemäß §10 namhaft zu machen,
+- 2. die Aufsichtsorgane in Ausübung der Aufgaben im Rahmen dieses Hauptstückes bestmöglich zu unterstützen und ihnen Personen, die mit dem Unternehmen vertraut sind, beizustellen,
 - 3. die Einsichtnahme der für die Kontrolle und Zwecke der Rückverfolgbarkeit maßgeblichen Unterlagen, insbesondere Geschäftsaufzeichnungen, Lieferscheine und Rechnungen, auf Schrift- und Datenträger zu ermöglichen oder, falls dies nicht möglich ist, diese Unterlagen binnen angemessener Frist nachzureichen, und auf Verlangen Abschriften oder Ausdrucke darüber unentgeltlich anzufertigen,
-- 4. auf Verlangen den Aufsichtsorganen die erforderlichen Auskünfte, insbesondere über Herstellung, Bearbeitung, Herkunft und Abnehmer von Waren sowie über alle Betriebe des Unternehmens einschließlich Transportmittel, zu erteilen oder, falls dies nicht möglich ist, binnen einer vom Aufsichtsorgan zu setzenden Frist nachzureichen,
+- 4. auf Verlangen den Aufsichtsorganen die erforderlichen Auskünfte, insbesondere über Herstellung, Bearbeitung, Herkunft und Abnehmer von Waren sowie über alle Betriebe des Unternehmens einschließlich Transportmittel, zu erteilen und die Umsatzsteueridentifikationsnummer (UID – Nummer), sofern eine solche zugeteilt wurde, bekannt zu geben; falls dies nicht möglich ist, sind die Informationen binnen einer vom Aufsichtsorgan zu setzenden Frist nachzureichen,
 - 5. entsprechend ihrer Verantwortung
   - a) gemäß Art.19 der Verordnung (EG) Nr.178/2002 in Bezug auf Lebensmittel und
   - b) im Sinne des §7 Abs.3 PSG2004 in Bezug auf Gebrauchsgegenstände und kosmetische Mittel
@@ -452,6 +452,7 @@ vorzugehen und
 - 6. im Rahmen der Eigenkontrollen betreffend das Vorliegen von Zoonosen und Zoonosenerregern gemäß Art.4 ff. der Richtlinie 2003/99/EG vom 17.November 2003 zur Überwachung von Zoonosen und Zoonosenerregern und zur Änderung der Entscheidung 90/424/EWG des Rates sowie zur Aufhebung der Richtlinie 92/117/EWG des Rates (ABl. Nr.L325 vom 12.Dezember 2003) die Ergebnisse zu verwahren und die Isolate dem gemäß §75 zuständigen Referenzlabor zu übermitteln.
 (2) Unternehmer haben dafür zu sorgen, dass Pflichten im Sinne von Abs.1 auch während ihrer Abwesenheit erfüllt werden. Den Anordnungen der Aufsichtsorgane ist unverzüglich Folge zu leisten.
 (3) Unternehmer haben im Rahmen von amtlichen Kontrollen auf Verlangen maßgebliche Informationen über die Zusammensetzung und Herstellung der untersuchten Ware der Agentur oder den Untersuchungsanstalten der Länder bekannt zu geben, wenn dies in einem konkreten Anlassfall zum Schutz der Gesundheit oder zur Gewährleistung von sicheren Waren oder zum Schutz vor Täuschung für die Beurteilung einer Probe notwendig ist.
+(4) Der Bundesminister für Gesundheit kann mit Verordnung nähere Vorschriften über die von Unternehmen zu treffenden Maßnahmen gemäß Abs. 1 Z 5 lit. a erlassen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40080939","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
@@ -1019,14 +1020,14 @@ bedarf hiezu einer Bewilligung der Bundesministerin für Gesundheit und Frauen.
 §89. Das Gericht oder die Staatsanwaltschaft haben den jeweils zuständigen Landeshauptmann und die Bundesministerin für Gesundheit und Frauen über den Ausgang der nach diesem Abschnitt anhängigen Strafverfahren zu verständigen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40080949","since":"2006-08-03","amended_by":"BGBl. I Nr. 136/2006"} -->
+<!-- {"label":"§ 90","id":"NOR40122331","since":"2010-10-20","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **2. Abschnitt**
 **Verwaltungsstrafbestimmungen**
 **Tatbestände**
 §90. (1) Wer
 - 1. Lebensmittel, die für den menschlichen Verzehr ungeeignet oder mit irreführenden oder krankheitsbezogenen Angaben versehen sind, oder in irreführender oder krankheitsbezogener Aufmachung,
-- 2. Lebensmittel, die wertgemindert oder verfälscht sind, wenn dieser Umstand nicht deutlich und allgemein verständlich kenntlich gemacht ist oder wenn sie auch mit einer solchen Kenntlichmachung nicht in Verkehr gebracht werden dürfen,
+- 2. Lebensmittel, die wertgemindert oder verfälscht sind, wenn dieser Umstand nicht deutlich und allgemein verständlich kenntlich gemacht ist,
 - 3. Gebrauchsgegenstände, die für den bestimmungsgemäßen Gebrauch ungeeignet oder mit irreführenden oder krankheitsbezogenen Angaben versehen sind, oder in irreführender oder krankheitsbezogener Aufmachung,
 - 4. kosmetische Mittel, deren bestimmungsgemäße Verwendbarkeit nicht gewährleistet ist oder die mit irreführenden Angaben oder verbotenen krankheitsbezogenen Angaben versehen sind, oder in irreführender oder verbotener krankheitsbezogener Aufmachung,
 - 5. Gebrauchsgegenstände, die bei bestimmungsgemäßem Gebrauch geeignet sind, Lebensmittel derart zu beeinflussen, dass diese für den menschlichen Verzehr ungeeignet oder wertgemindert sind,
@@ -1050,7 +1051,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 4. als Vereinigung der Verpflichtung des §45 Abs.2, als Unternehmer der Verpflichtung des §45 Abs.3 oder als Kontrollstelle den Verpflichtungen des §45 Abs.1, 5, 8, 9 und 10 zuwiderhandelt,
 - 5. gegen eine auf Grund von §50 erlassene nähere Vorschrift verstößt,
 - 6. Anordnungen von Maßnahmen gemäß §49 Abs.3 oder 6 nicht Folge leistet,
-- 7. ohne Bewilligung gemäß §73 entgeltlich Untersuchungen durchführt und Gutachten im Sinne dieses Bundesgesetzes erstattet, den Bestimmungen des §73 Abs.3 oder 5 zuwiderhandelt oder die Durchführung der Bestimmung des §73 Abs.4 verweigert,
+- 7. ohne Bewilligung gemäß §73 entgeltlich Untersuchungen durchführt und Gutachten im Sinne dieses Bundesgesetzes erstattet, den Bestimmungen des §73Abs.3, 4 oder 6 zuwiderhandelt oder die Durchführung der Bestimmung des § 73 Abs. 5 verweigert,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20000 Euro, im Wiederholungsfall bis zu 40000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (5) Wer der Bestimmung des §8 Abs.1 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 10000 Euro, im Wiederholungsfall bis zu 20000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (6) Wer
