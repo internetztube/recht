@@ -183,10 +183,11 @@ festzustellen.
 (6) Die Entscheidung der Bezirksverwaltungsbehörde kann durch kein ordentliches Rechtsmittel angefochten werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40072948","since":"2006-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40122436","since":"2010-10-30","amended_by":"BGBl. II Nr. 339/2010"} -->
 
 **In-Kraft-Treten**
-§20. Diese Verordnung tritt mit 1.Jänner 2006 in Kraft. Die Verordnung des Bundesministers für Inneres über die Wahl des Vertrauensmannes der Zivildienstleistenden (Vertrauensmänner-Wahlordnung), BGBl.II Nr.95/2001, tritt mit Ablauf des 31.Dezember 2005 außer Kraft.
+§ 20. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft. Die Verordnung des Bundesministers für Inneres über die Wahl des Vertrauensmannes der Zivildienstleistenden (Vertrauensmänner-Wahlordnung), BGBl. II Nr. 95/2001, tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
+(2) Die §§ 7 Abs. 1, 8 Abs. 2, 11 Abs. 4 sowie die Anlagen 2, 3 4b und 5 in der Fassung der Verordnung BGBl. II Nr. 339/2010 treten mit 1. November 2010 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40072949","since":"2006-01-01"} -->
