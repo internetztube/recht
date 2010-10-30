@@ -836,7 +836,7 @@ Die im § 73 Abs. 1 genannte Bescheinigung wird ersetzt durch:
 (4) Außerhalb der Schonzeit darf die Jagd auf die im Abs. 1 angeführten Tiere im Rahmen der jagdgesetzlichen Vorschriften ausgeübt werden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"LBG40006002","since":"2006-01-18","amended_by":"LGBl. Nr. 2/2006"} -->
+<!-- {"label":"§ 77","id":"LBG40010685","since":"2010-10-30","amended_by":"LGBl. Nr. 58/2010"} -->
 
 **§ 77**
 **Ganzjährig geschontes Wild; Wild, das keine Schonzeit genießt**
@@ -853,7 +853,7 @@ Raubwild
   - g) Wildkatze
 Rotwild
   - h) beidseitige Kronenhirsche der Altersklasse II (§ 76 Abs. 2 Z 1 lit. b)
-  - i) Kronenspießer, Schmalspießer mit einer Stangenlänge von mehr als 1,5-facher Lauscherhöhe (ab 35 cm), Endgabler und mehr als 8-endige Hirsche jeweils der Altersklasse III (§ 76 Abs. 2 Z 1 lit. b)
+  - i) Kronenspießer, Hochgabler, Spießer mit einer Stangenlänge von mehr als 1,5-facher Lauscherhöhe (ab 35 cm) im 2. Lebensjahr (Schmalspießer) sowie alle mehr als 8-endigen Hirsche der Altersklasse III (§ 76 Abs. 2 Z 1 lit. c)
 - 2. Federwild:
   - a) Trappen
   - b) Auerwild
@@ -1321,14 +1321,15 @@ zu bewerten.
 (4) Bei der Bewertung von Wildschäden an Christbaumkulturen und Forstgärten sind solche Schäden nur dann zu ersetzen, wenn erwiesen ist, dass der Besitzer vergeblich solche Vorkehrungen getroffen hat, durch die solche Anpflanzungen bei ordentlicher Wirtschaftsführung geschützt zu werden pflegen (§ 115 Bgld. Jagdgesetz 2004).
 
 ## § 106
-<!-- {"label":"§ 106","id":"LBG40005153","since":"2005-02-01"} -->
+<!-- {"label":"§ 106","id":"LBG40010686","since":"2010-10-30","amended_by":"LGBl. Nr. 58/2010"} -->
 
 **15. Abschnitt**
 **Schlichtungsorgane und Bezirksschiedskommission**
+**§ 106**
 **Reisekosten; Aufwandsentschädigung**
-§106. (1) Die Schlichtungsorgane, die Mitglieder der Bezirksschiedskommissionen sowie die beigezogenen Sachverständigen und Schriftführerinnen und Schriftführer dieser Kommissionen haben Anspruch auf Ersatz der Reisekosten, wie sie den Bediensteten des Landes Burgenland zustehen.
+(1) Die Schlichtungsorgane, die Mitglieder der Bezirksschiedskommissionen sowie die beigezogenen Sachverständigen und Schriftführerinnen und Schriftführer dieser Kommissionen haben Anspruch auf Ersatz der Reisekosten, wie sie den Bediensteten des Landes Burgenland zustehen.
 (2) Dem Schlichtungsorgan steht als Aufwandsentschädigung zu:
-- 1. für Mühewaltung pro Stunde 31 Euro,
+- 1. für Mühewaltung pro Stunde 75 Euro,
 - 2. für Zeitversäumnis pro Stunde 19 Euro.
 (3) Den Mitgliedern der Bezirksschiedskommission sowie den Schriftführerinnen und Schriftführern stehen folgende Aufwandsentschädigungen zu:
 - 1. bei einer Verhandlungsdauer bis zu zwei Stunden 14,5 Euro,
@@ -1336,7 +1337,7 @@ zu bewerten.
 (4) Der oder dem Vorsitzenden (Stellvertreterin oder Stellvertreter) und den beigezogenen Sachverständigen der Bezirksschiedskommission stehen folgende Aufwandsentschädigungen zu:
 bei einer Verhandlungsdauer bis zu zwei Stunden 21,8 Euro,
 bei einer Verhandlungsdauer über zwei Stunden 32,7 Euro.
-(5) Als Amtskosten gemäß §120 Abs.2 Bgld. Jagdgesetz2004 gelten die den Bezirksschiedskommissionen in einem Verfahren über Schadenersatzansprüche erwachsenen Kosten gemäß Abs.1, 3 und 4 sowie allfällige Barauslagen einschließlich der gemäß §120 Abs.3 Bgld. Jagdgesetz2004 vorschussweise ausbezahlten Kosten des Schlichtungsverfahrens.
+(5) Als Amtskosten gemäß § 120 Abs. 2 Bgld. Jagdgesetz 2004 gelten die den Bezirksschiedskommissionen in einem Verfahren über Schadenersatzansprüche erwachsenen Kosten gemäß Abs. 1, 3 und 4 sowie allfällige Barauslagen einschließlich der gemäß § 120 Abs. 3 Bgld. Jagdgesetz 2004 vorschussweise ausbezahlten Kosten des Schlichtungsverfahrens.
 
 ## § 107
 <!-- {"label":"§ 107","id":"LBG40005154","since":"2005-02-01"} -->
