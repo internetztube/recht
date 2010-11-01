@@ -66,23 +66,23 @@ beschäftigt werden, gelten die Bestimmungen der Abschnitte 3 bis 5 für Jugendl
 § 5. Kinder dürfen, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, zu Arbeiten irgendwelcher Art nicht herangezogen werden.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12113235","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+<!-- {"label":"§ 5a","id":"NOR40122532","since":"2010-11-01","amended_by":"BGBl. I Nr. 93/2010"} -->
 
-Beschäftigung von Kindern, die das zwölfte Lebensjahr vollendet haben
-§5a. (1) Kinder, die das zwölfte Lebensjahr vollendet haben, dürfen außerhalb der für den Schulbesuch vorgesehenen Stunden beschäftigt werden
+**Beschäftigung von Kindern, die das 13. Lebensjahr vollendet haben**
+§ 5a. (1) Kinder, die das 13. Lebensjahr vollendet haben, dürfen außerhalb der für den Schulbesuch vorgesehenen Stunden beschäftigt werden
 - 1. mit Arbeiten in Betrieben, in denen ausschließlich Mitglieder der Familie des Betriebsinhabers beschäftigt sind, sofern es sich hiebei um Kinder handelt, die mit dem Betriebsinhaber bis zum dritten Grad verwandt sind oder zu ihm im Verhältnis eines Stief- oder Wahlkindes stehen sowie mit ihm im gemeinsamen Haushalt leben; Kinder, die mit dem Betriebsinhaber im dritten Grad verwandt sind, dürfen nur dann beschäftigt werden, wenn ihr gesetzlicher Vertreter mit der Beschäftigung einverstanden ist,
 - 2. mit Arbeiten in einem Privathaushalt,
 - 3. mit Botengängen, mit Handreichungen auf Sport- und Spielplätzen, mit dem Sammeln von Blumen, Kräutern, Pilzen und Früchten sowie mit den diesen Arbeiten im einzelnen jeweils gleichwertigen Tätigkeiten,
-sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter Z3 angeführten Arbeiten weder in einem Betrieb gewerblicher Art geleistet werden noch ein Dienstverhältnis vorliegt.
-(2) Vereinzelte Arbeiten gelten dann nicht als leichte Arbeiten im Sinne des Abs.1, wenn bei deren Ausführung das dem Kind zumutbare Leistungsausmaß unter Berücksichtigung des durch das Alter und die persönliche Veranlagung bedingten unterschiedlichen Leistungsvermögens überschritten wird; dies wird beispielsweise und im Sinne von Durchschnittswerten der Fall sein, wenn Lasten ohne mechanische Hilfsmittel bewegt oder befördert werden, die mehr als ein Fünftel des Körpergewichtes des Kindes betragen.
-(3) Kinder dürfen mit vereinzelten leichten Arbeiten im Sinne des Abs.1 nur insoweit beschäftigt werden, als sie dadurch
-- 1. weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet, keinen Unfallgefahren und keinen schädlichen Einwirkungen von Hitze, Kälte oder Nässe und im Falle des Abs.1 Z1 außerdem auch keinen schädlichen Einwirkungen von gesundheitsgefährlichen Stoffen oder Strahlen, von Staub, Gasen oder Dämpfen ausgesetzt,
+sofern es sich hiebei um leichte und vereinzelte Arbeiten handelt und die unter Z 3 angeführten Arbeiten weder in einem Betrieb gewerblicher Art geleistet werden noch ein Dienstverhältnis vorliegt.
+(2) Vereinzelte Arbeiten gelten dann nicht als leichte Arbeiten im Sinne des Abs. 1, wenn bei deren Ausführung das dem Kind zumutbare Leistungsausmaß unter Berücksichtigung des durch das Alter und die persönliche Veranlagung bedingten unterschiedlichen Leistungsvermögens überschritten wird; dies wird beispielsweise und im Sinne von Durchschnittswerten der Fall sein, wenn Lasten ohne mechanische Hilfsmittel bewegt oder befördert werden, die mehr als ein Fünftel des Körpergewichtes des Kindes betragen.
+(3) Kinder dürfen mit vereinzelten leichten Arbeiten im Sinne des Abs. 1 nur insoweit beschäftigt werden, als sie dadurch
+- 1. weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet, keinen Unfallgefahren und keinen schädlichen Einwirkungen von Hitze, Kälte oder Nässe und im Falle des Abs. 1 Z 1 außerdem auch keinen schädlichen Einwirkungen von gesundheitsgefährlichen Stoffen oder Strahlen, von Staub, Gasen oder Dämpfen ausgesetzt,
 - 2. im Besuch der Schule und in der Möglichkeit, dem Schulunterricht mit Nutzen zu folgen, nicht behindert und in der Erfüllung ihrer religiösen Pflichten nicht beeinträchtigt werden sowie
 - 3. sowohl an Schultagen wie an schulfreien Tagen nicht mehr als zwei Stunden in Anspruch genommen sind, wobei die Gesamtzahl der dem Schulunterricht und den leichten Arbeiten gewidmeten Stunden keinesfalls mehr als sieben betragen darf; nach Schluß des Unterrichts und bei geteiltem Unterricht nach Schluß jedes Unterrichtsabschnittes ist ohne Anrechnung auf die für den Schulweg aufgewendete Zeit eine Stunde arbeitsfrei zu halten, es sei denn, daß es sich ausschließlich um eine Beschäftigung mit einem Botengang handelt.
-(4) Die Beschäftigung von Kindern mit vereinzelten leichten Arbeiten im Sinne des Abs.1 ist verboten
+(4) Die Beschäftigung von Kindern mit vereinzelten leichten Arbeiten im Sinne des Abs. 1 ist verboten
 - 1. an Sonntagen und gesetzlichen Feiertagen,
 - 2. in der Zeit zwischen 20 Uhr und acht Uhr, wobei auch der Zeitaufwand für den Weg zur und von der Arbeitsstätte nicht in diesen Zeitraum fallen darf.
-(5) Die Beschäftigung eines Kindes mit Arbeiten nach Abs.1 ist nur mit Zustimmung des gesetzlichen Vertreters des Kindes zulässig; dieser darf die Zustimmung nur erteilen, wenn er sich darüber vergewissert hat, daß gegen die Beschäftigung des Kindes weder vom gesundheitlichen noch vom schulischen Standpunkt aus Bedenken bestehen. Die Zustimmung des gesetzlichen Vertreters gilt als erteilt, wenn der das Kind Beschäftigende nach den gegebenen Umständen eindeutig annehmen muß, daß der gesetzliche Vertreter des Kindes über die Beschäftigung unterrichtet wurde und dieser zugestimmt hat.
+(5) Die Beschäftigung eines Kindes mit Arbeiten nach Abs. 1 ist nur mit Zustimmung des gesetzlichen Vertreters des Kindes zulässig; dieser darf die Zustimmung nur erteilen, wenn er sich darüber vergewissert hat, daß gegen die Beschäftigung des Kindes weder vom gesundheitlichen noch vom schulischen Standpunkt aus Bedenken bestehen. Die Zustimmung des gesetzlichen Vertreters gilt als erteilt, wenn der das Kind Beschäftigende nach den gegebenen Umständen eindeutig annehmen muß, daß der gesetzliche Vertreter des Kindes über die Beschäftigung unterrichtet wurde und dieser zugestimmt hat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12113236","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
@@ -401,11 +401,12 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 § 29. Die Aufgaben und Befugnisse, die nach diesem Bundesgesetz den Arbeitsinspektoraten zukommen, haben in Betrieben, die vom Wirkungsbereich der Arbeitsinspektion nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27, ausgenommen sind, die zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden auszuüben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40044566","since":"2003-08-27","amended_by":"BGBl. I Nr. 79/2003"} -->
+<!-- {"label":"§ 30","id":"NOR40122538","since":"2010-11-01","amended_by":"BGBl. I Nr. 93/2010"} -->
 
 **Strafbestimmungen**
-§30. (1) Wer den Bestimmungen des Abschnittes 2 dieses Bundesgesetzes zuwiderhandelt, ist, sofern die Tat nicht nach anderen Gesetzen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72Euro bis 1 090 Euro, im Wiederholungsfall von 218Euro bis 2 180Euro zu bestrafen.
-(2) Ebenso sind Dienstgeber und deren Bevollmächtigte zu bestrafen, die den Bestimmungen der Abschnitte 3 und 4 dieses Bundesgesetzes mit Ausnahme des §27 Abs.1 oder einer auf Grund einer Bestimmung dieser Abschnitte erlassenen Verordnung zuwiderhandeln.
+§ 30. (1) Wer den Bestimmungen des Abschnittes 2 dieses Bundesgesetzes zuwiderhandelt, ist, sofern die Tat nicht nach anderen Gesetzen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 090 Euro, im Wiederholungsfall von 218 Euro bis 2 180 Euro zu bestrafen.
+(2) Ebenso sind Dienstgeber und deren Bevollmächtigte zu bestrafen, die den Bestimmungen der Abschnitte 3 und 4 dieses Bundesgesetzes mit Ausnahme des § 27 Abs. 1 oder einer auf Grund einer Bestimmung dieser Abschnitte erlassenen Verordnung zuwiderhandeln.
+(3) Wurden Verwaltungsübertretungen nach den Abs. 1 bis 2 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40022530","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
