@@ -53,20 +53,20 @@ language_status: "official"
 § 6. Ist sowohl die Funktion der Vertrauensperson als auch die des (der) Stellvertreter(s) erloschen (§ 37d Abs. 4 ZDG) oder hat eine Abberufung nach § 18 stattgefunden, so ist eine Neuwahl durchzuführen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40072935","since":"2006-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40122433","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
 
 **Wahltag, Stichtag und Wahlort**
-§7. (1) Der Tag der Wahl ist von dem Rechtsträger der Einrichtung so zu bestimmen, dass er auf einen Werktag fällt und die Wahl jeweils spätestens fünf Wochen nach den von der Zivildienstserviceagentur festgelegten allgemeinen Zuweisungsterminen (§37d Abs.2 ZDG), in den Fällen des §6 spätestens fünf Wochen nach Einlangen der Mitteilung über das die Neuwahl erfordernde Ereignis beim Rechtsträger der Einrichtung, stattfinden kann.
+§ 7. (1) Der Tag der Wahl ist von dem Rechtsträger der Einrichtung so zu bestimmen, dass er auf einen Werktag fällt und die Wahl jeweils spätestens innerhalb von fünf Wochen ab dem Zeitpunkt stattfinden kann, ab dem die einer Einrichtung erstmals zugewiesenen Zivildienstpflichtigen ihren Dienst angetreten haben. In Einrichtungen, denen vorübergehend keine Zivildienstpflichtigen zugewiesen waren, hat die Wahl spätestens fünf Wochen ab erneuter Zuweisung der entsprechenden Anzahl von Zivildienstpflichtigen zu erfolgen. In den Fällen des § 6 ist die Wahl so anzusetzen, dass sie spätestens fünf Wochen nach Einlangen der Mitteilung über das die Neuwahl erfordernde Ereignis beim Rechtsträger der Einrichtung stattfinden kann.
 (2) Als Stichtag für die Feststellung der Wahlberechtigung gilt jeweils der elfte Tag vor dem Wahltag.
 (3) Wahlberechtigte dürfen vom Stichtag bis zur Beendigung der Wahl nur mit Zustimmung der Zivildienstserviceagentur zu einer anderen Einsatzstelle, zur Einrichtung selbst oder von dieser zu einer Einsatzstelle zugeteilt werden.
 (4) Der Rechtsträger der Einrichtung hat Beginn und Dauer der Stimmabgabe sowie das Wahllokal so zu bestimmen, und an einer für alle Zivildienstleistenden zugänglichen Stelle kundzumachen, dass jeder Wahlberechtigte von seinem Wahlrecht Gebrauch machen kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40072936","since":"2006-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40122434","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
 
 **Wahlkommission und Wählerliste**
-§8. (1) Die Einrichtung (Einsatzstelle) hat sich zur Durchführung der Wahl einer Wahlkommission zu bedienen, die sie spätestens bis zum Stichtag bildet. Erforderlichenfalls können mehrere Wahlkommissionen eingerichtet werden. Der Vorsitzende der Wahlkommission (Wahlleiter) ist der an Lebensjahren älteste Zivildienstleistende der Einrichtung (Einsatzstelle) oder im Falle seiner dauernden Verhinderung der nächstälteste Zivildienstleistende. Weitere Mitglieder der Wahlkommission sind der Leiter bzw. die Leiterin der Einrichtung oder ein(e) namhaft gemachte(r) Stellvertreter(in) sowie ein weiterer Zivildienstleistender der Einrichtung (Einsatzstelle). Für letztgenanntes Mitglied ist der jeweils nächstälteste Zivildienstleistende heranzuziehen, oder bei dauernder Verhinderung ein von ihm namhaft gemachter Zivildienstleistender als Stellvertreter.
-(2) Der Rechtsträger der Einrichtung hat für den jeweiligen Wahlbereich (§2) eine Wählerliste zu erstellen und der Wahlkommission unverzüglich nach dem Stichtag, spätestens jedoch am neunten Tag vor dem Wahltag vorzulegen. Sie ist außerdem im Wahlbereich an einer für alle Zivildienstleistenden zugänglichen Stelle aufzulegen. In der Wählerliste sind alle Zivildienstleistenden, die am Stichtag (§7 Abs.2) wahlberechtigt sind, in alphabetischer Reihenfolge ihrer Familien- und Vornamen unter Beifügung des Geburtsjahres einzutragen.
+§ 8. (1) Die Einrichtung (Einsatzstelle) hat sich zur Durchführung der Wahl einer Wahlkommission zu bedienen, die sie spätestens bis zum Stichtag bildet. Erforderlichenfalls können mehrere Wahlkommissionen eingerichtet werden. Der Vorsitzende der Wahlkommission (Wahlleiter) ist der an Lebensjahren älteste Zivildienstleistende der Einrichtung (Einsatzstelle) oder im Falle seiner dauernden Verhinderung der nächstälteste Zivildienstleistende. Weitere Mitglieder der Wahlkommission sind der Leiter bzw. die Leiterin der Einrichtung oder ein(e) namhaft gemachte(r) Stellvertreter(in) sowie ein weiterer Zivildienstleistender der Einrichtung (Einsatzstelle). Für letztgenanntes Mitglied ist der jeweils nächstälteste Zivildienstleistende heranzuziehen, oder bei dauernder Verhinderung ein von ihm namhaft gemachter Zivildienstleistender als Stellvertreter.
+(2) Der Rechtsträger der Einrichtung hat für den jeweiligen Wahlbereich (§ 2) eine Wählerliste zu erstellen und der Wahlkommission unverzüglich nach dem Stichtag, spätestens jedoch am neunten Tag vor dem Wahltag vorzulegen. Sie ist außerdem im Wahlbereich an einer für alle Zivildienstleistenden zugänglichen Stelle aufzulegen. In der Wählerliste sind alle Zivildienstleistenden, die am Stichtag (§ 7 Abs. 2) wahlberechtigt sind, in alphabetischer Reihenfolge ihrer Familien- oder Nachnamen und Vornamen unter Beifügung des Geburtsjahres einzutragen.
 (3) Der Wahlkommission obliegen
 - 1. der Abschluss und die Bekanntgabe der Wahlvorschläge,
 - 2. die Durchführung der Wahl und
@@ -94,7 +94,7 @@ zu übermitteln oder persönlich auszuhändigen.
 (3) Die Unterlagen nach Abs. 1 sind den Wahlberechtigten so zeitgerecht zu übermitteln oder auszuhändigen, dass ihre Stimmen unter Berücksichtigung des Postweges bis zur Beendigung der Stimmabgabe am Wahltag bei der Wahlkommission einlangen können.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40072939","since":"2006-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40122441","since":"2010-11-01","amended_by":"BGBl. II Nr. 399/2010"} -->
 
 **Wahlvorgang im Wahllokal**
 §11. (1) Der Wahlleiter hat für die Aufrechterhaltung der Ruhe und Ordnung beim Wahlvorgang und für die Einhaltung der Bestimmungen dieser Verordnung zu sorgen.
@@ -212,28 +212,28 @@ festzustellen.
 - 14. Datum und Unterschriften der Mitglieder der Wahlkommission
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40072950","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40122437","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
 
 | Anlage 2 |
 | Wählerliste |
 | WÄHLERLISTE |
-| für die am _______________________ stattfindende Wahl der Vertrauensperson der Zivildienstleistenden und dessen Stellvertreter |
+| für die am______________________stattfindende Wahl der Vertrauensperson der Zivildienstleistenden und dessen Stellvertreter |
 Wahlbereich (Einrichtung bzw. Einsatzstelle):
 Einrichtung:
 Rechtsträger:
-| Nr. | Familien- und Vorname | Geburtsjahr |
+| Nr. | Familien- oder Nachname und Vorname | Geburtsjahr |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40072951","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40122438","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
 
 | Anlage 3 |
 | Abstimmungsverzeichnis |
 | ABSTIMMUNGSVERZEICHNIS |
-| für die am ______________________________ stattfindende Wahl der Vertrauensperson der Zivildienstleistenden und dessen Stellvertreter |
+| für die am ___________________________ stattfindende Wahl der Vertrauensperson der Zivildienstleistenden und dessen Stellvertreter |
 Wahlbereich (Einrichtung bzw. Einsatzstelle):
 Einrichtung:
 Rechtsträger:
-| Laufende Nr. | Familien- und Vorname | Nr. in der Wählerliste |
+| Laufende Nr. | Familien- oder Nachname und Vorname | Nr. in der Wählerliste |
 
 ## Anl. 4a
 <!-- {"label":"Anl. 4a","id":"NOR40072952","since":"2006-01-01"} -->
@@ -245,26 +245,26 @@ Rechtsträger:
 | Ich wähle zur Vertrauensperson |
 
 ## Anl. 4b
-<!-- {"label":"Anl. 4b","id":"NOR40072953","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 4b","id":"NOR40122439","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
 
 | Anlage 4b |
 | Stimmzettel |
 | für die |
 | Wahl zur Vertrauensperson am |
-| Für die gewählte Person im Kreis ein X einsetzen! | Vorname und Familienname des Kandidaten |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
-| /Dokumente/Bundesnormen/NOR40072953/image001.png |
+| Für die gewählte Person im Kreis ein X einsetzen! | Vorname und Familien- oder Nachname des Kandidaten |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
+| /Dokumente/Bundesnormen/NOR40122439/image001.png |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40072954","since":"2006-01-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40122440","since":"2010-11-01","amended_by":"BGBl. II Nr. 339/2010"} -->
 
 | Anlage 5 |
 | Wahlvorschlag |
@@ -273,4 +273,4 @@ Rechtsträger:
 Wahlbereich (Einrichtung bzw. Einsatzstelle):
 Einrichtung:
 Rechtsträger:
-| Familien- und Vorname | Geburtsdatum |
+| Familien- oder Nachname und Vorname | Geburtsdatum |
