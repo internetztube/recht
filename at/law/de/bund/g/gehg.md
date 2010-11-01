@@ -5520,16 +5520,6 @@ Die Aufhebung des §53 tritt mit 1.März 2002 in Kraft. §121 Abs.8 tritt mit Ab
 (2) § 54 Abs. 3 des Gehaltsgesetzes 1956 ist auch auf Abfertigungen anzuwenden, die der Universitäts(Hochschul)assistent nach § 54 Abs. 2 bis 4 des Gehaltsgesetzes 1956 in der vor dem 1. Oktober 1988 geltenden Fassung erhalten hat.
 (3) Einem Universitäts(Hochschul)assistenten, dessen Vorrückung nach § 49 des Gehaltsgesetzes 1956 in der bis zum Ablauf des 30. September 1988 geltenden Fassung gehemmt war und der nach Art. VI Abs. 3 Z 1 oder nach Art. VI Abs. 3 Z 2 in Verbindung mit Art. VI Abs. 4 in das definitive Dienstverhältnis übergeleitet wird, ist die Zeit der Hemmung mit Wirkung von dem dem Tage der Definitivstellung folgenden Monatsersten anzurechnen.
 
-## Art. 12
-<!-- {"label":"Art. 12","id":"NOR40013977","since":"2000-12-30"} -->
-
-**Artikel XII**
-**(Anm.: Zu den §§ 15 bis 20d des Gehaltsgesetzes 1956,**
-BGBl. Nr. 54/1956)
-(1) Nebengebühren, die für Beamte bestimmter Verwendungen oder in bestimmten Verwendungsbereichen vor dem 1. Dezember 1972 eingeführt und bis zum 30. Juni 1988 gezahlt worden sind, gebühren diesen Beamten weiter, sofern sie nicht durch Nebengebühren auf Grund der §§ 16 bis 20d des Gehaltsgesetzes 1956 oder durch andere besoldungsrechtliche Regelungen ersetzt werden. Dies gilt auch für Beamte, die in diesen Verwendungsbereichen nach dem 30. November 1972 zu den gleichen Verwendungen herangezogen worden sind oder herangezogen werden.
-(2) Nebengebühren, die nach Art. VI Abs. 1 der 24. Gehaltsgesetz-Novelle, BGBl. Nr. 214/1972, bisher weitergezahlt worden sind, sind auf Ansprüche nach Abs. 1 anzurechnen. Art. VI der 24. Gehaltsgesetz-Novelle wird aufgehoben; Art. IV der 1. Nebengebührenzulagengesetz-Novelle, BGBl. Nr. 22/1973, ist auf die unter Abs. 1 fallenden Nebengebühren weiter anzuwenden.
-(3) Die Ansprüche nach Abs. 1 sind ab 1. Juli 1988 mit jenem Schillingbetrag oder mit jenem Hundertsatz des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung zu bemessen, mit denen sie für den Juni 1988 zu bemessen waren. Ansprüche nach Abs. 1, die bis zum 1. Juli 1988 nach den individuellen Bezügen bemessen worden sind, sind weiterhin auf diese Weise zu bemessen. An die Stelle des Schillingbetrages tritt für die Zeit ab 1. Jänner 2002 der entsprechende Eurobetrag.
-
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR40034660","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
