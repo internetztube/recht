@@ -85,7 +85,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40111023","since":"2009-10-15","amended_by":"BGBl. II Nr. 325/2009"} -->
+<!-- {"label":"Anl. 2","id":"NOR40122375","since":"2010-11-01","amended_by":"BGBl. II Nr. 328/2010"} -->
 
 **Anhang 2**
 **Kärnten**
@@ -332,9 +332,15 @@ language_status: "official"
 | Datum der Altlastausweisung: | 10.4.2009 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+| ALTLAST K28: Jungfer Akkumulatorenfabrik |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt-Land Feistritz im Rosental Feistritz im Rosental (72001) .49/1, .49/2, .51/1, .51/2, .53, .56, .57, 514/1, 517/1, 518/1, 518/2, 518/3, 521/1, 525/1, 527, 549/30, 733 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.11.2010 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.11.2010 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40116577","since":"2010-03-15","amended_by":"BGBl. II Nr. 61/2010"} -->
+<!-- {"label":"Anl. 3","id":"NOR40122376","since":"2010-11-01","amended_by":"BGBl. II Nr. 328/2010"} -->
 
 **Anhang 3**
 **Niederösterreich**
@@ -438,14 +444,12 @@ language_status: "official"
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 28.6.1991 |
 | ALTLAST N12: Kapellerfeld |
-| Bezirk: | Wien-Umgebung |
-| Gemeinde: | Gerasdorf bei Wien |
-| Katastralgemeinde: | Gerasdorf (1708) |
-| Grundstücksnummern: | 2781/1, 2781/2, 2819/1, 2819/2, 2844/1, 2844/2, 2905/1, 2905/2, 2921/2, 2921/3, 2935/1, 2935/2, 2944/1, 2944/2, 2944/3, 2944/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Wien-Umgebung Gerasdorf bei Wien Gerasdorf (1708) 2781/2, 2819/2, 2844/2, 2905/2, 2921/3, 2935/2, 2944/3, 2944/4 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 2.9.1991 |
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
+*) Mit der Verordnung BGBl. II Nr. 328/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2781/1, 2819/1, 2844/1, 2905/1, 2921/2. 2935/1, 2944/1 und 2944/2 wurden gestrichen.
 | ALTLAST N13: Gipsdeponie Jungbunzlauer |
 | Bezirk: | Mistelbach |
 | Gemeinde: | Großharras |
@@ -620,11 +624,12 @@ language_status: "official"
 | Prioritätenklasse: | saniert |
 | Datum der Prioritätenklassifizierung: | 31.7.2000 |
 | ALTLAST N33: Werft Korneuburg |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Korneuburg Korneuburg (11006) 533/17, 533/49, 533/57, 533/62, 533/63, 533/64, 533/65, 533/66, 533/67, 533/68, 533/69, 533/70, 533/71, 533/72, 533/73, 533/74, 533/75, 533/76, 533/77, .768, .769, 916/1, 916/2, 917, 1264/1, 1264/2, 1334/2, 1334/4, 1334/5, 1334/6 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Korneuburg Korneuburg Korneuburg (11006) 533/17, 533/49, 533/57, 533/62, 533/63, 533/64, 533/65, 533/66, 533/67, 533/68, 533/69, 533/70, 533/71, 533/72, 533/73, 533/74, 533/75, 533/76, 533/77, 533/78, 533/79, .768, .769, 915/1, 916/1, 916/2, 917, 1264/1, 1264/2, 1334/2, 1334/4, 1334/5, 1334/6 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 6.7.1999 |
 | Prioritätenklasse: | saniert |
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
+*) Mit der Verordnung BGBl. II Nr. 328/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 533/78, 533/79 und 915/1 wurden ergänzt.
 | ALTLAST N34: Neunkirchner Schraubenwerke |
 | Bezirk: | Neunkirchen |
 | Gemeinde: | Neunkirchen |
