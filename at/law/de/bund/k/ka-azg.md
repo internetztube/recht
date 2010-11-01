@@ -157,6 +157,22 @@ während der Nacht mindestens drei Stunden arbeiten.
 (2) Beträgt die Tagesarbeitszeit zwischen acht und 13 Stunden, ist jeweils innerhalb der nächsten zehn Kalendertage eine Ruhezeit um vier Stunden zu verlängern.
 (3) Bei verlängerten Diensten gemäß § 4 ist innerhalb der nächsten 17 Kalenderwochen eine Ruhezeit um jenes Ausmaß, um das der verlängerte Dienst 13 Stunden überstiegen hat, mindestens jedoch jeweils um elf Stunden zu verlängern.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40122546","since":"2010-11-01","amended_by":"BGBl. I Nr. 93/2010"} -->
+
+**Wöchentliche Ruhezeit und Feiertagsruhe**
+§ 7a. (1) Für Dienstnehmer/innen, die unter das Arbeitsruhegesetz (ARG), BGBl. Nr. 144/1983 fallen, kann der Kollektivvertrag die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen nach Maßgabe des Abs. 3 abweichend von den §§ 3, 4, 6 und 7 ARG regeln.
+(2) Insoweit eine Regelung durch Kollektivvertrag nicht besteht, kann die wöchentliche Ruhezeit und die Ruhezeit an Feiertagen nach Maßgabe des Abs. 3 abweichend von den §§ 3, 4 und 7 ARG geregelt werden
+- 1. durch Betriebsvereinbarung,
+- 2. in Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, im Einvernehmen mit der Personalvertretung,
+- 3. in Betrieben von Gebietskörperschaften und sonstigen juristischen Personen des öffentlichen Rechts durch dienstrechtliche Vorschriften, die den wesentlichen Inhalt des Arbeitsverhältnisses zwingend festlegen.
+(3) Im Rahmen der Abweichungsmöglichkeiten nach Abs. 1 und 2 kann
+- 1. die wöchentliche Ruhezeit in einzelnen Wochen 36 Stunden unterschreiten oder ganz unterbleiben, wenn in einem kollektivvertraglich, durch Betriebsvereinbarung oder im Einvernehmen mit der Personalvertretung festgelegten Zeitraum eine durchschnittliche Ruhezeit von 36 Stunden erreicht wird, wobei zur Berechnung nur mindestens 24stündige Ruhezeiten herangezogen werden dürfen;
+- 2. die Lage der Ersatzruhe abweichend von § 6 ARG festgelegt werden;
+- 3. die Lage der Feiertagsruhe abweichend von § 7 ARG festgelegt werden;
+- 4. in Ausnahmefällen zur Aufrechterhaltung des Anstaltsbetriebes eine finanzielle Abgeltung der Ersatzruhe vorgesehen werden.
+(4) Wurde nach § 4 Abs. 6 ein abweichender Wochenzeitraum festgelegt, kann durch Betriebsvereinbarung, in Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, im Einvernehmen mit der Personalvertretung, festgesetzt werden, dass der selbe Wochenzeitraum abweichend von § 3 Abs. 1 ARG an die Stelle der Kalenderwoche tritt.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40050149","since":"2003-12-31","amended_by":"BGBl. I Nr. 146/2003"} -->
 
@@ -216,7 +232,7 @@ verrichten.
 (2) Für die Dauer der Überlassung gelten die Beschäftiger/innen als Dienstgeber/innen im Sinne dieses Bundesgesetzes.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40101225","since":"2008-09-01","amended_by":"BGBl. I Nr. 125/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40122544","since":"2010-11-01","amended_by":"BGBl. I Nr. 93/2010"} -->
 
 **Strafbestimmungen**
 § 12. (1) Dienstgeber/innen, die
@@ -227,6 +243,7 @@ verrichten.
 - 5. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 5b Abs. 1 verletzt,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro zu bestrafen.
 (1a) Verstöße gegen die Aufzeichnungspflichten gemäß § 11 sind hinsichtlich jedes/jeder einzelnen Dienstnehmer/in gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
+(1b) Übertretungen des § 7a sind nach § 27 Abs. 1, 2b, 3 und 6 ARG zu bestrafen.
 (2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung von Organen einer Gebietskörperschaft begangen wurde. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 Abs. 1 erster Satz des B-VG), in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## § 13
