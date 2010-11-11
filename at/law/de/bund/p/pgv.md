@@ -13,9 +13,9 @@ language_status: "official"
 # Psychotropen-Grenzmengenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12140550","since":"1998-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40122600","since":"2010-11-11","amended_by":"BGBl. II Nr. 346/2010"} -->
 
-§1. Als Untergrenzen einer großen Menge (Grenzmengen) werden für die einzelnen psychotropen Stoffe, bezogen auf die Reinsubstanz des Wirkstoffes und unter Bedachtnahme auf die Eignung der psychotropen Stoffe, Gewöhnung hervorzurufen und in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen, sowie auf das Gewöhnungsverhalten von Suchtkranken, die im Anhang dieser Verordnung angeführten Mengen festgesetzt.
+§ 1. Als Untergrenze jener Menge, die, bezogen auf die Reinsubstanz des Wirkstoffes geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge), wird für die einzelnen psychotropen Stoffe, unter Bedachtnahme auch auf deren Eignung, Gewöhnung hervorzurufen, sowie auf das Gewöhnungsverhalten von Suchtkranken, die im Anhang dieser Verordnung jeweils angeführte Menge festgesetzt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12140551","since":"1998-01-01"} -->
