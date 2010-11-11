@@ -13,9 +13,9 @@ language_status: "official"
 # Suchtgift-Grenzmengenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12141498","since":"1998-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40122602","since":"2010-11-11","amended_by":"BGBl. II Nr. 347/2010"} -->
 
-§1. Als Untergrenzen einer großen Menge (Grenzmengen) werden für die einzelnen Suchtgifte, bezogen auf die Reinsubstanz des Wirkstoffes und unter Bedachtnahme auf die Eignung der Suchtgifte, Gewöhnung hervorzurufen und in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen, sowie auf das Gewöhnungsverhalten von Suchtkranken, die im Anhang dieser Verordnung angeführten Mengen festgesetzt.
+§ 1. Als Untergrenze jener Menge, die, bezogen auf die Reinsubstanz des Wirkstoffes geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge), wird für die einzelnen Suchtgifte, unter Bedachtnahme auch auf deren Eignung, Gewöhnung hervorzurufen, sowie auf das Gewöhnungsverhalten von Suchtkranken, die im Anhang dieser Verordnung jeweils angeführte Menge festgesetzt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12141499","since":"1998-01-01"} -->
@@ -28,10 +28,10 @@ language_status: "official"
 § 3. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40113750","since":"2009-12-24","amended_by":"BGBl. II Nr. 484/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40122603","since":"2010-11-11","amended_by":"BGBl. II Nr. 347/2010"} -->
 
 **Anhang**
-| 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl.II Nr.374/1997: |
+| 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997: |
 | Substanz: | Mengen in Gramm: |
 | Acetorphin | 20,0 |
 | Acetyl-alpha-methylfentanyl | 1,0 |
@@ -89,6 +89,7 @@ language_status: "official"
 | Levomethorphan, ausgenommen Dextromethorphan | 1,2 |
 | Levomoramid | 10,0 |
 | Levophenacylmorphan | 1,2 |
+| Levo-(R(-)) Methadon (Polamidon) | 5,0 |
 | Levorphanol | 1,2 |
 | Metazocin | 0,6 |
 | Methadon | 10,0 |
@@ -198,6 +199,7 @@ language_status: "official"
 | Mescalin | 120,0 |
 | Methcathinon | 4,0 |
 | 4-Methylaminorex | 10,0 |
+| 4-Methyl-Methcathinon | 60,0 |
 | MMDA | 30,0 |
 | 4-MTA | 10,0 |
 | Parahexyl | 20,0 |
