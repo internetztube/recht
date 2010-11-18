@@ -78,10 +78,10 @@ ein Sicherungsrecht an einer Barsicherheit oder einem Finanzinstrument, wobei da
 (2) Eine Aneignung ist jedoch nur zulässig, wenn die Parteien die Befugnis zur Aneignung bei der Bestellung des Sicherungsrechts vereinbart haben und die Sicherungsvereinbarung eine Bewertung der Finanzinstrumente ermöglicht.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40046923","since":"2003-12-01"} -->
+<!-- {"label":"§ 6","id":"NOR40122570","since":"2010-11-18","amended_by":"BGBl. I Nr. 90/2010"} -->
 
 § 6. (1) Eine Finanzsicherheit kann vorbehaltlich der Sicherungsvereinbarung auf die in § 5 beschriebene Art und Weise ohne vorherige Androhung, ohne gerichtliche Bewilligung oder Zustimmung zu den Verwertungsbedingungen, ohne Versteigerung sowie ohne Wartefrist verwertet werden.
-(2) Eine Finanzsicherheit kann auf Grund einer entsprechenden Vereinbarung auch dann verwertet werden, wenn über das Vermögen des Sicherungsgebers oder des Sicherungsnehmers ein Konkurs- oder Liquidationsverfahren oder ein Ausgleichs- oder Sanierungsverfahren eröffnet worden ist oder ein solches Verfahren noch andauert.
+(2) Eine Finanzsicherheit kann auf Grund einer entsprechenden Vereinbarung auch dann verwertet werden, wenn über das Vermögen des Sicherungsgebers oder des Sicherungsnehmers ein Konkurs- oder Liquidationsverfahren, ein Sanierungsverfahren oder eine Sanierungsmaßnahme eröffnet bzw. eingeleitet worden ist oder noch andauert.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40046924","since":"2003-12-01"} -->
@@ -101,11 +101,11 @@ ein Sicherungsrecht an einer Barsicherheit oder einem Finanzinstrument, wobei da
 (2) Tritt bei einer Vollrechtsübertragung ein Verwertungs- oder Beendigungsfall ein, bevor der Sicherungsnehmer seine vereinbarte Verpflichtung zur Rückübereignung einer Sicherheit der selben Art erfüllt hat, so kann diese Verpflichtung in die Aufrechnung infolge Beendigung einbezogen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40046926","since":"2003-12-01"} -->
+<!-- {"label":"§ 9","id":"NOR40122572","since":"2010-11-18","amended_by":"BGBl. I Nr. 90/2010"} -->
 
 **Aufrechnung infolge Beendigung**
 § 9. (1) Die Aufrechnung infolge Beendigung wird auf Grund einer entsprechenden Vereinbarung auch dann wirksam, wenn
-- 1. über das Vermögen des Sicherungsgebers oder des Sicherungsnehmers ein Konkurs- oder Liquidationsverfahren oder ein Ausgleichs- oder Sanierungsverfahren eröffnet worden ist oder ein solches Verfahren noch andauert und
+- 1. über das Vermögen des Sicherungsgebers oder des Sicherungsnehmers ein Konkurs- oder Liquidationsverfahren, ein Sanierungsverfahren oder eine Sanierungsmaßnahme eröffnet bzw. eingeleitet worden ist oder noch andauert und
 - 2. die der Aufrechnung infolge Beendigung unterliegenden Rechte abgetreten oder gerichtlich oder sonst gepfändet worden sind oder darüber anderweitig verfügt worden ist.
 (2) Sofern die Parteien nicht etwas anderes vereinbaren, kann die Aufrechnung infolge Beendigung ohne vorherige Androhung, ohne gerichtliche Bewilligung oder Zustimmung, ohne Versteigerung und ohne Wartefrist vorgenommen werden.
 
@@ -123,10 +123,11 @@ ein Sicherungsrecht an einer Barsicherheit oder einem Finanzinstrument, wobei da
 (2) Gesetzliche Bestimmungen über die Anfechtbarkeit oder Nichtigkeit von Rechtsgeschäften werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40046929","since":"2003-12-01"} -->
+<!-- {"label":"§ 12","id":"NOR40122573","since":"2010-11-18","amended_by":"BGBl. I Nr. 90/2010"} -->
 
 **Schlussbestimmungen**
-§ 12. Dieses Bundesgesetz tritt mit 1. Dezember 2003 in Kraft.
+§ 12. (1) Dieses Bundesgesetz tritt mit 1. Dezember 2003 in Kraft.
+(2) §§ 2 bis 5, 7 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2010 treten mit 30. Juni 2011 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40046930","since":"2003-12-01"} -->
