@@ -10021,6 +10021,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 58/2010**
 § 655. Die §§ 65 Überschrift und Abs. 1, 67 Abs. 5 und 7 Z 6, 67a Abs. 4 und 68 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 
+## § 656
+<!-- {"label":"§ 656","id":"NOR40122509","since":"2010-11-18","amended_by":"BGBl. I Nr. 92/2010"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 92/2010**
+§ 656. § 572 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2010 tritt mit 1. Jänner 2011 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
