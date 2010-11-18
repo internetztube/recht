@@ -877,7 +877,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40120652","since":"2010-08-19","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 73","id":"NOR40122530","since":"2010-11-18","amended_by":"BGBl. I Nr. 92/2010"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -894,6 +894,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (12) Das Inhaltsverzeichnis sowie § 71a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 treten mit 1. Jänner 2010 in Kraft.
 (13) § 14 Abs. 5 und § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (14) § 30 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2010 tritt mit 31. Dezember 2010 in Kraft.
+(15) Die §§ 6 Abs. 2 zweiter Satz und 55 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2010 treten mit 1. Jänner 2011 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40120653","since":"2010-08-19"} -->
