@@ -154,15 +154,16 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 22. Jeder, der ein rechtliches Interesse daran hat, kann von einem Institut Auskunft über die Systeme verlangen, an denen es beteiligt ist, sowie über die wesentlichen Regeln für das Funktionieren dieser Systeme.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40021102","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40122560","since":"2010-11-18","amended_by":"BGBl. I Nr. 91/2010"} -->
 
 § 23. (1) Dieses Bundesgesetz tritt am 10. Dezember 1999 in Kraft.
 (2) § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+(3) § 2 Abs. 1, 2 und 5, § 3 Abs. 1 Z 1 und 2, § 7 Abs. 1 und 3, § 8, § 9, § 10 Abs. 1 Z 1, § 13, § 14, § 14a, § 14b, § 14c, § 15 Abs. 1, 2, 4 und 5, § 17, § 18, § 21 und § 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2010 treten mit 30. Juni 2011 in Kraft.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12057968","since":"1999-12-10"} -->
+<!-- {"label":"§ 24","id":"NOR40122561","since":"2010-11-18","amended_by":"BGBl. I Nr. 91/2010"} -->
 
-§ 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 15, 16, 17 und 18 der Bundesminister für Justiz, hinsichtlich der anderen Bestimmungen der Bundesminister für Finanzen betraut.
+§ 24. Mit diesem Bundesgesetz wird die Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und –abrechnungssystemen (ABl. Nr. L 166 vom 11.06.1998, S. 45-50) in der Fassung der Richtlinie 2009/44/EG zur Änderung der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und –abrechnungssystemen und der Richtlinie 2002/47/EG über Finanzsicherheiten im Hinblick auf verbundene Systeme und Kreditforderungen (ABl. Nr. L 146 vom 10.06.2009, S. 37) in österreichisches Recht umgesetzt.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40030315","since":"2002-07-01"} -->
