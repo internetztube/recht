@@ -4901,6 +4901,12 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 58/2010**
 § 336. Die §§ 38 Überschrift und Abs. 1 sowie 40 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 
+## § 337
+<!-- {"label":"§ 337","id":"NOR40122595","since":"2010-11-18","amended_by":"BGBl. I Nr. 92/2010"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 92/2010**
+§ 337. Die §§ 4 Abs. 1 Z 8 und 9, 6 Abs. 1 Z 5 und Abs. 4 Z 2 und 3, 7 Abs. 4 Z 3 und 4, Abschnitt IIa des Dritten Teiles samt Überschriften, 229f samt Überschrift, 254 lit. j bis l und 273 Abs. 6 sowie die Überschrift zum Dritten Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2010 treten mit 1. Jänner 2011 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
