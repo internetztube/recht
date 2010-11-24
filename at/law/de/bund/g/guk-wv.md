@@ -13,16 +13,14 @@ language_status: "official"
 # Gesundheits- und Krankenpflege-Weiterbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40085131","since":"2006-11-25"} -->
+<!-- {"label":"§ 1","id":"NOR40122782","since":"2010-11-24","amended_by":"BGBl. II Nr. 359/2010"} -->
 
 **Allgemeines**
-§1. Soweit in dieser Verordnung auf nachstehende Bundesgesetze verwiesen wird, sind sie in folgender Fassung anzuwenden:
-- 1. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl.I Nr.108/1997, in der Fassung des Bundesgesetzes BGBl.I Nr.90/2006;
-- 2. Mutterschutzgesetz1979 – MSchG, BGBl. Nr.221, in der Fassung des Bundesgesetzes BGBl.I Nr.123/2004;
-- 3. Kinderbetreuungsgeldgesetz – KBGG, BGBl.I Nr.103/2001, in der Fassung des Bundesgesetzes BGBl.I Nr.97/2006;
-- 4. Väter-Karenzgesetz – VKG, BGBl. Nr.651/1989, in der Fassung des Bundesgesetzes BGBl.I Nr.124/2004;
-- 5. Wehrgesetz2001, BGBl.I Nr. 246, in der Fassung des Bundesgesetzes BGBl.I Nr.116/2006;
-- 6. Zivildienstgesetz1986, BGBl. Nr.679, in der Fassung des Bundesgesetzes BGBl.I Nr.40/2006.
+§ 1. Sofern in dieser Verordnung auf nachstehende Bundesgesetze verwiesen wird, sind sie in folgender Fassung anzuwenden:
+- 1. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010;
+- 2. Mutterschutzgesetz 1979, BGBl. Nr. 221, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010;
+- 3. Wehrgesetz 2001, BGBl. I Nr. 146, in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009;
+- 4. Zivildienstgesetz 1986, BGBl. Nr. 679, in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2010.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40085132","since":"2006-11-25"} -->
@@ -111,18 +109,18 @@ die über die erforderliche fachliche und pädagogische Eignung verfügen.
 (2) Über den Ausschluss entscheidet der Rechtsträger der Weiterbildung im Einvernehmen mit der Leitung der Weiterbildung. Vor Entscheidung über den Ausschluss ist dem/der Betroffenen Gelegenheit zur Rechtfertigung zu geben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40085140","since":"2006-11-25"} -->
+<!-- {"label":"§ 10","id":"NOR40122783","since":"2010-11-24","amended_by":"BGBl. II Nr. 359/2010"} -->
 
 **Unterbrechung der Weiterbildung**
-§10. (1) Weiterbildungen sind vorbehaltlich des Abs.2 ohne Unterbrechung durchzuführen.
+§ 10. (1) Weiterbildungen sind vorbehaltlich des Abs. 2 ohne Unterbrechung durchzuführen.
 (2) Eine Unterbrechung ist zulässig
-- 1. für Zeiträume, für die das Mutterschutzgesetz1979 Beschäftigungsverbote vorsieht,
-- 2. für Zeiträume, für die das Mutterschutzgesetz1979, das Kinderbetreuungsgeldgesetz, das Väter-Karenzgesetz oder vergleichbare österreichische Rechtsvorschriften eine Karenzzeit vorsehen,
-- 3. für Zeiten des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz2001 oder des Zivildienstes nach dem Zivildienstgesetz1986 oder
+- 1. für Zeiträume, für die das Mutterschutzgesetz 1979 Beschäftigungsverbote vorsieht,
+- 2. für Zeiträume, für die gesetzlich eine Karenz vorgesehen ist,
+- 3. für Zeiten des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 oder des Zivildienstes nach dem Zivildienstgesetz 1986 oder
 - 4. in anderen begründeten Fällen.
-(3) Über das Vorliegen eines Grundes gemäß Abs.2 Z4 entscheidet der Rechtsträger der Weiterbildung im Einvernehmen mit der Leitung der Weiterbildung.
-(4) Eine Unterbrechung gemäß Abs.2 Z4 ist höchstens für eine Dauer von zwei Jahren möglich.
-(5) Ein/Eine Teilnehmer/Teilnehmerin einer Weiterbildung, der/die aus einem der in Abs.2 genannten Gründe die Weiterbildung unterbrochen hat, ist berechtigt, die Weiterbildung zum ehest möglichen Zeitpunkt in jenem Stand fortzusetzen, in dem sie unterbrochen wurde. Der Zeitpunkt der Fortsetzung ist entsprechend den organisatorischen Möglichkeiten von der Leitung der Weiterbildung festzusetzen.
+(3) Über das Vorliegen eines Grundes gemäß Abs. 2 Z 4 entscheidet der Rechtsträger der Weiterbildung im Einvernehmen mit der Leitung der Weiterbildung.
+(4) Eine Unterbrechung gemäß Abs. 2 Z 4 ist höchstens für eine Dauer von zwei Jahren möglich.
+(5) Ein/Eine Teilnehmer/Teilnehmerin einer Weiterbildung, der/die aus einem der in Abs. 2 genannten Gründe die Weiterbildung unterbrochen hat, ist berechtigt, die Weiterbildung zum ehest möglichen Zeitpunkt in jenem Stand fortzusetzen, in dem sie unterbrochen wurde. Der Zeitpunkt der Fortsetzung ist entsprechend den organisatorischen Möglichkeiten von der Leitung der Weiterbildung festzusetzen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40085141","since":"2006-11-25"} -->
@@ -210,76 +208,18 @@ zu beurteilen.
 (7) Mit dem Zeugnis ist eine formlose Bestätigung über die absolvierte theoretische und praktische Ausbildung auszustellen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40085150","since":"2006-11-25"} -->
+<!-- {"label":"Anl. 1","id":"NOR40122784","since":"2010-11-24","amended_by":"BGBl. II Nr. 359/2010"} -->
 
-Anlage 1
-____________________________________________________________________
-Weiterbildungen im gehobenen Dienst für Gesundheits- und
-Krankenpflege
-____________________________________________________________________
-1. Arbeitsmedizinische Assistenz
-2. Basale Stimulation in der Pflege
-3. Basales und mittleres Pflegemanagement
-4. Case and Care Management
-5. Diabetesberatung
-6. Ethik in der Pflege
-7. Familiengesundheitspflege
-8. Gerontologische Pflege
-9. Gesundheitsförderung am Arbeitsplatz
-10. Gesundheitsvorsorge
-11. Hauskrankenpflege
-12. Hauskrankenpflege bei Kindern und Jugendlichen
-13. Kardiologische Pflege
-14. Kinästhetik
-15. Komplementäre Pflege – Aromapflege
-16. Komplementäre Pflege – Ayurveda
-17. Komplementäre Pflege – Kindertunia
-18. Komplementäre Pflege – Therapeutic Touch
-19. Kontinenz- und Stomaberatung
-20. Onkologische Pflege
-21. Palliativpflege
-22. Pflege bei Aphereseverfahren
-23. Pflege bei beatmeten Menschen
-24. Pflege bei Demenz
-25. Pflege bei endoskopischen Eingriffen
-26. Pflege bei medizinisch unterstützter Fortpflanzung
-27. Pflege bei Menschen im Wachkoma
-28. Pflege bei speziellen Erkrankungen von Kindern und
-Jugendlichen
-29. Pflege in Krisensituationen
-30. Pflege und Erziehung in der Kinder- und Jugendpsychiatrie
-31. Pflege von behinderten Menschen
-32. Pflege von chronisch Kranken
-33. Pflegeberatung
-34. Praxisanleitung
-35. Public Health
-36. Qualitätsmanagement
-37. Rehabilitative Pflege
-38. Sterilgutversorgung
-39. Übergangspflege
-40. Validation
-41. Wundmanagement
-____________________________________________________________________
+**Anlage 1**
+| Weiterbildungen im gehobenen Dienst für Gesundheits- und Krankenpflege |
+| 1. Arbeitsmedizinische Assistenz 2. Basale Stimulation in der Pflege 3. Basales und mittleres Pflegemanagement 4. Case and Care Management 5. Diabetesberatung 6. Ethik in der Pflege 7. Familiengesundheitspflege 8. Forensik in der Pflege 9. Gerontologische Pflege 10. Gesundheitsförderung am Arbeitsplatz 11. Gesundheitsvorsorge 12. Hauskrankenpflege 13. Hauskrankenpflege bei Kindern und Jugendlichen 14. Kardiologische Pflege 15. Kinästhetik 16. Komplementäre Pflege – Aromapflege 17. Komplementäre Pflege – Ayurveda 18. Komplementäre Pflege – Kindertuina 19. Komplementäre Pflege – Therapeutic Touch 20. Kontinenz- und Stomaberatung 21. Kultur- und gendersensible Pflege 22. Onkologische Pflege 23. Palliativpflege 24. Pflege bei Aphereseverfahren 25. Pflege bei beatmeten Menschen 26. Pflege bei Demenz 27. Pflege bei endoskopischen Eingriffen 28. Pflege bei medizinisch unterstützter Fortpflanzung 29. Pflege bei Menschen im Wachkoma 30. Pflege bei speziellen Erkrankungen von Kindern und Jugendlichen 31. Pflege bei substanzgebundenem und substanzungebundenem Abhängigkeitssyndrom 32. Pflege in Krisensituationen 33. Pflege und Erziehung in der Kinder- und Jugendpsychiatrie 34. Pflege von behinderten Menschen 35. Pflege von chronisch Kranken 36. Pflegeberatung 37. Praxisanleitung 38. Public Health 39. Qualitätsmanagement 40. Rehabilitative Pflege 41. Schmerzmanagement 42. Sterilgutversorgung 43. Übergangspflege 44. Validation 45. Wundmanagement |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40085151","since":"2006-11-25"} -->
+<!-- {"label":"Anl. 2","id":"NOR40122785","since":"2010-11-24","amended_by":"BGBl. II Nr. 359/2010"} -->
 
-Anlage 2
-____________________________________________________________________
-Weiterbildungen in der Pflegehilfe
-____________________________________________________________________
-1. Basale Stimulation in der Pflege
-2. Gerontologische Pflege
-3. Hauskrankenpflege
-4. Kinästhetik
-5. Palliativpflege
-6. Pflege bei Demenz
-7. Pflege bei psychiatrischen Erkrankungen
-8. Pflege von behinderten Menschen
-9. Pflege von chronisch Kranken
-10. Pflege von Kindern und Jugendlichen
-11. Validation
-____________________________________________________________________
+**Anlage 2**
+| Weiterbildungen in der Pflegehilfe |
+| 1. Basale Stimulation in der Pflege 2. Ethik in der Pflege 3. Forensik in der Pflege 4. Gerontologische Pflege 5. Hauskrankenpflege 6. Kinästhetik 7. Kultur- und gendersensible Pflege 8. Palliativpflege 9. Pflege bei Demenz 10. Pflege bei psychiatrischen Erkrankungen 11. Pflege von behinderten Menschen 12. Pflege von chronisch Kranken 13. Pflege von Kindern und Jugendlichen 14. Validation |
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40085152","since":"2006-11-25"} -->
