@@ -181,7 +181,7 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 (4) Die Formblätter gemäß Abs. 1 und 3 sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40122649","since":"2010-11-13","amended_by":"BGBl. II Nr. 350/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40122650","since":"2010-12-01","amended_by":"BGBl. II Nr. 350/2010"} -->
 
 **Zulassungsbescheinigung**
 § 13. (1) Die von den Zulassungsstellen ausgestellte Zulassungsbescheinigung entspricht funktionell dem bisherigen Zulassungsschein. Die Zulassungsbescheinigung hat nach Form und Inhalt dem Muster der Anlage 6 (Anm.: Anlage 6 nicht darstellbar) zu entsprechen; ihre Farbe ist gelb, wobei auf der Außenseite jeweils der untere Bereich bei Teil I rot und bei Teil II blau gefärbt ist; ihre Gesamtabmessungen haben zu betragen:
@@ -230,33 +230,34 @@ In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nac
 /Dokumente/Bundesnormen/NOR12159187/image001.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40087855","since":"2007-07-01","amended_by":"BGBl. II Nr. 131/2007"} -->
+<!-- {"label":"Anl. 3","id":"NOR40122652","since":"2010-12-01","amended_by":"BGBl. II Nr. 350/2010"} -->
 
 **Anlage 3**
-| (§ 12 Abs. 1) |
-(Anm.: Anlage (Formular) wird nicht darstellgestellt, es wird auf die Kundmachung des BGBl. II Nr. 131/2007 im RIS verwiesen:)
+**(§ 12 Abs. 1)**
+(Anm.: Anlage 3 als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40116918","since":"2010-03-20","amended_by":"BGBl. II Nr. 92/2010"} -->
+<!-- {"label":"Anl. 4","id":"NOR40122654","since":"2010-12-01","amended_by":"BGBl. II Nr. 350/2010"} -->
 
 **Anlage 4**
-| (§ 12 Abs. 2) |
+**(§ 12 Abs. 2)**
 | Kennziffer | Verwendungsbestimmung |
 | 01 | zu keiner besonderen Verwendung bestimmt |
 | 10 | zur Verwendung im Rahmen eines land- und forstwirtschaftlichen Betriebes bestimmt |
 | 19 | zur Verwendung für den Werkverkehr bestimmt |
 | 20 | zur Verwendung für die gewerbsmäßige Beförderung bestimmt |
-| 22 | zur Verwendung für die gewerbsmäßige Vermietung ohne Beistellung eines Lenkers gemäß § 103 Abs. 1 lit. c Z 22 der GewO 1973 bestimmt |
+| 22 | zur Verwendung für die gewerbsmäßige Vermietung ohne Beistellung eines Lenkers bestimmt |
 | 23 | zur Verwendung bei Spediteuren bestimmt |
 | 24 | zur Beförderung von gefährlichen Gütern bestimmt |
 | 25 | zur Verwendung im Rahmen des Taxigewerbes bestimmt |
-| 26 | zur Verwendung von Möbeltransporten bestimmt (§ 106 Abs. 8) |
-| 27 | zur Verwendung als Schulfahrzeug gemäß § 112 Abs. 3 bestimmt |
+| 26 | zur Verwendung von Möbeltransporten bestimmt (§ 106 Abs. 13 KFG 1967) |
+| 27 | zur Verwendung als Schulfahrzeug gemäß § 112 Abs. 3 KFG 1967 bestimmt |
 | 28 | zur Verwendung im Rahmen des Schaustellergewerbes bestimmt |
 | 29 | zur Verwendung für die entgeltliche Personenbeförderung im Rahmen des Ausflugswagen, Stadtrundfahrten-, Mietwagen-, oder Gästewagengewerbes bestimmt |
 | 30 | zur Verwendung im Bereich des Straßendienstes gemäß § 27 Abs. 1 StVO 1960 bestimmt |
 | 31 | ausschließlich oder vorwiegend zur Verwendung für Arbeiten des Straßendienstes auf beleuchteten Straßen bestimmt |
 | 32 | zur Verwendung im Bereich der Kanalwartung und –revision gemäß § 27 Abs. 5 StVO 1960 bestimmt |
+| 33 | zur kommunalen Verwendung in einer Gebietskörperschaft oder in einem Gemeindeverband bestimmt |
 | 40 | zur Verwendung für den Pannenhilfsdienst bestimmt |
 | 50 | zur Verwendung für Diplomaten bestimmt |
 | 51 | zur Verwendung für Konsuln bestimmt |
@@ -266,7 +267,7 @@ In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nac
 | 63 | ausschließlich oder vorwiegend für die Feuerwehr bestimmt |
 | 64 | ausschließlich oder vorwiegend für den privaten Rettungsdienst bestimmt |
 | 65 | zur Verwendung im Bereich der Österreichischen Bundesbahnen bestimmt |
-| 70 | zur Verwendung im Bereich der Zollwache bestimmt |
+| 70 | zur Verwendung im Bereich der Finanzverwaltung bestimmt |
 | 71 | zur Verwendung im Bereich der Steuerfahndung bestimmt |
 | 72 | zur Verwendung im Bereich des öffentlichen Sicherheitsdienstes bestimmt |
 | 74 | zur Verwendung im Bereich der Bergrettung bestimmt |
@@ -287,3 +288,20 @@ In die Zulassungsbescheinigung sind fluoreszierende Fasern einzudrucken, die nac
 **(§ 13)**
 /Dokumente/Bundesnormen/NOR40122655/image001.png
 /Dokumente/Bundesnormen/NOR40122655/image002.jpg
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40122656","since":"2010-12-01","amended_by":"BGBl. II Nr. 350/2010"} -->
+
+**Anlage 7**
+**(§ 13 Abs. 1a)**
+/Dokumente/Bundesnormen/NOR40122656/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40122656/hauptdokument.img2is.png
+
+## Anl. 7a
+<!-- {"label":"Anl. 7a","id":"NOR40122658","since":"2010-12-01","amended_by":"BGBl. II Nr. 350/2010"} -->
+
+**Anlage 7a (§ 13 Abs. 1a)**
+Seite 1
+/Dokumente/Bundesnormen/NOR40122658/image001.png
+**Seite 2**
+/Dokumente/Bundesnormen/NOR40122658/image002.png
