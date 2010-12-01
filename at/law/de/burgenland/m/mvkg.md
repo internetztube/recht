@@ -232,26 +232,28 @@ Im gerichtlichen Verfahren nach den §§ 16, 21 und 28 sowie im Verwaltungsverfa
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartige Zeiten fallen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40006111","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
+<!-- {"label":"§ 19","id":"LBG40010796","since":"2010-12-01","amended_by":"LGBl. Nr. 62/2010"} -->
 
 **5. Abschnitt**
 **Karenz für Dienstnehmerinnen**
+**§ 19**
 **Anspruch auf Karenz**
-§ 19. (1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluss an die Frist des § 7 Abs. 1 und 2 Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres des Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt. Das gleiche gilt, wenn anschließend an die Frist nach § 7 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
+(1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluss an die Frist des § 7 Abs. 1 und 2 Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres des Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt. Das gleiche gilt, wenn anschließend an die Frist nach § 7 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
 (1a) Eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 20 Abs. 2 nicht zulässig.
-(2) Die Karenz muss mindestens drei Monate betragen.
-(3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 7 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate vor dem Ende dieser Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(2) Die Karenz muss mindestens zwei Monate betragen.
+(3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 7 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate, dauert die Karenz jedoch weniger als drei Monate, spätestens zwei Monate vor dem Ende ihrer Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (4) Wird Karenz nach Abs. 1 und 3 in Anspruch genommen, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 13 und 16 bis zum Ablauf von vier Wochen nach Beendigung der Karenz.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40004968","since":"2005-01-01"} -->
+<!-- {"label":"§ 20","id":"LBG40010797","since":"2010-12-01","amended_by":"LGBl. Nr. 62/2010"} -->
 
+**§ 20**
 **Teilung der Karenz zwischen Mutter und Vater**
-§20. (1) Die Karenz kann zweimal mit dem Vater geteilt werden. Jeder Teil der Karenz der Dienstnehmerin muss mindestens drei Monate betragen. Er ist in dem in §19 Abs.1 festgelegten Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz des Vaters anzutreten.
-(2) Aus Anlass des erstmaligen Wechsels der Betreuungsperson kann die Dienstnehmerin gleichzeitig mit dem Vater Karenz für die Dauer von einem Monat in Anspruch nehmen, wobei in diesem Fall der Anspruch auf Karenz ein Monat vor dem in §19 Abs.3 bzw. §21 Abs.1 genannten Zeitpunkt endet.
-(3) Beabsichtigt die Dienstnehmerin, Karenz im Anschluss an eine Karenz des Vaters in Anspruch zu nehmen, hat sie ihrem Dienstgeber spätestens drei Monate vor dem Ende der Karenz des Vaters Beginn und Dauer der Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Frist kann Karenz nach Abs.1 gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
-(4) Der Kündigungs- und Entlassungsschutz gemäß den §§13 und 16 beginnt im Fall des Abs.3 mit der Bekanntgabe, frühestens jedoch vier Monate vor Antritt des Karenzteiles.
-(5) Der Kündigungs- und Entlassungsschutz gemäß den §§13 und 16 endet vier Wochen nach dem Ende des jeweiligen Karenzteiles.
+(1) Die Karenz kann zweimal mit dem Vater geteilt werden. Jeder Teil der Karenz der Dienstnehmerin muss mindestens zwei Monate betragen. Er ist in dem in § 19 Abs. 1 festgelegten Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz des Vaters anzutreten.
+(2) Aus Anlass des erstmaligen Wechsels der Betreuungsperson kann die Dienstnehmerin gleichzeitig mit dem Vater Karenz für die Dauer von einem Monat in Anspruch nehmen, wobei in diesem Fall der Anspruch auf Karenz ein Monat vor dem in § 19 Abs. 3 bzw. § 21 Abs. 1 genannten Zeitpunkt endet.
+(3) Beabsichtigt die Dienstnehmerin, Karenz im Anschluss an eine Karenz des Vaters in Anspruch zu nehmen, hat sie ihrem Dienstgeber spätestens drei Monate vor dem Ende der Karenz des Vaters Beginn und Dauer der Karenz bekannt zu geben. Beträgt die Karenz des Vaters im Anschluss an das Beschäftigungsverbot gemäß § 7 Abs. 1 jedoch weniger als drei Monate, so hat die Dienstnehmerin Beginn und Dauer ihrer Karenz spätestens zum Ende der Frist gemäß § 7 Abs. 1 zu melden. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
+(4) Der Kündigungs- und Entlassungsschutz gemäß den §§ 13 und 16 beginnt im Fall des Abs. 3 mit der Bekanntgabe, frühestens jedoch vier Monate vor Antritt des Karenzteiles.
+(5) Der Kündigungs- und Entlassungsschutz gemäß den §§ 13 und 16 endet vier Wochen nach dem Ende des jeweiligen Karenzteiles.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40004969","since":"2005-01-01"} -->
@@ -330,21 +332,22 @@ geendet hat.
 Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Geschehnisse im Landesdienst, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere organisatorische Umstrukturierungen und Weiterbildungsmaßnahmen, zu informieren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40004975","since":"2005-01-01"} -->
+<!-- {"label":"§ 27","id":"LBG40010804","since":"2010-12-01","amended_by":"LGBl. Nr. 62/2010"} -->
 
 **6. Abschnitt**
 **Teilzeitbeschäftigung und Änderung der Lage der Arbeitszeit für Dienstnehmerinnen**
+**§ 27**
 **Anspruch auf Teilzeitbeschäftigung**
-§27. (1) Die Dienstnehmerin hat einen Anspruch auf Teilzeitbeschäftigung längstens bis zur Vollendung des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes.
+(1) Die Dienstnehmerin hat einen Anspruch auf Teilzeitbeschäftigung längstens bis zur Vollendung des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes.
 (2) Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstgeber zu vereinbaren, wobei die dienstlichen Interessen und die Interessen der Dienstnehmerin zu berücksichtigen sind.
 (3) Eine Teilzeitbeschäftigung ist nicht zulässig, wenn die Dienstnehmerin infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
-(4) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach §27 ist, dass die Dienstnehmerin mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§167 Abs.2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr.946/1811, gegeben ist und sich der Vater nicht gleichzeitig in Karenz befindet.
-(5) Die Dienstnehmerin kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens drei Monate dauern.
-(6) Die Teilzeitbeschäftigung kann frühestens im Anschluss an die Frist gemäß §7 Abs.1 und 2, einen daran anschließenden Gebührenurlaub oder eine Dienstverhinderung wegen Krankheit (Unglücksfall) angetreten werden. In diesem Fall hat die Dienstnehmerin dies dem Dienstgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach §7 Abs.1 bekannt zu geben.
-(7) Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zu einem späteren Zeitpunkt anzutreten, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens drei Monate vor dem beabsichtigten Beginn bekannt zu geben. Beträgt jedoch der Zeitraum zwischen dem Ende der Frist gemäß §7 Abs.1 und dem Beginn der beabsichtigten Teilzeitbeschäftigung weniger als drei Monate, so hat die Dienstnehmerin die Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach §7 Abs.1 bekannt zu geben.
-(8) Die Dienstnehmerin kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Sie hat dies dem Dienstgeber schriftlich spätestens drei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
-(9) Der Dienstgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies der Dienstnehmerin schriftlich spätestens drei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
-(10) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren der Dienstnehmerin sonstige, insbesondere einmalige Bezüge im Sinne des §67 Abs.1 EStG1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
+(4) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach § 27 ist, dass die Dienstnehmerin mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 167 Abs. 2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich der Vater nicht gleichzeitig in Karenz befindet.
+(5) Die Dienstnehmerin kann die Teilzeitbeschäftigung für jedes Kind nur einmal in Anspruch nehmen. Die Teilzeitbeschäftigung muss mindestens zwei Monate dauern.
+(6) Die Teilzeitbeschäftigung kann frühestens im Anschluss an die Frist gemäß § 7 Abs. 1 und 2, einen daran anschließenden Gebührenurlaub oder eine Dienstverhinderung wegen Krankheit (Unglücksfall) angetreten werden. In diesem Fall hat die Dienstnehmerin dies dem Dienstgeber einschließlich Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 7 Abs. 1 bekannt zu geben.
+(7) Beabsichtigt die Dienstnehmerin die Teilzeitbeschäftigung zu einem späteren Zeitpunkt anzutreten, hat sie dies dem Dienstgeber einschließlich Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung schriftlich spätestens drei Monate vor dem beabsichtigten Beginn bekannt zu geben. Beträgt jedoch der Zeitraum zwischen dem Ende der Frist gemäß § 7 Abs. 1 und dem Beginn der beabsichtigten Teilzeitbeschäftigung weniger als drei Monate, so hat die Dienstnehmerin die Teilzeitbeschäftigung schriftlich bis zum Ende der Frist nach § 7 Abs. 1 bekannt zu geben.
+(8) Die Dienstnehmerin kann sowohl eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Sie hat dies dem Dienstgeber schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(9) Der Dienstgeber kann sowohl eine Änderung der Teilzeitbeschäftigung (Änderung des Ausmaßes oder der Lage) als auch eine vorzeitige Beendigung jeweils nur einmal verlangen. Er hat dies der Dienstnehmerin schriftlich spätestens drei Monate, dauert die Teilzeitbeschäftigung jedoch weniger als drei Monate, spätestens zwei Monate vor der beabsichtigten Änderung oder Beendigung bekannt zu geben.
+(10) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren der Dienstnehmerin sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
 (11) Der Dienstgeber ist verpflichtet, der Dienstnehmerin auf deren Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Die Dienstnehmerin hat diese Bestätigung mit zu unterfertigen.
 (12) Die Teilzeitbeschäftigung der Dienstnehmerin endet vorzeitig mit der Inanspruchnahme einer Karenz oder Teilzeitbeschäftigung nach diesem Gesetz für ein weiteres Kind.
 
@@ -512,19 +515,20 @@ Die nach diesem Gesetz den Gemeinden obliegenden Aufgaben sind solche des eigene
 Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gemeindeverbandes an geeigneter, für die Dienstnehmerinnen und Dienstnehmer leicht zugänglicher Stelle aufzulegen oder den Dienstnehmerinnen und Dienstnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40004991","since":"2005-01-01"} -->
+<!-- {"label":"§ 43","id":"LBG40010820","since":"2010-12-01","amended_by":"LGBl. Nr. 62/2010"} -->
 
+**§ 43**
 **Verweisung**
-§43. (1) Verweisungen in den das Dienst-, Besoldungs- und Pensionsrecht der Landes- und Gemeindebediensteten regelnden Landesgesetzen auf Bestimmungen des Mutterschutzgesetzes1979 oder des Väter-Karenzgesetzes gelten ab dem in §44 Abs.1 angeführten Zeitpunkt als Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes.
+(1) Verweisungen in den das Dienst-, Besoldungs- und Pensionsrecht der Landes- und Gemeindebediensteten regelnden Landesgesetzen auf Bestimmungen des Mutterschutzgesetzes 1979 oder des Väter-Karenzgesetzes gelten ab dem in § 44 Abs. 1 angeführten Zeitpunkt als Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes.
 (2) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Landesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Soweit in diesem Gesetz auf Bundesgesetze oder Verordnungen des Bundes verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr.946/1811, zuletzt geändert durch das Bundesgesetz, BGBl.I Nr.91/2003,
-- 2. Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr.189/1955, zuletzt geändert durch das Bundesgesetz, BGBl.I Nr.18/2004, und die Kundmachung BGBl.I Nr.20/2004,
-- 3. Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr.559/1978, zuletzt geändert durch das Bundesgesetz, BGBl.I Nr.18/2004,
-- 4. Einkommensteuergesetz1988 (EStG1988), BGBl. Nr.400, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.57/2004,
-- 5. Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr.560/1978, zuletzt geändert durch das Bundesgesetz, BGBl.I Nr.18/2004,
-- 6. Mutter-Kind-Pass-Verordnung, BGBl.II Nr.470/2001,
-- 7. Zivilprozessordnung (ZPO), BGBl. Nr.113/1895, zuletzt geändert durch das Bundesgesetz, BGBl.I Nr.114/2003.
+- 1. Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 28/2010,
+- 2. Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 150/2009,
+- 3. Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 147/2009,
+- 4. Einkommensteuergesetz 1988 (EStG 1988), BGBl. Nr. 400, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 9/2010,
+- 5. Gewerbliches Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 147/2009,
+- 6. Mutter-Kind-Pass-Verordnung 2002, BGBl. II Nr. 470/2001, zuletzt geändert durch die Verordnung BGBl. II Nr. 448/2009,
+- 7. Zivilprozessordnung (ZPO), RGBl. Nr. 113/1895, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2009.
 
 ## § 44
 <!-- {"label":"§ 44","id":"LBG40006113","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
