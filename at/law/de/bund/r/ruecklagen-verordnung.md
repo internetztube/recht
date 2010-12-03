@@ -44,11 +44,12 @@ language_status: "official"
 (7) Durch Zahlung nicht in Anspruch genommene Geldmittel, die aufgrund spezieller Rechtsvorschriften auf Sonderkonten des Bundes veranlagt werden, sind innerhalb der jeweiligen Rücklage (Abs.1) jedenfalls gesondert zu erfassen und auszuweisen. Die Zweckbestimmung bleibt erhalten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40103063","since":"2009-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40123045","since":"2010-12-03","amended_by":"BGBl. II Nr. 388/2010"} -->
 
 **Rücklagenermittlung**
 §3. (1) Die Reihenfolge der Ermittlung ist so vorzunehmen, dass zuerst die Rücklagen gemäß §2 Abs.1 Z2 bis 5 festzustellen sind und dann die Rücklage der jeweiligen Untergliederung.
 (2) Die Ermittlung der Rücklagen darf nach Maßgabe des §53 BHG bis zum 30.Jänner des folgenden Finanzjahres vorgenommen werden.
+(3) Die Ermittlung gemäß Abs.1und 2 entfällt, wenn das haushaltsleitende Organ gegenüber dem Bundesminister für Finanzen schriftlich darauf verzichtet.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40103064","since":"2009-01-01"} -->
@@ -70,14 +71,17 @@ language_status: "official"
 §5. Die Rücklagen sind vom Bundesminister für Finanzen nach Arten (§2 Abs.1) und innerhalb dieser in der jeweiligen Detailgliederung auszuweisen. Darüber hinaus sind für jede Rücklageart der bis zum 30.Jänner des folgenden Finanzjahres ermittelte Stand sowie der Stand des Vorjahres und die Veränderung zum Vorjahr auszuweisen. Der Bundesminister für Finanzen hat diesen Ausweis jeweils unverzüglich den haushaltsleitenden Organen und dem Rechnungshof - diesem nur, soweit ihm dieser Ausweis nicht ohnedies bereits unmittelbar im Wege automatisierter Verfahren zugänglich ist - zu übermitteln.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40103066","since":"2009-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40123046","since":"2010-12-03","amended_by":"BGBl. II Nr. 388/2010"} -->
 
 **Rücklagenverwendung**
 §6. (1) Werden Rücklagen im Laufe eines Finanzjahres für Mehrausgaben benötigt, hat das haushaltsleitende Organ einen entsprechenden Antrag für überplanmäßige Ausgaben an den Bundesminister für Finanzen zu stellen. In diesem Antrag sind jedenfalls die siebenstellige Kennzahl der jeweiligen Rücklage sowie der jeweilige Voranschlagsansatz, bei dem die Inanspruchnahme der Rücklage erfolgt, anzugeben. Die Änderung des Rücklagenstandes durch die Verwendung der Rücklage ist durch den Bundesminister für Finanzen laufend festzuhalten und bei der Ermittlung des Rücklagenstandes nach Ablauf des Finanzjahres zusammenfassend zu berücksichtigen.
 (2) Die Inanspruchnahme der Rücklagen gemäß §2 Abs.7 hat voranschlagswirksam zu erfolgen. Alle übrigen Mehrausgaben, die durch die Verwendung von Rücklagen getätigt werden, sind durch Mehreinnahmen aus Kreditoperationen zu bedecken.
+(3) Die haushaltsleitenden Organe können die gemäß §2 ermittelten und einer Untergliederung ihres Zuständigkeitsbereiches zugeordneten Rücklagen bei gleichzeitiger Reduzierung des entsprechenden Rücklagenstandes – soweit es sich um Rücklagen gemäß §2 Abs.1 Z 2 bis 5 handelt unter Beibehaltung ihres Verwendungszweckes – in der selben Untergliederung als Ausgaben im allgemeinen Haushalt gemäß § 16 Abs.1 BHG veranschlagen; dabei ist §6 Abs.1 dritter Satz sinngemäß anzuwenden.
+(4) Die haushaltsleitenden Organe können schriftlich gegenüber dem Bundesminister für Finanzen auf die in Abs.1 und 3 vorgesehene Verwendung von Rücklagen verzichten; in diesem Fall ist der Rücklagenstand durch den Bundesminister für Finanzen entsprechend zu vermindern und §6 Abs.1 dritter Satz sinngemäß anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40103067","since":"2009-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40123047","since":"2010-12-03","amended_by":"BGBl. II Nr. 388/2010"} -->
 
 **Inkrafttreten**
-§7. Diese Verordnung tritt am 1.Jänner 2009 in Kraft und ist erstmals bei der Ermittlung der Rücklagen für das Finanzjahr 2009 anzuwenden.
+§7. (1) Diese Verordnung tritt am 1.Jänner 2009 in Kraft und ist erstmals bei der Ermittlung der Rücklagen für das Finanzjahr 2009 anzuwenden.
+(2) §3 Abs.3 sowie §6 Abs.3 und 4 jeweils in der Fassung der Verordnung BGBl. II Nr. 388/2010 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
