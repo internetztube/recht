@@ -433,9 +433,10 @@ Z 3 nicht übereinstimmt.
 (2) Die Tage des Postenlaufes werden in die jeweilige Frist eingerechnet. Fällt das Ende einer Frist auf einen Samstag, einen Sonntag oder einen anderen öffentlichen Ruhetag, hat die Wahlkommission entsprechend vorzusorgen, dass der Wahlkommission die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen können.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40024147","since":"2001-09-12"} -->
+<!-- {"label":"§ 42","id":"NOR40123340","since":"2010-12-07","amended_by":"BGBl. II Nr. 392/2010"} -->
 
-§42. Mit dem In-Kraft-Treten dieser Verordnung tritt die Apothekerkammer-Wahlordnung, BGBl. Nr.16/1982, in der geltenden Fassung BGBl. Nr.306/1991 außer Kraft.
+§ 42. (1) Mit dem In-Kraft-Treten dieser Verordnung tritt die Apothekerkammer-Wahlordnung, BGBl. Nr. 16/1982, in der geltenden Fassung BGBl. Nr. 306/1991 außer Kraft.
+(2) Die §§ 2 und 39 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 392/2010 treten mit 1. Jänner 2011 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40024148","since":"2001-09-12"} -->
