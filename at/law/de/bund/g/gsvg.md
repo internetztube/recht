@@ -430,12 +430,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der Versicherungsträger hat das Einlangen der Meldung auf Verlangen des Versicherten zu bestätigen, wenn der Vordruck für die Meldebestätigung vom Versicherten ordnungsgemäß ausgefüllt und freigemacht vorgelegt wird.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40015867","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40123278","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Auskunftspflicht der Versicherten und der Leistungs(Zahlungs)empfänger**
 § 22. (1) Die Versicherten und die Leistungsempfänger bzw. Zahlungsempfänger (§ 75) haben dem Versicherungsträger auf Anfrage über alle Umstände, die für das Versicherungsverhältnis, die Anspruchsberechtigung sowie die Prüfung und Durchsetzung von Ansprüchen nach den §§ 190 ff. maßgeblich sind, längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Versicherungsträgers auch alle Belege und Aufzeichnungen, die für diese Umstände von Bedeutung sind, zur Einsicht vorzulegen. Insbesondere haben sie alle für die Feststellung der Beiträge und für die Bemessung der Leistungen erforderlichen Auskünfte zu erteilen und die erforderlichen Steuerbescheide und sonstige Einkommensnachweise zur Einsicht vorzulegen.
 (2) Der Versicherungsträger ist berechtigt, die zuständigen Behörden zu verständigen, wenn er im Rahmen seiner Tätigkeit zu dem begründeten Verdacht gelangt, daß eine Übertretung arbeitsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
 (3) Die Versicherten sind verpflichtet, dem Versicherungsträger über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 27c) maßgebenden Umstände Auskunft zu erteilen.
+(4) Die Versicherten sind verpflichtet, dem Versicherungsträger über alle für die Einhebung der Beiträge in der Krankenversicherung von ausländischen Renten (§ 29a) maßgebenden Umstände Auskunft zu erteilen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40021909","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -624,6 +625,20 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 § 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 5% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
 (1a) Zuzüglich zu den nach Abs. 1 einzubehaltenden Beiträgen ist ein Ergänzungsbeitrag zur Finanzierung unfallbedingter Leistungen der Krankenversicherung (§ 27d) im Ausmaß von 0,1 % einzubehalten.
 (2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 201% der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen. Ebenso sind die nach Abs. 1a einbehaltenen Beiträge zu überweisen.
+
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR40123281","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+
+**Beiträge in der Krankenversicherung von mit inländischen Pensionsleistungen vergleichbaren ausländischen Renten**
+§ 29a. (1) Wird eine ausländische Rente bezogen, die vom Geltungsbereich
+- - der Verordnungen (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit und 987/2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 oder
+- - der Verordnungen (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der Gemeinschaft zu- und abwandern und 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71 oder
+- - eines auch Regelungen über die Krankenversicherung beinhaltenden bilateralen Abkommens über die soziale Sicherheit
+erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländischen Rente auf Leistungen der Krankenversicherung besteht, auch von dieser ausländischen Rente ein Krankenversicherungsbeitrag nach § 29 Abs. 1 und 1a zu entrichten. Dieser Beitrag ist in dem Zeitpunkt fällig, in dem die ausländische Rente ausgezahlt wird.
+(2) Der Versicherungsträger hat in regelmäßigen Abständen zu ermitteln, ob eine Rente nach Abs. 1 bezogen wird. Er hat deren Höhe, deren Leistungsbestandteile, die auszahlende Stelle – einschließlich allfälliger Veränderungen – festzustellen sowie zu ermitteln, in welcher Höhe Beiträge von der ausländischen Rente zu entrichten sind. Der Versicherungsträger hat über die Beitragspflicht auf Antrag des Leistungsbeziehers mit Bescheid abzusprechen (§ 194 iVm §§ 409 ff. ASVG). Werden eine oder mehrere ausländische Renten bezogen, so ist jener Pensionsversicherungsträger zuständig, bei welchem die Eigenpension fällig wurde. Kommen danach noch mehrere Pensionsversicherungsträger in Betracht, so sind nacheinander die Versicherungsträger nach dem ASVG, dem GSVG und dem BSVG zuständig.
+(3) Wird die ausländische Rente gleichzeitig mit einer inländischen Pension bezogen, ist der für die ausländische Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 und 2 von der inländischen Pension einzubehalten.
+(4) Übersteigt der von einer ausländischen Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 die Höhe der gleichzeitig bezogenen inländischen Pension, so ist, außer die ausländische Rente ist vom Geltungsbereich der Verordnungen (EWG) Nr. 1408/71 und 574/72 erfasst, dem/der Versicherten der Restbetrag vorzuschreiben.
+(5) Wird neben der ausländischen Rente keine inländische Pension bezogen, so ist der von der ausländischen Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 vorzuschreiben und vom/von der Versicherten einzuheben. Der Versicherungsträger ist berechtigt, zur Vereinfachung der Verwaltung, insbesondere bei geringfügigen Beträgen, die Vorschreibung in längeren Abständen, mindestens jedoch einmal jährlich, vorzunehmen. Die für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf die Krankenversicherungsbeiträge nach Abs. 1 anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40114543","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -3396,6 +3411,17 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 **Mitwirkung der Kammern der freien Berufe für Zwecke der Selbstversicherung nach § 14a**
 § 229e. Die Kammern der freien Berufe (gesetzliche Interessenvertretungen) haben dem Versicherungsträger für die Selbstversicherung in der Krankenversicherung nach § 14a jährlich bis spätestens Ende Jänner eines jeden Jahres eine Liste der per 1. Jänner dieses Jahres eingetragenen Mitglieder zu übermitteln und alle Änderungen hinsichtlich dieser Mitglieder einmal monatlich bekanntzugeben.
 
+## § 229f
+<!-- {"label":"§ 229f","id":"NOR40123282","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+
+**Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges ausländischer Renten (§ 29a)**
+§ 229f. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 zu Personen, die eine ausländische Rente (§ 29a Abs. 1) beziehen oder eine solche bezogen haben und die Anspruch auf Leistungen eines Krankenversicherungsträgers haben, aus den bei ihnen vorhandenen und aus einer Abgabenerklärung unmittelbar ableitbaren Daten folgende Angaben zu übermitteln:
+- 1. Namen (Familien- oder Nachname und Vorname), Anschrift, Geburtsdatum, in- und ausländische Sozialversicherungsnummer;
+- 2. Art und Höhe der ausländischen Rentenbezüge;
+- 3. rentenauszahlende Stelle.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen und für die Feststellung von Beitragspflichten nach diesem Bundesgesetz verwendet werden.
+(3) Das Verfahren der Übermittlung sowie der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten festzulegen. Die Datenübermittlungen sind vollständig in elektronischer Form im Wege des Hauptverbandes vorzunehmen.
+
 ## § 230
 <!-- {"label":"§ 230","id":"NOR40080779","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
@@ -4878,6 +4904,14 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 63/2010**
 § 332. Die §§ 149 Abs. 4 lit. c und 150 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2010 treten mit 1. September 2010 in Kraft.
 
+## § 333
+<!-- {"label":"§ 333","id":"NOR40123465","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+
+**Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 61/2010**
+§ 333. Es treten in Kraft:
+- 1. rückwirkend mit 1. Jänner 2010 die §§ 32 Abs. 1 und 2, 85 Abs. 5 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010;
+- 2. rückwirkend mit 20. April 2002 die §§ 90 Abs. 1 lit. c, 95 Abs. 1 und 2 erster und zweiter Halbsatz sowie 231a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010.
+
 ## § 334
 <!-- {"label":"§ 334","id":"NOR40120911","since":"2010-08-19","amended_by":"BGBl. I Nr. 62/2010"} -->
 
@@ -4906,6 +4940,15 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 92/2010**
 § 337. Die §§ 4 Abs. 1 Z 8 und 9, 6 Abs. 1 Z 5 und Abs. 4 Z 2 und 3, 7 Abs. 4 Z 3 und 4, Abschnitt IIa des Dritten Teiles samt Überschriften, 229f samt Überschrift, 254 lit. j bis l und 273 Abs. 6 sowie die Überschrift zum Dritten Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2010 treten mit 1. Jänner 2011 in Kraft.
+
+## § 338
+<!-- {"label":"§ 338","id":"NOR40123283","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 102/2010**
+§ 338. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2011 die §§ 14a Abs. 3, 14c Abs. 1 und Abs. 2 Z 1 sowie 14f Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2010;
+- 2. mit 1. Juli 2011 § 35 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2010.
+(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzustellen, ab wann die technischen Mittel für den Einbehalt bzw. die Einhebung von Beiträgen für ausländische Renten (§ 29a) zur Verfügung stehen. Zielsetzung dabei ist, dass Krankenversicherungsbeiträge im Sinne des § 29a ehestmöglich, tunlichst jedoch erstmals für ausländische Renten, die ab Juli 2011 ausgezahlt werden, einzubehalten bzw. einzuheben sind.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
