@@ -1475,14 +1475,14 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 - c) wenn in einer Mehrheit von gleichgelagerten Fällen der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe der festzusetzenden Abgabe steht.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40104670","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 207","id":"NOR40123067","since":"2010-12-15","amended_by":"BGBl. I Nr. 105/2010"} -->
 
 **E. Verjährung.**
-§207. (1) Das Recht, eine Abgabe festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
-(2) Die Verjährungsfrist beträgt bei den Verbrauchsteuern, bei den festen Stempelgebühren nach dem II. Abschnitt des Gebührengesetzes1957, weiters bei den Gebühren gemäß §17a des Verfassungsgerichtshofgesetzes1953 und §24 des Verwaltungsgerichtshofgesetzes1985 drei Jahre, bei allen übrigen Abgaben fünf Jahre. Soweit eine Abgabe hinterzogen ist, beträgt die Verjährungsfrist sieben Jahre. Das Recht, einen Verspätungszuschlag, Anspruchszinsen, Säumniszuschläge oder Abgabenerhöhungen festzusetzen, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
+§ 207. (1) Das Recht, eine Abgabe festzusetzen, unterliegt nach Maßgabe der nachstehenden Bestimmungen der Verjährung.
+(2) Die Verjährungsfrist beträgt bei den Verbrauchsteuern, bei den festen Stempelgebühren nach dem II. Abschnitt des Gebührengesetzes 1957, weiters bei den Gebühren gemäß § 17a des Verfassungsgerichtshofgesetzes 1953 und § 24 des Verwaltungsgerichtshofgesetzes 1985 drei Jahre, bei allen übrigen Abgaben fünf Jahre. Soweit eine Abgabe hinterzogen ist, beträgt die Verjährungsfrist zehn Jahre. Das Recht, einen Verspätungszuschlag, Anspruchszinsen, Säumniszuschläge oder Abgabenerhöhungen festzusetzen, verjährt gleichzeitig mit dem Recht auf Festsetzung der Abgabe.
 (3) Das Recht zur Verhängung von Zwangs-, Ordnungs- und Mutwillensstrafen sowie zur Anforderung von Kostenersätzen im Abgabenverfahren verjährt in einem Jahr.
-(4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben verjährt in fünf Jahren. Abs.2 zweiter Satz gilt sinngemäß.
-(5) Abs.2 zweiter Satz gilt sinngemäß für Abgaben, deren vorsätzliche Verkürzung nicht in den Anwendungsbereich des Finanzstrafgesetzes fällt.
+(4) Das Recht, den Ersatz zu Unrecht geleisteter oder die Rückzahlung zu Unrecht bezogener Beihilfen zu fordern, sowie das Recht auf Rückforderung zu Unrecht zuerkannter Erstattungen, Vergütungen oder Abgeltungen von Abgaben verjährt in fünf Jahren. Abs. 2 zweiter Satz gilt sinngemäß.
+(5) Abs. 2 zweiter Satz gilt sinngemäß für Abgaben, deren vorsätzliche Verkürzung nicht in den Anwendungsbereich des Finanzstrafgesetzes fällt.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40072307","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
@@ -1496,11 +1496,12 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (2) Bei der Erbschafts- und Schenkungssteuer unterliegenden Erwerben von Todes wegen oder Zweckzuwendungen von Todes wegen beginnt die Verjährung frühestens mit Ablauf des Jahres, in dem die Abgabenbehörde vom Erwerb oder von der Zweckzuwendung Kenntnis erlangt.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40115718","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 209","id":"NOR40123068","since":"2010-12-15","amended_by":"BGBl. I Nr. 105/2010"} -->
 
-§209. (1) Werden innerhalb der Verjährungsfrist (§207) nach außen erkennbare Amtshandlungen zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§77) von der Abgabenbehörde unternommen, so verlängert sich die Verjährungsfrist um ein Jahr. Die Verjährungsfrist verlängert sich jeweils um ein weiteres Jahr, wenn solche Amtshandlungen in einem Jahr unternommen werden, bis zu dessen Ablauf die Verjährungsfrist verlängert ist. Verfolgungshandlungen (§14 Abs.3 FinStrG, §32 Abs.2 VStG) gelten als solche Amtshandlungen.
+§ 209. (1) Werden innerhalb der Verjährungsfrist (§ 207) nach außen erkennbare Amtshandlungen zur Geltendmachung des Abgabenanspruches oder zur Feststellung des Abgabepflichtigen (§ 77) von der Abgabenbehörde unternommen, so verlängert sich die Verjährungsfrist um ein Jahr. Die Verjährungsfrist verlängert sich jeweils um ein weiteres Jahr, wenn solche Amtshandlungen in einem Jahr unternommen werden, bis zu dessen Ablauf die Verjährungsfrist verlängert ist. Verfolgungshandlungen (§ 14 Abs. 3 FinStrG, § 32 Abs. 2 VStG) gelten als solche Amtshandlungen.
 (2) Die Verjährung ist gehemmt, solange die Geltendmachung des Anspruches innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist.
-(3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens zehn Jahre nach Entstehung des Abgabenanspruches (§4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens zehn Jahre nach dem Zeitpunkt der Anzeige.
+(3) Das Recht auf Festsetzung einer Abgabe verjährt spätestens zehn Jahre nach Entstehung des Abgabenanspruches (§ 4). In den Fällen eines Erwerbes von Todes wegen oder einer Zweckzuwendung von Todes wegen verjährt das Recht auf Festsetzung der Erbschafts- und Schenkungssteuer jedoch spätestens zehn Jahre nach dem Zeitpunkt der Anzeige.
+(4) Abweichend von Abs. 3 verjährt das Recht, eine gemäß § 200 Abs. 1 vorläufige Abgabenfestsetzung wegen der Beseitigung einer Ungewissheit im Sinn des § 200 Abs. 1 durch eine endgültige Festsetzung zu ersetzen, spätestens fünfzehn Jahre nach Entstehung des Abgabenanspruches.
 
 ## § 209a
 <!-- {"label":"§ 209a","id":"NOR40062327","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
@@ -2488,7 +2489,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40119916","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 323","id":"NOR40123069","since":"2010-12-15","amended_by":"BGBl. I Nr. 105/2010"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2522,6 +2523,7 @@ Die §§212 Abs.2 und 212a Abs.9 in der Fassung des Bundesgesetzes BGBl.I Nr.180
 (24) Die §§51, 52a bis 68 sowie die §§71 bis 75 treten mit 1.Juli2010 außer Kraft. §63 ist weiterhin für die Erhebung der Erbschafts- und Schenkungssteuer anzuwenden.
 (25) §118 in der Fassung des Bundesgesetzes BGBl.I Nr.34/2010 tritt mit 1.Jänner2011 in Kraft.
 (26) §14 Abs.2 tritt mit 1.Juli 2010 in Kraft. §14 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.58/2010 ist anzuwenden, wenn das Insolvenzverfahren nach dem 30.Juni 2010 eröffnet wurde. Davon unberührt ist §14 Abs.2 in der Fassung vor dem Bundesgesetz BGBl.I Nr.58/2010 für Insolvenzverfahren, die vor dem 1.Juli eröffnet werden, anzuwenden.
+(27) Die §§207 Abs.2 und 209 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.105/2010 sind erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31.Dezember2002 entstanden ist.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
