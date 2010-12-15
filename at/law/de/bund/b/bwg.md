@@ -3675,7 +3675,7 @@ Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40120646","since":"2010-08-19","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 107","id":"NOR40123203","since":"2010-12-15","amended_by":"BGBl. I Nr. 104/2010"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3751,6 +3751,7 @@ Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b
 (67) § 2 Z 72, § 3 Abs. 1 Z 3, § 32 Abs. 4 Z 1 und 3, § 39 Abs. 2b, § 40 Abs. 2, § 40 Abs. 2d und Abs. 3, Abs. 4 Z 1 und Abs. 8, die Überschrift vor § 40a und § 40a, § 40b Abs. 1, § 41 Abs. 1, Abs. 2, Abs. 3b, Abs. 4 und Abs. 8, § 42 Abs. 1 und Abs. 4 Z 3, § 77 Abs. 5, § 78 Abs. 9, § 93 Abs. 3 Z 4, § 98 Abs. 5, § 99 Abs. 1 und 2 und § 108 Z3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2010 treten mit 1. Juli 2010 in Kraft. § 98 Abs. 2 Z 6 und § 99 Z 8 treten mit Ablauf des 30. Juni 2010 außer Kraft.
 (68) § 5 Abs. 1 Z 6, § 28a Abs. 3 Z 1, § 82 Abs. 1 und § 93a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 (69) Der III., XIV. und XXIV. Abschnitt der Gliederung, § 2 Z 9c, Z 23 lit. h und Z 57c, § 3 Abs. 8, § 18 samt Überschrift, § 21b Abs. 3 Z 5, § 21b Abs. 4a, § 21g Abs. 1 und 5, § 22b Abs. 9 Z 3 und Abs. 10, § 22d Abs. 1, 2, 10 und 11, § 22f Abs. 3 bis 9, § 22l Abs. 3, § 23 Abs. 1 Z 2 und 3a, Abs. 4a und 4b, 14 und 17, § 24 Abs. 2, § 25 Abs. 2, § 27, § 29a Abs. 3, Anlage 2 zu § 43 (Anm.: von Novelle nicht betroffen), § 69 Abs. 4 und 5, § 69b Z 7 bis 9, § 70 Abs. 2, 4b, 4c und 11, § 73 Abs. 1 Z 19, § 74 Abs. 3 Z 1, § 75 Abs. 1 Z 5, § 77 Abs. 5, 8 und 9, § 77a, §§ 77b und 77c samt Überschriften, § 97 Abs. 1 Z 6, § 98 Abs. 2 Z 4b und 7, § 103e Z 12, § 103f Z 2, § 103n Z 1 bis 6 und § 105 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2010 treten mit 31. Dezember 2010 in Kraft. § 103e Z 14 tritt mit Ablauf des 30. Dezember 2010 außer Kraft.
+(71) § 41 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2010 tritt mit 1. Jänner 2011 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
