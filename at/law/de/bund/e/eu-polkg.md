@@ -466,6 +466,11 @@ zu verwenden.
 **Verweisungen**
 § 44. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden. Verweise auf andere Rechtsnormen beziehen sich auf die Rechtsnorm zum Zeitpunkt der Kundmachung des Verweises nach diesem Bundesgesetz.
 
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40123083","since":"2010-12-15","amended_by":"BGBl. I Nr. 105/2010"} -->
+
+§ 44a. § 5 Abs. 3 wird vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen vollzogen.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40113896","since":"2010-01-01"} -->
 
@@ -473,10 +478,11 @@ zu verwenden.
 § 45. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40113897","since":"2010-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40123082","since":"2010-12-15","amended_by":"BGBl. I Nr. 105/2010"} -->
 
 **Inkrafttreten**
-§ 46. Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
+§ 46. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
+(2) § 5 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 105/2010, tritt mit 1. Dezember 2010 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40113898","since":"2010-01-01"} -->
