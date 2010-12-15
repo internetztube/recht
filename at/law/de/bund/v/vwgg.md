@@ -179,10 +179,10 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (2) Auch wenn in der Beschwerde Mitbeteiligte nicht bezeichnet sind, ist von Amts wegen darauf Bedacht zu nehmen, daß alle Mitbeteiligten gehört werden und Gelegenheit zur Wahrung ihrer Rechte erhalten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40095661","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40123204","since":"2010-12-15","amended_by":"BGBl. I Nr. 98/2010"} -->
 
 § 22. In Angelegenheiten der Bundesverwaltung kann der zuständige Bundesminister, in Angelegenheiten der Landesverwaltung die zuständige Landesregierung an Stelle eines anderen beschwerdeführenden staatlichen Organs oder einer anderen belangten Behörde jederzeit in das Verfahren eintreten. Dies gilt nicht
-- 1. wenn in einer Angelegenheit des eigenes Wirkungsbereiches eines Selbstverwaltungskörpers ein Organ dieses Selbstverwaltungskörpers belangte Behörde ist oder
+- 1. wenn in einer Angelegenheit des eigenen Wirkungsbereiches eines Selbstverwaltungskörpers ein Organ dieses Selbstverwaltungskörpers belangte Behörde ist oder
 - 2. wenn die belangte Behörde oder deren Mitglieder in Ausübung ihres Amtes an keine Weisungen gebunden sind.
 
 ## § 23
