@@ -1107,10 +1107,10 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt für Eisenbahnen und Bergbau jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt für Eisenbahnen und Bergbau alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40016383","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 43","id":"NOR40123291","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Auskunftspflicht der Versicherten und der Zahlungs(Leistungs)empfänger**
-§ 43. (1) Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, den Versicherungsträgern über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 332 ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
+§ 43. (1) Die Versicherten sowie die Zahlungs-(Leistungs-)empfänger/innen sind verpflichtet, den Versicherungsträgern über alle für das Versicherungsverhältnis, für die Beitragspflicht und für die Prüfung oder die Durchsetzung von Ansprüchen nach den §§ 332 ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
 (2) Die gemäß § 4 Abs. 4 versicherten Personen sind verpflichtet, dem Dienstgeber im Sinne des § 4 Abs. 4 Z 1 und 2 Auskunft über das Bestehen einer die Pflichtversicherung gemäß § 4 Abs. 4 ausschließenden anderen Pflichtversicherung auf Grund ein und derselben Tätigkeit zu erteilen. Die §§ 111 bis 113 sind anzuwenden.
 (3) Die Versicherten sind verpflichtet, dem Krankenversicherungsträger über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 51d) maßgebenden Umstände Auskunft zu erteilen.
 
@@ -1716,6 +1716,20 @@ der auszuzahlenden Leistung. Zu den Pensionen sowie zu den Pensionssonderzahlung
 - 3. Die Summe des nach Z 2 ermittelten Beitragsaufkommens für alle Gebiets- und Betriebskrankenkassen (ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe) ist im gleichen Verhältnis wie die Beiträge gemäß Z 1 aufzuteilen.
 - 4. Die Summe der Beträge gemäß Z 1 und 3 abzüglich der Beträge gemäß Z 2 für jede einzelne Gebiets- und Betriebskrankenkasse bildet die Grundlage für den Aufteilungsschlüssel.
 Der Hauptverband hat die vorschußweise einlangenden Beiträge nach dem 20. eines jeden Kalendermonates vorläufig nach einem Schlüssel aufzuteilen und an die zuständigen Träger der Krankenversicherung zu überweisen, der jährlich bis zum 30. November für das Folgejahr nach den gleichen Grundsätzen wie der endgültige Schlüssel nach den jeweils aktuellsten Daten festzusetzen ist. Der Ausgleich ist innerhalb von zwei Monaten nach dem Inkrafttreten der jeweiligen Verordnung vorzunehmen. Hinsichtlich der Bevorschussung der Beiträge gemäß Abs. 2 zweiter und dritter Satz und des Ausgleiches für ein Kalenderjahr ist entsprechend vorzugehen.
+
+## § 73a
+<!-- {"label":"§ 73a","id":"NOR40123293","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+
+**Beiträge in der Krankenversicherung von mit inländischen Pensionsleistungen vergleichbaren ausländischen Renten**
+§ 73a. (1) Wird eine ausländische Rente bezogen, die vom Geltungsbereich
+- – der Verordnungen (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit und 987/2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 oder
+- – der Verordnungen (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der Gemeinschaft zu- und abwandern und 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71 oder
+- – eines auch Regelungen über die Krankenversicherung beinhaltenden bilateralen Abkommens über die soziale Sicherheit
+erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländischen Rente auf Leistungen der Krankenversicherung besteht, auch von dieser ausländischen Rente ein Krankenversicherungsbeitrag nach § 73 Abs. 1 und 1a zu entrichten. Dieser Beitrag ist in dem Zeitpunkt fällig, in dem die ausländische Rente ausgezahlt wird.
+(2) Der Pensionsversicherungsträger, der eine inländische Pension auszuzahlen hat, hat in regelmäßigen Abständen zu ermitteln, ob eine Rente nach Abs. 1 bezogen wird. Er hat deren Höhe, deren Leistungsbestandteile, die auszahlende Stelle einschließlich allfälliger Veränderungen festzustellen sowie zu ermitteln, in welcher Höhe Beiträge von der ausländischen Rente zu entrichten sind. Der Krankenversicherungsträger hat über die Beitragspflicht auf Antrag des Leistungsbeziehers mit Bescheid abzusprechen (§§ 409 ff.). Werden eine oder mehrere ausländische Renten bezogen, so ist jener Pensionsversicherungsträger zuständig, bei welchem die Eigenpension fällig wurde. Kommen danach noch mehrere Pensionsversicherungsträger in Betracht, so sind nacheinander die Versicherungsträger nach dem ASVG, dem GSVG und dem BSVG zuständig.
+(3) Wird die ausländische Rente gleichzeitig mit einer inländischen Pension bezogen, hat der die inländische Pension auszahlende Pensionsversicherungsträger den für die ausländische Rente zu entrichtenden Krankenversicherungsbeitrag nach Abs. 1 und 2 von der inländischen Pension einzubehalten und unmittelbar an den zuständigen Krankenversicherungsträger abzuführen.
+(4) Übersteigt der von einer ausländischen Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 die Höhe der gleichzeitig bezogenen inländischen Pension, so ist, außer die ausländische Rente ist vom Geltungsbereich der Verordnungen (EWG) Nr. 1408/71 und 574/72 erfasst, dem/der Versicherten der Restbetrag vom zuständigen Krankenversicherungsträger vorzuschreiben.
+(5) Wird neben der ausländischen Rente keine inländische Pension bezogen, so ist der Krankenversicherungsträger zur Vorschreibung des von der ausländischen Rente zu entrichtenden Krankenversicherungsbeitrages nach Abs. 1 und zur Einhebung vom/von der Versicherten verpflichtet. Der Krankenversicherungsträger ist berechtigt, zur Vereinfachung der Verwaltung, insbesondere bei geringfügigen Beträgen, die Vorschreibung in längeren Abständen, mindestens jedoch einmal jährlich, vorzunehmen. Die für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf die Krankenversicherungsbeiträge nach Abs. 1 anzuwenden.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40121003","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -7072,6 +7086,17 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 **Mitwirkung bei der Feststellung des gewöhnlichen Aufenthalts im Inland**
 § 459f. Die Fremdenpolizeibehörden und die Niederlassungs- und Aufenthaltsbehörden haben den Trägern der Pensionsversicherung auf Anfrage alle maßgebenden Informationen, insbesondere jene zur Feststellung und Überprüfung des gewöhnlichen Aufenthalts im Inland und dessen Rechtmäßigkeit, über tatsächlich verfügbare Unterhaltsmittel, getrennt nach der Bezugsquelle (wie Erwerbs- oder Pensionseinkommen, Unterhalt, Sachleistungen, Leistungen der Sozialhilfe, Haftungen oder Leistungen aus einer Haftungserklärung oder Patenschaftserklärung oder Verpflichtungserklärung), und über die Angehörigeneigenschaft, zu übermitteln, soweit diese Informationen den Behörden vorliegen und für ihre Entscheidung relevant waren.
 
+## § 459g
+<!-- {"label":"§ 459g","id":"NOR40123304","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+
+**Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges ausländischer Renten (§ 73a)**
+§ 459g. (1) Die Abgabenbehörden des Bundes haben den Trägern der Sozialversicherung nach Maßgabe des Abs. 3 zu Personen, die eine ausländische Rente (§ 73a Abs. 1) beziehen oder eine solche bezogen haben und die Anspruch auf Leistungen eines Krankenversicherungsträgers haben, aus den bei ihnen vorhandenen und aus einer Abgabenerklärung unmittelbar ableitbaren Daten folgende Angaben zu übermitteln:
+- 1. Namen (Familien- oder Nachname und Vorname), Anschrift, Geburtsdatum, in- und ausländische Sozialversicherungsnummer;
+- 2. Art und Höhe der ausländischen Rentenbezüge;
+- 3. rentenauszahlende Stelle.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen und für die Feststellung von Beitragspflichten nach diesem Bundesgesetz verwendet werden.
+(3) Das Verfahren der Übermittlung sowie der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten festzulegen. Die Datenübermittlungen sind vollständig in elektronischer Form im Wege des Hauptverbandes vorzunehmen.
+
 ## § 460
 <!-- {"label":"§ 460","id":"NOR40080734","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
@@ -10026,6 +10051,18 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 92/2010**
 § 656. § 572 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2010 tritt mit 1. Jänner 2011 in Kraft.
+
+## § 657
+<!-- {"label":"§ 657","id":"NOR40123306","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 102/2010 (74. Novelle)**
+§ 657. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2011 die §§ 8 Abs. 1 Z 3 lit. m, 10 Abs. 2 und 5, 12 Abs. 1, 28 Z 2 lit. i, 31a Abs. 4, 35 Abs. 2, 74 Abs. 2a und 3, 82 Abs. 1, 122 Abs. 2, 175 Abs. 5 Z 3, 181 Abs. 4 und 335 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2010;
+- 2. mit 1. Juli 2011 die §§ 31 Abs. 5 Z 11, 58 Abs. 2 und 129 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2010;
+- 3. rückwirkend mit 1. September 2010 die §§ 343 Schlussteil, 343d Abs. 1 Z 3, 347 Abs. 1 und 2 sowie § 652 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2010.
+(2) Die Verordnung des Bundesministers für Gesundheit über die Geschäftsordnungen der Schiedskommissionen (Schiedskommissionsverordnung 2010 – SchKV 2010) kann in Umsetzung der §§ 344 und 652 ASVG in der Fassung des Bundesgesetzes über die Stärkung der ambulanten öffentlichen Gesundheitsversorgung, BGBl. I Nr. 61/2010, rückwirkend mit 1. September 2010 in Kraft treten.
+(3) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzustellen, ab wann die technischen Mittel für den Einbehalt bzw. die Einhebung von Beiträgen für ausländische Renten (§ 73a) zur Verfügung stehen. Zielsetzung dabei ist, dass Krankenversicherungsbeiträge im Sinne des § 73a ehestmöglich, tunlichst jedoch erstmals für ausländische Renten, die ab Juli 2011 ausgezahlt werden, einzubehalten bzw. einzuheben sind.
+(4) Ausgenommen bei Ausgleichszulagenbezieher/inne/n obliegt es abweichend von § 73a Abs. 2 erster, zweiter, vierter und fünfter Satz den Krankenversicherungsträgern, hinsichtlich jener inländischen Pensionsbezieher/innen, deren Stichtag vor dem 1. Jänner 2011 liegt, auf Basis der von den Pensionsversicherungsträgern zur Verfügung gestellten Datenlage betreffend Bezieher/innen ausländischer Pensionen festzustellen, in welcher Höhe ein Krankenversicherungsbeitrag von der ausländischen Rente zu entrichten ist. Die Krankenversicherungsträger haben dem für den Einbehalt zuständigen Pensionsversicherungsträger die Höhe des einzubehaltenden Betrages mitzuteilen. Erstmalige Sachverhaltsfeststellungen betreffend Pensionen mit Stichtag vor dem 1. Jänner 2011, die zum 31. Dezember 2011 noch nicht abgeschlossen sind, sind vom Krankenversicherungsträger weiter zu führen. Ab 1. Jänner 2012 sind sämtliche abgeschlossenen Sachverhaltsfeststellungen vom zuständigen Pensionsversicherungsträger zu übernehmen und allfällige Veränderungen von diesem festzustellen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
