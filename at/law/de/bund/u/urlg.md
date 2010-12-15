@@ -195,7 +195,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 § 18. Gesetzliche Vorschriften, Kollektivverträge, Arbeits- (Dienst)ordnungen, Betriebsvereinbarungen oder Arbeitsverträge, die den Anspruch auf Pflegefreistellung im Sinne des § 16 günstiger regeln, bleiben insoweit unberührt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40112817","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40123060","since":"2010-12-15","amended_by":"BGBl. I Nr. 100/2010"} -->
 
 **Inkrafttreten**
 § 19. (1) § 16 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -208,9 +208,10 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 (8) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2001 ereignen.
 (9) Die §§ 4 Abs. 5 letzter Satz, 10 Abs. 4 und 16 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
 (10) § 16 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
+(11) § 1 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I. Nr. 100/2010 tritt mit 1. Jänner 2011 in Kraft.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12097996","since":"1976-08-04"} -->
+<!-- {"label":"Art. 8","id":"NOR40123061","since":"2010-12-15","amended_by":"BGBl. I Nr. 100/2010"} -->
 
 **Artikel VIII**
 **Außerkrafttreten von Vorschriften**
@@ -222,6 +223,7 @@ ferner, insoweit nicht die Länder gemäß Art. 21 B VG zur Regelung zuständig 
 - 4. das Arbeiterurlaubsgesetz 1959, BGBl. Nr. 24,
 - 5. das Bundesgesetz vom 13. Mai 1964, BGBl. Nr. 108, betreffend Erkrankung während des Urlaubes.
 (2) Soweit in anderen Bundesgesetzen auf die durch dieses Bundesgesetz aufgehobenen Vorschriften verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
+(3) § 1 Abs. 3 tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR40014739","since":"2001-01-01","amended_by":"BGBl. I Nr. 7/2001"} -->
