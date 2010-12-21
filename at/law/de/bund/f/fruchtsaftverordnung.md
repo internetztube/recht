@@ -13,9 +13,9 @@ language_status: "official"
 # Fruchtsaftverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40049812","since":"2004-02-17"} -->
+<!-- {"label":"§ 1","id":"NOR40124886","since":"2010-12-21","amended_by":"BGBl. II Nr. 441/2010"} -->
 
-§1. Im Sinne dieser Verordnung ist
+§ 1. Im Sinne dieser Verordnung ist
 - 1. “Frucht”:
 alle Früchte. Früchte von Gemüse gelten nicht als Frucht im Sinne dieser Verordnung;
 - 2. “Fruchtmark”:
@@ -26,15 +26,15 @@ das aus Fruchtmark durch physikalisches Abtrennen eines bestimmten Teils des nat
 das aus den genießbaren Teilen von Früchten der gleichen Art ohne Abtrennen des Saftes gewonnene Erzeugnis; bei Zitrusfrüchten sind Fruchtfleisch oder Zellen ferner die aus dem Endokarp gewonnenen Saftsäcke.
 - 5.
   - a) “Fruchtsaft”: das gärfähige, jedoch nicht gegorene, aus gesunden und reifen Früchten (frisch oder durch Kälte haltbar gemacht) einer oder mehrerer Fruchtarten gewonnene Erzeugnis, das die für den Saft dieser Frucht/Früchte charakteristische Farbe, das dafür charakteristische Aroma und den dafür charakteristischen Geschmack besitzt. Aus dem Saft stammendes Aroma, Fruchtfleisch und Zellen, die bei der Verarbeitung abgetrennt werden, dürfen demselben Saft wieder hinzugefügt werden; bei Zitrusfrüchten stammt der Fruchtsaft vom Endokarp; Limettensaft kann jedoch gemäß den nach redlichem Handelsbrauch üblichen Verfahren, die es ermöglichen, das Vorhandensein von Bestandteilen der äußeren Fruchtteile im Saft so weit wie möglich einzuschränken, auch aus der ganzen Frucht hergestellt werden;
-  - b) “Fruchtsaft aus Fruchtsaftkonzentrat”: das Erzeugnis, das gewonnen wird, indem das dem Saft bei der Konzentrierung entzogene Wasser dem Fruchtsaftkonzentrat wieder hinzugefügt wird und die dem Saft verlorengegangenen Aromastoffe sowie gegebenenfalls Fruchtfleisch und Zellen, die beim Prozess der Herstellung des betreffenden Fruchtsafts oder von Fruchtsaft derselben Art zurückgewonnen wurde, zugesetzt werden. Das zugefügte Wasser muss, insbesondere unter chemischen, mikrobiologischen und organoleptischen Gesichtspunkten, die geeigneten Eigenschaften besitzen, um die wesentlichen Merkmale des Saftes zu gewährleisten; das auf diese Art gewonnene Erzeugnis muss im Vergleich zu einem durchschnittlichen, aus Früchten derselben Art gemäß lit.a) gewonnenen Saft zumindest gleichartige organoleptische und analytische Eigenschaften aufweisen;
+  - b) “Fruchtsaft aus Fruchtsaftkonzentrat”: das Erzeugnis, das gewonnen wird, indem das dem Saft bei der Konzentrierung entzogene Wasser dem Fruchtsaftkonzentrat wieder hinzugefügt wird und die dem Saft verlorengegangenen Aromastoffe sowie gegebenenfalls Fruchtfleisch und Zellen, die beim Prozess der Herstellung des betreffenden Fruchtsafts oder von Fruchtsaft derselben Art zurückgewonnen wurde, zugesetzt werden. Das zugefügte Wasser muss, insbesondere unter chemischen, mikrobiologischen und organoleptischen Gesichtspunkten, die geeigneten Eigenschaften besitzen, um die wesentlichen Merkmale des Saftes zu gewährleisten; das auf diese Art gewonnene Erzeugnis muss im Vergleich zu einem durchschnittlichen, aus Früchten derselben Art gemäß lit. a) gewonnenen Saft zumindest gleichartige organoleptische und analytische Eigenschaften aufweisen. Die Mindestbrixwerte für Fruchtsäfte aus Fruchtsaftkonzentrat sind in der Anlage 2 angegeben;
 - 6. “Konzentrierter Fruchtsaft”(“Fruchtsaftkonzentrat”):
 das aus dem Saft einer bzw. mehrerer Fruchtarten durch physikalischen Entzug eines bestimmten Teils des natürlichen Wassergehalts gewonnene Erzeugnis; das zur Abgabe an den Letztverbraucher bestimmte Erzeugnis muss mindestens auf das halbe Volumen des ursprünglichen Saftes eingedickt sein;
 - 7. “Fruchtnektar”:
   - a) das gärfähige, jedoch nicht gegorene, durch Zusatz von Wasser und Zuckerarten und/oder Honig zu Fruchtsäften, Fruchtsäften aus Fruchtsaftkonzentrat, konzentrierten Fruchtsäften, getrockneten Fruchtsäften, Fruchtmark oder einem Gemisch dieser Erzeugnisse hergestellte Erzeugnis, das den in der Anlage festgelegten Anforderungen zu entsprechen hat;
-der Zusatz von Zuckerarten und/oder Honig ist bis zu höchstens 20% des Gesamtgewichts des fertigen Erzeugnisses zugelassen;
-als Honig gilt das in der Honigverordnung, BGBl.II Nr.40/2004, beschriebene Erzeugnis;
-bei der Herstellung von Fruchtnektaren ohne Zusatz von Zuckerarten oder mit geringem Energiegehalt können die Zuckerarten gemäß der Süßungsmittelverordnung, BGBl. Nr.547/1996, in der jeweils geltenden Fassung, ganz oder teilweise durch Süßungsmittel ersetzt werden;
-  - b) in Abweichung von lit.a) können die in der Anlage unter den Abschnitten II und III genannten Früchte sowie Marillen (Aprikosen) einzeln sowie untereinander gemischt zur Herstellung von Nektaren ohne Zusatz von Zuckerarten, Honig und/oder Süßungsmitteln verwendet werden.
+der Zusatz von Zuckerarten und/oder Honig ist bis zu höchstens 20 % des Gesamtgewichts des fertigen Erzeugnisses zugelassen;
+als Honig gilt das in der Honigverordnung, BGBl. II Nr. 40/2004, beschriebene Erzeugnis;
+bei der Herstellung von Fruchtnektaren ohne Zusatz von Zuckerarten oder mit geringem Energiegehalt können die Zuckerarten gemäß der Süßungsmittelverordnung, BGBl. Nr. 547/1996, in der jeweils geltenden Fassung, ganz oder teilweise durch Süßungsmittel ersetzt werden;
+  - b) in Abweichung von lit. a) können die in der Anlage unter den Abschnitten II und III genannten Früchte sowie Marillen (Aprikosen) einzeln sowie untereinander gemischt zur Herstellung von Nektaren ohne Zusatz von Zuckerarten, Honig und/oder Süßungsmitteln verwendet werden.
 - 8. “Getrockneter Fruchtsaft”(“Fruchtsaftpulver”):
 das aus dem Saft einer bzw. mehrerer Fruchtarten durch physikalischen Entzug nahezu des gesamten natürlichen Wassergehalts hergestellte Erzeugnis.
 
@@ -127,119 +127,94 @@ Schlussbestimmungen
 § 10. Mit In-Kraft-Treten dieser Verordnung tritt die Fruchtsaftverordnung, BGBl. Nr. 635/1996, außer Kraft.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40049822","since":"2004-02-17"} -->
+<!-- {"label":"§ 11","id":"NOR40124887","since":"2010-12-21","amended_by":"BGBl. II Nr. 441/2010"} -->
 
 § 11. (1) Erzeugnisse, die nicht den Bestimmungen dieser Verordnung, jedoch den Bestimmungen der Fruchtsaftverordnung, BGBl. Nr. 635/1996, entsprechen, dürfen bis zum 12. Juli 2004 in Verkehr gebracht werden.
 (2) Erzeugnisse, die nicht dieser Verordnung entsprechen, aber vor dem 12. Juli 2004 entsprechend den Bestimmungen der Fruchtsaftverordnung, BGBl. Nr. 635/1996, etikettiert wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr gebracht werden.
-(3) Durch diese Verordnung wird die Richtlinie 2001/112/EG des Rates vom 20. Dezember 2001 über Fruchtsäfte und gleichartige Erzeugnisse für die menschliche Ernährung, ABl. Nr. L 10 vom 12. Jänner 2002, in österreichisches Recht umgesetzt.
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 441/2010)
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40124890","since":"2010-12-21","amended_by":"BGBl. II Nr. 441/2010"} -->
+
+§ 12. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union umgesetzt:
+- - Richtlinie 2001/112/EG der Kommission vom 20. Dezember 2001 über Fruchtsäfte und bestimmte gleichartige Erzeugnisse für die menschliche Ernährung, ABl. Nr. L 10 vom 12. Jänner 2002,
+- - Richtlinie 2009/106/EG der Kommission vom 14. August 2009 zur Änderung der Richtlinie 2001/112/EG des Rates über Fruchtsäfte und bestimmte gleichartige Erzeugnisse für die menschliche Ernährung, ABl. Nr. L 212 vom 15. August 2009.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40049823","since":"2004-02-17"} -->
+<!-- {"label":"Anl. 1","id":"NOR40124888","since":"2010-12-21","amended_by":"BGBl. II Nr. 441/2010"} -->
 
-ANLAGE
-BESONDERE VORSCHRIFTEN FÜR FRUCHTNEKTAR
-____________________________________________________________________
-Mindestgehalt an
-Fruchtsaft
-und/oder
-Fruchtnektar aus Fruchtmark (in%
-des fertigen
-Erzeugnisses
-____________________________________________________________________
-I. Früchten mit saurem Saft, die zum unmittelbaren Genuss nicht
-geeignet sind:
-____________________________________________________________________
-Passionsfrucht 25
-____________________________________________________________________
-Quito-Orangen 25
-____________________________________________________________________
-schwarze Johannisbeeren/Ribiseln 25
-____________________________________________________________________
-weiße Johannisbeeren/Ribiseln 25
-____________________________________________________________________
-rote Johannisbeeren/Ribiseln 25
-____________________________________________________________________
-Stachelbeeren 30
-____________________________________________________________________
-Sanddorn 25
-____________________________________________________________________
-Schlehen 30
-____________________________________________________________________
-Pflaumen 30
-____________________________________________________________________
-Zwetschgen 30
-____________________________________________________________________
-Ebereschen 30
-____________________________________________________________________
-Hagebutten 40
-____________________________________________________________________
-Sauerkirschen/Weichseln 35
-____________________________________________________________________
-andere Kirschen 40
-____________________________________________________________________
-Heidelbeeren 40
-____________________________________________________________________
-Holunderbeeren 50
-____________________________________________________________________
-Himbeeren 40
-____________________________________________________________________
-Aprikosen/Marillen 40
-____________________________________________________________________
-Erdbeeren 40
-____________________________________________________________________
-Brombeeren 40
-____________________________________________________________________
-Preiselbeeren 30
-____________________________________________________________________
-Quitten 50
-____________________________________________________________________
-Zitronen und Limetten 25
-____________________________________________________________________
-andere Früchte dieser Kategorie 25
-____________________________________________________________________
-II. säurearmen oder sehr aromatischen Früchten oder Früchten, die
-viel Fruchtfleisch enthalten, und die zum unmittelbaren Genuss nicht
-geeignet sind:
-____________________________________________________________________
-Mangos 25
-____________________________________________________________________
-Bananen 25
-____________________________________________________________________
-Guaven 25
-____________________________________________________________________
-Papayas 25
-____________________________________________________________________
-Litschis 25
-____________________________________________________________________
-Acerolas 25
-____________________________________________________________________
-Stachelannonen 25
-____________________________________________________________________
-Netzannonen 25
-____________________________________________________________________
-Cherimoyas 25
-____________________________________________________________________
-Granatäpfel 25
-____________________________________________________________________
-Kaschuäpfel 25
-____________________________________________________________________
-Mombinpflaumen 25
-____________________________________________________________________
-Imbus 25
-____________________________________________________________________
-andere Früchte dieser Kategorie 25
-____________________________________________________________________
-III. Früchten mit zum unmittelbaren Genuss geeignetem Saft:
-____________________________________________________________________
-Äpfel 50
-____________________________________________________________________
-Birnen 50
-____________________________________________________________________
-Pfirsiche 50
-____________________________________________________________________
-Zitrusfrüchte, außer Zitronen und Limetten 50
-____________________________________________________________________
-Ananas 50
-____________________________________________________________________
-andere Früchte dieser Kategorie 50
-____________________________________________________________________
+**ANLAGE 1**
+**BESONDERE VORSCHRIFTEN FÜR FRUCHTNEKTAR**
+| Fruchtnektar aus | Mindestgehalt an Fruchtsaft und/oder Fruchtmark (in % des fertigen Erzeugnisses |
+| I. Früchten mit saurem Saft, die zum unmittelbaren Genuss nicht geeignet sind: |
+| Passionsfrucht | 25 |
+| Quito-Orangen | 25 |
+| schwarze Johannisbeeren/Ribiseln | 25 |
+| weiße Johannisbeeren/Ribiseln | 25 |
+| rote Johannisbeeren/Ribiseln | 25 |
+| Stachelbeeren | 30 |
+| Sanddorn | 25 |
+| Schlehen | 30 |
+| Pflaumen | 30 |
+| Zwetschgen | 30 |
+| Ebereschen | 30 |
+| Hagebutten | 40 |
+| Sauerkirschen/Weichseln | 35 |
+| andere Kirschen | 40 |
+| Heidelbeeren | 40 |
+| Holunderbeeren | 50 |
+| Himbeeren | 40 |
+| Aprikosen/Marillen | 40 |
+| Erdbeeren | 40 |
+| Brombeeren | 40 |
+| Preiselbeeren | 30 |
+| Quitten | 50 |
+| Zitronen und Limetten | 25 |
+| andere Früchte dieser Kategorie | 25 |
+| II. säurearmen oder sehr aromatischen Früchten oder Früchten, die viel Fruchtfleisch enthalten, und die zum unmittelbaren Genuss nicht geeignet sind: |
+| Mangos | 25 |
+| Bananen | 25 |
+| Guaven | 25 |
+| Papayas | 25 |
+| Litschis | 25 |
+| Acerolas | 25 |
+| Stachelannonen | 25 |
+| Netzannonen | 25 |
+| Cherimoyas | 25 |
+| Granatäpfel | 25 |
+| Kaschuäpfel | 25 |
+| Mombinpflaumen | 25 |
+| Imbus | 25 |
+| andere Früchte dieser Kategorie | 25 |
+| III. Früchten mit zum unmittelbaren Genuss geeignetem Saft: |
+| Äpfel | 50 |
+| Birnen | 50 |
+| Pfirsiche | 50 |
+| Zitrusfrüchte, außer Zitronen und Limetten | 50 |
+| Ananas | 50 |
+| andere Früchte dieser Kategorie | 50 |
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40124889","since":"2010-12-21","amended_by":"BGBl. II Nr. 441/2010"} -->
+
+**Anlage 2**
+| Gebräuchlicher Name der Frucht | Botanischer Name | Mindestbrixwerte für rückverdünnten Fruchtsaft und rückverdünntes Fruchtmark |
+| Apfel (*) | Malus domestica Borkh. | 11,2 |
+| Aprikose/Marille (**) | Prunus armeniaca L. | 11,2 |
+| Banane (**) | Musa sp. | 21,0 |
+| Schwarze Johannisbeere/Ribisel (*) | Ribes nigrum L. | 11,6 |
+| Weintraube (*) | Vitis vinifera L. oder deren Hybride Vitis labrusca L. oder deren Hybride | 15,9 |
+| Grapefruit (*) | Citrus x paradisi Macfad. | 10,0 |
+| Guave (**) | Psidium guajava L. | 9,5 |
+| Zitrone (*) | Citrus limon (L.)Burm.f. | 8,0 |
+| Mango (**) | Mangifera indica L. | 15,0 |
+| Orange (*) | Citrus sinensis (L.) Osbeck | 11,2 |
+| Passionsfrucht (*) | Passiflora edulis Sims | 13,5 |
+| Pfirsich (**) | Prunus persica (L.) Batsch var. persica | 10,0 |
+| Birne (**) | Pyrus communis L. | 11,9 |
+| Ananas (*) | Ananas comosus (L.) Merr. | 12,8 |
+| Himbeere (*) | Rubus idaeus L. | 7,0 |
+| Sauerkirsche/Weichsel (*) | Prunus cerasus L. | 13,5 |
+| Erdbeere (*) | Fragaria x ananassa Duch. | 7,0 |
+| Mandarine (*) | Citrus reticulata Blanco | 11,2 |
+Bei Fruchtsaft aus Fruchtsaftkonzentrat, der aus einer in der obigen Liste nicht aufgeführten Frucht hergestellt wurde, ist der Mindestbrixwert des rückverdünnten Fruchtsafts der Brixwert des Saftes, der aus der zur Herstellung des Konzentrats verwendeten Frucht extrahiert wurde. Für die mit einem Sternchen (*) gekennzeichneten Erzeugnisse, die als Saft erzeugt werden, wird ein Mindestwert für die relative Dichte, bezogen auf Wasser bei 20/20 °C, bestimmt. Für die mit zwei Sternchen (**) gekennzeichneten Erzeugnisse, die als Fruchtmark erzeugt werden, wird nur ein unkorrigierter Mindestbrixwert (ohne Säurekorrektur) bestimmt. Bei schwarzen Johannisbeeren, Guaven, Mangos und Passionsfrüchten gelten die Mindestbrixwerte nur für rückverdünnten Fruchtsaft und rückverdünntes Fruchtmark, der bzw. das in der Union hergestellt wurde.
