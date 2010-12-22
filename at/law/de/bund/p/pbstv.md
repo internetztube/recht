@@ -362,7 +362,7 @@ Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen m
 (3) Der Landeshauptmann hat über alle Revisionen Aufzeichnungen zu führen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40116767","since":"2010-03-12","amended_by":"BGBl. II Nr. 83/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40124968","since":"2010-12-22","amended_by":"BGBl. II Nr. 447/2010"} -->
 
 **6. Abschnitt**
 **Schlußbestimmungen**
@@ -375,25 +375,21 @@ Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen m
 (6) Vorhandene grüne Begutachtungsplaketten dürfen noch bis 31. August 1998 an Anhängern angebracht werden. Anhänger mit grünen Begutachtungsplaketten dürfen noch bis längstens 31. Dezember 2001 verwendet werden.
 (7) Personen, die vor Inkrafttreten des § 3 Abs. 2 bereits als geeignete Person im Sinne des § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 78/1998 zur Durchführung der wiederkehrenden Begutachtung eingesetzt wurden, müssen die Voraussetzungen des § 3 Abs. 2 und die Nachweise gemäß § 3 Abs. 3 nicht erbringen. Sie müssen jedoch an den Kursen gemäß § 3 Abs. 4 erstmals innerhalb von drei Jahren nach Inkrafttreten des § 3 Abs. 4 in der Fassung dieser Verordnung mit Erfolg teilnehmen.
 (8) Zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits gemäß § 57 Abs. 4 KFG 1967 oder gemäß § 57a Abs. 2 KFG 1967 ermächtigte Ziviltechniker, Vereine oder Gewerbetreibende müssen erst am 1. April 2002 über alle jeweils erforderlichen Einrichtungen gemäß Anlage 2a verfügen.
-(9) Bereits vor dem 1. Jänner 2009 ermächtigte Stellen dürfen noch bis 31. Dezember 2010 Geräte verwenden, die der Anlage 2a in der Fassung der Verordnung BGBl. II Nr. 101/2004 entsprechen. Bereits vorhandene Geräte gemäß Anlage 2a Z 9 (Spieldetektoren), die folgende Anforderungen erfüllen dürfen noch bis 31. Dezember 2019 verwendet werden:
+(9) Bereits vor dem 1. Jänner 2009 ermächtigte Stellen dürfen noch bis 31. Dezember 2010 Geräte verwenden, die der Anlage 2a in der Fassung der Verordnung BGBl. II Nr. 101/2004 entsprechen. Bereits vorhandene Geräte gemäß Anlage 2a Z 9 (Spieldetektoren), die folgende Anforderungen erfüllen, dürfen noch bis 31. Dezember 2019 verwendet werden:
 - 1. für Fahrzeuge bis 3,5 t:
-  - - zwei fremdkraftbetätigte Platten, die getrennt in Längs- und Querrichtung bewegbar sind; Steuerung der Bewegung über ein Handsteuergerät (mit integrierter Handlampe empfohlen) mit ausreichendem Bewegungsfreiraum (Kabellänge ~ 6 m)
-  - - technische Daten:
-    - -- Achslast ≥ 2,0 t
-    - -- Radlast ≥ 1,0 t
-    - -- Schubkraft je Seite ≥ 4 kN
-    - -- Bewegung je Seite und Richtung ≥ 40 mm in Längs- und Querrichtung
-    - -- Gesamtbewegungsweg von Anschlag zu Anschlag ≥ 40 mm (für Geräte ohne automatische Nullpunktrückführung)
-    - -- Hubgeschwindigkeit 3 cm/s bis 10 cm/s
+  - a) mindestens eine fremdkraftbetätigte Platte, die entweder getrennt in Längs- und Querrichtung oder diagonal oder elliptisch bewegbar ist; Steuerung der Bewegung über ein Handsteuergerät (mit integrierter Handlampe empfohlen) mit ausreichendem Bewegungsfreiraum;
+  - b) technische Daten:
+    - aa) Achslast ≥ 2,0 t,
+    - bb) Radlast ≥ 1,0 t,
+    - cc) Schubkraft je Seite ≥ 3 kN,
+    - dd) unabhängig von der Anzahl der fremdkraftbetätigten Platten muss ein Gesamtbewegungsweg von ≥ 70 mm erreicht werden können;
 - 2. für Fahrzeuge über 3,5 t:
-  - - zwei fremdkraftbetätigte Platten, die getrennt in Längs- und Querrichtung bewegbar sind; Steuerung der Bewegung über ein Handsteuergerät (mit integrierter Handlampe empfohlen) mit ausreichendem Bewegungsfreiraum (Kabellänge ~ 12 m)
-  - - technische Daten:
-    - -- Achslast ≥15 t
-    - -- Radlast ≥ 9 t
-    - -- Schubkraft je Seite ≥ 30 kN
-    - -- Bewegung je Seite und Richtung ≥ 100 mm in Längs- und Querrichtung
-    - -- Gesamtbewegungsweg von Anschlag zu Anschlag ≥100 mm (für Geräte ohne automatische Nullpunktrückführung)
-    - -- Hubgeschwindigkeit 3 cm/s bis 10 cm/s.
+  - a) zwei fremdkraftbetätigte Platten, die entweder getrennt in Längs- und Querrichtung oder diagonal oder elliptisch bewegbar sind; Steuerung der Bewegung über ein Handsteuergerät (mit integrierter Handlampe empfohlen) mit ausreichendem Bewegungsfreiraum;
+  - b) technische Daten:
+    - aa) Achslast ≥12 t,
+    - bb) Radlast ≥ 9 t,
+    - cc) Schubkraft je Seite ≥ 30 kN,
+    - dd) Gesamtbewegungsweg mit beiden Platten von Anschlag zu Anschlag ≥100 mm.
 Ab 1. Jänner 2010 ermächtigte Stellen dürfen Geräte gemäß Anlage 2a Z 5 nicht mehr verwenden. Ab 1. Jänner 2020 ist die Verwendung solcher Geräte gemäß Anlage 2a Z 5 generell nicht mehr zulässig.
 (10) § 11 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 83/2010 gilt nicht für Einbauschilder, die bereits vor Inkrafttreten dieser Bestimmung am Fahrzeug angebracht worden sind.
 
