@@ -271,12 +271,12 @@ Z 25 oder Z 36 fallen;
 (3) In der Geschäftsabteilung des Gerichtsvorstehers sind diese Übersichten und alle sonstigen auf die Geschäftsverteilung bezüglichen Verfügungen zu sammeln.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40084567","since":"2007-01-01","amended_by":"BGBl. II Nr. 421/2006"} -->
+<!-- {"label":"§ 23","id":"NOR40125094","since":"2010-12-22","amended_by":"BGBl. II Nr. 451/2010"} -->
 
 **4. Kapitel.**
 **Amtszeit, Amtsstunden, verhandlungsfreie Zeit und Urlaube**
-§ 23. Amtszeit.
-(1) Die Amtszeit der Bediensteten des Gerichtes beträgt sieben Stunden an Werktagen. Die Amtsstunden richten sich nach den Bestimmungen der Verordnung BGBl. Nr. 458/1935 oder den auf Grund dieser Verordnung erlassenen Anordnungen.
+**§ 23. Amtszeit.**
+(1) Amtsstunden sind werktags von Montag bis Freitag von 7.30 Uhr bis 15.30 Uhr, am 24. und 31. Dezember von 7.30 Uhr bis 13.30 Uhr.
 (2) Dringliche Geschäfte sind auch außerhalb der Amtsstunden zu erledigen. Bei den mit Strafsachen befaßten Gerichten müssen sich die Bediensteten nach Weisung des Gerichtsvorstehers abwechselnd für einen Dienst außerhalb der Amtsstunden (Sonn- und Feiertage, Nachtzeit) bereithalten (§ 28 DP.).
 (3) Dauert eine Verhandlung vor dem erkennenden Gericht über die Amtszeit hinaus, so hat nach Weisung des Verhandlungsleiters eine in der Geschäftsabteilung verwendete Person bis zum Schlusse der Verhandlung im Gerichtshause zu bleiben.
 
