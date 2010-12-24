@@ -292,3 +292,11 @@ Auf die Geschäftsführung der Wahlausschüsse finden die Bestimmungen der Absch
 **Wahrung der Zuständigkeit und Verständigung des Landespersonalausschusses**
 **§34**
 Fällt eine beim Dienststellenausschuß (Vertrauenspersonen) anhängig gemachte Angelegenheit nicht in den Wirkungsbereich der Dienststelle, bei der der Dienststellenausschuß (Vertrauenspersonen) errichtet ist, so hat der Dienststellenausschuß die Angelegenheit unter Übermittlung sämtlicher Unterlagen dem zuständigen Personalvertretungsausschuß mitzuteilen.
+
+## § 35
+<!-- {"label":"§ 35","id":"LBG40011854","since":"2010-12-24","amended_by":"LGBl. Nr. 82/2010"} -->
+
+**Abschnitt VIII**
+**Schlussbestimmungen**
+**§ 35**
+§ 1 Abs. 1, § 13 Abs. 2 und § 17 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 82/2010 treten mit 1. März 2011 in Kraft.
