@@ -289,11 +289,11 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40120600","since":"2010-08-19","amended_by":"BGBl. I Nr. 68/2010"} -->
+<!-- {"label":"§ 22b","id":"NOR40123847","since":"2010-12-24","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **Unerlaubter Geschäftsbetrieb und Verstöße im Zusammenhang mit der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
 § 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 5 BWG, § 99 Abs. 1 Z 9 und Abs. 2 BWG, § 66 Abs. 1 ZaDiG, § 67 Abs. 11 ZaDiG, § 94 Abs. 1 WAG 2007 und § 95 Abs. 10 WAG 2007, § 48 Abs. 1 Z 1 und Abs. 6 BörseG, § 47 PKG, § 5 Abs. 1 RAVG, § 108a Abs. 3 VAG und § 110 VAG genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
-(2) Nach anderen Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
+(2) Nach anderen als in Abs. 1 genannten Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 22c
 <!-- {"label":"§ 22c","id":"NOR40120601","since":"2010-08-19","amended_by":"BGBl. I Nr. 68/2010"} -->
@@ -403,7 +403,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40118576","since":"2010-06-16","amended_by":"BGBl. I Nr. 37/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40123850","since":"2010-12-24","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -422,6 +422,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (15) § 21 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 tritt mit 1. April 2009 in Kraft.
 (16) § 2 Abs. 1, § 19 Abs. 5 und 5a, § 22b Abs. 1, § 22c und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit 1. November 2009 in Kraft.
 (17) Die Überschrift vor § 22b, § 22b und § 22c in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2010 treten mit 1. Juli 2010 in Kraft.
+(18) § 2 Abs. 1 und 2, § 22b Abs. 1, § 22c und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 treten mit 30. April 2011 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
