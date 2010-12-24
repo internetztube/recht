@@ -373,3 +373,11 @@ Für die Wahl der Vertrauenspersonen sind amtliche Stimmzettel aus blauem Papier
 (1) Die Wahlausschüsse sind von den im §31 Abs.3 des Burgenländischen Landes-Personalvertretungsgesetzes genannten Organen spätestens acht Wochen vor dem (ersten) Werktag der erstmaligen Wahl der Personalvertreter (§31 Abs.1 des Burgenländischen Landes-Personalvertretungsgesetzes) zu bestellen. Vor Bestellung der Dienststellenwahlausschüsse ist dem jeweiligen Dienststellenausschuß und dem Landespersonalausschuß der bestehenden Provisorischen Personalvertretung, vor Bestellung des Landeswahlausschusses dem Landespersonalausschuß der bestehenden Provisorischen Personalvertretung Gelegenheit zur Stellungnahme zu geben.
 (2) Der Bescheid über die Bestellung eines Bediensteten zum Mitglied eines Wahlausschusses ist diesem Bediensteten schriftlich zuzustellen. Der Bescheid hat die Namen und Geburtsdaten auch der anderen Mitglieder des Wahlausschusses zu enthalten.
 (3) Jede wahlwerbende Gruppe ist berechtigt, ab dem Tag der Zulassung ihres Wahlvorschlages (§8) einen Vertreter in den Wahlausschuß zu entsenden. Dieser Vertreter ist im Wahlvorschlag zu nennen; er hat sich durch ein Schreiben des Zustellungsbevollmächtigten der wahlwerbenden Gruppe (§7 Abs.2) auszuweisen. Der Vertreter hat im Wahlausschuß Stimmrecht. Wird der Wahlvorschlag zurückgegeben (§8 Abs.4), so verliert der Vertreter das Recht der Teilnahme an den Sitzungen des Wahlausschusses.
+
+## § 43
+<!-- {"label":"§ 43","id":"LBG40011860","since":"2010-12-24","amended_by":"LGBl. Nr. 81/2010"} -->
+
+**Abschnitt VI**
+**Schlussbestimmungen**
+**§ 43**
+§ 4 Abs. 1, 2 und 3, § 5 Abs. 1, § 6 Abs. 3, §§ 11 und 16 in der Fassung der Verordnung LGBl. Nr. 81/2010 treten mit 1. März 2011 in Kraft.
