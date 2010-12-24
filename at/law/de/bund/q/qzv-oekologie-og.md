@@ -313,12 +313,13 @@ für jeden Seentyp festgelegt.
 (4) Die methodischen Vorgaben der GZÜV sind einzuhalten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40117032","since":"2010-03-30"} -->
+<!-- {"label":"§ 21","id":"NOR40125832","since":"2010-12-24","amended_by":"BGBl. II Nr. 461/2010"} -->
 
 **4.Hauptstück**
 **Schlussbestimmungen**
 **Inkrafttreten**
 §21. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 4 Abs. 4 Z 1 und 2, Abs. 6 Z 2, § 14 Abs. 1 und 2, § 21 Abs. 1, § 22 samt Überschrift, Anlage A 1, A 2.1, A 2.2, A 2.3, A 2.4, Anlage H und Anlage L in der Fassung der Verordnung, BGBl. II Nr.461/2010 treten mit 1. Jänner 2011 in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40117033","since":"2010-03-30"} -->
