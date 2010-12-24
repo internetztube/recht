@@ -234,14 +234,15 @@ _________________
 (3) Natürlichen Personen, die ihre fachliche Eignung gemäß § 10 Abs. 2 Z 1 und 2 Kraftfahrliniengesetz, BGBl. I Nr. 203/1999, oder vor dem 1. Jänner 1994 gemäß § 4 Abs. 3 Z 2 lit. a oder b Kraftfahrliniengesetz 1952 idF BGBl. Nr. 128/1993 nachgewiesen haben, ist auf Antrag von der Aufsichtsbehörde eine Bescheinigung entsprechend dem Muster der Anlage 9 zu dieser Verordnung auszustellen. Inhabern dieser Bestätigung ist auf Antrag von der Prüfungskommission eine Bescheinigung zum Nachweis der fachlichen Eignung entsprechend dem Muster der Anlage 5 auszustellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12083878","since":"1994-12-01"} -->
+<!-- {"label":"§ 17","id":"NOR40125754","since":"2010-12-24","amended_by":"BGBl. II Nr. 459/2010"} -->
 
 **6. Abschnitt**
 **Schlußbestimmungen**
-§17. (1) Diese Verordnung tritt mit 1.Dezember 1994 in Kraft.
+§ 17. (1) Diese Verordnung tritt mit 1. Dezember 1994 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung treten folgende Verordnungen außer Kraft:
-- 1. Verordnung des Bundesministers für Verkehr vom 3.März 1982 über die zum Nachweis der Befähigung für die gewerbsmäßige Beförderung von Personen mit Fahrzeugen des Straßenverkehrs vorgeschriebenen Konzessionsprüfungen, BGBl. Nr.134/1982, in der Fassung BGBl. Nr.354/1989, und
-- 2. Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr vom 3.November 1988 über die Anrechnung einer bestimmten schulischen oder beruflichen Ausbildung auf die vorgeschriebene fachliche Tätigkeit zum Nachweis der Befähigung für die gewerbsmäßige Beförderung von Personen bei den mit Omnibussen ausgeübten Gelegenheitsverkehren, BGBl. Nr.710/1988.
+- 1. Verordnung des Bundesministers für Verkehr vom 3. März 1982 über die zum Nachweis der Befähigung für die gewerbsmäßige Beförderung von Personen mit Fahrzeugen des Straßenverkehrs vorgeschriebenen Konzessionsprüfungen, BGBl. Nr. 134/1982, in der Fassung BGBl. Nr. 354/1989, und
+- 2. Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr vom 3. November 1988 über die Anrechnung einer bestimmten schulischen oder beruflichen Ausbildung auf die vorgeschriebene fachliche Tätigkeit zum Nachweis der Befähigung für die gewerbsmäßige Beförderung von Personen bei den mit Omnibussen ausgeübten Gelegenheitsverkehren, BGBl. Nr. 710/1988.
+(3) § 2 Abs. 2 Z 1 in der Fassung BGBl. II Nr. 459/2010 tritt mit 1. Jänner 2011 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40016105","since":"2001-01-19","amended_by":"BGBl. II Nr. 46/2001"} -->
@@ -501,7 +502,39 @@ _____________
 *) Nichtzutreffendes streichen
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40016114","since":"2001-01-19","amended_by":"BGBl. II Nr. 46/2001"} -->
+<!-- {"label":"Anl. 10","id":"NOR40125820","since":"2010-12-24","amended_by":"BGBl. II Nr. 459/2010"} -->
 
 **Anlage 10**
-(Anm.: Anlage 10 ist als PDF dokumentiert.)
+| (Vorderseite) |
+**Gutachten**
+**zur Feststellung der finanziellen Leistungsfähigkeit von**
+**Personenkraftverkehrsunternehmen gem. § 3 Abs. 1 BZP-VO, BGBl. II Nr. 46/2001**
+| 1. | Name oder Firma des Unternehmens: |
+| Anschrift des Betriebssitzes: |
+| 2. | Anzahl der Omnibusse (§ 2 Abs. 3): |
+| Eigenkapital und unversteuerte Rücklage: |
+| Bestätigungsvermerk I: Es wird bestätigt, daß das Unternehmen eine Summe von Eigenkapital und unversteuerten Rücklagen in der Höhe von zumindest 9 000 Euro für das erste und zumindest 5 000 Euro für jedes weitere Fahrzeug aufweist. |
+| Datum und Fertigung der prüfenden Stelle: |
+| 3. | Ist über das Unternehmen in den letzten fünf Jahren der Konkurs eröffnet oder ein Ausgleichsantrag gestellt worden? |
+| Ο ja | Ο nein |
+| 4. | Eigenkapitalquote [=Eigenkapital/Gesamtkapital x 100]: | Erfordernis 10 % |
+| Schuldentilgungsdauer in Jahren [=(Fremdkapital – flüssige Mittel)/Netto-Cash-Flow*]: | 12 Jahre |
+| Netto-Cash-Flow* aus dem Ergebnis in % der Umsatzhöhe [=Netto-Cash-Flow*/ Umsatz-höhe x 100]: | 8 % |
+| Bestätigungsvermerk II: Es wird bestätigt, daß das Unternehmen die für die ordnungsgemäße Ingangsetzung/den ordnungsgemäßen Betrieb erforderlichen finanziellen Mittel |
+| Ο aufweist | Ο nicht aufweist |
+| Bei der wiederkehrenden Überprüfung für Kraftfahrlinienunternehmer: |
+| Ist auf Grund der näheren Begutachtung zu erwarten, daß diese innerhalb einer Frist von ... Monaten (max. 12) wieder erlangt werden wird ? |
+| Ο ja | Ο nein |
+| Datum und Fertigung der prüfenden Stelle: |
+| Erforderlichenfalls Erläuterungen und verbale Beurteilung durch die prüfende Stelle auf Beiblatt: |
+* siehe umseitige Erklärung
+| (Rückseite) |
+| Der Cash-Flow aus dem Ergebnis errechnet sich: |
+| Jahresüberschuß/-fehlbetrag |
+| + | Abschreibung auf das Anlagevermögen |
+| - | Zuschreibung auf das Anlagevermögen |
+| + | Dotierung (- Auflösung) langfristiger Rückstellungen |
+| - | Gewinne (+Verluste) aus dem Verkauf von Anlagevermögen |
+| - | Auflösung nichtrückzahlbarer Investitionszuschüsse |
+| +/- | sonstige zahlungsunwirksame Aufwendungen/Erträge |
+| = | Cash-Flow aus dem Ergebnis |
