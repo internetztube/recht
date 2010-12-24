@@ -53,9 +53,9 @@ language_status: "official"
 (3) Der Bundesminister für Finanzen hat die Bestellung zum Geschäftsführer zu widerrufen, wenn ein Geschäftsführer eine Weisung gemäß Abs. 2 nicht befolgt. In diesen Fällen ist unverzüglich ein neuer Geschäftsführer zu bestellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40120559","since":"2010-10-01","amended_by":"BGBl. I Nr. 67/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40123868","since":"2010-12-24","amended_by":"BGBl. I Nr. 107/2010"} -->
 
-§ 4. (1) Vorstandsbeschlüsse erfolgen mit einfacher Mehrheit. Kommt infolge Stimmengleichheit kein Beschluss zustande oder erfolgt in Handlungen gemäß Abs. 3 kein einstimmiger Beschluss, hat der Vorstand den Aufsichtsrat und den Bundesminister für Finanzen zu informieren.
+§ 4. (1) Vorstandsbeschlüsse erfolgen mit einfacher Mehrheit. Kommt infolge Stimmengleichheit kein Beschluss zustande oder erfolgt in Handlungen gemäß Abs. 2 kein einstimmiger Beschluss, hat der Vorstand den Aufsichtsrat und den Bundesminister für Finanzen zu informieren.
 (1a) Der Vorstand führt die Geschäfte nach Maßgabe der Gesetze, des Gesellschaftsvertrages und der vom Aufsichtsrat zu genehmigenden Geschäftsordnung. Im Gesellschaftsvertrag ist die Einzelvertretungsmacht, eine Einzelprokura oder eine Einzelhandlungsvollmacht für den gesamten Geschäftsbetrieb auszuschließen. Die Vertretung der Gesellschaft erfolgt durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinsam mit einem Prokuristen.
 (2) Die Geschäftsführung hat für folgende Handlungen die Zustimmung des Aufsichtsrates einzuholen:
 - 1. Auswahl der Währungen und Finanzierungsinstrumente,
@@ -128,8 +128,8 @@ language_status: "official"
 (8) § 1 Abs. 2 und 3, § 4 Abs. 1 und 1a sowie § 4 Abs. 2 Z 6 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2010 treten mit 1. Oktober 2010 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40104857","since":"2009-03-26"} -->
+<!-- {"label":"Art. 1","id":"NOR40123869","since":"2010-12-24"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 22/2009, zu § 1, BGBl. Nr. 763/1992)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/44/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Änderung der Richtlinie 92/49/EWG des Rates sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09.2007, S. 1)
+**(Anm.: aus BGBl. I Nr. 107/2010, zu§ 4, BGBl. Nr. 763/1992)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/110/EG des Europäischen Parlaments und des Rates vom 16. September 2009 über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von E-Geld-Instituten, zur Änderung der Richtlinien 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 2000/46/EG (ABl. Nr. L 267 vom 10.10.2009, S. 7).
