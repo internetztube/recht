@@ -272,7 +272,7 @@ language_status: "official"
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40110142","since":"2009-08-19","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 42","id":"NOR40123734","since":"2010-12-24","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **Inkrafttreten**
 §42. (1) Dieses Bundesgesetz tritt mit 1.Juli 1986 in Kraft.
@@ -291,6 +291,7 @@ language_status: "official"
 (11) Die Bestimmungen der §§34 Abs.1 und 34c in der Fassung des Bundesgesetzes, BGBl.I Nr.40/2009 treten am 1.Juni 2009 in Kraft.
 (12) Die Bestimmung des §34 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.52/2009 tritt am XX.XXXX 2009 in Kraft.
 (13) Die Bestimmungen der §§ 2a Abs. 1, Abs. 2 und Abs. 4, 5 Abs. 4 und Abs. 5, 8 Abs. 1, Abs. 3 und Abs. 4, 8a Abs. 1 und Abs. 3, 10a Abs. 1 sowie § 34 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2009 treten mit 1. September 2009 in Kraft.
+(14) §§2a und 35a in der Fassung des Bundesgesetzes BGBl. I Nr.108/2010 treten mit 1.September2011 in Kraft. Ab diesem Zeitpunkt werden die der KStA durch § 2a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 108/2010 übertragenen Aufgaben durch die WKStA übernommen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
