@@ -1797,7 +1797,7 @@ keine qualifizierte Beteiligung halten, deren Buchwert 15 vH der anrechenbaren E
 - 2. im Zusammenhang mit der Erfassung von Vermögenswerten und Schulden zum beizulegenden Zeitwert oder anderen grundlegenden Änderungen der Realisations- und Erfassungsbestimmungen, mit der Bilanzierung von Sicherungsbeziehungen oder Unternehmenszusammenschlüssen, mit dem grundlegenden Aufbau der Gewinn- und Verlustrechnung oder mit Vereinfachungen in den Rechnungslegungsbestimmungen für bestimmte Arten von Unternehmen stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40081134","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40123880","since":"2010-12-24","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **VI. Kreditinstitutsgruppe**
 § 30. (1) Eine Kreditinstitutsgruppe liegt vor, wenn ein übergeordnetes Institut (Kreditinstitut oder eine Finanz-Holdinggesellschaft) mit Sitz im Inland bei einem oder mehreren Kreditinstituten, Finanzinstituten, Wertpapierfirmen oder Anbietern von Nebendienstleistungen (nachgeordnete Institute) mit Sitz im Inland oder Ausland
@@ -1813,17 +1813,12 @@ Als Finanzinstitute im Sinne dieser Bestimmung gelten auch Unternehmen, die als 
 - 1. dieser Mutterfinanz-Holdinggesellschaft oder EWR-Mutterfinanz-Holdinggesellschaft mindestens ein Kreditinstitut mit Sitz im Inland nachgeordnet ist (Abs. 1 Z 1 bis 7),
 - 2. der Gruppe jedoch kein in einem Mitgliedstaat zugelassenes Kreditinstitut in Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, das seinen Sitz im Sitzstaat der Mutterfinanz-Holdinggesellschaft oder EWR-Mutterfinanz-Holdinggesellschaft hat, als nachgeordnetes Institut angehört, und
 - 3. das Kreditinstitut mit Sitz im Inland eine höhere Jahresbilanzsumme als jedes andere in einem Mitgliedstaat zugelassene gruppenangehörige Kreditinstitut im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG hat; bei gleich hoher Bilanzsumme entscheidet, wer zuerst die Zulassung erhalten hat.
-(2a) Ergänzend zu Abs. 1 und 2 liegt eine Kreditinstitutsgruppe vor, wenn sich ein Zentralinstitut und Institute, die dem Zentralinstitut im Sinne des § 23 Abs. 13 Z 6 angeschlossen sind, vertraglich verpflichtet haben,
-- 1. ein Früherkennungssystem in sinngemäßer Anwendung des § 61 Abs. 1 für wirtschaftliche Fehlentwicklungen einzurichten,
-- 2. einander bei wirtschaftlichen Schwierigkeiten durch finanzielle oder sonstige Maßnahmen zu unterstützen,
-- 3. ihre Geschäfts- und Marktpolitik zu vereinheitlichen, insbesondere durch die gemeinsame Planung und Entwicklung sowie das einheitliche Anbot von Bankdienstleistungen, die Abstimmung des Marktauftritts und der Werbelinie im Rahmen einer koordinierten Marketingplanung, die Vereinheitlichung von Geschäftskonzepten und -programmen sowie die Bündelung wesentlicher Abwicklungsfunktionen, und
-- 4. das den einzelnen Mitgliedsinstituten eingeräumte Kündigungsrecht nur unter Einhaltung einer Kündigungsfrist von mindestens zwei Jahren auszuüben.
-Die Errichtung des Früherkennungssystems und die Unterstützung bei wirtschaftlichen Schwierigkeiten haben ausschließlich über eine zu diesem Zweck in der Rechtsform einer Kapitalgesellschaft oder Genossenschaft errichteten Haftungsgesellschaft zu erfolgen, an der nur das Zentralinstitut, dieses mehrheitlich, und die ihm angeschlossenen Institute, bei Genossenschaften zusätzlich auch die Organmitglieder der Haftungsgenossenschaft, beteiligt sind und in der das Zentralinstitut die Möglichkeit hat, die Haftungsgesellschaft erheblich zu beeinflussen. Die Funktion der Haftungsgesellschaft kann auch durch einen Verein ausgeübt werden, sofern dem Zentralinstitut bei der Führung des Vereins erheblicher Einfluss zusteht.
+(2a) (Anm.: aufgehoben durch BGBl. I Nr. 107/2010)
 (3) Mittelbar gehaltene Beteiligungen sind nur einzubeziehen, wenn sie über ein Unternehmen gehalten werden, an dem das übergeordnete Institut zu mindestens 20 vH beteiligt ist. Dies gilt entsprechend für mittelbar gehaltene Beteiligungen, die durch mehr als ein Unternehmen vermittelt oder gehalten werden. Hiebei ist § 244 Abs. 4 und 5 HGB mit der Maßgabe anzuwenden, daß Konsolidierungspflicht in den Fällen des Abs. 1 Z 2 bis 6 auch ohne das Vorliegen einer Beteiligung besteht.
 (4) Eine Kreditinstitutsgruppe liegt hinsichtlich folgender übergeordneter Institute nicht vor:
 - 1. Das Kreditinstitut mit Sitz im Inland ist gleichzeitig einem anderen Kreditinstitut mit Sitz im Inland nachgeordnet;
 - 2. die Mutterfinanz-Holdinggesellschaft mit Sitz im Inland ist gleichzeitig nachgeordnetes Institut eines in einem Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG.
-(5) Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe ist jenes Kreditinstitut mit Sitz im Inland, das selbst keinem anderen gruppenangehörigen Kreditinstitut mit Sitz im Inland nachgeordnet ist. Erfüllen mehrere Kreditinstitute diese Voraussetzung, so gilt dasjenige von ihnen als übergeordnetes Kreditinstitut, das die höchste Bilanzsumme hat. Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe gemäß Abs. 2a ist das Zentralinstitut.
+(5) Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe ist jenes Kreditinstitut mit Sitz im Inland, das selbst keinem anderen gruppenangehörigen Kreditinstitut mit Sitz im Inland nachgeordnet ist. Erfüllen mehrere Kreditinstitute diese Voraussetzung, so gilt dasjenige von ihnen als übergeordnetes Kreditinstitut, das die höchste Bilanzsumme hat.
 (6) Das übergeordnete Kreditinstitut ist für die Einhaltung der Bestimmungen dieses Bundesgesetzes, die für die Kreditinstitutsgruppe gelten, verantwortlich.
 (7) Die Institute der Kreditinstitutsgruppe haben angemessene interne Kontrollverfahren einzurichten und dem übergeordneten Kreditinstitut alle für die Konsolidierung erforderlichen Unterlagen zu übermitteln und Auskünfte zu erteilen. Sie haben einander außerdem alle erforderlich erscheinenden Informationen zu geben, um für die Kreditinstitutsgruppe und die ihr angehörenden Institute eine angemessene Risikoerfassung, -beurteilung, -begrenzung, -steuerung und -überwachung im Sinne der §§ 39 und 39a und die bankbetrieblich erforderliche Erfassung, Ermittlung und Auswertung von Kreditrisiken sicherzustellen. Ferner haben Unternehmen, an denen ein Kreditinstitut beteiligt ist, Auskünfte über jene Beteiligungen zu erteilen, die zur Feststellung der Konsolidierungspflicht des übergeordneten Kreditinstitutes in Bezug auf indirekte Beteiligungen erforderlich sind.
 (7a) Personen, die die Geschäfte einer Finanz-Holdinggesellschaft tatsächlich führen, müssen ausreichend gut beleumdet sein und über ausreichende Erfahrung für diese Aufgabe verfügen. Zu diesem Zweck müssen die fachliche und persönliche Eignung gemäß § 5 Abs. 1 Z 6, 7, 8 und 9 gegeben sein.
@@ -2662,7 +2657,7 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40107614","since":"2009-07-16","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 73","id":"NOR40180525","since":"2010-12-24","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben der FMA unverzüglich schriftlich anzuzeigen, wobei im Fall einer Beschlussfassung das Eintreten der Wirksamkeit des Beschlussgegenstandes nicht abzuwarten ist:
@@ -2703,8 +2698,8 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 - 2. die Verfahren zur Ermittlung des Marktpreises;
 - 3. das Modell beziehungsweise die Modelle zur Bewertung von Optionen und zur Bestimmung der Sensitivitäten (Delta-, Gamma- und Vegafaktor) für die Ermittlung des allgemeinen und spezifischen Positionsrisikos gemäß § 22o Abs. 2 Z 1 bis 4 und der sonstigen mit Optionen verbundenen Risiken gemäß § 22o Abs. 2 Z 7; insbesondere ist auch die Vorgehensweise bei der Festlegung der Volatilitäten und sonstigen Parametern anzuzeigen;
 (5) Die Kreditinstitute haben der FMA unverzüglich schriftlich jeden Fall, in dem eine Gegenpartei bei Pensionsgeschäften, umgekehrten Pensionsgeschäften, Wertpapierverleih- oder Wertpapierleihgeschäften des Handelsbuches ihren Verpflichtungen nicht nachgekommen ist, anzuzeigen; die FMA hat diese Anzeigen automationsunterstützt zu verarbeiten, wobei zumindest die Merkmale meldendes Kreditinstitut, Art des Geschäfts, Gegenpartei, Meldedatum und Meldegrund zu erfassen sind; die FMA kann auf Anfrage der Europäischen Kommission in anonymisierter Form hierüber Bericht erstatten.
-(Anm.: Abs. 6 aufgehoben durch Art. 2 Z 156, BGBl. I Nr. 141/2006)
-(7) Das übergeordnete Kreditinstitut nach § 30 Abs. 5 hat der FMA die vertragliche Verpflichtungsvereinbarung, die Satzung der Haftungsgesellschaft oder des Vereins, die nachgeordneten Kreditinstitute sowie jede Änderung der anzeigepflichtigen Sachverhalte unverzüglich schriftlich anzuzeigen.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 141/2006)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 107/2010)
 
 ## § 73a
 <!-- {"label":"§ 73a","id":"NOR40115473","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
@@ -3675,7 +3670,7 @@ Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40123203","since":"2010-12-15","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"§ 107","id":"NOR40124638","since":"2010-12-24","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3752,6 +3747,7 @@ Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b
 (68) § 5 Abs. 1 Z 6, § 28a Abs. 3 Z 1, § 82 Abs. 1 und § 93a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 (69) Der III., XIV. und XXIV. Abschnitt der Gliederung, § 2 Z 9c, Z 23 lit. h und Z 57c, § 3 Abs. 8, § 18 samt Überschrift, § 21b Abs. 3 Z 5, § 21b Abs. 4a, § 21g Abs. 1 und 5, § 22b Abs. 9 Z 3 und Abs. 10, § 22d Abs. 1, 2, 10 und 11, § 22f Abs. 3 bis 9, § 22l Abs. 3, § 23 Abs. 1 Z 2 und 3a, Abs. 4a und 4b, 14 und 17, § 24 Abs. 2, § 25 Abs. 2, § 27, § 29a Abs. 3, Anlage 2 zu § 43 (Anm.: von Novelle nicht betroffen), § 69 Abs. 4 und 5, § 69b Z 7 bis 9, § 70 Abs. 2, 4b, 4c und 11, § 73 Abs. 1 Z 19, § 74 Abs. 3 Z 1, § 75 Abs. 1 Z 5, § 77 Abs. 5, 8 und 9, § 77a, §§ 77b und 77c samt Überschriften, § 97 Abs. 1 Z 6, § 98 Abs. 2 Z 4b und 7, § 103e Z 12, § 103f Z 2, § 103n Z 1 bis 6 und § 105 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2010 treten mit 31. Dezember 2010 in Kraft. § 103e Z 14 tritt mit Ablauf des 30. Dezember 2010 außer Kraft.
 (71) § 41 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2010 tritt mit 1. Jänner 2011 in Kraft.
+(72) § 1 Abs. 2 Z 8 und Abs. 3, § 4 Abs. 5 Z 1, 2 und 3, § 5 Abs. 1 Z 13, § 20b Abs. 1 Z 4, § 23 Abs. 13 Z 3 und 4, § 40a Abs. 2 Z 1, § 69 Abs. 1, § 93 Abs. 2 Z 2, § 105 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 treten mit 30. April 2011 in Kraft; § 3 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 tritt mit 1. Mai 2011 in Kraft; § 30 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 tritt mit dem der Kundmachung folgenden Tag in Kraft; § 1 Abs. 1 Z 20, § 2 Z 58, § 3 Abs. 6 und § 9 Abs. 1 vorletzter und letzter Satz treten mit Ablauf des 29. April 2011 außer Kraft; die § 30 Abs. 2a und § 73 Abs. 7 treten mit Ablauf des Tages der Kundmachung außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
