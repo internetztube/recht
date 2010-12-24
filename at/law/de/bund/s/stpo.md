@@ -136,16 +136,16 @@ language_status: "official"
 (2) Die Bestimmungen über die Fortsetzung, die Fortführung, die Wiederaufnahme und die Erneuerung des Strafverfahrens sowie über die Nichtigkeitsbeschwerde zur Wahrung des Gesetzes bleiben hievon unberührt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40050477","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 18","id":"NOR40123666","since":"2010-12-24","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **2. Hauptstück**
-**Kriminalpolizei, Staatsanwaltschaft und Gericht**
+**Kriminalpolizei, Staatsanwaltschaft, Gericht und Rechtsschutzbeauftragter**
 **1. Abschnitt**
 **Kriminalpolizei**
 **Kriminalpolizei**
-§18. (1) Kriminalpolizei besteht in der Wahrnehmung von Aufgaben im Dienste der Strafrechtspflege (Art.10 Abs.1 Z6 B-VG), insbesondere in der Aufklärung und Verfolgung von Straftaten nach den Bestimmungen dieses Gesetzes.
+§ 18. (1) Kriminalpolizei besteht in der Wahrnehmung von Aufgaben im Dienste der Strafrechtspflege (Art. 10 Abs. 1 Z 6 B-VG), insbesondere in der Aufklärung und Verfolgung von Straftaten nach den Bestimmungen dieses Gesetzes.
 (2) Kriminalpolizei obliegt den Sicherheitsbehörden, deren Organisation und örtliche Zuständigkeit sich nach den Vorschriften des Sicherheitspolizeigesetzes über die Organisation der Sicherheitsverwaltung richten. Aufgaben und Befugnisse, die den Sicherheitsbehörden in diesem Gesetz übertragen werden, stehen auch den ihnen beigegebenen, zugeteilten oder unterstellten Organen des öffentlichen Sicherheitsdienstes zu.
-(3) Soweit in diesem Gesetz der Begriff Kriminalpolizei verwendet wird, werden damit die Sicherheitsbehörden und -dienststellen sowie ihre Organe (Abs.2) in Ausübung der Kriminalpolizei bezeichnet.
+(3) Soweit in diesem Gesetz der Begriff Kriminalpolizei verwendet wird, werden damit die Sicherheitsbehörden und -dienststellen sowie ihre Organe (Abs. 2) in Ausübung der Kriminalpolizei bezeichnet.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40093927","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
@@ -3800,10 +3800,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 428. Durch das Nichterscheinen eines Angeklagten und das dadurch veranlaßte Ungehorsamverfahren darf das Verfahren gegen die anwesenden Mitangeklagten nicht verzögert werden. Werden in solchen Fällen Gegenstände, die zur Überweisung der Angeklagten dienen können, den Eigentümern zurückgestellt, so kann diesen die Verpflichtung auferlegt werden, die Beweisstücke auf Begehren wieder beizubringen. Zugleich ist eine genaue Beschreibung der zurückgestellten Gegenstände zu den Akten zu bringen.
 
 ## § 429
-<!-- {"label":"§ 429","id":"NOR40093523","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 429","id":"NOR40123727","since":"2010-12-24","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **21. Hauptstück**
-**Verfahren bei vorbeugenden Maßnahmen und bei der Abschöpfung der Bereicherung, beim Verfall und bei der Einziehung**
+**Verfahren bei vorbeugenden Maßnahmen und beim Verfall, beim erweiterten Verfall und bei der Einziehung**
 **I. Vom Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB**
 § 429. (1) Liegen hinreichende Gründe für die Annahme vor, daß die Voraussetzungen des § 21 Abs. 1 StGB gegeben seien, so hat die Staatsanwaltschaft einen Antrag auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher zu stellen. Für diesen Antrag gelten die Bestimmungen über die Anklageschrift (§§ 210 bis 215) dem Sinne nach. Für das Verfahren auf Grund eines solchen Antrages gelten sinngemäß die Bestimmungen über das Strafverfahren, soweit im folgenden nichts anderes bestimmt wird.
 (2) Für das Ermittlungsverfahren gelten folgende Besonderheiten:
@@ -3899,9 +3899,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 442. Liegt einer der im § 173 Abs. 2 genannten Haftgründe vor, so ist die vorläufige Anhaltung des Betroffenen in einer der im § 441 Abs. 1 genannten Anstalten anzuordnen. § 429 Abs. 5 und 6 gilt dem Sinne nach.
 
 ## § 443
-<!-- {"label":"§ 443","id":"NOR40093540","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 443","id":"NOR40123728","since":"2010-12-24","amended_by":"BGBl. I Nr. 108/2010"} -->
 
-**III. Vom Verfahren bei der Abschöpfung der Bereicherung, beim Verfall und bei der Einziehung**
+**III. Vom Verfahren beim Verfall, beim erweiterten Verfall und bei der Einziehung**
 § 443. (1) Über die Abschöpfung der Bereicherung, den Verfall, die Einziehung und andere vermögensrechtliche Anordnungen (Haftung für Geldstrafen, Verfalls- und Wertersatz) ist im Strafurteil zu entscheiden, soweit in diesem Abschnitt nichts anderes bestimmt wird.
 (2) Wenn die Ergebnisse des Strafverfahrens weder an sich noch nach Durchführung von Beweisaufnahmen, die die Entscheidung in der Schuld- und Straffrage nicht erheblich verzögern, ausreichen, um über die im Abs. 1 angeführten vermögensrechtlichen Anordnungen verläßlich urteilen zu können, kann ihr Ausspruch durch Beschluß einer gesonderten Entscheidung (§§ 445, 445a) vorbehalten bleiben, außer welchem Falle eine solche Anordnung wegen der betroffenen Vermögenswerte oder Gegenstände nicht mehr zulässig ist.
 (3) Die Entscheidung über vermögensrechtliche Anordnungen steht, außer im Fall des § 445a, dem Ausspruch über die Strafe gleich und kann zugunsten und zum Nachteil des Verurteilten oder des Haftungsbeteiligten (§§ 64, 444) mit Berufung angefochten werden.
@@ -4313,7 +4313,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40120414","since":"2010-08-19","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 514","id":"NOR40123731","since":"2010-12-24","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4329,6 +4329,9 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (8) Die Bestimmungen der §§ 26 Abs. 3, 28a Abs. 1 und 70 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2009, treten mit 1. Jänner 2010 in Kraft.
 (9) Die Bestimmung des § 116 in der Fassung des Bundesgesetzes, BGBl. I Nr. 38/2010, tritt mit 1. Juli 2010 in Kraft.
 (10) Die Bestimmungen der §§ 153 Abs. 3 und 4, 172 Abs. 1 und 2, 172a, 173a, 174 Abs. 3 Z 8, 176 Abs. 1 Z 2 und 266 in der Fassung des Bundesgesetzes, BGBl. I Nr. 64/2010, treten mit 1. September 2010 in Kraft.
+(11) §§ 23 Abs. 1a, 47a, 64 Abs. 1, 110 Abs. 1 Z 3, 115 Abs. 1 Z 3 und Abs. 5, 115a Abs. 1 Z 1, 115d Abs. 2, 116 Abs. 2 Z 2, 132, 146, 147 Abs. 5, 169 Abs. 1 und 1a, 194, 195 Abs. 1, 2 und Abs. 2a, 373b, 408 Abs. 1, 409 Abs. 1, 410 Abs. 1 und Abs. 3, 443 Abs. 1, 444 Abs. 2 und 445 Abs. 1 und Abs. 2 in der Fassung BGBl. I Nr. 108/2010 treten mit 1. Jänner 2011 in Kraft.
+(12) §§ 199, 209a und 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2010, treten mit 1. Jänner 2011 in Kraft und mit Ablauf des 31. Dezember 2016 wieder außer Kraft.
+(13) §§ 19 Abs. 1 Z 3, 20a, 20b, § 39 Abs. 1a, 26 Abs. 3, 28a, 32a, 100a und 516 Abs. 7 und 8 in der Fassung BGBl. I Nr. 108/2010 treten mit 1. September 2011 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4338,7 +4341,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (2) Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 516
-<!-- {"label":"§ 516","id":"NOR40105166","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 516","id":"NOR40123732","since":"2010-12-24","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **Übergangsbestimmungen**
 § 516. (1) Die durch das Strafprozessreformgesetz und das Bundesgesetz, BGBl. I Nr. 93/2007, geänderten Verfahrensbestimmungen dieses Bundesgesetzes sind in Strafverfahren nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen.
@@ -4347,7 +4350,9 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (3) An die Stelle eines Antrags auf Strafverfolgung tritt die Ermächtigung nach § 92. Diese gilt als erteilt, wenn ein Antrag auf Strafverfolgung gestellt wurde.
 (4) Am 31. 12. 2007 bestehende Eintragungen von Personen im Sinne des § 39 Abs. 3 dritter Satz in der vor Inkrafttreten des Strafprozessreformgesetzes geltenden Fassung in die Verteidigerliste bleiben aufrecht; die dort eingetragenen Personen gelten bis zur Vollendung ihres 70. Lebensjahres im Sinne des § 48 Abs. 1 Z 4 als gesetzlich zur Vertretung im Strafverfahren berechtigte Personen. Vor diesem Zeitpunkt erteilte Mandate berechtigen bis zur rechtskräftigen Beendigung des zu Grunde liegenden Verfahrens zur Ausübung der Verteidigung in diesem Verfahren. § 39 Abs. 3 in der vor Inkrafttreten des Strafprozessreformgesetzes geltenden Fassung ist für diese Eintragungen weiterhin anzuwenden.
 (5) Verfahren, in denen Anträge auf gerichtliche Vorerhebungen anhängig gemacht wurden und die zum Zeitpunkt des Inkrafttretens des Strafprozessreformgesetzes gemäß den durch das Strafprozessreformbegleitgesetz I, BGBl. I Nr. 93/2007, aufgehobenen Bestimmungen der §§ 412 oder 452 Z 2 abgebrochen wurden, sind nach Ausforschung eines Beschuldigten der Staatsanwaltschaft zu übertragen, die sodann das Verfahren gemäß § 197 nach den neuen Verfahrensbestimmungen fortzusetzen hat.
-(6) Die Bestimmungen der §§ 26 Abs. 2, 28a Abs. 1, 32 Abs. 3, 43 Abs. 2, 45 Abs. 1, 47 Abs. 3, 77 Abs. 2, 197, 221 Abs. 4, 410 Abs. 1, 435, 437, 439 Abs. 1, 441 Abs. 1, 485, 498 Abs. 2 und 516 in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 , sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen.
+(6) Die Bestimmungen der §§ 26 Abs. 2, 28a Abs. 1, 32 Abs. 3, 43 Abs. 2, 45 Abs. 1, 47 Abs. 3, 77 Abs. 2, 197, 221 Abs. 4, 410 Abs. 1, 435, 437, 439 Abs. 1, 441 Abs. 1, 485, 498 Abs. 2 und 516 in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009, sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen.
+(Anm.: Abs. 7 und 8 treten mit 1.9.2011 in Kraft)
+(9) Die Bestimmungen der §§ 194 Abs. 3 Z 1 und 209a Abs. 1 Z 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 108/2010, sind, soweit sie auf die Zuständigkeit der WKStA verweisen, bis zum Inkrafttreten der Bestimmungen über die Zuständigkeit der WKStA gemäß § 514 Abs. 13 in der Fassung des Bundesgesetzes, BGBl. I Nr. 108/2010 auf die KStA anzuwenden.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
