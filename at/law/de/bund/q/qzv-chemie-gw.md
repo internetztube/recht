@@ -200,12 +200,13 @@ hat der Landeshauptmann gemäß §33f WRG1959 für den Grundwasserkörper hinsic
 §15. Die Durchführung der auf Grund dieser Verordnung getroffenen Maßnahmen darf weder unmittelbar noch mittelbar zu einer Verschmutzung des Grundwassers führen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40117090","since":"2010-03-30"} -->
+<!-- {"label":"§ 16","id":"NOR40125597","since":"2010-12-24","amended_by":"BGBl. II Nr. 461/2010"} -->
 
 **4. Hauptstück**
 **Schlussbestimmungen**
 **Inkrafttreten**
 §16. Diese Verordnung tritt am Tag nach ihrer Kundmachung in Kraft. Gleichzeitig treten die Verordnung über den Schutz des Grundwassers gegen Verschmutzung durch bestimmte gefährliche Stoffe (Grundwasserschutzverordnung), BGBl.II Nr.398/2000, und die Verordnung betreffend Schwellenwerte für Grundwasserinhaltsstoffe (Grundwasserschwellenwertverordnung), BGBl. Nr.502/1991, in der Fassung der Verordnung BGBl.II Nr.147/2002, außer Kraft.
+(2) § 5 Abs. 4, § 16 Abs. 1 und § 17 samt Überschrift in der Fassung der Verordnung, BGBl. II Nr.461/2010 treten mit 1. Jänner 2011 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40117091","since":"2010-03-30"} -->
