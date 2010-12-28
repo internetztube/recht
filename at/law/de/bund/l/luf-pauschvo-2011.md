@@ -1,0 +1,135 @@
+---
+title: "Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes aus Land- und Forstwirtschaft"
+short: "LuF-PauschVO 2011"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 471/2010"
+source_id: "20007079"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes aus Land- und Forstwirtschaft
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40125318","since":"2010-12-28"} -->
+
+**I. Anwendung und maßgebender Einheitswert**
+§ 1. (1) Der Gewinn eines land- und forstwirtschaftlichen Betriebes, dessen Inhaber hinsichtlich dieses Betriebes weder zur Buchführung verpflichtet ist noch freiwillig Bücher führt, kann nach den Bestimmungen dieser Verordnung ermittelt werden. Dabei ist die Anwendung der Verordnung nur auf den gesamten land- und forstwirtschaftlichen Betrieb zulässig. Eine Anwendung auf bloß einzelne Betriebszweige oder einzelne betriebliche Teiltätigkeiten ist unzulässig.
+(2) Als maßgebender Einheitswert des land- und forstwirtschaftlichen Betriebes gilt der Einheitswert für das während des Veranlagungsjahres bewirtschaftete land- und forstwirtschaftliche Vermögen zuzüglich der Einheitswertanteile der während des Veranlagungsjahres bewirtschafteten Zupachtungen, Zukäufe und zur Nutzung übernommenen Flächen und abzüglich der Einheitswertanteile der während des Veranlagungsjahres nicht selbst bewirtschafteten Verpachtungen, Verkäufe und zur Nutzung überlassenen Flächen. Für die Ermittlung der Einheitswertanteile der Zu- und Verpachtungen, der Zu- und Verkäufe bzw. der zur Nutzung übernommenen und überlassenen Flächen sind hinsichtlich des Hektarsatzes § 125 Abs. 1 lit. b der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der jeweils geltenden Fassung maßgebend.
+(3) Wird am 31. Dezember eines Jahres durch unterjährige Zukäufe, Zupachtungen, zur Nutzung übernommene Flächen oder unentgeltliche Erwerbe von land- und forstwirtschaftlich genutzten Grundstücken der maßgebende Einheitswert gemäß § 2 bzw. der maßgebende Teileinheitswert gemäß § 3 Abs. 2 bzw. die weinbaulich genutzte Grundfläche von 60 Ar überschritten, so sind ab Beginn des Folgejahres die §§ 8 bis 12 bzw. § 3 Abs. 2 bzw. § 4 Abs. 2 anzuwenden. Wird am 31. Dezember eines Jahres durch unterjährige Verkäufe, Verpachtungen, zur Nutzung überlassene Flächen oder unentgeltliche Übertragungen von land- und forstwirtschaftlich genutzten Grundstücken der maßgebende Einheitswert gemäß § 2 bzw. der maßgebende Teileinheitswert gemäß § 3 Abs. 2 bzw. die weinbaulich genutzte Grundfläche von 60 Ar unterschritten, so sind ab Beginn des Folgejahres die §§ 8 bis 12 bzw. § 3 Abs. 2 bzw. § 4 Abs. 2 nicht mehr anzuwenden. Bei der Ermittlung des maßgebenden Einheitswertes gemäß § 2 bzw. des maßgebenden Teileinheitswertes gemäß § 3 Abs. 2 ist § 125 Abs. 1 lit. b der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der jeweils geltenden Fassung sinngemäß anzuwenden, wobei der Steuerpflichtige zum 31. Dezember jenen Hektarsatz zugrunde zu legen hat, der im zuletzt vor diesem Stichtag ergangenen Einheitswertbescheid festgestellt wurde.
+(4) Durch diese Verordnung werden nur die regelmäßig in den Betrieben anfallenden Rechtsgeschäfte und Vorgänge pauschal berücksichtigt, die auch von Artikel 295 der Richtlinie des Rates vom 28. November 2006, Nr. 2006/112/EG, ABl, Nr. L 347, in der jeweils gültigen Fassung erfasst sind.
+(5) Abweichend von den Abs. 1 bis 4 können aus der Veräußerung von forstwirtschaftlich genutzten Flächen entstehende Gewinne mit 35% des auf Grund und Boden, stehendes Holz und Jagdrecht entfallenden Veräußerungserlöses angenommen werden, sofern dieser 250 000 Euro im Kalenderjahr nicht überschreitet. Dies gilt abweichend von Abs. 1 auch für Betriebe, für die der Gewinn durch Buchführung gemäß § 4 Abs. 1 EStG 1988 oder vollständige Einnahmen-Ausgaben-Rechnung gemäß § 4 Abs. 3 EStG 1988 ermittelt wird.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40125319","since":"2010-12-28"} -->
+
+**II. Gewinnermittlung bis zu einem Einheitswert von 100 000 Euro**
+**Grundbetrag**
+§ 2. (1) Bei einem maßgebenden Einheitswert des land- und forstwirtschaftlichen Betriebes bis 100 000 Euro ist der Gewinn mittels eines Durchschnittssatzes von 39% vom maßgebenden Einheitswert (§ 1 Abs. 2) zu ermitteln (Grundbetrag), soweit die §§ 3 bis 6 nichts Gegenteiliges bestimmen. Wird die sozialversicherungsrechtliche Beitragsgrundlagenoption gemäß § 23 Abs. 1a des Bauernsozialversicherungsgesetzes ausgeübt, kommt die Anwendung dieses Durchschnittssatzes nicht in Betracht.
+(2) Wird der Grundbetrag von Alpen von einem gemäß § 39 Abs. 2 Z 1 lit. a des Bewertungsgesetzes 1955 gesondert festgestellten Vergleichswert abgeleitet, ist der Durchschnittssatz mit 70% des sich aus Abs. 1 ergebenden Satzes anzusetzen.
+(3) Übersteigt der maßgebende Einheitswert des land- und forstwirtschaftlichen Betriebes nicht 100 000 Euro und wird auch die sozialversicherungsrechtliche Beitragsgrundlagenoption gemäß § 23 Abs. 1a des Bauernsozialversicherungsgesetzes nicht ausgeübt, kann der Gewinn auf Antrag gemäß den §§ 8 bis 12 ermittelt werden. Eine erneute Gewinnermittlung gemäß den §§ 2 bis 6 dieser Verordnung oder entsprechender Bestimmungen einer dieser Verordnung nachfolgenden Pauschalierungsverordnung ist frühestens nach Ablauf von fünf Kalenderjahren zulässig.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40125320","since":"2010-12-28"} -->
+
+**Forstwirtschaft**
+§ 3. (1) Beträgt der forstwirtschaftliche (Teil)Einheitswert nicht mehr als 11 000 Euro, ist der Gewinn aus Forstwirtschaft mit dem Durchschnittssatz gemäß § 2 erfasst.
+(2) Übersteigt der forstwirtschaftliche (Teil)Einheitswert den Betrag von 11 000 Euro, sind von den Betriebseinnahmen pauschale Betriebsausgaben abzuziehen. Diese sind von der dem forstwirtschaftlichen (Teil)Einheitswert zugrunde liegenden Minderungszahl für Fichte und Lärche der Bonität 7 bzw. Wertziffer abhängig und betragen:
+- 1. Bei Selbstschlägerung:
+  - a) 70% der Betriebseinnahmen (einschließlich Umsatzsteuer) bei einer Minderungszahl von 1 bis 61 oder einer Wertziffer von 11 bis 20,
+  - b) 60% der Betriebseinnahmen (einschließlich Umsatzsteuer) bei einer Minderungszahl von 62 bis 68 oder einer Wertziffer von 6 bis 10,
+  - c) 50% der Betriebseinnahmen (einschließlich Umsatzsteuer) bei einer Minderungszahl von 69 bis 100 oder einer Wertziffer von 1 bis 5.
+- 2. Bei Holzverkäufen am Stock:
+  - a) 30% der Betriebseinnahmen (einschließlich Umsatzsteuer) bei einer Minderungszahl von 1 bis 63 oder einer Wertziffer von 10 bis 20,
+  - b) 20% der Betriebseinnahmen (einschließlich Umsatzsteuer) bei einer Minderungszahl von 64 bis 100 oder einer Wertziffer von 1 bis 9.
+Liegt dem Einheitswert einer forstwirtschaftlich genutzten Grundfläche keine Minderungszahl oder Wertziffer zugrunde, ist vom Finanzamt eine fiktive Minderungszahl oder Wertziffer zu ermitteln.
+(3) Der als forstwirtschaftlich anzusehende Teil des Einheitswertes ist bei der Berechnung des Grundbetrages (§ 2) auszuscheiden, sofern er mehr als 11 000 Euro beträgt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40125321","since":"2010-12-28"} -->
+
+**Weinbau und Buschenschank im Rahmen des Obstbaues**
+§ 4. (1) Der Gewinn aus Weinbau (zB Wein, Weintrauben, Maische, Traubensaft, Traubenmost und Sturm sowie alkoholfreie Getränke und Speisen im Rahmen des Buschenschankes) ist durch Einnahmen-Ausgaben-Rechnung gesondert zu ermitteln. Beträgt die weinbaulich genutzte Grundfläche höchstens 60 Ar, hat die gesonderte Ermittlung des Gewinnes aus Weinbau zu unterbleiben.
+(2) Die Betriebsausgaben betragen 70% der Betriebseinnahmen (einschließlich Umsatzsteuer), mindestens aber 4 400 Euro je Hektar weinbaulich genutzter Grundflächen, höchstens jedoch die Höhe der Betriebseinnahmen.
+(3) Ist der Gewinn aus Weinbau gemäß Abs. 1 erster Satz gesondert zu ermitteln, ist der auf die weinbaulich genutzten Grundflächen entfallende Teil des Einheitswertes bei der Berechnung des Grundbetrages (§ 2) auszuscheiden.
+(4) Übersteigt die weinbaulich genutzte Grundfläche nicht 60 Ar, sind abweichend von Abs. 1 zweiter Satz die Gewinne aus dem Buschenschank und Bouteillenweinverkauf durch Einnahmen-Ausgaben-Rechnung gesondert zu ermitteln, wobei die Bestimmungen des Abs. 2 sinngemäß anzuwenden sind.
+(5) Der Gewinn aus Mostbuschenschank (Buschenschank im Rahmen des Obstbaues einschließlich alkoholfreier Getränke und Speisen) ist durch Einnahmen-Ausgaben-Rechnung gesondert zu ermitteln. Die Betriebsausgaben sind mit 70% der Betriebseinahmen (einschließlich Umsatzsteuer) anzusetzen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40125322","since":"2010-12-28"} -->
+
+**Gartenbau**
+§ 5. (1) Der Gewinn aus Gartenbau (§ 49 Bewertungsgesetz 1955) ist durch Einnahmen-Ausgaben-Rechnung zu ermitteln.
+(2) Die Betriebsausgaben sind mit einem Durchschnittssatz von (einschließlich Umsatzsteuer) anzusetzen. Neben diesem Durchschnittssatz sind die Ausgaben für Löhne (einschließlich Lohnnebenkosten) als zusätzliche Betriebsausgaben zu berücksichtigen. Der Abzug der Betriebsausgaben darf nur bis zur Höhe der Betriebseinnahmen erfolgen.
+(3) Bei der Ermittlung des Grundbetrages (§ 2) scheidet der auf die gärtnerisch genutzten Grundflächen entfallende Anteil des Einheitswertes aus.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40125323","since":"2010-12-28"} -->
+
+**Land- und forstwirtschaftlicher Nebenerwerb, Be- und/oder**
+**Verarbeitung und Almausschank**
+§ 6. (1) Der Gewinn aus land- und forstwirtschaftlichem Nebenerwerb, aus be- und/oder verarbeiteten eigenen und zugekauften Urprodukten sowie aus dem Almausschank ist durch Einnahmen-Ausgaben-Rechnung gesondert zu ermitteln. Bei Ermittlung des Gewinnes aus land- und forstwirtschaftlichem Nebenerwerb dürfen die Betriebsausgaben nur bis zur Höhe der entsprechenden Betriebseinnahmen in Abzug gebracht werden.
+(2) Als land- und forstwirtschaftlicher Nebenerwerb sind Nebentätigkeiten zu verstehen, die nach ihrer wirtschaftlichen Zweckbestimmung zum land- und forstwirtschaftlichen Hauptbetrieb im Verhältnis der wirtschaftlichen Unterordnung stehen. Die Zimmervermietung mit Frühstück im Ausmaß von höchstens 10 Betten stellt land- und forstwirtschaftlichen Nebenerwerb dar, wobei die Betriebsausgaben mit 50% der entsprechenden Betriebseinnahmen (einschließlich Umsatzsteuer) angesetzt werden können. Wird beim land- und forstwirtschaftlichen Nebenerwerb das Entgelt überwiegend für die Bereitstellung von Fahrzeugen, Maschinen oder Geräten gegenüber Nichtlandwirten geleistet, können 50% der gesamten Einnahmen (einschließlich Umsatzsteuer) als pauschale Betriebsausgaben abgezogen werden. Dies gilt auch dann, wenn das anteilige Entgelt für die Arbeitsleistung zu Einkünften aus nichtselbständiger Arbeit führt.
+(3) Bei der Ermittlung des Gewinnes aus be- und/oder verarbeiteten Urprodukten sowie aus Almausschank (Abs. 1) sind die Betriebsausgaben mit 70% der Betriebseinnahmen (einschließlich Umsatzsteuer) anzusetzen. Voraussetzung für die Zurechnung der Be- und/oder Verarbeitung des Urproduktes und des Almausschankes zur Land- und Forstwirtschaft ist, dass die Be- und/oder Verarbeitung bzw. der Almausschank nach ihrer wirtschaftlichen Zweckbestimmung zum land- und forstwirtschaftlichen Hauptbetrieb im Verhältnis der wirtschaftlichen Unterordnung stehen.
+(4) Wird eine Be- und/oder Verarbeitung alleine betrieben, liegt eine Unterordnung im Sinne der Abs. 2 und 3 vor, wenn die Einnahmen aus Be- und/oder Verarbeitung 33 000 Euro (einschließlich Umsatzsteuer) nicht übersteigen. Wird eine Be- und/oder Verarbeitung bzw. ein Almausschank neben einem Nebenerwerb betrieben, ist die Unterordnung nur dann gegeben, wenn die gemeinsamen Einnahmen 33 000 Euro (einschließlich Umsatzsteuer) nicht übersteigen und das Ausmaß der land- und forstwirtschaftlichen Grundflächen mehr als 5 Hektar oder der weinbaulich oder gärtnerisch genutzten Grundflächen mehr als 1 Hektar beträgt. Auf den Betrag von 33 000 Euro sind Einnahmen aus Zimmervermietung sowie Einnahmen aus auf reiner Selbstkostenbasis und ohne Verrechnung der eigenen Arbeitsleistung erbrachte Dienstleistungen und Vermietungen im Rahmen der zwischenbetrieblichen Zusammenarbeit (bäuerliche Nachbarschaftshilfe) nicht anzurechnen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40125324","since":"2010-12-28"} -->
+
+**Wechsel der Pauschalierungsmethode**
+§ 7. Wechselt der Steuerpflichtige in Anwendung dieser Verordnung von der pauschalen Gewinnermittlung mittels eines Durchschnittssatzes gemäß § 2 Abs. 1 zur Gewinnermittlung mittels Berücksichtigung pauschaler Betriebsausgaben oder umgekehrt, hat die Ermittlung eines Übergangsgewinnes bzw. -verlustes gemäß § 4 Abs. 10 des Einkommensteuergesetzes 1988 zu unterbleiben. Dies gilt jedoch nicht bei der Veräußerung oder Aufgabe des ganzen Betriebes, eines Teilbetriebes oder eines Mitunternehmeranteiles sowie beim Wechsel zur Gewinnermittlung nach § 4 Abs. 3 oder zur Gewinnermittlung nach § 4 Abs. 1 des Einkommensteuergesetzes 1988 oder umgekehrt.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40125325","since":"2010-12-28"} -->
+
+**III. Gewinnermittlung bei einem Einheitswert von mehr als 100 000 Euro und nicht mehr als 150 000 Euro, bei Option gemäß § 2 Abs. 3 dieser Verordnung oder bei Ausübung der sozialversicherungsrechtlichen Beitragsgrundlagenoption gemäß § 23 Abs. 1a des Bauernsozialversicherungsgesetzes**
+§ 8. (1) Bei einem Einheitswert des land- und forstwirtschaftlichen Betriebes von mehr als 100 000 Euro, bei Ausübung der Option gemäß § 2 Abs. 3 dieser Verordnung oder bei Ausübung der sozialversicherungsrechtlichen Beitragsgrundlagenoption gemäß § 23 Abs. 1a des Bauernsozialversicherungsgesetzes ist der Gewinn aus Land- und Forstwirtschaft stets durch Einnahmen-Ausgaben-Rechnung zu ermitteln.
+(2) Die Betriebsausgaben sind, soweit die §§ 9 bis 12 keine abweichende Regelung vorsehen, mit einem Durchschnittssatz von 70% der diesen Betriebsausgaben gegenüberstehenden Betriebseinnahmen (einschließlich Umsatzsteuer) anzusetzen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40125326","since":"2010-12-28"} -->
+
+**Forstwirtschaft**
+§ 9. Die Betriebsausgaben aus Forstwirtschaft sind unter sinngemäßer Anwendung des § 3 Abs. 2 zu berechnen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40125327","since":"2010-12-28"} -->
+
+**Weinbau und Buschenschank im Rahmen des Obstbaues**
+§ 10. (1) Die Betriebsausgaben aus Weinbau (zB Wein, Weintrauben, Maische, Traubensaft, Traubenmost und Sturm sowie alkoholfreie Getränke und Speisen im Rahmen des Buschenschankes) sind unter sinngemäßer Anwendung des § 4 Abs. 2 zu berechnen.
+(2) Die Betriebsausgaben aus Mostbuschenschank (Buschenschank im Rahmen des Obstbaues einschließlich alkoholfreier Getränke und Speisen) sind unter sinngemäßer Anwendung des § 4 Abs. 5 zu berechnen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40125328","since":"2010-12-28"} -->
+
+**Gartenbau**
+§ 11. Die Betriebsausgaben aus Gartenbau (§ 49 Bewertungsgesetz 1955) sind unter sinngemäßer Anwendung des § 5 Abs. 2 zu berechnen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40125329","since":"2010-12-28"} -->
+
+**Land- und forstwirtschaftlicher Nebenerwerb, Be- und/oder Verarbeitung und Almausschank**
+§ 12. Für die Gewinnermittlung der Einkünfte aus land- und forstwirtschaftlichem Nebenerwerb, der Be- und/oder Verarbeitung und aus dem Almausschank gilt § 6 sinngemäß.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40125330","since":"2010-12-28"} -->
+
+**IV. Gewinnerhöhende und gewinnmindernde Beträge**
+§ 13. (1) Die nach den Bestimmungen der §§ 1 bis 7 oder 8 bis 12 sich ergebende Zwischensumme ist um vereinnahmte Pachtzinse (einschließlich Jagdpacht und Verpachtung von Fischereirechten), um Einkünfte aus Wildabschüssen sowie um Einkünfte aus gemäß § 1 Abs. 4 und 5 nicht erfassten Vorgängen und um Einkünfte aus gemäß §§ 30 Abs. 2 Z 6 und 11 Abs. 4 des Bewertungsgesetzes 1955 nicht zum Einheitswert gehörenden Wirtschaftsgütern zu erhöhen, sofern diese Einkünfte nicht gemäß § 97 Abs. 1 Einkommensteuergesetz 1988 als endbesteuert behandelt werden. Der gesonderte Ansatz dieser durch die Pauschalierung nicht erfassten Vorgänge darf in jedem einzelnen Fall zu keinem Verlust führen.
+(2) Der sich nach Zurechnung gemäß Abs. 1 ergebende Betrag ist um den Wert der Ausgedingelasten (Geld- und Sachleistungen), um Beiträge, die an die Sozialversicherungsanstalt der Bauern entrichtet wurden, um bezahlte Schuldzinsen und um bezahlte Pachtzinse zu vermindern, wobei der Abzug der bezahlten Pachtzinse 25% des auf die zugepachteten Flächen entfallenden Einheitswertes nicht übersteigen darf. Durch den Abzug dieser gewinnmindernden Beträge darf insgesamt kein Verlust entstehen.
+(3) Die aus Sachleistungen bestehenden Ausgedingelasten sind pro Person mit 700 Euro jährlich anzusetzen. Werden die Sachleistungen nachgewiesen oder glaubhaft gemacht, sind sie in der nachgewiesenen (glaubhaft) gemachten Höhe zu berücksichtigen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40125331","since":"2010-12-28"} -->
+
+**V. Wechsel der Gewinnermittlungsart**
+§ 14. Geht der Steuerpflichtige von der pauschalen Gewinnermittlung auf Grund dieser Verordnung zur Gewinnermittlung nach § 4 Abs. 1 oder zur Gewinnermittlung nach § 4 Abs. 3 des Einkommensteuergesetzes 1988 über, so ist eine erneute pauschale Ermittlung der Einkünfte aus Land- und Forstwirtschaft auf Grund dieser oder einer dieser Verordnung nachfolgenden Pauschalierungsverordnung frühestens nach Ablauf von fünf Wirtschaftsjahren zulässig.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40125332","since":"2010-12-28"} -->
+
+**VI. Zeitlicher Anwendungsbereich**
+§ 15. (1) Die Verordnung ist bei der Veranlagung für die Kalenderjahre 2011 bis einschließlich 2015 anzuwenden.
+(2) § 7 ist auf den Wechsel von der pauschalen Gewinnermittlung in Anwendung der LuF PauschVO 2006, BGBl. II Nr. 258/2005, zur pauschalen Gewinnermittlung in Anwendung dieser Verordnung entsprechend anzuwenden.
