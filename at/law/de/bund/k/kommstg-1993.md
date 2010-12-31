@@ -66,12 +66,12 @@ language_status: "official"
 § 6. Steuerschuldner ist der Unternehmer, in dessen Unternehmen die Dienstnehmer beschäftigt werden. Werden Personen von einer inländischen Betriebsstätte eines Unternehmens zur Arbeitsleistung überlassen, ist der überlassende Unternehmer Steuerschuldner. Wird das Unternehmen für Rechnung mehrerer Personen betrieben, sind diese Personen und der Unternehmer Gesamtschuldner; dies gilt auch für Mitunternehmer im Sinne des Einkommensteuergesetzes 1988. Als Steuerschuldner des Unternehmens ÖBB-Gesellschaften (§ 3 Abs. 4) gilt die ÖBB-Holding AG.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40104703","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 6a","id":"NOR40124283","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Haftung**
-§6a. (1) Die in den §§80 ff der Bundesabgabenordnung bezeichneten Vertreter haften neben den durch sie vertretenen Abgabepflichtigen für die diese treffende Kommunalsteuer insoweit, als diese Abgabe infolge schuldhafter Verletzung der ihnen auferlegten abgabenrechtlichen oder sonstigen Pflichten nicht ohne Schwierigkeiten eingebracht werden kann, insbesondere im Fall der Konkurseröffnung. §9 Abs.2 Bundesabgabenordnung gilt sinngemäß.
-(2) Soweit Personen auf die Erfüllung der Pflichten der Abgabepflichtigen und der in §§80 ff Bundesabgabenordnung bezeichneten Vertreter tatsächlich Einfluss nehmen, haben sie diesen Einfluss dahingehend auszuüben, dass diese Pflichten erfüllt werden.
-(3) Die in Abs.2 bezeichneten Personen haften für die Kommunalsteuer insoweit, als diese Abgabe infolge ihrer Einflussnahme nicht ohne Schwierigkeiten eingebracht werden kann, insbesondere im Falle der Konkurseröffnung.
+§ 6a. (1) Die in den §§ 80 ff der Bundesabgabenordnung bezeichneten Vertreter haften neben den durch sie vertretenen Abgabepflichtigen für die diese treffende Kommunalsteuer insoweit, als diese Abgabe infolge schuldhafter Verletzung der ihnen auferlegten abgabenrechtlichen oder sonstigen Pflichten nicht ohne Schwierigkeiten eingebracht werden kann, insbesondere im Fall der Eröffnung des Insolvenzverfahrens. § 9 Abs. 2 Bundesabgabenordnung gilt sinngemäß.
+(2) Soweit Personen auf die Erfüllung der Pflichten der Abgabepflichtigen und der in §§ 80 ff Bundesabgabenordnung bezeichneten Vertreter tatsächlich Einfluss nehmen, haben sie diesen Einfluss dahingehend auszuüben, dass diese Pflichten erfüllt werden.
+(3) Die in Abs. 2 bezeichneten Personen haften für die Kommunalsteuer insoweit, als diese Abgabe infolge ihrer Einflussnahme nicht ohne Schwierigkeiten eingebracht werden kann, insbesondere im Falle der Eröffnung des Insolvenzverfahrens.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40062127","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
