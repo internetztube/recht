@@ -263,8 +263,9 @@ language_status: "official"
 § 40. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40100030","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 41","id":"NOR40124559","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§41. (1) §1 Abs.2, §10 Abs.1a und §20a in der Fassung des Bundesgesetzes BGBl.I Nr.100/2008 treten mit 1.Jänner 2009 in Kraft. Gleichzeitig treten §§11 und 19 außer Kraft.
-(2) Die Ersichtlichmachung der Urkundenhinterlegung ist nicht anzuordnen, wenn ein Bauwerk gemäß §19 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl.I Nr.100/2008 im Grundbuch ersichtlich gemacht ist. Die Ersichtlichmachung eines Bauwerkes ist zu löschen, wenn eine Urkunde eingereiht wird, die das Nichtbestehen des Bauwerks feststellt.
-(3) Die Verordnung auf Grund des §20a in der Fassung des Bundesgesetzes BGBl.I Nr.100/2008 kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie wird jedoch frühestens mit 1.Jänner 2009 wirksam.
+§ 41. (1) § 1 Abs. 2, § 10 Abs. 1a und § 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft. Gleichzeitig treten §§ 11 und 19 außer Kraft.
+(2) Die Ersichtlichmachung der Urkundenhinterlegung ist nicht anzuordnen, wenn ein Bauwerk gemäß § 19 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 100/2008 im Grundbuch ersichtlich gemacht ist. Die Ersichtlichmachung eines Bauwerkes ist zu löschen, wenn eine Urkunde eingereiht wird, die das Nichtbestehen des Bauwerks feststellt.
+(3) Die Verordnung auf Grund des § 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie wird jedoch frühestens mit 1. Jänner 2009 wirksam.
+(4) § 12 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Mai 2011 in Kraft. Die Bestimmung ist in dieser Fassung anzuwenden, wenn das zuzustellende Schriftstück nach dem 30. April 2011 abgefertigt wird.
