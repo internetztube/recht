@@ -80,11 +80,12 @@ können von der Teilnahme am Unternehmensserviceportal ausgeschlossen werden.
 § 7. Bei der Ausarbeitung von Entwürfen für ein Gesetz, eine Verordnung oder eine Maßnahme grundsätzlicher Art, welche eine Informationsverpflichtung für Bürgerinnen und Bürger oder Unternehmen enthalten soll, ist von der jeweils zuständigen Bundesministerin/vom jeweils zuständigen Bundesminister beim Betreiber der Informationsverpflichtungsdatenbank anzufragen, ob eine diesbezügliche oder ähnliche Informationsverpflichtung bereits von einem bestehenden Gesetz, von einer bestehenden Verordnung oder von einer bestehenden Maßnahme grundsätzlicher Art begründet wird. Diesfalls hat die mit der Ausarbeitung des Entwurfs betraute Bundesministerin/der mit der Ausarbeitung des Entwurfs betraute Bundesminister zu prüfen, ob eine gemeinsame Nutzung der Informationsverpflichtung möglich ist und gegebenenfalls dies ihrem/seinem Entwurf zugrunde zu legen. Ist eine gemeinsame Nutzung nicht möglich, so ist zu prüfen, ob die für seinen Entwurf erforderliche Informationsverpflichtung auf die bereits bestehende abgestimmt werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40106274","since":"2010-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40124182","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verweisungen und Inkrafttreten**
 § 8. (1) Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
 (2) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
+(3) § 3 Abs. 1 und 3a, § 4 Abs. 1 und 2 sowie § 5 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40106275","since":"2010-01-01"} -->

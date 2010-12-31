@@ -251,8 +251,9 @@ language_status: "official"
 § 24. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40100770","since":"2009-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40124184","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Inkrafttreten**
-§25. (1) Dieses Bundesgesetz tritt mit Ausnahme des §23 am 1.Jänner 2009 in Kraft.
-(2) Mit diesem Zeitpunkt tritt das Prokuraturgesetz, StGBl. Nr.172/1945, außer Kraft.
+§ 25. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 23 am 1. Jänner 2009 in Kraft.
+(2) Mit diesem Zeitpunkt tritt das Prokuraturgesetz, StGBl. Nr. 172/1945, außer Kraft.
+(3) § 2 Abs. 1 Z 8 bis 10 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.

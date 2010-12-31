@@ -20,10 +20,10 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt Aufgaben und Organisation der Bundes-Wasserstraßenverwaltung auf Wasserstraßen (§ 15 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997) sowie auf der March oberhalb von Fluss-km 6,0 und der Thaya von der Mündung in die March bis Bernhardsthal einschließlich der Arme, Seitenkanäle und Verzweigungen dieser Gewässer, soweit sie mit dem Hauptgewässer unmittelbar in Verbindung stehen, sowie einschließlich der wasserbautechnischen Anlagen, wie z. B. Uferbauten, Buhnen, Leitwerke, Schwellen und Durchlässe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40061834","since":"2004-12-31"} -->
+<!-- {"label":"§ 2","id":"NOR40125835","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Aufgaben der Bundes-Wasserstraßenverwaltung**
-§ 2. (1) Die Bundes-Wasserstraßenverwaltung umfasst insbesondere:
+§ 2. (1) Die Bundes-Wasserstraßenverwaltung umfasst hinsichtlich der Gewässer gemäß § 1 insbesondere:
 - 1. Regulierung, Instandhaltung und Ausbau der Gewässer;
 - 2. Hochwasserschutz einschließlich Vorbereitung und Durchführung von vorbeugenden und abwehrenden Maßnahmen zur unschädlichen Abfuhr von Hochwasser und Verhütung von Schäden durch Hochwasser, ausgenommen die Errichtung von Hochwasserrückhalteanlagen an der Donau;
 - 3. Beobachtung des Gewässerzustandes und Mitwirkung an Maßnahmen gegen Gewässerverunreinigungen;
@@ -89,21 +89,22 @@ language_status: "official"
 § 9. Die erste Geschäftsführung der Gesellschaft hat die Gesellschaft unverzüglich rückwirkend auf den Stichtag ihres Entstehens (§ 4 Abs. 4) unter Vorlage der Errichtungserklärung zur Eintragung in das Firmenbuch anzumelden. Der Bericht des Prüfers gemäß § 12 Abs. 2 und die Schlussbilanzen gemäß § 12 Abs. 3 sind binnen sechs Monaten nachzureichen. Eine Gründungsprüfung gemäß § 6a Abs. 4 GmbHG ist nicht Voraussetzung für die Eintragung der Gesellschaft in das Firmenbuch.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40061842","since":"2004-12-31"} -->
+<!-- {"label":"§ 10","id":"NOR40125836","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Unternehmensgegenstand – Aufgaben**
 § 10. (1) Unternehmensgegenstand der Gesellschaft ist die Wahrnehmung folgender Aufgaben des Bundes:
 - 1. Bundes-Wasserstraßenverwaltung gemäß § 2 Abs. 1 Z 1 bis 11;
 - 2. Entwicklungsaufgaben für die Binnenschifffahrt, insbesondere:
-  - a) Steigerung des Güteraufkommens einschließlich des intermodalen Verkehrs in Bezug auf Binnenwasserstraßen, im Speziellen die Donau, durch Projektentwicklung, -begleitung und -förderung;
+  - a) Unterstützung von Projekten zur verstärkten Nutzung der Wasserstraße durch Projektentwicklung, begleitung und förderung;
   - b) Entwicklung und Implementierung neuer Technologien und Systeme in Bezug auf Binnenwasserstraßen;
-  - c) Leistungen für die öffentliche Hand auf dem Schifffahrtssektor – wie die Propagierung der Wasserstraßentransporte, die Mitwirkung an internationalen Initiativen zur Entwicklung der Binnenschifffahrt, insbesondere der Wasserstraße Donau, die Mitarbeit und Vertretung in schifffahrtspolitischen Aufgabenstellungen insbesondere auf europäischer Ebene und die Förderung strategischer Partnerschaften mit Organisationen und Unternehmen in den Donauländern;
-  - d) Durchführung von Pilotprojekten zur Entwicklung von Achsen des intermodalen Verkehrs auf Binnengewässern, insbesondere auf der Donau;
-  - e) Durchführung von Studien, Untersuchungen, Forschungs- und Managementaufträgen für Dritte – insbesondere für die öffentliche Hand – vor allem auf den Gebieten der lit. a bis d.
+  - c) Leistungen für die öffentliche Hand auf dem Schifffahrtssektor wie die marktneutrale Information über Wasserstraßentransporte, die Mitwirkung an internationalen Initiativen zur Entwicklung der Binnenschifffahrt, insbesondere auf der Wasserstraße Donau, die Mitarbeit und Vertretung in schifffahrtspolitischen Aufgabenstellungen, insbesondere auf europäischer Ebene, und die Förderung strategischer Partnerschaften mit Organisationen und Unternehmen in den Donauländern;
+  - d) Durchführung von Pilotprojekten zur Entwicklung des Wasserstraßentransports einschließlich Umschlagsknoten im Rahmen der Komodalität, insbesondere auf der Donau;
+  - e) Durchführung von Studien, Untersuchungen sowie Forschungs- und Managementaufträgen für Dritte – insbesondere für die öffentliche Hand – vor allem auf den in den lit. a bis d angeführten Gebieten;
+  - f) Angelegenheiten im öffentlichen Interesse, die der Gesellschaft im Einzelfall durch den Eigentümer übertragen werden;
 - 3. Betrieb von Binnenschifffahrtsinformationsdiensten (River Information Services – RIS) des Bundes.
 (2) Der Gesellschaft sind darüber hinaus folgende hoheitliche Aufgaben des Bundes übertragen:
-- 1. alle auf Grund der Bestimmungen des § 38 des Schifffahrtsgesetzes und der hiezu ergangenen Verordnungen bisher der Schifffahrtspolizei (Schifffahrtsaufsicht) zum Vollzug zugewiesenen Aufgaben der schifffahrtspolizeilichen Verkehrsregelung bei den Schleusen der Staustufen auf der Wasserstraße Donau (Schleusenaufsicht);
-- 2. alle auf Grund der Bestimmungen des § 38 des Schifffahrtsgesetzes und der hiezu ergangenen Verordnungen bisher der Wasserstraßendirektion zum Vollzug zugewiesenen Aufgaben der schifffahrtspolizeilichen Verkehrsregelung bei der Schleuse Nussdorf;
+- 1. alle durch § 38 des Schifffahrtsgesetzes und die hiezu ergangenen Verordnungen normierten Aufgaben der Verkehrsregelung bei den Schleusen der Staustufen auf Wasserstraßen gemäß § 15 Abs. 1 Schifffahrtsgesetz;
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
 - 3. alle bisher der Wasserstraßendirektion zukommenden Mitwirkungspflichten bei der Überwachung der Einhaltung von Bescheidauflagen betreffend die Wehrführung bei den Staustufen auf der Wasserstraße Donau gemäß den Bestimmungen des WRG 1959 (Wehraufsicht);
 - 4. alle bisher der Wasserstraßendirektion zukommenden Aufgaben gemäß §§ 59 Abs. 6, 59c Abs. 4 und 59i Abs. 4 WRG 1959 sowie Mitwirkungspflichten bei der Gewässeraufsicht gemäß §§ 130 ff WRG 1959.
 Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichmäßigkeit der Aufgabenabwicklung zu erfüllen ist.
@@ -112,21 +113,35 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 (5) Die Gesellschaft hat im Zuge der Verschmelzung in die Gesellschaft eingebrachte Unternehmensteile, die für die Erfüllung der Aufgaben gemäß Abs. 1 Z 1 nicht zwingend erforderlich sind, umgehend aufzulösen und zu verwerten; dazu gehören insbesondere jene Unternehmensteile von Gesellschaften, die bereits vor der Verschmelzung gemäß § 4 Abs. 1 zur Veräußerung vorgesehen waren.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40061843","since":"2004-12-31"} -->
+<!-- {"label":"§ 11","id":"NOR40125837","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Vermögensübergang**
 § 11. (1) Das Eigentum an dem von der Wasserstraßendirektion (Bundesgesetz BGBl. Nr. 11/1992 sowie Verordnung BGBl. Nr. 810/1992) verwalteten und genutzten beweglichen Vermögen, das zur Wahrnehmung der Aufgaben der Gesellschaft erforderlich ist, geht – einschließlich aller zugehörenden Rechte, Rechtsverhältnisse, Pflichten, Forderungen und Schulden – mit Entstehen der Gesellschaft im Wege der Gesamtrechtsnachfolge auf die Gesellschaft über.
-(2) Die von der Wasserstraßendirektion bisher verwalteten Liegenschaften des Bundes gemäß Anlage 1 gehen mit Entstehen der Gesellschaft in deren Eigentum über. Mit diesem Eigentumsübergang erfolgt eine Gesamtrechtsnachfolge insbesondere hinsichtlich der mit den eingebrachten Liegenschaften zusammenhängenden privatrechtlichen und öffentlichrechtlichen Rechte und Pflichten.
-(3) Das bisher im Eigentum des Bundes stehende, von der Schifffahrtspolizei (Schifffahrtsaufsicht) verwaltete und genutzte bewegliche Vermögen im Schleusenbefehlsstand und in den der Schleusenaufsicht zugeordneten Büro- und Aufenthaltsräumen im Schleusengebäude geht mit Entstehen der Gesellschaft in deren Eigentum über.
+(2) Die von der Wasserstraßendirektion bisher verwalteten Liegenschaften des Bundes gemäß Anlage 1 gehen mit Entstehen der Gesellschaft in deren Eigentum über. Mit diesem Eigentumsübergang erfolgt eine Gesamtrechtsnachfolge insbesondere hinsichtlich der mit den eingebrachten Liegenschaften zusammenhängenden privatrechtlichen und öffentlichrechtlichen Rechte und Pflichten, einschließlich der wirtschaftlichen und nach marktorientierten Grundsätzen erfolgenden bestmöglichen Verwertung, wobei bei Veräußerungen auf eine Nachbesserungspflicht angemessen Rücksicht zu nehmen ist.
+(3) Das bisher im Eigentum des Bundes stehende, von der Schifffahrtsaufsicht verwaltete und genutzte bewegliche Vermögen im Schleusenbefehlsstand und in den der Schleusenaufsicht zugeordneten Büro- und Aufenthaltsräumen im Schleusengebäude geht mit Entstehen der Gesellschaft in deren Eigentum über.
 (4) Die Grundbuchsordnung ist vom Grundbuchsgericht auf Anzeige des Bundesministers für Verkehr, Innovation und Technologie oder der Gesellschaft ohne Vorlage weiterer Urkunden herzustellen.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40061844","since":"2004-12-31"} -->
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40125838","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-**Bewertung**
-§ 12. (1) Die Wertansätze für das gemäß § 11 Abs. 1 bis 3 übergegangene Vermögen sind anlässlich der Eröffnungsbilanz festzulegen, die binnen sechs Monaten ab Entstehen der Gesellschaft zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Das auf die Gesellschaft übergegangene Vermögen (Sacheinlage) ist ohne Erhöhung des Stammkapitals in die Eröffnungsbilanz der Gesellschaft zu übernehmen, wobei der Gegenwert in eine nicht gebundene Kapitalrücklage (§ 224 Abs. 3 lit. A Z II 2 des Handelsgesetzbuches, dRGBl. 1897 S 219) einzustellen ist.
-(2) Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven der Gesellschaft zu enthalten, die ihr nachvollziehbar und betriebsnotwendig zuzuordnen sind und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte, Rechtsverhältnisse und Belastungen zu enthalten, die auf die Gesellschaft übergehen. Dabei sind auf den Vermögensübergang die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen gemäß § 6a Abs. 4 GmbHG mit Ausnahme der Vorschriften über die Prüfberichte der Geschäftsführer und des Aufsichtsrates gemäß § 25 Abs. 1 AktG anzuwenden. Die Eröffnungsbilanz ist durch einen gerichtlich bestellten Prüfer zu prüfen und zu bestätigen; der Prüfbericht gilt als Gründungsbericht gemäß § 26 Abs. 2 AktG. Die Veröffentlichung der Eröffnungsbilanz gemäß § 10 des Handelsgesetzbuches in der Wiener Zeitung, einschließlich der Einreichung des Nachweises über die Veranlassung dieser Veröffentlichung beim Firmenbuchgericht gemäß § 277 Abs. 2 des Handelsgesetzbuches, ist von der Geschäftsführung zu veranlassen.
-(3) Der Verschmelzung gemäß § 4 Abs. 1 liegen die Schlussbilanzen der übertragenden Gesellschaften zugrunde; als Schlussbilanzen gelten die Bilanzen der übertragenden Gesellschaften zum 31. Dezember 2004. Die Gesellschaft führt die Buchwerte aus den Schlussbilanzen der übertragenden Gesellschaften fort.
+**Erwerb und Verwertung von Liegenschaften**
+§ 11a. (1) Zur Erfüllung der Aufgaben gemäß § 2 Abs. 1 Z 1 bis 10 zusätzlich erforderliche Liegenschaften hat die Gesellschaft im Namen und auf Rechnung des Bundes zu erwerben. Vor Vertragsabschluss ist die Genehmigung der Bundesministerin bzw. des Bundesministers für Verkehr, Innovation und Technologie einzuholen. § 11 Abs. 4 gilt sinngemäß.
+(2) Zur Erfüllung der Aufgaben gemäß § 2 Abs. 1 Z 1 bis 10 nicht mehr erforderliche Bundesliegenschaften kann die Gesellschaft im Namen und auf Rechnung des Bundes nach Genehmigung der Bundesministerin bzw. des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen verwerten. § 11 Abs. 2 ist sinngemäß anzuwenden. § 64 Abs. 1 Z 1, Abs. 2 Z 3 und Abs. 7 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1986, gilt sinngemäß.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40125839","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Fruchtnießung**
+§ 11b. (1) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie kann der Gesellschaft gegen jederzeitigen Widerruf das Recht der Fruchtnießung (§ 509 ABGB) an den zur Erfüllung der Aufgaben gemäß § 2 Abs. 1 Z 1 bis 10 erforderlichen Liegenschaften des Bundes gemäß Anlage 2 einräumen. § 481 ABGB ist nicht anzuwenden. Dieses entgeltliche Recht der Fruchtnießung stellt ein nicht abnutzbares Wirtschaftsgut dar.
+(2) Die Gesellschaft hat für die Einräumung dieses Rechts beginnend mit dem ersten vollen Kalenderjahr nach Einräumung dieses Rechts jährlich ein Entgelt zu leisten.
+(3) Mit dem Erwerb des Rechts der Fruchtnießung gemäß Abs. 1 tritt die Gesellschaft in alle die Liegenschaften betreffenden Rechtsverhältnisse des Bundes mit Dritten, ohne dass es deren Zustimmung bedarf. Der Bund haftet für die bis zu diesem Zeitpunkt von ihm eingegangenen Verpflichtungen gemäß § 1357 ABGB. Die Gesellschaft hat über ihren Eintritt in Rechtsverhältnisse des Bundes mit Dritten diese in Kenntnis zu setzen.
+
+## § 11c
+<!-- {"label":"§ 11c","id":"NOR40125840","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Dingliche Rechte, sonstige Verfügungen**
+§ 11c. (1) Die Gesellschaft ist ermächtigt, an den in der Anlage 2 zur Erfüllung der Aufgaben gemäß § 2 Abs. 1 Z 1 bis 10 zugewiesenen Liegenschaften sowie der gemäß § 11a Abs. 1 zusätzlich erworbenen Liegenschaften im Namen des Bundes auf eigene Rechnung zu Gunsten Dritter dingliche Rechte zu bestellen oder sonstige Verfügungen im Sinne des § 64 Bundeshaushaltsgesetz in der geltenden Fassung zu treffen, sofern dadurch die Aufgabenstellung der Bundes-Wasserstraßenverwaltung und die sonstigen Interessen des Bundes nicht beeinträchtigt werden. Vor Vertragsabschluss ist die Genehmigung der Bundesministerin bzw. des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen einzuholen. § 11 Abs. 2 ist sinngemäß anzuwenden. Die Gesellschaft hat den Bund hinsichtlich aller aus der Bestellung oder Verfügung dieser Rechte entstehenden Nachteile schad- und klaglos zu halten.
+(2) Über die Liegenschaftstransaktionen gemäß §§ 11, 11a, 11c und 17 Abs. 3 hat die Gesellschaft der Bundesministerin bzw. dem Bundesminister für Verkehr, Innovation und Technologie und der Bundesministerin bzw. dem Bundesminister für Finanzen bis zum 31. Jänner eines Jahres über das abgelaufene Kalenderjahr schriftlich zu berichten.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40061845","since":"2004-12-31"} -->
@@ -145,23 +160,15 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 (3) Die Mitglieder des Aufsichtsrates sind gegenüber dem jeweils bestellenden bzw. entsendenden Bundesminister zur umfassenden Auskunftserteilung verpflichtet.
 (4) Beschlüsse des Aufsichtsrates, zu deren Umsetzung zusätzliche Bundesmittel zu den in § 18 vorgesehenen aufzuwenden sind, bedürfen der Zustimmung sämtlicher seitens der Bundesminister bestellten bzw. entsandten Aufsichtsratsmitglieder.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR40061847","since":"2004-12-31"} -->
-
-**Bestellung der ersten Organe**
-§ 15. (1) Die Bestellung der ersten Geschäftsführung hat nach In-Kraft-Treten dieses Bundesgesetzes durch den Bundesminister für Verkehr, Innovation und Technologie zu erfolgen.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie ist ermächtigt, für die Zeit bis zum Ablauf des 30. Juni 2005 einen interimistischen Geschäftsführer zu bestellen. Das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, ist auf diesen Vorgang nicht anzuwenden.
-(3) Die Mitglieder des ersten Aufsichtsrates sind vor der Anmeldung der Gesellschaft zu bestellen und zu entsenden. Der Aufsichtsrat hat sich sodann unverzüglich über Einberufung durch den Bundesminister für Verkehr, Innovation und Technologie zu konstituieren und aus seiner Mitte einen Vorsitzenden und einen Stellvertreter zu wählen.
-
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40061848","since":"2004-12-31"} -->
+<!-- {"label":"§ 16","id":"NOR40125841","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **3. Abschnitt: Allgemeine Rechte und Pflichten der Gesellschaft**
 **Unternehmenskonzept, Rechnungs- und Berichtswesen**
 § 16. (1) Die Gesellschaft ist nach kaufmännischen Grundsätzen unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu führen.
 (2) Die erste Geschäftsführung hat innerhalb von sechs Monaten nach ihrer Bestellung ein Unternehmenskonzept auszuarbeiten und dem Aufsichtsrat zur Genehmigung vorzulegen. Das Unternehmenskonzept hat insbesondere die von der Gesellschaft angestrebten Unternehmensziele, ihre Strategien und Organisation sowie die Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und die Finanzierung zu enthalten.
 (3) Die Geschäftsführung hat für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten nach den gesetzlichen Vorschriften und nach den Vorgaben des Bundesministers für Finanzen hinsichtlich der Durchführung eines Beteiligungscontrollings durch den Bundesminister für Verkehr, Innovation und Technologie und des Finanzcontrollings durch den Bundesminister für Finanzen gewährleistet.
-(4) Die Geschäftsführung hat dem Aufsichtsrat jährlich bis Ende März für das nächste Kalenderjahr das Jahresarbeitsprogramm und das Jahresbudget zur Genehmigung vorzulegen, wobei für das Jahresbudget gemäß § 18 Abs. 3 und 4 das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Finanzen herzustellen ist. Darüber hinaus sind ein Vorhabensbericht und eine Vorschaurechnung für die folgenden drei Kalenderjahre zu erstellen. Das Jahresbudget ist unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und unter Berücksichtigung aller möglichen Rationalisierungspotenziale zu erstellen und hat insbesondere die Pläne für den Personal- und Sachmitteleinsatz, für Investitionsvorhaben und für die Finanzierung zu enthalten.
+(4) Die Geschäftsführung hat dem Aufsichtsrat jährlich bis Ende des laufenden Jahres für das nächste Kalenderjahr das Jahresarbeitsprogramm und das Jahresbudget zur Genehmigung vorzulegen, wobei für das Jahresbudget gemäß § 18 Abs. 3 und 4 das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Verkehr, Innovation und Technologie und der Bundesministerin bzw. dem Bundesminister für Finanzen herzustellen ist. Darüber hinaus sind ein Vorhabensbericht und eine Vorschaurechnung für die folgenden vier Kalenderjahre vorzulegen. Das Jahresbudget ist unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und unter Berücksichtigung aller möglichen Rationalisierungspotenziale zu erstellen und hat insbesondere die Pläne für den Personal- und Sachmitteleinsatz, für Investitionsvorhaben und für die Finanzierung zu enthalten.
 (5) Im Rechnungswesen der Gesellschaft sind die Mittelflüsse für die in § 18 Abs. 1 bis 3 definierten Aufgabenbereiche in jeweils getrennten Rechnungskreisen darzustellen.
 
 ## § 17
@@ -174,13 +181,13 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 (4) Für Leistungen im Auftrag der Donauhochwasserschutz-Konkurrenz gemäß § 2 Abs. 1 Z 8 sind kostendeckende Entgelte zu verrechnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40061850","since":"2004-12-31"} -->
+<!-- {"label":"§ 18","id":"NOR40125842","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Abgeltung durch den Bund**
 § 18. (1) Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, hat an die Gesellschaft die jährlichen Ausgaben, die für die Durchführung und Aufrechterhaltung im öffentlichen Interesse gelegener Betriebszwecke (Planungs- und Überwachungsaufgaben, Hydrografie, Datenmanagement und Grundlagen des Messwesens, Verwaltungsagenden der Donauhochwasserschutzkonkurrenz, Wehraufsicht, den Betrieb von Binnenschifffahrts-Informationsdiensten (RIS) und ständige Binnenschifffahrts-Entwicklungsaufgaben für das Bundesministerium für Verkehr, Innovation und Technologie) entstehen, ab dem Zeitpunkt ihres Entstehens jährlich einen Jahrespauschalbetrag in der Höhe von 5 500 000 Euro zu leisten.
 (2) Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, hat für Aufwendungen, die der Gesellschaft in Wahrnehmung ihrer Aufgaben gemäß § 10 Abs. 2 Z 1 (Schleusenaufsicht) entstehen, ab dem Zeitpunkt ihres Entstehens jährlich einen Betrag in der Höhe der Einnahmen des Bundes aus der Tragung der Kosten der schifffahrtspolizeilichen Verkehrsregelung durch den Inhaber der schifffahrtsanlagenrechtlichen Bewilligung (§ 39 des Schifffahrtsgesetzes) zu leisten.
 (3) Der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, kann der Gesellschaft nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel Abgeltungen für die operative Abwicklung der laufenden Wasserstraßenerhaltung sowie von projektbezogenen Aufgaben zur Verfügung stellen.
-(4) Zusätzlich zu den Abgeltungen gemäß Abs. 1 kann der Bund, vertreten durch den Bundesminister für Verkehr, Innovation und Technologie, nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel eine Erhöhung der Ausgaben unter der Voraussetzung vergüten, dass dies trotz sparsamer, wirtschaftlicher und zweckmäßiger Gebarung der Gesellschaft und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
+(4) Zusätzlich zu den Abgeltungen kann der Bund, vertreten durch die Bundesministerin bzw. den Bundesminister für Verkehr, Innovation und Technologie, nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel eine Erhöhung der Ausgaben unter der Voraussetzung vergüten, dass dies trotz sparsamer, wirtschaftlicher und zweckmäßiger Gebarung der Gesellschaft und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40061851","since":"2004-12-31"} -->
@@ -292,11 +299,11 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 § 31. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40061864","since":"2004-12-31"} -->
+<!-- {"label":"§ 32","id":"NOR40125843","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Vollziehung**
 § 32. (1) Mit der Vollziehung dieses Gesetzes ist, soweit in Abs. 2 nichts anderes bestimmt ist, der Bundesminister für Verkehr, Innovation und Technologie betraut.
-(2) Mit der Vollziehung der §§ 8, 11 Abs. 2 und 4, § 16 Abs. 4 und 5 sowie § 18 ist der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(2) Mit der Vollziehung der §§ 8, 11 Abs. 2 und 4, §§ 11a bis 11c, § 16 Abs. 4 und 5 sowie § 18 ist die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen betraut.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40061865","since":"2004-12-31"} -->
@@ -308,240 +315,22 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 - 3. die Verordnung betreffend Einrichtung und Wirkungsbereich der Bereichsleitungen der Wasserstraßendirektion, BGBl. Nr. 810/1992.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40067375","since":"2005-08-12","amended_by":"BGBl. I Nr. 97/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40125844","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **In-Kraft-Treten**
-§ 34. § 22 Abs. 3 in der Fassung dieses Bundesgesetzes tritt rückwirkend mit 1. Jänner 2005 in Kraft.
+§ 34. (1) § 22 Abs. 3 in der Fassung dieses Bundesgesetzes tritt rückwirkend mit 1. Jänner 2005 in Kraft.
+(2) § 2 Abs. 1, § 10 Abs. 1 Z 2 und Abs. 2 Z 1, § 11 Abs. 2 und 3, die §§ 11a bis 11c samt Überschriften, § 16 Abs. 4 erster und zweiter Satz, § 18 Abs. 4, § 32 Abs. 2, § 34 Abs. 1 sowie die Anlagen 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig treten § 10 Abs. 2 Z 2 sowie die §§ 12 und 15 samt Überschriften außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40061866","since":"2004-12-31"} -->
+<!-- {"label":"Anl. 1","id":"NOR40125846","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Anlage 1 zu § 11 Abs. 2:
-____________________________________________________________________
-Katastral-Gemeinde KG-Nr. Einlage- Mappenblatt Gst. / Nr.
-zahl
-____________________________________________________________________
-ARDAGGER MARKT 03004 561 5634-07/4 1850 / 51
-ARDAGGER MARKT 03004 561 5634-08/2 1850 / 52
-HÖSSGANG 03017 35 6535-43/1 137 / 1
-HÖSSGANG 03017 35 6535-43/3 137 / 2
-DÜRNSTEIN 12105 541 6937-55/4 1279 / 3
-DÜRNSTEIN 12105 541 6937-55/2 1279 / 4
-DÜRNSTEIN 12105 541 6937-55/3 1551 / 11
-DÜRNSTEIN 12105 541 6937-55/4 1279 / 1
-DÜRNSTEIN 12105 541 6937-55/2 1551 / 10
-DÜRNSTEIN 12105 541 6937-55/4 1551 / 4
-DÜRNSTEIN 12105 578 6937-64/2 1547 / 6
-DÜRNSTEIN 12105 578 6937-64/2 1551 / 3
-DÜRNSTEIN 12105 578 6937-64/4 1551 / 7
-DÜRNSTEIN 12105 578 6937-64/4 1551 / 8
-KREMS 12114 3029 7037-54/4 3400 / 1
-KREMS 12114 3029 7037-54/3 3158 / 28
-KREMS 12114 3029 7037-54/3 3379 0
-KREMS 12114 3029 7037-54/3 1183 0
-KREMS 12114 3029 7037-54/3 1192 0
-KREMS 12114 3029 7037-54/3 1193 0
-KREMS 12114 3029 7037-54/3 1194 0
-STEIN 12132 303 7037-59/4 1489 / 5
-STEIN 12132 303 7037-60/1 1489 / 6
-STEIN 12132 303 7037-60/1 1489 / 9
-STEIN 12132 303 7037-60/1 1489 / 23
-STEIN 12132 303 7037-60/1 1489 / 7
-STEIN 12132 303 7037-60/1 1489 / 8
-STEIN 12132 810 7037-60/2 522 0
-STEIN 12132 810 7037-59/4 462 0
-ROSSATZ 12167 645 0128-01 1538 / 12
-ROSSATZ 12167 645 0128-01 1538 / 94
-ROSSATZ 12167 645 0128-01 1538 / 93
-ROSSATZ 12167 645 0128-01 1538 / 95
-ROSSATZ 12167 645 0128-01 1538 / 92
-ROSSATZ 12167 645 0128-01 1538 / 13
-ROSSATZ 12167 645 0128-01 1538 / 96
-ROSSATZ 12167 645 0128-01 1538 / 97
-RÜHRSDORF 12168 37 0128-02 284 0
-RÜHRSDORF 12168 37 0128-02 279 0
-RÜHRSDORF 12168 37 0128-02 280 0
-RÜHRSDORF 12168 37 0128-02 278 0
-RÜHRSDORF 12168 37 0128-02 274 0
-RÜHRSDORF 12168 37 0128-02 281 0
-RÜHRSDORF 12168 37 0128-02 276 0
-RÜHRSDORF 12168 37 0128-02 42 0
-RÜHRSDORF 12168 37 0128-02 78 0
-RÜHRSDORF 12168 37 0128-02 77 0
-RÜHRSDORF 12168 37 0128-02 76 0
-JOCHING 12185 502 0128-03 1067 / 5
-JOCHING 12185 502 0128-03 1067 / 4
-JOCHING 12185 502 0128-03 1067 / 6
-EBERSDORF 14109 49 6835-49/4 171 0
-EBERSDORF 14109 49 6835-49/3 161 0
-EBERSDORF 14109 49 6835-49/3 190 0
-EBERSDORF 14109 49 6835-49/3 149 0
-EBERSDORF 14109 49 6835-49/3 175 6
-KLEINPÖCHLARN 14125 933 6735-56/3 1404 / 24
-KLEINPÖCHLARN 14125 661 6735-55/4 1404 / 12
-KLEINPÖCHLARN 14125 933 6735-56/3 1404 / 43
-KLEINPÖCHLARN 14125 661 6735-63/1 1404 / 13
-KLEINPÖCHLARN 14125 933 6735-56/3 1404 / 21
-KLEINPÖCHLARN 14125 933 6735-56/3 1404 / 11
-KLEINPÖCHLARN 14125 933 6735-61/2 1404 / 26
-KLEINPÖCHLARN 14125 933 6735-62/2 1404 / 29
-KLEINPÖCHLARN 14125 933 6735-61/2 1404 / 28
-KLEINPÖCHLARN 14125 933 6735-63/2 1404 / 37
-KLEINPÖCHLARN 14125 933 6735-56/3 1404 / 41
-KLEINPÖCHLARN 14125 933 6735-63/1 1404 / 35
-KLEINPÖCHLARN 14125 933 6735-62/2 1404 / 3
-KLEINPÖCHLARN 14125 661 6735-63/2 1404 / 36
-KLEINPÖCHLARN 14125 933 6735-61/2 1382 / 1
-KLEINPÖCHLARN 14125 933 6735-63/1 1404 / 34
-KLEINPÖCHLARN 14125 933 6735-63/1 1404 / 32
-KLEINPÖCHLARN 14125 933 6735-56/4 1404 / 45
-KLEINPÖCHLARN 14125 933 6735-61/1 1382 / 2
-KLEINPÖCHLARN 14125 933 6735-56/3 1404 / 39
-KLEINPÖCHLARN 14125 661 6735-63/2 1404 / 47
-KLEINPÖCHLARN 14125 933 6735-56/3 1404 / 40
-KRUMNUSSBAUM 14131 1 6735-66/1 378 0
-KRUMNUSSBAUM 14131 1 6735-66/1 2048 / 2
-LEHEN 14133 76 6835-49/4 68 0
-LEHEN 14133 76 6835-49/4 67 0
-MELK 14143 446 6835-45/3 438 / 5
-MELK 14143 446 6835-45/3 351 0
-MELK 14143 446 6835-45/3 376 0
-SCHÖNBÜHEL AN DER DONAU 14162 101 0128-05 187 / 1
-SCHÖNBÜHEL AN DER DONAU 14162 101 0128-05 217 0
-SCHÖNBÜHEL AN DER DONAU 14162 101 0128-05 187 / 2
-SCHÖNBÜHEL AN DER DONAU 14162 101 0128-05 209 0
-WÖRTH 14173 1 6735-64/2 79 / 3
-WÖRTH 14173 1 6735-64/2 23 0
-WÖRTH 14173 1 6835-57/1 26 / 3
-EMMERSDORF 14180 165 6835-45/1 540 / 11
-EMMERSDORF 14180 165 6835-45/1 540 / 12
-ST. GEORGEN 14182 137 6835-44/3 653 / 13
-ST. GEORGEN 14182 137 6835-44/3 653 / 20
-ST. GEORGEN 14182 137 6835-44/3 653 / 22
-ST. GEORGEN 14182 137 6835-44/3 637 / 2
-GRIMSING 14184 246 6835-16/1 806 0
-SCHALLEMMERSDORF 14191 56 6835-38/4 143 / 5
-SCHALLEMMERSDORF 14191 67 6835-30/4 142 / 3
-PERSENBEUG 14230 217 6634-06/4 737 / 4
-PERSENBEUG 14230 217 6634-06/4 737 / 3
-SARLING 14415 298 6634-24/1 819 / 3
-SARLING 14415 298 6634-16/2 819 / 2
-SÄUSENSTEIN 14416 51 6634-08/2 200 / 1
-SÄUSENSTEIN 14416 51 6634-08/2 200 / 3
-YBBS 14420 452 6634-14/4 1870 / 5
-YBBS 14420 1314 6634-15/3 1812 / 12
-ALTENWÖRTH 20003 65 7237-77/4 234 / 2
-ALTENWÖRTH 20003 65 7237-77/3 234 / 1
-WINKL 20040 123 7236-13 554 0
-WINKL 20040 123 7236-13 555 0
-WINKL 20040 123 7236-14 556 0
-WINKL 20040 123 7236-05 551 / 3
-GREIFENSTEIN 20127 96 7536-27/2 232 / 18
-GREIFENSTEIN 20127 96 7536-27/1 232 / 17
-GREIFENSTEIN 20127 96 7536-20/4 164 / 6
-GREIFENSTEIN 20127 61 7536-20/4 283 0
-GREIFENSTEIN 20127 96 7536-27/2 232 / 19
-GREIFENSTEIN 20127 96 7536-28/1 232 / 21
-GREIFENSTEIN 20127 96 7536-28/1 164 / 2
-GREIFENSTEIN 20127 96 7536-28/2 164 / 5
-GREIFENSTEIN 20127 96 7536-28/1 54 0
-GREIFENSTEIN 20127 96 7536-20/3 232 / 9
-GREIFENSTEIN 20127 96 7536-28/1 232 / 20
-GREIFENSTEIN 20127 96 7536-28/1 164 / 4
-GREIFENSTEIN 20127 96 7536-28/4 229 / 3
-LANGENLEBARN-OBERAIGEN 20147 342 7436-43/2 1448 / 3
-LANGENLEBARN-OBERAIGEN 20147 342 7436-43/1 1356 / 21
-LANGENLEBARN-OBERAIGEN 20147 342 7436-43/1 1384 / 2
-LANGENLEBARN-OBERAIGEN 20147 342 7436-43/1 1448 / 9
-LANGENLEBARN-OBERAIGEN 20147 342 7436-44/1 1448 / 10
-LANGENLEBARN-OBERAIGEN 20147 342 7436-36/3 1448 / 11
-KLEINSCHÖNBICHL 20178 44 7336-33/1 343 / 2
-TULLN 20189 1263 7436-41/1 1202 / 1
-TULLN 20189 1263 7336-40/4 1201 0
-TULLN 20189 1263 7436-33/4 3961 0
-TULLN 20189 1263 7336-40/4 1196 0
-TULLN 20189 1263 7436-33/4 3964 0
-TULLN 20189 1263 7336-40/4 1195 0
-TULLN 20189 1263 7336-40/4 1197 0
-TULLN 20189 1263 7436-33/3 1202 / 3
-ZWENTENDORF 20201 327 7236-32/4 1085 / 2
-ZWENTENDORF 20201 452 7236-14/3 1085 / 7
-ZWENTENDORF 20201 327 7236-32/4 1085 / 17
-ZWENTENDORF 20201 765 7236-32/3 1078 0
-ZWENTENDORF 20201 765 7236-31/2 271 0
-GREIN 43005 198 5735-43/4 130 / 1
-GREIN 43005 198 5735-51/1 868 / 14
-GREIN 43005 198 5735-43/4 130 / 2
-GREIN 43005 198 5735-51/1 868 / 20
-GREIN 43005 198 5735-51/1 868 / 22
-ST. NIKOLA AN DER DONAU 43016 86 5735-46/1 100 / 1
-ST. NIKOLA AN DER DONAU 43016 111 5735-46/1 80 / 1
-ST. NIKOLA AN DER DONAU 43016 86 5735-46/1 165 0
-KRITZENDORF 01705 834 7636-49/4 1144 / 309
-KRITZENDORF 01705 834 7636-49/4 1144 / 27
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/3 17 / 1
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/1 16 / 3
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/1 21 / 3
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/1 22 / 13
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/1 16 / 1
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/1 28 0
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/1 30 0
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/3 17 / 2
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/1 31 0
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/1 29 0
-BAD DEUTSCH ALTENBURG 05101 146 8034-51/3 16 / 2
-HAINBURG 05104 1135 8034-43 1127 / 2
-HAINBURG 05104 1135 8034-43 1132 / 1
-HAINBURG 05104 1135 8034-43 1131 0
-FISCHAMEND DORF 05203 142 7734-56 1124 / 5
-FISCHAMEND DORF 05203 142 7734-64 1124 / 8
-FISCHAMEND DORF 05203 142 7734-56 1124 / 7
-FISCHAMEND DORF 05203 142 7734-56 1124 / 9
-FISCHAMEND DORF 05203 142 7734-56 1124 / 10
-KORNEUBURG 11006 961 7636-41/3 1489 0
-STOCKERAU 11142 1660 7537-74/2 2225 / 3
-IGELSCHWANG 03018 190 5634-26/2 1135 / 2
-AU 43204 91 5535-43/3 381 / 14
-ASCHACH 45003 1 5136-02/1 286 0
-ASCHACH 45003 1 5136-02/1 345 0
-ASCHACH 45003 16 5136-02/1 14 0
-ASCHACH 45003 1 5136-09/2 3 / 31
-ASCHACH 45003 1 5136-02/1 313 0
-ASCHACH 45003 1 5137-74/3 546 0
-ASCHACH 45003 1 5136-02/1 284 0
-ASCHACH 45003 16 5136-02/1 8 0
-ASCHACH 45003 1 5136-02/1 344 0
-ASCHACH 45003 1 5136-02/1 544 0
-ASCHACH 45003 1 5136-02/1 545 0
-ASCHACH 45003 1 5136-09/4 233 / 4
-ENNS 45102 774 5435-61/2 1360 / 11
-ENNS 45102 254 5435-45/1 809 / 9
-ENNS 45102 774 5435-53/4 1360 / 9
-ENNS 45102 774 5435-53/4 1360 / 4
-LINZ 45203 1912 5336-50/1 3174 / 10
-LUSTENAU 45204 141 5336-51/1 1425 / 1
-LUSTENAU 45204 141 5336-43/3 1423 / 1
-LUSTENAU 45204 141 5336-42/4 1423 / 10
-LUSTENAU 45204 141 5336-51/2 1428 / 2
-LUSTENAU 45204 1367 5336-50/1 1565 0
-LUSTENAU 45204 1366 5336-50/2 1548 / 1
-LUSTENAU 45204 141 5336-51/1 1423 / 3
-LUSTENAU 45204 1367 5336-50/1 1567 0
-LUSTENAU 45204 141 5336-42/4 1423 / 9
-LUSTENAU 45204 141 5336-43/3 1423 / 7
-LUSTENAU 45204 141 5336-43/3 1423 / 8
-LUSTENAU 45204 141 5336-50/2 1426 / 18
-LUSTENAU 45204 141 5336-50/1 1571 / 4
-URFAHR 45212 2010 5336-43/3 879 / 1
-URFAHR 45212 2011 5336-42/4 844 0
-LANDSHAAG 45613 295 5136-02/4 396 / 1
-LANDSHAAG 45613 295 5136-02/2 337 0
-OBEROTTENSHEIM 45618 788 5236-41/3 1039 / 15
-LACHSTADT 45630 348 5336-52/3 1774 / 3
-LACHSTADT 45630 144 5336-52/3 1774 / 5
-STEYREGG 45641 317 5336-77/1 1175 / 10
-VICHTENSTEIN 48021 209 4838-11/2 294 0
-VICHTENSTEIN 48021 209 4838-11/2 174 0
-NUSSDORF 01507 761 7635-18/2 947 / 1
-KLOSTERNEUBURG 01704 4032 7636-57/2 3279 / 2
-KLOSTERNEUBURG 01704 4032 7636-57/2 3279 / 3
+**Anlage 1**
+**(zu § 11 Abs. 2)**
+(Anm.: Anlage 1 ist als PDF dokumentiert.)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40125847","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Anlage 2**
+**(zu § 11 Abs. 1)**
+(Anm.: Anlage 2 ist als PDF dokumentiert.)
