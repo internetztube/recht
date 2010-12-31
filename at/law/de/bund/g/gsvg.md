@@ -4395,7 +4395,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Abweichend von § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt an die Stelle des ab 1. Jänner 2004 geltenden Prozentsatzes von 203% im Kalenderjahr 2004 der Prozentsatz von 216%.
 
 ## § 298
-<!-- {"label":"§ 298","id":"NOR40120905","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 298","id":"NOR40125251","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Schlussbestimmungen zu Art. 74 Teil 2 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 298. (1) Es treten in Kraft:
@@ -4520,7 +4520,7 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
   - – im Jänner oder Februar oder März 2014 der 719. Lebensmonat,
   - – im April oder Mai oder Juni 2014 der 720. Lebensmonat.
 (11) In Fällen des Abs. 10, in denen eine vorzeitige Alterspension nach § 131 Abs. 2 weggefallen ist, ist die Leistung – mit Ausnahme eines besonderen Steigerungsbetrages (§ 141) – mit dem Monatsersten nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes. Bei der Ermittlung der Witwen(Witwer)pension nach § 145 Abs. 1 Z 5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
-(12) Auf männliche Versicherte, die vor dem 1. Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der §§ 50 Abs. 1, 122, 123, 139 und 143 – so anzuwenden, dass abweichend von § 131 Abs. 1
+(12) Auf männliche Versicherte, die vor dem 1. Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1. Jänner 1959 geboren sind, sind die am 31. Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer mit Ausnahme der §§ 50 Abs. 1, 122, 123, 139 und 143 (die in der jeweils geltenden Fassung anzuwenden sind) – so anzuwenden, dass abweichend von § 131 Abs. 1
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei gilt § 119 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
@@ -4529,7 +4529,7 @@ dabei gilt § 119 Z 1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherun
 - – bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§ 116 Abs. 1 Z 3 dieses Bundesgesetzes oder § 227 Abs. 1 Z 7 und 8 ASVG oder § 107 Abs. 1 Z 3 BSVG),
 - – Ersatzmonate wegen eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG),
 - – Ersatzmonate nach § 116 Abs. 1 Z 1 dieses Bundesgesetzes und nach § 107 Abs. 1 Z 1 BSVG.
-§ 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2013 erfüllt sind. Ab 1. Jänner 2014 ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+§ 139 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs. 14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs. 14 zweiter und dritter Satz sind anzuwenden. § 139 Abs. 4 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – bis zum Ablauf des 31. Dezember 2013 erfüllt sind. Ab 1. Jänner 2014 ist § 139 Abs. 4 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs. 11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs. 12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – in einem der in Abs. 12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
 (13a) Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1953 und vor dem 1. Jänner 1959 und auf weibliche Versicherte, die nach dem 31. Dezember 1958 und vor dem 1. Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 113 Abs. 2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§ 607 Abs. 14 ASVG), erworben hat. Abweichend von Abs. 12 vorletzter Satz ist § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 so anzuwenden, dass an die Stelle von 4,2 % der Wert von 1,8 % und an die Stelle von 0,35 % der Wert von 0,15 % tritt.
 (13b) Personen, die die Anspruchsvoraussetzungen für eine vorzeitige Alterspension nach Abs. 13a – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§ 131 Abs. 1 Z 4) – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
@@ -4949,6 +4949,39 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 1. mit 1. Jänner 2011 die §§ 14a Abs. 3, 14c Abs. 1 und Abs. 2 Z 1 sowie 14f Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2010;
 - 2. mit 1. Juli 2011 § 35 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2010.
 (2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzustellen, ab wann die technischen Mittel für den Einbehalt bzw. die Einhebung von Beiträgen für ausländische Renten (§ 29a) zur Verfügung stehen. Zielsetzung dabei ist, dass Krankenversicherungsbeiträge im Sinne des § 29a ehestmöglich, tunlichst jedoch erstmals für ausländische Renten, die ab Juli 2011 ausgezahlt werden, einzubehalten bzw. einzuheben sind.
+
+## § 339
+<!-- {"label":"§ 339","id":"NOR40125254","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Schlussbestimmungen zu Art. 116 Teil 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (37. Novelle)**
+§ 339. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2011 die §§ 3 Abs. 3 Z 1, 26a, 27 Abs. 2, 32a Abs. 1, 35 Abs. 5, 50 Abs. 1, 73 Abs. 1, 3, 3a und 4, 99a Abs. 7, 100 Abs. 3, 112 Abs. 1 Z 2 und Abs. 2, 116 Abs. 1 und 9, 129 Abs. 1, 131 samt Überschrift, 132 Abs. 1 Z 1 bis 4, 133 Abs. 2 bis 3, 149 Abs. 1 und 7, 157 Abs. 1 und 3, 158 Abs. 1, 160 Abs. 1 Z 1a und Abs. 4, 163, 164 Abs. 1, 166 Abs. 1, 169 Abs. 5 und 306 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010;
+- 2. mit 1. Februar 2011 § 298 Abs. 12 in der Fassung des Art. 116 Teil 1 Z 36 des Bundesgesetzes BGBl. I Nr. 111/2010;
+- 3. mit 1. Jänner 2012 § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2010 § 157 Abs. 2;
+- 2. mit Ablauf des 31. Dezember 2015 § 133 Abs. 2a und 2b.
+(3) § 27e Z 2 ist für die Kalenderjahre 2011 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 75 der Prozentsatz von 72 tritt.
+(4) § 29 Abs. 2 ist für die Kalenderjahre 2011 bis 2014 so anzuwenden, dass an die Stelle des Prozentsatzes von 201 (203) folgende Prozentsätze treten:
+- 1. im Jahr 2011 der Prozentsatz von 185,
+- 2. im Jahr 2012 der Prozentsatz von 182 und
+- 3. in den Jahren 2013 und 2014 jeweils der Prozentsatz von 181.
+(5) Die §§ 32a Abs. 1 und 116 Abs. 9 in der am 31. Dezember 2010 geltenden Fassung sind weiterhin anzuwenden, wenn der Antrag auf Beitragsentrichtung vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 111/2010 gestellt wird.
+(6) Abweichend von § 50 Abs. 1 erster Satz sind im Kalenderjahr 2011 nur jene Pensionen, die den Betrag von 2 310 € monatlich nicht übersteigen, zu erhöhen. Beträgt die Pension monatlich
+- 1. nicht mehr als 2 000 €, so ist sie mit dem Anpassungsfaktor zu vervielfachen;
+- 2. mehr als 2 000 € bis zu 2 310 €, so ist sie um einen Prozentsatz zu erhöhen, der zwischen den genannten Werten von 1,2% auf 0,0% linear absinkt.
+(6a) Abweichend von § 149 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen
+- 1. im Jahr 2011 ein Betrag von 19 %,
+- 2. im Jahr 2012 ein Betrag von 18 %,
+- 3. im Jahr 2013 ein Betrag von 16 %
+des jeweiligen Richtsatzes.
+(7) Auf Personen, die die Voraussetzungen für den Anspruch auf eine vorzeitige Alterspension nach § 298 Abs. 12 bis zum Ablauf des 31. Dezember 2010 erfüllt haben, ist die zitierte Bestimmung in der am 31. Dezember 2010 geltenden Fassung weiterhin anzuwenden.
+
+## § 340
+<!-- {"label":"§ 340","id":"NOR40125255","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Schlussbestimmung zu Art. 116 Teil 2 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (37. Novelle)**
+§ 340. Die §§ 28 Abs. 3 und 59 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit 1. Jänner 2011 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
