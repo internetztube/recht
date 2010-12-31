@@ -363,13 +363,13 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (3) Legt die BV-Kasse Bedingungen für eine genauere Zuweisung der Erträgnisse fest (§ 33 Abs. 2), so sind diese Bedingungen in die Veranlagungsbestimmungen aufzunehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40094114","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 30","id":"NOR40120651","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
 
 **Veranlagungsvorschriften**
 § 30. (1) Die BV-Kasse hat die MV-Kassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
 (2) Die Veranlagung des einer Veranlagungsgemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
 - 1. Guthaben bei Kreditinstituten und Kassenbestände,
-- 2. Darlehen und Kredite, die bei Anwendung der Bestimmung des § 27 Abs. 3 Z 1 BWG einer Nullgewichtung unterliegen würden,
+- 2. Darlehen und Kredite, die bei Anwendung der Bestimmung des § 27 Abs. 6 Z 1 BWG einer Nullgewichtung unterliegen würden,
 - 3. Forderungswertpapiere, für die kein Tilgungsbetrag geschuldet wird, der um mehr als 2 vH niedriger ist, als der Ausgabekurs,
 - 4. sonstige Forderungswertpapiere sowie Beteiligungswertpapiere,
 - 5. Anteilscheine von Kapitalanlagefonds gemäß dem I. und Ia. Abschnitt des InvFG 1993 sowie Anteilscheine von Kapitalanlagefonds, die gemäß
