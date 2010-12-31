@@ -582,7 +582,7 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 worden ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40121129","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40125755","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
@@ -643,7 +643,7 @@ für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2c) Hat der Vertragsbedienstete nach einem Diplomstudium, auf das weder das Universitätsgesetz 2002, das UniStG, noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage zu Abs. 2a Z 3 vorgesehene Höchstausmaß.
 (2d) Das Doktoratsstudium ist gemäß Abs. 2 Z 8 in der nach den Abs. 2b oder 2c maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse für gleichartig eingestufte Beamte lediglich den Abschluß des entsprechenden Diplom- oder Magisterstudiums vorschreiben.
 (2e) Bei der Berücksichtigung von Studienzeiten nach Abs. 2 Z 7 und 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
-(2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
+(2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten als Lehrkraft von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist, oder
 - 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist, oder
 - 3. bei einer vergleichbaren Einrichtung der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002) zurückgelegt worden sind,
@@ -851,10 +851,10 @@ gewährt worden ist: insgesamt höchstens fünf Jahre;
 (6) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 4 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 29d
-<!-- {"label":"§ 29d","id":"NOR40031216","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 29d","id":"NOR40125759","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Auswirkungen des Karenzurlaubes und der Karenz auf den Arbeitsplatz**
-§29d. (1) Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung des Vertragsbediensteten von seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes zurückgelegte Karenzurlaubszeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
+§ 29d. (1) Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes oder einer die Dauer von sechs Monaten übersteigenden Karenz ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung der oder des Vertragsbediensteten von ihrem oder seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes oder der Karenz zurückgelegte Karenzurlaubs- und Karenzzeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
 (2) Hat der Vertragsbedienstete Karenz nach dem MSchG oder dem VKG in Anspruch genommen, so hat er darauf Anspruch, nach Wiederantritt des Dienstes
 - 1. wieder mit jenem Arbeitsplatz, auf dem er vor Antritt der Karenz verwendet wurde, oder
 - 2. wenn dieser Arbeitsplatz nicht mehr existiert, mit einem anderen gleichwertigen Arbeitsplatz seiner Dienststelle oder
@@ -1070,14 +1070,14 @@ betraut ist oder betraut war.
 Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie nach Monaten bemessen ist, mit dem Ablauf eines Kalendermonates zu enden. Bei der Berechnung der Kündigungsfrist ist § 24 Abs. 10 sinngemäß anzuwenden.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40010514","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 33a","id":"NOR40125761","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Sonderurlaub während der Kündigungsfrist**
-§33a. (1) Bei Kündigung durch den Dienstgeber ist dem Vertragsbediensteten auf sein Ansuchen während der Kündigungsfrist ein Sonderurlaub im Ausmaß von wöchentlich mindestens einem Fünftel der regelmäßigen Wochendienstzeit zu gewähren.
-(2) Ansprüche nach Abs.1 bestehen nicht, wenn
+§ 33a. (1) Bei Kündigung durch den Dienstgeber ist dem Vertragsbediensteten auf sein Ansuchen während der Kündigungsfrist ein Sonderurlaub im Ausmaß von wöchentlich mindestens einem Fünftel der regelmäßigen Wochendienstzeit zu gewähren.
+(2) Ansprüche nach Abs. 1 bestehen nicht, wenn
 - 1. der Vertragsbedienstete einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat und
 - 2. eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde.
-(3) Abs.2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß §253c ASVG.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12117472","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -1208,14 +1208,15 @@ sinngemäß anzuwenden.
 (3) (Anm.: aufgehoben durch BGBl. Nr. 522/1995)
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40115544","since":"2010-09-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40125762","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Einreihung in das Entlohnungsschema I L**
-§39. (1) Die Vertragslehrer sind, sofern im §42b nicht anderes bestimmt ist, in das Entlohnungsschema I L einzureihen.
+§ 39. (1) Die Vertragslehrer sind, sofern im § 42b nicht anderes bestimmt ist, in das Entlohnungsschema I L einzureihen.
 (2) Im Dienstvertrag ist die Anzahl der Werteinheiten (Stunden)
 - 1. der gesicherten Verwendung und
-- 2. der nicht gesicherten Verwendung getrennt festzulegen.
-(3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als fünf Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
+- 2. der nicht gesicherten Verwendung
+getrennt festzulegen.
+(3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer als Lehrkraft an einer im § 26 Abs. 2 Z 1 lit. b angeführten Einrichtung im Ausmaß von weniger als fünf Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40089035","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -1485,15 +1486,15 @@ Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abwei
 (3) Vertragslehrern des Entlohnungsschemas II L, die mit weniger als dem Ausmaß von drei Achtel ihrer Lehrverpflichtung als Erzieher verwendet werden, gebührt keine Erzieherzulage.
 
 ## § 44d
-<!-- {"label":"§ 44d","id":"NOR12110790","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 44d","id":"NOR40125768","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Auszahlung der Jahresentlohnung und der Zulagen**
-§44d. (1) Die Jahresentlohnung ist in zwölf gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen.
+§ 44d. (1) Die Jahresentlohnung ist in zwölf gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen.
 (2) Wechselt das vertragliche Beschäftigungsausmaß, so ist dies bei der Bemessung des Monatsentgelts und der Kinderzulage anteilsmäßig zu berücksichtigen.
-(3) Hat das Dienstverhältnis nicht während des gesamten Unterrichtsjahres angedauert oder hat das vertragliche Beschäftigungsausmaß während des Unterrichtsjahres gewechselt, so ist dies bei der Bemessung des Monatsentgeltes und der Kinderzulage in den Hauptferien entsprechend zu berücksichtigen. Dies gilt nicht, wenn der Vertragslehrer spätestens ab Oktober des folgenden Schuljahres wieder im Lehrberuf beim selben Dienstgeber tätig ist.
-(4) Endet das Dienstverhältnis vor Ablauf des Unterrichtsjahres, so gebührt dem Vertragslehrer für die Zeit seiner Verwendung in diesem Unterrichtsjahr an Stelle des Monatsentgeltes nach Abs.1 ein Monatsentgelt in der Höhe von einem Zehntel der Jahresentlohnung.
-(5) Die Abs.1 bis 4 gelten auch für die Berechnung der monatlichen Teilbeträge der im §8a Abs.1 Satz 2 angeführten Zulagen. Soweit Zulagen nach diesem Bundesgesetz nicht in Form einer Jahresentlohnung, sondern in monatlichen Beträgen ausgedrückt sind, ist vom zwölffachen Monatsbetrag auszugehen.
-(6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach §8a Abs.2.
+(3) Hat das Dienstverhältnis nicht während des gesamten Unterrichtsjahres angedauert oder hat das vertragliche Beschäftigungsausmaß während des Unterrichtsjahres gewechselt, so ist dies bei der Bemessung des Monatsentgeltes und der Kinderzulage in den Hauptferien entsprechend zu berücksichtigen. Dies gilt nicht, wenn der Vertragslehrer spätestens ab Oktober des folgenden Schuljahres wieder als Lehrkraft beim selben Dienstgeber tätig ist.
+(4) Endet das Dienstverhältnis vor Ablauf des Unterrichtsjahres, so gebührt dem Vertragslehrer für die Zeit seiner Verwendung in diesem Unterrichtsjahr an Stelle des Monatsentgeltes nach Abs. 1 ein Monatsentgelt in der Höhe von einem Zehntel der Jahresentlohnung.
+(5) Die Abs. 1 bis 4 gelten auch für die Berechnung der monatlichen Teilbeträge der im § 8a Abs. 1 Satz 2 angeführten Zulagen. Soweit Zulagen nach diesem Bundesgesetz nicht in Form einer Jahresentlohnung, sondern in monatlichen Beträgen ausgedrückt sind, ist vom zwölffachen Monatsbetrag auszugehen.
+(6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach § 8a Abs. 2.
 
 ## § 44e
 <!-- {"label":"§ 44e","id":"NOR40013532","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1515,17 +1516,17 @@ des Gehaltsgesetzes 1956.
 (3) Einem Vertragslehrer des Entlohnungsschemas II L gebührt für jede gemäß § 61 Abs. 1 des Gehaltsgesetzes 1956 zu bezahlende Stunde einer solchen Vertretung 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung der Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12110537","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 46","id":"NOR40125769","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ansprüche bei Dienstverhinderung**
-§46. (1) Für die Vertragslehrer des Entlohnungsschemas II L treten folgende Bestimmungen an die Stelle des §24.
+§ 46. (1) Für die Vertragslehrer des Entlohnungsschemas II L treten folgende Bestimmungen an die Stelle des § 24.
 (2) Ist der Vertragslehrer nach Antritt des Dienstes durch Unfall oder 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen. In besonderen Ausnahmefällen kann dem Vertragslehrer über den angegebenen Zeitraum hinaus bis zur Dauer von weiteren 42 Kalendertagen das Monatsentgelt und die Kinderzulage in voller Höhe zuerkannt werden, wenn seine weitere Verwendung infolge seiner besonderen Eignung für die ihm übertragenen Pflichten oder mangels eines anderen Bewerbers unbedingt nötig ist.
-(3) Dauert die Dienstverhinderung über den im Abs.2 bestimmten Zeitraum hinaus an, so gebührt dem Vertragslehrer für den gleichen Zeitraum 50vH des Monatsentgeltes und der Kinderzulage. Der zweite Satz des Abs.2 findet mit der Abweichung Anwendung, daß an Stelle des vollen Monatsentgeltes und der vollen Kinderzulage 50vH des Monatsentgeltes und der Kinderzulage gewährt werden können.
-(4) Die Leistungen des Dienstgebers nach den Abs.2 und 3 sind in jedem Falle mit dem Ende des Dienstverhältnisses einzustellen.
+(3) Dauert die Dienstverhinderung über den im Abs. 2 bestimmten Zeitraum hinaus an, so gebührt dem Vertragslehrer für den gleichen Zeitraum 50 vH des Monatsentgeltes und der Kinderzulage. Der zweite Satz des Abs. 2 findet mit der Abweichung Anwendung, daß an Stelle des vollen Monatsentgeltes und der vollen Kinderzulage 50 vH des Monatsentgeltes und der Kinderzulage gewährt werden können.
+(4) Die Leistungen des Dienstgebers nach den Abs. 2 und 3 sind in jedem Falle mit dem Ende des Dienstverhältnisses einzustellen.
 (5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
-(6) Das Dienstverhältnis endet mit dem Ablauf des Zeitraumes, für welchen der Vertragslehrer auf Grund der Bestimmungen der Abs.2 und 3 entlohnt wird, es sei denn, daß vorher seine Fortsetzung vereinbart wurde.
-(7) Den weiblichen Vertragslehrern gebühren für die Zeit, während der sie nach §3 Abs.1 bis 3 und §5 Abs.1 des Mutterschutzgesetzes1979 nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs.2.
-(8) Die Bestimmungen des §24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des §46 Abs.2 bis 6 gilt.
+(6) Das Dienstverhältnis endet mit dem Ablauf des Zeitraumes, für welchen der Vertragslehrer auf Grund der Bestimmungen der Abs. 2 und 3 entlohnt wird, es sei denn, daß vorher seine Fortsetzung vereinbart wurde.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
+(8) Die Bestimmungen des § 24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des § 46 Abs. 2 bis 6 gilt.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR40103757","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
@@ -1580,10 +1581,10 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 (2) § 29g ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
 
 ## § 47e
-<!-- {"label":"§ 47e","id":"NOR12116826","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 47e","id":"NOR40125770","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Kündigung der Vertragslehrer des Entlohnungsschemas I L**
-§47e. Bei Vertragslehrern des Entlohnungsschemas I L mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung von weniger als sieben Jahren ist der Kündigungsgrund des §32 Abs.4 auch dann erfüllt, wenn der Vertragslehrer nicht mehr innerhalb des Landesschulratsbereiches an einer Schule (oder an mehreren Schulen) zumindest im Ausmaß seiner gesicherten Stunden beschäftigt werden kann. Die im §32 Abs.4 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
+§ 47e. Bei Vertragslehrern des Entlohnungsschemas I L mit einer Gesamtverwendungsdauer als Lehrkraft an einer im § 26 Abs. 2 Z 1 lit. b angeführten Einrichtung von weniger als sieben Jahren ist der Kündigungsgrund des § 32 Abs. 4 auch dann erfüllt, wenn der Vertragslehrer nicht mehr innerhalb des Landesschulratsbereiches an einer Schule (oder an mehreren Schulen) zumindest im Ausmaß seiner gesicherten Stunden beschäftigt werden kann. Die im § 32 Abs. 4 enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12116827","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -2837,11 +2838,11 @@ Zuständig ist in beiden Fällen jene Personalstelle, die zuletzt für die Vertr
 nicht auf die dreijährige Verjährungsfrist des § 18a dieses Bundesgesetzes anzurechnen.
 
 ## § 82b
-<!-- {"label":"§ 82b","id":"NOR40121160","since":"2010-08-31","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 82b","id":"NOR40125784","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Erholungsurlaub**
 §82b. (1) §27a Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.53/2007 ist auf Dienstverhältnisse anzuwenden, die nach In-Kraft-Treten dieser Bestimmung begründet werden.
-(2) Vertragsbediensteten, die bis zum 31.Dezember 2010 einen Urlaubsanspruch gemäß §27a Abs.1 Z2 im Ausmaß von 240 Stunden erworben haben, bleibt dieses Urlaubsausmaß auch nach Inkrafttreten des §27a Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 gewahrt.
+(2) Vertragsbediensteten, die bis zum 31.Dezember 2010 einen Urlaubsanspruch gemäß §27a Abs.1 Z2 im Ausmaß von 240 Stunden erworben haben, bleibt dieses Urlaubsausmaß auch nach Inkrafttreten des §27a Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 gewahrt. Auf die gemäß §27a Abs.6 in der bis zum 31.Dezember 2010 geltenden Fassung für die Berechnung des Dienstalters maßgebende Vorrückung ist die mit Bundesgesetz BGBl.I Nr.82/2010 erfolgte Neuregelung der Vorrückung nicht anzuwenden.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40019881","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -2860,49 +2861,49 @@ nicht auf die dreijährige Verjährungsfrist des § 18a dieses Bundesgesetzes an
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40089043","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 84","id":"NOR40125786","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Abfertigung**
-§84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs.1a bis 8 anzuwenden:
-- 1. auf Vertragsbedienstete der Entlohnungsschemata v, h, I, II, k und der Entlohnungsgruppe u1, wenn ihr Dienstverhältnis vor dem 1.Jänner 2003 begonnen hat,
-- 2. auf Vertragslehrer, soweit sich aus §92c nicht anderes ergibt und ihr Dienstverhältnis vor dem 1.Jänner 2003 begonnen hat,
-- 3. auf Universitätslehrer gemäß Abschnitt IIa, 2. und 3. Unterabschnitt, soweit sich für bestimmte Universitätslehrer aus den §§49k und 49r nicht anderes ergibt,
-- 4. auf Universitätslehrer gemäß den Abschnitten III und IV, soweit sich aus den §§54f und 58c für bestimmte Universitätslehrer nicht anderes ergibt,
-- 5. auf Vertragsbedienstete, deren Dienstzeiten in einem früheren Dienstverhältnis zu einer inländischen Gebietskörperschaft für die Vorrückung angerechnet werden, wenn bei Beendigung des Dienstverhältnisses keine Abfertigung gebührte oder diese rückerstattet worden ist. Dies gilt nicht, wenn das frühere Dienstverhältnis in einer Weise beendet worden ist, durch die ein Abfertigungsanspruch erloschen ist, oder, falls Abs.2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre.
-Die Anwendbarkeit von Bestimmungen der Abs.1a bis 8 schließt eine Anwendung des §35 jedenfalls aus.
-(1a) Den von Abs.1 erfassten Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
+§ 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
+- 1. auf Vertragsbedienstete der Entlohnungsschemata v, h, I, II, k und der Entlohnungsgruppe u1, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
+- 2. auf Vertragslehrer, soweit sich aus § 92c nicht anderes ergibt und ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
+- 3. auf Universitätslehrer gemäß Abschnitt IIa, 2. und 3. Unterabschnitt, soweit sich für bestimmte Universitätslehrer aus den §§ 49k und 49r nicht anderes ergibt,
+- 4. auf Universitätslehrer gemäß den Abschnitten III und IV, soweit sich aus den §§ 54f und 58c für bestimmte Universitätslehrer nicht anderes ergibt,
+- 5. auf Vertragsbedienstete, deren Dienstzeiten in einem früheren Dienstverhältnis zu einer inländischen Gebietskörperschaft für die Vorrückung angerechnet werden, wenn bei Beendigung des Dienstverhältnisses keine Abfertigung gebührte oder diese rückerstattet worden ist. Dies gilt nicht, wenn das frühere Dienstverhältnis in einer Weise beendet worden ist, durch die ein Abfertigungsanspruch erloschen ist, oder, falls Abs. 2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre.
+Die Anwendbarkeit von Bestimmungen der Abs. 1a bis 8 schließt eine Anwendung des § 35 jedenfalls aus.
+(1a) Den von Abs. 1 erfassten Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
 (2) Der Anspruch auf Abfertigung besteht nicht,
-- 1. wenn das Dienstverhältnis auf bestimmte Zeit eingegangen wurde (§4 Abs.3) und durch Zeitablauf geendet hat, es sei denn, daß es sich um ein Dienstverhältnis zu Vertretungszwecken handelt;
-- 2. wenn das Dienstverhältnis vom Dienstgeber nach §32 Abs.2 Z1, 3 oder 6 gekündigt wurde;
+- 1. wenn das Dienstverhältnis auf bestimmte Zeit eingegangen wurde (§ 4 Abs. 3) und durch Zeitablauf geendet hat, es sei denn, daß es sich um ein Dienstverhältnis zu Vertretungszwecken handelt;
+- 2. wenn das Dienstverhältnis vom Dienstgeber nach § 32 Abs. 2 Z 1, 3 oder 6 gekündigt wurde;
 - 3. wenn das Dienstverhältnis vom Dienstnehmer gekündigt wurde;
-- 4. wenn den Dienstnehmer ein Verschulden an der Entlassung (§34 Abs.2) trifft;
-- 5. wenn der Dienstnehmer gemäß §34 Abs.3 oder 4 entlassen wurde;
-- 6. wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt (§34 Abs.5);
+- 4. wenn den Dienstnehmer ein Verschulden an der Entlassung (§ 34 Abs. 2) trifft;
+- 5. wenn der Dienstnehmer gemäß § 34 Abs. 3 oder 4 entlassen wurde;
+- 6. wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt (§ 34 Abs. 5);
 - 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
-- 8. wenn das Dienstverhältnis gemäß §30 Abs.1 Z3,4 oder 7 endet.
-(3) Abweichend vom Abs.2 gebührt dem Vertragsbediensteten eine Abfertigung, wenn er
+- 8. wenn das Dienstverhältnis gemäß § 30 Abs. 1 Z 3,4 oder 7 endet.
+(3) Abweichend vom Abs. 2 gebührt dem Vertragsbediensteten eine Abfertigung, wenn er
 - 1. verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung oder
 - 2. innerhalb von sechs Monaten nach der
   - a) Geburt eines eigenen Kindes oder
   - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das zweite Lebensjahr noch nicht vollendet hat, oder
-  - c) Übernahme eines Kindes in unentgeltliche Pflege (§15c Abs.1 Z2 MSchG oder §5 Abs.1 Z2 VKG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
-- 3. spätestens drei Monate vor Ablauf einer Karenz nach dem MSchG oder dem VKG oder
+  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 VKG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
+- 3. spätestens zwei Monate vor Ablauf einer Karenz nach dem MSchG oder dem VKG oder
 - 4. während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG
 das Dienstverhältnis kündigt.
-(3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs.3 Z2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs.3 Z1 der Anspruch des älteren Ehegatten, in den Fällen des Abs.3 Z2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs.3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
-(3b) Abweichend von Abs.2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
+(3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
+(3b) Abweichend von Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
 - 1. mindestens zehn Jahre ununterbrochen gedauert hat und bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
 - 2. wegen Inanspruchnahme einer Pension aus einer gesetzlichen Pensionsversicherung
 durch den Vertragsbediensteten gekündigt wird.
-(3c) Abweichend vom Abs.2 gebührt einem Vertragsbediensteten eine Abfertigung auch dann, wenn das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat und er wegen Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung das Dienstverhältnis
+(3c) Abweichend vom Abs. 2 gebührt einem Vertragsbediensteten eine Abfertigung auch dann, wenn das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat und er wegen Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung das Dienstverhältnis
 - 1. kündigt oder
-- 2. mit einem im §253c Abs.2 ASVG genannten verminderten Arbeitszeitausmaß fortsetzt.
-Der Anspruch auf Abfertigung gemäß Z2 entsteht mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
-(3d) Hat der Vertragsbedienstete eine Abfertigung gemäß Abs.3c erhalten, sind die bis zum Zeitpunkt des Wirksamwerdens der Gleitpension zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
-(3e) Hat eine Abfertigung gemäß Abs.3c das nach Abs.4 mögliche Höchstausmaß erreicht, so entsteht ab dem Zeitpunkt des Wirksamwerdens der Gleitpension kein weiterer Abfertigungsanspruch. In allen übrigen Fällen entsteht ein weiterer Abfertigungsanspruch nur insoweit, als
+- 2. mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortsetzt.
+Der Anspruch auf Abfertigung gemäß Z 2 entsteht mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
+(3d) Hat der Vertragsbedienstete eine Abfertigung gemäß Abs. 3c erhalten, sind die bis zum Zeitpunkt des Wirksamwerdens der Gleitpension zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
+(3e) Hat eine Abfertigung gemäß Abs. 3c das nach Abs. 4 mögliche Höchstausmaß erreicht, so entsteht ab dem Zeitpunkt des Wirksamwerdens der Gleitpension kein weiterer Abfertigungsanspruch. In allen übrigen Fällen entsteht ein weiterer Abfertigungsanspruch nur insoweit, als
 - 1. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Inanspruchnahme der Gleitpension und
 - 2. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Beendigung der Inanspruchnahme der Gleitpension
-zusammen das nach Abs.4 mögliche Höchstausmaß nicht übersteigen.
+zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
@@ -2912,20 +2913,20 @@ zusammen das nach Abs.4 mögliche Höchstausmaß nicht übersteigen.
 25 Jahren das Zwölffache
 des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage.
 (4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
-(4b) In den Fällen des Abs.3 Z4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
-(5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs.4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
+(4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
+(5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
 - 1. soweit die Dienstzeit in einem anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuß besteht;
 - 2. wenn das Dienstverhältnis
   - a) noch andauert oder
-  - b) in einer Weise beendet wurde, durch die ein Abfertigungsanspruch erlosch oder, falls Abs.2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre;
-- 3. wenn der Vertragsbedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß §27 Abs.4 des Gehaltsgesetzes1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
-Die in Z2 lit.b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
+  - b) in einer Weise beendet wurde, durch die ein Abfertigungsanspruch erlosch oder, falls Abs. 2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre;
+- 3. wenn der Vertragsbedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
+Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
 (6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
-(7) Wird ein Vertragsbediensteter, der gemäß Abs.3
+(7) Wird ein Vertragsbediensteter, der gemäß Abs. 3
 - 1. das Dienstverhältnis gekündigt oder
 - 2. seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt hat,
 innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund oder der Universität die Abfertigung, die er anlässlich der Beendigung des bisherigen Dienstverhältnisses bzw. Arbeitsverhältnisses erhalten hat, zurückzuerstatten.
-(8) Auf die Berücksichtigung der im §3a angeführten Zeit ist für die Bemessung der Abfertigung im nachfolgenden Dienstverhältnis Abs.5 Z3 anzuwenden.
+(8) Auf die Berücksichtigung der im § 3a angeführten Zeit ist für die Bemessung der Abfertigung im nachfolgenden Dienstverhältnis Abs. 5 Z 3 anzuwenden.
 
 ## § 84a
 <!-- {"label":"§ 84a","id":"NOR40089044","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -3031,12 +3032,12 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 (4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Entlohnungsgruppe l 2a 1 gemäß den §§ 59 Abs. 5 Z 1 und 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12116857","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 91","id":"NOR40125787","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§91. (1) §39 Abs.2 und 3 und §47e sind auf Vertragslehrer nicht anzuwenden, die
-- 1. schon vor dem 1.Jänner 1996 dem Entlohnungsschema I L angehört haben und
+§ 91. (1) § 39 Abs. 2 und 3 und § 47e sind auf Vertragslehrer nicht anzuwenden, die
+- 1. schon vor dem 1. Jänner 1996 dem Entlohnungsschema I L angehört haben und
 - 2. seither ununterbrochen in einem Dienstverhältnis (in Dienstverhältnissen) zu einer inländischen Gebietskörperschaft (zu inländischen Gebietskörperschaften) stehen.
-(2) Zeiten einer Gesamtverwendungsdauer im Lehrberuf gemäß §39 Abs.3, §42e Abs.1 und §47e können auch vor dem 1.Jänner 1996 zurückgelegt worden sein.
+(2) Zeiten einer Gesamtverwendungsdauer als Lehrkraft gemäß § 39 Abs. 3, § 42e Abs. 1 und § 47e können auch vor dem 1. Jänner 1996 zurückgelegt worden sein.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40066764","since":"2005-08-10","amended_by":"BGBl. I Nr. 80/2005"} -->
@@ -3228,7 +3229,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40121161","since":"2010-08-31","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 100","id":"NOR40134047","since":"2010-12-31","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 §100. (1) Es treten in Kraft:
