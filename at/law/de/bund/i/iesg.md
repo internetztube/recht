@@ -502,6 +502,13 @@ Diese Mittel sind auf die gemäß Abs. 1 erster Satz zur Verfügung zu stellende
 (_______
 Anm. 1: vgl. BGBl. II Nr. 216/2009)
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR40124848","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 111/2010**
+§ 27. (1) § 12 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(2) § 26 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft und mit Ablauf des 31. Dezember 2012 außer Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
 
