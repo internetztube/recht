@@ -29,12 +29,12 @@ language_status: "official"
 (4) Bei der Erfüllung dieser Aufgaben hat sich das Bundesamt für Soziales und Behindertenwesen nach Maßgabe der Bestimmungen der §§ 4 und 5 der Landesstellen zu bedienen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40059700","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40124799","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Leitung**
 § 3. (1) Die Leitung des Bundesamtes für Soziales und Behindertenwesen obliegt dem Amtsleiter/der Amtsleiterin, die Leitung der Landesstellen jeweils einem Landesstellenleiter/einer Landesstellenleiterin.
 (2) Die Funktion der Amtsleitung wird durch die befristete Betrauung einer Person für einen Zeitraum von fünf Jahren besetzt; neuerliche befristete Betrauungen sind zulässig.
-(3) Zwei Landesstellenleiter/Landesstellenleiterinnen sind mit der Funktion der Stellvertretung der Amtsleitung zu betrauen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40035691","since":"2003-01-01"} -->
