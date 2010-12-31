@@ -642,7 +642,7 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (4) Die Bestimmungen der Abs. 1 und 3 gelten auch für gerichtliche Verfahren.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40114760","since":"2009-12-31","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40124699","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -662,6 +662,11 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (13) § 4 Abs. 3 bis 7, § 5, § 13 Abs. 1, § 21a Abs. 1 Z 1, § 44 Abs. 6, § 47 Abs. 1 und 5 und § 48a in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2008 treten mit 1. Jänner 2009 in Kraft.
 (14) (Verfassungsbestimmung) § 22 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2008 tritt mit 1. Jänner 2009 in Kraft.
 (15) § 34 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt mit 1. Jänner 2010 in Kraft.
+(16) Es treten in Kraft:
+- 1. mit 1. Jänner 2011 der § 4 Abs. 2, § 5, § 12 Abs. 1 Z 1 und Z 3 sowie Abs. 6, § 23 Abs. 3 sowie § 48b Abs. 1 bis 4 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010;
+- 2. mit 1. Juli 2011 der § 22 Abs. 1 Z 1 und 2 sowie § 23 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010;
+- 3. mit 1. Jänner 2012 der § 17, § 22 Abs. 1 Z 7a, § 23 Abs. 3a, 3b, 3c, 3d und 4 sowie § 48b Abs. 5 in der Fassung des Budgetbegleitgesetzes 2011 BGBl. I Nr. 111/2010;
+- 4. mit 1. Juli 2012 der § 33 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12106995","since":"1993-07-01"} -->

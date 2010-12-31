@@ -1253,23 +1253,12 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 § 84. (1) Wenn die Beurteilungsunterlagen (insbesondere Gutachten und Korrekturen von künstlerischen Arbeiten) den Studierenden nicht ausgehändigt werden, hat das für die studienrechtlichen Angelegenheiten zuständige Organ sicherzustellen, dass diese mindestens sechs Monate ab der Bekanntgabe der Beurteilung aufbewahrt werden.
 (2) Der oder dem Studierenden ist Einsicht in die Beurteilungsunterlagen zu gewähren, wenn sie oder er dies innerhalb von sechs Monaten ab Bekanntgabe der Beurteilung beantragt. Die oder der Studierende ist berechtigt, von diesen Unterlagen Fotokopien anzufertigen.
 
-## § 85
-<!-- {"label":"§ 85","id":"NOR40109736","since":"2009-10-01"} -->
-
-**Zentrale Datenbank für wissenschaftliche und künstlerische Arbeiten**
-§ 85. (1) Die Österreichische Bibliothekenverbund und Service GmbH hat zum Zwecke der Koordinierung bei der Erstellung und Beurteilung von wissenschaftlichen und künstlerischen Arbeiten eine zentrale Datenbank für wissenschaftliche und künstlerische Arbeiten der Studierenden einzurichten, welche zumindest folgende Angaben zu enthalten hat:
-- 1. Autorin oder Autor,
-- 2. Titel und an welcher Universität die Arbeit abgefasst wurde,
-- 3. Zusammenfassung des Inhalts.
-Nach Möglichkeit soll auch eine Volltexterfassung erfolgen. Universitätsangehörigen ist auf deren Antrag Auskunft über die erfassten Arbeiten zu erteilen.
-(2) Zur Dokumentation der wissenschaftlichen Leistungen an österreichischen Universitäten ist eine zentrale Datenbank für wissenschaftliche Veröffentlichungen von Angehörigen der Universität (digitales Repositorium) einzurichten, die zumindest die in Abs. 1 angeführten Angaben zu enthalten hat.
-
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40109737","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 86","id":"NOR40124786","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Veröffentlichungspflicht**
-§ 86. (1) Die Absolventin oder der Absolvent hat die positiv beurteilte Diplom- oder Masterarbeit, Dissertation oder künstlerische Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit durch Übergabe an die Bibliothek der Universität, an welcher der akademische Grad verliehen wird, zu veröffentlichen. Die Absolventin oder der Absolvent hat vor der Verleihung des akademischen Grades jeweils ein vollständiges Exemplar der positiv beurteilten Diplom- oder Masterarbeit, Dissertation oder künstlerischen Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit abzuliefern. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind. Die positiv beurteilte Dissertation ist überdies durch Übergabe an die Österreichische Nationalbibliothek zu veröffentlichen. Sofern vorhanden, kann diese Übergabe auch in elektronischer Form erfolgen. Mit der Übergabe hat auch eine Aufnahme im nationalen Repositorium zu erfolgen. Die jeweilige Universitätsbibliothek hat die positiv beurteilte Diplom- oder Masterarbeit und Dissertation der zentralen Datenbank gemäß § 85 zur Verfügung zu stellen.
-(2) Anlässlich der Ablieferung einer wissenschaftlichen oder künstlerischen Arbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung der abgelieferten Exemplare für längstens fünf Jahre nach der Ablieferung zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind. In einem solchen Fall sind der zentralen Datenbank gemäß § 85 zunächst lediglich Autorin oder Autor sowie Titel der wissenschaftlichen oder künstlerischen Arbeit zu übermitteln.
+§ 86. (1) Die Absolventin oder der Absolvent hat die positiv beurteilte Diplom- oder Masterarbeit, Dissertation oder künstlerische Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit durch Übergabe an die Bibliothek der Universität, an welcher der akademische Grad verliehen wird, zu veröffentlichen. Die Absolventin oder der Absolvent hat vor der Verleihung des akademischen Grades jeweils ein vollständiges Exemplar der positiv beurteilten Diplom- oder Masterarbeit, Dissertation oder künstlerischen Diplom- oder Masterarbeit oder die Dokumentation der künstlerischen Diplom- oder Masterarbeit abzuliefern. Von der Veröffentlichungspflicht ausgenommen sind die wissenschaftlichen Arbeiten oder deren Teile, die einer Massenvervielfältigung nicht zugänglich sind. Die positiv beurteilte Dissertation ist überdies durch Übergabe an die Österreichische Nationalbibliothek zu veröffentlichen. Sofern vorhanden, kann diese Übergabe auch in elektronischer Form erfolgen.
+(2) Anlässlich der Ablieferung einer wissenschaftlichen oder künstlerischen Arbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung der abgelieferten Exemplare für längstens fünf Jahre nach der Ablieferung zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40109738","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
@@ -1969,7 +1958,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (4) Die Universitäten haben dafür zu sorgen, dass bestehenden Auflagen, Bedingungen und Widmungen bestmöglich entsprochen wird. Eine interne personenbezogene Drittmittel-Zuweisung des damit verbundenen Vermögenswertes ist dadurch nicht ausgeschlossen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40110385","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 141","id":"NOR40124787","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **6. Abschnitt**
 **Budget**
@@ -1994,7 +1983,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 - 1. als Sockelbetrag erhält jede Universität jährlich den zweifachen Betrag der tatsächlichen Einnahmen aus den Studienbeiträgen im Wintersemester 2008/09 abzüglich des zweifachen Betrages der tatsächlichen Einnahmen aus den Studienbeiträgen im Sommersemester 2009;
 - 2. die Differenz zwischen 157 Mio. € und dem Betrag gemäß Z 1 wird entsprechend dem Anteil der jeweiligen Universität an der Gesamtzahl jener ordentlichen Studierenden des dem Kalenderjahr vorangegangenen Studienjahres aufgeteilt, die im betreffenden Studienjahr im Rahmen eines Diplom-, Bachelor- oder Masterstudiums mindestens 8 ECTS-Punkte erworben bzw. Prüfungen über mindestens 4 Semesterstunden erfolgreich abgelegt haben oder im betreffenden Studienjahr im Rahmen eines Doktoratsstudiums zumindest in einem Semester zugelassen waren und die vorgesehene Studiendauer um nicht mehr als zwei Semester überschritten haben.
 (9) Die Universitäten haben gegenüber dem Bund Anspruch auf die durch die Änderung der Rechtslage durch BGBl. I Nr. 134/2008 entstehenden nachgewiesenen Mehrkosten bezüglich der Studienbeiträge sowie auf die nachgewiesenen Mehrkosten für die gemäß § 13 zu vereinbarenden zusätzlichen Studienplätze.
-(10) Ab Beginn des Jahres 2014 hat die Bundesministerin oder der Bundesminister den als Ersatz für den Entfall der Studienbeiträge jährlich zur Verfügung stehenden Betrag einvernehmlich mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens Ende des zweiten Jahres jeder Leistungsvereinbarungsperiode gemäß § 13 festzusetzen. Die Festsetzung dieses Betrages erfolgt unter Berücksichtigung der in der jeweils vorangegangenen Leistungsvereinbarungsperiode eingetretenen Veränderung der Studierendenzahlen. Die Aufteilung dieses Betrages erfolgt unter sinngemäßer Anwendung des Abs. 8.
+(10) Ab Beginn des Jahres 2014 hat die Bundesministerin oder der Bundesminister den als Ersatz für den Entfall der Studienbeiträge jährlich zur Verfügung stehenden Betrag einvernehmlich mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens Ende des zweiten Jahres jeder Leistungsvereinbarungsperiode gemäß § 13 festzusetzen. Die Festsetzung dieses Betrages erfolgt unter Berücksichtigung der in der jeweils vorangegangenen Leistungsvereinbarungsperiode eingetretenen Veränderung der Studierendenzahlen. Die Aufteilung dieses Betrages erfolgt unter sinngemäßer Anwendung des Abs. 8. Für das zweite und dritte Jahr der Leistungsvereinbarungsperiode 2013 bis 2015 erfolgt die Festlegung bis zum 31. Dezember 2011.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40034036","since":"2002-10-01"} -->
@@ -2007,7 +1996,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40110386","since":"2009-08-19","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 143","id":"NOR40124788","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2017,7 +2006,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (5) Die Bestimmungen des KUOG mit Ausnahme der Verfassungsbestimmungen treten mit Ablauf des 31. Dezember 2003 außer Kraft.
 (6) Das Bundesgesetz über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974, tritt, soweit nicht die §§ 132 Abs. 2 und 133 Abs. 3 anderes bestimmen, mit Ablauf des 31. Dezember 2003 außer Kraft.
 (7) Das Hochschul-Taxengesetz 1972, BGBl. Nr. 76/1972, tritt mit Ablauf des 31. Dezember 2003 außer Kraft.
-(8) § 112 tritt mit 1. Oktober 2013 außer Kraft.
+(8) § 112 tritt mit 1. Oktober 2016 außer Kraft.
 (9) Die Bestimmungen des Universitäts-Studiengesetzes (UniStG) mit Ausnahme der Verfassungsbestimmungen treten mit Ablauf des 31. Dezember 2003 außer Kraft.
 (10) Das Inhaltsverzeichnis, § 13 Abs. 1 bis 3 und Abs. 8 bis 10, § 13a, § 31 Abs. 4, § 32 Abs. 1 erster Satz und Abs. 2, § 94 Abs. 1 und 3, § 122 Abs. 2 Z 5, 9, 10 und 11, § 135 Abs. 3 sowie § 141 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2004 treten mit 1. Oktober 2004 in Kraft.
 (11) § 124b in der Fassung BGBl. I Nr. 87/2007 tritt mit Ablauf des 30. Juni 2009 außer Kraft.
