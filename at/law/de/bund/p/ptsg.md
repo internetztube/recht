@@ -75,7 +75,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 24/2000)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40106215","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40125449","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Übernahme der Beamten und der Ruhe- und Versorgungsgenußempfänger**
 § 17. (1) Die bisher bei der Post- und Telegraphenverwaltung beschäftigten aktiven Beamten werden auf die Dauer ihres Dienststandes der Post und Telekom Austria Aktiengesellschaft oder ihrer Rechtsnachfolgerin oder einem der Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Post und Telekom Austria Aktiengesellschaft hervorgegangen sind und an denen sie oder die Post und Telekombeteiligungsverwaltungsgesellschaft direkt oder indirekt einen Anteil von mehr als 25% hält, zur Dienstleistung zugewiesen. Der Anwendungsbereich von Rechtsvorschriften des Bundes in ihrer jeweils geltenden Fassung, die auf Rechtsverhältnisse dieser Beamten abstellen, bleibt mit der Maßgabe unberührt, daß im § 24 Abs. 5 Z 2 sowie im ersten Satz des § 229 Abs. 3 des Beamten-Dienstrechtsgesetzes 1979 und jeweils im letzten Satz des § 105 Abs. 3 und 6 des Gehaltsgesetzes 1956 die Worte „im Einvernehmen mit dem Bundeskanzler”, und die Zustimmung des Bundeskanzlers oder des Bundesministers für Finanzen im § 15 des Gehaltsgesetzes 1956, im § 75 des Beamten-Dienstrechtsgesetzes 1979 und im § 68 der Reisegebührenvorschrift 1955 entfallen, soweit damit nicht Belastungen des Bundeshaushaltes verbunden sind.
@@ -100,18 +100,18 @@ auf die Dauer ihres Dienststandes zur Dienstleistung zugewiesen. Eine Verwendung
 - 12. Wien für Beamte der Betriebsstellen der Telekom Austria Aktiengesellschaft in Wien, Niederösterreich und Burgenland.
 Den Personalämtern laut Z 7 bis 12 kommen Zuständigkeiten in Dienstrechtsangelegenheiten in gleichem Umfang zu wie den Personalämtern gemäß Z 1 bis 6.
 (4) Für die gemäß Abs. 2 und 3 eingerichteten Personalämter gilt § 2 des Dienstrechtsverfahrensgesetzes 1984, BGBl. Nr. 29, sinngemäß.
-(5) Die in Abs. 1 genannten Beamten haben, wenn sie innerhalb von fünf Jahren nach dem Inkrafttreten dieses Bundesgesetzes ihren Austritt aus dem Bundesdienst erklären, Anspruch auf die Aufnahme in ein Arbeitsverhältnis zu demjenigen Unternehmen, dem sie nach Abs. 1a zugewiesen sind, mit Wirksamkeit von dem dem Austritt folgenden Monatsersten und nach den zu diesem Zeitpunkt für neu eintretenden Bedienstete gültigen Bestimmungen.
+(5) Die in Abs. 1 genannten Beamten haben, wenn sie innerhalb von fünf Jahren nach dem Inkrafttreten dieses Bundesgesetzes ihren Austritt aus dem Bundesdienst erklären, Anspruch auf die Aufnahme in ein Arbeitsverhältnis zu demjenigen Unternehmen, dem sie nach Abs. 1a zugewiesen sind, mit Wirksamkeit von dem dem Austritt folgenden Monatsersten und nach den zu diesem Zeitpunkt für neu eintretende Bedienstete gültigen Bestimmungen.
 (6) Für die im Abs. 1a genannten aktiven Beamten hat das Unternehmen, dem der Beamte zugewiesen ist, dem Bund den Aufwand der Aktivbezüge zu ersetzen.
 (6a) Aktivbezüge im Sinne des Abs. 6 sind
 - 1. sämtliche den zugewiesenen Beamten gemäß dem Dienstrecht der Bundesbeamten gezahlten wiederkehrenden oder einmaligen Geldleistungen wie Monatsbezüge, Nebengebühren und Aufwandsersätze aller Art;
 - 2. die den zugewiesenen Beamten gezahlten Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, oder die abgeführten Dienstgeberbeiträge nach § 39 Abs. 4 des Familienlastenausgleichsgesetzes 1967;
 - 3. die auf Grund der unter Z 1 angeführten Geldleistungen abgeführten Dienstgeberbeiträge zur Sozialversicherung und zur Wohnbauförderung sowie Abgaben nach bundes- oder landesgesetzlichen Vorschriften.
-(7) Der Bund trägt den Pensionsaufwand für die bisherigen Ruhe-und Versorgungsgenussempfänger der Post- und Telegraphenverwaltung sowie für Beamte, die nach Abs. 1 oder Abs. 1a zugewiesen waren, und deren Angehörige und Hinterbliebene. Das Unternehmen, dem der Beamte nach Abs. 1a zugewiesen ist, hat an den Bund monatlich einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt
-- 1. ab 1. Oktober 2000 ................................. 28,3%,
-- 2. ab 1. Jänner 2001 .................................. 28,9%,
-- 3. ab 1. Jänner 2002 .................................. 29,6%,
-- 4. ab 1. Jänner 2003 .................................. 30,1% und
-- 5. ab 1. Oktober 2005 ................................. 28,3%
+(7) Der Bund trägt den Pensionsaufwand für die bisherigen Ruhe- und Versorgungsgenussempfänger der Post- und Telegraphenverwaltung sowie für Beamte, die nach Abs. 1 oder Abs. 1a zugewiesen waren, und deren Angehörige und Hinterbliebene. Das Unternehmen, dem der Beamte nach Abs. 1a zugewiesen ist, hat an den Bund monatlich einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt
+- 1. ab 1. Oktober 2000 28,3%,
+- 2. ab 1. Jänner 2001 28,9%,
+- 3. ab 1. Jänner 2002 29,6%,
+- 4. ab 1. Jänner 2003 30,1% und
+- 5. ab 1. Oktober 2005 28,3%
 des Aufwandes an Aktivbezügen für die unter Abs. 1a fallenden Beamten. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamten nach § 22 des Gehaltsgesetzes 1956, BGBl. Nr. 54, ändert sich der Prozentsatz des Deckungsbeitrages im selben Ausmaß. Die von den Beamten zu leistenden Pensionsbeiträge verbleiben beim jeweiligen Unternehmen.
 (7a) Die Beitragsgrundlage für den vom jeweiligen Unternehmen nach Abs. 7 zu leistenden Beitrag zur Deckung des Pensionsaufwandes für zur Dienstleistung zugewiesene Beamte umfasst folgende Beträge:
 - 1. die Summe der für die zugewiesenen Beamten im Abrechnungszeitraum jeweils maßgeblichen Beitragsgrundlagen nach § 4 des Pensionsgesetzes 1965, BGBl. Nr. 340, in Verbindung mit § 22 des Gehaltsgesetzes 1956, BGBl. Nr. 54, und
@@ -217,7 +217,7 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 § 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40093826","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 24","id":"NOR40125450","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
@@ -230,3 +230,4 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 - 1. § 17 Abs. 6a mit 1. Mai 1996,
 - 2. § 17 Abs. 7 bis 7c mit dem Tag nach der Kundmachung des Bundesgesetzes BGBl. I Nr. 71/2003.
 (6) § 17a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007 tritt am 1. Jänner 2008 in Kraft und gilt für ab diesem Datum erlassene Verordnungen.
+(7) § 17 Abs. 9 Z 2 und Z 5 und § 17 Abs. 10 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.

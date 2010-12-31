@@ -587,3 +587,8 @@ des Nettopreises.
 <!-- {"label":"§ 47d","id":"NOR40115341","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
 
 § 47d. § 38 Abs. 3 Z 1 und Abs. 4 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009 treten mit 1. Jänner 2010 in Kraft.
+
+## § 47e
+<!-- {"label":"§ 47e","id":"NOR40124370","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+§ 47e. § 9 Abs. 1 erster Satz sowie § 38 Abs. 5 und 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
