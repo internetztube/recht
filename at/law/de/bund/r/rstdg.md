@@ -1879,35 +1879,33 @@ bei besonders erschwerenden Umständen
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40103839","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 166d","id":"NOR40125877","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001**
-**Versetzung in den Ruhestand**
-§ 166d. (1) § 87 ist auf Richter, die in den in der linken Spalte der folgenden Tabelle angegebenen Zeiträumen geboren sind, mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem der Richter sein in der rechten Spalte der Tabelle angeführtes Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist:
-| bis einschließlich 31. Dezember 1953 | 60. |
-| 1. Jänner 1954 bis 31. Dezember 1954 | 64. |
+**Versetzung in den Ruhestand von vor 1954 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
+§ 166d. (1) § 87 ist – auch nach seinem Außerkrafttreten – auf vor dem 1. Jänner 1954 geborene Richterinnen und Richter weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem die Richterin oder der Richter ihr oder sein 60. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist.
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
-- 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
+- 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
-- 4. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
+- 4. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
 - 5. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG),
-- 5a. Ersatzmonate nach § 116 Abs. 1 Z 1 GSVG und nach § 107 Abs. 1 Z 1 BSVG, soweit sie nach dem vollendeten 18. Lebensjahr liegen,
 - 6. Zeiten eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG) sowie
 - 7. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
-Eine doppelte Zählung ein und desselben Zeitraumes ist nicht zulässig.
-(3) Der Richter des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
-(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach Abs. 3 beträgt
-| 1. für Zeiten nach § 53 Abs. 2 lit. h desPensionsgesetzes 1965 | 1 868,3 € und |
-| 2. für Zeiten nach § 53 Abs. 2 lit. i des Pensionsgesetzes 1965 | 3 736,6 €. |
-Ändert sich nach dem 1. Jänner 2002 das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage, sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
-(5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 22 Abs. 2 des Gehaltsgesetzes 1956 in der am 31. Dezember 2004 geltenden Fassung ergibt.
-(5a) Wurden nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 beitragsfrei als Ruhegenussvordienstzeiten angerechnete Monate ganz oder zum Teil durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate für die beitragsgedeckte Gesamtdienstzeit anstelle des besonderen Pensionsbeitrages nach Abs. 4 und 5 der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Beamten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Beamten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
-(5b) Abs. 5a ist in allen nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten und in allen zu diesem Zeitpunkt noch nicht rechtskräftig erledigten Verfahren betreffend Bemessung des besonderen Pensionsbeitrages nach Abs. 3 anzuwenden.
-(6) Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
-(7) Auf Antrag des vor dem 1. Jänner 1955 geborenen Richters des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach § 56 des Pensionsgesetzes 1965 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Richters begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
-(8) Nach den Abs. 3 bis 5a entrichtete besondere Pensionsbeiträge sind dem Richter auf Antrag rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten. Durch einen Antrag auf Erstattung erlischt eine allfällige Verpflichtung zur weiteren Leistung von besonderen Pensionsbeiträgen nach den Abs. 3 bis 5a in Raten.
-(9) Im Bescheid über die Versetzung in den Ruhestand nach § 83 Abs. 1 ist auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
+Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
+(3) Vor dem 1. Jänner 1954 geborene Richterinnen und Richter des Dienststandes können durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass
+- 1. beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 sowie
+- 2. Ersatzmonate nach § 116 Abs. 1 Z 1 GSVG und nach § 107 Abs. 1 Z 1 BSVG, soweit sie nach dem vollendeten 18. Lebensjahr liegen,
+als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
+(4) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der
+- 1. nach Abs. 3 Z 1 nachgekauften Zeiten 22,8% der am Tag des Antrags auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages geltenden monatlichen Höchstbeitragsgrundlage nach dem ASVG und
+- 2. nach Abs. 3 Z 2 nachgekauften Zeiten 22,8% der dreißigfachen Mindestbeitragsgrundlage nach § 76a Abs. 3 ASVG
+und für jeden restlichen Tag ein Dreißigstel davon.
+Diese Beträge erhöhen sich für Richterinnen und Richter, die den Antrag auf Nachkauf nach dem vollendeten 55. bis zum 60. Lebensjahr stellen, um 122% und nach dem vollendeten 60. Lebensjahr um 134% (Risikozuschlag).
+(5) Auf Antrag der Richterin oder des Richters ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an die Richterin oder den Richter bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der Richterin oder vom Richter zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihr oder ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
+(6) Richterinnen und Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
+(7) Für den Nachkauf von Schul- und Studienzeiten gemäß § 236b Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der Richterin oder dem Richter auf Antrag rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten. Durch einen Antrag auf Erstattung erlischt eine allfällige Verpflichtung zur weiteren Leistung von besonderen Pensionsbeiträgen in Raten.
+(8) Bei vor dem 1. Jänner 1954 geborenen Richterinnen und Richtern ist in einem Bescheid nach § 83 Abs. 1 auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
 
 ## § 166e
 <!-- {"label":"§ 166e","id":"NOR40159754","since":"2004-08-02"} -->
@@ -1977,6 +1975,30 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 
 **Übergangsbestimmung zur Dienstrechts-Novelle 2004**
 § 166g. § 75a Abs. 2 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
+
+## § 166h
+<!-- {"label":"§ 166h","id":"NOR40125878","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Versetzung in den Ruhestand von nach 1953 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
+§ 166h. (1) § 87 ist – auch nach seinem Außerkrafttreten – auf nach dem 31. Dezember 1953 geborene Richterinnen und Richter weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem die Richterin oder der Richter ihr oder sein 62. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweist.
+(2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
+- 1. die ruhegenussfähige Bundesdienstzeit, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
+- 2. bedingt oder unbedingt als Ruhegenussvordienstzeiten angerechnete Zeiten einer Erwerbstätigkeit, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
+- 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
+- 4. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
+- 5. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG) sowie
+- 6. nach Abs. 3 nachgekaufte Zeiten.
+Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
+(3) Auf Antrag der Richterin oder des Richters ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an die Richterin oder den Richter bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der Richterin oder vom Richter zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihr oder ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
+(4) Richterinnen und Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
+(5) Von Richterinnen und Richtern des Geburtsjahrganges 1954 für den Nachkauf von Schul- und Studienzeiten gemäß § 166d Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der Richterin oder dem Richter rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
+
+## § 166i
+<!-- {"label":"§ 166i","id":"NOR40125879","since":"2010-12-31"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 111/2010**
+§ 166i. (1) Die Höhe des für den Nachkauf von Zeiten nach § 53 Abs. 2 lit. h und i PG 1965 zu entrichtenden besonderen Pensionsbeitrages richtet sich für vor dem 1. Jänner 1955 geborene Richterinnen und Richter nach § 166d Abs. 4 bis 7 in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung, wenn der Nachkauf bzw. die nachträgliche Anrechnung spätestens bis zum Ablauf des Tages der Kundmachung dieses Bundesgesetzes beantragt wird.
+(2) Für Richterinnen und Richter, die die Voraussetzungen für die Versetzung in den Ruhestand nach § 87 in Verbindung mit § 166d vor dem 1. Februar 2011 erfüllen, entfällt die Verpflichtung zur Leistung eines besonderen Pensionsbeitrages für Zeiten gemäß § 166d Abs. 3 Z 2.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12116621","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -2540,7 +2562,7 @@ Es beträgt:
 § 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 4a, 22, 43, 65 und 78e BDG 1979.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40120936","since":"2010-08-31","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 207","id":"NOR40125894","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **5. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2661,13 +2683,18 @@ mit 1. Jänner 2002.
 - 1. § 66 Abs. 2, § 168 Abs. 3, mit 1. Jänner 2004,
 - 2. § 190 Abs. 3 und § 197 Abs. 3 mit 1. Jänner 2008,
 - 3. § 72 Abs. 1 und § 72a Abs. 1 sowie der Entfall des § 72 Abs. 2 und 3 mit 1. Jänner 2011.
-(54) Richterinnen und Richtern, deren Urlaubsanspruch nach § 72 Abs. 1 in einer vor dem 31. Dezember 2010 geltenden Fassung, allenfalls in Verbindung mit Abs. 52, am 31. Dezember 2010 216 oder 240 Stunden beträgt, bleibt dieses Urlaubsausmaß auch nach Inkrafttreten des § 72 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2010 gewahrt.
+(54) Richterinnen und Richtern, deren Urlaubsanspruch nach § 72 Abs. 1 in einer vor dem 31. Dezember 2010 geltenden Fassung, allenfalls in Verbindung mit Abs. 52, am 31. Dezember 2010 216 oder 240 Stunden beträgt, bleibt dieses Urlaubsausmaß auch nach Inkrafttreten des § 72 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2010 gewahrt. Auf die gemäß § 72 Abs. 2 in der bis zum 31. Dezember 2010 geltenden Fassung für die Berechnung der Gesamtdienstzeit maßgebende Vorrückung ist die mit Bundesgesetz BGBl. I Nr. 82/2010 erfolgte Neuregelung der Vorrückung nicht anzuwenden.
 (55) Auf Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte, die keinen Antrag nach § 113 Abs. 10 GehG stellen,
 - 1. sind
   - a) die §§ 66 Abs. 2, 168 Abs. 3 dieses Bundesgesetzes, § 12 Abs. 1 GehG und für die Zeit vom 1. Jänner 2004 bis zum Ablauf des 31. Dezember 2007 § 42 Abs. 3 und § 158 Abs. 3 GehG weiterhin in der am 31. Dezember 2003 geltenden Fassung anzuwenden und
   - b) die §§ 190 Abs. 3 und 197 Abs. 3 weiterhin in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007
 anzuwenden und
 - 2. ist § 12 Abs. 1a GehG nicht anzuwenden.
+(56) In der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten in Kraft:
+- 1. Artikel I Abs. 2, § 2a Abs. 1 und 4, § 9 Abs. 2 und 4, § 16 Abs. 4 Z 3, § 24, § 33 Abs. 2, § 36 Abs. 3 zweiter Satz, § 62 Abs. 3, § 66 Abs. 1, § 67, § 68, § 72 Abs. 1, § 73, § 75f samt Überschrift, § 76a Abs. 5, § 168 Abs. 2, § 168a Abs. 2, § 169a, § 170 Abs. 1, § 182 Abs. 3 und 4, § 190 Abs. 1, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2011,
+- 2. § 175 Abs. 1 Z 5 und 6, § 190 Abs. 2 Z 2 lit. d bis f, § 197 Abs. 1, § 204a samt Überschrift mit 1. September 2011 und
+- 3. § 2 Abs. 1 Z 5 mit 1. Jänner 2012
+(57) Richterinnen und Richter, die in den Jahren 2011 bis 2013 einen Urlaubsanspruch von 240 Stunden nach § 72 Abs. 1 Z 4 in der bis zum Ablauf des 31. Dezember 2010 geltenden Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 erworben hätten, bleibt dieser erhöhte Urlaubsanspruch gewahrt. Auf die gemäß § 72 Abs. 2 in der bis zum 31. Dezember 2010 geltenden Fassung für die Berechnung der Gesamtdienstzeit maßgebende Vorrückung ist die mit Bundesgesetz BGBl. I Nr. 82/2010 erfolgte Neuregelung der Vorrückung nicht anzuwenden.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40093743","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
