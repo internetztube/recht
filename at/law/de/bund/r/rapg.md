@@ -226,3 +226,15 @@ Durch dieses Bundesgesetz werden
 
 **(Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 12, 20 und 21, BGBl. Nr. 556/1985)**
 § 18. Art. III Z 7 und 8 (§§ 12 und 13 ABAG), Art. X Z 3 lit. b (§ 12 Abs. 2 NPG), Art. X Z 4 bis 6 (§§ 13, 20 und 21 NPG) sowie Art. XI Z 4 bis 6 (§§ 12, 20 und 21 RAPG) sind anzuwenden, wenn der Antrag auf Zulassung zur Prüfung beziehungsweise zur ersten Teilprüfung nach dem 30. September 2012 bei der Prüfungskommission eingebracht wird. Im Fall der Wiederholung der Prüfung ist insoweit der Zeitpunkt der erstmaligen Antragstellung maßgeblich.
+
+## Art. 39
+<!-- {"label":"Art. 39","id":"NOR40125463","since":"2010-12-31"} -->
+
+**Artikel 39**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 111/2010, zu § 2, BGBl. Nr. 556/1985)**
+(Anm.: Abs. 1 bis 3 betreffen andere Rechtsvorschriften)
+(4) Art. 27 Z 2 (§ 117a NO), Art. 29 (RAO) und Art. 30 (RAPG) treten mit 1. Juli 2011 in Kraft.
+(Anm.: Abs. 4a bis 8 betreffen andere Rechtsvorschriften)
+(9) Art. 30 (RAPG) ist anzuwenden, wenn die Rechtsanwaltsprüfung nach dem 30. Juni 2011 abgelegt wird.
+(Anm.: Abs. 10 bis 13 betreffen andere Rechtsvorschriften)
