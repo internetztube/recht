@@ -87,12 +87,20 @@ wobei jeweils der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 198
 (6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40119031","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 6a","id":"NOR40124281","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 6a. (1) Die § 6 Abs. 2 bis 5 errechnete Steuer ändert sich auf Grund der folgenden Regelungen:
-- 1. Für Fahrzeuge, deren Ausstoß an CO tief 2 geringer als 120 g/km ist, vermindert sich die Steuerschuld um höchstens 300 Euro.
-  - 2. a) Für Fahrzeuge, deren CO tief 2-Ausstoß größer als 180 g/km ist, erhöht sich die Steuerschuld im Zeitraum vom 1. Juli 2008 bis zum 31. Dezember 2009 für den die Grenze von 180 g/km übersteigenden CO tief 2-Ausstoß um 25 Euro je g/km.
-  - b) Für Fahrzeuge, deren CO tief 2-Ausstoß größer als 160 g/km ist, erhöht sich die Steuerschuld ab dem 1. Jänner 2010 für den die Grenze von 160 g/km übersteigenden CO tief 2-Ausstoß um 25 Euro je g/km.
+- 1. Für Fahrzeuge, deren Ausstoß an CO2 geringer als 120 g/km ist, vermindert sich die Steuerschuld um höchstens 300 Euro.
+  - 2. a) Für Fahrzeuge, deren CO2-Ausstoß größer als 180 g/km ist, erhöht sich die Steuerschuld im Zeitraum vom 1. Juli 2008 bis zum 31. Dezember 2009 für den die Grenze von 180 g/km übersteigenden CO2-Ausstoß um 25 Euro je g/km.
+  - b) Für Fahrzeuge, deren CO2-Ausstoß größer als 160 g/km ist, erhöht sich die Steuerschuld ab dem 1. Jänner 2010 für den die Grenze von 160 g/km übersteigenden CO2-Ausstoß um 25 Euro je g/km.
+- 2a. Im Zeitraum zwischen dem 1. März 2011 und dem Ablauf des 31. Dezembers 2012 gilt Folgendes:
+  - a) Für Fahrzeuge, deren CO2Ausstoß größer als 160 g/km ist, erhöht sich die Steuerschuld für den die Grenze von 160 g/km übersteigenden CO2Ausstoß um 25 Euro je g/km.
+  - b) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 180 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 180 g/km übersteigenden CO2Ausstoß.
+  - c) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 220 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 220 g/km übersteigenden CO2Ausstoß.
+- 2b. Ab dem 1. Jänner 2013 gilt Folgendes:
+  - a) Für Fahrzeuge, deren CO2Ausstoß größer als 150 g/km ist, erhöht sich die Steuerschuld für den die Grenze von 150 g/km übersteigenden CO2Ausstoß um 25 Euro je g/km.
+  - b) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 170 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 170 g/km übersteigenden CO2Ausstoß.
+  - c) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 210 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 210 g/km übersteigenden CO2Ausstoß.
 - 3. Für Fahrzeuge mit Benzinantrieb, die die Schadstoffgrenze von 60 mg/km NOx bzw. für Fahrzeuge mit Dieselantrieb, die die Schadstoffgrenze von 80 mg/km NOx einhalten und bei denen die partikelförmigen Luftverunreinigungen nicht mehr als 0,005 g/km betragen, vermindert sich die Steuerschuld um höchstens 200 Euro.
 - 4. Für Fahrzeuge mit umweltfreundlichem Antriebsmotor (Hybridantrieb; Verwendung von Kraftstoff der Spezifikation E 85, von Methan in Form von Erdgas/Biogas, Flüssiggas oder Wasserstoff) vermindert sich die Steuerschuld bis zum Ablauf des 31. August 2012 um höchstens 500 Euro.
 (2) Die Summe der Steuerverminderungen gemäß Abs. 1 darf den Betrag von 500 Euro nicht übersteigen. Die Berechnung kann zu keiner Gutschrift an Steuer führen.
@@ -190,7 +198,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40119034","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40124282","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -205,6 +213,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (10) § 6a in der Fassung des BGBl. I Nr. 46/2008 ist auf Vorgänge nach dem 30. Juni 2008 anzuwenden.
 (11) § 14a ist auf Vorgänge nach dem 30. Juni 2008 nicht mehr anzuwenden.
 (12) § 1 Z 2 und 3, § 4 Z 1a, § 5 Abs. 1, § 7 Abs. 1 Z 1a, § 11 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2010 sind auf Vorgänge nach dem 30. Juni 2010 anzuwenden.
+(13) § 6a Abs. 1 Z 2a und 2b in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Vorgänge nach dem 28. Februar 2011 anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40043818","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
