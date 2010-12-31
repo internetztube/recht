@@ -78,7 +78,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40090411","since":"2007-07-01","amended_by":"BGBl. I Nr. 64/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40124263","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Steuersatz**
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -114,7 +114,11 @@ höchstens 2 550 S;
     - ff) ab 1. Juli 2007
     - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis zu 12 Tonnen 2,54 Euro, mindestens 21,80 Euro;
     - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 12 Tonnen bis zu 18 Tonnen 2,72 Euro;
-    - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 18 Tonnen 3,08 Euro, höchstens 123,40 Euro, bei Anhängern höchstens 98,72 Euro.
+    - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 18 Tonnen 3,08 Euro, höchstens 123,40 Euro, bei Anhängern höchstens 98,72 Euro;
+    - gg) ab 1. Jänner 2011
+    - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis zu 12 Tonnen 1,55 Euro, mindestens 15 Euro;
+    - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 12 Tonnen bis zu 18 Tonnen 1,70 Euro;
+    - – bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 18 Tonnen 1,90 Euro, höchstens 80 Euro, bei Anhängern höchstens 66 Euro.
 Die für einen Anhänger errechnete Monatssteuer ist bis zum 31. Dezember 2000 jeweils um 100 S zu verringern, höchstens jedoch um den Betrag, der für den Anhänger an Steuer zu entrichten ist. Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewicht um die Sattellast zu verringern.
 (2) Für die Steuerberechnung gemäß Abs. 1 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 cm3, bei Personenkraftwagen und Kombinationskraftwagen eine Motorleistung von 50 Kilowatt, im übrigen ein höchstes zulässiges Gesamtgewicht von 8 Tonnen anzusetzen.
 (3) Zur Berechnung der Steuer ist der Monat mit 30 Tagen anzusetzen. Angefangene Tage zählen als volle Tage.
