@@ -119,7 +119,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40120874","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40124754","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Ab 1. Jänner 2003 beträgt die Familienbeihilfe für jedes Kind monatlich 105,4 €; sie erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 3. Lebensjahr vollendet, um monatlich 7,3 €; sie erhöht sich weiters für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 10. Lebensjahr vollendet, um monatlich 18,2 €; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 21,8 €. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
@@ -132,7 +132,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
-(8) Der Gesamtbetrag an Familienbeihilfe für September wird verdoppelt.
+(8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den September dieses Kalenderjahres um 100 €.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40022121","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
@@ -661,9 +661,9 @@ gewährleisten, auf Ansuchen fördern.
 (2) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40106224","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 39g","id":"NOR40124771","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2009 bis 2013 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwal¬tung zu verwenden ist.
+§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2009 und 2010 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € sowie ab dem Jahr 2011 jeweils bis zum 1. Juli ein Pauschalbetrag von 10 Millionen € jährlich zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwal¬tung zu verwenden ist.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40073547","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
@@ -769,7 +769,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt zuständig, das für Zwecke der Grundsteuer den Meßbetrag festzusetzen hat; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR12095447","since":"1993-04-17","amended_by":"BGBl. Nr. 246/1993"} -->
+<!-- {"label":"§ 46a","id":"NOR40124772","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Abschnitt IIIa**
 **ADV-Verfahren**
@@ -798,8 +798,13 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
   - c) in späterer Folge eine Meldung zur oder eine Abmeldung von der Sozialversicherung erfolgt,
   - d) und seit wann Krankengeld und Wochengeld bezogen werden, die für die Gewährung von Beihilfen Voraussetzung sind;
 - 2. eine Verknüpfung der in Abs. 1 genannten Daten mit den Einkommensteuer- und Lohnsteuerdaten (Art, Umfang und Stand der Verfahren, Berechnungs- und Bemessungsgrundlagen sowie sonstige Bescheiddaten) der anspruchsberechtigten Person, des im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten und der Kinder zulässig;
-- 3. auf Anfragen der Abgabenbehörden durch die Arbeitsmarktverwaltung mitzuteilen, ob die anspruchsberechtigte Person, der im gemeinsamen Haushalt lebende Ehegatte oder Lebensgefährte oder die Kinder Leistungen aus der Arbeitslosenversicherung beziehen oder bezogen haben, und in späterer Folge, ob eine Leistung zuerkannt wird; die Anfrage hat mit der Angabe der Versicherungsnummer und des Namens zu erfolgen.
+- 3. auf Anfragen der Abgabenbehörden durch die Arbeitsmarktverwaltung mitzuteilen, ob die anspruchsberechtigte Person, der im gemeinsamen Haushalt lebende Ehegatte oder Lebensgefährte oder die Kinder Leistungen aus der Arbeitslosenversicherung beziehen oder bezogen haben, und in späterer Folge, ob eine Leistung zuerkannt wird; die Anfrage hat mit der Angabe der Versicherungsnummer und des Namens zu erfolgen;
+- 4. mit den öffentlichen Universitäten als Auftraggeber über deren Datenverbund (§ 7a des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002) ein automationsunterstützter Datenverkehr mit den Abgabenbehörden als Datenempfänger einzurichten. In dessen Rahmen sind dem Datenverbund von den Abgabenbehörden die Versicherungsnummern und die Namen der Kinder, für die die Familienbeihilfe beantragt wurde oder gewährt wurde bzw. wird, zu übermitteln. Zu diesen Angaben haben die öffentlichen Universitäten über deren Datenverbund den Abgabenbehörden zu übermitteln:
+  - a) Bezeichnung, Beginndatum, Beendigungsdatum, Meldungen der Fortsetzung und Zulassungsstatus des Studiums bzw. der Studien,
+  - b) Art und Datum von Prüfungen, die ein Studium oder einen Studienabschnitt eines Diplomstudiums abschließen,
+  - c) Stundenvolumen bzw. ECTS-Anrechnungspunkte abgelegter Prüfungen eines Semesters oder Studienjahres.
 (3) Der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 2 Z 1 und 3 sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
+(4) Der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 2 Z 4 sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend nach Anhörung des Bundesministeriums für Wissenschaft und Forschung nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
 
 ## § 46b
 <!-- {"label":"§ 46b","id":"NOR12095448","since":"1993-04-17","amended_by":"BGBl. Nr. 246/1993"} -->
@@ -1039,10 +1044,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 52. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40013689","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 53","id":"NOR40124773","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 53. (1) Staatsbürger von Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum (EWR) sind, soweit es sich aus dem genannten Übereinkommen ergibt, in diesem Bundesgesetz österreichischen Staatsbürgern gleichgestellt. Hiebei ist der ständige Aufenthalt eines Kindes in einem Staat des Europäischen Wirtschaftsraums nach Maßgabe der gemeinschaftsrechtlichen Bestimmungen dem ständigen Aufenthalt eines Kindes in Österreich gleichzuhalten.
 (2) Die Gleichstellung im Sinne des Abs. 1 gilt auch im Bereich der Amtssitzabkommen sowie Privilegienabkommen, soweit diese für Angestellte internationaler Einrichtungen und haushaltszugehörige Familienmitglieder nicht österreichischer Staatsbürgerschaft einen Leistungsausschluss aus dem Familienlastenausgleich vorsehen.
+(3) § 41 ist im Rahmen der Koordinierung der sozialen Sicherheit im Europäischen Wirtschaftsraum mit der Maßgabe anzuwenden, dass ein Dienstnehmer im Bundesgebiet als beschäftigt gilt, wenn er den österreichischen Rechtsvorschriften über soziale Sicherheit unterliegt.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40013690","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1050,7 +1056,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40120875","since":"2010-08-19","amended_by":"BGBl. I Nr. 81/2010"} -->
+<!-- {"label":"§ 55","id":"NOR40124774","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1076,6 +1082,16 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (14) § 39g in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt mit dem der Kundma¬chung dieses Bundesgesetzes folgenden Tag in Kraft; gleichzeitig tritt § 39h außer Kraft. § 41 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt mit 1. Jänner 2010 in Kraft.
 (15) Die §§ 30f Abs. 6, 30h Abs. 2, 31c Abs. 2, 4, 5 und 6, 31d Abs. 4, 31e sowie 43 Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2010 treten mit 1. Juli 2010 in Kraft.
 (16) § 8 Abs. 5 vierter Satz in der Fassung des Bundesgesetzes, BGBl. I Nr. 81/2010 tritt mit 1. September 2010 in Kraft.
+(17) Für das Inkrafttreten durch das Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, neu gefasster, geänderter oder eingefügter sowie für das das Außerkrafttreten durch das genannte Bundesgesetz entfallender Bestimmungen gilt Folgendes:
+  - a) §§ 30a Abs. 3, 30f Abs. 2, 4 und 5, 30h Abs. 2 und Abs. 4 erster Satz, 30j Abs. 2 und 3, 30m Abs. 1 und 5, 30o Abs. 1 und 3, 31a Abs. 1, 31b, 31c, 31d Abs. 1, 31e und 31g treten mit 1. August 2009 in Kraft. § 31 Abs. 1 tritt mit dem der Kundmachung folgenden Schuljahr in Kraft.
+  - b) §§ 39g, 46a Abs. 2 Z 4 und Abs. 4 und 53 Abs. 3 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+  - c) §§ 5 Abs. 1 erster Satz und 6 Abs. 3 erster Satz treten mit 1. Jänner 2011 in Kraft und sind erstmals in Bezug auf das Kalenderjahr 2011 anzuwenden.
+  - d) § 9 tritt mit 1. Jänner 2011 in Kraft.
+  - e) §§ 2 Abs. 1 lit. d, 5 Abs. 1 lit. a, 6 Abs. 2 lit. b und 6 Abs. 3 lit. a treten mit 1. März 2011 in Kraft.
+  - f) § 2 Abs. 1 lit. f sowie § 6 Abs. 2 lit. e treten mit 1. März 2011 außer Kraft.
+  - g) §§ 2 Abs. 1 lit. b, c, e, g, h, i, j und k sowie 6 Abs. 2 lit. a, c, d, f, g, h, i und j treten mit 1. Juli 2011 in Kraft.
+  - h) §§ 30g Abs. 1 und 30k Abs. 1 treten mit 1. September 2011 in Kraft.
+  - i) § 8 Abs. 8 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf den September 2011 anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
