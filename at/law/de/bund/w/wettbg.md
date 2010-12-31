@@ -230,13 +230,14 @@ War der Sachverhalt der Bundeswettbewerbsbehörde bereits bekannt, so kann sie b
 § 19. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nichts abweichendes bestimmt ist, beziehen sich diese Verweisungen auf die jeweils geltende Fassung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40029455","since":"2002-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40124659","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Vollziehung**
-§ 20. Mit der Vollziehung
+§ 20. (1) Mit der Vollziehung
 - 1. des § 14 ist der Bundesminister für Inneres,
 - 2. der §§ 11 und 12 je nach ihrem Zuständigkeitsbereich der Bundesminister für Justiz und der Bundesminister für Wirtschaft und Arbeit und
 - 3. der übrigen Bestimmungen der Bundesminister für Wirtschaft und Arbeit - und zwar hinsichtlich des § 3 Abs. 2 im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie - betraut.
+(2) In den Fällen, in denen die Bundeswettbewerbsbehörde zur Bescheiderlassung zuständig ist, entscheidet sie in oberster Instanz. Ihre Bescheide unterliegen nicht der Aufhebung oder Abänderung im Verwaltungswege.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40079938","since":"2006-06-28","amended_by":"BGBl. I Nr. 106/2006"} -->
