@@ -352,7 +352,7 @@ begeht - wenn die Tat nicht von den Strafgerichten zu verfolgen ist - eine Verwa
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40119864","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40124652","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **In-Kraft-Treten, Außer-Kraft-Treten und Übergangsbestimmungen**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 2002 in Kraft, gleichzeitig tritt das Vereinsgesetz 1951, BGBl. Nr. 233/1951, außer Kraft.
@@ -363,6 +363,7 @@ begeht - wenn die Tat nicht von den Strafgerichten zu verfolgen ist - eine Verwa
 (6) § 22 Abs. 1 und 2 und § 24 Abs. 4 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005 (Anm.: richtig: in der Fassung BGBl. I Nr. 124/2005), treten mit 1. Jänner 2007 in Kraft.
 (7) Die §§ 17 Abs. 1 und 9, 18 Abs. 4 und 19 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2008 treten mit 1. Juli 2008 in Kraft. § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2005 tritt mit Ablauf des 30. Juni 2008 außer Kraft.
 (8) Die §§ 24 Abs. 2 und 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
+(9) § 19 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40029845","since":"2002-07-01"} -->
