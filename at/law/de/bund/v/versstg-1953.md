@@ -34,10 +34,10 @@ language_status: "official"
 (2) Als Versicherungsvertrag gilt nicht ein Vertrag, durch den der Versicherer sich verpflichtet, für den Versicherungsnehmer Bürgschaft oder sonstige Sicherheit zu leisten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40062777","since":"2005-02-16","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40124256","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Versicherungsentgelt**
-§ 3. (1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Als Versicherungsentgelt gelten weiters Pensionskassenbeiträge an Pensionskassen im Sinne des Pensionskassengesetzes sowie Beiträge zu ausländischen Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes, ausgenommen die Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes oder § 18i des Versicherungsaufsichtsgesetzes oder Übertragungsbeträge an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes. Zum Versicherungsentgelt gehört nicht die Feuerschutzsteuer, die der Versicherer dem Versicherungsnehmer gesondert in Rechnung stellt, ferner nicht dasjenige, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
+§ 3. (1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Als Versicherungsentgelt gelten weiters Pensionskassenbeiträge an Pensionskassen im Sinne des Pensionskassengesetzes sowie Beiträge zu ausländischen Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes. Zum Versicherungsentgelt gehört nicht die Feuerschutzsteuer, die der Versicherer dem Versicherungsnehmer gesondert in Rechnung stellt, ferner nicht dasjenige, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
@@ -97,21 +97,24 @@ language_status: "official"
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40115675","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40124257","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
 - 1. bei der Lebens- und Invaliditätsversicherung (Kapital- und Rentenversicherungen aller Art) und bei ähnlichen Versicherungen:
-  - a) 11 vH des Versicherungsentgeltes für Kapitalversicherungen einschließlich fondsgebundene Lebensversicherungen auf den Er- oder den Er- und Ablebensfall mit einer Höchstlaufzeit von weniger als zehn Jahren, wenn keine laufende, im wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
+  - a) 11 vH des Versicherungsentgeltes für Kapitalversicherungen einschließlich fondsgebundene Lebensversicherungen auf den Er- oder den Er- und Ablebensfall mit einer Höchstlaufzeit von weniger als fünfzehn Jahren, wenn keine laufende, im wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
   - b) 4 vH des Versicherungsentgeltes in allen übrigen Fällen,
 - 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes und bei ausländischen Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes, bei der betrieblichen Kollektivversicherung im Sinne des § 18f des Versicherungsaufsichtsgesetzes sowie bei der Pensionszusatzversicherung im Sinne des § 108b des Einkommensteuergesetzes 1988 2,5 vH der Beiträge,
 - 3. bei der Krankenversicherung 1 v. H. des Versicherungsentgeltes,
-- 4. bei den anderen Versicherungen mit Ausnahme der im Abs. 2 bezeichneten Versicherungen 11 vH des Versicherungsentgeltes.
+- 4. bei den anderen Versicherungen mit Ausnahme der im Abs. 2 bezeichneten Versicherungen 11 vH des Versicherungsentgeltes,
+- 5. bei der Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes oder § 18i des Versicherungsaufsichtsgesetzes oder bei Leistung von Übertragungsbeträgen an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes
+  - – 2,5 vH des Deckungserfordernisses oder Übertragungsbetrages, wenn die Leistungszusage (§ 1 BPG) allen oder bestimmten Gruppen von bei diesen Unternehmen Beschäftigten gewährt wurde. Die Mitglieder von Vertretungsorganen juristischer Personen stellen allein jedenfalls keine bestimmte Gruppe von Beschäftigten dar.
+  - – 4 vH des Deckungserfordernisses oder Übertragungsbetrages, wenn die Leistungszusage (§ 1 BPG) nicht allen oder bestimmten Gruppen von Beschäftigten eines Unternehmens gewährt wurde.
 (1a) Bei Lebensversicherungen unterliegt das gezahlte Versicherungsentgelt nachträglich einer weiteren Steuer von 7 vH, wenn
 - 1. das Versicherungsverhältnis in welcher Weise immer in eine in Abs. 1 Z 1 lit. a bezeichnete Versicherung verändert wird;
 - 2. bei einem Versicherungsverhältnis, bei dem keine laufende, im wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
-  - a) im Fall einer Kapitalversicherung einschließlich einer fondsgebundenen Lebensversicherung oder einer Rentenversicherung vor Ablauf von zehn Jahren ab Vertragsabschluß ein Rückkauf erfolgt und die Versicherung dem Steuersatz des Abs. 1 Z 1 lit. b unterlegen hat;
-  - b) im Fall einer Rentenversicherung, bei der der Beginn der Rentenzahlungen vor Ablauf von zehn Jahren ab Vertragsabschluß vereinbart ist, diese mit einer Kapitalzahlung abgefunden wird.
+  - a) im Fall einer Kapitalversicherung einschließlich einer fondsgebundenen Lebensversicherung oder einer Rentenversicherung vor Ablauf von fünfzehn Jahren ab Vertragsabschluß ein Rückkauf erfolgt und die Versicherung dem Steuersatz des Abs. 1 Z 1 lit. b unterlegen hat;
+  - b) im Fall einer Rentenversicherung, bei der der Beginn der Rentenzahlungen vor Ablauf von fünfzehn Jahren ab Vertragsabschluß vereinbart ist, diese mit einer Kapitalzahlung abgefunden wird.
 Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehenden Versicherungsvertrages, der dem Steuersatz des Abs. 1 Z 1 lit. b unterliegt, auf insgesamt mehr als das Zweifache der ursprünglichen Versicherungssumme gegen eine nicht laufende, im wesentlichen gleichbleibende Prämienzahlung für die Frage der Versicherungssteuerpflicht gemäß Abs. 1 Z 1 lit. a als selbständiger Abschluß eines neuen Versicherungsvertrages. Wird das Zweifache der Versicherungssumme erst nach mehrmaligen Aufstockungen überschritten, so unterliegt das gezahlte Versicherungsentgelt für die vorangegangenen Aufstockungen nachträglich einer weiteren Versicherungssteuer von 7 vH.
 (2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 0,2 Promille der Versicherungssumme.
 (3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer), wenn das Versicherungsentgelt jährlich zu entrichten ist, bei
@@ -171,14 +174,8 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 § 10. (1) Die Versicherer und solche Personen, die gewerbsmäßig Versicherungen vermitteln oder ermächtigt sind, für den Versicherer Zahlungen entgegenzunehmen, unterliegen der Steueraufsicht.
 (2) Der Steueraufsicht unterliegen auch diejenigen Personen und Personenvereinigungen, die Versicherungsverträge im Sinne des § 2 Abs. 1 geschlossen haben.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR12056051","since":"1997-11-29"} -->
-
-**Gebührenpflicht der Versicherungsurkunden**
-§ 11. Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
-
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40115677","since":"2010-01-14","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40124259","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
@@ -210,6 +207,9 @@ Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
 - 16. § 5 Abs. 7 und § 6 Abs. 3 Z 2a, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 59/2001, sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die vor dem 1. Jänner 2002 fällig werden.
 - 17. § 3 Abs. 1 und § 6 Abs. 1 Z 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 22. September 2005 fällig werden.
 - 18. § 8 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2010 tritt mit 1. Juli 2010 in Kraft.
+- 19. § 3 Abs. 1 zweiter Satz und § 6 Abs. 1 Z 4 und 5, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind auf Beträge anzuwenden, die nach dem 31. Dezember 2010 für die Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes oder § 18i des Versicherungsaufsichtsgesetzes oder für die Übertragung von Leistungszusagen an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes entrichtet werden.
+- 20. § 6 Abs. 1 Z 1 lit. a und Abs. 1a Z 2 lit. a und b, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind erstmals auf nach dem 31. Dezember 2010 abgeschlossene Versicherungsverträge anzuwenden. Auf vor dem 1. Jänner 2011 abgeschlossene Versicherungsverträge sind § 6 Abs. 1 Z 1 lit. a und Abs. 1a Z 2 lit. a und b, jeweils in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, weiter anzuwenden.
+- 21. § 6 Abs. 3 Z 7 vorletzter Satz und § 8 Abs. 6 dritter Satz, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum 1) in Kraft.
 ______________________________________
 1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
