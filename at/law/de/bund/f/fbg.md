@@ -369,7 +369,7 @@ bei eingetragenen Personengesellschaften außerdem:
 § 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40119956","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40124516","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -378,6 +378,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (4) In die Teile der Urkundensammlung, die in Papierform geführt werden, ist in der Geschäftsstelle des Gerichts Einsicht zu gewähren. Auf Verlangen sind von nur in Papierform vorliegenden Schriftstücken Ablichtungen zu übermitteln. In diese Schriftstücke wird darüber hinaus auf Verlangen Einsicht in elektronischer Form gewährt, wenn sie Kapitalgesellschaften betreffen und nicht mehr als zehn Jahre vor dem Einlangen des Einsichtsverlangens eingereicht wurden. Die Einsicht in elektronischer Form ist dadurch zu gewähren, dass die gewünschte Urkunde in die Datenbank des Firmenbuchs aufgenommen und der Einsichtswerber hievon zum Zweck der Abfrage nach § 34 verständigt wird. Die Gebühren für die Aufnahme von Urkunden in die Datenbank des Firmenbuchs zum Zweck der Abfrage nach § 34 bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung ebenso wie die nähere Vorgehensweise bei der Aufnahme von Urkunden in die Datenbank durch Verordnung. Die Urkunden werden erst dann in die Datenbank des Firmenbuchs aufgenommen, wenn die Gebühr hiefür beigebracht wird. Die Verordnung kann bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden.
 (5) § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt am der Kundmachung folgenden Tag, § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt am 15. Dezember 2007 in Kraft.
 (6) § 3 Abs. 1 Z 14, die Überschrift vor § 39 und § 39 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft. § 3 Abs. 1 Z 14a tritt mit Ablauf des 31. Juli 2010 außer Kraft.
+(7) Die §§ 22 Abs. 1 und 24 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft; § 24 ist auf Pflichtverstöße anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160382","since":"1999-07-01"} -->
