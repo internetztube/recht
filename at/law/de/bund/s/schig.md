@@ -19,18 +19,19 @@ language_status: "official"
 § 2. Mit Ablauf des 31. Dezember 2004 wird die auf Grund der gesetzlichen Anordnung des § 1 in der Stammfassung errichtete Schieneninfrastrukturfinanzierungs-Gesellschaft mbH in sinngemäßer Anwendung des Bundesgesetzes über die Spaltung von Kapitalgesellschaften durch Abspaltung der den Aufgaben gemäß § 3 Abs. 1 Z 1 bis 5 zuzuordnenden Vermögensgegenständen und Schulden gespalten und eine Gesellschaft mit beschränkter Haftung mit einem Stammkapital von zwei Millionen Euro mit dem Sitz in Wien und mit der Firma „Schieneninfrastruktur-Dienstleistungsgesellschaft mbH“ gegründet (Abspaltung zur Neugründung), wobei der Spaltungsstichtag mit dem 31. Dezember 2004 festzulegen und die Spaltung spätestens am 30. September 2005 zur Eintragung in das Firmenbuch anzumelden ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40117137","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40125454","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Aufgaben**
 § 3. (1) Der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH obliegt insbesondere:
 - 1. der Abschluss von PPP-Verträgen mit Dritten über die Mitfinanzierung, Errichtung einschließlich der Verwertung von Schieneninfrastruktur (Public-Private-Partnership-Modell) sowie die Abwicklung von damit verbundenen Projekten, wobei im Falle, dass Zahlungsverpflichtungen durch die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH eingegangen werden, vorher das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Finanzen herzustellen ist;
-- 2. die Mitwirkung bei der Vorbereitung und Durchführung von Zuschussverträgen gemäß § 42 Bundesbahngesetz und der sechsjährigen Rahmenplanung gemäß § 43 Bundesbahngesetz, insbesondere bei der Zahlungsabwicklung, und Mitwirkung bei der Kontrolle im Bereich der Finanzierung der Schieneninfrastruktur sowie die Überwachung vertraglicher Verpflichtungen gemäß § 45 Bundesbahngesetz und § 4 des Bundesgesetzes zur Errichtung einer “Brenner Eisenbahn GmbH”;
+- 2. die Mitwirkung bei der Vorbereitung und Durchführung von Zuschussverträgen gemäß § 42 Bundesbahngesetz und der sechsjährigen Rahmenplanung gemäß § 43 Bundesbahngesetz, insbesondere bei der Zahlungsabwicklung, und Mitwirkung bei der Kontrolle im Bereich der Finanzierung der Schieneninfrastruktur sowie die Überwachung vertraglicher Verpflichtungen gemäß § 45 Bundesbahngesetz und § 4 des Bundesgesetzes zur Errichtung einer „Brenner Eisenbahn GmbH“;
 - 3. die Besorgung aller Geschäfte und Tätigkeiten, die der diskriminierungsfreien Entwicklung und Verbesserung des Eisenbahnwesens sowie neuer Eisenbahntechnologien auf dem Schienennetz dienen, sowie alle damit zusammenhängenden Geschäfte und Tätigkeiten, die das Ergebnis der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH verbessern helfen sowie die Mitwirkung bei der Koordinierung aller Forschungs- und Entwicklungsmaßnahmen für den Schienenbereich;
 - 4. Die Besorgung aller Geschäfte und Tätigkeiten einer akkreditierten Prüfstelle (benannten Stelle) auf dem Gebiete des Eisenbahnwesens;
 - 5. nach Übertragung durch ein Eisenbahninfrastrukturunternehmen die Aufgabe einer Zuweisungsstelle gemäß dem 6. Teil des Eisenbahngesetzes 1957;
 - 6. die Geschäftsführung der Sachverständigenkommission gemäß § 48 Abs. 4 Eisenbahngesetz 1957;
 - 7. die Wahrnehmung der Zuständigkeit gemäß § 130 des Eisenbahngesetzes 1957;
-- 8. die Wahrnehmung der Aufgaben zur Errichtung und Verwaltung von Registern, wie sie der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH gemäß dem Eisenbahngesetz 1957 oder in einer in Durchführung des Eisenbahngesetzes 1957 ergehenden Verordnung übertragen sind.
+- 8. die Wahrnehmung der Aufgaben zur Errichtung und Verwaltung von Registern, wie sie der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH gemäß dem Eisenbahngesetz 1957 oder in einer in Durchführung des Eisenbahngesetzes 1957 ergehenden Verordnung übertragen sind;
+- 9. nach Einholung der Zustimmung der Bundesministerin für Verkehr, Innovation und Technologie der Abschluss von Verträgen über die Bestellung gemeinwirtschaftlicher Leistungen gemäß § 48 des Bundesbahngesetzes, BGBl. Nr. 825/1992, in der jeweils geltenden Fassung und § 3 des Privatbahngesetzes 2004, BGBl. I Nr. 39, in der jeweils geltenden Fassung im Zusammenhang mit § 7 des Öffentlicher Personennah- und Regionalverkehrsgesetzes 1999, BGBl. I Nr. 204, in der jeweils geltenden Fassung und deren Abwicklung.
 (2) Die zur Erfüllung ihrer Aufgaben notwendigen Informationen sind von den betreffenden Gesellschaften zeitgerecht, projektsbezogen und vollständig an die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH zu übermitteln.
 
 ## § 4
@@ -40,12 +41,13 @@ language_status: "official"
 § 4. Die Verwaltung der Anteilsrechte an der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH namens des Bundes obliegt dem Bundesminister für Verkehr, Innovation und Technologie. Dieser ist berechtigt, der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH allgemeine Anweisungen über die Durchführung ihrer Aufgaben im Sinne dieses Bundesgesetzes zu erteilen und Auskünfte über ihre Tätigkeit zu verlangen. Der Gesellschaftsvertrag hat die Organe zur Durchführung solcher Anweisungen und zur Auskunftserteilung zu verpflichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40047927","since":"2005-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40125455","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Finanzierungs- und Abrechnungsbestimmungen**
 § 5. (1) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH finanziert vertraglich vereinbarte Zahlungen gemäß § 3 Abs. 1 Z 1.
 (2) Die Finanzierung und Abrechnung erfolgt vorhabensbezogen. Die gemäß § 3 Abs. 1 Z 1 betroffenen Vertragspartner der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH haben die Verwendung der erhaltenen Finanzmittel ordnungsgemäß nachzuweisen. Die Durchführung im Einzelfall ist vertraglich zu regeln.
 (3) Der Bundesminister für Finanzen wird ermächtigt im Namen des Bundes zur Finanzierung von Vorhaben gemäß § 3 Abs. 1 Z 1 für Anleihen, Darlehen, Kredite und sonstige Kreditoperationen der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH, einschließlich der damit verbundenen Finanzierungskosten, eine Haftung gemäß § 66 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986 zu übernehmen.
+(4) Der Bund, vertreten durch die Bundesministerin für Verkehr, Innovation und Technologie gemeinsam mit dem Bundesminister für Finanzen, hat dafür zu sorgen, dass der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH die zur Erfüllung ihrer Aufgaben gemäß § 3 Abs. 1 Z 9 und zur Aufrechterhaltung ihrer Liquidität und des Eigenkapitals erforderlichen Mittel im Zusammenhang mit der Erfüllung dieser Aufgaben zur Verfügung stehen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40047929","since":"2005-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
