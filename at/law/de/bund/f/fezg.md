@@ -19,63 +19,66 @@ language_status: "official"
 § 1. Dieses Gesetz regelt Zuschussleistungen zu den Fernsprechentgelten bestimmter Personen und Institutionen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40013754","since":"2001-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40125546","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Begriffsbestimmungen**
-§ 2. (1) “Fernsprechentgelte” im Sinne dieses Gesetzes sind jene Entgelte, die ein Konzessionär eines öffentlichen Sprachtelefondienstes mittels eines selbst betriebenen festen oder mobilen Telekommunikationsnetzes für den Zugang zum öffentlichen Sprachtelefondienst oder für die Erbringung einer Verbindungsleistung in Rechnung stellt. Für Zwecke der Umsatzsteuer gilt der Betrag, der auf die Zuschussleistung entfällt, nicht als Entgelt.
-(2) “Haushalts-Nettoeinkommen” im Sinne dieses Gesetzes ist die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Bei der Ermittlung des Haushalts-Nettoeinkommens sind Leistungen auf Grund des Familienlastenausgleichsgesetzes 1967, Kriegsopferrenten, Heeresversorgungsrenten, Opferfürsorgerenten, Verbrechensopferrenten sowie Unfallrenten nicht anzurechnen.
-(3) Übersteigt das gemäß Abs. 2 ermittelte “Haushalts-Nettoeinkommen” die für eine Zuschussleistung maßgebliche Beitragsgrenze, kann der Antragsteller als abzugsfähige Ausgaben geltend machen:
+§ 2. (1) „Fernsprechentgelte“ im Sinne dieses Gesetzes sind jene Entgelte, die ein Betreiber eines öffentlichen Kommunikationsdienstes für den Zugang zum öffentlichen Kommunikationsnetz oder für die Erbringung eines Kommunikationsdienstes in Rechnung stellt. Für Zwecke der Umsatzsteuer gilt der Betrag, der auf die Zuschussleistung entfällt, nicht als Entgelt.
+(2) „HaushaltsNettoeinkommen“ im Sinne dieses Gesetzes ist die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Bei der Ermittlung des HaushaltsNettoeinkommens sind Leistungen auf Grund des Familienlastenausgleichsgesetzes 1967, des Impfschadengesetzes, Kriegsopferrenten, Heeresversorgungsrenten, Opferfürsorgerenten, Verbrechensopferrenten sowie Unfallrenten und das Pflegegeld nicht anzurechnen.
+(3) Übersteigt das gemäß Abs. 2 ermittelte „Haushalts-Nettoeinkommen“ die für eine Zuschussleistung maßgebliche Beitragsgrenze, kann der Antragsteller als abzugsfähige Ausgaben geltend machen:
 - 1. den Hauptmietzins einschließlich der Betriebskosten im Sinne des Mietrechtsgesetzes, wobei eine gewährte Mietzinsbeihilfe anzurechnen ist;
 - 2. anerkannte außergewöhnliche Belastungen im Sinne der §§ 34 und 35 des Einkommensteuergesetzes 1988.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40013755","since":"2001-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40125547","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Anspruchsberechtigter Personenkreis**
 § 3. (1) Eine Zuschussleistung setzt voraus:
-- 1. Der Antragsteller darf nicht bereits für einen weiteren Fernsprechanschluss eine Zuschussleistung zum Fernsprechentgelt beziehen (Doppelbezugsverbot);
+- 1. Der Antragsteller darf nicht bereits für einen Zugang zum öffentlichen Kommunikationsnetz eine Zuschussleistung zum Fernsprechentgelt beziehen (Doppelbezugsverbot), insbesondere darf pro Haushalt nur eine Zuschussleistung nach diesem Bundesgesetz bezogen werden.
 - 2. der Antragsteller darf nicht von anderen Personen zur Erlangung der Zuschussleistung vorgeschoben sein;
-- 3. der Fernsprechanschluss darf nicht für geschäftliche Zwecke genutzt werden.
+- 3. der Zugang zum öffentlichen Kommunikationsnetz darf nicht für geschäftliche Zwecke genutzt werden;
+- 4. der Antragsteller muss volljährig sein.
 (2) Sofern die Voraussetzungen des Abs. 1 gegeben (Z 1) bzw. vom Antragsteller glaubhaft gemacht worden sind (Z 2 und 3), haben über Antrag folgende Personen Anspruch auf Zuschussleistungen zum Fernsprechentgelt:
-- 1. Bezieher von Leistungen nach pensionsrechtlichen Bestimmungen oder diesen Zuwendungen vergleichbare sonstige wiederkehrende Leistungen versorgungsrechtlicher Art;
+- 1. Bezieher von Leistungen nach pensionsrechtlichen Bestimmungen oder diesen Zuwendungen vergleichbare sonstige wiederkehrende Leistungen versorgungsrechtlicher Art der öffentlichen Hand;
 - 2. Bezieher von Leistungen nach dem Arbeitslosenversicherungsgesetz 1977;
 - 3. Bezieher von Beihilfen nach dem Arbeitsmarktförderungsgesetz;
 - 4. Bezieher von Beihilfen nach dem Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994;
-- 5. Bezieher von Beihilfen nach dem Studienförderungsgesetz 1983;
+- 5. Bezieher von Beihilfen nach dem Studienförderungsgesetz 1992;
 - 6. Bezieher von Leistungen und Unterstützungen aus der Sozialhilfe oder der freien Wohlfahrtspflege oder aus sonstigen öffentlichen Mitteln wegen sozialer Hilfsbedürftigkeit;
+- 7. Bezieher von Pflegegeld oder einer vergleichbaren Leistung;
+- 8. Gehörlose und schwer hörbehinderte Personen, sofern die technische Ausgestaltung des Zuganges zum öffentlichen Kommunikationsnetz eine Nutzung für sie ermöglicht;
 sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser Personen den für die Gewährung einer Ausgleichszulage für einen Ein- oder Mehrpersonenhaushalt festgesetzten Richtsatz um nicht mehr als 12% übersteigt.
-(3) Sofern die Voraussetzungen des Abs. 1 gegeben (Z 1) bzw. vom Antragsteller glaubhaft gemacht worden sind (Z 2 und 3), haben über Antrag folgende Personen und Institutionen Anspruch auf Zuschussleistungen zum Fernsprechentgelt:
-- 1. Bezieher von Pflegegeld oder einer vergleichbaren Leistung;
-- 2. Gehörlose und schwer hörbehinderte Personen, wenn ihr Fernsprechanschluss als Fax oder Schreibtelefon eingerichtet ist;
-- 3. Heime für gehörlose und schwer hörbehinderte Personen, sofern der jeweilige Fernsprechanschluss für diese Personen als Fax oder Schreibtelefon eingerichtet ist.
+(3) Sofern die Voraussetzungen des Abs. 1 gegeben sind, haben über Antrag Heime für gehörlose und schwer hörbehinderte Personen Anspruch auf Zuschussleistungen zum Fernsprechentgelt, sofern die Zugänglichkeit und die technische Ausgestaltung des Zugangs zum öffentlichen Kommunikationsnetz zur Nutzung durch die im Heim aufhältigen gehörlosen und/oder schwer hörbehinderten Personen gegeben ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40013756","since":"2001-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40125548","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verfahren**
-§ 4. (1) Anträge auf Zuschussleistungen zum Fernsprechentgelt sind unter Verwendung des hiefür aufgelegten Formulars bei der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) einzubringen. Darin hat der Antragsteller insbesondere den Konzessionär anzugeben, bei welchem er beabsichtigt, eine allenfalls zuerkannte Zuschussleistung einzulösen.
-(2) Das Vorliegen eines Zuschussgrundes im Sinne des § 3 Abs. 2 und 3 ist vom Antragsteller im Antrag nachzuweisen. Dies hat für die Fälle des § 3 Abs. 2 und Abs. 3 Z 1 durch den Nachweis des Bezuges einer der dort genannten Leistungen, in Fällen der Gehörlosigkeit oder schweren Hörbehinderung durch eine ärztliche Bescheinigung oder durch einen vergleichbaren Nachweis über den Verlust des Gehörvermögens zu erfolgen.
-(3) Der Antragsteller hat anlässlich des Antrages eine Bestätigung der örtlich zuständigen Meldebehörde über die in seinem Haushalt lebenden Personen einzuholen.
+§ 4. (1) Anträge auf Zuschussleistung zum Fernsprechentgelt sind unter Verwendung des hiefür aufgelegten Formulars bei der GIS Gebühren Info Service GmbH einzubringen. Darin hat der Antragsteller insbesondere den gemäß § 11 vertraglich verpflichteten Betreiber anzugeben, bei welchem er beabsichtigt, eine allenfalls zuerkannte Zuschussleistung einzulösen.
+(2) Das Vorliegen eines Zuschussgrundes im Sinne des § 3 Abs. 2 und 3 ist vom Antragsteller nachzuweisen. Dies hat für die Fälle des § 3 Abs. 2 durch den Nachweis des Bezuges einer der dort genannten Leistungen, in Fällen der Gehörlosigkeit oder schweren Hörbehinderung durch eine ärztliche Bescheinigung oder durch einen vergleichbaren Nachweis über den Verlust des Gehörvermögens zu erfolgen.
+(3) Der Antragsteller hat anlässlich des Antrages eine Bestätigung der örtlich zuständigen Meldebehörde über die in seinem Haushalt lebenden Personen einzuholen und dem Antrag beizulegen.
 (4) Die Einkommensverhältnisse des Antragstellers und aller mit ihm im gemeinsamen Haushalt lebenden Personen sind durch ein Zeugnis des örtlich zuständigen Finanzamtes nachzuweisen. Der Nachweis hat die Summe sämtlicher Einkünfte im Sinne des § 2 Abs. 2 und Abs. 3 zu umfassen.
+(5) Die GIS Gebühren Info Service GmbH ist berechtigt, den Antragsteller zur Vorlage sämtlicher für die Berechnung des HaushaltsNettoeinkommens erforderlichen Urkunden aufzufordern.
+(6) Die GIS Gebühren Info Service GmbH darf die ermittelten Daten ausschließlich zum Zweck der Vollziehung dieses Bundesgesetzes verwenden; sie hat dafür Sorge zu tragen, dass die Daten nur im zulässigen Umfang verwendet werden und hat Vorkehrungen gegen Missbrauch zu treffen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40013757","since":"2001-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40125549","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Befristung**
-§ 5. Die Zuerkennung einer Zuschussleistung ist mit höchstens drei Jahren zu befristen. Bei Festsetzen der Befristung ist insbesondere Bedacht auf die Art, die Dauer und den Überprüfungszeitraum der in § 3 genannten Anspruchsberechtigung zu nehmen.
+§ 5. Die Zuerkennung einer Zuschussleistung ist mit höchstens fünf Jahren zu befristen. Bei Festsetzen der Befristung ist insbesondere Bedacht auf die Art, die Dauer und den Überprüfungszeitraum der in § 3 genannten Anspruchsberechtigung zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40013758","since":"2001-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40125550","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Höhe der Zuschussleistung**
-§ 6. Die Höhe der dem einzelnen Anspruchsberechtigten monatlich zustehenden Zuschussleistung ist vom Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen. Dabei sind jedenfalls der voraussichtliche Kreis der Anspruchsberechtigten und die Entwicklung der Fernsprechentgelte, aber auch die vom Bund bisher erbrachten Leistungen, zu berücksichtigen.
+§ 6. (1) Die Höhe der dem einzelnen Anspruchsberechtigten monatlich zustehenden Zuschussleistung ist vom Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen. Dabei sind jedenfalls der voraussichtliche Kreis der Anspruchsberechtigten und die Entwicklung der Fernsprechentgelte, aber auch die vom Bund bisher erbrachten Leistungen, zu berücksichtigen.
+(2) In der Verordnung ist für die Tätigkeit der GIS Gebühren Info Service GmbH nach diesem Bundesgesetz eine angemessene Vergütung festzusetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40013759","since":"2001-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40125557","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Auskunfts-, Vorlage- und Meldepflicht**
-§ 7. (1) Die begünstigte Person oder Institution hat der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) jederzeit auf Verlangen Auskünfte zu den Umständen der Anspruchsberechtigung zu geben.
-(2) Der Wegfall auch nur einer der Voraussetzungen für die Zuschussleistung ist von der begünstigten Person oder Institution der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) unverzüglich zu melden.
+§ 7. (1) Die begünstigte Person oder Institution hat der GIS Gebühren Info Service GmbH jederzeit auf Verlangen Auskünfte zu den Umständen der Anspruchsberechtigung zu geben.
+(2) Der Wegfall auch nur einer der Voraussetzungen für die Zuschussleistung ist von der begünstigten Person oder Institution der GIS Gebühren Info Service GmbH unverzüglich zu melden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40013760","since":"2001-01-01"} -->
@@ -90,38 +93,38 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 - 6. missbräuchliche Weitergabe des Anschlusses an Dritte.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40013761","since":"2001-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40125551","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Zuständigkeit**
-§ 9. (1) Über einen Antrag auf Zuschussleistungen zu den Fernsprechentgelten hat die Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) mittels Bescheid zu entscheiden, in welchem hinsichtlich der Höhe der Zuschussleistung auf die Verordnung gemäß § 6 hinzuweisen ist.
-(2) Im Falle des Wegfalles auch nur einer der Voraussetzungen für eine Zuschussleistung zu den Fernsprechentgelten hat die Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) mittels Bescheid die Entziehung der Zuschussleistung rückwirkend mit jenem Zeitpunkt auszusprechen, an dem die Voraussetzung für die Zuschussleistung weggefallen ist.
-(3) Im Falle der Verletzung der Auskunfts-, Vorlage- bzw. Meldepflichten des § 7 hat die Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) mittels Bescheid die Zuschussleistung zu entziehen.
-(4) Zu Unrecht bezogene Zuschussleistungen (§ 7 Abs. 2, § 9 Abs. 2) sind von der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) mittels Bescheid zurückzufordern, wenn der Zuschussempfänger den Bezug durch bewusst unwahre Angaben, bewusste Verschweigung wesentlicher Tatsachen oder Verletzung der Meldepflicht (§ 7 Abs. 2) herbeigeführt hat oder wenn er erkennen musste, dass die Zuschussleistung nicht gebührt.
-(5) Ist die Rückzahlung auf Grund der wirtschaftlichen Verhältnisse des Ersatzpflichtigen oder nach der Lage des Falles nicht möglich oder unbillig, ist die Abstattung in Raten zu bewilligen oder kann die Forderung von der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) gestundet werden. Wenn die Verpflichtung zum Ersatz zu Unrecht bezogener Zuschussleistungen eine besondere Härte bedeuten würde oder wenn das Verfahren mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zur zu Unrecht bezogenen Leistung stehen würden, kann die Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) von der Hereinbringung absehen.
-(6) Zur Entscheidung über Berufungen gegen Bescheide der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
+§ 9. (1) Über einen Antrag auf Zuschussleistungen zu den Fernsprechentgelten hat die GIS Gebühren Info Service GmbH mittels Bescheid zu entscheiden, in welchem hinsichtlich der Höhe der Zuschussleistung auf die Verordnung gemäß § 6 hinzuweisen ist.
+(2) Im Falle des Wegfalles auch nur einer der Voraussetzungen für eine Zuschussleistung zu den Fernsprechentgelten hat die GIS Gebühren Info Service GmbH mittels Bescheid die Entziehung der Zuschussleistung rückwirkend mit jenem Zeitpunkt auszusprechen, an dem die Voraussetzung für die Zuschussleistung weggefallen ist.
+(3) Im Falle der Verletzung der Auskunfts-, Vorlage- bzw. Meldepflichten des § 7 hat die GIS Gebühren Info Service GmbH mittels Bescheid die Zuschussleistung zu entziehen.
+(4) Zu Unrecht bezogene Zuschussleistungen (§ 7 Abs. 2, § 9 Abs. 2) sind von der GIS Gebühren Info Service GmbH mittels Bescheid zurückzufordern, wenn der Zuschussempfänger den Bezug durch bewusst unwahre Angaben, bewusste Verschweigung wesentlicher Tatsachen oder Verletzung der Meldepflicht (§ 7 Abs. 2) herbeigeführt hat oder wenn er erkennen musste, dass die Zuschussleistung nicht gebührt.
+(5) Ist die Rückzahlung auf Grund der wirtschaftlichen Verhältnisse des Ersatzpflichtigen oder nach der Lage des Falles nicht möglich oder unbillig, ist die Abstattung in Raten zu bewilligen oder kann die Forderung von der GIS Gebühren Info Service GmbH gestundet werden. Wenn die Verpflichtung zum Ersatz zu Unrecht bezogener Zuschussleistungen eine besondere Härte bedeuten würde oder wenn das Verfahren mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zur zu Unrecht bezogenen Leistung stehen würden, kann die GIS Gebühren Info Service GmbH von der Hereinbringung absehen.
+(6) Zur Entscheidung über Berufungen gegen Bescheide der GIS Gebühren Info Service GmbH ist der Bundesminister für Verkehr, Innovation und Technologie zuständig.
 (7) Unbeschadet der Rechte der Generalversammlung gemäß dem Gesetz über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, unterliegt die Tätigkeit der Gesellschaft der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie. Die Geschäftsführer der Gesellschaft sind bei der Besorgung der ihnen nach diesem Bundesgesetz zukommenden Aufgaben an die Weisungen des Bundesministers für Verkehr, Innovation und Technologie gebunden. Dem Bundesminister für Verkehr, Innovation und Technologie sind von der Geschäftsführung alle zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu geben und die entsprechenden Unterlagen zu übermitteln.
 (8) In Verfahren gemäß Abs. 1 bis 4 sind das AVG und das VVG anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40026716","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 10","id":"NOR40125552","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Einlösen der Zuschussleistung**
-§ 10. (1) Durch die Zuerkennung der Zuschussleistung erwirbt der Anspruchsberechtigte bei Vorlage des Bescheides ausschließlich das Recht auf eine monatliche Gutschrift in der Höhe der in der Verordnung gemäß § 6 festgelegten Zuschussleistung auf das ihm vom Konzessionär in Rechnung gestellte Fernsprechentgelt. Die Zuschussleistung ist nach dem im Vertrag gemäß § 11 zu regelnden Verfahren dem Konzessionär auszubezahlen. Eine Auszahlung an den Anspruchsberechtigten ist nicht zulässig.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) für die von ihr ausgezahlten Zuschussleistungen einen Betrag von jährlich bis zu 54 504 625 Euro zu erstatten.
+§ 10. (1) Durch die Zuerkennung der Zuschussleistung erwirbt der Anspruchsberechtigte bei Vorlage des Bescheides ausschließlich das Recht auf eine monatliche Gutschrift in der Höhe der in der Verordnung gemäß § 6 festgelegten Zuschussleistung auf das ihm vom Betreiber in Rechnung gestellte Fernsprechentgelt. Die Zuschussleistung ist nach dem im Vertrag gemäß § 11 zu regelnden Verfahren dem Betreiber auszubezahlen. Eine Auszahlung an den Anspruchsberechtigten ist nicht zulässig.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat der GIS Gebühren Info Service GmbH für die von ihr ausgezahlten Zuschussleistungen einen Betrag von jährlich bis zu 54 504 625 Euro zu erstatten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40013763","since":"2001-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40125553","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-**Vertragliche Vereinbarung mit den Konzessionären**
-§ 11. Der Bundesminister für Verkehr, Innovation und Technologie hat mit interessierten Konzessionären vertraglich zu vereinbaren, dass diese gegen Vorlage von Bescheiden gemäß § 9 Abs. 1 Leistungen im Wert der durch die Verordnung gemäß § 6 festgesetzten Zuschussleistung an den im Bescheid genannten Anspruchsberechtigten erbringen. Weiters ist in einem derartigen Vertrag festzuhalten, dass den Konzessionären die entsprechenden Beträge periodisch durch die Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) refundiert werden. Gleichzeitig ist die dabei einzuhaltende Vorgangsweise festzulegen.
+**Vertragliche Vereinbarung mit den Betreibern**
+§ 11. Der Bundesminister für Verkehr, Innovation und Technologie hat mit interessierten Betreibern vertraglich zu vereinbaren, dass diese gegen Vorlage von Bescheiden gemäß § 9 Abs. 1 Leistungen im Wert der durch die Verordnung gemäß § 6 festgesetzten Zuschussleistung an den im Bescheid genannten Anspruchsberechtigten erbringen. Weiters ist in einem derartigen Vertrag festzuhalten, dass den Betreibern die entsprechenden Beträge periodisch durch die GIS Gebühren Info Service GmbH refundiert werden. Gleichzeitig ist die dabei einzuhaltende Vorgangsweise festzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40013764","since":"2001-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40125554","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Information**
-§ 12. (1) Der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) obliegt ferner die umfassende Information der Öffentlichkeit über die Möglichkeit der Zuerkennung von Zuschussleistungen zu den Fernsprechentgelten gemäß § 11.
-(2) Die Telekom-Control GmbH hat der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) die ihr gemäß § 18 des Telekommunikationsgesetzes, BGBl. I Nr. 100/1998, angezeigten Entgelte mitzuteilen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat die Vertragsabschlüsse mit den Konzessionären im “Amtsblatt zur Wiener Zeitung” zu veröffentlichen.
+§ 12. (1) Der GIS Gebühren Info Service GmbH obliegt ferner die umfassende Information der Öffentlichkeit über die Möglichkeit der Zuerkennung von Zuschussleistungen zu den Fernsprechentgelten gemäß § 11.
+(2) Die Rundfunk und Telekom Regulierungs-GmbH hat der GIS Gebühren Info Service GmbH die ihr gemäß § 18 des Telekommunikationsgesetzes, BGBl. I Nr. 100/1998, angezeigten Entgelte mitzuteilen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat die Vertragsabschlüsse mit den Betreibern im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40013765","since":"2001-01-01"} -->
