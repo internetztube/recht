@@ -140,7 +140,7 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
 (5) Umwandlungsstichtag ist der Tag, zu dem die Schlußbilanz aufgestellt ist, die der Umwandlung zugrunde gelegt wird. Zum Umwandlungsstichtag ist weiters eine Umwandlungsbilanz aufzustellen, in der die nach Abs. 1 oder 2 steuerlich maßgebenden Buchwerte oder Werte und das sich daraus ergebende Umwandlungskapital unter Berücksichtigung nachträglicher Veränderungen im Sinne des Abs. 4 darzustellen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40118916","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40124349","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Rechtsnachfolger**
 § 9. (1) Für die Rechtsnachfolger gilt Folgendes:
@@ -156,7 +156,31 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
 - 1. Entsteht durch die Umwandlung eine internationale Schachtelbeteiligung oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
 - 2. Geht durch die Umwandlung die Eigenschaft einer Beteiligung als internationale Schachtelbeteiligung unter, gilt, soweit für sie keine Option zugunsten der Steuerwirksamkeit erklärt worden ist, der höhere Teilwert zum Umwandlungsstichtag, abzüglich auf Grund einer Umgründung nach diesem Bundesgesetz von § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 ausgenommener Beträge, als Buchwert.
 (5) Forderungen und Verbindlichkeiten eines Anteilsinhabers der übertragenden Körperschaft aus Leistungsbeziehungen, die nicht unter Abs. 2 fallen, gelten spätestens mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch im Rahmen der betreffenden Einkunftsart nach § 19 des Einkommensteuergesetzes 1988 als vereinnahmt oder verausgabt.
-(6) Der Unterschiedsbetrag zwischen dem sich aus der der Umwandlung zugrundeliegenden Bilanz (Jahresabschluß oder Schlußbilanz) ergebenden Reinvermögen (vermindert um Gewinnausschüttungen im Sinne des § 8 Abs. 4) und dem eingezahlten und eingeforderten Nennkapital (vermindert um darin enthaltene Gewinnteile im Sinne des § 4 Abs. 12 Z 2 des Einkommensteuergesetzes 1988) und Einlagen im Sinne des § 4 Abs. 12 des Einkommensteuergesetzes 1988 gilt mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch als an die Rechtsnachfolger offen ausgeschüttet. Dabei gilt als Gewinnanteil im Sinne des § 4 Abs. 12 Z 2 des Einkommensteuergesetzes 1988 weiters ein auf Grund einer der Umwandlung vorangegangenen Einbringung nach Art. III oder Abspaltung nach Art. VI bei der übertragenden Körperschaft entstandener Buchverlust, soweit er bei dieser gegen Gewinnanteile im Sinne des § 4 Abs. 12 Z 2 des Einkommensteuergesetzes 1988 verrechnet worden ist. Der Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch gilt als Tag des Zufließens im Sinne des § 95 Abs. 4 Z 1 des Einkommensteuergesetzes 1988.
+(6) Mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch gilt ein Betrag im Sinne der Z 1 als an die Rechtsnachfolger offen ausgeschüttet.
+- 1. Der Betrag ist in folgender Weise zu ermitteln:
+Reinvermögen nach der der Umwandlung zugrunde liegenden nach den Grundsätzen ordnungsmäßiger Buchführung erstellten Schlussbilanz
+  - a) vermindert um
+    - – das eingezahlte und eingeforderte Nennkapital,
+    - – Kapitalrücklagen,
+    - – Rücklagen gemäß § 225 Abs. 5 des Unternehmensgesetzbuches, soweit sie durch Umwidmung von Kapitalrücklagen gebildet worden sind,
+    - – Partizipationskapital im Sinne des Bankwesengesetzes und des Versicherungsaufsichtsgesetzes,
+    - – Genussrechtskapital, mit dem das Recht auf Beteiligung am Gewinn und am Liquidationsgewinn der Gesellschaft verbunden ist (Substanzgenussrechtskapital),
+    - – offene Ausschüttungen nach dem Umwandlungsstichtag,
+    - – offene Ausschüttungen auf das Partizipations- und Substanzgenussrechtskapital nach dem Umwandlungsstichtag,
+    - – Beträge, die aus gewinnerhöhend aufgelösten Kapitalrücklagen oder Rücklagen gemäß § 225 Abs. 5 des Unternehmensgesetzbuches im Sinne des dritten Teilstrichs stammen, soweit sie nicht ausgeschüttet worden sind,
+    - – Buchgewinne, die aufgrund einer Vermögensübertragung im Rahmen einer Umgründung (Einbringung, Abspaltung) vor der Umwandlung entstanden sind, soweit sie nicht ausgeschüttet worden sind,
+    - – Buchgewinne, die aufgrund einer Vermögensübernahme im Rahmen einer Umgründung (Verschmelzung, Aufspaltung) vor der Umwandlung entstanden sind, vermindert um Gewinnteile im Sinne der lit. b, erster Teilstrich, soweit sie nicht ausgeschüttet worden sind,
+    - – Buchgewinne, die aufgrund einer Kapitalherabsetzung vor der Umwandlung entstanden sind, soweit sie nicht ausgeschüttet worden sind oder in die Kapitalrücklage eingestellt worden sind,
+    - – Buchgewinne, die aufgrund der Bewertung der Gegenleistung für eine Umgründung vor der Umwandlung entstanden sind, soweit sie nicht offen ausgeschüttet worden sind,
+  - b) erhöht um
+    - – Gewinnteile, die aufgrund einer der Umwandlung vorangegangenen Umgründung (Verschmelzung, Aufspaltung) im Eigenkapital enthalten sind, soweit sie nicht nach lit. a, zehnter Teilstrich berücksichtigt worden sind, auch wenn sie erst nach dem Umwandlungsstichtag buchmäßig zu erfassen sind,
+    - – Buchverluste, die aufgrund einer Vermögensübertragung im Rahmen einer Umgründung (Einbringung, Abspaltung) vor der Umwandlung entstanden sind,
+    - – Buchverluste, die aufgrund einer Vermögensübernahme im Rahmen einer Umgründung (Verschmelzung, Einbringung, Realteilung, Spaltung) vor der Umwandlung unter Ansatz der Werte gemäß § 202 Abs. 2 des Unternehmensgesetzbuches entstanden oder im Wege der Abschreibung als Umgründungsmehrwert bzw. Firmenwert wirksam geworden sind; dies gilt nicht für Buchverluste, für die nach § 18 Abs. 2 Z 1 Kapitalertragsteuerpflicht entstanden ist oder entsteht,
+    - – Beträge, die aufgrund einer Vermögensübernahme im Rahmen einer Umgründung (Verschmelzung, Einbringung, Realteilung, Spaltung) vor der Umwandlung unter Ansatz der Werte gemäß § 202 Abs. 1 des Unternehmensgesetzbuches bis zum Umwandlungsstichtag in Bezug auf den den unternehmensrechtlichen Buchwert des Vermögens übersteigenden Teil im Wege der Abschreibung als Aufwand wirksam geworden sind; dies gilt nicht für Buchverluste, für die nach § 18 Abs. 2 Z 1 Kapitalertragsteuerpflicht entstanden ist oder entsteht,
+    - – Gewinnanteile aus der Beteiligung an Personengesellschaften, die bis zum Umwandlungsstichtag entstanden, aber nach den §§ 122 bzw. 168 des Unternehmensgesetzbuches noch nicht erfasst worden sind,
+    - – Buchverluste, die auf Grund der Einziehung von Aktien vor der Umwandlung entstanden sind.
+Verminderungen und Erhöhungen auf Grund von Umgründungen vor der Umwandlung sind zu berücksichtigen, soweit sie nach dem 31. Dezember 2007, längstens jedoch zehn Jahre vor dem Umwandlungsstichtag bzw. nach dem Umwandlungsstichtag wirksam geworden sind.
+- 2. Der Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch gilt als Tag des Zufließens im Sinne des § 95 Abs. 3 Z 1 des Einkommensteuergesetzes 1988.
 (7) Beträge, die auf Grund einer Kapitalerhöhung aus Gesellschaftsmitteln für Anteilsrechte und Freianteile an der übertragenden Körperschaft anzusetzen sind, gelten mit dem Tag der Anmeldung des Umwandlungsbeschlusses zur Eintragung in das Firmenbuch als auf Grund einer Kapitalherabsetzung rückgezahlt, wenn die in § 32 Z 3 des Einkommensteuergesetzes 1988 genannte Frist von zehn Jahren am Umwandlungsstichtag noch nicht abgelaufen ist. Dieser Tag gilt als Tag des Zufließens im Sinne des § 95 Abs. 4 Z 1 des Einkommensteuergesetzes 1988.
 (8) Mindeststeuern der übertragenden Körperschaft im Sinne des § 24 Abs. 4 des Körperschaftsteuergesetzes 1988, die bis zum Umwandlungsstichtag entstanden und noch nicht verrechnet sind, sind den Rechtsnachfolgern ab dem dem Umwandlungsstichtag folgenden Wirtschaftsjahr in jenem Ausmaß zuzurechnen, das sich aus der Höhe der Beteiligung an der umgewandelten Körperschaft im Zeitpunkt der Eintragung des Umwandlungsbeschlusses in das Firmenbuch ergibt. Dabei sind die Anteile abfindungsberechtigter Anteilsinhaber den Rechtsnachfolgern quotenmäßig zuzurechnen. § 24 Abs. 4 des Körperschaftsteuergesetzes 1988 gilt für natürliche Personen als Rechtsnachfolger mit der Maßgabe, daß die Mindeststeuern im Ausmaß entstehender Einkommensteuerschulden nach Berücksichtigung der in § 46 Abs. 1 des Einkommensteuergesetzes 1988 genannten Beträge anzurechnen sind. § 46 Abs. 2 des Einkommensteuergesetzes 1988 ist nicht anzuwenden.
 (9) Entfällt durch die Umwandlung die Befreiung von nach dem Umwandlungsstichtag angefallenen Kapitalerträgen gemäß § 94 Z 2 oder § 94 Z 5 des Einkommensteuergesetzes 1988, gilt Folgendes:
@@ -690,7 +714,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40118922","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40124350","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -728,6 +752,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 14. § 5 Abs. 1 Z 5 und § 36 Abs. 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2007 sind erstmals auf Umgründungen anzuwenden, die nach dem 31. Dezember 2007 beschlossen werden.
 - 15. § 18 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2007 ist erstmals auf Zuwendungen nach dem 31. Dezember 2007 anzuwenden.
 - 16. § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2010 ist erstmals auf Umgründungen anzuwenden, die nach dem 30. Juni 2010 beschlossen werden.
+- 17. § 9 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist erstmals auf Umwandlungen anzuwenden, die nach dem 31. Dezember 2010 beschlossen werden.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12051018","since":"1991-12-31"} -->
