@@ -1078,7 +1078,7 @@ Die Eintragung zusätzlicher Berechtigungen auf bestehenden Dokumenten von Moped
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40108949","since":"2009-08-19","amended_by":"BGBl. I Nr. 93/2009"} -->
+<!-- {"label":"§ 43","id":"NOR40123653","since":"2010-12-31","amended_by":"BGBl. I Nr. 117/2010"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1101,6 +1101,7 @@ Die Eintragung zusätzlicher Berechtigungen auf bestehenden Dokumenten von Moped
 - 3. § 4 Abs. 2, § 4c Abs. 1, § 5, § 7 Abs. 7 und 8, § 8 Abs. 1, § 10 Abs. 1 und 2, § 11 Abs. 6, § 13 Abs. 3, § 14 Abs. 5 und 7, § 15 Abs. 1 erster und zweiter Satz und Abs. 3, §§ 16 bis 17 soweit sie nicht am 1. März 2006 in Kraft getreten sind, § 19 Abs. 3, § 20 Abs. 6, § 21 Abs. 4, § 22 Abs. 5, § 23, § 30 Abs. 1 und 3, § 32 Abs. 2, § 33 Abs. 3, § 36 Abs. 1, 4 und 5, § 38 Abs. 1, § 39 Abs. 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2005 mit 1. Oktober 2006. Ab 1. Jänner 2006 dürfen die Behörden und anderen künftig am Verfahren Beteiligten im Rahmen des Testbetriebes die nach diesem Bundesgesetz in der Fassung BGBl. I Nr. 152/2005 vorgesehenen Verfahrensabläufe erproben. Parallel dazu sind die Verfahren auf die bisherige Art und Weise durchzuführen. Verordnungen aufgrund des § 11 Abs. 7 und § 13 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2005 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden, dürfen jedoch frühestens mit 1. März 2006 in Kraft treten. Die in § 36 Abs. 1 Z 1 lit. d genannten Ermächtigungen dürfen bereits vor dem 1. Oktober 2006 ausgesprochen werden.
 (16) § 11 Abs. 4a und § 16a Z 2 treten hinsichtlich der Klasse D am 10. September 2008, hinsichtlich der Klasse C und der Unterklasse C1 am 10. September 2009 in Kraft. § 20 Abs. 3 tritt drei Jahre nach Kundmachung dieses Bundesgesetzes in der Fassung BGBl. I Nr. 31/2008 in Kraft.
 (17) § 1 Abs. 6, § 4 Abs. 8, § 4c Abs. 2, § 24 Abs. 1, 3, 3a und 6, § 26 Abs. 2, § 30b Abs. 3, § 31, § 37a und § 41 Abs. 9 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2009 treten mit 1. September 2009 in Kraft.
+(18) § 1 Abs. 3, § 7 Abs. 3, § 14 Abs. 1, § 26 Abs. 1, 2a und 3 und § 32b jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2010 treten mit 1. Jänner 2011 in Kraft. § 30a Abs. 2 und 4 und § 41 Abs. 10 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2010 treten mit 1. März 2011 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40063422","since":"2005-04-02","amended_by":"BGBl. I Nr. 15/2005"} -->
