@@ -981,6 +981,11 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 (10) Berechtigte Empfänger im Sinne des § 32 Abs. 1 Z 1 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung gelten als registrierte Empfänger im Sinne des § 32 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009.
 (11) Bewilligungen als Beauftragte nach § 33 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung gelten bis zum Ablauf des 30. April 2010. Während dieses Zeitraums bleiben die den Beauftragten betreffenden gesetzlichen Verpflichtungen nach § 33 Abs. 1 und 4, § 47 Abs. 1 und § 56 Abs. 1 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung weiterhin aufrecht.
 
+## § 64m
+<!-- {"label":"§ 64m","id":"NOR40124375","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+§ 64m. § 3 Abs. 1 Z 1 lit. e, Z 2 lit. e, Z 3 lit. c, Z 4 lit. d, Z 7 lit. e, § 3 Abs. 2, § 7 Abs. 1, § 7a Abs. 3 und § 8 Abs. 1, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
 
