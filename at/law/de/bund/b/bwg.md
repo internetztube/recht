@@ -2768,7 +2768,7 @@ verlangen.
 - 17. die beabsichtigte Kombination eines Basisindikatoransatzes mit einem Standardansatz gemäß § 22m Abs. 2 samt der Angabe von Gründen für die kombinierte Verwendung der beiden Ansätze und dem Zeitplan, gemäß dem das Kreditinstitut oder die Kreditinstitutsgruppe das Mindesteigenmittelerfordernis aus dem operationellen Risiko gemäß § 22 Abs. 1 Z 4 zur Gänze nach dem Standardansatz berechnet;
 - 17a. die beabsichtigte Verwendung eines Standardansatzes gemäß § 22k;
 - 18. die beabsichtigte Kombination des fortgeschrittenen Messansatzes mit einem anderen Ansatz gemäß § 22m Abs. 1 samt der Angabe von Gründen für die kombinierte Verwendung der beiden Ansätze und dem Zeitplan, gemäß dem das Kreditinstitut oder die Kreditinstitutsgruppe das Mindesteigenmittelerfordernis aus dem operationellen Risiko gemäß § 22 Abs. 1 Z 4 für alle Geschäfte mit Ausnahme eines unwesentlichen Teils der Geschäftstätigkeit nach dem fortgeschrittenen Messansatz berechnet;
-- 19. die Anzeigen gemäß § 27 Abs. 9a unter Beifügung der maßgeblichen Unterlagen.
+- 19. die Anzeigen gemäß § 27 Abs. 19 unter Beifügung der maßgeblichen Unterlagen.
 (2) Repräsentanzen haben der FMA anzuzeigen:
 - 1. Den geplanten Zeitpunkt der Eröffnung,
 - 2. die tatsächlich erfolgte Eröffnung,
@@ -2786,8 +2786,8 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 - 2. die Verfahren zur Ermittlung des Marktpreises;
 - 3. das Modell beziehungsweise die Modelle zur Bewertung von Optionen und zur Bestimmung der Sensitivitäten (Delta-, Gamma- und Vegafaktor) für die Ermittlung des allgemeinen und spezifischen Positionsrisikos gemäß § 22o Abs. 2 Z 1 bis 4 und der sonstigen mit Optionen verbundenen Risiken gemäß § 22o Abs. 2 Z 7; insbesondere ist auch die Vorgehensweise bei der Festlegung der Volatilitäten und sonstigen Parametern anzuzeigen;
 (5) Die Kreditinstitute haben der FMA unverzüglich schriftlich jeden Fall, in dem eine Gegenpartei bei Pensionsgeschäften, umgekehrten Pensionsgeschäften, Wertpapierverleih- oder Wertpapierleihgeschäften des Handelsbuches ihren Verpflichtungen nicht nachgekommen ist, anzuzeigen; die FMA hat diese Anzeigen automationsunterstützt zu verarbeiten, wobei zumindest die Merkmale meldendes Kreditinstitut, Art des Geschäfts, Gegenpartei, Meldedatum und Meldegrund zu erfassen sind; die FMA kann auf Anfrage der Europäischen Kommission in anonymisierter Form hierüber Bericht erstatten.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 141/2006)
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 107/2010)
+(Anm.: Abs. 6 aufgehoben durch Art. 2 Z 156, BGBl. I Nr. 141/2006)
+(Anm.: Abs. 7 aufgehoben durch Art. 3 Z 17, BGBl. I Nr. 107/2010)
 
 ## § 73a
 <!-- {"label":"§ 73a","id":"NOR40115473","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
@@ -3750,7 +3750,22 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 <!-- {"label":"§ 103n","id":"NOR40120648","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
 
 § 103n. Nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 72/2010 gelten folgende Übergangsbestimmungen:
-- 1. bis 6. (Anm.: Treten mit 31.12.2010 in Kraft)
+- 1. (zu § 22d Abs. 10 und 11):
+§ 22d Abs. 10 und 11 ist auf Verbriefungen anzuwenden, die nach Ablauf des 30. Dezember 2010 emittiert werden. Nach Ablauf des 31. Dezember 2014 gilt § 22d Abs. 10 und 11 auch für Verbriefungen, die vor dem 31. Dezember 2010 bestanden und bei denen nach Ablauf des 31. Dezember 2014 neue zugrunde liegende Forderungen hinzukommen oder bestehende zugrunde liegende Forderungen ersetzt werden.
+- 2. (zu § 22f Abs. 3 bis 9):
+§ 22f Abs. 3 bis 9 ist auf Verbriefungen anzuwenden, die nach Ablauf des 30. Dezember 2010 emittiert werden. Nach Ablauf des 31. Dezember 2014 gilt § 22f Abs. 3 bis 9 für Verbriefungen, die vor dem 31. Dezember 2010 bestanden und bei denen nach Ablauf des 31. Dezember 2014 neue zugrunde liegende Forderungen hinzukommen oder bestehende zugrunde liegende Forderungen ersetzt werden.
+- 3. (zu § 23 Abs. 14 Z 3a):
+Für hybrides Kapital, das am 31. Dezember 2010 auf konsolidierter Ebene gemäß § 24 Abs. 2 Z 1 oder § 103d in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 angerechnet wird, aber die Bedingungen gemäß § 23 Abs. 4a nicht erfüllt, gelten folgende Anrechnungsbegrenzungen innerhalb der Anrechnungsbegrenzungen für hybrides Kapital gemäß § 23 Abs. 1 Z 3a:
+  - a) 31. Dezember 2010 bis 31. Dezember 2020: 50 vH des Kernkapitals,
+  - b) 1. Jänner 2021 bis 31. Dezember 2030: 20 vH des Kernkapitals,
+  - c) 1. Jänner 2031 bis 31. Dezember 2040: 10 vH des Kernkapitals.
+Wird diese Übergangsbestimmung in Anspruch genommen, hat das Kreditinstitut angemessene Strategien und Verfahren zu entwickeln, damit die betroffenen Kapitalbestandteile § 23 Abs. 4a möglichst rasch entsprechen. § 24 Abs. 2 Z 5 lit. g und h in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 finden bis 31. Dezember 2040 weiterhin Anwendung, wobei ersatzweise beschafftes Kapital zumindest die Anforderungen gemäß § 23 Abs. 4a zu erfüllen hat.
+- 4. (zu § 27 Abs. 6):
+Für die Zwecke von § 27 Abs. 6 kann für Veranlagungen an Institute gemäß § 27 Abs. 3 Z 2 lit. b und Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009, die bereits vor dem 31. Dezember 2010 vertraglich eingeräumt wurden und bestanden, weiterhin die in § 27 Abs. 3 Z 2 lit. b und Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 vorgesehene Gewichtung bis zum Ende der vertraglich vereinbarten Laufzeit, längstens jedoch bis zum Ablauf des 31. Dezember 2012, angewendet werden.
+- 5. (zu § 27 Abs. 10 Z 2):
+Nach Inkrafttreten des § 27 Abs. 10 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2010 haben die Kreditinstitute für Veranlagungen, die bis zum 30. Juni 2010 vertraglich eingeräumt wurden, unverzüglich alle organisatorischen und technischen Vorkehrungen einzuleiten, um dieser Bestimmung spätestens ab 31. Dezember 2011 entsprechen zu können.
+- 6. (zu § 69b Z 9):
+§ 69b Z 9 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2010 beginnen.
 - 7. (zu § 79 Abs. 4b Z 3):
 Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b Z 3 für das FMA-Geschäftsjahr 2011 unter Berücksichtigung von § 3 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2010 bis zum 30. November 2010 zu übermitteln.
 
