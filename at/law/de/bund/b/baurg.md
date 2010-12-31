@@ -167,3 +167,13 @@ Mit dem Vollzuge dieses Gesetzes sind Mein Minister für öffentliche Arbeiten u
 (6) Soweit sich der Grundeigentümer und der Bauberechtigte über die Erhöhung des Bauzinses nicht einigen, hat hierüber auf Antrag das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel das Grundstück gelegen ist, zu entscheiden. Hiefür gelten die allgemeinen Bestimmungen über das Verfahren außer Streitsachen mit den in § 37 Abs. 3 Z 6, 8 bis 10, 12, 13 und 15 bis 21 MRG genannten Besonderheiten.
 (7) Der Anspruch auf Erhöhung des Bauzinses erlischt, wenn er nicht binnen einem Jahr nach dem Inkrafttreten dieses Bundesgesetzes durch Vertrag oder Vergleich anerkannt oder gerichtlich geltend gemacht wird.
 (8) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 39
+<!-- {"label":"Art. 39","id":"NOR40125019","since":"2010-12-31"} -->
+
+**Artikel 39**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 111/2010, zu § 13, BGBl. Nr. 86/1912)**
+(Anm.: Abs. 1 bis 4a betreffen andere Rechtsvorschriften)
+(5) Art. 16 (Baurechtsgesetz), Art. 27 Z 1 (§ 85 NO) und Art. 37 (WEG 2002) in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn das zuzustellende Schriftstück nach dem 30. April 2011 abgefertigt wird.
+(Anm.: Abs. 6 bis 13 betreffen andere Rechtsvorschriften)
