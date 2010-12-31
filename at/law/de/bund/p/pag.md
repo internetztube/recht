@@ -417,7 +417,7 @@ Erneuerungsgebühren
 § 39. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40113655","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 40","id":"NOR40125543","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 40. (1) Dieses Bundesgesetz tritt mit Beginn des siebenten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2004 folgenden Monats in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -428,6 +428,9 @@ Erneuerungsgebühren
 (7) Der neue § 23 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 tritt am 1. Juli 2010 in Kraft.
 (8) §§ 8 und 36 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit dem Inkrafttreten des Übereinkommens über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente in Kraft.
 (9) §§ 14 und 41 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten am 1. Jänner 2011 in Kraft. Solange keine Verordnung des Präsidenten aufgrund des § 14 in der genannten Fassung in Kraft tritt, ist § 14 in der bisher geltenden Fassung anzuwenden.
+(10) §§ 17, 18 Abs. 1, § 20 Z 1, § 21 Abs. 1, § 22 Abs. 1 Z 2, § 24 Abs. 1, §§ 25, 28 Abs. 1 und § 36a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten am 1. Jänner 2011 in Kraft.
+(11) § 13 Abs. 1 und 9 in der Fassung des Budgetbegleitgesetzes 2011 tritt am 1. April 2011 in Kraft.
+(12) § 3 Abs. 1, § 15 Abs. 1, § 24 Abs. 1a und 1b sowie § 31 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011 treten am 1. Jänner 2012 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40059748","since":"2005-07-01"} -->

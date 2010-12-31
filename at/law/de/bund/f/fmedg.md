@@ -240,6 +240,17 @@ begeht eine Verwaltungsübertretung.
 (7) In vor dem Inkrafttreten dieses Bundesgesetzes anhängig gemachten Verfahren sind die bisher geltenden Vorschriften weiter anzuwenden.
 (8) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerin für Justiz und die Bundesministerin für Gesundheit und Frauen betraut.
 
+## Art. 39
+<!-- {"label":"Art. 39","id":"NOR40124519","since":"2010-12-31"} -->
+
+**Artikel 39**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 111/2010, zu den §§ 7 und 8, BGBl. Nr. 275/1992)**
+(1) Art. 16, 20, 26, 27, 37 und 38 (Baurechtsgesetz, FMedG, JN, NO, WEG 2002, ZPO) treten, soweit im Folgenden nichts anderes angeordnet ist, mit 1. Mai 2011 in Kraft.
+(Anm.: Abs. 2 bis 5 betreffen andere Rechtsvorschriften)
+(6) Art. 20 (FMedG) in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn die Beratung oder die Zustimmung nach dem 30. April 2011 erteilt wird.
+(Anm.: Abs. 7 bis 10 betreffen andere Rechtsvorschriften)
+
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40112859","since":"2009-12-31"} -->
 
