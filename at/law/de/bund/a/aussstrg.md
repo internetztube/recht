@@ -1803,6 +1803,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 **Inkrafttreten des Bundesgesetzes BGBl. I Nr. 58/2010**
 § 207g. Die §§ 25 Abs. 1 und 154 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 
+## § 207h
+<!-- {"label":"§ 207h","id":"NOR40124993","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 111/2010**
+§ 207h. Die §§ 10 und 46 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Juli 2011 in Kraft. Die §§ 23 und 47 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Mai 2011 in Kraft. § 10 in der Fassung des genannten Bundesgesetzes ist auf Schriftsätze anzuwenden, die nach dem 30. Juni 2011 bei Gericht einlangen. § 46 in der Fassung des Budgetbegleitgesetzes 2011 ist anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 30. Juni 2011 liegt. § 47 in der Fassung des Budgetbegleitgesetzes 2011 ist anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 30. April 2011 liegt.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
