@@ -4789,7 +4789,7 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (2) § 26 Abs. 1a in der Fassung der Z 3 tritt rückwirkend mit Ablauf des 31. März 2003 außer Kraft.
 
 ## § 287
-<!-- {"label":"§ 287","id":"NOR40120852","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 287","id":"NOR40125286","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Schlussbestimmungen zu Art.75 Teil 2 des Budgetbegleitgesetzes 2003, BGBl.I Nr.71**
 §287. (1) Es treten in Kraft:
@@ -4914,7 +4914,7 @@ monatliche Gesamtbeitragsgrundlagen ersetzt wird und der Divisor 560 durch die u
 | - im Jänner oder Februar oder März 2014 | der 719. Lebensmonat, |
 | - im April oder Mai oder Juni 2014 | der 720. Lebensmonat. |
 (11) In Fällen des Abs.10, in denen eine vorzeitige Alterspension nach §122 Abs.2 weggefallen ist, ist die Leistung - mit Ausnahme eines besonderen Steigerungsbetrages (§132) - mit dem Monatsersten nach dem Erreichen des Regelpensionsalters von Amts wegen neu festzustellen; dabei ist die Leistung für jeden Monat, in dem die vorzeitige Alterspension weggefallen ist, um 0,55% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes. Bei der Ermittlung der Witwen(Witwer)pension nach §136 Abs.1 Z5 ist der erste Satz so anzuwenden, dass die Leistung von Amts wegen zum Zeitpunkt des Todes neu festzustellen ist.
-(12) Auf männliche Versicherte, die vor dem 1.Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1.Jänner 1959 geboren sind, sind die am 31.Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer - mit Ausnahme der §§46 Abs.1, 113, 114, 130 und 134 - so anzuwenden, dass abweichend von §122 Abs.1
+(12) Auf männliche Versicherte, die vor dem 1.Jänner 1954 geboren sind, und auf weibliche Versicherte, die vor dem 1.Jänner 1959 geboren sind, sind die am 31.Dezember 2003 geltenden Bestimmungen über die vorzeitige Alterspension bei langer Versicherungsdauer - mit Ausnahme der §§46 Abs.1, 113, 114, 130 und 134 (die in der jeweils geltenden Fassung anzuwenden sind) - so anzuwenden, dass abweichend von §122 Abs.1
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei gilt §110 Z1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung den Ersatzzeiten vorgehen; weiters sind als Beitragsmonate zu berücksichtigen:
@@ -4923,8 +4923,7 @@ dabei gilt §110 Z1 mit der Maßgabe, dass Zeiten der freiwilligen Versicherung 
   - - bis zu 30 Ersatzmonate für Zeiten eines Präsenz- oder Zivildienstes (§107 Abs.1 Z3 dieses Bundesgesetzes oder §227 Abs.1 Z7 und 8 ASVG oder §116 Abs.1 Z3 GSVG),
   - - Ersatzmonate wegen eines Krankengeldbezuges (§227 Abs.1 Z6 ASVG),
   - - Ersatzmonate nach §116 Abs.1 Z1 GSVG und nach §107 Abs.1 Z1 dieses Bundesgesetzes.
-§130 Abs.2 in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 ist – abweichend von Abs.14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch
-1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs.14 zweiter und dritter Satz sind anzuwenden. §130 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§122 Abs.1 Z4) – bis zum Ablauf des 31.Dezember 2013 erfüllt sind. Ab 1.Jänner 2014 ist §130 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs.11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+§130 Abs.2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist – abweichend von Abs.14 erster Satz – so anzuwenden, dass das Ausmaß von 1,78 Steigerungspunkten bis zum Ablauf des Jahres 2007 durch zwei Steigerungspunkte, im Jahr 2008 durch 1,95 Steigerungspunkte, im Jahr 2009 durch 1,90 Steigerungspunkte und im Jahr 2010 durch 1,85 Steigerungspunkte ersetzt wird; Abs.14 zweiter und dritter Satz sind anzuwenden. §130 Abs.4 ist nicht anzuwenden, wenn die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§122 Abs.1 Z4) – bis zum Ablauf des 31.Dezember 2013 erfüllt sind. Ab 1.Jänner 2014 ist §130 Abs.4 so anzuwenden, dass an die Stelle des Regelpensionsalters das jeweils geltende Anfallsalter für die vorzeitige Alterspension bei langer Versicherungsdauer tritt; Abs.11 ist entsprechend anzuwenden. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 (13) Personen, die die Anspruchsvoraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer nach Abs.12 – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§122 Abs.1 Z4) – in einem der in Abs.12 viertletzter Satz genannten Kalenderjahre erfüllen, bleiben die für das jeweilige Kalenderjahr angeführten Steigerungspunkte gewahrt.
 (13a) Abs.12 ist auch auf männliche Versicherte, die nach dem 31.Dezember 1953 und vor dem 1.Jänner 1959 und auf weibliche Versicherte, die nach dem 31.Dezember 1958 und vor dem 1.Jänner 1964 geboren sind, anzuwenden, wenn die persönliche Arbeitsleistung des (der) Versicherten zur Aufrechterhaltung des Betriebes notwendig war und der (die) Versicherte mindestens 120 Beitragsmonate innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§104 Abs.2) auf Grund von Tätigkeiten, die unter körperlich oder psychisch besonders belastenden Bedingungen erbracht wurden (§607 Abs.14 ASVG), erworben hat. Abweichend von Abs.12 vorletzter Satz ist §130 Abs.4 in der Fassung des Bundesgesetzes BGBl.I Nr.71/2003 so anzuwenden, dass an die Stelle von 4,2% der Wert von 1,8% und an die Stelle von 0,35% der Wert von 0,15% tritt.
 (13b) Personen, die die Anspruchsvoraussetzungen für eine vorzeitige Alterspension nach Abs.13a – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit am Stichtag (§122 Abs.1 Z4) – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
@@ -5376,6 +5375,41 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 102/2010**
 § 328. (1) § 33 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2010 tritt mit 1. Juli 2011 in Kraft.
 (2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzustellen, ab wann die technischen Mittel für den Einbehalt bzw. die Einhebung von Beiträgen für ausländische Renten (§ 26a) zur Verfügung stehen. Zielsetzung dabei ist, dass Krankenversicherungsbeiträge im Sinne des § 26a ehestmöglich, tunlichst jedoch erstmals für ausländische Renten, die ab Juli 2011 ausgezahlt werden, einzubehalten bzw. einzuheben sind.
+
+## § 329
+<!-- {"label":"§ 329","id":"NOR40125289","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Schlussbestimmungen zu Art. 117 Teil 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (37. Novelle)**
+§ 329. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2011 die §§ 4a Abs. 1 Z 1, 23a, 24 Abs. 2, 27a Abs. 1, 46 Abs. 1, 69 Abs. 1, 3, 3a und 4, 96a Abs. 7, 100 Abs. 3, 103 Abs. 1 Z 2 und Abs. 2, 107 Abs. 1 und 9, 120 Abs. 1, 122 samt Überschrift, 123 Abs. 1 Z 1 bis 4, 124 Abs. 1a bis 2, 140 Abs. 1 und 7, 150 Abs. 1 und 3, 150a Abs. 1, 152 Abs. 1 Z 1a und Abs. 4, 155, 156 Abs. 1, 158 Abs. 1, 161 Abs. 5 und 295 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010;
+- 2. mit 1. Februar 2011 § 287 Abs. 12 in der Fassung des Art. 117 Teil 1 Z 35 des Bundesgesetzes BGBl. I Nr. 111/2010;
+- 3. mit 1. Jänner 2012 § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2010 § 150 Abs. 2;
+- 2. mit Ablauf des 31. Dezember 2015 § 124 Abs. 1a und 1b.
+(3) § 24e Z 2 ist für die Kalenderjahre 2011 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 75 der Prozentsatz von 72 tritt.
+(4) § 26 Abs. 2 ist für die Kalenderjahre 2011 bis 2014 so anzuwenden, dass an die Stelle des Prozentsatzes von 397 (403) folgende Prozentsätze treten:
+- 1. im Jahr 2011 der Prozentsatz von 374,
+- 2. im Jahr 2012 der Prozentsatz von 370,
+- 3. im Jahr 2013 der Prozentsatz von 365 und
+- 4. im Jahr 2014 der Prozentsatz von 360.
+(5) Die §§ 27a Abs. 1 und 107 Abs. 9 in der am 31. Dezember 2010 geltenden Fassung sind weiterhin anzuwenden, wenn der Antrag auf Beitragsentrichtung vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 111/2010 gestellt wird.
+(6) Abweichend von § 46 Abs. 1 erster Satz sind im Kalenderjahr 2011 nur jene Pensionen, die den Betrag von 2 310 € monatlich nicht übersteigen, zu erhöhen. Beträgt die Pension monatlich
+- 1. nicht mehr als 2 000 €, so ist sie mit dem Anpassungsfaktor zu vervielfachen;
+- 2. mehr als 2 000 € bis zu 2 310 €, so ist sie um einen Prozentsatz zu erhöhen, der zwischen den genannten Werten von 1,2% auf 0,0% linear absinkt.
+(6a) Abweichend von § 140 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen
+- 1. im Jahr 2011 ein Betrag von 19 %,
+- 2. im Jahr 2012 ein Betrag von 18 %,
+- 3. im Jahr 2013 ein Betrag von 16 %
+des jeweiligen Richtsatzes.
+(7) Auf Personen, die die Voraussetzungen für den Anspruch auf eine vorzeitige Alterspension nach § 287 Abs. 12 bis zum Ablauf des 31. Dezember 2010 erfüllt haben, ist die zitierte Bestimmung in der am 31. Dezember 2010 geltenden Fassung weiterhin anzuwenden.
+
+## § 330
+<!-- {"label":"§ 330","id":"NOR40125290","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Schlussbestimmungen zu Art. 117 Teil 2 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (37. Novelle)**
+§ 330. (1) Die §§ 4 Z 2, 22 Abs. 2, 25 Abs. 4, 31 Abs. 3 und 55 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit 1. Jänner 2011 in Kraft.
+(2) § 31 Abs. 2 tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
