@@ -2693,6 +2693,13 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 227. (1) § 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2010 tritt mit 1. Juli 2011 in Kraft.
 (2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzustellen, ab wann die technischen Mittel für den Einbehalt bzw. die Einhebung von Beiträgen für ausländische Renten (§ 22b) zur Verfügung stehen. Zielsetzung dabei ist, dass Krankenversicherungsbeiträge im Sinne des § 22b ehestmöglich, tunlichst jedoch erstmals für ausländische Renten, die ab Juli 2011 ausgezahlt werden, einzubehalten bzw. einzuheben sind.
 
+## § 228
+<!-- {"label":"§ 228","id":"NOR40125168","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Schlussbestimmungen zu Art. 119 des Bundesgesetzes BGBl. I Nr. 111/2010 (37. Novelle)**
+§ 228. (1) Die §§ 7 Abs. 2 Z 2 und Abs. 3, 19 Abs. 4, 22a Abs. 1 und 3, 26c, 55 Abs. 3, 65a Abs. 5, 70a Abs. 3 und 133 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit 1. Jänner 2011 in Kraft.
+(2) Für Entsendungen ab 1. Jänner 2011 bis 30. Juni 2011 ist § 133 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2009 anzuwenden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
