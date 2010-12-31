@@ -1041,6 +1041,19 @@ fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, So
 - 11. Der Art. XIX (§§ 21 und 41 GebAG 1975) ist anzuwenden, wenn das Datum des Beschlusses nach dem 31. Dezember 1997 liegt.
 (Anm.: Z 12 bis 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
 
+## Art. 39
+<!-- {"label":"Art. 39","id":"NOR40124524","since":"2010-12-31"} -->
+
+**Artikel 39**
+**Inkrafttreten, Schluss- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 111/2010, zu den §§ 20 und 39, BGBl. Nr. 136/1975)**
+(Anm.: Abs. 1 betrifft andere Rechtsvorschrift)
+(2) Art. 21 Z 2 bis 4 (§§ 20, 39 und 64 GebAG) und Art. 38 Z 2 lit. b und c (§ 54 Abs. 1a vorletzter und letzter Satz ZPO) treten mit 1. Jänner 2011 in Kraft.
+(3) Art. 21 Z 1 (§ 1 GebAG) tritt mit 1. Juli 2011 in Kraft.
+(Anm.: Abs. 4 bis 6 betreffen andere Rechtsvorschriften)
+(7) Art. 21 Z 2 und 3 (§§ 20 und 39 GebAG) in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn Gebührenansprüche nach dem 31. Dezember 2010 geltend gemacht werden.
+(Anm.: Abs. 8 bis 13 betreffen andere Rechtsvorschriften)
+
 ## Art. 41
 <!-- {"label":"Art. 41","id":"NOR12160257","since":"1989-08-01"} -->
 

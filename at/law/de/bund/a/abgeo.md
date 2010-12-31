@@ -84,11 +84,12 @@ language_status: "official"
 (6) Die von Lottokollektanten für Rechnung des Bundes eingehobenen Gelder können zugunsten von Ansprüchen, die wider den Lottokollektanten gerichtet sind, weder in Exekution gezogen noch durch Sicherungsmaßregeln getroffen werden. Die gesetzlichen Vorschriften über die Unzulässigkeit der Vollstreckung auf Lottogewinste und Gewinste der Klassenlotterie bleiben unberührt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12042245","since":"1950-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40124333","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§ 9. (1) An Sonntagen und gesetzlichen Feiertagen sowie zur Nachtzeit dürfen Vollstreckungshandlungen nur in dringlichen Fällen mit Erlaubnis des Vorstandes des Finanzamtes oder seines Vertreters vorgenommen werden.
-(2) Die Verfügung, durch die die Erlaubnis erteilt wird, ist dem Abgabenschuldner auf Verlangen bei der Vollstreckungshandlung in schriftlicher Fassung vorzuweisen.
-(3) Die Erteilung dieser Erlaubnis kann durch ein Rechtsmittel nicht angefochten werden.
+§ 9. An Samstagen, Sonntagen und gesetzlichen Feiertagen sowie von 22 bis 6 Uhr dürfen Vollstreckungshandlungen nur
+- 1. in dringenden Fällen, insbesondere wenn der Zweck der Vollstreckung nicht anders erreicht werden kann, oder
+- 2. wenn ein Vollstreckungsversuch an einem Werktag zur Tageszeit erfolglos war,
+vorgenommen werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12042246","since":"1963-01-01","amended_by":"BGBl. Nr. 53/1963"} -->
@@ -578,11 +579,11 @@ geboten ist.
 (4) Ein Übereinkommen, wodurch einer Forderung bei ihrer Begründung oder später die Eigenschaft einer Forderung anderer Art beigelegt wird, um sie ganz oder teilweise der Vollstreckung oder der Veranschlagung bei Berechnung des der Vollstreckung unterliegenden Teiles von Gesamtbezügen zu entziehen, ist ohne rechtliche Wirkung.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12051711","since":"1992-08-01","amended_by":"BGBl. Nr. 457/1992"} -->
+<!-- {"label":"§ 65","id":"NOR40124334","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Pfändung.**
-§65. (1) Die Vollstreckung auf Geldforderungen des Abgabenschuldners erfolgt mittels Pfändung derselben. Im Pfändungsbescheid sind die Höhe der Abgabenschuld und der Gebühren und Auslagenersätze (§26) anzugeben. Sofern nicht die Bestimmung des §67 zur Anwendung kommt, geschieht die Pfändung dadurch, daß das Finanzamt dem Drittschuldner verbietet, an den Abgabenschuldner zu bezahlen. Zugleich ist dem Abgabenschuldner selbst jede Verfügung über seine Forderung sowie über das für dieselbe etwa bestellte Pfand und insbesondere die Einziehung der Forderung zu untersagen. Ihm ist aufzutragen, bei beschränkt pfändbaren Geldforderungen unverzüglich dem Drittschuldner allfällige Unterhaltspflichten und das Einkommen der Unterhaltsberechtigten bekanntzugeben.
-(2) Sowohl dem Drittschuldner wie dem Abgabenschuldner ist hiebei mitzuteilen, daß die Republik Österreich an der betreffenden Forderung ein Pfandrecht erworben hat. Die Zustellung des Zahlungsverbotes ist zu eigenen Handen vorzunehmen.
+§ 65. (1) Die Vollstreckung auf Geldforderungen des Abgabenschuldners erfolgt mittels Pfändung derselben. Im Pfändungsbescheid sind die Höhe der Abgabenschuld und der Gebühren und Auslagenersätze (§ 26) anzugeben. Sofern nicht die Bestimmung des § 67 zur Anwendung kommt, geschieht die Pfändung dadurch, daß das Finanzamt dem Drittschuldner verbietet, an den Abgabenschuldner zu bezahlen. Zugleich ist dem Abgabenschuldner selbst jede Verfügung über seine Forderung sowie über das für dieselbe etwa bestellte Pfand und insbesondere die Einziehung der Forderung zu untersagen. Ihm ist aufzutragen, bei beschränkt pfändbaren Geldforderungen unverzüglich dem Drittschuldner allfällige Unterhaltspflichten und das Einkommen der Unterhaltsberechtigten bekanntzugeben.
+(2) Sowohl dem Drittschuldner wie dem Abgabenschuldner ist hiebei mitzuteilen, daß die Republik Österreich an der betreffenden Forderung ein Pfandrecht erworben hat. Das Zahlungsverbot ist mit Zustellnachweis zuzustellen, wobei die Zustellung an einen Ersatzempfänger zulässig ist.
 (3) Die Pfändung ist mit Zustellung des Zahlungsverbotes an den Drittschuldner als bewirkt anzusehen.
 (4) Der Drittschuldner kann das Zahlungsverbot anfechten oder beim Finanzamt die Unzulässigkeit der Vollstreckung nach den darüber bestehenden Vorschriften geltend machen.
 (5) Ein für die gepfändete Forderung bestelltes Handpfand kann in Verwahrung genommen werden.
