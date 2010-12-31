@@ -4499,6 +4499,12 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 **Inkrafttreten und Übergangsbestimmungen zum Familienrechts-Änderungsgesetz 2009**
 § 414. § 382a in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2009 tritt mit 1. Jänner 2010 in Kraft und ist in der Fassung dieses Bundesgesetzes anzuwenden, wenn der Antrag auf Gewährung vorläufigen Unterhalts nach dem 31. Dezember 2009 bei Gericht eingebracht wird.
 
+## § 415
+<!-- {"label":"§ 415","id":"NOR40124513","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Inkrafttreten und Übergangsbestimmung zur Novelle BGBl. I Nr. 111/2010**
+§ 415. § 78 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Mai 2011 in Kraft. § 80 Z 2 tritt mit 1. Jänner 2011 in Kraft und ist in dieser Fassung anzuwenden, wenn die Ladung oder Verfügung nach dem 30. Juni 2009 zugestellt worden ist. § 249 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Juli 2011 in Kraft und ist in dieser Fassung anzuwenden, wenn der Exekutionsantrag nach dem 30. Juni 2011 bei Gericht einlangt.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 

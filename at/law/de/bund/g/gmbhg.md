@@ -1087,12 +1087,12 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (3) Das Strafverfahren obliegt den Gerichtshöfen erster Instanz.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40078421","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 125","id":"NOR40124527","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§30d, 30j Abs.2 und 3, 91 Abs.1 erster Satz und 93 Abs.3 dieses Bundesgesetzes sowie der §§222 Abs.1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600Euro anzuhalten. §283 Abs.2 bis 4 UGB ist anzuwenden.
+§ 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40119919","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 127","id":"NOR40124528","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 127.
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
@@ -1104,6 +1104,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (7) §§ 29 und 81 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 treten mit 15. Dezember 2007 in Kraft.
 (8) Die §§ 6a, 30g und 30j in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Juni 2008 in Kraft. § 6a Abs. 4 ist anzuwenden, wenn die Bestellung zum Prüfer nach dem 31. Mai 2008 erfolgt. § 30g Abs. 4a ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 30g Abs. 4a in der bisher geltenden Fassung anzuwenden. § 30j Abs. 5 Z 11 ist auf Verträge anzuwenden, die nach dem 31. Mai 2008 geschlossen werden.
 (9) Die §§ 25 Abs. 3 Z 2 und 84 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
+(10) § 125 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Verstöße gegen die in § 125 genannten Pflichten anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->

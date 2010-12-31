@@ -2225,7 +2225,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (3) Die von einer in der Anlage 3 der Gewerbeordnung 1994 angeführten Aufbereitungsanlage ausgehenden Lärmemissionen sind als Lden (Tag-Abend-Nacht-Lärmindex) und als Lnight (Nachtlärmindex) im Sinne der Verordnung gemäß § 11 Bundes-LärmG jeweils an der Aufbereitungsanlagengrenze anzugeben. Die Angabe des jeweiligen Wertes ist nur für jene Punkte der Aufbereitungsanlagengrenze erforderlich, an denen der Lden den Wert von 55 dB, A-bewertet, und bzw. oder der Lnight den Wert von 50 dB, A-bewertet, erreicht bzw. übersteigt; sonst genügt die begründete Angabe, dass der Lden den Wert von 55 dB, A-bewertet, und bzw. oder der Lnight den Wert von 50 dB, A-bewertet, unterschreitet. Es sind auf Verlangen der Behörde die für die Ausbreitungsrechnung erforderlichen weiteren schalltechnischen auf die Aufbereitungsanlage bezogenen Angaben (zB Schallleistungspegel, Schalldruckpegel, Emissionspunkte und Angaben über auf dem Betriebsgelände befindliche relevante Schallhindernisse) anzugeben.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40120504","since":"2010-08-19","amended_by":"BGBl. I Nr. 65/2010"} -->
+<!-- {"label":"§ 223","id":"NOR40124661","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Inkrafttreten**
 § 223. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1999 in Kraft.
@@ -2255,6 +2255,7 @@ S. 13, zuletzt geändert durch die Richtlinie 2003/105/EG, ABl. Nr. L 345 vom 31
 sind die §§ 114 Abs. 2, 117a, 119a und 119b nicht anzuwenden, wenn diese Abfallentsorgungsanlagen bis zum 31. Dezember 2010 tatsächlich stillgelegt sein werden.
 (20) Durch das Bundesgesetz BGBl. I Nr. 115/2009 wird die Richtlinie 2006/21/EG über die Bewirtschaftung von Abfällen aus der mineralgewinnenden Industrie und zur Änderung der Richtlinie 2004/35/EG, ABl. Nr. L 102 vom 11.04.2006 S. 15, umgesetzt.
 (21) §§ 116 Abs. 2, 119 Abs. 3 Z 6 und § 120 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2010, treten am Tag nach der Veröffentlichung im Bundesgesetzblatt in Kraft.
+(22) Die Förderzinsverordnung 2006, BGBl. II Nr. 83, tritt mit Ablauf des 31. Dezember 2010 außer Kraft. § 69 Abs. 2, 3a, 3b und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft. § 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2010 und die Förderzinsverordnung 2006 sind auf die vor dem 1. Jänner 2011 geförderten Kohlenwasserstoffe auch dann anzuwenden, wenn die Abrechnung nach diesem Zeitpunkt erfolgt.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40026510","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->

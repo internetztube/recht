@@ -317,7 +317,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40106203","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"Art. 7","id":"NOR40124913","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -345,6 +345,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (17) § 2 Abs. 8 und 17, § 3 Abs. 1, 1a und 3a, § 4 Z 1 und 2, § 6 Abs. 1, 4, 4b und 6, § 7 Abs. 1, § 8, § 9 Abs. 1, 1a und 2, § 9a Abs. 1 bis 3 und § 10 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2008 treten mit 1. April 2008 in Kraft. Zugleich treten § 2 Abs. 8a bis 10, § 3 Abs. 2, § 6 Abs. 2 und 3 und § 27, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
 (18) § 2 Abs. 15, § 3 Abs. 3 und Anlage 1 treten mit Ablauf des 30. Juni 2009 außer Kraft.
 (19) § 3 Abs. 1a und 2 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(20) § 6 Abs. 1, 4 bis 4b, § 9 Abs. 4, § 11 Abs. 3 und § 12 Abs. 1, 2 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->

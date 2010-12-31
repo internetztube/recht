@@ -4313,7 +4313,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40123731","since":"2010-12-24","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 514","id":"NOR40124608","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4332,6 +4332,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (11) §§ 23 Abs. 1a, 47a, 64 Abs. 1, 110 Abs. 1 Z 3, 115 Abs. 1 Z 3 und Abs. 5, 115a Abs. 1 Z 1, 115d Abs. 2, 116 Abs. 2 Z 2, 132, 146, 147 Abs. 5, 169 Abs. 1 und 1a, 194, 195 Abs. 1, 2 und Abs. 2a, 373b, 408 Abs. 1, 409 Abs. 1, 410 Abs. 1 und Abs. 3, 443 Abs. 1, 444 Abs. 2 und 445 Abs. 1 und Abs. 2 in der Fassung BGBl. I Nr. 108/2010 treten mit 1. Jänner 2011 in Kraft.
 (12) §§ 199, 209a und 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2010, treten mit 1. Jänner 2011 in Kraft und mit Ablauf des 31. Dezember 2016 wieder außer Kraft.
 (13) §§ 19 Abs. 1 Z 3, 20a, 20b, § 39 Abs. 1a, 26 Abs. 3, 28a, 32a, 100a und 516 Abs. 7 und 8 in der Fassung BGBl. I Nr. 108/2010 treten mit 1. September 2011 in Kraft.
+(14) §§ 31 Abs. 5 und 6, 33 Abs. 2, 83 Abs. 1 und 2, 84 Abs. 2, 88 Abs. 1, 89 Abs. 2 bis Abs. 2b, Abs. 4 und Abs. 5, 153 Abs. 4, 176 Abs. 3, 187 Abs. 3, 196 Abs. 2 und 285 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. §§ 126 Abs. 2, 2a bis 2c, 381 Abs. 1 Z 2a und Abs. 6 treten mit 1. Juli 2011 in Kraft. § 31 Abs. 5 und 6 in der Fassung des genannten Bundesgesetzes ist auf Verfahren anzuwenden, die nach Inkrafttreten dem Gericht zur Entscheidung vorgelegt wurden. § 196 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011 ist auf Verfahren anzuwenden, in denen der Antrag auf Fortführung nach Inkrafttreten bei der Staatsanwaltschaft eingebracht wurde.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
