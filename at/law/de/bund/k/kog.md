@@ -590,7 +590,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40119410","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 44","id":"NOR40124483","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -615,6 +615,7 @@ entfallen.
 (12) §§ 1 bis 16, § 17 Abs. 1 bis 2 und 4 bis 6, §§ 18 bis 34, §§ 35 bis 43 und 46 sowie alle Abschnittsbezeichnungen, Abschnittsüberschriften, Paragraphenbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft.
 (13) (Verfassungsbestimmung) § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 tritt mit 1. Oktober 2010 in Kraft.
 (14) § 17 Abs. 3, § 34a samt Überschrift sowie die Überschrift des § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Jänner 2011 in Kraft.
+(15) Die Überschrift zu § 33 und § 33 Abs. 3a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40119411","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
