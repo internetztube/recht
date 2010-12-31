@@ -528,7 +528,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Feststellung von Grund und Höhe der Zuwendungen im Sinne des Abschnitts IVa dieses Bundesgesetzes die in § 52 Abs. 2 angeführten Daten von Beziehern einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung zu ermitteln und zu verarbeiten. Diejenigen Daten, die zur Feststellung von Grund und Höhe einer Zuwendung nicht benötigt werden, sind nach Durchführung des Datenabgleichs zu löschen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40120872","since":"2010-08-19","amended_by":"BGBl. I Nr. 81/2010"} -->
+<!-- {"label":"§ 54","id":"NOR40124749","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -546,6 +546,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (10) § 9, § 11, § 13c und § 56 in der Fassung des BGBl. I Nr. 109/2008 treten mit 1. Jänner 2009 in Kraft, § 8, § 12 und § 13 samt Überschrift in der Fassung des BGBl. I Nr. 109/2008 treten am Tage des Inkrafttretens des Übereinkommens der Vereinten Nationen über die Rechte von Menschen mit Behinderungen vom 13. Dezember 2006 in Kraft. (Anm.: Mit 26.10.2008 in Kraft getreten vgl. BGBl. III Nr. 155/2008)
 (11) Die Mitglieder (Ersatzmitglieder) des Monitoringausschusses (§ 13) können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an bestellt werden.
 (12) § 1, § 13 Abs. 5a, § 41 Abs. 1 und 2, § 55 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2010 treten mit 1. September 2010 in Kraft.
+(13) § 9 Abs. 1, § 10 Abs. 1, § 45 Abs. 4 und § 55 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. Der Abschnitt V samt Überschriften tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40120873","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->

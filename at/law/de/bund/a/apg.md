@@ -278,6 +278,15 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 - 1. mit 1. August 2010 die §§ 9 Abs. 2 sowie 15 Abs. 2 Z 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010;
 - 2. rückwirkend mit 1. Jänner 2005 § 15 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR40125159","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Schlussbestimmung zu Art. 118 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (7. Novelle)**
+§ 23. Es treten in Kraft:
+- 1. mit 1. Jänner 2011 die §§ 15 Abs. 2 Z 3 und Abs. 4 sowie 16 Abs. 4 und 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010;
+- 2. mit 1. Jänner 2012 § 6 Abs. 1 in der Fassung des Art. 118 Z 1 und § 6 Abs. 2 Z 1 in der Fassung des Art. 118 Z 3 des Bundesgesetzes BGBl. I Nr. 111/2010;
+- 3. mit 1. Jänner 2016 § 6 Abs. 1 in der Fassung des Art. 118 Z 2 und § 6 Abs. 2 Z 1 in der Fassung des Art. 118 Z 4 des Bundesgesetzes BGBl. I Nr. 111/2010.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
