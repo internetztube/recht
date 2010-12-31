@@ -174,12 +174,12 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 (4) An die Stelle des in Abs. 3 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40102096","since":"2008-10-21","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 5b","id":"NOR40125516","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
 (2) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monates liegt, zu dem der Bundestheaterbedienstete frühestens seine Ruhestandsversetzung auf Antrag nach § 2b Abs. 1 in Verbindung mit § 18h Abs. 1 bewirken hätte können, ist die Ruhegenussbemessungsgrundlage von 80% um 0,28 Prozentpunkte zu kürzen.
-(2a) Bei einer Ruhestandsversetzung nach § 2e beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,12 Prozentpunkte pro Monat, bei einer Ruhestandsversetzung nach § 2f 0,14 Prozentpunkte pro Monat.
+(2a) Bei einer Ruhestandsversetzung nach § 2e beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,12 Prozentpunkte pro Monat. Bei einer Ruhestandsversetzung nach § 2f ist der sich nach der Anwendung des Abs. 2 und der §§ 18k Abs. 1 und 18d bis 18f ergebende Ruhebezug zusätzlich um 0,175% für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monates liegt, zu dem die oder der Bundestheaterbedienstete nach § 2b Abs. 1 in den Ruhestand übergetreten wäre, zu verringern.
 (2b) Abs. 2 ist im Falle einer Versetzung in den Ruhestand nach § 2b Abs. 1 in Verbindung mit § 18g nicht anzuwenden, wenn die Voraussetzungen für die Versetzung in den Ruhestand nach diesen Bestimmungen vor dem 1. Jänner 2014 erfüllt werden.
 (3) Dauert das Dienstverhältnis des Bundestheaterbediensteten über die Vollendung seines 65. Lebensjahres hinaus an, so ist die Ruhegenussbemessungsgrundlage für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten und dem Monatsersten nach dem Ausscheiden aus dem Dienstverhältnis liegt, um 0,28 Prozentpunkte zu erhöhen.
 (4) Eine Kürzung nach Abs. 2 findet nicht statt, wenn
@@ -315,12 +315,13 @@ des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40103908","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40125518","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 §11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
 - 1. vor dem 1.Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1.Jänner des betreffenden Jahres ein Anspruch bestanden hat.
+Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1.Jänner des dem Beginn des Anspruches auf den Ruhebezug zweitfolgenden Kalenderjahres vorzunehmen.
 (2) Die in §634 Abs.12 ASVG für das Kalenderjahr 2010 festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1.Jänner 1955 geborenen Bundestheaterbediensteten, die sich am 31.Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihres Ruhebezuges oder der von diesem abgeleiteten Versorgungsbezüge anzuwenden.
 
 ## § 15
@@ -458,34 +459,32 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 (5) Die in den Abs. 3 und 4 genannten Beträge sowie der Divisor in Abs. 4 Z 1 sind mit dem jeweiligen Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG zu vervielfachen.
 
 ## § 18g
-<!-- {"label":"§ 18g","id":"NOR40115936","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 18g","id":"NOR40125524","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-**Übergangsbestimmungen zur Novelle BGBl.I Nr.86/2001**
-**Versetzung in den Ruhestand**
-§18g. (1) §2b Abs.1 und 2 Z3 ist auf Bundestheaterbedienstete, die in den in der linken Spalte der folgenden Tabelle angegebenen Zeiträumen geboren sind, mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem der Bundestheaterbedienstete sein in der rechten Spalte der Tabelle angeführtes Lebensjahr vollendet, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist:
-bis einschließlich 31.Dezember 1953 …………………………………………………………………..60.
-1.Jänner 1954 bis 31.Dezember 1954…………………………………………………….….…………64.
-(2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs.1 zählen
-- 1. die anrechenbare Dienstzeit nach §7 Abs.1 Z1 und Abs.2 bis 6,
-- 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach §308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr.189/1955, nach §172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr.560/1978, oder nach §164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr.559/1978, in Höhe von 7% der Berechnungsgrundlage nach §308 Abs.6 ASVG, §172 Abs.6 GSVG oder §164 Abs.6 BSVG zu leisten war oder ist oder für die der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
+**Versetzung in den Ruhestand von vor 1954 geborenen Bundestheaterbediensteten mit langer beitragsgedeckter Gesamtdienstzeit**
+§ 18g. (1) § 2b Abs. 1 und 2 Z 3 ist – auch nach seinem Außerkrafttreten – auf vor dem 1. Jänner 1954 geborene Bundestheaterbedienstete weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem die oder der Bundestheaterbedienstete ihr oder sein 60. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist.
+(2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
+- 1. die anrechenbare Dienstzeit nach § 7 Abs. 1 Z 1 und Abs. 2 bis 6,
+- 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die oder der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
 - 4. Zeiten der Beschäftigung als Komparse, Statist, Kleindarsteller, Orchestersubstitut oder Zusatzchorsänger bei den Österreichischen Bundestheatern,
-- 5. Zeiten der Kindererziehung im Sinne der §§8 Abs.1 Z2 lit.g bzw. 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Dienstzeit nach §7 Abs.1 Z1 zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
-- 6. Zeiten mit Anspruch auf Wochengeld (§227 Abs.1 Z3 ASVG),
-- 6a. Ersatzmonate nach §116 Abs.1 Z1 GSVG und nach §107 Abs.1 Z1 BSVG, soweit sie nach dem vollendeten 18. Lebensjahr liegen,
-- 7. Zeiten eines Krankengeldbezuges (§227 Abs.1 Z6 ASVG) sowie
-- 8. nach den Abs.3 bis 5 nachgekaufte Zeiten.
-Eine doppelte Zählung ein und desselben Zeitraumes ist nicht zulässig.
-(3) Der Bundestheaterbedienstete des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach §53 Abs.2 lit.h und i des Pensionsgesetzes1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
-(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach Abs.3 beträgt
-- 1. für Zeiten nach §53 Abs.2 lit.h des Pensionsgesetzes1965 1 868,3Euro und
-- 2. für Zeiten nach §53 Abs.2 lit.i des Pensionsgesetzes1965 3 736,6 Euro.
-Ändert sich nach dem 1.Jänner 2002 das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage, sind die in Z1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
-(5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs.3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus §10 Abs.2 in der zum Zeitpunkt der Antragstellung geltenden Fassung ergibt.
-(5a) Wurden nach §53 Abs.2 lit.h und i des Pensionsgesetzes1965 beitragsfrei als Ruhegenussvordienstzeiten angerechnete Monate ganz oder zum Teil durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate für die beitragsgedeckte Gesamtdienstzeit anstelle des besonderen Pensionsbeitrages nach Abs.4 und 5 der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Bundestheaterbediensteten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Bundestheaterbediensteten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
-(5b) Abs.5a ist in allen nach dem Zeitpunkt seines In-Kraft-Tretens eingeleiteten und in allen zu diesem Zeitpunkt noch nicht rechtskräftig erledigten Verfahren betreffend Bemessung des besonderen Pensionsbeitrages nach Abs.3 anzuwenden.
+- 5. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
+- 6. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG),
+- 7. Zeiten eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG) sowie
+- 8. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
+Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
+(3) Vor dem 1. Jänner 1954 geborene Bundestheaterbedienstete des Dienststandes können durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass
+- 1. beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 sowie
+- 2. Ersatzmonate nach § 116 Abs. 1 Z 1 GSVG und nach § 107 Abs. 1 Z 1 BSVG, soweit sie nach dem vollendeten 18. Lebensjahr liegen,
+als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
+(4) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der
+- 1. nach Abs. 3 Z 1 nachgekauften Zeiten 22,8% der am Tag des Antrags auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages geltenden monatlichen Höchstbeitragsgrundlage nach dem ASVG und
+- 2. nach Abs. 3 Z 2 nachgekauften Zeiten 22,8% der dreißigfachen Mindestbeitragsgrundlage nach § 76a Abs. 3 ASVG
+und für jeden restlichen Tag ein Dreißigstel davon.
+Diese Beträge erhöhen sich für Bundestheaterbedienstete, die den Antrag auf Nachkauf nach dem vollendeten 55. bis zum 60. Lebensjahr stellen, um 122% und nach dem vollendeten 60. Lebensjahr um 134% (Risikozuschlag).
+(5) Auf Antrag der oder des Bundestheaterbediensteten ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Bundestheaterbediensteten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der oder dem Bundestheaterbediensteten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
 (6) Bundestheaterbedienstete des Dienststandes können eine Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
-(7) Auf Antrag des vor dem 1.Jänner 1955 geborenen Bundestheaterbediensteten des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß §54 Abs.3 des Pensionsgesetzes1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Bundestheaterbediensteten begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
+(7) Für den Nachkauf von Schul- und Studienzeiten gemäß § 18g Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der oder dem Bundestheaterbediensteten auf Antrag rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten. Durch einen Antrag auf Erstattung erlischt eine allfällige Verpflichtung zur weiteren Leistung von besonderen Pensionsbeiträgen in Raten.
 
 ## § 18h
 <!-- {"label":"§ 18h","id":"NOR40160098","since":"2004-08-02"} -->
@@ -616,6 +615,32 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 53/2007**
 § 18m. § 5b Abs. 2a gilt auch für Personen, die am 30. Juni 2007 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
 
+## § 18n
+<!-- {"label":"§ 18n","id":"NOR40125527","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Versetzung in den Ruhestand von nach 1953 geborenen Bundestheaterbediensteten mit langer beitragsgedeckter Gesamtdienstzeit**
+§ 18n. (1) § 2b Abs. 1 und 2 Z 3 ist – auch nach seinem Außerkrafttreten – auf nach dem 31. Dezember 1953 geborene Bundestheaterbedienstete weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem die oder der Bundestheaterbedienstete ihr oder sein 62. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweist.
+(2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
+- 1. die anrechenbare Dienstzeit nach § 7 Abs. 1 Z 1 und Abs. 2 bis 6,
+- 2. bedingt oder unbedingt als Ruhegenussvordienstzeiten angerechnete Zeiten einer Erwerbstätigkeit, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die oder der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
+- 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
+- 4. Zeiten der Beschäftigung als Komparse, Statist, Kleindarsteller, Orchestersubstitut oder Zusatzchorsänger bei den Österreichischen Bundestheatern,
+- 5. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
+- 6. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG) sowie
+- 7. nach Abs. 3 nachgekaufte Zeiten.
+Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
+(3) Auf Antrag der oder des Bundestheaterbediensteten ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Bundestheaterbediensteten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der oder dem Bundestheaterbediensteten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
+(4) Bundestheaterbedienstete des Dienststandes können eine Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
+(5) Von Bundestheaterbediensteten des Geburtsjahrganges 1954 für den Nachkauf von Schul- und Studienzeiten gemäß § 18g Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der oder dem Bundestheaterbediensteten rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
+
+## § 18o
+<!-- {"label":"§ 18o","id":"NOR40125528","since":"2010-12-31"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 111/2010**
+§ 18o. (1) § 5b Abs. 2a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf nach dem 31. Dezember 1953 geborene Bundestheaterbedienstete anzuwenden. § 18k Abs. 1a ist auf diese Bundestheaterbediensteten nicht mehr anzuwenden. Auf vor dem 1. Jänner 1954 geborene Bundestheaterbedienstete ist § 5b Abs. 2a in der bis zur Kundmachung des Budgetbegleitgesetzes 2011 geltenden Fassung weiter anzuwenden.
+(2) Die Höhe des für den Nachkauf von Zeiten nach § 53 Abs. 2 lit. h und i PG 1965 zu entrichtenden besonderen Pensionsbeitrages richtet sich für vor dem 1. Jänner 1955 geborene Bundestheaterbedienstete nach § 18g Abs. 4 bis 7 und für nach dem 31. Dezember 1954 geborene Bundestheaterbedienstete nach § 21b Abs. 1 in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung, wenn der Nachkauf bzw. die nachträgliche Anrechnung spätestens bis zum Ablauf des Tages der Kundmachung dieses Bundesgesetzes beantragt wird.
+(3) Für Bundestheaterbedienstete, die die Voraussetzungen für die Versetzung in den Ruhestand nach § 2b Abs. 1 und 2 Z 3 in Verbindung mit § 18g vor dem 1. Februar 2011 erfüllen, entfällt die Verpflichtung zur Leistung eines besonderen Pensionsbeitrages für Zeiten gemäß § 18g Abs. 3 Z 2.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40085964","since":"2007-01-01","amended_by":"BGBl. I Nr. 170/2006"} -->
 
@@ -656,11 +681,10 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und der Bundestheaterbedienstete darüber zu informieren.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40058672","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 21b","id":"NOR40125525","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Nachträgliche Anrechnung von Zeiten**
-§21b. (1) Auf Antrag des unter diesen Abschnitt fallenden Bundestheaterbediensteten sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach §56 des Pensionsgesetzes1965 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Bundestheaterbediensteten begonnen hat, bis zum Tag der Antragstellung erhöht hat.
-(2) Wurden Beitragsmonate durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate als Versicherungszeit im Sinne des §3 APG der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Bundestheaterbediensteten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Bundestheaterbediensteten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
+§ 21b. Wurden Beitragsmonate durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate als Versicherungszeit im Sinne des § 3 APG der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Bundestheaterbediensteten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Bundestheaterbediensteten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
 
 ## § 21c
 <!-- {"label":"§ 21c","id":"NOR40058673","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -670,7 +694,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 19 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 19 Abs. 2 maßgebend sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40115940","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 22","id":"NOR40125526","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -751,6 +775,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (33) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2009 tritt rückwirkend mit 1. Jänner 2005 in Kraft.
 (34) § 1 Abs. 4 und § 1b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (35) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 tritt mit 1. Jänner 2005 in Kraft.
+(36) § 11 Abs. 2 und 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
