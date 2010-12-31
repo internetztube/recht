@@ -123,7 +123,7 @@ Ihm gehören an:
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40048073","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40124481","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
@@ -134,6 +134,7 @@ Ihm gehören an:
 (6) § 12 Abs. 2 in der Fassung BGBl. I Nr. 129/2000 tritt mit 1. Jänner 2001 in Kraft.
 (7) § 2 Abs. 2 und § 12 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2003 in Kraft.
 (8) Die Bestimmungen des § 7 Abs. 2a, § 8 Abs. 2, § 9 Abs. 1, 4 und 5, § 10 Abs. 1, § 11, § 12 und § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 treten mit 1. Jänner 2004 in Kraft.
+(9) § 2 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048074","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
