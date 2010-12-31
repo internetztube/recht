@@ -142,19 +142,22 @@ language_status: "official"
 (4) Der Tod eines Stifters nach Abgabe der Stiftungserklärung hindert die Eintragung nicht. In diesem Fall ist § 8 Abs. 3 bis 5 entsprechend anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12037020","since":"1993-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR40124536","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Organe der Privatstiftung**
 § 14. (1) Organe der Privatstiftung sind der Stiftungsvorstand, der Stiftungsprüfer und gegebenenfalls der Aufsichtsrat.
 (2) Die Stifter können weitere Organe zur Wahrung des Stiftungszwecks vorsehen.
+(3) Kommt einem Organ gemäß Abs. 2 das Recht zu, den Stiftungsvorstand oder eines seiner Mitglieder abzuberufen, so ist für derartige Entscheidungen eine Mehrheit von mindestens drei Viertel der abgegebenen Stimmen erforderlich; hat das Organ weniger als vier Mitglieder, so ist Stimmeneinhelligkeit erforderlich.
+(4) Soll in einem solchen Fall der Stiftungsvorstand oder eines seiner Mitglieder aus anderen als den in § 27 Abs. 2 Z 1 bis 3 angeführten Gründen abberufen werden, so darf Begünstigten, deren Angehörigen (§ 15 Abs. 2) und Personen, die von Begünstigten oder deren Angehörigen mit der Wahrnehmung ihrer Interessen im Organ nach Abs. 2 beauftragt wurden, bei dieser Entscheidung insgesamt nicht die Mehrheit der Stimmen zustehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40108893","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40124537","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Stiftungsvorstand**
 § 15. (1) Der Stiftungsvorstand muss aus wenigstens drei Mitgliedern bestehen; zwei Mitglieder müssen ihren gewöhnlichen Aufenthalt in einem Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des Abkommens über die Schaffung eines Europäischen Wirtschaftsraumes, BGBl. Nr. 909/1993, haben.
-(2) Ein Begünstigter, dessen Ehegatte sowie Personen, die mit dem Begünstigten in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, sowie juristische Personen können nicht Mitglieder des Stiftungsvorstands sein.
+(2) Ein Begünstigter, dessen Ehegatte, dessen Lebensgefährte sowie Personen, die mit dem Begünstigten in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, sowie juristische Personen können nicht Mitglieder des Stiftungsvorstands sein.
 (3) Ist ein Begünstigter eine juristische Person, an der eine natürliche Person im Sinn des § 244 Abs. 2 UGB beteiligt ist, so können diese natürliche Person, deren Ehegatte, deren Lebensgefährte sowie Personen, die mit der natürlichen Person in gerader Linie oder bis zum dritten Grad der Seitenlinie verwandt sind, nicht Mitglieder des Stiftungsvorstandes sein.
+(3a) Abs. 2 und Abs. 3 sind auch auf Personen anzuwenden, die von Begünstigten, deren Angehörigen (Abs. 2) oder in Abs. 3 genannten ausgeschlossenen Personen mit der Wahrnehmung ihrer Interessen im Stiftungsvorstand beauftragt wurden.
 (4) Der erste Stiftungsvorstand wird vom Stifter oder vom Stiftungskurator (§ 8 Abs. 3 Z 1) bestellt.
 (5) Die jeweiligen Mitglieder des Stiftungsvorstands und ihre Vertretungsbefugnis sowie das Erlöschen oder eine Änderung ihrer Vertretungsbefugnis sind ohne Verzug zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung ist der Nachweis der Bestellung oder der Änderung in öffentlich beglaubigter Form beizufügen. Zugleich haben die Mitglieder des Stiftungsvorstands ihre öffentlich beglaubigte Musterzeichnung vorzulegen.
 
@@ -217,11 +220,11 @@ language_status: "official"
 (4) § 110 ArbVG gilt für Privatstiftungen sinngemäß wie für Gesellschaften mit beschränkter Haftung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12037029","since":"1993-09-01"} -->
+<!-- {"label":"§ 23","id":"NOR40124538","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Zusammensetzung des Aufsichtsrats**
 § 23. (1) Der Aufsichtsrat muß aus mindestens drei natürlichen Personen bestehen.
-(2) Die Mitglieder des Aufsichtsrats und deren Angehörige (§ 15 Abs. 2) dürfen nicht zugleich dem Stiftungsvorstand angehören oder Stiftungsprüfer sein. Begünstigte oder deren Angehörige (§ 15 Abs. 2) dürfen nicht die Mehrheit der Aufsichtsratmitglieder stellen.
+(2) Die Mitglieder des Aufsichtsrats und deren Angehörige (§ 15 Abs. 2) dürfen nicht zugleich dem Stiftungsvorstand angehören oder Stiftungsprüfer sein. Begünstigte oder deren Angehörige (§ 15 Abs. 2) dürfen nicht die Mehrheit der Aufsichtsratmitglieder stellen. Dasselbe gilt auch für Personen, die von Begünstigten oder deren Angehörigen (§ 15 Abs. 2) mit der Wahrnehmung ihrer Interessen im Aufsichtsrat beauftragt wurden.
 (3) Mitglied des Aufsichtsrats kann nicht sein, wer in zehn Privatstiftungen Mitglied des Aufsichtsrats oder eines vergleichbaren Organs ist.
 
 ## § 24
@@ -261,12 +264,12 @@ language_status: "official"
 - 3. die Eröffnung eines Insolvenzverfahrens über das Vermögen des Mitglieds, die Abweisung eines solchen Insolvenzverfahrens mangels kostendeckenden Vermögens sowie die mehrfache erfolglose Exekution in dessen Vermögen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12037034","since":"1993-09-01"} -->
+<!-- {"label":"§ 28","id":"NOR40124539","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Innere Ordnung von Stiftungsorganen**
 § 28. Ein Stiftungsorgan, das aus mindestens drei Mitgliedern besteht,
 - 1. wählt aus seiner Mitte einen Vorsitzenden und wenigstens einen Stellvertreter;
-- 2. faßt, wenn die Stiftungserklärung nichts anderes vorsieht, unbeschadet des § 35 Abs. 2 die Beschlüsse mit einfacher Mehrheit der Stimmen aller Mitglieder, wobei bei Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag gibt;
+- 2. faßt, wenn die Stiftungserklärung nichts anderes vorsieht, unbeschadet des § 14 Abs. 3 und des § 35 Abs. 2 die Beschlüsse mit einfacher Mehrheit der Stimmen aller Mitglieder, wobei bei Stimmengleichheit die Stimme des Vorsitzenden den Ausschlag gibt;
 - 3. kann Beschlüsse schriftlich fassen, wenn kein Mitglied widerspricht.
 
 ## § 29
@@ -410,12 +413,13 @@ language_status: "official"
 Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40070518","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"Art. 11","id":"NOR40124540","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Artikel XI**
 **Inkrafttreten, Vollziehungsklausel**
 (1) Dieses Bundesgesetz tritt mit 1. September 1993 in Kraft, Art. V Z 10 jedoch bereits mit 1. Juli.
 (1a) § 1 Abs. 2 Z 3 und § 15 Abs. 3 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft.
+(1b) § 5 und § 42 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. April 2011 in Kraft. Die Namen aller zum 31. März 2011 bestehenden oder nach § 5 festgestellten Begünstigten sind dem für die Erhebung der Körperschaftsteuer der Privatstiftung zuständigen Finanzamt bis zum 30. Juni 2011 elektronisch mitzuteilen.
 (2) Mit der Vollziehung der Art. V bis VIII dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des Art. IX der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. IV der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des Art. I § 38 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. I § 22 Abs. 4 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich des Art. X die jeweils betroffenen Bundesminister und im übrigen der Bundesminister für Justiz betraut.
 
 ## Art. 18 § 1
