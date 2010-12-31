@@ -663,6 +663,13 @@ Diese Verpflichtungen gelten vorbehaltlich des Abs. 7 nicht, wenn die technische
 (9) Für jede Beförderung von Tabakwaren unter Steueraussetzung aus einem Steuerlager in ein anderes Steuerlager im Steuergebiet, die mit einem elektronischen Verwaltungsdokument im Sinne des Abs. 3 eröffnet wird, entfällt die Verpflichtung zur Ausstellung einer Anzeige nach § 36 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung.
 (10) Berechtigte Empfänger im Sinne des § 19 Abs. 1 Z 1 in der vor dem Bundesgesetz BGBl. I Nr. 151/2009 geltenden Fassung gelten als registrierte Empfänger im Sinne des § 19 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009.
 
+## § 44k
+<!-- {"label":"§ 44k","id":"NOR40124367","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+§ 44k. (1) § 3 Abs. 1, § 3 Abs. 3 bis 5, § 4 und § 5 Abs. 3, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. § 6 Abs. 1 Z 5, § 6 Abs. 2 und § 11 Abs. 3 letzter Satz treten mit Ablauf des 31. Dezember 2010 außer Kraft.
+(2) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2011 entsteht. § 4 Abs. 1 Z 2 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind auf Waren anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2010 entsteht.
+(3) Abweichend von den Bestimmungen des § 4 Abs. 3 letzter Satz in Verbindung mit § 4 Abs. 6, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist § 4 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, bereits auf Waren anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2010 entsteht. § 4 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2009 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2011 entsteht.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
 
