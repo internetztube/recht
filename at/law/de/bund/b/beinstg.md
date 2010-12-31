@@ -738,7 +738,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40120867","since":"2010-08-19","amended_by":"BGBl. I Nr. 81/2010"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40124743","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -757,6 +757,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (11) § 2 Abs. 2 lit. d, § 7d Abs. 1, § 7e Abs. 1 Z 1, § 7f Abs. 1, § 7h Abs. 1 § 7i, § 7j, § 7k Abs. 2 Z 2 bis 5, § 7m Abs. 2 und 3 sowie § 14 Abs. 1 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2008 treten mit 1. Mai 2008 in Kraft.
 (12) § 13a, § 14 Abs. 2, § 26 und § 27 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2010 treten mit 1. September 2010 in Kraft.
 (13) § 17a Abs. 2 Z 1 und 2 sowie § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
+(15) § 2 Abs. 1 bis 3, § 6 Abs. 2 lit. d und g, § 8 Abs. 2 und Abs. 6 lit. b, § 9 Abs. 2, § 9a Abs. 1, § 10a Abs. 1 lit. a und j, § 10a Abs. 3a, § 12 Abs. 1 und 3, § 13b Abs. 2, § 14 Abs. 8, § 22a Abs. 1, 3, 4, 7, 8, 9, 10, 11, 13 und 15, § 22b, § 25a sowie § 27 Abs. 8 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 
 ## Art. 3 § 25a
 <!-- {"label":"Art. 3 § 25a","id":"NOR40066805","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
