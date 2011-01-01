@@ -172,14 +172,14 @@ language_status: "official"
 § 31. Über Weisungen, deren Befolgung auf eine Beendigung des Ermittlungsverfahrens oder auf die Herbeiführung einer gerichtlichen Entscheidung abzielt, dürfen vor der Rechtswirksamkeit der Beendigung oder vor der gerichtlichen Entscheidung nur der Leiter der Staatsanwaltschaft und die ihm vorgesetzten Stellen Mitteilung machen. Nach der Rechtswirksamkeit der Beendigung des Ermittlungsverfahrens oder nach der gerichtlichen Entscheidung wird durch die bloße Mitteilung darüber, dass, von welcher Stelle und in welche Richtung eine Weisung zur Sachbehandlung erteilt worden ist, die Pflicht zur Amtsverschwiegenheit nicht verletzt. Gleiches gilt für die mündliche Erörterung der Sachbehandlung gemäß §§ 29 Abs. 2 und 29a Abs. 2.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40093887","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 32","id":"NOR40124634","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Abschnitt VI**
 **GESCHÄFTSGANG DER STAATSANWALTSCHAFTEN**
 **Verkehr mit dem Gericht**
-§32. (1) Die Staatsanwälte stellen in Verhandlungen und Sitzungen ihre Anträge mündlich, sonst in der Regel schriftlich. In gleicher Weise geben sie zu Anträgen eines Verfahrensbeteiligten oder auf Anfragen des Gerichtes Erklärungen ab.
+§ 32. (1) Die Staatsanwälte stellen in Verhandlungen und Sitzungen ihre Anträge mündlich, sonst in der Regel schriftlich. In gleicher Weise geben sie zu Anträgen eines Verfahrensbeteiligten oder auf Anfragen des Gerichtes Erklärungen ab.
 (2) Die Vertretung der Anklage in der Hauptverhandlung ist, soweit dies im Interesse einer zweckmäßigen Strafverfolgung gelegen ist, nach Möglichkeit jenem Staatsanwalt zu übertragen, der mit der Sache bis dahin vorwiegend befaßt war.
-(3) Die Vertretung der Anklage in der Hauptverhandlung vor dem Bezirksgericht oder vor dem Einzelrichter des Landesgerichtes, nicht aber vor dem Landesgericht als Geschworenen- und Schöffengericht, sowie die Vertretung im Rechtsmittelverfahren vor dem Landesgericht kann auch Richteramtsanwärtern, die die Richterprüfung noch nicht abgelegt haben, übertragen werden.
+(3) Die Vertretung der Anklage in der Hauptverhandlung vor dem Bezirksgericht oder vor dem Einzelrichter des Landesgerichtes sowie die Vertretung im Rechtsmittelverfahren vor dem Landesgericht kann auch Richteramtsanwärtern, die die Richteramtsprüfung noch nicht abgelegt haben, übertragen werden. Richteramtsanwärtern nach bestandener Richteramtsprüfung kann überdies die Vertretung der Anklage vor dem Landesgericht als Schöffengericht sowie die Vertretung im Rechtsmittelverfahren vor dem Oberlandesgericht übertragen werden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12011489","since":"1986-07-01"} -->

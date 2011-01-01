@@ -165,12 +165,12 @@ die am Erwerbsvorgang beteiligten Personen.
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40099516","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40124250","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Befugnis zur Selbstberechnung**
-§11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§10) erfolgt. Die Anwendung des §17 ist von der Selbstberechnung ausgenommen.
-(2) Das für die Erhebung der Steuer sachlich zuständige Finanzamt, von dessen Bereich aus der Parteienvertreter seine Berufstätigkeit vorwiegend ausübt, kann die Befugnisse gemäß Abs.1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§13 und 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Sie ist hinsichtlich des Amtsbereiches aller sachlich zuständigen Finanzämter wirksam. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
-(3) (Anm.: aufgehoben durch BGBl.I Nr.28/1999)
+§ 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen.
+(2) Das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§ 13 und 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 28/1999)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12057383","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
@@ -192,11 +192,11 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 (4) Die Parteienvertreter haften für die Entrichtung der selbstberechneten Steuer.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40025111","since":"2001-12-19","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40124251","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Aufbewahrung, Überprüfung**
-§15. (1) Der Parteienvertreter hat die Abschriften (Durchschriften) der Erklärungen (§12) und die Abschriften (Durchschriften, Gleichschriften) der über den Erwerbsvorgang ausgefertigten Schriften sieben Jahre aufzubewahren. Im Übrigen ist §132 BAO anzuwenden.
-(2) Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich sämtlicher in der Anmeldung enthaltenen Angaben durchzuführen.
+§ 15. (1) Der Parteienvertreter hat die Abschriften (Durchschriften) der Erklärungen (§ 12) und die Abschriften (Durchschriften, Gleichschriften) der über den Erwerbsvorgang ausgefertigten Schriften sieben Jahre aufzubewahren. Im Übrigen ist § 132 BAO anzuwenden.
+(2) Das Finanzamt ist befugt, Prüfungen hinsichtlich sämtlicher in der Anmeldung enthaltenen Angaben durchzuführen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12054043","since":"1994-08-27"} -->

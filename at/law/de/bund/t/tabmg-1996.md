@@ -92,10 +92,10 @@ Der Empfänger hat den Beleg zu seinen Aufzeichnungen zu nehmen. Der Großhändl
 (8) Der Kaufpreis ist spätestens binnen zwei Werktagen gerechnet ab Lieferung (Zustellung) zu entrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40076153","since":"2006-03-31","amended_by":"BGBl. I Nr. 47/2006"} -->
+<!-- {"label":"§ 9","id":"NOR40124368","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Kleinverkaufspreise**
-§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, unter Beachtung der Bestimmungen des § 2 Abs. 4 Tabakgesetz zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten im Amtsblatt zur Wiener Zeitung zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
+§ 9. (1) Die Preise, zu denen Tabakerzeugnisse von Tabaktrafikanten im Monopolgebiet verkauft werden dürfen, sind vom Großhändler, der diese Tabakerzeugnisse im Monopolgebiet in den Verkehr bringen will, zu bestimmen. Der Großhändler hat diese Preise dem Bundesministerium für Finanzen schriftlich bekanntzugeben. Sie sind von der Monopolverwaltung GmbH auf eigene Kosten im Amtsblatt zur Wiener Zeitung zu dem vom Großhändler mitgeteilten Termin zu veröffentlichen. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch Großhändler an Tabaktrafikanten verboten.
 (2) Bei Preisänderungen gilt Abs. 1 sinngemäß. Vor Veröffentlichung des jeweiligen Preises ist ein Verkauf von Tabakerzeugnissen durch den Tabaktrafikanten zu den neuen Preisen verboten.
 
 ## § 10
@@ -469,7 +469,7 @@ den Großhandel mit Tabakerzeugnissen ausübt;
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 4 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40118552","since":"2010-06-16","amended_by":"BGBl. I Nr. 35/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40124369","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -488,8 +488,8 @@ des Nettopreises.
 - 4. Pfeifentabak 30%,
 - 5. andere Tabakerzeugnisse 22%
 des Nettopreises.
-(5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als jene Spanne, die sich bei der niedrigsten Preisklasse mit einem Marktanteil von mehr als 10% ergibt. Hinsichtlich der Kriterien zur Ermittlung dieser Preisklasse finden die Bestimmungen der Preisklassenfeststellungsverordnung, BGBl. II Nr. 225/2003, sinngemäß Anwendung.
-(6) Der Bundesminister für Finanzen hat jährlich nach Vorliegen der Meldungen für ein Kalenderjahr gemäß § 11 Abs. 1 im Amtsblatt zur Wiener Zeitung jene Preisklasse kundzumachen, die der Berechnung der Mindesthandelsspanne gemäß Abs. 5 zugrunde zu legen ist. Die neue Mindesthandelsspanne gilt jeweils ab dem der Kundmachung zweitfolgenden Monatsersten.
+(5) Die Handelsspanne bei Zigaretten darf nicht niedriger sein als 92,5% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 4 des Tabaksteuergesetzes 1995 ergibt. Die Handelsspanne bei Feinschnitt darf nicht niedriger sein als 92,5% jener Spanne, die sich bei dem gewichteten Durchschnittspreis nach § 4 Abs. 5 des Tabaksteuergesetzes 1995 ergibt.
+(6) Folgt aus der erstmaligen Ermittlung oder einer Änderung des gewichteten Durchschnittspreises nach § 4 Abs. 6 des Tabaksteuergesetzes 1995 eine Änderung der Mindesthandelsspanne, so gilt die neue Mindesthandelsspanne jeweils ab dem 1. April des laufenden Kalenderjahres.
 (7) Abweichend von Abs. 5 darf für Zigaretten die Handelsspanne je Stück ab dem 1. Juli 2010 nicht niedriger sein als 0,0224 € für Inhaber von Tabakfachgeschäften und 0,0122 € für Inhaber von Tabakverkaufsstellen. Für Feinschnitt darf die Handelsspanne je Gramm ab dem 1. Juli 2010 nicht niedriger sein als 0,01665 € für Inhaber von Tabakfachgeschäften und 0,01 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 38a
