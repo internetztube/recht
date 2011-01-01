@@ -775,7 +775,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 
 **IIIa. HAUPTSTÜCK**
 **Eingetragene Partnerschaft**
-§ 74a. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten oder Vertragsbediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 22 Abs. 2 Z 2 lit. a sublit. aa und lit. b, § 24, § 25b Abs. 4, § 29 Abs. 1 Z 2 und Abs. 2, § 30 Abs. 1 und 2, § 32 Abs. 2, § 34 Abs. 1 und 2, § 35b Abs. 1 lit. b, § 35c Abs. 3, § 35d Abs. 3, § 35j Abs. 1 und § 72 Abs. 1 lit. b.
+§ 74a. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten oder Vertragsbediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: § 24, § 25b Abs. 4, § 29 Abs. 1 Z 2 und Abs. 2, § 30 Abs. 1 und 2, § 32 Abs. 2, § 34 Abs. 1 und 2, § 35b Abs. 1 lit. b, § 35c Abs. 3, § 35d Abs. 3, § 35j Abs. 1 und § 72 Abs. 1 lit. b.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12104837","since":"1990-01-01","amended_by":"BGBl. Nr. 447/1990"} -->
