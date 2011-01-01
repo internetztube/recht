@@ -38,22 +38,25 @@ language_status: "official"
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes bedeutet:
-- 1. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 2. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 3. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 4. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 5. (Anm.: Tritt mit 1.1.2011 in Kraft.)
+- 1. „Österreichische Post“ die Österreichische Post Aktiengesellschaft;
+- 2. „Postdienste“ die Dienste im Zusammenhang mit der Abholung, dem Sortieren, dem Transport und der Zustellung von Postsendungen;
+- 3. „Postdiensteanbieter“ Unternehmen, die einen oder mehrere Postdienste erbringen;
+- 4. „Universaldienstbetreiber“ ein oder mehrere benannte Universaldienstbetreiber gemäß § 12 Abs. 1 oder ein oder mehrere benannte Postdiensteanbieter gemäß § 12 Abs. 2;
+- 5. „Postnetz“ die Gesamtheit der Organisation und der Mittel jeglicher Art, die von dem Anbieter bzw. den Anbietern von Universaldienstleistungen eingesetzt werden, so dass insbesondere folgende Leistungen erbracht werden können:
+die Abholung der unter die Universaldienstpflichten fallenden Postsendungen von Zugangspunkten im gesamten Bundesgebiet;
+die Weiterleitung und Bearbeitung dieser Postsendungen vom Zugangspunkt des Postnetzes bis zum Zustellzentrum;
+die Zustellung an die auf der betreffenden Sendung befindliche Anschrift;
 - 6. „Zugangspunkte“ die Einrichtungen, wo die Absenderinnen oder Absender ihre Postsendungen in das Postnetz geben können, das sind die für die Allgemeinheit bestimmten Postbriefkästen auf öffentlichen Wegen oder Post-Geschäftsstellen sowie alternative Versorgungslösungen (wie „mobile Postämter“ oder „Landzusteller“); nicht als Zugangspunkte gelten Verteilzentren;
 - 7. „Post-Geschäftsstelle“ stationäre Einrichtung, die von Bediensteten des Universaldienstbetreibers oder eines seiner Beteiligungsunternehmen im Sinne des § 228 UGB („eigenbetrieben“) oder aufgrund einer vertraglichen Vereinbarung mit dem Universaldienstbetreiber von Dritten betrieben wird („fremdbetrieben“) und an der Nutzerinnen und Nutzer den Universaldienst in Anspruch nehmen können;
-- 8. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 9. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 10. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 11. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 12. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 13. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 14. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 15. (Anm.: Tritt mit 1.1.2011 in Kraft.)
-- 16. (Anm.: Tritt mit 1.1.2011 in Kraft.)
+- 8. „Abholung“ das Einsammeln der Postsendungen durch einen Postdiensteanbieter;
+- 9. „Zustellung“ die Bearbeitungsschritte vom Sortieren in den Zustellzentren bis zur Aushändigung der Postsendungen an die Empfängerin oder den Empfänger;
+- 10. „Postsendung“ eine adressierte Sendung in der endgültigen Form, in der sie von einem Postdiensteanbieter im Inland übernommen wird. Es handelt sich dabei neben Briefsendungen zB um Bücher, Kataloge, Zeitungen und Zeitschriften sowie um Postpakete, die Waren mit oder ohne Handelswert enthalten;
+- 11. „Briefsendung“ eine Mitteilung in schriftlicher Form auf einem physischen Träger jeglicher Art, die befördert und an die von der Absenderin oder vom Absender auf der Sendung selbst oder ihrer Verpackung angegebene Anschrift zugestellt wird; Bücher, Kataloge, Zeitungen und Zeitschriften gelten nicht als Briefsendungen;
+- 12. „Einschreibsendung“ eine Postsendung, die durch den Postdiensteanbieter pauschal gegen Verlust, Entwendung oder Beschädigung versichert wird und bei der der Absenderin oder dem Absender, gegebenenfalls auf ihr oder sein Verlangen, eine Bestätigung über die Entgegennahme der Sendung und/oder ihre Aushändigung an die Empfängerin oder den Empfänger erteilt wird;
+- 13. „Wertsendungen“ eine Postsendung, die durch den Postdiensteanbieter in Höhe des von der Absenderin oder vom Absender angegebenen Wertes gegen Verlust, Entwendung oder Beschädigung versichert wird;
+- 14. „Absenderin“ oder „Absender“ die natürliche oder juristische Person, die Urheberin oder Urheber von Postsendungen ist;
+- 15. „Nutzerin“ oder „Nutzer“ die natürliche oder juristische Person, die einen Postdienst als Absenderin oder Absender oder als Empfängerin oder Empfänger in Anspruch nimmt;
+- 16. „Direktwerbung“ eine Sendung, die allein aus Anzeigen-, Marketing- oder Werbematerial besteht und, von Namen, Anschrift und Kennnummer des Empfängers sowie anderen, die Art der Mitteilung nicht verändernden Anpassungen abgesehen, eine identische Mitteilung an mindestens 100 Empfänger ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40112359","since":"2011-01-01"} -->
@@ -78,12 +81,15 @@ language_status: "official"
 **2. Abschnitt**
 **Universaldienst**
 **Begriff und Umfang**
-§ 6. (1) (Anm.: Tritt mit 1.1.2011 in Kraft.)
-(2) (Anm.: Tritt mit 1.1.2011 in Kraft.)
-(3) (Anm.: Tritt mit 1.1.2011 in Kraft.)
-(4) (Anm.: Tritt mit 1.1.2011 in Kraft.)
-(5) (Anm.: Tritt mit 1.1.2011 in Kraft.)
-(6) (Anm.: Tritt mit 1.1.2011 in Kraft.)
+§ 6. (1) Der Universaldienst ist ein Mindestangebot an Postdiensten, die allgemein zur Aufrechterhaltung der Grundversorgung der Nutzerinnen und Nutzer als notwendig angesehen werden, die flächendeckend im Bundesgebiet angeboten werden und zu denen alle Nutzerinnen und Nutzer zu einem erschwinglichen Preis Zugang haben. Die Verpflichtung zur Erbringung des Universaldienstes besteht nicht, soweit allgemeine Notstände die Postbeförderung hindern.
+(2) Der Universaldienst umfasst folgende Leistungen:
+- 1. Abholung, Sortierung, Transport und Zustellung von Postsendungen bis 2 kg,
+- 2. Abholung, Sortierung, Transport und Zustellung von Postpaketen bis 10 kg,
+- 3. Dienste für Einschreib- und Wertsendungen.
+(3) Der Universaldienst umfasst sowohl im Inland als auch grenzüberschreitend jene Leistungen, die zur Aufrechterhaltung der Grundversorgung der Nutzerinnen und Nutzer notwendig sind. Als solche gelten jene Leistungen, bei denen die zu Grunde liegenden Verträge über die zu erbringenden Postdienste durch Aufgabe in Postbriefkästen oder durch Übergabe der Postsendungen an einem anderen Zugangspunkt abgeschlossen werden. Jedenfalls vom Universaldienst mit umfasst sind Zeitungen und Zeitschriften betreffende Postdienste.
+(4) Der Universaldienst umfasst nicht Retourpakete, das sind Pakete, welche auf Grund einer Vereinbarung zwischen Absenderin oder Absender und Postdiensteanbieter gegebenenfalls von der Empfängerin oder vom Empfänger an die Absenderin oder den Absender unfrei zurückgeschickt werden können.
+(5) Im Rahmen des Universaldienstes ist vom Betreiber zu gewährleisten, dass den Nutzerinnen und Nutzern ständig Postdienste flächendeckend zu allgemein erschwinglichen Preisen und in einer solchen Qualität angeboten werden, dass den Bedürfnissen der Nutzerinnen und Nutzer durch eine entsprechende Dichte an Abhol- und Zugangspunkten sowie durch die Abhol- und Zustellfrequenz entsprochen wird. Soweit vergleichbare Voraussetzungen gegeben sind, sind gleiche Leistungen für die Nutzerinnen und Nutzer zu erbringen. Bei der Erbringung des Universaldienstes ist auf technische Entwicklungen sowie auf gesamtwirtschaftliche, regionale und soziale Aspekte sowie auf die Nachfrage der Nutzerinnen und Nutzer Rücksicht zu nehmen.
+(6) Ausstattung, Beschaffenheit und Maße der im Rahmen des Universaldienstes zu befördernden Postsendungen haben den Bestimmungen des Weltpostvertrages und der sonstigen Abkommen des Weltpostvereines zu entsprechen. Die Bestimmungen des Weltpostvertrages und der sonstigen Abkommen des Weltpostvereines bleiben unberührt.
 (7) Der Universaldienstbetreiber hat der Regulierungsbehörde die folgenden Kennwerte für das vorangegangene Kalenderjahr schriftlich und in elektronisch verarbeitbarer Form zu übermitteln:
 - 1. Laufzeiten für Briefsendungen;
 - 2. Laufzeiten für Paketsendungen;
@@ -92,8 +98,8 @@ language_status: "official"
 - 5. Anzahl und Veränderungen bei Postbriefkästen;
 - 6. Anzahl der Reklamationen.
 Diese Information ist jährlich bis 1. März des Folgejahres vorzulegen.
-(8) (Anm.: Tritt mit 1.1.2011 in Kraft.)
-(9) (Anm.: Tritt mit 1.1.2011 in Kraft.)
+(8) Der Universaldienstbetreiber ist verpflichtet, den Universaldienst im Sinne der Bedürfnisse von Nutzerinnen und Nutzern weiter zu entwickeln und durch geeignete Maßnahmen und Vorschläge zur Sicherung der Versorgung mit Postdiensten und zur Weiterentwicklung des Universaldienstes beizutragen. In diesem Zusammenhang sind insbesondere längere Öffnungszeiten, bessere Erreichbarkeit und alle Möglichkeiten der Standortsicherung, insbesondere durch fremdbetriebene Post-Geschäftsstellen, zu prüfen.
+(9) Die Bundesministerin für Verkehr, Innovation und Technologie kann durch Verordnung für die dem Universaldienst zuzurechnenden Dienstleistungen nähere Bestimmungen erlassen, wie insbesondere über die Berichtspflicht an die Regulierungsbehörde und die Weiterentwicklung des Universaldienstes.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40112362","since":"2009-12-05"} -->
@@ -616,10 +622,10 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 <!-- {"label":"§ 59","id":"NOR40112414","since":"2011-01-01"} -->
 
 **Übergangsbestimmungen**
-§ 59. (1) (Anm.: Tritt mit 1.1.2011 in Kraft.)
-(2) Regulierungsbehörde für die in § 7 Abs. 6 dieses Bundesgesetzes genannten Aufsichtsmaßnahmen und die in § 6 Abs. 7 sowie § 43 Abs. 1 und 5 dieses Bundesgesetzes genannten Aufgaben ist ab dem Zeitpunkt des Inkrafttretens dieser Bestimmungen (§ 64 Abs. 2) die gemäß § 25a Abs. 5 Postgesetz 1997 zuständige Telekom-Control-Kommission.
+§ 59. (1) Die gemäß § 10 Postgesetz 1997 genehmigten Entgelte gelten als veröffentlichte Einzelsendungsentgelte gemäß § 22.
+(Anm.: Abs. 2 ist mit 31.12.2010 außer Kraft getreten.)
 (3) Der gemäß § 43 einzurichtende Post-Geschäftsstellen-Beirat hat sich innerhalb von zwei Monaten ab Inkrafttreten dieser Bestimmung (§ 64 Abs. 2) zu konstituieren. Die gemäß § 43 Abs. 2 vorzunehmenden Entsendungen haben so zeitgerecht stattzufinden, dass die Einrichtung des Post-Geschäftsstellen-Beirates innerhalb dieser Frist sichergestellt ist.
-(4) Beschwerden betreffend Leistungsmängel, die sich auf das Erbringen des Universaldienstes insgesamt oder in Einzelfällen beziehen, können von Ländern oder Gemeinden sowie von gesetzlichen Interessensvertretungen an die gemäß § 25a Abs. 5 Postgesetz 1997 zuständige Telekom-Control-Kommission herangetragen werden. Die RTR-GmbH hat die Beschwerden zu überprüfen. Ergibt die Überprüfung Grund zur Annahme, dass der Universaldienst beeinträchtigt sein könnte, so hat sie die Beschwerde ohne unnötigen Aufschub an die Telekom-Control-Kommission weiterzuleiten. Diese hat entsprechende Aufsichtsmaßnahmen einzuleiten. Der Beschwerdeführer ist über das Ergebnis der Überprüfung zu informieren.
+(Anm.: Abs. 4 ist mit 31.12.2010 außer Kraft getreten.)
 (5) § 34 Abs. 8 findet auf zum Zeitpunkt des Inkrafttretens dieser Bestimmung (§ 64 Abs. 1) bestehende Hausbrieffachanlagen, die lediglich die in § 34 Abs. 2 Z 2 vorgesehene Beschaffenheit eines geeigneten Eingriffsschutzes nicht aufweisen, ansonsten aber den Anforderungen gemäß § 34 Abs. 2, 4 und 5 entsprechen, keine Anwendung.
 
 ## § 60
