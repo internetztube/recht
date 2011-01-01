@@ -69,7 +69,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40120616","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40124640","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -1165,7 +1165,7 @@ Sind die zugrunde liegenden Forderungen selbst Verbriefungspositionen, haben die
 - 4. die geschäftsspezifische Definition des Ausfalls.
 
 ## § 22g
-<!-- {"label":"§ 22g","id":"NOR40081112","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 22g","id":"NOR40123886","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 **Kreditrisikomindernde Techniken**
 § 22g. (1) Bei der Ermittlung der Bemessungsgrundlage für Kreditrisiken können Kreditinstitute oder Kreditinstitutsgruppen für die Zwecke der Ermittlung gewichteter Forderungsbeträge oder gegebenenfalls erwarteter Verlustbeträge kreditrisikomindernde Techniken verwenden, um das mit einer oder mehreren Forderungen verbundene Kreditrisiko durch dingliche oder persönliche Sicherheiten herabzusetzen. Dies gilt nicht für jene Forderungsklassen, für die Kreditinstitute gemäß § 22b Abs. 8 eigene Schätzungen der Verlustquote bei Ausfall und der Umrechnungsfaktoren verwenden; diese Kreditinstitute müssen jedoch die Anforderungen gemäß Abs. 4 Z 1 bis 3 erfüllen.
@@ -1216,7 +1216,7 @@ Die gewählte Methode ist durchgängig zu verwenden.
 Die Verfahren gemäß Z 1, die Kriterien gemäß Z 2 und 3 sowie die Festlegung der Laufzeiteninkongruenz gemäß Z 4 haben Anhang VIII, Teil 3 bis 6 der Richtlinie 2006/48/EG zu entsprechen; soweit in diesem Anhang eine Wahlmöglichkeit vorgesehen ist, hat die FMA vor Erlassung der Verordnung zur Art der Ausübung des Wahlrechtes die Zustimmung des Bundesministers für Finanzen einzuholen.
 
 ## § 22h
-<!-- {"label":"§ 22h","id":"NOR40081113","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 22h","id":"NOR40123887","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 **Anerkannte Sicherheiten**
 § 22h. (1) Zur Kreditrisikominderung können als Besicherung verwendet werden:
@@ -1650,7 +1650,7 @@ Das Ausmaß der Liquiditätsreserve ist jeweils zum Ende der Monate März, Juni,
 (14) Die FMA kann die in den Abs. 6 und 10 genannten flüssigen Mittel ersten und zweiten Grades im Wege einer Verordnung durch andere Werte gleicher Flüssigkeit ergänzen. Dabei ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40081129","since":"2007-01-01","amended_by":"BGBl. I Nr. 141/2006"} -->
+<!-- {"label":"§ 26","id":"NOR40123888","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 **8. Unterabschnitt: Offenlegungspflichten**
 **Offenlegungspflichten**
@@ -1989,16 +1989,17 @@ Die Auszahlung nach vorstehenden Bestimmungen ist nur zulässig, wenn nicht eine
 - 4. vor der Ausgabe von Scheckformularen an Jugendliche hat das Kreditinstitut die Ordnungsgemäßheit der bisherigen Kontogestion, insbesondere den gegenwärtigen Kontostand, zu prüfen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40107518","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40117776","since":"2011-01-01","amended_by":"BGBl. I Nr. 28/2010"} -->
 
 **Wertstellung**
-§ 37. (1) Kreditinstitute haben im Geldverkehr mit Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG Beträge taggleich, spätestens jedoch
-- 1. am auf die Verfügbarkeit folgenden Werktag auf dem Empfängerkonto zu berücksichtigen oder
-- 2. am auf die Verfügbarkeit folgenden Bankarbeitstag weiterzuleiten.
-(2) Die Verfügbarkeit tritt sofort ein bei Erhalt
-- 1. des Betrages oder
-- 2. des Zahlungsauftrages unter Berücksichtigung allfälliger Valutierungsaufträge.
-(3) Abweichend von Abs. 1 und 2 gelten im Anwendungsbereich gemäß § 1 Abs. 4 ZaDiG hinsichtlich der Überweisungsfrist § 42 ZaDiG und hinsichtlich der Wertstellung und Verfügbarkeit von Beträgen § 43 ZaDiG.
+§ 37. (1) Kreditinstitute haben im Geldverkehr mit Verbrauchern im Sinn des § 1 Abs. 1 Z 2 KSchG Beträge im Zusammenhang mit Spareinlagen, Kreditkonten oder Girokonten, sofern diese nicht unter den Anwendungsbereich der §§ 42 und 43 ZaDiG fallen,
+- 1. spätestens taggleich
+  - a) mit dem Eingang beim Empfängerinstitut auf dem Empfängerkonto oder
+  - b) mit der Entgegennahme von Bareinzahlungen am Verbraucherkonto
+wertzustellen, wenn der Betrag in derselben Währung einlangt, in der das Verbraucherkonto geführt wird und
+- 2. taggleich weiterzuleiten, wobei § 38 ZaDiG anzuwenden ist.
+Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbraucherkonto gutzuschreiben und verfügbar zu machen.
+(2) In allen übrigen Fällen des Geldverkehrs mit Verbrauchern, die weder unter Abs. 1 noch unter den Anwendungsbereich des ZaDiG fallen, haben Kreditinstitute die Beträge spätestens am auf die Verfügbarkeit folgenden Werktag auf dem Empfängerkonto zu berücksichtigen oder am auf die Verfügbarkeit folgenden Bankarbeitstag weiterzuleiten. Die Verfügbarkeit tritt sofort bei Erhalt des Betrages oder bei Erhalt des Zahlungsauftrages unter Berücksichtigung allfälliger Valutierungsaufträge ein.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40094662","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
@@ -2020,7 +2021,7 @@ Die Auszahlung nach vorstehenden Bestimmungen ist nur zulässig, wenn nicht eine
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40118560","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40123889","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 **X. Sorgfaltspflichten und Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
 **Allgemeine Sorgfaltspflichten**
@@ -2173,7 +2174,7 @@ Die FMA kann darüber hinaus mit Zustimmung des Bundesministers für Finanzen du
 (2) Jedenfalls ist den Kredit- und Finanzinstituten das Führen anonymer Konten und die Entgegennahme anonymer Spareinlagen untersagt; § 40 Abs. 5 bis 7 sind anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40118564","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40123202","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
 
 **Meldepflichten**
 § 41. (1) Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme,
@@ -2659,7 +2660,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 9. unter Wahrung der Amtsverschwiegenheit eine zusammenfassende Beschreibung der Ergebnisse der aufsichtlichen Überprüfung und eine Beschreibung der bei Verstößen gegen § 22d Abs. 10 und 11 und § 22f Abs. 3 bis 9 verhängten Maßnahmen in Form eines jährlichen Berichts bis spätestens 31. März des Folgejahres; eine laufende unterjährige Aktualisierung hat nicht zu erfolgen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40120633","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 70","id":"NOR40123892","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 § 70. (1) In ihrem Zuständigkeitsbereich als Bankenaufsichtsbehörde (§ 69 Abs. 1 Z 1 und 2) kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit zur Beaufsichtigung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2965,7 +2966,7 @@ in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidie
 (5) Die FMA hat den Ausschuss der europäischen Bankaufsichtsbehörden (CEBS) über die Tätigkeiten der Aufsichtskollegien, bei dem sie den Vorsitz führt, sowohl in Normal- als auch in Krisensituationen zu informieren und dem Ausschuss alle Informationen, die für die Zwecke der Konvergenz der Aufsichtstätigkeiten von besonderem Belang sind, vorbehaltlich § 77 Abs. 5 zu übermitteln.
 
 ## § 77c
-<!-- {"label":"§ 77c","id":"NOR40120639","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 77c","id":"NOR40123895","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 **Grenzüberschreitendes Entscheidungsverfahren**
 § 77c. (1) Die FMA hat jährlich die Angemessenheit der Eigenmittelausstattung einer Kreditinstitutsgruppe gemeinsam mit den übrigen zuständigen Behörden, die für die Beaufsichtigung der nachgeordneten Kreditinstitute mit Sitz in anderen Mitgliedstaaten zuständig sind, zu beurteilen und nach Abstimmung mit diesen Behörden über die Anwendung von Maßnahmen auf Grundlage der Beurteilung gemäß § 69 Abs. 2 und 3 auf konsolidierter Ebene und gemäß § 70 Abs. 4a zu entscheiden.
@@ -3230,7 +3231,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40118794","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
+<!-- {"label":"§ 93","id":"NOR40118796","since":"2011-01-01","amended_by":"BGBl. I Nr. 37/2010"} -->
 
 **XIX. Einlagensicherung und Anlegerentschädigung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen oder sicherungspflichtige Wertpapierdienstleistungen gemäß Abs. 2a durchführen, haben der Sicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Sicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2 und zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen gemäß Abs. 2a; § 7 Abs. 2 ist anzuwenden.
@@ -3776,7 +3777,7 @@ Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40120645","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 105","id":"NOR40124824","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
