@@ -604,7 +604,7 @@ worden ist.
 (2) Gemäß Abs. 1 Z 1 sind voranzusetzen:
 - 1. die Zeit, die
   - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband oder
-  - b) im Lehrberuf
+  - b) als Lehrkraft
     - aa) an einer inländischen öffentlichen Schule, Universität oder Hochschule oder
     - bb) an der Akademie der bildenden Künste oder
     - cc) an einer mit Öffentlichkeitsrecht ausgestatteten inländischen privaten Schule, Universität oder Hochschule oder
@@ -631,7 +631,8 @@ bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbil
 - 7. die Zeit
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Vertragsbedienstete der Entlohnungsgruppe l 2a 2 oder l 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 für entsprechend eingestufte Beamte als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist,
-  - c) eines abgeschlossenen Studiums an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
+  - c) eines abgeschlossenen Studiums an einer Pädagogischen Hochschule oder Hochschule für Agrar- und Umweltpädagogik Wien, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
+  - d) die Zeit eines abgeschlossenen Studiums, das für die Vertragsbedienstete oder den Vertragsbediensteten für eine Verwendung in den Entlohnungsgruppen l 2a 2 oder l 2a 1 gemäß Anlage 1 Z 24.3 oder Z 25.1 Abs. 4 lit. a bis c BDG 1979 vorgeschrieben war, bis zum Ausmaß der in lit. a vorgesehenen Zeit.
 - 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie oder einer Fachhochschule (Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993), das für den Vertragsbediensteten in der Entlohnungsgruppe v1 oder in einer der im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppen Aufnahmeerfordernis gewesen ist;
 - 9. (Anm.: aufgehoben durch BGBl. I Nr. 153/2009)
 (2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfasst
@@ -645,8 +646,7 @@ bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbil
   - 1. a) war auf dieses Doktoratsstudium weder das Universitätsgesetz 2002, das UniStG, noch das Allgemeine Hochschul-Studiengesetz anzuwenden oder
   - b) wird die Dauer des Doktoratsstudiums in den Studienvorschriften nicht genau festgelegt,
 ist gemäß Abs. 2 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zum Höchstausmaß von einem Jahr,
-- 2. wird die Dauer des Doktoratsstudiums in den Studienvorschriften genau festgelegt, ist gemäß Abs. 2 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zu der in den Studienvorschriften festgelegten Dauer
-für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
+- 2. wird die Dauer des Doktoratsstudiums in den Studienvorschriften genau festgelegt, ist gemäß Abs. 2 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zu der in den Studienvorschriften festgelegten Dauer für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
 (2c) Hat der Vertragsbedienstete nach einem Diplomstudium, auf das weder das Universitätsgesetz 2002, das UniStG, noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage zu Abs. 2a Z 3 vorgesehene Höchstausmaß.
 (2d) Das Doktoratsstudium ist gemäß Abs. 2 Z 8 in der nach den Abs. 2b oder 2c maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse für gleichartig eingestufte Beamte lediglich den Abschluß des entsprechenden Diplom- oder Magisterstudiums vorschreiben.
 (2e) Bei der Berücksichtigung von Studienzeiten nach Abs. 2 Z 7 und 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
@@ -2854,8 +2854,9 @@ nicht auf die dreijährige Verjährungsfrist des § 18a dieses Bundesgesetzes an
 <!-- {"label":"§ 82b","id":"NOR40125785","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Erholungsurlaub**
-§82b. (1) §27a Abs.7 in der Fassung des Bundesgesetzes BGBl.I Nr.53/2007 ist auf Dienstverhältnisse anzuwenden, die nach In-Kraft-Treten dieser Bestimmung begründet werden.
-(2) Vertragsbediensteten, die bis zum 31.Dezember 2010 einen Urlaubsanspruch gemäß §27a Abs.1 Z2 im Ausmaß von 240 Stunden erworben haben, bleibt dieses Urlaubsausmaß auch nach Inkrafttreten des §27a Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 gewahrt. Auf die gemäß §27a Abs.6 in der bis zum 31.Dezember 2010 geltenden Fassung für die Berechnung des Dienstalters maßgebende Vorrückung ist die mit Bundesgesetz BGBl.I Nr.82/2010 erfolgte Neuregelung der Vorrückung nicht anzuwenden.
+§ 82b. (1) § 27a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 ist auf Dienstverhältnisse anzuwenden, die nach In-Kraft-Treten dieser Bestimmung begründet werden.
+(2) Vertragsbediensteten, die bis zum 31. Dezember 2010 einen Urlaubsanspruch gemäß § 27a Abs. 1 Z 2 im Ausmaß von 240 Stunden erworben haben, bleibt dieses Urlaubsausmaß auch nach Inkrafttreten des § 27a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2010 gewahrt. Auf die gemäß § 27a Abs. 6 in der bis zum 31. Dezember 2010 geltenden Fassung für die Berechnung des Dienstalters maßgebende Vorrückung ist die mit Bundesgesetz BGBl. I Nr. 82/2010 erfolgte Neuregelung der Vorrückung nicht anzuwenden.
+(3) Vertragsbediensteten, die in den Jahren 2011 bis 2013 einen Urlaubsanspruch von 240 Stunden nach § 27a Abs. 1 Z 2 in der bis zum Ablauf des 31. Dezember 2010 geltenden Fassung des Bundesgesetzes BGBl. I Nr. 147/2008 erworben hätten, bleibt dieser erhöhte Urlaubsanspruch gewahrt. Auf die gemäß § 27a Abs. 6 in der bis zum 31. Dezember 2010 geltenden Fassung für die Berechnung des Dienstalters maßgebende Vorrückung ist die mit Bundesgesetz BGBl. I Nr. 82/2010 erfolgte Neuregelung der Vorrückung nicht anzuwenden.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40019881","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
