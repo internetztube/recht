@@ -78,9 +78,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Der Anspruch auf die Ausgleichszahlung geht auf die Kinder, für die sie zu gewähren ist, über, wenn der Anspruchsberechtigte vor rechtzeitiger Geltendmachung des Anspruches gestorben ist. Sind mehrere anspruchsberechtigte Kinder vorhanden, ist die Ausgleichszahlung durch die Anzahl der anspruchsberechtigten Kinder zu teilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40092586","since":"2008-01-01","amended_by":"BGBl. I Nr. 90/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40124752","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§ 5. (1) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 18. Lebensjahr vollendet hat und in dem es ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 9 000 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens des Kindes bleiben außer Betracht:
+§ 5. (1) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 18. Lebensjahr vollendet hat und in dem es ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 10 000 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens des Kindes bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht; hiebei bleibt das zu versteuernde Einkommen für Zeiträume nach § 2 Abs. 1 lit. d unberücksichtigt,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse.
@@ -89,7 +89,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40092588","since":"2008-01-01","amended_by":"BGBl. I Nr. 90/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40124753","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -106,7 +106,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - f) In dem Monat, in dem sie das 26. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 27. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; Vollwaisen die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
 - g) erheblich behindert sind (§ 8 Abs. 5), das 27. Lebensjahr noch nicht vollendet haben und für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; § 2 Abs. 1 lit. b zweiter bis letzter Satz sind nicht anzuwenden,
 - h) sich in dem Monat, in dem sie das 26. Lebensjahr vollenden, in Berufsausbildung befinden und die vor Vollendung des 26. Lebensjahres ein Kind geboren haben oder an dem Tag, an dem sie das 26. Lebensjahr vollenden, schwanger sind, bis längstens zur Vollendung des 27. Lebensjahres; Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer.
-(3) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 18. Lebensjahr vollendet hat und in dem sie ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 9 000 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens der Vollwaise bleiben außer Betracht:
+(3) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 18. Lebensjahr vollendet hat und in dem sie ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 10 000 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens der Vollwaise bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht; hiebei bleibt das zu versteuernde Einkommen für Zeiträume nach § 2 Abs. 1 lit. d unberücksichtigt,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse.
@@ -135,9 +135,13 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den September dieses Kalenderjahres um 100 €.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40022121","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40124755","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§ 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 2002 beträgt der Mehrkindzuschlag 36,4 € monatlich für das dritte und jedes weitere Kind.
+§ 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 2011 beträgt der Mehrkindzuschlag 20 € (Anm. 1) monatlich für das dritte und jedes weitere Kind.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 21,2 €
+gemäß BGBl. II Nr. 328/2023 für 2024: 23,3 €
+gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40092590","since":"2008-01-01","amended_by":"BGBl. I Nr. 90/2007"} -->
