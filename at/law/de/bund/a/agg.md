@@ -1,0 +1,137 @@
+---
+title: "Arbeit-und-Gesundheit-Gesetz"
+short: "AGG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 111/2010"
+source_id: "20007058"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Arbeit-und-Gesundheit-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40124437","since":"2011-01-01"} -->
+
+**Ziel**
+§ 1. (1) Ziel dieses Bundesgesetzes ist der möglichst langfristige Erhalt der Arbeits- oder Erwerbsfähigkeit erwerbstätiger und arbeitsloser Personen. Zur Erreichung dieses Ziels ist ein flächendeckendes niederschwelliges Informations-, Beratungs- und Unterstützungsangebot zu schaffen. Dieses hat zielgerichtete Informationen über gesundheitsfördernde Themen des Arbeitslebens zur Verfügung zu stellen und einer frühzeitigen Interventionsmöglichkeit bei gesundheitlichen Problemen erwerbstätiger und arbeitsloser Personen zu dienen. Bei Bedarf sollen mittels Case-Managements Maßnahmen zur frühzeitigen Lösung gesundheitlicher Probleme entwickelt werden. Arbeitgeberinnen und Arbeitgeber sollen bei der Entwicklung und Festigung einer gesundheitsförderlichen betrieblichen Arbeitswelt unterstützt werden.
+(2) Das Informations-, Beratungs- und Unterstützungsangebot hat sich insbesondere an beschäftigte und arbeitslose Personen, deren gesundheitlicher Zustand auf eine künftige Erwerbsunfähigkeit schließen lässt, zu richten. Das Informations-, Beratungs- und Unterstützungsangebot richtet sich auch an Arbeitgeberinnen und Arbeitgeber, die einen diesbezüglichen Informationsbedarf äußern.
+(3) Die Inanspruchnahme des Informations-, Beratungs- und Unterstützungsangebots ist freiwillig.
+(4) Das Informations-, Beratungs- und Unterstützungsangebot hat auch zur Bewusstseinsbildung für eine gesundheitsfördernde Arbeitswelt beizutragen. Dies schließt präventive Maßnahmen zur Gesundheitserhaltung ein.
+(5) Das Informations-, Beratungs- und Unterstützungsangebot hat alle Anforderungen des Gleichbehandlungs- und Antidiskriminierungsrechtes sowie die Grundsätze der geschlechtergerechten Haushaltsführung (Gender Budgeting) zu erfüllen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40124438","since":"2011-01-01"} -->
+
+**Zuständigkeit**
+§ 2. Für die Schaffung, Koordination und Aufrechterhaltung der organisatorischen Voraussetzungen für das Informations-, Beratungs- und Unterstützungsangebot ist das Bundessozialamt zuständig. Das Bundessozialamt kann sich bei der Aufgabenerfüllung Dritter (Dienstleister) bedienen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40124439","since":"2011-01-01"} -->
+
+**Steuerungsgruppe und Beirat**
+§ 3. (1) Beim Bundessozialamt werden eine Steuerungsgruppe und ein Beirat eingerichtet.
+(2) Die Steuerungsgruppe besteht aus je einem Mitglied der folgenden Institutionen:
+- 1. Bundesministerium für Arbeit, Soziales und Konsumentenschutz;
+- 2. Bundesministerium für Finanzen;
+- 3. Bundesministerium für Gesundheit;
+- 4. Bundesministerium für Wirtschaft, Familie und Jugend;
+- 5. Allgemeine Unfallversicherungsanstalt;
+- 6. Pensionsversicherungsanstalt;
+- 7. einem Vertreter bzw. einer Vertreterin der Krankenversicherungsträger;
+- 8. Arbeitsmarktservice.
+(3) Der Beirat besteht aus je einem Mitglied der folgenden Institutionen:
+- 1. Bundesarbeitskammer;
+- 2. Wirtschaftskammer Österreich;
+- 3. Österreichischer Gewerkschaftsbund;
+- 4. Landwirtschaftskammer Österreich;
+- 5. Österreichischer Landarbeiterkammertag;
+- 6. Vereinigung der österreichischen Industrie;
+- 7. Arbeitsinspektion;
+- 8. Österreichische Arbeitsgemeinschaft für Rehabilitation.
+(4) Die in den Abs. 2 und 3 genannten Institutionen sind berechtigt, je ein Mitglied und für jedes Mitglied im Verhinderungsfall ein stellvertretendes Mitglied zu entsenden. Die entsendeten Mitglieder (stellvertretenden Mitglieder) sind zur Amtsverschwiegenheit verpflichtet.
+(5) Die Mitglieder und stellvertretenden Mitglieder der Steuerungsgruppe sowie des Beirates haben ihr Amt gewissenhaft und unparteiisch auszuüben. Die (stellvertretende) Mitgliedschaft ist ein Ehrenamt.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40124440","since":"2011-01-01"} -->
+
+**Organisation und Aufgaben von Steuerungsgruppe und Beirat**
+§ 4. (1) Den Vorsitz in der Steuerungsgruppe führt der Vertreter bzw. die Vertreterin des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz.
+(2) Die Funktionsdauer der Steuerungsgruppe beträgt jeweils vier Jahre. Nach Ablauf der Funktionsdauer hat die alte Steuerungsgruppe die Geschäfte so lange weiterzuführen, bis die neue Steuerungsgruppe zusammentritt. Die Zeit der Weiterführung der Geschäfte durch die alte Steuerungsgruppe wird auf die vierjährige Funktionsdauer der neuen Steuerungsgruppe angerechnet.
+(3) Die Mitglieder und stellvertretenden Mitglieder der Steuerungsgruppe können ihren Verzicht auf die Mitgliedschaft in der Steuerungsgruppe erklären. Weiters kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz auf Antrag der entsendenden Institution oder bei grober Pflichtverletzung ein Mitglied (stellvertretendes Mitglied) der Steuerungsgruppe vor Ablauf der Funktionsdauer abberufen. Bei Ausscheiden eines Mitglieds (stellvertretenden Mitglieds) haben die entsendenden Institutionen das Recht, für die verbleibende Zeit der vierjährigen Funktionsdauer ein anderes Mitglied (Ersatzmitglied) zu entsenden.
+(4) Die Steuerungsgruppe ist bei Anwesenheit von mehr als der Hälfte der stimmberechtigten Mitglieder beschlussfähig. Beschlüsse der Steuerungsgruppe bedürfen der Einstimmigkeit. Die Geschäftsordnung wird von der Steuerungsgruppe beschlossen und bedarf der Genehmigung des Bundesministers für Arbeit, Soziales und Konsumentenschutz.
+(5) Die Bürogeschäfte der Steuerungsgruppe sind vom Bundessozialamt zu führen.
+(6) Die Steuerungsgruppe hat folgende Aufgaben:
+- 1. Jährliche Berichterstattung an den Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Tätigkeiten der Träger des Informations-, Beratungs- und Unterstützungsangebots, insbesondere über vorhandene Versorgungslücken, die Folgewirkungen der Beratungsleistungen, die budgetäre Situation und Bewertungen hinsichtlich Gender und Diversity;
+- 2. Vorsorge für Öffentlichkeitsarbeit sowie eine Plattform für Wissenssicherung, die als Arbeitsinstrument für das Informations-, Beratungs- und Unterstützungsangebot dient;
+- 3. Controlling und jährliche Evaluierung des Informations-, Beratungs- und Unterstützungsangebots, wobei sich die Steuerungsgruppe Dritter bedienen kann;
+- 4. Vorsorge hinsichtlich der Qualitätssicherung des Informations-, Beratungs- und Unterstützungsangebots;
+- 5. Gewährleistung der Einhaltung der Ziele und des Wirkungscontrollings hinsichtlich der Gender- und Diversitätsgerechtigkeit und Steuerung der Programme im Sinne der gesetzlich geforderten Antidiskriminierung;
+- 6. Vorschlag zur Anpassung der Finanzierungsanteile (§ 6 Abs. 2 und 4);
+- 7. Mitwirkung an der Ausschreibung des Informations-, Beratungs- und Unterstützungsangebots im Wege der Abnahme des Leistungsverzeichnisses;
+- 8. Erstellung und Beschluss einer Geschäftsordnung.
+(7) Der Beirat hat beratende Funktion. Er ist vor wesentlichen Entscheidungen (insbesondere der jährlichen Berichterstattung gemäß Abs. 6 Z 1 sowie des Vorschlags zur Anpassung der Finanzierungsanteile gemäß Abs. 6 Z 6 anzuhören. Berichte (Evaluierungen, Controlling) über die Tätigkeiten der Träger des Informations-, Beratungs- und Unterstützungsangebots sind ihm zur Kenntnis zu bringen.
+(8) Die Behörden des Bundes, die Sozialversicherungsträger, der Hauptverband und das Arbeitsmarktservice haben der Steuerungsgruppe auf deren Verlangen vorhandene Informationen und Unterlagen, die zur Erfüllung ihrer Aufgaben erforderlich sind, zur Verfügung zu stellen. Dies darf nur in begründeten Ausnahmefällen, soweit die Aufgabenerfüllung sonst nicht möglich ist, personenbezogen erfolgen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40124441","since":"2011-01-01"} -->
+
+**Zusammenwirken**
+§ 5. Die Behörden des Bundes, die Träger der Sozialversicherung, der Hauptverband und das Arbeitsmarktservice haben bei der Vollziehung dieses Bundesgesetzes mit den Trägern des Informations-, Beratungs- und Unterstützungsangebots zusammen zu wirken.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40124442","since":"2011-01-01"} -->
+
+**Finanzierung**
+§ 6. (1) Die Finanzierung des mit diesem Bundesgesetz geschaffenen Informations-, Beratungs- und Unterstützungsangebots hat anteilig durch die Träger der Sozialversicherung, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu Lasten der Gebarung Arbeitsmarktpolitik und durch das Bundessozialamt zu erfolgen.
+(2) Ab dem ersten Jahr der Tätigkeit der Träger des Informations-, Beratungs- und Unterstützungsangebots sind die dafür erforderlichen Mittel durch die Sozialversicherungsträger in Höhe von 40 Prozent, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz zu Lasten der Gebarung Arbeitsmarktpolitik in Höhe von 40 Prozent und durch das Bundessozialamt in Höhe von 20 Prozent des Gesamtaufwandes für Personal- und Sachaufwendungen der Träger des Informations-, Beratungs- und Unterstützungsangebots bereitzustellen.
+(3) Die Sozialversicherungsträger, der Bundesminister für Arbeit, Soziales und Konsumentenschutz zu Lasten der Gebarung Arbeitsmarktpolitik und das Bundessozialamt sind ermächtigt, die erforderlichen Mittel für die Finanzierung des Informations-, Beratungs- und Unterstützungsangebots einzusetzen. Der Anteil der Sozialversicherungsträger ist zu einem Sechstel von den Trägern der Krankenversicherung, zu zwei Drittel von den Trägern der Pensionsversicherung und zu einem Sechstel von den Trägern der Unfallversicherung zu tragen. Der Hauptverband ist ermächtigt, die Finanzierungsanteile der einzelnen Sozialversicherungsträger festzulegen.
+(4) In jedem weiteren Tätigkeitsjahr sind die Finanzierungsanteile gemäß Abs. 2 nach den im Abs. 5 genannten Nutzungskriterien durch die Steuerungsgruppe neu zu berechnen. Auf Grundlage dieser Berechnung ist dem Bundesminister für Arbeit, Soziales und Konsumentenschutz ein Vorschlag zur Neuverteilung der Finanzierungsanteile vorzulegen. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Neuverteilung der Finanzierungsanteile im Einvernehmen mit dem Bundesminister für Gesundheit fest zu setzen. Die Festsetzung der Finanzierungsanteile ist im Internet auf der Homepage des Bundesamts für Soziales und Behindertenwesen kundzumachen.
+(5) Die Mittelaufbringung ändert sich auf Basis der im Vorjahr verzeichneten Nutzung des Informations-, Beratungs- und Unterstützungsangebots. Die Personen, die die Information, Beratung und Unterstützung in Anspruch genommen haben, sind den finanzierenden Institutionen und Sozialversicherungsträgern wie folgt zuzurechnen:
+- 1. Personen, die die Voraussetzungen des § 2 Abs. 1 BEinstG erfüllen (begünstigte Behinderte), sind dem Bundessozialamt zuzurechnen.
+- 2. Personen, die zum Zeitpunkt der Inanspruchnahme des Informations-, Beratungs- und Unterstützungsangebots beim Arbeitsmarktservice als arbeitslos oder arbeitsuchend vorgemerkt sind und nicht unter Z 1 fallen, sind dem Arbeitsmarktservice zuzurechnen.
+- 3. Alle anderen Personen, die nicht unter Z 1 und 2 fallen, sind den Sozialversicherungsträgern zuzurechnen.
+(6) Änderungen der Nutzung des Informations-, Beratungs- und Unterstützungsangebots, die fünf Prozentpunkte der Vorjahresnutzung nicht über- oder unterschreiten, führen zu keiner Änderung der Finanzierungsanteile.
+(7) Die Grundsätze der geschlechtergerechten Haushaltsführung (Gender Budgeting) sind zu beachten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40124443","since":"2011-01-01"} -->
+
+**Träger des Informations-, Beratungs- und Unterstützungsangebots**
+§ 7. (1) Unbeschadet berufsspezifischer Befugnisse und Verpflichtungen dürfen die Träger des Informations-, Beratungs- und Unterstützungsangebots folgende Daten über die in die Beratung oder in ein Case Management übernommenen Personen verarbeiten, sofern dies für die Zielerreichung erforderlich ist und für sensible Daten (Z 12, 13) eine ausdrückliche Zustimmung der die Beratung aufsuchenden Personen vorliegt:
+- 1. Namen (Vornamen, Familiennamen, frühere Namen, einschließlich allfälliger Grade oder Titel);
+- 2. Anschrift;
+- 3. Telefon- und Faxnummer, EMail-Adresse;
+- 4. Geburtsdatum;
+- 5. Staatsbürgerschaft;
+- 6. Geschlecht;
+- 7. Familienstand;
+- 8. Angaben zum Status der Person (zB erwerbstätig, arbeitslos, Pensionist, selbstversichert, Zugehörigkeit zum Kreis der begünstigten Behinderten gemäß § 2 Abs. 1 BEinstG);
+- 9. Abgeschlossene Ausbildung;
+- 10. Ausgeübte berufliche Tätigkeit;
+- 11. Zuständige Sozialversicherungsträger;
+- 12. Angaben über den Grund der Inanspruchnahme der Beratung (zB Art und Schwere der gesundheitlichen Einschränkungen);
+- 13. Angaben über vereinbarte Verbesserungsmaßnahmen (zB Art und Dauer der die Gesundheit verbessernden Maßnahmen);
+- 14. Angaben über den Beratungs- und Betreuungsverlauf (zB Art, Beginn, Dauer und Beendigung);
+- 15. Angaben über Ergebnisse einer Nachprüfung im Falle einer Evaluierung von Maßnahmen.
+(2) Von den Trägern des Informations-, Beratungs- und Unterstützungsangebots dürfen Auskünfte über die die Beratung in Anspruch nehmenden Personen nur mit deren ausdrücklichen Zustimmung eingeholt oder weitergegeben werden. Die verarbeiteten Daten dürfen, soweit dies nicht nach den folgenden Absätzen ausdrücklich vorgesehen ist, nicht an Dritte übermittelt werden.
+(3) Die in Abs. 1 angeführten Daten sind vom jeweiligen Träger des Informations-, Beratungs- und Unterstützungsangebots dem Bundessozialamt regelmäßig in nicht personenbezogener Form zu überlassen.
+(4) Die Träger des Informations-, Beratungs- und Unterstützungsangebots dürfen Daten über Arbeitgeberinnen und Arbeitgeber, die die Beratung in Anspruch nehmen, insbesondere Angaben über die Betriebsgröße, Branche, Anzahl der Arbeitnehmerinnen und Arbeitnehmer, die konkrete Problemlage und den Beratungsverlauf verarbeiten, sofern dies für die Zielerreichung erforderlich ist und ihnen diese Daten von den Arbeitgeberinnen und Arbeitgebern bekanntgegeben werden. Ohne Zustimmung der die Beratung in Anspruch nehmenden Arbeitgeberinnen und Arbeitgeber dürfen weder Auskünfte eingeholt noch die verarbeiteten Daten an Dritte, ausgenommen für Zwecke wissenschaftlicher oder statistischer Untersuchungen, die keine personenbezogenen Ergebnisse zum Ziel haben, übermittelt werden. Eine Überlassung an das Bundessozialamt ist zulässig.
+(5) Zum Zweck der Prüfung der auftragsgemäßen Durchführung der Dienstleistung darf das Bundessozialamt, soweit dies erforderlich ist, Einsicht in die personenbezogenen Daten, ausgenommen Gesundheitsdaten gemäß Abs. 1 Z 12 und Z 13, nehmen.
+(6) Sämtliche von den Trägern des Informations-, Beratungs- und Unterstützungsangebots verarbeiteten personenbezogenen und betriebsspezifischen Daten sind, sobald sie nicht mehr benötigt werden, spätestens aber drei Jahre nach Beendigung der Beratungsleistung oder des Case Managements, zu löschen.
+(7) Die Mitarbeiterinnen und Mitarbeiter der Träger des Informations-, Beratungs- und Unterstützungsangebots sind, soweit gesetzlich nichts anderes bestimmt ist, zur Verschwiegenheit über alle ihnen aus ihrer dienstlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet. Die Verpflichtung zur Verschwiegenheit bleibt auch nach Beendigung des Dienstverhältnisses aufrecht.
+(8) Die Betreuung einer die Beratung aufsuchenden Einzelperson und einer Arbeitgeberin bzw. eines Arbeitgebers, in dem diese Person tätig ist, durch denselben Berater bzw. dieselbe Beraterin ist unzulässig. In jenen Fällen, in denen das Beratungsersuchen der Arbeitgeberin bzw. des Arbeitgebers und die Probleme der betreuten Einzelperson ursächlich miteinander verbunden sind, darf die Betreuung – sofern dies zweckmäßig ist und mit dem Einverständnis der betreuten Person erfolgt – durch einen Case Manager bzw. eine Case Managerin zusammengeführt werden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40124444","since":"2011-01-01"} -->
+
+**Vollziehung**
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz, in Angelegenheiten der Kranken- und Unfallversicherungsträger im Einvernehmen mit dem Bundesminister für Gesundheit, betraut.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40124445","since":"2011-01-01"} -->
+
+**Inkrafttreten**
+§ 9. Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
