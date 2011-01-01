@@ -153,12 +153,6 @@ versehen zu können. Dazu muss er glaubhaft machen, dass er Dienst in einer von 
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 788/1996)
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 106/2005)
 
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR40122077","since":"2010-11-01"} -->
-
-**Verlängerung durch Vereinbarung**
-§7a. Sofern Zivildienstpflichtige mit dem Rechtsträger gemäß §8 Abs.1 eine Vereinbarung über eine Beschäftigung für die Zeit unmittelbar im Anschluss an die Ableistung des ordentlichen Zivildienstes schließen und der Abschluss einer solchen Vereinbarung der Zivildienstserviceagentur bereits vor Beendigung des ordentlichen Zivildienstes gemeldet wird, gewährt der Bund für den Zivildienstpflichtigen für die Dauer von drei Monaten eine Freiwilligenförderung. Diese beträgt bei einem Rechtsträger gemäß §28 Abs.4 Z1 500 Euro pro Monat, bei einem Rechtsträger gemäß §28 Abs.4 Z2 335 Euro pro Monat und ist dem Zivildienstpflichtigen zur Gänze auszubezahlen. Dieser Betrag erhöht sich für den Fall, dass der Zivildienstpflichtige Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe bezogen hat und die Voraussetzungen weiterhin vorliegen, um den zuletzt aus diesen Titeln bezogenen Betrag. §25a Abs.3 gilt sinngemäß. Die Auflösung einer derartigen Vereinbarung innerhalb der drei Monate ist der Zivildienstserviceagentur unverzüglich zu melden.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40122078","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
 
@@ -386,12 +380,12 @@ verfügt werden. Abschnitt VI ist anzuwenden, § 14 hingegen nicht.
 § 23b. Dem Zivildienstleistenden kann vom Vorgesetzten in dringenden Fällen, insbesondere aus familiären oder sonstigen persönlichen Gründen, unbeschadet des Anspruches nach § 23a, eine Dienstfreistellung im unbedingt notwendigen Ausmaß, höchstens jedoch bis zu einer Woche, bewilligt werden.
 
 ## § 23c
-<!-- {"label":"§ 23c","id":"NOR40122090","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 23c","id":"NOR40124643","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§23c. (1) Ist ein Zivildienstleistender verhindert, seinen Dienst zu versehen, so hat er die hiefür maßgebenden Gründe unverzüglich seinem Vorgesetzten (§38 Abs.5) oder einer hiefür von der Einrichtung beauftragten Person anzuzeigen und den Grund der Verhinderung in entsprechender Weise glaubhaft zu machen.
+§ 23c. (1) Ist ein Zivildienstleistender verhindert, seinen Dienst zu versehen, so hat er die hiefür maßgebenden Gründe unverzüglich seinem Vorgesetzten (§ 38 Abs. 5) oder einer hiefür von der Einrichtung beauftragten Person anzuzeigen und den Grund der Verhinderung in entsprechender Weise glaubhaft zu machen.
 (2) Im Falle der Dienstverhinderung durch Krankheit ist der Zivildienstleistende verpflichtet,
 - 1. seinem Vorgesetzten den Ort seines Aufenthaltes während der Dienstverhinderung bekanntzugeben und
-- 2. sich spätestens am nächstfolgenden Werktag der Untersuchung durch einen Arzt zu unterziehen und die von ihm ausgestellte Bescheinigung über Art und voraussichtliche Dauer der Erkrankung innerhalb von zwei weiteren Tagen der Einrichtung zu übermitteln sowie
+- 2. sich spätestens am nächstfolgenden Werktag der Untersuchung durch einen Arzt zu unterziehen und die von ihm ausgestellte Bescheinigung über Art und voraussichtliche Dauer der Erkrankung spätestens an dem der Untersuchung folgenden Tag der Einrichtung zu übermitteln sowie
 - 3. sich im Falle einer Dienstverhinderung über Auftrag des Vorgesetzten einer Untersuchung durch einen Vertrauensarzt der Einrichtung zu unterziehen.
 (3) Hat der Vorgesetzte begründete Zweifel an der Dienstfähigkeit eines Zivildienstleistenden, so kann er diesem auftragen, sich unverzüglich einer Untersuchung durch einen Vertrauensarzt der Einrichtung zu unterziehen.
 
@@ -491,15 +485,15 @@ Zuschlag: € 144,00)
 (3) Dienstort im Sinne dieses Bundesgesetzes ist jene Ortsgemeinde, in der der Zivildienstleistende seinen Dienst regelmäßig beginnt und beendet.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40104171","since":"2009-01-01","amended_by":"BGBl. I Nr. 5/2009"} -->
+<!-- {"label":"§ 28","id":"NOR40124644","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§28. (1) Die Rechtsträger der Einrichtungen haben dafür Sorge zu tragen, dass die Zivildienstleistenden angemessen verpflegt werden, sie die für die Leistung des Zivildienstes erforderliche Ausbildung, Bekleidung samt deren Reinigung erhalten, die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz - ASVG, BGBl. Nr.189/1955, vorgesehenen Leistungen entrichtet werden und ihnen die Pauschalvergütung gemäß §25a geleistet wird.
-(2) Die Rechtsträger der Einrichtungen haben dem Bund eine monatliche Vergütung von 95Euro je Zivildienstleistendem zu leisten.
-(3) Rechtsträger von Einrichtungen, die Dienstleistungen im Rettungswesen, in der Katastrophenhilfe, in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft erbringen, sind von der Vergütungsleistung nach Abs.2 ausgenommen, es sei denn, es handelt sich um eine Einrichtung einer Gebietskörperschaft oder eines Rechtsträgers, den eine Gebietskörperschaft durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen beherrscht. Als solche Beherrschung gilt nicht, wenn der Rechtsträger die Dienstleistung - ohne sonst an die Gebietskörperschaft gebunden zu sein - für diese auf Grund eines Vertrages erbringt.
-(4) Der Bund hat den nach Abs.3 begünstigten Rechtsträgern ein Zivildienstgeld auszuzahlen. Dieses beträgt je Zivildienstleistendem und Monat für Dienst
-- 1. im Rettungswesen und in der Katastrophenhilfe 635Euro und
-- 2. in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, von Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft 445 Euro.
-(5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs.2 und 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs.4 geleistete Beträge sind entsprechend zurückzuzahlen.
+§ 28. (1) Die Rechtsträger der Einrichtungen haben dafür Sorge zu tragen, dass die Zivildienstleistenden angemessen verpflegt werden, sie die für die Leistung des Zivildienstes erforderliche Ausbildung, Bekleidung samt deren Reinigung erhalten, die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen entrichtet werden und ihnen die Pauschalvergütung gemäß § 25a geleistet wird.
+(2) Die Rechtsträger der Einrichtungen haben dem Bund eine monatliche Vergütung von 130 Euro je Zivildienstleistendem zu leisten.
+(3) Rechtsträger von Einrichtungen, die Dienstleistungen im Rettungswesen, in der Katastrophenhilfe, in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft erbringen, sind von der Vergütungsleistung nach Abs. 2 ausgenommen, es sei denn, es handelt sich um eine Einrichtung einer Gebietskörperschaft oder eines Rechtsträgers, den eine Gebietskörperschaft durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen beherrscht. Als solche Beherrschung gilt nicht, wenn der Rechtsträger die Dienstleistung – ohne sonst an die Gebietskörperschaft gebunden zu sein – für diese auf Grund eines Vertrages erbringt.
+(4) Der Bund hat den nach Abs. 3 begünstigten Rechtsträgern ein Zivildienstgeld auszuzahlen. Dieses beträgt je Zivildienstleistendem und Monat für Dienst
+- 1. im Rettungswesen und in der Katastrophenhilfe 600 Euro und
+- 2. in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, von Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft 410 Euro.
+(5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs. 2 und 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs. 4 geleistete Beträge sind entsprechend zurückzuzahlen.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40122093","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
@@ -551,9 +545,10 @@ Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 (2) Die dem Zivildienstleistenden gebührenden Geldleistungen sind so rechtzeitig zu überweisen, daß ihm diese spätestens an dem im § 32 Abs. 2 angeführten Auszahlungstermin zur Verfügung stehen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40122095","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40124645","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§33. Die Zivildienstleistenden und ihre Angehörigen sind nach Maßgabe des Allgemeinen Sozialversicherungsgesetzes - ASVG, BGBl. Nr.189/1955, kranken- und unfallversichert. Sie sind von dem Service-Entgelt für die e-card (§31c ASVG) und von der Rezeptgebühr (§136 Abs.3 ASVG) befreit.
+§ 33. (1) Die Zivildienstleistenden und ihre Angehörigen sind nach Maßgabe des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, kranken- und unfallversichert. Sie sind von dem Service-Entgelt für die ecard (§ 31c ASVG) und von der Rezeptgebühr (§ 136 Abs. 3 ASVG) befreit.
+(2) Der Zivildienstserviceagentur obliegen die An- und Abmeldungen der Zivildienstpflichtigen gemäß § 33 ASVG. Eine rückwirkende An- oder Abmeldung eines Zivildienstpflichtigen durch die Zivildienstserviceagentur ist nur zulässig, wenn eine rechtzeitige An- oder Abmeldung auf Grund von Verfahren nach diesem Bundesgesetz nicht möglich war.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40122096","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
@@ -962,17 +957,18 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Die in Abs. 1 genannten Wehrpflichtigen sind vom Bundesminister für Landesverteidigung über die neuerliche Möglichkeit der Abgabe einer Zivildiensterklärung rechtzeitig in Kenntnis zu setzen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40122109","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 76b","id":"NOR40124648","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1.März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. §23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
-(2) §2 Abs.2 und 4 zweiter Satz sowie §76a sind auch auf vor dem 1.Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
-(3) Die Anerkennung von Trägern gemäß §12b Abs.3 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl.I Nr.29/1998, verliert mit Ablauf des 31.Dezember 1997 ihre Gültigkeit. Zivildienstpflichtige, die ihren Dienst vor diesem Zeitpunkt begonnen haben, können ihn nach den bisher geltenden Bedingungen mit der Wirkung des §12b Abs.3 beenden; ein Kostenersatz nach §12b Abs.5 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl.I Nr.29/1998, kann für die gesamte Dauer der Dienstleistung gewährt werden.
-(4) Die mit Rechtsträgern von Einrichtungen abgeschlossenen Verträge verlieren mit Ablauf des 31.Dezember 1998 insoweit ihre Gültigkeit, als sie den Erfordernissen des §41 Abs.1 und 3 nicht entsprechen. Neu abzuschließende Verträge haben diesen Erfordernissen bereits ab 1.Jänner 1998 zu entsprechen.
-(5) Die mit Rechtsträgern gemäß §41 Abs.3 abgeschlossenen Verträge verlieren mit dem Ablauf des 31.Mai 2000 insoweit ihre Gültigkeit, als sie §41 Abs.2 nicht entsprechen.
-(6) Die mit Rechtsträgern gemäß §41 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl.I Nr.133/2000, geschlossenen Verträge verlieren mit Ablauf des 31.Dezember 2000 ihre Gültigkeit.
-(7) Sofern der Dienst gemäß §12b vor dem 1.Jänner 2001 angetreten wurde, ist der Bundesminister für Inneres ermächtigt, anerkannten Trägern die Kosten, die ihnen daraus entstanden sind, bis zum zuletzt mit Verordnung gemäß §12b Abs.8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl.I Nr.133/2000 festgesetzten Betrag zu ersetzen.
-(8) Vermögensrechtliche Ansprüche auf Grund des §28 Abs.1 verjähren, wenn diese nicht bis sechs Monate nach dem Ende der Ableistung des ordentlichen Zivildienstes geltend gemacht werden. Gleiches gilt für Ansprüche auf Freiwilligenförderung nach §7a, wenn diese nicht binnen sechs Monaten nach dem Ende des Verlängerungszeitraumes geltend gemacht werden.
+§ 76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. § 23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
+(2) § 2 Abs. 2 und 4 zweiter Satz sowie § 76a sind auch auf vor dem 1. Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
+(3) Die Anerkennung von Trägern gemäß § 12b Abs. 3 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 29/1998, verliert mit Ablauf des 31. Dezember 1997 ihre Gültigkeit. Zivildienstpflichtige, die ihren Dienst vor diesem Zeitpunkt begonnen haben, können ihn nach den bisher geltenden Bedingungen mit der Wirkung des § 12b Abs. 3 beenden; ein Kostenersatz nach § 12b Abs. 5 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 29/1998, kann für die gesamte Dauer der Dienstleistung gewährt werden.
+(4) Die mit Rechtsträgern von Einrichtungen abgeschlossenen Verträge verlieren mit Ablauf des 31. Dezember 1998 insoweit ihre Gültigkeit, als sie den Erfordernissen des § 41 Abs. 1 und 3 nicht entsprechen. Neu abzuschließende Verträge haben diesen Erfordernissen bereits ab 1. Jänner 1998 zu entsprechen.
+(5) Die mit Rechtsträgern gemäß § 41 Abs. 3 abgeschlossenen Verträge verlieren mit dem Ablauf des 31. Mai 2000 insoweit ihre Gültigkeit, als sie § 41 Abs. 2 nicht entsprechen.
+(6) Die mit Rechtsträgern gemäß § 41 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 133/2000, geschlossenen Verträge verlieren mit Ablauf des 31. Dezember 2000 ihre Gültigkeit.
+(7) Sofern der Dienst gemäß § 12b vor dem 1. Jänner 2001 angetreten wurde, ist der Bundesminister für Inneres ermächtigt, anerkannten Trägern die Kosten, die ihnen daraus entstanden sind, bis zum zuletzt mit Verordnung gemäß § 12b Abs. 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 133/2000 festgesetzten Betrag zu ersetzen.
+(8) Vermögensrechtliche Ansprüche auf Grund des § 28 Abs. 1 verjähren, wenn diese nicht bis sechs Monate nach dem Ende der Ableistung des ordentlichen Zivildienstes geltend gemacht werden.
 (9) Auf vermögensrechtliche Ansprüche auf Grund dieses Bundesgesetzes kann vom Anspruchsberechtigten jederzeit verzichtet werden.
+(10) Auf jene Verfahren betreffend Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, die vor dem 1. Juni 2011 bereits eingeleitet wurden, ist § 34 in der bis zum Ablauf des 31. Mai 2011 geltenden Fassung anzuwenden.
 
 ## § 76c
 <!-- {"label":"§ 76c","id":"NOR40124649","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -1017,20 +1013,20 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 § 76e. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich, soweit dies inhaltlich in Betracht kommt, auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12067046","since":"1998-01-10","amended_by":"BGBl. I Nr. 29/1998"} -->
+<!-- {"label":"§ 77","id":"NOR40124650","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§77. (1) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
-- 1. des §10 Abs.3, §37a Abs.3, §44, §45, §47, §52 Abs.2 sowie §54 Abs.1 die Bundesregierung;
-- 2. des §5 Abs.1 bis 3, 4 letzter Halbsatz, §6 Abs.5 sowie §76a Abs.2 der Bundesminister für Landesverteidigung.
-- 3. des §5a Abs.3 Z1 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres,
-- 4. des §38 Abs.4 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Arbeit und Soziales,
-- 5. des §12a Abs.1 der Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler,
-- 5a. des §12b Abs.5 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten.
-- 6. der §§5a Abs.2, 24, 42, 58 bis 60 und 71 der Bundesminister für Justiz.
-- 7. der §§33 und 35 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres,
-- 8. des §55 Abs.2 der Bundesminister für Arbeit und Soziales oder für öffentliche Wirtschaft und Verkehr, je nach Art der Einrichtung,
-- 9. der §§51 Abs.1 letzter Satz und Abs.2 zweiter Satz und 57 Abs.1 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
-- 10. des §72 entweder die Bundesregierung oder der Bundesminister für Finanzen oder der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, je nachdem, auf welche Gebühr oder Abgabe sich diese Bestimmung bezieht, und
+§ 77. (1) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
+- 1. des § 10 Abs. 3, § 37a Abs. 3, § 44, § 45, § 47, § 52 Abs. 2 sowie § 54 Abs. 1 die Bundesregierung;
+- 2. des § 5 Abs. 1 bis 3, 4 letzter Halbsatz, § 6 Abs. 5, § 34 Abs. 3 sowie § 76a Abs. 2 der Bundesminister für Landesverteidigung und Sport;
+- 3. des § 5a Abs. 3 Z 1 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres,
+- 4. des § 38 Abs. 4 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Arbeit und Soziales,
+- 5. des § 12a Abs. 1 der Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler,
+- 5a. des § 12b Abs. 5 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten.
+- 6. der §§ 5a Abs. 2, 24, 42, 58 bis 60 und 71 der Bundesminister für Justiz.
+- 7. der §§ 33 und 35 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres,
+- 8. des § 55 Abs. 2 der Bundesminister für Arbeit und Soziales oder für öffentliche Wirtschaft und Verkehr, je nach Art der Einrichtung,
+- 9. der §§ 51 Abs. 1 letzter Satz und Abs. 2 zweiter Satz und 57 Abs. 1 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
+- 10. des § 72 entweder die Bundesregierung oder der Bundesminister für Finanzen oder der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, je nachdem, auf welche Gebühr oder Abgabe sich diese Bestimmung bezieht, und
 - 11. der übrigen Bestimmungen der Bundesminister für Inneres
 betraut.
 (2) Mit der Wahrnehmung der dem Bund nach diesem Bundesgesetz als Träger von Privatrechten obliegenden Aufgaben ist der Bundesminister für Inneres betraut.
