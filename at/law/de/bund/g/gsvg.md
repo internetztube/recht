@@ -311,6 +311,7 @@ ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Kalende
 - 1. ausgenommen sind, können sich auf Antrag in der Krankenversicherung selbstversichern, wenn und solange sie eine freiberufliche Erwerbstätigkeit ausüben;
 - 2. ausgenommen waren und auf Grund einer freiberuflichen Erwerbstätigkeit eine nicht die Pflichtversicherung in der Krankenversicherung begründende Pension nach diesem Bundesgesetz, dem FSVG oder dem NVG 1972 und/oder eine Alters(Todes)versorgungsleistung aus einer Einrichtung ihrer gesetzlichen beruflichen Vertretung beziehen, können sich auf Antrag in der Krankenversicherung selbstversichern. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
 (2) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Pensionsversicherung ausgenommen und auf Grund einer freiberuflichen Erwerbstätigkeit gemäß § 2 Abs. 1 Z 4 pflichtversichert waren, können sich auf Antrag in der Krankenversicherung selbstversichern, wenn sie eine Alters(Todes)versorgungsleistung aus einer Einrichtung ihrer (vormaligen) gesetzlichen beruflichen Vertretung beziehen. Dies gilt auch für Bezieher einer Hinterbliebenenversorgungsleistung.
+(3) Personen, die nach § 14b Abs. 1 Z 1 pflichtversichert waren, nunmehr noch eine Erwerbstätigkeit ausüben, bei deren Ausübung sie auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung nach § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen sind, und die andere Erwerbstätigkeit, die die Pflichtversicherung in der Krankenversicherung begründet hat, aufgegeben haben, sind in der Krankenversicherung selbstversichert, wenn und solange sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung beigetreten sind.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR12117771","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
@@ -327,9 +328,9 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 <!-- {"label":"§ 14c","id":"NOR40123276","since":"2011-01-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Beginn und Ende der Selbstversicherung**
-§ 14c. (1) Die Selbstversicherung gemäß § 14a beginnt mit dem Zeitpunkt, den der Versicherte wählt.
+§ 14c. (1) Die Selbstversicherung nach § 14a beginnt mit dem Zeitpunkt, den der Versicherte wählt. Im Falle des § 14a Abs. 3 beginnt sie im Anschluss an eine Pflichtversicherung nach § 14b Abs. 1 Z 1.
 (2) Die Selbstversicherung endet
-- 1. im Falle des § 14a Abs. 1 Z 1 mit dem Letzten des Kalendermonates, in dem die Kammermitgliedschaft endet;
+- 1. im Falle des § 14a Abs. 1 Z 1 und Abs. 3 mit dem Letzten des Kalendermonates, in dem die Kammermitgliedschaft endet; im Falle des § 14a Abs. 3 auch mit dem Letzten des Kalendermonates, in dem der/die Versicherte einer Krankenvorsorgeeinrichtung seiner gesetzlichen beruflichen Vertretung beigetreten ist.
 - 2. im Falle des § 14a Abs. 1 Z 2 und Abs. 2 mit dem Wegfall der Pension bzw. der Altersversorgungsleistung oder mit dem Tod des Pensions- bzw. Versorgungsleistungsbeziehers;
 - 3. wenn eine Pflichtversicherung nach § 14b eintritt.
 
@@ -356,7 +357,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
-- 1. gemäß den §§ 14a Abs. 1 Z 1 sowie 14b Abs. 1 und Abs. 3 als Beitrag 7,05%,
+- 1. gemäß den §§ 14a Abs. 1 Z 1 und Abs. 3 sowie 14b Abs. 1 und Abs. 3 als Beitrag 7,05%,
 - 2. gemäß den §§ 14a Abs. 1 Z 2 und 14b Abs. 2, sofern sie auf Grund ihrer freiberuflichen Erwerbstätigkeit auch von der Pensionsversicherung gemäß § 5 ausgenommen waren, als Beitrag 7,05%, in allen übrigen Fällen 6,4% und
 - 3. gemäß § 14a Abs 2 als Beitrag 6,4%
 der Beitragsgrundlage zu leisten.
