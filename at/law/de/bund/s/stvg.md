@@ -633,11 +633,11 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (6) Die Exekutionsordnung regelt, inwieweit der Anspruch auf Arbeitsvergütung sowie daraus herrührende Beträge übertragen, gepfändet oder verpfändet werden dürfen. Der Abs. 2 sowie die §§ 54a und 113 bleiben unberührt.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40059309","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 54a","id":"NOR40124610","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§54a. (1) Dem Strafgefangenen stehen das Hausgeld sowie die Hälfte der Rücklage auch für Leistungen an unterhaltsberechtigte Angehörige oder an Personen, die durch die strafbare Handlung in ihren Rechten verletzt worden sind, sowie zur Schuldentilgung zur Verfügung.
-(2) Strafgefangene, die eine Freiheitsstrafe mit einer Strafzeit von mehr als einem Jahr zu verbüßen haben, sind bei Strafantritt und sobald die Rücklage 1000Euro übersteigt, über die nach Abs.1 bestehenden Verwendungsmöglichkeiten von Hausgeld und Rücklage zu informieren sowie nach Maßgabe der bestehenden Einrichtungen zu einer sinnvollen Verwendung anzuleiten und dabei zu unterstützen.
-(3) Außer den Fällen des Abs.1 sowie des §54 Abs.2 dürfen die Strafgefangenen Hausgeld und Rücklage im Vollzug auch für Anschaffungen verwenden, die ihr Fortkommen nach der Entlassung fördern. Die Entscheidung darüber steht dem Anstaltsleiter zu.
+§ 54a. (1) Dem Strafgefangenen stehen das Hausgeld sowie die Hälfte der Rücklage, sofern diese die Hälfte des nach § 291a Abs. 1 in Verbindung mit § 291 der Exekutionsordnung, RGBl. Nr. 79/1896, in der jeweils geltenden Fassung, nicht der Pfändung unterliegenden Betrags übersteigt, auch für Leistungen an unterhaltsberechtigte Angehörige oder an Personen, die durch die strafbare Handlung in ihren Rechten verletzt worden sind, sowie zur Schuldentilgung zur Verfügung.
+(2) Strafgefangene, die eine Freiheitsstrafe mit einer Strafzeit von mehr als einem Jahr zu verbüßen haben, sind bei Strafantritt und sobald die Rücklage 1 000 Euro übersteigt, über die nach Abs. 1 bestehenden Verwendungsmöglichkeiten von Hausgeld und Rücklage zu informieren sowie nach Maßgabe der bestehenden Einrichtungen zu einer sinnvollen Verwendung anzuleiten und dabei zu unterstützen.
+(3) Außer den Fällen des Abs. 1 sowie des § 54 Abs. 2 dürfen die Strafgefangenen Hausgeld und Rücklage im Vollzug auch für Anschaffungen verwenden, die ihr Fortkommen nach der Entlassung fördern. Die Entscheidung darüber steht dem Anstaltsleiter zu.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12037104","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1485,12 +1485,12 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (5) Soweit ein Opfer von Gewalt in Wohnungen (§ 38a SPG) oder ein Opfer gemäß § 65 Z 1 lit. a StPO dies beantragt hat, ist es unverzüglich vom ersten unbewachten Verlassen und der bevorstehenden oder erfolgten Entlassung des Strafgefangenen zu verständigen. Die Verständigung hat der Anstaltsleiter zu veranlassen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12037153","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 150","id":"NOR40124611","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Entlassungshilfe**
 § 150. (1) Ist es einem Strafgefangenen nach seinen Verhältnissen offenbar nicht zumutbar, die notwendigen Kosten der Zureise zu seinem künftigen Aufenthaltsort innerhalb des Bundesgebietes zur Gänze aus eigenem zu tragen, so ist ihm eine Fahrkarte für die Benützung des in Betracht kommenden Massenbeförderungsmittels (§ 8 des Gebührenanspruchsgesetzes 1965) zu beschaffen und der die Verhältnisse des Strafgefangenen übersteigende Teil der Kosten von Amts wegen zu tragen. Liegt der künftige Aufenthaltsort im Ausland, so ist unter den gleichen Voraussetzungen eine Fahrkarte bis zu dem diesem Aufenthaltsort nächstgelegenen Grenzbahnhof innerhalb des Bundesgebietes zu beschaffen. Kann der Strafgefangene seinen künftigen Aufenthaltsort erst nach mehr als sechs Stunden erreichen, so ist ihm auf sein Ersuchen Reiseverpflegung mitzugeben.
 (2) Strafgefangenen, deren Kleidung instandzusetzen nicht tunlich wäre oder deren Kleidung wegen der Jahreszeit oder des Gesundheitszustandes des Strafgefangenen nicht ausreicht und die sich ordentliche Entlassungsbekleidung auf andere Weise nicht beschaffen können, sind die notwendigen einfachen Kleidungsstücke von Amts wegen zuzuteilen.
-(3) Erreichen die dem Strafgefangenen bei der Entlassung nach § 54 Abs. 5 auszuzahlenden Beträge ohne sein Verschulden nicht den unpfändbaren Freibetrag nach § 291a Abs. 1 Z 1 der Exekutionsordnung, RGBl. Nr. 79/1896 in der jeweils geltenden Fassung, und ist für den Unterhalt des Strafgefangenen in der ersten Zeit nach der Entlassung nicht anderweitig ausreichend vorgesorgt, so ist ihm ein Zuschuß bis zur Höhe dieses Betrages zu gewähren.
+(3) Erreichen die dem Strafgefangenen bei der Entlassung nach § 54 Abs. 5 auszuzahlenden Beträge ohne sein Verschulden nicht die Hälfte des unpfändbaren Freibetrags nach § 291a Abs. 1 in Verbindung mit § 291 der Exekutionsordnung, RGBl. Nr. 79/1896, in der jeweils geltenden Fassung, und ist für den Unterhalt des Strafgefangenen in der ersten Zeit nach der Entlassung nicht anderweitig ausreichend vorgesorgt, so ist ihm ein Zuschuss bis zur Höhe dieses Betrages zu gewähren.
 
 ## § 150a
 <!-- {"label":"§ 150a","id":"NOR12037154","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
