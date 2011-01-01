@@ -78,15 +78,15 @@ language_status: "official"
 (6) In der gemäß Abs. 3 oder 4 erlassenen Verordnung ist der Entscheidungsträger (§ 22) zu bezeichnen, dem die Durchführung des Bundespflegegeldgesetzes hinsichtlich der einbezogenen Personengruppen obliegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40102034","since":"2009-01-01","amended_by":"BGBl. I Nr. 128/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40124692","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Anspruchsvoraussetzungen**
 § 4. (1) Das Pflegegeld gebührt bei Zutreffen der übrigen Anspruchsvoraussetzungen, wenn auf Grund einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung der ständige Betreuungs- und Hilfsbedarf (Pflegebedarf) voraussichtlich mindestens sechs Monate andauern wird oder würde.
 (2) Anspruch auf Pflegegeld besteht in Höhe der
 Stufe 1:
-für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 50 Stunden monatlich beträgt;
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 60 Stunden monatlich beträgt;
 Stufe 2:
-für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 75 Stunden monatlich beträgt;
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 85 Stunden monatlich beträgt;
 Stufe 3:
 für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 120 Stunden monatlich beträgt;
 Stufe 4:
@@ -132,18 +132,18 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stun
 (7) Liegen zusätzliche Behinderungen vor, so ist der Pflegebedarf gemäß § 4 festzustellen. Ergibt diese Beurteilung eine höhere Einstufung, so gebührt das entsprechende Pflegegeld.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40102035","since":"2009-01-01","amended_by":"BGBl. I Nr. 128/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40124693","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **3. ABSCHNITT**
 **Pflegegeld**
-Höhe des Pflegegeldes
+**Höhe des Pflegegeldes**
 § 5. Das Pflegegeld gebührt zwölf Mal jährlich und beträgt monatlich
 | in Stufe 1 | 154,20 Euro, |
 | in Stufe 2 | 284,30 Euro, |
 | in Stufe 3 | 442,90 Euro, |
 | in Stufe 4 | 664,30 Euro, |
 | in Stufe 5 | 902,30 Euro, |
-| in Stufe 6 | 1 242,00 Euro und |
+| in Stufe 6 | 1 260,00 Euro und |
 | in Stufe 7 | 1 655,80 Euro. |
 
 ## § 6
@@ -209,13 +209,13 @@ Höhe des Pflegegeldes
 (7) Pflegegelder, die für einen nach dem Zeitpunkt des Todes liegenden Zeitraum ausgezahlt wurden, sind zu ersetzen. Empfang in gutem Glauben kann nicht eingewendet werden. Abs. 5 und 6 gelten sinngemäß.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40088337","since":"2007-07-01","amended_by":"BGBl. I Nr. 34/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40124694","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ruhen des Anspruches**
 § 12. (1) Der Anspruch auf Pflegegeld ruht
-- 1. während eines stationären Aufenthaltes in einer Krankenanstalt oder einer stationären Einrichtung für medizinische Maßnahmen der Rehabilitation, Maßnahmen der Gesundheitsvorsorge, zur Festigung der Gesundheit oder der Unfallheilbehandlung im In- oder Ausland ab dem Tag, der auf die Aufnahme folgt, wenn ein in- oder ausländischer Träger der Sozialversicherung, ein Landesgesundheitsfonds im Sinne der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 73/2005, der Bund oder eine Krankenfürsorgeanstalt für die Kosten der Pflege der allgemeinen Gebührenklasse oder des Aufenthaltes in einer stationären Einrichtung überwiegend aufkommt,
+- 1. während eines stationären Aufenthaltes in einer Krankenanstalt oder einer stationären Einrichtung für medizinische Maßnahmen der Rehabilitation, Maßnahmen der Gesundheitsvorsorge, zur Festigung der Gesundheit oder der Unfallheilbehandlung im In- oder Ausland ab dem Tag, der auf die Aufnahme folgt, wenn ein in- oder ausländischer Träger der Sozialversicherung, ein Landesgesundheitsfonds im Sinne der Vereinbarung gemäß Art. 15a BVG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 105/2008, der Bund oder eine Krankenfürsorgeanstalt für die Kosten der Pflege der allgemeinen Gebührenklasse oder des Aufenthaltes in einer stationären Einrichtung überwiegend aufkommt,
 - 2. für die Dauer der Rentenumwandlung gemäß § 56 KOVG 1957, § 61 HVG oder § 2 OFG sowie einer Unterbringung gemäß § 2 Abs. 2 lit. c des Impfschadengesetzes,
-- 3. für die Dauer der Verbüßung einer Freiheitsstrafe,
+- 3. für die Dauer der Verbüßung einer Freiheitsstrafe; dies gilt nicht, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes vollzogen wird,
 - 4. für die Dauer der Unterbringung des Anspruchsberechtigten auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, für entwöhnungsbedürftige Rechtsbrecher gemäß § 22 StGB oder für gefährliche Rückfallstäter gemäß § 23 StGB.
 (2) Die Träger der Kranken- und Unfallversicherung sowie die Krankenfürsorgeanstalten sind verpflichtet, dem zuständigen Entscheidungsträger einen stationären Aufenthalt gemäß Abs. 1 Z 1 eines Pflegegeldbeziehers umgehend zu melden.
 (3) Das Pflegegeld ist auf Antrag weiter zu leisten
@@ -228,7 +228,7 @@ Das Pflegegeld ist jedoch über diesen Zeitraum hinaus weiter zu leisten, wenn d
 - 3. während des stationären Aufenthaltes gemäß Abs. 1 Z 1, wenn und solange auch die Pflegeperson als Begleitperson stationär aufgenommen wurde, weil der Aufenthalt ohne diese nicht möglich wäre oder bei Kindern, unmündigen Minderjährigen oder geistig Behinderten in deren Interesse erforderlich ist.
 (4) Wird das Pflegegeld aliquotiert, so ist der Kalendermonat einheitlich mit 30 Tagen anzunehmen. Für die Zeit des Ruhens des Anspruches auf Pflegegeld gemäß Abs. 1 Z 2 gebührt ein Taschengeld in Höhe von 10 vH des Pflegegeldes der Stufe 3.
 (5) Bescheide über das Ruhen des Pflegegeldes gemäß Abs. 1 Z 1 und über die Anrechnung gemäß Abs. 6 sind nur dann zu erlassen, wenn dies der Pflegegeldbezieher innerhalb einer Frist von drei Monaten nach dem Wegfall des Ruhensgrundes beantragt.
-(6) Hat der Entscheidungsträger Pflegegelder angewiesen, die gemäß Abs. 1 nicht mehr auszuzahlen waren, so sind diese Pflegegelder auf das Taschengeld oder künftig auszuzahlendes Pflegegeld anzurechnen.
+(6) Hat der Entscheidungsträger Pflegegelder angewiesen, die gemäß Abs. 1 nicht mehr auszuzahlen waren, so sind diese Pflegegelder auf das Taschengeld oder künftig auszuzahlendes Pflegegeld anzurechnen. Kann keine Anrechnung stattfinden, sind diese Pflegegelder zurückzufordern.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40102036","since":"2009-01-01","amended_by":"BGBl. I Nr. 128/2008"} -->
@@ -386,13 +386,13 @@ Für Personen nach
 (3) Der Bundesminister für Arbeit und Soziales ist ermächtigt, durch Verordnung die Durchführung des Bundespflegegeldgesetzes einem Entscheidungsträger zu entziehen und einem anderen Entscheidungsträger zu übertragen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40047884","since":"2004-10-06","amended_by":"BGBl. I Nr. 138/2003"} -->
+<!-- {"label":"§ 23","id":"NOR40124697","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **5. ABSCHNITT**
 **Kostenersatz**
 § 23. (1) Der Bund hat den Trägern der gesetzlichen Pensionsversicherung die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nach diesem Bundesgesetz nachgewiesenen Aufwendungen für das Pflegegeld, die Sachleistungen, die Reisekosten, den vertrauensärztlichen Dienst und die sonstige Betreuung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen zu ersetzen. Dabei sind Ersätze für Leistungsaufwendungen sowie sonstige Erträge in Abzug zu bringen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit und Soziales hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
 (2) Der Bund hat den Trägern der gesetzlichen Unfallversicherung den Aufwand für das auf Grund akausaler Behinderungen geleistete Pflegegeld und den entsprechenden Anteil an den Verwaltungsaufwendungen hiefür zu ersetzen, wobei Ersätze für das auf Grund akausaler Behinderungen geleistete Pflegegeld in Abzug zu bringen sind. Im übrigen ist Abs. 1 dritter und vierter Satz anzuwenden.
-(3) Der Bund hat der ÖBB-Dienstleistungs Gesellschaft mbH die in der Erfolgsrechnung analog den für die Sozialversicherungsträger geltenden Bestimmungen nachgewiesenen Aufwendungen für das Pflegegeld sowie die den in Abs. 1 erster Satz angeführten weiteren Aufwendungen entsprechenden Aufwendungen zu ersetzen, soweit diese den Anteil des Beitragsaufkommens für Versicherte gemäß § 472a ASVG, der einem Beitragssatz von 0,8 vH entspricht, übersteigen.
+(3) Der Bund hat ab 1. Jänner 2011 bis 31. Dezember 2011 der von der ÖBBHolding AG gemäß § 52a des Bundesbahngesetzes, BGBl. Nr. 825/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 95/2009, mit Angelegenheiten nach dem Bundespflegegeldgesetz beauftragten Gesellschaft und ab 1. Jänner 2012 der Versicherungsanstalt für Eisenbahnen und Bergbau, als Entscheidungsträger gemäß § 22 Abs. 1 Z 7a, die in der Erfolgsrechnung nachgewiesenen Aufwendungen für das Pflegegeld sowie die den in Abs. 1 erster Satz angeführten weiteren Aufwendungen entsprechenden Aufwendungen analog Abs. 1 zu ersetzen, soweit diese den Anteil des Beitragsaufkommens für die gemäß § 472a des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, versicherten aktiven Bediensteten, der einem Beitragssatz von 0,8 vH entspricht, übersteigen.
 (4) Der Bund hat den Trägern der gesetzlichen Pensions- und Unfallversicherung und der ÖBB-Dienstleistungs Gesellschaft mbH den nach Abs. 1 bis 3 gebührenden Kostenersatz monatlich im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
 
 ## § 24
@@ -640,6 +640,15 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (2) Die Entscheidung in Verfahren nach Abs. 1 hat ohne neuerliche ärztliche Untersuchung zu erfolgen, wenn durch die aktenkundigen Tatsachen und die in früheren Verfahren eingeholten Gutachten der Sachverhalt ausreichend geklärt ist.
 (3) Allen am 1. Jänner 2009 noch nicht rechtskräftig abgeschlossenen Verfahren auf Zuerkennung oder Erhöhung des Pflegegeldes sind für die Zeit bis zum 31. Dezember 2008 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen dieses Bundesgesetzes zugrunde zu legen.
 (4) Die Bestimmungen der Abs. 1 und 3 gelten auch für gerichtliche Verfahren.
+
+## § 48b
+<!-- {"label":"§ 48b","id":"NOR40124703","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 111/2010**
+§ 48b. (1) Allen am 1. Jänner 2011 noch nicht rechtskräftig abgeschlossenen Verfahren auf Zuerkennung oder Erhöhung des Pflegegeldes sind die bis zum 31. Dezember 2010 jeweils für die Beurteilung des Anspruches geltenden Bestimmungen dieses Bundesgesetzes zugrunde zu legen.
+(2) Eine Minderung oder Entziehung eines rechtskräftig zuerkannten Pflegegeldes wegen der gesetzlichen Änderungen der Anspruchsvoraussetzungen gemäß § 4 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist nur dann zulässig, wenn auch eine wesentliche Veränderung im Ausmaß des Pflegebedarfes eingetreten ist. Dies gilt auch in den Fällen einer Befristung gemäß § 9 Abs. 2.
+(3) In den Fällen des § 9 Abs. 1 zweiter Satz ist eine niedrigere Einstufung gegenüber der Einstufung nach dem jeweiligen Landespflegegeldgesetz wegen der gesetzlichen Änderungen der Anspruchsvoraussetzungen gemäß § 4 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, nur dann zulässig, wenn auch eine wesentliche Veränderung im Ausmaß des Pflegebedarfes eingetreten ist.
+(4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für gerichtliche Verfahren.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40124699","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
