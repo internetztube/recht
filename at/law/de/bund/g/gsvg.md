@@ -57,7 +57,7 @@ language_status: "official"
 aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsversicherung auf jede dieser Tätigkeiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40120879","since":"2005-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40125170","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Teilversicherung in der Kranken- bzw. Pensionsversicherung**
 § 3. (1) Pflichtversichert in der Krankenversicherung sind
@@ -79,7 +79,7 @@ wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsve
 (5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40120880","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40122584","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 4. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -97,7 +97,8 @@ dies gilt nicht für Personen, die eine Erklärung gemäß § 2 Abs. 1 Z 4 zweit
   - b) die das Regelpensionsalter (§ 130 Abs. 1) erreicht hat oder
   - c) die das 57. Lebensjahr vollendet und innerhalb der letzten fünf Kalenderjahre vor der Antragstellung die im ersten Satz genannten Voraussetzungen erfüllt hat.
 Die Ausnahme tritt frühestens mit Beginn des Kalenderjahres, in dem der Antrag gestellt und die Voraussetzungen glaubhaft gemacht werden, ein. Wird die Ausnahme im Kalenderjahr rückwirkend geltend gemacht, so beginnt sie mit dem Ersten des Kalendermonates, der auf die Antragstellung folgt, sofern im Kalenderjahr bereits Leistungen aus der Kranken- oder Pensionsversicherung bezogen wurden;
-- 8. Personen hinsichtlich ihrer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 sowie Personen hinsichtlich der nach § 2 Abs. 1 Z 4 festgestellten Pflichtversicherung, wenn für sie weder eine Abgabestelle im Sinne des Zustellgesetzes vorliegt noch eine zustellbevollmächtigte Person bestellt ist und seit dem Zeitpunkt, in dem der Versicherungsträger von der Aufgabe der zuletzt bekannten Abgabestelle Kenntnis erhielt, sechs Monate abgelaufen sind, für die weitere Dauer des unbekannten Aufenthaltes.
+- 8. Personen hinsichtlich ihrer Pflichtversicherung nach § 2 Abs. 1 Z 1 bis 3 sowie Personen hinsichtlich der nach § 2 Abs. 1 Z 4 festgestellten Pflichtversicherung, wenn für sie weder eine Abgabestelle im Sinne des Zustellgesetzes vorliegt noch eine zustellbevollmächtigte Person bestellt ist und seit dem Zeitpunkt, in dem der Versicherungsträger von der Aufgabe der zuletzt bekannten Abgabestelle Kenntnis erhielt, sechs Monate abgelaufen sind, für die weitere Dauer des unbekannten Aufenthaltes;
+- 9. KünstlerInnen nach § 2 Abs. 1 des KünstlerSozialversicherungsfondsgesetzes (KSVFG), BGBl. I Nr. 131/2000, die das Ruhen ihrer selbständigen künstlerischen Erwerbstätigkeit nach § 22a KSVFG gemeldet haben, für die Dauer der Wirksamkeit des Ruhens nach § 22a Abs. 4 KSVFG.
 (2) Von der Pflichtversicherung in der Krankenversicherung sind überdies ausgenommen:
 - 1. Personen, die nach § 2 Abs. 1 Z 4 pflichtversichert sind, für die Dauer einer Selbstversicherung nach § 16 ASVG; diese Ausnahme besteht längstens bis zum Beginn des Leistungsanspruches nach § 54;
 - 2. die Bezieher einer Pension nach diesem Bundesgesetz,
@@ -124,7 +125,7 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 (4) Die Sozialversicherungsträger haben auf Ersuchen jener gesetzlichen beruflichen Vertretungen (Kammern), deren Mitglieder nach den Abs. 1 bis 3 von der Pflichtversicherung in der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, Auskünfte auf automationsunterstütztem Weg über den Hauptverband (§ 183) darüber zu erteilen, ob und bei welchem Versicherungsträger nach Abs. 1 Z 2 ein Kammermitglied in der Krankenversicherung nach § 14b pflichtversichert bzw. nach § l4a oder nach dem ASVG verpflichtend selbstversichert ist. Kosten, die dem Hauptverband dadurch erwachsen, sind diesem von der ersuchenden Stelle zur Gänze zu erstatten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40060128","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40122585","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
 
 **Beginn der Pflichtversicherung**
 § 6. (1) Die Pflichtversicherung in der Krankenversicherung beginnt
@@ -132,7 +133,7 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 - 2. bei den im § 2 Abs. 1 Z. 2 genannten Gesellschaftern mit dem Tag der Erlangung einer die Pflichtversicherung begründenden Berechtigung durch die Gesellschaft, beim Eintritt des Gesellschafters in die Gesellschaft mit dem Tag der Antragstellung auf Eintragung des Gesellschafters in das Firmenbuch;
 - 3. bei den im § 2 Abs. 1 Z. 3 genannten Gesellschaftern mit dem Tag der Erlangung einer die Pflichtversicherung begründenden Berechtigung durch die Gesellschaft, bei Bestellung des Gesellschafters einer Gesellschaft mit beschränkter Haftung zum Geschäftsführer mit dem Tag der Antragstellung auf Eintragung des Geschäftsführers in das Firmenbuch, bei Eintritt eines Geschäftsführers in die Gesellschaft mit dem Tag des Eintrittes;
 - 4. bei den im § 3 Abs. 2 genannten Pflichtversicherten mit dem Tag des Beginnes der Ausbildung;
-- 5. nach Wegfall eines Ausnahmegrundes gemäß § 4 mit diesem Zeitpunkt;
+- 5. mit dem Tag nach Wegfall eines Ausnahmegrundes;
 - 6. bei den im § 3 Abs. 1 Z 1 genannten Personen mit dem Tage des Anfalls der Pension oder mit dem Tage, ab dem das Übergangsgeld gebührt;
 - 7. bei den im § 3 Abs. 1 Z 3 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (2) Wurde ein Antrag auf Zuerkennung einer Pension (Übergangspension) gestellt, deren Bezug die Krankenversicherung nach § 3 Abs. 1 begründet, und liegt kein Ausnahmegrund vor, so hat der Versicherungsträger zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist dem Pensionswerber zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
@@ -150,11 +151,12 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 - 6. mit dem Tag nach Wegfall eines Ausnahmegrundes.
 (4) Bei den im § 2 Abs. 1 Z 4 genannten Personen beginnt die Pflichtversicherung in der Kranken- und Pensionsversicherung
 - 1. mit dem Tag der Aufnahme der betrieblichen Tätigkeit; hat jedoch der Versicherte die Meldung nicht innerhalb der Frist gemäß § 18 erstattet, mit Beginn des Kalenderjahres, in dem die Beitragsgrundlage die Grenzen des § 25 Abs. 4 Z 2 übersteigt, es sei denn, der Versicherte macht glaubhaft, daß er die betriebliche Tätigkeit zu einem späteren Zeitpunkt begonnen hat;
-- 2. bei Personen, bei denen die Ausübung der betrieblichen Tätigkeit von einer berufsrechtlichen Berechtigung abhängt, mit dem Tag der Erlangung der maßgeblichen Berechtigung.
+- 2. bei Personen, bei denen die Ausübung der betrieblichen Tätigkeit von einer berufsrechtlichen Berechtigung abhängt, mit dem Tag der Erlangung der maßgeblichen Berechtigung;
+- 3. mit dem Tag nach Wegfall eines Ausnahmegrundes.
 (5) Bei den in § 3 Abs. 1 Z 2 genannten Personen beginnt die Pflichtversicherung in der Krankenversicherung mit dem Einlangen der Meldung beim Versicherungsträger.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40066212","since":"2005-07-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40122586","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
 
 **Ende der Pflichtversicherung**
 § 7. (1) Die Pflichtversicherung in der Krankenversicherung endet
@@ -176,7 +178,8 @@ und die für das Bundesgebiet jeweils in Betracht kommende gesetzliche beruflich
 (4) Bei den im § 2 Abs. 1 Z 4 genannten Personen endet die Pflichtversicherung mit dem Letzten des Kalendermonates,
 - 1. in dem die Beendigung der betrieblichen Tätigkeiten erfolgt; hat der Versicherte die Abmeldung nicht innerhalb der Frist gemäß § 18 erstattet, mit dem Ende des Kalenderjahres, in dem die Beendigung der betrieblichen Tätigkeiten erfolgt, es sei denn, der Versicherte macht glaubhaft, daß er die betrieblichen Tätigkeiten zu einem früheren Zeitpunkt beendet hat;
 - 2. in dem die berufsrechtliche Berechtigung wegfällt;
-- 3. in dem der Versicherte erklärt, daß seine Einkünfte entgegen der Erklärung im Sinne des § 2 Abs. 1 Z 4 zweiter Satz die in Betracht kommende Versicherungsgrenze (§ 4 Abs. 1 Z 5 oder Z 6) nicht übersteigen werden.
+- 3. in dem der Versicherte erklärt, daß seine Einkünfte entgegen der Erklärung im Sinne des § 2 Abs. 1 Z 4 zweiter Satz die in Betracht kommende Versicherungsgrenze (§ 4 Abs. 1 Z 5 oder Z 6) nicht übersteigen werden;
+- 4. in dem ein Ausnahmegrund eintritt.
 Die Pflichtversicherung endet jedenfalls mit dem Tod des Versicherten.
 (5) Bei den in § 3 Abs. 1 Z 2 genannten Personen endet die Pflichtversicherung in der Krankenversicherung
 - 1. mit dem Letzten des Kalendermonates, in dem die Abmeldung beim Versicherungsträger erfolgt ist oder
@@ -299,7 +302,7 @@ ununterbrochen die Beiträge unbeanstandet angenommen, so besteht ab dem Kalende
 (4) Die Formalversicherung hat die gleichen Rechtswirkungen wie die Pflichtversicherung bzw. die entsprechende freiwillige Versicherung.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12117770","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
+<!-- {"label":"§ 14a","id":"NOR40123275","since":"2011-01-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **5. Unterabschnitt**
 **Versicherung in der Krankenversicherung im Falle einer Ausnahme von der Pflichtversicherung gemäß § 5**
@@ -321,7 +324,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 (3) Personen, die auf Grund eines Antrages ihrer gesetzlichen beruflichen Vertretung gemäß § 5 von der Pflichtversicherung in der Krankenversicherung ausgenommen waren, sind dann in der Krankenversicherung pflichtversichert, wenn sie auf Grund ihrer freiberuflichen Erwerbstätigkeit eine Alters(Todes)versorgungsleistung beziehen, nicht aber einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Vertretung unterliegen und sie auf Grund einer anderen Erwerbstätigkeit eine Pension beziehen, die die Krankenversicherung der Pensionisten begründet. Dies gilt auch für Bezieher einer Hinterbliebenenpension bzw. einer Hinterbliebenenversorgungsleistung.
 
 ## § 14c
-<!-- {"label":"§ 14c","id":"NOR12117772","since":"1999-07-01","amended_by":"BGBl. I Nr. 175/1999"} -->
+<!-- {"label":"§ 14c","id":"NOR40123276","since":"2011-01-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Beginn und Ende der Selbstversicherung**
 § 14c. (1) Die Selbstversicherung gemäß § 14a beginnt mit dem Zeitpunkt, den der Versicherte wählt.
@@ -349,7 +352,7 @@ und sie nicht einer Krankenvorsorgeeinrichtung ihrer gesetzlichen beruflichen Ve
 - 3. in allen übrigen Fällen jene Einkünfte (§ 25) und/oder jene Pensionsleistungen und/oder jene Alters(Todes)versorgungsleistungen, welche auf Grund einer Tätigkeit bezogen werden, die auf Grund einer Ausnahme gemäß § 5 nicht die Pflichtversicherung in der Krankenversicherung begründet; bei Bezug einer Pensionsleistung und einer Alters(Todes)versorgungsleistung jedoch höchstens in der Höhe von 80% der höchstmöglichen gesetzlichen Pensionsbemessungsgrundlage.
 
 ## § 14f
-<!-- {"label":"§ 14f","id":"NOR40094873","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 14f","id":"NOR40123464","since":"2011-01-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die Versicherten
@@ -453,7 +456,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40120882","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40123626","since":"2011-01-01","amended_by":"BGBl. II Nr. 403/2010"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -532,12 +535,12 @@ nicht den Betrag nach § 25 Abs. 4 oder nach § 236 lit. b, so ist Beitragsgrund
 (7) Bezieht eine nach diesem Bundesgesetz pflichtversicherte Person auch eine Pension nach dem ASVG oder diesem Bundesgesetz oder eine der in § 1 Abs. 1 Z 7, 12 und 14 lit. b B-KUVG genannten Leistungen, so sind bei der Ermittlung der Beitragsgrundlage in der Krankenversicherung nach § 25 und § 25a die Vorschriften des § 25 Abs. 4 und des § 236 lit. b nicht anzuwenden. Die Abs. 4 und 6 sind so anzuwenden, dass als Beitragsgrundlage nach dem ASVG die Pension nach § 73 ASVG und nach diesem Bundesgesetz die Pension nach § 29 heranzuziehen ist.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40113237","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 26a","id":"NOR40134872","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 §26a. Beitragsgrundlage für die nach §3 Abs.3 Z1 lit.a, 2 und 4 Pflichtversicherten ist der Betrag von 1528,87€, Beitragsgrundlage für die nach §3 Abs.3 Z3 Pflichtversicherten ist das Übergangsgeld. Beitragsgrundlage für die nach §3 Abs.3 Z1 lit.b pflichtversicherten Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr sind 133% des Monatsgeldes, der Dienstgradzulage, der Monatsprämie, der Einsatzvergütung, der Belastungs- und Ausbildnervergütung sowie der Anerkennungsprämie. An die Stelle des im ersten Satz genannten Betrages tritt ab 1.Jänner eines jeden Jahres, erstmals ab 1.Jänner 2006, der unter Bedachtnahme auf §51 mit der jeweiligen Aufwertungszahl (§47) vervielfachte Betrag.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40122799","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40125172","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
@@ -612,7 +615,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 - 2. für Teilversicherte nach § 3 Abs. 3 Z 4 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40110404","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 28","id":"NOR40125186","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Beiträge zur Krankenversicherung während der Leistung des Präsenz- oder Ausbildungsdienstes**
 § 28. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht die Beitragspflicht des Versicherten. Das gleiche gilt hinsichtlich der Beitragspflicht für den familienversicherten Angehörigen (§ 10).
@@ -674,7 +677,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind für pflichtversicherte Pensionisten (§ 3 Abs. 1) die für Pflichtversicherte nach den §§ 27 Abs. 1 Z 1, 27a und 27d geltenden Beitragshundertsätze auf die Pension einschließlich der Zuschüsse und Ausgleichszulagen anzuwenden.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40071078","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 32a","id":"NOR40125174","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Beiträge für Selbstversicherte nach §13a**
 §32a. (1) Die monatliche Beitragsgrundlage für Selbstversicherte nach §13a beläuft sich
@@ -721,7 +724,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 § 34b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40120884","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40125175","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Verzugszinsen**
 § 35. (1) Die Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, mit dem Ablauf des Kalendermonates fällig, für den sie zu leisten sind. Der Beitragsschuldner hat auf seine Gefahr und Kosten die Beiträge an den Versicherungsträger unaufgefordert einzuzahlen. Sie bilden mit den Beiträgen zur Unfallversicherung eine einheitliche Schuld. Soweit der Versicherungsträger Beiträge für die Allgemeine Unfallversicherungsanstalt (§ 250) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Verzugszinsen, sonstigen Nebengebühren (§ 37 Abs. 2), Gerichts- und Justizverwaltungsgebühren sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
@@ -916,7 +919,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 8 085,00 €)
 § 49. Die Höchstbeitragsgrundlage ist kundzumachen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40102069","since":"2008-08-01","amended_by":"BGBl. I Nr. 129/2008"} -->
+<!-- {"label":"§ 50","id":"NOR40125177","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 §50. (1) Mit Wirksamkeit ab 1.Jänner eines jeden Jahres sind
@@ -1014,7 +1017,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 (6) Leistungen gemäß Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 57 Abs. 4 gilt entsprechend.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40110409","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 59","id":"NOR40125178","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ruhen der Leistungsansprüche bei Leistung des Präsenz- oder Ausbildungsdienstes**
 § 59. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
@@ -1146,7 +1149,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 (6) Der Versicherungsträger kann sich verpflichten, Geldleistungen der Länder (zB Heizkostenzuschüsse) gegen entsprechende Abgeltung der vollen Kosten zusammen mit den Pensionen auszuzahlen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12098550","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 73","id":"NOR40125179","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Pensionssonderzahlungen**
 § 73. (1) Zu den in den Monaten April bzw. September bezogenen Pensionen gebührt je eine Sonderzahlung.
@@ -1535,7 +1538,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 95 Abs. 2 bezeichneten Einrichtungen untergebracht ist.
 
 ## § 99a
-<!-- {"label":"§ 99a","id":"NOR40021923","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 99a","id":"NOR40125180","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 99a. (1) Der Versicherungsträger als Krankenversicherungsträger gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 90 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -1570,7 +1573,7 @@ gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
 (3) Der Versicherungsträger als Krankenversicherungsträger kann die im Abs. 1 bezeichneten Maßnahmen auch dadurch treffen, daß er sich an Einrichtungen der Gesundheitsfürsorge, die den gleichen Zwecken dienen, beteiligt. Abs. 2 ist anzuwenden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40113240","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 100","id":"NOR40125181","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1711,7 +1714,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 § 111. Die Pensionsversicherung trifft Vorsorge für die Versicherungsfälle des Alters, der Erwerbsunfähigkeit und des Todes sowie für die Rehabilitation und für Maßnahmen der Gesundheitsvorsorge.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40120894","since":"2010-01-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 112","id":"NOR40125182","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Leistungen**
 §112. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
@@ -1755,7 +1758,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (5) In den Kalenderjahren 1956 und 1957 erworbene Beitragszeiten der Pensionsversicherung selbständiger bildender Künstler nach dem Allgemeinen Sozialversicherungsgesetz werden in die Pensionsversicherung nach diesem Bundesgesetz übernommen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40110420","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 116","id":"NOR40125183","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ersatzzeiten vor dem 1. Jänner 2005**
 § 116. (1) Als Ersatzzeiten vor dem 1. Jänner 2005 gelten, soweit sie nicht als Beitragszeiten anzusehen sind:
@@ -2063,7 +2066,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40110422","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 129","id":"NOR40134324","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Leistungszugehörigkeit des Versicherten und Berücksichtigung von Zeiten und Beiträgen bei Erwerb von Versicherungsmonaten auch in anderen Pensionsversicherungen (Wanderversicherung, Mehrfachversicherung)**
 § 129. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Gewerblichen Selbständigen-Pensionsversicherung als auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Bauern-Pensionsversicherung erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der Erwerbsunfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz des Allgemeinen Sozialversicherungsgesetzes nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
@@ -2104,7 +2107,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40071096","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 132","id":"NOR40125185","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Erwerbsunfähigkeitspension**
 § 132. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
@@ -2152,7 +2155,7 @@ für 2009: 2 043,74 €
 für 2010: 2 074,40 €)
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40071098","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 133","id":"NOR40125188","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 133. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
@@ -2371,7 +2374,7 @@ gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40120908","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
+<!-- {"label":"§ 149","id":"NOR40125218","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -2533,7 +2536,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR12098654","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 157","id":"NOR40125219","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **ABSCHNITT IV**
 **Rehabilitation und Maßnahmen der Gesundheitsvorsorge**
@@ -2544,7 +2547,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 100 und 169) zählt nicht zu den Aufgaben der Rehabilitation.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12116066","since":"1998-08-01","amended_by":"BGBl. I Nr. 139/1998"} -->
+<!-- {"label":"§ 158","id":"NOR40125220","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Maßnahmen der Rehabilitation**
 § 158. (1) Zur Erreichung des im § 157 Abs. 3 angestrebten Zieles dienen die Maßnahmen gemäß den §§ 160 bis 162. Der Versicherungsträger gewährt diese Maßnahmen nach pflichtgemäßem Ermessen unter Berücksichtigung der Neigung, Eignung und der bisherigen Tätigkeit des Behinderten, bei den im § 157 Abs. 1 bezeichneten Pensionsbeziehern auch unter Berücksichtigung des Alters, des Zustandes des Leidens oder Gebrechens sowie der Dauer des Pensionsbezuges, sofern und solange die Erreichung dieses Zieles zu erwarten ist.
@@ -2558,7 +2561,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebender/lebende arbeitsfähiger/arbeitsfähige Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40113246","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 160","id":"NOR40125221","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Medizinische Maßnahmen**
 § 160. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2596,13 +2599,13 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (5) Mittel der Pensionsversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von Sozialversicherten zum Ziele haben, mit der Maßgabe verwendet werden, daß der Versicherungsträger für diese Zwecke in jedem Geschäftsjahr bis zu 0,005 vT der Erträge an Versicherungsbeiträgen aufwenden kann.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR12098660","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 163","id":"NOR40125222","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Einleitung von Maßnahmen der Rehabilitation des Versicherungsträgers**
 § 163. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40114558","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 164","id":"NOR40134326","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Übergangsgeld**
 § 164. (1) Der Versicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 161 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Werden in den Fällen des § 194 Abs. 1 Z 2 lit. a medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus dem Versicherungsfall der Erwerbsunfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
@@ -2619,7 +2622,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 165. Für die Dauer der Gewährung von Maßnahmen der Rehabilitation besteht kein Anspruch auf eine Leistung aus dem Versicherungsfall der Erwerbsunfähigkeit. Der Anspruch auf eine solche vor der Gewährung von Maßnahmen der Rehabilitation angefallene Leistung wird hiedurch nicht berührt.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12098663","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 166","id":"NOR40125224","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Übertragung der Durchführung von Maßnahmen der Rehabilitation**
 § 166. (1) Der Versicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation bei einem Versicherten, der nicht bei ihm in der Krankenversicherung versichert ist, dem Träger der Krankenversicherung übertragen, bei dem der Versicherte in der Krankenversicherung versichert ist. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
@@ -2639,7 +2642,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 168. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40113247","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 169","id":"NOR40125225","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 169. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -2757,10 +2760,10 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 177. Die in dem zurückgezahlten Überweisungsbetrag gemäß § 175 dieses Bundesgesetzes, gemäß § 311 des Allgemeinen Sozialversicherungsgesetzes bzw. gemäß § 167 des Bauern-Sozialversicherungsgesetzes berücksichtigten vollen Monate gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, sofern diese Monate in dem Überweisungsbetrag als Versicherungsmonate im Sinne dieses Bundesgesetzes berücksichtigt worden waren.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12098675","since":"1979-01-01"} -->
+<!-- {"label":"§ 178","id":"NOR40122587","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
 
 **DRITTER TEIL**
-**Beziehungen der Versicherungsträger zueinander und zu den Trägern der Sozialhilfe; Ersatzleistungen; Schadenersatz und Haftung; Verfahren**
+**Beziehungen der Versicherungsträger zueinander und zu den Trägern der Sozialhilfe; Ersatzleistungen; KünstlerInnen-Servicezentrum; Schadenersatz und Haftung; Verfahren**
 **ABSCHNITT I**
 **Beziehungen der Versicherungsträger zueinander**
 **1. Unterabschnitt**
@@ -2858,6 +2861,43 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 - 2. der Anspruch auf Ersatz spätestens innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
 (3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall dieser Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
 
+## § 189a
+<!-- {"label":"§ 189a","id":"NOR40122590","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+
+**ABSCHNITT IIa**
+**KünstlerInnen-Servicezentrum**
+**Einrichtung**
+§ 189a. Bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft wird für alle Kunstschaffenden, insbesondere für die als KünstlerInnen im Sinne des § 2 Abs. 1 KSVFG tätigen Personen, ein KünstlerInnen-Servicezentrum (im Folgenden kurz „Servicezentrum“) eingerichtet.
+
+## § 189b
+<!-- {"label":"§ 189b","id":"NOR40122591","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+
+**Aufgaben**
+§ 189b. Das Servicezentrum hat insbesondere folgende Aufgaben:
+- 1. Erteilung von Auskünften über
+  - a) bestehende Versicherungsverhältnisse und deren Rechtswirkungen;
+  - b) die beitragsrechtlichen Auswirkungen von Versicherungsverhältnissen;
+  - c) das Versichertenservice der zuständigen Sozialversicherungsträger und das Service des KünstlerSozialversicherungsfonds;
+  - d) das Meldeverfahren aus dem jeweiligen Versicherungsverhältnis;
+  - e) die Anspruchsvoraussetzungen für Leistungen aus der Sozialversicherung;
+  - f) allgemeine Angelegenheiten des Verfahrens vor dem Sozialversicherungsträger und dem KünstlerSozialversicherungsfonds;
+  - g) Anträge auf Leistungen aus der Arbeitslosenversicherung;
+- 2. Unterstützung bezüglich der Melde- und Auskunftspflichten nach den §§ 18 bis 22;
+- 3. Entgegennahme und Weiterleitung von Anträgen auf alle Arten von Leistungen der Sozialversicherung, auf freiwillige Versicherung, auf Rückerstattung von Beiträgen, auf Differenzbeitragsvorschreibung, auf Feststellung der Versicherungszeiten und auf Feststellung der Versicherungspflicht;
+- 4. Entgegennahme und Weiterleitung von Anträgen nach dem KSVFG.
+
+## § 189c
+<!-- {"label":"§ 189c","id":"NOR40122592","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+
+**Besondere Anleitung der BerufsanfängerInnen**
+§ 189c. Personen, die erstmalig ihre künstlerische Erwerbstätigkeit aufnehmen oder in absehbarer Zeit erstmalig aufnehmen werden, hat das Servicezentrum auf Verlangen bei der Wahrnehmung ihrer Ansprüche und Erfüllung ihrer Pflichten aus der gesetzlichen Sozialversicherung und nach dem KSVFG in besonderer Weise zu unterstützen.
+
+## § 189d
+<!-- {"label":"§ 189d","id":"NOR40122593","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+
+**Monitoring**
+§ 189d. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft hat bis zum 30. Juni eines jeden Kalenderjahres, erstmals im Kalenderjahr 2012, dem Bundesminister für Arbeit, Soziales und Konsumentenschutz einen Bericht über die Tätigkeit des Servicezentrums im jeweils vorangegangenen Kalenderjahr vorzulegen. Der Bericht hat insbesondere eine Evaluierung der vom Servicezentrum erledigten Anträge und Anfragen der KünstlerInnen zu enthalten.
+
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40062038","since":"2005-01-01","amended_by":"BGBl. I Nr. 179/2004"} -->
 
@@ -2898,7 +2938,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 6. die Bestimmungen des § 350 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes auch auf Verschreibungen von Heilmitteln in den Fällen des § 85 Abs. 2 lit. b anzuwenden sind.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40080776","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
+<!-- {"label":"§ 194","id":"NOR40134328","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **ABSCHNITT V**
 **Verfahren**
@@ -3412,15 +3452,11 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 § 229e. Die Kammern der freien Berufe (gesetzliche Interessenvertretungen) haben dem Versicherungsträger für die Selbstversicherung in der Krankenversicherung nach § 14a jährlich bis spätestens Ende Jänner eines jeden Jahres eine Liste der per 1. Jänner dieses Jahres eingetragenen Mitglieder zu übermitteln und alle Änderungen hinsichtlich dieser Mitglieder einmal monatlich bekanntzugeben.
 
 ## § 229f
-<!-- {"label":"§ 229f","id":"NOR40123282","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 229f","id":"NOR40122594","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
 
-**Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges ausländischer Renten (§ 29a)**
-§ 229f. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 zu Personen, die eine ausländische Rente (§ 29a Abs. 1) beziehen oder eine solche bezogen haben und die Anspruch auf Leistungen eines Krankenversicherungsträgers haben, aus den bei ihnen vorhandenen und aus einer Abgabenerklärung unmittelbar ableitbaren Daten folgende Angaben zu übermitteln:
-- 1. Namen (Familien- oder Nachname und Vorname), Anschrift, Geburtsdatum, in- und ausländische Sozialversicherungsnummer;
-- 2. Art und Höhe der ausländischen Rentenbezüge;
-- 3. rentenauszahlende Stelle.
-(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen und für die Feststellung von Beitragspflichten nach diesem Bundesgesetz verwendet werden.
-(3) Das Verfahren der Übermittlung sowie der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten festzulegen. Die Datenübermittlungen sind vollständig in elektronischer Form im Wege des Hauptverbandes vorzunehmen.
+**Mitwirkung des KünstlerSozialversicherungsfonds**
+§ 229f. (1) Der KünstlerSozialversicherungsfonds ist zur Mitwirkung bei der Feststellung der Ausnahme von der Pflichtversicherung nach § 4 Abs. 1 Z 9 verpflichtet und hat die Daten betreffend die Ruhendmeldung sowie die Meldung der Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit dem Versicherungsträger auf elektronischem Weg zu übermitteln.
+(2) Der KünstlerSozialversicherungsfonds hat darüber hinaus dem Versicherungsträger im Einzelfall auf Anfrage die für die Wahrnehmung der Aufgaben nach den §§ 189b und 189c erforderlichen Auskünfte zu erteilen.
 
 ## § 230
 <!-- {"label":"§ 230","id":"NOR40080779","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
@@ -3703,7 +3739,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 § 253a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40023271","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 254","id":"NOR40122588","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
 
 **Vollziehung des Bundesgesetzes**
 § 254. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
@@ -3716,8 +3752,9 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 - g) hinsichtlich der Bestimmung des § 194, soweit sie sich auf das Leistungsstreitverfahren erster und zweiter Instanz bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
 - h) hinsichtlich der Bestimmungen des § 194 Abs. 2 über die Kommissionsgutachten für die freiberuflich tätigen bildenden Künstler der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
 - i) hinsichtlich der Bestimmung des § 229c in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales;
-- j) hinsichtlich der Bestimmung des § 102d der Bundesminister für Umwelt, Jugend und Familie,
-- k) hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung.
+- j) hinsichtlich des § 229f die Bundesministerin für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz;
+- k) hinsichtlich der Bestimmung des § 102d der Bundesminister für Umwelt, Jugend und Familie,
+- l) hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung.
 
 ## § 255
 <!-- {"label":"§ 255","id":"NOR12098767","since":"1991-12-28","amended_by":"BGBl. Nr. 677/1991"} -->
@@ -3979,7 +4016,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 § 272. § 145 Abs. 5 Z 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Jänner 1997 in Kraft.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR40043361","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 273","id":"NOR40122589","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
 
 **Schlußbestimmungen zu Art. 8, Abschnitt I des Arbeits- und Sozialrechts-Änderungsgesetzes 1997, BGBl. I Nr. 139 (Abschnitt I der 22. Novelle)**
 § 273. (1) Es treten in Kraft:
@@ -4000,7 +4037,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 (3a) Der Pflichtversicherungstatbestand des § 2 Abs. 1 Z 4 wird für Personen hinsichtlich ihrer Tätigkeit als Kunstschaffende erst mit 1. Jänner 2001 wirksam.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 86/1999)
 (5) Mitglieder der Kammer der Wirtschaftstreuhänder, der Österreichischen Dentistenkammer und der Tierärztekammern, freiberuflich tätige Journalisten und freiberuflich tätige bildende Künstler, die am 31. Dezember 1999 gemäß § 3 Abs. 3 der Pflichtversicherung in der Pensionsversicherung unterliegen, bleiben auch dann in der Pensionsversicherung nach diesem Bundesgesetz pflichtversichert, wenn sie ab dem 1. Jänner 2000 gemäß § 4 Abs. 1 Z 5 von der Pflichtversicherung in der Pensionsversicherung ausgenommen wären und sie das beantragen. Ein solcher Antrag ist bis zum 31. Dezember 2003 zu stellen.
-(6) Freiberuflich tätige bildende Künstler, freiberuflich tätige Pflichtmitglieder der Tierärztekammern und freiberuflich tätige Mitglieder der Österreichischen Dentistenkammer, die eine selbständige Erwerbstätigkeit ausüben und die am 31. Dezember 1999 nach den zu diesem Zeitpunkt geltenden Vorschriften des Allgemeinen Sozialversicherungsgesetzes in der Kranken- und Unfallversicherung pflichtversichert sind, nunmehr aber nach den Bestimmungen dieses Bundesgesetzes pflichtversichert wären, bleiben weiterhin nach den genannten Vorschriften des Allgemeinen Sozialversicherungsgesetzes in der Kranken- und Unfallversicherung pflichtversichert, so lange die selbständige Erwerbstätigkeit, welche die Pflichtversicherung nach den bisherigen Vorschriften begründet hat, weiter ausgeübt wird und keine Änderung des maßgeblichen Sachverhaltes eintritt. Dabei gilt der Anfall einer Pension nach diesem oder einem anderen Bundesgesetz nicht als Änderung des maßgeblichen Sachverhaltes.
+(6) Freiberuflich tätige bildende Künstler, freiberuflich tätige Pflichtmitglieder der Tierärztekammern und freiberuflich tätige Mitglieder der Österreichischen Dentistenkammer, die eine selbständige Erwerbstätigkeit ausüben und die am 31. Dezember 1999 nach den zu diesem Zeitpunkt geltenden Vorschriften des Allgemeinen Sozialversicherungsgesetzes in der Kranken- und Unfallversicherung pflichtversichert sind, nunmehr aber nach den Bestimmungen dieses Bundesgesetzes pflichtversichert wären, bleiben weiterhin nach den genannten Vorschriften des Allgemeinen Sozialversicherungsgesetzes in der Kranken- und Unfallversicherung pflichtversichert, so lange die selbständige Erwerbstätigkeit, welche die Pflichtversicherung nach den bisherigen Vorschriften begründet hat, weiter ausgeübt wird und keine Änderung des maßgeblichen Sachverhaltes eintritt. Dabei gilt der Anfall einer Pension nach diesem oder einem anderen Bundesgesetz sowie das Ruhen nach § 22a KSVFG nicht als Änderung des maßgeblichen Sachverhaltes.
 (7) Personen, die durch das Inkrafttreten des § 2 Abs. 1 Z 4 der Pflichtversicherung in der Pensionsversicherung unterliegen würden, die jedoch am 1. Jänner 1998 das 50. Lebensjahr vollendet haben und zu diesem Zeitpunkt noch nicht 180 Beitragsmonate der Pflichtversicherung in einer gesetzlichen Pensionsversicherung erworben haben, sind auf Antrag von der Pflichtversicherung in der Pensionsversicherung zu befreien, wenn dieser Antrag binnen einem Jahr ab Verständigung durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft, spätestens jedoch bis 31. Dezember 2001 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt wird. Die Befreiung gilt rückwirkend ab 1. Jänner 1998 für jene Zeiten, in denen die Antragsteller nach diesem Bundesgesetz pflichtversichert wären. Der Antrag auf Befreiung kann unbeschadet eines darüber ergangenen Bescheides bis 31. Dezember 2002 widerrufen werden. Ein solcher Widerruf ist ausgeschlossen, wenn sich der Antrag bereits auf eine Leistung aus einer bundesgesetzlichen Pensionsversicherung ausgewirkt hat. Ebenso ist ein Befreiungsantrag selbst ausgeschlossen, wenn er sich auf eine bereits zuerkannte Leistung auswirken würde.
 (8) Von der Pflichtversicherung in der Pensionsversicherung gemäß § 2 Abs. 1 Z 4 sind Personen ausgenommen, die am 1. Jänner 1998 das Anfallsalter für eine vorzeitige Alterspension wegen Erwerbsunfähigkeit (geminderter Arbeitsfähigkeit) erreicht haben. Das gilt nicht für Personen, die am 31. Dezember 1997 gemäß § 3 Abs. 3 oder § 4 Abs. 3 ASVG in der am 31. Dezember 1997 geltenden Fassung versichert waren.
 (9) Für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten, ausgenommen der gemäß § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 genannten selbständig erwerbstätigen Personen, gelten bei Anwendung des § 116 als Ersatzzeiten in der Pensionsversicherung nach diesem Bundesgesetz nur die in dessen Abs. 1 Z 2 bis 6, Abs. 2 und Abs. 7 angeführten Zeiten mit der Maßgabe, daß an die Stelle der selbständigen Erwerbstätigkeit im Sinne des § 116 Abs. 1 Z 1 die jeweilige betriebliche Erwerbstätigkeit im Sinne des § 22 Z 1, 2 oder 3, des § 23 Z 1 oder 2 EStG 1988 tritt.
@@ -4636,7 +4673,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 § 305. Die §§ 4 Abs. 1 Z 7 lit. b, 5 Abs. 2, 25 Abs. 6a, 145 Abs. 1 Z 1, 229d sowie 298 Abs. 2 Z 2 und Abs. 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004 treten mit 1. Juli 2004 in Kraft.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR40088275","since":"2007-07-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 306","id":"NOR40125253","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 142/2004 (29. Novelle)**
 § 306. (1) Es treten in Kraft:
@@ -4936,7 +4973,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 § 336. Die §§ 38 Überschrift und Abs. 1 sowie 40 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 
 ## § 337
-<!-- {"label":"§ 337","id":"NOR40122595","since":"2010-11-18","amended_by":"BGBl. I Nr. 92/2010"} -->
+<!-- {"label":"§ 337","id":"NOR40134331","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 92/2010**
 § 337. Die §§ 4 Abs. 1 Z 8 und 9, 6 Abs. 1 Z 5 und Abs. 4 Z 2 und 3, 7 Abs. 4 Z 3 und 4, Abschnitt IIa des Dritten Teiles samt Überschriften, 229f samt Überschrift, 254 lit. j bis l und 273 Abs. 6 sowie die Überschrift zum Dritten Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2010 treten mit 1. Jänner 2011 in Kraft.
