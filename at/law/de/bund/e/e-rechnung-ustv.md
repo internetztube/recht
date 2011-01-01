@@ -20,10 +20,11 @@ language_status: "official"
 - 2. wenn die Rechnung durch elektronischen Datenaustausch (EDI) gemäß Artikel 2 der Empfehlung 1994/820/EG der Kommission vom 19. Oktober 1994 über die rechtlichen Aspekte des elektronischen Datenaustausches (ABl. EG Nr. L 338, S 98) übermittelt wird, wenn in der Vereinbarung über diesen Datenaustausch der Einsatz von Verfahren vorgesehen ist, die die Echtheit der Herkunft und die Unversehrtheit der Daten gewährleisten, und zusätzlich eine zusammenfassende Rechnung auf Papier oder unter den Voraussetzungen der Z 1 auf elektronischem Weg übermittelt wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40118912","since":"2010-06-17","amended_by":"BGBl. II Nr. 175/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40118914","since":"2011-01-01"} -->
 
 § 2. Die Anforderungen an eine auf elektronischem Weg übermittelte Rechnung erfüllt auch
 - 1. eine über FinanzOnline an den Bund als Leistungsempfänger übermittelte Rechnung;
+- 2. eine über das Unternehmensserviceportal an den Bund als Leistungsempfänger übermittelte Rechnung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40118913","since":"2010-06-17","amended_by":"BGBl. II Nr. 175/2010"} -->
