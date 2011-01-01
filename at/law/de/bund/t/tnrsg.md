@@ -131,17 +131,6 @@ versehen werden.
 (2) Die Bundesministerin für Gesundheit, Familie und Jugend kann bei Bedarf auf Grund dieses Gesetzes weitere Kennzeichnungen von Tabakerzeugnissen durch Verordnung festsetzen.
 (3) Auf Packungen dürfen keine Begriffe, Namen, Marken und figurative oder sonstige Zeichen verwendet werden, die den Eindruck erwecken, dass ein bestimmtes Tabakerzeugnis weniger schädlich als andere sei.
 
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR40094366","since":"2008-01-01","amended_by":"BGBl. I Nr. 105/2007"} -->
-
-**Private Einfuhr**
-§ 7a. Tabakerzeugnisse, die eine natürliche Person außerhalb des Bundesgebietes erwirbt und nur für private und nicht für gewerbliche Zwecke bestimmt sind, dürfen, sofern die auf diesen Tabakerzeugnissen aufgebrachten Warnhinweise den Bestimmungen dieses Bundesgesetzes nicht entsprechen, nur unter den nachstehenden Beschränkungen in das Inland verbracht und im Inland in Gewahrsame gehalten werden:
-- 1. Zigaretten im Ausmaß von höchstens 200 Stück,
-- 2. Zigarren im Ausmaß von höchstens 50 Stück,
-- 3. Zigarillos im Ausmaß von höchstens 100 Stück,
-- 4. Rauchtabak im Ausmaß von höchstens 250 Gramm oder
-- 5. eine anteilige Zusammenstellung dieser Waren bis zu höchstens 250 Gramm.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40100923","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
 
@@ -279,7 +268,7 @@ haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b einschließlich e
 - 7. der Kennzeichnungspflicht gemäß § 13b oder einer gemäß § 13 Abs. 5 erlassenen Verordnung entsprochen wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40100933","since":"2009-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40100934","since":"2011-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
 
 **Strafbestimmungen**
 § 14. (1) Wer
