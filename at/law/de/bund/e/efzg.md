@@ -13,7 +13,7 @@ language_status: "official"
 # Entgeltfortzahlungsgesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12097389","since":"1974-09-01"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40123063","since":"2011-01-01","amended_by":"BGBl. I Nr. 100/2010"} -->
 
 **Artikel I**
 **ABSCHNITT 1**
@@ -24,7 +24,7 @@ language_status: "official"
 - 1. Angestelltengesetz, BGBl. Nr. 292/1921,
 - 2. Gutsangestelltengesetz, BGBl. Nr. 538/1923,
 - 3. Journalistengesetz, StGBl. Nr. 88/1920,
-- 4. Schauspielergesetz, BGBl. Nr. 441/1922,
+- 4. Theaterarbeitsgesetz (TAG), BGBl. I Nr. 100/2010,
 - 5. Landarbeitsgesetz, BGBl. Nr. 140/1948, oder
 - 6. Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961,
 in der jeweils geltenden Fassung unterliegt.

@@ -13,7 +13,7 @@ language_status: "official"
 # Urlaubsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12097970","since":"1976-08-04"} -->
+<!-- {"label":"§ 1","id":"NOR40123059","since":"2011-01-01","amended_by":"BGBl. I Nr. 100/2010"} -->
 
 **Abschnitt 1**
 **Erholungsurlaub**
@@ -26,8 +26,7 @@ language_status: "official"
 - 4. Arbeitsverhältnisse zum Bund, auf die dienstrechtliche Vorschriften anzuwenden sind, die den Urlaubsanspruch zwingend regeln;
 - 5. Arbeitsverhältnisse zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist;
 - 6. Arbeitsverhältnisse, auf die das Bauarbeiter-Urlaubsgesetz 1972, BGBl. Nr. 414/1972, anzuwenden ist;
-- 7. Arbeitsverhältnisse, auf die das Schauspielergesetz, BGBl. Nr. 441/1922, anzuwenden ist.
-(3) Die §§ 5 und 12 sind auch auf Arbeitsverhältnisse im Sinne des Abs. 2 Z 7 anzuwenden.
+- 7. Arbeitnehmer im Sinne des § 1 Abs. 1 des Theaterarbeitsgesetzes (TAG), BGBl. I. Nr. 100/2010.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12097971","since":"1995-12-01","amended_by":"BGBl. Nr. 832/1995"} -->

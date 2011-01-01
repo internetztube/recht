@@ -193,7 +193,7 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch Art. I Z 6, BGBl. Nr. 563/1986)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40108597","since":"2009-08-01","amended_by":"BGBl. I Nr. 74/2009"} -->
+<!-- {"label":"§ 21","id":"NOR40123087","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Kundmachung und Veröffentlichung der Satzung**
 §21. (1) Die Erklärung eines Kollektivvertrages zur Satzung ist im Bundesgesetzblatt II kundzumachen. Die Satzung ist einem Kataster einzuverleiben.
@@ -474,7 +474,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 § 48. Die Betriebs-(Gruppen-, Betriebshaupt)versammlungen sind nicht öffentlich. Jede zuständige freiwillige Berufsvereinigung und die zuständige gesetzliche Interessenvertretung der Arbeitnehmer sind berechtigt, zu allen Betriebsversammlungen Vertreter zu entsenden. Der Betriebsinhaber oder sein Vertretern im Betrieb kann auf Einladung der Einberufer an der Betriebsversammlung teilnehmen. Der Zeitpunkt und die Tagesordnung sind rechtzeitig schriftlich mitzuteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12112277","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 49","id":"NOR40123088","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Stimmberechtigung und Beschlußfassung**
 §49. (1) In der Betriebs(Gruppen-, Betriebshaupt)versammlung ist jeder betriebs(gruppen)zugehörige Arbeitnehmer ohne Unterschied der Staatsbürgerschaft stimmberechtigt, der das 18. Lebensjahr vollendet hat und am Tage der Betriebsversammlung im Betrieb beschäftigt ist. Heimarbeiter sind nur dann stimmberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
@@ -482,7 +482,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (3) Ist bei Beginn der Betriebsversammlung weniger als die Hälfte der stimmberechtigten Arbeitnehmer anwesend, so ist eine halbe Stunde zuzuwarten; nach Ablauf dieser Zeit ist die Betriebsversammlung ohne Rücksicht auf die Zahl der anwesenden stimmberechtigten Arbeitnehmer beschlußfähig. Diese Bestimmung gilt nicht in den Fällen der §§40 Abs.3 und 42 Abs.1 Z3 bis 5 und 8. Wurde eine Betriebsversammlung gemäß §45 Abs.2 Z2 von einer freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer einberufen, so kann die Wahl des Wahlvorstandes nur vorgenommen werden, wenn mindestens ein Drittel der stimmberechtigten Arbeitnehmer anwesend ist.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12097018","since":"1974-07-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 50","id":"NOR40123089","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Abschnitt 2**
 **Betriebsrat**
@@ -500,14 +500,14 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (3) Wird nur ein Wahlvorschlag eingebracht, so sind die Betriebsratsmitglieder mit einfacher Mehrheit der abgegebenen Stimmen zu wählen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12097020","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 52","id":"NOR40123090","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Aktives Wahlrecht**
 §52. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes das 18. Lebensjahr vollendet haben, und an diesem Tag und am Tag der Wahl im Rahmen des Betriebes beschäftigt sind. Heimarbeiter sind nur dann wahlberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
 (2) Werden getrennte Betriebsräte gewählt, ist für die Wahlberechtigung Gruppenzugehörigkeit (§41 Abs.2 bis 4) erforderlich.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40112828","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 53","id":"NOR40123091","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Passives Wahlrecht**
 § 53. (1) Wählbar sind alle Arbeitnehmer, die
@@ -534,7 +534,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (5) In neuerrichteten Betrieben hat zur Vorbereitung und Durchführung der erstmaligen Wahl eines Betriebsrates die Betriebs(Gruppen)versammlung die Bestellung des Wahlvorstandes binnen vier Wochen nach dem Tage der Aufnahme des Betriebes vorzunehmen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12097023","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 55","id":"NOR40123092","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Vorbereitung zur Wahl**
 §55. (1) Der Wahlvorstand hat nach seiner Bestellung die Wahl unverzüglich vorzubereiten und innerhalb von vier Wochen durchzuführen. Für die Mitglieder des Wahlvorstandes gelten die §§115 und 116 sinngemäß.
@@ -670,7 +670,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (8) Der Vorsitzende hat unmittelbar nach Beendigung der konstituierenden Sitzung das Ergebnis der Wahl der Betriebsratsfunktionäre sowie die Reihenfolge der Ersatzmitglieder dem Betriebsinhaber, der zuständigen freiwilligen Berufsvereinigung und der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer sowie dem zuständigen Arbeitsinspektorat anzuzeigen und im Betrieb durch Anschlag kundzumachen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12097038","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 67","id":"NOR40123093","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Sitzungen des Betriebsrates**
 §67. (1) Die Sitzungen des Betriebsrates sind vom Vorsitzenden, bei dessen Verhinderung vom Stellvertreter mindestens einmal im Monat einzuberufen und zu leiten. Die Mitglieder des Betriebsrates sind rechtzeitig unter Bekanntgabe der Tagesordnung zu laden.
@@ -679,7 +679,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (4) Die Sitzungen des Betriebsrates sind nicht öffentlich. Der Betriebsrat kann bei Erledigung bestimmter Aufgaben auch Personen, die nicht dem Betriebsrat angehören, beratend zuziehen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12097039","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+<!-- {"label":"§ 68","id":"NOR40123094","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Beschlußfassung**
 §68. (1) Der Betriebsrat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
@@ -1027,7 +1027,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 - 2. eine Betriebsvereinbarung über Gründe, die den Betriebsinhaber zur Auflösung einer Wohlfahrtseinrichtung berechtigen, nicht besteht, der Betriebsratsfonds (Zentralbetriebsratsfonds) oder die Arbeitnehmer zum Errichtungs- und Erhaltungsaufwand der Wohlfahrtseinrichtung erheblich beigetragen haben und die Auflösung unter Abwägung der Interessen der Arbeitnehmer und des Betriebes nicht gerechtfertigt ist.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12097068","since":"1974-07-01"} -->
+<!-- {"label":"§ 96","id":"NOR40123095","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Zustimmungspflichtige Maßnahmen**
 §96. (1) Folgende Maßnahmen des Betriebsinhabers bedürfen zu ihrer Rechtswirksamkeit der Zustimmung des Betriebsrates:
@@ -1048,7 +1048,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (3) Durch die Abs. 1 und 2 werden die sich aus § 96 ergebenden Zustimmungsrechte des Betriebsrates nicht berührt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40062842","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 97","id":"NOR40123096","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Betriebsvereinbarungen**
 §97. (1) Betriebsvereinbarungen im Sinne des §29 können in folgenden Angelegenheiten abgeschlossen werden:
@@ -1146,7 +1146,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (2) Die Rechtsunwirksamkeit einer entgegen Abs. 1 getroffenen Vereinbarung ist innerhalb einer Woche nach Ablauf der Frist gemäß Abs. 1 schriftlich geltend zu machen. Eine gerichtliche Geltendmachung hat innerhalb von drei Monaten nach Ablauf der Frist gemäß Abs. 1 zu erfolgen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40043996","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 105","id":"NOR40123097","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Anfechtung von Kündigungen**
 §105. (1) Der Betriebsinhaber hat vor jeder Kündigung eines Arbeitnehmers den Betriebsrat zu verständigen, der innerhalb von fünf Arbeitstagen hiezu Stellung nehmen kann.
@@ -1186,13 +1186,13 @@ Umstände gemäß lit.a, die ihre Ursache in einem höheren Lebensalter eines Ar
 (2) Die Entlassung kann beim Gericht angefochten werden, wenn ein Anfechtungsgrund im Sinne des § 105 Abs. 3 vorliegt und der betreffende Arbeitnehmer keinen Entlassungsgrund gesetzt hat. Die Entlassung kann nicht angefochten werden, wenn ein Anfechtungsgrund im Sinne des § 105 Abs. 3 Z 2 vorliegt und der Betriebsrat der Entlassung innerhalb der in Abs. 1 genannten Frist ausdrücklich zugestimmt hat. § 105 Abs. 4 bis 7 ist sinngemäß anzuwenden.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12097082","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 107","id":"NOR40123098","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Anfechtung durch den Arbeitnehmer**
 §107. In Betrieben, in denen Betriebsräte zu errichten sind, solche aber nicht bestehen, kann der betroffene Arbeitnehmer binnen einer Woche nach Zugang der Kündigung oder der Entlassung diese beim Gericht anfechten.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40078752","since":"2007-01-01","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 108","id":"NOR40123099","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Abschnitt 4**
 **Mitwirkung in wirtschaftlichen Angelegenheiten**
@@ -1207,7 +1207,7 @@ Umstände gemäß lit.a, die ihre Ursache in einem höheren Lebensalter eines Ar
 (4) Ist im Konzern nach den §§244 ff. UGB, ein Konzernabschluß zu erstellen, so ist der Konzernabschluß samt Konzernanhang einschließlich der erforderlichen Erläuterungen und Aufklärungen spätestens einen Monat nach der Erstellung dem Betriebsrat zu übermitteln.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12097084","since":"1994-01-01","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"§ 109","id":"NOR40123100","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Mitwirkung bei Betriebsänderungen**
 §109. (1) Der Betriebsinhaber ist verpflichtet, den Betriebsrat von geplanten Betriebsänderungen ehestmöglich, jedenfalls aber so rechtzeitig vor der Betriebsänderung in Kenntnis zu setzen, daß eine Beratung über deren Gestaltung noch durchgeführt werden kann. Als Betriebsänderungen gelten insbesondere
@@ -1357,7 +1357,7 @@ Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konz
 (4) Beschlüsse im Sinne der Abs. 1 und 2 sind dem Betriebsinhaber umgehend mitzuteilen und erlangen erst mit der Verständigung Rechtswirksamkeit.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12097090","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+<!-- {"label":"§ 115","id":"NOR40123101","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **4. HAUPTSTÜCK**
 **RECHTSSTELLUNG DER MITGLIEDER DES BETRIEBSRATES**
@@ -1374,7 +1374,7 @@ Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konz
 § 116. Den Mitgliedern des Betriebsrates ist, unbeschadet einer Bildungsfreistellung nach § 118, die zur Erfüllung ihrer Obliegenheiten erforderliche Freizeit unter Fortzahlung des Entgeltes zu gewähren.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR12097092","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 117","id":"NOR40123102","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Freistellung**
 §117. (1) Auf Antrag des Betriebsrates sind in Betrieben mit mehr als 150 Arbeitnehmern ein, in Betrieben mit mehr als 700 Arbeitnehmern zwei und in Betrieben mit mehr als 3000 Arbeitnehmern drei Mitglieder des Betriebsrates und für je weitere dreitausend Arbeitnehmer ein weiteres Mitglied des Betriebsrates von der Arbeitsleistung unter Fortzahlung des Entgeltes freizustellen.
@@ -1439,7 +1439,7 @@ Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konz
 (3) In den Fällen des Abs. 1 Z 2 und 5 kann die Entlassung des Betriebsratsmitgliedes gegen nachträgliche Einholung der Zustimmung des Gerichts ausgesprochen werden. Weist das Gericht die Klage auf Zustimmung zur Entlassung ab, so ist sie rechtsunwirksam.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR12097098","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 123","id":"NOR40123103","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **5. HAUPTSTÜCK**
 **JUGENDVERTRETUNG**
@@ -1457,7 +1457,7 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 (4) In Konzernen im Sinne des §15 des Aktiengesetzes1965 oder des §115 des Gesetzes über Gesellschaften mit beschränkter Haftung kann eine Konzernjugendvertretung gebildet werden (§131f).
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR12097099","since":"1990-08-01","amended_by":"BGBl. Nr. 411/1990"} -->
+<!-- {"label":"§ 124","id":"NOR40123104","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Abschnitt 1**
 **Jugendversammlung**
@@ -1476,7 +1476,7 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 (7) Im übrigen sind auf die Einberufung und Durchführung der Jugendversammlung die Bestimmungen der §§43 Abs.2, 45 Abs.3, 46 bis 48 sowie 49 Abs.2 erster und zweiter Satz, und Abs.3 sinngemäß anzuwenden.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR12097100","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 125","id":"NOR40123105","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Abschnitt 2**
 **Jugendvertrauensrat**
@@ -1487,7 +1487,7 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 (4) Im Jugendvertrauensrat sollen jugendliche Arbeitnehmerinnen und Arbeitnehmer entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40073553","since":"2006-01-14","amended_by":"BGBl. I Nr. 4/2006"} -->
+<!-- {"label":"§ 126","id":"NOR40123106","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Vorbereitung und Durchführung der Wahl des Jugendvertrauensrates**
 §126. (1) Die Tätigkeitsdauer des Jugendvertrauensrates beträgt zwei Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Jugendvertrauensrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
@@ -1626,15 +1626,15 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 (4) Auf Unternehmen und Betriebe, die konfessionellen Zwecken einer gesetzlich anerkannten Kirche oder Religionsgesellschaft dienen, sind die Bestimmungen des II. Teiles nicht anzuwenden, soweit die Eigenart des Unternehmens oder des Betriebes dem entgegensteht. Jedenfalls sind die Bestimmungen über Betriebsvereinbarungen in den Angelegenheiten des § 96 Abs. 1 Z 1, 2 und 4 sowie die §§ 108 bis 112 nicht anzuwenden auf Betriebe und Verwaltungsstellen, die der Ordnung der inneren Angelegenheiten der gesetzlich anerkannten Kirchen und Religionsgesellschaften dienen, ausgenommen jedoch § 109, soweit es sich um Betriebsänderungen im Sinne des § 109 Abs. 1 Z 1a, 5 und 6 handelt.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12097114","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
+<!-- {"label":"§ 133","id":"NOR40123107","since":"2011-01-01","amended_by":"BGBl. I Nr. 100/2010"} -->
 
 **Theaterunternehmen**
-§133. (1) Auf Theaterunternehmen im Sinne des §1 Abs.2 des Schauspielergesetzes, BGBl. Nr.441/1922, sind die Bestimmungen des II. Teiles anzuwenden, soweit sich im folgenden nicht anderes ergibt.
-(2) Beschäftigt ein Theaterunternehmen mehr als 50 dem Schauspielergesetz unterliegende Arbeitnehmer, so sind für diese Personen getrennte Betriebsräte des darstellenden und des nichtdarstellenden Personals zu wählen, wenn jede dieser Gruppen mindestens 20 Arbeitnehmer umfaßt. Innerhalb dieser Gruppen sind die Bestimmungen über getrennte Betriebsräte der Arbeiter und Angestellten nicht anzuwenden. In Betrieben, in denen getrennte Betriebsräte des darstellenden und des nichtdarstellenden Personals bestehen, bilden diese mit den sonst im Betrieb bestehenden Betriebsräten den Betriebsausschuß; die §§76 und 77 sind sinngemäß anzuwenden.
-(3) In Betrieben, in denen berufsüblich Arbeitsverhältnisse mit künstlerischem Personal jeweils nur auf bestimmte Dauer abgeschlossen werden, endet das Arbeitsverhältnis eines Betriebsratsmitgliedes, wenn es dem künstlerischen Personal angehört, ohne seine Zustimmung nicht vor Ablauf der Spielzeit, innerhalb der die Tätigkeitsdauer des Betriebsrates endet. Die Bestimmungen der §§62, 64 sowie 120 bis 122 bleiben unberührt.
-(4) Werden Bühnendienstverträge im Sinne des §32 Schauspielergesetzes, BGBl. Nr.441/1922, nicht verlängert, so ist der Betriebsrat hievon spätestens drei Tage vor Absendung der Benachrichtigung von der Nichtverlängerung zu verständigen.
-(5) §99 Abs.2 und 3 sind auf die Einstellung von am Theater solistisch tätigen Mitgliedern sowie auf die Einstellung von Arbeitnehmern, die vorübergehend zu dem Zweck eingestellt werden, um den Ausfall einer Vorstellung zu verhindern, bezüglich der vorherigen Information und Beratung nicht anzuwenden.
-(6) Im übrigen sind in Theaterunternehmen die Bestimmungen der §§40 Abs.4, 78 bis 88 und 110 bis 112 nicht anzuwenden. §109 Abs.3 zweiter Satz ist nur insoweit anzuwenden, als es sich um Betriebsänderungen im Sinne des §109 Abs.1 Z5 und 6 handelt und hiedurch künstlerische Belange nicht betroffen werden.
+§ 133. (1) Auf Theaterunternehmen im Sinne des § 1 Abs. 2 des Theaterarbeitsgesetzes (TAG), BGBl. I Nr. 100/2010, sind die Bestimmungen des II. Teiles anzuwenden, soweit sich im folgenden nicht anderes ergibt.
+(2) Beschäftigt ein Theaterunternehmen mehr als 50 dem TAG unterliegende Arbeitnehmer, so sind für diese Personen getrennte Betriebsräte des darstellenden und des nichtdarstellenden Personals zu wählen, wenn jede dieser Gruppen mindestens 20 Arbeitnehmer umfaßt. Innerhalb dieser Gruppen sind die Bestimmungen über getrennte Betriebsräte der Arbeiter und Angestellten nicht anzuwenden. In Betrieben, in denen getrennte Betriebsräte des darstellenden und des nichtdarstellenden Personals bestehen, bilden diese mit den sonst im Betrieb bestehenden Betriebsräten den Betriebsausschuß; die §§ 76 und 77 sind sinngemäß anzuwenden.
+(3) In Betrieben, in denen berufsüblich Arbeitsverhältnisse mit künstlerischem Personal jeweils nur auf bestimmte Dauer abgeschlossen werden, endet das Arbeitsverhältnis eines Betriebsratsmitgliedes, wenn es dem künstlerischen Personal angehört, ohne seine Zustimmung nicht vor Ablauf der Spielzeit, innerhalb der die Tätigkeitsdauer des Betriebsrates endet. Die Bestimmungen der §§ 62, 64 sowie 120 bis 122 bleiben unberührt.
+(4) Werden Bühnenarbeitsverträge im Sinne des § 27 TAG nicht verlängert, so ist der Betriebsrat hiervon bis spätestens eine Woche vor Absendung der Benachrichtigung von der Nichtverlängerung zu verständigen. Der/Die Theaterunternehmer/in hat auf Verlangen des Betriebsrates mit diesem innerhalb der Frist zur Stellungnahme über die Nichtverlängerung des Bühnenarbeitsvertrages zu beraten. Eine vor Ablauf dieser Frist ausgesprochene Nichtverlängerung ist rechtsunwirksam, es sei denn, dass der Betriebsrat eine Stellungnahme bereits abgegeben hat.
+(5) § 99 Abs. 2 und 3 sind auf die Einstellung von am Theater solistisch tätigen Mitgliedern sowie auf die Einstellung von Arbeitnehmern, die vorübergehend zu dem Zweck eingestellt werden, um den Ausfall einer Vorstellung zu verhindern, bezüglich der vorherigen Information und Beratung nicht anzuwenden.
+(6) Im übrigen sind in Theaterunternehmen die Bestimmungen der §§ 40 Abs. 4, 78 bis 88 und 110 bis 112 nicht anzuwenden. § 109 Abs. 3 zweiter Satz ist nur insoweit anzuwenden, als es sich um Betriebsänderungen im Sinne des § 109 Abs. 1 Z 5 und 6 handelt und hiedurch künstlerische Belange nicht betroffen werden.
 
 ## § 133a
 <!-- {"label":"§ 133a","id":"NOR40019473","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
@@ -1700,7 +1700,7 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 (4) Das Bundeseinigungsamt kann zu den Verhandlungen Sachverständige und Auskunftspersonen beiziehen.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR12097128","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 144","id":"NOR40123108","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Abschnitt 2**
 **Schlichtungsstelle**
@@ -1723,7 +1723,7 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 (6) Die in Abs. 1 genannten Listen können bei den mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshöfen (§ 144 Abs. 1) während der Amtsstunden von jedermann eingesehen werden.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR12112122","since":"1996-08-01","amended_by":"BGBl. Nr. 417/1996"} -->
+<!-- {"label":"§ 146","id":"NOR40123109","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Verhandlung und Beschlußfassung**
 §146. (1) Die Schlichtungsstelle ist - soweit im folgenden nichts anderes bestimmt wird - verhandlungs- und beschlußfähig, wenn sowohl der Vorsitzende als auch von jedem der Streitteile zwei Beisitzer anwesend sind. Wurde eine Verhandlung der Schlichtungsstelle bereits einmal vertagt, weil ein Beisitzer ohne rechtmäßigen Hinderungsgrund nicht erschienen ist, und ist in der fortgesetzten Verhandlung abermals derselbe oder ein anderer von der gleichen Partei namhaft gemachter Beisitzer unentschuldigt nicht erschienen, so wird die Verhandlung und Entscheidung nicht gehindert, sofern der Vorsitzende und mindestens ein Beisitzer anwesend sind. Bei der Beschlußfassung hat sich der Vorsitzende zunächst der Stimme zu enthalten; kommt eine Stimmenmehrheit nicht zustande, so nimmt der Vorsitzende nach weiterer Beratung an der erneuten Beschlußfassung teil. Er gibt seine Stimme als letzter ab. Stimmenthaltung ist unzulässig.
