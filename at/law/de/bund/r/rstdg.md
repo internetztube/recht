@@ -40,7 +40,7 @@ und
 (2) Vom Erfordernis einer Gerichtspraxis kann bei einem Aufnahmewerber, der als Rechtspfleger tätig war, teilweise abgesehen werden. Das Ausmaß der Nachsicht hat sich nach dem Verwendungserfolg, dem Arbeitsgebiet und der Dauer der bisherigen Rechtspflegertätigkeit zu richten.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40093720","since":"2009-09-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 2a","id":"NOR40125864","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Studium des österreichischen Rechts**
 §2a. (1) Das zur Aufnahme in den richterlichen Vorbereitungsdienst erforderliche Studium des österreichischen Rechts ist an einer Universität zurückzulegen und mit einem rechtswissenschaftlichen akademischen Grad abzuschließen, wobei diesem auch mehrere Studien (§§54 ff Universitätsgesetz2002) zu Grunde liegen können. Die Studiendauer hat mindestens vier Jahre mit einem Arbeitsaufwand von zumindest 240 ECTS-Anrechnungspunkten (§51 Abs.2 Z26 Universitätsgesetz2002) zu betragen.
@@ -186,7 +186,7 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 § 15. Die vor der Ernennung zum Richteramtsanwärter zurückgelegte Praxis als Rechtspraktikant, bei der Finanzprokuratur oder bei einer anderen Dienststelle der Verwaltung, als Rechtsanwaltsanwärter oder Notariatskandidat ist vom Präsidenten des Oberlandesgerichtes ganz oder teilweise in den Ausbildungsdienst einzurechnen, soweit durch diese Praxis eine den Zwecken des Ausbildungsdienstes entsprechende Verwendung und Ausbildung des Richteramtsanwärters gewährleistet ist. Im Einrechnungsbescheid ist festzustellen, ob, welche und in welchem Umfang im § 9 Abs. 2 aufgezählte Ausbildungsstationen ersetzt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40103825","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 16","id":"NOR40125865","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Richteramtsprüfung**
 §16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
@@ -265,7 +265,7 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 (2) Der Prüfungsurlaub steht auch für die zu wiederholende Richteramtsprüfung zu.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40048359","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40125866","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verwendung nach bestandener Richteramtsprüfung**
 §24. Nach bestandener Richteramtsprüfung hat der Präsident des Oberlandesgerichtes die Verwendung des Richteramtsanwärters so zu bestimmen, daß dieser zu möglichst selbständiger Tätigkeit herangezogen wird; eine Verwendung bei der Finanzprokuratur, beim Rechtsanwalt oder beim Notar ist nicht mehr zulässig.
@@ -364,7 +364,7 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (4) Das Protokoll über die Anhörung der Gleichbehandlungsbeauftragten oder ihre Äußerung ist dem Besetzungsvorschlag anzuschließen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12116588","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 33","id":"NOR40126307","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Grundsätze für die Erstattung der Besetzungsvorschläge**
 §33. (1) Jeder Besetzungsvorschlag hat, wenn genügend geeignete Bewerber auftreten, mindestens drei Personen, wenn aber mehr als eine Planstelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind. Für jeden in den Besetzungsvorschlag aufgenommenen Bewerber, dessen letzte Ernennung noch nicht 18 Monate zurückliegt, erhöht sich die Mindestzahl der vorzuschlagenden Bewerber um eine Person.
@@ -387,7 +387,7 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 § 35. Der Bewerber hat im Bewerbungsgesuch auf ein Angehörigenverhältnis nach § 34 zu einem Richter des Gerichtes, bei dem die Planstelle zu besetzen ist, hinzuweisen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40048367","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 36","id":"NOR40125867","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **IV. ABSCHNITT**
 **Personalsenate**
@@ -678,7 +678,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (2) Der Richter hat seiner Dienststelle seinen jeweiligen Wohnsitz bekanntzugeben. Falls sich der Richter länger als drei Tage außerhalb seines Wohnsitzes aufhält, hat er seiner Dienststelle nach Möglichkeit die Anschrift bekanntzugeben, unter der ihm eine amtliche Verständigung zukommen kann.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40048381","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 62","id":"NOR40125868","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Abwesenheit wegen Krankheit oder eines anderen Hindernisses**
 §62. (1) Ist der Richter durch Krankheit oder aus anderen stichhältigen Gründen verhindert, seinen Dienst zu versehen, so hat er dies sobald als möglich seiner Dienststelle anzuzeigen und auf deren Verlangen den Grund der Verhinderung in entsprechender Weise zu bescheinigen.
@@ -776,7 +776,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40120914","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40125869","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gehalt des Richters**
 §66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -817,7 +817,7 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40115608","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 67","id":"NOR40125870","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gehalt des Richteramtsanwärters**
 §67. Das Gehalt beträgt
@@ -825,7 +825,7 @@ Ein festes Gehalt gebührt:
 - 2. für Richteramtsanwärter mit Prüfung 2 288,1€. §66 Abs.3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40115609","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 68","id":"NOR40125871","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Dienstzulage**
 §68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
@@ -917,7 +917,7 @@ Ein festes Gehalt gebührt:
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40115622","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 72","id":"NOR40125872","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Urlaubsausmaß**
 §72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
@@ -939,18 +939,18 @@ fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht w
 (8) (Anm.: aufgehoben durch BGBl.I Nr.147/2008)
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR40048391","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 72a","id":"NOR40120922","since":"2011-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Zusatzurlaub**
-§72a. (1) Der Richter hat Anspruch auf Erhöhung des ihm gemäß §72 gebührenden Urlaubsausmaßes, wenn am Stichtag eine der folgenden Voraussetzungen gegeben ist:
-- 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes1957, BGBl. Nr.152, des Opferfürsorgegesetzes, BGBl. Nr.183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr.27/1964, wegen Minderung der Erwerbsfähigkeit;
+§ 72a. (1) Der Richter hat Anspruch auf Erhöhung des ihm gemäß § 72 gebührenden Urlaubsausmaßes, wenn am 1. Juli des jeweiligen Kalenderjahres eine der folgenden Voraussetzungen gegeben ist:
+- 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, wegen Minderung der Erwerbsfähigkeit;
 - 2. Bezug einer Rente als Folge eines Dienstunfalles oder einer Berufskrankheit im Dienste einer Gebietskörperschaft;
-- 3. Besitz eines Bescheides gemäß §14 Abs.1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr.22/1970;
-- 4. Besitz einer Gleichstellungsbescheinigung gemäß §13 Abs.2 des Invalideneinstellungsgesetzes1953, BGBl. Nr.21, in der Fassung des Bundesgesetzes BGBl. Nr.55/1958 oder gemäß §13 Abs.2 des Invalideneinstellungsgesetzes1969, in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr.329/1973.
+- 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970;
+- 4. Besitz einer Gleichstellungsbescheinigung gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1953, BGBl. Nr. 21, in der Fassung des Bundesgesetzes BGBl. Nr. 55/1958 oder gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1969, in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 329/1973.
 (2) Der Zusatzurlaub beträgt 16 Stunden und erhöht sich bei einer Minderung der Erwerbsfähigkeit von mindestens
 - 40 vH auf 32 Stunden,
 - 50 vH auf 40 Stunden.
-(3) (Anm.: Aufgehoben durch Art. IV Z 3 BG, BGBl. Nr. 395/1984)
+(3) (Anm.: aufgehoben durch Art. IV Z 3 BG, BGBl. Nr. 395/1984)
 
 ## § 72b
 <!-- {"label":"§ 72b","id":"NOR40103832","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
@@ -963,7 +963,7 @@ fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht w
 (5) Die Abs. 1 und 2 gelten auch für die notwendige Pflege eines Angehörigen gemäß § 75c Abs. 1 Z 1 und Abs. 4 während des Erholungsurlaubes.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40115685","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 73","id":"NOR40125873","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verfall des Erholungsurlaubes**
 §73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31.Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, einem der Gründe des §62 Abs.1 erster Satz oder aufgrund eines Beschäftigungsverbotes nach dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat die Richterin eine Karenz nach dem MSchG oder der Richter eine Karenz nach dem VKG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den diese Karenz das Ausmaß von zehn Monaten übersteigt.
@@ -1086,7 +1086,7 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (2) Konnte ein Richter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Richter aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 75c Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Richter nicht zumutbar ist.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR12114077","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 76a","id":"NOR40125876","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Herabsetzung der Auslastung**
 §76a. (1) Der regelmäßige Dienst des Richters ist auf seinen Antrag zur Pflege
@@ -2010,7 +2010,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40120923","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 168","id":"NOR40125880","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 §168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2055,7 +2055,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (8) §66 Abs.5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR40115696","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 168a","id":"NOR40125881","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Begünstigungen für ehemals politisch Verfolgte**
 §168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
@@ -2090,13 +2090,13 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40115697","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 169a","id":"NOR40125882","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Dienstalterszulage der Richter der Gehaltsgruppen I bis III**
 §169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 374,6€. Die §§8 und 10 des Gehaltsgesetzes1956 und §66 Abs.5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40115698","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 170","id":"NOR40125883","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
 §170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
@@ -2243,7 +2243,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (4) Die Personalkommission bei der Oberstaatsanwaltschaft ist zur Erstattung des Vorschlages für die Besetzung der gemäß § 177 Abs. 3 vom Leiter der Oberstaatsanwaltschaft auszuschreibenden Planstellen zuständig.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR40093753","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 182","id":"NOR40125885","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 §182. (1) Jede Personalkommission besteht aus vier Mitgliedern. Alle Mitglieder der Personalkommission müssen die Erfordernisse für die Ernennung zum Staatsanwalt erfüllen.
 (2) Die Bundesministerin für Justiz hat in die Personalkommission beim Bundesministerium für Justiz ein weibliches und ein männliches Mitglied zu entsenden und dabei eines dieser Mitglieder zum Vorsitzenden der Personalkommission zu bestimmen.
@@ -2303,7 +2303,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40120930","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 190","id":"NOR40125886","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gehalt des Staatsanwaltes**
 §190. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -2350,7 +2350,7 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 10 70
 (2) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe St 3.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40115700","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 192","id":"NOR40125888","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Dienstzulage**
 §192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
@@ -2396,7 +2396,7 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 10 70
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40120933","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 197","id":"NOR40125889","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 §197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
@@ -2442,7 +2442,7 @@ Es beträgt:
 (8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40115702","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 198","id":"NOR40125891","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III**
 §198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 374,6€. Die §§8 und 10 GehG sind sinngemäß anzuwenden.
@@ -2469,7 +2469,7 @@ Es beträgt:
 | 4. Leiter einer Oberstaatsanwaltschaft | 28,24 |
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40115703","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 200","id":"NOR40125892","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II**
 §200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
@@ -2702,7 +2702,7 @@ anzuwenden und
 § 208. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit den beteiligten Bundesministern betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40093715","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"Art. 1","id":"NOR40125862","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **ARTIKEL I**
 **Anwendungsbereich**
