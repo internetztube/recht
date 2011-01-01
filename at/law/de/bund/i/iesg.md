@@ -242,22 +242,22 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Entgelt-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Insolvenzverfahrens erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Sanierungsplan, Zahlungsplan oder Abschöpfungsverfahren dem Insolvenz-Entgelt-Fonds zustehenden Zahlungen (Quotenzahlungen, Abschöpfungserträge), einschließlich solcher allenfalls noch aushaftender Masseforderungen, noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen Vorenthaltens von Dienstnehmerbeiträgen zur Sozialversicherung (§ 153c StGB), wegen betrügerischen Vorenthaltens von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (§ 153d StGB), wegen organisierter Schwarzarbeit (§ 153e StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Entgelt-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40108850","since":"2009-07-01","amended_by":"BGBl. I Nr. 90/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40124846","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Aufbringung der Mittel und Deckung des Aufwandes**
-§12. (1) Die Mittel des Insolvenz-Entgelt-Fonds (§13) werden bestritten aus:
-- 1. Mitteln, die dem Insolvenz-Entgelt-Fonds auf Grund übergegangener Ansprüche (§11) zufließen,
-- 2. Eingängen der gemäß §16 Abs.1 verhängten Geldstrafen,
+§ 12. (1) Die Mittel des Insolvenz-Entgelt-Fonds (§ 13) werden bestritten aus:
+- 1. Mitteln, die dem Insolvenz-Entgelt-Fonds auf Grund übergegangener Ansprüche (§ 11) zufließen,
+- 2. Eingängen der gemäß § 16 Abs. 1 verhängten Geldstrafen,
 - 3. Zinsen aus dem Geldverkehr und
-- 4. einem nach Maßgabe der gemäß Z1 bis 3 zufließenden Mittel für die ausgeglichene Gebarung des Insolvenz-Entgelt-Fonds im Sinne der Abs.2 und 3 erforderlichen, mit Verordnung des Bundesministers für Wirtschaft und Arbeit festzusetzenden Zuschlag zu dem vom Dienstgeber zu leistenden Anteil des Arbeitslosenversicherungsbeitrages gemäß §2 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr.315/1994, der vom Arbeitgeber zu tragen ist. Die Arbeitgeber von Personen im Sinne des §1 Abs.6 haben für diese Personen keinen Zuschlag zu entrichten. Für Lehrlinge ist für die gesamte Lehrzeit kein Zuschlag zu entrichten. Für Personen, die das 60. Lebensjahr vollendet haben, ist ab Beginn des folgenden Kalendermonates kein Zuschlag zu entrichten. Für Personen, für die gemäß §2 Abs.8 AMPFG der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen ist, ist bis zum Ablauf des Kalendermonates, in dem diese das 60. Lebensjahr vollendet haben, ein Zuschlag zu entrichten.
-(2) Zur Sicherstellung einer ausgeglichenen Gebarung des Insolvenz-Entgelt-Fonds ist der durch die letzte Verordnung festgelegte Zuschlag gemäß Abs.1 Z4
-- 1. zu erhöhen, wenn der voraussichtliche Leistungsaufwand des laufenden Jahres oder des Folgejahres unter Berücksichtigung allfälliger Reserven und der Kreditmöglichkeiten gemäß §13 Abs.3 nicht gedeckt ist,
-- 2. zu senken, wenn sich unter Berücksichtigung des Ergebnisses der Bilanz des Vorjahres sowie des voraussichtlichen Gebarungsabschlusses des laufenden Jahres und des Folgejahres laut Voranschlag ein Überschuß ergibt, der 20vH des durchschnittlichen Leistungsaufwandes dieser Jahre übersteigt.
-(3) Die Erhöhung des Zuschlages gemäß Abs.2 Z1 ist so zu bemessen, daß nach Abdeckung allfälliger Kredite (§13 Abs.3) die voraussichtliche Gebarung des laufenden Jahres und des Folgejahres laut Voranschlag einen Überschuß ergibt, der 10vH des durchschnittlichen Leistungsaufwandes dieser Jahre nicht übersteigt.
-(4) Für die Einhebung und Abfuhr des Zuschlages gemäß Abs.1 Z4 findet §5 AMPFG Anwendung. Der Zuschlag ist auf ein Konto des Insolvenz-Entgelt-Fonds (§13 Abs.6) abzuführen.
-(5) Die Mittel des Insolvenz-Entgelt-Fonds gemäß Abs.1 Z1 bis 4 sind für die gesetzlich übertragenen Aufgaben zweckgebunden.
-(6) Der Bundesminister für Wirtschaft und Arbeit hat jährlich im zweiten Halbjahr zu prüfen, ob die Voraussetzungen für eine Veränderung der Höhe des Zuschlages gemäß Abs.1 Z4 im Sinne des Abs.2 vorliegen.
-(7) (Anm.: aufgehoben durch BGBl.I Nr.82/2008)
+- 4. einem nach Maßgabe der gemäß Z 1 bis 3 zufließenden Mittel für die ausgeglichene Gebarung des Insolvenz-Entgelt-Fonds im Sinne der Abs. 2 und 3 erforderlichen, mit Verordnung des Bundesministers für Wirtschaft und Arbeit festzusetzenden Zuschlag zu dem vom Dienstgeber zu leistenden Anteil des Arbeitslosenversicherungsbeitrages gemäß § 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, der vom Arbeitgeber zu tragen ist. Die Arbeitgeber von Personen im Sinne des § 1 Abs. 6 haben für diese Personen keinen Zuschlag zu entrichten. Für Lehrlinge ist für die gesamte Lehrzeit kein Zuschlag zu entrichten. Für Personen, die das 60. Lebensjahr vollendet haben, ist ab Beginn des folgenden Kalendermonates kein Zuschlag zu entrichten. Für Personen, für die gemäß § 2 Abs. 8 AMPFG der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen ist, ist bis zum Ablauf des Kalendermonates, in dem diese das 60. Lebensjahr vollendet haben, ein Zuschlag zu entrichten.
+(2) Zur Sicherstellung einer ausgeglichenen Gebarung des Insolvenz-Entgelt-Fonds ist der durch die letzte Verordnung festgelegte Zuschlag gemäß Abs. 1 Z 4
+- 1. zu erhöhen, wenn der voraussichtliche Leistungsaufwand des laufenden Jahres oder des Folgejahres unter Berücksichtigung allfälliger Reserven und der Kreditmöglichkeiten gemäß § 13 Abs. 3 nicht gedeckt ist,
+- 2. zu senken, wenn sich unter Berücksichtigung des Ergebnisses der Bilanz des Vorjahres sowie des voraussichtlichen Gebarungsabschlusses des laufenden Jahres und des Folgejahres laut Voranschlag ein Überschuß ergibt, der 20 vH des durchschnittlichen Leistungsaufwandes dieser Jahre übersteigt.
+(3) Die Erhöhung des Zuschlages gemäß Abs. 2 Z 1 ist so zu bemessen, dass nach Abdeckung allfälliger Kredite (§ 13 Abs. 3) die voraussichtliche Gebarung des laufenden Jahres und des Folgejahres laut Voranschlag ausgeglichen ist. Allfällige Kredite sind dabei jeweils nur insoweit anteilig zu berücksichtigen, als sie in den betreffenden Jahren abzudecken sind.
+(4) Für die Einhebung und Abfuhr des Zuschlages gemäß Abs. 1 Z 4 findet § 5 AMPFG Anwendung. Der Zuschlag ist auf ein Konto des Insolvenz-Entgelt-Fonds (§ 13 Abs. 6) abzuführen.
+(5) Die Mittel des Insolvenz-Entgelt-Fonds gemäß Abs. 1 Z 1 bis 4 sind für die gesetzlich übertragenen Aufgaben zweckgebunden.
+(6) Der Bundesminister für Wirtschaft und Arbeit hat jährlich im zweiten Halbjahr zu prüfen, ob die Voraussetzungen für eine Veränderung der Höhe des Zuschlages gemäß Abs. 1 Z 4 im Sinne des Abs. 2 vorliegen.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 82/2008)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40118103","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -501,6 +501,12 @@ Diese Mittel sind auf die gemäß Abs. 1 erster Satz zur Verfügung zu stellende
 (5) § 2a samt Überschrift in der Fassung vor dem Bundesgesetz BGBl. I Nr. 29/2010 tritt mit Ablauf des 30. Juni 2010 mit der Maßgabe außer Kraft, dass diese Bestimmung weiterhin auf Insolvenzverfahren und auf gleichzuhaltende andere Beschlüsse nach § 1 Abs. 1 Z 1 bis 6 anzuwenden ist, die vor dem 1. Juli 2010 gefasst werden.
 (_______
 Anm. 1: vgl. BGBl. II Nr. 216/2009)
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40124847","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Sonderbestimmung**
+§ 26. Die Allgemeine Unfallversicherungsanstalt wird ermächtigt, abweichend von § 446 ASVG dem Insolvenz-Entgelt-Fonds Mittel in Höhe von 60 Mio. € als zinsenloses Darlehen zur Verfügung zu stellen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40124848","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
