@@ -35,31 +35,36 @@ language_status: "official"
 - 6. Anwendung: Unterstützung des elektronischen Datenverkehrs zwischen Teilnehmern.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40106269","since":"2010-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40124179","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Einrichtung und Betrieb des Unternehmensserviceportals und Betrieb des Bürgerserviceportals**
-§ 3. (1) Die Bundesministerin/der Bundesminister für Finanzen hat die Bundesrechenzentrum GmbH zu beauftragen, ein Unternehmensserviceportal einzurichten und zu betreiben.
+§ 3. (1) Die Bundesministerin/der Bundesminister für Finanzen hat die Bundesrechenzentrum GmbH zu beauftragen, ein Unternehmensserviceportal einzurichten und zu betreiben. Die Bundesministerin/der Bundesminister für Finanzen legt nähere Bedingungen für die Nutzung des Unternehmensserviceportals durch Teilnehmer und Benutzer fest. Änderungen dieser Nutzungsbedingungen sind einen Monat vor deren Inkrafttreten im Internet kundzumachen und werden für die einzelnen Teilnehmer und deren Benutzer durch Weiterverwendung des Unternehmensserviceportals nach dem Inkrafttreten der geänderten Nutzungsbedingungen wirksam.
 (2) Die Bundeskanzlerin/der Bundeskanzler hat das Internetserviceportal für Bürgerinnen und Bürger (Bürgerserviceportal) zu führen.
 (3) Jede Bundesministerin/jeder Bundesminister ist verpflichtet, innerhalb seines jeweiligen Wirkungsbereiches an der Einrichtung und am Betrieb des Unternehmensserviceportals durch Bereitstellung von Informationen und Unterstützung bei Transaktionen im Sinne des § 1 Abs. 1 sowie am Betrieb des Bürgerserviceportals (§ 1 Abs. 2) durch Bereitstellung von Information mitzuwirken.
+(3a) Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 können innerhalb ihres jeweiligen Wirkungsbereiches am Unternehmensserviceportal durch Bereitstellung von Informationen und Unterstützung bei Transaktionen mitwirken.
 (4) Die Bundesministerin/der Bundesminister für Finanzen kann zur Sicherstellung einer einheitlichen Vorgangsweise bei der Mitwirkung am Unternehmensserviceportal gemäß Abs. 3 im Einvernehmen mit der Bundeskanzlerin/dem Bundeskanzler durch Verordnung die näheren Bestimmungen insbesondere über Vorkehrungen zur Datensicherheit, zu Schnittstellen, zu Datenformaten sowie zur Informationsaufbereitung und -übermittlung regeln.
 (5) Die Bundeskanzlerin/der Bundeskanzler kann zur Sicherstellung einer einheitlichen Vorgangsweise bei der Mitwirkung am Bürgerserviceportal gemäß Abs. 3 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Finanzen durch Verordnung die näheren Bestimmungen insbesondere zur Informationsaufbereitung und –übermittlung regeln.
 (6) Bei der Einrichtung des Unternehmensserviceportals sind technische Voraussetzungen zu schaffen, die auch eine Einbeziehung von Anwendungen der Länder, Gemeinden und Sozialversicherungsträger ermöglichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40106270","since":"2010-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40124180","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Dienstleisterstellung des Betreibers des Unternehmensserviceportals**
-§ 4. Der Betreiber des Unternehmensserviceportals ist hinsichtlich der für die Authentifizierung und Identifikation der Benutzerinnen und Benutzer von im Unternehmensserviceportal eingebundenen Anwendungen gesetzlicher Dienstleister im Sinne der § 4 Z 5 und § 10 Abs. 2 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, für die jeweils zuständige Behörde und kann sich dabei eines weiteren Dienstleisters bedienen. Die im Unternehmensserviceportal eingebundenen Anwendungen und die für diese zuständigen Behörden sind gemäß § 10 des Datenschutzgesetzes 2000 festzulegen und von der Bundesministerin/vom Bundesminister für Finanzen im Internet kundzumachen.
+§ 4. (1) Der Betreiber des Unternehmensserviceportals ist hinsichtlich der für die Authentifizierung und Identifikation der Benutzerinnen und Benutzer von im Unternehmensserviceportal eingebundenen Anwendungen gesetzlicher Dienstleister im Sinne der § 4 Z 5 und § 10 Abs. 2 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, für Teilnehmer gemäß § 5 Abs. 2 Z 1 und Z 2 und kann sich dabei eines weiteren Dienstleisters bedienen. Die im Unternehmensserviceportal eingebundenen Anwendungen und die für diese zuständigen Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 sind gemäß § 10 des Datenschutzgesetzes 2000 festzulegen und von der Bundesministerin/vom Bundesminister für Finanzen im Internet kundzumachen.
+(2) Für Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 hat, insoweit sie gemäß § 3 Abs. 3a mitwirken, im Rahmen des Unternehmensserviceportals die Authentifizierung und Identifikation der Benutzerinnen und Benutzer unentgeltlich zu erfolgen sowie diesen Benutzerinnen und Benutzern direkter Zugang auf das Unternehmensserviceportal gewährt zu werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40106271","since":"2010-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40124181","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Teilnehmer des Unternehmensserviceportals**
-§ 5. (1) Teilnehmer können sein:
-- 1. Unternehmen, die sich bei Transaktionen einer in das Unternehmensserviceportal einbezogenen Anwendung bedienen und in einer solchen Anwendung ordnungsgemäß angemeldet sind,
-- 2. Parteienvertreterinnen/Parteienvertreter,
-- 3. Behörden und andere Institutionen (§ 2 Z 1).
-(2) Teilnehmer, die Versuche oder Handlungen unternehmen, die
+§ 5.(1) Teilnehmer, die sich bei Transaktionen einer in das Unternehmensserviceportal einbezogenen Anwendung bedienen und in einer solchen Anwendung ordnungsgemäß angemeldet sind, können sein:
+- 1. Unternehmen,
+- 2. Parteienvertreterinnen/Parteienvertreter.
+(2) Teilnehmer, die Anwendungen oder Informationen im Unternehmensserviceportal bereitstellen, können sein:
+- 1. Behörden, gesetzliche Interessenvertretungen, Sozialversicherungsträger und sonstige juristische Personen des öffentlichen Rechts,
+- 2. mehrheitlich mittelbar oder unmittelbar im Eigentum von Bund, Länder und Gemeinden stehende juristische Personen, für im öffentlichen Interesse wahrgenommene Aufgaben,
+- 3. sonstige Unternehmen.
+(3) Teilnehmer, die Versuche oder Handlungen unternehmen, die
 - 1. auf eine Störung des ordnungsmäßigen Ablaufes der Datenübermittlungen abzielen,
 - 2. eine Störung des ordnungsmäßigen Ablaufes der Datenübermittlungen zur Folge haben, oder
 - 3. Sicherheitsauflagen, Sorgfalts- oder Geheimhaltungspflichten verletzen,
