@@ -247,13 +247,12 @@ beschäftigt sind.
 (2) Werden in einem Unternehmen mehrere Organe gemäß § 9 Abs. 1 Z 2 bis 4 gewählt, so ist für die Wahlberechtigung für die Wahl des Vertrauenspersonenausschusses (Personalausschusses, Zentralausschusses) erforderlich, daß der Arbeitnehmer am Tag der Wahlausschreibung und am Tag der Wahl im jeweiligen Betrieb (Wirkungsbereich des Personalausschusses, Unternehmen) beschäftigt ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40112830","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40123146","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Passives Wahlrecht**
 § 26. (1) Wählbar sind alle Arbeitnehmer, die
-- 1. am Tag der Wahl das 19. Lebensjahr vollendet haben und
-- 2. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind und
-- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471).
+- 1. am Tag der Wahl das 18. Lebensjahr vollendet haben und
+- 2. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind.
 (2) Nicht wählbar sind
 - 1. in Betrieben oder Unternehmen einer juristischen Person die Ehegatten oder eingetragenen Partner von Mitgliedern des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist;
 - 2. Personen, die mit Mitgliedern eines solchen Vertretungsorgans bis zum zweiten Grad verwandt oder verschwägert sind;
@@ -400,21 +399,22 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 (6) Der Vorsitzende hat unmittelbar nach Beendigung der konstituierenden Sitzung das Ergebnis der Wahl der Personalvertretungsfunktionäre sowie die Reihenfolge der Ersatzmitglieder dem Betriebsinhaber (Leitung der dem Wirkungsbereich des Personalausschusses entsprechenden Einheit, Unternehmensleitung), dem zuständigen Personalausschuß und dem Zentralausschuß anzuzeigen. Die Wahlergebnisse der Personalausschüsse und des Zentralausschusses sind weiters den jeweils nachgeordneten Personalvertretungsorganen anzuzeigen. Der Zentralausschuß hat die Wahlergebnisse aller Personalvertretungsorgane der zuständigen freiwilligen Berufsvereinigung, der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer sowie dem zuständigen (Verkehrs)Arbeitsinspektorat anzuzeigen. Alle Wahlergebnisse sind im Betrieb in geeigneter Weise kundzumachen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12111806","since":"1996-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR40123147","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Sitzungen der Personalvertretungsorgane**
-§ 42. (1) Die Sitzungen eines Personalvertretungsorgans sind vom Vorsitzenden, bei dessen Verhinderung vom Stellvertreter mindestens vierteljährlich einzuberufen und zu leiten. Die Mitglieder des Personalvertretungsorgans sind rechtzeitig unter Bekanntgabe der Tagesordnung zu laden.
+§ 42. (1) Die Sitzungen eines Personalvertretungsorgans sind vom Vorsitzenden, bei dessen Verhinderung vom Stellvertreter mindestens vierteljährlich einzuberufen und zu leiten. Die Mitglieder des Personalvertretungsorgans sind rechtzeitig unter Bekanntgabe der Tagesordnung zu laden. Besteht im Betrieb ein Jugendvertrauensrat oder ist eine Behindertenvertrauensperson gewählt, so sind diese gleichzeitig einzuladen.
 (2) Der Vorsitzende hat das Personalvertretungsorgan binnen zwei Wochen einzuberufen, wenn es mehr als ein Drittel der Mitglieder des Personalvertretungsorgans verlangt.
-(3) Kommt der Vorsitzende seinen Verpflichtungen gemäß Abs. 1 oder 2 nicht nach, so hat das Gericht auf Antrag der gemäß Abs. 2 Berechtigten die Sitzung anzuordnen. Hiebei ist § 92 Abs. 2 des Arbeits- und Sozialgerichtsgesetzes - ASGG, BGBl. Nr. 104/1985, sinngemäß anzuwenden. Gegen den Beschluß des Gerichts erster Instanz ist ein Rechtsmittel unzulässig.
+(3) Kommt der Vorsitzende seinen Verpflichtungen gemäß Abs. 1 oder 2 nicht nach, so hat das Gericht auf Antrag der gemäß Abs. 2 Berechtigten die Sitzung anzuordnen. Hiebei ist § 92 Abs. 2 des Arbeits- und Sozialgerichtsgesetzes – ASGG, BGBl. Nr. 104/1985, sinngemäß anzuwenden. Gegen den Beschluß des Gerichts erster Instanz ist ein Rechtsmittel unzulässig.
 (4) Die Sitzungen des Personalvertretungsorgans sind nicht öffentlich. Das Personalvertretungsorgan kann bei Erledigung bestimmter Aufgaben auch Personen, die nicht dem Personalvertretungsorgan angehören, beratend zuziehen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12111807","since":"1996-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40123148","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Beschlußfassung**
 § 43. (1) Das Personalvertretungsorgan ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 (2) Die Beschlüsse werden, soweit in diesem Bundesgesetz oder in der Geschäftsordnung (§ 45) keine strengeren Erfordernisse festgesetzt sind, mit Mehrheit der abgegebenen Stimmen gefaßt. Bei Stimmengleichheit ist die Meinung angenommen, für die der Vorsitzende gestimmt hat. Beschlüsse über die Zustimmung des Personalvertretungsorgans zur Kündigung oder Entlassung eines Arbeitnehmers bedürfen der Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 (3) Der Beschluß über den Rücktritt des Personalvertretungsorgans bedarf der Mehrheit der Stimmen aller Mitglieder des Personalvertretungsorgans.
+(4) Beschlüsse durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied des Personalvertretungsorgans diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung. Der Vorsitzende hat für die Dokumentierung der Beschlussfassung zu sorgen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12111808","since":"1996-07-01"} -->
@@ -546,7 +546,7 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 (5) Unter sinngemäßer Anwendung der Bestimmungen des § 22a Abs. 13 und 14 BEinstG sind eine Konzernbehindertenvertrauensperson und ein Stellvertreter zu wählen, wobei die im Konzern bestehenden Organe der Behindertenvertretung nach diesem Bundesgesetz und die im Konzern bestehenden Organe der Behindertenvertretung nach dem BEinstG zusammenzuwirken haben.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12111818","since":"1996-07-01"} -->
+<!-- {"label":"§ 54","id":"NOR40123149","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **ABSCHNITT 6**
 **Jugendvertretung**
@@ -560,7 +560,7 @@ Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder d
 - 6. Jugendvertreterversammlung.
 (2) In Konzernen im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung kann eine Konzernjugendvertretung gebildet werden.
 (3) Die Organe nach Abs. 1 Z 1 und 2 sowie der Wahlausschuß für die Wahl des Jugendvertrauensrates sind zu bilden, wenn in einem Betrieb mindestens fünf jugendliche Arbeitnehmer beschäftigt sind. Der Personaljugendvertrauensrat sowie der Wahlausschuß für die Wahl des Personaljugendvertrauensrates sind für den Wirkungsbereich des Personalausschusses (§ 19), der Zentraljugendvertrauensrat, der Wahlausschuß für die Wahl des Zentraljugendvertrauensrates und die Jugendvertreterversammlung sind für das Unternehmen (§ 21) zu bilden.
-(4) Jugendliche Arbeitnehmer im Sinne dieses Abschnittes sind Arbeitnehmer, die das 18. Lebensjahr noch nicht vollendet haben.
+(4) Jugendliche Arbeitnehmer im Sinne dieses Hauptstückes sind Arbeitnehmer, die das 18. Lebensjahr noch nicht vollendet haben, sowie Lehrlinge, die das 21. Lebensjahr noch nicht vollendet haben.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12111819","since":"1996-07-01"} -->
@@ -596,17 +596,16 @@ In Betrieben mit mehr als 100 jugendlichen Arbeitnehmern erhöht sich für je we
 (4) Die Zahl der zu wählenden Mitglieder der Organe der Jugendvertretung richtet sich nach der Zahl der jugendlichen Arbeitnehmer am Tag der Wahlausschreibung. Eine spätere Änderung der Zahl der jugendlichen Arbeitnehmer ist auf die Zahl der Miglieder der Organe der Jugendvertretung ohne Einfluß. § 40 ist sinngemäß anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40078764","since":"2006-07-01","amended_by":"BGBl. I Nr. 104/2006"} -->
+<!-- {"label":"§ 57","id":"NOR40123150","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Vorbereitung und Durchführung der Wahl der Organe der Jugendvertretung**
 § 57. (1) Die Tätigkeitsdauer der Organe der Jugendvertretung beträgt zwei Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Organs der Jugendvertretung, wenn die Konstituierung vor diesem Zeitpunkt erfolgt.
 (2) Zur Durchführung der Wahl der Organe der Jugendvertretung sind Wahlausschüsse zu bestellen. § 27 Abs. 6, 7 und 8 ist sinngemäß anzuwenden.
 (3) Der Wahlausschuß besteht aus zwei Arbeitnehmern, die wählbar (Abs. 5) sein müssen, und einem vom entsprechenden Personalvertretungsorgan entsandten Mitglied des Personalvertretungsorgans. Besteht kein entsprechendes Organ oder macht es von seinem Entsendungsrecht nicht oder nicht rechtzeitig Gebrauch, so besteht der Wahlausschuß aus drei wählbaren Arbeitnehmern.
-(4) Wahlberechtigt sind alle jugendlichen Arbeitnehmer, die am Tag der Wahlausschreibung das 18. Lebensjahr noch nicht vollendet haben und an diesem Tag sowie am Tag der Wahl im Betrieb beschäftigt sind. Für die Wahlberechtigung zum Personaljugendvertrauensrat (Zentraljugendvertrauensrat) ist erforderlich, daß der Arbeitnehmer am Tag der Wahlausschreibung im Wirkungsbereich des Personalausschusses (im Unternehmen) beschäftigt ist.
+(4) Wahlberechtigt sind alle jugendlichen Arbeitnehmer des Betriebes, die am Tag der Wahlausschreibung sowie am Tag der Wahl im Betrieb beschäftigt sind. Für die Wahlberechtigung zum Personaljugendvertrauensrat (Zentraljugendvertrauensrat) ist erforderlich, daß der Arbeitnehmer am Tag der Wahlausschreibung im Wirkungsbereich des Personalausschusses (im Unternehmen) beschäftigt ist.
 (5) Wählbar sind alle Arbeitnehmer im Wirkungsbereich des Organs der Jugendvertretung, die
-- 1. am Tag der Wahl das 21. Lebensjahr noch nicht vollendet haben und
-- 2. am Tag der Wahl seit mindestens sechs Monaten im Betrieb oder im Unternehmen beschäftigt sind und
-- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Alters vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471).
+- 1. am Tag der Wahl das 23. Lebensjahr noch nicht vollendet haben und
+- 2. am Tag der Wahl seit mindestens sechs Monaten im Betrieb oder im Unternehmen beschäftigt sind.
 (6) Auf die Durchführung und Anfechtung der Wahl der Organe der Jugendvertretung sind die Bestimmungen der §§ 20 Abs. 3, 22 Abs. 2, 24, 26 Abs. 2, 27 Abs. 2, 3 und 9 sowie der §§ 28 bis 32 sinngemäß anzuwenden. Zur Anfechtung der Wahl ist auch das entsprechende Personalvertretungsorgan berechtigt.
 
 ## § 58
