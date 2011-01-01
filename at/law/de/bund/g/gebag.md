@@ -186,12 +186,12 @@ gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 20,60 Euro)
 (3) Auf seine Ansprüche und die allfällige Notwendigkeit des Beweises oder der Bescheinigung ist der Zeuge durch das Gericht in der Ladung aufmerksam zu machen. Dies gilt für den Sachverständigen bei dessen Einladung eines Zeugen (§ 2 Abs. 1) sinngemäß.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40021647","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40124521","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Bestimmung der Gebühr**
-§20. (1) Die Gebühr ist im Justizverwaltungsweg von dem damit betrauten Bediensteten desjenigen Gerichtes zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte; bei einem aus dem Ausland geladenen Zeugen vom Leiter des Gerichtes. Das entscheidende Organ hat auch über die Gewährung eines Vorschusses zu entscheiden. Im Zivilprozeß entfallen die Bestimmung der Gebühr und ihre Entrichtung, wenn die Parteien dem Zeugen die von ihm geltend gemachte Gebühr sogleich entrichten.
+§ 20. (1) Die Gebühr ist im Justizverwaltungsweg von dem damit betrauten Bediensteten desjenigen Gerichtes zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte; bei einem aus dem Ausland geladenen Zeugen vom Leiter des Gerichtes. Das entscheidende Organ hat auch über die Gewährung eines Vorschusses zu entscheiden. Im Zivilprozeß entfallen die Bestimmung der Gebühr und ihre Entrichtung, wenn die Parteien dem Zeugen die von ihm geltend gemachte Gebühr sogleich entrichten.
 (2) Vor der Gebührenbestimmung kann der Zeuge aufgefordert werden, sich über Umstände, die für die Gebührenbestimmung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen vorzulegen.
-(3) Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
+(3) Die Gebührenbeträge sind kaufmännisch auf volle 10 Cent zu runden.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40095133","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -378,17 +378,17 @@ ab 1.1.2024: 57,60 Euro)
 (3) Auf seine Ansprüche und die allfällige Notwendigkeit der Bescheinigung ist der Sachverständige in der Ladung aufmerksam zu machen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40105075","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40124522","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Bestimmung der Gebühr**
-§39. (1) Die Gebühr ist von dem Gericht (dem Vorsitzenden) zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte. Das Gericht (der Vorsitzende) hat auch über die Gewährung eines Vorschusses zu entscheiden. Vor der Gebührenbestimmung kann das Gericht (der Vorsitzende) den Sachverständigen auffordern, sich über Umstände, die für die Gebührenbestimmung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen über seine Kosten vorzulegen.
-(1a) Den Parteien (§40 Abs.1) ist Gelegenheit zur Äußerung zum Gebührenantrag zu geben. Wird die Äußerungsmöglichkeit schriftlich eingeräumt, so ist eine angemessene Frist von mindestens sieben, im Regelfall jedoch 14 Tagen festzusetzen.
-(2) Die Gebührenbeträge sind auf volle 10 Cent aufzurunden.
-(3) Werden gegen die antragsgemäße Bestimmung der Gebühr keine Einwendungen erhoben oder verzichten die nach Abs.1a zu verständigenden Parteien auf Einwendungen, so kann das Gericht, wenn es keine Bedenken gegen die Höhe der Gebühren hegt,
+§ 39. (1) Die Gebühr ist von dem Gericht (dem Vorsitzenden) zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte. Das Gericht (der Vorsitzende) hat auch über die Gewährung eines Vorschusses zu entscheiden. Vor der Gebührenbestimmung kann das Gericht (der Vorsitzende) den Sachverständigen auffordern, sich über Umstände, die für die Gebührenbestimmung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen über seine Kosten vorzulegen.
+(1a) Den Parteien (§ 40 Abs. 1) ist Gelegenheit zur Äußerung zum Gebührenantrag zu geben. Wird die Äußerungsmöglichkeit schriftlich eingeräumt, so ist eine angemessene Frist von mindestens sieben, im Regelfall jedoch 14 Tagen festzusetzen.
+(2) Die Gebührenbeträge sind auf volle Euro abzurunden.
+(3) Werden gegen die antragsgemäße Bestimmung der Gebühr keine Einwendungen erhoben oder verzichten die nach Abs. 1a zu verständigenden Parteien auf Einwendungen, so kann das Gericht, wenn es keine Bedenken gegen die Höhe der Gebühren hegt,
 - 1. ohne Beschlussfassung die Auszahlung der verzeichneten Gebühren anordnen; oder
 - 2. bei Beschlussfassung in antragsgemäßer Höhe zur Begründung des Beschlusses auf den diesen Parteien zugestellten Gebührenantrag verweisen.
-Soll eine Person zur endgültigen Tragung der nach Z1 ausgezahlten Gebühren verpflichtet werden, die zuvor nicht gemäß Abs.1a gehört wurde und Einwendungen gegen die Gebühren erhebt, so sind die Gebühren nachträglich beschlussmäßig zu bestimmen.
-(4) Hat der Sachverständige seine Gebühr nach §34 Abs.1 geltend gemacht und wird nachträglich hinsichtlich dieser Sachverständigengebühr die Verfahrenshilfe bewilligt, so wird der zuvor abgegebene Verzicht des Sachverständigen auf Zahlung seiner Gebühr aus Amtsgeldern unwirksam. Wurde bereits die Gebühr bestimmt und der Beschluß über die Verpflichtung zur Bezahlung dieser Gebühr nach §42 Abs.1 erster Satz gefaßt, so ist mit dem Beschluß über die Bewilligung der Verfahrenshilfe auch auszusprechen, daß der Gebührenbestimmungsbeschluß und der nach §42 Abs.1 erster Satz gefaßte Beschluß aufgehoben werden. Der Sachverständige ist vom Gericht aufzufordern, binnen 14 Tagen seine Gebühr nach §34 Abs.2 geltend zu machen. Das Gericht hat dann erneut die Gebühr des Sachverständigen zu bestimmen.
+Soll eine Person zur endgültigen Tragung der nach Z 1 ausgezahlten Gebühren verpflichtet werden, die zuvor nicht gemäß Abs. 1a gehört wurde und Einwendungen gegen die Gebühren erhebt, so sind die Gebühren nachträglich beschlussmäßig zu bestimmen.
+(4) Hat der Sachverständige seine Gebühr nach § 34 Abs. 1 geltend gemacht und wird nachträglich hinsichtlich dieser Sachverständigengebühr die Verfahrenshilfe bewilligt, so wird der zuvor abgegebene Verzicht des Sachverständigen auf Zahlung seiner Gebühr aus Amtsgeldern unwirksam. Wurde bereits die Gebühr bestimmt und der Beschluß über die Verpflichtung zur Bezahlung dieser Gebühr nach § 42 Abs. 1 erster Satz gefaßt, so ist mit dem Beschluß über die Bewilligung der Verfahrenshilfe auch auszusprechen, daß der Gebührenbestimmungsbeschluß und der nach § 42 Abs. 1 erster Satz gefaßte Beschluß aufgehoben werden. Der Sachverständige ist vom Gericht aufzufordern, binnen 14 Tagen seine Gebühr nach § 34 Abs. 2 geltend zu machen. Das Gericht hat dann erneut die Gebühr des Sachverständigen zu bestimmen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40105076","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
@@ -931,11 +931,11 @@ fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, So
 § 58. Gegen die Bestimmung der Gebühr kann nur der Geschworene oder Schöffe die Beschwerde an den Präsidenten des Gerichtshofs erheben. Gegen seine Entscheidung ist ein Rechtsmittel nicht zulässig.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40021690","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 64","id":"NOR40124523","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **VII. ABSCHNITT**
 **Festsetzung von Zuschlägen**
-§64. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu den in diesem Bundesgesetz angeführten festen Beträgen einen Zuschlag festzusetzen, soweit dies notwendig ist, um diese Beträge den geänderten wirtschaftlichen Verhältnissen anzupassen. Die sich hiernach ergebenden Gebühren sind in der Verordnung festzustellen; die Beträge sind auf volle 10 Cent aufzurunden.
+§ 64. Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung zu den in diesem Bundesgesetz angeführten festen Beträgen einen Zuschlag festzusetzen, soweit dies notwendig ist, um diese Beträge den geänderten wirtschaftlichen Verhältnissen anzupassen. Die sich hiernach ergebenden Gebühren sind in der Verordnung festzustellen; die Beträge sind kaufmännisch auf volle 10 Cent zu runden.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12030151","since":"1975-05-01"} -->
