@@ -1450,16 +1450,17 @@ Artikel 127. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich 
 (8) Die Bestimmungen dieses Artikels gelten auch für die Überprüfung der Gebarung der Stadt Wien, wobei an die Stelle des Landtages der Gemeinderat und an Stelle der Landesregierung der Stadtsenat tritt.
 
 ## Art. 127a
-<!-- {"label":"Art. 127a","id":"NOR40111000","since":"2009-10-20","amended_by":"BGBl. I Nr. 106/2009"} -->
+<!-- {"label":"Art. 127a","id":"NOR40123315","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
-Artikel127a. (1) Der Kontrolle durch den Rechnungshof unterliegt die Gebarung der Gemeinden mit mindestens 20000 Einwohnern sowie die Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gemeinde bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken.
+Artikel 127a. (1) Der Kontrolle durch den Rechnungshof unterliegt die Gebarung der Gemeinden mit mindestens 10 000 Einwohnern sowie die Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gemeinde bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken.
 (2) Die Bürgermeister haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof und gleichzeitig der Landesregierung zu übermitteln.
-(3) Der Rechnungshof überprüft weiter die Gebarung von Unternehmungen, an denen eine Gemeinde mit mindestens 20000 Einwohnern allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die die Gemeinde allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Hinsichtlich der Prüfzuständigkeit bei einer tatsächlichen Beherrschung gilt Art.126b Abs.2 sinngemäß. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
-(4) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln einer Gemeinde mit mindestens 20000 Einwohnern zu überprüfen.
+(3) Der Rechnungshof überprüft weiter die Gebarung von Unternehmungen, an denen eine Gemeinde mit mindestens 10 000 Einwohnern allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die die Gemeinde allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Hinsichtlich der Prüfzuständigkeit bei einer tatsächlichen Beherrschung gilt Art. 126b Abs. 2 sinngemäß. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
+(4) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln einer Gemeinde mit mindestens 10 000 Einwohnern zu überprüfen.
 (5) Der Rechnungshof gibt das Ergebnis seiner Überprüfung dem Bürgermeister bekannt. Der Bürgermeister hat hiezu Stellung zu nehmen und die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen. Der Rechnungshof hat das Ergebnis seiner Gebarungsüberprüfung samt einer allenfalls abgegebenen Äußerung des Bürgermeisters der Landesregierung und der Bundesregierung mitzuteilen.
-(6) Der Rechnungshof erstattet dem Gemeinderat über seine Tätigkeit im vorausgegangenen Jahr, soweit sie sich auf die betreffende Gemeinde bezieht, spätestens bis 31.Dezember Bericht. Er hat jeden Bericht gleichzeitig mit der Vorlage an den Gemeinderat auch der Landesregierung sowie der Bundesregierung mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an den Gemeinderat zu veröffentlichen.
-(7) Der Rechnungshof hat auf begründetes Ersuchen der zuständigen Landesregierung auch die Gebarung von Gemeinden mit weniger als 20000 Einwohnern fallweise zu überprüfen und das Ergebnis dieser Überprüfung der Landesregierung mitzuteilen. Die Abs.1 und 3 dieses Artikels finden Anwendung.
-(8) Die für die Überprüfung der Gebarung der Gemeinden mit mindestens 20000 Einwohnern geltenden Bestimmungen sind bei der Überprüfung der Gebarung der Gemeindeverbände sinngemäß anzuwenden.
+(6) Der Rechnungshof erstattet dem Gemeinderat über seine Tätigkeit im vorausgegangenen Jahr, soweit sie sich auf die betreffende Gemeinde bezieht, spätestens bis 31. Dezember Bericht. Er hat jeden Bericht gleichzeitig mit der Vorlage an den Gemeinderat auch der Landesregierung sowie der Bundesregierung mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an den Gemeinderat zu veröffentlichen.
+(7) Der Rechnungshof hat auf begründetes Ersuchen der Landesregierung die Gebarung bestimmter Gemeinden mit weniger als 10 000 Einwohnern zu überprüfen. Die Abs. 1 und 3 bis 6 sind sinngemäß anzuwenden. In jedem Jahr dürfen nur zwei derartige Ersuchen gestellt werden. Solche Ersuchen sind nur hinsichtlich jener Gemeinden zulässig, die im Vergleich mit anderen Gemeinden über eine auffällige Entwicklung bei Schulden oder Haftungen verfügen.
+(8) Der Rechnungshof hat auf Beschluss des Landtages die Gebarung bestimmter Gemeinden mit weniger als 10 000 Einwohnern zu überprüfen. Die Abs. 1 und 3 bis 6 sind mit der Maßgabe sinngemäß anzuwenden, dass der Bericht des Rechnungshofes auch dem Landtag mitzuteilen ist. In jedem Jahr dürfen nur zwei derartige Anträge gestellt werden. Solche Anträge sind nur hinsichtlich jener Gemeinden zulässig, die im Vergleich mit anderen Gemeinden über eine auffällige Entwicklung bei Schulden oder Haftungen verfügen.
+(9) Die für die Überprüfung der Gebarung der Gemeinden geltenden Bestimmungen sind bei der Überprüfung der Gebarung der Gemeindeverbände sinngemäß anzuwenden.
 
 ## Art. 127b
 <!-- {"label":"Art. 127b","id":"NOR40045837","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1470,9 +1471,13 @@ Artikel 127b. (1) Der Rechnungshof ist befugt, die Gebarung der gesetzlichen ber
 (4) Der Rechnungshof hat das Ergebnis seiner Überprüfung dem Vorsitzenden des satzungsgebenden Organs (Vertretungskörpers) der gesetzlichen beruflichen Vertretung bekanntzugeben. Dieser hat das Ergebnis der Überprüfung samt einer allfälligen Stellungnahme dazu dem satzungsgebenden Organ (Vertretungskörper) der gesetzlichen beruflichen Vertretung vorzulegen. Der Rechnungshof hat das Ergebnis der Überprüfung gleichzeitig auch der zur obersten Aufsicht über die gesetzliche berufliche Vertretung zuständigen Behörde mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an das satzungsgebende Organ (den Vertretungskörper) zu veröffentlichen.
 
 ## Art. 127c
-<!-- {"label":"Art. 127c","id":"NOR40045838","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 127c","id":"NOR40123316","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
-Artikel127c. Schaffen die Länder für ihren Bereich dem Rechnungshof gleichartige Einrichtungen, so kann durch Landesverfassungsgesetz eine dem Art.126a erster Satz entsprechende Regelung getroffen werden. Art.126a zweiter Satz gilt auch in diesem Fall.
+Artikel 127c. Ist in einem Land ein Landesrechnungshof eingerichtet, können durch Landesverfassungsgesetz folgende Regelungen getroffen werden:
+- 1. eine dem Art. 126a erster Satz entsprechende Bestimmung mit der Maßgabe, dass Art. 126a zweiter Satz auch in diesem Fall gilt;
+- 2. dem Art. 127a Abs. 1 bis 6 entsprechende Bestimmungen betreffend Gemeinden mit weniger als 10 000 Einwohnern;
+- 3. dem Art. 127a Abs. 7 und 8 entsprechende Bestimmungen betreffend Gemeinden mit mindestens 10 000 Einwohnern;
+- 4. dem Art. 127a Abs. 9 entsprechende Bestimmungen betreffend die Gemeindeverbände, wobei für die sinngemäße Anwendung des Art. 127a Abs. 1 bis 6 eine Gesamtzahl der Einwohner der verbandsangehörigen Gemeinden von weniger als 10 000 und für die sinngemäße Anwendung des Art. 127a Abs. 7 und 8 eine Gesamtzahl der Einwohner der verbandsangehörigen Gemeinden von mindestens 10 000 maßgeblich ist.
 
 ## Art. 128
 <!-- {"label":"Art. 128","id":"NOR12003730","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
@@ -1711,10 +1716,10 @@ Artikel 144a. (1) Der Verfassungsgerichtshof erkennt über Beschwerden gegen Ent
 Artikel 145. Der Verfassungsgerichtshof erkennt über Verletzungen des Völkerrechtes nach den Bestimmungen eines besonderen Bundesgesetzes.
 
 ## Art. 146
-<!-- {"label":"Art. 146","id":"NOR40045856","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 146","id":"NOR40123317","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
-Artikel146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes nach Art.126a, Art.127c und Art.137 wird von den ordentlichen Gerichten durchgeführt.
-(2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Art.67.
+Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes nach Art. 126a, Art. 127c Z 1 und Art. 137 wird von den ordentlichen Gerichten durchgeführt.
+(2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Art. 67.
 
 ## Art. 147
 <!-- {"label":"Art. 147","id":"NOR40094816","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
