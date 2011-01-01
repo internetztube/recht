@@ -31,16 +31,20 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 17/1999)
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40097800","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40124732","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Begünstigte Behinderte**
-§ 2. (1) Begünstigte Behinderte im Sinne dieses Bundesgesetzes sind österreichische Staatsbürger mit einem Grad der Behinderung von mindestens 50 vH. Österreichischen Staatsbürgern sind Flüchtlinge mit einem Grad der Behinderung von mindestens 50 vH, denen Asyl gewährt worden ist, gleichgestellt, solange sie zum dauernden Aufenthalt im Bundesgebiet berechtigt sind. Österreichischen Staatsbürgern sind weiters Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum mit einem Grad der Behinderung von mindestens 50 vH gleichgestellt.
+§ 2. (1) Begünstigte Behinderte im Sinne dieses Bundesgesetzes sind österreichische Staatsbürger mit einem Grad der Behinderung von mindestens 50 vH. Österreichischen Staatsbürgern sind folgende Personen mit einem Grad der Behinderung von mindestens 50 vH gleichgestellt:
+- 1. Unionsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, Schweizer Bürger und deren Familienangehörige,
+- 2. Flüchtlinge, denen Asyl gewährt worden ist, solange sie zum dauernden Aufenthalt im Bundesgebiet berechtigt sind,
+- 3. Personen, die über einen Aufenthaltstitel „Daueraufenthalt – EG“ oder „Daueraufenthalt – Familienangehöriger“ gemäß § 45 oder § 48 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, verfügen,
+- 4. Personen mit einem Aufenthaltstitel „Daueraufenthalt – EG“ eines anderen Mitgliedstaates der Europäischen Union, denen eine Niederlassungsbewilligung nach § 49 Abs. 2, 3 und 4 NAG erteilt wurde.
 (2) Nicht als begünstigte Behinderte im Sinne des Abs. 1 gelten behinderte Personen, die
-- a) sich in Schul- oder Berufsausbildung befinden oder
-- b) das 65. Lebensjahr überschritten haben und nicht in Beschäftigung stehen oder
-- c) nach bundes- oder landesgesetzlichen Vorschriften Geldleistungen wegen dauernder Erwerbsunfähigkeit (dauernder Berufsunfähigkeit) bzw. Ruhegenüsse oder Pensionen aus dem Versicherungsfall des Alters beziehen und nicht in Beschäftigung stehen oder
-- d) infolge von Art und Ausmaß ihrer Beeinträchtigungen zur Ausübung einer Erwerbstätigkeit auch auf einem geschützten Arbeitsplatz oder in einem Integrativen Betrieb (§ 11) nicht in der Lage sind.
-(3) Die Ausschlußbestimmungen des Abs. 2 lit. a gelten nicht für behinderte Personen, die als Lehrlinge in Beschäftigung stehen, eine Ausbildung zum Krankenpflegefachdienst absolvieren, an einer Hebammenlehranstalt ausgebildet werden oder zum Zwecke der vorgeschriebenen Ausbildung für den künftigen, eine abgeschlossene Hochschulbildung erfordernden Beruf nach Abschluß dieser Hochschulbildung beschäftigt werden und die Voraussetzungen des Abs. 1 erfüllen.
+  - a) sich in Schul- oder Berufsausbildung befinden oder
+  - b) das 65. Lebensjahr überschritten haben und nicht in Beschäftigung stehen oder
+  - c) nach bundes- oder landesgesetzlichen Vorschriften Geldleistungen wegen dauernder Erwerbsunfähigkeit (dauernder Berufsunfähigkeit) bzw. Ruhegenüsse oder Pensionen aus dem Versicherungsfall des Alters beziehen und nicht in Beschäftigung stehen oder
+  - d) nicht in einem aufrechten sozialversicherungspflichtigen Dienstverhältnis stehen und infolge des Ausmaßes ihrer Funktionsbeeinträchtigungen zur Ausübung einer Erwerbstätigkeit auch auf einem geschützten Arbeitsplatz oder in einem Integrativen Betrieb (§ 11) nicht in der Lage sind.
+(3) Die Ausschlussbestimmungen des Abs. 2 lit. a gelten nicht für behinderte Personen, die als Lehrlinge in Beschäftigung stehen, eine Ausbildung zum gehobenen Dienst für Gesundheits- und Krankenpflege absolvieren, an einer Hebammenakademie oder einer entsprechenden Fachhochschule ausgebildet werden oder zum Zwecke der vorgeschriebenen Ausbildung für den künftigen, eine abgeschlossene Hochschulausbildung erfordernden Beruf nach Abschluss dieser Hochschulausbildung beschäftigt werden und die Voraussetzungen des Abs. 1 erfüllen.
 (4) Auf Behinderte, auf die Abs. 1 nicht anzuwenden ist, findet dieses Bundesgesetz mit Ausnahme des § 10a Abs. 3a und der §§ 7a bis 7r und 24a bis 24f nur nach Maßgabe der mit ihren Heimatstaaten getroffenen Vereinbarungen Anwendung.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 111/1979)
 
@@ -78,7 +82,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 567/1985)
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40066769","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40124733","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Angemessene Vorkehrungen und Förderungsmaßnahmen**
 § 6. (1) Dienstgeber haben bei der Beschäftigung von begünstigten Behinderten auf deren Gesundheitszustand jede nach Beschaffenheit der Betriebsgattung und nach Art der Betriebsstätte und der Arbeitsbedingungen mögliche Rücksicht zu nehmen. Das Bundesamt für Soziales und Behindertenwesen hat einvernehmlich mit den Dienststellen des Arbeitsmarktservice und mit den übrigen Rehabilitationsträgern dahingehend zu wirken und zu beraten, daß die Behinderten in ihrer sozialen Stellung nicht absinken, entsprechend ihren Fähigkeiten und Kenntnissen eingesetzt und durch Leistungen der Rehabilitationsträger und Maßnahmen der Dienstgeber soweit gefördert werden, daß sie sich im Wettbewerb mit Nichtbehinderten zu behaupten vermögen.
@@ -87,10 +91,10 @@ language_status: "official"
 - a) zu den Kosten der durch die Behinderung bedingten technischen Arbeitshilfen;
 - b) zur Schaffung von Arbeits- und Ausbildungsplätzen, die sich für begünstigte Behinderte besonders eignen;
 - c) zu den Lohn- und Ausbildungskosten für begünstigte Behinderte (§ 2 Abs. 1 und 3), mit denen ein Dienstverhältnis neu begründet wird (Einstellungsbeihilfen), oder die infolge ihrer Behinderung entweder die volle Leistungsfähigkeit nicht zu erreichen vermögen, oder deren Arbeits- oder Ausbildungsplatz ohne die Gewährung von Leistungen aus dem Ausgleichstaxfonds gefährdet wäre;
-- d) zu den Kosten der begleitenden Hilfe am Arbeitsplatz (insbesondere Arbeitsassistenz);
+- d) zu den Kosten begleitender Hilfen im Arbeitsleben, insbesondere Arbeitsassistenz, Berufsausbildungsassistenz (§ 8b des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969), Job Coaching und Clearing sowie anderer Unterstützungsstrukturen, insbesondere Persönliche Assistenz am Arbeitsplatz und Beratungsleistungen für Unternehmen;
 - e) für die Ein-, Um- oder Nachschulung, zur beruflichen Weiterbildung sowie zur Arbeitserprobung;
 - f) zu den sonstigen Kosten, die nachweislich mit dem Antritt oder der Ausübung einer Beschäftigung verbunden sind;
-- g) zur Gründung einer den Lebensunterhalt sichernden selbständigen Erwerbstätigkeit bis zur Höhe des dreihundertfachen Betrages der Ausgleichstaxe (§ 9 Abs. 2).
+- g) zur Gründung einer den Lebensunterhalt sichernden selbständigen Erwerbstätigkeit sowie zur pauschalen Abgeltung eines im laufenden Betrieb entstehenden behinderungsbedingten Mehraufwandes des behinderten Unternehmers.
 (3) Der Bundesminister für Arbeit, Gesundheit und Soziales als Vertreter des Ausgleichstaxfonds hat als Grundlage für die Gewährung von Zuschüssen oder Darlehen (Abs. 2) Richtlinien, insbesondere über die Höhe und die Dauer der Zuwendungen unter Bedachtnahme auf die Leistungs- und Eingliederungsfähigkeit des begünstigten Behinderten, die besondere Eignung eines Arbeitsplatzes für die Beschäftigung begünstigter Behinderter, auf den Nutzen, der sich für den Dienstgeber aus der Durchführung der Maßnahmen ergibt, auf die finanziellen Möglichkeiten des Unternehmens und auf gleichartige Leistungen nach anderen Bundes- oder Landesgesetzen zu erlassen. Diese Richtlinien haben im Bundesamt für Soziales und Behindertenwesen zur Einsichtnahme aufzuliegen.
 (4) Die Gewährung von Zuschüssen oder Darlehen kann über die nach Abs. 3 zu erlassenden Richtlinien hinaus mit weiteren Auflagen verbunden werden, um den angestrebten Erfolg zu sichern. Die Höhe laufend gewährter Zuschüsse ist bei Änderung der Voraussetzungen, ansonsten jährlich nach Überprüfung neu festzusetzen. Für den gleichen Zweck gewährte Zuschüsse oder Darlehen nach anderen Bundes- oder Landesgesetzen sind zu berücksichtigen. Offene Forderungen des Ausgleichstaxfonds sind bei Gewährung von Zuschüssen an Dienstgeber aufzurechnen.
 (5) Vor der Gewährung von Leistungen nach Abs. 2 ist nach Klärung des Sachverhalts ein Team zu befassen, dem je ein Vertreter des Bundesamtes für Soziales und Behindertenwesen, der Landesgeschäftsstelle des Arbeitsmarktservice, des jeweiligen Bundeslandes (Behindertenhilfe), der Arbeiterkammer sowie der Wirtschaftskammer des jeweiligen Bundeslandes als ständige Mitglieder angehören. Falls die Sachlage es erfordert, sind Vertreter der Sozialversicherungsträger und Sachverständige insbesondere aus dem Bereich des ärztlichen und psychologischen Dienstes des Bundesamtes für Soziales und Behindertenwesen oder des Arbeitsmarktservice sowie aus dem Bereich der Arbeitsinspektion, der Landwirtschaftskammer und der Landarbeiterkammer beizuziehen.
@@ -300,11 +304,11 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 - 3. soweit gemäß den §§ 7e bis 7h Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40066794","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40124734","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Kündigung**
 § 8. (1) Das Dienstverhältnis eines begünstigten Behinderten darf vom Dienstgeber, sofern keine längere Kündigungsfrist einzuhalten ist, nur unter Einhaltung einer Frist von vier Wochen gekündigt werden. Ein auf Probe vereinbartes Dienstverhältnis kann während des ersten Monates von beiden Teilen jederzeit gelöst werden.
-(2) Die Kündigung eines begünstigten Behinderten (§ 2) darf von einem Dienstgeber erst dann ausgesprochen werden, wenn der Behindertenausschuß (§ 12) nach Anhörung des Betriebsrates oder der Personalvertretung im Sinne des Bundes-Personalvertretungsgesetzes bzw. der entsprechenden landesgesetzlichen Vorschriften sowie nach Anhörung des zur Durchführung des Landes-Behindertengesetzes jeweils zuständigen Amtes der Landesregierung zugestimmt hat; dem Dienstnehmer kommt in diesem Verfahren Parteistellung zu. Eine Kündigung ohne vorherige Zustimmung des Behindertenausschusses ist rechtsunwirksam, wenn dieser nicht in besonderen Ausnahmefällen nachträglich die Zustimmung erteilt.
+(2) Die Kündigung eines begünstigten Behinderten (§ 2) darf von einem Dienstgeber erst dann ausgesprochen werden, wenn der Behindertenausschuss (§ 12) nach Anhörung des Betriebsrates, der Behindertenvertrauensperson (Stellvertreter) oder der Personalvertretung im Sinne des Bundes-Personalvertretungsgesetzes bzw. der entsprechenden landesgesetzlichen Vorschriften zugestimmt hat; dem Dienstnehmer kommt in diesem Verfahren Parteistellung zu. Eine Kündigung ohne vorherige Zustimmung des Behindertenausschusses ist rechtsunwirksam, wenn nicht in Ausnahmefällen nachträglich die Zustimmung erteilt wird. Diese Zustimmung ist nicht zu erteilen, wenn die Zugehörigkeit zum Personenkreis der begünstigten Behinderten die Folge eines Arbeitsunfalles gemäß § 175f des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955 ist. Ein Ausnahmefall, der die Zustimmung zu einer bereits ausgesprochenen Kündigung rechtfertigt, ist dann gegeben, wenn dem Dienstgeber zum Zeitpunkt des Ausspruches der Kündigung nicht bekannt war und auch nicht bekannt sein musste, dass der Dienstnehmer dem Personenkreis der begünstigten Behinderten im Sinne des § 2 angehört. Abs. 4 und 4a sind anzuwenden.
 (3) Der Behindertenausschuß hat bei seiner Entscheidung über die Zustimmung zur Kündigung eines begünstigten Behinderten die besondere Schutzbedürftigkeit des Dienstnehmers zu berücksichtigen und unter Beachtung des § 6 zu prüfen, ob dem Dienstnehmer der Verlust seines Arbeitsplatzes zugemutet werden kann.
 (4) Die Fortsetzung des Dienstverhältnisses wird dem Dienstgeber insbesondere dann nicht zugemutet werden können, wenn
 - a) der Tätigkeitsbereich des begünstigten
@@ -315,7 +319,7 @@ Behinderten entfällt und der Dienstgeber nachweist, daß der begünstigte Behin
 (5) Gesetzliche Bestimmungen, die die Beendigung des Dienstverhältnisses an zusätzliche Voraussetzungen knüpfen, bleiben unberührt. Finden auf die Kündigung eines begünstigten Behinderten die Abs. 2 bis 4 Anwendung, gelten die Bestimmungen des § 105 Abs. 2 bis 6 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, bzw. die in Ausführung der Bestimmungen des § 210 Abs. 3 bis 6 des Landarbeitsgesetzes 1984, BGBl. Nr. 287, erlassenen landesrechtlichen Vorschriften nicht.
 (6) Abs. 2 bis 4 finden auf das Dienstverhältnis keine Anwendung,
 - a) wenn dem Behinderten als Mitglied des Betriebsrates (Jugendvertrauensrates) bzw. als Personalvertreter der besondere Kündigungsschutz auf Grund der §§ 120 und 121 des Arbeitsverfassungsgesetzes bzw. der in Ausführung der §§ 223 und 224 des Landarbeitsgesetzes 1984 erlassenen landesrechtlichen Vorschriften oder des § 27 Abs. 2 des Bundes-Personalvertretungsgesetzes und ähnlicher landesrechtlicher Vorschriften zusteht;
-- b) wenn das Dienstverhältnis zum Zeitpunkt des Ausspruches der Kündigung noch nicht länger als sechs Monate bestanden hat, es sei denn, die Feststellung der Begünstigteneigenschaft erfolgt innerhalb dieses Zeitraumes infolge eines Arbeitsunfalles im Sinne des § 14 Abs. 1 lit. b oder es erfolgt ein Arbeitsplatzwechsel innerhalb eines Konzerns.
+- b) wenn das Dienstverhältnis zum Zeitpunkt des Ausspruches der Kündigung noch nicht länger als vier Jahre bestanden hat, es sei denn die Feststellung der Begünstigteneigenschaft erfolgt innerhalb dieses Zeitraumes, wobei während der ersten sechs Monate nur die Feststellung der Begünstigteneigenschaft infolge eines Arbeitsunfalles diese Rechtsfolge auslöst, oder es erfolgt ein Arbeitsplatzwechsel innerhalb eines Konzerns.
 
 ## Art. 2 § 8a
 <!-- {"label":"Art. 2 § 8a","id":"NOR12116775","since":"1999-01-01","amended_by":"BGBl. I Nr. 17/1999"} -->
@@ -324,21 +328,67 @@ Behinderten entfällt und der Dienstgeber nachweist, daß der begünstigte Behin
 § 8a. Soweit in dienstrechtlichen Vorschriften für Bedienstete einer Gebietskörperschaft die Beendigung des Dienstverhältnisses wegen langer Dienstverhinderung infolge Krankheit kraft Gesetzes vorgesehen ist, ist im Falle eines begünstigten Behinderten (§ 2) der Behindertenausschuß spätestens drei Monate vor Ablauf dieser Frist von Amts wegen zu verständigen. Der Behindertenausschuß hat zur Zweckmäßigkeit einer Vereinbarung über die Fortsetzung des Dienstverhältnisses Stellung zu nehmen. Die Beendigung des Dienstverhältnisses wird – ungeachtet der dienstrechtlichen Vorschriften – frühestens drei Monate nach Einlangen der Verständigung beim Behindertenausschuß wirksam.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR40018850","since":"2002-01-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40124735","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ausgleichstaxe**
 § 9. (1) Vom Bundesamt für Soziales und Behindertenwesen ist die Entrichtung einer Ausgleichstaxe alljährlich für das jeweils abgelaufene Kalenderjahr mittels Bescheides vorzuschreiben, wenn die Beschäftigungspflicht nicht erfüllt ist.
-(2) Die Ausgleichstaxe beträgt für jede einzelne Person, die zu beschäftigen wäre, ab 1. Juli 2001 monatlich 2 700 S (196,22 Euro). Dieser Betrag ist ab 1. Jänner 2004 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf den nächsten vollen Eurobetrag zu runden, dabei sind Beträge unter 50 Cent zu vernachlässigen und Beträge von 50 Cent an auf einen vollen Euro zu ergänzen. Der gerundete Betrag ist der folgenden Anpassung zugrundezulegen. Der Bundesminister für soziale Sicherheit und Generationen hat die jeweilige Höhe der Ausgleichstaxe mit Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
+(2) Die Ausgleichstaxe beträgt für jede einzelne Person, die zu beschäftigen wäre, ab 1. Jänner 2011 monatlich 226 Euro (Anm. 1). Abweichend davon beträgt die Ausgleichstaxe für Dienstgeber, die 100 oder mehr Dienstnehmer beschäftigen, für jede Person, die zu beschäftigen wäre, ab 1. Jänner 2011 monatlich 316 Euro (Anm. 2) und für Dienstgeber, die 400 oder mehr Dienstnehmer beschäftigen, für jede Person, die zu beschäftigen wäre, ab 1. Jänner 2011 monatlich 336 Euro (Anm. 3). Diese Beträge sind ab 1. Jänner 2012 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Die vervielfachten Beträge sind auf den nächsten vollen Eurobetrag zu runden, dabei sind Beträge unter 50 Cent zu vernachlässigen und Beträge von 50 Cent an auf einen vollen Euro zu ergänzen. Die gerundeten Beträge sind der folgenden Anpassung zugrunde zu legen. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die jeweilige Höhe der Ausgleichstaxe mit Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 (3) Die Entrichtung der Ausgleichstaxe kann nur binnen zwei Jahren, gerechnet vom Einlangen der Abschrift des Verzeichnisses (§ 16 Abs. 2) an, falls der Dienstgeber von der Vorlage des Verzeichnisses gemäß § 16 Abs. 5 und 6 befreit war, binnen drei Jahren nach Ablauf des Jahres, für das die Ausgleichstaxe zu zahlen ist, vorgeschrieben werden. Hat der Dienstgeber der Auskunfts- und Meldepflicht (§ 16) nicht entsprochen bzw. unwahre oder unvollständige Angaben gemacht, kann die Entrichtung der Ausgleichstaxe binnen sieben Jahren, gerechnet vom Ende des Kalenderjahres an, für das keine bzw. unvollständige oder unrichtige Meldungen erstattet wurden, vorgeschrieben werden. Diese Frist beginnt durch jede Maßnahme des Bundesamtes für Soziales und Behindertenwesen, die auf Einholung der Verzeichnisabschrift oder einer wahrheitsgetreuen Meldung gerichtet ist, neu zu laufen.
 (4) Die Ausgleichstaxe wird nach Ablauf von vier Wochen, gerechnet vom Eintritt der Rechtskraft des Bescheides, mit dem die Ausgleichstaxe vorgeschrieben wurde, fällig. Sie ist spätestens bis zum Fälligkeitstag unaufgefordert an das Bundesamt für Soziales und Behindertenwesen einzuzahlen.
 (5) Wird die Ausgleichstaxe nicht bis zum Fälligkeitstag (Abs. 4) eingezahlt, so sind ab dem darauffolgenden Kalendertag Zinsen in der Höhe von 4 vH über dem jeweils geltenden Basiszinssatz gemäß § 1 1. Euro-Justiz-Begleitgesetz, BGBl. I Nr. 125/1998 pro Jahr an den Ausgleichstaxfonds (§ 10) zu entrichten. Die Geltendmachung eines Zinsenanspruches hat zu unterbleiben, wenn der Zinsenbetrag 7,30 Euro nicht übersteigt.
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. Nr. 721/1988)
+(_______________________
+Anm. 1: gemäß BGBl. II Nr. 416/2011 für 2012: 232 Euro
+gemäß BGBl. II Nr. 407/2012 für 2013: 238 Euro
+gemäß BGBl. II Nr. 461/2013 für 2014: 244 Euro
+gemäß BGBl. II Nr. 331/2014 für 2015: 248 Euro
+gemäß BGBl. II Nr. 421/2015 für 2016: 251 Euro
+gemäß BGBl. II Nr. 385/2016 für 2017: 253 Euro
+gemäß BGBl. II Nr. 365/2017 für 2018: 257 Euro
+gemäß BGBl. II Nr. 356/2018 für 2019: 262 Euro
+gemäß BGBl. II Nr. 347/2019 für 2020: 267 Euro
+gemäß BGBl. II Nr. 572/2020 für 2021: 271 Euro
+gemäß BGBl. II Nr. 570/2021 für 2022: 276 Euro
+gemäß BGBl. II Nr. 418/2022 für 2023: 292 Euro
+gemäß BGBl. II Nr. 410/2023 für 2024: 320 Euro
+gemäß BGBl. II Nr. 385/2024 für 2025: 335 Euro
+gemäß BGBl. II Nr. 280/2025 für 2026: 344 Euro
+Anm. 2: für 2012: 325 Euro
+für 2013: 334 Euro
+für 2014: 342 Euro
+für 2015: 348 Euro
+für 2016: 352 Euro
+für 2017: 355 Euro
+für 2018: 361 Euro
+für 2019: 368 Euro
+für 2020: 375 Euro
+für 2021: 381 Euro
+für 2022: 388 Euro
+für 2023: 411 Euro
+für 2024: 451 Euro
+für 2025: 472 Euro
+für 2026: 485 Euro
+Anm. 3: für 2012: 345 Euro
+für 2013: 355 Euro
+für 2014: 364 Euro
+für 2015: 370 Euro
+für 2016: 374 Euro
+für 2017: 377 Euro
+für 2018: 383 Euro
+für 2019: 391 Euro
+für 2020: 398 Euro
+für 2021: 404 Euro
+für 2022: 411 Euro
+für 2023: 435 Euro
+für 2024: 477 Euro
+für 2025: 499 Euro
+für 2026: 512 Euro)
 
 ## Art. 2 § 9a
-<!-- {"label":"Art. 2 § 9a","id":"NOR40035628","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 9a","id":"NOR40124736","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Prämien**
-§ 9a. (1) Dienstgeber erhalten aus Mitteln des Ausgleichstaxfonds (§ 10) für jeden beschäftigten, in Ausbildung stehenden begünstigten Behinderten (§ 2 Abs. 3) eine Prämie in Höhe der nach § 9 Abs. 2 festgesetzten Ausgleichstaxe.
+§ 9a. (1) Dienstgeber erhalten aus Mitteln des Ausgleichstaxfonds (§ 10) für jeden beschäftigten, in Ausbildung stehenden begünstigten Behinderten (§ 2 Abs. 3) eine Prämie in Höhe der nach § 9 Abs. 2 1. Satz festgesetzten Ausgleichstaxe.
 (2) Über die Zuerkennung einer Prämie hat das Bundesamt für Soziales und Behindertenwesen in Fällen, in denen die Berechnung unter Bedachtnahme auf § 16 Abs. 4 bis 7 erfolgt, von Amts wegen, in den übrigen Fällen über Antrag des Dienstgebers zu entscheiden. Der Antrag kann nur binnen drei Jahren vom Ende des Kalenderjahres an, für das die Prämie begehrt wird, eingebracht werden.
 (3) Die Prämie ist auf Forderungen des Ausgleichstaxfonds gegen den zum Empfang der Prämie berechtigten Dienstgeber anzurechnen.
 
@@ -363,11 +413,11 @@ anzuhören.
 (9) Für die dem Bund aus der Verwaltung des Ausgleichstaxfonds entstehenden Kosten hat der Ausgleichstaxfonds dem Bund jährlich einen Pauschalbetrag von 0,75 vH der jeweils im Vorjahr eingegangenen Ausgleichstaxen zu ersetzen.
 
 ## Art. 2 § 10a
-<!-- {"label":"Art. 2 § 10a","id":"NOR40043970","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 10a","id":"NOR40124737","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verwendung der Mittel des Ausgleichstaxfonds**
 § 10a. (1) Die Mittel des Ausgleichstaxfonds sind insbesondere zu verwenden für
-- a) Zwecke der Fürsorge für die im Sinne dieses Bundesgesetzes begünstigten Behinderten (§ 2 Abs. 1 und 3) und die in den Abs. 2, 3 und 3a angeführten Behinderten; für alle diese Personen jedoch nur dann, wenn sie ihren dauernden Aufenthalt im Bundesgebiet haben;
+- a) Zwecke der beruflichen Eingliederung für die im Sinne dieses Bundesgesetzes begünstigten Behinderten (§ 2 Abs. 1 und 3) und die in den Abs. 2, 3 und 3a angeführten Behinderten; für alle diese Personen jedoch nur dann, wenn sie ihren dauernden Aufenthalt im Bundesgebiet haben oder im Bundesgebiet dauerhaft einer Erwerbstätigkeit nachgehen;
 - b) Zwecke der Fürsorge für die nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und Heeresversorgungsgesetz, BGBl. Nr. 27/1964, versorgungsberechtigten Personen und deren nicht selbsterhaltungsfähige Kinder sowie für die nach dem Opferfürsorgegesetz Versorgungsberechtigten (§ 6 Z 5 Opferfürsorgegesetz, BGBl. Nr. 183/1947);
 - c) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von Integrativen Betrieben (§ 11) sowie zur Sicherung der Arbeitsplätze in Integrativen Betrieben und zur Erhaltung ihrer Wettbewerbsfähigkeit unter Berücksichtigung der vom jeweiligen Integrativen Betrieb erzielten Wertschöpfung;
 - d) die Gewährung von Zuschüssen und Darlehen für Maßnahmen nach § 6 Abs. 2;
@@ -376,12 +426,12 @@ anzuhören.
 - g) den Ersatz von Reise- und Aufenthaltskosten sowie die Entschädigung für Zeitversäumnis (§§ 10 Abs. 4, 12 Abs. 8, 13d, 14 Abs. 8) und die Entschädigung für die in der Berufungskommission tätigen Richter (§ 13d) sowie den Ersatz von Barauslagen der Behindertenvertrauenspersonen (§ 22a);
 - h) Sonderprogramme zur Verbesserung der beruflichen Eingliederung Behinderter;
 - i) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von sonstigen zur Vorbereitung von Behinderten auf eine berufliche Eingliederung in den offenen Arbeitsmarkt geeigneten Einrichtungen und von Ausbildungseinrichtungen (§ 11a) sowie die Gewährung von Zuschüssen für in solchen Einrichtungen tätige Behinderte;
-- j) die Gewährung von Zuschüssen und Darlehen für von Betrieben durchgeführte investive Maßnahmen die der Verbesserung der Zugänglichkeit für Menschen mit Behinderungen dienen.
+- j) nach Maßgabe von für solche Zwecke zur Verfügung stehenden Mitteln die Gewährung von Zuschüssen und Darlehen für von Betrieben durchgeführte investive Maßnahmen, die der Verbesserung der Zugänglichkeit für Menschen mit Behinderungen dienen.
 (1a) Anstelle von Zuschüssen oder Darlehen können auch Sachleistungen gewährt werden.
 (2) Die im Abs. 1 lit. a, c, d, h und i aufgezählten Hilfen können auch Behinderten, die österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, gewährt werden, deren Grad der Behinderung mindestens 30 vH beträgt, wenn diese ohne solche Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
 (2a) Die im Abs. 1 lit. a, d, h und i aufgezählten Hilfen können österreichischen Staatsbürgern, Staatsbürgern von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlingen (§ 2 Abs. 1) gewährt werden, wenn ihnen ohne diese Hilfsmaßnahmen auf Grund der bisher ausgeübten beruflichen Tätigkeit eine Behinderung im Sinne des § 3 unmittelbar droht.
 (3) Behinderten, die österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, die das 15. Lebensjahr überschritten haben, deren Grad der Behinderung mindestens 50 vH beträgt und die nicht dem im § 2 Abs. 3 angeführten Personenkreis angehören, können Hilfen nach Abs. 1 lit. a dann gewährt werden, wenn ohne diese Hilfsmaßnahmen die Aufnahme oder Fortsetzung einer Schul- oder Berufsausbildung gefährdet wäre.
-(3a) Behinderten, die nicht österreichische Staatsbürger, Staatsbürger von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder Flüchtlinge (§ 2 Abs. 1) sind, können die im Abs. 1 lit. a, c, d, h und i aufgezählten Hilfen gewährt werden, wenn der Grad ihrer Behinderung mindestens 50 vH beträgt, sie ihren dauernden Aufenthalt im Bundesgebiet haben und sie ohne diese Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
+(3a) Behinderten, die nicht unter § 2 Abs. 1 fallen, können die im Abs. 1 lit. a, c, d, h und i aufgezählten Hilfen gewährt werden, wenn der Grad ihrer Behinderung mindestens 50 vH beträgt, sie ihren dauernden Aufenthalt im Bundesgebiet haben oder im Bundesgebiet dauerhaft einer Erwerbstätigkeit nachgehen und sie ohne diese Hilfsmaßnahmen einen Arbeitsplatz nicht erlangen oder beibehalten können.
 (4) Die Vergabe von Sach- oder Geldleistungen aus Mitteln des Ausgleichstaxfonds ist nur zulässig, wenn die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit des Einsatzes der Mittel gewährleistet sind. Die Auszahlung einer Förderung ist nur insoweit und nicht eher vorzunehmen, als sie zur Vornahme fälliger Zahlungen benötigt wird. Die Auszahlung darf zu einem früheren Zeitpunkt vorgenommen werden, wenn dies aus Gründen, die sich aus der Eigenart der Leistung ergeben, notwendig erscheint. Auf die Gewährung von Sach- oder Geldleistungen (ausgenommen Leistungen nach § 9a), Darlehen oder sonstigen Zuwendungen aus den Mitteln des Ausgleichstaxfonds besteht kein Rechtsanspruch. Bewilligte Geldleistungen sind auf offene Forderungen des Ausgleichstaxfonds gegen den Leistungsempfänger anzurechnen.
 (5) Vor Gewährung einer Zuwendung aus den Mitteln des Ausgleichstaxfonds ist vorbehaltlich sonstiger bürgerlichrechtlicher Ansprüche des Bundes zu vereinbaren, daß ein Zuschuß vom Empfänger rückzuerstatten ist oder ein noch nicht zurückgezahltes Darlehen nach Kündigung vorzeitig fällig wird und beide vom Tage der Auszahlung an mit 4 vH über dem jeweils geltenden Basiszinssatz gemäß § 1 1. Euro-Justiz-Begleitgesetz pro Jahr zu verzinsen sind, wenn
 - a) der Empfänger wesentliche Umstände verschwiegen oder unwahre Angaben gemacht hat;
@@ -424,16 +474,16 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 (2) Der Bundesminister für Arbeit, Gesundheit und Soziales ist ermächtigt, Richtlinien über Art und Höhe der Förderung aus den Mitteln des Ausgleichstaxfonds für die Ausbildungseinrichtungen nach Abs. 1 zu erlassen. Die Richtlinien haben insbesondere Angaben über die besonderen Anforderungen an das Ausbildungspersonal, die besonderen Voraussetzungen hinsichtlich des Baues und der Ausstattung der Ausbildungseinrichtung sowie Auflagen hinsichtlich der medizinischen, sozialen, heilpädagogischen und psychologischen Betreuung der in Ausbildung befindlichen Behinderten zu enthalten.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40035632","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40124738","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Behindertenausschuß**
-§ 12. (1) Bei jeder Landesstelle des Bundesamtes für Soziales und Behindertenwesen wird ein Behindertenausschuss errichtet, der in den von diesem Bundesgesetz bestimmten Fällen zu entscheiden (§ 8) oder Stellung zu nehmen (§ 8a) hat.
+§ 12. (1) Bei jeder Landesstelle des Bundesamtes für Soziales und Behindertenwesen wird ein Behindertenausschuss errichtet, der in den von diesem Bundesgesetz bestimmten Fällen zu entscheiden (§ 8) oder Stellung zu nehmen (§ 8a) hat. Der Dienstgeber ist verpflichtet, vor Einleitung eines Kündigungsverfahrens gemäß § 8 dieses Bundesgesetzes den Betriebsrat bzw. die Personalvertretung und die Behindertenvertrauensperson zu verständigen, der/die innerhalb einer Woche hiezu Stellung nehmen kann. Hat die Behindertenvertrauensperson dem Dienstgeber die Betrauung eines Stellvertreters mit der Wahrnehmung des Anhörungsrechts im Sinne dieser Bestimmung mitgeteilt, so hat der Dienstgeber diesen Stellvertreter zu verständigen. Das Bundesamt für Soziales und Behindertenwesen hat Vorsorge zu treffen, dass vor Durchführung eines Verfahrens gemäß § 8 BEinstG eine Krisenintervention angeboten wird.
 (2) Der Behindertenausschuß besteht aus:
 - a) dem Landesstellenleiter oder einem von ihm bestimmten Bediensteten des Bundesamtes für Soziales und Behindertenwesen;
 - b) einem Vertreter der örtlich zuständigen Landesgeschäftsstelle des Arbeitsmarktservice;
 - c) je einem Vertreter der Dienstnehmer und Dienstgeber;
 - d) drei Vertretern der organisierten Behinderten.
-(3) Der Vorsitzende hat zur Verhandlung des Behindertenausschusses jene Vertreter der Dienstnehmer und Dienstgeber beizuziehen, die von der für den Verhandlungsfall in Betracht kommenden Interessenvertretung vorgeschlagen wurden. Betrifft der Verhandlungsgegenstand Dienstnehmer des Bundes, eines Landes oder einer Gemeinde, ist als Dienstgebervertreter im Sinne des Abs. 2 lit. c ein Vertreter der Dienststelle beizuziehen.
+(3) Der Vorsitzende hat zur Verhandlung des Behindertenausschusses jene Vertreter der Dienstnehmer und Dienstgeber beizuziehen, die von der für den Verhandlungsfall in Betracht kommenden Interessenvertretung vorgeschlagen wurden.
 (4) Die im Abs. 2 lit. c und d genannten Mitglieder des Behindertenausschusses sowie die gleiche Zahl von Ersatzmitgliedern sind vom Bundesminister für Arbeit, Gesundheit und Soziales auf Grund von Vorschlägen der hiezu berufenen Interessenvertretungen auf die Dauer von vier Jahren zu bestellen.
 (5) Je ein Vertreter der Dienstgeber ist von der Wirtschaftskammer und von der Landwirtschaftskammer, je ein Vertreter der Dienstnehmer von der Arbeiterkammer und von der Landarbeiterkammer vorzuschlagen.
 (6) Zur Erstattung von Vorschlägen bezüglich der Vertreter der Behinderten (Abs. 2 lit. d) sind diejenigen Vereinigungen berufen, die von diesen Personen nach den von der Vereinsbehörde genehmigten Statuten zum Zwecke der Förderung ihrer wirtschaftlichen und sozialen Interessen gebildet sind und die Tätigkeit im Bereich der jeweiligen Landesstelle des Bundesamtes für Soziales und Behindertenwesen ausüben. Bestehen nebeneinander mehrere Vereinigungen, auf die diese Voraussetzungen zutreffen, so ist für die Aufteilung des Vorschlagsrechtes das zwischen ihnen erzielte Übereinkommen maßgebend. Kommt eine Vereinbarung über das Vorschlagsrecht nicht zustande, so entscheidet hierüber der Bundesminister für Arbeit, Gesundheit und Soziales unter Bedachtnahme auf die Mitgliederstärke der in Betracht kommenden Vereinigungen.
@@ -459,11 +509,11 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 (3) Die Berufungskommission unterliegt der Aufsicht des Bundesministers für Arbeit, Soziales und Konsumentenschutz. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann sich im Rahmen seines Aufsichtrechtes von der Berufungskommission über alle Gegenstände der Geschäftsführung unterrichten lassen.
 
 ## Art. 2 § 13b
-<!-- {"label":"Art. 2 § 13b","id":"NOR40035640","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 13b","id":"NOR40124739","since":"2011-01-01"} -->
 
 **Besetzung**
 § 13b. (1) Jeder Senat besteht aus einem Vorsitzenden und vier Beisitzern. Der Vorsitzende muß ein in Arbeits- und Sozialrechtssachen tätiger oder tätig gewesener Richter des Dienststandes sein. Zwei Beisitzer werden von der Wirtschaftskammer Österreich, ein Beisitzer wird von der Bundesarbeitskammer und ein Beisitzer von der im § 10 Abs. 1 Z 6 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990, genannten Vereinigung entsendet. Hinsichtlich der Aufteilung des Entsendtungsrechtes auf gleichartige Vereinigungen ist § 10 Abs. 2 des Bundesbehindertengesetzes, anzuwenden. Ein Bediensteter des Bundesministeriums für Arbeit, Gesundheit und Soziales oder des Bundesamtes für Soziales und Behindertenwesen hat als Schriftführer mitzuwirken.
-(2) Für den Vorsitzenden und jeden Beisitzer ist ein Stellvertreter auf die gleiche Weise wie jene zu bestellen.
+(2) Für den Vorsitzenden und jeden Beisitzer ist die erforderliche Anzahl von Stellvertretern auf die gleiche Weise zu bestellen.
 (3) Die Mitglieder der Berufungskommission und ihre Stellvertreter sind vom Bundesminister für Justiz für eine Amtsdauer von fünf Jahren zu berufen. Sie haben bei Ablauf dieser Amtsdauer ihr Amt bis zu dessen Wiederbesetzung auszuüben. Die neuerliche Berufung ist zulässig.
 (4) Der Berufungskommission dürfen nur österreichische Staatsbürger angehören, die eigenberechtigt und in den Nationalrat wählbar sind. Mitglieder der Behindertenausschüsse sind von der Funktion in der Berufungskommission ausgeschlossen.
 
@@ -516,7 +566,7 @@ Wird ein Mitglied seines Amtes enthoben, so ist solange sein Stellvertreter hera
 (8) Entscheidungen der Berufungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungswege. Die Beschwerde an den Verwaltungsgerichtshof ist zulässig.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40120866","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40124740","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Feststellung der Begünstigung**
 § 14. (1) Als Nachweis für die Zugehörigkeit zum Kreis der begünstigten Behinderten gilt der letzte rechtskräftige Bescheid über die Einschätzung des Grades der Minderung der Erwerbsfähigkeit mit mindestens 50 vH
@@ -531,7 +581,7 @@ Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt
 (5) Anträge von begünstigten Behinderten (§ 2) auf Neufestsetzung des Grades der Behinderung wegen Änderung des Leidenszustandes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit der letzten rechtskräftigen Feststellung noch kein Jahr verstrichen ist. Dies gilt nicht, wenn eine offenkundige Änderung des Leidenszustandes glaubhaft geltend gemacht wird.
 (6) Wenn ein begünstigter Behinderter oder ein Antragswerber ohne triftigen Grund einer schriftlichen Aufforderung zum Erscheinen zu einer zumutbaren ärztlichen Untersuchung nicht entspricht oder sich weigert, die zur Durchführung des Verfahrens unerläßlichen Angaben zu machen, ist das Verfahren einzustellen oder das Erlöschen der Zugehörigkeit zum Kreis der nach diesem Bundesgesetz begünstigten Behinderten (§ 2 Abs. 1 und 3) auszusprechen. Er ist nachweislich auf die Folgen seines Verhaltens hinzuweisen.
 (7) Vor der Gewährung von Leistungen aus den Mitteln des Ausgleichstaxfonds an die im § 10a Abs. 2, 2a, 3 und 3a genannten Behinderten hat sich das Bundesamt für Soziales und Behindertenwesen von Amts wegen über Art und Ausmaß der Behinderung Kenntnis zu verschaffen. Bescheide sind hierüber nicht zu erteilen.
-(8) Reisekosten, die einem begünstigten Behinderten (§ 2) oder Antragwerber auf Feststellung (Abs. 2) oder auf Gewährung von Leistungen aus dem Ausgleichstaxfonds (§ 10a Abs. 1 bis 3a) dadurch erwachsen, daß er einer Ladung des Bundesamtes für Soziales und Behindertenwesen oder im Berufungsverfahren einer Ladung der Bundesberufungskommission oder der Berufungskommission (§ 13a) in Durchführung dieses Bundesgesetzes Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, angeführten Umfang aus den Mitteln des Ausgleichstaxfonds zu ersetzen. Die Reisekostenvergütung gebührt in gleicher Höhe auch Zeugen im Verfahren gemäß § 8 Abs. 2 und § 8a, wenn kein gleichartiger Anspruch nach einem anderen Bundesgesetz besteht.
+(8) Reisekosten, die einem begünstigten Behinderten (§ 2) oder Antragwerber auf Feststellung (Abs. 2) oder auf Gewährung von Leistungen aus dem Ausgleichstaxfonds (§ 10a Abs. 1 bis 3a) dadurch erwachsen, daß er einer Ladung des Bundesamtes für Soziales und Behindertenwesen oder im Berufungsverfahren einer Ladung der Bundesberufungskommission oder der Berufungskommission (§ 13a) in Durchführung dieses Bundesgesetzes Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, angeführten Umfang aus den Mitteln des Ausgleichstaxfonds zu ersetzen. Die Reisekostenvergütung gebührt in gleicher Höhe auch Zeugen im Verfahren gemäß § 8 Abs. 2 und § 8a, wenn kein gleichartiger Anspruch nach einem anderen Bundesgesetz besteht. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
 
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR40036071","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -623,40 +673,40 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 360/1982)
 
 ## Art. 2 § 22a
-<!-- {"label":"Art. 2 § 22a","id":"NOR40035650","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 22a","id":"NOR40124741","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Behindertenvertrauenspersonen**
-§ 22a. (1) Sind in einem Betrieb dauernd mindestens fünf begünstigte Behinderte (§ 2 Abs. 1 und 3) beschäftigt, so sind von diesen nach Maßgabe der nachfolgenden Bestimmungen Behindertenvertrauenspersonen und deren Stellvertreter zu wählen, die die Vertrauenspersonen im Falle der Verhinderung vertreten. Sind in einem Betrieb dauernd mindestens 15 begünstigte Behinderte beschäftigt, so sind für jede Behindertenvertrauensperson zwei Stellvertreter zu wählen.
+§ 22a. (1) Sind in einem Betrieb dauernd mindestens fünf begünstigte Behinderte (§ 2 Abs. 1 und 3) beschäftigt, so sind von diesen nach Maßgabe der nachfolgenden Bestimmungen Behindertenvertrauenspersonen (Stellvertreter) als Organ zu wählen. Sind in einem Betrieb dauernd mindestens 15 begünstigte Behinderte beschäftigt, so sind für die Behindertenvertrauensperson zwei Stellvertreter zu wählen. Sind in einem Betrieb dauernd mindestens 40 begünstigte Behinderte beschäftigt, so sind für die Behindertenvertrauensperson drei Stellvertreter zu wählen. Die Stellvertreter können im Auftrag der Behindertenvertrauensperson Aufgaben im Sinne der Abs. 7 und 8 auch im Falle der Anwesenheit der Behindertenvertrauensperson wahrnehmen. Erforderlichenfalls kann eine Geschäftsordnung erlassen werden.
 (2) Die Wahl der Behindertenvertrauensperson und der Stellvertreter ist tunlichst gemeinsam mit der Betriebsratswahl durchzuführen. Gehören jeder Gruppe der Arbeitnehmer mehr als fünf begünstigte Behinderte an, so ist bei jeder Gruppe auch die Behindertenvertrauensperson (Stellvertreter) mitzuwählen. Sind mehr als fünf begünstigte Behinderte beschäftigt, die unterschiedlichen Gruppen zuzurechnen sind, und nur eine Gruppe umfaßt mehr als fünf begünstigte Behinderte, so ist bei dieser Gruppe mitzuwählen. Gehören keiner Gruppe mehr als fünf begünstigte Behinderte an, so ist die Wahl mit der Gruppe der Arbeitnehmer durchzuführen, der die größere Zahl der begünstigten Behinderten angehört, bei gleicher Zahl bei der Arbeitnehmergruppe, die mehr Betriebsratsmitglieder zu wählen hat. Wird nur ein Betriebsrat gewählt, so ist die Behindertenvertrauensperson (Stellvertreter) bei diesem mitzuwählen.
-(3) Wahlberechtigt sind alle begünstigten Behinderten des Betriebes, die am Tag der Wahlausschreibung und am Tag der Wahl im Betrieb beschäftigt sind. Heimarbeiter, die begünstigte Behinderte sind, nur dann, wenn sie im Sinne des § 27 Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, regelmäßig beschäftigt werden.
-(4) Wählbar sind alle begünstigten Behinderten des Betriebes, die am Tag der Wahl seit mindestens sechs Monaten im Betrieb beschäftigt sind, das 19. Lebensjahr vollendet haben und abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
+(3) Wahlberechtigt sind alle begünstigten Behinderten des Betriebes, die am Tag der Wahlausschreibung und am Tag der Wahl im Betrieb beschäftigt sind.
+(4) Wählbar sind alle begünstigten Behinderten des Betriebes, die am Tag der Wahl seit mindestens sechs Monaten im Betrieb beschäftigt sind und das 18. Lebensjahr vollendet haben.
 (5) Auf die Durchführung und Anfechtung der Wahl der Behindertenvertrauenspersonen (Stellvertreter) sind die Bestimmungen der §§ 51 Abs. 1, 53 Abs. 3, 5 und 6 sowie 55 bis 60 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, sinngemäß anzuwenden. Zur Anfechtung der Wahl ist auch jeder im Betrieb bestehende Betriebsrat berechtigt. Das Ergebnis der Wahl der Behindertenvertrauenspersonen ist auch dem Bundesamt für Soziales und Behindertenwesen bekanntzugeben.
 (6) Die Tätigkeitsdauer der Behindertenvertrauensperson (Stellvertreter) beträgt vier Jahre. Sie beginnt mit dem im § 61 Abs. 1 des Arbeitsverfassungsgesetzes genannten Zeitpunkt und endet mit Ablauf der Funktionsperiode. Im übrigen sind für die vorzeitige Beendigung und das Erlöschen der Funktion §§ 62 und 64 Abs. 1 und 4 des Arbeitsverfassungsgesetzes sinngemäß anzuwenden. Die Tätigkeitsdauer endet ferner, wenn in einer Versammlung aller begünstigten Behinderten des Betriebes die Mehrheit die Enthebung ihrer Behindertenvertrauenspersonen (Stellvertreter) beschließt. Die Versammlung kann von dem an Lebensjahren ältesten begünstigten Behinderten einberufen werden.
-(7) Die Behindertenvertrauensperson ist berufen, die wirtschaftlichen, sozialen, gesundheitlichen und kulturellen Interessen der begünstigten Behinderten im Einvernehmen mit dem Betriebsrat wahrzunehmen. § 39 des Arbeitsverfassungsgesetzes ist sinngemäß anzuwenden. Der Betriebsrat ist verpflichtet, der Behindertenvertrauensperson bei der Wahrnehmung der besonderen Belange der begünstigten Behinderten beizustehen und die erforderlichen Auskünfte zu erteilen.
-(8) Die Behindertenvertrauensperson (Stellvertreter) ist insbesondere berufen
-- a) auf die Anwendung der Bestimmungen dieses Bundesgesetzes hinzuwirken und darüber zu wachen, daß die Vorschriften, die für das Arbeitsverhältnis begünstigter Behinderter gelten, eingehalten werden;
+(7) Die Behindertenvertrauensperson (Stellvertreter) ist berufen, die wirtschaftlichen, sozialen, gesundheitlichen und kulturellen Interessen der begünstigten Behinderten im Einvernehmen mit dem Betriebsrat wahrzunehmen. Die Behindertenvertrauensperson ist befugt, einmal jährlich eine Versammlung aller begünstigten Behinderten des Betriebes einzuberufen. Hat die Behindertenvertrauensperson einen Stellvertreter mit dieser Aufgabe betraut, so hat dieser die Einberufung vorzunehmen. Der Betriebsrat ist verpflichtet, der Behindertenvertrauensperson bei der Wahrnehmung der besonderen Belange der begünstigten Behinderten beizustehen und die erforderlichen Auskünfte zu erteilen.
+(8) Die Behindertenvertrauensperson (Stellvertreter) ist insbesondere berufen,
+- a) auf die Anwendung der Bestimmungen dieses Bundesgesetzes hinzuwirken und darüber zu wachen, dass die Vorschriften, die für das Arbeitsverhältnis begünstigter Behinderter gelten, eingehalten werden;
 - b) über wahrgenommene Mängel dem Betriebsrat, dem Betriebsinhaber und erforderlichenfalls den zum Schutz der Arbeitnehmer geschaffenen Stellen Mitteilung zu machen und auf die Beseitigung dieser Mängel hinzuwirken;
-- c) Vorschläge in Fragen der Beschäftigung, der Aus- und Weiterbildung zu erstatten und auf die besonderen Bedürfnisse von behinderten Arbeitnehmern hinzuweisen;
-- d) an den Sitzungen des Betriebsrates mit beratender Stimme teilzunehmen.
-(9) Der Betriebsinhaber ist verpflichtet, mit der Behindertenvertrauensperson zu beraten und die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
-(10) Auf die persönlichen Rechte und Pflichten der Behindertenvertrauensperson sind die Bestimmungen des 4. Hauptstückes des II. Teiles des Arbeitsverfassungsgesetzes bzw. die in Ausführung der §§ 218 bis 225 des Landarbeitsgesetzes 1984, BGBl. Nr. 287, ergangenen landesrechtlichen Vorschriften sinngemäß anzuwenden; die darin enthaltenen Bestimmungen über die Ersatzmitglieder des Betriebsrates gelten sinngemäß auch für die persönlichen Rechte und Pflichten des Stellvertreters der Behindertenvertrauensperson.
-(11) Besteht in einem Unternehmen ein Zentralbetriebsrat nach § 80 des Arbeitsverfassungsgesetzes, so sind von den Behindertenvertrauenspersonen und den Stellvertretern aus ihrer Mitte mit einfacher Mehrheit der abgegebenen Stimmen eine Zentralbehindertenvertrauensperson und ein Stellvertreter zu wählen. Die Wahl ist gültig, wenn zumindest die Hälfte der Wahlberechtigten anwesend ist. Wurde im Unternehmen nur eine Behindertenvertrauensperson und ein Stellvertreter gewählt, so üben diese auch die Funktion der Zentralbehindertenvertrauensperson und des Stellvertreters aus. § 57 des Arbeitsverfassungsgesetzes ist mit der Maßgabe anzuwenden, daß das Ergebnis der Wahl der Zentralbehindertenvertrauensperson und des Stellvertreters auch dem Bundesamt für Soziales und Behindertenwesen bekanntzugeben ist. Die Zentralbehindertenvertrauensperson ist berufen, im Zentralbetriebsrat unter Beachtung der Abs. 7 und 8 die Interessen der begünstigten Behinderten wahrzunehmen. Der Zentralbetriebsrat ist verpflichtet, der Zentralbehindertenvertrauensperson bei der Wahrnehmung der besonderen Belange der begünstigten Behinderten beizustehen und die erforderlichen Auskünfte zu erteilen. Die Zentralbehindertenvertrauensperson ist befugt, höchstens zweimal jährlich eine Versammlung aller Behindertenvertrauenspersonen des Unternehmens einzuberufen, um über ihre Tätigkeit zu berichten und Angelegenheiten, die für die begünstigten Behinderten des Unternehmens von Bedeutung sind, zu erörtern.
+- c) Vorschläge in Fragen der Beschäftigung, der Aus- und Weiterbildung, beruflicher und medizinischer Rehabilitationsmaßnahmen zu erstatten und auf die besonderen Bedürfnisse von behinderten Arbeitnehmern hinzuweisen;
+- d) an allen Sitzungen des Betriebsrates und des Betriebsausschusses sowie von Ausschüssen des Betriebsrates nach § 69 Abs. 4 ArbVG mit beratender Stimme teilzunehmen, es sei denn ein Stellvertreter wurde mit der Wahrnehmung dieser Aufgabe betraut.
+(9) Der Betriebsinhaber ist verpflichtet, mit der Behindertenvertrauensperson (Stellvertreter) zu beraten und die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen, insbesondere hat er die Behindertenvertrauensperson über substanzielle, das Arbeitsverhältnis betreffende Angelegenheiten wie Beginn, Ende und Veränderung von Arbeitsverhältnissen behinderter Arbeitnehmer, über Arbeitsunfälle sowie über Krankmeldungen von mehr als sechs Wochen pro Kalenderjahr zu informieren.
+(10) Auf die persönlichen Rechte und Pflichten der Behindertenvertrauensperson (Stellvertreter) sind die Bestimmungen des 4. Hauptstückes des II. Teiles des Arbeitsverfassungsgesetzes bzw. die in Ausführung der §§ 218 bis 225 des Landarbeitsgesetzes 1984, BGBl. Nr. 287, ergangenen landesrechtlichen Vorschriften sinngemäß anzuwenden.
+(11) Besteht in einem Unternehmen ein Zentralbetriebsrat nach § 80 des Arbeitsverfassungsgesetzes, so sind von den Behindertenvertrauenspersonen und den Stellvertretern aus ihrer Mitte mit einfacher Mehrheit der abgegebenen Stimmen eine Zentralbehindertenvertrauensperson und ein Stellvertreter zu wählen. Die Wahl ist gültig, wenn zumindest die Hälfte der Wahlberechtigten anwesend ist. Wurde im Unternehmen nur eine Behindertenvertrauensperson und ein Stellvertreter gewählt, so üben diese auch die Funktion der Zentralbehindertenvertrauensperson und des Stellvertreters aus. § 57 des Arbeitsverfassungsgesetzes ist mit der Maßgabe anzuwenden, daß das Ergebnis der Wahl der Zentralbehindertenvertrauensperson und des Stellvertreters auch dem Bundesamt für Soziales und Behindertenwesen bekanntzugeben ist. Die Zentralbehindertenvertrauensperson (Stellvertreter) ist berufen, im Zentralbetriebsrat unter Beachtung der Abs. 7 und 8 die Interessen der begünstigten Behinderten wahrzunehmen. Der Zentralbetriebsrat ist verpflichtet, der Zentralbehindertenvertrauensperson (Stellvertreter) bei der Wahrnehmung der besonderen Belange der begünstigten Behinderten beizustehen und die erforderlichen Auskünfte zu erteilen. Die Zentralbehindertenvertrauensperson (Stellvertreter) ist befugt, höchstens zweimal jährlich eine Versammlung aller Behindertenvertrauenspersonen des Unternehmens einzuberufen, um über ihre Tätigkeit zu berichten und Angelegenheiten, die für die begünstigten Behinderten des Unternehmens von Bedeutung sind, zu erörtern.
 (12) Die Tätigkeitsdauer der Zentralbehindertenvertrauensperson (ihres Stellvertreters) beträgt vier Jahre; sie beginnt mit der Annahme der Wahl und endet vor Ablauf dieser Zeit, wenn
 - 1. im Unternehmen kein Zentralbetriebsrat mehr besteht;
 - 2. die Funktion als Behindertenvertrauensperson endet (Abs. 6);
 - 3. die Zentralbehindertenvertrauensperson zurücktritt.
-(13) Besteht in einem Konzern eine Konzernvertretung nach § 88a des Arbeitsverfassungsgesetzes, so sind von den Zentralbehindertenvertrauenspersonen und deren Stellvertretern aus ihrer Mitte mit einfacher Mehrheit der abgegebenen Stimmen eine Konzernbehindertenvertrauensperson und ein Stellvertreter zu wählen. Ist in einem Konzernunternehmen eine Zentralbehindertenvertrauensperson nicht zu wählen, so nehmen an der Wahl der Konzernbehindertenvertrauensperson die Behindertenvertrauenspersonen und deren Stellvertreter teil. Die Wahl ist gültig, wenn zumindest die Hälfte der Wahlberechtigten anwesend ist. Wurde im Konzern nur eine Zentralbehindertenvertrauensperson und ein Stellvertreter gewählt, so üben diese auch die Funktion der Konzernbehindertenvertrauensperson und des Stellvertreters aus. § 57 des Arbeitsverfassungsgesetzes ist mit der Maßgabe anzuwenden, daß das Ergebnis der Wahl der Konzernbehindertenvertrauensperson und des Stellvertreters auch dem Bundesamt für Soziales und Behindertenwesen bekanntzugeben ist. Die Konzernbehindertenvertrauensperson ist berufen, in der Konzernvertretung unter Beachtung der Abs. 7 und 8 die Interessen der begünstigten Behinderten wahrzunehmen. Die Konzernvertretung ist verpflichtet, der Konzernbehindertenvertrauensperson bei der Wahrnehmung der besonderen Belange der begünstigten Behinderten beizustehen und die erforderlichen Auskünfte zu erteilen. Die Konzernbehindertenvertrauensperson ist befugt, höchstens zweimal jährlich eine Versammlung aller Zentralbehindertenvertrauenspersonen des Konzerns einzuberufen, um über ihre Tätigkeit zu berichten und Angelegenheiten, die für die begünstigten Behinderten des Konzerns von Bedeutung sind, zu erörtern.
+(13) Besteht in einem Konzern eine Konzernvertretung nach § 88a des Arbeitsverfassungsgesetzes, so sind von den Zentralbehindertenvertrauenspersonen und deren Stellvertretern aus ihrer Mitte mit einfacher Mehrheit der abgegebenen Stimmen eine Konzernbehindertenvertrauensperson und ein Stellvertreter zu wählen. Ist in einem Konzernunternehmen eine Zentralbehindertenvertrauensperson nicht zu wählen, so nehmen an der Wahl der Konzernbehindertenvertrauensperson die Behindertenvertrauenspersonen und deren Stellvertreter teil. Die Wahl ist gültig, wenn zumindest die Hälfte der Wahlberechtigten anwesend ist. Wurde im Konzern nur eine Zentralbehindertenvertrauensperson und ein Stellvertreter gewählt, so üben diese auch die Funktion der Konzernbehindertenvertrauensperson und des Stellvertreters aus. § 57 des Arbeitsverfassungsgesetzes ist mit der Maßgabe anzuwenden, daß das Ergebnis der Wahl der Konzernbehindertenvertrauensperson und des Stellvertreters auch dem Bundesamt für Soziales und Behindertenwesen bekanntzugeben ist. Die Konzernbehindertenvertrauensperson (Stellvertreter) ist berufen, in der Konzernvertretung unter Beachtung der Abs. 7 und 8 die Interessen der begünstigten Behinderten wahrzunehmen. Die Konzernvertretung ist verpflichtet, der Konzernbehindertenvertrauensperson (Stellvertreter) bei der Wahrnehmung der besonderen Belange der begünstigten Behinderten beizustehen und die erforderlichen Auskünfte zu erteilen. Die Konzernbehindertenvertrauensperson (Stellvertreter) ist befugt, höchstens zweimal jährlich eine Versammlung aller Zentralbehindertenvertrauenspersonen des Konzerns einzuberufen, um über ihre Tätigkeit zu berichten und Angelegenheiten, die für die begünstigten Behinderten des Konzerns von Bedeutung sind, zu erörtern.
 (14) Die Tätigkeitsdauer der Konzernbehindertenvertrauensperson (ihres Stellvertreters) beträgt vier Jahre; sie beginnt mit der Annahme der Wahl und endet vor Ablauf dieser Zeit, wenn
 - 1. im Konzern keine Konzernvertretung mehr besteht;
 - 2. die Funktion als Zentralbehindertenvertrauensperson endet (Abs. 12);
 - 3. die Konzernbehindertenvertrauensperson zurücktritt.
-(15) Die den Behindertenvertrauenspersonen (Abs. 1, 11 und 13) in Ausübung ihrer Tätigkeit erwachsenen Barauslagen sind, sofern kein Ersatz auf Grund anderer Rechtsvorschriften geleistet werden kann, aus Mitteln des Ausgleichstaxfonds zu ersetzen. Das Bundesamt für Soziales und Behindertenwesen hat die Barauslagen nach Maßgabe der vom Bundesminister für Arbeit, Gesundheit und Soziales zu erlassenden Richtlinien zu erstatten.
+(15) Der Behindertenvertrauensperson (Stellvertreter) sind zur ordnungsgemäßen Erfüllung ihrer Aufgaben Räumlichkeiten, Kanzlei- und Geschäftserfordernisse sowie sonstige Sacherfordernisse in einem der Größe des Betriebes und den Bedürfnissen der Behindertenvertrauensperson (Stellvertreter) angemessenen Ausmaß vom Betriebsinhaber unentgeltlich zur Verfügung zu stellen. Desgleichen hat der Betriebsinhaber unentgeltlich für die Instandhaltung der bereitgestellten Räumlichkeiten und Gegenstände zu sorgen. Die den Behindertenvertrauenspersonen (Abs. 1, 11 und 13) in Ausübung ihrer Tätigkeit erwachsenen Barauslagen sind, sofern kein Ersatz auf Grund anderer Rechtsvorschriften geleistet werden kann, aus Mitteln des Ausgleichstaxfonds zu ersetzen. Das Bundesamt für Soziales und Behindertenwesen hat die Barauslagen nach Maßgabe der vom Bundesminister für Arbeit, Gesundheit und Soziales zu erlassenden Richtlinien zu erstatten.
 
 ## Art. 2 § 22b
-<!-- {"label":"Art. 2 § 22b","id":"NOR12096124","since":"1989-01-01","amended_by":"BGBl. Nr. 721/1988"} -->
+<!-- {"label":"Art. 2 § 22b","id":"NOR40124742","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Behindertenvertretung im öffentlichen Dienst**
-§ 22b. Für die Dienststellen des Bundes, der Länder und Gemeinden, die nicht unter die Bestimmungen des Arbeitsverfassungsgesetzes fallen, gelten sinngemäß die Bestimmungen des § 22a unter Zugrundelegung der gesetzlichen Vorschriften über die Personalvertretung.
+§ 22b. Für die Dienststellen des Bundes, der Länder und Gemeinden, die nicht unter die Bestimmungen des Arbeitsverfassungsgesetzes fallen, gelten unter Zugrundelegung der gesetzlichen Vorschriften über die Personalvertretung die Bestimmungen des § 22a mit der Maßgabe, dass die Tätigkeitsdauer fünf Jahre beträgt.
 
 ## Art. 2 § 23
 <!-- {"label":"Art. 2 § 23","id":"NOR40035651","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -760,10 +810,11 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (15) § 2 Abs. 1 bis 3, § 6 Abs. 2 lit. d und g, § 8 Abs. 2 und Abs. 6 lit. b, § 9 Abs. 2, § 9a Abs. 1, § 10a Abs. 1 lit. a und j, § 10a Abs. 3a, § 12 Abs. 1 und 3, § 13b Abs. 2, § 14 Abs. 8, § 22a Abs. 1, 3, 4, 7, 8, 9, 10, 11, 13 und 15, § 22b, § 25a sowie § 27 Abs. 8 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 
 ## Art. 3 § 25a
-<!-- {"label":"Art. 3 § 25a","id":"NOR40066805","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 3 § 25a","id":"NOR40124744","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Umsetzungshinweis**
-§ 25a. Durch die Bestimmungen der §§ 6 Abs. 1a, 7a bis 7r sowie 24a bis 24f dieses Bundesgesetzes wird die Richtlinie 2000/78/EG des Rates vom 27. November 2000 zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303, für den Bereich der Menschen mit Behinderungen im Rahmen der Gesetzgebungskompetenz des Bundes umgesetzt.
+§ 25a. (1) Durch die Bestimmungen der §§ 6 Abs. 1a, 7a bis 7r sowie 24a bis 24f dieses Bundesgesetzes wird die Richtlinie 2000/78/EG des Rates vom 27. November 2000 zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303, für den Bereich der Menschen mit Behinderungen im Rahmen der Gesetzgebungskompetenz des Bundes umgesetzt.
+(2) Durch die Bestimmungen des § 2 Abs. 1 Z 1, 3 und 4 wird die Richtlinie 2003/109/EG des Rates vom 25. November 2003 betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen und die Richtlinie 2004/38/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über das Recht der Unionsbürger und ihrer Familienangehörigen umgesetzt.
 
 ## Art. 3 § 26
 <!-- {"label":"Art. 3 § 26","id":"NOR40120868","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
@@ -780,7 +831,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 - h) hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz.
 
 ## Art. 3 § 27
-<!-- {"label":"Art. 3 § 27","id":"NOR40120869","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
+<!-- {"label":"Art. 3 § 27","id":"NOR40124745","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) In am 1. September 2010 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Einschätzung des Grades der Behinderung die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, mit der Maßgabe anzuwenden, dass Gesundheitsschädigungen mit einem Ausmaß von weniger als 20 vH außer Betracht zu lassen sind, sofern eine solche Gesundheitsschädigung im Zusammenwirken mit einer anderen Gesundheitsschädigung keine wesentliche Funktionsbeeinträchtigung verursacht. Dies gilt bis 31. August 2013 auch für Verfahren nach § 14, sofern zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes ein rechtskräftiger Bescheid, mit dem über die Zugehörigkeit zum Personenkreis der begünstigten Behinderten abgesprochen wurde oder ein rechtskräftiger Bescheid nach den Bestimmungen der §§ 40ff des Bundesbehindertengesetzes vorliegt.
@@ -791,6 +842,7 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (5) § 8 Abs. 6 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2001 findet auf jene Dienstverhältnisse Anwendung, die nach dem Inkrafttreten dieses Bundesgesetzes neu begründet werden.
 (6) Die Bestimmung des § 19a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 ist auf zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Berufungsverfahren nicht anzuwenden. Diese Verfahren sind vom zuständigen Landeshauptmann unter Zugrundelegung der bis zum 31. Dezember 2002 geltenden Vorschriften zu Ende zu führen.
 (7) Die Bestimmung des § 9a Abs. 2 in der bis zum In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 150/2002 geltenden Fassung findet auf jene Aufträge Anwendung, die bis zum 31. Dezember 2002 erteilt werden.
+(8) § 8 Abs. 6 lit. b in der Fassung dieses Bundesgesetzes findet auf jene Dienstverhältnisse Anwendung, die nach dem 31. Dezember 2010 neu begründet werden.
 
 ## Art. 3 § 28
 <!-- {"label":"Art. 3 § 28","id":"NOR12116796","since":"1999-01-01","amended_by":"BGBl. I Nr. 17/1999"} -->
