@@ -222,10 +222,10 @@ bei eingetragenen Personengesellschaften außerdem:
 (5) Sonstige gesetzliche Zustellungsanordnungen bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40070264","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40124514","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Benachrichtigungen**
-§ 22. (1) Von allen Eintragungen ist das zuständige Finanzamt für Gebühren und Verkehrsteuern (in Vorarlberg das Finanzamt Feldkirch) zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit im Einvernehmen mit dem Bundesminister für Finanzen anzuordnen, daß diese Benachrichtigungen auf elektronischem Wege erfolgen; er kann hiebei zur Vereinfachung von Verwaltungsabläufen bestimmen, auf welche Daten die Benachrichtigungspflicht beschränkt wird und an welche Organisationseinheiten diese Daten zu übermitteln sind.
+§ 22. (1) Von allen Eintragungen ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu benachrichtigen. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit im Einvernehmen mit dem Bundesminister für Finanzen anzuordnen, daß diese Benachrichtigungen auf elektronischem Wege erfolgen; er kann hiebei zur Vereinfachung von Verwaltungsabläufen bestimmen, auf welche Daten die Benachrichtigungspflicht beschränkt wird und an welche Organisationseinheiten diese Daten zu übermitteln sind.
 (2) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist zu benachrichtigen
 - a) von der Eintragung eines unbeschränkt haftenden Gesellschafters einer eingetragenen Personengesellschaft sowie des Geschäftsführers einer Gesellschaft mit beschränkter Haftung und von der Löschung solcher Eintragungen, jeweils unter Anführung des Tages, an dem die Anmeldung bei Gericht eingelangt ist;
 - b) von der Eintragung eines Gesellschafters einer Gesellschaft mit beschränkter Haftung und der Löschung solcher Eintragungen;
@@ -240,12 +240,14 @@ bei eingetragenen Personengesellschaften außerdem:
 § 23. Ist die zu einer Eintragung erforderliche Erklärung von einem Notar beurkundet oder beglaubigt, so gilt dieser als ermächtigt, im Namen des zur Anmeldung Verpflichteten die Eintragung zu beantragen. Der Notar ist auch berechtigt, Zustellungen in Empfang zu nehmen und Rechtsmittel zu erheben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40078461","since":"2006-07-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 24","id":"NOR40124515","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Zwangsstrafen**
-§ 24. (1) Wer verpflichtet ist, eine Anmeldung, eine Zeichnung der Namensunterschrift oder eine Einreichung von Schriftstücken zum Firmenbuch vorzunehmen, oder wer eine ihm nicht zustehende Firma gebraucht, ist vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten, seine Verpflichtung zu erfüllen bzw. den Gebrauch der Firma zu unterlassen oder darzutun, daß die Verpflichtung nicht besteht bzw. der Gebrauch der Firma rechtmäßig ist.
-(2) Kommt der Betroffene einer gerichtlichen Anordnung nach Abs. 1 innerhalb von zwei Monaten nach Eintritt der Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nicht nach, so ist eine weitere Zwangsstrafe bis zu 3 600 Euro zu verhängen und der Beschluss über die verhängte Zwangsstrafe zu veröffentlichen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
-(3) Eine verhängte Zwangsstrafe ist auch dann zu vollstrecken, wenn der gerichtlichen Anordnung nachgekommen wurde oder deren Erfüllung unmöglich geworden ist.
+§ 24. (1) Wer verpflichtet ist, eine Anmeldung, eine Zeichnung der Namensunterschrift oder eine Einreichung von Schriftstücken zum Firmenbuch vorzunehmen, oder wer eine ihm nicht zustehende Firma gebraucht, ist vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten, seine Verpflichtung zu erfüllen bzw. den Gebrauch der Firma zu unterlassen.
+(2) Kommt der Betroffene einer gerichtlichen Anordnung nach Abs. 1 innerhalb von zwei Monaten nach Eintritt der Rechtskraft des Beschlusses über die Verhängung der Zwangsstrafe nicht nach, so ist eine weitere Zwangsstrafe bis zu 3 600 Euro zu verhängen und – wurde zuvor bereits einmal nach diesem Absatz vorgegangen – der Beschluss über die verhängte Zwangsstrafe zu veröffentlichen. Eine wiederholte Verhängung von Zwangsstrafen ist zulässig.
+(3) Vor Verhängung der ersten Zwangsstrafe ist der Betroffene aufzufordern, die Verpflichtung zu erfüllen bzw. den Gebrauch der Firma zu unterlassen oder darzutun, dass die Verpflichtung nicht besteht bzw. der Gebrauch der Firma rechtmäßig ist, und eine konkrete Zwangsstrafe für den Fall der Nichtbefolgung anzudrohen. Diese Aufforderung ist wie eine Klage zuzustellen.
+(4) Das Gericht kann anstelle der Androhung einer Zwangsstrafe (Abs. 3) mit Zwangsstrafverfügung im Bereich des für den Pflichtverstoß vorgesehenen Strafrahmens vorgehen, wenn der Pflichtverstoß anhand der Umstände naheliegt; diesfalls sind die Bestimmungen des § 283 Abs. 2 und 3 UGB sinngemäß anzuwenden.
+(5) Kommen die gesetzlichen Vertreter einer mittelgroßen (§ 221 Abs. 2 UGB) Kapitalgesellschaft ihren Verpflichtungen auch nach Verhängung einer weiteren Zwangsstrafe nicht nach, so beträgt der Höchstbetrag nach Abs. 2 das Dreifache, kommen die gesetzlichen Vertreter einer großen (§ 221 Abs. 3 UGB) Kapitalgesellschaft ihren Verpflichtungen auch nach Verhängung einer weiteren Zwangsstrafe nicht nach, beträgt dieser Höchstbetrag das Sechsfache. Als Grundlage für die Größenklasse kann der zuletzt vorgelegte Jahresabschluss herangezogen werden. Eine verhängte Zwangsstrafe ist auch dann zu vollstrecken, wenn der gerichtlichen Anordnung nachgekommen wurde oder deren Erfüllung unmöglich geworden ist.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12035652","since":"1991-01-01"} -->
