@@ -409,10 +409,7 @@ Tarifpost
   - b) auf Grund des Rechtsgeschäftes im Inland eine rechtserhebliche Handlung vorgenommen oder von der Urkunde (Abschrift) ein amtlicher Gebrauch gemacht wird, mit der Vornahme dieser Handlungen.
 (3) Die Gebührenschuld entsteht bei einem Wechsel in dem Zeitpunkt, in welchem der Wechsel im Inland entweder dem Wechselnehmer oder einem Indossatar übergeben oder mit einem Indossament oder mit einem Akzept versehen wird oder zum amtlichen Gebrauch gelangt. Handelt es sich hiebei um einen unvollständigen Wechsel, so entsteht die Gebührenschuld im Zeitpunkt der Vervollständigung.
 (4) Gilt ein Annahmeschreiben oder ein Anbotschreiben als Urkunde über den Vertrag, so entsteht die Gebührenschuld mit dem Zustandekommen des Vertrages, im Falle des § 15 Abs. 2 letzter Satz mit Errichtung der Schrift. Befindet sich die Urkunde zu diesem Zeitpunkt im Ausland, so ist Abs. 2 sinngemäß anzuwenden.
-(5) Die Gebührenschuld entsteht
-- a) bei Wetteinsätzen anläßlich sportlicher Veranstaltungen mit der Bezahlung des Einsatzes;
-- b) bei Ausspielungen und ihnen gleichgehaltenen Veranstaltungen mit der Vornahme der Handlung, die den gebührenpflichtigen Tatbestand verwirklicht; bei Sofortlotterien in dem Zeitpunkt, in dem im Verhältnis zwischen Konzessionär und Vertriebsstelle die Abrechenbarkeit der geleisteten Wetteinsätze oder Spieleinsätze eingetreten ist;
-- c) bei Gewinsten mit der Fälligkeit.
+(5) Die Gebührenschuld entsteht bei Wetten im Sinne des § 33 TP 17 Abs. 1 Z 1 mit der Bezahlung des Wetteinsatzes.
 (6) Bedarf ein Rechtsgeschäft der Genehmigung oder Bestätigung einer Behörde oder eines Dritten, so entsteht die Gebührenschuld für das beurkundete Rechtsgeschäft erst im Zeitpunkte der Genehmigung oder Bestätigung.
 
 ## § 17
