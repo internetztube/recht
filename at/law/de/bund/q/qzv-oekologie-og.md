@@ -318,11 +318,11 @@ für jeden Seentyp festgelegt.
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40125601","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
 
-**4.Hauptstück**
+**4. Hauptstück**
 **Schlussbestimmungen**
 **Inkrafttreten**
-§21. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(2) § 4 Abs. 4 Z 1 und 2, Abs. 6 Z 2, § 14 Abs. 1 und 2, § 21 Abs. 1, § 22 samt Überschrift, Anlage A 1, A 2.1, A 2.2, A 2.3, A 2.4, Anlage H und Anlage L in der Fassung der Verordnung, BGBl. II Nr.461/2010 treten mit 1. Jänner 2011 in Kraft.
+§ 21. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 4 Abs. 4 Z 1 und 2, Abs. 6 Z 2, § 14 Abs. 1 und 2, § 21 Abs. 1, § 22 samt Überschrift, Anlage A 1, A 2.1, A 2.2, A 2.3, A 2.4, Anlage H und Anlage L in der Fassung der Verordnung, BGBl. II Nr. 461/2010 treten mit 1. Jänner 2011 in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40125602","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
