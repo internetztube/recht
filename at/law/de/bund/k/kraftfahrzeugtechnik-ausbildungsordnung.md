@@ -210,6 +210,129 @@ language_status: "official"
 | 9. | Auswerten und Beurteilen der Anzeigen der elektronischen On-Board- und Motormanagementsysteme sowie Durchführen von daraus resultierenden Reparaturen |
 | 10. | Beraten von Kunden über die Bedienung, Einstellung und Programmierung von Diebstahlschutzsystemen und Geräten der Komfort- und Kommunikationselektronik |
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40102720","since":"2011-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Gliederung**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Kraftfahrzeugtechnik, Mechanische Technologie, Angewandte Mathematik und Fachzeichnen.
+(3) Die theoretische Prüfung entfällt, wenn der Kandidat die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40102721","since":"2011-01-01"} -->
+
+**Theoretische Prüfung**
+Allgemeine Bestimmungen
+§ 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind dem Kandidaten anlässlich der Aufgabenstellung getrennt zu erläutern.
+(4) Die schriftlichen Arbeiten des Kandidaten sind entsprechend zu kennzeichnen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40102722","since":"2011-01-01"} -->
+
+**Kraftfahrzeugtechnik**
+§ 6. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
+- 1. Motortechnik,
+- 2. Kraftübertragung,
+- 3. Fahrwerk und Karosserie,
+- 4. Kraftfahrzeugelektrik und -elektronik,
+- 5. Diagnose.
+(2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40102723","since":"2011-01-01"} -->
+
+**Mechanische Technologie**
+§ 7. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
+- 1. Grundlage der Mechanik (Statik, Dynamik, Festigkeitslehre, Hydraulik, Wärmelehre),
+- 2. Betriebs-, Werk- und Hilfsstoffe,
+- 3. Werkzeuge, Maschinen, Vorrichtungen und Einrichtungen,
+- 4. Fertigungstechnik,
+- 5. Arbeitsvorbereitung, Arbeitsablauf und Qualitätskontrolle.
+(2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40102724","since":"2011-01-01"} -->
+
+**Angewandte Mathematik**
+§ 8. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
+- 1. Mathematische Grundlagen (Längen-, Flächen-, Volums- und Winkelberechnungen),
+- 2. Berechnungen zur Mechanik (wie Arbeit, Leistung, Wärme, Kraft),
+- 3. Motortechnische Berechnungen (wie Motorkenngrößen, Wirkungsgrad, Kraftstoffverbrauch, Drehmoment),
+- 4. Berechnungen zur Kraftfahrzeugelektrik und Kraftfahrzeugelektronik (wie elektrische und elektronische Schaltungen).
+(2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40102725","since":"2011-01-01"} -->
+
+**Fachzeichnen**
+§ 9. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
+- 1. Werkstattzeichnung,
+- 2. elektrische Schaltskizze,
+- 3. Entwurfsskizzen einzelner Baugruppen.
+(2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40102726","since":"2011-01-01"} -->
+
+**Praktische Prüfung**
+**Prüfarbeit**
+§ 10. (1) Die Prüfarbeit basiert auf der Erledigung eines betrieblichen Arbeitsauftrages.
+(2) Der Arbeitsauftrag umfasst Kenntnisse und Fertigkeiten, die während der Ausbildung gemäß den im Lehrvertrag vereinbarten Modulen vermittelt wurden. Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit sowie allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und des absolvierten Hauptmoduls eine Prüfarbeit zu stellen, die in der Regel in sechs Stunden durchgeführt werden kann. Sofern ein weiteres Hauptmodul oder ein Spezialmodul vermittelt wurde, ist der Prüfarbeit eine Dauer von acht Stunden zu Grunde zu legen. Die verlängerte Prüfungszeit umfasst bei einem zusätzlichen Hauptmodul eine erweiterte Aufgabenstellung gemäß Abs. 4, beim Spezialmodul eine erweiterte Aufgabenstellung gemäß Abs. 5.
+(4) Die erweiterte Aufgabenstellung gemäß Abs. 3 während der verlängerten Prüfungszeit bei Absolvierung eines weiteren Hauptmoduls umfasst folgende Aufgabe:
+Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst, die während der Ausbildung im weiteren Hauptmodul vermittelt wurden. Dieser Arbeitsauftrag kann in den Arbeitsauftrag des ersten Hauptmoduls integriert werden bzw. diesen ergänzen. Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit sowie allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+(5) Die erweiterte Aufgabenstellung gemäß Abs. 3 während der verlängerten Prüfungszeit bei Absolvierung eines Spezialmoduls umfasst eine der folgenden Aufgaben:
+- 1. Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst, die während der Ausbildung im Spezialmodul vermittelt wurden. Dieser Arbeitsauftrag kann in den Arbeitsauftrag des Hauptmoduls integriert werden bzw. diesen ergänzen. Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit sowie allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+- 2. Eine schriftliche Bearbeitung von Aufgabenstellungen, welche Kenntnisse umfassen, die während der Ausbildung im Spezialmodul vermittelt wurden. Für die Bearbeitung der Aufgabenstellung erhält der Kandidat von der Prüfungskommission Unterlagen zur Verfügung gestellt. Auf Basis dieser Unterlagen hat er seine Aufgabenlösung zu entwickeln, die er schriftlich zu dokumentieren hat.
+(6) Die Prüfarbeit ist nach sieben Stunden, sofern ein weiteres Hauptmodul oder ein Spezialmodul vermittelt wurden, nach neun Stunden zu beenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40102727","since":"2011-01-01"} -->
+
+**Fachgespräch**
+§ 11. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Beim Fachgespräch hat die Prüfungskommission dem Kandidaten Themenstellungen aus der betrieblichen Praxis gemäß den im Lehrvertrag vereinbarten Modulen erworbenen Kenntnissen und Fertigkeiten vorzugeben. Der Kandidat hat geeignete Lösungsvorschläge zu entwickeln. Zur Unterstützung können dafür Materialproben, Werkzeuge und sonstige Demonstrationsobjekte herangezogen werden. Themenstellungen zu einschlägigen Sicherheitsvorschriften, Schutzmaßnahmen und Maßnahmen zur Unfallverhütung sind mit einzubeziehen.
+(3) Das Fachgespräch soll für jeden Kandidaten 15 Minuten, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder das Spezialmodul 25 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Kandidaten nicht möglich ist.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40102728","since":"2011-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Wenn bis zu drei Gegenstände mit Nicht genügend bewertet wurden, ist die Wiederholungsprüfung auf die mit Nicht genügend bewerteten Gegenstände zu beschränken.
+(3) Wenn mehr als drei Gegenstände mit Nicht genügend bewertet wurden, ist die gesamte Prüfung zu wiederholen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40102729","since":"2011-01-01"} -->
+
+**Zusatzprüfung**
+§ 13. Nach erfolgreich abgelegter Lehrabschlussprüfung in zumindest einem Hauptmodul des Lehrberufs Kraftfahrzeugtechnik gemäß dieser Verordnung oder erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Kraftfahrzeugtechnik oder Kraftfahrzeugmechaniker kann eine Zusatzprüfung gemäß 27 Abs. 1 des Berufsausbildungsgesetzes in einem Hauptmodul und/oder Spezialmodul des Lehrberufs Kraftfahrzeugtechnik gemäß dieser Verordnung abgelegt werden. Die Zusatzprüfung in einem Hauptmodul hat sich in diesem Fall auf die Gegenstände Prüfarbeit und Fachgespräch, in einem Spezialmodul auf die Gegenstände Prüfarbeit eingeschränkt auf die erweiterte Aufgabenstellung und Fachgespräch zu erstrecken. Für diese Zusatzprüfungen gelten die 10, 11 und 12 sinngemäß.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40102730","since":"2011-01-01"} -->
+
+**Übergangsbestimmungen**
+§ 14. Personen, die die Lehrabschlussprüfung im Lehrberuf Kraftfahrzeugtechnik abgelegt haben, sind auf Grund des 24 Abs. 5 des Berufsausbildungsgesetzes unmittelbar zur Führung der Bezeichnung Kraftfahrzeugtechnik gemäß dieser Verordnung berechtigt.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40102731","since":"2011-01-01"} -->
+
+**Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung**
+§ 15. (1) Gemäß 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, in der geltenden Fassung, in Verbindung mit 22a Abs. 1 des Berufsausbildungsgesetzes kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen modularen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
+(2) Die Teilprüfung über den Fachbereich der Berufsreifeprüfung besteht gemäß 3 Abs. 1 Z4 des Bundesgesetzes über die Berufsreifeprüfung aus einer schriftlichen Klausurarbeit und einer mündlichen Prüfung. Sie ist mit einer Note zu beurteilen.
+(3) Die Klausurarbeit ist fünfstündig. Das Thema muss aus dem Berufsfeld, einschließlich des fachlichen Umfelds, des Kandidaten stammen.
+(4) Die mündliche Prüfung ist in Form einer Auseinandersetzung mit der Klausurarbeit unter Einschluss des fachlichen Umfelds auf höherem Niveau durchzuführen. Sie hat vor der gesamten Prüfungskommission stattzufinden.
+(5) Die Prüfungskommission für die Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung eines modularen Lehrberufes mit vierjähriger Ausbildungszeit besteht aus einem fachkundigen Experten gemäß 8a des Bundesgesetzes über die Berufsreifeprüfung als Vorsitzenden und zwei Beisitzern der Lehrabschlussprüfungskommission, die für die Durchführung der Prüfung und die Beurteilung der Leistungen als Prüfer im Sinne des 8a des Bundesgesetzes über die Berufsreifeprüfung fungieren.
+(6) Die Lehrlingsstelle hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin dem Landesschulrat gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen und den in Aussicht genommenen Prüfungstermin bekannt zu geben. Die Lehrlingsstelle hat gemeinsam mit dem Vorsitzenden unverzüglich, längstens jedoch binnen vier Wochen nach dessen Bestellung die konkreten Prüfungstermine festzulegen.
+(7) Gleichzeitig mit dem Vorschlag des für die Vorsitzführung in Aussicht genommenen fachkundigen Experten sind dem Landesschulrat die Aufgabenstellungen der schriftlichen Klausurarbeiten zu übermitteln. Die Aufgabenstellungen der mündlichen Prüfung sind dem Vorsitzenden spätestens am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
+(8) Die Beurteilung der Prüfung gemäß Abs. 2 erfolgt durch die Prüfer im Einvernehmen mit dem Vorsitzenden. Im Zweifel gibt die Stimme des Vorsitzenden den Ausschlag.
+(9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40102732","since":"2008-11-25"} -->
 
