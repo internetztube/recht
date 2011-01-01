@@ -1,0 +1,72 @@
+---
+title: "Aufwertungsfaktoren, Höchstbeitragsgrundlage und Geringfügigkeitsgrenze Angelegenheiten für das Jahr 2011"
+short: "AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0832"
+type: "landesrecht"
+first_published: "LGBl. Nr. 21/2011"
+source_id: "20000832"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Aufwertungsfaktoren, Höchstbeitragsgrundlage und Geringfügigkeitsgrenze Angelegenheiten für das Jahr 2011
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG40011900","since":"2011-01-01"} -->
+
+**§1**
+**Aufwertungsfaktoren**
+Die Aufwertungsfaktoren gemäß §7 Abs.1 Z2 LBPG2002 betragen für das Kalenderjahr 2011:
+für die Jahre Faktor
+  - 1980 2,012
+  - 1981 1,916
+  - 1982 1,852
+  - 1983 1,802
+  - 1984 1,741
+  - 1985 1,676
+  - 1986 1,639
+  - 1987 1,603
+  - 1988 1,573
+  - 1989 1,537
+  - 1990 1,472
+  - 1991 1,407
+  - 1992 1,351
+  - 1993 1,298
+  - 1994 1,269
+  - 1995 1,233
+  - 1996 1,204
+  - 1997 1,204
+  - 1998 1,189
+  - 1999 1,171
+  - 2000 1,165
+  - 2001 1,154
+  - 2002 1,143
+  - 2003 1,138
+  - 2004 1,126
+  - 2005 1,109
+  - 2006 1,082
+  - 2007 1,066
+  - 2008 1,047
+  - 2009 1,015
+
+## § 2
+<!-- {"label":"§ 2","id":"LBG40011901","since":"2011-01-01"} -->
+
+**§2**
+**Höchstbeitragsgrundlage**
+Die tägliche Höchstbeitragsgrundlage gemäß §19 Abs.4 LBPG2002 beträgt für das Kalenderjahr 2011 140,00 Euro.
+
+## § 3
+<!-- {"label":"§ 3","id":"LBG40011902","since":"2011-01-01"} -->
+
+**§3**
+**Geringfügigkeitsgrenze**
+Die Geringfügigkeitsgrenze gemäß §17 Abs.4 Z1 LBPG2002 beträgt für das Kalenderjahr 2011 374,02 Euro.
+
+## § 4
+<!-- {"label":"§ 4","id":"LBG40011903","since":"2011-01-01"} -->
+
+**§4**
+**Inkrafttreten**
+Diese Verordnung tritt mit 1.Jänner 2011 in Kraft.
