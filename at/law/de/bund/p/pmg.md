@@ -414,6 +414,23 @@ Die Schlusszeiten sind in geeigneter Weise kundzumachen.
 (2) Die Geschäftsführung der Post-Control-Kommission obliegt der RTR-GmbH. Im Rahmen ihrer Tätigkeit für die Post-Control-Kommission ist das Personal der RTR-GmbH an die Weisungen des Vorsitzenden oder des in der Geschäftsordnung bezeichneten Mitgliedes gebunden.
 (3) Die Mitglieder der Post-Control-Kommission sind gemäß Art. 20 Abs. 2 Z 5 B-VG bei der Ausübung ihres Amtes von der Bindung an Weisungen der ihnen vorgesetzten Organe freigestellt.
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR40125561","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Aufgaben der Post-Control-Kommission**
+§ 40. Der Post-Control-Kommission sind folgende Aufgaben zugewiesen:
+- 1. Maßnahmen hinsichtlich des Universaldienstbetreibers nach § 12 Abs. 1 und 2,
+- 2. Maßnahmen hinsichtlich von eigenbetriebenen Post-Geschäfsstellen nach § 7 Abs. 6,
+- 3. Festsetzung der Beiträge zur Finanzierung des Ausgleichsfonds nach § 14,
+- 4. Maßnahmen in Bezug auf Allgemeine Geschäftsbedingungen des Universaldienstbetreibers nach § 20 Abs. 3 und 4,
+- 5. Maßnahmen im Bereich der Entgeltregulierung nach § 21 Abs. 4 bis 6;
+- 6. Erteilung, Übertragung, Änderungen oder Widerruf von Konzessionen nach den §§ 27, 28 und 29,
+- 7. Ausübung des Widerrufsrechts nach § 30 Abs. 3 und 4,
+- 8. Maßnahmen in Bezug auf Allgemeine Geschäftsbedingungen nach § 31 Abs. 2,
+- 9. Festsetzung der Kostenersätze nach § 34 Abs. 9 und 10 und § 35 Abs. 1,
+- 10. Maßnahmen nach § 35 Abs. 4 und
+- 11. das Setzen von Aufsichtsmaßnahmen nach § 50.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40112396","since":"2011-01-01"} -->
 
@@ -634,3 +651,12 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (4) Die Verordnung des Bundesministers für Verkehr, Innovation und Technologie, mit der nähere Bestimmungen über Brieffachanlagen erlassen werden (Brieffachanlagenverordnung), BGBl. II Nr. 77/2004 tritt mit dem auf den Tag der Kundmachung dieses Bundesgesetzes folgenden Tag außer Kraft.
 (5) Die Verordnung des Bundesministers für Wissenschaft und Verkehr über ein Kostenrechnungssystem für Postdienstleistungen im Universaldienst (Post-Kostenrechnungsverordnung) BGBl. II Nr. 71/2000, tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 (6) Die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über den Universaldienst für Postdienstleistungen (Post-Universaldienstverordnung) BGBl. II Nr. 100/2002 in der Fassung BGBl. II Nr. 446/2008, tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR40125562","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Inkrafttreten**
+§ 64. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
+(2) § 3 Z 6 und 7, § 6 Abs. 7, § 7, § 43, § 58 und § 59 Abs. 2 bis 5 treten mit dem auf den Tag der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(2a) § 40 Z 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
