@@ -173,6 +173,14 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 **Bekanntgabe von Strafregisterdaten zu wissenschaftlichen Zwecken**
 § 13a. Die Bundespolizeidirektion Wien hat über die Bestimmungen der §§ 9, 9a und 10 hinaus, soweit dies mit den Grundsätzen einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung vereinbar ist, und nach Maßgabe der technischen Erfordernisse der Führung des Strafregisters den inländischen Hochschulen und den Bundesministerien auf Verlangen im Strafregister enthaltene Daten zur Auswertung bei nicht personenbezogenen wissenschaftlichen Arbeiten bekanntzugeben.
 
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR40124614","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Bereinigung des Strafregisters**
+§ 13b. (1) Durch ein inländisches Gericht verhängte Strafen gelten mit 1. Jänner 2005 als nachgesehen, soweit sie bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht vollstreckt sind, die Verurteilung spätestens am 31. Dezember 1989 in Rechtskraft erwachsen ist und die Freiheitsstrafe oder Ersatzfreiheitsstrafe oder die Summe dieser Strafen ein Jahr nicht übersteigt.
+(2) Die Bundespolizeidirektion Wien hat jene Verurteilungen zu erfassen, auf die Abs. 1 zur Anwendung kommt, ihnen den 1. Jänner 2005 als Beginn der Tilgungsfrist zuzuordnen und sie dem Gericht, das in erster Instanz erkannt hat, unter Angabe der Personaldaten des Verurteilten mitzuteilen.
+(3) Das Gericht hat nach Anhörung der Staatsanwaltschaft den Verurteilten nach Möglichkeit von der Strafnachsicht in Kenntnis zu setzen, sofern Abs. 1 anzuwenden ist. Andernfalls hat das Gericht das Strafregisteramt davon zu verständigen, dass die Voraussetzungen nach Abs. 1 nicht vorliegen, und die Berichtigung des Strafregisters zu veranlassen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40124613","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
 
