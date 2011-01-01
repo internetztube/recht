@@ -134,12 +134,12 @@ language_status: "official"
 (2) Alle anderen strafbaren Handlungen sind Vergehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12039026","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40123655","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
-Dritter Abschnitt
-**Strafen, Abschöpfung der Bereicherung, Verfall und vorbeugende Maßnahmen**
+**Dritter Abschnitt**
+**Strafen, Verfall und vorbeugende Maßnahmen**
 **Freiheitsstrafen**
-§18. (1) Freiheitsstrafen werden auf Lebensdauer oder auf bestimmte Zeit verhängt.
+§ 18. (1) Freiheitsstrafen werden auf Lebensdauer oder auf bestimmte Zeit verhängt.
 (2) Die zeitliche Freiheitsstrafe beträgt mindestens einen Tag und höchstens zwanzig Jahre.
 
 ## § 19
@@ -151,51 +151,50 @@ Dritter Abschnitt
 (3) Für den Fall der Uneinbringlichkeit der Geldstrafe ist eine Ersatzfreiheitsstrafe festzusetzen. Ein Tag Ersatzfreiheitsstrafe entspricht dabei zwei Tagessätzen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 762/1996)
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40123664","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+
+**Konfiskation**
+§ 19a. (1) Gegenstände, die der Täter zur Begehung einer vorsätzlichen Straftat verwendet hat, die von ihm dazu bestimmt worden waren, bei der Begehung dieser Straftat verwendet zu werden, oder die durch diese Handlung hervorgebracht worden sind, sind zu konfiszieren, wenn sie zur Zeit der Entscheidung im Eigentum des Täters stehen.
+(2) Von der Konfiskation ist abzusehen, soweit sie zur Bedeutung der Tat oder zu dem den Täter treffenden Vorwurf außer Verhältnis steht.
+
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40033801","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
-
-**Abschöpfung der Bereicherung**
-§20. (1) Wer
-- 1. eine mit Strafe bedrohte Handlung begangen und dadurch Vermögensvorteile erlangt hat oder
-- 2. Vermögensvorteile für die Begehung einer mit Strafe bedrohten Handlung empfangen hat,
-ist zur Zahlung eines Geldbetrages in Höhe der dabei eingetretenen unrechtmäßigen Bereicherung zu verurteilen. Soweit das Ausmaß der Bereicherung nicht oder nur mit unverhältnismäßigem Aufwand ermittelt werden kann, hat das Gericht den abzuschöpfenden Betrag nach seiner Überzeugung festzusetzen.
-(2) Wenn
-- 1. der Täter fortgesetzt oder wiederkehrend Verbrechen (§17) begangen und Vermögensvorteile durch deren Begehung erlangt oder für diese empfangen hat und
-- 2. ihm im zeitlichen Zusammenhang mit den begangenen Verbrechen weitere Vermögensvorteile zugeflossen sind, bei denen die Annahme naheliegt, daß sie aus weiteren Verbrechen dieser Art stammen, und deren rechtmäßige Herkunft nicht glaubhaft gemacht werden kann,
-sind auch diese Vermögensvorteile bei der Festsetzung des abzuschöpfenden Betrages zu berücksichtigen.
-(3) Zur Zahlung eines Geldbetrages, den das Gericht in Höhe der eingetretenen Bereicherung nach seiner Überzeugung festsetzt, ist der Täter zu verurteilen, dem im zeitlichen Zusammenhang mit seiner Mitgliedschaft in einer kriminellen Organisation (§278a) oder einer terroristischen Vereinigung (§278b) Vermögensvorteile zugeflossen sind, bei denen die Annahme naheliegt, daß sie aus strafbaren Handlungen stammen, und deren rechtmäßige Herkunft nicht glaubhaft gemacht werden kann.
-(4) Wer durch die mit Strafe bedrohte Handlung eines anderen oder durch einen für deren Begehung zugewendeten Vermögensvorteil unmittelbar und unrechtmäßig bereichert worden ist, ist zur Zahlung eines Geldbetrages in Höhe dieser Bereicherung zu verurteilen. Ist eine juristische Person oder eine Personengesellschaft bereichert worden, so ist sie zu dieser Zahlung zu verurteilen.
-(5) Ist ein unmittelbar Bereicherter verstorben oder besteht eine unmittelbar bereicherte juristische Person oder Personengesellschaft nicht mehr, so ist die Bereicherung beim Rechtsnachfolger abzuschöpfen, soweit sie beim Rechtsübergang noch vorhanden war.
-(6) Mehrere Bereicherte sind nach ihrem Anteil an der Bereicherung zu verurteilen. Läßt sich dieser Anteil nicht feststellen, so hat ihn das Gericht nach seiner Überzeugung festzusetzen.
-
-## § 20a
-<!-- {"label":"§ 20a","id":"NOR40059217","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
-
-**Unterbleiben der Abschöpfung**
-§ 20a. (1) Die Abschöpfung ist ausgeschlossen, soweit der Bereicherte zivilrechtliche Ansprüche aus der Tat befriedigt oder sich dazu in vollstreckbarer Form vertraglich verpflichtet hat, er dazu verurteilt worden ist oder zugleich verurteilt wird oder die Bereicherung durch andere rechtliche Maßnahmen beseitigt wird.
-(2) Von der Abschöpfung ist abzusehen,
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 136/2004)
-- 2. soweit der abzuschöpfende Betrag oder die Aussicht auf dessen Einbringung außer Verhältnis zum Verfahrensaufwand steht, den die Abschöpfung oder die Einbringung erfordern würde, oder
-- 3. soweit die Zahlung des Geldbetrages das Fortkommen des Bereicherten unverhältnismäßig erschweren oder ihn unbillig hart treffen würde, insbesondere weil die Bereicherung im Zeitpunkt der Anordnung nicht mehr vorhanden ist; aus einer Verurteilung erwachsende andere nachteilige Folgen sind zu berücksichtigen.
-
-## § 20b
-<!-- {"label":"§ 20b","id":"NOR40033802","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 20","id":"NOR40123656","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **Verfall**
-§20b. (1) Vermögenswerte, die der Verfügungsmacht einer kriminellen Organisation (§278a) oder einer terroristischen Vereinigung (§278b) unterliegen oder als Mittel der Terrorismusfinanzierung (§278d) bereitgestellt oder gesammelt wurden, sind für verfallen zu erklären.
-(2) Vermögenswerte, die aus einer mit Strafe bedrohten Handlung stammen, sind für verfallen zu erklären, wenn die Tat, aus der sie herrühren, auch durch die Gesetze des Tatorts mit Strafe bedroht ist, aber nach den §§62 bis 65 nicht den österreichischen Strafgesetzen unterliegt.
+§ 20. (1) Das Gericht hat Vermögenswerte, die für die Begehung einer mit Strafe bedrohten Handlung oder durch sie erlangt wurden, für verfallen zu erklären.
+(2) Der Verfall erstreckt sich auch auf Nutzungen und Ersatzwerte der nach Abs. 1 für verfallen zu erklärenden Vermögenswerte.
+(3) Soweit die dem Verfall nach Abs. 1 oder 2 unterliegenden Vermögenswerte nicht sichergestellt oder beschlagnahmt sind (§§ 110 Abs. 1 Z 3, 115 Abs. 1 Z 3 StPO), hat das Gericht einen Geldbetrag für verfallen zu erklären, der den nach Abs. 1 und Abs. 2 erlangten Vermögenswerten entspricht.
+(4) Soweit der Umfang der für verfallen zu erklärenden Vermögenswerte nicht oder nur mit unverhältnismäßigem Aufwand ermittelt werden kann, hat das Gericht ihn nach seiner Überzeugung festzusetzen.
 
-## § 20c
-<!-- {"label":"§ 20c","id":"NOR40050373","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40123657","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **Unterbleiben des Verfalls**
-§20c. (1) Der Verfall ist ausgeschlossen, soweit
-- 1. an den betroffenen Vermögenswerten Rechtsansprüche von Personen bestehen, die an der strafbaren Handlung oder an der kriminellen Organisation oder terroristischen Vereinigung nicht beteiligt sind, oder
-- 2. sein Zweck durch andere rechtliche Maßnahmen erreicht wird, insbesondere soweit die unrechtmäßige Bereicherung durch ein ausländisches Verfahren abgeschöpft wird und die ausländische Entscheidung in Österreich vollstreckt werden kann.
-(2) Vom Verfall ist abzusehen, wenn er außer Verhältnis zur Bedeutung der Sache oder zum Verfahrensaufwand stünde.
+§ 20a. (1) Der Verfall gegenüber einem Dritten nach § 20 Abs. 2 und 3 ist ausgeschlossen, soweit dieser die Vermögenswerte in Unkenntnis der mit Strafe bedrohten Handlung erworben hat.
+(2) Der Verfall ist überdies ausgeschlossen:
+- 1. gegenüber einem Dritten, soweit dieser die Vermögenswerte in Unkenntnis der mit Strafe bedrohten Handlung entgeltlich erworben hat,
+- 2. soweit der Betroffene zivilrechtliche Ansprüche aus der Tat befriedigt oder für sie Sicherheit geleistet hat, oder
+- 3. soweit seine Wirkung durch andere rechtliche Maßnahmen erreicht wird.
+(3) Vom Verfall ist abzusehen, soweit der für verfallen zu erklärende Vermögenswert oder die Aussicht auf dessen Einbringung außer Verhältnis zum Verfahrensaufwand steht, den der Verfall oder die Einbringung erfordern würde.
+
+## § 20b
+<!-- {"label":"§ 20b","id":"NOR40123658","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+
+**Erweiterter Verfall**
+§ 20b. (1) Vermögenswerte, die der Verfügungsmacht einer kriminellen Organisation (§ 278a) oder einer terroristischen Vereinigung (§ 278b) unterliegen oder als Mittel der Terrorismusfinanzierung (§ 278d) bereitgestellt oder gesammelt wurden, sind für verfallen zu erklären.
+(2) Ist eine rechtswidrige Tat nach den §§ 165, 278, 278c, für deren Begehung oder durch die Vermögenswerte erlangt wurden, oder ein solches Verbrechen begangen worden, sind auch jene Vermögenswerte für verfallen zu erklären, die in einem zeitlichen Zusammenhang mit dieser Tat erlangt wurden, sofern die Annahme naheliegt, dass sie aus einer rechtswidrigen Tat stammen und ihre rechtmäßige Herkunft nicht glaubhaft gemacht werden kann.
+(3) § 20 Abs. 2 bis Abs. 4 StGB gilt entsprechend.
+
+## § 20c
+<!-- {"label":"§ 20c","id":"NOR40123659","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+
+**Unterbleiben des erweiterten Verfalls**
+§ 20c. (1) Der erweiterte Verfall nach § 20b Abs. 1 StGB ist ausgeschlossen, soweit an den betroffenen Vermögenswerten Rechtsansprüche von Personen bestehen, die an der kriminellen Organisation oder terroristischen Vereinigung oder Terrorismusfinanzierung nicht beteiligt sind.
+(2) § 20a StGB gilt entsprechend.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12029563","since":"1975-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40124583","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher**
 §21. (1) Begeht jemand eine Tat, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht ist, und kann er nur deshalb nicht bestraft werden, weil er sie unter dem Einfluß eines die Zurechnungsfähigkeit ausschließenden Zustandes (§11) begangen hat, der auf einer geistigen oder seelischen Abartigkeit von höherem Grad beruht, so hat ihn das Gericht in eine Anstalt für geistig abnorme Rechtsbrecher einzuweisen, wenn nach seiner Person, nach seinem Zustand und nach der Art der Tat zu befürchten ist, daß er sonst unter dem Einfluß seiner geistigen oder seelischen Abartigkeit eine mit Strafe bedrohte Handlung mit schweren Folgen begehen werde.
@@ -284,13 +283,12 @@ sind auch diese Vermögensvorteile bei der Festsetzung des abzuschöpfenden Betr
 (2) Einer früheren inländischen Verurteilung steht eine frühere ausländische auch dann gleich, wenn die Voraussetzungen nach § 73 nicht vorliegen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR12039033","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 31a","id":"NOR40123660","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
-**Nachträgliche Milderung der Strafe, der Abschöpfung der Bereicherung und des Verfalls**
-§31a. (1) Wenn nachträglich Umstände eintreten oder bekannt werden, die zu einer milderen Bemessung der Strafe geführt hätten, hat das Gericht die Strafe angemessen zu mildern.
-(2) Verschlechtern sich nachträglich die persönlichen Verhältnisse oder die wirtschaftliche Leistungsfähigkeit eines zu einer Geldstrafe Verurteilten nicht bloß unerheblich, so hat das Gericht für die noch aushaftende Geldstrafe die Höhe des Tagessatzes innerhalb der Grenzen des §19 Abs.2 neu zu bemessen, es sei denn, daß der Verurteilte die Verschlechterung vorsätzlich, und sei es auch nur durch Unterlassung einer zumutbaren Erwerbstätigkeit, herbeigeführt hat.
-(3) Befriedigt ein zur Abschöpfung der Bereicherung Verurteilter nachträglich zivilrechtliche Ansprüche aus der Tat oder treten sonst Umstände ein, bei deren Vorliegen im Zeitpunkt des Urteils nicht auf Abschöpfung der Bereicherung oder nur auf Zahlung eines geringeren Betrages zu erkennen gewesen wäre, so hat das Gericht die Entscheidung entsprechend zu ändern. Ebenso ist vorzugehen, wenn solche Umstände nachträglich bekannt werden.
-(4) Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils nicht auf Verfall oder nur auf Verfall geringerer Vermögenswerte zu erkennen gewesen wäre, hat das Gericht die Entscheidung entsprechend zu ändern.
+**Nachträgliche Milderung der Strafe und des Verfalls**
+§ 31a. (1) Wenn nachträglich Umstände eintreten oder bekannt werden, die zu einer milderen Bemessung der Strafe geführt hätten, hat das Gericht die Strafe angemessen zu mildern.
+(2) Verschlechtern sich nachträglich die persönlichen Verhältnisse oder die wirtschaftliche Leistungsfähigkeit eines zu einer Geldstrafe Verurteilten nicht bloß unerheblich, so hat das Gericht für die noch aushaftende Geldstrafe die Höhe des Tagessatzes innerhalb der Grenzen des § 19 Abs. 2 neu zu bemessen, es sei denn, daß der Verurteilte die Verschlechterung vorsätzlich, und sei es auch nur durch Unterlassung einer zumutbaren Erwerbstätigkeit, herbeigeführt hat.
+(3) Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils nicht auf Verfall oder nur auf Verfall geringerer Vermögenswerte zu erkennen gewesen wäre, hat das Gericht die Entscheidung entsprechend zu ändern.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12039034","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -409,7 +407,7 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 (3) Bezieht sich das Wissen des Täters auf strafbare Handlungen, für die die österreichischen Strafgesetze nicht gelten, so ist Abs. 1 gleichwohl anzuwenden, soweit die Leistung von Rechtshilfe zulässig wäre.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12039402","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 43","id":"NOR40124584","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Fünfter Abschnitt**
 **Bedingte Strafnachsicht und bedingte Entlassung, Weisungen und Bewährungshilfe**
@@ -418,7 +416,7 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 (2) Wird die Nachsicht nicht widerrufen, so ist die Strafe endgültig nachzusehen. Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt ist, sind in einem solchen Fall ab Rechtskraft des Urteils zu berechnen.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR12039403","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 43a","id":"NOR40124585","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Bedingte Nachsicht eines Teiles der Strafe**
 §43a. (1) Wird auf eine Geldstrafe erkannt und treffen die Voraussetzungen des §43 auf einen Teil der Strafe zu, so hat das Gericht diesen Teil bedingt nachzusehen.
@@ -561,12 +559,12 @@ zu einer Freiheitsstrafe verurteilt oder gegen den wegen einer solchen Handlung 
 § 56. Die in den §§ 53 bis 55 vorgesehenen Verfügungen kann das Gericht nur in der Probezeit, wegen einer während dieser Zeit begangenen strafbaren Handlung jedoch auch innerhalb von sechs Monaten nach Ablauf der Probezeit oder nach Beendigung eines bei deren Ablauf gegen den Rechtsbrecher anhängigen Strafverfahrens treffen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12039044","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 57","id":"NOR40123661","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **Sechster Abschnitt**
 **Verjährung**
 **Verjährung der Strafbarkeit**
-§57. (1) Strafbare Handlungen, die mit lebenslanger Freiheitsstrafe bedroht sind oder die mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe bedroht sind, verjähren nicht. Nach Ablauf einer Frist von zwanzig Jahren tritt jedoch an die Stelle der angedrohten lebenslangen Freiheitsstrafe eine Freiheitsstrafe von zehn bis zu zwanzig Jahren. Für die Frist gelten Abs.2 und §58 entsprechend.
+§ 57. (1) Strafbare Handlungen, die mit lebenslanger Freiheitsstrafe bedroht sind oder die mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe bedroht sind, verjähren nicht. Nach Ablauf einer Frist von zwanzig Jahren tritt jedoch an die Stelle der angedrohten lebenslangen Freiheitsstrafe eine Freiheitsstrafe von zehn bis zu zwanzig Jahren. Für die Frist gelten Abs. 2 und § 58 entsprechend.
 (2) Die Strafbarkeit anderer Taten erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört.
 (3) Die Verjährungsfrist beträgt
 zwanzig Jahre,
@@ -583,7 +581,7 @@ einjähriger Freiheitsstrafe bedroht ist;
 ein Jahr,
 wenn die Handlung mit nicht mehr als sechsmonatiger Freiheitsstrafe
 oder nur mit Geldstrafe bedroht ist.
-(4) Mit dem Eintritt der Verjährung werden auch die Abschöpfung der Bereicherung, der Verfall und vorbeugende Maßnahmen unzulässig.
+(4) Mit dem Eintritt der Verjährung werden auch der Verfall und vorbeugende Maßnahmen unzulässig.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40114231","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
@@ -599,11 +597,11 @@ oder nur mit Geldstrafe bedroht ist.
 (4) Wird die Tat nur auf Verlangen oder mit Ermächtigung eines dazu Berechtigten verfolgt, so wird der Lauf der Verjährung nicht dadurch gehemmt, daß die Verfolgung nicht verlangt oder beantragt oder die Ermächtigung nicht erteilt wird.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12039045","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 59","id":"NOR40123662","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **Verjährung der Vollstreckbarkeit**
-§59. (1) Die Vollstreckbarkeit einer lebenslangen Freiheitsstrafe, einer Freiheitsstrafe von mehr als zehn Jahren und einer Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder für gefährliche Rückfallstäter verjährt nicht.
-(2) Die Vollstreckbarkeit anderer Strafen, einer Abschöpfung der Bereicherung, eines Verfalls und vorbeugender Maßnahmen erlischt durch Verjährung. Die Frist für die Verjährung beginnt mit der Rechtskraft der Entscheidung, in der auf die Strafe, die Abschöpfung der Bereicherung, den Verfall oder die vorbeugende Maßnahme erkannt worden ist.
+§ 59. (1) Die Vollstreckbarkeit einer lebenslangen Freiheitsstrafe, einer Freiheitsstrafe von mehr als zehn Jahren und einer Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder für gefährliche Rückfallstäter verjährt nicht.
+(2) Die Vollstreckbarkeit anderer Strafen, einer Abschöpfung der Bereicherung, eines Verfalls und vorbeugender Maßnahmen erlischt durch Verjährung. Die Frist für die Verjährung beginnt mit der Rechtskraft der Entscheidung, in der auf die Strafe, den Verfall oder die vorbeugende Maßnahme erkannt worden ist.
 (3) Die Frist beträgt
 fünfzehn Jahre,
 wenn auf Freiheitsstrafe von mehr als einem Jahr, aber nicht mehr
@@ -612,7 +610,7 @@ zehn Jahre,
 wenn auf Freiheitsstrafe von mehr als drei Monaten, aber nicht mehr als einem Jahr oder auf eine Geldstrafe unter Festsetzung einer Ersatzfreiheitsstrafe von mehr als drei Monaten erkannt worden ist;
 fünf Jahre
 in allen übrigen Fällen.
-(4) Ist gleichzeitig auf mehrere Strafen oder vorbeugende Maßnahmen erkannt worden, so richtet sich die Verjährung der Vollstreckbarkeit aller dieser Strafen oder Maßnahmen nach der Strafe oder Maßnahme, für die die längste Verjährungsfrist vorgesehen ist. Sind eine Freiheitsstrafe und eine Geldstrafe gleichzeitig verhängt worden, so ist zur Berechnung der Verjährungsfrist die Ersatzfreiheitsstrafe zur Freiheitsstrafe hinzuzurechnen. Ist gegen denselben Täter sowohl auf eine Strafe als auch auf Abschöpfung der Bereicherung erkannt worden, so richtet sich die Verjährung der Vollstreckbarkeit der Abschöpfung der Bereicherung nach jener der Strafe.
+(4) Ist gleichzeitig auf mehrere Strafen oder vorbeugende Maßnahmen erkannt worden, so richtet sich die Verjährung der Vollstreckbarkeit aller dieser Strafen oder Maßnahmen nach der Strafe oder Maßnahme, für die die längste Verjährungsfrist vorgesehen ist. Sind eine Freiheitsstrafe und eine Geldstrafe gleichzeitig verhängt worden, so ist zur Berechnung der Verjährungsfrist die Ersatzfreiheitsstrafe zur Freiheitsstrafe hinzuzurechnen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12029603","since":"1975-01-01"} -->
@@ -647,35 +645,35 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40110119","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 64","id":"NOR40123663","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
-§64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
-- 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§124), Hochverrat (§242), Vorbereitung eines Hochverrats (§244), staatsfeindliche Verbindungen (§246), Angriffe auf oberste Staatsorgane (§§249 bis 251), Landesverrat (§§252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§259 und 260);
+§ 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
+- 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§ 124), Hochverrat (§ 242), Vorbereitung eines Hochverrats (§ 244), staatsfeindliche Verbindungen (§ 246), Angriffe auf oberste Staatsorgane (§§ 249 bis 251), Landesverrat (§§ 252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§ 259 und 260);
 - 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Abs. 1 Z 4) oder österreichischen Amtsträger (§ 74 Abs. 1 Z 4a) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter oder österreichischer Amtsträger begeht.
-- 3. falsche Beweisaussage (§288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
-- 4. erpresserische Entführung (§102), Überlieferung an eine ausländische Macht (§103), Sklavenhandel (§104), Menschenhandel (§104a), grenzüberschreitender Prostitutionshandel (§217), Geldfälschung (§232), die nach §232 strafbare Fälschung besonders geschützter Wertpapiere (§237), kriminelle Organisation (§278a) und die nach den §§28a, 31a sowie 32 Abs.3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
-- 4a. schwerer sexueller Mißbrauch von Unmündigen (§206), sexueller Missbrauch von Unmündigen (§207), pornographische Darstellungen Minderjähriger nach §207a Abs.1 und 2, sexueller Missbrauch von Jugendlichen nach §207b Abs.2 und 3 und Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§215a), wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
-- 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr.258/1970, die Atomwaffenstaat ist, begangen worden ist;
-- 5. Luftpiraterie (§185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§186), wenn
+- 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
+- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), grenzüberschreitender Prostitutionshandel (§ 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 4a. schwerer sexueller Mißbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen nach § 207b Abs. 2 und 3 und Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
+- 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
+- 5. Luftpiraterie (§ 185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186), wenn
   - a) die strafbare Handlung gegen ein österreichisches Luftfahrzeug gerichtet ist,
   - b) das Luftfahrzeug in Österreich landet und der Täter sich noch an Bord befindet,
   - c) das Luftfahrzeug ohne Besatzung an jemanden vermietet ist, der seinen Geschäftssitz oder in Ermangelung eines solchen Sitzes seinen ständigen Aufenthalt in Österreich hat, oder
   - d) sich der Täter in Österreich aufhält und nicht ausgeliefert werden kann;
 - 6. sonstige strafbare Handlungen, zu deren Verfolgung Österreich, auch wenn sie im Ausland begangen worden sind, unabhängig von den Strafgesetzen des Tatorts verpflichtet ist;
 - 7. strafbare Handlungen, die ein Österreicher gegen einen Österreicher begeht, wenn beide ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben;
-- 8. Beteiligung (§12) an einer strafbaren Handlung, die der unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§164) und Geldwäscherei (§165) in bezug auf eine im Inland begangene Tat;
-- 9. terroristische Vereinigung (§278b) und terroristische Straftaten (§278c) sowie damit im Zusammenhang begangene strafbare Handlungen nach den §§128 bis 131, 144 und 145 sowie 223 und 224, wenn
+- 8. Beteiligung (§ 12) an einer strafbaren Handlung, die der unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäscherei (§ 165) in bezug auf eine im Inland begangene Tat;
+- 9. terroristische Vereinigung (§ 278b) und terroristische Straftaten (§ 278c) sowie damit im Zusammenhang begangene strafbare Handlungen nach den §§ 128 bis 131, 144 und 145 sowie 223 und 224, ferner Ausbildung für terroristische Zwecke (§ 278e) wenn
   - a) der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt,
   - b) der Täter seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat,
   - c) die Tat zugunsten einer juristischen Person mit Sitz in Österreich begangen wurde,
   - d) die Tat gegen den Nationalrat, den Bundesrat, die Bundesversammlung, die Bundesregierung, einen Landtag, eine Landesregierung, den Verfassungsgerichtshof, den Verwaltungsgerichtshof, den Obersten Gerichtshof, sonst ein Gericht oder eine Behörde oder gegen die Bevölkerung der Republik Österreich begangen wurde,
   - e) die Tat gegen ein Organ der Europäischen Union oder eine gemäß den Verträgen zur Gründung der Europäischen Gemeinschaften oder dem Vertrag über die Europäische Union geschaffene Einrichtung mit Sitz in der Republik Österreich begangen wurde oder
   - f) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
-- 10. Terrorismusfinanzierung (§278d), wenn
+- 10. Terrorismusfinanzierung (§ 278d), wenn
   - a) der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt oder
   - b) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann.
-(2) Können die im Abs.1 genannten Strafgesetze bloß deshalb nicht angewendet werden, weil sich die Tat als eine mit strengerer Strafe bedrohte Handlung darstellt, so ist die im Ausland begangene Tat gleichwohl unabhängig von den Strafgesetzen des Tatorts nach den österreichischen Strafgesetzen zu bestrafen.
+(2) Können die im Abs. 1 genannten Strafgesetze bloß deshalb nicht angewendet werden, weil sich die Tat als eine mit strengerer Strafe bedrohte Handlung darstellt, so ist die im Ausland begangene Tat gleichwohl unabhängig von den Strafgesetzen des Tatorts nach den österreichischen Strafgesetzen zu bestrafen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12029608","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -877,7 +875,7 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 (2) Zieht die Tat eine schwere Dauerfolge (§ 85) nach sich, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat die Tat den Tod des Geschädigten zur Folge, mit Freiheitsstrafe von fünf bis zu zehn Jahren zu bestrafen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40114219","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 88","id":"NOR40124586","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Fahrlässige Körperverletzung**
 § 88. (1) Wer fahrlässig einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
@@ -2047,7 +2045,7 @@ auf eine Weise Unfug treibt, die geeignet ist, berechtigtes Ärgernis zu erregen
 (3) § 195 Abs. 5 gilt entsprechend.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR12029747","since":"1975-01-01"} -->
+<!-- {"label":"§ 198","id":"NOR40124587","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verletzung der Unterhaltspflicht**
 §198. (1) Wer seine im Familienrecht begründete Unterhaltspflicht gröblich verletzt und dadurch bewirkt, daß der Unterhalt oder die Erziehung des Unterhaltsberechtigten gefährdet wird oder ohne Hilfe von anderer Seite gefährdet wäre, ist mit Freiheitsstrafe bis zu sechs Monaten zu bestrafen. Seine Unterhaltspflicht verletzt insbesondere auch, wer es unterläßt, einem Erwerb nachzugehen, der ihm die Erfüllung dieser Pflicht ermöglichen würde.
@@ -2806,6 +2804,13 @@ wenn die Tat geeignet ist, eine schwere oder längere Zeit anhaltende Störung d
 - 8. einer strafbaren Handlung, die den Tod oder eine schwere Körperverletzung einer Zivilperson oder einer anderen Person, die in einem bewaffneten Konflikt nicht aktiv an den Feindseligkeiten teilnimmt, herbeiführen soll, wenn diese Handlung auf Grund ihres Wesens oder der Umstände darauf abzielt, eine Bevölkerungsgruppe einzuschüchtern oder eine Regierung oder eine internationale Organisation zu einem Tun oder Unterlassen zu nötigen,
 verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die finanzierte Tat androht.
 (2) Der Täter ist nach Abs. 1 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
+
+## § 278e
+<!-- {"label":"§ 278e","id":"NOR40123665","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+
+**Ausbildung für terroristische Zwecke**
+§ 278e. (1) Wer eine andere Person in der Herstellung oder im Gebrauch von Sprengstoff, Schuss- oder sonstigen Waffen oder schädlichen oder gefährlichen Stoffen oder in einer anderen ebenso schädlichen oder gefährlichen spezifisch zur Begehung einer terroristischen Straftat nach § 278c Abs. 1 Z 1 bis 9 oder 10 geeigneten Methode oder einem solchen Verfahren zum Zweck der Begehung einer solchen terroristischen Straftat unterweist, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen, wenn er weiß, dass die vermittelten Fähigkeiten für diesen Zweck eingesetzt werden sollen.
+(2) Wer sich in der Herstellung oder im Gebrauch von Sprengstoff, Schuss- oder sonstigen Waffen oder schädlichen oder gefährlichen Stoffen oder in einer anderen ebenso schädlichen oder gefährlichen spezifisch zur Begehung einer terroristischen Straftat nach § 278c Abs. 1 Z 1 bis 9 oder 10 geeigneten Methode oder einem solchen Verfahren unterweisen lässt, um eine solche terroristische Straftat unter Einsatz der erworbenen Fähigkeiten zu begehen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die beabsichtigte Tat androht.
 
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12029828","since":"1975-01-01"} -->
