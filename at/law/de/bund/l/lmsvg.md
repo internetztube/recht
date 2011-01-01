@@ -451,17 +451,17 @@ Anm. 1: Art. 1 Z 20 der Novelle BGBl. I Nr. 256/2021 lautet: „In § 29 Abs. 1 
 <!-- {"label":"§ 38","id":"NOR40122350","since":"2011-01-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **Pflichten der Unternehmer**
-§38. (1) Unternehmer sind verpflichtet,
-- 1. Kontrollvorgänge gemäß den §§35, 53, 54 und 55 zu dulden.
+§ 38. (1) Unternehmer sind verpflichtet,
+- 1. Kontrollvorgänge gemäß den §§ 35, 53, 54 und 55 zu dulden.
 - 2. die Aufsichtsorgane in Ausübung der Aufgaben im Rahmen dieses Hauptstückes bestmöglich zu unterstützen und ihnen Personen, die mit dem Unternehmen vertraut sind, beizustellen,
 - 3. die Einsichtnahme der für die Kontrolle und Zwecke der Rückverfolgbarkeit maßgeblichen Unterlagen, insbesondere Geschäftsaufzeichnungen, Lieferscheine und Rechnungen, auf Schrift- und Datenträger zu ermöglichen oder, falls dies nicht möglich ist, diese Unterlagen binnen angemessener Frist nachzureichen, und auf Verlangen Abschriften oder Ausdrucke darüber unentgeltlich anzufertigen,
 - 4. auf Verlangen den Aufsichtsorganen die erforderlichen Auskünfte, insbesondere über Herstellung, Bearbeitung, Herkunft und Abnehmer von Waren sowie über alle Betriebe des Unternehmens einschließlich Transportmittel, zu erteilen und die Umsatzsteueridentifikationsnummer (UID – Nummer), sofern eine solche zugeteilt wurde, bekannt zu geben; falls dies nicht möglich ist, sind die Informationen binnen einer vom Aufsichtsorgan zu setzenden Frist nachzureichen,
 - 5. entsprechend ihrer Verantwortung
-  - a) gemäß Art.19 der Verordnung (EG) Nr.178/2002 in Bezug auf Lebensmittel und
-  - b) im Sinne des §7 Abs.3 PSG2004 in Bezug auf Gebrauchsgegenstände und kosmetische Mittel
+  - a) gemäß Art. 19 der Verordnung (EG) Nr. 178/2002 in Bezug auf Lebensmittel und
+  - b) im Sinne des § 7 Abs. 3 PSG 2004 in Bezug auf Gebrauchsgegenstände und kosmetische Mittel
 vorzugehen und
-- 6. im Rahmen der Eigenkontrollen betreffend das Vorliegen von Zoonosen und Zoonosenerregern gemäß Art.4 ff. der Richtlinie 2003/99/EG vom 17.November 2003 zur Überwachung von Zoonosen und Zoonosenerregern und zur Änderung der Entscheidung 90/424/EWG des Rates sowie zur Aufhebung der Richtlinie 92/117/EWG des Rates (ABl. Nr.L325 vom 12.Dezember 2003) die Ergebnisse zu verwahren und die Isolate dem gemäß §75 zuständigen Referenzlabor zu übermitteln.
-(2) Unternehmer haben dafür zu sorgen, dass Pflichten im Sinne von Abs.1 auch während ihrer Abwesenheit erfüllt werden. Den Anordnungen der Aufsichtsorgane ist unverzüglich Folge zu leisten.
+- 6. im Rahmen der Eigenkontrollen betreffend das Vorliegen von Zoonosen und Zoonosenerregern gemäß Art. 4 ff. der Richtlinie 2003/99/EG vom 17. November 2003 zur Überwachung von Zoonosen und Zoonosenerregern und zur Änderung der Entscheidung 90/424/EWG des Rates sowie zur Aufhebung der Richtlinie 92/117/EWG des Rates (ABl. Nr. L 325 vom 12. Dezember 2003) die Ergebnisse zu verwahren und unverzüglich, längstens jedoch binnen zwei Tagen, die Isolate dem gemäß § 75 zuständigen Referenzlabor zu übermitteln oder deren unverzügliche Übermittlung durch das untersuchende Labor zu veranlassen.
+(2) Unternehmer haben dafür zu sorgen, dass Pflichten im Sinne von Abs. 1 auch während ihrer Abwesenheit erfüllt werden. Den Anordnungen der Aufsichtsorgane ist unverzüglich Folge zu leisten.
 (3) Unternehmer haben im Rahmen von amtlichen Kontrollen auf Verlangen maßgebliche Informationen über die Zusammensetzung und Herstellung der untersuchten Ware der Agentur oder den Untersuchungsanstalten der Länder bekannt zu geben, wenn dies in einem konkreten Anlassfall zum Schutz der Gesundheit oder zur Gewährleistung von sicheren Waren oder zum Schutz vor Täuschung für die Beurteilung einer Probe notwendig ist.
 (4) Der Bundesminister für Gesundheit kann mit Verordnung nähere Vorschriften über die von Unternehmen zu treffenden Maßnahmen gemäß Abs. 1 Z 5 lit. a erlassen.
 
@@ -1055,42 +1055,43 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 **2. Abschnitt**
 **Verwaltungsstrafbestimmungen**
 **Tatbestände**
-§90. (1) Wer
+§ 90. (1) Wer
 - 1. Lebensmittel, die für den menschlichen Verzehr ungeeignet oder mit irreführenden oder krankheitsbezogenen Angaben versehen sind, oder in irreführender oder krankheitsbezogener Aufmachung,
 - 2. Lebensmittel, die wertgemindert oder verfälscht sind, wenn dieser Umstand nicht deutlich und allgemein verständlich kenntlich gemacht ist,
 - 3. Gebrauchsgegenstände, die für den bestimmungsgemäßen Gebrauch ungeeignet oder mit irreführenden oder krankheitsbezogenen Angaben versehen sind, oder in irreführender oder krankheitsbezogener Aufmachung,
 - 4. kosmetische Mittel, deren bestimmungsgemäße Verwendbarkeit nicht gewährleistet ist oder die mit irreführenden Angaben oder verbotenen krankheitsbezogenen Angaben versehen sind, oder in irreführender oder verbotener krankheitsbezogener Aufmachung,
 - 5. Gebrauchsgegenstände, die bei bestimmungsgemäßem Gebrauch geeignet sind, Lebensmittel derart zu beeinflussen, dass diese für den menschlichen Verzehr ungeeignet oder wertgemindert sind,
 - 6. Gebrauchsgegenstände, die bei bestimmungsgemäßem Gebrauch geeignet sind, kosmetische Mittel derart zu beeinflussen, dass deren bestimmungsgemäße Verwendbarkeit nicht gewährleistet ist oder sie wertgemindert sind,
-in Verkehr bringt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20000 Euro, im Wiederholungsfall bis zu 40000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+in Verkehr bringt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (2) Wer
 - 1. Lebensmittel mit irreführenden oder krankheitsbezogenen Angaben oder in irreführender oder krankheitsbezogener Aufmachung,
 - 2. Gebrauchsgegenstände mit irreführenden oder krankheitsbezogenen Angaben oder in irreführender oder krankheitsbezogener Aufmachung,
 - 3. kosmetische Mittel mit irreführenden Angaben oder verbotenen krankheitsbezogenen Angaben oder in irreführender oder verbotener krankheitsbezogener Aufmachung,
-bewirbt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20000 Euro, im Wiederholungsfall bis zu 40000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+bewirbt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (3) Wer
-- 1. den in der Anlage genannten unmittelbar anwendbaren Rechtsakten der Europäischen Gemeinschaft oder den näheren Vorschriften zur Durchführung dieser Rechtsakte gemäß §4 Abs.3 oder §15 zuwiderhandelt,
-- 2. den Bestimmungen einer auf Grund der §§6, 7 Abs.1, 9 Abs.2, 10 Abs.7 oder 8, 11, 12, 13, 14, 19, 20, 34, 47 Abs.2 oder 57 Abs.1 erlassenen Verordnung zuwiderhandelt,
-- 3. den Bestimmungen der in den §§96 und 97 angeführten Rechtsvorschriften zuwiderhandelt,
-- 4. den Bestimmungen des in §24 Abs.1 Z1 angeführten unmittelbar anwendbaren Rechtsaktes der Europäischen Gemeinschaft zuwiderhandelt.
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20000 Euro, im Wiederholungsfall bis zu 40000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+- 1. den in der Anlage genannten unmittelbar anwendbaren Rechtsakten der Europäischen Gemeinschaft oder den näheren Vorschriften zur Durchführung dieser Rechtsakte gemäß § 4 Abs. 3 oder § 15 zuwiderhandelt,
+- 2. den Bestimmungen einer auf Grund der §§ 6, 7 Abs. 1, 9 Abs. 2, 10 Abs. 7 oder 8, 11, 12, 13, 14, 19, 20, 34, 47 Abs. 2 oder 57 Abs. 1 erlassenen Verordnung zuwiderhandelt,
+- 3. den Bestimmungen der in den §§ 96 und 97 angeführten Rechtsvorschriften zuwiderhandelt,
+- 4. den Bestimmungen des in § 24 Abs. 1 Z 1 angeführten unmittelbar anwendbaren Rechtsaktes der Europäischen Gemeinschaft zuwiderhandelt.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (4) Wer
-- 1. den Bestimmungen der §§9 Abs.1, 10 Abs.1 oder 17 Abs.1 zuwiderhandelt,
-- 2. den Verpflichtungen der §§21, 22, 36 Abs.7, 38, 47 Abs.1 oder 52 zuwiderhandelt,
-- 3. einer Anordnung gemäß den §§39, 58 Abs.1 oder 59 Abs.1 oder 4 zuwiderhandelt,
-- 4. als Vereinigung der Verpflichtung des §45 Abs.2, als Unternehmer der Verpflichtung des §45 Abs.3 oder als Kontrollstelle den Verpflichtungen des §45 Abs.1, 5, 8, 9 und 10 zuwiderhandelt,
-- 5. gegen eine auf Grund von §50 erlassene nähere Vorschrift verstößt,
-- 6. Anordnungen von Maßnahmen gemäß §49 Abs.3 oder 6 nicht Folge leistet,
-- 7. ohne Bewilligung gemäß §73 entgeltlich Untersuchungen durchführt und Gutachten im Sinne dieses Bundesgesetzes erstattet, den Bestimmungen des §73Abs.3, 4 oder 6 zuwiderhandelt oder die Durchführung der Bestimmung des § 73 Abs. 5 verweigert,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20000 Euro, im Wiederholungsfall bis zu 40000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
-(5) Wer der Bestimmung des §8 Abs.1 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 10000 Euro, im Wiederholungsfall bis zu 20000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+- 1. den Bestimmungen der §§ 9 Abs. 1, 10 Abs. 1 oder 17 Abs. 1 zuwiderhandelt,
+- 2. den Verpflichtungen der §§ 21, 22, 36 Abs. 7, 38, 47 Abs. 1 oder 52 zuwiderhandelt,
+- 3. einer Anordnung gemäß den §§ 39, 58 Abs. 1 oder 59 Abs. 1 oder 4 zuwiderhandelt,
+- 4. als Vereinigung der Verpflichtung des § 45 Abs. 2, als Unternehmer der Verpflichtung des § 45 Abs. 3 oder als Kontrollstelle den Verpflichtungen des § 45 Abs. 1, 5, 8, 9 und 10 zuwiderhandelt,
+- 5. gegen eine auf Grund von § 50 erlassene nähere Vorschrift verstößt,
+- 6. Anordnungen von Maßnahmen gemäß § 49 Abs. 3 oder 6 nicht Folge leistet,
+- 7. ohne Bewilligung gemäß § 73 entgeltlich Untersuchungen durchführt und Gutachten im Sinne dieses Bundesgesetzes erstattet, den Bestimmungen des § 73 Abs. 3, 4 oder 6 zuwiderhandelt oder die Durchführung der Bestimmung des § 73 Abs. 5 verweigert,
+- 8. der Verpflichtung des § 74 zuwiderhandelt,
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall bis zu 40 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
+(5) Wer der Bestimmung des § 8 Abs. 1 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 10 000 Euro, im Wiederholungsfall bis zu 20 000 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (6) Wer
 - 1. sich als beauftragter amtlicher Tierarzt oder amtlicher Fachassistent vorsätzlich oder grob fahrlässig nicht an Weisungen über die Durchführungen der Untersuchungen und Kontrollen hält,
 - 2. als beauftragter amtlicher Tierarzt oder amtlicher Fachassistent Fleisch nicht nach den Bestimmungen des 2. Hauptstückes, 4. Abschnitt, untersucht,
 - 3. als beauftragter amtlicher Tierarzt oder amtlicher Fachassistent vorsätzlich oder grob fahrlässig Fleisch, das nicht genusstauglich ist, als genusstauglich erklärt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 40000Euro zu bestrafen.
-(7) Die Verfolgung einer Person wegen einer der in den Abs.1, 2, 3 oder 4 angeführten Verwaltungsübertretungen ist unzulässig, wenn gegen sie binnen Jahresfrist von der Behörde keine Verfolgungshandlung vorgenommen wurde.
-(8) Im Verwaltungsstrafverfahren sind die Bestimmungen der §§83 und 85 sinngemäß anzuwenden.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 40 000 Euro zu bestrafen.
+(7) Die Verfolgung einer Person wegen einer der in den Abs. 1, 2, 3 oder 4 angeführten Verwaltungsübertretungen ist unzulässig, wenn gegen sie binnen Jahresfrist von der Behörde keine Verfolgungshandlung vorgenommen wurde.
+(8) Im Verwaltungsstrafverfahren sind die Bestimmungen der §§ 83 und 85 sinngemäß anzuwenden.
 (9) Für Bestrafungen wegen Verletzung von Melde-, Mitwirkungs-, und Auskunftspflichten ist in erster Instanz jene Bezirksverwaltungsbehörde zuständig, in deren Sprengel der Melde-, Mitwirkungs- oder Auskunftspflichtige seinen Hauptwohnsitz hat, bei Fehlen eines Hauptwohnsitzes seinen sonstigen Wohnsitz. Trifft die Mitwirkungs- oder Auskunftspflicht juristische Personen, Personengesellschaften des Handelsrechts oder eingetragene Erwerbsgesellschaften oder Unternehmungen, so ist für die örtliche Zuständigkeit deren Sitz maßgebend; bei Fehlen eines Sitzes der Ort, in dem hauptsächlich die Tätigkeit ausgeübt wird.
 
 ## § 91
