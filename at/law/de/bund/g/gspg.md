@@ -732,8 +732,25 @@ Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs. 1, kann dem Be
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40124351","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§57. (1) Die Bediensteten der Österreichischen Glücksspielmonopolverwaltung werden mit Wirksamkeit vom 1.April 1991 Bedienstete der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland.
-(2) Die bei der Österreichischen Glücksspielmonopolverwaltung für die Bediensteten eingerichteten Personalvertretungsorgane bleiben bis zum Ablauf ihrer Funktionsdauer als Personalvertretungsorgane der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland bestehen.
+**GLÜCKSSPIELABGABEN**
+**Glücksspielabgaben**
+§ 57. (1) Ausspielungen, an denen die Teilnahme vom Inland aus erfolgt, unterliegen – vorbehaltlich der folgenden Absätze – einer Glücksspielabgabe von 16 vH vom Einsatz. Bei turnierförmiger Ausspielung treten außerhalb des Anwendungsbereiches von § 17 Abs. 2 an Stelle der Einsätze die in Aussicht gestellten vermögenswerten Leistungen (Gewinne in Geld, Waren oder geldwerten Leistungen) des Turniers.
+(2) Für Ausspielungen gemäß § 12a (elektronische Lotterien), an denen die Teilnahme vom Inland aus erfolgt und die nicht über Video-Lotterie-Terminals im Sinne des § 12a Abs. 2 durchgeführt werden, beträgt die Glücksspielabgabe 40 vH der Jahresbruttospieleinnahmen. Besteht eine Abgabenpflicht nach § 17 Abs. 3, sind Ausspielungen gemäß § 12a von der Glücksspielabgabe befreit.
+(3) Für Ausspielungen mit Glücksspielautomaten und für elektronische Lotterien über Video-Lotterie-Terminals beträgt die Glücksspielabgabe – vorbehaltlich Abs. 4 – 30 vH der um die gesetzliche Umsatzsteuer verminderten Jahresbruttospieleinnahmen.
+(4) Für Ausspielungen mit Glücksspielautomaten und für elektronische Lotterien über Video-Lotterie-Terminals beträgt die Glücksspielabgabe 10 vH der um die gesetzliche Umsatzsteuer verminderten Jahresbruttospieleinnahmen (Bundesautomaten- und VLT-Abgabe), wenn sie
+- – im Falle von Glücksspielautomaten auf Basis einer landesrechtlichen Bewilligung nach § 5 oder
+- – im Falle von Video-Lotterie-Terminals auf Basis einer Konzession des Bundesministers für Finanzen nach § 14 durchgeführt werden.
+Die Regelung von Zuschlägen der Länder (Gemeinden) zur Bundesautomaten- und VLT-Abgabe bleibt den jeweiligen Finanzausgleichsgesetzen vorbehalten.
+(5) Jahresbruttospieleinnahmen sind die Einsätze abzüglich der ausgezahlten Gewinne eines Kalenderjahres.
+(6) Von der Glücksspielabgabe befreit sind
+- 1. Ausspielungen in vom Bundesminister für Finanzen konzessionierten Spielbanken im Sinne des § 21,
+- 2. Ausspielungen mit Glücksspielautomaten auf Basis einer landesrechtlichen Bewilligung unter Einhaltung der Vorgabe des § 4 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 73/2010,
+- 3. die Ausnahmen aus dem Glücksspielmonopol des § 4 Abs. 3 bis 6.
+(7) Abweichend von Abs. 4 gilt für die Glückspielabgabe für elektronische Lotterien über Video-Lotterie-Terminals in den Ländern Kärnten, Niederösterreich, Steiermark und Wien auf Basis einer Konzession des Bundesministers für Finanzen nach § 14 bis zum Ablauf des 31. Dezember 2014 bzw. 31. Dezember 2015 (§ 60 Abs. 25 Z 2) Folgendes:
+- 1. Wenn das Land keine Bewilligungen gemäß § 5 vergeben hat, beträgt der Steuersatz 25 vH.
+- 2. Wenn das Land die höchstzulässige Anzahl von Bewilligungen gemäß § 5 vergeben hat, beträgt der Steuersatz 10 vH.
+- 3. Wenn das Land nur einen Teil der gemäß § 5 möglichen Bewilligungen vergeben hat, wird der Hundertsatz für den Steuersatz entsprechend dem Anteil der vergebenen möglichen Bewilligungen zwischen 10 und 25 eingeschliffen und halbjährlich nach folgender Formel berechnet: 25 – (15 x vergebene Bewilligungen / Höchstzahl der Bewilligungen).
+Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Konzessionär für das jeweilige Halbjahr bis 1. Februar und 1. August verbindlich mitzuteilen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40119850","since":"2011-01-01","amended_by":"BGBl. I Nr. 54/2010"} -->
@@ -742,6 +759,25 @@ Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs. 1, kann dem Be
 § 58. (1) Verlosungen von Vermögensgegenständen gegen Entgelt, die keine Ausspielungen sind und sich an die Öffentlichkeit wenden, und Lotterien ohne Erwerbszweck nach §§ 32 bis 35 unterliegen einer Glücksspielabgabe von 12 vH aller erzielbaren Einsätze.
 (2) Die Glücksspielabgabe nach Abs. 1 ermäßigt sich für Lotterien ohne Erwerbszweck nach §§ 32 bis 35 auf 5 vH, wenn das gesamte Reinerträgnis der Veranstaltung ausschließlich für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet wird. Die widmungsgemäße Verwendung des Reinerträgnisses ist dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel über dessen Aufforderung nachzuweisen.
 (3) Glücksspiele im Rahmen von Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung (Einsatz) unterliegen einer Glücksspielabgabe von 5 vH der in Aussicht gestellten vermögenswerten Leistung (Gewinn).
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40124352","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Entstehung und Entrichtung der Abgabenschuld**
+§ 59. (1) Die Abgabenschuld entsteht in den Fällen der §§ 57 und 58:
+- 1. in Fällen des § 58 im Zeitpunkt des Zustandekommens des Spielvertrages;
+- 2. bei allen anderen Ausspielungen mit der Vornahme der Handlung, die den Abgabentatbestand verwirklicht. Bei Sofortlotterien entsteht die Abgabenschuld in dem Zeitpunkt, in dem im Verhältnis zwischen Konzessionär und Vertriebsstelle die Abrechenbarkeit der geleisteten Spieleinsätze eingetreten ist. Bei elektronischen Lotterien entsteht die Abgabenschuld mit Erhalt der Einsätze und Auszahlung der Gewinne.
+(2) Schuldner der Abgaben nach §§ 57 und 58 sind
+- 1. bei einer Abgabenpflicht gemäß § 57:
+  - - der Konzessionär (§ 17 Abs. 6) oder der Bewilligungsinhaber (§ 5);
+  - - bei Fehlen eines Berechtigungsverhältnisses der Vertragspartner des Spielteilnehmers, der Veranstalter der Ausspielung sowie der Vermittler (Abs. 5) sowie im Falle von Ausspielungen mit Glücksspielautomaten der wirtschaftliche Eigentümer der Automaten zur ungeteilten Hand.
+- 2. bei einer Abgabenpflicht gemäß § 58 der Vertragspartner des Spielteilnehmers sowie die Veranstalter, die die in § 58 genannten Ausspielungen anbieten oder organisieren.
+(3) Die Schuldner der Abgaben nach §§ 1, 57 und 58 haben diese jeweils für ein Kalendermonat selbst zu berechnen und bis zum 20. des dem Entstehen der Abgabenschuld folgenden Kalendermonats (Fälligkeitstag) an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Bis zu diesem Zeitpunkt haben sie eine Abrechnung über die abzuführenden Beträge in elektronischem Weg vorzulegen. Der Bundesminister für Finanzen kann dabei im Verordnungsweg nähere Details der elektronischen Übermittlung regeln. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Einsätze und Gewinne der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Anzeige. § 29 Abs. 3 über die Überwachung der Abgaben gilt sinngemäß. Trifft die Verpflichtung zur Entrichtung zwei oder mehr Personen, so sind sie zur ungeteilten Hand verpflichtet.
+(4) Es haften für die korrekte Entrichtung der Abgaben zur ungeteilten Hand
+- a) derjenige, der die Durchführung der Ausspielung in seinem Verfügungsbereich erlaubt;
+- b) bei Ausspielungen mit Glücksspielautomaten derjenige, der die Aufstellung eines Glücksspielautomaten in seinem Verfügungsbereich erlaubt sowie andere am Glücksspielautomaten umsatz- oder erfolgsbeteiligte Unternehmer sowie ein etwaiger gesonderter Veranstalter der Ausspielung und der Vermittler (Abs. 5).
+(5) Als Vermittlung gelten jedenfalls die Annahme und die Weiterleitung von Spieleinsätzen oder –gewinnen sowie die Mitwirkung am Zustandekommen des Glücksspielvertrages auf andere Art und Weise.
+(6) Für die Bewertung von Waren und geldwerten Leistungen in den Fällen der §§ 57 und 58 gelten die Vorschriften des Bewertungsgesetzes 1955 mit der Maßgabe, dass bedingte Leistungen und Lasten als unbedingte, betagte Leistungen und Lasten als sofort fällige zu behandeln sind und dass bei wiederkehrenden Leistungen die Anwendung der Bestimmungen des § 15 Abs. 1 über den Abzug der Zwischenzinsen unter Berücksichtigung von Zinseszinsen und des § 16 Abs. 3 des Bewertungsgesetzes 1955 ausgeschlossen ist.
 
 ## § 59a
 <!-- {"label":"§ 59a","id":"NOR40124354","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
