@@ -13,7 +13,7 @@ language_status: "official"
 # Führerscheingesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40108935","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40123647","since":"2011-01-01","amended_by":"BGBl. I Nr. 117/2010"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
@@ -22,13 +22,17 @@ language_status: "official"
 (1a) Von der Anwendung der Bestimmungen dieses Bundesgesetzes sind ausgenommen:
 - 1. Kraftfahrzeuge mit einer Bauartgeschwindigkeit von nicht mehr als 10 km/h und mit solchen Kraftfahrzeugen gezogene Anhänger;
 diese Fahrzeuge unterliegen jedoch den Bestimmungen der Abs. 5 und 6 sowie § 37 Abs. 1 und § 37a;
-- 2. Transportkarren (§ 2 Abs. 1 Z 19 KFG 1967), selbstfahrende Arbeitsmaschinen (§ 2 Abs. 1 Z 21 KFG 1967), Anhänger-Arbeitsmaschinen (§ 2 Abs. 1 Z 22 KFG 1967) und Sonderkraftfahrzeuge (§ 2 Abs. 1 Z 23 KFG 1967), mit denen im Rahmen ihrer bestimmungsgemäßen Verwendung Straßen mit öffentlichem Verkehr nur überquert oder auf ganz kurzen Strecken oder gemäß § 50 Z 9 Straßenverkehrsordnung 1960 – StVO 1960, BGBl. Nr. 159, als Baustelle gekennzeichnete Strecken befahren werden, und mit Transportkarren, selbstfahrenden Arbeitsmaschinen oder Sonderkraftfahrzeugen auf solchen Fahrten gezogene Anhänger;
+- 2. Transportkarren (§ 2 Abs. 1 Z 19 KFG 1967), selbstfahrende Arbeitsmaschinen (§ 2 Abs. 1 Z 21 KFG 1967), Anhänger-Arbeitsmaschinen (§ 2 Abs. 1 Z 22 KFG 1967) und Sonderkraftfahrzeuge (§ 2 Abs. 1 Z 23 KFG 1967), mit denen im Rahmen ihrer bestimmungsgemäßen Verwendung Straßen mit öffentlichem Verkehr nur überquert oder auf ganz kurzen Strecken oder gemäß § 50 Z 9 Straßenverkehrsordnung 1960 - StVO 1960, BGBl. Nr. 159, als Baustelle gekennzeichnete Strecken befahren werden, und mit Transportkarren, selbstfahrenden Arbeitsmaschinen oder Sonderkraftfahrzeugen auf solchen Fahrten gezogene Anhänger;
 - 3. Kraftfahrzeuge, die bei einer kraftfahrsportlichen Veranstaltung und ihren Trainingsfahrten auf einer für den übrigen Verkehr gesperrten Straße verwendet werden, für die Dauer einer solchen Veranstaltung;
 - 4. nicht zum Verkehr zugelassene Anhänger (§ 104 Abs. 5 dritter und vierter Satz sowie Abs. 7 KFG 1967);
 - 5. elektrisch angetriebene Fahrräder gemäß § 1 Abs. 2a KFG 1967;
 - 6. Heeresfahrzeuge (§ 2 Z 38 KFG 1967), diese Fahrzeuge unterliegen jedoch den Bestimmungen der §§ 22, 37 und 38.
 (2) Alle personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
-(3) Das Lenken eines Kraftfahrzeuges und das Ziehen eines Anhängers ist, ausgenommen in den Fällen des Abs. 5, nur zulässig mit einer von der Behörde erteilten gültigen Lenkberechtigung für die Klasse oder Unterklasse (§ 2), in die das Kraftfahrzeug fällt. Das Lenken von Feuerwehrfahrzeugen gemäß § 2 Abs. 1 Z 28 KFG 1967 ist jedoch außerdem mit einer Lenkberechtigung für die Klasse B in Verbindung mit einem Feuerwehrführerschein (§ 32a) zulässig. Weiters ist das Ziehen von anderen als leichten Anhängern, die gemäß § 2 Abs. 1 Z 28 KFG 1967 Feuerwehrfahrzeuge sind, mit Zugfahrzeugen für die Klassen C oder D oder die Unterklasse C1 zulässig, wenn der Besitzer einer Lenkberechtigung für die Klasse B+E einen Feuerwehrführerschein (§ 32a) besitzt.
+(3) Das Lenken eines Kraftfahrzeuges und das Ziehen eines Anhängers ist, ausgenommen in den Fällen des Abs. 5, nur zulässig mit einer von der Behörde erteilten gültigen Lenkberechtigung für die Klasse oder Unterklasse (§ 2), in die das Kraftfahrzeug fällt. Das Lenken von Feuerwehrfahrzeugen gemäß § 2 Abs. 1 Z 28 KFG 1967 ist jedoch außerdem mit einer Lenkberechtigung für die Klasse B in Verbindung mit einem Feuerwehrführerschein (§ 32a) zulässig. Weiters ist das Ziehen von anderen als leichten Anhängern, die gemäß § 2 Abs. 1 Z 28 KFG 1967 Feuerwehrfahrzeuge sind, mit Zugfahrzeugen für die Klassen C oder D oder die Unterklasse C1 zulässig, wenn der Besitzer einer Lenkberechtigung für die Klasse B+E einen Feuerwehrführerschein (§ 32a) besitzt. Feuerwehrfahrzeuge sowie Rettungs- und Krankentransportfahrzeuge gesetzlich anerkannter Rettungsorganisationen mit einer höchstzulässigen Gesamtmasse bis 5 500 kg dürfen überdies mit einer Lenkberechtigung für die Klasse B gelenkt werden, wenn der Lenker
+- 1. nicht mehr in der Probezeit ist,
+- 2. eine interne theoretische und praktische Ausbildung sowie eine interne theoretische und praktische Fahrprüfung erfolgreich abgelegt hat und
+- 3. im Besitz einer Bestätigung des Landesfeuerwehrkommandanten oder der Rettungsorganisation ist, dass er zum Lenken dieser Fahrzeuge besonders geeignet ist.
+Fahrzeuge des öffentlichen Sicherheitsdienstes mit einer höchstzulässigen Gesamtmasse bis 5 500 kg dürfen überdies mit einer Lenkberechtigung für die Klasse B gelenkt werden, wenn dies in der besonderen Art und Aufgabenstellung der zu lenkenden Fahrzeuge begründet ist und wenn der Lenker zusätzlich im Besitz einer Bestätigung des Bundesministeriums für Inneres ist, dass er zum Lenken dieser Fahrzeuge besonders geeignet ist.
 (4) Eine von einer zuständigen Behörde eines EWR-Staates ausgestellte Lenkberechtigung ist einer Lenkberechtigung gemäß Abs. 3 gleichgestellt. Das Lenken von Kraftfahrzeugen mit einer solchen Lenkberechtigung ist jedoch nur zulässig, wenn der Lenker das in § 6 Abs. 1 genannte Mindestalter erreicht hat. Das Lenken eines Kraftfahrzeuges mit einer in einem Nicht-EWR-Staat erteilten Lenkberechtigung ist nur im Rahmen der Bestimmungen des § 23 zulässig.
 (5) Eine Lenkberechtigung ist, unbeschadet der Bestimmungen des Abs. 6, nicht erforderlich für das Lenken von
 - 1. Kraftfahrzeugen mit einer Bauartgeschwindigkeit von nicht mehr als 10 km/h;
@@ -242,7 +246,7 @@ vorgezogene Klasse B (§ 19).
 - 3. die theoretische Fahrprüfung darf frühestens mit Vollendung des 17. Lebensjahres, die praktische Fahrprüfung frühestens vier Monate vor Vollendung des 18. Lebensjahres abgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40075898","since":"2006-10-01","amended_by":"BGBl. I Nr. 32/2006"} -->
+<!-- {"label":"§ 7","id":"NOR40123648","since":"2011-01-01","amended_by":"BGBl. I Nr. 117/2010"} -->
 
 **Verkehrszuverlässigkeit**
 § 7. (1) Als verkehrszuverlässig gilt eine Person, wenn nicht auf Grund erwiesener bestimmter Tatsachen (Abs. 3) und ihrer Wertung (Abs. 4) angenommen werden muss, dass sie wegen ihrer Sinnesart beim Lenken von Kraftfahrzeugen
@@ -252,8 +256,8 @@ vorgezogene Klasse B (§ 19).
 (3) Als bestimmte Tatsache im Sinn des Abs. 1 hat insbesondere zu gelten, wenn jemand:
 - 1. ein Kraftfahrzeug gelenkt oder in Betrieb genommen und hiebei eine Übertretung gemäß § 99 Abs. 1 bis 1b StVO 1960 begangen hat, auch wenn die Tat nach § 83 Sicherheitspolizeigesetz - SPG, BGBl. Nr. 566/1991, zu beurteilen ist;
 - 2. beim Lenken eines Kraftfahrzeuges in einem durch Alkohol oder Suchtmittel beeinträchtigten Zustand auch einen Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung verwirklicht hat und diese Tat daher auf Grund des § 99 Abs. 6 lit. c StVO 1960 nicht als Verwaltungsübertretung zu ahnden ist;
-- 3. als Lenker eines Kraftfahrzeuges durch Übertretung von Verkehrsvorschriften ein Verhalten setzt, das an sich geeignet ist, besonders gefährliche Verhältnisse herbeizuführen, oder mit besonderer Rücksichtslosigkeit gegen die für das Lenken eines Kraftfahrzeuges maßgebenden Verkehrsvorschriften verstoßen hat; als Verhalten, das geeignet ist, besonders gefährliche Verhältnisse herbeizuführen, gelten insbesondere erhebliche Überschreitungen der jeweils zulässigen Höchstgeschwindigkeit vor Schulen, Kindergärten und vergleichbaren Einrichtungen sowie auf Schutzwegen oder Radfahrerüberfahrten, das Übertreten von Überholverboten bei besonders schlechten oder bei weitem nicht ausreichenden Sichtverhältnissen, das Nichteinhalten des zeitlichen Sicherheitsabstandes beim Hintereinanderfahren, sofern der zeitliche Sicherheitsabstand eine Zeitdauer von 0,2 Sekunden unterschritten hat und die Übertretung mit technischen Messgeräten festgestellt wurde, oder das Fahren gegen die Fahrtrichtung auf Autobahnen;
-- 4. die jeweils zulässige Höchstgeschwindigkeit im Ortsgebiet um mehr als 40 km/h oder außerhalb des Ortsgebiets um mehr als 50 km/h oder eine Geschwindigkeit von 180 km/h überschritten hat und diese Überschreitung mit einem technischen Hilfsmittel festgestellt wurde;
+- 3. als Lenker eines Kraftfahrzeuges durch Übertretung von Verkehrsvorschriften ein Verhalten setzt, das an sich geeignet ist, besonders gefährliche Verhältnisse herbeizuführen, oder mit besonderer Rücksichtslosigkeit gegen die für das Lenken eines Kraftfahrzeuges maßgebenden Verkehrsvorschriften verstoßen hat; als Verhalten, das geeignet ist, besonders gefährliche Verhältnisse herbeizuführen, gelten insbesondere erhebliche Überschreitungen der jeweils zulässigen Höchstgeschwindigkeit vor Schulen, Kindergärten und vergleichbaren Einrichtungen sowie auf Schutzwegen oder Radfahrerüberfahrten, sowie jedenfalls Überschreitungen der jeweils zulässigen Höchstgeschwindigkeit im Ortsgebiet um mehr als 90 km/h oder außerhalb des Ortsgebiets um mehr als 100 km/h, das Nichteinhalten des zeitlichen Sicherheitsabstandes beim Hintereinanderfahren, sofern der zeitliche Sicherheitsabstand eine Zeitdauer von 0,2 Sekunden unterschritten hat und diese Übertretungen mit technischen Messgeräten festgestellt wurden, das Übertreten von Überholverboten bei besonders schlechten oder bei weitem nicht ausreichenden Sichtverhältnissen oder das Fahren gegen die Fahrtrichtung auf Autobahnen;
+- 4. die jeweils zulässige Höchstgeschwindigkeit im Ortsgebiet um mehr als 40 km/h oder außerhalb des Ortsgebiets um mehr als 50 km/h überschritten hat und diese Überschreitung mit einem technischen Hilfsmittel festgestellt wurde;
 - 5. es unterlassen hat, nach einem durch das Lenken eines Kraftfahrzeuges selbst verursachten Verkehrsunfall, bei dem eine Person verletzt wurde, sofort anzuhalten oder erforderliche Hilfe zu leisten oder herbeizuholen;
 - 6. ein Kraftfahrzeug lenkt;
   - a) trotz entzogener Lenkberechtigung oder Lenkverbotes oder trotz vorläufig abgenommenen Führerscheines oder
@@ -398,14 +402,15 @@ Liegt die vom Führerscheinbesitzer angegebene Adresse in einem Nicht-EWR-Staat 
 - 5. die Vorgangsweise bei der Ausstellung des Führerscheines und des vorläufigen Führerscheines.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40096158","since":"2008-01-11","amended_by":"BGBl. I Nr. 31/2008"} -->
+<!-- {"label":"§ 14","id":"NOR40123649","since":"2011-01-01","amended_by":"BGBl. I Nr. 117/2010"} -->
 
 **Pflichten des Kraftfahrzeuglenkers**
 § 14. (1) Jeder Lenker eines Kraftfahrzeuges hat unbeschadet der Bestimmungen des § 102 Abs. 5 KFG 1967 auf Fahrten mitzuführen
 - 1. den für das von ihm gelenkte Kraftfahrzeug vorgeschriebenen Führerschein oder Heeresführerschein,
 - 2. bis zum Erhalt des Führerscheines (§ 13 Abs. 4) den vorläufigen Führerschein und einen amtlichen Lichtbildausweis,
 - 3. beim Lenken von Motorfahrrädern, vierrädrigen Leichtkraftfahrzeugen oder Invalidenkraftfahrzeugen den Mopedausweis oder Heeresmopedausweis oder, falls ein solcher nicht erforderlich ist, einen amtlichen Lichtbildausweis, einen Führerschein,
-- 4. beim Lenken eines Feuerwehrfahrzeuges der Klassen C, D, C+E oder D+E oder der Unterklassen C1 oder C1+E mit einer Lenkberechtigung für die Klassen B oder B+E (§ 1 Abs. 3 zweiter und dritter Satz) den Führerschein und den Feuerwehrführerschein
+- 4. beim Lenken eines Feuerwehrfahrzeuges der Klassen C, D, C+E oder D+E oder der Unterklassen C1 oder C1+E mit einer Lenkberechtigung für die Klassen B oder B+E (§ 1 Abs. 3 zweiter und dritter Satz) den Führerschein und den Feuerwehrführerschein,
+- 5. beim Lenken eines Feuerwehrfahrzeuges oder Rettungs- und Krankentransportfahrzeuges einer gesetzlich anerkannten Rettungsorganisation mit einer höchstzulässigen Gesamtmasse bis 5 500 kg den Führerschein und die Bestätigung gemäß § 1 Abs. 3 Z 3.
 und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständigen Organen zur Überprüfung auszuhändigen.
 (2) Ausgenommen von den Bestimmungen des Abs. 1 sind Lenker von Zugmaschinen, Motorkarren und selbstfahrenden Arbeitsmaschinen auf Fahrten im Umkreis von nicht mehr als 10 km vom dauernden Standort des Fahrzeuges.
 (3) Im Falle des Abhandenkommens der in Abs. 1 genannten Dokumente hat der Besitzer des abhandengekommenen Dokumentes bei der Behörde oder der nächsten Dienststelle des öffentlichen Sicherheitsdienstes unverzüglich Anzeige zu erstatten. Die Bestätigung über diese Anzeige berechtigt zum Lenken von Kraftfahrzeugen bis zur Ausstellung des neuen Dokumentes, jedoch nicht länger als vier Wochen, gerechnet vom Tage des Abhandenkommens. Wird einem Lenker der Führerschein im Ausland wegen einer der in § 7 Abs. 3 genannten bestimmten Tatsachen abgenommen, so gilt diese Abnahme nicht als Abhandenkommen.
@@ -740,14 +745,14 @@ Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a und sofern es sich nic
 (3) Bei einer Entziehung wegen mangelnder Verkehrszuverlässigkeit (§ 7) ist eine Entziehungsdauer von mindestens 3 Monaten festzusetzen. Sind für die Person, der die Lenkberechtigung wegen mangelnder Verkehrszuverlässigkeit zu entziehen ist, zum Zeitpunkt der Entziehung im Vormerksystem (§ 30a) Delikte vorgemerkt, so ist für jede dieser im Zeitpunkt der Entziehung bereits eingetragenen Vormerkungen die Entziehungsdauer um zwei Wochen zu verlängern; davon ausgenommen sind Entziehungen auf Grund des § 7 Abs. 3 Z 14 und 15.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40108943","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40123650","since":"2011-01-01","amended_by":"BGBl. I Nr. 117/2010"} -->
 
 **Sonderfälle der Entziehung**
-§ 26. (1) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges erstmalig eine Übertretung gem. § 99 Abs. 1b StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt und zuvor keine andere der in § 7 Abs. 3 Z 1 und 2 genannten Übertretungen begangen wurde, die Lenkberechtigung für die Dauer von einem Monat zu entziehen.
-Wenn jedoch
-- 1. auch eine der in § 7 Abs. 3 Z 3 bis 6 genannten Übertretungen vorliegt, oder
+§ 26. (1) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges erstmalig eine Übertretung gemäß § 99 Abs. 1b StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt und zuvor keine andere der in § 7 Abs. 3 Z 1 und 2 genannten Übertretungen begangen wurde, die Lenkberechtigung für die Dauer von einem Monat zu entziehen. Wenn jedoch
+- 1. auch eine der in § 7 Abs. 3 Z 4 bis 6 genannten Übertretungen vorliegt, oder
 - 2. der Lenker bei Begehung dieser Übertretung einen Verkehrsunfall verschuldet hat,
-so hat die Entziehungsdauer mindestens drei Monate zu betragen. § 25 Abs. 3 zweiter Satz ist in allen Fällen sinngemäß anzuwenden.
+so hat die Entziehungsdauer mindestens drei Monate zu betragen.
+Wenn jedoch eine der in § 7 Abs. 3 Z 3 genannten Übertretungen vorliegt, so hat die Entziehungsdauer mindestens sechs Monate zu betragen. § 25 Abs. 3 zweiter Satz ist in allen Fällen sinngemäß anzuwenden.
 (2) Wird beim Lenken oder Inbetriebnehmen eines Kraftfahrzeuges
 - 1. erstmalig ein Delikt gemäß § 99 Abs. 1 StVO 1960 begangen, so ist die Lenkberechtigung auf die Dauer von mindestens sechs Monaten zu entziehen,
 - 2. ein Delikt gemäß § 99 Abs. 1 StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1 StVO 1960 begangen, ist die Lenkberechtigung auf mindestens zwölf Monate zu entziehen,
@@ -756,7 +761,12 @@ so hat die Entziehungsdauer mindestens drei Monate zu betragen. § 25 Abs. 3 zwe
 - 5. ein Delikt gemäß § 99 Abs. 1 StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1a StVO 1960 begangen, ist die Lenkberechtigung auf mindestens zehn Monate zu entziehen,
 - 6. ein Delikt gemäß § 99 Abs. 1a StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1a StVO 1960 begangen, ist die Lenkberechtigung auf mindestens acht Monate zu entziehen,
 - 7. ein Delikt gemäß § 99 Abs. 1b StVO 1960 innerhalb von fünf Jahren ab der Begehung eines Deliktes gemäß § 99 Abs. 1a StVO 1960 begangen, ist die Lenkberechtigung auf mindestens sechs Monate zu entziehen. § 25 Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
-(3) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 4 genannten Übertretung - sofern die Übertretung nicht geeignet war, besonders gefährliche Verhältnisse herbeizuführen oder nicht mit besonderer Rücksichtslosigkeit gegenüber anderen Straßenbenützern begangen wurde (§ 7 Abs. 3 Z 3) oder auch eine Übertretung gemäß Abs. 1 oder 2 vorliegt - hat die Entziehungsdauer zwei Wochen, bei der zweiten Begehung einer derartigen Übertretung innerhalb von zwei Jahren ab der ersten Begehung sechs Wochen zu betragen.
+(2a) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 3 genannten Übertretung hat die Entziehungsdauer mindestens sechs Monate zu betragen, sofern nicht gemäß Abs. 2 eine längere Entziehungsdauer auszusprechen ist. Eine nach Ablauf von zwei Jahren seit der letzten Übertretung begangene derartige Übertretung gilt als erstmalig begangen.
+(3) Im Falle der erstmaligen Begehung einer in § 7 Abs. 3 Z 4 genannten Übertretung - sofern die Übertretung nicht geeignet war, besonders gefährliche Verhältnisse herbeizuführen oder nicht mit besonderer Rücksichtslosigkeit gegenüber anderen Straßenbenützern begangen wurde (§ 7 Abs. 3 Z 3) oder auch eine Übertretung gemäß Abs. 1 oder 2 vorliegt - hat die Entziehungsdauer
+- 1. zwei Wochen,
+- 2. wenn die jeweils zulässige Höchstgeschwindigkeit im Ortsgebiet um mehr als 60 km/h oder außerhalb des Ortsgebiets um mehr als 70 km/h überschritten worden ist, sechs Wochen,
+- 3. wenn die jeweils zulässige Höchstgeschwindigkeit im Ortsgebiet um mehr als 80 km/h oder außerhalb des Ortsgebiets um mehr als 90 km/h überschritten worden ist, drei Monate
+zu betragen. Bei wiederholter Begehung einer derartigen Übertretung innerhalb von zwei Jahren hat die Entziehungsdauer, sofern in keinem Fall eine Qualifizierung im Sinne der Z 2 oder 3 gegeben ist sechs Wochen, sonst mindestens sechs Monate zu betragen. Eine nach Ablauf von zwei Jahren seit der letzten Übertretung begangene derartige Übertretung gilt als erstmalig begangen.
 (4) Eine Entziehung gemäß Abs. 3 darf erst ausgesprochen werden, wenn das Strafverfahren in erster Instanz durch Strafbescheid abgeschlossen ist. Bei erstmaligen Entziehungen gemäß Abs. 3 darf die Behörde keine begleitenden Maßnahmen anordnen, es sei denn, die Übertretung erfolgte durch einen Probeführerscheinbesitzer.
 (5) Eine Übertretung gemäß Abs. 1 gilt als erstmalig, wenn eine vorher begangene Übertretung der gleichen Art zum Zeitpunkt der Begehung der neuerlichen Übertretung getilgt ist.
 
@@ -909,6 +919,14 @@ Ebenso hat die Behörde einem Lenker eines der im ersten Satz genannten Fahrzeug
 - 2. wenn die Lenkberechtigung erloschen ist.
 (5) Bei Abhandenkommen des Feuerwehrführerscheines hat der Landesfeuerwehrkommandant über Antrag einen Duplikatfeuerwehrführerschein auszustellen.
 (6) Nimmt der Inhaber eines Feuerwehrführerscheines ein Fahrzeug der Klasse C, dessen höchste zulässige Gesamtmasse mehr als 7,5 t beträgt und das unter § 1 Abs. 3 zweiter Satz fällt, in Betrieb und lenkt es, gilt § 20 Abs. 5 nicht. Nimmt der Inhaber eines Feuerwehrführerscheines ein Fahrzeug der Klasse D, das unter § 1 Abs. 3 zweiter Satz fällt in Betrieb und lenkt es, gilt § 21 Abs. 3 nicht.
+
+## § 32b
+<!-- {"label":"§ 32b","id":"NOR40123654","since":"2011-01-01","amended_by":"BGBl. I Nr. 117/2010"} -->
+
+**Sonderregelungen für Feuerwehrfahrzeuge und Rettungs- und Krankentransportfahrzeuge**
+§ 32b. (1) Bei der praktischen Fahrprüfung zum Erwerb einer Bestätigung zum Lenken von Rettungs- und Krankentransportfahrzeugen gemäß § 1 Abs. 3 vorletzter Satz ist auf die speziellen Anforderungen beim Lenken dieser Fahrzeuge im innerstädtischen Verkehr und vor allem im Hinblick auf den Transport von Personen besonders Bedacht zu nehmen.
+(2) Die Bestätigung gemäß § 1 Abs. 3 Z 3 ist nur in Verbindung mit einer aufrechten Lenkberechtigung für die Klasse B gültig. Eine wechselseitige Verwendung dieser Bestätigung für die Fahrzeuge der jeweils anderen Einrichtung (die Bestätigung der Rettungsorganisation für das Lenken von Feuerwehrfahrzeugen und umgekehrt) ist nicht zulässig.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die näheren Bestimmungen über Inhalt und Umfang der internen theoretischen und praktischen Ausbildung und Prüfung gemäß § 1 Abs. 3 Z 2 festzusetzen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40071562","since":"2006-10-01","amended_by":"BGBl. I Nr. 152/2005"} -->
