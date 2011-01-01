@@ -46,7 +46,7 @@ language_status: "official"
 (3) Der 5. Teil dieses Bundesgesetzes (Schengener Informationssystem) tritt ab dem Zeitpunkt in Kraft, der vom Rat mit Zustimmung aller Mitglieder, die die Regierungen der am SIS 1+ teilnehmenden Staaten vertreten, festgelegt wird. Mit diesem Zeitpunkt sind anstelle der Art. 64 und 92 bis 119 mit Ausnahme der Art. 92a und 102a des Schengener Übereinkommens die Bestimmungen dieses Bundesgesetzes anzuwenden. Der Bundesminister für Inneres hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40113856","since":"2010-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40123081","since":"2011-01-01","amended_by":"BGBl. I Nr. 105/2010"} -->
 
 **2. Teil**
 **Europol**
@@ -56,6 +56,7 @@ language_status: "official"
 - 1. um die Mittel zur Begehung von in den Zuständigkeitsbereich von Europol fallenden Handlungen zu beschaffen,
 - 2. um Handlungen zu erleichtern oder durchzuführen, die in den Zuständigkeitsbereich von Europol fallen oder
 - 3. um sicherzustellen, dass in den Zuständigkeitsbereich von Europol fallende Handlungen straflos bleiben.
+(3) Die polizeiliche Kooperation mit Europol nach dem 2. Teil dieses Bundesgesetzes umfasst auch die Kooperation der Abgabenbehörden des Bundes mit Europol zur Vorbeugung und Bekämpfung schwerer Kriminalität im Bereich der Tatbestände des Finanzstrafgesetzes. Die Abgabenbehörden des Bundes sind zur Vorbeugung und Bekämpfung der organisierten Kriminalität, des Terrorismus sowie anderer Formen schwerer Kriminalität gemäß Anhang 1, wenn zwei oder mehrere Mitgliedstaaten betroffen sind, berechtigt, Daten aus Abgabenverfahren und Abgabenerklärungen an Europol für Arbeitsdateien zu Analysezwecken zu übermitteln sowie Daten aus von Europol betriebenen Informationssystemen für Zwecke der Vorbeugung und Bekämpfung von in die Zuständigkeit der Abgabenbehörden und Finanzstrafbehörden fallenden Formen schwerer Kriminalität zu verwenden und zu verarbeiten. Die §§ 3 Abs. 1, 6 bis 9, 11 Abs. 2 und 3 sowie 12 bis 19 sind anzuwenden; § 10 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40113857","since":"2010-01-01"} -->
