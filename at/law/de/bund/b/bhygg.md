@@ -147,7 +147,7 @@ anzuwenden.
 zu enthalten.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40107282","since":"2009-07-16","amended_by":"BGBl. I Nr. 64/2009"} -->
+<!-- {"label":"§ 9a","id":"NOR40107296","since":"2011-01-01","amended_by":"BGBl. I Nr. 64/2009"} -->
 
 § 9a. (1) Dem Landeshauptmann obliegt die Koordinierung und Kontrolle aller Maßnahmen zur Bewirtschaftung der Badegewässer. Zur Sicherstellung dieser Aufgabe auf Landesebene hat er für die Koordinierung der Zusammenarbeit und Vernetzung der einschlägigen Fachgebiete Wasserrecht und Gesundheitswesen zu sorgen.
 (2) Der Landeshauptmann hat die Badegewässer und Badestellen durch Verordnung zu bestimmen und jede beabsichtigte Änderung unter Angabe der Gründe dafür und der für die Sicherstellung einer ausreichenden Badegewässerqualität erforderlichen Bewirtschaftungsmaßnahmen einschließlich einer Kostenschätzung nach Abstimmung mit der Maßnahmenplanung nach dem Wasserrechtsgesetz 1959, BGBl. Nr. 215/1959, dem Bundesminister für Gesundheit zu übermitteln.
@@ -161,13 +161,13 @@ zu enthalten.
 - 2. die Überwachungsergebnisse,
 - 3. die vorgekommenen Beanstandungen,
 - 4. die gemäß § 2a Abs. 9 Z 6 bis 9 getroffenen Bewirtschaftungsmaßnahmen,
-(Anm.: Z 5 tritt mit 1.1.2011 in Kraft)
+- 5. aufgetretene kurzzeitige Verschmutzungen (§ 2a Abs. 10) einschließlich der seitens der Bezirksverwaltungsbehörde und seitens des Landeshauptmanns gesetzten Bewirtschaftungsmaßnahmen,
 - 6. aufgetretene Ausnahmesituationen (§ 2a Abs. 11) mit jeder allfälligen Aussetzung des Überwachungszeitplans und der Gründe dafür sowie
 - 7. die bei den zu untersuchenden Parametern angewandten Analysenmethoden
 zu enthalten.
 (9) Der Landeshauptmann hat durch geeignete Bewirtschaftungsmaßnahmen sicherzustellen, dass spätestens zum Ende der Badesaison 2015 alle Badegewässer zumindest eine gemäß einer Verordnung nach § 15a „ausreichende“ Badegewässerqualität aufweisen. Zu diesem Zweck hat der Landeshauptmann die Bewirtschaftungsmaßnahmen nach diesem Bundesgesetz mit der Maßnahmenplanung und den Bewirtschaftungsmaßnahmen nach dem Wasserrechtsgesetz 1959 abzustimmen. Zur Erhöhung der Zahl der als „ausgezeichnet“ oder „gut“ eingestuften Badegewässer hat er geeignete realistische und verhältnismäßige Bewirtschaftungsmaßnahmen zu ergreifen.
 (10) Wurde ein Badegewässer in fünf aufeinander folgenden Jahren gemäß einer Verordnung nach § 15a als „mangelhaft“ eingestuft, so hat der Landeshauptmann die Ausweisung als Badegewässer aufzuheben und mittels deutlich sichtbarer Schilder im Uferbereich über die Gründe für die Aufhebung der Ausweisung als Badegewässer zu informieren und auf Dauer vom Baden abzuraten. Die Verordnung gemäß Abs. 2 ist entsprechend anzupassen.
-(Anm.: Abs. 11 tritt mit 1.1.2011 in Kraft)
+(11) Vor Ende des Fünfjahreszeitraums gemäß Abs. 10 kann der Landeshauptmann vom Baden auf Dauer abraten, wenn Bewirtschaftungsmaßnahmen zum Erreichen der „ausreichenden“ Qualität nicht durchführbar oder mit unverhältnismäßigen Kosten verbunden sind. Die Ausweisung als Badegewässer ist in diesen Fällen aufzuheben und mittels deutlich sichtbarer Schilder im Uferbereich über die Gründe für die Aufhebung der Ausweisung als Badegewässer zu informieren und auf Dauer vom Baden abzuraten. Die Verordnung gemäß Abs. 2 ist entsprechend anzupassen.
 (12) Kommt es in einem Einzugsgebiet zu Bundesgrenzen überschreitenden Auswirkungen auf die Badegewässerqualität, so hat der Landeshauptmann unverzüglich den Bundesminister für Gesundheit zu informieren, um erforderlichenfalls weitere Maßnahmen im Hinblick auf einen grenzüberschreitenden Informationsaustausch und allenfalls gemeinsame Bewirtschaftungsmaßnahmen zur Bekämpfung dieser Auswirkungen veranlassen zu können.
 
 ## § 9b
@@ -190,13 +190,14 @@ zu enthalten.
 (3) Wenn die Voraussetzungen für die Erlassung von Bescheiden gemäß Abs. 1 nicht mehr vorliegen, so hat die Bezirksverwaltungsbehörde auf Antrag die mit den Bescheiden getroffenen Maßnahmen zu widerrufen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40107284","since":"2009-07-16","amended_by":"BGBl. I Nr. 64/2009"} -->
+<!-- {"label":"§ 10a","id":"NOR40107299","since":"2011-01-01","amended_by":"BGBl. I Nr. 64/2009"} -->
 
 § 10a. (1) In Fällen unmittelbar drohender Gefahr für die Gesundheit von Badenden in Badegewässern, insbesondere in hygienischer Hinsicht, hat die Bezirksverwaltungsbehörde für Badegewässer ein Badeverbot zu verhängen.
 (2) Wenn die Bezirksverwaltungsbehörde von einer unerwarteten Situation Kenntnis erhält, die sich negativ auf die Badegewässerqualität und auf die Gesundheit der Badenden auswirkt oder bei der voraussichtlich mit solchen Auswirkungen zu rechnen ist, insbesondere in Ausnahmesituationen (§ 2a Abs. 11), hat sie rechtzeitige und angemessene Bewirtschaftungsmaßnahmen zu treffen, die Öffentlichkeit zu informieren und erforderlichenfalls ein Badeverbot zu verhängen.
-(Anm.: Abs. 3 und 4 treten mit 1.1.2011 in Kraft)
+(3) Deutet das Badegewässerprofil auf eine Tendenz zur Massenvermehrung von Phytoplankton hin, hat die Bezirksverwaltungsbehörde Untersuchungen durchzuführen um festzustellen, ob eine Gefährdung der Gesundheit besteht und zutreffendenfalls die Öffentlichkeit zu informieren und unverzüglich ein Badeverbot zu verhängen.
+(4) Kommt es zu einer Massenvermehrung von Cyanobakterien und wird eine Gefährdung der Gesundheit festgestellt oder vermutet, hat die Bezirksverwaltungsbehörde die Öffentlichkeit zu informieren und erforderlichenfalls unverzüglich ein Badeverbot zu verhängen.
 (5) Werden bei einer Sichtkontrolle Verschmutzungen festgestellt, hat die Bezirksverwaltungsbehörde unverzüglich Bewirtschaftungsmaßnahmen zur Beseitigung dieser Verschmutzungen zu ergreifen und, wenn notwendig, die Öffentlichkeit zu informieren.
-(Anm.: Abs. 6 tritt mit 1.1.2011 in Kraft)
+(6) Ist ein Badegewässer nach dem Badegewässerprofil für kurzzeitige Verschmutzungen anfällig, hat die Bezirksverwaltungsbehörde angemessene Bewirtschaftungsmaßnahmen (wie Beobachtungsmaßnahmen, Frühwarnsysteme und Überwachung) zu ergreifen, damit eine Exposition von Badenden durch eine entsprechende Warnung oder erforderlichenfalls durch ein Badeverbot gemäß Abs. 1 verhindert wird.
 (7) Die Kundmachung des in Abs. 1, 2, 3, 4 und 6 vorgesehenen Badeverbots hat als Verordnung durch Anschlag an der Amtstafel und durch Anbringung deutlich sichtbarer Schilder im Uferbereich zu erfolgen. Dabei sind die Organe der Bezirksverwaltungsbehörde berechtigt, die den Badestellen anliegenden Grundstücke zu betreten und die erforderlichen Maßnahmen zu setzen. Die Verordnung tritt mit der Anbringung der Schilder in Kraft. Der Zeitpunkt der erfolgten Anbringung ist in einem Aktenvermerk (§ 16 AVG) festzuhalten.
 (8) Ein Badeverbot ist aufzuheben, wenn die Voraussetzungen für seine Verhängung nicht mehr gegeben sind. Abs. 7 ist sinngemäß anzuwenden.
 
