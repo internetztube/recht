@@ -291,9 +291,10 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (2a) Die Pflichtversicherung besteht für die Zeit des Bezuges einer Winterfeiertagsvergütung (§ 13j des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes); sofern die Winterfeiertagsvergütung nicht gemeinsam mit dem Urlaubsentgelt ausbezahlt wird, gelten im übrigen die Bestimmungen wie für die Urlaubsabfindung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz.
 (3) Die Pflichtversicherung besteht, wenn das Beschäftigungsverhältnis nicht früher beendet wird, weiter
 - a) für die Zeit einer Arbeitsunterbrechung infolge Urlaubes ohne Entgeltzahlung, sofern dieser Urlaub die Dauer eines Monates nicht überschreitet,
-- b) für die Zeit einer Arbeitsunterbrechung infolge Heranziehung zum Dienst als Schöffe oder Geschworner sowie als Vertrauensperson in den im Geschwornen- und Schöffenlistengesetz zur Bildung der Ur- und Jahreslisten berufenen Kommissionen nach dem Bundesgesetz vom 13. Juni 1946, BGBl. Nr. 135, in der jeweils geltenden Fassung,
-- c) für die Zeit einer Arbeitsunterbrechung auf Grund einer Maßnahme nach den §§ 7, 11, 17, 20, 22 oder 24 des Epidemiegesetzes 1950, BGBl. Nr. 186, und für die Dauer der Verhängung einer Sperre wegen Maul- und Klauenseuche nach dem Tierseuchengesetz, RGBl. Nr. 177/1909;
-- d) für die Zeit einer Arbeitsunterbrechung infolge Teilnahme an Schulungs- und Bildungsveranstaltungen im Rahmen der besonderen Vorschriften über die erweiterte Bildungsfreistellung.
+- b) für die Zeit einer Arbeitsunterbrechung infolge eines Frühkarenzurlaubes für Väter nach § 29o VBG oder nach gleichartigen landesgesetzlichen Regelungen,
+- c) für die Zeit einer Arbeitsunterbrechung infolge Heranziehung zum Dienst als Schöffe oder Geschworner sowie als Vertrauensperson in den im Geschwornen- und Schöffenlistengesetz zur Bildung der Ur- und Jahreslisten berufenen Kommissionen nach dem Bundesgesetz vom 13. Juni 1946, BGBl. Nr. 135, in der jeweils geltenden Fassung,
+- d) für die Zeit einer Arbeitsunterbrechung auf Grund einer Maßnahme nach den §§ 7, 11, 17, 20, 22 oder 24 des Epidemiegesetzes 1950, BGBl. Nr. 186, und für die Dauer der Verhängung einer Sperre wegen Maul- und Klauenseuche nach dem Tierseuchengesetz, RGBl. Nr. 177/1909;
+- e) für die Zeit einer Arbeitsunterbrechung infolge Teilnahme an Schulungs- und Bildungsveranstaltungen im Rahmen der besonderen Vorschriften über die erweiterte Bildungsfreistellung.
 (4) Treten bei Fortbestand des Beschäftigungsverhältnisses die Voraussetzungen für die Ausnahme von der Vollversicherung nach § 5 ein, so endet die Pflichtversicherung, soweit nicht Abs. 5 anderes bestimmt, mit dem Ende des laufenden Beitragszeitraumes, tritt aber der Ausnahmegrund am ersten Tag eines Beitragszeitraumes ein, mit dem Ablauf des vorhergehenden Beitragszeitraumes.
 (5) Die Aufnahme in ein öffentlich-rechtliches Dienstverhältnis wird hinsichtlich der Pflichtversicherung mit dem Tage des Dienstantrittes wirksam.
 (6) Treten bei Fortbestand des Beschäftigungsverhältnisses, das die Vollversicherung begründet, die Voraussetzungen für die Teilversicherung nach § 7 ein, so gelten bezüglich des Endes der Vollversicherung die Bestimmungen des Abs. 4 entsprechend.
@@ -1880,6 +1881,13 @@ An die Stelle der Beträge von 11 190,36 € und 16 868,14 € treten ab 1. Jän
 - 1. das Ausmaß der im abgelaufenen Kalenderjahr erworbenen Versicherungszeiten nach den §§ 8 Abs. 1 Z 2 lit. a bis g und 225 Abs. 1 Z 8 dieses Bundesgesetzes, nach § 3 Abs. 3 GSVG und nach § 4a BSVG samt den zugrunde liegenden Beitragsleistungen;
 - 2. das Ausmaß der Aufwendungen der Pensionsversicherungsträger für die Anrechnung der Versicherungszeiten nach Z 1 und der entsprechenden Ersatzzeiten bei Pensionsneuzuerkennungen im abgelaufenen Kalenderjahr;
 - 3. die beitrags- und leistungsrechtlichen Auswirkungen der Wanderversicherung nach § 251a dieses Bundesgesetzes, nach § 129 GSVG und nach § 120 BSVG.
+
+## § 79c
+<!-- {"label":"§ 79c","id":"NOR40134252","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Bericht über die Entwicklung der Versicherungsfälle der geminderten Arbeitsfähigkeit und Erwerbsunfähigkeit**
+§ 79c. (1) Der Hauptverband hat bis zum 30. September eines jeden Kalenderjahres, erstmals im Kalenderjahr 2012, über das jeweils vorangegangene Kalenderjahr dem Bundesminister für Arbeit, Soziales und Konsumentenschutz einen Bericht über die Maßnahmen der beruflichen Rehabilitation nach den §§ 253e und 270a dieses Bundesgesetzes, nach § 131 GSVG und nach § 122 BSVG sowie über die Fälle der Invalidität (Erwerbsunfähigkeit) nach § 255 Abs. 3a und 3b dieses Bundesgesetzes, nach § 133 Abs. 2a und 2b GSVG und nach § 124 Abs. 1a und 1b BSVG vorzulegen. Der Bericht hat insbesondere eine Evaluierung der zahlenmäßigen Entwicklung und der finanziellen Auswirkungen der genannten Maßnahmen unter Berücksichtigung des Zieles einer nachhaltigen Senkung des Neuzuganges bei den Pensionen aus den Versicherungsfällen der geminderten Arbeitsfähigkeit und Erwerbsunfähigkeit um 10 % (Ausgangsjahr: 2010) zu enthalten.
+(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat der Bundesregierung auf der Grundlage des Berichtes nach Abs. 1 bis zum 30. November eines jeden Kalenderjahres, erstmals im Kalenderjahr 2012, einen Rehabilitations- und Härtefallregelungsbericht vorzulegen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40060027","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -3737,8 +3745,9 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 222. (1) In der Pensionsversicherung der Arbeiter und in der Pensionsversicherung der Angestellten sind zu gewähren:
 - 1. aus dem Versicherungsfall des Alters die Alterspension;
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
-  - a) bei Invalidität die Invaliditätsrente aus der Pensionsversicherung der Arbeiter (§ 254),
-  - b) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271);
+  - a) Maßnahmen der beruflichen Rehabilitation (§§ 253e, 270a),
+  - b) bei Invalidität die Invaliditätsrente aus der Pensionsversicherung der Arbeiter (§ 254),
+  - c) bei Berufsunfähigkeit die Berufsunfähigkeitsrente aus der Pensionsversicherung der Angestellten (§ 271);
 - 3. aus dem Versicherungsfall des Todes
   - a) die Hinterbliebenenrenten (§§ 257, 259, 270),
   - b) die Abfindung (§§ 269, 270).
@@ -3750,14 +3759,15 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (Anm.: lit. c bis e aufgehoben durch BGBl. I Nr. 71/2003)
 (Anm.: lit. f aufgehoben durch BGBl. I Nr. 43/2000)
 - 2. aus den Versicherungsfällen der geminderten Arbeitsfähigkeit
-  - a) bei Dienstunfähigkeit die Knappschaftsrente (§ 277),
-  - b) bei Invalidität die Knappschaftsvollrente (§ 279);
+  - a) Maßnahmen der beruflichen Rehabilitation (§ 276e),
+  - b) bei Dienstunfähigkeit die Knappschaftsrente (§ 277),
+  - c) bei Invalidität die Knappschaftsvollrente (§ 279);
 - 3. aus dem Versicherungsfall des Todes
   - a) die Hinterbliebenenrenten (§ 282),
   - b) die Abfindung (§ 291);
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
 - 5. aus einem der Versicherungsfälle nach Z. 1 bis 3 auch das Bergmannstreuegeld (§ 281).
-(3) Die Pensionsversicherungsträger treffen überdies Maßnahmen der Rehabilitation (§ 301); sie können Maßnahmen der Gesundheitsvorsorge treffen. Nach Maßgabe des § 73 haben sie Beiträge zur Krankenversicherung der Pensionisten zu entrichten bzw. den Aufwand für diese Krankenversicherung zu tragen.
+(3) Die Pensionsversicherungsträger treffen überdies – unbeschadet der Leistung nach Abs. 1 Z 2 lit. a und Abs. 2 Z 2 lit. a aus dem Versicherungsfall der geminderten Arbeitsfähigkeit – Maßnahmen der Rehabilitation (§ 301) sowie Maßnahmen der Gesundheitsvorsorge. Nach Maßgabe des § 73 haben sie Beiträge zur Krankenversicherung der Pensionisten zu entrichten bzw. den Aufwand für diese Krankenversicherung zu tragen.
 
 ## § 223
 <!-- {"label":"§ 223","id":"NOR40134256","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
@@ -3767,7 +3777,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 1. bei Leistungen aus den Versicherungsfällen des Alters mit der Erreichung des Anfallsalters;
 - 2. bei Leistungen aus den Versicherungsfällen geminderter Arbeitsfähigkeit, und zwar
   - a) im Falle der Invalidität, Berufsunfähigkeit oder Dienstunfähigkeit mit deren Eintritt, wenn aber dieser Zeitpunkt nicht feststellbar ist, mit der Antragstellung;
-  - b) im Falle der Invaliditätsrente, Berufsunfähigkeitsrente oder der Knappschaftsvollrente, die der versicherten Ehegattin nach Vollendung ihres 55. Lebensjahres und nach dem Tode ihres Gatten gewährt wird (§§ 254 Abs. 2, 271 Abs. 2 und 279 Abs. 2), mit dem Tode des Ehegatten, wenn dieser nach Erreichung des Anfallsalters der Ehegattin liegt, sonst mit der Erreichung dieses Alters;
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 122/2011)
 - 3. bei Leistungen aus dem Versicherungsfall des Todes mit dem Tod.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 17/1969)
 (2) Der Stichtag für die Feststellung, ob der Versicherungsfall eingetreten ist und auch die anderen Anspruchsvoraussetzungen erfüllt sind, sowie in welchem Zweig der Pensionsversicherung und in welchem Ausmaß eine Leistung gebührt, ist bei Anträgen auf eine Leistung nach Abs. 1 Z 1 oder 2 der Tag der Antragstellung, wenn dieser auf einen Monatsersten fällt, sonst der dem Tag der Antragstellung folgende Monatserste. Bei Anträgen auf eine Leistung nach Abs. 1 Z 3 ist der Stichtag der Todestag, wenn dieser auf einen Monatsersten fällt, sonst der dem Todestag folgende Monatserste.
@@ -4298,7 +4308,7 @@ Für die Aufwertung dieser Beiträge ist § 248 Abs. 2 vorletzter Satz entsprech
 <!-- {"label":"§ 251a","id":"NOR40134257","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Leistungszugehörigkeit des Versicherten und Berücksichtigung von Zeiten und Beiträgen bei Erwerb von Versicherungsmonaten auch in anderen Pensionsversicherungen (Wanderversicherung, Mehrfachversicherung)**
-§ 251a. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Pensionsversicherung nach diesem Bundesgesetz als auch in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz und (oder) in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der geminderten Arbeitsfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
+§ 251a. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Pensionsversicherung nach diesem Bundesgesetz als auch in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz und (oder) in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der geminderten Arbeitsfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 253e oder des § 270a und des § 361 Abs. 1 letzter Satz nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
 (2) Liegen in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate nur in einer der im Abs. 1 genannten Pensionsversicherungen vor, so ist der Versicherte dieser Pensionsversicherung zugehörig.
 (3) Liegen in den letzten 15 Jahren vor dem Stichtag (§ 223 Abs. 2) Versicherungsmonate in mehreren der im Abs. 1 genannten Pensionsversicherungen vor, so ist der Versicherte der Pensionsversicherung, in der die größere oder größte Zahl von Versicherungsmonaten vorliegt, wenn aber die gleiche Zahl von Versicherungsmonaten vorliegt, der Pensionsversicherung zugehörig, in der der letzte Versicherungsmonat vorliegt. Liegen in den letzten 15 Jahren vor dem Stichtag keine Versicherungsmonate, so ist der Versicherte der Pensionsversicherung zugehörig, in der der letzte Versicherungsmonat vorliegt. Die Bestimmungen des § 245 Abs. 7 sind anzuwenden.
 (4) Für die Anwendung der Abs. 1 bis 3
@@ -4595,9 +4605,9 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 <!-- {"label":"§ 273","id":"NOR40134260","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Begriff der Berufsunfähigkeit.**
-§ 273. (1) Als berufsunfähig gilt der Versicherte, dessen Arbeitsfähigkeit infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten herabgesunken ist.
-(2) § 255 Abs. 4 bis 7 gilt entsprechend.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 335/1993)
+§ 273. (1) Als berufsunfähig gilt die versicherte Person, deren Arbeitsfähigkeit infolge ihres körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen einer körperlich und geistig gesunden versicherten Person von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten herabgesunken ist, wenn innerhalb der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) in zumindest 90 Pflichtversicherungsmonaten eine Erwerbstätigkeit als Angestellte/r oder nach § 255 Abs. 1 ausgeübt wurde. § 255 Abs. 2 dritter und vierter Satz sowie Abs. 2a sind anzuwenden.
+(2) Liegen die Voraussetzungen nach Abs. 1 nicht vor, so gilt die versicherte Person auch dann als berufsunfähig, wenn sie infolge ihres körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch eine Tätigkeit, die auf dem Arbeitsmarkt noch bewertet wird und die ihr unter billiger Berücksichtigung der von ihr ausgeübten Tätigkeiten zugemutet werden kann, wenigstens die Hälfte des Entgeltes zu erwerben, das eine körperlich und geistig gesunde versicherte Person regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
+(3) § 255 Abs. 3a und 3b sowie Abs. 4 bis 7 gilt entsprechend.
 
 ## § 274
 <!-- {"label":"§ 274","id":"NOR12113495","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -4642,10 +4652,11 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 
 **Knappschaftsvollrente.**
 § 279. (1) Anspruch auf Knappschaftsvollpension hat der (die) Versicherte, wenn
-- 1. die Invalidität (§ 280) voraussichtlich sechs Monate andauert oder andauern würde,
-- 2. die Wartezeit erfüllt ist (§ 236) und
-- 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Knappschaftsalterspension nach diesem Bundesgesetz erfüllt hat.
-(2) Anspruch auf Knappschaftsvollpension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
+- 1. kein Anspruch auf berufliche Rehabilitation nach § 276e in Verbindung mit § 253e Abs. 1 und 2 besteht oder die Maßnahmen der beruflichen Rehabilitation nach § 253e Abs. 3 nicht zweckmäßig oder nach § 253e Abs. 4 nicht zumutbar sind,
+- 2. die Invalidität (§ 280) voraussichtlich sechs Monate andauert oder andauern würde,
+- 3. die Wartezeit erfüllt ist (§ 236) und
+- 4. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Knappschaftsalterspension nach diesem Bundesgesetz erfüllt hat.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
 (3) Die §§ 254 Abs. 3 bis 8 und 256 sind anzuwenden.
 
 ## § 280
@@ -4943,13 +4954,14 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 **Medizinische Maßnahmen**
 § 302. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
 - 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 1a. Maßnahmen der ambulanten Rehabilitation;
 - 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel in sinngemäßer Anwendung des § 202;
-- 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z. 1 und 2 genannten Maßnahmen erforderlich sind.
+- 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z 1 bis 2 genannten Maßnahmen erforderlich sind.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 411/1996)
 In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
 (2) Die Maßnahmen nach Abs. 1 werden vom Pensionsversicherungsträger gewährt, wenn und soweit sie nicht aus einer gesetzlichen Krankenversicherung gewährt werden. Der Pensionsversicherungsträger kann die Gewährung der von einem Krankenversicherungsträger nach Maßgabe des § 154a zu erbringenden medizinischen Maßnahmen der Rehabilitation jederzeit an sich ziehen. Er tritt hinsichtlich dieser Maßnahmen dem Versicherten gegenüber in alle Pflichten und Rechte des Krankenversicherungsträgers ein, soweit die zu gewährenden Leistungen mit den medizinischen Maßnahmen der Rehabilitation in Zusammenhang stehen. Der Pensionsversicherungsträger hat in diesen Fällen dem Krankenversicherungsträger anzuzeigen, daß er von einem bestimmten Tag an die Gewährung übernimmt; von diesem Zeitpunkt an hat der Versicherte gegen den Krankenversicherungsträger keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
 (3) (Grundsatzbestimmung) Nach Art. 12 Abs. 1 Z 1 B-VG gilt als Grundsatz, dass die Unfallversicherungsträger im Rahmen der im § 148 geregelten Beziehungen zu den landesgesundheitsfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern gleichgestellt sind.
-(4) Werden Versicherte (Pensionisten) für Rechnung des Pensionsversicherungsträgers in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 7,17 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(4) Werden Versicherte (PensionsbezieherInnen) für Rechnung des Pensionsversicherungsträgers in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 154a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Pensionsversicherungsträger zu leisten und darf für jede versicherte (pensionsbeziehende) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
 
 ## § 303
 <!-- {"label":"§ 303","id":"NOR12093828","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -4975,7 +4987,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 <!-- {"label":"§ 306","id":"NOR40134274","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Übergangsgeld**
-§ 306. (1) Der Pensionsversicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der 27. Woche nach dem letztmaligen Eintritt des Versicherungsfalles der Arbeitsunfähigkeit infolge Krankheit, der mit der Gewährung dieser Maßnahmen der Rehabilitation in Zusammenhang steht. Werden in den Fällen des § 361 Abs. 1 letzter Satz medizinische oder berufliche Maßnahmen der Rehabilitation gewährt, so gebührt Übergangsgeld ab dem Zeitpunkt, in dem die Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit mangels dieser Rehabilitationsmaßnahmen angefallen wäre.
+§ 306. (1) Der Pensionsversicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der 27. Woche nach dem letztmaligen Eintritt des Versicherungsfalles der Arbeitsunfähigkeit infolge Krankheit, der mit der Gewährung dieser Maßnahmen der Rehabilitation in Zusammenhang steht. Werden berufliche Maßnahmen der Rehabilitation nach § 253e oder nach § 270a oder nach § 276e gewährt, so gebührt Übergangsgeld ab dem Stichtag für die Leistungsfeststellung (§ 223 Abs. 2).
 (2) Das Übergangsgeld gebührt monatlich im Ausmaß der Berechnungsgrundlage; Berechnungsgrundlage ist die Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit, die zu diesem Zeitpunkt gebührt hätte. Die Berechnungsgrundlage ist für die Angehörigen des Versicherten (§ 123) zu erhöhen, und zwar für den Ehegatten/die Ehegattin oder den/die eingetragene PartnerIn um 10 vH und für jeden sonstigen Angehörigen um 5 vH. Das Übergangsgeld ist unter Bedachtnahme auf § 108 Abs. 6 mit Wirksamkeit ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor zu vervielfachen.
 (3) Das Übergangsgeld nach Abs. 2 gebührt mindestens im Ausmaß des jeweils in Betracht kommenden Richtsatzes für die Ausgleichszulage; ist das sonst gebührende Krankengeld höher, gebührt das Übergangsgeld mindestens im Ausmaß dieses Betrages.
 (4) Auf das Übergangsgeld sind ein dem Versicherten gebührendes Erwerbseinkommen bzw. Geldleistungen nach dem AlVG, ausgenommen die Notstandshilfe, oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice anzurechnen. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
@@ -7093,6 +7105,7 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 ## § 459g
 <!-- {"label":"§ 459g","id":"NOR40134266","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
+**ABSCHNITT VIIIc**
 **Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges ausländischer Renten (§ 73a)**
 § 459g. (1) Die Abgabenbehörden des Bundes haben den Trägern der Sozialversicherung nach Maßgabe des Abs. 3 zu Personen, die eine ausländische Rente (§ 73a Abs. 1) beziehen oder eine solche bezogen haben und die Anspruch auf Leistungen eines Krankenversicherungsträgers haben, aus den bei ihnen vorhandenen und aus einer Abgabenerklärung unmittelbar ableitbaren Daten folgende Angaben zu übermitteln:
 - 1. Namen (Familien- oder Nachname und Vorname), Anschrift, Geburtsdatum, in- und ausländische Sozialversicherungsnummer;
@@ -10065,7 +10078,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 ## § 656
 <!-- {"label":"§ 656","id":"NOR40134268","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
-**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 92/2010**
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 92/2010**
 § 656. § 572 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2010 tritt mit 1. Jänner 2011 in Kraft.
 
 ## § 657
