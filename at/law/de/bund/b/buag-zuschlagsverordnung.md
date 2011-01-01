@@ -1,0 +1,57 @@
+---
+title: "BUAG-Zuschlagsverordnung"
+short: "BUAG-Zuschlagsverordnung"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 419/2010"
+source_id: "20007039"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# BUAG-Zuschlagsverordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40123582","since":"2011-01-01"} -->
+
+**Zuschlag – Urlaub**
+§ 1. (1) Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 2 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG) zur Bestreitung des Aufwandes für den Sachbereich der Urlaubsregelung einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Anwartschaftswoche das 11,85fache des um 25% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG, soweit Abs. 2 nicht anderes bestimmt.
+(2) Der Zuschlag gemäß Abs. 1 beträgt
+- 1. für Arbeitnehmer, für die eine kollektivvertraglich geregelte wöchentliche Normalarbeitszeit von 39 Stunden gilt, das 11,55fache
+- 2. für Arbeitnehmer, für die eine kollektivvertraglich geregelte wöchentliche Normalarbeitszeit von weniger als 39 Stunden gilt, das 11,4fache
+des um 25% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40123583","since":"2011-01-01"} -->
+
+**Anwartschaften**
+§ 2. Der Arbeitnehmer erwirbt als Anwartschaft
+- 1. bei einem Urlaubsausmaß von 30 Werktagen 649,35/1000,
+- 2. bei einem Urlaubsausmaß von 36 Werktagen 779,22/1000
+der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40123584","since":"2011-01-01"} -->
+
+**Nebenleistungen**
+§ 3. Der Gesamtbetrag der zu vergütenden Nebenleistungen gemäß § 26 Abs. 1 BUAG beträgt für Urlaubstage, die nach dem 31. Dezember 2010 liegen, 30,1% des Urlaubsentgelts.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40123585","since":"2011-01-01"} -->
+
+**Zuschlag – Winterfeiertage**
+§ 4. Der Zuschlag zum Lohn, der gemäß § 13k zur Bestreitung des Aufwands für den Sachbereich der Winterfeiertagsregelung einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Anwartschaftswoche das 1,2fache des um 20% erhöhten kollektivvertraglichen Stundenlohns gemäß § 21a Abs. 3 und 4 BUAG.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40123586","since":"2011-01-01"} -->
+
+**Zuschlag – Abfertigung**
+§ 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2011/1 bis 2011/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,4fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40123587","since":"2011-01-01"} -->
+
+**Inkrafttreten**
+§ 6. (1) Diese Verordnung tritt mit 1. Jänner 2011 in Kraft.
+(2) Mit Ablauf des 31. Dezember 2010 treten die Verordnung des Bundesministers für Wirtschaft und Arbeit betreffend die Lohnzuschläge für die Urlaubs- und die Abfertigungsregelung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz, BGBl. II Nr. 20/2001, zuletzt geändert durch die Verordnung BGBl. II Nr. 366/2009, sowie die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend die Festsetzung des Zuschlags zum Lohn für den Sachbereich der Winterfeiertagsregelung außer Kraft. Sie sind jedoch für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Anwartschaftswochen bzw. Kalenderwochen (Beschäftigungswochen), die vor dem 1. Jänner 2011 liegen, in der bis dahin geltenden Fassung weiterhin anzuwenden.
