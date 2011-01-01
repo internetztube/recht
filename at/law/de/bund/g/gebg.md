@@ -29,7 +29,7 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40105806","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40124239","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
 (2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
@@ -65,10 +65,10 @@ language_status: "official"
 (2) Die Veranlassung einer amtlichen einfachen oder vidimierten Abschrift oder die Vidimierung einer von der Partei selbst verfaßten Abschrift oder die Überreichung einer Schrift zur amtlichen Aufbewahrung ist kein amtlicher Gebrauch im Sinne des Abs. 1.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40025077","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40119816","since":"2011-01-01","amended_by":"BGBl. I Nr. 54/2010"} -->
 
 § 9. (1) Wird eine feste Gebühr, die nicht vorschriftsmäßig entrichtet wurde, mit Bescheid festgesetzt, so ist eine Gebührenerhöhung im Ausmaß von 50 vH der verkürzten Gebühr zu erheben.
-(2) Das Finanzamt kann zur Sicherung der Einhaltung der Gebührenvorschriften bei nicht ordnungsgemäßer Entrichtung oder nicht ordnungsgemäßer Gebührenanzeige bei den im Abs. 1 genannten Gebühren zusätzlich eine Erhöhung bis zu 50 vH, bei den anderen Gebühren eine Erhöhung bis zum Ausmaß der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist insbesondere zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte, ob eine Gebührenanzeige geringfügig oder beträchtlich verspätet erstattet wurde sowie, ob eine Verletzung der Gebührenbestimmungen erstmalig oder wiederholt erfolgt ist.
+(2) Das Finanzamt kann zur Sicherung der Einhaltung der Gebührenvorschriften bei nicht ordnungsgemäßer Entrichtung oder nicht ordnungsgemäßer Gebührenanzeige bei den im Abs. 1 genannten Gebühren zusätzlich eine Erhöhung bis zu 50 vH, bei den anderen Gebühren, mit Ausnahme der Wettgebühren nach § 33 TP 17 Abs. 1 Z 1, eine Erhöhung bis zum Ausmaß der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist insbesondere zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte, ob eine Gebührenanzeige geringfügig oder beträchtlich verspätet erstattet wurde sowie, ob eine Verletzung der Gebührenbestimmungen erstmalig oder wiederholt erfolgt ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40050769","since":"2007-01-01","amended_by":"BGBl. I Nr. 10/2004"} -->
@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40118959","since":"2010-07-01","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40124240","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -391,7 +391,7 @@ Tarifpost
 (3) Rechtsgeschäfte, die unter das Erbschafts- und Schenkungssteuergesetz, Grunderwerbsteuergesetz, Kapitalverkehrsteuergesetz (I. Teil Gesellschaftsteuer und II. Teil Wertpapiersteuer) oder Versicherungssteuergesetz fallen, sind von der Gebührenpflicht ausgenommen; dies gilt auch für Rechtsgeschäfte, sofern und insoweit diese unter das Stiftungseingangssteuergesetz fallen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40124241","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40124242","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 16. (1) Die Gebührenschuld entsteht, wenn die Urkunde über das Rechtsgeschäft im Inland errichtet wird,
 - 1. bei zweiseitig verbindlichen Rechtsgeschäften,
@@ -436,14 +436,14 @@ Tarifpost
 (5) Punktationen im Sinne des § 885 ABGB. sind nach ihrem Inhalte wie Urkunden über Rechtsgeschäfte gebührenpflichtig; dasselbe gilt von Entwürfen oder Aufsätzen von zweiseitig verbindlichen Rechtsgeschäften, wenn sie von beiden vertragschließenden Teilen unterzeichnet sind oder wenn sie bloß von einem Teil unterzeichnet sind und sich in den Händen des anderen Teiles befinden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40025100","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40124243","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 19. (1) Hat eine der Gebühr nach der Größe des Geldwertes unterliegende Schrift (Urkunde) mehrere einzelne Leistungen zum Inhalt oder werden in einem und demselben Rechtsgeschäfte verschiedene Leistungen oder eine Hauptleistung und Nebenleistungen bedungen, so ist die Gebühr in dem Betrage zu entrichten, der sich aus der Summe der Gebühren für alle einzelnen Leistungen ergibt. Als Nebenleistungen sind jene zusätzlichen Leistungen anzusehen, zu deren Gewährung ohne ausdrückliche Vereinbarung nach den allgemeinen Rechtsvorschriften keine Verpflichtung besteht.
 (2) Werden in einer Urkunde mehrere Rechtsgeschäfte derselben oder verschiedener Art, die nicht zusammenhängende Bestandteile des Hauptgeschäftes sind, abgeschlossen, so ist die Gebühr für jedes einzelne Rechtsgeschäft zu entrichten. Dies gilt aber nicht für die in der Urkunde über das Hauptgeschäft zwischen denselben Vertragsteilen zur Sicherung oder Erfüllung des Hauptgeschäftes abgeschlossenen Nebengeschäfte und Nebenverabredungen, gleichgültig, ob das Hauptgeschäft nach diesem Gesetz oder einem Verkehrssteuergesetz einer Gebühr oder Verkehrssteuer unterliegt.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 144/2001)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12057353","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40124244","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 20. Der Gebührenpflicht unterliegen nicht
 - 1. die am Schluß einer Urkunde über ein durch einen Bevollmächtigten eingegangenes Geschäft beigesetzte Genehmigung (Ratifikation) des Machtgebers;
@@ -480,7 +480,7 @@ Tarifpost
 § 26. Für die Bewertung der gebührenpflichtigen Gegenstände gelten, insoweit nicht in den Tarifbestimmungen abweichende Bestimmungen getroffen sind, die Vorschriften des Bewertungsgesetzes 1955, BGBl. Nr. 148, mit der Maßgabe, daß bedingte Leistungen und Lasten als unbedingte, betagte Leistungen und Lasten als sofort fällige zu behandeln sind und daß bei wiederkehrenden Leistungen die Anwendung der Bestimmungen des § 15 Abs. 1 über den Abzug der Zwischenzinsen unter Berücksichtigung von Zinseszinsen und des § 16 Abs. 3 des vorerwähnten Gesetzes ausgeschlossen ist. (BGBl. Nr. 7/1951, Art. I Z 7; BGBl. Nr. 116/1957, Z 2; BGBl. Nr. 148/1955, § 86 Abs. 2 und 3.)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40068109","since":"2005-10-01","amended_by":"BGBl. I Nr. 105/2005"} -->
+<!-- {"label":"§ 28","id":"NOR40119818","since":"2011-01-01","amended_by":"BGBl. I Nr. 54/2010"} -->
 
 § 28. (1) Zur Entrichtung der Gebühren sind verpflichtet:
 - 1. Bei zweiseitig verbindlichen Rechtsgeschäften,
@@ -489,7 +489,7 @@ Tarifpost
 - 2. bei einseitig verbindlichen Rechtsgeschäften derjenige, in dessen Interesse die Urkunde ausgestellt ist;
 - 3. bei Gedenkprotokollen jene Personen, von denen in dem Protokolle bekundet wird, daß sie das Rechtsgeschäft abgeschlossen oder von dem Abschlusse des Rechtsgeschäftes Mitteilung gemacht haben.
 (2) Zur Entrichtung der Gebühr bei Wechseln sind der Aussteller, der Akzeptant und jeder Inhaber eines Wechsels zur ungeteilten Hand verpflichtet.
-(3) Zur Entrichtung der Gebühr bei Wetten anlässlich sportlicher Veranstaltungen sind die Vertragsteile und der Vermittler der Wetten und bei Glücksspielen (§ 1 Abs. 1 GSpG) die Vertragsteile sowie die Veranstalter, die Glücksspiele organisieren, zur ungeteilten Hand verpflichtet. Bei Wetten und Glücksspielen hat der Veranstalter und der Vermittler die Gebühr unmittelbar zu entrichten (§ 31 Abs. 3). Als Vermittlung im Sinne dieser Bestimmung gilt jedenfalls die Annahme und die Weiterleitung von Wetteinsätzen sowie die Mitwirkung am Zustandekommen der Wette auf andere Art und Weise.
+(3) Zur Entrichtung der Gebühr bei Wetten im Sinne des § 33 TP 17 Abs. 1 Z 1 sind die Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, zur ungeteilten Hand verpflichtet. Die Gebühr ist von diesen Personen unmittelbar zu entrichten (§ 31 Abs. 3). Als Vermittlung im Sinne dieser Bestimmung gilt jedenfalls die Annahme und die Weiterleitung von Wetteinsätzen sowie die Mitwirkung am Zustandekommen der Wette auf andere Art und Weise.
 (4) Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, sowie die übrigen zur unmittelbaren Gebührenentrichtung verpflichteten Personen haben besondere Aufzeichnungen zu führen, aus denen die für die Berechnung der Gebühr erforderlichen Grundlagen zu entnehmen sind.
 (5) Bei Geschäften, die von zwei Teilen geschlossen werden, von denen der eine Teil von der Gebührenentrichtung befreit ist, dem anderen Teil aber diese Befreiung nicht zukommt, sind die Gebühren von dem nicht befreiten Teile zur Gänze zu entrichten.
 (6) Trifft die Verpflichtung zur Gebührenentrichtung zwei oder mehrere Personen, so sind sie zur ungeteilten Hand verpflichtet.
@@ -511,7 +511,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 30. Für die Gebühr haften neben den Gebührenschuldnern die übrigen am Rechtsgeschäft beteiligten Personen sowie bei nicht ordnungsgemäßer Gebührenanzeige alle sonst gemäß § 31 Abs. 2 zur Gebührenanzeige verpflichteten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12057356","since":"1999-07-01","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 31","id":"NOR40124245","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bis zum 15. Tag des auf den Kalendermonat, in dem die Gebührenschuld entstanden ist, zweitfolgenden Monats mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt, bei dem die Anzeige erstattet wurde, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen. Gleichschriften, die zur ordnungsgemäßen Gebührenanzeige verwendet werden, sind von den Gebühren befreit.
 (2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Verpflichtung zur Selbstberechnung (§ 33 Tarifpost 5 Abs. 5) oder die Bewilligung zur Selbstberechnung (§ 3 Abs. 4) oder wird von der Befugnis zur Selbstberechnung (§ 3 Abs. 4a) Gebrauch gemacht, so entfällt für die übrigen die Anzeigepflicht.
@@ -523,7 +523,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40112855","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 33","id":"NOR40124246","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -694,7 +694,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 - 4. Finanzwechsel und deren Prolongationen über Forderungen aus Ausfuhrgeschäften und Kreditverträgen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, sofern sie von einem Bevollmächtigten des Bundes im Sinne des § 5 Abs. 1 Ausfuhrförderungsgesetz 1981 mit einem Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12042979","since":"1963-06-02","amended_by":"BGBl. Nr. 115/1963"} -->
+<!-- {"label":"§ 34","id":"NOR40124247","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **IV. Abschnitt.**
 **Schlußbestimmungen.**
@@ -703,7 +703,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (3) (Anm.: Aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40109076","since":"2009-08-19","amended_by":"BGBl. I Nr. 79/2009"} -->
+<!-- {"label":"§ 35","id":"NOR40130702","since":"2011-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
