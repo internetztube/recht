@@ -273,10 +273,9 @@ haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b einschließlich e
 **Strafbestimmungen**
 § 14. (1) Wer
 - 1. Tabakerzeugnisse entgegen § 2 in Verkehr bringt,
-- 1a. entgegen § 7a Tabakerzeugnisse in das Inland verbringt oder im Inland in Gewahrsame hält,
+- 1a. (Anm.: Tritt mit Ablauf des 31.12.2010 außer Kraft.)
 - 2. gegen die Meldepflicht gemäß § 8 verstößt oder
-- 3. entgegen § 11 Werbung oder Sponsoring betreibt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfall bis zu 14 530 Euro zu bestrafen.
+- 3. entgegen § 11 Werbung oder Sponsoring betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 260 Euro, im Wiederholungsfall bis zu 14 530 Euro zu bestrafen.
 (2) Tabakerzeugnisse, die den Gegenstand einer nach Abs. 1 strafbaren Handlung bilden, sind einzuziehen, es sei denn, es ist gewährleistet, daß sie nicht unter Verletzung der Bestimmungen dieses Bundesgesetzes und seiner Verordnungen in Verkehr gebracht werden.
 (3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, daß der Hersteller oder Importeur von Tabakerzeugnissen die Vorschriften der §§ 3 bis 7 oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen.
 (4) Wer als Inhaber gemäß § 13c Abs. 1 gegen eine der im § 13c Abs. 2 festgelegten Obliegenheiten verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2000 Euro, im Wiederholungsfall bis zu 10 000 Euro zu bestrafen.
