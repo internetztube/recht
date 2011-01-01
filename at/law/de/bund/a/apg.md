@@ -172,7 +172,7 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (3) Die Übertragung der Teilgutschrift ist längstens bis zur Vollendung des 7. Lebensjahres des Kindes bei jenem Pensionsversicherungsträger zu beantragen, dem die antragstellende Person leistungszugehörig ist. Dem Antrag muss eine Vereinbarung der Eltern (Stiefeltern, Wahleltern, Pflegeeltern) über die Übertragung zugrunde liegen. Ein Widerruf der Übertragung ist unzulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40120613","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40125156","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **ABSCHNITT 4**
 **Parallelrechnung**
@@ -195,20 +195,20 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
     - cc) bei Bezug von Notstandshilfe oder erweiterter Überbrückungshilfe für den Zeitraum von 1996 bis 2004 92% des Wertes nach lit. aa;
     - dd) bei Bezug einer Beihilfe zur Deckung des Lebensunterhaltes für Zeiträume vor dem Jahr 2005 100% des Wertes nach lit. aa;
 - 2. werden Ersatzzeiten nach § 227 Abs. 1 Z 9 ASVG wie Zeiten der Pflichtversicherung behandelt, wobei als Beitragsgrundlage die tatsächliche Beitragsgrundlage gilt;
-- 3. werden die Beitragsgrundlagen für die nach § 229b ASVG (§ 116c GSVG, § 107c BSVG) als Beitragszeiten der freiwilligen Versicherung geltenden Ersatzzeiten nach § 227 Abs. 1 Z 1 ASVG (§ 116 Abs. 7 GSVG, § 107 Abs. 7 BSVG) der Teilgutschrift jenes Kalenderjahres zugerechnet, für das die Beiträge nach § 227 Abs. 3 und 4 ASVG (§ 116 Abs. 9 und 10 GSVG, § 107 Abs. 9 und 10 BSVG) entrichtet wurden; die Bewertung dieser Beitragsgrundlagen ergibt sich aus der Anlage 2 zu diesem Bundesgesetz;
+- 3. werden die Beitragsgrundlagen für die nach § 229b ASVG (§ 116c GSVG, § 107c BSVG) als Beitragszeiten der freiwilligen Versicherung geltenden Ersatzzeiten nach § 227 Abs. 1 Z 1 ASVG (§ 116 Abs. 7 GSVG, § 107 Abs. 7 BSVG) der Teilgutschrift jenes Kalenderjahres zugerechnet, für das die Beiträge nach § 227 Abs. 3 und 4 ASVG (§ 116 Abs. 9 und 10 GSVG, § 107 Abs. 9 und 10 BSVG) entrichtet wurden; die Bewertung dieser Beitragsgrundlagen ergibt sich aus der Anlage 2 zu diesem Bundesgesetz, wobei die dem jeweiligen Jahr zugeordneten Beträge für Studien- und Schulzeiten zusammenzurechnen sind, wenn die Beitragsentrichtung nach Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 111/2010 beantragt wird;
 - 4. wird die Beitragsgrundlage für Zeiten der Pflichtversicherung auf Grund des Bezuges von Teilentgelt aus der um ein Sechstel ihres Betrages erhöhten Tagesbeitragsgrundlage (§ 242 Abs. 2 Z 1 ASVG) des Beitragsjahres, in das der Beginn des Bezuges fällt, gebildet; kann für dieses Jahr keine Tagesbeitragsgrundlage festgestellt werden, so ist die Tagesbeitragsgrundlage des vorangegangenen Jahres maßgebend;
-- 5. wird die Beitragsgrundlage für Beitragszeiten der Pflichtversicherung vor dem 1. Jänner 1972 aus der tatsächlichen Beitragsgrundlage gebildet; kann diese nicht ermittelt werden, so gilt der in der Anlage zu diesem Bundesgesetz festgelegte Betrag, der entsprechend abzuwerten ist, als Beitragsgrundlage;
+- 5. wird die Beitragsgrundlage für Beitragszeiten der Pflichtversicherung vor dem 1. Jänner 1972 aus der tatsächlichen Beitragsgrundlage gebildet; kann diese nicht ermittelt werden, so gilt der in der Anlage 3 zu diesem Bundesgesetz festgelegte Betrag, der entsprechend abzuwerten ist, als Beitragsgrundlage;
 - 6. werden die Beitragsgrundlagen für Zeiten nach § 107 Abs. 1 Z 1 in Verbindung mit Abs. 4 und 5 BSVG aus den abgewerteten Beitragsgrundlagen für die ersten drei nach dem Jahr 1972 liegenden Jahre gebildet;
 - 7. werden die Beitragsgrundlagen für Zeiten nach § 116 Abs. 1 Z 1 GSVG aus den im Einkommensteuerbescheid ausgewiesenen Einkünften gebildet; kann dies nicht geschehen, so ist Z 6 sinngemäß anzuwenden; die Beitragsgrundlage darf die jeweilige Mindestbeitragsgrundlage nicht unterschreiten und die jeweilige Höchstbeitragsgrundlage nicht überschreiten;
 - 8. werden die Beitragsgrundlagen für Zeiten nach § 239 GSVG und nach § 20 FSVG aus den für das Jahr 1979 geltenden Beitragsgrundlagen, die entsprechend abzuwerten sind, gebildet;
-- 9. werden die Beitragsgrundlagen für Zeiten nach Art. VII der 32. Novelle zum ASVG, BGBl. Nr. 704/1976, und für Zeiten nach Art. VII der 33. Novelle zum ASVG, BGBl. Nr. 684/1978, aus den für das Jahr 1977 geltenden Beitragsgrundlagen, die entsprechend ab- oder aufzuwerten sind, gebildet (Anlage zu diesem Bundesgesetz);
+- 9. werden die Beitragsgrundlagen für Zeiten nach Art. VII der 32. Novelle zum ASVG, BGBl. Nr. 704/1976, und für Zeiten nach Art. VII der 33. Novelle zum ASVG, BGBl. Nr. 684/1978, aus den für das Jahr 1977 geltenden Beitragsgrundlagen, die entsprechend ab- oder aufzuwerten sind, gebildet (Anlage 4 zu diesem Bundesgesetz);
 - 10. werden neutrale Zeiten des Krankengeldbezuges (§ 234 Abs. 1 Z 5 ASVG) und des Geldleistungsbezuges wegen Arbeitslosigkeit (§ 234 Abs. 1 Z 6 lit. a ASVG), soweit sich diese nicht mit Ersatzzeiten nach § 227 Abs. 1 Z 5 und 6 ASVG decken, wie Versicherungszeiten auf Grund einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. b und c ASVG behandelt, wobei sich die Beitragsgrundlage nach Z 1 lit. c richtet;
 - 11. werden die Beitragsgrundlagen für Zeiten nach § 35 AMSG vor dem 1. Jänner 2004 nach Z 1 lit. d sublit. dd gebildet;
 - 12. ist für Personen, die vor dem 1. Jänner 2002 auf Grund einer Tätigkeit in den Gemeinden Jungholz und Mittelberg Beitragsmonate erworben haben, die bei der Bemessung der Leistungen aus der gesetzlichen Unfallversicherung oder Pensionsversicherung zu berücksichtigen sind, § 594 Abs. 4 ASVG (§ 290 Abs. 4 GSVG, § 279 Abs. 7 BSVG) entsprechend anzuwenden.
 (3) Bei der Berechnung der Altpension werden Versicherungszeiten auf Grund einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis g ASVG, nach § 3 Abs. 3 GSVG und nach § 4a BSVG wie die entsprechenden Ersatzzeiten nach den §§ 227 und 227a ASVG, nach den §§ 116 und 116a GSVG und nach den §§ 107 und 107a BSVG behandelt. Überdies ist bei der Berechnung der Altpension § 243 Abs. 1 Z 1 und Abs. 2 ASVG in der am 31. Dezember 2004 geltenden Fassung weiterhin anzuwenden.
-(4) Wird von einer in Abs. 1 genannten Person, die nach § 607 Abs. 10 ASVG (§ 298 Abs. 10 GSVG, § 287 Abs. 10 BSVG) eine vorzeitige Alterspension erst nach Vollendung des 62. Lebensjahres in Anspruch nehmen könnte, eine Alterspension nach § 4 Abs. 2 beansprucht, so ist bei der Berechnung der Altpension die Verminderung der Leistung wie folgt durchzuführen:
-- 1. für jeden Monat, der zwischen dem Anfallsalter nach § 607 Abs. 10 ASVG (§ 298 Abs. 10 GSVG, § 287 Abs. 10 BSVG) und dem Regelpensionsalter liegt, ist die Leistung unter Anwendung des § 261 Abs. 4 ASVG (§ 139 Abs. 4 GSVG, § 130 Abs. 4 BSVG) in Verbindung mit § 607 Abs. 23 ASVG (§ 298 Abs. 18 GSVG, § 287 Abs. 18 BSVG) zu vermindern;
-- 2. für jeden Monat, der zwischen dem Pensionsantritt und dem Anfallsalter nach § 607 Abs. 10 ASVG (§ 298 Abs. 10 GSVG, § 287 Abs. 10 BSVG) liegt, ist die Leistung um 0,175% zu vermindern.
+(4) Wird von einer in Abs. 1 genannten Person eine Korridorpension (§ 4 Abs. 2) beansprucht, so ist bei der Berechnung der Altpension die Leistung für jeden Monat, der zwischen dem Pensionsantritt und dem Regelpensionsalter liegt, zu vermindern, und zwar
+- 1. unter Anwendung des § 261 Abs. 4 ASVG (§ 139 Abs. 4 GSVG, § 130 Abs. 4 BSVG) in Verbindung mit § 607 Abs. 23 ASVG (§ 298 Abs. 18 GSVG, § 287 Abs. 18 BSVG) und
+- 2. um 0,175 %.
 (5) Die Parallelrechnung hat zu entfallen, wenn
 - 1. der Anteil der APG-Versicherungsmonate an den Gesamtversicherungsmonaten oder
 - 2. der Anteil der Altversicherungsmonate an den Gesamtversicherungsmonaten
@@ -217,7 +217,7 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 (7) Im Fall der Inanspruchnahme einer Schwerarbeitspension nach § 4 Abs. 3 ist diese als APG-Pension nach § 5 und die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach dem ASVG oder GSVG oder BSVG als Altpension zu berechnen, wenn die Parallelrechnung anzuwenden ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40071311","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 16","id":"NOR40134469","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **ABSCHNITT 5**
 **In-Kraft-Treten und Übergangsbestimmungen**
@@ -421,7 +421,7 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 | 1977: | 415,26 | 290,69 | 1978 | 318,89 |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40060245","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40134470","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Anlage 5**
 **Zu § 16 Abs. 7 APG**

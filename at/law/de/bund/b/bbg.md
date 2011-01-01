@@ -96,7 +96,7 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 60/2001)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40100640","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40124746","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 9. (1) Dem Beirat gehören als stimmberechtigte Mitglieder an:
 - 1. der Vorsitzende,
@@ -106,16 +106,17 @@ language_status: "official"
 - 5. ein Vertreter des Hauptverbandes der österreichischen Sozialversicherungsträger,
 - 6. je drei Vertreter der Dienstgeber- und Dienstnehmerorganisationen,
 - 7. sieben Vertreter der organisierten Behinderten und der organisierten Kriegsopfer,
-- 8. der Behindertenanwalt (§ 13b).
+- 8. der Behindertenanwalt (§ 13b),
+- 9. ein Vertreter des Österreichischen Seniorenrates.
 (2) Den Vorsitz führt der Bundesminister für Arbeit und Soziales oder ein von ihm aus dem Stande der Bediensteten des Bundesministeriums für Arbeit und Soziales bestellter Vertreter.
 (3) Der Vorsitzende ist berechtigt, Fachleute mit beratender Stimme beizuziehen. Sind Fragen zu behandeln, durch welche die Zuständigkeit eines Bundesministeriums berührt wird, das nicht im Abs. 1 Z 3 angeführt ist, so hat der Vorsitzende auch einen Vertreter dieses Bundesministeriums als stimmberechtigtes Mitglied beizuziehen.
 (4) Die Funktionsperiode des Beirates beträgt vier Jahre. Nach Ablauf der Funktionsperiode hat der alte Beirat die Geschäfte so lange weiterzuführen, bis der neue Beirat zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Beirat zählt auf die vierjährige Funktionsperiode des neuen Beirates.
 (5) Die Bürogeschäfte des Beirates sind vom Bundesministerium für Arbeit und Soziales zu führen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12116479","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
+<!-- {"label":"§ 10","id":"NOR40124747","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§ 10. (1) Die im § 9 Abs. 1 Z 2 bis 7 genannten Mitglieder werden vom Bundesminister für Arbeit und Soziales in den Beirat berufen. Das Vorschlagsrecht steht zu:
+§ 10. (1) Die im § 9 Abs. 1 Z 2 bis 7 und Z 9 genannten Mitglieder werden vom Bundesminister für Arbeit und Soziales in den Beirat berufen. Das Vorschlagsrecht steht zu:
 - 1. Für die im § 9 Abs. 1 Z 2 genannten Mitglieder den Klubs der im Nationalrat vertretenen Parteien, und wenn kein Klub vorhanden ist, den Abgeordneten der Partei gemeinsam;
 - 2. für die im § 9 Abs. 1 Z 3 und Abs. 3 genannten Mitglieder den zuständigen Bundesministern;
 - 3. für die im § 9 Abs. 1 Z 4 genannten Mitglieder den Bundesländern gemeinsam;
@@ -378,44 +379,6 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 § 35. (1) Der Aufwand, der dem Fonds für die Abgeltung der Mehrbelastungen nach diesem Abschnitt erwächst, ist vom Bund insoweit zu ersetzen, als er den von der Allgemeinen Unfallversicherungsanstalt für Zwecke der Abgeltung von Aufwendungen nach diesem Abschnitt bis zum 31. Dezember 2003 geleisteten Beitrag übersteigt, wobei bedarfsgerechte Vorschüsse zu leisten sind.
 (2) Der Fonds ist verpflichtet, die Mittel für die Abgeltung der Mehrbelastungen nach diesem Abschnitt von den übrigen Fondsmitteln zu trennen und in einem gesonderten Verrechnungskreis darzustellen. Die Abrechnung hat mit dem Rechnungsabschluss zu erfolgen.
 
-## § 36
-<!-- {"label":"§ 36","id":"NOR40059705","since":"2005-01-01"} -->
-
-**Abschnitt V**
-**Abgeltung der Normverbrauchsabgabe**
-**Voraussetzungen**
-§ 36. (1) Bei der Lieferung von Kraftfahrzeugen für behinderte Menschen ist die Belastung, die sich aus dem Normverbrauchsabgabegesetz 1991, BGBl. Nr. 695, ergibt, bei Vorliegen folgender Voraussetzungen auf Antrag vom Bundesamt für Soziales und Behindertenwesen aus dem Unterstützungsfonds für Menschen mit Behinderung abzugelten:
-- 1. Zulassung des Kraftfahrzeuges für den behinderten Menschen;
-- 2. eigene Lenkerberechtigung des behinderten Menschen; von einem behinderten Menschen, der keine Lenkerberechtigung erlangen kann, ist glaubhaft zu machen, dass das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird;
-- 3. Nachweis der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung durch
-  - - einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159;
-  - - die Eintragung einer dauernden starken Gehbehinderung oder der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder Blindheit im Behindertenpass gemäß §§ 40ff;
-- 4. Nachweis über den durch den behinderten Menschen erfolgten Erwerb des Kraftfahrzeuges; im Falle eingeschränkter Geschäftsfähigkeit des behinderten Menschen ist glaubhaft zu machen, dass das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird.
-(2) Gemeinnützigen Vereinen mit Sitz im Bundesgebiet ist auf Antrag die Belastung, die sich aus dem Normverbrauchsabgabegesetz 1991 ergibt, abzugelten, wenn der Nachweis erbracht wird, dass das Kraftfahrzeug überwiegend zur Beförderung von behinderten Menschen verwendet wird.
-(3) Der Berechnung der Belastung ist der Kaufpreis des Kraftfahrzeuges bis zu einem Betrag von 20 000 Euro zuzüglich der Kosten für die durch die Behinderung notwendige Zusatzausstattung zu Grunde zu legen.
-(4) Ein neuerlicher Antrag auf Abgeltung der Normverbrauchsabgabe ist, sofern nicht besonders berücksichtigungswürdige Umstände vorliegen, erst nach Ablauf von fünf Jahren zulässig. Für die Berechnung dieser Frist sind die Daten der Zulassung der Kraftfahrzeuge maßgebend.
-(5) Sofern sich aus der Anwendung des Abs. 1 besondere Härten ergeben, kann der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz auf Antrag eine gleichartige Leistung als Ausgleich gewähren.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR40059706","since":"2005-01-01"} -->
-
-**Aufwandersatz durch den Bund**
-§ 37. Der Aufwand, der dem Fonds für die Abgeltung der Belastung nach § 36 erwächst, ist vom Bund zu ersetzen, wobei bedarfsgerechte Vorschüsse zu leisten sind.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40059707","since":"2005-01-01"} -->
-
-**Anträge, Verfahren**
-§ 38. (1) Anträge auf Abgeltung der sich aus dem Normverbrauchsabgabegesetz 1991 ergebenden Belastung sind unter Anschluss der erforderlichen Nachweise beim Bundesamt für Soziales und Behindertenwesen einzubringen.
-(2) Auf das Verfahren zur Abgeltung der sich aus dem Normverbrauchsabgabegesetz 1991 ergebenden Belastung finden die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, mit der Maßgabe Anwendung, dass die Berufungsfrist sechs Wochen beträgt.
-(3) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen gemäß § 36 entscheidet die Bundesberufungskommission nach dem Bundesberufungskommissionsgesetz, BGBl. I Nr. 150/2002.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR40059749","since":"2005-01-01"} -->
-
-**Anwendung anderer Bestimmungen**
-§ 39. § 22 Abs. 2 Z 1 und § 30 sind bei Entscheidungen gemäß § 36 anzuwenden. § 41 Abs. 3 und § 45 Abs. 4 gelten sinngemäß.
-
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR12116489","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
 
@@ -468,12 +431,12 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Wenn der Behindertenpaß gemäß Abs. 1 ungültig ist oder der Verlust des Behindertenpasses glaubhaft gemacht wurde, ist ein neuer Behindertenpaß auszustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40035678","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 45","id":"NOR40124748","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 45. (1) Anträge auf Ausstellung eines Behindertenpasses, auf Vornahme einer Zusatzeintragung oder auf Einschätzung des Grades der Behinderung sind unter Anschluß der erforderlichen Nachweise bei dem Bundesamt für Soziales und Behindertenwesen einzubringen.
 (2) Ein Bescheid ist nur dann zu erteilen, wenn einem Antrag gemäß Abs. 1 nicht stattgegeben oder der Paß eingezogen wird.
 (3) (Verfassungsbestimmung) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen gemäß Abs. 2 entscheidet die Bundesberufungskommission nach dem Bundesberufungskommissionsgesetz, BGBl. I Nr. 150/2002.
-(4) Gegen die Entscheidung der Bundesberufungskommission ist eine weitere Berufung unzulässig. Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Bundessozialamtes oder der Bundesberufungskommission Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen.
+(4) Gegen die Entscheidung der Bundesberufungskommission ist eine weitere Berufung unzulässig. Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Bundessozialamtes oder der Bundesberufungskommission Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40059751","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
@@ -549,13 +512,14 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (13) § 9 Abs. 1, § 10 Abs. 1, § 45 Abs. 4 und § 55 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. Der Abschnitt V samt Überschriften tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40120873","since":"2010-09-01","amended_by":"BGBl. I Nr. 81/2010"} -->
+<!-- {"label":"§ 55","id":"NOR40124750","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 55. (1) Abschnitt IVa dieses Bundesgesetzes gilt für Personen, die einen Rentenanspruch aus der gesetzlichen Unfallversicherung oder einer gesetzlichen Unfallversorgung aus einem spätestens am 31. Dezember 2003 eingetretenen Versicherungsfall haben.
 (2) Ansuchen an den Nationalfonds, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2001 beim Bundesamt für Soziales und Behindertenwesen eingelangt sind, gelten nach Inkrafttreten dieses Bundesgesetzes als Ansuchen an den Unterstützungsfonds für Menschen mit Behinderung.
 (3) Die Bestimmung des § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 ist auf zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Berufungsverfahren nicht anzuwenden. Diese Verfahren sind vom zuständigen Landeshauptmann unter Zugrundelegung der bis zum 31. Dezember 2002 geltenden Vorschriften zu Ende zu führen.
 (4) Die Bestimmung des § 41 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2010 ist auf zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren nicht anzuwenden. Diese Verfahren sind unter Zugrundelegung der bis zum 31. August 2010 geltenden Vorschriften zu Ende zu führen. Dies gilt bis 31. August 2013 auch für Verfahren nach §§ 40ff, sofern zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes ein rechtskräftiger Bescheid nach §§ 40ff oder auf Grund der Bestimmungen des § 14 des Behinderteneinstellungsgesetzes vorliegt.
 (5) Im Falle eines Antrages auf Neufestsetzung des Grades der Behinderung nach Ablauf des 31. August 2013 hat die Einschätzung unter Zugrundelegung der Bestimmungen der Einschätzungsverordnung (BGBl. II Nr. 261/2010) zu erfolgen. Im Falle einer von Amts wegen durchgeführten Nachuntersuchung bleibt – bei objektiv unverändertem Gesundheitszustand – der festgestellte Grad der Behinderung unberührt.
+(6) Verfahren gemäß § 36, die am 31. Dezember 2010 beim Bundessozialamt oder der Bundesberufungskommission anhängig sind, sind nach den bis zum 31. Dezember 2010 geltenden Vorschriften zu Ende zu führen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40100646","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
