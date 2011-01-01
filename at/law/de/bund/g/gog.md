@@ -193,7 +193,7 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (3) Der Präsident des Gerichtshofes erster Instanz kann aus dienstlichen Interessen vom Abs. 2 abweichende Vertretungsregelungen treffen. Erforderlichenfalls kann er auch Richter anderer Gerichte desselben Gerichtshofsprengels mit der Vertretung in Justizverwaltungsangelegenheiten betrauen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40050367","since":"2005-01-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40124615","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 26. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Bezirksgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der Leiter der einzelnen Gerichtsabteilungen erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind.
 (2) Für die systemisierten Richterplanstellen - abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung - sind Gerichtsabteilungen zu eröffnen. Weder für die Sprengelrichter (§ 65a RDG) noch für die Vertretungsrichter (§ 77 Abs. 3 bis 6 und 8 RDG) dürfen eigene Gerichtsabteilungen eröffnet werden.
@@ -202,7 +202,7 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (4) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Gerichtsabteilungen zu enthalten, wobei für jeden Leiter einer Gerichtsabteilung eine ausreichende Zahl von Vertretern und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind. Sind bei einem Bezirksgericht nicht so viele Richter ernannt, als Vertreter erforderlich sind, sind - vorbehaltlich des § 77 Abs. 2 des Richterdienstgesetzes - aus dem Kreise der nach § 77 Abs. 3 des Richterdienstgesetzes heranzuziehenden Richter Vertreter zu bestimmen.
 (5) Bei Bezirksgerichten, bei denen nur eine Richterplanstelle systemisiert ist, sind für kürzere Vertretungen - abweichend vom Abs. 4 - Richter benachbarter Bezirksgerichte gemäß § 77 Abs. 2 des Richterdienstgesetzes als Vertreter zu bestimmen. Für Bezirksgerichte, bei denen nicht mehr als zwei volle Richterplanstellen systemisiert sind, gilt dies mit der Maßgabe, daß in der Reihenfolge der Vertretung zunächst die Richter desselben Bezirksgerichtes zu bestimmen sind.
 (6) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die sexuelle Integrität und Selbstbestimmung (§§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen.
-(7) Die Jugendstrafsachen, die Jugendschutzsachen, die Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG) und die Pflegschaftssachen von Minderjährigen, bei denen aus einem bestimmten Anlass eine Gefährdung der persönlichen Entwicklung zu besorgen ist, sind derart denselben Gerichtsabteilungen zuzuweisen, dass alle dieselbe Person betreffenden Angelegenheiten zu einer Gerichtsabteilung gehören. Eine weitere derartige Gerichtsabteilung darf nur dann eröffnet werden, wenn in den schon bestehenden Gerichtsabteilungen eine Auslastung von zumindest jeweils 50 vH in diesen Geschäftssparten verbleibt. Nach Tunlichkeit sind diesen Gerichtsabteilungen auch die sonstigen Pflegschaftssachen von Minderjährigen zuzuweisen.
+(7) Die Jugendstrafsachen und die Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG) sind denselben Gerichtsabteilungen zuzuweisen. Eine weitere derartige Gerichtsabteilung darf nur dann eröffnet werden, wenn in den schon bestehenden Gerichtsabteilungen eine Auslastung von zumindest 50 vH in diesen Geschäftssparten verbleibt.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR12017347","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -268,14 +268,14 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (3) Falls der Präsident verhindert ist, seinen Aufgaben nach Abs. 1 nachzukommen, oder falls die Planstelle des Präsidenten nicht besetzt ist, obliegen die Aufgaben nach Abs. 1 dem Vizepräsidenten (bei mehreren Vizepräsidenten bestimmt sich die Reihenfolge nach § 36 Abs. 3 des Richterdienstgesetzes), in Ermangelung eines Vizepräsidenten dem nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richter, sofern nicht der Präsident des Oberlandesgerichtes aus dienstlichen Interessen eine andere Anordnung trifft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40072330","since":"2006-07-01","amended_by":"BGBl. I Nr. 7/2006"} -->
+<!-- {"label":"§ 32","id":"NOR40124616","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 32. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Gerichtshof zufallenden gerichtlichen Geschäfte sind jeweils für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung aller Richter des Gerichtshofes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 31 Abs. 2) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind. Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
 (2) Gerichtsabteilungen dürfen nur nach Maßgabe der systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung eröffnet werden. Weder für die Sprengelrichter noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Richter dürfen eigene Gerichtsabteilungen eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, daß der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
 (3) Bei Senatsabteilungen, in denen neben dem Vorsitzenden mehr als zwei weitere Richter tätig sind, hat die Geschäftsverteilung festzulegen, nach welchen generellen Grundsätzen der jeweils zur Entscheidung der Sache im Einzelfall zuständige Senat zu bilden ist. Innerhalb dieses Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat - unter Bedachtnahme auf seine Aufgaben als Vorsitzender - zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen.
 (4) Bei den Landesgerichten sind die im § 26 Abs. 3 und 3a genannten familienrechtlichen Angelegenheiten demselben Rechtsmittelsenat zuzuweisen; § 26 Abs. 3 (Anm. 1) zweiter Satz ist sinngemäß anzuwenden.
 (5) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die sexuelle Integrität und Selbstbestimmung (§§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen. Nach Maßgabe des Geschäftsumfanges dieser Strafsachen können sie auch zwei oder mehreren Gerichtsabteilungen zugewiesen werden
-(6) Die Jugendstrafsachen, die Jugendschutzsachen und die Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG) sind derselben Gerichtsabteilung zuzuweisen. Eine weitere derartige Gerichtsabteilung darf nur dann eröffnet werden, wenn in den schon bestehenden Gerichtsabteilungen eine Auslastung von zumindest 50 vH in diesen Geschäftssparten verbleibt.
+(6) Die Jugendstrafsachen und die Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG) sind derselben Gerichtsabteilung zuzuweisen. Eine weitere derartige Gerichtsabteilung darf nur dann eröffnet werden, wenn in den schon bestehenden Gerichtsabteilungen eine Auslastung von zumindest 50 vH in diesen Geschäftssparten verbleibt.
 (7) Rechtsstreitigkeiten nach dem vierten Abschnitt des sechsten Teils der Zivilprozessordnung, RGBl. Nr. 113/1895, sind tunlichst derselben Gerichtsabteilung zuzuweisen.
 _____________________________
 (Anm. 1: Art. IX Z 2 der Erweiterten Wertgrenzen-Novelle 1997, BGBl. I Nr. 140/1997, lautet: „Im § 32 Abs. 4 wird das Zitat „§ 26 Abs. 3“ durch das Zitat „§ 26 Abs. 3 und 3a“ ersetzt.“. Diese Novellierungsanordnung bezieht sich ihrem Inhalt nach nur auf den ersten Halbsatz des Abs. 4 (Redaktionsversehen; siehe die Regierungsvorlage, TGÜ, Seite 103).
@@ -569,9 +569,9 @@ Dem Justizminister steht die unmittelbare Dienstaufsicht über die Oberlandesger
 Der Oberste Gerichts- und Cassationshof ist befugt, anlässlich der Ausübung seines richterlichen Amtes wahrgenommene Gebrechen im Geschäftsgange der Gerichte erster und zweiter Instanz zu rügen und dem Justizminister von den wahrgenommenen Gebrechen und von den zu deren Abstellung dienlichen Anordnungen Mittheilung zu machen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12014799","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 78","id":"NOR40124617","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§. 78.
+**§. 78.**
 (1) Beschwerden der Beteiligten wegen Verweigerung oder Verzögerung der Rechtspflege können,
 - 1. soweit sie Richter eines Bezirksgerichtes betreffen, beim Vorsteher des Bezirksgerichtes,
 - 2. soweit sie den Vorsteher eines Bezirksgerichtes oder Richter des Gerichtshofes erster Instanz betreffen, beim Präsidenten dieses Gerichtshofes und
@@ -579,7 +579,13 @@ Der Oberste Gerichts- und Cassationshof ist befugt, anlässlich der Ausübung se
 angebracht werden. Alle nicht offenbar ungegründeten Beschwerden sind dem betreffenden Gerichte oder richterlichen Beamten mit der Aufforderung mitzutheilen, binnen bestimmter Frist der Beschwerde abzuhelfen und darüber Anzeige zu erstatten, oder die entgegenstehenden Hindernisse bekanntzugeben. Mit der Aufforderung kann unter Umständen die Androhung von Disciplinarmaßregeln verbunden werden.
 (2) Beschwerden, die gegen Oberlandesgerichte oder gegen den Obersten Gerichts- und Cassationshof wegen Verweigerung oder Verzögerung der Rechtspflege erhoben werden, sind bei den Präsidenten dieser Gerichtshöfe, Beschwerden, welche gegen die Präsidenten selbst gerichtet sind, beim Justizministerium anzubringen und in sinngemäßer Anwendung der Vorschriften des ersten Absatzes zu erledigen.
 (3) Gegen Beamte der Gerichtskanzlei und Vollstreckungsbeamte können Beschwerden wegen Nichtbefolgung oder unrichtiger Vollziehung der ihnen gesetzlich obliegenden oder vom Gerichte aufgetragenen Amtshandlungen, sofern nicht für einzelne Fälle etwas anderes angeordnet ist, mündlich oder schriftlich bei den mit der Aufsicht über die Gerichtkanzlei betrauten richterlichen Beamten, bei dem Executionscommissär oder bei dem Vorsteher des Gerichtes angebracht werden, bei dem der Beamte verwendet wird.
-(4) Wer in einer Aufsichtsbeschwerde die dem Gerichte schuldige Achtung durch beleidigende Ausfälle verletzt oder Richter, Beamte, Parteien, Vertreter, Bevollmächtigte, Zeugen oder Sachverständige grundlos beleidigt, ist, unbeschadet der deshalb eintretenden strafgerichtlichen Verfolgung vom Vorsteher des Gerichtes oder der Justizbehörde, bei der die Beschwerde eingebracht wurde, mit einer Ordnungstrafe (§ 220 der Zivilprozeßordnung) zu belegen.
+(4) Wer in einer Aufsichtsbeschwerde die dem Gerichte schuldige Achtung durch beleidigende Ausfälle verletzt oder Richter, Beamte, Parteien, Vertreter, Bevollmächtigte, Zeugen oder Sachverständige grundlos beleidigt, ist, unbeschadet der deshalb eintretenden strafgerichtlichen Verfolgung vom Vorsteher des Gerichtes oder der Justizbehörde, bei der die Beschwerde eingebracht wurde, mit einer Ordnungsstrafe (§ 220 der Zivilprozeßordnung) zu belegen.
+(5) Alle Organe der Justizverwaltung können Aufsichtsbeschwerden und andere Eingaben, die
+- 1. Beleidigungen enthalten oder
+- 2. aus verworrenen, unklaren, sinn- oder zwecklosen Ausführungen bestehen oder das Begehren nicht erkennen lassen oder
+- 3. sich in der Wiederholung bereits erledigter oder schon vorgebrachter Behauptungen erschöpfen,
+nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehende Befassung und Bewertung zu den Akten nehmen, ohne sie weiter zu behandeln. Dies ist in einem Aktenvermerk festzuhalten. Auf mündlich oder telefonisch vorgebrachte derartige Beschwerden brauchen die Organe der Justizverwaltung nicht weiter einzugehen.
+(6) Abs. 5 gilt sinngemäß für im Wesentlichen aus Beschimpfungen bestehende Schriftsätze und Anzeigen.
 
 ## § 78a
 <!-- {"label":"§ 78a","id":"NOR12014800","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -598,6 +604,18 @@ angebracht werden. Alle nicht offenbar ungegründeten Beschwerden sind dem betre
 (3) Die Visitatoren unterstehen in dieser Funktion der Aufsicht des Leitenden Visitators.
 (4) Der Visitator des Landesgerichtes kann im gesamten Sprengel des Oberlandesgerichtes eingesetzt werden. Bei dem Gericht, bei dem er ernannt ist, darf er in dieser Funktion nicht eingesetzt werden.
 (5) Die innere Revision bei einem Oberlandesgericht ist durch einen oder mehrere vom Bundesminister für Justiz beauftragte Leitende Visitatoren anderer Oberlandesgerichte durchzuführen.
+
+## § 78c
+<!-- {"label":"§ 78c","id":"NOR40124621","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Dienstweg in Angelegenheiten der Justizverwaltung**
+§ 78c. (1) Hinsichtlich der Justizverwaltungsangelegenheiten des Obersten Gerichtshofes und der Oberlandesgerichte führt der Dienstweg jeweils unmittelbar an das Bundesministerium für Justiz.
+(2) Hinsichtlich der Justizverwaltungsangelegenheiten der Gerichtshöfe erster Instanz führt der Dienstweg an den Präsidenten des jeweiligen Oberlandesgerichtes oder, bei Berichten, die dem Bundesministerium für Justiz vorzulegen sind, über den Präsidenten des jeweiligen Oberlandesgerichtes an das Bundesministerium für Justiz.
+(3) Hinsichtlich der Justizverwaltungsangelegenheiten der Bezirksgerichte führt der Dienstweg, jeweils ohne Zwischenschaltung des Präsidenten des Gerichtshofes erster Instanz,
+- 1. an den Präsidenten des jeweiligen Oberlandesgerichtes oder
+- 2. bei Berichten, die dem Bundesministerium für Justiz vorzulegen sind, über den Präsidenten des jeweiligen Oberlandesgerichtes an das Bundesministerium für Justiz.
+Der Vorsteher des Bezirksgerichtes hat jedoch, soweit dies für die Wahrnehmung der Dienstaufsicht (§ 31 Abs. 1 zweiter Satz und § 76) unerlässlich ist, gleichzeitig mit der unmittelbaren Vorlage an den Präsidenten des jeweiligen Oberlandesgerichtes, Abschriften der vorgelegten Berichte dem Präsidenten des jeweiligen Gerichtshofes erster Instanz vorzulegen. Dies gilt unabhängig davon, von welcher Organisationsebene der Justizverwaltung die Berichtsaufträge erteilt wurden und sinngemäß auch für die an den Vorsteher des Bezirksgerichtes erteilten Berichtsaufträge.
+(4) Berichtsaufträge und Berichte in Angelegenheiten der Justizverwaltung sind unter Nutzung der Möglichkeiten moderner Kommunikationstechnologie zu erstellen und weiterzuleiten.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12013007","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -692,11 +710,12 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (3) Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolgen; insbesondere kann die Erhebung der Berufung, Revision oder des Recurses telegraphisch geschehen. Die näheren Vorschriften über die geschäftliche Behandlung solcher Depeschen sind im Verordnungswege zu erlassen.
 
 ## § 89a
-<!-- {"label":"§ 89a","id":"NOR40007671","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 89a","id":"NOR40124618","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Elektronische Eingaben und Erledigungen (elektronischer Rechtsverkehr)**
-§89a. (1) Eingaben können, soweit dies durch eine Regelung nach §89b vorgesehen ist, statt mittels eines Schriftstücks elektronisch angebracht werden.
-(2) Anstelle schriftlicher Ausfertigungen gerichtlicher Erledigungen sowie anstelle von Gleichschriften und Rubriken von Eingaben, die elektronisch angebracht worden sind, kann das Gericht die darin enthaltenen Daten an Einschreiter, die Eingaben elektronisch anbringen (Abs.1), auch elektronisch übermitteln.
+§ 89a. (1) Eingaben können, soweit dies durch eine Regelung nach § 89b vorgesehen ist, statt mittels eines Schriftstücks elektronisch angebracht werden.
+(2) Anstelle schriftlicher Ausfertigungen gerichtlicher Erledigungen sowie anstelle von Gleichschriften und Rubriken von Eingaben, die elektronisch angebracht worden sind, kann das Gericht die darin enthaltenen Daten an Einschreiter, die Eingaben elektronisch anbringen (Abs. 1), auch elektronisch übermitteln.
+(3) Ist die Zustellung im elektronischen Rechtsverkehr nach den folgenden Bestimmungen nicht möglich, kann sie auch über elektronische Zustelldienste nach den Bestimmungen des 3. Abschnitts des Zustellgesetzes, BGBl. Nr. 200/1982, in der jeweils geltenden Fassung erfolgen.
 
 ## § 89b
 <!-- {"label":"§ 89b","id":"NOR40072333","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
@@ -786,6 +805,16 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 **Registerauskunft**
 § 89l. (1) Jedermann kann beim Bezirksgericht seines Wohnsitzes oder gewöhnlichen Aufenthalts Auskunft über Gericht und Aktenzahl aller im elektronischen Register enthaltenen zivilgerichtlichen Verfahren beantragen, in denen er Partei ist. Diese Auskunft ist nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen zu erteilen.
 (2) Nach anderen gesetzlichen Vorschriften bestehende Auskunftsrechte bleiben unberührt.
+
+## § 89m
+<!-- {"label":"§ 89m","id":"NOR40124622","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Registerauskunft für Verbände**
+§ 89m. (1) Die Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA) hat aus dem elektronischen Register einem Verband (§ 2 Abs. 1 des Verbandsverantwortlichkeitsgesetzes, BGBl. I Nr. 151/2005) auf Antrag darüber Auskunft zu erteilen,
+- 1. ob der Verband strafgerichtlich verurteilt wurde und
+- 2. ob gegen den Verband als Beschuldigten ein Strafverfahren geführt wird.
+(2) Anträge sind unter genauer Bezeichnung des Verbandes, gegebenenfalls unter Anführung der Firmenbuchnummer oder der Vereinsregisterzahl (ZVR-Zahl), zu stellen.
+(3) Auskünfte nach Abs. 1 Z 2 sind im Rahmen der Verfahrensautomation Justiz auf Grundlage einer Namensabfrage zu erstellen. Wird gegen einen Verband kein Strafverfahren als Beschuldigten geführt, so hat die Auskunft nach Abs. 1 Z 2 zu lauten, dass der Verband bei einer Namensabfrage in der Verfahrensautomation Justiz nicht als Beschuldigter aufscheint. Ebenso hat die Auskunft zu lauten, wenn die in § 50 letzter Satz StPO genannten Voraussetzungen vorliegen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12012935","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
