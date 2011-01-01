@@ -26,21 +26,21 @@ language_status: "official"
 (2) Die Bestimmungen über die Zuverlässigkeit (§ 8 Kraftfahrliniengesetz, BGBl. I Nr. 203/1999, und § 5 Gelegenheitsverkehrs-Gesetz 1996, BGBl. Nr. 112) für die in Abs. 1 genannten Verkehre sind für EWR-Angehörige gemäß § 15 zu beurteilen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40016097","since":"2001-01-19","amended_by":"BGBl. II Nr. 46/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40125753","since":"2011-01-01","amended_by":"BGBl. II Nr. 459/2010"} -->
 
 **2. Abschnitt**
 **Finanzielle Leistungsfähigkeit**
 **Beurteilung der finanziellen Leistungsfähigkeit**
-§2. (1) Bei der Beurteilung der finanziellen Leistungsfähigkeit hat die zuständige Behörde insbesondere zu berücksichtigen:
+§ 2. (1) Bei der Beurteilung der finanziellen Leistungsfähigkeit hat die zuständige Behörde insbesondere zu berücksichtigen:
 - 1. den letzten Jahresabschluss des Unternehmens, falls ein solcher erstellt wurde;
 - 2. die verfügbaren Mittel einschließlich Bankguthaben, mögliche Überziehungskredite und Darlehen;
 - 3. als Sicherheit für das Unternehmen verfügbare Guthaben und Vermögensgegenstände;
 - 4. die Kosten einschließlich der gesamten Anschaffungskosten und der Anzahlungen für Fahrzeuge, Grundstücke und Gebäude, Anlagen und Ausrüstungen sowie
 - 5. das Betriebskapital.
 (2) Das Unternehmen muss jedenfalls über Eigenkapital und unversteuerte Rücklagen verfügen, die sich
-- 1. für den Personenkraftverkehr auf mindestens 18000Euro (247 685,40 S) für das erste und auf mindestens 10000Euro (137 603 S) für jedes weitere Fahrzeug belaufen, und
-- 2. für die Z2-Gewerbe auf mindestens 7 500Euro (103 202,25 S) für jedes Fahrzeug belaufen.
-(3) Für die Berechnung nach Abs.2 sind hinsichtlich des Kraftfahrlinienverkehrs die einzusetzenden bzw. eingesetzten Fahrzeuge und hinsichtlich des Gelegenheitsverkehrs die beantragten bzw. die von der Konzession umfassten Fahrzeuge heranzuziehen.
+- 1. für den Personenkraftverkehr auf mindestens 9 000 Euro für das erste und auf mindestens 5 000 Euro für jedes weitere Fahrzeug belaufen, und
+- 2. für die Z 2-Gewerbe auf mindestens 7 500 Euro (103 202,25 S) für jedes Fahrzeug belaufen.
+(3) Für die Berechnung nach Abs. 2 sind hinsichtlich des Kraftfahrlinienverkehrs die einzusetzenden bzw. eingesetzten Fahrzeuge und hinsichtlich des Gelegenheitsverkehrs die beantragten bzw. die von der Konzession umfassten Fahrzeuge heranzuziehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40016098","since":"2001-01-19","amended_by":"BGBl. II Nr. 46/2001"} -->
