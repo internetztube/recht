@@ -75,7 +75,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 24/2000)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40125449","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40125451","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Übernahme der Beamten und der Ruhe- und Versorgungsgenußempfänger**
 § 17. (1) Die bisher bei der Post- und Telegraphenverwaltung beschäftigten aktiven Beamten werden auf die Dauer ihres Dienststandes der Post und Telekom Austria Aktiengesellschaft oder ihrer Rechtsnachfolgerin oder einem der Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Post und Telekom Austria Aktiengesellschaft hervorgegangen sind und an denen sie oder die Post und Telekombeteiligungsverwaltungsgesellschaft direkt oder indirekt einen Anteil von mehr als 25% hält, zur Dienstleistung zugewiesen. Der Anwendungsbereich von Rechtsvorschriften des Bundes in ihrer jeweils geltenden Fassung, die auf Rechtsverhältnisse dieser Beamten abstellen, bleibt mit der Maßgabe unberührt, daß im § 24 Abs. 5 Z 2 sowie im ersten Satz des § 229 Abs. 3 des Beamten-Dienstrechtsgesetzes 1979 und jeweils im letzten Satz des § 105 Abs. 3 und 6 des Gehaltsgesetzes 1956 die Worte „im Einvernehmen mit dem Bundeskanzler”, und die Zustimmung des Bundeskanzlers oder des Bundesministers für Finanzen im § 15 des Gehaltsgesetzes 1956, im § 75 des Beamten-Dienstrechtsgesetzes 1979 und im § 68 der Reisegebührenvorschrift 1955 entfallen, soweit damit nicht Belastungen des Bundeshaushaltes verbunden sind.
@@ -127,13 +127,13 @@ Ist nach besoldungsrechtlichen Vorschriften für einen bestimmten Zeitraum trotz
 - 2. der im Pensionsrecht vorgesehenen Geldleistungen für die in Abs. 7 genannten Ruhegenußempfänger, die vor dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 161/1999 aus dem Dienststand ausgeschieden sind, und ihrer Angehörigen und Hinterbliebenen obliegt der Österreichischen Post Aktiengesellschaft. Die Telekom Austria Aktiengesellschaft hat der Österreichischen Post Aktiengesellschaft 50% des nachgewiesenen Aufwands für die Berechnung und Zahlbarstellung dieser Geldleistungen zu ersetzen.
 (9) Auf die Zuständigkeit und das Verfahren in den Beamte gemäß Abs. 1a betreffenden Disziplinarangelegenheiten sind die Bestimmungen des 9. Abschnittes des Beamten-Dienstrechtsgesetzes 1979 mit der Maßgabe anzuwenden, daß
 - 1. zur Durchführung des Disziplinarverfahrens die beim Bundesministerium für Finanzen einzurichtende Disziplinarkommission zuständig ist,
-- 2. für die einem Unternehmen nach Abs. 1a Z 1 bis 3 zugewiesenen Beamten jeweils eigene Senate einzurichten sind, deren Mitglieder diesem Unternehmen zugewiesene Beamte sein müssen,
+- 2. für die einem Unternehmen nach Abs. 1a Z 1 bis 3 zugewiesenen Beamten jeweils eigene Senate einzurichten sind, deren Mitglieder den Unternehmen nach Abs. 1a zugewiesene Beamte sein müssen,
 - 3. die Bestellung dieser Mitglieder der Disziplinarkommission durch den Bundesminister für Finanzen zu erfolgen hat,
 - 4. ein Mitglied des zuständigen Senates der Disziplinarkommission statt vom Zentralausschuß von der Gewerkschaft der Post- und Fernmeldebediensteten oder gemäß § 98 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 bestellt worden sein muß,
-- 5. ein Mitglied des zuständigen Senates der Disziplinaroberkommission ein demselben Unternehmen, dem der Beschuldigte zugewiesen ist, zugewiesener Beamter sein muss,
+- 5. ein Mitglied des zuständigen Senates der Disziplinaroberkommission ein einem Unternehmen nach Abs. 1a zugewiesener Beamter sein muss,
 - 6. zu Mitgliedern der Senate nach Z 2 und 5 nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 bestellt werden sollen, und
 - 7. vom jeweiligen Vorstand Disziplinaranwälte zu bestellen sind, die nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 sein sollen.
-(10) § 41c des Beamten-Dienstrechtsgesetzes 1979 gilt mit der Maßgabe, dass für die einem Unternehmen nach Abs. 1a Z 1 bis 3 zugewiesenen Beamten jeweils eigene Senate einzurichten sind, deren als Vertreter des Dienstgebers bestellte Senatsmitglieder dem jeweiligen Unternehmen zugewiesene Beamte sein müssen. Diese Senatsmitglieder sollen nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 sein.
+(10) § 41c des Beamten-Dienstrechtsgesetzes 1979 gilt mit der Maßgabe, dass für die einem Unternehmen nach Abs. 1a Z 1 bis 3 zugewiesenen Beamten jeweils eigene Senate einzurichten sind, deren als Vertreter des Dienstgebers bestellte Senatsmitglieder den Unternehmen nach Abs. 1a zugewiesene Beamte sein müssen. Diese Senatsmitglieder sollen nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 sein.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40093825","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
