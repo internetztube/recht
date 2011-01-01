@@ -54,11 +54,11 @@ language_status: "official"
 § 6. Wird nur ein Teil eines Grundbesitzes enteignet, so ist bei der Ermittlung der Entschädigung nicht nur auf den Wert des abzutretenden Grundstückes, sondern auch auf die Verminderung des Wertes, die der zurückbleibende Teil des Grundbesitzes erleidet, Rücksicht zu nehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12040617","since":"1999-07-01","amended_by":"BGBl. I Nr. 156/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40125037","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 7. (1) Bei der Ermittlung der Entschädigung ist auf Verhältnisse keine Rücksicht zu nehmen, die ersichtlich in der Absicht hervorgerufen worden sind, sie als Grundlage für die Erhöhung der Ansprüche auf Entschädigung zu benützen.
 (2) Der Wert der besonderen Vorliebe, dann eine Werterhöhung, die der Gegenstand der Enteignung infolge der Anlage der Eisenbahn erfährt, bleiben bei der Berechnung der Entschädigung außer Betracht.
-(Anm.: Abs. 3 aufgehoben durch VfGH, BGBl. I Nr. 156/1998)
+(3) Im Enteignungsverfahren hat der Enteignungsgegner Anspruch auf Ersatz der zur zweckentsprechenden Rechtsverteidigung notwendigen Kosten seiner rechtsfreundlichen Vertretung und sachverständigen Beratung. Dem Enteignungsgegner gebührt voller Kostenersatz, soweit der Enteignungsantrag ab- oder zurückgewiesen oder in einem nicht nur geringfügigen Umfang zurückgezogen wird. In allen anderen Fällen gebührt dem Enteignungsgegner eine Pauschalvergütung in Höhe von 1,5 vH der festgesetzten Enteignungsentschädigung, mindestens aber 500 Euro und höchstens 7 500 Euro.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12025353","since":"1954-04-15"} -->
