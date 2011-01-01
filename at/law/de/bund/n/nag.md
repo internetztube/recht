@@ -164,7 +164,7 @@ die Ausübung einer Erwerbstätigkeit ist nur auf Grund einer nachträglichen qu
 (5) Ungültige, gegenstandslose oder erloschene Dokumente sind der Behörde abzuliefern. Jede Behörde, die eine Amtshandlung nach einem Bundesgesetz führt, ist ermächtigt, abzuliefernde Dokumente einzuziehen; Staatsbürgerschaftsbehörden sind hiezu verpflichtet. Ebenso sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, abzuliefernde Dokumente einzuziehen; diese sind der Behörde unverzüglich vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40112997","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40124656","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **4. Hauptstück**
 **Allgemeine Voraussetzungen**
@@ -195,7 +195,7 @@ die Ausübung einer Erwerbstätigkeit ist nur auf Grund einer nachträglichen qu
 (4) Der Aufenthalt eines Fremden widerstreitet dem öffentlichen Interesse (Abs. 2 Z 1), wenn
 - 1. sein Aufenthalt die öffentliche Ordnung oder Sicherheit gefährden würde oder
 - 2. der Fremde ein Naheverhältnis zu einer extremistischen oder terroristischen Gruppierung hat und im Hinblick auf deren bestehende Strukturen oder auf zu gewärtigende Entwicklungen in deren Umfeld extremistische oder terroristische Aktivitäten derselben nicht ausgeschlossen werden können.
-(5) Der Aufenthalt eines Fremden führt zu keiner finanziellen Belastung einer Gebietskörperschaft (Abs. 2 Z 4), wenn der Fremde feste und regelmäßige eigene Einkünfte hat, die ihm eine Lebensführung ohne Inanspruchnahme von Sozialhilfeleistungen der Gebietskörperschaften ermöglichen und der Höhe nach den Richtsätzen des § 293 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, entsprechen. Feste und regelmäßige eigene Einkünfte werden durch regelmäßige Aufwendungen geschmälert, insbesondere durch Mietbelastungen, Kreditbelastungen, Pfändungen und Unterhaltszahlungen an Dritte nicht im gemeinsamen Haushalt lebende Personen. Dabei bleibt einmalig ein Betrag bis zu der in § 292 Abs. 3 zweiter Satz ASVG festgelegten Höhe unberücksichtigt und führt zu keiner Erhöhung der notwendigen Einkünfte im Sinne des ersten Satzes. Bei Nachweis der Unterhaltsmittel durch Unterhaltsansprüche (§ 2 Abs. 4 Z 3) oder durch eine Haftungserklärung oder Patenschaftserklärung (Abs. 2 Z 15 oder 18), ist zur Berechnung der Leistungsfähigkeit des Verpflichteten nur der das pfändungsfreie Existenzminimum gemäß § 291a der Exekutionsordnung (EO), RGBl. Nr. 79/1896, übersteigende Einkommensteil zu berücksichtigen.
+(5) Der Aufenthalt eines Fremden führt zu keiner finanziellen Belastung einer Gebietskörperschaft (Abs. 2 Z 4), wenn der Fremde feste und regelmäßige eigene Einkünfte hat, die ihm eine Lebensführung ohne Inanspruchnahme von Sozialhilfeleistungen der Gebietskörperschaften ermöglichen und der Höhe nach den Richtsätzen des § 293 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, entsprechen. Feste und regelmäßige eigene Einkünfte werden durch regelmäßige Aufwendungen geschmälert, insbesondere durch Mietbelastungen, Kreditbelastungen, Pfändungen und Unterhaltszahlungen an Dritte nicht im gemeinsamen Haushalt lebende Personen. Dabei bleibt einmalig ein Betrag bis zu der in § 292 Abs. 3 zweiter Satz ASVG festgelegten Höhe unberücksichtigt und führt zu keiner Erhöhung der notwendigen Einkünfte im Sinne des ersten Satzes. Bei Nachweis der Unterhaltsmittel durch Unterhaltsansprüche (§ 2 Abs. 4 Z 3) oder durch eine Haftungserklärung oder Patenschaftserklärung (Abs. 2 Z 15 oder 18), ist zur Berechnung der Leistungsfähigkeit des Verpflichteten nur der das pfändungsfreie Existenzminimum gemäß § 291a der Exekutionsordnung (EO), RGBl. Nr. 79/1896, übersteigende Einkommensteil zu berücksichtigen. In Verfahren bei Erstanträgen sind soziale Leistungen nicht zu berücksichtigen, auf die ein Anspruch erst durch Erteilung des Aufenthaltstitels entstehen würde, insbesondere Sozialhilfeleistungen oder die Ausgleichszulage.
 (6) Die Zulässigkeit, den Nachweis einer oder mehrerer Voraussetzungen des Abs. 2 Z 2 bis 4 mit einer Haftungserklärung (§ 2 Abs. 1 Z 15) erbringen zu können, muss ausdrücklich beim jeweiligen Aufenthaltszweck angeführt sein.
 (7) Der Fremde hat bei der Erstantragstellung ein Gesundheitszeugnis vorzulegen, wenn er auch für die Erlangung eines Visums (§ 21 FPG) ein Gesundheitszeugnis gemäß § 23 FPG benötigen würde.
 
@@ -760,21 +760,21 @@ Unbeschadet eigener Unterhaltsmittel hat der Zusammenführende jedenfalls auch e
 (2) In den Fällen des Abs. 1 ist der Antrag binnen einer Frist von drei Monaten ab der Einreise zu stellen. Dieser Antrag berechtigt nicht zu einem länger als drei Monate dauernden Aufenthalt ab der Einreise in das Bundesgebiet. In solchen Fällen hat die Behörde binnen einer Frist von vier Monaten zu entscheiden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40112602","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 51","id":"NOR40124657","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-**4.Hauptstück**
+**4. Hauptstück**
 **Gemeinschaftsrechtliches Aufenthaltsrecht**
 **Gemeinschaftsrechtliches Aufenthaltsrecht von EWR-Bürgern für mehr als drei Monate**
-§51. (1) Auf Grund der Freizügigkeitsrichtlinie sind EWR-Bürger zum Aufenthalt für mehr als drei Monate berechtigt, wenn sie
+§ 51. (1) Auf Grund der Freizügigkeitsrichtlinie sind EWR-Bürger zum Aufenthalt für mehr als drei Monate berechtigt, wenn sie
 - 1. in Österreich Arbeitnehmer oder Selbständige sind;
-- 2. für sich und ihre Familienangehörigen über ausreichende Existenzmittel und einen umfassenden Krankenversicherungsschutz verfügen, so dass sie während ihres Aufenthalts keine Sozialhilfeleistungen in Anspruch nehmen müssen, oder
-- 3. als Hauptzweck ihres Aufenthalts eine Ausbildung einschließlich einer Berufsausbildung bei einer öffentlichen Schule oder einer rechtlich anerkannten Privatschule oder Bildungseinrichtung absolvieren und die Voraussetzungen der Z2 erfüllen.
-(2) Die Erwerbstätigeneigenschaft als Arbeitnehmer oder Selbständiger gemäß Abs.1 Z1 bleibt dem EWR-Bürger, der diese Erwerbstätigkeit nicht mehr ausübt, erhalten, wenn er
+- 2. für sich und ihre Familienangehörigen über ausreichende Existenzmittel und einen umfassenden Krankenversicherungsschutz verfügen, so dass sie während ihres Aufenthalts weder Sozialhilfeleistungen noch die Ausgleichszulage in Anspruch nehmen müssen, oder
+- 3. als Hauptzweck ihres Aufenthalts eine Ausbildung einschließlich einer Berufsausbildung bei einer öffentlichen Schule oder einer rechtlich anerkannten Privatschule oder Bildungseinrichtung absolvieren und die Voraussetzungen der Z 2 erfüllen.
+(2) Die Erwerbstätigeneigenschaft als Arbeitnehmer oder Selbständiger gemäß Abs. 1 Z 1 bleibt dem EWR-Bürger, der diese Erwerbstätigkeit nicht mehr ausübt, erhalten, wenn er
 - 1. wegen einer Krankheit oder eines Unfalls vorübergehend arbeitsunfähig ist;
 - 2. sich als Arbeitnehmer bei ordnungsgemäß bestätigter unfreiwilliger Arbeitslosigkeit nach mehr als einjähriger Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zur Verfügung stellt;
 - 3. sich als Arbeitnehmer bei ordnungemäß bestätigter unfreiwilliger Arbeitslosigkeit nach Ablauf seines auf weniger als ein Jahr befristeten Arbeitsvertrages oder bei im Laufe der ersten zwölf Monate eintretender unfreiwilliger Arbeitslosigkeit der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zur Verfügung stellt, wobei in diesem Fall die Erwerbstätigeneigenschaft während mindestens sechs Monaten erhalten bleibt, oder
 - 4. eine Berufsausbildung beginnt, wobei die Aufrechterhaltung der Erwerbstätigeneigenschaft voraussetzt, dass zwischen dieser Ausbildung und der früheren beruflichen Tätigkeit ein Zusammenhang besteht, es sei denn, der Betroffene hat zuvor seinen Arbeitsplatz unfreiwillig verloren.
-(3) Zur Wahrung seines Rechts hat der EWR-Bürger diese Umstände, wie auch den Wegfall der in Abs.1 Z1 bis 3 genannten Voraussetzungen der Behörde unverzüglich, längstens jedoch binnen einem Monat, bekannt zu geben. Der Bundesminister für Inneres ist ermächtigt, die näheren Bestimmungen zur Bestätigung gemäß Abs.2 Z2 und 3 mit Verordnung festzulegen.
+(3) Zur Wahrung seines Rechts hat der EWR-Bürger diese Umstände, wie auch den Wegfall der in Abs. 1 Z 1 bis 3 genannten Voraussetzungen der Behörde unverzüglich, längstens jedoch binnen einem Monat, bekannt zu geben. Der Bundesminister für Inneres ist ermächtigt, die näheren Bestimmungen zur Bestätigung gemäß Abs. 2 Z 2 und 3 mit Verordnung festzulegen.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40113006","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
