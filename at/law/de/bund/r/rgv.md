@@ -45,198 +45,29 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann der Bundeskanzler festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40093862","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40125128","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§3. (1) Es werden eingereiht:
-- 1. in die Gebührenstufe 1:
-  - a) Beamte des Allgemeinen Verwaltungsdienstes
-    - aa) der Verwendungsgruppen A 7 und A 6,
-    - bb) der Verwendungsgruppe A 5 der Grundlaufbahn und der Funktionsgruppe 1,
-    - cc) der Verwendungsgruppe A 5 der Funktionsgruppe 2 bis Gehaltsstufe 17,
-    - dd) der Verwendungsgruppe A 4 bis Gehaltsstufe 17,
-    - ee) der Verwendungsgruppe A 3 bis Gehaltsstufe 12,
-    - ff) der Verwendungsgruppe A 2 bis Gehaltsstufe 7,
-  - b) Lehrer
-    - aa) der Verwendungsgruppe L 3 bis Gehaltsstufe 11,
-    - bb) der Verwendungsgruppe L 2b 1 bis Gehaltsstufe 7,
-    - cc) der Verwendungsgruppe L 2a 1 bis Gehaltsstufe 5,
-    - dd) der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 4,
-ausgenommen die Leiter der Verwendungsgruppe L 2a 2,
-  - c) Beamte des Exekutivdienstes
-    - aa) der Verwendungsgruppe E 2c,
-    - bb) der Verwendungsgruppen E 2a und E 2b bis Gehaltsstufe 12,
-    - cc) der Verwendungsgruppe E 1 bis Gehaltsstufe 7,
-  - d) Militärpersonen
-    - aa) der Verwendungsgruppe M ZCh,
-    - bb) der Verwendungsgruppen M BUO 2 und M ZUO 2 der Grundlaufbahn und der Funktionsgruppe 1,
-    - cc) der Verwendungsgruppen M BUO 2 und M ZUO 2 der Funktionsgruppe 2 bis Gehaltsstufe 17,
-    - dd) der Verwendungsgruppen M BUO 1 und M ZUO 1 bis Gehaltsstufe 12,
-    - ee) der Verwendungsgruppen M BO 2 und M ZO 2 bis Gehaltsstufe 7,
-  - e) Beamte des Post- und Fernmeldewesens und Beamte der Post- und Fernmeldehoheitsverwaltung
-    - aa) der Verwendungsgruppen PT 9, PT 8 und PT 7,
-    - bb) der Verwendungsgruppen PT 6, PT 5, PF 6 und PF 5 bis Gehaltsstufe 12,
-    - cc) der Verwendungsgruppen PT 4, PT 3, PT 2 (ohne Hochschulbildung), PF 4, PF 3 und PF 2 (ohne Hochschulbildung) bis Gehaltsstufe 7,
-  - f) Beamte des Krankenpflegedienstes
-    - aa) der Verwendungsgruppe K 6 bis Gehaltsstufe 16,
-    - bb) der Verwendungsgruppen K 5, K 4 und K 3 bis Gehaltsstufe 12,
-    - cc) der Verwendungsgruppen K 2 und K 1 bis Gehaltsstufe 7,
-  - g) Beamte der Allgemeinen Verwaltung der Verwendungsgruppen E, D, C und B der Dienstklasse III,
-  - h) Beamte in handwerklicher Verwendung der Dienstklasse III,
-  - i) Wachebeamte der Dienstklasse III,
-  - j) Berufsoffiziere der Verwendungsgruppe H 2 der Dienstklasse III,
-- 2. in die Gebührenstufe 2a:
-  - a) Beamte des Allgemeinen Verwaltungsdienstes
-    - aa) der Verwendungsgruppe A 5 der Funktionsgruppe 2 ab der Gehaltsstufe 18,
-    - bb) der Verwendungsgruppe A 4 ab der Gehaltsstufe 18,
-    - cc) der Verwendungsgruppe A 3 ab der Gehaltsstufe 13,
-    - dd) der Verwendungsgruppe A 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
-    - ee) der Verwendungsgruppe A 2 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 8 bis 15,
-    - ff) der Verwendungsgruppe A 1 der Grundlaufbahn und der Funktionsgruppen 1 bis 6 bis Gehaltsstufe 10,
-    - b) aa) Richteramtsanwärter,
-    - bb) Richter und Staatsanwälte der Gehaltsstufen 1 bis 9 der Gehaltsgruppe I und der Gehaltsstufen 1 bis 4 der Gehaltsgruppen R 1a, R 1b und St 1, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt,
-  - c) Universitätsassistenten bis Gehaltsstufe 10,
-  - d) Lehrer
-    - aa) der Verwendungsgruppe L 3 ab der Gehaltsstufe 12,
-    - bb) der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 8,
-    - cc) der Verwendungsgruppe L 2a 1 ab der Gehaltsstufe 6,
-    - dd) der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 5,
-    - ee) der Verwendungsgruppe L 1 bis Gehaltsstufe 12,
-    - ff) der Verwendungsgruppe L PH bis Gehaltsstufe 11,
-  - e) Leiter
-    - aa) der Verwendungsgruppe L 2a 1 bis Gehaltsstufe 13,
-    - bb) der Verwendungsgruppe L 2a 2 bis Gehaltsstufe 10,
-  - f) Beamte des Schulaufsichtsdienstes der VerwendungsgruppeS 2 bis Gehaltsstufe 2,
-  - g) Beamte des Exekutivdienstes
-    - aa) der Verwendungsgruppen E 2a und E 2b ab der Gehaltsstufe 13,
-    - bb) der Verwendungsgruppe E 1 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
-    - cc) der Verwendungsgruppe E 1 der Funktionsgruppen 3 bis 11 in den Gehaltsstufen 8 bis 15,
-  - h) Militärpersonen
-    - aa) der Verwendungsgruppe M BUO 2 der Funktionsgruppe 2 ab der Gehaltsstufe 18,
-    - bb) der Verwendungsgruppe M BUO 1 ab der Gehaltsstufe 13,
-    - cc) der Verwendungsgruppen M BO 2 und M ZO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 in den Gehaltsstufen 8 bis 17,
-    - dd) der Verwendungsgruppen M BO 2 und M ZO 2 der Funktionsgruppen 3 bis 9 in den Gehaltsstufen 8 bis 15,
-    - ee) der Verwendungsgruppen M BO 1 und M ZO 1 bis Gehaltsstufe 10,
-  - i) Beamte des Post- und Fernmeldewesens und Beamte der Post- und Fernmeldehoheitsverwaltung
-    - aa) der Verwendungsgruppen PT 6, PT 5, PF 6 und PF 5 ab der Gehaltsstufe 13,
-    - bb) der Verwendungsgruppen PT 4 und PF 4 ab der Gehaltsstufe 8,
-    - cc) der Verwendungsgruppen PT 3 und PF 3 in den Gehaltsstufen 8 bis 17 (erstes und zweites Jahr),
-    - dd) in den Verwendungsgruppen PT 2 (ohne Hochschulbildung) und PF 2 (ohne Hochschulbildung) in den Gehaltsstufen 8 bis 15,
-    - ee) der Verwendungsgruppen PT 2 (mit Hochschulbildung), PT 1, PF 2 (mit Hochschulbildung) und PF 1 bis Gehaltsstufe 10,
-  - j) Beamte des Krankenpflegedienstes
-    - aa) der Verwendungsgruppe K 6 ab der Gehaltsstufe 17,
-    - bb) der Verwendungsgruppen K 5, K 4 und K 3 ab der Gehaltsstufe 13,
-    - cc) der Verwendungsgruppen K 2 und K 1 in den Gehaltsstufen 8 bis 17,
-  - k) Beamte der Allgemeinen Verwaltung
-    - aa) der Verwendungsgruppen D, C und B der Dienstklassen IV und V,
-    - bb) der Verwendungsgruppe A der Dienstklassen III bis V,
-    - cc) der Dienstklasse VI bis Gehaltsstufe 5,
-  - l) Beamte in handwerklicher Verwendung der Dienstklasse IV,
-  - m) Wachebeamte
-    - aa) der Verwendungsgruppe W 2 der Dienstklassen IV und V,
-    - bb) der Verwendungsgruppe W 1 der Dienstklassen IV und V und der Dienstklasse VI bis Gehaltsstufe 5,
-  - n) Berufsoffiziere
-    - aa) der Verwendungsgruppe H 2 der Dienstklassen IV und V,
-    - bb) der Verwendungsgruppe H 1 der Dienstklassen III bis V,
-    - cc) der Verwendungsgruppen H 1 und H 2 der Dienstklasse VI bis Gehaltsstufe 5,
-- 3. in die Gebührenstufe 2b:
-  - a) Beamte des Allgemeinen Verwaltungsdienstes
-    - aa) der Verwendungsgruppe A 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18,
-    - bb) der Verwendungsgruppe A 2 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr),
-    - cc) der Verwendungsgruppe A 1 der Grundlaufbahn und der Funktionsgruppe 1 in den Gehaltsstufen 11 bis 16 und der Funktionsgruppen 2 bis 6 in den Gehaltsstufen 11 und 12,
-  - b) aa) Richter und Staatsanwälte der Gehaltsstufen 10 bis 13 der Gehaltsgruppe I und der
-Gehaltsstufen 5 und 6 der Gehaltsgruppen R 1a, R 1b und St 1, soweit nicht eine Einreihung in eine höhere Gebührenstufe in Betracht kommt,
-    - bb) Vizepräsidenten eines Gerichtshofes erster Instanz bis zur Gehaltsstufe 11 der Gehaltsgruppe I und bis zur Gehaltsstufe 5 der Gehaltsgruppe R 1b,
-    - cc) Richter beim Oberlandesgericht bis zur Gehaltsstufe 11 der Gehaltsgruppe II und bis zur Gehaltsstufe 5 der Gehaltsgruppe R 2,
-    - dd) Stellvertreter des Leiters der Oberstaatsanwaltschaft bis zur Gehaltsstufe 11 der Gehaltsgruppe II und bis zur Gehaltsstufe 5 der Gehaltsgruppe St 2,
-  - c) aa) Universitätsassistenten ab der Gehaltsstufe 11,
-    - bb) Universitätsdozenten bis Gehaltsstufe 9,
-    - cc) Außerordentliche Universitätsprofessoren bis Gehaltsstufe 9,
-  - d) Lehrer
-    - aa) der Verwendungsgruppe L 1 ab der Gehaltsstufe 13
-    - bb) der Verwendungsgruppe L PH ab der Gehaltsstufe 12,
-  - e) Leiter
-    - aa) der Verwendungsgruppe L 2a 1 ab der Gehaltsstufe 14,
-    - bb) der Verwendungsgruppe L 2a 2 ab der Gehaltsstufe 11,
-    - cc) der Verwendungsgruppe L 1 bis Gehaltsstufe 17,
-    - dd) der Verwendungsgruppe L PH bis Gehaltsstufe 14,
-  - f) Schulaufsichtsbeamte und Beamte des Schulaufsichtsdienstes
-    - aa) der VerwendungsgruppeS 2 in den Gehaltsstufen 3 bis 8 (erstes Jahr),
-    - bb) der VerwendungsgruppeS 1 bis Gehaltsstufe 3,
-    - cc) der Verwendungsgruppen SI 1, FI 1, SI 2 und FI 2 in der Fixgehaltsstufe 1,
-  - g) Beamte des Exekutivdienstes
-    - aa) der Verwendungsgruppe E 1 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18,
-    - bb) der Verwendungsgruppe E 1 der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr),
-    - cc) der Verwendungsgruppe E 1 der Funktionsgruppen 9 bis 11 der Gehaltsstufen 16 bis 18,
-  - h) Militärpersonen
-    - aa) der Verwendungsgruppe M BO 2 der Grundlaufbahn und der Funktionsgruppen 1 und 2 ab der Gehaltsstufe 18, der Funktionsgruppen 3 bis 8 in den Gehaltsstufen 16 bis 19 (erstes bis viertes Jahr), der Funktionsgruppe 9 in den Gehaltsstufen 16 bis 18,
-    - bb) der Verwendungsgruppen M BO 1 und M ZO 1 der Grundlaufbahn und der Funktionsgruppe 1 in den Gehaltsstufen 11 bis 16 und der Funktionsgruppen 2 bis 6 in den Gehaltsstufen 11 und 12,
-  - i) Beamte des Post- und Fernmeldewesens und Beamte der Post- und Fernmeldehoheitsverwaltung
-    - aa) der Verwendungsgruppen PT 3 und PF 3 ab der Gehaltsstufe 17 (drittes Jahr),
-    - bb) der Verwendungsgruppen PT 2 (ohne Hochschulbildung) und PF 2 (ohne Hochschulbildung) in den Gehaltsstufen 16 und 17 und in der außerordentlichen Vorrückung (erstes bis drittes Jahr),
-    - cc) der Verwendungsgruppen PT 2 (mit Hochschulbildung), PT 1, PF 2 (mit Hochschulbildung) und PF 1 in den Gehaltsstufen 11 und 12,
-  - j) Beamte des Krankenpflegedienstes der Verwendungsgruppen K 2 und K 1 ab der Gehaltsstufe 18,
-  - k) Beamte der Allgemeinen Verwaltung der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6,
-  - l) Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6,
-  - m) Berufsoffiziere der Dienstklasse VI ab der Gehaltsstufe 6 und der Dienstklasse VII bis Gehaltsstufe 6,
-- 4. in die Gebührenstufe 3:
-  - a) Beamte des Allgemeinen Verwaltungsdienstes
-    - aa) der Verwendungsgruppe A 2 der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr),
-    - bb) der Verwendungsgruppe A 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
-    - cc) der Verwendungsgruppe A 1 der Funktionsgruppen 2 bis 6 ab der Gehaltsstufe 13 und der Funktionsgruppen 7, 8 und 9,
-  - b) aa) Richter und Staatsanwälte ab der Gehaltsstufe 14 der Gehaltsgruppe I und ab der
-Gehaltsstufe 7 der Gehaltsgruppen R 1a, R 1b und St 1,
-    - bb) Präsidenten eines Gerichtshofes erster Instanz,
-    - cc) Vizepräsidenten eines Gerichtshofes erster Instanz ab der Gehaltsstufe 12 der Gehaltsgruppe I und ab der Gehaltsstufe 6 der Gehaltsgruppe R 1b,
-    - dd) Leiter der Staatsanwaltschaft,
-    - ee) Richter und Staatsanwälte der Gehaltsgruppen II und III bzw. R 2, R 3, St 2 und St 3 sowie Richter und Staatsanwälte mit festen Bezügen, soweit sie nicht unter die Gebührenstufe 2b fallen,
-  - c) aa) Universitätsdozenten ab der Gehaltsstufe 10,
-    - bb) Universitätsprofessoren gemäß UOG1993 und KUOG,
-    - cc) Außerordentliche Universitätsprofessoren ab der Gehaltsstufe 10 und Ordentliche Universitätsprofessoren,
-  - d) Leiter
-    - aa) der Verwendungsgruppe L 1 ab der Gehaltsstufe 18,
-    - bb) der Verwendungsgruppe L PH ab der Gehaltsstufe 15,
-  - e) Schulaufsichtsbeamte und Beamte des Schulaufsichtsdienstes
-    - aa) der VerwendungsgruppeS 2 ab der Gehaltsstufe 8 (zweites Jahr),
-    - bb) der VerwendungsgruppeS 1 ab der Gehaltsstufe 4,
-    - cc) der Verwendungsgruppen SI 1, FI 1, SI 2 und FI 2 ab der Fixgehaltsstufe 2,
-  - f) Beamte des Exekutivdienstes der Verwendungsgruppe E 1
-    - aa) der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und
-    - bb) der Funktionsgruppen 9 bis 11 in der Gehaltsstufe 19,
-    - cc) der Funktionsgruppe 12,
-  - g) Militärpersonen
-    - aa) der Verwendungsgruppe M BO 2 der Funktionsgruppen 3 bis 8 ab der Gehaltsstufe 19 (fünftes Jahr) und der Funktionsgruppe 9 in der Gehaltsstufe 19,
-    - bb) der Verwendungsgruppe M BO 1 der Grundlaufbahn und der Funktionsgruppe 1 ab der Gehaltsstufe 17,
-    - cc) der Verwendungsgruppe M BO 1 der Funktionsgruppen 2 bis 6 ab der Gehaltsstufe 13 und der Funktionsgruppen 7, 8 und 9,
-  - h) Beamte des Post- und Fernmeldewesens
-    - aa) der Verwendungsgruppen PT 2 (ohne Hochschulbildung) und PF 2 (ohne Hochschulbildung) ab der außerordentlichen Vorrückung (viertes Jahr),
-    - bb) der Verwendungsgruppen PT 2 (mit Hochschulbildung), PT 1, PF 2 (mit Hochschulbildung) und PF 1 ab der Gehaltsstufe 13,
-  - i) Beamte der Allgemeinen Verwaltung der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX,
-  - j) Wachebeamte der Verwendungsgruppe W 1 der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklasse VIII,
-  - k) Berufsoffiziere der Dienstklasse VII ab der Gehaltsstufe 7 und der Dienstklassen VIII und IX.
-(2) Für die Einreihung in die Gebührenstufen sind die Besoldungsgruppe, Verwendungsgruppe, Funktionsgruppe, Gehaltsgruppe, Dienstklasse und Gehaltsstufe maßgebend, denen der Beamte zur Zeit der Dienstreise, Dienstzuteilung, Dienstverrichtung im Dienstort oder Übersiedlung angehört.
-(3) Lehrer, denen eine Dienstzulage nach §71 oder nach §71a des Gehaltsgesetzes1956 gebührt, sind in die Gebührenstufe einzureihen, in die sie im Falle ihrer Ernennung zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe einzureihen wären.
-(4) Ändert sich während einer nicht mehr als 30 Tage dauernden Dienstreise oder Dienstzuteilung die Einreihung des Beamten in die Gebührenstufen, so ist die Gebührenstufe maßgebend, der der Beamte zum Zeitpunkt der Beendigung der Dienstreise oder Dienstzuteilung angehört.
-(5) Tritt während einer nicht mehr als 30 Tage dauernden Dienstreise oder Dienstzuteilung eine Änderung der in diesem Bundesgesetz in Eurobeträgen festgesetzten Tarife in Kraft, so sind die nach diesen Tarifen zu bemessenden Reisegebühren für die gesamte Dauer der Dienstreise oder Dienstzuteilung nach dem zum Zeitpunkt der Beendigung der Dienstreise oder Dienstzuteilung geltenden Tarif zu berechnen.
+§ 3. Tritt während einer nicht mehr als 30 Tage dauernden Dienstreise oder Dienstzuteilung eine Änderung der in diesem Bundesgesetz in Eurobeträgen festgesetzten Tarife in Kraft, so sind die nach diesen Tarifen zu bemessenden Reisegebühren für die gesamte Dauer der Dienstreise oder Dienstzuteilung nach dem zum Zeitpunkt der Beendigung der Dienstreise oder Dienstzuteilung geltenden Tarif zu berechnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12107999","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 4","id":"NOR40125129","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **ABSCHNITT II**
 **Dienstreisen**
-§4. Bei Dienstreisen gebührt dem Beamten:
-- 1. die Reisekostenvergütung; sie umfaßt die Kosten der Beförderung der Person und des notwendigen Reise- und Dienstgepäcks mit einem Massenbeförderungsmittel für die Strecke zwischen der Dienststelle und dem Ort der Dienstverrichtung, die Kosten der Benützung anderer Beförderungsmittel, sowie die Entschädigung für Wegstrecken (Kilometergeld);
+§ 4. Bei Dienstreisen gebührt dem Beamten:
+- 1. die Reisekostenvergütung; sie umfaßt die Kosten der Beförderung der Person und des notwendigen Reise- und Dienstgepäcks mit einem Massenbeförderungsmittel für die Strecke zwischen der Dienststelle bzw. in den Fällen des § 5 Abs. 1 zweiter Satz der Wohnung und dem Ort der Dienstverrichtung, die Kosten der Benützung anderer Beförderungsmittel, sowie die Entschädigung für Wegstrecken (Kilometergeld);
 - 2. die Reisezulage; sie dient der Bestreitung des Mehraufwandes für Verpflegung und Unterkunft, sowie zur Deckung der Reiseauslagen, für die in den folgenden Bestimmungen keine besondere Vergütung festgesetzt ist, und umfaßt die Tagesgebühr und die Nächtigungsgebühr;
 - 3. nachgewiesene Aufwendungen für dienstlich notwendige Tätigkeiten;
 sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchführung einer Dienstreise verbundenen Aufwendungen hinaus entstehen, wie etwa Kosten für Ferngespräche oder für Telegramme oder für die Anfertigung von Kopien.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12114733","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 5","id":"NOR40125130","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **UNTERABSCHNITT A**
 **Reisekostenvergütung**
-§5. (1) Als Ausgangspunkt und Endpunkt der Reisebewegung ist die Dienststelle anzusehen, der der Beamte zur Dienstleistung zugewiesen ist.
+§ 5. (1) Als Ausgangspunkt und Endpunkt der Reisebewegung ist die Dienststelle anzusehen, der der Beamte zur Dienstleistung zugewiesen ist. Im Dienstauftrag kann jedoch festgelegt werden, dass die Wohnung als Ausgangspunkt bzw. Endpunkt der Dienstreise anzusehen ist, wenn dadurch niedrigere Reisegebühren anfallen.
 (2) Bei Verkehrsstörungen hat der Beamte von sonst gegebenen Möglichkeiten einer Fortsetzung der Reisebewegung Gebrauch zu machen, wenn die Fortsetzung eine Verkürzung der Gesamtreisedauer voraussehen läßt und ein damit verbundener Mehraufwand die Kosten der durch die Verkehrsstörung entstandenen Verzögerung nicht oder nicht wesentlich übersteigt.
-(3) Für den Weg zum und vom Bahnhof gebührt der Ersatz der Kosten für die Benützung eines Massenbeförderungsmittels. Steht ein solches nicht zur Verfügung und beträgt die Wegstrecke von der Dienststelle zum Bahnhof
+(3) Für den Weg zum und vom Bahnhof gebührt der Ersatz der Kosten für die Benützung eines Massenbeförderungsmittels. Steht ein solches nicht zur Verfügung und beträgt die Wegstrecke von der Dienststelle bzw. Wohnung zum Bahnhof
 - 1. mehr als zwei Kilometer, so gebührt das Kilometergeld,
 - 2. mehr als fünf Kilometer, so gebührt gegen Nachweis der Ersatz der Kosten für die Benützung eines Taxis.
 
@@ -249,24 +80,19 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40010234","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40125131","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§7. (1) Die Reisekostenvergütung hat für Strecken, die mit der Eisenbahn zurückgelegt werden, sofern in den folgenden Absätzen nicht anderes bestimmt ist, für
-- 1. Beamte, die in die Gebührenstufen 2a bis 3 eingereiht sind, nach der ersten Klasse,
-- 2. Beamte, die in die Gebührenstufe 1 eingereiht sind, nach der zweiten Klasse
-zu erfolgen.
-(2) Die Reisekostenvergütung für Beamte des Exekutivdienstes der Verwendungsgruppe E 1, für Wachebeamte der Verwendungsgruppe W 1, für Militärpersonen der Verwendungsgruppen M BO 2 und M ZO 2 und für Berufsoffiziere der Verwendungsgruppe H 2 hat nach der ersten Klasse zu erfolgen, wenn sie aus dienstlichen Gründen in Uniform reisen.
-(3) Führen Beamte, deren Reisekostenvergütung nach der ersten Klasse zu erfolgen hat, und Beamte, deren Reisekostenvergütung nach der zweiten Klasse zu erfolgen hat, gemeinsam eine Dienstreise durch und bestätigt der Leiter der die Dienstreise anordnenden Dienststelle, daß ihr Zusammenreisen in einer Wagenklasse aus zwingenden dienstlichen Gründen erforderlich ist, so gebührt allen Beamten der Ersatz des Fahrpreises der ersten Klasse.
-(4) Wird im benützten Zug nur eine Klasse geführt, so gebührt die Reisekostenvergütung nach dieser Klasse.
-(5) Dem Beamten sind für Dienstreisen gemäß den Abs.1 bis 4 die entsprechende Bahn-Kontokarte oder, wenn dies zweckmäßiger und die Vollziehbarkeit sichergestellt ist, sonstige Tarifermäßigungen zur Verfügung zu stellen. Wenn es der Beamte wünscht, ist der Gegenwert der Bahn-Kontokarte, den ein privater Benützer nach den Tarifbestimmungen der ÖBB zu entrichten hätte, oder der Gegenwert sonstiger, nach dem ersten Satz in Betracht kommender Tarifermäßigungen auszuzahlen. Hiermit sind die Fahrtauslagen für die Benützung der Eisenbahn abgegolten. Allfällige Ansprüche auf Ersatz von Nebenkosten, wie Liege- oder Schlafwagengebühr oder Beförderungskosten für Reise- und Dienstgepäck, werden hiedurch nicht berührt. Voraussetzung für eine Auszahlung des Gegenwertes der Bahn-Kontokarte oder sonstiger Tarifermäßigungen für die 1. Wagenklasse ist der Nachweis der tatsächlichen Benützung dieser Wagenklasse.
-(6) Ausnahmen von den Abs.1 bis 3 sind nur insoweit zulässig, als es der Zweck der Dienstreise unbedingt erfordert. In diesem Fall sind die Fahrtauslagen nachzuweisen.
+§ 7. (1) Die Beamtin oder der Beamte hat bei Eisenbahnfahrten Anspruch auf Ersatz der Kosten für
+- 1. die Benützung der zweiten Wagenklasse,
+- 2. die Benützung allenfalls zuschlagspflichtiger Züge gegen Nachweis und
+- 3. eine Platzreservierung gegen Nachweis.
+(2) Der Beamtin oder dem Beamten gebührt gegen Nachweis der Ersatz der Kosten für die erste Wagenklasse nur dann, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung der ersten Wagenklasse im Dienstinteresse liegt.
+(3) Der Beamtin oder dem Beamten sind für Eisenbahnfahrten entweder die entsprechenden Fahrausweise oder, wenn dies zweckmäßiger und die Vollziehbarkeit sichergestellt ist, sonstige Tarifermäßigungen zur Verfügung zu stellen. Auf Verlangen der Beamtin oder des Beamten ist der Gegenwert der Fahrtkosten unter Berücksichtigung der nach dem ersten Satz in Betracht kommenden Tarifermäßigungen auszuzahlen. Die Fahrtauslagen für die Benützung der Eisenbahn sind damit abgegolten. Allfällige Ansprüche auf Ersatz von Nebenkosten wie Liege- oder Schlafwagengebühren oder Beförderungskosten für Reise- oder Dienstgepäck werden davon nicht berührt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12093277","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 8","id":"NOR40125132","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§8. (1) Für Strecken, die auf Schiffen zurückgelegt werden, gilt §7 Abs.1 erster Satz sinngemäß.
-(2) Werden die gebührenden Schiffsklassen nicht geführt, so darf der Beamte nur die Vergütung nach der nächstniedrigeren, tatsächlich geführten Schiffsklasse verrechnen.
-(3) Ist eine Buchung in der gebührenden Schiffsklasse nicht möglich, so darf die Dienststelle eine höhere Schiffsklasse buchen, wenn der Zweck der Dienstreise sonst nicht erfüllt werden könnte.
+§ 8. Für Schifffahrten gilt § 7 mit der Maßgabe, dass die Besonderheiten des Schiffsverkehrs den jeweils entsprechenden Besonderheiten des Eisenbahnverkehrs gleichzuhalten sind.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12093278","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -274,22 +100,21 @@ zu erfolgen.
 § 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40099552","since":"2008-07-01","amended_by":"BGBl. I Nr. 86/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40125133","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des §6 Abs.1 sind, ist zulässig, wenn nur durch die Benützung dieses Beförderungsmittels der Ort der Dienstverrichtung zeitgerecht erreicht und so der Zweck der Dienstverrichtung erfüllt werden kann. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
-(2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im Dienstesinteresse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus §7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
-(3) Die besondere Entschädigung gemäß Abs.2 beträgt:
-- 1. für Motorfahrräder und Motorräder mit einem Hubraum bis 250 cm3 je Fahrkilometer 0,14 Euro,
-- 2. für Motorräder mit einem Hubraum über 250 cm3 je Fahrkilometer 0,24 Euro,
-- 3. für Personen- und Kombinationskraftwagen je Fahrkilometer 0,42 Euro.
-(4) Für jede Person, deren Mitbeförderung dienstlich notwendig ist, gebührt ein Zuschlag von 0,05€ je Fahrkilometer.
-(5) Bei Benützung eines eigenen Fahrrades gelten die Bestimmungen über das Kilometergeld (§11).
+§ 10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des § 6 Abs. 1 sind, ist zulässig, wenn nur durch die Benützung dieses Beförderungsmittels der Ort der Dienstverrichtung zeitgerecht erreicht und so der Zweck der Dienstverrichtung erfüllt werden kann. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
+(2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im Dienstesinteresse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus § 7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
+(3) Die besondere Entschädigung gemäß Abs. 2 beträgt:
+- 1. für Motorfahrräder und Motorräder je Fahrkilometer 0,24 €
+- 2. für Personen- und Kombinationskraftwagen je Fahrkilometer 0,42 €
+(4) Für jede Person, deren Mitbeförderung in einem Personen- oder Kombinationskraftwagen dienstlich notwendig ist, gebührt ein Zuschlag von 0,05 € je Fahrkilometer.
+(5) Bei Benützung eines eigenen Fahrrades gelten die Bestimmungen über das Kilometergeld (§ 11).
 (6) Bei Benützung eines dem Beamten unentgeltlich zur Verfügung gestellten Kraftfahrzeuges gebührt keine Reisekostenvergütung.
-(7) Bei Benützung eines dem Beamten zur Verfügung gestellten Dienstfahrrades gelten die Bestimmungen über das Kilometergeld mit der Maßgabe, daß die Entschädigung 25vH des Kilometergeldes beträgt und die Kosten der Mitbeförderung des Dienstfahrrades auf Massenbeförderungsmitteln ersetzt werden.
-(8) Patrouillengänge und Dienstgänge der Beamten des Exekutivdienstes und der Wache- und sonstigen Aufsichts- und Schutzorgane sowie Zustellgänge aller Art begründen keinen Anspruch auf eine Entschädigung nach Abs.2 bis 7.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
+(8) Patrouillengänge und Dienstgänge der Beamten des Exekutivdienstes und der Wache- und sonstigen Aufsichts- und Schutzorgane sowie Zustellgänge aller Art begründen keinen Anspruch auf eine Entschädigung nach Abs. 2 bis 7.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40013987","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40134050","since":"2011-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 §11. (1) Wenn bei einer Dienstreise mangels eines Massenbeförderungsmittels oder anderer Beförderungsmittel Wegstrecken von mehr als zwei Kilometern zu Fuß zurückgelegt werden müssen, gebührt dem Beamten ein Kilometergeld. Das Kilometergeld beträgt für die auf solche Art innerhalb von 24 Stunden zurückgelegten Wegstrecken
 - 1. für den ersten bis fünften Kilometer je 0,233 €,
@@ -302,41 +127,38 @@ Für die Ermittlung der Länge der Wegstrecken, für die das Kilometergeld gebü
 (6) Ist im Zuge einer Amtshandlung die Befahrung von Gruben erforderlich, so gebührt für jeden Tag und jeden Betrieb an Stelle des Kilometergeldes eine Vergütung in der Höhe von 1,67 €.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40013988","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40125135","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§12. (1) Die Kosten der Beförderung für Reisegepäck werden vergütet bei Dienstreisen in der Dauer von
+§ 12. (1) Die Kosten der Beförderung für Reisegepäck werden vergütet bei Dienstreisen in der Dauer von
 mehr als 30 Tagen für 30 kg,
 mehr als 14 Tagen für 20 kg,
 mehr als 7 Tagen für 10 kg.
 Richten sich die Beförderungskosten nach der Stückzahl, so gelten 30 kg als zwei Gepäcksstücke, 20 kg und 10 kg als ein Gepäckstück.
 (2) Bei Dienstreisen, die nicht länger als sieben Tage dauern, jedoch wenigstens zwei Nächtigungen einschließen, werden nur die Kosten der Beförderung für ein Gepäckstück auf Straßenbahnen (Stadtbahn) und Autobussen (Obus) vergütet.
-(3) Für die Beförderung des nach Abs.1 zulässigen Reisegepäcks auf Wegstrecken, für die Kilometergeld gebührt, erhält der Beamte einen Zuschlag zum Kilometergeld in der Höhe von 20vH des Kilometergeldes.
-(4) Als Vergütung für die Beförderung des nach Abs.1 zulässigen Reisegepäcks zum und vom Bahnhof gebührt dem Beamten ein Bauschbetrag von je 1,45 €.
-(5) Dienstgepäck im Umfang eines Handgepäcks ist kostenlos fortzubringen. Ist die Mitnahme eines Dienstgepäcks größeren Umfanges erforderlich, so werden ohne Rücksicht auf die Dauer der Reise und auf die Entfernung die für seine Fortbringung tatsächlich erwachsenen Auslagen vergütet; werden für Strecken, für die das Kilometergeld gebührt, keine Auslagen verrechnet, so gebührt die Vergütung nach Abs.3. Das Gewicht oder die Stückzahl des Dienstgepäcks ist amtlich zu bestätigen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
+(4) Als Vergütung für die Beförderung des nach Abs. 1 zulässigen Reisegepäcks zum und vom Bahnhof gebührt dem Beamten ein Bauschbetrag von je 1,45 €.
+(5) Dienstgepäck im Umfang eines Handgepäcks ist kostenlos fortzubringen. Ist die Mitnahme eines Dienstgepäcks größeren Umfanges erforderlich, so werden ohne Rücksicht auf die Dauer der Reise und auf die Entfernung die für seine Fortbringung tatsächlich erwachsenen Auslagen vergütet. Das Gewicht oder die Stückzahl des Dienstgepäcks ist amtlich zu bestätigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40013989","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40125136","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **UNTERABSCHNITT B**
 **Reisezulage**
-§ 13. (1) Die Reisezulage beträgt:
-| Tagesgebühr |
-| in der Gebührenstufe | Tarif I | Tarif II | Nächtigungsgebühr |
-| Euro |
-| 1 | 24,6 | 18,5 | 13,3 |
-| 2a | 27,9 | 20,9 | 15,3 |
-| 2b | 27,9 | 20,9 | 18,1 |
-| 3 | 34,9 | 26,2 | 18,1 |
+§ 13. (1) Die Reisezulage umfasst
+- 1. die Tagesgebühr
+  - a) nach Tarif I in der Höhe von 26,4 € oder
+  - b) nach Tarif II in der Höhe von 19,8 € und
+- 2. die Nächtigungsgebühr in der Höhe von 15 €.
 (2) Die Tagesgebühr wird nach Tarif I berechnet:
-  - a) für die Dauer der Reisebewegung (Hinreise, Weiterreise, Rückreise), ausgenommen die Reisebewegung gemäß Abs. 3 lit. a;
-  - b) für die ersten 30 Tage des Aufenthaltes in derselben Ortsgemeinde; bei Dienstreisen innerhalb des politischen Bezirkes, in dessen Gebiet der Dienstort oder der Ort der Dienstzuteilung des Beamten liegt (Bezirksreisen), jedoch nur dann, wenn hiebei ein Anspruch auf Nächtigungsgebühr erwächst.
+- a) für die Dauer der Reisebewegung (Hinreise, Weiterreise, Rückreise), ausgenommen die Reisebewegung gemäß Abs. 3 lit. a;
+- b) für die ersten 30 Tage des Aufenthaltes in derselben Ortsgemeinde; bei Dienstreisen innerhalb des politischen Bezirkes, in dessen Gebiet der Dienstort oder der Ort der Dienstzuteilung des Beamten liegt (Bezirksreisen), jedoch nur dann, wenn hiebei ein Anspruch auf Nächtigungsgebühr erwächst.
 (3) Die Tagesgebühr wird nach Tarif II berechnet:
-  - a) für die Dauer der Reisebewegung (Hinreise, Weiterreise, Rückreise) bei Bezirksreisen, bei denen kein Anspruch auf Nächtigungsgebühr erwächst;
-  - b) für die Zeit ab dem 31. Tag des Aufenthaltes in derselben Ortsgemeinde; ferner für die Dauer des Aufenthaltes bei Bezirksreisen dann, wenn kein Anspruch auf Nächtigungsgebühr erwächst.
+- a) für die Dauer der Reisebewegung (Hinreise, Weiterreise, Rückreise) bei Bezirksreisen, bei denen kein Anspruch auf Nächtigungsgebühr erwächst;
+- b) für die Zeit ab dem 31. Tag des Aufenthaltes in derselben Ortsgemeinde; ferner für die Dauer des Aufenthaltes bei Bezirksreisen dann, wenn kein Anspruch auf Nächtigungsgebühr erwächst.
 (4) Landeshauptstädte und Städte mit eigenem Statut gelten nicht als politischer Bezirk im Sinne dieser Verordnung, so daß Dienstreisen in die angrenzenden politischen Bezirke oder umgekehrt als Bezirksreisen gelten. Dagegen gilt das Gebiet der Bundeshauptstadt Wien als ein politischer Bezirk. Wenn eine in der Bundeshauptstadt Wien gelegene Dienststelle ausschließlich für einen an Wien angrenzenden politischen Bezirk zuständig ist, gelten Dienstreisen von der Dienststelle in diesen politischen Bezirk und Dienstreisen eines Beamten aus diesem politischen Bezirk zu der in Wien gelegenen Dienststelle als Bezirksreisen.
 (5) Führt eine Dienstreise innerhalb eines Zeitraumes von vierzehn Tagen seit Beendigung eines Aufenthaltes in einer Ortsgemeinde in dieselbe Ortsgemeinde, so gilt für die Feststellung, nach welchem Tarif die Tagesgebühr zu berechnen ist, der neuerliche Aufenthalt als Fortsetzung des früheren Aufenthaltes.
 (6) Bei Schiffs- und Flugreisen gebührt, wenn die Verpflegung im Fahrpreis enthalten ist, ein Drittel der Tagesgebühr.
-(7) Wenn der Beamte nachweist, daß die tatsächlichen unvermeidbaren Auslagen für die in Anspruch genommene Nachtunterkunft die ihm zustehende Nächtigungsgebühr übersteigen, kann ihm ein Zuschuß zur Nächtigungsgebühr bis zur Höhe der tatsächlich nachgewiesenen Auslagen, höchstens aber bis zu 350% der Nächtigungsgebühr, gewährt werden. Beheizungszuschläge dürfen hiebei, soweit sie in dem Zuschuß nicht Deckung finden, gesondert in Rechnung gestellt werden.
+(7) Wenn der Beamte nachweist, daß die tatsächlichen unvermeidbaren Auslagen für die in Anspruch genommene Nachtunterkunft die ihm zustehende Nächtigungsgebühr übersteigen, kann ihm ein Zuschuß zur Nächtigungsgebühr bis zur Höhe der tatsächlich nachgewiesenen Auslagen, höchstens aber bis zu 600% der Nächtigungsgebühr, gewährt werden. Beheizungszuschläge dürfen hiebei, soweit sie in dem Zuschuß nicht Deckung finden, gesondert in Rechnung gestellt werden.
 (8) Grundlage für die Bemessung des Zuschusses nach Abs. 7 ist der im Kostennachweis genannte Rechnungsbetrag abzüglich der Frühstückskosten. Ist die Höhe der Frühstückskosten aus dem Kostennachweis nicht ersichtlich, so ist der Rechnungsbetrag um 15% der dem Beamten gebührenden Tagesgebühr zu kürzen.
 
 ## § 14
@@ -354,17 +176,18 @@ Richten sich die Beförderungskosten nach der Stückzahl, so gelten 30 kg als zw
 (3) Für Dienstverrichtungen im Urlaubsort gelten die Bestimmungen über Dienstverrichtungen im Dienstort sinngemäß. Erstreckt sich jedoch die Dienstverrichtung auf mehr als einen Kalendertag, so gebührt dem Beamten die Reisezulage wie bei Dienstreisen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12093281","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 16","id":"NOR40125137","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§16. (1) Die Dauer einer Dienstreise wird vom Zeitpunkt des Verlassens bis zum Zeitpunkt des Wiederbetretens der Dienststelle berechnet.
+§ 16. (1) Die Dauer einer Dienstreise wird vom Zeitpunkt des Verlassens bis zum Zeitpunkt des Wiederbetretens der Dienststelle berechnet.
 (2) Wird die Dienstreise mit einem Massenbeförderungsmittel begonnen oder beendet und ist die Dienststelle nicht mehr als zwei Kilometer vom Bahnhof entfernt, so gilt
 - a) als Zeitpunkt des Verlassens der Dienststelle der Zeitpunkt, der dreiviertel Stunden vor der fahrplanmäßigen Abfahrtszeit des Massenbeförderungsmittels liegt,
 - b) als Zeitpunkt des Wiederbetretens der Dienststelle der Zeitpunkt, der eine halbe Stunde nach der tatsächlichen Ankunftszeit des Massenbeförderungsmittels liegt.
 (3) Wird die Dienstreise mit einem Massenbeförderungsmittel begonnen oder beendet und ist die Dienststelle mehr als zwei Kilometer vom Bahnhof entfernt, so gilt
 - a) als Zeitpunkt des Verlassens der Dienststelle der Zeitpunkt, der eine halbe Stunde zuzüglich der für den Weg zum Bahnhof erforderlichen Zeit vor der fahrplanmäßigen Abfahrtszeit des Massenbeförderungsmittels liegt,
 - b) als Zeitpunkt des Wiederbetretens der Dienststelle der Zeitpunkt, der eine Viertelstunde zuzüglich der für den Weg vom Bahnhof erforderlichen Zeit nach der tatsächlichen Ankunftszeit des Massenbeförderungsmittels liegt.
-(4) Haltestellen von Massenbeförderungsmitteln, die in größeren Städten den Verkehr innerhalb des Ortes vermitteln, gelten als Bahnhof im Sinne der Abs.2 und 3 nur dann, wenn diese Massenbeförderungsmittel unmittelbar zur Erreichung eines außerhalb des Dienstortes gelegenen Ortes der Dienstverrichtung benützt wurden.
+(4) Haltestellen von Massenbeförderungsmitteln, die in größeren Städten den Verkehr innerhalb des Ortes vermitteln, gelten als Bahnhof im Sinne der Abs. 2 und 3 nur dann, wenn diese Massenbeförderungsmittel unmittelbar zur Erreichung eines außerhalb des Dienstortes gelegenen Ortes der Dienstverrichtung benützt wurden.
 (5) In den Fällen, in denen der Beamte die Reise nicht von der Dienststelle aus beginnt oder nach ihrer Beendigung nicht unmittelbar in die Dienststelle zurückkehrt, gilt als Zeitpunkt des Beginnes und der Beendigung der Zeitpunkt, in dem der Beamte die Dienststelle verlassen oder wiederbetreten hätte, wenn diese tatsächlich Ausgangspunkt und Endpunkt seiner Reise gewesen wäre.
+(6) Soweit im Dienstauftrag festgelegt wurde, dass die Dienstreise von der Wohnung anzutreten oder zu beenden ist (§ 5 Abs. 1), sind die Abs. 1 bis 5 mit der Maßgabe anzuwenden, dass an die Stelle der Dienststelle die Wohnung tritt.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12117514","since":"2002-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -416,26 +239,22 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung abgesehen von dem Falle des normalmäßigen Erholungsurlaubes vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40061588","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40125138","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **ABSCHNITT V**
 **Dienstzuteilung**
-§22. (1) Bei einer Dienstzuteilung erhält der Beamte eine Zuteilungsgebühr; sie umfaßt die Tagesgebühr und die Nächtigungsgebühr. Der Anspruch auf die Zuteilungsgebühr beginnt mit der Ankunft im Zuteilungsort und endet mit der Abreise vom Zuteilungsort oder, wenn der Beamte in den Zuteilungsort versetzt wird, mit dem Ablauf des letzten Tages der Dienstzuteilung. §17 findet sinngemäß Anwendung.
+§ 22. (1) Bei einer Dienstzuteilung erhält der Beamte eine Zuteilungsgebühr; sie umfaßt die Tagesgebühr und die Nächtigungsgebühr. Der Anspruch auf die Zuteilungsgebühr beginnt mit der Ankunft im Zuteilungsort und endet mit der Abreise vom Zuteilungsort oder, wenn der Beamte in den Zuteilungsort versetzt wird, mit dem Ablauf des letzten Tages der Dienstzuteilung, spätestens aber nach Ablauf des 180. Tages der Dienstzuteilung. § 17 findet sinngemäß Anwendung.
 (2) Die Zuteilungsgebühr beträgt:
-- 1. für die ersten 30 Tage der Dienstzuteilung 100% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13;
-- 2. ab dem 31. Tag der Dienstzuteilung
-  - a) für Beamte 75% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13, wenn
-    - aa) ihnen oder ihrem Ehegatten mindestens eine Kinderzulage gebührt oder
-    - bb) dem früheren Ehegatten des Beamten mindestens eine Kinderzulage für ein gemeinsames Kind gebührt,
-  - b) für verheiratete Beamte in den übrigen Fällen 50% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13,
-  - c) für die übrigen Beamten 25% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach §13.
+- 1. für die ersten 30 Tage der Dienstzuteilung 100% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach § 13;
+- 2. ab dem 31. Tag der Dienstzuteilung 50% der Tagesgebühr nach Tarif I und der Nächtigungsgebühr nach § 13.
 (3) Beträgt die fahrplanmäßige Fahrzeit für die Strecke von dem der Wohnung nächstgelegenen für die Fahrt in Betracht kommenden Bahnhof zum Zuteilungsort und zurück zusammen nicht mehr als zwei Stunden, ohne daß durch die Rückfahrt eine ununterbrochene elfstündige Ruhezeit verhindert wird, so erhält der Beamte an Stelle der Zuteilungsgebühr
-- a) den Ersatz der Fahrtauslagen für die Fahrtstrecke und für die notwendige Benützung eines innerstädtischen Massenbeförderungsmittels im Zuteilungsort, höchstens aber die nach Abs.2 zustehende Nächtigungsgebühr;
-- b) die Tagesgebühr nach Abs.2, wenn die Dauer der Abwesenheit vom Wohnort zwölf Stunden übersteigt; übersteigt die Dauer der Abwesenheit acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer der Abwesenheit fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr. Als Abwesenheit vom Wohnort gilt die Zeit zwischen der fahrplanmäßigen Abfahrt des Massenbeförderungsmittels im Wohnort und der tatsächlichen Ankunft des Massenbeförderungsmittels im Wohnort.
-(4) Erkrankt oder stirbt der Beamte während der Dienstzuteilung, so finden sinngemäß die Bestimmungen des §14 Abs.2 und 3 Anwendung.
-(5) Wird der Beamte einer in seinem Wohnort gelegenen Dienststelle zugeteilt, so hat er weder auf eine Reisekostenvergütung noch auf die in den Abs.1 und 2 angeführten Gebühren einen Anspruch.
-(6) Im Falle einer Dienstzuteilung gemäß §38a Abs.1 des Beamten-Dienstrechtsgesetzes1979 (BDG1979), BGBl. Nr.333, sind die aus diesem Grund anfallenden Reisegebühren vom anfordernden Ressort zu tragen.
-(7) Ein Beamter, der nach dem 30.Juni 1998 gemäß §39a BDG1979 für einen zumindest zweijährigen Zeitraum ins Ausland entsandt wird, hat Anspruch auf Übersiedlungsgebühren gemäß den §§28 bis 32 für die Übersiedlung ins Ausland und aus Anlaß der Beendigung der Entsendung für die Übersiedlung ins Inland, wenn er tatsächlich übersiedelt.
+- a) den Ersatz der Fahrtauslagen für die Fahrtstrecke und für die notwendige Benützung eines innerstädtischen Massenbeförderungsmittels im Zuteilungsort, höchstens aber die nach Abs. 2 zustehende Nächtigungsgebühr;
+- b) die Tagesgebühr nach Abs. 2, wenn die Dauer der Abwesenheit vom Wohnort zwölf Stunden übersteigt; übersteigt die Dauer der Abwesenheit acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer der Abwesenheit fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr. Als Abwesenheit vom Wohnort gilt die Zeit zwischen der fahrplanmäßigen Abfahrt des Massenbeförderungsmittels im Wohnort und der tatsächlichen Ankunft des Massenbeförderungsmittels im Wohnort.
+(4) Erkrankt oder stirbt der Beamte während der Dienstzuteilung, so finden sinngemäß die Bestimmungen des § 14 Abs. 2 und 3 Anwendung.
+(5) Wird der Beamte einer in seinem Wohnort gelegenen Dienststelle zugeteilt, so hat er weder auf eine Reisekostenvergütung noch auf die in den Abs. 1 und 2 angeführten Gebühren einen Anspruch.
+(6) Im Falle einer Dienstzuteilung gemäß § 38a Abs. 1 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, sind die aus diesem Grund anfallenden Reisegebühren vom anfordernden Ressort zu tragen.
+(7) Ein Beamter, der nach dem 30. Juni 1998 gemäß § 39a BDG 1979 für einen zumindest zweijährigen Zeitraum ins Ausland entsandt wird, hat Anspruch auf Übersiedlungsgebühren gemäß den §§ 28 bis 32 für die Übersiedlung ins Ausland und aus Anlaß der Beendigung der Entsendung für die Übersiedlung ins Inland, wenn er tatsächlich übersiedelt.
+(8) In Dienstbereichen, in denen es in der Natur des Dienstes liegt, dass die Dauer der vorübergehenden Dienstzuteilung 180 Tage überschreitet, gebührt der Beamtin oder dem Beamten die Zuteilungsgebühr gemäß Abs. 2 während der gesamten Dauer der Dienstzuteilung.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12108006","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -450,9 +269,9 @@ In den Fällen der Z 1 und 2 tritt an die Stelle der Nächtigungsgebühr die Rei
 (5) Der Anspruch auf Nächtigungsgebühr nach § 22 Abs. 2 entfällt, wenn dem Beamten aus Anlaß eines Kursbesuches von Amts wegen unentgeltlich eine Unterkunft angewiesen wird.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12110398","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 24","id":"NOR40125139","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§24. Sind verheiratete Beamte oder Beamte mit Anspruch auf Kinderzulage länger als drei Monate dienstzugeteilt, so steht ihnen nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe zu. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Auf das Familienmitglied sind die §§7 und 8 mit der Maßgabe anzuwenden, daß dem Familienmitglied dieselbe Wagen- oder Schiffsklasse gebührt wie dem Beamten.
+§ 24. Sind verheiratete Beamte oder Beamte , die mit ihrem Kind, Wahl-, Pflege- oder Stiefkind im gemeinsamen Haushalt leben, länger als drei Monate dienstzugeteilt, so steht ihnen nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe zu. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Auf das Familienmitglied sind die §§ 7 und 8 anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40046896","since":"2004-01-01","amended_by":"BGBl. I Nr. 114/2003"} -->
@@ -490,23 +309,19 @@ anzuwenden.
 (4) Muß der Ehegatte eines Beamten aus dienstlichen Gründen an einer Dienstreise nach § 25 Abs. 1 lit. a oder b teilnehmen, so gebührt dem Beamten die Reisekostenvergütung auch für den mitreisenden Ehegatten.
 
 ## § 25c
-<!-- {"label":"§ 25c","id":"NOR40048883","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 25c","id":"NOR40125140","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§25c. (1) Das Ausmaß der Reisezulage (§4 Z2) ist unter Bedachtnahme auf die Gebührenstufe, in die der Beamte nach §3 Abs.1 eingereiht ist, sowie auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
-(2) Der zuständige Bundesminister hat die Nächtigungsgebühr im Einzelfall abweichend von den nach Abs.1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs.1 festgesetzten Nächtigungsgebühr nicht das Auslangen zu finden vermag.
-(3) Wird dem Beamten volle Verpflegung und Unterkunft unentgeltlich beigestellt, so gebühren die nach Abs.1 festgesetzten Ansätze der Reisezulage nur zu einem Drittel. Wird nicht die volle Verpflegung beigestellt, so gebührt die Tagesgebühr im vollen Ausmaß.
-(4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall festzusetzen.
+§ 25c. (1) Das Ausmaß der Reisezulage (§ 4 Z 2) ist unter Bedachtnahme auf die Gebührenstufe, in die die Beamtin oder der Beamte nach § 3 Abs. 1 in der bis zum 31. Dezember 2010 geltenden Fassung einzureihen gewesen wäre, sowie auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
+(2) Der zuständige Bundesminister hat die Nächtigungsgebühr im Einzelfall abweichend von den nach Abs. 1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs. 1 festgesetzten Nächtigungsgebühr nicht das Auslangen zu finden vermag.
+(3) Wird dem Beamten volle Verpflegung und Unterkunft unentgeltlich beigestellt, so gebühren die nach Abs. 1 festgesetzten Ansätze der Reisezulage nur zu einem Drittel. Wird nicht die volle Verpflegung beigestellt, so gebührt die Tagesgebühr im vollen Ausmaß.
+(4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler die Reisezulage unter Bedachtnahme auf Abs. 1 im Einzelfall festzusetzen.
 
 ## § 25d
-<!-- {"label":"§ 25d","id":"NOR40048884","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 25d","id":"NOR40125141","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§25d. (1) Die gemäß §25c festgesetzte Reisezulage gebührt für die Dauer des Aufenthaltes im Ausland, der bei Dienstreisen vom Inland in das Ausland oder vom Ausland in das Inland jeweils mit dem Grenzübertritt beginnt oder endet. Wird bei solchen Dienstreisen ein Flugzeug benützt, so gilt als Grenzübertritt der Abflug vom bzw. die Ankunft im inländischen Flughafen.
-(2) Die Tagesgebühr richtet sich nach dem Ansatz für jenes Land, in dem sich der Beamte zur Erfüllung seines Dienstauftrages aufhält. §17 Abs.1 ist mit der Abweichung anzuwenden, daß Bruchteile eines Tages, die bei der Berechnung der im Ausland zustehenden Tagesgebühren unberücksichtigt bleiben, bei der Berechnung der Tagesgebühr für das Inland einzubeziehen sind.
-(3) Ist bei Schiffsreisen die Verpflegung im Fahrpreis enthalten, so gebührt dem Beamten an Stelle des im §13 Abs.6 vorgesehenen Drittels der Tagesgebühr
-| in der Gebührenstufe | ein Betrag von € |
-| 1 | 6,9 |
-| 2a und 2b | 9,8 |
-| 3 | 10,9 |
+§ 25d. (1) Die gemäß § 25c festgesetzte Reisezulage gebührt für die Dauer des Aufenthaltes im Ausland, der bei Dienstreisen vom Inland in das Ausland oder vom Ausland in das Inland jeweils mit dem Grenzübertritt beginnt oder endet. Wird bei solchen Dienstreisen ein Flugzeug benützt, so gilt als Grenzübertritt der Abflug vom bzw. die Ankunft im inländischen Flughafen.
+(2) Die Tagesgebühr richtet sich nach dem Ansatz für jenes Land, in dem sich der Beamte zur Erfüllung seines Dienstauftrages aufhält. § 17 Abs. 1 ist mit der Abweichung anzuwenden, daß Bruchteile eines Tages, die bei der Berechnung der im Ausland zustehenden Tagesgebühren unberücksichtigt bleiben, bei der Berechnung der Tagesgebühr für das Inland einzubeziehen sind.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
 (4) Die Nächtigungsgebühr richtet sich nach dem für den Nächtigungsort geltenden Ansatz. Bei Nachtfahrten richtet sich die Nächtigungsgebühr nach dem Ansatz für das Land, das während des überwiegenden Teiles der Nacht durchfahren wird.
 
 ## § 26
@@ -547,18 +362,10 @@ Wird eine Dienstzuteilung nach Z 1 auf die Dauer von insgesamt mindestens zwei J
 (2) Verheirateten Beamten gebührt, wenn kein Anspruch auf Trennungsgebühr entstanden ist, zum Reisekostenersatz ein Zuschuß in der Höhe einer Tagesgebühr nach Tarif I und einer Nächtigungsgebühr.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40115761","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 30","id":"NOR40125142","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§ 30. (1) Dem Beamten sind die Kosten für die Verbringung des Übersiedlungsgutes vom bisherigen Wohnort in den neuen Wohnort (Frachtkosten) zu ersetzen, soweit das Gewicht oder die Ladefläche des Übersiedlungsgutes
-| in den Gebührenstufen | bei ledigen Beamten | bei verheirateten Beamten |
-| 1 | 400 kg | 5 000 kg |
-| oder | oder |
-| 6 Lademeter | 10 Lademeter |
-| 2a bis 3 | 800 kg | 8 000 kg |
-| Oder | oder |
-| 6 Lademeter | 16 Lademeter |
-nicht übersteigt. Zu den Frachtkosten gehören auch die Kosten der üblichen Verpackung, einer angemessenen Versicherung des Übersiedlungsgutes und allfällige Zu- und Abstreifkosten.
-(2) Verwitwete und geschiedene Beamte, die mit eigener Wohnungseinrichtung übersiedeln, sind bei Anwendung des Abs. 1 verheirateten Beamten gleichzuhalten. Für ledige Beamte, die mit eigener Wohnungseinrichtung übersiedeln, erhöhen sich die Höchstansätze des Gewichtes des Übersiedlungsgutes auf das Dreifache oder das Ausmaß der Ladefläche um 50 vH.
+§ 30. (1) Der Beamtin oder dem Beamten sind die Kosten für die Verbringung des Übersiedlungsgutes vom bisherigen Wohnort in den neuen Wohnort (Frachtkosten) bis zu einem Frachtvolumen von 33 m³ zu ersetzen. Dieses Frachtvolumen erhöht sich für jede weitere dem gemeinsamen Haushalt angehörende und mit übersiedelnde Person, sofern es sich bei dieser um die Ehegattin oder den Ehegatten oder um ein Kind, Wahl-, Pflege- oder Stiefkind der Beamtin oder des Beamten handelt, um jeweils höchstens 50%, für alle mit übersiedelnden Personen zusammen insgesamt höchstens um 200%.
+(2) Der Anspruch gemäß Abs. 1 umfasst auch die Kosten der üblichen Verpackung, einer angemessenen Versicherung des Übersiedlungsgutes und allfällige Zu- und Abstreifkosten.
 (3) Der Ersatz der Frachtkosten darf dadurch, daß die Familie oder die eingetragene Partnerin oder der eingetragene Partner des Beamten nicht zur gleichen Zeit übersiedelt wie der Beamte selbst, keine Erhöhung erfahren.
 
 ## § 31
@@ -723,24 +530,23 @@ zwischen seinem ausländischen Dienst- und Wohnort und Österreich. Bei geteilte
 § 38. Die anweisende Dienststelle hat die Reiserechnung zu überprüfen und die Auszahlung des dem Rechnungsleger gebührenden Betrages zu veranlassen. Wird von den Angaben des Beamten abgewichen, ist ihm dies mitzuteilen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40115770","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40125144","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Organe des Wachkörpers Bundespolizei sowie rechtskundige Organe bei den Bundespolizeidirektionen**
-§39. (1) Angehörigen des Wachkörpers Bundespolizei der Bezirks- und Stadtpolizeikommanden, Polizeiinspektionen und deren Außenstellen, Fachinspektionen und Außenstellen der Verkehrsabteilungen gebührt für die mit dem Exekutivdienst zusammenhängenden
-- 1. Dienstzuteilungen bis zu 24 Stunden oder
-- 2. Dienstreisen im politischen Bezirk, wenn jedoch ein über den politischen Bezirk hinausgehender Überwachungsrayon festgesetzt ist, im Überwachungsrayon oder
-- 3. Dienstverrichtungen im Dienstort
-an Stelle der Tagesgebühren nach dem I.Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
-(1a) Abs.1 ist auf die Angehörigen des Wachkörpers Bundespolizei
+§ 39. (1) Angehörigen des Wachkörpers Bundespolizei der Bezirks- und Stadtpolizeikommanden, Polizeiinspektionen und deren Außenstellen, Fachinspektionen und Außenstellen der Verkehrsabteilungen gebührt für die mit dem Exekutivdienst zusammenhängenden
+- 1. Dienstzuteilungen bis zu 24 Stunden und Dienstreisen, jeweils im politischen Bezirk, wenn jedoch ein über den politischen Bezirk hinausgehender Überwachungsrayon festgesetzt ist, im Überwachungsrayon oder
+- 2. Dienstverrichtungen im Dienstort
+an Stelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
+(1a) Abs. 1 ist auf die Angehörigen des Wachkörpers Bundespolizei
 - 1. der Landespolizeikommanden,
 - 2. der Landesämter für Verfassungsschutz und Terrorismusbekämpfung,
 - 3. im Büro für besondere Ermittlungen und
 - 4. im Referat Kraftfahrwesen, Waffen, Ausrüstung des Büros für Budget, Logistik und Infrastruktur
 die innerhalb ihres Dienstortes überwiegend im mit dem Exekutivdienst im Zusammenhang stehenden Außendienst verwendet werden, anzuwenden.
-(2) Die Pauschalvergütung nach Abs.1 und Abs.1a beträgt
+(2) Die Pauschalvergütung nach Abs. 1 und Abs. 1a beträgt
 | 1. für die Landes-, Bezirks- und Stadtpolizeikommandantinnen und -kommandanten und deren Referatsleiter, Beamten der Außenstellen der Verkehrsabteilungen und Beamte der Grenzdienststellen, die eine die Bundesgrenze überschreitende Grenzkontrolle in Zügen durchführen …………………………………………...… | 91,6 Euro, |
 | 2. für alle übrigen Beamten ………………………………………………………..…. | 45,8 Euro. |
-(3) Die Pauschalvergütung nach Abs.1 und Abs.1a entfällt für Zeiten, für die ein Exekutivbeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag der verhältnismäßige Teil der Pauschalvergütung. Im Übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 und §15a Abs.2 des Gehaltsgesetzes1956 anzuwenden.
+(3) Die Pauschalvergütung nach Abs. 1 und Abs. 1a entfällt für Zeiten, für die ein Exekutivbeamter Gebühren nach den §§ 22 und 34 erhält. Werden die Gebühren nach den §§ 22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag der verhältnismäßige Teil der Pauschalvergütung. Im Übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung § 15 Abs. 5 und § 15a Abs. 2 des Gehaltsgesetzes 1956 anzuwenden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40067162","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
@@ -748,9 +554,9 @@ die innerhalb ihres Dienstortes überwiegend im mit dem Exekutivdienst im Zusamm
 § 40. Für Beamte des Wachkörpers Bundespolizei, die an Veranstaltungen zum Zwecke der eigenen Aus- und Fortbildung teilnehmen oder zur regelmäßig wiederkehrenden Erfüllung gesetzlicher Aufgaben herangezogen werden, kann, soweit nicht § 39 Anwendung findet, der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler aus Zweckmäßigkeitsgründen an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Pauschalvergütung festlegen. Diese Pauschalvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, dass sie in keinem Fall über das Ausmaß der nach diesem Bundesgesetz zustehenden Gebühren hinausgeht. Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Pauschalvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40067165","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 41","id":"NOR40125145","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§41. Beamte des Wachkörpers Bundespolizei, die bei einer Einlieferung oder Vorführung die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach der Einlieferung oder Vorführung hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
+§ 41. Abweichend von §§ 7 und 8 haben Beamtinnen und Beamte des Wachkörpers Bundespolizei, die bei einer Einlieferung oder Vorführung die Eisenbahn oder ein Schiff zu benützen haben, dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach der Einlieferung oder Vorführung hat nach §§ 7 und 8 zu erfolgen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40115764","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -794,9 +600,9 @@ keinen Anspruch auf Reisezulage.
 (3) Wenn in anderen Fällen ausnahmsweise die Benützung eines Massenbeförderungsmittels bewilligt und dieses auch tatsächlich benützt wird, gebührt die Reisekostenvergütung nach der niedrigsten Klasse des Massenbeförderungsmittels. Auf die §§ 7 und 8 ist dabei Bedacht zu nehmen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12103449","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 48","id":"NOR40125146","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§48. Strafvollzugsbedienstete an Justizanstalten, die bei einer Eskorte die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach Durchführung der Eskorte hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
+§ 48. Abweichend von §§ 7 und 8 haben Strafvollzugsbedienstete an Justizanstalten, die bei einer Eskorte die Eisenbahn oder ein Schiff zu benützen haben, dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach Durchführung der Eskorte hat nach §§ 7 und 8 zu erfolgen.
 
 ## § 48a
 <!-- {"label":"§ 48a","id":"NOR12117525","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -826,17 +632,14 @@ gewährt werden.
 § 49. Bei Lehrern, die mehreren Schulen zugewiesen sind, gilt als Dienststelle die Stammschule.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40089050","since":"2007-10-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 49a","id":"NOR40125147","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§49a. (1) Für die Aufwendungen, die mit der Teilnahme an
-- 1. Schulveranstaltungen im Sinne der Schulveranstaltungenverordnung, BGBl. Nr.498/1995, und
+§ 49a. (1) Für die Aufwendungen, die mit der Teilnahme an
+- 1. Schulveranstaltungen im Sinne der Schulveranstaltungenverordnung, BGBl. Nr. 498/1995, und
 - 2. gleichwertigen Veranstaltungen, die an den Pädagogischen Hochschulen durchgeführt werden,
 verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetzes Anspruch auf Reisegebühren, die unter Bedachtnahme auf die Art dieser Veranstaltungen und die mit der Teilnahme an ihnen verbundenen Gegebenheiten vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler durch Verordnung festzusetzen sind.
-(2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung bzw. Veranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I
-- 1. der Gebührenstufe 2a (für Lehrer an Pflichtschulen) und
-- 2. der Gebührenstufe 2b (für Lehrer an mittleren und höheren Schulen und Pädagogischen Hochschulen)
-auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung bzw. Veranstaltung teilnehmende Schüler je Nacht zu tragen haben.
-(3) Abweichend von §25 Abs.2 erster Satz bedürfen Auslandsdienstreisen anläßlich der Leitung oder Begleitung einer Schulveranstaltung gemäß der Schulveranstaltungenverordnung nicht der Zustimmung des zuständigen Bundesministers.
+(2) In der Verordnung sind die Ermittlungsgrundlagen der Reisekostenvergütung unter Berücksichtigung der tatsächlichen Aufwendungen zu regeln. Die Festsetzung der Reisezulage hat in der Verordnung je nach Art der Schulveranstaltung bzw. Veranstaltung in einheitlichen Sätzen zu erfolgen, wobei vom Betrag der Tagesgebühr des Tarifes I auszugehen ist. Ein tatsächlicher Mehraufwand für die Nächtigung ist darüber hinaus unter Zugrundelegung der Nächtigungskosten festzusetzen, die an der Schulveranstaltung bzw. Veranstaltung teilnehmende Schüler je Nacht zu tragen haben.
+(3) Abweichend von § 25 Abs. 2 erster Satz bedürfen Auslandsdienstreisen anläßlich der Leitung oder Begleitung einer Schulveranstaltung gemäß der Schulveranstaltungenverordnung nicht der Zustimmung des zuständigen Bundesministers.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093303","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -963,78 +766,15 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienst- oder Wohnortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist § 17 Abs. 3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40093863","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 74","id":"NOR40125148","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
-§74. Dieses Bundesgesetz ist - mit Ausnahme des §27 Abs.2 - auch auf die Vertragsbediensteten nach §1 des Vertragsbedienstetengesetzes1948 anzuwenden. Die Vertragsbediensteten werden jedoch in folgende Gebührenstufen eingereiht:
-- 1. in die Gebührenstufe 1:
-  - a) Vertragsbedienstete des Entlohnungsschemas v
-    - aa) der Entlohnungsgruppe v5,
-    - bb) der Bewertungsgruppe v4/1,
-    - cc) der Bewertungsgruppen v4/2 und v4/3 bis Entlohnungsstufe 17,
-    - dd) der Entlohnungsgruppe v3 bis Entlohnungsstufe 12,
-    - ee) der Entlohnungsgruppe v2 bis Entlohnungsstufe 7,
-  - b) Vertragsbedienstete des Entlohnungsschemas h
-    - aa) der Entlohnungsgruppen h5, h4 und h3,
-    - bb) der Entlohnungsgruppe h2 bis Entlohnungsstufe 17,
-    - cc) der Entlohnungsgruppe h1 bis Entlohnungsstufe 12,
-  - c) Vertragsbedienstete des Entlohnungsschemas I
-    - aa) der Entlohnungsgruppen e, d und c,
-    - bb) der Entlohnungsgruppe b bis Entlohnungsstufe 9,
-  - d) Vertragsbedienstete des Entlohnungsschemas II,
-  - e) Vertragslehrer des Entlohnungsschemas I L
-    - aa) der Entlohnungsgruppe l 3 bis Entlohnungsstufe 11,
-    - bb) der Entlohnungsgruppe l 2b 1 bis Entlohnungsstufe 7,
-    - cc) der Entlohnungsgruppe l 2a 1 bis Entlohnungsstufe 5,
-    - dd) der Entlohnungsgruppe l 2a 2 bis Entlohnungsstufe 4,
-  - f) Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppen l 3 und l 2,
-  - g) Vertragsbedienstete des Entlohnungsschemas K
-    - aa) der Entlohnungsgruppe k 6,
-    - bb) der Entlohnungsgruppen k 5, k 4 und k 3 bis Entlohnungsstufe 12,
-    - cc) der Entlohnungsgruppen k 2 und k 1 bis Entlohnungsstufe 7,
-- 2. in die Gebührenstufe 2a:
-  - a) Vertragsbedienstete des Entlohnungsschemas v
-    - aa) der Bewertungsgruppen v4/2 und v4/3 ab der Entlohnungsstufe 18,
-    - bb) der Entlohnungsgruppe v3 ab der Entlohnungsstufe 13,
-    - cc) der Bewertungsgruppe v2/1 und v2/2 in den Entlohnungsstufen 8 bis 17,
-    - dd) der Bewertungsgruppen v2/3 bis v2/6 in den Entlohnungsstufen 8 bis 15,
-    - ee) der Bewertungsgruppen v1/1 bis v1/4 bis Entlohnungsstufe 10,
-  - b) Vertragsbedienstete des Entlohnungsschemas h
-    - aa) der Entlohnungsgruppe h2 ab der Entlohnungsstufe 18,
-    - bb) der Entlohnungsgruppe h1 ab der Entlohnungsstufe 13,
-  - c) Vertragsbedienstete des Entlohnungsschemas I
-    - aa) der Entlohnungsgruppe b ab der Entlohnungsstufe 10,
-    - bb) der Entlohnungsgruppe a,
-  - d) Vertragslehrer des Entlohnungsschemas I L
-    - aa) der Entlohnungsgruppe l 3 ab der Entlohnungsstufe 12,
-    - bb) der Entlohnungsgruppe l 2b 1 ab der Entlohnungsstufe 8,
-    - cc) der Entlohnungsgruppe l 2a 1 ab der Entlohnungsstufe 6,
-    - dd) der Entlohnungsgruppe l 2a 2 ab der Entlohnungsstufe 5,
-    - ee) der Entlohnungsgruppen l 1 und l ph,
-  - e) Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppen l 1 und l ph,
-    - f) aa) Vertragsassistenten und Assistenten,
-    - bb) Staff Scientists bis zur Entlohnungsstufe 6 (zweites Jahr),
-  - g) Vertragsbedienstete des Entlohnungsschemas K
-    - aa) der Entlohnungsgruppen k 5, k 4 und k 3 ab der Entlohnungsstufe 13,
-    - bb) der Entlohnungsgruppen k 2 und k 1 ab der Entlohnungsstufe 8,
-- 3. in die Gebührenstufe 2b:
-  - a) Vertragsbedienstete des Entlohnungsschemas v
-    - aa) der Bewertungsgruppe v2/1 und v2/2 ab der Entlohnungsstufe 18,
-    - bb) der Bewertungsgruppen v2/3 bis v2/6 in den Entlohnungsstufen 16 bis 20,
-    - cc) der Bewertungsgruppe v1/1 in den Entlohnungsstufen 11 bis 16 und der Bewertungsgruppen v1/2 bis v1/4 in den Entlohnungsstufen 11 und 12,
-    - b) aa) Vertragsdozenten bis Entlohnungsstufe 9,
-    - bb) Staff Scientists ab der Entlohnungsstufe 6 (drittes Jahr),
-- 4. in die Gebührenstufe 3:
-  - a) Vertragsbedienstete des Entlohnungsschemas v
-    - aa) der Bewertungsgruppen v2/2 bis v2/6 in der Entlohnungsstufe 21,
-    - bb) der Bewertungsgruppe v1/1 ab der Entlohnungsstufe 17,
-    - cc) der Bewertungsgruppen v1/2 bis v1/4 ab der Entlohnungsstufe 13 und der Bewertungsgruppen v1/5 bis v1/7,
-  - b) Vertragsdozenten ab der Entlohnungsstufe 10,
-  - c) Vertragsprofessoren, Professoren, Rektoren und Vizerektoren.
+§ 74. (1) Dieses Bundesgesetz ist – mit Ausnahme des § 27 Abs. 2 – auch auf die Vertragsbediensteten nach § 1 des Vertragsbedienstetengesetzes 1948 anzuwenden.
+(2) § 25c Abs. 1 ist mit der Maßgabe anzuwenden, dass an die Stelle des § 3 Abs. 1 in der bis zum 31. Dezember 2010 geltenden Fassung § 74 in der bis zum 31. Dezember 2010 geltenden Fassung tritt.
 
 ## § 74a
-<!-- {"label":"§ 74a","id":"NOR40115765","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 74a","id":"NOR40125149","since":"2011-01-01"} -->
 
 **IIIa. HAUPTSTÜCK**
 **Eingetragene Partnerschaft**
@@ -1050,10 +790,10 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 (3) Die Abs. 1 und 2 sind auf Bedienstete der Bundesbauverwaltung sinngemäß anzuwenden.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR12108018","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 75a","id":"NOR40125150","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§75a. (1) Die Verordnung der Bundesregierung über die Festsetzung von Reisezulagen für Dienstverrichtungen im Ausland, BGBl. Nr.483/1993, gilt mit den im Abs.2 vorgenommenen Änderungen so lange als Bundesgesetz weiter, bis eine gemäß §25c Abs.1 ergangene Verordnung der Bundesregierung in Kraft tritt.
-(2) Im §1 der gemäß Abs.1 auf Gesetzesstufe gehobenen Verordnung entfällt die für die Gebührenstufe 1 vorgesehene Spalte mit allen Ansätzen. Die Gebührenstufe 2 erhält die Bezeichnung „1“, die Gebührenstufe 3 die Bezeichnung „2a“, die Gebührenstufe 4 die Bezeichnung „2b“ und die Gebührenstufe 5 die Bezeichnung „3“.
+§ 75a. (1) Der Beamtin oder dem Beamten bzw. der oder dem Vertragsbediensteten stehen Reisekostenvergütungen und Reisezulagen in der bis zum 31. Dezember 2010 geltenden Fassung dieses Bundesgesetzes zu, wenn die Dienstreise vor dem 1. Jänner 2011 angetreten wurde.
+(2) Die §§ 3, 13, 22 und 74, jeweils in der Fassung vor Inkrafttreten des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind auf Dienstzuteilungen weiterhin anzuwenden, bei denen die Ankunft im Zuteilungsort vor dem 1. Jänner 2011 lag.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12103450","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
@@ -1061,7 +801,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40125151","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 77","id":"NOR40125153","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 §77. (1) §21 Abs.1 und §25c Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.256/1993 treten mit 1.Juli 1993 in Kraft.
