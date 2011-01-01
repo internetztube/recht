@@ -196,8 +196,8 @@ language_status: "official"
 <!-- {"label":"§ 21","id":"NOR40123087","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Kundmachung und Veröffentlichung der Satzung**
-§21. (1) Die Erklärung eines Kollektivvertrages zur Satzung ist im Bundesgesetzblatt II kundzumachen. Die Satzung ist einem Kataster einzuverleiben.
-(2) Das Bundeseinigungsamt hat dem Bundesministerium für soziale Verwaltung und jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) mit Angabe des Datums der Kundmachung im „Amtsblatt zur Wiener Zeitung“ und der Katasterzahl zu übermitteln sowie das Erlöschen einer Satzung bekanntzugeben.
+§ 21. (1) Die Erklärung eines Kollektivvertrages zur Satzung ist im Bundesgesetzblatt II kundzumachen. Die Satzung ist einem Kataster einzuverleiben.
+(2) Das Bundeseinigungsamt hat dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) mit Angabe der Nummer und des Datums der Kundmachung im Bundesgesetzblatt II und der Katasterzahl zu übermitteln sowie das Erlöschen einer Satzung bekannt zu geben.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12096990","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
@@ -477,9 +477,9 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 <!-- {"label":"§ 49","id":"NOR40123088","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Stimmberechtigung und Beschlußfassung**
-§49. (1) In der Betriebs(Gruppen-, Betriebshaupt)versammlung ist jeder betriebs(gruppen)zugehörige Arbeitnehmer ohne Unterschied der Staatsbürgerschaft stimmberechtigt, der das 18. Lebensjahr vollendet hat und am Tage der Betriebsversammlung im Betrieb beschäftigt ist. Heimarbeiter sind nur dann stimmberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
-(2) Zur Beschlußfassung ist die Anwesenheit von mindestens der Hälfte der stimmberechtigten Arbeitnehmer erforderlich. Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt. Beschlüsse über die Enthebung des Betriebsrates (§42 Abs.1 Z4) oder eines Betriebsratsmitgliedes (§42 Abs.2) bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Beschlüsse über die Bildung eines gemeinsamen Betriebsrates im Sinne des §40 Abs.3 bedürfen der Mehrheit von zwei Drittel der für die Wahl des jeweiligen Gruppenbetriebsrates aktiv Wahlberechtigten. Abstimmungen über die Bildung eines gemeinsamen Betriebsrates im Sinne des §40 Abs.3 und über Enthebungen haben geheim zu erfolgen.
-(3) Ist bei Beginn der Betriebsversammlung weniger als die Hälfte der stimmberechtigten Arbeitnehmer anwesend, so ist eine halbe Stunde zuzuwarten; nach Ablauf dieser Zeit ist die Betriebsversammlung ohne Rücksicht auf die Zahl der anwesenden stimmberechtigten Arbeitnehmer beschlußfähig. Diese Bestimmung gilt nicht in den Fällen der §§40 Abs.3 und 42 Abs.1 Z3 bis 5 und 8. Wurde eine Betriebsversammlung gemäß §45 Abs.2 Z2 von einer freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer einberufen, so kann die Wahl des Wahlvorstandes nur vorgenommen werden, wenn mindestens ein Drittel der stimmberechtigten Arbeitnehmer anwesend ist.
+§ 49. (1) In der Betriebs(Gruppen-, Betriebshaupt)versammlung ist jeder betriebs(gruppen)zugehörige Arbeitnehmer ohne Unterschied der Staatsbürgerschaft stimmberechtigt, der das 18. Lebensjahr vollendet hat und am Tage der Betriebsversammlung im Betrieb beschäftigt ist.
+(2) Zur Beschlußfassung ist die Anwesenheit von mindestens der Hälfte der stimmberechtigten Arbeitnehmer erforderlich. Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt. Beschlüsse über die Enthebung des Betriebsrates (§ 42 Abs. 1 Z 4) oder eines Betriebsratsmitgliedes (§ 42 Abs. 2) bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Beschlüsse über die Bildung eines gemeinsamen Betriebsrates im Sinne des § 40 Abs. 3 bedürfen der Mehrheit von zwei Drittel der für die Wahl des jeweiligen Gruppenbetriebsrates aktiv Wahlberechtigten. Abstimmungen über die Bildung eines gemeinsamen Betriebsrates im Sinne des § 40 Abs. 3 und über Enthebungen haben geheim zu erfolgen.
+(3) Ist bei Beginn der Betriebsversammlung weniger als die Hälfte der stimmberechtigten Arbeitnehmer anwesend, so ist eine halbe Stunde zuzuwarten; nach Ablauf dieser Zeit ist die Betriebsversammlung ohne Rücksicht auf die Zahl der anwesenden stimmberechtigten Arbeitnehmer beschlußfähig. Diese Bestimmung gilt nicht in den Fällen der §§ 40 Abs. 3 und 42 Abs. 1 Z 3, 4 und 8. Wurde eine Betriebsversammlung gemäß § 45 Abs. 2 Z 2 von einer freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer einberufen, so kann die Wahl des Wahlvorstandes nur vorgenommen werden, wenn mindestens ein Drittel der stimmberechtigten Arbeitnehmer anwesend ist. Die Enthebung des Wahlvorstandes gemäß § 42 Abs. 1 Z 5 kann nur vorgenommen werden, wenn mindestens ein Drittel der stimmberechtigten Arbeitnehmer anwesend ist.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40123089","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
@@ -488,7 +488,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 **Betriebsrat**
 **Zahl der Betriebsratsmitglieder**
 § 50. (1) Der Betriebsrat besteht in Betrieben (Arbeitnehmergruppen) mit fünf bis neun Arbeitnehmern aus einer Person, mit zehn bis neunzehn Arbeitnehmern aus zwei Mitgliedern, mit zwanzig bis fünfzig Arbeitnehmern aus drei Mitgliedern, mit einundfünfzig bis hundert Arbeitnehmern aus vier Mitgliedern. In Betrieben (Arbeitnehmergruppen) mit mehr als hundert Arbeitnehmern erhöht sich für je weitere hundert Arbeitnehmer, in Betrieben mit mehr als tausend Arbeitnehmern für je weitere vierhundert Arbeitnehmer die Zahl der Mitglieder des Betriebsrates um ein Mitglied. Bruchteile von hundert bzw. vierhundert werden für voll gerechnet.
-(2) Die Zahl der Mitglieder eines Betriebsrates bestimmt sich nach der Zahl der am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes im Betrieb beschäftigten Arbeitnehmer; bei Berechnung dieser Zahl sind Heimarbeiter nur dann mitzuzählen, wenn sie im Sinne des § 27 Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, regelmäßig beschäftigt werden. Eine spätere Änderung der Zahl der Arbeitnehmer ist auf die Zahl der Mitglieder des Betriebsrates ohne Einfluß.
+(2) Die Zahl der Mitglieder eines Betriebsrates bestimmt sich nach der Zahl der am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes im Betrieb beschäftigten Arbeitnehmer. Eine spätere Änderung der Zahl der Arbeitnehmer ist auf die Zahl der Mitglieder des Betriebsrates ohne Einfluß.
 (3) Im Betriebsrat sollen Arbeitnehmerinnen und Arbeitnehmer entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.
 
 ## § 51
@@ -503,17 +503,16 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 <!-- {"label":"§ 52","id":"NOR40123090","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Aktives Wahlrecht**
-§52. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes das 18. Lebensjahr vollendet haben, und an diesem Tag und am Tag der Wahl im Rahmen des Betriebes beschäftigt sind. Heimarbeiter sind nur dann wahlberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
-(2) Werden getrennte Betriebsräte gewählt, ist für die Wahlberechtigung Gruppenzugehörigkeit (§41 Abs.2 bis 4) erforderlich.
+§ 52. (1) Wahlberechtigt sind alle Arbeitnehmer ohne Unterschied der Staatsbürgerschaft, die am Tage der Betriebsversammlung zur Wahl des Wahlvorstandes das 18. Lebensjahr vollendet haben, und an diesem Tag und am Tag der Wahl im Rahmen des Betriebes beschäftigt sind.
+(2) Werden getrennte Betriebsräte gewählt, ist für die Wahlberechtigung Gruppenzugehörigkeit (§ 41 Abs. 2 bis 4) erforderlich.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40123091","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Passives Wahlrecht**
 § 53. (1) Wählbar sind alle Arbeitnehmer, die
-- 1. am Tag der Ausschreibung der Wahl das 19. Lebensjahr vollendet haben und
-- 2. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind und
-- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§ 22 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992, in der jeweils geltenden Fassung).
+- 1. am Tag der Ausschreibung der Wahl das 18. Lebensjahr vollendet haben und
+- 2. seit mindestens sechs Monaten im Rahmen des Betriebes oder des Unternehmens, dem der Betrieb angehört, beschäftigt sind.
 (2) Bei getrennten Wahlen sind auch Angehörige der anderen Arbeitnehmergruppe wählbar.
 (3) Nicht wählbar sind:
 - 1. Der Ehegatte oder eingetragene Partner des Betriebsinhabers und Personen, die mit dem Betriebsinhaber bis zum zweiten Grad verwandt oder verschwägert sind oder zu ihm im Verhältnis von Wahl- oder Pflegekind, Wahl- oder Pflegeeltern sowie Mündel oder Vormund stehen;
@@ -537,12 +536,12 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 <!-- {"label":"§ 55","id":"NOR40123092","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Vorbereitung zur Wahl**
-§55. (1) Der Wahlvorstand hat nach seiner Bestellung die Wahl unverzüglich vorzubereiten und innerhalb von vier Wochen durchzuführen. Für die Mitglieder des Wahlvorstandes gelten die §§115 und 116 sinngemäß.
+§ 55. (1) Der Wahlvorstand hat nach seiner Bestellung die Wahl unverzüglich vorzubereiten und innerhalb von vier Wochen durchzuführen. Für die Mitglieder des Wahlvorstandes gelten die §§ 115 und 116 sinngemäß.
 (2) Der Wahlvorstand hat die Wählerliste zu verfassen und sie zur Einsicht der Wahlberechtigten im Betrieb aufzulegen. Er hat ferner die Wahl in Form einer Wahlkundmachung auszuschreiben, über die gegen die Wählerliste vorgebrachten Einwendungen und darüber zu entscheiden, welche Wahlberechtigten zur brieflichen Stimmabgabe berechtigt sind. Er hat die Wahlvorschläge entgegenzunehmen und über ihre Zulassung zu entscheiden.
 (3) Der Betriebsinhaber hat dem Wahlvorstand die zur Durchführung der Wahl erforderlichen Verzeichnisse der Arbeitnehmer rechtzeitig zur Verfügung zu stellen.
 (4) Die Wahlvorschläge sind schriftlich beim Wahlvorstand einzubringen. Sie sind in Betrieben (Arbeitnehmergruppen) mit weniger als 101 Arbeitnehmern nur dann gültig eingebracht, wenn sie von mindestens doppelt so vielen wahlberechtigten Arbeitnehmern durch Unterschrift unterstützt werden, wie Betriebsratsmitglieder zu wählen sind. In Betrieben (Arbeitnehmergruppen) ab 101 Arbeitnehmern ist für je weitere 100 Arbeitnehmer, in Betrieben (Arbeitnehmergruppen) ab 1001 Arbeitnehmern für je weitere 400 Arbeitnehmer je eine weitere Unterschrift erforderlich. Unterschriften von Wahlwerbern werden auf die erforderliche Zahl von Unterstützungsunterschriften nur bis zur Hälfte dieser Zahl angerechnet. Ist diese Hälftezahl keine ganze Zahl, so ist die nächstniedrigere ganze Zahl heranzuziehen. Unterschriften unter Wahlvorschlägen können nach Überreichung nicht mehr zurückgezogen werden. Der Wahlvorstand hat die zugelassenen Wahlvorschläge zur Einsicht im Betrieb aufzulegen.
 (4a) Bei Erstellung der Wahlvorschläge soll auf eine angemessene Vertretung der Arbeitnehmerinnen und der Arbeitnehmer Bedacht genommen werden.
-(5) Kommt der Wahlvorstand den im Abs.1 genannten Verpflichtungen nicht oder nur unzureichend nach, so kann er von der Betriebs(Gruppen)versammlung enthoben werden. In diesem Fall ist von dieser Versammlung gleichzeitig ein neuer Wahlvorstand zu bestellen.
+(5) Kommt der Wahlvorstand den im Abs. 1 genannten Verpflichtungen binnen acht Wochen nicht oder nur unzureichend nach, so ist er von der Betriebs(Gruppen)versammlung zu entheben. In diesem Fall kann jeder Arbeitnehmer des Betriebes, die zuständige freiwillige Berufsvereinigung oder gesetzliche Interessenvertretung der Arbeitnehmer die Betriebs(Gruppen)versammlung einberufen. Diese hat zugleich einen neuen Wahlvorstand zu bestellen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12115399","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
@@ -673,18 +672,19 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 <!-- {"label":"§ 67","id":"NOR40123093","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Sitzungen des Betriebsrates**
-§67. (1) Die Sitzungen des Betriebsrates sind vom Vorsitzenden, bei dessen Verhinderung vom Stellvertreter mindestens einmal im Monat einzuberufen und zu leiten. Die Mitglieder des Betriebsrates sind rechtzeitig unter Bekanntgabe der Tagesordnung zu laden.
+§ 67. (1) Die Sitzungen des Betriebsrates sind vom Vorsitzenden, bei dessen Verhinderung vom Stellvertreter mindestens einmal im Monat einzuberufen und zu leiten. Die Mitglieder des Betriebsrates sind rechtzeitig unter Bekanntgabe der Tagesordnung zu laden. Besteht im Betrieb ein Jugendvertrauensrat oder ist eine Behindertenvertrauensperson gewählt, so sind diese gleichzeitig einzuladen.
 (2) Der Vorsitzende hat den Betriebsrat binnen zwei Wochen einzuberufen, wenn es ein Drittel der Betriebsratsmitglieder, mindestens jedoch zwei Mitglieder verlangen.
-(3) Kommt der Vorsitzende seinen Verpflichtungen gemäß Abs.1 oder 2 nicht nach, so hat das Gericht auf Antrag der gemäß Abs.2 Berechtigten die Sitzung anzuordnen. Hiebei ist §92 Abs.2 des Arbeits- und Sozialgerichtsgesetzes - ASGG, BGBl. Nr.104/1985, sinngemäß anzuwenden. Gegen den Beschluß des Gerichts erster Instanz ist ein Rechtsmittel unzulässig.
+(3) Kommt der Vorsitzende seinen Verpflichtungen gemäß Abs. 1 oder 2 nicht nach, so hat das Gericht auf Antrag der gemäß Abs. 2 Berechtigten die Sitzung anzuordnen. Hiebei ist § 92 Abs. 2 des Arbeits- und Sozialgerichtsgesetzes – ASGG, BGBl. Nr. 104/1985, sinngemäß anzuwenden. Gegen den Beschluß des Gerichts erster Instanz ist ein Rechtsmittel unzulässig.
 (4) Die Sitzungen des Betriebsrates sind nicht öffentlich. Der Betriebsrat kann bei Erledigung bestimmter Aufgaben auch Personen, die nicht dem Betriebsrat angehören, beratend zuziehen.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40123094","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Beschlußfassung**
-§68. (1) Der Betriebsrat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
-(2) Die Beschlüsse werden, soweit in diesem Bundesgesetz oder in der Geschäftsordnung (§70) keine strengeren Erfordernisse festgesetzt sind, mit Mehrheit der abgegebenen Stimmen gefaßt. Bei Stimmengleichheit ist die Meinung angenommen, für die der Vorsitzende gestimmt hat. Beschlüsse über die Zustimmung des Betriebsrates zur Kündigung oder Entlassung eines Arbeitnehmers bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Besteht ein Betriebsrat nur aus zwei Mitgliedern, kommt ein Beschluß nur bei Übereinstimmung beider Mitglieder zustande.
+§ 68. (1) Der Betriebsrat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
+(2) Die Beschlüsse werden, soweit in diesem Bundesgesetz oder in der Geschäftsordnung (§ 70) keine strengeren Erfordernisse festgesetzt sind, mit Mehrheit der abgegebenen Stimmen gefaßt. Bei Stimmengleichheit ist die Meinung angenommen, für die der Vorsitzende gestimmt hat. Beschlüsse über die Zustimmung des Betriebsrates zur Kündigung oder Entlassung eines Arbeitnehmers bedürfen der Mehrheit von zwei Drittel der abgegebenen Stimmen. Besteht ein Betriebsrat nur aus zwei Mitgliedern, kommt ein Beschluß nur bei Übereinstimmung beider Mitglieder zustande.
 (3) Der Beschluß über den Rücktritt des Betriebsrates bedarf der Mehrheit der Stimmen aller Betriebsratsmitglieder.
+(4) Beschlüsse durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied des Betriebsrates diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung. Der Vorsitzende hat für die Dokumentierung der Beschlussfassung zu sorgen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12097040","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -1030,12 +1030,12 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 <!-- {"label":"§ 96","id":"NOR40123095","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Zustimmungspflichtige Maßnahmen**
-§96. (1) Folgende Maßnahmen des Betriebsinhabers bedürfen zu ihrer Rechtswirksamkeit der Zustimmung des Betriebsrates:
+§ 96. (1) Folgende Maßnahmen des Betriebsinhabers bedürfen zu ihrer Rechtswirksamkeit der Zustimmung des Betriebsrates:
 - 1. Die Einführung einer betrieblichen Disziplinarordnung;
 - 2. die Einführung von Personalfragebögen, sofern in diesen nicht bloß die allgemeinen Angaben zur Person und Angaben über die fachlichen Voraussetzungen für die beabsichtigte Verwendung des Arbeitnehmers enthalten sind;
 - 3. die Einführung von Kontrollmaßnahmen und technischen Systemen zur Kontrolle der Arbeitnehmer, sofern diese Maßnahmen (Systeme) die Menschenwürde berühren;
-- 4. insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht besteht, die Einführung und die Regelung von Akkord-, Stück- und Gedinglöhnen, akkordähnlichen und sonstigen leistungsbezogenen Prämien und Entgelten - mit Ausnahme der Heimarbeitsentgelte -, die auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruhen, sowie der maßgeblichen Grundsätze (Systeme und Methoden) für die Ermittlung und Berechnung dieser Löhne bzw. Entgelte.
-(2) Betriebsvereinbarungen in den Angelegenheiten des Abs.1 können, soweit sie keine Vorschriften über ihre Geltungsdauer enthalten, von jedem der Vertragspartner jederzeit ohne Einhaltung einer Frist schriftlich gekündigt werden. §32 Abs.3 zweiter Satz ist nicht anzuwenden.
+- 4. insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht besteht, die Einführung und die Regelung von Akkord-, Stück- und Gedinglöhnen sowie akkordähnlichen Prämien und Entgelten – mit Ausnahme der Heimarbeitsentgelte –, die auf statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruhen, sowie der maßgeblichen Grundsätze (Systeme und Methoden) für die Ermittlung und Berechnung dieser Löhne bzw. Entgelte.
+(2) Betriebsvereinbarungen in den Angelegenheiten des Abs. 1 können, soweit sie keine Vorschriften über ihre Geltungsdauer enthalten, von jedem der Vertragspartner jederzeit ohne Einhaltung einer Frist schriftlich gekündigt werden. § 32 Abs. 3 zweiter Satz ist nicht anzuwenden.
 
 ## § 96a
 <!-- {"label":"§ 96a","id":"NOR12097069","since":"1987-01-01","amended_by":"BGBl. Nr. 394/1986"} -->
@@ -1051,16 +1051,16 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 <!-- {"label":"§ 97","id":"NOR40123096","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Betriebsvereinbarungen**
-§97. (1) Betriebsvereinbarungen im Sinne des §29 können in folgenden Angelegenheiten abgeschlossen werden:
+§ 97. (1) Betriebsvereinbarungen im Sinne des § 29 können in folgenden Angelegenheiten abgeschlossen werden:
 - 1. Allgemeine Ordnungsvorschriften, die das Verhalten der Arbeitnehmer im Betrieb regeln;
 - 1a. Grundsätze der betrieblichen Beschäftigung von Arbeitnehmern, die im Rahmen einer Arbeitskräfteüberlassung tätig sind;
-- 1b. Auswahl der Mitarbeitervorsorgekasse (MV-Kasse) nach dem Betrieblichen Mitarbeitervorsorgegesetz - BMVG, BGBl.I Nr.100/2002;
+- 1b. Auswahl der Mitarbeitervorsorgekasse (MV-Kasse) nach dem Betrieblichen Mitarbeitervorsorgegesetz – BMVG, BGBl. I Nr. 100/2002;
 - 2. generelle Festsetzung des Beginns und Endes der täglichen Arbeitszeit, der Dauer und Lage der Arbeitspausen und der Verteilung der Arbeitszeit auf die einzelnen Wochentage;
 - 3. Art und Weise der Abrechnung und insbesondere Zeit und Ort der Auszahlung der Bezüge;
-- 4. Maßnahmen zur Verhinderung, Beseitigung oder Milderung der Folgen einer Betriebsänderung im Sinne des §109 Abs.1 Z1 bis 6, sofern diese wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich bringt;
+- 4. Maßnahmen zur Verhinderung, Beseitigung oder Milderung der Folgen einer Betriebsänderung im Sinne des § 109 Abs. 1 Z 1 bis 6, sofern diese wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich bringt;
 - 5. Art und Umfang der Teilnahme des Betriebsrates an der Verwaltung von betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen;
 - 6. Maßnahmen zur zweckentsprechenden Benützung von Betriebseinrichtungen und Betriebsmitteln;
-- 6a. Maßnahmen zur Verhinderung, Beseitigung, Milderung oder zum Ausgleich von Belastungen der Arbeitnehmer durch Arbeiten im Sinne des Art.VII des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr.354/1981, einschließlich der Verhütung von Unfällen und Berufskrankheiten.
+- 6a. Maßnahmen zur Verhinderung, Beseitigung, Milderung oder zum Ausgleich von Belastungen der Arbeitnehmer durch Arbeiten im Sinne des Art. VII des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, einschließlich der Verhütung von Unfällen und Berufskrankheiten.
 - 7. Richtlinien für die Vergabe von Werkwohnungen;
 - 8. Maßnahmen und Einrichtungen zur Verhütung von Unfällen und Berufskrankheiten sowie Maßnahmen zum Schutz der Gesundheit der Arbeitnehmer;
 - 9. Maßnahmen zur menschengerechten Arbeitsgestaltung;
@@ -1070,23 +1070,23 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 - 13. Anordnung der vorübergehenden Verkürzung oder Verlängerung der Arbeitszeit;
 - 14. betriebliches Vorschlagswesen;
 - 15. Gewährung von Zuwendungen aus besonderen betrieblichen Anlässen;
-- 16. Systeme der Gewinnbeteiligung;
+- 16. Systeme der Gewinnbeteiligung sowie die Einführung von leistungs- und erfolgsbezogenen Prämien und Entgelten nicht nur für einzelne Arbeitnehmer, soweit diese Prämien und Entgelte nicht unter § 96 Abs. 1 Z 4 fallen;
 - 17. Maßnahmen zur Sicherung der von den Arbeitnehmern eingebrachten Gegenstände;
-- 18. betriebliche Pensions- und Ruhegeldleistungen, ausgenommen jene nach Z18a;
+- 18. betriebliche Pensions- und Ruhegeldleistungen, ausgenommen jene nach Z 18a;
 - 18a. Errichtung von und Beitritt zu Pensionskassen, Verpflichtungen des Arbeitgebers und Rechte der Anwartschafts- und Leistungsberechtigten, die sich daraus ergeben, Art und Weise der Zahlung und Grundsätze über die Höhe jener Beiträge, zu deren Entrichtung sich der Arbeitnehmer verpflichtet, Mitwirkung der Anwartschafts- und Leistungsberechtigten an der Verwaltung von Pensionskassen, Auflösung von und Austritt aus Pensionskassen und die sich daraus ergebenden Rechtsfolgen;
 - 18b. Abschluss einer betrieblichen Kollektivversicherung, Verpflichtungen des Arbeitgebers und Rechte der Versicherten, die sich daraus ergeben, Art und Weise der Zahlung und Grundsätze über die Höhe jener Prämien, zu deren Entrichtung sich der Arbeitnehmer verpflichtet, Mitwirkung der Versicherten, Beendigung des Versicherungsvertrages und die sich daraus ergebenden Rechtsfolgen;
 - 19. Art und Umfang der Mitwirkung des Betriebsrates an der Planung und Durchführung von Maßnahmen der betrieblichen Berufsausbildung und betrieblicher Schulungs- und Bildungseinrichtungen sowie die Errichtung, Ausgestaltung und Auflösung von betriebs- und unternehmenseigenen Schulungs-, Bildungs- und Wohlfahrtseinrichtungen;
 - 20. betriebliches Beschwerdewesen;
 - 21. Rechtsstellung der Arbeitnehmer bei Krankheit und Unfall;
 - 22. Kündigungsfristen und Gründe zur vorzeitigen Beendigung des Arbeitsverhältnisses;
-- 23. Feststellung der maßgeblichen wirtschaftlichen Bedeutung eines fachlichen Wirtschaftsbereiches für den Betrieb im Sinne des §9 Abs.3;
-- 23a. Festlegung des Beginns und Verlängerung der Frist für die vorübergehende Beibehaltung des Zuständigkeitsbereiches (§62b);
-- 24. Maßnahmen im Sinne der §§96 Abs.1 und 96a Abs.1;
+- 23. Feststellung der maßgeblichen wirtschaftlichen Bedeutung eines fachlichen Wirtschaftsbereiches für den Betrieb im Sinne des § 9 Abs. 3;
+- 23a. Festlegung des Beginns und Verlängerung der Frist für die vorübergehende Beibehaltung des Zuständigkeitsbereiches (§ 62b);
+- 24. Maßnahmen im Sinne der §§ 96 Abs. 1 und 96a Abs. 1;
 - 25. Maßnahmen der betrieblichen Frauenförderung (Frauenförderpläne) sowie Maßnahmen zur besseren Vereinbarkeit von Betreuungspflichten und Beruf;
-- 26. Festlegung von Rahmenbedingungen für die in §47 Abs.3 BMVG vorgesehene Übertrittsmöglichkeit in das Abfertigungsrecht nach dem BMVG.
-(2) Kommt in den in Abs.1 Z1 bis 6 und 6a bezeichneten Angelegenheiten zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet - insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt - auf Antrag eines der Streitteile die Schlichtungsstelle.
-(3) In Betrieben, in denen dauernd nicht mehr als 50 Arbeitnehmer beschäftigt werden, ist die Bestimmung des Abs.1 Z7, in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt werden, auch die Bestimmung des Abs.1 Z4 nicht anzuwenden.
-(4) Die Kündigung von Betriebsvereinbarungen gemäß Abs.1 Z18a oder 18b ist nur hinsichtlich jener Arbeitsverhältnisse wirksam, die nach dem Kündigungstermin begründet werden.
+- 26. Festlegung von Rahmenbedingungen für die in § 47 Abs. 3 BMVG vorgesehene Übertrittsmöglichkeit in das Abfertigungsrecht nach dem BMVG.
+(2) Kommt in den in Abs. 1 Z 1 bis 6 und 6a bezeichneten Angelegenheiten zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet – insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt – auf Antrag eines der Streitteile die Schlichtungsstelle.
+(3) In Betrieben, in denen dauernd nicht mehr als 50 Arbeitnehmer beschäftigt werden, ist die Bestimmung des Abs. 1 Z 7, in Betrieben, in denen dauernd weniger als 20 Arbeitnehmer beschäftigt werden, auch die Bestimmung des Abs. 1 Z 4 nicht anzuwenden.
+(4) Die Kündigung von Betriebsvereinbarungen gemäß Abs. 1 Z 18a oder 18b ist nur hinsichtlich jener Arbeitsverhältnisse wirksam, die nach dem Kündigungstermin begründet werden.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12097071","since":"1974-07-01"} -->
@@ -1149,9 +1149,9 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 <!-- {"label":"§ 105","id":"NOR40123097","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Anfechtung von Kündigungen**
-§105. (1) Der Betriebsinhaber hat vor jeder Kündigung eines Arbeitnehmers den Betriebsrat zu verständigen, der innerhalb von fünf Arbeitstagen hiezu Stellung nehmen kann.
-(2) Der Betriebsinhaber hat auf Verlangen des Betriebsrates mit diesem innerhalb der Frist zur Stellungnahme über die Kündigung zu beraten. Eine vor Ablauf dieser Frist ausgesprochene Kündigung ist rechtsunwirksam, es sei denn, daß der Betriebsrat eine Stellungnahme bereits abgegeben hat.
-(3) Die Kündigung kann beim Gericht angefochten werden, wenn:
+§ 105. (1) Der Betriebsinhaber hat vor jeder Kündigung eines Arbeitnehmers den Betriebsrat zu verständigen, der innerhalb einer Woche hierzu Stellung nehmen kann.
+(2) Der Betriebsinhaber hat auf Verlangen des Betriebsrates mit diesem innerhalb der Frist zur Stellungnahme über die Kündigung zu beraten. Eine vor Ablauf dieser Frist ausgesprochene Kündigung ist rechtsunwirksam, es sei denn, dass der Betriebsrat eine Stellungnahme bereits abgegeben hat.
+(3) Die Kündigung kann beim Gericht angefochten werden, wenn
 - 1. die Kündigung
   - a) wegen des Beitrittes oder der Mitgliedschaft des Arbeitnehmers zu Gewerkschaften;
   - b) wegen seiner Tätigkeit in Gewerkschaften;
@@ -1160,22 +1160,21 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
   - e) wegen seiner Bewerbung um eine Mitgliedschaft zum Betriebsrat oder wegen einer früheren Tätigkeit im Betriebsrat;
   - f) wegen seiner Tätigkeit als Mitglied der Schlichtungsstelle;
   - g) wegen seiner Tätigkeit als Sicherheitsvertrauensperson, Sicherheitsfachkraft oder Arbeitsmediziner oder als Fach- oder Hilfspersonal von Sicherheitsfachkräften oder Arbeitsmedizinern;
-  - h) wegen der bevorstehenden Einberufung des Arbeitnehmers zum Präsenz- oder Ausbildungsdienst oder Zuweisung zum Zivildienst (§12 Arbeitsplatzsicherungsgesetz1991, BGBl. Nr.683);
+  - h) wegen der bevorstehenden Einberufung des Arbeitnehmers zum Präsenz- oder Ausbildungsdienst oder Zuweisung zum Zivildienst (§ 12 Arbeitsplatzsicherungsgesetz 1991, BGBl. Nr. 683);
   - i) wegen der offenbar nicht unberechtigten Geltendmachung vom Arbeitgeber in Frage gestellter Ansprüche aus dem Arbeitsverhältnis durch den Arbeitnehmer;
-  - j) wegen seiner Tätigkeit als Sprecher gemäß §177 Abs.1
+  - j) wegen seiner Tätigkeit als Sprecher gemäß § 177 Abs. 1
 erfolgt ist oder
-- 2. die Kündigung sozial ungerechtfertigt und der gekündigte Arbeitnehmer bereits sechs Monate im Betrieb oder Unternehmen, dem der Betrieb angehört, beschäftigt ist. Sozial ungerechtfertigt ist eine Kündigung, die wesentliche Interessen des Arbeitnehmers beeinträchtigt, es sei denn, der Betriebsinhaber erbringt den Nachweis, daß die Kündigung
+- 2. die Kündigung sozial ungerechtfertigt und der gekündigte Arbeitnehmer bereits sechs Monate im Betrieb oder Unternehmen, dem der Betrieb angehört, beschäftigt ist. Sozial ungerechtfertigt ist eine Kündigung, die wesentliche Interessen des Arbeitnehmers beeinträchtigt, es sei denn, der Betriebsinhaber erbringt den Nachweis, dass die Kündigung
   - a) durch Umstände, die in der Person des Arbeitnehmers gelegen sind und die betrieblichen Interessen nachteilig berühren oder
   - b) durch betriebliche Erfordernisse, die einer Weiterbeschäftigung des Arbeitnehmers entgegenstehen,
 begründet ist.
-Umstände gemäß lit.a, die ihre Ursache in einer langjährigen Beschäftigung als Nachtschwerarbeiter (Art.VII NSchG) haben, dürfen zur Rechtfertigung der Kündigung nicht herangezogen werden, wenn der Arbeitnehmer ohne erheblichen Schaden für den Betrieb weiterbeschäftigt werden kann.
-Hat der Betriebsrat gegen eine Kündigung gemäß lit.b ausdrücklich Widerspruch erhoben, so ist die Kündigung des Arbeitnehmers sozial ungerechtfertigt, wenn ein Vergleich sozialer Gesichtspunkte für den Gekündigten eine größere soziale Härte als für andere Arbeitnehmer des gleichen Betriebes und derselben Tätigkeitssparte, deren Arbeit der Gekündigte zu leisten fähig und willens ist, ergibt.
-Bei älteren Arbeitnehmern sind sowohl bei der Prüfung, ob eine Kündigung sozial ungerechtfertigt ist, als auch beim Vergleich sozialer Gesichtspunkte der Umstand einer vieljährigen ununterbrochenen Beschäftigungszeit im Betrieb oder Unternehmen, dem der Betrieb angehört, sowie die wegen des höheren Lebensalters zu erwartenden Schwierigkeiten bei der Wiedereingliederung in den Arbeitsprozeß besonders zu berücksichtigen.
-Dies gilt für Arbeitnehmer, die gemäß §5a des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr.315/1994, eingestellt werden, erst ab Vollendung des zweiten Beschäftigungsjahres im Betrieb oder Unternehmen, dem der Betrieb angehört.
-Umstände gemäß lit.a, die ihre Ursache in einem höheren Lebensalter eines Arbeitnehmers haben, der im Betrieb oder Unternehmen, dem der Betrieb angehört, langjährig beschäftigt ist, dürfen zur Rechtfertigung der Kündigung des älteren Arbeitnehmers nur dann herangezogen werden, wenn durch die Weiterbeschäftigung betriebliche Interessen erheblich nachteilig berührt werden.
-(4) Der Betriebsinhaber hat den Betriebsrat vom Ausspruch der Kündigung zu verständigen. Der Betriebsrat kann auf Verlangen des gekündigten Arbeitnehmers binnen einer Woche nach Verständigung vom Ausspruch der Kündigung diese beim Gericht anfechten, wenn er der Kündigungsabsicht ausdrücklich widersprochen hat. Kommt der Betriebsrat dem Verlangen des Arbeitnehmers nicht nach, so kann dieser innerhalb einer Woche nach Ablauf der für den Betriebsrat geltenden Frist die Kündigung selbst beim Gericht anfechten. Hat der Betriebsrat innerhalb der Frist des Abs.1 keine Stellungnahme abgegeben, so kann der Arbeitnehmer innerhalb einer Woche nach Zugang der Kündigung diese beim Gericht selbst anfechten; in diesem Fall ist ein Vergleich sozialer Gesichtspunkte im Sinne des Abs.3 nicht vorzunehmen. Nimmt der Betriebsrat die Anfechtungsklage ohne Zustimmung des gekündigten Arbeitnehmers zurück, so tritt die Wirkung der Klagsrücknahme erst ein, wenn der vom Gericht hievon verständigte Arbeitnehmer nicht innerhalb von 14 Tagen ab Verständigung in den Rechtsstreit eintritt. Hat der Betriebsrat der beabsichtigten Kündigung innerhalb der in Abs.1 genannten Frist ausdrücklich zugestimmt, so kann der Arbeitnehmer innerhalb einer Woche nach Zugang der Kündigung diese beim Gericht anfechten, soweit Abs.6 nicht anderes bestimmt.
-(5) Insoweit sich der Kläger im Zuge des Verfahrens auf einen Anfechtungsgrund im Sinne des Abs.3 Z1 beruft, hat er diesen glaubhaft zu machen. Die Anfechtungsklage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Arbeitgeber glaubhaft gemachtes Motiv für die Kündigung ausschlaggebend war.
-(6) Hat der Betriebsrat der beabsichtigten Kündigung innerhalb der in Abs.1 genannten Frist ausdrücklich zugestimmt, so kann die Kündigung gemäß Abs.3 Z2 nicht angefochten werden.
+(3a) Umstände gemäß Abs. 3 Z 2 lit. a, die ihre Ursache in einer langjährigen Beschäftigung als Nachtschwerarbeiter (Art. VII NSchG) haben, dürfen zur Rechtfertigung der Kündigung nicht herangezogen werden, wenn der Arbeitnehmer ohne erheblichen Schaden für den Betrieb weiter beschäftigt werden kann.
+(3b) Umstände gemäß Abs. 3 Z 2 lit. a, die ihre Ursache in einem höheren Lebensalter eines Arbeitnehmers haben, der im Betrieb oder Unternehmen, dem der Betrieb angehört, langjährig beschäftigt ist, dürfen zur Rechtfertigung der Kündigung des älteren Arbeitnehmers nur dann herangezogen werden, wenn durch die Weiterbeschäftigung betriebliche Interessen erheblich nachteilig berührt werden. Bei älteren Arbeitnehmern sind sowohl bei der Prüfung, ob eine Kündigung sozial ungerechtfertigt ist, als auch beim Vergleich sozialer Gesichtspunkte der Umstand einer vieljährigen ununterbrochenen Beschäftigungszeit im Betrieb oder Unternehmen, dem der Betrieb angehört, sowie die wegen des höheren Lebensalters zu erwartenden Schwierigkeiten bei der Wiedereingliederung in den Arbeitsprozess besonders zu berücksichtigen. Dies gilt für Arbeitnehmer, die im Zeitpunkt ihrer Einstellung das 50. Lebensjahr vollendet haben, erst ab Vollendung des zweiten Beschäftigungsjahres im Betrieb oder Unternehmen, dem der Betrieb angehört.
+(3c) Hat der Betriebsrat gegen eine Kündigung gemäß Abs. 3 Z 2 lit. b ausdrücklich Widerspruch erhoben, so ist die Kündigung des Arbeitnehmers sozial ungerechtfertigt, wenn ein Vergleich sozialer Gesichtspunkte für den Gekündigten eine größere soziale Härte als für andere Arbeitnehmer des gleichen Betriebes und derselben Tätigkeitssparte, deren Arbeit der Gekündigte zu leisten fähig und willens ist, ergibt.
+(4) Der Betriebsinhaber hat den Betriebsrat vom Ausspruch der Kündigung zu verständigen. Der Betriebsrat kann auf Verlangen des gekündigten Arbeitnehmers binnen einer Woche nach Verständigung vom Ausspruch der Kündigung diese beim Gericht anfechten, wenn er der Kündigungsabsicht ausdrücklich widersprochen hat. Kommt der Betriebsrat dem Verlangen des Arbeitnehmers nicht nach, so kann dieser innerhalb von zwei Wochen nach Ablauf der für den Betriebsrat geltenden Frist die Kündigung selbst beim Gericht anfechten. Hat der Betriebsrat innerhalb der Frist des Abs. 1 keine Stellungnahme abgegeben, so kann der Arbeitnehmer innerhalb von zwei Wochen nach Zugang der Kündigung diese beim Gericht selbst anfechten; in diesem Fall ist ein Vergleich sozialer Gesichtspunkte im Sinne des Abs. 3c nicht vorzunehmen. Nimmt der Betriebsrat die Anfechtungsklage ohne Zustimmung des gekündigten Arbeitnehmers zurück, so tritt die Wirkung der Klagsrücknahme erst ein, wenn der vom Gericht hiervon verständigte Arbeitnehmer nicht innerhalb von 14 Tagen ab Verständigung in den Rechtsstreit eintritt. Hat der Betriebsrat der beabsichtigten Kündigung innerhalb der in Abs. 1 genannten Frist ausdrücklich zugestimmt, so kann der Arbeitnehmer innerhalb von zwei Wochen nach Zugang der Kündigung diese beim Gericht anfechten, soweit Abs. 6 nicht anderes bestimmt.
+(4a) Bringt der Arbeitnehmer die Anfechtungsklage innerhalb offener Frist bei einem örtlich unzuständigen Gericht ein, so gilt die Klage damit als rechtzeitig eingebracht.
+(5) Insoweit sich der Kläger im Zuge des Verfahrens auf einen Anfechtungsgrund im Sinne des Abs. 3 Z 1 beruft, hat er diesen glaubhaft zu machen. Die Anfechtungsklage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass ein anderes vom Arbeitgeber glaubhaft gemachtes Motiv für die Kündigung ausschlaggebend war.
+(6) Hat der Betriebsrat der beabsichtigten Kündigung innerhalb der in Abs. 1 genannten Frist ausdrücklich zugestimmt, so kann die Kündigung gemäß Abs. 3 Z 2 nicht angefochten werden.
 (7) Gibt das Gericht der Anfechtungsklage statt, so ist die Kündigung rechtsunwirksam.
 
 ## § 106
@@ -1189,7 +1188,7 @@ Umstände gemäß lit.a, die ihre Ursache in einem höheren Lebensalter eines Ar
 <!-- {"label":"§ 107","id":"NOR40123098","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Anfechtung durch den Arbeitnehmer**
-§107. In Betrieben, in denen Betriebsräte zu errichten sind, solche aber nicht bestehen, kann der betroffene Arbeitnehmer binnen einer Woche nach Zugang der Kündigung oder der Entlassung diese beim Gericht anfechten.
+§ 107. In Betrieben, in denen Betriebsräte zu errichten sind, solche aber nicht bestehen, kann der betroffene Arbeitnehmer binnen zwei Wochen nach Zugang der Kündigung oder der Entlassung diese beim Gericht anfechten. § 105 Abs. 4a ist anzuwenden.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40123099","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
@@ -1197,37 +1196,38 @@ Umstände gemäß lit.a, die ihre Ursache in einem höheren Lebensalter eines Ar
 **Abschnitt 4**
 **Mitwirkung in wirtschaftlichen Angelegenheiten**
 **Wirtschaftliche Informations-, Interventions- und Beratungsrechte**
-§108. (1) Der Betriebsinhaber hat den Betriebsrat über die wirtschaftliche Lage einschließlich der finanziellen Lage des Betriebes sowie über deren voraussichtlicher Entwicklung, über die Art und den Umfang der Erzeugung, den Auftragsstand, den mengen- und wertmäßigen Absatz, die Investitionsvorhaben sowie über sonstige geplante Maßnahmen zur Hebung der Wirtschaftlichkeit des Betriebes zu informieren; auf Verlangen des Betriebsrates ist mit ihm über diese Information zu beraten. Der Betriebsrat ist berufen, insbesondere im Zusammenhang mit der Erstellung von Wirtschaftsplänen (Erzeugung-, Investitions-, Absatz-, Personal- und anderen Plänen) dem Betriebsinhaber Anregungen und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen wirtschaftlichen Nutzen und im Interesse des Betriebes und der Arbeitnehmer die Wirtschaftlichkeit und Leistungsfähigkeit des Betriebes zu fördern. Dem Betriebsrat sind auf Verlangen die erforderlichen Unterlagen zur Verfügung zu stellen. Der Betriebsinhaber hat den Betriebsrat von der schriftlichen Anzeige gemäß §45a Arbeitsmarktförderungsgesetz, BGBl. Nr.31/1969, in der jeweils geltenden Fassung, an das zuständige Arbeitsamt unverzüglich in Kenntnis zu setzen.
-(2) In Konzernen im Sinne des §15 des Aktiengesetzes1965 bzw. des §115 des Gesetzes über Gesellschaften mit beschränkter Haftung hat der Betriebsinhaber dem Betriebsrat auch über alle geplanten und in Durchführung begriffenen Maßnahmen seitens des herrschenden Unternehmens bzw. gegenüber den abhängigen Unternehmen, sofern es sich um Betriebsänderungen oder ähnlich wichtige Angelegenheiten, die erhebliche Auswirkungen auf die Arbeitnehmer des Betriebes haben, handelt, auf Verlangen des Betriebsrates Aufschluß zu geben und mit ihm darüber zu beraten.
-(2a) Die Informations- und Beratungspflicht des Betriebsinhabers gemäß Abs.1 und 2 gilt insbesondere auch für die Fälle des Überganges, der rechtlichen Verselbständigung, des Zusammenschlusses oder der Aufnahme von Betrieben oder Betriebsteilen. Die Information hat rechtzeitig und im vorhinein zu erfolgen und insbesondere zu umfassen:
+§ 108. (1) Der Betriebsinhaber hat den Betriebsrat über die wirtschaftliche Lage einschließlich der finanziellen Lage des Betriebes sowie über deren voraussichtlicher Entwicklung, über die Art und den Umfang der Erzeugung, den Auftragsstand, den mengen- und wertmäßigen Absatz, die Investitionsvorhaben sowie über sonstige geplante Maßnahmen zur Hebung der Wirtschaftlichkeit des Betriebes zu informieren; auf Verlangen des Betriebsrates ist mit ihm über diese Information zu beraten. Der Betriebsrat ist berufen, insbesondere im Zusammenhang mit der Erstellung von Wirtschaftsplänen (Erzeugung-, Investitions-, Absatz-, Personal- und anderen Plänen) dem Betriebsinhaber Anregungen und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen wirtschaftlichen Nutzen und im Interesse des Betriebes und der Arbeitnehmer die Wirtschaftlichkeit und Leistungsfähigkeit des Betriebes zu fördern. Dem Betriebsrat sind auf Verlangen die erforderlichen Unterlagen zur Verfügung zu stellen. Der Betriebsinhaber hat den Betriebsrat von der schriftlichen Anzeige gemäß § 45a Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, in der jeweils geltenden Fassung, an das zuständige Arbeitsamt unverzüglich in Kenntnis zu setzen.
+(2) In Konzernen im Sinne des § 15 des Aktiengesetzes 1965 bzw. des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung hat der Betriebsinhaber dem Betriebsrat auch über alle geplanten und in Durchführung begriffenen Maßnahmen seitens des herrschenden Unternehmens bzw. gegenüber den abhängigen Unternehmen, sofern es sich um Betriebsänderungen oder ähnlich wichtige Angelegenheiten, die erhebliche Auswirkungen auf die Arbeitnehmer des Betriebes haben, handelt, auf Verlangen des Betriebsrates Aufschluß zu geben und mit ihm darüber zu beraten.
+(2a) Die Informations- und Beratungspflicht des Betriebsinhabers gemäß Abs. 1 und 2 gilt insbesondere auch für die Fälle des Überganges, der rechtlichen Verselbständigung, des Zusammenschlusses oder der Aufnahme von Betrieben oder Betriebsteilen. Die Information hat zu einem Zeitpunkt, in einer Weise und in einer inhaltlichen Ausgestaltung zu erfolgen, die dem Zweck angemessen sind und es dem Betriebsrat ermöglichen, die möglichen Auswirkungen der geplanten Maßnahme eingehend zu bewerten und eine Stellungnahme zu der geplanten Maßnahme abzugeben; auf Verlangen des Betriebsrates hat der Betriebsinhaber mit ihm eine Beratung über die geplante Maßnahme durchzuführen. Insbesondere hat die Information
 - 1. den Grund für diese Maßnahme;
 - 2. die sich daraus ergebenden rechtlichen, wirtschaftlichen und sozialen Folgen für die Arbeitnehmer;
-- 3. die hinsichtlich der Arbeitnehmer in Aussicht genommenen Maßnahmen.
-(3) In Handelsbetrieben, Banken und Versicherungsunternehmen, in denen dauernd mindestens 30 Arbeitnehmer beschäftigt sind, in sonstigen Betrieben, in denen dauernd mindestens 70 Arbeitnehmer beschäftigt sind, sowie in Industrie- und Bergbaubetrieben hat der Betriebsinhaber dem Betriebsrat jährlich, spätestens einen Monat nach der Erstellung eine Abschrift des Jahresabschlusses und des Anhangs mit Ausnahme der Angaben des §239 Abs.1 Z2 bis 4 Unternehmensgesetzbuch (UGB) für das vergangene Geschäftsjahr zu übermitteln. Geschieht dies nicht innerhalb von sechs Monaten nach dem Ende des Geschäftsjahres, so ist dem Betriebsrat durch Vorlage eines Zwischenabschlusses oder anderer geeigneter Unterlagen vorläufig Aufschluß über die wirtschaftliche und finanzielle Lage des Betriebes zu geben. Dem Betriebsrat sind die erforderlichen Erläuterungen und Aufklärungen zu geben.
-(4) Ist im Konzern nach den §§244 ff. UGB, ein Konzernabschluß zu erstellen, so ist der Konzernabschluß samt Konzernanhang einschließlich der erforderlichen Erläuterungen und Aufklärungen spätestens einen Monat nach der Erstellung dem Betriebsrat zu übermitteln.
+- 3. die hinsichtlich der Arbeitnehmer in Aussicht genommenen Maßnahmen
+zu umfassen.
+(3) In Handelsbetrieben, Banken und Versicherungsunternehmen, in denen dauernd mindestens 30 Arbeitnehmer beschäftigt sind, in sonstigen Betrieben, in denen dauernd mindestens 70 Arbeitnehmer beschäftigt sind, sowie in Industrie- und Bergbaubetrieben hat der Betriebsinhaber dem Betriebsrat jährlich, spätestens einen Monat nach der Erstellung eine Abschrift des Jahresabschlusses und des Anhangs mit Ausnahme der Angaben des § 239 Abs. 1 Z 2 bis 4 Unternehmensgesetzbuch (UGB) für das vergangene Geschäftsjahr zu übermitteln. Geschieht dies nicht innerhalb von sechs Monaten nach dem Ende des Geschäftsjahres, so ist dem Betriebsrat durch Vorlage eines Zwischenabschlusses oder anderer geeigneter Unterlagen vorläufig Aufschluß über die wirtschaftliche und finanzielle Lage des Betriebes zu geben. Dem Betriebsrat sind die erforderlichen Erläuterungen und Aufklärungen zu geben.
+(4) Ist im Konzern nach den §§ 244 ff. UGB, ein Konzernabschluß zu erstellen, so ist der Konzernabschluß samt Konzernanhang einschließlich der erforderlichen Erläuterungen und Aufklärungen spätestens einen Monat nach der Erstellung dem Betriebsrat zu übermitteln.
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR40123100","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Mitwirkung bei Betriebsänderungen**
-§109. (1) Der Betriebsinhaber ist verpflichtet, den Betriebsrat von geplanten Betriebsänderungen ehestmöglich, jedenfalls aber so rechtzeitig vor der Betriebsänderung in Kenntnis zu setzen, daß eine Beratung über deren Gestaltung noch durchgeführt werden kann. Als Betriebsänderungen gelten insbesondere
+§ 109. (1) Der Betriebsinhaber ist verpflichtet, den Betriebsrat von geplanten Betriebsänderungen zu einem Zeitpunkt, in einer Weise und in einer inhaltlichen Ausgestaltung zu informieren, die es dem Betriebsrat ermöglichen, die möglichen Auswirkungen der geplanten Maßnahme eingehend zu bewerten und eine Stellungnahme zu der geplanten Maßnahme abzugeben; auf Verlangen des Betriebsrates hat der Betriebsinhaber mit ihm eine Beratung über deren Gestaltung durchzuführen. Als Betriebsänderungen gelten insbesondere
 - 1. die Einschränkung oder Stillegung des ganzen Betriebes oder von Betriebsteilen;
-- 1a. die Auflösung von Arbeitsverhältnissen, die eine Meldepflicht nach §45a Abs.1 Z1 bis 3 Arbeitsmarktförderungsgesetz, BGBl. Nr.31/1969, in der jeweils geltenden Fassung, auslöst,
+- 1a. die Auflösung von Arbeitsverhältnissen, die eine Meldepflicht nach § 45a Abs. 1 Z 1 bis 3 Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, in der jeweils geltenden Fassung, auslöst,
 - 2. die Verlegung des ganzen Betriebes oder von Betriebsteilen;
 - 3. der Zusammenschluß mit anderen Betrieben;
 - 4. Änderungen des Betriebszwecks, der Betriebsanlagen, der Arbeits- und Betriebsorganisation sowie der Filialorganisation;
 - 5. die Einführung neuer Arbeitsmethoden;
 - 6. die Einführung von Rationalisierungs- und Automatisierungsmaßnahmen von erheblicher Bedeutung;
 - 7. Änderungen der Rechtsform oder der Eigentumsverhältnisse an dem Betrieb.
-(1a) Im Falle einer geplanten Betriebsänderung nach Abs.1 Z1a hat die Information nach Abs.1 erster Satz jedenfalls zu umfassen
+(1a) Im Falle einer geplanten Betriebsänderung nach Abs. 1 Z 1a hat die Information nach Abs. 1 erster Satz jedenfalls zu umfassen
 - 1. die Gründe für die Maßnahme,
 - 2. die Zahl und die Verwendung der voraussichtlich betroffenen Arbeitnehmer, deren Qualifikation und Beschäftigungsdauer sowie die Kriterien für die Auswahl dieser Arbeitnehmer,
 - 3. die Zahl und die Verwendung der regelmäßig beschäftigten Arbeitnehmer,
 - 4. den Zeitraum, in dem die geplante Maßnahme verwirklicht werden soll,
 - 5. allfällige zur Vermeidung nachteiliger Folgen für die betroffenen Arbeitnehmer geplante Begleitmaßnahmen.
-Die Information nach Z1 bis 4 hat schriftlich zu erfolgen. Die Informations- und Beratungspflicht trifft den Betriebsinhaber auch dann, wenn die geplante Maßnahme von einem herrschenden Unternehmen veranlaßt wird. Unbeschadet des §92 Abs.2 kann der Betriebsrat der Beratung Sachverständige beiziehen.
-(2) Der Betriebsrat kann Vorschläge aus Verhinderung, Beseitigung oder Milderung von für die Arbeitnehmer nachteiligen Folgen von Maßnahmen gemäß Abs.1 erstatten; hiebei hat der Betriebsrat auch auf die wirtschaftlichen Notwendigkeiten des Betriebes Bedacht zu nehmen.
-(3) Bringt eine Betriebsänderung im Sinne des Abs.1 Z1 bis 6 wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich, so können in Betrieben, in denen dauernd mindestens 20 Arbeitnehmer beschäftigt sind, Maßnahmen zur Verhinderung, Beseitigung oder Milderung dieser Folgen durch Betriebsvereinbarung geregelt werden. Sind mit einer solchen Betriebsänderung Kündigungen von Arbeitnehmern verbunden, so soll die Betriebsvereinbarung auf die Interessen von älteren Arbeitnehmern besonders Bedacht nehmen. Kommt zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet - insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt - auf Antrag eines der Streitteile die Schlichtungsstelle. Bei der Entscheidung der Schlichtungsstelle ist eine allfällige verspätete oder mangelhafte Information des Betriebsrates (Abs.1) bei der Festsetzung der Maßnahmen zugunsten der Arbeitnehmer in der Weise zu berücksichtigen, daß Nachteile, die die Arbeitnehmer durch die verspätete oder mangelhafte Information erleiden, zusätzlich abzugelten sind.
+Die Information nach Z 1 bis 4 hat schriftlich zu erfolgen. Die Informations- und Beratungspflicht trifft den Betriebsinhaber auch dann, wenn die geplante Maßnahme von einem herrschenden Unternehmen veranlaßt wird. Unbeschadet des § 92 Abs. 2 kann der Betriebsrat der Beratung Sachverständige beiziehen.
+(2) Der Betriebsrat kann Vorschläge aus Verhinderung, Beseitigung oder Milderung von für die Arbeitnehmer nachteiligen Folgen von Maßnahmen gemäß Abs. 1 erstatten; hiebei hat der Betriebsrat auch auf die wirtschaftlichen Notwendigkeiten des Betriebes Bedacht zu nehmen.
+(3) Bringt eine Betriebsänderung im Sinne des Abs. 1 Z 1 bis 6 wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich, so können in Betrieben, in denen dauernd mindestens 20 Arbeitnehmer beschäftigt sind, Maßnahmen zur Verhinderung, Beseitigung oder Milderung dieser Folgen durch Betriebsvereinbarung geregelt werden. Sind mit einer solchen Betriebsänderung Kündigungen von Arbeitnehmern verbunden, so soll die Betriebsvereinbarung auf die Interessen von älteren Arbeitnehmern besonders Bedacht nehmen. Kommt zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet – insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt – auf Antrag eines der Streitteile die Schlichtungsstelle. Bei der Entscheidung der Schlichtungsstelle ist eine allfällige verspätete oder mangelhafte Information des Betriebsrates (Abs. 1) bei der Festsetzung der Maßnahmen zugunsten der Arbeitnehmer in der Weise zu berücksichtigen, daß Nachteile, die die Arbeitnehmer durch die verspätete oder mangelhafte Information erleiden, zusätzlich abzugelten sind.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40078753","since":"2006-08-18","amended_by":"BGBl. I Nr. 104/2006"} -->
@@ -1362,9 +1362,9 @@ Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konz
 **4. HAUPTSTÜCK**
 **RECHTSSTELLUNG DER MITGLIEDER DES BETRIEBSRATES**
 **Grundsätze der Mandatsausübung, Verschwiegenheitspflicht**
-§115. (1) Das Mandat des Betriebsratsmitgliedes ist ein Ehrenamt, das, soweit im folgenden nicht anderes bestimmt wird, neben den Berufspflichten auszuüben ist. Für erwachsene Barauslagen gebührt den Mitgliedern des Betriebsrates Ersatz aus dem Betriebsratsfonds.
+§ 115. (1) Das Mandat des Betriebsratsmitgliedes ist ein Ehrenamt, das, soweit im folgenden nicht anderes bestimmt wird, neben den Berufspflichten auszuüben ist. Für erwachsene Barauslagen gebührt den Mitgliedern des Betriebsrates Ersatz aus dem Betriebsratsfonds.
 (2) Die Mitglieder des Betriebsrates sind bei Ausübung ihrer Tätigkeit an keinerlei Weisungen gebunden. Sie sind nur der Betriebs(Gruppen)versammlung verantwortlich.
-(3) Die Mitglieder des Betriebsrates dürfen in der Ausübung ihrer Tätigkeit nicht beschränkt und wegen dieser, insbesondere hinsichtlich des Entgelts und der Aufstiegsmöglichkeiten, nicht benachteiligt werden. Das Beschränkungs- und Benachteiligungsverbot gilt auch hinsichtlich der Versetzung eines Betriebsratsmitgliedes.
+(3) Die Mitglieder des Betriebsrates dürfen in der Ausübung ihrer Tätigkeit nicht beschränkt und wegen dieser, insbesondere hinsichtlich des Entgelts, der Aufstiegsmöglichkeiten und betrieblicher Schulungs- und Umschulungsmaßnahmen, nicht benachteiligt werden. Das Beschränkungs- und Benachteiligungsverbot gilt auch hinsichtlich der Versetzung eines Betriebsratsmitgliedes.
 (4) Die Mitglieder und Ersatzmitglieder des Betriebsrates sind verpflichtet, über alle in Ausübung ihres Amtes bekanntgewordenen Geschäfts- und Betriebsgeheimnisse, insbesondere über die ihnen als geheim bezeichneten technischen Einrichtungen, Verfahren und Eigentümlichkeiten des Betriebes Verschwiegenheit zu bewahren. Werden im Zuge der Mitwirkung in personellen Angelegenheiten Mitgliedern des Betriebsrates persönliche Verhältnisse oder Angelegenheiten der Arbeitnehmer bekannt, die ihrer Bedeutung oder ihrem Inhalt nach einer vertraulichen Behandlung bedürfen, so haben sie hierüber Verschwiegenheit zu bewahren.
 
 ## § 116
@@ -1377,12 +1377,12 @@ Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konz
 <!-- {"label":"§ 117","id":"NOR40123102","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Freistellung**
-§117. (1) Auf Antrag des Betriebsrates sind in Betrieben mit mehr als 150 Arbeitnehmern ein, in Betrieben mit mehr als 700 Arbeitnehmern zwei und in Betrieben mit mehr als 3000 Arbeitnehmern drei Mitglieder des Betriebsrates und für je weitere dreitausend Arbeitnehmer ein weiteres Mitglied des Betriebsrates von der Arbeitsleistung unter Fortzahlung des Entgeltes freizustellen.
-(2) In Betrieben, in denen getrennte Betriebsräte der Arbeiter und der Angestellten zu wählen sind, gelten die in Abs.1 angeführten Zahlen für die betreffenden Arbeitnehmergruppen.
-(3) Sind in Betrieben eines Unternehmens, in denen eine Freistellung von Betriebsratsmitgliedern gemäß Abs.1 und 2 nicht möglich ist, mehr als 400 Arbeitnehmer beschäftigt, so ist auf Antrag des Zentralbetriebsrates ein Mitglied desselben unter Fortzahlung des Entgeltes von der Arbeitsleistung freizustellen.
-(4) Bei Berechnung der Zahlengrenzen sind Heimarbeiter nur dann zu berücksichtigen, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
-(5) Sind in einem Konzern im Sinne des §15 des Aktiengesetzes1965 oder des §115 des Gesetzes über Gesellschaften mit beschränkter Haftung, in dem eine Freistellung von Betriebsratsmitgliedern gemäß Abs.1 bis 3 nicht möglich ist, mehr als 400 Arbeitnehmer beschäftigt, und ist eine Konzernvertretung gemäß §88a errichtet, so kann die Konzernvertretung beschließen, daß ein in der Konzernvertretung vertretener Betriebsrat (Zentralbetriebsrat) für eines seiner Mitglieder die Freistellung von der Arbeitsleistung unter Fortzahlung des Entgelts in Anspruch nehmen kann. Der Beschluß der Konzernvertretung und der Freistellungsantrag des Betriebsrates (Zentralbetriebsrates) sind der Konzernleitung und dem Betriebsinhaber des Betriebes, in dem das freizustellende Betriebsratsmitglied beschäftigt ist, zu übermitteln.
-(6) Sinkt im Zuge einer rechtlichen Verselbständigung (§62b) die Anzahl der Arbeitnehmer unter die für den Freistellungsanspruch gemäß Abs.1 bis 3 erforderliche Anzahl, so bleibt die Freistellung bis zum Ablauf der Tätigkeitsdauer des Betriebsrates, dem der Freigestellte angehört, aufrecht. Die Freistellung endet jedoch, wenn ein Betriebsratsmitglied gemäß Abs.5 freigestellt wird.
+§ 117. (1) Auf Antrag des Betriebsrates sind in Betrieben mit mehr als 150 Arbeitnehmern ein, in Betrieben mit mehr als 700 Arbeitnehmern zwei und in Betrieben mit mehr als 3 000 Arbeitnehmern drei Mitglieder des Betriebsrates und für je weitere dreitausend Arbeitnehmer ein weiteres Mitglied des Betriebsrates von der Arbeitsleistung unter Fortzahlung des Entgeltes freizustellen.
+(2) In Betrieben, in denen getrennte Betriebsräte der Arbeiter und der Angestellten zu wählen sind, gelten die in Abs. 1 angeführten Zahlen für die betreffenden Arbeitnehmergruppen.
+(3) Sind in Betrieben eines Unternehmens, in denen eine Freistellung von Betriebsratsmitgliedern gemäß Abs. 1 und 2 nicht möglich ist, mehr als 400 Arbeitnehmer beschäftigt, so ist auf Antrag des Zentralbetriebsrates ein Mitglied desselben unter Fortzahlung des Entgeltes von der Arbeitsleistung freizustellen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 101/2010)
+(5) Sind in einem Konzern im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, in dem eine Freistellung von Betriebsratsmitgliedern gemäß Abs. 1 bis 3 nicht möglich ist, mehr als 400 Arbeitnehmer beschäftigt, und ist eine Konzernvertretung gemäß § 88a errichtet, so kann die Konzernvertretung beschließen, daß ein in der Konzernvertretung vertretener Betriebsrat (Zentralbetriebsrat) für eines seiner Mitglieder die Freistellung von der Arbeitsleistung unter Fortzahlung des Entgelts in Anspruch nehmen kann. Der Beschluß der Konzernvertretung und der Freistellungsantrag des Betriebsrates (Zentralbetriebsrates) sind der Konzernleitung und dem Betriebsinhaber des Betriebes, in dem das freizustellende Betriebsratsmitglied beschäftigt ist, zu übermitteln.
+(6) Sinkt im Zuge einer rechtlichen Verselbständigung (§ 62b) die Anzahl der Arbeitnehmer unter die für den Freistellungsanspruch gemäß Abs. 1 bis 3 erforderliche Anzahl, so bleibt die Freistellung bis zum Ablauf der Tätigkeitsdauer des Betriebsrates, dem der Freigestellte angehört, aufrecht. Die Freistellung endet jedoch, wenn ein Betriebsratsmitglied gemäß Abs. 5 freigestellt wird.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12097093","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
@@ -1444,24 +1444,24 @@ Beratungs- und Informationsrechte der Konzernvertretung richten sich an die Konz
 **5. HAUPTSTÜCK**
 **JUGENDVERTRETUNG**
 **Organe**
-§123. (1) In jedem Betrieb, in dem dauernd mindestens fünf jugendliche Arbeitnehmer beschäftigt werden, sind folgende Organe zu bilden:
+§ 123. (1) In jedem Betrieb, in dem dauernd mindestens fünf jugendliche Arbeitnehmer beschäftigt werden, sind folgende Organe zu bilden:
 - 1. Die Jugendversammlung;
 - 2. der Wahlvorstand für die Wahl des Jugendvertrauensrates;
 - 3. der Jugendvertrauensrat.
-Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwenden.
+Bei der Berechnung dieser Zahl ist § 40 Abs. 1 zweiter Satz sinngemäß anzuwenden.
 (2) Umfaßt ein Unternehmen mehrere Betriebe, die eine wirtschaftliche Einheit bilden und vom Unternehmen zentral verwaltet werden, so sind folgende Organe zu bilden:
 - 1. Der Wahlvorstand für die Wahl des Zentraljugendvertrauensrates;
 - 2. der Zentraljugendvertrauensrat;
 - 3. die Jugendvertrauensräteversammlung.
-(3) Jugendliche Arbeitnehmer im Sinne dieses Hauptstückes sind Arbeitnehmer, die das 18. Lebensjahr noch nicht vollendet haben.
-(4) In Konzernen im Sinne des §15 des Aktiengesetzes1965 oder des §115 des Gesetzes über Gesellschaften mit beschränkter Haftung kann eine Konzernjugendvertretung gebildet werden (§131f).
+(3) Jugendliche Arbeitnehmer im Sinne dieses Hauptstückes sind Arbeitnehmer einschließlich Heimarbeiter, die das 18. Lebensjahr noch nicht vollendet haben, sowie Lehrlinge, die das 21. Lebensjahr noch nicht vollendet haben.
+(4) In Konzernen im Sinne des § 15 des Aktiengesetzes 1965 oder des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung kann eine Konzernjugendvertretung gebildet werden (§ 131f).
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40123104","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Abschnitt 1**
 **Jugendversammlung**
-§124. (1) Die Jugendversammlung besteht aus der Gesamtheit der jugendlichen Arbeitnehmer des Betriebes und der Mitglieder des Jugendvertrauensrates, die nicht jugendliche Arbeitnehmer sind.
+§ 124. (1) Die Jugendversammlung besteht aus der Gesamtheit der jugendlichen Arbeitnehmer des Betriebes und der Mitglieder des Jugendvertrauensrates, die nicht jugendliche Arbeitnehmer sind.
 (2) Der Jugendversammlung obliegt:
 - 1. Behandlung von Berichten des Jugendvertrauensrates;
 - 2. Wahl des Wahlvorstandes für die Wahl des Jugendvertrauensrates;
@@ -1472,8 +1472,8 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 - 2. sofern Betriebsräte errichtet sind, jeder Betriebsrat;
 - 3. jede zuständige freiwillige Berufsvereinigung oder gesetzliche Interessenvertretung der Arbeitnehmer.
 (5) Jeder im Betrieb bestehende Betriebsrat ist berechtigt, durch mindestens einen Vertreter mit beratender Stimme an der Jugendversammlung teilzunehmen.
-(6) In der Jugendversammlung sind alle jugendlichen Arbeitnehmer (§123 Abs.3), sowie die Mitglieder des Jugendvertrauensrates, die nicht jugendliche Arbeitnehmer sind, stimmberechtigt, sofern sie am Tag der Jugendversammlung im Betrieb beschäftigt sind. Heimarbeiter, die jugendliche Arbeitnehmer sind, sind nur dann stimmberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt sind.
-(7) Im übrigen sind auf die Einberufung und Durchführung der Jugendversammlung die Bestimmungen der §§43 Abs.2, 45 Abs.3, 46 bis 48 sowie 49 Abs.2 erster und zweiter Satz, und Abs.3 sinngemäß anzuwenden.
+(6) In der Jugendversammlung sind alle jugendlichen Arbeitnehmer (§ 123 Abs. 3), sowie die Mitglieder des Jugendvertrauensrates, die nicht jugendliche Arbeitnehmer sind, stimmberechtigt, sofern sie am Tag der Jugendversammlung im Betrieb beschäftigt sind.
+(7) Im übrigen sind auf die Einberufung und Durchführung der Jugendversammlung die Bestimmungen der §§ 43 Abs. 2, 45 Abs. 3, 46 bis 48 sowie 49 Abs. 2 erster und zweiter Satz, und Abs. 3 sinngemäß anzuwenden.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40123105","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
@@ -1481,25 +1481,24 @@ Bei der Berechnung dieser Zahl ist §40 Abs.1 zweiter Satz sinngemäß anzuwende
 **Abschnitt 2**
 **Jugendvertrauensrat**
 **Zahl der Jugendvertrauensratsmitglieder**
-§125. (1) Der Jugendvertrauensrat besteht, soweit Abs.2 nicht anderes bestimmt, in Betrieben mit 5 bis 10 jugendlichen Arbeitnehmern aus einer Person (Jugendvertreter), in Betrieben mit 11 bis 30 jugendlichen Arbeitnehmern aus zwei Mitgliedern, in Betrieben mit 31 bis 50 jugendlichen Arbeitnehmern aus drei Mitgliedern, in Betrieben mit 51 bis 100 jugendlichen Arbeitnehmern aus vier Mitgliedern. In Betrieben mit mehr als 100 jugendlichen Arbeitnehmern erhöht sich für je weitere hundert jugendliche Arbeitnehmer die Zahl der Mitglieder um eines. In Betrieben mit mehr als 1000 jugendlichen Arbeitnehmern erhöht sich die Zahl der Mitglieder für je weitere 500 jugendliche Arbeitnehmer um eines. Bruchteile von hundert bzw. fünfhundert werden für voll gerechnet.
-(2) In Betrieben, in denen sowohl der Gruppe der Arbeiter als auch der Gruppe der Angestellten dauernd mindestens fünf jugendliche Arbeitnehmer angehören, besteht der Jugendvertrauensrat aus von den jugendlichen Arbeitnehmern jeder Gruppe getrennt zu wählenden Mitgliedern. Die Zahl der zu wählenden Mitglieder ergibt sich aus der getrennten Anwendung der Zahlengrenzen des Abs.1 auf die Zahl der jugendlichen Gruppenangehörigen (§41 Abs.3).
-(3) Die Zahl der zu wählenden Mitglieder des Jugendvertrauensrates richtet sich nach der Zahl der jugendlichen Arbeitnehmer am Tag der Wahlausschreibung; bei Berechnung dieser Zahl sind Heimarbeiter nur mitzuzählen, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden. Eine spätere Änderung der Zahl der jugendlichen Arbeitnehmer ist auf die Anzahl der Mitglieder des Jugendvertrauensrates ohne Einfluß. §65 ist sinngemäß anzuwenden.
+§ 125. (1) Der Jugendvertrauensrat besteht, soweit Abs. 2 nicht anderes bestimmt, in Betrieben mit 5 bis 10 jugendlichen Arbeitnehmern aus einer Person (Jugendvertreter), in Betrieben mit 11 bis 30 jugendlichen Arbeitnehmern aus zwei Mitgliedern, in Betrieben mit 31 bis 50 jugendlichen Arbeitnehmern aus drei Mitgliedern, in Betrieben mit 51 bis 100 jugendlichen Arbeitnehmern aus vier Mitgliedern. In Betrieben mit mehr als 100 jugendlichen Arbeitnehmern erhöht sich für je weitere hundert jugendliche Arbeitnehmer die Zahl der Mitglieder um eines. In Betrieben mit mehr als 1 000 jugendlichen Arbeitnehmern erhöht sich die Zahl der Mitglieder für je weitere 500 jugendliche Arbeitnehmer um eines. Bruchteile von hundert bzw. fünfhundert werden für voll gerechnet.
+(2) In Betrieben, in denen sowohl der Gruppe der Arbeiter als auch der Gruppe der Angestellten dauernd mindestens fünf jugendliche Arbeitnehmer angehören, besteht der Jugendvertrauensrat aus von den jugendlichen Arbeitnehmern jeder Gruppe getrennt zu wählenden Mitgliedern. Die Zahl der zu wählenden Mitglieder ergibt sich aus der getrennten Anwendung der Zahlengrenzen des Abs. 1 auf die Zahl der jugendlichen Gruppenangehörigen (§ 41 Abs. 3).
+(3) Die Zahl der zu wählenden Mitglieder des Jugendvertrauensrates richtet sich nach der Zahl der jugendlichen Arbeitnehmer am Tag der Wahlausschreibung. Eine spätere Änderung der Zahl der jugendlichen Arbeitnehmer ist auf die Anzahl der Mitglieder des Jugendvertrauensrates ohne Einfluß. § 65 ist sinngemäß anzuwenden.
 (4) Im Jugendvertrauensrat sollen jugendliche Arbeitnehmerinnen und Arbeitnehmer entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40123106","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Vorbereitung und Durchführung der Wahl des Jugendvertrauensrates**
-§126. (1) Die Tätigkeitsdauer des Jugendvertrauensrates beträgt zwei Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Jugendvertrauensrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
+§ 126. (1) Die Tätigkeitsdauer des Jugendvertrauensrates beträgt zwei Jahre. Sie beginnt mit dem Tage der Konstituierung oder mit Ablauf der Tätigkeitsdauer des früheren Jugendvertrauensrates, wenn die Konstituierung vor diesem Zeitpunkt erfolgte.
 (2) Zur Durchführung der Wahl des Jugendvertrauensrates hat die Jugendversammlung einen Wahlvorstand zu bestellen.
-(3) Der Wahlvorstand besteht aus zwei Arbeitnehmern, die wahlberechtigt (Abs.4) oder wählbar (Abs.5) sein müssen, und einem vom Betriebsrat - bei getrennten Betriebsräten vom Betriebsausschuß - entsandten Betriebsratsmitglied. Besteht im Betrieb kein Betriebsrat oder macht er von seinem Entsendungsrecht nicht oder nicht rechtzeitig Gebrauch, so besteht der Wahlvorstand aus drei wahlberechtigten oder wählbaren Arbeitnehmern; in diesem Falle können auch Vorstandsmitglieder oder Angestellte einer zuständigen freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer in den Wahlvorstand berufen werden. Mindestens zwei Mitglieder des Wahlvorstandes müssen Arbeitnehmer des Betriebes sein. In Betrieben, in denen gemäß §125 Abs.2 getrennt zu wählen ist, haben dem Wahlvorstand je ein wahlberechtigter oder wählbarer Arbeitnehmer aus der Gruppe der Arbeiter und aus der Gruppe der Angestellten anzugehören.
-(4) Wahlberechtigt sind alle jugendlichen Arbeitnehmer des Betriebes, die am Tag der Wahlausschreibung das 18. Lebensjahr noch nicht vollendet haben und an diesem Tag sowie am Tag der Wahl im Betrieb beschäftigt sind. Heimarbeiter, die jugendliche Arbeitnehmer sind, sind nur dann wahlberechtigt, wenn sie im Sinne des §27 Heimarbeitsgesetz1960, BGBl. Nr.105/1961, regelmäßig beschäftigt werden.
-(5) Wählbar sind alle Arbeitnehmer des Betriebes, die
-- 1. am Tag der Wahlausschreibung das 21. Lebensjahr noch nicht vollendet haben und
-- 2. am Tag der Wahl seit mindestens sechs Monaten im Betrieb beschäftigt sind und
-- 3. abgesehen vom Erfordernis der österreichischen Staatsbürgerschaft und des Alters vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind (§22 Nationalrats-Wahlordnung1992, BGBl. Nr.471/1992, in der jeweils geltenden Fassung).
-(6) Für die getrennte Wahl des Jugendvertrauensrates gemäß §125 Abs.2 sind nach der Gruppe der Arbeiter und der Gruppe der Angestellten getrennte Wahlvorschläge einzubringen. Die Wahl ist jedoch am selben Ort und zur gleichen Zeit durchzuführen.
-(7) Auf die Durchführung und Anfechtung der Wahl des Jugendvertrauensrates sind die Bestimmungen der §§51, 53 Abs.2, 3, 5 und 6, 54 Abs.1, 2, 4 und 5, 55 bis 57, 59 und 60 sinngemäß anzuwenden. Zur Anfechtung der Wahl ist auch jeder im Betrieb bestehende Betriebsrat berechtigt.
+(3) Der Wahlvorstand besteht aus zwei Arbeitnehmern, die wahlberechtigt (Abs. 4) oder wählbar (Abs. 5) sein müssen, und einem vom Betriebsrat – bei getrennten Betriebsräten vom Betriebsausschuß – entsandten Betriebsratsmitglied. Besteht im Betrieb kein Betriebsrat oder macht er von seinem Entsendungsrecht nicht oder nicht rechtzeitig Gebrauch, so besteht der Wahlvorstand aus drei wahlberechtigten oder wählbaren Arbeitnehmern; in diesem Falle können auch Vorstandsmitglieder oder Angestellte einer zuständigen freiwilligen Berufsvereinigung oder gesetzlichen Interessenvertretung der Arbeitnehmer in den Wahlvorstand berufen werden. Mindestens zwei Mitglieder des Wahlvorstandes müssen Arbeitnehmer des Betriebes sein. In Betrieben, in denen gemäß § 125 Abs. 2 getrennt zu wählen ist, haben dem Wahlvorstand je ein wahlberechtigter oder wählbarer Arbeitnehmer aus der Gruppe der Arbeiter und aus der Gruppe der Angestellten anzugehören.
+(4) Wahlberechtigt sind alle jugendlichen Arbeitnehmer des Betriebes, die am Tag der Wahlausschreibung sowie am Tag der Wahl im Betrieb beschäftigt sind.
+(5) Wählbar sind alle Arbeitnehmer, die
+- 1. am Tag der Wahlausschreibung das 23. Lebensjahr noch nicht vollendet haben und
+- 2. am Tag der Wahl seit mindestens sechs Monaten im Betrieb beschäftigt sind.
+(6) Für die getrennte Wahl des Jugendvertrauensrates gemäß § 125 Abs. 2 sind nach der Gruppe der Arbeiter und der Gruppe der Angestellten getrennte Wahlvorschläge einzubringen. Die Wahl ist jedoch am selben Ort und zur gleichen Zeit durchzuführen.
+(7) Auf die Durchführung und Anfechtung der Wahl des Jugendvertrauensrates sind die Bestimmungen der §§ 51, 53 Abs. 2, 3, 5 und 6, 54 Abs. 1, 2, 4 und 5, 55 bis 57, 59 und 60 sinngemäß anzuwenden. Zur Anfechtung der Wahl ist auch jeder im Betrieb bestehende Betriebsrat berechtigt.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12097102","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
@@ -1705,9 +1704,10 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 **Abschnitt 2**
 **Schlichtungsstelle**
 **Errichtung und Zusammensetzung**
-§144. (1) Zur Entscheidung von Streitigkeiten über den Abschluß, die Änderung oder die Aufhebung von Betriebsvereinbarungen in Angelegenheiten, in welchen das Gesetz die Entscheidung durch Schlichtungsstellen vorsieht, ist auf Antrag eines der Streitteile eine Schlichtungsstelle zu errichten. Die Schlichtungsstelle ist am Sitz des mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshofes, in dessen Sprengel der Betrieb liegt, zu errichten. Bei Streitigkeiten über den Abschluß, die Änderung oder Aufhebung von Betriebsvereinbarungen, deren Geltungsbereich Betriebe umfaßt, die in zwei oder mehreren Sprengeln liegen, ist der Sitz des Unternehmens, dem die Betriebe angehören, maßgebend. Durch Vereinbarung der Streitteile kann die Schlichtungsstelle am Sitz eines anderen mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshofes errichtet werden. Ein Antrag auf Entscheidung einer Streitigkeit durch die Schlichtungsstelle ist an den Präsidenten des in Betracht kommenden Gerichtshofes zu richten.
-(2) Die Schlichtungsstelle besteht aus einem Vorsitzenden und vier Beisitzern. Der Vorsitzende ist vom Präsidenten des Gerichtshofes auf einvernehmlichen Antrag der Streitteile zu bestellen. Kommt eine Einigung der Streitteile auf die Person des Vorsitzenden innerhalb von zwei Wochen ab Antragstellung (Abs.1) nicht zustande, so ist er auf Antrag eines der Streitteile vom Präsidenten des Gerichtshofes zu bestellen. Die Bestellung hat aus dem Kreise der Berufsrichter zu erfolgen, die bei dem Gerichtshof mit Arbeits- und Sozialrechtssachen befaßt sind. Sie bedarf der Zustimmung des zu Bestellenden.
-(3) Jeder der Streitteile hat zwei Beisitzer namhaft zu machen, davon einen aus einer Beisitzerliste; der zweite Beisitzer soll aus dem Kreise der im Betrieb Beschäftigten namhaft gemacht werden. Hat einer der Streitteile binnen zwei Wochen ab Antragstellung (Abs.1) die Nominierung der Beisitzer nicht vorgenommen, so hat der Präsident des in Betracht kommenden Gerichtshofes sie aus der Liste der Beisitzer jener Gruppe (Arbeitgeber oder Arbeitnehmer), welcher der Säumige angehört, zu bestellen.
+§ 144. (1) Zur Entscheidung von Streitigkeiten über den Abschluß, die Änderung oder die Aufhebung von Betriebsvereinbarungen in Angelegenheiten, in welchen das Gesetz die Entscheidung durch Schlichtungsstellen vorsieht, ist auf Antrag eines der Streitteile eine Schlichtungsstelle zu errichten. Die Schlichtungsstelle ist am Sitz des mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshofes, in dessen Sprengel der Betrieb liegt, zu errichten. Bei Streitigkeiten über den Abschluß, die Änderung oder Aufhebung von Betriebsvereinbarungen, deren Geltungsbereich Betriebe umfaßt, die in zwei oder mehreren Sprengeln liegen, ist der Sitz des Unternehmens, dem die Betriebe angehören, maßgebend. Durch Vereinbarung der Streitteile kann die Schlichtungsstelle am Sitz eines anderen mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshofes errichtet werden. Ein Antrag auf Entscheidung einer Streitigkeit durch die Schlichtungsstelle ist an den Präsidenten des in Betracht kommenden Gerichtshofes zu richten.
+(2) Die Schlichtungsstelle besteht aus einem Vorsitzenden und vier Beisitzern. Der Vorsitzende ist vom Präsidenten des Gerichtshofes auf einvernehmlichen Antrag der Streitteile zu bestellen. Kommt eine Einigung der Streitteile auf die Person des Vorsitzenden innerhalb von zwei Wochen ab Antragstellung (Abs. 1) nicht zustande, so ist er auf Antrag eines der Streitteile vom Präsidenten des Gerichtshofes zu bestellen. Die Bestellung hat aus dem Kreise der Berufsrichter zu erfolgen, die bei dem Gerichtshof mit Arbeits- und Sozialrechtssachen befaßt sind. Sie bedarf der Zustimmung des zu Bestellenden.
+(2a) Der Vorsitzende und die Beisitzer der Schlichtungsstelle sind weisungsfrei. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist berechtigt, sich über alle Gegenstände der Geschäftsführung der Schlichtungsstelle zu unterrichten.
+(3) Jeder der Streitteile hat zwei Beisitzer namhaft zu machen, davon einen aus einer Beisitzerliste; der zweite Beisitzer soll aus dem Kreise der im Betrieb Beschäftigten namhaft gemacht werden. Hat einer der Streitteile binnen zwei Wochen ab Antragstellung (Abs. 1) die Nominierung der Beisitzer nicht vorgenommen, so hat der Präsident des in Betracht kommenden Gerichtshofes sie aus der Liste der Beisitzer jener Gruppe (Arbeitgeber oder Arbeitnehmer), welcher der Säumige angehört, zu bestellen.
 (4) Die Streitteile haben die Einigung auf die Person des Vorsitzenden und die Nominierung der Beisitzer dem Präsidenten des in Betracht kommenden Gerichtshofes mitzuteilen, der den Vorsitzenden der Schlichtungsstelle und die Beisitzer unverzüglich zu bestellen hat.
 
 ## § 145
@@ -1726,11 +1726,11 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 <!-- {"label":"§ 146","id":"NOR40123109","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
 
 **Verhandlung und Beschlußfassung**
-§146. (1) Die Schlichtungsstelle ist - soweit im folgenden nichts anderes bestimmt wird - verhandlungs- und beschlußfähig, wenn sowohl der Vorsitzende als auch von jedem der Streitteile zwei Beisitzer anwesend sind. Wurde eine Verhandlung der Schlichtungsstelle bereits einmal vertagt, weil ein Beisitzer ohne rechtmäßigen Hinderungsgrund nicht erschienen ist, und ist in der fortgesetzten Verhandlung abermals derselbe oder ein anderer von der gleichen Partei namhaft gemachter Beisitzer unentschuldigt nicht erschienen, so wird die Verhandlung und Entscheidung nicht gehindert, sofern der Vorsitzende und mindestens ein Beisitzer anwesend sind. Bei der Beschlußfassung hat sich der Vorsitzende zunächst der Stimme zu enthalten; kommt eine Stimmenmehrheit nicht zustande, so nimmt der Vorsitzende nach weiterer Beratung an der erneuten Beschlußfassung teil. Er gibt seine Stimme als letzter ab. Stimmenthaltung ist unzulässig.
+§ 146. (1) Die Schlichtungsstelle ist - soweit im folgenden nichts anderes bestimmt wird - verhandlungs- und beschlußfähig, wenn sowohl der Vorsitzende als auch von jedem der Streitteile zwei Beisitzer anwesend sind. Wurde eine Verhandlung der Schlichtungsstelle bereits einmal vertagt, weil ein Beisitzer ohne rechtmäßigen Hinderungsgrund nicht erschienen ist, und ist in der fortgesetzten Verhandlung abermals derselbe oder ein anderer von der gleichen Partei namhaft gemachter Beisitzer unentschuldigt nicht erschienen, so wird die Verhandlung und Entscheidung nicht gehindert, sofern der Vorsitzende und mindestens ein Beisitzer anwesend sind. Bei der Beschlußfassung hat sich der Vorsitzende zunächst der Stimme zu enthalten; kommt eine Stimmenmehrheit nicht zustande, so nimmt der Vorsitzende nach weiterer Beratung an der erneuten Beschlußfassung teil. Er gibt seine Stimme als letzter ab. Stimmenthaltung ist unzulässig.
 (2) Die Schlichtungsstelle hat die Entscheidung möglichst rasch innerhalb der durch die Anträge der Parteien bestimmten Grenzen und unter Abwägung der Interessen des Betriebes einerseits und der Belegschaft andererseits zu fällen. Sie ist dabei an das übereinstimmende Vorbringen und die übereinstimmenden Anträge der Streitteile gebunden. Die Entscheidung gilt als Betriebsvereinbarung. Gegen die Entscheidung ist kein Rechtsmittel zulässig.
-(2a) Über Angelegenheiten gemäß §97 Abs.1 Z2 in Verbindung mit einer kollektivvertraglichen Ausdehnung des Durchrechnungszeitraumes gemäß §4 Abs.8 Arbeitszeitgesetz, BGBl. Nr.461/1969, in der jeweils geltenden Fassung, hat die Schlichtungsstelle binnen vier Wochen zu entscheiden.
-(3) Auf das Verfahren vor der Schlichtungsstelle sind im übrigen die für das Verfahren vor dem Bundeseinigungsamt geltenden Vorschriften anzuwenden. §7 Abs.1 AVG ist nur auf die aus einer Beisitzerliste namhaft gemachten Beisitzer anzuwenden. §40 Abs.1 AVG ist mit der Maßgabe anzuwenden, daß auf einvernehmlichen Antrag der Streitteile die Verhandlungen im Betrieb stattzufinden haben.
-(4) (Anm.: aufgehoben durch Art.I Z43 lit.c, BGBl. Nr.563/1986)
+(2a) Über Angelegenheiten gemäß § 97 Abs. 1 Z 2 in Verbindung mit einer kollektivvertraglichen Ausdehnung des Durchrechnungszeitraumes gemäß § 4 Abs. 6 Arbeitszeitgesetz, BGBl. Nr. 461/1969, in der jeweils geltenden Fassung, hat die Schlichtungsstelle binnen vier Wochen zu entscheiden.
+(3) Auf das Verfahren vor der Schlichtungsstelle sind im übrigen die für das Verfahren vor dem Bundeseinigungsamt geltenden Vorschriften anzuwenden. § 7 Abs. 1 AVG ist nur auf die aus einer Beisitzerliste namhaft gemachten Beisitzer anzuwenden. § 40 Abs. 1 AVG ist mit der Maßgabe anzuwenden, daß auf einvernehmlichen Antrag der Streitteile die Verhandlungen im Betrieb stattzufinden haben.
+(4) (Anm.: aufgehoben durch Art. I Z 43 lit. c, BGBl. Nr. 563/1986)
 
 ## § 147
 <!-- {"label":"§ 147","id":"NOR12097131","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
