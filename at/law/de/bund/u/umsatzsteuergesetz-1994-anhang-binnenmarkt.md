@@ -119,13 +119,13 @@ Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vo
 (2) Der Umsatz wird bei Verbringen eines Gegenstandes im Sinne des Art. 1 Abs. 3 Z 1 und Art. 3 Abs. 1 Z 1 gemäß § 4 Abs. 8 lit. a bemessen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40118941","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"Art. 6","id":"NOR40125875","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Steuerbefreiungen**
 Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7).
 (2) Steuerfrei ist der innergemeinschaftliche Erwerb
 - 1. der in § 6 Abs. 1 Z 8 lit. f bis j, in Abs. 1 Z 20 und der in Abs. 1 Z 21 angeführten Gegenstände;
-- 2. der in § 6 Abs. 1 Z 4, Z 8 lit. b und d, Z 10 lit. c, in § 9 Abs. 1 Z 1, 2 und 3 sowie in § 9 Abs. 2 Z 1, 2 und 3 angeführten Gegenstände unter den in diesen Bestimmungen genannten Voraussetzungen;
+- 2. der in § 6 Abs. 1 Z 4, Z 8 lit. b und d, in § 9 Abs. 1 Z 1, 2 und 3 sowie in § 9 Abs. 2 Z 1, 2 und 3 angeführten Gegenstände unter den in diesen Bestimmungen genannten Voraussetzungen;
 - 3. der Gegenstände, deren Einfuhr (§ 1 Abs. 1 Z 3) nach den für die Einfuhrumsatzsteuer geltenden Vorschriften steuerfrei wäre,
 - 4. der Gegenstände, die zur Ausführung von steuerfreien Umsätzen verwendet werden, für die der Ausschluß vom Vorsteuerabzug nach § 12 Abs. 3 nicht eintritt.
 (3) Steuerfrei ist die Einfuhr der Gegenstände, die vom Anmelder im Anschluß an die Einfuhr unmittelbar zur Ausführung von innergemeinschaftlichen Lieferungen (Art. 7) verwendet werden; der Anmelder hat das Vorliegen der Voraussetzungen des Art. 7 buchmäßig nachzuweisen. Die Befreiung ist nur anzuwenden, wenn derjenige, für dessen Unternehmen der Gegenstand eingeführt worden ist, die anschließende innergemeinschaftliche Lieferung tätigt.
