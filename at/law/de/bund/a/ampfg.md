@@ -13,32 +13,32 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40104473","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40124843","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gebarung Arbeitsmarktpolitik**
-§1. (1) Durch die Einnahmen aus
-- 1. den Beiträgen der Dienstgeber und Versicherten gemäß §2 in Verbindung mit §3,
+§ 1. (1) Durch die Einnahmen aus
+- 1. den Beiträgen der Dienstgeber und Versicherten gemäß § 2 in Verbindung mit § 3,
 - 2. vom Bundesminister für Wirtschaft und Arbeit bereitgestellten Mitteln des Europäischen Sozialfonds für Gemeinschaftsinitiativen,
-- 3. den Beiträgen der Dienstgeber gemäß den §§5b und 5c,
-- 4. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß §13j Abs.3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr.414/1972,
+- 3. den Beiträgen der Dienstgeber gemäß den §§ 5b und 5c,
+- 4. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß § 13j Abs. 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972,
 - 5. sonstigen bundesgesetzlich vorgesehenen Beiträgen und
-- 6. sonstigen zur Verfügung gestellten Mitteln sind die Ausgaben gemäß Abs.2 zu bestreiten.
-(2) Die Einnahmen gemäß Abs.1 sind für folgende Ausgaben zu verwenden:
-- 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice [§41 Abs.1 des Arbeitsmarktservicegesetzes (AMSG)], BGBl. Nr.313/1994,
-- 2. für finanzielle Leistungen gemäß dem 2. Teil, 3. Hauptstück AMSG und gemäß den §§19c und 19e des Berufsausbildungsgesetzes (BAG), BGBl. Nr.142/1969,
+- 6. sonstigen zur Verfügung gestellten Mitteln sind die Ausgaben gemäß Abs. 2 zu bestreiten.
+(2) Die Einnahmen gemäß Abs. 1 sind für folgende Ausgaben zu verwenden:
+- 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice [§ 41 Abs. 1 des Arbeitsmarktservicegesetzes (AMSG)], BGBl. Nr. 313/1994,
+- 2. für finanzielle Leistungen gemäß dem 2. Teil, 3. Hauptstück AMSG und gemäß den §§ 19c und 19e des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969,
 - 3. für Leistungen nach dem AlVG,
-- 4. für Leistungen nach dem Sonderunterstützungsgesetz (SUG), BGBl. Nr.642/1973,
-- 5. für Kurzarbeitsbeihilfen nach dem Arbeitsmarktförderungsgesetz (AMFG), BGBl. Nr.31/1969,
+- 4. für Leistungen nach dem Sonderunterstützungsgesetz (SUG), BGBl. Nr. 642/1973,
+- 5. für Kurzarbeitsbeihilfen nach dem Arbeitsmarktförderungsgesetz (AMFG), BGBl. Nr. 31/1969,
 - 6. für Kostenersätze für die Durchführung und Auswertung statistischer Erhebungen über Arbeitskräfte,
-- 7. für Leistungen gemäß §447g Abs.3 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr.189/1955,
-- 8. für Ersatzleistungen an das Arbeitsmarktservice gemäß §48 Abs.5 AMSG,
-- 9. für Aufwendungen des Bundesministers für Wirtschaft und Arbeit gemäß §59 AMSG bis zum Höchstausmaß von 0,25vH der Einnahmen gemäß Abs.1 Z1,
-- 10. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz (BSchEG), BGBl. Nr.129/1957,
-- 11. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß §6 Abs.1,
-- 12. für die Abgeltung der Personal- und Sachaufwendungen der Versicherungsträger und des Hauptverbandes der Sozialversicherungsträger nach dem Dienstleistungsscheckgesetz (DLSG), BGBl.I Nr.45/2005,
-- 13. für Beiträge nach §7 Abs.6a des Betrieblichen Mitarbeiter- und Selbständigen-Vorsorgegesetzes (BMSVG), BGBl.I Nr.100/2002, und nach §39k des Landarbeitsgesetzes1984, BGBl. Nr.287, für Bezieher von Weiterbildungsgeld und
+- 7. für Leistungen gemäß § 447g Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955,
+- 8. für Ersatzleistungen an das Arbeitsmarktservice gemäß § 48 Abs. 5 AMSG,
+- 9. für Aufwendungen des Bundesministers für Wirtschaft und Arbeit gemäß § 59 AMSG bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
+- 10. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz (BSchEG), BGBl. Nr. 129/1957,
+- 11. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 1,
+- 12. für die Abgeltung der Personal- und Sachaufwendungen der Versicherungsträger und des Hauptverbandes der Sozialversicherungsträger nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005,
+- 13. für Beiträge nach § 7 Abs. 6a des Betrieblichen Mitarbeiter- und Selbständigen-Vorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, und nach § 39k des Landarbeitsgesetzes 1984, BGBl. Nr. 287, für Bezieher von Weiterbildungsgeld und
 - 14. für sonstige in diesem Bundesgesetz vorgesehene Überweisungen.
-(3) Kurzarbeitsbeihilfen nach dem AMFG und Beihilfen nach dem AMSG können aus dem für Leistungen nach dem Arbeitslosenversicherungsgesetz1977 vorgesehenen Aufwand bedeckt werden.
+(3) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden. Sonstige Beihilfen nach dem AMSG wie insbesondere Aktivierungsbeihilfen können aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand bedeckt werden.
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
 ## § 2
@@ -187,3 +187,9 @@ language_status: "official"
 § 12. (1) § 1 Abs. 1 Z 3 und § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 gelten weiterhin für Rückflüsse gemäß § 52 KGG.
 (2) § 1 Abs. 1 Z 4 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 gelten weiterhin für die Kostenbeteiligung der Gemeinden zur Sondernotstandshilfe auf Grund von Leistungen an Elternteile, die vor dem 1. Jänner 2002 gemäß § 39 AlVG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 oder ab dem 1. Jänner 2002 gemäß § 80 Abs. 11 AlVG in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 in Verbindung mit § 39 AlVG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 erbracht wurden.
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40124845","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Finanzielle Bedeckung von Aktivierungsbeihilfen und Beihilfen bei Kurzarbeit**
+§ 13. In den Jahren 2011 bis 2014 sind Ausgaben für Aktivierungsbeihilfen gemäß § 37d AMSG jeweils bis zu einer Obergrenze von 56 Mio. € und Ausgaben für Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG wie Ausgaben nach dem AlVG zu behandeln.
