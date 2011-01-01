@@ -180,13 +180,13 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (3) Der Verfassungsgerichtshof verfaßt nach Abschluß eines jeden Jahres einen Bericht über seine Tätigkeit und die hiebei gesammelten Erfahrungen und teilt diesen Bericht dem Bundeskanzler mit.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40054255","since":"2004-08-01","amended_by":"BGBl. I Nr. 89/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40123226","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
 **2. Teil**
 **Verfahren vor dem Verfassungsgerichtshof**
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
-§ 15. (1) Die an den Verfassungsgerichtshof gemäß den Art. 126a, 127c, 137 bis 145, 148f und 148i B-VG gerichteten Anträge sind schriftlich zu stellen.
+§ 15. (1) Die an den Verfassungsgerichtshof gemäß den Art. 126a, 127c Z 1, 137 bis 145, 148f und 148i B-VG gerichteten Anträge sind schriftlich zu stellen.
 (2) Der Antrag hat zu enthalten die Bezugnahme auf den Artikel des Bundes-Verfassungsgesetzes, auf Grund dessen der Verfassungsgerichtshof angerufen wird, die Darstellung des Sachverhaltes, aus dem der Antrag hergeleitet wird, und ein bestimmtes Begehren.
 
 ## § 16
@@ -203,7 +203,7 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (4) Die Eingaben können auch Rechtsausführungen enthalten.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40095748","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 17a","id":"NOR40124391","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 17a. Für Anträge gemäß § 15 Abs. 1 einschließlich der Beilagen ist nach Maßgabe der folgenden Bestimmungen eine Eingabengebühr zu entrichten:
 - 1. Die Gebühr beträgt 220 Euro. Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, die Eingabengebühr im Einvernehmen mit dem Hauptausschuss des Nationalrates durch Verordnung neu festzusetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2005 oder ein an dessen Stelle tretender Index gegenüber der für Jänner 2008 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10% geändert hat. Der neue Betrag ist aus dem im ersten Satz genannten Betrag im Verhältnis der Veränderung der für Jänner 2008 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf ganze zehn Euro auf- oder abzurunden.
@@ -262,9 +262,9 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (2) Die Verlegung wird durch den Gerichtshof beschlossen, wenn dieser versammelt ist, sonst von dem Präsidenten verfügt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40045930","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 22","id":"NOR40123227","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
-§ 22. Der Präsident ordnet die Verhandlung an. Sie ist durch Anschlag an der Amtstafel und im “Amtsblatt zur Wiener Zeitung” vorher kundzumachen.
+§ 22. Der Präsident ordnet die Verhandlung an. Sie ist an der Amtstafel und im “Amtsblatt zur Wiener Zeitung” vorher kundzumachen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12004577","since":"1953-07-05"} -->
@@ -347,18 +347,16 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (2) Insbesondere finden die Bestimmungen dieser Gesetze auch auf die Berechnung von Fristen Anwendung; die Tage des Postenlaufes werden in die Fristen nicht eingerechnet.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40045933","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 36","id":"NOR40123228","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
-§ 36. Für Exekutionen, die auf Grund des Art. 126a, des Art. 127c oder des Art. 137 B-VG durchzuführen sind, bildet das Erkenntnis des Verfassungsgerichtshofes den Exekutionstitel.
+§ 36. Für Exekutionen, die auf Grund des Art. 126a, des Art. 127c Z 1 oder des Art. 137 B-VG durchzuführen sind, bildet das Erkenntnis des Verfassungsgerichtshofes den Exekutionstitel.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40045934","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 36a","id":"NOR40123230","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
 **2. Hauptstück**
 **Besondere Bestimmungen**
-**A. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes**
-**oder einer dem Rechnungshof gleichartigen Einrichtung eines Landes**
-**regeln (Art. 126a und Art. 127c des Bundes-Verfassungsgesetzes)**
+**A. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes oder einer dem Rechnungshof gleichartigen Einrichtung eines Landes regeln (Art. 126a und Art. 127c Z 1 des Bundes-Verfassungsgesetzes)**
 § 36a. (1) Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträger (Art. 121 Abs. 1 B-VG) über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, können der Rechnungshof sowie in Angelegenheiten der Bundesgebarung die Bundesregierung und in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung die Landesregierung den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen. Eine Meinungsverschiedenheit liegt vor, wenn ein Rechtsträger die Zuständigkeit des Rechnungshofes zur Gebarungsüberprüfung ausdrücklich bestreitet oder die Gebarungsüberprüfung tatsächlich nicht zuläßt, oder aber der Rechnungshof sich weigert, besondere Akte der Gebarungsüberprüfung durchzuführen.
 (2) Ein Antrag ist nicht mehr zulässig, wenn seit dem Auftreten der Meinungsverschiedenheit ein Jahr vergangen ist.
 
