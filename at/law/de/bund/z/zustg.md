@@ -184,12 +184,12 @@ language_status: "official"
 § 21. Dem Empfänger zu eigenen Handen zuzustellende Dokumente dürfen nicht an einen Ersatzempfänger zugestellt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40096036","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40124488","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Zustellnachweis**
 § 22. (1) Die Zustellung ist vom Zusteller auf dem Zustellnachweis (Zustellschein, Rückschein) zu beurkunden.
 (2) Der Übernehmer des Dokuments hat die Übernahme auf dem Zustellnachweis durch seine Unterschrift unter Beifügung des Datums und, wenn er nicht der Empfänger ist, seines Naheverhältnisses zu diesem zu bestätigen. Verweigert er die Bestätigung, so hat der Zusteller die Tatsache der Verweigerung, das Datum und gegebenenfalls das Naheverhältnis des Übernehmers zum Empfänger auf dem Zustellnachweis zu vermerken. Der Zustellnachweis ist der Behörde unverzüglich zu übersenden.
-(3) An die Stelle der Übersendung des Zustellnachweises kann die elektronische Übermittlung einer Kopie treten, wenn die Behörde dies nicht durch einen entsprechenden Vermerk auf dem Zustellnachweis ausgeschlossen hat. Das Original des Zustellnachweises ist mindestens drei Monate nach Übermittlung aufzubewahren und der Behörde auf deren Verlangen unverzüglich zu übersenden.
+(3) An die Stelle der Übersendung des Zustellnachweises kann die elektronische Übermittlung einer Kopie des Zustellnachweises oder der sich daraus ergebenden Daten treten, wenn die Behörde dies nicht durch einen entsprechenden Vermerk auf dem Zustellnachweis ausgeschlossen hat. Das Original des Zustellnachweises ist mindestens fünf Jahre nach Übermittlung aufzubewahren und der Behörde auf deren Verlangen unverzüglich zu übersenden.
 (4) Liegen die technischen Voraussetzungen dafür vor, so kann die Beurkundung der Zustellung auch elektronisch erfolgen. In diesem Fall hat der Übernehmer auf einer technischen Vorrichtung zu unterschreiben; an die Stelle der Unterschriftsleistung kann auch die Identifikation und Authentifizierung mit der Bürgerkarte (§ 2 Z 10 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) treten. Die die Beurkundung der Zustellung betreffenden Daten sind der Behörde unverzüglich zu übermitteln.
 
 ## § 23
@@ -233,26 +233,26 @@ ausgefolgt werden. Die Ausfolgung ist von der Behörde bzw. von der Dienststelle
 (2) Die Zustellung gilt als am dritten Werktag nach der Übergabe an das Zustellorgan bewirkt. Im Zweifel hat die Behörde die Tatsache und den Zeitpunkt der Zustellung von Amts wegen festzustellen. Die Zustellung wird nicht bewirkt, wenn sich ergibt, dass der Empfänger wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40096042","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 27","id":"NOR40124489","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ausstattung der Dokumente; Zustellformulare; Zustellnachweise**
 § 27. Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere Bestimmungen über
 - 1. die Ausstattung der zuzustellenden Dokumente,
 - 2. die bei der Zustellung zu verwendenden Formulare und
-- 3. die für die elektronische Übermittlung einer Kopie des Zustellnachweises sowie für die Speicherung und Übermittlung der die Beurkundung der Zustellung betreffenden Daten erforderlichen technischen Voraussetzungen
+- 3. die für die elektronische Übermittlung gemäß § 22 Abs. 3 sowie für die Speicherung und Übermittlung der die Beurkundung der Zustellung betreffenden Daten erforderlichen technischen Voraussetzungen
 zu erlassen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40096043","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 28","id":"NOR40124490","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **3. Abschnitt**
 **Elektronische Zustellung**
 **Anwendungsbereich**
 § 28. (1) Soweit die für das Verfahren geltenden Vorschriften nicht anderes bestimmen, ist eine elektronische Zustellung nach den Bestimmungen dieses Abschnitts vorzunehmen.
-(2) Die elektronische Zustellung der Gerichte richtet sich nach den §§ 89a ff des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896.
+(2) Die elektronische Zustellung der Gerichte richtet sich nach den §§ 89a ff des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40096044","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 29","id":"NOR40124491","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Leistungen der Zustelldienste**
 § 29. (1) Jeder Zustelldienst hat nach den näheren Bestimmungen dieses Bundesgesetzes die Zustellung behördlicher Dokumente an seine Kunden vorzunehmen (Zustellleistung). Die Zustellleistung umfasst folgende, nach dem jeweiligen Stand der Technik zu erbringende Leistungen:
@@ -269,7 +269,8 @@ an den Ermittlungs- und Zustelldienst;
 - 7. die Protokollierung von Daten im Sinn des § 35 Abs. 3 vierter Satz und die Übermittlung dieser Daten an die Behörde;
 - 8. die unverzügliche Verständigung der Behörde, wenn ein Dokument nicht abgeholt wird;
 - 9. die Beratung des Empfängers, wenn bei der Abholung von Dokumenten technische Probleme auftreten;
-- 10. die Erstellung von Ausdrucken oder Kopien des zuzustellenden Dokuments auf Papier oder Kopien dieses Dokuments auf Datenträgern sowie die Übermittlung dieser Ausdrucke und Datenträger an den Empfänger auf dessen Verlangen.
+- 10. die Erstellung von Ausdrucken oder Kopien des zuzustellenden Dokuments auf Papier oder Kopien dieses Dokuments auf Datenträgern sowie die Übermittlung dieser Ausdrucke und Datenträger an den Empfänger auf dessen Verlangen;
+- 11. sofern der Zustelldienst diese Leistung anbietet, die Weiterleitung eines zuzustellenden Dokuments zur elektronischen Übermittlung nach den §§ 89a ff GOG auf Verlangen des Empfängers sowie die Mitteilung an die Behörde, wann das zuzustellende Dokument in den elektronischen Verfügungsbereich des Empfängers (§ 89d GOG) gelangt ist.
 Die Behörde hat für die Erbringung der Leistungen gemäß Z 1 bis 9 ein Entgelt zu entrichten, dessen Höhe dem Entgelt entspricht, das dem Zuschlagsempfänger gemäß § 32 Abs. 1 für die Erbringung dieser Leistungen zusteht. Das Entgelt für die Erbringung der Leistung gemäß Z 10 ist vom Empfänger zu entrichten.
 (2) Einer der Zustelldienste hat außerdem folgende Leistungen zu erbringen:
 - 1. die Speicherung der gemäß Abs. 1 Z 1 weitergeleiteten Daten,
@@ -306,22 +307,22 @@ Die Behörde hat für die Erbringung der Verrechnungsleistung ein Entgelt zu ent
 (2) In Zeiträumen, in denen die Leistungen gemäß § 29 Abs. 2 nicht von einem Ermittlungs- und Zustelldienst erbracht werden, sind sie durch einen beim Bundeskanzleramt eingerichteten Übergangszustelldienst zu erbringen. Der Übergangszustelldienst kann auch Leistungen gemäß § 29 Abs. 1 erbringen und nachweisliche Zusendungen im Auftrag von Privaten gemäß § 29 Abs. 3 vornehmen; er unterliegt nicht der Aufsicht gemäß § 31. Die Leistungen gemäß § 29 Abs. 1 Z 1 bis 9 und Abs. 2 sind unentgeltlich zu erbringen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40096048","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40124492","since":"2011-01-01"} -->
 
 **An- und Abmeldung**
-§ 33. (1) Die Anmeldung bei einem Zustelldienst kann nur unter Verwendung der Bürgerkarte (§ 2 Z 10 E GovG) erfolgen. Jeder Zustelldienst hat im Internet ein elektronisches Verfahren für die Anmeldung bereitzustellen. Bei der Anmeldung sind folgende Daten zu speichern:
+§ 33. (1) Die Anmeldung bei einem Zustelldienst kann nur unter Verwendung der Bürgerkarte (§ 2 Z 10 E-GovG) erfolgen. Sofern es sich beim Kunden nicht um eine natürliche Person handelt, kann an die Stelle der Anmeldung mit der Bürgerkarte auch die Übermittlung der Daten aus dem elektronischen Rechtsverkehr (§§ 89a ff GOG) treten, die zu seinem Anschriftcode gespeichert und zum Nachweis der eindeutigen Identität geeignet sind. Jeder Zustelldienst hat im Internet ein elektronisches Verfahren für die Anmeldung bereitzustellen. Bei der Anmeldung sind folgende Daten zu speichern:
 - 1. Name bzw. Bezeichnung des Kunden,
 - 2. bei natürlichen Personen das Geburtsdatum,
 - 3. die zur eindeutigen Identifikation des Kunden im Bereich „Zustellwesen“ erforderlichen Daten:
-  - a) bei natürlichen Personen das bereichsspezifische Personenkennzeichen (§ 9 E GovG),
-  - b) sonst die Stammzahl (§ 6 E GovG),
+  - a) bei natürlichen Personen das bereichsspezifische Personenkennzeichen (§ 9 E-GovG),
+  - b) sonst die Stammzahl (§ 6 E-GovG),
 - 4. eine elektronische Adresse, an die die Verständigungen gemäß § 35 Abs. 1 und 2 erster Satz übermittelt werden können,
 - 5. gegebenenfalls eine inländische Abgabestelle, an die die Verständigungen gemäß § 35 Abs. 2 übermittelt werden können,
 - 6. Angaben des Kunden darüber, welche Formate die zuzustellenden Dokumente aufweisen müssen, damit er zu ihrer Annahme bereit ist, und
 - 7. Angaben des Kunden, die für eine allfällige inhaltliche Verschlüsselung der zuzustellenden Dokumente erforderlich sind.
 Wurde als weitere Leistung im Sinne des § 29 Abs. 3 vereinbart, dass die Verständigungen gemäß § 35 an mehrere elektronische Adressen oder mehrere Abgabestellen zu übermitteln sind, sind alle Adressen zu speichern.
 (2) Der Kunde hat Änderungen der in Abs. 1 genannten Daten dem Zustelldienst unverzüglich bekanntzugeben. Darüber hinaus kann er dem Zustelldienst mitteilen, dass die Zustellung innerhalb bestimmter Zeiträume ausgeschlossen sein soll.
-(3) Die Abmeldung von einem Zustelldienst kann unter Verwendung der Bürgerkarte (§ 2 Z 10 E GovG) oder durch eine vom Kunden unterschriebene schriftliche Erklärung erfolgen. Sie wird mit ihrem Einlangen beim Zustelldienst wirksam.
+(3) Die Abmeldung von einem Zustelldienst kann unter Verwendung der Bürgerkarte (§ 2 Z 10 E-GovG) oder durch eine vom Kunden unterschriebene schriftliche Erklärung erfolgen. Sie wird mit ihrem Einlangen beim Zustelldienst wirksam.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40096049","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
@@ -335,7 +336,7 @@ Liegen diese Voraussetzungen vor, so sind die Informationen gemäß § 33 Abs. 1
 (3) Bei der Auswahl zwischen mehreren in Betracht kommenden Zustelldiensten ist jenen der Vorzug zu geben, gegenüber denen der Empfänger Angaben über die inhaltliche Verschlüsselung (§ 33 Abs. 1 Z 7) gemacht hat.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40096050","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 35","id":"NOR40124493","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Zustellung mit Zustellnachweis durch einen Zustelldienst**
 § 35. (1) Der Zustelldienst hat den Empfänger unverzüglich davon zu verständigen, dass ein Dokument für ihn zur Abholung bereitliegt. Diese elektronische Verständigung ist an die dem Zustelldienst bekanntgegebene elektronische Adresse des Empfängers zu versenden. Hat der Empfänger dem Zustelldienst mehrere solcher Adressen bekanntgegeben, so ist die elektronische Verständigung an alle Adressen zu versenden; für die Berechnung der Frist gemäß Abs. 2 erster Satz ist der Zeitpunkt der frühesten Versendung maßgeblich. Die elektronische Verständigung hat jedenfalls folgende Angaben zu enthalten:
@@ -352,6 +353,7 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 (6) Hat der Empfänger dem Zustelldienst keine Abgabestelle bekanntgegeben, so gilt die Zustellung als am ersten Werktag nach der Versendung der zweiten elektronischen Verständigung bewirkt. Sie gilt als nicht bewirkt, wenn sich ergibt, dass die erste elektronische Verständigung im Zeitpunkt der Versendung der zweiten nicht beim Empfänger eingelangt war, doch wird sie mit dem dem Einlangen einer der beiden elektronischen Verständigungen folgenden Tag innerhalb der Abholfrist (Abs. 1 Z 3) wirksam.
 (7) Hat der Empfänger dem Zustelldienst eine Abgabestelle bekanntgegeben, so gilt die Zustellung als am dritten Werktag nach der Versendung der Verständigung an die Abgabestelle bewirkt. Sie gilt als nicht bewirkt, wenn sich ergibt, dass der Empfänger von den elektronischen Verständigungen keine Kenntnis hatte und wegen Abwesenheit von der Abgabestelle vom Vorgang der Zustellung der Verständigung an der Abgabestelle nicht rechtzeitig Kenntnis erlangen konnte, doch wird sie mit dem der Rückkehr an die Abgabestelle folgenden Tag innerhalb der Abholfrist (Abs. 1 Z 3) wirksam.
 (8) Wurde dieselbe elektronische Verständigung an mehrere elektronische Adressen oder dieselbe Verständigung an mehrere Abgabestellen versendet, so sind die Zeitpunkte der frühesten Versendung bzw. des frühesten Einlangens maßgeblich. Bei Zweifeln, ob oder wann eine elektronische Verständigung beim Empfänger eingelangt oder eine Verständigung zugestellt worden ist, hat die Behörde die Tatsache und den Zeitpunkt des Einlangens bzw. der Zustellung von Amts wegen festzustellen.
+(9) Leitet der Zustelldienst ein zuzustellendes Dokument zur elektronischen Übermittlung nach den §§ 89a ff GOG weiter, ist die Zustellung nach diesen Bestimmungen vorzunehmen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40096051","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->

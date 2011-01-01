@@ -839,12 +839,12 @@ Soweit in diesem Gesetze nichts anderes angeordnet ist, haben auch im Executions
 (2) Akte und Urkunden sind für vollstreckbar zu erklären, wenn die Akte und Urkunden nach den Bestimmungen des Staates, in dem sie errichtet wurden, vollstreckbar sind und die Gegenseitigkeit durch Staatsverträge oder durch Verordnungen verbürgt ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12038101","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 80","id":"NOR40124511","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§. 80.
+**§. 80.**
 Einem Antrag auf Vollstreckbarerklärung, der sich auf ein Erkenntnis eines ausländischen Gerichts oder einer sonstigen Behörde, auf einen vor diesen geschlossenen Vergleich oder auf eine ausländische öffentliche Urkunde gründet, ist überdies nur dann stattzugeben:
 - 1. wenn die Rechtssache nach Maßgabe der im Inlande über die Zuständigkeit geltenden Bestimmungen im auswärtigen Staate anhängig gemacht werden konnte;
-- 2. wenn die Ladung oder Verfügung, durch die das Verfahren vor dem auswärtigen Gerichte oder der auswärtigen Behörde eingeleitet wurde, der Person, wider welche Execution geführt werden soll, entweder in dem betreffenden auswärtigen Gebiete oder mittels Gewährung der Rechtshilfe in einem anderen Staatsgebiete oder im Inlande zu eigenen Handen zugestellt wurde;
+- 2. wenn die Ladung oder Verfügung, durch die das Verfahren vor dem auswärtigen Gerichte oder der auswärtigen Behörde eingeleitet wurde, der Person, wider welche Execution geführt werden soll, entweder in dem betreffenden auswärtigen Gebiete oder mittels Gewährung der Rechtshilfe in einem anderen Staatsgebiete oder im Inlande nach den für die Zustellung von Klagen geltenden Vorschriften zugestellt wurde;
 - 3. wenn das Erkenntnis gemäß dem darüber vorliegenden Zeugnisse der ausländischen Gerichts- oder sonstigen Behörde nach dem für letztere geltenden Rechte einem die Vollstreckbarkeit hemmenden Rechtszuge nicht mehr unterliegt.
 
 ## § 81

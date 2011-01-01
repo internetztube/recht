@@ -197,8 +197,9 @@ language_status: "official"
 <!-- {"label":"§ 21","id":"NOR40124583","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher**
-§21. (1) Begeht jemand eine Tat, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht ist, und kann er nur deshalb nicht bestraft werden, weil er sie unter dem Einfluß eines die Zurechnungsfähigkeit ausschließenden Zustandes (§11) begangen hat, der auf einer geistigen oder seelischen Abartigkeit von höherem Grad beruht, so hat ihn das Gericht in eine Anstalt für geistig abnorme Rechtsbrecher einzuweisen, wenn nach seiner Person, nach seinem Zustand und nach der Art der Tat zu befürchten ist, daß er sonst unter dem Einfluß seiner geistigen oder seelischen Abartigkeit eine mit Strafe bedrohte Handlung mit schweren Folgen begehen werde.
+§ 21. (1) Begeht jemand eine Tat, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht ist, und kann er nur deshalb nicht bestraft werden, weil er sie unter dem Einfluß eines die Zurechnungsfähigkeit ausschließenden Zustandes (§ 11) begangen hat, der auf einer geistigen oder seelischen Abartigkeit von höherem Grad beruht, so hat ihn das Gericht in eine Anstalt für geistig abnorme Rechtsbrecher einzuweisen, wenn nach seiner Person, nach seinem Zustand und nach der Art der Tat zu befürchten ist, daß er sonst unter dem Einfluß seiner geistigen oder seelischen Abartigkeit eine mit Strafe bedrohte Handlung mit schweren Folgen begehen werde.
 (2) Liegt eine solche Befürchtung vor, so ist in eine Anstalt für geistig abnorme Rechtsbrecher auch einzuweisen, wer, ohne zurechnungsunfähig zu sein, unter dem Einfluß seiner geistigen oder seelischen Abartigkeit von höherem Grad eine Tat begeht, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht ist. In einem solchen Fall ist die Unterbringung zugleich mit dem Ausspruch über die Strafe anzuordnen.
+(3) Als Anlasstaten im Sinne der Abs. 1 und 2 kommen mit Strafe bedrohte Handlungen gegen fremdes Vermögen nicht in Betracht, es sei denn, sie wurden unter Anwendung von Gewalt gegen eine Person oder unter Drohung mit einer gegenwärtigen Gefahr für Leib oder Leben (§ 89) begangen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12029564","since":"1975-01-01"} -->
@@ -412,18 +413,18 @@ so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 untersch
 **Fünfter Abschnitt**
 **Bedingte Strafnachsicht und bedingte Entlassung, Weisungen und Bewährungshilfe**
 **Bedingte Strafnachsicht**
-§43. (1) Wird ein Rechtsbrecher zu einer zwei Jahre nicht übersteigenden Freiheitsstrafe oder zu einer Geldstrafe verurteilt, so hat ihm das Gericht die Strafe unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren bedingt nachzusehen, wenn anzunehmen ist, daß die bloße Androhung der Vollziehung allein oder in Verbindung mit anderen Maßnahmen genügen werde, um ihn von weiteren strafbaren Handlungen abzuhalten, und es nicht der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Dabei sind insbesondere die Art der Tat, die Person des Rechtsbrechers, der Grad seiner Schuld, sein Vorleben und sein Verhalten nach der Tat zu berücksichtigen.
+§ 43. (1) Wird ein Rechtsbrecher zu einer zwei Jahre nicht übersteigenden Freiheitsstrafe verurteilt, so hat ihm das Gericht die Strafe unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren bedingt nachzusehen, wenn anzunehmen ist, daß die bloße Androhung der Vollziehung allein oder in Verbindung mit anderen Maßnahmen genügen werde, um ihn von weiteren strafbaren Handlungen abzuhalten, und es nicht der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Dabei sind insbesondere die Art der Tat, die Person des Rechtsbrechers, der Grad seiner Schuld, sein Vorleben und sein Verhalten nach der Tat zu berücksichtigen.
 (2) Wird die Nachsicht nicht widerrufen, so ist die Strafe endgültig nachzusehen. Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt ist, sind in einem solchen Fall ab Rechtskraft des Urteils zu berechnen.
 
 ## § 43a
 <!-- {"label":"§ 43a","id":"NOR40124585","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Bedingte Nachsicht eines Teiles der Strafe**
-§43a. (1) Wird auf eine Geldstrafe erkannt und treffen die Voraussetzungen des §43 auf einen Teil der Strafe zu, so hat das Gericht diesen Teil bedingt nachzusehen.
-(2) Wäre auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren zu erkennen und liegen nicht die Voraussetzungen für eine bedingte Nachsicht der ganzen Strafe vor, so ist an Stelle eines Teiles der Freiheitsstrafe auf eine Geldstrafe bis zu 360 Tagessätzen zu erkennen, wenn im Hinblick darauf der verbleibende Teil der Freiheitsstrafe nach §43 bedingt nachgesehen werden kann.
-(3) Wird auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren erkannt und kann, insbesondere im Hinblick auf frühere Verurteilungen des Rechtsbrechers, weder die ganze Strafe bedingt nachgesehen noch nach Abs.2 vorgegangen werden, so ist unter den Voraussetzungen des §43 ein Teil der Strafe bedingt nachzusehen. Der nicht bedingt nachgesehene Teil der Strafe muß mindestens einen Monat und darf nicht mehr als ein Drittel der Strafe betragen.
-(4) Wird auf eine Freiheitsstrafe von mehr als zwei, aber nicht mehr als drei Jahren erkannt und besteht eine hohe Wahrscheinlichkeit, daß der Rechtsbrecher keine weiteren strafbaren Handlungen begehen werde, so ist unter den Voraussetzungen des §43 ein Teil der Strafe bedingt nachzusehen. Abs.3 letzter Satz ist anzuwenden.
-(5) (Anm.: aufgehoben durch BGBl.I Nr.105/1997)
+§ 43a. (1) Wird auf eine Geldstrafe erkannt und treffen die Voraussetzungen des § 43 auf einen Teil der Strafe zu, so hat das Gericht diesen Teil, höchstens jedoch deren Hälfte, bedingt nachzusehen.
+(2) Wäre auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren zu erkennen und liegen nicht die Voraussetzungen für eine bedingte Nachsicht der ganzen Strafe vor, so ist an Stelle eines Teiles der Freiheitsstrafe auf eine Geldstrafe bis zu 360 Tagessätzen zu erkennen, wenn im Hinblick darauf der verbleibende Teil der Freiheitsstrafe nach § 43 bedingt nachgesehen werden kann.
+(3) Wird auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren erkannt und kann, insbesondere im Hinblick auf frühere Verurteilungen des Rechtsbrechers, weder die ganze Strafe bedingt nachgesehen noch nach Abs. 2 vorgegangen werden, so ist unter den Voraussetzungen des § 43 ein Teil der Strafe bedingt nachzusehen. Der nicht bedingt nachgesehene Teil der Strafe muß mindestens einen Monat und darf nicht mehr als ein Drittel der Strafe betragen.
+(4) Wird auf eine Freiheitsstrafe von mehr als zwei, aber nicht mehr als drei Jahren erkannt und besteht eine hohe Wahrscheinlichkeit, daß der Rechtsbrecher keine weiteren strafbaren Handlungen begehen werde, so ist unter den Voraussetzungen des § 43 ein Teil der Strafe bedingt nachzusehen. Abs. 3 letzter Satz ist anzuwenden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 105/1997)
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12039037","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -881,8 +882,8 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 § 88. (1) Wer fahrlässig einen anderen am Körper verletzt oder an der Gesundheit schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 (2) Trifft den Täter kein schweres Verschulden und ist entweder
 - 1. die verletzte Person mit dem Täter in auf- oder absteigender Linie verwandt oder verschwägert oder sein Ehegatte, sein eingetragener Partner, sein Bruder oder seine Schwester oder nach § 72 Abs. 2 wie ein Angehöriger des Täters zu behandeln,
-- 2. der Täter ein Angehöriger eines gesetzlich geregelten Gesundheitsberufes, die Körperverletzung oder Gesundheitsschädigung in Ausübung seines Berufes zugefügt worden und aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit von mehr als vierzehntägiger Dauer erfolgt oder
-- 3. aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit einer anderen Person von mehr als dreitägiger Dauer erfolgt,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 111/2010)
+- 3. aus der Tat keine Gesundheitsschädigung oder Berufsunfähigkeit einer anderen Person von mehr als vierzehntägiger Dauer erfolgt,
 so ist der Täter nach Abs. 1 nicht zu bestrafen.
 (3) In den im § 81 Abs. 1 Z 1 bis 3 bezeichneten Fällen ist der Täter mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (4) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen, in den im § 81 Abs. 1 Z 1 bis 3 bezeichneten Fällen aber mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
@@ -2048,8 +2049,9 @@ auf eine Weise Unfug treibt, die geeignet ist, berechtigtes Ärgernis zu erregen
 <!-- {"label":"§ 198","id":"NOR40124587","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verletzung der Unterhaltspflicht**
-§198. (1) Wer seine im Familienrecht begründete Unterhaltspflicht gröblich verletzt und dadurch bewirkt, daß der Unterhalt oder die Erziehung des Unterhaltsberechtigten gefährdet wird oder ohne Hilfe von anderer Seite gefährdet wäre, ist mit Freiheitsstrafe bis zu sechs Monaten zu bestrafen. Seine Unterhaltspflicht verletzt insbesondere auch, wer es unterläßt, einem Erwerb nachzugehen, der ihm die Erfüllung dieser Pflicht ermöglichen würde.
-(2) Ist der Täter rückfällig (§39) oder hat die Tat die Verwahrlosung oder eine beträchtliche Schädigung der Gesundheit oder der körperlichen oder geistigen Entwicklung des Unterhaltsberechtigten zur Folge, so ist der Täter mit Freiheitsstrafe bis zu zwei Jahren, hat die Tat aber den Tod des Unterhaltsberechtigten zur Folge, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+§ 198. (1) Wer seine im Familienrecht begründete Unterhaltspflicht gröblich verletzt und dadurch bewirkt, daß der Unterhalt oder die Erziehung des Unterhaltsberechtigten gefährdet wird oder ohne Hilfe von anderer Seite gefährdet wäre, ist mit Freiheitsstrafe bis zu sechs Monaten zu bestrafen. Seine Unterhaltspflicht verletzt insbesondere auch, wer es unterläßt, einem Erwerb nachzugehen, der ihm die Erfüllung dieser Pflicht ermöglichen würde.
+(2) Ist der Täter rückfällig (§ 39) oder hat die Tat die Verwahrlosung oder eine beträchtliche Schädigung der Gesundheit oder der körperlichen oder geistigen Entwicklung des Unterhaltsberechtigten zur Folge, so ist der Täter mit Freiheitsstrafe bis zu zwei Jahren, hat die Tat aber den Tod des Unterhaltsberechtigten zur Folge, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(3) Der Täter ist nicht nach Abs. 1 zu bestrafen, wenn er bis zum Schluss der Verhandlung die vom Verfolgungsantrag umfassten Unterhaltsbeträge zur Gänze bezahlt.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12029748","since":"1975-01-01"} -->

@@ -319,9 +319,12 @@ language_status: "official"
 - 1. Straftaten, die mit einer ein Jahr übersteigenden Freiheitsstrafe bedroht sind,
 - 2. der im § 30 Abs. 1 Z 1 bis 9 angeführten Vergehen,
 - 3. Straftaten, für die der Einzelrichter des Landesgerichts auf Grund besonderer Bestimmungen zuständig ist.
-(5) Dem Landesgericht als Senat von drei Richtern obliegen
-- 1. die Entscheidung über Rechtsmittel und Rechtsbehelfe gegen Urteile und Beschlüsse des Bezirksgerichts und über einen Kompetenzkonflikt untergeordneter Bezirksgerichte (§ 38),
-- 2. die Entscheidungen über einen Antrag auf Wiederaufnahme nach § 357, soweit nicht das Bezirksgericht zuständig ist, und Beschlüsse nach § 495 in den Fällen, in denen nach § 494a Abs. 2 eine Zuständigkeit des Einzelrichters ausgeschlossen wäre, und
+(5) Dem Einzelrichter des Landesgerichts obliegt das Verfahren über Beschwerden gegen Entscheidungen
+- 1. über die Kosten des Strafverfahrens nach dem 18. Hauptstück und
+- 2. über die Bestimmung der Gebühren der Sachverständigen und Dolmetscher nach dem Gebührenanspruchsgesetz, BGBl. Nr. 136/1975.
+(6) Dem Landesgericht als Senat von drei Richtern obliegt
+- 1. das Verfahren über Rechtsmittel und Rechtsbehelfe gegen Urteile und gegen andere als in Abs. 5 angeführte Beschlüsse des Bezirksgerichts und über einen Kompetenzkonflikt untergeordneter Bezirksgerichte (§ 38),
+- 2. die Entscheidung über einen Antrag auf Wiederaufnahme nach § 357, soweit nicht das Bezirksgericht zuständig ist, und über Beschlüsse nach § 495 in den Fällen, in denen nach § 494a Abs. 2 eine Zuständigkeit des Einzelrichters ausgeschlossen wäre, und
 - 3. die Entscheidung über Anträge auf Fortführung (§ 195).
 
 ## § 32
@@ -344,7 +347,7 @@ language_status: "official"
 - 4. über den Einspruch gegen die Anklageschrift (§ 212),
 - 5. über Kompetenzkonflikte und Delegierungen (§§ 38 und 39) und
 - 6. in Fällen, in denen es auf Grund besonderer Vorschriften zuständig ist.
-(2) Das Oberlandesgericht entscheidet durch einen Senat von drei Richtern.
+(2) Der Einzelrichter des Oberlandesgerichts entscheidet über Beschwerden gegen Entscheidungen über den Pauschalkostenbeitrag gemäß § 196 Abs. 2, über die Kosten des Strafverfahrens nach dem 18. Hauptstück und über die Bestimmung der Gebühren der Sachverständigen und Dolmetscher nach dem GebAG. In den übrigen Fällen entscheidet das Oberlandesgericht durch einen Senat von drei Richtern.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40050493","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -848,8 +851,8 @@ language_status: "official"
 <!-- {"label":"§ 83","id":"NOR40124597","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Arten der Zustellung**
-§ 83. (1) Soweit im Einzelnen nichts anderes bestimmt wird, kann ohne Zustellnachweis zugestellt werden.
-(2) Eine Übermittlung durch Telefax oder im elektronischen Rechtsverkehr nach Maßgabe des § 89a GOG ist einer Zustellung mit Zustellnachweis gleichzuhalten. Durch Telefax übermittelte Dokumente gelten als zugestellt, sobald seine Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Im Zweifel sind die Tatsache und der Zeitpunkt des Einlangens von Amts wegen festzustellen. Die Zustellung gilt nicht als bewirkt, wenn sich ergibt, dass der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 ZustG wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
+§ 83. (1) Soweit im Einzelnen nichts anderes bestimmt wird, ist die Zustellung ohne Zustellnachweis vorzunehmen.
+(2) Eine Übermittlung durch Telefax, im elektronischen Rechtsverkehr nach Maßgabe des § 89a GOG oder durch elektronische Zustelldienste nach den Bestimmungen des 3. Abschnitts des Zustellgesetzes ist einer Zustellung mit Zustellnachweis gleichzuhalten. Durch Telefax übermittelte Dokumente gelten als zugestellt, sobald seine Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Im Zweifel sind die Tatsache und der Zeitpunkt des Einlangens von Amts wegen festzustellen. Die Zustellung gilt nicht als bewirkt, wenn sich ergibt, dass der Empfänger oder dessen Vertreter im Sinne des § 13 Abs. 3 ZustG wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
 (3) Ladungen und Aufforderungen, deren Befolgung durch Beugemittel oder auf andere Weise durchgesetzt werden kann, Erledigungen, deren Zustellung die Frist zur Einbringung eines Rechtsmittels oder eines Rechtsbehelfs an das Gericht auslöst, sowie Ladungen von Privatbeteiligten, Privatanklägern und Subsidiaranklägern zur Hauptverhandlung sind zu eigenen Handen (§ 21 des Zustellgesetzes) zuzustellen. Verteidigern und Rechtsanwälten kann anstatt zu eigenen Handen immer auch mit Zustellnachweis (§§ 13 bis 20 des Zustellgesetzes) zugestellt werden.
 (4) Soweit der Beschuldigte oder ein anderer Beteiligter des Verfahrens durch einen Verteidiger oder eine andere Person vertreten wird, ist diesem Verteidiger oder Vertreter zuzustellen. Die Ladung zur Hauptverhandlung in erster Instanz, das Abwesenheitsurteil sowie Verständigungen und Mitteilungen nach den §§ 200 Abs. 4, 201 Abs. 1 und 4 sowie 203 Abs. 1 und 3 sind dem Angeklagten oder Beschuldigten jedoch immer selbst und zu eigenen Handen zuzustellen.
 (5) Opfern kann durch öffentliche Bekanntmachung zugestellt werden, soweit die Voraussetzungen des § 25 des Zustellgesetzes vorliegen oder schon deren Ausforschung oder die Aufforderung zur Namhaftmachung eines Zustellungsbevollmächtigten (§ 82 Abs. 2) einen dem Beschleunigungsgebot (§ 9) widerstreitenden Verfahrensaufwand bedeuten würde. Die Bekanntmachung ist in die Ediktsdatei (§ 89j Abs. 1 GOG) aufzunehmen, wodurch die Zustellung als bewirkt gilt.
@@ -858,13 +861,13 @@ language_status: "official"
 <!-- {"label":"§ 84","id":"NOR40124598","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Fristen**
-§84. (1) Soweit im Einzelnen nichts anderes bestimmt wird, gilt für die Berechnung der in diesem Gesetz normierten Fristen Folgendes:
+§ 84. (1) Soweit im Einzelnen nichts anderes bestimmt wird, gilt für die Berechnung der in diesem Gesetz normierten Fristen Folgendes:
 - 1. Fristen können nicht verlängert werden,
 - 2. Tage des Postlaufs sind in die Frist nicht einzurechnen,
 - 3. der Tag, von dem ab die Frist zu laufen hat, zählt nicht,
 - 4. nach Stunden bestimmte Fristen sind von Moment zu Moment zu berechnen,
 - 5. Samstage, Sonntage, gesetzliche Feiertage und der Karfreitag sind ohne Einfluss auf Beginn und Lauf einer Frist; endet eine Frist an einem solchen Tag, so gilt der nächste Werktag als letzter Tag der Frist.
-(2) Soweit im Einzelnen nichts anderers bestimmt wird, können Rechtsmittel, Rechtsbehelfe und alle sonstigen Eingaben an die Kriminalpolizei, die Staatsanwaltschaft oder das Gericht schriftlich, per Telefax, im elektronischen Rechtsverkehr eingebracht oder mündlich zu Protokoll gegeben werden. Sofern sie an eine Frist gebunden sind, sind sie auch dann rechtzeitig, wenn sie innerhalb dieser Frist bei der Behörde eingebracht werden, die darüber zu entscheiden hat. Die näheren Vorschriften über die geschäftliche Behandlung solcher Eingaben werden durch Verordnung geregelt.
+(2) Soweit im Einzelnen nichts anderes bestimmt wird, können Rechtsmittel, Rechtsbehelfe und alle sonstigen Eingaben an die Kriminalpolizei, die Staatsanwaltschaft oder das Gericht schriftlich, per Telefax oder im elektronischen Rechtsverkehr (§ 89a GOG) eingebracht werden. Sofern sie an eine Frist gebunden sind, sind sie auch dann rechtzeitig, wenn sie innerhalb dieser Frist bei der Behörde eingebracht werden, die darüber zu entscheiden hat. Die näheren Vorschriften über die geschäftliche Behandlung solcher Eingaben werden durch Verordnung geregelt.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40050544","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -894,20 +897,26 @@ language_status: "official"
 <!-- {"label":"§ 88","id":"NOR40124599","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verfahren über Beschwerden**
-§88. (1) Die Beschwerde hat den Beschluss, Antrag oder Vorgang, auf den sie sich bezieht, anzuführen und anzugeben, worin die Verletzung des Rechts bestehen soll. Sie ist binnen vierzehn Tagen ab Bekanntmachung oder ab Kenntnis der Nichterledigung oder Verletzung des subjektiven Rechts schriftlich oder auf elektronischem Weg beim Gericht einzubringen oder mündlich zu Protokoll zu geben.
+§ 88. (1) Die Beschwerde hat den Beschluss, Antrag oder Vorgang, auf den sie sich bezieht, anzuführen und anzugeben, worin die Verletzung des Rechts bestehen soll. Sie ist binnen vierzehn Tagen ab Bekanntmachung oder ab Kenntnis der Nichterledigung oder Verletzung des subjektiven Rechts schriftlich oder auf elektronischem Weg beim Gericht einzubringen oder im Fall der mündlichen Verkündung zu Protokoll zu geben.
 (2) Eine Beschwerde gegen einen Beschluss, mit dem eine Anordnung der Staatsanwaltschaft im Ermittlungsverfahren bewilligt wird, ist bei der Staatsanwaltschaft einzubringen. Die Staatsanwaltschaft hat die Beschwerde mit einer allfälligen Stellungnahme unverzüglich an das Gericht weiterzuleiten.
 (3) Die Beschwerde ist dem Rechtsmittelgericht ohne Verzug mit dem Akt vorzulegen. Der Gang des Verfahrens darf dadurch nicht aufgehalten werden; erforderlichenfalls sind Kopien jener Aktenteile, die zur Fortführung des Verfahrens erforderlich sind, zurückzubehalten.
-(4) Eine Beschwerde, die innerhalb der Frist beim Rechtsmittelgericht oder im Fall des Abs.1 bei der Staatsanwaltschaft, im Fall des Abs.2 beim Gericht eingebracht wird, gilt als rechtzeitig.
+(4) Eine Beschwerde, die innerhalb der Frist beim Rechtsmittelgericht oder im Fall des Abs. 1 bei der Staatsanwaltschaft, im Fall des Abs. 2 beim Gericht eingebracht wird, gilt als rechtzeitig.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40124600","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verfahren vor dem Rechtsmittelgericht**
 § 89. (1) Das Rechtsmittelgericht hat der zuständigen Staatsanwaltschaft Gelegenheit zur Stellungnahme zu geben (§ 24) und über die Beschwerde in nicht öffentlicher Sitzung mit Beschluss zu entscheiden.
-(2) Beschwerden, die verspätet oder von einer Person eingebracht wurden, der ein Rechtsmittel nicht zusteht (§ 87 Abs. 1), hat das Rechtsmittelgericht als unzulässig zurückzuweisen. Im Übrigen hat es in der Sache zu entscheiden und dabei gegebenenfalls auch Umstände zu berücksichtigen, die nach dem bekämpften Beschluss eingetreten oder bekannt geworden sind. An die geltend gemachten Beschwerdepunkte ist es nicht gebunden, zum Nachteil des Beschuldigten darf es jedoch niemals Beschlüsse ändern, gegen die nicht Beschwerde erhoben wurde.
+(2) Beschwerden, die verspätet oder von einer Person eingebracht wurden, der ein Rechtsmittel nicht zusteht (§ 87 Abs. 1), hat das Rechtsmittelgericht als unzulässig zurückzuweisen.
+(2a) Das Rechtsmittelgericht kann den Beschluss aufheben und an das Erstgericht zur neuen Entscheidung nach Verfahrensergänzung unter sinngemäßer Anwendung des § 293 Abs. 2 verweisen, wenn
+- 1. das Erstgericht örtlich oder sachlich unzuständig oder nicht gehörig besetzt war oder wenn ein gesetzlich ausgeschlossener Richter (§§ 43 und 46) den Beschluss gefasst hat,
+- 2. das Erstgericht zu Unrecht seine Unzuständigkeit ausgesprochen hat,
+- 3. das Erstgericht die Anträge nicht erledigt oder zur Entscheidung in der Sache erforderliche Beweisaufnahmen unterlassen hat oder einer der im § 281 Abs. 1 Z 5 oder 5a angeführten Gründe vorliegt, oder
+- 4. rechtliches Gehör (§ 6) nicht gewährt werden kann, weil der Gegenstand der Beschwerde auf die Bewilligung einer Anordnung gerichtet ist, deren Erfolg voraussetzt, dass sie dem Gegner der Beschwerde vor ihrer Durchführung nicht bekannt wird.
+(2b) Bei Beschwerden gegen die Bewilligung der Festnahme und gegen die Verhängung oder Fortsetzung der Untersuchungshaft hat das Rechtsmittelgericht stets in der Sache zu entscheiden und dabei gegebenenfalls auch Umstände zu berücksichtigen, die nach dem bekämpften Beschluss eingetreten oder bekannt geworden sind. Gleiches gilt, wenn es keinen Anlass findet, nach Abs. 2a vorzugehen. An die geltend gemachten Beschwerdepunkte ist das Rechtsmittelgericht nicht gebunden, zum Nachteil des Beschuldigten darf es jedoch niemals Beschlüsse ändern, gegen die nicht Beschwerde erhoben wurde.
 (3) Entscheidet das Oberlandesgericht, dass die Untersuchungshaft aufzuheben sei, und treffen die hiefür maßgebenden Umstände auch bei einem Mitbeschuldigten zu, der keine Beschwerde erhoben hat, so hat das Oberlandesgericht so vorzugehen, als ob eine solche Beschwerde vorläge.
-(4) Wird einer Beschwerde wegen Unzulässigkeit einer im 5. und 6. Abschnitt des 8. Hauptstückes (§§ 134 bis 143) geregelten Ermittlungsmaßnahme Folge gegeben, so ist zugleich anzuordnen, dass alle durch diese Ermittlungsmaßnahme gewonnenen Ergebnisse zu vernichten sind.
-(5) Das Rechtsmittelgericht kann vom Erstgericht und von der Staatsanwaltschaft weitere Aufklärungen verlangen. Vor seiner Entscheidung hat es dem Gegner der Beschwerde Gelegenheit zur Äußerung binnen sieben Tagen einzuräumen es sei denn, dass der Gegenstand der Beschwerde auf die Bewilligung einer Anordnung gerichtet ist, deren Erfolg voraussetzt, dass sie dem Gegner der Beschwerde vor ihrer Durchführung nicht bekannt wird, § 24 zweiter Satz ist anzuwenden.
+(4) Wird einer Beschwerde wegen Unzulässigkeit einer im 5. und 6. Abschnitt des 8. Hauptstückes (§§ 134 bis 143) geregelten Ermittlungsmaßnahme gemäß Abs. 2b Folge gegeben, so ist zugleich anzuordnen, dass alle durch diese Ermittlungsmaßnahme gewonnenen Ergebnisse zu vernichten sind.
+(5) Das Rechtsmittelgericht kann vom Erstgericht und von der Staatsanwaltschaft weitere Aufklärungen verlangen. Vor seiner Entscheidung hat es dem Gegner der Beschwerde Gelegenheit zur Äußerung binnen sieben Tagen einzuräumen es sei denn, dass ein Fall des Abs. 2a Z 4 vorliegt. § 24 zweiter Satz ist anzuwenden.
 (6) Gegen die Entscheidung des Rechtsmittelgerichts steht ein weiterer Rechtszug nicht zu.
 
 ## § 90
@@ -1627,7 +1636,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 § 153. (1) Vernehmungen dienen der Aufklärung einer Straftat und der Beweisaufnahme.
 (2) Eine Person, die vernommen werden soll, ist in der Regel schriftlich vorzuladen. Die Ladung muss den Gegenstand des Verfahrens und der Vernehmung sowie den Ort, den Tag und die Stunde ihres Beginns enthalten. Der Beschuldigte und das Opfer sind darin über ihre wesentlichen Rechte im Verfahren (§§ 50 und 70) zu informieren, soweit dies nicht bereits zuvor geschehen ist. Jedermann ist verpflichtet, eine solche Ladung zu befolgen und kann im Fall seines ungerechtfertigten Ausbleibens vorgeführt werden, wenn dies in der Ladung ausdrücklich angedroht wurde.
 (3) Die Staatsanwaltschaft, in den Fällen der §§ 104, 105 und 107 das Gericht, kann die Vorführung des Beschuldigten zur sofortigen Vernehmung anordnen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass der Beschuldigte sich andernfalls dem Verfahren entziehen oder Beweismittel beeinträchtigen werde. Wenn eine solche Anordnung wegen Gefahr im Verzug nicht eingeholt werden kann oder wenn der Beschuldigte auf frischer Tat betreten oder unmittelbar danach glaubwürdig der Tatbegehung beschuldigt wird oder mit Gegenständen betreten wird, die auf seine Beteiligung an der Tat hinweisen, kann die Kriminalpolizei ihn von sich aus vorführen.
-(4) Ist der Aufenthaltsort eines Zeugen oder Beschuldigten außerhalb des Sprengels der zuständigen Staatsanwaltschaft oder des zuständigen Gerichts gelegen, so ist es zulässig, die unmittelbare Vernehmung am Sitz der Staatsanwaltschaft oder des Gerichts, in deren oder dessen Sprengel sich der Zeuge oder der Beschuldigte befindet, unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchzuführen.
+(4) Ist der Aufenthaltsort eines Zeugen oder Beschuldigten außerhalb des Sprengels der zuständigen Staatsanwaltschaft oder des zuständigen Gerichts gelegen, so ist die unmittelbare Vernehmung am Sitz der Staatsanwaltschaft oder des Gerichts, in deren oder dessen Sprengel sich der Zeuge oder der Beschuldigte befindet, unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchzuführen, es sei denn, dass es unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder sonst aus besonderen Gründen erforderlich ist, den Zeugen oder Beschuldigten vor die zuständige Staatsanwaltschaft oder vor das zuständige Gericht zu laden.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR40050613","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1888,14 +1897,14 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 <!-- {"label":"§ 176","id":"NOR40124603","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Haftverhandlung**
-§176. (1) Eine Haftverhandlung hat das Gericht von Amts wegen anzuberaumen:
+§ 176. (1) Eine Haftverhandlung hat das Gericht von Amts wegen anzuberaumen:
 - 1. vor Ablauf der Haftfrist,
-- 2. ohne Verzug, wenn der Beschuldigte seine Freilassung beantragt und sich die Staatsanwaltschaft dagegen ausspricht oder die Anordnung des Hausarrests (§173a) beantragt wird,
+- 2. ohne Verzug, wenn der Beschuldigte seine Freilassung beantragt und sich die Staatsanwaltschaft dagegen ausspricht oder die Anordnung des Hausarrests (§ 173a) beantragt wird,
 - 3. sofern das Gericht Bedenken gegen die Fortsetzung der Untersuchungshaft hegt.
 (2) Die Haftverhandlung leitet das Gericht; sie ist nicht öffentlich. Die Staatsanwaltschaft, der Beschuldigte, sein gesetzlicher Vertreter, sein Verteidiger, die Kriminalpolizei, soweit sie darum ersucht hat, und der Bewährungshelfer sind vom Termin zu verständigen.
-(3) Der Beschuldigte ist zur Verhandlung vorzuführen, es sei denn, dass dies wegen Krankheit nicht möglich ist. Er muss durch einen Verteidiger vertreten sein.
-(4) Zunächst trägt die Staatsanwaltschaft ihren Antrag auf Fortsetzung der Untersuchungshaft vor und begründet ihn. Der Beschuldigte, sein gesetzlicher Vertreter und sein Verteidiger haben das Recht zu erwidern. Der Bewährungshelfer kann sich zur Haftfrage äußern. Staatsanwaltschaft und Beschuldigter können ergänzende Feststellungen aus dem Akt begehren. Das Gericht kann von Amts wegen oder auf Anregung Zeugen vernehmen oder andere Beweise aufnehmen, soweit dies für die Beurteilung der Haftfrage erforderlich ist. Dem Beschuldigten oder seinem Verteidiger gebührt das Recht der letzten Äußerung. Sodann entscheidet das Gericht über die Aufhebung oder Fortsetzung der Untersuchungshaft. §174 Abs.3 Z1 bis 5 und 8 gilt sinngemäß.
-(5) Eine Beschwerde gegen einen Beschluss nach Abs.4 ist binnen drei Tagen nach Verkündung des Beschlusses einzubringen; §174 Abs.4 zweiter Satz ist anzuwenden.
+(3) Der Beschuldigte ist zur Verhandlung vorzuführen, es sei denn, dass dies wegen Krankheit nicht möglich ist. Er muss durch einen Verteidiger vertreten sein. Anstelle der Vorführung kann bei Beschuldigten, die nicht in der Justizanstalt des zuständigen Gerichts angehalten werden (§ 183), gemäß § 153 Abs. 4 vorgegangen werden.
+(4) Zunächst trägt die Staatsanwaltschaft ihren Antrag auf Fortsetzung der Untersuchungshaft vor und begründet ihn. Der Beschuldigte, sein gesetzlicher Vertreter und sein Verteidiger haben das Recht zu erwidern. Der Bewährungshelfer kann sich zur Haftfrage äußern. Staatsanwaltschaft und Beschuldigter können ergänzende Feststellungen aus dem Akt begehren. Das Gericht kann von Amts wegen oder auf Anregung Zeugen vernehmen oder andere Beweise aufnehmen, soweit dies für die Beurteilung der Haftfrage erforderlich ist. Dem Beschuldigten oder seinem Verteidiger gebührt das Recht der letzten Äußerung. Sodann entscheidet das Gericht über die Aufhebung oder Fortsetzung der Untersuchungshaft. § 174 Abs. 3 Z 1 bis 5 und 8 gilt sinngemäß.
+(5) Eine Beschwerde gegen einen Beschluss nach Abs. 4 ist binnen drei Tagen nach Verkündung des Beschlusses einzubringen; § 174 Abs. 4 zweiter Satz ist anzuwenden.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR40050636","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1995,9 +2004,9 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 <!-- {"label":"§ 187","id":"NOR40124604","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Arbeit und Arbeitsvergütung**
-§187. (1) Angehaltene Beschuldigte sind zur Arbeit nicht verpflichtet. Ein arbeitsfähiger Beschuldigter kann jedoch unter den für Strafgefangene geltenden Bedingungen (§§44 bis 55 StVG) arbeiten, wenn er sich dazu bereit erklärt und Nachteile für das Verfahren nicht zu befürchten sind.
-(2) Die Arbeitsvergütung ist dem Beschuldigten nach Abzug des Vollzugskostenbeitrages (§32 Abs.2 und 3 StVG) zur Gänze als Hausgeld gutzuschreiben. Im Fall eines Freispruchs, des Rücktritts von Verfolgung oder einer Einstellung des Strafverfahrens ist ihm der einbehaltene Vollzugskostenbeitrag auszuzahlen.
-(3) Kann einem Beschuldigten, der zur Arbeit bereit ist und bei dem der Haftzweck der Heranziehung zur Arbeit nicht entgegen steht, Arbeit nicht zugewiesen werden, so ist ihm monatlich im Nachhinein ein Betrag von 5 v.H. der niedrigsten Arbeitsvergütung als Hausgeld gutzuschreiben.
+§ 187. (1) Angehaltene Beschuldigte sind zur Arbeit nicht verpflichtet. Ein arbeitsfähiger Beschuldigter kann jedoch unter den für Strafgefangene geltenden Bedingungen (§§ 44 bis 55 StVG) arbeiten, wenn er sich dazu bereit erklärt und Nachteile für das Verfahren nicht zu befürchten sind.
+(2) Die Arbeitsvergütung ist dem Beschuldigten nach Abzug des Vollzugskostenbeitrages (§ 32 Abs. 2 und 3 StVG) zur Gänze als Hausgeld gutzuschreiben. Im Fall eines Freispruchs, des Rücktritts von Verfolgung oder einer Einstellung des Strafverfahrens ist ihm der einbehaltene Vollzugskostenbeitrag auszuzahlen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 111/2010)
 (4) Angehaltene Beschuldigte dürfen sich auf ihre Kosten selbst beschäftigen, soweit dies mit dem Haftzweck vereinbar ist und die Ordnung in der Anstalt nicht stört. Aus dieser Beschäftigung erzielte Einkünfte sind dem Hausgeld gutzuschreiben.
 
 ## § 188
@@ -2085,8 +2094,8 @@ ist überdies der Rechtsschutzbeauftragte unter Anführung des Grundes der Einst
 ## § 196
 <!-- {"label":"§ 196","id":"NOR40124605","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§196. (1) Das Gericht entscheidet in nichtöffentlicher Sitzung. Zuvor hat es dem Beschuldigten und dem Antragsteller Gelegenheit zur Äußerung zur Stellungnahme der Staatsanwaltschaft binnen angemessener Frist einzuräumen, wobei der Antragsteller gegebenenfalls auf die Pflicht zur bestimmten Bezeichnung der geltend gemachten Fortführungsgründe hinzuweisen ist. Vor seiner Entscheidung kann es auch die Kriminalpolizei mit Ermittlungen beauftragen oder von der Staatsanwaltschaft tatsächliche Aufklärungen über die behaupteten Rechtsverletzungen oder Verfahrensmängel verlangen. Gegebenenfalls kann es nach §107 Abs.2 vorgehen.
-(2) Anträge, die verspätet oder von einer nicht berechtigten Person eingebracht wurden, bereits rechtskräftig erledigt sind oder den Voraussetzungen des §195 nicht entsprechen, hat das Gericht als unzulässig zurückzuweisen und im Übrigen in der Sache zu entscheiden.
+§ 196. (1) Das Gericht entscheidet in nichtöffentlicher Sitzung. Zuvor hat es dem Beschuldigten und dem Antragsteller Gelegenheit zur Äußerung zur Stellungnahme der Staatsanwaltschaft binnen angemessener Frist einzuräumen, wobei der Antragsteller gegebenenfalls auf die Pflicht zur bestimmten Bezeichnung der geltend gemachten Fortführungsgründe hinzuweisen ist. Vor seiner Entscheidung kann es auch die Kriminalpolizei mit Ermittlungen beauftragen oder von der Staatsanwaltschaft tatsächliche Aufklärungen über die behaupteten Rechtsverletzungen oder Verfahrensmängel verlangen. Gegebenenfalls kann es nach § 107 Abs. 2 vorgehen.
+(2) Anträge, die verspätet oder von einer nicht berechtigten Person eingebracht wurden, bereits rechtskräftig erledigt sind oder den Voraussetzungen des § 195 nicht entsprechen, hat das Gericht als unzulässig zurückzuweisen und im Übrigen in der Sache zu entscheiden. Wird ein Antrag zurück- oder abgewiesen, so ist die Zahlung eines Pauschalkostenbeitrags von 90 Euro aufzutragen. Haben mehrere Opfer wegen derselben Handlung erfolglos eine Fortführung beantragt, so haften sie für den Pauschalkostenbeitrag zur ungeteilten Hand; dem Rechtsschutzbeauftragten ist in keinem Fall ein Pauschalkostenbeitrag aufzuerlegen. § 391 gilt sinngemäß.
 (3) Gibt das Gericht dem Antrag statt, so hat die Staatsanwaltschaft das Verfahren fortzuführen. Gegen seine Entscheidung steht ein Rechtsmittel nicht zu.
 
 ## § 197
@@ -2832,7 +2841,7 @@ ein Gesetz verletzt oder unrichtig angewendet wurde;
 
 § 285. (1) Der Beschwerdeführer hat das Recht, binnen vier Wochen nach der Anmeldung der Nichtigkeitsbeschwerde, wenn ihm eine Urteilsabschrift aber erst nach der Anmeldung des Rechtsmittels zugestellt wurde, binnen vier Wochen nach der Zustellung eine Ausführung seiner Beschwerdegründe beim Gericht in zweifacher Ausfertigung zu überreichen. Er muss entweder in dieser Schrift oder bei Anmeldung seiner Beschwerde die Nichtigkeitsgründe einzeln und bestimmt bezeichnen, widrigens auf seine Beschwerde vom Obersten Gerichtshofe keine Rücksicht zu nehmen ist.
 (2) Im Falle extremen Umfangs des Verfahrens hat das Landesgericht die in Abs. 1 genannte Frist auf Antrag des Beschwerdeführers um den Zeitraum zu verlängern, der – insbesondere im Hinblick auf eine ganz außergewöhnliche Dauer der Hauptverhandlung, einen solchen Umfang des Hauptverhandlungsprotokolls, des übrigen Akteninhalts und der Urteilsausfertigung – erforderlich ist, um eine ausreichende Vorbereitung der Verteidigung (Art. 6 Abs. 3 lit. b der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, und Art. 2 des 7. Zusatzprotokolls, BGBl. Nr. 628/1988) oder der Verfolgung der Anklage zu gewährleisten.
-(3) Ein Antrag nach Abs. 2 ist beim Landesgericht innerhalb der zur Ausführung der Beschwerde ansonsten zur Verfügung stehenden Frist mündlich zu Protokoll zu geben oder schriftlich einzubringen. Über den Antrag entscheidet der Vorsitzende nach Maßgabe der in Abs. 2 genannten Kriterien und unter Bedachtnahme auf das Erfordernis einer angemessenen Dauer des Verfahrens (Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958); gegen seinen Beschluss steht eine Beschwerde nicht zu. Die Zeit von der Antragstellung bis zur Bekanntmachung des Beschlusses wird in die Frist zur Ausführung der Gründe der Nichtigkeitsbeschwerde nicht eingerechnet; diese beginnt jedenfalls nicht zu laufen, ehe der Beschluss über den Antrag bekannt gemacht ist.
+(3) Ein Antrag nach Abs. 2 ist beim Landesgericht innerhalb der zur Ausführung der Beschwerde ansonsten zur Verfügung stehenden Frist schriftlich einzubringen. Über den Antrag entscheidet der Vorsitzende nach Maßgabe der in Abs. 2 genannten Kriterien und unter Bedachtnahme auf das Erfordernis einer angemessenen Dauer des Verfahrens (Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958); gegen seinen Beschluss steht eine Beschwerde nicht zu. Die Zeit von der Antragstellung bis zur Bekanntmachung des Beschlusses wird in die Frist zur Ausführung der Gründe der Nichtigkeitsbeschwerde nicht eingerechnet; diese beginnt jedenfalls nicht zu laufen, ehe der Beschluss über den Antrag bekannt gemacht ist.
 (4) Hat der Beschwerdeführer eine Beschwerdeschrift eingebracht, so ist sie seinem Gegner mit der Belehrung zuzustellen, dass er binnen vier Wochen seine Gegenausführung überreichen könne. Diese Frist kann unter sinngemäßer Anwendung der Abs. 2 und 3 verlängert werden.
 (5) Die Gegenausführung ist dem Beschwerdeführer zuzustellen. Danach sind alle Akten an den Obersten Gerichtshof zu senden, der darüber zu entscheiden hat.
 

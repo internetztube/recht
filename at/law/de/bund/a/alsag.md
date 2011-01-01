@@ -92,31 +92,35 @@ die den Vorgaben gemäß Anhang 3 der Deponieverordnung 2008, BGBl. II Nr. 39/20
 § 5. Die Bemessungsgrundlage ist die Masse des Abfalls entsprechend dem Rohgewicht. Als Rohgewicht gilt das Gewicht des Abfalls mit seinen Verpackungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40096278","since":"2008-04-01","amended_by":"BGBl. I Nr. 40/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40124909","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Höhe des Beitrags**
 § 6. (1) Sofern die folgenden Absätze nicht anderes bestimmen, beträgt der Altlastenbeitrag für beitragspflichtige Tätigkeiten gemäß § 3 Abs. 1 Z 1 bis 4 je angefangene Tonne für
   - 1. a) Erdaushub oder
-  - b) Baurestmassen oder gleichartige Abfälle aus der Produktion von Baustoffen gemäß Anhang 2 der Deponieverordnung 2008, BGBl. II Nr. 39/2008, oder
-  - c) sonstige mineralische Abfälle, welche die Grenzwerte für die Annahme von Abfällen auf einer Baurestmassendeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 5 und 6), BGBl. II Nr. 39/2008, einhalten,
-ab 1. Jänner 2008 8,00 Euro,
+  - b) Baurestmassen oder gleichartige Abfälle aus der Produktion von Baustoffen gemäß Anhang 2 der Deponieverordnung 2008, BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 178/2010, oder
+  - c) sonstige mineralische Abfälle, welche die Grenzwerte für die Annahme von Abfällen auf einer Baurestmassendeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 5 und 6), BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 178/2010, einhalten,
+  - ab 1. Jänner 2008…………………………………………………8,00 Euro
+  - ab 1. Jänner 2012…………………………………………………9,20 Euro,
 - 2. alle übrigen Abfälle
-ab 1. Jänner 2008 87,00 Euro.
+  - ab 1. Jänner 2008…………………………………………………87,00 Euro.
 (Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr. 40/2008)
-(4) Werden Abfälle auf einer Deponie abgelagert, beträgt der Altlastenbeitrag je angefangene Tonne auf
+(4) Werden Abfälle auf einer Deponie abgelagert, beträgt der Altlastenbeitrag je angefangene Tonne für
 - 1. Bodenaushub-, Inertabfall- oder Baurestmassendeponien
-ab 1. Jänner 2008 8,00 Euro,
+  - ab 1. Jänner 2008…………………………………………………8,00 Euro
+  - ab 1. Jänner 2012…………………………………………………9,20 Euro
 - 2. Reststoffdeponien
-ab 1. Jänner 2008 18,00 Euro,
+  - ab 1. Jänner 2008………………………………………………..18,00 Euro
+  - ab 1. Jänner 2012………………………………………………..20,60 Euro
 - 3. Massenabfalldeponien oder Deponien für gefährliche Abfälle
-ab 1. Jänner 2008 26,00 Euro,
-- 4. Deponien, auf denen noch Abfälle mit hohen biologisch abbaubaren Anteilen, insbesondere Siedlungsabfälle, abgelagert werden,
-ab 1. Jänner 2008 87,00 Euro.
-Werden Abfälle zur Ablagerung auf einer Deponie außerhalb des Bundesgebietes befördert, sind bei der Beurteilung der Gleichwertigkeit die Kriterien der Deponie(unter)klasse gemäß Deponieverordnung 2008, BGBl. II Nr. 39/2008, insbesondere die wesentlichen Abfallannahmekriterien und die genehmigten Abfallarten, zu berücksichtigen.
+  - ab 1. Jänner 2008………………………………………………..26,00 Euro
+  - ab 1. Jänner 2012………………………………………………..29,80 Euro.
+Werden Abfälle zur Ablagerung auf einer Deponie außerhalb des Bundesgebietes befördert, sind bei der Beurteilung der Gleichwertigkeit die Kriterien der Deponie(unter)klasse gemäß Deponieverordnung 2008, BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 178/2010, insbesondere die wesentlichen Abfallannahmekriterien und die genehmigten Abfallarten, zu berücksichtigen.
 (4a) Der Altlastenbeitrag beträgt für das Verbrennen von Abfällen gemäß § 3 Abs. 1 Z 2, das Herstellen von Brennstoffprodukten aus Abfällen gemäß § 3 Abs. 1 Z 3 oder das Befördern von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 2 oder 3 außerhalb des Bundesgebietes je angefangene Tonne
-ab 1. Jänner 2006 7,00 €.
+  - ab 1. Jänner 2006………………………………………………….7,00 Euro
+  - ab 1. Jänner 2012………………………………………………….8,00 Euro.
 (4b) Der Altlastenbeitrag beträgt für eine beitragspflichtige Tätigkeit gemäß § 3 Abs. 1 Z 3a oder für das Befördern von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 3a außerhalb des Bundesgebietes je angefangene Tonne
-ab 1. Jänner 2008 7,00 Euro.
+  - ab 1. Jänner 2008………………………………………………….7,00 Euro
+  - ab 1. Jänner 2012………………………………………………….8,00 Euro.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2000)
 (6) Der Beitragsschuldner hat nachzuweisen, welche Beitragssätze gemäß Abs. 1 und 4 bis 4b zur Anwendung kommen.
 (7) Altlastenbeiträge, die vom Beitragsschuldner seinen Kunden gesondert ausgewiesen weiterverrechnet werden, sind in der Höhe des verrechneten Betrages abzuführen.
@@ -135,7 +139,7 @@ ab 1. Jänner 2008 7,00 Euro.
 § 8. Der Beitragsschuldner hat fortlaufend Aufzeichnungen zu führen, aus denen die Bemessungsgrundlage, getrennt nach den Beitragssätzen gemäß § 6 Abs. 1 bis 4b, sowie Umfang und Zeitpunkt des Entstehens der Beitragsschuld zu ersehen sind. Die Aufzeichnungen und Belege, die für die Beitragserhebung von Bedeutung sind, wie insbesondere die Wiegebelege (§ 20 Abs. 1), müssen sieben Jahre aufbewahrt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40096281","since":"2008-04-01","amended_by":"BGBl. I Nr. 40/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40124910","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Erhebung des Beitrags**
 § 9. (1) Die Erhebung des Beitrages obliegt dem Zollamt, in dessen Bereich der Beitragsschuldner seinen Sitz oder Wohnsitz hat. Hat der Beitragsschuldner seinen Sitz oder Wohnsitz im Ausland, so ist das Zollamt Innsbruck zuständig.
@@ -148,6 +152,7 @@ Die Meldung ist im Fall der Z 1 bis spätestens 31. Jänner 2005, im Fall der Z 
 (2a) Ein Bescheid nach § 201 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, ist nicht zu erlassen, wenn der Beitragsschuldner vor Erlassung eines derartigen Bescheides von sich aus die Unrichtigkeit oder Unvollständigkeit durch eine neue Selbstberechnung beseitigt und diese Berichtigung oder Ergänzung spätestens bis zum Ablauf des dem im Abs. 2 genannten Zeitpunkt zweitfolgenden Kalendermonats vornimmt.
 (2b) Sofern ein Beitragsschuldner an einem Standort eine beitragspflichtige Tätigkeit durchführt, hat er für diesen Standort auch die Menge jener Abfälle anzugeben, die gemäß § 3 Abs. 1a bis 4 beitragsfrei ist, und eine Kopie der Bestätigung gemäß § 3 Abs. 2 und 4 beizulegen.
 (3) Ein gemäß § 201 BAO festgesetzter Beitrag hat den in Abs. 2 genannten Fälligkeitstag.
+(4) Die Anmeldung hat grundsätzlich elektronisch zu erfolgen. Fehlen die technischen Voraussetzungen zur Übermittlung im elektronischen Weg, hat die Anmeldung papiermäßig zu erfolgen. Sind amtliche Vordrucke oder Muster dafür vorgesehen, so sind diese zu verwenden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung der Anmeldung mit Verordnung festzulegen.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40096282","since":"2008-04-01","amended_by":"BGBl. I Nr. 40/2008"} -->
@@ -181,7 +186,7 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 (3) Dem Bund, vertreten durch das Zollamt, wird das Recht eingeräumt, Beschwerde gemäß Art. 131 Abs. 2 B-VG an den Verwaltungsgerichtshof zu erheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40087624","since":"2007-06-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40124911","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Zweckbindung**
 § 11. (1) Der Beitrag ist eine ausschließliche Bundesabgabe.
@@ -193,15 +198,20 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 - 5. für Studien und Projekte, einschließlich solcher zur Entwicklung von Sicherungs- und Sanierungstechnologien,
 - 6. zur Finanzierung der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 des Umweltförderungsgesetzes (UFG), BGBl. Nr. 185/1993, für die Abwicklung der Altlastenförderung (§§ 29 ff UFG) entstehenden Kosten,
 - 7. zur Finanzierung von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002.
+(3) Nicht der Zweckbindung gemäß Abs. 2 unterliegen im Jahr
+- 1. 2011 3 391 000,-- Euro,
+- 2. 2012 10 000 000,-- Euro,
+- 3. 2013 16 191 000,-- Euro,
+- 4. 2014 18 443 000,-- Euro.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40106202","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40124912","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Überweisung der Altlastenbeiträge**
-§ 12. (1) Die ab dem 1. Jänner 1993 eingehenden Mittel an Altlastenbeiträgen kommen zur Gänze dem Bundesminister für Umwelt, Jugend und Familie zugute.
-(2) 15 vH des Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten sowie zur Abgeltung der gemäß § 11 Abs. 2 Z 6 anfallenden Abwicklungskosten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach §§ 30 ff UFG zu verwenden.
+§ 12. (1) Die zweckgebundenen Mittel an Altlastenbeiträgen gemäß § 11 Abs. 2 kommen zur Gänze dem Bundesminister für Land- und Fortwirtschaft, Umwelt und Wasserwirtschaft zugute.
+(2) 15 vH des zweckgebundenen Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten sowie zur Abgeltung der gemäß § 11 Abs. 2 Z 6 anfallenden Abwicklungskosten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach §§ 30 ff UFG zu verwenden.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht. Für die Besorgung der Aufgaben des Landeshauptmanns gemäß § 13 können angemessene Vorschüsse geleistet werden. Die Endabrechnung des Landeshauptmanns mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat längstens zwei Monate nach Vorliegen der Endabrechnung des Auftragnehmers zu erfolgen.
-(4) Für den Fall, dass über die budgetären Vorkehrungen im Jahr 2010 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten oder von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002 erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, dafür bis zu 7,5 Millionen Euro aus den Mitteln der Altlastenbeiträge zu verwenden. Weiters wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen mit anderen Gebietskörperschaften Vereinbarungen über Beiträge des Bundes zu deren Personal- und Amtssachaufwand für Ersatzvornahmen bei Altlasten abzuschließen; dieser Aufwand ist aus Mitteln der Altlastenbeiträge zu tragen. § 11 VVG bleibt davon unberührt.
+(4) Für den Fall, dass über die budgetären Vorkehrungen im Jahr 2011 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten oder von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002 erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, dafür bis zu 3,75 Mio. Euro aus Mitteln der Altlastenbeiträge zu verwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40059773","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->

@@ -98,7 +98,7 @@ language_status: "official"
 § 12. Die Vorschriften dieses Bundesgesetzes über die Beteiligten sind auch auf deren gesetzliche Vertreter und Bevollmächtigte zu beziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40095817","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40095818","since":"2011-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
 
 **3. Abschnitt: Verkehr zwischen Behörden und Beteiligten**
 **Anbringen**
@@ -366,7 +366,7 @@ language_status: "official"
 (3) Sobald die zulässigen Vorbringen aller Beteiligten aufgenommen sind und die Beweisaufnahme beendet ist, hat der Verhandlungsleiter die Verhandlung, gegebenenfalls nach Wiedergabe der Verhandlungsschrift (§ 14 Abs. 3) und nach mündlicher Verkündung des Bescheides (§ 62 Abs. 2), für geschlossen zu erklären.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR12066800","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 44a","id":"NOR40124484","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Großverfahren**
 § 44a. (1) Sind an einer Verwaltungssache oder an verbundenen Verwaltungssachen voraussichtlich insgesamt mehr als 100 Personen beteiligt, so kann die Behörde den Antrag oder die Anträge durch Edikt kundmachen.
@@ -375,7 +375,7 @@ language_status: "official"
 - 2. eine Frist von mindestens sechs Wochen, innerhalb derer bei der Behörde schriftlich Einwendungen erhoben werden können;
 - 3. den Hinweis auf die Rechtsfolgen des § 44b;
 - 4. den Hinweis, daß die Kundmachungen und Zustellungen im Verfahren durch Edikt vorgenommen werden können.
-(3) Das Edikt ist im redaktionellen Teil zweier im Bundesland weitverbreiteter Tageszeitungen und im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Ist in den Verwaltungsvorschriften für die Kundmachung der mündlichen Verhandlung eine besondere Form vorgesehen, so ist der Inhalt des Edikts darüber hinaus in dieser Form kundzumachen; im übrigen kann die Behörde jede geeignete Form der Kundmachung wählen. In der Zeit vom 15. Juli bis 25. August und vom 24. Dezember bis 6. Jänner ist die Kundmachung durch Edikt nicht zulässig.
+(3) Das Edikt ist im redaktionellen Teil zweier im Bundesland weitverbreiteter Tageszeitungen und im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren. Ist in den Verwaltungsvorschriften für die Kundmachung der mündlichen Verhandlung eine besondere Form vorgesehen, so ist der Inhalt des Edikts darüber hinaus in dieser Form kundzumachen; im übrigen kann die Behörde jede geeignete Form der Kundmachung wählen. Die Kundmachung im Internet unter der Adresse der Behörde gilt als geeignet. In der Zeit vom 15. Juli bis 25. August und vom 24. Dezember bis 6. Jänner ist die Kundmachung durch Edikt nicht zulässig.
 
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR40104716","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
