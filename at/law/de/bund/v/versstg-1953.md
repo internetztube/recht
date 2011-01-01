@@ -97,7 +97,7 @@ language_status: "official"
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40124257","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40124260","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -145,7 +145,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (4) Im Verhältnis zwischen dem Versicherer und dem Versicherungsnehmer gilt die Steuer als Teil des Versicherungsentgeltes, insbesondere soweit es sich um dessen Einziehung und Geltendmachung im Rechtsweg handelt. Zahlungen des Versicherungsnehmers auf das Versicherungsentgelt gelten als verhältnismäßig auf die Steuer und die dem Versicherer sonst zustehenden Forderungen (§ 3 Abs. 1) geleistet. Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer entsprechend der für das Versicherungsentgelt vereinbarten Zahlungsweise an den Versicherer zu zahlen. Für vom Versicherungsnehmer nicht vollständig gezahlte motorbezogene Versicherungssteuer besteht keine Haftung des Versicherers (§ 7 Abs. 1) oder des Bevollmächtigten (§ 7 Abs. 1 und 2), wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40115676","since":"2010-07-01","amended_by":"BGBl. I Nr. 9/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40124258","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Steuererhebung**
 § 8. (1) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) hat spätestens am 15. Tag (Fälligkeitstag) des auf einen Kalendermonat (Anmeldungszeitraum) zweitfolgenden Kalendermonates die Steuer für den Anmeldungszeitraum nach den Prämieneinnahmen selbst zu berechnen. Stehen die Prämieneinnahmen der Höhe nach noch nicht fest, so ist die Steuer nach dem wahrscheinlichen Prämienverlauf zu berechnen. Weicht die zeitgerecht entrichtete Abgabe von der auf die tatsächlichen Einnahmen entfallenden Abgabe um nicht mehr als ein Prozent ab, so bleibt diese Differenz für die Verpflichtung zur Entrichtung eines Säumniszuschlages außer Betracht. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
@@ -154,7 +154,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (3) Ist der Versicherungsnehmer zur Entrichtung der Steuer verpflichtet (§ 7 Abs. 3), so hat er spätestens am zehnten Tag (Fälligkeitstag) des auf einen Kalendermonat folgenden Kalendermonates, in dem das Versicherungsentgelt entrichtet worden ist, eine Steuererklärung beim Finanzamt einzureichen, in welcher er die Steuer selbst zu berechnen hat; die Steuer ist spätestens am Fälligkeitstag zu entrichten.
 (4) Eine nach § 201 BAO festgesetzte oder gemäß § 202 BAO geltend gemachte Steuer hat den in Abs. 1 oder 3 genannten Fälligkeitstag.
 (5) Ist die Steuer nach der Versicherungssumme zu berechnen (§ 5 Abs. 1 Z 2), so hat der Versicherer die volle Steuer nach Empfang der Prämie oder eines Prämienteilbetrages zu entrichten.
-(6) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§ 1 Abs. 2 und 3), haben auf Anforderung dem Finanzamt für Gebühren und Verkehrsteuern ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
+(6) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§ 1 Abs. 2 und 3), haben auf Anforderung dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40007753","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->

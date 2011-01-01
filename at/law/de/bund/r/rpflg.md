@@ -48,12 +48,12 @@ language_status: "official"
 (2) Der Gerichtsbeamte erlangt nach Maßgabe der §§ 5 Abs. 1 und 2 und 6 Abs. 2 mit der Ausstellung der Urkunde die Befugnis zur Besorgung der in seinen Wirkungskreis fallenden Geschäfte der Gerichtsbarkeit für das Bundesgebiet.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12033898","since":"1986-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40124545","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verwendung**
 § 5. (1) Der Präsident des Oberlandesgerichtes hat nach dem gegebenen Bedarf zu bestimmen, bei welchem Gericht, in welchem zeitlichen Umfang und auf welchem Arbeitsgebiet ein Gerichtsbeamter als Rechtspfleger zu verwenden ist.
 (2) Der Rechtspfleger ist durch den Vorsteher des Bezirksgerichtes (Präsidenten des Gerichtshofes) einer Gerichtsabteilung oder mehreren Gerichtsabteilungen zuzuweisen. Wenn der Geschäftsumfang es erfordert, können einer Gerichtsabteilung mehrere Rechtspfleger zugewiesen werden.
-(3) Der als Rechtspfleger verwendete Gerichtsbeamte hat neben seinem Amtstitel die Funktionsbezeichnung „Rechtspfleger“ zu führen.
+(3) Der als Rechtspfleger verwendete Gerichtsbeamte hat neben seinem Amtstitel die Funktionsbezeichnung „Diplomrechtspfleger“ zu führen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12033899","since":"1986-01-01"} -->
