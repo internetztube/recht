@@ -902,7 +902,7 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 <!-- {"label":"§ 32c","id":"NOR40124922","since":"2011-01-01"} -->
 
 **Management**
-§32c. Zur Erfüllung der Aufgaben nach den §§32b und 441e ist ein Management einzurichten. Die Trägerkonferenz hat hiefür durch Beschluss zwei qualifizierte Mitarbeiter(innen) des leitenden Dienstes nach den Bestimmungen der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs, die bei verschiedenen Versicherungsträgern beschäftigt sind, jeweils für die Amtsdauer der Controllinggruppe zu bestellen. Den bestellten Personen ist die für die Ausübung ihres Amtes erforderliche freie Zeit unter Fortzahlung ihrer Bezüge zu gewähren. Die Versicherungsträger (der Hauptverband) sind verpflichtet, die vom Management zur Erfüllung seiner Aufgaben ergehenden Aufträge vorrangig zu erfüllen und überdies bei Bedarf dem Management das zur Erfüllung seiner Aufgaben notwendige Personal sowie die erforderlichen Räumlichkeiten und Mittel vorrangig zur Verfügung zu stellen. Dieses Personal ist in gleicher Weise wie das Management vom Dienst freizustellen. Dienstort ist der Sitz sowohl des Hauptverbandes als auch jenes Versicherungsträgers, dem die jeweils in das Management bestellte Person angehört. Das Management ist hinsichtlich seines aufgabenbezogenen Verhaltens der Controllinggruppe unmittelbar verantwortlich; die Controllinggruppe entscheidet auch über die Erforderlichkeit des zur Verfügung zu stellenden Personals und der zur Verfügung zu stellenden Räumlichkeiten und Mittel. Der Hauptverband hat unter Einhaltung der Bestimmungen des §588 Abs.14 den Versicherungsträgern die Kosten des zur Verfügung gestellten Personals und der zur Verfügung gestellten Räumlichkeiten und Mittel zu ersetzen. Aus der Wahrnehmung der vom Management ergehenden Aufträge zur Erfüllung seiner Aufgaben resultiert kein Kostenersatzanspruch an den Hauptverband. Abschnitt IX des Achten Teiles ist sinngemäß anzuwenden.
+§ 32c. Zur Erfüllung der Aufgaben nach den §§ 32b und 441e ist ein Management einzurichten. Die Trägerkonferenz hat hiefür durch Beschluss zwei qualifizierte MitarbeiterInnen des höheren oder des leitenden Dienstes nach den Bestimmungen der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs, die im Vollzugsbereich der Sozialversicherung beschäftigt sind, jeweils für die Amtsdauer der Controllinggruppe zu bestellen. Den bestellten Personen ist die für die Ausübung ihres Amtes erforderliche freie Zeit unter Fortzahlung ihrer Bezüge zu gewähren. Die Versicherungsträger (der Hauptverband) sind verpflichtet, die vom Management zur Erfüllung seiner Aufgaben ergehenden Aufträge vorrangig zu erfüllen und überdies bei Bedarf dem Management das zur Erfüllung seiner Aufgaben notwendige Personal sowie die erforderlichen Räumlichkeiten und Mittel vorrangig zur Verfügung zu stellen. Dieses Personal ist in gleicher Weise wie das Management vom Dienst freizustellen. Dienstort ist der Sitz sowohl des Hauptverbandes als auch jenes Versicherungsträgers, dem die jeweils in das Management bestellte Person angehört. Das Management ist hinsichtlich seines aufgabenbezogenen Verhaltens der Controllinggruppe unmittelbar verantwortlich; die Controllinggruppe entscheidet auch über die Erforderlichkeit des zur Verfügung zu stellenden Personals und der zur Verfügung zu stellenden Räumlichkeiten und Mittel. Der Hauptverband hat unter Einhaltung der Bestimmungen des § 588 Abs. 14 den Versicherungsträgern die Kosten des zur Verfügung gestellten Personals und der zur Verfügung gestellten Räumlichkeiten und Mittel zu ersetzen. Aus der Wahrnehmung der vom Management ergehenden Aufträge zur Erfüllung seiner Aufgaben resultiert kein Kostenersatzanspruch an den Hauptverband. Abschnitt IX des Achten Teiles ist sinngemäß anzuwenden.
 
 ## § 32d
 <!-- {"label":"§ 32d","id":"NOR40061101","since":"2005-01-01"} -->
@@ -4362,6 +4362,20 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 101/2000)
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
+## § 253e
+<!-- {"label":"§ 253e","id":"NOR40124983","since":"2011-01-01"} -->
+
+**Berufliche Rehabilitation, Anspruch**
+§ 253e. (1) Anspruch auf Maßnahmen der beruflichen Rehabilitation (§ 303) haben versicherte Personen, wenn sie infolge ihres Gesundheitszustandes die Voraussetzungen für die Invaliditätspension (§ 254 Abs. 1) erfüllen, wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden. Der Anspruch besteht auch dann, wenn zwar die erforderlichen Pflichtversicherungsmonate nach § 255 Abs. 2 und § 273 Abs. 1 nicht vorliegen, jedoch
+- 1. innerhalb der letzten 36 Kalendermonate vor dem Stichtag (§ 223 Abs. 2) in zumindest zwölf Pflichtversicherungsmonaten eine Erwerbstätigkeit nach § 255 Abs. 1 oder als Angestellte/r ausgeübt wurde oder
+- 2. mindestens 36 Pflichtversicherungsmonate auf Grund einer Erwerbstätigkeit nach § 255 Abs. 1 oder als Angestellte/r vorliegen.
+Dabei sind Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a, d und e als Pflichtversicherungsmonate nach Z 1 und höchstens zwölf Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. g als Pflichtversicherungsmonate nach Z 2 zu berücksichtigen.
+(2) Maßnahmen nach Abs. 1 sind nur solche, durch die mit hoher Wahrscheinlichkeit auf Dauer Invalidität im Sinne des § 255 beseitigt oder vermieden werden kann und die geeignet sind, mit hoher Wahrscheinlichkeit eine Wiedereingliederung in den Arbeitsmarkt auf Dauer sicherzustellen.
+(3) Die Maßnahmen nach Abs. 1 müssen ausreichend und zweckmäßig sein, sie dürfen jedoch das Maß des Notwendigen nicht überschreiten. Sie sind vom Pensionsversicherungsträger unter Berücksichtigung des Arbeitsmarktes und ihrer Zumutbarkeit für die versicherte Person zu erbringen.
+(4) Die Maßnahmen nach Abs. 1 sind der versicherten Person nur dann zumutbar, wenn sie unter Berücksichtigung ihrer Neigung, ihrer physischen und psychischen Eignung, ihrer bisherigen Tätigkeit sowie der Dauer und des Umfanges ihrer bisherigen Ausbildung (Qualifikationsniveau) sowie ihres Alters, ihres Gesundheitszustandes und der Dauer eines Pensionsbezuges festgesetzt und durchgeführt werden. Maßnahmen der Rehabilitation, die eine Ausbildung zu einer Berufstätigkeit umfassen, durch deren Ausübung das bisherige Qualifikationsniveau wesentlich unterschritten wird, dürfen nur mit Zustimmung der versicherten Person durchgeführt werden. Hat die versicherte Person eine Tätigkeit ausgeübt, die einen Lehrabschluss oder einen mittleren Schulabschluss erfordert, oder hat sie durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten erworben, die einem Lehrabschluss oder mittleren Schulabschluss gleichzuhalten sind, so ist eine Rehabilitation auf Tätigkeiten, die keine gleichwertige Ausbildung vorsehen, jedenfalls unzulässig.
+(5) Das Qualifikationsniveau im Sinne des Abs. 4 erster Satz bestimmt sich nach der für die Tätigkeit notwendigen beruflichen Ausbildung sowie nach den für die Ausübung der Tätigkeit erforderlichen Kenntnissen und Fähigkeiten (Fachkompetenz).
+(6) Die §§ 305 bis 307 sowie 307a bis 307c sind anzuwenden.
+
 ## § 254
 <!-- {"label":"§ 254","id":"NOR40124987","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
@@ -4589,6 +4603,20 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 **Leistungen mit Ausnahme der Berufsunfähigkeitspension**
 § 270. In der Pensionsversicherung der Angestellten gelten für die Begründung der Ansprüche auf die Alterspension, die erhöhte Alterspension, die Hinterbliebenenpensionen und die Abfindung sowie für die Bemessung dieser Leistungen, für die Gewährung von Zuschüssen zu diesen und für die Abfertigung der Witwen(Witwer)pension die in Abschnitt II für die bezüglichen Leistungen aus der Pensionsversicherung der Arbeiter getroffenen Bestimmungen entsprechend.
 
+## § 270a
+<!-- {"label":"§ 270a","id":"NOR40125000","since":"2011-01-01"} -->
+
+**Berufliche Rehabilitation, Anspruch**
+§ 270a. (1) Anspruch auf Maßnahmen der beruflichen Rehabilitation (§ 303) haben versicherte Personen, wenn sie infolge ihres Gesundheitszustandes die Voraussetzungen für die Berufsunfähigkeitspension (§ 271 Abs. 1) erfüllen, wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden. Der Anspruch besteht auch dann, wenn zwar die erforderlichen Pflichtversicherungsmonate nach § 255 Abs. 2 und § 273 Abs. 1 nicht vorliegen, jedoch
+- 1. innerhalb der letzten 36 Kalendermonate vor dem Stichtag (§ 223 Abs. 2) in zumindest zwölf Pflichtversicherungsmonaten eine Erwerbstätigkeit nach § 255 Abs. 1 oder als Angestellte/r ausgeübt wurde oder
+- 2. mindestens 36 Pflichtversicherungsmonate auf Grund einer Erwerbstätigkeit nach § 255 Abs. 1 oder als Angestellte/r vorliegen.
+Dabei sind Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a, d und e als Pflichtversicherungsmonate nach Z 1 und höchstens zwölf Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. g als Pflichtversicherungsmonate nach Z 2 zu berücksichtigen.
+(2) Maßnahmen nach Abs. 1 sind nur solche, durch die mit hoher Wahrscheinlichkeit auf Dauer Invalidität im Sinne des § 255 beseitigt oder vermieden werden kann und die geeignet sind, mit hoher Wahrscheinlichkeit eine Wiedereingliederung in den Arbeitsmarkt auf Dauer sicherzustellen.
+(3) Die Maßnahmen nach Abs. 1 müssen ausreichend und zweckmäßig sein, sie dürfen jedoch das Maß des Notwendigen nicht überschreiten. Sie sind vom Pensionsversicherungsträger unter Berücksichtigung des Arbeitsmarktes und ihrer Zumutbarkeit für die versicherte Person zu erbringen.
+(4) Die Maßnahmen nach Abs. 1 sind der versicherten Person nur dann zumutbar, wenn sie unter Berücksichtigung ihrer Neigung, ihrer physischen und psychischen Eignung, ihrer bisherigen Tätigkeit sowie der Dauer und des Umfanges ihrer bisherigen Ausbildung (Qualifikationsniveau) sowie ihres Alters, ihres Gesundheitszustandes und der Dauer eines Pensionsbezuges festgesetzt und durchgeführt werden. Maßnahmen der Rehabilitation, die eine Ausbildung zu einer Berufstätigkeit umfassen, durch deren Ausübung das bisherige Qualifikationsniveau wesentlich unterschritten wird, dürfen nur mit Zustimmung der versicherten Person durchgeführt werden. Hat die versicherte Person eine Tätigkeit ausgeübt, die einen Lehrabschluss oder einen mittleren Schulabschluss erfordert, oder hat sie durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten erworben, die einem Lehrabschluss oder mittleren Schulabschluss gleichzuhalten sind, so ist eine Rehabilitation auf Tätigkeiten, die keine gleichwertige Ausbildung vorsehen, jedenfalls unzulässig.
+(5) Das Qualifikationsniveau im Sinne des Abs. 4 erster Satz bestimmt sich nach der für die Tätigkeit notwendigen beruflichen Ausbildung sowie nach den für die Ausübung der Tätigkeit erforderlichen Kenntnissen und Fähigkeiten (Fachkompetenz).
+(6) Die §§ 305 bis 307 sowie 307a bis 307c sind anzuwenden.
+
 ## § 271
 <!-- {"label":"§ 271","id":"NOR40124997","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
@@ -4630,6 +4658,12 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 **Knappschaftsalterspension**
 § 276. (1) Für die Begründung des Anspruches auf Knappschaftsalterspension gilt § 253 entsprechend. Bei Anwendung der Berechnungsvorschriften der §§ 261 und 261c sind die §§ 284 und 284c zu beachten.
 (2) Anspruch auf Knappschaftsalterspension hat ferner der männliche Versicherte nach Vollendung des 60. Lebensjahres, wenn er die Wartezeit (§ 236) für den Knappschaftssold erfüllt hat.
+
+## § 276e
+<!-- {"label":"§ 276e","id":"NOR40134269","since":"2011-01-01"} -->
+
+**Berufliche Rehabilitation, Anspruch**
+§ 276e. Anspruch auf Maßnahmen der beruflichen Rehabilitation (§ 303) haben versicherte Personen, wenn sie infolge ihres Gesundheitszustandes die Voraussetzungen für die Knappschaftsvollpension (§ 279 Abs. 1) erfüllen, wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden. § 253e Abs. 1 zweiter und dritter Satz sowie Abs. 2 bis 6 ist entsprechend anzuwenden.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR40027904","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
