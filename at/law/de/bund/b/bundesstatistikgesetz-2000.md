@@ -109,18 +109,18 @@ erhoben wurden.
 (5) Die Erhebung personenbezogener Daten darf durch Verordnung nur dann angeordnet werden, wenn der dadurch bewirkte Eingriff in das Grundrecht auf Datenschutz gegenüber der gesellschaftlichen oder wirtschaftlichen Bedeutung des mit der statistischen Erhebung angestrebten Zweckes verhältnismäßig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12067238","since":"2000-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40124811","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Arten statistischer Erhebungen**
-§6. (1) Sofern in der Anordnung gemäß §4 Abs.1 Z1 oder 2 nichts anderes bestimmt ist, können statistische Erhebungen durch Verordnung auf folgende Arten angeordnet werden:
-- 1. Beschaffung von Daten aus öffentlichen Registern (§3 Z18);
-- 2. Beschaffung von Verwaltungsdaten (§3 Z17);
-- 3. Beschaffung von Statistikdaten (§3 Z16);
+§ 6. (1) Sofern in der Anordnung gemäß § 4 Abs. 1 Z 1 oder 2 nichts anderes bestimmt ist, können statistische Erhebungen durch Verordnung auf folgende Arten angeordnet werden:
+- 1. Beschaffung von Daten aus öffentlichen Registern (§ 3 Z 18);
+- 2. Beschaffung von Verwaltungsdaten (§ 3 Z 17);
+- 3. Beschaffung von Statistikdaten (§ 3 Z 16);
 - 4. Ermittlung von Daten durch Messen, Wägen und Zählen;
 - 5. Befragung der Auskunftspflichtigen.
 (2) Durch Verordnung dürfen statistische Erhebungen in der Art der Befragung nur angeordnet werden, wenn die Erreichung des Erhebungszweckes nicht durch eine freiwillige Auskunftserteilung der Betroffenen erwartet werden kann.
-(3) Statistische Erhebungen durch Befragung (Abs.1 Z5) dürfen nur in dem Umfang angeordnet werden, in dem die Beschaffung der Daten gemäß Abs.1 Z1 bis 3 nicht möglich ist.
-(4) Soweit die Einsicht in ein Register gemäß §3 Z18 an ein berechtigtes Interesse geknüpft ist, ist die Beschaffung von Daten, die Erhebungsmerkmal einer angeordneten statistischen Erhebung sind, oder die Beschaffung von Daten für die Register gemäß §25 ein derartiges berechtigtes Interesse.
+(3) Statistische Erhebungen durch Befragung (Abs. 1 Z 5) dürfen nur in dem Umfang angeordnet werden, in dem die Beschaffung der Daten gemäß Abs. 1 Z 1 bis 3 nicht möglich ist.
+(4) Soweit die Einsicht in ein Register gemäß § 3 Z 18 an ein berechtigtes Interesse geknüpft ist, ist die Beschaffung von Daten, die Erhebungsmerkmal einer angeordneten statistischen Erhebung sind, oder die Beschaffung von Daten für die Register gemäß § 25a ein derartiges berechtigtes Interesse.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12067239","since":"2000-01-01"} -->
@@ -386,12 +386,12 @@ Die Bundesministerin für Inneres hat die Daten gemäß Abs. 1 Z 1, 2 und 4 alle
 (3) Die Bestimmungen des Datenschutzgesetzes über die Heranziehung von Dienstleistern bleiben unberührt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40112761","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 28","id":"NOR40124812","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Auskunftspflicht auf elektronischem Wege**
-§28. (1) Die Bundesanstalt hat Vorsorge zu treffen, daß die Auskunftserteilung gemäß §9 Z1 und §25a Abs.3 auch auf elektronischem Wege erfolgen kann, soweit dies zweckmäßig, aus fachlichen Gründen vertretbar und die Sicherheit der Datenübermittlung sowie der Schutz der Daten vor unberechtigtem Zugriff Dritter gewährleistet ist. Die Auskunftspflichtigen sind auf diese Möglichkeit unter Bekanntgabe der zulässigen technischen Arten und elektronischen Formate aufmerksam zu machen.
+§ 28. (1) Die Bundesanstalt hat Vorsorge zu treffen, daß die Auskunftserteilung gemäß § 9 Z 1 und § 25a Abs. 3 auch auf elektronischem Wege erfolgen kann, soweit dies zweckmäßig, aus fachlichen Gründen vertretbar und die Sicherheit der Datenübermittlung sowie der Schutz der Daten vor unberechtigtem Zugriff Dritter gewährleistet ist. Die Auskunftspflichtigen sind auf diese Möglichkeit unter Bekanntgabe der zulässigen technischen Arten und elektronischen Formate aufmerksam zu machen.
 (2) Bei zulässiger Auskunftserteilung auf elektronischem Weg ersetzt diese die schriftliche Auskunftserteilung.
-(3) Auf Wunsch sind den Auskunftspflichtigen die entsprechenden Unterlagen der statistischen Erhebung für die Auskunftserteilung auch auf elektronischem Wege kostenlos zur Verfügung zu stellen, soweit dies zweckmäßig und aus fachlichen Gründen vertretbar ist.
+(3) Soweit beim Auskunftspflichtigen offensichtlich die technischen Voraussetzungen gegeben sind, sind diesem die Unterlagen zur Auskunftserteilung für statistische Erhebungen vornehmlich auf elektronischem Wege zu übermitteln.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12067261","since":"2000-01-01"} -->
@@ -427,30 +427,30 @@ Die Bundesministerin für Inneres hat die Daten gemäß Abs. 1 Z 1, 2 und 4 alle
 (3) Die Verwendung von personenbezogenen Statistikdaten ist auch für wissenschaftliche Zwecke unzulässig.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40112764","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 32","id":"NOR40124813","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Entgeltlichkeit der Leistungen**
-§32. (1) Die Bundesanstalt erbringt ihre Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nichts anderes bestimmt ist.
-(2) Die Höhe der Entgelte und Kostenersätze sind auf Grundlage einer transparenten anerkannten betriebswirtschaftlichen Grundsätzen entsprechenden, internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen. Bei der Berechnung des Kostenersatzes gemäß Abs.4 Z1 sind allfällige Kostenreduzierungen zu berücksichtigen, die sich bei der betreffenden Statistik gemäß Abs.3 Z1, für die dieser Kostenersatz zu leisten ist, durch Reduzierung der Erhebungsintervalle, der Erhebungsmerkmale oder durch Änderung der Erhebungsart (Stichprobenerhebung anstatt Vollerhebung; Erhebung durch Heranziehung von Verwaltungs- und Registerdaten anstatt Erhebung durch Befragung) ergeben.
+§ 32. (1) Die Bundesanstalt erbringt ihre Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nichts anderes bestimmt ist.
+(2) Die Höhe der Entgelte und Kostenersätze sind auf Grundlage einer transparenten anerkannten betriebswirtschaftlichen Grundsätzen entsprechenden, internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen. Bei der Berechnung des Kostenersatzes gemäß Abs. 4 Z 1 sind allfällige Kostenreduzierungen zu berücksichtigen, die sich bei der betreffenden Statistik gemäß Abs. 3 Z 1, für die dieser Kostenersatz zu leisten ist, durch Reduzierung der Erhebungsintervalle, der Erhebungsmerkmale oder durch Änderung der Erhebungsart (Stichprobenerhebung anstatt Vollerhebung; Erhebung durch Heranziehung von Verwaltungs- und Registerdaten anstatt Erhebung durch Befragung) ergeben.
 (3) Der Bundesanstalt werden die Kosten
-- 1. für die Aufgaben gemäß §23 Abs.1 Z2 bis 8 sowie für die in Anlage II angeführten statistischen Erhebungen und Statistiken in den zum 31.Dezember 2002 für die Volkswirtschaftliche Gesamtrechnung notwendigen oder in Rechtsakten gemäß §4 Abs.1 Z1 und 2 oder in Verordnungen gemäß §4 Abs.4 vorgesehenen Ausmaßen und Periodizitäten pauschal durch den Betrag gemäß Abs.5 und
-- 2. für die übrigen Aufgaben gemäß §23 Abs.1 entsprechend Abs.2
+- 1. für die Aufgaben gemäß § 23 Abs. 1 Z 2 bis 8 sowie für die in Anlage II angeführten statistischen Erhebungen und Statistiken in den zum 31. Dezember 2002 für die Volkswirtschaftliche Gesamtrechnung notwendigen oder in Rechtsakten gemäß § 4 Abs. 1 Z 1 und 2 oder in Verordnungen gemäß § 4 Abs. 4 vorgesehenen Ausmaßen und Periodizitäten pauschal durch den Betrag gemäß Abs. 5 und
+- 2. für die übrigen Aufgaben gemäß § 23 Abs. 1 entsprechend Abs. 2
 ersetzt.
-(4) Die Kostenersätze gemäß Abs.3 haben zu leisten:
-- 1. für Statistiken und statistische Erhebungen der nach dem Gegenstand der Statistik oder Erhebung gemäß §2 Abs.1 Z2 des Bundesministeriengesetzes1986 zuständige Bundesminister, soweit diese über Abs.3 Z1 hinausgehen;
-- 2. für Aufgaben gemäß §23 Abs.1 Z9 der für diese Aufgabe zuständige Bundesminister;
-- 3. für die Aufgaben gemäß Abs.3 Z1 der Bundeskanzler.
-(5) Der Pauschalbetrag beträgt ab dem 1.Jänner 2000 jährlich 50,391 Millionen Euro.
-(6) Der Bundeskanzler hat der Bundesanstalt zur Abgeltung des zusätzlichen Aufwandes zur Errichtung und Führung des Unternehmensregisters gemäß §25 folgenden Pauschalbetrag jährlich zu leisten:
-- 1. im Jahr 2010 in der Höhe von 1.380.000Euro und in den Jahren 2011 bis 2013 in der Höhe von 690.000 Euro;
-- 2. im Jahr 2014 in der Höhe von 350.000Euro und in den Folgejahren zuzüglich einer jährlichen Valorisierung von 3%.
-(7) (Anm.: aufgehoben durch BGBl.I Nr.71/2003)
-(8) (Anm.: aufgehoben durch BGBl.I Nr.71/2003)
-(9) Den Bundesministern, die Kostenersätze gemäß Abs.4 Z1 und 2 zu leisten haben, ist auf Verlangen Einsicht in die Unterlagen über die Berechnung der Kostenersätze zu gewähren. Die Kostenersätze sind nach Maßgabe des Bedarfs quartalsweise im voraus anzuweisen.
-(10) Für Leistungen gemäß §23 Abs.2 und §29 Abs.1 ist von der Bundesanstalt ein Entgelt zu vereinbaren, das jedenfalls die mit der Vertragserfüllung verbundenen zusätzlichen Kosten deckt.
-(11) Eine Finanzierung der Aufgaben gemäß §23 Abs.2 durch Mittel aus den Aufgaben gemäß §23 Abs.1 ist unzulässig.
-(12) Die gemäß §11 Abs.4 den Gemeinden zu leistende Kostenabfindung wird der Bundesanstalt vom Bund unter Berücksichtigung der für diese Zwecke erhaltenen Einnahmen gesondert ersetzt.
-(13) Die gemäß Abs.6 in einem Kalenderjahr nicht benötigten Mittel können im darauffolgenden Kalenderjahr in Anspruch genommen werden.
+(4) Die Kostenersätze gemäß Abs. 3 haben zu leisten:
+- 1. für Statistiken und statistische Erhebungen der nach dem Gegenstand der Statistik oder Erhebung gemäß § 2 Abs. 1 Z 2 des Bundesministeriengesetzes 1986 zuständige Bundesminister, soweit diese über Abs. 3 Z 1 hinausgehen;
+- 2. für Aufgaben gemäß § 23 Abs. 1 Z 9 der für diese Aufgabe zuständige Bundesminister;
+- 3. für die Aufgaben gemäß Abs. 3 Z 1 der Bundeskanzler.
+(5) Der Pauschalbetrag beträgt ab dem 1. Jänner 2000 jährlich 50,391 Millionen Euro.
+(6) Der Bundeskanzler hat der Bundesanstalt zur Abgeltung des zusätzlichen Aufwandes jährlich einen Pauschalbetrag
+- 1. für die Führung des Unternehmensregisters (§ 25) im Jahr 2014 in der Höhe von 350 000 Euro und
+- 2. für die technische Führung der Informationsverpflichtungsdatenbank (§ 6 des Unternehmensserviceportalgesetzes – USPG, BGBl. I Nr. 52/2009) im Jahr 2014 in der Höhe von 90 000 Euro
+zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
+(Anm.: Abs. 7 und 8 aufgehoben durch BGBl. I Nr. 71/2003)
+(9) Den Bundesministern, die Kostenersätze gemäß Abs. 4 Z 1 und 2 zu leisten haben, ist auf Verlangen Einsicht in die Unterlagen über die Berechnung der Kostenersätze zu gewähren. Die Kostenersätze sind nach Maßgabe des Bedarfs quartalsweise im voraus anzuweisen.
+(10) Für Leistungen gemäß § 23 Abs. 2 und § 29 Abs. 1 ist von der Bundesanstalt ein Entgelt zu vereinbaren, das jedenfalls die mit der Vertragserfüllung verbundenen zusätzlichen Kosten deckt.
+(11) Eine Finanzierung der Aufgaben gemäß § 23 Abs. 2 durch Mittel aus den Aufgaben gemäß § 23 Abs. 1 ist unzulässig.
+(12) Die gemäß § 11 Abs. 4 den Gemeinden zu leistende Kostenabfindung wird der Bundesanstalt vom Bund unter Berücksichtigung der für diese Zwecke erhaltenen Einnahmen gesondert ersetzt.
+(13) Die gemäß Abs. 6 in einem Kalenderjahr nicht benötigten Mittel können im darauffolgenden Kalenderjahr in Anspruch genommen werden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12067265","since":"2000-01-01"} -->
@@ -589,12 +589,14 @@ ersetzt.
 (6) Über die Verhandlungen und Beschlüsse des Statistikrates ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12067278","since":"2000-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40124814","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Beschlüsse des Statistikrates**
-§46. (1) Der Statistikrat ist beschlußfähig, wenn alle Mitglieder unter Bekanntgabe der Tagesordnung schriftlich spätestens zwei Wochen vor dem Sitzungstermin eingeladen wurden und mindestens die Hälfte der Mitglieder, unter ihnen der Vorsitzende oder sein Stellvertreter, anwesend ist.
+§ 46. (1) Der Statistikrat ist beschlußfähig, wenn alle Mitglieder unter Bekanntgabe der Tagesordnung schriftlich spätestens zwei Wochen vor dem Sitzungstermin eingeladen wurden und mindestens die Hälfte der Mitglieder, unter ihnen der Vorsitzende oder sein Stellvertreter, anwesend ist.
 (2) Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefaßt. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
-(3) In dringenden Fällen kann schriftlich oder auf eine andere Art gemäß §51 Abs.3 abgestimmt werden, ohne daß der Statistikrat zu einer Sitzung zusammentritt (Rundlaufverfahren), wenn kein Mitglied des Statistikrates innerhalb der vom Vorsitzenden festzulegenden Frist von mindestens drei Arbeitstagen nach Versendung der Unterlagen gegen dieses Verfahren widerspricht. Ein Beschluß kommt zustande, wenn alle Statistikratsmitglieder zur Stimmabgabe eingeladen wurden und innerhalb der vom Vorsitzenden bestimmten Frist mindestens die Hälfte der Mitglieder ihre Stimme abgegeben haben.
+(3) In dringenden Fällen kann schriftlich oder auf eine andere Art gemäß § 51 Abs. 3 abgestimmt werden, ohne daß der Statistikrat zu einer Sitzung zusammentritt (Rundlaufverfahren), wenn kein Mitglied des Statistikrates innerhalb der vom Vorsitzenden festzulegenden Frist von mindestens drei Arbeitstagen nach Versendung der Unterlagen gegen dieses Verfahren widerspricht. Ein Beschluß kommt zustande, wenn alle Statistikratsmitglieder zur Stimmabgabe eingeladen wurden und innerhalb der vom Vorsitzenden bestimmten Frist mindestens die Hälfte der Mitglieder ihre Stimme abgegeben haben.
+(4) Ein Mitglied des Statistikrates kann ein anderes Mitglied schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betrauen. Das vertretene Mitglied ist bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
+(5) Der Statistikrat kann aus seiner Mitte einen oder mehrere Ausschüsse zu dem Zweck bestellen, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40112766","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
@@ -826,13 +828,13 @@ ersetzt.
 (2) Die näheren Bestimmungen über die Zusammensetzung der Fachbeiräte sowie über die Geschäftsordnung der Fachbeiräte hat der Bundeskanzler durch Verordnung zu erlassen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40023948","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 66","id":"NOR40124815","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **4. Hauptstück**
 **Strafbestimmungen**
 **Verwaltungsübertretung**
-§66. (1) Wer den Mitwirkungspflichten gemäß §§9 und 10 sowie §25 Abs.4 nicht nachkommt oder im Rahmen einer Befragung gemäß §9 oder §25 Abs.4 wissentlich unvollständige oder nicht dem besten Wissen entsprechende Angaben macht, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 180Euro zu bestrafen.
-(2) Abs.1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht der Verdacht einer Zuwiderhandlung durch ein solches Organ, so ist, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art.20 erster Satz B-VG) zu erstatten, in allen anderen Fällen an die Aufsichtsbehörde.
+§ 66. (1) Wer den Mitwirkungspflichten gemäß §§ 9 und 10 sowie § 25a Abs. 3 nicht nachkommt oder im Rahmen einer Befragung gemäß § 9 oder § 25 Abs. 4 wissentlich unvollständige oder nicht dem besten Wissen entsprechende Angaben macht, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 180 Euro zu bestrafen.
+(2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht der Verdacht einer Zuwiderhandlung durch ein solches Organ, so ist, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 erster Satz B-VG) zu erstatten, in allen anderen Fällen an die Aufsichtsbehörde.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12067299","since":"2000-01-01"} -->
@@ -894,20 +896,20 @@ ersetzt.
 (8) § 6 Abs. 4, § 28 Abs. 3, § 32 Abs. 6, § 46 Abs. 4 und 5, § 66 Abs. 1, § 74 Z 1 sowie die Anlage II in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40042670","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 74","id":"NOR40124817","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Vollziehung**
-§74. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. Hinsichtlich der §§23 bis 31, §32 Abs.1 bis 3 sowie Abs.9 bis 13, §§36 bis 38, §39 Abs.1 bis 6 und Abs.8, §§40 bis 43, §44 Abs.1, Abs.2 Z1 und Abs.5 bis 8, §§45 bis 47, §48 Abs.1, Abs.2 Z1, Abs.5 bis 9, §§50 bis 52, §53 Abs.1 Z2, §55, §56 Abs.1 bis 5 und Abs.7, §57, §61, §63 Abs.1, Abs.2 Z1, 2, 4 und 5, Abs.3 Z2, Abs.6 und 7, §§64 und 65, §§68 bis 72 der Bundeskanzler;
-- 2. hinsichtlich des §35 und des §60 Abs.1 und Abs.2, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, der Bundesminister für Finanzen;
-- 3. hinsichtlich des §17 Abs.3 und 4 sowie §60 Abs.2, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz;
-- 4. hinsichtlich der §§58, 59 und 62 Abs.1 der Bundesminister für Arbeit, Gesundheit und Soziales;
-- 5. hinsichtlich des §32 Abs.4 Z3, Abs.5 bis 8, §39 Abs.7 und §53 Abs.5 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
-- 6. hinsichtlich des §33 und §56 Abs.6 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler;
-- 7. hinsichtlich des §34 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für wirtschaftliche Angelegenheiten;
-- 8. hinsichtlich des §8 Abs.1 letzter Satz der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler;
-- 9. hinsichtlich des §11 Abs.4 zweiter Satz und des §32 Abs.4 Z1 und 2 sowie Abs.12 der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen;
-- 10. hinsichtlich des §19 Abs.1 letzter Satz und des §47 Abs.3 die Bundesregierung;
+§ 74. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. Hinsichtlich der §§ 23 bis 31, § 32 Abs. 1 bis 3, Abs. 9 bis 11 und 13, §§ 36 bis 38, § 39 Abs. 1 bis 6 und Abs. 8, §§ 40 bis 43, § 44 Abs. 1, Abs. 2 Z 1 und Abs. 5 bis 8, §§ 45 bis 47, § 48 Abs. 1, Abs. 2 Z 1, Abs. 5 bis 9, §§ 50 bis 52, § 53 Abs. 1 Z 2, § 55, § 56 Abs. 1 bis 5 und Abs. 7, § 57, § 61, § 63 Abs. 1, Abs. 2 Z 1, 2, 4 und 5, Abs. 3 Z 2, Abs. 6 und 7, §§ 64 und 65, §§ 68 bis 72 der Bundeskanzler;
+- 2. hinsichtlich des § 35 und des § 60 Abs. 1 und Abs. 2, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, der Bundesminister für Finanzen;
+- 3. hinsichtlich des § 17 Abs. 3 und 4 sowie § 60 Abs. 2, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz;
+- 4. hinsichtlich der §§ 58, 59 und 62 Abs. 1 der Bundesminister für Arbeit, Gesundheit und Soziales;
+- 5. hinsichtlich des § 32 Abs. 4 Z 3, Abs. 5 bis 8, § 39 Abs. 7 und § 53 Abs. 5 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
+- 6. hinsichtlich des § 33 und § 56 Abs. 6 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler;
+- 7. hinsichtlich des § 34 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für wirtschaftliche Angelegenheiten;
+- 8. hinsichtlich des § 8 Abs. 1 letzter Satz der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler;
+- 9. hinsichtlich des § 11 Abs. 4 zweiter Satz und des § 32 Abs. 4 Z 1 und 2 sowie Abs. 12 der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen;
+- 10. hinsichtlich des § 19 Abs. 1 letzter Satz und des § 47 Abs. 3 die Bundesregierung;
 - 11. im übrigen der Bundeskanzler oder der jeweils zuständige Bundesminister.
 
 ## Anl. 1
@@ -935,7 +937,7 @@ ersetzt.
 - 18. Gesamtrechnungen
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40042671","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Anl. 2","id":"NOR40124818","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 | Anlage II |
 | Erhebung/Statistik | Periodizität |
@@ -949,7 +951,7 @@ ersetzt.
 | Außenhandelsstatistik INTRASTAT | monatlich |
 | Baukostenindex für Wohnhaus- und Siedlungsbau | monatlich |
 | Baupreisindex für Hoch- und Tiefbau | vierteljährlich |
-| Begutachtung §57a Kraftfahrgesetz | jährlich |
+| Begutachtung gemäß § 57a Kraftfahrgesetz 1967 | jährlich bis 2012 |
 | Bestand und Zulassung von Kraftfahrzeugen | monatlich |
 | Bevölkerungsstände und Bevölkerungsprognosen | jährlich |
 | Bildungswesen-Statistik | jährlich |
@@ -969,12 +971,13 @@ ersetzt.
 | Europäische Arbeitskostenerhebung | 4-Jahres-Zyklus |
 | Europäische Verdienststrukturerhebung | 4-Jahres-Zyklus |
 | Europäischer Arbeitskostenindex (LCI) | vierteljährlich |
-| Forschung- und Entwicklungsstatistik (FE) | im Unternehmenssektor |
+| Forschung- und Entwicklungsstatistik (FE)im Unternehmenssektor |
 | (Firmeneigener Bereich) | 2-Jahres-Zyklus |
-| Forschung- und- Entwicklungsstatistik (FE) | - in allen volkswirtschaftlichen Sektoren (mit Ausnahme des Unternehmenssektors, firmeneigener Bereich) | 2-Jahres-Zyklus |
+| Forschung- und- Entwicklungsstatistik (FE) in allen volkswirtschaftlichen Sektoren |
+| (mit Ausnahme des Unternehmens-sektors, firmeneigener Bereich) | 2-Jahres-Zyklus |
 | Forschung- und Entwicklungsstatistik (FE) | -Jahresauswertungen | jährlich |
 | Futtermittelbilanzen | jährlich |
-| Gebarungsstatistik - öffentlichen Sektor | jährlich |
+| Gebarungsstatistik öffentlichen Sektor | jährlich |
 | Gebäude- und Wohnbaustatistik | vierteljährlich |
 | Geflügelproduktion | monatlich |
 | Gerichtliche Kriminalstatistik | jährlich |
@@ -997,7 +1000,7 @@ ersetzt.
 | Lenkerberechtigungen | jährlich |
 | LFBIS (= Land- und forstwirtschaftliches Betriebs-Informations-System) | laufend |
 | Luftverkehrsstatistik | monatlich |
-| Milcherzeugung und -verwendung | monatlich |
+| Milcherzeugung und verwendung | monatlich |
 | Mikrozensus: | Grundprogramm | vierteljährlich |
 | Sonderprogramm Arbeitskräfteerhebung | jährlich |
 | Arbeitskräfteerhebung-ad-hoc-Modul | jährlich |
@@ -1007,12 +1010,14 @@ ersetzt.
 | Produktivitätsindizes | monatlich |
 | Räumliche Gliederungen für statistische Auswertungen | laufend |
 | Register: |
-| Unternehmensregister | laufend |
+| Unternehmensregister (§ 25) | Errichtung |
+| Register der statistischen Einheiten (§ 25a) | laufend |
 | INTRASTAT Unternehmensregister | laufend |
-| Gebäuderegister | laufend |
+| Gebäude- und Wohnungsregister | laufend |
 | Land- und forstwirtschaftliches Register | laufend |
-| Bildungsstandregister | laufend |
-| Registerzählung - Großzählung 2011 (Vorbereitung und Probezählung) | laufend |
+| Informationsverpflichtungsdatenbank gemäß § 6 USPG | Errichtung |
+| Volks-, Arbeitsstätten-, Gebäude- und Wohnungszählung 2011 | Durchführung |
+| Volks-, Arbeitsstätten-, Gebäude- und Wohnungszählung 2021 (Vorbereitung) | laufend |
 | Rinderzählung (Stichprobe) | halbjährlich |
 | Schienengüterverkehrsstatistik | monatlich |
 | Schlachtungsstatistik (Schlachtgewichte, Fleischanfall, Schlachtungen) | monatlich |
