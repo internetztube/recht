@@ -95,11 +95,11 @@ Die Vertragsparteien kommen überein, die für die Durchführung der Förderunge
 Eine Abänderung dieser Vereinbarung ist nur schriftlich im Einvernehmen der Vertragsparteien möglich.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"LBG40009203","since":"2008-01-01"} -->
+<!-- {"label":"Art. 9","id":"LBG40013701","since":"2011-01-01","amended_by":"LGBl. Nr. 66/2012"} -->
 
 **Artikel 9**
 **Geltungsdauer, Kündigung**
-Diese Vereinbarung wird auf die Dauer von drei Jahren abgeschlossen. Die Vertragsparteien verzichten für diesen Zeitraum auf eine Kündigung. Ergibt die im Finanzausgleich für den Zeitraum 1. Jänner 2008 bis 31. Dezember 2013 vorgesehene Evaluierung der Kosten keine zusätzliche finanzielle Belastung der Länder im Sinne des Artikels 2 Absatz 1, verlängert sich die Geltungsdauer der Vereinbarung auf weitere drei Jahre.
+Diese Vereinbarung gilt bis 31. Dezember 2014. Die Vertragsparteien verzichten für diesen Zeitraum auf eine Kündigung.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"LBG40009204","since":"2008-01-01"} -->
