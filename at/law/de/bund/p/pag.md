@@ -187,19 +187,19 @@ language_status: "official"
 **6. Abschnitt**
 **Schutzzertifikatsanmeldungen und Schutzzertifikate**
 **Anmeldegebühr und Verlängerungsgebühr**
-§ 17. Für die Anmeldung eines ergänzenden Schutzzertifikates ist eine Anmeldegebühr von 250 Euro zu zahlen. Für den Antrag auf Verlängerung der Laufzeit eines ergänzenden Schutzzertifikates ist eine Gebühr von 150 Euro zu zahlen.
+§ 17. Für die Anmeldung eines ergänzenden Schutzzertifikates ist eine Anmeldegebühr von 300 Euro zu zahlen. Für den Antrag auf Verlängerung der Laufzeit eines ergänzenden Schutzzertifikates ist eine Gebühr von 200 Euro zu zahlen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40125535","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Jahresgebühren
+**Jahresgebühren**
 § 18. (1) Für jedes ergänzende Schutzzertifikat sind nach Maßgabe der in Anspruch genommenen, gegebenenfalls verlängerten Laufzeit Jahresgebühren zu zahlen. Die Jahresgebühr beträgt
-| für das erste Jahr | 2 200 Euro, |
-| für das zweite Jahr | 2 500 Euro, |
-| für das dritte Jahr | 2 800 Euro, |
-| für das vierte Jahr | 3 100 Euro, |
-| für das fünfte Jahr | 3 400 Euro, |
-| für das begonnene sechste Jahr | 2 500 Euro. |
+- für das erste Jahr 2 500 Euro,
+- für das zweite Jahr 2 900 Euro,
+- für das dritte Jahr 3 300 Euro,
+- für das vierte Jahr 3 700 Euro,
+- für das fünfte Jahr 4 100 Euro,
+- für das begonnene sechste Jahr 2 900 Euro.
 (2) Die Jahresgebühren werden jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Tag des Wirksamwerdens fällt. Sie können drei Monate vor ihrem Fälligkeitstag gezahlt werden und sind spätestens innerhalb von sechs Monaten nach dem Fälligkeitstag zu zahlen. Bei jeder Zahlung nach dem Fälligkeitstag ist neben der Jahresgebühr ein Zuschlag von 20 vH zu zahlen.
 (3) Wird das Schutzzertifikat erst nach dem Tag des Wirksamwerdens rechtskräftig erteilt, so sind die inzwischen fällig gewordenen Jahresgebühren innerhalb von sechs Monaten ab Zustellung des Erteilungsbeschlusses ohne Zuschlag zu zahlen. Wird die Verlängerung der Laufzeit erst nach Ablauf der Laufzeit des Schutzzertifikats rechtskräftig bewilligt, so sind die inzwischen fällig gewordenen Jahresgebühren innerhalb von sechs Monaten ab Zustellung des Beschlusses über die Verlängerung der Laufzeit ohne Zuschlag zu zahlen.
 
@@ -219,9 +219,9 @@ Jahresgebühren
 **Für die Anmeldung zu zahlende Gebühren**
 § 20. Für die Anmeldung sind folgende Gebühren zu zahlen:
 - 1. Anmeldegebühr
-- a) für eine Einzelanmeldung 50 Euro,
-- b) für eine Sammelanmeldung 100 Euro,
-zuzüglich 10 Euro für das 11. und für jedes weitere der darin zusammengefassten Muster;
+- a) für eine Einzelanmeldung 65 Euro,
+- b) für eine Sammelanmeldung 122 Euro,
+zuzüglich 18 Euro für das 11. und für jedes weitere der darin zusammengefassten Muster;
 - 2. Zuschlag für eine Geheimmusteranmeldung 50 vH
 der zu zahlenden Anmeldegebühr;
 - 3. Klassengebühr für eine Einzelanmeldung pro Klasse 15 Euro,
@@ -231,10 +231,10 @@ der zu zahlenden Anmeldegebühr;
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40125537","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Erneuerungsgebühren
+**Erneuerungsgebühren**
 § 21. (1) Die Erneuerungsgebühr beträgt
-- 1. für Einzelmuster 100 Euro,
-- 2. für Muster einer Sammelanmeldung pro Muster 50 Euro.
+- 1. für Einzelmuster 125 Euro,
+- 2. für Muster einer Sammelanmeldung pro Muster 85 Euro.
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende gezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist ein Zuschlag von 20 vH zur Erneuerungsgebühr zu zahlen.
 
 ## § 22
@@ -249,7 +249,7 @@ Erneuerungsgebühren
 - darin enthalten ein Entgelt für die Recherche in Höhe von 40 Euro,
 - b) für eine Verbandsmarke ..1 140 Euro,
 - darin enthalten ein Entgelt für die Recherche in Höhe von 40 Euro,
-- 2. Klassengebühr für jede Klasse ab der 4. Klasse 40 Euro
+- 2. Klassengebühr für jede Klasse ab der 4. Klasse 72 Euro
 - 3. Druckkostenbeitrag, dessen Höhe mit Verordnung festzusetzen ist.
 (2) Wenn die Anmeldung nicht zur Registrierung führt, ist von der unter Abs. 1 Z 1 genannten Gebühr folgender Betrag zurückzuzahlen
 - a) für eine Marke 100 Euro,
@@ -268,9 +268,9 @@ Erneuerungsgebühren
 <!-- {"label":"§ 24","id":"NOR40125539","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 Erneuerungsgebühren
-§ 24. (1) Die Erneuerungsgebühr beträgt
-- 1. für eine Marke 500 Euro,
-- 2. für eine Verbandsmarke 2 000 Euro.
+§ 24. (1) Die Erneuerungsgebühr beträgt vorbehaltlich der Abs. 1a und 1b
+- 1. für eine Marke 650 Euro,
+- 2. für eine Verbandsmarke 2 600 Euro.
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende eingezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist außer der Erneuerungsgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
 
 ## § 25
@@ -279,7 +279,7 @@ Erneuerungsgebühren
 **10. Abschnitt**
 **Internationale Markenanmeldungen**
 **Inlandsgebühr**
-§ 25. Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 100 Euro zu zahlen. Wird die internationale Registrierung sowohl nach dem Madrider Abkommen über die internationale Registrierung von Marken als auch nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken beantragt, so ist jedenfalls nur eine Inlandsgebühr zu zahlen.
+§ 25. Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 135 Euro zu zahlen. Wird die internationale Registrierung sowohl nach dem Madrider Abkommen über die internationale Registrierung von Marken als auch nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken beantragt, so ist jedenfalls nur eine Inlandsgebühr zu zahlen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40092104","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
@@ -312,23 +312,9 @@ Erneuerungsgebühren
 
 **Verfahrensgebühren**
 § 28. (1) Die Gebühren betragen für:
-- 1. die Beschwerde an die Beschwerdeabteilung im Verfahren
-- ohne Gegenpartei 220 Euro,
-- mit Gegenpartei 300 Euro,
-- 2. den Antrag auf Anberaumung einer
-- mündlichen Verhandlung vor der Beschwerdeabteilung 150 Euro,
-- 3. jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag 450 Euro,
-- 4. die Berufung und die Beschwerde an den
-- Obersten Patent- und Markensenat 600 Euro,
-- 5. die Kostenberufung an den Obersten Patent- und Markensenat 300 Euro,
-- 6. den Antrag auf Änderung des Namens oder der Firma
-- des Anmelders oder Rechtsinhabers 40 Euro,
-- 7. den Antrag auf Änderung des Anmelders oder Rechtsinhabers,
-- auf Eintragung oder Löschung einer Lizenz oder Lizenzübertragung,
-- eines Pfandrechtes oder eines sonstigen, insbesondere dinglichen
-- Rechtes 70 Euro,
-- 8. den Antrag auf Änderung des Anmelders oder Rechtsinhabers
-- einer Verbandsmarke 280 Euro,
+- 1. die Beschwerde an die Rechtsmittelabteilung im Verfahren
+ohne Gegenpartei ………………………………………………...220 Euro,
+mit Gegenpartei .………………………………………………...370 Euro,
 - 9. den Antrag auf Eintragung einer Streitanmerkung 40 Euro,
 - 10. den Antrag auf Weiterbehandlung 150 Euro,
 - 11. den Antrag auf Wiedereinsetzung in den vorigen Stand 220 Euro.
@@ -397,6 +383,13 @@ Erneuerungsgebühren
 (3) Gebührenstundungen, die für vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 126/2009 bewilligt wurden, gelten vorbehaltlich Abs. 4 bis zum Ablauf der Zahlungsfrist für die sechste Jahresgebühr. Die Stundungen umfassen auch die Veröffentlichungsgebühren.
 (4) Jahresgebühren bis zum fünften Jahr der Laufzeit, die gemäß Abs. 3 gestundet wurden, gelten als erlassen. Für Gebühren, deren Zahlungsfrist gemäß § 7 in der vor Inkrafttreten des BGBl. I Nr. 126/2009 geltenden Fassung nach dem fünften Jahr der Laufzeit endet, bleibt die Zahlungsfrist unverändert.
 (Anm.: Abs. 5 Tritt mit dem Inkrafttreten des Übereinkommens über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente in Kraft.)
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40125545","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+§ 36a. (1) Für Anmeldungen und Anträge, die vor dem Inkrafttreten des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, eingereicht werden, sind § 3 Abs. 1, §§ 5, 13 Abs. 1 und 9, § 15 Abs. 1, §§ 17, 20 Z 1, § 22 Abs. 1 Z 2, §§ 23, 25, 26 Abs. 4 und § 28 Abs. 1 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(2) Für Jahres- und Erneuerungsgebühren für Schutzzertifikate, Marken und Muster, deren Fälligkeitstag vor dem Inkrafttreten des Budgetbegleitgesetzes 2011 liegt, sind § 18 Abs. 1, § 21 Abs. 1 und § 24 Abs. 1 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(3) Für Jahres- und Erneuerungsgebühren für Schutzzertifikate, Marken und Muster, deren Fälligkeitstag nach dem Inkrafttreten des Budgetbegleitgesetzes 2011 liegt und deren Zahlung vor Inkrafttreten dieses Bundesgesetzes rechtswirksam bewirkt wurde, sind § 18 Abs. 1, § 21 Abs. 1 und § 24 Abs. 1 bis 1b in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40059745","since":"2005-07-01"} -->
