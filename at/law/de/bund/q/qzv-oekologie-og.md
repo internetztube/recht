@@ -63,7 +63,7 @@ language_status: "official"
 - 30. Trophischer Grundzustand: Der Referenzzustand für einen Gewässertyp im Hinblick auf trophische Belastung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40117015","since":"2010-03-30"} -->
+<!-- {"label":"§ 4","id":"NOR40125599","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
 
 **Qualitätskomponenten für die Bestimmung des ökologischen Zustandes von Oberflächengewässern**
 §4. (1) In dieser Verordnung werden für Typen von Oberflächengewässern Werte für die in den Absätzen2 bis 4 genannten biologischen, hydromorphologischen und allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten festgelegt.
@@ -89,14 +89,16 @@ language_status: "official"
 - 1. für Fließgewässer
   - a) Temperaturverhältnisse,
   - b) Sauerstoffhaushalt,
-  - c) Versauerungszustand und
-  - d) Nährstoffverhältnisse,
+  - c) Versauerungszustand,
+  - d) Nährstoffverhältnisse und
+  - e) Salzgehalt,
 - 2. für Seen
   - a) Sichttiefe,
   - b) Temperaturverhältnisse,
   - c) Sauerstoffhaushalt,
-  - d) Versauerungszustand und
-  - e) Nährstoffverhältnisse.
+  - d) Versauerungszustand,
+  - e) Nährstoffverhältnisse und
+  - f) Salzgehalt.
 (5) Die Typen von Oberflächengewässern bezogen auf die biologischen Qualitätskomponenten sind
 - 1. für Fließgewässer auf der Grundlage der aquatischen Bioregionen (Anlage A1) sowie der Kriterien Seehöhe, Einzugsgebietsgröße sowie biotischer Faktoren (saprobieller Grundzustand, trophischer Grundzustand, Fischregionen) in Anlage A2 und
 - 2. für Seen auf der Grundlage der aquatischen Bioregionen (Anlage A1) sowie der Kriterien Seehöhe und mittlerer Tiefe sowie biotischer Faktoren in Anlage A3
@@ -106,7 +108,7 @@ festgelegt. Die Information, welchem Gewässertyp ein bestimmter Gewässerabschn
   - a) biologischen,
   - b) hydromorphologischen und
   - c) allgemeinen physikalisch-chemischen Qualitätskomponenten eingehalten werden und
-- 2. §7 Abs.2 der Qualitätszielverordnung Chemie Oberflächengewässer (QZV Chemie OG), BGBl.II Nr.96/2006, eingehalten wird.
+- 2. §6 Abs.2 der Qualitätszielverordnung Chemie Oberflächengewässer (QZV Chemie OG), BGBl.II Nr.96/2006, eingehalten wird.
 (7) Ein Oberflächenwasserkörper befindet sich in einem guten ökologischen Zustand, wenn
 - 1. die im 2. bzw. 3.Hauptstück für den guten Zustand festgelegten Werte für die
   - a) biologischen und
@@ -219,20 +221,21 @@ und im natürlichen Fischlebensraum die in Anlage G festgelegten Werte für die 
 (6) Die Uferdynamik ist nur stellenweise eingeschränkt, die Ufer sind nur über kurze Strecken, wie zB durch lokale Sicherungen, verbaut und die Sohldynamik ist nur stellenweise durch Maßnahmen zur Sohlstabilisierung, wie zB durch Sohlschwellen, auf kurzen Strecken eingeschränkt, wobei zwischen den Bauwerken offenes Substrat und Dynamik möglich sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40117025","since":"2010-03-30"} -->
+<!-- {"label":"§ 14","id":"NOR40125600","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
 
-**3.Abschnitt**
+**3. Abschnitt**
 **Qualitätsziele für die allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten**
 **Qualitätsziele für die allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten**
-§14. (1) Die allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten gemäß §4 Abs.4 Z 1 werden anhand der Parameter Temperatur, biologischer Sauerstoffbedarf (BSB5), gelöster organischer Kohlenstoff (DOC), Sauerstoffsättigung (O2%), pH-Wert, Orthophosphat (PO4-P) und Nitrat (NO3-N) beurteilt.
+§ 14. (1) Die allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten gemäß § 4 Abs. 4 Z 1 werden anhand der Parameter Temperatur, biologischer Sauerstoffbedarf (BSB5), gelöster organischer Kohlenstoff (DOC), Sauerstoffsättigung (O2%), pH-Wert, Orthophosphat (PO4-P), Nitrat (NO3-N) und Chlorid beurteilt.
 (2) Die Werte sind für den Parameter
-- 1. Temperatur in AnlageH1,
-- 2. Biologischer Sauerstoffbedarf in AnlageH2,
-- 3. gelöster organischer Kohlenstoff in AnlageH3,
-- 4. Sauerstoffsättigung in AnlageH4,
-- 5. pH-Wert in AnlageH5,
-- 6. Orthophosphat in AnlageH6 und
-- 7. Nitrat in AnlageH7
+- 1. Temperatur in Anlage H 1,
+- 2. Biologischer Sauerstoffbedarf in Anlage H 2,
+- 3. gelöster organischer Kohlenstoff in Anlage H 3,
+- 4. Sauerstoffsättigung in Anlage H 4,
+- 5. pH-Wert in Anlage H 5,
+- 6. Orthophosphat in Anlage H 6,
+- 7. Nitrat in Anlage H 7 und
+- 8. Chlorid in Anlage H 8
 festgelegt.
 (3) Die für den guten Zustand festgelegten Werte für die allgemeinen Bedingungen der physikalisch-chemischen Qualitätskomponenten gelten auch bei Überschreitung als eingehalten, wenn die Überschreitung nicht über jenen Bereich hinausgeht, innerhalb dessen die vom jeweiligen Parameter abhängige Einhaltung der für den guten Zustand festgelegten Werte für die biologischen Qualitätskomponenten unter Berücksichtigung der Dynamik des typspezifischen aquatischen Ökosystems langfristig gewährleistet ist.
 (4) Die methodischen Vorgaben der Gewässerzustandsüberwachungsverordnung (GZÜV), BGBl. II Nr. 479/2006, sind einzuhalten.
@@ -313,7 +316,7 @@ für jeden Seentyp festgelegt.
 (4) Die methodischen Vorgaben der GZÜV sind einzuhalten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40125832","since":"2010-12-24","amended_by":"BGBl. II Nr. 461/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40125601","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
 
 **4.Hauptstück**
 **Schlussbestimmungen**
@@ -322,17 +325,19 @@ für jeden Seentyp festgelegt.
 (2) § 4 Abs. 4 Z 1 und 2, Abs. 6 Z 2, § 14 Abs. 1 und 2, § 21 Abs. 1, § 22 samt Überschrift, Anlage A 1, A 2.1, A 2.2, A 2.3, A 2.4, Anlage H und Anlage L in der Fassung der Verordnung, BGBl. II Nr.461/2010 treten mit 1. Jänner 2011 in Kraft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40117033","since":"2010-03-30"} -->
+<!-- {"label":"§ 22","id":"NOR40125602","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
 
-**Bezugnahme auf Gemeinschaftsrecht**
-§22. Mit dieser Verordnung wird die Richtlinie 2000/60/EG zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, ABl. Nr.L327 vom 22.Dezember 2000 S.1, umgesetzt.
+**Bezugnahme auf Unionsrecht**
+§22. Mit dieser Verordnung werden folgende Rechtsakte der Europäischen Union umgesetzt:
+- 1. Richtlinie 2000/60/EG zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, ABl.Nr.L327 vom 22.Dezember 2000 S1;
+- 2. Richtlinie 2009/90/EG zur Festlegung technischer Spezifikationen für die chemische Analyse und die Überwachung des Gewässerzustands gemäß der Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates, ABl.Nr.L201 vom 1.August2009.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40117034","since":"2010-03-30"} -->
+<!-- {"label":"Anl. 1","id":"NOR40125603","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
 
 **Anlage A**
 **Typen von Oberflächengewässern (§ 4)**
-(Anm.: Anlage A ist als PDF dokumentiert.)
+(Anm.: Anlage A und die Änderung, BGBl. II Nr. 461/2010, als PDF dokumentiert)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40117035","since":"2010-03-30"} -->
@@ -377,11 +382,11 @@ für jeden Seentyp festgelegt.
 (Anm.: Anlage G als PDF dokumentiert)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40117041","since":"2010-03-30"} -->
+<!-- {"label":"Anl. 8","id":"NOR40125604","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
 
 **Anlage H**
-**Physikalisch-chemische Qualitätskomponenten - Fließgewässer*) (§ 14)**
-(Anm.: Anlage H ist als PDF dokumentiert.)
+**Physikalisch-chemische Qualitätskomponenten – Fließgewässer*) (§ 14)**
+(Anm.: Anlage H und die Änderung, BGBl. II Nr. 461/2010, als PDF dokumentiert)
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR40117042","since":"2010-03-30"} -->
@@ -405,8 +410,8 @@ für jeden Seentyp festgelegt.
 (Anm.: Anlage K als PDF dokumentiert)
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40117045","since":"2010-03-30"} -->
+<!-- {"label":"Anl. 12","id":"NOR40125605","since":"2011-01-01","amended_by":"BGBl. II Nr. 461/2010"} -->
 
 **Anlage L**
-**Physikalisch-chemische Qualitätskomponenten - Seen (§ 20)**
-(Anm.: Anlage L ist als PDF dokumentiert.)
+**Physikalisch-chemische Qualitätskomponenten – Seen (§ 20)**
+(Anm.: Anlage L und die Änderung, BGBl. II Nr. 461/2010, sind als PDF dokumentiert)
