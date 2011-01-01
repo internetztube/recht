@@ -144,12 +144,6 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 **Zuständigkeit und Geschäftsverteilung**
 (Anm.: § 23 aufgehoben durch BGBl. I Nr. 30/2003)
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR12034450","since":"1989-01-01"} -->
-
-**Jugendschutzsachen**
-§ 25. Den die Gerichtsbarkeit in Jugendstrafsachen ausübenden Gerichten obliegt auch die Gerichtsbarkeit über Erwachsene wegen der §§ 198 und 199 StGB, wenn durch die Tat ausschließlich oder überwiegend Minderjährige verletzt oder gefährdet worden sind.
-
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40106024","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
 
