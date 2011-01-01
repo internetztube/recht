@@ -786,6 +786,16 @@ Die vorzeitige Beendigung des Studiums ist bei der vorzeitigen Beendigung von St
 (5) Wird ein ordentliches Studium aufgrund eines gemeinsamen Studienprogramms abgeschlossen, bei dessen Durchführung bei einem Studienumfang von bis zu 120 ECTS-Credits jeweils mindestens 30 ECTS-Credits, bei einem Studienumfang von mindestens 120 ECTS-Credits jeweils mindestens 60 ECTS-Credits unter der Verantwortung einer ausländischen Partnerinstitution erbracht wurden, ist es zulässig, die Verleihung des akademischen Grades durch eine gemeinsame Urkunde mit dieser Partnereinrichtung oder diesen Partnereinrichtungen vorzunehmen.
 (6) Werden die Voraussetzungen für einen akademischen Grad mit demselben Wortlaut mehr als einmal erbracht, so ist derselbe akademische Grad auch mehrfach zu verleihen.
 
+## § 65a
+<!-- {"label":"§ 65a","id":"NOR40119339","since":"2011-01-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+
+**Verleihung des akademischen Grades „Bachelor of Education“ aufgrund hochschulischer Nachqualifizierung**
+§ 65a. (1) Auf Antrag ist Personen, die
+- 1. eine insgesamt sechssemestrige Lehramtsausbildung oder
+- 2. eine Lehramtsausbildung unter sechs Semestern sowie ein zusätzliches Lehramt
+nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvorschriften erfolgreich abgeschlossen bzw. erlangt haben, nach Absolvierung von berufsbegleitenden Ergänzungsstudien sowie einer Bachelorarbeit im Gesamtausmaß von 39 ECTS (davon 9 ECTS für die Bachelorarbeit) der akademische Grad „Bachelor of Education, BEd“ zu verleihen. Der Antrag ist an einer Pädagogischen Hochschule oder an einer anerkannten privaten Pädagogischen Hochschule bzw. an einem anerkannten privaten Studiengang zu stellen, an der das entsprechende Bachelorstudium geführt wird. Das zuständige Regierungsmitglied hat durch Verordnung die näheren Regelungen über die Gestaltung des berufsbegleitenden Ergänzungsstudiums zu erlassen. Dabei können Qualifikationen, die erlangt wurden, zur Gänze oder zum Teil nach den Anforderungen des Rahmencurriculums anerkannt werden. Diesbezüglich kommen beispielsweise einschlägige Ausbildungen wie ein erfolgreich abgeschlossenes Universitäts- oder Fachhochschulstudium, ein weiteres Lehramtsstudium (sofern dieses nicht Zugangsvoraussetzung gemäß § 65a Abs. 1 Z 2 ist), berufsbegleitende Fort- und Weiterbildungen wie Universitäts- oder Hochschullehrgänge, auf Lehramtsstudien aufbauende Studien zur Erlangung zusätzlicher Lehrbefähigungen, Zusatzausbildungen für Sonderschullehrerinnen und –lehrer oder weitere inhaltlich und anforderungsmäßig entsprechende Zusatzqualifikationen, Projektbetreuungen, Führungstätigkeiten im Schulbereich, einschlägige Veröffentlichungen sowie sonstige für den Lehrberuf relevante Qualifikationen in Betracht. Diese sind in einem Kompetenzportfolio zu dokumentieren.
+(2) § 65 Abs. 3 und 4 finden Anwendung.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40075837","since":"2007-10-01"} -->
 
