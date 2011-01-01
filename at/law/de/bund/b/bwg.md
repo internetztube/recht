@@ -3748,6 +3748,11 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 § 103j. (1) Berechtigungen zur Erbringung des Geschäftes der Ausgabe und Verwaltung von Zahlungsmitteln wie Kreditkarten und Reiseschecks gemäß § 1 Abs. 1 Z 6 BWG, BGBl. Nr. 532/1993 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] bereits bestehen, bleiben aufrecht und berechtigen auch zur Durchführung der in § 1 Abs. 2 Z 4 und 6 ZaDiG genannten Zahlungsdienste.
 (2) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] gemäß dem BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, bestehende Berechtigungen zur Erbringung des Finanztransfergeschäftes werden in der Weise übergeleitet, dass § 1 Abs. 1 Z 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008 der Berechtigung gemäß § 1 Abs. 2 Z 5 ZaDiG entspricht.
 
+## § 103k
+<!-- {"label":"§ 103k","id":"NOR40107625","since":"2011-01-01"} -->
+
+§ 103k. Ab dem 1. Jänner 2011 gilt § 93 Abs. 4 mit der Maßgabe, dass die Einlagen nicht natürlicher Personen bis zu einem Betrag von 100 000 Euro gesichert sind.
+
 ## § 103l
 <!-- {"label":"§ 103l","id":"NOR40115474","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
 
