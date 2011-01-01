@@ -448,7 +448,7 @@ Anm. 1: Art. 1 Z 20 der Novelle BGBl. I Nr. 256/2021 lautet: „In § 29 Abs. 1 
 § 37. Um sich einen Überblick über den Stand der Einhaltung der lebensmittelrechtlichen Vorschriften zu verschaffen, insbesondere um bestimmte Fragestellungen abzuklären, können der Bundesminister für Gesundheit oder der Landeshauptmann Monitoringaktionen (Beobachtungen gemäß Art. 2 Z 8 der Verordnung (EG) Nr. 882/2004) anordnen. Bei Probenahme im Rahmen von Monitoringaktionen ist abweichend von § 36 Abs. 2 nur eine Probe zu entnehmen. Monitoringproben ziehen unmittelbar keine Maßnahmen gemäß § 39 sowie keine Beschlagnahme gemäß § 41 nach sich. Die Aufsichtsorgane sind unverzüglich von der für die Untersuchung zuständigen Stelle über Ergebnisse, die auf den Verdacht eines Verstoßes gegen die lebensmittelrechtlichen Vorschriften schließen lassen, zu informieren.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40122298","since":"2010-10-20","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40122350","since":"2011-01-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **Pflichten der Unternehmer**
 §38. (1) Unternehmer sind verpflichtet,
@@ -556,7 +556,7 @@ gegebenenfalls die erforderlichen Maßnahmen gemäß Abs. 1 anzuordnen.
 (4) Der Bundesminister für Gesundheit kann durch Verordnung nähere Vorschriften für die Gestaltung der Berichte gemäß Abs. 2 sowie für Inhalt und Format der erforderlichen Unterlagen gemäß Abs. 3 erlassen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40122303","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 45","id":"NOR40163910","since":"2011-01-01","amended_by":"BGBl. I Nr. 67/2014"} -->
 
 **Kontrolle nach den Verordnungen (EG) Nr. 509/2006 und 510/2006**
 § 45. (1) Die Kontrolle der Einhaltung der Produktspezifikation nach Art. 15 der Verordnung (EG) Nr. 509/2006 und Art. 11 der Verordnung (EG) Nr. 510/2006 wird von nach Abs. 4 für die Produktspezifikation zugelassenen Kontrollstellen durchgeführt.
@@ -894,6 +894,12 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 (7) Die Bewilligung ist zurückzunehmen oder einzuschränken, wenn die Voraussetzungen für ihre Erteilung nicht mehr oder nur noch in eingeschränktem Umfang gegeben sind.
 (8) Gemäß § 73 Abs. 2 autorisierte Personen werden mit ihrem Namen und dem Bewilligungsumfang in einer vom Bundesministerium für Gesundheit herauszugebenden Liste veröffentlicht.
 
+## § 74
+<!-- {"label":"§ 74","id":"NOR40122325","since":"2011-01-01","amended_by":"BGBl. I Nr. 95/2010"} -->
+
+**Pflichten von Labors**
+§ 74. Labors, die im Rahmen von § 38 Abs. 1 Z 6 das Vorliegen von Zoonosen und Zoonosenerregern untersuchen, haben Isolate unverzüglich, längstens jedoch binnen zwei Tagen, dem gemäß § 75 zuständigen Referenzlabor anonymisiert und unter Hinweis auf die Produktgruppe zu übermitteln.
+
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40122326","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
 
@@ -1045,7 +1051,7 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 § 89. Das Gericht oder die Staatsanwaltschaft haben den jeweils zuständigen Landeshauptmann und den Bundesminister für Gesundheit über den Ausgang der nach diesem Abschnitt anhängigen Strafverfahren zu verständigen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40122331","since":"2010-10-20","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 90","id":"NOR40122351","since":"2011-01-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **2. Abschnitt**
 **Verwaltungsstrafbestimmungen**
