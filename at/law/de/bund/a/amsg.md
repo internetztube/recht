@@ -647,6 +647,13 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (7) Die Qualifizierungsunterstützung gilt für die Lohnsteuer als steuerpflichtiger Lohn und für sonstige Abgaben und Beihilfen auf Grund bundesgesetzlicher Vorschriften als Entgelt. Während des Bezuges der Qualifizierungsunterstützung richten sich die Beiträge und die Leistungen der Sozialversicherung nach der letzten Beitragsgrundlage vor Beginn der Qualifizierungsmaßnahme, wenn diese höher ist als die aktuelle Beitragsgrundlage.
 (8) Eine Kommunalsteuer hat der Arbeitgeber für die Qualifizierungsunterstützung nicht zu entrichten.
 
+## § 37d
+<!-- {"label":"§ 37d","id":"NOR40124842","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Aktivierungsbeihilfe**
+§ 37d. (1) Aktivierungsbeihilfe kann Arbeitgebern gewährt werden, die im Auftrag des AMS ArbeitnehmerInnen mit dem Zweck der Wiedereingliederung in den Arbeitsmarkt im Rahmen eines Sozialökonomischen Betriebes oder eines Gemeinnützigen Beschäftigungsprojektes gemäß § 9 Abs. 7 AlVG beschäftigen.
+(2) Aktivierungsbeihilfe kann für jede gemäß Abs. 1 beschäftigte Person in der Höhe des durchschnittlichen Arbeitslosengeldes des letzten Kalenderjahres zuzüglich der bei Bezug eines derartigen Arbeitslosengeldes anfallenden Aufwendungen für Kranken-, Pensions- und Unfallversicherung jeweils für längstens ein Jahr gewährt werden.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40053752","since":"2004-07-15","amended_by":"BGBl. I Nr. 77/2004"} -->
 
