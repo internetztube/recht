@@ -85,7 +85,7 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - b) beim Eingang aus Drittgebieten der Ort, an dem das Mineralöl in sinngemäßer Anwendung von Art. 40 des Zollkodex zu gestellen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40115198","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40124371","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Steuersätze**
 § 3. (1) Die Mineralölsteuer beträgt:
@@ -102,6 +102,9 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - d) wenn die Steuerschuld nach dem 31. Dezember 2009 entsteht,
     - aa) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg 442 Euro;
     - bb) ansonsten 475 Euro;
+  - e) wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht,
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg 482 Euro;
+    - bb) ansonsten 515 Euro;
 - 2. für 1 000 l Benzin der Unterpositionen 2710 11 31, 2710 11 51 und 2710 11 59 der Kombinierten Nomenklatur,
   - a) wenn die Steuerschuld nach dem 31. Dezember 2004 und vor dem 1. Juli 2007 entsteht,
     - aa) mit einem Schwefelgehalt von höchstens 10 mg/kg 489 Euro;
@@ -115,9 +118,13 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - d) wenn die Steuerschuld nach dem 31. Dezember 2009 entsteht,
     - aa) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg 514 Euro;
     - bb) ansonsten 547 Euro;
+  - e) wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht,
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 46 l und einem Schwefelgehalt von höchstens 10 mg/kg 554 Euro;
+    - bb) ansonsten 587 Euro;
 - 3. für 1 000 l mittelschwere Öle der Unterpositionen 2710 19 21 und 2710 19 25 der Kombinierten Nomenklatur,
   - a) 325 Euro, wenn die Steuerschuld nach dem 30. September 2005 und vor dem 1. Juli 2007 entsteht;
   - b) 355 Euro, wenn die Steuerschuld nach dem 30. Juni 2007 entsteht;
+  - c) 397 Euro, wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht;
 - 4. für 1 000 l Gasöle der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, ausgenommen gekennzeichnetes Gasöl,
   - a) wenn die Steuerschuld nach dem 30. September 2005 und vor dem 1. Juli 2007 entsteht,
     - aa) mit einem Gehalt an biogenen Stoffen von mindestens 44 l und einem Schwefelgehalt von höchstens 10 mg/kg 297 Euro;
@@ -128,6 +135,9 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - c) wenn die Steuerschuld nach dem 31. Dezember 2009 entsteht,
     - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg 347 Euro;
     - bb) ansonsten 375 Euro;
+  - d) wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht,
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg 397 Euro;
+    - bb) ansonsten 425 Euro;
 - 5. für 1 000 l gekennzeichnetes Gasöl (§ 9)
   - a) mit einem Schwefelgehalt von höchstens 10 mg/kg 98 Euro;
   - b) mit einem Schwefelgehalt von mehr als 10 mg/kg 128 Euro;
@@ -143,10 +153,13 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
   - d) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 31. Dezember 2009 entsteht,
     - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg 347 Euro;
     - bb) ansonsten 375 Euro;
+  - e) ansonsten für 1 000 l, wenn die Steuerschuld nach dem 31. Dezember 2010 entsteht,
+    - aa) mit einem Gehalt an biogenen Stoffen von mindestens 66 l und einem Schwefelgehalt von höchstens 10 mg/kg 397 Euro;
+    - bb) ansonsten 425 Euro;
 - 8. für 1 000 kg Flüssiggase, wenn sie als Treibstoff verwendet werden, 261 €, ansonsten 43 €;
 - 9. andere als die in Z 1 bis 8 angeführten Mineralöle, einschließlich der Mineralöle, auf die gemäß § 2 Abs. 8 die Bestimmungen dieses Bundesgesetzes über Kraftstoffe und Heizstoffe anzuwenden sind, unterliegen demselben Steuersatz wie jene Mineralöle, denen sie nach ihrer Beschaffenheit und ihrem Verwendungszweck am nächsten stehen.
 (1a) Zur Erreichung des Gehaltes an biogenen Stoffen im Sinne von Abs. 1 können Bioethanol, Fettsäuremethylester, Biogas, Biomethanol, Biodimethylether, Bio-ETBE, Bio-MTBE, synthetische Biokraftstoffe, Biowasserstoff und reines Pflanzenöl eingesetzt werden, wobei die Anrechnung auf den Anteil mit biogenem Ursprung beschränkt ist, insbesondere im Falle von Bio-ETBE auf einen Anteil in Höhe von 47% des beigemischten Bio-ETBE und im Falle von Bio-MTBE auf einen Anteil von 36% des beigemischten Bio-MTBE.
-(2) Die Mineralölsteuer für Kraftstoffe beträgt 475 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 375 Euro.
+(2) Die Mineralölsteuer für Kraftstoffe beträgt 515 Euro für 1 000 l, wenn sie anstelle von Benzin als Treibstoff verwendet werden sollen, ansonsten 425 Euro.
 (3) Die Mineralölsteuer für Heizstoffe beträgt für 1 000 l
 - a) mit einem Schwefelgehalt von höchstens 10 mg/kg 98 Euro;
 - b) mit einem Schwefelgehalt von mehr als 10 mg/kg 128 Euro.
@@ -210,20 +223,20 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 (Anm.: § 6 aufgehoben durch BGBl. I Nr. 180/2004)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40087533","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40124372","since":"2011-01-01"} -->
 
 **Begünstigung für Schienenfahrzeuge**
-§ 7. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet und das von Eisenbahnunternehmen zum Antrieb von Schienenfahrzeugen verwendet wurde, ist auf Antrag des Eisenbahnunternehmens vom Zollamt Wien ein Betrag von 0,249 € je Liter zu vergüten. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahres beim Zollamt Wien zu stellen.
+§ 7. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet und das von Eisenbahnunternehmen zum Antrieb von Schienenfahrzeugen verwendet wurde, ist auf Antrag des Eisenbahnunternehmens vom Zollamt Wien ein Betrag von 0,299 Euro je Liter zu vergüten. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahres beim Zollamt Wien zu stellen.
 (2) Eisenbahnunternehmen im Sinne des Abs. 1 sind Betreiber von Haupt- und Nebenbahnen.
 (3) Eine Vergütung ist ausgeschlossen für Gasöl, das von Schienenfahrzeugen verwendet wurde, die auch zum Einsatz im nicht schienengebundenen Verkehr geeignet sind.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40087534","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 7a","id":"NOR40124373","since":"2011-01-01"} -->
 
 **Agrardiesel**
 § 7a. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das in land- und forstwirtschaftlichen Fahrzeugen, Maschinen und Geräten zum Antrieb unmittelbar für land- und forstwirtschaftliche Zwecke eingesetzt wird, ist auf Antrag ein gemäß Abs. 3 errechneter Betrag zu vergüten. Als land- und forstwirtschaftliche Zwecke gelten die Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung sowie land- und forstwirtschaftliche Nebengewerbe, soweit sie im Zusammenhang mit Tätigkeiten im Sinne des § 2 Abs. 3 der Gewerbeordnung stehen.
 (2) Vergütungsberechtigt ist der Betriebsinhaber eines land- und forstwirtschaftlichen Betriebes.
-(3) Der zu vergütende Betrag beträgt 0,249 € je Liter. Die Vergütung errechnet sich nach
+(3) Der zu vergütende Betrag beträgt 0,299 Euro je Liter. Die Vergütung errechnet sich nach
 - 1. dem tatsächlichen Verbrauch bis zu einer durch Verordnung gemäß Abs. 7 festzulegenden Obergrenze oder
 - 2. einem Pauschalverbrauchsatz, der sich aus der Art und dem Ausmaß der bewirtschafteten Fläche ergibt, in einem vereinfachten Verfahren gemäß Abs. 7.
 (4) Übersteigen insgesamt die gemäß Abs. 1 beantragten Vergütungssummen in einem Kalenderjahr den Betrag von 50 Millionen Euro, wird den Antragstellern der zu vergütende Betrag aliquot bis zu einem Gesamtbetrag der Vergütung von 50 Millionen Euro gekürzt.
@@ -236,10 +249,10 @@ Sie bedient sich geeigneter Dritter, die über die erforderlichen Daten verfüge
 (7) Nähere Bestimmungen betreffend Antragstellung, Antragsfristen, Verfahren, Nachweis der gemäß § 3 Abs. 1 Z 4 entrichteten Mineralölsteuer, Nachweis des tatsächlichen Verbrauchs, Obergrenzen gemäß Abs. 2 Z 1 sowie Festlegung pauschaler Verbrauchssätze sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40087535","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40124374","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Begünstigte Anlagen zur Erzeugung von Wärme und elektrischer Energie**
-§ 8. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das zum Antrieb von Motoren begünstigter Anlagen verwendet wurde, ist von der darauf entfallenden Mineralölsteuer auf Antrag ein Betrag von 0,249 € je Liter zu vergüten.
+§ 8. (1) Für Gasöl der Unterpositionen 2710 19 41 bis 2710 19 49 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das zum Antrieb von Motoren begünstigter Anlagen verwendet wurde, ist von der darauf entfallenden Mineralölsteuer auf Antrag ein Betrag von 0,299 Euro je Liter zu vergüten.
 (2) Begünstigte Anlagen sind
 - 1. stationäre Anlagen zur gemeinsamen Erzeugung von elektrischer Energie und Wärme (Gesamtenergieanlagen),
 - 2. stationäre Anlagen, die ausschließlich zur Erzeugung elektrischer Energie dienen,
