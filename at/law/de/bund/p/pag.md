@@ -146,19 +146,12 @@ language_status: "official"
 (9) Die Gebühr für eine ergänzende Recherche, die das Patentamt als Internationale Recherchenbehörde erstellt, ist durch Verordnung des Präsidenten des Patentamtes festzulegen. Hierbei ist insbesondere auf Art und Umfang der Recherche Bedacht zu nehmen; die Gebühr darf einen Höchstbetrag von 1 700 Euro nicht übersteigen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40059721","since":"2005-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR40113646","since":"2011-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 **4. Abschnitt**
 **Recherchen und Gutachten**
-§ 14. (1) Die Gebühren betragen für
-- 1. den Antrag auf Durchführung einer Recherche 200 Euro,
-- 2. den Antrag auf Erstattung eines Gutachtens,
-- wenn der Stand der Technik vom Antragsteller
-- bekanntgegeben wird 200 Euro,
-- 3. den Antrag auf Erstattung eines Gutachtens,
-- wenn der Stand der Technik vom Patentamt zu
-- recherchieren ist 300 Euro.
-(2) Von der Gebühr gemäß Abs. 1 Z 1 und 2 sind 160 Euro, von der Gebühr gemäß Abs. 1 Z 3 sind 240 Euro zurückzuzahlen, wenn der Antrag zurückgewiesen oder vor der Erstellung des Gutachtens zurückgezogen worden ist.
+§ 14. (1) Die Gebühren für den Antrag auf Durchführung einer Recherche und auf Erstattung eines Gutachtens sind durch Verordnung des Präsidenten des Patentamts nach Zustimmung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen unter Berücksichtigung des Prinzips der Kostendeckung zu bestimmen, wobei darauf Bedacht zu nehmen ist, ob der Stand der Technik vom Antragsteller bekannt gegeben oder vom Patentamt zu recherchieren ist. Die Verordnung darf nur in Abständen von mindestens zwei Jahren geändert werden.
+(2) Von der Gebühr gemäß Abs. 1 sind 90 % zurückzuzahlen, wenn der Antrag zurückgewiesen oder vor der Erstellung des Gutachtens zurückgezogen worden ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40113647","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -189,7 +182,7 @@ language_status: "official"
 (5) Anstelle der jährlichen Zahlung der Jahresgebühren für das siebente bis zehnte Jahr kann eine Pauschalgebühr von 1 350 Euro gezahlt werden. Die Fälligkeit dieser Gebühr sowie die Zahlungsfristen hierfür richten sich nach den Bestimmungen, die auf die Jahresgebühr für das siebente Jahr anzuwenden sind (Abs. 1 und 3). Bei Zahlung nach Fälligkeit ist neben dieser Pauschalgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40092102","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40125534","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **6. Abschnitt**
 **Schutzzertifikatsanmeldungen und Schutzzertifikate**
@@ -197,7 +190,7 @@ language_status: "official"
 § 17. Für die Anmeldung eines ergänzenden Schutzzertifikates ist eine Anmeldegebühr von 250 Euro zu zahlen. Für den Antrag auf Verlängerung der Laufzeit eines ergänzenden Schutzzertifikates ist eine Gebühr von 150 Euro zu zahlen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40092103","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40125535","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 Jahresgebühren
 § 18. (1) Für jedes ergänzende Schutzzertifikat sind nach Maßgabe der in Anspruch genommenen, gegebenenfalls verlängerten Laufzeit Jahresgebühren zu zahlen. Die Jahresgebühr beträgt
@@ -219,7 +212,7 @@ Jahresgebühren
 § 19. Für die Anmeldung eines Halbleiterschutzrechtes ist eine Gebühr von 250 Euro zu zahlen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40059727","since":"2005-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40125536","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **8. Abschnitt**
 **Musteranmeldungen und Muster**
@@ -236,7 +229,7 @@ der zu zahlenden Anmeldegebühr;
 - 5. Druckkostenbeitrag, dessen Höhe mit Verordnung festzusetzen ist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40059728","since":"2005-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40125537","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 Erneuerungsgebühren
 § 21. (1) Die Erneuerungsgebühr beträgt
@@ -245,7 +238,7 @@ Erneuerungsgebühren
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende gezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist ein Zuschlag von 20 vH zur Erneuerungsgebühr zu zahlen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40113649","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 22","id":"NOR40125538","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **9. Abschnitt**
 **Nationale Markenanmeldungen und Marken**
@@ -272,7 +265,7 @@ Erneuerungsgebühren
 § 23. Für den Widerspruch gegen die Markenregistrierung ist eine Gebühr von 150 Euro zu zahlen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40059731","since":"2005-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40125539","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 Erneuerungsgebühren
 § 24. (1) Die Erneuerungsgebühr beträgt
@@ -281,7 +274,7 @@ Erneuerungsgebühren
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende eingezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist außer der Erneuerungsgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40059732","since":"2005-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR40125540","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **10. Abschnitt**
 **Internationale Markenanmeldungen**
@@ -315,7 +308,7 @@ Erneuerungsgebühren
 (4) Alle gezahlten, noch nicht fällig gewordenen Jahresgebühren für Patente, Gebrauchsmuster und Schutzzertifikate, Pauschalgebühren für Gebrauchsmuster und Erneuerungsgebühren für Muster und Marken sind zurückzuzahlen, wenn das Schutzrecht vor Fälligkeit in Wegfall kommt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40059735","since":"2005-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40125541","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verfahrensgebühren**
 § 28. (1) Die Gebühren betragen für:
@@ -433,8 +426,8 @@ Erneuerungsgebühren
 (12) § 3 Abs. 1, § 15 Abs. 1, § 24 Abs. 1a und 1b sowie § 31 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011 treten am 1. Jänner 2012 in Kraft.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40059748","since":"2005-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40113656","since":"2011-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 § 41. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich § 32 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen,
+- 1. hinsichtlich § 14 Abs. 1 und § 32 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen,
 - 2. hinsichtlich aller übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Verkehr, Innovation und Technologie.
