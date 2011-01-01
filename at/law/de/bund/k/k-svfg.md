@@ -39,10 +39,10 @@ Tätigkeiten auf.
 (2) Der Fonds führt die Bezeichnung “Künstler-Sozialversicherungsfonds”, besitzt eigene Rechtspersönlichkeit und hat seinen Sitz in Wien. Das Geschäftsjahr des Fonds ist das Kalenderjahr. Auf die Bediensteten des Fonds findet das Angestelltengesetz Anwendung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40097139","since":"2008-01-01","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40122580","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
 
 **Aufgaben**
-§4. Aufgaben des Fonds sind die Leistung von Zuschüssen zu den von den Künstlerinnen/Künstlern zu leistenden Beiträgen zur Pflichtversicherung gemäß §2 Abs.1 Z4 und §273 Abs.6 des Gewerblichen Sozialversicherungsgesetzes - GSVG, BGBl. Nr.560/1978, §8 Abs.1 Z3 lit.a und §572 Abs.4 in Verbindung mit §581 Abs.1a des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr.189/1955, sowie die Aufbringung der Mittel hiefür.
+§ 4. Aufgaben des Fonds sind die Leistung von Zuschüssen zu den von den Künstlerinnen/Künstlern zu leistenden Beiträgen zur Pflichtversicherung gemäß § 2 Abs. 1 Z 4 und § 273 Abs. 6 des Gewerblichen Sozialversicherungsgesetzes - GSVG, BGBl. Nr. 560/1978, § 8 Abs. 1 Z 3 lit. a und § 572 Abs. 4 in Verbindung mit § 581 Abs. 1a des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, sowie die Aufbringung der Mittel hiefür und die Entgegennahme der Meldung des Ruhens und der Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit gemäß § 22a.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40014216","since":"2001-01-01"} -->
@@ -283,6 +283,17 @@ Ab 1.1.2012 beträgt der Beitragszuschuss 1.560,-- jährlich, vgl. BGBl. II Nr. 
 (3) Auf Antrag des Betroffenen kann die Frist gemäß Abs. 2 bei Vorliegen berücksichtigungswürdiger Gründe vom Fonds verlängert werden.
 (4) Wird den Melde- und Mitwirkungspflichten gemäß Abs. 1 und 2 nicht nachgekommen, erlischt der Anspruch auf Beitragszuschuss. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist vom Fonds hievon unverzüglich in Kenntnis zu setzen.
 (5) Das Erlöschen des Anspruchs gemäß Abs. 4 steht einer neuerlichen Antragstellung gemäß § 17 Abs. 1 Z 1 und Durchführung eines Verfahrens gemäß § 20 nicht entgegen.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40122582","since":"2011-01-01","amended_by":"BGBl. I Nr. 92/2010"} -->
+
+**Meldung des Ruhens der selbständigen künstlerischen Erwerbstätigkeit**
+§ 22a. (1) Nach dem GSVG pflichtversicherte Künstlerinnen/Künstler gemäß § 2 Abs. 1 können dem Fonds das Ruhen der selbständigen künstlerischen Erwerbstätigkeit melden, um die Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 9 GSVG zu bewirken. Die vom Fonds aufgelegten Formblätter sind zu verwenden.
+(2) Für Personen, die eine Meldung nach Abs. 1 erstattet haben und für die das Vorliegen der Voraussetzungen gemäß § 2 Abs. 1 nach § 20 Abs. 1 noch nicht festgestellt wurde, hat der Fonds in erster und letzter Instanz mit Bescheid festzustellen, ob die Voraussetzungen gemäß § 2 Abs. 1 vorliegen. Die §§ 17 Abs. 3 vorletzter und letzter Satz sowie 20 Abs. 2 sind sinngemäß anzuwenden.
+(3) Der Fonds übermittelt die Meldung des Ruhens der selbständigen künstlerischen Erwerbstätigkeit von Künsterinnen/Künstlern gemäß § 2 Abs. 1, die nach dem GSVG pflichtversichert sind, auf elektronischem Wege an die Sozialversicherungsanstalt der gewerblichen Wirtschaft.
+(4) Das Ruhen wird mit Ablauf des Kalendermonats wirksam, für den die Einstellung der künstlerischen Tätigkeit gemeldet wird, wobei eine Rückwirkung vor den Meldezeitpunkt ausgeschlossen ist. Das Ruhen endet mit Ablauf des Tages vor der Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit.
+(5) Die Künstlerin/der Künstler ist verpflichtet, dem Fonds die Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit unverzüglich zu melden. Der Fonds übermittelt diese Meldung auf elektronischem Wege an die Sozialversicherungsanstalt der gewerblichen Wirtschaft.
+(6) Für volle Kalendermonate des Ruhens der selbständigen künstlerischen Erwerbstätigkeit besteht kein Anspruch auf Beitragszuschuss.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40097169","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
