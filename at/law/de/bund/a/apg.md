@@ -226,10 +226,11 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 (3) Für Personen, die nach dem 31. Dezember 1954 geboren sind und bis zum Ablauf des 31. Dezember 2004 mindestens einen Versicherungsmonat nach dem ASVG, GSVG, FSVG oder BSVG erworben haben, gelten für die Ermittlung der Voraussetzungen für den Anspruch auf eine Leistung aus dem Versicherungsfall des Alters auch die Bestimmungen des ASVG, GSVG, FSVG und BSVG, sofern dies für die versicherte Person günstiger ist.
 (3a) Für die Erfüllung der Mindestversicherungszeit nach § 4 Abs. 1 gelten als Versicherungsmonate auch Ersatzzeiten der Kindererziehung nach den §§ 227a ASVG, 116a GSVG und 107a BSVG, die vor dem 1. Jänner 2005 erworben wurden.
 (3b) Für die Erfüllung der Mindestversicherungszeit nach § 4 Abs. 1 gelten als Versicherungsmonate einer Erwerbstätigkeit auch die im § 4 Abs. 5 genannten Zeiten einer Selbstversicherung, einer Weiterversicherung und einer Familienhospizkarenz, die vor dem 1. Jänner 2005 erworben wurden.
-(4) Für Personen, die vor dem 1. Jänner 1955 geboren sind und eine Korridorpension (§ 4 Abs. 2) beanspruchen, ist die Verminderung der Leistung nach § 15 Abs. 4 Z 1 und 2 durchzuführen, wenn sie eine vorzeitige Alterspension nach § 607 Abs. 10 ASVG (§ 298 Abs. 10 GSVG, § 287 Abs. 10 BSVG) erst nach Vollendung des 62. Lebensjahres in Anspruch nehmen könnten. Im Übrigen hat die Berechnung der Leistung nach den Bestimmungen für die Alterspension nach dem ASVG oder GSVG oder BSVG zu erfolgen; Abs. 5 letzter Satz ist anzuwenden.
+(4) Für Personen, die vor dem 1. Jänner 1954 geboren sind und eine Korridorpension (§ 4 Abs. 2) beanspruchen, ist die Verminderung der Leistung nach § 15 Abs. 4 Z 1 und 2 in der am 31. Dezember 2010 geltenden Fassung durchzuführen, wenn sie eine vorzeitige Alterspension nach § 607 Abs. 10 ASVG (§ 298 Abs. 10 GSVG, § 287 Abs. 10 BSVG) erst nach Vollendung des 62. Lebensjahres in Anspruch nehmen könnten. Im Übrigen hat die Berechnung der Leistung nach den Bestimmungen für die Alterspension nach dem ASVG oder GSVG oder BSVG zu erfolgen; Abs. 5 letzter Satz ist anzuwenden.
+(4a) Für Personen, die nach dem 31. Dezember 1953 und vor dem 1. Jänner 1955 geboren sind und eine Korridorpension (§ 4 Abs. 2) beanspruchen, ist die Verminderung der Leistung nach § 15 Abs. 4 Z 1 und 2 durchzuführen; Abs. 4 letzter Satz und Abs. 5 letzter Satz sind anzuwenden.
 (5) Für Personen, die vor dem 1. Jänner 1955 geboren sind und eine Schwerarbeitspension (§ 4 Abs. 3) beanspruchen, hat die Berechnung der Leistung nach den Bestimmungen für die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach dem ASVG oder GSVG oder BSVG zu erfolgen. Für den Wegfall der so ermittelten Leistung sowie für eine Erhöhung der Leistung nach Erreichung des Regelpensionsalters gilt § 9 dieses Bundesgesetzes.
 (6) Abweichend von § 4 Abs. 1 bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr vor dem 1. Jänner 2024 vollenden, nach § 253 Abs. 1 ASVG (§ 130 Abs. 1 GSVG, § 121 Abs. 1 BSVG); für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, bestimmt sich das Anfallsalter nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
-(7) Der in § 6 Abs. 2 letzter Satz genannte Wert von 476 Monaten verringert sich laut Anlage 5 zu diesem Bundesgesetz, wenn die Verminderung der Leistung auf Grund des Pensionsantrittes vor dem Regelpensionsalter geringer als 15% ist, sodass der Wert im Fall einer Verminderung von 0% 404 Monate beträgt; der so ermittelte Wert ist ganzzahlig zu runden.
+(7) Der in § 6 Abs. 2 letzter Satz genannte Wert von 476 Monaten verringert sich laut Anlage 5 zu diesem Bundesgesetz, wenn die Verminderung der Leistung auf Grund des Pensionsantrittes vor dem Regelpensionsalter geringer als 15% ist, sodass der Wert im Fall einer Verminderung von 0% 404,49 Monate beträgt; der so ermittelte Wert ist ganzzahlig zu runden.
 (8) Die erstmalige Kontomitteilung nach § 13 an eine versicherte Person hat unter Berücksichtigung des § 10 Abs. 2 alle bis zum Zeitpunkt dieser Mitteilung erworbenen Teilgutschriften sowie die bis dahin erworbene Gesamtgutschrift zu enthalten.
 (9) Auf Personen, die nach dem 31. Dezember 1954 geboren und am Stichtag (§ 223 Abs. 2 ASVG) der knappschaftlichen Pensionsversicherung leistungszugehörig sind, sind, wenn dies nach Durchführung der Parallelrechnung nach § 15 für die versicherte Person günstiger ist, bis zum Ablauf des 31. Dezember 2025 ausschließlich die Bestimmungen des Vierten und Zehnten Teiles des ASVG in der am 31. Dezember 2004 geltenden Fassung anzuwenden.
 
@@ -429,11 +430,11 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 | in % | in % |
 | 0,00 | 404 | 13,30 | 467 |
 | 0,35 | 406 | 13,65 | 468 |
-| 0,70 | 407 | 14,00 | 470 |
-| 1,05 | 409 | 14,35 | 472 |
-| 1,40 | 410 | 14,70 | 474 |
-| 1,75 | 412 | 15,00 | 476 |
-| 2,10 | 413 |
+| 0,70 | 407 | 13,80 | 469 |
+| 1,05 | 409 | 14,00 | 470 |
+| 1,40 | 410 | 14,35 | 472 |
+| 1,75 | 412 | 14,70 | 474 |
+| 2,10 | 413 | 15,00 | 476 |
 | 2,45 | 415 |
 | 2,80 | 416 |
 | 3,15 | 418 |
@@ -459,6 +460,7 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 | 10,15 | 450 |
 | 10,50 | 452 |
 | 10,85 | 454 |
+| 11 | 454 |
 | 11,20 | 456 |
 | 11,55 | 457 |
 | 11,90 | 459 |
