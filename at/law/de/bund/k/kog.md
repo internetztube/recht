@@ -224,7 +224,7 @@ language_status: "official"
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40119423","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40119425","since":"2011-01-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Aufgaben der RTR-GmbH**
 § 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
@@ -458,7 +458,7 @@ ist nicht zulässig.
 - 4. durch Verzicht auf die Funktion.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40119398","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40124482","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Fonds zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation**
 § 33. (1) Zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation sind der KommAustria jährlich 0,05 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der KommAustria unter einem Konto mit der Bezeichnung „Fonds zur Förderung der Selbstkontrolle bei der kommerziellen Kommunikation“ nutzbringend anzulegen und nach Maßgabe der folgenden Bestimmungen zu verwalten.
@@ -467,7 +467,7 @@ ist nicht zulässig.
 (4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 des Rechnungshofgesetzes.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40119400","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40119399","since":"2011-01-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **4. Abschnitt**
 **Finanzierung der Tätigkeiten**
@@ -487,6 +487,14 @@ ist nicht zulässig.
 (13) Für den Fall, dass ein Unternehmen der Verpflichtung zur Entrichtung des Finanzierungsbeitrages nicht oder nicht ordnungsgemäß nachkommt, hat die Telekom-Control-Kommission die Entrichtung des Finanzierungsbeitrages mit Bescheid vorzuschreiben. Ebenso sind Gutschriften und Nachforderungen iSd Abs. 12 auf Antrag bescheidmäßig festzustellen.
 (14) Zur Ermittlung der Finanzierungsbeiträge sind der RTR-GmbH, der Telekom-Control-Kommission sowie den von ihr beauftragten Wirtschaftsprüfern auf Verlangen Auskünfte zu erteilen und in begründeten Fällen und im erforderlichen Ausmaß Einschau in die Aufzeichnungen und Bücher zu gewähren.
 (15) Die RTR-GmbH hat den gesamten Aktivitätsaufwand samt Nebenkosten der Telekom-Control-Kommission zu tragen. Diese Kosten sind bei Festlegung der Finanzierungsbeiträge für die Telekommunikationsbranche zu berücksichtigen.
+
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR40119426","since":"2011-01-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+
+**Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Telekommunikation und Post, Postbranche**
+§ 34a. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 17 Abs. 3 und 4 entstehenden Aufwandes der RTR-GmbH betreffend die Postbranche dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von jährlich 200 000 Euro ist der RTR-GmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Über die Verwendung dieser Mittel ist von der RTR-GmbH jährlich bis 30. April des Folgejahres dem Bundesminister für Verkehr, Innovation und Technologie zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTR-GmbH darf jährlich höchstens 550 000 Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2012 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2005 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
+(2) Die Finanzierungsbeiträge sind von der Postbranche zu leisten. Die Postbranche umfasst jene Postdiensteanbieter, die nach § 25 Postmarktgesetz zur Anzeige verpflichtet sind oder über eine Konzession nach § 26 Postmarktgesetz verfügen.
+(3) § 34 Abs. 3 bis 15 gilt sinngemäß, wobei an die Stelle der Telekom-Control-Kommission die Post-Control-Kommission tritt.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40119401","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
