@@ -21,10 +21,10 @@ language_status: "official"
 § 1. Bei allen personenbezogenen Bezeichnungen (Apotheker, Vorsitzender usw.) gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40024108","since":"2001-09-12"} -->
+<!-- {"label":"§ 2","id":"NOR40123338","since":"2011-01-01","amended_by":"BGBl. II Nr. 392/2010"} -->
 
 **Funktionsdauer**
-§2. Die Funktionsperiode der Organe der Apothekerkammer beträgt fünf Jahre, ausgehend vom 1.April 2002. Die Wahl der Organe ist alle fünf Jahre abzuhalten.
+§ 2. Die Funktionsperiode der Organe der Apothekerkammer beträgt fünf Jahre, ausgehend vom 1. Juli 2012. Die Wahl der Organe ist alle fünf Jahre abzuhalten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40024109","since":"2001-09-12"} -->
@@ -405,12 +405,12 @@ Z 3 nicht übereinstimmt.
 (3) Die gemäß Abs. 1 gewählten Mitglieder des Kontrollausschusses wählen in der konstituierenden Sitzung, welche binnen vier Wochen einzuberufen ist, den Vorsitzenden mit absoluter Mehrheit. Der Vorsitzende hat der Abteilung, die den ersten Vizepräsidenten stellt, anzugehören.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40024151","since":"2001-09-12"} -->
+<!-- {"label":"§ 39","id":"NOR40123339","since":"2011-01-01","amended_by":"BGBl. II Nr. 392/2010"} -->
 
 **5. Abschnitt**
 **Wahl der Landesgeschäftsstellenpräsidenten**
-§39. (1) Der Präsident und der Vizepräsident einer Landesgeschäftsstelle werden in geheimer, schriftlicher Wahl gewählt. Der bisherige Präsident bzw. Vizepräsident der Landesgeschäftsstelle beruft die Mitglieder des Kammervorstandes und der Delegiertenversammlung sowie die Ersatzdelegierten der jeweiligen Landesgeschäftsstelle zur Wahl des Präsidenten und des Vizepräsidenten der Landesgeschäftsstelle am Tag und am Ort der konstituierenden Sitzung des Kammervorstandes und der Delegiertenversammlung ein. Das an Lebensjahren älteste Mitglied des Kammervorstandes aus dem Bereich der Landesgeschäftsstelle leitet die Wahlsitzung.
-(2) Wahlberechtigt sind alle Mitglieder des Kammervorstandes der Landesgeschäftsstelle, die Mitglieder der Delegiertenversammlung sowie die Ersatzdelegierten jedoch nur in abteilungsparitätischer Anzahl. Die Delegierten und Ersatzdelegierten einer Abteilung sind somit nur insoweit wahlberechtigt, als ihre Zahl nicht jene der Anzahl der Delegierten und Ersatzdelegierten der anderen Abteilung übersteigt.
+§ 39. (1) Der Präsident und der Vizepräsident einer Landesgeschäftsstelle werden in geheimer, schriftlicher Wahl gewählt. Der bisherige Präsident bzw. Vizepräsident der Landesgeschäftsstelle beruft die Mitglieder des Kammervorstandes und der Delegiertenversammlung sowie die Ersatzdelegierten der jeweiligen Landesgeschäftsstelle zur Wahl des Präsidenten und des Vizepräsidenten der Landesgeschäftsstelle am Tag und am Ort der konstituierenden Sitzung des Kammervorstandes und der Delegiertenversammlung ein. Das an Lebensjahren älteste Mitglied des Kammervorstandes aus dem Bereich der Landesgeschäftsstelle leitet die Wahlsitzung.
+(2) Wahlberechtigt sind die Mitglieder des Kammervorstandes, die Mitglieder der Delegiertenversammlung sowie die Ersatzdelegierten der jeweiligen Landesgeschäftsstelle, wobei die Ersatzdelegierten einer Abteilung nur insoweit wahlberechtigt sind, als durch sie nicht die Anzahl der Kammervorstandsmitglieder, der Delegierten und Ersatzdelegierten der anderen Abteilung übertroffen wird.
 (3) Wählbar sind die Mitglieder des Kammervorstandes der jeweiligen Landesgeschäftsstelle. Zum Präsidenten der Landesgeschäftsstelle ist nur ein Mitglied wählbar, welches die Voraussetzungen der persönlichen Eignung zur Leitung einer Apotheke erfüllt. Die Voraussetzung der persönlichen Eignung zur Leitung einer Apotheke entfällt, sofern nicht mindestens ein Mitglied des Kammervorstandes jeder Abteilung diese Voraussetzung erfüllt. Präsident und Vizepräsident der Landesgeschäftsstelle müssen unterschiedlichen Abteilungen angehören.
 (4) Zum Präsidenten oder Vizepräsidenten gewählt ist, wer mehr als die Hälfte der abgegebenen gültigen Stimmen auf sich vereint. Kommt diese Stimmenmehrheit nicht zustande, so ist eine engere Wahl durchzuführen. Bei der engeren Wahl sind nur jene beiden Kandidaten wählbar, die bei der ersten Wahl die meisten Stimmen erhalten haben. Ergab die erste Abstimmung Stimmengleichheit, so entscheidet über die Frage, wer in die engere Wahl einzubeziehen ist, das Los. Bei Stimmengleichheit in der engeren Wahl ist der Wahlvorgang einmal, erforderlichenfalls ein zweites Mal zu wiederholen. Nach der zweiten Wiederholung entscheidet bei Stimmengleichheit das Los.
 (5) Ist ein Land nur mit einem Mandat in jeder Abteilung des Kammervorstandes vertreten, wird nur die Funktion des Präsidenten der Landesgeschäftsstelle gewählt. Das nicht zum Präsidenten der Landesgeschäftsstelle gewählte Mitglied des Kammervorstandes ist automatisch der Vizepräsident einer Landesgeschäftsstelle.
