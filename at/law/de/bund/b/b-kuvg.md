@@ -147,15 +147,15 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (5) Bei Eintritt des Ausnahmegrundes nach § 2 Abs. 1 Z 5 endet die Krankenversicherung mit Ablauf des Kalendermonates, in dem dieser Ausnahmegrund eingetreten ist. Tritt der Ausnahmegrund am ersten eines Kalendermonates ein, endet die Krankenversicherung mit Ablauf des vorhergehenden Kalendermonates.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40034081","since":"2002-09-01","amended_by":"BGBl. I Nr. 144/2002"} -->
+<!-- {"label":"§ 7","id":"NOR40125160","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Unterbrechung der Versicherung**
 § 7. (1) Die Versicherung wird für die Zeit eines Urlaubes gegen Einstellung der Bezüge (Karenzurlaub) unterbrochen.
 (2) Die Unterbrechung der Krankenversicherung tritt nicht ein,
 - 1. sofern der Urlaub die Dauer eines Monates nicht überschreitet;
-- 2. während der Dauer des Bezuges von Karenzurlaubsgeld nach den Bestimmungen des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, oder einer gleichartigen landesgesetzlichen Regelung und eines anschließenden Karenzurlaubes längstens bis zur Vollendung des zweiten Lebensjahres des Kindes sowie während der Dauer eines aufgeschobenen Karenzurlaubes nach § 15b MSchG (§ 4 EKUG) oder einer gleichartigen landesgesetzlichen Regelung;
+- 2. während einer Karenz nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, längstens bis zur Vollendung des zweiten Lebensjahres des Kindes sowie während der Dauer eines aufgeschobenen Karenzurlaubes nach § 15b MSchG oder § 4 VKG oder einer gleichartigen landesgesetzlichen Regelung oder eines Frühkarenzurlaubes für Väter, soweit keine Pflichtversicherung aufgrund eines Kinderbetreuungsgeldbezuges besteht;
 - 3. wenn der Versicherte die Aufrechterhaltung der Krankenversicherung innerhalb von sechs Wochen ab dem Zeitpunkt beantragt, ab dem sonst die Unterbrechung eintreten würde.
-(3) Eine Unterbrechung der Unfallversicherung tritt nicht ein für den Zeitraum, in dem Versicherte während einer Karenz nach dem MSchG, nach dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder nach gleichartigen landesgesetzlichen Regelungen an beruflichen Aus- und Fortbildungsveranstaltungen teilnehmen, soweit dieser Besuch geeignet ist, das berufliche Fortkommen der (des) Versicherten zu fördern.
+(3) Eine Unterbrechung der Unfallversicherung tritt nicht ein für den Zeitraum, in dem Versicherte während einer Karenz nach dem MSchG, nach dem VKG, nach gleichartigen landesgesetzlichen Regelungen oder während eines Frühkarenzurlaubes für Väter an beruflichen Aus- und Fortbildungsveranstaltungen teilnehmen, soweit dieser Besuch geeignet ist, das berufliche Fortkommen der/des Versicherten zu fördern.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40088225","since":"2007-07-01","amended_by":"BGBl. I Nr. 32/2007"} -->
@@ -292,7 +292,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40120560","since":"2008-10-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40125161","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -315,14 +315,15 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 1. Abs. 1 Z 2 sinngemäß anzuwenden, wobei Bestandteile der Pensionsleistung gemäß Z 2 außer Betracht bleiben;
 - 2. § 73 ASVG auf die Pension nach dem ASVG anzuwenden, die einen Bestandteil des von einer im § 4 zweiter Satz genannten Einrichtung gewährten Ruhe(Versorgungs)bezuges bildet.
 (3) Für Versicherte, deren Gehalt nicht in Monatsbeträgen festgesetzt ist, gilt als Beitragsgrundlage ein Zwölftel des Jahresbezuges.
-(4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 2 Z 1 und 3 die letzte unmittelbar vor der Beurlaubung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. In Fällen des § 7 Abs. 2 Z 2 bildet der doppelte Betrag des monatlichen Karenzurlaubsgeldes die Grundlage für die Bemessung der Beiträge.
+(4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 2 Z 1 bis 3 die letzte unmittelbar vor der Beurlaubung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert.
 (5) Grundlage für die Bemessung der Beiträge bei Kürzung, teilweisem oder gänzlichem Entfall der Bezüge sowie teilweisem oder gänzlichem Verzicht auf die Bezüge bildet die letzte vor der Herabsetzung der Bezüge bestandene Beitragsgrundlage im Sinne des Abs. 1.
 (6) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Der sich hienach ergebende Betrag ist durch Verordnung kundzumachen. (Anm. 1)
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen.
 (8) Monatliche Beitragsgrundlage für die in der Krankenversicherung nach § 7a Selbstversicherten ist der Betrag gemäß § 5 Abs. 2 Z 2 ASVG.
 (__________________
-Anm. 1: Ab 1.1.2010 beträgt die Höchstbeitragsgrundlage 4 110,00 € vgl. BGBl. II Nr. 449/2009.
-Ab 1.1.2011 beträgt die Höchstbeitragsgrundlage 4 200,00 € vgl. BGBl. II Nr. 398/2010.)
+Anm. 1: Ab 1. 1. 2011 beträgt die Höchstbeitragsgrundlage 4 200,00 € vgl. BGBl. II Nr. 398/2010.
+Ab 1.1.2012 beträgt die Höchstbeitragsgrundlage 4 230,00 € vgl. BGBl. II Nr. 421/2011.
+Ab 1.1.2013 beträgt die Höchstbeitragsgrundlage 4 440,00 € vgl. BGBl. II Nr. 392/2012.)
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40066228","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -333,7 +334,7 @@ Ab 1.1.2011 beträgt die Höchstbeitragsgrundlage 4 200,00 € vgl. BGBl. II Nr.
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40113113","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40123589","since":"2011-01-01","amended_by":"BGBl. II Nr. 403/2010"} -->
 
 **Allgemeine Beiträge**
 §20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs.2 etwas anderes ergibt, 7,05% der Beitragsgrundlage (§19) zu leisten.
@@ -396,11 +397,12 @@ der Beitragsgrundlage.
 (6) Die auf die Versicherten und deren Dienstgeber entfallenden Beitragsteile sind auf Cent zu runden.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR12115512","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 22a","id":"NOR40125162","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Beitragspflicht während des Präsenz- oder Ausbildungsdienstes**
-§ 22a. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Versicherten und seines Dienstgebers.
+§ 22a. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 2001, BGBl. I Nr. 146, ruht die Beitragspflicht des Versicherten und seines Dienstgebers.
 (2) Der Bund hat an die Versicherungsanstalt für jeden Angehörigen (§ 56) des im Präsenz- oder Ausbildungsdienst stehenden Versicherten einen Pauschalbetrag in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe zu leisten.
+(3) Die Abs. 1 und 2 sind auf nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte nicht anzuwenden.
 
 ## § 22b
 <!-- {"label":"§ 22b","id":"NOR40123311","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
@@ -501,10 +503,10 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 § 26b. Für die Einzahlung der Beiträge nach § 26a gilt § 23 mit der Maßgabe, daß die Beiträge gemäß § 26a Abs. 2 bei der Versicherungsanstalt bis zum 31. März eines jeden Jahres einzuzahlen sind.
 
 ## § 26c
-<!-- {"label":"§ 26c","id":"NOR12115513","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 26c","id":"NOR40125163","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Beitragspflicht während des Präsenz- oder Ausbildungsdienstes**
-§ 26c. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht die Beitragspflicht des Dienstgebers in der Unfallversicherung.
+§ 26c. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 2001 ruht die Beitragspflicht des Dienstgebers in der Unfallversicherung. Dies gilt nicht für nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40021444","since":"2003-01-01","amended_by":"BGBl. I Nr. 102/2001"} -->
@@ -807,14 +809,14 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (2) Pflichtleistungen sind Leistungen, auf die ein Rechtsanspruch besteht. Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40110473","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 55","id":"NOR40125164","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Anspruchsberechtigung während der Versicherung und nach dem Ausscheiden aus der Versicherung**
-§55. (1) Versicherte und deren Angehörige (§56) haben Anspruch auf die Leistungen der Krankenversicherung, wenn der Versicherungsfall während der Versicherung eingetreten ist oder die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung beziehungsweise über das Ende der Angehörigeneigenschaft hinaus weiterzugewähren, solange es sich um ein und denselben Versicherungsfall handelt.
-(1a) Über die Bestimmungen des Abs.1 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
-(2) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die in Abs.1 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
-(3) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
-(4) Für die Zeit der Aufrechterhaltung der Krankenversicherung gemäß §7 Abs.2 Z3 besteht kein Anspruch auf Kranken- oder Wochengeld.
+§ 55. (1) Versicherte und deren Angehörige (§ 56) haben Anspruch auf die Leistungen der Krankenversicherung, wenn der Versicherungsfall während der Versicherung eingetreten ist oder die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung beziehungsweise über das Ende der Angehörigeneigenschaft hinaus weiterzugewähren, solange es sich um ein und denselben Versicherungsfall handelt.
+(1a) Über die Bestimmungen des Abs. 1 hinaus sind weiters Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung zu gewähren, wenn Versicherungsschutz aufgrund einer Pflichtversicherung oder einer Anspruchsberechtigung als Angehörige/r bestanden hat, die Erkrankung innerhalb von sechs Wochen nach dem Ende der Anspruchsberechtigung eintritt und kein anderer Anspruch auf Leistungen einer gesetzlichen Krankenversicherung oder einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
+(2) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die in Abs. 1 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
+(3) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 2001 ruht der Anspruch des/der Versicherten auf Leistungen der Krankenversicherung für die eigene Person. Dies gilt nicht für nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte.
+(4) Für die Zeit der Aufrechterhaltung der Krankenversicherung gemäß § 7 Abs. 2 Z 3 besteht kein Anspruch auf Kranken- oder Wochengeld.
 
 ## § 55a
 <!-- {"label":"§ 55a","id":"NOR12117803","since":"1999-08-01","amended_by":"BGBl. I Nr. 174/1999"} -->
@@ -1002,18 +1004,47 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (9) Die Satzung kann unter Bedachtnahme auf die Abnutzung bei ordnungsmäßigem Gebrauch eine Gebrauchsdauer für Heilbehelfe und Hilfsmittel festsetzen. § 100 Abs. 3 ist entsprechend anzuwenden. Die Gebrauchsdauer darf für Brillen drei Jahre nicht unterschreiten.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40113116","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 65a","id":"NOR40125165","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
-§65a. (1) Die Versicherungsanstalt gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des §62 Abs.2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
-(2) Die Maßnahmen gemäß Abs.1 umfassen:
+§ 65a. (1) Die Versicherungsanstalt gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 62 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
+(2) Die Maßnahmen gemäß Abs. 1 umfassen:
 - 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
 - 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel;
-- 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z1 und 2 genannten Maßnahmen erforderlich sind;
-- 4. die Übernahme der Reise- und Transportkosten in den Fällen der Z1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln gemäß §83 Abs.5.
-(3) Betreffend die Vereinbarungen zur Durchführung der Rehabilitation gilt §99e.
-(4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit (§70a) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
-(5) Werden Versicherte (Angehörige) für Rechnung der Versicherungsanstalt in einer der in Abs.2 Z1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 7,17€ pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1.Jänner eines jeden Jahres der unter Bedachtnahme auf §108 Abs.9 ASVG mit der jeweiligen Aufwertungszahl (§108a Abs.1 ASVG) vervielfachte Betrag. Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der gemäß §31 Abs.5 Z27 des Allgemeinen Sozialversicherungsgesetzes hiezu erlassenen Richtlinien des Hauptverbandes der österreichischen Sozialversicherungsträger. Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an die Versicherungsanstalt zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+- 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z 1 und 2 genannten Maßnahmen erforderlich sind;
+- 4. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln gemäß § 83 Abs. 5.
+(3) Betreffend die Vereinbarungen zur Durchführung der Rehabilitation gilt § 99e.
+(4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit (§ 70a) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
+(5) Werden Versicherte (Angehörige) für Rechnung der Versicherungsanstalt in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung zu leisten. Die Zuzahlung beträgt pro Verpflegstag
+- 1. 7,00 € (Anm. 1), wenn das Erwerbseinkommen oder die Pension monatlich den Betrag nach § 293 Abs. 1 lit. a sublit. bb ASVG zuzüglich 581,38 € nicht übersteigt;
+- 2. 12,00 € (Anm. 2), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 1, nicht aber den Betrag nach § 293 Abs. 1 lit. a sublit. bb ASVG zuzüglich 1 162,77 € übersteigt;
+- 3. 17,00 € (Anm. 3), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 2 übersteigt.
+An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, die unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge. Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten Person von der Einhebung der Zuzahlung abzusehen oder diese herabzusetzen, und zwar nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 ASVG). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im Voraus an die Versicherungsanstalt zu leisten und darf für jede versicherte (angehörige) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
+___________________
+(Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 7,04 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 7,24 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 7,40 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 7,60 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 7,78 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 7,97 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 8,20 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 8,36 €
+Anm. 2: für 2012: 12,07 €
+für 2013: 12,41 €
+für 2014: 12,68 €
+für 2015: 13,02 €
+für 2016: 13,33 €
+für 2017: 13,65 €
+für 2018: 14,05 €
+für 2019: 14,33 €
+Anm. 3: für 2012: 17,10 €
+für 2013: 17,58 €
+für 2014: 17,97 €
+für 2015: 18,46 €
+für 2016: 18,90 €
+für 2017: 19,35 €
+für 2018: 19,91 €
+für 2019: 20,31 €)
 
 ## § 65b
 <!-- {"label":"§ 65b","id":"NOR12095542","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -1075,19 +1106,19 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 § 70. Die Versicherungsanstalt kann unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit gemäß den §§ 70a und 70b Maßnahmen zur Festigung der Gesundheit und Maßnahmen der erweiterten Rehabilitation gewähren.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40113117","since":"2010-01-01","amended_by":"BGBl. II Nr. 450/2009"} -->
+<!-- {"label":"§ 70a","id":"NOR40125166","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
-§70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des §70 Maßnahmen zur Festigung der Gesundheit gewähren.
-(2) Als Maßnahmen im Sinne des Abs.1 kommen insbesondere in Betracht:
+§ 70a. (1) Die Versicherungsanstalt kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie nach Maßgabe des § 70 Maßnahmen zur Festigung der Gesundheit gewähren.
+(2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Betracht:
 - 1. Landaufenthalt sowie Aufenthalt in Kurorten;
 - 2. Unterbringung in Genesungs- und Erholungsheimen;
 - 3. Unterbringung in Kuranstalten zur Verhinderung
   - a) einer unmittelbar drohenden Krankheit,
   - b) der Verschlimmerung einer bestehenden Krankheit;
-- 4. die Übernahme der Reisekosten in den Fällen der Z1 bis 3 gemäß §83 Abs.5.
-(3) Werden Versicherte (Angehörige) für Rechnung der Versicherungsanstalt in einer der in Abs.2 Z1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch die Versicherungsanstalt) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 7,17€ und höchstens 18,24€ pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1.Jänner eines jeden Jahres die unter Bedachtnahme auf §108 Abs.9 ASVG mit der jeweiligen Aufwertungszahl (§108a Abs.1 ASVG) vervielfachten Beträge. Die Versicherungsanstalt hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der gemäß §31 Abs.5 Z27 des Allgemeinen Sozialversicherungsgesetzes erlassenen Richtlinien des Hauptverbandes der österreichischen Sozialversicherungsträger. Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an die Versicherungsanstalt zu entrichten.
-(4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§31 Abs.5 Z28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
+- 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 gemäß § 83 Abs. 5.
+(3) Werden Versicherte (Angehörige) für Rechnung der Versicherungsanstalt in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch die Versicherungsanstalt) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 65a Abs. 5 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an die Versicherungsanstalt zu leisten.
+(4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
 ## § 70b
 <!-- {"label":"§ 70b","id":"NOR12095550","since":"1994-01-12","amended_by":"BGBl. Nr. 23/1994"} -->
@@ -1716,10 +1747,10 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (6) Bedienstete eines Sozialversicherungsträgers und des Hauptverbandes der österreichischen Sozialversicherungsträger sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40110476","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 133","id":"NOR40125167","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Entsendung der Versicherungsvertreter**
-§ 133. (1) Die Versicherungsvertreter aus der Gruppe der Dienstnehmer sind für Landesstellenausschüsse vom zuständigen Landeshauptmann, für die übrigen Verwaltungskörper vom Bundesminister für Arbeit und Soziales zu entsenden. Die entsendeberechtigten Stellen haben hiezu Vorschläge des Österreichischen Gewerkschaftsbundes einzuholen, welche dieser im Einvernehmen mit der in Betracht kommenden Gewerkschaft zu erstatten hat. Die Versicherungsvertreter aus der Gruppe der Dienstgeber sind für Landesstellenausschüsse vom zuständigen Landeshauptmann im Einvernehmen mit dem Bundesminister für Finanzen, für die übrigen Verwaltungskörper vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen zu entsenden. Kommt ein Einvernehmen zwischen dem Landeshauptmann und dem Bundesminister für Finanzen nicht zustande, so entsendet auf Antrag einer dieser beiden Stellen der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen die Dienstgebervertreter. Bei der Entsendung ist auf die fachliche Eignung und durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern auf das Erreichen der Geschlechterparität in den Verwaltungskörpern Bedacht zu nehmen. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung der Versicherungsanstalt ist unzulässig.
+§ 133. (1) Die Versicherungsvertreter/innen aus der Gruppe der Dienstnehmer/innen sind vom Bundesminister für Gesundheit zu entsenden. Der Bundesminister für Gesundheit hat hiezu Vorschläge des Österreichischen Gewerkschaftsbundes einzuholen, welche dieser im Einvernehmen mit der in Betracht kommenden Gewerkschaft zu erstatten hat. Die Versicherungsvertreter/innen aus der Gruppe der Dienstgeber/innen sind für Landesstellenausschüsse vom zuständigen Landeshauptmann im Einvernehmen mit dem Bundesminister für Finanzen, für die übrigen Verwaltungskörper vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen zu entsenden. Kommt ein Einvernehmen zwischen dem Landeshauptmann und dem Bundesminister für Finanzen nicht zustande, so entsendet auf Antrag einer dieser beiden Stellen der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen die DienstgeberInnenvertreter. Bei der Entsendung ist auf die fachliche Eignung und durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern auf das Erreichen der Geschlechterparität in den Verwaltungskörpern Bedacht zu nehmen. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter/in sowohl in die Kontrollversammlung als auch in die Generalversammlung der Versicherungsanstalt ist unzulässig.
 (2) Der Bundesminister für Arbeit und Soziales hat, sofern er nicht selbst zur Entsendung berechtigt ist, die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Werden die Vertreter innerhalb dieser Frist nicht entsendet, so hat sie der Bundesminister für Arbeit und Soziales zu entsenden, ohne an einen Vorschlag gebunden zu sein.
 (3) Vor Verfügungen im Sinne des Abs. 2 ist den entsendeberechtigten Stellen Gelegenheit zur Stellungnahme zu geben.
 (4) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Entsendung und auf dieselbe Art ein Stellvertreter zu entsenden. Der entsendete Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung übertragen. Ruht die Funktion des Versicherungsvertreters wegen Unvereinbarkeit nach § 441e Abs. 1 ASVG, so ist auch für dessen Stellvertreter auf Dauer ein Stellvertreter zu bestellen.
