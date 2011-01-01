@@ -43,8 +43,8 @@ und
 <!-- {"label":"§ 2a","id":"NOR40125864","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Studium des österreichischen Rechts**
-§2a. (1) Das zur Aufnahme in den richterlichen Vorbereitungsdienst erforderliche Studium des österreichischen Rechts ist an einer Universität zurückzulegen und mit einem rechtswissenschaftlichen akademischen Grad abzuschließen, wobei diesem auch mehrere Studien (§§54 ff Universitätsgesetz2002) zu Grunde liegen können. Die Studiendauer hat mindestens vier Jahre mit einem Arbeitsaufwand von zumindest 240 ECTS-Anrechnungspunkten (§51 Abs.2 Z26 Universitätsgesetz2002) zu betragen.
-(2) Im Rahmen des Studiums nach Abs.1 sind nachweislich angemessene Kenntnisse über folgende Wissensgebiete zu erwerben:
+§ 2a. (1) Das zur Aufnahme in den richterlichen Vorbereitungsdienst erforderliche Studium des österreichischen Rechts ist an einer Universität zurückzulegen und mit einem rechtswissenschaftlichen akademischen Grad abzuschließen, wobei diesem auch mehrere Studien (§§ 54 ff Universitätsgesetz 2002, BGBl. I Nr. 120/2002) zu Grunde liegen können. Die Studiendauer hat mindestens vier Jahre mit einem Arbeitsaufwand von zumindest 240 ECTS-Anrechnungspunkten (§ 51 Abs. 2 Z 26 Universitätsgesetz 2002) zu betragen.
+(2) Im Rahmen des Studiums nach Abs. 1 sind nachweislich angemessene Kenntnisse über folgende Wissensgebiete zu erwerben:
 - 1. österreichisches bürgerliches Recht und österreichisches Zivilverfahrensrecht,
 - 2. österreichisches Straf- und Strafprozessrecht,
 - 3. österreichisches Verfassungsrecht einschließlich der Grund- und Menschenrechte und österreichisches Verwaltungsrecht einschließlich des Verwaltungsverfahrensrechts,
@@ -53,9 +53,9 @@ und
 - 6. erforderlichenfalls sonstige rechtswissenschaftliche Wissensgebiete und
 - 7. Grundlagen des Rechts; wirtschaftswissenschaftliche Wissensgebiete; sonstige Wissensgebiete mit Bezug zum Recht.
 Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des Berufs des Richters erforderlichen rechtswissenschaftlichen Ausbildung angemessenen Umfang vorzusehen. Der Arbeitsaufwand für diese Wissensgebiete hat insgesamt zumindest 200 ECTS-Anrechnungspunkte zu betragen, wobei auf rechtswissenschaftliche Wissensgebiete zumindest
-150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs.4 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissengebieten entnommen sein kann.
-(3) Im Rahmen des Studiums ist auch eine schriftliche, positiv beurteilte Arbeit zu erstellen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs.2 genannten rechtswissenschaftlichen Wissensgebiete gelegen sein muss und die dem Nachweis der Fähigkeit zum selbständigen rechtswissenschaftlichen Arbeiten dient.
-(4) Ein von einem österreichischen Staatsangehörigen an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs.1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs.2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes zu erfolgen.
+150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 4 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissengebieten entnommen sein kann.
+(3) Im Rahmen des Studiums ist auch eine schriftliche, positiv beurteilte Arbeit zu erstellen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs. 2 genannten rechtswissenschaftlichen Wissensgebiete gelegen sein muss und die dem Nachweis der Fähigkeit zum selbständigen rechtswissenschaftlichen Arbeiten dient.
+(4) Ein von einem österreichischen Staatsangehörigen an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes (ABAG), BGBl. Nr. 523/1987, zu erfolgen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40093722","since":"2009-09-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -189,13 +189,13 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 <!-- {"label":"§ 16","id":"NOR40125865","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Richteramtsprüfung**
-§16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
+§ 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
 (2) Die Richteramtsprüfung ist schriftlich und mündlich abzulegen. Sie hat mit der schriftlichen Prüfung zu beginnen.
 (3) Gegenstand der schriftlichen Prüfung sind zwei an Hand von Gerichtsakten unter Aufsicht zu verfassende Klausurarbeiten über je ein Thema aus dem Zivilrecht und dem Strafrecht. Diese Arbeiten sind an zwei verschiedenen Tagen innerhalb eines Zeitraumes von längstens je zehn Stunden anzufertigen. Dem Kandidaten ist die Benützung der Gesetzesausgaben und der literarischen Behelfe gestattet; ausgenommen sind Sammlungen von Musterbeispielen und Formularbücher.
-(4) Folgende Gebiete der österreichischen Rechtsordnung – hinsichtlich der Z1 bis 8 unter Berücksichtigung bestehender europarechtlicher und internationaler Bezüge – sind insbesondere in ihrer praktischen Anwendung durch die Gerichte Gegenstände der mündlichen Prüfung:
+(4) Folgende Gebiete der österreichischen Rechtsordnung – hinsichtlich der Z 1 bis 8 unter Berücksichtigung bestehender europarechtlicher und internationaler Bezüge – sind insbesondere in ihrer praktischen Anwendung durch die Gerichte Gegenstände der mündlichen Prüfung:
 - 1. bürgerliches Recht einschließlich des Internationalen Privatrechts sowie das Arbeits- und Sozialrecht;
 - 2. Unternehmensrecht einschließlich des Wechsel- und Scheckrechts, des Immaterialgüterrechts sowie des gewerblichen Rechtsschutzes;
-- 3. Zivilverfahrensrecht einschließlich des Außerstreitverfahrens-, Exekutions-, Konkurs-, Ausgleichs- und Anfechtungsrechts;
+- 3. Zivilverfahrensrecht einschließlich des Außerstreitverfahrens-, Exekutions-, Insolvenz- und Anfechtungsrechts;
 - 4. Strafrecht und Strafverfahrensrecht einschließlich des Strafvollzugsrechts sowie der Grundzüge der Kriminologie;
 - 5. Verfassung und innere Einrichtung der Gerichte einschließlich der wichtigsten Bestimmungen der Geschäftsordnung für die Gerichte I. und II. Instanz;
 - 6. Verfassungsrecht, die Grund- und Menschenrechte einschließlich des Gleichbehandlungs- und Antidiskriminierungsrechts, die Verfassungs- und die Verwaltungsgerichtsbarkeit sowie die Grundzüge des Verwaltungs- und des Finanzrechts;
@@ -203,7 +203,7 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 - 8. Verfahrensleitung und Verhandlungsführung durch den Richter einschließlich des adäquaten Umgangs mit besonderen Verhandlungssituationen, die Gestaltung richterlicher Entscheidungen und Verfügungen, die Besorgung der Aufgaben der Staatsanwaltschaft, die Zusammenarbeit und Koordination zwischen Justiz- und Exekutivorganen sowie Opferschutzeinrichtungen und Interventionsstellen sowie die Gewaltprävention und das Gewaltschutzrecht;
 - 9. Grundzüge des materiellen und formellen Europarechts, insbesondere Vorabentscheidungsverfahren.
 (5) Die mündliche Prüfung ist nicht öffentlich und soll mindestens zwei Stunden dauern. Die gleichzeitige Vornahme der Prüfung ist nur mit zwei Kandidaten zulässig; in diesem Falle soll die Prüfung mindestens drei Stunden dauern.
-(6) (Anm.: aufgehoben durch BGBl.I Nr.96/2007)
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 96/2007)
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40048352","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -268,7 +268,13 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 <!-- {"label":"§ 24","id":"NOR40125866","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verwendung nach bestandener Richteramtsprüfung**
-§24. Nach bestandener Richteramtsprüfung hat der Präsident des Oberlandesgerichtes die Verwendung des Richteramtsanwärters so zu bestimmen, daß dieser zu möglichst selbständiger Tätigkeit herangezogen wird; eine Verwendung bei der Finanzprokuratur, beim Rechtsanwalt oder beim Notar ist nicht mehr zulässig.
+§ 24. (1) Nach bestandener Richteramtsprüfung hat die Präsidentin oder der Präsident des Oberlandesgerichtes die Verwendung der Richteramtsanwärterin oder des Richteramtsanwärters so zu bestimmen, dass diese oder dieser zu möglichst selbständiger Tätigkeit herangezogen wird.
+(2) Selbständige Tätigkeiten gemäß Abs. 1 sind insbesondere
+- 1. die Heranziehung zur Aufnahme von Anträgen und Ansuchen von Parteien sowie zur Verrichtung des Parteienverkehrs in allen Sparten der Rechtspflege,
+- 2. die verstärkte Heranziehung zur Durchführung von Einvernahmen im Rahmen des strafrechtlichen Ermittlungsverfahrens und
+- 3. die Durchführung von Einvernahmen in Zivil- und Außerstreitsachen bei Vorliegen des Parteieneinverständnisses.
+(3) Die Richteramtsanwärterin oder der Richteramtsanwärter ist bei Besorgung von Aufgaben nach Abs. 1 und 2 an die Weisungen der oder des nach der Geschäftsverteilung zuständigen Richterin oder Richters bzw. der oder des nach der Geschäftseinteilung zuständigen Staatsanwältin oder Staatsanwaltes gebunden.
+(4) Von den für Richteramtsanwärterinnen und Richteramtsanwärter vorgesehenen Ausbildungsstationen ist nach bestandener Richteramtsprüfung eine Verwendung bei einer Rechtsanwaltskanzlei oder Notariatskanzlei und der Finanzprokuratur nicht mehr zulässig.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40048360","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -367,10 +373,12 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 <!-- {"label":"§ 33","id":"NOR40126307","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Grundsätze für die Erstattung der Besetzungsvorschläge**
-§33. (1) Jeder Besetzungsvorschlag hat, wenn genügend geeignete Bewerber auftreten, mindestens drei Personen, wenn aber mehr als eine Planstelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind. Für jeden in den Besetzungsvorschlag aufgenommenen Bewerber, dessen letzte Ernennung noch nicht 18 Monate zurückliegt, erhöht sich die Mindestzahl der vorzuschlagenden Bewerber um eine Person.
-(2) Die Aufnahme in den Besetzungsvorschlag und die Reihung im Besetzungsvorschlag hat ausgehend von den Kriterien des §54 Abs.1 nach Maßgabe der Eignung der einzelnen Bewerber für die ausgeschriebene Planstelle zu erfolgen. Sofern gesetzlich nichts anderes bestimmt ist, entscheidet bei gleicher Eignung die für die Vorrückung in höhere Bezüge maßgebende Dienstzeit; bei einem Besetzungsvorschlag für die Planstelle eines Senatspräsidenten des Oberlandesgerichtes oder des Obersten Gerichtshofes sind zwischen Bewerbern, die bereits auf Richterplanstellen bei dem betreffenden Gerichtshof ernannt sind, die für die Vorrückung in höhere Bezüge maßgebenden Dienstzeiten nur soweit entscheidend, als sie bei dem betreffenden Gerichtshof zurückgelegt worden sind.
+§ 33. (1) Jeder Besetzungsvorschlag hat, wenn genügend geeignete Bewerber auftreten, mindestens drei Personen, wenn aber mehr als eine Planstelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind. Für jeden in den Besetzungsvorschlag aufgenommenen Bewerber, dessen letzte Ernennung noch nicht 18 Monate zurückliegt, erhöht sich die Mindestzahl der vorzuschlagenden Bewerber um eine Person.
+(2) Die Aufnahme in den Besetzungsvorschlag und die Reihung im Besetzungsvorschlag hat, ausgehend von den Kriterien des § 54 Abs. 1, nach Maßgabe der Eignung der einzelnen Bewerberinnen oder Bewerber für die ausgeschriebene Planstelle zu erfolgen. Sofern gesetzlich nichts anderes bestimmt ist, entscheidet bei gleicher Eignung
+- 1. bei Ersternennungen die längere Rechtspraxis (§ 26 Abs. 1),
+- 2. bei Folgeernennungen die längere Dienstzeit als Richterin oder Richter und Staatsanwältin oder Staatsanwalt; bei einem Besetzungsvorschlag für die Planstelle einer Senatspräsidentin oder eines Senatspräsidenten des Oberlandesgerichtes oder des Obersten Gerichtshofes ist zwischen Bewerberinnen und Bewerbern, die bereits auf Richterplanstellen bei dem betreffenden Gerichtshof ernannt sind, die Dienstzeit als Richterin oder Richter nur insoweit entscheidend, als sie bei dem betreffenden Gerichtshof zurückgelegt worden ist.
 (3) Bei der Erstattung von Besetzungsvorschlägen für Planstellen beim Obersten Gerichtshof ist bei gleicher Eignung, sofern nichts anderes bestimmt ist, Bewerbern aus unterrepräsentierten Oberlandesgerichtssprengeln der Vorzug zu geben.
-(4) §4 des Bundes-Gleichbehandlungsgesetzes ist mit der Maßgabe anzuwenden, daß von der „Herabsetzung der Wochendienstzeit“ auch die „Herabsetzung der Auslastung“ und von der „Teilbeschäftigung“ auch die „Teilauslastung“ erfaßt sind.
+(4) § 4 des Bundes-Gleichbehandlungsgesetzes ist mit der Maßgabe anzuwenden, daß von der „Herabsetzung der Wochendienstzeit“ auch die „Herabsetzung der Auslastung“ und von der „Teilbeschäftigung“ auch die „Teilauslastung“ erfaßt sind.
 (5) Der Personalsenat hat seinen Besetzungsvorschlag zu begründen und sich in der Begründung über das Maß der Eignung jedes einzelnen Bewerbers zu äußern.
 
 ## § 34
@@ -392,12 +400,12 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 **IV. ABSCHNITT**
 **Personalsenate**
 **Bildung der Personalsenate**
-§36. (1) Bei jedem Gerichtshof ist ein Personalsenat zu bilden.
-(2) Der Personalsenat besteht aus zwei Mitgliedern kraft Amtes und drei gewählten Mitgliedern (Wahlmitglieder). Sind bei einem Landesgericht und den unterstellten Bezirksgerichten am letzten Tag der Einsichtsfrist (§38 Abs.1) mehr als 100 Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert, so erhöht sich die Zahl der Wahlmitglieder auf fünf.
-(3) Mitglieder kraft Amtes sind der Präsident und ein Vizepräsident des Gerichtshofes. Bei mehreren Vizepräsidenten entscheidet die längere Dienstzeit als Vizepräsident, bei gleichlanger Dienstzeit die für die Vorrückung in höhere Bezüge maßgebende Dienstzeit.
-(4) Im Falle der Verhinderung von Mitgliedern kraft Amtes haben an Stelle des Präsidenten der nach Abs.3 bestimmte Vizepräsident, an dessen Stelle der nächste nach Abs.3 bestimmte Vizepräsident, in Ermangelung eines solchen der auf dieselbe Weise bestimmte Richter des Gerichtshofes, der dem Personalsenat nicht auf Grund der Wahl angehört, einzutreten.
-(5) Für die drei Wahlmitglieder sind sechs Ersatzmitglieder zu wählen. Die Funktionsdauer der Wahlmitglieder und der Ersatzmitglieder beginnt mit dem 1.Jänner des der Wahl folgenden Jahres und beträgt vier Jahre. Sind bei einem Gerichtshof fünf Wahlmitglieder zu wählen, beträgt die Zahl der Ersatzmitglieder zehn.
-(6) Im Fall der Verhinderung oder des Ausscheidens von Wahlmitgliedern oder im Fall des Eintretens eines Vizepräsidenten, der dem Personalsenat schon auf Grund der Wahl angehört, nach Abs.4 haben die Ersatzmitglieder nach der Zahl ihrer Wahlpunkte einzutreten. Reicht die Zahl der Ersatzmitglieder nicht aus, so ist für den Rest der Funktionsdauer eine Ergänzungswahl durchzuführen, bei der unter sinngemäßer Anwendung der Bestimmungen über die Personalsenatswahl so viele weitere Ersatzmitglieder zu wählen sind, daß wiederum die nach Abs.5 vorgesehene Zahl an Ersatzmitgliedern erreicht wird; die neugewählten Ersatzmitglieder haben nach den bisherigen Ersatzmitgliedern entsprechend der Zahl ihrer Wahlpunkte einzutreten.
+§ 36. (1) Bei jedem Gerichtshof ist ein Personalsenat zu bilden.
+(2) Der Personalsenat besteht aus zwei Mitgliedern kraft Amtes und drei gewählten Mitgliedern (Wahlmitglieder). Sind bei einem Landesgericht und den unterstellten Bezirksgerichten am letzten Tag der Einsichtsfrist (§ 38 Abs. 1) mehr als 100 Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert, so erhöht sich die Zahl der Wahlmitglieder auf fünf.
+(3) Mitglieder kraft Amtes sind der Präsident und ein Vizepräsident des Gerichtshofes. Bei mehreren Vizepräsidentinnen oder Vizepräsidenten entscheidet die längere Dienstzeit als Vizepräsidentin oder Vizepräsident, bei gleichlanger Dienstzeit die längere Dienstzeit als Richterin oder Richter und Staatsanwältin oder Staatsanwalt.
+(4) Im Falle der Verhinderung von Mitgliedern kraft Amtes haben an Stelle des Präsidenten der nach Abs. 3 bestimmte Vizepräsident, an dessen Stelle der nächste nach Abs. 3 bestimmte Vizepräsident, in Ermangelung eines solchen der auf dieselbe Weise bestimmte Richter des Gerichtshofes, der dem Personalsenat nicht auf Grund der Wahl angehört, einzutreten.
+(5) Für die drei Wahlmitglieder sind sechs Ersatzmitglieder zu wählen. Die Funktionsdauer der Wahlmitglieder und der Ersatzmitglieder beginnt mit dem 1. Jänner des der Wahl folgenden Jahres und beträgt vier Jahre. Sind bei einem Gerichtshof fünf Wahlmitglieder zu wählen, beträgt die Zahl der Ersatzmitglieder zehn.
+(6) Im Fall der Verhinderung oder des Ausscheidens von Wahlmitgliedern oder im Fall des Eintretens eines Vizepräsidenten, der dem Personalsenat schon auf Grund der Wahl angehört, nach Abs. 4 haben die Ersatzmitglieder nach der Zahl ihrer Wahlpunkte einzutreten. Reicht die Zahl der Ersatzmitglieder nicht aus, so ist für den Rest der Funktionsdauer eine Ergänzungswahl durchzuführen, bei der unter sinngemäßer Anwendung der Bestimmungen über die Personalsenatswahl so viele weitere Ersatzmitglieder zu wählen sind, daß wiederum die nach Abs. 5 vorgesehene Zahl an Ersatzmitgliedern erreicht wird; die neugewählten Ersatzmitglieder haben nach den bisherigen Ersatzmitgliedern entsprechend der Zahl ihrer Wahlpunkte einzutreten.
 
 ## § 36a
 <!-- {"label":"§ 36a","id":"NOR12107801","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -681,9 +689,9 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 <!-- {"label":"§ 62","id":"NOR40125868","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Abwesenheit wegen Krankheit oder eines anderen Hindernisses**
-§62. (1) Ist der Richter durch Krankheit oder aus anderen stichhältigen Gründen verhindert, seinen Dienst zu versehen, so hat er dies sobald als möglich seiner Dienststelle anzuzeigen und auf deren Verlangen den Grund der Verhinderung in entsprechender Weise zu bescheinigen.
+§ 62. (1) Ist der Richter durch Krankheit oder aus anderen stichhältigen Gründen verhindert, seinen Dienst zu versehen, so hat er dies sobald als möglich seiner Dienststelle anzuzeigen und auf deren Verlangen den Grund der Verhinderung in entsprechender Weise zu bescheinigen.
 (2) Der wegen Krankheit vom Dienst abwesende Richter hat sich auf Anordnung seiner Dienststelle einer ärztlichen Untersuchung zu unterziehen.
-(3) Eine durch Krankheit oder aus anderen stichhältigen Gründen verursachte Abwesenheit vom Dienst ist nicht als Urlaub anzusehen und hat eine Schmälerung der Bezüge oder eine Beeinträchtigung der Vorrückung nicht zur Folge.
+(3) Eine durch Krankheit oder aus anderen stichhältigen Gründen verursachte Abwesenheit vom Dienst ist nicht als Urlaub anzusehen und hat eine Beeinträchtigung der Vorrückung nicht zur Folge.
 
 ## § 62a
 <!-- {"label":"§ 62a","id":"NOR12109793","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -779,23 +787,23 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 <!-- {"label":"§ 66","id":"NOR40125869","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gehalt des Richters**
-§66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
+§ 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der Gehalts-stufe | in der Gehaltsgruppe |
 | R 1a | R 1b | R 2 | R 3 |
 | Euro |
-| 1 | 3 408,1 | 3 408,1 | -- | -- |
-| 2 | 3 910,8 | 3 910,8 | -- | -- |
-| 3 | 4 368,1 | 4 368,1 | -- | -- |
-| 4 | 4 825,3 | 4 825,3 | 5 373,9 | -- |
-| 5 | 5 282,3 | 5 419,7 | 5 922,6 | 7 202,6 |
-| 6 | 5 694,1 | 5 831,2 | 6 471,2 | 7 842,8 |
-| 7 | 6 014,0 | 6 151,2 | 7 020,0 | 8 483,1 |
-| 8 | 6 288,4 | 6 425,6 | 7 523,0 | 9 513,5 |
+| 1 | 3 437,1 | 3 437,1 | -- | -- |
+| 2 | 3 944,0 | 3 944,0 | -- | -- |
+| 3 | 4 405,2 | 4 405,2 | -- | -- |
+| 4 | 4 866,3 | 4 866,3 | 5 419,6 | -- |
+| 5 | 5 327,2 | 5 465,8 | 5 972,9 | 7 263,8 |
+| 6 | 5 742,5 | 5 880,8 | 6 526,2 | 7 909,5 |
+| 7 | 6 065,1 | 6 203,5 | 7 079,7 | 8 555,2 |
+| 8 | 6 341,9 | 6 480,2 | 7 586,9 | 9 594,4 |
 Ein festes Gehalt gebührt:
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 10 514,6€,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 10 476,7€,
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 11 562,6€.
-(2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 des Gehaltsgesetzes1956 gerundeten Dienstzeit von elf Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 des Gehaltsgesetzes1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 10 604,0 €,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 10 565,8 €,
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 11 660,9 €.
+(2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von elf Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Die Vorrückung des Richters wird aufgeschoben
@@ -806,39 +814,40 @@ Ein festes Gehalt gebührt:
 - 1. wenn der Richter entlassen wird,
 - 2. wenn über den Richter die Disziplinarstrafe der Versetzung in den Ruhestand verhängt wird,
 - 3. wenn der Richter während eines gegen ihn laufenden Disziplinarverfahrens aus dem Dienstverhältnis austritt.
-(8) §10 Abs.1 des Gehaltsgesetzes1956 ist auf Richter mit der Maßgabe anzuwenden, daß an die Stelle des in Z1 angeführten Hemmungsgrundes folgende Hemmungsgründe treten:
-- 1. Disziplinarerkenntnis, das auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge lautet; die Hemmung gilt für die im Erkenntnis bestimmte Zeit und beginnt mit dem der Einleitung des Disziplinarverfahrens nächstfolgenden 1.Jänner oder 1.Juli,
+(8) § 10 Abs. 1 des Gehaltsgesetzes 1956 ist auf Richter mit der Maßgabe anzuwenden, daß an die Stelle des in Z 1 angeführten Hemmungsgrundes folgende Hemmungsgründe treten:
+- 1. Disziplinarerkenntnis, das auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge lautet; die Hemmung gilt für die im Erkenntnis bestimmte Zeit und beginnt mit dem der Einleitung des Disziplinarverfahrens nächstfolgenden 1. Jänner oder 1. Juli,
 - 2. Verhängung einer Disziplinarstrafe, wenn der Richter während des Disziplinarverfahrens vom Dienst suspendiert war; die Hemmung gilt für die Zeit der Suspendierung,
 - 3. eine auf „nicht entsprechend” lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf „nicht entsprechend” lautet.
-§10 Abs.2 und 3 des Gehaltsgesetzes1956 ist auf die in den Z1 bis 3 angeführten Fälle anzuwenden.
-(9) Die Minderung der Bezüge tritt mit Rechtskraft der gemäß den §§104 Abs.1 lit.c und 106 verhängten Disziplinarstrafe ein.
-(10) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, wenn sich nicht aus Abs.11 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
-(11) Abweichend vom Abs.10 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe R 2 nach Maßgabe der gemäß Abs.2 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe R 3 nach Maßgabe des §8 Abs.2 des Gehaltsgesetzes1956 vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.2 ergeben.
+§ 10 Abs. 2 und 3 des Gehaltsgesetzes 1956 ist auf die in den Z 1 bis 3 angeführten Fälle anzuwenden.
+(9) Die Minderung der Bezüge tritt mit Rechtskraft der gemäß den §§ 104 Abs. 1 lit. c und 106 verhängten Disziplinarstrafe ein.
+(10) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, wenn sich nicht aus Abs. 11 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(11) Abweichend vom Abs. 10 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe R 2 nach Maßgabe der gemäß Abs. 2 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe R 3 nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 vier Jahre nach der Ernennung. Bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 2 ergeben.
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40125870","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gehalt des Richteramtsanwärters**
-§67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 2 227,3€ und
-- 2. für Richteramtsanwärter mit Prüfung 2 288,1€. §66 Abs.3 erster Satz ist anzuwenden.
+§ 67. Das Gehalt beträgt
+- 1. für Richteramtsanwärter ohne Prüfung 2 252,8 € und
+- 2. für Richteramtsanwärter mit Prüfung 2 313,6 €.
+§ 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40125871","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Dienstzulage**
-§68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
-- 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest eine ganze Richterplanstelle und 0,6 Richterplanstellenanteile systemisiert sind 137,2€,
-- 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest drei ganze Richterplanstellen systemisiert sind 201,2€,
-- 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest zehn ganze Richterplanstellen systemisiert sind 310,9€,
-- 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest 20 ganze Richterplanstellen systemisiert sind 365,9€,
-- 5. Vorsteher des Bezirksgerichtes Innere Stadt Wien 466,4€,
-- 6. Vizepräsident eines Gerichtshofes erster Instanz 310,9€,
-- 7. Präsident eines Gerichtshofes erster Instanz, soweit er nicht unter Z8 angeführt ist 859,5€,
+§ 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
+- 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest eine ganze Richterplanstelle und 0,6 Richterplanstellenanteile systemisiert sind 138,6 €,
+- 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest drei ganze Richterplanstellen systemisiert sind 203,2 €,
+- 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest zehn ganze Richterplanstellen systemisiert sind 314,0 €,
+- 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest 20 ganze Richterplanstellen systemisiert sind 369,6 €,
+- 5. Vorsteher des Bezirksgerichtes Innere Stadt Wien 471,1 €,
+- 6. Vizepräsident eines Gerichtshofes erster Instanz 314,0 €,
+- 7. Präsident eines Gerichtshofes erster Instanz, soweit er nicht unter Z 8 angeführt ist 868,1 €,
 - 8. a) Präsident des Landesgerichtes für Zivilrechtssachen Wien,
-- b) Präsident des Landesgerichtes für Strafsachen Wien 1069,7€,
-- 9. Vizepräsident eines Oberlandesgerichtes 786,4€.
+- b) Präsident des Landesgerichtes für Strafsachen Wien 1080,4 €,
+- 9. Vizepräsident eines Oberlandesgerichtes 794,3 €.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -920,23 +929,19 @@ Ein festes Gehalt gebührt:
 <!-- {"label":"§ 72","id":"NOR40125872","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Urlaubsausmaß**
-§72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
-- 1. 200 Stunden bei Richteramtsanwärtern,
-- 2. 200 Stunden bei einer Dienstzeit von weniger als 14 Jahren,
-- 3. 216 Stunden bei einer Dienstzeit von 14 oder mehr Jahren und
-- 4. 240 Stunden bei einer Dienstzeit von 21 oder mehr Jahren.
-(2) Für die Berechnung des Urlaubsausmaßes ist die vom Vorrückungsstichtag errechnete Gesamtdienstzeit maßgebend. Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1.Juli.
-(3) Die für das höhere Urlaubsausmaß maßgebende Dienstzeit gilt auch dann als am 1.Juli erreicht, wenn sie vor Ablauf des dem 1.Juli folgenden 30.September vollendet wird.
+§ 72. (1) In jedem Kalenderjahr gebührt ein Erholungsurlaub im Ausmaß von 200 Stunden. Das Urlaubsausmaß erhöht sich ab dem Kalenderjahr, in dem der 43. Geburtstag vor dem 1. Juli liegt, auf 240 Stunden. Liegt der 43. Geburtstag im betreffenden Kalenderjahr nach dem 30. Juni, erhöht sich das Urlaubsausmaß ab dem darauf folgenden Kalenderjahr.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 (4) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. In den ersten sechs Monaten des Dienstverhältnisses darf nur der der Dauer des Dienstverhältnisses entsprechende anteilige Erholungsurlaub verbraucht werden.
 (5) Der Anspruch auf Erholungsurlaub vermindert sich für jenes Kalenderjahr, in das Zeiten
 - 1. eines Karenzurlaubes oder einer Karenz,
 - 2. einer Außerdienststellung,
-- 3. einer Dienstfreistellung gemäß §75d Abs.2 oder §75e Abs.1 Z2 oder
+- 3. einer Dienstfreistellung gemäß § 75d Abs. 2 oder § 75e Abs. 1 Z 2 oder
 - 4. eines zeitlichen Ruhestandes wegen Mitgliedschaft zu einem unabhängigen Verwaltungssenat
 fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht worden ist - in dem Ausmaß, das dem um diese Zeiten verkürzten Kalenderjahr entspricht.
-(6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs.4 und 5 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
-(7) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Einem Urlaubstag entsprechen dabei acht Stunden. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs.4 oder 5 ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
-(8) (Anm.: aufgehoben durch BGBl.I Nr.147/2008)
+(6) Ergeben sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 4 und 5 Teile von Stunden, so sind sie auf ganze Stunden aufzurunden.
+(7) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Einem Urlaubstag entsprechen dabei acht Stunden. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß den Abs. 4 oder 5 ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 147/2008)
 
 ## § 72a
 <!-- {"label":"§ 72a","id":"NOR40120922","since":"2011-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
@@ -966,7 +971,7 @@ fallen. Der Erholungsurlaub gebührt demnach - soweit er noch nicht verbraucht w
 <!-- {"label":"§ 73","id":"NOR40125873","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verfall des Erholungsurlaubes**
-§73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31.Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, einem der Gründe des §62 Abs.1 erster Satz oder aufgrund eines Beschäftigungsverbotes nach dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat die Richterin eine Karenz nach dem MSchG oder der Richter eine Karenz nach dem VKG in Anspruch genommen, so wird der Verfallstermin um jenen Zeitraum hinausgeschoben, um den diese Karenz das Ausmaß von zehn Monaten übersteigt.
+§ 73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen, einem der Gründe des § 62 Abs. 1 erster Satz oder aufgrund eines Beschäftigungsverbotes nach dem MSchG nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein. Hat die Richterin eine Karenz nach dem MSchG oder der Richter eine Karenz nach dem VKG in Anspruch genommen, so wird der Verfallstermin um den Zeitraum der Karenz hinausgeschoben.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40031349","since":"2002-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1078,6 +1083,15 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (3) Die Abs. 1 und 2 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt) des Richters anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
 (4) Die Richterin oder der Richter hat für Kinder ihrer eingetragenen Partnerin oder seines eingetragenen Partners nach Maßgabe der Abs. 1 bis 3 insoweit Anspruch auf Familienhospizfreistellung, als kein Elternteil für die Begleitung oder Betreuung zur Verfügung steht.
 
+## § 75f
+<!-- {"label":"§ 75f","id":"NOR40125874","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Frühkarenzurlaub für Väter**
+§ 75f. (1) Dem Richter ist auf sein Ansuchen für den Zeitraum von der Geburt seines Kindes bis längstens zum Ende des Beschäftigungsverbotes der Mutter gemäß § 5 Abs. 1 und 2 MSchG, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtsvorschriften der Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ein Urlaub unter Entfall der Bezüge (Karenzurlaub) im Ausmaß von bis zu vier Wochen zu gewähren, wenn er mit dem Kind und der Mutter im gemeinsamen Haushalt lebt und keine wichtigen dienstlichen Interessen entgegenstehen. Wenn keine der genannten Bestimmungen auf die Mutter anzuwenden ist, gelten die im § 5 Abs. 1 und 2 MSchG festgelegten Fristen sinngemäß.
+(2) Der Richter hat Beginn und Dauer des Karenzurlaubes spätestens zwei Monate vor dem voraussichtlichen Geburtstermin bekanntzugeben und in weiterer Folge die anspruchsbegründenden sowie die anspruchsbeendenden Umstände darzulegen.
+(3) Der Karenzurlaub endet vorzeitig, wenn der gemeinsame Haushalt mit dem Kind und der Mutter aufgehoben wird.
+(4) Die Zeit des Karenzurlaubs ist in dienst-, besoldungs- und pensionsrechtlicher Hinsicht wie die Zeit einer Karenz nach dem VKG zu behandeln.
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12114076","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
@@ -1089,18 +1103,18 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 <!-- {"label":"§ 76a","id":"NOR40125876","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Herabsetzung der Auslastung**
-§76a. (1) Der regelmäßige Dienst des Richters ist auf seinen Antrag zur Pflege
+§ 76a. (1) Der regelmäßige Dienst des Richters ist auf seinen Antrag zur Pflege
 - 1. eines eigenen Kindes,
 - 2. eines Wahl- oder Pflegekindes oder
 - 3. eines sonstigen Kindes, das dem Haushalt des Richters angehört und für dessen Unterhalt überwiegend er und (oder) sein Ehegatte aufkommt,
 auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
-(2) Die Herabsetzung der Auslastung nach Abs.1 darf nur - ausgenommen im Falle des §76c Abs.5 - für mindestens ein Jahr und längstens bis zum Schuleintritt des Kindes bewilligt werden.
+(2) Die Herabsetzung der Auslastung nach Abs. 1 darf nur - ausgenommen im Falle des § 76c Abs. 5 - für mindestens ein Jahr und längstens bis zum Schuleintritt des Kindes bewilligt werden.
 (3) Diese Herabsetzung der Auslastung ist nur zulässig, wenn
 - 1. das Kind noch nicht schulpflichtig ist,
 - 2. das Kind dem Haushalt des Richters angehört und
 - 3. der Richter das Kind überwiegend selbst betreuen will.
 (4) Der Richter hat den Antrag auf Herabsetzung der Auslastung spätestens drei Monate vor dem angestrebten Wirksamkeitsbeginn einzubringen.
-(5) (Anm.: aufgehoben durch BGBl.I Nr.61/1997)
+(5) Abweichend von Abs. 2 und 3 ist eine Herabsetzung der Auslastung zur Pflege oder Betreuung eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, bezogen wird, auch nach dem Schuleintritt des Kindes oder über den Schuleintritt des Kindes hinaus zu gewähren. Der gemeinsame Haushalt nach Abs. 3 Z 2 besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR12117535","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -2013,7 +2027,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 <!-- {"label":"§ 168","id":"NOR40125880","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
-§168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
+§ 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
 | Gehaltsgruppe | Planstelle |
 | Richter für den Sprengel des Oberlandesgerichtes (Sprengelrichter) |
 | Richter des Bezirksgerichtes |
@@ -2028,38 +2042,38 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | III | Hofrat des Obersten Gerichtshofes |
 | Senatspräsident des Obersten Gerichtshofes |
 (2) Das Gehalt der Richter der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-| in der Gehalts- stufe | in der Gehaltsgruppe |
+| in der Gehalts-stufe | in der Gehaltsgruppe |
 | I | II | III |
 | Euro |
-| 1 | 2 343,9 | -- | -- |
-| 2 | 2 589,0 | -- | -- |
-| 3 | 2 834,7 | -- | -- |
-| 4 | 3 079,8 | -- | -- |
-| 5 | 3 325,4 | -- | -- |
-| 6 | 3 571,0 | -- | -- |
-| 7 | 3 816,6 | -- | -- |
-| 8 | 3 977,6 | 4 183,6 | -- |
-| 9 | 4 210,8 | 4 428,9 | 4 486,3 |
-| 10 | 4 444,3 | 4 674,4 | 4 731,7 |
-| 11 | 4 678,1 | 4 919,8 | 5 222,9 |
-| 12 | 4 911,4 | 5 165,5 | 5 959,1 |
-| 13 | 5 144,8 | 5 410,5 | 6 204,6 |
-| 14 | 5 390,1 | 5 901,5 | 6 450,2 |
-| 15 | 5 635,6 | 6 392,3 | 6 695,6 |
-| 16 | 5 881,3 | 6 638,0 | 6 941,1 |
-(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 des Gehaltsgesetzes1956 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 des Gehaltsgesetzes1956 anzuwenden.
+| 1 | 2 369,4 | -- | -- |
+| 2 | 2 614,5 | -- | -- |
+| 3 | 2 860,2 | -- | -- |
+| 4 | 3 106,0 | -- | -- |
+| 5 | 3 353,7 | -- | -- |
+| 6 | 3 601,4 | -- | -- |
+| 7 | 3 849,0 | -- | -- |
+| 8 | 4 011,4 | 4 219,2 | -- |
+| 9 | 4 246,6 | 4 466,5 | 4 524,4 |
+| 10 | 4 482,1 | 4 714,1 | 4 771,9 |
+| 11 | 4 717,9 | 4 961,6 | 5 267,3 |
+| 12 | 4 953,1 | 5 209,4 | 6 009,8 |
+| 13 | 5 188,5 | 5 456,5 | 6 257,3 |
+| 14 | 5 435,9 | 5 951,7 | 6 505,0 |
+| 15 | 5 683,5 | 6 446,6 | 6 752,5 |
+| 16 | 5 931,3 | 6 694,4 | 7 000,1 |
+(3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 anzuwenden.
 (4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
-(5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
-(6) Abweichend vom Abs.5 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs.3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des §8 Abs.2 des Gehaltsgesetzes1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
+(5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
+(6) Abweichend vom Abs. 5 gebührt dem Richter, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 des Gehaltsgesetzes 1956 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
 (7) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 13 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
-(8) §66 Abs.5 bis 9 ist anzuwenden.
+(8) § 66 Abs. 5 bis 9 ist anzuwenden.
 
 ## § 168a
 <!-- {"label":"§ 168a","id":"NOR40125881","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Begünstigungen für ehemals politisch Verfolgte**
-§168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs.1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 340,7€.
+§ 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 344,1 €.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40031358","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2093,26 +2107,26 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 <!-- {"label":"§ 169a","id":"NOR40125882","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Dienstalterszulage der Richter der Gehaltsgruppen I bis III**
-§169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 374,6€. Die §§8 und 10 des Gehaltsgesetzes1956 und §66 Abs.5 bis 8 sind auf diesen Zeitraum anzuwenden.
+§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 378,3 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR40125883","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
-§170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
+§ 170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 | 1. | den Richtern der Gehaltsgruppe I |
-| in der Gehaltsstufe 10 ………………………….. | 114,2€, |
-| in der Gehaltsstufe 11 ………………………….. | 105,2€, |
-| in der Gehaltsstufe 12 ………………………….. | 96,1€, |
-| in der Gehaltsstufe 13 ………………………….. | 87,1€, |
-| in der Gehaltsstufe 14 ………………………….. | 77,9€, |
-| in der Gehaltsstufe 15 ………………………….. | 68,6€, |
-| in der Gehaltsstufe 16 ……………………………. | 59,3€, |
+| in der Gehaltsstufe 10 ………………………….. | 115,3 €, |
+| in der Gehaltsstufe 11 ………………………….. | 106,3 €, |
+| in der Gehaltsstufe 12 ………………………….. | 97,1 €, |
+| in der Gehaltsstufe 13 ………………………….. | 88,0 €, |
+| in der Gehaltsstufe 14 ………………………….. | 78,7 €, |
+| in der Gehaltsstufe 15 ………………………….. | 69,3 €, |
+| in der Gehaltsstufe 16 ……………………………. | 59,9 €, |
 | 2. | den Richtern der Gehaltsgruppe II |
-| in der Gehaltsstufe 13 ………………………….. | 82,3€, |
-| in der Gehaltsstufe 14 ………………………….. | 73,4€, |
-| in der Gehaltsstufe 15 ………………………….. | 64,1€, |
-| in der Gehaltsstufe 16 ………………………….. | 55,0€. |
+| in der Gehaltsstufe 13 ………………………….. | 83,1 €, |
+| in der Gehaltsstufe 14 ………………………….. | 74,1 €, |
+| in der Gehaltsstufe 15 ………………………….. | 64,7 €, |
+| in der Gehaltsstufe 16 ………………………….. | 55,6 €. |
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
@@ -2245,10 +2259,10 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 ## § 182
 <!-- {"label":"§ 182","id":"NOR40125885","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§182. (1) Jede Personalkommission besteht aus vier Mitgliedern. Alle Mitglieder der Personalkommission müssen die Erfordernisse für die Ernennung zum Staatsanwalt erfüllen.
+§ 182. (1) Jede Personalkommission besteht aus vier Mitgliedern. Alle Mitglieder der Personalkommission müssen die Erfordernisse für die Ernennung zum Staatsanwalt erfüllen.
 (2) Die Bundesministerin für Justiz hat in die Personalkommission beim Bundesministerium für Justiz ein weibliches und ein männliches Mitglied zu entsenden und dabei eines dieser Mitglieder zum Vorsitzenden der Personalkommission zu bestimmen.
-(3) Der Personalkommission bei der Generalprokuratur gehören der Leiter der Generalprokuratur und derjenige Erste Stellvertreter des Leiters der Generalprokuratur kraft Amtes als Mitglieder an, der die längste Dienstzeit auf dieser Planstelle aufweist; bei gleich langer Dauer dieser Dienstzeit entscheidet der für die besoldungsrechtliche Stellung maßgebliche Vorrückungsstichtag. Der Leiter der Generalprokuratur ist Vorsitzender der Personalkommission.
-(4) Der Personalkommission bei der Oberstaatsanwaltschaft gehören der Leiter der Oberstaatsanwaltschaft und derjenige Leiter einer Staatsanwaltschaft kraft Amtes als Mitglieder an, in deren Sprengel die zu besetzende Planstelle systemisiert ist, bei Besetzung der Planstellen eines Sprengelstaatsanwaltes, des Leiters einer Staatsanwaltschaft und eines Stellvertreters des Leiters der Oberstaatsanwaltschaft aber der Behördenleiter, der die längste Dienstzeit als Leiter der Staatsanwaltschaft aufweist; bei gleichlanger Dienstzeit als Leiter entscheidet die für die Vorrückung in höhere Bezüge maßgebende Dienstzeit. Der Leiter der Oberstaatsanwaltschaft ist Vorsitzender der Personalkommission.
+(3) Der Personalkommission bei der Generalprokuratur gehören der Leiter der Generalprokuratur und derjenige Erste Stellvertreter des Leiters der Generalprokuratur kraft Amtes als Mitglieder an, der die längste Dienstzeit auf dieser Planstelle aufweist; bei gleich langer Dauer dieser Dienstzeit entscheidet die längere Dienstzeit als Richterin oder Richter und Staatsanwältin oder Staatsanwalt. Der Leiter der Generalprokuratur ist Vorsitzender der Personalkommission.
+(4) Der Personalkommission bei der Oberstaatsanwaltschaft gehören der Leiter der Oberstaatsanwaltschaft und derjenige Leiter einer Staatsanwaltschaft kraft Amtes als Mitglieder an, in deren Sprengel die zu besetzende Planstelle systemisiert ist, bei Besetzung der Planstellen eines Sprengelstaatsanwaltes, des Leiters einer Staatsanwaltschaft und eines Stellvertreters des Leiters der Oberstaatsanwaltschaft aber der Behördenleiter, der die längste Dienstzeit als Leiter der Staatsanwaltschaft aufweist; bei gleichlanger Dienstzeit als Leiter entscheidet die längere Dienstzeit als Richterin oder Richter und Staatsanwältin oder Staatsanwalt. Der Leiter der Oberstaatsanwaltschaft ist Vorsitzender der Personalkommission.
 (5) Die Gewerkschaft Öffentlicher Dienst hat je einen Staatsanwalt als Mitglied in jede Personalkommission zu entsenden.
 (6) Je ein weiterer Staatsanwalt ist als Mitglied zu entsenden:
 - 1. vom Zentralausschuss beim Bundesministerium für Justiz für die Staatsanwälte in die Personalkommission beim Bundesministerium für Justiz,
@@ -2307,18 +2321,18 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 
 **Gehalt des Staatsanwaltes**
 §190. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-| in der Gehalts- stufe | in der Gehaltsgruppe |
+| in der Gehalts-stufe | in der Gehaltsgruppe |
 | St 1 | St 2 | St 3 |
 | Euro |
-| 1 | 3 618,1 | -- | -- |
-| 2 | 4 121,3 | -- | -- |
-| 3 | 4 578,4 | -- | -- |
-| 4 | 5 035,7 | 5 373,9 | -- |
-| 5 | 5 493,0 | 5 922,6 | 7 202,6 |
-| 6 | 5 904,3 | 6 471,2 | 7 842,8 |
-| 7 | 6 224,3 | 7 020,0 | 8 483,1 |
-| 8 | 6 498,8 | 7 523,0 | 9 513,5 |
-Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 10 703,2€.
+| 1 | 3 648,9 | -- | -- |
+| 2 | 4 156,3 | -- | -- |
+| 3 | 4 617,3 | -- | -- |
+| 4 | 5 078,5 | 5 419,6 | -- |
+| 5 | 5 539,7 | 5 972,9 | 7 263,8 |
+| 6 | 5 954,5 | 6 526,2 | 7 909,5 |
+| 7 | 6 277,2 | 7 079,7 | 8 555,2 |
+| 8 | 6 554,0 | 7 586,9 | 9 594,4 |
+Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 10 794,2€.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -2353,17 +2367,17 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 10 70
 <!-- {"label":"§ 192","id":"NOR40125888","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Dienstzulage**
-§192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
-| 1. | Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) ………. | 246,9€, |
-| 2. | Erster Stellvertreter des Leiters einer Staatsanwaltschaft …………… | 310,9€, |
-| 3. | Leiter einer Staatsanwaltschaft, der nicht unter Z4 oder 5 angeführt ist, ……………………………………………………………………. | 649,2€, |
-| 4. | a) Leiter einer Staatsanwaltschaft am Sitz eines Oberlandesgerichtes, soweit er nicht unter Z5 angeführt ist, |
+§ 192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
+| 1. | Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) ………. | 249,4 €, |
+| 2. | Erster Stellvertreter des Leiters einer Staatsanwaltschaft …………… | 314,0 €, |
+| 3. | Leiter einer Staatsanwaltschaft, der nicht unter Z 4 oder 5 angeführt ist, ……………………………………………………………………. | 655,7 €, |
+| 4. | a) Leiter einer Staatsanwaltschaft am Sitz eines Oberlandesgerichtes, soweit er nicht unter Z 5 angeführt ist, |
 | b) Leiter der Staatsanwaltschaft Klagenfurt, |
-| c) Leiter der Staatsanwaltschaft Salzburg …………………………… | 859,5€, |
-| 5. | Leiter der Staatsanwaltschaft Wien ………………………………….. | 1069,7€, |
-| 6. | Erster Stellvertreter des Leiters einer Oberstaatsanwaltschaft ………. | 786,4€, |
-| 7. | Leiter einer Oberstaatsanwaltschaft …………………………………. | 100,7€, |
-| 8. | Erster Stellvertreter des Leiters der Generalprokuratur ……………… | 283,6€. |
+| c) Leiter der Staatsanwaltschaft Salzburg …………………………… | 868,1 €, |
+| 5. | Leiter der Staatsanwaltschaft Wien ………………………………….. | 1 080,4 €, |
+| 6. | Erster Stellvertreter des Leiters einer Oberstaatsanwaltschaft ………. | 794,3 €, |
+| 7. | Leiter einer Oberstaatsanwaltschaft …………………………………. | 101,7 €, |
+| 8. | Erster Stellvertreter des Leiters der Generalprokuratur ……………… | 286,4 €. |
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40093764","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2401,7 +2415,8 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 10 70
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 §197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
 | Gehaltsgruppe | Planstelle |
-| I | Staatsanwalt für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwalt) Staatsanwalt |
+| I | Staatsanwalt für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwalt) |
+| Staatsanwalt |
 | Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) |
 | Erster Stellvertreter des Leiters einer Staatsanwaltschaft |
 | Leiter einer Staatsanwaltschaft |
@@ -2415,25 +2430,25 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 10 70
 | Erster Stellvertreter des Leiters der Generalprokuratur |
 (2) Das Gehalt der Staatsanwälte der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt.
 Es beträgt:
-| in der Gehalts- stufe | in der Gehaltsgruppe |
-| I | II | III |
-| Euro |
-| 1 | 2 343,9 | -- | -- |
-| 2 | 2 589,0 | -- | -- |
-| 3 | 2 834,7 | -- | -- |
-| 4 | 3 079,8 | -- | -- |
-| 5 | 3 325,4 | -- | -- |
-| 6 | 3 571,0 | -- | -- |
-| 7 | 3 816,6 | -- | -- |
-| 8 | 3 977,6 | 4 183,6 | -- |
-| 9 | 4 210,8 | 4 428,9 | 4 486,3 |
-| 10 | 4 444,3 | 4 674,4 | 4 731,7 |
-| 11 | 4 678,1 | 4 919,8 | 5 222,9 |
-| 12 | 4 911,4 | 5 165,5 | 5 959,1 |
-| 13 | 5 144,8 | 5 410,5 | 6 204,6 |
-| 14 | 5 390,1 | 5 901,5 | 6 450,2 |
-| 15 | 5 635,6 | 6 392,3 | 6 695,6 |
-| 16 | 5 881,3 | 6 638,0 | 6 941,1 |
+| in der | in der Gehaltsgruppe |
+| Gehalts- | I | II | III |
+| stufe | Euro |
+| 1 | 2 369,4 | -- | -- |
+| 2 | 2 614,5 | -- | -- |
+| 3 | 2 860,2 | -- | -- |
+| 4 | 3 106,0 | -- | -- |
+| 5 | 3 353,7 | -- | -- |
+| 6 | 3 601,4 | -- | -- |
+| 7 | 3 849,0 | -- | -- |
+| 8 | 4 011,4 | 4 219,2 | -- |
+| 9 | 4 246,6 | 4 466,5 | 4 524,4 |
+| 10 | 4 482,1 | 4 714,1 | 4 771,9 |
+| 11 | 4 717,9 | 4 961,6 | 5 267,3 |
+| 12 | 4 953,1 | 5 209,4 | 6 009,8 |
+| 13 | 5 188,5 | 5 456,5 | 6 257,3 |
+| 14 | 5 435,9 | 5 951,7 | 6 505,0 |
+| 15 | 5 683,5 | 6 446,6 | 6 752,5 |
+| 16 | 5 931,3 | 6 694,4 | 7 000,1 |
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß §8 Abs.2 GehG gerundeten Dienstzeit von neun Jahren an. Für die weiteren Vorrückungen ist §8 Abs.1 und 2 GehG anzuwenden.
 (4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs.5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (5) Abweichend vom Abs.4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs.3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des §8 Abs.2 GehG zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs.3 ergeben.
@@ -2445,7 +2460,7 @@ Es beträgt:
 <!-- {"label":"§ 198","id":"NOR40125891","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III**
-§198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 374,6€. Die §§8 und 10 GehG sind sinngemäß anzuwenden.
+§ 198. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenussfähige Dienstalterszulage von 378,3 €. Die §§ 8 und 10 GehG sind sinngemäß anzuwenden.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40093770","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2472,20 +2487,20 @@ Es beträgt:
 <!-- {"label":"§ 200","id":"NOR40125892","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II**
-§200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
+§ 200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 | 1. | den Staatsanwälten der Gehaltsgruppe I |
-| in den Gehaltsstufen 6 bis 10 ………………………………………. | 114,2€, |
-| in der Gehaltsstufe 11 ……………………………………………… | 105,2€, |
-| in der Gehaltsstufe 12 ………………………………………………. | 96,1€, |
-| in der Gehaltsstufe 13 ………………………………………………. | 87,1€, |
-| in der Gehaltsstufe 14 ………………………………………………. | 77,9€, |
-| in der Gehaltsstufe 15 ………………………………………………. | 68,6€, |
-| in der Gehaltsstufe 16 ………………………………………………. | 59,3€, |
+| in den Gehaltsstufen 6 bis 10 ………………………………………. | 115,3 €, |
+| in der Gehaltsstufe 11 ……………………………………………… | 106,3 €, |
+| in der Gehaltsstufe 12 ………………………………………………. | 97,1 €, |
+| in der Gehaltsstufe 13 ………………………………………………. | 88,0 €, |
+| in der Gehaltsstufe 14 ………………………………………………. | 78,7 €, |
+| in der Gehaltsstufe 15 ………………………………………………. | 69,3 €, |
+| in der Gehaltsstufe 16 ………………………………………………. | 59,9 €, |
 | 2. | den Staatsanwälten der Gehaltsgruppe II |
-| in den Gehaltsstufen 10 bis 13 ……………………………………... | 82,3€, |
-| in der Gehaltsstufe 14 ………………………………………………. | 73,4€, |
-| in der Gehaltsstufe 15 ………………………………………………. | 64,1€, |
-| in der Gehaltsstufe 16 ………………………………………………. | 55,0€. |
+| in den Gehaltsstufen 10 bis 13 ……………………………………... | 83,1 €, |
+| in der Gehaltsstufe 14 ………………………………………………. | 74,1 €, |
+| in der Gehaltsstufe 15 ………………………………………………. | 64,7 €, |
+| in der Gehaltsstufe 16 ………………………………………………. | 55,6 €. |
 (2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 201
@@ -2707,7 +2722,7 @@ anzuwenden und
 **ARTIKEL I**
 **Anwendungsbereich**
 (1) Dieses Bundesgesetz ist auf Richter, Staatsanwälte und Richteramtsanwärter anzuwenden.
-(2) Auf die Richter des Verwaltungsgerichtshofes sind die in §7 des Verwaltungsgerichtshofgesetzes1985, BGBl. Nr.10, angeführten Bestimmungen des Richterdienstgesetzes mit der Maßgabe anzuwenden, daß in den §§65, 66 und 168 die Worte “des Obersten Gerichtshofes” durch die Worte “des Verwaltungsgerichtshofes” ersetzt werden.
+(2) Auf die Richter des Verwaltungsgerichtshofes sind die in § 7 des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, angeführten Bestimmungen dieses Bundesgesetzes mit der Maßgabe anzuwenden, daß in den §§ 65, 66 und 168 die Worte „des Obersten Gerichtshofes“ durch die Worte „des Verwaltungsgerichtshofes“ ersetzt werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40048340","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
