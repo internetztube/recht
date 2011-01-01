@@ -117,7 +117,7 @@ besteht.
 (3) Mit Einverständnis des Präsidenten des Bundesrates ist dessen Dienstwagen auch seinen Stellvertretern für Dienstfahrten in der Bundeshauptstadt zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40106523","since":"2009-07-14","amended_by":"BGBl. I Nr. 60/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40125912","since":"2011-01-01","amended_by":"BGBl. I Nr. 113/2010"} -->
 
 **Vergütung der Aufwendungen von Mitgliedern des Nationalrates und des Bundesrates**
 § 10. (1) Den Mitgliedern des Nationalrates und des Bundesrates gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, soweit sie nicht nach dem Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, vergütet werden, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 6% des Ausgangsbetrages nach § 2 je Monat.
@@ -131,7 +131,11 @@ für die An- und Rückreise. Von der Vergütung nach den Z 1 und 2 sind 10% als 
 (6) Die Aufwendungen im Sinne des Abs. 1 sind bei der Parlamentsdirektion spätestens drei Monate nach dem Ende des Kalenderjahres, in dem diese Aufwendungen entstanden sind, geltend zu machen. Verspätet geltend gemachte Aufwendungen sind der Bemessung der Vergütung nicht zugrunde zu legen. Für Aufwendungen, die in offener Frist geltend gemacht werden, ist die Vergütung in der Höhe der geltend gemachten Aufwendungen, höchstens aber bis zu dem auf das Mitglied des Nationalrates oder Bundesrates für das betreffende Kalenderjahr entfallenden Gesamtbetrag auszuzahlen.
 (7) Ändern sich die für die Berechnung maßgebenden Verhältnisse wesentlich und auf Dauer, ist eine Neuberechnung durchzuführen. Das Mitglied des Nationalrates oder des Bundesrates hat derartige Änderungen anzuzeigen.
 (8) Für Mitglieder des Nationalrates oder des Bundesrates, die gleichzeitig Mitglieder der Parlamentarischen Versammlung des Europarates sind, erhöht sich der Betrag nach Abs. 1 um 6% des Ausgangsbetrages.
-(9) (Anm.: aufgehoben durch BGBl. I Nr. 60/2009)
+(9) Für Mitglieder des Nationalrates und des Bundesrates, die eine im Behindertenpass (§ 42 Abs. 1 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990, in der geltenden Fassung) ausgewiesene Behinderung im Ausmaß von mindestens 50 % aufweisen, erhöht sich dieser Betrag
+- 1. um 3 % des Ausgangsbetrages bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 50 bis weniger als 75 %,
+- 2. um 6 % des Ausgangsbetrages bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 75 bis weniger als 100 % oder
+- 3. um 9 % des Ausgangsbetrages bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 100 %.
+(10) Für Aufwendungen parlamentarischer Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes gebührt eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 1 % des Ausgangsbetrages nach § 2 je Monat. Für Mitglieder des Nationalrates, denen ein erhöhter Betrag im Sinne der Abs. 2 und 3 gebührt, erhöht sich dieser Betrag um 0,5 % des Ausgangsbetrages.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12016218","since":"1997-08-01"} -->
