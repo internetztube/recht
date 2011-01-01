@@ -34,14 +34,14 @@ language_status: "official"
 (2) Der Rechnungshof ist verpflichtet, bei Ausübung dieser Kontrolle sowohl die Möglichkeit der Herabminderung oder Vermeidung von Ausgaben, als auch der Erhöhung oder Schaffung von Einnahmen wahrzunehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12003693","since":"1948-08-14"} -->
+<!-- {"label":"§ 3","id":"NOR40123320","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
-§3. (1) In Ausübung und zum Zwecke der ihm obliegenden Kontrolle verkehrt der Rechnungshof mit allen seiner Überprüfung unterliegenden Stellen unmittelbar.
+§ 3. (1) In Ausübung und zum Zwecke der ihm obliegenden Kontrolle verkehrt der Rechnungshof mit allen seiner Überprüfung unterliegenden Stellen unmittelbar.
 (2) Er ist befugt:
-- 1. von diesen Stellen jederzeit schriftlich oder im kurzen Wege alle ihm erforderlich erscheinenden Auskünfte zu verlangen;
-- 2. die Einsendung von Rechnungsbüchern, -belegen und sonstigen Behelfen (wie Geschäftsstücke, Korrespondenzen, Verträge) zu verlangen;
-- 3. durch seine Organe an Ort und Stelle in die mit der Gebarung im Zusammenhang stehenden Bücher, Rechnungsbelege und sonstigen Behelfe Einschau zu nehmen und
-- 4. die Vornahme von Lokalerhebungen (wie Kassenprüfungen) bei einer Dienststelle durch die vorgesetzte Verwaltungsbehörde zu veranlassen und an diesen Amtshandlungen durch seine Organe teilzunehmen sowie auch die Prüfung von Verlagskassen unter Beiziehung eines leitenden Beamten der betreffenden Dienststelle vorzunehmen.
+1. von diesen Stellen jederzeit schriftlich oder im kurzen Wege alle ihm erforderlich erscheinenden Auskünfte zu verlangen;
+2. die Einsendung von Rechnungsbüchern, -belegen und sonstigen Behelfen (wie Geschäftsstücke, Verträge, Korrespondenzen) zu verlangen;
+3. durch seine Organe an Ort und Stelle in die mit der Gebarung im Zusammenhang stehenden Rechnungsbücher, -belege und sonstigen Behelfe Einsicht zu nehmen und
+4. die Vornahme von Lokalerhebungen (wie Kassenprüfungen) bei einer Dienststelle durch die vorgesetzte Verwaltungsbehörde zu veranlassen und an diesen Amtshandlungen durch seine Organe teilzunehmen sowie auch die Prüfung von Verlagskassen unter Beiziehung eines leitenden Beamten der betreffenden Dienststelle vorzunehmen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12003694","since":"1948-08-14"} -->
@@ -73,7 +73,7 @@ language_status: "official"
 § 8. Der Rechnungshof hat Wahrnehmungen hinsichtlich der Organisation und der Ausübung des Rechnungsdienstes sowie hinsichtlich der Art der Leitung der den Rechnungsdienst versehenden Dienststellen dem zuständigen Bundesministerium und dem Bundesministerium für Finanzen mitzuteilen und entsprechende Anregungen zu geben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12017208","since":"1999-01-29","amended_by":"BGBl. I Nr. 39/1999"} -->
+<!-- {"label":"§ 9","id":"NOR40124474","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **3. Erstellung des Bundesrechnungsabschlusses, Nachweisung der Bundesschulden, Berichterstattung.**
 §9. (1) Der Rechnungshof bestimmt im Einvernehmen mit dem Bundesministerium für Finanzen den Zeitpunkt und die Form der jährlichen Rechnungsablage. Er hat die ihm unmittelbar vorzulegenden Jahresrechnungen zu prüfen, vorgefundene Mängel im unmittelbaren Verkehr mit den rechnungslegenden Stellen zu beheben und den Bundesrechnungsabschluß zu verfassen. Dieser ist vor der Vorlage an den Nationalrat dem Bundesminister für Finanzen zur Stellungnahme zu übermitteln. Der Bundesminister für Finanzen kann sodann innerhalb dreier Wochen Äußerungen zum Bundesrechnungsabschluß erstatten, die der Rechnungshof zu berücksichtigen oder mit allfälligen Gegenbemerkungen zugleich mit dem Bundesrechnungsabschluß dem Nationalrat vorzulegen hat. Der Rechnungshof hat den Bundesrechnungsabschluß dem Nationalrat zur verfassungsmäßigen Behandlung jedenfalls spätestens bis zum 30.September des folgenden Finanzjahres vorzulegen.
@@ -87,21 +87,21 @@ language_status: "official"
 (2) Wenn bei Aufnahme von Finanzschulden keine Urkunden ausgestellt werden, hat der Rechnungshof die Eintragung dieser Schulden in die dafür vorgesehenen Bücher ständig zu überwachen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12003701","since":"1948-08-14"} -->
+<!-- {"label":"§ 11","id":"NOR40123321","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
-**B. Wirtschaftliche Unternehmungen.**
-§11. (1) Bei wirtschaftlichen Unternehmungen mit eigener Rechtspersönlichkeit, die durch ein besonderes Gesetz geschaffen werden und die Bundesvermögen als Treuhänder zu verwalten haben oder für die der Bund eine Ausfallshaftung trägt (Wirtschaftskörpern), hat der Rechnungshof die Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung im ganzen oder hinsichtlich gewisser Teilgebiete, die Einhaltung der bestehenden Vorschriften und die Richtigkeit der Jahresrechnung durch Einsichtnahme in die Rechnungsbücher, -belege und sonstigen Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) sowie durch Einholung von Aufklärungen zu prüfen.
+| B. Wirtschaftliche Unternehmungen. |
+§ 11. (1) Bei wirtschaftlichen Unternehmungen mit eigener Rechtspersönlichkeit, die durch ein besonderes Gesetz geschaffen werden und die Bundesvermögen als Treuhänder zu verwalten haben oder für die der Bund eine Ausfallshaftung trägt (Wirtschaftskörpern), hat der Rechnungshof die Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung im ganzen oder hinsichtlich gewisser Teilgebiete, die Übereinstimmung mit den bestehenden Vorschriften und die ziffernmäßige Richtigkeit der Jahresrechnung durch Einsichtnahme in die Rechnungsbücher, -belege und sonstigen Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) sowie durch Einholung von Aufklärungen zu prüfen.
 (2) Die Unternehmungen haben alljährlich die Wirtschaftspläne und Jahresrechnungen samt Geschäftsberichten dem Rechnungshof zu übermitteln. Die Überprüfung der Jahresrechnung ist vor Erteilung der vorschriftsmäßigen Entlastung vorzunehmen. Der Rechnungshof hat das Ergebnis der Überprüfung der Jahresrechnung sowie seiner sonstigen Prüfungen dem Aufsichtsorgan der Unternehmung sowie dem zuständigen Bundesministerium mitzuteilen.
 (3) Unbeschadet der ihm gemäß den Abs. (1) und (2) obliegenden Überprüfung hat der Rechnungshof auf Ersuchen der Bundesregierung oder des zuständigen Bundesministers auch besondere Akte der Überprüfung durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
 (4) Der Präsident des Rechnungshofes kann zu den Verhandlungen des Aufsichtsorganes fallweise oder ständig Vertreter mit beratender Stimme entsenden. Diese Vertreter haben das Recht, die Behandlung bestimmter Gegenstände zu begehren. Sie können vom Aufsichtsorgan und vom Vorstand jederzeit Auskünfte verlangen.
-(5) Unternehmungen, an denen eine der im Abs. (1) erwähnten Unternehmungen finanziell beteiligt ist oder bei denen ein gemäß §12, Abs. (1), dieses Bundesgesetzes einer finanziellen Beteiligung gleichzuhaltender Fall vorliegt, kann der Rechnungshof unter sinngemäßer Anwendung der Bestimmungen des §12 überprüfen. Das Ergebnis der Prüfung hat der Rechnungshof in diesen Fällen den Aufsichtsorganen der im Abs. (1) genannten Unternehmungen und den zuständigen Bundesministerien, wenn es sich aber um ein Ersuchen gemäß Abs. (3) handelt, den ersuchenden Stellen mitzuteilen.
+(5) Unternehmungen, an denen eine der im Abs. (1) erwähnten Unternehmungen finanziell beteiligt ist oder bei denen ein gemäß § 12, Abs. (1), dieses Bundesgesetzes einer finanziellen Beteiligung gleichzuhaltender Fall vorliegt, kann der Rechnungshof unter sinngemäßer Anwendung der Bestimmungen des § 12 überprüfen. Das Ergebnis der Prüfung hat der Rechnungshof in diesen Fällen den Aufsichtsorganen der im Abs. (1) genannten Unternehmungen und den zuständigen Bundesministerien, wenn es sich aber um ein Ersuchen gemäß Abs. (3) handelt, den ersuchenden Stellen mitzuteilen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40110995","since":"2009-10-20","amended_by":"BGBl. I Nr. 105/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40123322","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
-§12. (1) Dem Rechnungshof obliegt die Überprüfung der Gebarung sonstiger Unternehmungen, an denen der Bund allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern jedenfalls mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die der Bund allein oder gemeinsam mit solchen Rechtsträgern betreibt. Dem Rechnungshof obliegt weiters die Überprüfung jener Unternehmungen, die der Bund allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen. Die Überprüfung des Rechnungshofes hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung dieser Unternehmungen zu erstrecken.
-(2) Die Bundesministerien, die die Interessen des Bundes bei diesen Unternehmungen wahrnehmen, haben von den ihnen zukommenden Bilanzen und Rechnungen dieser Unternehmungen sofort nach Einlangen dem Rechnungshof eine Gleichschrift zu übermitteln und diesem auch binnen drei Monaten das Ergebnis ihrer allfälligen Prüfung mitzuteilen. Zugleich sind dem Rechnungshof die Berichte etwaiger Vertreter des Bundes in der Verwaltung dieser Unternehmungen bekanntzugeben und ist ihm alles etwa sonst noch erforderliche Aktenmaterial zur Verfügung zu halten.
-(3) Der Rechnungshof ist zum Zwecke der Überprüfung befugt, bei den im Abs.1 genannten Unternehmungen in sämtliche Rechnungsbücher und -belege sowie sonstige Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) einschließlich jener des laufenden Geschäftsjahres Einsicht zu nehmen und alle ihm erforderlich erscheinenden Auskünfte zu verlangen.
+§ 12. (1) Dem Rechnungshof obliegt die Überprüfung der Gebarung sonstiger Unternehmungen, an denen der Bund allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern jedenfalls mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die der Bund allein oder gemeinsam mit solchen Rechtsträgern betreibt. Dem Rechnungshof obliegt weiters die Überprüfung jener Unternehmungen, die der Bund allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen. Die Überprüfung des Rechnungshofes hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung dieser Unternehmungen zu erstrecken.
+(2) Die Bundesministerien, die die Interessen des Bundes bei diesen Unternehmungen wahrnehmen, haben von den ihnen zukommenden Bilanzen und Rechnungsbelegen dieser Unternehmungen sofort nach Einlangen dem Rechnungshof eine Gleichschrift zu übermitteln und diesem auch binnen drei Monaten das Ergebnis ihrer allfälligen Prüfung mitzuteilen. Zugleich sind dem Rechnungshof die Berichte etwaiger Vertreter des Bundes in der Verwaltung dieser Unternehmungen bekanntzugeben und ist ihm alles etwa sonst noch erforderliche Aktenmaterial zur Verfügung zu halten.
+(3) Der Rechnungshof ist zum Zwecke der Überprüfung befugt, bei den im Abs. 1 genannten Unternehmungen in sämtliche Rechnungsbücher und -belege sowie sonstige Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) einschließlich jener des laufenden Geschäftsjahres Einsicht zu nehmen und alle ihm erforderlich erscheinenden Auskünfte zu verlangen.
 (4) Das Ergebnis seiner Prüfung hat der Rechnungshof den zuständigen Bundesministerien und dem Bundesministerium für Finanzen mitzuteilen.
 (5) Aus Anlaß der Überprüfung durch Organe des Rechnungshofes sowie bei Veröffentlichung der Prüfungsergebnisse darf das Geschäfts- und Betriebsgeheimnis der überprüften Unternehmung nicht verletzt werden.
 
@@ -127,7 +127,7 @@ language_status: "official"
 (2) In dem darüber dem Nationalrat zu erstattenden Bericht sind die durchschnittlichen Einkommen der genannten Personenkreise getrennt und die erbrachten zusätzlichen Leistungen für Pensionen in einer Summe für jede Unternehmung und für jede Einrichtung gesondert auszuweisen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40123323","since":"2009-10-20","amended_by":"BGBl. I Nr. 98/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40123328","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
 **II. Abschnitt.**
 **Die Aufgaben des Rechnungshofes hinsichtlich der Gebarung des selbständigen Wirkungskreises der Länder, Gemeindeverbände und Gemeinden.**
@@ -148,13 +148,13 @@ language_status: "official"
 § 16. Die Bestimmungen des § 15 gelten auch für die Überprüfung der Gebarung der Stadt Wien, wobei an die Stelle des Landtages der Gemeinderat und an Stelle der Landesregierung der Stadtsenat tritt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12003707","since":"1948-08-14"} -->
+<!-- {"label":"§ 17","id":"NOR40123324","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
 **2. Gemeindeverbände.**
-§17. Für die Überprüfung der Gebarung der Gemeindeverbände gelten die Bestimmungen des §18 sinngemäß.
+§ 17. Auf die Gemeindeverbände ist § 18 sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40123325","since":"2009-10-20","amended_by":"BGBl. I Nr. 98/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40123329","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
 **3. Gemeinden.**
 §18. (1) Der Rechnungshof überprüft die Gebarung der Gemeinden mit mindestens 20000 Einwohnern, ferner die Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen der Gemeinde bestellt sind. Ihm obliegt ferner die Überprüfung der Gebarung von Unternehmungen, an denen eine Gemeinde mit mindestens 20 000 Einwohnern allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50 v. H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die die Gemeinde allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Dem Rechnungshof obliegt weiters die Überprüfung jener Unternehmungen, die die Gemeinde allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit der Gebarung, auf ihre Übereinstimmung mit den bestehenden Vorschriften, ferner auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erstrecken.
@@ -167,10 +167,10 @@ language_status: "official"
 (8) Der Rechnungshof erstattet dem Gemeinderat über seine Tätigkeit im vorausgegangenen Jahr, soweit sie sich auf die betreffende Gemeinde bezieht, spätestens bis 31.Dezember Bericht. Er hat jeden Bericht gleichzeitig mit der Vorlage an den Gemeinderat auch der Landesregierung sowie der Bundesregierung mitzuteilen; ferner ist dieser Bericht auch in den Bericht an den Landtag (§15 Abs.9) aufzunehmen. Die Berichte des Rechnungshofes sind nach Vorlage an den Gemeinderat zu veröffentlichen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12003709","since":"1978-01-01","amended_by":"BGBl. Nr. 541/1977"} -->
+<!-- {"label":"§ 19","id":"NOR40123326","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
 
-§19. (1) Der Rechnungshof hat auf begründetes Ersuchen der zuständigen Landesregierung auch die Gebarung von Gemeinden mit weniger als 20.000 Einwohnern zu überprüfen und das Ergebnis der Landesregierung mitzuteilen.
-(2) Hiebei sind die Bestimmungen des §18 Abs.1 bis 3 und 6 sowie 7 sinngemäß anzuwenden.
+§ 19. (1) Der Rechnungshof hat auf begründetes Ersuchen der Landesregierung die Gebarung bestimmter Gemeinden mit weniger als 10 000 Einwohnern zu überprüfen. § 18 Abs. 1 bis 3 und 6 bis 8 sind sinngemäß anzuwenden.
+(2) Der Rechnungshof hat auf Beschluss des Landtages die Gebarung bestimmter Gemeinden mit weniger als 10 000 Einwohnern zu überprüfen. § 18 Abs. 1 bis 3 und 6 bis 8 sind mit der Maßgabe sinngemäß anzuwenden, dass der Bericht des Rechnungshofes auch dem Landtag mitzuteilen ist.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12012771","since":"1990-01-01","amended_by":"BGBl. Nr. 664/1989"} -->
