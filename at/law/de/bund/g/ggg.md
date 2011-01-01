@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40124856","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40124867","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Entstehung der Gebührenpflicht**
 §2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -64,19 +64,19 @@ Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der 
 (3) Die im Tarif „für jede Seite“ festgesetzte Gebühr ist im vollen Betrag zu bezahlen, auch wenn die Seite nur teilweise beschrieben ist. Unbeschriebene Seiten sind bei der Berechnung der Gebühr nicht zu berücksichtigen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40106529","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40124857","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **II. Art der Gebührenentrichtung**
-§4. (1) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe (§2 Z1 lit.a bis e sowie h und j, Z2 und 7) begründet, so können die Gebühren durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten, durch Einzahlung auf das Postscheck-(Sonder)Konto des Gerichts, bei dem die Eingabe eingebracht wird, oder durch Bareinzahlung bei diesem Gericht entrichtet werden. Wird zur Abfrage aus einer Datenbank eine Übermittlungsstelle in Anspruch genommen, so hat die Verordnung, die die Gebühren bestimmt, auch Art und Zeitpunkt der Entrichtung zu bestimmen; in diesem Fall sind die Gebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
-(2) Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, sowie öffentlich-rechtliche Körperschaften können Gebühren auch durch Überweisung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, entrichten, wenn die Gebühren im Einzelfall 70Euro übersteigen. In diesem Fall ist die Entrichtung der Gebühren durch Befestigung eines Beleges (Abs.3) auf dem Schriftsatz nachzuweisen; auf dem Beleg ist der Vermerk „Gerichtsgebühren“ anzubringen und sind die am Verfahren beteiligten Parteien genau zu bezeichnen; für jede Sache ist die Vorlage eines gesonderten Beleges erforderlich.
+§ 4. (1) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis e sowie h und j, Z 2 und 7) begründet, so können die Gebühren durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten, durch Einzahlung auf das Postscheck-(Sonder)Konto des Gerichts, bei dem die Eingabe eingebracht wird, oder durch Bareinzahlung bei diesem Gericht entrichtet werden. Wird zur Abfrage aus einer Datenbank eine Übermittlungsstelle in Anspruch genommen, so hat die Verordnung, die die Gebühren bestimmt, auch Art und Zeitpunkt der Entrichtung zu bestimmen; in diesem Fall sind die Gebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
+(2) Personen, die zur berufsmäßigen Parteienvertretung vor Gericht befugt sind und einer disziplinären Verantwortung unterliegen, sowie öffentlich-rechtliche Körperschaften können Gebühren auch durch Überweisung auf das Postscheck(Sonder)konto des Gerichtes, bei dem die Eingabe eingebracht wird, entrichten, wenn die Gebühren im Einzelfall 70 Euro übersteigen. In diesem Fall ist die Entrichtung der Gebühren durch Befestigung eines Beleges (Abs. 3) auf dem Schriftsatz nachzuweisen; auf dem Beleg ist der Vermerk „Gerichtsgebühren“ anzubringen und sind die am Verfahren beteiligten Parteien genau zu bezeichnen; für jede Sache ist die Vorlage eines gesonderten Beleges erforderlich.
 (3) Als Beleg dient
 - a) der von einem Postamt oder einem Kreditinstitut bestätigte Zahlungsbeleg in Urschrift oder Ablichtung oder
 - b) eine Gleichschrift des spätestens zugleich mit dem Schriftsatz abzusendenden Überweisungsauftrages, wenn darauf der Parteienvertreter oder die öffentlich-rechtliche Körperschaft mit Datum und Unterschrift bestätigt, daß der Überweisungsauftrag unter einem unwiderruflich erteilt wird.
-(4) Sämtliche Gebühren können auch durch Abbuchung und Einziehung entrichtet werden, wenn die kontoführende Stelle (Kreditinstitut, Postsparkasse) zur Abbuchung der Gebühren auf das dafür bestimmte Justizkonto ermächtigt ist und die Eingabe einen Hinweis auf die erteilte Abbuchungsermächtigung, die Angabe des Kontos, von dem die Gebühren einzuziehen sind, und allenfalls den höchstens abzubuchenden Betrag enthält. Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§89a bis 89d GOG) eingebracht, so sind die Gebühren durch Abbuchung und Einziehung zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden.
+(4) Sämtliche Gebühren können auch durch Abbuchung und Einziehung entrichtet werden, wenn die kontoführende Stelle (Kreditinstitut, Postsparkasse) zur Abbuchung der Gebühren auf das dafür bestimmte Justizkonto ermächtigt ist und die Eingabe einen Hinweis auf die erteilte Abbuchungsermächtigung, die Angabe des Kontos, von dem die Gebühren einzuziehen sind, und allenfalls den höchstens abzubuchenden Betrag enthält. Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§ 89a bis 89d GOG) eingebracht, so sind die Gebühren durch Abbuchung und Einziehung zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden.
 (5) Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände des Abbuchungs- und Einziehungsverfahrens zu regeln, hiefür ein Justizkonto zu bestimmen und nach Maßgabe der technischen Möglichkeiten den Zeitpunkt festzulegen, ab dem Gebühren durch Abbuchung und Einziehung entrichtet werden können.
-(5a) In den Fällen der Selbstberechnung (§11 Grunderwerbsteuergesetz1987) ist die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt zu entrichten; wurde aber die Eintragungsgebühr nicht oder in zu geringer Höhe entrichtet, so ist der Fehlbetrag und der im §31 Abs.5 angeführte Mehrbetrag abweichend von dieser Regelung nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes1962 einzubringen.
-(6) Die festen Gebühren, die in den Tarifposten 9 lit.d (Abschriftgebühr), 10 III (Firmenbuch- und Schiffsregisterauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z2 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Bareinzahlung bei Gericht oder durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten zu entrichten; bei Erteilung der Abbuchungsermächtigung können sie auch durch Abbuchung und Einziehung entrichtet werden.
-(6a) Die Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß §3a Abs.5 SDG ist nach Maßgabe dieser Gesetzesbestimmung durch Abbuchung und Einziehung zu entrichten.
+(5a) In den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987) ist die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt zu entrichten; wurde aber die Eintragungsgebühr nicht oder in zu geringer Höhe entrichtet, so ist der Fehlbetrag und der im § 31 Abs. 5 angeführte Mehrbetrag abweichend von dieser Regelung nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen.
+(6) Die festen Gebühren, die in den Tarifposten 9 lit. d (Grundbuchsauszüge), 10 III (Firmenbuch- und Schiffsregisterauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 2 (Justizverwaltungsgebühren) und 15 (Abschriften, Amtsbestätigungen, Ausdrucke und Apostillen) angeführt sind, sind durch Bareinzahlung bei Gericht oder durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten zu entrichten; bei Erteilung der Abbuchungsermächtigung können sie auch durch Abbuchung und Einziehung entrichtet werden.
+(6a) Die Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG ist nach Maßgabe dieser Gesetzesbestimmung durch Abbuchung und Einziehung zu entrichten.
 (7) Ist bereits ein Zahlungsauftrag erlassen worden, so können die Gebühren durch Einzahlung oder durch Überweisung auf das Postscheckkonto des Gerichtes oder der Einbringungsstelle entrichtet werden.
 
 ## Art. 1 § 6
@@ -97,7 +97,7 @@ Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der 
 (3) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40106530","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40124859","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **IV. Zahlungspflicht**
 §7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
@@ -107,7 +107,7 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 - 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei (Ausnahme Z2b);
 - 2a. bei Eintragungen der Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder der Befreiung einer Genossenschaft von der Verbandspflicht sowie der Durchführung der Revision, die betroffene Gesellschaft;
 - 2b. bei Eingaben und den die Eingaben vertretenden Protokollen, mit denen eine in Z2a angeführte Eintragung begehrt wird, die betroffene Genossenschaft;
-- 3. bei Abschriften (Duplikaten, Abschriften und Ausdrucken aus dem Grundbuch und dem Firmenbuch und den jeweiligen Hilfsverzeichnissen und Akten sowie aus den Schiffsregisterakten), Amtsbestätigungen (Zeugnissen) sowie bei Jahresabschlüssen und Schiffsregisterauszügen derjenige, der darum ansucht oder in dessen Interesse diese Schriftstücke ausgestellt werden;
+- 3. bei Abschriften (Kopien, Ablichtungen, Auszügen und Ausdrucken), Amtsbestätigungen (Zeugnissen), Registerauskünften sowie Jahresabschlüssen und Schiffsregisterauszügen derjenige, der diese bestellt, veranlasst beziehungsweise selbst herstellt oder in dessen Interesse die Ausstellung erfolgt;
 - 4. bei anderen Amtshandlungen derjenige, der die Amtshandlung veranlaßt hat oder in dessen Interesse sie stattfindet;
 - 5. bei Bekanntmachung der freiwilligen Feilbietung in der Ediktsdatei (TP 14 Z6) jener Notar, der die Bekanntmachung vornimmt.
 (2) Die Vertreter der Parteien sowie die sonstigen am Verfahren Beteiligten haften für die Gerichtsgebühren nicht, sofern nichts anderes gesetzlich festgelegt ist.
@@ -147,11 +147,11 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 § 11. Genießt der Privatankläger persönliche Gebührenfreiheit, so ist der Beschuldigte zahlungspflichtig, falls ihm diese Befreiung nicht zusteht und soweit er zum Ersatz der Kosten des Strafverfahrens verpflichtet ist.
 
 ## Art. 1 § 12
-<!-- {"label":"Art. 1 § 12","id":"NOR12035836","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"Art. 1 § 12","id":"NOR40124860","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Wirkung der persönlichen Gebührenfreiheit auf andere am Verfahren beteiligte Personen**
-§12. (1) Die persönliche Gebührenfreiheit (§§8 und 10) kommt nur der Partei, der sie durch Bewilligung der Verfahrenshilfe oder durch das Gesetz gewährt wird, und ihrem Bevollmächtigten sowie ihrem gesetzlichen Vertreter zu und geht auf die Rechtsnachfolger nicht über.
-(2) Wird eine gebührenpflichtige Eingabe gemeinschaftlich von einer oder mehreren gebührenpflichtigen und gebührenbefreiten Personen eingebracht, so hat die gebührenpflichtige Partei den vollen Gebührenbetrag zu entrichten. Das gleiche gilt für Abschriften (Duplikate), Amtsbestätigungen (Zeugnisse), Grundbuchs-, Firmenbuch- und Schiffsregisterauszüge und für Beglaubigungen, die auf gemeinsames Ansuchen gebührenpflichtiger und gebührenbefreiter Personen ausgefertigt werden, weiters für die Gebühren für sonstige Amtshandlungen, an denen gebührenpflichtige und gebührenbefreite Parteien teilnehmen, sofern die Amtshandlung durch gemeinschaftliches Ansuchen dieser Parteien veranlaßt wurde oder sie zur ungeteilten Hand zahlungspflichtig sind (§7 Abs.4).
+§ 12. (1) Die persönliche Gebührenfreiheit (§§ 8 und 10) kommt nur der Partei, der sie durch Bewilligung der Verfahrenshilfe oder durch das Gesetz gewährt wird, und ihrem Bevollmächtigten sowie ihrem gesetzlichen Vertreter zu und geht auf die Rechtsnachfolger nicht über.
+(2) Wird eine gebührenpflichtige Eingabe gemeinschaftlich von einer oder mehreren gebührenpflichtigen und gebührenbefreiten Personen eingebracht, so hat die gebührenpflichtige Partei den vollen Gebührenbetrag zu entrichten. Das gleiche gilt für Abschriften (Kopien, Ablichtungen, Auszüge und Ausdrucke), Amtsbestätigungen (Zeugnisse), Registerauskünfte Grundbuchs-, Firmenbuch- und Schiffsregisterauszüge und für Beglaubigungen, die auf gemeinsames Ansuchen gebührenpflichtiger und gebührenbefreiter Personen ausgefertigt werden, weiters für die Gebühren für sonstige Amtshandlungen, an denen gebührenpflichtige und gebührenbefreite Parteien teilnehmen, sofern die Amtshandlung durch gemeinschaftliches Ansuchen dieser Parteien veranlaßt wurde oder sie zur ungeteilten Hand zahlungspflichtig sind (§ 7 Abs. 4).
 
 ## Art. 1 § 13
 <!-- {"label":"Art. 1 § 13","id":"NOR40023411","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
@@ -182,37 +182,38 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 (6) Für Klagen auf Aufhebung eines Schiedsspruchs (§ 611 ZPO, Artikel XXIII und XXV EGZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend. Für eine nur teilweise Anfechtung eines Schiedsspruchs durch Aufhebungsklage und für die Erhebung von Aufhebungsklagen durch beide Seiten ist § 18 Abs. 2 Z 3 entsprechend anzuwenden. Betrifft eine Aufhebungsklage nur die Entscheidung des Schiedsgerichts über seine Zuständigkeit (§ 611 Abs. 1 zweiter Satz ZPO), so hat abweichend von der Regel des ersten Satzes der Kläger den Wert des Streitgegenstandes in der Aufhebungsklage anzugeben; unterlässt er eine Bewertung, so gilt der Betrag von 4 000 Euro als Streitwert. Für eine Klage auf Feststellung des Bestehens eines Schiedsspruchs (§ 612 ZPO) ist der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend, für eine Klage auf Feststellung des Nichtbestehens eines Schiedsspruchs (§ 612 ZPO) der Wert des Streitgegenstandes, über den nach den Klagsbehauptungen kein Schiedsspruch ergangen ist.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR40106773","since":"2009-07-01","amended_by":"BGBl. II Nr. 188/2009"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR40124861","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Bewertung einzelner Streitigkeiten**
-§16. (1) Die Bemessungsgrundlage beträgt:
-- 1. 733Euro bei
+§ 16. (1) Die Bemessungsgrundlage beträgt:
+- 1. 750 Euro bei
   - a) Streitigkeiten über die Dienstbarkeit der Wohnung und über das Ausgedinge sowie bei arbeitsrechtlichen Streitigkeiten, soweit in diesen Fällen nicht ein Geldbetrag – sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren – Gegenstand der Klage ist;
   - b) gerichtlichen Kündigungen von Bestandverträgen und Aufträgen zur Übergabe oder Übernahme von Bestandgegenständen;
-  - c) Bestandstreitigkeiten, soweit nicht ein Geldbetrag - sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren - Gegenstand der Klage ist, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
-  - d) Streitigkeiten über Oppositions- (§35 EO), Impugnations- (§36 EO) und Exszindierungsklagen (§37 EO);
-- 2. 2465Euro bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
-(2) Bei den in §49 Abs.2 Z2a und 2b JN angeführten Streitigkeiten aus dem Eheverhältnis bestimmt sich die Höhe der Pauschalgebühren
+  - c) Bestandstreitigkeiten, soweit nicht ein Geldbetrag sei es in einem Leistungs- oder in einem sonstigen Begehren, etwa einem Feststellungs- oder Unterlassungsbegehren Gegenstand der Klage ist, sowie Streitigkeiten über Räumungs- und Besitzstörungsklagen;
+  - d) Streitigkeiten über Oppositions- (§ 35 EO), Impugnations- (§ 36 EO) und Exszindierungsklagen (§ 37 EO);
+- 2. 2 500 Euro bei Streitigkeiten, die bloß die Rangordnung von Forderungen im Exekutionsverfahren und im Konkurs betreffen.
+(2) Bei den in § 49 Abs. 2 Z 2a und 2b JN angeführten Streitigkeiten aus dem Eheverhältnis bestimmt sich die Höhe der Pauschalgebühren
 - 1. bei zivilgerichtlichen Verfahren erster Instanz nach der Anmerkung 9 zu Tarifpost 1,
 - 2. bei zivilgerichtlichen Rechtsmittelverfahren zweiter Instanz nach der Anmerkung 6 zu Tarifpost 2,
 - 3. bei zivilgerichtlichen Rechtsmittelverfahren dritter Instanz nach der Anmerkung 6 zu Tarifpost 3.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR40106774","since":"2009-07-01","amended_by":"BGBl. II Nr. 188/2009"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR40124862","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Bewertung des Streitgegenstandes mangels anderer Grundlagen**
-§17. Läßt sich die Bemessungsgrundlage nicht nach den Bestimmungen der §§14 bis 16 ermitteln, so ist folgender Wert zugrunde zu legen:
-- a) bei bezirksgerichtlichen und arbeitsrechtlichen Streitigkeiten ein Betrag von 1232 Euro;
-- b) bei den zur Zuständigkeit der Gerichtshöfe gehörigen Streitigkeiten ein Betrag von 6162 Euro.
+§ 17. Läßt sich die Bemessungsgrundlage nicht nach den Bestimmungen der §§ 14 bis 16 ermitteln, so ist folgender Wert zugrunde zu legen:
+- a) bei bezirksgerichtlichen und arbeitsrechtlichen Streitigkeiten ein Betrag von 1 500 Euro;
+- b) bei den zur Zuständigkeit der Gerichtshöfe gehörigen Streitigkeiten ein Betrag von 6 500 Euro.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR12033554","since":"1985-01-01"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40124863","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Wertänderungen**
-§18. (1) Die Bemessungsgrundlage bleibt für das ganze Verfahren gleich.
+§ 18. (1) Die Bemessungsgrundlage bleibt für das ganze Verfahren gleich.
 (2) Hievon treten folgende Ausnahmen ein:
-- 1. Wird der Streitwert gemäß §7 RATG geändert, so bildet - unbeschadet des §16 - der geänderte Streitwert die Bemessungsgrundlage. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
+- 1. Wird der Streitwert gemäß § 7 RATG geändert, so bildet unbeschadet des § 16 der geänderte Streitwert die Bemessungsgrundlage. Bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 - 2. Wird der Wert des Streitgegenstandes infolge einer Erweiterung des Klagebegehrens geändert oder ist Gegenstand des Vergleiches eine Leistung, deren Wert das Klagebegehren übersteigt, so ist die Pauschalgebühr unter Zugrundelegung des höheren Streitwertes zu berechnen; die bereits entrichtete Pauschalgebühr ist einzurechnen.
+- 2a. Ist Gegenstand des Vergleichs eine Räumungsverpflichtung, die auch der Sicherung einer Forderung auf wiederkehrende Leistungen dient (etwa wenn auf die Räumung verzichtet wird oder von dieser kein Gebrauch gemacht werden soll, solange die Leistungsverpflichtung fristgerecht erfüllt wird), so ist in die Bemessungsgrundlage des Vergleiches neben dem Streitwert für die Räumung auch der Streitwert für die wiederkehrenden Leistungen einzurechnen.
 - 3. Betrifft das Rechtsmittelverfahren oder das Verfahren über eine Wiederaufnahms- oder Nichtigkeitsklage nur einen Teil des ursprünglichen Streitgegenstandes, so ist in diesem Verfahren für die Berechnung nur der Wert dieses Teiles maßgebend. Bei wechselseitig erhobenen Rechtsmitteln sind die Pauschalgebühren nach Maßgabe der Anträge eines jeden der beiden Streitteile gesondert zu berechnen und vom jeweiligen Rechtsmittelwerber zu entrichten. Ist der von der Anfechtung betroffene Teil nicht nur ein Geldanspruch, so hat ihn der Rechtsmittelwerber in der Rechtsmittelschrift zu bewerten; unterläßt er dies, ist der Bemessung der Pauschalgebühr für das Rechtsmittelverfahren der ganze Wert des ursprünglichen Streitgegenstandes zugrunde zu legen.
 - 4. Wenn ausschließlich der Ausspruch über die Zinsen angefochten wird, ist als Endzeitpunkt für die Zinsenberechnung der Zeitpunkt maßgebend, zu dem dem Rechtsmittelwerber die angefochtene Entscheidung zugestellt worden ist.
 (3) Eine Änderung des Streitwertes für die Pauschalgebühren tritt nicht ein, wenn das Klagebegehren zurückgezogen oder eingeschränkt wird oder wenn ein Teil- oder Zwischenurteil gefällt wird.
@@ -363,14 +364,14 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 (5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 400 Euro nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 bzw. § 23a Abs. 1 des Erbschafts- und Schenkungssteuergesetzes 1955 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
 
 ## Art. 1 § 31a
-<!-- {"label":"Art. 1 § 31a","id":"NOR40106533","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"Art. 1 § 31a","id":"NOR40124864","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Neufestsetzung von Gebühren und Bemessungsgrundlagen**
-§31a. (1) Der Bundesminister für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in §§16 und 17 angeführten Bemessungsgrundlagen neu festzusetzen, sobald und soweit sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index gegenüber der für März 2001 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für März 2001 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen. Die so berechneten Beträge sind auf volle Eurobeträge auf- oder abzurunden, wobei Beträge bis einschließlich 50 Cent abgerundet und Beträge über 50 Cent aufgerundet werden. Die neuen Beträge gelten ab dem der Verlautbarung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten.
-(2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs.1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
+§ 31a. (1) Der Bundesminister für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in der Anmerkung 8 zur Tarifpost 7 angeführten Beträge neu festzusetzen, sobald und soweit sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index gegenüber der für März 2001 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für März 2001 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen. Die so berechneten Beträge sind auf volle Eurobeträge auf- oder abzurunden, wobei Beträge bis einschließlich 50 Cent abgerundet und Beträge über 50 Cent aufgerundet werden. Die neuen Beträge gelten ab dem der Verlautbarung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten.
+(2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40124865","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40124871","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
