@@ -13,10 +13,10 @@ language_status: "official"
 # Rechtspraktikantengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40012272","since":"2000-08-01","amended_by":"BGBl. I Nr. 109/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40124623","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gerichtspraxis**
-§1. (1) Die Gerichtspraxis soll Personen, die die wissenschaftliche Berufsvorbildung abgeschlossen haben und zur Führung des akademischen Grades eines Magisters der Rechtswissenschaften berechtigt sind, die Möglichkeit geben, ihre Berufsvorbildung durch eine Tätigkeit bei Gericht fortzusetzen und dabei ihre Rechtskenntnisse zu erproben und zu vertiefen.
+§ 1. (1) Die Gerichtspraxis soll Personen, die die vorgesehene wissenschaftliche Berufsvorbereitung für einen Beruf abgeschlossenen haben, für den die Gerichtspraxis gesetzlich als Berufs-, Ernennungs- oder Eintragungserfordernis vorgesehen ist, die Möglichkeit geben, ihre Berufsvorbildung durch eine Tätigkeit in der Gerichtsbarkeit fortzusetzen und dabei ihre Rechtskenntnisse zu erproben und zu vertiefen.
 (2) Rechtspraktikanten sind Personen, die in Gerichtspraxis stehen.
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
 
@@ -48,27 +48,27 @@ language_status: "official"
 (2) Die Angelobung ersetzt den Schriftführereid nach § 15 der Jurisdiktionsnorm, RGBl. Nr. 111/1895.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40095559","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40124624","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ablauf der Ausbildung**
-§ 5. (1) Der Präsident des Oberlandesgerichtes führt die Oberaufsicht über die Gerichtspraxis. Er hat zu bestimmen, bei welchen Gerichten, in welcher Dauer und in welchen Geschäftssparten ein Rechtspraktikant auszubilden ist (Ausbildungsplan).
+§ 5. (1) Der Präsident des Oberlandesgerichtes führt die Oberaufsicht über die Gerichtspraxis. Er hat zu bestimmen, wo, in welcher Dauer und in welchen Geschäftssparten ein Rechtspraktikant auszubilden ist (Ausbildungsplan).
 (2) Die Ausbildung beim Bezirksgericht und beim Landesgericht hat zumindest je drei Monate zu umfassen, wovon der Ausbildung in Zivilprozesssachen zumindest drei Monate und der Ausbildung in Strafsachen zumindest zwei Monate vorzubehalten sind. Einer Ausbildung in Strafsachen bei Gericht steht jene bei einer Staatsanwaltschaft unter sinngemäßer Anwendung dieses Bundesgesetzes gleich. Die Ausbildung in Strafsachen darf in den ersten neun Ausbildungsmonaten nur mit Zustimmung des Rechtspraktikanten mehr als drei Monate umfassen. Bei der Auswahl der Bezirksgerichte ist tunlichst den Bezirksgerichten der Vorzug zu geben, bei denen nicht mehr als zwölf Richterplanstellen systemisiert sind.
 (3) Der Vorsteher des Gerichtes führt die Aufsicht über die Gerichtspraxis. Er hat den Rechtspraktikanten gegebenenfalls einzelnen Gerichtsabteilungen zuzuweisen. Der Vorsteher des Gerichtes und der Leiter der Gerichtsabteilung haben für eine dem Zweck der Gerichtspraxis entsprechende Ausbildung des Rechtspraktikanten Sorge zu tragen.
 (4) Wünschen des Rechtspraktikanten zu der vom Präsidenten des Oberlandesgerichtes und vom Vorsteher des Gerichtes zu treffenden Auswahl soll nach Maßgabe der Erfordernisse der Ausbildung und der dienstlichen Interessen tunlichst entsprochen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40095560","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40124625","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gestaltung der Ausbildung**
 § 6. (1) Die Ausbildung ist so zu gestalten, daß der Rechtspraktikant durch Mithilfe an der Bearbeitung der bei Gericht vorkommenden Angelegenheiten der Rechtspflege einen möglichst umfassenden Einblick in die richterliche Tätigkeit sowie in die Aufgaben der Geschäftsstelle erhält und die sonstigen gerichtlichen Einrichtungen kennenlernt. Er ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit heranzuziehen. Er ist - soweit dies mit dem Zweck der Ausbildung vereinbar ist - auch als Schriftführer einzusetzen. Die Verwendung als Schriftführer hat grundsätzlich nicht im bloßen Schreiben nach Ansage zu bestehen.
-(2) Bei fortgeschrittener Ausbildung ist der Rechtspraktikant unter Anleitung des Richters auch zur Entgegennahme mündlichen Anbringens und zu Vernehmungen außerhalb von Streit- und Hauptverhandlungen heranzuziehen.
-(3) Rechtspraktikanten können nach einer neunmonatigen Ausbildung bei Gericht unter sinngemäßer Anwendung dieses Bundesgesetzes auch bei einer Justizanstalt ausgebildet werden.
+(2) Nach Absolvierung der Gerichtspraxis in jenem Ausmaß, in dem die Gerichtspraxis als Berufs-, Ernennungs- oder Eintragungserfordernis vorgesehen ist (§ 2 Abs. 1), gilt § 10 Abs. 1 RStDG sinngemäß.
+(3) Rechtspraktikanten können nach einer fünfmonatigen Ausbildung bei Gericht oder einer Staatsanwaltschaft unter sinngemäßer Anwendung dieses Bundesgesetzes auch beim Oberlandesgericht, bei einer Justizanstalt oder beim Bundesministerium für Justiz ausgebildet werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40106148","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40124626","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Übungskurse**
-§7. (1) Rechtspraktikanten, die die Aufnahme in den richterlichen Vorbereitungsdienst anstreben (Aufnahmewerber), haben an den für Richteramtsanwärter eingerichteten Übungskursen (§14 des Richter- und Staatsanwaltschaftsdienstgesetzes (RStDG), BGBl. Nr.305/1961) teilzunehmen. Nach Maßgabe der personellen und räumlichen Voraussetzungen können für Aufnahmewerber auch eigene Übungskurse eingerichtet werden.
+§ 7. (1) Rechtspraktikanten, die die Aufnahme in den richterlichen Vorbereitungsdienst anstreben (Aufnahmewerber), haben an den für Richteramtsanwärter eingerichteten Übungskursen (§ 14 RStDG) teilzunehmen. Nach Maßgabe der personellen und räumlichen Voraussetzungen können für Aufnahmewerber auch eigene Übungskurse eingerichtet werden.
 (2) Den Rechtspraktikanten, die die Aufnahme in den richterlichen Vorbereitungsdienst nicht anstreben, steht es frei, an den für Aufnahmewerber eingerichteten Übungskursen teilzunehmen.
 
 ## § 8
@@ -79,14 +79,14 @@ language_status: "official"
 (2) Bei Aufnahmewerbern ist § 12 Abs. 1 und 2 RStDG sinngemäß anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12034234","since":"1988-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40124627","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Allgemeine Pflichten**
-§9. (1) Der Rechtspraktikant hat sich mit Fleiß und Eifer der Ausbildung zu widmen und die ihm im Rahmen der Ausbildung übertragenen Aufgaben gewissenhaft und zielstrebig zu erfüllen. Er hat die Anordnungen der mit seiner Ausbildung betrauten Organe zu befolgen.
+§ 9. (1) Der Rechtspraktikant hat sich mit Fleiß und Eifer der Ausbildung zu widmen und die ihm im Rahmen der Ausbildung übertragenen Aufgaben gewissenhaft und zielstrebig zu erfüllen. Er hat die Anordnungen der mit seiner Ausbildung betrauten Organe zu befolgen.
 (2) Der Rechtspraktikant hat die Befolgung einer Anordnung abzulehnen, wenn sie entweder von einem unzuständigen Organ erteilt wurde oder die Befolgung gegen strafgesetzliche Vorschriften verstoßen würde.
-(3) Die Pflicht zur Verschwiegenheit bestimmt sich sinngemäß nach §58 Abs.1 bis 3 des Richterdienstgesetzes; sie besteht auch nach Beendigung der Gerichtspraxis fort.
+(3) Die Pflicht zur Verschwiegenheit bestimmt sich sinngemäß nach § 58 Abs. 1 bis 3 RStDG; sie besteht auch nach Beendigung der Gerichtspraxis fort.
 (4) Der Rechtspraktikant hat die gerichtlichen Dienststunden einzuhalten. Soweit es der Dienst- und Verhandlungsablauf ausnahmsweise erfordern, hat er auf Anordnung auch außerhalb der gerichtlichen Dienststunden zur Verfügung zu stehen. Eine Heranziehung außerhalb der gerichtlichen Dienststunden ist durch Freizeit auszugleichen.
-(5) Während der Ausbildung in Strafsachen muß der Rechtspraktikant - sofern er nicht durch eine körperliche Behinderung beeinträchtigt ist - in der Lage sein, Verhandlungsprotokolle mit durchschnittlichem Schwierigkeitsgrad ohne Beeinträchtigung des Verhandlungsverlaufes aufzunehmen und wiederzugeben.
+(5) Während der Ausbildung in Strafsachen muß der Rechtspraktikant sofern er nicht durch eine körperliche Behinderung beeinträchtigt ist in der Lage sein, Verhandlungsprotokolle mit durchschnittlichem Schwierigkeitsgrad ohne Beeinträchtigung des Verhandlungsverlaufes aufzunehmen und wiederzugeben.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12034235","since":"1988-01-01"} -->
@@ -95,21 +95,21 @@ language_status: "official"
 § 10. Ist ein Rechtspraktikant durch Krankheit oder aus anderen wichtigen Gründen verhindert, die gerichtlichen Dienststunden einzuhalten, so hat er dies ohne Verzug dem Vorsteher des Gerichtes, dem er zur Ausbildung zugewiesen ist, anzuzeigen und auf dessen Verlangen den Grund der Verhinderung zu bescheinigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12034236","since":"1988-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40124628","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Meldepflichten**
-§11. (1) Der Rechtspraktikant hat Änderungen seines Namens, seines Familienstandes oder seines Wohnsitzes, den Bestand, die Aufnahme, Änderung oder Beendigung eines Dienstverhältnisses, die Einleitung eines gerichtlichen Strafverfahrens sowie eine strafgerichtliche Verurteilung dem Präsidenten des Oberlandesgerichtes im Wege des Vorstehers des Gerichtes, dem er zur Ausbildung zugewiesen ist, zu melden. Allfällige weitere Meldepflichten bleiben unberührt.
+§ 11. (1) Der Rechtspraktikant hat Änderungen seines Namens, seines Familienstandes oder seines Wohnsitzes, den Bestand, die Aufnahme, Änderung oder Beendigung eines Dienstverhältnisses, die Einleitung eines Strafverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, eine strafgerichtliche Verurteilung sowie den Verlust der vollen Handlungsfähigkeit dem Präsidenten des Oberlandesgerichtes im Wege des Vorstehers des Gerichtes, dem er zur Ausbildung zugewiesen ist, zu melden. Allfällige weitere Meldepflichten bleiben unberührt.
 (2) Der Meldung über den Bestand, die Aufnahme oder die Änderung eines Dienstverhältnisses ist eine Bestätigung des Dienstgebers anzuschließen, daß der Rechtspraktikant (weiterhin) die gerichtlichen Dienststunden einhalten kann.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12034237","since":"1988-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40124629","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Pflichtenverletzung**
-§12. (1) Ein Rechtspraktikant, der schuldhaft seine Pflichten verletzt, ist durch den Vorsteher des Gerichtes, dem er zur Ausbildung zugewiesen ist, nachweislich zu ermahnen.
+§ 12. (1) Ein Rechtspraktikant, der schuldhaft seine Pflichten verletzt, ist durch den Vorsteher des Gerichtes, dem er zur Ausbildung zugewiesen ist, nachweislich zu ermahnen.
 (2) Einem Rechtspraktikanten, der trotz Ermahnung weiterhin seine Pflichten verletzt, ist der Ausbildungsbeitrag je nach dem Grad der Pflichtverletzung zu kürzen.
-(3) Bei einer nach Art und Schwere besonders ins Gewicht fallenden Pflichtverletzung ist der Rechtspraktikant - ohne daß es einer Ermahnung nach Abs.1 bedarf - von der Gerichtspraxis auszuschließen. Je nach den Umständen des Einzelfalles ist eine Frist von mindestens drei Monaten und höchstens zwei Jahren zu setzen, bis zu deren Ablauf der Rechtspraktikant von einer neuerlichen Zulassung zur Gerichtspraxis ausgeschlossen bleibt.
+(3) Bei einer nach Art und Schwere besonders ins Gewicht fallenden Pflichtverletzung ist der Rechtspraktikant ohne daß es einer Ermahnung nach Abs. 1 bedarf von der Gerichtspraxis auszuschließen. Je nach den Umständen des Einzelfalles ist eine Frist von mindestens drei Monaten und höchstens zwei Jahren zu setzen, bis zu deren Ablauf der Rechtspraktikant von einer neuerlichen Zulassung zur Gerichtspraxis ausgeschlossen bleibt.
 (4) In dringenden Fällen können sowohl der Vorsteher des Bezirksgerichtes als auch der Präsident des Gerichtshofes erster Instanz die einstweilige Ausschließung des Rechtspraktikanten von der Gerichtspraxis verfügen; sie sind jedoch verpflichtet, hievon gleichzeitig und unmittelbar dem Präsidenten des Oberlandesgerichtes Mitteilung zu machen, der ohne Verzug über die Aufrechterhaltung der getroffenen Maßnahme zu entscheiden hat.
-(5) Tritt nachträglich ein Umstand ein, auf Grund dessen der Rechtspraktikant nicht zur Gerichtspraxis zugelassen worden wäre, ist mit einer Ausschließung vorzugehen; Abs.4 ist sinngemäß anzuwenden.
+(5) Tritt nachträglich ein Umstand ein oder kommt hervor, auf Grund dessen der Rechtspraktikant nicht zur Gerichtspraxis zugelassen worden wäre, ist mit einer Ausschließung vorzugehen; Abs. 4 ist sinngemäß anzuwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12034238","since":"1988-01-01"} -->
