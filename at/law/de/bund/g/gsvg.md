@@ -67,9 +67,9 @@ aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsvers
 (2) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 bzw. um einen Pflichtversicherten gemäß § 8 Abs. 1 Z. 1 lit. d und Z. 4 lit. a bis c des Allgemeinen Sozialversicherungsgesetzes handelt, stehen den Pflichtversicherten in der Krankenversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 (3) Pflichtversichert in der Pensionsversicherung sind:
 - 1. Personen, die nach dem Wehrgesetz 2001
-  - a) Präsenz- oder Ausbildungsdienst leisten,
-  - b) Präsenzdienst als Zeitsoldat mit einem Verpflichtungszeitraum von mindestens einem Jahr leisten,
-wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren und nicht unter § 8 Abs. 1 Z 5 ASVG fallen;
+  - a) Präsenz- oder Ausbildungsdienst leisten, ausgenommen die in lit. b genannten Personen,
+  - b) Ausbildungsdienst leisten, ab dem 13. Monat des Ausbildungsdienstes,
+wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG pensionsversichert waren;
 - 2. Personen, die auf Grund des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst oder einen Auslandsdienst nach § 12b des Zivildienstgesetzes leisten, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren;
 - 3. Personen, die Übergangsgeld aus der Pensionsversicherung nach diesem Bundesgesetz beziehen, wenn sie nicht nach § 3 Abs. 5 pflichtversichert sind;
 - 4. Personen, die ihr Kind (§ 116a Abs. 2) in den ersten 48 Kalendermonaten nach der Geburt oder im Fall einer Mehrlingsgeburt ihre Kinder in den ersten 60 Kalendermonaten nach der Geburt tatsächlich und überwiegend im Sinne des § 116a Abs. 4 bis 7 im Inland erziehen, wenn sie zuletzt nach dem GSVG oder FSVG, nicht jedoch nach dem ASVG, pensionsversichert waren.
@@ -550,29 +550,21 @@ nicht den Betrag nach § 25 Abs. 4 oder nach § 236 lit. b, so ist Beitragsgrund
 der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem Versicherungsträger oder aus Mitteln des Künstler-Sozialversicherungsfonds geleistet werden, sind auf den Beitrag anzurechnen.
 (2) Der Beitrag zur Pensionsversicherung nach Abs. 1 Z 2 wird aufgebracht
 - 1. durch Leistungen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-– ab 1. Jänner 2005 15%,
-– ab 1. Jänner 2006 15,25%,
-– ab 1. Jänner 2007 15,5%,
-– ab 1. Jänner 2008 15,75%,
-– ab 1. Jänner 2009 16%,
-– ab 1. Jänner 2010 16,25%,
-– ab 1. Jänner 2011 16,5%,
-– ab 1. Jänner 2012 16,75%,
-– ab 1. Jänner 2013 17%,
-– ab 1. Jänner 2014 17,25%,
-– ab 1. Jänner 2015 17,5%;
+– ab 1. Jänner 2005 15 %,
+– ab 1. Jänner 2006 15,25 %,
+– ab 1. Jänner 2007 15,5 %,
+– ab 1. Jänner 2008 15,75 %,
+– ab 1. Jänner 2009 16 %,
+– ab 1. Jänner 2010 16,25 %,
+– ab 1. Jänner 2011 17,5 %;
 - 2. durch eine Leistung aus dem Steueraufkommen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-– ab 1. Jänner 2005 7,80%,
-– ab 1. Jänner 2006 7,55%,
-– ab 1. Jänner 2007 7,30%,
-– ab 1. Jänner 2008 7,05%,
-– ab 1. Jänner 2009 6,80%,
-– ab 1. Jänner 2010 6,55%,
-– ab 1. Jänner 2011 6,30%,
-– ab 1. Jänner 2012 6,05%,
-– ab 1. Jänner 2013 5,80%,
-– ab 1. Jänner 2014 5,55%,
-– ab 1. Jänner 2015 5,30%.
+– ab 1. Jänner 2005 7,80 %,
+– ab 1. Jänner 2006 7,55 %,
+– ab 1. Jänner 2007 7,30 %,
+– ab 1. Jänner 2008 7,05 %,
+– ab 1. Jänner 2009 6,80 %,
+– ab 1. Jänner 2010 6,55 %,
+– ab 1. Jänner 2011 5,30 %.
 Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 (3) Für den Kalendermonat, in dem die Pflichtversicherung beginnt, ist der volle Beitrag zu leisten. Ist jedoch in einem Kalendermonat auf Grund einer vorangegangenen Beitragspflicht bereits ein Beitrag in der Kranken- oder Pensionsversicherung nach diesem Bundesgesetz zu entrichten, so beginnt die Beitragspflicht in der Kranken- oder Pensionsversicherung erst mit dem nächsten Monatsersten.
 (4) Beginnt in den Fällen der Fortführung des Betriebes durch die Witwe (den Witwer) die Berechtigung zur Fortführung der Erwerbstätigkeit des verstorbenen Ehegatten (der verstorbenen Ehegattin) oder das Gesellschaftsverhältnis der Witwe (des Witwers) bereits im Monat des Ablebens des Ehegatten (der Ehegattin), so beginnt die Beitragspflicht in der Pensionsversicherung mit dem auf das Ableben des versicherten Ehegatten (der versicherten Ehegattin) folgenden Monatsersten, sofern für den verstorbenen Ehegatten (die verstorbene Ehegattin) im Monat des Ablebens Beitragspflicht bestanden hat. Dies gilt entsprechend für die Fälle des § 115 Abs. 4. Die Beitragspflicht in der Kranken- und Pensionsversicherung endet mit dem Ende der Pflichtversicherung gemäß § 7.
@@ -621,6 +613,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 **Beiträge zur Krankenversicherung während der Leistung des Präsenz- oder Ausbildungsdienstes**
 § 28. (1) Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht die Beitragspflicht des Versicherten. Das gleiche gilt hinsichtlich der Beitragspflicht für den familienversicherten Angehörigen (§ 10).
 (2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß § 83 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe sowie für jeden Familienangehörigen des im Präsenz- oder Ausbildungsdienst stehenden Versicherten, für den eine Familienversicherung abgeschlossen wurde (§ 10), den Familienbeitrag in der bisherigen Höhe zu leisten.
+(3) Die Abs. 1 und 2 sind auf nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte nicht anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40094877","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
@@ -680,13 +673,10 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR40125174","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-**Beiträge für Selbstversicherte nach §13a**
-§32a. (1) Die monatliche Beitragsgrundlage für Selbstversicherte nach §13a beläuft sich
-- 1. für die in §116 Abs.7 genannten Zeiten des Besuches einer Hochschule, einer Kunstakademie oder Kunsthochschule und der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf auf das Zwanzigfache,
-- 2. für die sonstigen in §116 Abs.7 genannten Zeiten auf das Zehnfache
-der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG des Kalenderjahres, für das die Beiträge entrichtet werden. Werden die Beiträge erst nach Ablauf jenes Kalenderjahres entrichtet, für das sie gelten sollen, so sind sie mit dem Produkt der Aufwertungszahlen nach dem APG bis zum Kalenderjahr der Beitragsentrichtung zu vervielfachen.
+**Beiträge für Selbstversicherte nach § 13a**
+§ 32a. (1) Die monatliche Beitragsgrundlage für Selbstversicherte nach § 13a beläuft sich auf das Dreißigfache der Höchstbeitragsgrundlage in der Pensionsversicherung nach § 45 Abs. 1 ASVG des Kalenderjahres, für das die Beiträge entrichtet werden. Werden die Beiträge erst nach Ablauf jenes Kalenderjahres entrichtet, für das sie gelten sollen, so sind sie mit dem Produkt der Aufwertungszahlen nach dem APG bis zum Kalenderjahr der Beitragsentrichtung zu vervielfachen.
 (2) Die Selbstversicherten haben für die Dauer der Versicherung einen Beitrag zu entrichten, der sich auf 22,8% der Beitragsgrundlage beläuft.
-(3) Überschneiden sich Zeiten des Besuches einer Bildungseinrichtung, für die eine Selbstversicherung nach §13a besteht, mit anderen Beitragszeiten nach diesem oder einem anderen Bundesgesetz, so ist die Beitragsgrundlage für die Selbstversicherung nach §13a abweichend von Abs.1 so festzusetzen, dass sie zusammen mit den übrigen Beitragsgrundlagen im jeweiligen Kalendermonat die nach der zeitlichen Lagerung geltende monatliche Höchstbeitragsgrundlage (§48) nicht übersteigt.
+(3) Überschneiden sich Zeiten des Besuches einer Bildungseinrichtung, für die eine Selbstversicherung nach § 13a besteht, mit anderen Beitragszeiten nach diesem oder einem anderen Bundesgesetz, so ist die Beitragsgrundlage für die Selbstversicherung nach § 13a abweichend von Abs. 1 so festzusetzen, dass sie zusammen mit den übrigen Beitragsgrundlagen im jeweiligen Kalendermonat die nach der zeitlichen Lagerung geltende monatliche Höchstbeitragsgrundlage (§ 48) nicht übersteigt.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40110405","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
@@ -732,7 +722,7 @@ der Höchstbeitragsgrundlage in der Pensionsversicherung nach §45 Abs.1 ASVG de
 (2) Werden die Beiträge durch den Versicherungsträger für die Beitragsmonate eines Kalendervierteljahres gemeinsam vorgeschrieben, so sind diese Beiträge mit dem Ablauf des zweiten Monates des betreffenden Kalendervierteljahres fällig. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden vorgeschrieben, so sind sie mit dem Letzten des zweiten Monates des Kalendervierteljahres fällig, in dem die Vorschreibung erfolgt.
 (3) Ergibt die Feststellung der endgültigen Beitragsgrundlage nach § 25 Abs. 6 eine Beitragsschuld des/der Versicherten, so ist diese in dem Kalenderjahr, das der Feststellung der endgültigen Beitragsgrundlage folgt, in vier gleichen Teilbeträgen jeweils am Letzten des zweiten Monates der Kalendervierteljahre abzustatten. Solche Beiträge sind jedenfalls mit Ablauf jenes Kalendermonates fällig, der dem Ende der Pflichtversicherung folgt oder in dem der Stichtag einer Pension aus eigener Pensionsversicherung liegt. Auf Antrag des Versicherten kann, soweit dies nach seinen wirtschaftlichen Verhältnissen gerechtfertigt erscheint, die Beitragsschuld gestundet bzw. deren Abstattung in Raten bewilligt werden. Eine Stundung der Beitragsschuld ist bis zum Ablauf von einem Jahr nach Fälligkeit zulässig. Die Abstattung in Raten hat innerhalb von einem Jahr zu erfolgen.
 (4) Ist im Zeitpunkt der Feststellung der endgültigen Beitragsgrundlage gemäß § 25 Abs. 6 die Pflichtversicherung bereits beendet und ergibt sich aus dieser Feststellung eine Beitragsschuld, so sind diese Beiträge mit dem Ablauf des zweiten Kalendermonates fällig, der dieser Beitragsfeststellung folgt. Abs. 3 vierter Satz gilt entsprechend.
-(5) Werden die Beiträge nicht innerhalb von 15 Tagen nach der Fälligkeit eingezahlt, so sind von diesen rückständigen Beiträgen Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Erfolgt die Einzahlung zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der 15-Tage-Frist, so bleibt diese Verspätung ohne Rechtsfolgen. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus der jeweiligen von der Oesterreichischen Nationalbank verlautbarten Sekundärmarktrendite für Bundesanleihen im Oktober des dem Kalenderjahr vorangegangenen Jahres zuzüglich drei Prozentpunkten. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf den vollen Eurobetrag abgerundet werden. Der Versicherungsträger kann die Verzugszinsen herabsetzen oder nachsehen, wenn durch die Einhebung in voller Höhe die wirtschaftlichen Verhältnisse des Beitragsschuldners gefährdet wären. Die Verzugszinsen können überdies nachgesehen werden, wenn es sich um einen kurzfristigen Zahlungsverzug handelt und der Beitragsschuldner ansonsten regelmäßig seine Beitragspflicht erfüllt hat.
+(5) Werden die Beiträge nicht innerhalb von 15 Tagen nach der Fälligkeit eingezahlt, so sind von diesen rückständigen Beiträgen Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Erfolgt die Einzahlung zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der 15-Tage-Frist, so bleibt diese Verspätung ohne Rechtsfolgen. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus dem Basiszinssatz (Art. I § 1 Abs. 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) zuzüglich acht Prozentpunkten; dabei ist der Basiszinssatz, der am 31. Oktober eines Kalenderjahres gilt, für das nächste Kalenderjahr maßgebend. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf den vollen Eurobetrag abgerundet werden. Der Versicherungsträger kann die Verzugszinsen herabsetzen oder nachsehen, wenn durch die Einhebung in voller Höhe die wirtschaftlichen Verhältnisse des Beitragsschuldners gefährdet wären. Die Verzugszinsen können überdies nachgesehen werden, wenn es sich um einen kurzfristigen Zahlungsverzug handelt und der Beitragsschuldner ansonsten regelmäßig seine Beitragspflicht erfüllt hat.
 (5a) Der im Abs. 5 vorgesehene Zeitraum von 15 Tagen beginnt in Fällen, in denen die Beiträge vom Versicherungsträger nach § 40a Abs. 1 vorgeschrieben werden, erst mit Ablauf des zweiten Werktages nach Aufgabe der Beitragsvorschreibung zur Post; die Beitragsvorschreibung gilt als Zahlungsaufforderung.
 (6) Versicherte, deren Pflichtversicherung nach Vorliegen des rechtskräftigen Einkommensteuerbescheides oder eines sonstigen maßgeblichen Einkommensnachweises für das maßgebliche Beitragsjahr rückwirkend festgestellt wird, haben zu den Beiträgen auf Grund der Beitragsgrundlage gemäß § 25 einen Zuschlag in der Höhe von 9,3% der Beiträge zu leisten. Dies gilt nicht für Personen, die einen Antrag nach § 3 Abs. 1 Z 2 gestellt haben. Auf diesen Zuschlag sind alle für die Beiträge zur Pflichtversicherung geltenden Rechtsvorschriften anzuwenden.
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 147/2009)
@@ -923,14 +913,14 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 8 085,00 €)
 <!-- {"label":"§ 50","id":"NOR40125177","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
-§50. (1) Mit Wirksamkeit ab 1.Jänner eines jeden Jahres sind
-- a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§113 Abs.2) vor dem 1.Jänner dieses Jahres liegt,
-- b) alle Hinterbliebenenpensionen, für die der Stichtag (§113 Abs.2) am 1.Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
-mit dem Anpassungsfaktor (§47) zu vervielfachen. Lit.b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1.Jänner dieses Jahres liegt.
-(2) Der Anpassung nach Abs.1 ist die Pension zugrunde zu legen, auf die nach den am 31.Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
-(3) Zu der nach Abs.1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
+§ 50. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
+- a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 113 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
+- b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 113 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
+mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt. Handelt es sich um eine erstmalige Anpassung, so ist diese erst mit Wirksamkeit ab 1. Jänner des dem Stichtag (§ 113 Abs. 2) zweitfolgenden Kalenderjahres vorzunehmen; abweichend davon ist für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
+(2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
+(3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
 (4) An die Stelle des Betrages der Bemessungsgrundlage aus einem früheren Versicherungsfall tritt der Betrag, der sich aus der Vervielfachung dieser Bemessungsgrundlage mit dem Anpassungsfaktor ergibt, der auf die entzogene (erloschene) Pension im Falle ihrer Weitergewährung anzuwenden gewesen wäre. Sind in zeitlicher Folge mehrere Anpassungsfaktoren anzuwenden, ist die Vervielfachung in der Weise vorzunehmen, daß ihr jeweils der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist. Als Anpassungsfaktor für das Jahr 1990 ist das Produkt der Faktoren 1,030 und 1,010 heranzuziehen.
-(5) Abs.4 gilt entsprechend bei der Anwendung des §148.
+(5) Abs. 4 gilt entsprechend bei der Anwendung des § 148.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40021915","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -1021,7 +1011,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 <!-- {"label":"§ 59","id":"NOR40125178","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ruhen der Leistungsansprüche bei Leistung des Präsenz- oder Ausbildungsdienstes**
-§ 59. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
+§ 59. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person. Dies gilt nicht für nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40120888","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
@@ -1153,10 +1143,11 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 <!-- {"label":"§ 73","id":"NOR40125179","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Pensionssonderzahlungen**
-§ 73. (1) Zu den in den Monaten April bzw. September bezogenen Pensionen gebührt je eine Sonderzahlung.
+§ 73. (1) Zu den in den Monaten April bzw. Oktober bezogenen Pensionen gebührt je eine Sonderzahlung.
 (2) Wird die Pension einer anderen Person oder Stelle als dem ehemals versicherten Berechtigten (den berechtigten Hinterbliebenen) auf Grund eines Anspruchsüberganges überwiesen, so werden die Sonderzahlungen nur geleistet, wenn sie dem Berechtigten ungeschmälert zukommen.
-(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. September ausgezahlten Pension einschließlich der Zuschüsse und der Ausgleichszulage. Ruht der Pensionsanspruch für den Monat April bzw. September ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 61a zu berechnen.
-(4) Die Sonderzahlungen sind zu im Monat April bzw. September laufenden Pensionen in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Pensionszahlung flüssigzumachen.
+(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. Oktober ausgezahlten Pension einschließlich der Zuschüsse und der Ausgleichszulage. Ruht der Pensionsanspruch für den Monat April bzw. Oktober ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 61a zu berechnen.
+(3a) Abweichend von Abs. 3 gebührt die erstmalige Sonderzahlung nur anteilsmäßig, wenn die Pension (mit Ausnahme eines Kinderzuschusses und eines besonderen Steigerungsbetrages nach § 141) im jeweiligen Sonderzahlungsmonat und den letzten fünf Kalendermonaten davor nicht durchgehend bezogen wurde; dabei verringert sich die Höhe der Sonderzahlung je Kalendermonat ohne Pensionsbezug um ein Sechstel. Bei Hinterbliebenenpensionen, die aus einer Pensionsleistung abgeleitet sind, gelten auch Kalendermonate des Bezuges dieser Pensionsleistung als Kalendermonate mit Pensionsbezug.
+(4) Die Sonderzahlungen sind zu im Monat April bzw. Oktober laufenden Pensionen in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Pensionszahlung flüssigzumachen.
 (5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensionsberechtigten zu erteilen.
 
 ## § 75
@@ -1553,17 +1544,24 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (4) Der Versicherungsträger als Krankenversicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation dem Versicherungsträger als Pensionsversicherungsträger oder einem anderen Pensionsversicherungsträger mit dessen Zustimmung übertragen. Er hat dem Pensionsversicherungsträger in einem solchen Fall die Kosten zu ersetzen. Die beteiligten Versicherungsträger können jedoch zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Anzahl der in Betracht kommenden Fälle und die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
 (5) Der Versicherungsträger als Krankenversicherungsträger hat die von ihm jeweils zu treffenden medizinischen Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen im Sinne des § 169 zu koordinieren und aufeinander abzustimmen.
 (6) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 100 und 169) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
-(7) Werden Versicherte (Pensionisten, Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 5,81 € (Anm. 1) pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
-___________________________
-(Anm. 1: gemäß BGBl. II Nr. 475/2001 für 2002: 5,91 €
-gemäß BGBl. II Nr. 479/2002 für 2003: 6,06 €
-gemäß BGBl. II Nr. 611/2003 für 2004: 6,19 €
-gemäß BGBl. II Nr. 531/2004 für 2005: 6,33 €
-gemäß BGBl. II Nr. 446/2005 für 2006: 6,52 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 6,68 €
-gemäß BGBl. II Nr. 359/2007 für 2008: 6,83 €
-gemäß BGBl. II Nr. 346/2008 für 2009: 7,00 €
-gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
+(7) Werden Versicherte (PensionsbezieherInnen, Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung zu leisten. Die Zuzahlung beträgt pro Verpflegstag
+- 1. 7,00 € (Anm. 1), wenn das Erwerbseinkommen oder die Pension monatlich den Betrag nach § 150 Abs. 1 lit. a sublit. bb zuzüglich 581,38 € nicht übersteigt;
+- 2. 12,00 € (Anm. 2), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 1, nicht aber den Betrag nach § 150 Abs. 1 lit. a sublit. bb zuzüglich 1 162,77 € übersteigt;
+- 3. 17,00 € (Anm. 3), wenn das Erwerbseinkommen oder die Pension monatlich den Gesamtbetrag nach Z 2 übersteigt.
+An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2012, die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit der versicherten (pensionsbeziehenden) Person von der Einhebung der Zuzahlung abzusehen oder diese herabzusetzen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 ASVG). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Krankenversicherungsträger zu leisten und darf für jede versicherte (pensionsbeziehende, angehörige) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
+_________________
+(Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 7,04 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 7,24 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 7,40 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 7,60 €
+Anm. 2: gemäß BGBl. II Nr. 398/2011 für 2012: 12,07 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 12,41 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 12,68 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 13,02 €
+Anm. 3: gemäß BGBl. II Nr. 398/2011 für 2012: 17,10 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 17,58 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 17,97 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 18,46 €)
 
 ## § 99b
 <!-- {"label":"§ 99b","id":"NOR12098581","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
@@ -1586,7 +1584,7 @@ gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
   - b) der Verschlimmerung einer bestehenden Krankheit;
 - 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen;
 - 5. Übernahme von Kosten für Betriebshelfer bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten; durch die Satzung kann überdies bestimmt werden, daß die Leistung der Betriebshilfe durch eine Beteiligung des Versicherungsträgers an Einrichtungen, die Betriebshilfe durch Bereitstellung hiefür geeigneter Personen betreiben, erfolgt.
-(3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 7,17 € und höchstens 18,24 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten.
+(3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 99a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Krankenversicherungsträger zu leisten.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
 
 ## § 101
@@ -1718,13 +1716,15 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 <!-- {"label":"§ 112","id":"NOR40125182","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Leistungen**
-§112. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
+§ 112. (1) In der Pensionsversicherung nach diesem Bundesgesetz sind zu gewähren:
 - 1. aus dem Versicherungsfall des Alters die Alterspension;
-- 2. aus dem Versicherungsfall der Erwerbsunfähigkeit die Erwerbsunfähigkeitspension (§132);
+- 2. aus dem Versicherungsfall der Erwerbsunfähigkeit
+  - a) Maßnahmen der beruflichen Rehabilitation (§ 131),
+  - b) die Erwerbsunfähigkeitspension (§ 123);
 - 3. aus dem Versicherungsfall des Todes
-  - a) die Hinterbliebenenpensionen (§§135, 137),
-  - b) die Abfindung (§148a).
-(2) Der Versicherungsträger trifft überdies Maßnahmen der Rehabilitation (§158); er kann Maßnahmen der Gesundheitsvorsorge (§169) treffen.
+  - a) die Hinterbliebenenpensionen (§§ 135, 137),
+  - b) die Abfindung (§ 148a).
+(2) Der Versicherungsträger trifft überdies – unbeschadet der Leistung nach Abs. 1 Z 2 lit. a aus dem Versicherungsfall der Erwerbsunfähigkeit – Maßnahmen der Rehabilitation (§ 158) sowie Maßnahmen der Gesundheitsvorsorge (§ 169).
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12116037","since":"1996-09-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -1767,12 +1767,12 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 bei Versicherten der Geburtsjahrgänge bis 1905 8 Monate,
 bei Versicherten der Geburtsjahrgänge 1906 bis 1916 7 Monate,
 bei Versicherten der Geburtsjahrgänge 1917 und später 6 Monate,
-an Ersatzzeit als erworben; ein Rest von weniger als 12 Kalendermonaten der Ausübung einer derartigen Erwerbstätigkeit wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel der für ein volles Kalenderjahr anzurechnenden Monate an Ersatzzeit als erworben gilt; unter denselben Voraussetzungen gelten bei Personen, die erst nach dem Wirksamkeitsbeginn der Bestimmungen dieses Bundesgesetzes über die Versicherungspflicht auf Grund von Änderungen der Bestimmungen über die Kammermitgliedschaft in die Pflichtversicherung einbezogen werden, die vor dieser Einbeziehung zurückgelegten Zeiten der selbständigen Erwerbstätigkeit als Ersatzzeiten. Diese Zeiten sind, wenn in einem Kalenderjahr auch Versicherungsmonate für die Zeiten der Kindererziehung (§§ 116a und 116b) vorliegen, so zu lagern, dass sie sich mit diesen überdecken;
+an Ersatzzeit als erworben; ein Rest von weniger als 12 Kalendermonaten der Ausübung einer derartigen Erwerbstätigkeit wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel der für ein volles Kalenderjahr anzurechnenden Monate an Ersatzzeit als erworben gilt; unter denselben Voraussetzungen gelten bei Personen, die erst nach dem Wirksamkeitsbeginn der Bestimmungen dieses Bundesgesetzes über die Versicherungspflicht auf Grund von Änderungen der Bestimmungen über die Kammermitgliedschaft in die Pflichtversicherung einbezogen werden, die vor dieser Einbeziehung zurückgelegten Zeiten der selbständigen Erwerbstätigkeit als Ersatzzeiten. Diese Zeiten sind, wenn in einem Kalenderjahr auch Versicherungsmonate für die Zeiten der Kindererziehung (§§ 116a und 116b) vorliegen, so zu lagern, daß sie sich mit diesen überdecken;
 - 2. Zeiten, in denen ein Versicherter, der am Stichtag (§ 113 Abs. 2) die österreichische Staatsbürgerschaft besitzt,
   - a) während des ersten oder zweiten Weltkrieges Kriegsdienst oder einen nach den jeweils in Geltung gestandenen Vorschriften dem Kriegsdienst für die Berücksichtigung in der Rentenversicherung gleichgehaltenen Not- oder Luftschutzdienst geleistet oder sich in Kriegsgefangenschaft befunden hat;
   - b) sich in Anstaltspflege befunden hat, die unmittelbar an eine Zeit im Sinne der lit. a anschließt und die im ursächlichen Zusammenhang mit dem Kriegsdienst oder der Kriegsgefangenschaft steht, wenn der Versicherte einen bescheidmäßig zuerkannten Anspruch auf eine Beschädigtenrente nach dem Kriegsopferversorgungsgesetz 1957 aufgrund einer Minderung der Erwerbsfähigkeit von mindestens 70 vH hat;
   - c) sonst eine Wehr- oder Arbeitsdienstpflicht nach den jeweils in Geltung gestandenen Vorschriften erfüllt hat;
-- 3. Zeiten, in denen der Versicherte auf Grund des Wehrgesetzes 2001 Präsenz- oder Ausbildungsdienst – ausgenommen Zeiten der Pflichtversicherung gemäß § 8 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes – oder auf Grund der Bestimmungen des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst geleistet hat;
+- 3. Zeiten, in denen der Versicherte auf Grund des Wehrgesetzes 2001 Präsenz- oder Ausbildungsdienst oder auf Grund der Bestimmungen des Zivildienstgesetzes ordentlichen oder außerordentlichen Zivildienst geleistet hat;
 - 4. Zeiten, in denen der Versicherte aus politischen oder religiösen Gründen oder aus Gründen der Abstammung, auch wegen Auswanderung aus den angeführten Gründen, daran gehindert war, seine selbständige Erwerbstätigkeit im Sinne der Z. 1 fortzusetzen;
 - 5. Zeiten, in denen der Versicherte im Zeitraum vom 1. Jänner 1939 bis 9. Mai 1945 durch verwaltungsbehördliche Maßnahmen auf Grund der Anordnung über besondere Maßnahmen auf dem Gebiete des Gewerberechtes in Österreich, GBl. für das Land Österreich Nr. 387/1939, oder auf Grund des Gesetzes über besondere Maßnahmen auf dem Gebiete des Gewerberechtes, GBl. für das Land Österreich Nr. 774/1939, oder durch kriegswirtschaftliche verwaltungsbehördliche Einzelmaßnahmen daran gehindert war, seine selbständige Erwerbstätigkeit im Sinne der Z. 1 fortzusetzen;
 - 6. Zeiten, während derer der Versicherte Übergangsgeld aus der gesetzlichen Unfall- oder Pensionsversicherung bezog;
@@ -1792,10 +1792,7 @@ an Ersatzzeit als erworben; ein Rest von weniger als 12 Kalendermonaten der Aus�
 - 1. für die Anspruchsvoraussetzungen und für die Bemessung der Leistungen aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit;
 - 2. für die Bemessung der Leistungen aus dem Versicherungsfall des Todes.
 Sie können jedoch nach Maßgabe der folgenden Bestimmungen durch Beitragsentrichtung ganz oder teilweise anspruchs- bzw. leistungswirksam werden.
-(9) Für jeden Ersatzmonat nach Abs. 7, der anspruchs- bzw. leistungswirksam werden soll, ist ein Beitrag in der Höhe von 22,8 vH zu entrichten. Als Beitragsgrundlage gilt
-- 1. für die im Abs. 7 genannten Zeiten, ausgenommen die Zeiten des Besuches einer Hochschule, einer Kunstakademie oder Kunsthochschule und der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf, das 10fache,
-- 2. für die im Abs. 7 genannten Zeiten des Besuches einer Hochschule, einer Kunstakademie oder Kunsthochschule und der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf, das 20fache
-der im Zeitpunkt der Feststellung der Berechtigung zur Beitragsentrichtung geltenden Höchstbeitragsgrundlage in der Pensionsversicherung gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes. Die Beitragsgrundlage ist im Falle der Entrichtung des Beitrages nach Vollendung des 40. Lebensjahres des (der) Versicherten mit einem Faktor zu vervielfachen, der durch Verordnung des Bundesministers für Arbeit und Soziales nach versicherungsmathematischen Grundsätzen festzusetzen ist.
+(9) Für jeden Ersatzmonat nach Abs. 7, der anspruchs- bzw. leistungswirksam werden soll, ist ein Beitrag in der Höhe von 22,8 vH zu entrichten. Als Beitragsgrundlage gilt das Dreißigfache der im Zeitpunkt der Feststellung der Berechtigung zur Beitragsentrichtung geltenden Höchstbeitragsgrundlage in der Pensionsversicherung nach § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes. Die Beitragsgrundlage ist im Falle der Entrichtung des Beitrages nach Vollendung des 40. Lebensjahres des (der) Versicherten mit einem Faktor zu vervielfachen, der durch Verordnung des Bundesministers für Arbeit und Soziales nach versicherungsmathematischen Grundsätzen festzusetzen ist.
 (10) Die Beitragsentrichtung nach Abs. 9 kann bei jedem Versicherungsträger, bei dem mindestens ein Versicherungsmonat erworben wurde, für alle oder einzelne dieser Ersatzmonate jederzeit bis zum Stichtag beantragt werden. Wenn die Berechtigung zur Beitragsentrichtung erst nach dem Stichtag in einem vor dem Stichtag eingeleiteten Verfahren festgestellt wird, können die Beiträge auch nach dem Stichtag entrichtet werden. Die Entrichtung der Beiträge in Teilbeträgen ist zulässig; hiebei darf die Gesamtzahl der Teilbeträge – unter Berücksichtigung der Einkommens- und Familienverhältnisse des (der) Versicherten – das Dreifache der Anzahl der Ersatzmonate, deren Erwerb beantragt wurde, nicht überschreiten. Die Beitragshöhe ist neu festzusetzen, wenn
 - 1. die Zahlung der Teilbeträge ohne triftigen Grund unterbrochen wird oder
 - 2. der Gesamtbetrag – soweit keine Teilbeträge vereinbart wurden – nicht innerhalb von drei Monaten ab der schriftlichen Verständigung durch den Versicherungsträger über die Berechtigung zur Beitragsentrichtung entrichtet wird.
@@ -2107,14 +2104,29 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 101/2000)
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
 
+## § 131
+<!-- {"label":"§ 131","id":"NOR40125187","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Berufliche Rehabilitation, Anspruch**
+§ 131. (1) Anspruch auf Maßnahmen der beruflichen Rehabilitation (§ 161) haben versicherte Personen, wenn sie infolge ihres Gesundheitszustandes die Voraussetzungen für Erwerbsunfähigkeitspension (§ 132 Abs. 1) erfüllen, wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden. Der Anspruch besteht auch dann, wenn zwar die erforderlichen Pflichtversicherungsmonate nach § 133 Abs. 2 nicht vorliegen, jedoch
+- 1. innerhalb der letzten 36 Kalendermonate vor dem Stichtag (§ 113 Abs. 2) in zumindest zwölf Pflichtversicherungsmonaten eine Erwerbstätigkeit nach § 133 Abs. 2 Z 3 oder nach § 255 Abs. 1 ASVG oder als Angestellte/r ausgeübt wurde oder
+- 2. mindestens 36 Pflichtversicherungsmonate auf Grund einer Erwerbstätigkeit nach § 133 Abs. 2 Z 3 oder nach § 255 Abs. 1 ASVG oder als Angestellte/r vorliegen.
+Dabei sind Versicherungsmonate nach § 3 Abs. 3 Z 1 und 2 als Pflichtversicherungsmonate nach Z 1 und höchstens zwölf Versicherungsmonate nach § 3 Abs. 3 Z 4 als Pflichtversicherungsmonate nach Z 2 zu berücksichtigen. Liegen zwischen dem Ende der Ausbildung (§ 255 Abs. 2a ASVG) und der Antragstellung mehr als 15 Kalenderjahre, so erhöht sich ab dem 16. Kalenderjahr das erforderliche Ausmaß von 36 Pflichtversicherungsmonaten nach Z 2 pro Kalenderjahr um jeweils drei derartige Pflichtversicherungsmonate bis zum Höchstausmaß von 60 Pflichtversicherungsmonaten.
+(2) Maßnahmen nach Abs. 1 sind nur solche, durch die mit hoher Wahrscheinlichkeit auf Dauer Erwerbsunfähigkeit im Sinne des § 133 beseitigt oder vermieden werden kann und die geeignet sind, mit hoher Wahrscheinlichkeit eine Wiedereingliederung in das Erwerbsleben auf Dauer sicherzustellen.
+(3) Die Maßnahmen nach Abs. 1 müssen ausreichend und zweckmäßig sein, sie dürfen jedoch das Maß des Notwendigen nicht überschreiten. Sie sind vom Versicherungsträger unter Berücksichtigung des Arbeitsmarktes und ihrer Zumutbarkeit für die versicherte Person zu erbringen.
+(4) Die Maßnahmen nach Abs. 1 sind der versicherten Person nur dann zumutbar, wenn sie unter Berücksichtigung ihrer Neigung, ihrer physischen und psychischen Eignung, ihrer bisherigen Tätigkeit sowie der Dauer und des Umfanges ihrer bisherigen Ausbildung (Qualifikationsniveau) sowie ihres Alters, ihres Gesundheitszustandes und der Dauer eines Pensionsbezuges festgesetzt und durchgeführt werden. Maßnahmen der Rehabilitation, die eine Ausbildung zu einer Berufstätigkeit umfassen, durch deren Ausübung das bisherige Qualifikationsniveau wesentlich unterschritten wird, dürfen nur mit Zustimmung der versicherten Person durchgeführt werden. Hat die versicherte Person eine Tätigkeit ausgeübt, die einen Lehrabschluss oder einen mittleren Schulabschluss erfordert, oder hat sie durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten erworben, die einem Lehrabschluss oder mittleren Schulabschluss gleichzuhalten sind, so ist eine Rehabilitation auf Tätigkeiten, die keine gleichwertige Ausbildung vorsehen, jedenfalls unzulässig.
+(5) Das Qualifikationsniveau im Sinne des Abs. 4 erster Satz bestimmt sich nach der für die Tätigkeit notwendigen beruflichen Ausbildung sowie nach den für die Ausübung der Tätigkeit erforderlichen Kenntnissen und Fähigkeiten (Fachkompetenz).
+(6) Die §§ 163 bis 168 sind anzuwenden.
+
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40125185","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Erwerbsunfähigkeitspension**
 § 132. (1) Anspruch auf Erwerbsunfähigkeitspension hat der (die) Versicherte, wenn
-- 1. die Erwerbsunfähigkeit (§ 133) voraussichtlich sechs Monate andauert oder andauern würde,
-- 2. die Wartezeit erfüllt ist (§ 120) und
-- 3. er (sie) am Stichtag (§ 113 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem oder einem anderen Bundesgesetz, mit Ausnahme der Alterspension nach § 4 Abs. 2 APG, erfüllt hat.
+- 1. kein Anspruch auf berufliche Rehabilitation nach § 131 Abs. 1 und 2 besteht oder die Maßnahmen der beruflichen Rehabilitation nach § 131 Abs. 3 nicht zweckmäßig oder nach § 131 Abs. 4 nicht zumutbar sind,
+- 2. die Erwerbsunfähigkeit (§ 133) voraussichtlich sechs Monate andauert oder andauern würde,
+- 3. die Wartezeit erfüllt ist (§ 120) und
+- 4. er (sie) am Stichtag (§ 113 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension nach diesem oder einem anderen Bundesgesetz, mit Ausnahme der Alterspension nach § 4 Abs. 2 APG, erfüllt hat.
 (2) Nach Anfall einer Pension aus einem Versicherungsfall des Alters nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz mit Ausnahme des Knappschaftssoldes oder nach dem Bauern-Sozialversicherungsgesetz sowie nach dem Anfall einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem Allgemeinen Sozialversicherungsgesetz oder aus dem Versicherungsfall der Erwerbsunfähigkeit nach dem Bauern-Sozialversicherungsgesetz kann ein Anspruch auf Erwerbsunfähigkeitspension nicht mehr entstehen.
 (3) Ein Pensionsbezieher, dem Maßnahmen der Rehabilitation gewährt worden sind (§ 157 Abs. 1), hat Anspruch auf Erwerbsunfähigkeitspension, wenn
 - 1. durch diese Maßnahmen das im § 157 Abs. 3 angestrebte Ziel erreicht wurde;
@@ -2139,32 +2151,42 @@ An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter 
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
 - 3. auf besonderen Antrag des Pensionisten.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 446/2005 für 2006: 958,30 €
-gemäß BGBl. II Nr. 532/2006 für 2007: 973,63 €
-gemäß BGBl. II Nr. 359/2007 für 2008: 990,18 €
-gemäß BGBl. II Nr. 7/2009 für 2009: 1 021,87 €
-gemäß BGBl. II Nr. 450/2009 für 2010: 1 037,20 €
-Anm. 2: für 2006: 1 437,50 €
-für 2007: 1 460,50 €
-für 2008: 1 485,33 €
-für 2009: 1 532,86 €
-für 2010: 1 555,85 €
-Anm. 3: für 2006: 1 916,60 €
-für 2007: 1 947,27 €
-für 2008: 1 980,37 €
-für 2009: 2 043,74 €
-für 2010: 2 074,40 €)
+Anm. 1: gemäß BGBl. II Nr. 446/2010 für 2011: 1 049,65 €
+gemäß BGBl. II Nr. 532/2011 für 2012: 1 077,99 €
+gemäß BGBl. II Nr. 359/2012 für 2013: 1 108,17 €
+gemäß BGBl. II Nr. 7/2013 für 2014: 1 134,777 €
+gemäß BGBl. II Nr. 450/2014 für 2015: 1 154,06 €
+gemäß BGBl. II Nr. 450/2015 für 2016: 1 167,91 €
+Anm. 2: für 2011: 1 574,52 €
+für 2012: 1 617,03 €
+für 2013: 1 662,31 €
+für 2014: 1 702,21 €
+für 2015: 1 731,15 €
+für 2016: 1 751,92 €
+Anm. 3: für 2011: 2 099,29 €
+für 2012: 2 155,97 €
+für 2013: 2 216,34 €
+für 2014: 2 269,53 €
+für 2015: 2 308,11 €)
+für 2016: 2 335,81 €
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40125188","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Begriff der Erwerbsunfähigkeit**
 § 133. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
-(2) Als erwerbsunfähig gilt auch der (die) Versicherte,
-- a) der (die) das 50. Lebensjahr vollendet hat, und
-- b) dessen (deren) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war,
-wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einer selbständigen Erwerbstätigkeit nachzugehen, die eine ähnliche Ausbildung sowie gleichwertige Kenntnisse und Fähigkeiten wie die Erwerbstätigkeit erfordert, die der (die) Versicherte zuletzt durch mindestens 60 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
-(3) Als erwerbsunfähig gilt auch der (die) Versicherte, der (die) das 57. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer selbständigen Erwerbstätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei ist die Möglichkeit einer zumutbaren Änderung der sachlichen und personellen Ausstattung seines (ihres) Betriebes zu berücksichtigen.
+(2) Als erwerbsunfähig gilt auch die versicherte Person,
+- 1. die das 50. Lebensjahr vollendet hat,
+- 2. deren persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und
+- 3. die infolge von Krankheit oder anderen Gebrechen oder Schwäche ihrer körperlichen oder geistigen Kräfte außerstande ist, einer selbständigen Erwerbstätigkeit nachzugehen, die eine ähnliche Ausbildung sowie gleichwertige Kenntnisse und Fähigkeiten wie die Erwerbstätigkeit erfordert, die die versicherte Person zuletzt durch mindestens 60 Kalendermonate ausgeübt hat,
+wenn innerhalb der letzten 15 Jahre vor dem Stichtag (§ 113 Abs. 2) in zumindest 90 Pflichtversicherungsmonaten eine selbständige Erwerbstätigkeit nach Z 3 oder eine Erwerbstätigkeit als Angestellte/r oder nach § 255 Abs. 1 ASVG ausgeübt wurde. § 255 Abs. 2 dritter und vierter Satz sowie Abs. 2a ASVG sind anzuwenden. Soweit nicht ganze Kalendermonate einer Erwerbstätigkeit nach der Z 3 vorliegen, sind jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
+(2a) Die versicherte Person gilt auch dann als erwerbsunfähig, wenn sie
+- 1. das 50. Lebensjahr vollendet hat,
+- 2. mindestens zwölf Monate unmittelbar vor dem Stichtag (§ 113 Abs. 2) als arbeitslos im Sinne des § 12 AlVG gemeldet war,
+- 3. mindestens 360 Versicherungsmonate, davon mindestens 240 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, erworben hat und
+- 4. nur mehr Tätigkeiten mit geringstem Anforderungsprofil, die auf dem Arbeitsmarkt noch bewertet sind, ausüben kann und zu erwarten ist, dass ein Arbeitsplatz in einer der physischen und psychischen Beeinträchtigung entsprechenden Entfernung von ihrem Wohnort innerhalb eines Jahres nicht erlangt werden kann.
+(2b) Tätigkeiten nach Abs. 2a Z 4 sind leichte körperliche Tätigkeiten, die bei durchschnittlichem Zeitdruck und vorwiegend in sitzender Haltung ausgeübt werden und/oder mehrmals täglich einen Haltungswechsel ermöglichen.
+(3) Als erwerbsunfähig gilt auch der (die) Versicherte, der (die) das 57. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer selbständigen Erwerbstätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei ist die Möglichkeit einer zumutbaren Änderung der sachlichen und personellen Ausstattung seines (ihres) Betriebes zu berücksichtigen. Fallen in den Zeitraum der letzten 180 Kalendermonate vor dem Stichtag neutrale Monate nach § 121 Z 6 lit. a oder Monate des Bezuges von Übergangsgeld nach § 164, so verlängert sich der genannte Zeitraum um diese Monate.
 (3a) Auf das Erfordernis der Ausübung einer selbständigen Erwerbstätigkeit nach Abs. 3 erster Satz ist eine gleichartige unselbständige Erwerbstätigkeit in den letzten 180 Kalendermonaten vor dem Stichtag im Ausmaß von höchstens 60 Kalendermonaten anzurechnen.
 (4) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 157 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig im Sinne des Abs. 2, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Abs. 2 letzter Satz gilt entsprechend.
 (5) Abweichend von Abs. 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
@@ -2380,7 +2402,7 @@ gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
 **3. Unterabschnitt**
 **Ausgleichszulage**
 **Voraussetzungen für den Anspruch auf Ausgleichszulage**
-§ 149. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 151 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 150), so hat der Pensionsberechtigte, solange er seinen gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Unterabschnittes Anspruch auf eine Ausgleichszulage zur Pension.
+§ 149. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 151 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 150), so hat der Pensionsberechtigte, solange er seinen rechtmäßigen, gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Unterabschnittes Anspruch auf eine Ausgleichszulage zur Pension.
 (2) Bei Feststellung des Anspruches gemäß Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) oder eingetragenen Partners (eingetragenen Partnerin) unter Bedachtnahme auf § 151 Abs. 4 zu berücksichtigen.
 (3) Nettoeinkommen im Sinne der Abs. 1 und 2 ist, soweit im folgenden nichts anderes bestimmt wird, die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Für die Bewertung der Sachbezüge gilt, soweit nicht Abs. 7 anzuwenden ist, die Bewertung für Zwecke der Lohnsteuer mit der Maßgabe, daß als Wert der vollen freien Station der Betrag von 216,78 € (Anm. 1) heranzuziehen ist; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachte Betrag. Im Falle des Bezuges einer Hinterbliebenenpension (§ 135) vermindert sich dieser Betrag, wenn für die Ermittlung der Ausgleichszulage zur Pension des verstorbenen Ehegatten/der verstorbenen Ehegattin oder des verstorbenen eingetragenen Partners/der verstorbenen eingetragenen Partnerin (Elternteiles) Abs. 7 anzuwenden war oder anzuwenden gewesen wäre und der (die) Hinterbliebene nicht Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes war, für Einheitswerte unter 4 400 € im Verhältnis des maßgeblichen Einheitswertes zu dem genannten Einheitswert, gerundet auf Cent; entsprechendes gilt auch bei der Bewertung von sonstigen Sachbezügen.
 (4) Bei Anwendung der Abs. 1 bis 3 haben außer Betracht zu bleiben:
@@ -2401,7 +2423,7 @@ gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
 - p) Zins- und Kapitalerträge nach Abzug der Kapitalertragsteuer (§ 95 EStG 1988), wenn diese den Betrag von 50 € (Anm. 3) jährlich nicht übersteigen; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag, gerundet auf volle Euro.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (6) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen, sofern bei dessen Ermittlung die Bewirtschaftung durch mehrere Personen nicht bereits berücksichtigt wurde, nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
-(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 20% des jeweiligen Richtsatzes, und zwar
+(7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 15 % des jeweiligen Richtsatzes, und zwar
 - 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 150 Abs. 1 lit. a bb,
 - 2. für alle übrigen Personen des Richtsatzes nach § 150 Abs. 1 lit. a aa, gerundet auf Cent.
 Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf Cent. Abs. 6 ist entsprechend anzuwenden.
@@ -2411,10 +2433,13 @@ Diese Beträge vermindern sich für Einheitswerte unter 5 600 € und 3 900 € 
 (11) Als Einheitswert im Sinne der Abs. 7, 9 und 10 gilt der für Zwecke der Sozialversicherung maßgebliche Einheitswert. Einheitswerte aus der Zeit vor dem 1. Jänner 1983 sind mit dem Faktor 1,1575 zu vervielfachen.
 (12) In den Fällen des § 68 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (13) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
-(_______________
-Anm. 1: gemäß BGBl. II Nr. 450/2009 für 2010: 250,50 €
-Anm. 2: für 2010: 184,88 €
-Anm. 3: für 2010: 51,00 €)
+(________________
+Anm. 1: gemäß BGBl. II Nr. 403/2010 für 2011: 253,51 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 260,35 €
+Anm. 2: für 2011: 188,76 €
+für 2012: 189,89 €
+Anm. 3: für 2011: 52,00 €
+für 2012: 52,00 €)
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40120898","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
@@ -2542,16 +2567,16 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 **ABSCHNITT IV**
 **Rehabilitation und Maßnahmen der Gesundheitsvorsorge**
 **Aufgaben der Rehabilitation**
-§ 157. (1) Der Versicherungsträger trifft Vorsorge für die Rehabilitation von Versicherten und Beziehern einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, die an einer körperlichen, geistigen oder psychischen Behinderung leiden.
-(2) Versicherte gelten als behindert im Sinne des Abs. 1, wenn sie infolge eines Leidens oder Gebrechens ohne Gewährung von Maßnahmen der Rehabilitation die besonderen Voraussetzungen für eine Pension aus dem Versicherungsfall der Erwerbsunfähigkeit wahrscheinlich erfüllen oder in absehbarer Zeit erfüllen werden; vorwiegend altersbedingte Leiden und Gebrechen gelten nicht als Leiden und Gebrechen im Sinne dieses Absatzes.
-(3) Die Rehabilitation umfaßt medizinische und berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, Behinderte bis zu einem solchen Grad ihrer Leistungsfähigkeit herzustellen oder wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
+§ 157. (1) Der Versicherungsträger trifft Vorsorge für die Rehabilitation von Versicherten und Beziehern einer Pension aus dem Versicherungsfall der Erwerbsunfähigkeit, deren Arbeitskraft infolge einer körperlichen, geistigen oder psychischen Beeinträchtigung herabgesunken ist.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
+(3) Die Rehabilitation umfaßt medizinische und berufliche Maßnahmen und, soweit dies zu ihrer Ergänzung erforderlich ist, soziale Maßnahmen mit dem Ziel, die zu rehabilitierenden Personen bis zu einem solchen Grad ihrer Leistungsfähigkeit herzustellen oder wiederherzustellen, der sie in die Lage versetzt, im beruflichen und wirtschaftlichen Leben und in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd einnehmen zu können.
 (4) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 100 und 169) zählt nicht zu den Aufgaben der Rehabilitation.
 
 ## § 158
 <!-- {"label":"§ 158","id":"NOR40125220","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Maßnahmen der Rehabilitation**
-§ 158. (1) Zur Erreichung des im § 157 Abs. 3 angestrebten Zieles dienen die Maßnahmen gemäß den §§ 160 bis 162. Der Versicherungsträger gewährt diese Maßnahmen nach pflichtgemäßem Ermessen unter Berücksichtigung der Neigung, Eignung und der bisherigen Tätigkeit des Behinderten, bei den im § 157 Abs. 1 bezeichneten Pensionsbeziehern auch unter Berücksichtigung des Alters, des Zustandes des Leidens oder Gebrechens sowie der Dauer des Pensionsbezuges, sofern und solange die Erreichung dieses Zieles zu erwarten ist.
+§ 158. (1) Zur Erreichung des im § 157 Abs. 3 angestrebten Zieles dienen die Maßnahmen nach den §§ 160 bis 162. Der Versicherungsträger gewährt diese Maßnahmen – unbeschadet des § 131 – nach pflichtgemäßem Ermessen.
 (2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen kann der Versicherungsträger auch Angehörigen (§ 159) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 138), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 160 Abs. 1 Z. 1 und § 162 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
 
 ## § 159
@@ -2567,13 +2592,14 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 **Medizinische Maßnahmen**
 § 160. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
 - 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 1a. Maßnahmen der ambulanten Rehabilitation;
 - 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel in sinngemäßer Anwendung des § 202 des Allgemeinen Sozialversicherungsgesetzes;
 - 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z. 1 und 2 genannten Maßnahmen erforderlich sind.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 412/1996)
 In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
 (2) Die Maßnahmen nach Abs. 1 werden vom Versicherungsträger als Pensionsversicherungsträger gewährt, wenn und soweit sie nicht aus einer gesetzlichen Krankenversicherung gewährt werden. Der Versicherungsträger als Pensionsversicherungsträger kann die Gewährung der vom Versicherungsträger als Krankenversicherungsträger oder von einem anderen Krankenversicherungsträger nach Maßgabe des § 99a zu erbringenden medizinischen Maßnahmen der Rehabilitation jederzeit an sich ziehen. Er tritt hinsichtlich dieser Maßnahmen dem Versicherten gegenüber in alle Pflichten und Rechte des anderen Krankenversicherungsträgers ein, soweit die zu gewährenden Leistungen mit den medizinischen Maßnahmen der Rehabilitation in Zusammenhang stehen. Der Versicherungsträger hat in diesen Fällen dem anderen Krankenversicherungsträger anzuzeigen, daß er von einem bestimmten Tag an die Gewährung übernimmt; von diesem Zeitpunkt an hat der Versicherte gegen den anderen Krankenversicherungsträger keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
 (3) (Grundsatzbestimmung) Nach Art. 12 Abs. 1 Z 1 B-VG gilt als Grundsatz, dass der Versicherungsträger im Rahmen der im § 148 ASVG geregelten Beziehungen zu den landesgesundheitsfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern nach dem ASVG gleichgestellt ist.
-(4) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 7,17 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(4) Werden Versicherte (PensionsbezieherInnen) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 99a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Pensionsversicherungsträger zu leisten und darf für jede versicherte (pensionsbeziehende) Person für höchstens 28 Tage pro Kalenderjahr eingehoben werden.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12098658","since":"1979-01-01"} -->
@@ -2603,7 +2629,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 <!-- {"label":"§ 163","id":"NOR40125222","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Einleitung von Maßnahmen der Rehabilitation des Versicherungsträgers**
-§ 163. Der Behinderte ist vom Versicherungsträger über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Der Behinderte hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
+§ 163. Die zu rehabilitierende Person ist vom Versicherungsträger unter Berücksichtigung der Ergebnisse eines Berufsfindungsverfahrens über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Sie hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 164
 <!-- {"label":"§ 164","id":"NOR40134326","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
@@ -2626,7 +2652,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 <!-- {"label":"§ 166","id":"NOR40125224","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Übertragung der Durchführung von Maßnahmen der Rehabilitation**
-§ 166. (1) Der Versicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation bei einem Versicherten, der nicht bei ihm in der Krankenversicherung versichert ist, dem Träger der Krankenversicherung übertragen, bei dem der Versicherte in der Krankenversicherung versichert ist. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
+§ 166. (1) Der Versicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation – mit Ausnahme der beruflichen Rehabilitation nach § 131 – bei einem Versicherten, der nicht bei ihm in der Krankenversicherung versichert ist, dem Träger der Krankenversicherung übertragen, bei dem der Versicherte in der Krankenversicherung versichert ist. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
 (2) Der Versicherungsträger kann die Durchführung von beruflichen Maßnahmen der Rehabilitation einer geeigneten Einrichtung der gesetzlichen beruflichen Vertretung der nach diesem Bundesgesetz Versicherten bzw. dem Arbeitsmarktservice übertragen. Er hat diesen die ausgewiesenen tatsächlichen Kosten zu ersetzen. Er kann mit ihnen zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
 (3) Die beteiligten Versicherungsträger bzw. die Sozialversicherungsanstalt der gewerblichen Wirtschaft und die im Abs. 2 genannten Einrichtungen können zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen bzw. beruflichen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschbeträge vereinbaren.
 
@@ -2656,7 +2682,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 100 Abs. 3 gilt entsprechend.
 (3) Der Versicherungsträger kann Krankenanstalten, die vorwiegend der Rehabilitation dienen, für diagnostische Zwecke zugänglich machen.
 (4) Der Versicherungsträger kann Maßnahmen der Gesundheitsvorsorge auch Angehörigen (§ 159) eines Versicherten gewähren, sofern die Gefahr einer tuberkulösen Erkrankung besteht.
-(5) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 7,17 € und höchstens 18,24 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten.
+(5) Werden Versicherte (PensionsbezieherInnen) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschussgewährung durch den Versicherungsträger als Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung zu leisten, deren Höhe sich nach § 99a Abs. 7 zweiter bis vierter Satz richtet. Sie ist sogleich bei Antritt des Aufenthaltes im Voraus an den Versicherungsträger als Pensionsversicherungsträger zu leisten.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR40022030","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
@@ -4692,17 +4718,29 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (7) Abweichend von § 116 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 sind nach dem 31. Dezember 2004 gelegene Monate des Besuches einer Bildungseinrichtung nach dieser Bestimmung weiterhin als Versicherungsmonate für die Erfüllung der Wartezeit für Leistungen aus dem Versicherungsfall des Todes zu berücksichtigen.
 (8) § 127b Abs. 1 und 2 in der am 31. Dezember 2004 geltenden Fassung ist weiterhin auf Beiträge anzuwenden, die für Beitragszeiträume vor dem 1. Jänner 2005 entrichtet wurden.
 (9) Abweichend von § 130 Abs. 1 in der am 31. Dezember 2004 geltenden Fassung bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
-(10) § 298 Abs. 12 ist auch auf männliche Versicherte, die nach dem 31. Dezember 1950 und vor dem 1. Jänner 1955 geboren sind, und auf weibliche Versicherte, die nach dem 31. Dezember 1955 und vor dem 1. Jänner 1960 geboren sind, anzuwenden, und zwar wie folgt: Liegt der Tag der Geburt in dem in der linken Spalte genannten Zeitraum, so tritt
-- 1. bei männlichen Versicherten an die Stelle des 738. Lebensmonates nicht das 60. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr:
-  - – 1. Jänner 1951 bis 31. Dezember 1951 61. Lebensjahr;
-  - – 1. Jänner 1952 bis 31. Dezember 1952 62. Lebensjahr;
-  - – 1. Jänner 1953 bis 31. Dezember 1953 63. Lebensjahr;
-  - – 1. Jänner 1954 bis 31. Dezember 1954 64. Lebensjahr;
-- 2. bei weiblichen Versicherten an die Stelle des 678. Lebensmonates nicht das 55. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr:
-  - – 1. Jänner 1956 bis 31. Dezember 1956 56. Lebensjahr;
-  - – 1. Jänner 1957 bis 31. Dezember 1957 57. Lebensjahr;
-  - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
-  - – 1. Jänner 1959 bis 31. Dezember 1959 59. Lebensjahr.
+(10) § 298 Abs. 12 erster Satz ist auch auf männliche Versicherte, die nach dem 31. Dezember 1953 geboren sind, und auf weibliche Versicherte, die nach dem 31. Dezember 1958 geboren sind, so anzuwenden, dass
+- 1. bei männlichen Versicherten an die Stelle des 738. Lebensmonates nicht das 60. Lebensjahr, sondern das 62. Lebensjahr tritt;
+- 2. bei weiblichen Versicherten an die Stelle des 678. Lebensmonates nicht das 55. Lebensjahr, sondern das in der rechten Spalte genannte Lebensjahr tritt:
+  - a) 1. Jänner 1959 bis 31. Dezember 1959 57. Lebensjahr;
+  - b) 1. Jänner 1960 bis 31. Dezember 1960 58. Lebensjahr;
+  - c) 1. Jänner 1961 bis 31. Dezember 1961 59. Lebensjahr;
+  - d) 1. Jänner 1962 bis 1. Dezember 1963 60. Lebensjahr;
+  - e) 2. Dezember 1963 bis 1. Juni 1964 60,5. Lebensjahr;
+  - f) 2. Juni 1964 bis 1. Dezember 1964 61. Lebensjahr;
+  - g) 2. Dezember 1964 bis 1. Juni 1965 61,5. Lebensjahr;
+  - h) ab 2. Juni 1965 62. Lebensjahr;
+- 3. bei weiblichen Versicherten statt 480 Beitragsmonaten
+  - – bei Personen nach Z 2 lit. a 504 Beitragsmonate,
+  - – bei Personen nach Z 2 lit. b 516 Beitragsmonate,
+  - – bei Personen nach Z 2 lit. c 528 Beitragsmonate,
+  - – bei Personen nach Z 2 lit. d bis h 540 Beitragsmonate
+erforderlich sind;
+- 4. als Beitragsmonate lediglich Beitragsmonate auf Grund einer Erwerbstätigkeit sowie die im ersten bis dritten Teilstrich des § 298 Abs. 12 genannten Ersatzmonate zu berücksichtigen sind.
+Als Beitragsmonate auf Grund einer Erwerbstätigkeit gelten auch folgende Versicherungsmonate nach § 3 Abs. 1 Z 2 APG:
+- – Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a ASVG,
+- – bis zu 30 Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. d und e ASVG, § 3 Abs. 3 Z 1 und 2 dieses Bundesgesetzes und § 4a Abs. 1 Z 1 und 2 BSVG,
+- – bis zu 60 Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. g ASVG, § 3 Abs. 3 Z 4 dieses Bundesgesetzes und § 4a Abs. 1 Z 4 BSVG, die sich nicht mit Zeiten einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit decken.
+Die Höchstgrenzen von 30 und 60 Versicherungsmonaten dürfen auch bei Vorliegen von entsprechenden Ersatzmonaten nach Z 4 nicht überschritten werden. Für Versicherte nach den Z 1 und 2, die die Leistung nach Vollendung des 62. Lebensjahres beanspruchen, ist anstelle des § 139 Abs. 4 die Bestimmung des § 15 Abs. 4 Z 1 APG anzuwenden. § 139 Abs. 4 bzw. § 15 Abs. 4 Z 1 APG ist für die Zeit nach dem 31. Dezember 2023 so anzuwenden, dass an die Stelle des Regelpensionsalters nach § 130 Abs. 1 die jeweils geltende Altersgrenze nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992, tritt.
 
 ## § 307
 <!-- {"label":"§ 307","id":"NOR40061377","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
