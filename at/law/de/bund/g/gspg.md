@@ -292,7 +292,7 @@ Die Errichtung einer inländischen Kapitalgesellschaft zur Ausübung der Konzess
 Bei der Vergabe ist insbesondere auf die für einen befriedigenden Vertrieb erforderliche Geschäftstüchtigkeit, die Verfügung über voll entsprechende Geschäftsräumlichkeiten sowie die günstige örtliche Lage Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40071095","since":"2005-12-15","amended_by":"BGBl. I Nr. 143/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40120798","since":"2011-01-01","amended_by":"BGBl. I Nr. 73/2010"} -->
 
 **Konzessionsabgabe**
 §17. (1) Der Konzessionär hat für die Überlassung des Rechts zur Durchführung der Glücksspiele eine Konzessionsabgabe zu entrichten.
@@ -730,16 +730,18 @@ Entsprechen die Werbemaßnahmen nicht den Anforderungen nach Abs. 1, kann dem Be
 (5) Ordentlichen Rechtsmitteln gegen Bescheide über Verfügungen nach Abs. 1 kommt keine aufschiebende Wirkung zu.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12051271","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 57","id":"NOR40124351","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 §57. (1) Die Bediensteten der Österreichischen Glücksspielmonopolverwaltung werden mit Wirksamkeit vom 1.April 1991 Bedienstete der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland.
 (2) Die bei der Österreichischen Glücksspielmonopolverwaltung für die Bediensteten eingerichteten Personalvertretungsorgane bleiben bis zum Ablauf ihrer Funktionsdauer als Personalvertretungsorgane der Finanzlandesdirektion für Wien, Niederösterreich und Burgenland bestehen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12051272","since":"1991-04-01","amended_by":"BGBl. Nr. 344/1991"} -->
+<!-- {"label":"§ 58","id":"NOR40119850","since":"2011-01-01","amended_by":"BGBl. I Nr. 54/2010"} -->
 
-§58. (1). Die bisher von der Buchhaltung der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen Agenden sind mit Wirksamkeit vom 1.April 1991 von der Buchhaltung des Bundesministeriums für Finanzen zu übernehmen.
-(2) Die bisher von der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen sonstigen administrativen Agenden sind mit Wirksamkeit vom 1.April 1991 vom Bundesministerium für Finanzen zu übernehmen.
+**Ermäßigte Glücksspielabgabe**
+§ 58. (1) Verlosungen von Vermögensgegenständen gegen Entgelt, die keine Ausspielungen sind und sich an die Öffentlichkeit wenden, und Lotterien ohne Erwerbszweck nach §§ 32 bis 35 unterliegen einer Glücksspielabgabe von 12 vH aller erzielbaren Einsätze.
+(2) Die Glücksspielabgabe nach Abs. 1 ermäßigt sich für Lotterien ohne Erwerbszweck nach §§ 32 bis 35 auf 5 vH, wenn das gesamte Reinerträgnis der Veranstaltung ausschließlich für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet wird. Die widmungsgemäße Verwendung des Reinerträgnisses ist dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel über dessen Aufforderung nachzuweisen.
+(3) Glücksspiele im Rahmen von Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung (Einsatz) unterliegen einer Glücksspielabgabe von 5 vH der in Aussicht gestellten vermögenswerten Leistung (Gewinn).
 
 ## § 59a
 <!-- {"label":"§ 59a","id":"NOR40124354","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
