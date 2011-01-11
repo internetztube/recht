@@ -636,7 +636,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 - 5. die begleitende Schulung und die Perfektionsschulung gemäß Abs. 8 sowie die besonderen Ausbildungserfordernisse für Fahrlehrer, die eine begleitende Schulung gemäß Abs. 8 durchführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40111291","since":"2009-08-19","amended_by":"BGBl. I Nr. 93/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40108940","since":"2011-01-11","amended_by":"BGBl. I Nr. 93/2009"} -->
 
 **Lenkberechtigung für die Klasse C und die Unterklasse C1**
 § 20. (1) Eine Lenkberechtigung für die Klasse C oder die Unterklasse C1 darf nur erteilt werden, wenn der Antragsteller im Besitz einer Lenkberechtigung für die Klasse B ist. Wird gleichzeitig eine Lenkberechtigung für die Klasse B und die Klasse C oder die Unterklasse C1 beantragt, muß der Antragsteller die theoretische und praktische Fahrprüfung für die Klasse B bestanden haben, um zur praktischen Fahrprüfung für die Klasse C oder die Unterklasse C1 zugelassen zu werden.
@@ -647,10 +647,10 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 (3) Personen, die die Voraussetzungen des Abs. 2 Z 1, 2 oder 3 nicht erfüllen, ist die Lenkberechtigung für die Klasse C bis zur Vollendung des 21. Lebensjahres auf das Lenken von Fahrzeugen der Unterklasse C1 einzuschränken. Diese Einschränkung gilt nicht für das Lenken von:
 - 1. Fahrzeugen, die von den Streitkräften, dem Zivilschutz, der Feuerwehr und den für die Aufrechterhaltung der öffentlichen Ordnung zuständigen Kräften selbst oder unter deren Aufsicht verwendet werden;
 - 2. Fahrzeugen, die von den zuständigen Stellen für Kanalisation, Hochwasserschutz, der Wasser-, Gas- und Elektrizitätswerke, der Straßenbauämter, der Müllabfuhr, des Telegraphen- und Fernsprechdienstes, des Postbeförderungsdienstes oder von Rundfunk und Fernsehen eingesetzt werden;
-- 3. Spezialfahrzeugen für ärztliche Aufgaben;
-- 4. Fahrzeugen, die im Zirkus- oder Schaustellergewerbe verwendet werden;
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 31/2008)
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 31/2008)
 - 5. Fahrzeugen, mit denen zum Zweck der technischen Entwicklung oder bei Reparatur- und Wartungsarbeiten Probefahrten auf der Straße gemacht werden, und neuen oder umgebauten Fahrzeugen, die noch nicht in Betrieb genommen sind;
-- 6. Fahrzeugen, die zum Abholen von Milch bei landwirtschaftlichen Betrieben und zur Rückgabe von Milchbehältern oder von Milcherzeugnissen für Futterzwecke an diese Betriebe verwendet werden.
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 31/2008)
 (4) Die Lenkberechtigung für die Klasse C darf nur für fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für zwei Jahre erteilt werden. Die Lenkberechtigung für die Unterklasse C1 darf nur für zehn Jahre, ab dem vollendeten 60. Lebensjahr nur mehr für fünf Jahre erteilt werden. Für jede Verlängerung ist ein ärztliches Gutachten gemäß § 8 erforderlich. Die zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und die Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung sind von Stempelgebühren und Verwaltungsabgaben befreit. Für die Ausstellung des Führerscheines ist jedoch ein Kostenersatz zu leisten, der jener Gebietskörperschaft zukommt, die den Aufwand für die Behörde zu tragen hat, die die Herstellung des Führerscheines in Auftrag gegeben hat. Ebenso ist lediglich ein Kostenersatz für die Ausstellung des Führerscheines zu leisten, wenn die Neuausstellung des Führerscheines zwecks Eintragung der absolvierten Weiterbildung gemäß § 19b des Güterbeförderungsgesetzes erforderlich ist. Die Höhe dieses Kostenersatzes ist durch Verordnung des Bundesministers für Verkehr, Innovation und Technologie festzusetzen.
 (5) Fahrzeuge der Klasse C, deren höchste zulässige Gesamtmasse mehr als 7,5 t beträgt, dürfen nur von einem Lenker in Betrieb genommen und gelenkt werden, bei dem der Alkoholgehalt des Blutes nicht mehr als 0,1 g/l (0,1 Promille) oder der Alkoholgehalt der Atemluft nicht mehr als 0,05 mg/l beträgt.
 (6) Die Gültigkeit einer in einem anderen EWR-Staat erteilten Lenkberechtigung für die Klasse C oder Unterklasse C1 endet im Fall einer Verlegung des Wohnsitzes (§ 5 Abs. 1 Z 1) nach Österreich zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, die Klasse C jedoch spätestens fünf Jahre, die Unterklasse C1 spätestens zehn Jahre nach Verlegung des Wohnsitzes (§ 5 Abs. 1 Z 1) nach Österreich.
