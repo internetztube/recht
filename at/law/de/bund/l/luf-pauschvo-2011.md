@@ -58,12 +58,50 @@ Liegt dem Einheitswert einer forstwirtschaftlich genutzten Grundfläche keine Mi
 (5) Der Gewinn aus Mostbuschenschank (Buschenschank im Rahmen des Obstbaues einschließlich alkoholfreier Getränke und Speisen) ist durch Einnahmen-Ausgaben-Rechnung gesondert zu ermitteln. Die Betriebsausgaben sind mit 70% der Betriebseinahmen (einschließlich Umsatzsteuer) anzusetzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40125322","since":"2010-12-28"} -->
+<!-- {"label":"§ 5","id":"NOR40125368","since":"2011-01-12","amended_by":"BGBl. II Nr. 4/2011"} -->
 
 **Gartenbau**
 § 5. (1) Der Gewinn aus Gartenbau (§ 49 Bewertungsgesetz 1955) ist durch Einnahmen-Ausgaben-Rechnung zu ermitteln.
-(2) Die Betriebsausgaben sind mit einem Durchschnittssatz von (einschließlich Umsatzsteuer) anzusetzen. Neben diesem Durchschnittssatz sind die Ausgaben für Löhne (einschließlich Lohnnebenkosten) als zusätzliche Betriebsausgaben zu berücksichtigen. Der Abzug der Betriebsausgaben darf nur bis zur Höhe der Betriebseinnahmen erfolgen.
-(3) Bei der Ermittlung des Grundbetrages (§ 2) scheidet der auf die gärtnerisch genutzten Grundflächen entfallende Anteil des Einheitswertes aus.
+(2) Die Betriebsausgaben sind mit einem Durchschnittssatz von 70% der Betriebseinnahmen (einschließlich Umsatzsteuer) anzusetzen. Neben diesem Durchschnittssatz sind die Ausgaben für Löhne (einschließlich Lohnnebenkosten) als zusätzliche Betriebsausgaben zu berücksichtigen. Der Abzug der Betriebsausgaben darf nur bis zur Höhe der Betriebseinnahmen erfolgen.
+(3) Abweichend von den Bestimmungen der Abs. 1 und 2 sind für die Ermittlung des Gewinnes aus Gartenbau flächenabhängige Durchschnittssätze anzuwenden. Voraussetzung dafür ist, dass der ausschließliche Betriebsgegenstand in der Lieferung eigener gärtnerischer Erzeugnisse an Wiederverkäufer besteht. Diese Voraussetzung ist auch erfüllt, wenn die Einnahmen aus anderen Lieferungen – ausgenommen aus Anlagenverkäufen – und aus Leistungen nachhaltig insgesamt nicht mehr als 1 500 Euro (einschließlich Umsatzsteuer) jährlich betragen. Als Wiederverkäufer gelten Betriebe, die gewerbsmäßig die ihnen gelieferten Erzeugnisse entweder unverändert oder nach Bearbeitung oder Verarbeitung weiterveräußern. Die Durchschnittssätze betragen:
+- 1. Für den Anbau von Gemüse
+| je m² der | Euro |
+| Freilandfläche |
+| a) | aa) einkulturig | 0,24 |
+| bb) mehrkulturig | 0,42 |
+| b) | überdachten Kulturflächen |
+| aa) bei Plastikfolientunnel |
+| bis 3,5 m Basisbreite | 0,42 |
+| über 3,5 m Basisbreite | 0,84 |
+| bb) bei Niederglas (Mistbeete, Erdhäuser) | 0,84 |
+| cc) bei nicht stabilen Gewächshäusern |
+| nicht heizbar | 0,96 |
+| heizbar | 1,2 |
+| dd) bei stabilen Gewächshäusern |
+| nicht heizbar | 1,08 |
+| heizbar | 1,32 |
+- 2. für den Anbau von Blumen und Stauden
+| je m² der | Euro |
+| a) | Freilandfläche |
+| aa) einkulturig | 0,3 |
+| bb) mehrkulturig | 0,48 |
+| b) | überdachten Kulturflächen |
+| aa) bei Plastikfolientunnel |
+| bis 3,5 m Basisbreite | 0,48 |
+| über 3,5 m Basisbreite | 1,08 |
+| bb) bei Niederglas (Mistbeete, Erdhäuser) | 1,08 |
+| cc) bei nicht stabilen Gewächshäusern |
+| nicht heizbar | 1,2 |
+| heizbar | 1,8 |
+| dd) bei stabilen Gewächshäusern |
+| nicht heizbar | 1,5 |
+| heizbar | 2,7 |
+- 3. für Baumschulen
+| je m² der | Euro |
+| a) | Fläche zur Heranzucht von Obstgehölzen und Beerensträuchern | 0,48 |
+| b) | Fläche zur Heranzucht von Ziergehölzen | 0,6 |
+(4) Das Ausmaß der überdachten Kulturflächen bestimmt sich nach dem Flächenausmaß, das die Außenseiten der überdachten Flächen umschließt. Bei Gewächshäusern sind daher die Außenseiten dieser Gebäude maßgebend.
+(5) Bei der Ermittlung des Grundbetrages (§ 2) scheidet der auf die gärtnerisch genutzten Grundflächen entfallende Anteil des Einheitswertes aus.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40125323","since":"2010-12-28"} -->
@@ -76,10 +114,10 @@ Liegt dem Einheitswert einer forstwirtschaftlich genutzten Grundfläche keine Mi
 (4) Wird eine Be- und/oder Verarbeitung alleine betrieben, liegt eine Unterordnung im Sinne der Abs. 2 und 3 vor, wenn die Einnahmen aus Be- und/oder Verarbeitung 33 000 Euro (einschließlich Umsatzsteuer) nicht übersteigen. Wird eine Be- und/oder Verarbeitung bzw. ein Almausschank neben einem Nebenerwerb betrieben, ist die Unterordnung nur dann gegeben, wenn die gemeinsamen Einnahmen 33 000 Euro (einschließlich Umsatzsteuer) nicht übersteigen und das Ausmaß der land- und forstwirtschaftlichen Grundflächen mehr als 5 Hektar oder der weinbaulich oder gärtnerisch genutzten Grundflächen mehr als 1 Hektar beträgt. Auf den Betrag von 33 000 Euro sind Einnahmen aus Zimmervermietung sowie Einnahmen aus auf reiner Selbstkostenbasis und ohne Verrechnung der eigenen Arbeitsleistung erbrachte Dienstleistungen und Vermietungen im Rahmen der zwischenbetrieblichen Zusammenarbeit (bäuerliche Nachbarschaftshilfe) nicht anzurechnen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40125324","since":"2010-12-28"} -->
+<!-- {"label":"§ 7","id":"NOR40125369","since":"2011-01-12","amended_by":"BGBl. II Nr. 4/2011"} -->
 
 **Wechsel der Pauschalierungsmethode**
-§ 7. Wechselt der Steuerpflichtige in Anwendung dieser Verordnung von der pauschalen Gewinnermittlung mittels eines Durchschnittssatzes gemäß § 2 Abs. 1 zur Gewinnermittlung mittels Berücksichtigung pauschaler Betriebsausgaben oder umgekehrt, hat die Ermittlung eines Übergangsgewinnes bzw. -verlustes gemäß § 4 Abs. 10 des Einkommensteuergesetzes 1988 zu unterbleiben. Dies gilt jedoch nicht bei der Veräußerung oder Aufgabe des ganzen Betriebes, eines Teilbetriebes oder eines Mitunternehmeranteiles sowie beim Wechsel zur Gewinnermittlung nach § 4 Abs. 3 oder zur Gewinnermittlung nach § 4 Abs. 1 des Einkommensteuergesetzes 1988 oder umgekehrt.
+§ 7. Wechselt der Steuerpflichtige in Anwendung dieser Verordnung von der pauschalen Gewinnermittlung mittels eines Durchschnittssatzes gemäß § 2 Abs. 1 zur Gewinnermittlung mittels Berücksichtigung pauschaler Betriebsausgaben oder umgekehrt, hat die Ermittlung eines Übergangsgewinnes bzw. -verlustes gemäß § 4 Abs. 10 des Einkommensteuergesetzes 1988 zu unterbleiben.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40125325","since":"2010-12-28"} -->
@@ -114,10 +152,10 @@ Liegt dem Einheitswert einer forstwirtschaftlich genutzten Grundfläche keine Mi
 § 12. Für die Gewinnermittlung der Einkünfte aus land- und forstwirtschaftlichem Nebenerwerb, der Be- und/oder Verarbeitung und aus dem Almausschank gilt § 6 sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40125330","since":"2010-12-28"} -->
+<!-- {"label":"§ 13","id":"NOR40125370","since":"2011-01-12","amended_by":"BGBl. II Nr. 4/2011"} -->
 
 **IV. Gewinnerhöhende und gewinnmindernde Beträge**
-§ 13. (1) Die nach den Bestimmungen der §§ 1 bis 7 oder 8 bis 12 sich ergebende Zwischensumme ist um vereinnahmte Pachtzinse (einschließlich Jagdpacht und Verpachtung von Fischereirechten), um Einkünfte aus Wildabschüssen sowie um Einkünfte aus gemäß § 1 Abs. 4 und 5 nicht erfassten Vorgängen und um Einkünfte aus gemäß §§ 30 Abs. 2 Z 6 und 11 Abs. 4 des Bewertungsgesetzes 1955 nicht zum Einheitswert gehörenden Wirtschaftsgütern zu erhöhen, sofern diese Einkünfte nicht gemäß § 97 Abs. 1 Einkommensteuergesetz 1988 als endbesteuert behandelt werden. Der gesonderte Ansatz dieser durch die Pauschalierung nicht erfassten Vorgänge darf in jedem einzelnen Fall zu keinem Verlust führen.
+§ 13. (1) Die nach den Bestimmungen der §§ 1 bis 6 oder 8 bis 12 sich ergebende Zwischensumme ist um vereinnahmte Pachtzinse (einschließlich Jagdpacht und Verpachtung von Fischereirechten), um Einkünfte aus Wildabschüssen sowie um Einkünfte aus gemäß § 1 Abs. 4 und 5 nicht erfassten Vorgängen und um Einkünfte aus gemäß §§ 30 Abs. 2 Z 6 und 11 Abs. 4 des Bewertungsgesetzes 1955 nicht zum Einheitswert gehörenden Wirtschaftsgütern zu erhöhen, sofern diese Einkünfte nicht gemäß § 97 Abs. 1 Einkommensteuergesetz 1988 als endbesteuert behandelt werden. Der gesonderte Ansatz dieser durch die Pauschalierung nicht erfassten Vorgänge darf in jedem einzelnen Fall zu keinem Verlust führen.
 (2) Der sich nach Zurechnung gemäß Abs. 1 ergebende Betrag ist um den Wert der Ausgedingelasten (Geld- und Sachleistungen), um Beiträge, die an die Sozialversicherungsanstalt der Bauern entrichtet wurden, um bezahlte Schuldzinsen und um bezahlte Pachtzinse zu vermindern, wobei der Abzug der bezahlten Pachtzinse 25% des auf die zugepachteten Flächen entfallenden Einheitswertes nicht übersteigen darf. Durch den Abzug dieser gewinnmindernden Beträge darf insgesamt kein Verlust entstehen.
 (3) Die aus Sachleistungen bestehenden Ausgedingelasten sind pro Person mit 700 Euro jährlich anzusetzen. Werden die Sachleistungen nachgewiesen oder glaubhaft gemacht, sind sie in der nachgewiesenen (glaubhaft) gemachten Höhe zu berücksichtigen.
 
