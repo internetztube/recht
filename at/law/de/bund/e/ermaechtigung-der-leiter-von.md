@@ -13,15 +13,25 @@ language_status: "official"
 # Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115953","since":"2010-02-24","amended_by":"BGBl. II Nr. 62/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40125918","since":"2011-01-14","amended_by":"BGBl. II Nr. 8/2001"} -->
 
 §1. Die Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheiten
-- 1. Bundesinstitut für Erwachsenenbildung (Verordnung der Bundesministerin für Bildung, Wissenschaft und Kultur über die Bestimmung des Bundesinstitutes für Erwachsenenbildung St. Wolfgang als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.621/2003),
-- 2. Support Unit Zentrales Melderegister (Verordnung des Bundesministers für Inneres über die Bestimmung der Support-Unit Zentrales Melderegister (ZMR) als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl. II Nr. 20/2003),
-werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes bis 31.Dezember 2010 überplanmäßige Ausgaben nach Maßgabe des §17a Abs.3 BHG zu leisten.
+- 1. Bundesinstitut für Erwachsenenbildung (Verordnung der Bundesministerin für Bildung, Wissenschaft und Kultur über die Bestimmung des Bundesinstitutes für Erwachsenenbildung St. Wolfgang als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.621/2003, in der Fassung der Verordnung BGBl.II Nr.462/2010),
+- 2. Wohnheime und Seminarzentren des Bundesheeres (Verordnung des Bundesministers für Landesverteidigung und Sport über die Anwendung der Flexibilisierungsklausel auf die Wohnheime und Seminarzentren des Bundesheeres, BGBl.II Nr.447/2009),
+- 3. Heeresdruckerei (Verordnung des Bundesministers für Landesverteidigung und Sport über die Anwendung der Flexibilisierungsklausel auf die Heeresdruckerei, BGBl.II Nr.446/2006, in der Fassung der Verordnung BGBl.II Nr.404/2009),
+- 4. Heeresunteroffiziersakademie (Verordnung des Bundesministers für Landesverteidigung und Sport über die Anwendung der Flexibilisierungsklausel auf die Heeresunteroffiziersakademie, BGBl.II Nr.370/2007, in der Fassung der Verordnung BGBl.II Nr.435/2010),
+- 5. Österreichisches Staatsarchiv (Verordnung des Bundeskanzlers über die Anwendung der Flexibilisierungsklausel beim Österreichischen Staatsarchiv – ÖSTA-Flexibilisierungsverordnung2011-2012, BGBl.II Nr.475/2010),
+- 6. Sicherheitsakademie (Verordnung des Bundesministers für Inneres über die Bestimmung der Sicherheitsakademie (SIAK) als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.610/2003, in der Fassung der Verordnung BGBl.II Nr.457/2009),
+- 7. Bundesamt für Weinbau (Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Bestimmung des Bundesamtes für Weinbau als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.289/2007, in der Fassung BGBl.II Nr.393/2010),
+- 8. Bundesamt für Wasserwirtschaft (Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Bestimmung des Bundesamtes für Wasserwirtschaft als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.285/2007, in der Fassung BGBl.II Nr.394/2010),
+- 9. Bundesanstalt für Bergbauernfragen (Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Bestimmung der Bundesanstalt für Bergbauernfragen als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.286/2007, in der Fassung BGBl.II Nr.395/2010),
+- 10. Bundesanstalt für Agrarwirtschaft (Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Bestimmung der Bundesanstalt für Agrarwirtschaft als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.287/2007, in der Fassung BGBl.II Nr.397/2010),
+- 11. Bundesanstalt für alpenländische Milchwirtschaft (Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Bestimmung der Bundesanstalt für alpenländische Milchwirtschaft als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.288/2007, in der Fassung BGBl.II Nr.396/2010),
+- 12. Österreichisches Patentamt (Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Anwendung der Flexibilisierungsklausel beim Österreichischen Patentamt, BGBl. II Nr. 472/2004, in der Fassung BGBl. II Nr. 457/2010)
+werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes bis 31.Dezember 2012 überplanmäßige Ausgaben nach Maßgabe des §17a Abs.3 BHG zu leisten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40094392","since":"2008-01-01","amended_by":"BGBl. II Nr. 399/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40125919","since":"2011-01-14","amended_by":"BGBl. II Nr. 8/2011"} -->
 
 §2. Die Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheiten
 - 1. Justizanstalt St. Pölten (Verordnung der Bundesministerin für Justiz über die Bestimmung der Justizanstalt St. Pölten als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.394/2007),
@@ -32,7 +42,7 @@ werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes bis 31.D
 werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes vom 1.Jänner 2008 bis 31.Dezember 2010 überplanmäßige Ausgaben nach Maßgabe des §17a Abs.3 BHG zu leisten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40115954","since":"2010-02-24","amended_by":"BGBl. II Nr. 62/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40125920","since":"2011-01-14","amended_by":"BGBl. II Nr. 8/2011"} -->
 
 §3. Die Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheiten
 - 1. Wohnheime und Seminarzentren des Bundesheeres (Verordnung des Bundesministers für Landesverteidigung und Sport über die Anwendung der Flexibilisierungsklausel auf die Wohnheime und Seminarzentren des Bundesheeres, BGBl.II Nr.447/2009),
@@ -47,7 +57,7 @@ werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes bis 31.D
 §4. Soweit in dieser Verordnung auf andere Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, sofern nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40115955","since":"2010-02-25","amended_by":"BGBl. II Nr. 8/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40086176","since":"2007-01-01"} -->
 
 §5. (1) Diese Verordnung tritt am 1.Jänner 2007 in Kraft.
 (2) Mit Ablauf des 31.Dezember 2006 treten folgende Verordnungen außer Kraft:
