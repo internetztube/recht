@@ -13,48 +13,48 @@ language_status: "official"
 # Studienförderung für Studierende an Konservatorien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40056825","since":"2004-10-13"} -->
+<!-- {"label":"§ 1","id":"NOR40126011","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
 
 **Hauptstudiengänge**
-§1. Die in der Anlage genannten Hauptstudiengänge an Konservatorien erfüllen die Voraussetzungen des §5 Abs.3 des Studienförderungsgesetzes1992.
+§ 1. Die in der Anlage genannten Hauptstudiengänge an Konservatorien erfüllen die Voraussetzungen des § 5 Abs. 3 des Studienförderungsgesetzes 1992. Die Studiendauer bezieht sich auf Semester, auch wenn in einzelnen Organisationsstatuten die Studiendauer in Jahren angegeben wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40056826","since":"2004-10-13"} -->
+<!-- {"label":"§ 2","id":"NOR40126012","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
 
 **Günstiger Studienerfolg**
-§2. Der Nachweis des günstigen Studienerfolges ist zu erbringen:
+§ 2. Der Nachweis des günstigen Studienerfolges ist zu erbringen:
 - 1. in den ersten beiden Semestern durch den Nachweis der Aufnahme als ordentlicher Studierender im Hauptstudiengang,
-- 2. nach dem zweiten Semester und danach nach jedem vierten Semester durch Zeugnisse über die erfolgreiche Ablegung der im Organisationsstatut vorgesehenen Prüfungen in den Ergänzungsfächern der jeweiligen Studienrichtung im Ausmaß von mindestens neun Wochenstunden pro Semester bei Studienrichtungen, die zu einer Lehrbefähigung führen, und von mindestens fünf Wochenstunden pro Semester bei allen anderen Studienrichtungen und
+- 2. nach dem zweiten Semester und danach nach jedem vierten Semester durch Zeugnisse über die erfolgreiche Ablegung der im Organisationsstatut vorgesehenen Prüfungen in den Ergänzungsfächern der jeweiligen Studienrichtung im Ausmaß von fünf Wochenstunden pro Semester und
 - 3. bei jeder Antragstellung nach dem zweiten oder einem höheren Semester durch den Nachweis der positiven Beurteilung aus dem zentralen künstlerischen Fach im vorangegangenen Semester.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40056827","since":"2004-10-13"} -->
+<!-- {"label":"§ 3","id":"NOR40126013","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
 
 **Übergangsbestimmung**
-§3. (1) Auf Anträge von Studierenden die im Studienjahr 1998/99 das Studium begonnen haben, ist die Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten über die Studienförderung an Konservatorien BGBl.II Nr.22/1997, zuletzt geändert durch die Verordnung BGBl.II Nr.391/2003, bis zum Ablauf des 31.August 2006 weiterhin anzuwenden.
-(2) Abs.1 gilt auch für Anträge von Studierenden des Bruckner-Konservatoriums des Bruckner-Konservatoriums Linz.
+§ 3. Auf Anträge von Studierenden, die am Prayner Konservatorium für Musik und Dramatische Kunst spätestens im Studienjahr 2008/09 den Hauptstudiengang „Schauspiel“ oder am Vienna Konservatorium spätestens im Studienjahr 2009/10 die Hauptstudiengänge „Modern Dance“ oder „Schauspiel“ begonnen haben, ist die Verordnung BGBl. II Nr. 390/2004 in der Fassung BGBl. II Nr. 415/2008 weiterhin anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40102770","since":"2008-11-27","amended_by":"BGBl. II Nr. 415/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40126014","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
 
 **In-Kraft-Treten**
-§4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2004/05 anzuwenden.
-(2) Z12 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl.II Nr.322/2006 tritt mit 1.September 2006 in Kraft.
-(3) Z2 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl.II Nr.357/2006 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-(4) Z2 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl.II Nr.149/2008 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-(5) Z8 der Anlage in der Fassung der Verordnung BGBl.II Nr.415/2008 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
+§ 4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2004/05 anzuwenden.
+(2) Z 12 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 322/2006 tritt mit 1. September 2006 in Kraft.
+(3) Z 2 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 357/2006 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(4) Z 2 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 149/2008 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(5) Z 8 der Anlage in der Fassung der Verordnung BGBl. II Nr. 415/2008 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
+(6) §§ 1 und 3 sowie Z 6 bis 10 der Anlage in der Fassung der Z 6, 7, 8, 9, 11 und 13 der Verordnung BGBl. II Nr. 9/2011 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. § 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2010/11 anzuwenden. Z 7 der Anlage in der Fassung der Z 10 der Verordnung BGBl. II Nr. 9/2011 tritt mit Beginn des Schuljahres 2012/13 in Kraft. Z 8 der Anlage in der Fassung der Z 12 der Verordnung BGBl. II Nr. 9/2011 tritt mit Beginn des Schuljahres 2013/14 in Kraft.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40056829","since":"2004-10-13"} -->
+<!-- {"label":"§ 5","id":"NOR40126015","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
 
 **Außer-Kraft-Treten bisheriger Rechtsvorschriften**
-§5. Die Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten über die Studienförderung an Konservatorien, BGBl.II Nr.22/1997, zuletzt geändert durch die Verordnung BGBl.II Nr.391/2003, tritt mit Ablauf des 31.August 2004 außer Kraft.
+§ 5. Z 7 der Anlage in der Fassung der Z 9 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2011/12 außer Kraft. Z 8 der Anlage in der Fassung der Z 11 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2012/13 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40102771","since":"2008-11-27","amended_by":"BGBl. II Nr. 415/2008"} -->
+<!-- {"label":"Anl. 1","id":"NOR40126016","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
 
 **Anlage**
-**Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß §5 Abs.3 des Studienförderungsgesetzes1992 erfüllen:**
+**Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:**
 **1. Josef Haydn-Konservatorium des Landes Burgenland**
 | Hauptstudiengang | Studiendauer (in Semestern) |
 | Tonsatz und Komposition | 12 |
@@ -142,7 +142,7 @@ language_status: "official"
 | Instrumentalstudien (Klavier, Orgel, Cembalo, Akkordeon, Violine, Viola, Violoncello, Kontrabass, Gitarre, Harfe, Zither, Blockflöte, Querflöte, Oboe, Klarinette, Saxophon, Fagott, Trompete, Horn, Posaune, Basstuba, Schlaginstrumente) | 8 |
 | Gesang: Lied und Oratorium | 8 |
 | Gesang: Musikdramatische Darstellung | 8 |
-| Dramatische Darstellung | 8 |
+| Musikdramatische Darstellung | 8 |
 | Instrumentalpädagogik | 8 |
 | Gesangspädagogik | 8 |
 **5. Landeskonservatorium für Vorarlberg der Vorarlberger Landeskonservatorium GmbH**
@@ -161,147 +161,112 @@ language_status: "official"
 | Gesang | 12 |
 | Komposition | 12 |
 | Instrumental- bzw. Gesangspädagogik (IGP) | 8 |
-**6. Konservatorium Wien der Konservatorium Wien GmbH**
-| Hauptstudiengang | Studiendauer (in Semestern) |
-| Komposition | 10 |
-| Dirigieren | 10 |
-| Instrumentalkorrepetition | 12 |
-| Vokalkorrepetition Lied u. Oratorium | 12 |
-| Vokalkorrepetition Oper | 12 |
-| Klavier | 12 |
-| Kammermusik Klavier | 12 |
-| Orgel | 12 |
-| Akkordeon | 12 |
-| Violine | 12 |
-| Kammermusik- Violine | 12 |
-| Viola | 12 |
-| Kammermusik- Viola | 12 |
-| Violoncello | 12 |
-| Kammermusik- Violoncello | 12 |
-| Kontrabass | 12 |
-| Harfe | 12 |
-| Gitarre | 12 |
+6. Franz Schubert-Konservatorium für Musik und Darstellende Kunst in Wien
+| Hauptstudiengang | Studiendauer (in Semester) |
+| Musiktheorie und Komposition | 12 |
+| Dirigieren | 12 |
+| Blockflöte | 12 |
 | Querflöte | 12 |
 | Oboe | 12 |
 | Klarinette | 12 |
 | Fagott | 12 |
-| Horn | 12 |
 | Trompete | 12 |
+| Horn | 12 |
+| Posaune | 12 |
+| Violine | 12 |
+| Viola (Bratsche) | 12 |
+| Violoncello | 12 |
+| Kontrabass | 12 |
+| Gitarre | 12 |
+| Laute | 12 |
+| Harfe | 12 |
+| Schlagwerk | 12 |
+| Klavier | 12 |
+| Cembalo | 12 |
+| Orgel | 12 |
+| Akkordeon | 12 |
+| Sologesang | 12 |
+| Lied und Oratorium | 12 |
+| Jazztheorie-Jazzkomposition und Arrangement | 8 |
+| Jazz-Saxophon | 8 |
+| Jazz-Trompete | 8 |
+| Jazz-Posaune | 8 |
+| Jazz-Gitarre | 8 |
+| Jazz-Bass | 8 |
+| Jazz-Piano | 8 |
+| Jazz-Drums | 8 |
+| Jazz-Gesang | 8 |
+| Musical/Musikalisches Unterhaltungstheater | 8 |
+| Schauspiel | 8 |
+| Instrumental- und Gesangspädagogik | 8 |
+| Instrumental- und Gesangspädagogik- Jazz | 8 |
+7. Prayner Konservatorium für Musik und Dramatische Kunst
+| Hauptstudiengang | Studiendauer (in Semester) |
+| Violine | 12 |
+| Viola | 12 |
+| Violoncello | 12 |
+| Kontrabass | 12 |
+| Instrumentalpädagogik (Streichinstrumente) | 8 |
+| Tonsatz und Komposition | 8 |
+| Songwriting | 8 |
+| Dirigieren | 8 |
+| Querflöte | 12 |
+| Oboe | 12 |
+| Klarinette | 12 |
+| Saxophon | 12 |
+| Fagott | 12 |
+| Trompete | 12 |
+| Horn | 12 |
 | Posaune | 12 |
 | Tuba | 12 |
 | Blockflöte | 12 |
-| Schlagwerk | 12 |
-| Pädagogik für Kindersingschullehrer | 8 |
-| Elementare Musikpädagogik | 8 |
-| Theorie (Jazz) | 10 |
-| Klavier (Jazz) | 10 |
-| Gitarre (Jazz) | 10 |
-| Bass, E-Bass (Jazz) | 10 |
-| Trompete (Jazz) | 10 |
-| Posaune (Jazz) | 10 |
-| Saxophon (Jazz) | 10 |
-| Schlagzeug (Jazz) | 10 |
-| Alte Musik (Historische Tasteninstrumente, Cembalo, Barockvioline, Barockcello, Violone, Viola da gamba, Laute, Blockflöte, Flauto traverso, Historische Oboeninstrumente, Historische Fagottinstrumente) | 12 |
+| Instrumentalpädagogik (Blasinstrumente) | 8 |
+| Klavier | 12 |
+| Akkordeon | 12 |
+| Instrumentalpädagogik (Tasteninstrumente) | 8 |
 | Sologesang | 12 |
-| Oper | 8 |
-| Musikalisches Unterhaltungstheater | 8 |
-| Schauspiel | 8 |
-| Pädagogik f. modernen Tanz | 8 |
-| Ballett | 8 |
-| Instrumentalpädagogik | 8 |
 | Gesangspädagogik | 8 |
-| Pädagogik für Jazz | 8 |
-**7. Franz Schubert-Konservatorium für Musik und darstellende Kunst in Wien**
-| Hauptstudiengang | Studiendauer (in Jahren) |
-| Musiktheorie und Komposition | 8 |
-| Dirigieren | 6 |
-| Blockflöte | 8 |
-| Querflöte | 8 |
-| Oboe | 8 |
-| Klarinette | 8 |
-| Fagott | 8 |
-| Trompete | 8 |
-| Horn | 8 |
-| Posaune | 8 |
-| Violine | 8 |
-| Viola | 8 |
-| Violoncello | 8 |
-| Kontrabass | 7 |
-| Gitarre | 8 |
-| Laute | 8 |
-| Harfe | 8 |
-| Schlagwerk | 6 |
-| Klavier | 8 |
-| Orgel | 8 |
-| Akkordeon | 8 |
-| Sologesang | 8 |
-| Lied und Oratorium | 8 |
-| Jazztheorie-Jazzkomposition und Arrangement | 4 |
-| Jazz-Saxophon | 4 |
-| Jazz-Trompete | 4 |
-| Jazz-Posaune | 4 |
-| Jazz-Gitarre | 4 |
-| Jazz-Bass | 4 |
-| Jazz-Piano | 4 |
-| Jazz-Drums | 4 |
-| Jazz-Gesang | 4 |
-| Musical | 4 |
-| Schauspiel | 4 |
-| Instrumentalpädagogik | 4 |
-| Gesangspädagogik | 4 |
-| Instrumental- und Gesangspädagogik - Jazz | 4 |
-**8. Prayner-Konservatorium für Musik und Dramatische Kunst**
-| Hauptstudiengang | Studiendauer (in Jahren) |
-| Gesang | 8 |
-| Klavier | 8 |
-| Opernschule | 4 |
-| Gitarre | 8 |
-| Querflöte | 8 |
-| Trompete | 8 |
-| Schauspiel | 4 |
-| Jazz-Klavier | 4 |
-| Jazz-Gitarre | 4 |
-| Jazz-Saxophon | 4 |
-| Jazz-Kontrabass und E-Bass | 4 |
-| Jazz-Trompete | 4 |
-| Jazz-Posaune | 4 |
-| Jazz-Schlagwerk | 4 |
-| Jazz-Gesang | 4 |
-| Jazz-Theorie | 4 |
-| Orgel | 8 |
-| Akkordeon | 8 |
-| Violine | 8 |
-| Viola | 8 |
-| Violoncello | 8 |
-| Kontrabass | 7 |
-| Schlagwerk | 4 |
-| Korrepetition | 4 |
-| Klarinette | 8 |
-| Posaune | 8 |
-| Saxophon | 8 |
-| Horn | 8 |
-| Oboe | 8 |
-| Fagott | 8 |
-| Tuba | 8 |
-| Tonsatz und Komposition | 8 |
-**9. Vienna Konservatorium**
-| Hauptstudiengang | Studiendauer (in Semestern) |
-| Streichinstrumente (Violine, Viola, Violoncello, Kontrabass) und Tonsatz, Komposition, Songwriting, Dirigieren | 12 |
-| Instrumentalpädagogik (Streicher) | 8 |
-| Blasinstrumente (Querflöte, Oboe, Klarinette, Fagott, Saxophon, Trompete, Horn, Posaune, Tuba) u. Schlagwerk | 12 |
+| Elementarerziehung | 8 |
+| Gitarre | 12 |
+| Harfe | 12 |
+| Instrumentalpädagogik (Gitarre) | 8 |
+| Musical | 8 |
+| Modern Dance | 8 |
+| Operette | 8 |
+| Oper | 8 |
+| Schauspiel | 8 |
+| Sprechen | 6 |
+| Jazz-Klavier | 8 |
+| Jazz-Gitarre | 8 |
+| Jazz-Kontrabass und E-Bass | 8 |
+| Jazz-Violine | 8 |
+| Jazz-Klarinette | 8 |
+| Jazz-Saxophon | 8 |
+| Jazz-Trompete | 8 |
+| Jazz-Posaune | 8 |
+| Jazz-Schlagzeug | 8 |
+| Jazz-Gesang | 8 |
+| Jazz-Theorie | 8 |
+| Instrumental/Gesangspädagogik (Jazz) | 8 |
+8. Vienna Konservatorium
+| Hauptstudiengang | Studiendauer (in Semester) |
+| Streichinstrumente (Violin, Viola, Violoncello, Contrabass) | 12 |
+| Tonsatz, Komposition, Songwriting, Dirigieren (Streichinstrumente) | 8 |
+| Instrumentalpädagogik (Streichinstrumente) | 8 |
+| Blasinstrumente (Querflöte, Oboe, Klarinette, Fagott, Saxophon, Trompete, Horn, Posaune, Tuba, Blockflöte,) und Schlagwerk | 12 |
 | Instrumentalpädagogik (Blasinstrumente) | 8 |
 | Tasteninstrumente (Klavier, Akkordeon) | 12 |
-| Instrumentalpädagogik | 8 |
+| Instrumentalpädagogik (Tasteninstrumente) | 8 |
 | Sologesang | 12 |
 | Lied und Oratorium | 12 |
 | Gesangspädagogik | 8 |
-| Gitarre, Harfe | 12 |
-| Instrumentalpädagogik | 8 |
-| Musical, Modern Dance, Operette, Oper, Schauspiel | 8 |
-| Jazz (Jazzinstrumente, Jazzgesang und Jazztheorie) | 12 |
-| Instrumental/Gesangspädagogik für Jazz | 8 |
 | Elementarmusikerziehung | 8 |
-**10. Johann-Joseph-Fux-Konservatorium**
+| Gitarre, Harfe | 12 |
+| Instrumentalpädagogik (Gitarre) | 8 |
+| Musical, Modern Dance, Operette, Oper, Schauspiel | 8 |
+| Jazz (JazzIntrumente, Jazzgesang und Jazztheorie) | 8 |
+| Instrumental/Gesangspädagogik für Jazz | 8 |
+**9. Johann-Joseph-Fux-Konservatorium**
 | Hauptstudiengang | Studiendauer (in Semestern) |
 | Volksmusikinstrumente | 8 |
 | Blasorchester-Diplom (Dirigieren, Komposition) | 12 |
@@ -309,38 +274,39 @@ language_status: "official"
 | Popularmusik-Pädagogik | 8 |
 | Konzertfach-Diplom | 12 |
 | Alte Musik-Diplom | 12 |
-**11. Gustav Mahler Konservatorium**
-| Hauptstudiengang | Studiendauer (in Jahren) |
-| Orgel | 8 |
-| Klavier | 8 |
-| Akkordeon | 8 |
-| Cembalo | 8 |
-| Violine | 8 |
-| Viola | 8 |
-| Violoncello | 8 |
-| Kontrabass | 7 |
-| Gitarre | 8 |
-| Querflöte | 8 |
-| Trompete | 8 |
-| Klarinette | 8 |
-| Posaune | 8 |
-| Saxophon | 8 |
-| Horn | 8 |
-| Oboe | 8 |
-| Fagott | 8 |
-| Tuba | 8 |
-| Blockflöte | 6 |
-| Sologesang | 8 |
-| Opernschule | 4 |
-| Schauspiel | 4 |
-| Korrepetition | 4 |
-| Tonsatz | 4 |
-| Komposition | 4 |
-| Schlagwerk | 4 |
-| Jazz-Instrumental | 4 |
-| Jazz-Gesang | 4 |
-| Jazz-Theorie | 4 |
-**12. Vienna Music Institute des Herrn Mag. Ernst Ritsch**
+10. Gustav Mahler Konservatorium
+| Hauptstudiengang | Studiendauer (in Semester) |
+| Tonsatz | 8 |
+| Komposition | 8 |
+| Klavier | 12 |
+| Korrepetition | 8 |
+| Orgel | 12 |
+| Cembalo | 12 |
+| Akkordeon | 12 |
+| Violine | 12 |
+| Viola | 12 |
+| Violinchello | 12 |
+| Kontrabass | 12 |
+| Gitarre | 12 |
+| Fagott | 12 |
+| Klarinette | 12 |
+| Oboe | 12 |
+| Querflöte | 12 |
+| Horn | 12 |
+| Posaune | 12 |
+| Saxophon | 12 |
+| Tuba | 12 |
+| Trompete | 12 |
+| Blockflöte | 12 |
+| Schlagwerk | 8 |
+| Sologesang | 12 |
+| Lied und Oratorium | 8 |
+| Oper | 8 |
+| Schauspiel | 8 |
+| Jazz-Intrumental | 8 |
+| Jazz-Gesang | 8 |
+| Jazztheorie/Arrangement | 8 |
+**11. Vienna Music Institute des Herrn Mag. Ernst Ritsch**
 | Hauptstudiengang | Studiendauer (in Semestern) |
 | Jazz- und Popularmusik | 8 |
 | Instrumental(Gesangs)pädagogik für Jazz- und Popularmusik | 8 |
