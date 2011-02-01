@@ -13,22 +13,29 @@ language_status: "official"
 # Bauarbeiterschutzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40123488","since":"2011-01-01","amended_by":"BGBl. II Nr. 416/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40125740","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
 
 **I. HAUPTSTÜCK**
 **Allgemeine Anforderungen und Maßnahmen**
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§1. (1) Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern bei Ausführung von Bauarbeiten aller Art. (2) Bauarbeiten sind Arbeiten zur Herstellung, Instandhaltung, Sanierung, Reparatur, Änderung und Beseitigung von baulichen Anlagen aller Art, einschließlich der hiefür erforderlichen Vorbereitungs- und Abschlußarbeiten. Bauarbeiten sind insbesondere auch Zimmerer-, Dachdecker-, Glaser-, Maler-, Anstreicher-, Spengler-, Fliesenleger-, Estrich-, Isolierarbeiten, und Gerüstbauarbeiten, Stahlbauarbeiten, Gas-, Wasser-, Heizungs-, Lüftungs- und Elektroinstallationsarbeiten, Sprengarbeiten, Abbrucharbeiten sowie Fassadenreinigungsarbeiten und Rauchfangkehrerarbeiten. Als Bauarbeiten gelten auch Erdarbeiten, wie Aufschüttungen, Auf- und Abgrabungen sowie die Herstellung von künstlichen Hohlräumen unterhalb der Erdoberfläche.
+§ 1. (1) Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern auf Baustellen im Sinn des § 2 Abs. 3 dritter Satz ASchG.
+(2) Folgende Bestimmungen dieser Verordnung gelten auch für die Beschäftigung von Arbeitnehmern auf auswärtigen Arbeitsstellen im Sinn des § 2 Abs. 3 letzter Satz ASchG:
+- 1. § 6 Abs. 2 zweiter Satz, Abs. 3, Abs. 7 und Abs. 8,
+- 2. §§ 7 bis 10,
+- 3. §§ 48 bis 54,
+- 3. §§ 87 bis 93,
+- 4. §§ 106, 108 und 109,
+- 5. § 157.
 (3) Diese Verordnung ist nicht auf Arbeiten anzuwenden, die durch die Tagbauarbeitenverordnung – TAV, BGBl. II Nr. 416/2010, in der jeweils geltenden Fassung, geregelt werden.
-(4) (Anm.: aufgehoben durch BGBl.II Nr.368/1998)
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 368/1998)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40109036","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40125741","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
 
 **Begriffsbestimmungen**
-§2. (1) Baustellen im Sinne dieser Verordnung sind jene Bereiche, in denen Arbeitnehmer Arbeiten nach §1 Abs.2 durchführen.
+§ 2. (1) Bauarbeiten sind Arbeiten zur Herstellung, Instandhaltung, Sanierung, Reparatur, Änderung und Beseitigung von baulichen Anlagen aller Art, einschließlich der hiefür erforderlichen Vorbereitungs- und Abschlußarbeiten. Bauarbeiten sind insbesondere auch Zimmerer-, Dachdecker-, Glaser-, Maler-, Anstreicher-, Spengler-, Fliesenleger-, Estrich-, Isolierarbeiten, und Gerüstbauarbeiten, Stahlbauarbeiten, Gas-, Wasser-, Heizungs-, Lüftungs- und Elektroinstallationsarbeiten, Sprengarbeiten, Abbrucharbeiten sowie Fassadenreinigungsarbeiten und Rauchfangkehrerarbeiten. Als Bauarbeiten gelten auch Erdarbeiten, wie Aufschüttungen, Auf- und Abgrabungen sowie die Herstellung von künstlichen Hohlräumen unterhalb der Erdoberfläche.
 (2) Fachkundige im Sinne dieser Verordnung sind Personen, die die erforderlichen fachlichen Kenntnisse und Berufserfahrungen besitzen und auch die Gewähr für eine gewissenhafte Durchführung der ihnen übertragenen Arbeiten bieten. Als fachkundige Personen im Sinne dieser Verordnung gelten fachkundige Organe von Anstalten des Bundes oder eines Bundeslandes, von staatlich autorisierten Anstalten, sowie Ziviltechniker oder Gewerbetreibende, jeweils im Rahmen ihrer Befugnisse. Als fachkundige Personen können auch Betriebsangehörige eingesetzt werden.
 (3) Soweit in dieser Verordnung personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
@@ -115,19 +122,19 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 (7) (Anm.: aufgehoben durch BGBl. II Nr. 313/2002)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40109038","since":"2010-01-01","amended_by":"BGBl. II Nr. 256/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40125742","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
 
 **Arbeitsplätze und Verkehrswege**
-§6. (1) Arbeitsplätze und die Zugänge zu diesen sowie sonstige Verkehrswege im Bereich der Baustelle sind ordnungsgemäß anzulegen und in einem solchen Zustand zu erhalten. Arbeitsplätze und Verkehrswege sind von Hindernissen und Abfällen freizuhalten. Sie müssen gegen herabfallende Gegenstände geschützt sein. Lagerungen sind nur soweit zulässig, als dadurch der für die Ausführung der Arbeiten unter Bedachtnahme auf die Grundsätze der Ergonomie erforderliche Raum und die für den Verkehr erforderliche Breite der Verkehrswege nicht beeinträchtigt werden.
+§ 6. (1) Arbeitsplätze und die Zugänge zu diesen sowie sonstige Verkehrswege im Bereich der Baustelle sind ordnungsgemäß anzulegen und in einem solchen Zustand zu erhalten. Arbeitsplätze und Verkehrswege sind von Hindernissen und Abfällen freizuhalten. Sie müssen gegen herabfallende Gegenstände geschützt sein. Lagerungen sind nur soweit zulässig, als dadurch der für die Ausführung der Arbeiten unter Bedachtnahme auf die Grundsätze der Ergonomie erforderliche Raum und die für den Verkehr erforderliche Breite der Verkehrswege nicht beeinträchtigt werden.
 (2) Standflächen sind unter Berücksichtigung der Art der auszuführenden Arbeiten ausreichend groß und tragsicher zu gestalten. Bei vereisten Stand- und Verkehrsflächen müssen geeignete Vorkehrungen getroffen werden, durch die eine Gefährdung der Arbeitnehmer verhindert wird.
-(3) Bauarbeiten dürfen an übereinanderliegenden Stellen nicht gleichzeitig ausgeführt werden, sofern nicht die unten liegenden Arbeitsplätze und Verkehrswege gegen herabfallende, abgleitende oder abrollende Gegenstände und Massen geschützt sind.
+(3) Arbeiten dürfen an übereinanderliegenden Stellen nicht gleichzeitig ausgeführt werden, sofern nicht die unten liegenden Arbeitsplätze und Verkehrswege gegen herabfallende, abgleitende oder abrollende Gegenstände und Massen geschützt sind.
 (4) Lotrechte Bewehrungsstäbe müssen an ihrem oberen Ende bügelförmig, zB mit Haken, ausgebildet sein. Ist aus arbeitstechnischen Gründen, wie bei Säulen mit engem Eisenabstand, diese bügelförmige Ausbildung nicht möglich, so sind geeignete Maßnahmen, wie Abdecken oder Umbiegen dieser Bewehrungsstäbe, zu treffen.
 (5) Während der in die Dunkelheit fallenden Arbeitsstunden oder bei nicht ausreichender natürlicher Belichtung müssen Arbeitsplätze und Verkehrswege ausreichend beleuchtet sein. Auf Arbeitsplätzen ohne natürliche Belichtung und auf Arbeitsplätzen, an denen während der Dunkelheit gearbeitet wird, muß für eine von der Beleuchtung unabhängige Notbeleuchtung, wie Akku-Handlampen, vorgesorgt sein. Die Notbeleuchtung muß die Umgebung zumindest so erhellen, daß die Arbeitnehmer die Arbeitsplätze und Verkehrswege sicher verlassen können.
 (6) Es ist dafür zu sorgen, daß alle Arbeitsplätze bei Gefahr schnell und sicher verlassen werden können. Fluchtwege und Ausgänge müssen in ausreichender Anzahl und in geeigneter Anordnung und Größe vorhanden sein. Fluchtwege und Notausgänge sind erforderlichenfalls entsprechend zu kennzeichnen. Türen von Notausgängen müssen in Fluchtrichtung aufschlagen. Schiebe- und Drehtüren sind als Notausgänge nicht zulässig.
 (7) Zum Erreichen von schwer zugänglichen Arbeitsplätzen und zur Durchführung von Arbeiten an diesen Plätzen müssen geeignete Einrichtungen verwendet werden, wie Arbeitskörbe, Hubarbeitsbühnen, mechanische Leitern oder Anlegeleitern. Zugangs- und Positionierungsverfahren unter Zuhilfenahme von Seilen dürfen nur angewendet werden, wenn die Ermittlung und Beurteilung der Gefahren ergeben hat, dass die Arbeit sicher durchgeführt werden kann und die Verwendung anderer Einrichtungen im Sinne des ersten Satzes nicht gerechtfertigt ist. Unter Berücksichtigung der Ergebnisse der Ermittlung und Beurteilung der Gefahren und insbesondere nach Maßgabe der Dauer der Arbeiten und der ergonomischen Beanspruchungen ist ein Arbeitssitz mit angemessenem Zubehör zur Verfügung zu stellen.
 (8) Bei Zugangs- und Positionierungsverfahren unter Zuhilfenahme von Seilen müssen folgende Bedingungen erfüllt sein:
 - 1. Das System muss mindestens zwei getrennt voneinander befestigte Seile umfassen, wobei eines als Zugangs-, Absenk- und Haltemittel (Arbeitsseil) und das andere als Sicherungsmittel (Sicherungsseil) dient. Wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass die Verwendung eines zweiten Seils wegen außergewöhnlicher Umstände eine größere Gefährdung bei den Arbeiten bewirken würde, ist abweichend davon die Verwendung eines einzigen Seils zulässig, sofern geeignete Maßnahmen zur Gewährleistung der Sicherheit der Arbeitnehmer getroffen worden sind.
-- 2. Zur Sicherung der Arbeitnehmer müssen geeignete Sicherheitsgeschirre verwendet werden. Diese Sicherheitsgeschirre müssen mit dem Sicherungsseil, oder auf Grund der gemäß Z1, 2. Satz getroffenen Maßnahmen mit einer anderen Einrichtung, die einen Absturz verhindert, wie einem Höhensicherungsgerät, verbunden sein.
+- 2. Zur Sicherung der Arbeitnehmer müssen geeignete Sicherheitsgeschirre verwendet werden. Diese Sicherheitsgeschirre müssen mit dem Sicherungsseil, oder auf Grund der gemäß Z 1, 2. Satz getroffenen Maßnahmen mit einer anderen Einrichtung, die einen Absturz verhindert, wie einem Höhensicherungsgerät, verbunden sein.
 - 3. Das Arbeitsseil muss mit sicheren Mitteln für das Aufseilen und Abseilen ausgerüstet sein; es muss ein selbstsicherndes System umfassen, das in den Fällen, in denen der Anwender die Kontrolle über seine Bewegungen verliert, einen Absturz verhindert. Das Sicherungsseil ist mit einer bewegungssynchron mitlaufenden beweglichen Absturzsicherung auszurüsten. Wenn die Ermittlung und Beurteilung der Gefahren dies rechtfertigt, ist es zulässig, die mit dem Sicherungsseil verbundene bewegliche Absturzsicherung nicht bewegungssynchron auszuführen.
 - 4. Arbeitssitze, die dazu bestimmt sind, auch entlang von Wänden bewegt zu werden, müssen so gestaltet sein, dass ein gefahrloses Bewegen möglich ist und Quetschstellen für die Beine vermieden werden.
 - 5. Werkzeug und anderes Zubehör, das von den Arbeitnehmern benutzt werden soll, sind am Sicherheitsgeschirr oder am Sitz oder unter Rückgriff auf andere angemessene Mittel zu befestigen.
@@ -136,47 +143,48 @@ in jedem Fall gesondert gemeldet werden, sofern die Arbeiten voraussichtlich lä
 (9) Arbeitsplätze an erhöhten oder tiefer liegenden Standorten müssen standsicher und stabil sein. Zu berücksichtigen sind dabei die Zahl der dort beschäftigten Arbeitnehmer/innen, die höchstmögliche Belastung und Verteilung der Lasten sowie etwaige äußere Einwirkungen. Wenn die tragenden und die sonstigen Teile dieser Arbeitsplätze selbst nicht standsicher sind, ist ihre Standsicherheit durch geeignete und sichere Befestigungsvorrichtungen zu gewährleisten, um jede zufällige bzw. ungewollte Ortsveränderung des gesamten bzw. eines Teils des Arbeitsplatzes zu verhindern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40112423","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40125743","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
 
 **Absturzgefahr**
-§7. (1) Bei Absturzgefahr sind Absturzsicherungen (§8), Abgrenzungen (§9) oder Schutzeinrichtungen (§10) anzubringen.
+§ 7. (1) Bei Absturzgefahr sind Absturzsicherungen (§ 8), Abgrenzungen (§ 9) oder Schutzeinrichtungen (§ 10) anzubringen.
 (2) Absturzgefahr liegt vor:
 - 1. bei Öffnungen und Vertiefungen im Fuß- oder Erdboden, wie Schächten, Kanälen, Gruben, Gräben und Künetten, bei Öffnungen in Geschoßdecken, wie Installationsöffnungen, oder in Dächern, wie Lichtkuppel- oder Sheddachöffnungen,
 - 2. an Arbeitsplätzen, Standplätzen und Verkehrswegen an oder über Gewässern oder anderen Stoffen, wenn die Gefahr des Versinkens besteht,
 - 3. an Wandöffnungen, an Stiegenläufen und -podesten sowie an Standflächen zur Bedienung oder Wartung von stationären Maschinen bei mehr als 1,00 m Absturzhöhe,
 - 4. an sonstigen Arbeitsplätzen, Standplätzen und Verkehrswegen bei mehr als 2,00 m Absturzhöhe.
-(3) Müssen zur Durchführung von Bauarbeiten Absturzsicherungen (§8), Abgrenzungen (§9) oder Schutzeinrichtungen (§10) entfernt werden, sind geeignete andere Schutzmaßnahmen zu treffen, wie die Verwendung von persönlichen Schutzausrüstungen. Nach Beendigung oder Unterbrechung solcher Arbeiten ist unverzüglich dafür zu sorgen, daß diese Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen wieder angebracht oder andere gleichwertige Schutzmaßnahmen getroffen werden.
-(4) Die Anbringung von Absturzsicherungen (§8) oder Schutzeinrichtungen (§10) kann entfallen, wenn der hiefür erforderliche Aufwand unverhältnismäßig hoch gegenüber dem Aufwand für die durchzuführende Arbeit ist. In diesen Fällen müssen die Arbeitnehmer entsprechend §30 sicher angeseilt sein.
+(3) Müssen zur Durchführung von Arbeiten Absturzsicherungen (§ 8), Abgrenzungen (§ 9) oder Schutzeinrichtungen (§ 10) entfernt werden, sind geeignete andere Schutzmaßnahmen zu treffen, wie die Verwendung von persönlichen Schutzausrüstungen. Nach Beendigung oder Unterbrechung solcher Arbeiten ist unverzüglich dafür zu sorgen, daß diese Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen wieder angebracht oder andere gleichwertige Schutzmaßnahmen getroffen werden.
+(4) Die Anbringung von Absturzsicherungen (§ 8) oder Schutzeinrichtungen (§ 10) kann entfallen, wenn der hiefür erforderliche Aufwand unverhältnismäßig hoch gegenüber dem Aufwand für die durchzuführende Arbeit ist. In diesen Fällen müssen die Arbeitnehmer entsprechend § 30 sicher angeseilt sein.
 (5) Werden Stockwerksdecken hergestellt oder werden von Stockwerksdecken aus die Wände errichtet, können
 - 1. bei Mauern über die Hand von der Stockwerksdecke aus zur Herstellung von Giebelmauern, Trempelwänden und Mauerwerksbänken bis zu einer Absturzhöhe von 7,00 m,
 - 2. bei sonstigen Arbeiten mit Blick zur Absturzkante bis zu einer Absturzhöhe von 5,00 m
-Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arbeiten von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. In diesem Fall kann auch die Sicherung der Arbeitnehmer durch Anseilen entfallen. Abs.2 Z1 bleibt unberührt.
+Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arbeiten von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern durchgeführt werden. In diesem Fall kann auch die Sicherung der Arbeitnehmer durch Anseilen entfallen. Abs. 2 Z 1 bleibt unberührt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40112424","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40125744","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
 
 **Absturzsicherungen**
-§8. (1) Geeignete Absturzsicherungen sind
+§ 8. (1) Geeignete Absturzsicherungen sind
 - 1. tragsichere und unverschiebbare Abdeckungen von Öffnungen und Vertiefungen oder
 - 2. Umwehrungen (Geländer) an den Absturzkanten, die aus Brust-, Mittel- und Fußwehren bestehen. Bei Wandöffnungen, Stiegenpodesten und Standflächen zur Bedienung oder Wartung von Maschinen bis zu einer Absturzhöhe von 2,00 m und bei Stiegenläufen können die Fußwehren entfallen.
 (2) Brust-, Mittel- und Fußwehren müssen aus widerstandsfähigem Material hergestellt und so befestigt sein, dass sie nicht unbeabsichtigt gelöst werden können. Werden Wehren aufgesteckt oder mit Klammern oder Nägeln befestigt, müssen sie derart angebracht sein, dass sie bei Belastung gegen die Stützen gedrückt werden. Die Befestigungselemente für Wehren, wie Steher, müssen den einwirkenden Kräften durch belastete Brust-, Mittel- und Fußwehren sicher standhalten.
-(2a) Die Oberkante von Brustwehren muss in voller Länge mindestens 1,00 m über der Standfläche liegen. Brust- und Mittelwehren müssen für eine waagrecht oder senkrecht nach oben gerichtete Kraft von 0,30 kN sowie eine senkrecht nach unten gerichtete Kraft von mindestens 1,25 kN (dies als außerordentlicher Lastfall), ansetzend jeweils an der ungünstigsten Stelle, bemessen sein. Sofern Brust- und Mittelwehren aus Brettern verwendet werden, müssen diese einen Mindestquerschnitt von 15x2,4cm aufweisen.
+(2a) Die Oberkante von Brustwehren muss in voller Länge mindestens 1,00 m über der Standfläche liegen. Brust- und Mittelwehren müssen für eine waagrecht oder senkrecht nach oben gerichtete Kraft von 0,30 kN sowie eine senkrecht nach unten gerichtete Kraft von mindestens 1,25 kN (dies als außerordentlicher Lastfall), ansetzend jeweils an der ungünstigsten Stelle, bemessen sein. Sofern Brust- und Mittelwehren aus Brettern verwendet werden, müssen diese einen Mindestquerschnitt von 15 x 2,4 cm aufweisen.
 (2b) Die Oberkante von Fußwehren muss mindestens 15 cm über der Standfläche liegen. Die Unterkante muss möglichst dicht mit der Standfläche abschließen. Fußwehren müssen für eine waagrecht gerichtete Kraft von mindestens 0,15 kN, ansetzend an der ungünstigsten Stelle, bemessen sein.
 (2c) Mittelwehren müssen zwischen Brustwehren und Fußwehren derart angebracht werden, dass die lichten Abstände zwischen den Wehren nicht mehr als 47 cm betragen.
 (3) Ketten dürfen als Wehren nicht verwendet werden. Seile als Wehren sind nur im Stahlbau sowie im Turm- und Schornsteinbau zulässig. Werden dabei zur Augenausbildung Backenzahnklemmen verwendet, sind mindestens drei Backenzahnklemmen anzuordnen, wobei die Klemmbacken jeweils am auf Zug beanspruchten Teil des Seiles anzuordnen sind.
-(4) Abweichend von Abs.1 Z2 und Abs.2 gilt bei Fensteröffnungen ein Parapet mit einer Höhe von mindestens 85 cm als geeignete Absturzsicherung.
+(4) Abweichend von Abs. 1 Z 2 und Abs. 2 gilt bei Fensteröffnungen ein Parapet mit einer Höhe von mindestens 85 cm als geeignete Absturzsicherung.
+(5) Auf auswärtigen Arbeitsstellen gelten abweichend von Abs. 1 Z 2 auch Umwehrungen als ausreichend, die dem § 11 Abs. 3 der Arbeitsstättenverordnung entsprechen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12108439","since":"1995-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40125745","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
 
 **Abgrenzungen**
-§9. (1) Anstelle von Absturzsicherungen nach §8 sind stabile Abgrenzungen durch Brustwehren aus Holz, Metallrohr, gespannten Seilen oder Ketten zulässig.
+§ 9. (1) Anstelle von Absturzsicherungen nach § 8 sind stabile Abgrenzungen durch Brustwehren aus Holz, Metallrohr, gespannten Seilen oder Ketten zulässig.
 (2) Eine Abgrenzung ist nur auf Flächen bis 20 Grad Neigung zulässig.
 (3) Abgrenzungen sind anzuordnen
 - 1. bei Balkonen oder Loggien an der Zutrittsöffnung zum Balkon oder zur Loggia,
 - 2. in den übrigen Fällen in einem Abstand von ca. 2 m zur Absturzkante.
-(4) Der Bereich zwischen Abgrenzung und Absturzkante darf nur betreten werden, wenn dies aus arbeitstechnischen Gründen erforderlich ist. In diesem Fall müssen die Arbeitnehmer entsprechend §30 sicher angeseilt sein.
-(5) Für die Abgrenzung gelten die Regelungen des §8 Abs.2 betreffend Brustwehren mit der Maßgabe, daß die Brustwehren in mindestens 1,00 m und höchstens 1,20 m Höhe über den Arbeitsplätzen oder Verkehrswegen anzubringen sind.
+(4) Der Bereich zwischen Abgrenzung und Absturzkante darf nur betreten werden, wenn dies aus arbeitstechnischen Gründen erforderlich ist. In diesem Fall müssen die Arbeitnehmer entsprechend § 30 sicher angeseilt sein.
+(5) Für die Abgrenzung gelten die Regelungen des § 8 Abs. 2 und 2a betreffend Brustwehren mit der Maßgabe, daß die Brustwehren in mindestens 1,00 m und höchstens 1,20 m Höhe über den Arbeitsplätzen oder Verkehrswegen anzubringen sind.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12108440","since":"1995-01-01"} -->
@@ -1330,10 +1338,10 @@ vorhanden sind.
 (9) Gerüste, die sich im Bereich von Gleisanlagen befinden, müssen so aufgestellt sein, daß sie von Schienenfahrzeugen nicht erfaßt werden können. Die Gerüste müssen so bemessen und aufgestellt sein, daß ihre Standsicherheit auch durch vorbeifahrende Schienenfahrzeuge nicht gefährdet ist.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12108539","since":"1995-01-01"} -->
+<!-- {"label":"§ 109","id":"NOR40125746","since":"2011-02-01","amended_by":"BGBl. II Nr. 3/2011"} -->
 
 **Bau- und Erhaltungsarbeiten auf Straßen mit Fahrzeugverkehr**
-§109. (1) Bau- und Erhaltungsarbeiten auf Straßen mit Fahrzeugverkehr dürfen nur durchgeführt werden, wenn geeignete Verkehrssicherungsmaßnahmen, wie Verkehrszeichen und Absperreinrichtungen, im Einvernehmen mit der für die Verkehrssicherheit zuständigen Behörde festgelegt und angebracht werden. Die auf der Baustelle beschäftigten Arbeitnehmer sind entsprechend der Straßenverkehrsordnung1960, BGBl. Nr.159, in der jeweils geltenden Fassung, vor dem Fahrzeugverkehr zu schützen.
+§ 109. (1) Bau und Erhaltungsarbeiten auf Straßen mit Fahrzeugverkehr dürfen nur durchgeführt werden, wenn die zum Schutz der Arbeitnehmer vor dem Fahrzeugverkehr erforderlichen Maßnahmen, insbesondere Verkehrssicherungsmaßnahmen wie die Anbringung von Verkehrszeichen und Absperreinrichtungen, im Einklang mit den verkehrsrechtlichen Vorschriften getroffen sind.
 (2) Die bei Bau- und Erhaltungsarbeiten auf Straßen mit Fahrzeugverkehr beschäftigten Arbeitnehmer müssen mit geeigneter Warnbekleidung ausgestattet sein.
 
 ## § 110
