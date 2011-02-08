@@ -40,7 +40,7 @@ Die Höhe der Landesumlage wird für die Jahre 2011, 2012 und 2013 mit 7,6 % der
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40010012","since":"2010-02-05","amended_by":"LGBl. Nr. 15/2010"} -->
+<!-- {"label":"§ 5","id":"LBG40011832","since":"2011-02-08","amended_by":"LGBl. Nr. 12/2011"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
@@ -49,3 +49,4 @@ Die Höhe der Landesumlage wird für die Jahre 2011, 2012 und 2013 mit 7,6 % der
 (4) § 2 in der Fassung der Novelle LGBl. Nr. 38/2008 tritt mit 1. Jänner 2008 in Kraft.
 (5) § 2 in der Fassung der Novelle LGBl. Nr. 18/2009 tritt mit 1. Jänner 2009 in Kraft.
 (6) § 2 sowie § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 15/2010 treten mit 1. Jänner 2010 in Kraft.
+(7) § 2 in der Fassung der Novelle LGBl. Nr. 12/2011 tritt mit 1. Jänner 2011 in Kraft.
