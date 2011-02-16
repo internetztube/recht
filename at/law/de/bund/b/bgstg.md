@@ -164,12 +164,12 @@ language_status: "official"
 § 18. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40124798","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40126135","since":"2011-02-16","amended_by":"BGBl. I Nr. 7/2011"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
-(1a) § 5 Abs. 3, § 9 Abs. 2, § 10 Abs. 3, § 11 und § 20 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2008 treten mit 1. Mai 2008 in Kraft.
-(1b) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2010 tritt mit 1. August 2010 in Kraft.
+(1a) § 5 Abs. 3, § 9 Abs. 2, § 10 Abs. 3, § 11 und § 20 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2008 treten mit 1. Mai 2008 in Kraft..
+(1b) § 4 und § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2011 treten mit 1. März 2011 in Kraft.
 (1c) § 8 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (2) Die Bestimmungen dieses Bundesgesetzes hinsichtlich baulicher Barrieren im Zusammenhang mit Bauwerken, die auf Grund einer vor dem 1. Jänner 2006 erteilten Baubewilligung errichtet wurden, sind bis zum 31. Dezember 2015 nur insoweit anzuwenden, als eine bauliche Barriere rechtswidrig errichtet wurde.
 (3) Die Bestimmungen dieses Bundesgesetzes hinsichtlich Barrieren im Zusammenhang mit Verkehrsanlagen, Verkehrseinrichtungen und Schienenfahrzeugen, die vor dem 1. Jänner 2006 auf Grund der entsprechenden gesetzlichen Bestimmungen genehmigt bzw. bewilligt wurden, sind bis zum 31. Dezember 2015 nur insoweit anzuwenden, als eine Barriere rechtswidrig errichtet wurde.
