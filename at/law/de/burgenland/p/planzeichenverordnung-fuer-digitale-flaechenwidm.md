@@ -37,13 +37,17 @@ Die Entwicklung neuer Planzeichen darf nur durch das Amt der Burgenländischen L
 (3) Jede Änderung des Digitalen Flächenwidmungsplanes samt den dazugehörigen Erläuterungen ist auf einem neuen Datenträger mit dem gesamten Digitalen Flächenwidmungsplan einer Gemeinde der Landesregierung vorzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40009263","since":"2009-04-18"} -->
+<!-- {"label":"§ 3","id":"LBG40011866","since":"2011-02-24","amended_by":"LGBl. Nr. 17/2011"} -->
 
+**§ 3**
 **In-Kraft-Treten**
-§3. (1) Mit dem In-Kraft-Treten der Verordnung, LGBl. Nr.33/2009, tritt die Planzeichenverordnung für Flächenwidmungspläne, LGBl. Nr.105/2002, in der Fassung der Verordnung LGBl. Nr.110/2002, außer Kraft.
-(2) Für jene Gemeinden, deren Flächenwidmungspläne zum Zeitpunkt des In-Kraft-Tretens dieser Verordnung noch nicht auf den Digitalen Flächenwidmungsplan umgestellt wurden, ist bis zur digitalen Umstellung die Planzeichenverordnung für Flächenwidmungspläne, LGBl. Nr.105/2002, in der Fassung der Verordnung LGBl. Nr.110/2002, anzuwenden.
+(1) Mit dem In-Kraft-Treten der Verordnung, LGBl. Nr. 33/2009, tritt die Planzeichenverordnung für Flächenwidmungspläne, LGBl. Nr. 105/2002, in der Fassung der Verordnung LGBl. Nr. 110/2002, außer Kraft.
+(2) Für jene Gemeinden, deren Flächenwidmungspläne zum Zeitpunkt des In-Kraft-Tretens dieser Verordnung noch nicht auf den Digitalen Flächenwidmungsplan umgestellt wurden, ist bis zur digitalen Umstellung die Planzeichenverordnung für Flächenwidmungspläne, LGBl. Nr. 105/2002, in der Fassung der Verordnung LGBl. Nr. 110/2002, anzuwenden.
+(3) Hinsichtlich des In-Kraft-Tretens der Verordnung LGBl. Nr. 17/2011 wird Folgendes festgelegt:
+- 1. Die Verordnung tritt mit dem der Verlautbarung folgenden Tag in Kraft.
+- 2. Die in § 1 Abs. 4 genannte Anlage bildet einen wesentlichen Bestandteil dieser und wird gemäß § 6 des Bgld. Verlautbarungsgesetzes 1990 verlautbart. Sie ist während der Dauer der Wirksamkeit der Verordnung bei allen Bezirkshauptmannschaften und Magistraten des Landes Burgenland sowie bei der für die Vollziehung des Burgenländischen Raumplanungsgesetzes zuständigen Dienststelle des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Unabhängig von dieser Kundmachung ist die Anlage auch im Internet unter http://e-government.bgld.gv.at/landesrecht abrufbar.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40009264","since":"2009-04-18"} -->
+<!-- {"label":"Anl. 1","id":"LBG40013704","since":"2011-02-24","amended_by":"LGBl. Nr. 17/2011"} -->
 
-Anlage nicht darstellbar
+**Anlage**
