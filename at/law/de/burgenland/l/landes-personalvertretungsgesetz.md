@@ -13,65 +13,61 @@ language_status: "official"
 # Burgenländisches Landes-Personalvertretungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12006169","since":"1996-04-01","amended_by":"LGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 1","id":"LBG40011878","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Geltungsbereich**
 **§ 1**
-(1) Für die Bediensteten aller Dienststellen des Landes Burgenland wird eine Personalvertretung eingerichtet. Bedienstete sind alle in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zum Land Burgenland stehenden Personen.
+(1) Für die Bediensteten aller Dienststellen des Landes Burgenland wird eine Personalvertretung eingerichtet. Bedienstete im Sinne dieses Gesetzes sind
+- 1. Landesbeamte des Dienststandes,
+- 2. Personen, die in einem privatrechtlichen Dienstverhältnis zum Land stehen,
+- 3. Lehrlinge des Landes.
 (2) Von den Bestimmungen des Abs. 1 sind ausgenommen:
 - a) die Bediensteten, die in Betrieben tätig sind,
-- b) die Landeslehrer, die unter die Bestimmungen des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, zuletzt geändert durch das Bundesgesetz, BGBl. Nr. 522/1995, fallen.
+- b) die Landeslehrer, die unter die Bestimmungen des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, zuletzt geändert durch das Bundesgesetz, BGBl. Nr. 153/2009, fallen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12002311","since":"1980-06-01"} -->
+<!-- {"label":"§ 2","id":"LBG40011879","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Aufgaben der Personalvertretung**
 **§ 2**
-(1) Die Personalvertretung ist nach Maßgabe der Bestimmungen dieses Gesetzes berufen, die beruflichen, wirtschaftlichen, sozialen, kulturellen und gesundheitlichen Interessen der Bediensteten zu wahren und zu fördern. Sie hat in Erfüllung dieser Aufgaben dafür einzutreten, daß die zugunsten der Bediensteten geltenden Gesetze, Verordnungen, Verträge, Dienstordnungen, Erlässe und Verfügungen eingehalten und durchgeführt werden. Vor Erlassung von Gesetzen und Verordnungen, die die Interessen der Dienstnehmer berühren, ist die Personalvertretung zu hören.
+(1) Die Personalvertretung ist nach Maßgabe der Bestimmungen dieses Gesetzes berufen, die beruflichen, wirtschaftlichen, sozialen, kulturellen und gesundheitlichen Interessen der Bediensteten zu wahren und zu fördern. Sie hat in Erfüllung dieser Aufgaben dafür einzutreten, daß die zugunsten der Bediensteten geltenden Gesetze, Verordnungen, Verträge, Dienstordnungen, Erlässe und Verfügungen eingehalten und durchgeführt werden. Vor Erlassung von Gesetzen und Verordnungen, die die Interessen der Bediensteten berühren, ist die Personalvertretung zu hören.
 (2) Die Personalvertretung hat sich bei ihrer Tätigkeit von dem Grundsatz leiten zu lassen, den Bediensteten unter Bedachtnahme auf das öffentliche Wohl zu dienen. Sie hat dabei auf die Erfordernisse eines geordneten, zweckmäßigen und wirtschaftlichen Dienstbetriebes Rücksicht zu nehmen.
 (3) Der Aufgabenbereich anderer gesetzlicher und auf freiwilliger Mitgliedschaft beruhender Berufsvereinigungen, insbesondere des Österreichischen Gewerkschaftsbundes, wird durch dieses Gesetz nicht berührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12002312","since":"1980-06-01"} -->
+<!-- {"label":"§ 3","id":"LBG40011880","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Organe**
 **§ 3**
-(1) Organe der Bediensteten sind nach Maßgabe folgender Bestimmungen:
+(1) Organe der Personalvertretung sind nach Maßgabe folgender Bestimmungen:
 - a) die Dienststellenversammlung;
 - b) der Dienststellenausschuß (Vertrauenspersonen);
 - c) der Landespersonalausschuß;
 - d) der Dienststellen- (Landes) Wahlausschuß.
-(2) Die in Abs. 1 angeführten Organe der Bediensteten bilden die Personalvertretung. Personalvertreter im Sinne dieses Gesetzes sind die Mitglieder der Dienststellenausschüsse und des Landespersonalausschusses sowie die Vertrauenspersonen.
+(2) Die in Abs. 1 angeführten Organe bilden die Personalvertretung. Personalvertreter im Sinne dieses Gesetzes sind die Mitglieder der Dienststellenausschüsse und des Landespersonalausschusses sowie die Vertrauenspersonen.
 (3) Der Wirkungsbereich der Dienststellenversammlung und des Dienststellenausschusses (der Vertrauenspersonen) erstreckt sich auf die Bediensteten jener Dienststelle (§ 4), bei der der Dienststellenausschuß errichtet ist oder bei der die Vertrauensperson gewählt wurde.
 (4) Der Wirkungsbereich des Landespersonalausschusses erstreckt sich auf die Bediensteten aller Dienststellen des Landes.
 (5) Die Gesamtheit der vom Landespersonalausschuß vertretenen Bediensteten besitzt im Rahmen des gesetzlichen Wirkungsbereiches Rechtspersönlichkeit. Die gesetzliche Vertretung obliegt dem Obmann des Landespersonalausschusses.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12002313","since":"1980-06-01"} -->
+<!-- {"label":"§ 4","id":"LBG40011881","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Dienststellen**
 **§ 4**
-(1) Dienststellen im Sinne dieses Gesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen des Landes, die nach ihrem organisatorischen Aufbau eine verwaltungsmäßige oder betriebstechnische Einheit darstellen.
-(2) Dienststellen im Sinne des Abs. 1 sind insbesondere
-- a) das Amt der Landesregierung;
-- b) die Bezirkshauptmannschaften;
-- c) die Baubezirksämter;
-- d) die Landeswasserbaubezirksämter einschließlich der Außenstellen;
-- e) die Außenstelle des Amtes der Bgld. Landesregierung, Abteilung XIII/5-Güterwege;
-- f) die Biologische Station Illmitz.
+Dienststellen im Sinne dieses Gesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen des Landes, die nach ihrem organisatorischen Aufbau eine verwaltungsmäßige oder betriebstechnische Einheit darstellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12002314","since":"1980-06-01"} -->
+<!-- {"label":"§ 5","id":"LBG40011882","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Zusammenfassung oder Trennung von Dienststellen**
 **§ 5**
-(1) Für zwei oder mehrere Dienststellen können gemeinsame Organe der Dienstnehmerschaft, für besonders große und organisatorisch trennbare und für örtlich getrennt untergebrachte Dienststellen können mehrere Organe gebildet werden, wenn dies unter Berücksichtigung der personalmäßigen Struktur der Dienststellen der Wahrung der Interessen der Bediensteten am besten entspricht; hiebei ist dafür zu sorgen, daß für Dienststellen mit weniger als fünf Bediensteten mit anderen Dienststellen gemeinsame Organe geschaffen werden.
+(1) Für zwei oder mehrere Dienststellen können gemeinsame Organe der Personalvertretung, für besonders große und organisatorisch trennbare und für örtlich getrennt untergebrachte Dienststellen können mehrere Organe gebildet werden, wenn dies unter Berücksichtigung der personalmäßigen Struktur der Dienststellen der Wahrung der Interessen der Bediensteten am besten entspricht; hiebei ist dafür zu sorgen, daß für Dienststellen mit weniger als fünf Bediensteten mit anderen Dienststellen gemeinsame Organe geschaffen werden.
 (2) Für welche Dienststellen ein gemeinsames und für welche Dienststellen mehrere Organe gebildet werden, hat der Landespersonalausschuß nach Anhörung der betroffenen Dienststellenausschüsse im Einvernehmen mit der Landesregierung zu bestimmen.
 (3) Wird für zwei oder mehrere Dienststellen ein gemeinsames Organ oder werden für eine Dienststelle mehrere Organe gebildet, so gelten die zusammengefaßten bzw. getrennten Dienststellen als eine Dienststelle. Wer im Sinne dieses Gesetzes als Leiter der zusammengefaßten Dienststelle (Dienststellenteile) gilt, hat der Landespersonalausschuß nach Anhörung der betroffenen Dienststellenausschüsse im Einvernehmen mit der Landesregierung zu bestimmen.
 (4) Die Zusammenfassung oder Trennung von Dienststellen ist öffentlich, jedenfalls aber an den Amtstafeln der betroffenen Dienststellen vom Landespersonalausschuß kundzumachen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12002315","since":"1980-06-01"} -->
+<!-- {"label":"§ 6","id":"LBG40011883","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Dienststellenversammlung**
 **§ 6**
@@ -84,7 +80,7 @@ language_status: "official"
 (4) Eine Dienststellenversammlung ist binnen zwei Wochen auch einzuberufen, wenn mehr als ein Drittel der Bediensteten oder ein Drittel der Mitglieder des Dienststellenausschusses unter Angabe des Grundes die Einberufung verlangt.
 (5) Im Falle der Funktionsunfähigkeit des Dienststellenausschusses (Vertrauenspersonen) oder wenn ein Dienststellenausschuß (Vertrauenspersonen) noch nicht besteht, ist die Dienststellenversammlung von dem an Lebensjahren ältesten stimmberechtigten Bediensteten einzuberufen. Unterläßt dieser die Einberufung, so obliegt die Einberufung dem jeweils nächstältesten stimmberechtigten Bediensteten.
 (6) Den Vorsitz in der Dienststellenversammlung führt der Obmann des Dienststellenausschusses oder im Falle seiner Verhinderung dessen Stellvertreter, in Dienststellen, in denen keine Dienststellenausschüsse zu bilden sind (§ 28 Abs. 1) die Vertrauensperson, wenn zwei Vertrauenspersonen gewählt wurden, die an Lebensjahren ältere Vertrauensperson. Im Falle der Funktionsunfähigkeit des Dienststellenausschusses (Vertrauenspersonen) oder wenn ein Dienststellenausschuß (Vertrauenspersonen) noch nicht besteht, führt den Vorsitz in der Dienststellenversammlung der an Lebensjahren älteste stimmberechtigte Bedienstete.
-(7) Die Dienststellenversammlung ist tunlichst ohne Störung des Dienstbetriebes durchzuführen. Jenen Bediensteten, die nicht zur Aufrechterhaltung des notwendigen Dienstbetriebes (Journaldienstes) erforderlich sind, ist die Teilnahme an der Dienststellenversammlung zu ermöglichen.
+(7) Die Dienststellenversammlung ist tunlichst ohne Störung des Dienstbetriebes durchzuführen. Jenen Bediensteten, die nicht zur Aufrechterhaltung des notwendigen Dienstbetriebes (Journaldienstes) erforderlich sind, ist die Teilnahme an der Dienststellenversammlung zu ermöglichen. Den Mitgliedern des Landespersonalausschusses und des Dienststellenausschusses ist die Teilnahme an der Dienststellenversammlung jedenfalls zu ermöglichen.
 (8) Die Dienststellenversammlung ist nicht öffentlich.
 (9) In der Dienststellenversammlung ist jeder wahlberechtigte Bedienstete (§ 13 Abs. 2) stimmberechtigt. Der Dienststellenausschuß (Vertrauenspersonen) kann zur Auskunfterteilung sowohl Vertreter der Berufsvereinigungen im Sinne des § 2 Abs. 3 als auch Vertreter der Verwaltung zur Dienststellenversammlung einladen.
 (10) Bei zusammengefaßten Dienststellen (§ 5) oder bei Dienststellen, deren Angehörige nicht gleichzeitig Dienst versehen (Schicht- oder Wechseldienst), kann zur Behandlung von Berichten des Dienststellenausschusses (Vertrauenspersonen) gemäß Abs. 2 lit. a die Dienststellenversammlung auch geteilt durchgeführt werden (Teildienststellenversammlung). Bei der Einberufung von Teildienststellenversammlungen ist vorzusorgen, daß allen Bediensteten der Dienststelle die Teilnahme an einer Teildienststellenversammlung möglich ist. Wird die Dienststellenversammlung geteilt durchgeführt, so sind die Bediensteten nur zur Teilnahme an einer Teildienststellenversammlung berechtigt.
@@ -102,11 +98,11 @@ language_status: "official"
 (3) Bei Anwendung der Abs. 1 und 2 ist die Anzahl der Bediensteten der Dienststelle am Tage der Ausschreibung der Wahl maßgebend. Hiebei sind jene Bediensteten nicht zu berücksichtigen, die dienstzugeteilt sind. Diese Bediensteten sind der Zahl der Bediensteten jener Dienststelle zuzurechnen, der sie angehören. Eine Änderung der Zahl der Bediensteten der Dienststellen ist auf die Anzahl der Mitglieder des Dienststellenausschusses während dessen Tätigkeitsdauer ohne Einfluß.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12006170","since":"1996-04-01","amended_by":"LGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 8","id":"LBG40011884","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Wirkungsbereich des Dienststellenausschusses**
 **§ 8**
-(1) Dem Dienststellenausschuß obliegt die Wahrnehmung all jener im § 2 umschriebenen Angelegenheiten, die nicht ausdrücklich anderen Organen der Dienstnehmerschaft vorbehalten sind und zu deren Entscheidung der Leiter der Dienststelle, für die Dienststelle „Amt der Landesregierung“ ein Abteilungsvorstand, nach den Vorschriften des Dienst- und Organisationsrechtes zuständig ist.
+(1) Dem Dienststellenausschuß obliegt die Wahrnehmung all jener im § 2 umschriebenen Angelegenheiten, die nicht ausdrücklich anderen Organen der Personalvertretung vorbehalten sind und zu deren Entscheidung der Leiter der Dienststelle, für die Dienststelle „Amt der Landesregierung“ ein Abteilungsvorstand, nach den Vorschriften des Dienst- und Organisationsrechtes zuständig ist.
 (2) Dem Dienststellenausschuß obliegt insbesondere die Mitwirkung
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung;
 - b) bei Maßnahmen, die im Interesse der Gesundheit der Bediensteten gelegen sind;
@@ -127,9 +123,16 @@ Verwendung (Funktion);
 - b) sofern dies von einem Bediensteten für seine Person verlangt wird, diesen in Einzelpersonalangelegenheiten, und zwar auch in Fällen, in denen sich der Bedienstete nicht auf ein ihm aus dem Dienstverhältnis zustehendes Recht berufen kann, zu vertreten;
 - c) an der Besichtigung von Dienststellen durch behördliche Organe, sofern diese nicht Kontrollen des Dienstbetriebes dient, teilzunehmen. Die Dienststellenausschüsse sind vor solchen Besichtigungen rechtzeitig in Kenntnis zu setzen;
 - d) in den Angelegenheiten des § 26 tätig zu werden.
+(6) Bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Bedienstetenschutz nach § 8 Abs. 2 lit. a sind dem jeweils zuständigen Dienststellenausschuss
+- 1. Zugang zu den Sicherheits- und Gesundheitsschutzdokumenten sowie zu den Aufzeichnungen und Berichten über Dienst- und Arbeitsunfälle zu gewähren,
+- 2. die Unterlagen betreffend die Erkenntnisse auf dem Gebiet der Arbeitsgestaltung zur Verfügung zu stellen,
+- 3. die Ergebnisse von Messungen und Untersuchungen betreffend gefährliche Arbeitsstoffe und Lärm sowie die Ergebnisse sonstiger Messungen und Untersuchungen, die mit dem Bedienstetenschutz in Zusammenhang stehen, zur Verfügung zu stellen und
+- 4. die Aufzeichnungen betreffend Arbeitsstoffe und Lärm zur Verfügung zu stellen.
+Der Dienststellenausschuss ist unverzüglich über Grenzwertüberschreitungen sowie deren Ursachen und über die getroffenen Maßnahmen schriftlich zu informieren.
+(7) Der Dienststellenausschuss kann seine Befugnisse nach Abs. 6 Z 1 bis 4 an die Sicherheitsvertrauenspersonen der Dienststelle übertragen. Der Beschluss ist den Sicherheitsvertrauenspersonen und dem Dienststellenleiter unverzüglich schriftlich mitzuteilen und wird mit der Verständigung des Dienststellenleiters rechtswirksam.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12002317","since":"1980-06-01"} -->
+<!-- {"label":"§ 9","id":"LBG40011885","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Landespersonalausschuß**
 **§ 9**
@@ -152,9 +155,11 @@ mitzuwirken sowie
 - n) den Landeswahlausschuß und die Dienststellenwahlausschüsse zu bestellen (§§ 14 und 15),
 - o) bei der Erstellung des Stellenplanes sowie
 - p) in den Fällen des § 26 tätig zu werden.
-(3) Dem Landespersonalausschuß ist mitzuteilen:
+(3) Dem Landespersonalausschuß ist schriftlich mitzuteilen:
 - a) die Aufnahme, Dienstzuteilung oder die Versetzung eines Bediensteten, und zwar bevor eine solche Verfügung getroffen wird, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginnes,
-- b) die Erstattung einer Disziplinaranzeige oder die Erlassung einer Disziplinarverfügung und die Art der Beendigung des Disziplinarverfahrens.
+- b) die Erstattung einer Disziplinaranzeige oder die Erlassung einer Disziplinarverfügung und die Art der Beendigung des Disziplinarverfahrens,
+- c) in jedem Kalenderjahr mindestens einmal das Personalverzeichnis oder die automationsunterstützt aufgezeichneten Bedienstetendaten im Umfang der im Personalverzeichnis enthaltenen Daten.
+(4) Dem Landespersonalausschuss ist der Tätigkeits- und Wahrnehmungsbericht der Bedienstetenschutzkommission unverzüglich nach der Beschlussfassung durch die Landesregierung zur Kenntnis zu bringen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12002318","since":"1980-06-01"} -->
@@ -178,32 +183,30 @@ mitzuwirken sowie
 (2) Die Bestimmungen des § 10 Abs. 7 gelten mit der Maßgabe, daß die Entscheidung nach Anhörung des Landespersonalausschusses in Form einer Dienstanweisung an das nach den Vorschriften des Dienst- und Organisationsrechtes zuständige nachgeordnete Organ zu erfolgen hat.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12002320","since":"1980-06-01"} -->
+<!-- {"label":"§ 12","id":"LBG40011886","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Akteneinsicht**
 **§ 12**
 (1) Den Personalvertretern und den Mitgliedern der Wahlausschüsse ist die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Erfüllung der der Personalvertretung übertragenen Aufgaben erforderlich ist.
-(2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden, Meldungen, Berichte u. dgl.), deren Einsichtnahme durch die Personalvertreter eine Schädigung berechtigter Interessen eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörden herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde. Die Einsichtnahme in einen Personalakt darf nur mit Zustimmung des betroffenen Bediensteten erfolgen.
+(2) Von der Akteneinsicht ausgenommen sind Aktenbestandteile, deren Einsichtnahme durch die Personalvertreter eine Schädigung berechtigter Interessen eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörden herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde. Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Bedienstetendaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12006171","since":"1996-04-01","amended_by":"LGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 13","id":"LBG40011887","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Berufung der Mitglieder der Dienststellenausschüsse (des Landespersonalausschusses)**
 **§ 13**
-(1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von fünf Jahren - vom Tag der Wahl an gerechnet - berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
-(2) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 3 vorliegt, jene Bediensteten, die am Tag der Wahlausschreibung Bedienstete des Dienststandes sind und in einem aktiven Dienstverhältnis stehen, Teilbeschäftigte jedoch nur, wenn das Ausmaß der Dienstverpflichtung bei einer Dienststelle am Tag der Wahlausschreibung mindestens die Hälfte der vollen Dienstverpflichtung beträgt.
+(1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von sechs Jahren - vom Tag der Wahl an gerechnet - berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
+(2) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 3 vorliegt, jene Bediensteten im Sinne des § 1, die am Tag der Wahlausschreibung dem Landesdienst angehören oder Lehrlinge des Landes sind.
 (3) Vom Wahlrecht sind Bedienstete ausgeschlossen, die vom Wahlrecht in den Landtag ausgeschlossen sind, wobei der Nichtbesitz der österreichischen Staatsbürgerschaft und ein außerhalb des Burgenlandes gelegener Wohnsitz unerheblich sind.
-Vom Wahlrecht sind weiters ausgeschlossen Kollektivvertragsbedienstete des Landes, die nach dem Arbeitsverfassungsgesetz berechtigt sind, einen Betriebsrat zu wählen.
 (4) Zur Wahl des Dienststellenausschusses sind jene Bediensteten berechtigt, die am Tage der Wahlausschreibung der Dienststelle angehören, deren Dienststellenausschuß gewählt wird.
 (5) Wählbar sind alle wahlberechtigten Bediensteten, die am Tage der Ausschreibung der Wahl
 - 1. volljährig sind und
   - 2. a) die österreichische Staatsbürgerschaft oder
-  - b) die Staatsangehörigkeit eines Landesbesitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern).
-Im Fall der Z 2 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest einen Bediensteten in gemäß § 42 a BDG 1979, BGBl. Nr. 333, oder § 6 b des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, jeweils in der für die Landesbediensteten geltenden Fassung, Inländern vorbehaltener Verwendung umfaßt.
+  - b) die Staatsangehörigkeit eines Landes besitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern).
+Im Fall der Z 2 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest einen Bediensteten in gemäß § 44 LBDG 1997, LGBl. Nr. 17/1998, in der jeweils geltenden Fassung, oder § 6c des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, in der für die Landesvertragsbediensteten jeweils geltenden Fassung, Inländern vorbehaltener Verwendung umfaßt.
 (6) Von der Wählbarkeit sind ausgeschlossen:
 - a) die Mitglieder der Bundesregierung, die Staatssekretäre, der Präsident und der Vizepräsident des Rechnungshofes sowie die Mitglieder einer Landesregierung,
-- b) Bedienstete, denen eine Leiterfunktion übertragen worden ist (Landesamtsdirektor, Landesamtsdirektorstellvertreter, Abteilungsvorstände, Dienststellenleiter),
-- c) Bedienstete, über die eine über die Disziplinarstrafe des Verweises hinausgehende Disziplinarstrafe verhängt wurde, auf die Dauer von 3 Jahren nach Rechtskraft des Disziplinarerkenntnisses oder der Disziplinarverfügung.
+- b) Bedienstete, denen eine Leiterfunktion übertragen worden ist (Landesamtsdirektor, Landesamtsdirektorstellvertreter, Abteilungsvorstände, Dienststellenleiter).
 (7) Auf die Berufung der Mitglieder des Landespersonalausschusses sind die Bestimmungen der Abs. 1 bis 6 mit der Maßgabe sinngemäß anzuwenden, daß ein Bediensteter, der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Landespersonalausschusses nur ein Stimmrecht besitzt.
 
 ## § 14
@@ -241,12 +244,12 @@ Die Bestimmungen des § 19 finden auf den Dienststellen (Landes-)wahlausschuß m
 Für die Geschäftsführung der Dienststellenwahlausschüsse und des Landeswahlausschusses gelten die Bestimmungen über die Geschäftsführung der Dienststellenausschüsse und des Landespersonalausschusses (§ 20) sinngemäß.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12006172","since":"1996-04-01","amended_by":"LGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 18","id":"LBG40011888","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Durchführung der Wahl der Personalvertreter**
 **§ 18**
 (1) Die Wahl der Dienststellenausschüsse und des Landespersonalausschusses ist vom Landeswahlausschuß unter Bekanntgabe des Wahltages spätestens acht Wochen vorher auszuschreiben. Die Ausschreibung ist öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststellen, deren Personalvertreter gewählt werden, kundzumachen.
-(2) Die Dienststellenleiter sind verpflichtet, den Dienststellenwahlausschüssen die zur Durchführung der Wahl erforderlichen Verzeichnisse über die Bediensteten rechtzeitig zur Verfügung zu stellen. Die Dienststellenwahlausschüsse haben die Wählerlisten zu verfassen und diese durch mindestens zehn Arbeitstage zur Einsichtnahme durch die Wahlberechtigten in den Dienststellen aufzulegen. Gegen die Wählerlisten können die Wahlberechtigten während der Auflagefrist Einwendungen erheben, über die die Dienststellenwahlausschüsse binnen dreier Arbeitstage zu entscheiden haben. Gegen die Entscheidung der Dienststellenwahlausschüsse ist das binnen dreier Arbeitstage einzubringende Rechtsmittel der Berufung an den Landeswahlausschuß zulässig. Die Entscheidung des Landeswahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden.
+(2) Der Vorstand der nach der Geschäftseinteilung des Amtes der Burgenländischen Landesregierung für Personalangelegenheiten zuständigen Abteilung ist verpflichtet, den Dienststellenwahlausschüssen die zur Durchführung der Wahl erforderlichen Verzeichnisse über die Bediensteten rechtzeitig zur Verfügung zu stellen. Die Dienststellenwahlausschüsse haben die Wählerlisten zu verfassen und diese durch mindestens zehn Arbeitstage zur Einsichtnahme durch die Wahlberechtigten in den Dienststellen aufzulegen. Gegen die Wählerlisten können die Wahlberechtigten während der Auflagefrist Einwendungen erheben, über die die Dienststellenwahlausschüsse binnen dreier Arbeitstage zu entscheiden haben. Gegen die Entscheidung der Dienststellenwahlausschüsse ist das binnen dreier Arbeitstage einzubringende Rechtsmittel der Berufung an den Landeswahlausschuß zulässig. Die Entscheidung des Landeswahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden.
 (3) Die Vorschläge jener Bediensteten, die sich um die Wahl als Personalvertreter bewerben (Wahlvorschläge), müssen spätestens drei Wochen vor dem Wahltag schriftlich beim zuständigen Wahlausschuß eingebracht werden und von mindestens 1 v.H., in jedem Fall aber von mindestens zwei der für den betreffenden Dienststellenausschuß (für den Landespersonalausschuß) Wahlberechtigten unterschrieben sein. Die Wahlvorschläge dürfen nicht mehr Bewerber (Kandidaten) als die doppelte Anzahl der bei der Wahl zu vergebenden Mandate enthalten; enthält der Wahlvorschlag mehr Kandidaten, so gelten jene, die die doppelte Zahl der zu vergebenden Mandate überschreiten, als nicht angeführt. Der Dienststellen-(Landes-)wahlausschuß hat über die Zulassung der Wahlvorschläge zur Wahl des Dienststellen-(Landespersonal-)ausschusses binnen dreier Arbeitstage zu entscheiden.
 (4) Die Dienststellenwahlausschüsse haben die zugelassenen Wahlvorschläge spätestens ab dem siebenten Tag vor dem Wahltag öffentlich, jedenfalls aber durch Anschlag an der Amtstafel der Dienststelle, kundzumachen. Die Dienststellenwahlausschüsse haben ferner spätestens am siebenten Tag vor dem (ersten) Wahltag Zeit und Ort der Wahl zu bestimmen und kundzumachen sowie die Wahlhandlungen zu leiten.
 (5) Die Bediensteten, deren Wahlvorschlag zugelassen wurde, bilden eine Wählergruppe.
@@ -260,7 +263,7 @@ Für die Geschäftsführung der Dienststellenwahlausschüsse und des Landeswahla
 (10) Erscheint ein Wahlwerber, der in mehreren Wahlvorschlägen genannt ist, als mehrfach gewählt, so hat er über Aufforderung des Dienststellenwahlausschusses binnen einer Woche zu erklären, für welchen Wahlvorschlag er sich entscheidet; auf den anderen Listen ist er nach Abgabe seiner Erklärung zu streichen. Unterläßt der Wahlwerber die fristgerechte Erklärung, so ist er auf sämtlichen Listen zu streichen.
 (11) Die auf einem Wahlvorschlag den gewählten Mitgliedern des Dienststellenausschusses folgenden Wahlwerber gelten als deren Ersatzmitglieder.
 (12) Der Dienststellenwahlausschuß hat das Ergebnis der Wahl zum Dienststellenausschuß festzustellen und das in der Dienststelle erzielte Ergebnis der Wahl zum Landespersonalausschuß dem Landeswahlausschuß mitzuteilen. Der Landeswahlausschuß hat das Gesamtergebnis der Wahl zum Landespersonalausschuß festzustellen; die Bestimmungen der Abs. 10 und 11 gelten sinngemäß.
-(13) Die Gültigkeit der Wahl kann binnen zweier Wochen nach Kundmachung des Wahlergebnisses von jeder Wählergruppe, sie sich an der Wahl beteiligt hat, sowie von jenen Bediensteten, die Wahlvorschläge eingebracht haben, beim Landeswahlausschuß angefochten werden; die Entscheidung des Landeswahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden. Auf das Wahlprüfungsverfahren finden die Bestimmungen des Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991, zuletzt geändert durch die Kundmachung BGBl. Nr. 686/1994, Anwendung. Im Wahlprüfungsverfahren sind alle Wählergruppen Parteien, die sich an der angefochtenen Wahl beteiligt haben.
+(13) Die Gültigkeit der Wahl kann binnen zweier Wochen nach Kundmachung des Wahlergebnisses von jeder Wählergruppe, sie sich an der Wahl beteiligt hat, sowie von jenen Bediensteten, die Wahlvorschläge eingebracht haben, beim Landeswahlausschuß angefochten werden; die Entscheidung des Landeswahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden. Auf das Wahlprüfungsverfahren finden die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 135/2009, Anwendung. Im Wahlprüfungsverfahren sind alle Wählergruppen Parteien, die sich an der angefochtenen Wahl beteiligt haben.
 (14) Auf Grund der Anfechtung ist die Wahl soweit für ungültig zu erklären, als Bestimmungen über das Wahlverfahren verletzt wurden und durch diese Rechtswidrigkeit das Wahlergebnis beeinflußt werden konnte.
 (15) Die Dienststellenwahlausschüsse haben den Leitern der Dienststellen, bei denen sie gebildet sind, das Ergebnis der Wahlen in den Dienststellen- und Landespersonalausschuß bekanntzugeben. Die Dienststellenleiter haben die Wahlergebnisse öffentlich, jedenfalls aber durch Anschlag an der Amtstafel der Dienststelle, kundzumachen.
 (16) Die näheren Bestimmungen über die Durchführung der Wahlen sind durch Verordnung zu erlassen.
@@ -283,16 +286,16 @@ erster Satz;
 (6) Über das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen-(Landespersonal-)ausschuß entscheidet im Streitfalle der Landeswahlausschuß auf Antrag des betroffenen Personalvertreters oder des Ausschusses, dem dieser Personalvertreter angehört. Kommt ein Antrag dieses Ausschusses nicht zustande, so ist jedes Mitglied dieses Ausschusses berechtigt, den Antrag an den Landeswahlausschuß zu stellen. In dem auf Grund eines solchen Antrages einzuleitenden Verfahren sind die Bestimmungen des AVG anzuwenden. Die Entscheidung des Landeswahlausschusses kann durch kein ordentliches Rechtsmittel angefochten werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12006174","since":"1996-04-01","amended_by":"LGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 20","id":"LBG40011889","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Geschäftsführung des Dienststellen-(Landespersonal-)ausschusses**
 **§ 20**
-(1) Die erste Sitzung des Dienststellen(Landespersonal)ausschusses ist von seinem an Lebensjahren ältesten Mitglied, im Falle seiner Verhinderung oder Säumigkeit vom jeweils nächstältesten Mitglied, spätestens drei Wochen nach der Verlautbarung des Wahlergebnisses für einen Sitzungstermin spätestens acht Wochen nach der Verlautbarung des Wahlergebnisses einzuberufen. In der ersten Sitzung wählt der Ausschuß aus seiner Mitte einen Obmann und seinen (seine) Stellvertreter sowie den (die) Schriftführer. Gehören zwei Drittel des Dienststellen(Landespersonal)ausschusses nicht ein und derselben Wählergruppe an, so ist der (von mehreren der erste) Obmannstellvertreter aus jener Wählergruppe zu wählen, die bei der Wahl als zweitstärkste hervorgegangen ist; diesfalls hat die stärkste Wählergruppe Anspruch auf den Obmann. Die Stärke einer Wählergruppe ist nach der Anzahl ihrer Mandate im Dienststellen (Landespersonal)ausschuß, bei gleichem Mandatsstand nach der Zahl der für sie abgegebenen Wählerstimmen zu beurteilen.
+(1) Die erste Sitzung des Dienststellen(Landespersonal)ausschusses ist von seinem an Lebensjahren ältesten Mitglied, im Falle seiner Verhinderung oder Säumigkeit vom jeweils nächstältesten Mitglied, spätestens drei Wochen nach der Verlautbarung des Wahlergebnisses für einen Sitzungstermin spätestens acht Wochen nach der Verlautbarung des Wahlergebnisses einzuberufen. In der ersten Sitzung wählt der Ausschuß aus seiner Mitte einen Obmann und seinen (seine) Stellvertreter sowie den (die) Schriftführer. Gehören zwei Drittel der Mitglieder des Dienststellen(Landespersonal)ausschusses nicht ein und derselben Wählergruppe an, so ist der (von mehreren der erste) Obmannstellvertreter aus jener Wählergruppe zu wählen, die bei der Wahl als zweitstärkste hervorgegangen ist; diesfalls hat die stärkste Wählergruppe Anspruch auf den Obmann. Die Stärke einer Wählergruppe ist nach der Anzahl ihrer Mandate im Dienststellen (Landespersonal)ausschuß, bei gleichem Mandatsstand nach der Zahl der für sie abgegebenen Wählerstimmen zu beurteilen.
 (2) Die Sitzungen des Dienststellen-(Landespersonal-)ausschusses sind vom Obmann und im Falle seiner Verhinderung von seinem Stellvertreter einzuberufen und vorzubereiten. Er hat den Ausschuß innerhalb zweier Wochen einzuberufen, wenn es unter Angabe des Grundes wenigstens von einem Viertel der Mitglieder, jedoch wenigstens von zwei Mitgliedern, verlangt wird. Im Falle der Verhinderung des Obmannes und seines Stellvertreters und im Falle ihrer Säumigkeit sind die Sitzungen des Ausschusses von dem an Lebensjahren ältesten Mitglied des Ausschusses und im Falle der Verhinderung oder Säumigkeit dieses Mitgliedes vom jeweils nächstältesten Mitglied des Ausschusses einzuberufen und vorzubereiten.
 (3) Das zu einer Sitzung des Dienststellen-(Landespersonal-)ausschusses einberufene Mitglied des Ausschusses hat an ihr teilzunehmen. Ein Mitglied des Dienststellen-(Landespersonal-)ausschusses, das verhindert ist, seine Funktion auszuüben, kann sich durch ein Ersatzmitglied im Sinne des § 18 Abs. 11 vertreten lassen. Mitglieder, die drei aufeinanderfolgenden Sitzungen ohne genügenden Entschuldigungsgrund fernbleiben, können vom Dienststellen-(Landespersonal-)ausschuß, dem sie angehören, ausgeschlossen werden. Dieser Beschluß bedarf der Zweidrittelmehrheit der abgegebenen Stimmen.
 (4) Der Dienststellen-(Landespersonal-)ausschuß ist beschlußfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist. Der Dienststellen-(Landespersonal-)ausschuß beschließt, soweit in diesem Gesetz nicht anderes bestimmt ist, mit einfacher Mehrheit der abgegebenen Stimmen.
 (5) Der Dienststellen-(Landespersonal-)ausschuß kann beschließen, daß bestimmte Aufgaben dem Obmann oder einem Unterausschuß des Dienststellen-(Landespersonal-)ausschusses übertragen werden. Unterausschüsse können entweder für die Funktionsdauer des Dienststellen- (Landespersonal-)ausschusses oder für den Einzelfall gebildet werden.
-(6) Zu den Beratungen des Dienststellen-(Landespersonal-)ausschusses und zu den Beratungen eines Unterausschusses im Sinne des Abs. 5 können sowohl Vertreter der Berufsvereinigungen im Sinne des § 2 Abs. 3 als auch sachkundige Bedienstete, die dem Ausschuß als Mitglieder nicht angehören, eingeladen werden.
+(6) Zu den Beratungen des Dienststellen-(Landespersonal-)ausschusses und zu den Beratungen eines Unterausschusses im Sinne des Abs. 5 sowie zu sonstigen Besprechungen in Personalangelegenheiten, zu denen von dem Vorsitzenden einer im Dienststellen-(Landespersonal-)ausschuss vertretenen Wählergruppe eingeladen wird, können sowohl Vertreter der Berufsvereinigungen im Sinne des § 2 Abs. 3 als auch sachkundige Bedienstete, die dem Ausschuss als Mitglieder nicht angehören, eingeladen werden. Den eingeladenen sachkundigen Bediensteten ist die Teilnahme an der Beratung oder Besprechung zu ermöglichen. Diese Bediensteten dürfen wegen Äußerungen und Handlungen, die sie als Sachverständige gemacht bzw. gesetzt haben, nur mit Zustimmung des Ausschusses, dem sie beigezogen wurden oder dem der Vorsitzende der Wählergruppe angehört, dienstrechtlich zur Verantwortung gezogen werden. Im Übrigen finden die Bestimmungen des § 26 Abs. 3 und 4 sinngemäß Anwendung.
 (7) Die näheren Bestimmungen über die Geschäftsführung sind durch Verordnung zu erlassen.
 
 ## § 21
@@ -324,14 +327,15 @@ erster Satz;
 Wird eine Dienststelle neu geschaffen, so hat der Landespersonalausschuß binnen sechs Wochen einen Dienststellenwahlausschuß für die neugeschaffene Dienststelle zu bestellen. Innerhalb von sechs Wochen nach der Bestellung des Dienststellenwahlausschusses ist die Wahl des Dienststellenausschusses (Vertrauensperson) für den Rest der gesetzlichen Tätigkeitsdauer des Landespersonalausschusses auszuschreiben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12006175","since":"1996-04-01","amended_by":"LGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 24","id":"LBG40011890","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Allgemeine Rechte und Pflichten der Personalvertreter und der Mitglieder der Wahlausschüsse**
 **§ 24**
 (1) Die Personalvertreter sind in Ausübung ihrer Tätigkeit an keine Weisungen gebunden. Sie dürfen in der Ausübung ihrer Tätigkeit nicht beschränkt und aus diesem Grunde auch nicht benachteiligt werden. Die Personalvertreter haben ihre Tätigkeit möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben. Der Personalvertreter darf, solange die Dienststelle, der er angehört, insbesondere bei drohender Gefahr oder in Katastrophenfällen Sofortmaßnahmen durchzuführen hat, seine Funktion nur insoweit ausüben, als er dadurch an der Erfüllung seiner Dienstpflichten nicht beeinträchtigt wird.
-(2) Die Tätigkeit als Personalvertreter ist ein unbesoldetes Ehrenamt, das, soweit im folgenden nicht anderes bestimmt wird, neben den Berufspflichten auszuüben ist; dabei ist jedoch auf die Tätigkeit als Personalvertreter Rücksicht zu nehmen. Aus seiner Tätigkeit als Personalvertreter darf einem Bediensteten bei der Leistungsfeststellung und der dienstlichen Laufbahn kein Nachteil erwachsen.
+(1a) Die von einem Personalvertreter außerhalb seiner Dienstzeit erbrachte Personalvertretungstätigkeit gilt als Dienst, wenn sie über die übliche Betreuungstätigkeit der Personalvertretung hinausgeht und - auch hinsichtlich ihrer zeitlichen Festlegung - auf einer Initiative des Dienstgebers beruht.
+(2) Die Tätigkeit als Personalvertreter ist ein unbesoldetes Ehrenamt, das, soweit im Folgenden nichts anderes bestimmt ist, neben den Berufspflichten auszuüben ist; dabei ist jedoch auf die zusätzliche Belastung durch die Tätigkeit als Personalvertreter Rücksicht zu nehmen. Aus seiner Tätigkeit als Personalvertreter darf einem Bediensteten bei der Leistungsfeststellung und der dienstlichen Laufbahn kein Nachteil erwachsen.
 (3) Die Bestimmungen der Abs. 1 und 2 finden auf die Mitglieder der Wahlausschüsse sinngemäß Anwendung.
-(4) Den Personalvertretern und den Mitgliedern der Wahlausschüsse ist unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Obliegenheiten notwendige freie Zeit zu gewähren. Auf Antrag des Landespersonalausschusses sind von der Landesregierung höchstens zwei Personalvertreter unter Fortzahlung der laufenden Bezüge mit Ausnahme der in Bauschbeträgen festgesetzten Reisegebühren vom Dienst freizustellen.
+(4) Den Personalvertretern und den Mitgliedern der Wahlausschüsse ist unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Obliegenheiten notwendige freie Zeit zu gewähren. Auf Antrag des Landespersonalausschusses sind von der Landesregierung Personalvertreter im Umfang von drei Vollbeschäftigungsäquivalenten unter Fortzahlung der laufenden Bezüge mit Ausnahme der in Bauschbeträgen festgesetzten Reisegebühren vom Dienst freizustellen. Dabei hat jedenfalls ein Dienstfreistellungskontingent im Ausmaß von 75 % eines Vollbeschäftigungsäquivalents auf einen Personalvertreter jener Wählergruppe zu entfallen, für welche in der Wahl die zweitmeisten gültigen Stimmen abgegeben wurden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40010588","since":"1996-04-01","amended_by":"LGBl. Nr. 50/1996"} -->
@@ -345,31 +349,32 @@ Wird eine Dienststelle neu geschaffen, so hat der Landespersonalausschuß binnen
 (5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, daß dem Mitglied des Landeswahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12006176","since":"1996-04-01","amended_by":"LGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 26","id":"LBG40011891","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Besonderer Schutz der Personalvertreter**
 **§ 26**
 (1) Ein Personalvertreter darf während der Dauer seiner Funktion nur mit seinem Willen zu einer anderen Dienststelle versetzt oder einer anderen Dienststelle zugeteilt werden. Dasselbe gilt für Bedienstete, die auf einem Wahlvorschlag aufscheinen, vom Zeitpunkt der Veröffentlichung des Wahlvorschlages bis zum Tag der Wahl.
 (2) Ist beabsichtigt, einen Personalvertreter, der in einem provisorischen öffentlich-rechtlichen Dienstverhältnis steht, zu kündigen oder einen Personalvertreter, der in einem privatrechtlichen Dienstverhältnis steht, zu kündigen oder zu entlassen, so ist die Zustimmung des Ausschusses, dem er angehört, zu dieser Maßnahme einzuholen, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 lit. i des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, in der für die Landesbediensteten jeweils geltenden Fassung zu. Stimmt der Ausschuß binnen zwei Wochen der Kündigung oder Entlassung nicht zu, so ist vor dem Ausspruch der Kündigung oder Entlassung dem Landespersonalausschuß Gelegenheit zur Stellungnahme zu geben.
-(3) Die Personalvertreter dürfen wegen Äußerungen oder Handlungen, die in Ausübung ihrer Funktion erfolgt sind, nur mit Zustimmung des Ausschusses, dem sie angehören, dienstrechtlich zur Verantwortung gezogen werden.
+(3) Die Personalvertreter sowie die Mitglieder der Wahlausschüsse dürfen wegen Äußerungen oder Handlungen nur mit Zustimmung des Ausschusses, dem sie angehören, dienstrechtlich zur Verantwortung gezogen werden. Kommt der Ausschuss zu dem Ergebnis, dass die Äußerungen und Handlungen nicht in Ausübung der Funktion erfolgt sind, so hat er die Zustimmung zu erteilen.
 (4) Nach dem Ausscheiden aus der Funktion ist zur Erteilung der Zustimmung der ehemalige Ausschuß, falls dieser nicht mehr besteht, der Landespersonalausschuß zuständig.
 (5) Personalvertreter, die gem. § 24 Abs. 4 vom Dienst freigestellt worden sind, haben nach Beendigung ihrer Dienstfreistellung Anspruch auf ihren früheren oder einen anderen gleichwertigen Arbeitsplatz.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG12002330","since":"1980-06-01"} -->
+<!-- {"label":"§ 27","id":"LBG40011892","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Finanzielle Bestimmungen**
 **§ 27**
-(1) Den Organen der Dienstnehmerschaft sind erforderlichenfalls bei den Dienststellen entsprechende Räumlichkeiten samt Einrichtungen zur Verfügung zu stellen. Die Kosten der Instandhaltung dieser Räumlichkeiten und ihrer Einrichtung, die Kosten der Beheizung und Beleuchtung dieser Räumlichkeiten, die Kosten für die Kanzleierfordernisse einschließlich des Aufwandes für Telefon und Zustellung, deren die Organe der Dienstnehmerschaft zur ordnungsgemäßen Erfüllung ihrer Aufgaben bedürfen, sowie die Kosten für den amtlichen Stimmzettel trägt das Land. Dem Landespersonalausschuß ist das erforderliche Personal, mindestens jedoch ein Bediensteter der Verwendungsgruppe (Entlohnungsgruppe) D (d) oder C (c), zur Verfügung zu stellen.
-(2) Das Land trägt die Kosten der Reisen innerhalb des Burgenlandes
-- a) der vom Dienst freigestellten Personalvertreter, soweit diese Reisen für die Erfüllung ihrer Personalvertretungsaufgaben unbedingt erforderlich sind;
-- b) der nicht vom Dienst freigestellten Personalvertreter, die zur Erfüllung ihrer Personalvertretungsaufgaben an ordnungsgemäß einberufenen Sitzungen der Dienststellenausschüsse oder des Landespersonalauschusses teilnehmen;
-- c) der Obmänner der Dienststellenausschüsse zusammengefaßter Dienststellen (§ 5) oder der Vertreter dieser Obmänner sowie der Schriftführer solcher Dienststellenausschüsse zu den einzelnen Dienststellen, soweit diese Reisen für die Erfüllung ihrer Personalvertretungsaufgaben unbedingt erforderlich sind und vom Dienststellenausschuß beschlossen werden;
-- d) der Mitglieder der Wahlausschüsse, die zur Erfüllung ihrer Aufgaben an ordnungsgemäß einberufenen Sitzungen der Ausschüsse teilnehmen.
-(3) Auf Zuerkennung der gemäß Abs. 2 zu vergütenden Reisekosten sind die für die Landesbeamten jeweils geltenden Reisegebührenvorschriften sinngemäß anzuwenden.
+(1) Den Organen der Personalvertretung sind erforderlichenfalls bei den Dienststellen entsprechende Räumlichkeiten samt Einrichtungen zur Verfügung zu stellen. Die Kosten der Instandhaltung dieser Räumlichkeiten und ihrer Einrichtung, die Kosten der Beheizung und Beleuchtung dieser Räumlichkeiten, die Kosten für die Kanzleierfordernisse einschließlich des Aufwandes für Telefon und Zustellung, deren die Organe der Personalvertretung zur ordnungsgemäßen Erfüllung ihrer Aufgaben bedürfen, sowie die Kosten für den amtlichen Stimmzettel trägt das Land. Dem Landespersonalausschuß ist das erforderliche Personal, mindestens jedoch ein Bediensteter der Verwendungsgruppe (Entlohnungsgruppe) D (d) oder C (c), zur Verfügung zu stellen.
+(2) Das Land trägt bis zu einem Betrag von 10 000 Euro jährlich die Kosten der Reisen innerhalb des Burgenlandes
+- 1. des Obmannes und dessen Stellvertreters des Landespersonalausschusses sowie der vom Dienst freigestellten Personalvertreter, soweit diese Reisen in Erfüllung von Personalvertretungsaufgaben getätigt wurden,
+- 2. der nicht vom Dienst freigestellten Personalvertreter, die zur Erfüllung ihrer Personalvertretungsaufgaben an ordnungsgemäß einberufenen Sitzungen der Dienststellenausschüsse oder des Landespersonalausschusses teilnehmen,
+- 3. der Obmänner sowie deren Stellvertreter der Dienststellenausschüsse zu den in den Wirkungsbereich des jeweiligen Dienststellenausschusses fallenden Dienststellen oder Dienststellenteilen, soweit diese Reisen in Erfüllung von Personalvertretungsaufgaben getätigt wurden,
+- 4. der Vorsitzenden der Wahlausschüsse, soweit diese Reisen für die Erfüllung ihrer Aufgaben im Zusammenhang mit der Personalvertretungswahl unbedingt erforderlich sind, sowie der Mitglieder der Wahlausschüsse, die zur Erfüllung ihrer Aufgaben an ordnungsgemäß einberufenen Sitzungen der Ausschüsse teilnehmen.
+Für die Tragung der Reisekosten ist die Reihenfolge des Einlangens der jeweiligen Reiserechnung bei der für die Anweisung zuständigen Abteilung des Amtes der Landesregierung maßgebend.
+(3) Auf die Zuerkennung und Bemessung der gemäß Abs. 2 zu vergütenden Reisekosten sind die für die Landesbediensteten jeweils geltenden reisegebührenrechtlichen Bestimmungen anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12002335","since":"1980-06-01"} -->
+<!-- {"label":"§ 28","id":"LBG40020486","since":"2011-03-01","amended_by":"LGBl. Nr. 75/2018"} -->
 
 **Vertrauenspersonen**
 **§ 28**
@@ -388,14 +393,14 @@ Wird eine Dienststelle neu geschaffen, so hat der Landespersonalausschuß binnen
 Die Bediensteten dürfen in der Ausübung ihrer Rechte in der Dienststellenversammlung, in der Wahlwerbung sowie in ihrem aktiven und passiven Wahlrecht zu den Organen der Dienstnehmerschaft nicht beschränkt und wegen der Ausübung dieser Rechte bzw. Tätigkeiten dienstlich nicht benachteiligt werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40010589","since":"1996-04-01","amended_by":"LGBl. Nr. 50/1996"} -->
+<!-- {"label":"§ 30","id":"LBG40011893","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
 **Aufsicht über die Personalvertretung**
 **§ 30**
-(1) Die Landesregierung hat die Aufsicht über die Personalvertretung zu führen.
-(2) Die Landesregierung hat als Aufsichtsbehörde allfällige Beschlüsse der Organe der Dienstnehmerschaft, die den gesetzlichen Bestimmungen widersprechen, aufzuheben und im übrigen jedenfalls die Gesetzmäßigkeit oder Gesetzwidrigkeit der den Gegenstand des Verfahrens bildenden Geschäftsführung festzustellen.
-(3) Auf das Verfahren von der Landesregierung als Aufsichtsbehörde sind die Bestimmungen des AVG anzuwenden.
-(4) Zur Antragstellung an die Landesregierung als Aufsichtsbehörde ist jeder Bedienstete berechtigt, für den das betreffende Organ der Dienstnehmerschaft zuständig ist.
+(1) Die Landesregierung hat die Aufsicht über die Personalvertretung zu führen und von Amts wegen oder auf Antrag desjenigen, der eine Verletzung seiner Rechte behauptet, über die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung zu entscheiden.
+(2) Die Landesregierung hat dabei allfällige Beschlüsse der Organe der Personalvertretung, die den gesetzlichen Bestimmungen widersprechen, aufzuheben und im Übrigen jedenfalls die Gesetzmäßigkeit oder Gesetzwidrigkeit der den Gegenstand des Verfahrens bildenden Geschäftsführung festzustellen.
+(3) Auf das Verfahren vor der Landesregierung als Aufsichtsbehörde sind die Bestimmungen des AVG anzuwenden.
+(4) Die Bestimmungen der Abs. 1 und 2 finden auf Bescheide und Verordnungen der Organe der Personalvertretung keine Anwendung.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG12002333","since":"1980-06-01"} -->
@@ -408,9 +413,10 @@ Die Bediensteten dürfen in der Ausübung ihrer Rechte in der Dienststellenversa
 (4) Die bestehende Provisorische Personalvertretung ist zur Mitwirkung an der Vorbereitung und Durchführung der ersten Wahl heranzuziehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG12002334","since":"1980-06-01"} -->
+<!-- {"label":"§ 32","id":"LBG40011894","since":"2011-03-01","amended_by":"LGBl. Nr. 18/2011"} -->
 
-**Wirksamkeitsbeginn**
+**Inkrafttreten und Außerkrafttreten**
 **§ 32**
 (1) Dieses Gesetz tritt mit 1. Juni 1980 in Kraft.
 (2) Die Erlassung von Verordnungen auf Grund dieses Gesetzes obliegt, sofern nicht ausdrücklich etwas anderes bestimmt wurde, der Landesregierung. Diese Verordnungen können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+(3) § 1 Abs. 1 und 2, § 2 Abs. 1, § 3 Abs. 1 und 2, §§ 4, 5 Abs. 1, § 6 Abs. 7, § 8 Abs. 1, 6 und 7, § 9 Abs. 3 und 4, § 12 Abs. 2, § 13 Abs. 1, 2, 5 und 6, § 18 Abs. 2 und 13, § 20 Abs. 1 und 6, § 24 Abs. 1, 2 und 4, § 26 Abs. 3, § 27 Abs. 1, 2 und 3 und § 30 in der Fassung des Gesetzes LGBl. Nr. 18/2011 treten mit 1. März 2011 in Kraft; gleichzeitig tritt § 13 Abs. 3 zweiter Satz außer Kraft. § 13 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 18/2011 ist erstmals auf die Mitglieder jener Ausschüsse (Landespersonalausschuss, Dienststellenausschüsse) sowie auf jene Vertrauenspersonen anzuwenden, die im Jahr 2011 gewählt werden. Auf Verfahren, die am 1. März 2011 bei der Aufsichtsbehörde, beim Verwaltungsgerichtshof oder beim Verfassungsgerichtshof anhängig sind, ist § 30 in der bis zum Ablauf des 28. Februar 2011 geltenden Fassung anzuwenden.
