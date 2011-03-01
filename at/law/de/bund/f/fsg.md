@@ -812,7 +812,7 @@ zu betragen. Bei wiederholter Begehung einer derartigen Übertretung innerhalb v
 (4) Nach Ablauf der Entziehungsdauer hat der Betroffene einen Antrag auf Ausstellung eines österreichischen Führerscheines gemäß § 15 Abs. 3 oder, falls die Entziehungsdauer länger als 18 Monate war, auf Erteilung einer österreichischen Lenkberechtigung zu stellen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40096177","since":"2008-01-11","amended_by":"BGBl. I Nr. 31/2008"} -->
+<!-- {"label":"§ 30a","id":"NOR40123651","since":"2011-03-01","amended_by":"BGBl. I Nr. 117/2010"} -->
 
 **6. Abschnitt**
 **Vormerksystem - Maßnahmen gegen Risikolenker**
@@ -829,11 +829,11 @@ zu betragen. Bei wiederholter Begehung einer derartigen Übertretung innerhalb v
 - 8. Übertretungen des § 46 Abs. 4 lit. d StVO unter Verwendung mehrspuriger Kraftfahrzeuge, wenn damit eine Behinderung von Einsatzfahrzeugen, Fahrzeugen des Straßendienstes, der Straßenaufsicht oder des Pannendienstes verbunden ist;
 - 9. Übertretungen des § 52 lit. a Z 7e StVO in Tunnelanlagen;
 - 10. Übertretungen der Verordnung der Bundesministerin für Verkehr, Innovation und Technologie über Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln, BGBl. II Nr. 395/2001;
-- 11. Übertretungen des § 16 Abs. 2 lit. e und f und § 19 Abs. 1 erster Satz der Eisenbahn-Kreuzungsverordnung 1961, BGBl. Nr. 2/1961 idF BGBl. Nr. 123/1988;
+- 11. Übertretungen des § 16 Abs. 2 lit. e und f, § 18 Abs. 2 erster Satz und § 19 Abs. 1 erster Satz der Eisenbahn-Kreuzungsverordnung 1961, BGBl. Nr. 2/1961 idF BGBl. Nr. 123/1988;
 - 12. Übertretungen des § 102 Abs. 1 KFG 1967 oder des § 13 Abs. 2 Z 3 Gefahrgutbeförderungsgesetz, BGBl. I Nr. 145/1998 idF BGBl. I Nr. 63/2007, wenn ein Fahrzeug gelenkt wird, dessen technischer Zustand oder dessen nicht entsprechend gesicherte Beladung eine Gefährdung der Verkehrssicherheit darstellt, sofern die technischen Mängel oder die nicht entsprechend gesicherte Beladung dem Lenker vor Fahrtantritt auffallen hätten müssen;
 - 13. Übertretungen des § 106 Abs. 5 Z 1 und 2, § 106 Abs. 5 dritter Satz und § 106 Abs. 6 letzter Satz KFG 1967.
 (3) Werden zwei oder mehrere der in Abs. 2 angeführten Delikte in Tateinheit begangen, so zählt die Eintragung in das Örtliche Führerscheinregister als eine Vormerkung.
-(4) Die in den § 7 Abs. 3 Z 14 oder 15, § 25 Abs. 3 zweiter Satz oder § 30b genannten Rechtsfolgen treten nur dann ein, wenn die die jeweiligen Rechtsfolgen auslösenden Delikte innerhalb von zwei Jahren begangen wurden. Wurde eine Entziehung gemäß § 7 Abs. 3 Z 14 oder 15 ausgesprochen oder die Entziehungsdauer gemäß § 25 Abs. 3 zweiter Satz verlängert, so sind die dieser Entziehung zugrunde liegenden Vormerkungen künftig nicht mehr zu berücksichtigen. Wurde die Entziehung der Lenkberechtigung wegen einer der in § 7 Abs. 3 genannten bestimmten Tatsache ausgesprochen, so sind später eingetragene Vormerkungen aufgrund von Delikten, die vor dem Zeitpunkt der Entziehung der Lenkberechtigung begangen wurden, hinsichtlich der Rechtsfolgen des § 25 Abs. 3 zweiter Satz oder hinsichtlich der sonstigen Entziehungsdauer nicht mehr zu berücksichtigen.
+(4) Die in den § 7 Abs. 3 Z 14 oder 15, § 25 Abs. 3 zweiter Satz oder § 30b genannten Rechtsfolgen treten nur dann ein, wenn die die jeweiligen Rechtsfolgen auslösenden Delikte innerhalb von zwei Jahren begangen wurden. Wurde innerhalb dieses zweijährigen Zeitraumes ein zweites Vormerkdelikt begangen, so verlängert sich der Zeitraum auf drei Jahre. Wurde eine Entziehung gemäß § 7 Abs. 3 Z 14 oder 15 ausgesprochen oder die Entziehungsdauer gemäß § 25 Abs. 3 zweiter Satz verlängert, so sind die dieser Entziehung zugrunde liegenden Vormerkungen künftig nicht mehr zu berücksichtigen. Wurde die Entziehung der Lenkberechtigung wegen einer der in § 7 Abs. 3 genannten bestimmten Tatsache ausgesprochen, so sind später eingetragene Vormerkungen aufgrund von Delikten, die vor dem Zeitpunkt der Entziehung der Lenkberechtigung begangen wurden, hinsichtlich der Rechtsfolgen des § 25 Abs. 3 zweiter Satz oder hinsichtlich der sonstigen Entziehungsdauer nicht mehr zu berücksichtigen.
 (5) Wenn sich ergibt, dass eine Vormerkung gemäß Abs. 1 zu Unrecht erfolgte, so ist diese Eintragung unverzüglich zu löschen.
 
 ## § 30b
@@ -1068,7 +1068,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 93/2009)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40108948","since":"2009-09-01","amended_by":"BGBl. I Nr. 93/2009"} -->
+<!-- {"label":"§ 41","id":"NOR40123652","since":"2011-03-01","amended_by":"BGBl. I Nr. 117/2010"} -->
 
 **Übergangsbestimmungen**
 § 41. (1) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren auf Grund der §§ 64 bis 77 KFG 1967 sind nach der bisher geltenden Rechtslage zu Ende zu führen. Ausgenommen hiervon ist die Bestimmung des § 11 Abs. 4.
@@ -1088,6 +1088,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 Die Eintragung zusätzlicher Berechtigungen auf bestehenden Dokumenten von Mopedausweisen ist zulässig, sofern diese gemäß § 14 Abs. 4 zweiter Satz gültig sind.
 - 2. Bewerbern um einen Mopedausweis, die mit 1. September 2009 das 15. Lebensjahr vollendet haben oder es spätestens am 1. März 2010 vollenden und die mit der Ausbildung zum Erwerb eines Mopedausweises bereits begonnen haben, darf der Mopedausweis bis zum 1. März 2010 unter Anwendung der bisher geltenden Bestimmungen ausgestellt werden. Dabei ist Bewerbern um einen Mopedausweis für vierrädrige Leichtkraftfahrzeuge auf Antrag auch ein Mopedausweis für Motorfahrräder und/oder Invalidenkraftfahrzeuge auszustellen.
 - 3. Jene Verfahren zur Entziehung einer Lenkberechtigung, die mit 31. August 2009 anhängig waren, sind nach der bisher geltenden Rechtslage fortzuführen.
+(10) Die Verlängerung des Zeitraumes auf drei Jahre bei Begehung eines zweiten Vormerkdeliktes gilt erst für Delikte, die ab dem 1. März 2011 begangen wurden. Vormerkdelikte, die mit 1. März 2011 nach der bis dahin geltenden Rechtslage nicht mehr zu berücksichtigen sind (§ 30a Abs. 4), sind auch weiterhin nicht mehr zu berücksichtigen, selbst wenn die Begehung dieser Delikte mit 1. März 2011 nicht länger als drei Jahre zurückliegt.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12157963","since":"1997-11-01"} -->
