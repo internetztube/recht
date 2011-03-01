@@ -720,9 +720,9 @@ behauptet,
 - 5. mit dem Ausscheiden aus dem Dienststand oder aus dem Personalstand des Ressorts, soweit das Ausscheiden aus dem Personalstand des Ressorts nicht auf eine Änderung der Zuständigkeiten für die Angelegenheiten der Bundes-Gleichbehandlungskommission durch eine Änderung des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, zurückzuführen ist,
 - 6. durch Verzicht und
 - 7. bei Gleichbehandlungsbeauftragten und Kontaktfrauen (Frauenbeauftragten) durch Ausscheiden aus dem betreffenden Vertretungsbereich oder der betreffenden Dienststelle.
-(3) Die bestellenden Organe haben Mitglieder der Kommission, der Arbeitsgruppen und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie Gleichbehandlungsbeauftragte und Kontaktfrauen (Frauenbeauftragte) von ihrer Funktion zu entheben, wenn diese
-- 1. aus gesundheitlichen Gründen ihr Amt nicht mehr ausüben können oder
-- 2. die ihnen obliegenden Amtspflichten grob verletzt oder dauernd vernachlässigt haben.
+(3) Die Bundesregierung hat ein Mitglied der Kommission und die Leiterin oder der Leiter der Zentralstelle hat eine Gleichbehandlungsbeauftragte oder einen Gleichbehandlungsbeauftragten, eine Kontaktfrau (Frauenbeauftragte) oder ein Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 abzuberufen, wenn das Mitglied oder sie oder er
+- 1. aufgrund ihrer oder seiner gesundheitlichen Verfassung die mit ihrer oder seiner Funktion verbundenen Aufgaben dauernd nicht mehr erfüllen kann oder
+- 2. die mit ihrer oder seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40093850","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
