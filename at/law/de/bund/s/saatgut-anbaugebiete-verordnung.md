@@ -13,16 +13,17 @@ language_status: "official"
 # Saatgut-Anbaugebiete-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40064028","since":"2005-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40127471","since":"2011-03-01","amended_by":"BGBl. II Nr. 77/2011"} -->
 
 **Anbaugebiete für die Saatgutvermehrung**
-§1. (1) Geschlossene Anbaugebiete sind - nach Maßgabe landesrechtlicher Regelungen - bei folgenden Arten zum Zwecke der Saatgutproduktion Voraussetzung für die Anerkennung, sofern dies zur Sicherung der Saatgutqualität entsprechend den Methoden erforderlich ist:
+§ 1. (1) Geschlossene Anbaugebiete sind – nach Maßgabe landesrechtlicher Regelungen – bei folgenden Arten zum Zwecke der Saatgutproduktion Voraussetzung für die Anerkennung, sofern dies zur Sicherung der Saatgutqualität entsprechend den Methoden erforderlich ist:
 - 1. Kohlrübe (Brassica napus L. var. napobrassica),
-2.Mais (Zea mays),
+2. Mais (Zea mays),
 - 3. Raps (Brassica napus),
 - 4. Rübsen (Brassica rapa),
 - 5. Stoppelrübe, Herbstrübe, Mairübe (Brassica rapa L. var. rapa),
-- 6. Zucker- und Futterrübe (Beta vulgaris).
+- 6. Zucker- und Futterrübe (Beta vulgaris),
+- 7. Kartoffel (Solanum tuberosum L., Solanum tuberosum).
 (2) Im Rahmen der landesrechtlichen Festlegung von Anbaugebieten für die Saatgutvermehrung können Sachverständige der Agentur für Gesundheit und Ernährungssicherheit mit der Beurteilung der technischen und biologischen Kriterien insbesondere im Zusammenhang mit der Koexistenz verschiedener landwirtschaftlicher Produktionsformen beauftragt werden.
 
 ## § 2
