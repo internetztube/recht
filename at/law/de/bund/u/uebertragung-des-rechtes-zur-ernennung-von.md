@@ -13,9 +13,9 @@ language_status: "official"
 # Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von Dienstbehörden erster Instanz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40065638","since":"2005-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40127249","since":"2011-03-01","amended_by":"BGBl. II Nr. 46/2011"} -->
 
-§ 1. (1) Den Sicherheitsdirektoren und dem Leiter des Bundesasylamtes wird das Recht zur Ernennung von Bundesbeamten auf die in § 2 genannten Planstellen übertragen.
+§ 1. (1) Dem Leiter des Bundesasylamtes wird das Recht zur Ernennung von Bundesbeamten auf die in Abs. 2 genannten Planstellen übertragen.
 (2) Das Ernennungsrecht umfasst:
 - 1. für Beamte des Allgemeinen Verwaltungsdienstes in den Verwendungsgruppen
 | A7 bis A4 | alle Planstellen |
@@ -25,9 +25,9 @@ language_status: "official"
 | C | die Dienstklassen III und IV. |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40065639","since":"2005-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40127250","since":"2011-03-01","amended_by":"BGBl. II Nr. 46/2011"} -->
 
-§ 2. (1) Den Landespolizeikommandanten, in Wien dem Polizeipräsidenten, sowie dem Leiter des Bildungszentrums Traiskirchen wird das Recht zur Ernennung von Bundesbeamten auf die in § 4 genannten Planstellen übertragen.
+§ 2. (1) Den Sicherheitsdirektoren, den Landespolizeikommandanten, in Wien dem Polizeipräsidenten, sowie dem Leiter des Bildungszentrums Traiskirchen wird das Recht zur Ernennung von Bundesbeamten auf die in Abs. 2 genannten Planstellen übertragen.
 (2) Das Ernennungsrecht umfasst:
 - 1. für Beamte des Allgemeinen Verwaltungsdienstes in den Verwendungsgruppen
 | A7 bis A4 | alle Planstellen |
