@@ -13,13 +13,13 @@ language_status: "official"
 # Landes-Personalvertretungs-Geschäftsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12002590","since":"1981-02-19"} -->
+<!-- {"label":"§ 1","id":"LBG40011851","since":"2011-03-01","amended_by":"LGBl. Nr. 82/2010"} -->
 
 **Abschnitt I**
 **Geschäftsführung der Personalvertretungsausschüsse**
-**§1**
-(1) Die Personalvertretungsausschüsse (Dienststellenausschüsse und Landespersonalausschuß) sind unter Angabe von Zeit und Ort sowie der Tagesordnung schriftlich und so rechtzeitig einzuberufen (§20 Abs.2 des Burgenländischen Landes-Personalvertretungsgesetzes), daß die Mitglieder der Personalvertretungsausschüsse die Verständigung in der Regel eine Woche, in Dringlichkeitsfällen spätestens am dritten Tag vor der Sitzung erhalten.
-(2) Ohne Einhaltung der im Abs.1 genannten Frist oder mündlich (telefonisch) einberufene Sitzungen des Personalvertretungsausschusses gelten als ordnungsgemäß einberufen, wenn der Einberufung sämtliche Ausschußmitglieder Folge leisten oder die Abwesenden die Zustimmung zur Abhaltung der Sitzung nachweisbar erklärt haben.
+**§ 1**
+(1) Die Personalvertretungsausschüsse (Dienststellenausschüsse und Landespersonalausschuß) sind unter Angabe von Zeit und Ort sowie der Tagesordnung schriftlich und so rechtzeitig einzuberufen (§ 20 Abs. 2 des Burgenländischen Landes-Personalvertretungsgesetzes), daß die Mitglieder der Personalvertretungsausschüsse die Verständigung spätestens 48 Stunden vor der Sitzung erhalten.
+(2) Ohne Einhaltung der im Abs. 1 genannten Frist oder mündlich (telefonisch) einberufene Sitzungen des Personalvertretungsausschusses gelten als ordnungsgemäß einberufen, wenn der Einberufung sämtliche Ausschußmitglieder Folge leisten oder die Abwesenden die Zustimmung zur Abhaltung der Sitzung nachweisbar erklärt haben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12002591","since":"1981-02-19"} -->
@@ -95,11 +95,11 @@ Der Vorsitzende hat bei Behandlung der einzelnen Punkte der Tagesordnung jenem M
 (2) Eine Abstimmung über Anträge, die nicht Gegenstand der Tagesordnung sind, ist unzulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12002602","since":"1981-02-19"} -->
+<!-- {"label":"§ 13","id":"LBG40011852","since":"2011-03-01","amended_by":"LGBl. Nr. 82/2010"} -->
 
-**§13**
+**§ 13**
 (1) Jeder Antrag ist vor der Abstimmung vom Schriftführer zu verlesen.
-(2) Bei Stimmengleichheit ist ein Beschluß nicht zustandegekommen.
+(2) Bei Stimmengleichheit ist die Meinung angenommen, für die der Vorsitzende gestimmt hat, sofern er der stimmenstärksten Wählergruppe angehört; andernfalls ist ein Beschluss nicht zustande gekommen.
 (3) Die Feststellung des Abstimmungsergebnisses obliegt dem Vorsitzenden.
 
 ## § 14
@@ -139,11 +139,11 @@ Der Vorsitzende hat bei Behandlung der einzelnen Punkte der Tagesordnung jenem M
 (5) Die Protokolle und sonstige Aufzeichnungen sind vom Schriftführer am Ort des Personalvertretungsausschusses aufzubewahren und dem Nachfolger in der Funktion zu übergeben. Der Schriftführer des Landespersonalausschusses hat bei Vorhandensein eines Personalvertretungsbüros Ausfertigungen der Protokolle und Aufzeichnungen auch in diesem Büro aufzubewahren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12002606","since":"1981-02-19"} -->
+<!-- {"label":"§ 17","id":"LBG40011853","since":"2011-03-01","amended_by":"LGBl. Nr. 82/2010"} -->
 
-**§17**
-(1) Schriftstücke, die namens des Personalvertretungsausschusses ausgefertigt werden, sind vom Obmann und dessen (ersten) Stellvertreter, bei deren Verhinderung von einem vom Obmann bzw. dessen (ersten) Stellvertreter ermächtigten Ausschußmitglied zu unterzeichnen.
-(2) Beschlüsse des Personalvertretungsausschusses können vor der Genehmigung (§16 Abs.3) des den Beschluß enthaltenden Protokolles ausgefertigt werden, wenn es der Personalvertretungsausschuß ausdrücklich beschließt.
+**§ 17**
+(1) Schriftstücke, die namens des Personalvertretungsausschusses ausgefertigt werden, sind vom Obmann und im Fall seiner Verhinderung von seinem Stellvertreter zu unterzeichnen.
+(2) Beschlüsse des Personalvertretungsausschusses können vor der Genehmigung (§ 16 Abs. 3) des den Beschluß enthaltenden Protokolles ausgefertigt werden, wenn es der Personalvertretungsausschuß ausdrücklich beschließt.
 (3) Bei schriftlichen Ausfertigungen, die an mehr als zehn Adressaten ergehen, kann die Unterschrift auch durch Stempelaufdruck oder im Vervielfältigkeitsweg beigesetzt sein; in einem solchen Fall muß die Unterschrift jedenfalls eigenhändig unterschrieben sein.
 (4) Besitzt der Dienststellenausschuß einen Flach- oder Rundstempel, so sind sämtliche Ausfertigungen mit diesem zu versehen.
 
