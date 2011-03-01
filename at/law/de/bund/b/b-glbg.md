@@ -13,7 +13,7 @@ language_status: "official"
 # Bundes-Gleichbehandlungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115734","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40126070","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
 
 **I. Teil**
 **Gleichbehandlung**
@@ -23,7 +23,7 @@ language_status: "official"
 - 2. Personen mit einem freien Dienstvertrag zum Bund,
 - 3. Lehrlinge des Bundes,
 - 4. Teilnehmerinnen und Teilnehmer am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86,
-- 5. Frauen im Ausbildungsdienst und
+- 5. Personen im Ausbildungsdienst und
 - 6. Personen, die sich um Aufnahme in ein solches Dienst- oder Ausbildungsverhältnis zum Bund bewerben.
 (2) Das 1. bis 3. Hauptstück des I. Teiles dieses Bundesgesetzes sind auf die Besetzung von Planstellen für Verwendungen nicht anzuwenden, für die ein bestimmtes Geschlecht oder ein bestimmtes Merkmal unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit darstellt.
 (3) Der II. Teil dieses Bundesgesetzes gilt nur für die Dienststellen des Bundes, der 5. Abschnitt des II. Teiles nur für die im Inland gelegenen Dienststellen des Bundes.
@@ -63,16 +63,17 @@ language_status: "official"
 - 7. bei der Beendigung des Dienst- oder Ausbildungsverhältnisses.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40115737","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 4a","id":"NOR40126071","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
 
 **Begriffsbestimmungen**
-§4a. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund ihres Geschlechtes in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
-(2) Eine unmittelbare Diskriminierung aufgrund des Geschlechtes im Sinne des Abs.1 liegt jedenfalls dann vor, wenn eine Person im Zusammenhang mit
+§ 4a. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund ihres Geschlechtes in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
+(2) Eine unmittelbare Diskriminierung aufgrund des Geschlechtes im Sinne des Abs. 1 liegt jedenfalls dann vor, wenn eine Person im Zusammenhang mit
 - 1. ihrer Schwangerschaft oder
-- 2. einem Beschäftigungsverbot nach §3 Abs.1 und 3 sowie §5Abs.1 und 2 des Mutterschutzgesetzes 1979 (MSchG), BGBl.Nr.221,
+- 2. einem Beschäftigungsverbot nach § 3 Abs. 1 und 3 sowie § 5 Abs. 1 und 2 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221,
 eine weniger günstige Behandlung erfährt.
 (3) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren Personen, die einem Geschlecht angehören, in besonderer Weise gegenüber Personen des anderen Geschlechtes benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
 (4) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung vor.
+(5) Eine Diskriminierung liegt auch vor, wenn eine Person auf Grund ihres Naheverhältnisses zu einer Person wegen deren Geschlechts diskriminiert wird.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40052817","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -92,6 +93,22 @@ eine weniger günstige Behandlung erfährt.
 
 **Einreihung von Verwendungen und Arbeitsplätzen**
 § 6. Bei der Einreihung von Verwendungen und Arbeitsplätzen in für den Monatsbezug oder das Monatsentgelt bedeutsame Kategorien, wie Besoldungs-, Verwendungs- und Funktionsgruppen oder Dienstklassen, sind keine Kriterien für die Beurteilung der Tätigkeit der Frauen einerseits und der Männer andererseits zu verwenden, die zu einer Diskriminierung führen.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40126079","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
+
+**Einkommensberichte des Bundes**
+§ 6a. (1) Die Bundeskanzlerin oder der Bundeskanzler ist verpflichtet, jährlich bis zum 1. Oktober einen Bericht zur Einkommensanalyse der Dienstnehmerinnen und Dienstnehmer des Bundes zu erstellen. Berichtszeitraum ist das jeweilige vorangegangene Kalenderjahr. Dieser Bericht hat Angaben über
+- 1. die Anzahl der Frauen und die Anzahl der Männer in der jeweiligen Verwendungs-, Entlohnungs- oder Gehaltsgruppe und
+- 2. das Medianeinkommen von vollbeschäftigten Frauen und Männern in der jeweiligen Verwendungs-, Entlohnungs- oder Gehaltsgruppe
+zu enthalten.
+(2) Der Bericht ist derart zu anonymisieren, dass keine Rückschlüsse auf Einzelpersonen möglich sind.
+(3) Der Bericht ist unverzüglich nach seiner Fertigstellung von der Bundeskanzlerin oder vom Bundeskanzler auf der Internethomepage des Bundeskanzleramtes zu veröffentlichen und den Leiterinnen und Leitern der Zentralstellen zu übermitteln. Von den Leiterinnen und Leitern der Zentralstelle ist der Bericht an die zuständigen Zentralausschüsse weiterzuleiten.
+(4) Für Dienstnehmerinnen und Dienstnehmer, für die es kein anzuwendendes Verwendungs-, Entlohnungs- oder Gehaltsgruppenschema gibt, gilt abweichend von Abs. 1 und 3, dass
+- 1. ein Bericht nur zu erstatten ist, wenn die Anzahl dieser Dienstnehmerinnen und Dienstnehmer in der jeweiligen Dienststelle mehr als 150 beträgt,
+- 2. der Bericht entsprechend der für sie zur Anwendung gelangenden Besoldungsstruktur zu erstellen ist,
+- 3. die Berichtspflicht die Leiterin oder den Leiter der jeweiligen Dienststelle trifft und
+- 4. der Bericht dem jeweils zuständigen Personalvertretungsorgan zu übermitteln ist, das den Dienstnehmerinnen und Dienstnehmern auf ihr Verlangen Einsicht in diesen zu gewähren hat.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40052819","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -240,12 +257,13 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 45% beträgt. § 11 Abs. 2 zwei
 (2) Abs. 1 gilt nicht für unterschiedliche Behandlungen aus Gründen der Staatsangehörigkeit sowie eine Behandlung, die sich aus der Rechtsstellung von Staatsangehörigen dritter Staaten oder staatenloser Personen ergibt.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40052832","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 13a","id":"NOR40126072","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
 
 **Begriffsbestimmungen**
-§13a. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund eines in §13 genannten Grundes in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
+§ 13a. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund eines in § 13 genannten Grundes in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
 (2) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren Personen, die einer ethnischen Gruppe angehören, oder Personen mit einer bestimmten Religion oder Weltanschauung, eines bestimmten Alters oder mit einer bestimmten sexuellen Orientierung gegenüber anderen Personen in besonderer Weise benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
 (3) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung vor.
+(4) Eine Diskriminierung liegt auch vor, wenn eine Person auf Grund ihres Naheverhältnisses zu einer Person wegen deren ethnischer Zugehörigkeit, deren Religion oder deren Weltanschauung, deren Alters oder deren sexuellen Orientierung diskriminiert wird.
 
 ## § 13b
 <!-- {"label":"§ 13b","id":"NOR40052833","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -368,12 +386,12 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 (3) Lässt die Dienstnehmerin oder der Dienstnehmer die Beendigung gegen sich gelten, so hat sie oder er Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40052846","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40126073","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
 
 **Sexuelle Belästigung und Belästigung**
-§19. (1) Eine Dienstnehmerin oder ein Dienstnehmer hat gegenüber der Belästigerin oder dem Belästiger Anspruch auf Ersatz des erlittenen Schadens, wenn sie oder er infolge Belästigung nach §§8 und 8a oder 16 im Zusammenhang mit ihrem oder seinem Dienst- oder Ausbildungsverhältnis diskriminiert worden ist.
-(2) Im Fall einer Belästigung nach §§8 Abs.1 Z2 und 8a Abs.1 Z2 oder 16 Abs.1 Z2 besteht der Anspruch einer Dienstnehmerin oder eines Dienstnehmers auf Ersatz des erlittenen Schadens auch gegenüber dem Bund.
-(3) Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat die Dienstnehmerin oder der Dienstnehmer zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf einen Schadenersatz von 720 Euro.
+§ 19. (1) Eine Dienstnehmerin oder ein Dienstnehmer hat gegenüber der Belästigerin oder dem Belästiger Anspruch auf Ersatz des erlittenen Schadens, wenn sie oder er infolge Belästigung nach §§ 8 und 8a oder 16 im Zusammenhang mit ihrem oder seinem Dienst- oder Ausbildungsverhältnis diskriminiert worden ist.
+(2) Im Fall einer Belästigung nach §§ 8 Abs. 1 Z 2 und 8a Abs. 1 Z 2 oder 16 Abs. 1 Z 2 besteht der Anspruch einer Dienstnehmerin oder eines Dienstnehmers auf Ersatz des erlittenen Schadens auch gegenüber dem Bund.
+(3) Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat die Dienstnehmerin oder der Dienstnehmer zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf einen Schadenersatz von 1 000 Euro.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40100116","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
@@ -514,18 +532,16 @@ behauptet,
 (10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40115752","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 24","id":"NOR40126074","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
-§24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
+§ 24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
 (2) Ein Mitglied des Senates, das verhindert ist, seine Funktion auszuüben, ist durch sein Ersatzmitglied zu vertreten.
 (3) Der Senat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
 (4) Der Senat hat seine Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist die Meinung angenommen, für die die Vorsitzende oder der Vorsitzende gestimmt hat. Die oder der Vorsitzende hat ihre oder seine Stimme zuletzt abzugeben.
 (4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beiziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
 (5) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig. Die Bundesregierung hat das Recht, sich über alle Gegenstände der Geschäftsführung der Kommission zu unterrichten.
-(5a) Die Bundesregierung hat ein Mitglied der Kommission abzuberufen, wenn es
-- 1. aufgrund seiner gesundheitlichen Verfassung die mit seiner Funktion verbundenen Aufgaben dauernd nicht mehr erfüllen kann oder
-- 2. die mit seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
+(5a) (Anm.: aufgehoben durch BGBl. I Nr. 6/2011)
 (6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundeskanzlerin oder des Bundeskanzlers näher zu regeln.
 (7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
@@ -661,19 +677,16 @@ behauptet,
 - 3. die Verfolgung von Pflichtverletzungen nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40115754","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40126075","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
 
 **2. Hauptstück**
 **Verfahren**
 **Rechtsstellung**
-§37. (1) Die Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 sind in Ausübung ihrer Tätigkeit selbständig und unabhängig. Die Leiterin oder der Leiter der Zentralstelle ist berechtigt, sich über alle Gegenstände der Geschäftsführung der Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 zu unterrichten.
-(2) Die Leiterin oder der Leiter der Zentralstelle hat eine Gleichbehandlungsbeauftragte, eine Kontaktfrau (Frauenbeauftragte) oder ein Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 abzuberufen, wenn sie oder er oder das Mitglied
-- 1. aufgrund ihrer oder seiner gesundheitlichen Verfassung die mit ihrer oder seiner Funktion verbundenen Aufgaben dauernd nicht mehr erfüllen kann oder
-- 2. die mit ihrer oder seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
-(3) Die Tätigkeit als Kontaktfrau (Frauenbeauftragte) und als Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 ist ein unbesoldetes Ehrenamt, das neben den Berufspflichten und möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben ist. Dabei ist auf die zusätzliche Belastung aus dieser Tätigkeit Rücksicht zu nehmen.
-(4) Den Gleichbehandlungsbeauftragten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der oder dem Dienstvorgesetzten mitzuteilen.
-(5) Die Leiterinnen und Leiter der Dienststellen dürfen die Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in ihrem beruflichen Fortkommen kein Nachteil erwachsen.
-(6) Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleiterin oder der Dienststellenleiter den Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitgliedern des Arbeitskreises für Gleichbehandlungsfragen gemäß §21 des Hochschulgesetzes 2005 die Teilnahme an Fortbildungsveranstaltungen des Dienstgebers auf folgenden Gebieten zu ermöglichen:
+§ 37. (1) Die Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 sind in Ausübung ihrer Tätigkeit selbständig und unabhängig. Die Leiterin oder der Leiter der Zentralstelle ist berechtigt, sich über alle Gegenstände der Geschäftsführung der Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 zu unterrichten.
+(2) Die Tätigkeit als Kontaktfrau (Frauenbeauftragte) und als Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 ist ein unbesoldetes Ehrenamt, das neben den Berufspflichten und möglichst ohne Beeinträchtigung des Dienstbetriebes auszuüben ist. Dabei ist auf die zusätzliche Belastung aus dieser Tätigkeit Rücksicht zu nehmen.
+(3) Den Gleichbehandlungsbeauftragten steht unter Fortzahlung ihrer Dienstbezüge die zur Erfüllung ihrer Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist der oder dem Dienstvorgesetzten mitzuteilen.
+(4) Die Leiterinnen und Leiter der Dienststellen dürfen die Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitglieder des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 in der Ausübung ihrer Tätigkeit nicht beschränken und sie aus diesem Grunde auch nicht benachteiligen. Aus dieser Tätigkeit darf ihnen bei der Leistungsfeststellung und in ihrem beruflichen Fortkommen kein Nachteil erwachsen.
+(5) Soweit es die dienstlichen Erfordernisse gestatten, hat die Dienststellenleiterin oder der Dienststellenleiter den Gleichbehandlungsbeauftragten, Kontaktfrauen (Frauenbeauftragten) und Mitgliedern des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 die Teilnahme an Fortbildungsveranstaltungen des Dienstgebers auf folgenden Gebieten zu ermöglichen:
 - 1. Gleichbehandlungsrecht und Frauenförderung,
 - 2. Menschenrechte,
 - 3. Dienst- und Besoldungsrecht (einschließlich Dienstrechtsverfahren),
@@ -689,7 +702,7 @@ behauptet,
 (3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach der Beendigung der Tätigkeit als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter oder Kontaktfrau (Frauenbeauftragte) fort.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40159872","since":"2007-07-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40159867","since":"2011-03-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ruhen und Enden der Mitgliedschaft und von Funktionen**
 § 39. (1) Die Mitgliedschaft zur Kommission, zu den Arbeitsgruppen und zur Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie die Funktionen als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter und Kontaktfrau (Frauenbeauftragte) ruhen
@@ -734,16 +747,16 @@ behauptet,
 - 12. soweit gemäß den §§ 17 bis 20b Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40115756","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 41","id":"NOR40126077","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
 
 **2. Abschnitt**
 **Sonderbestimmungen für Angehörige von Universitäten**
 **Anwendungsbereich**
-§41. (1) Dieses Bundesgesetz ist auf alle Angehörigen der Universität sowie auf die Bewerberinnen und Bewerber um Aufnahme in ein Arbeitsverhältnis oder ein anderes für eine der in §94 Abs.1 Z2 bis 6 des Universitätsgesetzes2002, BGBl.I Nr.120/2002, genannten Funktionen bestimmtes Rechtsverhältnis zur Universität oder um Aufnahme als Studierende, mit Ausnahme des 3. Abschnittes des 1. Hauptstückes des I. Teiles und des 3. und 4. Abschnitts des 1. Hauptstückes des II. Teiles mit der Maßgabe anzuwenden, dass die Universität als Dienststelle und als Zentralstelle (§2 Abs.1 und 2) gilt und sie die Pflicht zur Leistung von Schadenersatz gemäß §17 Abs.1 trifft.
-(2) Das Recht, sich mit der Gleichbehandlung und Frauenförderung im Bereich der Universitäten im Sinne dieses Bundesgesetzes besonders zu befassen (§27) steht dem gemäß §42 des Universitätsgesetzes2002 an jeder Universität einzurichtenden Arbeitskreis für Gleichbehandlungsfragen zu. Ihm obliegt insbesondere
-- 1. die Erstellung eines Vorschlags für den Frauenförderungsplan (§11a Abs.1) und
-- 2. die Antragstellung auf Erstattung eines Gutachtens an den jeweiligen Senat der Kommission (§23a).
-(3) Auf die Mitglieder der Arbeitskreise ist §37 Abs.4 und 6 anzuwenden. Die Mitglieder der Arbeitskreise haben einmal jährlich Anspruch auf Ersatz der mit der Teilnahme an einer universitätsübergreifenden Veranstaltung aller Arbeitskreise zur Beratung grundsätzlicher Angelegenheiten der Gleichbehandlung und Frauenförderung an den Universitäten verbundenen Reise(Fahrt) auslagen nach Maßgabe der Reisegebührenvorschrift des Bundes.
+§ 41. (1) Dieses Bundesgesetz ist auf alle Angehörigen der Universität sowie auf die Bewerberinnen und Bewerber um Aufnahme in ein Arbeitsverhältnis oder ein anderes für eine der in § 94 Abs. 1 Z 2 bis 6 des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002, genannten Funktionen bestimmtes Rechtsverhältnis zur Universität oder um Aufnahme als Studierende, mit Ausnahme des 3. Abschnittes des 1. Hauptstückes des I. Teiles und des 3. und 4. Abschnitts des 1. Hauptstückes des II. Teiles mit der Maßgabe anzuwenden, dass die Universität als Dienststelle und als Zentralstelle (§ 2 Abs. 1 und 2) gilt und sie die Pflicht zur Leistung von Schadenersatz gemäß § 17 Abs. 1 trifft.
+(2) Das Recht, sich mit der Gleichbehandlung und Frauenförderung im Bereich der Universitäten im Sinne dieses Bundesgesetzes besonders zu befassen (§ 27) steht dem gemäß § 42 des Universitätsgesetzes 2002 an jeder Universität einzurichtenden Arbeitskreis für Gleichbehandlungsfragen zu. Ihm obliegt insbesondere
+- 1. die Erstellung eines Vorschlags für den Frauenförderungsplan (§ 11a Abs. 1) und
+- 2. die Antragstellung auf Erstattung eines Gutachtens an den jeweiligen Senat der Kommission (§ 23a).
+(3) Auf die Mitglieder der Arbeitskreise ist § 37 Abs. 3 und 5 anzuwenden. Die Mitglieder der Arbeitskreise haben einmal jährlich Anspruch auf Ersatz der mit der Teilnahme an einer universitätsübergreifenden Veranstaltung aller Arbeitskreise zur Beratung grundsätzlicher Angelegenheiten der Gleichbehandlung und Frauenförderung an den Universitäten verbundenen Reise(Fahrt) auslagen nach Maßgabe der Reisegebührenvorschrift des Bundes.
 (4) Hat die Universität die Absicht, ein in einem zeitlich befristeten Dienst-, Arbeits- oder anderen Rechtsverhältnis zum Bund oder zur Universität stehendes Mitglied eines Arbeitskreises nicht mehr weiter zu beschäftigen, obwohl eine Weiterverwendung rechtlich zulässig wäre, hat der Rektor diese Absicht dem Arbeitskreis spätestens zwei Wochen vor dem Zeitablauf des Dienst-, Arbeits- oder Rechtsverhältnisses unter Angabe der Gründe schriftlich mitzuteilen.
 
 ## § 42
