@@ -243,6 +243,14 @@ Während einer zusammengefassten Ruhezeit nach Abs. 6 ist eine Beschäftigung un
 (2) Ansprüche nach Abs. 1 bestehen nicht, wenn das Mitglied einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde.
 (3) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR40123178","since":"2011-03-01"} -->
+
+**Nichtverlängerungserklärung**
+§ 27. (1) Ist das Bühnenarbeitsverhältnis für bestimmte Zeit und mindestens für ein Jahr eingegangen worden, hat der/die Theaterunternehmer/in dem Mitglied bis zum 31. Jänner des Jahres, in dem das Arbeitsverhältnis endet, schriftlich mitzuteilen, dass das Arbeitsverhältnis nicht verlängert wird. Unterbleibt die Mitteilung oder erfolgt sie verspätet, gilt das Arbeitsverhältnis für ein weiteres Jahr verlängert, sofern das Mitglied dem/der Theaterunternehmer/in nicht bis spätestens zum 15. Februar des Jahres, in dem das Arbeitsverhältnis endet, schriftlich mitteilt, dass es mit einer Verlängerung des Arbeitsverhältnisses nicht einverstanden ist.
+(2) Mitteilungen nach Abs. 1 sind nur dann wirksam, wenn sie dem/der Vertragspartner/in spätestens zu den in Abs. 1 genannten Zeitpunkten zugegangen sind.
+(3) Durch Kollektivvertrag kann festgesetzt werden, dass die in Abs. 1 genannten Zeitpunkte vorverlegt werden können. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende kollektivvertragliche Bestimmungen, die derartige Regelungen bereits vorsehen, werden nicht berührt.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40123179","since":"2011-01-01"} -->
 
