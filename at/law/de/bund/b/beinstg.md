@@ -131,7 +131,7 @@ Für den Anwendungsbereich der §§ 7b bis 7q gelten die Beschäftigungsverhält
 nach Österreich entsandt werden, für die Dauer der Entsendung.
 
 ## Art. 2 § 7b
-<!-- {"label":"Art. 2 § 7b","id":"NOR40066771","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"Art. 2 § 7b","id":"NOR40126130","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
 
 **Diskriminierungsverbot**
 § 7b. (1) Auf Grund einer Behinderung darf im Zusammenhang mit einem Dienstverhältnis gemäß § 7a Abs. 1 Z 1, Abs. 2 und 4 sowie in der sonstigen Arbeitswelt im Sinne des § 7a Abs. 1 Z 2 bis 4 niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
@@ -148,7 +148,7 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (2) Betriebliche Einstufungsregelungen und Normen der kollektiven Rechtsgestaltung dürfen bei der Regelung der Entlohnungskriterien keine Kriterien vorschreiben, die zu einer Diskriminierung auf Grund einer Behinderung führen.
 (3) Bei der Einreihung von Verwendungen und Arbeitsplätzen der öffentlichen Verwaltung in für den Monatsbezug oder das Monatsentgelt bedeutsame Kategorien, wie Besoldungs-, Verwendungs- und Funktionsgruppen oder Dienstklassen, sind keine Kriterien für die Beurteilung der Tätigkeit zu verwenden, die zu einer Diskriminierung auf Grund einer Behinderung führen.
 (4) Auf den Behinderungsbegriff der Abs. 1 bis 3 ist § 3 mit der Maßgabe anzuwenden, dass ein festgestellter Grad der Behinderung nicht erforderlich ist.
-(5) Die Bestimmungen des Abs. 1 und der §§ 7c bis 7q dieses Bundesgesetzes sind auch auf jeden Elternteil anzuwenden, der auf Grund der Behinderung eines Kindes (Stief-, Wahl-, Pflegekindes) diskriminiert wird, dessen behinderungsbedingt erforderliche Betreuung er wahrnimmt. Sie sind weiters auf Angehörige anzuwenden, die auf Grund der Behinderung einer Person diskriminiert werden, deren behinderungsbedingt erforderliche Betreuung sie überwiegend wahrnehmen. Als Angehörige gelten Ehe- und Lebenspartner, Geschwister sowie Verwandte in gerader Linie mit Ausnahme der Eltern. Im Falle der Belästigung gemäß § 7d sind die Bestimmungen des Abs. 1 und der §§ 7c und 7e bis 7q auf Verwandte in gerader Linie, Geschwister sowie Ehe- und Lebenspartner von Menschen mit Behinderungen anzuwenden.
+(5) Eine Diskriminierung liegt auch vor, wenn eine Person auf Grund ihres Naheverhältnisses zu einer Person wegen deren Behinderung diskriminiert wird.
 (6) Jede Verletzung des Diskriminierungsverbots des Abs. 1 durch einen Bediensteten des Bundes verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
 
 ## Art. 2 § 7c
@@ -220,10 +220,10 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (3) Bei Verletzung des Diskriminierungsverbots des § 7b Abs. 1 Z 10 hat die betroffene Person Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
 
 ## Art. 2 § 7i
-<!-- {"label":"Art. 2 § 7i","id":"NOR40097805","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"Art. 2 § 7i","id":"NOR40126131","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
 
 **Rechtsfolgen einer Belästigung oder bei Benachteiligung infolge einer Beschwerde**
-§ 7i. (1) Bei einer Belästigung (§ 7d) hat die betroffene Person gegenüber dem Belästiger, im Falle einer schuldhaften Unterlassung des Dienstgebers (§ 7d Abs. 2) auch gegenüber diesem, Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 720 € Schadenersatz.
+§ 7i. (1) Bei einer Belästigung (§ 7d) hat die betroffene Person gegenüber dem Belästiger, im Falle einer schuldhaften Unterlassung des Dienstgebers (§ 7d Abs. 2) auch gegenüber diesem, Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen, mindestens jedoch auf 1 000 € Schadenersatz.
 (2) Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots des § 7b Abs. 1 darf der betroffene Dienstnehmer durch den Dienstgeber nicht entlassen, gekündigt oder anders benachteiligt werden. Auch ein anderer Dienstnehmer, der als Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde eines anderen Dienstnehmers unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots nicht entlassen, gekündigt oder anders benachteiligt werden. §§ 7e bis 7g, 7i Abs. 1, 7j bis 7m, 7o und 7p gelten sinngemäß.
 
 ## Art. 2 § 7j
