@@ -35,13 +35,12 @@ language_status: "official"
 § 3. Behinderung im Sinne dieses Bundesgesetzes ist die Auswirkung einer nicht nur vorübergehenden körperlichen, geistigen oder psychischen Funktionsbeeinträchtigung oder Beeinträchtigung der Sinnesfunktionen, die geeignet ist, die Teilhabe am Leben in der Gesellschaft zu erschweren. Als nicht nur vorübergehend gilt ein Zeitraum von mehr als voraussichtlich sechs Monaten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40066741","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40126133","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
 
 **Diskriminierungsverbot**
 § 4. (1) Auf Grund einer Behinderung darf niemand unmittelbar oder mittelbar diskriminiert werden.
-(2) Das Diskriminierungsverbot des Abs. 1 ist auch auf jeden Elternteil anzuwenden, der auf Grund der Behinderung eines Kindes (Stief-, Wahl-, Pflegekindes) diskriminiert wird, dessen behinderungsbedingt erforderliche Betreuung er wahrnimmt.
-(3) Das Diskriminierungsverbot des Abs. 1 ist weiters auf Angehörige anzuwenden, die auf Grund der Behinderung einer Person diskriminiert werden, deren behinderungsbedingt erforderliche Betreuung sie überwiegend wahrnehmen. Als Angehörige gelten Verwandte in gerader Linie mit Ausnahme der Eltern (Abs. 2), Geschwister sowie Ehe- und Lebenspartner.
-(4) Das Diskriminierungsverbot des Abs. 1 ist im Falle der Belästigung gemäß § 5 Abs. 3 auf Verwandte in gerader Linie, Geschwister sowie Ehe- und Lebenspartner von Menschen mit Behinderungen anzuwenden.
+(2) Eine Diskriminierung liegt auch vor, wenn eine Person auf Grund ihres Naheverhältnisses zu einer Person wegen deren Behinderung diskriminiert wird.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 7/2011)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40097811","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
@@ -83,11 +82,11 @@ language_status: "official"
 (3) Die Richtlinien über die Vergabe von Förderungen des Bundes haben vorzusehen, dass bei der Vergabe von Förderungen an natürliche oder juristische Personen die Beachtung dieses Bundesgesetzes sowie des Diskriminierungsverbots gemäß § 7b BEinstG durch die Förderungswerberin oder den Förderungswerber zu berücksichtigen ist, und sichergestellt ist, dass das geförderte Vorhaben den Grundsätzen dieses Bundesgesetzes nicht widerspricht.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40097812","since":"2008-05-01","amended_by":"BGBl. I Nr. 67/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40126134","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
 
 **Rechtsfolgen bei Verletzung des Diskriminierungsverbots**
 § 9. (1) Bei Verletzung des Diskriminierungsverbots gemäß § 4 Abs. 1 hat die betroffene Person jedenfalls Anspruch auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung.
-(2) Bei einer Belästigung gemäß § 5 Abs. 3 hat die betroffene Person gegenüber der Belästigerin oder dem Belästiger jedenfalls Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf 720 €.
+(2) Bei einer Belästigung gemäß § 5 Abs. 3 hat die betroffene Person gegenüber der Belästigerin oder dem Belästiger jedenfalls Anspruch auf Ersatz des erlittenen Schadens. Neben dem Ersatz eines allfälligen Vermögensschadens hat die betroffene Person zum Ausgleich der erlittenen persönlichen Beeinträchtigung Anspruch auf angemessenen Schadenersatz, mindestens jedoch auf 1 000 €.
 (3) Ist die Belästigung in Vollziehung der Gesetze erfolgt, besteht der Anspruch auch gegen den zuständigen Rechtsträger.
 (4) Bei der Bemessung der Höhe des immateriellen Schadenersatzes ist insbesondere auf die Dauer der Diskriminierung, die Schwere des Verschuldens, die Erheblichkeit der Beeinträchtigung und Mehrfachdiskriminierungen Bedacht zu nehmen.
 (5) Als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots darf die betroffene Person nicht benachteiligt werden. Auch eine andere Person, die als Zeugin oder Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde einer betroffenen Person unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbots nicht benachteiligt werden. Abs. 1 und 2 sowie §§ 12 und 14 ff gelten sinngemäß.
