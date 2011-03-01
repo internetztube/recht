@@ -51,29 +51,27 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (3) Die vom Vorsitzenden des Dienststellenwahlausschusses zu unterfertigende Wahlkundmachung ist an der Amtstafel, in Ermangelung einer solchen an einer anderen Stelle der Dienststelle anzuschlagen, so daß alle Wahlberechtigten leicht von ihrem Inhalt Kenntnis nehmen können. In größeren Dienststellen ist sie an mehreren Stellen anzuschlagen. Die Kundmachung ist bis zur Beendigung der Wahlhandlung zu belassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12002626","since":"1981-02-19"} -->
+<!-- {"label":"§ 4","id":"LBG40011855","since":"2011-03-01","amended_by":"LGBl. Nr. 81/2010"} -->
 
 **§ 4**
-(1) Der Dienststellenleiter ist verpflichtet dem Dienststellenwahlausschuß das zur Durchführung der Wahl erforderliche Verzeichnis der Bediensteten der Dienststelle spätestens fünf Wochen vor dem (ersten) Wahlgang zur Verfügung zu stellen. In das Verzeichnis sind alle Bediensteten aufzunehmen, die am Tage der Wahlausschreibung der Dienststelle angehören, und zwar auch dann, wenn sie einer anderen Dienststelle dienstzugeteilt sind. Bedienstete, die von einer anderen Dienststelle dienstzugeteilt sind, sind in das Verzeichnis nicht aufzunehmen.
-(2) Das Verzeichnis hat die Familien- und Vornamen und die Geburtsdaten der Bediensteten zu enthalten. Das Verzeichnis hat weiters Angaben über Tatsachen zu enthalten, die für die Beurteilung der Wahlberechtigung der Bediensteten gemäß § 13 des Burgenländischen Landes-Personalvertretungsgesetzes von Bedeutung sind.
-(3) Werden für eine Dienststelle gemäß § 5 des Burgenländischen Landes-Personalvertretungsgesetzes mehrere Organe der Dienstnehmerschaft gebildet, so sind vom Dienststellenleiter gesonderte, den für die Zwecke sprechende Verzeichnisse zu erstellen. Wird für zwei oder mehrere Dienststellen gemäß § 5 des Burgenländischen Landes-Personalvertretungsgesetzes ein gemeinsames Organ der Dienstnehmerschaft gebildet, so hat der gemäß § 5 Abs. 3 des Burgenländischen Landes-Personal-Vertretungsgesetzes bestimmete Leiter der zusammengefaßten Dienststellen ein Verzeichnis sämtlicher Bediensteter, die den zusammengefaßten Dienststellen angehören, zur Verfügung zu stellen. Die Leiter der einzelnen Dienststellen haben in diesem Fall dem Leiter der zusammengefaßten Dienststellen die erforderlichen Unterlagen zu liefern.
+(1) Der Vorstand der nach der Geschäftseinteilung des Amtes der Burgenländischen Landesregierung für Personalangelegenheiten zuständigen Abteilung ist verpflichtet, dem Dienststellenwahlausschuss das zur Durchführung der Wahl erforderliche Verzeichnis der Bediensteten der Dienststelle spätestens sechs Wochen vor dem (ersten) Wahltag zur Verfügung zu stellen. In das Verzeichnis sind alle Bediensteten aufzunehmen, die am Tage der Wahlausschreibung der Dienststelle angehören, und zwar auch dann, wenn sie einer anderen Dienststelle dienstzugeteilt sind. Bedienstete, die von einer anderen Dienststelle dienstzugeteilt sind, sind in das Verzeichnis nicht aufzunehmen.
+(2) Das Verzeichnis hat die Familien- und Vornamen, die Amtstitel und die Geburtsdaten der Bediensteten zu enthalten. Das Verzeichnis hat weiters Angaben über Tatsachen zu enthalten, die für die Beurteilung der Wahlberechtigung der Bediensteten gemäß § 13 des Burgenländischen Landes-Personalvertretungsgesetzes von Bedeutung sind.
+(3) Werden für eine Dienststelle gemäß § 5 des Burgenländischen Landes-Personalvertretungsgesetzes mehrere Organe der Personalvertretung gebildet, so hat der in § 4 Abs. 1 angeführte Abteilungsvorstand gesonderte, den für die Zwecke der Personalvertretung getrennten Dienststellenteilen entsprechende Verzeichnisse zu erstellen. Wird für zwei oder mehrere Dienststellen gemäß § 5 des Burgenländischen Landes-Personalvertretungsgesetzes ein gemeinsames Organ der Dienstnehmerschaft gebildet, so hat der gemäß § 5 Abs. 3 des Burgenländischen Landes-Personal-Vertretungsgesetzes bestimmete Leiter der zusammengefaßten Dienststellen ein Verzeichnis sämtlicher Bediensteter, die den zusammengefaßten Dienststellen angehören, zur Verfügung zu stellen. Die Leiter der einzelnen Dienststellen haben in diesem Fall dem Leiter der zusammengefaßten Dienststellen die erforderlichen Unterlagen zu liefern.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12006041","since":"1996-06-18","amended_by":"LGBl. Nr. 63/1996"} -->
+<!-- {"label":"§ 5","id":"LBG40011856","since":"2011-03-01","amended_by":"LGBl. Nr. 81/2010"} -->
 
-**§5**
-(1) Der Dienststellenwahlausschuß hat an Hand der Verzeichnisse (§4) die Wahlberechtigten festzustellen, indem er jene Bediensteten ausscheidet, die
-- a) teilbeschäftigt sind, wenn das Ausmaß der Dienstverpflichtung bei der Dienststelle am Tag der Wahlausschreibung nicht mindestens die Hälfte der vollen Dienstverpflichtung beträgt;
-- b) gemäß §13 Abs.3 des Burgenländischen Landes-Personalvertretungsgesetzes vom Wahlrecht ausgeschlossen sind.
-(2) Auf Grund der Feststellungen nach Abs.1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuß die Wählerliste zu verfassen.
+**§ 5**
+(1) Der Dienststellenwahlausschuss hat an Hand der Verzeichnisse (§ 4) die Wahlberechtigten festzustellen, indem er jene Bediensteten ausscheidet, die gemäß § 13 Abs. 2 und 3 des Burgenländischen Landes-Personalvertretungsgesetzes vom Wahlrecht ausgeschlossen sind.
+(2) Auf Grund der Feststellungen nach Abs. 1 und allfällig notwendiger Ergänzungen hat der Dienststellenwahlausschuß die Wählerliste zu verfassen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12002627","since":"1981-02-19"} -->
+<!-- {"label":"§ 6","id":"LBG40011857","since":"2011-03-01","amended_by":"LGBl. Nr. 81/2010"} -->
 
-**§6**
-(1) Die Wählerliste ist spätestens fünf Wochen vor dem (ersten) Wahltag aufzulegen (§18) Abs.2 zweiter Satz des Burgenländischen Landes-Personalvertretungsgesetzes). Einwendungen gegen die Wählerliste sind beim Vorsitzenden des Dienststellenwahlausschusses einzubringen. Verspätet eingebrachte Einwendungen haben unberücksichtigt zu bleiben.
+**§ 6**
+(1) Die Wählerliste ist spätestens fünf Wochen vor dem (ersten) Wahltag aufzulegen (§ 18) Abs. 2 zweiter Satz des Burgenländischen Landes-Personalvertretungsgesetzes). Einwendungen gegen die Wählerliste sind beim Vorsitzenden des Dienststellenwahlausschusses einzubringen. Verspätet eingebrachte Einwendungen haben unberücksichtigt zu bleiben.
 (2) Der Dienststellenwahlausschuß hat seine Entscheidung über Einwendungen dem Bediensteten, der die Einwendungen erhoben hat und dem Bediensteten, auf den sich die Einwendung bezieht, schriftlich zuzustellen. Erachtet der Dienststellenwahlausschuß die Einwendung als begründet, so hat er die Wählerliste unter Beisetzung des Datums der Entscheidung unverzüglich richtigzustellen.
-(3) Das Recht der Berufung gegen die Entscheidung des Dienststellenwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat, und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich oder telegrafisch einzubringen, zu begründen und an den Dienststellenwahlausschuß zu richten. Der Dienststellenwahlausschuß hat die Berufung unverzüglich dem Landeswahlausschuß vorzulegen, welcher über die Berufung so rechtzeitig vor dem (ersten) Wahltag zu entscheiden hat, daß die Entscheidung vom Dienststellenwahlausschuß noch beachtet werden kann.
+(3) Das Recht der Berufung gegen die Entscheidung des Dienststellenwahlausschusses steht dem Bediensteten, der die Einwendung erhoben hat, und dem Bediensteten, der durch die Entscheidung betroffen ist, innerhalb von drei Arbeitstagen ab der Zustellung der Entscheidung zu. Das Rechtsmittel ist schriftlich einzubringen, zu begründen und an den Dienststellenwahlausschuss zu richten. Der Dienststellenwahlausschuß hat die Berufung unverzüglich dem Landeswahlausschuß vorzulegen, welcher über die Berufung so rechtzeitig vor dem (ersten) Wahltag zu entscheiden hat, daß die Entscheidung vom Dienststellenwahlausschuß noch beachtet werden kann.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12002628","since":"1981-02-19"} -->
@@ -122,10 +120,10 @@ des Dienststellenwahlausschusses sowie mit dem Vor- und Zunamen des Wahlberechti
 (3) Die Wahlhandlung hat zu der gemäß §18 Abs.4 des Burgenländischen Landes-Personalvertretungsgesetzes bestimmten Zeit an dem gemäß §18 Abs.4 des Burgenländischen Landes-Personalvertretungsgesetzes bestimmten Ort stattzufinden. Der Wahlort muß für die Durchführung der Wahl geeignet sein und soll möglichst in der Dienststelle liegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12002632","since":"1981-02-19"} -->
+<!-- {"label":"§ 11","id":"LBG40011858","since":"2011-03-01","amended_by":"LGBl. Nr. 81/2010"} -->
 
-**§11**
-Der Dienststellenausschuß hat dafür zu sorgen, daß eine, im Bedarfsfall mehrere Wahlzellen am Wahlort vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlort, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des §60 der Nationalrats-Wahlordnung1971, BGBlNr.391/1970, sinngemäß.
+**§ 11**
+Der Dienststellenwahlausschuss hat dafür zu sorgen, daß eine, im Bedarfsfall mehrere Wahlzellen am Wahlort vorhanden sind. Als Wahlzelle genügt jede Absonderungsvorrichtung am Wahlort, die ein Beobachten des Wählers bei der Stimmabgabe verhindert. Im übrigen gelten für die Einrichtung der Wahlzelle die Bestimmungen des § 60 der Nationalrats-Wahlordnung 1971, BGBl. Nr. 391/1970, sinngemäß.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12002633","since":"1981-02-19"} -->
@@ -163,10 +161,10 @@ Kennzeichnung nicht eindeutig hervorgeht, welche Wählergruppe er wählen wollte
 (3) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzettel außer zur Kennzeichnung der Wählergruppe angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der in den Abs.1 und 2 angeführten Ungültigkeitsgründe ergibt. Im Wahlkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit nicht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12002637","since":"1981-02-19"} -->
+<!-- {"label":"§ 16","id":"LBG40011859","since":"2011-03-01","amended_by":"LGBl. Nr. 81/2010"} -->
 
-**§16**
-Der Vorsitzende des Dienststellenausschusses hat für die Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung und für die Beobachtung der Bestimmungen des Burgenländischen Landes-Personalvertretungsgesetzes und dieser Verordnung Sorge zu tragen.
+**§ 16**
+Der Vorsitzende des Dienststellenwahlausschusses hat für die Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung und für die Beobachtung der Bestimmungen des Burgenländischen Landes-Personalvertretungsgesetzes und dieser Verordnung Sorge zu tragen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG12002638","since":"1981-02-19"} -->
