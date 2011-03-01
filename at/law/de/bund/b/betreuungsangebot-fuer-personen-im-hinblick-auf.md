@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40121591","since":"2010-09-09","amended_by":"BGBl. II Nr. 290/2010"} -->
+<!-- {"label":"Art. 1","id":"NOR40127476","since":"2011-03-01","amended_by":"BGBl. II Nr. 73/2011"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -65,17 +65,19 @@ language_status: "official"
 | 9020 Klagenfurt |
 | Oikos |
 | Verein für Suchtkranke - Beratungsstelle |
-| Pischeldorferstraße 7 |
+| Pischldorferstraße 7 |
 | 9020 Klagenfurt |
 | Stationäres Betreuungsangebot |
-| Landeskrankenhaus Klagenfurt |
+| Allgemein öffentliches |
+| Klinikum – Klagenfurt am Wörthersee |
 | Abteilung für Neurologie und Psychiatrie des Kindes- und Jugendalters |
 | St. Veiter-Straße 47 |
 | 9020 Klagenfurt |
-| Landeskrankenhaus Klagenfurt |
+| Allgemein öffentliches |
+| Klinikum – Klagenfurt am Wörthersee |
 | Abteilung für Psychiatrie und Psychotherapie |
 | St. Veiter-Straße 47 |
-| 9026 Klagenfurt |
+| 9020 Klagenfurt |
 | Landeskrankenhaus Villach |
 | Neurologie und Psychosomatik |
 | Nikolaigasse 43 |
@@ -88,16 +90,32 @@ language_status: "official"
 | Ambulantes Betreuungsangebot |
 | Psychosoziale Zentren GmbH |
 | Suchtberatung Bruck/Leitha |
-| Leithagürtel 17 |
+| Wienergasse 3/Stiege B/2 DG |
 | 2460 Bruck/Leitha |
 | Psychosoziale Zentren GmbH |
 | Suchtberatung Gänserndorf |
 | Bahnstraße 51 |
 | 2230 Gänserndorf |
 | Psychosoziale Zentren GmbH |
+| Suchtberatung Hollabrunn |
+| Kühschelmgasse 5 |
+| 2020 Hollabrunn |
+| Psychosoziale Zentren GmbH |
+| Suchtberatung Klosterneuburg |
+| Hundskehle 21/5 |
+| 3400 Klosterneuburg |
+| Psychosoziale Zentren GmbH |
+| Suchtberatung Mistelbach |
+| Hauptplatz 7-8/1. Stock |
+| 2130 Mistelbach |
+| Psychosoziale Zentren GmbH |
 | Suchtberatung Schwechat |
 | Wienerstraße 1/Top 6 |
 | 2320 Schwechat |
+| Psychosoziale Zentren GmbH |
+| Suchtberatung Stockerau |
+| Kochplatz 7-9 |
+| 2000 Stockerau |
 | Psychosoziale Zentren GmbH |
 | Suchtberatung Tulln |
 | Königstetterstraße 1 |
@@ -166,36 +184,37 @@ language_status: "official"
 | Rauchengern Nr. 8 |
 | 3021 Pressbaum Verwaltung: 1130 Wien, Bergenstammgasse 9b/8 |
 - 4. in Oberösterreich:
-Ambulantes Betreuungsangebot
-Circle Jugend- und Drogenberatungsstelle Richard-Wagner-Straße 3
-4600 Wels
-Ego
-Beratungsstelle für Jugend-, Drogen- und Alkoholprobleme
-Ringstraße 45
-5280 Braunau
-Ikarus
-Beratungsstelle für Jugend- und Suchtfragen
-Dr. Alois-Scherer-Straße 17/1
-4840 Vöcklabruck
-Point
-Beratungsstelle für Suchtfragen
-Figulystraße 32
-4020 Linz
-X-Dream
-Beratungsstelle für Jugendliche und Suchtfragen
-Bahnhofstraße 8/2
-4400 Steyr
-Oberösterreichische Landesnervenklinik Wagner-Jauregg
-Wagner-Jauregg-Weg 15
-4020 Linz
-Stationäres Betreuungsangebot
-Erlenhof
-Therapiestation
-Taubing 7
-4731 Prambachkirchen
-Oberösterreichische Landesnervenklinik Wagner-Jauregg
-Wagner-Jauregg-Weg 15
-4020 Linz
+| Ambulantes Betreuungsangebot |
+| Drogenberatungsstelle Circle |
+| Richard-Wagner-Straße 3 |
+| 4600 Wels |
+| Ego |
+| Beratungsstelle für Jugend-, Drogen- und Alkoholprobleme |
+| Ringstraße 45 |
+| 5280 Braunau |
+| Ikarus |
+| Beratungsstelle für Jugend- und Suchtfragen |
+| Dr. Alois-Scherer-Straße 17/1 |
+| 4840 Vöcklabruck |
+| Point |
+| Beratungsstelle für Suchtfragen |
+| Figulystraße 32 |
+| 4020 Linz |
+| X-Dream |
+| Beratungsstelle für Jugendliche und Suchtfragen |
+| Bahnhofstraße 8/2 |
+| 4400 Steyr |
+| Oberösterreichische Landesnervenklinik Wagner-Jauregg |
+| Wagner-Jauregg-Weg 15 |
+| 4020 Linz |
+| Stationäres Betreuungsangebot |
+| Erlenhof |
+| Therapiestation |
+| Taubing 7 |
+| 4731 Prambachkirchen |
+| Oberösterreichische Landesnervenklinik Wagner-Jauregg |
+| Wagner-Jauregg-Weg 15 |
+| 4020 Linz |
 - 5. in Salzburg:
 | Ambulantes Betreuungsangebot |
 | Christian-Doppler-Klinik Salzburg |
@@ -289,7 +308,7 @@ Wagner-Jauregg-Weg 15
 | Ing.-Etzel-Straße 5/3. St. |
 | 6020 Innsbruck |
 | Drogenberatungsstelle des |
-| Jugendzentrums Z6 |
+| Jugendzentrums Z 6 |
 | Dreiheiligenstraße 9 |
 | 6020 Innsbruck |
 | Universitätsklinik für Psychiatrie Innsbruck |
@@ -304,7 +323,7 @@ Wagner-Jauregg-Weg 15
 | Stationäres Betreuungsangebot |
 | Haus am Seespitz |
 | Kurzzeittherapie für Drogenabhängige |
-| 6212 Maurach Nr.124 |
+| 6212 Maurach Nr. 124 |
 | Psychiatrisches Krankenhaus des Landes Tirol |
 | Drogenentzugsstation B3 |
 | Thurnfeldgasse 14 |
