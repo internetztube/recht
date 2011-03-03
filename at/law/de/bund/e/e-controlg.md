@@ -1,0 +1,523 @@
+---
+title: "Energie-Control-Gesetz"
+short: "E-ControlG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 110/2010"
+source_id: "20007046"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Energie-Control-Gesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40124032","since":"2011-03-03"} -->
+
+**Verfassungsbestimmung**
+§ 1. (1) (Verfassungsbestimmung) Die Erlassung, Aufhebung sowie die Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesem Bundesgesetz geregelten Angelegenheiten können unmittelbar von den in diesen Vorschriften vorgesehenen Einrichtungen besorgt werden.
+(2) Durch dieses Bundesgesetz werden umgesetzt:
+- 1. die Richtlinie 2009/72/EG über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG, ABl. Nr. L 211 vom 14.08.2009 S. 55, und
+- 2. die Richtlinie 2009/73/EG über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG, ABl. Nr. L 211 vom 14.08.2009 S. 94.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40124033","since":"2011-03-03"} -->
+
+**Errichtung der Regulierungsbehörde**
+§ 2. (1) Zur Besorgung der Regulierungsaufgaben im Bereich der Elektrizitäts- und Erdgaswirtschaft wird unter der Bezeichnung „Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft (E-Control)“ eine Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit eingerichtet.
+(2) Sitz dieser Anstalt ist Wien. Ihr Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet. Sie ist berechtigt, das Bundeswappen zu führen. Sie ist ein Unternehmen im Sinn des Unternehmensgesetzbuches – UGB, dRGBl. S 219/1897, und ist im Firmenbuch beim Handelsgericht Wien zu protokollieren.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40124034","since":"2011-03-03"} -->
+
+**Begriffsbestimmungen**
+§ 3. Im Sinne dieses Bundesgesetzes bezeichnet der Ausdruck
+- 1. „Agentur“ die durch die Verordnung (EG) Nr. 713/2009 des Europäischen Parlaments und des Rates zur Gründung einer Agentur für die Zusammenarbeit der Energieregulierungsbehörden, ABl. Nr. L 211 vom 14.08.2009 S. 1, errichtete Agentur für die Zusammenarbeit der Energieregulierungsbehörden;
+- 2, „Verordnung (EG) Nr. 713/2009“ die Verordnung (EG) Nr. 713/2009 des Europäischen Parlaments und des Rates zur Gründung einer Agentur für die Zusammenarbeit der Energieregulierungsbehörden, ABl. Nr. L 211 vom 14.08.2009 S. 1;
+- 3. „Verordnung (EG) Nr. 714/2009“ die Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003, ABl. Nr. L 211 vom 14.08.2009 S. 15;
+- 4. „Verordnung (EG) Nr. 715/2009“ die Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211/36 vom 14.08.2009 S. 36;
+- 5. „Richtlinie 2009/72/EG“ die Richtlinie 2009/72/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Elektrizitätsbinnenmarkt und zur Aufhebung der Richtlinie 2003/54/EG, ABl. Nr. L 211 vom 14.08.2009 S. 55;
+- 6. „Richtlinie 2009/73/EG“ die Richtlinie 2009/73/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über gemeinsame Vorschriften für den Erdgasbinnenmarkt und zur Aufhebung der Richtlinie 2003/55/EG, ABl. Nr. L 211 vom 14.08.2009 S. 94.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40124035","since":"2011-03-03"} -->
+
+**Allgemeine Ziele**
+§ 4. Bei Wahrnehmung der Regulierungsaufgaben trifft die E-Control im Rahmen ihrer Aufgaben und Befugnisse, gegebenenfalls in Zusammenarbeit mit anderen einschlägigen nationalen Behörden, insbesondere den Wettbewerbsbehörden, und unbeschadet deren Zuständigkeiten sowie unbeschadet der Zuständigkeit des Bundesministers für Wirtschaft, Familie und Jugend in Fragen der obersten Energiepolitik alle angemessenen Maßnahmen zur Erreichung folgender Ziele:
+- 1. Förderung - in enger Zusammenarbeit mit der Agentur, den Regulierungsbehörden der Mitgliedstaaten und der Europäischen Kommission - eines wettbewerbsbestimmten, sicheren und ökologisch nachhaltigen Elektrizitäts- und Erdgasbinnenmarktes in der Gemeinschaft und effektive Öffnung des Marktes für alle Kunden und Lieferanten in der Gemeinschaft, sowie Gewährleistung geeigneter Bedingungen, damit Elektrizitäts- und Gasnetze unter Berücksichtigung der langfristigen Ziele wirkungsvoll und zuverlässig betrieben werden;
+- 2. Entwicklung wettbewerbsbestimmter und funktionierender Regionalmärkte in der Gemeinschaft zur Verwirklichung der unter Z 1 genannten Ziele;
+- 3. Aufhebung der bestehenden Beschränkungen des Elektrizitäts- und Erdgashandels zwischen den Mitgliedstaaten, einschließlich des Aufbaus geeigneter grenzüberschreitender Übertragungskapazitäten im Hinblick auf die Befriedigung der Nachfrage und die Förderung der Integration der nationalen Märkte zur Erleichterung der Elektrizitäts- und Erdgasflüsse innerhalb der Gemeinschaft;
+- 4. Beiträge zur möglichst kostengünstigen Verwirklichung der angestrebten Entwicklung verbraucherorientierter, sicherer, zuverlässiger und effizienter nichtdiskriminierender Systeme sowie Förderung der Angemessenheit der Systeme und, im Einklang mit den allgemeinen Zielen der Energiepolitik, der Energieeffizienz sowie der Einbindung von Strom und Gas aus erneuerbaren Energiequellen und dezentraler Erzeugung im kleinen und großen Maßstab sowohl in Übertragungs- bzw. Fernleitungsnetze als auch in Verteilernetze;
+- 5. Erleichterung des Anschlusses neuer Erzeugungs- und Gewinnungsanlagen an das Netz, insbesondere durch Beseitigung von Hindernissen, die den Zugang neuer Marktteilnehmer und die Einspeisung von Strom oder Erdgas aus erneuerbaren Energiequellen verhindern könnten;
+- 6. Sicherstellung, dass für Netzbetreiber und Netznutzer kurzfristig wie langfristig angemessene Anreize bestehen, Effizienzsteigerungen bei der Netzleistung zu gewährleisten und die Marktintegration zu fördern;
+- 7. Maßnahmen, die bewirken, dass die Kunden Vorteile aus dem effizienten Funktionieren des nationalen Marktes ziehen, Förderung eines effektiven Wettbewerbs und Beiträge zur Gewährleistung des Verbraucherschutzes;
+- 8. Beiträge zur Verwirklichung hoher Standards bei der Gewährleistung der Grundversorgung und der Erfüllung gemeinwirtschaftlicher Verpflichtungen im Bereich der Strom- und Erdgasversorgung, zum Schutz benachteiligter Kunden und im Interesse der Kompatibilität der beim Anbieterwechsel von Kunden erforderlichen Datenaustauschverfahren.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40124036","since":"2011-03-03"} -->
+
+**Organe**
+§ 5. (1) Organe der E-Control sind:
+- 1. der Vorstand,
+- 2. die Regulierungskommission,
+- 3. der Aufsichtsrat.
+(2) Die Organe der E-Control und ihre Mitglieder sind mit Ausnahme der Angelegenheiten des Abs. 4 in Ausübung ihres Amtes an keine Weisungen gebunden und handeln unabhängig von Marktinteressen. Insbesondere dürfen sie keine Funktionen ausüben, die ihre Unabhängigkeit gefährden. Den Organen der E-Control dürfen Mitglieder der Bundesregierung, einer Landesregierung, eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments nicht angehören.
+(3) Der Bundesminister für Wirtschaft, Familie und Jugend hat das Recht, sich jederzeit über alle Gegenstände der Geschäftsführung und Aufgabenerfüllung zu unterrichten. Alle Organe der E-Control haben dem Bundesminister für Wirtschaft, Familie und Jugend unverzüglich und auf Verlangen schriftlich alle diesbezüglichen Anfragen zu beantworten.
+(4) Die im ÖSG, Energielenkungsgesetz, KWK-Gesetz, § 69 ElWOG, BGBl. I Nr. 143/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, § 92 ElWOG 2010 und § 59 GWG der E-Control übertragenen Aufgaben werden von der E-Control unter der Leitung und nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend besorgt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40124037","since":"2011-03-03"} -->
+
+**Vorstand**
+§ 6. (1) Der Vorstand der E-Control besteht aus zwei Mitgliedern.
+(2) Die Mitglieder des Vorstands werden vom Bundesminister für Wirtschaft, Familie und Jugend bestellt; die einmalige Wiederbestellung ist zulässig. Die Funktionsperiode beträgt fünf Jahre.
+(3) Die Mitglieder des Vorstands müssen im Energiebereich fachkundige Personen sein, die das Wahlrecht zum Nationalrat besitzen. Zum Vorstand kann ernannt werden, wer
+- 1. persönlich und fachlich zur Ausübung des Amtes geeignet ist,
+- 2. ein rechtswissenschaftliches, wirtschaftswissenschaftliches oder technisches Studium abgeschlossen hat und
+- 3. eine mindestens fünfjährige Berufserfahrung auf dem Gebiet der Energiewirtschaft hat.
+(4) Der Vorstand darf für die Dauer seiner Funktion keine weitere Tätigkeit ausüben, die ihn an der Erfüllung seiner Aufgaben behindert oder geeignet ist, seine volle Unbefangenheit in Zweifel zu ziehen, oder sonstige wesentliche Interessen seiner Funktion gefährdet; dies gilt insbesondere für die in § 4 Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330/1983, umschriebenen Tätigkeiten.
+(5) Vor der Bestellung hat der Bundesminister für Wirtschaft, Familie und Jugend eine Ausschreibung zu veranlassen; das Stellenbesetzungsgesetz 1998, BGBl. I Nr. 26/1998, ist anzuwenden. Den Dienstvertrag mit dem bestellten Vorstand schließt für die E-Control der Aufsichtsrat ab.
+(6) (Verfassungsbestimmung) Vor der Bestellung durch den Bundesminister findet eine Anhörung im zuständigen Ausschuss des Nationalrates statt.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40124038","since":"2011-03-03"} -->
+
+**Aufgaben des Vorstandes**
+§ 7. (1) Der Vorstand leitet den Dienstbetrieb und führt die Geschäfte der E-Control. Er ist zur Besorgung aller der E-Control übertragenen Aufgaben zuständig, die nicht bundesgesetzlich der Regulierungskommission oder dem Aufsichtsrat zugewiesen sind. Der Vorstand vertritt die E-Control nach außen.
+(2) Der Vorstand hat eine Geschäftsordnung zu erlassen. In der Geschäftsordnung ist Vorsorge zu treffen, dass die Aufgaben der E-Control in gesetzmäßiger, zweckmäßiger, wirtschaftlicher und sparsamer Weise besorgt werden. In der Geschäftsordnung ist insbesondere zu regeln, unter welchen Voraussetzungen sich der Vorstand unbeschadet seiner eigenen Verantwortlichkeit durch Bedienstete der E-Control vertreten lassen kann. Die Geschäftsordnung ist auf der Homepage der E-Control zu veröffentlichen.
+(3) Der Vorstand hat alle notwendigen organisatorischen Vorkehrungen zu treffen, um den Organen der E-Control die Erfüllung ihrer Aufgaben zu ermöglichen.
+(4) Der Vorstand berichtet dem Aufsichtsrat regelmäßig über die Entwicklung der Energiemärkte, die Tätigkeitsschwerpunkte und den Gang der Geschäfte der E-Control sowie über wesentliche Abweichungen vom Budget. Über außergewöhnliche Ereignisse berichtet der Vorstand dem Vorsitzenden des Aufsichtsrates unverzüglich.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40124039","since":"2011-03-03"} -->
+
+**Funktionsdauer des Vorstandes**
+§ 8. (1) Die Funktion eines Mitglieds des Vorstandes der E-Control endet
+- 1. mit Ablauf der Funktionsperiode,
+- 2. mit Zurücklegung der Funktion nach Erörterung und Abstimmung mit dem Aufsichtsrat,
+- 3. mit der Abberufung durch den dem Bundesminister für Wirtschaft, Familie und Jugend gemäß Abs. 3.
+(2) Die Zurücklegung der Funktion als Mitglied des Vorstands ist dem Aufsichtsrat und dem Bundesminister für Wirtschaft, Familie und Jugend schriftlich bekannt zu geben. Der Bundesminister für Wirtschaft, Familie und Jugend veranlasst die Bestellung eines neuen Mitglieds des Vorstands.
+(3) Der Bundesminister für Wirtschaft, Familie und Jugend hat ein Mitglied des Vorstands aus wichtigem Grund abzuberufen, wenn
+- 1. nachträglich hervorkommt, dass eine Bestellungsvoraussetzung nicht gegeben war oder weggefallen ist,
+- 2. dauernde Unfähigkeit zur Ausübung der Funktion eintritt oder wenn der Vorstand infolge Krankheit, Unfalls oder eines Gebrechens länger als ein halbes Jahr vom Dienst abwesend ist oder
+- 3. eine Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe vorliegt, wenn die verhängte Freiheitsstrafe ein Jahr übersteigt, oder die nicht bedingt nachgesehene Freiheitsstrafe sechs Monate übersteigt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40124040","since":"2011-03-03"} -->
+
+**Rechtsschutz**
+§ 9. (1) Entscheidungen des Vorstands der E-Control, soweit es sich nicht um Bescheide gemäß Abs. 2, Angelegenheiten des § 5 Abs. 4 und Verwaltungsstrafsachen handelt, unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
+(2) Über Beschwerden gegen Entscheidungen des Vorstands der E-Control in Angelegenheiten der Feststellung der Kostenbasis gemäß § 48 Abs. 1 ElWOG 2010 entscheidet die Regulierungskommission der E-Control. Der Vorstand hat der Regulierungskommission Sachverständige zur Verfügung zu stellen, die an den Entscheidungen des Vorstandes gemäß § 48 Abs. 1 ElWOG 2010 weder direkt noch indirekt mitwirken. In Ausübung ihrer Tätigkeit für die Regulierungskommission unterliegen die Sachverständigen keinen Weisungen des Vorstandes und agieren unabhängig. Das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, ist sinngemäß anzuwenden; die Bestimmungen des § 7 AVG gelten auch für diese Sachverständigen, insbesondere § 7 Abs. 1 Z 4 AVG.
+(3) Über Berufungen gegen Entscheidungen des Vorstands der E-Control in Angelegenheiten der unter der Leitung und nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend besorgten Angelegenheiten (§ 5 Abs. 4) entscheidet der Bundesminister für Wirtschaft, Familie und Jugend.
+(4) Entscheidungen der Regulierungskommission der E-Control unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg. Gegen alle Entscheidungen der Regulierungskommission der E-Control kann Beschwerde an den Verwaltungsgerichtshof erhoben werden.
+(5) Die E-Control kann gegen Entscheidungen des unabhängigen Verwaltungssenates, die eine Amtshandlung der E-Control zum Gegenstand haben, Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40124041","since":"2011-03-03"} -->
+
+**Regulierungskommission**
+§ 10. (1) Die Regulierungskommission der E-Control besteht aus fünf von der Bundesregierung ernannten Mitgliedern. Ein Mitglied der Kommission hat dem Richterstand anzugehören. Bei seiner Bestellung hat die Bundesregierung auf einen Dreiervorschlag des Präsidenten des Obersten Gerichtshofes Bedacht zu nehmen. Die Bestellung der anderen Mitglieder erfolgt auf Vorschlag des Bundesministers für Wirtschaft, Familie und Jugend. Dabei ist darauf Bedacht zu nehmen, dass mindestens ein Mitglied über technische, die anderen Mitglieder über juristische und/oder ökonomische Kenntnisse verfügen. Die Funktionsperiode der Mitglieder der Regulierungskommission beträgt fünf Jahre. Eine einmalige Wiederbestellung ist zulässig.
+(2) Für jedes Mitglied bestellt die Bundesregierung ein Ersatzmitglied. Das Ersatzmitglied tritt bei Verhinderung des Mitglieds an dessen Stelle.
+(3) Zum Mitglied der Regulierungskommission der E-Control darf nur bestellt werden, wer das Wahlrecht zum Nationalrat besitzt.
+(4) Ein Mitglied der Regulierungskommission darf für die Dauer seiner Funktion keine weitere Tätigkeit ausüben, die ihn an der Erfüllung seiner Aufgaben behindert oder geeignet ist, seine volle Unbefangenheit in Zweifel zu ziehen, oder sonstige wesentliche Interessen seiner Funktion gefährdet; dies gilt insbesondere für die in § 4 Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330/1983, umschriebenen Tätigkeiten.
+(5) Die Funktion als Mitglied der Regulierungskommission der E-Control endet
+- 1. mit Ablauf der Funktionsperiode,
+- 2. mit Zurücklegung der Funktion, die der Bundesregierung schriftlich zuhanden des Bundeskanzlers mitzuteilen ist,
+- 3. mit der Abberufung durch die Bundesregierung gemäß Abs. 6.
+(6) Die Bundesregierung hat das betreffende Mitglied der Regulierungskommission der E-Control aus wichtigem Grund abzuberufen, wenn
+- 1. nachträglich hervorkommt, dass eine Bestellungsvoraussetzung nicht gegeben war oder weggefallen ist,
+- 2. dauernde Unfähigkeit zur Ausübung der Funktion eintritt oder wenn das betreffende Mitglied infolge Krankheit, Unfalls oder eines Gebrechens länger als ein halbes Jahr vom Dienst abwesend ist oder
+- 3. eine Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe vorliegt, wenn die verhängte Freiheitsstrafe ein Jahr übersteigt, oder die nicht bedingt nachgesehene Freiheitsstrafe sechs Monate übersteigt.
+(7) Die Abs. 1, 3, 4, 5 und 6 sind auf Ersatzmitglieder sinngemäß anzuwenden.
+(8) Scheidet ein Mitglied vorzeitig aus, so wird das betreffende Ersatzmitglied Mitglied der Regulierungskommission. Für die Zeit bis zum Ablauf der Funktionsperiode des ausgeschiedenen Mitgliedes ist unter Anwendung der Abs. 1, 2 und 3 unverzüglich ein neues Ersatzmitglied zu bestellen.
+(9) Die Mitglieder der Regulierungskommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld, das vom Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der von der Regulierungskommission als Organ der E-Control zu besorgenden Aufgaben festzusetzen ist.
+(10) Im Rahmen ihrer Tätigkeit für die Regulierungskommission ist das Personal der E-Control an die Weisungen des Vorsitzenden oder des in der Geschäftsordnung bezeichneten Mitgliedes gebunden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40124042","since":"2011-03-03"} -->
+
+**Arbeitsweise der Regulierungskommission**
+§ 11. (1) Das richterliche Mitglied führt in der Regulierungskommission den Vorsitz.
+(2) Die Regulierungskommission beschließt mit einfacher Mehrheit der Stimmen; Stimmenthaltung ist unzulässig.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40124043","since":"2011-03-03"} -->
+
+**Aufgaben der Regulierungskommission**
+§ 12. (1) (Verfassungsbestimmung) Die Regulierungskommission der E-Control ist zur bescheidmäßigen Erledigung folgender Aufgaben zuständig:
+- 1. die Feststellung, ob die Errichtung, Erweiterung oder Änderung einer Erdgasleitungsanlage mit dem Ziel des § 3 GWG unvereinbar ist oder der Netzbetreiber daran gehindert wird, die ihm auferlegten Verpflichtungen gemäß § 4 zu erfüllen (§ 47 Abs. 3 GWG);
+- 2. die Untersagung der Anwendung von Bedingungen für den Elektrizitäts- und Erdgasbereich, die auf Endverbraucher Anwendung finden und die gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen, insbesondere aufgrund einer Anzeige gemäß § 80 ElWOG 2010 und § 40 GWG;
+- 3. die Entscheidungen über Netzzugangsverweigerung im Verfahren gemäß § 21 Abs. 2 ElWOG 2010;
+- 4. die Schlichtung von Streitigkeiten gemäß § 22 ElWOG 2010;
+- 5. die Schlichtung von Streitigkeiten in Angelegenheiten des § 30 Abs. 3 Z 2 ElWOG 2010;
+- 6. die Erteilung von Genehmigungen zur Ausübung der Tätigkeit eines Fernleitungsnetzbetreibers und eines Verteilernetzbetreibers (§ 13 GWG) und Entziehung gemäß § 38a GWG;
+- 7. die Feststellungen gemäß § 39a Abs. 3 GWG;
+- 8. die Erlassung von Bescheiden gemäß § 31h Abs. 2 und 4 GWG;
+- 9. die Maßnahmen zur Sicherung der Erdgasversorgung (§ 38e GWG);
+- 10. die Genehmigung der Allgemeinen Bedingungen des Regelzonenführers (§ 12h GWG) und der Verteilerunternehmen (§ 26 GWG), der Allgemeinen Bedingungen für grenzüberschreitende Transporte der Fernleitungsnetzbetreiber bzw. Inhaber von Transportrechten (§ 31g GWG);
+- 11. die Entscheidungen über Netzzugangsverweigerung im Verfahren gemäß § 19 Abs. 4 GWG;
+- 12. die Schlichtung von Streitigkeiten gemäß § 21 GWG;
+- 13. die Schlichtung von Streitigkeiten in Angelegenheiten des § 39 Abs. 4 GWG;
+- 14. die Feststellung, ob hinsichtlich eines Staates die Voraussetzungen für die Anwendung des Netzverweigerungstatbestands gemäß § 19 Abs. 1 Z 4 GWG vorliegen;
+- 15. die Entscheidung über die Ausnahme von der Verpflichtung zur Gewährung des Netzzuganges gemäß § 20 Abs. 4 GWG.
+(2) (Verfassungsbestimmung) Die Regulierungskommission der E-Control ist in folgenden Angelegenheiten zur Erlassung von Verordnungen zuständig:
+- 1. die Bestimmung von Systemnutzungsentgelten mit Verordnung gemäß § 51 ElWOG 2010, § 23c GWG;
+- 2. die Erlassung von Verordnungen gemäß § 12f GWG;
+- 3. die Erlassung von Verordnungen gemäß § 39a Abs. 2 GWG;
+- 4. die Erlassung von Verordnungen gemäß § 20 Abs. 6 GWG;
+- 5. die Festlegung von Festpreisen gemäß § 23e GWG mit Verordnung;
+- 6. die Erlassung von Verordnungen gemäß § 31h Abs. 5 GWG;
+- 7. die Erlassung von Verordnungen zur Änderung der im GWG enthaltenen Anlagen.
+(3) Die Regulierungskommission hat in den Fällen des Abs. 1 Z 3 bis 5 und Z 11 bis 15 den Bescheid innerhalb von zwei Monaten ab Antragstellung zu erlassen. Diese Frist verlängert sich um zwei Monate, wenn die Behörde zusätzliche Informationen anfordert. Mit Zustimmung aller am Verfahren beteiligten Parteien ist eine weitere Fristverlängerung zulässig. Auf Leistung, Unterlassung oder Untersagung gerichtete Bescheide sind ein Exekutionstitel im Sinn des § 1 der Exekutionsordnung, RGBl. Nr. 79/1896.
+(4) (Verfassungsbestimmung) Die Partei, die sich mit Entscheidungen gemäß Abs. 1 Z 4, 5 und 12 nicht zufrieden gibt, kann die Sache innerhalb von vier Wochen nach Zustellung des Bescheides bei dem zuständigen Gericht anhängig machen. Mit der rechtskräftigen Entscheidung des Gerichts tritt die Entscheidung der Regulierungskommission außer Kraft. Die Entscheidung über einen Antrag auf Bewilligung der Wiedereinsetzung gegen den Ablauf der Anrufungsfrist obliegt dem Gericht; der Wiedereinsetzungsantrag ist unmittelbar bei Gericht einzubringen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40124044","since":"2011-03-03"} -->
+
+**Aufsichtsrat**
+§ 13. (1) Der Aufsichtsrat besteht aus dem Vorsitzenden, dem Stellvertreter des Vorsitzenden und zwei weiteren Mitgliedern. Die Mitglieder sind von der Bundesregierung auf Vorschlag des Bundesministers für Wirtschaft, Familie und Jugend zu bestellen. Zu Mitgliedern des Aufsichtsrates dürfen nur Personen bestellt werden, die persönlich und fachlich geeignet sind und über besondere volkswirtschaftliche, betriebswirtschaftliche, technologische oder wirtschafts- und konsumentenschutzrechtliche Kenntnisse und Erfahrungen im Energiebereich verfügen. § 110 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, ist sinngemäß anzuwenden.
+(2) Die Dauer der Funktionsperiode der Mitglieder des Aufsichtsrates beträgt fünf Jahre; die Wiederbestellung ist zulässig.
+(3) Ein Mitglied des Aufsichtrats darf für die Dauer seiner Funktion keine weitere Tätigkeit ausüben, die ihn an der Erfüllung seiner Aufgaben behindert oder geeignet ist, seine volle Unbefangenheit in Zweifel zu ziehen, oder sonstige wesentliche Interessen seiner Funktion gefährdet; dies gilt insbesondere für die in § 4 Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330/1983, umschriebenen Tätigkeiten.
+(4) Die Funktion eines Mitgliedes des Aufsichtsrates endet:
+- 1. mit Ablauf der Funktionsperiode,
+- 2. durch Zurücklegung der Funktion,
+- 3. durch Abberufung gemäß Abs. 5.
+Im Fall der Z 2 und 3 ist unverzüglich für die Dauer der restlichen Funktionsperiode des ausgeschiedenen Mitgliedes ein neues Mitglied zu bestellen.
+(5) Die Bundesregierung hat Mitglieder des Aufsichtsrates auf Vorschlag des Bundesministers für Wirtschaft, Familie und Jugend abzuberufen, wenn
+- 1. eine Voraussetzung für die Bestellung wegfällt,
+- 2. nachträglich hervorkommt, dass eine Bestellungsvoraussetzung nicht gegeben war,
+- 3. dauernde Unfähigkeit zur Ausübung der Funktion eintritt oder
+- 4. eine Verurteilung durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe vorliegt, wenn die verhängte Freiheitsstrafe ein Jahr übersteigt, oder die nicht bedingt nachgesehene Freiheitsstrafe sechs Monate übersteigt.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40124045","since":"2011-03-03"} -->
+
+**Arbeitsweise des Aufsichtsrates**
+§ 14. (1) Der Aufsichtsrat gibt sich eine Geschäftsordnung.
+(2) Der Vorsitzende des Aufsichtsrates (Stellvertreter) hat unter Angabe der Tagesordnung mindestens einmal in jedem Kalendervierteljahr sowie aus wichtigem Anlass unverzüglich eine Sitzung des Aufsichtsrates einzuberufen. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden.
+(3) Jedes Mitglied des Aufsichtsrates und der Vorstand können aus wichtigem Anlass die unverzügliche Einberufung des Aufsichtsrates verlangen.
+(4) Der Aufsichtsrat ist beschlussfähig, wenn mindestens drei Mitglieder, darunter der Vorsitzende oder dessen Stellvertreter, anwesend sind. Der Aufsichtsrat fasst seine Beschlüsse mit einfacher Stimmenmehrheit. Bei Gleichheit der abgegebenen Stimmen entscheidet die Stimme des Vorsitzführenden; Stimmenthaltung ist unzulässig.
+(5) Über die Sitzungen des Aufsichtsrates ist ein Protokoll zu führen. Dieses ist vom Vorsitzführenden zu unterzeichnen; nähere Anordnungen sind in der Geschäftsordnung des Aufsichtsrates zu treffen.
+(6) Umlaufbeschlüsse sind nur zulässig, sofern kein Mitglied des Aufsichtsrates widerspricht. Umlaufbeschlüsse können nur mit der Stimmenmehrheit aller Mitglieder gefasst werden; Stimmenthaltung ist unzulässig. Umlaufbeschlüsse sind vom Vorsitzenden (Stellvertreter) schriftlich festzuhalten; über das Ergebnis der Beschlussfassung ist in der nächsten Sitzung des Aufsichtsrates Bericht zu erstatten.
+(7) Den Mitgliedern des Aufsichtsrates gebührt eine angemessene Vergütung aus Mitteln der E-Control, deren Höhe vom Bundesminister für Wirtschaft, Familie und Jugend festzusetzen ist.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40124046","since":"2011-03-03"} -->
+
+**Aufgaben des Aufsichtsrates**
+§ 15. (1) Der Aufsichtsrat überwacht die Geschäftsführung der E-Control.
+(2) Aufgaben der Geschäftsführung der E-Control können dem Aufsichtsrat nicht übertragen werden. Der Genehmigung des Aufsichtsrates bedürfen jedoch:
+- 1. das vom Vorstand zu erstellende Doppelbudget für zwei aufeinanderfolgende Geschäftsjahre;
+- 2. Investitionen, die 150 000 Euro überschreiten, nicht durch die jeweilige Investitionsplanung genehmigt sind und nicht zu einer Budgetabweichung führen;
+- 3. Investitionen, die zu einer Budgetabweichung führen;
+- 4. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
+- 5. der vom Vorstand zu erstellende Jahresabschluss;
+- 6. die Geschäftsordnung gemäß § 7 Abs. 2 sowie deren Änderung;
+- 7. der Abschluss von Dienstverträgen mit leitenden Angestellten sowie die Beendigung des Dienstverhältnisses und die Festlegung von Grundsätzen über die Gewährung von Bonifikationen und Pensionszusagen an leitende Angestellte;
+- 8. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten vom Aufsichtsrat festzusetzenden Betrag im einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 9. der Jahresplan für die Öffentlichkeitsarbeit.
+(3) Der Aufsichtsrat bestellt den Abschlussprüfer und entlastet die Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses (§ 32).
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40124047","since":"2011-03-03"} -->
+
+**Aufgaben des Aufsichtsrates in Hinblick auf den Vorstand**
+§ 16. (1) Wird dem Aufsichtsrat ein Grund gemäß § 8 Abs. 3 bekannt, teilt er dies dem Bundesminister für Wirtschaft, Familie und Jugend unverzüglich mit, sofern nicht nach Abs. 2 vorzugehen ist.
+(2) Verletzt ein Mitglied des Vorstands Bestimmungen dieses Bundesgesetzes, eines gemäß § 21 der E-Control zur Vollziehung übertragenen Bundesgesetzes oder der Geschäftsordnung, so fordert der Aufsichtsrat das Mitglied des Vorstands schriftlich auf, unverzüglich den rechtmäßigen Zustand herzustellen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40124048","since":"2011-03-03"} -->
+
+**Gebarungskontrolle**
+§ 17. Die Gebarung der E-Control unterliegt der Überprüfung durch den Rechnungshof.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40124049","since":"2011-03-03"} -->
+
+**Parlamentarische Kontrolle**
+§ 18. Die zuständigen Ausschüsse des Nationalrates und des Bundesrates können die Anwesenheit eines Vorstandsmitglieds oder des gesamten Vorstands der E-Control in Sitzungen der Ausschüsse verlangen und diese über alle Gegenständen der Geschäftsführung befragen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40124050","since":"2011-03-03"} -->
+
+**Regulierungsbeirat**
+§ 19. (1) Zur Beratung in Angelegenheiten, die von der Regulierungsbehörde zu vollziehen sind, wird bei der Regulierungsbehörde ein Beirat eingerichtet.
+(2) Dem Beirat obliegen insbesondere:
+- 1. die Erörterung der zu bestimmenden Systemnutzungsentgelte und der zugrundeliegenden Kostenbasis, der Harmonisierung von Allgemeinen Bedingungen für die Betreiber von Übertragungs- und Verteilernetzen, insbesondere im Hinblick auf die bestmögliche Handhabung des Netzzugangs im österreichischen Wirtschaftsgebiet, sowie die Wahrung der Interessen des Konsumentenschutzes;
+- 2. die Begutachtung von sonstigen Verordnungen, die von der Regulierungsbehörde aufgrund dieses Bundesgesetzes, des GWG und des ElWOG 2010 erlassen werden.
+(3) Dem Beirat haben neben dem Vorsitzenden anzugehören:
+- 1. je zwei Vertreter der Bundesministerien für Wirtschaft, Familie und Jugend, für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für Arbeit, Soziales und Konsumentenschutz;
+- 2. ein Vertreter des Bundesministeriums für Finanzen;
+- 3. je ein Vertreter der Wirtschaftskammer Österreich, der Landwirtschaftskammer Österreich, der Bundesarbeitskammer und des Österreichischen Gewerkschaftsbundes;
+- 4. je ein Vertreter der Industriellenvereinigung und des Vereins für Konsumenteninformation sowie
+- 5. zwei Vertreter der Bundesländer.
+Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
+(4) Der Vorstand der Regulierungsbehörde hat den Vorsitz zu führen. Die Vertreter der in Abs. 3 Z 1 und 2 angeführten Bundesministerien werden von den zuständigen Bundesministern und alle übrigen Mitglieder auf Vorschlag der entsendenden Stellen vom Vorstand der Regulierungsbehörde ernannt.
+(5) Die Mitglieder des Beirats sowie die Ersatzmitglieder sind, soweit sie nicht beamtete Vertreter sind, vom Vorsitzenden des Beirats zur gewissenhaften Erfüllung ihrer Obliegenheiten zu verpflichten und unterliegen in Ausübung ihrer Tätigkeit der Amtsverschwiegenheit. Die Tätigkeit der Mitglieder des Beirats ist eine ehrenamtliche.
+(6) Der Vorstand hat eine Geschäftsordnung für den Regulierungsbeirat zu erlassen, die mehrheitlich vom Regulierungsbeirat zu beschließen ist. In der Geschäftsordnung ist insbesondere zu regeln, unter welchen Voraussetzungen eine Beschlussfassung im Beirat und wie die Einberufung des Regulierungsbeirates erfolgt. Kommt die Regulierungsbehörde einer mit Mehrheitsbeschluss gefassten Empfehlung des Regulierungsbeirates nicht nach, so ist dies durch die Regulierungsbehörde gegenüber dem Regulierungsbeirat schriftlich zu begründen.
+(7) Mitglieder der Regulierungskommission, des Vorstandes sowie unmittelbar mit zu beratenden Sachthemen befasste Bedienstete der Regulierungsbehörde sind berechtigt, an den Sitzungen des Regulierungsbeirates ohne Stimmrecht teilzunehmen. Sonstige Experten dürfen nach mehrheitlicher Zustimmung der Beiratsmitglieder beigezogen werden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40124051","since":"2011-03-03"} -->
+
+**Energiebeirat**
+§ 20. (1) Zur Beratung des Bundesministers für Wirtschaft, Familie und Jugend und der E-Control in allgemeinen und grundsätzlichen Angelegenheiten der Energiepolitik sowie in Angelegenheiten der Förderpolitik und des Ökostroms ein Energiebeirat eingerichtet.
+(2) Dem Beirat obliegen im Sinn des Abs. 1 insbesondere:
+- 1. die Beratung über die Gewährung von Förderungen mittels Investitionszuschüssen gemäß ÖSG, Wärme- und Kälteleitungsausbaugesetz und KWK-Gesetz;
+- 2. die Begutachtung von Verordnungen, die vom Bundesminister für Wirtschaft, Familie und Jugend auf Grund dieses Bundesgesetzes, des ElWOG 2010, des ÖSG, des KWK-Gesetzes und des GWG erlassen werden.
+(3) Dem Beirat haben neben dem Vorsitzenden anzugehören:
+- 1. je zwei Vertreter der Bundesministerien für Wirtschaft, Familie und Jugend sowie für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 2. je ein Vertreter der Bundesministerien für Finanzen und für Arbeit, Soziales und Konsumentenschutz;
+- 3. ein Vertreter jedes Bundeslandes und je ein Vertreter des Österreichischen Städtebundes, des Österreichischen Gemeindebundes und der Industriellenvereinigung sowie
+- 4. je ein Vertreter der Wirtschaftskammer Österreich, der Landwirtschaftskammer Österreich, der Bundesarbeitskammer und des Österreichischen Gewerkschaftsbundes.
+Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
+(4) Der Vorsitzende wird vom Bundesminister für Wirtschaft, Familie und Jugend, die Vertreter der in Abs. 3 Z 1 und 2 angeführten Bundesministerien werden von den zuständigen Bundesministern und alle übrigen Mitglieder werden auf Vorschlag der entsendenden Stellen vom Bundesminister für Wirtschaft, Familie und Jugend ernannt. Im Verhinderungsfall wird der Vorsitzende durch ein Beiratsmitglied des Bundesministeriums für Wirtschaft, Familie und Jugend vertreten.
+(5) Mitglieder des Beirates sowie die Ersatzmitglieder sind, soweit sie nicht beamtete Vertreter sind, vom Vorsitzenden des Beirats zur gewissenhaften Erfüllung ihrer Obliegenheiten zu verpflichten und unterliegen in Ausübung ihrer Tätigkeit der Amtsverschwiegenheit. Die Tätigkeit der Mitglieder des Beirates ist eine ehrenamtliche.
+(6) Für den Energiebeirat ist eine Geschäftsordnung zu erlassen, die mehrheitlich vom Energiebeirat zu beschließen ist. In der Geschäftsordnung ist insbesondere zu regeln, unter welchen Voraussetzungen eine Beschlussfassung im Beirat und wie die Einberufung des Energiebeirates erfolgt. Insbesondere ist in der Geschäftsordnung vorzusehen, dass Beschlüsse auch mittels Umlaufbeschlüssen gefasst werden können.
+(7) Der Vorstand sowie unmittelbar mit zu beratenden Sachthemen befasste Bedienstete der Regulierungsbehörde sind berechtigt, an den Sitzungen des Energiebeirates ohne Stimmrecht teilzunehmen. Sonstige Experten dürfen nach mehrheitlicher Zustimmung der Beiratsmitglieder beigezogen werden.
+(8) Bei den Beratungen über die Gewährung von Förderungen mittels Investitionszuschüssen gemäß ÖSG, Wärme- und Kälteleitungsausbaugesetz und KWK-Gesetz gemäß Abs. 2 Z 1 hat weiters je ein Vertreter der im Hauptausschuss des Nationalrates vertretenen parlamentarischen Klubs dem Beirat anzugehören. Auf diese Vertreter finden Abs. 3 bis 5 sinngemäß Anwendung.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40124052","since":"2011-03-03"} -->
+
+**Aufgaben der Regulierungsbehörde**
+§ 21. (1) (Verfassungsbestimmung) Die E-Control ist für die Besorgung der Aufgaben, die ihr durch dieses Bundesgesetz sowie insbesondere durch folgende Gesetze, die darauf basierenden Verordnungen sowie das EU-Recht übertragen sind, zuständig:
+- 1. Bundesgesetz, mit dem die Organisation auf dem Gebiet der Elektrizitätswirtschaft neu geregelt wird (Elektrizitätswirtschafts- und -organisationsgesetz 2010 – ElWOG 2010), BGBl. I Nr. 143/1998;
+- 2. Bundesgesetz, mit dem die Ausübungsvoraussetzungen, die Aufgaben und die Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie geregelt werden, BGBl. I Nr. 121/2000;
+- 3. Bundesgesetz, mit dem Neuregelungen auf dem Gebiet der Erdgaswirtschaft erlassen werden (Gaswirtschaftsgesetz – GWG), BGBl. I Nr. 121/2000;
+- 4. Bundesgesetz über Lenkungsmaßnahmen zur Sicherung der Energieversorgung (Energielenkungsgesetz 1982), BGBl. Nr. 545/1982;
+- 5. Bundesgesetz, mit dem Neuregelungen auf dem Gebiet der Elektrizitätserzeugung aus erneuerbaren Energieträgern und auf dem Gebiet der Kraft-Wärme-Kopplung erlassen werden (Ökostromgesetz – ÖSG), BGBl. I Nr. 149/2002;
+- 6. Bundesgesetz, mit dem Bestimmungen auf dem Gebiet der Kraft-Wärme-Kopplung neu erlassen werden (KWK-Gesetz), BGBl. I Nr. 111/2008;
+- 7. Verordnung (EG) Nr. 713/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien;
+- 8. Verordnung (EG) Nr. 714/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien;
+- 9. Verordnung (EG) Nr. 715/2009 und die auf Basis dieser Verordnung erlassenen Leitlinien;
+- 10. Leitlinien auf Basis der Richtlinie 2009/72/EG;
+- 11. Leitlinien auf Basis der Richtlinie 2009/73/EG.
+(2) Die E-Control macht Untersuchungen und erstattet Gutachten und Stellungnahmen über die Markt- und Wettbewerbsverhältnisse im Elektrizitäts- und Erdgasbereich.
+(3) Die E-Control nimmt die den Regulatoren durch das Bundesgesetz gegen Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz 2005 – KartG 2005), BGBl. I Nr. 61/2005, eingeräumten Antrags- und Stellungnahmerechte wahr.
+(4) Im Rahmen der Sachgebiete, die von den in Abs. 1 genannten Gesetzen abgedeckt werden, können sowohl die E-Control als auch Angehörige ihres Personalstandes als unabhängige Sachverständige in Gerichts- und Verwaltungsverfahren beigezogen werden. Für diese Tätigkeit ist der E-Control ein angemessenes Entgelt zu erstatten.
+(5) In Verfahren zur Gewährung von Ausnahmen für neue Infrastrukturen (§ 20a GWG oder Art. 17 der Verordnung (EG) Nr. 714/2009), sofern die Agentur nicht zuständig ist, sowie in Verfahren gemäß § 34 bis § 35 ElWOG 2010 hat die E-Control der Europäischen Kommission einen begründeten Entscheidungsentwurf mit allen bedeutsamen Informationen zu übermitteln.
+(6) Die E-Control kommt allen einschlägigen rechtsverbindlichen Entscheidungen der Agentur und der Europäischen Kommission nach und führt sie durch.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40124053","since":"2011-03-03"} -->
+
+**Rahmenbedingungen**
+§ 22. Im Zuge der Erledigung ihrer Regulierungsaufgaben hat die E-Control
+- 1. in Zusammenarbeit mit den Marktteilnehmern sonstige Marktregeln zu erstellen und in geeigneter Weise zu veröffentlichen,
+- 2. in Zusammenarbeit mit den Betreibern von Stromnetzen technische und organisatorische Regeln für Betreiber und Benutzer von Netzen zu erarbeiten und diesen zur Verfügung zu stellen,
+- 3. Strom- bzw. Erdgaspreisvergleiche für Endverbraucher zu erstellen und zu veröffentlichen (Tarifkalkulator),
+- 4. jene Vorkehrungen zu treffen, die zur Erfüllung der unmittelbar anwendbaren Vorgaben der Europäischen Union erforderlich sind und zur Weiterentwicklung des Europäischen Energiebinnenmarktes beitragen,
+- 5. in geeigneter Weise allgemeine Informationen über ihren Tätigkeitsbereich zu veröffentlichen,
+- 6. als zentrale Informationsstelle Verbraucher über deren Rechte, das geltende Recht und Streitbeilegungsverfahren, die im Streitfall zur Verfügung stehen, laufend zu informieren,
+- 7. die Kompatibilität auf regionaler Ebene, aller für Marktprozesse relevanten Datenaustauschverfahren, in Zusammenarbeit mit den Marktteilnehmern, sicherzustellen,
+- 8. jährlich Empfehlungen zur Übereinstimmung der Energiepreise mit Art. 3 der Richtlinien 2009/72/EG und 2009/73/EG abzugeben.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40124054","since":"2011-03-03"} -->
+
+**Regulierungssystem für europaweite regionale und grenzüberschreitende Aspekte**
+§ 23. (1) Die E-Control arbeitet an der Weiterentwicklung des europäischen Energiebinnenmarktes, einschließlich der regionalen Märkte, mit. Sie konsultiert die Regulierungsbehörden anderer Mitgliedstaaten sowie die Agentur, arbeitet eng mit ihnen und den Mitgliedstaaten zusammen und übermittelt ihnen sämtliche für die Erfüllung ihrer Aufgaben gemäß der Richtlinien 2009/72/EG und 2009/73/EG sowie der Verordnungen 713/2009, 714/2009 und 715/2009 erforderlichen Informationen. Hinsichtlich des Informationsaustauschs ist die E-Control an den gleichen Grad an Vertraulichkeit gebunden wie die Auskunft erteilende Behörde.
+(2) Der E-Control kommen dabei insbesondere folgende Aufgaben zu, um damit die Schaffung eines Wettbewerbsbinnenmarkts für Elektrizität und Erdgas sowie eines hohen Grades an Versorgungssicherheit zu gewährleisten:
+- 1. Förderung der Kohärenz der Rechtsvorschriften, des Regulierungsrahmens und des technischen Rahmens;
+- 2. Erstellung bzw. Förderung einheitlicher Regelungen, die ein optimales Netzmanagement und die effiziente Vergabe von begrenzten Übertragungskapazitäten – gegebenenfalls unter Einbeziehung von Strom- bzw. Gasbörsen – ermöglichen;
+- 3. Schaffung der Rahmenbedingungen für ausreichende Verbindungskapazitäten innerhalb von und zwischen Regionen;
+- 4. Förderung der Zusammenarbeit der Übertragungsnetzbetreiber bzw. Fernleitungsnetzbetreiber;
+- 5. die Ausarbeitung aller Netzkodizes für die betroffenen Übertragungs- und Fernleitungsnetzbetreiber und andere Marktteilnehmer regional und überregional zu koordinieren und
+- 6. die Ausarbeitung von Regeln für das Engpassmanagement zu koordinieren, um eine möglichst einheitliche Festlegung zu bewirken.
+(3) Die in Abs. 2 genannten Maßnahmen werden gegebenenfalls in Abstimmung mit anderen einschlägigen nationalen Behörden und unbeschadet deren eigener Zuständigkeiten durchgeführt.
+(4) Die E-Control kooperiert mit Regulierungsbehörden anderer Mitgliedstaaten.
+(5) Der Vorstand kann Mitarbeiter der E-Control zu Aus- oder Fortbildungszwecken, als Nationale Experten oder für ihre weitere dienstliche Verwendung zu einer Regulierungsbehörde eines anderen Mitgliedsstaates der Europäischen Union, zur Agentur oder zur Europäischen Kommission entsenden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40124055","since":"2011-03-03"} -->
+
+**Überwachungs- und Aufsichtsfunktion**
+§ 24. (1) Der E-Control sind im Rahmen der Elektrizitäts- bzw. Erdgasaufsicht, unbeschadet der Zuständigkeiten der allgemeinen Wettbewerbsbehörden, nachstehende Aufsichts- und Überwachungsaufgaben zugewiesen:
+- 1. Überwachung der Einhaltung aller den Marktteilnehmern durch das ElWOG 2010, GWG, das Bundesgesetz, mit dem die Ausübungsvoraussetzungen, die Aufgaben und die Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie geregelt werden, BGBl. I Nr. 121/2000, und den auf Grund dieses Gesetzes erlassenen Verordnungen sowie durch unmittelbar anwendbares EU-Recht übertragenen Pflichten;
+- 2. Wettbewerbsaufsicht über die Marktteilnehmer, insbesondere Netzbetreiber, hinsichtlich Gleichbehandlung;
+- 3. Überwachung der Entflechtung.
+(2) In Erfüllung ihrer Aufgaben gemäß Abs. 1 kann die E-Control mit Bescheid die Herstellung des rechtmäßigen Zustandes innerhalb angemessener Frist auftragen. Die E-Control wirkt in jedem Stadium des Verfahrens auf ein Einvernehmen mit den Betroffenen hin.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40124056","since":"2011-03-03"} -->
+
+**Besondere Überwachungs- und Aufsichtsfunktionen in Bezug auf Übertragungsnetz- bzw. Fernleitungsnetzbetreiber**
+§ 25. (1) Der E-Control sind im Bereich der Entflechtung der Übertragungsnetz- bzw. Fernleitungsbetreiber überdies folgende Aufsichts- und Überwachungsaufgaben zugewiesen:
+- 1. Wenn gemäß § 25 ElWOG 2010 ein unabhängiger Netzbetreiber benannt wurde:
+  - a. Überwachung der Kommunikation und der vertraglichen Beziehungen zwischen dem unabhängigen Netzbetreiber und dem Eigentümer des Übertragungs- bzw. Fernleitungsnetzes, um sicherzustellen, dass der unabhängige Netzbetreiber seinen Verpflichtungen nachkommt;
+  - b. Genehmigung der Verträge zwischen dem unabhängigen Netzbetreiber und dem Eigentümer des Übertragungs- bzw. Fernleitungsnetzes, wenn die Verträge nicht § 25 bis § 27 ElWOG 2010 widersprechen.
+- 2. Wenn gemäß § 28 ElWOG 2010 ein unabhängiger Übertragungsnetzbetreiber oder Übertragungs- bzw. Fernleitungsnetzbetreiber gemäß § 33 ElWOG 2010 benannt wurde:
+  - a. Überprüfung des Schriftverkehrs zwischen dem vertikal integrierten Elektrizitäts- bzw. Erdgasunternehmen und dem Übertragungs- bzw. Fernleitungsnetzbetreiber, um sicherzustellen, dass dieser seinen Verpflichtungen nachkommt;
+  - b. fortlaufende Kontrolle der geschäftlichen und finanziellen Beziehungen, einschließlich Darlehen, sowie Genehmigung der betreffenden Vereinbarungen zwischen dem vertikal integrierten Elektrizitäts- bzw. Erdgasunternehmen und dem Übertragungs- bzw. Fernleitungsnetzbetreiber;
+  - c. Übertragung der Aufgaben des unabhängigen Übertragungsnetzbetreibers bzw. unabhängigen Fernleitungsnetzbetreibers oder Übertragungs- bzw. Fernleitungsnetzbetreiber gemäß § 33 ElWOG 2010 an einen benannten unabhängigen Netzbetreiber gemäß § 25 ElWOG 2010, sofern der unabhängige Übertragungsnetzbetreiber bzw. unabhängige Fernleitungsnetzbetreiber wiederholt gegen § 28 bis § 32 ElWOG 2010 verstößt.
+(2) Das Kartellgericht hat, wenn dies zur Erlangung von Informationen aus geschäftlichen Unterlagen erforderlich ist, auf Antrag der E-Control bei Vorliegen des begründeten Verdachts einer Zuwiderhandlung gegen die Entflechtungsregelungen gemäß § 24 bis § 35 ElWOG 2010 eine Hausdurchsuchung anzuordnen.
+(3) Die Hausdurchsuchung ist vom Senatsvorsitzenden im Verfahren außer Streitsachen mit Beschluss anzuordnen. Gegen den Beschluss steht ausschließlich das Rechtsmittel des Rekurses offen; dieses hat keine aufschiebende Wirkung. Mit der Durchführung der Hausdurchsuchung ist die E-Control zu beauftragen, die den Hausdurchsuchungsbefehl den Inhabern der Unternehmen und deren Vertreter, bei juristischen Personen und teilrechtsfähigen Personengesellschaften die nach Gesetz oder Satzung zur Vertretung berufenen Personen sogleich oder doch innerhalb von vierundzwanzig Stunden zuzustellen hat.
+(4) § 121 Abs. 2 StPO, BGBl. Nr. 631/1975, gilt sinngemäß. Der E-Control kommt bei Hausdurchsuchungen die Befugnis zu,
+- 1. geschäftliche Unterlagen, unabhängig davon, in welcher Form diese vorliegen, einzusehen und zu prüfen oder durch geeignete Sachverständige einsehen und prüfen zu lassen und Abschriften und Auszüge der Unterlagen anzufertigen;
+- 2. vor Ort alle für die Durchführung von Ermittlungshandlungen erforderlichen Auskünfte zu verlangen.
+(5) Unmittelbar vor einer auf Grund von Abs. 1 angeordneten Hausdurchsuchung ist derjenige, bei dem die Hausdurchsuchung vorgenommen werden soll, zu den Voraussetzungen der Hausdurchsuchung zu befragen, es sei denn, dies würde den Ermittlungserfolg wegen Gefahr im Verzug gefährden. Will der Inhaber von geschäftlichen Unterlagen deren Durchsuchung oder Einsichtnahme bei den eben genannten Hausdurchsuchungen nicht gestatten, so sind diese Unterlagen auf geeignete Art und Weise gegen unbefugte Einsichtnahme oder Veränderung zu sichern und dem Kartellgericht vorzulegen; zuvor dürfen sie nicht durchsucht oder eingesehen werden. Das Kartellgericht hat die Unterlagen zu sichten und mit Beschluss des Senatsvorsitzenden zu entscheiden, ob und in welchem Umfang sie durchsucht, eingesehen und Abschriften und Auszüge daraus angefertigt werden dürfen oder sie dem Inhaber zurückzustellen sind. Gegen diesen Beschluss steht ausschließlich das Rechtsmittel des Rekurses offen. Dieses hat keine aufschiebende Wirkung.
+(6) Die Organe des öffentlichen Sicherheitsdienstes haben der E-Control über deren Ersuchen zur Sicherung der Hausdurchsuchung im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40124057","since":"2011-03-03"} -->
+
+**Schlichtung von Streitigkeiten**
+§ 26. (1) Unbeschadet der Zuständigkeit der Regulierungskommission gemäß § 11 sowie der ordentlichen Gerichte kann jeder Betroffene, einschließlich Netzbenutzern, Lieferanten, Netzbetreibern, sonstigen Elektrizitäts- und Erdgasunternehmen oder Interessenvertretungen Streit- oder Beschwerdefälle, insbesondere betreffend Schlichtung von Streitigkeiten zwischen Elektrizitäts- bzw. Erdgasunternehmen und Marktteilnehmern, von Streitigkeiten aus der Abrechnung von Elektrizitäts- und Erdgaslieferungen sowie von Systemnutzungsentgelten, der E-Control vorlegen. Die E-Control hat sich zu bemühen, innerhalb von sechs Wochen eine einvernehmliche Lösung herbeizuführen. In Streitschlichtungsfällen, die Verbraucher im Sinn des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979, betrifft, ist verpflichtend die Bundesarbeitskammer einzubinden. Die Elektrizitäts- bzw. Erdgasunternehmen sind verpflichtet, an der Streitschlichtung mitzuwirken, alle zur Beurteilung der Sachlage erforderlichen Auskünfte zu erteilen und gegebenenfalls einen Lösungsvorschlag zu unterbreiten.
+(2) Die E-Control kann bei Schlichtung von Streitigkeiten Sachverständige beiziehen. Sie kann diese ihrem Personalstand entnehmen.
+(3) Wird die E-Control als Schlichtungsstelle angerufen, so wird ab diesem Zeitpunkt die Fälligkeit des in Rechnung gestellten Betrages bis zur Streitbeilegung aufgeschoben. Unabhängig davon kann aber ein Betrag, der dem Durchschnitt der letzten drei Rechnungsbeträge entspricht, auch sofort fällig gestellt werden. Zuviel eingehobene Beträge sind samt den gesetzlichen Zinsen ab Inkassotag zu erstatten.
+(4) Die E-Control hat über die anhängig gemachten Schlichtungsfälle dem Bundesministerium für Wirtschaft, Familie und Jugend, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz sowie dem Regulierungsbeirat jährlich einen Bericht vorzulegen.
+(5) Im Rahmen der Streitschlichtung findet das AVG keine Anwendung. Die E-Control hat zur näheren Bestimmung des Ablaufs Verfahrensrichtlinien für die Streitschlichtung zu erstellen und im Internet zu veröffentlichen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40124058","since":"2011-03-03"} -->
+
+**Einhaltung der Leitlinien**
+§ 27. (1) Die E-Control ist zur Einhaltung der gemäß der Richtlinie 2009/72/EG, der Richtlinie 2009/73/EG, der Verordnung 714/2009/EG und der Verordnung 715/2009/EG erlassenen Leitlinien verpflichtet. Sie kann die Agentur um eine Stellungnahme dazu ersuchen, ob eine von ihr getroffene Entscheidung im Einklang mit den erlassenen Leitlinien steht. Das Verfahren richtet sich nach Art. 39 Richtlinie 2009/72/EG bzw. Art. 43 der Richtlinie 2009/73/EG.
+(2) Die E-Control hat innerhalb von zwei Monaten nach Einlangen des Widerrufs der Entscheidung durch die Europäische Kommission gemäß Art. 39 Abs. 8 der Richtlinie 2009/72/EG bzw. gemäß Art. 43 Abs. 8 der Richtlinie 2009/73/EG ihre Entscheidung aufzuheben oder abzuändern und die Europäische Kommission davon in Kenntnis zu setzen.
+(3) Ist die E-Control der Auffassung, dass eine den grenzüberschreitenden Handel betreffende Entscheidung einer anderen Regulierungsbehörde nicht im Einklang mit den gemäß der Richtlinie 2009/72/EG oder der Verordnung 714/2009/EG erlassenen Leitlinien steht, ist sie befugt, die Europäische Kommission davon in Kenntnis setzen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40124059","since":"2011-03-03"} -->
+
+**Berichtspflichten**
+§ 28. (1) Die E-Control hat jährlich einen Tätigkeitsbericht zu erstellen und diesen dem Bundesminister für Wirtschaft, Familie und Jugend zu übermitteln. In diesem Bericht sind insbesondere die angefallenen und erledigten Geschäftsfälle, die Personalentwicklung und die aufgewendeten Finanzmittel darzustellen. Der Bericht ist in geeigneter Weise zu veröffentlichen. Der Bericht ist vom Bundesminister für Wirtschaft, Familie und Jugend im Wege des Ministerrates dem Nationalrat vorzulegen.
+(2) Die E-Control hat jährlich einen Marktbericht zu erstellen und diesen dem Bundesminister für Wirtschaft, Familie und Jugend, der Agentur sowie der Europäischen Kommission zu übermitteln. In dem Bericht ist darzulegen, welche Maßnahmen zur Erreichung der in § 4 genannten Ziele getroffen und welche Ergebnisse erzielt wurden. Im Rahmen dieses Berichts ist auch auf die Wirksamkeit der Maßnahmen zum Schutz der Kunden, insbesondere der Maßnahmen für die schutzbedürftigen Kunden, die Abschaltung von Kunden sowie das voranzugehende Mahnverfahren und die Inanspruchnahme einer Versorgung letzter Instanz, Bezug zu nehmen. Der Bericht ist in geeigneter Weise zu veröffentlichen.
+(3) Die E-Control hat jährlich jeweils bis 31. Juli einen Bericht über das Ergebnis ihres Monitorings der Versorgungssicherheit gemäß § 20i und § 20j Energielenkungsgesetz 1982 zu erstellen und in geeigneter Weise zu veröffentlichen und der Europäischen Kommission zu übermitteln. Bei der Erstellung dieses Berichtes können die Ergebnisse des Netzentwicklungsplans und der langfristigen Planung (§ 12e GWG, § 37 ElWOG 2010) herangezogen werden.
+(4) Zur Beratung der Regulierungsbehörde in allgemeinen konsumentenschutzrechtlichen Fragen sowie bei Erstellung des Berichts gemäß Abs. 2 in Bezug auf Maßnahmen zum Schutz der Kunden, insbesondere der Maßnahmen für die schutzbedürftigen Kunden, die Abschaltung von Kunden sowie das voranzugehende Mahnverfahren und die Inanspruchnahme einer Versorgung letzter Instanz, wird eine Taskforce bei der Regulierungsbehörde eingerichtet. Ihr haben ua. auch Vertreter des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz, der Bundesarbeitskammer sowie des Österreichischen Gewerkschaftsbundes anzugehören.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40124060","since":"2011-03-03"} -->
+
+**Personal**
+§ 29. (1) Der Vorstand ist berechtigt, Arbeitnehmer in der erforderlichen Anzahl durch Dienstvertrag einzustellen. Auf das Dienstverhältnis der Arbeitnehmer sind das Bundesgesetz vom 11. Mai 1921 über den Dienstvertrag der Privatangestellten (Angestelltengesetz), BGBl. Nr. 292/1921, und die für Arbeitnehmer in der privaten Wirtschaft geltenden sonstigen Rechtsvorschriften anzuwenden.
+(2) Die Arbeitnehmer der E-Control sowie die von ihnen beauftragten Gutachter und sonstige Sachverständigen sind über alle ihnen ausschließlich aus ihrer dienstlichen Tätigkeit bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist, gegenüber jedermann, dem sie über solche Tatsachen nicht eine behördliche Mitteilung zu machen haben, zur Verschwiegenheit verpflichtet. Die Entbindung von Arbeitnehmern der E-Control von der Verschwiegenheitspflicht obliegt dem Vorstand; § 46 Abs. 2, 3 und 4 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sind anzuwenden.
+(3) Die E-Control ist als Dienstgeber für ihre Arbeitnehmer kollektivvertragsfähig.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40124061","since":"2011-03-03"} -->
+
+**Budget**
+§ 30. (1) Der Vorstand erstellt alle zwei Jahre ein Budget einschließlich der Planergebnisrechnungen, Planbilanzen, Plangeldflussrechnungen, des Finanzmittelbedarfs, der Investitionsplanungen und der Personalplanungen für zwei aufeinanderfolgende Geschäftsjahre. Das Budget ist dem Aufsichtsrat bis zum 31. August des jeweils für die Budgeterstellung maßgebenden Geschäftsjahres vorzulegen. Der Aufsichtsrat hat über das Budget möglichst bis zum 31. Oktober dieses Geschäftsjahres zu befinden.
+(2) Das Budget hat eine für die Wahrnehmung der Aufgaben der Regulierungsbehörde angemessene personelle und finanzielle Ressourcenausstattung sicherzustellen.
+(3) Der Vorstand hat dem Aufsichtsrat vierteljährlich über die Einhaltung des Budgets zu berichten. Sind Budgetüberschreitungen zu erwarten, ist der Vorsitzende des Aufsichtsrates unverzüglich zu informieren.
+(4) Befindet der Aufsichtrat bis zum 31. Oktober des für die Budgeterstellung maßgebenden Geschäftsjahres nicht über das Budget, so wird das zuletzt beschlossene Budget vorläufig – erhöht um die Steigerung des Netzbetreiberpreisindex – weitergeführt und den Vorschreibungen gemäß § 33 zu Grunde gelegt. Das Budgetprovisorium endet mit der Genehmigung des Budgets durch den Aufsichtsrat, jedoch jedenfalls mit dem nächsten 30. Juni.
+(5) Die E-Control hat organisatorische Vorkehrungen zu treffen, um eine getrennte Erfassung der Aufwendungen und Erträge der jeweiligen Tätigkeitsbereiche (Elektrizität bzw. Erdgas) sowie der von ihr im allgemeinen öffentlichen Interesse sonst zu erledigenden Aufgaben (§ 5 Abs. 4) zu gewährleisten (Kostenabrechnung). Kosten, die nicht direkt zugeordnet werden können, sind unter Verwendung angemessener Umlageschlüssel zuzuordnen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40124062","since":"2011-03-03"} -->
+
+**Jahresabschluss**
+§ 31. (1) Das Geschäftsjahr der E-Control ist das Kalenderjahr.
+(2) Die E-Control hat den Jahresabschluss für das vergangene Geschäftsjahr in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen des Abs. 3 aufzustellen. Die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, dRGBl. S 219/1897, sind auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist.
+(3) Der Jahresabschluss ist von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen.
+(4) Der geprüfte Jahresabschluss samt Kostenabrechnung gemäß § 30 Abs. 5 ist vom Vorstand dem Aufsichtsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Der Aufsichtsrat hat über den Jahresabschluss samt Kostenabrechnung so rechtzeitig zu befinden, dass der Vorstand dem Bundesminister für Wirtschaft, Familie und Jugend innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres über das Ergebnis berichten kann. Der Vorstand hat unverzüglich den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss auf der Homepage der E-Control zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der E-Control in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses auf der Homepage der E-Control bereit zu halten.
+(5) Der Aufsichtsrat hat nach Ablauf jedes Geschäftsjahrs über die Entlastung des Vorstandes zu befinden.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40124063","since":"2011-03-03"} -->
+
+**Kosten der Regulierung**
+§ 32. (1) Die E-Control ist berechtigt, zur Finanzierung ihrer den Elektrizitätsmarkt betreffenden Aufgaben den Betreibern der Höchstspannungsnetze (Netzebene 1 gemäß § 63 Z 1 ElWOG 2010) sowie zur Erfüllung ihrer den Erdgasmarkt betreffenden Aufgaben den Marktgebietsmanagern ein die jeweiligen Kosten ihrer Tätigkeit (§ 30 Abs. 5) deckendes Finanzierungsentgelt in vier gleichen Teilbeträgen jeweils zu Beginn jedes Quartals des Geschäftsjahres in Rechnung zu stellen und individuell mit Bescheid vorzuschreiben. Diese Regelung gilt nicht für Kosten zur Wahrnehmung von Aufgaben im allgemeinen öffentlichen Interesse (§ 5 Abs. 4).
+(2) Die Gesamthöhe des Finanzierungsentgelts bemisst sich nach dem vom Aufsichtsrat genehmigten Budget. Überschüsse oder Fehlbeträge aus Vorjahren sind im Budget zu berücksichtigen.
+(3) Der Anteil eines Betreibers eines Höchstspannungsnetzes (Netzebene 1) bzw. eines Marktgebietsmanagers an der Gesamthöhe des Finanzierungsentgelts bemisst sich nach dem Verhältnis zwischen der bundesweiten Gesamtabgabe an Endverbraucher und der Abgabe an Endverbraucher seines Netzes und aller untergelagerten Netzebenen bzw. der von Marktgebietsmanagern verwalteten Netze und ist von der E-Control mit Bescheid vorzuschreiben.
+(4) Eine Verringerung der Teilbeträge kann vorgenommen werden, wenn geringere Aufwendungen als im Budget zu erwarten sind. Eine Erhöhung der Teilbeträge kann nur nach Genehmigung eines neuen Budgets durch den Aufsichtsrat erfolgen.
+(5) Die Betreiber der Höchstspannungsnetze sind berechtigt, das von der E-Control in Rechnung gestellte Finanzierungsentgelt als Kosten der Höchstspannungsebene im Verhältnis der Gesamtabgabe an die Endverbraucher in allen jeweils unterlagerten Netzebenen nach der elektrischen Arbeit (kWh) den Betreibern der unterlagerten Netze weiterzuverrechnen. Die Marktgebietsmanager sind berechtigt, das von der E-Control in Rechnung gestellte Finanzierungsentgelt den Fernleitungsnetzbetreibern entsprechend der Verordnung gemäß GWG weiterzuverrechnen. Die Betreiber der Höchstspannungsnetze sowie die Marktgebietsmanager können die Kosten, die aus der Verrechnung, aus einem verspäteten oder aus einem verringerten Ersatz des Finanzierungsentgelts entstehen, bei der Kostenermittlung ihren Netzkosten zurechnen.
+(6) Der Bund leistet der E-Control für die von ihr im allgemeinen öffentlichen Interesse zu erfüllenden Aufgaben (§ 5 Abs. 4) pro Geschäftsjahr einen Beitrag. Dieser Beitrag ist von den Gesamtkosten der E-Control abzuziehen. Zusätzlich kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diesen Zweck vorgesehenen Mittel einen weiteren Kostenbeitrag leisten, wenn dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der E-Control zur Abdeckung notwendiger Aufsichtskosten erforderlich ist.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40124064","since":"2011-03-03"} -->
+
+**Rücklage für unvorhergesehene Belastungen**
+§ 33. (1) Die E-Control hat im Budget für die Bedeckung unvorhergesehener Belastungen eine Rücklage zu bilden, die nur für unvorhergesehene Belastungen verwendet werden darf.
+(2) Die Dotierung der Rücklage darf je Geschäftsjahr im Ausmaß von höchstens 1 vH der Gesamtkosten der E-Control auf Basis des zuletzt festgestellten Jahresabschlusses so lange und insoweit zu erfolgen, als die Rücklage insgesamt ein Ausmaß von 3 vH der jeweils im letzten Jahresabschluss festgestellten Gesamtkosten nicht erreicht hat.
+(3) Die Rücklage ist im Jahresabschluss auszuweisen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40124065","since":"2011-03-03"} -->
+
+**Auskunfts- und Einsichtsrechte**
+§ 34. Die E-Control ist bei Erfüllung ihrer Aufgaben befugt, in alle Unterlagen von Marktteilnehmern, Netzbetreibern, Speicherunternehmen, Bilanzgruppenverantwortlichen sowie Bilanzgruppenkoordinatoren Einsicht zu nehmen und über alle auf ihre Tätigkeit Bezug habenden Umstände Auskunft zu verlangen. Die Auskunftspflicht umfasst insbesondere auch die laufende Bekanntgabe von Daten zur Evidenzhaltung von Unterlagen, die der Erfüllung der Aufsichtstätigkeit dienen.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40124066","since":"2011-03-03"} -->
+
+**Amtshilfe**
+§ 35. (1) Alle Organe des Bundes, der Länder und der Gemeinden einschließlich der Bundeswettbewerbsbehörde und der Finanzmarktaufsichtsbehörde sind im Rahmen ihres gesetzlichen Wirkungsbereiches zur Hilfeleistung an die E-Control verpflichtet.
+(2) Die Organe des öffentlichen Sicherheitsdienstes haben der E-Control über deren Ersuchen zur Sicherung der Aufsichtsbefugnisse im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten, wenn ansonsten die Vereitelung der angeordneten Maßnahmen droht.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR40124067","since":"2011-03-03"} -->
+
+**Verfahren**
+§ 36. (1) Die E-Control hat bei der Durchführung von Verfahren das Allgemeine Verwaltungsverfahrensgesetz 1991 und das Verwaltungsstrafgesetz 1991, BGBl. Nr. 52/1991, anzuwenden, soweit nicht ausdrücklich anderes bestimmt ist.
+(2) Ist die Aufnahme von Beweisen durch Sachverständige erforderlich, hat die E-Control die ihr beigegebenen Sachverständigen beizuziehen oder auch andere Personen als Sachverständige heranzuziehen (§ 52 AVG).
+(3) Verordnungen der E-Control sind im Bundesgesetzblatt kundzumachen. Ist eine Kundmachung im Bundesgesetzblatt nicht oder nicht zeitgerecht möglich bzw. auf Grund des Umfanges der Verordnung nicht tunlich, so sind die Verordnungen in anderer geeigneter Weise – insbesondere durch Rundfunk, Internet oder Veröffentlichung in einem oder mehreren periodischen Medienwerken, die Anzeigen veröffentlichen, insbesondere in Tageszeitungen – kundzumachen.
+(4) Die von der Regulierungsbehörde getroffenen Entscheidungen sind unter Wahrung der Vertraulichkeit wirtschaftlich sensibler Informationen auf der Homepage der Regulierungsbehörde zu veröffentlichen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40124068","since":"2011-03-03"} -->
+
+**Gebühren- und Abgaben aus der laufenden Tätigkeit**
+§ 37. (1) Die E-Control ist von den Stempel- und Rechtsgebühren, den Bundesverwaltungsabgaben und den Gerichts- und Justizverwaltungsgebühren befreit. Für Zwecke der Umsatzsteuer gilt sie als Unternehmer.
+(2) Die E-Control ist hinsichtlich ihrer Dienstnehmer nicht kommunalsteuerpflichtig.
+(3) Die E-Control ist von der Körperschaftsteuer befreit.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40124069","since":"2011-03-03"} -->
+
+**Haftung für die Tätigkeit der E-Control**
+§ 38. (1) Für die von Organen und Bediensteten der E-Control in Vollziehung der in § 21 genannten Bundesgesetze zugefügten Schäden haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949. Schäden im Sinn dieser Bestimmung sind solche, die Rechtsträgern unmittelbar zugefügt wurden, die der behördlichen Tätigkeit nach diesem Bundesgesetz unterliegen. Die E-Control sowie deren Bedienstete und Organe haften dem Geschädigten nicht.
+(2) Hat der Bund einem Geschädigten den Schaden gemäß Abs. 1 ersetzt, so kann er von den Organen oder Bediensteten der E-Control Rückersatz nach den Bestimmungen des AHG begehren.
+(3) Die E-Control hat den Bund im Amtshaftungs- und Rückersatzverfahren nach den Abs. 1 und 2 in jeder zweckdienlichen Weise zu unterstützen. Sie hat insbesondere alle Informationen und Unterlagen, die das Amtshaftungs- oder Rückersatzverfahren betreffen, zur Verfügung zu stellen sowie dafür zu sorgen, dass der Bund das Wissen und die Kenntnisse der Organe und Bediensteten der E-Control über die verfahrensgegenständlichen Aufsichtsmaßnahmen in Anspruch nehmen kann.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR40124070","since":"2011-03-03"} -->
+
+**Verweise**
+§ 39. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40124071","since":"2011-03-03"} -->
+
+**Arbeitsverfassungsgesetz**
+§ 40. Die E-Control ist Betrieb im Sinn des § 34 des Arbeitsverfassungsgesetzes BGBl. Nr. 22/1974, auf den dieses Gesetz, insbesondere auch der II. Teil des Arbeitsverfassungsgesetzes, anzuwenden ist.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40124072","since":"2011-03-03"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 41. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40124073","since":"2011-03-03"} -->
+
+**Inkrafttreten**
+§ 42. (1) (Verfassungsbestimmung) Die Bestimmungen der § 1, § 6 Abs. 6, § 12 Abs. 1, 2 und 4 sowie § 21 Abs. 1 dieses Bundesgesetzes treten mit 3. März 2011 in Kraft. Gleichzeitig tritt das Energie-Regulierungsbehördengesetz, BGBl. I Nr. 121/2000, außer Kraft.
+(2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 3. März 2011 in Kraft.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR40124074","since":"2011-03-03"} -->
+
+**Umwandlung und bestehende Verträge, Gebührenbefreiung**
+§ 43. (1) Mit Ablauf des 2. März 2011 wird die Energie-Control Österreichische Gesellschaft für die Regulierung in der Elektrizitäts- und Erdgaswirtschaft mit beschränkter Haftung, FN 206078 g, im Wege der Gesamtrechtsnachfolge in die Anstalt öffentlichen Rechts „Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft (E-Control)“ umgewandelt und besteht von da an als diese weiter.
+(2) Die E-Control ist vom Vorstand bis zum 31. März 2011 zur Eintragung in das Firmenbuch anzumelden.
+(3) Die Umwandlung ist von allen bundesgesetzlich geregelten Gebühren, Steuern und Abgaben befreit und führt zu keiner Korrektur von Vorsteuern gemäß § 12 Abs. 10 oder 11 UStG 1994, BGBl. Nr. 663/1994.
+(4) Die Geschäftsanteile an der Energie-Control Österreichische Gesellschaft für die Regulierung in der Elektrizitäts- und Erdgaswirtschaft mit beschränkter Haftung, FN 206078 g, gehen mit 31. Dezember 2011 unter.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40124075","since":"2011-03-03"} -->
+
+**Übergangsbestimmungen**
+§ 44. Die Zuständigkeit zur Weiterführung der mit Ablauf des 2. März 2011 bei der Energie-Control GmbH und der Energie-Control Kommission anhängigen Verfahren geht auf die Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft über.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR40124076","since":"2011-03-03"} -->
+
+**Vollziehung**
+§ 45. Mit der Vollziehung sind betraut:
+- 1. hinsichtlich § 1, § 6 Abs. 6, § 12 Abs. 1, 2 und 4, § 21 Abs. 1 sowie § 42 Abs. 1 die Bundesregierung;
+- 2. hinsichtlich § 10 Abs. 9 sowie § 43 Abs. 3 der Bundesminister für Finanzen;
+- 3. hinsichtlich § 10 Abs. 1 zweiter Satz der Bundesminister für Justiz;
+- 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft, Familie und Jugend.
