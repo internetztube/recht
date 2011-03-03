@@ -51,6 +51,44 @@ Besitzer der Lenkberechtigung für die Klasse B+E müssen nach erfolgreicher Abs
 (4) Bei Besitzern von Lenkberechtigungen für die Klasse C oder D gilt der Nachweis der gesundheitlichen Eignung zur Ausstellung eines Feuerwehrführerscheines für die Dauer der Gültigkeit der Lenkberechtigung für die Klasse C oder D als erbracht.
 (5) Bestehen beim Landesfeuerwehrkommandanten Bedenken, ob die gesundheitliche Eignung des Besitzers des Feuerwehrführerscheines noch gegeben ist, so hat er ein ärztliches Gutachten gemäß Abs. 1 über dessen gesundheitliche Eignung zum Lenken von Kraftfahrzeugen der Gruppe 2 einzuholen. Ist der Besitzer des Feuerwehrführerscheines danach zum Lenken von Feuerwehrfahrzeugen gesundheitlich nicht geeignet, hat er den Feuerwehrführerschein dem Landesfeuerwehrkommandanten unverzüglich abzuliefern.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR40127488","since":"2011-03-03","amended_by":"BGBl. II Nr. 79/2011"} -->
+
+**Ausbildung zum Erwerb der Berechtigung gemäß § 1 Abs. 3 vierter Satz FSG**
+§ 5. (1) Die theoretische Ausbildung in der Dauer von mindestens drei Unterrichtseinheiten hat folgende Inhalte, die die besonderen Anforderungen der Feuerwehren und Rettungsorganisationen berücksichtigen, zu umfassen:
+- 1. spezielles Straßenverkehrsrecht für Lenker von Einsatzfahrzeugen,
+- 2. Fahrzeugtechnik der von der Berechtigung gemäß § 1 Abs. 3 FSG umfassten Fahrzeuge (Fehlererkennung, Fehlerbehebung und einfache Wartung),
+- 3. Fahrphysik,
+- 4. Gefahrenlehre und Partnerkunde.
+(2) Die praktische Ausbildung in der Dauer von mindestens fünf Unterrichtseinheiten hat folgende Inhalte zu umfassen:
+- 1. Einschulung auf die Fahrzeuge, die während und nach der Ausbildung gelenkt werden sollen,
+- 2. Zustandsüberprüfung des Fahrzeuges,
+- 3. Fahrübungen zum Kennenlernen des Fahrzeuges.
+Im Rahmen der praktischen Ausbildung können auch ein Fahrsicherheitstraining und/oder Übungsfahrten auf Straßen mit öffentlichem Verkehr durchgeführt werden. Die Dauer einer Unterrichtseinheit hat 50 Minuten zu betragen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40127489","since":"2011-03-03","amended_by":"BGBl. II Nr. 79/2011"} -->
+
+**Fahrprüfung zum Erwerb der Berechtigung gemäß § 1 Abs. 3 vierter Satz FSG**
+§ 6. (1) Die theoretische Prüfung hat sich auf die in § 5 Abs. 1 genannten Inhalte zu erstrecken und kann von der prüfenden Stelle entweder mündlich, schriftlich, oder computerunterstützt abgehalten werden. Alle die in § 5 Abs. 1 Z 1 bis 4 genannten Themenbereiche müssen Gegenstand der theoretischen Prüfung sein.
+(2) Die praktische Prüfung ist von einer geeigneten Person der jeweiligen Organisation abzunehmen und hat folgende Teile zu umfassen:
+- 1. Überprüfungen am Fahrzeug, insbesondere jene die bei Dienst- oder Fahrtantritt durchzuführen sind,
+- 2. Langsamfahrübungen, die jedenfalls das Einparken, Umkehren und Rückwärtsfahren beinhalten müssen, in einem verkehrsberuhigten Verkehrsraum oder auf dem Gelände der jeweiligen Organisation,
+- 3. eine Prüfungsfahrt auf Straßen im öffentlichen Verkehr in der Dauer von mindestens 25 Minuten,
+- 4. wenn es die während der Prüfungsfahrt aufgetretenen Situationen verlangen, eine Besprechung der erlebten Situationen.
+(3) Nach erfolgreich abgelegter Fahrprüfung hat der Landesfeuerwehrkommandant oder die Rettungsorganisation eine Bestätigung darüber auszustellen, dass der Inhaber der Bestätigung zum Lenken dieser Fahrzeuge besonders geeignet ist. Diese Bestätigung hat folgende Angaben zu enthalten:
+- 1. die Bildmarke und den Schriftzug der ausstellenden Organisation,
+- 2. die Wortfolge „Bestätigung gemäß § 1 Abs. 3 Z 3 des Führerscheingesetzes“,
+- 3. die persönlichen Daten des Inhabers der Bestätigung (Akademischer Grad, Nach- und Vornamen, Geburtsdatum, Angabe der Organisation, der der Inhaber der Bestätigung angehört),
+- 4. Ausstellungsdatum und Unterschrift des Inhabers der Bestätigung und der ausstellenden Person der jeweiligen Organisation,
+- 5. die Wortfolge „Der Inhaber dieser Bestätigung ist berechtigt, Feuerwehrfahrzeuge mit einer höchstzulässigen Gesamtmasse bis 5 500 kg zu lenken. Diese Bestätigung ist nur in Verbindung mit einer aufrechten Lenkberechtigung für die Klasse B gültig und ist bei Fahrten mitzuführen. Diese Bestätigung ist auf Verlangen der zuständigen Organe zur Überprüfung auszuhändigen.“ Wird die Bestätigung von einer Rettungsorganisation ausgestellt, hat anstelle des Wortes „Feuerwehrfahrzeuge“ die Wortfolge „Rettungs- und Krankentransportfahrzeuge“ zu treten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40127490","since":"2011-03-03","amended_by":"BGBl. II Nr. 79/2011"} -->
+
+**Anrechenbarkeit von Ausbildungen und Berechtigungen**
+§ 7. Ausbildungen gemäß § 5 oder Teile davon, Fahrprüfungen gemäß § 6 oder Teile davon, die bei einer Feuerwehr oder Rettungsorganisation absolviert wurden, können bei der Ausstellung einer Bestätigung gemäß § 1 Abs. 3 Z 3 FSG bei einer anderen der genannten Organisationen angerechnet werden. Ebenso können sonstige Fahrausbildungen angerechnet werden, die bei einer der genannten Organisationen absolviert wurden, sofern die in § 5 genannten Ausbildungsinhalte abgedeckt werden. Die Entscheidung, welche Ausbildungen oder Prüfungen angerechnet werden und in welchem Umfang, obliegt der Organisation, die die Bestätigung gemäß § 1 Abs. 3 Z 3 FSG ausstellt.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12158880","since":"1998-10-31"} -->
 
