@@ -87,10 +87,11 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (2) Die elektronische Übermittlung der Zusammenfassenden Meldung hat bis zum Ablauf des auf den Kalendermonat (Meldezeitraum) folgenden Kalendermonates zu erfolgen. Bei vierteljährlichem Voranmeldungszeitraum hat diese Übermittlung bis zum Ablauf des auf das Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40110234","since":"2009-09-11","amended_by":"BGBl. II Nr. 288/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40127494","since":"2011-03-05","amended_by":"BGBl. II Nr. 81/2010"} -->
 
 § 5. (1) Auf elektronische Übermittlungen ab dem Inkrafttreten dieser Verordnung ist die Verordnung des Bundesministers für Finanzen über die elektronische Übermittlung von Umsatz-, Einkommen- und Körperschaftsteuererklärungen, BGBl. II Nr. 192/2004 in der Fassung BGBl. II Nr. 436/2005, nicht mehr anzuwenden.
 (2) Die elektronische Übermittlung der Unterlagen im Sinn des § 1 Abs. 2 ist erstmals anlässlich der elektronischen Übermittlung der Steuererklärung 2006 zulässig.
 (3) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 245/2008 tritt mit 1. August 2008 in Kraft. Datenübertragungen sind jedoch nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig.
 (4) § 1 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 113/2009 tritt mit 1. Juni 2009 in Kraft. Datenübertragungen sind jedoch nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig.
 (5) § 1 Abs. 4 und § 3 Abs. 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 288/2009, treten mit 1. Jänner 2010 in Kraft. § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 288/2009 ist erstmals auf Meldezeiträume anzuwenden, die nach dem 31. Dezember 2009 beginnen.
+(6) §§ 1a und 3 Abs. 5, jeweils in der Fassung der Verordnung BGBl. II Nr. 81/2011 treten mit 1. Jänner 2011 in Kraft und § 1 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 81/2011 tritt mit 1. April 2011 in Kraft. Datenübertragungen sind jedoch nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig.
