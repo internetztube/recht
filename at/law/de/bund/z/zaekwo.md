@@ -22,11 +22,11 @@ language_status: "official"
 (2) Die Zugehörigkeit eines Kammermitglieds zu einem Wahlkreis bestimmt sich nach dessen Zuordnung zur Landeszahnärztekammer des jeweiligen Bundeslandes gemäß § 10 Abs. 3 Zahnärztekammergesetz – ZÄKG, BGBl. I Nr. 154/2005.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40076852","since":"2006-03-28"} -->
+<!-- {"label":"§ 2","id":"NOR40127680","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Aktives und passives Wahlrecht**
-§2. (1) Aktiv und passiv wahlberechtigt sind alle Personen, die zum Zeitpunkt der Anordnung der Wahl (§5) Mitglieder der Österreichischen Zahnärztekammer sind.
-(2) Jede wahlberechtigte Person ist in dem Wahlkreis aktiv und passiv wahlberechtigt, dem sie gemäß §1 Abs.2 zugehörig ist.
+§ 2. (1) Aktiv und passiv wahlberechtigt sind alle Personen, die zum Zeitpunkt der Anordnung der Wahl (§ 5) Mitglieder der Österreichischen Zahnärztekammer gemäß § 10 ZÄKG sind.
+(2) Jede wahlberechtigte Person ist in dem Wahlkreis aktiv und passiv wahlberechtigt, dem sie gemäß § 1 Abs. 2 zugehörig ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40076853","since":"2006-03-28"} -->
@@ -61,23 +61,23 @@ zu veröffentlichen. Dabei sind das Bundesgesetzblatt dieser Verordnung sowie ei
 zu tragen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40076857","since":"2006-03-28"} -->
+<!-- {"label":"§ 7","id":"NOR40127681","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Fristen**
-§7. (1) Die in dieser Verordnung vorgesehenen Fristen sind, sofern Abs.2 nichts anderes bestimmt, nach den Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes1991, BGBl. Nr.51, in der Fassung des Bundesgesetzes BGBl.I Nr.10/2004, zu berechnen.
-(2) Die Tage des Postenlaufs werden in die jeweilige Frist eingerechnet.
+§ 7. (1) Die in dieser Verordnung vorgesehenen Fristen sind, sofern Abs. 2 nichts anderes bestimmt, nach den Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, zu berechnen.
+(2) Die Tage des Postlaufs werden in die jeweilige Frist eingerechnet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40076858","since":"2006-03-28"} -->
+<!-- {"label":"§ 8","id":"NOR40127682","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **2. Abschnitt**
 **Wahlkommissionen**
 **Hauptwahlkommission**
-§8. (1) Zur Durchführung der Wahlen in die Landeszahnärztekammern wird bei der Österreichischen Zahnärztekammer eine Hauptwahlkommission für die jeweilige Funktionsperiode bestellt. Die Hauptwahlkommission besteht aus
+§ 8. (1) Zur Durchführung der Wahlen in die Landeszahnärztekammern wird bei der Österreichischen Zahnärztekammer eine Hauptwahlkommission für die jeweilige Funktionsperiode bestellt. Die Hauptwahlkommission besteht aus
 - 1. dem/der Vorsitzenden und seinem/seiner bzw. ihrem/ihrer Stellvertreter/Stellvertreterin sowie
 - 2. je einem Mitglied und Ersatzmitglied aus dem Kreis der wahlberechtigten Kammermitglieder jedes Wahlkreises.
-(2) Der/Die Vorsitzende und dessen/deren Stellvertreter/Stellvertreterin werden aus dem Kreis der rechtskundigen Bediensteten des Bundesministeriums für Gesundheit und Frauen vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen ernannt.
-(3) Die Mitglieder und Ersatzmitglieder gemäß Abs.1 Z2 werden auf Vorschlag der Österreichischen Zahnärztekammer nach Antrag der Landeszahnärztekammern vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen bestellt. Liegt trotz Aufforderung der Österreichischen Zahnärztekammer, innerhalb einer angemessenen Frist die Mitglieder und Ersatzmitglieder gemäß Abs.1 Z2 zu beantragen, kein entsprechender Antrag der Landeszahnärztekammern vor, sind der/die Präsident/Präsidentin und der/die Vizepräsident/Vizepräsidentin der jeweiligen Landeszahnärztekammer als Mitglied und Ersatzmitglied für den jeweiligen Wahlkreis zu bestellen.
+(2) Der/Die Vorsitzende und dessen/deren Stellvertreter/Stellvertreterin werden aus dem Kreis der rechtskundigen Bediensteten des Bundesministeriums für Gesundheit und Frauen vom/von der Bundesminister/Bundesministerin für Gesundheit ernannt.
+(3) Die Mitglieder und Ersatzmitglieder gemäß Abs. 1 Z 2 werden auf Vorschlag der Österreichischen Zahnärztekammer nach Antrag der Landeszahnärztekammern vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen bestellt. Liegt trotz Aufforderung der Österreichischen Zahnärztekammer, innerhalb einer angemessenen Frist die Mitglieder und Ersatzmitglieder gemäß Abs. 1 Z 2 zu beantragen, kein entsprechender Antrag der Landeszahnärztekammern vor, sind der/die Präsident/Präsidentin und der/die Vizepräsident/Vizepräsidentin der jeweiligen Landeszahnärztekammer als Mitglied und Ersatzmitglied für den jeweiligen Wahlkreis zu bestellen.
 (4) Der/Die Vorsitzende hat die Mitglieder der Hauptwahlkommission zu den erforderlichen Sitzungen einzuberufen. Den Sitzungen der Hauptwahlkommission ist der/die Kammeramtsdirektor/Kammeramtsdirektorin der Österreichischen Zahnärztekammer oder ein/eine anderer/andere rechtskundiger/rechtskundige Bediensteter/Bedienstete des Kammeramtes mit beratender Stimme beizuziehen.
 
 ## § 9
@@ -117,24 +117,26 @@ Diese haben die Wahlkommissionen bei der Durchführung der Wahlen zu unterstütz
 (2) Die Ersatzmitglieder können bei den Sitzungen der Wahlkommission anwesend sein, verfügen aber nur dann über ein Stimmrecht, wenn das entsprechende Mitglied nicht anwesend ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40076863","since":"2006-03-28"} -->
+<!-- {"label":"§ 13","id":"NOR40127683","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Aufgaben der Wahlkommissionen**
-§13. (1) Der Hauptwahlkommission obliegt insbesondere:
-- 1. die Ausschreibung der Wahl, die Bestimmung des Wahltags und des Zeitraums, innerhalb dessen die Wahlkuverts bei der Kreiswahlkommission eingelangt sein oder abgegeben werden müssen (§14);
-- 2. die Bestellung der Mitglieder der Kreiswahlkommissionen (§9 Abs.2);
-- 3. die Bekanntmachung, an welchen Orten sowie innerhalb welcher Zeit (Tag und Stunde) die Wählerlisten zur Einsichtnahme aufliegen (§15 Abs.1 Z4), sowie die Veranlassung der Auflegung der Wählerlisten (§17);
-- 4. die Entscheidung über Einsprüche gegen die Wählerlisten (§18);
-- 5. die Entscheidung über die Wählbarkeit der wahlwerbenden Personen und über die Gültigkeit der Wahlvorschläge sowie die Verlautbarung der Wahlvorschläge (§20 f);
-- 6. die Überprüfung der Wahlergebnisse (§32 Abs.3) und die Entscheidung über Einsprüche gegen die Ermittlung der Wahlergebnisse (§33);
-- 7. die Zuweisung der Funktionen an die gewählten Personen und die Verlautbarung des Wahlergebnisses (§32 Abs.4) und die Verständigung der Delegierten (§34);
+§ 13. (1) Der Hauptwahlkommission obliegt insbesondere:
+- 1. die Ausschreibung der Wahl, die Bestimmung des Wahltags und des Zeitraums, innerhalb dessen die Wahlkuverts bei der Kreiswahlkommission eingelangt sein oder abgegeben werden müssen (§ 14);
+- 2. die Bestellung der Mitglieder der Kreiswahlkommissionen (§ 9 Abs. 2);
+- 3. die Bekanntmachung, an welchen Orten sowie innerhalb welcher Zeit (Tag und Stunde) die Wählerlisten zur Einsichtnahme aufliegen (§ 15 Abs. 1 Z 4), sowie die Veranlassung der Auflegung der Wählerlisten (§ 17);
+- 4. die Entscheidung über Einsprüche gegen die Wählerlisten (§ 18);
+- 5. die Entscheidung über die Wählbarkeit der wahlwerbenden Personen und über die Gültigkeit der Wahlvorschläge sowie die Verlautbarung der Wahlvorschläge (§ 20 f);
+- 6. die Überprüfung der Wahlergebnisse (§ 32 Abs. 3) und die Entscheidung über Einsprüche gegen die Ermittlung der Wahlergebnisse (§ 33);
+- 7. die Zuweisung der Funktionen an die gewählten Personen und die Verlautbarung des Wahlergebnisses (§ 32 Abs. 4) und die Verständigung der Delegierten (§ 34);
+- 8. die Verständigung des/der Sukzessors/Sukzessorin bzw. Delegierten von der Nachbesetzung (§ 40 Abs. 4);
+- 9. die Verlautbarung von erfolgten Nachbesetzungen (§ 40 Abs. 5) bzw. Nachwahlen (§ 41 Abs. 5).
 (2) Den Kreiswahlkommissionen obliegt insbesondere:
-- 1. die Auflegung und Überprüfung der Wählerlisten (§17);
-- 2. die Herstellung der amtlichen Stimmzettel und Rückkuverts (§22 Abs.2);
-- 3. die Übermittlung der amtlichen Wahlkuverts und amtlichen Stimmzettel (§23);
-- 4. die Durchführung des Abstimmungsverfahrens (§25 ff);
-- 5. die Stimmenzählung und Feststellung des Abstimmungsergebnisses (§29 f);
-- 6. die Erstellung der Niederschrift und Übermittlung des Wahlaktes an die Hauptwahlkommission (§31).
+- 1. die Auflegung und Überprüfung der Wählerlisten (§ 17);
+- 2. die Herstellung der amtlichen Stimmzettel und Rückkuverts (§ 22 Abs. 2);
+- 3. die Übermittlung der amtlichen Wahlkuverts und amtlichen Stimmzettel (§ 23);
+- 4. die Durchführung des Abstimmungsverfahrens (§ 25 ff);
+- 5. die Stimmenzählung und Feststellung des Abstimmungsergebnisses (§ 29 f);
+- 6. die Erstellung der Niederschrift und Übermittlung des Wahlaktes an die Hauptwahlkommission (§ 31).
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40076864","since":"2006-03-28"} -->
@@ -148,25 +150,25 @@ Diese haben die Wahlkommissionen bei der Durchführung der Wahlen zu unterstütz
 - 2. bis zu dem die von den wahlberechtigten Personen durch die Post oder per Boten übermittelten, die Stimmzettel enthaltenden Wahlkuverts bei der Kreiswahlkommission eingelangt sein müssen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40076865","since":"2006-03-28"} -->
+<!-- {"label":"§ 15","id":"NOR40127684","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Wahlkundmachung**
-§15. (1) In der Wahlkundmachung sind festzulegen:
-- 1. der Wahltag (§14 Abs.2);
+§ 15. (1) In der Wahlkundmachung sind festzulegen:
+- 1. der Wahltag (§ 14 Abs. 2);
 - 2. die Bekanntmachung, wo und innerhalb welcher Zeit am Wahltag die Stimmabgabe möglich ist oder wohin die Wahlkuverts bis zum Wahltag eingesendet werden können;
 - 3. die Anzahl der in den einzelnen Wahlkreisen zu wählenden Delegierten und deren Funktionen;
 - 4. die Bekanntmachung, wo und innerhalb welcher Zeit die Wählerlisten und ein Abdruck dieser Verordnung eingesehen werden können;
-- 5. die Bestimmung, dass Einsprüche gegen die Wählerlisten binnen zwei Wochen nach deren Auflegung bei der Hauptwahlkommission einzubringen sind und dass verspätet eingebrachte Einsprüche unberücksichtigt bleiben;
+- 5. die Bestimmung, dass Einsprüche gegen die Wählerlisten schriftlich binnen zwei Wochen nach deren Auflegung bei der Hauptwahlkommission einzubringen sind und dass verspätet eingebrachte Einsprüche unberücksichtigt bleiben;
 - 6. die Aufforderung, dass Wahlvorschläge schriftlich bei der Hauptwahlkommission spätestens sechs Wochen vor dem Wahltag einzureichen sind, widrigenfalls sie nicht berücksichtigt werden;
 - 7. die Bestimmung, dass die Wahlvorschläge
   - a. für die Funktionen des/der Präsidenten/Präsidentin, des/der Vizepräsidenten/Vizepräsidentin und des/der Finanzreferenten/Finanzreferentin jeweils eine Person und
   - b. für die übrigen im Wahlkreis zu wählenden Delegierten jeweils zwei Personen enthalten müssen, und dass bei jedem/jeder Bewerber/Bewerberin zu bezeichnen ist, für welche Funktion er/sie kandidiert;
-- 8. die Bestimmung, dass die Wahlvorschläge von einer in §19 Abs.2 Z5 angeführten Mindestanzahl von wahlberechtigten Personen unterzeichnet sein müssen;
+- 8. die Bestimmung, dass die Wahlvorschläge von einer in § 19 Abs. 2 Z 5 angeführten Mindestanzahl von wahlberechtigten Personen unterzeichnet sein müssen;
 - 9. die Bekanntmachung, wo und innerhalb welcher Zeit die zur Wahlhandlung zugelassenen Wahlvorschläge zur Einsicht der wahlberechtigten Personen aufliegen werden;
 - 10. die Bestimmung, dass Stimmen gültig nur mittels amtlicher Stimmzettel und nur für in verlautbarten Wahlvorschlägen enthaltene Personen abgegeben werden können;
 - 11. die Bekanntmachung, auf welche Art die Stimmenabgabe zu erfolgen hat;
 - 12. die Bekanntmachung der Internet-Adresse für die Wahlkundmachungen.
-(2) Die Wahlkundmachung ist im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer und im Internet (§4) zu veröffentlichen und am Sitz der Wahlkommissionen zur Einsicht aufzulegen. Die Hauptwahlkommission kann darüber hinaus auf andere geeignete Art sämtliche wahlberechtigten Personen von der Wahlausschreibung in Kenntnis setzen lassen.
+(2) Die Wahlkundmachung ist im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer und im Internet (§ 4) zu veröffentlichen und am Sitz der Wahlkommissionen zur Einsicht aufzulegen. Die Hauptwahlkommission kann darüber hinaus auf andere geeignete Art sämtliche wahlberechtigten Personen von der Wahlausschreibung in Kenntnis setzen lassen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40076866","since":"2006-03-28"} -->
@@ -256,15 +258,15 @@ unter Angabe der Vor- und Zunamen, der Geburtsdaten und der Anschrift des Berufs
 (7) Wird kein Wahlvorschlag vorgelegt oder reicht der einzige Wahlvorschlag nicht aus, um alle zu wählenden Funktionen zu besetzen, so hat die Hauptwahlkommission das Wahlverfahren mittels neuerlicher Wahlausschreibung von neuem einzuleiten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40076871","since":"2006-03-28"} -->
+<!-- {"label":"§ 21","id":"NOR40127685","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Verlautbarung der Wahlvorschläge**
-§21. (1) Die Hauptwahlkommission hat die ordnungsgemäß erstellten bzw. ergänzten Wahlvorschläge nach Prüfung spätestens drei Wochen vor dem Wahltag im Internet (§4) zu verlautbaren.
+§ 21. (1) Die Hauptwahlkommission hat die ordnungsgemäß erstellten bzw. ergänzten Wahlvorschläge nach Prüfung spätestens drei Wochen vor dem Wahltag im Internet (§ 4) zu verlautbaren.
 (2) Die Reihenfolge der Wahlvorschläge in der Verlautbarung richtet sich
 - 1. nach der Anzahl der Delegierten der Wählergruppen bei der letzten Wahl im jeweiligen Wahlkreis,
 - 2. bei gleicher Delegiertenzahl nach der bei der letzten Wahl im Wahlkreis für die Wählergruppe ermittelte Zahl der abgegebenen Stimmen,
-- 3. bei Wählergruppen, welche im jeweiligen Landesausschuss bisher nicht vertreten waren, nach dem Zeitpunkt des Einlangens des Wahlvorschlags, im Anschluss an die Reihung gemäß Z1 und 2.
-(3) Liegt nach Ablauf der Einreichungsfrist in einem Wahlkreis nur ein zugelassener Wahlvorschlag vor, so hat das weitere Abstimmungsverfahren in diesem Wahlkreis zu entfallen. Die Hauptwahlkommission hat die Bewerber/Bewerberinnen dieses Wahlvorschlags für die jeweilige Funktion als gewählt zu erklären. Ihre Namen sind im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer und im Internet (§4) mit dem Hinweis zu verlautbaren, dass das weitere Wahlverfahren im betreffenden Wahlkreis entfällt.
+- 3. bei Wählergruppen, welche im jeweiligen Landesausschuss bisher nicht vertreten waren, nach dem Zeitpunkt des Einlangens des Wahlvorschlags, im Anschluss an die Reihung gemäß Z 1 und 2.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 91/2011)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40076872","since":"2006-03-28"} -->
@@ -297,15 +299,15 @@ gegen Zustellnachweis zuzusenden.
 (2) Die Zusendung gemäß Abs. 1 ist in der Wählerliste festzuhalten; dieser sind die Zustellnachweise beizulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40076874","since":"2006-03-28"} -->
+<!-- {"label":"§ 24","id":"NOR40127686","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Wahllokal**
-§24. (1) Die Kreiswahlkommissionen haben dafür zu sorgen, dass den Wahlberechtigten die persönliche Abgabe ihrer Stimme ermöglicht wird.
+§ 24. (1) Die Kreiswahlkommissionen haben dafür zu sorgen, dass den Wahlberechtigten die persönliche Abgabe ihrer Stimme ermöglicht wird.
 (2) Die Wahllokale der Kreiswahlkommissionen sowie die zur Durchführung der Wahl erforderliche Personal- und Sachausstattung sind von der jeweiligen Landeszahnärztekammer bereitzustellen.
-(3) Für die Einrichtung der Wahlzellen gilt §57 Nationalrats-Wahlordnung1992, BGBl. Nr.471, in der Fassung des Bundesgesetzes BGBl.I Nr.90/2003, ausgenommen Abs.4 zweiter Satz.
+(3) Für die Einrichtung der Wahlzellen gilt § 57 Nationalrats-Wahlordnung 1992, BGBl. Nr. 471 ausgenommen Abs. 4 zweiter Satz.
 (4) Im Wahllokal haben sich
 - 1. die Wählerliste des jeweiligen Wahlkreises,
-- 2. ein Abstimmungsverzeichnis, das nach dem Vorbild eines Abstimmungsverzeichnisses der Nationalrats-Wahlordnung1992 anzufertigen ist,
+- 2. ein Abstimmungsverzeichnis, das nach dem Vorbild eines Abstimmungsverzeichnisses der Nationalrats-Wahlordnung 1992 anzufertigen ist,
 - 3. amtliche Wahlkuverts und Stimmzettel für den jeweiligen Wahlkreis in der Anzahl der in dem jeweiligen Wahlkreis wahlberechtigten Personen,
 - 4. die Wahlvorschläge des jeweiligen Wahlkreises,
 - 5. ein Exemplar dieser Verordnung sowie
@@ -339,14 +341,14 @@ zu befinden.
 (6) Die Kreiswahlkommission hat die bei ihr bis zum Wahltag einlangenden die Wahlkuverts enthaltenden Rückkuverts zu sammeln und für deren sichere und geordnete Aufbewahrung bis zum Wahltag zu sorgen. Gleiches gilt für bis zum Wahltag einlangende Poststücke gemäß Abs. 5.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40076877","since":"2006-03-28"} -->
+<!-- {"label":"§ 27","id":"NOR40127687","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Persönliche Stimmabgabe**
-§27. (1) Die Stimmabgabe am Wahltag beginnt damit, dass den Mitgliedern der Kreiswahlkommission und den Vertrauenspersonen Gelegenheit zur Abgabe ihrer Stimme gegeben wird.
+§ 27. (1) Die Stimmabgabe am Wahltag beginnt damit, dass den Mitgliedern der Kreiswahlkommission und den Vertrauenspersonen Gelegenheit zur Abgabe ihrer Stimme gegeben wird.
 (2) Die Wahl ist geheim. Jeder/Jede Wähler/Wählerin tritt vor die Kreiswahlkommission, nennt seinen/ihren Namen und weist die Identität nach. Ein Mitglied der Wahlkommission prüft, ob der/die Wähler/Wählerin in der Wählerliste eingetragen ist. Über Verlangen ist dem/der Wähler/Wählerin, wenn er/sie nicht im Besitz des ihm/ihr übersandten Wahlkuverts samt amtlichen Stimmzettels ist, ein amtlicher Stimmzettel samt Wahlkuvert auszufolgen.
 (3) Der/Die Wähler/Wählerin begibt sich sodann in die Wahlzelle, legt den ausgefüllten Stimmzettel in das Wahlkuvert und legt nach Verlassen der Wahlzelle das Kuvert verschlossen in die vorgesehene Wahlurne. Nach Abgabe der Stimme ist der Name des/der Wählers/Wählerin von einem Mitglied der Kreiswahlkommission in der Wählerliste abzustreichen und in das fortlaufend geführte Abstimmungsverzeichnis unter Beifügung der fortlaufenden Zahl der Wählerliste einzutragen.
 (4) Ist dem/der Wähler/Wählerin bei der Ausfüllung des amtlichen Stimmzettels ein Irrtum unterlaufen und begehrt er/sie deshalb die Aushändigung eines weiteren amtlichen Stimmzettels, so hat der/die Vorsitzende der Kreiswahlkommission diesem/dieser einen weiteren Stimmzettel auszufolgen. Der/Die Wähler/Wählerin hat den ersten Stimmzettel vor der Kreiswahlkommission durch Zerreißen unbrauchbar zu machen und mit sich zu nehmen.
-(5) Körper- oder sinnesbehinderte Wahlberechtigte, die ihr Wahlrecht durch persönliche Abgabe ihrer Stimme ausüben, dürfen sich von einer Begleitperson, die sie selbst auswählen können, führen und von dieser bei der Wahlhandlung helfen lassen, sofern ihnen das Ausfüllen des Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann. Außer in einem solchen Fall darf die Wahlzelle nur von einer Person betreten werden.
+(5) Wahlberechtigte mit körperlicher Funktionsbeeinträchtigung oder Beeinträchtigung der Sinnesfunktionen, die ihr Wahlrecht durch persönliche Abgabe ihrer Stimme ausüben, dürfen sich von einer Begleitperson, die sie selbst auswählen können, führen und von dieser bei der Wahlhandlung helfen lassen, sofern ihnen das Ausfüllen des Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann. Außer in einem solchen Fall darf die Wahlzelle nur von einer Person betreten werden.
 (6) Jede Stimmabgabe mit Hilfe einer Begleitperson ist in der Wahlniederschrift festzuhalten. Über die Zulässigkeit der Inanspruchnahme einer Begleitperson entscheidet im Zweifelsfalle die Kreiswahlkommission.
 (7) Nach Ablauf der Wahlzeit dürfen nur noch die bereits im Wahllokal anwesenden Wahlberechtigten ihre Stimme abgeben. Sobald der/die letzte dieser Wähler/Wählerinnen seine/ihre Stimme abgegeben hat, hat der/die Vorsitzende der Kreiswahlkommission die Stimmabgabe für geschlossen zu erklären.
 
@@ -435,17 +437,17 @@ Die Wahrung des Wahlgeheimnisses ist dabei entsprechend zu beachten.
 (7) Die Wahlakten sind mindestens bis zum Ablauf der jeweiligen Funktionsperiode aufzubewahren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40076882","since":"2006-03-28"} -->
+<!-- {"label":"§ 32","id":"NOR40127688","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **7. Abschnitt**
 **Wahlergebnis**
 **Feststellung des Wahlergebnisses**
-§32. (1) Pro Funktion gilt jene wahlwerbende Person als gewählt, die die meisten Stimmen auf sich vereinigt.
+§ 32. (1) Pro Funktion gilt jene wahlwerbende Person als gewählt, die die meisten Stimmen auf sich vereinigt.
 (2) Jene Person, die als Sukzessor/Sukzessorin im selben Wahlvorschlag für die betreffende Funktion genannt ist, ist Ersatzperson für den Fall, dass ein/eine gewählter/gewählte Bewerber/Bewerberin
-- 1. nicht mehr Kammermitglied ist oder
+- 1. nicht mehr Kammermitglied ist (§ 10 Abs. 4 ZÄKG) oder
 - 2. aus sonstigen Gründen die Funktion nicht oder nicht mehr bekleiden kann.
 (3) Die Hauptwahlkommission hat auf Grund der von den Kreiswahlkommissionen übermittelten Wahlakten die Wahlergebnisse in den Wahlkreisen zu überprüfen und etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu berichtigen.
-(4) Die Namen der gewählten Delegierten pro Funktion und Wahlkreis sind im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer und im Internet (§4) zu verlautbaren.
+(4) Die Namen der gewählten Delegierten pro Funktion und Wahlkreis sind im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer und im Internet (§ 4) zu verlautbaren.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40076883","since":"2006-03-28"} -->
@@ -457,21 +459,21 @@ Die Wahrung des Wahlgeheimnisses ist dabei entsprechend zu beachten.
 (4) Gegen die Entscheidung der Hauptwahlkommission über Einsprüche gegen die Ermittlung des Wahlergebnisses ist ein gesondertes Rechtsmittel nicht zulässig.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40076884","since":"2006-03-28"} -->
+<!-- {"label":"§ 34","id":"NOR40127689","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Verständigung der Delegierten**
-§34. (1) Die Hauptwahlkommission hat die gewählten Delegierten und die jeweiligen Sukzessoren/Sukzessorinnen mittels eingeschriebenen Briefes, telegrafisch, im Wege automationsunterstützer Datenverarbeitung oder per Telefax binnen drei Tagen nach Feststellung des Wahlergebnisses über ihre Wahl zu verständigen.
-(2) Die Wahl gilt als angenommen, wenn sie nicht innerhalb einer Woche nach Zustellung der Verständigung schriftlich abgelehnt wird.
+§ 34. (1) Die Hauptwahlkommission hat die gewählten Delegierten und die jeweiligen Sukzessoren/Sukzessorinnen mittels eingeschriebenen Briefes binnen drei Tagen nach Feststellung des Wahlergebnisses über ihre Wahl zu verständigen.
+(2) Die Wahl gilt als angenommen, wenn sie nicht innerhalb einer Woche nach Zustellung der Verständigung schriftlich gegenüber der Hauptwahlkommission abgelehnt wird.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40076885","since":"2006-03-28"} -->
+<!-- {"label":"§ 35","id":"NOR40127690","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Anfechtung der Wahl**
-§35. (1) Die Gültigkeit der Wahl kann innerhalb von einer Woche nach Kundmachung des Wahlergebnisses von jeder Wählergruppe wegen behaupteter Rechtswidrigkeit beim/bei der Bundesminister/Bundesministerin für Gesundheit und Frauen angefochten werden.
+§ 35. (1) Die Gültigkeit der Wahl kann innerhalb von einer Woche nach Kundmachung des Wahlergebnisses von jeder Wählergruppe wegen behaupteter Rechtswidrigkeit beim/bei der Bundesminister/Bundesministerin für Gesundheit angefochten werden.
 (2) Der Anfechtung ist stattzugeben, wenn
 - 1. Bestimmungen des Wahlverfahrens verletzt wurden und
 - 2. hiedurch das Wahlergebnis beeinflusst werden könnte.
-(3) Gibt der/die Bundesminister/Bundesministerin für Gesundheit und Frauen der Anfechtung statt, so ist die Wahl in dem entsprechenden Wahlkreis innerhalb von drei Monaten neuerlich anzuordnen. Bei der Wahlanordnung ist der Wahltermin so festzulegen, dass die für eine ordnungsgemäße Durchführung der Wahl notwendigen Vorbereitungsmaßnahmen rechtzeitig abgeschlossen werden können, es sei denn, dass der Verfassungsgerichtshof in einem Verfahren gemäß Artikel141 B-VG der Anfechtung aufschiebende Wirkung zuerkannt hat.
+(3) Gibt der/die Bundesminister/Bundesministerin für Gesundheit der Anfechtung statt, so ist die Wahl in dem entsprechenden Wahlkreis innerhalb von drei Monaten neuerlich anzuordnen. Bei der Wahlanordnung ist der Wahltermin so festzulegen, dass die für eine ordnungsgemäße Durchführung der Wahl notwendigen Vorbereitungsmaßnahmen rechtzeitig abgeschlossen werden können, es sei denn, dass der Verfassungsgerichtshof in einem Verfahren gemäß Artikel 141 B-VG der Anfechtung aufschiebende Wirkung zuerkannt hat.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40076886","since":"2006-03-28"} -->
@@ -480,56 +482,62 @@ Die Wahrung des Wahlgeheimnisses ist dabei entsprechend zu beachten.
 § 36. Binnen zwei Wochen nach Verlautbarung des Wahlergebnisses, spätestens jedoch binnen zwei Wochen nach Beendigung eines allfälligen Einspruchsverfahrens, hat der/die gewählte Präsident/Präsidentin der Landeszahnärztekammer die gewählten Delegierten zur konstituierenden Sitzung des Landesausschusses einzuberufen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40076887","since":"2006-03-28"} -->
+<!-- {"label":"§ 37","id":"NOR40127691","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **8. Abschnitt**
 **Wahlen in die Österreichische Zahnärztekammer**
 **Wahl des/der Präsidenten/Präsidentin**
-§37. (1) Spätestens drei Monate nach Verlautbarung der Wahlergebnisse der Wahlen in die Landeszahnärztekammern hat der/die bisherige Präsident/Präsidentin der Österreichischen Zahnärztekammer den Bundesausschuss zur konstituierenden Sitzung einzuberufen.
-(2) In der konstituierenden Sitzung hat der Bundesausschuss die Wahl des/der Präsidenten/Präsidentin der Österreichischen Zahnärztekammer gemäß §25 Abs.2 ZÄKG vorzunehmen.
+§ 37. (1) Spätestens drei Monate nach Verlautbarung der Wahlergebnisse der Wahlen in die Landeszahnärztekammern hat der/die bisherige Präsident/Präsidentin der Österreichischen Zahnärztekammer den Bundesausschuss zur konstituierenden Sitzung einzuberufen.
+(2) In der konstituierenden Sitzung hat der Bundesausschuss die Wahl des/der Präsidenten/Präsidentin der Österreichischen Zahnärztekammer gemäß § 25 Abs. 2 in Verbindung mit § 23 Abs. 4 ZÄKG vorzunehmen.
 (3) Erreicht im ersten Wahlgang kein/keine Kandidat/Kandidatin die absolute Mehrheit, so ist ein weiterer Wahlgang abzuhalten, bei dem nur mehr die beiden Kandidaten/Kandidatinnen antreten können, die im ersten Wahlgang die meisten Stimmen auf sich vereint haben.
 (4) Bei Stimmengleichheit zwischen zwei Kandidaten/Kandidatinnen hinsichtlich des Einzugs in den zweiten Wahlgang oder im zweiten Wahlgang ist zunächst ein weiterer Wahlgang mit den betroffenen Kandidaten/Kandidatinnen durchzuführen.
-(5) Bringt auch ein Vorgehen nach Abs.4 keine Entscheidung, entscheidet das Los.
+(5) Bringt auch ein Vorgehen nach Abs. 4 keine Entscheidung, entscheidet das Los.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40076888","since":"2006-03-28"} -->
+<!-- {"label":"§ 38","id":"NOR40127692","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Wahl der Vizepräsidenten/Vizepräsidentinnen**
-§38. (1) In der konstituierenden Sitzung hat der Bundesausschuss in getrennten Wahlgängen die Wahl der Vizepräsidenten/Vizepräsidentinnen der Österreichischen Zahnärztekammer gemäß §25 Abs.2 ZÄKG vorzunehmen.
+§ 38. (1) In der konstituierenden Sitzung hat der Bundesausschuss in getrennten Wahlgängen die Wahl der Vizepräsidenten/Vizepräsidentinnen der Österreichischen Zahnärztekammer gemäß § 25 Abs. 2 in Verbindung mit § 23 Abs. 4 ZÄKG vorzunehmen.
 (2) Erreicht im ersten Wahlgang kein/keine Kandidat/Kandidatin die absolute Mehrheit, so ist ein weiterer Wahlgang abzuhalten, bei dem nur mehr die beiden Kandidaten/Kandidatinnen antreten können, die im ersten Wahlgang die meisten Stimmen auf sich vereint haben.
 (3) Bei Stimmengleichheit zwischen zwei Kandidaten/Kandidatinnen hinsichtlich des Einzugs in den zweiten Wahlgang oder im zweiten Wahlgang ist zunächst ein weiterer Wahlgang mit den betroffenen Kandidaten/Kandidatinnen durchzuführen.
-(4) Bringt auch ein Vorgehen nach Abs.3 keine Entscheidung, entscheidet das Los.
+(4) Bringt auch ein Vorgehen nach Abs. 3 keine Entscheidung, entscheidet das Los.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40076889","since":"2006-03-28"} -->
+<!-- {"label":"§ 39","id":"NOR40127693","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Wahl des/der Finanzreferenten/Finanzreferentin**
-§39. (1) In der konstituierenden Sitzung hat der Bundesausschuss die Wahl des/der Finanzreferenten/Finanzreferentin der Österreichischen Zahnärztekammer gemäß §25 Abs.2 ZÄKG vorzunehmen.
+§ 39. (1) In der konstituierenden Sitzung hat der Bundesausschuss die Wahl des/der Finanzreferenten/Finanzreferentin der Österreichischen Zahnärztekammer gemäß § 25 Abs. 2 in Verbindung mit § 23 Abs. 4 ZÄKG vorzunehmen.
 (2) Erreicht im ersten Wahlgang kein/keine Kandidat/Kandidatin die absolute Mehrheit, so ist ein weiterer Wahlgang abzuhalten, bei dem nur mehr die beiden Kandidaten/Kandidatinnen antreten können, die im ersten Wahlgang die meisten Stimmen auf sich vereint haben.
 (3) Bei Stimmengleichheit zwischen zwei Kandidaten/Kandidatinnen hinsichtlich des Einzugs in den zweiten Wahlgang oder im zweiten Wahlgang ist zunächst ein weiterer Wahlgang mit den betroffenen Kandidaten/Kandidatinnen durchzuführen.
-(4) Bringt auch ein Vorgehen nach Abs.3 keine Entscheidung, entscheidet das Los.
+(4) Bringt auch ein Vorgehen nach Abs. 3 keine Entscheidung, entscheidet das Los.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40076890","since":"2006-03-28"} -->
+<!-- {"label":"§ 40","id":"NOR40127694","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **9. Abschnitt**
 **Nachbesetzungen und Nachwahlen**
 **Nachbesetzungen**
-§40. (1) Wenn ein/eine Delegierter/Delegierte
-- 1. nicht mehr Kammermitglied ist oder
+§ 40. (1) Wenn ein/eine Delegierter/Delegierte
+- 1. nicht mehr Kammermitglied ist (§ 10 Abs. 4 ZÄKG) oder
 - 2. aus sonstigen Gründen die Funktion nicht mehr bekleiden kann, tritt jene Person, die als Sukzessor/Sukzessorin im selben Wahlvorschlag für die betreffende Funktion genannt war, als Ersatzperson in diese Funktion ein.
-(2) Sofern kein/keine Sukzessor/Sukzessorin vorhanden ist, kann der/die Zustellungsbevollmächtigte jenes Wahlvorschlags, auf dem der/die ausgeschiedene Delegierte vorgeschlagen wurde, schriftlich mitteilen, dass ein/eine anderer/andere bereits gewählter/gewählte Delegierter/Delegierte in die Funktion des/der ausgeschiedenen Delegierten nachrückt. Die Besetzung der auf Grund dieser Nachrückung nachzubesetzenden Funktionen hat dann nach Abs.1 zu erfolgen.
+(2) Sofern kein/keine Sukzessor/Sukzessorin vorhanden ist, kann der/die Zustellungsbevollmächtigte jenes Wahlvorschlags, auf dem der/die ausgeschiedene Delegierte vorgeschlagen wurde, schriftlich mitteilen, dass ein/eine anderer/andere bereits gewählter/gewählte Delegierter/Delegierte in die Funktion des/der ausgeschiedenen Delegierten nachrückt. Die Besetzung der auf Grund dieser Nachrückung nachzubesetzenden Funktionen hat dann nach Abs. 1 zu erfolgen.
+(3) Die Nachbesetzung ist der Hauptwahlkommission vom/von der Präsidenten/Präsidentin der Landeszahnärztekammer unverzüglich schriftlich unter Angabe der betroffenen Personen zu melden.
+(4) Die Hauptwahlkommission hat den/die Sukzessor/Sukzessorin gemäß Abs. 1 bzw. den/die nachrückenden/nachrückende Delegierten/Delegierte gemäß Abs. 2 schriftlich mittels eingeschriebenen Briefes binnen einer Woche ab der eingelangten Meldung gemäß Abs. 3 zu verständigen. Die Funktion gilt mit Zustellung der Verständigung als angetreten.
+(5) Die Nachbesetzung ist unter Angabe der Namen der betroffenen Personen im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer und im Internet (§ 4) zu veröffentlichen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40076891","since":"2006-03-28"} -->
+<!-- {"label":"§ 41","id":"NOR40127695","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
 
 **Nachwahlen**
-§41. (1) Wenn
-- 1. eine Nachbesetzung gemäß §40 nicht möglich ist oder
-- 2. die als Präsident/Präsidentin, Vizepräsident/Vizepräsidentin oder Landesfinanzreferent/Landesfinanzreferentin gewählte Person nicht mehr Kammermitglied ist oder aus sonstigen Gründen ihre Funktion nicht mehr bekleiden kann,
+§ 41. (1) Wenn
+- 1. eine Nachbesetzung gemäß § 40 nicht möglich ist oder
+- 2. die als Präsident/Präsidentin, Vizepräsident/Vizepräsidentin oder Landesfinanzreferent/Landesfinanzreferentin gewählte Person nicht mehr Kammermitglied ist (§ 10 Abs. 4 ZÄKG) oder aus sonstigen Gründen ihre Funktion nicht mehr bekleiden kann,
 hat der Landesausschuss für die verbleibende Funktionsperiode unverzüglich eine Nachwahl aus dem Kreis seiner Mitglieder für die jeweilige Funktion durchzuführen.
-(2) Die Nachwahl gemäß Abs.1 ist für jede nachzuwählende Funktion in getrennten Wahlgängen durchzuführen.
-(3) Ist eine Nachwahl gemäß Abs.1 nicht möglich, ist für die verbleibende Funktionsperiode unverzüglich eine Nachwahl für die jeweilige Funktion nach den Bestimmungen der Abschnitte 1 bis 7 durchzuführen.
+(2) Die Nachwahl gemäß Abs. 1 ist für jede nachzuwählende Funktion in getrennten Wahlgängen durchzuführen.
+(3) Die nachgewählte Person ist unverzüglich vom/von der Präsidenten/Präsidentin der Landeszahnärztekammer im Falle von dessen/deren persönlicher Anwesenheit mündlich, ansonsten schriftlich mittels eingeschriebenen Briefes zu informieren. Die Nachwahl gilt als angenommen, wenn sie nicht innerhalb einer Woche nach mündlicher Verständigung bzw. Zustellung der Verständigung schriftlich gegenüber dem/der Präsidenten/Präsidentin der Landeszahnärztekammer abgelehnt wird.
+(4) Die durchgeführte Nachwahl und deren Annahme ist der Hauptwahlkommission vom/von der Präsidenten/Präsidentin der Landeszahnärztekammer unverzüglich schriftlich unter Angabe der betroffenen Personen zu melden.
+(5) Das Ergebnis der Nachwahl ist unter Angabe der Namen der betroffenen Personen im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer und im Internet (§ 4) zu veröffentlichen.
+(6) Ist eine Nachwahl gemäß Abs. 1 nicht möglich, ist für die verbleibende Funktionsperiode unverzüglich eine Nachwahl für die jeweilige Funktion nach den Bestimmungen der Abschnitte 1 bis 7 durchzuführen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40076892","since":"2006-03-28"} -->
@@ -570,6 +578,18 @@ hat der Landesausschuss für die verbleibende Funktionsperiode unverzüglich ein
 
 **Einberufung der konstituierenden Sitzung des Bundesausschusses**
 § 47. Spätestens drei Monate nach Verlautbarung der Wahlergebnisse der erstmaligen Wahlen in die Landeszahnärztekammern hat der/die provisorische Präsident/Präsidentin der Österreichischen Zahnärztekammer den Bundesausschuss zur konstituierenden Sitzung einzuberufen.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40127696","since":"2011-03-15","amended_by":"BGBl. II Nr. 91/2011"} -->
+
+**11. Abschnitt**
+**Schlussbestimmungen**
+**Verweise**
+§ 48. Sofern in dieser Verordnung auf nachstehende Bundesgesetze verwiesen wird, sind sie in folgender Fassung anzuwenden:
+- 1. Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010,
+- 2. Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010,
+- 3. Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2010,
+- 4. Zahnärztekammergesetz – ZÄKG, BGBl. I Nr. 154/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 und der Bundesministeriengesetz-Novelle 2009, BGBl. I Nr. 3.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40076898","since":"2006-03-28"} -->
