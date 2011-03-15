@@ -13,33 +13,35 @@ language_status: "official"
 # Lohnkontenverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40067430","since":"2005-08-24"} -->
+<!-- {"label":"§ 1","id":"NOR40127674","since":"2011-03-15","amended_by":"BGBl. II Nr. 92/2011"} -->
 
-§1. (1) Folgende Daten sind fortlaufend in das Lohnkonto einzutragen:
-- 1. Der gezahlte Arbeitslohn (einschließlich sonstiger Bezüge und Vorteile im Sinne des §25 EStG1988) ohne jeden Abzug unter Angabe des Zahltages und des Lohnzahlungszeitraumes,
+§ 1. (1) Folgende Daten sind fortlaufend in das Lohnkonto einzutragen:
+- 1. Der gezahlte Arbeitslohn (einschließlich sonstiger Bezüge und Vorteile im Sinne des § 25 EStG 1988) ohne jeden Abzug unter Angabe des Zahltages und des Lohnzahlungszeitraumes,
 - 2. die einbehaltene Lohnsteuer,
-- 3. die Beitragsgrundlage für Pflichtbeiträge gemäß §16 Abs.1 Z3 lit.a, Z4 und 5 EStG1988,
-- 4. vom Arbeitgeber einbehaltene Beiträge gemäß §16 Abs.1 Z3 lit.a, Z4 und 5 EStG1988,
-- 5. vom Arbeitgeber einbehaltene Beiträge für die freiwillige Mitgliedschaft bei Berufsverbänden und Interessenvertretungen gemäß §16 Abs.1 Z3 lit.b EStG1988,
-- 6. der Pauschbetrag gemäß §16 Abs.1 Z6 EStG1988,
-- 7. der erstattete (rückgezahlte) Arbeitslohn gemäß §16 Abs.2 EStG1988,
-- 8. die Bemessungsgrundlage für den Beitrag zur Mitarbeitervorsorgekasse (§26 Z7 lit.d EStG1988) und der geleistete Beitrag,
-- 9. die Beiträge an ausländische Pensionskassen (einschließlich Beiträge an ausländische Einrichtungen im Sinne des §5 Z4 des Pensionskassengesetzes),
-- 10. sofern der Arbeitgeber Betriebsstätten in mehreren Gemeinden hat, die Betriebsstätte gemäß §4 des Kommunalsteuergesetzes1993 und der Zeitraum, in dem der Arbeitnehmer bei dieser Betriebsstätte tätig ist, sowie die jeweils erhebungsberechtigte Gemeinde gemäß §7 des Kommunalsteuergesetzes1993,
-- 11. die Bemessungsgrundlage für den Dienstgeberbeitrag gemäß §41 des Familienlastenausgleichsgesetzes1967 und für den Zuschlag zum Dienstgeberbeitrag gemäß §122 des Wirtschaftskammergesetzes1998 sowie die geleisteten Beiträge, und
-- 12. die Bezeichnung des für den Arbeitnehmer zuständigen Sozialversicherungsträgers.
-(2) Die Daten der Z1 bis 4 sind getrennt nach
-- - Bezügen, die nach dem Tarif (§66 EStG1988), und
-- - Bezügen, die nach festen Steuersätzen (§67 EStG1988) zu versteuern sind,
+- 3. die Beitragsgrundlage für Pflichtbeiträge gemäß § 16 Abs. 1 Z 3 lit. a, Z 4 und 5 EStG 1988,
+- 4. vom Arbeitgeber für lohnsteuerpflichtige Einkünfte einbehaltene Beiträge gemäß § 16 Abs. 1 Z 3 lit. a, Z 4 und 5 EStG 1988,
+- 5. vom Arbeitgeber einbehaltene Beiträge für die freiwillige Mitgliedschaft bei Berufsverbänden und Interessenvertretungen gemäß § 16 Abs. 1 Z 3 lit. b EStG 1988,
+- 6. der Pauschbetrag gemäß § 16 Abs. 1 Z 6 EStG 1988,
+- 7. der erstattete (rückgezahlte) Arbeitslohn gemäß § 16 Abs. 2 EStG 1988,
+- 8. die Bemessungsgrundlage für den Beitrag zur BV-Kasse (§ 26 Z 7 lit. d EStG 1988) und der geleistete Beitrag,
+- 9. die Beiträge an ausländische Pensionskassen (einschließlich Beiträge an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes),
+- 10. sofern der Arbeitgeber Betriebsstätten in mehreren Gemeinden hat, die Betriebsstätte gemäß § 4 des Kommunalsteuergesetzes 1993 und der Zeitraum, in dem der Arbeitnehmer bei dieser Betriebsstätte tätig ist, sowie die jeweils erhebungsberechtigte Gemeinde gemäß § 7 des Kommunalsteuergesetzes 1993,
+- 11. die Bemessungsgrundlage für den Dienstgeberbeitrag gemäß § 41 des Familienlastenausgleichsgesetzes 1967 und für den Zuschlag zum Dienstgeberbeitrag gemäß § 122 des Wirtschaftskammergesetzes 1998 sowie die geleisteten Beiträge,
+- 12. die Bezeichnung des für den Arbeitnehmer zuständigen Sozialversicherungsträgers,
+- 13. die Kalendermonate in denen der Arbeitnehmer im Werkverkehr (§ 26 Z 5 EStG 1988) befördert wird, und
+- 14. der erhöhte Pensionistenabsetzbetrag (§ 33 Abs. 6 Z 1 EStG 1988).
+(2) Die Daten der Z 1 bis 4 sind getrennt nach
+- - Bezügen, die nach dem Tarif (§ 66 EStG 1988), und
+- - Bezügen, die nach festen Steuersätzen (§ 67 EStG 1988) zu versteuern sind,
 einzutragen.
-(3) Die in §46 des Familienlastenausgleichsgesetzes1967 genannten Gebietskörperschaften und Krankenanstalten haben im Lohnkonto einzutragen, ob sie für den Arbeitnehmer im Kalendermonat den Aufwand an Familienbeihilfe aus eigenen Mitteln zu tragen haben oder zu tragen hätten.
+(3) Die in § 46 des Familienlastenausgleichsgesetzes 1967 genannten Gebietskörperschaften und Krankenanstalten haben im Lohnkonto einzutragen, ob sie für den Arbeitnehmer im Kalendermonat den Aufwand an Familienbeihilfe aus eigenen Mitteln zu tragen haben oder zu tragen hätten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40092095","since":"2007-11-15","amended_by":"BGBl. II Nr. 316/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40127675","since":"2011-03-15","amended_by":"BGBl. II Nr. 92/2011"} -->
 
-§2. Folgende Bezüge, die nicht zum steuerpflichtigen Arbeitslohn gehören (§§3 und 26 EStG1988), sind in das Lohnkonto aufzunehmen:
-- 1. Die steuerfreien Bezüge gemäß §§3 Abs.1 Z4 lit.a, 5 lit.a und c, 8, 9, 10, 11, 12, 15 lit.a, b und c, 16, soweit es sich um freiwillige Zuwendungen zur Beseitigung von Katastrophenschäden handelt, 22, 23, 24 und 30 EStG1988 und
-- 2. die steuerfreien Bezüge gemäß §3 Abs.1 Z16 lit.b EStG1988, die nicht steuerbaren Leistungen gemäß §26 Z4 EStG1988, soweit es sich um Tagesgelder, Kilometergelder und pauschale Nächtigungsgelder handelt, sowie gemäß §26 Z6 und 7 lit.a EStG1988.
+§ 2. Folgende Bezüge, die nicht zum steuerpflichtigen Arbeitslohn gehören (§§ 3 und 26 EStG 1988), sind in das Lohnkonto aufzunehmen:
+- 1. Die steuerfreien Bezüge gemäß §§ 3 Abs. 1 Z 4 lit. a, 5 lit. a und c, 8, 9, 10, 11, 12, 15 lit. a, b und c, 16, soweit es sich um freiwillige Zuwendungen zur Beseitigung von Katastrophenschäden handelt, 22, 23, 24 und 30 EStG 1988 und
+- 2. die steuerfreien Bezüge gemäß § 3 Abs. 1 Z 16b EStG 1988, die nicht steuerbaren Leistungen gemäß § 26 Z 4 EStG 1988, soweit es sich um Tagesgelder, Kilometergelder und pauschale Nächtigungsgelder handelt, sowie gemäß § 26 Z 6 und 7 lit. a EStG 1988.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40067433","since":"2005-08-24"} -->
