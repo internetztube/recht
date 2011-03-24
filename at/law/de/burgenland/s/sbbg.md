@@ -38,7 +38,7 @@ Als Personen, die Sozialbetreuungsberufe ausüben, gelten:
 - 3. Heimhelferinnen oder Heimhelfer.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40008039","since":"2007-07-01"} -->
+<!-- {"label":"§ 3","id":"LBG40011919","since":"2011-03-24","amended_by":"LGBl. Nr. 24/2011"} -->
 
 **§ 3**
 **Diplom-Sozialbetreuerinnen oder Diplom-Sozialbetreuer**
@@ -77,10 +77,10 @@ Sie sind insbesondere für folgende Maßnahmen kompetent:
 - 2. das 20. Lebensjahr vollendet haben;
 - 3. die für die Erfüllung der Aufgaben erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit nach § 9 Abs. 2 und 3 besitzen und
 - 4. die allenfalls erforderliche Fortbildung nach § 8 absolviert haben.
-(8) Die Ausbildung zur Diplom-Sozialbetreuerin oder zum Diplom-Sozialbetreuer umfasst 1 800 Unterrichtseinheiten theoretische Ausbildung und 1 800 Stunden praktische Ausbildung. Sie ist in mindestens drei Ausbildungsjahren in einer Bildungseinrichtung oder durch Absolvierung einzelner Module in anderen Ausbildungseinrichtungen zu absolvieren. Die Landesregierung hat unter Berücksichtigung der Erfordernisse der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, und der Aufgaben nach den Abs. 1 bis 6 durch Verordnung nähere Bestimmungen über die Ausbildung, die Ausbildungseinrichtung, das Lehrpersonal und die Abschlussprüfung zu erlassen.
+(8) Die Ausbildung zur Diplom-Sozialbetreuerin oder zum Diplom-Sozialbetreuer umfasst 1 800 Unterrichtseinheiten theoretische Ausbildung und 1 800 Stunden praktische Ausbildung. Sie ist in mindestens drei Ausbildungsjahren in einer Bildungseinrichtung oder durch Absolvierung einzelner Module in anderen Ausbildungseinrichtungen, die hinsichtlich dieser Ausbildung bescheidmäßig durch die Landesregierung zertifiziert sind, zu absolvieren. Die Landesregierung hat unter Berücksichtigung der Erfordernisse der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, und der Aufgaben nach den Abs. 1 bis 6 durch Verordnung nähere Bestimmungen über die Ausbildung, die Ausbildungseinrichtung, das Lehrpersonal und die Abschlussprüfung zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40008321","since":"2008-02-26","amended_by":"LGBl. Nr. 21/2008"} -->
+<!-- {"label":"§ 4","id":"LBG40011920","since":"2011-03-24","amended_by":"LGBl. Nr. 24/2011"} -->
 
 **§ 4**
 **Fach-Sozialbetreuerinnen oder Fach-Sozialbetreuer**
@@ -107,10 +107,10 @@ selbständiges und eigenverantwortliches Leben im Alter;
 - 2. das 19. Lebensjahr vollendet haben;
 - 3. die für die Erfüllung der Aufgaben erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit nach § 9 Abs. 2 und 3 besitzen und
 - 4. die allenfalls erforderliche Fortbildung nach § 8 absolviert haben.
-(5) Die Ausbildung zur Fach-Sozialbetreuerin oder zum Fach-Sozialbetreuer umfasst 1 200 Unterrichtseinheiten theoretische Ausbildung und 1 200 Stunden praktische Ausbildung. Sie ist in mindestens zwei Ausbildungsjahren in einer Bildungseinrichtung oder durch Absolvierung einzelner Module in anderen Ausbildungseinrichtungen zu absolvieren. Die Landesregierung hat unter Berücksichtigung der Erfordernisse der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, und der Aufgaben nach den Abs. 1 bis 3 durch Verordnung nähere Bestimmungen über die Ausbildung, die Ausbildungseinrichtung, das Lehrpersonal und die Prüfungen zu erlassen.
+(5) Die Ausbildung zur Fach-Sozialbetreuerin oder zum Fach-Sozialbetreuer umfasst 1 200 Unterrichtseinheiten theoretische Ausbildung und 1 200 Stunden praktische Ausbildung. Sie ist in mindestens zwei Ausbildungsjahren in einer Bildungseinrichtung oder durch Absolvierung einzelner Module in anderen Ausbildungseinrichtungen, die hinsichtlich dieser Ausbildung bescheidmäßig durch die Landesregierung zertifiziert sind, zu absolvieren. Die Landesregierung hat unter Berücksichtigung der Erfordernisse der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, und der Aufgaben nach den Abs. 1 bis 3 durch Verordnung nähere Bestimmungen über die Ausbildung, die Ausbildungseinrichtung, das Lehrpersonal und die Prüfungen zu erlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40008322","since":"2008-02-26","amended_by":"LGBl. Nr. 21/2008"} -->
+<!-- {"label":"§ 5","id":"LBG40011921","since":"2011-03-24","amended_by":"LGBl. Nr. 24/2011"} -->
 
 **§ 5**
 **Heimhelferinnen oder Heimhelfer**
@@ -133,7 +133,7 @@ Sie sind insbesondere für folgende Maßnahmen kompetent:
 - 3. die für die Erfüllung der Aufgaben erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit nach § 9 Abs. 2 und 3 besitzen;
 - 4. die allenfalls erforderliche Fortbildung nach § 8 absolviert haben und
 - 5. die Tätigkeit im Rahmen von Einrichtungen ausüben, deren Rechtsträger entsprechende Qualitätssicherungsmaßnahmen vornehmen.
-(3) Die Ausbildung zur Heimhelferin oder zum Heimhelfer umfasst 200 Unterrichtseinheiten theoretische Ausbildung und 200 Stunden praktische Ausbildung. Sie ist in einer anerkannten Ausbildungseinrichtung zu absolvieren. Die Landesregierung hat mit Verordnung nähere Regelungen über die Anerkennung von Ausbildungseinrichtungen, die Aufsicht, das Lehrpersonal, die theoretische und praktische Ausbildung, die Fortbildung und die Prüfungen zu erlassen.
+(3) Die Ausbildung zur Heimhelferin oder zum Heimhelfer umfasst 200 Unterrichtseinheiten theoretische Ausbildung und 200 Stunden praktische Ausbildung. Sie sind in einer durch die Landesregierung für diese Ausbildung bescheidmäßig zertifizierten Ausbildungseinrichtung zu absolvieren. Die Landesregierung hat mit Verordnung nähere Regelungen über die Anerkennung von Ausbildungseinrichtungen, die Aufsicht, das Lehrpersonal, die theoretische und praktische Ausbildung, die Fortbildung und die Prüfungen zu erlassen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40008042","since":"2007-07-01"} -->
@@ -143,12 +143,11 @@ Sie sind insbesondere für folgende Maßnahmen kompetent:
 Ausbildungen oder Teile von Ausbildungen zur Diplom-Sozialbetreuerin oder zum Diplom-Sozialbetreuer mit dem Schwerpunkt Altenarbeit (A), Familienarbeit (F), Behindertenarbeit (BA) und Behindertenbegleitung (BB), zur Fach-Sozialbetreuerin oder zum Fach-Sozialbetreuer mit dem Schwerpunkt Altenarbeit (A), Behindertenarbeit (BA) und Behindertenbegleitung (BB) sowie zur Heimhelferin oder zum Heimhelfer, die nach den Vorschriften einer anderen Vertragspartei der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, erfolgreich abgeschlossen wurden, gelten als gleichwertig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40008043","since":"2007-07-01"} -->
+<!-- {"label":"§ 7","id":"LBG40011922","since":"2011-03-24","amended_by":"LGBl. Nr. 24/2011"} -->
 
 **§ 7**
 **Anerkennung von Ausbildungen**
-(1) Im Falle des Vorliegens anderer Ausbildungsnachweise als solcher nach § 6 hat die Landesregierung auf Antrag einer Person Befähigungs- und Ausbildungsnachweise als Ersatz für Ausbildungen nach § 3 Abs. 8, § 4 Abs. 5 oder § 5 Abs. 3 nach Maßgabe der Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 141, anzuerkennen. Die Bestimmungen der Richtlinie 2005/36/EG sind auf Unionsbürgerinnen und Unionsbürger und deren Familienangehörige, Begünstigte aufgrund des Abkommens zur Schaffung des Europäischen Wirtschaftsraums (EWR) und Personen, für die sich eine Gleichstellung aus Staatsverträgen ergibt, anzuwenden. Drittstaatsangehörige haben das Recht auf Anerkennung ihrer Berufsqualifikation, sofern sie diese in einem Mitgliedstaat der Europäischen Union erworben haben oder die Berufsqualifikation in einem Mitgliedstaat der Europäischen Union bereits anerkannt wurde und die Drittstaatsangehörigen aufgrund der Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 016 vom 23. 01. 2004 S. 44, das Recht auf langfristigen Aufenthalt innerhalb der Europäischen Union haben. Antragsberechtigt sind alle Personen, die die Ausübung eines Sozialbetreuungsberufs und die Führung einer Berufsbezeichnung nach diesem Gesetz im Burgenland beabsichtigen.
-(2) Die Berufsqualifikationen anderer Drittstaatsangehöriger als solcher nach Abs. 1 sind auf Antrag einer Person von der Landesregierung anzuerkennen. Die Landesregierung hat mit Verordnung in Anlehnung an die Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005 S. 22, in der Fassung der Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 141, die näheren Vorschriften über die Anerkennung dieser Ausbildungsnachweise zu erlassen.
+(1) Andere Ausbildungsnachweise als solche nach § 6 sind auf Antrag von der Landesregierung nach Maßgabe der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen als Ersatz für Ausbildungen nach den § 3 Abs. 8, § 4 Abs. 5 oder § 5 Abs. 3 anzuerkennen; die Bestimmungen der Richtlinie 2005/36/EG sind unabhängig von der Staatsangehörigkeit und vom Staat, in dem die Ausbildung absolviert wurde, anzuwenden. Antragsberechtigt sind alle Personen, die die Ausübung eines Sozialbetreuungsberufs und die Führung einer Berufsbezeichnung nach diesem Gesetz im Burgenland beabsichtigen.
 (3) Soweit die Berechtigung zur Berufsausübung in der Pflegehilfe nach dem Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Gesetzes BGBl. I Nr. 90/2006, nicht nachgewiesen wird, ist der Antrag auf Anerkennung gemeinsam mit einem Antrag auf Zulassung zur Berufsausübung in der Pflegehilfe oder auf Nostrifikation einer ausländischen Ausbildung nach dem genannten Bundesgesetz einzubringen; ausgenommen davon sind Anträge auf Anerkennungen als Diplom-Sozialbetreuerin BB oder Diplom-Sozialbetreuer BB, als Fach-Sozialbetreuerin BB oder Fach-Sozialbetreuer BB sowie als Heimhelferin oder Heimhelfer. Die Verfahren sind zu koordinieren.
 (4) Bestehen wesentliche Unterschiede zu einer Ausbildung gemäß den Verordnungen nach dem § 3 Abs. 8, § 4 Abs. 5 oder § 5 Abs. 3 und sind diese nicht durch Kenntnisse aufgrund einer bereits bestehenden Berufspraxis ausgeglichen, ist der antragstellenden Person entweder ein Anpassungslehrgang oder eine Eignungsprüfung vorzuschreiben, wobei die Wahl zwischen diesen beiden Maßnahmen zu ermöglichen ist. Die Landesregierung hat durch Verordnung entsprechend den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 141, die näheren Vorschriften über die Anerkennung von Ausbildungsnachweisen, insbesondere über den Inhalt und die Durchführung von Anpassungslehrgängen und Eignungsprüfungen, zu erlassen.
 (5) Der Eingang eines Antrags nach Abs. 1 ist innerhalb eines Monats zu bestätigen, und es ist dabei gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat binnen kürzester Frist, längstens aber innerhalb von vier Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
@@ -191,14 +190,14 @@ Personen, die eine Berufsbezeichnung nach dem § 3 Abs. 7, § 4 Abs. 4 oder § 5
 (4) Geldstrafen fließen dem Land zu. Die Strafgelder sind für soziale Aufgaben des Landes zu verwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40008047","since":"2007-07-01"} -->
+<!-- {"label":"§ 11","id":"LBG40011923","since":"2011-03-24","amended_by":"LGBl. Nr. 24/2011"} -->
 
 **§ 11**
 **Umsetzungshinweise**
-Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
+Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 016 vom 23. 01. 2004 S. 44;
 - 2. Richtlinie 2004/38/EG betreffend das Recht der Unionsbürger und ihrer Familienangehörigen sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30. 04. 2004 S. 77;
-- 3. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005 S. 22, in der Fassung der Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 141.
+- 3. Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005 S. 22, in der Fassung der Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006 S. 141, und der Verordnung (EG) Nr. 279/2009 zur Änderung des Anhangs II der Richtlinie 2005/36/EG, ABl. Nr. L 93 vom 07.04.2009 S. 11.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40008048","since":"2007-07-01"} -->
@@ -209,9 +208,10 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaft u
 (2) Personen, die eine Ausbildung oder Teile von Ausbildungen zur Heimhelferin oder zum Heimhelfer unabhängig von der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, LGBl. Nr. 52/2005, erfolgreich abgeschlossen haben und bereits seit zwei Jahren bei Trägern ambulanter Dienste beschäftigt sind, sind berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ bis zum 30. Juni 2009 zu führen. Ab dem 1. Juli 2009 sind sie nur dann berechtigt, die Berufsbezeichnung „Heimhelferin“ oder „Heimhelfer“ zu führen, wenn sie bis zum 30. Juni 2009 eine Ausbildung über die fehlenden theoretischen Ausbildungsteile sowie eine damit in Zusammenhang stehende zusätzliche praktische Ausbildung gemäß § 5 Abs. 3 erfolgreich absolviert haben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40008323","since":"2008-02-26","amended_by":"LGBl. Nr. 21/2008"} -->
+<!-- {"label":"§ 13","id":"LBG40011924","since":"2011-03-24","amended_by":"LGBl. Nr. 24/2011"} -->
 
 **§ 13**
 **Inkrafttreten**
 (1) Dieses Gesetz, LGBl. Nr. 74/2007, tritt mit 1. Juli 2007 in Kraft. § 10 tritt frühestens mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Verordnungen aufgrund dieses Gesetzes können ab dem der Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Gesetz in Kraft treten.
+(3) § 3 Abs. 8, § 4 Abs. 5, § 5 Abs. 3, § 7 Abs. 1, der Einleitungsteil zu § 11 sowie § 11 Z 3 in der Fassung des Gesetzes LGBl. Nr. 24/2011 treten mit dem auf die Kundmachung folgenden Tag in Kraft; zugleich tritt § 7 Abs. 2 außer Kraft.
