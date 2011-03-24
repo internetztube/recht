@@ -150,6 +150,11 @@ mit zehn oder mehr unselbständig Beschäftigten, die zum Stichtag 31.Oktober sc
 **Außer-Kraft-Treten**
 §15. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung über die Verdienststrukturstatistik im Produzierenden Bereich und in Teilen des Dienstleistungsbereichs (Verdienststrukturstatistik-Verordnung), BGBl.II Nr.197/2004, außer Kraft.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR40127752","since":"2011-03-24","amended_by":"BGBl. II Nr. 99/2011"} -->
+
+§16. §2 Z4 bis 7, §3, §4 Abs.1 Z4 sowie Abs.1 Schlussteil, §5 Abs.2, §6, §7 Abs.1 Z1, §8, §9, §14 sowie die Anlage in der Fassung der Verordnung BGBl.II Nr.99/2011, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40086821","since":"2007-03-21"} -->
 
