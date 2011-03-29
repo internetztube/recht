@@ -20,48 +20,48 @@ language_status: "official"
 (2) Die/der Vorsitzende eröffnet und schließt die Sitzungen, erteilt in den Sitzungen in der Reihenfolge der Meldungen das Wort, bringt die gestellten Anträge zur Abstimmung und fasst die Beschlüsse zusammen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40056870","since":"2004-10-21"} -->
+<!-- {"label":"§ 2","id":"NOR40127769","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
 **Angelobung der Senatsmitglieder und Ersatzmitglieder**
-§2. (1) Die/der Senatsvorsitzende hat den von einer Interessenvertretung entsendeten Senatsmitgliedern (Ersatzmitgliedern) vor Antritt ihres Amtes durch Handschlag das Gelöbnis gewissenhafter und unparteiischer Ausübung ihrer Tätigkeit abzunehmen und diese auf die Vertraulichkeit der Senatssitzungen und die Verschwiegenheitspflichten hinzuweisen.
+§ 2. (1) Die/der Senatsvorsitzende hat den von einer Interessenvertretung entsendeten Senatsmitgliedern (Ersatzmitgliedern) vor Antritt ihres Amtes durch Handschlag das Gelöbnis gewissenhafter und unparteiischer Ausübung ihrer Tätigkeit abzunehmen und diese auf die Verschwiegenheitspflichten hinzuweisen.
 (2) Die Tatsache der Angelobung eines Senatsmitgliedes (Ersatzmitgliedes) ist zu protokollieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40056871","since":"2004-10-21"} -->
+<!-- {"label":"§ 3","id":"NOR40127770","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
 **Einberufung eines Senates**
-§3. (1) Die Senatssitzungen sind von der/dem Senatsvorsitzenden
+§ 3. (1) Die Senatssitzungen sind von der/dem Senatsvorsitzenden
 - 1. nach Bedarf
 - 2. auf schriftliches oder in der Sitzung des zuständigen Senates mündlich zu Protokoll gegebenes Verlangen von mehr als einem Drittel der Senatsmitglieder oder
-- 3. auf schriftliches oder in Sitzungen des zuständigen Senates mündlich zu Protokoll gegebenes Verlangen des im §3 Abs.2 Z1-5 des GBK/GAW-Gesetzes genannten Mitgliedes der Anwaltschaft für Gleichbehandlung in den seinen Wirkungsbereich betreffenden Angelegenheiten einzuberufen.
+- 3. auf schriftliches oder in Sitzungen des zuständigen Senates mündlich zu Protokoll gegebenes Verlangen des im § 14 Abs. 1 des GBK/GAW-Gesetzes genannten Mitgliedes der Anwaltschaft für Gleichbehandlung in den seinen Wirkungsbereich betreffenden Angelegenheiten einzuberufen.
 (2) Die Einladung zur Senatssitzung ergeht schriftlich an die Senatsmitglieder und die Anwaltschaft für Gleichbehandlung spätestens drei Wochen vor dem Sitzungstermin und enthält Zeit, Ort sowie die Tagesordnung.
 (3) Ein zur Senatssitzung geladenes Senatsmitglied hat bei Verhinderung rechtzeitig und unter Beifügung der maßgeblichen Sitzungsunterlagen ein Ersatzmitglied zu verständigen.
 (4) Ist ein Senatsmitglied für längere Zeit verhindert, an den Sitzungen des Senates teilzunehmen, so ist ein Ersatzmitglied zu laden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40056872","since":"2004-10-21"} -->
+<!-- {"label":"§ 4","id":"NOR40127771","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
 **Tagesordnung**
-§4. (1) Die Tagesordnung wird von der/dem Senatsvorsitzenden bestimmt.
-(2) Bei Verlangen nach Einberufung eines Senates gemäß §3 Abs.1 Z2 und 3 ist der gewünschte Tagesordnungspunkt schriftlich der/dem Senatsvorsitzenden bekannt zu geben.
-(3) Anträge auf Ergänzung oder Abänderung der Tagesordnung einer Senatssitzung einschließlich der zu einzelnen Tagesordnungspunkten geladenen Auskunftspersonen sind von den Senatsmitgliedern oder vom des im §3 Abs.2 Z1-5 des GBK/GAW-Gesetzes genannten Mitgliedes der Anwaltschaft für Gleichbehandlung in den seinen Wirkungsbereich betreffenden Angelegenheiten spätestens zwei Wochen vor dem geplanten Sitzungstermin der/dem Vorsitzenden des Senates bekannt zu geben. Die Senatsmitglieder und das zuständige Mitglied der Anwaltschaft für Gleichbehandlung sind von solchen Anträgen unverzüglich in Kenntnis zu setzen, vorhandene Unterlagen sind ihnen zu übermitteln.
+§ 4. (1) Die Tagesordnung wird von der/dem Senatsvorsitzenden bestimmt.
+(2) Bei Verlangen nach Einberufung eines Senates gemäß § 3 Abs. 1 Z 2 und 3 ist der gewünschte Tagesordnungspunkt schriftlich der/dem Senatsvorsitzenden bekannt zu geben.
+(3) Anträge auf Ergänzung oder Abänderung der Tagesordnung einer Senatssitzung einschließlich der zu einzelnen Tagesordnungspunkten geladenen Auskunftspersonen sind von den Senatsmitgliedern oder von dem im § 3 Abs. 2 Z 1-5 GBK/GAW-Gesetz genannten Mitglied der Anwaltschaft für Gleichbehandlung in den seinen Wirkungsbereich betreffenden Angelegenheiten, spätestens zwei Wochen vor dem geplanten Sitzungstermin der/dem Vorsitzenden des Senates bekannt zu geben. Die Senatsmitglieder und das zuständige Mitglied der Anwaltschaft für Gleichbehandlung sind von solchen Anträgen unverzüglich in Kenntnis zu setzen, vorhandene Unterlagen sind ihnen zu übermitteln.
 (4) Ergänzungen der Tagesordnung im Verlauf einer Senatssitzung sind durch einen Beschluss des Senates zulässig.
-(5) Die Kommunikation zwischen den Senatsmitgliedern, der/dem Senatsvorsitzenden, der Anwaltschaft für Gleichbehandlungsfragen und der Geschäftsführung des Senates mittels elektronischer Post, gilt als schriftliche Kommunikation.
+(5) Die Kommunikation zwischen den Senatsmitgliedern, der/dem Senatsvorsitzenden, der Anwaltschaft für Gleichbehandlung und der Geschäftsführung des Senates mittels elektronischer Post, gilt als schriftliche Kommunikation.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40056873","since":"2004-10-21"} -->
+<!-- {"label":"§ 5","id":"NOR40127772","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
-**Vertraulichkeit und Nichtöffentlichkeit**
-§5. Die Senatssitzungen sind nicht öffentlich und vertraulich. Die Teilnahme einer Auskunftsperson oder deren Vertreter/in an der Befragung einer anderen Auskunftsperson ist daher unzulässig.
+**Nichtöffentlichkeit**
+§ 5. Die Sitzungen des Senates sind nicht öffentlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40056874","since":"2004-10-21"} -->
+<!-- {"label":"§ 6","id":"NOR40127773","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
 **Protokoll**
-§6. (1) Über den Inhalt einer Senatssitzung ist ein von der/dem Senatsvorsitzenden und der Geschäftsführung des Senates zu unterfertigendes Protokoll zu erstellen, welches den Senatsmitgliedern und der Anwaltschaft für Gleichbehandlung übermittelt wird.
+§ 6. (1) Über den Inhalt einer Senatssitzung ist ein von der/dem Senatsvorsitzenden und der Geschäftsführung des Senates zu unterfertigendes Protokoll zu erstellen, welches den Senatsmitgliedern und der Anwaltschaft für Gleichbehandlung übermittelt wird.
 (2) Die Tonbandaufzeichnung über den Sitzungsverlauf ist zulässig.
-(3) Im Hinblick auf §5 ist vom Senat befragten Auskunftspersonen, deren Rechtsvertreter/innen, im Falle von minderjährigen Auskunftspersonen deren gesetzlichen Vertreter/innen sowie im Falle der Vertretung einer Auskunftsperson durch eine/n Vertreter/in einer Nichtregierungsorganisation dieser Person auf Verlangen das Protokoll der Aussage der befragten Auskunftsperson zu übermitteln.
-(4) Einwendungen gegen das Protokoll können bis zwei Wochen nach Erhalt des Protokolls bei der Geschäftsführung des Senates eingebracht werden. Die/der Senatsvorsitzende kann in Zusammenwirken mit der Geschäftsführung diesfalls Korrekturen vornehmen. Erfolgt dies nicht, so hat der zuständige Senat darüber zu entscheiden. Diesfalls ist eine korrigierte Fassung jenes Protokollteiles, auf den sich die Einwendungen beziehen, allen Senatsmitgliedern, der Anwaltschaft für Gleichbehandlung sowie im Falle der Anforderung des Protokollteiles durch eine Auskunftsperson auch dieser bzw. deren (Rechts)Vertreter/innen zu übermitteln.
+(3) Im Falle einer abgesonderten Befragung der/des Antragstellerin/Antragstellers, der/des Antragsgegnerin/Antragsgegners oder sonstiger Auskunftspersonen wird das Protokoll dieses Befragungsteiles dem/der Antragsteller/in und dem/der Antragsgegner/in übermittelt. Im Falle der gemeinsamen Befragung aller Auskunftspersonen wird das Protokoll der gemeinsamen Befragung dem/der Antragsteller/in und dem/der Antragsgegner/in nur auf Verlangen übermittelt.
+(4) Einwendungen gegen das Protokoll können bis zwei Wochen nach Erhalt des Protokolls bei der Geschäftsführung des Senates eingebracht werden. Auskunftspersonen können lediglich Einwendungen gegen das Protokoll der eigenen Befragung einbringen. Die/der Senatsvorsitzende kann in Zusammenwirken mit der Geschäftsführung diesfalls Korrekturen vornehmen. Erfolgt dies nicht, so hat der zuständige Senat darüber zu entscheiden. Diesfalls ist eine korrigierte Fassung jenes Protokollteiles, auf den sich die Einwendungen beziehen, allen Senatsmitgliedern, der Anwaltschaft für Gleichbehandlung sowie im Falle der Anforderung des Protokollteiles durch eine Auskunftsperson auch dieser bzw. deren (Rechts)Vertreter/innen zu übermitteln.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40056875","since":"2004-10-21"} -->
@@ -87,43 +87,44 @@ language_status: "official"
 - 10. die Mitwirkung bei der Erstellung des die Arbeit des Senates betreffenden Teiles des Berichtes gemäß § 24 GBK/GAW-Gesetz an den Nationalrat.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40056877","since":"2004-10-21"} -->
+<!-- {"label":"§ 9","id":"NOR40127774","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
 **Anwaltschaft für Gleichbehandlung**
-§9. (1) Das jeweilige Mitglied der Anwaltschaft für Gleichbehandlung gemäß §3 Abs.2 Z1-5 des GBK/GAW-Gesetzes ist berechtigt, in den seinen Wirkungsbereich betreffenden Angelegenheiten, an den Sitzungen des Senates teilzunehmen. Auf Verlangen ist ihm das Wort zu erteilen.
-(2) Für die gemäß §3 Abs.2 GBK/GAW-Gesetz zuständigen Regionalanwältinnen bzw. Regionalvertreter/innen gilt das Teilnahme- und das Befragungsrecht nur für Angelegenheiten, die deren jeweiligen örtlichen Wirkungsbereich betreffen.
+§ 9. (1) Die jeweiligen Mitglieder der Anwaltschaft für Gleichbehandlung gemäß § 3 Abs. 2 Z 1 – 5 des GBK/GAW-Gesetz sind berechtigt, in den ihren Wirkungsbereich betreffenden Angelegenheiten an den Sitzungen des Senates teilzunehmen. Auf Verlangen ist ihnen das Wort zu erteilen.
+(2) Für die gemäß § 3 Abs. 2 GBK/GAW-Gesetz zuständigen Regionalanwältinnen bzw. Regionalvertreter/innen gilt das Teilnahme- und das Befragungsrecht nur für Angelegenheiten, die deren jeweiligen örtlichen Wirkungsbereich betreffen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40056878","since":"2004-10-21"} -->
+<!-- {"label":"§ 10","id":"NOR40127775","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
 **Verfahren bei Erstellung von Gutachten**
-§10. (1) Ein Antrag oder ein Verlangen gemäß §11 GBK/GAW-Gesetz ist nach Vorbereitung der für die Beratung dieser Angelegenheit erforderlichen Unterlagen auf die Tagesordnung einer Sitzung des für die Behandlung zuständigen Senates zu setzen. Der Entwurf eines Gutachtens ist der abschließenden Beratung durch den zuständigen Senat zu unterziehen, der schriftliche Entwurf ist den Senatsmitgliedern gemeinsam mit der Ladung zur Senatssitzung zu übermitteln.
-(2) Erstellt der Senat nach Beratung des Antrages oder des Verlangens und der allfälligen Anhörung von Auskunftspersonen ein Gutachten, so ist dieses in vollem Wortlaut, jedoch in anonymisierter Form auf der Homepage des Bundesministeriums für Gesundheit und Frauen kostenlos zur Verfügung zu stellen.
+§ 10. (1) Ein Antrag oder ein Verlangen gemäß § 11 GBK/GAW-Gesetz ist nach Vorbereitung der für die Beratung dieser Angelegenheit erforderlichen Unterlagen auf die Tagesordnung einer Sitzung des für die Behandlung zuständigen Senates zu setzen. Der Entwurf eines Gutachtens ist der abschließenden Beratung durch den zuständigen Senat zu unterziehen, der schriftliche Entwurf ist den Senatsmitgliedern gemeinsam mit der Ladung zur Senatssitzung zu übermitteln.
+(2) Erstellt der Senat nach Beratung des Antrages oder des Verlangens und der allfälligen Anhörung von Auskunftspersonen ein Gutachten, so ist dieses in vollem Wortlaut, jedoch in anonymisierter Form auf der Website des Bundeskanzleramts kostenlos zur Verfügung zu stellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40056879","since":"2004-10-21"} -->
+<!-- {"label":"§ 11","id":"NOR40127776","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
 **Verfahren bei der Einzelfallprüfung**
-§11. (1) Anträge bzw. Verlangen auf Einleitung eines Verfahrens gemäß §12 GBK/GAW-Gesetz sind im Hinblick auf die Fristenhemmung gemäß §29 Abs.2 des Gleichbehandlungsgesetzes, BGBl.I Nr.66/2004, unter Anschluss von maßgeblichen Unterlagen bei der Gleichbehandlungskommission einzubringen.
+§ 11. (1) Anträge bzw. Verlangen auf Einleitung eines Verfahrens gemäß § 12 GBK/GAW-Gesetz sind im Hinblick auf die Fristenhemmung gemäß § 29 Abs. 2 des Gleichbehandlungsgesetzes, BGBl. I Nr. 7/2011, unter Anschluss von maßgeblichen Unterlagen bei der Gleichbehandlungskommission einzubringen.
 (2) Die/der Vorsitzende des Senates I hat die Tätigkeit der Gleichbehandlungskommission zu koordinieren. Anträge bzw. Verlangen, bei denen die Zuständigkeit eines Senates der Gleichbehandlungskommission nicht eindeutig zu klären ist, sind dem Senat I vorzulegen.
-(3) Die/der Senatsvorsitzende hat die einlangenden Anträge bzw. Verlangen dem Senat zur Entscheidung vorzulegen. Hält die/der Senatvorsitzende die Zuständigkeit des Senates für gegeben, so ist der Antrag von der Geschäftsführung des Senates den Mitgliedern des Senates sowie der Anwaltschaft für Gleichbehandlung zur Kenntnisnahme zu übermitteln. Gleichzeitig ist der Antrag den Personen, gegen die er gerichtet ist, mit der Aufforderung, zum Antragsinhalt binnen drei Wochen schriftlich Stellung zu nehmen, mit Ausnahme der Beweisanträge nachweislich zu übermitteln.
+(3) Die/der Senatsvorsitzende hat die einlangenden Anträge bzw. Verlangen dem Senat zur Entscheidung vorzulegen. Hält die/der Senatvorsitzende die Zuständigkeit des Senates für gegeben, so ist der Antrag von der Geschäftsführung des Senates den Mitgliedern des Senates sowie der Anwaltschaft für Gleichbehandlung zur Kenntnisnahme zu übermitteln. Gleichzeitig ist der Antrag den Personen, gegen die er gerichtet ist, mit der Aufforderung, zum Antragsinhalt binnen drei Wochen schriftlich Stellung zu nehmen, nachweislich zu übermitteln. Ob Beweisanträge unter einem mit dem Antrag übermittelt werden, entscheidet die/der Vorsitzende:
 (4) Reichen die vorliegenden Unterlagen nach Meinung der/des Senatsvorsitzenden zur Beurteilung des Sachverhaltes aus, so ist die Angelegenheit auf die Tagesordnung der nächsten Senatssitzung zu setzen. Der Senat ist durch einen zusammenfassenden Bericht über diese Angelegenheit zu informieren.
-(5) Die im Verfahren vorgelegte schriftliche Stellungnahme ist der/dem Antragsteller/in mit Ausnahme der Beweisanträge zur Kenntnisnahme zu übermitteln. Eine allfällige weitere schriftliche Äußerung des Antragstellers/der Antragstellerin ist dem/der Antragsgegner/in zur Kenntnisnahme zu übermitteln. In der Übermittlung ist jeweils auf die nachfolgende Befragung als Auskunftsperson hinzuweisen.
+(5) Die im Verfahren vorgelegte schriftliche Stellungnahme ist der/dem Antragsteller/in zur Kenntnisnahme zu übermitteln. Eine allfällige weitere schriftliche Äußerung des Antragstellers/der Antragstellerin ist dem/der Antragsgegner/in zur Kenntnisnahme zu übermitteln. In der Übermittlung ist jeweils auf die nachfolgende Befragung als Auskunftsperson hinzuweisen. Ob Beweisanträge unter einem mit der Stellungnahme übermittelt werden, entscheidet die/der Vorsitzende:
 (6) Die/der Senatsvorsitzende hat, falls erforderlich, weitere Auskünfte von Antragsteller/in, Arbeitgeber/in und sonstigen Personen einzuholen. Arbeitgeber/innen und alle sonstigen Beschäftigten eines betroffenen Betriebes sind verpflichtet, der Gleichbehandlungskommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 (7) Der/die Arbeitnehmer/in oder die von der Diskriminierung im Sinne des III. Teiles, 1. Abschnitt des Gleichbehandlungsgesetzes (GlBG) betroffene Person hat das Recht, sich durch eine Person ihres Vertrauens, insbesondere eine/n Vertreter/in einer Interessenvertretung oder einer Nichtregierungsorganisation im Verfahren vor der Gleichbehandlungskommission vertreten zu lassen.
-(8) Auf Antrag des/der Arbeitnehmers/in oder der von der Diskriminierung im Sinne des III. Teiles, 1. Abschnitt des Gleichbehandlungsgesetzes (GlBG) betroffenen Person ist ein/e Vertreter/in einer von dieser Person namhaft gemachten Nichtregierungsorganisation gemäß §14 Abs.4 GBK/GAW-Gesetz beizuziehen.
+(8) Auf Antrag des/der Arbeitnehmers/in oder der von der Diskriminierung im Sinne des III. Teiles, 1. Abschnitt des Gleichbehandlungsgesetzes (GlBG) betroffenen Person ist ein/e Vertreter/in einer von dieser Person namhaft gemachten Nichtregierungsorganisation gemäß § 14 Abs. 4 GBK/GAW-Gesetz beizuziehen.
 (9) Gleichzeitig mit der Einleitung des Verfahrens durch die Übermittlung des verfahrenseinleitenden Antrages bzw. Verlangens ist der/die Arbeitnehmer/in oder die von der Diskriminierung im Sinne des III. Teiles, 1. Abschnitt des Gleichbehandlungsgesetzes (GlBG) betroffene Person über dieses Antragsrecht ausdrücklich zu belehren.
 (10) Die Abänderung oder die Rückziehung eines Antrages oder eines Verlangens bis zum Zeitpunkt der Beschlussfassung durch den Senat sowie Empfehlungen und Anregungen durch Senatsmitglieder zur Bereinigung durch einen Vergleich sind jederzeit möglich.
+(11) Gemeinsam mit der Übermittlung des Antrages/Verlangens ist der/die Antragsgegner/in auf das Recht, eine abgesonderte Befragung gemäß § 12 Abs. 3 beantragen zu können, zu informieren. Der/die Antragsteller/in ist über das Recht, eine abgesonderte Befragung beantragen zu können, im Zuge der ersten schriftlichen Kontaktaufnahme durch die Geschäftsführung zu informieren. Anträge auf eine abgesonderte Befragung sind grundsätzlich binnen drei Wochen nach Erhalt dieser Information schriftlich bei der Geschäftsführung des Senates einzubringen. Sonstige in einem Verfahren zu befragende Auskunftspersonen sind auf das Recht, eine abgesonderte Befragung beantragen zu können, in ihrer Ladung als Auskunftsperson zu informieren. Der Antrag auf eine abgesonderte Befragung ist grundsätzlich binnen einer Woche nach Erhalt der Ladung als Auskunftsperson schriftlich bei der Geschäftsführung des Senates einzubringen. Antragsteller/innen und Auskunftspersonen sind vor ihrer mündlichen Befragung nochmals auf die Möglichkeit einer abgesonderten Befragung hinzuweisen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40056880","since":"2004-10-21"} -->
+<!-- {"label":"§ 12","id":"NOR40127777","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
-Befragung von Auskunftspersonen bei Einzelfallprüfungsverfahren
-§12. (1) Der Senat hat die für ein Einzelfallprüfungsverfahren nach seinem Beschluss zu befragenden Auskunftspersonen schriftlich zu laden.
-(2) In der zweiten Ladung an eine Auskunftsperson ist darauf hinzuweisen, dass, wenn eine vom Senat als Auskunftsperson geladene Person unentschuldigt auch einer zweiten Ladung nicht Folge leistet, der Senat die Behandlung des verfahrenseinleitenden Antrages bzw. des Verlangens ohne die Aussage dieser Auskunftsperson fortsetzt.
-(3) Im Hinblick auf die Vertraulichkeit und Nichtöffentlichkeit der Senatssitzungen gemäß §14 Abs.4 GBK/GAW-Gesetz erfolgt die Befragung der geladenen Auskunftspersonen einzeln.
-(4) Jede geladene Auskunftsperson kann auf eigenen Wunsch zur Befragung in Anwesenheit ihrer Rechtsanwältin/ihres Rechtsanwaltes bzw. eines/r Vertreters/in der für diese Person zuständigen beruflichen Interessenvertretung bzw. einer Nichtregierungsorganisation erscheinen.
-(5) In besonderen Fällen (z.B. bei minderjährigen Auskunftspersonen) kann auf Wunsch der Auskunftsperson eine Vertrauensperson beigezogen werden.
+**Befragung von Auskunftspersonen bei Einzelfallprüfungsverfahren**
+§ 12. (1) Der Senat hat die für ein Einzelfallprüfungsverfahren nach seinem Beschluss zu befragenden Auskunftspersonen schriftlich zu laden.
+(2) In der zweiten Ladung an eine Auskunftsperson ist darauf hinzuweisen, dass, wenn eine vom Senat als Auskunftsperson geladene Person auch einer zweiten Ladung nicht Folge leistet, der Senat die Behandlung des verfahrenseinleitenden Antrages bzw. des Verlangens ohne die Aussage dieser Auskunftsperson fortsetzt. Aufgrund besonders berücksichtigenswürdiger Umstände, die dem Senat nachweislich darzulegen sind, kann auf Beschluss des Senates eine dritte Ladung erfolgen.
+(3) In Einzelprüfungsverfahren erfolgt die Befragung der/des Antragstellerin/Antragstellers und der/des Antragsgegnerin/Antragsgegners gemeinsam. Die sonstigen Auskunftspersonen werden einzeln in Anwesenheit von Antragsteller/in und Antragsgegner/in befragt. Jede/r Antragsteller/in und jede/r Antragsgegner/in kann an die anwesende Gegenseite oder deren Vertreter/in Fragen durch die Vorsitzende/den Vorsitzenden stellen lassen oder mit deren/dessen Zustimmung unmittelbar selbst stellen. Während dieser Befragung ist die Anwesenheit weiterer Auskunftspersonen unzulässig. Beantragt die/der Antragstellerin/Antragsteller, die/der Antragsgegnerin/Antragsgegner oder eine sonstige Auskunftsperson eine abgesonderte Befragung im Sinne von § 11 Abs. 11, so hat nur die Befragung dieser Person abgesondert zu erfolgen. Betrifft ein Einzelprüfungsverfahren (auch) die Prüfung einer (sexuellen) Belästigung, sind der/die Antragsteller/in und der/die Antragsgegner/in abgesondert von einander zu befragen, es sei denn, einer, von einer dieser beiden Personen beantragten, gemeinsamen Befragung wird von der anderen Person zugestimmt. Der/Die Antragsteller/in und der/die Antragsgegner/in sind über dieses Recht analog zu § 11 Abs. 11 zu informieren.
+(4) Jede geladene Auskunftsperson kann auf eigenen Wunsch zur Befragung in Anwesenheit ihrer Rechtsanwältin/ihres Rechtsanwaltes bzw. eines/r Vertreters/in der für diese Person zuständigen beruflichen Interessenvertretung bzw. einer Nichtregierungsorganisation erscheinen. Im Falle einer abgesonderten Befragung ist nur die Anwesenheit der im ersten Satz genannten Vertreter/in dieser Auskunftsperson zulässig.
+(5) In besonderen Fällen (z. B. bei minderjährigen Auskunftspersonen) kann auf Wunsch der Auskunftsperson eine Vertrauensperson beigezogen werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40056881","since":"2004-10-21"} -->
@@ -134,10 +135,11 @@ Befragung von Auskunftspersonen bei Einzelfallprüfungsverfahren
 (3) Gelangt der Senat nach Prüfung des Sachverhaltes zur Auffassung, dass keine Verletzung des Gleichbehandlungsgebotes vorliegt, so ist dies den/der Antragsteller/in, der/den Antragsgegner/inn/en sowie deren/dessen im Verfahren namhaft gemachten Vertreter/innen nachweislich schriftlich mitzuteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40056882","since":"2004-10-21"} -->
+<!-- {"label":"§ 14","id":"NOR40127778","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
-Anforderung von Unterlagen eines GBK-Verfahrens durch ein Gericht
-§14. Im Falle der Anforderung von ein Verfahren vor der GBK betreffenden Unterlagen durch ein Gericht ist die Übermittlung des sich auf den selben Sachverhalt beziehenden Prüfungsergebnisses oder des Gutachtens des Senates zulässig.
+**Akteneinsicht**
+§ 14. (1) Dem/Der Antragsteller/in und dem/der Antragsgegner/in ist auf Verlangen Akteneinsicht gemäß § 17 AVG zu gewähren.
+(2) Welche Aktenbestandteile gemäß § 17 Abs. 3 AVG von der Akteneinsicht auszunehmen sind, bestimmt die/der Vorsitzende des Senates.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40056883","since":"2004-10-21"} -->
@@ -147,17 +149,19 @@ Anforderung von Unterlagen eines GBK-Verfahrens durch ein Gericht
 (2) Berichte gemäß § 13 Abs. 1 und 2 GBK/GAW-Gesetz sind schriftlich bei der Geschäftsführung des Senates einzubringen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40056884","since":"2004-10-21"} -->
+<!-- {"label":"§ 16","id":"NOR40127779","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
 **Ausschüsse der Senate**
-§16. (1) Ein Ausschuss ist durch Beschluss des zuständigen Senates einzurichten. Die Zahl der Mitglieder des Ausschusses ist vom Senat durch Beschluss festzulegen, jeder Ausschuss hat einschließlich der/des Senatsvorsitzenden aus mindestens drei Senatsmitgliedern (Ersatzmitgliedern) zu bestehen.
+§ 16. (1) Ein Ausschuss ist durch Beschluss des zuständigen Senates einzurichten. Die Zahl der Mitglieder des Ausschusses ist vom Senat durch Beschluss festzulegen, jeder Ausschuss hat einschließlich der/des Senatsvorsitzenden aus mindestens drei Senatsmitgliedern (Ersatzmitgliedern) zu bestehen.
 (2) Den Vorsitz hat die/der Senatsvorsitzende oder ein/e von ihr/ihm betraute/r Bedienstete/r des Bundes zu führen. Die übrigen Ausschussmitglieder sind aus dem Kreis der von den entsendenden Interessenvertretungen namhaft gemachten Senatsmitgliedern (Ersatzmitgliedern) zu entnehmen, wobei mindestens ein/e Vertreter/in der Arbeitgeber/innenseite und ein/e Vertreter/in der Arbeitnehmer/innenseite im Ausschuss vertreten sein muss.
-(3) Die Willensbildung in den Ausschüssen erfolgt durch mit Mehrheit der abgegebenen Stimmen. Für die Durchführung des Verfahrens vor einem Ausschuss gelten die Bestimmungen der Geschäftsordnung sinngemäß.
+(3) Die Willensbildung in den Ausschüssen erfolgt durch die Mehrheit der abgegebenen Stimmen. Für die Durchführung des Verfahrens vor einem Ausschuss gelten die Bestimmungen der Geschäftsordnung sinngemäß.
 (4) Die/der Senatsvorsitzende hat die in dem für die Durchführung eines Verfahrens eingesetzten Ausschuss nicht vertretenen Senatsmitglieder auf deren Verlangen über den Stand dieses Verfahrens sowie nach dessen Abschluss über das Ergebnis zu informieren.
 (5) Der Senat kann eine einem Ausschuss übertragene Angelegenheit jederzeit durch Beschluss wieder an sich ziehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40056885","since":"2004-10-21"} -->
+<!-- {"label":"§ 17","id":"NOR40127780","since":"2011-03-29","amended_by":"BGBl. II Nr. 102/2011"} -->
 
-**Außer-Kraft-Treten**
-§17. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für soziale Verwaltung vom 26.Juni 1979, BGBl. Nr.278/1979 idF BGBl. Nr.440/1985 betreffend die Geschäftsführung der Gleichbehandlungskommission (Gleichbehandlungskommissions-Geschäftsordnung) außer Kraft.
+**Anwendung des Verfahrens**
+§ 17. (1) Verfahren vor der Gleichbehandlungskommission, bei denen der Antrag bzw. das Verlangen nach dem 28. Februar 2011 gestellt wird, sind nach der Gleichbehandlungskommissions-Geschäftsordnung idF BGBl. II Nr. 102/2011 durchzuführen.
+(2) Für Verfahren vor der Gleichbehandlungskommission, bei denen der Antrag bzw. das Verlangen vor dem 1. März 2011 gestellt worden ist und die noch in keiner Senatssitzung behandelt worden sind, gilt die Gleichbehandlungskommissions-Geschäftsordnung idF BGBl. II Nr. 102/2011, wenn dies entweder die von einer Diskriminierung im Sinne des GlBG betroffene Person oder die Person, gegen die sich der Antrag bzw. das Verlangen richtet, beantragt und die jeweils gegenbeteiligte Person dem zustimmt.
+(3) Erfolgt keine Zustimmung gemäß Abs. 2, ist in diesen Verfahren die Gleichbehandlungskommissions-Geschäftsordnung idF BGBl. II Nr. 396/2004 anzuwenden.
