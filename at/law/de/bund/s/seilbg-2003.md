@@ -115,7 +115,7 @@ Das sind:
 § 12c. Wiederaufstellen einer Seilbahn umfasst die Demontage, den Transport und die Montage an einem neuen Standort, bei der der überwiegende Teil der maschinenbautechnischen und seilbahnspezifisch elektrotechnischen Bauteile einer bestehenden Seilbahn weiter verwendet wird.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40092119","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40127516","since":"2011-03-31","amended_by":"BGBl. I Nr. 12/2011"} -->
 
 **Abschnitt 2**
 **Behörden**
@@ -125,18 +125,20 @@ Das sind:
 - 3. Erteilung der Betriebsbewilligung für Sesselbahnen, Sessellifte und nicht öffentliche Seilbahnen;
 - 4. Zulassung eines Werksverkehrs oder beschränkt öffentlichen Verkehrs bei Materialseilbahnen;
 - 5. Überwachung der Einhaltung der Rechtsvorschriften durch die Seilbahnunternehmen hinsichtlich der in seine Kompetenz fallenden Seilbahnen;
-- 6. Beurteilung der Bauentwürfe sowie Erteilung der Baugenehmigung und Betriebsbewilligung für Zu- und Umbauten bei Sesselbahnen.
+- 6. Beurteilung der Bauentwürfe sowie Erteilung der Baugenehmigung und Betriebsbewilligung für Zu- und Umbauten bei Sesselbahnen;
+- 7. Erteilung der Bewilligungen gemäß §§ 54 und 56 hinsichtlich des Bauverbots- und des Gefährdungsbereiches für Sesselbahnen, Sessellifte und nicht öffentliche Seilbahnen.
 (2) Der Landeshauptmann ist weiters zuständig für Verfahren zur Abtragung von Seilbahnanlagen gemäß § 2.
 (3) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Landeshauptmann hinsichtlich der Schlepplifte die örtlich zuständige Bezirksverwaltungsbehörde zur Wahrnehmung seiner Aufgaben und Befugnisse ermächtigen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40092121","since":"2007-11-14","amended_by":"BGBl. I Nr. 83/2007"} -->
+<!-- {"label":"§ 14","id":"NOR40127517","since":"2011-03-31","amended_by":"BGBl. I Nr. 12/2011"} -->
 
 § 14. (1) Behörde für Standseilbahnen, Pendelseilbahnen, Kabinenseilbahnen, Kombibahnen und hinsichtlich des Konzessions- und Baugenehmigungsverfahrens für Sesselbahnen ist der Bundesminister für Verkehr, Innovation und Technologie. Dieser ist insbesondere zuständig zur
 - 1. Erteilung, Erklärung des Erlöschens, Entzug sowie Verlängerung oder Neuerteilung von Konzessionen für Standseilbahnen, Pendelseilbahnen, Kabinenseilbahnen, Kombibahnen und Sesselbahnen;
 - 2. Beurteilung der Bauentwürfe sowie Erteilung der Baugenehmigung hinsichtlich der unter Z 1 angeführten Seilbahnen;
 - 3. Erteilung der Betriebsbewilligung für Standseilbahnen, Pendelseilbahnen, Kabinenseilbahnen und Kombibahnen.
-- 4. Überwachung der Einhaltung der Rechtsvorschriften durch die Seilbahnunternehmen hinsichtlich der unter Z 3 angeführten Seilbahnen.
+- 4. Überwachung der Einhaltung der Rechtsvorschriften durch die Seilbahnunternehmen hinsichtlich der unter Z 3 angeführten Seilbahnen;
+- 5. Erteilung der Bewilligungen gemäß §§ 54 und 56 hinsichtlich des Bauverbots- und des Gefährdungsbereiches für die unter Z 3 angeführten Seilbahnen.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie kann sich vorbehalten, unabhängig von der Behördenzuständigkeit bei Seilbahnanlagen mit innovativen Projektsmerkmalen die Betriebsbewilligungsverfahren selbst durchzuführen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie ist weiters zuständig zur
 - 1. Erlassung von auf Grundlage dieses Bundesgesetzes ergehenden Verordnungen;
@@ -471,6 +473,11 @@ Das sind:
 § 60. (1) Zur Erstellung des Sicherheitsberichtes sind ausschließlich Personen oder Stellen heranzuziehen, die im Verzeichnis des Bundesministers für Verkehr, Innovation und Technologie gemäß § 14 Abs. 3 Z 11 für diesen Zweck eingetragen sind. Sie müssen die in Betracht kommenden einschlägigen Normen berücksichtigen und anwenden. Der Sicherheitsbericht ist eine öffentliche Urkunde, in der auch die Einhaltung der grundlegenden Anforderungen gemäß Anhang II der Richtlinie 2000/9/EG zu bestätigen ist.
 (2) Bei Neuerrichtungen und Zubauten ist weiters der Stand der Technik zu bestätigen.
 (3) Bei Umbauten hat der Sicherheitsbericht den Stand der Technik zu beachten, soweit dessen Einhaltung zur Erfüllung der grundlegenden Anforderungen gemäß Anhang II der Richtlinie 2000/9/EG erforderlich ist. Bei Umbauten jener Seilbahnen, welche vor dem 3.5.2004 genehmigt bzw. errichtet wurden, können als Grundlage jene Regelwerke und Nachweisverfahren, welche unmittelbar vor dem In-Kraft-Treten dieses Bundesgesetzes für den umzubauenden Bauteil angewendet worden sind, herangezogen werden.
+
+## § 60a
+<!-- {"label":"§ 60a","id":"NOR40127520","since":"2011-03-31"} -->
+
+§ 60a. Der Bundesminister für Verkehr, Innovation und Technologie kann durch Verordnung Bestimmungen über den Inhalt der Sicherheitsanalysen und des Sicherheitsberichtes sowie die Anforderungen an den Ersteller des Sicherheitsberichtes festlegen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40046189","since":"2003-11-22"} -->
@@ -881,8 +888,15 @@ zurückzuführen ist.
 (4) Die Strafbestimmungen gemäß Abschnitt 20 dieses Bundesgesetzes sind ab 3. Mai 2004 anzuwenden. Bis dahin sind die Strafbestimmungen des Eisenbahngesetzes 1957, hinsichtlich der Schlepplifte die Strafbestimmungen der Gewerbeordnung 1994 maßgebend.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40046250","since":"2003-11-22"} -->
+<!-- {"label":"§ 122","id":"NOR40127521","since":"2011-03-31","amended_by":"BGBl. I Nr. 12/2011"} -->
 
 **Abschnitt 23**
+**Inkrafttreten**
+§ 122. § 57 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2011 tritt mit 1. September 2011 in Kraft.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR40127519","since":"2011-03-31","amended_by":"BGBl. I Nr. 12/2011"} -->
+
+**Abschnitt 24**
 **Vollziehung**
-§ 122. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich § 112 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
+§ 123. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich § 112 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
