@@ -925,11 +925,12 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (7) Den Studierenden sollen nach Maßgabe der budgetären Möglichkeiten ausreichend zusätzliche Studienangebote oder Lehrveranstaltungen im selben oder spätestens im nächstfolgenden Semester angeboten werden, wenn der oder dem Studierenden eine Verlängerung der Studienzeit zu erwachsen droht, deren Ursache alleine oder überwiegend der Universität zuzurechnen ist, insbesondere im Zusammenhang mit zu geringen Lehrveranstaltungsangeboten der Universität. Der Universität zurechenbar ist eine Verlängerung der Studienzeit insbesondere dann, wenn diese durch Rückstellung bei der Anmeldung zu einer Lehrveranstaltung erfolgt.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40109727","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 60","id":"NOR40127532","since":"2011-03-31","amended_by":"BGBl. I Nr. 13/2011"} -->
 
 **Verfahren der Zulassung zum Studium**
 § 60. (1) Das Rektorat hat Personen, welche die Zulassungsvoraussetzungen erfüllen, auf Grund ihres Antrages mit Bescheid zum jeweiligen Studium an dieser Universität zuzulassen.
 (1a) Für Studien, für die die künstlerische Eignung oder die körperlich-motorische Eignung gemäß § 63 Abs. 1 Z 4 und 5 nachzuweisen ist, können Bescheide über eine bedingte Zulassung erlassen werden.
+(1b) Voraussetzung für die Zulassung zu einem Bachelor-, Master- oder Diplomstudium, zu dessen Zulassung keine besonderen gesetzlichen Regelungen bestehen, ist die Anmeldung zum Studium an der jeweiligen Universität innerhalb einer vor dem jeweiligen Semester liegenden mindestens zweiwöchigen Anmeldefrist, die für das Wintersemester am 31. August und für das Sommersemester am 31. Jänner endet. Die Anmeldefrist und nähere Bestimmungen zum Verfahren sind durch Verordnung des Rektorats festzulegen.
 (2) Soweit zur Beurteilung der Erfüllung der Zulassungsvoraussetzungen fremdsprachige Urkunden vorgelegt werden, hat die Antragstellerin oder der Antragsteller autorisierte Übersetzungen anfertigen zu lassen.
 (3) Das Rektorat ist berechtigt, die Verpflichtung zur Vorlage einzelner Unterlagen nachzusehen, wenn glaubhaft gemacht wird, dass deren Beibringung innerhalb einer angemessenen Frist unmöglich oder mit übergroßen Schwierigkeiten verbunden ist, und die vorgelegten Unterlagen für eine Entscheidung ausreichen.
 (4) Mit der Zulassung wird die Antragstellerin oder der Antragsteller als ordentliche oder außerordentliche Studierende oder ordentlicher oder außerordentlicher Studierender Angehörige oder Angehöriger dieser Universität. Dies ist durch die Ausstellung eines Ausweises zu beurkunden, der als Lichtbildausweis ausgestaltet sein kann. Der Ausweis hat zumindest Namen, Geburtsdatum und Matrikelnummer der oder des Studierenden und die Gültigkeitsdauer zu enthalten.
@@ -963,7 +964,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (4) Über die Meldung der Fortsetzung des Studiums hat die Universität den Studierenden Studienbestätigungen auszustellen. Diese müssen jedenfalls Namen, Geburtsdatum, Matrikelnummer und Sozialversicherungsnummer der oder des Studierenden sowie den Studierendenstatus, das Studium und das Semester enthalten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40109729","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 63","id":"NOR40127533","since":"2011-03-31","amended_by":"BGBl. I Nr. 13/2011"} -->
 
 **Zulassung zu ordentlichen Studien**
 § 63. (1) Die Zulassung zu einem ordentlichen Studium setzt voraus:
@@ -971,7 +972,8 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 - 2. die besondere Universitätsreife für das gewählte Studium;
 - 3. die Kenntnis der deutschen Sprache;
 - 4. die künstlerische Eignung für die Studien an den Universitäten gemäß § 6 Z 16 bis 21 und
-- 5. die körperlich-motorische Eignung für das Lehramtsstudium im Unterrichtsfach Bewegung und Sport und das Studium der Sportwissenschaften.
+- 5. die körperlich-motorische Eignung für das Lehramtsstudium im Unterrichtsfach Bewegung und Sport und das Studium der Sportwissenschaften;
+- 6. für die erstmalige Zulassung zu einem Bachelor- oder Diplomstudium, nach Maßgabe des Vorliegens einer Verordnung der Bundesministerin oder des Bundesministers im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Unterricht, Kunst und Kultur, den Nachweis, dass die Studienwerberin oder der Studienwerber vor dem Studium eine Studienberatung in Anspruch genommen hat.
 (2) Personen, die zu dem Studium, für das die Zulassung beantragt wird, bereits an einer anderen inländischen Universität zugelassen waren, haben mit dem Antrag auf Zulassung die Abgangsbescheinigung dieser Universität vorzulegen.
 (3) Bei Nachweis der allgemeinen und der besonderen Universitätsreife sind unbefristet zuzulassen:
 - 1. österreichische Staatsangehörige;
@@ -1069,11 +1071,11 @@ Die Verlängerung der jeweiligen Befristung ist unzulässig.
 (5) Abs. 1 und 3 sind auf Bewerberinnen und Bewerber mit der Staatsangehörigkeit eines Mitgliedstaats der EU nicht anzuwenden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40109732","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 66","id":"NOR40127534","since":"2011-03-31","amended_by":"BGBl. I Nr. 13/2011"} -->
 
 **Studieneingangs- und Orientierungsphase**
-§ 66. (1) Die Studieneingangs- und Orientierungsphase ist als Teil der Diplom- und Bachelorstudien, zu deren Zulassung keine besonderen gesetzlichen Regelungen bestehen, so zu gestalten, dass sie der oder dem Studierenden einen Überblick über die wesentlichen Inhalte des jeweiligen Studiums und dessen weiteren Verlauf vermittelt und eine sachliche Entscheidungsgrundlage für die persönliche Beurteilung ihrer oder seiner Studienwahl schafft. Die Lehrveranstaltungen der Studieneingangs- und Orientierungsphase haben sich über mindestens ein halbes Semester, die gesamte Studieneingangs- und Orientierungsphase über mindestens ein Semester, höchstens jedoch über zwei Semester zu erstrecken. Auf den Bedarf berufstätiger Studierender ist nach Möglichkeit Bedacht zu nehmen.
-(1a) § 59 sowie die §§ 72 bis 79 gelten auch für die Studieneingangs- und Orientierungsphase. Der positive Erfolg bei allen Lehrveranstaltungen und Prüfungen der Studieneingangs- und Orientierungsphase berechtigt jedenfalls zur Absolvierung der weiteren Lehrveranstaltungen und Prüfungen sowie zum Verfassen der im Curriculum vorgesehenen Bachelor- oder Diplomarbeiten.
+§ 66. (1) Die Studieneingangs- und Orientierungsphase ist als Teil der Diplom- und Bachelorstudien, zu deren Zulassung keine besonderen gesetzlichen Regelungen bestehen, so zu gestalten, dass sie der oder dem Studierenden einen Überblick über die wesentlichen Inhalte des jeweiligen Studiums und dessen weiteren Verlauf vermittelt und eine sachliche Entscheidungsgrundlage für die persönliche Beurteilung ihrer oder seiner Studienwahl schafft. Die Studieneingangs- und Orientierungsphase kann aus einer oder mehreren Lehrveranstaltungen bestehen, die sich über mindestens ein halbes Semester erstrecken. Die gesamte Studieneingangs- und Orientierungsphase hat ein Semester zu umfassen. Auf den Bedarf berufstätiger Studierender ist nach Möglichkeit Bedacht zu nehmen.
+(1a) § 59 sowie die §§ 72 bis 79 gelten nach Maßgabe dieses Absatzes auch für die Studieneingangs- und Orientierungsphase. Innerhalb der Studieneingangs- und Orientierungsphase müssen mindestens zwei Prüfungen vorgesehen werden, für die in jedem Semester mindestens zwei Prüfungstermine anzusetzen sind. Die Prüfungen der Studieneingangs- und Orientierungsphase dürfen einmal wiederholt werden. In der Satzung kann eine weitere Prüfungswiederholung vorgesehen werden. Der positive Erfolg bei allen Lehrveranstaltungen und Prüfungen der Studieneingangs- und Orientierungsphase berechtigt zur Absolvierung der weiteren Lehrveranstaltungen und Prüfungen sowie zum Verfassen der im Curriculum vorgesehenen Bachelor- oder Diplomarbeiten.
 (2) Zur studienvorbereitenden Beratung und für eine laufende Studienberatung ist für die Abhaltung von Orientierungslehrveranstaltungen zu sorgen.
 (3) Anlässlich der Zulassung zum Diplom- oder Bachelorstudium sind die Studierenden in geeigneter Form über die wesentlichen Bestimmungen des Universitätsrechts und des Studienförderungsrechts, die studentische Mitbestimmung in den Organen der Universität, die Rechtsgrundlagen der Frauenförderung und den gesetzlichen Diskriminierungsschutz, das Curriculum, das Qualifikationsprofil der Absolventinnen und der Absolventen, die Studieneingangsphase, das empfohlene Lehrangebot in den ersten beiden Semestern sowie insbesondere über die Zahl der Studierenden im Studium, die durchschnittliche Studiendauer, die Studienerfolgsstatistik und die Beschäftigungsstatistik zu informieren.
 (4) Zur studienbegleitenden Beratung sind Anfängerinnen- und Anfängertutorien einzurichten, welche die Studierenden bei der Bewältigung der leistungsmäßigen, organisatorischen und sozialen Anforderungen des ersten Studienjahres unterstützen sollen und von den Studierenden besucht werden können. Es ist zulässig, diese Anfängerinnen- und Anfängertutorien auch im Zusammenwirken mit anderen Rechtsträgern, insbesondere mit der Österreichischen Hochschülerschaft zu veranstalten.
@@ -1996,7 +1998,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40124788","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 143","id":"NOR40127535","since":"2011-03-31","amended_by":"BGBl. I Nr. 13/2011"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2026,6 +2028,8 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (24) § 124b in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2009 tritt mit 1. Juli 2009 in Kraft und mit Ablauf des 31. Dezember 2016 außer Kraft. Die Bundesministerin oder der Bundesminister hat die Auswirkungen des § 124b auf die Anzahl der Studierenden zu evaluieren und dem Nationalrat spätestens im Dezember 2015 einen Bericht über das Ergebnis der Evaluierung vorzulegen.
 (25) § 29 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2009 ist nur auf jene Vereinbarungen über die Zusammenarbeit anzuwenden, die nach dem Inkrafttreten dieser Bestimmung abgeschlossen werden.
 (26) Personen, die am 30. September 2009 als Universitätsprofessorin oder Universitätsprofessor gemäß § 99 aufgenommen sind, haben das Recht, Anträge auf Verlängerung ihrer Bestellung zu stellen, wobei insgesamt eine Bestellungsdauer von bis zu fünf Jahren zulässig ist.
+(27) § 60 Abs. 1b sowie § 66 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 sind auf Studierende, die das Studium ab dem Wintersemester 2011/2012 beginnen, anzuwenden.
+(28) § 66 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 treten mit Ablauf des 30. September 2014 außer Kraft.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
