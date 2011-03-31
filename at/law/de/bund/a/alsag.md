@@ -40,7 +40,7 @@ language_status: "official"
 (17) Bodenaushubmaterial im Sinne dieses Bundesgesetzes ist Material, das durch Ausheben oder Abräumen von im Wesentlichen natürlich gewachsenem Boden oder Untergrund – auch nach Umlagerung – anfällt. Der Anteil an bodenfremden Bestandteilen, zB mineralischen Baurestmassen, darf nicht mehr als fünf Volumsprozent betragen und es dürfen auch keine mehr als geringfügigen Verunreinigungen, insbesondere mit organischen Abfällen (Kunststoffe, Holz, Papier usw.), vorliegen; diese bodenfremden Bestandteile müssen bereits vor der Aushub- oder Abräumtätigkeit im Boden oder Untergrund vorhanden sein. Das Bodenaushubmaterial kann von einem oder mehreren Standorten stammen, wenn das Vermischungsverbot eingehalten wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40106201","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40127536","since":"2011-03-31","amended_by":"BGBl. I Nr. 15/2011"} -->
 
 **II. ABSCHNITT**
 **Altlastenbeitrag**
@@ -65,6 +65,7 @@ language_status: "official"
 - 8. tierische Nebenprodukte gemäß der Verordnung (EG) Nr. 1774/2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 273 vom 10.10.2002 S 1, zuletzt geändert durch die Verordnung (EG) Nr. 829/2007, ABl. Nr. L 191 vom 21.07.2007 S 1, welche nach der in Anhang V Kapitel III dieser Verordnung genannten Methode 1 verarbeitet wurden und für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 9. nicht gefährliche Schlämme aus Anlagen zur Behandlung von Abwässern, sofern die Schlämme für eine Tätigkeit gemäß Abs. 1 Z 2 oder 3 verwendet werden,
 - 10. Rückstände aus dem Betrieb einer Verbrennungs- oder Mitverbrennungsanlage im Sinne der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, sofern diese Rückstände auf einer dafür genehmigten Deponie abgelagert oder zulässigerweise im Bergversatz verwendet werden.
+- 11. Stahlwerksschlacken, die im technisch notwendigen Ausmaß zulässigerweise im Ingenieur- und Straßenbau für die Herstellung einer Tragschicht mit gering durchlässiger Deckschicht verwendet werden, sofern durch ein Qualitätssicherungssystem gewährleistet wird, dass die erforderliche Qualität gegeben ist.
 Wer eine Ausnahme von der Beitragspflicht gemäß diesem Absatz in Anspruch nimmt, hat auf Verlangen dem Zollamt oder im Rahmen eines Feststellungsverfahrens der Behörde (§ 21) nachzuweisen, dass die Voraussetzungen für die Ausnahme vorliegen.
 (2) Von der Beitragspflicht ausgenommen ist
 - 1. das Umlagern von Abfällen innerhalb einer Deponie oder
@@ -74,6 +75,12 @@ Wer eine Ausnahme von der Beitragspflicht gemäß diesem Absatz in Anspruch nimm
 - 1. Rekultivierungsschicht oder
 - 2. temporäre Oberflächenabdeckung,
 die den Vorgaben gemäß Anhang 3 der Deponieverordnung 2008, BGBl. II Nr. 39/2008, entspricht. Wer eine Ausnahme von der Beitragspflicht gemäß diesem Absatz in Anspruch nehmen will, hat auf Verlangen dem Zollamt oder im Rahmen eines Feststellungsverfahrens der Behörde (§ 21) nachzuweisen, dass die Voraussetzungen für diese Ausnahme vorliegen.
+(3b) Von der Beitragspflicht ausgenommen sind Abfälle aus Abbruchmaßnahmen, die auf einer Inertabfalldeponie abgelagert werden dürfen, wenn
+- 1. die Gemeinde bestätigt, dass
+  - a) das abzubrechende Gebäude in den wesentlichen Teilen vor 1955 errichtet wurde,
+  - b) der überwiegende Anteil der Abbruchabfälle einer Verwertung zugeführt wurde und
+- 2. die abzulagernde Masse, die von einer Liegenschaft stammt, 200 Tonnen nicht überschreitet und
+- 3. der Abgabenvorteil nachweislich an den Bauherrn weitergegeben wird.
 (4) Von der Beitragspflicht ausgenommen ist das Ablagern gemäß Abs. 1 Z 1, das Verbrennen gemäß Abs. 1 Z 2 und das Befördern gemäß Abs. 1 Z 4 von Abfällen, die nachweislich und unmittelbar durch Katastrophenereignisse, insbesondere durch Hochwasser, Erdrutsche, Vermurungen und Lawinen, angefallen sind. Der Nachweis ist durch eine Bestätigung der Gemeinde, in der das Katastrophenereignis stattgefunden hat, zu erbringen. Aus der Bestätigung muss ersichtlich sein, dass die Abfälle unmittelbar durch Katastrophenereignisse angefallen sind. Sofern der Beitragsschuldner nicht selbst Geschädigter der Katastrophenereignisse ist, gilt die Beitragsfreiheit nur dann, wenn der Abgabenvorteil an den Geschädigten der Katastrophenereignisse weitergegeben wird. Dies ist vom Beitragsschuldner in geeigneter Weise auf Rechnungen, Lieferscheinen oder Wiegezetteln für seine Kunden ersichtlich zu machen. Als Geschädigter im Sinne dieser Bestimmung gilt derjenige, der die Kosten der Behandlung zu tragen hat.
 
 ## § 4
@@ -205,13 +212,13 @@ Die Zeit des Parteiengehörs ist nicht in die Frist einzurechnen.
 - 4. 2014 18 443 000,-- Euro.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40124912","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40127537","since":"2011-03-31","amended_by":"BGBl. I Nr. 15/2011"} -->
 
 **Überweisung der Altlastenbeiträge**
 § 12. (1) Die zweckgebundenen Mittel an Altlastenbeiträgen gemäß § 11 Abs. 2 kommen zur Gänze dem Bundesminister für Land- und Fortwirtschaft, Umwelt und Wasserwirtschaft zugute.
 (2) 15 vH des zweckgebundenen Aufkommens von Altlastenbeiträgen ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Erfüllung der Aufgaben gemäß den §§ 13 und 14, mit Ausnahme des Personal- und Amtssachaufwandes, sowie für Studien und Projekte zur Erfassung, Abschätzung und Bewertung von Verdachtsflächen und zur Erfassung von Altlasten sowie zur Abgeltung der gemäß § 11 Abs. 2 Z 6 anfallenden Abwicklungskosten zu verwenden. Die für die Erfüllung dieser Aufgaben nicht ausgeschöpften Mittel sind für die Förderung nach §§ 30 ff UFG zu verwenden.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat aus Mitteln gemäß Abs. 2 den Aufwand, der mit der Besorgung der Aufgaben des Landeshauptmannes gemäß dem § 13 verbunden ist, und den Aufwand für Planungsaufträge des Bundes zu tragen; für Personal- und Amtssachaufwand besteht keine Kostentragungspflicht. Für die Besorgung der Aufgaben des Landeshauptmanns gemäß § 13 können angemessene Vorschüsse geleistet werden. Die Endabrechnung des Landeshauptmanns mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat längstens zwei Monate nach Vorliegen der Endabrechnung des Auftragnehmers zu erfolgen.
-(4) Für den Fall, dass über die budgetären Vorkehrungen im Jahr 2011 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 VVG bei Altlasten oder von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002 erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, dafür bis zu 3,75 Mio. Euro aus Mitteln der Altlastenbeiträge zu verwenden.
+(4) Für den Fall, dass über die budgetären Vorkehrungen im Jahr 2011 hinausgehend Finanzmittel für die Finanzierung von Ersatzvornahmen gemäß § 4 Verwaltungsvollstreckungsgesetz 1991 (VVG), BGBl. Nr. 53/1991, in der jeweils geltenden Fassung bei Altlasten oder von Ersatzvornahmen oder Sofortmaßnahmen bei verwaltungspolizeilichen Aufträgen gemäß § 73 oder § 74 AWG 2002 erforderlich sind, wird der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt, dafür bis zu 3,75 Mio. Euro aus Mitteln der Altlastenbeiträge zu verwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40059773","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
@@ -327,7 +334,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40124913","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 7","id":"NOR40127538","since":"2011-03-31","amended_by":"BGBl. I Nr. 15/2011"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -356,6 +363,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (18) § 2 Abs. 15, § 3 Abs. 3 und Anlage 1 treten mit Ablauf des 30. Juni 2009 außer Kraft.
 (19) § 3 Abs. 1a und 2 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (20) § 6 Abs. 1, 4 bis 4b, § 9 Abs. 4, § 11 Abs. 3 und § 12 Abs. 1, 2 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(21) § 3 Abs. 1a und 3b und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2011 treten mit 1. April 2011 in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->
