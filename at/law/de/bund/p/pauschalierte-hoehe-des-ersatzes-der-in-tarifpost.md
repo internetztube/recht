@@ -1,0 +1,28 @@
+---
+title: "Pauschalierte Höhe des Ersatzes der in Tarifpost 6 Abs. 7 in der Anlage zu § 1 des Konsulargebührengesetzes 1992"
+short: "Pauschalierte Höhe des Ersatzes der in Tarifpost 6 Abs. 7 in der Anlage zu § 1 des Konsulargebührengesetzes 1992"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 103/2011"
+source_id: "20007213"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Pauschalierte Höhe des Ersatzes der in Tarifpost 6 Abs. 7 in der Anlage zu § 1 des Konsulargebührengesetzes 1992
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40127755","since":"2011-04-01"} -->
+
+§ 1. Die Höhe des Ersatzes der in Tarifpost 6 Abs. 7 Z 1 zu § 1 des Konsulargebührengesetzes 1992 genannten Auslagen wird mit € 30 pro Reisepass festgesetzt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40127757","since":"2011-04-01"} -->
+
+§ 3. Der Auslagenersatz gemäß Tarifpost 6 Abs. 7 Z 1 und Z 2 ist nicht einzuheben, wenn der Reisepass oder Personalausweis gebührenfrei ausgestellt wird.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40127758","since":"2011-04-01"} -->
+
+§ 4. Diese Verordnung tritt mit 1. April 2011 in Kraft.
