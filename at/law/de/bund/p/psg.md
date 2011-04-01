@@ -44,10 +44,10 @@ language_status: "official"
 § 4. Der Privatstiftung muß ein Vermögen im Wert von mindestens 70 000 Euro gewidmet werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12037011","since":"1993-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40124535","since":"2011-04-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Begünstigter**
-§ 5. Begünstigter ist der in der Stiftungserklärung als solcher Bezeichnete. Ist der Begünstigte in der Stiftungserklärung nicht bezeichnet, so ist Begünstigter, wer von der vom Stifter dazu berufenen Stelle (§ 9 Abs. 1 Z 3), sonst vom Stiftungsvorstand als solcher festgestellt worden ist.
+§ 5. Begünstigter ist der in der Stiftungserklärung als solcher Bezeichnete. Ist der Begünstigte in der Stiftungserklärung nicht bezeichnet, so ist Begünstigter, wer von der vom Stifter dazu berufenen Stelle (§ 9 Abs. 1 Z 3), sonst vom Stiftungsvorstand als solcher festgestellt worden ist. Der Stiftungsvorstand hat den in diesem Sinne festgestellten Begünstigten dem für die Erhebung der Körperschaftsteuer der Privatstiftung zuständigen Finanzamt unverzüglich elektronisch mitzuteilen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12037012","since":"1993-09-01"} -->
@@ -384,6 +384,11 @@ language_status: "official"
 - 1. in Darstellungen oder in Übersichten über den Vermögensstand der Privatstiftung, insbesondere in Jahresabschlüssen, die Verhältnisse der Privatstiftung unrichtig wiedergibt oder erhebliche Umstände verschweigt,
 - 2. in Auskünften, die nach § 272 HGB einem Stiftungsprüfer oder die sonstigen Prüfern der Privatstiftung zu geben sind, erhebliche Umstände verschweigt, die Verhältnisse der Privatstiftung unrichtig wiedergibt oder sonst falsche Angaben macht oder
 - 3. über die im Anhang (§§ 236 bis 239 HGB) oder im Lagebericht (§ 243 HGB) anzugebenden Tatsachen falsche Angaben macht oder erhebliche Umstände verschweigt.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR40124541","since":"2011-04-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+§ 42. Wer die Mitteilungspflicht nach § 5 oder nach Art. XI Abs. 1b nicht oder nicht vollständig erfüllt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 20 000 Euro je verschwiegenem oder nicht vollständig mitgeteiltem Begünstigten zu bestrafen. Eine Verwaltungsübertretung liegt nicht vor, wenn die Tat den Tatbestand einer gerichtlich strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12037054","since":"1993-09-01"} -->
