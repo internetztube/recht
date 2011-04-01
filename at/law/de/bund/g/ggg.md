@@ -303,6 +303,19 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 **Mitteilungspflicht**
 § 26a. Stellt sich bei Erledigung des Grundbuchsantrags heraus, daß die in der Selbstberechnungserklärung nach § 12 des Grunderwerbsteuergesetzes 1987 oder § 23a Abs. 6 des Erbschafts- und Schenkungssteuergesetzes 1955 angegebene Bemessungsgrundlage offenbar unrichtig ist, so hat das Grundbuchsgericht hievon das für die Erhebung der jeweiligen Steuer zuständige Finanzamt ohne unnötigen Aufschub zu verständigen.
 
+## Art. 1 § 26b
+<!-- {"label":"Art. 1 § 26b","id":"NOR40124870","since":"2011-04-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**IVa. Pauschalgebühren für Abfragen im Grund- und Firmenbuch**
+**Zahlungspflicht für die Abfragegebühr**
+§ 26b. (1) Für die Abfragegebühr nach Tarifpost 9 lit. e sind zahlungspflichtig:
+- 1. die mit dem Zugang zur Grundbuchsdatenbank beauftragten Übermittlungs- und Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen nach Tarifpost 9 lit. e Z 1 bis 16 durchführen;
+- 2. die Bundesrechenzentrum GmbH für im Auftrag der Körperschaften öffentlichen Rechts durchgeführte Abfragen.
+(2) Für die Abfragegebühr nach Tarifpost 10 Z IV sind zahlungspflichtig:
+- 1. die mit dem Zugang zur Firmenbuchdatenbank beauftragten Übermittlungs- und Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen nach Tarifpost 10 Z IV durchführen;
+- 2. die Bundesrechenzentrum GmbH für im Auftrag des Bundes, der öffentlich-rechtlichen Fonds, deren Abgang der Bund zu decken hat, der im jeweiligen Bundesfinanzgesetz bezeichneten Monopol- und Bundesbetriebe, der Länder, der Gemeinden, der Sozialhilfeverbände sowie der Körperschaften öffentlichen Rechts durchgeführte Abfragen sowie für Sammelabfragen.
+(3) Der Anspruch des Bundes auf die Gebühr wird mit der Abfrage begründet.
+
 ## Art. 1 § 27
 <!-- {"label":"Art. 1 § 27","id":"NOR12033563","since":"1985-01-01"} -->
 
@@ -371,7 +384,7 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40124871","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40124872","since":"2011-04-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
