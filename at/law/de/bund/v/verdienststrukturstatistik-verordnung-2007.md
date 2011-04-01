@@ -23,82 +23,85 @@ language_status: "official"
 gemäß dieser Verordnung Erhebungen durchzuführen und die entsprechende Verdienststrukturstatistik zu erstellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40086807","since":"2007-03-21"} -->
+<!-- {"label":"§ 2","id":"NOR40127742","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Begriffsbestimmungen**
 §2. Im Sinne dieser Verordnung bedeuten:
 - 1. soziale Stellung: Zugehörigkeit zur Gruppe der Arbeiter, Angestellten, Beamten, Vertragsbediensteten und Lehrlinge;
 - 2. Normalarbeitszeit: wöchentliche Arbeitszeit gemäß §68 Abs.4 des Einkommensteuergesetzes1988 (EStG1988);
 - 3. vertraglich vereinbarte Arbeitszeit: von der Normalarbeitszeit abweichend vereinbarte Wochenarbeitszeit;
-- 4. Überstunden: über die Normalarbeitszeit hinausgehend geleistete und mit Zuschlag bezahlte Stunden;
-- 5. Mehrstunden: über die vertraglich (Teilzeit) oder gemäß §68 Abs.4 Z2 bis 6 EStG1988 verkürzte Arbeitszeit hinausgehend geleistete und ohne Zuschlag bezahlte Stunden.
+- 4. Überstunden: über die Normalarbeitszeit hinausgehend geleistete und mit Überstundenzuschlag gemäß §10 des Arbeitszeitgesetzes bezahlte Stunden;
+- 5. Mehrstunden: über die vertraglich (Teilzeit) oder gemäß §68 Abs.4 Z2 bis 6 EStG1988 verkürzte Arbeitszeit hinausgehend geleistete und bezahlte Stunden, die nicht als Überstunden mit Überstundenzuschlag gemäß §10 des Arbeitszeitgesetzes vergütet werden;
+- 6. bPK-SV: Bereichsspezifisches Personenkennzeichen „Sozialversicherung“ gemäß Teil 1 der Anlage zu §3 Abs.1 der EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl.II Nr.289/2004;
+- 7. bPK-AS: Bereichsspezifisches Personenkennzeichen „Amtliche Statistik“ gemäß Teil 1 der Anlage zu §3 Abs.1 E-Gov-BerAbgrV.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40086808","since":"2007-03-21"} -->
+<!-- {"label":"§ 3","id":"NOR40127743","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Berichtszeitraum, Periodizität**
-§3. (1) Berichtsjahr für die Merkmale gemäß Anlage Punkt 2.14., 2.15., 2.17. und 2.18. sind das Kalenderjahr 2006 und danach jedes weitere vierte Kalenderjahr.
-(2) Die Merkmale gemäß Anlage Punkt 1., 2.1. bis 2.13., 2.16., 2.19. und 2.20. sind über den Oktober des jeweiligen Berichtjahres (Berichtsmonat) zu erheben.
+§3. (1) Berichtsjahr für die Merkmale gemäß Anlage Punkt 2.16., 2.17., 2.19. und 2.20. sind das Kalenderjahr 2010 und danach jedes weitere vierte Kalenderjahr.
+(2) Die Merkmale gemäß Anlage Punkt1., 2.1. bis 2.15., 2.18., 2.21. und 2.22. sind über den Oktober des jeweiligen Berichtsjahres (Berichtsmonat) zu erheben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40086809","since":"2007-03-21"} -->
+<!-- {"label":"§ 4","id":"NOR40127744","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Statistische Einheiten, Erhebungsmasse**
 §4. (1) Statistische Einheiten im Sinne dieser Verordnung sind:
 - 1. Unternehmen gemäß der Verordnung (EWG) Nr.696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft,
 - 2. Arbeitsgemeinschaften im Sinne eines Zusammenschlusses mehrerer Unternehmen, die sich vertraglich zur gemeinsamen Durchführung eines Projektes verpflichtet haben und deren kaufmännische Leitung einem Unternehmen obliegt,
 - 3. juristische Personen des öffentlichen Rechts, die durch ein Gesetz oder durch eine Verordnung geschaffen wurden. Zu den juristischen Personen des öffentlichen Rechts gehören auch gesetzlich anerkannte Religionsgemeinschaften und deren Einrichtungen,
-- 4. Betriebe im Sinne von §2 des Körperschaftsteuergesetzes1988, BGBl. Nr.401/1988 und
+- 4. Betriebe im Sinne von §2 des Körperschaftsteuergesetzes1988, sofern diese Unternehmer im Sinne des §2 Abs.3 des Umsatzsteuergesetzes1994 sind, und
 - 5. Vereine gemäß §1 des Vereinsgesetzes2002, BGBl.I Nr.66/2002
-mit zehn oder mehr unselbständig Beschäftigten, die zum Stichtag 31.Oktober schwerpunktmäßig eine Tätigkeit gemäß Abteilung 10 bis 74 und 80 bis 93 der nach §4 Abs.5 des Bundesstatistikgesetzes2000, BGBl.I Nr.163/1999 in der Bundesanstalt aufgelegten und unter der Internetadresse „www.statistik.at“ veröffentlichten Systematik der Wirtschaftstätigkeiten – ÖNACE 2003 oder eine mit diesen Tätigkeiten verbundene Dienstleistung selbständig und regelmäßig verrichten.
+mit zehn oder mehr unselbständig Beschäftigten, die zum Stichtag 31.Oktober schwerpunktmäßig eine Tätigkeit gemäß Abteilung 05 bis 82 und 85 bis 96 der nach §4 Abs.5 des Bundesstatistikgesetzes2000, BGBl.I Nr.163/1999, in der Bundesanstalt aufgelegten und unter der Internetadresse „www.statistik.at“ veröffentlichten Systematik der Wirtschaftstätigkeiten – ÖNACE 2008 oder eine mit diesen Tätigkeiten verbundene Dienstleistung selbständig und regelmäßig verrichten.
 (2) Statistische Einheiten sind weiters die unselbständig Beschäftigten bei den statistischen Einheiten gemäß Abs.1.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40086810","since":"2007-03-21"} -->
+<!-- {"label":"§ 5","id":"NOR40127745","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Erhebungsmerkmale**
 §5. (1) Es sind zu erheben:
 - 1. über die statistischen Einheiten gemäß §4 Abs.1 die Merkmale gemäß Anlage Punkt 1.;
 - 2. über die statistischen Einheiten gemäß §4 Abs.2 die Merkmale gemäß Anlage Punkt 2..
-(2) Soweit den statistischen Einheiten gemäß §4 Abs.1 örtliche Einheiten (Arbeitsstätten) gemäß der Verordnung (EWG) Nr.696/93 angehören, sind überdies jeweils für die Arbeitsstätten die Merkmale gemäß Anlage Z2.19. und 2.20. zu erheben.
+(2) Soweit den statistischen Einheiten gemäß §4 Abs.1 örtliche Einheiten (Arbeitsstätten) gemäß der Verordnung (EWG) Nr.696/93 angehören, sind überdies jeweils für die Arbeitsstätten die Merkmale gemäß Anlage Z2.21. und 2.22. zu erheben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40086811","since":"2007-03-21"} -->
+<!-- {"label":"§ 6","id":"NOR40127746","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Erhebungsarten**
 §6. (1) Die Merkmale sind auf folgende Arten zu erheben:
-- 1. die Merkmale gemäß Anlage Punkt 1.1. bis 1.3. und Punkt 1.7. durch Heranziehung der Daten des Unternehmensregisters gemäß §25 des Bundesstatistikgesetzes2000;
-- 2. die Merkmale gemäß Anlage Punkt 1.6. und 1.8., Punkt 2.1. bis 2.5. sowie Punkt 2.16. und 2.17. durch Beschaffung von Verwaltungsdaten beim Hauptverband der österreichischen Sozialversicherungsträger;
-- 3. die Merkmale gemäß Anlage Punkt 2.6. durch Heranziehung der Daten des Bildungsstandregisters gemäß §10 des Bildungsdokumentationsgesetzes;
-- 4. die Merkmale gemäß Anlage Punkt 1.4. und 1.5. sowie Punkt 2.5., 2.14. und 2.15. durch Beschaffung von Verwaltungsdaten bei den Finanzbehörden;
-- 5. die übrigen Merkmale (Anlage Punkt 1.9. bis 1.11., Punkt 2.7. bis 2.13. sowie Punkt 2.18., 2.19. und 2.20.) durch Befragung beim Unternehmen.
-(2) Die Erhebung der in Abs.1 Z1 bis 3 angeführten Merkmale ist mit Ausnahme der Merkmale gemäß Anlage Punkt 2.1. und 2.2. in der Art einer Vollerhebung durchzuführen. Im Übrigen hat die Erhebung in der Art einer Stichprobenerhebung (§7) zu erfolgen.
+- 1. die Merkmale gemäß Anlage Punkt 1.1. bis 1.3. und Punkt 1.7. durch Heranziehung der Daten des Registers der statistischen Einheiten gemäß §25a des Bundesstatistikgesetzes2000;
+- 2. die Merkmale gemäß Anlage Punkt 1.6. und 1.8, Punkt 2.1. bis 2.6. sowie Punkt 2.18. und 2.19 durch Beschaffung von Verwaltungsdaten beim Hauptverband der österreichischen Sozialversicherungsträger;
+- 3. die Merkmale gemäß Anlage Punkt 2.7 durch Heranziehung der Daten des Bildungsstandregisters gemäß §10 des Bildungsdokumentationsgesetzes;
+- 4. die Merkmale gemäß Anlage Punkt 1.4. und 1.5. sowie Punkt 2.6., 2.16. und 2.17. durch Verwendung der vom Bundesministerium für Finanzen nach der Steuerstatistik-Verordnung, BGBl.I Nr.229/2003 übermittelten Daten;
+- 5. die übrigen Merkmale (Anlage Punkt 1.9. bis 1.11., Punkt 2.8. bis 2.15. sowie Punkt 2.20., 2.21. und 2.22.) durch Befragung der statistischen Einheiten gemäß §4 Abs.1.
+(2) Die Erhebung der in Abs.1 Z1 bis 3 angeführten Merkmale ist mit Ausnahme der Merkmale gemäß Anlage Punkt 2.1. bis 2.3. in der Art einer Vollerhebung durchzuführen. Im Übrigen hat die Erhebung in der Art einer Stichprobenerhebung (§7) zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40086812","since":"2007-03-21"} -->
+<!-- {"label":"§ 7","id":"NOR40127747","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Auswahl der Stichprobe**
 §7. (1) Die Bundesanstalt hat in einem Zufallsverfahren
-- 1. zunächst aus dem Unternehmensregister gemäß §25 des Bundesstatistikgesetzes2000 die statistischen Einheiten gemäß §4 Abs.1, geschichtet nach Größenklassen, Wirtschaftszweigen und Regionen, und
+- 1. zunächst aus dem Registers der statistischen Einheiten gemäß §25a des Bundesstatistikgesetzes2000 die statistischen Einheiten gemäß §4 Abs.1, geschichtet nach Größenklassen, Wirtschaftszweigen und Regionen, und
 - 2. sodann die bei diesen statistischen Einheiten unselbständig Beschäftigten (§4 Abs.2) auszuwählen.
 (2) Für die Auswahl der statistischen Einheiten gemäß Abs.1 hat die Bundesanstalt die vom Hauptverband der Sozialversicherungsträger gemäß §8 Abs.1 übermittelten Daten heranzuziehen.
 (3) Die Bundesanstalt hat bei der Auswahl und bei der Festlegung des Umfangs der Stichprobe zu berücksichtigen, dass die in §1 angeführten Verordnungen festgelegten Qualitätserfordernisse, insbesondere die Erfordernisse des Art.10 der Verordnung (EG) Nr.530/1999, gewährleistet sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40086813","since":"2007-03-21"} -->
+<!-- {"label":"§ 8","id":"NOR40127748","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Durchführung der Erhebung**
-§8. (1) Der Hauptverband der österreichischen Sozialversicherungsträger hat der Bundesanstalt die Daten gemäß Anlage, Punkt 2.3. bis 2.5., Punkt 2.16. und 2.17. aller im Oktober des Berichtsjahres unselbständig Beschäftigten verknüpft mit den Daten gemäß Punkt 1.6. ihres Dienstgebers für die Feststellung der Grundgesamtheit der Unternehmen mit zehn oder mehr unselbständig Beschäftigten, für die Durchführung der Stichprobenziehung, für die Aufschätzung fehlender Werte und für die Hochrechnung der Stichprobe auf die Grundgesamtheit zu übermitteln.
-(2) Die Bundesanstalt hat die Sozialversicherungsnummern der gemäß §7 Abs.2 und 3 in die Stichprobe einbezogenen unselbständig Beschäftigten dem Hauptverband der österreichischen Sozialversicherungsträger zur Beschaffung der Daten gemäß Anlage Punkt 2.1. und 2.2. zur Verfügung zu stellen. Der Hauptverband der österreichischen Sozialversicherungsträger hat diese Daten verknüpft mit der Sozialversicherungsnummer des jeweiligen Beschäftigten der Bundesanstalt zu übermitteln.
-(3) Die Bundesanstalt hat die Sozialversicherungsnummern der gemäß §7 Abs.2 und 3 in die Stichprobe einbezogenen unselbständig Beschäftigten den Finanzbehörden zwecks Beschaffung der Daten gemäß Anlage Punkt 2.14. und 2.15. zu übermitteln. Die Finanzbehörden haben diese Daten verknüpft mit der Sozialversicherungsnummer des jeweiligen Beschäftigten und mit den Daten gemäß Anlage Punkt 1.4. und 1.5. seines Dienstgebers der Bundesanstalt zu übermitteln.
-(4) Die Befragung gemäß §6 Abs.1 Z5 hat auf schriftlichem Wege zu erfolgen. Die Bundesanstalt hat die Erhebungsunterlagen (Fragebogen samt Erläuterungen) einheitlich für das Bundesgebiet aufzulegen und für die Zustellung an die Auskunftspflichtigen zu sorgen. Hinsichtlich der Erhebung der Daten über die bei den Unternehmen Beschäftigten hat die Bundesanstalt einen Fragebogen zuzustellen, in dem zur Identifizierung der in die Stichprobe einbezogenen statistischen Einheiten gemäß §4 Z2 die Merkmale gemäß Anlage Punkt 2.1. bis 2.3. vorgedruckt sind. Die Bundesanstalt hat zudem Vorsorge zu treffen, dass die Auskunftserteilung und die Übermittlung der Daten auch auf elektronischem Weg erfolgen kann. Rückfragen und Urgenzen können von der Bundesanstalt auch auf telefonischem Wege durchgeführt werden.
+§8. (1) Der Hauptverband der österreichischen Sozialversicherungsträger hat der Bundesanstalt die Daten gemäß Anlage, Punkt 2.4. bis 2.6., Punkt 2.18. und 2.19. aller im Oktober des Berichtsjahres unselbständig Beschäftigten verknüpft mit den Daten gemäß Punkt 1.6. ihres Dienstgebers für die Feststellung der Grundgesamtheit der Unternehmen mit zehn oder mehr unselbständig Beschäftigten, für die Durchführung der Stichprobenziehung, für die Aufschätzung fehlender Werte und für die Hochrechnung der Stichprobe auf die Grundgesamtheit verknüpft mit dem verschlüsselten bPK-SV und bPK-AS zu übermitteln.
+(2) Die Bundesanstalt hat die verschlüsselten bPK-SV und bPK-AS der gemäß §7 Abs.2 und 3 in die Stichprobe einbezogenen unselbständig Beschäftigten dem Hauptverband der österreichischen Sozialversicherungsträger zur Beschaffung der Daten gemäß Anlage Punkt 2.1. bis 2.3. zur Verfügung zu stellen. Der Hauptverband der österreichischen Sozialversicherungsträger hat diese Daten verknüpft mit dem verschlüsselten bPK-AS des jeweiligen Beschäftigten der Bundesanstalt zu übermitteln. Unverzüglich nach dem Eingang der Daten hat die Bundesanstalt die mit diesen verknüpfte bPK-AS zu löschen.
+(3) Die Befragung gemäß §6 Abs.1 Z5 hat auf schriftlichem Wege zu erfolgen. Die Bundesanstalt hat die Erhebungsunterlagen (Fragebogen samt Erläuterungen) einheitlich für das Bundesgebiet aufzulegen und für die Zustellung an die Auskunftspflichtigen zu sorgen. Hinsichtlich der Erhebung der Daten über die bei den Unternehmen Beschäftigten hat die Bundesanstalt einen Fragebogen zuzustellen, in dem zur Identifizierung der in die Stichprobe einbezogenen statistischen Einheiten gemäß §4 Abs.2 die Merkmale gemäß Anlage Punkt 2.1. bis 2.3. vorgedruckt sind. Die Bundesanstalt hat sicherzustellen, dass die Auskunftserteilung und die Übermittlung der Daten auch auf elektronischem Weg erfolgen kann. Rückfragen und Urgenzen können von der Bundesanstalt auch auf telefonischem Wege durchgeführt werden.
+(4) Nach Abschluss der Befragung hat die Bundesanstalt die Sozialversicherungsnummern der bei den befragten Unternehmen Beschäftigten durch das bPK-AS zu ersetzen. Die Bundesanstalt hat zu diesem Zweck die Sozialversicherungsnummer der Beschäftigten an den Hauptverband der österreichischen Sozialversicherungsträger zu übermitteln. Dieser hat zu den betreffenden Sozialversicherungsnummern die verschlüsselten bPK-AS rückzuübermitteln. Die Bundesanstalt hat in der Folge unverzüglich die erhaltenen bPK-AS mit den erhobenen Daten der entsprechenden Beschäftigten zu verknüpfen und die Sozialversicherungsnummer zu löschen.
+(5) In weiterer Folge hat die Bundesanstalt die Merkmale gemäß §6 Abs.1 Z3 und 4 der gemäß §7 Abs.2 und 3 in die Stichprobe einbezogenen unselbständig Beschäftigten und deren Dienstgeber unter Verwendung des bPK-AS mit den Befragungsdaten zu verknüpfen.
+(6) Für die Durchführung der Erhebung gemäß Abs.1 und 5 gilt §6 Abs.1 bis 3, 7 und Abs.8 Z2 und 3 des Registerzählungsgesetzes sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40086814","since":"2007-03-21"} -->
+<!-- {"label":"§ 9","id":"NOR40127749","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Pflichten der Inhaber von Verwaltungsdaten**
-§9. (1) Der Hauptverband der österreichischen Sozialversicherungsträger und die Finanzbehörden haben die Daten gemäß den §§6 und 8 auf Verlangen der Bundesanstalt innerhalb von acht Wochen kostenlos auf elektronischen Datenträgern zur Verfügung zu stellen. Zu den Daten sind die für die Verarbeitung notwendigen Datenbeschreibungen und Merkmalsdefinitionen zur Verfügung zu stellen.
-(2) Die Datenübermittlung gemäß §6 Abs.1 Z4 erfolgt durch die Bundesrechenzentrum GmbH als Dienstleister gemäß §10 des Datenschutzgesetzes2000 für die Finanzbehörden.
+§9. Der Hauptverband der österreichischen Sozialversicherungsträger hat die Daten gemäß den §§6 und 8 auf Verlangen der Bundesanstalt innerhalb von acht Wochen kostenlos auf elektronischen Datenträgern zur Verfügung zu stellen. Zu den Daten sind die für die Verarbeitung notwendigen Datenbeschreibungen und Merkmalsdefinitionen zur Verfügung zu stellen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40086815","since":"2007-03-21"} -->
@@ -129,20 +132,25 @@ mit zehn oder mehr unselbständig Beschäftigten, die zum Stichtag 31.Oktober sc
 §13. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40086819","since":"2007-03-21"} -->
+<!-- {"label":"§ 14","id":"NOR40127750","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Verweisungen**
 §14. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
-- 1. Verordnung (EG) Nr.530/1999 zur Statistik über die Struktur der Verdienste und der Arbeitskosten, ABl. Nr.L63 vom 12.03.1999S. 6 (CELEX Nr.31999R0530);
-- 2. Verordnung (EG) Nr.1738/2005 zur Änderung der Verordnung (EG) Nr.1916/2000 in Bezug auf Definition und Übermittlung von Informationen über die Verdienststruktur, ABl. Nr.L279 vom 22.10.2005S. 32 (CELEX Nr.32005R1738);
-- 3. Verordnung (EG) Nr.698/2006 zur Durchführung der Verordnung (EG) Nr.530/1999 hinsichtlich der Qualitätsbewertung der Statistik über die Struktur der Arbeitskosten und der Verdienste, ABl. Nr.L121 vom 06.05.2006S. 30 (CELEX Nr.32006R0698);
-- 4. Verordnung (EWG) Nr.696/1993 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr.L76 vom 30.03.1993S. 1 (CELEX Nr.31993R0696);
-- 5. Richtlinie 2006/111/EG über die Transparenz der finanziellen Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen sowie über die finanzielle Transparenz innerhalb bestimmter Unternehmen, ABl. Nr.L318 vom 17.11.2006S. 17 (CELEX Nr.32006L0111);
-- 6. Bildungsdokumentationsgesetz, BGBl.I Nr.12/2002, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.113/2006;
-- 7. Einkommensteuergesetz1988, BGBl. Nr.400/1988, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.155/2006;
-- 8. Umsatzsteuergesetz1994, BGBl. Nr.663/1994, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.101/2006;
-- 9. Datenschutzgesetz2000, BGBl.I Nr.165/1999, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.13/2005;
-- 10. Bundesstatistikgesetz2000, BGBl.I Nr.163/1999, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.71/2003.
+- 1. Verordnung (EG) Nr.530/1999 zur Statistik über die Struktur der Verdienste und der Arbeitskosten, ABl.Nr.L63 vom 12.03.1999S.6 (CELEX Nr.31999R0530), zuletzt geändert durch die Verordnung (EG) Nr.596/2009, ABl. Nr.L188 vom 18.7.2009S. 14;
+- 2. Verordnung (EG) Nr.1738/2005 zur Änderung der Verordnung (EG) Nr.1916/2000 in Bezug auf Definition und Übermittlung von Informationen über die Verdienststruktur, ABl.Nr.L279 vom 22.10.2005S.32 (CELEX Nr.32005R1738), in der Fassung der Verordnung (EG) Nr.1022/2009, ABl. Nr.L283 vom 30.10.2009S. 3;
+- 3. Verordnung (EG) Nr.698/2006 zur Durchführung der Verordnung (EG) Nr.530/1999 hinsichtlich der Qualitätsbewertung der Statistik über die Struktur der Arbeitskosten und der Verdienste, ABl. Nr.L121 vom 06.05.2006S.30 (CELEX Nr.32006R0698), in der Fassung der Verordnung (EG) Nr.1022/2009, ABl. Nr.L283 vom 30.10.2009S. 3;
+- 4. Verordnung (EWG) Nr.696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl.Nr.L76 vom 30.03.1993S.1 (CELEX Nr.31993R0696), zuletzt geändert durch die Verordnung (EG) Nr.1137/2008, ABl. Nr.L311 vom 21.11.2008S. 1;
+- 5. Richtlinie 2006/111/EG über die Transparenz der finanziellen Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen sowie über die finanzielle Transparenz innerhalb bestimmter Unternehmen, ABl.Nr.L318 vom 17.11.2006S.17 (CELEX Nr.32006L0111);
+- 6. Arbeitszeitgesetz, BGBl.I Nr.461/1969, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.93/2010;
+- 7. Bildungsdokumentationsgesetz, BGBl.I Nr.12/2002, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.48/2010;
+- 8. Einkommensteuergesetz1988, BGBl. Nr.400/1988, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.111/2010;
+- 9. EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl.II Nr.289/2004;
+- 10. Erwerbs- und Wohnungsstatistikverordnung2010, BGBl.II Nr.111
+- 11. Körperschaftsteuergesetz1988 (KStG1988), BGBl. Nr.401, zuletzt geändert durch BGBl.I Nr.111/2010
+- 12. Registerzählungsgesetz, BGBl.I Nr.33/2006, in der Fassung Bundesgesetz BGBl.I Nr.125/2009;
+- 13. Steuerstatistik-Verordnung, BGBl.II Nr.229/2003
+- 14. Umsatzsteuergesetz1994, BGBl. Nr.663/1994, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.111/2010;
+- 15. Bundesstatistikgesetz2000, BGBl.I Nr.163/1999, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.111/2010.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40086820","since":"2007-03-21"} -->
@@ -156,49 +164,51 @@ mit zehn oder mehr unselbständig Beschäftigten, die zum Stichtag 31.Oktober sc
 §16. §2 Z4 bis 7, §3, §4 Abs.1 Z4 sowie Abs.1 Schlussteil, §5 Abs.2, §6, §7 Abs.1 Z1, §8, §9, §14 sowie die Anlage in der Fassung der Verordnung BGBl.II Nr.99/2011, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40086821","since":"2007-03-21"} -->
+<!-- {"label":"Anl. 1","id":"NOR40127751","since":"2011-04-01","amended_by":"BGBl. II Nr. 99/2011"} -->
 
 **Anlage**
 Erhebungsmerkmale gemäß §5
-1. Erhebungsmerkmale über statistische Einheiten gemäß §4 Abs.1
-1.1. Firmenname
-1.2. Firmenadresse
-1.3. Firmenbuchnummer
-1.4. Subjektidentifikationsnummer der Finanzbehörde
-1.5. Steuernummer(n)
-1.6. Dienstgeberkontonummer(n) (inklusive Versicherungsträger)
-1.7. Wirtschaftszweig (nach ÖNACE-Klassifikation)
-1.8. Gesamtzahl der unselbständig Beschäftigten
-1.9. wirtschaftliche und finanzielle Kontrolle des Unternehmens im Sinne der Richtlinie 2006/111/EG
-1.10. Geltung von Kollektivverträgen für die Mehrheit der Beschäftigten
-1.11. Art des wichtigsten Kollektivvertrages
-2. Erhebungsmerkmale über statistische Einheiten gemäß §4 Abs.2
-2.1. Vorname
-2.2. die ersten zwei Buchstaben des Familiennamens, wobei Sch und St als ein Buchstabe gelten
-2.3. Sozialversicherungsnummer
-2.4. Geschlecht
-2.5. soziale Stellung
-2.6. höchster Abschluss der allgemeinen und beruflichen Bildung nach der Internationalen Standard-Klassifikation des Bildungswesens (ISCED)
-2.7. Beruf nach der Internationalen Standard-Klassifikation für Berufe (ISCO 2-Steller)
-2.8. Datum des (ersten) Eintritts in das Unternehmen
-2.9. Art des Arbeitsvertrags
-2.10. Normalarbeitszeit
-2.11. vertraglich vereinbarte Arbeitszeit
-2.12. Bruttobezug für den Berichtsmonat insgesamt
-2.12.1. Bruttobezug für Mehrstunden im Berichtsmonat
-2.12.2. Bruttobezug für Überstunden im Berichtsmonat
-2.12.3. Zuschläge für Nacht-, Schicht-, Sonn- und Feiertagsarbeit im Berichtsmonat
-2.13. Zahl der bezahlten Arbeitsstunden im Berichtsmonat
-2.13.1. Zahl der Mehrstunden im Berichtsmonat
-2.13.2. Zahl der Überstunden im Berichtsmonat
-2.14. Bruttobezüge gemäß §25 EStG (ohne §26 EStG und ohne Familienbeihilfe) im Berichtjahr
-2.14.1. steuerfreie Bezüge gemäß §68 EStG
-2.14.2. Bezüge gemäß §67 Abs.1 und 2 EStG (innerhalb des Jahressechstels), vor Abzug der Sozialversicherungsbeiträge
-2.14.3. steuerfreie bzw. mit festen Sätzen versteuerte Bezüge gemäß §67 Abs.3 bis 8 EStG, vor Abzug der Sozialversicherungsbeiträge
-2.14.4. nach dem Tarif versteuerte, sonstige Bezüge gemäß §76 Abs.2, 6 und 10 EStG
-2.15. Bezugszeitraum im Berichtsjahr
-2.16. Zahl der Versicherungstage im Berichtsmonat
-2.17. Zahl der Versicherungstage im Berichtsjahr
-2.18. im Berichtsjahr entstandener Urlaubsanspruch in Wochen
-2.19. Gebietseinheit der Arbeitsstätte (NUTS 2)
-2.20. Wirtschaftszweig der Arbeitsstätte (ÖNACE 2
+- 1. Erhebungsmerkmale über statistische Einheiten gemäß §4 Abs.1
+  - 1.1. Firmenname
+  - 1.2. Firmenadresse
+  - 1.3. Firmenbuchnummer
+  - 1.4. Subjektidentifikationsnummer der Finanzbehörde
+  - 1.5. Steuernummer(n)
+  - 1.6. Dienstgeberkontonummer(n) (inklusive Versicherungsträger)
+  - 1.7. Wirtschaftszweig (nach ÖNACE-Klassifikation)
+  - 1.8. Gesamtzahl der unselbständig Beschäftigten
+  - 1.9. wirtschaftliche und finanzielle Kontrolle des Unternehmens im Sinne der Richtlinie 2006/111/EG
+  - 1.10. Geltung von Kollektivverträgen für die Mehrheit der Beschäftigten
+  - 1.11. Art des wichtigsten Kollektivvertrages
+- 2. Erhebungsmerkmale über statistische Einheiten gemäß §4 Abs.2
+  - 2.1. Vorname
+  - 2.2. die ersten zwei Buchstaben des Familiennamens, wobei Sch und St als ein Buchstabe gelten
+  - 2.3. Sozialversicherungsnummer
+  - 2.4. Geschlecht
+  - 2.5. Staatsangehörigkeit
+  - 2.6. soziale Stellung
+  - 2.7. höchster Abschluss der allgemeinen und beruflichen Bildung nach der Internationalen Standard-Klassifikation des Bildungswesens (ISCED)
+  - 2.8. Beruf nach der Internationalen Standard-Klassifikation für Berufe (ISCO2-Steller)
+  - 2.9. Datum des (ersten) Eintritts in das Unternehmen
+  - 2.10. Gesamte Zeitdauer aller mindestens einjährigen Unterbrechungen des Beschäftigungsverhältnisses
+  - 2.11. Art des Arbeitsvertrags
+  - 2.12. Normalarbeitszeit
+  - 2.13. vertraglich vereinbarte Arbeitszeit
+  - 2.14. Bruttobezug für den Berichtsmonat insgesamt
+    - 2.14.1. Bruttobezug für Mehrstunden im Berichtsmonat
+    - 2.14.2. Bruttobezug für Überstunden im Berichtsmonat
+    - 2.14.3. Zuschläge für Nacht-, Schicht-, Sonn- und Feiertagsarbeit im Berichtsmonat
+  - 2.15. Zahl der bezahlten Arbeitsstunden im Berichtsmonat
+    - 2.15.1. Zahl der Mehrstunden im Berichtsmonat
+    - 2.15.2. Zahl der Überstunden im Berichtsmonat
+  - 2.16. Bruttobezüge gemäß §25 EStG (ohne §26 EStG und ohne Familienbeihilfe) im Berichtjahr
+    - 2.16.1. steuerfreie Bezüge gemäß §68 EStG
+    - 2.16.2. Bezüge gemäß §67 Abs.1 und 2 EStG (innerhalb des Jahressechstels), vor Abzug der Sozialversicherungsbeiträge
+    - 2.16.3. steuerfreie bzw. mit festen Sätzen versteuerte Bezüge gemäß §67 Abs.3 bis 8 EStG, vor Abzug der Sozialversicherungsbeiträge
+    - 2.16.4. nach dem Tarif versteuerte, sonstige Bezüge gemäß §76 Abs.2, 6 und 10 EStG
+  - 2.17. Bezugszeitraum im Berichtsjahr
+  - 2.18. Zahl der Versicherungstage im Berichtsmonat
+  - 2.19. Zahl der Versicherungstage im Berichtsjahr
+  - 2.20. im Berichtsjahr entstandener Urlaubsanspruch in Wochen
+  - 2.21. Gebietseinheit der Arbeitsstätte (Postleitzahl)
+  - 2.22. Wirtschaftszweig der Arbeitsstätte (ÖNACE 2-Steller)
