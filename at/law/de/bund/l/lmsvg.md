@@ -143,7 +143,7 @@ Die in den Z 1 und 2 genannten Unterlagen sind den Aufsichtsorganen gemäß § 2
 (2) Der Bundesminister für Gesundheit hat unter Bedachtnahme auf die Zielsetzung und die sonstigen allgemeinen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der Wissenschaft und Technologie nach Anhören der Codexkommission mit Verordnung für Lebensmittel die Behandlung mit ionisierenden Strahlen zuzulassen. Dabei sind das anzuwendende Verfahren sowie die für den Schutz der Verbraucher erforderlichen Vorkehrungen und die Art der Kennzeichnung der Behandlung festzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40122800","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40122277","since":"2011-04-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **3. Abschnitt**
 **Hygiene im Lebensmittelbereich**
@@ -163,7 +163,7 @@ zu erlassen.
 - 2. nach Anhören der Landeshauptmänner nähere Bestimmungen betreffend die Voraussetzungen und Bedingungen hierfür erlassen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40122801","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40122278","since":"2011-04-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **Direktvermarktung**
 §11. Der Bundesminister für Gesundheit hat nach Anhören des Ständigen Hygieneausschusses der Codexkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung Hygienevorschriften für die direkte Abgabe kleiner Mengen von
@@ -173,13 +173,13 @@ zu erlassen.
 zu erlassen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40122802","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40122279","since":"2011-04-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **Einzelhandelsunternehmen**
 §12. Der Bundesminister für Gesundheit kann nach Anhören des Ständigen Hygieneausschusses der Codexkommission mit Verordnung festlegen, dass die Hygienevorschriften der Verordnung (EG) Nr.853/2004 auf Einzelhandelsunternehmen, die gemäß Art.1 Abs.5 lit.a oder b der Verordnung (EG) Nr.853/2004 nicht vom Geltungsbereich dieser Verordnung erfasst sind, Anwendung finden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40122803","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40122280","since":"2011-04-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **Anpassung der Anforderungen für bestimmte Lebensmittelunternehmer**
 §13. (1) Der Bundesminister für Gesundheit kann nach Anhören des Ständigen Hygieneausschusses der Codexkommission mit
@@ -190,7 +190,7 @@ im Hinblick auf die weitere Anwendung traditioneller Methoden auf allen Produkti
 (2) Verordnungen gemäß Abs.1 Z2, die die Primärproduktion betreffen, sind im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40122804","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40122281","since":"2011-04-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **Rohmilch**
 §14. Der Bundesminister für Gesundheit kann nach Anhören des Ständigen Hygieneausschusses der Codexkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung
@@ -198,7 +198,7 @@ im Hinblick auf die weitere Anwendung traditioneller Methoden auf allen Produkti
 - 2. die Verwendung von Rohmilch, die hinsichtlich des Gehalts an Keimen und somatischen Zellen nicht den Kriterien des Anhangs III Abschnitt IX der Verordnung (EG) Nr.853/2004 entspricht, zur Herstellung von Käse mit einer Alterungs- oder Reifezeit von mindestens 60 Tagen und von Milchprodukten, die in Verbindung mit der Herstellung solchen Käses gewonnen werden, unter bestimmten Voraussetzungen gestatten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40122805","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40122282","since":"2011-04-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **4. Abschnitt**
 **Primärproduktion**
@@ -290,7 +290,7 @@ sicherzustellen.
 (2) Für die Erstbewertung im Rahmen von Antragsverfahren gemäß § 4 Abs. 4 ist vom Antragsteller eine Gebühr nach Maßgabe eines Tarifs gemäß § 66 an die Agentur zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40122806","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40122286","since":"2011-04-01","amended_by":"BGBl. I Nr. 95/2010"} -->
 
 **2. Hauptstück**
 **Amtliche Kontrolle**
@@ -945,19 +945,6 @@ Die Zustimmung des Bundesministeriums für Gesundheit ist einzuholen.
 (7) Die Codexkommission kann zur Bearbeitung bestimmter Sachgebiete fallweise Sachverständige mit beratender Stimme beiziehen.
 (8) Die Codexkommission hat sich eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers für Gesundheit bedarf.
 (9) Die Anhörung der Codexkommission kann auch im schriftlichen Weg erfolgen.
-
-## § 78
-<!-- {"label":"§ 78","id":"NOR40074174","since":"2006-01-21"} -->
-
-**Ständiger Hygieneausschuss**
-§78. Die Codexkommission hat einen Ständigen Hygieneausschuss zu bestellen. Der Vorsitzende des Ausschusses und sein Stellvertreter sind aus der Reihe der Mitglieder der Codexkommission zu bestellen. Der Ausschuss setzt sich ferner aus den erforderlichen Vertretern der einschlägigen Wissenschaften, aus je einem Vertreter des Bundesministeriums für Gesundheit und Frauen, für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für soziale Sicherheit, Generationen und Konsumentenschutz, für Wirtschaft und Arbeit, der Länder, der Bundesarbeitskammer, der Wirtschaftskammer Österreich, des Österreichischen Gewerkschaftsbundes, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und einem fachkundigen Bediensteten der Agentur oder der Untersuchungsanstalten der Länder zusammen.
-
-## § 79
-<!-- {"label":"§ 79","id":"NOR40074175","since":"2006-01-21"} -->
-
-**Aufgaben des Ständigen Hygieneausschusses**
-§79. (1) Der Hygieneausschuss hat die Bundesministerin für Gesundheit und Frauen und die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden unmittelbar zu beraten, über deren Antrag Gutachten abzugeben und Stellungnahmen zu Hygieneleitlinien zu erstatten.
-(2) Die Geschäftsordnung der Codexkommission gilt sinngemäß.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40122329","since":"2010-11-30","amended_by":"BGBl. I Nr. 95/2010"} -->
