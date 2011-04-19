@@ -143,8 +143,9 @@ In den Fällen der Z 2 und 3 bleibt der Stimmzettel insoweit gültig, als er ein
 - 11. Zu Soldatenvertretern sind jene Soldaten gewählt, die die neun höchsten Stimmenzahlen aufweisen. Zu Ersatzmännern sind jene Soldaten gewählt, die nach den gewählten Soldatenvertretern die neun nächstniedrigeren Stimmenzahlen aufweisen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40013296","since":"2001-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40128340","since":"2011-04-19","amended_by":"BGBl. II Nr. 126/2011"} -->
 
 **Schlussbestimmung**
 § 12. (1) Diese Verordnung tritt mit 1. Jänner 2001 in Kraft.
+(1a) Der Titel, die Promulgationsklausel, das Inhaltsverzeichnis, § 3 Abs. 4, § 9 und § 11 samt Überschrift, jeweils in der Fassung der Verordnung BGBl. II Nr. 126/2011, treten mit 1. Mai 2011 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2000 tritt die Soldatenvertreter-Wahlordnung, BGBl. Nr. 89/1989, außer Kraft.
