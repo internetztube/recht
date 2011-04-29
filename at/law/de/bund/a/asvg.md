@@ -10164,6 +10164,12 @@ des jeweiligen Richtsatzes.
 § 659. (1) Die §§ 89a, 122 Abs. 2 Z 2 lit. a, 143 Abs. 1 Z 6, 176 Abs. 1 Z 8 und 421 Abs. 1 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit 1. Jänner 2011 in Kraft.
 (2) Für Entsendungen ab 1. Jänner 2011 bis 30. Juni 2011 ist § 421 Abs. 1 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2006 anzuwenden.
 
+## § 660
+<!-- {"label":"§ 660","id":"NOR40127953","since":"2011-04-29","amended_by":"BGBl. I Nr. 24/2011"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 24/2011**
+§ 660. § 31 Abs. 5 Z 34 und 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 tritt mit 1. Mai 2011 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
