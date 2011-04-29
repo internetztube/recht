@@ -515,6 +515,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 § 27. (1) § 12 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (2) § 26 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft und mit Ablauf des 31. Dezember 2012 außer Kraft.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR40127937","since":"2011-04-29","amended_by":"BGBl. I Nr. 24/2011"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 24/2011**
+§ 28. § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 tritt mit 1. Mai 2011 in Kraft und ist auf Tatbestände anzuwenden, die nach dem 30. April 2011 verwirklicht werden.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
 

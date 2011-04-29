@@ -326,7 +326,7 @@ begründet ist.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40118124","since":"2010-05-21","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40127924","since":"2011-04-29","amended_by":"BGBl. I Nr. 24/2011"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -356,6 +356,7 @@ begründet ist.
 - 23. §§ 14a und 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 - 24. § 7b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2009 tritt mit 1. Jänner 2010 in Kraft.
 - 25. § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt mit 1. Juli 2010 in Kraft und ist bei Sanierungs- und Konkursverfahren anzuwenden, die nach dem 30. Juni 2010 eröffnet oder wieder aufgenommen werden.
+- 26. § 7a Abs. 3, § 7b Abs. 3, Abs. 4 Z 8, Abs. 5, Abs. 9 und 10 sowie die §§ 7d bis 7m samt Überschriften und § 18a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 treten mit 1. Mai 2011 in Kraft. Die §§ 7d bis 7m sind auf Sachverhalte anzuwenden, die sich nach dem 30. April 2011 ereignen.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;
