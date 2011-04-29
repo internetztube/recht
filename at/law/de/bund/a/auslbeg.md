@@ -688,7 +688,7 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40112815","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40127911","since":"2011-04-29","amended_by":"BGBl. I Nr. 25/2011"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -700,7 +700,7 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 (7) § 4 Abs. 3 Z 15, § 14d Abs. 1, § 26 Abs. 5 und § 28 Abs. 1 Z 4 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 19/1993 treten mit 1. Jänner 1993 in Kraft.
 (8) (Anm.: aufgehoben durch Art. III Z 4, BGBl. Nr. 502/1993)
 (9) § 28b in der Fassung des Bundesgesetzes BGBl. Nr. 463/1993 tritt mit 1. Juli 1993 in Kraft.
-(10) § 1 Abs. 2 lit. m in der Fassung des Bundesgesetzes BGBl. Nr. 501/1993 tritt gleichzeitig mit dem EWR-Abkommen *1) in Kraft.
+(10) § 1 Abs. 2 lit. m in der Fassung des Bundesgesetzes BGBl. Nr. 501/1993 tritt gleichzeitig mit dem EWR-Abkommen *) in Kraft.
 (11) § 2 Abs. 4 und § 4 Abs. 10 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 treten mit 1. August 1993 in Kraft.
 (12) § 4 Abs. 3 Z 16 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 tritt mit 1. August 1993 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 1. August 1993 ereignen.
 (13) Die §§ 2 Abs. 4, 3 Abs. 3, 4 und 5, 4 Abs. 6 Z 1 und Abs. 9, 4b Abs. 2 Z 2, 5 Abs. 3, 6 Abs. 1 und 3, 8 Abs. 2, 14 Abs. 2, 14d Abs. 1 und 2, 14f Abs. 3, 15 Abs. 4, 16 Abs. 3, 18 Abs. 3, 4, 5, 6 und 7, 19 Abs. 1, 3, 4 und 7, 20, 20a, 20b, 22, 23, 26 Abs. 1 und 5, 27, 28 Abs. 1 Z 2 und Abs. 3, 28a, 30 und 30a in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten einer entsprechenden Verordnung des Bundesministers für Arbeit und Soziales gemäß § 74 Abs. 1 des Arbeitsmarktservicegesetzes, BGBl. Nr. 313/1994, obliegen die Aufgaben und Befugnisse der Arbeitsinspektorate und des Bundesministers für Arbeit und Soziales gemäß §§ 28a, 30 und 30a den jeweiligen Landesgeschäftsstellen des Arbeitsmarktservice und die Aufgaben und Befugnisse der Arbeitsinspektorate gemäß §§ 26, 27 und 28 den jeweiligen regionalen Geschäftsstellen des Arbeitsmarktservice.
@@ -727,9 +727,12 @@ zu bestrafen ist, hat die Abgabenbehörde Strafanzeige an die zuständige Verwal
 (34) Die §§ 1 Abs. 2 lit. a, e, f und i, 2 Abs. 3 lit. d und Abs. 11, 4 Abs. 3 Z 7 und Abs. 8, 5 Abs. 3, 3a, 4 und 5, 13 Abs. 2, 15 Abs. 3, 18 Abs. 12, 26 Abs. 5, 27 Abs. 4, § 28 Abs. 1 Z 5 und § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2007 treten mit 1. Jänner 2008 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2007 ereignen. Die §§ 4 Abs. 3 Z 15, 14d und 28 Abs. 1 Z 3 treten mit Ablauf des 31. Dezember 2007 außer Kraft.
 (35) Die §§ 28 Abs. 1 Z 1 lit. c und d, 32a Abs. 7a und 35 Z 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2009 treten mit 1. September 2009 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. August 2009 ereignen.
 (36) § 4 Abs. 3 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2009 tritt mit 1. Jänner 2010 in Kraft.
-(36) § 2 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
----------------------------------------------------------------------
-*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+(37) § 2 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
+(38) Die §§ 1 Abs. 2 lit. l und m, 2 Abs. 3 lit. a, 3 Abs. 1, 2, 6 und 8, 4, 4b Abs. 1, 9 Abs. 2 lit. a, 11 Abs. 1, 2, 5 und 6, 15 Abs. 6, 17, 20 Abs. 2, 22 Abs. 1, 26 Abs. 4 bis 6, 27a Abs. 3, 28 Abs. 1 Z 1 lit. a und d und Abs. 6, 28b Abs. 3, 5 und 6, 28c samt Überschrift, 29 Abs. 1, 29a samt Überschrift, 30b samt Überschrift und 35 sowie der Abschnitt IIa samt Überschrift und den Anlagen A, B und C in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 treten mit 1. Juli 2011 in Kraft. Die §§ 5 samt Überschrift, 32 Abs. 10 und 32a sowie der Abschnitt IIb in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 treten mit 1. Mai 2011 in Kraft. Die §§ 1 Abs. 5, 2 Abs. 5, 8 Abs. 2 und 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 30. Juni 2011 außer Kraft.
+(39) Verordnungen gemäß § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 dürfen nicht vor dem 1. Jänner 2012 erlassen werden und nicht vor dem 1. Mai 2012 in Kraft treten. Unbeschadet des § 13 Abs. 1 dürfen mit der erstmalig erlassenen Verordnung Mangelberufe auch für das Kalenderjahr 2012 festgelegt werden.
+(40) Die Registrierung von befristet beschäftigten Ausländern gemäß § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 ist bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag zulässig.
+________________________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40110100","since":"2009-09-01","amended_by":"BGBl. I Nr. 91/2009"} -->
