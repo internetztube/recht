@@ -359,9 +359,10 @@ language_status: "official"
 - 6. der § 34 des Schiffahrtsanlagengesetzes.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40111408","since":"2009-11-18","amended_by":"BGBl. I Nr. 109/2009"} -->
+<!-- {"label":"§ 53","id":"NOR40128069","since":"2011-04-29","amended_by":"BGBl. I Nr. 21/2011"} -->
 
-§ 53. Bestimmungen zwischenstaatlicher Vereinbarungen werden durch dieses Bundesgesetz nicht berührt.
+§ 53. (1) Bestimmungen zwischenstaatlicher Vereinbarungen werden durch dieses Bundesgesetz nicht berührt.
+(2) Nach dem Inkrafttreten des Übereinkommens vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Maßnahmen zum Schutz von Kindern besteht die elterliche Verantwortung, die das bis zu diesem Zeitpunkt maßgebende Recht kraft Gesetzes einer Person zugewiesen hat, fort; die Zuweisung der elterlichen Verantwortung kraft Gesetzes an eine Person, die diese Verantwortung zum Zeitpunkt des Inkrafttretens dieses Übereinkommens nicht bereits hat, bestimmt sich nach dem nach Art. 16 Abs. 1 dieses Übereinkommens maßgebenden Recht.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12031340","since":"1979-01-01"} -->
