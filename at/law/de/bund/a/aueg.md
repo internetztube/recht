@@ -301,7 +301,7 @@ Die zuständige Gewerbebehörde hat, sofern es sich um Bautätigkeiten handelt, 
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40108432","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40127949","since":"2011-04-29","amended_by":"BGBl. I Nr. 24/2011"} -->
 
 **Abschnitt V**
 **Schlussbestimmungen**
@@ -318,6 +318,7 @@ Die zuständige Gewerbebehörde hat, sofern es sich um Bautätigkeiten handelt, 
 (10) § 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2005 tritt mit 1. September 2005 in Kraft.
 (11) § 14 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
 (12) § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2009 tritt mit 1. August 2009 in Kraft.
+(13) § 1, § 17 und § 20 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 treten mit 1. Mai 2011 in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40032730","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
