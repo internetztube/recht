@@ -346,12 +346,14 @@ für statistische und wissenschaftliche Analysen und Untersuchungen über die Su
 (3) Als Beginn der Behandlung im Sinne des Abs. 1 Z 3 gilt das Datum jenes Tages, an dem der Arzt für einen Patienten, erstmals, oder, im Falle einer Behandlungsunterbrechung bei diesem Arzt, erstmals nach der Unterbrechung ein Rezept für ein Substitutionsmittel ausstellt oder ein Substitutionsmittel an den Patienten abgibt oder beim Patienten anwendet. Für den Fall, dass der Patient ohne Abmachung nicht mehr bei dem Arzt erscheint, gilt ein Nichterscheinen von drei Monaten als Behandlungsunterbrechung. Als Ende der Behandlung im Sinne des Abs. 1 Z 4 gilt das Datum jenes Tages, an dem der Arzt für diesen Patienten letztmals, oder, im Falle einer Behandlungsunterbrechung bei diesem Arzt, letztmals vor der Unterbrechung ein Rezept für ein Substitutionsmittel ausgestellt oder ein Substitutionsmittel an den Patienten abgegeben oder beim Patienten angewendet hat. Für den Fall, dass der Patient ohne Abmachung beim Arzt nicht mehr erscheint, gilt ein Nichterscheinen von drei Monaten als Behandlungsunterbrechung. In diesem Fall gilt das Datum des letzten Rezepts vor der Behandlungsunterbrechung als Behandlungsende.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40103138","since":"2008-12-20","amended_by":"BGBl. I Nr. 143/2008"} -->
+<!-- {"label":"§ 24c","id":"NOR40128105","since":"2011-04-29","amended_by":"BGBl. I Nr. 21/2011"} -->
 
 **Meldungen und Übermittlungen betreffend suchtgiftbezogene Todesfälle**
 § 24c. (1) Dem Bundesministerium für Gesundheit, Familie und Jugend sind unverzüglich zu melden oder übermitteln
 - 1. vom Bundesministerium für Inneres die ihm bekannt gewordenen Todesfälle, bei denen Hinweise vorliegen, dass der Tod in einem unmittelbaren oder mittelbaren kausalen Zusammenhang mit dem Konsum von Suchtmitteln steht,
-- 2. vom Leiter der Einrichtung, die eine Leichenbeschau oder Obduktion nach den Bestimmungen der Strafprozessordnung, nach den sanitätspolizeilichen Bestimmungen oder eine Obduktion nach den Bestimmungen des Krankenanstaltenrechts vornimmt, eine Gleichschrift des Ergebnisses der Leichenbeschau oder im Falle einer Obduktion des Befundes und Gutachtens samt den Ergebnissen einer allfälligen chemisch-toxikologischen Untersuchung, wenn der Todesfall in einem unmittelbaren oder mittelbaren kausalen Zusammenhang mit dem Konsum von Suchtmitteln steht,
+- 2. eine Gleichschrift des Ergebnisses der Leichenbeschau oder im Falle einer Obduktion des Befundes und Gutachtens samt den Ergebnissen einer allfälligen chemisch-toxikologischen Untersuchung, wenn der Todesfall in einem unmittelbaren oder mittelbaren kausalen Zusammenhang mit dem Konsum von Suchtmitteln steht,
+- a) vom Leiter der Universitätseinheit für gerichtliche Medizin oder dem Sachverständigen aus dem Fachgebiet der Gerichtsmedizin, der kein Angehöriger des wissenschaftlichen Personals einer solchen Einrichtung ist, die oder der eine Leichenbeschau oder Obduktion nach den Bestimmungen der Strafprozessordnung vornimmt,
+- b) vom Leiter der Einrichtung, die eine Leichenbeschau oder Obduktion nach den sanitätspolizeilichen Bestimmungen oder eine Obduktion nach den Bestimmungen des Krankenanstaltenrechts vornimmt,
 - 3. von der Statistik Österreich eine Gleichschrift des Totenbeschauscheins, wenn sich daraus ein Hinweis ergibt, dass der Todesfall in einem unmittelbaren oder mittelbaren kausalen Zusammenhang mit dem Konsum von Suchtmitteln steht.
 (2) Die Meldung gemäß Abs. 1 Z 1 hat in der von der Bundesministerin für Gesundheit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Inneres vorgegebenen Form zu erfolgen und alle vorliegenden, für den in § 24 Z 3 genannten Zweck in Betracht kommenden Hinweise zu enthalten, insbesondere
 - 1. die zur Identifizierung der verstorbenen Person erforderlichen Daten (Vorname, Familienname, Geschlecht, Geburtsdatum, Geburtsort, Staatsbürgerschaft, Meldeadresse),
@@ -648,10 +650,10 @@ und der Vollzug der Freiheitsstrafe geboten erscheint, um den Verurteilten von d
 (4) Die vom Bund zu übernehmenden Kosten hat das Gericht, das im Fall des § 35 im Ermittlungsverfahren zuständig wäre, das Strafverfahren nach § 37 vorläufig eingestellt, die Weisung im Sinne des Abs. 1 oder nach § 173 Abs. 5 Z 9 StPO erteilt oder den Strafvollzug nach § 39 aufgeschoben hat, mit Beschluss zu bestimmen und anzuweisen. Gegen diesen Beschluss steht dem Beschuldigten (Verurteilten), der Staatsanwaltschaft und der Einrichtung oder Vereinigung die binnen 14 Tagen einzubringende Beschwerde an das übergeordnete Gericht zu.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40093202","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
+<!-- {"label":"§ 42","id":"NOR40128106","since":"2011-04-29","amended_by":"BGBl. I Nr. 21/2011"} -->
 
 **Auskunftsbeschränkung**
-§ 42. (1) Wird ein Rechtsbrecher, der Suchtmittel mißbraucht hat, nach § 27 Abs. 1 oder 2 oder § 30 Abs. 1 oder 2 wegen einer mit einer höchstens sechsmonatigen Freiheitsstrafe bedrohten Handlung verurteilt, so unterliegt die Verurteilung mit ihrer Rechtskraft der Beschränkung der Auskunft im Sinne des § 6 Abs. 1 und 2 des Tilgungsgesetzes 1972, BGBl. Nr. 68. § 6 Abs. 4 bis 6 des genannten Bundesgesetzes ist anzuwenden.
+§ 42. (1) Wird ein Rechtsbrecher, der Suchtmittel missbraucht hat, nach § 27 oder § 30 zu einer sechs Monate nicht übersteigenden Freiheitsstrafe verurteilt, so unterliegt die Verurteilung mit ihrer Rechtskraft der Beschränkung der Auskunft im Sinne des § 6 Abs. 1 und 2 des Tilgungsgesetzes 1972, BGBl. Nr. 68. § 6 Abs. 4 bis 6 des genannten Bundesgesetzes ist anzuwenden.
 (2) Liegen die Voraussetzungen des Abs. 1 vor, so hat das Gericht dies im Urteil festzustellen und der Bundespolizeidirektion Wien mittels Strafkarte (§ 3 Strafregistergesetz 1968, BGBl. Nr. 277) mitzuteilen.
 
 ## § 43
@@ -719,7 +721,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40124593","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 47","id":"NOR40128107","since":"2011-04-29","amended_by":"BGBl. I Nr. 21/2011"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -731,6 +733,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (8) Die §§ 27 Abs. 2 sowie 28 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2002 treten mit 1. Oktober 2002 in Kraft.
 (9) Die §§ 27 bis 33, 35, 36 Abs. 1 bis 3, 37 bis 39, 40 Abs. 2, 41 Abs. 1, 2 und 4, 42 Abs. 1 und 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2007 treten mit 1. Jänner 2008 in Kraft.
 (10) §§ 6 Abs. 4b, 35 Abs. 3 bis 6 und 8, 39 Abs. 1, 2 und 4, 40 Abs. 1 sowie 41 Abs. 2 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(11) § 6 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2011 tritt am 1. Jänner 2011, §§ 24c Abs. 1 Z 2 und 42 Abs. 1 treten am Tag nach der Kundmachung des Bundesgesetzes BGBl. I Nr. 21/2011 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
