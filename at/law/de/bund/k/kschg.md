@@ -477,11 +477,11 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (3) Wer Allgemeine Geschäftsbedingungen oder Formblätter für Verträge verwendet oder empfiehlt, hat diese einer nach § 29 klagebefugten Einrichtung auf deren Verlangen binnen vier Wochen auszufolgen, sofern die Einrichtung glaubhaft macht, dass die Kenntnis der Geschäftsbedingungen oder Formblätter zur Wahrnehmung der Interessen der Verbraucher erforderlich ist.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40117765","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 28a","id":"NOR40123859","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
-§28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen oder im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr oder im Zusammenhang mit Wertpapierdienstleistungen oder Zahlungsdiensten gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
-(1a) Abs.1 ist auch anzuwenden, wenn ein Unternehmer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Heimverträgen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt.
-(2) §28 Abs.2 ist anzuwenden.
+§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen oder im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr oder im Zusammenhang mit Wertpapierdienstleistungen oder Zahlungsdiensten oder der Ausgabe von E-Geld gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
+(1a) Abs. 1 ist auch anzuwenden, wenn ein Unternehmer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Heimverträgen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt.
+(2) § 28 Abs. 2 ist anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12041214","since":"2001-01-01","amended_by":"BGBl. I Nr. 185/1999"} -->
@@ -665,11 +665,11 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 27b Abs. 2 der Bundesminister für Finanzen, hinsichtlich des § 32 der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40107633","since":"2009-07-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40123861","since":"2011-04-30"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 66/2009, zu § 28a, BGBl. Nr. 140/1979)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/64/EG des Europäischen Parlaments und des Rates vom 13. November 2007 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG (ABl. Nr. L 319 vom 5.12. 2007, S. 1) und der Richtlinie 2009/14/EG des Europäischen Parlaments und des Rates vom 11. März 2009 zur Änderung der Richtlinie 94/19/EG über Einlagensicherungssysteme im Hinblick auf die Deckungssumme und die Auszahlungsfrist (ABl. Nr. L 68 vom 13.3.2009, S. 3).
+**(Anm.: aus BGBl. I Nr. 107/2010, zu§ 28a, BGBl. Nr. 140/1979)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/110/EG des Europäischen Parlaments und des Rates vom 16. September 2009 über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von E-Geld-Instituten, zur Änderung der Richtlinien 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 2000/46/EG (ABl. Nr. L 267 vom 10.10.2009, S. 7).
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160237","since":"1985-01-01"} -->
