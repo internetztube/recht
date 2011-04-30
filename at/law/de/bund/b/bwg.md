@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40107510","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40123871","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -51,10 +51,10 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
   - c) Z 7 lit. a, soweit diese das Devisengeschäft betrifft;
   - d) Z 8.
 - 19. (Anm.: aufgehoben durch BGBl. I Nr. 60/2007)
-- 20. die Ausgabe von elektronischem Geld (E-Geldgeschäft)
+- 20. (Anm.: aufgehoben durch BGBl. I Nr. 107/2010)
 - 21. die Hereinnahme und Veranlagung von Abfertigungsbeiträgen und Selbständigenvorsorgebeiträgen (Betriebliches Vorsorgekassengeschäft);
 - 22. der schaltermäßige Ankauf von ausländischen Zahlungsmitteln (zB Geldsorten, Schecks, Reisekreditbriefen und Anweisungen) und der schaltermäßige Verkauf von ausländischen Geldsorten sowie von Reiseschecks (Wechselstubengeschäft);
-- 23. (anm.: aufgehoben durch BGBl. I Nr. 66/2009)
+- 23. (Anm.: aufgehoben durch BGBl. I Nr. 66/2009)
 (2) Ein Finanzinstitut ist, wer kein Kreditinstitut im Sinne des Abs. 1 ist und berechtigt ist, eine oder mehrere der folgenden Tätigkeiten gewerbsmäßig durchzuführen, sofern er diese als Haupttätigkeit betreibt:
 - 1. Der Abschluß von Leasingverträgen (Leasinggeschäft);
 - 2. (Anm.: aufgehoben durch BGBl. I Nr. 35/2003)
@@ -62,8 +62,9 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 - 4. (Anm.: aufgehoben durch BGBl. Nr. 753/1996)
 - 5. die Erteilung von Handelsauskünften;
 - 6. die Erbringung von Schließfachverwaltungsdiensten;
-- 7. die Erbringung von Zahlungsdiensten gemäß § 1 Abs. 2 Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009.
-(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 (Wechselstubengeschäft) und Abs. 2 Z 1 bis 6 genannten Tätigkeiten berechtigt, weiters zur Erbringung des in § 1 Abs. 2 Z 5 ZaDiG genannten Finanztransfergeschäftes sowie zu den in § 5 Abs. 2 Z 2 ZaDiG genannten Tätigkeiten und zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Durchführung der in § 3 Abs. 2 Z 1 bis 3 WAG 2007 genannten Tätigkeiten berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und Z 3 oder gemäß Abs. 1 Z 2 haben, sind zur Durchführung der in § 1 Abs. 2 Z 1 bis 4 und 6 ZaDiG genannten Zahlungsdienste berechtigt und Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 6 haben, sind zur Durchführung der in § 1 Abs. 2 Z 4 und 6 ZaDiG genannten Zahlungsdienste berechtigt. Im Übrigen bedarf die gewerbliche Erbringung von Zahlungsdiensten nach § 1 Abs. 2 ZaDiG durch Kreditinstitute einer Konzession der FMA, die sich nach den Konzessionsvoraussetzungen des BWG richtet.
+- 7. die Erbringung von Zahlungsdiensten gemäß § 1 Abs. 2 Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009;
+- 8. Die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010, BGBl. I Nr. 107/2010.
+(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 (Wechselstubengeschäft) und Abs. 2 Z 1 bis 6 genannten Tätigkeiten berechtigt, weiters zur Erbringung des in § 1 Abs. 2 Z 5 ZaDiG genannten Finanztransfergeschäftes sowie zu den in § 5 Abs. 2 Z 2 ZaDiG genannten Tätigkeiten und zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Durchführung der in § 3 Abs. 2 Z 1 bis 3 WAG 2007 genannten Tätigkeiten berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und Z 3 oder gemäß Abs. 1 Z 2 haben, sind zur Durchführung der in § 1 Abs. 2 Z 1 bis 4 und 6 ZaDiG genannten Zahlungsdienste berechtigt und Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 6 haben, sind zur Durchführung der in § 1 Abs. 2 Z 4 und 6 ZaDiG genannten Zahlungsdienste berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und 3 oder gemäß Abs. 1 Z 2 oder Z 6 haben, sind zur Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 berechtigt. Im Übrigen bedarf die gewerbliche Erbringung von Zahlungsdiensten nach § 1 Abs. 2 ZaDiG und die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 durch Kreditinstitute einer Konzession der FMA, die sich nach den Konzessionsvoraussetzungen des BWG richtet.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit zu erlassen.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
@@ -265,7 +266,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 76. Freiwillige Rentenzahlungen: zusätzliche Pensionsleistungen, die einem Mitarbeiter von einem Kreditinstitut nach Ermessen im Rahmen seines variablen Vergütungspakets gewährt werden. Diese Leistungen umfassen keine Zusatzpensionen, auf die im Rahmen der betrieblichen Vorsorge ein Anspruch besteht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40120617","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40123873","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -303,7 +304,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 1. die §§ 22 bis 22q, § 23 Abs. 6, 26, 26a sowie 39a nicht anwendbar sind;
 - 2. die Eigenmittel unabhängig von der Eigenmittelanforderung zu keiner Zeit unter den gemäß § 9 Abs. 2 WAG 2007 zu ermittelnden Betrag absinken dürfen.
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 60/2007)
-(6) Auf Kreditinstitute, die eine Konzession ausschließlich zum Betrieb des E-Geldgeschäfts beantragen, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass an die Stelle von 5 Millionen Euro Anfangskapital 1 Million Euro treten, und auf Kreditinstitute, die ausschließlich zum Betrieb des E-Geldgeschäftes berechtigt sind, sind § 1 Abs. 3, § 25 Abs. 3 bis 14, § 29 sowie § 74 Abs. 3 Z 3 nicht anzuwenden; auf Kreditinstitute, die ausschließlich zum Betrieb des E-Geldgeschäftes berechtigt sind, ist § 69a Abs. 2 mit der Maßgabe anzuwenden, dass bei Berechnung der Kostenzahl das Gesamtmindesteigenmittelerfordernis, das sich aus dem im Quartalsausweis gemäß § 5 E-Geldgesetz für das letztvorangegangene vierte Quartal eines Kalenderjahres ausgewiesene Mindesteigenmittelerfordernis gemäß § 4 E-Geldgesetz in Verbindung mit dem Mindesteigenmittelerfordernis dieses Absatzes errechnet, heranzuziehen ist.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 107/2010)
 (7) Auf Kreditinstitute, die zum Betrieb des Betrieblichen Vorsorgekassengeschäfts berechtigt sind,
 - a) ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass an die Stelle von 5 Millionen Euro Anfangskapital 1,5 Millionen Euro treten,
 - b) ist § 69a Abs. 2 mit der Maßgabe anzuwenden, dass bei Berechnung der Kostenzahl das im Quartalsausweis gemäß § 39 BMSVG für das letztvorangegangene vierte Quartal eines Kalenderjahres ausgewiesene Eigenmittelerfordernis gemäß § 20 BMSVG mitheranzuziehen ist,
@@ -313,7 +314,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 (8) Für Kreditinstitute, die zum Betrieb des Investmentgeschäfts, des Immobilienfondsgeschäfts oder des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind; die Vor-Ort-Prüfung umfasst auch die jeweiligen Depotbanken im Hinblick auf die Einhaltung der Bestimmungen des InvFG 1993, ImmoInvFG oder BMSVG. § 70 Abs. 1a und 1b und § 79 Abs. 4 sind für diese Kreditinstitute nicht anwendbar. § 79 Abs. 4a ist mit der Maßgabe anwendbar, dass nur Satz eins bis drei und der letzte Satz gelten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40107514","since":"2010-01-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40123875","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **II. Konzession**
 **Konzessionserteilung**
@@ -334,16 +335,16 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 4. die Entscheidungsbefugnisse der Leitung der Zweigstelle sowie über die Stellen der Hauptniederlassung, deren Zustimmung zu bestimmten Entscheidungen im Innenverhältnis eingeholt werden muß;
 - 5. eine schriftliche Erklärung der Aufsichtsbehörde der Hauptniederlassung des Unternehmens, wonach seitens dieser gegen die Eröffnung einer Zweigstelle des Unternehmens in Österreich keine Bedenken bestehen.
 (5) Vor Erteilung einer Konzession an ein Kreditinstitut hat die FMA die zuständige Behörde des Herkunftmitgliedstaats über den Antrag zu informieren, wenn
-- 1. ein Tochterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, einer Vermögensverwaltungsgesellschaft im Sinne von Art. 1a Nummer 2 der Richtlinie 85/611/EWG in der Fassung der Richtlinie 2001/107/EG, einer Wertpapierfirma oder eines Versicherungsunternehmens den Antrag nach Abs. 3 gestellt hat;
-- 2. ein Tochterunternehmen eines Tochterunternehmens eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, einer Vermögensverwaltungsgesellschaft im Sinne von Art. 1a Nummer 2 der Richtlinie 85/611/EWG in der Fassung der Richtlinie 2001/107/EG, einer Wertpapierfirma oder eines Versicherungsunternehmens den Antrag nach Abs. 3 gestellt hat;
-- 3. ein Kreditinstitut, das durch die selbe natürliche oder juristische Person wie ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, einer Vermögensverwaltungsgesellschaft im Sinne von Art. 1a Nummer 2 der Richtlinie 85/611/EWG in der Fassung der Richtlinie 2001/107/EG, eine Wertpapierfirma oder ein Versicherungsunternehmen kontrolliert wird, den Antrag nach Abs. 3 gestellt hat.
+- 1. ein Tochterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, einer Vermögensverwaltungsgesellschaft im Sinne von Art. 1a Nummer 2 der Richtlinie 85/611/EWG in der Fassung der Richtlinie 2001/107/EG, einer Wertpapierfirma, eines E-Geld-Institutes, eines Zahlungsinstitutes oder eines Versicherungsunternehmens den Antrag nach Abs. 3 gestellt hat;
+- 2. ein Tochterunternehmen eines Tochterunternehmens eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, einer Vermögensverwaltungsgesellschaft im Sinne von Art. 1a Nummer 2 der Richtlinie 85/611/EWG in der Fassung der Richtlinie 2001/107/EG, einer Wertpapierfirma, eines E-Geld-Institutes, eines Zahlungsinstitutes oder eines Versicherungsunternehmens den Antrag nach Abs. 3 gestellt hat;
+- 3. ein Kreditinstitut, das durch die selbe natürliche oder juristische Person wie ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, einer Vermögensverwaltungsgesellschaft im Sinne von Art. 1a Nummer 2 der Richtlinie 85/611/EWG in der Fassung der Richtlinie 2001/107/EG, eine Wertpapierfirma, eines E-Geld-Institutes, eines Zahlungsinstitutes oder ein Versicherungsunternehmen kontrolliert wird, den Antrag nach Abs. 3 gestellt hat.
 Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuholen, wenn sie die Eignung der Personen, die eine qualifizierte Beteiligung halten, gemäß § 5 Abs. 1 Z 3 und den Leumund und die Erfahrung der Geschäftsleiter gemäß § 5 Abs. 1 Z 6 bis 9 eines anderen Unternehmens derselben Gruppe überprüft.
 (6) Vor Erteilung der Konzession an ein Kreditinstitut hat die FMA unter gleichzeitiger Verständigung des Bundesministers für Finanzen die Oesterreichische Nationalbank anzuhören; die Verständigung des Bundesministers für Finanzen umfasst auch die Vorlage des Konzessionsantrags, der Beilagen und späterer ergänzender Unterlagen. Umfasst der Konzessionsantrag die Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen (§ 93 Abs. 2) oder zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen (§ 93 Abs. 2a), so hat die FMA vor Erteilung der Konzession auch die Sicherungseinrichtungen anzuhören.
 (7) Die FMA kann durch Kundmachung im Internet, Abdruck im „Amtsblatt zur Wiener Zeitung“ oder in einer Zeitung mit Verbreitung im gesamten Bundesgebiet die Öffentlichkeit informieren, dass eine namentlich genannte natürliche oder juristische Person (Person) zur Vornahme bestimmter Bankgeschäfte nicht berechtigt ist, sofern diese Person dazu Anlass gegeben hat und eine Information der Öffentlichkeit erforderlich und im Hinblick auf mögliche Nachteile des Betroffenen verhältnismäßig ist. Diese Veröffentlichungsmaßnahmen können auch kumulativ getroffen werden. Die Person muss in der Veröffentlichung eindeutig identifizierbar sein; zu diesem Zweck können, soweit der FMA bekannt, auch Geschäftsanschrift oder Wohnanschrift, Firmenbuchnummer, Internetadresse, Telefonnummer und Telefaxnummer angegeben werden. Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen einer Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen.
 (8) Die FMA hat auf individuelle Anfrage in angemessener Frist Auskünfte über den Konzessionsumfang von Kreditinstituten zu erteilen. Die FMA hat eine Datenbank zu führen, die Informationen über den aktuellen Umfang der bestehenden Konzessionen der Kreditinstitute enthält, und hat über Internet eine Abfrage dieser Daten zu ermöglichen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40119865","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40123876","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 § 5. (1) Die Konzession ist zu erteilen, wenn:
 - 1. Das Unternehmen als Kreditinstitut in der Rechtsform einer Kapitalgesellschaft, einer Genossenschaft oder einer Sparkasse geführt werden soll;
@@ -359,7 +360,7 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 - 10. mindestens ein Geschäftsleiter den Mittelpunkt seiner Lebensinteressen in Österreich hat;
 - 11. mindestens ein Geschäftsleiter die deutsche Sprache beherrscht;
 - 12. das Kreditinstitut mindestens zwei Geschäftsleiter hat und in der Satzung die Einzelvertretungsmacht, eine Einzelprokura oder eine Einzelhandlungsvollmacht für den gesamten Geschäftsbetrieb ausgeschlossen und bei Kreditgenossenschaften die Führung der Geschäfte auf die Geschäftsleiter eingeschränkt ist;
-- 13. kein Geschäftsleiter einen anderen Hauptberuf außerhalb des Bankwesens oder außerhalb von Versicherungsunternehmen oder Pensionskassen ausübt;
+- 13. kein Geschäftsleiter einen anderen Hauptberuf außerhalb des Bankwesens oder außerhalb von Versicherungsunternehmen oder Pensionskassen oder außerhalb von Zahlungsinstituten oder E-Geld-Instituten oder von Wertpapierfirmen oder Wertpapierdienstleistungsunternehmen ausübt;
 - 14. der Sitz und die Hauptverwaltung im Inland liegen.
 (2) Ein Kreditinstitut und jede gemäß § 94 geschützte Bezeichnung dürfen als Firma oder Geschäftszweig nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Die Vorlage der Bescheide entfällt, soweit der Betrieb von Bankgeschäften nach § 9, § 11, § 13 oder § 103 Z 5 zulässig ist. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch der FMA und der Oesterreichischen Nationalbank zuzustellen. Die FMA hat dem zuständigen Gericht die gemäß § 9 Abs. 2 und 5, § 11 Abs. 3 und § 13 Abs. 3 erhaltenen Angaben zu übermitteln.
 (3) Im Falle der Konzessionserteilung zum Betrieb einer Zweigstelle eines ausländischen Kreditinstitutes in Österreich hat die FMA eine Ausfertigung des Bescheides der Aufsichtsbehörde der Hauptniederlassung zu übermitteln.
@@ -408,11 +409,11 @@ Die FMA hat gegebenenfalls die Stellungnahme der zuvor genannten Behörde einzuh
 (6) Die Abwickler haben die Gläubiger jährlich durch Veröffentlichung in den Bekanntmachungsblättern gemäß Abs. 3 über den Stand der Abwicklung zu unterrichten. Bekannte Gläubiger, die ihren gewöhnlichen Aufenthalt, ihren Wohnsitz oder ihren Sitz in einem anderen Mitgliedstaat als Österreich haben, sind einzeln zu unterrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40107515","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40123877","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
-§ 9. (1) Die in Anhang I der Richtlinie 2006/48/EG angeführten Tätigkeiten dürfen nach Maßgabe der Abs. 2 bis 8 von einem in einem Mitgliedstaat zugelassenen Kreditinstitut im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, das seinen Sitz in dem betreffenden Mitgliedstaat hat, in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit seine Zulassung es dazu berechtigt. Für E-Geld-Institute im Sinne des Art. 4 Nummer 1 lit. b der Richtlinie 2006/48/EG, die gemäß Art. 8 der Richtlinie 2000/46/EG freigestellt sind, gilt der erste Satz nicht. Für E-Geld-Institute, die keine Kreditinstitute im Sinne von Art. 4 Nummer 1 lit. a der Richtlinie 2006/48/EG sind, gilt der erste Satz mit der Maßgabe, dass ein Tätigwerden in Österreich nicht die in § 1 Abs. 2 E-Geldgesetz beschriebenen Tätigkeiten erfasst.
+§ 9. (1) Die in Anhang I der Richtlinie 2006/48/EG angeführten Tätigkeiten dürfen nach Maßgabe der Abs. 2 bis 8 von einem in einem Mitgliedstaat zugelassenen Kreditinstitut im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, das seinen Sitz in dem betreffenden Mitgliedstaat hat, in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit seine Zulassung es dazu berechtigt.
 (2) Die Errichtung einer Zweigstelle in Österreich ist zulässig, wenn die zuständige Behörde des Herkunftmitgliedstaates der FMA alle Angaben über das Kreditinstitut gemäß § 10 Abs. 2 Z 2 bis 4 und Abs. 4 übermittelt hat.
 (3) Nach Übermittlung der Angaben gemäß Abs. 2 kann die FMA binnen zwei Monaten dem Kreditinstitut gemäß Abs. 1 mitteilen:
 - 1. Diejenigen Meldungen gemäß § 74, die sie auf Grund des Interesses an einem funktionsfähigen Bankwesen in Österreich über die in Österreich getätigten Geschäfte benötigt;
@@ -581,14 +582,14 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (6) Im Falle eines Verfahrens gemäß Abs. 5 hat die FMA auf Anfrage alle einschlägigen Informationen mitzuteilen und von sich aus die zuständigen Behörden über alle wesentlichen Informationen, insbesondere auch über die Beurteilung des Erwerbs und über eine allfällige Untersagung des Beteiligungserwerbs zu informieren. Die FMA hat zu den Kriterien gemäß § 20b Abs. 1 Z 1 bis 5 Stellungnahmen der zuständigen Behörden einzuholen.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40104861","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 20b","id":"NOR40123878","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **Kriterien für die Beurteilung**
 § 20b. (1) Bei der Beurteilung der Anzeige gemäß § 20 Abs. 1 hat die FMA im Interesse einer soliden und umsichtigen Führung des Kreditinstituts, an dem der Erwerb beabsichtigt wird, und unter Berücksichtigung des voraussichtlichen Einflusses des interessierten Erwerbers auf das Kreditinstitut die Eignung des interessierten Erwerbers und die finanzielle Solidität des beabsichtigten Erwerbs im Hinblick auf sämtliche folgende Kriterien zu prüfen:
 - 1. Die Zuverlässigkeit des interessierten Erwerbers;
 - 2. die Zuverlässigkeit und Erfahrung jeder Person, die die Geschäfte des Kreditinstituts infolge des beabsichtigten Erwerbs leiten wird;
 - 3. die finanzielle Solidität des interessierten Erwerbers, insbesondere in Bezug auf die Art der tatsächlichen und geplanten Geschäfte des Kreditinstituts, an dem der Erwerb beabsichtigt wird;
-- 4. ob das Kreditinstitut in der Lage sein und bleiben wird, den Aufsichtsanforderungen aufgrund der Richtlinien 2000/46/EG, 2002/87/EG, 2006/48/EG und 2006/49/EG zu genügen, und insbesondere, ob die Gruppe, zu der es gehören wird, über eine Struktur verfügt, die es ermöglicht, eine wirksame Beaufsichtigung auszuüben, einen wirksamen Austausch von Informationen zwischen den zuständigen Behörden durchzuführen und die Aufteilung der Zuständigkeiten zwischen den zuständigen Behörden zu bestimmen (§ 5 Abs. 1 Z 4 und 4a);
+- 4. ob das Kreditinstitut in der Lage sein und bleiben wird, den Aufsichtsanforderungen aufgrund der Richtlinien 2009/110/EG, 2002/87/EG, 2006/48/EG und 2006/49/EG zu genügen, und insbesondere, ob die Gruppe, zu der es gehören wird, über eine Struktur verfügt, die es ermöglicht, eine wirksame Beaufsichtigung auszuüben, einen wirksamen Austausch von Informationen zwischen den zuständigen Behörden durchzuführen und die Aufteilung der Zuständigkeiten zwischen den zuständigen Behörden zu bestimmen (§ 5 Abs. 1 Z 4 und 4a);
 - 5. ob ein hinreichender Verdacht besteht, dass im Zusammenhang mit dem beabsichtigten Erwerb Geldwäsche oder Terrorismusfinanzierung im Sinne des Artikel 1 der Richtlinie 2005/60/EG stattfinden, stattgefunden haben oder ob diese Straftaten versucht wurden oder ob der beabsichtigte Erwerb das Risiko eines solchen Verhaltens erhöhen könnte.
 (2) Bei der Beurteilung des beabsichtigten Erwerbs ist auf die wirtschaftlichen Bedürfnisse des Marktes nicht abzustellen.
 (3) Die FMA hat in Entsprechung von Art. 19a Abs. 4 der Richtlinie 2006/48/EG in der Fassung der Richtlinie 2007/44/EG mittels Verordnung unter Berücksichtigung der europäischen Gepflogenheiten in diesem Bereich eine Liste von Informationen festzulegen, die der FMA vorzulegen sind. Diese Informationen müssen für die aufsichtsrechtliche Beurteilung des Vorliegens der Kriterien gemäß Abs. 1 Z 1 bis 5 geeignet und erforderlich sein. Der Umfang der beizubringenden Informationen hat der Art des interessierten Erwerbers und der Art des beabsichtigten Erwerbs angemessen und angepasst zu sein. Dabei sind Umfang und Art der Beteiligung sowie die Größe und die Geschäftsbereiche des interessierten Erwerbers und des Kreditinstituts, an dem der Erwerb beabsichtigt ist, zu berücksichtigen. In der Verordnung hat die FMA auch Art und Form der Übermittlung der Informationen näher zu regeln, um eine rasche und präzise Identifikation des Antragsinhaltes zu ermöglichen.
@@ -1401,7 +1402,7 @@ Soweit in Anhang V der Richtlinie 2006/49/EG eine Wahlmöglichkeit vorgesehen is
 (3) Überschreitet ein Kreditinstitut an zwölf aufeinander folgenden Meldestichtagen in der Meldung gemäß § 74 Abs. 2 eine der in Abs. 1 Z 1 oder 2 oder einmalig eine der in Abs. 1 Z 3 oder 4 genannten Grenzen, so hat es ab dem nächstfolgenden Geschäftsjahr das Mindesteigenmittelerfordernis für das Handelsbuch gemäß § 22o Abs. 1 zu ermitteln und dies der FMA und der Oesterreichischen Nationalbank unverzüglich anzuzeigen. Von dieser Ermittlung des Mindesteigenmittelerfordernisses kann nach Ablauf von zwei Geschäftsjahren abgegangen werden, sofern in diesem Zeitraum die Grenzen des Abs. 1 Z 1 und 2 nie überschritten wurden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40120625","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40123879","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **5. Unterabschnitt: Eigenmittel**
 **Eigenmittel**
@@ -1481,8 +1482,8 @@ Neubewertungsreserven können nur berücksichtigt werden, wenn in die Berechnung
 (13) Von den Eigenmitteln sind nach Maßgabe des Abs. 14 abzuziehen:
 - 1. Immaterielle Anlagewerte gemäß Position 9 der Aktiva der Anlage 2 zu § 43, Teil 1; an deren Stelle langfristige immaterielle Vermögenswerte einschließlich des Firmenwerts, wenn das Wahlrecht gemäß § 29a zur Ermittlung der Ordnungsnormen nach internationalen Rechnungslegungsstandards in Anspruch genommen wurde;
 - 2. der Bilanzverlust sowie materielle negative Ergebnisse im laufenden Geschäftsjahr;
-- 3. mittelbar und unmittelbar gehaltene Anteilsrechte, nachrangige Forderungen, Partizipationskapital, Ergänzungskapital oder sonstige Kapitalformen, die gemäß jeweiliger ausländischer Rechtsordnung als Eigenmittelbestandteile anerkannt werden, die das Kreditinstitut in anderen Kreditinstituten oder in Finanzinstituten oder Zahlungsinstituten (§ 3 Z 4 ZaDiG) besitzt, an deren Kapital es mittelbar oder unmittelbar zu mehr als 10 vH beteiligt ist;
-- 4. mittelbar und unmittelbar gehaltene Anteilsrechte an anderen Kredit- oder Finanzinstituten oder Zahlungsinstituten bis zu 10 vH des Kapitals dieser Institute sowie nachrangige Forderungen, Partizipationskapital, Ergänzungskapital oder sonstige Kapitalformen, die gemäß jeweiliger ausländischer Rechtsordnung als Eigenmittelbestandteile anerkannt werden, die das Kreditinstitut in anderen als den in Z 3 genannten Kreditinstituten oder Finanzinstituten besitzt, in Höhe des Gesamtbetrages dieser Anteilsrechte, nachrangigen Forderungen, Partizipationskapital, Ergänzungskapital sowie der sonstigen Kapitalbestandteile, der 10 vH der vor Abzug der unter den Z 3 und 4 angeführten Bestandteile berechneten Eigenmittel des Kreditinstitutes übersteigt;
+- 3. mittelbar und unmittelbar gehaltene Anteilsrechte, nachrangige Forderungen, Partizipationskapital, Ergänzungskapital oder sonstige Kapitalformen, die gemäß jeweiliger ausländischer Rechtsordnung als Eigenmittelbestandteile anerkannt werden, die das Kreditinstitut in anderen Kreditinstituten oder in Finanzinstituten oder Zahlungsinstituten (§ 3 Z 4 ZaDiG) oder E-Geld-Instituten besitzt, an deren Kapital es mittelbar oder unmittelbar zu mehr als 10 vH beteiligt ist;
+- 4. mittelbar und unmittelbar gehaltene Anteilsrechte an anderen Kredit- oder Finanzinstituten oder Zahlungsinstituten oder E-Geld-Instituten bis zu 10 vH des Kapitals dieser Institute sowie nachrangige Forderungen, Partizipationskapital, Ergänzungskapital oder sonstige Kapitalformen, die gemäß jeweiliger ausländischer Rechtsordnung als Eigenmittelbestandteile anerkannt werden, die das Kreditinstitut in anderen als den in Z 3 genannten Kreditinstituten oder Finanzinstituten oder Zahlungsinstituten oder E-Geld-Instituten besitzt, in Höhe des Gesamtbetrages dieser Anteilsrechte, nachrangigen Forderungen, Partizipationskapital, Ergänzungskapital sowie der sonstigen Kapitalbestandteile, der 10 vH der vor Abzug der unter den Z 3 und 4 angeführten Bestandteile berechneten Eigenmittel des Kreditinstitutes übersteigt;
 - 4a. Beteiligungen und Kapitalbestandteile in Bezug auf diese Beteiligungen gemäß § 73b VAG des Kreditinstituts an Versicherungsunternehmen, Rückversicherungsunternehmen und Versicherungs-Holdinggesellschaften;
 - 4b. mit Zustimmung der FMA kann das Kreditinstitut an Stelle des Abzugs gemäß Abs. 4a eine der in § 6 Abs. 2 FKG angeführten Methoden entsprechend anwenden; die Zustimmung zur Anwendung der in § 6 Abs. 2 Z 1 FKG genannten Methode darf nur erteilt werden, wenn Umfang und Niveau des integrierten Managements und der internen Kontrollen in Bezug auf die in den Konsolidierungskreis einbezogenen Unternehmen zufrieden stellend sind; die gewählte Methode ist auf Dauer anzuwenden;
 - 4c. bei Kreditinstituten, die den auf internen Ratings basierenden Ansatz gemäß § 22b anwenden, der Überhang der erwarteten Verlustbeträge gemäß § 22b Abs. 6 über die Wertberichtigungen und Rückstellungen;
@@ -2108,7 +2109,7 @@ je unter der Voraussetzung, dass sie einer gesetzlich anerkannten obligatorische
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 108/2007)
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40118562","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
+<!-- {"label":"§ 40a","id":"NOR40123881","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **Vereinfachte Sorgfaltspflichten gegenüber Kunden**
 § 40a. (1) Die Kredit- und Finanzinstitute können geringere Maßnahmen als die in § 40 Abs. 1 Z 1, 2 und 5 und Abs. 2 und 2a festgelegten Pflichten in den folgenden Fällen vorbehaltlich einer Beurteilung als geringes Risiko der Geldwäscherei und Terrorismusfinanzierung anwenden, wenn es sich bei dem Kunden um
@@ -2122,7 +2123,7 @@ je unter der Voraussetzung, dass sie einer gesetzlich anerkannten obligatorische
   - d) wenn diese entweder gegenüber einem Organ der Union oder den Behörden eines Mitgliedstaats rechenschaftspflichtig sind oder bei ihnen anderweitige Kontroll- und Gegenkontrollmechanismen zur Überprüfung ihrer Tätigkeit bestehen,
 handelt.
 (2) Abs. 1 findet auch Anwendung bei
-- 1. Kunden in Bezug auf elektronisches Geld (§ 2 Z 58), sofern der auf dem Datenträger gespeicherte Betrag – falls der Datenträger nicht wieder aufgeladen werden kann – nicht mehr als 150 Euro beträgt oder sofern – falls der Datenträger wieder aufgeladen werden kann – sich der in einem Kalenderjahr insgesamt abgewickelte Betrag auf maximal 2 500 Euro beschränkt, außer wenn ein Betrag von 1 000 Euro oder mehr in demselben Kalenderjahr von dem Inhaber nach § 6 E-Geldgesetz bzw. nach Art. 3 der Richtlinie 2000/46/EG rückgetauscht wird;
+- 1. Kunden in Bezug auf elektronisches Geld (E-Geld im Sinne von § 1 Abs. 1 E-Geldgesetz 2010), sofern der elektronisch auf dem Datenträger gespeicherte Betrag – falls der Datenträger nicht wieder aufgeladen werden kann – nicht mehr als 250 Euro oder bei Zahlungsvorgängen innerhalb Österreichs nicht mehr als 500 Euro beträgt oder sofern – falls der Datenträger wieder aufgeladen werden kann – sich der in einem Kalenderjahr insgesamt abgewickelte Betrag auf nicht mehr als 2 500 Euro beläuft, außer wenn ein Betrag von 1 000 Euro oder mehr in demselben Kalenderjahr auf Antrag des E-Geld-Inhabers gemäß §§ 18 und 19 E-Geldgesetz 2010 erstattet wird;
 - 2. Schulsparen mit der Maßgabe, dass die Mitwirkung des gesetzlichen Vertreters bei der Identifizierung des Schülers nicht erforderlich ist, und dass, sofern nicht § 40 Abs. 1, 2 oder Abs. 2a zur Gänze angewendet werden,
   - a) bei Sparbüchern, die jeweils für den einzelnen Minderjährigen eröffnet werden, die Identifizierung durch den Schüler selbst im Beisein einer Lehrperson oder treuhändig durch eine Lehrperson erfolgen kann, wobei die Identifikationsdaten der Schüler anhand ihrer Schülerausweise, Kopien der Schülerausweise oder einer Liste mit den Namen, Geburtsdaten und Adressen der betreffenden Schüler vom Kreditinstitut festgestellt werden können;
   - b) bei Klassen-Sammelsparbüchern die Identifizierung der aus der Spareinlage berechtigten minderjährigen Schüler durch eine Lehrperson als Treuhänder anhand einer Liste mit den Namen, Geburtsdaten und Adressen der betreffenden Schüler erfolgen kann.
@@ -2619,10 +2620,10 @@ Z 4 und 7 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zus
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40120631","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 69","id":"NOR40123882","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **XIV. Aufsicht**
-§ 69. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMSVG, des Immobilien-Investmentfondgesetzes und des Finanzkonglomerategesetzes durch
+§ 69. (1) Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des BMSVG, des Immobilien-Investmentfondgesetzes und des Finanzkonglomerategesetzes durch
 - 1. Kreditinstitute gemäß § 1 Abs. 1,
 - 2. Kreditinstitute gemäß § 1 Abs. 1, die im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in anderen Mitgliedstaaten tätig werden, nach Maßgabe des § 16 Abs. 1,
 - 3. in einem Mitgliedstaat zugelassene Kreditinstitute im Sinne von Art. 4 Nummer 1 der Richtlinie 2006/48/EG, die ihren Sitz in dem betreffenden Mitgliedstaat haben und im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in Österreich tätig werden, nach Maßgabe des § 15,
@@ -2836,7 +2837,7 @@ diese Informationen sind vom übergeordneten Kreditinstitut für den Konzern im 
 (8) Die Meldungen gemäß den Abs. 1 bis 5 sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Die Übermittlung hat bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen zu entsprechen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40120636","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 75","id":"NOR40123893","since":"2011-04-30","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 **Großkreditmeldung**
 § 75. (1) Jedes Kreditinstitut, dessen Forderungen gemäß Z 1 unter Abzug von kurzfristigen Interbankforderungen gegenüber einem Schuldner den Betrag von insgesamt mindestens 350 000 Euro oder Euro-Gegenwert erreichen, hat der Oesterreichischen Nationalbank monatlich zu melden:
@@ -3242,13 +3243,13 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40118796","since":"2011-01-01","amended_by":"BGBl. I Nr. 37/2010"} -->
+<!-- {"label":"§ 93","id":"NOR40123884","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
 
 **XIX. Einlagensicherung und Anlegerentschädigung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen oder sicherungspflichtige Wertpapierdienstleistungen gemäß Abs. 2a durchführen, haben der Sicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Sicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2 und zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen gemäß Abs. 2a; § 7 Abs. 2 ist anzuwenden.
 (2) Sicherungspflichtige Einlagen sind:
 - 1. Einlagen gemäß § 1 Abs. 1 Z 1 und 12,
-- 2. Guthaben, die sich aus auf einem Konto verbliebenen Beträgen oder aus Zwischenpositionen im Rahmen von Bankgeschäften ergeben und vom Kreditinstitut nach den geltenden gesetzlichen und vertraglichen Bestimmungen zurückzuzahlen sind, sowie
+- 2. Guthaben, die sich aus auf einem Konto verbliebenen Beträgen oder aus Zwischenpositionen im Rahmen von Bankgeschäften, der Erbringung von Zahlungsdiensten oder der Ausgabe von E-Geld ergeben und vom Kreditinstitut nach den geltenden gesetzlichen und vertraglichen Bestimmungen zurückzuzahlen sind, sowie
 - 3. Forderungen, die vom Kreditinstitut durch Ausstellung einer Urkunde verbrieft sind, ausgenommen Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen.
 (2a) Sicherungspflichtige Wertpapierdienstleistungen sind:
 - 1. Das Depotgeschäft (§ 1 Abs. 1 Z 5),
@@ -3821,7 +3822,7 @@ Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40124824","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
+<!-- {"label":"§ 105","id":"NOR40124641","since":"2011-04-30","amended_by":"BGBl. I Nr. 118/2010"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
