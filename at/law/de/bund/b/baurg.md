@@ -92,12 +92,12 @@ Bei der Exekution auf ein mit Baurecht belastetes Grundstück sind die Vorschrif
 Die bestehenden Vorschriften über die Benützung der Unter- und Oberfläche eines Grundstückes bleiben unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12035387","since":"1990-07-01","amended_by":"BGBl. Nr. 258/1990"} -->
+<!-- {"label":"§ 13","id":"NOR40125018","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 II. Verfahren.
-§13.
-(1) Wenn dem Ansuchen um Eintragung des Baurechtes nach dem Grundbuchsstand und den vorliegenden Urkunden stattgegeben werden kann, ist es zunächst im Grundbuch anzumerken. Diese Anmerkung hat die Wirkungen einer Anmerkung der Rangordnung nach §§53 bis 56 des allgemeinen Grundbuchsgesetzes.
-(2) Zugleich sind die zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge, Vermögensübertragungsgebühren und sonstigen öffentlichen Abgaben berufenen Organe, soweit diese Abgaben ein Vorzugsrecht vor den im Grundbuch eingetragenen Pfandrechten genießen, aufzufordern, ihre Ansprüche binnen 14 Tagen bei Gericht anzumelden, widrigens sie dem einzutragenden Baurecht im Range nachstehen würden. Die Aufzufordernden sind in dem Gesuch um Eintragung des Baurechtes anzugeben. Der Beschluß ist den Aufgeforderten zu eigenen Handen zuzustellen.
+§ 13.
+(1) Wenn dem Ansuchen um Eintragung des Baurechtes nach dem Grundbuchsstand und den vorliegenden Urkunden stattgegeben werden kann, ist es zunächst im Grundbuch anzumerken. Diese Anmerkung hat die Wirkungen einer Anmerkung der Rangordnung nach §§ 53 bis 56 des allgemeinen Grundbuchsgesetzes.
+(2) Zugleich sind die zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge, Vermögensübertragungsgebühren und sonstigen öffentlichen Abgaben berufenen Organe, soweit diese Abgaben ein Vorzugsrecht vor den im Grundbuch eingetragenen Pfandrechten genießen, aufzufordern, ihre Ansprüche binnen 14 Tagen bei Gericht anzumelden, widrigens sie dem einzutragenden Baurecht im Range nachstehen würden. Die Aufzufordernden sind in dem Gesuch um Eintragung des Baurechtes anzugeben. Der Beschluss ist den Aufgeforderten mit Zustellnachweis zuzustellen. Die Zustellung an einen Ersatzempfänger ist zulässig.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12023185","since":"1912-06-15"} -->
