@@ -95,14 +95,13 @@ language_status: "official"
 (2) Der Rechtspfleger hat gegen seine Entscheidungen erhobene Rechtsmittel, vorbehaltlich des § 11 Abs. 2, dem Richter ohne Aufschub mit allen für die Beurteilung des Rechtsmittels erforderlichen Akten und mit einem Vorlagebericht vorzulegen. Sind für die Entscheidung über das Rechtsmittel Zwischenerhebungen erforderlich, so hat sie der Rechtspfleger durchzuführen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40047200","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40124546","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Anfechtbarkeit der Entscheidungen des Rechtspflegers**
 § 11. (1) Die Entscheidungen des Rechtspflegers können wie die des Richters angefochten werden.
 (1a) Die in Verfahrensbestimmungen einem Richter eingeräumte Befugnis, einem Rechtsmittel gegen seine Entscheidung selbst stattzugeben, steht sinngemäß auch dem Rechtspfleger zu.
 (2) Über Rechtsbehelfe und nicht aufsteigende Rechtsmittel, mit Ausnahme der Vorstellung nach § 12, kann der Rechtspfleger entscheiden.
-(3) Anderen Rechtsmitteln kann der Richter stattgeben; in diesem Fall sind auf den Kostenersatz die für das Rechtsmittelverfahren geltenden Vorschriften anzuwenden.
-(4) Findet der Richter, daß dem Rechtsmittel nicht oder nur teilweise Folge zu geben wäre, so ist das Rechtsmittel dem Rechtsmittelgericht mit dem Vorlagebericht des Rechtspflegers vorzulegen. Soweit es der Richter für erforderlich erachtet, kann er den Vorlagebericht durch die Angabe der Gründe, weshalb er dem Rechtsmittel nicht stattgegeben hat, ergänzen.
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12033905","since":"1986-01-01"} -->
@@ -228,11 +227,11 @@ language_status: "official"
 - 7. die Belehrung von Minderjährigen über das Unrecht strafbarer Handlungen und deren mögliche Folgen auf Grund von durch die Staatsanwaltschaft zurückgelegten und dem Pflegschaftsgericht übermittelten Anzeigen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12033913","since":"1986-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40124547","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Wirkungskreis in Angelegenheiten des Gerichtserlages und der Einziehung gerichtlicher Verwahrnisse**
 § 20. (1) Der Wirkungskreis in Angelegenheiten des Gerichtserlages umfaßt die Geschäfte der gerichtlichen Hinterlegung nach § 1425 ABGB im Verfahren außer Streitsachen.
-(2) Der Wirkungskreis in Angelegenheiten der Einziehung gerichtlicher Verwahrnisse umfaßt die Geschäfte nach den §§ 8 bis 10 des Bundesgesetzes vom 26. November 1963, BGBl. Nr. 281, über die Einziehung gerichtlicher Verwahrnisse und die damit zusammenhängenden Verfügungen nach dem genannten Bundesgesetz.
+(2) Der Wirkungskreis in Angelegenheiten der Einziehung gerichtlicher Verwahrnisse nach dem Verwahrungs- und Einziehungsgesetz (VerwEinzG), BGBl. I Nr. 111/2010 Art. 36, umfasst die Einziehung von Verwahrnissen, deren Wert 10 000 Euro nicht übersteigt, und die damit zusammenhängenden Verfügungen nach dem genannten Bundesgesetz.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12033914","since":"1986-01-01"} -->
