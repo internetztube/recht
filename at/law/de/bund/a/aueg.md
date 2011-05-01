@@ -13,28 +13,30 @@ language_status: "official"
 # Arbeitskräfteüberlassungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40068658","since":"2005-08-20","amended_by":"BGBl. I Nr. 104/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40127946","since":"2011-05-01","amended_by":"BGBl. I Nr. 24/2011"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für die Beschäftigung von Arbeitskräften, die zur Arbeitsleistung an Dritte überlassen werden.
-(2) Ausgenommen vom Geltungsbereich der Abschnitte II bis IV dieses Gesetzes ist
-- 1. die Überlassung von Arbeitskräften durch den Bund, ein Land, eine Gemeinde oder einen Gemeindeverband;
-- 2. die Überlassung von land- und forstwirtschaftlichen Arbeitskräften;
-- 3. die Überlassung von Arbeitskräften durch Erzeuger, Verkäufer oder Vermieter von technischen Anlagen oder Maschinen, wenn
+(2) Ausgenommen vom Geltungsbereich der Abschnitte II bis IV dieses Bundesgesetzes ist
+- 1. die Überlassung von Arbeitskräften durch den Bund, ein Land, eine Gemeinde oder einen Gemeindeverband und
+- 2. die Überlassung von Arbeitskräften, die dem Landarbeitsgesetz 1984, BGBl. Nr. 287, unterliegen.
+(3) Ausgenommen vom Geltungsbereich der §§ 10 bis 16a dieses Bundesgesetzes ist die Überlassung von Arbeitskräften zwischen inländischen Unternehmen, wenn eine der folgenden Voraussetzungen vorliegt:
+- 1. die vorübergehende Überlassung von Arbeitskräften an Beschäftiger, welche die gleiche Erwerbstätigkeit wie der Überlasser ausüben, unter der Voraussetzung, dass der Charakter des Betriebes des Überlassers gewahrt bleibt, bis zur Höchstdauer von sechs Monaten im Kalenderjahr, wobei auch die Zeiten nacheinander folgender Überlassungen verschiedener Arbeitskräfte zusammenzuzählen sind (§ 135 Abs. 2 Z 1 der Gewerbeordnung 1994, BGBl. Nr. 194);
+- 2. die Überlassung von Arbeitskräften durch Erzeuger, Verkäufer oder Vermieter von technischen Anlagen oder Maschinen, wenn
   - a) zur Inbetriebnahme, Wartung oder Reparatur von technischen Anlagen oder Maschinen oder
   - b) zur Einschulung von Arbeitnehmern des Beschäftigers
-die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert der Sachleistung überwiegt;
-- 4. die Überlassung von Arbeitskräften innerhalb einer Arbeitsgemeinschaft oder bei der betrieblichen Zusammenarbeit
+die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert der Sachleistung überwiegt (§ 135 Abs. 2 Z 2 der Gewerbeordnung 1994);
+- 3. die Überlassung von Arbeitskräften innerhalb einer Arbeitsgemeinschaft oder bei der betrieblichen Zusammenarbeit
   - a) zur Erfüllung gemeinsam übernommener Aufträge oder
   - b) zum Zwecke des Erfahrungsaustausches, der Forschung und Entwicklung, der Ausbildung, der Betriebsberatung oder der Überwachung oder
-  - c) in Form einer Kanzlei- oder Praxisgemeinschaft;
-- 5. die Überlassung von Arbeitskräften zwischen Konzernunternehmen innerhalb eines Konzerns im Sinne des § 15 des Aktiengesetzes 1965, BGBl. Nr. 98, und des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, sofern der Sitz und der Betriebsstandort beider Konzernunternehmen innerhalb des EWR liegt und die Überlassung nicht zum Betriebszweck des überlassenden Unternehmens gehört;
-- 6. die Überlassung von Arbeitskräften im Rahmen sozialer Dienste öffentlicher oder öffentlich geförderter Einrichtungen;
-- 7. die Überlassung von Arbeitskräften bei der Entwicklungshilfe nach dem Entwicklungshilfegesetz, BGBl. Nr. 474/1974.
-(3) Der Abschnitt III (§§ 10 bis 14) dieses Bundesgesetzes ist nur auf die reglementierte Überlassung von Arbeitskräften (§ 94 Z 72 der Gewerbeordnung 1994, BGBl. Nr. 194) anzuwenden.
-(4) § 10 Abs. 1, 3 und 4 sowie § 10a sind jedoch bei Überlassung von Arbeitskräften zwischen Konzernunternehmen (Abs. 1 Z 5) anzuwenden, sofern die Überlassung nicht nur vorübergehend erfolgt.
+  - c) in Form einer Kanzlei- oder Praxisgemeinschaft (§ 135 Abs. 2 Z 3 der Gewerbeordnung 1994);
+- 4. die vorübergehende Überlassung von Arbeitskräften zwischen Konzernunternehmen innerhalb eines Konzerns im Sinne des § 15 des Aktiengesetzes 1965, BGBl. Nr. 98, und des § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, sofern der Sitz und der Betriebsstandort beider Konzernunternehmen innerhalb des Bundesgebietes liegt und die Überlassung nicht zum Betriebszweck des überlassenden Unternehmens gehört.
+(4) Ausgenommen vom Geltungsbereich der §§ 10 bis 16a dieses Bundesgesetzes ist weiters
+- 1. die Überlassung von Arbeitskräften im Rahmen eines öffentlichen oder von öffentlichen Stellen geförderten spezifischen beruflichen Ausbildungs-, Eingliederungs- und Umschulungsprogramms und
+- 2. die Überlassung von Arbeitskräften im Rahmen der Entwicklungshilfe nach dem Entwicklungshelfergesetz, BGBl. I Nr. 574/1983.
+(5) Dieses Bundesgesetz gilt unbeschadet des auf das Arbeitsverhältnis sonst anzuwendenden Rechts auch für aus dem Europäischen Wirtschaftsraum (EWR) oder aus Drittstaaten überlassene Arbeitskräfte. Die Überlassung von Arbeitskräften aus der Schweiz ist wie die Überlassung aus dem EWR zu behandeln.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12103807","since":"1988-07-01"} -->
@@ -225,19 +227,21 @@ des Betriebes zulässig ist;
 § 16a. Auf Überlassungen innerhalb des Europäischen Wirtschaftsraumes (EWR) ist § 16 nicht anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40068660","since":"2005-09-01","amended_by":"BGBl. I Nr. 104/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40127947","since":"2011-05-01","amended_by":"BGBl. I Nr. 24/2011"} -->
 
 **Anzeigepflicht**
-§ 17. (1) Der Überlasser, der gemäß § 135 Abs. 2 Z 1 der Gewerbeordnung 1994 (GewO) kein reglementiertes Gewerbe gemäß § 94 Z 72 GewO ausübt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates der zuständigen Gewerbebehörde anzuzeigen.
-(2) Der Überlasser hat bei bewilligungsfreier Überlassung von Arbeitskräften vom Ausland nach Österreich die grenzüberschreitende Überlassung der zuständigen Gewerbebehörde vor der Arbeitsaufnahme in Österreich anzuzeigen.
-(3) Die Anzeige gemäß Abs. 2 hat folgende Angaben zu enthalten:
+§ 17. (1) Der Überlasser, der gemäß § 135 Abs. 2 Z 1 der Gewerbeordnung 1994 (GewO) kein reglementiertes Gewerbe gemäß § 94 Z 72 GewO ausübt, hat die Überlassung von Arbeitskräften spätestens bis zum Ablauf des auf die erstmalige Überlassung folgenden Monates der zuständigen Gewerbebehörde zu melden.
+(2) Der Überlasser hat bei bewilligungsfreier Überlassung von Arbeitskräften vom Ausland nach Österreich die grenzüberschreitende Überlassung spätestens eine Woche vor der Arbeitsaufnahme in Österreich der Zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung (nach dem AuslBG und dem AVRAG) des Bundesministeriums für Finanzen zu melden. In Katastrophenfällen, bei unaufschiebbaren Arbeiten und bei kurzfristig zu erledigenden Aufträgen ist die Meldung unverzüglich vor Arbeitsaufnahme zu erstatten.
+(3) Die Meldung gemäß Abs. 2 hat folgende Angaben zu enthalten:
 - 1. Name und Anschrift des Beschäftigers,
-- 2. Namen, Geburtsdaten und Sozialversicherungsnummern der überlassenen Arbeitskräfte,
+- 2. Namen, Geburtsdaten und Staatsangehörigkeit der überlassenen Arbeitskräfte,
 - 3. Beginn und voraussichtliche Dauer der Beschäftigung beim Beschäftiger,
-- 4. Höhe des den einzelnen Arbeitskräften gebührenden Entgelts,
+- 4. Höhe des jeder einzelnen Arbeitskraft gebührenden Entgelts,
 - 5. Orte der Beschäftigung und
 - 6. Art der Tätigkeit und Verwendung der einzelnen Arbeitskräfte.
-Die zuständige Gewerbebehörde hat, sofern es sich um Bautätigkeiten handelt, eine Abschrift der Meldung der Bauarbeiter- Urlaubs- und Abfertigungskasse zu übermitteln.
+(4) Die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung hat die Meldungen gemäß Abs. 2 der zuständigen Gewerbebehörde zu übermitteln.
+(5) Die gemäß Abs. 1 und 2 zuständigen Behörden haben, sofern es sich um Bautätigkeiten handelt, die Meldungen der Bauarbeiter- Urlaubs- und Abfertigungskasse zu übermitteln.
+(6) Sofern dies technisch möglich ist, haben die Meldungen elektronisch zu erfolgen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40032728","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
@@ -255,10 +259,10 @@ Die zuständige Gewerbebehörde hat, sofern es sich um Bautätigkeiten handelt, 
 (2) Über diese Anträge sowie über den Widerruf der Bewilligung und über die Untersagung der Überlassung von Arbeitskräften entscheidet die zuständige Gewerbebehörde nach Anhörung der gesetzlichen Interessenvertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer sowie im Falle der Untersagung der Überlassung von Arbeitskräften überdies des zuständigen Arbeitsinspektorates oder der sonst zur Wahrnehmung des Arbeitnehmerschutzes zuständigen Behörde.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40029993","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 20","id":"NOR40127948","since":"2011-05-01","amended_by":"BGBl. I Nr. 24/2011"} -->
 
 **Überwachung und Auskunftspflicht**
-§ 20. (1) Der Bundesminister für Wirtschaft und Arbeit und die Gewerbebehörden sowie hinsichtlich der dem Arbeitnehmerschutz dienenden Bestimmungen die Arbeitsinspektorate und die sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden und hinsichtlich der sozialversicherungsrechtlichen Bestimmungen die Träger der Sozialversicherung sind zuständig, die Einhaltung der Vorschriften dieses Bundesgesetzes zu überwachen.
+§ 20. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz, die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung und die Gewerbebehörden sowie hinsichtlich der dem Arbeitnehmerschutz dienenden Bestimmungen die Arbeitsinspektorate und die sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörden und hinsichtlich der sozialversicherungsrechtlichen Bestimmungen die Träger der Sozialversicherung sind zuständig, die Einhaltung der Vorschriften dieses Bundesgesetzes zu überwachen.
 (2) Die Überlasser und die Beschäftiger von Arbeitskräften haben den im Abs. 1 genannten zuständigen Behörden und Sozialversicherungsträgern auf deren Verlangen
 - 1. alle für eine Überprüfung erforderlichen Auskünfte zu erteilen,
 - 2. die hiefür benötigten Unterlagen zur Einsicht vorzulegen und
