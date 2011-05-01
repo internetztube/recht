@@ -3173,6 +3173,12 @@ In Ansehung der Ertheilung von Ausfertigungen und Auszügen, dann der Berichtigu
 (1) Wer eine Klage zu erheben beabsichtigt, ist berechtigt, vor deren Einbringung bei dem Bezirksgerichte des Wohnsitzes des Gegners dessen Ladung zum Zwecke des Vergleichsversuches zu beantragen. An Orten, an welchen mehrere Bezirksgerichte bestehen, kann eine solche Ladung außerdem an alle Personen ergehen, die an diesem Orte, wenngleich außerhalb des Sprengels des zuständigen Bezirksgerichtes, ihren Wohnsitz haben.
 (2) Gegen die Entscheidung über einen solchen Antrag ist ein Rechtsmittel nicht zulässig.
 
+## § 433a
+<!-- {"label":"§ 433a","id":"NOR40128366","since":"2011-05-01","amended_by":"BGBl. I Nr. 21/2011"} -->
+
+**Mediationsvergleich**
+§ 433a. Über den Inhalt der in einem Mediationsverfahren über eine Zivilsache erzielten schriftlichen Vereinbarung kann vor jedem Bezirksgericht ein gerichtlicher Vergleich geschlossen werden.
+
 ## § 434
 <!-- {"label":"§ 434","id":"NOR40030263","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
@@ -4662,12 +4668,11 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40128066","since":"2011-05-01"} -->
 
-**Artikel 5**
-**Schlussbestimmungen, Inkrafttreten und Vollziehung**
-**(Anm.: aus BGBl. I Nr. 137/2009, zu RGBl. Nr. 113/1895)**
-- 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-- 2. Art. 2 (Änderung der Zivilprozessordnung) tritt mit 1. Juli 2010 in Kraft.
-- 3. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
+**Artikel V**
+**Inkrafttreten und Vollziehung**
+**(Anm.: aus BGBl. I Nr. 21/2011, zu § 433a, RGBl. Nr. 113/1895)**
+(1) Art. III (ZPO) dieses Bundesgesetzes tritt mit 1. Mai 2011 in Kraft. § 433a ZPO ist auf Vereinbarungen anzuwenden, die nach dem 30. April 2011 abgeschlossen werden.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
 
 ## Art. 5 § 2
 <!-- {"label":"Art. 5 § 2","id":"NOR12160249","since":"1987-01-01"} -->
