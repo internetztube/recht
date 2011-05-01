@@ -62,18 +62,18 @@ language_status: "official"
 (2) Niemand darf wegen der Durchführung einer den Bestimmungen dieses Bundesgesetzes entsprechenden medizinisch unterstützten Fortpflanzung, der Mitwirkung daran oder wegen der Weigerung, eine solche medizinisch unterstützte Fortpflanzung durchzuführen oder daran mitzuwirken, in welcher Art immer benachteiligt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12036054","since":"1992-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40124517","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Beratung**
 § 7. (1) Der Arzt hat vor der Durchführung einer medizinisch unterstützten Fortpflanzung die Ehegatten oder Lebensgefährten über die Methode sowie über die möglichen Folgen und Gefahren der Behandlung für die Frau und das gewünschte Kind eingehend aufzuklären und zu beraten.
 (2) Der Arzt hat eine psychologische Beratung oder eine psychotherapeutische Betreuung der Ehegatten oder Lebensgefährten zu veranlassen, sofern diese eine solche nicht ablehnen.
-(3) Einer medizinisch unterstützten Fortpflanzung hat bei Lebensgefährten in jedem Fall, bei Ehegatten nur, wenn der Samen eines Dritten verwendet wird, eine eingehende Beratung durch ein Gericht oder einen Notar über die rechtlichen Folgen der Zustimmung (§ 8) voranzugehen.
+(3) Einer medizinisch unterstützten Fortpflanzung hat bei Lebensgefährten in jedem Fall, bei Ehegatten nur, wenn der Samen eines Dritten verwendet wird, eine eingehende Beratung durch einen Notar über die rechtlichen Folgen der Zustimmung (§ 8) voranzugehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40059101","since":"2004-12-31","amended_by":"BGBl. I Nr. 163/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40124518","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Zustimmung**
-§ 8. (1) Eine medizinisch unterstützte Fortpflanzung darf bei Ehegatten nur mit deren schriftlicher Zustimmung durchgeführt werden; bei Lebensgefährten muß die Zustimmung in Form eines gerichtlichen Protokolls oder eines Notariatsakts erteilt werden. Bei Verwendung von Samen eines Dritten bedarf die Zustimmung zu dieser Methode stets eines gerichtlichen Protokolls oder eines Notariatsakts.
+§ 8. (1) Eine medizinisch unterstützte Fortpflanzung darf bei Ehegatten nur mit deren schriftlicher Zustimmung durchgeführt werden; bei Lebensgefährten muß die Zustimmung in Form eines Notariatsakts erteilt werden. Bei Verwendung von Samen eines Dritten bedarf die Zustimmung zu dieser Methode stets eines Notariatsakts.
 (2) Handlungsunfähige können die Zustimmung nicht erklären. Ein beschränkt Handlungsfähiger hat seine Zustimmung selbst zu erklären; sie bedarf der Einwilligung seines gesetzlichen Vertreters. Auch für die Einwilligung gelten die Formvorschriften des Abs. 1.
 (3) Die Erklärung hat zu enthalten:
 - 1. die ausdrückliche Zustimmung (Einwilligung) zur Durchführung der medizinisch unterstützten Fortpflanzung;
