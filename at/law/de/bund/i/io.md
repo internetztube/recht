@@ -704,12 +704,12 @@ Soll gleichzeitig mit der Eröffnung des Insolvenzverfahrens über das Vermögen
 (5) Die Insolvenzgläubiger können Schadenersatzansprüche wegen einer Verschlechterung der Insolvenzquote infolge einer Verletzung der Verpflichtung nach Abs. 2 erst nach Rechtskraft der Aufhebung des Insolvenzverfahrens geltend machen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40117930","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 70","id":"NOR40124529","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Antrag eines Gläubigers**
-**§70.**
-(1) Auf Antrag eines Gläubigers ist das Insolvenzverfahren unverzüglich zu eröffnen, wenn er glaubhaft macht, dass er eine - wenngleich nicht fällige - Insolvenzforderung oder Forderung aus einer Eigenkapital ersetzenden Leistung hat und dass der Schuldner zahlungsunfähig ist.
-(2) Der Antrag ist dem Schuldner zu eigenen Handen zuzustellen. Eine Belehrung über die Eröffnung eines Sanierungsverfahrens bei rechtzeitiger Vorlage eines Sanierungsplans ist anzuschließen. Das Gericht hat den Schuldner und sonstige Auskunftspersonen (§254 Abs.5) zu vernehmen, wenn es rechtzeitig möglich ist; jedoch ist der Antrag ohne Anhörung sofort abzuweisen, wenn er offenbar unbegründet ist, insbesondere, wenn die Glaubhaftmachung nicht erbracht ist, oder wenn er offenbar missbräuchlich gestellt ist. Zur Vernehmung bestimmte Tagsatzungen dürfen nur von Amts wegen und nicht zum Zwecke des Abschlusses von Ratenvereinbarungen erstreckt werden.
+**§ 70.**
+(1) Auf Antrag eines Gläubigers ist das Insolvenzverfahren unverzüglich zu eröffnen, wenn er glaubhaft macht, dass er eine wenngleich nicht fällige Insolvenzforderung oder Forderung aus einer Eigenkapital ersetzenden Leistung hat und dass der Schuldner zahlungsunfähig ist.
+(2) Der Antrag ist dem Schuldner zuzustellen. Eine Belehrung über die Eröffnung eines Sanierungsverfahrens bei rechtzeitiger Vorlage eines Sanierungsplans ist anzuschließen. Das Gericht hat den Schuldner und sonstige Auskunftspersonen (§ 254 Abs. 5) zu vernehmen, wenn es rechtzeitig möglich ist; jedoch ist der Antrag ohne Anhörung sofort abzuweisen, wenn er offenbar unbegründet ist, insbesondere, wenn die Glaubhaftmachung nicht erbracht ist, oder wenn er offenbar missbräuchlich gestellt ist. Zur Vernehmung bestimmte Tagsatzungen dürfen nur von Amts wegen und nicht zum Zwecke des Abschlusses von Ratenvereinbarungen erstreckt werden.
 (3) Ein vom Gläubiger zurückgezogener Antrag auf Eröffnung des Insolvenzverfahrens kann unter Berufung auf dieselbe Forderung nicht vor Ablauf von sechs Monaten erneuert werden.
 (4) Bei der Entscheidung über den Antrag auf Eröffnung eines Insolvenzverfahrens ist nicht zu berücksichtigen, daß der Gläubiger den Antrag auf Eröffnung eines Insolvenzverfahrens zurückgezogen hat oder daß die Forderung des Gläubigers nach dem Antrag auf Eröffnung eines Insolvenzverfahrens befriedigt worden ist. Wenn der Schuldner eine solche Befriedigung oder das Vorliegen einer Stundungsvereinbarung mit dem Gläubiger bescheinigt, so reicht dies allein nicht aus, um das Vorliegen der Zahlungsunfähigkeit zu entkräften. Weist das Gericht den Antrag auf Eröffnung eines Insolvenzverfahrens dennoch ab, so ist der Beschluß auch den bevorrechteten Gläubigerschutzverbänden zuzustellen.
 
@@ -2862,17 +2862,17 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 82 bis 
 (4) Durch einen Bevollmächtigten seiner gesetzlichen Interessenvertretung oder seiner freiwilligen kollektivvertragsfähigen Berufsvereinigung kann sich ein Gläubiger im gleichen Umfang wie durch einen bevorrechteten Gläubigerschutzverband vertreten lassen, wenn ein Rechtsstreit über die Forderung eine Arbeitsrechtssache nach § 50 ASGG wäre.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40118046","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 254","id":"NOR40124530","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§254. (1) Nicht anzuwenden sind die Bestimmungen über
+§ 254. (1) Nicht anzuwenden sind die Bestimmungen über
 - 1. die Prozesskosten,
 - 2. das Erfordernis einer Sicherheitsleistung,
 - 3. das Ruhen des Verfahrens,
-- 4. die verhandlungsfreie Zeit,
-- 5. die Zustellung zwischen Rechtsanwälten nach §112 ZPO bei schriftlichen Forderungsanmeldungen und Anträgen auf Abschluss eines Sanierungsplans und
-- 6. die Vertretung durch Rechtsanwälte, soweit §253 Abs.3 vierter Satz nichts anderes bestimmt.
-(2) Anträge können durch Schriftsatz angebracht oder mündlich zu Protokoll erklärt werden. §§432 und 435 ZPO sind anzuwenden.
-(3) Für mündliche Verhandlungen gilt §59 EO.
+- 4. die Hemmung von Fristen und die Erstreckung von Tagsatzungen nach § 222 ZPO,
+- 5. die Zustellung zwischen Rechtsanwälten nach § 112 ZPO bei schriftlichen Forderungsanmeldungen und Anträgen auf Abschluss eines Sanierungsplans und
+- 6. die Vertretung durch Rechtsanwälte, soweit § 253 Abs. 3 vierter Satz nichts anderes bestimmt.
+(2) Anträge können durch Schriftsatz angebracht oder mündlich zu Protokoll erklärt werden. §§ 432 und 435 ZPO sind anzuwenden.
+(3) Für mündliche Verhandlungen gilt § 59 EO.
 (4) Die gerichtlichen Entscheidungen können, soweit dieses Bundesgesetz nichts anderes bestimmt, ohne vorhergehende mündliche Verhandlung ergehen.
 (5) Das Gericht hat alle für seine Beurteilung erheblichen Tatsachen von Amts wegen zu erheben und festzustellen; es hat hiezu alle geeigneten Erhebungen, insbesondere durch Vernehmung von Auskunftspersonen, zu pflegen und Beweise aufzunehmen. Auskunftsperson kann auch jedes im Unternehmen errichtete Organ der Belegschaft sein; die Bestimmungen über die Vertretung solcher Organe in gerichtlichen Verfahren sind anzuwenden.
 (6) Gerichtliche Verfügungen sind vollstreckbar.
