@@ -200,10 +200,10 @@ language_status: "official"
 § 22. Die Bestimmungen der Zivilprozessordnung über Protokolle, Akten sowie die Sitzungspolizei, Beleidigungen in Schriftsätzen und über Strafen sind sinngemäß anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40046651","since":"2005-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40124990","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Fristen**
-§23. (1) Die Bestimmungen der Zivilprozessordnung über die Fristen, ausgenommen diejenigen über die Unterbrechung durch die verhandlungsfreie Zeit, sind sinngemäß anzuwenden.
+§ 23. (1) Die Bestimmungen der Zivilprozessordnung über die Fristen, ausgenommen § 222 ZPO, sind sinngemäß anzuwenden.
 (2) Die Fristen für die Einbringung und Beantwortung eines Rechtsmittels und die Anbringung eines Abänderungsantrags sind Notfristen.
 
 ## § 24
@@ -393,12 +393,12 @@ language_status: "official"
 (3) Nach Ablauf der Rekursfrist können Beschlüsse angefochten werden, wenn ihre Abänderung oder Aufhebung mit keinem Nachteil für eine andere Person verbunden ist.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40046675","since":"2005-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40124992","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Form und Inhalt des Rekurses**
-§47. (1) Der Rekurs ist durch Überreichung eines Schriftsatzes beim Gericht erster Instanz zu erheben; er kann von Parteien, die nicht durch einen Rechtsanwalt oder einen Notar vertreten sind, auch mündlich zu Protokoll erklärt werden.
+§ 47. (1) Der Rekurs ist durch Überreichung eines Schriftsatzes beim Gericht erster Instanz zu erheben; er kann nicht zu gerichtlichem Protokoll erklärt werden.
 (2) Der Rekurs hat neben den allgemeinen Erfordernissen eines Anbringens die Bezeichnung des Beschlusses zu enthalten, gegen den er erhoben wird.
-(3) Der Rekurs muss kein bestimmtes Begehren enthalten, aber hinreichend erkennen lassen, aus welchen Gründen sich die Partei beschwert erachtet und welche andere Entscheidung sie anstrebt (Rekursbegehren); im Zweifel gilt der Beschluss, gegen den Rekurs erhoben worden ist, als zur Gänze angefochten. §9 ist nicht anzuwenden.
+(3) Der Rekurs muss kein bestimmtes Begehren enthalten, aber hinreichend erkennen lassen, aus welchen Gründen sich die Partei beschwert erachtet und welche andere Entscheidung sie anstrebt (Rekursbegehren); im Zweifel gilt der Beschluss, gegen den Rekurs erhoben worden ist, als zur Gänze angefochten. § 9 ist nicht anzuwenden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40046676","since":"2005-01-01"} -->
