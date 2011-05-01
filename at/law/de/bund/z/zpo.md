@@ -412,7 +412,7 @@ Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung 
 (2) Bei der mündlichen Verkündung des Urtheiles oder eines die Verpflichtung zum Kostenersatze aussprechenden Beschlusses kann jedoch in allen Fällen, in welchen das Urtheil oder der Beschluss noch schriftlich auszufertigen sind, die Festsetzung des Kostenbetrages dieser schriftlichen Ausfertigung vorbehalten werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40124562","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 54","id":"NOR40124580","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 §. 54.
 (1) Die Partei, welche Kostenersatz anspricht, hat bei sonstigem Verluste des Ersatzanspruches das Verzeichnis der Kosten sammt den zur Bescheinigung der Ansätze und Angaben dieses Verzeichnisses etwa erforderlichen Belegen vor Schluss der der Entscheidung über den Kostenersatzanspruch (§. 52) unmittelbar vorangehenden Verhandlung, wenn aber die Beschlussfassung ohne vorgängige Verhandlung erfolgen soll, bei ihrer Einvernehmung oder gleichzeitig mit dem der Beschlussfassung zu unterziehenden Antrage dem Gerichte zu übergeben.
@@ -715,11 +715,11 @@ Ein die Stelle des Schriftsatzes versehendes protokollarisches Anbringen ist nac
 Gegen eine Partei, welche die dem Gerichte schuldige Achtung in einem Schriftsatze durch beleidigende Ausfälle verletzt oder welche in einem Schriftsatze den Gegner, einen Vertreter, Bevollmächtigten, Zeugen oder Sachverständigen beleidigt, kann unbeschadet der deshalb etwa eintretenden strafgerichtlichen Verfolgung vom Gerichte eine Ordnungsstrafe verhängt werden.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12020220","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+<!-- {"label":"§ 87","id":"NOR40124563","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Zweiter Titel.
+**Zweiter Titel.**
 **Zustellungen.**
-§87. (1) Soweit dieses Gesetz nicht anderes vorsieht, ist von Amts wegen nach dem Zustellgesetz, BGBl. Nr.200/1982, zuzustellen.
+§ 87. (1) Soweit dieses Gesetz nicht anderes vorsieht, ist von Amts wegen nach den §§ 89a ff des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, in der jeweils geltenden Fassung, sonst nach dem Zustellgesetz, BGBl. Nr. 200/1982, in der jeweils geltenden Fassung zuzustellen.
 (2) Gegen Anordnungen nach diesem Titel ist kein abgesondertes Rechtsmittel zulässig.
 (3) Solche Anordnungen kommen im Verfahren vor einem Senat dem Vorsitzenden zu.
 
@@ -1595,43 +1595,30 @@ Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassun
 (4) Strafverfügungen sind von amtswegen zu vollziehen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40030198","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 221","id":"NOR40125514","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Achter Titel.
-Sonntagsruhe und verhandlungsfreie Zeit
-§. 221.
+**Achter Titel.**
+**Sonn- und Feiertagsruhe, Fristenhemmung**
+**§. 221.**
 (1) An Samstagen, Sonntagen und gesetzlichen Feiertagen dürfen Tagsatzungen nicht abgehalten werden.
 (2) Welche Tage im Sinne dieses Gesetzes als Feiertage zu gelten haben, wird durch Verordnung bestimmt.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40030200","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 222","id":"NOR40124564","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§222. Die Zeit vom 15.Juli bis 25.August und vom 24.Dezember bis 6.Jänner ist verhandlungsfrei
-
-## § 223
-<!-- {"label":"§ 223","id":"NOR40030202","since":"2003-01-01"} -->
-
-§223. (1) Während der verhandlungsfreien Zeit werden nur in Ferialsachen Tagsatzungen abgehalten. In anderen Sachen dürfen Tagsatzungen nur mit Zustimmung beider Parteien abgehalten werden.
-(2) Auf das Wiedereinsetzungsverfahren, das Verfahren zur Sicherung von Beweisen und das Exekutionsverfahren mit Einschluß der Verhandlung über die Meistbotverteilung hat die verhandlungsfreie Zeit keinen Einfluß.
-
-## § 224
-<!-- {"label":"§ 224","id":"NOR40057883","since":"2005-01-01"} -->
-
-§224. (1) Ferialsachen sind:
-- 1. Wechselstreitigkeiten;
-- 2. Streitigkeiten über die Fortsetzung eines angefangenen Baues;
-- 3. Streitigkeiten wegen Störung des Besitzstandes bei Sachen und bei Rechten, wenn das Klagebegehren nur auf den Schutz und die Wiederherstellung des letzten Besitzstandes gerichtet ist;
-- 4. Streitigkeiten über die dem Vater eines unehelichen Kindes gegenüber der Mutter des Kindes gesetzlich obliegenden Pflichten und Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt;
-- 5. die in den §§35 bis 37 EO bezeichneten Streitigkeiten;
-- 6. Anträge auf Bewilligung, Einschränkung oder Aufhebung von einstweiligen Verfügungen;
-- 7. Verfahrenshilfesachen.
-(2) Der Vorsitzende des Senates oder der Einzelrichter, dem eine Rechtssache zugewiesen ist, kann andere als die im Abs.1 genannten Sachen auf Antrag einer Partei zur Ferialsache erklären, wenn es ihre Dringlichkeit erfordert. Der Ausspruch, durch den eine Sache zur Ferialsache erklärt wird, bezieht sich immer nur auf die schon laufende, wenn er jedoch außerhalb der verhandlungsfreien Zeit gefasst wird, auf die nächstfolgende verhandlungsfreie Zeit. Der Beschluß, mit dem eine Sache zur Ferialsache erklärt oder mit dem ein darauf hinzielender Antrag abgewiesen wird, kann durch ein Rechtsmittel nicht angefochten werden.
-
-## § 225
-<!-- {"label":"§ 225","id":"NOR40030207","since":"2003-01-01"} -->
-
-§225. (1) Fällt der Anfang der verhandlungsfreien Zeit in den Lauf einer Frist oder der Beginn der Frist in die verhandlungsfreie Zeit, so wird die Frist um die ganze Dauer oder um den bei ihrem Beginn noch übrigen Teil der verhandlungsfreien Zeit verlängert.
-(2) Auf den Anfang und den Ablauf von Fristen in Ferialsachen, der Notfristen im Rechtsmittelverfahren gegen Versäumungs- und Anerkenntnisurteile, der Frist zur Erhebung des Widerspruchs gegen ein Versäumungsurteil, der Frist zum Einspruch gegen einen bedingten Zahlungsbefehl, der Frist zur Klagebeantwortung sowie der Frist zur Erhebung von Einwendungen im Mandatsverfahren und im Bestandverfahren hat die verhandlungsfreie Zeit keinen Einfluss.
+§ 222. (1) Zwischen dem 15. Juli und dem 17. August sowie dem 24. Dezember und dem 6. Jänner werden die Notfristen im Berufungs- und Revisionsverfahren sowie im Rekurs- und Revisionsrekursverfahren gehemmt. Fällt der Anfang dieses Zeitraums in den Lauf einer solchen Notfrist oder der Beginn einer solchen Notfrist in diesen Zeitraum, so wird die Notfrist um die ganze Dauer oder um den bei ihrem Beginn noch übrigen Teil dieses Zeitraums verlängert.
+(2) Auf den Anfang und den Ablauf der Notfristen im Berufungs- und Revisionsverfahren gegen Versäumungs- und Anerkenntnisurteile hat der Zeitraum nach Abs. 1 keinen Einfluss. Gleiches gilt für das Berufungs- und Revisionsverfahren sowie das Rekurs- und Revisionsrekursverfahren in
+- 1. Wechselstreitigkeiten,
+- 2. Streitigkeiten über die Fortsetzung eines angefangenen Baues,
+- 3. Streitigkeiten wegen Störung des Besitzstandes bei Sachen und bei Rechten, wenn das Klagebegehren nur auf den Schutz und die Wiederherstellung des letzten Besitzstandes gerichtet ist,
+- 4. Streitigkeiten über die dem Vater eines unehelichen Kindes gegenüber der Mutter des Kindes gesetzlich obliegenden Pflichten und Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt,
+- 5. die in den §§ 35 bis 37 EO bezeichneten Streitigkeiten,
+- 6. Verfahren über Anträge auf Bewilligung, Einschränkung oder Aufhebung von einstweiligen Verfügungen,
+- 7. Verfahren in Verfahrenshilfesachen,
+- 8. Verfahren zur Sicherung von Beweisen,
+- 9. Verfahren über die Wiedereinsetzung in den vorigen Stand,
+- 10. Verfahren über die Ablehnung von Richtern und anderen gerichtlichen Organen.
+(3) Für Tagsatzungen, die in den Zeitraum nach Abs. 1 fallen, ist der Erstreckungsgrund nach § 134 Z 1 verwirklicht, wenn sich die unvertretene Partei oder der Vertreter der Partei zum Zeitpunkt der Tagsatzung auf Urlaub befindet und der Antrag unverzüglich, spätestens binnen einer Woche nach Zustellung der Ladung gestellt wird.
 
 ## § 226
 <!-- {"label":"§ 226","id":"NOR12020360","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -1976,10 +1963,10 @@ Thatsachen, für deren Vorhandensein das Gesetz eine Vermuthung aufstellt, bedü
 (2) Wird die Aufnahme eines Beweises außerhalb der Verhandlungstagsatzung durch einen beauftragten oder ersuchten Richter nothwendig, so ist vom Processgerichte das Erforderliche zu verfügen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR40105048","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 277","id":"NOR40124582","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Verwendung technischer Einrichtungen zur Wort- und Bildübertragung bei der Beweisaufnahme**
-§277. Das Gericht kann nach Maßgabe der technischen Möglichkeiten und unter Berücksichtigung der Verfahrensökonomie statt der Einvernahme durch einen ersuchten Richter eine unmittelbare Beweisaufnahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen.
+§ 277. Das Gericht hat nach Maßgabe der technischen Möglichkeiten statt der Einvernahme durch einen ersuchten Richter eine unmittelbare Beweisaufnahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchzuführen, es sei denn, die Einvernahme durch einen beauftragten oder ersuchten Richter ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich.
 
 ## § 278
 <!-- {"label":"§ 278","id":"NOR40030243","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -2877,14 +2864,20 @@ Wenn eine Partei eine Erklärung abgegeben hat, in welcher sie sich erbietet, di
 (2) Die Bestimmungen des §. 52, Absatz 2 gelten auch in Ansehung der Nebengebüren des Anspruches oder Theilanspruches, über welche mittels Theilurtheils erkannt wurde.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR12020529","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 393","id":"NOR40124566","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Zwischenurtheil.
-§. 393.
+**Zwischenurtheil.**
+**§. 393.**
 (1) Wenn in einem Rechtsstreite ein Anspruch nach Grund und Betrag streitig und die Verhandlung zunächst bloß in Ansehung des Grundes zur Entscheidung reif ist, kann das Gericht vorab über den Grund des Anspruches durch Urtheil entscheiden (Zwischenurtheil), auch wenn noch strittig ist, ob der Anspruch überhaupt mit irgendeinem Betrag zu Recht besteht.
 (2) Ferner kann durch ein der Entscheidung der Hauptsache vorausgehendes Zwischenurtheil im Falle der §§. 236 und 259 über das Bestehen oder Nichtbestehen eines Rechtsverhältnisses oder Rechtes entschieden werden, sobald die Verhandlung über den Feststellungsantrag zur Entscheidung reif ist.
 (3) Die im Sinne der beiden ersten Absätze erlassenen Urtheile sind in Betreff der Rechtsmittel als Endurtheile anzusehen. Durch die Erhebung der Berufung oder Revision gegen ein gemäß Absatz 1 erlassenes Zwischenurtheil wird die weitere Verhandlung über die Klage bis zum Eintritte der Rechtskraft des erlassenen Zwischenurtheiles gehemmt. In allen anderen Fällen nimmt ungeachtet der Berufung oder Revision gegen das Zwischenurtheil die Verhandlung der Hauptsache ihren Fortgang. Das Gericht kann jedoch, wenn ein für die Entscheidung der Hauptsache wesentliches Rechtsverhältnis oder Recht für nicht begründet erkannt wurde, anordnen, dass die weitere Verhandlung über die Klage bis zum Eintritte der Rechtskraft des erlassenen Zwischenurtheiles auszusetzen sei. Diese Anordnung kann durch ein Rechtsmittel nicht angefochten werden.
-(4) In Ansehung der Kosten hat die Vorschrift des §. 52, Absatz 2 sinngemäße Anwendung zu finden.
+(4) In Ansehung der Kosten hat die Vorschrift des § 52 Abs. 4 sinngemäße Anwendung zu finden.
+
+## § 393a
+<!-- {"label":"§ 393a","id":"NOR40124579","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Zwischenurteil zur Verjährung**
+§ 393a. Wenn in einem Rechtsstreit der Einwand der Verjährung des geltend gemachten Anspruchs erhoben wird, kann das Gericht von Amts wegen oder auf Antrag über diesen Einwand gesondert mit Urteil entscheiden, soweit die Klage nicht aus diesem Grund abzuweisen ist. § 393 Abs. 3 erster und zweiter Satz sind sinngemäß anzuwenden.
 
 ## § 394
 <!-- {"label":"§ 394","id":"NOR40030252","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -3333,16 +3326,16 @@ Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses
 - 11. Verliert ein Ehegatte durch eine Entscheidung über die Auflösung der Ehe offenbar den Schutz der gesetzlichen Krankenversicherung, so hat das Gericht mit Zustimmung dieses Ehegatten den zuständigen Sozialversicherungsträger im Weg des Hauptverbandes der österreichischen Sozialversicherungsträger zu verständigen. Die Verständigung hat den Familien- und Vornamen, das Geburtsdatum, die Anschrift sowie die Sozialversicherungsnummer des Ehegatten zu enthalten. Der Versicherungsträger hat dem Ehegatten Informationen über die sozialversicherungsrechtlichen Folgen der Eheauflösung und die Möglichkeit der Fortsetzung des Versicherungsschutzes zu übermitteln.
 
 ## § 461
-<!-- {"label":"§ 461","id":"NOR12039810","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 461","id":"NOR40124567","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Vierter Theil.
-Rechtsmittel.
+**Vierter Theil.**
+**Rechtsmittel.**
 **Erster Abschnitt.**
-Berufung.
-Zulässigkeit.
-§. 461.
+**Berufung.**
+**Zulässigkeit.**
+**§. 461.**
 (1) Gegen die in erster Instanz gefällten Urtheile findet die Berufung statt.
-(2) Gegen ein in Anwesenheit beider Parteien mündlich verkündetes Urteil (§414) kann Berufung von einer Partei nur erhoben werden, die diese sofort nach der Verkündung des Urteils mündlich oder binnen vierzehn Tagen ab der Zustellung der Protokollsabschrift über jene Tagsatzung zur mündlichen Verhandlung, in der das Urteil verkündet worden ist, in einem bei dem Prozeßgericht erster Instanz überreichten Schriftsatz oder unter der Voraussetzung des §434 Abs.1 durch Erklärung zu gerichtlichem Protokoll angemeldet hat. Wird in dieser Frist ein Antrag im Sinn des §464 Abs.3 gestellt, so gilt er als Anmeldung der Berufung.
+(2) Gegen ein in Anwesenheit beider Parteien mündlich verkündetes Urteil (§ 414) kann Berufung von einer Partei nur erhoben werden, die diese sofort nach der Verkündung des Urteils mündlich oder binnen vierzehn Tagen ab der Zustellung der Protokollsabschrift über jene Tagsatzung zur mündlichen Verhandlung, in der das Urteil verkündet worden ist, in einem bei dem Prozeßgericht erster Instanz überreichten Schriftsatz angemeldet hat. Wird in dieser Frist ein Antrag im Sinn des § 464 Abs. 3 gestellt, so gilt er als Anmeldung der Berufung.
 
 ## § 462
 <!-- {"label":"§ 462","id":"NOR12020603","since":"1898-01-01"} -->
@@ -3369,14 +3362,11 @@ Zulässigkeit.
 (3) Hat eine die Verfahrenshilfe genießende oder beantragende Partei innerhalb dieser Frist die Beigebung eines Rechtsanwalts beantragt, so beginnt für sie die Berufungsfrist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwalts und einer schriftlichen Urteilsausfertigung an ihn; der Bescheid ist durch das Gericht zuzustellen. Wird der rechtzeitig gestellte Antrag auf Beigebung eines Rechtsanwalts abgewiesen, so beginnt die Berufungsfrist mit dem Eintritt der Rechtskraft des abweisenden Beschlusses. Der § 73 Abs. 3 gilt sinngemäß.
 
 ## § 465
-<!-- {"label":"§ 465","id":"NOR12020606","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 465","id":"NOR40124568","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Erhebung der Berufung.
-§. 465.
-(1) Die Berufung wird durch Überreichung eines vorbereitenden Schriftsatzes (Berufungsschrift) bei dem Processgerichte erster Instanz erhoben.
-(2) An Orten, in welchen nicht wenigstens zwei Rechtsanwälte ihren Sitz haben, können die Berufungsschriften durch entsprechende Erklärungen zu gerichtlichem Protokolle ersetzt werden, die der Mitwirkung eines Rechtsanwalts nicht bedürfen, wenn nicht schon im erstinstanzlichen Verfahren die Vertretung durch Rechtsanwälte geboten war (§27 Abs.1).
-(3) Der Richter, welcher das Protokoll aufnimmt, hat die Partei zur genauen Angabe der Berufungsgründe, zur Stellung eines bestimmten Berufungsantrages, sowie zur Angabe der für die Berufungsgründe neu vorzubringenden Umstände und Beweise besonders aufzufordern und über die Rechtsfolgen der Unterlassung dieser Angaben zu belehren.
-(4) Die Bestimmungen des Gesetzes über die Berufungsschrift sind auch auf die Protokollarerklärungen zu beziehen, welche die Berufungsschrift ersetzen.
+**Erhebung der Berufung.**
+**§. 465.**
+Die Berufung wird durch Überreichung eines vorbereitenden Schriftsatzes (Berufungsschrift) bei dem Processgerichte erster Instanz erhoben.
 
 ## § 466
 <!-- {"label":"§ 466","id":"NOR12020607","since":"1898-01-01"} -->
@@ -3385,30 +3375,30 @@ Erhebung der Berufung.
 Durch die rechtzeitige Erhebung der Berufung wird der Eintritt der Rechtskraft und Vollstreckbarkeit des angefochtenen Urtheiles im Umfange der Berufungsanträge bis zur Erledigung des Rechtsmittels gehemmt.
 
 ## § 467
-<!-- {"label":"§ 467","id":"NOR12020608","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"§ 467","id":"NOR40124569","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§. 467.
+**§. 467.**
 Die Berufungsschrift muss nebst den allgemeinen Erfordernissen eines vorbereitenden Schriftsatzes enthalten:
 - 1. die Bezeichnung des Berufungsgerichtes;
 - 2. die Bezeichnung des Urtheiles, gegen welches Berufung erhoben wird;
 - 3. die bestimmte Erklärung, inwieweit das Urtheil angefochten wird, die ebenso bestimmte kurze Bezeichnung der Gründe der Anfechtung (Berufungsgründe), und die Erklärung, ob die Aufhebung oder eine Abänderung des Urtheiles, und welche beantragt werde (Berufungsantrag);
 - 4. das thatsächliche Vorbringen und die Beweismittel, durch welche die Wahrheit der Berufungsgründe erwiesen werden kann;
-- 5. sofern der Berufungsantrag nicht zu Protokoll gegeben ist (§. 465 Absatz 2), die Unterschrift eines Rechtsanwalts.
+- 5. die Unterschrift eines Rechtsanwalts.
 
 ## § 468
-<!-- {"label":"§ 468","id":"NOR12039812","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 468","id":"NOR40124570","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§. 468.
-(1) Im Falle rechtzeitiger Erhebung der Berufung wird die Berufungsschrift oder eine Abschrift des sie ersetzenden Protokolles dem Gegner des Berufungswerbers unter Bekanntgabe des Berufungsgerichtes zugestellt. Verspätet erhobene Berufungen oder mangels rechtzeitiger Anmeldung der Berufung (§ 461 Abs. 2) unzulässige Berufungen sind vom Prozeßgericht erster Instanz zurückzuweisen.
-(2) Der Berufungsgegner kann binnen der Notfrist von vier Wochen nach der Zustellung der Berufungsschrift oder der Abschrift des sie ersetzenden Protokolls bei dem Prozeßgericht erster Instanz eine Berufungsbeantwortung mittels Schriftsatzes oder, unter der Voraussetzung des § 465 Abs. 2, durch Erklärung zu gerichtlichem Protokoll einbringen. Soweit sich der Berufungswerber nicht ausdrücklich auf Feststellungen des Erstgerichts bezieht, ist der Berufungsgegner – vorbehaltlich des § 473a – nicht gehalten, für ihn nachteilige Feststellungen oder zu seinen Lasten vorgefallene Verfahrensfehler mit der Berufungsbeantwortung zu rügen. Will der Berufungsgegner zur Widerlegung der in der Berufungsschrift angegebenen Anfechtungsgründe neue, im bisherigen Verfahren noch nicht vorgebrachte Umstände und Beweise benützen, so hat er das bezügliche tatsächliche und Beweisvorbringen bei sonstigem Ausschluß in dieser Berufungsbeantwortung bekanntzugeben.
+**§. 468.**
+(1) Im Falle rechtzeitiger Erhebung der Berufung wird die Berufungsschrift dem Gegner des Berufungswerbers unter Bekanntgabe des Berufungsgerichtes zugestellt. Verspätet erhobene Berufungen oder mangels rechtzeitiger Anmeldung der Berufung (§ 461 Abs. 2) unzulässige Berufungen sind vom Prozeßgericht erster Instanz zurückzuweisen.
+(2) Der Berufungsgegner kann binnen der Notfrist von vier Wochen nach der Zustellung der Berufungsschrift bei dem Prozeßgericht erster Instanz eine Berufungsbeantwortung mittels Schriftsatzes einbringen. Soweit sich der Berufungswerber nicht ausdrücklich auf Feststellungen des Erstgerichts bezieht, ist der Berufungsgegner – vorbehaltlich des § 473a – nicht gehalten, für ihn nachteilige Feststellungen oder zu seinen Lasten vorgefallene Verfahrensfehler mit der Berufungsbeantwortung zu rügen. Will der Berufungsgegner zur Widerlegung der in der Berufungsschrift angegebenen Anfechtungsgründe neue, im bisherigen Verfahren noch nicht vorgebrachte Umstände und Beweise benützen, so hat er das bezügliche tatsächliche und Beweisvorbringen bei sonstigem Ausschluß in dieser Berufungsbeantwortung bekanntzugeben.
 (3) Auf die Berufungsbeantwortung sind der § 464 Abs. 3 sowie der § 467 Z 4 und 5 sinngemäß anzuwenden.
 (4) Von der Einbringung der Berufungsbeantwortung ist der Berufungswerber durch Übersendung einer Ausfertigung derselben zu verständigen.
 
 ## § 469
-<!-- {"label":"§ 469","id":"NOR12020610","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 469","id":"NOR40124571","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 §. 469.
-(1) Nach rechtzeitigem Einlangen der Berufungsbeantwortung oder nach fruchtlosem Ablauf der hiefür offenstehenden Frist hat das Prozeßgericht erster Instanz dem Berufungsgericht die Berufungsschrift und die etwa eingelangte Berufungsbeantwortung oder die diesbezüglichen Protokolle mit allen den Rechtsstreit betreffenden Prozeßakten und besonders mit den Ausweisen über die Zustellung des Urteils und der Berufungsschrift vorzulegen. Gibt der Inhalt der Berufungsschrift oder der Berufungsbeantwortung zu einer Erledigung des Prozeßgerichtes erster Instanz Anlaß, so ist diese vorher zu treffen; werden Zustellmängel behauptet, so sind vorher die notwendigen Erhebungen durchzuführen.
+(1) Nach rechtzeitigem Einlangen der Berufungsbeantwortung oder nach fruchtlosem Ablauf der hiefür offenstehenden Frist hat das Prozeßgericht erster Instanz dem Berufungsgericht die Berufungsschrift und die etwa eingelangte Berufungsbeantwortung mit allen den Rechtsstreit betreffenden Prozeßakten und besonders mit den Ausweisen über die Zustellung des Urteils und der Berufungsschrift vorzulegen. Gibt der Inhalt der Berufungsschrift oder der Berufungsbeantwortung zu einer Erledigung des Prozeßgerichtes erster Instanz Anlaß, so ist diese vorher zu treffen; werden Zustellmängel behauptet, so sind vorher die notwendigen Erhebungen durchzuführen.
 (2) Wurde der Rechtsstreit durch das angefochtene Urtheil nicht vollständig erledigt und soll die Verhandlung über die noch unerledigten Punkte während des Berufungsverfahrens fortgesetzt werden, so sind dem Berufungsgerichte amtliche Abschriften der auf den Gegenstand des Berufungsverfahrens bezüglichen Theile derjenigen Processacten vorzulegen, welche zugleich für das Verfahren in erster Instanz benöthigt werden.
 
 ## § 470
@@ -3446,13 +3436,13 @@ Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung 
 (2) Hält der Berufungssenat zur Feststellung der Berufungsgründe oder der Nichtigkeit thatsächliche Aufklärungen seitens der Parteien oder des Gerichtes erster Instanz oder andere vorgängige Erhebungen erforderlich, so sind dieselben anzuordnen und mit Benützung der einschlägigen, in den Berufungsschriften enthaltenen Parteiangaben entweder vom Berufungssenate selbst durchzuführen, oder durch einen beauftragten Richter oder das Processgericht erster Instanz durchführen zu lassen.
 
 ## § 473a
-<!-- {"label":"§ 473a","id":"NOR12039814","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 473a","id":"NOR40124572","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§473a. (1) Erwägt das Berufungsgericht, das erstrichterliche Urteil abzuändern oder die Klage ohne Sachentscheidung aus formellen Gründen zurückzuweisen, so darf es nur dann eine solche Entscheidung auf Feststellungen des Erstgerichts gründen, wenn das Berufungsgericht dem Berufungsgegner zuvor mitgeteilt hat, daß es ihm freistehe, Mängel von Tatsachenfeststellungen oder der Beweiswürdigung des Erstgerichts oder des Verfahrens erster Instanz durch Überreichung eines beim Berufungsgericht einzubringenden vorbereitenden Schriftsatzes zu rügen. Dies gilt nicht, wenn der Berufungsgegner die in Betracht kommenden, festgestellten Tatsachen nach §266 zugestanden oder im Berufungsverfahren die genannten Mängel bereits gerügt hat oder nach §468 Abs.2 zweiter Satz zu rügen gehalten war.
-(2) Der Schriftsatz ist innerhalb der vom Berufungsgericht gleichzeitig mit der Mitteilung nach Abs.1 zu bestimmenden, den Umständen des einzelnen Falles angemessenen, vier Wochen nicht überschreitenden Frist einzubringen.
-(3) Der Schriftsatz nach Abs.1 kann nicht durch ein gerichtliches Protokoll ersetzt werden. Für die Behandlung dieses Schriftsatzes tritt das Berufungsgericht an die Stelle des Prozeßgerichts erster Instanz; im übrigen sind die Bestimmungen über die Berufungsbeantwortung anzuwenden.
-(4) Hat der Berufungsgegner zuvor schon eine Berufungsbeantwortung überreicht oder zu gerichtlichem Protokoll erklärt, so ist sein Schriftsatz nach Abs.1 als ein Bestandteil seiner Berufungsbeantwortung, sonst als seine nunmehrige Berufungsbeantwortung anzusehen.
-(5) Das Berufungsgericht kann auch in nicht öffentlicher Sitzung und ohne vorhergehende mündliche Verhandlung eine Mitteilung an den Berufungsgegner nach Abs.1 beschließen und die erforderlichen Anordnungen treffen.
+§ 473a. (1) Erwägt das Berufungsgericht, das erstrichterliche Urteil abzuändern oder die Klage ohne Sachentscheidung aus formellen Gründen zurückzuweisen, so darf es nur dann eine solche Entscheidung auf Feststellungen des Erstgerichts gründen, wenn das Berufungsgericht dem Berufungsgegner zuvor mitgeteilt hat, daß es ihm freistehe, Mängel von Tatsachenfeststellungen oder der Beweiswürdigung des Erstgerichts oder des Verfahrens erster Instanz durch Überreichung eines beim Berufungsgericht einzubringenden vorbereitenden Schriftsatzes zu rügen. Dies gilt nicht, wenn der Berufungsgegner die in Betracht kommenden, festgestellten Tatsachen nach § 266 zugestanden oder im Berufungsverfahren die genannten Mängel bereits gerügt hat oder nach § 468 Abs. 2 zweiter Satz zu rügen gehalten war.
+(2) Der Schriftsatz ist innerhalb der vom Berufungsgericht gleichzeitig mit der Mitteilung nach Abs. 1 zu bestimmenden, den Umständen des einzelnen Falles angemessenen, vier Wochen nicht überschreitenden Frist einzubringen.
+(3) Der Schriftsatz nach Abs. 1 kann nicht durch ein gerichtliches Protokoll ersetzt werden. Für die Behandlung dieses Schriftsatzes tritt das Berufungsgericht an die Stelle des Prozeßgerichts erster Instanz; im übrigen sind die Bestimmungen über die Berufungsbeantwortung anzuwenden.
+(4) Hat der Berufungsgegner zuvor schon eine Berufungsbeantwortung überreicht, so ist sein Schriftsatz nach Abs. 1 als ein Bestandteil seiner Berufungsbeantwortung, sonst als seine nunmehrige Berufungsbeantwortung anzusehen.
+(5) Das Berufungsgericht kann auch in nicht öffentlicher Sitzung und ohne vorhergehende mündliche Verhandlung eine Mitteilung an den Berufungsgegner nach Abs. 1 beschließen und die erforderlichen Anordnungen treffen.
 
 ## § 474
 <!-- {"label":"§ 474","id":"NOR12020615","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3843,17 +3833,18 @@ Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, 
 In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
 
 ## § 517
-<!-- {"label":"§ 517","id":"NOR40106074","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 517","id":"NOR40124573","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§. 517.
+**§. 517.**
 (1) Übersteigt der Streitgegenstand an Geld oder Geldeswert nicht den Betrag von 2 700 Euro, so kann nur gegen die folgenden Beschlüsse erster Instanz Rekurs ergriffen werden:
 - 1. wenn die Einleitung oder Fortsetzung des gesetzmäßigen Verfahrens über die Klage verweigert wurde;
 - 2. wenn über den Antrag auf Bestellung einer Sicherheit für die Processkosten oder auf Ergänzung dieser Sicherheit entschieden wurde;
 - 3. wenn dem Begehren um Erstreckung einer Tagsatzung unter Verletzung der Bestimmungen des §. 134 stattgegeben wurde und der Beschluss zugleich gemäß §. 141 anfechtbar ist;
 - 4. wenn ein Antrag auf Bewilligung der Wiedereinsetzung in den vorigen Stand wegen Versäumung einer Tagsatzung oder wegen Verstreichens der Frist zur Erhebung eines Rechtsmittels abgewiesen wurde;
 - 5. wenn über Prozeßkosten entschieden worden ist;
-- 6. wenn über die Aufhebung der Bestätigung der Vollstreckbarkeit entschieden worden ist (§7 Abs.3 EO).
-(2) Abs.1 gilt nicht für die im §502 Abs.5 Z3 bezeichneten Streitigkeiten.
+- 6. wenn über die Aufhebung der Bestätigung der Vollstreckbarkeit entschieden worden ist (§ 7 Abs. 3 EO).
+(2) Abs. 1 gilt nicht für die im § 502 Abs. 5 Z 3 bezeichneten Streitigkeiten.
+(3) Ein Kostenrekurs ist jedenfalls unzulässig, wenn der Betrag, dessen Zuspruch oder Aberkennung beantragt wird, 50 Euro nicht übersteigt.
 
 ## § 518
 <!-- {"label":"§ 518","id":"NOR40106075","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -3872,12 +3863,12 @@ In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Bes
 (2) Das Berufungsgericht darf die Zulässigkeit des Rekurses nach Abs. 1 Z 2 nur aussprechen, wenn es die Voraussetzungen für gegeben erachtet, unter denen nach § 502 die Revision zulässig ist; dieser Ausspruch ist kurz zu begründen. Im Fall eines solchen Ausspruchs ist das Verfahren in erster Instanz erst nach Rechtskraft des Aufhebungsbeschlusses fortzusetzen. Über einen solchen Rekurs kann der Oberste Gerichtshof durch Urteil in der Sache selbst erkennen, wenn die Streitsache zur Entscheidung reif ist.
 
 ## § 520
-<!-- {"label":"§ 520","id":"NOR12020664","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 520","id":"NOR40124574","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Erhebung des Recurses.
-§. 520.
-(1) Der Recurs wird durch Überreichung eines Schriftsatzes (Recursschrift) bei dem Gerichte erhoben, dessen Beschluss angefochten wird, dessen Vorsteher den angefochtenen Beschluss erlassen hat oder dem der Vorsitzende des Senates, der beauftragte oder ersuchte Richter angehört hat, gegen dessen Beschluss Recurs ergriffen wird; doch sind Rekurse gegen Entscheidungen der zweiten Instanz beim Gerichte erster Instanz zu überreichen. Bei Bezirksgerichten können Rekurse von Parteien, welche nicht durch einen Rechtsanwalt vertreten sind, auch mündlich zu Protokoll angebracht werden, wenn nicht schon im erstinstanzlichen Verfahren die Vertretung durch Rechtsanwälte geboten war (§27 Abs.1); schriftliche Rekurse müssen mit der Unterschrift eines Rechtsanwaltes versehen sein.
-(2) Wenn ein Beschluß wegen der ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung mit Rekurs angefochten wird, ist der §506 Abs.2 entsprechend anzuwenden.
+**Erhebung des Recurses.**
+**§. 520.**
+(1) Der Recurs wird durch Überreichung eines Schriftsatzes (Recursschrift) bei dem Gerichte erhoben, dessen Beschluss angefochten wird, dessen Vorsteher den angefochtenen Beschluss erlassen hat oder dem der Vorsitzende des Senates, der beauftragte oder ersuchte Richter angehört hat, gegen dessen Beschluss Recurs ergriffen wird; doch sind Rekurse gegen Entscheidungen der zweiten Instanz beim Gerichte erster Instanz zu überreichen. Rekurse müssen mit der Unterschrift eines Rechtsanwalts versehen sein.
+(2) Wenn ein Beschluß wegen der ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung mit Rekurs angefochten wird, ist der § 506 Abs. 2 entsprechend anzuwenden.
 
 ## § 521
 <!-- {"label":"§ 521","id":"NOR40105052","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
@@ -3887,10 +3878,10 @@ Erhebung des Recurses.
 (3) Der § 464 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 521a
-<!-- {"label":"§ 521a","id":"NOR40105053","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 521a","id":"NOR40124575","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§521a. (1) Richtet sich nach Streitanhängigkeit ein Rekurs gegen einen Beschluss, der nicht bloß verfahrensleitend ist, so hat das Prozessgericht erster Instanz, wenn es den Rekurs nicht zurückweist, die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls dem Gegner des Rekurswerbers zuzustellen. Der Rekursgegner kann binnen der Notfrist von 14 Tagen, in den Fällen des §521 Abs.1 zweiter Satz binnen der Notfrist von vier Wochen, ab der Zustellung der Rekursschrift oder des sie ersetzenden Protokolls bei dem Prozessgericht erster Instanz eine Rekursbeantwortung anbringen. §520 Abs.1 letzter Satz und §464 Abs.3 gelten sinngemäß.
-(2) Für Revisionsrekurse nach §528 Abs.2a und für außerordentliche Revisionsrekurse gilt Abs.1 mit den Maßgaben, die sich aus der sinngemäßen Anwendung der §§507, 507a, 507b, 508 und 508a ergeben.
+§ 521a. (1) Richtet sich nach Streitanhängigkeit ein Rekurs gegen einen Beschluss, der nicht bloß verfahrensleitend ist, so hat das Prozessgericht erster Instanz, wenn es den Rekurs nicht zurückweist, die Rekursschrift dem Gegner des Rekurswerbers zuzustellen. Der Rekursgegner kann binnen der Notfrist von 14 Tagen, in den Fällen des § 521 Abs. 1 zweiter Satz binnen der Notfrist von vier Wochen, ab der Zustellung der Rekursschrift bei dem Prozessgericht erster Instanz eine Rekursbeantwortung anbringen. § 520 Abs. 1 letzter Satz und § 464 Abs. 3 gelten sinngemäß.
+(2) Für Revisionsrekurse nach § 528 Abs. 2a und für außerordentliche Revisionsrekurse gilt Abs. 1 mit den Maßgaben, die sich aus der sinngemäßen Anwendung der §§ 507, 507a, 507b, 508 und 508a ergeben.
 
 ## § 522
 <!-- {"label":"§ 522","id":"NOR40030272","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -4108,17 +4099,17 @@ Ergibt sich erst bei der mündlichen Verhandlung, daß die Wiederaufnahms- oder 
 (2) Auf die Vollstreckbarkeit einer angefochtenen rechtskräftigen Entscheidung ist die Einbringung einer Nichtigkeitsklage oder einer Wiederaufnahmsklage ohne Einfluss.
 
 ## § 548
-<!-- {"label":"§ 548","id":"NOR40105054","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 548","id":"NOR40124576","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Sechster Theil.
-Besondere Arten des Verfahrens.
+**Sechster Theil.**
+**Besondere Arten des Verfahrens.**
 **Erster Abschnitt**
 **Europäisches Bagatellverfahren**
-§548. (1) Soweit die Verordnung (EG) Nr.861/2007 zur Einführung eines europäischen Verfahrens für geringfügige Forderungen, ABl. Nr.L199 vom 31.7.2007S. 1, nicht anderes anordnet, sind die für den jeweiligen Verfahrensgegenstand geltenden Verfahrensvorschriften anzuwenden.
-(2) Auf das Verfahren nach der Verordnung hat die verhandlungsfreie Zeit keinen Einfluss.
-(3) Fällt die Widerklage nach Art.5 Abs.6 der Verordnung nicht in deren Anwendungsbereich, dann ist sie – außer im Fall des Art.5 Abs.7 der Verordnung – zurückzuweisen. Im Fall der Widerklage nach Art.5 Abs.7 der Verordnung sind die Verfahren fortzuführen.
-(4) Bei Vorliegen der Voraussetzungen nach Art.7 Abs.3 der Verordnung hat das Gericht von Amts wegen ein Versäumungsurteil nach §396 zu fällen. Ein Widerspruch nach §397a ist zulässig.
-(5) Das für das Europäische Bagatellverfahren zuständige Gericht erster Instanz ist auch für die Überprüfung nach Art.18 der Verordnung zuständig; hiefür gelten die §§149 und 153 entsprechend. Erklärt das Gericht das Urteil nach Art.18 der Verordnung für nichtig, so tritt der Rechtsstreit in die Lage zurück, in der er sich vor dem zur Nichtigerklärung führenden Verfahrensschritt befunden hat.
+§ 548. (1) Soweit die Verordnung (EG) Nr. 861/2007 zur Einführung eines europäischen Verfahrens für geringfügige Forderungen, ABl. Nr. L 199 vom 31.7.2007 S. 1, nicht anderes anordnet, sind die für den jeweiligen Verfahrensgegenstand geltenden Verfahrensvorschriften anzuwenden.
+(2) Auf das Verfahren nach der Verordnung finden die Bestimmungen über die Hemmung von Fristen und die Erstreckung von Tagsatzungen nach § 222 ZPO keine Anwendung.
+(3) Fällt die Widerklage nach Art. 5 Abs. 6 der Verordnung nicht in deren Anwendungsbereich, dann ist sie – außer im Fall des Art. 5 Abs. 7 der Verordnung – zurückzuweisen. Im Fall der Widerklage nach Art. 5 Abs. 7 der Verordnung sind die Verfahren fortzuführen.
+(4) Bei Vorliegen der Voraussetzungen nach Art. 7 Abs. 3 der Verordnung hat das Gericht von Amts wegen ein Versäumungsurteil nach § 396 zu fällen. Ein Widerspruch nach § 397a ist zulässig.
+(5) Das für das Europäische Bagatellverfahren zuständige Gericht erster Instanz ist auch für die Überprüfung nach Art. 18 der Verordnung zuständig; hiefür gelten die §§ 149 und 153 entsprechend. Erklärt das Gericht das Urteil nach Art. 18 der Verordnung für nichtig, so tritt der Rechtsstreit in die Lage zurück, in der er sich vor dem zur Nichtigerklärung führenden Verfahrensschritt befunden hat.
 
 ## § 555
 <!-- {"label":"§ 555","id":"NOR40119961","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
@@ -4669,7 +4660,7 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 § 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 7 sinngemäß.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40114602","since":"2009-12-31"} -->
+<!-- {"label":"Art. 5","id":"NOR40128066","since":"2011-05-01"} -->
 
 **Artikel 5**
 **Schlussbestimmungen, Inkrafttreten und Vollziehung**

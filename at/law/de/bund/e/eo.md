@@ -824,11 +824,12 @@ Bei der voraussichtlich letzten gerichtlichen Bestimmung der Executionskosten si
 Wenn sich mit Rücksicht auf die Höhe der Beträge, die wahrscheinliche Dauer des Erlages oder aus anderen Gründen die fruchtbringende Anlage der im Laufe eines Executionsverfahrens zu Gericht erlegten Ertragsüberschüsse, Feilbietungserlöse, Cassareste oder anderen Bargeldbeträge empfiehlt, so hat das Gericht von amtswegen oder auf Antrag wegen deren fruchtbringender Anlage das Geeignete zu veranlassen. Die näheren Bestimmungen über die Art der Anlage und das hiebei zu beobachtende Verfahren sind im Verordnungswege zu treffen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12021001","since":"1898-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR40124510","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Anwendung der Civilprocessordnung.
-§. 78.
-Soweit in diesem Gesetze nichts anderes angeordnet ist, haben auch im Executionsverfahren die allgemeinen Bestimmungen der Civilprocessordnung über die Parteien, das Verfahren und die mündliche Verhandlung, über den Beweis, die Beweisaufnahme und über die einzelnen Beweismittel, über richterliche Beschlüsse und über das Rechtsmittel des Recurses zur Anwendung zu kommen.
+**Anwendung der Civilprocessordnung.**
+**§. 78.**
+(1) Soweit in diesem Gesetze nichts anderes angeordnet ist, haben auch im Executionsverfahren die allgemeinen Bestimmungen der Civilprocessordnung über die Parteien, das Verfahren und die mündliche Verhandlung, über den Beweis, die Beweisaufnahme und über die einzelnen Beweismittel, über richterliche Beschlüsse und über das Rechtsmittel des Recurses zur Anwendung zu kommen.
+(2) Nicht anzuwenden sind die Bestimmungen über die Hemmung von Fristen und die Erstreckung von Tagsatzungen nach § 222 ZPO.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12038100","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->

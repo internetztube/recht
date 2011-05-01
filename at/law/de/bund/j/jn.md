@@ -74,6 +74,11 @@ Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerich
 (2) Soweit die Oberlandesgerichte über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelsrechtssachen gefällten Urteile der Landes- und Handelsgerichte nach den Vorschriften der §§ 480 bis 500 Z P. O. entscheiden, wird die Stelle eines Mitgliedes des Berufungssenates durch einen fachmännischen Laienrichter aus dem Handelsstande versehen.
 (3) In welcher Art die Gerichtsbarkeit in bürgerlichen Rechtssachen bei dem Obersten Gerichtshofe auszuüben ist, wird durch ein besonderes Statut bestimmt.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40124532","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+§ 8a. Bei den Landes- und Handelsgerichten sowie den Oberlandesgerichten entscheidet über Rechtsmittel gegen Entscheidungen über die Gebühren der Sachverständigen und Dolmetscher der Einzelrichter.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12020785","since":"1898-01-01"} -->
 
@@ -1090,12 +1095,6 @@ Zur Ertheilung von Bestätigungen über die gesetzmäßige Beschaffenheit der Ha
 **Beglaubigung von Unterschriften und Abschriften, und Aufnahme letztwilliger Anordnungen.**
 **§. 121.**
 Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die gerichtliche Aufnahme letztwilliger Anordnungen können von jedem Bezirksgerichte vorgenommen werden.
-
-## § 121a
-<!-- {"label":"§ 121a","id":"NOR40013448","since":"2001-07-01"} -->
-
-**Beratung und Zustimmungen nach dem Fortpflanzungsmedizingesetz**
-§121a. Die Beratung und die Protokollierung der Zustimmungs- und Einwilligungserklärungen nach dem Fortpflanzungsmedizingesetz können von jedem zur Gerichtsbarkeit in Pflegschaftssachen berufenen Bezirksgericht vorgenommen werden.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12020919","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
