@@ -35,11 +35,11 @@ language_status: "official"
 § 3. Die Leiter der Staatsanwaltschaften haben im Rahmen ihrer allgemeinen, dienstrechtlich bestimmten Leitungsaufgaben insbesondere dafür Sorge zu tragen, daß sie über den Anfall aller wichtigen, schwierigen oder außergewöhnlichen Strafsachen, auch soweit diese nicht unter § 8 StAG fallen, unverzüglich unterrichtet werden und daß in solchen Strafsachen vor ihrer Unterrichtung tunlichst keine Verfügung getroffen wird.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40094308","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40128489","since":"2011-05-01","amended_by":"BGBl. II Nr. 150/2011"} -->
 
 **Referate und Gruppen**
 § 4. (1) Zum Zwecke der Verteilung der staatsanwaltschaftlichen Geschäfte haben die Leiter der Staatsanwaltschaften Referate zu bilden, denen bestimmte Tätigkeitsbereiche zugewiesen werden.
-(2) Die staatsanwaltschaftlichen Geschäfte sind nach dem Anfangsbuchstaben des Familiennamens des Beschuldigten (Erstbeschuldigten) oder mit Rücksicht auf den Tatort nach örtlich abgegrenzten Gebieten oder unter Zugrundelegung eines festen Verteilungsschlüssels, gegebenenfalls im Wege eines automationsunterstützten Zufallsgenerators, auf die Referate zu verteilen. Ist der Name des Beschuldigten unbekannt, so ist der Name des Opfers maßgebend.
+(2) Die staatsanwaltschaftlichen Geschäfte sind nach dem Anfangsbuchstaben des Familiennamens des Beschuldigten (Erstbeschuldigten) oder mit Rücksicht auf den Tatort nach örtlich abgegrenzten Gebieten oder unter Zugrundelegung eines festen Verteilungsschlüssels, gegebenenfalls unter Verwendung eines zufallsabhängigen elektronischen Verteilungssystems, auf die Referate zu verteilen. In Verfahren gegen unbekannte Täter hat die Zuteilung der Akten in den Registern BAZ und UT (§ 18 Abs. 1 Z 3 und 4) zu einem bestimmten Referat jedenfalls unter Verwendung eines zufallsabhängigen elektronischen Verteilungssystems zu erfolgen.
 (3) Wenn es zweckmäßig ist, haben die Leiter der Staatsanwaltschaften staatsanwaltschaftliche Geschäfte bestimmter Art in einem Referat zu vereinigen. Bestimmte staatsanwaltschaftliche Geschäfte, insbesondere Jugend-, Militär-, Suchtmittel-, Umwelt- und Wirtschaftsstrafsachen sowie Auslieferungs- und Mediensachen, ferner die Mitwirkung in Verfahren über bedingte Entlassungen und in bürgerlichen Rechtssachen sollen jeweils einem Staatsanwalt (§ 3 StAG), bei großem Umfang der Geschäfte mehreren Staatsanwälten übertragen werden.
 (3a) Bei Staatsanwaltschaften mit zumindest zehn systemisierten staatsanwaltschaftlichen Planstellen hat der Leiter der Staatsanwaltschaft die Bearbeitung von Verfahren wegen Gewalt im sozialen Nahraum (Gewalt in der Familie, Gewalt an Kindern) einem oder mehreren besonders geschulten Staatsanwälten zu übertragen.
 (4) Die Referate sind mit fortlaufenden Zahlen und die nach § 5 Abs. 3 StAG zu bildenden Gruppen mit Großbuchstaben zu bezeichnen.
@@ -177,7 +177,7 @@ language_status: "official"
 (2) Kann der Staatsanwalt, bevor er eine bürgerliche Rechtssache anhängig macht, die notwendigen Erkundigungen wegen der räumlichen Entfernung oder aus anderen Gründen nicht selbst durchführen, so kann er darum den Vorsteher des örtlich zuständigen Gerichtes ersuchen.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR40094324","since":"2008-01-01","amended_by":"BGBl. II Nr. 396/2007"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40128490","since":"2011-05-01","amended_by":"BGBl. II Nr. 150/2011"} -->
 
 **Register**
 § 18. (1) Bei den Staatsanwaltschaften sind folgende Register zu führen:
@@ -188,6 +188,7 @@ language_status: "official"
 - 5. „HSt“ für inländische und ausländische Rechtshilfeersuchen, Akteneinsicht und Aktenübersendung,
 - 6. „Pers“ für Personalangelegenheiten und
 - 7. „NSt“ (Allgemeines Register) für alle nicht in ein anderes Register verwiesenen Geschäfte.
+(1a) Kann in Verfahren gegen unbekannte Täter das Verfahren unverzüglich nach Anfall gemäß § 197 Abs. 2 StPO abgebrochen werden, so ist die Geschäftsordnung für die Gerichte erster und zweiter Instanz (Geo.) mit der Maßgabe anzuwenden, dass das Aktenzeichen aus einer fortlaufenden Zahl gebildet wird. Eine Eintragung in die Register BAZ oder UT nach Abs. 1 Z 3 und 4 erfolgt, sobald eine Verfügung, eine Anordnung oder ein Antrag durch die Staatsanwaltschaft vorzunehmen ist.
 (2) Bei den Oberstaatsanwaltschaften sind folgende Register zu führen:
 - 1. „Jv“ für Justizverwaltungsangelegenheiten,
 - 2. „Pers“ für Personalangelegenheiten,
