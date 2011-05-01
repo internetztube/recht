@@ -282,10 +282,10 @@ language_status: "official"
 § 42. Nicht mehr geltend. (Artikel 2 Z. 5 der Kundmachung.)
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12025388","since":"1954-04-15"} -->
+<!-- {"label":"§ 43","id":"NOR40125038","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **VII. Schlußbestimmungen.**
-§ 43. (1) Die im Enteignungsverfahren erlassenen Bescheide (§§ 18 und 37) werden nach den Vorschriften zugestellt, die für die Zustellung zu eigenen Handen maßgebend sind.
+§ 43. (1) Die im Enteignungsverfahren erlassenen Bescheide (§§ 18 und 37) sind mit Zustellnachweis zuzustellen. Die Zustellung an einen Ersatzempfänger ist zulässig.
 (2) Aufgehoben; (EGVG. 1950, BGBl Nr. 172, Art. III Abs. 1; AVG. 1950, BGBl. Nr. 172, § 11.)
 
 ## § 44
