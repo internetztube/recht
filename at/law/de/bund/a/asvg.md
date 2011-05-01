@@ -676,7 +676,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40146932","since":"2011-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40146933","since":"2011-05-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -758,7 +758,8 @@ Arzneispezialitäten und Stoffe für magistrale Zubereitungen können nur dann a
 - 31. für den Ersatz der Reise- und Aufenthaltskosten für die Mitglieder der Verwaltungskörper unter Bedachtnahme auf § 3 Abs. 1 Gebührenstufe 3 der Reisegebührenvorschrift 1955, BGBl. Nr. 133;
 - 32. für die Vorgangsweise, insbesondere das koordinierte Zusammenwirken, der Träger der Kranken-, Unfall- und Pensionsversicherung zur Feststellung des Gesundheitszustandes der Leistungswerber hinsichtlich der Versicherungsfälle der geminderten Arbeitsfähigkeit (Erwerbsunfähigkeit);
 (Anm.: Z 33 aufgehoben durch BGBl. I Nr. 171/2004)
-- 34. zur einheitlichen Vollzugspraxis der Versicherungsträger bzw. bestimmter Gruppen von Versicherungsträgern im Bereich des Melde-, Versicherungs- und Beitragswesens sowie des Service-Entgelts samt Rückerstattung (§ 31c Abs. 3 bis 5) nach Anhörung der in Betracht kommenden gesetzlichen Interessenvertretungen; diese Richtlinien sind mindestens ein Mal jährlich neu zu beschließen.
+- 34. zur einheitlichen Vollzugspraxis der Versicherungsträger bzw. bestimmter Gruppen von Versicherungsträgern im Bereich des Melde-, Versicherungs- und Beitragswesens sowie des Service-Entgelts samt Rückerstattung (§ 31c Abs. 3 bis 5) nach Anhörung der in Betracht kommenden gesetzlichen Interessenvertretungen; diese Richtlinien sind mindestens ein Mal jährlich neu zu beschließen;
+- 35. zur einheitlichen Vollzugspraxis der Versicherungsträger im Bereich der Bekämpfung von Lohn- und Sozialdumping nach den §§ 7d ff des Arbeitsvertragsrechts-Anpassungsgesetzes, BGBl. Nr. 459/1993.
 (5a) Der Hauptverband hat für die Krankenversicherungsträger nach diesem Bundesgesetz jährlich eine Verordnung zu erlassen, in der festgestellt wird, ob und in welcher Höhe ein Kostenbeitrag bei Inanspruchnahme ärztlicher Hilfe (§ 135), bei Inanspruchnahme chirurgischer oder konservierender Zahnbehandlung (§ 153) und bei Behandlung in einer Spitalsambulanz (§ 26 KAKuG) im nächstfolgenden Kalenderjahr zu entrichten ist. Dies gilt nicht für die bei der Versicherungsanstalt für Eisenbahnen und Bergbau nach den §§ 472 Abs. 1 und 474 Abs. 1 versicherten Personen. Er hat hiebei insbesondere auf die im Ausgleichsfonds der Krankenversicherungsträger vorhandenen Mittel sowie auf die wirtschaftlichen Verhältnisse der Versicherten Bedacht zu nehmen. Der Kostenbeitrag ist für die genannten Versicherungsträger einheitlich unter Zugrundelegung der von ihnen im Durchschnitt des vorangegangenen Kalenderjahres erbrachten tariflichen Leistungen festzusetzen. Diese Verordnung bedarf zu ihrer Wirksamkeit der Zustimmung der Trägerkonferenz und der Genehmigung der Bundesministerin für Gesundheit und Frauen.
 (6) Die vom Hauptverband aufgestellten Richtlinien und im Rahmen seines gesetzlichen Wirkungskreises gefassten Beschlüsse sind für die im Hauptverband zusammengefassten Versicherungsträger verbindlich.
 (7) Der Zustimmung des Hauptverbandes bedürfen Beschlüsse der Verwaltungskörper der Versicherungsträger

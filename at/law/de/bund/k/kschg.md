@@ -127,16 +127,18 @@ language_status: "official"
 (3) Die Abs. 1 und 2 sind auf Verträge über Hauslieferungen (§ 5c Abs. 4 Z 1) und Freizeit-Dienstleistungen (§ 5c Abs. 4 Z 2) nicht anzuwenden. Sie sind weiters nicht auf Dienstleistungen anzuwenden, die unmittelbar durch den Einsatz eines Fernkommunikationsmittels erbracht werden, sofern sie auf einmal erbracht und über den Betreiber des Kommunikationsmittels abgerechnet werden; der Verbraucher muß jedoch die Möglichkeit haben, die geographische Anschrift der Niederlassung des Unternehmers zu erfahren, bei der er seine Beanstandungen vorbringen kann.
 
 ## § 5e
-<!-- {"label":"§ 5e","id":"NOR12041205","since":"2000-06-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 5e","id":"NOR40127791","since":"2011-05-01"} -->
 
 § 5e. (1) Der Verbraucher kann von einem im Fernabsatz geschlossenen Vertrag oder einer im Fernabsatz abgegebenen Vertragserklärung bis zum Ablauf der in Abs. 2 und 3 genannten Fristen zurücktreten. Es genügt, wenn die Rücktrittserklärung innerhalb der Frist abgesendet wird.
 (2) Die Rücktrittsfrist beträgt sieben Werktage, wobei der Samstag nicht als Werktag zählt. Sie beginnt bei Verträgen über die Lieferung von Waren mit dem Tag ihres Eingangs beim Verbraucher, bei Verträgen über die Erbringung von Dienstleistungen mit dem Tag des Vertragsabschlusses.
 (3) Ist der Unternehmer seinen Informationspflichten nach § 5d Abs. 1 und 2 nicht nachgekommen, so beträgt die Rücktrittsfrist drei Monate ab den in Abs. 2 genannten Zeitpunkten. Kommt der Unternehmer seinen Informationspflichten innerhalb dieser Frist nach, so beginnt mit dem Zeitpunkt der Übermittlung der Informationen durch den Unternehmer die in Abs. 2 genannte Frist zur Ausübung des Rücktrittsrechts.
+(4) Verträge, die während eines gemäß § 107 Abs. 1 TKG 2003 unzulässigen Anrufs im Zusammenhang mit Gewinnzusagen oder Wett- und Lotteriedienstleistungen ausgehandelt werden, sind nichtig. Auf die Ungültigkeit des Vertrags kann sich nur der Verbraucher berufen. Für Leistungen, die der Unternehmer trotz der Nichtigkeit derartiger Verträge erbracht hat, kann er weder ein Entgelt noch eine Wertminderung verlangen. Der Verbraucher kann alle Zahlungen und Leistungen, die vom Unternehmer entgegen dieser Bestimmung angenommen wurden, zurückfordern.
+(5) Die Rücktrittsfrist nach Abs. 2 und 3 beginnt bei Verträgen über Dienstleistungen, die während eines gemäß § 107 Abs. 1 TKG 2003 unzulässigen Anrufs ausgehandelt werden, sobald der Unternehmer mit der Erbringung der Dienstleistung beginnt oder, wenn er die Dienstleistung erst später in Rechnung stellt, mit der ersten Rechnungslegung.
 
 ## § 5f
-<!-- {"label":"§ 5f","id":"NOR12041206","since":"2000-06-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 5f","id":"NOR40127792","since":"2011-05-01"} -->
 
-§ 5f. Der Verbraucher hat kein Rücktrittsrecht bei Verträgen über
+§ 5f. (1) Der Verbraucher hat kein Rücktrittsrecht bei Verträgen über
 - 1. Dienstleistungen, mit deren Ausführung dem Verbraucher gegenüber vereinbarungsgemäß innerhalb von sieben Werktagen (§ 5e Abs. 2 erster Satz) ab Vertragsabschluß begonnen wird,
 - 2. Waren oder Dienstleistungen, deren Preis von der Entwicklung der Sätze auf den Finanzmärkten, auf die der Unternehmer keinen Einfluß hat, abhängt,
 - 3. Waren, die nach Kundenspezifikationen angefertigt werden, die eindeutig auf die persönlichen Bedürfnisse zugeschnitten sind, die auf Grund ihrer Beschaffenheit nicht für eine Rücksendung geeignet sind, die schnell verderben können oder deren Verfallsdatum überschritten würde,
@@ -144,6 +146,7 @@ language_status: "official"
 - 5. Zeitungen, Zeitschriften und Illustrierte mit Ausnahme von Verträgen über periodische Druckschriften (§ 26 Abs. 1 Z 1),
 - 6. Wett- und Lotterie-Dienstleistungen sowie
 - 7. Hauslieferungen oder Freizeit-Dienstleistungen (§ 5c Abs. 4 Z 1 und 2).
+(2) In den Fällen des Abs. 1 Z 1, 5 und 7 hat der Verbraucher ein Recht zum Rücktritt vom Vertrag, wenn dieser während eines gemäß § 107 Abs. 1 TKG 2003 unzulässigen Anrufs zustande kommt.
 
 ## § 5g
 <!-- {"label":"§ 5g","id":"NOR12041207","since":"2000-06-01"} -->
