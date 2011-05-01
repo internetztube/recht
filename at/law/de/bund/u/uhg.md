@@ -99,9 +99,9 @@ language_status: "official"
 (3) Die Entscheidung über den Hinterlegungsantrag ist in die Kartei nach § 6 Abs. 2 einzutragen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12029957","since":"1974-06-01"} -->
+<!-- {"label":"§ 12","id":"NOR40124558","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§12. (1) Der Beschluß, mit dem eine Hinterlegung oder eine Einreihung bewilligt wird, ist allen Personen, gegen die hierdurch die Übertragung, die Aufhebung, die Beschränkung oder die Belastung eines ihnen zustehenden dinglichen Rechtes bewirkt werden soll, dem Antragsteller und, wenn die Hinterlegung oder die Einreihung ein Bauwerk betrifft, stets auch dem bücherlichen Eigentümer der Liegenschaft zu eigenen Handen zuzustellen.
+§ 12. (1) Der Beschluß, mit dem eine Hinterlegung oder eine Einreihung bewilligt wird, ist allen Personen, gegen die hierdurch die Übertragung, die Aufhebung, die Beschränkung oder die Belastung eines ihnen zustehenden dinglichen Rechtes bewirkt werden soll, dem Antragsteller und, wenn die Hinterlegung oder die Einreihung ein Bauwerk betrifft, stets auch dem bücherlichen Eigentümer der Liegenschaft mit Zustellnachweis zuzustellen. Die Zustellung an einen Ersatzempfänger ist zulässig.
 (2) Die Vorschriften über die Verständigungen durch Übermittlung einer Ausfertigung eines bewilligenden Grundbuchsbeschlusses sind sinngemäß anzuwenden.
 (3) Der Beschluß, mit dem ein Hinterlegungs- oder ein Einreihungsantrag abgewiesen wird, ist dem Antragsteller unter Rückstellung der Urkunde zu eigenen Handen zuzustellen.
 
