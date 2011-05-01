@@ -30,13 +30,13 @@ language_status: "official"
 (2) Hat sich die Zahl der Wahlberechtigten um mehr als die Hälfte geändert, so hat der Kommandant der Wahlstelle auf Verlangen von mehr als der Hälfte der Wahlberechtigten eine neue Wahl für die restliche Dauer der Funktionsperiode anzuordnen. Dies gilt auch, wenn die erforderliche Zahl der Soldatenvertreter eines Vertretungsbereiches infolge des Erlöschens oder Ruhens ihrer Funktion auch durch den Eintritt von Ersatzmännern nicht mehr erreicht werden kann.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40013287","since":"2001-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40128337","since":"2011-05-01","amended_by":"BGBl. II Nr. 126/2011"} -->
 
 **Ort und Zeitpunkt der Wahl**
 § 3. (1) Die Wahl der Soldatenvertreter hat sich auf den jeweiligen Vertretungsbereich zu erstrecken. Sie hat bei dem Vorgesetzten stattzufinden, zu dem Soldatenvertreter zu entsenden sind (Wahlstelle). Dieser Vorgesetzte ist Kommandant der Wahlstelle. Wenn es die räumliche Ausdehnung des Vertretungsbereichs erfordert, hat der Kommandant der Wahlstelle Nebenwahlstellen in der notwendigen Anzahl einzurichten. Die Errichtung einer Nebenwahlstelle ist nicht zulässig, wenn die Zahl der Wahlberechtigten so gering ist, dass eine geheime Wahl nicht gewährleistet werden könnte.
 (2) Die Wahl ist, sofern militärische Erfordernisse nicht entgegenstehen, innerhalb von vier Wochen nach dem Einberufungstermin der Soldaten im Grundwehrdienst durchzuführen.
 (3) Der Tag der Wahl ist vom Kommandanten der Wahlstelle zu bestimmen. Der Wahltag ist in den Fällen des § 2 Abs. 2 so festzusetzen, dass die Wahl innerhalb von drei Wochen nach Einlangen des Antrages auf Neuwahlen oder nach Eintritt des Erlöschens oder des Ruhens stattfinden kann.
-(4) Als Stichtag für die Feststellung der Wahlberechtigung gilt der achte Tag vor dem Wahltag. Wahlberechtigte dürfen vom Stichtag bis zur Beendigung der Wahl nur mit Zustimmung des Bundesministers für Landesverteidigung zu einer anderen militärischen Dienststelle versetzt oder zugeteilt werden.
+(4) Als Stichtag für die Feststellung der Wahlberechtigung gilt der achte Tag vor dem Wahltag. Wahlberechtigte dürfen vom Stichtag bis zur Beendigung der Wahl nur mit Zustimmung des Bundesministers für Landesverteidigung und Sport zu einer anderen militärischen Dienststelle versetzt oder zugeteilt werden.
 (5) Der Kommandant der Wahlstelle hat Beginn und Dauer der Stimmabgabe sowie das Wahllokal so zu bestimmen und zu verlautbaren, dass jeder Wahlberechtigte von seinem Wahlrecht Gebrauch machen kann.
 
 ## § 4
@@ -109,10 +109,10 @@ In den Fällen der Z 2 und 3 bleibt der Stimmzettel insoweit gültig, als er ein
 (7) Das Wahlergebnis und die Namen des Soldatenvertreters sowie dessen Ersatzmänner sind vom Kommandanten der Wahlstelle unverzüglich in seinem Befehlsbereich auf die für Dienstanweisungen im Bundesheer übliche Art kundzumachen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40013293","since":"2001-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40128338","since":"2011-05-01","amended_by":"BGBl. II Nr. 126/2011"} -->
 
 **Sicherstellung der Rechtmäßigkeit**
-§ 9. Werden nach einer Wahl Unregelmäßigkeiten festgestellt, die geeignet waren, das Wahlergebnis zu beeinflussen, so ist die gesamte Wahl oder genau zu bezeichnende Teile davon durch den Bundesminister für Landesverteidigung für ungültig zu erklären. In diesem Fall ist eine Wiederholung der Wahl unter Festsetzung des Wahltages anzuordnen.
+§ 9. Werden nach einer Wahl Unregelmäßigkeiten festgestellt, die geeignet waren, das Wahlergebnis zu beeinflussen, so ist die gesamte Wahl oder genau zu bezeichnende Teile davon durch den Bundesminister für Landesverteidigung und Sport für ungültig zu erklären. In diesem Fall ist eine Wiederholung der Wahl unter Festsetzung des Wahltages anzuordnen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40013294","since":"2001-01-01"} -->
@@ -123,24 +123,30 @@ In den Fällen der Z 2 und 3 bleibt der Stimmzettel insoweit gültig, als er ein
 (3) Für die Abberufung eines Soldatenvertreters oder Ersatzmannes ist die Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit gilt der Soldatenvertreter oder Ersatzmann in seiner Funktion bestätigt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40013295","since":"2001-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40128339","since":"2011-05-01","amended_by":"BGBl. II Nr. 126/2011"} -->
 
-**Sonderbestimmungen für Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr**
-§ 11. Für die Wahl der Soldatenvertreter der Zeitsoldaten mit einem Verpflichtungszeitraum von mindestens einem Jahr sowie für eine Abberufung eines Soldatenvertreters oder Ersatzmannes gelten die §§ 2 bis 10 mit folgenden Maßgaben:
-- 1. Die Wahlberechtigten haben innerhalb der ersten drei Monate jedes dritten Kalenderjahres, erstmals im Jahre 2001, neun Soldatenvertreter sowie neun Ersatzmänner zu wählen.
-- 2. Kommandant der Wahlstelle ist der Bundesminister für Landesverteidigung.
-- 3. Die Wahl erstreckt sich auf den gesamten Wirkungsbereich des Bundesministers für Landesverteidigung.
+**Sonderbestimmungen für Soldaten im Ausbildungsdienst ab dem 13. Monat**
+§ 11. (1) Für die Wahl der Soldatenvertreter für Soldaten im Ausbildungsdienst nach § 44a Abs. 1 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, und deren Ersatzmänner sowie für eine Abberufung eines solchen Soldatenvertreters oder Ersatzmannes gelten, soweit gesetzlich nicht anderes bestimmt ist, die §§ 2 bis 10 mit folgenden Maßgaben:
+- 1. Die Wahlberechtigten haben innerhalb der ersten sechs Monate jedes dritten Kalenderjahres, erstmals im Jahre 2011, zwei Soldatenvertreter sowie zwei Ersatzmänner zu wählen.
+- 2. Kommandant der Wahlstelle ist der Bundesminister für Landesverteidigung und Sport.
+- 3. Die Wahl erstreckt sich auf den gesamten Wirkungsbereich des Bundesministers für Landesverteidigung und Sport.
 - 4. Als Stichtag für die Feststellung der Wahlberechtigung gilt der 42. Tag vor dem Wahltag.
-- 5. Der Wahlausschuss ist acht Wochen vor dem Wahltag zu bestellen. Der Wahlausschuss besteht aus
-  - a) dem an Lebensjahren ältesten Wahlberechtigten,
-  - b) einem vom Bundesminister für Landesverteidigung bestimmten Wahlberechtigten und
-  - c) einem durch die Soldatenvertreter bestimmten Wahlberechtigten.
-- 6. An Stelle des Offiziers nach § 4 Abs. 5, § 6 Abs. 3 und § 8 Abs. 5 kann auch ein sonstiger geeigneter Bediensteter der Zentralstelle des Bundesministeriums für Landesverteidigung bestimmt werden.
-- 7. Die Wählerliste ist durch sechs Wochen vor der Wahl, beginnend mit dem Stichtag, bei den Militärkommanden aufzulegen.
+- 5. Der Wahlausschuss ist acht Wochen vor dem Wahltag zu bestellen.
+- 6. An Stelle des Offiziers nach § 4 Abs. 5, § 6 Abs. 3 und § 8 Abs. 5 kann auch ein sonstiger geeigneter Bediensteter der Zentralstelle des Bundesministeriums für Landesverteidigung und Sport bestimmt werden.
+- 7. Die Wählerliste ist durch sechs Wochen vor der Wahl, beginnend mit dem Stichtag, beim Heerespersonalamt aufzulegen.
 - 8. Das Recht, gegen unrichtige Eintragungen in die Wählerliste Einspruch zu erheben, erlischt zwei Wochen vor dem Wahltag.
 - 9. Die Wahl ist als bundesweite Briefwahl durchzuführen.
-- 10. Der Stimmzettel ist ungültig, wenn er die Namen von mehr als neun wählbaren Soldaten enthält. Enthält der Stimmzettel weniger als neun Namen, so bleibt er gültig. Enthält der Stimmzettel mehrmals den gleichen Namen, so gilt dieser Name als nur einmal beigesetzt.
-- 11. Zu Soldatenvertretern sind jene Soldaten gewählt, die die neun höchsten Stimmenzahlen aufweisen. Zu Ersatzmännern sind jene Soldaten gewählt, die nach den gewählten Soldatenvertretern die neun nächstniedrigeren Stimmenzahlen aufweisen.
+- 10. Der Stimmzettel ist ungültig, wenn er die Namen von mehr als zwei wählbaren Soldaten enthält. Enthält der Stimmzettel weniger als zwei Namen, so bleibt er gültig. Enthält der Stimmzettel mehrmals den gleichen Namen, so gilt dieser Name als nur einmal beigesetzt.
+- 11. Zu Soldatenvertretern sind jene Soldaten gewählt, die die zwei höchsten Stimmenzahlen aufweisen. Zu Ersatzmännern sind jene Soldaten gewählt, die nach den gewählten Soldatenvertretern die zwei nächstniedrigeren Stimmenzahlen aufweisen.
+(2) Für die Wahl der Soldatenvertreter für Soldaten im Ausbildungsdienst nach § 44a Abs. 2 WG 2001 und deren Ersatzmänner sowie für eine Abberufung eines solchen Soldatenvertreters oder Ersatzmannes gelten, soweit gesetzlich nicht anderes bestimmt ist, die §§ 2 bis 6 und 8 bis 10 mit folgenden Maßgaben:
+- 1. Kommandant der Wahlstelle ist der jeweilige Akademie- oder Schulkommandant.
+- 2. In den Fällen des § 2 Abs. 2 hat eine Neuwahl, sofern militärische Erfordernisse nicht entgegenstehen, innerhalb von drei Tagen nach Einlangen des Antrages auf Neuwahlen oder nach Eintritt des Erlöschens oder Ruhens stattzufinden.
+- 3. Als Stichtag für die Feststellung der Wahlberechtigung gilt
+  - a) der erste Tag des jeweiligen Lehrganges oder
+  - b) im Falle der Z 2 der Tag des Einlangens des Antrages auf Neuwahlen oder nach Eintritt des Erlöschens oder Ruhens.
+- 4. Die Wählerliste ist aufzulegen
+  - a) durch drei Tage vor der Wahl, beginnend mit dem Stichtag, oder
+  - b) im Falle der Z 2 einen Tag vor der Neuwahl.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40128340","since":"2011-04-19","amended_by":"BGBl. II Nr. 126/2011"} -->
