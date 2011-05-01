@@ -860,9 +860,9 @@ Dies gilt auch für Handlungsbevollmächtigte der im ersten Satz angeführten ju
 (2) Sofern die Voraussetzungen hiezu vorliegen (§ 55), ist auf Verlangen der ersuchenden Partei anzugeben, ob der Notar die Partei kennt oder auf welche Art ihm ihre Identität bestätigt worden ist. Außer diesem Fall haftet der Notar nicht für die Identität der ersuchenden Partei.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40015735","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 85","id":"NOR40124533","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§. 85. (1) Ist die Partei, welcher die Erklärung gemacht werden sollte, in dem angegebenen Lokal nicht anzutreffen oder verweigert sie dem Notar den Zutritt, die Anhörung oder im Fall des § 83 Abs. 5 die Identitätsfeststellung, so hat der Notar dies zu protokollieren und entweder der Gegenpartei eine Beurkundung mittels eingeschriebener Postsendung mit Rückschein zuzustellen oder dem Gericht vorzulegen, welches die Zustellung nach den für die eigenhändige Zustellung geltenden Vorschriften zu verfügen hat.
+§ 85. (1) Ist die Partei, welcher die Erklärung gemacht werden sollte, in dem angegebenen Lokal nicht anzutreffen oder verweigert sie dem Notar den Zutritt, die Anhörung oder im Fall des § 83 Abs. 5 die Identitätsfeststellung, so hat der Notar dies zu protokollieren und entweder der Gegenpartei eine Beurkundung mittels eingeschriebener Postsendung mit Rückschein zuzustellen oder dem Gericht vorzulegen, welches die Zustellung mit Zustellnachweis zu verfügen hat. Die Zustellung an einen Ersatzempfänger ist zulässig.
 (2) Der Vorgang ist in dem Protokolle und in der Beurkundung anzuführen und zugleich zu bemerken, was zur Verständigung der Gegenpartei vorgekehrt worden ist.
 
 ## § 86
