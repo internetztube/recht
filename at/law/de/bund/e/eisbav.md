@@ -64,15 +64,15 @@ language_status: "official"
 (5) Abs. 1 gilt nicht auf Fahrbahnen von Straßen mit öffentlichem Verkehr.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40001333","since":"2000-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40128653","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **Seitlicher Sicherheitsabstand**
 § 6. (1) Zwischen bewegten Schienenfahrzeugen und Teilen der Umgebung muß ein seitlicher Sicherheitsabstand von mindestens 0,5 m bis zu einer Höhe von 2,0 m über der jeweiligen Standfläche von Arbeitnehmern vorhanden sein.
-(2) Einschränkungen des seitlichen Sicherheitsabstandes dürfen nur vorhanden sein, wenn und soweit dies technisch erforderlich ist. Signale müssen so als Gefahrenstellen gekennzeichnet sein, daß dadurch das Signalbild nicht verändert wird.
+(2) Einschränkungen des seitlichen Sicherheitsabstandes dürfen nur vorhanden sein, wenn und soweit dies technisch erforderlich ist.
 (3) Bei Straßenbahnen muß außerhalb von Arbeitsstätten der seitliche Sicherheitsabstand gemäß Abs. 1 nicht vorhanden sein, wenn ein Aufenthalt von Arbeitnehmern zwischen bewegten Schienenfahrzeugen und Teilen der Umgebung außerhalb von Arbeitsstätten nicht vorgesehen ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40001334","since":"2000-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40128654","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **Bedienungsraum**
 § 7. (1) In Bereichen, in denen Tätigkeiten an Schienenfahrzeugen entlang des Gleises, beispielsweise Kuppeln oder Fahrzeugprüfungen, oder damit zusammenhängende Tätigkeiten, beispielsweise Hemmschuhlegen oder Weichenstellen, durchgeführt werden, muß ein Bedienungsraum vorhanden sein.
@@ -90,7 +90,7 @@ language_status: "official"
   - b) der Abstand von bewegten Schienenfahrzeugen mindestens 0,6 m beträgt,
   - c) vorgesorgt ist, daß für die mit den Tätigkeiten an Schienenfahrzeugen zusammenhängenden Tätigkeiten die Geschwindigkeit dieser Schienenfahrzeuge auf höchstens 10 km/h beschränkt ist, und
   - d) vorgesorgt ist, daß im Bereich der Einbauten kein Abspringen von bewegten Schienenfahrzeugen erfolgt.
-(7) Müssen Signale als Gefahrenstellen gekennzeichnet sein, so darf das Signalbild dadurch nicht verändert werden.
+(Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 156/2011)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40086134","since":"2006-12-30","amended_by":"BGBl. II Nr. 536/2006"} -->
@@ -301,13 +301,13 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (6) Sind Maßnahmen gemäß Abs. 2 bis 5 nicht möglich, so darf die Fahrt eines Schienenfahrzeuges erst nach Räumung des Gefahrenraumes des Gleises zugelassen werden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40107225","since":"2009-07-02","amended_by":"BGBl. II Nr. 208/2009"} -->
+<!-- {"label":"§ 26a","id":"NOR40128655","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **Sicherungsmaßnahmen im Tunnel**
 § 26a. (1) Bei der Festlegung von Sicherungsmaßnahmen für Bauarbeiten im Tunnel müssen Arbeitgeber sicherstellen, dass entweder Fahrten von Schienenfahrzeugen nicht zugelassen werden oder die Gleise im Tunnel vor Fahrten von Schienenfahrzeugen rechtzeitig geräumt sind.
 (2) Grundsätzlich sind Fahrten von Schienenfahrzeugen bei Bauarbeiten im Tunnel in diesem Bereich nicht zulässig. Sofern die Voraussetzungen dafür gegeben sind, ist dies durch technische Maßnahmen sicherzustellen, ansonsten sind betriebliche Maßnahmen vorzusehen. Für Fahrten in Zusammenhang mit den Bauarbeiten sind die dafür erforderlichen zusätzlichen Sicherungsmaßnahmen festzulegen.
-(3) Sind Maßnahmen gemäß Abs. 2 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und die Rettungsnischen rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 160 km/h zu beschränken.
-(4) Sind Maßnahmen gemäß Abs. 2 nicht möglich und keine Rettungsnischen vorhanden, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und bereitgestellte Fahrzeuge oder andere mobile Einrichtungen zum Schutz der Arbeitnehmer (zB mobile Instandhaltungseinheit) rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 160 km/h zu beschränken.
+(3) Sind Maßnahmen gemäß Abs. 2 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und bereitgestellte Fahrzeuge oder andere mobile Einrichtungen zum Schutz der Arbeitnehmer (z. B. mobile Instandhaltungseinheit) rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge so weit zu beschränken, dass Arbeitnehmer in den bereitgestellten Fahrzeugen oder anderen mobilen Einrichtungen zum Schutz der Arbeitnehmer nicht gefährdet werden können.
+(4) Sind Maßnahmen gemäß Abs. 2 und Abs. 3 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und die Rettungsnischen rechtzeitig aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge auf höchstens 160 km/h zu beschränken.
 (5) Sind Maßnahmen gemäß Abs. 2 bis Abs. 4 nicht möglich, so ist durch technische Einrichtungen vorzusorgen, dass die Arbeitnehmer die Annäherung eines Schienenfahrzeuges rechtzeitig wahrnehmen und rechtzeitig den Randweg (ebene Standfläche entlang der Tunnelwand) aufsuchen können. In diesem Fall ist die Geschwindigkeit für Schienenfahrzeuge zu beschränken
 - a) bei zweigleisigen Tunneln bei einer Sperre des Arbeitsgleises und einem Aufenthalt des Arbeitnehmers auf dem Randweg des Arbeitsgleises auf 40 km/h,
 - b) bei eingleisigen Tunneln und einem Abstand zwischen Gleisachse und Tunnelwand von mindestens 2,5 m auf 10 km/h.
@@ -430,7 +430,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (2) Zur Regelung des Straßenbahnbetriebes auf Straßenbahnen gemäß § 5 Abs. 1 und Abs. 2 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale Sh 3b, Sh 3c, Vb 1, Vb 2 und Vb 3 gemäß Anlage 2 der Straßenbahnverordnung 1999, BGBl. II Nr. 76/2000, zu verwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40060815","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+<!-- {"label":"§ 38","id":"NOR40128656","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **6. Abschnitt**
 **Allgemeine Bestimmungen für Arbeitsmittel**
@@ -440,15 +440,16 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 - 2. Wagenkippanlagen,
 - 3. Eisenbahnsicherungsanlagen,
 - 4. technische Eisenbahnkreuzungssicherungsanlagen (zB Lichtzeichenanlagen, Schrankenanlagen),
-- 5. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen - SAS),
+- 5. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen – SAS),
 - 6. ortsfeste Überwachungseinrichtungen für die Sicherheit von Schienenfahrzeugen (zB Heißläuferortungsanlagen, Flachstellenortungsanlagen),
 - 7. Kraftfahrzeuge zum Ziehen von Schienenfahrzeugen, soweit sie vom Hersteller oder Inverkehrbringer für diese Verwendung nicht vorgesehen sind.
 (2) Die Abnahmeprüfung nach Abs. 1 muss mindestens die Prüfinhalte des § 7 Abs. 2 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, umfassen.
 (3) Für Abnahmeprüfungen nach Abs. 1 sind Personen gemäß § 7 Abs. 3 Z 1 bis Z 3 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, heranzuziehen.
 (4) Für Abnahmeprüfungen nach Abs. 1 Z 6 dürfen auch Personen gemäß § 7 Abs. 4 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, herangezogen werden.
+(5) Die Verpflichtung zur Prüfung von Arbeitsmitteln nach anderen Rechtsvorschriften, insbesondere gemäß der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, wird durch Abs. 1 bis Abs. 4 nicht berührt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40060816","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+<!-- {"label":"§ 39","id":"NOR40128657","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **Wiederkehrende Prüfung**
 § 39. (1) Folgende Arbeitsmittel sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, einer wiederkehrenden Prüfung zu unterziehen:
@@ -457,21 +458,23 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 - 3. Wagenkippanlagen,
 - 4. Eisenbahnsicherungsanlagen,
 - 5. technische Eisenbahnkreuzungssicherungsanlagen (zB Lichtzeichenanlagen, Schrankenanlagen),
-- 6. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen - SAS),
+- 6. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen – SAS),
 - 7. ortsfeste Überwachungseinrichtungen für die Sicherheit von Schienenfahrzeugen (zB Heißläuferortungsanlagen, Flachstellenortungsanlagen),
 - 8. Kraftfahrzeuge zum Ziehen von Schienenfahrzeugen, soweit sie vom Hersteller oder Inverkehrbringer für diese Verwendung nicht vorgesehen sind.
 (2) Die wiederkehrende Prüfung muss mindestens die Prüfinhalte des § 8 Abs. 2 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, umfassen.
-(3) Für wiederkehrende Prüfungen nach Abs. 1 sind Personen gemäß § 7 Abs. 3 oder nach § 7 Abs. 4 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, oder sonstige geeignete fachkundige Personen heranzuziehen.
+(3) Für wiederkehrende Prüfungen nach Abs. 1 sind Personen gemäß § 7 Abs. 3 oder nach § 7 Abs. 4 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, oder sonstige geeignete fachkundige Personen heranzuziehen
+(4) Die Verpflichtung zur Prüfung von Arbeitsmitteln nach anderen Rechtsvorschriften, insbesondere gemäß der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, wird durch Abs. 1 bis Abs. 3 nicht berührt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40060817","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+<!-- {"label":"§ 40","id":"NOR40128658","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **Prüfung nach außergewöhnlichen Ereignissen**
 § 40. (1) Arbeitsmittel, bei denen wiederkehrende Prüfungen durchzuführen sind (§ 39 Abs. 1), sind nach außergewöhnlichen Ereignissen, die schädliche Einwirkungen auf die Sicherheit des Arbeitsmittels haben können, auf ihren ordnungsgemäßen Zustand zu prüfen. Zu den außergewöhnlichen Ereignissen zählen insbesondere die in § 9 Abs. 1 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, angeführten Ereignisse.
 (2) Zu diesen Prüfungen sind Personen gemäß § 7 Abs. 3 oder nach § 7 Abs. 4 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, oder sonstige geeignete fachkundige Personen heranzuziehen.
+(3) Die Verpflichtung zur Prüfung von Arbeitsmitteln nach anderen Rechtsvorschriften, insbesondere gemäß der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, wird durch Abs. 1 und Abs. 2 nicht berührt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40060818","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+<!-- {"label":"§ 41","id":"NOR40128659","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **Prüfung nach Aufstellung**
 § 41. (1) Für den Fall, dass die folgenden Arbeitsmittel ortsveränderlich eingesetzt werden, sind sie nach jeder Aufstellung an einem neuen Einsatzort vor ihrer Verwendung einer Prüfung zu unterziehen:
@@ -480,6 +483,13 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 - 3. technische Einrichtungen gemäß § 26 Abs. 3 und Abs. 4 EisbAV (zB automatische Warnsysteme – AWS oder signalabhängige Arbeitsstellensicherungsanlagen – SAS).
 (2) Die Prüfung nach Aufstellung muss mindestens die Prüfinhalte des § 10 Abs. 2 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, umfassen.
 (3) Für die Prüfung nach Aufstellung sind geeignete fachkundige Personen heranzuziehen.
+(4) Die Verpflichtung zur Prüfung von Arbeitsmitteln nach anderen Rechtsvorschriften, insbesondere gemäß der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, wird durch Abs. 1 bis Abs. 3 nicht berührt.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40128664","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
+
+**Wartung von Arbeitsmitteln**
+§ 41a. Für die unter § 39 Abs. 1 Z 1 bis Z 6 und Z 8 angeführten Arbeitsmittel sind Wartungsbücher zu führen. In die Wartungsbücher sind die durchgeführten Wartungen unter Angabe der gewarteten Teile der Arbeitsmittel einzutragen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40060819","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
@@ -512,13 +522,13 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (2) Für Hemmschuhe müssen geeignete und leicht erreichbare Ablagestellen vorhanden sein.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40060823","since":"2005-01-01","amended_by":"BGBl. II Nr. 505/2004"} -->
+<!-- {"label":"§ 46","id":"NOR40128660","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **Schienenfahrzeuge**
 § 46. (1) Schienenfahrzeuge müssen so beschaffen sein, dass sie ihrem Bestimmungszweck entsprechend sicher betrieben werden können.
 (2) Schienenfahrzeuge, die mit der Hand gekuppelt werden, müssen an den Stirnseiten so gestaltet sein, dass ein gefahrloses Kuppeln möglich ist und für diese Tätigkeit ausreichend Raum vorhanden ist. Dies gilt nicht, wenn zum Kuppeln nicht zwischen die Schienenfahrzeuge getreten werden muss.
 (3) Unter Puffern von Schienenfahrzeugen, unter denen Arbeitnehmer zum Kuppeln gebückt hindurchgehen müssen, müssen Kupplerhandgriffe angebracht sein.
-(4) Schienenfahrzeuge müssen im Bereich jeder Stirnseite so eingerichtet sein, dass Arbeitnehmer, die Verschubarbeiten durchführen, sicher mitfahren können. Ein Rückhaltesystem gemäß § 53 Abs. 2 der Arbeitsmittelverordnung (AM-VO), BGBl. II Nr. 164/2000, ist nicht erforderlich.
+(4) Schienenfahrzeuge müssen im Bereich jeder Stirnseite so eingerichtet sein, dass Arbeitnehmer, die Verschubarbeiten durchführen, sicher mitfahren können.
 (5) Abs. 4 gilt nicht für Schienenfahrzeuge, bei denen das Mitfahren beim Verschieben nicht erforderlich ist.
 (6) Einrichtungen zum Mitfahren beim Bewegen von Schienenfahrzeugen sowie Arbeitsplätze auf Schienenfahrzeugen müssen so beschaffen und bemessen sein, dass die Arbeitnehmer genügend Raum für ihre Tätigkeit haben und sich gegen Absturz sichern können. Die Einrichtungen müssen sicher zugänglich sein.
 (7) Türen von Triebfahrzeugen und Steuerwagen, die dem Zugang zu Führerständen dienen, müssen vom Boden aus öffenbar eingerichtet sein.
@@ -562,10 +572,10 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 - 3. Arbeiten als Betriebsleiter: mindestens 28 Unterrichtseinheiten (Anhang 3).
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40091419","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+<!-- {"label":"§ 50","id":"NOR40128661","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **Ausbildungsteilnahme**
-§ 50. Zur Ausbildung für Arbeiten als Sicherungsaufsicht (§ 49 Z 2) dürfen Ausbildungseinrichtungen nur Personen als Kursteilnehmer zulassen, die bereits über einen Nachweis der Fachkenntnisse für Arbeiten als Sicherungsposten (§ 49 Z 1) verfügen.
+§ 50. Zur Ausbildung für Arbeiten als Sicherungsaufsicht (§ 49 Z 2) dürfen Ausbildungseinrichtungen nur Personen als Kursteilnehmer zulassen, die bereits über einen Nachweis der Fachkenntnisse für Arbeiten als Sicherungsposten (§ 49 Z 1) und über eine praktische Verwendung von mindestens fünfhundert Stunden im Rahmen von Bauarbeiten im Gefahrenraum der Gleise verfügen, davon mindestens fünfzig Stunden als Sicherungsposten.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40091420","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
@@ -599,12 +609,14 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (12) Bescheide zur Bestellung von Betriebsleitern von Anschlussbahnen gemäß § 48 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007, die vor dem 1. Jänner 2008 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung. Bescheide zur Bestellung von Betriebsleitern von Hauptbahnen, Nebenbahnen und Straßenbahnen gemäß § 48 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 208/2009, die vor dem 1. Jänner 2010 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40091422","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
+<!-- {"label":"§ 53","id":"NOR40128662","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
 **Inkrafttreten**
 § 53. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
 (2) Die Bestimmungen der §§ 1 Abs. 5 und Abs. 6, 26 sowie 38 bis 47 treten am 1. Jänner 2005 in Kraft.
 (3) Die Bestimmungen der §§ 1 Abs. 7 und 48 bis 52 sowie die Anhänge 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007 treten am 1. Jänner 2008 in Kraft.
+(4) Die Bestimmungen des § 37a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 156/2011 treten am 1. Jänner 2012 in Kraft.
+(5) Die Bestimmungen der §§ 26a Abs. 3 und 4, 38 Abs. 5, 39 Abs. 4, 40 Abs. 3, 41 Abs. 4, 41a samt Überschrift und 50 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 156/2011 treten mit Ablauf des Tages ihrer Kundmachung in Kraft, gleichzeitig treten die Bestimmungen der § 6 Abs. 2 zweiter Satz und §§ 7 Abs. 7 sowie 46 Abs. 4 zweiter Satz außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40091423","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
