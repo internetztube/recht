@@ -1435,14 +1435,14 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (4) Nach Beendigung der Observation nach § 130 Abs. 3 und der verdeckten Ermittlung nach § 131 Abs. 2 und nach Abschluss des Scheingeschäfts sind dem Beschuldigten und den Betroffenen, sofern ihre Identität bekannt oder ohne besonderen Verfahrensaufwand feststellbar ist, die Anordnungen und Genehmigungen nach Abs. 1 und 2 zuzustellen. Diese Zustellung kann jedoch aufgeschoben werden, solange durch sie der Zweck der Ermittlungen in diesem oder in einem anderen Verfahren gefährdet wäre.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40050593","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 134","id":"NOR40128439","since":"2011-05-21","amended_by":"BGBl. I Nr. 33/2011"} -->
 
 **5. Abschnitt**
-**Beschlagnahme von Briefen, Auskunft über Daten einer Nachrichtenübermittlung sowie Überwachung von Nachrichten und von Personen**
+**Beschlagnahme von Briefen, Auskunft über Daten einer Nachrichtenübermittlung, Auskunft über Vorratsdaten sowie Überwachung von Nachrichten und von Personen**
 **Definitionen**
 § 134. Im Sinne dieses Bundesgesetzes ist
 - 1. „Beschlagnahme von Briefen“ das Öffnen und Zurückbehalten von Telegrammen, Briefen oder anderen Sendungen, die der Beschuldigte abschickt oder die an ihn gerichtet werden,
-- 2. „Auskunft über Daten einer Nachrichtenübermittlung“ die Erteilung einer Auskunft über Verkehrsdaten (§ 92 Abs. 3 Z 4 TKG), Zugangsdaten (§ 92 Abs. 3 Z 4a TKG) und Standortdaten (§ 92 Abs. 3 Z 6 TKG) eines Telekommunikationsdienstes oder eines Dienstes der Informationsgesellschaft (§ 1 Abs. 1 Z 2 des Notifikationsgesetzes),
+- 2. „Auskunft über Daten einer Nachrichtenübermittlung“ die Erteilung einer Auskunft über Verkehrsdaten (§ 92 Abs. 3 Z 4 TKG), Zugangsdaten (§ 92 Abs. 3 Z 4a TKG), die nicht einer Anordnung gemäß § 76a Abs. 2 unterliegen, und Standortdaten (§ 92 Abs. 3 Z 6 TKG) eines Telekommunikationsdienstes oder eines Dienstes der Informationsgesellschaft (§ 1 Abs. 1 Z 2 des Notifikationsgesetzes),
 - 3. „Überwachung von Nachrichten“ das Ermitteln des Inhalts von Nachrichten (§ 92 Abs. 3 Z 7 TKG), die über ein Kommunikationsnetz (§ 3 Z 11 TKG) oder einen Dienst der Informationsgesellschaft (§ 1 Abs. 1 Z 2 des Notifikationsgesetzes) ausgetauscht oder weitergeleitet werden,
 - 4. „optische und akustische Überwachung von Personen“ die Überwachung des Verhaltens von Personen unter Durchbrechung ihrer Privatsphäre und der Äußerungen von Personen, die nicht zur unmittelbaren Kenntnisnahme Dritter bestimmt sind, unter Verwendung technischer Mittel zur Bild- oder Tonübertragung und zur Bild- oder Tonaufnahme ohne Kenntnis der Betroffenen,
 - 5. „Ergebnis“ (der unter Z 1 bis 4 angeführten Beschlagnahme, Auskunft oder Überwachung) der Inhalt von Briefen (Z 1), die Daten einer Nachrichtenübermittlung oder des Inhalts übertragener Nachrichten (Z 2 und 3) und die Bild- oder Tonaufnahme einer Überwachung (Z 4).
@@ -4356,7 +4356,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40124608","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 514","id":"NOR40128448","since":"2011-05-21","amended_by":"BGBl. I Nr. 33/2011"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4376,6 +4376,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (12) §§ 199, 209a und 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2010, treten mit 1. Jänner 2011 in Kraft und mit Ablauf des 31. Dezember 2016 wieder außer Kraft.
 (13) §§ 19 Abs. 1 Z 3, 20a, 20b, § 39 Abs. 1a, 26 Abs. 3, 28a, 32a, 100a und 516 Abs. 7 und 8 in der Fassung BGBl. I Nr. 108/2010 treten mit 1. September 2011 in Kraft.
 (14) §§ 31 Abs. 5 und 6, 33 Abs. 2, 83 Abs. 1 und 2, 84 Abs. 2, 88 Abs. 1, 89 Abs. 2 bis Abs. 2b, Abs. 4 und Abs. 5, 153 Abs. 4, 176 Abs. 3, 187 Abs. 3, 196 Abs. 2 und 285 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. §§ 126 Abs. 2, 2a bis 2c, 381 Abs. 1 Z 2a und Abs. 6 treten mit 1. Juli 2011 in Kraft. § 31 Abs. 5 und 6 in der Fassung des genannten Bundesgesetzes ist auf Verfahren anzuwenden, die nach Inkrafttreten dem Gericht zur Entscheidung vorgelegt wurden. § 196 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011 ist auf Verfahren anzuwenden, in denen der Antrag auf Fortführung nach Inkrafttreten bei der Staatsanwaltschaft eingebracht wurde.
+(15) §§ 76a, 134 Z 2a und 5, 135, 137 Abs. 3, 138 Abs. 1, Abs. 2 und Abs. 5, 140 Abs. 1 Z 4, 144 Abs. 3, 145 Abs. 3, 147 Abs. 1 und 3 und § 381 Abs. 1 Z 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 33/2011 treten mit 1. April 2012 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

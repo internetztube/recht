@@ -1337,7 +1337,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40113675","since":"2009-12-31","amended_by":"BGBl. I Nr. 133/2009"} -->
+<!-- {"label":"§ 94","id":"NOR40128430","since":"2011-05-21","amended_by":"BGBl. I Nr. 33/2011"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1371,6 +1371,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (27) § 56 Abs. 1 Z 3a und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2009 tritt mit 4. Jänner 2010 in Kraft.
 (28) Die §§ 58b Abs. 1 und 4 sowie 91c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2009 treten mit 1. Jänner 2010 in Kraft.
 (29) § 54 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2009 tritt mit 1. Jänner 2010 in Kraft
+(30) §§ 53 Abs. 3a, 3b, 3c, 3d und Abs. 4, 91c Abs 1 sowie § 91d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2011 treten mit 1. April 2012 in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
