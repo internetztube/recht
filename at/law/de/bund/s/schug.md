@@ -464,13 +464,13 @@ Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer 
 (4) Erfolgreich abgeschlossene Pflichtgegenstände, die Prüfungsgebiet einer verpflichtend vorgesehenen Vorprüfung waren, sind im Rahmen einer allfälligen Wiederholung der Schulstufe grundsätzlich nicht zu besuchen. Im Ausmaß der dadurch entfallenen Unterrichtsstunden ist der Schüler mit Zustimmung des Schulleiters jedoch berechtigt, den Unterricht im betreffenden Unterrichtsgegenstand oder in anderen Unterrichtsgegenständen der betreffenden Schulstufe zu besuchen, sofern dadurch keine Klassenteilung erforderlich ist. Die im Rahmen des Unterrichtes im Sinne des zweiten Satzes erbrachten Leistungen sind nicht zu beurteilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12127416","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
+<!-- {"label":"§ 28","id":"NOR40128603","since":"2011-05-21","amended_by":"BGBl. I Nr. 29/2011"} -->
 
 **Aufnahme in die 1. Stufe einer Hauptschule, einer mittleren oder einer höheren Schule**
 § 28. (1) Der erfolgreiche Abschluß der 4. Stufe der Volksschule als Voraussetzung für die Aufnahme in die 1. Stufe einer Hauptschule oder einer allgemeinbildenden höheren Schule ist gegeben, wenn das Zeugnis über die 4. Stufe der Volksschule in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend“ enthält. Darüber hinaus gilt für die Aufnahme in die erste Klasse einer allgemeinbildenden höheren Schule § 40 Abs. 1 des Schulorganisationsgesetzes. Die vorstehenden Bestimmungen finden keine Anwendung bei Aufnahme eines Schülers mit sonderpädagogischem Förderbedarf in eine Hauptschule oder die Unterstufe einer allgemeinbildenden höheren Schule auf Grund des § 8a Abs. 1 des Schulpflichtgesetzes 1985.
-(2) Schüler der 4. Stufe der Volksschule, die sich zum Besuch einer allgemeinbildenden höheren Schule angemeldet und dies dem Klassenlehrer mitgeteilt haben, sind - wenn sie die Aufnahmsvoraussetzungen gemäß § 40 Abs. 1 erster Satz des Schulorganisationsgesetzes nicht erfüllen - hievon nachweislich sechs Wochen vor dem Ende des Unterrichtsjahres schriftlich in Kenntnis zu setzen. Der Schüler ist berechtigt, sich in diesem Fall binnen zwei Wochen beim Schulleiter der allgemeinbildenden höheren Schule zur Ablegung der Aufnahmsprüfung gemäß § 40 Abs. 1 zweiter Satz des Schulorganisationsgesetzes anzumelden.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 29/2011)
 (3) Der erfolgreiche Abschluß der 8. Schulstufe bzw. die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht als Voraussetzung für die Aufnahme in die 1. Stufe einer mittleren oder höheren Schule ist gegeben, wenn
-- 1. das Jahreszeugnis der 8. Stufe der Volksschule, der 4. Stufe der Hauptschule oder der 4. oder der 5. Stufe der allgemeinbildenden höheren Schule in allen Pflichtgegenständen (ausgenommen in den Pflichtgegenständen Latein und Geometrisches Zeichnen sowie in zusätzlichen schulautonomen Pflichtgegenständen und in besonderen Pflichtgegenständen an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung) eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend“ enthält oder
+- 1. das Jahreszeugnis der 8. Stufe der Volksschule, der 4. Stufe der Hauptschule oder der 4. oder der 5. Stufe der allgemeinbildenden höheren Schule in allen Pflichtgegenständen (ausgenommen in den Pflichtgegenständen Latein/Zweite lebende Fremdsprache und Geometrisches Zeichnen sowie in zusätzlichen schulautonomen Pflichtgegenständen und in besonderen Pflichtgegenständen an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung) eine Beurteilung aufweist und in keinem dieser Pflichtgegenstände die Note „Nicht genügend“ enthält oder
 - 2. der Schüler nach mindestens achtjähriger Schullaufbahn einen ausländischen Schulbesuch erfolgreich abgeschlossen hat; wenn das Zeugnis über den ausländischen Schulbesuch keinen Nachweis über den positiven Abschluß in Deutsch enthält, ist eine Externistenprüfung über den Lehrstoff des Unterrichtsgegenstandes Deutsch in der Hauptschule abzulegen.
 Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht gegeben, wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe der Volksschule oder der 3. Klasse der Hauptschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat.
 (4) Zeugnisse von Sonderschulen, in denen der Lehrplan der Volksschule, der Hauptschule oder der Polytechnischen Schule angewendet wird, sind im Sinne der vorstehenden Absätze wie Zeugnisse der Volks- bzw. Hauptschule bzw. der Polytechnischen Schule zu werten.
@@ -877,11 +877,11 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (2) Außer den erzieherischen Aufgaben hat er auch die mit seiner Erziehertätigkeit verbundenen administrativen Aufgaben zu übernehmen und an Lehrerkonferenzen, die Angelegenheiten des Betreuungsteiles betreffen, teilzunehmen. § 51 Abs. 3 ist insoweit anzuwenden, als er den Betreuungsteil betrifft.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40019423","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 56","id":"NOR40128604","since":"2011-05-21","amended_by":"BGBl. I Nr. 29/2011"} -->
 
 **Schulleiter**
 § 56. (1) Der Schulleiter ist zur Besorgung aller Angelegenheiten nach diesem Bundesgesetz zuständig, sofern dieses nicht die Zuständigkeit anderer schulischer Organe oder der Schulbehörden festlegt.
-(2) Der Schulleiter ist der unmittelbare Vorgesetzte aller an der Schule tätigen Lehrer und sonstigen Bediensteten. Ihm obliegt die Leitung der Schule und die Pflege der Verbindung zwischen der Schule, den Schülern und den Erziehungsberechtigten, bei Berufsschulen auch den Lehrberechtigten.
+(2) Der Schulleiter ist der unmittelbare Vorgesetzte aller an der Schule tätigen Lehrer und sonstigen Bediensteten. Ihm obliegt die Leitung der Schule und die Pflege der Verbindung zwischen der Schule, den Schülern und den Erziehungsberechtigten, bei Berufsschulen auch den Lehrberechtigten. Seine Aufgaben umfassen insbesondere Schulleitung und management, Qualitätsmanagement, Schul- und Unterrichtsentwicklung, Führung und Personalentwicklung sowie Außenbeziehungen und Öffnung der Schule.
 (3) Der Schulleiter hat die Lehrer in ihrer Unterrichts- und Erziehungsarbeit (§ 17) zu beraten und sich vom Stand des Unterrichtes und von den Leistungen der Schüler regelmäßig zu überzeugen.
 (4) Außer den ihm obliegenden unterrichtlichen, erzieherischen und administrativen Aufgaben hat er für die Einhaltung aller Rechtsvorschriften und schulbehördlichen Weisungen sowie für die Führung der Amtsschriften der Schule und die Ordnung in der Schule zu sorgen. Für die Beaufsichtigung der Schüler im Sinne des § 51 Abs. 3 hat er eine Diensteinteilung zu treffen. Er hat dem Schulerhalter wahrgenommene Mängel der Schulliegenschaften und ihrer Einrichtungen zu melden.
 (5) Pflichten, die dem Schulleiter auf Grund von anderen, insbesondere von dienstrechtlichen Vorschriften obliegen, bleiben unberührt.
@@ -1374,7 +1374,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40119639","since":"2010-07-20","amended_by":"BGBl. I Nr. 52/2010"} -->
+<!-- {"label":"§ 82","id":"NOR40128605","since":"2011-05-21","amended_by":"BGBl. I Nr. 29/2011"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1434,7 +1434,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 - 3. § 12 Abs. 1 vorletzter Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (5m) § 3 Abs. 3 sowie § 23 Abs. 1a und 1c dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2008 treten mit 1. Jänner 2008 in Kraft.
 (5n) § 17 Abs. 1a, § 19 Abs. 2a und § 42 Abs. 6 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2008 treten mit 1. September 2008 in Kraft. § 19 Abs. 2b tritt mit Ablauf des 31. August 2008 außer Kraft.
-(5o) § 22 Abs. 8, § 23 Abs. 1a, die Überschrift des 8. Abschnitts und Abschnitt 8a (§§ 42a bis 42j) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2009 treten mit 1. September 2013 in Kraft und finden (mit Ausnahme des § 23 Abs. 1a) auf Reifeprüfungen ab dem Haupttermin 2014 Anwendung. § 11 Abs. 3a, § 36 Abs. 3, § 37 Abs. 2, § 64 Abs. 2 Z 1 lit. m, § 71 Abs. 2 lit. f und § 78b samt Überschrift in der Fassung des genannten Bundesgesetzes treten mit 1. September 2009 in Kraft.
+(5o) § 23 Abs. 1a, die Überschrift des 8. Abschnitts und Abschnitt 8a (§§ 42a bis 42j) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2009 treten mit 1. September 2013 in Kraft und finden (mit Ausnahme des § 23 Abs. 1a) auf Reifeprüfungen ab dem Haupttermin 2014 Anwendung. § 11 Abs. 3a, § 36 Abs. 3, § 37 Abs. 2, § 64 Abs. 2 Z 1 lit. m, § 71 Abs. 2 lit. f und § 78b samt Überschrift in der Fassung des genannten Bundesgesetzes treten mit 1. September 2009 in Kraft.
 (5p) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010 treten wie folgt in bzw. außer Kraft:
 - 1. § 14 Abs. 2 und 5, § 15 Abs. 1 und 5, § 51 Abs. 2, § 78b Abs. 1 und § 82b samt Überschrift treten mit 1. September 2010 in Kraft,
 - 2. die Überschrift des Abschnitts 8 sowie die §§ 34 bis 36, 36a und 37 bis 41 sowie 71 Abs. 2 lit. f treten mit 1. September 2010 in Kraft und finden abweichend von diesem Zeitpunkt
@@ -1442,6 +1442,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
   - b) hinsichtlich der berufsbildenden mittleren und höheren Schulen sowie der höheren Anstalten der Lehrerbildung und der Erzieherbildung auf abschließende Prüfungen mit Haupttermin ab 2015 Anwendung,
 - 3. § 23 Abs. 1a und § 41a samt Überschrift treten mit 1. September 2013 in Kraft,
 - 4. die Überschrift des Abschnitts 8a sowie die §§ 42a bis 42i jeweils samt Überschrift treten mit Ablauf des 31. August 2010 außer Kraft.
+(5q) § 28 Abs. 3 und § 56 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2011 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Zum gleichen Zeitpunkt tritt § 28 Abs. 2 außer Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
