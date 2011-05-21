@@ -308,13 +308,28 @@ Erneuerungsgebühren
 (4) Alle gezahlten, noch nicht fällig gewordenen Jahresgebühren für Patente, Gebrauchsmuster und Schutzzertifikate, Pauschalgebühren für Gebrauchsmuster und Erneuerungsgebühren für Muster und Marken sind zurückzuzahlen, wenn das Schutzrecht vor Fälligkeit in Wegfall kommt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40125541","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40128452","since":"2011-05-21","amended_by":"BGBl. I Nr. 36/2011"} -->
 
 **Verfahrensgebühren**
 § 28. (1) Die Gebühren betragen für:
 - 1. die Beschwerde an die Rechtsmittelabteilung im Verfahren
-ohne Gegenpartei ………………………………………………...220 Euro,
-mit Gegenpartei .………………………………………………...370 Euro,
+- ohne Gegenpartei 220 Euro,
+- mit Gegenpartei 370 Euro,
+- 2. den Antrag auf Anberaumung einer mündlichen Verhandlung vor der
+- Rechtsmittelabteilung, der Rechtsabteilung oder der Technischen
+- Abteilung 210 Euro,
+- 3. jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag 450 Euro,
+- 4. die Berufung und die Beschwerde an den Obersten Patent- und
+- Markensenat 600 Euro,
+- 5. die Kostenberufung an den Obersten Patent- und Markensenat 300 Euro,
+- 6. den Antrag auf Änderung des Namens oder der Firma des
+- Anmelders oder Rechtsinhabers 40 Euro,
+- 7. den Antrag auf Änderung des Anmelders oder Rechtsinhabers, auf
+- Eintragung oder Löschung einer Lizenz oder Lizenzübertragung,
+- eines Pfandrechtes oder eines sonstigen, insbesondere dinglichen
+- Rechtes 85 Euro,
+- 8. den Antrag auf Änderung des Anmelders oder Rechtsinhabers einer
+- Verbandsmarke 340 Euro,
 - 9. den Antrag auf Eintragung einer Streitanmerkung 40 Euro,
 - 10. den Antrag auf Weiterbehandlung 150 Euro,
 - 11. den Antrag auf Wiedereinsetzung in den vorigen Stand 220 Euro.
@@ -385,11 +400,12 @@ mit Gegenpartei .………………………………………………...370 Eu
 (Anm.: Abs. 5 Tritt mit dem Inkrafttreten des Übereinkommens über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente in Kraft.)
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40125545","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 36a","id":"NOR40128453","since":"2011-05-21","amended_by":"BGBl. I Nr. 36/2011"} -->
 
 § 36a. (1) Für Anmeldungen und Anträge, die vor dem Inkrafttreten des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, eingereicht werden, sind § 3 Abs. 1, §§ 5, 13 Abs. 1 und 9, § 15 Abs. 1, §§ 17, 20 Z 1, § 22 Abs. 1 Z 2, §§ 23, 25, 26 Abs. 4 und § 28 Abs. 1 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 (2) Für Jahres- und Erneuerungsgebühren für Schutzzertifikate, Marken und Muster, deren Fälligkeitstag vor dem Inkrafttreten des Budgetbegleitgesetzes 2011 liegt, sind § 18 Abs. 1, § 21 Abs. 1 und § 24 Abs. 1 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 (3) Für Jahres- und Erneuerungsgebühren für Schutzzertifikate, Marken und Muster, deren Fälligkeitstag nach dem Inkrafttreten des Budgetbegleitgesetzes 2011 liegt und deren Zahlung vor Inkrafttreten dieses Bundesgesetzes rechtswirksam bewirkt wurde, sind § 18 Abs. 1, § 21 Abs. 1 und § 24 Abs. 1 bis 1b in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(4) Für Anträge, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 36/2011 eingereicht werden, ist § 28 Abs. 1 Z 2 bis 11 in der vor dem 1. Jänner 2011 geltenden Fassung weiter anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40059745","since":"2005-07-01"} -->
@@ -403,7 +419,7 @@ mit Gegenpartei .………………………………………………...370 Eu
 § 39. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40125543","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40128454","since":"2011-05-21","amended_by":"BGBl. I Nr. 36/2011"} -->
 
 § 40. (1) Dieses Bundesgesetz tritt mit Beginn des siebenten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2004 folgenden Monats in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -417,6 +433,7 @@ mit Gegenpartei .………………………………………………...370 Eu
 (10) §§ 17, 18 Abs. 1, § 20 Z 1, § 21 Abs. 1, § 22 Abs. 1 Z 2, § 24 Abs. 1, §§ 25, 28 Abs. 1 und § 36a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten am 1. Jänner 2011 in Kraft.
 (11) § 13 Abs. 1 und 9 in der Fassung des Budgetbegleitgesetzes 2011 tritt am 1. April 2011 in Kraft.
 (12) § 3 Abs. 1, § 15 Abs. 1, § 24 Abs. 1a und 1b sowie § 31 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011 treten am 1. Jänner 2012 in Kraft.
+(13) § 28 Abs. 1 Z 2 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2011 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40113656","since":"2011-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
