@@ -13,7 +13,7 @@ language_status: "official"
 # Berufsreifeprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40119272","since":"2010-09-01","amended_by":"BGBl. I Nr. 45/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40128625","since":"2011-05-21","amended_by":"BGBl. I Nr. 32/2011"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Personen ohne Reifeprüfung können nach Maßgabe dieses Bundesgesetzes durch die Ablegung der Berufsreifeprüfung die mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen erwerben, wenn sie eine der nachstehend genannten Prüfungen bzw. Ausbildungen erfolgreich abgelegt bzw. absolviert haben:
@@ -26,8 +26,11 @@ language_status: "official"
 - 7. Befähigungsprüfung gemäß § 22 der Gewerbeordnung 1994, BGBl. Nr. 194,
 - 8. land- und forstwirtschaftliche Meisterprüfung gemäß § 12 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990,
 - 9. Dienstprüfung gemäß § 28 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979 bzw. § 67 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86/1948, in Verbindung mit § 28 BDG 1979 für eine entsprechende oder höhere Einstufung in die Verwendungs- bzw. Entlohnungsgruppen A 4, D, E 2b, W 2, M BUO 2, d oder die Bewertungsgruppe v4/2, jeweils gemeinsam mit einer tatsächlich im Dienstverhältnis verbrachten Dienstzeit von mindestens drei Jahren nach Vollendung des 18. Lebensjahres,
-- 10. erfolgreicher Abschluss des III. Jahrganges einer berufsbildenden höheren Schule oder der 3. Klasse einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss des 4. Semesters einer als Schule für Berufstätige geführten Sonderform bzw. aller Module über Pflichtgegenstände der ersten vier Semester einer mit modularer Unterrichtsorganisation geführten Schule für Berufstätige der genannten Schularten.
-(2) Zu den mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen zählen insbesondere die Berechtigung zum Besuch von Kollegs, Akademien, Fachhochschul-Studiengängen, Hochschulen und Universitäten sowie die Erfüllung der Ernennungserfordernisse gemäß Z 2.11 der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333.
+- 10. erfolgreicher Abschluss des III. Jahrganges einer berufsbildenden höheren Schule oder der 3. Klasse einer höheren Anstalt der Lehrer- und Erzieherbildung jeweils gemeinsam mit einer mindestens dreijährigen beruflichen Tätigkeit sowie erfolgreicher Abschluss des 4. Semesters einer als Schule für Berufstätige geführten Sonderform bzw. aller Module über Pflichtgegenstände der ersten vier Semester einer mit modularer Unterrichtsorganisation geführten Schule für Berufstätige der genannten Schularten,
+- 11. erfolgreicher Abschluss eines gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, durch Verordnung des zuständigen Bundesministers genannten Hauptstudienganges an einem Konservatorium,
+- 12. erfolgreicher Abschluss eines mindestens dreijährigen künstlerischen Studiums an einer Universität gemäß Universitätsgesetz 2002, BGBl. I Nr. 120, oder an einer Privatuniversität gemäß Universitäts-Akkreditierungsgesetz, BGBl. I Nr. 168/1999, für welches die allgemeine Universitätsreife mittels positiv beurteilter Zulassungsprüfung nachzuweisen war,
+- 13. erfolgreicher Abschluss einer Ausbildung zum Heilmasseur gemäß dem Bundesgesetz über die Berufe und die Ausbildung zum medizinischen Masseur und Heilmasseur – MMHmG, BGBl. I Nr. 169/2002.
+(2) Zu den mit der Reifeprüfung einer höheren Schule verbundenen Berechtigungen zählen insbesondere die Berechtigung zum Besuch von Kollegs, Fachhochschulen und Fachhochschul-Studiengängen, Pädagogischen Hochschulen, anerkannten privaten Pädagogischen Hochschulen und Studiengängen, Universitäten und akkreditierten Privatuniversitäten sowie die Erfüllung der Ernennungserfordernisse gemäß Z 2.11 der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979, BGBl. Nr. 333.
 (3) Die Berufsreifeprüfung ist eine Externistenprüfung im Sinne des § 42 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in seiner jeweils geltenden Fassung. Soweit im Folgenden nicht anderes bestimmt wird, gelten die Vorschriften über Externistenprüfungen.
 
 ## § 2
@@ -36,7 +39,7 @@ language_status: "official"
 § 2. Personenbezogene Bezeichnungen in diesem Bundesgesetz gelten jeweils auch in ihrer weiblichen Form.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40100902","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40128626","since":"2011-05-21","amended_by":"BGBl. I Nr. 32/2011"} -->
 
 **Inhalt und Umfang der Berufsreifeprüfung**
 § 3. (1) Die Berufsreifeprüfung umfaßt folgende Teilprüfungen:
@@ -44,7 +47,7 @@ language_status: "official"
 - 2. Mathematik (bzw. Mathematik und angewandte Mathematik): eine vierstündige schriftliche Klausurarbeit mit den Anforderungen einer Reifeprüfung einer höheren Schule;
 - 3. Lebende Fremdsprache: nach Wahl des Prüfungskandidaten eine fünfstündige schriftliche Klausurarbeit oder eine mündliche Prüfung mit den Anforderungen einer Reifeprüfung einer höheren Schule;
 - 4. Fachbereich: eine fünfstündige schriftliche Klausurarbeit über ein Thema aus dem Berufsfeld des Prüfungskandidaten (einschließlich des fachlichen Umfeldes) und eine diesbezügliche mündliche Prüfung mit dem Ziel einer Auseinandersetzung auf höherem Niveau.
-(1a) Die mündliche Prüfung gemäß Abs. 1 Z 1 entfällt für Prüfungskandidaten, welche die schriftliche Teilprüfung gemäß Abs. 1 Z 4 in Form einer projektorientierten Arbeit ablegen.
+(1a) (Anm.: aufgehoben durch BGBl. I Nr. 32/2011)
 (2) Die Prüfung gemäß Abs. 1 Z 3 bzw. Z 4 entfällt für Personen, die eine nach Inhalt, Prüfungsform, Prüfungsdauer und Niveau gleichwertige Prüfung erfolgreich abgelegt haben. Der zuständige Bundesminister hat durch Verordnung jene Meister-, Befähigungs- und sonstigen Prüfungen festzulegen, die diesen Anforderungen entsprechen.
 (3) Die Teilprüfung gemäß Abs. 1 Z 4 kann
 - 1. auch über ein Thema abgelegt werden, das sowohl der beruflichen Tätigkeit des Prüfungskandidaten als auch dem Ausbildungsziel einer berufsbildenden höheren Schule zugeordnet werden kann, oder
@@ -96,10 +99,11 @@ Im Falle der beabsichtigten Ablegung der Teilprüfung über den Fachbereich in F
 (5) Über die Gesamtbeurteilung der einzelnen Teilprüfungen ist ein Zeugnis auszustellen, wobei im Zeugnis über die Teilprüfung im Fachbereich gemäß § 3 Abs. 1 Z 4 die Themenstellung dieser Prüfung und im Falle der Ablegung der Teilprüfung über den Fachbereich in Form einer projektorientierten Arbeit gemäß § 3 Abs. 3 Z 2 das Thema der Projektarbeit anzugeben ist. Zeugnisse über die einzelnen Teilprüfungen sind nicht auszustellen, sofern alle Teilprüfungen im Rahmen eines Prüfungstermines abgelegt werden und sofort ein Zeugnis über die Berufsreifeprüfung gemäß § 9 ausgestellt werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40119273","since":"2010-09-01","amended_by":"BGBl. I Nr. 45/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40128628","since":"2011-05-21","amended_by":"BGBl. I Nr. 32/2011"} -->
 
 **Lehrgänge zur Vorbereitung auf die Berufsreifeprüfung**
-§ 8. (1) Auf Antrag einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, oder einer öffentlichen Schule im Rahmen der Teilrechtsfähigkeit kann der zuständige Bundesminister einen Lehrgang als zur Vorbereitung auf die Berufsreifeprüfung geeignet anerkennen. Die Anerkennung hat zu erfolgen, wenn der vorzulegende Lehr- oder Studienplan von seinen Anforderungen her jenen von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten höheren Schulen gleichwertig ist und die Vortragenden sowie die Prüfer über eine facheinschlägige, zum Unterricht nach den Anforderungen einer berufsbildenden höheren Schule befähigende Qualifikation verfügen. Als Vortragende in Lehrgängen zur Vorbereitung auf die Teilprüfung „Fachbereich“ kommen auch Personen in Betracht, welche über eines der nachstehend genannten Lehrämter verfügen:
+§ 8. (1) Auf Antrag einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, oder einer öffentlichen Schule im Rahmen der Teilrechtsfähigkeit kann der zuständige Bundesminister einen Lehrgang als zur Vorbereitung auf die Berufsreifeprüfung geeignet anerkennen. Auf Antrag des Bundesministers für Inneres kann der zuständige Bundesminister einen von der Sicherheitsakademie gemäß § 11 des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, geführten Lehrgang als zur Vorbereitung auf die Teilprüfung über den Fachbereich „Politische Bildung und Recht“ geeignet anerkennen.
+(1a) Die Anerkennung hat zu erfolgen, wenn der vorzulegende Lehr- oder Studienplan von seinen Anforderungen her jenen von öffentlichen höheren Schulen gleichwertig ist und die Vortragenden sowie die Prüfer über eine facheinschlägige, zum Unterricht nach den Anforderungen einer berufsbildenden höheren Schule befähigende Qualifikation verfügen. Als Vortragende in Lehrgängen zur Vorbereitung auf die Teilprüfungen „Deutsch“, „Mathematik (bzw. Mathematik und angewandte Mathematik)“ und „Lebende Fremdsprache“ kommen auch Personen in Betracht, welche ein facheinschlägiges Studium an einer anerkannten postsekundären Bildungseinrichtung erfolgreich abgeschlossen haben und über eine zumindest zwölfmonatige Berufserfahrung als Vortragende in der Aus-, Fort- oder Weiterbildung verfügen. Als Vortragende in Lehrgängen zur Vorbereitung auf die Teilprüfung „Fachbereich“ kommen auch Personen in Betracht, welche über eines der nachstehend genannten Lehrämter verfügen:
 - 1. Lehramt für Berufsschulen, Fachgruppe II (für fachtheoretische Unterrichtsgegenstände),
 - 2. Lehramt für den technisch-gewerblichen Fachbereich an berufsbildenden mittleren und höheren Schulen, Fachgruppe A (für fachtheoretische Unterrichtsgegenstände an berufsbildenden mittleren Schulen),
 - 3. Lehramt für den Fachbereich Ernährung an berufsbildenden mittleren und höheren Schulen,
@@ -120,11 +124,11 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 (5) Nicht bestandene Abschlussprüfungen oder Abschlussprüfungen, die wegen vorgetäuschter Leistungen nicht beurteilt wurden, dürfen jeweils nach Ablauf von drei Monaten höchstens zweimal wiederholt werden.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40100908","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
+<!-- {"label":"§ 8b","id":"NOR40128630","since":"2011-05-21","amended_by":"BGBl. I Nr. 32/2011"} -->
 
 **Anerkennung von Prüfungen**
 § 8b. (1) Gemäß § 8a erfolgreich abgelegte Abschlussprüfungen an anerkannten Lehrgängen (§ 8) sind als Teilprüfungen der Berufsreifeprüfung im entsprechenden Fach anzuerkennen.
-(2) Erfolgreich abgelegte Prüfungen (Teilprüfungen) im Rahmen einer abschließenden Prüfung an einer höheren Schule sowie im Rahmen eines Studiums an einer Akademie für Sozialarbeit, an einer Akademie im Sinne des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, an einem Fachhochschul-Studiengang an einer Pädagogischen Hochschule oder an einer Universität sind als Teilprüfungen der Berufsreifeprüfung anzuerkennen, sofern sie im Inhalt und der Dauer zumindest den im § 3 Abs. 1 Z 1 bis 4 vorgesehenen Erfordernissen entsprechen.
+(2) Erfolgreich abgelegte Prüfungen (Teilprüfungen) im Rahmen einer abschließenden Prüfung an einer höheren Schule sowie im Rahmen eines Studiums an einer Akademie für Sozialarbeit, an einer Akademie im Sinne des Akademien-Studiengesetzes 1999, BGBl. I Nr. 94, an einem Fachhochschul-Studiengang an einer Pädagogischen Hochschule oder an einer Universität sind als Teilprüfungen der Berufsreifeprüfung anzuerkennen, sofern sie im Inhalt und der Dauer zumindest den im § 3 Abs. 1 Z 1 bis 4 vorgesehenen Erfordernissen entsprechen. Weiters sind erfolgreich abgelegte Teilprüfungen von Studienberechtigungsprüfungen in den Pflichtfächern „Mathematik 3“ und „Lebende Fremdsprache 2“ gemäß dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985, dem Universitätsgesetz 2002, BGBl. I Nr. 120, dem Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, und dem Schulorganisationsgesetz, BGBl. Nr. 242/1962, als Teilprüfungen gemäß § 3 Abs. 1 Z 2 und 3 anzuerkennen.
 (3) Bei Anerkennung von Prüfungen gemäß Abs. 1 und 2 sind die diesbezüglichen Prüfungsunterlagen oder deren Kopien zusammen mit den sonstigen Unterlagen für die Berufsreifeprüfung bei der in § 4 Abs. 1 genannten Schule aufzubewahren.
 (4) Die Anerkennung von Prüfungen gemäß Abs. 1 und 2 ist nur in dem Maß zulässig, als zumindest eine Teilprüfung gemäß § 3 Abs. 1 vor der zuständigen Prüfungskommission (§ 5) abzulegen ist.
 
@@ -148,10 +152,10 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 § 10. Auf das Verfahren betreffend die Zulassung zur Berufsreifeprüfung, die Anerkennung von Prüfungen und die Berufung gegen eine nicht bestandene Teilprüfung der Berufsreifeprüfung sind die §§ 70 und 71 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, mit der Maßgabe anzuwenden, daß die Berufung innerhalb von zwei Wochen mit einem begründeten Berufungsantrag beim Vorsitzenden der Prüfungskommission einzubringen ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40100910","since":"2008-09-01","amended_by":"BGBl. I Nr. 118/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40128631","since":"2011-05-21","amended_by":"BGBl. I Nr. 32/2011"} -->
 
 **Abgeltung für die Prüfungstätigkeit**
-§ 11. (1) Dem Vorsitzenden, den Prüfern und dem Schriftführer der an öffentlichen Schulen eingerichteten Prüfungskommissionen sowie dem vom Landesschulrat gemäß § 8a Abs. 1 bestellten Vorsitzenden und Prüfern, sofern sie aus dem öffentlichen Schulwesen kommen, gebührt eine Abgeltung gemäß dem Bundesgesetz über die Abgeltung für Prüfungstätigkeiten im Bereich des Schulwesens mit Ausnahme des Hochschulwesens und über die Entschädigung der Mitglieder von Gutachterkommissionen gemäß § 15 des Schulunterrichtsgesetzes, BGBl. Nr. 314/1976, nach Maßgabe der für Externistenreifeprüfungen vorgesehenen Abgeltung. Dabei gilt die in Form einer Projektarbeit (§ 3 Abs. 3 Z 2) abgelegte Teilprüfung im Rahmen der Prüfung über den Fachbereich als schriftliche Klausurarbeit im Sinne der zitierten Bestimmung.
+§ 11. (1) Dem Vorsitzenden, den Prüfern und dem Schriftführer der an öffentlichen Schulen eingerichteten Prüfungskommissionen sowie dem vom Landesschulrat gemäß § 8a Abs. 1 bestellten Vorsitzenden und Prüfern, sofern sie aus dem öffentlichen Schulwesen kommen, gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogische Hochschulen, BGBl. Nr. 314/1976, nach Maßgabe der für Externistenreifeprüfungen vorgesehenen Abgeltung. Dabei gilt die in Form einer Projektarbeit (§ 3 Abs. 3 Z 2) abgelegte Teilprüfung im Rahmen der Prüfung über den Fachbereich als schriftliche Klausurarbeit im Sinne der zitierten Bestimmung.
 (2) Bei Ablegung der (Teil)Prüfung an einer öffentlichen Schule hat der Prüfungskandidat vor Antritt zur Prüfung eine Prüfungsgebühr in der Höhe der gemäß Abs. 1 vorgesehenen Prüfungstaxen zu entrichten. Bei Ablegung von Teilprüfungen im Rahmen von anerkannten Lehrgängen bzw. im Rahmen der Lehrabschlussprüfung über vierjährige Lehrberufe hat der Berufsreifeprüfungsabsolvent vor Antritt zur Prüfung eine Prüfungsgebühr in der Höhe der für die Vorsitzführung gemäß Abs. 1 vorgesehenen Prüfungstaxe zu entrichten.
 
 ## § 11a
@@ -166,8 +170,14 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 **Übergangsbestimmung zur Novelle BGBl. I Nr. 118/2008**
 § 11b. Prüfungskandidaten, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 118/2008 bereits zur Berufsreifeprüfung zugelassen wurden, sind berechtigt, die Berufsreifeprüfung nach der zum Zeitpunkt der Zulassung geltenden Rechtslage zu absolvieren oder im Wege über den Vorsitzenden der zulassenden Prüfungskommission eine neuerliche Zulassung nach Maßgabe der Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2008 zu begehren. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 118/2008 noch nicht zugelassene Prüfungskadidaten sind berechtigt, bis zum Ablauf des 31. Dezember 2008 den Antrag zu stellen, die Berufsreifeprüfung nach der am 31. August 2008 geltenden Rechtslage zu absolvieren.
 
+## § 11c
+<!-- {"label":"§ 11c","id":"NOR40128633","since":"2011-05-21","amended_by":"BGBl. I Nr. 32/2011"} -->
+
+**Übergangsbestimmung hinsichtlich § 3 Abs. 1a der Novelle BGBl. I Nr. 32/2011**
+§ 11c. Prüfungskandidaten, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 bereits zur Berufsreifeprüfung zugelassen wurden, sind hinsichtlich des § 3 Abs. 1a berechtigt, die Berufsreifeprüfung nach der zum Zeitpunkt der Zulassung geltenden Rechtslage zu absolvieren oder im Wege über den Vorsitzenden der zulassenden Prüfungskommission eine neuerliche Zulassung nach Maßgabe der Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2011 zu begehren. Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 noch nicht zugelassene Prüfungskandidaten sind berechtigt, bis zum Ablauf des 31. Dezember 2011 den Antrag zu stellen, die Berufsreifeprüfung nach der am 1. Jänner 2011 geltenden Rechtslage zu absolvieren.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40119274","since":"2010-07-16","amended_by":"BGBl. I Nr. 45/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40128632","since":"2011-05-21","amended_by":"BGBl. I Nr. 32/2011"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -176,6 +186,10 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 (4) § 1 Abs. 1 Z 5, 6, 7 und 8, § 3 Abs. 3, § 4 Abs. 2 Z 5 und Abs. 3, § 6 Abs. 4, § 7 Abs. 1, § 8 samt Überschrift, § 8a samt Überschrift, § 8b samt Überschrift, § 9, § 9a Abs. 1 sowie § 11 samt Überschrift und die Änderung der Anlage 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 treten mit 1. März 2006 in Kraft. Gemäß § 8 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 91/2005 anerkannte Lehrgänge zur Vorbereitung auf die Berufsreifeprüfung gelten für die Dauer der Anerkennung als Lehrgänge im Sinne des neuen § 8.
 (5) § 1 Abs. 1 Z 4, 5 und 8 bis 10, § 3 Abs. 1 Z 1, Abs. 1a und 3, § 4 Abs. 2 und 3, § 6 Abs. 1a, § 7 Abs. 1 und 5, § 8 Abs. 1, 3 und 4, § 8a Abs. 1, 3, 4 und 5, § 8b Abs. 2, § 9, § 11 Abs. 1 sowie § 11b samt Überschrift dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2008 treten mit 1. September 2008 in Kraft.
 (6) § 1 Abs. 1 Z 10 und § 8 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2010 treten mit 1. September 2010 in Kraft.
+(7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2011 treten wie folgt in Kraft:
+- 1. § 1 Abs. 1 Z 10 bis 13, § 1 Abs. 2, § 8 Abs. 1 und 1a, § 8b Abs. 2, § 11 Abs. 1 sowie § 11c treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 6 Abs. 1 sowie § 8a Abs. 3, 4, 4a und 4b treten mit 1. April 2016 in Kraft,
+- 3. § 3 Abs. 1a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40119275","since":"2010-07-16","amended_by":"BGBl. I Nr. 45/2010"} -->
