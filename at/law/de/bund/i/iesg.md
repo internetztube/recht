@@ -503,23 +503,22 @@ Diese Mittel sind auf die gemäß Abs. 1 erster Satz zur Verfügung zu stellende
 Anm. 1: vgl. BGBl. II Nr. 216/2009)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40124847","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
-
-**Sonderbestimmung**
-§ 26. Die Allgemeine Unfallversicherungsanstalt wird ermächtigt, abweichend von § 446 ASVG dem Insolvenz-Entgelt-Fonds Mittel in Höhe von 60 Mio. € als zinsenloses Darlehen zur Verfügung zu stellen.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR40124848","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40128689","since":"2011-05-24"} -->
 
 **Inkrafttreten der Novelle BGBl. I Nr. 111/2010**
-§ 27. (1) § 12 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
-(2) § 26 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft und mit Ablauf des 31. Dezember 2012 außer Kraft.
+§ 26. § 12 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 
-## § 28
-<!-- {"label":"§ 28","id":"NOR40127937","since":"2011-04-29","amended_by":"BGBl. I Nr. 24/2011"} -->
+## § 27
+<!-- {"label":"§ 27","id":"NOR40128690","since":"2011-05-24"} -->
 
 **Inkrafttreten der Novelle BGBl. I Nr. 24/2011**
-§ 28. § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 tritt mit 1. Mai 2011 in Kraft und ist auf Tatbestände anzuwenden, die nach dem 30. April 2011 verwirklicht werden.
+§ 27. § 11 Abs. 3 in der Fassung des Lohn- und Sozialdumping Bekämpfungsgesetzes, BGBl. I Nr. 24/2011, tritt mit 1. Mai 2011 in Kraft und ist auf Tatbestände anzuwenden, die nach dem 30. April 2011 verwirklicht werden.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40128691","since":"2011-05-24"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 39/2011**
+§ 28. § 5 Abs. 2, § 12, § 13 Abs. 1, § 14 Abs. 4, § 14a Abs. 1, § 18 Abs. 3 Z 1, 2 und 6 sowie § 19 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2011 treten mit 1. Juli 2011 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
