@@ -127,7 +127,7 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40124844","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40128678","since":"2011-05-24","amended_by":"BGBl. I Nr. 39/2011"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -169,9 +169,10 @@ language_status: "official"
 (36) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2008 tritt mit 1. Juli 2008 in Kraft und gilt ab der Beitragsperiode Juli 2008.
 (37) § 2 Abs. 8 und § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 treten rückwirkend mit 1. Jänner 2009 in Kraft.
 (38) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 tritt mit 1. Februar 2009 in Kraft.
-(39) § 2 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt mit 1. September 2009 in Kraft und mit Ablauf des 31. Dezember 2013 außer Kraft. Mit 1. Jänner 2014 tritt § 2 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2009 wieder in Kraft.
+(39) § 2 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt mit 1. September 2009 in Kraft und mit Ablauf des 30. Juni 2011 außer Kraft.
 (40) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt mit 1. Jänner 2010 in Kraft.
 (41) § 1 Abs. 3 und § 13 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(42) § 1 Abs. 1 Z 2 und Abs. 2 Z 2 und 9, § 2 Abs. 8, § 3 Abs. 1, § 9, § 14 samt Überschrift und § 15 samt Überschrift sowie Abs. 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2011 treten mit 1. Juli 2011 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40108792","since":"2009-08-19","amended_by":"BGBl. I Nr. 90/2009"} -->
