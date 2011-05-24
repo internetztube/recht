@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40127476","since":"2011-03-01","amended_by":"BGBl. II Nr. 73/2011"} -->
+<!-- {"label":"Art. 1","id":"NOR40128991","since":"2011-05-24","amended_by":"BGBl. II Nr. 163/2011"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -236,6 +236,10 @@ language_status: "official"
 | 5020 Salzburg |
 - 6. in der Steiermark:
 | Ambulantes Betreuungsangebot |
+| Avalon – Verein für soziales Engagement |
+| Zentrum für soziale Integration und Wohnen |
+| Fronleichnamsweg 4 |
+| 8940 Liezen |
 | BAS – Betrifft Alkohol und Sucht |
 | Steirischer Verein für Suchtkrankenhilfe |
 | Dreihackengasse 1 |
@@ -253,7 +257,7 @@ language_status: "official"
 | 8700 Leoben |
 | Drogenberatungsstelle des Landes |
 | Amt der Steiermärkischen Landesregierung |
-| Leonhardstraße 84/II |
+| Friedrichgasse 7 |
 | 8010 Graz |
 | Hilfswerk Steiermark GmbH |
 | Psychosozialer Dienst |
@@ -261,7 +265,7 @@ language_status: "official"
 | 8490 Bad Radkersburg |
 | Hilfswerk Steiermark GmbH |
 | Psychosozialer Dienst |
-| Ödterstraße 3 |
+| Oedterstraße 3 |
 | 8330 Feldbach |
 | Hilfswerk Steiermark GmbH |
 | Psychosozialer Dienst |
@@ -290,7 +294,7 @@ language_status: "official"
 | 8720 Knittelfeld |
 | Verein für psychische und soziale Lebensberatung |
 | Drogen- und Suchtberatungsstelle Murau |
-| Anna Neumanngasse 16 |
+| Anna Neumannstraße 16 |
 | 8850 Murau |
 | Stationäres Betreuungsangebot |
 | Landesnervenklinik Sigmund Freud |
