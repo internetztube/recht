@@ -30,7 +30,7 @@ language_status: "official"
 (3) Geräte, Waffen, Munition und Kriegsmaterial, die eigens für militärische Zwecke bestimmt sind und denen Bedeutung für die Wahrung der wesentlichen Sicherheitsinteressen Österreichs zukommt, sind von dieser Verordnung ausgenommen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40103548","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40129002","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind
@@ -50,13 +50,18 @@ language_status: "official"
 - 8. „Elektro- und Elektronik-Altgeräte aus privaten Haushalten“ Elektro- und Elektronikgeräte für private Haushalte, die als Abfall anfallen,
 - 9. „Elektro- und Elektronikgeräte für gewerbliche Zwecke“ Elektro- und Elektronikgeräte, die nicht als Elektro- und Elektronikgeräte für private Haushalte gemäß Z 7 gelten,
 - 10. „Elektro- und Elektronik-Altgeräte aus gewerblichen Zwecken“ Elektro- und Elektronik-Altgeräte, die nicht als Elektro- und Elektronik-Altgeräte aus privaten Haushalten gemäß Z 8 gelten,
-- 11. „gefährliche Stoffe oder Zubereitungen“ Stoffe oder Zubereitungen, die gemäß § 3 Abs. 1 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2006, als gefährlich gelten,
+- 11. „gefährliche Stoffe oder Gemische“ Gemische, die im Sinne der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1, als gefährlich einzustufen sind oder Stoffe, die die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. L 353 vom 31.12.2008, S. 1, dargelegten Gefahrenklassen oder –kategorien erfüllen:
+    - i) Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F;
+    - ii) Gefahrenklassen 3.1 bis 3.6, 3.7 Beeinträchtigung der Sexualfunktion und Fruchtbarkeit sowie der Entwicklung, 3.8 ausgenommen narkotisierende Wirkungen, 3.9 und 3.10;
+    - iii) Gefahrenklasse 4.1;
+    - iv) Gefahrenklasse 5.1.
 - 12. „In-Verkehr-Setzen“ die erwerbsmäßige Übergabe eines Elektro- und Elektronikgerätes an eine andere Rechtsperson,
 - 13. „Sammelstellen“ von
   - a) den Gemeinden oder Gemeindeverbänden gemäß § 28a AWG 2002 oder
   - b) Herstellern von Elektro- und Elektronikgeräten für private Haushalte gemäß § 13a Abs. 1 AWG 2002
 eingerichtete Stellen, bei der Elektro- und Elektronik-Altgeräte aus privaten Haushalten abgegeben werden können,
-- 14. „Massenanteil“ die in Verkehr gesetzten oder zum Eigengebrauch importierten und von einem Sammel- und Verwertungssystem gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte im Verhältnis zur insgesamt von Sammel- und Verwertungssystemen gemeldeten Masse an in Verkehr gesetzten Elektro- und Elektronikgeräten für private Haushalte.
+- 14. „Massenanteil“ die in Verkehr gesetzten oder zum Eigengebrauch importierten und von einem Sammel- und Verwertungssystem gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte im Verhältnis zur insgesamt von Sammel- und Verwertungssystemen gemeldeten Masse an in Verkehr gesetzten Elektro- und Elektronikgeräten für private Haushalte,
+- 15. LED-Lampen mit standardisierter Fassung“ LED-Lampen mit einem Sockel für ein standardisiertes Fassungssystem wie zum Beispiel E27, E14, GU10, GU5.3, G9, die werkzeuglos austauschbar sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40077432","since":"2006-05-01","amended_by":"BGBl. II Nr. 183/2006"} -->
@@ -77,7 +82,7 @@ die mehr als jeweils 0,1 Gewichtsprozent Blei, Quecksilber, sechswertiges Chrom,
 (3) Hersteller dürfen die Wiederverwendung von Elektro- und Elektronik-Altgeräten nicht durch besondere Konstruktionsmerkmale oder Herstellungsprozesse verhindern, es sei denn, dass die Vorteile dieser besonderen Konstruktionsmerkmale oder Herstellungsprozesse überwiegen, zB im Hinblick auf den Umweltschutz oder die Sicherheitsvorschriften.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40063861","since":"2005-08-13"} -->
+<!-- {"label":"§ 5","id":"NOR40129003","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
 
 **Rückgabe von Altgeräten**
 § 5. (1) Letztverbraucher können Elektro- und Elektronik-Altgeräte aus privaten Haushalten zumindest unentgeltlich zurückgeben
@@ -85,7 +90,7 @@ die mehr als jeweils 0,1 Gewichtsprozent Blei, Quecksilber, sechswertiges Chrom,
 - 2. bei Sammelstellen gemäß § 3 Z 13 lit. b,
 - 3. bei sonstigen Rückgabemöglichkeiten, welche Hersteller oder Sammel- und Verwertungssysteme dafür einrichten,
 - 4. beim Letztvertreiber Zug um Zug gemäß Abs. 2 oder 3.
-Die Übernahme von Elektro- und Elektronik-Altgeräten aus privaten Haushalten, die aufgrund einer Verunreinigung mit gefährlichen Stoffen oder Zubereitungen ein Risiko für die Gesundheit oder Sicherheit des Übernehmers darstellen, kann abgelehnt werden. Wenn einem Elektro- oder Elektronik-Altgerät aus privaten Haushalten andere Abfälle hinzugefügt wurden, kann der Übernehmer die aus der Übernahme dieser Abfälle entstehenden Kosten verrechnen oder die Übernahme der hinzugefügten Abfälle ablehnen.
+Die Übernahme von Elektro- und Elektronik-Altgeräten aus privaten Haushalten, die aufgrund einer Verunreinigung mit gefährlichen Stoffen oder Gemische ein Risiko für die Gesundheit oder Sicherheit des Übernehmers darstellen, kann abgelehnt werden. Wenn einem Elektro- oder Elektronik-Altgerät aus privaten Haushalten andere Abfälle hinzugefügt wurden, kann der Übernehmer die aus der Übernahme dieser Abfälle entstehenden Kosten verrechnen oder die Übernahme der hinzugefügten Abfälle ablehnen.
 (2) Der Letztvertreiber ist auf Verlangen des Letztverbrauchers verpflichtet, bei der Abgabe eines Elektro- und Elektronikgerätes für private Haushalte ein Elektro- und Elektronik-Altgerät aus privaten Haushalten Zug um Zug zumindest unentgeltlich zurückzunehmen, sofern das zurückgegebene Gerät von gleichwertiger Art ist und dieselbe Funktion wie das abgegebene Gerät erfüllt hat. Von der Verpflichtung ausgenommen sind Letztvertreiber, sofern deren Verkaufsfläche weniger als 150 m2 beträgt und der Letztvertreiber die Letztverbraucher von der Ausnahme von der Rücknahmeverpflichtung insbesondere durch deutliche Information im Geschäftslokal informiert.
 (3) Für Rechtsgeschäfte, in denen der Letztvertreiber Elektro- und Elektronikgeräte für private Haushalte im Rahmen des Versandhandels, einschließlich des elektronischen Versandhandels, vertreibt, kann der Letztvertreiber seine Verpflichtung zur Zug-um-Zug-Rücknahme gemäß Abs. 2 durch Einrichtung von mindestens zwei öffentlich zugänglichen Stellen je politischem Bezirk erfüllen, bei denen Elektro- und Elektronik-Altgeräte aus privaten Haushalten von Letztverbrauchern abgegeben werden können. Diese Stellen und deren Öffnungszeiten sind dem Letztverbraucher in geeigneter Weise bekannt zu geben.
 (4) Hersteller von Elektro- und Elektronikgeräten für private Haushalte haben, sofern sie nicht gemäß § 7 Abs. 3 Z 1 ihre Rücknahmeverpflichtung individuell erfüllen, zumindest eine Sammelstelle in jedem politischen Bezirk einzurichten, bei der Elektro- und Elektronik-Altgeräte aus privaten Haushalten von Letztvertreibern abgegeben werden können. Die Übernahme der Elektro- und Elektronik-Altgeräte an den Sammelstellen hat zumindest unentgeltlich zu erfolgen.
@@ -196,10 +201,10 @@ Für die Aufzeichnungen gemäß Z 1 und 5 gilt § 17 Abs. 5 erster bis dritter S
 Die in Z 2 genannten Informationen sind mit den Betreibern von Sammelstellen gemäß § 3 Z 13 lit. a abzustimmen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40063870","since":"2005-04-30"} -->
+<!-- {"label":"§ 14","id":"NOR40129004","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
 
 **Informationen für Inhaber von Behandlungsanlagen**
-§ 14. Die Hersteller haben für die Wiederverwendung und Behandlung erforderliche Informationen für jeden Typ neuer Elektro- und Elektronikgeräte, die nach dem 12. August 2005 in Verkehr gesetzt werden, innerhalb eines Jahres nach In-Verkehr-Setzen des jeweiligen Typs bereitzustellen. In diesen Informationen ist anzugeben, welche verschiedenen Bauteile und Werkstoffe die Elektro- und Elektronikgeräte enthalten und an welcher Stelle sich gefährliche Stoffe und Zubereitungen in den Elektro- und Elektronikgeräten befinden, soweit dies für die Inhaber von Reparaturbetrieben und Behandlungsanlagen erforderlich ist, damit sie den Bestimmungen dieser Verordnung nachkommen können. Diese Informationen sind den Inhabern von Reparaturbetrieben und Behandlungsanlagen von den Herstellern von Elektro- und Elektronikgeräten in Form von Handbüchern oder in elektronischer Form (zB CD-ROM, Online-Dienste) zur Verfügung zu stellen.
+§ 14. Die Hersteller haben für die Wiederverwendung und Behandlung erforderliche Informationen für jeden Typ neuer Elektro- und Elektronikgeräte, die nach dem 12. August 2005 in Verkehr gesetzt werden, innerhalb eines Jahres nach In-Verkehr-Setzen des jeweiligen Typs bereitzustellen. In diesen Informationen ist anzugeben, welche verschiedenen Bauteile und Werkstoffe die Elektro- und Elektronikgeräte enthalten und an welcher Stelle sich gefährliche Stoffe und Gemische in den Elektro- und Elektronikgeräten befinden, soweit dies für die Inhaber von Reparaturbetrieben und Behandlungsanlagen erforderlich ist, damit sie den Bestimmungen dieser Verordnung nachkommen können. Diese Informationen sind den Inhabern von Reparaturbetrieben und Behandlungsanlagen von den Herstellern von Elektro- und Elektronikgeräten in Form von Handbüchern oder in elektronischer Form (zB CD-ROM, Online-Dienste) zur Verfügung zu stellen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40063871","since":"2005-08-13"} -->
@@ -334,16 +339,17 @@ an das Register zu übermitteln. Betreiber von Sammelstellen, die erstmals nach 
 auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu veröffentlichen und quartalsweise zu aktualisieren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40086643","since":"2007-03-02","amended_by":"BGBl. II Nr. 48/2007"} -->
+<!-- {"label":"§ 23","id":"NOR40129005","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
 
-Meldungen der in Verkehr gesetzten Elektro- und Elektronikgeräte
+**Meldungen der in Verkehr gesetzten Elektro- und Elektronikgeräte**
 § 23. (1) Hersteller von Elektro- und Elektronikgeräten für private Haushalte haben die jeweils im Kalenderquartal in Österreich in Verkehr gesetzten Massen an Elektro- und Elektronikgeräten bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers an die Koordinierungsstelle zu melden. Die Meldung hat die Massen an Elektro- und Elektronikgeräten getrennt nach Sammel- und Behandlungskategorien, und die Angabe des Kalenderquartals zu umfassen. Sofern in einem Kalenderquartal keine Elektro- und Elektronikgeräte in Verkehr gesetzt werden, ist eine Leermeldung abzugeben. Die erste Meldung hat für das dritte Quartal 2005 zu erfolgen.
+(1a) Der Meldepflicht gemäß Abs. 1 ist auch entsprochen, wenn die Daten im Zuge der Meldung eines Sammel- und Verwertungssystems gemäß Abs. 3 gesamthaft elektronisch im Wege des Registers an die Koordinierungsstelle übermittelt wurden.
 (2) Hersteller, die Elektro- und Elektronikgeräte für private Haushalte im Rahmen des Fernabsatzes (im Sinne des § 5a KSchG) in anderen Mitgliedstaaten der Europäischen Union vertreiben, haben darüber folgende Angaben dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft einmal jährlich bis zum 10. April des Folgejahres elektronisch über das Register zu melden:
 - 1. Angabe des Kalenderjahres, auf das sich die Meldung bezieht,
 - 2. Massen der vertriebenen Elektro- und Elektronikgeräte für private Haushalte, getrennt nach den Mitgliedstaaten und gegliedert nach den Sammel- und Behandlungskategorien,
 - 3. Angabe, ob entsprechend den nationalen Umsetzungen des Art. 8 Abs. 1 bis 3 der Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte die Verpflichtungen kollektiv oder individuell erfüllt werden, und
 - 4. gegebenenfalls Angabe, an welchem kollektiven System teilgenommen wird.
-(3) Sammel- und Verwertungssysteme haben für jedes Kalenderquartal jeweils eine Gesamtsumme der von ihren Teilnehmern in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an Elektro- und Elektronikgeräten getrennt nach den Sammel- und Behandlungskategorien bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers an die Koordinierungsstelle zu melden, womit die jeweilige Meldepflicht der an diesem Sammel- und Verwertungssystem teilnehmenden Hersteller gemäß Abs. 1 erfüllt ist. Die Meldung für das dritte Quartal 2005 hat bis spätestens 31. Oktober 2005 zu erfolgen.
+(3) Sammel- und Verwertungssysteme haben für jedes Kalenderquartal jeweils eine Gesamtsumme der von ihren Teilnehmern in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten Massen an Elektro- und Elektronikgeräten getrennt nach den Sammel- und Behandlungskategorien bis spätestens sieben Wochen nach Ablauf des zu meldenden Quartals elektronisch im Wege des Registers an die Koordinierungsstelle zu melden. Die Meldung für das dritte Quartal 2005 hat bis spätestens 31. Oktober 2005 zu erfolgen.
 (4) Hersteller von Elektro- und Elektronikgeräten für gewerbliche Zwecke haben die jeweils im Kalenderjahr in Österreich in Verkehr gesetzten Massen an Elektro- und Elektronikgeräten bis zum 10. April jedes Kalenderjahres für das vorangegangene Kalenderjahr der Koordinierungsstelle im Wege des Registers zu melden. Die Meldung hat die Massen an Elektro- und Elektronikgeräten getrennt nach Sammel- und Behandlungskategorien zu umfassen. Sofern in einem Kalenderjahr keine Elektro- und Elektronikgeräte in Verkehr gesetzt werden, ist eine Leermeldung abzugeben.
 
 ## § 24
@@ -378,9 +384,9 @@ und
 § 26. Für Meldungen nach dieser Verordnung ist das in der ON-Regel 192150 „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. November 2007, definierte Datenmodell (die Datenstruktur, die Datentypdefinitionen und die Feldlängen) zu verwenden. Die daraus abgeleiteten XML-Datenformatstrukturen für einzelne Aufzeichnungsinhalte, Auszüge, Zusammenfassungen und Meldungen, einschließlich Buchungsarten und Prüfregeln, werden auf dem EDM-Portal, edm.gv.at, veröffentlicht. Für die Identifikation von Personen, Standorten, Anlagen und Anlagenteilen sind die im Register gemäß § 22 AWG 2002 enthaltenen Identifikationsnummern zu verwenden. Die auf dem EDM-Portal veröffentlichten Referenztabellen mit Identifikationsnummern und standardisierten Zuordnungen sind zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40103557","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
+<!-- {"label":"§ 27","id":"NOR40129006","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
 
-Umsetzung von Gemeinschaftsrecht
+**Umsetzung von Gemeinschaftsrecht**
 § 27. Mit dieser Verordnung werden
 - 1. die Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 37 vom 13.02.2003 S. 24, in der Fassung der Richtlinie 2003/108/EG zur Änderung der Richtlinie 2002/96/EG über Elektro- und Elektronik-Altgeräte, ABl. Nr. L 345 vom 31.12.2003 S. 106,
 - 2. die Richtlinie 2002/95/EG zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. Nr. L 37 vom 13.02.2003 S. 19,
@@ -391,12 +397,14 @@ S. 65,
 - 6. die Entscheidung 2006/310/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 115 vom 28.04.2006 S. 38,
 - 7. die Entscheidung 2006/690/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei in Kristallglas zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 283 vom 14.10.2006 S. 47,
 - 8. die Entscheidung 2006/691/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei und Cadmium zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 283 vom 14.10.2006 S. 48,
-- 9. die Entscheidung 2006/692/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von sechswertigem Chrom zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 283 vom 14.10.2006 S. 50, und
+- 9. die Entscheidung 2006/692/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von sechswertigem Chrom zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 283 vom 14.10.2006 S. 50,
 - 10. die Entscheidung 2008/385/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei und Cadmium zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 136 vom 24.05.2008 S. 9,
+- 11. die Richtlinie 2008/112/EG zur Änderung der Richtlinien 76/768/EWG, 88/378/EWG und 1999/13/EG des Rates sowie der Richtlinien 2000/53/EG, 2002/96/EG und 2004/42/EG des Europäischen Parlaments und des Rates zwecks ihrer Anpassung an die Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 345 vom 23.12.2008 S. 68 bis 74, und
+- 12. die Entscheidung 2010/571/EG zur Änderung des Anhangs der Richtlinie 2002/95/EG hinsichtlich der ausgenommenen Verwendungen von Blei, Quecksilber, Cadmium, sechswertigem Chrom, polybromierten Biphenylen oder polybromierten Diphenylethern zwecks Anpassung an den technischen Fortschritt, ABl. Nr. L 251 vom 25.09.2010 S. 28 bis 34.
 umgesetzt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40103558","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
+<!-- {"label":"§ 28","id":"NOR40129007","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -407,6 +415,7 @@ umgesetzt.
 (6) § 3 Z 14, § 18 Abs. 1, § 23 Abs. 3, § 27 und die Anhänge 2 und 5 in der Fassung der Verordnung BGBl. II Nr. 48/2007 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 16 Abs. 2a und § 17 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 48/2007 treten mit 1. April 2007 in Kraft.
 (8) § 3 Z 11, § 7 Abs. 4, § 11 Abs. 1, § 13 Z 1, § 16 Abs. 6, § 20, § 21 Abs. 1, § 26, § 27 Z 8 bis 10 und die Anhänge 2 und 5 in der Fassung der Verordnung BGBl. II Nr. 496/2008 treten mit dem der Kundmachung folgenden Tag in Kraft. Zugleich tritt § 6 Abs. 5 außer Kraft.
+(9) § 3 Z 11 und 15, § 5 Abs. 1, § 14, § 23 Abs. 1a und 3, § 27 und die Anhänge 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 166/2011 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40063885","since":"2005-04-30"} -->
@@ -443,169 +452,124 @@ zB Rauchmelder; Heizregler; Thermostate; Geräte zum Messen, Wiegen oder Regeln 
 zB Heißgetränkeautomaten; Automaten für heiße oder kalte Flaschen oder Dosen; Automaten für feste Produkte; Geldautomaten; jegliche Geräte zur automatischen Abgabe von Produkten
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40103559","since":"2008-12-24","amended_by":"BGBl. II Nr. 496/2008"} -->
+<!-- {"label":"Anl. 2","id":"NOR40129025","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
 
 **Anhang 2**
-Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
-- 1. Quecksilber in Kompaktleuchtstofflampen in einer Höchstmenge von 5 mg je Lampe
-- 2. Quecksilber in stabförmigen Leuchtstofflampen für allgemeine Verwendungszwecke in folgenden Höchstmengen:
-– Halophosphat ...............................10 mg
-– Triphosphat mit normaler Lebensdauer ....... 5 mg
-– Triphosphat mit langer Lebensdauer ......... 8 mg
-- 3. Quecksilber in stabförmigen Leuchtstofflampen für besondere Verwendungszwecke
-- 4. Quecksilber in anderen Lampen, die in diesem Anhang nicht gesondert genannt sind
-- 5. Blei im Glas von Kathodenstrahlröhren, elektronischen Bauteilen und Leuchtstoffröhren
-- 6. Blei als Legierungselement in Stahl mit einem Bleianteil von bis zu 0,35 Gewichtsprozent, in Aluminium mit einem Bleianteil von bis zu 0,4 Gewichtsprozent und in Kupferlegierungen mit einem Bleianteil von bis zu 4 Gewichtsprozent
-- 7. Blei in hochschmelzenden Loten (dh. Lötlegierungen auf Bleibasis mit einem Massenanteil von mindestens 85% Blei)
-- 8. Blei in Loten für Server, Speichersysteme und Speicherarrays sowie Netzinfrastrukturausrüstungen für Vermittlung, Signalweiterleitung, Übertragung und Netzmanagement im Telekommunikationsbereich
-- 9. (Anm.: aufgehoben durch BGBl. II Nr. 183/2006)
-- 10. Blei in keramischen Elektronikbauteilen (zB piezoelektronische Bauteile)
-- 11. Cadmium und Cadmiumverbindungen in elektrischen Kontakten sowie Cadmiumbeschichtungen, ausgenommen Verwendungen, die gemäß der Richtlinie 91/338/EWG zur zehnten Änderung der Richtlinie 76/769/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für Beschränkungen des Inverkehrsetzens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen, ABl. Nr. L 186 vom 12.07.1991 S. 59, verboten sind
-- 12. Sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskühlschränken
-- 13. (Anm.: aufgehoben durch BGBl. II Nr. 496/2008)
-- 14. Blei in Bleibronze-Lagerschalen und -buchsen
-- 15. Blei in Einpresssteckverbindungen mit flexibler Zone
-- 16. Blei als Beschichtungsmaterial für ein wärmeleitendes C-Ring-Modul
-- 17. Blei und Cadmium in optischen Gläsern und Glasfiltern
-- 18. Blei in Loten aus mehr als zwei Elementen zur Verbindung zwischen den Anschlussstiften und der Mikroprozessor-Baugruppe mit einem Massenanteil von mehr als 80% und weniger als 85% Blei
-- 19. Blei in Loten zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Schaltungsträger in integrierten Flip-Chip-Baugruppen
-- 20. Blei in stabförmigen Glühlampen mit eingeschmolzener Innenbeschichtung des Kolbens
-- 21. Bleihalogenide als Strahlungszusatz in Hochdruck-Gasentladungslampen (HID-Lampen) für professionelle Reprografieanwendungen
-- 22. Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil von Blei von 1% oder weniger) von Gasentladungslampen bei Verwendung als Bräunungslampen mit Leuchtstoffen wie Bariumsilikat (BaSi2O5:Pb) oder Verwendung als Speziallampen für Reprografie auf Basis des Lichtpausverfahrens, Lithografie, Insektenfallen, fotochemische und Belichtungsprozesse mit Leuchtstoffen wie Magnesiumsilikat ((Sr,Ba)2MgSi2O7:Pb)
-- 23. Blei mit Blei-Wismut-Zinn-Amalgam (PbBiSn-Hg) und Blei-Indium-Zinn-Amalgam (PbInSn-Hg) in speziellen Verbindungen als Hauptamalgam und mit Blei-Zinn-Amalgam (PbSn-Hg) als Zusatzamalgam in superkompakten Energiesparlampen
-- 24. Bleioxid in Glasloten zur Verbindung der vorderen und hinteren Glasscheibe von flachen Leuchtstofflampen für Flüssigkristallanzeigen (LCD)
-- 25. Blei und Cadmium in Druckfarben zum Aufbringen von Emails auf Borosilicatglas
-- 26. Blei als Verunreinigung in Faraday-Rotatoren mit ferrimagnetischen, mit Seltenen Erden dotierten Eisengranatfilmen (Rare Earth Iron Granet), die in faseroptischen Kommunikationssystemen verwendet werden
-- 27. Blei in der Beschichtung von Fine-Pitch-Komponenten – anderen als Steckverbindern – mit einem Pitch von 0,65 mm oder weniger mit Eisen-Nickel-Leadframes oder Blei in der Beschichtung von Fine-Pitch-Komponenten – anderen als Steckverbindern – mit einem Pitch von 0,65 mm oder weniger mit Kupfer-Leadframes
-- 28. Blei in Lötmitteln für discoidale und Planar-Array-Vielschicht-Keramikkondensatoren mit metallisierten Löchern
-- 29. Bleioxid in Strukturelementen von Plasmadisplays (PDP) und SED-Displays (surface conduction electron emitter displays) wie der dielektrischen Schicht von Vorder- und Rückglas, der Bus-Elektrode, dem Black Stripe, der Adresselektrode, der Trenn-Barriere, der Glasfritte für die Befestigung (seal frit) und dem Glasfrittering (frit ring) sowie in Druckpasten
-- 30. Bleioxid im Glasmantel von BLB-Lampen (Schwarzlichtlampen)
-- 31. Bleilegierungen als Lötmittel für Wandler in leistungsstarken Lautsprechern (für mehrstündigen Betrieb bei einem Schalldruck von 125 dB-SPL und darüber)
-- 32. Sechswertiges Chrom in Korrosionsschutzschichten von unlackierten Blechverkleidungen und metallischen Befestigungsteilen zur Verhinderung von Korrosion und zur Abschirmung gegen elektromagnetische Störfelder in Geräten der Kategorie 3 des Anhangs 1 (IT- und Telekommunikationsgeräte). Diese Ausnahmeregelung gilt bis zum 1. Juli 2007.
-- 33. Gebundenes Blei in Hochbleikristall, Bleikristall und Kristallglas gemäß § 1 Abs. 2 Z 1 bis 3 der Verordnung über die Kennzeichnung von Kristallglaserzeugnissen (Kristallglaskennzeichnungsverordnung), BGBl. Nr. 89/1996.
-- 34. Cadmiumlegierungen als elektromechanische Lötmittel für elektrische Leiter, die direkt auf der voice coil in Wandlern in leistungsstarken Lautsprechern mit Schalldruck von 100 dB (A) und darüber verwendet werden
-- 35. Blei in Glasloten in quecksilberfreien flachen Leuchtstofflampen (beispielsweise für Flüssigkristallanzeigen (LCD), Designer- oder Industriebeleuchtung)
-- 36. Bleioxid in Glasfritten zur Befestigung von Glasscheiben für Argon- und Krypton-Laserröhren
+**Von den Anforderungen des § 4 ausgenommene Verwendungen**
+| Ausnahme | Anwendungsbereich und Gültigkeitsdaten |
+| 1 | Quecksilber in einseitig gesockelten (Kompakt-) Leuchtstofflampen, die folgende Werte (je Brennstelle) nicht übersteigen: |
+| 1a. | Für allgemeine Beleuchtungszwecke 30 W: 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen bis zum 31. Dezember 2012 3,5 mg je Brennstelle verwendet werden; nach dem 31. Dezember 2012 dürfen 2,5 mg je Brennstelle verwendet werden. |
+| 1b. | Für allgemeine Beleuchtungszwecke ≥ 30 W und 50 W: 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 3,5 mg je Brennstelle verwendet werden. |
+| 1c. | Für allgemeine Beleuchtungszwecke ≥ 50 W und 150 W: 5 mg |
+| 1d. | Für allgemeine Beleuchtungszwecke ≥ 150 W: 15 mg |
+| 1e. | Für allgemeine Beleuchtungszwecke mit runder oder quadratischer Bauform und einem Röhrendurchmesser von ≤ 17 mm | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 7 mg je Brennstelle verwendet werden. |
+| 1f. | Für besondere Verwendungszwecke: 5 mg |
+| 2a. | Quecksilber in beidseitig gesockelten linearen Leuchtstofflampen für allgemeine Beleuchtungszwecke, die folgende Werte (je Lampe) nicht übersteigen: |
+| 2a. I | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 9 mm (z. B. T2): 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 4 mg je Lampe verwendet werden. |
+| 2a. II | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von ≥ 9 mm und ≤ 17 mm (z. B. T5): 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 3 mg je Lampe verwendet werden. |
+| 2a. III | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 17 mm und ≤ 28 mm (z. B. T8): 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 3,5 mg je Lampe verwendet werden. |
+| 2a. IV | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 28 mm (z. B. T12): 5 mg | Läuft am 31. Dezember 2012 ab; nach dem 31. Dezember 2012 dürfen 3,5 mg je Lampe verwendet werden. |
+| 2a. V | Tri-Phosphor-Lampen mit langer Lebensdauer (≥ 25 000 Std.): 8 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 5 mg je Lampe verwendet werden. |
+| 2b. | Quecksilber in anderen Leuchtstofflampen, die folgende Werte (je Lampe) nicht übersteigen: |
+| 2b. I | Lineare Halophosphatlampen mit Röhrendurchmesser von 28 mm (z. B. T10 und T12): 10 mg | Läuft am 13. April 2012 ab. |
+| 2b. II | Nichtlineare Halophosphatlampen (alle Durchmesser): 15 mg | Läuft am 13. April 2016 ab. |
+| 2b. III | Nichtlineare Tri-Phosphor-Lampen mit einem Röhrendurchmesser von 17 mm (z. B. T9) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 15 mg je Lampe verwendet werden. |
+| 2b. IV | Lampen für andere allgemeine Beleuchtungszwecke und für besondere Verwendungszwecke (z. B. Induktionslampen) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 15 mg je Lampe verwendet werden. |
+| 3. | Quecksilber in CCFL- (cold cathode fluorescent lamps) und EEFL-Lampen (external electrode fluorescent lamps) für besondere Verwendungszwecke, die folgende Werte (je Lampe) nicht übersteigen |
+| 3a. | Kurze Lampen (≤ 500 mm) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 3,5 mg je Lampe verwendet werden. |
+| 3b. | Mittellange Lampen ( 500 mm und ≤ 1 500 mm) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 5 mg je Lampe verwendet werden. |
+| 3c. | Lange Lampen ( 1 500 mm) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 13 mg je Lampe verwendet werden. |
+| 4a. | Quecksilber in anderen Niederdruckentladungslampen (je Lampe) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 15 mg je Lampe verwendet werden. |
+| 4b. | Quecksilber in Hochdrucknatrium(dampf)lampen für allgemeine Beleuchtungszwecke, die bei Lampen mit verbessertem Farbwiedergabeindex Ra 60 folgende Werte (je Brennstelle) nicht übersteigen: |
+| 4b. I | P ≤ 155 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 30 mg je Brennstelle verwendet werden. |
+| 4b. II | 155 W P ≤ 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 40 mg je Brennstelle verwendet werden. |
+| 4b. III | P 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 40 mg je Brennstelle verwendet werden. |
+| 4c. | Quecksilber in anderen Hochdrucknatrium(dampf)lampen für allgemeine Beleuchtungszwecke, die folgende Werte (je Brennstelle) nicht übersteigen: |
+| 4c. I | P ≤ 155 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 25 mg je Brennstelle verwendet werden. |
+| 4c. II | 155 W P ≤ 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 30 mg je Brennstelle verwendet werden. |
+| 4c. III | P 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 40 mg je Brennstelle verwendet werden. |
+| 4d. | Quecksilber in Hochdruckquecksilber(dampf)lampen (HPMV) | Läuft am 13. April 2015 ab. |
+| 4e. | Quecksilber in Metallhalidlampen (MH) |
+| 4f. | Quecksilber in anderen Entladungslampen für besondere Verwendungszwecke, die in diesem Anhang nicht gesondert aufgeführt sind |
+| 5a. | Blei im Glas von Kathodenstrahlröhren |
+| 5b. | Blei im Glas von Leuchtstoffröhren mit einem Massenanteil von höchstens 0,2 % Blei |
+| 6a. | Blei als Legierungselement in Stahl für Bearbeitungszwecke und in verzinktem Stahl mit einem Massenanteil von höchstens 0,35 % Blei |
+| 6b. | Blei als Legierungselement in Aluminium mit einem Massenanteil von höchstens 0,4 % Blei |
+| 6c. | Kupferlegierung mit einem Massenanteil von bis zu 4 % Blei |
+| 7a. | Blei in hochschmelzenden Loten (d. h. Lötlegierungen auf Bleibasis mit einem Massenanteil von mindestens 85 % Blei) |
+| 7b. | Blei in Loten für Server, Speichersysteme und Speicherarrays sowie Netzinfrastrukturausrüstungen für Vermittlung, Signalweiterleitung, Übertragung und Netzmanagement im Telekommunikationsbereich |
+| 7c. I | Blei enthaltende elektrische und elektronische Bauteile in Glas oder Keramikwerkstoffen außer dielektrischer Keramik in Kondensatoren, z. B. piezoelektronische Geräte, oder in einer Glas- oder Keramikmatrixverbindung |
+| 7c. II | Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von 125 V AC oder 250 V DC oder darüber |
+| 7c. III | Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC | Läuft am 1. Januar 2013 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Januar 2013 in Verkehr gebracht wurden. |
+| 8a. | Cadmium und Cadmiumverbindungen in Thermosicherungen vom Typ ‚one shot pellet‘ | Läuft am 1. Januar 2012 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Januar 2012 in Verkehr gebracht wurden. |
+| 8b. | Cadmium und Cadmiumverbindungen in elektrischen Kontakten |
+| 9. | Sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskühlschränken bis zu einem Massenanteil von 0,75 % in der Kühllösung |
+| 9b. | Blei in Lagerschalen und -buchsen für Kältemittel enthaltende Kompressoren für Heiz-, Belüftungs-, Klima- und Kühlanwendungen (HVACR) |
+| 11a. | Blei in ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden |
+| 11b. | Blei in anderen als ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Läuft am 1. Januar 2013 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Januar 2013 in Verkehr gebracht wurden. |
+| 12. | Blei als Beschichtungsmaterial für ein wärmeleitendes C-Ring-Modul. | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden |
+| 13a. | Blei in Weißglas für optische Anwendungen |
+| 13b. | Cadmium und Blei in Filterglas und Glas für Reflexionsstandards |
+| 14. | Blei in Loten aus mehr als zwei Elementen zur Verbindung zwischen den Anschlussstiften und der Mikroprozessor-Baugruppe mit einem Massenanteil von mehr als 80 % und weniger als 85 % Blei | Läuft am 1. Januar 2011 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Januar 2011 in Verkehr gebracht wurden. |
+| 15. | Blei in Loten zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Schaltungsträger in integrierten Flip-Chip-Baugruppen |
+| 16. | Blei in stabförmigen Glühlampen mit eingeschmolzener Innenbeschichtung des Kolbens | Läuft am 1. September 2013 ab. |
+| 17. | Bleihalogenide als Strahlungszusatz in Hochdruck-Gasentladungslampen (HID-Lampen) für professionelle Reprografieanwendungen |
+| 18a. | Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil Blei von 1 % oder weniger) von Gasentladungslampen bei Verwendung als Speziallampen für Reprografie auf Basis des Lichtpausverfahrens, Lithografie, Insektenfallen, fotochemische und Belichtungsprozesse mit Leuchtstoffen wie Magnesiumsilikat ((Sr,Ba)2MgSi2O7:Pb) | Läuft am 1. Januar 2011 ab. |
+| 18b. | Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil Blei von 1 % oder weniger) von Gasentladungslampen bei Verwendung als Bräunungslampen mit Leuchtstoffen wie Bariumsilikat (BaSi 2 O 5 :Pb) |
+| 19. | Blei mit PbBiSn-Hg und PbInSn-Hg in speziellen Verbindungen als Hauptamalgam und mit PbSn-Hg als Zusatzamalgam in superkompakten Energiesparlampen | Läuft am 1. Juni 2011 ab. |
+| 20. | Bleioxid in Glasloten zur Verbindung der vorderen und hinteren Glasscheibe von flachen Leuchtstofflampen für Flüssigkristallanzeigen (LCD) | Läuft am 1. Juni 2011 ab. |
+| 21. | Blei und Cadmium in Druckfarben zum Aufbringen von Emails auf Glas wie Borosilicatglas und Kalk-Natron-Glas |
+| 23. | Blei in der Beschichtung von Fine-Pitch-Komponenten — anderen als Steckverbindern — mit einem Pitch von 0,65 mm oder weniger | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden. |
+| 24. | Blei in Loten für discoidale und Planar-Array-Vielschicht-Keramikkondensatoren mit metallisierten Löchern |
+| 25. | Bleioxid in Strukturelementen von SED-Displays (surface conduction electron emitter displays (SED), insbesondere in der Glasfritte für die Befestigung (seal frit) und dem Glasfrittering (frit ring) |
+| 26. | Bleioxid im Glasmantel von BLB-Lampen (Schwarzlichtlampen) | Läuft am 1. Juni 2011 ab. |
+| 27. | Bleilegierungen als Lote für Wandler in leistungsstarken Lautsprechern (für mehrstündigen Betrieb bei einem Schalldruck von 125 dB/SPL und darüber) | Am 24. September 2010 abgelaufen. |
+| 29. | Gebundenes Blei in Kristallglas gemäß Anhang I (Kristallglasarten 1, 2, 3 und 4) der Richtlinie 69/493/EWG des Rates1 |
+| 30. | Cadmiumlegierungen als elektrische/mechanische Lötmittel für elektrische Leiter, die direkt auf der Schwingspule in Wandlern in leistungsstarken Lautsprechern mit Schalldruck von 100 dB (A) und darüber verwendet werden |
+| 31. | Blei in Lötmitteln in quecksilberfreien flachen Leuchtstofflampen (z. B. für Flüssigkristallanzeigen, Design- oder Industriebeleuchtung) |
+| 32. | Bleioxid in Glasfritten zur Befestigung von Glasscheiben für Argon- und Krypton- Laserröhren |
+| 33. | Blei in Loten für das Löten von dünnen Kupferdrähten mit höchstens 100 μm Durchmesser in Leistungstransformatoren |
+| 34. | Blei in Trimmpotentiometern auf Cermet-Basis. |
+| 36. | Quecksilber als Inhibitor zur Vermeidung von Kathodensputtering bei DC-Plasmadisplays mit einem Gehalt von bis zu 30 mg pro Display | Läuft am 1. Juli 2010 ab. |
+| 37. | Blei in der Beschichtung von Hochspannungsdioden auf der Grundlage eines Zinkborat-Glasgehäuses |
+| 38. | Cadmium und Cadmiumoxid in Dickschichtpasten, die auf Aluminium-gebundenem Berylliumoxid eingesetzt werden |
+| 39. | Cadmium in farbkonvertierenden II–VI-basierten LEDs ( 10 μg Cd je mm2 Licht emittierende Fläche) zur Verwendung in Halbleiter-Beleuchtungen oder Display-Systemen | Läuft am 1. Juli 2014 ab. |
+Anmerkung: Für die Zwecke von Artikel 5 Absatz 1 Buchstabe a der Richtlinie 2002/95/EG wird als Konzentrationshöchstwert ein Massenanteil von jeweils 0,1 % Blei, Quecksilber, sechswertigem Chrom, polybromierten Biphenylen (PBB) oder polybromierten Diphenylethern (PBDE) je homogenem Werkstoff und von 0,01 % Cadmium je homogenem Werkstoff toleriert.
+________________________
+1 ABl. L 326 vom 29.12.1969, S. 36
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40063887","since":"2005-04-30"} -->
+<!-- {"label":"Anl. 3","id":"NOR40129026","since":"2011-05-25","amended_by":"BGBl. II Nr. 166/2011"} -->
 
-Anhang 3
-Einteilung der Geräte
-____________________________________________________________________
-Sammel- und Gerätekategorien Verwertungsziele Mengen-
-Behandlungs- gemäß Anhang 1 des durchschnitt- schwellen
-kategorien lichen Gewichts in kg für
-je Gerät die
-_____________________ Meldung
-Quote der eines
-Wieder- Abhol-
-ver- bedarfs
-wendung und der
-Verwer- und der
-tungs- stoff-
-quote lichen
-in % Ver-
-wertung
-für
-Bauteile,
-Werkstoffe
-und
-Substanzen
-in %
-____________________________________________________________________
-Haushaltsgroßgeräte
-(exkl. Kühl-,
-Gefrier- und 80 75
-Klimageräte)
-__________________________________________
-ITT-Geräte (exkl.
-Bildschirmgeräte) 75 65
-__________________________________________
-Beleuchtungskörper
-– groß (exkl. 70 50
-Gasentladungslampen)
-__________________________________________
-Elektrische und
-Großgeräte*1) elektronische 70 50 4000
-Werkzeuge – groß
-__________________________________________
-Spiel-, Sport- und
-Freizeitgeräte – 70 50
-groß
-__________________________________________
-Automatische
-Ausgabegeräte ohne 80 75
-Kühlvorrichtung
-__________________________________________
-Medizinische Geräte
-– groß - -
-__________________________________________
-Überwachungs- und
-Kontrollinstrumente 70 50
-– groß
-____________________________________________________________________
-Kühl- und Kühl- und
-Gefriergeräte Gefriergeräte und 80 75
-Klimageräte
-__________________________________________ 2000
-Automatische
-Ausgabegeräte mit 80 75
-Kühlvorrichtung
-____________________________________________________________________
-ITT-Geräte –
-Monitore
-(Kathodenstrahl- 75 65
-röhre, LCD- und
-Plasmamonitore)
-__________________________________________
-Bildschirm- Unterhaltungs-
-geräte elektronik –
-einschließlich Fernsehgeräte
-Bildröhren- (Kathodenstrahl- 75 65 1500
-geräte röhre, LCD- und
-Plasmamonitore)
-__________________________________________
-Überwachungs- und
-Kontroll-
-instrumente – 70 50
-Monitore
-____________________________________________________________________
-Elektroklein- Haushaltsklein-
-geräte*1) geräte 70 50 1500
-__________________________________________
-ITT-Geräte (exkl.
-Bildschirmgeräte) 75 65
-__________________________________________
-Unterhaltungs-
-elektronik (exkl. 75 65
-Bildschirmgeräte)
-__________________________________________
-Beleuchtungskörper
-– klein (exkl.
-Gasentladungs- 70 50
-lampen)
-__________________________________________
-Elektrische und
-elektronische 70 50
-Werkzeuge – klein
-__________________________________________
-Spiel-, Sport- und
-Freizeitgeräte – 70 50
-klein
-__________________________________________
-Medizinische Geräte
-– klein - -
-__________________________________________
-Überwachungs- und
-Kontrollinstrumente 70 50
-– klein
-____________________________________________________________________
-Gasentla- Beleuchtungskörper
-dungslampen (Gasentladungs- - 80 500
-lampen)
-____________________________________________________________________
-*1) Als „große Geräte“ werden Geräte angesehen, deren größte Kantenlänge größer oder gleich 50 cm ist, als „kleine Geräte“ solche, deren größte Kantenlänge kleiner als 50 cm ist.
+**Anhang 3**
+**Einteilung der Geräte**
+| Sammel- und Behandlungs-kategorien | Gerätekategorien gemäß Anhang 1 | Verwertungsziele des durchschnittlichen Gewichts je Gerät | Mengen-schwellen in kg für die Meldung eines Abhol-bedarfs |
+| Verwertungs-quote in % | Quote der Wiederverwen-dung und der stofflichen Verwertung für Bauteile, Werkstoffe und Substanzen in % |
+| Großgeräte* | Haushaltsgroßgeräte (exkl. Kühl-, Gefrier- und Klimageräte | 80 | 75 | 4000 |
+| ITT-Geräte (exkl. Bildschirmgeräte | 75 | 65 |
+| Beleuchtungskörper – groß (exkl. Gasentladungslampen | 70 | 50 |
+| Elektrische und elektronische Werkzeuge - groß | 70 | 50 |
+| Spiel-, Sport- und Freizeitgeräte - groß | 70 | 50 |
+| Automatische Ausgabegeräte ohne Kühlvorrichtung | 80 | 75 |
+| Medizinische Geräte - groß | - | - |
+| Überwachungs- und Kontrollinstrumente - groß | 70 | 50 |
+| Kühl- und Gefriergeräte | Kühl- und Gefriergeräte und Klimageräte | 80 | 75 | 2000 |
+| Automatische Ausgabegeräte mit Kühlvorrichtung | 80 | 75 |
+| Bildschirmgeräte einschließlich Bildröhrengeräte | ITT-Geräte – Monitore (Kathodenstrahlröhre, LCD- und Plasmamonitore | 75 | 65 | 1500 |
+| Unterhaltungselektronik- Fernsehgeräte (Kathodenstrahlröhre, LCD- und Plasmamonitore | 75 | 65 |
+| Überwachungs- und Kontrollinstrumente - Monitore | 70 | 50 |
+| Elektrokleingeräte * | Haushaltskleingeräte | 70 | 50 | 1500 |
+| ITT-Geräte (exkl. Bildschirmgeräte) | 75 | 65 |
+| Unterhaltungselektronik (exkl. Bildschirmgeräte) | 75 | 65 |
+| Beleuchtungskörper – klein (exkl. Gasentladungslampen) | 70 | 50 |
+| Elektrische und elektronische Werkzeuge - klein | 70 | 50 |
+| Spiel-, Sport- und Freizeitgeräte - klein | 70 | 50 |
+| Medizinische Geräte - klein | - | - |
+| Überwachungs- und Kontrollinstrumente - klein | 70 | 50 |
+| Gasentladungs-lampen | Beleuchtungskörper (Gasentladungslampen) | - | 80 | 500 |
+| Beleuchtungskörper – klein (LED-Lampen mit standardisierter Fassung) | 70 | 50 |
+_______________________________
+* Als „große Geräte“ werden Geräte angesehen, deren größte Kantenlänge größer oder gleich 50 cm ist, als „kleine Geräte“ solche, deren größte Kantenlänge kleiner als 50 cm ist.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40063888","since":"2005-04-30"} -->
