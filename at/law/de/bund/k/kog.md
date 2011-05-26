@@ -244,8 +244,34 @@ language_status: "official"
 Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 4 entstehenden Sach- und Personalaufwands erfolgt ausschließlich aus den Mitteln der jeweiligen Fonds.
 (7) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 20.
 
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40132543","since":"2011-05-26","amended_by":"BGBl. I Nr. 102/2011"} -->
+
+**Geschäftsführer für den Fachbereich Telekommunikation und Post**
+§ 17a. (1) Der Geschäftsführer der RTR-GmbH für den Fachbereich Telekommunikation und Post wird vom Bundesminister für Verkehr, Innovation und Technologie bestellt. Eine Weiterbestellung ist zulässig. Der Bestellung hat eine Ausschreibung zur allgemeinen Bewerbung voranzugehen. Die Ausschreibung ist vom Bundesminister für Verkehr, Innovation und Technologie zu veranlassen und im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
+(2) Nach Ablauf der Funktionsperiode führt der bisherige Geschäftsführer die Geschäfte bis zur Bestellung eines neuen Geschäftsführers fort.
+(3) Zum Geschäftsführer dürfen nicht ernannt werden:
+- 1. Personen gemäß § 4 Z 1, 3 und 6;
+- 2. Personen, die in einem Dienst-, Auftrags- oder Gesellschaftsverhältnis zu einem Betreiber eines Kommunikationsnetzes oder dienstes oder eines Betreibers von Postdiensten stehen und Personen, die in einem Naheverhältnis zu jenen stehen, die eine Tätigkeit der RTR-GmbH, Fachbereich Telekommunikation und Post, in Anspruch nehmen oder von dieser betroffen sind;
+- 3. Personen, die eine der in Z 1 oder 2 genannten Tätigkeiten und Funktionen innerhalb des letzten Jahres ausgeübt haben.
+(4) Der Geschäftsführer darf für die Dauer seines Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung seines Amtes oder die Vermutung einer Befangenheit hervorrufen könnte oder die ihn an der Erfüllung seiner dienstlichen Aufgaben behindert oder wesentliche dienstliche Interessen gefährdet.
+(5) Der Geschäftsführer ist verpflichtet, Tätigkeiten, die er neben seiner Tätigkeit in der RTR-GmbH ausübt, unverzüglich dem Bundesminister für Verkehr, Innovation und Technologie zur Kenntnis zu bringen.
+(6) Die Funktion als Geschäftsführer erlischt
+- 1. durch Zeitablauf;
+- 2. durch Tod;
+- 3. bei Rücktritt gemäß § 16a GmbHG;
+- 4. bei Verlust der Wählbarkeit zum Nationalrat;
+- 5. mit der Feststellung des Bundesministers für Verkehr, Innovation und Technologie, dass der Geschäftsführer wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist;
+- 6. mit der Feststellung der Telekom-Control-Kommission, dass der Geschäftsführer seine Pflichten nach § 17 Abs. 2 gröblich verletzt oder eine Weisung nach § 18 Abs. 2 nicht befolgt hat;
+- 7. mit der Feststellung der Post-Control-Kommission, dass der Geschäftsführer seine Pflichten nach § 17 Abs. 3 gröblich verletzt oder eine Weisung nach § 18 Abs. 2 nicht befolgt hat;
+- 8. mit der Feststellung des Bundesministers für Verkehr, Innovation und Technologie, dass der Geschäftsführer eine Weisung nach § 18 Abs. 3 Z 3 nicht befolgt hat;
+- 9. mit der Feststellung des Bundesministers für Verkehr, Innovation und Technologie, dass der Geschäftsführer eine Auskunft nach § 18 Abs. 4 nicht erteilt hat;
+- 10. mit der Feststellung des Bundesministers für Verkehr, Innovation und Technologie, dass eine Unvereinbarkeit gemäß Abs. 3 bis 5 vorliegt.
+(7) Feststellungen gemäß Abs. 6 Z 5 bis 10 sind vom jeweils zuständigen Organ zu begründen und im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Auf Antrag des Geschäftsführers ist ein Feststellungsbescheid zu erlassen.
+(8) Erlischt die Funktion des Geschäftsführers gemäß Abs. 6 Z 2 bis 10, ist der Geschäftsführer für den Fachbereich Medien der RTR-GmbH interimistisch mit der Geschäftsführung des Fachbereiches Telekommunikation und Post betraut, bis ein neuer Geschäftsführer in Anwendung von Abs. 1 bestellt worden ist.
+
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40119424","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40132540","since":"2011-05-26","amended_by":"BGBl. I Nr. 102/2011"} -->
 
 **Aufträge und Aufsicht**
 § 18. (1) Im Rahmen ihrer Tätigkeit für die KommAustria ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden und der Mitglieder gebunden.
@@ -254,9 +280,9 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 4 entstehenden Sach- und 
 - 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien handelt, dem Vorsitzenden der KommAustria;
 - 2. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der von der RTR-GmbH im Fachbereich Medien eigenständig wahrzunehmenden Aufgaben handelt, dem Bundeskanzler;
 - 3. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Telekommunikations- und Postbereich handelt, dem Bundesminister für Verkehr, Innovation und Technologie.
-Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen erteilen; im Fall der Z 2 und 3 sind diese schriftlich zu erteilen und zu veröffentlichen.
+Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen erteilen; dies gilt jedoch nicht im Fall der Z 3, soweit die RTR-GmbH Aufgaben nach § 17 Abs. 2 und 3 wahrnimmt. Im Fall der Z 2 und 3 sind diese Weisungen schriftlich zu erteilen und zu veröffentlichen.
 (4) Den in Abs. 3 genannten Organen sind im Rahmen ihrer Aufsichtsrechte von der Geschäftsführung der RTR-GmbH alle zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen und die entsprechenden Unterlagen zu übermitteln.
-(5) Der Bundesminister für Verkehr, Innovation und Technologie kann die Bestellung zum Geschäftsführer für den Fachbereich Telekommunikation und Post widerrufen, wenn dieser seine Weisung gemäß Abs. 3 nicht befolgt oder eine Auskunft gemäß Abs. 4 nicht erteilt. Der Bundeskanzler kann die Bestellung zum Geschäftsführer für den Fachbereich Medien widerrufen, wenn dieser eine Weisung gemäß Abs. 3 nicht befolgt oder eine Auskunft gemäß Abs. 4 nicht erteilt. § 16 des GmbH-Gesetzes, RGBl. Nr. 58/1906, wird dadurch nicht berührt.
+(5) Der Bundeskanzler kann die Bestellung zum Geschäftsführer für den Fachbereich Medien widerrufen, wenn dieser eine Weisung gemäß Abs. 3 nicht befolgt oder eine Auskunft gemäß Abs. 4 nicht erteilt. § 16 des GmbH-Gesetzes, RGBl. Nr. 58/1906, wird dadurch nicht berührt.
 (6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
 
 ## § 19
