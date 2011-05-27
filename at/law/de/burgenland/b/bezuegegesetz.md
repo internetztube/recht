@@ -297,17 +297,18 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes der Landesregierung folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40005345","since":"2003-01-01","amended_by":"LGBl. Nr. 47/2005"} -->
+<!-- {"label":"§ 36","id":"LBG40012134","since":"2011-05-27","amended_by":"LGBl. Nr. 37/2011"} -->
 
 **§ 36**
 (1) Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach § 35 sind die §§ 17 bis 19 und 107a Abs. 6 LBPG 2002 in der jeweils geltenden Fassung mit der Maßgabe anzuwenden, dass das verstorbene Mitglied der Landesregierung an die Stelle des verstorbenen Beamten tritt.
+(1a) Bei der Bemessung des Waisenversorgungsbezuges nach § 35 ist § 25 Abs. 1 LBPG 2002 in der jeweils geltenden Fassung mit der Maßgabe anzuwenden, dass das verstorbene Mitglied der Landesregierung an die Stelle der verstorbenen Beamtin oder des verstorbenen Beamten tritt.
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 31 mit der Maßgabe anzuwenden, daß bei der im § 31 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 28 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40003985","since":"2004-02-01","amended_by":"LGBl. Nr. 15/2004"} -->
+<!-- {"label":"§ 37","id":"LBG40012135","since":"2011-05-27","amended_by":"LGBl. Nr. 37/2011"} -->
 
 **§ 37**
-(1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 13, 14, 15, 21, 22, 23 Abs. 1, 27, 28, 29, 34, 39 bis 47 und 49 bis 52 LBPG 2002 in der jeweils geltenden Fassung anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
+(1) Auf die in diesem Artikel geregelte Versorgung sind die die §§ 13, 14, 15, 21, 22, 23 Abs. 1, und die §§ 27, 28, 34, 39 bis 47 und 49 LBPG 2002 in der jeweils geltenden Fassung anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
 - 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Gesetz“ tritt der Ausdruck „monatlich wiederkehrende Geldleistungen nach diesem Artikel“.
 - 2. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
   - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8 % und
@@ -317,9 +318,12 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
   - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15 %.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"LBG40012502","since":"1988-07-01"} -->
+<!-- {"label":"§ 37a","id":"LBG40012136","since":"2011-05-27","amended_by":"LGBl. Nr. 37/2011"} -->
 
-Artikel Va entfällt laut LGBl. Nr. 52/1988.
+**§ 37a**
+Folgende Bestimmungen in der jeweils geltenden Fassung sind auf nach dem Eingetragene Partnerschaft-Gesetz eingetragene Partnerinnen und Partner von Mitgliedern der Landesregierung sinngemäß anzuwenden:
+- 1. § 35 Abs. 1 und 3 und § 36 Abs. 2,
+- 2. § 16 Abs. 2 bis 4, §§ 17 bis 22 und 26 mit Ausnahme des Abs. 6 Z 3 lit. b und § 28 LBPG 2002 mit den in den §§ 35 bis 37 in der jeweils geltenden Fassung genannten Maßgaben.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40012408","since":"1972-07-01"} -->
@@ -479,7 +483,7 @@ Für Personen, die die Funktion des Landeshauptmannes am 1. Juli 1998 ausüben o
 (Anm.: entfallen mit LGBl. Nr. 15/2004)
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40012137","since":"2003-01-01","amended_by":"LGBl. Nr. 47/2005"} -->
+<!-- {"label":"Art. 2","id":"LBG40012138","since":"2011-05-27","amended_by":"LGBl. Nr. 37/2011"} -->
 
 **Änderungen des Burgenländischen Bezügegesetzes**
 **A**
@@ -498,7 +502,7 @@ Gesetz vom 14. Dezember 1990, LGBl. Nr. 33/1991, mit dem das Burgenländische Be
 **Artikel II**
 Im Falle des Zusammentreffens von zwei oder mehreren Ruhebezügen (Versorgungsbezügen) ist der Art. I Z 6 nur anzuwenden, wenn mindestens einer dieser Ruhebezüge (Versorgungsbezüge) nach dem Zeitpunkt des Inkrafttretens dieses Gesetzes anfällt.
 **C**
-Gesetz vom 22. Oktober 1992, LGBl. Nr. 93, mit dem das Burgenländische Bezügegesetz geändert wird, in der Fassung des Gesetzes LGBl. Nr. 22/1994 und 13/1998 (Art. II), 15/2004 (Art. II), 47/2005 (Art. II)
+Gesetz vom 22. Oktober 1992, LGBl. Nr. 93, mit dem das Burgenländische Bezügegesetz geändert wird, in der Fassung des Gesetzes LGBl. Nr. 22/1994 und LGBl. Nr. 13/1998 (Art. II), LGBl. Nr. 15/2004 (Art. II), LGBl. Nr. 47/2005 (Art. II), LGBl. Nr. 37/2011 (Art. II)
 **Artikel 1**
 **(Im Text des Gesetzes bereits eingearbeitet)**
 **Artikel 2**
@@ -553,7 +557,7 @@ Der Waisenversorgungsbezug beträgt
 des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht.“
 - 11. § 25 lautet:
 **„§ 25**
-Die §§ 13, 14, 15, 21, 22, 23 Abs. 1, 27, 28, 29, 34, 39 bis 47 und 49 bis 52 LBPG 2002 in der jeweils geltenden Fassung sind anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
+Die §§ 13, 14, 15, 21, 22, 23 Abs. 1, und die §§ 27, 28, 34, 39 bis 47 und 49 LBPG 2002 in der jeweils geltenden Fassung sind anzuwenden. Die Bestimmungen über den Beitrag gemäß § 15 LBPG 2002 sind mit folgenden Maßgaben anzuwenden:
   - 1. An die Stelle des Ausdrucks ‚monatlich wiederkehrende Geldleistungen nach diesem Gesetz, tritt der Ausdruck ‚monatlich wiederkehrende Geldleistungen nach diesem Artikel,.
   - 2. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 1 LBPG 2002 in der jeweils geltenden Fassung
     - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 7,8 % und
@@ -561,7 +565,11 @@ Die §§ 13, 14, 15, 21, 22, 23 Abs. 1, 27, 28, 29, 34, 39 bis 47 und 49 bis 52 
   - 3. Der für Ansprüche nach Z 1 zu leistende Beitrag beträgt im Fall des § 15 Abs. 2 Z 2 LBPG 2002 in der jeweils geltenden Fassung
     - a) für die unter der monatlichen Höchstbeitragsgrundlage nach § 20 Abs. 5 LBPG 2002 in der jeweils geltenden Fassung liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 8 % und
     - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen 15 %.,“
-(Hinweis: 11 wurde laut LGBl. Nr. 15/2004 entfernt)
+(11) Folgende Bestimmungen in der jeweils geltenden Fassung sind auf nach dem Eingetragene Partnerschaft-Gesetz eingetragene Partnerinnen und Partner von Mitgliedern des Landtages sinngemäß anzuwenden:
+- 1. §§ 22, 23, 24, 24a und 25 des Burgenländischen Bezügegesetzes,
+- 2. § 16 Abs. 2 bis 4, §§ 17 bis 22 und 26 mit Ausnahme des Abs. 6 Z 3 lit. b und § 28 LBPG 2002,
+jeweils mit den in den Abs. 1 bis 10 in der jeweils geltenden Fassung genannten Maßgaben.
+(Hinweis: Z 11 wurde laut LGBl. Nr. 15/2004 entfernt und laut LGBl. Nr. 37/2011 angefügt)
 **D**
 Gesetz vom 27. Jänner 1994, LGBl. Nr. 22/1994, mit dem das Burgenländische Bezügegesetz geändert wird.
 **Artikel I**
@@ -582,8 +590,8 @@ Es treten in Kraft:
 Auf Grund des Artikels 2 des Gesetzes LGBl. Nr. 93/1992 weiterhin anzuwendende §§ 9 sowie 18 bis 26 des Burgenländischen Bezügegesetzes in der gem. Artikel II des Gesetzes LGBl. Nr. 22/1994 und LGBl. Nr. 15/2004 geänderten Fassung:
 **§ 9*1**
 (1) Die Mitglieder des Landtages, der Landeshauptmannstellvertreter und die Landesräte haben einen monatlichen Pensionsbeitrag sowie einen monatlichen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
-(2) *2 Der monatliche Pensionsbeitrag beträgt für Mitglieder des Landtages 13 v.H., für den Landeshauptmann-Stellvertreter und die Landesräte 16 v.H. des Bezuges bzw. des gemäß § 7 Abs. 2 oder § 8*3 verringerten Bezuges und der Sonderzahlungen.
-(3) *4 Werden als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages verbrachte Zeiten gemäß § 19 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
+(2)*2 Der monatliche Pensionsbeitrag beträgt für Mitglieder des Landtages 13 v.H., für den Landeshauptmann-Stellvertreter und die Landesräte 16 v.H. des Bezuges bzw. des gemäß § 7 Abs. 2 oder § 8*3 verringerten Bezuges und der Sonderzahlungen.
+(3)*4 Werden als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages verbrachte Zeiten gemäß § 19 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
 - a) für Zeiten vom 1. Jänner 1961 bis 31. Dezember 1977 5 v.H.
 - b) für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5 v.H.
 - c) für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6 v.H.
@@ -606,7 +614,7 @@ der während dieser Zeiten als Mitglied des Nationalrates oder Bundesrates oder 
 - 3. des Ausdrucks „15“ der Ausdruck „10“
 tritt.
 **§ 19**
-(1) *1 Der Ruhebezug wird auf der Grundlage des gemäß § 3 festgelegten Bezuges sowie einer allfälligen Amtszulage für die vor dem Ausscheiden innegehabte letzte Funktion (§ 5 Abs. 1), sofern diese Funktion mindestens ein Jahr lang ausgeübt worden ist, und der ruhebezugsfähigen Gesamtzeit ermittelt. Eine Amtszulage ist auch dann bei der Ermittlung des Ruhebezuges zu berücksichtigen, wenn sie zwar nicht vor dem Ausscheiden, jedoch mindestens drei Jahre lang während der ruhebezugsfähigen Gesamtzeit gebührt hat. Haben mehrere Amtszulagen gebührt, so ist die höhere Amtszulage bei der Ermittlung des Ruhebezuges zu berücksichtigen, sofern sie mindestens drei Jahre lang gebührt hat.
+(1)*1 Der Ruhebezug wird auf der Grundlage des gemäß § 3 festgelegten Bezuges sowie einer allfälligen Amtszulage für die vor dem Ausscheiden innegehabte letzte Funktion (§ 5 Abs. 1), sofern diese Funktion mindestens ein Jahr lang ausgeübt worden ist, und der ruhebezugsfähigen Gesamtzeit ermittelt. Eine Amtszulage ist auch dann bei der Ermittlung des Ruhebezuges zu berücksichtigen, wenn sie zwar nicht vor dem Ausscheiden, jedoch mindestens drei Jahre lang während der ruhebezugsfähigen Gesamtzeit gebührt hat. Haben mehrere Amtszulagen gebührt, so ist die höhere Amtszulage bei der Ermittlung des Ruhebezuges zu berücksichtigen, sofern sie mindestens drei Jahre lang gebührt hat.
 (2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
 - a) *1a der Zeit der Funktionsausübung als Mitglied des Landtages, soweit diese Zeit oder Teile davon nicht auf Antrag für die Bemessung des Ruhebezuges nach Artikel V des Burgenländischen Bezügegesetzes, LGBl. Nr. 14/1973, in der jeweils geltenden Fassung, zugerechnet werden oder vor Ablauf des 30. Juni 2004 bereits zugerechnet wurden, wobei auf § 28 Abs. 7 des Burgenländsichen Bezügegesetzes Bedacht zu nehmen ist.
 - b) *2 der Zeit der Funktionsausübung als Mitglied des Nationalrates, Bundesrates oder eines anderen Landtages, wenn für diese Zeit ein Beitrag nach § 9 Abs. 3 geleistet wird,
@@ -615,9 +623,9 @@ tritt.
 - e) den nach Abs. 5 zugerechneten Zeiträumen.
 Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 (3) Die Zeit von 1934 bis 1945 ist zur Gänze anzurechnen, wenn das Mitglied des Landtages im Jahre 1934 Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den Jahren im Jahre 1945 neuerlich als Mitglied des Nationalrates oder des Landtages gewählt bzw. von einem neugewählten Landtag in den Bundesrat entsendet wurde.
-(4) *3 Zeiten, die ein Mitglied des Landtages als Landeshauptmann und als sonstiges Mitglied der Landesregierung zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach den Bestimmungen des Artikels VI des Bezügegesetzes*4, BGBl. Nr. 273/1972, bzw. des Artikels V begründen, auf Antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
+(4)*3 Zeiten, die ein Mitglied des Landtages als Landeshauptmann und als sonstiges Mitglied der Landesregierung zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach den Bestimmungen des Artikels VI des Bezügegesetzes*4, BGBl. Nr. 273/1972, bzw. des Artikels V begründen, auf Antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
 (5) § 12 LBPG 2002 in der jeweils geltenden Fassung*4 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
-(6) *5 Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates zählen als voller Monat.
+(6)*5 Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates zählen als voller Monat.
 *1 Fassung gem. Art. 1 Z 12 des Gesetzes LGBl. Nr. 4/1983
 *1a Absatz 2 lit. a laut Art. II Z 1 des Gesetzes LGBl. Nr. 15/2004 iVm mit dessen Art. IV Abs. 1
 *2 Fassung gem. Art. 1 Z 12 des Gesetzes LGBl. Nr. 12/1981
