@@ -328,25 +328,25 @@ Wem die Bezeichnung “Kurfonds”, “Kurversammlung” oder Kurkommission im S
 (3) Von ortsfremden Personen, die zwar nicht im Kurbezirk nächtigen, aber zur Benützung der Kurmittel vorübergehend den Kurbezirk aufsuchen, ist die Kurtaxe gleichfalls einzuheben.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40010546","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 23","id":"LBG40012118","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 23**
 **Befreiung von der Entrichtung der Kurtaxe**
-(1) Von der Entrichtung der Kurtaxe sind alle jene Personen befreit, die nachweislich aus beruflichen Gründen im Kurbezirk verweilen und Kurmittel nicht gebrauchen. Familienangehörige der im Kurbezirk dauernd wohnhaften Personen sind, wenn sie im gleichen Haushalt leben, keine Kurmittel gebrauchen und nur zu Besuch weilen, von der Entrichtung der Kurtaxe befreit.
-(2) Von der Entrichtung der Kurtaxe sind ferner befreit:
-- a) Kinder bis zur Vollendung des 10. Lebensjahres,
-- b) schwertbehinderte Personen mit einem Grad der Behinderung von mindestens 90 %, wenn sie außer ihrer Rente kein weiteres Einkommen beziehen oder Vermögen besitzen und für den Gebrauch der Kurmittel einen Kostenbeitrag erhalten;
-- c) Begleitpersonen von Personen gemäß lit. b, wenn vom Arzt die Begleitung aufgrund der Behinderung verordnet wurde und sie selbst keine Kurmittel gebrauchen;
-- d) Blinde, wenn sie außer ihrer Rente kein weiteres Einkommen beziehen oder Vermögen besitzen und für den Gebrauch der Kurmittel einen Kostenbeitrag erhalten;
-- e) Begleitpersonen von Blinden, wenn sie selbst keine Kurmittel gebrauchen.
+Von der Entrichtung der Kurtaxe sind befreit:
+- a) Kinder bis zur Vollendung des 10. Lebensjahres;
+- b) Familienangehörige der im Kurbezirk dauernd wohnhaften Personen, wenn sie im gleichen Haushalt leben, keine Kurmittel gebrauchen und nur zu Besuch verweilen;
+- c) Personen, die aus Anlass der Berufsausbildung, des Schulbesuches oder der Teilnahme an Veranstaltungen von Schulen im Kurbezirk verweilen;
+- d) Personen, die bei einem Arbeitgeber im Kurbezirk beschäftigt sind;
+- e) schwer Behinderte, bei welchen der Grad der Behinderung oder die Minderung der Erwerbsfähigkeit mindestens 90 % beträgt, sowie Blinde, sofern diese ihre Behinderung durch Vorlage eines von einer Behörde ausgestellten Behindertenpasses nachweisen können;
+- f) Begleitpersonen von schwer Behinderten und Blinden gemäß lit. e, sofern die schwer Behinderten und Blinden laut ärztlicher Bestätigung auf eine ständige Begleitung angewiesen sind und die Begleitpersonen selbst keine Kurmittel gebrauchen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40010548","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
+<!-- {"label":"§ 24","id":"LBG40012119","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 24**
 **Ermäßigung der Kurtaxe**
-Für folgende Personen wird eine Ermäßigung der Kurtaxe im nachstehenden Ausmaß gewährt:
-| a) | Personen, die nach dem Behinderteneinstellungsgesetz, BGBl. Nr. 22/1970, in der Fassung des Gesetzes BGBl. Nr. 111/1993, als begünstigte Behinderte gelten und der Grad der Behinderung 90 % nicht übersteigt, sofern sie außer der Rente kein Einkommen beziehen und für den Gebrauch der Kurmittel einen Kostenbeitrag erhalten |
+Für folgende Personen wird eine Ermäßigung des Grundbetrags der Kurtaxe im nachstehenden Ausmaß gewährt:
+| a) | schwer Behinderte, bei welchen der Grad der Behinderung oder die Minderung der Erwerbsfähigkeit mindestens 50 % beträgt und nicht 90 % erreicht, sofern sie ihre Behinderung durch Vorlage eines von einer Behörde ausgestellten Behindertenpasses nachweisen können |
 | 70 % |
 | b) | Personen vom vollendeten 10. bis zum vollendeten 16. Lebensjahr | 50 % |
 | c) | Personen, die von einem Sozialversicherungsträger eingewiesen werden | 25 % |
@@ -401,14 +401,14 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 (2) Die Zurücknahme der Anerkennung als Kurort bewirkt die Auflösung des Kurfonds, dessen Vermögen in diesem Fall unter Ausschluß der Liquidation auf die Gemeinden, die dem Kurbezirk angehören, im Verhältnis zu übergehen hat, in dem sie mit ihrem Gebiete dem Kurbezirk angehören. Die das Vermögen des Kurfonds übernehmenden Gemeinden haften für die bei der Vermögensübernahme bestehenden Verbindlichkeiten anteilmäßig und beschränkt auf das übernommene Vermögen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40010556","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
+<!-- {"label":"§ 31","id":"LBG40012122","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **3. Abschnitt**
 **Kuranstalten und Kureinrichtungen**
 **§ 31**
 **Betriebsbewilligung**
-(1) Kuranstalten und Kureinrichtungen, die der Nutzung eines Heilvorkommens dienen, bedürfen für ihre Inbetriebnahme, abgesehen von einer nach anderen Vorschriften erforderlichen behördlichen Genehmigung, der Bewilligung der Landesregierung. Im Bewilligungsverfahren ist eine mündliche Verhandlung an Ort und Stelle durchzuführen und ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkt der sanitären Aufsicht Stellung nimmt. Außerdem ist die zuständige gesetzliche Interessensvertretung der Heilbade- und Kuranstalten und Heilquellenbetriebe zu hören.
-(2) Die Landesregierung hat die Betriebsbewilligung mit Bescheid zu erteilen, wenn hiefür die nach diesem Gesetz geforderten Voraussetzungen gegeben sind. Im Bewilligungsbescheid sind die zur Sicherstellung eines einwandfreien Kurbetriebes nach den Erkenntnissen der medizinischen Wissenschaft erforderlichen Bedingungen und Auflagen vorzuschreiben.
+(1) Kuranstalten und Kureinrichtungen, die der Nutzung eines Heilvorkommens dienen, bedürfen für ihre Inbetriebnahme, abgesehen von einer nach anderen Vorschriften erforderlichen behördlichen Genehmigung, der Bewilligung der Bezirksverwaltungsbehörde. Im Bewilligungsverfahren ist eine mündliche Verhandlung an Ort und Stelle durchzuführen und ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkt der sanitären Aufsicht Stellung nimmt. Außerdem ist die zuständige gesetzliche Interessensvertretung der Heilbade- und Kuranstalten und Heilquellenbetriebe zu hören.
+(2) Die Bezirksverwaltungsbehörde hat die Betriebsbewilligung mit Bescheid zu erteilen, wenn hiefür die nach diesem Gesetz geforderten Voraussetzungen gegeben sind. Im Bewilligungsbescheid sind die zur Sicherstellung eines einwandfreien Kurbetriebes nach den Erkenntnissen der medizinischen Wissenschaft erforderlichen Bedingungen und Auflagen vorzuschreiben.
 (3) Der Antragsteller hat dem Antrag maßstabgerechte Pläne eines Bausachverständigen sowie Bau- und Betriebsbeschreibungen in dreifacher Ausfertigung anzuschließen, aus denen der beabsichtigte Verwendungszweck der Betriebsräume und bei den für die Behandlung sowie für die Unterbringung oder den Aufenthalt der Kurgäste und des Personals bestimmten Räume auch die Größe der Bodenfläche und des Lufraumes sowie die Bettenanzahl und die Aufstellung der medizinischen Apparate und der technischen Einrichtungen (Abs. 4 lit. d) zu ersehen sind.
 (4) Eine Bewilligung zum Betrieb einer Kuranstalt oder von Kureinrichtungen darf nur erteilt werden, wenn
 - a) ein Heilvorkommen gemäß § 1 Absatz 1 vorhanden ist, für das bereits die Nutzungsbewilligung nach § 6 erteilt oder für das der nach § 13 Absatz 1 erforderliche Nachweis erbracht wurde;
@@ -416,32 +416,35 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 - c) hinsichtlich der für die Unterbringung einer Kuranstalt oder von Kureinrichtungen in Betracht kommenden Gebäude die nach den sonstigen Vorschriften erforderlichen Genehmigungen bereits vorliegen;
 - d) die für den unmittelbaren Betrieb der Kuranstalt oder von Kureinrichtungen erforderlichen medizinischen Apparate und technischen Einrichtungen in zweckdienlicher, den wissenschaftlichen Erkenntnissen entsprechender Art vorhanden sind und die Betriebsanlagen sowie alle medizinischen Apparate und technischen Einrichtungen den Sicherheitsvorschriften entsprechen;
 - e) die Aufsicht über jene Teile des Betriebes, die der Bereitstellung und Verabreichung der Heilvorkommen dienen, durch einen vom Bewilligungswerber selbst zu bestimmenden Arzt, der in Österreich zur selbständigen Ausübung des ärztlichen Berufes berechtigt ist und Kenntnisse auf dem Gebiet der Balneologie und und Kurortemedizin besitzt, gewährleistet ist;
-- f) der Bewerber oder, falls es sich um eine juristische Person handelt, dessen gesetzlicher Vertreter eigenberechtigt ist, gegen ihn keine Ausschließungsgründe im Sinne der Bestimmungen des § 13 der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 10/1997, vorliegen und er die nötige Verläßlichkeit besitzt;
-- g) eine einwandfreie und ausreichende Trinkwasserversorgung und Abwasserentsorgung sowie die Beseitigung und Entsorgung fester und flüssiger Abfallstoffe nach den Grundsätzen des Abfallwirtschaftsgesetzes, BGBl. Nr. 325/1990, zuletzt geändert mit Bundesgesetz BGBl. Nr. 434/1996, gesichert ist;
+- f) der Bewerber oder, falls es sich um eine juristische Person handelt, dessen gesetzlicher Vertreter eigenberechtigt ist, gegen ihn keine Ausschließungsgründe im Sinne der Bestimmungen des § 13 der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung des Gesetzes BGBl. I Nr. 66/2010, vorliegen und er die nötige Verläßlichkeit besitzt;
+- g) eine einwandfreie und ausreichende Trinkwasserversorgung und Abwasserentsorgung sowie die Beseitigung und Entsorgung fester und flüssiger Abfallstoffe nach den Grundsätzen des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102, in der Fassung des Gesetzes BGBl. I Nr. 115/2009, gesichert ist;
 - h) das Vorhandensein eines fachlich geeigneten Bade- bzw. Pflegepersonals nachgewiesen wird;
 - i) allenfalls angebotene Zusatztherapien den Voraussetzungen des § 1 Abs. 8 bis 10 entsprechen;
 - j) gegen die für den inneren Betrieb der Kuranstalt oder Kureinrichtung vorgesehene Anstaltsordnung (§ 33) keine Bedenken bestehen.
-(5) Wesentliche räumliche Änderungen von Kuranstalten oder Kureinrichtungen sowie wesentliche Änderungen im Leistungsangebot, insbesondere betreffend Zusatztherapien, sind der Landesregierung anzuzeigen; sofern sie die Heilbehandlung maßgeblich beeinflussen, bedürfen sie der Bewilligung der Landesregierung. Für die Erteilung der Bewilligung der Landesregierung gelten die gleichen Voraussetzungen, die für die Erteilung einer Betriebsbewilligung gelten.
+(5) Wesentliche räumliche Änderungen von Kuranstalten oder Kureinrichtungen sowie wesentliche Änderungen im Leistungsangebot, insbesondere betreffend Zusatztherapien, bedürfen der Bewilligung der Bezirksverwaltungsbehörde. Die Bestimmungen über die Erteilung der Betriebsbewilligung gelten sinngemäß.
+(6) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"LBG12004917","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 31a","id":"LBG40012123","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 31a**
 **Sperre**
-(1) Die Landesregierung hat die Sperre von Kuranstalten oder Kureinrichtungen zu verfügen, wenn diese ohne die im § 31 Abs. 1 oder 5 vorgeschriebene Bewilligung oder entgegen den Bestimmungen des § 32 betrieben werden; sie kann die Sperre von Kuranstalten oder Kureinrichtungen verfügen, wenn die Betreibsbedingungen oder Auflagen des Bewilligungsbescheides nicht erfüllt sind oder die Bestimmungen der Anstaltsordnung (§ 33) nicht eingehalten werden. In letzteren Fällen ist dem Rechtsträger vor Verhängung der Sperre eine für den Kurbetrieb angemessene Frist zur Behebung der Mängel unter Androhung der Sperre einzuräumen. Vor einer solchen Maßnahme ist die zuständige gesetzliche Interessensvertretung zu hören.
+(1) Die Bezirksverwaltungsbehörde hat die Sperre von Kuranstalten oder Kureinrichtungen zu verfügen, wenn diese ohne die im § 31 Abs. 1 oder 5 vorgeschriebene Bewilligung oder entgegen den Bestimmungen des § 32 betrieben werden; sie kann die Sperre von Kuranstalten oder Kureinrichtungen verfügen, wenn die Betriebsbedingungen oder Auflagen des Bewilligungsbescheides nicht erfüllt sind oder die Bestimmungen der Anstaltsordnung (§ 33) nicht eingehalten werden. In letzteren Fällen ist dem Rechtsträger vor Verhängung der Sperre eine für den Kurbetrieb angemessene Frist zur Behebung der Mängel unter Androhung der Sperre einzuräumen. Vor einer solchen Maßnahme ist die zuständige gesetzliche Interessensvertretung zu hören.
 (2) Die Sperre ist auf Antrag aufzuheben, soferne der Mangel behoben wurde.
+(3) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40010558","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 32","id":"LBG40012124","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 32**
 **Verpachtung und sonstiger Rechtsübergang**
-(1) Die Verpachtung oder der Übergang einer Kuranstalt oder Kureinrichtung auf einen anderen Rechtsträger ist der Landesregierung anzuzeigen. Die Landesregierung hat zu prüfen, ob die Voraussetzungen nach § 31 Absatz 4 lit. f gegeben sind, wobei die zuständige gesetzliche Interessensvertretung zu hören ist.
+(1) Die Verpachtung oder der Übergang einer Kuranstalt oder Kureinrichtung auf einen anderen Rechtsträger ist der Bezirksverwaltungsbehörde anzuzeigen. Die Bezirksverwaltungsbehörde hat zu prüfen, ob die Voraussetzungen nach § 31 Absatz 4 lit. f gegeben sind, wobei die zuständige gesetzliche Interessensvertretung zu hören ist.
 (2) Falls die Kuranstalt oder Kureinrichtung nach dem Tode des Berechtigten für Rechnung der Witwe auf die Dauer des Witwenstandes weitergeführt wird und die Witwe nicht den Voraussetzungen des § 31 Absatz 4 lit. f entspricht, so hat sie oder, falls sie nicht eigenberechtigt ist, ihr gesetzlicher Vertreter, für die Zeit, während der sie diese Voraussetzungen nicht erfüllt, einen im Sinne des § 31 Absatz 4 lit. f geeigneten Stellvertreter zu bestellen. Falls die Kuranstalt oder Kureinrichtung nach dem Tode des Berechtigten für Rechnung eines minderjährigen erbberechtigten Deszendenten weitergeführt wird, hat der gesetzliche Vertreter bis zur Erreichung der Großjährigkeit des Deszendenten einen im Sinne des § 31 Absatz 4 lit. f geeigneten Stellvertreter zu bestellen. Wenn der Berechtigte sowohl eine Witwe als auch erbberechtigte minderjährige Deszendenten hinterläßt, so haben die Witwe und die gesetzlichen Vertreter der minderjährigen Deszendenten den Stellvertreter gemeinschaftlich zu bestellen.
-(3) Sind bezüglich eines Pächters oder eines anderen Rechtsträgers (Absatz 1) die Voraussetzungen gemäß § 31 Absatz 4 lit. f nicht gegeben, oder wird in den Fällen des Absatzes 2 ein geeigneter Stellvertreter binnen einer Frist von 3 Monaten, gerechnet vom Tode des Berechtigten, nicht bestellt, so hat die Landesregierung den Betrieb zu untersagen oder, falls dies im öffentlichen Interesse nicht angängig ist, auf Kosten und Gefahr des Rechtsträgers einen geeigneten Stellvertreter zu bestellen.
+(3) Sind bezüglich eines Pächters oder eines anderen Rechtsträgers (Absatz 1) die Voraussetzungen gemäß § 31 Absatz 4 lit. f nicht gegeben, oder wird in den Fällen des Absatzes 2 ein geeigneter Stellvertreter binnen einer Frist von 3 Monaten, gerechnet vom Tode des Berechtigten, nicht bestellt, so hat die Bezirksverwaltungsbehörde den Betrieb zu untersagen oder, falls dies im öffentlichen Interesse nicht angängig ist, auf Kosten und Gefahr des Rechtsträgers einen geeigneten Stellvertreter zu bestellen.
+(4) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40010559","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
+<!-- {"label":"§ 33","id":"LBG40012125","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 33**
 **Anstaltsordnung**
@@ -459,7 +462,7 @@ Die Landesregierung hat nach Anhörung der dem Kurbezirk angehörenden Gemeinden
 - j) Angaben über die zum Schutz der Nichtraucher getroffenen Maßnahmen;
 - k) Angaben über das in der Kuranstalt oder Kureinrichtung gebotene Verhalten;
 - l) Angaben über die Informations- und Beschwerdemöglichkeiten.
-(3) Die Anstaltsordnung und ihre Änderung bedürfen der Genehmigung der Landesregierung. Die Genehmigung ist zu versagen, wenn die Anstaltsordnung den Bestimmungen dieses Gesetzes oder des Betriebsbewilligungsbescheides (§ 31 Abs. 2) widerspricht oder einen ordnungsgemäßen Kurbetrieb nicht gewährleistet. Andernfalls ist die Genehmigung zu erteilen.
+(3) Die Anstaltsordnung und jede wesentliche Änderung derselben ist der Bezirksverwaltungsbehörde anzuzeigen. Wenn binnen zwei Monaten ab dem Einlangen der Anstaltsordnung bei der Bezirksverwaltungsbehörde von dieser keine Bedenken vorgebracht werden, gilt die Anstaltsordnung oder deren Änderung als genehmigt. Im Falle von Bedenken sind diese dem Rechtsträger der Kuranstalt oder Kureinrichtung unter Setzung einer sechs Wochen nicht übersteigenden Frist zur Behebung aufzutragen. Eine Fristverlängerung aus berücksichtigungswürdigen Gründen ist möglich. Werden die Bedenken nicht binnen der gesetzten Frist behoben, ist die Genehmigung der Anstaltsordnung oder deren Änderung mit Bescheid zu versagen. Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
 (4) Die Anstaltsordnung ist in den Kuranstalten und Kureinrichtungen so aufzulegen, daß sie für jedermann zugänglich ist.
 
 ## § 34
@@ -517,7 +520,7 @@ Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinric
 Anerkennungen und Bewilligungen sowie deren Rücknahme, die die Landesregierung auf Grund dieses Gesetzes erteilt oder verfügt, sowie die Untersagung von Indikationen und therapeutischen Anwendungsformen eines Heilvorkommens im Sinne des § 9 Absatz 3 sind dem Landeshauptmann von der Landesregierung unverzüglich unter Übermittlung einer Abschrift des bezüglichen Bescheides bekanntzugeben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG12000542","since":"1963-12-01"} -->
+<!-- {"label":"§ 39","id":"LBG40012126","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 39**
 **Übergangsbestimmungen**
@@ -531,6 +534,7 @@ durchführen zu lassen.
 (5) Die Inhaber von Heilvorkommen, die zur Zeit des Inkrafttretens dieses Gesetzes bereits als anerkannt gelten, haben binnen sechs Monaten nach Geltungsbeginn dieses Gesetzes die bisher verwendeten Indikationen und therapeutischen Anwendungsformen der Landesregierung anzuzeigen. Mit der Anzeige ist ein Gutachten über die Indikationen und die therapeutischen Anwendungsformen einzureichen, das von einem der gemäß § 8 Absatz 3 zugelassenen Institute, Laboratorien oder Untersuchungsanstalten unter Beiziehung eines medizinischen Experten für Balneologie verfaßt wurde. Die Landesregierung hat zu den nach den vorstehenden Bestimmungen einlangenden Anzeigen ein Gutachten des Landeshauptmannes im Sinne des § 9 Absatz 2 einzuholen. Die bekanntgegebenen Indikationen und therapeutischen Anwendungsformen des Heilvorkommens gelten als anerkannt, soweit die Landesregierung nicht binnen drei Monaten nach Erhalt der Meldung deren Anführung oder Anwendung untersagt.
 (6) Die Bestimmungen der §§ 9 Absatz 4 und 13 Absatz 3 gelten auch für Heilvorkommen und Kurorte, die zur Zeit des Inkrafttretens dieses Gesetzes bereits nach den bisher geltenden Vorschriften behördlich anerkannt sind.
 (7) Die im Zeitpunkt des Inkrafttretens dieses Gesetzes in Funktion befindlichen Kurkommissionen (Kurverwaltungen) haben diese Funktion bis zur Konstituierung der nach § 18 zusammengesetzten Kurkommissionen weiter auszuüben, die Konstituierung hat innerhalb eines Zeitraumes von sechs Monaten nach Inkrafttreten dieses Gesetzes zu erfolgen.
+(8) Die vor Inkrafttreten der § 31 Abs. 1, 2 und 4 lit. f und g, § 31 Abs. 5 und 6, § 31a Abs. 1 und 3, § 32 Abs. 1, 3 und 4 und § 33 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 40/2011 den Rechtsträgern von Kuranstalten und Kureinrichtungen erteilten Bewilligungen und Genehmigungen bleiben aufrecht.
 
 ## § 40
 <!-- {"label":"§ 40","id":"LBG40010564","since":"1963-12-01"} -->
@@ -551,7 +555,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 - d) Stellung eines Antrages auf Enteignung zugunsten einer Gemeinde (§ 36 Abs. 1) und damit im Zusammenhang die Einbringung eines Antrages auf Feststellung des Entschädigungsbetrages durch das zuständige Bezirksgericht (§ 36 Abs. 4 lit. c).
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40010566","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 41","id":"LBG40012127","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **5. Abschnitt**
 **Schlußbestimmungen**
@@ -561,6 +565,10 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 (2) Gleichzeitig werden die bisher im Burgenlande geltenden gesetzlichen Bestimmungen über natürliche Heilvorkommen und Kurorte aufgehoben.
 (3) Wo in geltenden landesgesetzlichen Vorschriften auf die Bestimmungen der im Absatz 2 angeführten Gesetze Bezug genommen ist, hat diese Bezugnahme als auf die entsprechenden Bestimmungen des vorliegenden Gesetzes abgeändert zu gelten.
 (4) Mit der Vollziehung dieses Gesetzes ist die Landesregierung betraut. Durchführungsverordnungen zu dem vorliegenden Gesetz können bereits vom Tage seiner Kundmachung an erlassen werden; sie treten frühestens mit dem Geltungsbeginn des Gesetzes in Kraft. Die Kurordnungen für die bestehenden Kurorte sind längstens binnen drei Monaten nach dem Inkrafttreten dieses Gesetzes zu erlassen.
+(5) Hinsichtlich des Inkrafttretens des Gesetzes LGBl. Nr. 40/2011 wird Folgendes festgelegt:
+- 1. Der Titel, der Kurztitel und die Abkürzung, §§ 23, 24 lit. a, § 31 Abs. 1, 2 und 4 lit. f und g, § 31 Abs. 5 und 6, § 31a Abs. 1 und 3, § 32 Abs. 1, 3 und 4, § 33 Abs. 3 und § 39 Abs. 8 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+- 2. § 17 Abs. 3 lit. a, §§ 21, 22 Abs. 4, der Einleitungssatz des § 24, § 25 Abs. 1 erster Satz und § 27 treten mit 1. Jänner 2012 in Kraft.
+- 3. Die Kurordnungen für die bestehenden Kurorte gemäß § 29 können im Hinblick auf die Einhebung der Kurtaxe bereits vor dem 1. Jänner 2012 erlassen werden. Diese Verordnungen dürfen frühestens mit 1. Jänner 2012 in Kraft treten.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG12004923","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
