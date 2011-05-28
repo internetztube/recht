@@ -13,7 +13,7 @@ language_status: "official"
 # Saatgutverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40127466","since":"2011-03-01","amended_by":"BGBl. II Nr. 75/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40129016","since":"2011-05-28","amended_by":"BGBl. II Nr. 171/2011"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -34,7 +34,8 @@ language_status: "official"
 - 12. Verordnung 2006/217/EG mit Regeln für die Anwendung der Richtlinien 66/401/EWG, 66/402/EG, 2002/55/EG und 2002/57/EG des Rates hinsichtlich der Ermächtigung der Mitgliedstaaten, den Anforderungen in Bezug auf die Mindestkeimfähigkeit nicht entsprechendes Saatgut vorübergehend zum Verkehr zuzulassen, ABl. Nr. L 38 vom 9.2.2006 S. 17;
 - 13. Richtlinie 2006/47/EG zur Festlegung besonderer Voraussetzungen im Hinblick auf das Vorhandensein von Avena fatua in Getreidesaatgut, ABl. Nr. L 136 vom 24.5.2006 S. 18;
 - 14. Richtlinie 2008/62/EG mit Ausnahmeregelungen für die Zulassung von Landsorten und anderen Sorten, die an die natürlichen und regionalen Gegebenheiten angepasst und von genetischer Erosion bedroht sind, sowie für das Inverkehrbringen von Saatgut bzw. Pflanzkartoffeln dieser Sorten, ABl. Nr. L 162 vom 21.6.2008 S. 13;
-- 15. Richtlinie 2009/145/EG mit Ausnahmeregelungen für die Zulassung von Gemüselandsorten und anderen Sorten, die traditionell an besonderen Orten und in besonderen Regionen angebaut werden und von genetischer Erosion bedroht sind, sowie von Gemüsesorten, die an sich ohne Wert für den Anbau zu kommerziellen Zwecken sind, aber für den Anbau unter besonderen Bedingungen gezüchtet werden, sowie für das Inverkehrbringen von Saatgut dieser Landsorten und anderer Sorten, ABl. Nr. L 312 vom 27.11.2009 S. 44.
+- 15. Richtlinie 2009/145/EG mit Ausnahmeregelungen für die Zulassung von Gemüselandsorten und anderen Sorten, die traditionell an besonderen Orten und in besonderen Regionen angebaut werden und von genetischer Erosion bedroht sind, sowie von Gemüsesorten, die an sich ohne Wert für den Anbau zu kommerziellen Zwecken sind, aber für den Anbau unter besonderen Bedingungen gezüchtet werden, sowie für das Inverkehrbringen von Saatgut dieser Landsorten und anderer Sorten, ABl. Nr. L 312 vom 27.11.2009 S. 44;
+- 16. Richtlinie 2010/60/EU mit Ausnahmeregelungen für das Inverkehrbringen von Futterpflanzensaatgutmischungen zur Erhaltung der natürlichen Umwelt, ABl. Nr. L 228 vom 31.8.2010 S. 10.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40084308","since":"2006-11-15"} -->
@@ -88,25 +89,25 @@ language_status: "official"
 (3) Für alle nicht in Abs. 1 genannten Arten kann der Antrag auf Anerkennung oder Zulassung abhängig vom Vegetationsablauf und dem Erfordernis, Überprüfungen in bestimmten Entwicklungsphasen der Pflanzen durchzuführen, beim Bundesamt für Ernährungssicherheit eingebracht werden, es sei denn im Sorten- und Saatgutblatt werden andere vegetationsbedingte Termine veröffentlicht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40084310","since":"2006-11-15"} -->
+<!-- {"label":"§ 4","id":"NOR40129017","since":"2011-05-28","amended_by":"BGBl. II Nr. 171/2011"} -->
 
 **Saatgut für Züchtung, Forschung, Ausstellungen, amtliche und amtlich beauftragte Prüfungen und für persönlichen Gebrauch sowie pflanzengenetische Ressourcen**
 § 4. (1) Saatgut ist entsprechend seinem Verwendungszweck als „Saatgut für Züchtung“, „Saatgut für Forschung“, „Saatgut für Ausstellungen“, „Saatgut für Züchtungs-, Forschungs- oder Ausstellungszwecke“, „Saatgut für amtliche Prüfungen“, „Saatgut für amtlich beauftragte Prüfungen“ oder „Saatgut für amtliche und amtlich beauftragte Prüfungen“ zu bezeichnen. Saatgut für den persönlichen Gebrauch bedarf keiner speziellen Kennzeichnung.
 (2) Saatgut für Züchtung, Forschung, Ausstellungen und für persönlichen Gebrauch darf ohne Einfuhrbescheinigung die in Spalte 5 der Anlage angeführten Mengen, Saatgut für amtliche und amtlich beauftragte Prüfungen die in Spalte 4 der Anlage angeführten Mengen nicht übersteigen. Diese Mengen gelten pro Person (Firma), Jahr und Sorte/Herkunft/Ökotyp/pflanzengenetischer Ressource.
-(3) Der Austausch von Saatgut nicht zugelassener Sorten und Ökotypen oder Herkünfte zum Schutz pflanzengenetischer Ressourcen zwischen Landwirten oder Saatgutanwendern im Sinne von § 2 Abs. 3 Z 5 SaatG 1997 ist zulässig, wenn
+(3) Der Austausch von Saatgut nicht nach den in § 1 Abs. 2 Z 1 bis Z 13 angeführten Rechtsvorschriften zugelassener Sorten und Ökotypen oder Herkünfte zum Schutz pflanzengenetischer Ressourcen zwischen Landwirten oder Saatgutanwendern im Sinne von § 2 Abs. 3 Z 5 SaatG 1997 ist zulässig, wenn
 - 1. die Landwirte oder Saatgutanwender sich nicht mit dem Saatguthandel befassen und
-- 2. die Sorte des betreffenden Saatgutes nicht in der österreichischen Sortenliste, den gemeinschaftlichen Sortenkatalogen oder der OECD-Liste für den internationalen Saatgutverkehr zur Eintragung angemeldet oder eingetragen ist oder diese Sorte vor mehr als fünf Jahren aus einer dieser Listen gelöscht wurde und
+- 2. die Sorte des betreffenden Saatgutes nicht in der österreichischen Sortenliste, den gemeinschaftlichen Sortenkatalogen oder der OECD-Liste für den internationalen Saatgutverkehr – ausgenommen solche, die unter die in § 1 Abs. 2 Z 14 oder 15 angeführten Rechtsvorschriften fallen – zur Eintragung angemeldet oder eingetragen ist oder diese Sorte vor mehr als fünf Jahren aus einer dieser Listen gelöscht wurde und
 - 3. die in der Anlage Spalte 4 genannten Mengen an Saatgut nicht überschritten werden.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40103785","since":"2008-12-30","amended_by":"BGBl. II Nr. 503/2008"} -->
+<!-- {"label":"§ 4a","id":"NOR40129018","since":"2011-05-28","amended_by":"BGBl. II Nr. 171/2011"} -->
 
-**Erhaltungssorten**
-§ 4a. (1) Für die Zulassung von Erhaltungssorten und das Inverkehrbringen von Saatgut von Erhaltungssorten hat das Bundesamt für Ernährungssicherheit die Richtlinie 2008/62/EG, ABl. Nr. L 162 vom 21.6.2008 S. 13, anzuwenden.
-(2) Es gelangen die Zertifizierungsanforderungen der niedrigsten jeweils zulässigen Kategorie unter Berücksichtigung der Anforderungen von Art. 4 und 5 der Richtlinie 2008/62/EG zur Anwendung.
-(3) Die für das Inverkehrbringen zulässige Gesamtmenge des zertifizierten Saatgutes aller Erhaltungssorten einer Art wird nicht unter die für 100 Hektar erforderliche Aussaatmenge der betreffenden Art gekürzt.
-(4) Das Bundesamt für Ernährungssicherheit veröffentlicht im Sorten- und Saatgutblatt die pro Art und Vegetationsperiode für das Inverkehrbringen zulässigen Mengen von Saatgut von Erhaltungssorten.
-(5) Das Bundesamt für Ernährungssicherheit erstattet Mitteilungen an die Kommission und an die anderen Mitgliedstaaten im Sinne von Art. 8 Abs. 2, Art. 11 Abs. 2, Art. 13 Abs. 2, Art. 20 zweiter Satz und Art. 21 der Richtlinie 2008/62/EG.
+**Erhaltungssorten und für den Anbau unter besonderen Bedingungen gezüchtete Sorten**
+§ 4a. (1) Für Erhaltungssorten landwirtschaftlicher Arten sowie Erhaltungssorten und für den Anbau unter besonderen Bedingungen gezüchtete Sorten von Gemüse hat das Bundesamt für Ernährungssicherheit die Richtlinien 2008/62/EG und 2009/145/EG anzuwenden.
+(2) Es gelangen die Zertifizierungsanforderungen der niedrigsten jeweils zulässigen Kategorie unter Berücksichtigung der Anforderungen von Art. 4 und 5 der Richtlinie 2008/62/EG für landwirtschaftliche Arten und der Art. 4, 5, 22 und 23 der Richtlinie 2009/145/EG für Gemüsearten zur Anwendung.
+(3) Bei landwirtschaftlichen Arten wird die für das Inverkehrbringen zulässige Gesamtmenge des zertifizierten Saatgutes aller Erhaltungssorten einer Art nicht unter die für 100 Hektar erforderliche Aussaatmenge der betreffenden Art gekürzt.
+(4) Das Bundesamt für Ernährungssicherheit hat im Sorten- und Saatgutblatt die pro Art und Vegetationsperiode für das Inverkehrbringen zulässigen Mengen von Saatgut von Erhaltungssorten zu veröffentlichen. Durchführungsbestimmungen zur Richtlinie 2010/60/EU sind in den Methoden für Saatgut und Sorten festzulegen.
+(5) Das Bundesamt für Ernährungssicherheit hat Mitteilungen an die Europäische Kommission und an die anderen Mitgliedstaaten im Sinne von Art. 8 Abs. 2, Art. 11 Abs. 2, Art. 13 Abs. 2, Art. 20 zweiter Satz und Art. 21 der Richtlinie 2008/62/EG sowie im Sinne von Art. 13 Abs. 2, Art. 33 und Art. 34 der Richtlinie 2009/145/EG zu erstatten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40084311","since":"2006-11-15"} -->
