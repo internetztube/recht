@@ -551,18 +551,17 @@ Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 (2) Der Zivildienstserviceagentur obliegen die An- und Abmeldungen der Zivildienstpflichtigen gemäß § 33 ASVG. Eine rückwirkende An- oder Abmeldung eines Zivildienstpflichtigen durch die Zivildienstserviceagentur ist nur zulässig, wenn eine rechtzeitige An- oder Abmeldung auf Grund von Verfahren nach diesem Bundesgesetz nicht möglich war.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40122096","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40124646","since":"2011-06-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§34. (1) Der Zivildienstpflichtige, der
+§ 34. (1) Der Zivildienstpflichtige, der
 - 1. einen ordentlichen Zivildienst oder
-- 2. einen außerordentlichen Zivildienst gemäß §8a Abs.6 im Anschluss an einen in Z1 genannten Zivildienst leistet,
-hat Anspruch auf Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach §23 HGG2001 zusteht.
-(2) Auf den Familienunterhalt, den Partnerunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des 5. Hauptstückes des HGG2001 sowie dessen §§50, 51 Abs.1, 54 Abs.1 bis 5 und 55 nach Maßgabe des Abs.3 anzuwenden. Dabei treten an die Stelle
-- 1. des Heerespersonalamtes die Bezirksverwaltungsbehörde, in deren Sprengel der Hauptwohnsitz des Zivildienstpflichtigen liegt,
-- 2. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§11 Abs.1),
-- 3. des in §51 Abs.1 Z2 HGG2001 genannten Bundesministers für Landesverteidigung der Landeshauptmann und des in §55 Abs.3 HGG2001 genannten Bundesministers für Landesverteidigung die Zivildienstserviceagentur und
-- 4. der Wirksamkeit der Einberufung im Sinne des §23 Abs.3 HGG2001 die Genehmigung des Zuweisungsbescheides.
-(3) Der Antrag auf Zuerkennung oder Änderung von Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe kann auch bei der Gemeinde eingebracht werden, in der der Zivildienstpflichtige seinen Hauptwohnsitz hat. Diese hat den Antrag an die Bezirksverwaltungsbehörde weiterzuleiten. Die Auszahlung des Familienunterhalts, des Partnerunterhaltes und der Wohnkostenbeihilfe erfolgt durch die Zivildienstserviceagentur. Die Bescheide über deren Zuerkennung oder Änderung sind auch der Zivildienstserviceagentur zuzustellen. Die dem Zivildienstleistenden gebührenden Geldleistungen sind so rechtzeitig zu überweisen, dass ihm diese an dem im §32 Abs.2 angeführten Auszahlungstermin zur Verfügung stehen.
+- 2. einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluss an einen in Z 1 genannten Zivildienst leistet,
+hat Anspruch auf Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach § 23 HGG 2001 zusteht.
+(2) Auf den Familienunterhalt, den Partnerunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des 5. Hauptstückes des HGG 2001 sowie dessen §§ 50, 51 Abs. 1, 54 Abs. 1 bis 5 und 55 nach Maßgabe des Abs. 3 anzuwenden. Dabei treten an die Stelle
+- 1. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§ 11 Abs. 1),
+- 2. des in § 55 Abs. 3 HGG 2001 genannten Bundesministers für Landesverteidigung die Zivildienstserviceagentur und
+- 3. der Wirksamkeit der Einberufung im Sinne des § 23 Abs. 3 HGG 2001 die Genehmigung des Zuweisungsbescheides.
+(3) Zur Erlassung von Bescheiden über Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe von Zivildienstpflichtigen ist das Heerespersonalamt und in zweiter Instanz der Bundesminister für Landesverteidigung und Sport zuständig. Der Antrag auf Zuerkennung oder Änderung von Familienunterhalt, Partnerunterhalt oder Wohnkostenbeihilfe kann auch bei der Gemeinde eingebracht werden, in der der Zivildienstpflichtige seinen Hauptwohnsitz hat. Diese hat den Antrag an das Heerespersonalamt weiterzuleiten. Die Auszahlung des Familienunterhalts, des Partnerunterhaltes und der Wohnkostenbeihilfe erfolgt durch die Zivildienstserviceagentur. Die dem Zivildienstleistenden gebührenden Geldleistungen sind so rechtzeitig zu überweisen, dass ihm diese am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am ersten jeden Monats im Voraus zur Verfügung stehen.
 
 ## § 34b
 <!-- {"label":"§ 34b","id":"NOR40076124","since":"2006-03-29","amended_by":"BGBl. I Nr. 40/2006"} -->
@@ -804,12 +803,12 @@ zu wählen.
 (2) Der Bundesminister für Inneres hat dem Nationalrat erstmals im Jahre 1993 und in der Folge jeweils nach drei Jahren über den Zivildienst und die mit ihm zusammenhängende finanzielle Gebarung in den abgelaufenen drei Kalenderjahren Bericht zu erstatten. Dieser Bericht ist bis spätestens 15. April des dem Berichtszeitraum folgenden Jahres vorzulegen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40122102","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 57a","id":"NOR40124647","since":"2011-06-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Abschnitt IXa**
 **Verwendung personenbezogener Daten**
-§57a. (1) Die Zivildienstserviceagentur darf personenbezogene Daten nur verwenden, wenn es zur Vollziehung des Zivildienstgesetzes erforderlich ist. Insbesondere darf sie Daten von Zivildienstwerbern und Zivildienstpflichtigen sowie von Rechtsträgern und Einrichtungen nur verarbeiten, soweit dies zur Wahrnehmung der ihr gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
-(2) Die Zivildienstserviceagentur ist ermächtigt, an die in Abs.3 genannten Empfänger folgende Daten zu übermitteln, soweit dies für die Erfüllung der diesen Empfängern jeweils übertragenen Aufgaben erforderlich ist: Name, Geburtsdatum, Sozialversicherungsnummer, Telefonnummer, E-Mailadresse, Geburtsort und Adresse des Zivildienstwerbers und des Zivildienstpflichtigen (Stammdatensatz), Daten des Bescheides gemäß §5 Abs.4 sowie des Zuweisungsbescheides, Dauer des Zivildienstes und Art der vom Zivildienstleistenden zu erbringenden Tätigkeiten, Bezeichnung und Adresse von Rechtsträgern und Einrichtungen.
+§ 57a. (1) Die Zivildienstserviceagentur darf personenbezogene Daten nur verwenden, wenn es zur Vollziehung des Zivildienstgesetzes erforderlich ist. Insbesondere darf sie Daten von Zivildienstwerbern und Zivildienstpflichtigen sowie von Rechtsträgern und Einrichtungen nur verarbeiten, soweit dies zur Wahrnehmung der ihr gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
+(2) Die Zivildienstserviceagentur ist ermächtigt, an die in Abs. 3 genannten Empfänger folgende Daten zu übermitteln, soweit dies für die Erfüllung der diesen Empfängern jeweils übertragenen Aufgaben erforderlich ist: Name, Geburtsdatum, Sozialversicherungsnummer, Telefonnummer, E-Mailadresse, Geburtsort und Adresse des Zivildienstwerbers und des Zivildienstpflichtigen (Stammdatensatz), Daten des Bescheides gemäß § 5 Abs. 4 sowie des Zuweisungsbescheides, Dauer des Zivildienstes und Art der vom Zivildienstleistenden zu erbringenden Tätigkeiten, Bezeichnung und Adresse von Rechtsträgern und Einrichtungen.
 (3) Die Empfänger der Daten sind:
 - 1. die Rechtsträger und ihre Einrichtungen;
 - 2. die Landeshauptmänner, Bezirksverwaltungsbehörden und Bundespolizeidirektionen;
@@ -817,7 +816,9 @@ zu wählen.
 - 4. die Militärkommanden;
 - 5. der Zivildienstbeschwerderat;
 - 6. der Hauptverband der österreichischen Sozialversicherungsträger und die Träger der Sozialversicherung;
-- 7. der Bundesminister für Inneres.
+- 7. der Bundesminister für Inneres;
+- 8. das Heerespersonalamt;
+- 9. der Bundesminister für Landesverteidigung und Sport.
 Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs eingeräumt ist, hat eine gesonderte Übermittlung der Daten zu unterbleiben.
 (4) Die Sozialversicherungsträger sind verpflichtet, der Zivildienstserviceagentur auf Anfrage im Einzelfall die Sozialversicherungsnummer bekannt zu geben und soweit vorhanden Auskunft über Beschäftigungsverhältnisse sowie eine allenfalls vorliegende Krankmeldung zu erteilen.
 (5) Die Zivildienstserviceagentur hat personenbezogene Daten von Zivildienstpflichtigen bis zur Vollendung des 50. Lebensjahres evident zu halten. Danach sind sie umgehend zu löschen.
