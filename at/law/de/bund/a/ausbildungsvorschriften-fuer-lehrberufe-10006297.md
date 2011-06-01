@@ -13,12 +13,12 @@ language_status: "official"
 # Ausbildungsvorschriften für Lehrberufe
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12072628","since":"1980-01-01","amended_by":"BGBl. Nr. 15/1980"} -->
+<!-- {"label":"§ 1","id":"NOR40128669","since":"2011-06-01","amended_by":"BGBl. II Nr. 138/2011"} -->
 
 § 1. Für die nachstehend genannten Lehrberufe werden die in den jeweils angeführten Anlagen enthaltenen Ausbildungsvorschriften festgelegt:
 - 1. Für den Lehrberuf Büchsenmacher in der Anlage 1;
 - 2. für den Lehrberuf Diamantschleifer in der Anlage 2;
-- 3. für den Lehrberuf Edelsteinschleifer in der Anlage 3;
+- 3. (Anm.: Anlage 3 zum Lehrberuf Edelsteinschleifer aufgehoben durch BGBl. II Nr. 138/2011);
 - 4. (Anm.: Anlage 4 zum Lehrberuf Fahrradmechaniker aufgehoben durch V, BGBl. Nr. 15/1980);
 - 5. für den Lehrberuf Formenbauer in der Anlage 5 (Anm.: durch V, BGBl. II Nr. 344/1999, per 30. Juni 2003 aufgehoben);
 - 6. (Anm.: Anlage 6 zum Lehrberuf Formenbauer für Kunststoff- und Kautschukverarbeitung aufgehoben durch V, BGBl. Nr. 15/1980);
@@ -26,7 +26,7 @@ language_status: "official"
 - 8. für den Lehrberuf Gas- und Wasserleitungsinstallateur in der Anlage 8 (Anm.: durch V, BGBl. II Nr. 269/1997, per 30. Juni 1998 aufgehoben);
 - 9. für den Lehrberuf Kraftfahrzeugelektriker in der Anlage 9 (Anm.: durch V, BGBl. II Nr. 408/2008, per 1.9.2013 aufgehoben);
 - 10. für den Lehrberuf Optiker in der Anlage 10 (Anm.: durch V, BGBl. II Nr. 181/2000, per 30. Juni 2000 aufgehoben);
-- 11. für den Lehrberuf Uhrmacher in der Anlage 11;
+- 11. für den Lehrberuf Uhrmacher in der Anlage 11 (Anm.: durch V, BGBl. II Nr. 147/2013, per 31. Mai 2013 aufgehoben);
 - 12. für den Lehrberuf Wasserleitungsinstallateur in der Anlage 12 (Anm.: durch V, BGBl. II Nr. 269/1997 idF BGBl. II Nr. 257/1999, per 30. Juni 2001 aufgehoben).
 
 ## § 2
@@ -242,65 +242,6 @@ Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufga
 Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
 Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40065277","since":"2005-04-01"} -->
-
-Anlage 3
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Edelsteinschleifer
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Einrichtungen
-Werkzeuge, Maschinen und Arbeitsbehelfe
---------------------------------------------------------------------
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften,
-Verarbeitungs- und Bearbeitungsmöglichkeiten
---------------------------------------------------------------------
-Messen ! - ! -
-----------------------!----------------------!----------------------
-Sägen ! Sägen ! -
-----------------------!----------------------!----------------------
-- ! Bohren ! Bohren
-----------------------!----------------------!----------------------
-Rundieren ! Rundieren ! -
-----------------------!----------------------!----------------------
-Schleifen ! Schleifen ! Facettenschleifen
-----------------------!----------------------!----------------------
-Formgeben ! Formgeben ! Formgeben
-----------------------!----------------------!----------------------
-Glätten ! Glätten ! -
-----------------------!----------------------!----------------------
-Polieren ! Polieren ! Polieren
-----------------------!----------------------!----------------------
-Aufkitten ! - ! -
-----------------------!----------------------!----------------------
-Lesen von Skizzen ! - ! -
-----------------------!----------------------!----------------------
-Skizzieren ! Zeichnen der Formen ! Zeichnen der Formen
---------------------------------------------------------------------
-Grundkenntnisse der Gewichtsbestimmung der zu verwendenden
-Edelsteine
---------------------------------------------------------------------
-Grundkenntnisse der Folgen unsachgemäßer Bearbeitung der
-Schmucksteine
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Ver-
-pflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
-Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
-**Verhältniszahlen**
-**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR40065278","since":"2005-04-01"} -->
