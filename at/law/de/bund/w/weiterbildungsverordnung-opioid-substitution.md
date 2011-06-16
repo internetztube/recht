@@ -62,7 +62,7 @@ language_status: "official"
 (5) Die Österreichische Ärztekammer hat dem Bundesminister für Gesundheit jährlich bis längstens 31. Jänner schriftlich über die Entwicklungen bei der Organisation und Durchführung der Weiterbildung in den Bundesländern im vorangegangenen Kalenderjahr zu berichten. Der Bericht hat jeweils auch die Zahl jener Ärzte/Ärztinnen und Amtsärzte/Amtsärztinnen mit einzuschließen, die im Berichtsjahr die Weiterbildung im Rahmen der Basismodule begonnen, fortgesetzt oder abgeschlossen haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40114123","since":"2009-12-24","amended_by":"BGBl. II Nr. 487/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40129181","since":"2011-06-16","amended_by":"BGBl. II Nr. 179/2011"} -->
 
 **Liste der zur Substitutionsbehandlung qualifizierten Ärzte und Ärztinnen**
 § 5. (1) Ärzte und Ärztinnen, die beabsichtigen, sich im Rahmen ihrer Berufsausübung der Substitutionsbehandlung zuzuwenden, haben der Bezirksverwaltungsbehörde das Vorliegen der entsprechenden Qualifikation nachzuweisen. Die Zuständigkeit der Bezirksverwaltungsbehörde richtet sich nach dem Berufssitz oder Dienstort, an dem sich der Arzt oder die Ärztin der Durchführung der Substitutionsbehandlung zuwenden will.
@@ -70,24 +70,42 @@ language_status: "official"
 - 1. die Berechtigung zur selbständigen Ausübung des ärztlichen Berufes als approbierte/r Arzt/Ärztin, als Arzt/Ärztin für Allgemeinmedizin oder als Facharzt/Fachärztin eines für die Substitutionsbehandlung in Betracht kommenden Sonderfaches, sowie
 - 2. für die umfassende Qualifikation zur Substitutionsbehandlung gemäß § 1 Abs. 1 Z 1 der Nachweis der erfolgreichen Absolvierung der Basisweiterbildung gemäß § 3 Abs. 1 Z 1, oder
 - 3. für die eingeschränkte Qualifikation zur Weiterbehandlung gemäß § 1 Abs. 1 Z 2 der Nachweis der erfolgreichen Absolvierung der Basisweiterbildung gemäß § 3 Abs. 1a Z 1.
-(3) Liegen die Qualifikationsnachweise gemäß Abs. 2 vor, so hat die Bezirksverwaltungsbehörde dies nach Anhörung der Österreichischen Ärztekammer dem Arzt oder der Ärztin zu bestätigen und ihn oder sie unverzüglich in die Liste jener Ärzte und Ärztinnen, die die Qualifikationserfordernisse für die Durchführung der Substitutionsbehandlung erfüllen, aufzunehmen. Als Beginn der Qualifikation gilt das Datum der Eintragung in die Liste. Die Liste enthält den Vor- und Zunamen, den akademischen Grad oder die akademischen Grade, die Berufsbezeichnung(en), den Berufssitz oder Dienstort des Arztes oder der Ärztin, an dem dieser oder diese die Substitutionsbehandlung durchführt, sowie im Falle einer auf die Weiterbehandlung eingeschränkten Qualifikation einen darauf hinweisenden Zusatz. Die Liste ist nicht öffentlich. Das Recht auf Auskunft über die in der Liste eingetragenen Ärzte und Ärztinnen haben:
-- 1. die mit der Kontrolle der Substitutionsbehandlung betrauten Amtsärzte und Amtsärztinnen,
-- 2. die Ämter der Landesregierungen (Landessanitätsdirektionen),
-- 3. die Drogen- und Suchtkoordinationen der Bundesländer,
-- 4. die in die Ärzteliste eingetragenen Ärzte und Ärztinnen,
-- 5. die vom Bundesministerium für Gesundheit gemäß § 15 des Suchtmittelgesetzes im Bundesgesetzblatt kundgemachten Einrichtungen,
-- 6. die Österreichische Ärztekammer und die Ärztekammern in den Bundesländern,
-- 7. die Österreichische Apothekerkammer und ihre Landesgeschäftsstellen,
-- 8. der Hauptverband der österreichischen Sozialversicherungsträger sowie die Krankenversicherungsträger.
+(3) Liegen die Qualifikationsnachweise vor, so hat die Bezirksverwaltungsbehörde nach Prüfung der Identität und eindeutiger Identifikation gemäß den §§ 9 und 13 Abs. 2 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, den Arzt oder die Ärztin unverzüglich in die Liste jener Ärzte und Ärztinnen, die die Qualifikationserfordernisse für die Durchführung der Substitutionsbehandlung erfüllen, aufzunehmen und den Arzt oder die Ärztin davon zu verständigen. Als Beginn der ärztlichen Qualifikation zur Substitutionsbehandlung gilt das Datum der Eintragung in die Liste. In die Liste sind einzutragen:
+- 1. Vor- und Nachname,
+- 2. bereichsspezifisches Personenkennzeichen (bPK),
+- 3. akademischer Grad oder akademische Grade,
+- 4. ärztliche Berufsbezeichnung(en),
+- 5. Berufssitz oder Dienstort, an dem der Arzt oder die Ärztin die Substitutionsbehandlung durchführt,
+- 6. Art der Qualifikation (Indikation und Einstellung, ausschließlich Weiterbehandlung),
+- 7. Datum der Eintragung in die Liste sowie jeder Änderung.
+Die Liste ist auf einer vom Bundesministerium für Gesundheit dafür zur Verfügung gestellten und entsprechend dem Stand der Technik gesicherten, nach Bundesländern und Bezirken gegliederten Datenbank zu führen. Sie ist nicht öffentlich. Der Zugang zur Datenbank nach Abs. 3a und 3b darf daher nur über eine technische Schnittstelle, die einen autorisierten Zugang sicherstellt, eingeräumt werden. Mit Ausnahme der listenführenden Bezirksverwaltungsbehörde darf der Zugang zur Datenbank nur zum Zweck der Einsichtnahme eingeräumt werden.
+(3a) Den Zugang zur Datenbank haben einzuräumen:
+- 1. das Bundesministerium für Gesundheit
+  - a. den Ämtern der Landesregierungen,
+  - b. dem Hauptverband der österreichischen Sozialversicherungsträger,
+  - c. den nicht an der zentralen Datenspeicherung des Hauptverbandes der österreichischen Sozialversicherungsträger teilnehmenden Krankenfürsorgeeinrichtungen,
+  - d. der Österreichischen Ärztekammer,
+  - e. der Österreichischen Apothekerkammer,
+  - f. den vom Bundesministerium für Gesundheit gemäß § 15 des Suchtmittelgesetzes im Bundesgesetzblatt kundgemachten Einrichtungen,
+  - g. den in die Ärzteliste eingetragenen Ärzten und Ärztinnen und den Krankenanstalten,
+- 2. die Ämter der Landesregierungen den Bezirksverwaltungsbehörden als Gesundheitsbehörden, soweit diese den Zugang zur Datenbank zur Listenführung oder zur Einsicht in die Liste im Rahmen der Wahrnehmung ihrer Aufgaben benötigen,
+- 3. der Hauptverband der österreichischen Sozialversicherungsträger den sozialen Krankenversicherungsträgern sowie den an der zentralen Datenspeicherung des Hauptverbandes der österreichischen Sozialversicherungsträger teilnehmenden Krankenfürsorgeeinrichtungen, soweit diese die Einsicht in die Liste zur Wahrnehmung ihrer Aufgaben benötigen,
+- 4. die Österreichische Ärztekammer den Ärztekammern in den Bundesländern,
+- 5. die Österreichische Apothekerkammer ihren Geschäftsstellen in den Bundesländern und den Apotheken.
+(3b) Den Zugang zur Datenbank zwecks Einsicht in die Liste dürfen ferner einräumen:
+- 1. die Ämter der Landesregierungen den mit den Aufgaben der Drogenkoordination beauftragten Stellen,
+- 2. die Österreichische Ärztekammer und die Ärztekammern in den Bundesländern den in die Ärzteliste eingetragenen Ärzten und Ärztinnen.
+(3c) Die gemäß Abs. 3 bis 3b zur Liste Zugangsberechtigten sind ermächtigt, im Einzelfall über Anfrage Auskunft über die in der Liste eingetragenen Ärzte und Ärztinnen zu erteilen. Die Auskunft darf auch durch Gewährung der Einsicht in die Liste erteilt werden.
+(3d) Das Bundesministerium für Gesundheit darf die Daten gemäß Abs. 3 Z 1, 3 und 5 für den online-Betrieb des bundesweiten Substitutionsregisters gemäß § 25 Abs. 2 in Verbindung mit § 24b Abs. 1 Z 2 des Suchtmittelgesetzes verwenden.
 (4) Die Bezirksverwaltungsbehörde hat im In- oder Ausland absolvierte Weiterbildungszeiten nach Anhörung der Österreichischen Ärztekammer unter der Voraussetzung der Gleichwertigkeit auf die für die Basisweiterbildung vorgesehene Dauer anzurechnen. Als gleichwertig gilt eine im In- oder Ausland absolvierte Weiterbildung, wenn sie die umfassende Qualifikation für Indikationstellung und Einstellung (§ 3 Abs. 1) oder die für die Weiterbehandlung (§ 3 Abs. 1a) erforderlichen Kenntnisse vermittelt hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40114124","since":"2009-12-24","amended_by":"BGBl. II Nr. 487/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40129182","since":"2011-06-16","amended_by":"BGBl. II Nr. 179/2011"} -->
 
 **Befristete Eintragung**
 § 6. (1) Die Eintragung in die Liste (§ 5) erfolgt bei Vorliegen der Qualifikationsnachweise für die Dauer von 3 Jahren. Der Tag des Endes der Frist ist in die Liste einzutragen. Personen, die die Qualifikationsnachweise nicht erbringen, ist die Eintragung mit Bescheid zu versagen.
 (2) Der Arzt oder die Ärztin hat die Aufrechterhaltung der Eintragung für weitere drei Jahre längstens 3 Monate vor Ablauf der Eintragungsdauer schriftlich zu beantragen. Wird dem Antrag stattgegeben, so bleibt die Eintragung für weitere drei Jahre aufrecht, andernfalls ist die Eintragung unverzüglich zu streichen. Wird über einen fristgerecht gestellten Antrag erst nach Ablauf der drei Jahre entschieden, so bleibt die Eintragung jedenfalls bis zu diesem Zeitpunkt aufrecht.
-(3) Im Antrag auf Aufrechterhaltung der Eintragung hat der Arzt oder die Ärztin die Absolvierung der vertiefenden Weiterbildung (§ 3 Abs. 1 Z 2, 1a Z 2) mittels Bestätigung der betreffenden Ärztekammer nachzuweisen. Die Bezirksverwaltungsbehörde hat nach Anhörung der Österreichischen Ärztekammer die Eintragung aufrecht zu erhalten, wenn die entsprechende Qualifikation durch den Besuch der vorgeschriebenen vertiefenden Weiterbildung gewährleistet ist und kein sonstiger Grund gegen die Aufrechterhaltung spricht.
+(3) Im Antrag auf Aufrechterhaltung der Eintragung hat der Arzt oder die Ärztin die Absolvierung der vertiefenden Weiterbildung (§ 3 Abs. 1 Z 2, 1a Z 2) mittels Bestätigung der betreffenden Ärztekammer nachzuweisen. Die Bezirksverwaltungsbehörde hat die Eintragung aufrecht zu erhalten, wenn die entsprechende Qualifikation durch den Besuch der vorgeschriebenen vertiefenden Weiterbildung gewährleistet ist und kein sonstiger Grund gegen die Aufrechterhaltung spricht.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40114125","since":"2009-12-24","amended_by":"BGBl. II Nr. 487/2009"} -->
@@ -105,7 +123,7 @@ language_status: "official"
 (2) Der Arzt oder die Ärztin hat der Bezirksverwaltungsbehörde unverzüglich jede Änderung von Umständen, die seine/ihre Eintragung in die jeweilige Liste betreffen, mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40114126","since":"2009-12-24","amended_by":"BGBl. II Nr. 487/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40129183","since":"2011-06-16","amended_by":"BGBl. II Nr. 179/2011"} -->
 
 **Übergangs- und In-Kraft-Tretensbestimmungen**
 § 9. (1) Diese Verordnung tritt mit 1. März 2007 in Kraft.
@@ -117,3 +135,4 @@ language_status: "official"
 (7) Für die Dauer der vorläufigen Eintragung in die Liste gemäß Abs. 4 oder 5 ist der Arzt oder die Ärztin zur Absolvierung der regelmäßigen vertiefenden Weiterbildung nicht verpflichtet. § 3 Abs. 1 Z 2 oder Abs. 1a Z 2 gilt erst ab dem Zeitpunkt der Eintragung in die Liste auf Grund des Nachweises der erfolgreichen Absolvierung des Basismoduls „Indikationstellung und Einstellung (§ 3 Abs. 1 Z 1) oder des verkürzten Basismoduls (Abs. 5 zweiter Satz) oder des Basismoduls „Weiterbehandlung“ (§ 3 Abs. 1a Z 1).“
 (8) Die Österreichische Ärztekammer hat die Organisation der Weiterbildung für die eingeschränkte Qualifikation zur Weiterbehandlung von bereits auf ein Substitutionsmittel eingestellten Patienten österreichweit unverzüglich zu veranlassen; das Basismodul für die Weiterbehandlung ist so rechtzeitig zu veranlassen, dass die Möglichkeit der Absolvierung durch die in Betracht kommenden Ärzte und Ärztinnen längstens bis zum Ablauf des 31.3.2010 sichergestellt ist.
 (9) Bis zum Ablauf des 31.12.2010 ist der amtsärztlichen Weiterbildung gemäß § 1 Abs. 3 eine ununterbrochene amtsärztliche Tätigkeit im Bereich der Kontrolle der Substitutionsbehandlung in der Dauer von zumindest sechs Monaten gleichzuhalten, sofern deren Ende nicht länger als zwölf Monate zurückliegt.
+(10) Die Einräumung des Zugangs gemäß § 5 Abs. 3a Z 1 lit. g in der Fassung der Novelle BGBl. II Nr. 179/2011 wird für die in die Ärzteliste eingetragenen Ärzte und Ärztinnen und für die Krankenanstalten mit der in Betriebnahme des eHealth-Verzeichnisdienstes (eHVD) durch den Bundesminister für Gesundheit wirksam.
