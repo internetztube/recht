@@ -25,6 +25,7 @@ language_status: "official"
 (2) Die Abgeltung erfolgt bei Nachweis der Anspruchsgrundlagen durch den Bundesminister für Finanzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40024891","since":"2001-11-10","amended_by":"BGBl. II Nr. 388/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40129205","since":"2011-06-17","amended_by":"BGBl. II Nr. 180/2011"} -->
 
 § 3. Die Bestimmungen der §§ 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 388/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) § 1 in der Fassung der Verordnung BGBl. II Nr. 180/2011 tritt mit 1. Juli 2011 in Kraft.
