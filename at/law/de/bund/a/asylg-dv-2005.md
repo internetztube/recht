@@ -52,12 +52,13 @@ language_status: "official"
 § 5. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40114135","since":"2010-01-01","amended_by":"BGBl. II Nr. 496/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40129278","since":"2011-06-21","amended_by":"BGBl. II Nr. 183/2011"} -->
 
 **In-Kraft-Treten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
 (2) Die Verordnung des Bundesministers für Inneres zur Durchführung des Asylgesetzes 2004 (Asylgesetz-Durchführungsverordnung 2004 - AsylG-DV 2004), BGBl. II Nr. 162/2004, tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
 (3) § 1 samt Überschrift sowie die Anlagen A und B in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 496/2009, treten mit 1. Jänner 2010 in Kraft.
+(4) § 2 Abs. 1 sowie die Anlage B in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 183/2011, treten mit 1. Juli 2011 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40114216","since":"2010-01-01","amended_by":"BGBl. II Nr. 496/2009"} -->
