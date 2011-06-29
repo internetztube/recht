@@ -221,15 +221,3 @@ Beim Unterricht wird es erforderlich sein, sich am Informationsbedarf der Lernen
 Die Alltagssituationen und die Umwelt sind im urbanen Bereich anders als im ländlichen Raum. Dieser Umstand ist bei der Ausarbeitung der Arbeitsunterlagen zu berücksichtigen, um eine möglichst große Effektivität zu erzielen.
 __________________________________
 1 Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen, Berlin ua., 2001, Langenscheidt.
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40073024","since":"2006-01-01"} -->
-
-**Anlage C**
-(Anm.: Anlage C ist als PDF dokumentiert.)
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40073025","since":"2006-01-01"} -->
-
-**Anlage D**
-(Anm.: Anlage D ist als PDF dokumentiert.)
