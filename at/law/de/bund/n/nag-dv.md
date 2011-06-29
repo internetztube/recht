@@ -276,13 +276,15 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 § 12. Die §§ 6 bis 9 sind auf Verfahren, die vor dem In-Kraft-Treten dieser Verordnung bereits anhängig waren, aber noch nicht rechtskräftig entschieden worden sind, nicht anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40115156","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40129621","since":"2011-06-29","amended_by":"BGBl. II Nr. 201/2011"} -->
 
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
 (2) § 2 Abs. 4 und 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 385/2007, tritt mit 1. Jänner 2008 in Kraft.
 (3) Die §§ 2 Abs. 1 Z 11 sowie 7 Abs. 1 Z 7 in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 97/2009, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (4) Der § 1, die Überschrift des 2. Abschnitts, die §§ 3 bis 5, die Überschrift des § 6, §§ 6 Abs. 1, 7 Abs. 1 Z 1 und 4 und Abs. 2, 8 Z 1, 6, 7 und 10, § 10, die Überschrift des 4a. Abschnitts, §§ 10a samt Überschrift, 13 Abs. 5, 14 samt Überschrift, die Anlagen B, C, E und H sowie die Anlagenbezeichnungen D, F und G in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 498/2009, treten mit 1. Jänner 2010 in Kraft.
 (5) Von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier gemäß § 3 Abs. 3 (Anlage H) sind spätestens ab dem 1. April 2010 zu verwenden.
+(6) Die Überschriften des 1. Abschnittes und der §§ 1 und 2, die §§ 2 Abs. 1 und 3, 2a und 2b samt Überschriften, 7 Abs. 1 Z 3 und Abs. 3, 8 Z 7, 9 und 9a samt Überschriften, die Überschrift des 3a. Abschnittes, § 9b samt Überschrift, die Überschrift des 4a. Abschnittes, § 10a samt Überschrift, die Überschrift des 4b. Abschnittes, § 10b samt Überschrift, die Überschrift des 4c. Abschnittes, § 10c samt Überschrift sowie die Anlagen A bis F, I und J in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 201/2011, treten mit 1. Juli 2011 in Kraft.
+(7) Auf Verfahren, die bereits vor dem 1. Juli 2011 anhängig waren, und in denen der Aufenthaltstitel bis längstens 31. Dezember 2011 ausgefolgt wird, ist § 2b in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 201/2011, mit der Maßgabe anzuwenden, dass von der Abnahme der Papillarlinienabdrücke Abstand genommen werden kann, wenn dies einen unverhältnismäßigen Verwaltungsaufwand darstellen würde.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40115162","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
