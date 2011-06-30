@@ -72,7 +72,7 @@ pro Fahrzeugkombination.
 Dieser Kostenersatz ist von einem von der Behörde bestimmten Organ oder von einem Zollorgan einzuheben. Wird der Kostenersatz nicht ohne weiteres vom Lenker entrichtet, so ist der Kostenersatz von der Behörde vorzuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40116765","since":"2010-03-12","amended_by":"BGBl. II Nr. 83/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40129683","since":"2011-06-30","amended_by":"BGBl. II Nr. 207/2011"} -->
 
 **2. Abschnitt**
 **Wiederkehrende Begutachtung**
@@ -83,7 +83,7 @@ Dieser Kostenersatz ist von einem von der Behörde bestimmten Organ oder von ein
 - 1. Diplom der Fakultät für Maschinenbau oder Elektrotechnik einer österreichischen Technischen Universität oder der Studienrichtung Montanmaschinenwesen der Montanuniversität, unbeschadet zwischenstaatlicher Vereinbarungen über die gegenseitige Anerkennung akademischer Grade, und mindestens einjährige fachliche Tätigkeit im Bereich der Fahrzeugtechnik;
 - 2. erfolgreicher Abschluss des Fachhochschul-Studienganges Fahrzeugtechnik und mindestens zweijährige fachliche Tätigkeit im Bereich der Fahrzeugtechnik;
 - 3. erfolgreich bestandene Reifeprüfung an einer österreichischen Höheren technischen und gewerblichen Lehranstalt mit schwerpunktmäßiger Ausbildung in dem Bereich Maschinenbau, Maschineningenieurwesen, Elektrotechnik oder Mechatronik oder im Ausland erfolgreich bestandene Prüfung, die diesen Abschlüssen auf Grund einer völkerrechtlichen Vereinbarung oder auf Grund einer Nostrifikation gleichwertig ist und jeweils mindestens zweijährige fachliche Tätigkeit im Bereich der Fahrzeugtechnik;
-- 4. erfolgreich abgelegte Meisterprüfung im Kraftfahrzeugtechniker- oder Kraftfahrzeugmechanikerhandwerk oder erfolgreiche Absolvierung der Werkmeisterschule für Berufstätige für Maschinenbau-Kraftfahrzeugtechnik oder für die Begutachtung von
+- 4. erfolgreich abgelegte Meisterprüfung im Kraftfahrzeugtechniker- oder Kraftfahrzeugmechanikerhandwerk oder erfolgreiche Absolvierung der Fachschule für Maschinenbau – Kraftfahrzeugbau oder der Fachschule für Maschinen- und Kraftfahrzeugtechnik oder der Werkmeisterschule für Berufstätige für Maschinenbau-Kraftfahrzeugtechnik oder für die Begutachtung von
   - a) Krafträdern bis 150 ccm Hubraum,
   - b) Anhängern, deren höchstes zulässiges Gesamtgewicht 3 500 kg nicht überschreitet oder die landwirtschaftliche Anhänger sind,
   - c) Zugmaschinen mit einer Bauartgeschwindigkeit von mehr als 25 km/h aber nicht mehr als 50 km/h,
@@ -179,13 +179,13 @@ _____________________________________________________________________
 (4) Das Entgelt für den Hersteller wird mit 1,45 Euro pro Begutachtungsplakette mit Chromhologramm festgesetzt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40017967","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40129684","since":"2011-06-30","amended_by":"BGBl. II Nr. 207/2011"} -->
 
 **Anbringung der Begutachtungsplakette**
 § 9. (1) Die Begutachtungsplakette muß so am Fahrzeug angebracht sein, daß das Jahr und der Monat der vorgeschriebenen nächsten wiederkehrenden Begutachtung des Fahrzeuges durch je eine in den zugehörigen Feldern der Plakette angebrachte Lochmarkierung nach dem Anbringen der Begutachtungsplakette auf dem Fahrzeug deutlich sichtbar ist.
 (2) Die Begutachtungsplakette muss außen am Fahrzeug und so angebracht sein, dass ihr unterster Punkt nicht weniger als 40 cm und ihr oberster Punkt nicht mehr als 190 cm über der Fahrbahn liegt. Die Begutachtungsplakette darf nur angebracht sein
 - a) bei Kraftwagen und mehrspurigen Krafträdern mit karosserieartigem Aufbau im rechten Seitenbereich der Windschutzscheibe; bei klappbaren Windschutzscheiben sowie bei Fahrzeugen mit Windschutzscheiben, die eine Anbringung der Begutachtungsplakette innerhalb der oben angeführten Maße nicht gestatten, an der rechten Seite vor der vordersten Türöffnung,
-- b) bei anderen als in der lit. a angeführten Krafträdern an der rechten Seite des Scheinwerfers oder in der Nähe des Scheinwerfers,
+- b) bei anderen als in der lit. a angeführten Krafträdern an der rechten Seite des Scheinwerfers oder in der Nähe des Scheinwerfers oder auf einem am rechten Gabelholm fest mit dem Fahrzeug verbundenen Plakettenhalter,
 - c) bei Anhängern an der Deichsel oder neben der Deichsel rechts von der Längsmittelebene des Fahrzeuges, bei Sattelanhängern an der Vorderseite rechts von der Längsmittelebene des Fahrzeuges.
 (3) Das Anbringen mehrerer Begutachtungsplaketten an einem Fahrzeug nebeneinander oder aufeinander ist unzulässig.
 
