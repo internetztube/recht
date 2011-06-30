@@ -40,6 +40,8 @@ language_status: "official"
 § 2. Die Ausstellung von Sicherungsbescheinigungen und die Erteilung von Beschäftigungsbewilligungen gemäß § 1 ist nur zulässig, solange die überzogene Bundeshöchstzahl den Anteil von 9 vH am österreichischen Arbeitskräftepotential nicht erreicht hat. Für die Berechnung des Ausschöpfungs- und Überziehungsgrades der Bundeshöchstzahl sind die vom Arbeitsmarktservice Österreich monatlich veröffentlichten Arbeitsmarktdaten und die Statistik über die bewilligungspflichtig beschäftigten Ausländer und Ausländerinnen heranzuziehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12113361","since":"1997-09-10","amended_by":"BGBl. II Nr. 256/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40129682","since":"2011-06-30","amended_by":"BGBl. II Nr. 206/2011"} -->
 
-§ 3. § 1 Z 1, 2, 5 und 8 bis 11 in der Fassung der Verordnung BGBl. II Nr. 256/1997 treten mit 1. Jänner 1998 in Kraft.
+§ 3. (1) § 1 Z 1, 2, 5 und 8 bis 11 in der Fassung der Verordnung BGBl. II Nr. 256/1997 treten mit 1. Jänner 1998 in Kraft.
+(2) § 1 Z 3, 5, 10 und 11 sowie § 2 in der Fassung der Verordnung BGBl. II Nr. 206/2011 treten mit 1. Juli 2011 in Kraft.
+(3) § 1 Z 8 in der Fassung der Verordnung BGBl. II Nr. 55/2006 tritt mit 30. Juni 2011 außer Kraft.
