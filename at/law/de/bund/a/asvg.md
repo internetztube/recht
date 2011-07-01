@@ -4528,7 +4528,7 @@ Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein bes
 (3) Berechnungsgrundlage der Witwe (des Witwers) im Sinne des Abs. 2 ist das Einkommen nach Abs. 5 in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten, geteilt durch 24.
 (4) Berechnungsgrundlage des (der) Verstorbenen im Sinne des Abs. 2 ist das Einkommen nach Abs. 5 in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes, geteilt durch 24. Abweichend davon ist die Berechnungsgrundlage das Einkommen nach Abs. 5 der letzten vier Kalenderjahre vor dem Zeitpunkt des Todes, geteilt durch 48, wenn die Verminderung des Einkommens in den letzten beiden Kalenderjahren vor dem Tod des (der) Versicherten auf Krankheit oder Arbeitslosigkeit zurückzuführen ist oder in dieser Zeit die selbständige oder unselbständige Erwerbstätigkeit wegen Krankheit, Gebrechen oder Schwäche eingeschränkt wurde und dies für die Witwe (den Witwer) günstiger ist.
 (5) Als Einkommen im Sinne der Abs. 3 und 4 gelten:
-- 1. Erwerbseinkommen im Sinne des § 91 Abs. 1,
+- 1. Erwerbseinkommen im Sinne des § 91 Abs. 1 und 1a,
 - 2. wiederkehrende Geldleistungen
   - a) aus der gesetzlichen Sozialversicherung (mit Ausnahme eines Kinderzuschusses und eines besonderen Steigerungsbetrages nach § 248) und aus der Arbeitslosenversicherung sowie nach den Bestimmungen über die Arbeitsmarktförderung und die Sonderunterstützung oder
   - b) auf Grund gleichwertiger landesgesetzlicher oder bundesgesetzlicher Regelungen der Unfallfürsorge (mit Ausnahme eines Kinderzuschusses),
