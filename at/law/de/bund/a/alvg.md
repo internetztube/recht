@@ -172,7 +172,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (2) Der Ausschluss vom Bezug des Arbeitslosengeldes ist in berücksichtigungswürdigen Fällen, wie zB wegen Aufnahme einer anderen Beschäftigung, freiwilliger Beendigung eines Dienstverhältnisses oder einer Erwerbstätigkeit aus zwingenden gesundheitlichen Gründen oder Einstellung der Erwerbstätigkeit wegen drohender Überschuldung oder Zahlungsunfähigkeit oder bei Saisonabhängigkeit wegen Saisonende, nach Anhörung des Regionalbeirates ganz oder teilweise nachzusehen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40120682","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40130046","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer
@@ -229,7 +229,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (8) Sonstige Zeiten der Versicherung in der Arbeitslosenversicherung gemäß Abs. 4 lit. a sind auf die Anwartschaft nur anzurechnen, soweit für diese Beiträge entrichtet wurden.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40095645","since":"2009-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40130047","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -259,7 +259,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (8) Die Rahmenfrist verlängert sich um Zeiträume einer Erwerbstätigkeit im Ausland, die auf Grund eines zwischenstaatlichen Abkommens in der Pensionsversicherung zu berücksichtigen sind, wenn davor mindestens fünf Jahre arbeitslosenversicherungspflichtiger Beschäftigung liegen. In den übrigen Fällen verlängert sich die Rahmenfrist um höchstens fünf Jahre um Zeiträume einer Erwerbstätigkeit im Ausland, die auf Grund eines zwischenstaatlichen Abkommens in der Pensionsversicherung zu berücksichtigen sind.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40118705","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40130048","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -367,17 +367,21 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Bei der Anwendung des Abs. 1 ist der tägliche Anrechnungsbetrag in der Weise zu ermitteln, dass das Nettoeinkommen um den der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrag zu vermindern und 90 vH des verbleibenden Betrages durch die Zahl der Tage im Kalendermonat zu teilen ist.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40068074","since":"2005-08-01","amended_by":"BGBl. I Nr. 102/2005"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40127881","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
 
 **Ausschluss bei Anspruch auf Alterspension**
-§22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Pensionsgesetz (APG), BGBl.I Nr.142/2004, dem Allgemeinen Sozialversicherungsgesetz (ASVG), dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr.560/1978, dem Bauern-Sozialversicherungsgesetz (BSVG) oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger (FSVG), BGBl. Nr.624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz (NSchG), BGBl. Nr.354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld. Die Erfüllung der Anspruchsvoraussetzungen für den Bezug einer Korridorpension gemäß §4 Abs.2 APG steht dem Anspruch auf Leistungen nach diesem Bundesgesetz für den Zeitraum von einem Jahr, längstens bis zur Erreichung der Anspruchsvoraussetzungen für eine vorzeitige Alterspension bei langer Versicherungsdauer, nicht entgegen, wenn das letzte Dienstverhältnis
-- 1. durch Kündigung des Dienstgebers,
+§ 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Pensionsgesetz (APG), BGBl. I Nr. 142/2004, dem Allgemeinen Sozialversicherungsgesetz (ASVG), dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, dem Bauern-Sozialversicherungsgesetz (BSVG) oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger (FSVG), BGBl. Nr. 624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz (NSchG), BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld. Die Erfüllung der Anspruchsvoraussetzungen für den Bezug einer Korridorpension gemäß § 4 Abs. 2 APG steht dem Anspruch auf Leistungen nach diesem Bundesgesetz für den Zeitraum von einem Jahr, längstens bis zur Erreichung der Anspruchsvoraussetzungen für eine vorzeitige Alterspension bei langer Versicherungsdauer, nicht entgegen, wenn die letzte Beschäftigung
+- 1. durch Kündigung des Arbeitgebers,
 - 2. durch berechtigten vorzeitigen Austritt,
-- 3. durch Lösung während der Probezeit oder
-- 4. unter der Voraussetzung, dass vor dem befristeten Dienstverhältnis kein unbefristetes Dienstverhältnis mit demselben Dienstgeber bestand, durch Fristablauf
+- 3. durch ungerechtfertigte oder sonstige unverschuldete Entlassung,
+- 4. durch Lösung während der Probezeit,
+- 5. durch Fristablauf eines befristeten Arbeitsverhältnisses, wenn vor dem befristeten Arbeitsverhältnis kein unbefristetes Arbeitsverhältnis mit demselben Arbeitgeber bestand, oder
+- 6. durch einvernehmliche Auflösung, wenn diese
+  - a) zu einem Zeitpunkt erfolgte, zu dem darauf vertraut werden konnte, dass damit keine gegenüber anderen Lösungsarten nachteiligen Auswirkungen in der Arbeitslosenversicherung verbunden sein werden, oder
+  - b) nachweislich unter Umständen erfolgte, welche eine Abstandnahme von der einvernehmlichen Auflösung unzumutbar machten,
 beendet wurde.
-(2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs.1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß §23 Abs.1 gewährte Leistung in Arbeitslosengeld oder Notstandshilfe umzuwandeln.
-(3) Der Ausschluss des Anspruches gemäß Abs.1 gilt auch bei Bezug vergleichbarer ausländischer Leistungen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß §293 Abs.1 lit.a ASVG erreichen.
+(2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld oder Notstandshilfe umzuwandeln.
+(3) Der Ausschluss des Anspruches gemäß Abs. 1 gilt auch bei Bezug vergleichbarer ausländischer Leistungen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß § 293 Abs. 1 lit. a ASVG erreichen.
 
 ## Art. 2 § 23
 <!-- {"label":"Art. 2 § 23","id":"NOR40095443","since":"2005-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
@@ -417,7 +421,7 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 77/2004)
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40124835","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40134508","since":"2011-07-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Abschnitt 2**
 **Leistungen zur Beschäftigungsförderung**
