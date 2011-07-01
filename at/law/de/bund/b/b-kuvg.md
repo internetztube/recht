@@ -419,11 +419,12 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 (5) Wird neben der ausländischen Rente keine inländische Pensionsleistung bezogen, so ist die Versicherungsanstalt zur Vorschreibung des von der ausländischen Rente zu entrichtenden Krankenversicherungsbeitrages nach Abs. 1 und zur Einhebung vom/von der Versicherten verpflichtet. Die Versicherungsanstalt ist berechtigt, zur Vereinfachung der Verwaltung, insbesondere bei geringfügigen Beträgen, die Vorschreibung in längeren Abständen, mindestens jedoch einmal jährlich, vorzunehmen. Die für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf die Krankenversicherungsbeiträge nach Abs. 1 anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40066234","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
+<!-- {"label":"§ 23","id":"NOR40123314","since":"2011-07-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Einzahlung der Beiträge**
 § 23. (1) Die Versicherungsbeiträge samt den Zuschlägen des Dienstgebers sind von diesem bei der Versicherungsanstalt bis zum 15. eines jeden Kalendermonates einzuzahlen, die Sonderbeiträge samt den Zuschlägen des Dienstgebers binnen 14 Tagen nach dem Fälligwerden der Sonderzahlungen. Für nicht rechtzeitig eingezahlte Beiträge und Zuschläge sind Verzugszinsen in der sich nach § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes jeweils ergebenden Höhe zu entrichten. Soweit die Versicherungsanstalt Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen ua.) einhebt, wird sie auch dann als deren Vertreter tätig, wenn sie alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren, Gerichts- und Justizverwaltungsgebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden.
 (2) Beiträge nach § 20d sind binnen 14 Tagen nach der Vorschreibung einzuzahlen. Für nicht rechtzeitig eingezahlte Beiträge gelten die Bestimmungen des Abs. 1.
+(3) Bezieher/innen einer beitragspflichtigen ausländischen Rente (§ 22b) schulden die von dieser Rente nach § 22b Abs. 4 und 5 zu entrichtenden Beiträge selbst und haben diese auf ihre Gefahr und Kosten einzuzahlen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40106826","since":"2009-07-14","amended_by":"BGBl. I Nr. 61/2009"} -->
