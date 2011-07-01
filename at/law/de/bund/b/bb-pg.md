@@ -916,7 +916,7 @@ abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
 § 54b. § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist auf Vorschüsse anzuwenden, die ab dem 1. Jänner 2003 beantragt werden. Auf Vorschüsse, die vor diesem Zeitpunkt beantragt wurden, ist § 27 in der bis zum 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40020657","since":"2001-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40129909","since":"2011-07-01","amended_by":"BGBl. I Nr. 49/2011"} -->
 
 **Abschnitt X**
 **Ruhen monatlich wiederkehrender Geldleistungen**
@@ -926,15 +926,13 @@ abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
 - 2. Vollpension: Pension in ungekürzter Höhe vor Anwendung des § 56;
 - 3. Pensionist: Person, die Anspruch auf eine oder mehrere Pensionen hat;
 - 4. Erwerbseinkommen:
-  - a) das Entgelt aus einer unselbständigen Erwerbstätigkeit,
-  - b) das Einkommen aus einer selbständigen Erwerbstätigkeit, ausgenommen Ansprüche aus der Verwertung von Urheberrechten, sowie
-  - c) die Bezüge der
-    - aa) im § 1 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997,
-    - bb) im § 1 Abs. 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997,
+  - a) das Entgelt aus einer unselbständigen oder das Einkommen aus einer selbständigen Erwerbstätigkeit, ausgenommen Ansprüche aus der Verwertung von Urheberrechten, wenn es die jeweils geltende Geringfügigkeitsgrenze gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, übersteigt, sowie
+  - b) die Bezüge der
+    - aa) in § 1 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997,
+    - bb) in § 1 Abs. 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997,
     - cc) in auf Grund des § 1 Abs. 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre ergehenden landesgesetzlichen Vorschriften oder
     - dd) in § 10 Abs. 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre
-genannten Organe oder Funktionäre,
-wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, übersteigt.
+angeführten Organe oder Funktionäre, wenn diese Bezüge 49% des Ausgangsbetrages nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre übersteigen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40031444","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
