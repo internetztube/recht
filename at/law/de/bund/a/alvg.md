@@ -197,7 +197,8 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - c) wer auf andere Art selbständig erwerbstätig ist bzw. selbständig arbeitet und daraus ein Einkommen gemäß § 36a erzielt oder im Zeitraum der selbständigen Erwerbstätigkeit bzw. der selbständigen Arbeit einen Umsatz gemäß § 36b erzielt, wenn weder das Einkommen zuzüglich Sozialversicherungsbeiträge, die als Werbungskosten geltend gemacht wurden, noch 11,1 vH des Umsatzes die im § 5 Abs. 2 ASVG angeführten Beträge übersteigt;
 - d) wer, ohne in einem Dienstverhältnis zu stehen, im Betrieb des Ehegatten, der Ehegattin, des eingetragenen Partners, der eingetragenen Partnerin, des Lebensgefährten, der Lebensgefährtin, eines Elternteils oder eines Kindes tätig ist, sofern das Entgelt aus dieser Tätigkeit, würde sie von einem Dienstnehmer ausgeübt, die im § 5 Abs. 2 ASVG angeführten Beträge nicht übersteigen würde;
 - e) wer als geschäftsführender Gesellschafter aus dieser Tätigkeit ein Einkommen gemäß § 36a oder einen Umsatz gemäß § 36b erzielt, wenn weder das Einkommen zuzüglich Sozialversicherungsbeiträge, die als Werbungskosten geltend gemacht wurden, noch 11,1 vH des auf Grund seiner Anteile aliquotierten Umsatzes der Gesellschaft die im § 5 Abs. 2 ASVG angeführten Beträge übersteigt;
-- f) wer im Rahmen des Vollzuges einer Strafe durch Anhaltung im elektronisch überwachten Hausarrest gemäß § 156b Abs. 1 des Strafvollzugsgesetzes oder im Rahmen einer Untersuchungshaft durch Hausarrest nach § 173a der Strafprozessordnung 1975 an einer Maßnahme gemäß Abs. 5 teilnimmt.
+- f) wer im Rahmen des Vollzuges einer Strafe durch Anhaltung im elektronisch überwachten Hausarrest gemäß § 156b Abs. 1 des Strafvollzugsgesetzes oder im Rahmen einer Untersuchungshaft durch Hausarrest nach § 173a der Strafprozessordnung 1975 an einer Maßnahme gemäß Abs. 5 teilnimmt;
+- g) wer auf Grund einer öffentlichen Funktion eine Aufwandsentschädigung, deren Höhe den Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb ASVG zuzüglich der jeweils zu entrichtenden Kranken- und Pensionsversicherungsbeiträge nicht übersteigt, erhält.
 (7) Unbeschadet des Abs. 3 lit. a gilt als arbeitslos auch eine Frau während einer Karenz nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder vergleichbaren Vorschriften und ein Mann während einer Karenz nach dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder vergleichbaren Vorschriften, wenn das Kind, das Anlass für die Gewährung der Karenz war, gestorben ist oder nicht mehr im gemeinsamen Haushalt lebt und der Dienstgeber einer vorzeitigen Beendigung der Karenz nicht zugestimmt hat, und zwar so lange, als während der restlichen Dauer der Karenz kein Dienstverhältnis mit einem anderen Dienstgeber besteht.
 (8) Ebenso gilt als arbeitslos, wer auf Grund eines allenfalls auch ungerechtfertigten Ausspruches über die Lösung seines einen Kündigungs- oder Entlassungsschutz genießenden Dienstverhältnisses nicht beschäftigt wird, und zwar bis zu dem Zeitpunkt, in dem durch die zuständige Behörde das allfällige Weiterbestehen des Beschäftigungsverhältnisses rechtskräftig entschieden oder vor der zuständigen Behörde ein Vergleich geschlossen wurde.
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 128/2003)
@@ -257,6 +258,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (6) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
 (7) Zeiten, die gemäß § 14 anwartschaftsbegründend sind, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 (8) Die Rahmenfrist verlängert sich um Zeiträume einer Erwerbstätigkeit im Ausland, die auf Grund eines zwischenstaatlichen Abkommens in der Pensionsversicherung zu berücksichtigen sind, wenn davor mindestens fünf Jahre arbeitslosenversicherungspflichtiger Beschäftigung liegen. In den übrigen Fällen verlängert sich die Rahmenfrist um höchstens fünf Jahre um Zeiträume einer Erwerbstätigkeit im Ausland, die auf Grund eines zwischenstaatlichen Abkommens in der Pensionsversicherung zu berücksichtigen sind.
+(9) Die Rahmenfrist verlängert sich um Zeiträume der Ausübung einer öffentlichen Funktion und um Zeiträume einer Bezugsfortzahlung nach dem Ende einer öffentlichen Funktion.
 
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40130048","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
@@ -264,7 +266,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
 - a) des Bezuges von Kranken- oder Wochengeld sowie bei Nichtgewährung von Krankengeld gemäß § 142 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes,
-(Anm.: lit. b aufgehoben durch BGBl. I Nr. 142/2004)
+- b) während einer Bezugsfortzahlung nach dem Ende einer öffentlichen Funktion,
 - c) der Unterbringung des Arbeitslosen in einer Heil- oder Pflegeanstalt,
 - d) des Zeitraumes, für den Schadenersatz nach § 25 Abs. 2 der Insolvenzordnung (IO), RGBl. Nr. 337/1914, gebührt,
 - e) des Zeitraumes, für den Schadenersatz nach § 20d der Ausgleichsordnung (AO), BGBl. II Nr. 221/1934, gebührt,
