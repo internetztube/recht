@@ -674,12 +674,13 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (4) Die Verlängerung der Beitragspflicht gemäß Abs. 3 bewirkt keine Formalversicherung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40120832","since":"2009-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40123270","since":"2011-07-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Fälligkeit und Einzahlung der Beiträge**
 § 33. (1) Die Beiträge der gemäß 2 Abs. 1 Z 1 und 1a und § 3 Abs. 1 Z. 1 Pflichtversicherten und die Beiträge für die gemäß § 2 Abs. 1 Z 2 bis 4 Pflichtversicherten sind vierteljährlich im nachhinein vorzuschreiben (Vorschreibezeitraum). Sie sind mit dem Ablauf des Monates fällig, das dem Ende des Vorschreibezeitraumes folgt. Durch die Satzung des Versicherungsträgers kann auch eine halbjährliche oder jährliche Vorschreibung der Beiträge für die gemäß § 3 Abs. 1 Z. 1 Pflichtversicherten vorgesehen werden, wenn dies der Verwaltungsvereinfachung dient und mit den wirtschaftlichen Interessen der Versicherten vereinbar ist. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden (§ 23 Abs. 4) vorgeschrieben, sind sie mit Ablauf des Monates fällig, das der Vorschreibung folgt. Beiträge für Einnahmen auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz sind am Ende des Kalendermonates, in dem die Vorschreibung erfolgt, fällig. Die Vorschreibung der Beiträge hat spätestens mit der dritten Quartalsvorschreibung in dem dem jeweiligen Beitragsjahr folgenden Jahr zu erfolgen.
 (2) Die Beiträge gemäß Abs. 1 schulden zur ungeteilten Hand die Personen, die auf ihre Rechnung und Gefahr den land(forst)wirtschaftlichen Betrieb führen oder auf deren Rechnung und Gefahr der Betrieb geführt wird, in den Fällen einer Pflichtversicherung nach § 2 Abs. 1 Z 1a die unbeschränkt haftenden GesellschafterInnen, in den Fällen des § 2 Abs. 5 und § 3 Abs. 3 die Verlassenschaft. Die Beiträge sind auf Gefahr und Kosten des Beitragschuldners (der Beitragschuldner) an den Versicherungsträger unaufgefordert einzuzahlen. Die Beiträge zur Krankenversicherung und zur Pensionsversicherung bilden mit den Beiträgen zur Unfallversicherung der Bauern eine einheitliche Schuld. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
 (3) Die Beiträge zur Weiterversicherung und zur Selbstversicherung sind zu Beginn eines jeden Kalendermonates fällig. Sie sind zum Fälligkeitstermin an den Versicherungsträger einzuzahlen.
+(3a) Bezieher/innen einer beitragspflichtigen ausländischen Rente (§ 26a) schulden die von dieser Rente nach § 26a Abs. 4 und 5 zu entrichtenden Beiträge selbst und haben diese auf ihre Gefahr und Kosten selbst einzuzahlen.
 (4) Die Bestimmungen über Eintreibung und Sicherung, Haftung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Beitragszuschläge und Verwaltungskostenersätze.
 
 ## § 33a
@@ -956,7 +957,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 § 55. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person. Dies gilt nicht für nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40120837","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 56","id":"NOR40130042","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 56. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -2214,7 +2215,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40105015","since":"2008-11-01","amended_by":"BGBl. I Nr. 14/2009"} -->
+<!-- {"label":"§ 136","id":"NOR40134377","since":"2011-07-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 136. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
