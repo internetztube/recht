@@ -2384,17 +2384,17 @@ Betrifft der Versteigerungsantrag das Recht zur Gewinnung von Erdharzen oder weg
 Nebst den im §. 133, Z. 1 und 2 geforderten Bescheinigungen ist in diesem Falle ein mit dem Datum seiner Ausfertigung versehener amtlicher Auszug aus dem Naphthabuche beizubringen, aus dem sich der letzte Stand dieses Buches in Ansehung des zu verssteigernden Gewinnungsrechtes ergibt.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR40041571","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 249","id":"NOR40124512","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Zweiter Titel.
-Execution auf das bewegliche Vermögen.
-Erste Abtheilung.
-Execution auf körperliche Sachen.
-§. 249.
+**Zweiter Titel.**
+**Execution auf das bewegliche Vermögen.**
+**Erste Abtheilung.**
+**Execution auf körperliche Sachen.**
+**§. 249.**
 (1) Die Execution auf bewegliche körperliche Sachen erfolgt durch Pfändung und Verkauf derselben.
 (2) Der Vollzugsauftrag umfasst auch den Auftrag zur Aufnahme eines Vermögensverzeichnisses.
 (2a) Werden Gegenstände außerhalb des Sprengels des Exekutionsgerichts gepfändet oder wird dort ein Vermögensverzeichnis aufgenommen, so hat das Gericht seine Unzuständigkeit auszusprechen und das Verfahren dem zuständigen Exekutionsgericht zu überweisen.
-(3) Im vereinfachten Bewilligungsverfahren dürfen Vollzugshandlungen frühestens 14 Tage nach Zustellung der Bewilligung der Exekution vorgenommen werden. Sonst ist der Beschluß, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten erst bei Vornahme der Pfändung zuzustellen.
+(3) Im vereinfachten Bewilligungsverfahren dürfen Vollzugshandlungen frühestens 14 Tage nach Zustellung der Bewilligung der Exekution vorgenommen werden. Übersteigt die im vereinfachten Bewilligungsverfahren hereinzubringende Forderung an Kapital nicht 500 Euro und ist die Zahlung der hereinzubringenden Forderung aufgrund der Zustellung der Exekutionsbewilligung nicht zu erwarten, so kann der Beschluss, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten bei Vornahme der Pfändung zugestellt werden; Vollzugshandlungen können zugleich mit Zustellung der Bewilligung der Exekution vorgenommen werden. Ist die Exekution nicht im vereinfachten Bewilligungsverfahren bewilligt worden, so ist der Beschluss, durch welchen die Pfändung bewilligt wurde, dem Verpflichteten erst bei Vornahme der Pfändung zuzustellen.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR40021412","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->

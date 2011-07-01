@@ -200,13 +200,13 @@ language_status: "official"
 (2) Das Bundeseinigungsamt hat dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) mit Angabe der Nummer und des Datums der Kundmachung im Bundesgesetzblatt II und der Katasterzahl zu übermitteln sowie das Erlöschen einer Satzung bekannt zu geben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12096990","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
+<!-- {"label":"§ 22","id":"NOR40124819","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **3. HAUPTSTÜCK**
 **DER MINDESTLOHNTARIF**
 **Begriff und Voraussetzungen**
-§22. (1) Das Bundeseinigungsamt hat auf Antrag einer kollektivvertragsfähigen Körperschaft der Arbeitnehmer bei Vorliegen der im Abs.3 angeführten Voraussetzungen Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen festzusetzen. Die in der Erklärung festgesetzten Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen werden als Mindestlohntarif bezeichnet.
-(2) Für Arbeitnehmer, die dem Hausbesorgergesetz, BGBl. Nr.16/1970, in der jeweils geltenden Fassung unterliegen, dürfen Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen nur insoweit festgesetzt werden, als es sich um das anderweitige Entgelt gemäß §12 des Hausbesorgergesetzes handelt.
+§ 22. (1) Das Bundeseinigungsamt hat auf Antrag einer kollektivvertragsfähigen Körperschaft der Arbeitnehmer bei Vorliegen der im Abs. 3 angeführten Voraussetzungen Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen festzusetzen. Die in der Erklärung festgesetzten Mindestentgelte und Mindestbeträge für den Ersatz von Auslagen werden als Mindestlohntarif bezeichnet.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
 (3) Ein Mindestlohntarif darf nur für Gruppen von Arbeitnehmern festgesetzt werden, für die ein Kollektivvertrag nicht abgeschlossen werden kann,
 - 1. weil kollektivvertragsfähige Körperschaften auf Arbeitgeberseite nicht bestehen und
 - 2. sofern eine Regelung von Mindestentgelten und Mindestbeträgen für den Ersatz von Auslagen durch die Erklärung eines Kollektivvertrages zur Satzung nicht erfolgt ist.

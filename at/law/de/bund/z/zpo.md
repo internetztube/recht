@@ -397,12 +397,13 @@ Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung 
 (2) Außer diesen Fällen sind die Kosten gegenseitig aufzuheben.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12020184","since":"1898-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40124561","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§. 52.
-(1) In jedem Urtheile und in den Beschlüssen, welche eine Streitsache für die Instanz vollständig erledigen, ist auch über die Verpflichtung zum Kostenersatze zu entscheiden. In anderen Beschlüssen kann über den Ersatz der Kosten nur insoweit erkannt werden, als die Ersatzpflicht von dem Ausgange der Hauptsache unabhängig ist.
-(2) Ist das Gericht bei Erlassung eines Theilurtheiles nicht in der Lage, hinsichtlich des abgeurtheilten Anspruches oder Theilanspruches zugleich über die Kosten zu entscheiden, so ist im Urtheile auszusprechen, inwieferne eine solche Entscheidung noch einem weiteren Urtheile vorbehalten bleibt.
-(3) Über die Verpflichtung zum Kostenersatze ist auch ohne einen bezüglichen Parteiantrag zu entscheiden, sofern nur das Kostenverzeichnis rechtzeitig vorgelegt wurde (§. 54).
+§ 52. (1) In jedem Urteil und in den Beschlüssen, welche eine Streitsache für die Instanz vollständig erledigen, ist auch über die Verpflichtung zum Kostenersatz zu entscheiden, sofern das Gericht nicht die Kostenentscheidung bis zur rechtskräftigen Erledigung der Streitsache vorbehält. Ein solcher Vorbehalt kann nicht angefochten werden. In anderen Beschlüssen kann über den Ersatz der Kosten nur insoweit erkannt werden, als die Ersatzpflicht vom Ausgang der Hauptsache unabhängig ist.
+(2) Ein Vorbehalt der Kostenentscheidung nach Abs. 1 ist nur zulässig, wenn die Entscheidung durch ein Rechtsmittel angefochten werden kann und wenn dies aufgrund der Komplexität der zu treffenden Kostenentscheidung aus Gründen der Verfahrensökonomie zweckmäßig ist. Bei Erlassung eines Zahlungsbefehls, eines Wechselzahlungsauftrags oder eines Versäumungs-, Verzichts- oder Anerkenntnisurteils ist ein Vorbehalt der Kostenentscheidung jedenfalls unzulässig.
+(3) Hat ein Gericht die Kostenentscheidung vorbehalten, so ist im weiteren Rechtsgang keine Kostenentscheidung zu treffen. Über die Verpflichtung zum Kostenersatz für das gesamte Verfahren entscheidet das Gericht erster Instanz nach rechtskräftiger Erledigung der Streitsache.
+(4) Ist das Gericht bei Erlassung eines Teilurteils nicht in der Lage, hinsichtlich des abgeurteilten Anspruchs oder Teilanspruchs zugleich über die Kosten zu entscheiden, so ist im Urteil auszusprechen, inwiefern eine solche Entscheidung noch einem weiteren Urteil vorbehalten bleibt.
+(5) Über die Verpflichtung zum Kostenersatz ist von Amts wegen zu entscheiden, wenn rechtzeitig ein Kostenverzeichnis gelegt wurde.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12020185","since":"1898-01-01"} -->
@@ -714,6 +715,12 @@ Ein die Stelle des Schriftsatzes versehendes protokollarisches Anbringen ist nac
 **§. 86.**
 Gegen eine Partei, welche die dem Gerichte schuldige Achtung in einem Schriftsatze durch beleidigende Ausfälle verletzt oder welche in einem Schriftsatze den Gegner, einen Vertreter, Bevollmächtigten, Zeugen oder Sachverständigen beleidigt, kann unbeschadet der deshalb etwa eintretenden strafgerichtlichen Verfolgung vom Gerichte eine Ordnungsstrafe verhängt werden.
 
+## § 86a
+<!-- {"label":"§ 86a","id":"NOR40124577","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+§ 86a. (1) Enthält ein Schriftsatz beleidigende Äußerungen im Sinn des § 86, so ist er, wenn ein Verbesserungsversuch erfolglos geblieben ist, vom Gericht als nicht zur ordnungsmäßigen geschäftlichen Behandlung geeignet zurückzuweisen. Jeden weiteren Schriftsatz dieser Partei, der einen solchen Mangel aufweist, kann das Gericht ohne inhaltliche Behandlung zu den Akten nehmen; ein Verbesserungsversuch ist nicht erforderlich. Dies ist in einem Aktenvermerk festzuhalten; es hat keine beschlussmäßige Entscheidung darüber zu ergehen. Auf diese Rechtsfolge ist im Verbesserungsauftrag hinzuweisen.
+(2) Besteht ein Schriftsatz aus verworrenen, unklaren, sinn- oder zwecklosen Ausführungen und lässt er das Begehren nicht erkennen, oder erschöpft er sich in der Wiederholung bereits erledigter Streitpunkte oder schon vorgebrachter Behauptungen, so ist er ohne Verbesserungsversuch zurückzuweisen. Abs. 1 zweiter bis vierter Satz sind mit der Maßgabe sinngemäß anzuwenden, dass der Hinweis in den Zurückweisungsbeschluss aufzunehmen ist.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40124563","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
@@ -747,6 +754,12 @@ Die Bestimmung der Zustellungsart obliegt dem Gerichte, dessen Urtheile, Beschl�
 
 **§. 91.**
 Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Personen (Zustellungsorgane) zur Beschwerde Anlass gibt, so hat der Vorsitzende des Senates, der mit der Aufsicht über die Gerichtskanzlei betraute Richter oder der Gerichtsvorsteher, sobald er hievon Kenntnis erlangt, das Geeignete zu veranlassen, um Abhilfe zu gewähren. Der Beschwerdegrund kann mündlich angezeigt werden.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR40124578","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+§ 92. (1) Kann die Zustellung der Klage an eine im Firmenbuch eingetragene juristische Person an der im Firmenbuch als für Zustellungen maßgeblich eingetragenen Geschäftsanschrift (§ 3 Abs. 1 Z 4 und 6 FBG) nicht bewirkt werden, weil dort keine Abgabestelle besteht, gibt die klagende Partei keine andere Abgabestelle bekannt und ist auch dem Gericht ohne Ermittlungen keine andere Abgabestelle bekannt, so hat auf Antrag der klagenden Partei die Zustellung ohne Bestellung eines Kurators durch Aufnahme einer Mitteilung in die Ediktsdatei zu erfolgen (§ 115 ZPO). Auf die Rechtsfolge des Abs. 2 ist im Edikt hinzuweisen. Die Zustellung gilt 14 Tage nach der Aufnahme der Mitteilung in die Ediktsdatei als bewirkt.
+(2) Bis dem Gericht eine Abgabestelle bekannt gegeben wird, sind alle weiteren zuzustellenden Schriftstücke bei Gericht zu hinterlegen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40106057","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -3401,7 +3414,7 @@ Die Berufungsschrift muss nebst den allgemeinen Erfordernissen eines vorbereiten
 (4) Von der Einbringung der Berufungsbeantwortung ist der Berufungswerber durch Übersendung einer Ausfertigung derselben zu verständigen.
 
 ## § 469
-<!-- {"label":"§ 469","id":"NOR40124571","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 469","id":"NOR40124581","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 §. 469.
 (1) Nach rechtzeitigem Einlangen der Berufungsbeantwortung oder nach fruchtlosem Ablauf der hiefür offenstehenden Frist hat das Prozeßgericht erster Instanz dem Berufungsgericht die Berufungsschrift und die etwa eingelangte Berufungsbeantwortung mit allen den Rechtsstreit betreffenden Prozeßakten und besonders mit den Ausweisen über die Zustellung des Urteils und der Berufungsschrift vorzulegen. Gibt der Inhalt der Berufungsschrift oder der Berufungsbeantwortung zu einer Erledigung des Prozeßgerichtes erster Instanz Anlaß, so ist diese vorher zu treffen; werden Zustellmängel behauptet, so sind vorher die notwendigen Erhebungen durchzuführen.
