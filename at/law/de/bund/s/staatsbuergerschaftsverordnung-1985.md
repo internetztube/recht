@@ -309,7 +309,7 @@ der Tag des Staatsbürgerschaftserwerbes;
 § 24. Erhält die Evidenzstelle Kenntnis von einem Bescheid, mit dem der Erwerb oder Besitz der Staatsbürgerschaft festgestellt worden ist, oder von einem Bescheid, mit dem nach § 8 Abs. 1 oder § 9 des Staatsbürgerschaftsgesetzes 1949 oder § 28 StbG die Beibehaltung der Staatsbürgerschaft bewilligt worden ist, so hat sie die Behörde, die den Bescheid erlassen hat, sowie das Datum, die Geschäftszahl und den wesentlichen Inhalt des Bescheides in der Staatsbürgerschaftsevidenz anzumerken. Gleiches gilt für Bestätigungen über den Erwerb oder den Besitz der Staatsbürgerschaft.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40116163","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40129215","since":"2011-07-01","amended_by":"BGBl. II Nr. 184/2011"} -->
 
 **Zu § 52 Abs. 1 lit. a StbG**
 § 25. (1) Die Evidenzstelle hat in der Staatsbürgerschaftsevidenz festzuhalten, wodurch die betroffene Person die Staatsbürgerschaft verloren hat oder doch verloren haben könnte. Insbesondere ist bei folgenden Verlustgründen anzumerken:
@@ -320,7 +320,7 @@ gegebenenfalls die Umstände, auf Grund deren die Evidenzstelle als erwiesen ang
 die Personaldaten des Ehemannes beziehungsweise des maßgebenden ehelichen Elternteiles (Wahlelternteiles), der unehelichen Mutter oder gegebenenfalls des unehelichen Vaters;
 die nach der Z 1 erforderlichen Angaben über den maßgebenden Ehe- oder Elternteil (Wahlelternteil);
 gegebenenfalls die Umstände, auf Grund deren die Evidenzstelle als erwiesen angenommen hat, daß der Minderjährige, der das 14. Lebensjahr vollendet hat, vor dem Erwerb der fremden Staatsangehörigkeit diesem ausdrücklich zugestimmt hat;
-3. Eintritt in den öffentlichen Dienst eines fremden Staates vor dem 1. Juli 1966 und Eintritt in den Militärdienst eines fremden Staates:
+3. Eintritt in den öffentlichen Dienst eines fremden Staates vor dem 1. Juli 1966 und Eintritt in den Militärdienst eines fremden Staates vor dem 1. Juli 2011:
 der fremde Staat und womöglich der Eintrittstag sowie die fremde Dienststelle;
 4. Legitimation vor dem 1. September 1983:
 die Personaldaten und die Staatsangehörigkeit des Vaters;
@@ -431,10 +431,10 @@ der Zeitpunkt der Wirksamkeit.
 (5) Betrifft eine Bestätigung mehrere Personen, so hat die Mitteilung gegebenenfalls an jede der Evidenzstellen zu ergehen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40116175","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40129216","since":"2011-07-01","amended_by":"BGBl. II Nr. 184/2011"} -->
 
-**Zu § 53 Z 5 lit. a und lit. c bis e sowie Z 6 StbG**
-§ 37. Die Mitteilung hat soweit wie möglich alle Angaben zu enthalten, welche die Evidenzstelle nach § 9 und – je nach der Art der Mitteilung – nach den im Folgenden genannten Verordnungsstellen benötigt, und zwar bei einer Mitteilung gemäß § 53 Z 5 lit. a StbG nach § 18 Z 7 lit. a oder lit. b beziehungsweise § 23; § 53 Z 5 lit. c StbG nach § 18 Z 8 lit. a oder lit. b; die Angaben nach § 18 Z 8 lit. b haben außerdem die Anschrift des Legitimierten und seines gesetzlichen Vertreters zu enthalten; § 53 Z 5 lit. d StbG nach § 30 Abs. 1 Z 1 bis 4 und Abs. 2; § 53 Z 5 lit. e StbG nach § 32; § 53 Z 6 StbG nach § 18 Z 11.
+**Zu § 53 Z 5 lit. a und lit. c bis e StbG**
+§ 37. Die Mitteilung hat soweit wie möglich alle Angaben zu enthalten, welche die Evidenzstelle nach § 9 und – je nach der Art der Mitteilung – nach den im Folgenden genannten Verordnungsstellen benötigt, und zwar bei einer Mitteilung gemäß § 53 Z 5 lit. a StbG nach § 18 Z 7 lit. a oder lit. b beziehungsweise § 23; § 53 Z 5 lit. c StbG nach § 18 Z 8 lit. a oder lit. b; die Angaben nach § 18 Z 8 lit. b haben außerdem die Anschrift des Legitimierten und seines gesetzlichen Vertreters zu enthalten; § 53 Z 5 lit. d StbG nach § 30 Abs. 1 Z 1 bis 4 und Abs. 2; § 53 Z 5 lit. e StbG nach § 32.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40116176","since":"2010-01-02","amended_by":"BGBl. II Nr. 3/2010"} -->
