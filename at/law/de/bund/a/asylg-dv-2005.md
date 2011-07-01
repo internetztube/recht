@@ -21,10 +21,10 @@ language_status: "official"
 (3) Bezieht sich das Familienverfahren auf einen eingetragenen Partner (§ 2 Abs. 1 Z 22 AsylG 2005), ist das Befragungsformular gemäß Abs. 1 in den relevanten Textpassagen formlos anzupassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40073002","since":"2006-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40129277","since":"2011-07-01","amended_by":"BGBl. II Nr. 183/2011"} -->
 
 **Verfahrenskarte, Aufenthaltsberechtigungskarte und Karte für subsidiär Schutzberechtigte**
-§ 2. (1) Verfahrenskarten werden als Karten auf Kunststoffbasis nach den Mustern der Anlage B ausgestellt. Die Verfahrenskarten enthalten neben den in § 50 AsylG 2005 bezeichneten Daten die Aktenzahl des jeweiligen Asylverfahrens (AIS-Zahl), die Staatsangehörigkeit sowie die Unterschrift des jeweiligen Inhabers. Ist der Inhaber nur örtlich beschränkt geduldet, ist das Gebiet, in dem er geduldet ist, auf der Karte zu vermerken. Allfällige weitere Auflagen nach § 62 Abs. 5 FPG sind auf der Rückseite ersichtlich zu machen.
+§ 2. (1) Verfahrenskarten werden als Karten auf Kunststoffbasis nach den Mustern der Anlage B ausgestellt. Die Verfahrenskarten enthalten neben den in § 50 AsylG 2005 bezeichneten Daten die Aktenzahl des jeweiligen Asylverfahrens (AIS-Zahl), die Staatsangehörigkeit sowie die Unterschrift des jeweiligen Inhabers. Ist der Inhaber nur örtlich beschränkt geduldet, ist das Gebiet, in dem er geduldet ist, auf der Karte zu vermerken. Allfällige weitere Auflagen nach § 54 Abs. 4 Z 1 FPG sind auf der Rückseite ersichtlich zu machen.
 (2) Aufenthaltsberechtigungskarten werden als Karten auf Kunststoffbasis nach dem Muster der Anlage C ausgestellt. Die Aufenthaltsberechtigungskarten enthalten neben den in § 51 AsylG 2005 bezeichneten Daten die Aktenzahl des jeweiligen Asylverfahrens (AIS-Zahl).
 (3) Karten für subsidiär Schutzberechtigte werden als Karten auf Kunststoffbasis nach dem Muster der Anlage D ausgestellt. Die Karten für subsidiär Schutzberechtigte enthalten neben den in § 52 AsylG 2005 bezeichneten Daten die Aktenzahl des jeweiligen Asylverfahrens (AIS-Zahl). Darüber hinaus ist auf der Karte das Datum einzutragen, an dem die Aufenthaltsberechtigung des Karteninhabers nach § 8 Abs. 4 AsylG 2005 endet.
 (4) Die Karten gemäß Abs. 1 bis 3 sind 86 x 54 mm groß. Auf der Rückseite der Karten nach Abs. 1 bis 3 ist eine Kartennummer, die sich aus der AIS-Zahl, einer die Dokumentenart bezeichnende Nummer, einer die jeweilige Karte individualisierenden Zahl und einer Kontrollzahl zusammensetzt, anzubringen.
@@ -67,18 +67,21 @@ language_status: "official"
 (Anm.: Anlage A ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40114217","since":"2010-01-01","amended_by":"BGBl. II Nr. 496/2009"} -->
+<!-- {"label":"Anl. 2","id":"NOR40129279","since":"2011-07-01","amended_by":"BGBl. II Nr. 183/2011"} -->
 
 **Anlage B**
+**Verfahrenskarte während des Zulassungsverfahrens gemäß § 15 Abs. 3a AsylG 2005**
+**Vorderseite und Rückseite**
+/Dokumente/Bundesnormen/NOR40129279/image001.jpg
 **Verfahrenskarte während des Zulassungsverfahrens mit Gebietsbeschränkung**
 **Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40114217/image001.png
+/Dokumente/Bundesnormen/NOR40129279/image002.jpg
 **Verfahrenskarte während des Zulassungsverfahrens ohne Gebietsbeschränkung**
 **Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40114217/image002.png
-**Verfahrenskarte nach Entzug des Aufenthaltsrechts gemäß § 62 FPG**
+/Dokumente/Bundesnormen/NOR40129279/image003.jpg
+**Verfahrenskarte nach Entzug des Aufenthaltsrechts gemäß § 54 FPG**
 **Vorderseite und Rückseite**
-/Dokumente/Bundesnormen/NOR40114217/image003.png
+/Dokumente/Bundesnormen/NOR40129279/image004.jpg
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40073009","since":"2006-01-01"} -->
