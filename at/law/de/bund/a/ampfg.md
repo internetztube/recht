@@ -13,26 +13,26 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40124843","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40128675","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
 - 1. den Beiträgen der Dienstgeber und Versicherten gemäß § 2 in Verbindung mit § 3,
-- 2. vom Bundesminister für Wirtschaft und Arbeit bereitgestellten Mitteln des Europäischen Sozialfonds für Gemeinschaftsinitiativen,
+- 2. vom Bundesminister für Arbeit, Soziales und Konsumentenschutz bereitgestellten Mitteln des Europäischen Sozialfonds für Gemeinschaftsinitiativen,
 - 3. den Beiträgen der Dienstgeber gemäß den §§ 5b und 5c,
 - 4. einem Beitrag der Bauarbeiter-Urlaubs- und Abfertigungskasse gemäß § 13j Abs. 3 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972,
 - 5. sonstigen bundesgesetzlich vorgesehenen Beiträgen und
 - 6. sonstigen zur Verfügung gestellten Mitteln sind die Ausgaben gemäß Abs. 2 zu bestreiten.
 (2) Die Einnahmen gemäß Abs. 1 sind für folgende Ausgaben zu verwenden:
 - 1. für die Abgeltung der Personal- und Sachausgaben des Arbeitsmarktservice [§ 41 Abs. 1 des Arbeitsmarktservicegesetzes (AMSG)], BGBl. Nr. 313/1994,
-- 2. für finanzielle Leistungen gemäß dem 2. Teil, 3. Hauptstück AMSG und gemäß den §§ 19c und 19e des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969,
+- 2. für finanzielle Leistungen gemäß dem 2. Teil, 3. Hauptstück AMSG,
 - 3. für Leistungen nach dem AlVG,
 - 4. für Leistungen nach dem Sonderunterstützungsgesetz (SUG), BGBl. Nr. 642/1973,
 - 5. für Kurzarbeitsbeihilfen nach dem Arbeitsmarktförderungsgesetz (AMFG), BGBl. Nr. 31/1969,
 - 6. für Kostenersätze für die Durchführung und Auswertung statistischer Erhebungen über Arbeitskräfte,
 - 7. für Leistungen gemäß § 447g Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955,
 - 8. für Ersatzleistungen an das Arbeitsmarktservice gemäß § 48 Abs. 5 AMSG,
-- 9. für Aufwendungen des Bundesministers für Wirtschaft und Arbeit gemäß § 59 AMSG bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
+- 9. für Aufwendungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz gemäß § 59 AMSG bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
 - 10. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz (BSchEG), BGBl. Nr. 129/1957,
 - 11. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 1,
 - 12. für die Abgeltung der Personal- und Sachaufwendungen der Versicherungsträger und des Hauptverbandes der Sozialversicherungsträger nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005,
@@ -42,7 +42,7 @@ language_status: "official"
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40108790","since":"2009-09-01","amended_by":"BGBl. I Nr. 90/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40128681","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
 
 **Arbeitslosenversicherungsbeitrag**
 § 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Arbeitslosenversicherungspflicht gemäß § 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) oder der Arbeitslosenversicherung gemäß § 3 AlVG unterliegen, und den Dienstgebern pflichtversicherter Personen eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt 6 vH der Beitragsgrundlage. Die Beitragsgrundlage für Pflichtversicherte entspricht der nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Beitragsgrundlage für gemäß § 3 Abs. 1 AlVG versicherte Personen ist nach Wahl der versicherten Person ein Viertel, die Hälfte oder drei Viertel der Höchstbeitragsgrundlage gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978. Liegt für gemäß § 3 Abs. 8 AlVG versicherte Personen kein Entgelt im Sinne des § 49 ASVG vor, so ist der dreifache Betrag des jeweils gemäß § 44 Abs. 6 lit. c ASVG geltenden Betrages als täglicher Arbeitsverdienst anzunehmen.
@@ -55,7 +55,7 @@ language_status: "official"
 - b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
 - c) für die Zeit einer Arbeitsunterbrechung infolge Urlaubs ohne Entgeltzahlung, solange die Arbeitslosenversicherungspflicht weiter besteht.
 (7) Für Lehrlinge, die in einer Ausbildungseinrichtung gemäß § 8b Abs. 14, § 30 oder § 30b BAG oder § 2 Abs. 4 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 198/1990, ausgebildet werden, ist der Arbeitslosenversicherungsbeitrag aus Mitteln der Gebarung Arbeitsmarktpolitik zu tragen.
-(8) Für Personen, die der Pflichtversicherung unterliegen und das 58. Lebensjahr vollendet haben oder das 57. Lebensjahr vor dem 1. September 2009 vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung des jeweiligen Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen.
+(8) Für Personen, die der Pflichtversicherung unterliegen und das 58. Lebensjahr vor dem 1. Juni 2011 vollendet haben, ist der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung dieses Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen. Ab 1. Jänner 2016 ist für Personen, die der Pflichtversicherung unterliegen und das 58. Lebensjahr vollendet haben, der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung dieses Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen. Ab 1. Jänner 2018 ist für Personen, die der Pflichtversicherung unterliegen und das 57. Lebensjahr vollendet haben, der Arbeitslosenversicherungsbeitrag ab dem Beginn des auf die Erreichung dieses Lebensalters folgenden Kalendermonates aus Mitteln der Arbeitslosenversicherung zu tragen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40099661","since":"2008-07-01","amended_by":"BGBl. I Nr. 84/2008"} -->
@@ -71,10 +71,10 @@ language_status: "official"
 (5) Der durch die Beitragssenkung bedingte Einnahmenentfall in der Gebarung Arbeitsmarktpolitik ist vom Bund zu tragen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12108423","since":"1995-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40128676","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
 
 **Veränderung des Arbeitslosenversicherungsbeitrages**
-§ 3. (1) Der Arbeitslosenversicherungsbeitrag gemäß § 2 Abs. 1 ist durch Verordnung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen
+§ 3. (1) Der Arbeitslosenversicherungsbeitrag gemäß § 2 Abs. 1 ist durch Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen
 - 1. zu erhöhen, wenn die voraussichtlichen Beitragseinnahmen den voraussichtlichen Ausgaben, die aus der gebundenen Gebarung gemäß § 1 zu tragen sind, unter Berücksichtigung anderer Einnahmen und der Kreditmöglichkeiten des Arbeitsmarktservice, nicht entsprechen, wobei bei der Festsetzung des Beitrags von der voraussichtlichen Entwicklung des Arbeitsmarktes auszugehen und der Durchschnitt der Ausgaben der vorvergangenen zwei Jahre zu berücksichtigen ist, oder
 - 2. zu senken, wenn die Arbeitsmarktrücklage des Arbeitsmarktservice (§ 50 des Arbeitsmarktservicegesetzes) die Höhe der durchschnittlichen jährlichen Einnahmen aus den Arbeitslosenversicherungsbeiträgen (Sonderbeiträgen) in den letzten fünf Jahren übersteigt.
 (2) Eine Verordnung gemäß Abs. 1 bedarf der Zustimmung des Hauptausschusses des Nationalrates.
@@ -121,10 +121,10 @@ language_status: "official"
 § 8. Soweit in diesem Gesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12108429","since":"1995-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40128677","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
 
 **Vollziehung**
-§ 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
+§ 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40128678","since":"2011-05-24","amended_by":"BGBl. I Nr. 39/2011"} -->
@@ -194,3 +194,17 @@ language_status: "official"
 
 **Finanzielle Bedeckung von Aktivierungsbeihilfen und Beihilfen bei Kurzarbeit**
 § 13. In den Jahren 2011 bis 2014 sind Ausgaben für Aktivierungsbeihilfen gemäß § 37d AMSG jeweils bis zu einer Obergrenze von 56 Mio. € und Ausgaben für Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG wie Ausgaben nach dem AlVG zu behandeln.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40128679","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
+
+**Überweisung an den Insolvenz-Entgelt-Fonds**
+§ 14. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat dem Insolvenz-Entgelt-Fonds als vorübergehenden Beitrag zur Erfüllung seiner Verpflichtungen in den Jahren 2011 bis 2015 Mittel aus der Gebarung Arbeitsmarktpolitik im Ausmaß von jeweils 41 vH der auf Grund der Neuregelung des § 2 Abs. 8 erzielten zusätzlichen Mehreinnahmen zur Verfügung zu stellen.
+(2) Die betreffenden Mittel sind jeweils im Dezember zu akontieren und im darauf folgenden September auf der Grundlage einer gesonderten Berechnung des Hauptverbandes der österreichischen Sozialversicherungsträger abzurechnen. Die Differenz zwischen der Akontierung und den tatsächlichen bei der Abrechnung festgestellten Einnahmen ist mit der jeweils nächstfolgenden Akontierung gegen zu rechnen. Forderungen oder Verbindlichkeiten des Bundes gegenüber dem Insolvenz-Entgelt-Fonds, die sich aus der Abrechnung für 2015 ergeben, sind unverzüglich zu berichtigen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40128680","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
+
+**Zuführung an die Arbeitsmarktrücklage**
+§ 15. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat zur Sicherstellung der Finanzierung besonderer arbeitsmarktpolitischer Projekte insbesondere für Jugendliche, Frauen und Ältere in den Jahren 2011 bis 2015 Mittel im Ausmaß von jeweils 41 vH der auf Grund der Neuregelung des § 2 Abs. 8 erzielten zusätzlichen Mehreinnahmen der Arbeitsmarktrücklage gemäß § 50 AMSG zur Verfügung zu stellen.
+(2) Die betreffenden Mittel sind jeweils im Dezember zu akontieren und im darauf folgenden September auf der Grundlage einer gesonderten Berechnung des Hauptverbandes der österreichischen Sozialversicherungsträger abzurechnen. Die Differenz zwischen der Akontierung und den tatsächlichen bei der Abrechnung festgestellten Einnahmen ist mit der jeweils nächstfolgenden Akontierung gegen zu rechnen. Über- oder Unterdotierungen der Arbeitsmarktrücklage, die sich aus der Abrechnung für das Jahr 2015 ergeben, sind unverzüglich zu berichtigen.
