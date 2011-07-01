@@ -3416,9 +3416,10 @@ Die Berufungsschrift muss nebst den allgemeinen Erfordernissen eines vorbereiten
 ## § 469
 <!-- {"label":"§ 469","id":"NOR40124581","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§. 469.
+**§. 469.**
 (1) Nach rechtzeitigem Einlangen der Berufungsbeantwortung oder nach fruchtlosem Ablauf der hiefür offenstehenden Frist hat das Prozeßgericht erster Instanz dem Berufungsgericht die Berufungsschrift und die etwa eingelangte Berufungsbeantwortung mit allen den Rechtsstreit betreffenden Prozeßakten und besonders mit den Ausweisen über die Zustellung des Urteils und der Berufungsschrift vorzulegen. Gibt der Inhalt der Berufungsschrift oder der Berufungsbeantwortung zu einer Erledigung des Prozeßgerichtes erster Instanz Anlaß, so ist diese vorher zu treffen; werden Zustellmängel behauptet, so sind vorher die notwendigen Erhebungen durchzuführen.
 (2) Wurde der Rechtsstreit durch das angefochtene Urtheil nicht vollständig erledigt und soll die Verhandlung über die noch unerledigten Punkte während des Berufungsverfahrens fortgesetzt werden, so sind dem Berufungsgerichte amtliche Abschriften der auf den Gegenstand des Berufungsverfahrens bezüglichen Theile derjenigen Processacten vorzulegen, welche zugleich für das Verfahren in erster Instanz benöthigt werden.
+(3) Richtet sich eine auf den Nichtigkeitsgrund des § 477 Abs. 1 Z 4 gestützte Berufung gegen ein Versäumungsurteil (§ 396), so kann das Gericht, dessen Urteil angefochten wird, der Berufung selbst stattgeben. Gegen die Entscheidung ist ein Rechtsmittel nicht zulässig.
 
 ## § 470
 <!-- {"label":"§ 470","id":"NOR40105051","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
