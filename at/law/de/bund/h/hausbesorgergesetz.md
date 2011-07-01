@@ -72,45 +72,45 @@ language_status: "official"
 § 6. Der Hausbesorger ist zur Verschwiegenheit über die Privat- und Familienverhältnisse der Hausbewohner verpflichtet und darf hierüber nur behördlichen Organen, die sich als solche ausweisen, und in den Fällen des § 3 auch dem Hauseigentümer Auskunft geben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12096143","since":"1970-07-01","amended_by":"BGBl. Nr. 314/1971"} -->
+<!-- {"label":"§ 7","id":"NOR40124800","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Entgelt**
-§7. (1) Der Hauseigentümer hat an den Hausbesorger für die nach den §§3 und 4 Abs.1 zu erbringenden Dienstleistungen ein angemessenes Entgelt monatlich im nachhinein zu leisten.
-(2) Ferner gebührt dem Hausbesorger ein Urlaubszuschuß in der Höhe des für den Monat Mai gebührenden Entgelts und eine Weihnachtsremuneration in der Höhe des für den Monat November gebührenden Entgelts. Der Urlaubszuschuß ist bei Antritt des Urlaubes, spätestens jedoch bis zum 30.Juni, die Weihnachtsremuneration spätestens bis zum 30.November eines jeden Jahres auszuzahlen. Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so gebühren dem Hausbesorger Urlaubszuschuß und Weihnachtsremuneration, entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit, anteilsmäßig.
+§ 7. (1) Der Hauseigentümer hat an den Hausbesorger für die nach den §§ 3 und 4 Abs. 1 zu erbringenden Dienstleistungen ein angemessenes Entgelt monatlich im nachhinein zu leisten.
+(2) Ferner gebührt dem Hausbesorger ein Urlaubszuschuß in der Höhe des für den Monat Mai gebührenden Entgelts und eine Weihnachtsremuneration in der Höhe des für den Monat November gebührenden Entgelts. Der Urlaubszuschuß ist bei Antritt des Urlaubes, spätestens jedoch bis zum 30. Juni, die Weihnachtsremuneration spätestens bis zum 30. November eines jeden Jahres auszuzahlen. Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so gebühren dem Hausbesorger Urlaubszuschuß und Weihnachtsremuneration, entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit, anteilsmäßig.
 (3) Dem Hausbesorger ist eine Abrechnung, aus der die Berechnung und Höhe des monatlichen Bruttoentgeltes sowie die Abzüge zu ersehen sind, insbesondere dann auszuhändigen, wenn sich die Höhe des Brutto- oder Nettoentgelts ändert.
-(4) Der Landeshauptmann hat durch Verordnung die Höhe des Entgeltes gemäß Abs.1 für die Dienstleistungen gemäß den §§3 und 4 Abs.1 unter vergleichsweiser Heranziehung kollektivvertraglicher Lohnbestimmungen für im wesentlichen gleichartige Arbeitsverrichtungen zu regeln.
-(5) In dieser Verordnung ist festzusetzen, welche Beträge (Entgeltanteile) zu bezahlen sind:
+(4) Das Bundeseinigungsamt hat auf Antrag einer kollektivvertragsfähigen Körperschaft der Arbeitnehmer durch Mindestlohntarif die Höhe des Entgeltes gemäß Abs. 1 für die Dienstleistungen gemäß den §§ 3 und 4 Abs. 1 unter vergleichsweiser Heranziehung kollektivvertraglicher Lohnbestimmungen für im wesentlichen gleichartige Arbeitsverrichtungen zu regeln.
+(5) In diesem Mindestlohntarif ist festzusetzen, welche Beträge (Entgeltanteile) zu bezahlen sind:
 - a) für Wohnungen und
 - b) für andere Räumlichkeiten
-- c) für das Reinigen der Gehsteige und deren Bestreuung bei Glatteis nach §4 Abs.1 Z1 lit.e.
+- c) für das Reinigen der Gehsteige und deren Bestreuung bei Glatteis nach § 4 Abs. 1 Z 1 lit. e.
 (6) Die Entgeltanteile für Wohnungen und für andere Räumlichkeiten sind nach deren Nutzflächenausmaß, der Entgeltanteil für das Reinigen der Gehsteige und deren Bestreuung bei Glatteis pro m2 der zu reinigenden Flächen, in monatlich gleicher Höhe festzusetzen.
-(7) Ändert der Landeshauptmann durch eine spätere Verordnung die gemäß Abs.5 festgesetzten Beträge ab, so ist das Ausmaß dieser Abänderung überdies durch einen auf die abgeänderten Beträge bezogenen Hundertsatz anzugeben.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12096144","since":"1970-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40124801","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Materialkostenersatz**
-§8. Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten gemäß §4 Abs.1 Z1 lit.a bis d erforderlichen Materialien hat der Landeshauptmann durch Verordnung eine angemessene Vergütung (Materialkostenersatz) in Form eines monatlichen Zuschlages zu dem Entgelt gemäß §7 Abs.5 lit.a und b festzusetzen, den der Hauseigentümer an den Hausbesorger monatlich im nachhinein zu leisten hat. Dieser Zuschlag ist kein Bestandteil des Entgeltes.
+§ 8. Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten gemäß § 4 Abs. 1 Z 1 lit. a bis d erforderlichen Materialien hat das Bundeseinigungsamt auf Antrag einer kollektivvertragsfähigen Körperschaft der Arbeitnehmer durch Mindestlohntarif eine angemessene Vergütung (Materialkostenersatz) in Form eines monatlichen Zuschlages zu dem Entgelt gemäß § 7 Abs. 5 lit. a und b festzusetzen, den der Hauseigentümer an den Hausbesorger monatlich im nachhinein zu leisten hat. Dieser Zuschlag ist kein Bestandteil des Entgeltes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12096146","since":"1970-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40124802","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Sperrgeld**
-§10. (1) Wer in der vorgeschriebenen Sperrzeit die Dienste des Hausbesorgers oder des bestellten Vertreters zum Öffnen des Tores in Anspruch nimmt, hat hiefür an den Hausbesorger bzw. dessen Vertreter ein Sperrgeld zu entrichten.
-(2) Das Ausmaß des Sperrgeldes ist in angemessener Höhe durch Verordnung des Landeshauptmannes unter Bedachtnahme darauf festzusetzen, ob die Inanspruchnahme der Dienste des Hausbesorgers vor oder nach Mitternacht erfolgt.
+§ 10. (1) Wer in der vorgeschriebenen Sperrzeit die Dienste des Hausbesorgers oder des bestellten Vertreters zum Öffnen des Tores in Anspruch nimmt, hat hiefür an den Hausbesorger bzw. dessen Vertreter ein Sperrgeld zu entrichten.
+(2) Das Ausmaß des Sperrgeldes ist in angemessener Höhe durch Mindestlohntarif des Bundeseinigungsamtes auf Antrag einer kollektivvertragsfähigen Körperschaft der Arbeitnehmer unter Bedachtnahme darauf festzusetzen, ob die Inanspruchnahme der Dienste des Hausbesorgers vor oder nach Mitternacht erfolgt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12096147","since":"1970-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40124803","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Mitwirkung der Interessenvertretungen**
-§11. Vor Erlassung von Verordnungen gemäß den §§7 Abs.4, 8 und 10 sind die Interessenvertretungen der Hausbesorger, die Organisationen der Hauseigentümer und der auf Grund eines Vertrages mit diesen zur ständigen Nutzung von Teilen des Hauses berechtigten Personen (Mieter u.dgl.), sofern diesen Organisationen vermöge der Zahl ihrer Mitglieder und des Umfanges ihrer Tätigkeit eine maßgebende Bedeutung zukommt, zu hören. Der Landeshauptmann hat Vorschläge der gesetzlichen Interessenvertretung der Hausbesorger über die gemäß §§7 Abs.4, 8 sowie 10 festzusetzenden Entgelte und Zuschläge entgegenzunehmen und hiezu die Stellungnahme der vorstehend genannten in Betracht kommenden Interessenvertretungen und Organisationen einzuholen.
+§ 11. Vor Erlassung von Mindestlohntarifen gemäß den §§ 7 Abs. 4, 8 und 10 sind die Interessenvertretungen der Hausbesorger, die Organisationen der Hauseigentümer und der auf Grund eines Vertrages mit diesen zur ständigen Nutzung von Teilen des Hauses berechtigten Personen (Mieter u. dgl.), sofern diesen Organisationen vermöge der Zahl ihrer Mitglieder und des Umfanges ihrer Tätigkeit eine maßgebende Bedeutung zukommt, zu hören.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12096148","since":"1970-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40124804","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Anderweitiges Entgelt**
-§12. (1) Das Ausmaß der Entlohnung für andere Dienstleistungen (§4 Abs.3) bleibt einer besonderen Vereinbarung überlassen. Die Bestimmungen des ArbVG betreffend die Erlassung von Mindestlohntarifen, bleiben unberührt.
-(2) In Ermangelung einer Vereinbarung oder Festsetzung durch Mindestlohntarif ist für das Ausmaß der Entlohnung der Ortsgebrauch maßgebend.
+§ 12. (1) Das Ausmaß der Entlohnung für andere Dienstleistungen (§ 4 Abs. 3) bleibt einer besonderen Vereinbarung überlassen. Die Bestimmungen des ArbVG betreffend die Erlassung von Mindestlohntarifen, bleiben unberührt.
+(2) In Ermangelung einer Vereinbarung oder Festsetzung durch Mindestlohntarif ist für das Ausmaß der Entlohnung der Ortsgebrauch maßgebend. Dies gilt auch für das Entgelt nach § 7, den Materialkostenersatz nach § 8 sowie das Sperrgeld nach § 10.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12096149","since":"1970-07-01","amended_by":"BGBl. Nr. 314/1971"} -->
