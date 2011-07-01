@@ -718,7 +718,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 § 34b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40125175","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40125176","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Verzugszinsen**
 § 35. (1) Die Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, mit dem Ablauf des Kalendermonates fällig, für den sie zu leisten sind. Der Beitragsschuldner hat auf seine Gefahr und Kosten die Beiträge an den Versicherungsträger unaufgefordert einzuzahlen. Sie bilden mit den Beiträgen zur Unfallversicherung eine einheitliche Schuld. Soweit der Versicherungsträger Beiträge für die Allgemeine Unfallversicherungsanstalt (§ 250) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Verzugszinsen, sonstigen Nebengebühren (§ 37 Abs. 2), Gerichts- und Justizverwaltungsgebühren sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
@@ -1017,7 +1017,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 § 59. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund des Wehrgesetzes 2001 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person. Dies gilt nicht für nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40120888","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 60","id":"NOR40130038","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 60. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -1025,7 +1025,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 - 2. selbständigen Erwerbstätigkeit der auf den Kalendermonat entfallende Teil der nachgewiesenen Einkünfte aus dieser Tätigkeit. [Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 149 Abs. 5 und 6 entsprechend anzuwenden.]
 [Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, in der am 31. Dezember 2005 geltenden Fassung genannten Bezüge sowie Bezüge nach § 10 Abs. 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, sind dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gleichzuhalten.]
 (Anm.: Gem. Art. 2 Z 12 des SRÄG 2010, BGBl. I Nr. 62/2010, entfällt Abs. 1 zweiter Satz. Gemeint ist der letzte Satz, vgl. dazu die Textgegenüberstellung in den Parlamentarischen Materialien: S. 24.)
-(1a) Dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit nach Abs. 1 sind gleichzuhalten:
+(1a) Dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit nach Abs. 1 sind folgende Bezüge gleichzuhalten, wenn sie 49 % des Ausgangsbetrages nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, übersteigen:
 - 1. Bezüge nach § 1 Abs. 1 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997;
 - 2. Bezüge nach Art. 9 des Beschlusses 2005/684/EG, Euratom, zur Annahme des Abgeordnetenstatuts des Europäischen Parlaments, ABl. Nr. L 262 vom 7.10.2005, S. 1;
 - 3. Bezüge nach § 10 Abs. 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997;
@@ -2313,7 +2313,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40105014","since":"2008-11-01","amended_by":"BGBl. I Nr. 14/2009"} -->
+<!-- {"label":"§ 145","id":"NOR40134334","since":"2011-07-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
