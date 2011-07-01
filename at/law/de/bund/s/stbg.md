@@ -96,7 +96,7 @@ language_status: "official"
 § 9. Der Aufenthalt von Fremden als Träger von Privilegien und Immunitäten (§ 95 FPG), gilt nicht als Niederlassung im Sinne dieses Bundesgesetzes.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40112628","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40128731","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 **Verleihung**
 § 10. (1) Die Staatsbürgerschaft darf einem Fremden, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, nur verliehen werden, wenn
@@ -110,32 +110,32 @@ language_status: "official"
 - 8. er nicht mit fremden Staaten in solchen Beziehungen steht, dass die Verleihung der Staatsbürgerschaft die Interessen der Republik schädigen würde.
 (1a) Eine gemäß Abs. 1 Z 2 oder 3 maßgebliche Verurteilung liegt nicht vor, wenn sie in Strafregisterauskünfte an die Behörde nicht aufgenommen werden darf. Eine gemäß Abs. 1 Z 2 oder 3 maßgebliche Verurteilung liegt vor, wenn sie wegen einer Jugendstraftat erfolgt.
 (2) Die Staatsbürgerschaft darf einem Fremden nicht verliehen werden, wenn
-- 1. bestimmte Tatsachen gemäß § 60 Abs. 2 Z 4, 5, 6, 8, 9, 10, 12, 13 und 14 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, vorliegen; § 60 Abs. 3 FPG gilt;
+- 1. bestimmte Tatsachen gemäß § 53 Abs. 2 Z 2, 3, 5, 8, 9 und Abs. 3 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, vorliegen; § 53 Abs. 5 FPG gilt;
 - 2. er mehr als einmal wegen einer schwerwiegenden Verwaltungsübertretung mit besonderem Unrechtsgehalt, insbesondere wegen § 99 Abs. 1 bis 2 der Straßenverkehrsordnung 1960 (StVO), BGBl. Nr. 159, wegen § 37 Abs. 3 oder 4 des Führerscheingesetzes (FSG), BGBl. I Nr. 120/1997, § 366 Abs. 1 Z 1 i.V.m. Abs. 2 der Gewerbeordnung 1994 (GewO), BGBl. Nr. 194, wegen §§ 81 bis 83 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, oder wegen einer schwerwiegenden Übertretung des Fremdenpolizeigesetzes 2005, des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, des Grenzkontrollgesetzes (GrekoG), BGBl. Nr. 435/1996, oder des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, rechtskräftig bestraft worden ist; § 55 Abs. 1 des Verwaltungsstrafgesetzes (VStG), BGBl. Nr. 52/1991, gilt;
 - 3. gegen ihn ein Verfahren zur Aufenthaltsbeendigung anhängig ist;
-- 4. gegen ihn ein aufrechtes Aufenthaltsverbot gemäß § 60 FPG besteht;
-- 5. gegen ihn ein Aufenthaltsverbot eines anderen EWR-Staates besteht;
-- 6. gegen ihn in den letzten zwölf Monaten eine Ausweisung gemäß § 54 FPG oder § 10 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, rechtskräftig erlassen wurde oder
+- 4. gegen ihn eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder ein aufrechtes Aufenthaltsverbot gemäß §§ 63 oder 67 FPG besteht;
+- 5. gegen ihn eine Rückführungsentscheidung eines anderen EWR-Staates oder der Schweiz besteht;
+- 6. gegen ihn das mit einer Rückkehrentscheidung gemäß § 52 FPG einhergehende Einreiseverbot weiterhin aufrecht ist oder gegen ihn in den letzten 18 Monaten eine Ausweisung gemäß §§ 62 oder 66 FPG oder § 10 Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, rechtskräftig erlassen wurde oder
 - 7. er ein Naheverhältnis zu einer extremistischen oder terroristischen Gruppierung hat und im Hinblick auf deren bestehende Strukturen oder auf zu gewärtigende Entwicklungen in deren Umfeld extremistische oder terroristische Aktivitäten derselben nicht ausgeschlossen werden können.
 (3) Einem Fremden, der eine fremde Staatsangehörigkeit besitzt, darf die Staatsbürgerschaft nicht verliehen werden, wenn er
 - 1. die für das Ausscheiden aus seinem bisherigen Staatsverband erforderlichen Handlungen unterläßt, obwohl ihm diese möglich und zumutbar sind oder
 - 2. auf Grund seines Antrages oder auf andere Weise absichtlich die Beibehaltung seiner bisherigen Staatsangehörigkeit erwirkt.
 (4) Von der Voraussetzung des Abs. 1 Z 1, dem Verleihungshindernis nach Abs. 2 Z 2 sowie in den Fällen der Z 2 auch des Abs. 3 ist abzusehen.
-- 1. bei einem Fremden mit Aufenthalt im Bundesgebiet, der durch mindestens zehn Jahre die Staatsbürgerschaft ununterbrochen besessen und diese auf andere Weise als durch Entziehung (§§ 33 oder 34) verloren hat;
+- 1. bei einem Fremden mit Aufenthalt im Bundesgebiet, der durch mindestens zehn Jahre die Staatsbürgerschaft ununterbrochen besessen und diese auf andere Weise als durch Entziehung (§§ 32 bis 34) verloren hat;
 - 2. bei einem Fremden, der vor dem 9. Mai 1945 die Staatsangehörigkeit eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie hatte oder staatenlos war, seinen Hauptwohnsitz im Bundesgebiet hatte und sich damals deshalb in das Ausland begeben hat, weil er Verfolgung durch Organe der NSDAP oder der Behörden des Dritten Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Einsatzes für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche mit Grund zu befürchten hatte.
 (5) Der Lebensunterhalt (Abs. 1 Z 7) ist dann hinreichend gesichert, wenn feste und regelmäßige eigene Einkünfte aus Erwerb, Einkommen, gesetzlichen Unterhaltsansprüchen oder Versicherungsleistungen zum Entscheidungszeitpunkt im Durchschnitt der letzten drei Jahre nachgewiesen werden, die ihm eine Lebensführung ohne Inanspruchnahme von Sozialhilfeleistungen der Gebietskörperschaften ermöglichen und der Höhe nach dem Durchschnitt der Richtsätze des § 293 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, der letzten drei Jahre entsprechen. Feste und regelmäßige eigene Einkünfte werden durch regelmäßige Aufwendungen geschmälert, insbesondere durch Mietbelastungen, Kreditbelastungen, Pfändungen und durch Unterhaltszahlungen an Dritte nicht im gemeinsamen Haushalt lebende Personen. Dabei bleibt einmalig ein Betrag bis zu der in § 292 Abs. 3 ASVG festgelegten Höhe unberücksichtigt und führt zu keiner Erhöhung der notwendigen Einkünfte im Sinne des ersten Satzes. Bei Nachweis der Unterhaltsmittel durch Unterhaltsansprüche ist zur Berechnung der Leistungsfähigkeit des Verpflichteten nur der das pfändungsfreie Existenzminimum gemäß § 291a der Exekutionsordnung (EO), RGBl. Nr. 79/1896, übersteigende Einkommensteil zu berücksichtigen.
 (6) (Verfassungsbestimmung) Die Voraussetzungen des Abs. 1 Z 1 und 7 sowie des Abs. 3 entfallen, wenn die Bundesregierung bestätigt, daß die Verleihung der Staatsbürgerschaft wegen der vom Fremden bereits erbrachten und von ihm noch zu erwartenden außerordentlichen Leistungen im besonderen Interesse der Republik liegt.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40112629","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 10a","id":"NOR40128732","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 § 10a. (1) Voraussetzung jeglicher Verleihung der Staatsbürgerschaft ist weiters der Nachweis
-- 1. der Kenntnis der deutschen Sprache und
+- 1. über ausreichende Deutschkenntnisse gemäß § 14 Abs. 2 Z 2 NAG und
 - 2. von Grundkenntnissen der demokratischen Ordnung sowie der Geschichte Österreichs und des jeweiligen Bundeslandes.
 (2) Ausgenommen von den Nachweisen nach Abs. 1 sind:
 - 1. Fälle der §§ 10 Abs. 4 und 6, 11a Abs. 2, 13, 58c sowie 59;
 - 2. Fremde, die zum Zeitpunkt der Antragstellung minderjährig sind und noch nicht der allgemeinen Schulpflicht unterliegen;
-- 3. Fremde, denen auf Grund ihres hohen Alters oder dauerhaft schlechten Gesundheitszustandes die Erbringung der Nachweise nicht möglich ist und Letzteres durch ein amtsärztliches Gutachten nachgewiesen wird;
+- 3. Fremden, denen auf Grund ihres physisch oder psychisch dauerhaft schlechten Gesundheitszustandes die Erbringung der Nachweise nicht möglich ist und dies durch ein amtsärztliches Gutachten nachgewiesen wird.
 - 4. andere, nicht nur allein auf Grund ihres Alters selbst nicht handlungsfähige Fremde.
 (3) Die Nachweise nach Abs. 1 gelten als erbracht, wenn der Fremde zum Zeitpunkt der Antragstellung minderjährig ist und
 - 1. im Rahmen der allgemeinen Schulpflicht eine Primarschule (§ 3 Abs. 3 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) besucht oder im vorangegangenen Semester besucht hat oder
@@ -144,7 +144,7 @@ language_status: "official"
   - b) der Antragsteller bis zum Entscheidungszeitpunkt die positive Beurteilung im Unterrichtsgegenstand „Deutsch“ durch das zuletzt ausgestellte Jahreszeugnis oder die zuletzt ausgestellte Schulnachricht nachweist.
 (4) Der Nachweis nach Abs. 1 Z 1 gilt als erbracht, wenn
 - 1. die deutsche Sprache die Muttersprache des Fremden ist oder
-- 2. der Fremde das Modul 2 der Integrationsvereinbarung nach § 14 Abs. 5 Z 2 bis 5 und 7 NAG erfüllt hat, auch wenn er nach dem Niederlassungs- und Aufenthaltsgesetz dazu nicht verpflichtet ist, und einen entsprechenden Nachweis vorlegt.
+- 2. der Fremde das Modul 2 der Integrationsvereinbarung nach § 14b Abs. 2 NAG erfüllt hat, auch wenn er nach dem Niederlassungs- und Aufenthaltsgesetz dazu nicht verpflichtet ist, und einen entsprechenden Nachweis vorlegt.
 (4a) Der Nachweis nach Abs. 1 Z 2 gilt als erbracht, wenn der Fremde einen Schulabschluss im Unterrichtsgegenstand „Geschichte und Sozialkunde“ zumindest auf dem Niveau des Lehrplans der Hauptschule für den Unterrichtsgegenstand „Geschichte und Sozialkunde“ in der 4. Klasse gemäß Anlage 1 zu BGBl. II Nr. 134/2000, zuletzt geändert durch BGBl. II Nr. 290/2008, nachweist.
 (5) Der Nachweis nach Abs. 1 Z 2 ist, soweit dieser nicht nach Abs. 3 oder 4a als erbracht gilt, durch eine von der zuständigen Landesregierung durchzuführende Prüfung zu erbringen. Das Nähere über die Durchführung der Prüfung ist nach Maßgabe der folgenden Grundsätze durch Verordnung des Bundesministers für Inneres festzulegen:
 - 1. Die Prüfung ist schriftlich abzuhalten, wobei vom Prüfungsteilnehmer unter mehreren vorgegebenen Antworten die richtige erkannt werden muss;
@@ -161,12 +161,12 @@ language_status: "official"
 § 11. Bei Entscheidungen nach diesem Bundesgesetz ist das Gesamtverhalten des Fremden im Hinblick auf das allgemeine Wohl, die öffentlichen Interessen und das Ausmaß seiner Integration zu berücksichtigen. Zu dieser zählt insbesondere die Orientierung des Fremden am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich sowie das Bekenntnis zu den Grundwerten eines europäischen demokratischen Staates und seiner Gesellschaft.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40112631","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 11a","id":"NOR40128733","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 § 11a. (1) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens sechs Jahren im Bundesgebiet und unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn
 - 1. sein Ehegatte Staatsbürger ist und bei fünfjähriger aufrechter Ehe im gemeinsamen Haushalt mit ihm lebt;
 - 2. die eheliche Lebensgemeinschaft der Ehegatten nicht aufgehoben ist und
-- 3. er nicht infolge der Entziehung der Staatsbürgerschaft nach § 33 Fremder ist.
+- 3. er nicht infolge der Entziehung der Staatsbürgerschaft nach §§ 32 oder 33 Fremder ist.
 (2) Abs. 1 gilt auch für Fremde ohne Aufenthalt im Bundesgebiet, wenn
 - 1. sein Ehegatte Staatsbürger ist, der in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft steht und dessen Dienstort im Ausland liegt,
 - 2. sein Ehegatte Staatsbürger ist, der in einem Dienstverhältnis zu einer inländischen Körperschaft öffentlichen Rechts steht und dessen Dienstort im Ausland liegt, soweit die Tätigkeit dieser Körperschaft im Ausland im Interesse der Republik liegt, oder
@@ -182,13 +182,13 @@ language_status: "official"
 (5) Eine Person, die an Bord eines die Seeflagge der Republik Österreich führenden Schiffes oder eines Luftfahrzeuges mit österreichischer Staatszugehörigkeit geboren wurde, gilt bei der Anwendung des Abs. 4 Z 3 als im Bundesgebiet geboren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40112632","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40128734","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 § 12. Einem Fremden ist unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn er
-- 1. nicht infolge der Entziehung der Staatsbürgerschaft (§§ 33 und 34) oder des Verzichts auf die Staatsbürgerschaft (§ 37) Fremder ist und entweder
+- 1. nicht infolge der Entziehung der Staatsbürgerschaft (§§ 32 bis 34) oder des Verzichts auf die Staatsbürgerschaft (§ 37) Fremder ist und entweder
   - a) seit mindestens 30 Jahren ununterbrochen seinen Hauptwohnsitz im Bundesgebiet hat oder
   - b) seit mindestens 15 Jahren seinen rechtmäßigen und ununterbrochenen Aufenthalt im Bundesgebiet hat und seine nachhaltige persönliche und berufliche Integration nachweist;
-- 2. die Staatsbürgerschaft zu einer Zeit, da er nicht eigenberechtigt war, auf andere Weise als durch Entziehung nach § 33 verloren hat, seither Fremder ist, sich rechtmäßig im Bundesgebiet aufhält und die Verleihung der Staatsbürgerschaft binnen zwei Jahren nach Erlangung der Eigenberechtigung beantragt oder
+- 2. die Staatsbürgerschaft zu einer Zeit, da er nicht eigenberechtigt war, auf andere Weise als durch Entziehung nach §§ 32 oder 33 verloren hat, seither Fremder ist, sich rechtmäßig im Bundesgebiet aufhält und die Verleihung der Staatsbürgerschaft binnen zwei Jahren nach Erlangung der Eigenberechtigung beantragt oder
 - 3. die Staatsbürgerschaft nach § 17 durch Erstreckung der Verleihung nur deshalb nicht erwerben kann, weil der hierfür maßgebliche Elternteil (Wahlelternteil) bereits Staatsbürger ist und die Voraussetzungen nach § 16 Abs. 1 Z 2 vorliegen. Vom Erfordernis der Niederlassung nach § 16 Abs. 1 Z 2 lit. a ist abzusehen, wenn der maßgebliche Elternteil (Wahlelternteil) nachweislich den Mittelpunkt der Lebensinteressen und seinen ständigen und rechtmäßigen Aufenthalt seit mindestens zwölf Monaten im Ausland hat.
 
 ## § 13
@@ -219,17 +219,17 @@ language_status: "official"
 (2) Eine Person, die an Bord eines die Seeflagge der Republik führenden Schiffes oder eines Luftfahrzeuges mit österreichischer Staatszugehörigkeit geboren wurde, gilt bei der Anwendung des Abs. 1 Z 1 als im Gebiet der Republik geboren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40076032","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40128735","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 § 15. (1) Die Frist des rechtmäßigen und ununterbrochenen Aufenthalts nach diesem Bundesgesetz sowie der Lauf der Wohnsitzfristen nach den §§ 12 Z 1 lit. a und 14 Abs. 1 Z 2 werden unterbrochen
-- 1. durch ein rechtskräftiges Aufenthaltsverbot;
+- 1. durch eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder durch ein rechtskräftiges Aufenthaltsverbot gemäß §§ 63 oder 67 FPG;
 - 2. durch einen mehr als sechsmonatigen Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen, in einer Anstalt für geistig abnorme Rechtsbrecher, einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Anstalt für gefährliche Rückfallstäter des Inlandes oder diesen gleich zu wertenden Anstalten des Auslandes infolge Verurteilung wegen einer nach österreichischem Recht gerichtlich strafbaren Handlung; hierbei sind der Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen und die Zeit des Vollzuges einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme zusammenzurechnen;
 - 3. wenn sich der Fremde innerhalb dieser Frist insgesamt länger als 20 v.H. der Zeitspanne außerhalb des Bundesgebietes aufgehalten hat; in diesen Fällen beginnt die Frist ab der letzten rechtmäßigen Einreise neuerlich zu laufen oder
 - 4. wenn sich der Fremde im Fall des § 11a Abs. 4 Z 1 als Asylwerber dem Verfahren gemäß § 24 Abs. 1 AsylG 2005 entzogen hat und das Verfahren eingestellt wurde.
-(2) Eine Unterbrechung des Fristenlaufes gemäß Abs. 1 Z 1 ist nicht zu beachten, wenn das Aufenthaltsverbot deshalb aufgehoben wurde, weil sich seine Erlassung in der Folge als unbegründet erwiesen hat.
+(2) Eine Unterbrechung des Fristenlaufes gemäß Abs. 1 Z 1 ist nicht zu beachten, wenn die Rückkehrentscheidung oder das Aufenthaltsverbot deshalb aufgehoben wurde, weil sich seine Erlassung in der Folge als unbegründet erwiesen hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40113359","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40128736","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 § 16. (1) Die Verleihung der Staatsbürgerschaft an einen Fremden ist unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 auf seinen mit ihm im gemeinsamen Haushalt lebenden Ehegatten zu erstrecken, wenn
 - 1. sich dieser seit mindestens sechs Jahren rechtmäßig und ununterbrochen im Bundesgebiet aufhält;
@@ -238,19 +238,19 @@ language_status: "official"
   - b) ihm zum Zeitpunkt der Antragstellung der Status des Asylberechtigten zugekommen ist oder
   - c) dieser Inhaber eines Lichtbildausweises für Träger von Privilegien und Immunitäten (§ 95 FPG) ist;
 - 3. die eheliche Lebensgemeinschaft der Ehegatten nicht aufgehoben ist;
-- 4. er nicht infolge der Entziehung der Staatsbürgerschaft nach § 33 Fremder ist und
+- 4. er nicht infolge der Entziehung der Staatsbürgerschaft nach §§ 32 oder 33 Fremder ist und
 - 5. die Ehe seit mindestens fünf Jahren aufrecht ist.
 (2) Das Fehlen der Voraussetzungen nach Abs. 1 Z 1, 2 und 5 und § 10 Abs. 3 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach § 10 Abs. 6 verliehen wird.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40112633","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40128737","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 § 17. (1) Die Verleihung der Staatsbürgerschaft ist unter den Voraussetzungen der §§ 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 sowie 16 Abs. 1 Z 2 zu erstrecken auf
 - 1. die ehelichen Kinder des Fremden,
 - 2. die unehelichen Kinder der Frau,
 - 3. die unehelichen Kinder des Mannes, wenn seine Vaterschaft festgestellt oder anerkannt ist und ihm die Pflege und Erziehung der Kinder zustehen,
 - 4. die Wahlkinder des Fremden,
-sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staatsbürgerschaft nach § 33 Fremde sind.
+sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staatsbürgerschaft nach §§ 32 oder 33 Fremde sind.
 (2) Die Verleihung der Staatsbürgerschaft ist unter den Voraussetzungen des § 10 Abs. 3 weiters auf die unehelichen Kinder der im Abs. 1 genannten Nachkommen zu erstrecken, soweit letztere weiblichen Geschlechtes sind und die Verleihung der Staatsbürgerschaft auf sie erstreckt wird.
 (3) Die Voraussetzung der Minderjährigkeit entfällt bei einem behinderten Kind, wenn die Behinderung erheblich ist und das Kind mit dem für die Erstreckung der Verleihung maßgebenden Elternteil im gemeinsamen Haushalt lebt oder diesem die Sorgepflicht für das Kind obliegt und er seiner Unterhaltspflicht nachkommt. Als erheblich behindert im Sinne dieser Bestimmung gelten Personen, die infolge eines Leidens oder Gebrechens in ihrer körperlichen oder geistigen Fähigkeit so wesentlich beeinträchtigt sind, daß sie einer besonderen Pflege oder eines besonderen Unterhaltsaufwandes bedürfen und voraussichtlich dauernd nicht fähig sind, sich selbst den Unterhalt zu verschaffen. Die erhebliche Behinderung ist durch ein Zeugnis eines inländischen Amtsarztes nachzuweisen.
 (4) Das Fehlen der Voraussetzung nach § 10 Abs. 3 und § 16 Abs. 1 Z 2 steht der Erstreckung nicht entgegen, wenn die Staatsbürgerschaft nach § 10 Abs. 6 verliehen wird.
@@ -353,10 +353,10 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 (2) Für einen nicht eigenberechtigten Staatsbürger darf die Bestätigung nach Abs. 1 nur ausgestellt oder er in dieser nur angeführt werden, wenn die Zustimmung des gesetzlichen Vertreters und des Minderjährigen, der das 14. Lebensjahr vollendet hat, und gegebenenfalls die Genehmigung des Gerichtes (§ 27 Abs. 2 und § 29 Abs. 2) bereits vorliegen. (BGBl. Nr. 202/1985, Art. I Z 17)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12061380","since":"1985-07-31"} -->
+<!-- {"label":"§ 32","id":"NOR40128738","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 **Eintritt in den Militärdienst eines fremden Staates**
-§ 32. Die Staatsbürgerschaft verliert, wer freiwillig in den Militärdienst eines fremden Staates tritt. § 27 Abs. 2 ist sinngemäß anzuwenden.
+§ 32. Einem Staatsbürger, der freiwillig in den Militärdienst eines fremden Staates tritt, ist die Staatsbürgerschaft zu entziehen. § 27 Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12061381","since":"1985-07-31"} -->
@@ -376,9 +376,9 @@ sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde S
 (3) Die Entziehung ist nach Ablauf der im Abs. 1 Z 1 genannten Frist ohne unnötigen Aufschub schriftlich zu verfügen. Nach Ablauf von sechs Jahren nach der Verleihung (Erstreckung der Verleihung) ist die Entziehung nicht mehr zulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40076036","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 35","id":"NOR40128739","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
-§ 35. Die Entziehung der Staatsbürgerschaft (§§ 33 und 34) oder die Wiederaufnahme des Verfahrens nach § 69 Abs. 1 Z 1 AVG hat von Amts wegen oder auf Antrag des Bundesministers für Inneres zu erfolgen. Der Bundesminister für Inneres hat in dem auf seinen Antrag einzuleitenden Verfahren Parteistellung.
+§ 35. Die Entziehung der Staatsbürgerschaft (§§ 32 bis 34) oder die Wiederaufnahme des Verfahrens nach § 69 Abs. 1 Z 1 AVG hat von Amts wegen oder auf Antrag des Bundesministers für Inneres zu erfolgen. Der Bundesminister für Inneres hat in dem auf seinen Antrag einzuleitenden Verfahren Parteistellung.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12066949","since":"1999-01-01","amended_by":"BGBl. I Nr. 124/1998"} -->
@@ -528,18 +528,18 @@ die Gemeinde Wien.
 (2) Die Evidenzstelle hat, sobald ihr die Mitteilung über die Legitimation eines minderjährigen ledigen Fremden, der das 14. Lebensjahr vollendet hat, zugekommen ist (§ 53 Z 3 lit. a und Z 5 lit. c), diesen und seinen gesetzlichen Vertreter unverzüglich darüber schriftlich zu belehren, daß die staatsbürgerschaftsrechtlichen Wirkungen der Legitimation (§ 7a) nur mit deren Zustimmung eintreten. (BGBl. Nr. 202/1985, Art. I Z 23)
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12061401","since":"1985-07-31"} -->
+<!-- {"label":"§ 53","id":"NOR40128740","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 § 53. Der Evidenzstelle ist unverzüglich mitzuteilen
 - 1. vom Amt der Landesregierung:
-jeder von der Landesregierung in Angelegenheiten der Staatsbürgerschaft erlassene Bescheid; (BGBl. Nr. 202/1985, Art. I Z 24)
+jeder von der Landesregierung in Angelegenheiten der Staatsbürgerschaft erlassene Bescheid;
 - 2. vom Gericht:
-  - a) die Genehmigung nach § 27 Abs. 2 und § 29 Abs. 2; (BGBl. Nr. 202/1985, Art. I Z 25)
+  - a) die Genehmigung nach § 27 Abs. 2 und § 29 Abs. 2;
   - b) die Nichtigerklärung einer Ehe, wenn bloß einer der Ehegatten am Tag der Eheschließung Staatsbürger war oder wenn am Tag der Nichtigerklärung mindestens einer der Ehegatten Staatsbürger ist oder bis dahin als solcher gegolten hat;
   - c) die Feststellung der Ehelichkeit oder Unehelichkeit eines Kindes, wenn im Zeitpunkt seiner Geburt zumindest ein Elternteil Staatsbürger war, und
   - d) der Beschluß, womit ein Staatsbürger für tot erklärt oder der Beweis seines Todes als hergestellt erkannt wird;
 - 3. vom Bundesministerium für Justiz:
-  - a) die Legitimation eines minderjährigen ledigen Fremden durch Entschließung des Bundespräsidenten; ist das legitimierte Kind weiblichen Geschlechtes, so sind gegebenenfalls auch dessen uneheliche Kinder bekanntzugeben, und (BGBl. Nr. 202/1985, Art. I Z 26)
+  - a) die Legitimation eines minderjährigen ledigen Fremden durch Entschließung des Bundespräsidenten; ist das legitimierte Kind weiblichen Geschlechtes, so sind gegebenenfalls auch dessen uneheliche Kinder bekanntzugeben, und
   - b) die Anerkennung eines ausländischen Urteiles, das eine Ehe für nichtig erklärt, wenn die Voraussetzungen der Z 2 lit. b vorliegen;
 - 4. von der österreichischen Vertretungsbehörde im Ausland:
 jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigung;
@@ -549,10 +549,7 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
   - c) die Legitimation eines minderjährigen ledigen Fremden durch die beurkundete Eheschließung seiner Eltern, wenn der Vater des Kindes Staatsbürger ist; ist das legitimierte Kind weiblichen Geschlechtes, so sind gegebenenfalls auch dessen uneheliche Kinder bekanntzugeben;
   - d) die in ihrem Bereich beurkundete Änderung oder Berichtigung des Familiennamens oder Vornamens eines Staatsbürgers, sofern die Änderung oder Berichtigung nicht durch die Entscheidung einer inländischen Behörde bewirkt wurde, und
   - e) das in ihrem Bereich beurkundete Ableben eines Staatsbürgers;
-(BGBl. Nr. 202/1985, Art. I Z 27)
-- 6. von den im § 25 genannten Lehranstalten:
-der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als Ordentlicher Hochschulprofessor. (BGBl. Nr. 202/1985, Art. I Z 28)
-(BGBl. Nr. 170/1983, Art. I Z 42)
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 38/2011)
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12061402","since":"1985-07-31"} -->
@@ -578,11 +575,11 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 (4) Die Anzeige (Abs. 1), der Bescheid (Abs. 2) und im Verfahren beizubringende Unterlagen wie insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen sind von den Stempelgebühren befreit.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40112645","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 59","id":"NOR40128741","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 § 59. (1) Ein Fremder, der der Behörde unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt, Staatsbürger kraft Abstammung gemäß § 7 oder § 7a nur vermeintlich gewesen zu sein, weil eine Feststellung der Vaterschaft gemäß § 163 ABGB nachträglich ergeben hat, dass ein Fall des § 7 oder § 7a nicht vorlag, erwirbt die Staatsbürgerschaft rückwirkend mit dem Tag der Geburt (§ 7) oder dem Tag der Legitimation (§ 7a). Dies hat die Behörde mit Bescheid festzustellen.
 (2) Ein Fall des Abs. 1 liegt nicht vor, wenn die Erschleichung der Staatsbürgerschaft beabsichtigt war. Darüber ist bescheidmäßig abzusprechen.
-(3) Bis zur Rechtskraft einer Entscheidung gemäß Abs. 1 oder 2 gilt der Aufenthalt des Fremden als rechtmäßige Niederlassung (§ 31 Abs. 1 Z 2 FPG). Liegt ein Fall des Abs. 2 vor, gelten die §§ 43 Abs. 7, 45 Abs. 7 und 48 Abs. 4 NAG.
+(3) Bis zur Rechtskraft einer Entscheidung gemäß Abs. 1 oder 2 gilt der Aufenthalt des Fremden als rechtmäßige Niederlassung (§ 31 Abs. 1 Z 2 FPG). Liegt ein Fall des Abs. 2 vor, gelten die §§ 41a Abs. 8, 45 Abs. 10 und 48 Abs. 5 NAG.
 (4) Eine Anzeige gemäß Abs. 1 kann auch bei der örtlich zuständigen Vertretungsbehörde im Ausland (§ 41 Abs. 2) eingebracht werden. Diese hat die Anzeige an die zuständige Behörde weiterzuleiten.
 (5) Anzeigen gemäß Abs. 1, Bescheide gemäß Abs. 2 und im Verfahren beizubringende Dokumente, insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen, sind gebührenfrei.
 
@@ -636,7 +633,7 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40128742","since":"2011-05-24","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 64a","id":"NOR40128966","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
