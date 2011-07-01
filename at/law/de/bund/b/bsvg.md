@@ -965,7 +965,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 - 2. selbständigen Erwerbstätigkeit der auf den Kalendermonat entfallende Teil der nachgewiesenen Einkünfte aus dieser Tätigkeit. [Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 140 Abs. 5 und 6 entsprechend anzuwenden.]
 [Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, in der am 31. Dezember 2005 geltenden Fassung genannten Bezüge sowie Bezüge nach § 10 Abs. 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, sind dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gleichzuhalten.]
 (Anm.: Gem. Art. 3 Z 13 des SRÄG 2010, BGBl. I Nr. 62/2010, entfällt Abs. 1 zweiter Satz. Gemeint ist der letzte Satz, vgl. dazu die Textgegenüberstellung in den Parlamentarischen Materialien S. 34)
-(1a) Dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit nach Abs. 1 sind gleichzuhalten:
+(1a) Dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit nach Abs. 1 sind folgende Bezüge gleichzuhalten, wenn sie 49 % des Ausgangsbetrages nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, übersteigen:
 - 1. Bezüge nach § 1 Abs. 1 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997;
 - 2. Bezüge nach Art. 9 des Beschlusses 2005/684/EG, Euratom, zur Annahme des Abgeordnetenstatuts des Europäischen Parlaments, ABl. Nr. L 262 vom 7.10.2005, S. 1;
 - 3. Bezüge nach § 10 Abs. 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997;
