@@ -13,10 +13,10 @@ language_status: "official"
 # Fernsprechentgeltzuschussverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40024889","since":"2002-01-01","amended_by":"BGBl. II Nr. 388/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40129204","since":"2011-07-01","amended_by":"BGBl. II Nr. 180/2011"} -->
 
 **Höhe der Zuschussleistung**
-§ 1. Dem einzelnen Anspruchsberechtigten steht monatlich eine Zuschussleistung in der Höhe von 13,81 Euro zu.
+§ 1. Dem einzelnen Anspruchsberechtigten steht monatlich eine Zuschussleistung in der Höhe von 10 Euro zu.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40024890","since":"2002-01-01","amended_by":"BGBl. II Nr. 388/2001"} -->
