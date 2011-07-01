@@ -48,7 +48,7 @@ language_status: "official"
 (2) Die Angelobung ersetzt den Schriftführereid nach § 15 der Jurisdiktionsnorm, RGBl. Nr. 111/1895.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40124624","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40124633","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Ablauf der Ausbildung**
 § 5. (1) Der Präsident des Oberlandesgerichtes führt die Oberaufsicht über die Gerichtspraxis. Er hat zu bestimmen, wo, in welcher Dauer und in welchen Geschäftssparten ein Rechtspraktikant auszubilden ist (Ausbildungsplan).
@@ -140,11 +140,11 @@ language_status: "official"
 § 16. Den Rechtspraktikanten gebührt für die Dauer der Gerichtspraxis ein Ausbildungsbeitrag.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40019917","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40124630","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Höhe des Ausbildungsbeitrages**
-§17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 1 274,2 Euro.
-(2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50vH des Ausbildungsbeitrages gemäß Abs.1 und der Kinderzulage gemäß §19.
+§ 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 1 035 Euro.
+(2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50 vH des Ausbildungsbeitrages gemäß Abs. 1 und der Kinderzulage gemäß § 19.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40106150","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -237,6 +237,12 @@ language_status: "official"
 
 **Verweisungen**
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40124632","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 111/2010**
+§ 28a. Auf Zulassungswerber, die bis spätestens 30. Juni 2011 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung sämtliche Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 erfüllt haben, ist (auch im Fall späterer Unterbrechungen) die bis zum Ablauf des 30. Juni 2011 geltende Rechtslage weiter anzuwenden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40124631","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
