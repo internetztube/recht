@@ -13,11 +13,11 @@ language_status: "official"
 # Gebührenanspruchsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40095130","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40124520","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **I. ABSCHNITT**
 **Anspruch**
-§1. (1) Natürliche Personen, die als Zeuginnen, Zeugen, Sachverständige, Dolmetscherinnen, Dolmetscher, Geschworene, Schöffinnen und Schöffen in gerichtlichen Verfahren und in einem Ermittlungsverfahren der Staatsanwaltschaft (§103 Abs.2 StPO) tätig sind, haben Anspruch auf Gebühren nach diesem Bundesgesetz.
+§ 1. (1) Natürliche Personen, die als Zeuginnen, Zeugen, Sachverständige, Dolmetscherinnen, Dolmetscher, Geschworene, Schöffinnen und Schöffen in gerichtlichen Verfahren und in einem Ermittlungsverfahren der Staatsanwaltschaft (§ 103 Abs. 2 StPO) tätig sind, haben Anspruch auf Gebühren nach diesem Bundesgesetz. Dies gilt nicht für dem Gericht oder der Staatsanwaltschaft vom Bundesministerium für Justiz oder in dessen Auftrag von der Justizbetreuungsagentur gemäß § 75 Abs. 4 ASGG oder § 126 Abs. 2a StPO zur Verfügung gestellte Dolmetscherinnen und Dolmetscher.
 (2) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
