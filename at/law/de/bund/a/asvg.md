@@ -676,7 +676,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40146933","since":"2011-05-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40146934","since":"2011-07-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -1450,11 +1450,11 @@ monatlich für jeden Familienangehörigen gemäß § 123 des im Präsenz- oder A
 § 57a. Für Lehrlinge, die sich in einem aufrechten Lehrverhältnis befinden, ist jener Teil des allgemeinen Beitrages nach § 51 Abs. 1 Z 1 und des Zusatzbeitrages nach § 51b Abs. 1, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den Versicherten und auf den Dienstgeber/Dienstgeberin sowie der Ergänzungsbeitrag nach § 51e, der für die Dauer der ersten zwei Jahre der Lehrzeit auf den/die Versicherte/n entfällt, aus Mitteln der Krankenversicherung zu zahlen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40120999","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 58","id":"NOR40123292","since":"2011-07-01","amended_by":"BGBl. I Nr. 102/2010"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Beitragsvorauszahlung**
 § 58. (1) Die allgemeinen Beiträge sind am letzten Tag des Kalendermonates fällig, in den das Ende des Beitragszeitraumes fällt, sofern die Beiträge nicht gemäß Abs. 4 vom Träger der Krankenversicherung dem Beitragsschuldner vorgeschrieben werden. Die gemäß Abs. 4 vorgeschriebenen Beiträge sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig. Die Satzung kann, sofern sie einen anderen als den im § 44 Abs. 2 erster Satz bezeichneten Beitragszeitraum bestimmt und für den Fall, daß durch Vereinbarung mit dem Dienstgeber ein abweichender Beitragszeitraum festgelegt wird, vorsehen, daß die Beiträge am letzten Tag des Beitragszeitraumes fällig werden. Die Fälligkeit der Sonderbeiträge wird durch die Satzung des Versicherungsträgers geregelt.
-(2) Die auf den Versicherten und den Dienstgeber, bei Heimarbeitern auf den Auftraggeber entfallenden Beiträge schuldet der Dienstgeber (Auftraggeber). Er hat diese Beiträge auf seine Gefahr und Kosten zur Gänze einzuzahlen. Die den Heimarbeitern gleichgestellten Personen (§ 4 Abs. 1 Z 7) schulden die Beiträge selbst und haben die Beiträge auf ihre Gefahr und Kosten ebenfalls zur Gänze selbst einzuzahlen. Gleiches gilt für Dienstnehmer hinsichtlich eines Beschäftigungsverhältnisses gemäß § 5 Abs. 2 für den auf sie entfallenden Beitragsteil.
+(2) Die auf den Versicherten und den Dienstgeber, bei Heimarbeitern auf den Auftraggeber entfallenden Beiträge schuldet der Dienstgeber (Auftraggeber). Er hat diese Beiträge auf seine Gefahr und Kosten zur Gänze einzuzahlen. Die den Heimarbeitern gleichgestellten Personen (§ 4 Abs. 1 Z 7) schulden die Beiträge selbst und haben die Beiträge auf ihre Gefahr und Kosten zur Gänze selbst einzuzahlen. Bezieher/innen einer beitragspflichtigen ausländischen Rente (§ 73a) schulden die von dieser Rente nach § 73a Abs. 4 und 5 zu entrichtenden Beiträge selbst und haben diese auf ihre Gefahr und Kosten zur Gänze selbst einzuzahlen. Gleiches gilt für Dienstnehmer hinsichtlich eines Beschäftigungsverhältnisses gemäß § 5 Abs. 2 für den auf sie entfallenden Beitragsteil.
 (3) Abweichend von Abs. 2 schulden
 - 1. der Dienstgeber (die Gebietskörperschaft),
 - 2. der Dienstnehmer
@@ -2081,7 +2081,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (2) Das Ruhen gemäß Abs. 1 tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Arbeitsunfähigkeit gebührte.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40121006","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 91","id":"NOR40130035","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 91. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -2665,7 +2665,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 128. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den die/der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40027889","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 129","id":"NOR40123297","since":"2011-07-01"} -->
 
 **Leistungen an Personen mit dem Wohnsitz außerhalb des Sprengels des zuständigen Versicherungsträgers.**
 § 129. (1) Haben Versicherte oder deren Angehörige ihren Wohnsitz außerhalb des Sprengels des für sie zuständigen Versicherungsträgers, so ist auf dessen Ersuchen der für den Wohnsitz zuständige Versicherungsträger verpflichtet, die Leistungen gegen Kostenersatz zu gewähren. In dem Ersuchen sind Art und Ausmaß der zu gewährenden Leistungen zu bezeichnen. Bei der Ermittlung des Kostenersatzes ist die Verrechnung von Kosten für Verwaltungsauslagen ausgeschlossen. Die mit dem Versicherungsträger des Wohnsitzes in vertraglichen Beziehungen stehenden Personen und Einrichtungen (Ärzte, Apotheker, Krankenanstalten usw.) sind zur Leistung nach den für sie geltenden Verträgen auch in diesen Fällen verpflichtet.
@@ -4514,7 +4514,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40123569","since":"2011-01-01","amended_by":"BGBl. II Nr. 403/2010"} -->
+<!-- {"label":"§ 264","id":"NOR40134258","since":"2011-07-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 264. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
