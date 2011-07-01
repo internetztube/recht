@@ -23,36 +23,36 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40124867","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40124868","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Entstehung der Gebührenpflicht**
-§2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
+§ 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
 - 1. hinsichtlich der Pauschalgebühren
-  - a) für das zivilgerichtliche Verfahren erster Instanz mit der Überreichung der Klage oder des in der Anmerkung 1 zur Tarifpost 1 angeführten Antrages, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei prätorischen Vergleichen (§433 ZPO) mit der Beurkundung durch den Richter;
+  - a) für das zivilgerichtliche Verfahren erster Instanz mit der Überreichung der Klage oder des in der Anmerkung 1 zur Tarifpost 1 angeführten Antrages, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei prätorischen Vergleichen (§ 433 ZPO) mit der Beurkundung durch den Richter;
   - b) für das zivilgerichtliche Verfahren, wenn das Klagebegehren erweitert wird, mit dem Zeitpunkt der Überreichung des Schriftsatzes; wird das Klagebegehren erweitert, ohne daß vorher die Klagserweiterung mit einem Schriftsatz dem Gericht mitgeteilt worden ist, so entsteht eine allfällige zusätzliche Pauschalgebühr mit dem Beginn der Protokollierung;
-  - c) für das zivilgerichtliche Verfahren zweiter und dritter Instanz sowie für das Verfahren zur Erlassung einstweiliger Verfügungen zweiter und dritter Instanz in einem und außerhalb eines Zivilprozesses mit der Überreichung der Rechtsmittelschrift;
+  - c) für das zivilgerichtliche Verfahren zweiter und dritter Instanz sowie für das Verfahren zur Erlassung einstweiliger Verfügungen zweiter und dritter Instanz in einem und außerhalb eines Zivilprozesses mit der Überreichung der Rechtsmittelschrift, für das sozialgerichtliche Verfahren (Tarifpost 1 Z II) mit der Zustellung der Entscheidung jener Instanz, in der der Dolmetscher gemäß § 75 Abs. 4 ASGG beigezogen wurde, an den Versicherungsträger;
   - d) für das Verfahren zur Erlassung einstweiliger Verfügungen außerhalb eines Zivilprozesses mit der Überreichung des Antrages, bei Protokollaranträgen mit dem Beginn der Niederschrift;
-  - e) für das Exekutionsverfahren mit der Überreichung des Exekutionsantrags, für das Verfahren nach §7a EO mit der Überreichung des Antrags, bei Protokollaranträgen mit dem Beginn der Niederschrift;
+  - e) für das Exekutionsverfahren mit der Überreichung des Exekutionsantrags, für das Verfahren nach § 7a EO mit der Überreichung des Antrags, bei Protokollaranträgen mit dem Beginn der Niederschrift;
   - f) für das Insolvenz- und Reorganisationsverfahren:
-    - aa) für das Konkursverfahren vor dem Gerichtshof mit der Zustellung des in §14a Abs.1 GEG angeführten Beschlusses an den Masseverwalter, im Fall der Bestätigung des Sanierungs- oder Zahlungsplans mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners mit der Zustellung des jeweiligen Beschlusses an diesen;
-    - bb) für das Sanierungsverfahren vor dem Gerichtshof im Falle der Eigenverwaltung des Schuldners mit der Zustellung des in §14a Abs.2 GEG angeführten Beschlusses an den Schuldner, kommt dem Schuldner die Eigenverwaltung nicht zu, mit der Zustellung dieses Beschlusses an den Masseverwalter;
-    - cc) für das Schuldenregulierungsverfahren vor dem Bezirksgericht mit der Zustellung des im §14a Abs.1 GEG angeführten Beschlusses an den Masseverwalter, im Fall der Bestätigung des Sanierungs- oder Zahlungsplans mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners mit der Zustellung des jeweiligen Beschlusses an diesen;
-    - dd) für das Reorganisationsverfahren mit der Zustellung des Aufhebungs- oder Einstellungsbeschlusses an den Schuldner (§§12 und 13 URG);
+    - aa) für das Konkursverfahren vor dem Gerichtshof mit der Zustellung des in § 14a Abs. 1 GEG angeführten Beschlusses an den Masseverwalter, im Fall der Bestätigung des Sanierungs- oder Zahlungsplans mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners mit der Zustellung des jeweiligen Beschlusses an diesen;
+    - bb) für das Sanierungsverfahren vor dem Gerichtshof im Falle der Eigenverwaltung des Schuldners mit der Zustellung des in § 14a Abs. 2 GEG angeführten Beschlusses an den Schuldner, kommt dem Schuldner die Eigenverwaltung nicht zu, mit der Zustellung dieses Beschlusses an den Masseverwalter;
+    - cc) für das Schuldenregulierungsverfahren vor dem Bezirksgericht mit der Zustellung des im § 14a Abs. 1 GEG angeführten Beschlusses an den Masseverwalter, im Fall der Bestätigung des Sanierungs- oder Zahlungsplans mit der Verkündung dieses Beschlusses oder – bei unterbliebener Verkündung – mit dessen Zustellung an den Masseverwalter, in den Fällen der Zahlungspflicht des Schuldners mit der Zustellung des jeweiligen Beschlusses an diesen;
+    - dd) für das Reorganisationsverfahren mit der Zustellung des Aufhebungs- oder Einstellungsbeschlusses an den Schuldner (§§ 12 und 13 URG);
   - g) für die Verlassenschaftsabhandlung mit dem Zeitpunkt der Abgabe des Einantwortungsbeschlusses an die Geschäftsstelle zur Ausfertigung;
-  - h) für die in der Tarifpost 12 lit. a bis c, f, g und i angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach §55a Abs.2 EheG oder einem anderen Vergleich über einen im Verfahren außer Streitsachen geltend zu machenden Anspruch mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
-  - i) für die in der Tarifpost 12 lit.d angeführten außerstreitigen Verfahren mit deren Beendigung, für das in der Tarifpost 12 lit. h Z 1 angeführte Verfahren mit Zustellung des Bestellungsbeschlusses an die Partei, für das in Tarifpost 12 lit. h Z 2 angeführte weitere Verfahren nach Ablauf von sechs Monaten ab Zustellung des Bestellungsbeschlusses beziehungsweise jeweils nach dem Ablauf der weiteren zwölf Monate;
+  - h) für die in der Tarifpost 12 lit. a bis c, f, g und i angeführten außerstreitigen Verfahren mit der Überreichung der ersten Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift, bei einer Vereinbarung nach § 55a Abs. 2 EheG oder einem anderen Vergleich über einen im Verfahren außer Streitsachen geltend zu machenden Anspruch mit der Beurkundung des Verhandlungsprotokolls durch den Richter;
+  - i) für die in der Tarifpost 12 lit. d angeführten außerstreitigen Verfahren mit deren Beendigung, für das in der Tarifpost 12 lit. h Z 1 angeführte Verfahren mit Zustellung des Bestellungsbeschlusses an die Partei, für das in Tarifpost 12 lit. h Z 2 angeführte weitere Verfahren nach Ablauf von sechs Monaten ab Zustellung des Bestellungsbeschlusses beziehungsweise jeweils nach dem Ablauf der weiteren zwölf Monate;
   - j) für die in der Tarifpost 12a sowie die in der Anmerkung 3 zur Tarifpost 13 angeführten Rechtsmittelgebühren mit der Überreichung der Rechtsmittelschrift;
 - 2. bei Eingabengebühren mit der Überreichung der Eingabe, bei Protokollaranträgen mit dem Beginn der Niederschrift;
-- 3. bei Gebühren für Entscheidungen über Unterhaltsansprüche sowie für Entscheidungen nach Tarifpost 7 lit.c im außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhaltsschuldner beziehungsweise an den gesetzlichen Vertreter, im Falle eines Unterhaltsvergleichs mit der Beurkundung durch das Gericht;
-- 4. hinsichtlich der Gebühren für die Eintragung in die öffentlichen Bücher oder Register mit der Vornahme der Eintragung; in den Fällen der Selbstberechnung der Grunderwerbsteuer (§11 Grunderwerbsteuergesetz1987) oder der Schenkungssteuer (§23a Erbschafts- und Schenkungssteuergesetz1955) wird der Anspruch des Bundes auf die Eintragungsgebühr nach Tarifpost 9 lit.b
+- 3. bei Gebühren für Entscheidungen über Unterhaltsansprüche sowie für Entscheidungen nach Tarifpost 7 lit. c im außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhaltsschuldner beziehungsweise an den gesetzlichen Vertreter, im Falle eines Unterhaltsvergleichs mit der Beurkundung durch das Gericht;
+- 4. hinsichtlich der Gebühren für die Eintragung in die öffentlichen Bücher oder Register mit der Vornahme der Eintragung; in den Fällen der Selbstberechnung der Grunderwerbsteuer (§ 11 Grunderwerbsteuergesetz 1987) oder der Schenkungssteuer (§ 23a Erbschafts- und Schenkungssteuergesetz 1955) wird der Anspruch des Bundes auf die Eintragungsgebühr nach Tarifpost 9 lit. b
 Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der Schenkungssteuer maßgebenden Zeitpunkt begründet;
-- 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von Urkunden (§§434 bis 437, 451 Abs.2 ABGB), die pfandweise Beschreibung (§§90 bis 95 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§183 EO) mit der Bewilligung;
-- 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z1 angeführt sind, mit der Abgabe der Erledigung des Antrags an die Geschäftsstelle zur Ausfertigung;
-- 7. hinsichtlich der in Tarifpost 14 Z3, 4, 8, 9,10 und 11 sowie Anmerkung3 zur Tarifpost14 angeführten Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
-- 7a. hinsichtlich der in der Tarifpost 14 Z7 angeführten Pauschalgebühren für die Veröffentlichung in der Insolvenzverwalterliste oder Zwangsverwalterliste bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
-- 7b. hinsichtlich der in Tarifpost 14 Z3a angeführten Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß §3a Abs.5 SDG mit der erstmaligen Inanspruchnahme der Eintragungsmöglichkeit und sodann mit dem Beginn des jeweils folgenden Kalenderjahres;
-- 7c. hinsichtlich der in der Tarifpost 14 Z6 angeführten Pauschalgebühren für die Bekanntmachung der freiwilligen Feilbietung von Liegenschaften in der Ediktsdatei (§§87a, 87b und 87e NO) mit der Bekanntmachung;
-- 8. bei Abschriften (Kopien, Ablichtungen, Auszüge und Ausdrucke), Amtsbestätigungen (Zeugnissen) sowie bei Jahresabschlüssen und Schiffsregisterauszügen mit deren Bestellung,Veranlassung beziehungsweise Herstellung durch die Partei;
+- 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 90 bis 95 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§ 183 EO) mit der Bewilligung;
+- 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1 angeführt sind, mit der Abgabe der Erledigung des Antrags an die Geschäftsstelle zur Ausfertigung;
+- 7. hinsichtlich der in Tarifpost 14 Z 3, 4, 8, 9, 10 und 11 sowie Anmerkung 3 zur Tarifpost 14 angeführten Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
+- 7a. hinsichtlich der in der Tarifpost 14 Z 7 angeführten Pauschalgebühren für die Veröffentlichung in der Insolvenzverwalterliste oder Zwangsverwalterliste bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
+- 7b. hinsichtlich der in Tarifpost 14 Z 3a angeführten Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG mit der erstmaligen Inanspruchnahme der Eintragungsmöglichkeit und sodann mit dem Beginn des jeweils folgenden Kalenderjahres;
+- 7c. hinsichtlich der in der Tarifpost 14 Z 6 angeführten Pauschalgebühren für die Bekanntmachung der freiwilligen Feilbietung von Liegenschaften in der Ediktsdatei (§§ 87a, 87b und 87e NO) mit der Bekanntmachung;
+- 8. bei Abschriften (Kopien, Ablichtungen, Auszüge und Ausdrucke), Amtsbestätigungen (Zeugnissen) sowie bei Jahresabschlüssen und Schiffsregisterauszügen mit deren Bestellung, Veranlassung beziehungsweise Herstellung durch die Partei;
 - 9. bei allen sonstigen Amtshandlungen und Verfahren mit deren Beginn.
 
 ## Art. 1 § 3
@@ -97,21 +97,21 @@ Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der 
 (3) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40124859","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40124869","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **IV. Zahlungspflicht**
-§7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
+§ 7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
 - 1. bei zivilgerichtlichen Verfahren und Exekutionsverfahren der Antragsteller (Kläger, Rechtsmittelwerber, betreibender Gläubiger);
-bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 EheG jedoch beide vertragschließenden Parteien ohne Rücksicht auf entgegenstehende Abreden; bei sonstigen Vergleichen über Ansprüche, die im außerstreitigen Verfahren geltend zu machen sind, welche aber in einem anderen außerstreitigen oder streitigen Verfahren verglichen werden, jene Person, die die Entscheidungs-, Verfahrens-, Eingaben- oder Vergleichsgebühren zu tragen gehabt hätte, wären die Ansprüche in jenem außerstreitigen Verfahren geltend gemacht worden, das zur Durchsetzung dieser Ansprüche vorgesehen ist;
-- 1a. bei sonstigen Rechtsmittelverfahren (TP 12a sowie Anm.1a zu TP 2 und TP 3 und Anm.3 zu TP 13) der Rechtsmittelwerber;
-- 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei (Ausnahme Z2b);
+bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2 EheG jedoch beide vertragschließenden Parteien ohne Rücksicht auf entgegenstehende Abreden; bei sonstigen Vergleichen über Ansprüche, die im außerstreitigen Verfahren geltend zu machen sind, welche aber in einem anderen außerstreitigen oder streitigen Verfahren verglichen werden, jene Person, die die Entscheidungs-, Verfahrens-, Eingaben- oder Vergleichsgebühren zu tragen gehabt hätte, wären die Ansprüche in jenem außerstreitigen Verfahren geltend gemacht worden, das zur Durchsetzung dieser Ansprüche vorgesehen ist; in sozialgerichtlichen Verfahren (TP 1 Z II) entsprechend der Kostentragungsregel des § 77 Abs. 1 ASGG die Versicherungsträger mit Ausnahme der Träger der Sozialversicherung;
+- 1a. bei sonstigen Rechtsmittelverfahren (TP 12a sowie Anm. 1a zu TP 2 und TP 3 und Anm. 3 zu TP 13) der Rechtsmittelwerber;
+- 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei (Ausnahme Z 2b);
 - 2a. bei Eintragungen der Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder der Befreiung einer Genossenschaft von der Verbandspflicht sowie der Durchführung der Revision, die betroffene Gesellschaft;
-- 2b. bei Eingaben und den die Eingaben vertretenden Protokollen, mit denen eine in Z2a angeführte Eintragung begehrt wird, die betroffene Genossenschaft;
+- 2b. bei Eingaben und den die Eingaben vertretenden Protokollen, mit denen eine in Z 2a angeführte Eintragung begehrt wird, die betroffene Genossenschaft;
 - 3. bei Abschriften (Kopien, Ablichtungen, Auszügen und Ausdrucken), Amtsbestätigungen (Zeugnissen), Registerauskünften sowie Jahresabschlüssen und Schiffsregisterauszügen derjenige, der diese bestellt, veranlasst beziehungsweise selbst herstellt oder in dessen Interesse die Ausstellung erfolgt;
 - 4. bei anderen Amtshandlungen derjenige, der die Amtshandlung veranlaßt hat oder in dessen Interesse sie stattfindet;
-- 5. bei Bekanntmachung der freiwilligen Feilbietung in der Ediktsdatei (TP 14 Z6) jener Notar, der die Bekanntmachung vornimmt.
+- 5. bei Bekanntmachung der freiwilligen Feilbietung in der Ediktsdatei (TP 14 Z 6) jener Notar, der die Bekanntmachung vornimmt.
 (2) Die Vertreter der Parteien sowie die sonstigen am Verfahren Beteiligten haften für die Gerichtsgebühren nicht, sofern nichts anderes gesetzlich festgelegt ist.
-(3) Schreitet ein Bevollmächtigter nach §38 ZPO ein und wird die Vollmacht nicht fristgerecht nachgewiesen, so ist zur Zahlung der Gebühr der Einschreitende verpflichtet.
+(3) Schreitet ein Bevollmächtigter nach § 38 ZPO ein und wird die Vollmacht nicht fristgerecht nachgewiesen, so ist zur Zahlung der Gebühr der Einschreitende verpflichtet.
 (4) Trifft die Verpflichtung zur Entrichtung desselben Gebührenbetrages zwei oder mehrere Personen, so sind sie zur ungeteilten Hand zahlungspflichtig.
 
 ## Art. 1 § 8
@@ -384,7 +384,7 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40124872","since":"2011-04-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40124873","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -405,6 +405,7 @@ bei prätorischen Vergleichen (§433 ZPO) und Vereinbarungen nach §55a Abs.2 Eh
 | über | 210 000 Euro bis | 280 000 Euro | 5 037 Euro |
 | über | 280 000 Euro bis | 350 000 Euro | 6 296 Euro |
 | über | 350 000 Euro | 1,2% vom jeweiligen Streitwert zuzüglich 2 100 Euro |
+| II. Pauschalgebühren im sozialgerichtlichen Verfahren für die Beiziehung eines vom Bundesministerium für Justiz (Justizbetreuungsagentur) zur Verfügung gestellten Dolmetschers | 159 Euro je Sprache |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren, Verfahren über Anträge auf Erlass eines Europäischen Zahlungsbefehls und Verfahren über Beweissicherungsanträge. Die Pauschalgebühr ist ohne Rücksicht darauf zu entrichten, ob das Verfahren bis zum Ende durchgeführt wird.
 2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte.
