@@ -2327,7 +2327,7 @@ Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein bes
 (3) Berechnungsgrundlage der Witwe (des Witwers) im Sinne des Abs. 2 ist das Einkommen nach Abs. 5 in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des (der) Versicherten, geteilt durch 24.
 (4) Berechnungsgrundlage des (der) Verstorbenen im Sinne des Abs. 2 ist das Einkommen nach Abs. 5 in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes, geteilt durch 24. Abweichend davon ist die Berechnungsgrundlage das Einkommen nach Abs. 5 der letzten vier Kalenderjahre vor dem Zeitpunkt des Todes, geteilt durch 48, wenn die Verminderung des Einkommens in den letzten beiden Kalenderjahren vor dem Tod des (der) Versicherten auf Krankheit oder Arbeitslosigkeit zurückzuführen ist oder in dieser Zeit die selbständige oder unselbständige Erwerbstätigkeit wegen Krankheit, Gebrechen oder Schwäche eingeschränkt wurde und dies für die Witwe (den Witwer) günstiger ist.
 (5) Als Einkommen im Sinne der Abs. 3 und 4 gelten:
-- 1. Erwerbseinkommen im Sinne des § 60 Abs. 1,
+- 1. Erwerbseinkommen im Sinne des § 60 Abs. 1 und 1a,
 - 2. wiederkehrende Geldleistungen
   - a) aus der gesetzlichen Sozialversicherung (mit Ausnahme eines Kinderzuschusses und eines besonderen Steigerungsbetrages nach § 141) und aus der Arbeitslosenversicherung sowie nach den Bestimmungen über die Arbeitsmarktförderung und die Sonderunterstützung oder
   - b) auf Grund gleichwertiger landesgesetzlicher oder bundesgesetzlicher Regelungen der Unfallfürsorge (mit Ausnahme eines Kinderzuschusses),
@@ -2365,11 +2365,9 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
 - 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 128 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 128 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
-(________________
-Anm. 1: gemäß BGBl. II Nr. 359/2007 für 2008: 1 616,25 €
-gemäß BGBl. II Nr. 7/2009 für 2009: 1 667,97 €
-gemäß BGBl. II Nr. 450/2009 für 2010: 1 696,27 €
-gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
+(_______________
+Anm. 1: gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 1 762,98 €)
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12098642","since":"1996-08-01","amended_by":"BGBl. Nr. 412/1996"} -->
