@@ -13,10 +13,10 @@ language_status: "official"
 # Controlling-Richtlinien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40035170","since":"2002-08-21"} -->
+<!-- {"label":"§ 1","id":"NOR40129685","since":"2011-07-01","amended_by":"BGBl. II Nr. 209/2011"} -->
 
 **Ziele**
-§ 1. (1) Zur Unterstützung von Steuerung und Kontrolle von Rechtsträgern gemäß § 15b Abs. 1 BHG-Novelle 2002 sowie sonstiger Rechtsträger, für die ein Beteiligungs- und Finanzcontrolling gesetzlich normiert ist, ist ein Beteiligungscontrolling durch den die Anteilsrechte des Bundes verwaltenden bzw. durch den für die Aufsicht zuständigen Bundesminister sowie ein Finanzcontrolling durch den Bundesminister für Finanzen durchzuführen.
+§ 1. (1) Zur Unterstützung von Steuerung und Kontrolle von Rechtsträgern gemäß § 15b Abs. 1 BHG-Novelle 2002 sowie sonstiger Rechtsträger, für die ein Beteiligungs- und Finanzcontrolling gesetzlich normiert ist, ist ein Beteiligungscontrolling durch den die Anteilsrechte des Bundes verwaltenden bzw. durch den für die Aufsicht zuständigen Bundesminister sowie ein Finanzcontrolling durch den Bundesminister für Finanzen durchzuführen. Das Beteiligungscontrolling umfasst auch das Risikocontrolling.
 (2) Dadurch soll die ökonomische Führung dieser Rechtsträger aus der Sicht des Eigentümers Bund unterstützt werden.
 
 ## § 2
@@ -34,18 +34,18 @@ language_status: "official"
 (2) Im Bundesministerium für Finanzen ist für die in Abs. 1 genannten Gesellschaften ein Finanzcontrolling durchzuführen. Aufgabe des Finanzcontrolling ist es, die Entwicklung der aus haushaltsrechtlicher Sicht relevanten Zahlungsströme zwischen Bund und diesen Gesellschaften darzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40035173","since":"2002-08-21"} -->
+<!-- {"label":"§ 4","id":"NOR40129686","since":"2011-07-01","amended_by":"BGBl. II Nr. 209/2011"} -->
 
 **Planungs-, Informations- und Berichterstattungssystem**
 **Beteiligungs- und Finanzcontrolling**
-§ 4. (1) Die Informations- und Berichtspflichten der Gesellschaften im Bereich Beteiligungscontrolling betreffen Kennzahlenvergleiche gemäß dem Berichtsmuster in Anlage 1 (Anm.:
-Anlage (Querformat) nicht darstellbar) (Unternehmensbericht). Der Unternehmensbericht gliedert sich in zwei Teile:
+§ 4. (1) Die Informations- und Berichtspflichten der Gesellschaften im Bereich Beteiligungscontrolling betreffen Kennzahlenvergleiche gemäß dem Berichtsmuster in Anlage 1 (Unternehmensbericht). Der Unternehmensbericht gliedert sich in zwei Teile:
 - a) Bericht über monetäre Unternehmenskennzahlen,
 - b) Bericht über unternehmensspezifische Kennzahlen. Die zu berichtenden unternehmensspezifischen Kennzahlen sind vom Management der Gesellschaft in Abstimmung mit dem zuständigen Bundesministerium festzulegen.
-(2) Die Informations- und Berichtspflichten der Gesellschaften im Bereich Finanzcontrolling betreffen zahlungsstromorientierte Vergleiche gemäß dem Berichtsmuster in Anlage 2 (Anm.: Anlage (Querformat) nicht darstellbar) (Finanzbericht).
+(2) Die Informations- und Berichtspflichten der Gesellschaften im Bereich Finanzcontrolling betreffen zahlungsstromorientierte Vergleiche gemäß dem Berichtsmuster in Anlage 2 (Finanzbericht).
 (3) Die Berichterstattung der Gesellschaften hat auf der Grundlage der einschlägigen gesetzlichen Bestimmungen über die Rechnungslegung zu erfolgen. Die wichtigsten verwendeten Begriffe und die Ermittlung der zu berichtenden Kennzahlen werden in Anlage 3 erläutert.
 (4) Die Berichte haben neben den zahlenmäßigen Darstellungen eine Kurzkommentierung wesentlicher Ziel-Abweichungen (Abweichungen von mehr als 5% im Vergleich zum quartalsweisen Ansatz) und erforderlichenfalls eingeleiteter Korrekturmaßnahmen sowie Erläuterungen zur weiteren Entwicklung (aktuelle Vorschau) zu enthalten.
 (5) Einer Gesellschaft durch gesetzliche Bestimmungen auferlegte Verpflichtungen, die Auswirkungen auf die Grundsätze der Sparsamkeit, Zweckmäßigkeit und Wirtschaftlichkeit haben, sowie Veräußerungen von Immobilienvermögen über einem Verkaufspreis von 500 000 € oder bei denen keine öffentliche Ausbietung stattgefunden hat, sind gesondert auszuweisen.
+(5a) Die Informations- und Berichtspflichten der Gesellschaften im Bereich Risikocontrolling betreffen Angaben gemäß dem Berichtsmuster in Anlage 4, in der auch die wichtigsten verwendeten Begriffe erläutert werden.
 (6) Jede Gesellschaft ist sowohl hinsichtlich des Unternehmensals auch des Finanzberichtes zur quartalsweisen Berichterstattung an das sachlich zuständige Bundesministerium sowie das Bundesministerium für Finanzen verpflichtet. Die Berichte sind entsprechend dem jährlich im Vorhinein vom Bundesministerium für Finanzen festgelegten Berichtsterminkalender zu erstatten und auf Verlangen zusätzlich zu erläutern.
 (7) Die Quartalsberichte sind vom sachlich zuständigen Bundesministerium und vom Bundesministerium für Finanzen auf Vollständigkeit und Plausibilität zu überprüfen; gegebenenfalls sind ergänzende Unterlagen und Erläuterungen anzufordern.
 
@@ -207,3 +207,16 @@ Ausweis der vom Bund gegenüber der Gesellschaft übernommenen Haftungen oder so
 Haftungen bzw. Eventualverbindlichkeiten, wie zB aus Bezugsansprüchen von ehemaligen Bediensteten des Bundes, die infolge der Ausgliederung Arbeitnehmer der Gesellschaft wurden, sind dem Grunde nach anzugeben, solange eine Quantifizierung nicht erfolgt.
 **Haftungen der Gesellschaft zum Stichtag**
 Über Haftungen und Eventualverbindlichkeiten mit/ohne Quantifizierung, welche die Gesellschaft gegen über Dritten übernommen hat, ist von der Gesellschaft laufend zu berichten.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40129687","since":"2011-07-01","amended_by":"BGBl. II Nr. 209/2011"} -->
+
+**Anlage 4**
+**X. QUARTALSBERICHT 20xx DER MUSTER-GESELLSCHAFT**
+**RISIKOCONTROLLING**
+| ALLGEMEINE BRANCHENSPEZIFISCHE RISIKOSITUATION |
+| BESONDERE RISIKOSITUATION DES RECHTSTRÄGERS/KONZERNS BEWERTUNG DES SPEZIFISCHEN GESCHÄFTSRISIKOS (BETRÄGE IN 1.000 €) |
+| Z. Nr. | Beschreibung des Risikos | Risikopotential | Eintritts-wahrscheinlichkeit | Bewertung des Risikos |
+| Ist Vorjahr | Ist zum Berichtszeitpunkt | Zielwert Folgejahr |
+| nicht vermeidbare Risiken |
+| bestandsgefährdende nicht vermeidbare Risiken |
