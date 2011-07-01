@@ -100,14 +100,15 @@ language_status: "official"
 (3) Nach fruchtlosem Verstreichen der gesetzten Frist ist ein ziffernmäßig nicht bestimmter Antrag zurückzuweisen. Auf diese Rechtsfolge ist in der Aufforderung hinzuweisen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40046638","since":"2005-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40124989","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Anbringen**
-§10. (1) Anträge, Erklärungen und Mitteilungen (Anbringen) können in der Form eines Schriftsatzes beim Gericht erster Instanz eingebracht oder zu Protokoll erklärt werden.
+§ 10. (1) Anträge, Erklärungen und Mitteilungen (Anbringen) können in der Form eines Schriftsatzes beim Gericht erster Instanz eingebracht oder zu Protokoll erklärt werden.
 (2) Schriftsätze sind mit so vielen Gleichschriften zu überreichen, wie Parteien am Verfahren beteiligt sind, denen eine Gleichschrift des Schriftsatzes zuzustellen ist. Unterlässt dies eine nicht von einem Rechtsanwalt oder Notar vertretene Partei, so sind die erforderlichen Kopien vom Gericht herzustellen, wenn dies zur Beschleunigung des Verfahrens geboten ist.
-(3) Anbringen müssen die Bezeichnung der Sache, Vor- und Familiennamen und Anschrift des Einschreiters, seines Vertreters sowie - soweit dies erforderlich ist - Namen und Anschriften der ihm bekannten anderen Parteien, in Personenstandssachen überdies auch Tag und Ort der Geburt sowie die Staatsangehörigkeit der Parteien enthalten.
+(3) Anbringen müssen die Bezeichnung der Sache, Vor- und Familiennamen und Anschrift des Einschreiters, seines Vertreters sowie soweit dies erforderlich ist Namen und Anschriften der ihm bekannten anderen Parteien, in Personenstandssachen überdies auch Tag und Ort der Geburt sowie die Staatsangehörigkeit der Parteien enthalten.
 (4) Leidet das Anbringen an einem Form- oder Inhaltsmangel, der weitere Verfahrensschritte hindert, so hat es das Gericht nicht sogleich ab- oder zurückzuweisen, sondern erst für die Verbesserung zu sorgen. War bei dem Anbringen eine Frist einzuhalten, so ist die Partei unter Setzung einer angemessenen Frist aufzufordern, den Mangel zu verbessern. Die Aufforderung hat den Mangel zu bezeichnen und ist nachweislich zuzustellen.
 (5) Wird die gesetzte Frist eingehalten, so gilt das Anbringen als zum ursprünglichen Zeitpunkt eingebracht. Die für eine Notfrist eingeräumte Verbesserungsfrist kann nicht verlängert werden.
+(6) § 86a ZPO gilt sinngemäß.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40105198","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
@@ -385,12 +386,12 @@ language_status: "official"
 § 45. Beschlüsse des Gerichtes erster Instanz können mit Rekurs an das Gericht zweiter Instanz (Rekursgericht) angefochten werden. Verfahrensleitende Beschlüsse sind, soweit nicht ihre selbständige Anfechtung angeordnet ist, nur mit dem Rekurs gegen die Entscheidung über die Sache anfechtbar.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40046674","since":"2005-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR40124991","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Rekursfrist**
-§46. (1) Die Frist für den Rekurs beträgt vierzehn Tage. Sie beginnt mit der Zustellung der schriftlichen Ausfertigung des selbständig anfechtbaren Beschlusses.
+§ 46. (1) Die Frist für den Rekurs beträgt vierzehn Tage. Sie beginnt mit der Zustellung der schriftlichen Ausfertigung des selbständig anfechtbaren Beschlusses.
 (2) Eine nicht aktenkundige Partei, der der Beschluss nicht zugestellt worden ist, kann einen Rekurs bis zu jenem Zeitpunkt erheben, bis zu dem eine aktenkundige Partei einen Rekurs erheben oder eine Rekursbeantwortung erstatten kann.
-(3) Nach Ablauf der Rekursfrist können Beschlüsse angefochten werden, wenn ihre Abänderung oder Aufhebung mit keinem Nachteil für eine andere Person verbunden ist.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 111/2010
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40124992","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
