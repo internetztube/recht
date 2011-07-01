@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Die Rechtsanwaltsprüfung soll die für die Ausübung des Rechtsanwaltsberufs notwendigen Fähigkeiten und Kenntnisse des Prüfungswerbers, im besonderen seine Gewandtheit bei der Einleitung und Besorgung der einem Rechtsanwalt übertragenen öffentlichen und privaten Angelegenheiten sowie seine Eignung zur Abfassung von Rechtsurkunden und Rechtsgutachten sowie zum geordneten schriftlichen und mündlichen Vortrag einer Rechts- und Sachlage nachweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40095116","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 2","id":"NOR40124544","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§ 2. (1) Die Rechtsanwaltsprüfung kann nach Abschluss eines Studiums des österreichischen Rechts (§ 3 RAO) und einer praktischen Verwendung im Ausmaß von drei Jahren, hievon mindestens neun Monate bei Gericht und mindestens zwei Jahre bei einem Rechtsanwalt, abgelegt werden.
+§ 2. (1) Die Rechtsanwaltsprüfung kann nach Abschluss eines Studiums des österreichischen Rechts (§ 3 RAO) und einer praktischen Verwendung im Ausmaß von drei Jahren, hievon mindestens fünf Monate bei Gericht oder einer Staatsanwaltschaft und mindestens zwei Jahre bei einem Rechtsanwalt, abgelegt werden.
 (2) Voraussetzung für die Ablegung der Rechtsanwaltsprüfung ist überdies die Teilnahme an den für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen.
 
 ## § 3
