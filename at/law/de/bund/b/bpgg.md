@@ -366,14 +366,14 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 (5) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40102038","since":"2009-01-01","amended_by":"BGBl. I Nr. 128/2008"} -->
+<!-- {"label":"§ 22","id":"NOR40124696","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
 § 22. (1) Zur Entscheidung in Angelegenheiten nach diesem Bundesgesetz sind zuständig:
 Für Personen nach
-- 1. § 3 Abs. 1 Z 1 lit. a bis f und Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger;
-- 2. § 3 Abs. 1 Z 2 und 3 der zuständige Unfallversicherungsträger;
+- 1. § 3 Abs. 1 Z 1 lit. a bis f und Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt für die Gewährung der Vollrente zuständig ist, die Pensionsversicherungsanstalt;
+- 2. § 3 Abs. 1 Z 2 und 3 der zuständige Unfallversicherungsträger; in jenem Bereich, in dem die Allgemeine Unfallversicherungsanstalt zuständig ist, die Pensionsversicherungsanstalt;
 - 3. § 3 Abs. 1 Z 4 lit. a und i, ausgenommen im Bereich der Österreichischen Post Aktiengesellschaft, der Telekom Austria Aktiengesellschaft und der Österreichischen Postbus Aktiengesellschaft, sowie lit. f, g, h und k die Versicherungsanstalt öffentlich Bediensteter;
 - 4. § 3 Abs. 1 Z 4 lit. d die Versicherungsanstalt öffentlich Bediensteter;
 - 5. § 3 Abs. 1 Z 4 lit. a und i im Bereich der Österreichischen Post Aktiengesellschaft und der Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter, sowie im Bereich der Österreichischen Postbus Aktiengesellschaft das gemäß § 17 Abs. 2 PTSG eingerichtete Personalamt;
@@ -386,7 +386,7 @@ Für Personen nach
 (3) Der Bundesminister für Arbeit und Soziales ist ermächtigt, durch Verordnung die Durchführung des Bundespflegegeldgesetzes einem Entscheidungsträger zu entziehen und einem anderen Entscheidungsträger zu übertragen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40124697","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40124701","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **5. ABSCHNITT**
 **Kostenersatz**
