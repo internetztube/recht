@@ -184,15 +184,15 @@ Beschlüsse.
 (3) Die Abs. 1 und 2 sind im Verfahren vor dem Berufungsgericht mit der Maßgabe sinngemäß anzuwenden, daß die drei Richter die Tagsatzung durchführen können.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12011272","since":"1987-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40124903","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Grundsätze der Senatsbildung**
-§12. (1) Die für die jeweilige Rechtsstreitigkeit zuzuziehenden fachkundigen Laienrichter werden durch ihre Ladung vom Vorsitzenden bestimmt; vorbehaltlich des Abs.3 zweiter Halbsatz haben sie je zur Hälfte dem Kreis der Arbeitgeber und dem der Arbeitnehmer anzugehören.
+§ 12. (1) Die für die jeweilige Rechtsstreitigkeit zuzuziehenden fachkundigen Laienrichter werden durch ihre Ladung vom Vorsitzenden bestimmt; vorbehaltlich des Abs. 3 zweiter Halbsatz haben sie je zur Hälfte dem Kreis der Arbeitgeber und dem der Arbeitnehmer anzugehören.
 (2) In Arbeitsrechtssachen sollen die fachkundigen Laienrichter den Berufsgruppen der an der Rechtsstreitigkeit beteiligten Parteien angehören.
-(3) In Sozialrechtssachen sollen die fachkundigen Laienrichter den Berufsgruppen der Versicherten und ihrer Arbeitgeber angehören, wenn im Einzelfall besondere Kenntnisse bezüglich der Berufsausübung der Versicherten von Bedeutung sein können; in Streitsachen nach dem Gewerblichen Sozialversicherungsgesetz, BGBl. Nr.560/1978, dem Bauern-Sozialversicherungsgesetz, BGBl. Nr.559/1978, dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr.624/1978, dem Bundesgesetz über die Gewährung der Leistung der Betriebshilfe (des Wochengeldes) an Mütter, die in der gewerblichen Wirtschaft oder in der Land- und Forstwirtschaft selbständig erwerbstätig sind, BGBl. Nr.359/1982, und - wenn der Kläger ein Notar ist - nach dem Notarversicherungsgesetz1972, BGBl. Nr.66, haben alle fachkundigen Laienrichter dem Kreis der Arbeitgeber anzugehören.
-(4) Aus den für den Kreis der Arbeitgeber oder Arbeitnehmer beziehungsweise für eine Berufsgruppe gewählten (entsandten) fachkundigen Laienrichtern sollen diese vom Vorsitzenden für die verschiedenen Rechtsstreitigkeiten in abwechselnder Folge bestimmt werden, wobei auf die Einfachheit, Raschheit und Zweckmäßigkeit des einzelnen Verfahrens sowie - besonders in den Fällen des §35 Abs.7 und 9 - auf den Wohnsitz, gewöhnlichen Aufenthalt oder Beschäftigungsort der fachkundigen Laienrichter und auf ihre Heranziehung in möglichst gleichem Ausmaß Bedacht zu nehmen ist.
+(3) In Sozialrechtssachen sollen die fachkundigen Laienrichter den Berufsgruppen der Versicherten und ihrer Arbeitgeber angehören, wenn im Einzelfall besondere Kenntnisse bezüglich der Berufsausübung der Versicherten von Bedeutung sein können; in Streitsachen nach dem Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 560/1978, dem Bauern-Sozialversicherungsgesetz, BGBl. Nr. 559/1978, dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, dem Bundesgesetz über die Gewährung der Leistung der Betriebshilfe (des Wochengeldes) an Mütter, die in der gewerblichen Wirtschaft oder in der Land- und Forstwirtschaft selbständig erwerbstätig sind, BGBl. Nr. 359/1982, und – wenn der Kläger ein Notar ist – nach dem Notarversicherungsgesetz 1972, BGBl. Nr. 66, haben alle fachkundigen Laienrichter dem Kreis der Arbeitgeber anzugehören.
+(4) Aus den für den Kreis der Arbeitgeber oder Arbeitnehmer beziehungsweise für eine Berufsgruppe gewählten (entsandten) fachkundigen Laienrichtern sollen diese vom Vorsitzenden für die verschiedenen Rechtsstreitigkeiten in abwechselnder Folge bestimmt werden, wobei auf die Einfachheit, Raschheit und Zweckmäßigkeit des einzelnen Verfahrens sowie – besonders in den Fällen des § 35 Abs. 7 und 9 – auf den Wohnsitz, gewöhnlichen Aufenthalt oder Beschäftigungsort der fachkundigen Laienrichter und auf ihre Heranziehung in möglichst gleichem Ausmaß Bedacht zu nehmen ist.
 (5) Sind für eine Berufsgruppe keine fachkundigen Laienrichter gewählt (entsandt) oder stehen sie nicht ohne Schwierigkeiten zur Verfügung, so sollen die fachkundigen Laienrichter artverwandten Berufsgruppen angehören.
-(6) Bei der Bestimmung der fachkundigen Laienrichter soll sich die Senatszusammensetzung (§412 ZPO) nicht ändern; soweit dies nicht vermieden werden kann, sind die Gründe hiefür im Akt festzuhalten.
+(6) Bei der Bestimmung der fachkundigen Laienrichter sollen Änderungen der Senatszusammensetzung (§ 412 ZPO) tunlichst vermieden werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12015026","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
@@ -460,14 +460,14 @@ oder
 (3) Wird die Richtigkeit der Gerichtsbesetzung bezweifelt, so hat das Gericht, sofern nicht nach Abs. 1 eine Heilung eingetreten ist, mit Beschluß auszusprechen, in welcher Gerichtsbesetzung das Verfahren fortzuführen ist. Gleichzeitig mit der Verkündung dieses Beschlusses kann der Senat anordnen, daß sogleich in der Hauptsache verhandelt wird; der § 261 Abs. 2 zweiter und dritter Satz sowie Abs. 3 ZPO ist sinngemäß anzuwenden. Ändert sich nach dem Beschluß die Gerichtsbesetzung, so ist § 412 Abs. 2 ZPO anzuwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12016426","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 38","id":"NOR40124904","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Wahrnehmung von Unzuständigkeiten**
-§38. (1) Soweit im folgenden nichts anderes bestimmt ist, haben die Gerichte das Fehlen der inländischen Gerichtsbarkeit sowie der sachlichen und örtlichen Zuständigkeit in jeder Lage des Verfahrens von Amts wegen wahrzunehmen. Das Fehlen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit wird jedoch nach §104 Abs.3 JN - gegebenenfalls im Zusammenhang mit §40 Abs.3 - geheilt; dies, soweit nach Völkerrecht oder besonderen gesetzlichen Anordnungen nicht ausdrücklich anderes bestimmt ist.
-(2) Ist für eine Rechtsstreitigkeit anstelle des angerufenen Gerichts ein anderes Gericht als Arbeits- und Sozialgericht zuständig, so hat sie das angerufene Gericht, sofern seine Unzuständigkeit nicht geheilt ist, nach Anhörung des Klägers an das nicht offenbar unzuständige Gericht von Amts wegen zu überweisen.
-(3) Eine Änderung der Zuständigkeit nach §7 Abs.3 ist nur zu beachten, wenn der Versicherte sie unverzüglich, spätestens jedoch am Beginn der nächsten Tagsatzung zur mündlichen Streitverhandlung, geltend macht. In diesem Fall ist die Rechtsstreitigkeit an das nunmehr zuständige Gericht zu überweisen.
+§ 38. (1) Soweit im folgenden nichts anderes bestimmt ist, haben die Gerichte das Fehlen der inländischen Gerichtsbarkeit sowie der sachlichen und örtlichen Zuständigkeit in jeder Lage des Verfahrens von Amts wegen wahrzunehmen. Das Fehlen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit wird jedoch nach § 104 Abs. 3 JN – gegebenenfalls im Zusammenhang mit § 40 Abs. 3 – geheilt; dies, soweit nach Völkerrecht oder besonderen gesetzlichen Anordnungen nicht ausdrücklich anderes bestimmt ist.
+(2) Ist für eine Rechtsstreitigkeit anstelle des angerufenen Gerichts ein anderes Gericht als Arbeits- und Sozialgericht zuständig, so hat sie das angerufene Gericht, sofern seine Unzuständigkeit nicht geheilt ist, an das nicht offenbar unzuständige Gericht von Amts wegen zu überweisen.
+(3) Eine Änderung der Zuständigkeit nach § 7 Abs. 3 ist nur zu beachten, wenn der Versicherte sie unverzüglich, spätestens jedoch am Beginn der nächsten Tagsatzung zur mündlichen Streitverhandlung, geltend macht. In diesem Fall ist die Rechtsstreitigkeit an das nunmehr zuständige Gericht zu überweisen.
 (4) Das Gericht, an das die Rechtsstreitigkeit überwiesen worden ist, ist an den rechtskräftigen Ausspruch über die sachliche Zuständigkeit gebunden; seine örtliche Unzuständigkeit darf es nicht mit der Begründung aussprechen, daß doch das überweisende Gericht zuständig ist.
-(5) Erklären sich in einer Sozialrechtssache (§65) mehrere Landesgerichte als Arbeits- und Sozialgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Rechtssache als erstem anhängig gemacht worden ist.
+(5) Erklären sich in einer Sozialrechtssache (§ 65) mehrere Landesgerichte als Arbeits- und Sozialgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Rechtssache als erstem anhängig gemacht worden ist.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40124905","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -798,13 +798,14 @@ ZPO;
 (2) Im Fall einer Unterbrechung nach Abs. 1 hat das Gericht auf Antrag des Klägers dem Beklagten eine vorläufige Leistung bis zur rechtskräftigen Beendigung des gerichtlichen Verfahrens durch Beschluß aufzuerlegen, soweit der Kläger seinen Anspruch dem Grunde und der Höhe nach glaubhaft macht. Dem Rekurs gegen den dem Antrag des Klägers zur Gänze oder teilweise stattgebenden Beschluß kann aufschiebende Wirkung nicht zuerkannt werden. Im übrigen sind die für einstweilige Verfügungen geltenden Bestimmungen sinngemäß anzuwenden, ausgenommen jene über die Gefährdungsbescheinigung und die Sicherheitsleistung. Wird in der Folge die Klage rechtskräftig abgewiesen oder die dem Kläger zustehende Leistung rechtskräftig in einer geringeren Höhe festgesetzt, so gilt für seine Rückzahlungspflicht der § 91 Abs. 2 bis 5 sinngemäß.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40030107","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 75","id":"NOR40124906","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Weitere Verfahrensbesonderheiten**
-§75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§170 ZPO) sowie über Versäumungsurteile sind, ausgenommen in Rechtsstreitigkeiten nach §65 Abs.1 Z3 und 7, nicht anzuwenden.
+§ 75. (1) Die Bestimmungen über das Ruhen des Verfahrens infolge Nichterscheinens der Parteien (§ 170 ZPO) sowie über Versäumungsurteile sind, ausgenommen in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 3 und 7, nicht anzuwenden.
 (1a) Der Erlag eines Kostenvorschusses zur Deckung der mit der Aufnahme eines Beweises verbundenen Kosten ist nicht anzuordnen.
-(2) Auch im Falle einer schriftlichen Begutachtung ist der Sachverständige von Amts wegen zur Erörterung des Gutachtens (§357 ZPO) zur mündlichen Streitverhandlung zu laden, es sei denn, daß es offenkundig der Erörterung nicht bedarf.
+(2) Auch im Falle einer schriftlichen Begutachtung ist der Sachverständige von Amts wegen zur Erörterung des Gutachtens (§ 357 ZPO) zur mündlichen Streitverhandlung zu laden, es sei denn, daß es offenkundig der Erörterung nicht bedarf.
 (3) Rechtsstreitigkeiten können durch gerichtlichen Vergleich ganz oder teilweise beigelegt werden.
+(4) Als Dolmetscher ist eine vom Bundesministerium für Justiz oder in dessen Auftrag von der Justizbetreuungsagentur zur Verfügung gestellte geeignete Person zu bestellen. Steht eine geeignete Person nicht oder nicht für die angefragte Zeit zur Verfügung, so kann das Gericht auch eine andere geeignete Person als Dolmetscher bestellen. Dabei ist vorrangig eine in die Gerichtssachverständigen- und Gerichtsdolmetscherliste (§ 2 Abs. 1 SDG) eingetragene Person zu bestellen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12014380","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
@@ -923,13 +924,14 @@ ZPO;
 (4) Wird in einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 2 oder über die Kostenersatzpflicht des Versicherten nach § 65 Abs. 1 Z 5 die Klage abgewiesen, weil eine Rückersatz- oder Kostenersatzpflicht des Klägers besteht, so ist ihm unter einem der Rück(Kosten)ersatz an den Beklagten aufzuerlegen. Hiebei ist die Leistungsfrist unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Klägers nach Billigkeit zu bestimmen; insoweit kann das Gericht die Zahlung auch in Raten anordnen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12015056","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 90","id":"NOR40124907","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-**3. Unterabschnitt - Rechtsmittelverfahren**
-§90. Für das Rechtsmittelverfahren gelten folgende Besonderheiten:
-- 1. die ausschließliche Anfechtung des Ausspruchs über die Leistungsfrist sowie die Ratenanordnung (§89 Abs.3 und 4) ist nicht zulässig;
-- 2. in Rechtsstreitigkeiten nach §65 Abs.1 Z1, 4, 6 und 8 hemmt die Revision des Versicherungsträgers die Vollstreckbarkeit nicht;
-- 3. in Rechtsstreitigkeiten nach §65 Abs.1 Z1, 6 oder 8 ist der Auftrag nach §89 Abs.2 in das Urteil des Rechtsmittelgerichts von Amts wegen aufzunehmen, auch wenn dieser Auftrag im angefochtenen Urteil fehlt.
+**3. Unterabschnitt – Rechtsmittelverfahren**
+§ 90. (1) Für das Rechtsmittelverfahren gelten folgende Besonderheiten:
+- 1. die ausschließliche Anfechtung des Ausspruchs über die Leistungsfrist sowie die Ratenanordnung (§ 89 Abs. 3 und 4) ist nicht zulässig;
+- 2. in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1, 4, 6 und 8 hemmt die Revision des Versicherungsträgers die Vollstreckbarkeit nicht;
+- 3. in Rechtsstreitigkeiten nach § 65 Abs. 1 Z 1, 6 oder 8 ist der Auftrag nach § 89 Abs. 2 in das Urteil des Rechtsmittelgerichts von Amts wegen aufzunehmen, auch wenn dieser Auftrag im angefochtenen Urteil fehlt.
+(2) Ein Fall des § 496 Abs. 3 ZPO liegt insbesondere vor, wenn die Ergänzung der Verhandlung nur in der Einholung eines Gutachtens besteht. Im Beweisergänzungsverfahren ist Vorbringen zur Änderung des Gesundheitszustandes unzulässig. Ergeben sich aufgrund des eingeholten Gutachtens Weiterungen des Verfahrens, so kann die Sache an die erste Instanz zurückverwiesen werden.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12015057","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
