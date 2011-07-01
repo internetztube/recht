@@ -40,10 +40,63 @@ language_status: "official"
 § 3. Visa werden in Form einer Visummarke gemäß der Verordnung (EG) Nr. 1683/95 über eine einheitliche Visagestaltung, ABl. Nr. L 164 vom 14.07.1995 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 856/2008, ABl. Nr. L 235 vom 20.07.2008 S. 1, erteilt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40073030","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40129654","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+
+**Form der Antragstellung für Visa zum Zweck der Arbeitssuche**
+§ 4. Anträge gemäß § 24a Abs. 1 FPG sind schriftlich zu stellen und persönlich bei der jeweiligen Vertretungsbehörde im Ausland einzubringen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40129655","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+
+**Form der Urkunden und Nachweise für Visa zum Zweck der Arbeitssuche**
+§ 5. (1) Die für die Antragstellung gemäß § 24a Abs. 1 FPG erforderlichen Urkunden und Nachweise sind der Vertretungsbehörde im Original vorzulegen.
+(2) Urkunden und Nachweise gemäß § 6, die nicht in deutscher oder englischer Sprache verfasst sind, sind auf Verlangen der Vertretungsbehörde zusätzlich in einer Übersetzung in deutscher oder englischer Sprache vorzulegen.
+(3) Die Vertretungsbehörde prüft die vorgelegten Urkunden und Nachweise gemäß § 7 auf ihre Vollständigkeit und bestätigt dies im Formular des Arbeitsmarktservice. Urkunden und Nachweise gemäß § 7, die nicht in deutscher oder englischer Sprache verfasst sind, sind jedenfalls zusätzlich in einer Übersetzung in deutscher oder englischer Sprache und auf Verlangen der Zentralen Ansprechstelle des Arbeitsmarktservice in beglaubigter Form vorzulegen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40129656","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+
+**Urkunden und Nachweise für Visa zum Zweck der Arbeitssuche**
+§ 6. (1) Dem Antrag auf Ausstellung eines Visums gemäß § 24a Abs. 1 FPG sind – unbeschadet weiterer Urkunden und Nachweise nach § 7 – folgende Urkunden und Nachweise anzuschließen:
+- 1. gültiges Reisedokument (§ 2 Abs. 4 Z 4 und 5 FPG);
+- 2. Geburtsurkunde oder ein dieser gleichzuhaltendes Dokument;
+- 3. aktuelles Lichtbild des Antragstellers;
+- 4. Nachweis einer Unterkunft zumindest zum Zeitpunkt der Einreise;
+- 5. Nachweis über einen in Österreich leistungspflichtigen und alle Risiken abdeckenden Krankenversicherungsschutz;
+- 6. Nachweis des gesicherten Lebensunterhaltes, insbesondere durch Lohnzettel, Lohnbestätigungen oder durch Nachweis eigenen Vermögens in ausreichender Höhe.
+(2) Betreffend Abs. 1 Z 5 und 6 gilt § 21 Abs. 6 FPG in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011.
+(3) Das Lichtbild gemäß Abs. 1 Z 3 hat den Normen nach Art. 13 der Verordnung (EG) Nr. 810/2009 über einen Visakodex der Gemeinschaft, ABl. Nr. L 243 vom 15.09.2009 S. 1, zu entsprechen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40129657","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+
+**Weitere Urkunden und Nachweise für Visa zum Zweck der Arbeitssuche**
+§ 7. Zusätzlich zu den in § 6 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Visums gemäß § 24a Abs. 1 FPG weitere Urkunden und Nachweise gemäß § 12 iVm Anlage A Ausländerbeschäftigungsgesetz (AuslBG), BGBl. Nr. 218/1975, anzuschließen:
+- 1. zum Nachweis eines Studienabschlusses an einer tertiären Bildungseinrichtung mit vierjähriger Mindestdauer:
+  - a) Urkunde über den erfolgreichen Abschluss des Studiums und
+  - b) Nachweis über den Status der Universität oder sonstigen tertiären Bildungseinrichtung;
+- 2. zum Nachweis einer Habilitation das Dokument, mit dem diese zuerkannt wird;
+- 3. zum Nachweis des letztjährigen Bruttojahresgehaltes in einer Führungsposition eines börsennotierten Unternehmens oder eines Unternehmens, für dessen Aktivitäten bzw. Geschäftsfeld eine positive Stellungnahme der zuständigen Außenhandelsstelle vorliegt:
+  - a) Steuerbescheid oder Lohnbestätigung,
+  - b) Bestätigung des Dienstgebers, dass der Antragsteller in einer Führungsposition tätig war und
+  - c) Nachweis, dass das Unternehmen an der Börse notiert ist oder eine positive Stellungnahme der zuständigen Außenhandelsstelle betreffend die Aktivitäten bzw. das Geschäftsfeld des Unternehmens;
+- 4. zum Nachweis einer Forschungs- oder Innovationstätigkeit:
+  - a) Nachweis wissenschaftlicher Publikationen unter Angabe des Titels und der Fundstelle,
+  - b) Bestätigung einer Universität oder einer öffentlichen oder privaten Forschungseinrichtung, dass der Antragsteller in der Forschung und Entwicklung oder in der wissenschaftlichen, einschließlich der forschungsgeleiteten akademischen Lehre tätig war, oder
+  - c) Nachweis einer Patentanmeldung mittels Auszug aus dem nationalen oder regionalem Patentregister;
+- 5. zum Nachweis anerkannter Auszeichnungen und Preise eine die Verleihung bestätigende Urkunde;
+- 6. zum Nachweis von Berufserfahrung:
+  - a) Dienstzeugnis und
+  - b) Arbeitsbestätigung;
+- 7. zum Nachweis von Kenntnissen der deutschen oder englischen Sprache ein diese Kenntnisse bestätigendes international anerkanntes Sprachdiplom oder Kurszeugnis;
+- 8. zum Nachweis eines Studiums in Österreich (zweiter Studienabschnitt oder Hälfte der ECTS-Anrechnungspunkte) das entsprechende Studienbuch und die entsprechenden Prüfungszeugnisse;
+- 9. zum Nachweis eines Diplomstudiums oder Bachelor- und Masterstudiums in Österreich eine Urkunde über den erfolgreichen Abschluss dieses Studiums.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40129651","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Flugtransitvisum**
-§ 4. (1) Staatsangehörige der folgenden Staaten sowie Drittstaatsangehörige, deren Reisedokument von einem dieser Staaten ausgestellt wurde, brauchen für den Transit über einen österreichischen Flugplatz ein Flugtransitvisum, sofern sie nicht bereits im Besitz eines anderen Visums oder eines Aufenthaltstitels sind:
+§ 8. (1) Staatsangehörige der folgenden Staaten sowie Drittstaatsangehörige, deren Reisedokument von einem dieser Staaten ausgestellt wurde, brauchen für den Transit über einen österreichischen Flugplatz ein Flugtransitvisum, sofern sie nicht bereits im Besitz eines anderen Visums oder eines Aufenthaltstitels sind:
 - 1. Äthiopien
 - 2. Afghanistan
 - 3. Bangladesch
@@ -51,80 +104,110 @@ language_status: "official"
 - 5. Ghana
 - 6. Irak
 - 7. Iran
-- 8. Liberia
-- 9. Nigeria
-- 10. Pakistan
-- 11. Somalia
-- 12. Sri Lanka
-- 13. Demokratische Republik Kongo
+- 8. Nigeria
+- 9. Pakistan
+- 10. Somalia
+- 11. Sri Lanka
+- 12. Demokratische Republik Kongo
 (2) Drittstaatsangehörige gemäß Abs. 1 benötigen kein Flugtransitvisum, sofern sie für die Dauer des Transitaufenthaltes im Besitz
 - 1. eines Aufenthaltstitels von Andorra, Japan, Kanada, Monaco, San Marino, Schweiz, des Staates der Vatikanstadt oder der USA sind, der ein absolutes Rückkehrrecht gewährleistet,
 - 2. eines Visums oder Aufenthaltstitels eines Vertragsstaates (§ 2 Abs. 4 Z 7 FPG) oder
 - 3. eines Aufenthaltstitels eines EWR-Mitgliedstaates sind.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR40098972","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
+## § 9
+<!-- {"label":"§ 9","id":"NOR40129652","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
-**Ausnahmen von der Sichtvermerkspflicht im öffentlichen Interesse**
-§ 5. (1) Von der Sichtvermerkspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. Nr. L 81 vom 21.03.2001, zuletzt geändert durch die Verordnung (EG) Nr. 1932/2006, ABl. Nr. L 405 vom 30.12.2006 S. 23, für die Dauer einer Reise ausgenommen,
+**Ausnahmen von der Visumspflicht im öffentlichen Interesse**
+§ 9. (1) Von der Visumspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. Nr. L 81 vom 21.03.2001, zuletzt geändert durch die Verordnung (EG) Nr. 1932/2006, ABl. Nr. L 405 vom 30.12.2006 S. 23, für die Dauer einer Reise ausgenommen,
 - 1. zu der sie vom Bundespräsidenten, einem Präsidenten des Nationalrates, dem Präsidenten des Bundesrates, der Bundesregierung, einem Mitglied der Bundesregierung oder einem Landeshauptmann eingeladen wurden oder
 - 2. während der sie eine nach Z 1 eingeladene Person begleiten.
-(2) Von der Sichtvermerkspflicht sind Drittstaatsangehörige für die Dauer der Durchreise ausgenommen, die
+(2) Von der Visumspflicht sind Drittstaatsangehörige für die Dauer der Durchreise ausgenommen, die
 - 1. als Flug- und Begleitpersonal eines Hilfs- oder Rettungsflugs mitwirken sowie sonstige Helfer bei Katastrophen- und Unglücksfällen oder
 - 2. als Schiffspersonal auf Schiffen, wenn sie im Besitz eines Donauschifferausweises und in die Besatzungsliste eingetragen sind und das Schiff oder den Hafen (§ 2 Z 20 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997 idF BGBl. I Nr. 123/2005) nicht verlassen.
-(3) Teilnehmer an Schulreisen mit Wohnsitz in einem anderen Mitgliedstaat der Europäischen Union benötigen für einen Kurzaufenthalt im oder für die Durchreise durch das Hoheitsgebiet keinen Sichtvermerk, wenn
+(3) Teilnehmer an Schulreisen mit Wohnsitz in einem anderen Mitgliedstaat der Europäischen Union benötigen für einen Kurzaufenthalt im oder für die Durchreise durch das Hoheitsgebiet keinen Visum, wenn
 - 1. die Voraussetzungen nach § 2 vorliegen oder
 - 2. die Voraussetzungen nach § 2 Z 1 und 2 vorliegen und der Betreffende ein Reisedokument vorweisen kann.
-(4) Von der Sichtvermerkspflicht sind weiters ausgenommen:
+(4) Von der Visumspflicht sind weiters ausgenommen:
 - 1. Inhaber von Diplomaten- oder Dienstpässen des Heiligen Stuhls;
 - 2. Inhaber eines Laissez-passer der Vereinten Nationen;
 - 3. Inhaber von Ausweisen der Europäischen Gemeinschaften;
 - 4. Inhaber von türkischen Spezialpässen und
 - 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens.
 
-## § 5a
-<!-- {"label":"§ 5a","id":"NOR40114140","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+## § 10
+<!-- {"label":"§ 10","id":"NOR40129658","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+
+**Aufgaben des Menschenrechtsbeobachters bei Abschiebungen**
+§ 10. (1) Bei Abschiebungen, die das Bundesministerium für Inneres organisiert oder mitorganisiert hat oder bei Joint Return Operations gemäß Art. 9 der Verordnung (EG) Nr. 2007/2004 des Rates vom 26. Oktober 2004 zur Errichtung einer Europäischen Agentur für die operative Zusammenarbeit an den Außengrenzen der Mitgliedstaaten der Europäischen Union, hat ein Menschenrechtsbeobachter ab dem Kontaktgespräch teilzunehmen. Dieser hat die Beobachtung der Abschiebung bis zur Ankunft des Fremden im Herkunftsstaat wahrzunehmen, sofern es sich nicht um einen Linienflug handelt.
+(2) Der Menschenrechtsbeobachter hat binnen einer Woche über den Ablauf der durchgeführten Abschiebung einen Bericht zu verfassen und der Bundesministerin für Inneres vorzulegen. Die Bundesministerin für Inneres übermittelt den Bericht binnen drei Wochen nach Erhalt in anonymisierter Form an den Vorsitzenden des Menschenrechtsbeirates.
+(3) Der Bundesministerin für Inneres obliegt die Auswahl der Menschenrechtsbeobachter. Es können auch juristische Personen mit den Aufgaben gemäß Abs. 1 und Abs. 2 betraut werden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40129653","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Äußere Form der Karte für Geduldete**
-§ 5a. Karten für Geduldete werden nach dem Muster der Anlage A ausgestellt.
+§ 11. Karten für Geduldete werden nach dem Muster der Anlage A ausgestellt.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR40098973","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
+## § 12
+<!-- {"label":"§ 12","id":"NOR40129659","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+
+**Hinterlegung von Dokumenten**
+§ 12. (1) Als Dokumente für Auflagen gemäß §§ 54 Abs. 4 Z 3, 56 Abs. 2 Z 3 und 63 Abs. 4 Z 3 FPG gelten ein Reisedokument (§ 2 Abs. 4 Z 4 oder 5 FPG), ersatzweise ein Personaldokument oder ein vergleichbares Dokument, aus dem insbesondere Name, Vorname und Geburtsdatum hervorgehen.
+(2) Als vergleichbare Dokumente gemäß Abs. 1 gelten insbesondere
+- 1. Geburtsurkunde;
+- 2. Fremdenpässe und Konventionsreisepässe;
+- 3. Nachweis über die Staatsangehörigkeit;
+- 4. Führerschein.
+(3) Dem Fremden ist über die Hinterlegung von Dokumenten eine Bestätigung auszustellen.
+(4) Die Dokumente sind, sobald sie nicht mehr für Verfahren oder für eine Abschiebung nach dem FPG benötigt werden, dem Fremden zurückzustellen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40129660","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+
+**Hinterlegung von finanziellen Sicherheiten**
+§ 13. (1) Die Höhe der finanziellen Sicherheit gemäß §§ 56 Abs. 2 Z 4, 71 Abs. 2 Z 3 und 77 Abs. 3 Z 3 FPG ist jeweils im Einzelfall angemessen und verhältnismäßig festzusetzen. Diese beträgt höchstens 200 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a bb Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955.
+(2) Dem Fremden ist über die Hinterlegung der finanziellen Sicherheit eine Bestätigung auszustellen.
+(3) Die finanzielle Sicherheit ist dem Fremden zurückzustellen, sobald die Gründe für die Festsetzung dieser Auflage weggefallen sind.
+(4) Die finanzielle Sicherheit verfällt zugunsten des Bundes, wenn sich der Fremde dem Verfahren oder einer Maßnahme nach dem FPG entzieht. Der Fremde ist hierüber bei der Hinterlegung der finanziellen Sicherheit nachweislich zu informieren.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40129661","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Form und Inhalt von Fremdenpässen**
-§ 6. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
+§ 14. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 222/2006, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
 
-## § 6a
-<!-- {"label":"§ 6a","id":"NOR40114141","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+## § 15
+<!-- {"label":"§ 15","id":"NOR40129662","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Äußere Form der Identitätskarte für Fremde**
-§ 6a. Identitätskarten für Fremde werden nach dem Muster der Anlage B ausgestellt.
+§ 15. Identitätskarten für Fremde werden nach dem Muster der Anlage B ausgestellt.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40098974","since":"2008-06-13","amended_by":"BGBl. II Nr. 188/2008"} -->
+## § 16
+<!-- {"label":"§ 16","id":"NOR40129663","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Äußere Form des Rückkehrausweises für Staatsbürger eines Mitgliedstaates der Europäischen Union**
-§ 7. Rückkehrausweise werden entsprechend den Regelungen des Beschlusses 96/409/GASP zur Ausarbeitung eines Rückkehrausweises, ABl. Nr. L 168 vom 06.07.1996 S. 4, zuletzt geändert durch den Beschluss 2006/881/GASP, ABl. Nr. L 363 vom 20.12.2006 S. 422, ausgestellt.
+§ 16. Rückkehrausweise werden entsprechend den Regelungen des Beschlusses 96/409/GASP zur Ausarbeitung eines Rückkehrausweises, ABl. Nr. L 168 vom 06.07.1996 S. 4, zuletzt geändert durch den Beschluss 2006/881/GASP, ABl. Nr. L 363 vom 20.12.2006 S. 422, ausgestellt.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR40073034","since":"2006-01-01"} -->
+## § 17
+<!-- {"label":"§ 17","id":"NOR40129664","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Äußere Form des Reisedokuments für die Rückführung von Drittstaatsangehörigen**
-§ 8. Reisedokumente für die Rückführung von Drittstaatsangehörigen werden nach dem Muster der Empfehlung des Rates vom 30. November 1994 bezüglich der Einführung eines Standardreisedokuments für die Rückführung von Staatsangehörigen dritter Länder, ABl. Nr. C 274 vom 19.9.1996 S. 18, ausgestellt.
+§ 17. Reisedokumente für die Rückführung von Drittstaatsangehörigen werden nach dem Muster der Empfehlung des Rates vom 30. November 1994 bezüglich der Einführung eines Standardreisedokuments für die Rückführung von Staatsangehörigen dritter Länder, ABl. Nr. C 274 vom 19.9.1996 S. 18, ausgestellt.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40114138","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+## § 18
+<!-- {"label":"§ 18","id":"NOR40129665","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Pflichten und Information der Beförderungsunternehmer**
-§ 9. (1) Die vom Beförderungsunternehmer bekannt zu gebenden Daten (§ 111 Abs. 2 FPG) können in Form von Fotokopien der Dokumente oder unter Verwendung eines dem Beförderungsunternehmer zur Verfügung gestellten Formulars übermittelt werden.
+§ 18. (1) Die vom Beförderungsunternehmer bekannt zu gebenden Daten (§ 111 Abs. 2 FPG) können in Form von Fotokopien der Dokumente oder unter Verwendung eines dem Beförderungsunternehmer zur Verfügung gestellten Formulars übermittelt werden.
+(1a) Die vom Beförderungsunternehmer bei Abschluss der passagierbezogenen Formalitäten vorab zu übermittelnden Daten gemäß § 111 Abs. 3 FPG sind an eine vom Bundesministerium für Inneres bekannt zu gebende Zustelladresse zu übermitteln.
 (2) Der Bundesminister für Inneres gibt einem Beförderungsunternehmer auf Anfrage jene Staaten bekannt, deren Staatsangehörige für die Einreise nach Österreich eine Berechtigung benötigen.
 (3) Die Behörde hat über Verlangen des Beförderungsunternehmers über die Zurückweisung eines Fremden den internationalen Gepflogenheiten entsprechend ein Dokument auszustellen und dem Beförderungsunternehmer zu übergeben.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR40073036","since":"2006-01-01"} -->
+## § 19
+<!-- {"label":"§ 19","id":"NOR40129666","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Kosten**
-§ 10. (1) Als Kosten, die der Behörde oder dem Bund bei der Durchsetzung eines Aufenthaltsverbotes, einer Ausweisung oder Zurückschiebung oder bei der Vollziehung der Schubhaft entstehen (§ 113 Abs. 1 FPG), kommen insbesondere in Betracht:
+§ 19. (1) Als Kosten, die der Behörde oder dem Bund bei der Durchsetzung eines Aufenthaltsverbotes, einer Ausweisung oder Zurückschiebung oder bei der Vollziehung der Schubhaft entstehen (§ 113 Abs. 1 FPG), kommen insbesondere in Betracht:
 - 1. Kosten für die Benützung von Verkehrsmittel (zB Bahn-, Bus- oder Flugticket);
 - 2. Kosten für die Begleitung durch Organe des öffentlichen Sicherheitsdienstes;
 - 3. Kosten für medizinische Versorgung während der Schubhaft und
@@ -132,17 +215,17 @@ language_status: "official"
 (2) Als Beitrag zu Kosten des Vollzuges der Schubhaft (§ 113 Abs. 1 FPG) ist für jeden angefangenen Tag jener Betrag zu entrichten, den Verwaltungsverwahrungshäftlinge für den Vollzug von Verwaltungsfreiheitsstrafen zu entrichten haben. Als Beitrag zu den Kosten der Unterkunft in von der Behörde bestimmten Räumen ist für jeden angefangenen Tag jener Betrag zu entrichten, den die Behörde hiefür aufzuwenden hat.
 (3) Für die Kosten einer Durchbeförderung ist das jeweils anzuwendende Durchbeförderungsabkommen maßgeblich.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40073037","since":"2006-01-01"} -->
+## § 20
+<!-- {"label":"§ 20","id":"NOR40129667","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 11. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40114139","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+## § 21
+<!-- {"label":"§ 21","id":"NOR40129668","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Schlussbestimmung**
-§ 12. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
+§ 21. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2005 treten
 - 1. die Verordnung des Bundesministers für Inneres zur Durchführung des Fremdengesetzes, BGBl. II Nr. 418/1997, zuletzt geändert durch die Verordnung BGBl. II Nr. 364/2002;
 - 2. die Verordnung des Bundesministers für Inneres über die Ausnahme von der Sichtvermerkspflicht, BGBl. Nr. 827a/1995, und
@@ -151,12 +234,13 @@ außer Kraft.
 (3) Die §§ 3, 5, 6, 7 und 12 sowie die Promulgationsklausel in der Fassung der Verordnung des Bundesministers für Inneres BGBl. II Nr. 188/2008, treten mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt der bisherige § 12 samt Überschrift außer Kraft.
 (4) Die §§ 1 samt Überschrift, 3, 5a samt Überschrift, 6a samt Überschrift, 9 Abs. 2 und 12 Abs. 5 sowie die Anlagen A und B in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2009, treten mit 1. Jänner 2010 in Kraft.
 (5) § 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 497/2009 ist im Hinblick auf die Verlängerung von Visa ab dem 5. April 2010 anzuwenden.
+(6) Die §§ 4 bis 7 samt Überschriften, 8 und 9, 10 samt Überschrift, 11, 12 und 13 samt Überschriften, 14 bis 21 sowie die Anlage A in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 204/2011, treten mit 1. Juli 2011 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40114142","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+<!-- {"label":"Anl. 1","id":"NOR40129669","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
 
 **Anlage A**
-/Dokumente/Bundesnormen/NOR40114142/image001.png
+/Dokumente/Bundesnormen/NOR40129669/hauptdokument.img1is.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40114143","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
