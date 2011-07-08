@@ -3847,10 +3847,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 428. Durch das Nichterscheinen eines Angeklagten und das dadurch veranlaßte Ungehorsamverfahren darf das Verfahren gegen die anwesenden Mitangeklagten nicht verzögert werden. Werden in solchen Fällen Gegenstände, die zur Überweisung der Angeklagten dienen können, den Eigentümern zurückgestellt, so kann diesen die Verpflichtung auferlegt werden, die Beweisstücke auf Begehren wieder beizubringen. Zugleich ist eine genaue Beschreibung der zurückgestellten Gegenstände zu den Akten zu bringen.
 
 ## § 429
-<!-- {"label":"§ 429","id":"NOR40123727","since":"2010-12-24","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 429","id":"NOR40129480","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 **21. Hauptstück**
-**Verfahren bei vorbeugenden Maßnahmen und beim Verfall, beim erweiterten Verfall und bei der Einziehung**
+**Verfahren bei vorbeugenden Maßnahmen und beim Verfall, beim erweiterten Verfall, bei der Einziehung und bei der Ausschließung vom Wahlrecht**
 **I. Vom Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB**
 § 429. (1) Liegen hinreichende Gründe für die Annahme vor, daß die Voraussetzungen des § 21 Abs. 1 StGB gegeben seien, so hat die Staatsanwaltschaft einen Antrag auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher zu stellen. Für diesen Antrag gelten die Bestimmungen über die Anklageschrift (§§ 210 bis 215) dem Sinne nach. Für das Verfahren auf Grund eines solchen Antrages gelten sinngemäß die Bestimmungen über das Strafverfahren, soweit im folgenden nichts anderes bestimmt wird.
 (2) Für das Ermittlungsverfahren gelten folgende Besonderheiten:
@@ -4360,7 +4360,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40128448","since":"2011-05-21","amended_by":"BGBl. I Nr. 33/2011"} -->
+<!-- {"label":"§ 514","id":"NOR40129481","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4381,6 +4381,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (13) §§ 19 Abs. 1 Z 3, 20a, 20b, § 39 Abs. 1a, 26 Abs. 3, 28a, 32a, 100a und 516 Abs. 7 und 8 in der Fassung BGBl. I Nr. 108/2010 treten mit 1. September 2011 in Kraft.
 (14) §§ 31 Abs. 5 und 6, 33 Abs. 2, 83 Abs. 1 und 2, 84 Abs. 2, 88 Abs. 1, 89 Abs. 2 bis Abs. 2b, Abs. 4 und Abs. 5, 153 Abs. 4, 176 Abs. 3, 187 Abs. 3, 196 Abs. 2 und 285 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. §§ 126 Abs. 2, 2a bis 2c, 381 Abs. 1 Z 2a und Abs. 6 treten mit 1. Juli 2011 in Kraft. § 31 Abs. 5 und 6 in der Fassung des genannten Bundesgesetzes ist auf Verfahren anzuwenden, die nach Inkrafttreten dem Gericht zur Entscheidung vorgelegt wurden. § 196 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011 ist auf Verfahren anzuwenden, in denen der Antrag auf Fortführung nach Inkrafttreten bei der Staatsanwaltschaft eingebracht wurde.
 (15) §§ 76a, 134 Z 2a und 5, 135, 137 Abs. 3, 138 Abs. 1, Abs. 2 und Abs. 5, 140 Abs. 1 Z 4, 144 Abs. 3, 145 Abs. 3, 147 Abs. 1 und 3 und § 381 Abs. 1 Z 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 33/2011 treten mit 1. April 2012 in Kraft.
+(16) § 446a in der Fassung des Bundesgesetzes, BGBl. I Nr. 43/2011 tritt mit 1. Oktober 2011 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
