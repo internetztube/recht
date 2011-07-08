@@ -1822,7 +1822,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40123318","since":"2010-12-15","amended_by":"BGBl. I Nr. 98/2010"} -->
+<!-- {"label":"Art. 151","id":"NOR40129344","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -1900,6 +1900,7 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 (42) Art. 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 tritt mit 1. Oktober 2010 in Kraft.
 (43) Art. 23c, Art. 23d Abs. 2, Abs. 3 erster und zweiter Satz und Abs. 5 erster Satz, Art. 23e bis Art. 23k und Art. 73 Abs. 2 in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 57/2010 treten mit 1. August 2010 in Kraft.
 (44) Art. 127a Abs. 1, 3, 4 und 7 bis 9, Art. 127c und Art. 146 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2010 treten mit 1. Jänner 2011 in Kraft.
+(46) Art. 6 Abs. 4, Art. 26 Abs. 5 und Art. 60 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 treten mit 1. Oktober 2011 in Kraft. Das Außerkrafttreten des bisherigen Art. 60 Abs. 3 zweiter Satz lässt das Gesetz betreffend die Landesverweisung und die Übernahme des Vermögens des Hauses Habsburg-Lothringen, StGBl. Nr. 209/1919, unberührt.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
