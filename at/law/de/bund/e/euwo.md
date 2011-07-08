@@ -817,13 +817,13 @@ Sodann hat die Bezirkswahlbehörde für den Bereich des Stimmbezirks die ermitte
 § 88. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40088022","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 90","id":"NOR40129418","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 **Vollziehung**
-§ 90. Mit der Vollziehung des § 2 Abs. 1 und 2 ist die Bundesregierung, mit der Vollziehung des § 9a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, betraut. Mit der Vollziehung der übrigen Bestimmungen mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres, hinsichtlich der §§ 9a Abs. 4, 27 Abs. 1, 39 Abs. 8 und 69 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 46 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung, betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
+§ 90. Mit der Vollziehung des § 2 Abs. 1 und 2 ist die Bundesregierung, mit der Vollziehung des § 9a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, betraut. Mit der Vollziehung der übrigen Bestimmungen mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres, hinsichtlich der §§ 9a Abs. 4, 27 Abs. 1, 39 Abs. 8 und 69 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 46 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport, betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40116114","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 91","id":"NOR40129419","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 **Inkrafttreten**
 § 91. (1) Die §§ 16 Abs. 4, 31 Abs. 5 und 6, 45 Abs. 3, 48 Abs. 3, 50 Abs. 2, 52 Abs. 4 und 61 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -835,6 +835,7 @@ Sodann hat die Bezirkswahlbehörde für den Bereich des Stimmbezirks die ermitte
 (5) Die §§ 1, 3 Abs. 2, 4, 9a samt Überschrift, 10, 13 Abs. 4 und 5, 14 Abs. 1, 26 Abs. 1, 27, 28 Abs. 3, 29, 30 Abs. 2, 31 Abs. 4, 33 samt Überschrift, 34 Abs. 1, 36 Abs. 1, 39 Abs. 2, 7 und 8, 41, 46 samt Überschrift, 47 Abs. 1, 51 samt Überschrift, 54 Abs. 2, 55 Abs. 1, 58 Abs. 1, 59, 66 Abs. 1, 67 Abs. 2 und 6, 68 Abs. 2, 69 Abs. 2, 72, 74, 75 Abs. 3, 76 Abs. 1 und 3, 77 Abs. 5, 78 Abs. 6, 82 samt Überschrift, 85 Abs. 2 und 3, 86, 90, die Anlage 2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2007 treten mit 1. Juli 2007 in Kraft. (Anm.: in der Aufzählung fehlt der Titel)
 (6) Die §§ 6 Abs. 2 und 3, 13 Abs. 1 und 2, 27 Abs. 2, 30 Abs. 2, 34 Abs. 1, 37 Abs. 1, 39 Abs. 4 und 5, 46 Abs. 1, 2 und 3, 66 Abs. 1, 67 Abs. 2 Z 8, 69 Abs. 3, 72 Abs. 3, 4 und 5, 74 Abs. 3, 76 Abs. 1, 77 Abs. 5, die Überschrift zu § 91, die Anlagen 2, 3 und 5 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2009 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (7) Die §§ 6 Abs. 1, 9 Abs. 2, 14 Abs. 1, 16 Abs. 3, 24 Abs. 3, 27 Abs. 2 bis 4, 30 Abs. 3, 31 Abs. 1 Z 2 und 3 und Abs. 3 und 4, 34 Abs. 4, 36 Abs. 1, 41, 46 Abs. 2 bis 5, 47 Abs. 1, 48 Abs. 2, 63 Abs. 2, 66 Abs. 5, 67 Abs. 3, 68 Abs. 2, 72 Abs. 2, 3, 5 und 8, 76 Abs. 6, 78 Abs. 4 und 5, 80, 81 Abs. 2 und 4, 91 Abs. 3 und 4 Z 2 sowie die Anlagen 1, 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft.
+(8) Die §§ 2 Abs. 2, 13 Abs. 2, 27, 28 Abs. 1, 29, 30 Abs. 1, 31 Abs. 3 und 4, 34 Abs. 2, 3 und 4, 35, 36 Abs. 1, 37 Abs. 1 und 2, 39 Abs. 2, 46, 56 Abs. 3, 67 Abs. 2 Z 9 und Z 10 und Abs. 3 Z 8, 9 und 10, 67 Abs. 7, 68 Abs. 2, 70, 72, 74 Abs. 1 und 3, 85 Abs. 1 und 2 sowie die Anlagen 1 und 2 Vorderseite in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 treten mit 1. Oktober 2011 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116115","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->

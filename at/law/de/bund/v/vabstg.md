@@ -160,17 +160,18 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40088209","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40129437","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
-§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 5 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und hinsichtlich des § 19 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 5 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport und hinsichtlich des § 19 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40116215","since":"2010-02-27","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40129438","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 § 21. (1) § 9 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) § 5 Abs. 1 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2003 treten mit 1. Jänner 2004 in Kraft.
 (3) Die §§ 4, 6 Abs. 3, 8, 10 Abs. 2, 12 Abs. 1, 18 Abs. 2 und 3, 19 Abs. 1 sowie 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2007 treten mit 1. Juli 2007 in Kraft.
 (4) Die §§ 4, 5 Abs. 3, 6 Abs. 2, 12 Abs. 1, 13 Abs. 1, 14 Abs. 1 sowie die Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft.
+(5) Die §§ 12 Abs. 1 und 18 Abs. 1 und 2 sowie die Anlage 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 treten mit 1. Oktober 2011in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116216","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
