@@ -1261,12 +1261,19 @@ Ermittlungsverfahren
 § 125. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12014023","since":"1993-05-01"} -->
+<!-- {"label":"§ 126","id":"NOR40129374","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
+**Weibliche Formen der Funktionsbezeichnungen**
 § 126. Wenn Funktionen nach diesem Bundesgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
+## § 128
+<!-- {"label":"§ 128","id":"NOR40129377","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
+
+**Vollziehung**
+§ 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut.
+
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40116277","since":"2010-02-27","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 129","id":"NOR40129378","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
 (1a) § 24 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -1274,7 +1281,7 @@ Ermittlungsverfahren
 (1c) § 21 Abs. 1, § 23 Abs. 1 und 3, § 41, § 42 Abs. 2 und 3 und § 129 Abs. 2 letzter Satz sowie die Anlage 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2003 treten mit 1. Jänner 2004 in Kraft.
 (1d) Die §§ 2 Abs. 2, 4 Abs. 2 und 3, 5, 12 Abs. 2, 15 Abs. 2 und 3, 20a samt Überschrift, 21 Abs. 1, 25 Abs. 4 und 5, 26 Abs. 1, 38 Abs. 1, 39, 40 Abs. 1 und 3, 41, 42 Abs. 3, 45 samt Überschrift, 46 Abs. 3, 49 Abs. 6, 52 Abs. 2, 6 und 7, 54, 56 Abs. 1, 59, 60 samt Überschrift, 61 Abs. 1, 65 samt Überschrift, 66 Abs. 3, 67 Abs. 3, 68 samt Überschrift, 69 Abs. 1, 71 samt Überschrift, 72 Abs. 1, 73, 76 Abs. 3, 77 Abs. 1, 78 Abs. 1, 79 Abs. 3, 84, 85, 86 Abs. 2, 87 Abs. 2, 90, 94 Abs. 2, 95, 96, 98 Abs. 2 und 5, 99 Abs. 2 und 5, 102 Abs. 2, 103 Abs. 2 und 5, 104, 106, 108 Abs. 5, 111 Abs. 2 und 4, 114 Abs. 1, 118 Abs. 2 und 4, 119 samt Überschrift, 124 Abs. 2 und 3, 125, 128 samt Überschrift, 129 Abs. 2 sowie die Anlage 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2007 treten mit 1. Juli 2007 in Kraft.
 (1e) Die §§ 10 Abs. 3, 11 Abs. 3, 12 Abs. 4, 15 Abs. 3, 17 Abs. 1, 20 Abs. 2, 25 Abs. 1 und 2, 26 Abs. 1, 36 Abs. 3, 39 Abs. 2 bis 4, 42 Abs. 3, 43 Abs. 1 Z 2 und 3, 52 Abs. 3 und 4, 54, 60 Abs. 2 bis 5, 61 Abs.1, 62 Abs. 2, 70 Abs. 1 und 2, 75 Abs. 1, 79 Abs. 2, 84 Abs. 1, 6 und 7, 85 Abs. 2 lit. h und Abs. 3 lit. h und i und Abs. 8, 86 Abs. 2, 87 Abs. 3, 90 Abs. 2 bis 5 und 8, 93 Abs. 3 und 4, 96 Abs. 1 Z 5 und Abs. 3, 102 Abs. 2, 105 Abs. 1, 106 Abs. 3 Z 3 und Abs. 4 und 6, 108 Abs. 4, 111 Abs. 2, 119 sowie die Anlagen 2, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft. Gleichzeitig tritt § 128 außer Kraft.
-(2) Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich der §§ 60 Abs. 2 und 76 Abs. 3 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 125 fällt in die Zuständigkeit des Bundesministers für Finanzen.
+(2) Die §§ 22, 25 Abs. 2, 39, 40 Abs. 1, 41, 42 Abs. 1, 46 Abs. 2 und 3, 47, 48 Abs. 1 und 2, 49 Abs. 1 und 3, 50 Abs. 1 und 2, 52 Abs. 2, 60, 70 Abs. 3, 85 Abs. 2 lit. j und k, 85 Abs. 3 lit. i, j und k und Abs. 9, 86 Abs. 2, 88, 90, 92, 93 Abs. 1 und 3, 94 Abs. 1 und 3, 96 Abs. 1 und 2, 98 Abs. 2, 100 Abs. 2, 102 Abs. 2, 111 Abs. 1, 120 Abs. 2 und 3, 123 Abs. 2, 124 Abs. 1 und 2 sowie die Anlagen 2 und 3 Vorderseite in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 treten mit 1. Oktober 2011 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12014027","since":"1993-05-01"} -->
