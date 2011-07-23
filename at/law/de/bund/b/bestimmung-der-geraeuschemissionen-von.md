@@ -47,10 +47,10 @@ und
 - 5. Geräuschemission den A-bewerteten Schalleistungspegel LWA des Haushaltsgeräts in Dezibel (dB) mit Bezug auf die Schalleistung von einem Pikowatt (1 pW), der auf dem Luftweg übertragen wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12087269","since":"1996-11-15"} -->
+<!-- {"label":"§ 3","id":"NOR40130466","since":"2011-07-23","amended_by":"BGBl. II Nr. 232/2011"} -->
 
 § 3. (1) Die Aufschrift über die Geräuschemission von Haushaltsgeräten (§ 72 Abs. 1 und 3 GewO 1994) hat den gemäß den §§ 4 und 5 bestimmten A-bewerteten Schalleistungspegel in dB, gerundet auf eine ganze Zahl, zu enthalten (Kennzeichnungswert LWA).
-(2) Für die in Ergänzungsverordnungen zur Haushaltsgeräte-Verbrauchsangabenverordnung, BGBl. Nr. 568/1994, wie der Kühlgeräte-Verbrauchsangabenverordnung, BGBl. Nr. 569/1994, angeführten Haushaltsgeräte ist die Aufschrift gemäß Abs. 1 auf dem in diesen Verordnungen vorgesehenen Etikett anzubringen.
+(2) Für die in Ergänzungsverordnungen zur Produkte-Verbrauchsangabenverordnung 2011 PVV 2011, BGBl. II Nr. 232/2011, wie der Kühlgeräte-Verbrauchsangabenverordnung, BGBl. Nr. 569/1994, angeführten Haushaltsgeräte ist die Aufschrift gemäß Abs. 1 auf dem in diesen Verordnungen vorgesehenen Etikett anzubringen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12087270","since":"1996-11-15"} -->
