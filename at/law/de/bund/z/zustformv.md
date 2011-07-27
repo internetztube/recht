@@ -53,13 +53,14 @@ Verständigung über die Bereithaltung eines Dokuments zur Abholung).
 (4) In den Formularen ist in den mit „ “ gekennzeichneten Feldern die jeweils zutreffende Ausprägung der Information einzusetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40098300","since":"2008-05-09","amended_by":"BGBl. II Nr. 152/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40130489","since":"2011-07-27","amended_by":"BGBl. II Nr. 238/2011"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. März 1983 in Kraft.
 (2) Die §§ 1, 3 und 5 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 493/1999 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
 (3) Die §§ 1, 2 und 3a sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 235/2004 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
 (4) Der Titel, § 1, § 3 Abs. 3 und 4 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 261/2006 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft.
 (5) Die §§ 1, 2, 3, 3a und 5 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 152/2008 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft.
+(6) Die neue Paragraphenbezeichnung des bisherigen § 3a (§ 3 neu) und § 3a in der Fassung der Verordnung BGBl. II Nr. 238/2011 treten mit 1. November 2011 in Kraft. Gleichzeitig treten § 3 und § 3a Abs. 3 und 4 außer Kraft und entfällt § 5.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40098301","since":"2008-05-09"} -->
