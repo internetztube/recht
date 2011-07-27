@@ -191,9 +191,7 @@ language_status: "official"
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40150417","since":"2011-07-27","amended_by":"BGBl. I Nr. 84/2013"} -->
 
-**ABSCHNITT VI**
-**Schlußbestimmungen**
-§ 23. Den Bediensteten des Bundes, die bei einer Behörde oder Dienststelle im Sinne des § 2 Abs. 1 Z. 3 beschäftigt sind, die dort zugelassene Sprache einer Volksgruppe beherrschen und sie in Vollziehung dieses Bundesgesetzes verwenden, gebührt nach Maßgabe besoldungsrechtlicher Vorschriften eine Zulage.
+§ 23. Den Bediensteten des Bundes, die bei einer Behörde oder Dienststelle im Sinne des § 13 Abs. 1 beschäftigt sind, die dort zugelassene Sprache einer Volksgruppe beherrschen und sie in Vollziehung dieses Bundesgesetzes verwenden, gebührt nach Maßgabe besoldungsrechtlicher Vorschriften eine Zulage.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40129759","since":"2011-07-27","amended_by":"BGBl. I Nr. 46/2011"} -->
