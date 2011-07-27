@@ -618,10 +618,10 @@ als nächster folgt. Scheidet jedoch der Beamte aus dem Dienstverhältnis aus, w
 (6) Wird das Dienstverhältnis durch den Tod des Beamten gelöst, so gebührt den Hinterbliebenen eine Zuwendung im Ausmaß von 150% des Gehaltes der Dienstklasse V, Gehaltsstufe 2, eines Beamten der Allgemeinen Verwaltung. Mehreren Hinterbliebenen gebührt die Zuwendung zur ungeteilten Hand.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR40047529","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 20d","id":"NOR40185643","since":"2011-07-27","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Vergütung nach § 23 des Volksgruppengesetzes**
-§ 20d. (1) Dem Beamten, der bei einer Behörde oder Dienststelle beschäftigt ist, die in der auf Grund des § 2 Abs. 1 Z 3 des Volksgruppengesetzes, BGBl. Nr. 396/1976, ergangenen Verordnung angeführt sind, der die dort zugelassene Sprache einer Volksgruppe im Sinne des § 1 Abs. 2 des Volksgruppengesetzes beherrscht und diese Sprache in Vollziehung des Volksgruppengesetzes tatsächlich verwendet, gebührt auf Antrag eine monatliche Vergütung.
+§ 20d. (1) Der Beamtin oder dem Beamten, die oder der bei einer in der Anlage 2 zum Volksgruppengesetz – VoGrG, BGBl. Nr. 396/1976, bezeichneten Behörde oder Dienststelle beschäftigt ist, die dort zugelassene Sprache einer Volksgruppe im Sinne des § 1 Abs. 2 VoGrG beherrscht und diese Sprache in Vollziehung des VoGrG tatsächlich verwendet, gebührt auf Antrag eine monatliche Vergütung.
 (2) Die Vergütung gilt als Erschwerniszulage. Sie ist nach Art und Umfang der tatsächlichen Anwendung der Sprache gemäß Abs. 1 in Prozentsätzen der im § 59a Abs. 2 angeführten Dienstzulage zu bemessen. Die Bemessung bedarf der Zustimmung des Bundeskanzlers.
 (3) Auf den Anspruch und das Ruhen der Vergütung ist § 15 Abs. 5 und 6 sinngemäß anzuwenden.
 (4) Sind bezogen auf den Zeitraum eines Kalenderjahres erhebliche Änderungen in den Bemessungsvoraussetzungen des Abs. 2 eingetreten, so ist die Vergütung mit Beginn des Folgejahres neu festzusetzen.
