@@ -216,7 +216,7 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 (2) Die Strafbarkeit gemäß Abs. 1 wird unter den Voraussetzungen des § 167 StGB durch tätige Reue aufgehoben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40119965","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40130174","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 5. Teil:
 **In-Kraft-Treten**
@@ -224,6 +224,15 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 (2) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 tritt mit 1. Juni 2008 in Kraft und ist auf die Bestellung von Prüfern nach dem 31. Mai 2008 anzuwenden.
 (3) Die §§ 3 Abs. 1, 4 Abs. 1, 5 Abs. 5, 6 Abs. 1 und 7 Abs. 1, 2 und 5 und § 8 Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft und sind auf Spaltungen anzuwenden, wenn die Gesellschafterversammlung nach dem 31. Juli 2009 einberufen wird oder wenn bei einer Gesellschaft mit beschränkter Haftung die zur Beschlussfassung notwendigen Unterlagen nach dem 31. Juli 2009 an die Gesellschafter übersendet werden. Auf Spaltungen, bei denen vor diesem Zeitpunkt die Gesellschafterversammlung einberufen wurde oder die Unterlagen an die Gesellschafter übersendet wurden, sind die bisher geltenden Bestimmungen weiter anzuwenden.
 (4) § 15 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 tritt mit 1. August 2010 in Kraft.
+(5) § 3 Abs. 4, § 4 Abs. 1, § 6 Abs. 2, § 7 Abs. 1a, 3a und 6, § 11, § 13, § 15 Abs. 2 und 3, § 16a und § 17 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. Auf Spaltungen, bei denen vor diesem Zeitpunkt die Bereitstellung oder Übersendung der Unterlagen (§ 7 Abs. 2 und 4) erfolgte, sind die bis dahin geltenden Bestimmungen weiter anzuwenden.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40130176","since":"2011-07-28"} -->
+
+**Artikel 10**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 53/2011, zu den §§ 3, 4, 6, 7, 11, 13, 15, 16a und 17, BGBl. Nr. 304/1996)**
+Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtlinien 77/91/EWG, 78/855/EWG und 82/891/EWG des Rates sowie der Richtlinie 2005/56/EG hinsichtlich der Berichts- und Dokumentationspflichten bei Verschmelzungen und Spaltungen, ABl. Nr. L 259 vom 2.10.2009 S. 14, umgesetzt.
 
 ## Art. 11 § 1
 <!-- {"label":"Art. 11 § 1","id":"NOR40098053","since":"2008-05-08"} -->
