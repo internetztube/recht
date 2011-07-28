@@ -13,12 +13,12 @@ language_status: "official"
 # Depotgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40220711","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
+<!-- {"label":"§ 1","id":"NOR40130207","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Vorschriften**
 **§ 1. Wertpapiere. Verwahrer. Wertpapiersammelbank**
-(1) Wertpapiere im Sinne dieses Bundesgesetzes sind Aktien, Zwischenscheine, Genußscheine, Wandelschuldverschreibungen, Gewinnschuldverschreibungen, Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen, Bankschuldverschreibungen, Kassenobligationen, Kassenscheine, Investmentzertifikate und sonstige Wertpapiere, wenn diese vertretbar sind, sowie Nebenurkunden (Zins-, Gewinnanteil-, Erträgnis- und Erneuerungsscheine), nicht jedoch Papiergeld.
+(1) Wertpapiere im Sinne dieses Bundesgesetzes sind Aktien, Genußscheine, Wandelschuldverschreibungen, Gewinnschuldverschreibungen, Teilschuldverschreibungen, Pfandbriefe, Kommunalschuldverschreibungen, Bankschuldverschreibungen, Kassenobligationen, Kassenscheine, Investmentzertifikate und sonstige Wertpapiere, wenn diese vertretbar sind, sowie Nebenurkunden (Zins-, Gewinnanteil-, Erträgnis- und Erneuerungsscheine), nicht jedoch Papiergeld.
 (2) Verwahrer im Sinne dieses Bundesgesetzes ist, wer auf Grund des Kreditwesengesetzes oder auf Grund besonderer bundesgesetzlicher Regelungen zur Verwahrung von Wertpapieren berechtigt ist.
 (3) Falls es für den Wertpapierverkehr förderlich ist, hat der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung eine am jeweiligen Sitz einer zum Handel mit Wertpapieren berechtigten Börse befindliche, nach ihren Erfahrungen und Einrichtungen geeignetes Kreditinstitut mit der Aufgabe einer Wertpapiersammelbank zu betrauen. Sie darf sich als Wertpapiersammelbank bezeichnen. Ihre Aufgabe ist die Sammelverwahrung von Wertpapieren, die von Kreditinstituten hinterlegt werden und über die mit Anweisung verfügt werden kann (Girosammelverwahrung).
 
@@ -57,11 +57,11 @@ language_status: "official"
 (2) Die Bestimmungen des § 6 sind sinngemäß auf Ansprüche der Miteigentümer oder sonstiger dinglich Berechtigter anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12028059","since":"1988-01-01","amended_by":"BGBl. Nr. 650/1987"} -->
+<!-- {"label":"§ 6","id":"NOR40130208","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **§ 6. Ausfolgungsansprüche des Hinterlegers und Verfügungsbefugnis des Verwahrers bei der Sammelverwahrung**
 (1) Dem Hinterleger sind auf sein Verlangen die seinem Anteil am Sammelbestand (§ 5 Abs. 1) entsprechenden Wertpapiere auszufolgen; die von ihm hinterlegten Stücke kann er nicht zurückfordern. Der Verwahrer hat die Ausfolgung insoweit zu verweigern, als sich infolge eines Verlustes am Sammelbestand die dem Hinterleger gebührende Menge verringert hat. Er haftet dem Hinterleger für den Ausfall, es sei denn, daß der Verlust am Sammelbestand auf Umständen beruht, die er nicht zu vertreten hat.
-(2) Zählt auch eine Zwischensammelurkunde (§ 24 lit. a) zum Sammelbestand eines Verwahrers, so darf dieser die Ausfolgung der Wertpapiere für jenen Zeitraum verweigern, der zur Herstellung der einzelnen Wertpapiere erforderlich ist. Wird der Sammelbestand durch eine Sammelurkunde gemäß § 24 lit. b vertreten, so entfällt der Ausfolgungsanspruch.
+(2) Zählt auch eine Zwischensammelurkunde (§ 24 lit. a) zum Sammelbestand eines Verwahrers, so darf dieser die Ausfolgung der Wertpapiere für jenen Zeitraum verweigern, der zur Herstellung der einzelnen Wertpapiere erforderlich ist. Wird der Sammelbestand durch eine Sammelurkunde gemäß § 24 lit. b oder lit. d vertreten, so entfällt der Ausfolgungsanspruch.
 (3) Der Verwahrer bedarf zur Ausfolgung des Anteiles am Sammelbestand an den Hinterleger gemäß Abs. 1 sowie zur Entnahme der ihm selbst gebührenden Menge keiner Zustimmung der übrigen Berechtigten. In anderer Weise darf der Verwahrer den Sammelbestand nicht verringern.
 (4) Diese Vorschriften sind im Falle der Drittverwahrung auf Zwischenverwahrer sinngemäß anzuwenden.
 
@@ -201,14 +201,15 @@ Die §§ 13 bis 21 sind sinngemäß anzuwenden, wenn ein Auftrag zum Kauf oder z
 (8) Die vorstehenden Bestimmungen sind auch im Verfahren über die Geschäftsaufsicht sinngemäß anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12028077","since":"1988-01-01","amended_by":"BGBl. Nr. 650/1987"} -->
+<!-- {"label":"§ 24","id":"NOR40130209","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **V. ABSCHNITT**
-**Sammelurkunden - Bundesschuldbuchforderungen**
+**Sammelurkunden Bundesschuldbuchforderungen**
 § 24. Die Bestimmungen über die Sammelverwahrung und Verschaffung von Eigentum an Sammelbestandanteilen sowie die Bestimmungen des § 23 gelten sinngemäß für die Anteile
 - a) an einer Zwischensammelurkunde, die vorübergehend die Einzelstücke vertritt,
-- b) an einer Sammelurkunde, die nach den Ausgabebedingungen Schuldverschreibungen oder Investmentzertifikate vertritt, und
-- c) an einer Bundesschuldbuchforderung.
+- b) an einer Sammelurkunde, die nach den Ausgabebedingungen Schuldverschreibungen oder Investmentzertifikate vertritt,
+- c) an einer Bundesschuldbuchforderung und
+- d) an einer Aktiensammelurkunde.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12040918","since":"1999-04-28","amended_by":"BGBl. I Nr. 63/1999"} -->
@@ -249,3 +250,11 @@ Mit Inkrafttreten dieses Bundesgesetzes werden aufgehoben:
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 650/1987, zu § 4, BGBl. Nr. 424/1969)**
 Zu Art. I Z 3 (§ 4 Abs. 1): Werden bei Inkrafttreten dieses Bundesgesetzes Wertpapiere sonderverwahrt, so gilt bis zur Abgabe einer gegensätzlichen Erklärung Sonderverwahrung als verlangt.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40130210","since":"2011-07-28"} -->
+
+**Artikel 10**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 53/2011, zu den §§ 1, 6 und 24, BGBl. Nr. 424/1969)**
+Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtlinien 77/91/EWG, 78/855/EWG und 82/891/EWG des Rates sowie der Richtlinie 2005/56/EG hinsichtlich der Berichts- und Dokumentationspflichten bei Verschmelzungen und Spaltungen, ABl. Nr. L 259 vom 2.10.2009 S. 14, umgesetzt.
