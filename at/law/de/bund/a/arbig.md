@@ -286,7 +286,7 @@ language_status: "official"
 (4) Wurden Verwaltungsübertretungen nach Abs. 1, 2 und 3 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40122541","since":"2010-11-30","amended_by":"BGBl. I Nr. 93/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40130058","since":"2011-07-28","amended_by":"BGBl. I Nr. 51/2011"} -->
 
 **Inkrafttreten**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -297,6 +297,7 @@ language_status: "official"
 - 2. mit 1. Jänner 2002 in Kraft: §§ 4 Abs. 6 und 7, 7 Abs. 4, 9 Abs. 2, 3a und 4, 10 Abs. 1 und 7, die Überschrift von § 18 sowie §§ 18 Abs. 2, 18a, 20 Abs. 4 und 5 sowie 24 Abs. 1 Z 1 lit. c und Abs. 4 in der Fassung BGBl. I Nr. 159/2001.
 - 3. mit 1. November 2010 in Kraft: § 9 Abs. 4a in der Fassung BGBl. I Nr. 93/2010
 (5) Die §§ 2 Abs. 2, 20 Abs. 7 und 21 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2009 treten mit 1. Jänner 2010 in Kraft.
+(6) § 20 Abs. 8 erster Satz und Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2011 tritt mit 1. August 2011 in Kraft. § 20 Abs. 8 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2011 tritt mit dem Zeitpunkt in Kraft, den der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung als jenen feststellt, ab dem die zur Verfügung stehenden technischen Mittel zur Erfassung der Meldungen gemäß § 97 Abs. 1, 6 und 7 ASchG und der Vorankündigung gemäß § 6 BauKG geeignet sind. Er darf diesen Zeitpunkt frühestens mit 1. Jänner 2012 festsetzen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12106848","since":"1993-04-01"} -->
