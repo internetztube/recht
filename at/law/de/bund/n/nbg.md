@@ -176,9 +176,9 @@ language_status: "official"
 (5) In den in Abs. 1 und 2 genannten Angelegenheiten ist das Beschluß- und Zustimmungsrecht des Generalrates dahingehend eingeschränkt, daß durch die von ihm getroffenen Entscheidungen die Erfüllung von Aufgaben des ESZB nicht beeinträchtigt werden darf.
 
 ## Art. 4 § 22
-<!-- {"label":"Art. 4 § 22","id":"NOR12056964","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"Art. 4 § 22","id":"NOR40130410","since":"2011-07-28","amended_by":"BGBl. I Nr. 50/2011"} -->
 
-§ 22. (1) Der Generalrat besteht aus dem Präsidenten, einem Vizepräsidenten und zwölf weiteren Mitgliedern.
+§ 22. (1) Der Generalrat besteht aus dem Präsidenten, einem Vizepräsidenten und acht weiteren Mitgliedern.
 (2) Der Präsident, der Vizepräsident und weitere sechs Mitglieder des Generalrates werden ernannt, die anderen sechs Mitglieder des Generalrates werden gewählt.
 (3) Mitglieder des Generalrates können nur Personen sein, welche die österreichische Staatsbürgerschaft besitzen und vom Wahlrecht in den Nationalrat nicht ausgeschlossen sind. Mitglieder des Generalrates sollen leitende Persönlichkeiten des praktischen Wirtschaftslebens, ferner Rechts- und Wirtschaftswissenschafter sein. Unter ihnen sollen sich Vertreter
 - 1. der Kreditinstitute,
@@ -579,24 +579,15 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 § 86. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 79 Abs. 3 und § 80 der Bundesminister für Justiz, im übrigen der Bundesminister für Finanzen betraut.
 
 ## Art. 16 § 87
-<!-- {"label":"Art. 16 § 87","id":"NOR12057028","since":"1999-01-01","amended_by":"BGBl. I Nr. 60/1998"} -->
+<!-- {"label":"Art. 16 § 87","id":"NOR40130411","since":"2011-07-28","amended_by":"BGBl. I Nr. 50/2011"} -->
 
 Allgemeine Übergangsbestimmungen
 § 87.
-- 1. (zu § 8) Der Bund und die übrigen Aktionäre sind verpflichtet, binnen eines Zeitraumes von drei Monaten ab dem Tag des Inkrafttretens des § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 den durch die Erhöhung des Grundkapitals auf 12 Millionen Euro sich ergebenden Differenzbetrag zum Grundkapital gemäß § 8 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 nachzuzahlen. Das Ausmaß der die einzelnen Aktionäre treffenden Nachzahlungsverpflichtung richtet sich nach ihrer Beteiligungsquote im Zeitpunkt des Inkrafttretens des § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998. Sobald die Nachzahlung zur Gänze erfolgt ist und die bisherigen Aktienurkunden des Aktionärs vorgelegt wurden, hat die Oesterreichische Nationalbank binnen eines Monats dem betreffenden Aktionär neue Aktienurkunden auszugeben. Kommt ein Aktionär seiner Nachzahlungspflicht nicht oder nicht vollständig nach, so ruhen ab dem ersten Tag der Fristüberschreitung alle seine Mitgliedschaftsrechte in bezug auf den neuen Anteil solange, bis der noch ausstehende Betrag nachgezahlt wird. § 57 Abs. 2 und § 58 Aktiengesetz 1965 in der Fassung BGBl. Nr. 304/1996 finden sinngemäß Anwendung.
-- 2. (zu §§ 22 bis 26)
-  - a) Jene Mitglieder des Generalrates, deren Funktionsperiode zum Zeitpunkt des Inkrafttretens der § 22 Abs. 1 und 2 und § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 noch nicht abgelaufen ist, bleiben bis zum Ablauf ihrer Funktionsperiode im Amt. Der Präsident (§§ 22, 23 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993) bekleidet die Funktion des Präsidenten, der erste Vizepräsident (§§ 22 und 24 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993) die des Vizepräsidenten und der zweite Vizepräsident (§§ 22 und 24 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993) die eines weiteren Mitglieds des Generalrates. Nach Ablauf dieser Restfunktionsperioden sind die jeweiligen Neubestellungen nach den Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 vorzunehmen, wobei in den Fällen, in denen ein von der Generalversammlung gewähltes Mitglied ausscheidet, die Generalversammlung, in allen anderen Fällen die Bundesregierung zur Neubestellung zuständig ist.
-  - b) Die Höhe der besoldungsrechtlichen Ansprüche des Präsidenten und des Vizepräsidenten sowie des vormaligen zweiten Vizepräsidenten bestimmt sich während der Restfunktionsperioden nach §§ 23 und 24 in der am Tag vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/1998 geltenden Fassung.
-- 3. (zu §§ 33 und 34) Die Ernennungen von Mitgliedern des Direktoriums, welche an dem Tag, an dem der Rat in der Zusammensetzung der Staats- und Regierungschefs gemäß Art. 109j Abs. 4 EG-Vertrag bestätigt, welche Mitgliedstaaten die notwendigen Voraussetzungen für die Einführung einer einheitlichen Währung erfüllen, in Geltung stehen, werden in ihrer Laufzeit nicht berührt. Bis zur Neuernennung des Gouverneurs durch den Bundespräsidenten werden die Funktionsbezeichnungen Generaldirektor und Generaldirektor Stellvertreter beibehalten und wird die Funktion gemäß § 34 Abs. 1 vom Präsidenten des Generalrates und im Falle seiner Verhinderung von seinem Vertreter wahrgenommen. § 34 Abs. 1 zweiter Satz ist anzuwenden. Die Neuernennung des Gouverneurs hat spätestens am 15. Juli 1998 mit Wirksamkeit vom 1. September 1998 zu erfolgen.
-- 4. (zu § 61)
-  - a) Ab der Teilnahme Österreichs an der dritten Stufe der WWU bis zum Ablauf des dem gemeinschaftsrechtlich bestimmten Erstausgabetag für Euro-Banknoten unmittelbar vorangehenden Tages gilt anstelle des § 61 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 folgende Regelung:
-(1) Die Oesterreichische Nationalbank hat das
-ausschließliche Recht, auf Schilling lautende Banknoten auszugeben; die Ausgabe bedarf der Genehmigung durch die EZB.
-(2) Die von der Oesterreichischen Nationalbank
-ausgegebenen, auf Schilling lautenden Banknoten sind gesetzliche Zahlungsmittel und müssen zum vollen Nennwert unbeschränkt angenommen werden, soweit die Verpflichtung nicht in bestimmten Zahlungsmitteln zu erfüllen ist.
-(3) Vor Ausgabe einer neuen Form von Banknoten hat die Oesterreichische Nationalbank deren genaue Beschreibung im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
-  - b) Im Zeitraum vom gemeinschaftsrechtlich bestimmten Erstausgabetag für Euro-Banknoten bis zum Ablauf eines durch Bundesgesetz festzulegenden Tages gelten in Österreich neben dem Euro auch die von der Oesterreichischen Nationalbank vor dem oben genannten Erstausgabetag für Euro-Banknoten ausgegebenen, auf Schilling lautenden Banknoten als gesetzliches Zahlungsmittel und müssen zum vollen Nennwert unbeschränkt angenommen werden, soweit die Verpflichtung nicht in bestimmten Zahlungsmitteln zu erfüllen ist.
-- 5. (zu § 62) Im Zeitraum vom gemeinschaftsrechtlich bestimmten Erstausgabetag für Euro-Banknoten bis zum Ablauf des durch Bundesgesetz festgelegten Tages, an dem sämtliche neben den Euro-Banknoten noch umlaufenden auf Schilling lautenden Banknoten die Eigenschaft als gesetzliches Zahlungsmittel verlieren, ist § 62 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 mit der Maßgabe anzuwenden, daß eine Umwechslung von auf Euro lautenden Banknoten und Münzen in auf Schilling lautende Banknoten oder Münzen nicht stattfindet.
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
 - 6. (zu § 63)
   - a) Die von der Oesterreichischen Nationalbank vor dem gemeinschaftsrechtlich bestimmten Erstausgabetag für Euro-Banknoten ausgegebenen und noch nicht zur Einziehung aufgerufenen, auf Schilling lautenden Banknoten verlieren mit Ablauf eines durch Bundesgesetz gesondert festgelegten Tages ihre Eigenschaft als gesetzliches Zahlungsmittel. Sie können nach diesem Zeitpunkt unbefristet bei der Oesterreichischen Nationalbank gegen gesetzliche Zahlungsmittel umgewechselt werden.
   - b) Im Zeitraum vom ersten Tag der Teilnahme Österreichs an der dritten Stufe der WWU bis zu dem bundesgesetzlich festgelegten Tag, mit dessen Ablauf die umlaufenden auf Schilling lautenden Banknoten ihre Eigenschaft als gesetzliches Zahlungsmittel verlieren, ist die Oesterreichische Nationalbank berechtigt, die in Umlauf befindlichen, auf Schilling lautenden Banknoten unter Festsetzung einer nicht nach dem vorerwähnten Tag endenden Einziehungsfrist zur Einziehung aufzurufen. Mit Ablauf der Einziehungsfrist verlieren diese Banknoten ihre Eigenschaft als gesetzliches Zahlungsmittel. Sie können nach diesem Zeitpunkt unbefristet bei der Oesterreichischen Nationalbank gegen gesetzliche Zahlungsmittel umgewechselt werden.
@@ -604,11 +595,7 @@ ausgegebenen, auf Schilling lautenden Banknoten sind gesetzliche Zahlungsmittel 
 - 7.
   - a) Vorbehaltlich anderslautender Vorschriften der EZB tauscht die Oesterreichische Nationalbank unvollständige, auf Schilling lautende noch nicht präkludierte Banknoten gegen gesetzliche Zahlungsmittel um, wenn die vom Einreicher vorgelegten Teile ein und derselben Banknote größer als die Hälfte einer Banknote der betreffenden Kategorie und Form sind oder wenn nachgewiesen wird, daß der fehlende Teil der Note vernichtet worden ist.
   - b) Die Oesterreichische Nationalbank hat für vernichtete oder verlorene, auf Schilling lautende Banknoten keinen Ersatz zu leisten. Sie kann auch - vorbehaltlich abweichender Regelungen der EZB - auf Schilling lautende Banknoten, die in ihrer äußeren Form verändert, insbesondere mit textlichen Zusätzen versehen, überdruckt, übermalt, überklebt, stampigliert oder perforiert worden sind, ohne Entschädigung einziehen oder diese Banknoten im Falle der weder vorsätzlichen noch grob fahrlässigen Veränderung gegen Einhebung eines Unkostenersatzes umtauschen.
-- 8.
-  - a) Wer vor Ablauf des bundesgesetzlich festgelegten Tages, mit dessen Ablauf die umlaufenden auf Schilling lautenden Banknoten die Eigenschaft als gesetzliches Zahlungsmittel verlieren, ohne Bewilligung der Oesterreichischen Nationalbank Abbildungen ihrer im Umlauf befindlichen, auf Schilling lautenden Banknoten oder von Teilen derselben oder wer Erzeugnisse, die diesen Banknoten ähnlich sind, herstellt oder verbreitet, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung.
-  - b) Einer Verwaltungsübertretung macht sich auch schuldig, wer vor Ablauf des bundesgesetzlich festgelegten Tages, mit dessen Ablauf die umlaufenden auf Schilling lautenden Banknoten die Eigenschaft als gesetzliches Zahlungsmittel verlieren, Druckformen oder andere technische Behelfe, die zur Herstellung der dem Absatz a) unterliegenden Abbildungen oder Erzeugnisse bestimmt sind, ohne Bewilligung der Oesterreichischen Nationalbank anfertigt oder erwirbt, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
-  - c) Verwaltungsübertretungen gemäß Abs. a) oder b) werden von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 3 000 Euro bestraft. Die den Gegenstand der strafbaren Handlung bildenden Abbildungen (Abs. 1) sind für verfallen zu erklären.
-  - d) Eine Bewilligung gemäß Abs. a) oder b) kann erteilt werden, wenn die Herstellung oder Anfertigung der in diesen Bestimmungen genannten Abbildungen, Erzeugnisse oder technischen Behelfe und deren Verbreitung oder Erwerb im Interesse der Sicherheit des Geldverkehrs gelegen sind.
+- 8. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
 
 ## Art. 16 § 88
 <!-- {"label":"Art. 16 § 88","id":"NOR12057030","since":"1998-05-03"} -->
@@ -621,7 +608,7 @@ ausgegebenen, auf Schilling lautenden Banknoten sind gesetzliche Zahlungsmittel 
 (Anm.: Die Änderungen wurden eingearbeitet)
 
 ## Art. 16 § 89
-<!-- {"label":"Art. 16 § 89","id":"NOR40094697","since":"2007-12-29","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"Art. 16 § 89","id":"NOR40130252","since":"2011-07-28","amended_by":"BGBl. I Nr. 50/2011"} -->
 
 **Inkrafttretensbestimmung**
 § 89. (1) § 67 Abs. 1 und 3, § 69 Abs. 1 Z 1, Abs. 3 und 4, die Überschrift vor § 88 und § 88 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten am 1. Jänner 1998 in Kraft. § 69 Abs. 1 Z 1, Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 sind erstmals auf den Jahresabschluß über das Geschäftsjahr 1997 anzuwenden.
@@ -630,3 +617,4 @@ ausgegebenen, auf Schilling lautenden Banknoten sind gesetzliche Zahlungsmittel 
 (4) § 44a und § 82a in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2001 treten am 1. April 2002 in Kraft.
 (5) § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 tritt mit 1. Jänner 2005 in Kraft.
 (6) § 44b in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007 tritt mit 1. Jänner 2008 in Kraft.
+(7) § 1, § 2 Abs. 2, § 2 Abs. 5, § 7 Abs. 1, § 7 Abs. 4, § 8, § 9, § 10 Abs. 1, § 10 Abs. 2, § 10 Abs. 3, § 11, § 12, § 13, § 14, § 16 Z 3, § 16 Z 4, § 16 Z 5, § 16 Z 6, § 16 Z 7, § 16 Z 9, § 17, § 18, § 19, § 21 Abs. 2 Z 4, § 21 Abs. 2 Z 5, § 22 Abs. 2, § 22 Abs. 3, § 22 Abs. 4, § 22 Abs. 5, § 23, § 28 Abs. 2, § 29 Abs. 3, § 33 Abs. 2, § 33 Abs. 3, § 34 Abs. 1, § 35 Abs. 2, § 37, § 41 Abs. 1, § 42, § 43, § 44 Abs. 1, § 44 Abs. 2, § 45, § 47 Z 1, § 49, § 50, § 52 Abs. 2, § 68 Abs. 4, § 68a, § 69 Abs. 1 Z 1, § 69 Abs. 3, § 69 Abs. 4, § 75 Abs. 1, § 78 Abs. 2, § 79, § 79a, § 82 Abs. 1, § 82b, § 87 Z 9, § 87 Z 10, § 88 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2011 treten mit 1. August 2011 in Kraft.
