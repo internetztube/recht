@@ -117,7 +117,7 @@ besteht.
 (3) Mit Einverständnis des Präsidenten des Bundesrates ist dessen Dienstwagen auch seinen Stellvertretern für Dienstfahrten in der Bundeshauptstadt zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40125912","since":"2011-01-01","amended_by":"BGBl. I Nr. 113/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40130030","since":"2011-07-28","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Vergütung der Aufwendungen von Mitgliedern des Nationalrates und des Bundesrates**
 § 10. (1) Den Mitgliedern des Nationalrates und des Bundesrates gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, soweit sie nicht nach dem Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, vergütet werden, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 6% des Ausgangsbetrages nach § 2 je Monat.
@@ -135,7 +135,7 @@ für die An- und Rückreise. Von der Vergütung nach den Z 1 und 2 sind 10% als 
 - 1. um 3 % des Ausgangsbetrages bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 50 bis weniger als 75 %,
 - 2. um 6 % des Ausgangsbetrages bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 75 bis weniger als 100 % oder
 - 3. um 9 % des Ausgangsbetrages bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 100 %.
-(10) Für Aufwendungen parlamentarischer Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes gebührt eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 1 % des Ausgangsbetrages nach § 2 je Monat. Für Mitglieder des Nationalrates, denen ein erhöhter Betrag im Sinne der Abs. 2 und 3 gebührt, erhöht sich dieser Betrag um 0,5 % des Ausgangsbetrages.
+(10) Für Aufwendungen parlamentarischer Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes gebührt eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 2 % des Ausgangsbetrages nach § 2 je Monat. Für Mitglieder des Nationalrates, denen ein erhöhter Betrag im Sinne der Abs. 2 und 3 gebührt, erhöht sich dieser Betrag um 1 % des Ausgangsbetrages.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12016218","since":"1997-08-01"} -->
@@ -262,7 +262,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 - 2. hinsichtlich der übrigen Organe mit Ausnahme des Bundeskanzlers und deren Hinterbliebenen der Bundeskanzler, hinsichtlich des Bundeskanzlers und dessen Hinterbliebenen der Vizekanzler.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40125913","since":"2010-12-31","amended_by":"BGBl. I Nr. 113/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40130032","since":"2011-07-28","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
@@ -276,6 +276,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 (7) § 1 Abs. 1, § 3 Abs. 3, die Überschrift zu § 10, § 20 Z 1, § 23 samt Überschrift sowie der Entfall des § 3 Abs. 1 Z 13 und des § 10 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2009 treten mit 14. Juli 2009 in Kraft.
 (8) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2011.
 (9) § 10 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2010 tritt mit 1. Jänner 2011 in Kraft.
+(10) § 13 Abs. 1, 2 und 4 und § 24 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011 treten mit 1. Jänner 2012 in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40060214","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
