@@ -403,7 +403,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40123850","since":"2010-12-24","amended_by":"BGBl. I Nr. 107/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40130259","since":"2011-07-28","amended_by":"BGBl. I Nr. 50/2011"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -423,6 +423,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (16) § 2 Abs. 1, § 19 Abs. 5 und 5a, § 22b Abs. 1, § 22c und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2009 treten mit 1. November 2009 in Kraft.
 (17) Die Überschrift vor § 22b, § 22b und § 22c in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2010 treten mit 1. Juli 2010 in Kraft.
 (18) § 2 Abs. 1 und 2, § 22b Abs. 1, § 22c und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 treten mit 30. April 2011 in Kraft.
+(19) § 18 Abs. 1 sowie § 19 Abs. 1, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2011 treten mit 1. August 2011 in Kraft. § 19 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2011 tritt mit 1. Jänner 2012 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
