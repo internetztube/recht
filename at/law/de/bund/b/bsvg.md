@@ -5470,6 +5470,14 @@ des jeweiligen Richtsatzes.
 § 330. (1) Die §§ 4 Z 2, 22 Abs. 2, 25 Abs. 4, 31 Abs. 3 und 55 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit 1. Jänner 2011 in Kraft.
 (2) § 31 Abs. 2 tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 
+## § 331
+<!-- {"label":"§ 331","id":"NOR40130045","since":"2011-07-28","amended_by":"BGBl. I Nr. 52/2011"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 52/2011**
+§ 331. Es treten in Kraft:
+- 1. mit 1. Juli 2011 § 56 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011;
+- 2. mit 1. Jänner 2012 die §§ 118b Abs. 4 und 134 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
