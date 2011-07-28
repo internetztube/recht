@@ -1092,7 +1092,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes sowie der §§ 222 Abs. 1 und 281 UGB vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40124528","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 127","id":"NOR40130183","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 § 127.
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
@@ -1105,6 +1105,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (8) Die §§ 6a, 30g und 30j in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Juni 2008 in Kraft. § 6a Abs. 4 ist anzuwenden, wenn die Bestellung zum Prüfer nach dem 31. Mai 2008 erfolgt. § 30g Abs. 4a ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 30g Abs. 4a in der bisher geltenden Fassung anzuwenden. § 30j Abs. 5 Z 11 ist auf Verträge anzuwenden, die nach dem 31. Mai 2008 geschlossen werden.
 (9) Die §§ 25 Abs. 3 Z 2 und 84 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 (10) § 125 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Verstöße gegen die in § 125 genannten Pflichten anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
+(11) § 100 Abs. 1 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, tritt mit 1. August 2011 in Kraft. Auf Verschmelzungen, bei denen vor diesem Zeitpunkt die Übersendung der Unterlagen (§ 97 Abs. 1) erfolgte oder ein Verzicht darauf wirksam wurde, sind die bis dahin geltenden Bestimmungen weiter anzuwenden.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160160","since":"1984-01-01"} -->
@@ -1233,27 +1234,12 @@ Soweit in anderen Bundesgesetzen oder in Verordnungen auf Bestimmungen verwiesen
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12160175","since":"1990-08-01"} -->
+<!-- {"label":"Art. 10","id":"NOR40130184","since":"2011-07-28"} -->
 
-**Artikel X**
-**Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 475/1990, zu den §§ 22, 23, 30j, 30k, 35, 45 bis 48, 82 und 91, RGBl. Nr. 58/1906)**
-(1) Das für Abfertigungsverpflichtungen gemäß § 211 Abs. 2 HGB vorgeschriebene Ausmaß ist gleichmäßig verteilt über fünf Jahre nach dem Inkrafttreten zu erreichen; eine vorzeitige Anpassung an das vorgeschriebene Ausmaß ist zulässig. Dies ist sinngemäß auf Rückstellungen für ähnliche Verpflichtungen anzuwenden, die bei Inkrafttreten dies es Bundesgesetzes nachzuholen sind.
-(2) Die gemäß § 211 Abs. 2 HGB gebotene Rückstellung für laufende Pensionen und Anwartschaften auf Pensionen ist ab dem ersten Jahr der Anwendung dieses Bundesgesetzes zu ermitteln. Kann dieser Betrag nur mit Unverhältnismäßigem Aufwand ermittelt werden, so ist er unter Beachtung des Grundsatzes der Vorsicht (§ 201 Abs. 1 Z 4 HGB) durch Schätzung zu bestimmen.
-(3) Der Fehlbetrag, der sich bei der erstmaligen Anwendung des § 211 Abs. 2 HGB zu Beginn des Geschäftsjahres gegenüber der im vorausgehenden Jahresabschluß ausgewiesenen Rückstellung ergibt, ist über längstens zwanzig Jahre gleichmäßig verteilt nachzuholen. In jedem Jahresabschluß ist unter der Bilanz der Fehlbetrag auf die gebotene Rückstellung gesondert anzugeben und im Anhang zu erläutern.
-(4) Es ist zulässig, die gemäß § 211 Abs. 2 HGB gebotene Rückstellung für laufende Pensionen und Anwartschaften vor Ablauf der Übergangsfrist voll in die Bilanz einzustellen. In diesem Fall kann in der Bilanz unter den aktiven Rechnungsabgrenzungsposten der sich gegenüber der nach Abs. 3 gebotenen Rückstellung in den einzelnen Jahren ergebende Unterschiedsbetrag gesondert ausgewiesen werden. Dieser Betrag ist im Anhang zu erläutern.
-(5) Rücklagen, die bei Inkrafttreten des Gesetzes nicht zweifelsfrei den Gewinn- oder Kapitalrücklagen zuzuordnen sind, sind im Rahmen der Kapitalrücklagen auszuweisen. Bei der Zuordnung von Rücklagenauflösungsbeträgen ist vom Grundsatz auszugehen, daß diese aus den Rücklagenbeständen, die am frühesten gebildet wurden, stammen.
-(6) Der Stand der unversteuerten Rücklagen gemäß § 205 HGB ist von Kapitalgesellschaften im Zeitpunkt der erstmaligen Anwendung dieses Bundesgesetzes für die Anlagenzugänge der letzten sieben Geschäftsjahre genau und für die Zugänge der vorher liegenden Jahre näherungsweise zu bestimmen. Die übrigen Kaufleute brauchen die unversteuerten Rücklagen gemäß § 205 HGB erst für die ab der erstmaligen Anwendung dieses Bundesgesetzes getätigten Anlagenzugänge auszuweisen.
-(7) Die Vorjahreszahlen brauchen bei der erstmaligen Anwendung nicht angegeben zu werden.
-(8) Für das nach dem 31. Dezember 1993 beginnende Geschäftsjahr sind als Kennzahlen im Sinne des § 246 Abs. 1 HGB die folgenden Größenordnungen wirksam, wenn die für die beiden vorhergehenden Jahre erstellten Jahresabschlüsse zumindest zwei der drei in § 246 HGB angeführten Merkmale enthalten:
-- 1. gemäß Z 1500 Millionen Schilling Bilanzsummen, 1 Milliarde Schilling Umsatzerlöse, 1000 Arbeitnehmer,
-- 2. gemäß Z 2420 Millionen Schilling Bilanzsummen, 840 Millionen Schilling Umsatzerlöse, 1 000 Arbeitnehmer.
-(9) Die Kennzahlen des § 246 Abs. 1 HGB sind erstmalig auf das nach dem 31.12.1995 beginnende Geschäftsjahr anzuwenden, wenn die für die beiden vorhergehenden Jahre erstellten Jahresabschlüsse zumindest zwei der drei in § 246 HGB angeführten Merkmale enthalten.
-(10) Gesellschaften mit beschränkter Haftung, deren Jahresabschluß vor Inkrafttreten dieses Bundesgesetzes gemäß § 23 GmbHG und den §§ 134 ff. AktG 1965 prüfungspflichtig war, haben die Vorschriften über die Prüfung des Jahresabschlusses und dessen Offenlegung erstmals auf das nach dem 31. Dezember 1991 beginnende Geschäftsjahr anzuwenden, wenn sie in den beiden vorhergehenden Jahren auf der Grundlage der gemäß §§ 129 ff. AktG 1965 erstellten Jahresabschlüsse zumindest zwei der drei im § 221 HGB angeführten Merkmale überschritten haben. Unter den gleichen Voraussetzungen ist § 278 HGB bei kleinen Aktiengesellschaften bereits bei erstmaliger Anwendung dieser Vorschriften gültig.
-(11) Die neuen Vorschriften können auch schon auf ein früheres Geschäftsjahr angewendet werden, jedoch nur insgesamt.
-(12) Sind bei der erstmaligen Anwendung des § 226 Abs. 1 HGB über die Darstellung der Entwicklung des Anlagevermögens die Anschaffungs- oder Herstellungskosten eines Vermögensgegenstands des Anlagevermögens nicht ohne unverhältnismäßige Kosten oder Verzögerungen feststellbar, so dürfen die Buchwerte dieser Vermögensgegenstände aus dem Jahresabschluß des vorhergehenden Geschäftsjahrs als ursprüngliche Anschaffungs- oder Herstellungskosten übernommen und fortgeführt werden. Der erste Satz darf entsprechend auf die Darstellung des Postens „Aufwendungen für das Ingangsetzen Erweitern und Umstellen eines Betriebes“ angewendet werden. Kapitalgesellschaften müssen die Anwendung des ersten und zweiten Satzes im Anhang angeben.
-(13) Der bisherige Wertansatz darf für die am Übergangsstichtag bestehenden Vermögensgegenstände und Schulden beibehalten werden.
-(14) Widersprechen Bestimmungen von Satzungen und Gesellschaftsverträgen zwingenden Bestimmungen dieses Bundesgesetzes, so gelten ab Inkrafttreten dieses Bundesgesetzes die gesetzlichen Bestimmungen.
+**Artikel 10**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 53/2011, zu § 100, RGBl. Nr. 58/1906)**
+Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtlinien 77/91/EWG, 78/855/EWG und 82/891/EWG des Rates sowie der Richtlinie 2005/56/EG hinsichtlich der Berichts- und Dokumentationspflichten bei Verschmelzungen und Spaltungen, ABl. Nr. L 259 vom 2.10.2009 S. 14, umgesetzt.
 
 ## Art. 10 § 5
 <!-- {"label":"Art. 10 § 5","id":"NOR40161197","since":"1999-01-01"} -->
