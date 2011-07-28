@@ -609,7 +609,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 66. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40124550","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 67","id":"NOR40130199","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **In-Kraft-Treten**
 § 67. (1) Dieses Bundesgesetz tritt am 8. Oktober 2004 in Kraft.
@@ -618,12 +618,21 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (4) Die §§ 7, 37, 40 und 51 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008 treten mit 1. Juni 2008 in Kraft. § 7 Abs. 2 ist anzuwenden, wenn die Bestellung zum Prüfer nach dem 31. Mai 2008 erfolgt. Die §§ 37 und 40 sind auf Verträge anzuwenden, die nach dem 31. Mai 2008 geschlossen werden. § 51 Abs. 3a ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 51 Abs. 3a in der bisher geltenden Fassung anzuwenden.
 (5) § 7 Abs. 4, § 8, § 9 Abs. 1 bis 3, § 13 Abs. 2, § 31 Abs. 1 und 2, § 41 Abs. 1, 2 und 5, § 46 Abs. 3, § 62 und § 65 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft. § 31 Abs. 3 und § 42 treten mit Ablauf des 31. Juli 2009 außer Kraft. Abweichend davon sind auf Hauptversammlungen, die vor dem 1. August 2009 einberufen werden, nicht § 7 Abs. 4, § 8, § 9 Abs. 1 bis 3, § 31 Abs. 1 und 2, § 41 Abs. 1, 2 und 5, § 46 Abs. 3, § 62 und § 65 Abs. 1, sondern die bisher für Hauptversammlungen geltenden Bestimmungen weiter anzuwenden. § 37 und § 40 Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft, wobei die Anpassung der Satzung mit der ersten Satzungsänderung nach Inkrafttreten, längstens jedoch bis 31. Dezember 2012 zu erfolgen hat.
 (6) § 65 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf Verstöße gegen die in § 65 Abs. 1 genannten Pflichten anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
+(7) § 19 Abs. 1, § 24 Abs. 1 und § 59 Abs. 2 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. Auf Gründungen durch Verschmelzung, bei denen vor diesem Zeitpunkt die Bereitstellung der Unterlagen (§ 221a Abs. 2 AktG) erfolgte, sind die bis dahin geltenden Bestimmungen weiter anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40053108","since":"2004-10-08"} -->
 
 **Vollziehung**
 § 68. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40130200","since":"2011-07-28"} -->
+
+**Artikel 10**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 53/2011, zu den §§ 19, 24 und 59, BGBl. I Nr. 67/2004)**
+Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtlinien 77/91/EWG, 78/855/EWG und 82/891/EWG des Rates sowie der Richtlinie 2005/56/EG hinsichtlich der Berichts- und Dokumentationspflichten bei Verschmelzungen und Spaltungen, ABl. Nr. L 259 vom 2.10.2009 S. 14, umgesetzt.
 
 ## Art. 11 § 1
 <!-- {"label":"Art. 11 § 1","id":"NOR40098275","since":"2008-05-08"} -->
