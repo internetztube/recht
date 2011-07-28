@@ -868,7 +868,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 (Anm.: Z 3 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40124875","since":"2011-03-03","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 6","id":"NOR40130217","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **ARTIKEL VI**
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
@@ -940,8 +940,9 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
 - 40. Art. VI Z 28 in der Fassung des Budgetbegleitgesetzes 2011 tritt mit 3. März 2011 in Kraft. Die Tarifpost 9 lit. b Z 1 und 3 in der Fassung des genannten Bundesgesetzes ist auf Fälle der Selbstberechnung anzuwenden, in denen diese nach dem 31. Dezember 2010 erfolgt oder in denen der Antrag auf Einverleibung des Eigentumsrechts nach dem 31. März 2011 bei Gericht einlangt.
 - 41. § 26b samt Abschnittsbezeichnung und Paragrafenüberschrift und die Tarifpost 10 Z III und IV sowie die Anmerkungen 17 und 20 bis 23 zur Tarifpost 10 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. April 2011 in Kraft. Mit dem Inkrafttreten der Tarifpost 10 Z IV in der Fassung Budgetbegleitgesetzes 2011 tritt die Firmenbuchdatenbankverordnung, BGBl. II Nr. 240/1999, außer Kraft. Diese Verordnung ist noch auf Abfragen anzuwenden, die vor dem 1. April 2011 durchgeführt werden. § 26b Abs. 2 und 3 und die Tarifpost 10 Z III und IV sowie die Anmerkungen 20 bis 22 zur Tarifpost 10 sind auf alle Abfragen anzuwenden, die nach dem 31. März 2011 durchgeführt werden.
 - 42. § 2 Z 1 lit. c, § 7 Abs. 1 Z 1 und die Tarifpost 1 Z II in der Fassung des Budgetbegleitgesetzes 2011 treten mit 1. Juli 2011 in Kraft und sind auf Dolmetschleistungen anzuwenden, die nach dem 30. Juni 2011 erfolgen.
-- 43. §§ 6a und die Tarifpost 9 lit. d und e sowie die Anmerkungen 13 bis 17 zur Tarifpost 9 in der Fassung des Budgetbegleitgesetzes 2011 treten mit 1. Oktober 2011 in Kraft. Mit dem Inkrafttreten der Tarifpost 9 lit. e in der Fassung des Budgetbegleitgesetzes 2011 tritt die Grundstücksdatenbankverordnung 2009 – GDBV 2009, BGBl. II Nr. 502/2008, außer Kraft. Diese Verordnung sowie § 6a sind noch auf Abfragen anzuwenden, die vor dem 1. Oktober 2011 durchgeführt werden. § 26b Abs. 1, die Tarifpost 9 lit. d und e sowie die Anmerkungen 13 und 15 zur Tarifpost 9 sind auf alle Abfragen anzuwenden, die nach dem 30. September 2011 durchgeführt werden.
+- 43. §§ 6a und die Tarifpost 9 lit. d und e sowie die Anmerkungen 13 bis 17 zur Tarifpost 9 in der Fassung des Budgetbegleitgesetzes 2011 treten mit 7. Mai 2012 in Kraft. Mit dem Inkrafttreten der Tarifpost 9 lit. e in der Fassung des Budgetbegleitgesetzes 2011 tritt die Grundstücksdatenbankverordnung 2009 – GDBV 2009, BGBl. II Nr. 502/2008, außer Kraft. Diese Verordnung sowie § 6a sind noch auf Abfragen anzuwenden, die vor dem 7. Mai 2012 durchgeführt werden. § 26b Abs. 1, die Tarifpost 9 lit. d und e sowie die Anmerkungen 13 und 15 zur Tarifpost 9 sind auf alle Abfragen anzuwenden, die nach dem 6. Mai 2012 durchgeführt werden.
 - 44. § 31a ist auf die mit dem Budgetbegleitgesetz 2011 neu geschaffenen oder geänderten Gebührentatbestände und die in der Anmerkung 8 zur Tarifpost 7 angeführten Beträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung der zugrundeliegenden, geänderten oder neu eingeführten Beträge jeweils die für März 2009 verlautbarte Indexzahl des von der Bundesanstalt „Statistik Österreich“ veröffentlichten Verbraucherpreisindex 2000 ist.
+- 45. §§ 2 und 7 sowie die Tarifposten 10 und 14 jeweils in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. TP 10 Z I lit. b Z 13a ist auf Eintragungen anzuwenden, die nach dem 31. Juli 2011 erfolgen.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
@@ -964,6 +965,14 @@ Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im 
 (5) § 277 HGB in der Fassung des Art. IV Z 2 dieses Bundesgesetzes, §§ 104, 125, 126, 127, 188, 195, 211 und 258 AktG in der Fassung des Art. V dieses Bundesgesetzes sowie die §§ 22 und 35 GmbHG in der Fassung des Art. VI Z 3 und 4 dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1993 beginnen.
 (6) § 31a GGG (einschließlich der in dieser Gesetzesstelle genannten Ausgangsgrundlage für die Neufestsetzung fester Gebühren) ist auch für die in Art. VII zahlenmäßig angeführten Beträge anzuwenden.
 (7) Art. VII ist auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40130218","since":"2011-07-28"} -->
+
+**Artikel 10**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 53/2011, zu den §§ 2, 7 und 32, BGBl. Nr. 501/1984)**
+Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtlinien 77/91/EWG, 78/855/EWG und 82/891/EWG des Rates sowie der Richtlinie 2005/56/EG hinsichtlich der Berichts- und Dokumentationspflichten bei Verschmelzungen und Spaltungen, ABl. Nr. L 259 vom 2.10.2009 S. 14, umgesetzt.
 
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR12160304","since":"1995-01-01"} -->
