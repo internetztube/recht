@@ -371,7 +371,7 @@ bei eingetragenen Personengesellschaften außerdem:
 § 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40124516","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40130205","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -381,6 +381,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (5) § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt am der Kundmachung folgenden Tag, § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 tritt am 15. Dezember 2007 in Kraft.
 (6) § 3 Abs. 1 Z 14, die Überschrift vor § 39 und § 39 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft. § 3 Abs. 1 Z 14a tritt mit Ablauf des 31. Juli 2010 außer Kraft.
 (7) Die §§ 22 Abs. 1 und 24 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft; § 24 ist auf Pflichtverstöße anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden.
+(8) § 3 Abs. 3, § 5 Z 4b und § 11 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. Die Anmeldung gemäß § 5 Z 4b ist bis zum 31. Juli 2012 vorzunehmen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160382","since":"1999-07-01"} -->
@@ -406,6 +407,14 @@ bei eingetragenen Personengesellschaften außerdem:
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 161/2004, zu den §§ 3, 10, 16, 18, 20, 21 und 41, BGBl. Nr. 10/1991)**
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40130206","since":"2011-07-28"} -->
+
+**Artikel 10**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 53/2011, zu den §§ 3, 5 und 11, BGBl. Nr. 10/1991)**
+Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtlinien 77/91/EWG, 78/855/EWG und 82/891/EWG des Rates sowie der Richtlinie 2005/56/EG hinsichtlich der Berichts- und Dokumentationspflichten bei Verschmelzungen und Spaltungen, ABl. Nr. L 259 vom 2.10.2009 S. 14, umgesetzt.
 
 ## Art. 10 § 3
 <!-- {"label":"Art. 10 § 3","id":"NOR40161191","since":"1999-01-01"} -->
