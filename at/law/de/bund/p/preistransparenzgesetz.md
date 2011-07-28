@@ -34,6 +34,12 @@ verpflichtet ist.
 (2) Der Fachverband der Mineralölindustrie und der Fachverband des Mineralöl- und Brennstoffhandels haben dem Bundesministerium für Wirtschaft und Arbeit jene Informationen zu übermitteln, die zur Erfüllung der Verpflichtungen gemäß Abs. 1 erforderlich sind. Die für die Ermittlung dieser Informationen angewandten Methoden sind dem Bundesministerium für Wirtschaft und Arbeit bekannt zu geben. Die Kostentragung hat durch den Fachverband der Mineralölindustrie und den Fachverband des Mineralöl- und Brennstoffhandels zu erfolgen.
 (3) Die nähere Regelung über die, vom Fachverband der Mineralölindustrie und dem Fachverband des Mineralöl- und Brennstoffhandels gemäß Abs. 2 mitzuteilenden Informationen hat durch Verordnung des Bundesministers für Wirtschaft und Arbeit zu erfolgen. Diese Verordnung hat insbesondere auch den Inhalt und die Form der Informationen sowie den Zeitpunkt, zu dem sie zu erfolgen haben, zu enthalten. Die Verordnung hat weiters Bestimmungen über das Verfahren zu enthalten, das im Fall eines Ersuchens der Europäischen Kommission um ergänzende Informationen anzuwenden ist.
 
+## Art. 2 § 1a
+<!-- {"label":"Art. 2 § 1a","id":"NOR40129905","since":"2011-07-28","amended_by":"BGBl. I Nr. 54/2011"} -->
+
+§ 1a. (1) Der Bundesminister für Wirtschaft, Familie und Jugend kann Betreiber von Tankstellen, die auch Verbrauchern (§ 1 KSchG) Treibstoffe gewerbsmäßig anbieten, durch Verordnung verpflichten, die an ihrem Tankstellenareal ausgezeichneten Treibstoffpreise in die Preistransparenzdatenbank der E‒Control in elektronischer Form einzumelden. In dieser Verordnung können insbesondere Regelungen über die Voraussetzungen für die Meldepflicht im Zusammenhang mit den technischen Ausstattungen und der Betriebsgröße der Tankstellenbetreiber, die Art der erfassten Produkte nach Häufigkeit der Verwendung, Inhalt, Form und Umfang der Meldepflicht sowie der dabei einzuhaltenden Fristen und über Inhalt und Form der Veröffentlichung erfolgen. Die Ausgestaltung der Meldepflicht hat sowohl für die Tankstellenbetreiber als auch für den Betrieb der Datenbank einfach und kostensparend zu sein. Ziel dieser Datenbank ist es, dem Verbraucher zu ermöglichen, die jeweils günstigsten aktuellen Treibstoffpreise in seinem Umkreis feststellen zu können. Schadenersatzansprüche, die nicht auf einer grob fahrlässigen oder vorsätzlichen Falscheintragung durch den Meldepflichtigen beruhen, können nicht geltend gemacht werden.
+(2) Die E-Control hat die Preistransparenzdatenbank nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend im Sinne der Vorgaben des Abs. 1 und der darauf erlassenen Verordnungen zu betreiben und im Internet zu veröffentlichen. Der E-Control ist dafür der notwendige Kostenersatz zu leisten.
+
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR40030021","since":"2002-04-27","amended_by":"BGBl. I Nr. 72/2002"} -->
 
@@ -71,31 +77,32 @@ verpflichtet ist.
 § 6. Der Bundesminister für Wirtschaft und Arbeit hat der Kommission die auf dem Gebiet der Preisauszeichnung für Sachgüter und Leistungen erlassenen innerstaatlichen Rechtsvorschriften mitzuteilen, zu deren Mitteilung die Republik Österreich auf Grund der Richtlinie 89/105/EWG und der Richtlinie 90/377/EWG in der Fassung des Anhanges I/XII Energie/4. der Beitrittsakte verpflichtet ist.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40030025","since":"2002-04-27","amended_by":"BGBl. I Nr. 72/2002"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40129901","since":"2011-07-28","amended_by":"BGBl. I Nr. 54/2011"} -->
 
 **Aufzeichnungen der Unternehmen**
-§ 7. (1) Unternehmen haben über die Daten oder Informationen, die sie auf Grund einer Verordnung nach diesem Bundesgesetz zu melden oder mitzuteilen haben, übersichtliche und leicht überprüfbare Aufzeichnungen zu führen und gehörig legitimierten Organen der mit der Vollziehung dieses Bundesgesetzes betrauten Behörden während der Geschäftszeit die Einsichtnahme in diese Aufzeichnungen zu gewähren. Die Aufzeichnungen müssen vollständig sein und der Wahrheit entsprechen. Der Bundesminister für Wirtschaft und Arbeit kann Inhalt und Form dieser Aufzeichnungen durch Verordnung näher regeln, soweit dies zur Durchführung dieses Bundesgesetzes erforderlich ist.
+§ 7. (1) Unternehmen haben über die Daten oder Informationen, die sie auf Grund einer Verordnung nach diesem Bundesgesetz zu melden oder mitzuteilen haben, übersichtliche und leicht überprüfbare Aufzeichnungen zu führen und gehörig legitimierten Organen der mit der Vollziehung dieses Bundesgesetzes betrauten Behörden während der Geschäftszeit die Einsichtnahme in diese Aufzeichnungen zu gewähren. Die Aufzeichnungen müssen vollständig sein und der Wahrheit entsprechen. Der Bundesminister für Wirtschaft und Arbeit kann Inhalt und Form dieser Aufzeichnungen durch Verordnung näher regeln, soweit dies zur Durchführung dieses Bundesgesetzes erforderlich ist. Diese Aufzeichnungspflicht gilt nicht für Meldungen gemäß § 1a.
 (2) Soweit dies zur Erfüllung der Verpflichtungen der Republik Österreich auf Grund der Entscheidungen 1999/280/EG und 1999/566/EG, der Richtlinie 89/105/EWG und der Richtlinie 90/377/EWG in der Fassung des Anhanges I/XII Energie/4. der Beitrittsakte erforderlich ist, sind die Unternehmen zur Auskunft an die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden verpflichtet.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR12078279","since":"1994-01-01"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40129902","since":"2011-07-28","amended_by":"BGBl. I Nr. 54/2011"} -->
 
 **Verbot der Verwendung der Daten für andere Zwecke**
-§ 8. (1) Die nach diesem Bundesgesetz zu meldenden und zu übermittelnden Daten dürfen für andere Zwecke als die Vollziehung dieses Bundesgesetzes nur mit Zustimmung der betroffenen Unternehmen verwendet werden.
+§ 8. (1) Die nach diesem Bundesgesetz zu meldenden und zu übermittelnden Daten dürfen – unbeschadet des Abs. 3 – für andere Zwecke als die Vollziehung dieses Bundesgesetzes nur mit Zustimmung der betroffenen Unternehmen verwendet werden.
 (2) Die Einsichtnahme in die Aufzeichnungen (§ 7 Abs. 1) darf nur für Zwecke gemäß diesem Bundesgesetz erfolgen. Die dabei gewonnenen Daten und sonstigen Kenntnisse dürfen nur im Rahmen der Vollziehung dieses Bundesgesetzes verwendet werden.
+(3) Soweit dies zur Erfüllung ihrer Aufgaben gemäß § 2 WettbG, BGBl I Nr. 62/2002, in der jeweils geltenden Fassung, erforderlich ist, ist die Bundeswettbewerbsbehörde zur Einsichtnahme in die Datenbank iSd § 1a und der aufgrund dieser Bestimmung erlassenen Verordnungen befugt.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR40030026","since":"2002-04-27","amended_by":"BGBl. I Nr. 72/2002"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40129903","since":"2011-07-28","amended_by":"BGBl. I Nr. 54/2011"} -->
 
 **Automationsunterstützter Datenverkehr**
-§ 9. Daten und Informationen, die auf Grund dieses Bundesgesetzes einer zwischenstaatlichen Organisation mitzuteilen oder auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung zu melden oder mitzuteilen sind, dürfen, soweit dies zur Durchführung dieses Bundesgesetzes und der auf seiner Grundlage erlassenen Verordnungen erforderlich ist, automationsunterstützt ermittelt, verarbeitet und übermittelt werden.
+§ 9. Daten und Informationen, die auf Grund dieses Bundesgesetzes einer zwischenstaatlichen Organisation oder der EControl zwecks Eingabe in die Preistransparenzdatenbank mitzuteilen oder auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung zu melden oder mitzuteilen sind, dürfen, soweit dies zur Durchführung dieses Bundesgesetzes und der auf seiner Grundlage erlassenen Verordnungen erforderlich ist, automationsunterstützt ermittelt, verarbeitet und übermittelt werden.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40030027","since":"2002-04-27","amended_by":"BGBl. I Nr. 72/2002"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40129904","since":"2011-07-28","amended_by":"BGBl. I Nr. 54/2011"} -->
 
 **Strafbestimmungen**
 § 10. Wer
-- 1. einer auf Grund des § 1 Abs. 3, des § 2 Abs. 2 oder des § 7 Abs. 1 erlassenen Verordnung,
+- 1. einer auf Grund des § 1 Abs. 3, § 1a, des § 2 Abs. 2 oder des § 7 Abs. 1 erlassenen Verordnung,
 - 2. den Bestimmungen des § 7 Abs. 1 über die Pflicht zur Führung von Aufzeichnungen und zur Gewährung der Einsichtnahme in diese oder
 - 3. der Auskunftspflicht gemäß § 7 Abs. 2
 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 €, im Wiederholungsfall mit Geldstrafe bis zu 7 260 € zu bestrafen.
