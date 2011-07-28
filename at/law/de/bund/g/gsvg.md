@@ -5060,6 +5060,14 @@ des jeweiligen Richtsatzes.
 **Schlussbestimmung zu Art. 116 Teil 2 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (37. Novelle)**
 § 340. Die §§ 28 Abs. 3 und 59 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit 1. Jänner 2011 in Kraft.
 
+## § 341
+<!-- {"label":"§ 341","id":"NOR40130041","since":"2011-07-28","amended_by":"BGBl. I Nr. 52/2011"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 52/2011**
+§ 341. Es treten in Kraft:
+- 1. mit 1. Juli 2011 § 60 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011;
+- 2. mit 1. Jänner 2012 die §§ 127b Abs. 4 und 143 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
