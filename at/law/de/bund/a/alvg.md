@@ -959,7 +959,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40127882","since":"2011-04-29","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40130049","since":"2011-07-28","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1077,6 +1077,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (113) § 41 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft und gilt für die Berechnung von Ansprüchen auf Wochengeld, die nach Ablauf des 31. Dezember 2010 zuerkannt werden.
 (114) § 7 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 tritt mit 1. Mai 2011 in Kraft.
 (115) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2011 tritt mit 1. Juli 2011 in Kraft.
+(116) § 12 Abs. 6, § 15 Abs. 9 und § 16 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011 treten mit 1. Juli 2011 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40095449","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
