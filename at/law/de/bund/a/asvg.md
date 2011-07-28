@@ -10168,6 +10168,14 @@ des jeweiligen Richtsatzes.
 **Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 24/2011**
 § 660. § 31 Abs. 5 Z 34 und 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 tritt mit 1. Mai 2011 in Kraft.
 
+## § 661
+<!-- {"label":"§ 661","id":"NOR40130037","since":"2011-07-28","amended_by":"BGBl. I Nr. 52/2011"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 52/2011**
+§ 661. Es treten in Kraft:
+- 1. mit 1. Juli 2011 § 91 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011;
+- 2. mit 1. Jänner 2012 die §§ 70 Abs. 4 und 248c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
