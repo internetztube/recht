@@ -36,9 +36,9 @@ language_status: "official"
 (4) Die neuen Anteilsrechte stehen den Gesellschaftern im Verhältnis ihrer Anteile am bisherigen Nennkapital kraft Gesetzes zu; ein entgegenstehender Beschluß ist nichtig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12040551","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40130211","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
 
-§ 4. (1) Aktiengesellschaften mit Nennbetragsaktien können die Kapitalerhöhung aus Gesellschaftsmitteln nur durch Ausgabe zusätzlicher Aktien ausführen, soweit sich aus § 5 Abs. 4 nichts anderes ergibt. Zusätzliche Aktien und Zwischenscheine dürfen erst nach der Eintragung einer solchen Kapitalerhöhung (§ 3 Abs. 3) ausgegeben werden. Aktiengesellschaften mit Stückaktien können ihr Grundkapital auch ohne Ausgabe neuer Aktien erhöhen; der Beschluß über die Kapitalerhöhung muß die Art der Erhöhung angeben. § 149 Abs. 1 dritter Satz AktG gilt sinngemäß.
+§ 4. (1) Aktiengesellschaften mit Nennbetragsaktien können die Kapitalerhöhung aus Gesellschaftsmitteln nur durch Ausgabe zusätzlicher Aktien ausführen, soweit sich aus § 5 Abs. 4 nichts anderes ergibt. Zusätzliche Aktien dürfen erst nach der Eintragung einer solchen Kapitalerhöhung (§ 3 Abs. 3) ausgegeben werden. Aktiengesellschaften mit Stückaktien können ihr Grundkapital auch ohne Ausgabe neuer Aktien erhöhen; der Beschluß über die Kapitalerhöhung muß die Art der Erhöhung angeben. § 149 Abs. 1 dritter Satz AktG gilt sinngemäß.
 (2) Bei Nennbetragsaktien ist der Nennbetrag der zusätzlichen Aktien so festzusetzen, daß zusätzliche Aktien auf die niedrigst mögliche Zahl alter Aktien entfallen. Soweit Aktionäre einer Zusammenlegung von zusätzlichen Aktien auf solche mit höheren, gesetzlich zulässigen Nennbeträgen schriftlich zustimmen, können solche Aktien ausgegeben werden.
 (3) Nach Eintragung des Beschlusses (§ 3 Abs. 3) hat der Vorstand, wenn die Kapitalerhöhung durch Ausgabe neuer Aktien durchgeführt wird, unverzüglich die Aktionäre aufzufordern, die zusätzlichen Aktien abzuholen. Die Aufforderung ist in den Bekanntmachungsblättern zu veröffentlichen und hat anzugeben, um welchen Betrag das Grundkapital erhöht worden ist, in welchem Verhältnis auf die alten Aktien zusätzliche Aktien entfallen und daß die Gesellschaft Aktien, die nicht innerhalb eines Jahres seit der Veröffentlichung der Aufforderung abgeholt werden, nach dreimaliger Androhung für Rechnung der Beteiligten verkaufen kann. Nach Ablauf eines Jahres seit der Veröffentlichung hat die Gesellschaft den Verkauf der nicht abgeholten Aktien dreimal in Abständen von mindestens einem Monat in den Bekanntmachungsblättern anzudrohen. Nach Ablauf eines Jahres seit der letzten Androhung kann im übrigen unter sinngemäßer Anwendung des § 179 Abs. 3 des Aktiengesetzes 1965 die Gesellschaft die nicht abgeholten Aktien für Rechnung der Beteiligten verkaufen.
 
@@ -74,6 +74,14 @@ language_status: "official"
 **Verweisungen**
 **(Anm.: aus BGBl. Nr. 475/1990, zu § 2, BGBl. Nr. 171/1967)**
 Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40130212","since":"2011-07-28"} -->
+
+**Artikel 10**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 53/2011, zu § 4, BGBl. Nr. 171/1967)**
+Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtlinien 77/91/EWG, 78/855/EWG und 82/891/EWG des Rates sowie der Richtlinie 2005/56/EG hinsichtlich der Berichts- und Dokumentationspflichten bei Verschmelzungen und Spaltungen, ABl. Nr. L 259 vom 2.10.2009 S. 14, umgesetzt.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12160261","since":"1990-08-01"} -->
