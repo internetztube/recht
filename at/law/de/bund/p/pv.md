@@ -232,7 +232,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 § 21. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40103175","since":"2008-12-20","amended_by":"BGBl. II Nr. 481/2008"} -->
+<!-- {"label":"Anl. 1","id":"NOR40129650","since":"2011-07-29","amended_by":"BGBl. II Nr. 202/2011"} -->
 
 **Anhang**
 1.Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
@@ -249,7 +249,7 @@ Allobarbital
 Alprazolam
 Amfepramon
 Aminorex
-Barbital
+Barbital,ausgenommen in Zubereitungen, wenn sie kein weiteres Suchtmittel enthalten und, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen, und je Packungseinheit nicht mehr als 20g Barbital, berechnet als Säure, enthalten.
 Benzfetamin
 Bromazepam
 Brotizolam
