@@ -491,7 +491,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Feststellung von Grund und Höhe der Zuwendungen im Sinne des Abschnitts IVa dieses Bundesgesetzes die in § 52 Abs. 2 angeführten Daten von Beziehern einer Dauerleistung aus der gesetzlichen Unfallversicherung oder aus einer gesetzlichen Unfallversorgung zu ermitteln und zu verarbeiten. Diejenigen Daten, die zur Feststellung von Grund und Höhe einer Zuwendung nicht benötigt werden, sind nach Durchführung des Datenabgleichs zu löschen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40124749","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 54","id":"NOR40130124","since":"2011-07-30","amended_by":"BGBl. I Nr. 58/2011"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -501,7 +501,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (5) § 9 Abs. 1 Z 3, § 10 Abs. 1 Z 5, § 12 Abs. 3, § 14 Abs. 1a und 2, § 15 Abs. 1 Z 4, § 17 Abs. 2, § 18 samt Überschrift, § 24, § 31 Abs. 2, § 32 Abs. 1, § 36 Abs. 2 Z 3, Abschnitt Va, § 45 Abs. 1 und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/1999 sowie die Aufhebung des § 20 und des § 55 samt Überschrift treten mit 1. September 1999 in Kraft.
 (6) § 3 Abs. 1 Z 10, § 9 Abs. 1 Z 3, § 11 Abs. 2, Abschnitt IIa, die Bezeichnung des Abschnittes IV, § 22 Abs. 1 und 2, § 24, § 27, § 30, § 31 samt Überschrift, § 32 samt Überschrift, Abschnitt IVa, § 36 samt Überschrift, § 50 Abs. 2, § 52 Abs. 2, § 53, § 55 und § 56 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2001 sowie die Aufhebung des § 8 Abs. 4 und des § 23 treten mit 1. Juli 2001 in Kraft.
 (7) 1. (Anm.: Durch Art. 2 § 2 Abs. 2 Z 31, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-2. Artikel 8 Z 1, § 9 Abs. 2, § 14 Abs. 3, § 24 Abs. 1, § 34 Abs. 1, § 36 Abs. 2 Z 3, § 38, § 40 Abs. 1, § 41 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, 3 und 4, § 49, § 51, § 55 Abs. 3, § 56 Z 6 und 7 sowie die Aufhebung des § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 treten mit 1. Jänner 2003 in Kraft.
+- 2. Artikel 8 Z 1, § 9 Abs. 2, § 14 Abs. 3, § 24 Abs. 1, § 34 Abs. 1, § 36 Abs. 2 Z 3, § 38, § 40 Abs. 1, § 41 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, 3 und 4, § 49, § 51, § 55 Abs. 3, § 56 Z 6 und 7 sowie die Aufhebung des § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 treten mit 1. Jänner 2003 in Kraft.
 (8) 1. § 55 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 - 2. § 35 tritt mit 1. Jänner 2004 in Kraft.
 - 3. § 1a, § 27, Abschnitt V samt Überschrift, § 41 Abs. 1 Z 2 und Z 3, § 41 Abs. 3, § 46, § 56 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 sowie die Aufhebung des § 49 treten mit 1. Jänner 2005 in Kraft.
@@ -510,6 +510,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (11) Die Mitglieder (Ersatzmitglieder) des Monitoringausschusses (§ 13) können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an bestellt werden.
 (12) § 1, § 13 Abs. 5a, § 41 Abs. 1 und 2, § 55 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2010 treten mit 1. September 2010 in Kraft.
 (13) § 9 Abs. 1, § 10 Abs. 1, § 45 Abs. 4 und § 55 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. Der Abschnitt V samt Überschriften tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
+(14) § 13d in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2011 tritt mit 1. August 2011 in Kraft.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40124750","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
