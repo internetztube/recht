@@ -324,7 +324,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40112835","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40130102","since":"2011-07-30","amended_by":"BGBl. I Nr. 58/2011"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
@@ -340,6 +340,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (9) § 15d in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 tritt mit 1. November 2008 in Kraft.
 (10) Die §§ 2 Z 9 und 10, 6a samt Überschrift und 10 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2009 treten mit 1. Juni 2009 in Kraft. § 6a ist auf Handlungen im Sinne des § 1 Abs. 1 anzuwenden, die nach dem 31. Mai 2009 begangen wurden.
 (11) § 15a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
+(12) § 13 Abs. 1 in der Fassung des BGBl. I Nr. 58/2011 tritt mit 1. Jänner 2012 in Kraft.
 
 ## Art. 2 § 17
 <!-- {"label":"Art. 2 § 17","id":"NOR12096414","since":"1990-01-01","amended_by":"BGBl. Nr. 648/1989"} -->
