@@ -78,9 +78,9 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 § 9. Sämtliche noch bestehenden, mit öffentlichen Pflichtschulen verbundenen Schulpatronate werden aufgehoben und können nicht neu begründet werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12118181","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+<!-- {"label":"§ 10","id":"NOR40130097","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
-§ 10. Im Sinne dieses Bundesgesetzes ist unter Errichtung einer Schule ihre Gründung und die Festsetzung ihrer örtlichen Lage, unter Erhaltung einer Schule die Bereitstellung und Instandhaltung des Schulgebäudes und der übrigen Schulliegenschaften, deren Reinigung, Beleuchtung und Beheizung, die Anschaffung und Instandhaltung der Einrichtung und Lehrmittel, die Deckung des sonstigen Sachaufwandes sowie die Beistellung des zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften allenfalls erforderlichen Hilfspersonals (wie Schulwart, Reinigungspersonal, Heizer), bei ganztägigen Schulformen auch die Vorsorge für die Verpflegung zu verstehen. Die Beistellung der erforderlichen Lehrer obliegt dem Land. Ferner ist für die Beistellung von Schulärzten sowie an ganztägigen Schulformen für die Beistellung der für den Betreuungsteil (ausgenommen die Lernzeiten) erforderlichen Lehrer oder Erzieher in einer Weise vorzusorgen, daß die ihnen auf Grund schulrechtlicher Vorschriften obliegenden Aufgaben durchgeführt werden können.
+§ 10. Im Sinne dieses Bundesgesetzes ist unter Errichtung einer Schule ihre Gründung und die Festsetzung ihrer örtlichen Lage, unter Erhaltung einer Schule die Bereitstellung und Instandhaltung des Schulgebäudes und der übrigen Schulliegenschaften, deren Reinigung, Beleuchtung und Beheizung, die Anschaffung und Instandhaltung der Einrichtung und Lehrmittel, die Deckung des sonstigen Sachaufwandes sowie die Beistellung des zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften allenfalls erforderlichen Hilfspersonals (wie Schulwart, Reinigungspersonal, Heizer), bei ganztägigen Schulformen auch die Vorsorge für die Verpflegung zu verstehen. Die Beistellung der erforderlichen Lehrer obliegt dem Land. Ferner ist für die Beistellung von Schulärzten sowie an ganztägigen Schulformen für die Beistellung der für den Betreuungsteil erforderlichen Lehrer, Erzieher oder Erzieher für die Freizeit (Freizeitpädagogen) in einer Weise vorzusorgen, daß die ihnen auf Grund schulrechtlicher Vorschriften obliegenden Aufgaben durchgeführt werden können.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12118182","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
@@ -147,10 +147,10 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40067225","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 19","id":"NOR40130098","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Abschnitt IV.**
-**Gemeinsame Bestimmungen.**
+| Gemeinsame Bestimmungen. |
 § 19. (1) Dieses Bundesgesetz tritt gegenüber den Ländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer sind binnen eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
 (3) § 4, § 8 Abs. 2 und § 13 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. Nr. 515/1993 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung dieser Novelle im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind hinsichtlich des § 4 und des § 8 Abs. 2 mit 1. September 1993 in Kraft zu setzen.
@@ -162,6 +162,7 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgesetze sind mit 1. September 1997 in Kraft zu setzen.
 (7) § 12 Abs. 1 und 2, § 13 Abs. 1 bis 3 sowie § 13 Abs. 3c dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 135/1998 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze zu § 13 sind mit 1. September 1999 in Kraft zu setzen.
 (8) § 14 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen.
+(9) § 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2011 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2011 in Kraft zu setzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
