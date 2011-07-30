@@ -206,12 +206,12 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (8) Erfolgreich abgelegte Studienberechtigungsprüfungen nach dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985 in der jeweils geltenden Fassung, und Teile von solchen Prüfungen sowie erfolgreich abgelegte Teile einer Reifeprüfung an höheren Schulen für Berufstätige sind als Prüfungen gemäß Abs. 3 anzuerkennen, soweit sie diesen nach Inhalt und Umfang entsprechen.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"NOR40079536","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 8d","id":"NOR40130076","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Führung ganztägiger Schulformen**
 § 8d. (1) Ganztägige Schulformen sind in einen Unterrichtsteil und einen Betreuungsteil gegliedert. Diese können in getrennter oder verschränkter Abfolge geführt werden. Für die Führung einer Klasse mit verschränkter Abfolge des Unterrichts- und des Betreuungsteiles ist erforderlich, daß alle Schüler einer Klasse am Betreuungsteil während der ganzen Woche angemeldet sind sowie daß die Erziehungsberechtigten von mindestens zwei Dritteln der betroffenen Schüler und mindestens zwei Drittel der betroffenen Lehrer zustimmen; in allen übrigen Fällen sind der Unterrichts- und Betreuungsteil getrennt zu führen. Bei getrennter Abfolge dürfen die Schüler für den Betreuungsteil in klassenübergreifenden Gruppen zusammengefaßt werden; der Betreuungsteil darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden.
 (2) Der Festlegung der Standorte öffentlicher ganztägiger Schulformen hat eine Information der Erziehungsberechtigten voranzugehen. Auf der Grundlage der für die Bildung einer Schülergruppe (getrennte Abfolge von Unterricht und Tagesbetreuung) bzw. einer Klasse (verschränkte Form von Unterricht und Tagesbetreuung) erforderlichen Zahl an Anmeldungen von Schülern für die Tagesbetreuung ist die Schule als solche mit Tagesbetreuung zu führen.
-(3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen- oder schulübergreifende Tagesbetreuung jedenfalls ab 15 angemeldeten Schülern zu führen ist.
+(3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen-, schul- oder schulartenübergreifende Tagesbetreuung jedenfalls ab 15, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung jedenfalls ab 12 angemeldeten Schülern zu führen ist.
 
 ## § 8e
 <!-- {"label":"§ 8e","id":"NOR40119286","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
@@ -289,12 +289,12 @@ zu führen.
 (3) Über die Organisationsform gemäß Abs. 1 bis 2a entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12127399","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40130077","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
-§ 13. Lehrer.
+**§ 13. Lehrer.**
 (1) Der Unterricht in jeder Volksschulklasse ist – abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden – durch einen Klassenlehrer zu erteilen. Für noch nicht schulreife Kinder (bei gemeinsamer Führung von Schulstufen der Grundstufe I), für Kinder mit sonderpädagogischem Förderbedarf sowie für Kinder mit nicht deutscher Muttersprache, welche die Unterrichtssprache nicht ausreichend beherrschen, kann ein entsprechend ausgebildeter Lehrer zusätzlich eingesetzt werden.
 (2) Für jede Volksschule sind ein Leiter, für jede Volksschulklasse ein Klassenlehrer und die erforderlichen Lehrer für einzelne Gegenstände zu bestellen.
-(2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher vorgesehen werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer und für die individuelle Lernzeit und die Freizeit die erforderlichen Lehrer oder Erzieher zu bestellen.
+(2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher vorgesehen werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer, für die individuelle Lernzeit die erforderlichen Lehrer oder Erzieher und für die Freizeit die erforderlichen Lehrer, Erzieher oder Freizeitpädagogen zu bestellen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 14
@@ -1190,7 +1190,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Praxisschulen gemäß § 33a Abs. 1, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40119311","since":"2010-07-16","amended_by":"BGBl. I Nr. 44/2010"} -->
+<!-- {"label":"§ 131","id":"NOR40130079","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **§ 131.**
 (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1292,10 +1292,13 @@ hinsichtlich des 2. Semesters mit 1. Februar 2010 und hinsichtlich der weiteren 
 - 4. § 9 Abs. 4 und § 10 Abs. 5 treten mit Ablauf des 31. August 2008 außer Kraft,
 - 5. (Grundsatzbestimmung) § 8e Abs. 3, § 12 Abs. 2a und 3, § 14 Abs. 1, § 18a samt Überschrift, § 21 samt Überschrift, § 27 Abs. 1, § 31 samt Überschrift, § 33 sowie der Entfall des § 14a samt Überschrift treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen einem Jahr zu erlassen; sie sind hinsichtlich des § 8e Abs. 3, des § 27 Abs. 1 das Berufsvorbereitungsjahr (9. Schulstufe) betreffend und des § 33 für das Schuljahr 2008/09 und im Übrigen klassen- bzw. schulstufenweise aufsteigend so in Kraft zu setzen, dass sie hinsichtlich der §§ 14 und 21 für die 4. Klassen (4. und 8. Schulstufe) mit 1. September 2010 und hinsichtlich des § 27 Abs. 1 für die 4. und 8. Klassen (4. und 8. Schulstufe) mit 1. September 2011 wirksam werden.
 (22) § 7 Abs. 7 und § 7a Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2009 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-(22) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2010 treten wie folgt in Kraft:
+(23) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2010 treten wie folgt in Kraft:
 - 1. § 8e Abs. 1, § 40 Abs. 1 sowie § 63 Abs. 5 treten mit 1. September 2010 in Kraft,
 - 2. (Grundsatzbestimmung) § 8e Abs. 3 erster Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2010 in Kraft zu setzen,
 - 3. § 8a Abs. 1 und 2a, § 8b Abs. 2a, § 35 Abs. 3, § 42 Abs. 1, § 43 Abs. 1 und 2, § 53 Abs. 2, § 56 Abs. 1, § 57, § 59 Abs. 1 Z 3, § 59 Abs. 1 letzter Satz, § 61 Abs. 1 lit. a und lit. d, § 62a, § 63a, § 66 Abs. 2, § 70 Abs. 1, § 71, § 73 Abs. 1 lit. a, b und c, § 75 Abs. 1 lit. a, b und c, § 77 Abs. 1 lit. a, b und c, § 95 Abs. 3 und 3a, § 99 Abs. 1, § 100, § 103 Abs. 3, § 107 Abs. 1, § 108 treten mit 1. September 2010 in Kraft und finden an den einzelnen in den Anwendungsbereich des Schulunterrichtsgesetzes für Berufstätige (SchUG-B), BGBl. I Nr. 33/1997, fallenden Schulen nach Maßgabe einer Verordnung der Bundesministerin für Unterricht, Kunst und Kultur ab dem Schuljahr 2010/11 oder ab dem Schuljahr 2011/12 Anwendung.
+(24) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2011 treten wie folgt in Kraft:
+- 1. § 8 lit. k, l und m, § 8d Abs. 1 sowie § 42 Abs. 2a treten mit 1. September 2011 in Kraft,
+- 2. (Grundsatzbestimmung) § 8d Abs. 3 sowie § 13 Abs. 2a treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2011 in Kraft zu setzen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
