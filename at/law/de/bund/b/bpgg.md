@@ -651,7 +651,7 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für gerichtliche Verfahren.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40124699","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 49","id":"NOR40130120","since":"2011-07-30","amended_by":"BGBl. I Nr. 58/2011"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -676,6 +676,10 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 - 2. mit 1. Juli 2011 der § 22 Abs. 1 Z 1 und 2 sowie § 23 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010;
 - 3. mit 1. Jänner 2012 der § 17, § 22 Abs. 1 Z 7a, § 23 Abs. 3a, 3b, 3c, 3d und 4 sowie § 48b Abs. 5 in der Fassung des Budgetbegleitgesetzes 2011 BGBl. I Nr. 111/2010;
 - 4. mit 1. Juli 2012 der § 33 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010.
+(17) Das Inhaltsverzeichnis 1. Teil, § 3 Abs. 1 Z 9, §§ 3a und 3b, § 6 Abs. 2 Z 3 bis 5, § 6 Abs. 3, § 6 Abs. 4, § 9 Abs. 1, § 12 Abs. 2, § 13 Abs. 3, § 14a Abs. 3, § 17 Abs. 3, § 22 Abs. 1 Z 3 bis 5, § 23 Abs. 5, § 25 Abs. 1 erster Satz, § 27 Abs. 4, § 33 Abs. 3 bis 6, § 34 Abs. 1 und 2, § 36a und § 48c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2011 treten mit 1. Jänner 2012 in Kraft. Gleichzeitig treten die die Angelegenheiten des Pflegegeldwesens regelnden landesgesetzlichen Bestimmungen sowie die auf Grund dieser Gesetze ergangenen Verordnungen außer Kraft, wobei diese auf die anhängigen Verfahren gemäß § 48c Abs. 4 und 10 weiterhin anzuwenden sind.
+(18) (Verfassungsbestimmung) Artikel I samt Überschrift tritt mit Ablauf des 31. Dezember 2011 außer Kraft.
+(19) Die Überschrift „Artikel II“, § 14 und § 22 Abs. 1 Z 6, 7, 8 und 9 treten mit Ablauf des 31. Dezember 2011 außer Kraft.
+(20) Organisatorische und personelle Maßnahmen sowie Durchführungsmaßnahmen, die für die Vollziehung dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2011 erforderlich sind, können von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 58/2011 folgenden Tag an gesetzt werden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12106995","since":"1993-07-01"} -->
