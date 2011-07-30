@@ -736,7 +736,7 @@ in österreichisches Recht umgesetzt.
 nicht berührt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40099833","since":"2008-07-04","amended_by":"BGBl. I Nr. 101/2008"} -->
+<!-- {"label":"§ 36","id":"NOR40130005","since":"2011-07-30","amended_by":"BGBl. I Nr. 74/2011"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -756,3 +756,4 @@ in Kraft.
 - 2. §§ 6 und 6a samt Überschriften und im Inhaltsverzeichnis die Zeilen „§ 6 ... Nostrifikation“ und „§ 6a ...
 Ergänzungsausbildung und -prüfung“ außer Kraft.
 (11) § 7 Abs. 1 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2008 tritt mit 1. Jänner 2009 in Kraft.
+(12) § 3 Abs. 4 (Anm.: richtig: § 3 Abs. 6), § 6c Abs. 1 Z 3, § 6c Abs. 2, § 6c Abs. 4 Z 2, § 6d Abs. 1, § 6e Abs. 2 und 3 in der Fassung des Qualitätssicherungsrahmengesetzes, BGBl. I Nr. 74/2011, treten mit 1. März 2012 in Kraft.
