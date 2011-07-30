@@ -67,7 +67,7 @@ language_status: "official"
 - 15. gemäß § 85a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, auf Unterlassung zu klagen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40114596","since":"2010-01-01","amended_by":"BGBl. I Nr. 145/2009"} -->
+<!-- {"label":"§ 2a","id":"NOR40129919","since":"2011-07-30","amended_by":"BGBl. I Nr. 64/2011"} -->
 
 **Übertragener Wirkungsbereich**
 § 2a. (1) Im übertragenen Wirkungsbereich hat die Apothekerkammer folgende Aufgaben wahrzunehmen:
@@ -77,6 +77,7 @@ language_status: "official"
 - 4. die Erteilung der allgemeinen Berufsberechtigung gemäß § 3b Abs. 4 Apothekengesetz,
 - 5. die Anerkennung von ausländischen Ausbildungsnachweisen gemäß § 3c Apothekengesetz,
 - 6. die Aberkennung der allgemeinen Berufsberechtigung gemäß § 3d Abs. 1 Apothekengesetz,
+- 6a. Durchführung von Meldeverfahren zur vorübergehenden Dienstleistungserbringung in Österreich nach Artikel 7 der Richtlinie 2005/36/EG,
 - 7. die Erteilung der Konzession zum Betrieb einer bestehenden öffentlichen Apotheke gemäß § 51 Abs. 4 Apothekengesetz,
 - 8. die Erteilung der Bewilligung zum Betrieb einer bestehenden Filialapotheke gemäß §§ 24, 53 iVm § 51 Apothekengesetz,
 - 9. die Genehmigung von Gesellschaftsverträgen sowie deren Änderungen gemäß § 12 Abs. 4 Apothekengesetz,
@@ -436,16 +437,15 @@ zu enthalten.
 (3) Jede wahlwerbende Gruppe, deren Wahlvorschlag veröffentlicht wurde, kann einen Vertrauensmann in die Wahlkommission entsenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40023351","since":"2001-09-01"} -->
+<!-- {"label":"§ 32","id":"NOR40129920","since":"2011-07-30","amended_by":"BGBl. I Nr. 64/2011"} -->
 
 **Wahlverfahren**
 § 32. (1) Das Kammeramt hat für jeden Wahlkreis und Wahlkörper eine Wählerliste anzulegen.
 (2) Wahlvorschläge sind spätestens zehn Wochen vor dem Wahltag bei der Hauptwahlkommission schriftlich und getrennt nach Wahlkörpern vorzulegen. Wahlvorschläge haben Wahlwerber in einer gemeinsamen Liste für den Kammervorstand und die Delegiertenversammlung zu enthalten; es müssen mindestens doppelt so viele Wahlwerber genannt werden, als Mandate im betreffenden Wahlkreis für die betreffenden Wahlkörper zu vergeben sind. Die Wahlvorschläge müssen von den Wahlwerbern unterfertigt sein.
-(3) Liegt nach Ablauf der Einreichungsfrist in einem Wahlkreis für einen Wahlkörper nur ein zugelassener Wahlvorschlag vor, so hat das weitere Wahlverfahren hinsichtlich des betreffenden Wahlkörpers in diesem Wahlkreis zu entfallen. Die Hauptwahlkommission hat von diesem Wahlvorschlag so viele Bewerber als Mitglieder des Kammervorstandes und der Delegiertenversammlung in der Reihenfolge des Wahlvorschlages als gewählt zu erklären, als Mandate zu vergeben sind.
-(4) Die Wahl der Mitglieder des Kammervorstandes und der Delegiertenversammlung hat mittels amtlich aufzulegender Stimmzettel zu erfolgen. Die Wahlberechtigten können ihr Wahlrecht durch persönliche Abgabe des Stimmzettels am Wahltag oder durch postalische Übersendung des den amtlichen Stimmzettel enthaltenden Wahlkuverts an die Kreiswahlkommission spätestens am Wahltag ausüben.
-(5) Die Hauptwahlkommission hat in einem ersten Ermittlungsverfahren die auf die einzelnen wahlwerbenden Gruppen im Kammervorstand entfallenden Mandate zu ermitteln, in einem zweiten Ermittlungsvorgang die auf die einzelnen wahlwerbenden Gruppen entfallenden Mandate in der Delegiertenversammlung. Auf jede wahlwerbende Gruppe entfallen so viele Mandate, als die Wahlzahl in ihrer Listensumme enthalten ist. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf ein Mandat, so entscheidet das Los. Die auf eine wahlwerbende Gruppe entfallenden Mandate sind den einzelnen Wahlwerbern nach der Reihenfolge der Nennung im Wahlvorschlag zuzuweisen. Die in einem Wahlvorschlag den gewählten Mandataren folgenden Wahlwerber sind in der im Wahlvorschlag angeführten Reihenfolge Ersatzdelegierte für den Fall, dass in der Delegiertenversammlung ein Mandat im selben Wahlvorschlag frei wird. Ein Verzicht eines Delegierten auf Aufrückung in den Kammervorstand sowie eines Ersatzmitgliedes auf Aufrückung in die Delegiertenversammlung ist möglich.
-(6) Die Namen der gewählten Mitglieder des Kammervorstandes und der Delegiertenversammlung sowie der gemäß § 34 Abs. 2 wahlberechtigten Ersatzdelegierten sind in der “Österreichischen Apotheker-Zeitung” kundzumachen.
-(7) Binnen einer Woche nach Kundmachung des Wahlergebnisses kann jede zur Wahl zugelassene wahlwerbende Gruppe durch ihren Zustellungsbevollmächtigten bei der Hauptwahlkommission Einspruch gegen das Wahlergebnis erheben. Gegen die Entscheidung der Hauptwahlkommission über Wahlanfechtungen ist ein ordentliches Rechtsmittel nicht zulässig.
+(3) Die Wahl der Mitglieder des Kammervorstandes und der Delegiertenversammlung hat mittels amtlich aufzulegender Stimmzettel zu erfolgen. Die Wahlberechtigten können ihr Wahlrecht durch persönliche Abgabe des Stimmzettels am Wahltag oder durch postalische Übersendung des den amtlichen Stimmzettel enthaltenden Wahlkuverts an die Kreiswahlkommission spätestens am Wahltag ausüben.
+(4) Die Hauptwahlkommission hat in einem ersten Ermittlungsverfahren die auf die einzelnen wahlwerbenden Gruppen im Kammervorstand entfallenden Mandate zu ermitteln, in einem zweiten Ermittlungsvorgang die auf die einzelnen wahlwerbenden Gruppen entfallenden Mandate in der Delegiertenversammlung. Auf jede wahlwerbende Gruppe entfallen so viele Mandate, als die Wahlzahl in ihrer Listensumme enthalten ist. Haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf ein Mandat, so entscheidet das Los. Die auf eine wahlwerbende Gruppe entfallenden Mandate sind den einzelnen Wahlwerbern nach der Reihenfolge der Nennung im Wahlvorschlag zuzuweisen. Die in einem Wahlvorschlag den gewählten Mandataren folgenden Wahlwerber sind in der im Wahlvorschlag angeführten Reihenfolge Ersatzdelegierte für den Fall, dass in der Delegiertenversammlung ein Mandat im selben Wahlvorschlag frei wird. Ein Verzicht eines Delegierten auf Aufrückung in den Kammervorstand sowie eines Ersatzmitgliedes auf Aufrückung in die Delegiertenversammlung ist möglich.
+(5) Die Namen der gewählten Mitglieder des Kammervorstandes und der Delegiertenversammlung sowie der gemäß § 34 Abs. 2 wahlberechtigten Ersatzdelegierten sind in der “Österreichischen Apotheker-Zeitung” kundzumachen.
+(6) Binnen einer Woche nach Kundmachung des Wahlergebnisses kann jede zur Wahl zugelassene wahlwerbende Gruppe durch ihren Zustellungsbevollmächtigten bei der Hauptwahlkommission Einspruch gegen das Wahlergebnis erheben. Gegen die Entscheidung der Hauptwahlkommission über Wahlanfechtungen ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40023352","since":"2001-09-01"} -->
