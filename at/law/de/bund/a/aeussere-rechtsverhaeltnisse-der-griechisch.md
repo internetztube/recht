@@ -20,6 +20,15 @@ language_status: "official"
 (2) Ihr sind mit Wirkung für den staatlichen Bereich alle Personen griechisch-orientalischen (orthodoxen) Glaubensbekenntnisses zugehörig, wenn und solange sie im Bundesgebiet ihren Hauptwohnsitz oder bei Fehlen eines Wohnsitzes im In- oder Ausland einen gewöhnlichen inländischen Aufenthalt haben. Diese bekenntnismäßige Zugehörigkeit zur griechisch-orientalischen Kirche in Österreich ist von der Mitgliedschaft zu einer staatlich anerkannten Kirchengemeinde nicht abhängig.
 (3) Beabsichtigen Einrichtungen der griechisch-orientalischen Kirche in Österreich, in ihrem Namen statt der Bezeichnung „griechisch-orientalisch“ die Bezeichnung „orthodox“ mit einem vorangestellten Zusatz zu führen, so findet, sofern nicht schon bei der Errichtung einer Kirchengemeinde eine derartige Bezeichnung der Rechtsperson (§ 3 Abs. 1) gewählt wird, § 10 Abs. 5 Anwendung.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40129889","since":"2011-07-30","amended_by":"BGBl. I Nr. 68/2011"} -->
+
+§ 1a. (1) Mit Wirksamkeit für den staatlichen Bereich besteht unter Vorsitz des Metropoliten von Austria eine orthodoxe Bischofskonferenz, der zumindest je ein Vertreter der nach diesem Bundesgesetz anerkannten Diözesen angehört.
+(2) Zu den Aufgaben der orthodoxen Bischofskonferenz gehören insbesondere:
+- 1. Koordination des Religionsunterrichts im Sinne des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, in der jeweils geltenden Fassung,
+- 2. das kirchliche Begutachtungsrecht im Sinne des § 14 des Bundesgesetzes, BGBl. Nr. 182/1961, über äußere Rechtsverhältnisse der Evangelischen Kirche,
+- 3. Abgabe einer Stellungnahme gegenüber dem Bundesminister für Unterricht, Kunst und Kultur vor der Anerkennung von orthodoxen Einrichtungen nach diesem Bundesgesetz.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12118791","since":"1967-07-15"} -->
 
@@ -35,6 +44,33 @@ language_status: "official"
 § 3. (1) Eine Anzeige an das Bundesministerium für Unterricht über die Errichtung einer Kirchengemeinde und die satzungsgemäße Bestellung der Organe hat die Bezeichnung der Rechtsperson, eine Ausfertigung der Satzungen sowie Namen und Anschriften tauglicher (§ 9) satzungsgemäß nach außen vertretungsbefugter Organe zu enthalten. Die Erfüllung der Voraussetzungen nach § 2 lit. a ist glaubhaft zu machen.
 (2) Das Bundesministerium für Unterricht hat das Einlangen der Anzeige über die Errichtung der Kirchengemeinde und die satzungsgemäße Bestellung der nach außen vertretungsbefugten Organe bei Erfüllung der gesetzlichen Voraussetzungen zu beurkunden. Ab dem Tag des Einlangens der gesetzmäßig ausgefertigten Anzeige beim Bundesministerium für Unterricht genießt die betreffende Kirchengemeinde als staatlich anerkannte Einrichtung der griechisch-orientalischen Kirche in Österreich die Stellung einer Körperschaft des öffentlichen Rechtes.
 (3) Entspricht eine Anzeige nicht den gesetzlichen Voraussetzungen, hat das Bundesministerium für Unterricht unter Setzung einer angemessenen Nachfrist zur Behebung der Mängel aufzufordern; bei offenbarer Aussichtslosigkeit einer solchen Aufforderung oder bei fruchtlosem Verstreichen der gesetzten Frist hat das Bundesministerium für Unterricht die Kenntnisnahme der Anzeige mit Bescheid abzulehnen.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40129890","since":"2011-07-30","amended_by":"BGBl. I Nr. 68/2011"} -->
+
+**Abschnitt II a – Errichtung neuer Diözesen und Bestellung der Organe**
+§ 3a. (1) Der Bundesminister für Unterricht, Kunst und Kultur hat auf Antrag des jeweiligen Patriarchates die Errichtung einer Diözese im Bundesgesetzblatt kundzumachen, wenn
+- 1. in Österreich zumindest zwei Kirchengemeinden für die gemäß kirchlichem Recht eine Diözese errichtet wurde bestehen,
+- 2. der Bischofssitz dieser Diözese oder der Sitz dessen Vertreters im Bischofsamt in Österreich ist und
+- 3. von der kirchlichen Oberbehörde genehmigte Satzungen der Diözese vorliegen.
+(2) Mit der Kundmachung erlangt die Diözese die Stellung einer Körperschaft öffentlichen Rechts.
+
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40129891","since":"2011-07-30","amended_by":"BGBl. I Nr. 68/2011"} -->
+
+§ 3b. Sofern eine Diözese besteht, hat diese die künftigen Statuten bzw. deren Änderungen sowie jene ihrer Kirchengemeinden dem Bundesministerium für Unterricht, Kunst und Kultur zur Genehmigung vorzulegen.
+
+## § 3c
+<!-- {"label":"§ 3c","id":"NOR40129892","since":"2011-07-30","amended_by":"BGBl. I Nr. 68/2011"} -->
+
+§ 3c. Sind die Voraussetzungen für die Errichtung einer Diözese weggefallen, so ist die Auflösung der Diözese im Bundesgesetzblatt kundzumachen.
+
+## § 3d
+<!-- {"label":"§ 3d","id":"NOR40129893","since":"2011-07-30","amended_by":"BGBl. I Nr. 68/2011"} -->
+
+§ 3d. (1) Innerhalb einer Kirchengemeinde können Pfarren ohne Rechtspersönlichkeit eingerichtet werden, wobei diesen mit Zustimmung der jeweiligen Diözese die eigene Vermögensverwaltung durch Beschluss der Kirchengemeinde für ihren Bereich übertragen werden kann.
+(2) Bei der Übertragung der Handlungsvollmacht ist festzustellen, welchen Funktionsträgern diese zukommt.
+(3) Dieser Beschluss ist der Kultusbehörde I. Instanz des jeweiligen Bundeslandes, in dem die Kirchengemeinde sich befindet, anzuzeigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12118793","since":"1967-07-15"} -->
@@ -55,15 +91,14 @@ language_status: "official"
 (2) Die geistliche Jurisdiktion der Metropolis von Austria wird durch die kirchlichen Vorschriften der griechisch-orientalischen Kirche geregelt und bleibt durch dieses Bundesgesetz unberührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12118796","since":"1967-07-15"} -->
+<!-- {"label":"§ 7","id":"NOR40129888","since":"2011-07-30","amended_by":"BGBl. I Nr. 68/2011"} -->
 
-**Abschnitt IV - Gemeinsame Bestimmungen**
-§ 7. (1) Für die griechisch-orientalische Metropolis von Austria, für die staatlich anerkannten Kirchengemeinden der griechisch-orientalischen Kirche und für ihre geistlichen Amtsträger gelten sinngemäß und unter Bedachtnahme auf Abs. 2 nachstehende Bestimmungen des Bundesgesetzes vom 6. Juli 1961, BGBl. Nr. 182, über äußere Rechtsverhältnisse der Evangelischen Kirche:
+**Abschnitt IV Gemeinsame Bestimmungen**
+§ 7. (1) Für die griechisch-orientalische Metropolis von Austria, für Diözesen nach Abschnitt IIa, für die staatlich anerkannten Kirchengemeinden der griechisch-orientalischen Kirche und für ihre geistlichen Amtsträger gelten sinngemäß und unter Bedachtnahme auf Abs. 2 nachstehende Bestimmungen des Bundesgesetzes vom 6. Juli 1961, BGBl. Nr. 182, über äußere Rechtsverhältnisse der Evangelischen Kirche:
 § 9 über den Schutz kirchlicher Amtsträger;
 § 10 über den Schutz geistlicher Amtskleider und Insignien;
 § 11 über den Schutz kirchlicher Amtsverschwiegenheit;
-§ 12 über die Mitteilungspflicht der Strafbehörden und den Schutz
-des Ansehens des geistlichen Standes;
+§ 12 über die Mitteilungspflicht der Strafbehörden und den Schutz des Ansehens des geistlichen Standes;
 § 16 über Religionsunterricht und Jugenderziehung;
 die §§ 17 bis 19 über Militärseelsorge, Krankenseelsorge und Gefangenenseelsorge.
 (2) Bei Anwendung der im Abs. 1 genannten Bestimmungen ist auf die besondere Struktur, die Mitgliederzahl und den Amtsbereich der staatlich anerkannten Einrichtungen der griechisch-orientalischen Kirche in Österreich Bedacht zu nehmen.
