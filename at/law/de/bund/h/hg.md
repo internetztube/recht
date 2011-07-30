@@ -122,7 +122,7 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 (6) Im Bereich der Fort- und Weiterbildung sind die zur Erfüllung dieser Aufgaben erforderlichen Subventionen zum Personalaufwand des Lehrpersonals unter sinngemäßer Anwendung der §§ 30 und 31 nach Maßgabe einer jährlich im Einvernehmen mit dem zuständigen Regierungsmitglied festzulegenden Planung zu gewähren. Dies gilt nicht für die religionspädagogische Fort- und Weiterbildung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40075779","since":"2007-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR40130092","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **3. Abschnitt**
 **Aufgaben und leitende Grundsätze**
@@ -130,6 +130,7 @@ anzuerkennen. Z 2 ist auch auf Studienangebote im Rahmen der eigenen Rechtspers�
 § 8. (1) Die Pädagogische Hochschule hat die Aufgabe, wissenschaftlich fundierte berufsfeldbezogene Bildungsangebote in den Bereichen der Aus-, Fort- und Weiterbildung in pädagogischen Berufsfeldern, insbesondere in Lehrberufen, zu erstellen, anzubieten und durchzuführen. Den Anforderungen des Lehrberufes ist durch Angebote der humanwissenschaftlichen, fachwissenschaftlichen, fachdidaktischen, pädagogischen und schulpraktischen Ausbildung (Praxisschulen) Rechnung zu tragen.
 (2) An der Pädagogischen Hochschule sind jedenfalls Studiengänge für die Lehrämter an Volksschulen und an Hauptschulen zu führen. Darüber hinaus sind Studiengänge für die Lehrämter an Sonderschulen und an Polytechnischen Schulen anzubieten und bei Bedarf zu führen. An der Pädagogischen Hochschule Kärnten ist zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen und für Hauptschulen gemäß § 12 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, ein ergänzendes Studium in slowenischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis anzubieten und zu führen.
 (3) An der Pädagogischen Hochschule sind weiters Studiengänge für Lehrämter im Bereich der Berufsbildung bei Bedarf anzubieten und zu führen.
+(3a) An der Pädagogischen Hochschule sind weiters Hochschullehrgänge für Freizeitpädagogik (für Erzieherinnen und Erzieher für die Freizeit an ganztägigen Schulformen – Freizeitpädagoginnen und pädagogen) im Umfang von 60 ECTS-Credits bei Bedarf anzubieten und zu führen.
 (4) In allen pädagogischen Berufsfeldern sind
 - 1. jedenfalls Fortbildungsangebote für Lehrer und Lehrerinnen nach den inhaltlichen Vorgaben des zuständigen Regierungsmitglieds oder in dessen bzw. deren Ermächtigung zur Wahrung der regionalen Erfordernisse der Landesschulräte sowie darüber hinaus
 - 2. weitere Fort- und Weiterbildungsangebote
@@ -486,7 +487,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Die Pädagogischen Hochschulen unterliegen der Kontrolle durch den Rechnungshof.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40119323","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40130093","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **2. Hauptstück**
 **Studienrecht**
@@ -498,7 +499,7 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 - 2. Hochschullehrgänge sind Bildungsangebote, deren Arbeitsaufwand mindestens 60 ECTS-Credits beträgt.
 - 3. Lehrgänge sind Bildungsangebote, die nicht Hochschullehrgänge sind.
 - 4. Gemeinsame Studienprogramme sind Studien, die auf Grund von Vereinbarungen zwischen einer oder mehreren Pädagogischen Hochschulen, österreichischen Universitäten, Erhaltern von Fachhochschul-Studiengängen oder Privatuniversitäten sowie ausländischen anerkannten postsekundären Bildungseinrichtungen in der Form eines joint, double oder multiple degree programs durchgeführt werden, wobei in diesen Vereinbarungen festgelegt sein muss, welche Leistungen die betreffenden Studierenden an den beteiligten Institutionen zu erbringen haben.
-- 5. Soweit von Studierenden die Rede ist, sind die betreffenden Bestimmungen auf Studierende der Erstausbildung für ein Lehramt für allgemein bildenden Pflichtschulen, auf Studierende der Erstausbildung für ein Lehramt für berufsbildende Schulen, auf Studierende im Rahmen der Fort- und Weiterbildung (unabhängig von einem allenfalls bestehenden Dienstverhältnis) oder auf sonstige Studierende von Studienangeboten in der (wissenschaftlich-berufsfeldbezogenen) Fort- und Weiterbildung und in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen jeweils sinngemäß anzuwenden.
+- 5. Soweit von Studierenden die Rede ist, sind die betreffenden Bestimmungen auf Studierende der Erstausbildung für ein Lehramt für allgemein bildenden Pflichtschulen, auf Studierende der Erstausbildung für ein Lehramt für berufsbildende Schulen, auf Studierende im Rahmen der Fort- und Weiterbildung (unabhängig von einem allenfalls bestehenden Dienstverhältnis) oder auf sonstige Studierende von Studienangeboten in der (wissenschaftlich-berufsfeldbezogenen) Aus-, Fort- und Weiterbildung und in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen jeweils sinngemäß anzuwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40075807","since":"2007-10-01"} -->
@@ -525,10 +526,10 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (4) An Hochschulen für Agrar- und Umweltpädagogik Wien umfasst der akademische Grad des „Bachelor of Education“ auch die „Befähigung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst“.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40119325","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40130094","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Lehrgänge, Hochschullehrgänge**
-§ 39. (1) An den Pädagogischen Hochschulen sind Lehrgänge (§ 35 Z 3) und Hochschullehrgänge (§ 35 Z 2), deren Arbeitsaufwand mindestens 60 und höchstens 90 ECTS-Credits beträgt, zur Fort- und Weiterbildung und in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen einzurichten. Die Hochschullehrgänge schließen mit der Bezeichnung „Akademischer bzw. Akademische …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz ab.
+§ 39. (1) An den Pädagogischen Hochschulen sind Lehrgänge (§ 35 Z 3) und Hochschullehrgänge (§ 35 Z 2), deren Arbeitsaufwand mindestens 60 und höchstens 90 ECTS-Credits beträgt, zur Fort- und Weiterbildung und in allgemein pädagogischen Angelegenheiten der Betreuung von Kindern und Jugendlichen einzurichten. Es sind weiters Hochschullehrgänge (§ 35 Z 2) zur Ausbildung für Erzieherinnen und Erzieher für die Freizeit an ganztägigen Schulformen (Hochschullehrgänge für Freizeitpädagogik) einzurichten, deren Arbeitsaufwand 60 ECTS-Credits beträgt. Die Hochschullehrgänge schließen mit der Bezeichnung „Akademischer bzw. Akademische …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz ab.
 (2) Im Rahmen der eigenen Rechtspersönlichkeit der Pädagogischen Hochschule können in sämtlichen pädagogischen Berufsfeldern Lehrgänge und Hochschullehrgänge (insbesondere zur wissenschaftlichen berufsfeldbezogenen Fort- und Weiterbildung) eingerichtet werden, die auf andere pädagogische Berufsfelder als jene der Studiengänge ausgerichtet sind. Für die Hochschullehrgänge sind international gebräuchliche Mastergrade festzulegen, wenn deren Arbeitsaufwand mindestens 120 ECTS-Credits beträgt.
 (3) Hochschullehrgänge und Lehrgänge können auch als gemeinsame Studienprogramme und während der sonst lehrveranstaltungsfreien Zeit angeboten und durchgeführt werden.
 
@@ -686,10 +687,10 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 (3) Bei Vorliegen einer Studienbeitragspflicht (§ 69) ist die Inskription erst mit Einlangen des Studienbeitrages rechtswirksam.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40119331","since":"2010-10-01","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 56","id":"NOR40130095","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Anrechnungen**
-§ 56. (1) An Pädagogischen Hochschulen oder sonstigen anerkannten postsekundären Bildungseinrichtungen sowie an berufsbildenden höheren Schulen und höheren Anstalten der Lehrer- und Erzieherbildung erfolgreich absolvierte Studien (Teile von Studien) sind auf Antrag auf die vorgesehene Ausbildungsdauer von Studiengängen, Hochschullehrgängen und Lehrgängen (einschließlich solcher zur hochschulischen Nachqualifizierung gemäß § 65a) unter Anerkennung der entsprechenden Prüfungen anzurechnen, wenn die absolvierten Studien (Studienteile) mit dem Studium an der Pädagogischen Hochschule gleichwertig sind. Im Bereich der Berufspädagogik und bei Studiengängen für das Lehramt an Polytechnischen Schulen sind einschlägige berufliche Vorkenntnisse auf entsprechende praxisorientierte Studienteile anzurechnen. Bei Anrechnung von im Ausland absolvierten Studien (Teilen von Studien) bzw. bei im Ausland erworbenen beruflichen Vorkenntnissen ist zumindest das letzte Semester an der Pädagogischen Hochschule zu inskribieren. Über den Antrag auf Anrechnung hat das für die studienrechtlichen Angelegenheiten zuständige Organ zu erkennen.
+§ 56. (1) An Pädagogischen Hochschulen oder sonstigen anerkannten postsekundären Bildungseinrichtungen sowie an berufsbildenden höheren Schulen und höheren Anstalten der Lehrer- und Erzieherbildung erfolgreich absolvierte Studien (Teile von Studien) sind auf Antrag auf die vorgesehene Ausbildungsdauer von Studiengängen, Hochschullehrgängen und Lehrgängen (einschließlich solcher zur hochschulischen Nachqualifizierung gemäß § 65a) unter Anerkennung der entsprechenden Prüfungen anzurechnen, wenn die absolvierten Studien (Studienteile) mit dem Studium an der Pädagogischen Hochschule gleichwertig sind. Weiters sind Ausbildungen bzw. Ausbildungsteile, die an allgemein bildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung, an kunstgewerblichen Fachschulen sowie an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern erfolgreich abgelegt wurden, auf Antrag auf die vorgesehene Ausbildungsdauer von Hochschullehrgängen für Freizeitpädagogik unter Anerkennung der entsprechenden Prüfungen anzurechnen, wenn die absolvierten Ausbildungen bzw. Ausbildungsteile mit dem Studium des Hochschullehrgangs für Freizeitpädagogik gleichwertig sind. Im Bereich der Berufspädagogik und bei Studiengängen für das Lehramt an Polytechnischen Schulen sind einschlägige berufliche Vorkenntnisse auf entsprechende praxisorientierte Studienteile anzurechnen. Bei Anrechnung von im Ausland absolvierten Studien (Teilen von Studien) bzw. bei im Ausland erworbenen beruflichen Vorkenntnissen ist zumindest das letzte Semester an der Pädagogischen Hochschule zu inskribieren. Über den Antrag auf Anrechnung hat das für die studienrechtlichen Angelegenheiten zuständige Organ zu erkennen.
 (2) Die Anrechnung von Studien (Teilen von Studien) ist in der Studierendenevidenz (§ 53) sowie im Studienbuch und im Studienausweis (§ 54) zu vermerken.
 
 ## § 57
@@ -922,7 +923,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Unterricht, Kunst und Kultur.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40119345","since":"2010-07-16","amended_by":"BGBl. I Nr. 47/2010"} -->
+<!-- {"label":"§ 80","id":"NOR40130096","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -939,6 +940,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 1. § 4 Abs. 1, § 7 Abs. 2, § 9 Abs. 6 Z 8 und Abs. 8, § 12 Abs. 1 Z 1 und Abs. 2 Z 2, § 12 Abs. 9 Z 6, § 13 Abs. 3, § 14 Abs. 1 und 2, § 15 Abs. 3 Z 14 und 15, § 16 Abs. 1a, § 18 Abs. 4 und 5, § 27 Abs. 1, § 28 Abs. 2 Z 7 bis 9, § 35 Z 4, § 38 Abs. 3, § 39 Abs. 2 und 3, § 44 Abs. 2, § 50 Abs. 1a, § 51 Abs. 2 Z 4 und 5, § 54 Abs. 3, § 55 Abs. 3, § 56 Abs. 1, § 57, § 59 Abs. 2 Z 2, Z 3 und Z 5, § 65 Abs. 1 und 5, § 67, § 68 Abs. 2 und 3a, § 69 Abs. 1, § 70 samt Überschrift, § 71 Abs. 1 Z 2 bis 7 sowie § 79 Z 2 mit 1. Oktober 2010,
 - 2. § 65 Abs. 6 mit 1. Februar 2008.
 - 3. § 65a samt Überschrift am 1. Jänner 2011.
+(6) Der Titel, § 8 Abs. 3a, § 35 Z 5, § 39 Abs. 1 sowie § 56 Abs. 1 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 73/2011 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
