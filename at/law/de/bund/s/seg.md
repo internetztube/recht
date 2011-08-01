@@ -180,10 +180,10 @@ Kann die Erklärung nach Z 1 nicht vorgelegt werden, so hat das Gericht gemäß 
 (2) Im Rahmen der Prüfung der Verschmelzung ist auch die Angemessenheit der Bedingungen der Barabfindung zu prüfen, die einem Aktionär, der der Übertragung des Vermögens seiner Gesellschaft auf eine Europäische Gesellschaft (SE) mit Sitz in einem anderen Mitgliedstaat widerspricht, von der Gesellschaft oder einem Dritten gegen Hingabe seiner Aktien angeboten wird. § 7 Abs. 3 und 4 gilt sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40053059","since":"2004-10-08"} -->
+<!-- {"label":"§ 19","id":"NOR40130196","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Offenlegung des Verschmelzungsvertrags**
-§ 19. (1) In die Veröffentlichung des Hinweises auf die Einreichung des Verschmelzungsvertrags oder dessen Entwurfs bei Gericht (§ 221a Abs. 1 AktG) sind die Angaben nach Art. 21 der Verordnung aufzunehmen. Ferner sind in dieser Veröffentlichung die Aktionäre auch auf ihre Rechte gemäß § 21 und die Gläubiger auf ihre Rechte gemäß Abs. 2 sowie gemäß § 23 hinzuweisen.
+§ 19. (1) In die Veröffentlichung des Hinweises auf die Einreichung des Verschmelzungsvertrags oder dessen Entwurfs bei Gericht (§ 221a Abs. 1 AktG) oder in die Veröffentlichung gemäß § 221a Abs. 1a AktG sind die Angaben nach Art. 21 der Verordnung aufzunehmen. Ferner sind in dieser Veröffentlichung die Aktionäre auch auf ihre Rechte gemäß § 21 und die Gläubiger auf ihre Rechte gemäß Abs. 2 sowie gemäß § 23 hinzuweisen.
 (2) Auf Verlangen ist jedem Gläubiger einer Gesellschaft, die ihr Vermögen auf eine Europäische Gesellschaft (SE) mit Sitz in einem anderen Mitgliedstaat überträgt, unverzüglich und kostenlos eine Abschrift der in § 221a Abs. 2 AktG bezeichneten Unterlagen zu erteilen.
 
 ## § 20
@@ -216,12 +216,9 @@ zurückgreifen können oder
 § 23. Überträgt eine Gesellschaft ihr Vermögen auf eine Europäische Gesellschaft (SE) mit Sitz in einem anderen Mitgliedstaat, gilt § 14 sinngemäß. Die Bescheinigung nach Art. 25 Abs. 2 der Verordnung darf überdies erst ausgestellt werden, wenn sichergestellt ist, dass den Inhabern von Schuldverschreibungen und Genussrechten gleichwertige Rechte gewährt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40053064","since":"2004-10-08"} -->
+<!-- {"label":"§ 24","id":"NOR40130197","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
-**Anmeldung der beabsichtigten Verschmelzung durch Übertragung des Vermögens einer Gesellschaft mit Sitz in Österreich auf eine**
-**Europäische Gesellschaft (SE) mit Sitz in einem anderen**
-**Mitgliedstaat, Bescheinigung gemäß Art. 25**
-**Abs. 2 der Verordnung**
+**Anmeldung der beabsichtigten Verschmelzung durch Übertragung des Vermögens einer Gesellschaft mit Sitz in Österreich auf eine Europäische Gesellschaft (SE) mit Sitz in einem anderen Mitgliedstaat, Bescheinigung gemäß Art. 25 Abs. 2 der Verordnung**
 § 24. (1) Sämtliche Mitglieder des Vorstands einer Gesellschaft, die ihr Vermögen auf eine Europäische Gesellschaft (SE) mit Sitz in einem anderen Mitgliedstaat überträgt, haben die beabsichtigte Verschmelzung zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung sind in Urschrift, Ausfertigung oder beglaubigter Abschrift beizufügen:
 - 1. der Verschmelzungsvertrag oder dessen Entwurf (Art. 20 der Verordnung);
 - 2. die Niederschrift des Verschmelzungsbeschlusses der übertragenden Gesellschaft;
@@ -229,7 +226,7 @@ zurückgreifen können oder
 - 4. der Verschmelzungsbericht (§ 220a AktG) für die übertragende Gesellschaft;
 - 5. der Prüfungsbericht (§ 18 und § 220b AktG) für die übertragende Gesellschaft;
 - 6. die Schlussbilanz der übertragenden Gesellschaft (§ 220 Abs. 3 AktG);
-- 7. der Nachweis der Veröffentlichung des Hinweises auf die Einreichung des Verschmelzungsvertrags oder dessen Entwurfs (§ 19) für die übertragende Gesellschaft;
+- 7. der Nachweis der Veröffentlichung des Verschmelzungsvertrags oder dessen Entwurfs (§ 19) für die übertragende Gesellschaft;
 - 8. der Nachweis der Sicherstellung der Barabfindung widersprechender Gesellschafter (§ 21 in Verbindung mit § 12) und die allenfalls erforderliche Zustimmung der Gesellschaften mit Sitz in anderen Mitgliedstaaten zur Einleitung eines Verfahrens auf Überprüfung des Umtauschverhältnisses (§ 22);
 - 9. der Nachweis der Sicherstellung der Gläubiger (§ 23) und die Erklärung, dass sich andere als die befriedigten oder sichergestellten Gläubiger innerhalb der gemäß § 23 sinngemäß anzuwendenden Frist des § 14 nicht
 gemeldet haben.
@@ -535,11 +532,11 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (2) Der Verwaltungsrat kann von den geschäftsführenden Direktoren jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Verwaltungsrat als solchen, verlangen; lehnen die geschäftsführenden Direktoren die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Mitglied des Verwaltungsrats das Verlangen unterstützt. Der Vorsitzende des Verwaltungsrats kann einen Bericht auch ohne Unterstützung eines anderen Verwaltungsratsmitglieds verlangen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40053099","since":"2004-10-08"} -->
+<!-- {"label":"§ 59","id":"NOR40130198","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Bestellung und Abberufung**
 § 59. (1) Der Verwaltungsrat hat einen oder mehrere geschäftsführende Direktoren auf höchstens fünf Jahre zu bestellen. Mitglieder des Verwaltungsrats können zu geschäftsführenden Direktoren bestellt werden, wenn die Mehrheit des Verwaltungsrats weiterhin aus nicht geschäftsführenden Mitgliedern besteht.
-(2) In Gesellschaften, deren Aktien an einem geregelten Markt oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zugelassen sind, dürfen die geschäftsführenden Direktoren dem Verwaltungsrat nicht angehören.
+(2) In börsenotierten Gesellschaften (§ 3 AktG) dürfen die geschäftsführenden Direktoren dem Verwaltungsrat nicht angehören.
 (3) Wird ein geschäftsführender Direktor auf eine bestimmte längere Zeit, auf unbestimmte Zeit oder ohne Zeitangabe bestellt, ist die Bestellung fünf Jahre wirksam. Eine wiederholte Bestellung ist zulässig; sie bedarf jedoch zu ihrer Wirksamkeit der schriftlichen Bestätigung durch den Vorsitzenden des Verwaltungsrats. Diese Vorschriften gelten sinngemäß für den Anstellungsvertrag.
 (4) Werden Dritte zu geschäftsführenden Direktoren bestellt, gilt für sie § 75 Abs. 2 AktG entsprechend.
 (5) Geschäftsführende Direktoren können jederzeit durch Beschluss des Verwaltungsrats abberufen werden. Für die Ansprüche aus dem Anstellungsvertrag gelten die allgemeinen Bestimmungen.
