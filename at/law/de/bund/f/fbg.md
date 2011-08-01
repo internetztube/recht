@@ -40,7 +40,7 @@ language_status: "official"
 - 13. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40119954","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40130202","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Allgemeine Eintragungen**
 § 3. (1) Bei allen Rechtsträgern sind einzutragen:
@@ -59,10 +59,11 @@ language_status: "official"
 - 12. bei Abwicklung (Liquidation) Name und Geburtsdatum der Abwickler (Liquidatoren) sowie der Beginn und die Art ihrer Vertretungsbefugnis;
 - 13. die im Exekutions- und Insolvenzrecht zur Eintragung in das Firmenbuch vorgesehenen Verfügungsbeschränkungen, deren Aufhebung und die Namen der gesetzlichen Vertreter;
 - 14. Eintragungen im Insolvenzverfahren gemäß § 77a Abs.1 IO;
-- 14a. (Anm.: aufgehoben durch BGBl. I Nr. 58/2010)
+(Anm.: Z 14a aufgehoben durch BGBl. I Nr. 58/2010)
 - 15. Vorgänge, durch die ein Betrieb oder Teilbetrieb übertragen wird sowie deren Rechtsgrund; die Eintragungen sind sowohl beim Erwerber als auch beim Veräußerer vorzunehmen;
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
 (2) Bei der Eintragung natürlicher Personen ist auch deren Anschrift ersichtlich zu machen.
+(3) Wenn ein Rechtsträger dies beantragt, ist auch die Adresse seiner Internetseite einzutragen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40091684","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
@@ -79,7 +80,7 @@ bei eingetragenen Personengesellschaften außerdem:
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40091685","since":"2007-12-15","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40130203","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
@@ -87,6 +88,7 @@ bei eingetragenen Personengesellschaften außerdem:
 - 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 UGB) sowie deren Abschlußstichtag;
 - 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG, die Spaltung nach dem SpaltG sowie die grenzüberschreitende Verschmelzung nach dem EU-VerschG;
 - 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Gesellschaft auf eine Kapitalgesellschaft oder eine Europäische Gesellschaft (SE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE;
+- 4b. bei börsenotierten Aktiengesellschaften (§ 3 AktG) der Umstand der Börsenotierung und die Adresse der Internetseite der Gesellschaft;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
 - 6. bei Gesellschaften mit beschränkter Haftung außerdem Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer sowie ihre Stammeinlagen und die darauf geleisteten Einzahlungen; gehören alle Anteile an einer Aktiengesellschaft alleine oder neben der Gesellschaft einem Aktionär, dieser Umstand sowie sein Name, gegenenfalls sein Geburtsdatum bzw. seine Firmenbuchnummer.
 
@@ -140,10 +142,10 @@ bei eingetragenen Personengesellschaften außerdem:
 (4) Das Gericht hat die Eintragung nach § 3 Z 14a auf Antrag oder von Amts wegen zu löschen, wenn glaubhaft gemacht wird, dass die Voraussetzungen für die Zurückweisung nach § 63 IO nicht gegeben waren oder nicht mehr gegeben sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12035637","since":"1991-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40130204","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Vereinfachte Anmeldung**
-§ 11. Anmeldungen, die die für Zustellungen maßgebliche Geschäftsanschrift, den Geschäftszweig, den Vorsitzenden, seine Stellvertreter und die übrigen Mitglieder des Aufsichtsrats sowie die Gesellschafter einer Gesellschaft mit beschränkter Haftung, deren Stammeinlagen oder die darauf geleisteten Einzahlungen betreffen, bedürfen nicht der beglaubigten Form. Es genügt die Unterfertigung namens des Rechtsträgers durch vertretungsbefugte Personen in der zur Vertretung notwendigen Anzahl.
+§ 11. Anmeldungen, die die für Zustellungen maßgebliche Geschäftsanschrift, den Geschäftszweig, die Börsenotierung, die Adresse der Internetseite, den Vorsitzenden, seine Stellvertreter und die übrigen Mitglieder des Aufsichtsrats sowie die Gesellschafter einer Gesellschaft mit beschränkter Haftung, deren Stammeinlagen oder die darauf geleisteten Einzahlungen betreffen, bedürfen nicht der beglaubigten Form. Es genügt die Unterfertigung namens des Rechtsträgers durch vertretungsbefugte Personen in der zur Vertretung notwendigen Anzahl.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40078460","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
