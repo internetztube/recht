@@ -50,20 +50,20 @@ dabei kann auf Urkunden, wie Bilanzen, insbesondere gemäß Z 12, und Inventare,
 (3) Die Erklärungen eines Dritten, Zuzahlungen gemäß Abs. 1 Z 3 oder eine Barabfindung gemäß Abs. 1 Z 13 anzubieten, müssen gerichtlich oder notariell beglaubigt unterfertigt sein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40109017","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40130166","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Kapitalerhaltung, Anwendung des Gründungsrechts, Haftung der Organe**
 § 3. (1) Die Summe der Nennkapitalien der an der Spaltung beteiligten Gesellschaften muß mindestens die Höhe des Nennkapitals der übertragenden Gesellschaft vor der Spaltung erreichen, die Summe der gebundenen Rücklagen der an der Spaltung beteiligten Gesellschaften mindestens die Höhe der gebundenen Rücklagen der übertragenden Gesellschaft vor der Spaltung. Gebundene Rücklagen dürfen auf die neuen Gesellschaften übertragen werden. Für solche Rücklagen gilt auch bei kleinen Gesellschaften mit beschränkter Haftung § 229 Abs. 7 UGB.
 (2) Bei der Abspaltung darf das Nennkapital der übertragenden Gesellschaft ohne Einhaltung der Vorschriften über die Kapitalherabsetzung herabgesetzt werden. Werden die Vorschriften über die ordentliche Kapitalherabsetzung eingehalten, so darf insoweit von Abs. 1 erster Satz abgewichen werden.
 (3) Auf die neuen Gesellschaften sind die für deren Rechtsform geltenden Gründungsvorschriften anzuwenden, soweit sich aus diesem Bundesgesetz nichts anderes ergibt. Als Gründer ist die übertragende Gesellschaft anzusehen.
-(4) Der Hergang der Gründung der neuen Gesellschaften ist einer Prüfung zu unterziehen; ebenso ist zu prüfen, ob der tatsächliche Wert des verbliebenen Nettoaktivvermögens der übertragenden Gesellschaft wenigstens der Höhe ihres Nennkapitals zuzüglich gebundener Rücklagen nach Durchführung der Spaltung entspricht. Die aktienrechtlichen Bestimmungen über die Gründungsprüfung sind sinngemäß anzuwenden. Der Gründungsbericht gemäß § 24 AktG entfällt.
+(4) Der Hergang der Gründung der neuen Gesellschaften ist einer Prüfung zu unterziehen; ebenso ist zu prüfen, ob der tatsächliche Wert des verbliebenen Nettoaktivvermögens der übertragenden Gesellschaft wenigstens der Höhe ihres Nennkapitals zuzüglich gebundener Rücklagen nach Durchführung der Spaltung entspricht. Die aktienrechtlichen Bestimmungen über die Gründungsprüfung sind sinngemäß anzuwenden. Der Prüfer kann gleichzeitig Spaltungsprüfer sein. Der Gründungsbericht gemäß § 24 AktG entfällt.
 (5) Die Mitglieder des Vorstands und des Aufsichtsrats der übertragenden Gesellschaft haften den beteiligten Gesellschaften in sinngemäßer Anwendung des § 41 AktG. Weiters haften sie den Anteilsinhabern für den Ersatz des Schadens, den diese durch die Spaltung erleiden; sie können sich von der Schadenersatzpflicht durch den Gegenbeweis befreien, daß sie ihre Sorgfaltspflicht beobachtet haben. Anspruchsberechtigt sind die Anteilsinhaber, die die Voraussetzungen gemäß § 225c Abs. 3 Z 2 erfüllen. Die Ansprüche verjähren in fünf Jahren seit dem Tage, an dem die Eintragung der Spaltung in das Firmenbuch gemäß § 10 UGB als bekanntgemacht gilt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40109018","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40130167","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Spaltungsbericht**
-§ 4. (1) Der Vorstand der übertragenden Gesellschaft hat einen schriftlichen Bericht zu erstatten, in dem die Spaltung, der Spaltungsplan im einzelnen und insbesondere das Umtauschverhältnis der Anteile (einschließlich allfälliger barer Zuzahlungen) sowie deren Aufteilung auf die Anteilsinhaber und die Maßnahmen gemäß § 15 Abs. 5 rechtlich und wirtschaftlich ausführlich erläutert und begründet werden. Auf besondere Schwierigkeiten bei der Bewertung der Unternehmen und auf die gemäß § 3 Abs. 4 zu erstellenden Gründungsprüfungsberichte ist hinzuweisen; weiters sind die Gerichte anzuführen, bei welchen die Gründungsprüfungsberichte gemäß § 14 Abs. 1 einzureichen sein werden. § 118 Abs. 3 AktG ist sinngemäß anzuwenden. Erläuterung und Begründung des Umtauschverhältnisses können entfallen, wenn die Anteilsinhaber an der übertragenden Gesellschaft und an den neuen Gesellschaften im selben Verhältnis beteiligt sein sollen (verhältniswahrende Spaltung).
+§ 4. (1) Der Vorstand der übertragenden Gesellschaft hat einen schriftlichen Bericht zu erstatten, in dem die Spaltung, der Spaltungsplan im einzelnen und insbesondere das Umtauschverhältnis der Anteile (einschließlich allfälliger barer Zuzahlungen) sowie deren Aufteilung auf die Anteilsinhaber und die Maßnahmen gemäß § 15 Abs. 5 rechtlich und wirtschaftlich ausführlich erläutert und begründet werden. Auf besondere Schwierigkeiten bei der Bewertung der Unternehmen und auf die gemäß § 3 Abs. 4 zu erstellenden Gründungsprüfungsberichte ist hinzuweisen; weiters sind die Gerichte anzuführen, bei welchen die Gründungsprüfungsberichte gemäß § 14 Abs. 1 einzureichen sein werden. § 118 Abs. 3 AktG ist sinngemäß anzuwenden.
 (2) Der Bericht des Vorstands ist nicht erforderlich, wenn alle Anteilsinhaber schriftlich oder in der Niederschrift zur Hauptversammlung (Generalversammlung) darauf verzichten.
 
 ## § 5
@@ -83,28 +83,30 @@ Der Spaltungsprüfer hat den Prüfungsbericht dem Vorstand und den Mitgliedern d
 (6) Die Spaltungsprüfung ist nicht erforderlich, wenn alle Anteilsinhaber schriftlich oder in der Niederschrift zur Hauptversammlung (Generalversammlung) darauf verzichten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40109020","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40130168","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Prüfung durch den Aufsichtsrat**
 § 6. (1) Der Aufsichtsrat der übertragenden Gesellschaft hat die beabsichtigte Spaltung auf der Grundlage des Spaltungsberichts und des Prüfungsberichts des Spaltungsprüfers zu prüfen und darüber einen schriftlichen Bericht zu erstatten; § 118 Abs. 3 AktG ist sinngemäß anzuwenden.
-(2) Die Prüfung durch den Aufsichtsrat der übertragenden Gesellschaft ist nicht erforderlich, wenn alle Anteilsinhaber schriftlich in einer gesonderten Erklärung darauf verzichten, es sei denn, daß der Aufsichtsrat auf Grund gesetzlicher Vorschrift zu bestellen ist.
+(2) Die Prüfung durch den Aufsichtsrat der übertragenden Gesellschaft ist nicht erforderlich, wenn alle Anteilsinhaber schriftlich in einer gesonderten Erklärung darauf verzichten. In diesem Fall hat der Vorstand den Aufsichtsrat unverzüglich über die geplante Spaltung zu informieren. Gehören dem Aufsichtsrat gemäß § 110 ArbVG entsandte Mitglieder an, so hat der Vorstand gegebenenfalls auch darüber zu informieren, welche Auswirkungen für die Arbeitnehmer (betreffend Arbeitsplätze, Beschäftigungsbedingungen und Standorte) die Spaltung voraussichtlich haben wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40109021","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40130169","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Vorbereitung der Beschlußfassung**
 § 7. (1) Der Vorstand der übertragenden Gesellschaften hat mindestens einen Monat vor dem Tag der Beschlußfassung durch die Anteilsinhaber den Spaltungsplan nach Prüfung durch den Aufsichtsrat bei dem Gericht, in dessen Sprengel die übertragende Gesellschaft ihren Sitz hat, einzureichen und einen Hinweis auf diese Einreichung gemäß § 18 AktG zu veröffentlichen. In dieser Veröffentlichung sind die Anteilsinhaber, die Gläubiger und der Betriebsrat auf ihre Rechte gemäß Abs. 2, 4 und 5 hinzuweisen.
+(1a) Die Einreichung des Spaltungsplans bei Gericht und die Veröffentlichung des Hinweises auf die Einreichung gemäß Abs. 1 sind nicht erforderlich, wenn die Gesellschaft den Spaltungsplan sowie den Hinweis gemäß Abs. 1 zweiter Satz spätestens einen Monat vor dem Tag der Beschlussfassung durch die Anteilsinhaber in elektronischer Form in der Ediktsdatei (§ 89j GOG) veröffentlicht. Die Bundesministerin für Justiz kann die technischen Details der Vorgangsweise bei der Veröffentlichung durch Verordnung regeln.
 (2) Mindestens während eines Monats vor dem Tag der Hauptversammlung, die über die Zustimmung zur Spaltung beschließen soll, sind gemäß § 108 Abs. 3 bis 5 AktG bereit zu stellen:
 - 1. der Spaltungsplan;
-- 2. die Jahresabschlüsse und die Lageberichte der übertragenden Gesellschaft für die letzten drei Geschäftsjahre, weiters die Schlußbilanz, wenn der Spaltungsstichtag vom Stichtag des letzten Jahresabschlusses abweicht und die Schlußbilanz - gegebenenfalls in geprüfter Form - bereits vorliegt;
+- 2. die Jahresabschlüsse und die Lageberichte der übertragenden Gesellschaft für die letzten drei Geschäftsjahre, weiters die Schlußbilanz, wenn der Spaltungsstichtag vom Stichtag des letzten Jahresabschlusses abweicht und die Schlußbilanz – gegebenenfalls in geprüfter Form – bereits vorliegt;
 - 3. falls sich der letzte Jahresabschluß auf ein Geschäftsjahr bezieht, das mehr als sechs Monate vor der Aufstellung des Spaltungsplans abgelaufen ist, eine Bilanz auf einen Stichtag, der nicht vor dem ersten Tag des dritten Monats liegt, welcher dem Monat der Aufstellung vorausgeht (Zwischenbilanz);
 - 4. der Spaltungsbericht;
 - 5. der Prüfungsbericht;
 - 6. der Bericht des Aufsichtsrats.
 (3) Die Zwischenbilanz (Abs. 2 Z 3) ist nach den Vorschriften aufzustellen, die auf die letzte Jahresbilanz der Gesellschaft angewendet worden sind. Eine körperliche Bestandsaufnahme ist nicht erforderlich. Die Wertansätze der letzten Jahresbilanz dürfen übernommen werden. Abschreibungen, Wertberichtigungen und Rückstellungen sowie wesentliche, aus den Büchern nicht ersichtliche Veränderungen der wirklichen Werte von Vermögensgegenständen bis zum Stichtag der Zwischenbilanz sind jedoch zu berücksichtigen.
+(3a) Die Zwischenbilanz (Abs. 2 Z 3) muss nicht aufgestellt werden, wenn die Gesellschaft seit dem letzten Jahresabschluss einen Halbjahresfinanzbericht nach § 87 BörseG oder nach den vom Aufnahmemitgliedstaat gemäß Art. 5 der Transparenz-Richtlinie 2004/109/EG erlassenen Vorschriften veröffentlicht hat. In diesem Fall tritt der Halbjahresfinanzbericht bei der Vorbereitung der Hauptversammlung an die Stelle der Zwischenbilanz.
 (4) Den Gesellschaftern einer Gesellschaft mit beschränkter Haftung sind die in Abs. 2 bezeichneten Unterlagen zu übersenden. Zwischen dem Tag der Aufgabe der Sendung zur Post und der Beschlußfassung muß mindestens ein Zeitraum von 14 Tagen liegen.
 (5) Werden die in Abs. 2 bezeichneten Unterlagen nicht auf der Internetseite der Gesellschaft allgemein zugänglich gemacht, so ist den Gläubigern und dem Betriebsrat auf Verlangen unverzüglich und kostenlos eine Abschrift der in Abs. 2 Z 1 bis 3 bezeichneten Unterlagen zu erteilen.
-(6) In der Hauptversammlung (Generalversammlung) sind die in Abs. 2 bezeichneten Unterlagen aufzulegen. Der Vorstand hat den Spaltungsplan zu Beginn der Hauptversammlung (Generalversammlung) mündlich zu erläutern. Der Vorstand hat die Anteilsinhaber vor der Beschlußfassung über jede wesentliche Veränderung des Vermögens der Gesellschaft, die zwischen der Aufstellung des Spaltungsplans und dem Zeitpunkt der Beschlußfassung eingetreten ist, zu unterrichten; dies gilt insbesondere, wenn die Veränderung ein anderes Umtauschverhältnis oder eine andere Aufteilung der Anteile rechtfertigen würde.
+(6) In der Hauptversammlung (Generalversammlung) sind die in Abs. 2 bezeichneten Unterlagen aufzulegen. Der Vorstand hat den Spaltungsplan zu Beginn der Verhandlung mündlich zu erläutern. Der Vorstand hat die Anteilsinhaber vor der Beschlußfassung über jede wesentliche Veränderung der Vermögens- oder Ertragslage der Gesellschaft, die zwischen der Aufstellung des Spaltungsplans und dem Zeitpunkt der Beschlußfassung eingetreten ist, zu unterrichten; dies gilt insbesondere, wenn die Veränderung ein anderes Umtauschverhältnis oder eine andere Aufteilung der Anteile rechtfertigen würde.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40109022","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -136,10 +138,11 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 (4) Ist nach den vorhergehenden Vorschriften die Zustimmung eines Gesellschafters erforderlich, so kann diese auch außerhalb der Hauptversammlung (Generalversammlung) erteilt werden. In diesem Fall muß sie gerichtlich oder notariell beglaubigt unterfertigt sein und der übertragenden Gesellschaft spätestens innerhalb einer Frist von drei Monaten nach der Beschlußfassung zugehen; der Spaltungsplan ist in die Zustimmungserklärung aufzunehmen oder dieser als Anlage beizufügen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40078511","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 11","id":"NOR40130170","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Barabfindungsangebot bei rechtsformübergreifender Spaltung**
-§ 11. Hat die neue Gesellschaft eine andere Rechtsform als die übertragende Gesellschaft (rechtsformübergreifende Spaltung), so steht jedem Anteilsinhaber, der gegen den Spaltungsbeschluß Widerspruch zur Niederschrift erklärt hat, das Recht auf angemessene Barabfindung seiner Anteile zu (§ 2 Abs. 1 Z 13). § 9 ist sinngemäß anwendbar; das Antragsrecht gemäß § 9 Abs. 2 steht nur denjenigen Anteilsinhabern zu, die gegen den Spaltungsbeschluss Widerspruch zur Niederschrift erklärt haben.
+§ 11. (1) Hat die neue Gesellschaft eine andere Rechtsform als die übertragende Gesellschaft (rechtsformübergreifende Spaltung), so steht jedem Anteilsinhaber, der gegen den Spaltungsbeschluß Widerspruch zur Niederschrift erklärt hat, das Recht auf angemessene Barabfindung seiner Anteile zu (§ 2 Abs. 1 Z 13). § 9 ist sinngemäß anwendbar; das Antragsrecht gemäß § 9 Abs. 2 steht nur denjenigen Anteilsinhabern zu, die gegen den Spaltungsbeschluss Widerspruch zur Niederschrift erklärt haben.
+(2) Bei einer Spaltung im Sinn des Abs. 1 ist eine Prüfung durch einen Spaltungsprüfer (§§ 5 und 7 Abs. 2 Z 5) auch dann erforderlich, wenn es sich um eine verhältniswahrende Spaltung (§ 16a) handelt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12038581","since":"1996-07-01"} -->
@@ -149,7 +152,7 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 (2) Weiters ist dem Gericht eine Erklärung des Vorstands der übertragenden Gesellschaft vorzulegen, daß eine Klage auf Anfechtung oder Feststellung der Nichtigkeit des Spaltungsbeschlusses innerhalb eines Monats nach der Beschlußfassung nicht erhoben oder zurückgezogen worden ist oder daß alle Anteilsinhaber durch notariell beurkundete Erklärung auf eine solche Klage verzichtet haben. Können diese Erklärungen nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG vorzugehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12038582","since":"1996-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR40130171","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Beilagen zur Anmeldung**
 § 13. Der Anmeldung sind in Urschrift, Ausfertigung oder beglaubigter Abschrift beizufügen:
@@ -158,7 +161,7 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 - 3. den Spaltungsbericht gemäß § 4 und den Prüfungsbericht gemäß § 5;
 - 4. die nach den Gründungsvorschriften für die Eintragung der neuen Gesellschaften erforderlichen weiteren Urkunden;
 - 5. die Genehmigung, falls die Spaltung einer behördlichen Genehmigung bedarf;
-- 6. der Nachweis der Veröffentlichung der beabsichtigten Spaltung gemäß § 7 Abs. 1;
+- 6. der Nachweis der Veröffentlichung der beabsichtigten Spaltung gemäß § 7 Abs. 1 oder 1a;
 - 7. die Erklärungen gemäß § 2 Abs. 3;
 - 8. der Nachweis der Sicherheit gemäß §§ 9 und 11.
 
@@ -178,12 +181,12 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 (6) Für den Umtausch der Aktien der übertragenden Gesellschaft gilt § 67 AktG, bei Zusammenlegung von Aktien § 179 AktG über die Kraftloserklärung von Aktien sinngemäß; einer Genehmigung des Gerichts bedarf es nicht.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40119964","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40130172","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Schutz der Gläubiger**
 § 15. (1) Für die bis zur Eintragung der Spaltung begründeten Verbindlichkeiten der übertragenden Gesellschaft, einschließlich Verbindlichkeiten aus späterer nicht gehöriger Erfüllung und aus späterer Rückabwicklung, haften neben der Gesellschaft, der die Verbindlichkeit nach dem Spaltungsplan zugeordnet wird, die übrigen an der Spaltung beteiligten Gesellschaften bis zur Höhe des ihnen jeweils zugeordneten Nettoaktivvermögens (Wert der der haftenden Gesellschaft zugeordneten aktiven Vermögensteile abzüglich Wert der ihr zugeordneten Verbindlichkeiten) als Gesamtschuldner. Jede haftende Gesellschaft wird insoweit frei, als sie Schulden für andere Gesellschaften berichtigt hat. Keine Haftung besteht für solche Verbindlichkeiten, für die nach den folgenden Absätzen Sicherheit geleistet wurde.
-(2) Den Gläubigern der übertragenden Gesellschaft ist von den beteiligten Gesellschaften Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können, wenn sie sich binnen sechs Monaten nach dem Tag, an dem die Eintragung der Spaltung gemäß § 10 UGB als bekanntgemacht gilt, zu diesem Zweck melden; dieses Recht steht den Gläubigern jedoch nicht zu, wenn die Erfüllung der Forderung durch die Spaltung nicht gefährdet wird. Der Anspruch auf Sicherstellung für eine nicht fällige, bedingte oder ungewisse Verbindlichkeit ist auf die Höhe des Betrags beschränkt, mit dem die Verbindlichkeit zum Zeitpunkt der Eintragung der Spaltung nach den Grundsätzen ordnungsmäßiger Buchführung zu bewerten ist. Die Gläubiger sind in der Veröffentlichung der Eintragung auf dieses Recht hinzuweisen.
-(3) Wird innerhalb von neun Monaten nach dem Tag, an dem die Eintragung der Spaltung gemäß § 10 UGB als bekanntgemacht gilt, Einvernehmen über die Sicherheitsleistung nicht erzielt oder eine einvernehmlich mit dem Gläubiger bestimmte Sicherheit nicht bestellt, so haften die übrigen beteiligten Gesellschaften für die Forderung betraglich unbeschränkt als Gesamtschuldner. Sie können jedoch diese Haftung abwenden, wenn gerichtlich festgestellt wird, daß die Erfüllung der Forderung durch die Spaltung nicht gefährdet wird; dasselbe gilt, wenn gerichtlich festgestellt wird, daß eine andere dem Gläubiger angebotene Sicherheit in ausreichender Weise die Erfüllung gewährleistet und diese bestellt wird. Die gerichtliche Feststellung ist im Verfahren außer Streitsachen zu treffen. Jede beteiligte Gesellschaft kann dem Verfahren als Partei beitreten. Die Feststellung wirkt für und gegen alle beteiligten Gesellschaften.
+(2) Den Gläubigern der übertragenden Gesellschaften ist von den beteiligten Gesellschaften Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können, wenn sie sich binnen sechs Monaten nach der Veröffentlichung der Eintragung der Spaltung zu diesem Zweck melden; dieses Recht steht den Gläubigern jedoch nur zu, wenn sie glaubhaft machen, dass durch die Spaltung die Erfüllung ihrer Forderung gefährdet wird. Die Gläubiger sind in der Veröffentlichung der Eintragung auf dieses Recht hinzuweisen.
+(3) Wird innerhalb der in Abs. 2 genannten Frist eine Sicherheitsleistung gerichtlich verlangt, so haften ab diesem Zeitpunkt alle beteiligten Gesellschaften für die Forderung betraglich unbeschränkt als Gesamtschuldner, bis entweder die Sicherheit geleistet oder die Klage rechtskräftig abgewiesen wird.
 (4) Das Recht, Sicherheitsleistung zu verlangen, steht solchen Gläubigern nicht zu, die im Insolvenzverfahren ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und behördlich überwachten Deckungsmasse haben.
 (5) Den Inhabern von Schuldverschreibungen und Genußrechten sind gleichwertige Rechte zu gewähren oder die Änderung der Rechte oder das Recht selbst angemessen abzugelten.
 
@@ -194,18 +197,27 @@ Werden die dazu erforderlichen Stimmen nicht in der Gesellschafterversammlung ab
 § 16. (1) Wer durch die Spaltung in seinen rechtlichen Interessen betroffen wird, kann von jeder an der Spaltung beteiligten Gesellschaft die Erteilung von Auskünften über die Zuordnung von Vermögensteilen verlangen.
 (2) Über diesen Anspruch entscheidet das Gericht im außerstreitigen Verfahren; die Glaubhaftmachung des rechtlichen Interesses genügt. Das Gericht kann die Vorlage der Handelsbücher sowie die Einsichtnahme durch die Partei oder durch einen zur beruflichen Verschwiegenheit verpflichteten Sachverständigen anordnen. Das Gericht kann auch anordnen, daß der zur Auskunft Verpflichtete einen Eid dahin zu leisten hat, daß die Auskunft richtig und vollständig ist.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR12038586","since":"1996-07-01"} -->
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40130175","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
-3. Teil:
+**Verhältniswahrende Spaltung**
+§ 16a. (1) Wenn die Anteilsinhaber an der übertragenden Gesellschaft und an den neuen Gesellschaften im selben Verhältnis beteiligt sein sollen (verhältniswahrende Spaltung), sind der Spaltungsbericht des Vorstands (§§ 4 und 7 Abs. 2 Z 4), die Prüfung der Spaltung durch einen Spaltungsprüfer (§§ 5 und 7 Abs. 2 Z 5), die Prüfung sowie Berichterstattung durch den Aufsichtsrat (§§ 6 und 7 Abs. 2 Z 6) und die Erstellung einer Zwischenbilanz (§ 7 Abs. 2 Z 3 und Abs. 3) nicht erforderlich.
+(2) Sofern keine Berichterstattung durch den Aufsichtsrat (§ 6) erfolgen soll, ist § 6 Abs. 2 zweiter und dritter Satz sinngemäß anzuwenden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40130173","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+
+**3. Teil:**
 **Spaltung zur Aufnahme**
 § 17. Auf die Spaltung zur Aufnahme sind die Vorschriften der §§ 2 bis 16 sinngemäß anzuwenden, soweit im folgenden nichts anderes bestimmt wird:
 - 1. An die Stelle des Spaltungsplans (§ 2) tritt der Spaltungs- und Übernahmsvertrag, der von den Vorständen der übertragenden und der übernehmenden Gesellschaft bis zur Anmeldung zum Firmenbuch in notariell beurkundeter Form abzuschließen ist;
 - 2. an die Stelle der neuen Gesellschaft tritt die übernehmende Gesellschaft;
-- 3. bei einer Aufspaltung zur Aufnahme und bei einer Abspaltung zur Aufnahme, bei der das Nennkapital der übertragenden Gesellschaft herabgesetzt wird, darf die Spaltung erst eingetragen werden, nachdem die Vorschriften über die ordentliche Kapitalherabsetzung eingehalten worden sind. Wird bei der übernehmenden Gesellschaft zur Durchführung der Spaltung zur Aufnahme das Nennkapital erhöht, so hat eine Prüfung durch einen oder mehrere Prüfer stattzufinden. § 25 Abs. 3 bis 5, §§ 26, 27, 42 und 44 AktG gelten sinngemäß;
+- 3. bei einer Aufspaltung zur Aufnahme und bei einer Abspaltung zur Aufnahme, bei der das Nennkapital der übertragenden Gesellschaft herabgesetzt wird, darf die Spaltung erst eingetragen werden, nachdem die Vorschriften über die ordentliche Kapitalherabsetzung eingehalten worden sind;
+- 3a. wird bei der übernehmenden Gesellschaft zur Durchführung der Spaltung zur Aufnahme das Nennkapital erhöht, so hat eine Prüfung durch einen oder mehrere Prüfer stattzufinden; § 25 Abs. 3 bis 5 sowie die §§ 26, 27, 42 und 44 gelten sinngemäß. Der Prüfer kann gleichzeitig Spaltungsprüfer sein;
 - 4. jene Gläubiger der übertragenden Gesellschaft, deren Forderungen einer übernehmenden Gesellschaft zugewiesen werden, haben zusätzlich zu den Rechten gemäß § 15 Anspruch auf Sicherheitsleistung in sinngemäßer Anwendung von § 226 AktG;
-- 5. im übrigen gelten für die übernehmende Gesellschaft die Vorschriften über die Verschmelzung durch Aufnahme sinngemäß, an die Stelle des Verschmelzungsberichts tritt der Spaltungsbericht, an die Stelle der Verschmelzungsprüfung die Spaltungsprüfung. Bei Beteiligung einer Aktiengesellschaft bedarf der Verzicht auf den Spaltungsbericht (§ 4 Abs. 2) und die Spaltungsprüfung (§ 5 Abs. 6) der Zustimmung sämtlicher Anteilsinhaber aller beteiligten Gesellschaften;
-- 6. sämtliche Mitglieder des Vorstands der übertragenden Gesellschaft und der Vorstand der übernehmenden Gesellschaft haben die Spaltung zur Aufnahme zur Eintragung beim Gericht, in dessen Sprengel ihre Gesellschaft den Sitz hat, anzumelden. Die erforderlichen Unterlagen sind der Anmeldung der übertragenden Gesellschaft beizufügen. Wird zur Durchführung der Spaltung zur Aufnahme das Nennkapital erhöht, so sind die hiefür erforderlichen Anmeldungen zur Eintragung in das Firmenbuch mit der Anmeldung der Spaltung gemäß § 12 zu verbinden.
+- 5. im übrigen gelten für die übernehmende Gesellschaft die Vorschriften über die Verschmelzung durch Aufnahme sinngemäß, an die Stelle des Verschmelzungsberichts tritt der Spaltungsbericht, an die Stelle der Verschmelzungsprüfung die Spaltungsprüfung. Bei Beteiligung einer Aktiengesellschaft bedarf der Verzicht auf den Spaltungsbericht (§ 4 Abs. 2) und die Spaltungsprüfung (§ 5 Abs. 6) der Zustimmung sämtlicher Anteilsinhaber aller beteiligten Gesellschaften. § 221a Abs. 5 AktG dritter Satz gilt auch für den Vorstand (Geschäftsführer) der übertragenden Gesellschaft;
+- 6. sämtliche Mitglieder des Vorstands der übertragenden Gesellschaft und der Vorstand der übernehmenden Gesellschaft haben die Spaltung zur Aufnahme zur Eintragung beim Gericht, in dessen Sprengel ihre Gesellschaft den Sitz hat, anzumelden. Die erforderlichen Unterlagen sind der Anmeldung der übertragenden Gesellschaft beizufügen. Wird zur Durchführung der Spaltung zur Aufnahme das Nennkapital erhöht, so sind die hiefür erforderlichen Anmeldungen zur Eintragung in das Firmenbuch mit der Anmeldung der Spaltung gemäß § 12 zu verbinden;
+- 7. befinden sich alle Anteile der übertragenden Gesellschaft direkt oder indirekt in der Hand der übernehmenden Gesellschaft(en), so bedarf die Spaltung nicht der Beschlussfassung durch die Anteilsinhaber der übertragenden Gesellschaft. Findet auch in der übernehmenden Gesellschaft keine Beschlussfassung über die Spaltung zur Aufnahme statt, so darf die Eintragung der Spaltung gemäß § 14 erst erfolgen, wenn bei Aktiengesellschaften seit der Veröffentlichung oder Bereitstellung nach § 7 Abs. 1, 1a und 2 ein Monat, bei Gesellschaften mit beschränkter Haftung seit Übersendung der Unterlagen nach § 7 Abs. 4 14 Tage vergangen sind.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12038587","since":"1996-07-01"} -->
