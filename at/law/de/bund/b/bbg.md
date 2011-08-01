@@ -196,13 +196,20 @@ als stimmberechtigte Mitglieder sowie je ein Vertreter des Bundesministeriums f�
 (3) Der Behindertenanwalt hat jährlich einen Tätigkeitsbericht an den Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu legen sowie dem Bundesbehindertenbeirat (§ 8) mündlich zu berichten.
 
 ## § 13d
-<!-- {"label":"§ 13d","id":"NOR40066883","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 13d","id":"NOR40130123","since":"2011-08-01","amended_by":"BGBl. I Nr. 58/2011"} -->
 
 **Bestellung des Behindertenanwalts**
 § 13d. (1) Der Behindertenanwalt ist auf die Dauer von vier Jahren zu bestellen. Eine Wiederbestellung ist zulässig. Nach Ablauf der vierjährigen Funktionsperiode hat der amtierende Behindertenanwalt die Geschäfte so lange weiterzuführen, bis ein neuer Behindertenanwalt bestellt ist. Die Zeit der Weiterführung der Geschäfte durch den amtierenden Behindertenanwalt zählt auf die Funktionsperiode des neu bestellten Behindertenanwalts.
-(2) Zum Behindertenanwalt kann nur bestellt werden, wer eigenberechtigt ist und auf den Gebieten der Belange von Menschen mit Behinderungen und der Gleichbehandlung über besondere Erfahrungen und Kenntnisse verfügt. Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestellung der Vorzug zu geben.
-(3) Der Behindertenanwalt ist zur gewissenhaften Ausübung seiner Funktion und – sofern er nicht der Amtsverschwiegenheit gemäß Art. 20 B VG unterliegt – zur Verschwiegenheit über alle ihm in Ausübung seiner Tätigkeit bekannt gewordenen Geschäfts- und Betriebsgeheimnisse sowie privaten Daten und Familienverhältnisse verpflichtet.
-(4) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat den Behindertenanwalt von seiner Funktion zu entheben, wenn dieser die Enthebung beantragt oder die Pflichten seiner Funktion vernachlässigt.
+(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat vor Bestellung eines Behindertenanwalts die Funktion öffentlich auszuschreiben. Menschen mit Behinderung sind ausdrücklich zur Bewerbung einzuladen.
+(3) Zum Behindertenanwalt kann nur bestellt werden, wer eigenberechtigt ist und folgende Voraussetzungen aufweist:
+- 1. besondere Erfahrungen und Kenntnisse auf den Gebieten der Belange von Menschen mit Behinderung, der Gleichbehandlung und der entsprechenden Rechtsvorschriften,
+- 2. Kenntnisse des Arbeits- und Sozialrechts,
+- 3. praktische Erfahrungen im Hinblick auf die Aufgabengebiete des Behindertenanwalts.
+Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestellung der Vorzug zu geben.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat nach Einlangen der Bewerbungen und vor der Bestellung den Bundesbehindertenbeirat (§ 8) anzuhören. Die im § 10 Abs. 1 Z 6 genannte Vereinigung hat ein Hearing mit den in die engere Wahl gezogenen Bewerbern durchzuführen.
+(5) Der Behindertenanwalt ist zur gewissenhaften Ausübung seiner Funktion und – sofern er nicht der Amtsverschwiegenheit gemäß Art. 20 BVG unterliegt – zur Verschwiegenheit über alle ihm in Ausübung seiner Tätigkeit bekannt gewordenen Geschäfts- und Betriebsgeheimnisse sowie privaten Daten und Familienverhältnisse verpflichtet.
+(6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat den Behindertenanwalt von seiner Funktion zu entheben, wenn dieser die Enthebung beantragt oder die Pflichten seiner Funktion vernachlässigt.
+(7) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat einen Bediensteten seines Ressorts als Stellvertreter des Behindertenanwalts zu bestellen, der diesen im Fall einer aus einem wichtigen Grund eingetretenen vorübergehenden Verhinderung für die Dauer von höchstens 12 Monaten vertritt. Der Behindertenanwalt hat seine Verhinderung dem Bundesminister für Arbeit, Soziales und Konsumentenschutz mitzuteilen. Die Abs. 3 bis 6, § 13c und § 13e Abs. 2 sind anzuwenden.
 
 ## § 13e
 <!-- {"label":"§ 13e","id":"NOR40066884","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
