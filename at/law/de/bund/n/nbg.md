@@ -132,16 +132,10 @@ language_status: "official"
 <!-- {"label":"Art. 4 § 22","id":"NOR40130227","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
 
 § 22. (1) Der Generalrat besteht aus dem Präsidenten, einem Vizepräsidenten und acht weiteren Mitgliedern.
-(2) Der Präsident, der Vizepräsident und weitere sechs Mitglieder des Generalrates werden ernannt, die anderen sechs Mitglieder des Generalrates werden gewählt.
-(3) Mitglieder des Generalrates können nur Personen sein, welche die österreichische Staatsbürgerschaft besitzen und vom Wahlrecht in den Nationalrat nicht ausgeschlossen sind. Mitglieder des Generalrates sollen leitende Persönlichkeiten des praktischen Wirtschaftslebens, ferner Rechts- und Wirtschaftswissenschafter sein. Unter ihnen sollen sich Vertreter
-- 1. der Kreditinstitute,
-- 2. der Industrie,
-- 3. des Handels und Gewerbes,
-- 4. der Landwirtschaft und
-- 5. der Angestellten- und Arbeiterschaft
-befinden.
-(4) Im aktiven Dienst des Bundes, eines Landes oder eines Organes der Europäischen Gemeinschaft stehende Personen sowie Mitglieder des Nationalrates, des Bundesrates, eines Landtages oder des Europäischen Parlamentes, der Bundesregierung, einer Landesregierung oder der Europäischen Kommission können dem Generalrat nicht angehören. Die Einschränkung hinsichtlich im aktiven Dienst des Bundes stehender Personen gilt nicht für Universitätsprofessoren der Rechts- und der Wirtschaftswissenschaften. Von den Mitgliedern des Generalrates dürfen nicht mehr als vier hauptberuflich der Verwaltung von Kreditinstituten angehören; sie können nicht dem Präsidium angehören.
-(5) Das nach § 40 ArbVG, BGBl. Nr. 22/1974, zuständige Belegschaftsorgan ist berechtigt, zu Verhandlungen über Personal-, Sozial- und Wohlfahrtsangelegenheiten zwei Vertreter zu entsenden. Diese Vertreter haben bei Ausübung ihrer Befugnisse dieselben Rechte und Pflichten wie die Mitglieder des Generalrates.
+(2) Alle Mitglieder des Generalrates werden ernannt.
+(3) Mitglieder des Generalrates können nur Personen sein, welche die österreichische Staatsbürgerschaft besitzen und vom Wahlrecht in den Nationalrat nicht ausgeschlossen sind. Mitglieder des Generalrates sollen leitende Persönlichkeiten des praktischen Wirtschaftslebens, ferner Rechts- und Wirtschaftswissenschafter sein.
+(4) Im aktiven Dienst des Bundes, eines Landes oder eines Organes der Europäischen Union stehende Personen sowie Mitglieder des Nationalrates, des Bundesrates, eines Landtages oder des Europäischen Parlamentes, der Bundesregierung, einer Landesregierung oder der Europäischen Kommission können dem Generalrat nicht angehören. Die Einschränkung hinsichtlich im aktiven Dienst des Bundes stehender Personen gilt nicht für Universitätsprofessoren der Rechts- und der Wirtschaftswissenschaften. Von den Mitgliedern des Generalrates dürfen nicht mehr als drei hauptberuflich der Verwaltung von Kreditinstituten angehören; sie können nicht dem Präsidium angehören.
+(5) Das nach § 40 des Arbeits-Verfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, zuständige Belegschaftsorgan ist berechtigt, zu den Sitzungen des Generalrates einen Vertreter sowie einen Stellvertreter zu entsenden. Der Vertreter und in dessen Abwesenheit der Stellvertreter hat in Personal-, Sozial- und Wohlfahrtsangelegenheiten dieselben Rechte und Pflichten wie die Mitglieder des Generalrates.
 
 ## Art. 4 § 23
 <!-- {"label":"Art. 4 § 23","id":"NOR40130228","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
@@ -555,21 +549,20 @@ Die Echtheitsprüfung der Euro-Banknoten hat gemäß Art. 6 Abs. 1 der Verordnun
 ## Art. 16 § 87
 <!-- {"label":"Art. 16 § 87","id":"NOR40130251","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
 
-Allgemeine Übergangsbestimmungen
+**Allgemeine Übergangsbestimmungen**
 § 87.
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
+(Anm.: Z 1 bis Z 5 aufgehoben durch BGBl. I Nr. 50/2011)
 - 6. (zu § 63)
   - a) Die von der Oesterreichischen Nationalbank vor dem gemeinschaftsrechtlich bestimmten Erstausgabetag für Euro-Banknoten ausgegebenen und noch nicht zur Einziehung aufgerufenen, auf Schilling lautenden Banknoten verlieren mit Ablauf eines durch Bundesgesetz gesondert festgelegten Tages ihre Eigenschaft als gesetzliches Zahlungsmittel. Sie können nach diesem Zeitpunkt unbefristet bei der Oesterreichischen Nationalbank gegen gesetzliche Zahlungsmittel umgewechselt werden.
   - b) Im Zeitraum vom ersten Tag der Teilnahme Österreichs an der dritten Stufe der WWU bis zu dem bundesgesetzlich festgelegten Tag, mit dessen Ablauf die umlaufenden auf Schilling lautenden Banknoten ihre Eigenschaft als gesetzliches Zahlungsmittel verlieren, ist die Oesterreichische Nationalbank berechtigt, die in Umlauf befindlichen, auf Schilling lautenden Banknoten unter Festsetzung einer nicht nach dem vorerwähnten Tag endenden Einziehungsfrist zur Einziehung aufzurufen. Mit Ablauf der Einziehungsfrist verlieren diese Banknoten ihre Eigenschaft als gesetzliches Zahlungsmittel. Sie können nach diesem Zeitpunkt unbefristet bei der Oesterreichischen Nationalbank gegen gesetzliche Zahlungsmittel umgewechselt werden.
   - c) Hinsichtlich der vor der Teilnahme Österreichs an der dritten Stufe der WWU bereits zur Einziehung aufgerufenen Banknoten werden die Einziehungs- und Präklusionsfristen (§§ 63 und 66 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993), soweit diese Fristen noch nicht abgelaufen sind, in ihrem Fristenlauf nicht berührt. Auf diese Banknoten finden die §§ 63 und 66 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 weiter Anwendung. Einziehungsfristen, die an dem bundesgesetzlich festgelegten Tag, mit dessen Ablauf die umlaufenden auf Schilling lautenden Banknoten die Eigenschaft als gesetzliches Zahlungsmittel verlieren, noch nicht abgelaufen sind, enden jedoch mit Ablauf dieses Tages.
 - 7.
   - a) Vorbehaltlich anderslautender Vorschriften der EZB tauscht die Oesterreichische Nationalbank unvollständige, auf Schilling lautende noch nicht präkludierte Banknoten gegen gesetzliche Zahlungsmittel um, wenn die vom Einreicher vorgelegten Teile ein und derselben Banknote größer als die Hälfte einer Banknote der betreffenden Kategorie und Form sind oder wenn nachgewiesen wird, daß der fehlende Teil der Note vernichtet worden ist.
-  - b) Die Oesterreichische Nationalbank hat für vernichtete oder verlorene, auf Schilling lautende Banknoten keinen Ersatz zu leisten. Sie kann auch - vorbehaltlich abweichender Regelungen der EZB - auf Schilling lautende Banknoten, die in ihrer äußeren Form verändert, insbesondere mit textlichen Zusätzen versehen, überdruckt, übermalt, überklebt, stampigliert oder perforiert worden sind, ohne Entschädigung einziehen oder diese Banknoten im Falle der weder vorsätzlichen noch grob fahrlässigen Veränderung gegen Einhebung eines Unkostenersatzes umtauschen.
-- 8. (Anm.: aufgehoben durch BGBl. I Nr. 50/2011)
+  - b) Die Oesterreichische Nationalbank hat für vernichtete oder verlorene, auf Schilling lautende Banknoten keinen Ersatz zu leisten. Sie kann auch vorbehaltlich abweichender Regelungen der EZB auf Schilling lautende Banknoten, die in ihrer äußeren Form verändert, insbesondere mit textlichen Zusätzen versehen, überdruckt, übermalt, überklebt, stampigliert oder perforiert worden sind, ohne Entschädigung einziehen oder diese Banknoten im Falle der weder vorsätzlichen noch grob fahrlässigen Veränderung gegen Einhebung eines Unkostenersatzes umtauschen.
+(Anm.: Z 8 aufgehoben durch BGBl. I Nr. 50/2011)
+- 9. Die Reduktion der Zahl der Mitglieder des Generalrates erfolgt stufenweise auf zwölf Mitglieder bis zum 31. Dezember 2013 und auf zehn Mitglieder bis zum 31. Dezember 2015. Die Funktionsperioden der von der Generalversammlung gewählten Mitglieder des Generalrates laufen aus.
+- 10. (zu § 37)
+Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 
 ## Art. 16 § 89
 <!-- {"label":"Art. 16 § 89","id":"NOR40130252","since":"2011-07-28","amended_by":"BGBl. I Nr. 50/2011"} -->
