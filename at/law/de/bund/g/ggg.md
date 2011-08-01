@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40124868","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40130213","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Entstehung der Gebührenpflicht**
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -51,7 +51,7 @@ Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der 
 - 7. hinsichtlich der in Tarifpost 14 Z 3, 4, 8, 9, 10 und 11 sowie Anmerkung 3 zur Tarifpost 14 angeführten Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
 - 7a. hinsichtlich der in der Tarifpost 14 Z 7 angeführten Pauschalgebühren für die Veröffentlichung in der Insolvenzverwalterliste oder Zwangsverwalterliste bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
 - 7b. hinsichtlich der in Tarifpost 14 Z 3a angeführten Pauschalgebühr für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG mit der erstmaligen Inanspruchnahme der Eintragungsmöglichkeit und sodann mit dem Beginn des jeweils folgenden Kalenderjahres;
-- 7c. hinsichtlich der in der Tarifpost 14 Z 6 angeführten Pauschalgebühren für die Bekanntmachung der freiwilligen Feilbietung von Liegenschaften in der Ediktsdatei (§§ 87a, 87b und 87e NO) mit der Bekanntmachung;
+- 7c. hinsichtlich der in den Tarifposten 14 Z 6 und 12 angeführten Pauschalgebühren für die Bekanntmachungen in der Ediktsdatei mit der Bekanntmachung;
 - 8. bei Abschriften (Kopien, Ablichtungen, Auszüge und Ausdrucke), Amtsbestätigungen (Zeugnissen) sowie bei Jahresabschlüssen und Schiffsregisterauszügen mit deren Bestellung, Veranlassung beziehungsweise Herstellung durch die Partei;
 - 9. bei allen sonstigen Amtshandlungen und Verfahren mit deren Beginn.
 
@@ -97,7 +97,7 @@ Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der 
 (3) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40124869","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40130214","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **IV. Zahlungspflicht**
 § 7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
@@ -109,7 +109,8 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 - 2b. bei Eingaben und den die Eingaben vertretenden Protokollen, mit denen eine in Z 2a angeführte Eintragung begehrt wird, die betroffene Genossenschaft;
 - 3. bei Abschriften (Kopien, Ablichtungen, Auszügen und Ausdrucken), Amtsbestätigungen (Zeugnissen), Registerauskünften sowie Jahresabschlüssen und Schiffsregisterauszügen derjenige, der diese bestellt, veranlasst beziehungsweise selbst herstellt oder in dessen Interesse die Ausstellung erfolgt;
 - 4. bei anderen Amtshandlungen derjenige, der die Amtshandlung veranlaßt hat oder in dessen Interesse sie stattfindet;
-- 5. bei Bekanntmachung der freiwilligen Feilbietung in der Ediktsdatei (TP 14 Z 6) jener Notar, der die Bekanntmachung vornimmt.
+- 5. bei Bekanntmachung der freiwilligen Feilbietung in der Ediktsdatei (TP 14 Z 6) jener Notar, der die Bekanntmachung vornimmt;
+- 6. bei Veröffentlichungen von Rechtsträgern in der Ediktsdatei (TP 14 Z 12) der Rechtsträger sowie die vertretungsbefugten Organe.
 (2) Die Vertreter der Parteien sowie die sonstigen am Verfahren Beteiligten haften für die Gerichtsgebühren nicht, sofern nichts anderes gesetzlich festgelegt ist.
 (3) Schreitet ein Bevollmächtigter nach § 38 ZPO ein und wird die Vollmacht nicht fristgerecht nachgewiesen, so ist zur Zahlung der Gebühr der Einschreitende verpflichtet.
 (4) Trifft die Verpflichtung zur Entrichtung desselben Gebührenbetrages zwei oder mehrere Personen, so sind sie zur ungeteilten Hand zahlungspflichtig.
@@ -384,7 +385,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40124873","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40130692","since":"2011-08-01","amended_by":"BGBl. II Nr. 242/2011"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
