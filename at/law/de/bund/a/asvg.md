@@ -9978,11 +9978,11 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (2) Auf Anträge auf Aufnahme in den Erstattungskodex und auf sonstige Anträge nach der Verfahrensordnung zur Herausgabe des Erstattungskodex nach § 351g, die bis zum Ablauf des 31. Dezember 2008 beim Hauptverband eingelangt sind, ist die am 31. Dezember 2007 geltende Rechtslage anzuwenden. Dies gilt auch für sonstige Verfahren nach dieser Verfahrensordnung, die bis zum Ablauf des 31. Dezember 2008 eingeleitet wurden.
 
 ## § 643
-<!-- {"label":"§ 643","id":"NOR40105965","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 643","id":"NOR40122396","since":"2011-08-01","amended_by":"BGBl. I Nr. 85/2010"} -->
 
 **Schlussbestimmungen zu Art. 48 des Budgetbegleitgesetzes 2009, BGBl. I Nr. 52**
 § 643. (1) § 447a Abs. 5 tritt mit Ablauf des 30. September 2009 außer Kraft.
-(2) Die Aufteilung der Mittel der Rücklage nach § 447a Abs. 5 hat in der Weise zu erfolgen, dass die Wiener Gebietskrankenkasse 33 Millionen Euro erhält. Die verbleibenden Mittel sind auf die übrigen Gebietskrankenkassen entsprechend ihrer in den Ausgleichsfonds nach § 447a im Jahr 2008 eingezahlten Beiträge aufzuteilen.
+(Anm.: Abs. 2 aufgehoben durch VfGH, BGBl. I Nr. 85/2010)
 (3) Ab dem Geschäftsjahr 2009 sind die Mittel der pauschalen Beihilfe nach § 1 Abs. 2 GSBG in der Höhe von 4,3 % der Krankenversicherungsaufwendungen, die bei Versicherungsträgern mit negativem Reinvermögen über die vollständige Abgeltung der nicht abziehbaren Vorsteuer hinausgehen (Überdeckung), vom Hauptverband auf diese Krankenversicherungsträger entsprechend der jeweiligen nicht abziehbaren Vorsteuer des Abrechnungsjahres zu verteilen; bei Versicherungsträgern mit positivem Reinvermögen ist eine derartige Überdeckung vom Hauptverband auf die Krankenversicherungsträger entsprechend deren negativem Reinvermögen des Abrechnungsjahres zu verteilen. Bei der vorläufigen monatlichen Weiterleitung ist vom negativen Reinvermögen des zuletzt abgeschlossenen Geschäftsjahres auszugehen.
 
 ## § 644
