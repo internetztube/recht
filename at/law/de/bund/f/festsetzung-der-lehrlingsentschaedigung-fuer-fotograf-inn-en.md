@@ -12,6 +12,16 @@ language_status: "official"
 
 # Festsetzung der Lehrlingsentschädigung für Fotograf/inn/en
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40131021","since":"2011-08-01","amended_by":"BGBl. II Nr. 247/2011"} -->
+
+**Lehrlingsentschädigung für Fotograf/inn/en**
+**Geltungsumfang**
+§ 1.
+- a) Fachlich: Das Fotografengewerbe.
+- b) Räumlich: Das Gebiet der Republik Österreich ausgenommen das Bundesland Niederösterreich.
+- c) Persönlich: Alle Lehrberechtigten im Sinne des Berufsausbildungsgesetzes, bei denen Lehrlinge auf Grund eines Lehrvertrages zur Erlernung gewerblicher Lehrberufe fachlich ausgebildet und im Rahmen dieser Ausbildung verwendet werden sowie die von diesen Lehrberechtigten beschäftigten Lehrlinge.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40131016","since":"2011-08-01"} -->
 
