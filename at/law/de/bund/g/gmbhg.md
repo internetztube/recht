@@ -998,10 +998,10 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 (6) Ist nach den vorhergehenden Vorschriften die Zustimmung eines Gesellschafters erforderlich, so kann diese auch außerhalb der Generalversammlung erteilt werden. In diesem Fall muß sie gerichtlich oder notariell beglaubigt unterfertigt sein und der übernehmenden Gesellschaft spätestens innerhalb einer Frist von drei Monaten nach der Beschlußfassung zugehen; der Verschmelzungsvertrag ist in die Zustimmungserklärung aufzunehmen oder dieser als Anlage beizufügen.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12038616","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 100","id":"NOR40130182","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
 
 **Bericht der Geschäftsführer, Prüfung der Verschmelzung**
-§ 100. (1) Der Bericht der Geschäftsführer gemäß § 220a AktG ist nicht erforderlich, wenn alle Gesellschafter schriftlich oder in der Niederschrift zur Generalversammlung darauf verzichten. Dies gilt auch für die Prüfung durch den jeweiligen Aufsichtsrat der beteiligten Gesellschaften, es sei denn, daß der Aufsichtsrat auf Grund gesetzlicher Vorschrift zu bestellen ist.
+§ 100. (1) Der Bericht der Geschäftsführer gemäß § 220a AktG und gegebenenfalls die Prüfung durch den Aufsichtsrat gemäß § 220c AktG sind nicht erforderlich, wenn alle Gesellschafter schriftlich oder in der Niederschrift zur Generalversammlung darauf verzichten.
 (2) Der Verschmelzungsvertrag oder sein Entwurf ist auf Verlangen eines ihrer Gesellschafter gemäß § 220b AktG zu prüfen. Ist kein Aufsichtsrat bestellt, so bestellt das Gericht den Prüfer auf Antrag der Geschäftsführer. Die Kosten trägt die Gesellschaft. Wurde dem Verlangen eines Gesellschafters auf Prüfung der Verschmelzung nicht entsprochen, so hat er dies anläßlich der Beschlußfassung zur Niederschrift zu erklären. Dies gilt auch als Widerspruch gegen den Verschmelzungsbeschluß.
 
 ## § 101
