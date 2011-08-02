@@ -175,7 +175,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (2) Der Steueraufsicht unterliegen auch diejenigen Personen und Personenvereinigungen, die Versicherungsverträge im Sinne des § 2 Abs. 1 geschlossen haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40124259","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40130699","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
@@ -207,7 +207,7 @@ Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
 - 16. § 5 Abs. 7 und § 6 Abs. 3 Z 2a, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 59/2001, sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die vor dem 1. Jänner 2002 fällig werden.
 - 17. § 3 Abs. 1 und § 6 Abs. 1 Z 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2005 sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 22. September 2005 fällig werden.
 - 18. § 8 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2010 tritt mit 1. Juli 2010 in Kraft.
-- 19. § 3 Abs. 1 zweiter Satz und § 6 Abs. 1 Z 4 und 5, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind auf Beträge anzuwenden, die nach dem 31. Dezember 2010 für die Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes oder § 18i des Versicherungsaufsichtsgesetzes oder für die Übertragung von Leistungszusagen an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes entrichtet werden.
+- 19. § 3 Abs. 1 zweiter Satz und § 6 Abs. 1 Z 4 und 5, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind auf Beträge anzuwenden, die nach dem 31. Dezember 2010 für die Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes oder § 18i des Versicherungsaufsichtsgesetzes oder für die Übertragung von Leistungszusagen an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes entrichtet werden, wenn die Übertragung der Leistungszusage nach dem 31. Dezember 2010 erfolgte. Bei der Übertragung einer Leistungszusage vor dem 1. Jänner 2011 sind § 3 Abs. 1 zweiter Satz und § 6 Abs. 1 Z 4, jeweils in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, weiter anzuwenden.
 - 20. § 6 Abs. 1 Z 1 lit. a und Abs. 1a Z 2 lit. a und b, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind erstmals auf nach dem 31. Dezember 2010 abgeschlossene Versicherungsverträge anzuwenden. Auf vor dem 1. Jänner 2011 abgeschlossene Versicherungsverträge sind § 6 Abs. 1 Z 1 lit. a und Abs. 1a Z 2 lit. a und b, jeweils in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, weiter anzuwenden.
 - 21. § 6 Abs. 3 Z 7 vorletzter Satz und § 8 Abs. 6 dritter Satz, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum 1) in Kraft.

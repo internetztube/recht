@@ -116,7 +116,7 @@ Davon ausgenommen sind Anwendungsfälle des Artikels 215 Abs. 4 ZK.
 (3) Für Zwecke der Betrugsbekämpfung haben die Zollbehörden eine regelmäßige Analyse der ihnen im Rahmen ihrer Tätigkeit zur Kenntnis gelangten Daten vorzunehmen, um die Zollkontrollen auf jene Maßnahmen zu beschränken, die notwendig sind, um die Einhaltung des Zollrechts und die Zollaufsicht (Abschnitt C) zu gewährleisten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40051423","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40130732","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Datenermittlung, Mitteilungspflichten**
 § 7. (1) Soweit es zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist, dürfen die Zollbehörden personenbezogene Daten ermitteln und verarbeiten, die ihnen im Rahmen ihrer Zuständigkeit entweder aufgrund gesetzlicher Verpflichtungen oder freiwillig überlassen oder sonst bei Vollziehung des Zollrechts und der Wahrnehmung ihrer Aufgaben gewonnen werden.
@@ -126,8 +126,8 @@ Davon ausgenommen sind Anwendungsfälle des Artikels 215 Abs. 4 ZK.
 - c) darauf Bedacht zu nehmen, dass der angestrebte Erfolg in einem vertretbaren Verhältnis zu den beabsichtigten Finanzvergehen steht;
 - d) auch während der Ausübung von Befugnissen der Absätze 3 und 4 auf die Schonung der Rechte und der schutzwürdigen Interessen der Betroffenen Bedacht zu nehmen;
 - e) die Ausübung der Befugnisse der Absätze 3 und 4 zu beenden, sobald der angestrebte Erfolg erreicht wurde oder sich zeigt, dass er auf diesem Wege nicht erreicht werden kann.
-(3) Die Zollbehörden sind ermächtigt, personenbezogene Daten durch Beobachten (Observation) bestimmter Personen oder Warenbewegungen bereits während der Vorbereitung einer Zollzuwiderhandlung zu ermitteln, wenn dies nach der Lage des Einzelfalles unter Berücksichtigung des Grundsatzes der Verhältnismäßigkeit (Abs. 2) geboten ist, wenn ansonsten die Verhinderung der Zollzuwiderhandlung gefährdet oder wesentlich erschwert würde. Wenn ein gerichtlich strafbares Finanzvergehen nach § 38 Abs. 1 FinStrG verhindert werden soll, können sich die Zollbehörden, unter Mitwirkung des Bundesministeriums für Inneres, technischer Hilfsmittel zur Peilung von Beförderungsmitteln bedienen.
-(4) Darüber hinaus ist das Einholen von Auskünften ohne Hinweis auf einen amtlichen Charakter und die bestehenden abgabenrechtlichen Auskunftspflichten sowie die Observation zulässig, wenn sonst die Aufdeckung von Finanzvergehen nach § 38 Abs. 1 FinStrG gefährdet oder erheblich erschwert werden würde.
+(3) Die Zollbehörden sind ermächtigt, personenbezogene Daten durch Beobachten (Observation) bestimmter Personen oder Warenbewegungen bereits während der Vorbereitung einer Zollzuwiderhandlung zu ermitteln, wenn dies nach der Lage des Einzelfalles unter Berücksichtigung des Grundsatzes der Verhältnismäßigkeit (Abs. 2) geboten ist, wenn ansonsten die Verhinderung der Zollzuwiderhandlung gefährdet oder wesentlich erschwert würde. Wenn ein gerichtlich strafbares Finanzvergehen nach den §§ 38 Abs. 1, 38a Abs. 1 und 39 Abs. 1 FinStrG verhindert werden soll, können sich die Zollbehörden, unter Mitwirkung des Bundesministeriums für Inneres, technischer Hilfsmittel zur Peilung von Beförderungsmitteln bedienen.
+(4) Darüber hinaus ist das Einholen von Auskünften ohne Hinweis auf einen amtlichen Charakter und die bestehenden abgabenrechtlichen Auskunftspflichten sowie die Observation zulässig, wenn sonst die Aufdeckung von Finanzvergehen nach den §§ 38 Abs. 1, 38a Abs. 1 und 39 Abs. 1 FinStrG gefährdet oder erheblich erschwert werden würde.
 (5) Zur Ausübung der zollamtlichen Aufsicht im grenzüberschreitenden Warenverkehr darf die Ermittlung personenbezogener Daten mit Bildaufzeichnungsgeräten erfolgen
 - a) an grenzüberschreitenden Verkehrswegen in Grenznähe hinsichtlich von Beförderungsmitteln;
 - b) auf Amtsplätzen von Zollstellen, in Verkehrseinrichtungen (Bahnhöfe, Flugplätze, Schiffsanlegeplätze) und Umschlagseinrichtungen, wo Grund zur Annahme besteht, dass Waren vorhanden sind, die der zollamtlichen Überwachung unterliegen, hinsichtlich von Beförderungsmitteln, Personen und Waren;
@@ -270,9 +270,9 @@ Eine zollamtliche Überwachung im Sinn dieser Bestimmung darf nur dann angeordne
 (4) Im Umfang und nach Maßgabe des § 15 Abs. 1 und 3 kommt die Wahrnehmung der Überwachung des grenzüberschreitenden Bargeldverkehrs über die Außengrenze der Gemeinschaft den Organen des öffentlichen Sicherheitsdienstes zu.
 
 ## § 17c
-<!-- {"label":"§ 17c","id":"NOR40119048","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 17c","id":"NOR40130733","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
-§ 17c. (1) Wenn bestimmte Tatsachen darauf schließen lassen, dass Bargeld oder gleichgestellte Zahlungsmittel zum Zweck der Geldwäsche oder der Finanzierung des Terrorismus verbracht werden, so sind die Zollorgane bei Gefahr im Verzug befugt, das Bargeld oder die Zahlungsmittel vorläufig sicherzustellen. Von der Sicherstellung haben sie unverzüglich der zuständigen Staatsanwaltschaft zu berichten. Erklärt diese, dass die Voraussetzungen einer Beschlagnahme nach den §§ 98 Abs. 2 und 143 Abs. 1 StPO oder einer einstweiligen Verfügung nach § 144a StPO nicht vorliegen, ist die Sicherstellung sogleich aufzuheben. Im Übrigen tritt die vorläufige Sicherstellung außer Kraft, wenn seit ihrer Erlassung sechs Monate vergangen sind oder sobald das Gericht über einen Antrag auf Beschlagnahme oder einstweilige Verfügung rechtskräftig entschieden hat.
+§ 17c. (1) Wenn bestimmte Tatsachen darauf schließen lassen, dass Bargeld oder gleichgestellte Zahlungsmittel zum Zweck der Geldwäsche oder der Finanzierung des Terrorismus verbracht werden, so sind die Zollorgane bei Gefahr im Verzug befugt, das Bargeld oder die Zahlungsmittel vorläufig sicherzustellen. Von der Sicherstellung haben sie unverzüglich der zuständigen Staatsanwaltschaft zu berichten. Erklärt diese, dass die Voraussetzungen für eine Sicherstellung gemäß den §§ 109 Z 1, 110 Abs. 1 StPO nicht bestehen, ist die Sicherstellung sogleich aufzuheben. Im Übrigen tritt die vorläufige Sicherstellung außer Kraft, sobald die Staatsanwaltschaft die Sicherstellung anordnet oder das Gericht über einen Antrag auf Beschlagnahme rechtskräftig entschieden hat.
 (2) Im Zusammenhang mit der Durchführung der Kontrolle von Bargeld oder gleichgestellten Zahlungsmitteln, die in das, durch das oder aus dem Anwendungsgebiet verbracht werden, dürfen die Zollbehörden personenbezogene Daten erheben, verarbeiten und nutzen. Die Zollbehörden haben die Daten an die Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) zur Erfüllung deren gesetzlicher Aufgaben zu melden.
 
 ## § 18
@@ -529,9 +529,9 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 (4) Jedermann hat das Recht, gegen Ersatz der Gestehungskosten Ablichtungen des Gebrauchszolltarifs oder der Kundmachung von Zollsätzen im Sinn des Abs. 2 zu erhalten.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12056531","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 46","id":"NOR40130734","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
-§ 46. Der Bundesminister für Finanzen hat mit Verordnung die Vorschriften für die Verwaltung von Zollkontingenten und Zollplafonds im Sinn des Artikels 20 Abs. 5 ZK sowie für die Verwaltung der Einfuhrüberwachung bestimmter Waren, die einer zolltariflichen Überwachungsmaßnahme unterliegen, festzulegen. Dabei sind die Vorgangsweise in anderen Mitgliedstaaten und die Grundsätze der Zweckmäßigkeit und Sparsamkeit sowie die Erfordernisse der Datenverarbeitung zu beachten. In der Verordnung können besondere Anzeigepflichten, die vor der Anmeldung zu erfüllen sind, festgelegt werden.
+§ 46. Der Bundesminister für Finanzen hat mit Verordnung die Vorschriften für die Verwaltung von Zollkontingenten und Zollplafonds im Sinn des Artikels 20 Abs. 5 ZK sowie für die Verwaltung der Überwachung bestimmter Waren, die einer zolltariflichen Überwachungsmaßnahme unterliegen, festzulegen. Dabei sind die Vorgangsweise in anderen Mitgliedstaaten und die Grundsätze der Zweckmäßigkeit und Sparsamkeit sowie die Erfordernisse der Datenverarbeitung zu beachten. In der Verordnung können besondere Anzeigepflichten, die vor der Anmeldung zu erfüllen sind, festgelegt werden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40018974","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
@@ -872,7 +872,7 @@ In den Fällen des § 85a Abs. 1 Z 3 besteht keine Befristung; eine solche Beruf
 (5) Gegen die Berufungsvorentscheidung ist ein Rechtsbehelf nur gemäß § 85c zulässig.
 
 ## § 85c
-<!-- {"label":"§ 85c","id":"NOR40087563","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 85c","id":"NOR40130735","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 85c. (1) Gegen Berufungsvorentscheidungen sowie wegen Verletzung der Entscheidungspflicht durch die Berufungsbehörde der ersten Stufe ist als Rechtsbehelf der zweiten Stufe (Artikel 243 Abs. 2 Buchstabe b ZK) die Beschwerde an den unabhängigen Finanzsenat (§ 1 UFSG) zulässig. Für die für Beschwerden zuständigen Berufungssenate gelten die in den folgenden Absätzen geregelten Besonderheiten.
 (2) Die Beschwerde ist bei einer der Außenstellen des unabhängigen Finanzsenates einzubringen; im Fall der Beschwerde gegen eine Berufungsvorentscheidung kann sie auch bei der Berufungsbehörde der ersten Stufe, die diese Entscheidung erlassen hat, eingebracht werden. Eine Beschwerde gegen eine Berufungsvorentscheidung ist innerhalb der Berufungsfrist einzubringen, diese beträgt einen Monat ab dem Zeitpunkt der Zustellung der Berufungsvorentscheidung. Zur Einbringung der Beschwerde ist jeder befugt, an den die Berufungsvorentscheidung ergangen ist, bei Verletzung der Entscheidungspflicht derjenige, über dessen Berufung nicht fristgerecht entschieden wurde. Für Beschwerden wegen Verletzung der Entscheidungspflicht gilt § 85b Abs. 1 letzter Satz.
@@ -883,7 +883,7 @@ In den Fällen des § 85a Abs. 1 Z 3 besteht keine Befristung; eine solche Beruf
 (5) Parteien des Verfahrens sind der Beschwerdeführer, eine der Berufung gemäß § 257 BAO beigetretene Person und, ausgenommen bei Beschwerden wegen Verletzung der Entscheidungspflicht, die belangte Behörde. Auf Antrag einer Partei in der Beschwerde oder in der Beitrittserklärung ist eine mündliche Verhandlung anzuberaumen. Der Referent kann eine mündliche Verhandlung auch von Amts wegen anberaumen; im Fall der Entscheidung durch alle drei Senatsmitglieder kann eine mündliche Verhandlung außerdem angeordnet werden, wenn es der Vorsitzende für erforderlich hält oder wenn es der Berufungssenat auf Antrag des dritten Senatsmitgliedes beschließt. Der Ort der mündlichen Verhandlung ist so zu bestimmen, dass sowohl den Parteiinteressen als auch Zweckmäßigkeitskriterien entsprochen wird.
 (6) Im Fall der Beschwerde wegen Verletzung der Entscheidungspflicht der Berufungsbehörde ist über den bei der säumigen Behörde gestellten Antrag abzusprechen; eine solche Beschwerde ist abzuweisen, wenn die Verletzung der Entscheidungspflicht nicht auf ein überwiegendes Verschulden der Berufungsbehörde zurückzuführen ist.
 (7) Das Recht, gegen die Entscheidung eines Berufungssenates wegen Rechtswidrigkeit ihres Inhalts oder wegen Rechtswidrigkeit infolge Verletzung von Verfahrensvorschriften die Beschwerde gem. Art. 131 Abs. 2 Bundes-Verfassungsgesetz an den Verwaltungsgerichtshof zu erheben, wird auch der Berufungsbehörde der ersten Stufe eingeräumt, gegen deren Berufungsvorentscheidung bzw. wegen deren Verletzung der Entscheidungspflicht Beschwerde eingelegt wurde; wurde die Berufung beim Bundesminister für Finanzen eingelegt, steht das Beschwerderecht diesem zu.
-(8) Für die Einbringung der Beschwerde, das Verfahren des unabhängigen Finanzsenates sowie dessen Entscheidungen gelten die diesbezüglichen Bestimmungen der BAO, soweit die in diesem Bundesgesetz enthaltenen Regelungen nicht entgegenstehen, sinngemäß. Zur Vertretung im Verfahren vor dem unabhängigen Finanzsenat ist auch der in § 38 Abs. 1 genannte Personenkreis befugt.
+(8) Für die Einbringung der Beschwerde, das Verfahren des unabhängigen Finanzsenates sowie dessen Entscheidungen, und für die Aussetzung der Vollziehung gelten die diesbezüglichen Regelungen der BAO, soweit die in diesem Bundesgesetz enthaltenen Regelungen nicht entgegenstehen, sinngemäß. Zur Vertretung im Verfahren vor dem unabhängigen Finanzsenat ist auch der in § 38 Abs. 1 genannte Personenkreis befugt.
 
 ## § 85d
 <!-- {"label":"§ 85d","id":"NOR40094124","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
@@ -901,12 +901,12 @@ In den Fällen des § 85a Abs. 1 Z 3 besteht keine Befristung; eine solche Beruf
 § 85f. Die Zollbehörden haben den § 2 Abs. 3 und die §§ 85a bis 85e auch dann anzuwenden, wenn sie nicht im Rahmen des Geltungsbereichs des § 2 Abs. 1 und 2 tätig werden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12054559","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 86","id":"NOR40130736","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Abschnitt E**
 **Zollbefreiungen**
 **Außertarifliche Ein- und Ausfuhrabgabenfreiheit**
-§ 86. (1) Die außertariflichen Einfuhr- und Ausfuhrabgabenbefreiungen bestimmen sich nach dem im § 1 genannten gemeinschaftlichen Zollrecht, dem in der Republik Österreich anwendbaren Völkerrecht, soweit es solche Befreiungen betrifft, sowie den §§ 89 bis 97.
+§ 86. (1) Die außertariflichen Einfuhr- und Ausfuhrabgabenbefreiungen bestimmen sich nach dem in § 1 genannten Zollrecht der Union, dem in der Republik Österreich anwendbaren Völkerrecht, soweit es solche Befreiungen betrifft, sowie den §§ 89 bis 97.
 (2) Die §§ 87 bis 92 gelten sinngemäß für die Ausfuhr ausfuhrabgabepflichtiger Waren. In diesen Fällen genügt mündliche Anmeldung.
 (3) Die Artikel 82 und 214 ZK sind anzuwenden.
 
@@ -1014,7 +1014,7 @@ Die Einfuhrabgabenfreiheit für motorgetriebene Beförderungsmittel ist nur zu g
 (5) Zinsen auf Ausgleichszinsen, Aussetzungszinsen, Kreditzinsen oder Säumniszinsen sind nicht zu erheben.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40087564","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 99","id":"NOR40130737","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Kommissionsgebühren**
 § 99. (1) Den Kommissionsgebühren (§ 98 Abs. 1 Z 1 Buchstabe a) unterliegt
@@ -1022,6 +1022,7 @@ Die Einfuhrabgabenfreiheit für motorgetriebene Beförderungsmittel ist nur zu g
 - 2. die ständige Überwachung einer Betriebsstätte nach § 28 Z 3;
 - 3. die Abfertigung von Waren an einem zugelassenen Warenort, wenn diese über gesonderten Antrag, und nicht im Rahmen eines zugelassenen Informatikverfahrens durchgeführt wird;
 - 4. die Durchführung bewilligter Amtshandlungen außerhalb des Amtsplatzes im Sinne von § 11 Abs. 9.
+- 5. die Durchführung der Zollbeschau an einem anderen als dem dafür bezeichneten Ort.
 (2) Von den Kommissionsgebühren sind Amtshandlungen im Sinn des § 10 Abs. 2 und Amtshandlungen im Rahmen eines zugelassenen Nebenweges ausgenommen.
 (3) Der Bundesminister für Finanzen kann zur Erleichterung des Warenverkehrs noch weitere außerhalb der Öffnungszeiten durchzuführende Amtshandlungen von der Kostenpflicht ausnehmen.
 (4) Schuldner der Kommissionsgebühren ist, wer die Amtshandlung beantragt hat. Liegt kein solcher Antrag vor, so ist Kostenpflichtiger, wer die Waren im Zeitpunkt des Beginnes der kostenpflichtigen Amtshandlung in Gewahrsam hatte, in den Fällen der ständigen Überwachung nach § 28 Nr. 3 der Begünstigte.
