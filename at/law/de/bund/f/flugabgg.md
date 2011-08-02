@@ -199,17 +199,18 @@ mit Verordnung festzulegen. In der Verordnung kann vorgesehen werden, dass sich 
 § 14. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40124231","since":"2011-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40130645","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Vollziehung**
-§ 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+§ 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut. Der Bundesminister für Finanzen hat gemeinsam mit dem Bundesminister für Verkehr, Innovation und Technologie die Auswirkungen der Einführung des Flugabgabegesetzes auf den Luftverkehrssektor und die Entwicklung der Einnahmen aus der Flugabgabe bis 30. September 2012 zu evaluieren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40124232","since":"2011-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40130646","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Inkrafttreten**
 § 16. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
 (2) Liegt dem Abflug kein Rechtsgeschäft zugrunde, dann entsteht die Abgabenschuld erstmals für Abflüge nach dem 31. März 2011. Liegt dem Abflug ein Rechtsgeschäft zu Grunde, dann entsteht die Abgabenschuld erstmals, wenn das Rechtsgeschäft nach dem 31. Dezember 2010 abgeschlossen worden ist und der Abflug nach dem 31. März 2011 erfolgt.
+(3) § 3 Z 7, § 8 Abs. 1 und Abs. 4, § 9 Abs. 1, § 10, § 11 und § 12, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. Jänner 2011 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40124233","since":"2011-01-01"} -->
