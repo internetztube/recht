@@ -477,7 +477,7 @@ Tarifpost
 § 26. Für die Bewertung der gebührenpflichtigen Gegenstände gelten, insoweit nicht in den Tarifbestimmungen abweichende Bestimmungen getroffen sind, die Vorschriften des Bewertungsgesetzes 1955, BGBl. Nr. 148, mit der Maßgabe, daß bedingte Leistungen und Lasten als unbedingte, betagte Leistungen und Lasten als sofort fällige zu behandeln sind und daß bei wiederkehrenden Leistungen die Anwendung der Bestimmungen des § 15 Abs. 1 über den Abzug der Zwischenzinsen unter Berücksichtigung von Zinseszinsen und des § 16 Abs. 3 des vorerwähnten Gesetzes ausgeschlossen ist. (BGBl. Nr. 7/1951, Art. I Z 7; BGBl. Nr. 116/1957, Z 2; BGBl. Nr. 148/1955, § 86 Abs. 2 und 3.)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40119818","since":"2011-01-01","amended_by":"BGBl. I Nr. 54/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40130701","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 28. (1) Zur Entrichtung der Gebühren sind verpflichtet:
 - 1. Bei zweiseitig verbindlichen Rechtsgeschäften,
@@ -486,8 +486,8 @@ Tarifpost
 - 2. bei einseitig verbindlichen Rechtsgeschäften derjenige, in dessen Interesse die Urkunde ausgestellt ist;
 - 3. bei Gedenkprotokollen jene Personen, von denen in dem Protokolle bekundet wird, daß sie das Rechtsgeschäft abgeschlossen oder von dem Abschlusse des Rechtsgeschäftes Mitteilung gemacht haben.
 (2) Zur Entrichtung der Gebühr bei Wechseln sind der Aussteller, der Akzeptant und jeder Inhaber eines Wechsels zur ungeteilten Hand verpflichtet.
-(3) Zur Entrichtung der Gebühr bei Wetten im Sinne des § 33 TP 17 Abs. 1 Z 1 sind die Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, zur ungeteilten Hand verpflichtet. Die Gebühr ist von diesen Personen unmittelbar zu entrichten (§ 31 Abs. 3). Als Vermittlung im Sinne dieser Bestimmung gilt jedenfalls die Annahme und die Weiterleitung von Wetteinsätzen sowie die Mitwirkung am Zustandekommen der Wette auf andere Art und Weise.
-(4) Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, sowie die übrigen zur unmittelbaren Gebührenentrichtung verpflichteten Personen haben besondere Aufzeichnungen zu führen, aus denen die für die Berechnung der Gebühr erforderlichen Grundlagen zu entnehmen sind.
+(3) Zur Entrichtung der Gebühr bei Wetten im Sinne des § 33 TP 17 Abs. 1 Z 1 sind die Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, zur ungeteilten Hand verpflichtet. Die Gebühr ist von diesen Personen unmittelbar zu entrichten. Als Vermittlung im Sinne dieser Bestimmung gilt jedenfalls die Annahme und die Weiterleitung von Wetteinsätzen sowie die Mitwirkung am Zustandekommen der Wette auf andere Art und Weise.
+(4) Personen, die gewerbsmäßig Wetten abschließen oder vermitteln, haben besondere Aufzeichnungen zu führen, aus denen die für die Berechnung der Gebühr erforderlichen Grundlagen zu entnehmen sind.
 (5) Bei Geschäften, die von zwei Teilen geschlossen werden, von denen der eine Teil von der Gebührenentrichtung befreit ist, dem anderen Teil aber diese Befreiung nicht zukommt, sind die Gebühren von dem nicht befreiten Teile zur Gänze zu entrichten.
 (6) Trifft die Verpflichtung zur Gebührenentrichtung zwei oder mehrere Personen, so sind sie zur ungeteilten Hand verpflichtet.
 
@@ -656,7 +656,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (Anm.: Abs. 3 aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40130702","since":"2011-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 35","id":"NOR40130703","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
@@ -672,7 +672,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (6) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere Geburtsurkunde, Staatsbürgerschaftsnachweis, Reisedokument), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Stempelgebühren und den Verwaltungsabgaben des Bundes befreit; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden. Die Befreiung ist auf Schriften gemäß § 14 Tarifpost 2 Abs. 1 Z 3 sowie auf Reisedokumente gemäß § 14 Tarifpost 9 Abs. 1 Z 4 und 4a nicht anzuwenden.Den Gemeinden (ohne Wien) steht je gebührenfrei ausgestelltem Reisedokument ein Betrag in Höhe der von der Österreichischen Staatsdruckerei GmbH in Rechnung gestellten Produktionskosten zu.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40124249","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40130704","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -710,6 +710,8 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (28) § 3 Abs. 2 Z 2 erster Satz, § 3 Abs. 4 erster und letzter Satz, § 3 Abs. 4a erster Satz, § 3 Abs. 4c erster Satz, § 3 Abs. 5 erster Satz, § 3 Abs. 5 letzter Satz, § 14 Tarifpost 15 Abs. 3 zweiter Satz, § 33 Tarifpost 5 Abs. 5 Z 1, § 33 Tarifpost 5 Abs. 5 Z 4 erster Satz, § 33 Tarifpost 17 Abs. 3, § 33 Tarifpost 22 Abs. 6 erster Satz, § 34 Abs. 1 zweiter Satz, § 34 Abs. 2, § 35 Abs. 5 Z 3 lit. b, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 § 3 Abs. 4 vorletzter Satz, § 3 Abs. 4c dritter Satz, § 31 Abs. 1 letzter Satz und Abs. 3 treten mit Ablauf des 31. Dezember 2010 außer Kraft.
 § 16 Abs. 6 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, ist letztmalig auf Sachverhalte anzuwenden, für die die Gebührenschuld vor dem 1. Jänner 2011 entsteht. § 19 Abs. 2 zweiter Satz, § 20 Z 5 und § 33 Tarifpost 21 Abs. 2 Z 3, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft und sind auf Sachverhalte anzuwenden, die nach dem 31. Dezember 2010 verwirklicht werden. § 19 Abs. 2 zweiter Satz, § 20 Z 5 und § 33 Tarifpost 21 Abs. 2 Z 3, jeweils in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, sind letztmalig auf Sachverhalte anzuwenden, die vor dem 1. Jänner 2011 verwirklicht werden. § 33 Tarifposten 8 und 19 treten mit Ablauf des 31. Dezember 2010 außer Kraft und sind letztmalig auf Sachverhalte anzuwenden, für die die Gebührenschuld vor dem 1. Jänner 2011 entsteht.
+  - (29) 1. § 14 Tarifpost 8 Abs. 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011 tritt mit 1. September 2011 in Kraft und ist erstmalig auf Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. August 2011 entsteht. § 14 Tarifpost 8 Abs. 5b in der Fassung vor dem Bundesgesetz BGBl. I Nr. 76/2011 ist letztmalig auf Sachverhalte anzuwenden, für die die Gebührenschuld vor dem 1. September 2011 entsteht. § 35 Abs. 6 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011 tritt mit 1. Jänner 2011 in Kraft.
+- 2. § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011 ist auf alle nach dem 31. Dezember 2007 verwirklichte Sachverhalte anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
