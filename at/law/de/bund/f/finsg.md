@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Bestellung und Verwertung von Finanzsicherheiten zwischen bestimmten Finanzmarktteilnehmern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40122566","since":"2011-06-30","amended_by":"BGBl. I Nr. 90/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40131022","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 § 2. (1) Dieses Bundesgesetz ist anzuwenden, wenn sowohl der Sicherungsgeber als auch der Sicherungsnehmer einer der folgenden Kategorien angehören:
 - 1. Körperschaften öffentlichen Rechts und diejenigen Rechtsträger, die für die Verwaltung der Schulden der öffentlichen Hand zuständig sind oder daran mitwirken oder die berechtigt sind, Konten für Kunden zu führen, mit Ausnahme von Unternehmen, die mit einer öffentlichen Garantie ausgestattet sind und nicht in den Z 2 bis 5 genannt werden;
@@ -29,8 +29,8 @@ language_status: "official"
   - b) Wertpapierfirmen im Sinne von Art. 4 Abs. 1 Nr. 1 der Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, ABl. Nr. L 145 vom 30. April 2004, S 66,
   - c) Finanzinstitute im Sinne von Art. 4 Nr. 5 der Richtlinie 2006/48/EG,
   - d) Versicherungsunternehmen im Sinne des Art. 1 lit. a der Richtlinie 92/49/EWG zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Direktversicherung (mit Ausnahme der Lebensversicherung), ABl. Nr. L 228 vom 11. August 1992, S 1, und im Sinne des Art. 1 Abs. 1 lit. a der Richtlinie 2002/83/EG über Lebensversicherungen, ABl. Nr. L 345 vom 19. Dezember 2002, S 1,
-  - e) Organismen für gemeinsame Anlagen in Wertpapieren im Sinne des Art. 1 Abs. 2 der Richtlinie 85/611/EWG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren, ABl. Nr. L 375 vom 31. Dezember 1985, S 3,
-  - f) Verwaltungsgesellschaften im Sinne des Art. 1a Abs. 2 der Richtlinie 85/611/EWG;
+  - e) Organismen für gemeinsame Anlagen in Wertpapieren im Sinne des Art. 1 Abs. 2 der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), (ABl. L Nr. 302 vom 17.11.2009, S. 32);
+  - f) Verwaltungsgesellschaften im Sinne des Art. 2 Abs. 1 lit. b der Richtlinie 2009/65/EG;
 - 4. zentrale Vertragsparteien, Verrechnungsstellen und Clearingstellen im Sinne des Art. 2 lit. c, d und e der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen, ABl. Nr. L 166 vom 11. Juni 1998, S 45, und mit diesen vergleichbare, von der genannten Richtlinie nicht erfasste Einrichtungen, die nach dem Recht eines Mitgliedstaats der Europäischen Gemeinschaften einer Aufsicht unterliegen und für Terminkontrakt-, Options- und Derivatemärkte fungieren;
 - 5. juristische Personen, die als Treuhänder oder Vertreter für eine oder mehrere Personen tätig sind, insbesondere für Anleihegläubiger, Inhaber sonstiger verbriefter Forderungen oder für einen Finanzmarktteilnehmer im Sinne der Z 1 bis 4.
 (2) Dieses Bundesgesetz ist auch auf Verträge über die Bestellung und Verwertung von Finanzsicherheiten anzuwenden, an denen auf der einen Seite eine juristische Person, ein Einzelunternehmer oder eine Personengesellschaft und auf der anderen Seite ein Finanzmarktteilnehmer im Sinne des Abs. 1 beteiligt sind.
@@ -142,3 +142,10 @@ language_status: "official"
 
 § 14. (1) Mit diesem Bundesgesetz wird die Richtlinie 2002/47/EG über Finanzsicherheiten, ABl. Nr. L 168 vom 27. Juni 2002, S 43, in der Fassung der Richtlinie 2009/44/EG zur Änderung der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und abrechnungssystemen und der Richtlinie 2002/47/EG über Finanzsicherheiten im Hinblick auf verbundene Systeme und Kreditforderungen, ABl. Nr. L 146 vom 10. Juni 2009, S 37, umgesetzt.
 (2) Soweit in diesem Bundesgesetz auf andere Richtlinien verwiesen wird, beziehen sich die Verweise auf die jeweils am 30. Juni 2011 geltende Fassung dieser Richtlinien.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40131023","since":"2011-08-02"} -->
+
+**Artikel 1**
+**(Anm.: aus BGBl. I Nr. 77/2011, zu § 2, BGBl. I Nr. 117/2003)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
