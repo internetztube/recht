@@ -877,7 +877,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 - 8. des 4. und 5. Teiles der Bundesminister für Wirtschaft und Arbeit und der Bundesminister für Finanzen im Rahmen ihres Wirkungsbereiches betraut.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40122530","since":"2010-11-18","amended_by":"BGBl. I Nr. 92/2010"} -->
+<!-- {"label":"§ 73","id":"NOR40131013","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **Inkrafttreten**
 § 73. (1) § 30 Abs. 2 Z 6, § 30 Abs. 3 Z 9, § 31 Abs. 1 Z 5 und die Anlagen 1 und 2 zu § 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
@@ -895,13 +895,14 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (13) § 14 Abs. 5 und § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (14) § 30 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2010 tritt mit 31. Dezember 2010 in Kraft.
 (15) Die §§ 6 Abs. 2 zweiter Satz und 55 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2010 treten mit 1. Jänner 2011 in Kraft.
+(16) § 29 Abs. 1, § 30 Abs. 2 Z 5 und Abs. 3 Z 3, 4 und 7 sowie § 31 Abs. 1 Z 3a und 4 und § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2011 treten mit 1. September 2011 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40120653","since":"2010-08-19"} -->
+<!-- {"label":"Art. 1","id":"NOR40131014","since":"2011-08-02"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 72/2010, zu § 30, BGBl. I Nr. 100/2002)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/111/EG des Europäischen Parlaments und des Rates vom 16. September 2009 zur Änderung der Richtlinien 2006/48/EG, 2006/49/EG und 2007/64/EG hinsichtlich Zentralorganisationen zugeordneter Banken, bestimmter Eigenmittelbestandteile, Großkredite, Aufsichtsregelungen und Krisenmanagement (ABl. Nr. L 302 vom 17.11.2009, S. 97) sowie der Richtlinie 2009/83/EG der Kommission vom 27. Juli 2009 zur Änderung bestimmter Anhänge der Richtlinie 2006/48/EG des Europäischen Parlaments und des Rates mit technischen Bestimmungen über das Risikomanagement (ABl. Nr. L 196 vom 28.07.2009, S. 14) und der Richtlinie 2009/27/EG der Kommission vom 7. April 2009 zur Änderung bestimmter Anhänge der Richtlinie 2006/49/EG des Europäischen Parlaments und des Rates hinsichtlich technischer Vorschriften für das Risikomanagement (ABl. Nr. L 94 vom 08.04.2009, S. 97).
+**(Anm.: aus BGBl. I Nr. 77/2011, zu den §§ 29 – 31 und 44, BGBl. I Nr. 100/2002)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061645","since":"2004-12-31"} -->
