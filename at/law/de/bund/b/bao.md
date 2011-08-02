@@ -1516,6 +1516,17 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (5) Differenzbeträge zu Gunsten des Abgabepflichtigen sind nur insoweit zu verzinsen (Gutschriftszinsen), als die nach Abs. 1 gegenüberzustellenden Beträge entrichtet sind.
 (6) Auf Antrag des Abgabepflichtigen sind Anspruchszinsen insoweit herabzusetzen bzw. nicht festzusetzen, als der Differenzbetrag (Abs. 1) Folge eines rückwirkenden Ereignisses (§ 295a) ist und die Zinsen die Zeit vor Eintritt des Ereignisses betreffen.
 
+## § 205a
+<!-- {"label":"§ 205a","id":"NOR40130707","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+
+§ 205a. (1) Soweit eine bereits entrichtete Abgabenschuldigkeit, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Berufung abhängt, als Folge der Berufung herabgesetzt wird, sind auf Antrag des Abgabepflichtigen Zinsen für den Zeitraum ab Entrichtung bis zur Bekanntgabe des die Abgabe herabsetzenden Bescheides festzusetzen (Berufungszinsen).
+(2) Der Antrag (Abs. 1) hat zu enthalten:
+  - a) die Bezeichnung der Berufung, von deren Erledigung die Abgabenhöhe unmittelbar oder mittelbar abhängt;
+  - b) die Bezeichnung des Bescheides, mit dem die entrichtete Abgabenschuldigkeit herabgesetzt wurde;
+  - c) die für die Höhe der Bemessungsgrundlage der Zinsen maßgebenden Angaben.
+(3) Zinsen sind nur insoweit festzusetzen, als ein Bescheid in Punkten angefochten wird, in denen er von dem ihm zugrunde liegenden Anbringen abweicht oder ein Bescheid angefochten wird, dem kein Anbringen zugrunde liegt.
+(4) Die Zinsen betragen pro Jahr 2% über dem Basiszinssatz. Zinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
+
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40047419","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
@@ -1916,10 +1927,10 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 § 242. Abgabenbeträge unter 20 Euro sind nicht zu vollstrecken. Dies gilt nicht für Abgaben, die in Wertzeichen (Stempelmarken) zu entrichten sind, und für die zu diesen zu erhebenden Nebenansprüche.
 
 ## § 242a
-<!-- {"label":"§ 242a","id":"NOR40124287","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 242a","id":"NOR40130711","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 242a. (1) Für Gemeindeabgaben gilt Folgendes: Abweichend von § 242 erster Satz sind Abgabenbeträge unter fünf Euro nicht zu vollstrecken.
-(2) Für Landes- und Gemeindeabgaben gilt Folgendes: Guthaben (§ 215) unter fünf Euro sind nicht zurückzuzahlen.
+(2) Für Landes- und Gemeindeabgaben gilt Folgendes: Guthaben (§ 215) unter fünf Euro sind nicht zurückzuzahlen. Dies gilt sinngemäß für Rückzahlungen gemäß § 240 Abs. 3 und § 241.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR40032009","since":"2003-01-01","amended_by":"BGBl. I Nr. 97/2002"} -->
@@ -2537,7 +2548,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40124288","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 323","id":"NOR40130714","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2573,6 +2584,9 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (26) § 14 Abs. 2 tritt mit 1. Juli 2010 in Kraft. § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 ist anzuwenden, wenn das Insolvenzverfahren nach dem 30. Juni 2010 eröffnet wurde. Davon unberührt ist § 14 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 58/2010 für Insolvenzverfahren, die vor dem 1. Juli eröffnet werden, anzuwenden.
 (27) Die §§ 207 Abs. 2 und 209 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2010 sind erstmals auf Abgaben anzuwenden, für die der Abgabenanspruch nach dem 31. Dezember 2002 entstanden ist.
 (28) § 240 Abs. 2 ist letztmalig für Anträge auf Erstattung mit Ablauf des 31. Dezembers 2011 anzuwenden.
+(29) § 205a in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, tritt mit 1. Jänner 2012 in Kraft und ist erstmals für ab diesem Zeitpunkt erfolgte Abgabenherabsetzungen anwendbar, wobei vor Inkrafttreten erfolgte Entrichtungen für die Verzinsung nur für Zeiträume ab Inkrafttreten zu berücksichtigen sind.
+(30) Die §§ 3 Abs. 2 lit. b, 201 Abs. 3 und 205b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. Jänner 2012 in Kraft.
+(31) Die §§ 208 Abs. 1 lit. f, 209a Abs. 4, 282 Abs. 3, 293c und 295 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. September 2011 in Kraft.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
