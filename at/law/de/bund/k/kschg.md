@@ -631,7 +631,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40127793","since":"2011-04-29","amended_by":"BGBl. I Nr. 22/2011"} -->
+<!-- {"label":"§ 41a","id":"NOR40130697","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -661,6 +661,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (23) § 5h Abs. 1 und § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 treten am 11. Juni 2010 in Kraft. § 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2010 tritt am 11. Juni 2010 in Kraft und ist auf Verträge anzuwenden, die nach dem 10. Juni 2010 geschlossen werden. Die §§ 12a, 13 (Anm.: die Aufhebung des § 13 wurde nicht ausdrücklich angeordnet), 16 bis 25 und 26c treten mit Ablauf des 10. Juni 2010 außer Kraft, sind jedoch weiterhin auf vor dem 11. Juni 2010 geschlossene Verträge anzuwenden.
 (24) § 5e Abs. 4 und 5 sowie § 5f Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2011 treten mit 1. Mai 2011 in Kraft. Diese Bestimmungen sind auf Verträge anzuwenden, die nach dem 30. April 2011 ausgehandelt werden.
 (25) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 tritt mit 30. April 2011 in Kraft.
+(26) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2011 tritt mit 31. August 2011 in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
@@ -668,11 +669,11 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 42. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 27b Abs. 2 der Bundesminister für Finanzen, hinsichtlich des § 32 der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40123861","since":"2011-04-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40130698","since":"2011-08-02"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 107/2010, zu§ 28a, BGBl. Nr. 140/1979)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/110/EG des Europäischen Parlaments und des Rates vom 16. September 2009 über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von E-Geld-Instituten, zur Änderung der Richtlinien 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 2000/46/EG (ABl. Nr. L 267 vom 10.10.2009, S. 7).
+**(Anm.: aus BGBl. I Nr. 77/2011, zu § 28a, BGBl. Nr. 140/1979)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160237","since":"1985-01-01"} -->
