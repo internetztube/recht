@@ -175,7 +175,7 @@ Dabei darf ein höchstzulässiges Verhältnis von einem Glücksspielautomat pro 
 § 12. Nummernlotterien sind Ausspielungen, bei denen die Spielanteile durch fortlaufende Nummern gekennzeichnet sind. Die Treffer werden in einer öffentlichen Ziehung ermittelt.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40120791","since":"2010-08-19","amended_by":"BGBl. I Nr. 73/2010"} -->
+<!-- {"label":"§ 12a","id":"NOR40130724","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Elektronische Lotterien, Bingo und Keno**
 § 12a. (1) Elektronische Lotterien sind Ausspielungen, bei denen die Spielteilnahme unmittelbar durch den Spieler über elektronische Medien erfolgt und die Entscheidung über das Spielergebnis zentralseitig herbeigeführt sowie über elektronische Medien zur Verfügung gestellt wird. Auf den Konzessionär gemäß § 14 Abs. 1 sind bei der Durchführung von elektronischen Lotterien die Bestimmungen des § 25 Abs. 6 bis 8 und des § 25a über die Geldwäschevorbeugung sinngemäß anzuwenden.
@@ -186,7 +186,7 @@ Dabei darf ein höchstzulässiges Verhältnis von einem Glücksspielautomat pro 
 - 4. Zwischen den anderen VLT-Outlets muss ein Mindestabstand von 100 Metern Gehweg bestehen.
 Die Einwohnerzahl der Gemeinden richtet sich dabei nach dem von der Bundesanstalt Statistik Österreich kundgemachten Ergebnis der letzten Volkszählung im Zeitpunkt der Erstbewilligung.
 (3) Für Ausspielungen mit Video Lotterie Terminals gelten die Bestimmungen des § 5 Abs. 3 bis 6 über den Spielerschutz und die Bestimmungen der § 27 Abs. 1, 3 und 4 über die Arbeitnehmer eines Konzessionärs sinngemäß. Für die Spielteilnehmer müssen Spielbeschreibungen aller Spiele der VLT jederzeit in deutscher Sprache ersichtlich gemacht werden. In VLT-Outlets dürfen keine anderen Glücksspiele als solche des Konzessionärs im Sinne des § 14 angeboten werden.
-(4) Video Lotterie Terminals sind verpflichtend an die Bundesrechenzentrum GmbH elektronisch anzubinden. Der Bundesminister für Finanzen kann im Wege einer Verordnung den Zeitpunkt dieser Anbindung festlegen. Darüber hinaus kann der Bundesminister für Finanzen zu den Details der elektronischen Anbindung und den zu übermittelnden Datensätzen in dieser Verordnung Mindeststandards festsetzen, wobei auch der Zugriff der Behörde auf einzelne Video Lotterie Terminals zu regeln ist. Die für die Errichtung auf 10 Jahre verteilten Kosten sowie die Kosten für den laufenden Betrieb des Datenrechenzentrums sind vom Bundesminister für Finanzen dem Konzessionär auf Grundlage einer durchzuführenden Abrechnung über die durch ihn verursachten Kosten jährlich bescheidmäßig vorzuschreiben. Im Rahmen des laufenden Betriebs des Datenrechenzentrums kann der Bundesminister für Finanzen ferner jederzeit eine technische Überprüfung von Video Lotterie Terminals, der über diese laufende Software sowie deren zentraler Vernetzung vornehmen oder die Vorlage eines unabhängigen technischen Gutachtens über die Einhaltung der glücksspielrechtlichen Bestimmungen verlangen. Mit der Errichtung des Datenrechenzentrums und der elektronischen Anbindung sind dem Bundesminister für Finanzen Quellcodes oder Referenzprogramme der Spielprogramme der daran anzubindenden Video Lotterie Terminals gesondert vorab zu hinterlegen.
+(4) Der Bundesminister für Finanzen ist ermächtigt, durch Verordnung bau- und spieltechnische Merkmale von Video Lotterie Terminals näher zu regeln sowie Aufzeichnungs- und Aufbewahrungspflichten festzulegen. Video Lotterie Terminals sind verpflichtend an die Bundesrechenzentrum GmbH elektronisch anzubinden. Der Bundesminister für Finanzen kann im Wege einer Verordnung den Zeitpunkt dieser Anbindung festlegen. Darüber hinaus kann der Bundesminister für Finanzen zu den Details der elektronischen Anbindung und den zu übermittelnden Datensätzen in dieser Verordnung Mindeststandards festsetzen, wobei auch der Zugriff der Behörde auf einzelne Video Lotterie Terminals zu regeln ist. Die für die Errichtung auf 10 Jahre verteilten Kosten sowie die Kosten für den laufenden Betrieb des Datenrechenzentrums sind vom Bundesminister für Finanzen dem Konzessionär auf Grundlage einer durchzuführenden Abrechnung über die durch ihn verursachten Kosten jährlich bescheidmäßig vorzuschreiben. Im Rahmen des laufenden Betriebs des Datenrechenzentrums kann der Bundesminister für Finanzen ferner jederzeit eine technische Überprüfung von Video Lotterie Terminals, der über diese laufende Software sowie deren zentraler Vernetzung vornehmen oder die Vorlage eines unabhängigen technischen Gutachtens über die Einhaltung der glücksspielrechtlichen Bestimmungen verlangen. Mit der Errichtung des Datenrechenzentrums und der elektronischen Anbindung sind dem Bundesminister für Finanzen Quellcodes oder Referenzprogramme der Spielprogramme der daran anzubindenden Video Lotterie Terminals gesondert vorab zu hinterlegen.
 
 ## § 12b
 <!-- {"label":"§ 12b","id":"NOR12055881","since":"1997-10-01","amended_by":"BGBl. I Nr. 69/1997"} -->
@@ -761,7 +761,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (3) Glücksspiele im Rahmen von Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung (Einsatz) unterliegen einer Glücksspielabgabe von 5 vH der in Aussicht gestellten vermögenswerten Leistung (Gewinn).
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40124352","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 59","id":"NOR40130726","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Entstehung und Entrichtung der Abgabenschuld**
 § 59. (1) Die Abgabenschuld entsteht in den Fällen der §§ 57 und 58:
@@ -778,21 +778,22 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 - b) bei Ausspielungen mit Glücksspielautomaten derjenige, der die Aufstellung eines Glücksspielautomaten in seinem Verfügungsbereich erlaubt sowie andere am Glücksspielautomaten umsatz- oder erfolgsbeteiligte Unternehmer sowie ein etwaiger gesonderter Veranstalter der Ausspielung und der Vermittler (Abs. 5).
 (5) Als Vermittlung gelten jedenfalls die Annahme und die Weiterleitung von Spieleinsätzen oder –gewinnen sowie die Mitwirkung am Zustandekommen des Glücksspielvertrages auf andere Art und Weise.
 (6) Für die Bewertung von Waren und geldwerten Leistungen in den Fällen der §§ 57 und 58 gelten die Vorschriften des Bewertungsgesetzes 1955 mit der Maßgabe, dass bedingte Leistungen und Lasten als unbedingte, betagte Leistungen und Lasten als sofort fällige zu behandeln sind und dass bei wiederkehrenden Leistungen die Anwendung der Bestimmungen des § 15 Abs. 1 über den Abzug der Zwischenzinsen unter Berücksichtigung von Zinseszinsen und des § 16 Abs. 3 des Bewertungsgesetzes 1955 ausgeschlossen ist.
+(7) Bloße entgeltliche Veröffentlichungen (§ 26 Mediengesetz) im Zusammenhang mit Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung (§ 58 Abs. 3) gelten weder als Veranstaltung einer Ausspielung durch den Medieninhaber (Abs. 2 Z 1) noch als Ausspielung im Verfügungsbereich des Medieninhabers (Abs. 4 lit. a), wenn der Medieninhaber nicht selbst als (Mit-) Veranstalter auftritt.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40124354","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 59a","id":"NOR40130727","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 59a. (1) Für Konzessionserteilungen nach diesem Bundesgesetz sind nach Maßgabe der folgenden Bestimmungen Gebühren zu entrichten. Die Gebühr beträgt
 - 1. 10 000 Euro für Anträge auf Konzessionserteilung nach den §§ 14, 21 und 22 sowie
 - 2. 100 000 Euro für die Erteilung einer Konzession nach den §§ 14, 21 und 22.
 (2) Die Gebührenschuld entsteht im Fall des Abs. 1 Z 1 im Zeitpunkt der Überreichung des Antrages auf Konzessionserteilung im Zuge einer Teilnahme an der Interessentensuche, im Falle des Abs. 1 Z 2 im Zeitpunkt der Zustellung des Konzessionsbescheids.
 (3) Die Gebühren sind unter Angabe des Verwendungszwecks durch Überweisung auf ein entsprechendes Konto des Finanzamtes für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Die Entrichtung der Gebühr ist im Fall des Abs. 1 Z 1 durch einen von einer Post-Geschäftsstelle oder einem Kreditinstitut bestätigten Zahlungsbeleg in Urschrift nachzuweisen und dieser Beleg ist der Eingabe anzuschließen.
-(4) Im Übrigen gelten für die Gebühren die Bestimmungen des Gebührengesetzes 1957 über Eingaben und amtliche Ausfertigungen mit Ausnahme der §§ 9, 11 Abs. 1 Z 1 und Z 2 und 14 sowie die §§ 203 und 241 Abs. 2 und 3 der Bundesabgabenverordnung.
+(4) Im Übrigen gelten für die Gebühren die Bestimmungen des Gebührengesetzes 1957 über Eingaben und amtliche Ausfertigungen mit Ausnahme der §§ 9, 11 Abs. 1 Z 1 und Z 2 und 14 sowie die §§ 203 und 241 Abs. 2 und 3 der Bundesabgabenordnung.
 (5) Die Gebühr nach Abs. 1 Z 2 ist in den Spruch des Konzessionsbescheides aufzunehmen. Sie ist zu erstatten, wenn der Konzessionsbescheid infolge eines Rechtsmittels gegen das Konzessionierungsverfahren aufgehoben wird.
 (6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in erster Instanz zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40124353","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 60","id":"NOR40130728","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -828,6 +829,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (26) Auf Betriebsräumlichkeiten von Konzessionären oder Bewilligungsinhabern nach den §§ 5, 14, 21 und 22 finden die Bestimmungen für Gastronomiebetriebe unter der Voraussetzung Anwendung, dass diese Konzessionäre oder Bewilligungsinhaber oder deren Vertragspartner eine aufrechte Gastgewerberechtigung nach § 111 Abs. 1 der Gewerbeordung 1994 (GewO), BGBl. Nr. 194/1994 in der geltenden Fassung haben und für die betroffenen Betriebsräumlichkeiten eine aufrechte Betriebsanlagengenehmigung für die Ausübung dieser Gewerbeberechtigung vorliegt.
 (27) Dem Bundesministerium für Finanzen sind zur Überwachung der Einhaltung der Bestimmungen des Glücksspielgesetzes von den zuständigen Landesbehörden die Standortbewilligungen für Glücksspielautomaten nach § 4 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 73/2010 in geeigneter elektronischer Form zu übermitteln.
 (28) Die Änderungen in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten am Tag nach der Kundmachung dieses Bundesgesetzes in Kraft.
+(29) § 58 Abs. 3 und § 59 Abs. 1 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. September 2011 in Kraft und sind auf Glücksspiele im Rahmen von Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung gemäß § 2 Abs. 1 Z 2 (Einsatz) anzuwenden, deren Spielvertrag ab dem 1. September 2011 zustande kommt.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40119852","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
