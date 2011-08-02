@@ -428,7 +428,7 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 § 43. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 37 der Bundesminister für Justiz betraut, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40124280","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 44","id":"NOR40130322","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
@@ -436,14 +436,15 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 (3) § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2006 tritt mit 1. Juli 2007 in Kraft. Die Anlage C in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2006 tritt mit 1. Jänner 2007 in Kraft.
 (4) § 7 Abs. 1, § 13 Abs. 3, § 14 Abs. 3, § 15 Abs. 2, § 19, § 22 Abs. 4, § 23 Abs. 3 (Anm.: richtig: § 23 Abs. 2), § 36 Abs. 1, § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2008 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) § 34 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 tritt mit 1. Jänner 2010 in Kraft. Die Anzeigen gemäß § 34 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 können bis zum 30. Juni 2010 auch gemäß Immobilien-Investmentfondsgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2008 rechtsgültig erfüllt werden.
-(6) § 40 und § 42 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Oktober 2011 in Kraft. Davon abweichend gilt § 40 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, erstmals für nach dem 31. Dezember 2010 angeschaffte Anteilscheine; für bis zum 31. Dezember 2010 angeschaffte Anteilscheine gilt weiterhin § 40 Abs. 3 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010. § 42 Abs. 2 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, ist letztmalig bei der Veranlagung 2011 insoweit anzuwenden, als Ausschüttungen oder ausschüttungsgleiche Erträge vor dem 1. Oktober 2011 zufließen oder als zugeflossen gelten.
+(6) § 40 und § 42 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. April 2012 in Kraft. Davon abweichend gilt § 40 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, erstmals für nach dem 31. Dezember 2010 angeschaffte Anteilscheine; für bis zum 31. Dezember 2010 angeschaffte Anteilscheine gilt weiterhin § 40 Abs. 3 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010. § 42 Abs. 2 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, ist letztmalig bei der Veranlagung 2012 insoweit anzuwenden, als Ausschüttungen oder ausschüttungsgleiche Erträge vor dem 1. April 2012 zufließen oder als zugeflossen gelten.
+(7) § 3 Abs. 2 und 3 Z 1, § 6 Abs. 6, § 11 Abs. 4, § 32 Abs. 1 Z 3 und Abs. 2, § 33 Abs. 3 Z 1, § 34 Abs. 2 Z 8 und Abs. 5 und § 38 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2010 treten mit 1. September 2011 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40097993","since":"2008-05-08"} -->
+<!-- {"label":"Art. 1","id":"NOR40130323","since":"2011-08-02"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 69/2008, zu den §§ 7, 15, 19, 22, 36 und 38, BGBl. I Nr. 80/2003)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/16/EG der Europäischen Kommission zur Durchführung der Richtlinie 85/611/EG des Rates (ABl. Nr. L 375 vom 31.12.1985, S. 3) zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) in der Fassung der Richtlinie 2005/1/EG des Europäischen Parlaments und des Rates (ABl. Nr. L 79 vom 24.03.2005, S. 9) im Hinblick auf die Erläuterung gewisser Definitionen (ABl. Nr. L 79 vom 20.03.2007, S. 11).
+**(Anm.: aus BGBl. I Nr. 77/2011, zu §§ 3, 6, 11, 32, 33, 34 und 38, BGBl. I Nr. 80/2003)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40043720","since":"2003-09-01"} -->
