@@ -152,7 +152,7 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (4) Die Ahndung der Verwaltungsübertretungen richtet sich nach dem Verwaltungsstrafgesetz 1991.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40105892","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40130731","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Inkrafttreten**
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
@@ -165,6 +165,7 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (8) § 3 Abs. 4, § 6, § 7 Abs. 2 und § 8 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 sind erstmals für den Monat Oktober 2004 anzuwenden. § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2004 ist erstmals auf Steuererklärungen für das Kalenderjahr 2005 anzuwenden.
 (9) § 10 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
 (10) § 2 lit. a und § 5 Abs. 1 lit. a jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Jänner 2010 in Kraft.
+(11) § 5 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011 tritt mit 1. Jänner 2012 in Kraft. § 5 Abs. 2 lit. c in der Fassung vor dem Bundesgesetz BGBl. I Nr. 76/2011 ist weiterhin anzuwenden, wenn die Bestimmung des § 124b Z 195 des Einkommensteuergesetzes 1988 für Bezüge nach § 3 Abs. 1 Z 10 des Einkommensteuergesetzes 1988 zur Anwendung kommt.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
