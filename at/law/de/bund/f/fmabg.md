@@ -21,9 +21,9 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40123846","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40130255","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
 
-§ 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz - BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz - SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Investmentfondsgesetz, BGBl. Nr. 532/1993 Art. II, im Depotgesetz, BGBl. Nr. 424/1969, im Beteiligungsfondsgesetz, BGBl. Nr. 111/1982, im E-Geldgesetz 2010, BGBl. I Nr. 107/2010 im Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz, BGBl. I Nr. 100/2002, im Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Zahlungsdienstegesetz - ZaDiG, BGBl. I Nr. 66/2009 geregelt und der FMA zugewiesen sind.
+§ 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Bankwesengesetz - BWG, BGBl. Nr. 532/1993 Art. I, im Sparkassengesetz - SpG, BGBl. Nr. 64/1979, im Bausparkassengesetz - BSpG, BGBl. Nr. 532/1993 Art. III, in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574, im Hypothekenbankgesetz, dRGBL 1899 S 375, im Pfandbriefgesetz, dRGBl. 1927 I S 492, im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905, im Investmentfondsgesetz 2011, BGBl. I Nr. 77/2011 Art. II, im Depotgesetz, BGBl. Nr. 424/1969, im Beteiligungsfondsgesetz, BGBl. Nr. 111/1982, im E-Geldgesetz 2010, BGBl. I Nr. 107/2010 im Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz, BGBl. I Nr. 100/2002, im Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, und im Zahlungsdienstegesetz - ZaDiG, BGBl. I Nr. 66/2009 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Versicherungsaufsichtsgesetz - VAG, BGBl. Nr. 569/1978, im Kraftfahrzeug-Haftpflichtversicherungsgesetz 1994, BGBl. Nr. 651/1994, im Bundesgesetz über die Entschädigung von Verkehrsopfern (Verkehrsopfer-Entschädigungsgesetz – VOEG), BGBl. I Nr. 37/2007, im Bundesgesetz über die zivilrechtliche Haftung für Schäden durch Radioaktivität (Atomhaftungsgesetz 1999, AtomHG 1999), BGBl. I Nr. 170/1998 und im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, im Börsegesetz 1989 - BörseG, BGBl. Nr. 555/1989, im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004, im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010 und im Kapitalmarktgesetz, BGBl. Nr. 625/1991, geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die im Pensionskassengesetz - PKG, BGBl. Nr. 281/1990, und im Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, geregelt und der FMA zugewiesen sind.
@@ -249,11 +249,30 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 (5) Die Finanzprokuratur kann die FMA über deren Ersuchen entgeltlich vertreten.
 (6) Die Oesterreichische Nationalbank kann sich zur Vornahme der ihr gemeinschaftsrechtlich übertragenen, in den Aufgabenbereich des Europäischen Systems der Zentralbanken (ESZB) fallenden Überprüfungen im Einvernehmen mit der FMA auch der Prüforgane der FMA bedienen, wenn hierdurch das Verfahren wesentlich vereinfacht oder beschleunigt wird oder wenn dies im Interesse der Zweckmäßigkeit, Einfachheit, Raschheit oder Kostenersparnis gelegen ist.
 
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40130260","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
+
+**Zusammenarbeit mit der Europäischen Aufsichtsbehörde**
+§ 21a. (1) Die FMA ist zur umfassenden wechselseitigen Zusammenarbeit mit
+- 1. der Europäischen Bankaufsichtsbehörde – EBA (Verordnung (EU) Nr. 1093/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäischen Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 12),
+- 2. der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 84) und
+- 3. der Europäischen Versicherungsaufsichtsbehörde – EIOPA (Verordnung (EU) Nr. 1094/2010 vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/79/EG der Kommission – ABl. Nr. L 331 vom 15.12.2010, S. 48) und
+- 4. den anderen Teilnehmern des Europäischen Finanzaufsichtssystems – ESFS (Art. 1 Abs. 3 der Verordnung (EU) Nr. 1092/2010 vom 24. November 2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken)
+berechtigt und verpflichtet.
+(2) Für die Zwecke des Abs. 1 hat die FMA den Teilnehmern des ESFS auf Anfrage alle Informationen zur Verfügung zu stellen, die zur Wahrnehmung der Aufgaben im Rahmen des ESFS erforderlich sind. Die FMA kann für die Zwecke der Zusammenarbeit nach diesem Absatz oder gemäß der Verordnung (EU) Nr. 1092/2010 von ihren Befugnissen auch ausschließlich für die Zwecke einer solchen Zusammenarbeit Gebrauch machen; dies auch dann, wenn die Verhaltensweise, die Gegenstand der Ermittlung ist, nicht gegen eine in Österreich geltende Vorschrift verstößt.
+
+## § 21b
+<!-- {"label":"§ 21b","id":"NOR40130261","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
+
+**Einschränkung der Rechtskraft von Bescheiden der FMA**
+§ 21b. (1) Sobald eine Europäische Aufsichtsbehörde einen Beschluss gemäß Art. 17 Abs. 6, 18 Abs. 4 oder 19 Abs. 4. der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 erlässt, der direkt an ein Finanzinstitut im Sinne der Art. 17, 18 oder 19 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 gerichtet ist, treten in diesem Zeitpunkt in der gleichen Sache erlassene Bescheide der FMA insoweit außer Kraft.
+(2) Insofern die FMA eine Empfehlung, eine Aufforderung oder einen Beschluss der Europäischen Aufsichtsbehörde oder der Europäischen Kommission gemäß Art. 17, 18 oder 19 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befolgt, kann sie den Bescheid abweichend von § 68 Abs. 3 AVG unter den in Art. 17, 18 oder 19 vorgesehenen Voraussetzungen auch zum Nachteil der Partei oder von Beteiligten abändern.
+
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40020508","since":"2002-04-01"} -->
+<!-- {"label":"§ 22","id":"NOR40130258","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **Verfahrensbestimmungen**
-§ 22. (1) Die FMA ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Das Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, findet, soweit sich aus Abs. 2 nichts anderes ergibt, Anwendung.
+§ 22. (1) Die FMA ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Weiters ist die FMA zur Vollstreckung sämtlicher Entscheidungen, ausgenommen Verwaltungsstrafen, der Teilnehmer des ESFS im Rahmen jeweils des Art. 28 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befugt. Das Verwaltungsvollstreckungsgesetz 1991 – VVG, BGBl. Nr. 53, ist, soweit sich aus Abs. 2 nichts anderes ergibt, anzuwenden.
 (2) Gegen Bescheide der FMA ist, ausgenommen im Verwaltungsstrafverfahren, keine Berufung zulässig.
 (3) Verordnungen der FMA sind im Bundesgesetzblatt kundzumachen.
 (4) Die FMA hat Unterlagen und Aufzeichnungen von allgemeiner oder grundsätzlicher Bedeutung dauernd aufzubewahren. Der dauernden Aufbewahrungspflicht unterliegen jedenfalls die von ihr erlassenen Bescheide. Sonstige Unterlagen und Aufzeichnungen sind mindestens sieben Jahre aufzubewahren; diese Frist beginnt mit Ablauf des Kalenderjahres, in dem
@@ -403,7 +422,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40130259","since":"2011-07-28","amended_by":"BGBl. I Nr. 50/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40130262","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -424,6 +443,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (17) Die Überschrift vor § 22b, § 22b und § 22c in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2010 treten mit 1. Juli 2010 in Kraft.
 (18) § 2 Abs. 1 und 2, § 22b Abs. 1, § 22c und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 treten mit 30. April 2011 in Kraft.
 (19) § 18 Abs. 1 sowie § 19 Abs. 1, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2011 treten mit 1. August 2011 in Kraft. § 19 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2011 tritt mit 1. Jänner 2012 in Kraft.
+(20) Die §§ 2 Abs. 1, 21a, 21b und 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2011 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
@@ -434,8 +454,8 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40123853","since":"2011-04-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40130264","since":"2011-08-02"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 107/2010, zu den §§ 2, 22b, 22c und 22d, BGBl. I Nr. 97/2001)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/110/EG des Europäischen Parlaments und des Rates vom 16. September 2009 über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von E-Geld-Instituten, zur Änderung der Richtlinien 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 2000/46/EG (ABl. Nr. L 267 vom 10.10.2009, S. 7).
+**(Anm.: aus BGBl. I Nr. 77/2011, zu den §§ 2, 21a, 21b und 22, BGBl. I Nr. 97/2001)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
