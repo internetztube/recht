@@ -13,7 +13,7 @@ language_status: "official"
 # Umsatzsteuergesetz 1994 – Anhang (Binnenmarkt)
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40118939","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"Art. 1","id":"NOR40130995","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Innergemeinschaftlicher Erwerb**
 Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb im Inland gegen Entgelt.
@@ -44,7 +44,7 @@ Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in
   - b) ein Unternehmer, der den Gegenstand zur Ausführung von Umsätzen verwendet, für die die Steuer nach den Durchschnittssätzen des § 22 festgesetzt ist, oder
   - c) eine juristische Person, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt, und
 - 2. der Gesamtbetrag der Entgelte für Erwerbe im Sinne des Abs. 2 Z 1 und des Abs. 3 hat den Betrag von 11 000 Euro im vorangegangenen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen (Erwerbsschwelle); ab dem Entgelt für den Erwerb, mit dem im laufenden Jahr die Erwerbsschwelle überstiegen wird, unterliegt der Erwerb der Besteuerung. In die Erwerbsschwelle sind die Entgelte für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren nicht einzubeziehen.
-(5) Der Erwerber kann auf die Anwendung des Abs. 4 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, schriftlich zu erklären und bindet den Erwerber mindestens für zwei Kalenderjahre. Die Erklärung kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
+(5) Der Erwerber kann auf die Anwendung des Abs. 4 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, schriftlich zu erklären. Als Verzicht gilt auch die Verwendung einer aufgrund eines Antrags gemäß Art. 28 Abs. 1 zweiter Satz erteilten Umsatzsteuer-Identifikationsnummer gegenüber dem Lieferer beim Erwerb von Gegenständen aus dem übrigen Unionsgebiet. Ein Verzicht bindet den Erwerber mindestens für zwei Kalenderjahre und kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
 (6) Abs. 4 gilt nicht für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren. Verbrauchsteuerpflichtige Waren im Sinne dieses Gesetzes sind Alkohol und alkoholische Getränke, Tabakwaren sowie Energieerzeugnisse, jeweils im Sinne der geltenden Gemeinschaftsvorschriften, nicht jedoch Gas, das über ein Erdgasnetz im Gebiet der Gemeinschaft oder jedes an ein solches Netz angeschlossenes Netz geliefert wird.
 Erwerb neuer Fahrzeuge
 (7) Der Erwerb eines neuen Fahrzeugs durch einen Erwerber, der nicht zu den in Abs. 2 Z 2 genannten Personen gehört, ist unter den Voraussetzungen des Abs. 2 Z 1 innergemeinschaftlicher Erwerb.
