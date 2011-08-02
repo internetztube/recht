@@ -1066,7 +1066,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40124774","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 55","id":"NOR40130717","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1102,6 +1102,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
   - g) §§ 2 Abs. 1 lit. b, c, e, g, h, i, j und k sowie 6 Abs. 2 lit. a, c, d, f, g, h, i und j treten mit 1. Juli 2011 in Kraft.
   - h) §§ 30g Abs. 1 und 30k Abs. 1 treten mit 1. September 2011 in Kraft.
   - i) § 8 Abs. 8 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf den September 2011 anzuwenden.
+(18) § 41 Abs. 4 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011 tritt mit 1. Jänner 2012 in Kraft. § 41 Abs. 4 lit. c in der Fassung vor dem Bundesgesetz BGBl. I Nr. 76/2011 ist weiterhin anzuwenden, wenn die Bestimmung des § 124b Z 195 des Einkommensteuergesetzes 1988 für Bezüge nach § 3 Abs. 1 Z 10 des Einkommensteuergesetzes 1988 zur Anwendung kommt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
