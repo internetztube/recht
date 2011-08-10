@@ -25,7 +25,7 @@ language_status: "official"
 (3) Die Einfahrt in die Seitenarme auf der österreichischen Seite der Grenzstrecke des Inn bei Fluss-km 55,400 und Fluss-km 39,000 ist verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40053460","since":"2004-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40131117","since":"2011-08-10","amended_by":"BGBl. II Nr. 253/2011"} -->
 
 **Ausnahmen vom Fahrverbot**
 § 2. Das Fahrverbot gemäß § 1 Abs. 1 gilt nicht für
@@ -33,7 +33,8 @@ language_status: "official"
 - 2. Motorfahrzeuge mit einer Antriebsleistung bis 4,4 kW, die eingesetzt werden
   - a. von Jagd- und Jagdausübungsberechtigten bei der erlaubten Ausübung der Jagd oder von Fischereiberechtigten bei der Bewirtschaftung des Fischereirechtes,
   - b. von Jagdschutzorganen, Fischereischutzorganen oder hiezu beauftragten Naturwacheorganen,
-- 3. Motorfahrzeuge, die ausschließlich mit einem durch Akkumulatoren gespeisten elektrischen Maschinenantrieb mit einer Antriebsleistung bis 600 W ausgestattet sind.
+- 3. Motorfahrzeuge, die ausschließlich mit einem durch Akkumulatoren gespeisten elektrischen Maschinenantrieb mit einer Antriebsleistung bis 600 W ausgestattet sind,
+- 4. Fahrzeuge und Schwimmkörper, die im Rahmen von behördlich bewilligten Veranstaltungen gemäß § 64 der Seen- und Fluss-Verkehrsordnung, BGBl. Nr. 42/1990 in der jeweils geltenden Fassung, eingesetzt werden, sofern die Bewilligung im Einvernehmen mit der für die schifffahrtspolizeiliche Verkehrsregelung zuständigen Behörde der Bundesrepublik Deutschland erteilt wurde.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40053461","since":"2004-07-01"} -->
