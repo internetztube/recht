@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40128991","since":"2011-05-24","amended_by":"BGBl. II Nr. 163/2011"} -->
+<!-- {"label":"Art. 1","id":"NOR40131125","since":"2011-08-11","amended_by":"BGBl. II Nr. 255/2011"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -320,10 +320,6 @@ language_status: "official"
 | (Drogenambulanz) |
 | Innrain 66a |
 | 6020 Innsbruck |
-| Verein B.I.T. – Begleitung, Integration, Toleranz |
-| Verein zur Hilfe der Suchtkranken und deren Eltern |
-| Kirchgasse 6 |
-| 6111 Volders |
 | Stationäres Betreuungsangebot |
 | Haus am Seespitz |
 | Kurzzeittherapie für Drogenabhängige |
@@ -331,7 +327,7 @@ language_status: "official"
 | Psychiatrisches Krankenhaus des Landes Tirol |
 | Drogenentzugsstation B3 |
 | Thurnfeldgasse 14 |
-| 6060 Hall in Tirol |
+| 6060 Hall in Tirol“ |
 - 8. in Vorarlberg:
 Ambulantes Betreuungsangebot
 Clean Bludenz
