@@ -51,7 +51,8 @@ language_status: "official"
 - 7. lokale Anforderungen im Hinblick auf Entlehnung, Verleihung und auf Leerverkäufe von Wertpapieren und Geldmarktinstrumenten des Fonds.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40098460","since":"2008-05-24"} -->
+<!-- {"label":"§ 4","id":"NOR40131321","since":"2011-08-18","amended_by":"BGBl. II Nr. 268/2011"} -->
 
 **Inkrafttreten**
-§ 4. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
+§ 4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(2) § 1 Abs. 1 bis 3, §§ 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 268/2011 treten am 1. September 2011 in Kraft.
