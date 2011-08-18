@@ -43,7 +43,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40111286","since":"2009-10-31","amended_by":"BGBl. II Nr. 350/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40131368","since":"2011-08-18","amended_by":"BGBl. II Nr. 273/2011"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2004 in Kraft. Sie ist auf zum Zeitpunkt ihres In-Kraft-Tretens anhängige Verwaltungsverfahren nicht anzuwenden.
 (2) Z 9, Z 51a, Z 52, Z 52a sowie die Z 73 bis 76 im 2. Teil
@@ -52,6 +52,7 @@ language_status: "official"
 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 465/2006 treten mit 1. Jänner 2007 in Kraft. Z 10 im 2. Teil 2. Abschnitt tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
 (4) Z 59 und Z 66 bis 68b im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 268/2007 treten mit 1. November 2007 in Kraft.
 (5) Z 33a bis 33e im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 350/2009 treten mit 1. November 2009 in Kraft.
+(6) Z 27 bis 32f sowie Z 33f bis 33k im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 273/2011 treten mit 1. September 2011 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40111288","since":"2009-11-01","amended_by":"BGBl. II Nr. 350/2009"} -->
