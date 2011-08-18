@@ -30,7 +30,8 @@ language_status: "official"
 § 2. Die Incoming-Plattform ist eine webbasierende Applikation der FMA und OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40118910","since":"2010-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40131333","since":"2011-08-18","amended_by":"BGBl. II Nr. 274/2011"} -->
 
 **In-Kraft-Treten**
-§ 3. Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
+§ 3. (1) Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
+(2) § 1 Z 3, 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 274/2011 treten mit 1. September 2011 in Kraft.
