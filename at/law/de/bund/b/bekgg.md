@@ -19,11 +19,11 @@ language_status: "official"
 § 1. Religiöse Bekenntnisgemeinschaften im Sinne dieses Bundesgesetzes sind Vereinigungen von Anhängern einer Religion, die gesetzlich nicht anerkannt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12127739","since":"1998-01-10"} -->
+<!-- {"label":"§ 2","id":"NOR40129894","since":"2011-08-19","amended_by":"BGBl. I Nr. 78/2011"} -->
 
 **Erwerb der Rechtspersönlichkeit für eine religiöse Bekenntnisgemeinschaft**
-§ 2. (1) Religiöse Bekenntnisgemeinschaften erwerben die Rechtspersönlichkeit nach diesem Bundesgesetz durch Antrag beim Bundesminister für Unterricht und kulturelle Angelegenheiten nach Ablauf einer Frist von sechs Monaten nach dem Einlangen dieses Antrages, wenn nicht innerhalb dieser Frist ein Bescheid über die Versagung der Rechtspersönlichkeit (§ 5) zugestellt worden ist.
-(2) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat das Einlangen von Anträgen gemäß Abs. 1 im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
+§ 2. (1) Religiöse Bekenntnisgemeinschaften erwerben die Rechtpersönlichkeit nach diesem Bundesgesetz auf Antrag durch Bescheid des Bundesministers für Unterricht, Kunst und Kultur. Der Lauf der Frist nach § 27 VwGG wird durch die Zeit für eine allfällige Ergänzung des Antrages und für ein allfälliges Parteiengehör vom Zeitpunkt des Absendens des Verbesserungsauftrages oder der Einladung zum Parteiengehör bis zum Einlangen der Ergänzung oder der Stellungnahme oder des Ablaufes der dafür festgestellten Frist gehemmt.
+(2) Der Bundesminister hat das Einlangen von Anträgen gemäß Abs. 1 im Internet auf einer vom Bundesministerium für den Bereich „Kultusamt“ einzurichtenden Homepage öffentlich zugänglich zu machen.
 (3) Über den Erwerb der Rechtspersönlichkeit ist ein Feststellungsbescheid zu erlassen, der den Namen der religiösen Bekenntnisgemeinschaft sowie die nach außen vertretungsbefugten Organe in allgemeiner Bezeichnung zu enthalten hat.
 (4) Mit dem Feststellungsbescheid nach Abs. 3 hat der Bundesminister für Unterricht und kulturelle Angelegenheiten die Auflösung jener Vereine zu verbinden, deren Zweck in der Verbreitung der Religionslehre der betreffenden religiösen Bekenntnisgemeinschaft besteht.
 (5) Wird eine religiöse Bekenntnisgemeinschaft unter Auflösung eines Vereines, der der Unterstützung des betreffenden religiösen Bekenntnisses dient, neu gebildet, so ist abgabenrechtlich von einem bloßen Wechsel der Rechtsform und weiterem Fortbestehen ein und desselben Steuerpflichtigen (Rechtsträgers) auszugehen.
@@ -57,13 +57,13 @@ language_status: "official"
 - 3. Bestimmungen betreffend den Rechtsübergang bei Auflösung dieses Rechtsträgers.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12127742","since":"1998-01-10"} -->
+<!-- {"label":"§ 5","id":"NOR40129895","since":"2011-08-19","amended_by":"BGBl. I Nr. 78/2011"} -->
 
 **Versagung des Erwerbs der Rechtspersönlichkeit**
 § 5. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat den Erwerb der Rechtspersönlichkeit zu versagen, wenn
 - 1. dies im Hinblick auf die Lehre oder deren Anwendung zum Schutz der in einer demokratischen Gesellschaft gegebenen Interessen der öffentlichen Sicherheit, der öffentlichen Ordnung, Gesundheit und Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist; dies ist insbesondere bei Aufforderung zu einem mit Strafe bedrohtem gesetzwidrigen Verhalten, bei einer Behinderung der psychischen Entwicklung von Heranwachsenden, bei Verletzung der psychischen Integrität und bei Anwendung psychotherapeutischer Methoden, insbesondere zum Zwecke der Glaubensvermittlung, gegeben,
 - 2. die Statuten dem § 4 nicht entsprechen.
-(2) Die Versagung der Rechtspersönlichkeit ist im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
+(2) Die Versagung der Rechtspersönlichkeit ist im Internet auf einer vom Bundesministerium für den Bereich „Kultusamt“ einzurichtenden Homepage öffentlich zugänglich zu machen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12127743","since":"1998-01-10"} -->
@@ -85,7 +85,7 @@ language_status: "official"
 (2) Gebühren anläßlich des Austrittes dürfen nicht gefordert werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12127746","since":"1998-01-10"} -->
+<!-- {"label":"§ 9","id":"NOR40129896","since":"2011-08-19","amended_by":"BGBl. I Nr. 78/2011"} -->
 
 **Beendigung der Rechtspersönlichkeit**
 § 9. (1) Die Rechtspersönlichkeit endet durch
@@ -96,7 +96,7 @@ language_status: "official"
 - 2. sie durch mindestens ein Jahr keine handlungsfähigen vertretungsbefugten Organe für den staatlichen Bereich besitzt,
 - 3. bei Vorliegen der Voraussetzungen für eine Versagung der Rechtspersönlichkeit gemäß § 5, sofern trotz Aufforderung zur Abstellung des Aberkennungsgrundes dieser fortbesteht, oder
 - 4. bei statutenwidrigem Verhalten, sofern trotz Aufforderung zur Abstellung dieses fortbesteht.
-(3) Die Aberkennung der Rechtspersönlichkeit ist im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
+(3) Die Aberkennung der Rechtspersönlichkeit ist im Internet auf einer vom Bundesministerium für den Bereich „Kultusamt“ einzurichtenden Homepage öffentlich zugänglich zu machen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12127747","since":"1998-01-10"} -->
@@ -112,16 +112,30 @@ language_status: "official"
 (3) Auf Verlangen ist jedermann Auskunft über die Anschrift der religiösen Bekenntnisgemeinschaft und über deren nach außen vertretungsbefugten Mitglieder zu erteilen. Ferner ist auf Antrag der religiösen Bekenntnisgemeinschaft oder auch sonst von Personen oder Institutionen, die ein berechtigtes Interesse glaubhaft machen, eine Bestätigung darüber auszustellen, wer nach den vorliegenden Statuten sowie nach den Meldungen gemäß § 7 zur Vertretung nach außen befugt ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12127748","since":"1998-01-10"} -->
+<!-- {"label":"§ 11","id":"NOR40129897","since":"2011-08-19","amended_by":"BGBl. I Nr. 78/2011"} -->
 
 **Zusätzliche Voraussetzungen für eine Anerkennung nach dem Anerkennungsgesetz**
-§ 11. (1) Zusätzliche Voraussetzungen zu den im Gesetz betreffend die gesetzliche Anerkennung von Religionsgesellschaften, RGBl. Nr. 68/1874, umschriebenen Voraussetzungen sind:
-- 1. Bestand als Religionsgemeinschaft durch mindestens 20 Jahre, davon mindestens 10 Jahre als religiöse Bekenntnisgemeinschaft mit Rechtspersönlichkeit im Sinne dieses Bundesgesetzes,
-- 2. Anzahl der Angehörigen in der Höhe von mindestens 2 vT der Bevölkerung Österreichs nach der letzten Volkszählung,
-- 3. Verwendung der Einnahmen und des Vermögens für religiöse Zwecke (wozu auch in der religiösen Zielsetzung begründete gemeinnützige und mildtätige Zwecke zählen),
-- 4. positive Grundeinstellung gegenüber Gesellschaft und Staat,
-- 5. keine gesetzwidrige Störung des Verhältnisses zu den bestehenden gesetzlich anerkannten Kirchen und Religionsgesellschaften sowie sonstigen Religionsgemeinschaften.
-(2) Dieses Bundesgesetz findet auf laufende Verwaltungsverfahren auf Grund des Gesetzes betreffend die gesetzliche Anerkennung von Religionsgesellschaften Anwendung. Anträge auf Anerkennung als Religionsgesellschaft sind als Anträge gemäß § 3 zu werten, wobei der Tag des Inkrafttretens dieses Bundesgesetzes als Tag der Einbringung gilt.
+§ 11. Für eine Anerkennung müssen die nachstehend genannten Voraussetzungen zusätzlich zu den im Gesetz betreffend die gesetzliche Anerkennung von Religionsgesellschaften, RGBl. Nr. 68/1874, umschriebenen Erfordernissen, erfüllt sein.
+- 1. Die Bekenntnisgemeinschaft muss
+  - a) durch zumindest 20 Jahre in Österreich, davon 10 Jahre in organisierter Form, zumindest 5 Jahre als religiöse Bekenntnisgemeinschaft mit Rechtspersönlichkeit nach diesem Bundesgesetz bestehen oder
+  - b) organisatorisch und in der Lehre in eine international tätige Religionsgesellschaft eingebunden sein, die seit zumindest 100 Jahren besteht und in Österreich bereits in organisierter Form durch zumindest 10 Jahre tätig gewesen sein oder
+  - c) organisatorisch und in der Lehre in eine international tätige Religionsgesellschaft eingebunden sein, die seit zumindest 200 Jahren besteht, und
+  - d) über eine Anzahl an Angehörigen von mindestens 2 vT der Bevölkerung Österreichs nach der letzten Volkszählung verfügen. Wenn der Nachweis aus den Daten der Volkszählung nicht möglich ist, so hat die Bekenntnisgemeinschaft diesen in anderer geeigneter Form zu erbringen.
+- 2. Einnahmen und Vermögen dürfen ausschließlich für religiöse Zwecke, wozu auch in der religiösen Zielsetzung begründete gemeinnützige und mildtätige Zwecke zählen, verwendet werden.
+- 3. Es muss eine positive Grundeinstellung gegenüber Gesellschaft und Staat bestehen.
+- 4. Es darf keine gesetzwidrige Störung des Verhältnisses zu den bestehenden gesetzlich anerkannten Kirchen und Religionsgesellschaften sowie sonstigen Religionsgemeinschaften bestehen.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40129898","since":"2011-08-19","amended_by":"BGBl. I Nr. 78/2011"} -->
+
+**Aufhebung der Anerkennung**
+§ 11a. (1) Der Bundesminister hat die Anerkennung einer nach dem Gesetz betreffend die gesetzliche Anerkennung von Religionsgesellschaften, RGBl. Nr. 68/1874 anerkannten Religionsgesellschaft aufzuheben, wenn
+- 1. eine für die Anerkennung maßgebliche Voraussetzung nach § 11 Z. 2 bis 4, nicht oder nicht mehr vorliegt,
+- 2. die Religionsgesellschaft durch mindestens ein Jahr keine handlungsfähigen statutengemäß vertretungsbefugten Organe für den staatlichen Bereich besitzt,
+- 3. ein Untersagungsgrund für eine religiöse Bekenntnisgemeinschaft gemäß § 5 vorliegt, sofern trotz Aufforderung zur Abstellung des Aberkennungsgrundes dieser fortbesteht,
+- 4. ein statutenwidriges Verhalten trotz Aufforderung zur Abstellung fortbesteht, oder
+- 5. mit der Anerkennung verbundene Pflichten trotz Aufforderung nicht erfüllt werden.
+(2) Nach der Kundmachung der Verordnung, mit welcher die Aufhebung der Anerkennung erfolgte, ist binnen drei Werktagen ein Feststellungsbescheid über die Gründe zu erlassen, der den Namen der Religionsgesellschaft und die zuletzt zur Außenvertretung befugten Organe zu enthalten hat und an diese zuzustellen ist.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12127749","since":"1998-01-10"} -->
