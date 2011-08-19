@@ -13,18 +13,19 @@ language_status: "official"
 # Vergällung von Alkohol
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12054334","since":"1995-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40131359","since":"2011-08-19","amended_by":"BGBl. II Nr. 279/2011"} -->
 
-§ 1. Alkohol, der gemäß § 4 des Alkohol - Steuer und Monopolgesetzes 1995 zur Herstellung steuerfreier Erzeugnisse oder zu steuerbefreiten Zwecken verwendet werden soll, ist nach Maßgabe dieser Verordnung zu vergällen.
+§ 1. Alkohol, der gemäß § 4 des Alkoholsteuergesetzes zur Herstellung steuerfreier Erzeugnisse oder zu steuerbefreiten Zwecken verwendet werden soll, ist nach Maßgabe dieser Verordnung zu vergällen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054335","since":"1995-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40131360","since":"2011-08-19","amended_by":"BGBl. II Nr. 279/2011"} -->
 
-§ 2. (1) Unbeschadet der in Abs. 2 getroffenen Regelung sind zur Durchführung von Vergällungen gemäß § 17 Abs. 5 und 6 des Alkohol - Steuer und Monopolgesetz 1995 zugelassene Vergällungsmittel, die den Voraussetzungen des § 6 entsprechen, einzusetzen.
-(2) Vollständig vergällt im Sinne des § 17 Abs. 4 Alkohol - Steuer und Monopolgesetz 1995 ist Alkohol, wenn ihm
-- 1. 0,5 kg Fuselöl (Nebenprodukt der Alkoholreinigung), 0,05 kg Gasöl der Position 2710 der Kombinierten Nomenklatur im Sinne des § 1 Abs. 8 des Alkohol - Steuer und Monopolgesetzes 1995 und 1 kg Methylethylketon oder
-- 2. in Form von Vor- und Nachlauf, der als Nebenprodukt bei der Reinigung von landwirtschaftlichem Alkohol anfällt, 1 kg Fuselöl (Nebenprodukt der Alkoholreinigung), 0,01 kg Gasöl der Position 2710 der Kombinierten Nomenklatur im Sinne des § 1 Abs. 8 des Alkohol - Steuer und Monopolgesetzes 1995 und 0,2 kg Methylethylketon
+§ 2. (1) Unbeschadet der in Abs. 2 getroffenen Regelung sind zur Durchführung von Vergällungen gemäß § 17 Abs. 5 und 6 des Alkoholsteuergesetzes zugelassene Vergällungsmittel, die den Voraussetzungen des § 6 entsprechen, einzusetzen.
+(2) Vollständig vergällt im Sinne des § 17 Abs. 4 Alkoholsteuergesetz ist Alkohol, wenn ihm
+- 1. 0,5 kg Fuselöl (Nebenprodukt der Alkoholreinigung), 0,05 kg Gasöl der Position 2710 der Kombinierten Nomenklatur im Sinne des § 1 Abs. 8 des Alkoholsteuergesetzes und 1 kg Methylethylketon oder
+- 2. in Form von Vor- und Nachlauf, der als Nebenprodukt bei der Reinigung von landwirtschaftlichem Alkohol anfällt, 1 kg Fuselöl (Nebenprodukt der Alkoholreinigung), 0,01 kg Gasöl der Position 2710 der Kombinierten Nomenklatur im Sinne des § 1 Abs. 8 des Alkoholsteuergesetzes und 0,2 kg Methylethylketon
 auf 100 l A zugesetzt sind.
+(3) Alkohol gilt auch als vollständig vergällt, wenn er nach den Vorschriften eines anderen Mitgliedstaats vollständig vergällt wurde und die Vergällungsmethode einer der in der Verordnung (EG) Nr. 3199/93 der Kommission vom 22. November 1993 über die gegenseitige Anerkennung der Verfahren zur vollständigen Denaturierung von Alkohol für Zwecke der Verbrauchsteuerbefreiung (ABl. L 288 vom 23.11.1993, S. 12), in der jeweils geltenden Fassung genannten Vergällungsmethoden entspricht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12054336","since":"1995-01-01"} -->
@@ -35,9 +36,9 @@ auf 100 l A zugesetzt sind.
 - 2. der mit einem Begleitdokument geliefert wurde und der Empfänger die darin angegebene Alkoholmenge anerkennt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12054337","since":"1995-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40131361","since":"2011-08-19","amended_by":"BGBl. II Nr. 279/2011"} -->
 
-§ 4. Die Volumenkonzentration einer Alkohol-Wasser-Mischung ist bei der Meßtemperatur im Verhältnis zur Bezugstemperatur von 20 ºC mit Hilfe von geeichten Alkoholmetern zu bestimmen. Zur Feststellung der wahren Stärke bei der Bezugstemperatur und zur Berechnung der Menge an reinem Alkohol in der zu prüfenden Alkohol-Wasser-Mischung sind amtliche Alkoholtafeln zu verwenden.
+§ 4. Die Volumenkonzentration einer Alkohol-Wasser-Mischung ist bei der Messtemperatur im Verhältnis zur Bezugstemperatur von 20 Grad C mit Hilfe von geeichten Alkoholometern zu bestimmen. Zur Feststellung der wahren Stärke bei der Bezugstemperatur und zur Berechnung der Menge an reinem Alkohol in der zu prüfenden Alkohol-Wasser-Mischung sind amtliche Alkoholtafeln oder das amtliche Alkoholrechenprogramm zu verwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12054338","since":"1995-01-01"} -->
@@ -106,15 +107,15 @@ Verhalten gegen Eisenchlorid: Werden einige Tropfen Karbolsäure in Wasser gelö
 Essigsäure, entsprechend den lebensmittelrechtlichen Bestimmungen oder Speiseessig entsprechender Konzentration an wasserfreier Essigsäure.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12054340","since":"1995-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40131362","since":"2011-08-19","amended_by":"BGBl. II Nr. 279/2011"} -->
 
 **Durchführung der Vergällung**
-§ 7. (1) Die Durchführung der Vergällung ist ausschließlich in Verwendungsbetrieben, Steuerlagern oder Betrieben von berechtigten Empfängern zulässig.
+§ 7. (1) Die Durchführung der Vergällung ist ausschließlich in Verwendungsbetrieben, Steuerlagern oder Betrieben von registrierten Empfängern zulässig.
 (2) Gefäße oder Behälter, in denen Alkohol vergällt wird, müssen so beschaffen sein, daß
 - 1. aus ihnen kein Alkohol unerlaubt entnommen werden kann,
 - 2. ein vollständiges Vermischen des Vergällungsmittels mit dem Alkohol, allenfalls unter Einsatz von einfachen Vorrichtungen, möglich ist und
 - 3. das Zollamt, allenfalls nach Entfernen von angebrachten Sicherungen, Proben entnehmen kann.
-(3) In Gefäßen oder Behältern der Verwertungsstelle des Österreichischen Alkoholmonopols darf ohne deren ausdrücklicher Genehmigung keine Vergällung vorgenommen werden.
+(3) In Gefäßen oder Behältern, die für unvergällten Alkohol bestimmt sind, darf keine Vergällung vorgenommen werden
 (4) Nach Feststellung der Alkoholmenge sind für alle Gefäße und Behälter die zuzusetzenden Vergällungsmittelmengen zu ermitteln. Feste oder zähflüssige Vergällungsmittel sind vor dem Zusetzen mit kleinen Mengen des zu vergällenden Alkohols aufzulösen.
 (5) Der Bundesminister für Finanzen kann in begründeten Einzelfällen die Durchführung von Vergällungen in anderer Weise mittels Bescheid zulassen, wenn dies auf Grund der Art und Beschaffenheit des eingesetzten Vergällungsmittels oder der aus vergälltem Alkohol herzustellenden Ware erforderlich ist.
 
