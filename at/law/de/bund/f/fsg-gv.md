@@ -321,9 +321,10 @@ Die Bestellung als sachverständiger Arzt für Allgemeinmedizin kann für bis zu
 (7) Die Behörde hat eine Liste der sachverständigen Ärzte für Allgemeinmedizin in ihrem örtlichen Wirkungsbereich zur Einsicht aufzulegen. Personen, die auf Grund der voranstehenden Bestimmungen jedenfalls eine fachärztliche oder verkehrspsychologische Stellungnahme beizubringen haben, können von der Behörde unmittelbar eine Zuweisung zum Amtsarzt verlangen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40075592","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
+<!-- {"label":"§ 23","id":"NOR40131409","since":"2011-08-23","amended_by":"BGBl. II Nr. 280/2011"} -->
 
-**Gebühren für ärztliche Gutachten und Kosten einer verkehrspsychologischen Untersuchung**
+**Gebühren für ärztliche Gutachten und Kosten einer**
+**verkehrspsychologischen Untersuchung**
 § 23. (1) Für ein ärztliches Gutachten gemäß § 8 Abs. 1 FSG sind vom zu Untersuchenden dem sachverständigen Arzt zu zahlen:
 | 1. | von einem Bewerber um eine Lenkberechtigung der Gruppe 1 ... | 29 Euro |
 | 2. | von einem Bewerber um eine Lenkberechtigung der Gruppe 2 ... | 39,90 Euro, |
@@ -331,16 +332,16 @@ Die Bestellung als sachverständiger Arzt für Allgemeinmedizin kann für bis zu
 | 3. | für Wiederholungsuntersuchungen ............................................... | 25,40 Euro |
 Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so gebühren dem sachverständigen Arzt nur 50 vH des oben angeführten Honorars.
 (2) Für ein amtsärztliches Gutachten auf Grund besonderer fachärztlicher oder verkehrspsychologischer Stellungnahmen, ärztlicher Nachuntersuchungen auf Grund einer Befristung oder eines Entzuges der Lenkberechtigung sind vom zu Untersuchenden vor der Zuweisung zum Amtsarzt an die Behörde folgende Beträge als Vergütung für das amtsärztliche Gutachten zu entrichten:
-| 1. | ohne Beobachtungsfahrt .............................................................. | 47,20 Euro |
-| 2. | mit Beobachtungsfahrt mit einem Ausgleichkraftfahrzeug gemäß § 2 Z 24 KFG 1967 ...................................................................... | 47,20 Euro |
-| 3. | mit sonstiger Beobachtungsfahrt zusätzlich ................................ | 18 Euro, |
+- 1. ohne Beobachtungsfahrt 47,20 Euro
+- 2. mit Beobachtungsfahrt mit einem Ausgleichkraftfahrzeug gemäß § 2 Z 24 KFG 1967 47,20 Euro
+- 3. mit sonstiger Beobachtungsfahrt zusätzlich 18 Euro,
 wobei 75 vH der Vergütung nach Z 1 oder 2 der Gebietskörperschaft gebührt, die den Aufwand für die Behörde zu tragen hat, bei der der Amtsarzt tätig ist, die restlichen 25 vH gebühren dem Amtsarzt. Die Vergütung nach Z 2 und 3 gebührt anteilig den Sachverständigen, die die Beobachtungsfahrt durchführen. Wurde die zu untersuchende Person gemäß § 22 Abs. 4 von einem sachverständigen Arzt dem Amtsarzt zugewiesen, so sind von den in Z 1 und 2 genannten Tarifen jeweils 14 Euro abzuziehen.
 (3) Für eine verkehrspsychologische Untersuchung sind vom zu Untersuchenden zu zahlen:
-| 1. | Screening gemäß § 18 Abs. 4 ....................................................... | 130 Euro |
-| 2. | kraftfahrspezifische Leistungsfähigkeit ....................................... | 181 Euro |
-| 3. | volle verkehrspsychologische Untersuchung .............................. | 363 Euro |
-| 4. | verkehrspsychologische Untersuchung gemäß § 18 Abs. 4a ..... | 181 Euro |
-(4) Für die Bestellung als sachverständiger Arzt gemäß § 34 Abs. 1 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 145 Euro zu entrichten. Für die Ermächtigung als verkehrspsychologische Untersuchungsstelle gemäß § 36 Abs. 2 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 363 Euro zu entrichten.
+- 1. Screening gemäß § 18 Abs. 4 130 Euro
+- 2. kraftfahrspezifische Leistungsfähigkeit 181 Euro
+- 3. volle verkehrspsychologische Untersuchung 363 Euro
+- 4. verkehrspsychologische Untersuchung gemäß § 18 Abs. 4a 181 Euro
+(4) Für die Bestellung als sachverständiger Arzt gemäß § 34 Abs. 1 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 145 Euro zu entrichten. Für die Ermächtigung als verkehrspsychologische Untersuchungsstelle gemäß § 36 Abs. 2 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 363 Euro zu entrichten.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40075593","since":"2006-02-16","amended_by":"BGBl. II Nr. 64/2006"} -->
