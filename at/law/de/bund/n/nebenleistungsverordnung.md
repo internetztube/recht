@@ -24,7 +24,7 @@ Bei einer Expositur mit 1 bis 3 Klassen im Ausmaß von 8 Wochenstunden, mit 4 bi
 § 2. Die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer und Nächtigung ist im Ausmaß von 4,33 Stunden der Lehrverpflichtungsgruppe III für die Woche, in der die jeweilige Schulveranstaltung endet, in die Lehrverpflichtung einzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40111369","since":"2009-09-01","amended_by":"BGBl. II Nr. 358/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40131454","since":"2011-08-31","amended_by":"BGBl. II Nr. 288/2011"} -->
 
 § 3. (1) Die Verwaltung folgender auftragsgemäß erbrachter Nebenleistungen an den mittleren und höheren Schulen für wirtschaftliche Berufe, an den mittleren und höheren Schulen für Tourismus sowie an den Fachschulen für Sozialberufe werden im nachstehenden Ausmaß in die Lehrverpflichtung eingerechnet:
 | 1. Die Leitung der Betriebsküchen, in denen lehrplanmäßig Betriebsküchenunterricht erteilt wird, je Schule: |
@@ -34,7 +34,7 @@ Bei einer Expositur mit 1 bis 3 Klassen im Ausmaß von 8 Wochenstunden, mit 4 bi
 | 2 Wochenstunden der Lehrverpflichtungsgruppe III bis 50 Internatsschüler, 3 Wochenstunden der Lehrverpflichtungsgruppe III bis 100 Internatsschüler, 4 Wochenstunden der Lehrverpflichtungsgruppe III bis 150 Internatsschüler, 5 Wochenstunden der Lehrverpflichtungsgruppe III ab 151 Internatsschülern. |
 | 3. Die Praktikumsbetreuung an Fachschulen für Sozialberufe, bei der die Lehrkraft in jeder Woche der Praxis Schüler auswärts betreut: |
 | 0,25 Werteinheiten je Schüler. |
-(2) Sind an einer Schule jeweils mehrere Lehrer mit der Wahrnehmung der in Z 1 bis 3 genannten Tätigkeiten betraut, so ist die in diesen Ziffern bestimmte Gesamteinrechnung auf diese Lehrer in aliquotem Ausmaß aufzuteilen.
+(2) Sind an einer Schule jeweils mehrere Lehrer mit der Wahrnehmung der in Z 1 bis 3 genannten Tätigkeiten betraut, so ist die in diesen Ziffern bestimmte Gesamteinrechnung auf diese Lehrer in aliquotem Ausmaß aufzuteilen. Die in Abs. 1 Z 3 vorgesehene Einrechnung je Schülerin bzw. je Schüler gebührt für Abschlussklassen bis zum Beginn der Hauptferien.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40111373","since":"2009-09-01","amended_by":"BGBl. II Nr. 358/2009"} -->
@@ -198,7 +198,7 @@ der Lehrverpflichtungsgruppe II.
 2 Wochenstunden der Lehrverpflichtungsgruppe II je Pädagogische Hochschule die Leitung der Betriebsküchen, in denen Betriebsküchenunterricht erteilt wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40131455","since":"2011-08-27","amended_by":"BGBl. II Nr. 288/2011"} -->
+<!-- {"label":"§ 14","id":"NOR40131456","since":"2011-08-31","amended_by":"BGBl. II Nr. 288/2011"} -->
 
 § 14. (1) Diese Verordnung tritt mit 1. Dezember 2004 in Kraft.
 (2) Die Verordnung des Bundesministers für Unterricht und Kunst vom 29. Juni 1973 über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, und die Verordnung des Bundesministers für Unterricht, Kunst und Sport über das Ausmaß der Lehrverpflichtung der Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien und Pädagogischen Instituten, BGBl. Nr. 688/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000, treten mit Ablauf des 30. November 2004 außer Kraft.
