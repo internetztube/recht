@@ -13,14 +13,14 @@ language_status: "official"
 # Hochschul-Zulassungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40087485","since":"2007-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40131475","since":"2011-09-01","amended_by":"BGBl. II Nr. 290/2011"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für die in § 1 Abs. 1 Z 1 bis 9 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, genannten öffentlichen Pädagogischen Hochschulen. Sie regelt die Grundsätze für
 - 1. das Verfahren zur Feststellung der Eignung zum Bachelorstudium sowie besondere Voraussetzungen für die Zulassung zu Studiengängen für Lehrämter im Bereich der Berufsbildung (Abschnitte 2 und 3),
-- 2. die Festlegung von Voraussetzungen zum Studium von (Hochschul)Lehrgängen (Abschnitt 4) sowie
+- 2. die Festlegung von Voraussetzungen zum Studium von (Hochschul)Lehrgängen (Abschnitt 3a und 4) sowie
 - 3. das Aufnahmeverfahren (Abschnitt 5).
 
 ## § 2
@@ -145,6 +145,18 @@ language_status: "official"
 § 11. (1) Als Nachweis im Sinne des § 5 Abs. 2 letzter Satz dient alles, was das Vorliegen der geforderten Eignung glaubhaft darzulegen vermag. Vorgebrachte Nachweise sind im Rahmen des – vorbehaltlich der Bestimmung des Abs. 2 – jedenfalls durchzuführenden individuellen Eignungs- und Beratungsgespräches zu berücksichtigen und Entscheidungen über allenfalls durchzuführende spezielle Eignungsfeststellungen davon abhängig zu machen.
 (2) Als Nachweis der Eignung gilt jedenfalls eine anlässlich der Begründung eines Lehrer-Dienstverhältnisses nach dienstrechtlichen Bestimmungen geführte Eignungsfeststellung, sofern das Vorliegen der in dieser Verordnung festgelegten Eignungsanforderungen überprüft und in dieser bescheinigt wird. In diesem Fall ist das individuelle Eignungs- und Beratungsgespräch nicht durchzuführen.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40131477","since":"2011-09-01","amended_by":"BGBl. II Nr. 290/2011"} -->
+
+**3a. Abschnitt**
+**Hochschullehrgang für Freizeitpädagogik**
+**Festlegung der Zulassungsvoraussetzungen**
+§ 11a. (1) Zum Hochschullehrgang für Freizeitpädagogik sind Personen zuzulassen, die
+- 1. das 18. Lebensjahr vollendet haben und
+- 2. die Anforderungen gemäß § 3 Abs. 1 Z 1 und 2 mit der Maßgabe, dass an die Stelle des Lehrberufes die Ausübung der Freizeitbetreuung an ganztägigen Schulformen tritt, erfüllen.
+(2) Hinsichtlich des Verfahrens der Zulassung zu einem Hochschullehrgang für Freizeitpädagogik sind die §§ 6, 8 und 9 sinngemäß anzuwenden.
+(3) Die Studienkommissionen haben nach den Anforderungen des Curriculums durch Verordnung die erforderlichen näheren Festlegungen zu Abs. 1 Z 2 sowie zum Aufnahmeverfahren zu treffen. § 3 Abs. 3 Z 1 und 2 finden mit der Maßgabe Anwendung, dass an die Stelle des Lehrberufes die Ausübung der Freizeitbetreuung an ganztägigen Schulformen tritt.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40087496","since":"2007-10-01"} -->
 
@@ -175,7 +187,8 @@ language_status: "official"
 § 14. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem In-Kraft-Treten dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40087499","since":"2007-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40131476","since":"2011-09-01","amended_by":"BGBl. II Nr. 290/2011"} -->
 
 **In-Kraft-Treten**
-§ 15. Diese Verordnung tritt mit 1. Oktober 2007 in Kraft.
+§ 15. (1) Diese Verordnung tritt mit 1. Oktober 2007 in Kraft.
+(2) Das Inhaltsverzeichnis den 3a. Abschnitt betreffend, § 1 Z 2 sowie der 3a. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 290/2011 treten mit Ablauf des Tages im Bundesgesetzblatt in Kraft.
