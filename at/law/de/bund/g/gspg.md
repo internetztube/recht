@@ -753,15 +753,15 @@ Die Regelung von Zuschlägen der Länder (Gemeinden) zur Bundesautomaten- und VL
 Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Konzessionär für das jeweilige Halbjahr bis 1. Februar und 1. August verbindlich mitzuteilen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40119850","since":"2011-01-01","amended_by":"BGBl. I Nr. 54/2010"} -->
+<!-- {"label":"§ 58","id":"NOR40130725","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Ermäßigte Glücksspielabgabe**
 § 58. (1) Verlosungen von Vermögensgegenständen gegen Entgelt, die keine Ausspielungen sind und sich an die Öffentlichkeit wenden, und Lotterien ohne Erwerbszweck nach §§ 32 bis 35 unterliegen einer Glücksspielabgabe von 12 vH aller erzielbaren Einsätze.
 (2) Die Glücksspielabgabe nach Abs. 1 ermäßigt sich für Lotterien ohne Erwerbszweck nach §§ 32 bis 35 auf 5 vH, wenn das gesamte Reinerträgnis der Veranstaltung ausschließlich für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet wird. Die widmungsgemäße Verwendung des Reinerträgnisses ist dem Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel über dessen Aufforderung nachzuweisen.
-(3) Glücksspiele im Rahmen von Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung (Einsatz) unterliegen einer Glücksspielabgabe von 5 vH der in Aussicht gestellten vermögenswerten Leistung (Gewinn).
+(3) Glücksspiele im Rahmen von Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung gemäß § 2 Abs. 1 Z 2 (Einsatz) unterliegen einer Glücksspielabgabe von 5 vH der in Aussicht gestellten vermögenswerten Leistungen (Gewinn), wenn sich das Gewinnspiel (auch) an die inländische Öffentlichkeit richtet. Die Steuerpflicht entfällt, wenn die Steuer den Betrag von 500 Euro im Kalenderjahr nicht überschreitet.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40130726","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 59","id":"NOR40130729","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Entstehung und Entrichtung der Abgabenschuld**
 § 59. (1) Die Abgabenschuld entsteht in den Fällen der §§ 57 und 58:
