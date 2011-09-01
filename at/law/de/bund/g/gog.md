@@ -280,6 +280,12 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 _____________________________
 (Anm. 1: Art. IX Z 2 der Erweiterten Wertgrenzen-Novelle 1997, BGBl. I Nr. 140/1997, lautet: „Im § 32 Abs. 4 wird das Zitat „§ 26 Abs. 3“ durch das Zitat „§ 26 Abs. 3 und 3a“ ersetzt.“. Diese Novellierungsanordnung bezieht sich ihrem Inhalt nach nur auf den ersten Halbsatz des Abs. 4 (Redaktionsversehen; siehe die Regierungsvorlage, TGÜ, Seite 103).
 
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40123738","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+
+**Gerichtsabteilungen für Wirtschaftsstrafsachen und Korruption beim Landesgericht für Strafsachen Wien**
+§ 32a. Zur wirksamen und zügigen Führung des Hauptverfahrens in Wirtschafts- und Korruptionsstrafsachen (§§ 20a, 32a und 39 Abs. 1a StPO), deren Bearbeitung und Beurteilung wegen ihres extremen Umfangs oder auf Grund der Vielzahl der Beteiligten des Verfahrens, der involvierten Wirtschaftskreise und der zu untersuchenden Sachverhaltskomplexe oder auf Grund des besonderen öffentlichen Interesses an der Aufklärung wegen der Bedeutung der aufzuklärenden Straftat besondere Kenntnisse des Wirtschaftslebens oder der Führung solcher komplexer Verfahren voraussetzen, sind beim Landesgericht für Strafsachen Wien sieben oder mehr Gerichtsabteilungen einzurichten, deren Leiter über die zur Erfüllung ihrer Aufgaben erforderlichen rechtlichen, betriebswirtschaftlichen und sonstigen Kenntnisse, Fähigkeiten und Eignung sowie über hinreichende Erfahrung im Tätigkeitsbereich und die konzentrierte Führung solcher Verfahren verfügen sollen.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12014783","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
 
