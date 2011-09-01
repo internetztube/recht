@@ -18,7 +18,7 @@ language_status: "official"
 § 1. An öffentlichen Volks-, Haupt- und Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, können im Rahmen der Stellenpläne Vertragslehrerinnen und Vertragslehrer (Landesvertragslehrpersonen) angestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40115600","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40128596","since":"2011-09-01","amended_by":"BGBl. I Nr. 30/2011"} -->
 
 § 2. (1) Auf die Landesvertragslehrpersonen finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz 1948 (VBG), BGBl. Nr. 86,
@@ -35,8 +35,9 @@ language_status: "official"
 - h) bezüglich
   - aa) der vorübergehenden Verwendung von Landesvertragslehrpersonen bei einer Dienststelle des Bundes oder der Landesverwaltung oder einer in der Verwaltung des Bundes stehenden Schule § 22 Abs. 1 erster Satz,
   - bb) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Lehreraus- und Fortbildung § 22 Abs. 1 Z 1,
-  - cc) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Betreuung von Kindern mit sonderpädagogischem Förderbedarf an Bundesschulen bis einschließlich der 8. Schulstufe und der Betreuung von körper- und sinnesbehinderten Schülern an Bundesschulen § 22 Abs. 1 Z 2 und
-  - dd) der vorübergehenden Mitverwendung von Berufsschullehrpersonen an einer Berufsschule eines anderen Landes § 22 Abs. 1a
+  - cc) der Mitverwendung für Unterrichtstätigkeiten im Bereich der Betreuung von Kindern mit sonderpädagogischem Förderbedarf an Bundesschulen bis einschließlich der 8. Schulstufe und der Betreuung von körper- und sinnesbehinderten Schülerinnen und Schülern an Bundesschulen § 22 Abs. 1 Z 2,
+  - dd) der Mitverwendung für sonstige Unterrichtstätigkeiten an Bundesschulen § 22 Abs. 1 Z 3 und
+  - ee) der vorübergehenden Mitverwendung von Berufsschullehrpersonen an einer Berufsschule eines anderen Landes § 22 Abs. 1a
 sowie § 22 Abs. 2 bis 4 des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 - i) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen Artikel II der Anlage zum Landeslehrer-Dienstrechtsgesetz 1984 anzuwenden ist,
 - j) abweichend von § 37a des Vertragsbedienstetengesetzes 1948 sich die Aufnahme von Landesvertragslehrpersonen im Sinne des § 1 Abs. 1 nach den für die Bewerbung und Auswahl im Landeslehrer-Dienstrechtsgesetz 1984, BGBl. Nr. 302, vorgesehenen Regelungen bestimmt,
