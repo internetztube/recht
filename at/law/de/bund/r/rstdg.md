@@ -2175,7 +2175,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (2) Die Nichterfüllung des Erfordernisses einer einjährigen Praxis gemäß Abs. 1 kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleich geeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden ist.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40103845","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 175","id":"NOR40125884","since":"2011-09-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Planstellen und Amtstitel**
 § 175. (1) Für Staatsanwälte sind nachstehende Planstellen und Amtstitel vorgesehen:
@@ -2184,8 +2184,8 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | 2. | Staatsanwalt | Staatsanwalt |
 | 3. | Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) | Staatsanwalt |
 | 4. | Erster Stellvertreter des Leiters der Staatsanwaltschaft | Erster Staatsanwalt |
-| 5. | Leiter der Staatsanwaltschaft und Leiter der Korruptionsstaatsanwaltschaft | Leitender Staatsanwalt |
-| 6. | Stellvertreter des Leiters der Oberstaatsanwaltschaft, Erster Stellvertreter des Leiters der Korruptionsstaatsanwaltschaft, Stellvertreter des Leiters der Korruptionsstaatsanwaltschaft | Oberstaatsanwalt |
+| 5. | Leiter der Staatsanwaltschaft und Leiter der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA) | Leitender Staatsanwalt |
+| 6. | Stellvertreter des Leiters der Oberstaatsanwaltschaft, Erster Stellvertreter des Leiters der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA), Stellvertreter des Leiters der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA) | Oberstaatsanwalt |
 | 7. | Erster Stellvertreter des Leiters der Oberstaatsanwaltschaft | Erster Oberstaatsanwalt |
 | 8. | Leiter der Oberstaatsanwaltschaft | Leitender Oberstaatsanwalt |
 | 9. | Stellvertreter des Leiters der Generalprokuratur | Generalanwalt |
@@ -2317,7 +2317,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40125886","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 190","id":"NOR40125887","since":"2011-09-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Gehalt des Staatsanwaltes**
 §190. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -2410,7 +2410,7 @@ Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 10 79
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40125889","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 197","id":"NOR40125890","since":"2011-09-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 §197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
@@ -2546,13 +2546,13 @@ Es beträgt:
 (2) § 120 gilt mit der Maßgabe, dass für einen Staatsanwalt auch ein Staatsanwalt des Dienst- oder Ruhestandes als Verteidiger beigezogen oder bestellt werden kann.
 
 ## § 204a
-<!-- {"label":"§ 204a","id":"NOR40103853","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 204a","id":"NOR40125893","since":"2011-09-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-**Korruptionsstaatsanwaltschaft**
-§204a. (1) Die Korruptionsstaatsanwaltschaft gilt als Staatsanwaltschaft im Sprengel der Oberstaatsanwaltschaft Wien.
-(2) Abweichend von §192 und von §199 gebührt
-- 1. dem Leiter der Korruptionsstaatsanwaltschaft in der Gehaltsgruppe St 2 eine Dienstzulage gemäß §192 Z5, in der Gehaltsgruppe II eine Dienstzulage gemäß §199 Abs.2 Z4,
-- 2. dem Ersten Stellvertreter des Leiters der Korruptionsstaatsanwaltschaft in der Gehaltsgruppe St 2 eine Dienstzulage gemäß §192 Z2, in der Gehaltsgruppe II ein Zuschlag zur Dienstzulage gemäß §199 Abs.5 Z2.
+**Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
+§ 204a. (1) Die WKStA gilt als Staatsanwaltschaft im Sprengel der Oberstaatsanwaltschaft Wien.
+(2) Abweichend von § 192 und von § 199 gebührt
+- 1. dem Leiter der WKStA in der Gehaltsgruppe St 2 eine Dienstzulage gemäß § 192 Z 5, in der Gehaltsgruppe II eine Dienstzulage gemäß § 199 Abs. 2 Z 4,
+- 2. dem Ersten Stellvertreter des Leiters der WKStA in der Gehaltsgruppe St 2 eine Dienstzulage gemäß § 192 Z 2, in der Gehaltsgruppe II ein Zuschlag zur Dienstzulage gemäß § 199 Abs. 5 Z 2.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR40093776","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
