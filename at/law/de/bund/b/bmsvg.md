@@ -350,10 +350,10 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (3) Für jede Veranlagungsgemeinschaft sind Veranlagungsbestimmungen (§ 29) zu erstellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40094113","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 29","id":"NOR40131009","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **Veranlagungsbestimmungen**
-§ 29. (1) Die BV-Kasse hat Veranlagungsbestimmungen aufzustellen, die das Rechtsverhältnis der Anwartschaftsberechtigten zur BV-Kasse sowie zur Depotbank regeln. Nach Zustimmung des Aufsichtsrates der BV-Kasse sind sie der Depotbank zur Zustimmung vorzulegen. Die Veranlagungsbestimmungen bedürfen der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Veranlagungsbestimmungen den berechtigten Interessen der Anwartschaftsberechtigten nicht widersprechen.
+§ 29. (1) Die BV-Kasse hat Veranlagungsbestimmungen aufzustellen, die das Rechtsverhältnis der Anwartschaftsberechtigten zur BV-Kasse sowie zur Depotbank regeln. Die Veranlagungsbestimmungen sowie deren Änderungen sind nach Zustimmung des Aufsichtsrates der BV-Kasse der Depotbank zur Zustimmung vorzulegen. Die Veranlagungsbestimmungen sowie deren Änderungen bedürfen der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Veranlagungsbestimmungen den berechtigten Interessen der Anwartschaftsberechtigten nicht widersprechen.
 (2) Die Veranlagungsbestimmungen haben außer den sonst in diesem Bundesgesetz vorgeschriebenen Angaben Bestimmungen darüber zu enthalten:
 - 1. nach welchen Grundsätzen die Wertpapiere ausgewählt werden, die für das der Veranlagungsgemeinschaft zugeordnete Vermögen erworben werden;
 - 2. welcher Anteil des der Veranlagungsgemeinschaft zugeordneten Vermögens höchstens in Bankguthaben gehalten werden darf;
@@ -363,7 +363,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (3) Legt die BV-Kasse Bedingungen für eine genauere Zuweisung der Erträgnisse fest (§ 33 Abs. 2), so sind diese Bedingungen in die Veranlagungsbestimmungen aufzunehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40120651","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40131010","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **Veranlagungsvorschriften**
 § 30. (1) Die BV-Kasse hat die MV-Kassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung der Vermögenswerte Bedacht zu nehmen.
@@ -372,26 +372,23 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 - 2. Darlehen und Kredite, die bei Anwendung der Bestimmung des § 27 Abs. 6 Z 1 BWG einer Nullgewichtung unterliegen würden,
 - 3. Forderungswertpapiere, für die kein Tilgungsbetrag geschuldet wird, der um mehr als 2 vH niedriger ist, als der Ausgabekurs,
 - 4. sonstige Forderungswertpapiere sowie Beteiligungswertpapiere,
-- 5. Anteilscheine von Kapitalanlagefonds gemäß dem I. und Ia. Abschnitt des InvFG 1993 sowie Anteilscheine von Kapitalanlagefonds, die gemäß
-  - a) dem II. Abschnitt des InvFG 1993 oder
-  - b) dem III. Abschnitt des InvFG 1993
-zum Vertrieb berechtigt sind;
+- 5. Anteilscheine von Investmentfonds gemäß § 3 Abs. 2 Z 30 Investmentfondsgesetz 2011 - InvFG 2011 (BGBl. I Nr. 77/2011);
 - 6. Immobilienfonds gemäß § 1 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003 (ImmoInvFG) sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen.
 (3) Die Veranlagungen des Abs. 2 dürfen nur unter den folgenden Voraussetzungen und Beschränkungen erfolgen:
 - 1. Vermögensgegenstände gemäß Abs. 2 Z 1 dürfen nur bis zu einer Höhe von 25 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens bei der gleichen Kreditinstitutsgruppe (§ 30 BWG) gehalten werden;
 - 2. Wertpapiere gemäß Abs. 2 Z 3 und 4, ausgenommen Wertpapiere des Bundes, eines Bundeslandes, eines anderen EWR-Mitgliedstaates oder einer sonstigen Regionalregierung eines anderen EWR-Mitgliedstaates,
   - a) müssen an einer Wertpapierbörse im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD amtlich notiert oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt in einem dieser Staaten gehandelt werden und
   - b) dürfen im ersten Jahr seit Beginn ihrer Ausgabe erworben werden, wenn die Ausgabebedingungen die Verpflichtung enthalten, dass die Zulassung zur amtlichen Notierung oder zum Handel an einem der unter lit. a angeführten Märkte beantragt wird;
-- 3. abweichend von Z 2 dürfen Wertpapiere gemäß Abs. 2 Z 3 und 4, die von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begeben werden und deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorgesehenen Zeitabständen genau bestimmt werden kann, bis höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden;
+- 3. abweichend von Z 2 dürfen Wertpapiere gemäß Abs. 2 Z 3 und 4, die von Unternehmen mit Sitz im Inland, in einem Mitgliedstaat oder sonstigen Vollmitgliedstaat der OECD begeben werden und deren Wert jederzeit oder zumindest in den in § 57 Abs. 3 InvFG 2011 vorgesehenen Zeitabständen genau bestimmt werden kann, bis höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden;
 - 4. Veranlagungen gemäß Abs. 2 Z 5
-  - a) müssen von einer Kapitalanlagegesellschaft begeben werden, die ihren Sitz in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat hat,
-  - b) sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungen gemäß Abs. 2 Z 1 bis 4 und 6 aufzuteilen,
-  - c) dürfen derivative Produkte gemäß § 21 InvFG 1993, die nicht zur Absicherung von Kursrisiken erworben wurden, bis zu 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
-  - d) dürfen Anteile an Organismen für gemeinsame Anlagen (OGA) gemäß § 20 Abs. 3 Z 8c InvFG 1993 bis zu 30 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
-  - e) dürfen Veranlagungen gemäß § 20a Abs. 1 Z 3 InvFG 1993 bis zu 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
+  - a) müssen von einer Verwaltungsgesellschaft begeben werden, die ihren Sitz in einem EWR-Mitgliedstaat oder OECD-Mitgliedstaat hat,
+  - b) sind entsprechend der tatsächlichen Gestionierung auf die Veranlagungen gemäß Abs. 2 Z 1 bis 6 aufzuteilen,
+  - c) dürfen derivative Produkte gemäß § 73 InvFG 2011, die nicht zur Absicherung von Kursrisiken erworben wurden, bis zu 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
+  - d) dürfen Anteile an Organismen für gemeinsame Anlagen (OGA) gemäß § 71 Abs. 2 und 3 InvFG 2011 bis zu 30 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
+  - e) dürfen Veranlagungen gemäß § 166 Abs. 1 Z 3 InvFG 2011 bis zu 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens enthalten;
 - 5. Veranlagungen in Vermögenswerten gemäß Abs. 2 Z 4 sind mit höchstens 40 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
 - 6. Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 2 Z 1 bis 5 sind mit insgesamt höchstens 50 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt; unbeschadet dieser Grenze sowie der Grenze gemäß Z 4 sind Veranlagungen in auf ausländische Währung lautenden Vermögenswerten gemäß Abs. 2 Z 4 mit höchstens 25 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
-- 7. Veranlagungen gemäß Abs. 2 Z 5 lit. a sind mit höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
+- 7. Veranlagungen gemäß Abs. 2 Z 5, die in AIF gemäß § 3 Abs. 2 Z 31 lit. c InvFG 2011 erfolgen, sind mit höchstens 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens begrenzt;
 - 8. für Veranlagungen gemäß Abs. 2 Z 3 und 4 sind folgende Beschränkungen anzuwenden:
   - a) Wertpapiere desselben Ausstellers dürfen nur bis zu 10 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden, wobei der Gesamtwert der Wertpapiere von Emittenten, in deren Wertpapieren mehr als 5 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens angelegt sind, 40 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens nicht übersteigen darf. Wertpapiere von zwei Wertpapierausstellern, von denen der eine am Grundkapital des anderen unmittelbar oder mittelbar mit mehr als 50 vH beteiligt ist, gelten als Wertpapiere desselben Ausstellers. Optionsscheine sind dem Aussteller des Wertpapieres zuzurechnen, auf das die Option ausgeübt werden kann. Wertpapiere eines EWR-Mitgliedstaates müssen nicht mit Wertpapieren von Emittenten, an deren Gesellschaftskapital der betreffende EWR-Mitgliedstaat mittelbar oder unmittelbar zu mehr als 50 vH beteiligt ist, zusammengerechnet werden;
   - b) Wertpapiere, die von demselben Zentralstaat, der gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre, oder die vom Bund oder den Ländern oder von internationalen Organisationen öffentlich-rechtlichen Charakters, denen ein oder mehrere EWR-Mitgliedstaaten angehören, begeben oder garantiert werden, dürfen bis zu 35 vH des der Veranlagungsgemeinschaft zugeordneten Vermögens erworben werden;
@@ -405,7 +402,7 @@ zum Vertrieb berechtigt sind;
 (6) Die Höchstsätze des Abs. 3 Z 1 dürfen während des ersten Jahres ab Bildung einer Veranlagungsgemeinschaft und nach Beginn der Abwicklung des der Veranlagungsgemeinschaft zugeordneten Vermögens vorübergehend überschritten werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40114706","since":"2009-12-31","amended_by":"BGBl. I Nr. 152/2009"} -->
+<!-- {"label":"§ 31","id":"NOR40131011","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **Bewertungsregeln**
 § 31. (1) Die der Veranlagungsgemeinschaft zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -414,12 +411,12 @@ zum Vertrieb berechtigt sind;
 - 3. Forderungswertpapiere und Beteiligungswertpapiere sind
   - a) mit dem jeweiligen Börsenkurs oder dem jeweiligen Preis am anerkannten Wertpapiermarkt anzusetzen oder
   - b) mit dem Marktwert zu bewerten; existiert für einen Vermögenswert kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt;
-- 3a. Abweichend von Z 3 sind direkt oder über Spezialfonds gemäß § 1 Abs. 2 InvFG oder vergleichbare ausländische Spezialfonds, bei denen die BV-Kasse einziger Anteilinhaber ist, veranlagte
+- 3a. Abweichend von Z 3 sind direkt oder über Spezialfonds gemäß § 163 InvFG 2011 oder vergleichbare ausländische Spezialfonds, bei denen die BV-Kasse einziger Anteilinhaber ist, veranlagte
   - a) Schuldverschreibungen des Bundes, eines Bundeslandes oder eines anderen Staates, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist (Vertragsstaat), eines Gliedstaates eines anderen Vertragsstaates oder eines sonstigen Vollmitgliedstaates der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) und Wertpapiere, für deren Rückzahlung und Verzinsung der Bund, ein Bundesland, ein anderer Vertragsstaat, ein Gliedstaat eines anderen Vertragsstaates oder ein sonstiger Vollmitgliedstaat der OECD haftet, und die Veranlagung gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre,
   - b) Schuldverschreibungen von Kreditinstituten, die gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wären, und Wertpapiere, für deren Rückzahlung und Verzinsung ein Kreditinstitut, das gemäß § 22a BWG mit einem Risikogewicht von höchstens 20 vH zu versehen wäre, haftet,
   - c) investment grade corporate bonds,
 mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bestimmt sind bis zur Endfälligkeit gehalten zu werden, mit ihren fortgeführten Anschaffungskosten oder ihrem fortgeführten Tageswert zum Zeitpunkt der Widmung unter Verwendung der Effektivzinsmethode zu bewerten, wenn dies in den Veranlagungsbestimmungen für zulässig erklärt wurde. Für die direkt oder indirekt über Spezialfonds gewidmeten Wertpapiere ist anhand eines vorsichtigen Liquiditätsplans die Fähigkeit als Daueranlage darzulegen; es dürfen aber höchstens 25 vH gemäß lit. c und insgesamt höchstens 60 vH des einer Veranlagungsgemeinschaft zugeordneten Vermögens gewidmet werden. Die Fondsbestimmungen von Spezialfonds haben Regelungen über die gesonderte Widmung von bestimmten Schuldverschreibungen und über den laufenden Ausweis eines weiteren Rechenwertes unter Berücksichtigung der besonderen Bewertung zu enthalten. Diese Fondsbestimmungen sind der FMA bei Widmung vorzulegen. Über ein von der BV-Kasse als Daueranlage gewidmetes Wertpapier darf vor Endfälligkeit nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA verfügt werden. Verliert ein corporate bond den Status investment grade, so ist seine Widmung als Daueranlage aufzuheben und gemäß Z 3 zu bewerten. Eine Veräußerung von über Spezialfonds gesondert gewidmeten Schuldverschreibungen ist nur bei Rückgabe von Anteilscheinen durch die BV-Kasse, die nur bei Vorliegen besonderer Umstände und mit Bewilligung der FMA erfolgen darf, zulässig. Die FMA hat in der Verordnung gemäß § 39 Abs. 3 den Ausweis der durch die HTM-Bewertung entstehenden stillen Lasten und stillen Reserven vorzuschreiben;
-- 4. Anteilsscheine von Kapitalanlagefonds sind mit dem Rückgabepreis im Sinne des § 10 Abs. 2 InvFG 1993 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
+- 4. Anteilscheine von Investmentfonds sind mit dem Rückgabepreis im Sinne des § 55 Abs. 2 InvFG 2011 oder vergleichbarer Regelungen in den OECD-Mitgliedstaaten anzusetzen;
 - 5. Anteilscheine von Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 ImmoInvFG sowie von Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sind mit dem Rückgabepreis im Sinne des § 11 Abs. 1 ImmoInvFG anzusetzen.
 (2) Bei Ermittlung des Gesamtwertes der den Veranlagungsgemeinschaften zugeordneten Vermögenswerte zum Abschlussstichtag sind erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder in einem früheren Geschäftsjahr entstanden sind, zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlussstichtag und dem Tag der Aufstellung des Jahresabschlusses bekannt geworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
 
@@ -537,9 +534,9 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 unverzüglich bekannt zu geben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40094126","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 44","id":"NOR40131012","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
-§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52) einer BV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52) einer BV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt oder die in § 31 Abs. 1 Z 3a festgelegten Grenzen verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (2) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
 
 ## § 45
