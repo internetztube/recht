@@ -28,14 +28,14 @@ language_status: "official"
 (2) Den Staatsanwaltschaften, Oberstaatsanwaltschaften und der Generalprokuratur steht ein Leiter vor. Dieser vertritt die Behörde nach außen, beaufsichtigt die Tätigkeiten der ihm unterstehenden Organe und erteilt ihnen erforderlichenfalls Weisungen. Er ist im Einzelfall befugt, die Amtsverrichtungen aller ihm untergeordneten Organe selbst zu übernehmen oder mit der Wahrnehmung staatsanwaltschaftlicher Aufgaben aus schwerwiegenden Gründen einen anderen als den nach der Geschäftsverteilung zuständigen Staatsanwalt zu betrauen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40110136","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 2a","id":"NOR40123733","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
-**Korruptionsstaatsanwaltschaft**
-§ 2a. (1) Zur Durchführung einer wirksamen bundesweiten Verfolgung von Korruption, (§ 20a Abs. 1 StPO) sowie zur Wahrnehmung zentraler Funktionen im Bereich der justiziellen Rechtshilfe und der Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie den Justizbehörden der Mitgliedstaaten der Europäischen Union wegen solcher Straftaten besteht am Sitz der Oberstaatsanwaltschaft Wien für das gesamte Bundesgebiet unter der Bezeichnung „Korruptionsstaatsanwaltschaft“ (KStA) eine zentrale Staatsanwaltschaft.
-(2) Der Wirkungsbereich der KStA erstreckt sich auf das gesamte Bundesgebiet. Die personelle Ausstattung der KStA hat auf die für ihre Aufgaben erforderlichen rechtlichen, betriebswirtschaftlichen und sonstigen Kenntnisse, Fähigkeiten und Eignungen sowie auf hinreichende Erfahrungen im Tätigkeitsbereich Bedacht zu nehmen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 40/2009)
-(4) In den im Gesetz vorgesehenen Fällen hat die KStA der Oberstaatsanwaltschaft Wien zu berichten. § 8 Abs. 1 erster Satz gilt sinngemäß mit der Maßgabe, dass die KStA vor einer Beendigung des Ermittlungsverfahrens nach den Bestimmungen des 10. bis 12. Hauptstücks der StPO zu berichten hat.
-(5) Die KStA hat dem Bundesminister für Justiz bis Ende April eines jeden Jahres über die im abgelaufenen Kalenderjahr erledigten und über die noch anhängigen Strafsachen zu berichten. In diesen Bericht hat die KStA ihre Wahrnehmungen über Zustand und Gang der Korruptionsbekämpfung sowie über Mängel der Gesetzgebung oder des Geschäftsganges aufzunehmen und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
+**Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption**
+§ 2a. (1) Zur wirksamen bundesweiten Verfolgung von Wirtschaftskriminalität, Korruption und entsprechenden Organisationsdelikten (§ 20a Abs. 1 StPO) und zur Führung von großen und komplexen Verfahren wegen Wirtschaftsstrafsachen und wegen Missbrauchs der Amtsgewalt gemäß § 302 StGB sowie zur Wahrnehmung zentraler Funktionen im Bereich der justiziellen Rechtshilfe und der Zusammenarbeit mit den zuständigen Einrichtungen der Europäischen Union sowie den Justizbehörden der Mitgliedstaaten der Europäischen Union wegen solcher Straftaten besteht am Sitz der Oberstaatsanwaltschaft Wien für das gesamte Bundesgebiet unter der Bezeichnung „Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption“ eine zentrale Staatsanwaltschaft (WKStA).
+(2) Der Wirkungsbereich der WKStA erstreckt sich auf das gesamte Bundesgebiet. Die personelle Ausstattung der WKStA hat auf die für ihre Aufgaben erforderlichen rechtlichen, betriebswirtschaftlichen und sonstigen Kenntnisse, Fähigkeiten und Eignung sowie auf hinreichende Erfahrungen im Tätigkeitsbereich sowie zur konzentrierten Führung solcher Verfahren Bedacht zu nehmen.
+(3) Die WKStA hat in den im Gesetz vorgesehenen Fällen der OStA Wien zu berichten; § 8 Abs. 1 erster Satz gilt sinngemäß mit der Maßgabe, dass die WKStA vor einer Beendigung des Ermittlungsverfahrens nach den Bestimmungen des 10. bis 12. Hauptstückes der StPO zu berichten hat. Davor hat sie über bedeutende Verfahrensschritte zu informieren, nachdem diese angeordnet wurden.
+(4) Die WKStA hat dem Bundesminister für Justiz bis Ende April eines jeden Jahres über die im abgelaufenen Kalenderjahr erledigten und über die noch anhängigen Strafsachen zu berichten. In diesem Bericht hat die WKStA ihre Wahrnehmungen über Zustand und Gang der Bekämpfung von Wirtschaftskriminalität sowie Korruptions- und entsprechenden Organisationsdelikten und über Mängel der Gesetzgebung oder des Geschäftsganges aufzunehmen und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
+(5) Es ist in geeigneter Weise – gegebenenfalls im Wege des § 2 Abs. 5a Justizbetreuungsagentur-Gesetz (JBA-G), BGBl. I Nr. 101/2008 – dafür Sorge zu tragen, dass der WKStA zumindest fünf Experten aus dem Finanz- oder Wirtschaftsbereich zur Verfügung stehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40093873","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -231,6 +231,11 @@ language_status: "official"
 (3) Darüber hinaus kann das Bundesministerium für Justiz oder die Oberstaatsanwaltschaft zum Zwecke der wissenschaftlichen Forschung oder aus anderen vergleichbar wichtigen Gründen Einsicht in Tagebücher gestatten. In diesem Fall soll die Einsicht nicht gewährt werden, bevor seit Zurücklegung der Anzeige oder sonstiger Beendigung des Verfahrens zehn Jahre vergangen sind.
 (4) Die Einsicht in den staatsanwaltschaftlichen Ermittlungsakt und diesem angeschlossene Berichte über kriminalpolizeiliche und andere Ermittlungen und Beweisaufnahmen richtet sich ausschließlich nach den Bestimmungen der StPO.
 (5) Die vorstehenden Bestimmungen stehen den Verständigungspflichten nach § 195 StPO nicht entgegen, sofern ein begründetes rechtliches Interesse an der Auskunft besteht.
+
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40123735","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+
+§ 35a. Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, und des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, über die allgemeine Zugänglichkeit von Entscheidungen auch auf Entscheidungen der Staatsanwaltschaften über die Einstellung des Ermittlungsverfahrens nach dem 10. und 11. Hauptstück der StPO, soweit sie von besonderem öffentlichen Interesse sind oder besondere für die Beurteilung gleichgelagerter Verfahren bedeutsame rechtliche Ausführungen beinhalten, sinngemäß anzuwenden. Eine Veröffentlichung hat in der Ediktsdatei zu erfolgen und ist durch die Oberstaatsanwaltschaft anzuordnen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12011492","since":"1986-07-01"} -->
