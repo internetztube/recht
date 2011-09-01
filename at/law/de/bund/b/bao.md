@@ -1546,14 +1546,15 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (5) Abs. 2 zweiter Satz gilt sinngemäß für Abgaben, deren vorsätzliche Verkürzung nicht in den Anwendungsbereich des Finanzstrafgesetzes fällt.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40072307","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 208","id":"NOR40130709","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 208. (1) Die Verjährung beginnt
 - a) in den Fällen des § 207 Abs. 2 mit dem Ablauf des Jahres, in dem der Abgabenanspruch entstanden ist, soweit nicht im Abs. 2 ein anderer Zeitpunkt bestimmt wird;
 - b) in den Fällen des § 207 Abs. 3 mit dem Ablauf des Jahres, in dem die Voraussetzung für die Verhängung der genannten Strafen oder für die Anforderung der Kostenersätze entstanden ist;
 - c) in den Fällen des § 207 Abs. 4 mit dem Ablauf des Jahres, in dem die rückzufordernden Beihilfen, Erstattungen, Vergütungen oder Abgeltungen geleistet wurden;
 - d) in den Fällen des § 200 mit dem Ablauf des Jahres, in dem die Ungewißheit beseitigt wurde;
-- e) in den Fällen des Eintritts eines rückwirkenden Ereignisses im Sinn des § 295a mit Ablauf des Jahres, in dem das Ereignis eingetreten ist.
+- e) in den Fällen des Eintritts eines rückwirkenden Ereignisses im Sinn des § 295a mit Ablauf des Jahres, in dem das Ereignis eingetreten ist;
+- f) in den Fällen des § 293c mit dem Ablauf des Jahres, in dem der Abgabenbehörde die Erfüllung der Tatbestandsvoraussetzungen des § 293c bekannt wird.
 (2) Bei der Erbschafts- und Schenkungssteuer unterliegenden Erwerben von Todes wegen oder Zweckzuwendungen von Todes wegen beginnt die Verjährung frühestens mit Ablauf des Jahres, in dem die Abgabenbehörde vom Erwerb oder von der Zweckzuwendung Kenntnis erlangt.
 
 ## § 209
@@ -1565,11 +1566,12 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (4) Abweichend von Abs. 3 verjährt das Recht, eine gemäß § 200 Abs. 1 vorläufige Abgabenfestsetzung wegen der Beseitigung einer Ungewissheit im Sinn des § 200 Abs. 1 durch eine endgültige Festsetzung zu ersetzen, spätestens fünfzehn Jahre nach Entstehung des Abgabenanspruches.
 
 ## § 209a
-<!-- {"label":"§ 209a","id":"NOR40062327","since":"2005-01-01","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 209a","id":"NOR40130710","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 209a. (1) Einer Abgabenfestsetzung, die in einer Berufungsentscheidung zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
 (2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Berufung oder eines in Abgabenvorschriften vorgesehenen Antrages (§ 85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Berufung oder der Antrag vor diesem Zeitpunkt, wenn ein Antrag auf Aufhebung gemäß § 299 Abs. 1 vor Ablauf der Jahresfrist des § 302 Abs. 1 oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des § 304 eingebracht wurde.
 (3) Sofern nicht Abs. 1 oder 2 anzuwenden ist, darf in einem an die Stelle eines früheren Bescheides tretenden Abgabenbescheid, soweit für einen Teil der festzusetzenden Abgabe bereits Verjährung eingetreten ist, vom früheren Bescheid nicht abgewichen werden.
+(4) Abgabenerklärungen gelten als Anträge im Sinn des Abs. 2, wenn die nach Eintritt der Verjährung vorzunehmende Abgabenfestsetzung zu einer Gutschrift führen würde.
 
 ## § 209b
 <!-- {"label":"§ 209b","id":"NOR40104672","since":"2009-03-26"} -->
@@ -2175,14 +2177,14 @@ ist auch die Abgabenbehörde erster Instanz, deren Bescheid mit Berufung angefoc
 (3) Von der Abgabenbehörde erster Instanz erlassene Aussetzungsbescheide (Abs. 1) verlieren ihre Wirksamkeit, sobald die Partei (§ 78) die Fortsetzung des Berufungsverfahrens beantragt.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40104688","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 282","id":"NOR40130712","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 282. (1) Die Entscheidung über Berufungen obliegt namens des Berufungssenates dem Referenten (§ 270 Abs. 3), außer
 - 1. in der Berufung (§ 250), im Vorlageantrag (§ 276 Abs. 2) oder in der Beitrittserklärung (§ 258 Abs. 1) wird die Entscheidung durch den gesamten Berufungssenat beantragt oder
 - 2. der Referent verlangt, dass der gesamte Berufungssenat zu entscheiden hat.
 Ein Verlangen nach Z 2 ist zulässig, wenn die zu entscheidenden Fragen besondere Schwierigkeiten tatsächlicher oder rechtlicher Art aufweisen oder wenn der Entscheidung grundsätzliche Bedeutung zukommt. Ein solches Verlangen ist weiters zulässig, wenn die Verbindung von Berufungen, über die der gesamte Berufungssenat zu entscheiden hat, mit Berufungen, über die ansonsten der Referent namens des Berufungssenates zu entscheiden hätte, zu einem gemeinsamen Verfahren insbesondere zur Vereinfachung und Beschleunigung des Verfahrens zweckmäßig ist. Das Verlangen ist zu begründen; es kann bis zur Bekanntgabe (§ 97) der Entscheidung über die Berufung gestellt werden.
 (2) Obliegt die Entscheidung über Berufungen dem gesamten Berufungssenat (§ 270 Abs. 5), so können die der Abgabenbehörde zweiter Instanz gemäß § 279 Abs. 1 und 2 eingeräumten Rechte zunächst vom Referenten ausgeübt werden. Diesem obliegen auch zunächst die Erlassung von Mängelbehebungsaufträgen (§ 85 Abs. 2), Gegenstandsloserklärungsbescheiden (§ 256 Abs. 3) und von Aufträgen gemäß § 86a Abs. 1 sowie die Verfügung der Aussetzung der Entscheidung gemäß § 281 Abs. 1.
-(3) Berichtigungen (§ 293, § 293b) und Aufhebungen (§ 300) der gemäß Abs. 1 oder 2 ergangenen Bescheide obliegen dem Referenten, wenn jedoch der gesamte Berufungssenat entschieden hat, dem Berufungssenat.
+(3) Berichtigungen (§ 293, § 293b und § 293c) und Aufhebungen (§ 300) der gemäß Abs. 1 oder 2 ergangenen Bescheide obliegen dem Referenten, wenn jedoch der gesamte Berufungssenat entschieden hat, dem Berufungssenat.
 (4) Die gemäß Abs. 1 oder 2 ergehenden Bescheide wirken wie Bescheide des gesamten Berufungssenates.
 
 ## § 283
@@ -2285,6 +2287,11 @@ Ein Verlangen nach Z 2 ist zulässig, wenn die zu entscheidenden Fragen besonder
 
 § 293b. Die Abgabenbehörde kann auf Antrag einer Partei (§ 78) oder von Amts wegen einen Bescheid insoweit berichtigen, als seine Rechtswidrigkeit auf der Übernahme offensichtlicher Unrichtigkeiten aus Abgabenerklärungen beruht.
 
+## § 293c
+<!-- {"label":"§ 293c","id":"NOR40130715","since":"2011-09-01"} -->
+
+§ 293c. Die Abgabenbehörde kann auf Antrag einer Partei (§ 78) oder von Amts wegen einen Abgaben- oder Feststellungsbescheid insoweit berichtigen, als in ihm ein Sachverhalt nicht mehr berücksichtigt werden darf, der sich in der Folge bei der- oder denselben Partei(en) mehrfach oder gar nicht abgabenrechtlich auswirkt, obwohl seine einmalige Berücksichtigung in einer periodenübergreifenden Betrachtung geboten wäre.
+
 ## § 294
 <!-- {"label":"§ 294","id":"NOR40032045","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
 
@@ -2295,11 +2302,17 @@ Ein Verlangen nach Z 2 ist zulässig, wenn die zu entscheidenden Fragen besonder
 (3) Die Bestimmungen der Abgabenvorschriften über die Änderung und den Widerruf von Bescheiden der im Abs. 1 bezeichneten Art bleiben unberührt.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR12050440","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 295","id":"NOR40130713","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 295. (1) Ist ein Bescheid von einem Feststellungsbescheid abzuleiten, so ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Fall der nachträglichen Abänderung, Aufhebung oder Erlassung des Feststellungsbescheides von Amts wegen durch einen neuen Bescheid zu ersetzen oder, wenn die Voraussetzungen für die Erlassung des abgeleiteten Bescheides nicht mehr vorliegen, aufzuheben. Mit der Änderung oder Aufhebung des abgeleiteten Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des Feststellungsbescheides oder der nachträglich erlassene Feststellungsbescheid rechtskräftig geworden ist.
 (2) Ist ein Bescheid von einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid abzuleiten, so gilt Abs. 1 sinngemäß.
 (3) Ein Bescheid ist ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, auch ansonsten zu ändern oder aufzuheben, wenn der Spruch dieses Bescheides anders hätte lauten müssen oder dieser Bescheid nicht hätte ergehen dürfen, wäre bei seiner Erlassung ein anderer Bescheid bereits abgeändert, aufgehoben oder erlassen gewesen. Mit der Änderung oder Aufhebung des Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des anderen Bescheides oder der nachträglich erlassene andere Bescheid rechtskräftig geworden ist.
+(4) Wird eineBerufung, die gegen ein Dokument, das Form und Inhalt eines
+- – Feststellungsbescheides (§ 188) oder eines
+- – Bescheides, wonach eine solche Feststellung zu unterbleiben hat,
+gerichtet ist, als nicht zulässig zurückgewiesen, weil das Dokument kein Bescheid ist, so sind auf das Dokument gestützte Änderungsbescheide (Abs. 1) auf Antrag der Partei (§ 78) aufzuheben. Der Antrag ist vor Ablauf der für Wiederaufnahmsanträge nach § 304 maßgeblichen Frist zu stellen.(Anm. 1)
+(___________________
+Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 4. Dezember 2019, G 159/2019-13, G 226/2019-11, G 248/2019-8 der Bundeskanzlerin zugestellt am 23. Dezember 2019, zu Recht erkannt, dass der Satz „Der Antrag ist vor Ablauf der für Wiederaufnahmsanträge nach § 304 maßgeblichen Frist zu stellen.“ in Abs. 4 idF BGBl. I Nr. 76/2011 verfassungswidrig war (vgl. BGBl. I Nr. 2/2020).)
 
 ## § 295a
 <!-- {"label":"§ 295a","id":"NOR40047430","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
