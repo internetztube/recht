@@ -302,9 +302,9 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 (6) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz kann mit der Besorgung der ihm nach den vorstehenden Absätzen obliegenden Geschäften das zuständige Finanzamt beauftragen.
 
 ## § 30g
-<!-- {"label":"§ 30g","id":"NOR40093958","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
+<!-- {"label":"§ 30g","id":"NOR40124758","since":"2011-09-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-§ 30g. (1) Die im § 30a Abs. 1 lit. a und c genannten Schulen haben die Bestätigungen gemäß § 30e Abs. 3 auszustellen. Sofern diese Bestätigungen zur Erlangung einer Schülerfreifahrt (§ 30f) erforderlich sind, sind hiefür amtlich aufgelegte oder amtlich genehmigte Vordrucke zu verwenden. Diese Bestätigungen dürfen nur für ordentliche Schüler, die zu Beginn des Schuljahres das 26. Lebensjahr noch nicht vollendet haben, und für einen Schüler nur in der für die Erlangung der notwendigen Freifahrausweise erforderlichen Anzahl ausgestellt werden.
+§ 30g. (1) Die im § 30a Abs. 1 lit. a und c genannten Schulen haben die Bestätigungen gemäß § 30e Abs. 3 auszustellen. Sofern diese Bestätigungen zur Erlangung einer Schülerfreifahrt (§ 30f) erforderlich sind, sind hiefür amtlich aufgelegte oder amtlich genehmigte Vordrucke zu verwenden. Diese Bestätigungen dürfen nur für ordentliche Schüler, die zu Beginn des Schuljahres das 24. Lebensjahr noch nicht vollendet haben, und für einen Schüler nur in der für die Erlangung der notwendigen Freifahrausweise erforderlichen Anzahl ausgestellt werden.
 (2) Die amtlich aufgelegten Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen vom Bundesministerium für Jugend und Familie aufzulegen und den Schulen zur Verfügung zu stellen.
 (3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
@@ -333,6 +333,14 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
 (2) Der Fahrpreisersatz darf nur für Lehrlinge in einem anerkannten Lehrverhältnis geleistet werden, die eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besuchen und für die Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Lehrlingen, die weder die österreichische Staatsbürgerschaft noch die Staatsbürgerschaft einer EWR-Vertragspartei oder der Schweiz besitzen, überdies davon abhängig zu machen, dass eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Lehrling Familienbeihilfe bezogen wird.
 (3) Für Teilnehmer an Lehrgängen und Lehrlingsstiftungen nach dem Jugendausbildungs-Sicherungsgesetz, BGBl. I Nr. 91/1998 (JASG), gilt für die Geltungsdauer des JASG deren Weg zwischen der Wohnung im Inland und dem Ort der Ausbildung als Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte. Für die Erlangung einer Lehrlingsfreifahrt oder einer Fahrtenbeihilfe für Lehrlinge gelten die Teilnehmer nach dem JASG als in einem anerkannten Lehrverhältnis stehend.
+
+## § 30k
+<!-- {"label":"§ 30k","id":"NOR40124761","since":"2011-09-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+
+§ 30k. (1) Zur Erlangung der Freifahrt des Lehrlings zwischen der Wohnung und der betrieblichen Ausbildungsstätte ist der hiefür aufgelegte amtliche Vordruck zu verwenden. Darin ist das Lehrverhältnis, der Besuch der Ausbildungsstätte und die Zeitdauer vom Arbeitgeber zu bestätigen. Diese Bestätigung darf nur in der für die Erlangung der notwendigen Fahrausweise erforderlichen Anzahl ausgestellt werden. Die Inanspruchnahme der Lehrlingsfreifahrt ist nur für den Weg zwischen der Wohnung im Inland und der betrieblichen Ausbildungsstätte und darüber hinaus nur für jene Zeiträume zulässig, in denen für den Lehrling ein Anspruch auf Familienbeihilfe besteht, längstens jedoch bis zum Ablauf des Monats, in dem der Lehrling das 24. Lebensjahr vollendet hat.
+(2) Die Vordrucke für die Bestätigungen (Abs. 1) sind zu Lasten des Ausgleichsfonds für Familienbeihilfen vom Bundesministerium für Umwelt, Jugend und Familie aufzulegen und den Arbeitgebern nach Bedarf zur Verfügung zu stellen.
+(3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+(4) Die in dem im Abs. 1 zu Erlangung der Freifahrt oder der Fahrtenbeihilfe vorgesehenen Vordruck notwendigen Bestätigungen hat für die in § 30j Abs. 3 genannten Teilnehmer der nach dem JASG zuständige Ausbildungsberechtigte zu leisten.
 
 ## § 30l
 <!-- {"label":"§ 30l","id":"NOR12095407","since":"1992-09-01","amended_by":"BGBl. Nr. 311/1992"} -->
