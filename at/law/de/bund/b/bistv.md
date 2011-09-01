@@ -67,7 +67,7 @@ in Betracht.
 <!-- {"label":"§ 5","id":"NOR40131436","since":"2011-09-01","amended_by":"BGBl. II Nr. 282/2011"} -->
 
 **Inkrafttreten**
-§ 5. (1) (Anm.: Tritt mit 1.9.2011 in Kraft.)
+§ 5. (1) Diese Verordnung tritt mit 1. Jänner 2009 in Kraft.
 (2) § 1, die Paragraphenbezeichnung des § 5, die Absatzbezeichnung des § 5 Abs. 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 282/2011 treten mit 1. September 2011 in Kraft.
 
 ## Anl. 1
