@@ -131,7 +131,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (7) (Grundsatzbestimmung) Die Ausführungsgesetze der Länder haben jene Regelungen vorzusehen, die zur Durchführung von Schulmodellen im Sinne dieser Bestimmung erforderlich sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40100874","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40130075","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 § 8. Begriffsbestimmungen
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -151,7 +151,9 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
   - aa) gegenstandsbezogene Lernzeit, die sich auf bestimmte Pflichtgegenstände bezieht, und/oder
   - bb) individuelle Lernzeit sowie
   - cc) jedenfalls Freizeit (einschließlich Verpflegung);
-- k) unter Richtwert jene Klassenschülerzahl, welche durch landesausführungsgesetzliche Regelungen unter Bedachtnahme auf Über- und Unterschreitungen anzustreben ist. Der Richtwert bildet zugleich eine der Grundlagen für die im Rahmen der Stellenpläne vom Bund zur Verfügung zu stellenden Ressourcen, die bei Überschreitung des Richtwertes auch für andere Maßnahmen der Förderung am jeweiligen Schulstandort zum Einsatz kommen können.
+- k) unter Richtwert jene Klassenschülerzahl, welche durch landesausführungsgesetzliche Regelungen unter Bedachtnahme auf Über- und Unterschreitungen anzustreben ist. Der Richtwert bildet zugleich eine der Grundlagen für die im Rahmen der Stellenpläne vom Bund zur Verfügung zu stellenden Ressourcen, die bei Überschreitung des Richtwertes auch für andere Maßnahmen der Förderung am jeweiligen Schulstandort zum Einsatz kommen können;
+- l) unter Erziehern Personen, die die Reife- und Diplomprüfung bzw. die Diplomprüfung einer Bildungsanstalt für Sozialpädagogik oder einer Bildungsanstalt für Kindergartenpädagogik (Zusatzausbildung Hortpädagogik) erfolgreich abgelegt haben;
+- m) unter Freizeitpädagogen (Erziehern für die Freizeit an ganztägigen Schulformen) Personen mit erfolgreichem Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40119284","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
@@ -206,7 +208,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (8) Erfolgreich abgelegte Studienberechtigungsprüfungen nach dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985 in der jeweils geltenden Fassung, und Teile von solchen Prüfungen sowie erfolgreich abgelegte Teile einer Reifeprüfung an höheren Schulen für Berufstätige sind als Prüfungen gemäß Abs. 3 anzuerkennen, soweit sie diesen nach Inhalt und Umfang entsprechen.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"NOR40130076","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 8d","id":"NOR40130080","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Führung ganztägiger Schulformen**
 § 8d. (1) Ganztägige Schulformen sind in einen Unterrichtsteil und einen Betreuungsteil gegliedert. Diese können in getrennter oder verschränkter Abfolge geführt werden. Für die Führung einer Klasse mit verschränkter Abfolge des Unterrichts- und des Betreuungsteiles ist erforderlich, daß alle Schüler einer Klasse am Betreuungsteil während der ganzen Woche angemeldet sind sowie daß die Erziehungsberechtigten von mindestens zwei Dritteln der betroffenen Schüler und mindestens zwei Drittel der betroffenen Lehrer zustimmen; in allen übrigen Fällen sind der Unterrichts- und Betreuungsteil getrennt zu führen. Bei getrennter Abfolge dürfen die Schüler für den Betreuungsteil in klassenübergreifenden Gruppen zusammengefaßt werden; der Betreuungsteil darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden.
@@ -590,12 +592,12 @@ Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den ander
 (2) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung des zuständigen Bundesministers zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung aus den Unterrichtsgegenständen Latein, Griechisch oder Darstellende Geometrie abzulegen sind.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40119289","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
+<!-- {"label":"§ 42","id":"NOR40130078","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **§ 42. Lehrer.**
 (1) Der Unterricht in den Klassen der allgemein bildenden höheren Schulen und in den Modulen der Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen; für einzelne Unterrichtsgegenstände dürfen mit ihrer Zustimmung auch Lehrer eingesetzt werden, die keine besondere Ausbildung zur sonderpädagogischen Förderung besitzen.
 (2) Für jede allgemeinbildende höhere Schule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
-(2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher bestellt werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer und für die individuelle Lernzeit und die Freizeit die erforderlichen Lehrer oder Erzieher zu bestellen.
+(2a) An ganztägigen Schulformen kann für die Leitung des Betreuungsteiles ein Lehrer oder Erzieher bestellt werden. Für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrer, für die individuelle Lernzeit die erforderlichen Lehrer oder Erzieher und für die Freizeit die erforderlichen Lehrer, Erzieher oder Freizeitpädagogen zu bestellen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 43
