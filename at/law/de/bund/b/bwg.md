@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40123871","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40130282","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -39,7 +39,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 - 10. die Ausgabe anderer festverzinslicher Wertpapiere zur Veranlagung des Erlöses in anderen Bankgeschäften (sonstiges Wertpapieremissionsgeschäft);
 - 11. die Teilnahme an der Emission Dritter eines oder mehrerer der in Z 7 lit. b bis f genannten Instrumente und die diesbezüglichen Dienstleistungen (Loroemissionsgeschäft);
 - 12. die Entgegennahme von Bauspareinlagen und die Vergabe von Bauspardarlehen nach dem Bausparkassengesetz (Bauspargeschäft);
-- 13. die Verwaltung von Kapitalanlagefonds nach dem Investmentfondsgesetz - InvFG 1993, BGBl. Nr. 532/1993 Art. II (Investmentgeschäft);
+- 13. die Verwaltung von Investmentfonds nach dem Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011 (Investmentgeschäft);
 - 13a. die Verwaltung von Immobilienfonds nach dem Immobilien-Investmentfondsgesetz - ImmoInvFG, BGBl. I Nr. 80/2003 (Immobilienfondsgeschäft);
 - 14. die Errichtung oder Verwaltung von Beteiligungsfonds nach dem Beteiligungsfondsgesetz, BGBl. Nr. 111/1982 (Beteiligungsfondsgeschäft);
 - 15. das Finanzierungsgeschäft durch Erwerb von Anteilsrechten und deren Weiterveräußerung (Kapitalfinanzierungsgeschäft);
@@ -70,7 +70,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40124640","since":"2011-01-01","amended_by":"BGBl. I Nr. 118/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40130283","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -184,10 +184,7 @@ ein Unternehmen, das ausschließlich Aufträge von Anlegern entgegennimmt und ü
   - b) Derivate gemäß Z 1 bis 4 der Anlage 2 zu § 22, wobei auch alle verkauften Optionen zu berücksichtigen sind;
   - c) Wertpapiere;
   - d) ausländische Kapitalanlagefondsanteile gemäß § 24 Abs. 1 InvFG 1993, soweit diese keine Wertpapiere verkörpern;
-- 35. Investmentfondsanteile:
-  - a) Anteile an einem Kapitalanlagefonds einer inländischen Kapitalanlagegesellschaft gemäß § 1 Abs. 1 InvFG 1993;
-  - b) Anteile an einem Investmentfonds, der den Vorschriften der Richtlinie 85/611/EWG unterliegt;
-  - c) Anteile an sonstigen Investmentfonds in Wertpapieren;
+- 35. Investmentfondsanteile: Anteile an einem Investmentfonds gemäß § 3 Abs. 2 Z 30 InvFG 2011;
 - 36. außerbörsliche derivative Instrumente: nicht börsegehandelte Derivate gemäß Anlage 2 zu § 22 und geschriebene Optionen auf die in Z 1 bis 4 dieser Anlage genannten Finanzgeschäfte, die nicht an einer anerkannten Börse mit täglicher Anpassung der Einschusssätze gehandelt oder über eine anerkannte Clearingstelle abgewickelt werden;
 - 37. geregelter Markt: ein Markt gemäß § 1 Abs. 2 BörseG;
 (Anm.: Z 38 und 39 aufgehoben durch BGBl. I Nr. 141/2006)
@@ -266,7 +263,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 76. Freiwillige Rentenzahlungen: zusätzliche Pensionsleistungen, die einem Mitarbeiter von einem Kreditinstitut nach Ermessen im Rahmen seines variablen Vergütungspakets gewährt werden. Diese Leistungen umfassen keine Zusatzpensionen, auf die im Rahmen der betrieblichen Vorsorge ein Anspruch besteht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40123874","since":"2011-05-01","amended_by":"BGBl. I Nr. 107/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40130284","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -297,9 +294,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 4. Sozialversicherungsträger;
 - 5. Unternehmen, die das Pfandleihgewerbe betreiben;
 - 6. anerkannte Wertpapierfirmen gemäß § 2 Z 31 lit. b, Lokale Firmen, die Geschäfte im Sinne von Art. 3 Nummer 1 lit. p der Richtlinie 2006/49/EG betreiben und Unternehmen mit Sitz in einem Drittland gemäß § 15 Abs. 1 Z 4 BörseG, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfassten Geschäfte beschränken; dies gilt in gleicher Weise für solche von Mitgliedern einer Kooperationsbörse (§ 15 Abs. 5 BörseG) getätigten Geschäfte sowie für die im Rahmen der Abwicklung von Börsegeschäften zu tätigenden Geschäfte einer anerkannten Clearingstelle. Die Ausnahmevorschrift erstreckt sich nicht auf die §§ 39 Abs. 3, 40 und 41; die vorgenannten Unternehmen sind im definierten Umfang ihrer Tätigkeiten auch von der Anwendung der Bestimmungen der Gewerbeordnung ausgenommen.
-(4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäfts berechtigt sind, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass
-- 1. an Stelle von 5 Millionen Euro Anfangskapital 2,5 Millionen Euro treten. Wenn der Wert des Fondsvermögens der Kapitalanlagegesellschaft 250 Millionen Euro überschreitet, muss diese über zusätzliche Eigenmittel (§ 23 Abs. 1 Z 1 und 2) verfügen. Diese zusätzlichen Eigenmittel müssen wenigstens 0,02 vH des Betrags, um den der Wert der Portfolios der Kapitalanlagegesellschaft 250 Millionen Euro übersteigt, betragen. Soweit die auf diese Weise errechneten zusätzlichen Eigenmittel einen Betrag von 2 375 000 Euro nicht übersteigen, muss jedoch kein zusätzliches Kapital zugeführt werden. Maximal müssen 7,5 Millionen Euro an zusätzlichen Eigenmitteln gehalten werden. Für die Zwecke dieser Bestimmung gelten als Portfolios von der Kapitalanlagegesellschaft verwaltete Kapitalanlagefonds einschließlich Kapitalanlagefonds, mit deren Verwaltung sie Dritte beauftragt hat, nicht jedoch Kapitalanlagefonds, die sie selbst im Auftrag Dritter verwaltet; die §§ 22 bis 22q, § 23 Abs. 6, 26, 26a, 39a sowie § 103 Z 9 lit. b sind auf Kreditinstitute mit einer Konzession gemäß § 1 Abs. 1 Z 13 nicht anwendbar;
-- 2. unabhängig von der Eigenmittelanforderung gemäß Z 1 die Eigenmittel der Kapitalanlagegesellschaft zu keiner Zeit unter den gemäß § 9 Abs. 2 WAG 2007 zu ermittelnden Betrag absinken dürfen.
+(4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäftes berechtigt sind, sind die §§ 4 und 5 sowie die übrigen Bestimmungen dieses Bundesgesetzes nur soweit anzuwenden, wie das InvFG 2011 dies anordnet; Abs. 8 ist anzuwenden.
 (4a) Für Kreditinstitute, die zum Betrieb des Immobilienfondsgeschäfts gemäß § 1 Abs. 1 Z 13a berechtigt sind, gilt, dass
 - 1. die §§ 22 bis 22q, § 23 Abs. 6, 26, 26a sowie 39a nicht anwendbar sind;
 - 2. die Eigenmittel unabhängig von der Eigenmittelanforderung zu keiner Zeit unter den gemäß § 9 Abs. 2 WAG 2007 zu ermittelnden Betrag absinken dürfen.
@@ -311,7 +306,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - c) sind § 1 Abs. 3, §§ 22 bis 22q, § 23 Abs. 6, § 25 Abs. 3 bis 14, §§ 26, 26a, 29, 39a und § 74 Abs. 3 Z 3 nicht anzuwenden.
 § 27 ist nicht auf die Aktiva der Veranlagungsgemeinschaft anzuwenden;
 - d) unabhängig von den Eigenmittelanforderungen gemäß Z 1 und § 20 BMSVG dürfen die Eigenmittel der Mitarbeitervorsorgekasse zu keiner Zeit unter den gemäß § 9 Abs. 2 WAG 2007 zu ermittelnden Betrag absinken, wobei zur Ermittlung der Betriebsaufwendungen Anlage 1 zu § 40 BMSVG, Formblatt B, Position B.2. heranzuziehen ist.
-(8) Für Kreditinstitute, die zum Betrieb des Investmentgeschäfts, des Immobilienfondsgeschäfts oder des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind; die Vor-Ort-Prüfung umfasst auch die jeweiligen Depotbanken im Hinblick auf die Einhaltung der Bestimmungen des InvFG 1993, ImmoInvFG oder BMSVG. § 70 Abs. 1a und 1b und § 79 Abs. 4 sind für diese Kreditinstitute nicht anwendbar. § 79 Abs. 4a ist mit der Maßgabe anwendbar, dass nur Satz eins bis drei und der letzte Satz gelten.
+(8) Für Kreditinstitute, die zum Betrieb des Investmentgeschäfts, des Immobilienfondsgeschäfts oder des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind; die Vor-Ort-Prüfung umfasst auch die jeweiligen Depotbanken im Hinblick auf die Einhaltung der Bestimmungen des InvFG 2011, ImmoInvFG oder BMSVG. § 70 Abs. 1a und 1b und § 79 Abs. 4 sind für diese Kreditinstitute nicht anwendbar. § 79 Abs. 4a ist mit der Maßgabe anwendbar, dass nur Satz eins bis drei und der letzte Satz gelten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40123875","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
@@ -882,7 +877,7 @@ unbeschadet § 21f dürfen andere als die in lit. a und b genannten Wechsel nur 
 (8) Der Bankprüfer hat die Zulässigkeit und Richtigkeit der Netting-Vereinbarungen sowie die Erfüllung der von der FMA per Verordnung erlassenen Bedingungen für die Anwendung von vertraglichen Netting-Vereinbarungen zu prüfen und im bankaufsichtlichen Prüfungsbericht zu erläutern. Die Oesterreichische Nationalbank hat der FMA auf deren Verlangen gutachtliche Äußerungen über die Zulässigkeit und Richtigkeit der Netting-Vereinbarungen zu erstatten. Die Oesterreichische Nationalbank ist berechtigt, hierüber erforderliche Informationen und Unterlagen von den zuständigen Behörden im Ausland einzuholen. Bestehen für die FMA auf Grund der gutachtlichen Äußerungen sowie der eingeholten Informationen oder anderer Umstände Zweifel an der Rechtswirksamkeit der Netting-Vereinbarung, so hat sie dies dem Kreditinstitut mitzuteilen. Das Kreditinstitut hat eine Abschrift dieser Mitteilung dem Kontrahenten zur Verfügung zu stellen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40089786","since":"2007-08-01","amended_by":"BGBl. I Nr. 60/2007"} -->
+<!-- {"label":"§ 22a","id":"NOR40130285","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **2. Unterabschnitt: Kreditrisiko**
 **Kreditrisiko-Standardansatz**
@@ -927,7 +922,7 @@ Forderungen, die keine Wertpapiere betreffen und folgende Voraussetzungen erfül
 der Barwert von Retail-Leasingzahlungen kann dieser Forderungsklasse zugeordnet werden;
 - 3. überfällige Forderungen: Forderungen aus Bankgeschäften, die seit mehr als 90 Tagen im Verzug sind;
 - 4. Forderungen mit hohem Risiko: Investitionen in Venture Capital oder Private Equity oder Forderungen mit gleichwertigem Risiko;
-- 5. gedeckte Schuldverschreibungen: Schuldverschreibungen gemäß § 20 Abs. 3 Z 7 InvFG 1993 oder von EWR-Kreditinstituten ausgegebene Schuldverschreibungen mit besonderen Vorkehrungen zur Sicherung der Ansprüche der Anleihegläubiger; die genauen Eigenschaften dieser Schuldverschreibungen sind von der FMA durch Verordnung festzusetzen und haben den Kriterien in Anhang VI, Teil 1, Nummer 68 der Richtlinie 2006/48/EG zu entsprechen.
+- 5. gedeckte Schuldverschreibungen: Schuldverschreibungen gemäß § 74 Abs. 4 InvFG 2011 oder von EWR-Kreditinstituten ausgegebene Schuldverschreibungen mit besonderen Vorkehrungen zur Sicherung der Ansprüche der Anleihegläubiger; die genauen Eigenschaften dieser Schuldverschreibungen sind von der FMA durch Verordnung festzusetzen und haben den Kriterien in Anhang VI, Teil 1, Nummer 68 der Richtlinie 2006/48/EG zu entsprechen.
 (6) Für Verbriefungspositionen gemäß Abs. 4 Z 13 sind die gewichteten Forderungsbeträge gemäß § 22c Abs. 1 zu ermitteln.
 (7) Die FMA hat zum Zwecke der ordnungsgemäßen Erfassung des Kreditrisikos zur Bestimmung der Bemessungsgrundlage gemäß Abs. 1 durch Verordnung festzulegen:
 - 1. die Gewichte, die den in Abs. 4 genannten Forderungsklassen mit Ausnahme der Z 13 zugeordnet werden, und deren Zuordnungskriterien;
@@ -1402,7 +1397,7 @@ Soweit in Anhang V der Richtlinie 2006/49/EG eine Wahlmöglichkeit vorgesehen is
 (3) Überschreitet ein Kreditinstitut an zwölf aufeinander folgenden Meldestichtagen in der Meldung gemäß § 74 Abs. 2 eine der in Abs. 1 Z 1 oder 2 oder einmalig eine der in Abs. 1 Z 3 oder 4 genannten Grenzen, so hat es ab dem nächstfolgenden Geschäftsjahr das Mindesteigenmittelerfordernis für das Handelsbuch gemäß § 22o Abs. 1 zu ermitteln und dies der FMA und der Oesterreichischen Nationalbank unverzüglich anzuzeigen. Von dieser Ermittlung des Mindesteigenmittelerfordernisses kann nach Ablauf von zwei Geschäftsjahren abgegangen werden, sofern in diesem Zeitraum die Grenzen des Abs. 1 Z 1 und 2 nie überschritten wurden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40123879","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40130286","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **5. Unterabschnitt: Eigenmittel**
 **Eigenmittel**
@@ -1472,7 +1467,7 @@ ist ein Kreditinstitut der Originator einer Verbriefung, dürfen die Nettogewinn
 (9) Neubewertungsreserven sind nicht realisierte Reserven in Höhe von 45 vH nachfolgender Unterschiedsbeträge:
 - 1. Dem Buchwert und dem gutachtlichen Verkehrswert bei Grundstücken, grundstücksgleichen Rechten und Gebäuden; bei Ermittlung des gutachtlichen Verkehrswertes ist § 12 Abs. 1 und 2 Hypothekenbankgesetz anzuwenden; diese Werte sind mindestens alle drei Jahre durch Bewertungsgutachten zu ermitteln, für die das Kreditinstitut einen aus mindestens drei Mitgliedern bestehenden Sachverständigenausschuß zu bestellen hat; liegt der gutachtliche Verkehrswert unter dem Buchwert, sind die Neubewertungsreserven um diesen negativen Wert zu kürzen;
 - 2. dem Buchwert und dem Kurswert bei Wertpapieren, die zum Handel an einem geregelten Markt oder einer anderen anerkannten Börse zugelassen sind; bei Vorliegen besonderer Umstände ist ein niedrigerer Wert als der Börsekurs anzusetzen; wird von der Bewertung der Wertpapiere nach den Grundsätzen des Anlagevermögens Gebrauch gemacht, sind die Neubewertungsreserven um den Unterschiedsbetrag zwischen dem maßgeblichen Wert und dem höheren Buchwert zu kürzen; stille Reserven gemäß § 57 Abs. 1 sind dem Buchwert der Wertpapiere bei Ermittlung des Unterschiedsbetrages hinzuzurechnen;
-- 3. dem Buchwert und dem Rücknahmepreis bei Investmentzertifikaten über Kapitalanlagefonds, die
+- 3. dem Buchwert und dem Rücknahmepreis bei Investmentzertifikaten über Investmentfonds, die
   - a) gemäß den Richtlinien 85/611/EWG und 88/220/EWG errichtet wurden und
   - b) die Fondsbestimmungen eine Rücknahmeverpflichtung der Kapitalanlagegesellschaft zum angegebenen Rücknahmepreis enthalten.
 Neubewertungsreserven können nur berücksichtigt werden, wenn in die Berechnung der Unterschiedsbeträge jeweils sämtliche Aktivposten der Z 1 bis 3 einbezogen werden.
@@ -1567,7 +1562,7 @@ Das übergeordnete Kreditinstitut hat den Nachweis über die Erfüllung der Bedi
 - 6. das übergeordnete Kreditinstitut hat innerhalb der Kreditinstitutsgruppe Systeme zur Überwachung und Kontrolle der Devisen- und Goldpositionen einzurichten, in die auch jene Institute einzubeziehen sind, deren Devisen- und Goldpositionen nicht konsolidiert werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40120627","since":"2010-12-31","amended_by":"BGBl. I Nr. 72/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40130287","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **7. Unterabschnitt: Liquidität**
 **Liquidität**
@@ -1629,7 +1624,7 @@ Folgende Hundertsätze sind anzuwenden:
 - 7. der Betrag, um den die durchschnittliche Liquidität ersten Grades die gemäß Abs. 7 erforderliche übersteigt;
 - 8. vom Bundesminister für Finanzen ausgegebene Bundesschatzscheine im Rahmen der Ermächtigung des jeweiligen Bundes-Finanzgesetzes, die nicht gemäß Abs. 4 flüssige Mittel ersten Grades sind, deren Laufzeit sechs bis 36 Monate beträgt;
 - 9. Miteigentumsanteile im Sinne des Investmentfondsgesetzes in der Höhe des Rückgabepreises, wenn
-  - a) der Kapitalanlagefonds nur aus flüssigen Mitteln gemäß Abs. 6 und Z 1 bis 8 gebildet wird und Derivate (§ 21 InvFG 1993) ausschließlich zur Absicherung des Fondsvermögens verwendet werden;
+  - a) der Kapitalanlagefonds nur aus flüssigen Mitteln gemäß Abs. 6 und Z 1 bis 8 gebildet wird und Derivate (§ 73 InvFG 2011) ausschließlich zur Absicherung des Fondsvermögens verwendet werden;
   - b) auf Verlangen des Anteilinhabers diesem gegen Rückgabe des Anteilscheines, der Erträgnisscheine und des Erneuerungsscheines sein Anteil aus dem Kapitalanlagefonds binnen 30 Tagen auszuzahlen ist;
   - c) die lit. a entsprechende Zusammensetzung des Kapitalanlagefonds und die Rücknahmeverpflichtung des Anteilscheines gemäß lit. b im „Amtsblatt zur Wiener Zeitung” veröffentlicht und der FMA und der Oesterreichischen Nationalbank angezeigt wurde und
   - d) eine Veröffentlichung gemäß lit. e nicht erfolgt ist;
@@ -2758,13 +2753,13 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40123883","since":"2010-12-31","amended_by":"BGBl. I Nr. 107/2010"} -->
+<!-- {"label":"§ 73","id":"NOR40130288","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben der FMA unverzüglich schriftlich anzuzeigen, wobei im Fall einer Beschlussfassung das Eintreten der Wirksamkeit des Beschlussgegenstandes nicht abzuwarten ist:
 - 1. Jede Satzungsänderung und den Beschluss auf Auflösung;
 - 2. jede Änderung der Voraussetzungen gemäß § 5 Abs. 1 Z 6, 7, 10 und 13 bei bestehenden Geschäftsleitern;
-- 3. jede Änderung in der Person der Geschäftsleiter sowie die Einhaltung von § 5 Abs. 1 Z 6 bis 11 und 13;
+- 3. jede Änderung in der Person der Geschäftsleiter sowie die Einhaltung von § 5 Abs. 1 Z 6 bis 11 und 13 und im Falle einer Depotbank gemäß § 41 InvFG 2011 die Einhaltung des § 41 Abs. 2 InvFG 2011;
 - 4. die Eröffnung, Verlegung, Schließung oder vorübergehende Einstellung des Geschäftsbetriebes der Hauptniederlassung;
 - 5. Umstände, die für einen ordentlichen Geschäftsleiter erkennen lassen, daß die Erfüllbarkeit der Verpflichtungen gefährdet ist;
 - 6. den Eintritt der Zahlungsunfähigkeit oder der Überschuldung;
@@ -3244,7 +3239,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40123884","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
+<!-- {"label":"§ 93","id":"NOR40130289","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
 
 **XIX. Einlagensicherung und Anlegerentschädigung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen oder sicherungspflichtige Wertpapierdienstleistungen gemäß Abs. 2a durchführen, haben der Sicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Sicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2 und zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen gemäß Abs. 2a; § 7 Abs. 2 ist anzuwenden.
@@ -3281,7 +3276,7 @@ die Einlagen auf Verlangen des Einlegers und nach Legitimierung innerhalb von zw
 - 2. Eigenmittelbestandteile gemäß § 23 ohne Rücksicht auf ihre Anrechenbarkeit,
 - 3. Einlagen und Forderungen in Zusammenhang mit Transaktionen, auf Grund derer Personen in einem Strafverfahren wegen Geldwäscherei rechtskräftig verurteilt worden sind (§§ 165 und 278a Abs. 2 StGB),
 - 4. Einlagen und Forderungen von Staaten und Zentralverwaltungen sowie Einlagen und Forderungen regionaler und örtlicher Gebietskörperschaften,
-- 5. Einlagen und Forderungen von Organismen für gemeinsame Anlagen in Wertpapieren (Richtlinie 85/611/EWG), Kapitalanlagegesellschaften und Kapitalanlagefonds sowie Einlagen und Forderungen von Unternehmen der Vertragsversicherung, Pensionskassen, Pensions- und Rentenfonds,
+- 5. Einlagen und Forderungen von Organismen für gemeinsame Anlagen in Wertpapieren (Richtlinie 2009/65/EG), Verwaltungsgesellschaften und Investmentfonds sowie Einlagen und Forderungen von Unternehmen der Vertragsversicherung, Pensionsversicherung, Pensionskassen, Pensions- und Rentenfonds,
 - 6. Einlagen und Forderungen von
   - a) Geschäftsleitern und Mitgliedern gesetzlich oder satzungsgemäß zuständiger Aufsichtsorgane des Kreditinstitutes oder der Wertpapierfirma gemäß § 12 Abs. 1 WAG 2007 sowie bei Kreditgenossenschaften von ihren Vorstandsmitgliedern,
   - b) persönlich haftenden Gesellschaftern von Kreditinstituten oder Wertpapierfirmen in der Rechtsform einer Personengesellschaft des Handelsrechts,
