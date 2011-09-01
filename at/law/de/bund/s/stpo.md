@@ -148,7 +148,7 @@ language_status: "official"
 (3) Soweit in diesem Gesetz der Begriff Kriminalpolizei verwendet wird, werden damit die Sicherheitsbehörden und -dienststellen sowie ihre Organe (Abs. 2) in Ausübung der Kriminalpolizei bezeichnet.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40093927","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40129914","since":"2011-09-01","amended_by":"BGBl. I Nr. 67/2011"} -->
 
 **2. Abschnitt**
 **Staatsanwaltschaften und ihre Zuständigkeiten**
@@ -169,7 +169,7 @@ language_status: "official"
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40110145","since":"2010-01-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 20a","id":"NOR40130090","since":"2011-09-01","amended_by":"BGBl. I Nr. 67/2011"} -->
 
 **Korruptionsstaatsanwaltschaft (KStA)**
 § 20a. (1) Der KStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
@@ -228,12 +228,12 @@ language_status: "official"
 (6) Eine örtlich unzuständige Staatsanwaltschaft hat bei ihr einlangende Anzeigen, Berichte und Rechtshilfeersuchen an die zuständige weiterzuleiten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40114307","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40123703","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **Zusammenhang**
 § 26. (1) Das Ermittlungsverfahren ist von derselben Staatsanwaltschaft gemeinsam zu führen, wenn ein Beschuldigter der Begehung mehrerer strafbarer Handlungen verdächtig ist oder mehrere Personen an derselben strafbaren Handlung beteiligt sind (§ 12 StGB). Gleiches gilt, wenn mehrere Personen der Begehung strafbarer Handlungen verdächtig sind, die sonst in einem engen sachlichen Zusammenhang stehen.
 (2) Bei der Bestimmung der Zuständigkeit nach Abs. 1 sind besondere Vorschriften anderer Gesetze zu beachten. Des Weiteren zieht die Staatsanwaltschaft, die für das Ermittlungsverfahren wegen einer Straftat zuständig ist, für die im Hauptverfahren ein Gericht höherer Ordnung zuständig wäre (§ 37 Abs. 2), das Verfahren wegen anderer Straftaten an sich; im Übrigen entscheidet die Zuständigkeit für den unmittelbaren Täter, wenn jedoch keiner dieser Fälle vorliegt, das Zuvorkommen.
-(3) Im Verhältnis zur KStA ist ein Zusammenhang nach den vorstehenden Bestimmungen nicht anzunehmen, wenn das Verfahren wegen der Straftaten, die eine Zuständigkeit der KStA begründen würde, im Hinblick auf die Dauer und den Umfang der Ermittlungen oder das Gewicht der Straftat von untergeordneter Bedeutung ist.
+(3) Im Verhältnis zur WKStA ist ein Zusammenhang nach den vorstehenden Bestimmungen nicht anzunehmen, wenn das Verfahren wegen der Straftaten, die eine Zuständigkeit der WKStA begründen würde, im Hinblick auf die Dauer und den Umfang der Ermittlungen oder das Gewicht der Straftat von untergeordneter Bedeutung ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40050486","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -248,12 +248,10 @@ language_status: "official"
 § 28. Die Oberstaatsanwaltschaft kann von Amts wegen oder auf Antrag aus Gründen der öffentlichen Sicherheit oder aus anderen wichtigen Gründen ein Verfahren der zuständigen Staatsanwaltschaft abnehmen und innerhalb ihres Sprengels einer anderen Staatsanwaltschaft übertragen. Ein solcher wichtiger Grund kann auch dann vorliegen, wenn das Verfahren erster Instanz gegen ein Organ derselben Staatsanwaltschaft oder gegen einen Richter eines Gerichts, in dessen Sprengel die Staatsanwaltschaft ihren Sitz hat, oder gegen ein Organ der Sicherheitsbehörde oder Sicherheitsdienststelle im örtlichen Zuständigkeitsbereich der Staatsanwaltschaft zu führen ist. Unterstehen die Staatsanwaltschaften verschiedenen Oberstaatsanwaltschaften, so kommt diese Befugnis der Generalprokuratur zu. Gleiches gilt für den Fall eines Zuständigkeitskonflikts. § 39 Abs. 2 gilt sinngemäß.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40114308","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 28a","id":"NOR40123704","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
-**Zusammenhang und Zuständigkeitskonflikt bei Verfahren der KStA**
-§ 28a. (1) Die KStA hat in den Fällen des Zusammenhangs gemäß den §§ 26 und 27 vorzugehen. Wäre nach der in § 26 Abs. 2 enthaltenen Rangfolge eine andere Staatsanwaltschaft zuständig, so kann die KStA das Verfahren gegen die Beschuldigten oder wegen der Straftaten, für die im Hauptverfahren ein Gericht höherer Ordnung zuständig wäre, trennen und der danach zuständigen Staatsanwaltschaft abtreten; darüber hinaus kann die KStA auf diese Weise vorgehen, wenn das Verfahren wegen die Zuständigkeit der KStA begründenden Straftaten beendet wird. Gleiches gilt unter den im § 26 Abs. 3 umschriebenen Voraussetzungen. Im Übrigen hat die Staatsanwaltschaft, die zuerst von einer Straftat im Sinne des § 20a Abs. 1 Kenntnis erlangt, die keinen Aufschub duldenden Anordnungen zu treffen und das Verfahren an die KStA abzutreten.
-(2) Die KStA kann das Verfahren an die sonst nach den Bestimmungen der §§ 25 und 26 zuständige Staatsanwaltschaft übertragen, wenn an der Strafverfolgung ein besonderes öffentliches Interesse wegen der Bedeutung der Straftat oder der Person des Angeklagten nicht besteht. Die Staatsanwaltschaft, an die das Verfahren übertragen wird, kann ihre Zuständigkeit nicht ablehnen, es sei denn, dass einer der in §§ 25 Abs. 5 und 6 oder 26 geregelten Fälle hervorkommt. Die Staatsanwaltschaft, an die das Verfahren übertragen wurde, hat der KStA auf deren Ersuchen über den Ausgang des Strafverfahrens zu berichten.
-(3) Die Generalprokuratur hat für den Fall eines Zuständigkeitskonflikts zwischen KStA und anderen Staatsanwaltschaften gemäß § 28 zu entscheiden, welchen von ihnen nach den vorstehenden Absätzen die Zuständigkeit zukommt. Gleiches gilt für den Fall, dass die KStA als zuständige Staatsanwaltschaft bestimmt oder ihr ein Verfahren abgenommen werden soll.
+**Zuständigkeitskonflikt bei Verfahren der WKStA**
+§ 28a. Die Generalprokuratur hat für den Fall eines Zuständigkeitskonflikts zwischen WKStA und anderen Staatsanwaltschaften gemäß § 28 zu entscheiden, welchen von ihnen die Zuständigkeit zukommt. Gleiches gilt für den Fall, dass der WKStA ein Verfahren aus den in § 28 genannten Gründen abgenommen werden soll.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40105970","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -336,6 +334,13 @@ language_status: "official"
 (3) Soweit in diesem Gesetz nichts anderes bestimmt wird, entscheidet außerhalb der Hauptverhandlung der Vorsitzende allein.
 (4) Die Geschworenen werden in dem vom Gesetz (15. Hauptstück) vorgesehenen Umfang tätig; die Schöffen üben in der Hauptverhandlung das Richteramt im vollen Umfang aus. Soweit im Einzelnen nichts anderes bestimmt wird, sind die für Richter geltenden Vorschriften auch auf Geschworene und Schöffen anzuwenden. Die Voraussetzungen und das Verfahren zur Berufung von Geschworenen und Schöffen sind im Geschworenen- und Schöffengesetz 1990, BGBl. Nr. 256, geregelt.
 
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40123706","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+
+**Zuständigkeit für Wirtschaftsstrafsachen und Korruption**
+§ 32a. (1) Den beim Landesgericht für Strafsachen Wien eingerichteten besonderen Gerichtsabteilungen (§ 32a GOG) obliegt für das gesamte Bundesgebiet die Führung des Hauptverfahrens auf Grund von Anklagen wegen der in § 20a genannten Straftaten, soweit eine Delegierung gemäß § 39 Abs. 1a erfolgt ist.
+(2) Nach den Bestimmungen der §§ 31 und 32 entscheidet das Landesgericht durch Einzelrichter oder als Geschworenen- und Schöffengericht. § 213 Abs. 6 zweiter und dritter Satz sind nicht anzuwenden.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40124596","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
@@ -394,10 +399,11 @@ language_status: "official"
 § 38. Ein Gericht, das sich für unzuständig hält, hat bei ihm eingebrachte Anträge, Einsprüche und Beschwerden dem zuständigen zu überweisen; § 213 Abs. 6 bleibt unberührt. Bei Gefahr im Verzug hat jedes Gericht innerhalb seiner sachlichen Zuständigkeit vor der Überweisung unaufschiebbare Entscheidungen zu treffen und unaufschiebbare Beweisaufnahmen durchzuführen. Sofern auch das Gericht, dem überwiesen wird, seine Zuständigkeit bezweifelt, hat es die Entscheidung des gemeinsam übergeordneten Gerichts zu erwirken, gegen die ein Rechtsmittel nicht zusteht.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40050498","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 39","id":"NOR40123705","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
 **Delegierung**
-§39. (1) Im Haupt- und Rechtsmittelverfahren kann das Oberlandesgericht von Amts wegen oder auf Antrag aus Gründen der öffentlichen Sicherheit oder aus anderen wichtigen Gründen eine Strafsache dem zuständigen Gericht abnehmen und innerhalb seines Sprengels einem anderen Gericht gleicher Ordnung delegieren. Ein solcher wichtiger Grund liegt auch dann vor, wenn das Verfahren erster Instanz gegen einen Richter desselben oder eines unterstellten Gerichts oder gegen einen Staatsanwalt einer Staatsanwaltschaft oder gegen ein Organ der Sicherheitsbehörde oder Sicherheitsdienststelle, in deren Sprengel oder örtlichem Zuständigkeitsbereich sich das zuständige Gericht befindet, zu führen ist. Über Delegierung an ein anderes Oberlandesgericht oder an ein Gericht im Sprengel eines anderen Oberlandesgerichts entscheidet der Oberste Gerichtshof.
+§ 39. (1) Im Haupt- und Rechtsmittelverfahren kann das Oberlandesgericht von Amts wegen oder auf Antrag aus Gründen der öffentlichen Sicherheit oder aus anderen wichtigen Gründen eine Strafsache dem zuständigen Gericht abnehmen und innerhalb seines Sprengels einem anderen Gericht gleicher Ordnung delegieren. Ein solcher wichtiger Grund liegt auch dann vor, wenn das Verfahren erster Instanz gegen einen Richter desselben oder eines unterstellten Gerichts oder gegen einen Staatsanwalt einer Staatsanwaltschaft oder gegen ein Organ der Sicherheitsbehörde oder Sicherheitsdienststelle, in deren Sprengel oder örtlichem Zuständigkeitsbereich sich das zuständige Gericht befindet, zu führen ist. Über Delegierung an ein anderes Oberlandesgericht oder an ein Gericht im Sprengel eines anderen Oberlandesgerichts entscheidet der Oberste Gerichtshof.
+(1a) Ein wichtiger Grund im Sinne des Abs. 1 liegt auch in Verfahren vor, die von der WKStA auf Grund der Bestimmungen der §§ 20a und 20b geführten werden, wenn die Führung des Hauptverfahrens vor den nach § 32a Gerichtsorganisationsgesetz eingerichteten besonderen Gerichtsabteilungen des Landesgerichts für Strafsachen Wien im Hinblick auf den Umfang des Verfahrens, den Haftort der Beschuldigten, den Aufenthalt von Zeugen, Sachverständigen und anderen Beweismitteln oder zur Vermeidung von Verzögerungen oder Verringerung von Kosten einer wirksamen und zügigen Führung des Hauptverfahrens in Wirtschafts- und Korruptionsstrafsachen zweckmäßig wäre. In diesem Fall hat der Oberste Gerichtshof oder das Oberlandesgericht Wien auf Antrag des Angeklagten oder der WKStA das Verfahren dem zuständigen Gericht abzunehmen und seine Führung den erwähnten besonderen Gerichtsabteilungen des Landesgerichts für Strafsachen Wien zu übertragen, soweit deren Zuständigkeit nicht ohnedies nach § 36 Abs. 3 vorletzter Satz begründet wäre.
 (2) Ein Antrag auf Delegierung steht der Staatsanwaltschaft und dem Beschuldigten zu; das Gericht kann sie anregen. Der Antrag ist bei dem Gericht einzubringen, das für das Verfahren zuständig ist, und hat eine Begründung zu enthalten.
 
 ## § 40
@@ -1041,11 +1047,11 @@ language_status: "official"
 (4) Mit jedem Bericht sind der Staatsanwaltschaft, soweit dies noch nicht geschehen ist, alle für die Beurteilung der Sach- und Rechtslage erforderlichen kriminalpolizeilichen Akten zu übermitteln oder auf elektronischem Weg zugänglich zu machen.
 
 ## § 100a
-<!-- {"label":"§ 100a","id":"NOR40110149","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 100a","id":"NOR40123709","since":"2011-09-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
-**Berichte an die Korruptionsstaatsanwaltschaft**
-§ 100a. (1) Die Kriminalpolizei hat der KStA über jeden Verdacht einer im § 20a Abs. 1 erwähnten Straftat gemäß § 100 Abs. 2 Z 1 zu berichten.
-(2) Die KStA kann aus Zweckmäßigkeitsgründen und zur Vermeidung von Verzögerungen andere Staatsanwaltschaften um Durchführung einzelner Ermittlungs- oder sonstiger Amtshandlungen ersuchen. Diese haben solchen Ersuchen der KStA zu entsprechen und im Übrigen die KStA in vollem Umfang, insbesondere auch durch Zuweisung entsprechend ausgestatteter Arbeitsplätze und des notwendigen Kanzlei- und Schreibdienstes für die Dauer vor Ort erforderlicher Amtshandlungen zu unterstützen.
+**Berichte an die WKStA**
+§ 100a. (1) Die Kriminalpolizei hat der WKStA über jeden Verdacht einer im § 20a Abs. 1 erwähnten Straftat gemäß § 100 Abs. 2 Z 1 zu berichten.
+(2) Die WKStA kann aus Zweckmäßigkeitsgründen und zur Vermeidung von Verzögerungen andere Staatsanwaltschaften um Durchführung einzelner Ermittlungs- oder sonstiger Amtshandlungen ersuchen. Diese sind verpflichtet, die WKStA in vollem Umfang zu unterstützen und Hilfe bei der Strafverfolgung zu leisten.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40050560","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4392,7 +4398,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (2) Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 516
-<!-- {"label":"§ 516","id":"NOR40130573","since":"2011-07-30","amended_by":"BGBl. I Nr. 67/2011"} -->
+<!-- {"label":"§ 516","id":"NOR40130574","since":"2011-09-01","amended_by":"BGBl. I Nr. 67/2011"} -->
 
 **Übergangsbestimmungen**
 § 516. (1) Die durch das Strafprozessreformgesetz und das Bundesgesetz, BGBl. I Nr. 93/2007, geänderten Verfahrensbestimmungen dieses Bundesgesetzes sind in Strafverfahren nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen.
