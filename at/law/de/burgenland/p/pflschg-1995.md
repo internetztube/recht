@@ -83,7 +83,7 @@ language_status: "official"
 (2) Im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in den sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung der Schulbehörde erster Instanz der Unterricht im Pflichtgegenstand Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht in diesem Pflichtgegenstand erteilt werden könnte. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40007433","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
+<!-- {"label":"§ 7","id":"LBG40014508","since":"2011-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
 
 **§ 7**
 **Führung ganztägiger Schulformen (Schulen mit Tagesbetreuung)**
@@ -145,7 +145,7 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (5) Über die Organisationsform gemäß Abs. 2 zweiter Satz, Abs. 3 Z 1 und 2 und Abs. 4 entscheidet nach den örtlichen Verhältnissen die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40007953","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
+<!-- {"label":"§ 12","id":"LBG40014510","since":"2011-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
 
 **§ 12**
 **Lehrer**
@@ -155,15 +155,16 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (4) In Klassen, in denen Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf unterrichtet werden, sind zusätzliche Planstellen für Lehrerinnen oder Lehrer vorzusehen. Dabei ist auf Art und Ausmaß der Behinderung der Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf Rücksicht zu nehmen. Benötigt eine Schülerin oder ein Schüler bloß pflegerische Hilfe, dürfen keine zusätzlichen Planstellen für Lehrerinnen oder Lehrer vorgesehen werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40007954","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
+<!-- {"label":"§ 13","id":"LBG40012449","since":"2011-09-01","amended_by":"LGBl. Nr. 56/2011"} -->
 
 **§ 13**
 **Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Volksschulklasse - ausgenommen in einer Vorschulklasse - darf 25 (in einer zweisprachigen Volksschulklasse 18) nicht übersteigen und 10 (in einer zweisprachigen Volksschulklasse 7) nicht unterschreiten. Soferne hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden.
+(1) Die Zahl der Schülerinnen oder Schüler in einer Volksschulklasse - ausgenommen in einer Vorschulklasse - darf, abgesehen von Abs. 6, 25 (in einer zweisprachigen Volksschulklasse 18) nicht übersteigen und 10 (in einer zweisprachigen Volksschulklasse 7) nicht unterschreiten. Soferne hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden.
 (2) Die Zahl der Schüler in einer Vorschulklasse darf 10 (in einer zweisprachigen Vorschulklasse 7) nicht unterschreiten und 20 nicht übersteigen.
 (3) In Volksschulklassen können bis zu vier Kinder mit sonderpädagogischem Förderbedarf mit aufgenommen werden. In Klassen, in denen Kinder ohne sonderpädagogischen Förderbedarf gemeinsam mit Kindern mit sonderpädagogischem Förderbedarf unterrichtet werden, darf die Höchstzahl der Schülerinnen oder Schüler von 25 (in einer zweisprachigen Volksschulklasse die Höchstzahl von 18 Schülerinnen oder Schülern) nicht überschritten werden. Sofern hievon ausnahmsweise eine Herabsetzung der Zahl der Schülerinnen oder Schüler in einer Klasse erforderlich ist, hat hierüber der Landesschulrat zu entscheiden, wobei auf die Anzahl der Kinder mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung, das Ausmaß des zusätzlichen Einsatzes von Lehrerinnen oder Lehrern und die örtlichen (räumlichen) Möglichkeiten Rücksicht zu nehmen ist.
 (4) Der Unterricht in Werkerziehung ist ab der Zahl der Schülerinnen oder Schüler 20 und in Bewegung und Sport ab der Schülerzahl 25 statt für die gesamte Klasse in Gruppen von Schülerinnen oder Schülern zu erteilen.
 (5) In den Pflichtgegenständen Werkerziehung und Bewegung und Sport können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die auf Grund der Abs. 1, 3 und 4 bestimmte Schülerzahl nicht überschritten wird.
+(6) Ändert sich die Zahl der Klassenschülerinnen oder Klassenschüler gemäß Abs. 1 bis 3 um weniger als fünf Klassenschülerinnen oder Klassenschüler nach dem 1. Oktober des jeweiligen Unterrichtsjahres, dürfen keine Klassenteilungen oder Klassenzusammenlegungen während dieses Unterrichtsjahres vorgenommen werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG12006517","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
@@ -204,15 +205,16 @@ Die in Z 3 genannte Hauptschule und die in Z 4 genannten Hauptschulklassen dürf
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40008812","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
+<!-- {"label":"§ 17","id":"LBG40012450","since":"2011-09-01","amended_by":"LGBl. Nr. 56/2011"} -->
 
 **§ 17**
 **Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse der Hauptschule darf 25 (in einer zweisprachigen Hauptschulklasse 18) nicht übersteigen und soll 20 (in einer zweisprachigen Hauptschulklasse 9) nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden.
+(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse der Hauptschule darf, abgesehen von Abs. 6, 25 (in einer zweisprachigen Hauptschulklasse 18) nicht übersteigen und soll 20 (in einer zweisprachigen Hauptschulklasse 9) nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden.
 (2) In Hauptschulklassen können bis zu sechs Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf mit aufgenommen werden. In Klassen, in denen Kinder ohne sonderpädagogischen Förderbedarf gemeinsam mit Kindern mit sonderpädagogischem Förderbedarf unterrichtet werden, darf die Höchstzahl der Schülerinnen oder Schüler von 25 (in einer zweisprachigen Hauptschulklasse 18) nicht überschritten werden. Sofern hievon ausnahmsweise eine Herabsetzung der Zahl der Schülerinnen oder Schüler in einer Klasse erforderlich ist, hat hierüber der Landesschulrat zu entscheiden, wobei auf die Anzahl der Kinder mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung, das Ausmaß des zusätzlichen Einsatzes von Lehrerinnen oder Lehrern und die örtlichen (räumlichen) Möglichkeiten Rücksicht zu nehmen ist.
 (3) Im Hinblick auf die Leistungsgruppen in Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebender Fremdsprache sind eigene Schülergruppen einzurichten. Die Anzahl der Schülergruppen darf in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 1 und ab sechs Klassen um 2 überschreiten. Wenn bei dieser Relation auf Schulstufen mit Parallelklassen mehrere Leistungsgruppen in einer Schülergruppe geführt werden müßten, darf die Anzahl der Schülergruppen in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 2 und ab sechs Klassen um 3 überschreiten. Die Schülerzahl in den Schülergruppen darf an der betreffenden Schule im Durchschnitt 10 nicht unterschreiten. Abweichend von den vorstehenden Bestimmungen dürfen an Hauptschulen mit nur einer einzigen vierten Klasse für diese ab 21 Schülern drei Schülergruppen vorgesehen werden; in diesem Fall bezieht sich die Durchschnittszahl 10 nur auf die fünfte bis siebente Schulstufe der betreffenden Schule. Die Zahl der Schülerinnen oder Schüler in den Gruppen von Schülerinnen oder Schülern darf 25 nicht übersteigen.
 (4) Der Unterricht ist in Technischem Werken und Textilem Werken ab der Schülerzahl 20, in Geometrischem Zeichnen und in Hauswirtschaft ab der Schülerzahl 16 und in Einführung in die Informatik ab der Schülerzahl 19 statt für die gesamte Klasse in Schülergruppen zu erteilen. In Einführung in die Informatik darf die Teilungszahl 19 unterschritten werden, wenn am betreffenden Standort insgesamt nicht soviele Geräte vorhanden sind, daß höchstens zwei Schüler an einem Gerät arbeiten müssen; in diesem Falle darf die Teilungszahl 13 Schüler nicht unterschreiten.
 (5) In den Pflichtgegenständen Geometrisches Zeichnen, Technisches Werken, Textiles Werken und Hauswirtschaft sowie bei der Trennung nach Geschlechtern in Bewegung und Sport können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die auf Grund der Abs. 1 und 3 bestimmte Schülerzahl nicht überschritten wird.
+(6) Ändert sich die Zahl der Klassenschülerinnen oder Klassenschüler gemäß Abs. 1 und 2 um weniger als fünf Klassenschülerinnen oder Klassenschüler nach dem 1. Oktober des jeweiligen Unterrichtsjahres, dürfen keine Klassenteilungen oder Klassenzusammenlegungen während dieses Unterrichtsjahres vorgenommen werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40000015","since":"2001-09-01","amended_by":"LGBl. Nr. 54/1999"} -->
@@ -258,11 +260,11 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40008813","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
+<!-- {"label":"§ 21","id":"LBG40012451","since":"2011-09-01","amended_by":"LGBl. Nr. 56/2011"} -->
 
 **§ 21**
 **Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 7, die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 9 und die Zahl der Schülerinnen oder Schüler in einer Klasse in einer sonstigen Sonderschule darf 13 nicht übersteigen. Bei Klassen mit mehreren Schulstufen verringert sich die Klassenschülerhöchstzahl um die Anzahl der in der Klasse zusammengefaßten Schulstufen.
+(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für schwerstbehinderte Kinder darf 6, die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 8 und die Zahl der Schülerinnen oder Schüler in einer Klasse in einer sonstigen Sonderschule darf 8 nicht übersteigen.
 (2) Die Schülerzahl in Klassen für mehrfach behinderte Kinder richtet sich je nach den vorliegenden Behinderungen der Schüler nach Abs. 1 mit der Maßgabe, daß sie 10 nicht übersteigen darf.
 (3) Der Unterricht in Lebender Fremdsprache, Geometrischem Zeichnen, Werkerziehung, Technischem Werken, Textilem Werken, Hauswirtschaft, Informatik und Einführung in die Informatik ist ab der Schülerzahl 10 statt für die gesamte Klasse in Schülergruppen zu erteilen.
 (4) In den im Abs. 3 genannten Gegenständen und in Bewegung und Sport können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die in den Abs. 1 bis 3 bestimmte Schülerzahl nicht überschritten wird.
@@ -303,14 +305,15 @@ Die Vorschriften der §§ 12 und 16 finden unter Bedachtnahme auf die Organisati
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40007958","since":"2007-09-01","amended_by":"LGBl. Nr. 56/2007"} -->
+<!-- {"label":"§ 25","id":"LBG40012452","since":"2011-09-01","amended_by":"LGBl. Nr. 56/2011"} -->
 
 **§ 25**
 **Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in der Polytechnischen Schule darf 25 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die in § 21 genannten Schülerzahlen entsprechend der Behinderungsart.
+(1) Die Zahl der Schülerinnen oder Schüler in der Polytechnischen Schule darf, abgesehen von Abs. 5, 25 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium) zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die in § 21 genannten Schülerzahlen entsprechend der Behinderungsart.
 (2) Im Hinblick auf die Leistungsgruppen in Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebender Fremdsprache sind eigene Schülergruppen einzurichten. Die Anzahl der Schülergruppen darf in den einzelnen Schulen in jedem Pflichtgegenstand die Anzahl der Klassen um 1, ab sechs Klassen um 2 und ab 11 Klassen um 3 überschreiten. Die Schülerzahl in den Schülergruppen darf in den einzelnen Schulen im Durchschnitt 10 nicht unterschreiten. Die Zahl der Schülerinnen oder Schüler in den Gruppen von Schülerinnen oder Schülern darf 25 nicht übersteigen.
 (3) Der Unterricht ist in Maschinschreiben ab der Schülerzahl 25, in Werkerziehung ab der Schülerzahl 20, in Hauswirtschaft und Kinderpflege ab der Schülerzahl 16 und in Informatik ab der Schülerzahl 19 statt für die gesamte Klasse in Schülergruppen zu erteilen. In Informatik darf die Teilungszahl 19 unterschritten werden, wenn am betreffenden Standort insgesamt nicht soviele Geräte vorhanden sind, daß höchstens zwei Schüler an einem Gerät arbeiten müssen; in diesem Fall darf die Teilungszahl 13 Schüler nicht unterschreiten.
 (4) In den alternativen Pflichtgegenständen können die Schüler mehrerer Klassen einer Schule zusammengefaßt werden, soweit die auf Grund der Abs. 1 bis 3 bestimmte Schülerzahl nicht überschritten wird; in den Unterrichtsgegenständen Werkerziehung, Hauswirtschaft und Kinderpflege sowie Bewegung und Sport können die Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden.
+(5) Ändert sich die Zahl der Klassenschülerinnen oder Klassenschüler gemäß Abs. 1 um weniger als fünf Klassenschülerinnen oder Klassenschüler nach dem 1. Oktober des jeweiligen Unterrichtsjahres, dürfen keine Klassenteilungen oder Klassenzusammenlegungen während dieses Unterrichtsjahres vorgenommen werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40000017","since":"1999-09-01","amended_by":"LGBl. Nr. 54/1999"} -->
@@ -428,7 +431,7 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (2) Die Bestimmungen der §§ 2 Abs. 3, 30 Abs. 1 und 39 Abs. 1, 2 und 4 sowie der §§ 40 bis 46 sind auf solche Schülerheime sinngemäß mit der Maßgabe anzuwenden, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40008815","since":"2008-07-01","amended_by":"LGBl. Nr. 76/2008"} -->
+<!-- {"label":"§ 38","id":"LBG40012453","since":"2011-09-01","amended_by":"LGBl. Nr. 56/2011"} -->
 
 **§ 38**
 **Schulsprengel**
@@ -446,8 +449,12 @@ Die Errichtung einer öffentlichen Pflichtschule sowie die Bestimmung einer öff
 (9) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches wohnen. Bei Personen, die der Berufsschulpflicht unterliegen, ist statt des Wohnortes der Betriebsstandort maßgeblich; dies gilt nicht bezüglich jener Personen, die gemäß § 21 Abs. 2 zweiter Satz des Schulpflichtgesetzes 1985, BGBl. Nr. 76, zuletzt geändert durch das Bundesgesetz BGBI. I Nr. 113/2006 zum Besuche einer Berufsschule berechtigt sind.
 (10) Den Schulpflichtigen sind jene Personen gleichzuhalten, die nach den die Schulpflicht regelnden Vorschriften zum freiwilligen Besuch einer Pflichtschule berechtigt sind.
 (11) Die Erziehungsberechtigten haben einen beabsichtigten sprengelfremden Schulbesuch des Schulpflichtigen an einer allgemeinbildenden Pflichtschule spätestens zwei Monate vorher der Bezirksverwaltungsbehörde anzuzeigen. Diese hat hiezu von der Leitung und dem Schulerhalter sowohl der sprengelmäßig zuständigen als auch der sprengelfremden Schule je eine Stellungnahme einzuholen.
-(12) Der sprengelfremde Schulbesuch nach Abs. 11 ist unbeschadet der Bestimmungen des Abs. 8 von der Bezirksverwaltungsbehörde nach Anhörung des Bezirksschulrates (Kollegium) zu untersagen, wenn in der sprengelmäßig zuständigen Schule eine Klassenzusammenlegung eintreten oder eine gesetzlich festgelegte Klassenschülermindestzahl unterschritten würde.
-(13) Der sprengelfremde Schulbesuch nach Abs. 11 kann von der Bezirksverwaltungsbehörde nach Anhörung des Bezirksschulrates (Kollegium) untersagt werden, wenn der beabsichtigte Schulwechsel nicht mit dem Beginn des Schuljahres zusammenfällt oder in der um die Aufnahme ersuchten sprengelfremden Schule eine Klassenteilung eintreten würde oder die mit dem sprengelfremden Schulbesuch für den Schulpflichtigen verbundenen Vorteile die bei der Schulsprengelfestsetzung berücksichtigten Interessen nicht überwiegen.
+(12) Der sprengelfremde Schulbesuch nach Abs. 11 ist unbeschadet der Bestimmungen des Abs. 8 von der Bezirksverwaltungsbehörde nach Anhörung des Bezirksschulrates (Kollegium) zu untersagen, wenn
+- a) in der sprengelmäßig zuständigen Schule eine Klassenzusammenlegung eintreten,
+- b) in der sprengelmäßig zuständigen Schule eine gesetzlich festgelegte Mindestanzahl von Klassenschülerinnen oder Klassenschülern unterschritten oder
+- c) in der um die Aufnahme ersuchten sprengelfremden Schule eine Vermehrung der Anzahl der Klassen eintreten
+würde.
+(13) Der sprengelfremde Schulbesuch nach Abs. 11 kann von der Bezirksverwaltungsbehörde nach Anhörung des Bezirksschulrates (Kollegium) untersagt werden, wenn der beabsichtigte Schulwechsel nicht mit dem Beginn des Schuljahres zusammenfällt oder die mit dem sprengelfremden Schulbesuch für den Schulpflichtigen verbundenen Vorteile die bei der Schulsprengelfestsetzung berücksichtigten Interessen nicht überwiegen.
 (14) Zur Entscheidung nach Abs. 12 und 13 berufen ist diejenige Bezirksverwaltungsbehörde und zur Anhörung berufen jener Bezirksschulrat (Kollegium), in deren Bereich die Schule liegt, deren Sprengel der Schulpflichtige angehört. Erstreckt sich der Schulsprengel auf den Bereich mehrerer Verwaltungsbezirke oder liegt die um Aufnahme ersuchte Schule in einem anderen Verwaltungsbezirk, so ist die Landesregierung zur Entscheidung berufen und tritt an die Stelle des anzuhörenden Bezirksschulrates der Landesschulrat (Kollegium).
 
 ## § 39
@@ -610,15 +617,23 @@ Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbe
 (4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule oder der Polytechnischen Schule geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche den im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40007449","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
+<!-- {"label":"§ 51","id":"LBG40012454","since":"2011-09-01","amended_by":"LGBl. Nr. 56/2011"} -->
 
 **B. Unterrichtszeit für Berufsschulen**
 **§ 51**
 **Schuljahr**
-(1) Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Die Semesterferien dauern eine Woche und beginnen am zweiten Montag im Februar.
+(1) Das Schuljahr beginnt grundsätzlich am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Die Semesterferien dauern eine Woche und beginnen grundsätzlich am zweiten Montag im Februar.
 (2) Die Bestimmungen des § 48 Abs. 3 bis 5 sind mit der Maßgabe anzuwenden, dass der Samstag Schultag ist und die Schultage innerhalb der Lehrgangsdauer liegen.
-(3) Von der Schulleiterin oder dem Schulleiter können nach Anhörung des Landesschulrats aus Anlässen des öffentlichen Lebens, insbesondere solchen, die schulischer oder religiöser Natur sind, in jedem Unterrichtsjahr zwei Tage schulfrei erklärt werden. Durch Verordnung des Landesschulrats können überdies in besonderen Fällen zwei weitere Tage schulfrei erklärt werden.
-(4) Die Landesregierung hat nach Anhörung des Landesschulrats die Dauer der Lehrgänge zu bestimmen und diese insoweit zu verlängern, als durch Ferien, allenfalls im Zusammenhang mit anderen schulfreien Tagen, die im Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel unterschritten würde.
+(3) Der Landesschulrat kann durch Verordnung zwei zwischen unterrichtsfreien Tagen fallende Schultage in jedem Unterrichtsjahr schulfrei erklären. Darüber hinaus kann der Landesschulrat durch Verordnung in besonderen Fällen zwei weitere Schultage schulfrei erklären.
+(4) Die Landesregierung hat nach Anhörung des Landesschulrates die Dauer der Lehrgänge zu bestimmen. Wenn die im Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel durch Ferien, allenfalls im Zusammenhang mit anderen schulfreien Tagen, unterschritten würde, hat die Landesregierung nach Anhörung des Landesschulrates
+- a) die Einbringung der fehlenden Unterrichtsstunden, abweichend von § 48 Abs. 3 und 5, durch
+  - aa) die Vorverlegung des Beginns des Schuljahres auf den ersten Werktag im September für alle oder einzelne Lehrberufe,
+  - bb) die Erklärung des Dienstags nach Ostern sowie nach Pfingsten zu Schultagen,
+  - cc) die Verlegung der Semesterferien sowie des Endes des Unterrichtsjahres um höchstens fünf Schultage sowie
+  - dd) die Erhöhung der Zahl der Unterrichtsstunden an einzelnen Schultagen bis zur Höchstzahl der Unterrichtsstunden gemäß § 52
+oder
+- b) die Verlängerung der Lehrgänge
+anzuordnen.
 (5) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen ist die unumgänglich notwendige Zeit von der Landesregierung durch Verordnung schulfrei zu erklären. Beträgt die Zahl der schulfrei erklärten Tage mehr als vier, so hat die Landesregierung die Einbringung der hiedurch entfallenden Schulzeit durch Verringerung der in Abs. 6 und in § 48 Abs. 3 und 5 vorgesehenen schulfreien Tage - mit Ausnahme der in § 48 Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Landesregierung eine derartige Verordnung erlassen. Die Einbringung ist von der Landesregierung jedenfalls zu verordnen, wenn die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe um mehr als ein Zehntel unterschritten werden würde. Durch die Anordnung der Einbringung von Schulzeit dürfen die Hauptferien um nicht mehr als zwei Wochen verkürzt werden.
 (6) Der Samstag kann durch Verordnung der Landesregierung schulfrei erklärt werden. Die Schulfreierklärung kann für den Bereich des Landes, für einzelne Schulen, einzelne Schulstufen oder einzelne Klassen erfolgen.
 
@@ -663,7 +678,7 @@ Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche dur
 (2) Beziehen sich die auf Grund des Abschnittes IV zu erlassenden Verordnungen nur auf einzelne Schulen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40008818","since":"2008-09-01","amended_by":"LGBl. Nr. 76/2008"} -->
+<!-- {"label":"§ 57","id":"LBG40012455","since":"2011-09-01","amended_by":"LGBl. Nr. 56/2011"} -->
 
 **§ 57**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -675,6 +690,7 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 (2) Mit dem Wirksamwerden dieses Gesetzes treten die Bestimmungen des § 7 Abs. 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland, LGBl. Nr. 40, und das Gesetz vom 14. Juli 1994 über die äußere Organisation der öffentlichen Pflichtschulen und der öffentlichen Schülerheime (Burgenländisches Pflichtschulgesetz - PflSchG), LGBl. Nr. 53, außer Kraft.
 (3) Die §§ 13, 17, 21 in der Fassung der Novelle LGBl. Nr. 56/2007 treten aufsteigend mit den 1. Klassen der entsprechenden Schulart mit 1. September 2007 in Kraft. Die §§ 1, 5, 12, 16 und 25 in der Fassung der Novelle LGBl. Nr. 56/2007 treten mit 1. September in Kraft.
 (4) Die Änderungen des § 38 Abs. 4 und § 47 Abs. 3 in der Fassung der Novelle LGBl. Nr. 76/2008 treten mit 1. Juli 2008 in Kraft. Die Änderungen der Promulgationsklausel, des § 5 Abs. 8, des § 11 Abs. 3 bis 5, der §§ 15 und 17 Abs. 1 und 2, des § 21 Abs. 1, des § 23 Abs. 1 und 3, des § 48 Abs. 6 sowie der Z 6 des Anhangs C in der Fassung der Novelle LGBl. Nr. 76/2008 treten mit 1. September 2008 in Kraft.
+(5) Die Änderungen des § 13 Abs. 1, § 13 Abs. 6, § 17 Abs. 1, § 17 Abs. 6, § 21 Abs. 1, § 25 Abs. 1, § 25 Abs. 5, § 38 Abs. 12 und 13, § 51 Abs. 1, 3 und 4 in der Fassung der Novelle LGBl. Nr. 56/2011 treten mit 1. September 2011 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->
