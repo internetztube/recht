@@ -34,11 +34,12 @@ language_status: "official"
 § 2a. Personenbezogene Bezeichnungen in diesem Bundesgesetz gelten jeweils auch in ihrer weiblichen Form.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR12128665","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 2b","id":"NOR40130082","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Begriffsbestimmungen**
 § 2b. (1) Im Sinne dieses Bundesgesetzes ist unter abschließender Prüfung die Reifeprüfung, die Reife- und Diplomprüfung, die Diplomprüfung und die Abschlussprüfung zu verstehen.
 (2) Die auf eine Jahresgliederung von Schularten (Klassen, Jahrgänge) abstellenden Bestimmungen dieses Bundesgesetzes finden für in Semester gegliederte Sonderformen sinngemäß Anwendung.
+(3) Im Sinne dieses Bundesgesetzes sind unter Freizeitpädagogen Erzieher für die Freizeit an ganztägigen Schulformen gemäß § 8 lit. m des Schulorganisationsgesetzes zu verstehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40096096","since":"2008-01-01","amended_by":"BGBl. I Nr. 27/2008"} -->
@@ -123,18 +124,17 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
 (5) Unbeschadet des Abs. 4 ist der Aufnahmsbewerber zur nochmaligen Ablegung der Aufnahms- oder Eignungsprüfung in den beiden Schuljahren berechtigt, die jenem, für das die Prüfung abgelegt wurde, folgen; macht der Aufnahmsbewerber von diesem Recht Gebrauch, so ist dem Aufnahmsverfahren jeweils das bessere Prüfungsergebnis zugrunde zu legen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12126554","since":"1997-09-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 9","id":"NOR40130083","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **4. ABSCHNITT**
 **UNTERRICHTSORDNUNG**
-**Klassen- und Gruppenbildung, Klassenzuweisung,**
-**Lehrfächerverteilung**
+**Klassen- und Gruppenbildung, Klassenzuweisung, Lehrfächerverteilung**
 § 9. (1) Die Schüler sind vom Schulleiter unter Beachtung der Vorschriften über die Schulorganisation in Klassen (Jahrgänge) einzuteilen (Klassenbildung). In Volksschulklassen, in denen Kinder ohne und mit sonderpädagogischem Förderbedarf gemeinsam unterrichtet werden, soll der Anteil an Kindern mit sonderpädagogischem Förderbedarf nur jenes Ausmaß betragen, bei dem unter Bedachtnahme auf Art und Schweregrad der Behinderung die erforderliche sonderpädagogische Förderung erfolgen kann. In den lehrgangsmäßigen Berufsschulen hat der Schulleiter im Zusammenhang mit der Klassenbildung die Einteilung in die einzelnen Lehrgänge vorzunehmen, wobei nach Möglichkeit auf eine gleichmäßige Verteilung der Schüler auf die einzelnen Lehrgänge und auf rücksichtswürdige Umstände in sozialer und betrieblicher Hinsicht Bedacht zu nehmen ist.
 (1a) Unbeschadet des Abs. 1 darf zeitweise der Unterricht in Klassen einer allgemeinen Schule gemeinsam mit Klassen einer Sonderschule geführt werden.
 (2) In Schulen mit Klassenlehrersystem hat der Schulleiter für jedes Unterrichtsjahr jede Klasse einem Lehrer als Klassenlehrer zuzuweisen, wobei ein Lehrerwechsel von einer Schulstufe zur nächsten nur dann vorgenommen werden darf, wenn zwingende pädagogische oder sonstige Gründe dies notwendig machen (Klassenzuweisung). Für die Zuweisung einzelner Unterrichtsgegenstände an andere Lehrer als den Klassenlehrer gilt Abs. 3 sinngemäß.
 (3) In Schulen mit Fachlehrersystem hat der Schulleiter für jedes Unterrichtsjahr (an lehrgangsmäßigen Berufsschulen für jeden Lehrgang) nach Beratung der allgemeinen Gesichtspunkte in der Schulkonferenz die lehrplanmäßig vorgesehenen Wochenstunden der Unterrichtsgegenstände in den einzelnen Klassen den einzelnen Lehrern der Schule unter Beachtung pädagogischer und didaktischer Grundsätze, unter Bedachtnahme auf die Vorschriften über die Lehrverpflichtung und über die Lehrbefähigung sowie unter Berücksichtigung hiemit vereinbarer Wünsche der Lehrer zuzuweisen (Lehrfächerverteilung).
 (4) Die Klassenzuweisung und die Lehrfächerverteilung sind der Schulbehörde erster Instanz schriftlich zur Kenntnis zu bringen.
-(5) Bei Bildung von Schülergruppen und an ganztägigen Schulformen bei der Bildung von Gruppen im Betreuungsteil hat der Schulleiter die in Betracht kommenden Schüler in die einzelnen Gruppen einzuteilen (Gruppenbildung). Ferner hat der Schulleiter den einzelnen Schülergruppen unter sinngemäßer Anwendung der Abs. 2 und 3 die erforderlichen Lehrer, den einzelnen Gruppen im Betreuungsteil ganztägiger Schulformen Lehrer oder - ausgenommen die gegenstandsbezogene Lernzeit - Erzieher zuzuweisen. Die Zuweisung der Lehrer und Erzieher an die einzelnen Gruppen ist der Schulbehörde erster Instanz schriftlich zur Kenntnis zu bringen.
+(5) Bei Bildung von Schülergruppen und an ganztägigen Schulformen bei der Bildung von Gruppen im Betreuungsteil hat der Schulleiter die in Betracht kommenden Schüler in die einzelnen Gruppen einzuteilen (Gruppenbildung). Ferner hat der Schulleiter den einzelnen Schülergruppen unter sinngemäßer Anwendung der Abs. 2 und 3 die erforderlichen Lehrer, den einzelnen Gruppen im Betreuungsteil ganztägiger Schulformen Lehrer oder – ausgenommen die gegenstandsbezogene Lernzeit – Erzieher oder – ausgenommen die gegenstandsbezogene und die individuelle Lernzeit – Freizeitpädagogen zuzuweisen. Die Zuweisung der Lehrer, Erzieher und Freizeitpädagogen an die einzelnen Gruppen ist der Schulbehörde erster Instanz schriftlich zur Kenntnis zu bringen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40074688","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
@@ -175,12 +175,12 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
 (9) Der zuständige Bundesminister kann durch Verordnung das Ausmaß für die Teilnahme eines Schülers am Förderunterricht in einem Unterrichtsjahr beschränken; hiebei ist auf die Anforderungen des Lehrplanes der einzelnen Schulstufen im Verhältnis zur durchschnittlichen Belastbarkeit der Schüler und auf die Förderungsbedürftigkeit der Schüler Bedacht zu nehmen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12126559","since":"1996-12-31","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 12a","id":"NOR40130084","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Betreuungsteil**
 § 12a. (1) Der Besuch des Betreuungsteiles ganztägiger Schulformen bedarf einer Anmeldung. Bezüglich der Anmeldung gilt
 - 1. für ganztägige Schulformen mit getrennter Abfolge des Unterrichts- und des Betreuungsteiles:
-  - a) Die Anmeldung kann anläßlich der Anmeldung zur Aufnahme in die Schule sowie innerhalb einer vom Schulleiter einzuräumenden Frist von mindestens drei Tagen und längstens einer Woche (wobei diese Frist einen Sonntag einzuschließen hat) erfolgen; nach dieser Frist ist ein Anmeldung zulässig, wenn dadurch keine zusätzliche Gruppe erforderlich ist.
+  - a) Die Anmeldung kann anlässlich der Anmeldung zur Aufnahme in die Schule, bei schul- und schulartenübergreifendem Besuch des Betreuungsteiles jedoch zum Zeitpunkt der Anmeldung zur Aufnahme in die Schule, sowie innerhalb einer vom Schulleiter einzuräumenden Frist von mindestens drei Tagen und längstens einer Woche (wobei diese Frist einen Sonntag einzuschließen hat) erfolgen; nach dieser Frist ist eine Anmeldung zulässig, wenn dadurch keine zusätzliche Gruppe erforderlich ist.
   - b) Die Anmeldung kann sich auf alle Schultage oder auf einzelne Tage einer Woche beziehen.
   - c) Die Anmeldung gilt nur für das betreffende Unterrichtsjahr.
 - 2. für ganztägige Schulformen mit verschränkter Abfolge des Unterrichts- und Betreuungsteiles:
@@ -188,6 +188,7 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
   - b) Die Anmeldung kann sich nur auf alle Schultage erstrecken.
   - c) Die Anmeldung gilt für die Dauer des Besuches der betreffenden Schule.
 (2) Während des Unterrichtsjahres kann eine Abmeldung vom Betreuungsteil nur zum Ende des ersten Semesters erfolgen; diese Abmeldung hat spätestens drei Wochen vor Ende des ersten Semesters zu erfolgen. Zu einem anderen als im ersten Satz genannten Zeitpunkt kann eine Abmeldung nur bei Vorliegen besonders berücksichtigungswürdiger Gründe erfolgen. Sofern an der Schule keine entsprechenden Klassen mit bloßem Unterrichtsteil oder ohne verschränkter Form von Unterrichts- und Betreuungsteil bestehen, ist nur eine Abmeldung von der Schule möglich.
+(3) Bei schul- und schulartenübergreifendem Besuch des Betreuungsteiles ist auf die unterschiedlichen Anforderungen der jeweiligen Schulstufen oder Schularten besonders Bedacht zu nehmen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40019399","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
@@ -745,10 +746,10 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (2) Der Vertrag über die Aufnahme in die Privatschule (§ 5 Abs. 6) kann über das Verhalten der Schüler in der Schule und bei Schulveranstaltungen, über Maßnahmen zur Sicherheit der Schüler in der Schule und bei Schulveranstaltungen sowie zur Ermöglichung eines ordnungsgemäßen Schulbetriebes Vorschriften enthalten, die von der gemäß Abs. 1 zu erlassenden Verordnung des zuständigen Bundesministers abweichen oder sie ergänzen. Solche Ergänzungen oder Abweichungen sind der Schulbehörde erster Instanz zur Kenntnis zu bringen.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40059767","since":"2005-01-01","amended_by":"BGBl. I Nr. 172/2004"} -->
+<!-- {"label":"§ 44a","id":"NOR40130085","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Beaufsichtigung von Schülern durch Nichtlehrer (-erzieher)**
-§ 44a. Die Beaufsichtigung von Schülern in der Schule, bei Schulveranstaltungen (§ 13), schulbezogenen Veranstaltungen (§ 13a) oder individueller Berufs(bildungs)orientierung (§ 13b) kann auch durch andere geeignete Personen als durch Lehrer oder Erzieher erfolgen, wenn dies
+§ 44a. Die Beaufsichtigung von Schülern in der Schule, bei Schulveranstaltungen (§ 13), schulbezogenen Veranstaltungen (§ 13a) oder individueller Berufs(bildungs)orientierung (§ 13b) kann auch durch andere geeignete Personen als durch Lehrer, Erzieher oder Freizeitpädagogen erfolgen, wenn dies
 - 1. zur Gewährleistung der Sicherheit für die Schüler erforderlich ist und
 - 2. im Hinblick auf die Erfüllung der Aufgaben der Schule zweckmäßig ist.
 Diese Personen (zB Erziehungsberechtigte) werden funktionell als Bundesorgane tätig.
@@ -779,10 +780,10 @@ Diese Personen (zB Erziehungsberechtigte) werden funktionell als Bundesorgane t�
 (3) In der Schule, bei Schulveranstaltungen und bei schulbezogenen Veranstaltungen darf für schulfremde Zwecke nur dann geworben werden, wenn die Erfüllung der Aufgaben der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) hiedurch nicht beeinträchtigt wird.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12124425","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 47","id":"NOR40130086","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Mitwirkung der Schule an der Erziehung**
-§ 47. (1) Im Rahmen der Mitwirkung der Schule an der Erziehung der Schüler (§ 2 des Schulorganisationsgesetzes) hat der Lehrer in seiner Unterrichts- und Erziehungsarbeit die der Erziehungssituation angemessenen persönlichkeits- und gemeinschaftsbildenden Erziehungsmittel anzuwenden, die insbesondere Anerkennung, Aufforderung oder Zurechtweisung sein können. Diese Maßnahmen können auch vom Klassenvorstand und vom Schulleiter (Abteilungsvorstand), in besonderen Fällen auch von der Schulbehörde erster Instanz ausgesprochen werden. Der erste Satz gilt auch für Erzieher im Betreuungsteil an ganztägigen Schulformen.
+§ 47. (1) Im Rahmen der Mitwirkung der Schule an der Erziehung der Schüler (§ 2 des Schulorganisationsgesetzes) hat der Lehrer in seiner Unterrichts- und Erziehungsarbeit die der Erziehungssituation angemessenen persönlichkeits- und gemeinschaftsbildenden Erziehungsmittel anzuwenden, die insbesondere Anerkennung, Aufforderung oder Zurechtweisung sein können. Diese Maßnahmen können auch vom Klassenvorstand und vom Schulleiter (Abteilungsvorstand), in besonderen Fällen auch von der Schulbehörde erster Instanz ausgesprochen werden. Der erste Satz gilt auch für Erzieher und Freizeitpädagogen im Betreuungsteil an ganztägigen Schulformen.
 (2) Wenn es aus erzieherischen Gründen oder zur Aufrechterhaltung der Ordnung notwendig erscheint, kann der Schulleiter einen Schüler in eine Parallelklasse, bei lehrgangsmäßigen Berufsschulen auch in einen anderen Lehrgang versetzen. Wenn mit einer solchen Maßnahme nicht das Auslangen gefunden werden kann, kann die Schulkonferenz (bei Schulen, die in Fachabteilungen gegliedert sind, die Abteilungskonferenz) die Stellung eines Antrages auf Ausschluß des Schülers (§ 49 Abs. 2) androhen.
 (3) Körperliche Züchtigung, beleidigende Äußerungen und Kollektivstrafen sind verboten.
 (4) Im Rahmen der Mitwirkung an der Erziehung kann das Verhalten des Schülers außerhalb der Schule berücksichtigt werden; hiebei dürfen nur Maßnahmen gemäß Abs. 1 und § 48 gesetzt werden. Eine Bestrafung für ein Verhalten, das Anlaß zu Maßnahmen der Erziehungsberechtigten, der Jugendwohlfahrtsbehörden, sonstiger Verwaltungsbehörden oder der Gerichte ist, ist unzulässig.
@@ -875,6 +876,13 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 **Erzieher**
 § 55a. (1) Der Erzieher an ganztägigen Schulformen hat das Recht und die Pflicht, an der Gestaltung des Betreuungsteiles unter Bedachtnahme auf freizeitpädagogische Erfordernisse mitzuwirken. Seine Hauptaufgabe ist die dem § 2 Abs. 3 des Schulorganisationsgesetzes entsprechende Erziehungsarbeit. Er hat diese im erforderlichen Ausmaß vorzubereiten.
 (2) Außer den erzieherischen Aufgaben hat er auch die mit seiner Erziehertätigkeit verbundenen administrativen Aufgaben zu übernehmen und an Lehrerkonferenzen, die Angelegenheiten des Betreuungsteiles betreffen, teilzunehmen. § 51 Abs. 3 ist insoweit anzuwenden, als er den Betreuungsteil betrifft.
+
+## § 55b
+<!-- {"label":"§ 55b","id":"NOR40130089","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
+
+**Freizeitpädagoge**
+§ 55b. (1) Der Freizeitpädagoge an ganztägigen Schulformen hat das Recht und die Pflicht, an der Gestaltung des Betreuungsteiles unter Bedachtnahme auf freizeitpädagogische Erfordernisse mitzuwirken. Seine Hauptaufgabe ist die dem § 2 Abs. 3 des Schulorganisationsgesetzes entsprechende Erziehungsarbeit.
+(2) Außer den erzieherischen Aufgaben hat er auch die mit seiner Erziehertätigkeit verbundenen administrativen Aufgaben zu übernehmen und auf Anordnung des Schulleiters an Lehrerkonferenzen, die Angelegenheiten der Freizeit im Betreuungsteil ganztägiger Schulformen betreffen, teilzunehmen. § 51 Abs. 3 ist insoweit anzuwenden, als er den Betreuungsteil betrifft.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40128604","since":"2011-05-21","amended_by":"BGBl. I Nr. 29/2011"} -->
@@ -1012,12 +1020,12 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (3) Die Erziehungsberechtigten haben die für die Führung der Amtsschriften der Schule erforderlichen Dokumente vorzulegen und Auskünfte zu geben sowie erhebliche Änderungen dieser Angaben unverzüglich der Schule mitzuteilen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12124446","since":"1994-09-01","amended_by":"BGBl. Nr. 514/1993"} -->
+<!-- {"label":"§ 62","id":"NOR40130087","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
 
 **Beratung zwischen Lehrern und Erziehungsberechtigten**
 § 62. (1) Lehrer und Erziehungsberechtigte haben eine möglichst enge Zusammenarbeit in allen Fragen der Erziehung und des Unterrichtes der Schüler zu pflegen. Zu diesem Zweck sind Einzelaussprachen (§ 19 Abs. 1) und gemeinsame Beratungen zwischen Lehrern und Erziehungsberechtigten über Fragen der Erziehung, den Leistungsstand, den geeignetsten Bildungsweg (§ 3 Abs. 1 des Schulorganisationsgesetzes), die Schulgesundheitspflege und den gemeinsamen Unterricht von Kindern ohne und mit sonderpädagogischem Förderbedarf durchzuführen.
 (2) Gemeinsame Beratungen zwischen Lehrern und Erziehungsberechtigten können im Rahmen von Klassenelternberatungen erfolgen. Klassenelternberatungen sind jedenfalls in der 1. Stufe jeder Schulart (ausgenommen die Berufsschulen) sowie dann durchzuführen, wenn dies die Erziehungsberechtigten eines Drittels der Schüler der betreffenden Klasse verlangen, an Schulen, an denen Klassenforen eingerichtet sind (§ 63a Abs. 1), sind Klassenelternberatungen nach Möglichkeit gemeinsam mit Sitzungen des Klassenforums durchzuführen.
-(3) An ganztägigen Schulformen haben auch die Erzieher eine möglichst enge Zusammenarbeit mit den Erziehungsberechtigten in allen Fragen der Erziehung der zum Betreuungsteil angemeldeten Schüler zu pflegen. Diesem Zweck können Einzelaussprachen und gemeinsame Beratungen zwischen Erziehern und Erziehungsberechtigten dienen.
+(3) An ganztägigen Schulformen haben auch die Erzieher und Freizeitpädagogen eine möglichst enge Zusammenarbeit mit den Erziehungsberechtigten in allen Fragen der Erziehung der zum Betreuungsteil angemeldeten Schüler zu pflegen. Diesem Zweck können Einzelaussprachen und gemeinsame Beratungen zwischen Erziehern und Freizeitpädagogen sowie Erziehungsberechtigten dienen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12127803","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
