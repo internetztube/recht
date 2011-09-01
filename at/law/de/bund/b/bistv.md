@@ -13,12 +13,19 @@ language_status: "official"
 # Bildungsstandardsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40103919","since":"2009-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40131434","since":"2011-09-01","amended_by":"BGBl. II Nr. 282/2011"} -->
 
 **Geltungsbereich**
-§ 1. Diese Verordnung legt in der Anlage für die nachstehend genannten Pflichtgegenstände Bildungsstandards für die 4. Schulstufe der Volksschule sowie für die 8. Schulstufe der Volksschuloberstufe, der Hauptschule und der allgemein bildenden höheren Schule fest:
+§ 1. (1) Diese Verordnung legt in der Anlage für die nachstehend genannten Pflichtgegenstände Bildungsstandards für die 4. Schulstufe der Volksschule sowie für die 8. Schulstufe der Volksschuloberstufe, der Hauptschule und der allgemein bildenden höheren Schule fest:
 - 1. Volksschule, 4. Schulstufe: Deutsch/Lesen/Schreiben, Mathematik;
-- 2. Volksschuloberstufe, Hauptschule und allgemein bildende höhere Schule, jeweils 8. Schulstufe: Deutsch, Lebende Fremdsprache (Englisch), Mathematik.
+- 2. Volksschuloberstufe, Hauptschule und allgemein bildende höhere Schule, jeweils 8. Schulstufe: Deutsch, (Erste) Lebende Fremdsprache (Englisch), Mathematik.
+(2) § 3 Abs. 2 und 3 dieser Verordnung findet hinsichtlich
+- 1. Schülerinnen und Schülern mit Körper- oder Sinnesbehinderung oder mit sonderpädagogischem Förderbedarf sowie
+- 2. außerordentlicher Schülerinnen und Schüler gemäß § 4 des Schulunterrichtsgesetzes
+unter besonderer Bedachtnahme auf die konkrete Behinderung sowie auf die außerordentliche Schülereigenschaft (insbesondere die Kenntnisse der Unterrichtssprache) Anwendung.
+(3) § 3 Abs. 4 und § 4 dieser Verordnung sind auf Schülerinnen und Schüler gemäß Abs. 2 Z 2 jedenfalls nicht anzuwenden. Auf Schülerinnen und Schüler gemäß Abs. 2 Z 1 sind die genannten Bestimmungen dann nicht anzuwenden, wenn sie im betreffenden Pflichtgegenstand
+- 1. in der 4. oder 8. Schulstufe nach dem Lehrplan der Sonderschule oder nach dem Lehrplan einer niedrigeren Schulstufe unterrichtet wurden oder
+- 2. selbst mit allenfalls im Unterricht zur Verfügung stehenden Unterrichts- oder Hilfsmittel unter den vorgegebenen Testbedingungen die gestellten Aufgaben voraussichtlich nicht lösen können.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40103920","since":"2009-01-01"} -->
@@ -57,20 +64,20 @@ in Betracht.
 (5) Die Bestimmungen über die Leistungsfeststellungen und -beurteilungen bleiben von dieser Verordnung unberührt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40131437","since":"2011-08-25","amended_by":"BGBl. II Nr. 282/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40131436","since":"2011-09-01","amended_by":"BGBl. II Nr. 282/2011"} -->
 
 **Inkrafttreten**
 § 5. (1) (Anm.: Tritt mit 1.9.2011 in Kraft.)
 (2) § 1, die Paragraphenbezeichnung des § 5, die Absatzbezeichnung des § 5 Abs. 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 282/2011 treten mit 1. September 2011 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40103924","since":"2009-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40131435","since":"2011-09-01","amended_by":"BGBl. II Nr. 282/2011"} -->
 
 **Anlage**
 **Bildungsstandards und Kompetenzmodelle**
 Bildungsstandards legen konkrete Lernergebnisse fest. Diese Lernergebnisse basieren auf grundlegenden Kompetenzen, über die die Schülerinnen und Schüler am Ende einer bestimmten Schulstufe verfügen sollen. Die Kompetenzen beziehen sich auf ein aus dem jeweiligen Lehrplan abgeleitetes fachbezogenes bzw. fächerübergreifendes Kompetenzmodell und decken die gesamte inhaltliche Breite des jeweiligen Unterrichtsgegenstandes bzw. der in fachlichem Zusammenhang stehenden Unterrichtsgegenstände ab.
 Kompetenzmodelle strukturieren die Bildungsstandards innerhalb eines Unterrichtsgegenstandes. Von den möglichen Gliederungsebenen werden in den folgenden Bestimmungen zwei angesprochen:
-- - die übergeordneten Kompetenzbereiche (wie zB „Operieren; Modellbilden“ bzw. „Geometrische Figuren und Körper; Zahlen und Maße“ in Mathematik; „Lesen – Umgang mit Texten und Medien“ bzw. „Schreiben/Verfassen von Texten“ in Deutsch und in Lebender Fremdsprache/Englisch).
+- - die übergeordneten Kompetenzbereiche (wie zB „Operieren; Modellbilden“ bzw. „Geometrische Figuren und Körper; Zahlen und Maße“ in Mathematik; „Lesen – Umgang mit Texten und Medien“ bzw. „Schreiben/Verfassen von Texten“ in Deutsch und in (Erster) Lebender Fremdsprache/Englisch).
 - - Kompetenzen als unterste Gliederungsebene werden als angestrebtes Verhalten bzw. beobachtbare Handlungen („Die Schülerinnen und Schüler können ...“) beschrieben und stellen die Bildungsstandards dar.
 **1. Teil**
 **4. Schulstufe der Volksschule**
@@ -171,8 +178,7 @@ Einen begrenzten Wortschatz normgerecht schreiben
 Kompetenzen: Die Schülerinnen und Schüler können
 - - einen begrenzten Schreibwortschatz in ihren Sätzen und Texten normgerecht anwenden,
 - - beim Ab- und Aufschreiben orthografische Regelhaftigkeiten erfassen.
-Regelungen für normgerechtes Schreiben kennen und anwenden
-Kompetenzen: Die Schülerinnen und Schüler
+Regelungen für normgerechtes Schreiben kennen und anwenden Kompetenzen: Die Schülerinnen und Schüler
 - - kennen die wichtigsten Regeln der Rechtschreibung und können sie anwenden,
 - - können ihr erworbenes Sprach- und Regelwissen für normgerechtes Schreiben und zur Überarbeitung ihrer Schreibprodukte nutzen.
 Für normgerechtes Schreiben Rechtschreibstrategien und Arbeitstechniken anwenden
@@ -409,7 +415,7 @@ Kompetenzen: Die Schülerinnen und Schüler
 - - beherrschen die Rechtschreibung des Gebrauchswortschatzes einschließlich gängiger Fremdwörter,
 - - können Arbeitshilfen zur Rechtschreibung (zB Wörterbuch) einsetzen.
 **2. Abschnitt**
-**Lebende Fremdsprache (Englisch)**
+**(Erste) Lebende Fremdsprache (Englisch)**
 **Kompetenzbereich: Hören**
 Kompetenzen: Die Schülerinnen und Schüler können
 - - Gesprächen über vertraute Themen die Hauptpunkte entnehmen, wenn Standardsprache verwendet und auch deutlich gesprochen wird (B1),
