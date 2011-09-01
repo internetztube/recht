@@ -13,15 +13,16 @@ language_status: "official"
 # FMA-Incoming-Plattformverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40118908","since":"2010-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40131332","since":"2011-09-01","amended_by":"BGBl. II Nr. 274/2011"} -->
 
 **Ausschließliche elektronische Einbringung**
 § 1. Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege der Incoming-Plattform der FMA zu erfolgen:
 - 1. § 10 Abs. 2, 5 und 6, § 20 Abs. 3, § 28a Abs. 4, § 44 Abs. 1 erster Satz und Abs. 4, § 63 Abs. 1, § 70a Abs. 5, § 73 Abs. 1 Z 1 bis 14, § 73 Abs. 2 bis 5 und 7 BWG sowie § 2 Abs. 2 der Mündelsicherheitsverordnung, BGBl. Nr. 650/1993 in der Fassung der Verordnung BGBl. II Nr. 219/2003;
 - 2. § 2 Abs. 1, § 5 Abs. 1 und 7, § 12 Abs. 5, § 13 Abs. 4, § 16 Abs. 10, § 18 Abs. 1, § 22 Abs. 4, § 26 Abs. 2, § 27a Abs. 3 und 6, § 39 Abs. 2 SpG sowie § 11 SpG-Prüfungsordnung;
-- 3. § 22 Abs. 5 erster und dritter Satz InvFG;
+- 3. § 151 Z 1 bis 12, § 152 und § 165 erster und dritter Satz InvFG 2011;
 - 4. § 34 Abs. 5 erster und dritter Satz ImmoInvFG;
-- 5. § 10 Abs. 3, § 11 Abs. 1, § 13 Abs. 1 und 6, § 21 Abs. 3, § 22 Abs. 1 und § 25 Abs. 7 ZaDiG.
+- 5. § 10 Abs. 3, § 11 Abs. 1, § 13 Abs. 1 und 6, § 21 Abs. 3, § 22 Abs. 1 und § 25 Abs. 7 ZaDiG;
+- 6. § 6 Abs. 3, § 7, § 10 des E-Geldgesetzes 2010 in Verbindung mit § 13 Abs. 1 und 6 ZaDiG, § 15 des E-Geldgesetzes 2010 in Verbindung mit § 21 Abs. 3 und § 22 Abs. 1 ZaDiG und § 14 Abs. 7 des E-Geldgesetzes 2010.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40118909","since":"2010-07-01"} -->
