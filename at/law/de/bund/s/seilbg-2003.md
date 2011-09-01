@@ -445,12 +445,12 @@ Das sind:
 (2) Innerhalb des Gefährdungsbereiches durch Naturereignisse (wie Lawinen, Erdrutsch, natürlicher Pflanzenbewuchs) eingetretene Gefährdungen der Seilbahn sind vom Seilbahnunternehmen zu beseitigen. Wenn der über Grund und Boden Verfügungsberechtigte seine Zustimmung verweigert, hat ihm die Behörde auf Antrag des Seilbahnunternehmens die Duldung der Beseitigung aufzutragen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40046185","since":"2003-11-22"} -->
+<!-- {"label":"§ 57","id":"NOR40127518","since":"2011-09-01","amended_by":"BGBl. I Nr. 12/2011"} -->
 
 **Abschnitt 6**
 **Sicherheitsanalyse, Sicherheitsbericht**
 § 57. (1) Für jede geplante Seilbahnanlage sowie für jeden Umbau von Sicherheitsbauteilen, von Teilsystemen oder der Infrastruktur ist, sofern nicht die Voraussetzungen gemäß § 18 Abs. 1 Z 1 und 2 vorliegen, im Auftrag des Seilbahnunternehmens oder seines Bevollmächtigten eine Sicherheitsanalyse durchzuführen, bei der alle im Einzelfall in Betracht kommenden sicherheitsrelevanten Aspekte des Systems und seiner Umgebung im Rahmen der Planung, der Ausführung und der Inbetriebnahme berücksichtigt und anhand der bisherigen Erfahrungen alle Risiken ermittelt werden, die während des Betriebes auftreten können.
-(2) Sicherheitsanalysen sind unter Berücksichtigung von Art und Umfang des Bauvorhabens für die Bereiche Seilbahntechnik, Elektrotechnik, Sicherungstechnik, Brandschutz, Hochbau, Geologie und Arbeitnehmerschutz sowie für sonstige den örtlichen Gegebenheiten entsprechende Gefährdungsbilder durchzuführen.
+(2) Sicherheitsanalysen sind unter Berücksichtigung von Art und Umfang des Bauvorhabens für die Bereiche Seilbahntechnik, Elektrotechnik, Sicherungstechnik, Brandschutz, Hochbau und Geologie sowie für sonstige den örtlichen Gegebenheiten entsprechende Gefährdungsbilder, jeweils einschließlich der Anforderungen des Arbeitnehmerschutzes durchzuführen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40092163","since":"2007-11-14"} -->
