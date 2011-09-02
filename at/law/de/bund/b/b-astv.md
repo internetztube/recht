@@ -850,7 +850,7 @@ Gefährdungspotenzial: bei fünf bis 29 Bediensteten: eine Person; bei 30 bis 49
 (3) Abs. 1 gilt so lange, als der konkrete, vom Verweis auf § 46 erfasste Teil der Arbeitsstätte in der tatsächlich vorhandenen Ausführung weiter besteht. Wird dieser Teil jedoch erneuert oder hinsichtlich der vom Verweis auf § 46 erfassten Ausführung verändert, ist die Erneuerung oder Veränderung entsprechend den Anforderungen dieser Verordnung vorzunehmen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40035404","since":"2002-10-01"} -->
+<!-- {"label":"§ 47","id":"NOR40131487","since":"2011-09-02","amended_by":"BGBl. II Nr. 291/2011"} -->
 
 **Schlussbestimmungen**
 § 47. (1) Gemäß § 87 Abs. 2 B-BSG wird festgestellt, dass in § 25 Abs. 2 Z 2 und Abs. 7 Abweichungen von § 22 Abs. 6 B-BSG festgelegt werden.
@@ -859,3 +859,4 @@ Gefährdungspotenzial: bei fünf bis 29 Bediensteten: eine Person; bei 30 bis 49
 - 1. folgende der als Bundesgesetz weiter geltenden Bestimmungen der Allgemeinen Dienstnehmerschutzverordnung (ADSV), BGBl. Nr. 265/1951 in der Fassung der Verordnungen BGBl. Nr. 32/1962, BGBl. Nr. 39/1974, BGBl. Nr. 117/1976 und BGBl. Nr. 696/1976 und der Kundmachung BGBl. Nr. 31/1965: § 2; § 3; § 5; §§ 8 bis 15; § 18; § 19; § 20 Abs. 1 bis 4 und Abs. 6 bis 8; §§ 21 bis 25; § 39; § 40; §§ 46 bis 50; § 51 Abs. 1 bis Abs. 3 und Abs. 5; § 52; § 53 Abs. 1 erster und zweiter Satz und Abs. 2 bis 4; § 54 Abs. 2 bis 5; § 56 Abs. 3 und § 57;
 - 2. die Bestimmungen des § 22 Abs. 6 bis 10 der als Bundesgesetz weiter geltenden Bestimmung der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983.
 (4) Diese Verordnung tritt am 1. Oktober 2002 in Kraft.
+(5) § 40 und § 44a in der Fassung der Verordnung BGBl. II Nr. 291/2011 treten am 1. Oktober 2011 in Kraft.
