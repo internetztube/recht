@@ -34,7 +34,7 @@ language_status: "official"
 § 3. Auf Anträge von Studierenden, die am Prayner Konservatorium für Musik und Dramatische Kunst spätestens im Studienjahr 2008/09 den Hauptstudiengang „Schauspiel“ oder am Vienna Konservatorium spätestens im Studienjahr 2009/10 die Hauptstudiengänge „Modern Dance“ oder „Schauspiel“ begonnen haben, ist die Verordnung BGBl. II Nr. 390/2004 in der Fassung BGBl. II Nr. 415/2008 weiterhin anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40126014","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40131841","since":"2011-09-14","amended_by":"BGBl. II Nr. 305/2011"} -->
 
 **In-Kraft-Treten**
 § 4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2004/05 anzuwenden.
@@ -43,6 +43,7 @@ language_status: "official"
 (4) Z 2 der Anlage zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 149/2008 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (5) Z 8 der Anlage in der Fassung der Verordnung BGBl. II Nr. 415/2008 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
 (6) §§ 1 und 3 sowie Z 6 bis 10 der Anlage in der Fassung der Z 6, 7, 8, 9, 11 und 13 der Verordnung BGBl. II Nr. 9/2011 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. § 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2010/11 anzuwenden. Z 7 der Anlage in der Fassung der Z 10 der Verordnung BGBl. II Nr. 9/2011 tritt mit Beginn des Schuljahres 2012/13 in Kraft. Z 8 der Anlage in der Fassung der Z 12 der Verordnung BGBl. II Nr. 9/2011 tritt mit Beginn des Schuljahres 2013/14 in Kraft.
+(7) Z 12 der Anlage in der Fassung der Verordnung BGBl. II Nr. 305/2011 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2011/12 anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40126015","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
@@ -51,7 +52,7 @@ language_status: "official"
 § 5. Z 7 der Anlage in der Fassung der Z 9 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2011/12 außer Kraft. Z 8 der Anlage in der Fassung der Z 11 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2012/13 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40126016","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40131842","since":"2011-09-14","amended_by":"BGBl. II Nr. 305/2011"} -->
 
 **Anlage**
 **Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:**
@@ -161,7 +162,7 @@ language_status: "official"
 | Gesang | 12 |
 | Komposition | 12 |
 | Instrumental- bzw. Gesangspädagogik (IGP) | 8 |
-6. Franz Schubert-Konservatorium für Musik und Darstellende Kunst in Wien
+**6. Franz Schubert-Konservatorium für Musik und Darstellende Kunst in Wien**
 | Hauptstudiengang | Studiendauer (in Semester) |
 | Musiktheorie und Komposition | 12 |
 | Dirigieren | 12 |
@@ -200,7 +201,7 @@ language_status: "official"
 | Schauspiel | 8 |
 | Instrumental- und Gesangspädagogik | 8 |
 | Instrumental- und Gesangspädagogik- Jazz | 8 |
-7. Prayner Konservatorium für Musik und Dramatische Kunst
+**7. Prayner Konservatorium für Musik und Dramatische Kunst**
 | Hauptstudiengang | Studiendauer (in Semester) |
 | Violine | 12 |
 | Viola | 12 |
@@ -248,7 +249,7 @@ language_status: "official"
 | Jazz-Gesang | 8 |
 | Jazz-Theorie | 8 |
 | Instrumental/Gesangspädagogik (Jazz) | 8 |
-8. Vienna Konservatorium
+**8. Vienna Konservatorium**
 | Hauptstudiengang | Studiendauer (in Semester) |
 | Streichinstrumente (Violin, Viola, Violoncello, Contrabass) | 12 |
 | Tonsatz, Komposition, Songwriting, Dirigieren (Streichinstrumente) | 8 |
@@ -274,7 +275,7 @@ language_status: "official"
 | Popularmusik-Pädagogik | 8 |
 | Konzertfach-Diplom | 12 |
 | Alte Musik-Diplom | 12 |
-10. Gustav Mahler Konservatorium
+**10. Gustav Mahler Konservatorium**
 | Hauptstudiengang | Studiendauer (in Semester) |
 | Tonsatz | 8 |
 | Komposition | 8 |
@@ -310,3 +311,6 @@ language_status: "official"
 | Hauptstudiengang | Studiendauer (in Semestern) |
 | Jazz- und Popularmusik | 8 |
 | Instrumental(Gesangs)pädagogik für Jazz- und Popularmusik | 8 |
+**12. Konservatorium Sunrise_Studios des Herrn Mike Loewenrosen**
+| Hauptstudiengang | Studiendauer (in Semester) |
+| Musical | 8 |
