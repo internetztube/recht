@@ -33,9 +33,9 @@ language_status: "official"
 § 4. Die im § 3, Abs. (1), Z 1, des Gesetzes bezeichneten Personen haben die Abgabe des von einer anzeigepflichtigen Krankheit Befallenen in ein Krankenhaus, ferner die Übersiedlung, die Genesung oder den Tod des Kranken behufs Einleitung der Desinfektion und der sonst notwendigen Maßnahmen der Bezirksverwaltungsbehörde (Gesundheitsamt) mit dem aus der Anlage II ersichtlichen Formular anzuzeigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12129785","since":"1948-09-18"} -->
+<!-- {"label":"§ 5","id":"NOR40131966","since":"2011-09-27","amended_by":"BGBl. II Nr. 313/2011"} -->
 
-§ 5. Die von den Bezirksverwaltungsbehörden (Gesundheitsämtern) auszugebenden Anzeigenformulare sind mit dem Vermerk „Postgebühr beim Empfänger einheben“ und dem Dienstsiegel der empfangenden Behörde zu versehen.
+§ 5. Die Anzeigenformulare werden von den Bezirksverwaltungsbehörden (Gesundheitsämtern) ausgegeben und stehen auf der Internetseite des Bundesministeriums für Gesundheit zur Verfügung.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12129786","since":"1948-09-18"} -->
@@ -46,15 +46,17 @@ language_status: "official"
 3. der Runderlaß des Reichsministers des Innern vom 28. November 1939, IV g 4088/39-5507, RMBliV. S 2427, betreffend die Bekämpfung übertragbarer Krankheiten.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12129787","since":"1948-09-18"} -->
+<!-- {"label":"Anl. 1","id":"NOR40131967","since":"2011-09-27","amended_by":"BGBl. II Nr. 313/2011"} -->
 
-Anlage I
---------
-(Anm.: Anlage nicht darstellbar.)
+**Anlage I**
+**ANZEIGE gemäß § 2 Abs. 1 des EPIDEMIEGESETZES 1950**
+**INNERHALB VON 24 STUNDEN**
+**DER ZUSTÄNDIGEN BEZIRKSVERWALTUNGSBEHÖRDE ANZUZEIGEN**
+(Anm.: Anlage I ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12129788","since":"1948-09-18"} -->
+<!-- {"label":"Anl. 2","id":"NOR40131968","since":"2011-09-27","amended_by":"BGBl. II Nr. 313/2011"} -->
 
-Anlage II
----------
-(Anm.: Anlage nicht darstellbar.)
+**Anlage II**
+**SCHLUSSANZEIGE**
+(Anm.: Anlage II ist als PDF dokumentiert.)
