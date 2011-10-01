@@ -262,7 +262,9 @@ Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesve
 (7) Wenn ein Akt der Vollziehung eines Landes in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 für mehrere Länder wirksam werden soll, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird ein einvernehmlicher Bescheid nicht innerhalb von sechs Monaten seit dem Anfall der Rechtssache erlassen, geht die Zuständigkeit zu einem solchen Akt auf Antrag eines Landes oder einer an der Sache beteiligten Partei an den zuständigen Bundesminister über. Das Nähere können die nach den Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 ergehenden Bundesgesetze regeln.
 (8) In den Angelegenheiten, die nach Art. 11 und 12 der Bundesgesetzgebung vorbehalten sind, steht dem Bund das Recht zu, die Einhaltung der von ihm erlassenen Vorschriften wahrzunehmen.
 (9) Die Länder sind im Bereich ihrer Gesetzgebung befugt, die zur Regelung des Gegenstandes erforderlichen Bestimmungen auch auf dem Gebiet des Straf- und Zivilrechtes zu treffen.
-(10) Landesgesetze, durch die die bestehende Organisation der Behörden der allgemeinen staatlichen Verwaltung in den Ländern geändert oder neu geregelt wird, dürfen nur mit Zustimmung der Bundesregierung kundgemacht werden.
+(10) Landesgesetze, durch die die bestehende Organisation der Behörden der allgemeinen staatlichen Verwaltung in den Ländern geändert oder neu geregelt wird, dürfen nur mit Zustimmung der Bundesregierung kundgemacht werden. In solchen Landesgesetzen kann eine sprengelübergreifende Zusammenarbeit von Bezirksverwaltungsbehörden einschließlich der Städte mit eigenem Statut (Art. 116 Abs. 3), insbesondere auch die Übertragung behördlicher Zuständigkeiten, vorgesehen werden,
+- 1. wenn es sich um Verfahren geringer Häufigkeit handelt, die ein hohes Ausmaß an Sachverstand voraussetzen, oder
+- 2. um die Wahrnehmung von Zuständigkeiten außerhalb der für den Parteienverkehr bestimmten Zeiten zu erleichtern.
 
 ## Art. 15a
 <!-- {"label":"Art. 15a","id":"NOR40045742","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1264,13 +1266,19 @@ Artikel 116. (1) Jedes Land gliedert sich in Gemeinden. Die Gemeinde ist Gebiets
 ## Art. 116a
 <!-- {"label":"Art. 116a","id":"NOR40129740","since":"2011-10-01","amended_by":"BGBl. I Nr. 60/2011"} -->
 
-Artikel 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches können sich Gemeinden durch Vereinbarung zu Gemeindeverbänden zusammenschließen. Eine solche Vereinbarung bedarf der Genehmigung der Aufsichtsbehörde. Die Genehmigung ist durch Verordnung zu erteilen, wenn eine dem Gesetz entsprechende Vereinbarung der beteiligten Gemeinden vorliegt und die Bildung des Gemeindeverbandes
-- 1. im Falle der Besorgung von Aufgaben der Hoheitsverwaltung die Funktion der beteiligten Gemeinden als Selbstverwaltungskörper nicht gefährdet,
-- 2. im Falle der Besorgung von Aufgaben der Gemeinden als Träger von Privatrechten aus Gründen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit im Interesse der beteiligten Gemeinden gelegen ist.
-(2) Im Interesse der Zweckmäßigkeit kann die zuständige Gesetzgebung (Art. 10 bis 15) zur Besorgung einzelner Aufgaben die Bildung von Gemeindeverbänden vorsehen, doch darf dadurch die Funktion der Gemeinden als Selbstverwaltungskörper und Verwaltungssprengel nicht gefährdet werden. Bei der Bildung von Gemeindeverbänden im Wege der Vollziehung sind die beteiligten Gemeinden vorher zu hören.
-(3) Soweit Gemeindeverbände Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen sollen, ist den verbandsangehörigen Gemeinden ein maßgebender Einfluss auf die Besorgung der Aufgaben des Gemeindeverbandes einzuräumen.
+Artikel 116a. (1) Zur Besorgung ihrer Angelegenheiten können sich Gemeinden durch Vereinbarung zu Gemeindeverbänden zusammenschließen. Eine solche Vereinbarung bedarf der Genehmigung der Aufsichtsbehörde. Die Genehmigung ist durch Verordnung zu erteilen, wenn eine dem Gesetz entsprechende Vereinbarung der beteiligten Gemeinden vorliegt und die Bildung des Gemeindeverbandes
+- 1. im Falle der Besorgung von Angelegenheiten der Hoheitsverwaltung die Funktion der beteiligten Gemeinden als Selbstverwaltungskörper nicht gefährdet,
+- 2. im Falle der Besorgung von Angelegenheiten der Gemeinden als Träger von Privatrechten aus Gründen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit im Interesse der beteiligten Gemeinden gelegen ist.
+(2) Im Interesse der Zweckmäßigkeit kann die zuständige Gesetzgebung (Art. 10 bis 15) zur Besorgung von Angelegenheiten der Wirkungsbereiche der Gemeinde die Bildung von Gemeindeverbänden vorsehen, doch darf dadurch die Funktion der Gemeinden als Selbstverwaltungskörper und Verwaltungssprengel nicht gefährdet werden. Bei der Bildung von Gemeindeverbänden im Wege der Vollziehung sind die beteiligten Gemeinden vorher zu hören.
+(3) Die Organe der Gemeindeverbände, die Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen sollen, sind nach demokratischen Grundsätzen zu bilden.
 (4) Die Landesgesetzgebung hat die Organisation der Gemeindeverbände zu regeln, wobei als deren Organe jedenfalls eine Verbandsversammlung, die aus gewählten Vertretern aller verbandsangehörigen Gemeinden zu bestehen hat, und ein Verbandsobmann vorzusehen sind. Für Gemeindeverbände, die durch Vereinbarung gebildet worden sind, sind weiters Bestimmungen über den Beitritt und Austritt von Gemeinden sowie über die Auflösung des Gemeindeverbandes zu treffen.
 (5) Die Zuständigkeit zur Regelung der von den Gemeindeverbänden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
+(6) Ein Zusammenschluss von Gemeinden verschiedener Länder zu Gemeindeverbänden ist nach Maßgabe einer Vereinbarung zwischen den betreffenden Ländern gemäß Art. 15a zulässig, in die insbesondere Regelungen über die Genehmigung der Bildung der Gemeindeverbände und die Wahrnehmung der Aufsicht aufzunehmen sind.
+
+## Art. 116b
+<!-- {"label":"Art. 116b","id":"NOR40129742","since":"2011-10-01","amended_by":"BGBl. I Nr. 60/2011"} -->
+
+Artikel 116b. Gemeinden eines Landes können untereinander Vereinbarungen über ihren jeweiligen Wirkungsbereich abschließen, wenn die Landesgesetzgebung dies vorsieht. Die Landesgesetzgebung hat dabei auch Regelungen über die Kundmachung derartiger Vereinbarungen sowie über die Entscheidung von Meinungsverschiedenheiten zu treffen. Für Vereinbarungen von Gemeinden verschiedener Länder gilt Art. 116a Abs. 6 sinngemäß.
 
 ## Art. 117
 <!-- {"label":"Art. 117","id":"NOR40087994","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
