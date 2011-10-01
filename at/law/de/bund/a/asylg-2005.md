@@ -1000,43 +1000,60 @@ Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabga
 (4) Verwaltungsvorschriften zur Vollziehung dieses Bundesgesetzes sind dem Hochkommissär der Vereinten Nationen für Flüchtlinge unverzüglich zuzuleiten. Dasselbe gilt für Verwaltungsvorschriften zur Vollziehung des FPG und des NAG, soweit sie für Asylwerber oder Fremde, denen der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, von Bedeutung sind.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40112491","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 64","id":"NOR40128911","since":"2011-10-01"} -->
 
 **3. Abschnitt**
 **Rechtsberatung, Förderung der Asylwerber und Flüchtlinge, Rückkehrhilfe**
-**Rechtsberatung im Zulassungsverfahren**
-§ 64. (1) Im Zulassungsverfahren sind Asylwerbern rechtskundige Personen mit Spezialwissen im Bereich Asyl- und Fremdenwesen (Rechtsberater im Zulassungsverfahren) zur Seite zu stellen; sie sind in Wahrnehmung ihrer Aufgaben zur Amtsverschwiegenheit verpflichtet.
-(2) Rechtsberater im Zulassungsverfahren sind unabhängig und haben ihre Aufgaben weisungsfrei wahrzunehmen.
-(3) Die Kosten für die Rechtsberatung im Zulassungsverfahren trägt der Bund.
-(4) Rechtsberater haben Asylwerber vor jeder einer Mitteilung nach § 29 Abs. 3 Z 3 bis 6 folgenden Einvernahme im Zulassungsverfahren über ihr Asylverfahren und ihre Aussichten auf Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten zu beraten; ihnen sind zu diesem Zweck bei Bedarf vom Bundesasylamt Dolmetscher beizugeben und das bisherige Ermittlungsergebnis im gesamten Umfang zur Verfügung zu stellen. Rechtsberater sind verpflichtet, an allen Einvernahmen zur Wahrung des Parteiengehörs im Zulassungsverfahren teilzunehmen.
-(5) Bei unbegleiteten minderjährigen Asylwerbern hat der Rechtsberater als gesetzlicher Vertreter im Zulassungsverfahren bei jeder Befragung in der Erstaufnahmestelle und bei jeder Einvernahme im Zulassungsverfahren teilzunehmen.
+**Rechtsberatung im Zulassungsverfahren vor dem Bundesasylamt**
+§ 64. (1) Im Zulassungsverfahren ist einem Asylwerber kostenlos ein Rechtsberater amtswegig zur Seite zu stellen.
+(2) Rechtsberater haben Asylwerber vor jeder einer Mitteilung nach § 29 Abs. 3 Z 3 bis 6 folgenden Einvernahme im Zulassungsverfahren über ihr Asylverfahren und ihre Aussichten auf Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten zu beraten; ihnen sind zu diesem Zweck bei Bedarf vom Bundesasylamt Dolmetscher beizugeben und das bisherige Ermittlungsergebnis im gesamten Umfang zur Verfügung zu stellen. Rechtsberater sind verpflichtet, an allen Einvernahmen zur Wahrung des Parteiengehörs im Zulassungsverfahren teilzunehmen.
+(3) Bei unbegleiteten minderjährigen Asylwerbern hat der Rechtsberater als gesetzlicher Vertreter im Zulassungsverfahren bei jeder Befragung in der Erstaufnahmestelle und bei jeder Einvernahme im Zulassungsverfahren teilzunehmen.
+(4) Das Bundesasylamt legt für jede Erstaufnahmestelle die Zuständigkeit der Rechtsberater je nach Einbringung des Antrages fest. Die Übertragung der Aufgaben an einen anderen Rechtsberater kann im Einzelfall und nur mit Zustimmung dieses Beraters erfolgen. Ist eine juristische Person mit der Besorgung der Rechtsberatung im Zulassungsverfahren betraut, haben der Asylgerichtshof in den Fällen des § 16 Abs. 3 und 5 und das Bundesasylamt, auch wenn dem Rechtsberater zuzustellen ist, lediglich der juristischen Person zuzustellen.
+(5) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der Rechtsberatung im Zulassungsverfahren betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die Rechtsberatung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Asylwerber. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40112492","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 65","id":"NOR40128912","since":"2011-10-01"} -->
 
-**Anforderungsprofil für Rechtsberater im Zulassungsverfahren**
-§ 65. (1) Rechtsberater (§ 64) haben den Abschluss eines rechtswissenschaftlichen Studiums nachzuweisen, es sei denn, diese Personen sind oder waren seit mindestens 5 Jahren in einer kirchlichen oder privaten Organisation hauptamtlich und durchgehend rechtsberatend im Asylwesen tätig.
-(2) Die Auswahl und Bestellung der Rechtsberater (§ 64) obliegt dem Bundesminister für Inneres. Er kann hierbei auf Vorschläge des Hochkommissärs der Vereinten Nationen für Flüchtlinge (UNHCR), der Länder und Gemeinden sowie des Beirates für Asyl- und Migrationsfragen (§ 18 NAG) Bedacht nehmen.
-(3) Die Dauer des Rechtsberatungsverhältnisses richtet sich nach dem mit dem Bundesminister für Inneres abzuschließenden Vertrag; die Mindestvertragsdauer beträgt fünf Jahre. Eine Wiederbestellung begründet kein unbefristetes Vertragsverhältnis. Begeht ein Rechtsberater (§ 64) wiederholt und beharrlich Verletzungen seiner Pflichten, kann sein Vertrag mit sofortiger Wirkung gekündigt werden.
-(4) Rechtsberater (§ 64) haben Asylwerber bei Verfahrenshandlungen, bei denen das Gesetz die Anwesenheit eines Rechtsberaters (§ 64) vorschreibt, und bei deren Vorbereitung zu unterstützen. Rechtsberater (§ 64) haben ihre Beratungstätigkeit objektiv und nach bestem Wissen durchzuführen; sie haben an der Führung des Verfahrens so mitzuwirken, dass es zu keiner unnötigen Verzögerung kommt. § 7 AVG gilt.
-(5) Ein Rechtsberater (§ 64) hat sich während der Dauer seines Vertragsverhältnisses jeglichen Verhaltens zu enthalten, das geeignet ist,
-- 1. die gewissenhafte Wahrnehmung seiner Aufgaben hintanzuhalten;
-- 2. den Eindruck einer seinen Aufgaben widersprechenden Wahrnehmung seiner Pflichten zu erwecken oder
-- 3. die Amtsverschwiegenheit zu gefährden.
+**Beratende Unterstützung im zugelassenen Verfahren vor dem Bundesasylamt**
+§ 65. (1) In den Außenstellen des Bundesasylamtes kann eine beratende Unterstützung eingerichtet werden. Die dort tätigen Rechtsberater unterstützen und beraten kostenlos Asylwerber im zugelassenen Verfahren nach Maßgabe der faktischen Möglichkeiten, sowie bei der Beischaffung eines Dolmetschers und gegebenenfalls bei der Leistung von Rückkehrberatung. Auf eine beratende Unterstützung besteht kein Rechtsanspruch.
+(2) Die Auswahl und Bestellung der Rechtsberater für die jeweilige Außenstelle obliegt dem Bundesminister für Inneres; in der Bestellung ist auch die Anzahl der zu leistenden Beratungsstunden zu bestimmen.
+(3) Die Rechtsberatung hat nach Maßgabe der faktischen Möglichkeiten und nur in den Amtsstunden des Bundesasylamtes zu erfolgen.
+(4) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der beratenden Unterstützung im zugelassenen Verfahren vor dem Bundesasylamt betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die beratende Unterstützung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Asylwerber. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
+(5) Die Rechtsberater haben monatlich dem Direktor des Bundesasylamtes über die Art und Dauer der durchgeführten Beratungen zu berichten.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40112493","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 66","id":"NOR40128913","since":"2011-10-01"} -->
 
-**Rechtsberater**
-§ 66. (1) Zur Unterstützung von Fremden in Angelegenheiten des Asylrechts hat der Bundesminister für Inneres Rechtsberater in der notwendigen Anzahl zu bestellen. Diese haben ihre Tätigkeit objektiv und nach bestem Wissen durchzuführen.
-(2) Rechtsberater haben Fremde auf Verlangen
-- 1. über alle das Asylrecht betreffenden Fragen zu informieren, soweit diese nicht in die Beratungspflicht der Rechtsberater (§ 64) fallen;
-- 2. bei der Stellung oder Einbringung eines Antrags auf internationalen Schutz zu unterstützen;
-- 3. in Verfahren nach diesem Bundesgesetz oder - soweit es sich um Asylwerber handelt - nach dem FPG zu vertreten, soweit nicht die Zuziehung eines Rechtsanwaltes gesetzlich vorgeschrieben ist;
-- 4. bei der Übersetzung von Schriftstücken und Bereitstellung von Dolmetschern behilflich zu sein und
-- 5. gegebenenfalls Rückkehrberatung zu leisten.
-(3) Die Auswahl der Rechtsberater obliegt dem Bundesminister für Inneres. Er kann hierbei auf Vorschläge des Hochkommissärs der Vereinten Nationen für Flüchtlinge (UNHCR), der Länder und Gemeinden sowie des Beirates für Asyl- und Migrationsfragen (§ 18 NAG) Bedacht nehmen.
-(4) Rechtsberater, die Bedienstete des Bundes sind, haben Anspruch auf Ersatz von Reisekosten nach Maßgabe der Reisegebührenvorschrift 1955, BGBl. Nr. 133, andere Rechtsberater auf Vergütung von Reisekosten, wie sie einem auf einer Dienstreise befindlichen Bundesbeamten der Gebührenstufe 3 nach der Reisegebührenvorschrift 1955 zusteht sowie auf eine Entschädigung für den Zeit- und Arbeitsaufwand, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen ist.
+**Rechtsberatung vor dem Asylgerichtshof**
+§ 66. (1) In einem Beschwerdeverfahren vor dem Asylgerichtshof gegen zurück- oder abweisende Entscheidungen über Anträge auf internationalen Schutz, die keine Folgeanträge sind, ist einem Asylwerber kostenlos ein Rechtsberater amtswegig zur Seite zu stellen. Darüber hat das Bundesasylamt den Asylwerber mittels Verfahrensanordnung zu informieren und den bestellten Rechtsberater oder die betraute juristische Person davon in Kenntnis zu setzen.
+(2) Rechtsberater unterstützen und beraten Asylwerber beim Einbringen einer Beschwerde gemäß Abs. 1 und im Beschwerdeverfahren vor dem Asylgerichtshof, sowie bei der Beischaffung eines Dolmetschers. Rechtsberater haben den Beratenen jedenfalls die Erfolgsaussicht ihrer Beschwerde darzulegen und gegebenenfalls Rückkehrberatung zu veranlassen.
+(3) Der Bundeskanzler verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der Rechtsberatung vor dem Asylgerichtshof betraut, verordnet der Bundeskanzler die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die Rechtsberatung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Asylwerber. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
+
+## § 66a
+<!-- {"label":"§ 66a","id":"NOR40128917","since":"2011-10-01"} -->
+
+**Anforderungsprofil für Rechtsberater und für juristische Personen**
+§ 66a. (1) Rechtsberater haben nachzuweisen:
+- 1. den erfolgreichen Abschluss eines rechtswissenschaftlichen Studiums,
+- 2. den erfolgreichen Abschluss eines Studiums mit vierjähriger Mindestdauer, einschließlich einer dreijährigen durchgehenden Tätigkeit im Bereich des Fremdenrechts oder
+- 3. eine mindestens fünfjährige durchgehende Tätigkeit im Bereich des Fremdenrechts.
+(2) Rechtsberater sind unabhängig und haben ihre Aufgaben weisungsfrei wahrzunehmen. Sie haben ihre Beratungstätigkeit objektiv und nach bestem Wissen durchzuführen und sind in Wahrnehmung ihrer Aufgaben zur Amtsverschwiegenheit verpflichtet.
+(3) Ein Rechtsberater hat während der Dauer seines Vertragsverhältnisses Gewähr für seine Verlässlichkeit zu bieten und sich jeglichen Verhaltens zu enthalten, das geeignet ist
+- 1. die gewissenhafte Wahrnehmung seiner Aufgaben hintanzuhalten,
+- 2. den Eindruck einer seinen Aufgaben widersprechenden Wahrnehmung seiner Pflichten zu erwecken oder
+- 3. die Amtsverschwiegenheit zu gefährden.
+(4) Die Auswahl der Rechtsberater gemäß § 64 und 65 obliegt dem Bundesminister für Inneres, die Auswahl der Rechtsberater gemäß § 66 obliegt dem Bundeskanzler.
+(5) Die Dauer des jeweiligen Rechtsberatungsverhältnisses richtet sich nach dem mit dem Bundesminister für Inneres oder dem Bundeskanzler abzuschließenden Vertrag. Eine Wiederbestellung als Rechtsberater begründet kein unbefristetes Vertragsverhältnis. Begeht ein Rechtsberater wiederholt und beharrlich Verletzungen seiner Pflichten, kann sein Vertrag mit sofortiger Wirkung gekündigt werden.
+(6) Der Bundesminister für Inneres kann auch juristische Personen mit der Besorgung der Rechtsberatung gemäß § 64 und der beratenden Unterstützung gemäß § 65 betrauen, der Bundeskanzler kann auch juristische Personen mit der Besorgung der Rechtsberatung gemäß § 66 betrauen.
+(7) Die Betrauung ist nur zulässig, wenn die juristische Person insbesondere
+- 1. über eine ausreichende Anzahl an Rechtsberatern zur flächendeckenden Rechtsberatung im Bundesgebiet verfügt,
+- 2. auf eine ausreichende Anzahl an Dolmetschern zur Unterstützung der Rechtsberatung zugreifen kann,
+- 3. regelmäßige Fortbildungsmaßnahmen für die von ihr beschäftigten Rechtsberater gewährleistet.
+- 4. über die notwendigen Geld- und Sachmittel verfügt, die eine flächendeckende Rechtsberatung und Dolmetschleistung im Bundesgebiet sicherstellen und
+- 5. über die organisatorischen Möglichkeiten verfügt, die notwendig sind, ein Rechtsberatungssystem zu administrieren.
+Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen für eine ordnungsgemäße Erfüllung ihrer Aufgaben Gewähr bieten, insbesondere auf Grund ihrer entsprechenden Tätigkeitsfelder sowie ihrer finanziellen und wirtschaftlichen Leistungsfähigkeit.
+(8) Die juristische Person hat nur solche Rechtsberater zu beschäftigen, die die Voraussetzungen gemäß Abs. 1, 2 und 3 erfüllen und ist ihre Anstellung unverzüglich an die, die juristische Person betrauende Stelle zu melden.
+(9) Der Bundesminister für Inneres und der Bundeskanzler können die Betrauung einzelner juristischer Personen mit sofortiger Wirkung aufheben und die damit erteilten Befugnisse widerrufen, wenn die juristische Person eine Voraussetzung gemäß Abs. 7 nicht mehr erfüllt oder ein von ihr mit der Durchführung der Rechtsberatung oder beratenden Unterstützung Beauftragter wiederholte und beharrliche Pflichtverletzungen begeht. In diesen Fällen stehen der juristischen Person keinerlei Ansprüche gegen den Bund zu, die über die Entschädigung für abgeschlossene Beratungen hinausgehen.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40112494","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
