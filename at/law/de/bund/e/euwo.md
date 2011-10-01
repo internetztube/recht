@@ -263,7 +263,8 @@ language_status: "official"
 <!-- {"label":"§ 29","id":"NOR40137013","since":"2011-10-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Wählbarkeit**
-§ 29. Wählbar sind alle Wahlberechtigten, die am Tag der Wahl das 18. Lebensjahr vollendet haben.
+§ 29. (1) Wählbar sind alle Wahlberechtigten, die am Tag der Wahl das 18. Lebensjahr vollendet haben und nicht durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden sind. Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist mit Rechtskraft des Urteils.
+(2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Der Ausschluss von der Wählbarkeit tritt ferner nicht ein, soweit das Gericht die Strafe bedingt nachgesehen hat. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40129403","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
@@ -324,7 +325,7 @@ language_status: "official"
 <!-- {"label":"§ 36","id":"NOR40137014","since":"2011-10-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Abschluß und Veröffentlichung der Wahlvorschläge**
-§ 36. (1) Spätestens am vierundzwanzigsten Tag vor dem Wahltag hat die Bundeswahlbehörde die Wahlvorschläge abzuschließen. Falls eine Parteiliste überzählige Bewerber enthält, sind diese zu streichen. Anschließend sind die Wahlvorschläge, unter Weglassung von Straßennamen und Ordnungsnummern, auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren.
+§ 36. (1) Spätestens am einunddreißigsten Tag vor dem Wahltag hat die Bundeswahlbehörde die Wahlvorschläge abzuschließen. Falls eine Parteiliste überzählige Bewerber enthält, sind diese zu streichen. Anschließend sind die Wahlvorschläge, unter Weglassung von Straßennamen und Ordnungsnummern, auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren.
 (2) Nach der Veröffentlichung an Wahlvorschlägen festgestellte Mängel berühren die Gültigkeit dieser Wahlvorschläge nicht.
 (3) In der Veröffentlichung nach Abs. 1 hat sich die Reihenfolge der Parteien, die zuletzt im Europäischen Parlament vertreten waren, nach der Zahl der Mandate, die die Parteien bei der letzten Wahl zum Europäischen Parlament erreicht haben, zu richten. Ist die Zahl der Mandate gleich, so wird die Reihenfolge nach der bei der letzten Wahl zum Europäischen Parlament ermittelten Gesamtsumme der Parteistimmen bestimmt. Sind auch diese gleich, so hat die Bundeswahlbehörde durch Los, welches von dem an Jahren jüngsten Mitglied zu ziehen ist, zu entscheiden.
 (4) Im Anschluß an die nach Abs. 3 gereihten Parteien sind die übrigen wahlwerbenden Parteien anzuführen, wobei sich ihre Reihenfolge nach dem Zeitpunkt der Einbringung des Wahlvorschlags zu richten hat. Bei gleichzeitig eingebrachten Wahlvorschlägen entscheidet über die Reihenfolge die Bundeswahlbehörde durch Los, welches von dem an Jahren jüngsten Mitglied zu ziehen ist.
