@@ -21,24 +21,31 @@ language_status: "official"
 (3) Die Europa-Wählerevidenz ist innerhalb der Gemeinden gegebenenfalls nach Regionalwahlkreisen, Ortschaften, Straßen und Hausnummern, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, auch nach Wahlsprengeln anzulegen. Die Wahlberechtigten sind nach dem Namensalphabet, in Gemeinden, die in Wahlsprengel eingeteilt sind, auch nach dem Hauptwohnsitz (Wohnung, Wahlsprengel) zu erfassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40104427","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40129431","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 **Voraussetzungen für die Eintragung**
-§ 2. (1) In die Europa-Wählerevidenz sind Unionsbürger einzutragen, die vor dem 1. Jänner des Jahres der Eintragung das 14. Lebensjahr vollendet haben, vom Wahlrecht zum Europäischen Parlament nicht ausgeschlossen sind und
+§ 2. (1) In die Europa-Wählerevidenz sind aufgrund der im Melderegister enthaltenen Angaben Unionsbürger einzutragen, die vor dem 1. Jänner des Jahres der Eintragung das 14. Lebensjahr vollendet haben, vom Wahlrecht zum Europäischen Parlament nicht ausgeschlossen (§ 3) sind und
 - 1. die österreichische Staatsbürgerschaft besitzen und ihren Hauptwohnsitz in Österreich haben oder die Voraussetzungen des § 4 erfüllen oder
 - 2. die Voraussetzungen des § 5 erfüllen.
-(2) Erfasste Personen, die ihren Hauptwohnsitz innerhalb Österreichs in eine andere Gemeinde verlegen, sind bei Vorliegen der sonstigen Voraussetzungen für die Eintragung in die Europa-Wählerevidenz dieser Gemeinde einzutragen. In der Europa-Wählerevidenz der Gemeinde, in der sie ihren Hauptwohnsitz aufgegeben haben, sind sie zu streichen. Zu diesem Zweck hat die Gemeinde, in der die Eintragung in die Europa-Wählerevidenz erfolgt, die Gemeinde, in deren Europa-Wählerevidenz die Streichung vorzunehmen ist, unter Angabe der früheren Wohnadresse von der neuen Eintragung unverzüglich und nachweislich zu verständigen. Die Verständigung kann entfallen, wenn der Zuzug durch einen Vorgang im Zentralen Melderegister belegt ist.
+Für Personen, die auf Grund der Entscheidung eines Gerichts oder einer Verwaltungsbehörde festgenommen oder angehalten werden, gilt in wahlrechtlichen Angelegenheiten der vor dieser Festnahme oder Anhaltung zuletzt begründete Wohnsitz oder Hauptwohnsitz als Wohnsitz oder Hauptwohnsitz, sofern sie über keinen anderen Wohnsitz oder Hauptwohnsitz außerhalb des Ortes der Festnahme oder Anhaltung verfügen.
+(2) Erfasste Personen, die ihren Hauptwohnsitz innerhalb Österreichs in eine andere Gemeinde verlegen, sind bei Vorliegen der sonstigen Voraussetzungen für die Eintragung in die Europa-Wählerevidenz dieser Gemeinde einzutragen. In der Europa-Wählerevidenz der Gemeinde, in der sie ihren Hauptwohnsitz aufgegeben haben, sind sie zu streichen. Zu diesem Zweck hat die Gemeinde, in der die Eintragung in die Europa-Wählerevidenz erfolgt, die Gemeinde, in deren Europa-Wählerevidenz die Streichung vorzunehmen ist, unter Angabe der früheren Wohnadresse von der neuen Eintragung unverzüglich und nachweislich zu verständigen. Verlegt eine erfasste Person, die aufgrund der Entscheidung eines Gerichts oder einer Verwaltungsbehörde festgenommen oder angehalten wird, ihren Hauptwohnsitz an den Ort ihrer Festnahme oder Anhaltung, so hat die Gemeinde des Ortes der Festnahme oder Anhaltung jene Gemeinde, in der die erfasste Person bisher ihren Hauptwohnsitz hatte, unverzüglich und nachweislich zu verständigen, dass die erfasste Person aufgrund Abs. 1 letzter Satz weiterhin in der Europa-Wählerevidenz dieser Gemeinde eingetragen zu bleiben hat. Die Verständigungen können entfallen, wenn der jeweils zugrundeliegende Vorgang durch einen Vorgang im Zentralen Melderegister belegt ist.
 (3) Erfasste Österreicher, die ihren Hauptwohnsitz in das Ausland verlegen und diesen Umstand der Gemeinde, in der sie ihren Hauptwohnsitz aufgeben, schriftlich anzeigen, sind für die Dauer ihres Auslandsaufenthalts, längstens jedoch über einen Zeitraum von zehn Jahren, in der Europa-Wählerevidenz dieser Gemeinde zu führen. Zum Zweck der Verständigung über die Durchführung von Europawahlen (§ 27 Abs. 2 der Europawahlordnung - EuWO, BGBl. Nr. 117/1996), zum Zweck der amtswegigen Zusendung einer Wahlkarte (§ 4 Abs. 6) oder zum Zweck der Übermittlung einer Information durch die Gemeinden gemäß § 4 Abs. 4 letzter Satz haben die erfassten Personen der Gemeinde auch die Wohnadresse im Ausland (§ 1 Abs. 2) mitzuteilen. Nach Möglichkeit haben sie auch eine E-Mail-Adresse bekannt zu geben. Für deren Wiedereintragung gilt § 4 Abs. 4.
 (4) Erfasste Österreicher, die ihren Hauptwohnsitz von Österreich in einen anderen Mitgliedstaat der Europäischen Union verlegen, haben bei der schriftlichen Bekanntgabe der Verlegung ihres Hauptwohnsitzes darüber hinaus eine Erklärung abzugeben, dass sie auch in dem in Abs. 3 angegebenen Zeitraum bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen.
 (5) Eine Erklärung gemäß Abs. 4 haben auch Österreicher mit Hauptwohnsitz im Ausland abzugeben, die ihren Hauptwohnsitz von einem Staat außerhalb der Europäischen Union in einen Mitgliedstaat der Europäischen Union verlegen.
 (6) Erfasste Österreicher, die eine Erklärung gemäß Abs. 4 oder gemäß § 4 Abs. 4 oder 5 schriftlich widerrufen, sind aus der Europa-Wählerevidenz zu streichen.
+(7) Für erfasste Personen, denen die persönliche Freiheit entzogen wurde (Art. 2 bis 4 des Bundesverfassungsgesetzes über den Schutz der persönlichen Freiheit, BGBl. Nr. 684/1988), gilt in wahlrechtlichen Angelegenheiten der vor der Festnahme oder Anhaltung zuletzt begründete Wohnsitz oder Hauptwohnsitz als Wohnsitz oder Hauptwohnsitz, sofern diese Personen über keinen anderen Wohnsitz oder Hauptwohnsitz außerhalb des Ortes der Freiheitsentziehung verfügen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40116131","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40129432","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 **Ausschluss vom Wahlrecht wegen gerichtlicher Verurteilung**
-§ 3. (1) Vom Wahlrecht ist ausgeschlossen, wer durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe rechtskräftig verurteilt worden ist. Dieser Ausschluß endet nach sechs Monaten. Die Frist beginnt, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist mit Rechtskraft des Urteils.
-(2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen oder der Ausschluß vom Wahlrecht nachgesehen worden, so ist er vom Wahlrecht nicht ausgeschlossen. Der Ausschluß vom Wahlrecht tritt ferner nicht ein, soweit das Gericht die Strafe bedingt nachgesehen hat. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluß vom Wahlrecht ein.
+§ 3. (1) Wer durch ein inländisches Gericht wegen einer
+- 1. nach dem 14., 15., 16., 17., 18., 24. oder 25. Abschnitt des Besonderen Teils des Strafgesetzbuches – StGB strafbaren Handlung;
+- 2. strafbaren Handlung gemäß §§ 278a bis 278e StGB;
+- 3. strafbaren Handlung gemäß dem Verbotsgesetz 1947;
+- 4. in Zusammenhang mit einer Wahl, einer Volksabstimmung, einer Volksbefragung oder einem Volksbegehren begangenen strafbaren Handlung nach dem 22. Abschnitt des Besonderen Teils des StGB
+zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr oder wegen einer sonstigen mit Vorsatz begangenen strafbaren Handlung zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mehr als fünf Jahren rechtskräftig verurteilt wird, kann vom Gericht (§ 446a StPO) unter Zugrundelegung der Umstände des Einzelfalls vom Wahlrecht ausgeschlossen werden.
+(2) Der Ausschluss vom Wahlrecht beginnt mit Rechtskraft des Urteils und endet, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so endet der Ausschluss mit Rechtskraft des Urteils. Fällt das Ende des Ausschlusses vom Wahlrecht in die Zeit nach dem Stichtag, so kann bis zum Ende des Einsichtszeitraums (§ 13 Abs. 1 EuWO) die Aufnahme in das Wählerverzeichnis begehrt werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40116132","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
@@ -173,6 +180,12 @@ language_status: "official"
 
 **Verweisungen**
 § 17. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40129434","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+
+**Übergangsbestimmung**
+§ 18. Personen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes vom Wahlrecht ausgeschlossen sind, sind zu diesem Zeitpunkt unter Beachtung von § 2 Abs. 7 EuWO in der Europa-Wählerevidenz zu erfassen, wenn für sie die Tatbestandsmerkmale für einen Ausschluss vom Wahlrecht gemäß § 3 Abs. 1 nicht mehr vorliegen. Die Überprüfung hat anhand des Strafregisters zu erfolgen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40088152","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
