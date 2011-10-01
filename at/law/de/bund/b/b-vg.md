@@ -48,11 +48,12 @@ Artikel 5. (1) Bundeshauptstadt und Sitz der obersten Organe des Bundes ist Wien
 (2) Für die Dauer außergewöhnlicher Verhältnisse kann der Bundespräsident auf Antrag der Bundesregierung den Sitz oberster Organe des Bundes in einen anderen Ort des Bundesgebietes verlegen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40045731","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 6","id":"NOR40129341","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 Artikel 6. (1) Für die Republik Österreich besteht eine einheitliche Staatsbürgerschaft.
 (2) Jene Staatsbürger, die in einem Land den Hauptwohnsitz haben, sind dessen Landesbürger; die Landesgesetze können jedoch vorsehen, dass auch Staatsbürger, die in einem Land einen Wohnsitz, nicht aber den Hauptwohnsitz haben, dessen Landesbürger sind.
 (3) Der Hauptwohnsitz einer Person ist dort begründet, wo sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, hier den Mittelpunkt ihrer Lebensbeziehungen zu schaffen; trifft diese sachliche Voraussetzung bei einer Gesamtbetrachtung der beruflichen, wirtschaftlichen und gesellschaftlichen Lebensbeziehungen einer Person auf mehrere Wohnsitze zu, so hat sie jenen als Hauptwohnsitz zu bezeichnen, zu dem sie das überwiegende Naheverhältnis hat.
+(4) In den Angelegenheiten der Durchführung der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern und zum Europäischen Parlament, der Wahl des Bürgermeisters durch die zur Wahl des Gemeinderates Berechtigten, in den Angelegenheiten der Durchführung von Volksbegehren, Volksabstimmungen und Volksbefragungen auf Grund der Bundesverfassung oder einer Landesverfassung sowie in den Angelegenheiten der unmittelbaren Mitwirkung der zum Gemeinderat Wahlberechtigten an der Besorgung der Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde gelten für die Dauer einer Festnahme oder Anhaltung im Sinne des Bundesverfassungsgesetzes über den Schutz der persönlichen Freiheit, BGBl. Nr. 684/1988, die letzten Wohnsitze und der letzte Hauptwohnsitz vor der Festnahme oder Anhaltung als Wohnsitze beziehungsweise Hauptwohnsitz der festgenommenen oder angehaltenen Person.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40045877","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -250,7 +251,7 @@ Gemeinden gelten unabhängig von der Zahl ihrer Einwohner als Rechtsträger, die
 (6) Die für die Durchführung der Nachprüfungsverfahren zuständigen Verwaltungsbehörden können gesetzlich auch zur Kontrolle der in Art. 19 Abs. 1 bezeichneten obersten Organe der Vollziehung, der Gemeinden und der Gemeindeverbände und von Privaten berufen werden.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR40045741","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 15","id":"NOR40129739","since":"2011-10-01","amended_by":"BGBl. I Nr. 60/2011"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Art. 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
@@ -454,13 +455,13 @@ Artikel 25. (1) Der Sitz des Nationalrates ist die Bundeshauptstadt Wien.
 (2) Für die Dauer außerordentlicher Verhältnisse kann der Bundespräsident auf Antrag der Bundesregierung den Nationalrat in einen anderen Ort des Bundesgebietes berufen.
 
 ## Art. 26
-<!-- {"label":"Art. 26","id":"NOR40087968","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
+<!-- {"label":"Art. 26","id":"NOR40129342","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der Männer und Frauen, die am Wahltag das 16. Lebensjahr vollendet haben, nach den Grundsätzen der Verhältniswahl gewählt.
 (2) Das Bundesgebiet wird in räumlich geschlossene Wahlkreise geteilt, deren Grenzen die Landesgrenzen nicht schneiden dürfen; diese Wahlkreise sind in räumlich geschlossene Regionalwahlkreise zu untergliedern. Die Zahl der Abgeordneten wird auf die Wahlberechtigten der Wahlkreise (Wahlkörper) im Verhältnis der Zahl der Staatsbürger, die nach dem Ergebnis der letzten Volkszählung im jeweiligen Wahlkreis den Hauptwohnsitz hatten, vermehrt um die Zahl der Staatsbürger, die am Zähltag im Bundesgebiet zwar nicht den Hauptwohnsitz hatten, aber in einer Gemeinde des jeweiligen Wahlkreises in der Wählerevidenz eingetragen waren, verteilt; in gleicher Weise wird die Zahl der einem Wahlkreis zugeordneten Abgeordneten auf die Regionalwahlkreise verteilt. Die Wahlordnung zum Nationalrat hat ein abschließendes Ermittlungsverfahren im gesamten Bundesgebiet vorzusehen, durch das sowohl ein Ausgleich der den wahlwerbenden Parteien in den Wahlkreisen zugeteilten als auch eine Aufteilung der noch nicht zugeteilten Mandate nach den Grundsätzen der Verhältniswahl erfolgt. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
 (3) Der Wahltag muss ein Sonntag oder ein anderer öffentlicher Ruhetag sein. Treten Umstände ein, die den Anfang, die Fortsetzung oder die Beendigung der Wahlhandlung verhindern, so kann die Wahlbehörde die Wahlhandlung auf den nächsten Tag verlängern oder verschieben.
 (4) Wählbar sind die zum Nationalrat Wahlberechtigten, die am Stichtag die österreichische Staatsbürgerschaft besitzen und am Wahltag das 18. Lebensjahr vollendet haben.
-(5) Die Ausschließung vom Wahlrecht und von der Wählbarkeit kann nur die Folge einer gerichtlichen Verurteilung sein.
+(5) Ein Ausschluss vom Wahlrecht oder von der Wählbarkeit kann, auch in jeweils unterschiedlichem Umfang, nur durch Bundesgesetz als Folge rechtskräftiger gerichtlicher Verurteilung vorgesehen werden.
 (6) Wahlberechtigte, die voraussichtlich am Wahltag verhindert sein werden, ihre Stimme vor der Wahlbehörde abzugeben, etwa wegen Ortsabwesenheit, aus gesundheitlichen Gründen oder wegen Aufenthalts im Ausland, können ihr Wahlrecht auf Antrag unter Angabe des Grundes durch Briefwahl ausüben. Die Identität des Antragstellers ist glaubhaft zu machen. Der Wahlberechtigte hat durch Unterschrift an Eides statt zu erklären, dass die Stimmabgabe persönlich und geheim erfolgt ist.
 (7) Die Wählerverzeichnisse werden von den Gemeinden im übertragenen Wirkungsbereich angelegt.
 (8) Die näheren Bestimmungen über das Wahlverfahren werden durch Bundesgesetz getroffen.
@@ -801,7 +802,7 @@ Die Mitglieder gemäß Z 3 bis 5 sind vom Bundespräsidenten zu ernennen, wobei 
 (3) Das Mitglied des Nationalrates oder des Bundesrates, das öffentlich Bediensteter ist, ist verpflichtet, der Kommission jährlich mitzuteilen, welche Regelung es betreffend seine Dienstfreistellung oder Außerdienststellung gemäß Art. 59a getroffen hat und auf welche Weise die von ihm zu erbringende Arbeitsleistung überprüft wird. Für Erhebungen der Kommission gilt Art. 53 Abs. 3 sinngemäß. Die Kommission gibt sich eine Geschäftsordnung. Die Kommission hat jährlich dem Nationalrat – soweit Mitglieder des Bundesrates betroffen sind, dem Bundesrat – einen Bericht zu erstatten, der zu veröffentlichen ist.
 
 ## Art. 60
-<!-- {"label":"Art. 60","id":"NOR40087987","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
+<!-- {"label":"Art. 60","id":"NOR40129343","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
 
 **Drittes Hauptstück**
 **Vollziehung des Bundes**
@@ -809,7 +810,7 @@ Die Mitglieder gemäß Z 3 bis 5 sind vom Bundespräsidenten zu ernennen, wobei 
 **1. Bundespräsident**
 Artikel 60. (1) Der Bundespräsident wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der zum Nationalrat wahlberechtigten Männer und Frauen gewählt; stellt sich nur ein Wahlwerber der Wahl, so ist die Wahl in Form einer Abstimmung durchzuführen. Art. 26 Abs. 5 bis 8 ist sinngemäß anzuwenden.
 (2) Gewählt ist, wer mehr als die Hälfte aller gültigen Stimmen für sich hat. Ergibt sich keine solche Mehrheit, so findet ein zweiter Wahlgang statt. Bei diesem können gültigerweise nur für einen der beiden Wahlwerber, die im ersten Wahlgang die meisten Stimmen erhalten haben, Stimmen abgegeben werden.
-(3) Zum Bundespräsidenten kann nur gewählt werden, wer das Wahlrecht zum Nationalrat besitzt und am Wahltag das 35. Lebensjahr vollendet hat. Ausgeschlossen von der Wählbarkeit sind Mitglieder regierender Häuser oder solcher Familien, die ehemals regiert haben.
+(3) Zum Bundespräsidenten kann nur gewählt werden, wer zum Nationalrat wählbar ist und am Wahltag das 35. Lebensjahr vollendet hat.
 (4) Das Ergebnis der Wahl des Bundespräsidenten ist vom Bundeskanzler amtlich kundzumachen.
 (5) Das Amt des Bundespräsidenten dauert sechs Jahre. Eine Wiederwahl für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig.
 (6) Vor Ablauf der Funktionsperiode kann der Bundespräsident durch Volksabstimmung abgesetzt werden. Die Volksabstimmung ist durchzuführen, wenn die Bundesversammlung es verlangt. Die Bundesversammlung ist zu diesem Zweck vom Bundeskanzler einzuberufen, wenn der Nationalrat einen solchen Antrag beschlossen hat. Zum Beschluss des Nationalrates ist die Anwesenheit von mindestens der Hälfte der Mitglieder und eine Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich. Durch einen derartigen Beschluss des Nationalrates ist der Bundespräsident an der ferneren Ausübung seines Amtes verhindert. Die Ablehnung der Absetzung durch die Volksabstimmung gilt als neue Wahl und hat die Auflösung des Nationalrates (Art. 29 Abs. 1) zur Folge. Auch in diesem Fall darf die gesamte Funktionsperiode des Bundespräsidenten nicht mehr als zwölf Jahre dauern.
@@ -1261,7 +1262,7 @@ Artikel 116. (1) Jedes Land gliedert sich in Gemeinden. Die Gemeinde ist Gebiets
 (Anm.: Abs. 4 aufgehoben durch Art. I Z 14 BVG, BGBl. Nr. 490/1984.)
 
 ## Art. 116a
-<!-- {"label":"Art. 116a","id":"NOR40045822","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 116a","id":"NOR40129740","since":"2011-10-01","amended_by":"BGBl. I Nr. 60/2011"} -->
 
 Artikel 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches können sich Gemeinden durch Vereinbarung zu Gemeindeverbänden zusammenschließen. Eine solche Vereinbarung bedarf der Genehmigung der Aufsichtsbehörde. Die Genehmigung ist durch Verordnung zu erteilen, wenn eine dem Gesetz entsprechende Vereinbarung der beteiligten Gemeinden vorliegt und die Bildung des Gemeindeverbandes
 - 1. im Falle der Besorgung von Aufgaben der Hoheitsverwaltung die Funktion der beteiligten Gemeinden als Selbstverwaltungskörper nicht gefährdet,
