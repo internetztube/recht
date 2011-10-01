@@ -722,16 +722,17 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (5) In Arbeitsstätten mit besonderen Unfallgefahren sind Einrichtungen für den Transport von Verletzten in ausreichender Zahl bereitzustellen. Die Aufbewahrungsorte müssen leicht zugänglich und gekennzeichnet sein.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40035397","since":"2002-10-01"} -->
+<!-- {"label":"§ 40","id":"NOR40131486","since":"2011-10-01","amended_by":"BGBl. II Nr. 291/2011"} -->
 
 **Erst-Helfer/innen**
-§ 40. (1) Werden in einer Arbeitsstätte regelmäßig gleichzeitig mindestens fünf Bedienstete beschäftigt, ist dafür zu sorgen, dass mindestens folgende Personenzahl nachweislich für die Erste-Hilfe-Leistung ausgebildet ist (Erst-Helfer/innen):
-- 1. bei fünf bis 19 Bediensteten: eine Person; bei 20 bis 29 Bediensteten: zwei Personen; für je weitere zehn
-Bedienstete: eine zusätzliche Person;
-- 2. abweichend von Z 1 in Arbeitsstätten mit geringem
-Gefährdungspotenzial: bei fünf bis 29 Bediensteten: eine Person; bei 30 bis 49 Bediensteten: zwei Personen; für je weitere 20 Bedienstete: eine zusätzliche Person.
-(2) Bei der Ausbildung nach Abs. 1 muss es sich um eine mindestens 16-stündige Ausbildung nach den vom Roten Kreuz ausgearbeiteten Lehrplänen, oder um eine andere, zumindest gleichwertige Ausbildung, wie die des Präsenz- oder Ausbildungsdienstes beim Bundesheer oder des Grundlehrganges für Zivildienstleistende, handeln. Die Ausbildung ist spätestens nach zehn Jahren zu wiederholen. In Abständen von höchstens fünf Jahren sind Übungen in Erster Hilfe abzuhalten, wobei neue Erkenntnisse auf dem Gebiet der Ersten Hilfe Leistung zu berücksichtigen sind.
-(3) Durch organisatorische Maßnahmen ist sicherzustellen, dass während der Dienststunden eine im Hinblick auf die Anzahl der anwesenden Bediensteten ausreichende Anzahl an Erst-Helfer/innen anwesend ist.
+§ 40. (1) Es ist dafür zu sorgen, dass mindestens folgende Personenzahl nachweislich für die Erste Hilfe Leistung ausgebildet ist (Erst-Helferinnen bzw. Erst-Helfer):
+- 1. Bei bis zu 19 regelmäßig gleichzeitig beschäftigten Bediensteten eine Person; bei 20 bis 29 regelmäßig gleichzeitig beschäftigten Bediensteten zwei Personen; bei je 10 weiteren regelmäßig gleichzeitig beschäftigten Bediensteten eine zusätzliche Person;
+- 2. abweichend von Z 1 in Arbeitsstätten mit geringem Gefährdungspotenzial: Bei bis zu 29 regelmäßig gleichzeitig beschäftigten Bediensteten eine Person; bei 30 bis 49 regelmäßig gleichzeitig beschäftigten Bediensteten zwei Personen; bei je 20 weiteren regelmäßig gleichzeitig beschäftigten Bediensteten eine zusätzliche Person.
+(2) Für die Ausbildung nach Abs. 1 gilt Folgendes:
+- 1. In Arbeitsstätten mit mindestens fünf regelmäßig gleichzeitig beschäftigten Bediensteten muss es sich bei der Ausbildung nach Abs. 1 um eine mindestens 16-stündige Ausbildung nach den vom Österreichischen Roten Kreuz ausgearbeiteten Lehrplänen, oder eine andere, zumindest gleichwertige Ausbildung, wie die des Präsenz- oder Ausbildungsdienstes beim Bundesheer, handeln.
+- 2. In Arbeitsstätten mit weniger als fünf regelmäßig gleichzeitig beschäftigten Bediensteten ist es bis 1. Jänner 2015 ausreichend, wenn die Erst-Helferin oder der Erst-Helfer nach dem 1. Jänner 1998 eine mindestens sechsstündige Unterweisung in lebensrettenden Sofortmaßnahmen (im Sinne des § 6 der Führerscheingesetz-Durchführungsverordnung, BGBl. II Nr. 320/1997) absolviert hat. Ab 1. Jänner 2015 muss die Erst-Helferin oder der Erst-Helfer eine Erste-Hilfe-Auffrischung nach Abs. 3 absolvieren.
+(3) Es ist dafür zu sorgen, dass Erst-Helferinnen und Erst-Helfer in Abständen von höchstens vier Jahren eine mindestens achtstündige Erste-Hilfe-Auffrischung absolvieren. Diese kann auch geteilt werden, sodass in Abständen von höchstens zwei Jahren eine mindestens vierstündige Erste-Hilfe-Auffrischung erfolgt. Die Erste-Hilfe-Auffrischung kann auch durch die Arbeitsmedizinerin oder den Arbeitsmediziner ohne Einrechnung in die Präventionszeit durchgeführt werden.
+(4) Durch organisatorische Maßnahmen ist sicherzustellen, dass während der Dienststunden eine im Hinblick auf die Anzahl der anwesenden Bediensteten ausreichende Anzahl an Erst-Helferinnen und Erst-Helfern anwesend ist. Erst-Helferin kann auch eine Vertreterin, Erst-Helfer ein Vertreter des Dienstgebers sein.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40035398","since":"2002-10-01"} -->
@@ -812,6 +813,15 @@ Gefährdungspotenzial: bei fünf bis 29 Bediensteten: eine Person; bei 30 bis 49
 - 1. der Dienstgeber auf Grund landesgesetzlicher Vorschriften eine Betriebsfeuerwehr eingerichtet hat oder
 - 2. in der Arbeitsstätte eine freiwillige Betriebsfeuerwehr nach den Richtlinien der Feuerwehrverbände eingerichtet ist.
 (7) Abs. 4 erster Satz gilt nicht für Mitglieder und Ersatzmitglieder von Brandschutzgruppen, die bei In-Kraft-Treten dieser Verordnung bereits bestellt waren.
+
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR40131488","since":"2011-10-01","amended_by":"BGBl. II Nr. 291/2011"} -->
+
+§ 44a. (1) Wenn weder eine Brandschutzbeauftragte oder ein Brandschutzbeauftragter bestellt oder eine Betriebsfeuerwehr oder eine freiwillige Betriebsfeuerwehr nach den Richtlinien der Landesfeuerwehrverbände eingerichtet ist, noch eine Brandschutzbeauftragte oder ein Brandschutzbeauftragter, eine Brandschutzwartin oder ein Brandschutzwart oder eine Brandschutzgruppe nach dieser Verordnung vorgeschrieben ist, ist dafür zu sorgen, dass die gemäß § 25 Abs. 4 B-BSG benannten Personen mit der Handhabung der Mittel der ersten Löschhilfe vertraut und in der Lage sind, folgende Veranlassungen treffen zu können:
+- 1. Im Brandfall erforderlichenfalls die Feuerwehr zu alarmieren,
+- 2. im Fall von Alarm nach Anweisung einer Vertreterin oder eines Vertreters des Dienstgebers zu kontrollieren, ob alle Bediensteten die Arbeitsstätte verlassen haben,
+- 3. die Mittel der ersten Löschhilfe im Brandfall anzuwenden, soweit dies zur Sicherung der Flucht von Bediensteten unbedingt notwendig ist.
+(2) Die Bestellung von Personen, die für Brandbekämpfung und Evakuierung der Bediensteten zuständig sind, befreit den Dienstgeber nicht von seiner Verantwortung nach § 25 Abs. 1 bis 3 B-BSG.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40035402","since":"2002-10-01"} -->
