@@ -3987,6 +3987,13 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 
 § 446. Ergeben sich die Voraussetzungen für das selbständige Verfahren erst in der Hauptverhandlung, so kann die Entscheidung auch in einem Urteil ergehen, in dem der Angeklagte freigesprochen oder der Antrag auf Anstaltsunterbringung abgewiesen wird.
 
+## § 446a
+<!-- {"label":"§ 446a","id":"NOR40129482","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+
+**IV. Vom Verfahren bei der Ausschließung vom Wahlrecht**
+§ 446a. (1) Über die Ausschließung vom Wahlrecht (§ 22 der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471 und § 3 des Europa-Wählerevidenzgesetzes – EuWEG, BGBl. Nr. 118/1996) ist im Strafurteil zu entscheiden. Die Entscheidung steht dem Ausspruch über die Strafe gleich und kann zugunsten und zum Nachteil des Verurteilten mit Berufung angefochten werden.
+(2) Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils kein Ausspruch nach Abs. 1 gefällt worden wäre, so ist nach § 410 vorzugehen.
+
 ## § 447
 <!-- {"label":"§ 447","id":"NOR40093559","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
 
