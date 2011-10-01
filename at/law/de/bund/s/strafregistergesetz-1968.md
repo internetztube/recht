@@ -54,7 +54,7 @@ language_status: "official"
 (3) Als Verurteilung im Sinne dieses Bundesgesetzes ist jedes Erkenntnis anzusehen, mit dem wegen einer nach österreichischem Recht von den Gerichten nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631 abzuurteilenden Handlung in einem den Grundsätzen des Artikels 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren über eine Person eine Strafe oder eine vorbeugende Maßnahme verhängt wird oder doch ein Schuldspruch ergeht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40105184","since":"2009-12-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40129612","since":"2011-10-01","amended_by":"BGBl. I Nr. 42/2011"} -->
 
 **Strafkarten**
 § 3. (1) Die Verurteilungen durch inländische Strafgerichte sind nach Eintritt der Rechtskraft von den Gerichten, die in erster Instanz erkannt haben, der Bundespolizeidirektion Wien durch Übersendung von Strafkarten mitzuteilen.
@@ -68,10 +68,12 @@ language_status: "official"
 alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen, im Falle des Ausspruches der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher einschließlich der Angabe, ob die Unterbringung nach § 21 Abs. 1 oder 2 StGB angeordnet worden ist; die Feststellung, daß wegen einer Vorsatztat eine Freiheitsstrafe von mehr als einem Jahr verhängt worden ist; die Angabe, daß die Rechtsfolgen bedingt nachgesehen worden sind; die Angabe, daß ein Bewährungshelfer bestellt worden ist; bei einer in Tagessätzen festgesetzten Geldstrafe sind die Anzahl der Tagessätze und deren Höhe und bei bedingt nachgesehenen Strafen oder vorbeugenden Maßnahmen auch die Dauer der Probezeit, bei befristeten Strafen der Endtag der Frist anzuführen;
 - 7. ob der Täter eine der Taten unter Einwirkung eines berauschenden Mittels oder eines Suchtmittels begangen hat;
 - 8. ob eine der Taten ein Verkehrsdelikt war;
-- 9. ob es sich um die erste Verurteilung handelt, oder die Zahl der früheren Verurteilungen, auf die deshalb Bedacht genommen wurde, weil sie wegen einer auf der gleichen schädlichen Neigung beruhenden strafbaren Handlung ergangen sind (§§ 33 Z 2 und 39 StGB).
+- 9. ob es sich um die erste Verurteilung handelt, oder die Zahl der früheren Verurteilungen, auf die deshalb Bedacht genommen wurde, weil sie wegen einer auf der gleichen schädlichen Neigung beruhenden strafbaren Handlung ergangen sind (§§ 33 Z 2 und 39 StGB);
+- 10. einen Ausspruch über den Ausschluss des Wahlrechts gemäß § 446a StPO.
 (2a) Die Bundespolizeidirektion Wien hat bei gekennzeichneten Verurteilungen gemäß § 2 Abs. 1a die vom Gericht gemäß Abs. 2 Z 2 mitgeteilten Daten über Wohnort und Anschrift alle 6 Monate ab Rechtskraft oder nach Verständigung über die Entlassung durch automationsunterstützte Abfrage im zentralen Melderegister zu überprüfen und erforderlichenfalls zu aktualisieren. Die Änderung der Wohnanschrift ist jener Sicherheitsbehörde, in deren Sprengel der Entlassene zuletzt Unterkunft genommen hat, und gemeinsam mit den Daten nach § 9a jener, in deren Sprengel er gegenwärtig Unterkunft nimmt, bekanntzugeben.
 (3) Wurde bei der Verurteilung nach § 31 StGB auf eine frühere Verurteilung Bedacht genommen, so ist unter Hinweis auf § 31 StGB auch die frühere Verurteilung anzugeben (Abs. 2 Z 1 und 4).
 (4) Wurde jemand wegen einer Tat verurteilt, derentwegen er bereits im Ausland verurteilt worden ist, so ist unter Hinweis auf diese Tatsache auch die ausländische Verurteilung anzugeben.
+(4a) Gleichzeitig mit der Übermittlung der Strafkarte an die Bundespolizeidirektion Wien hat das Gericht der gemäß § 2 Abs. 1 des Wählerevidenzgesetzes 1973 bzw. § 2 Abs. 1 des Europa-Wählerevidenzgesetzes zuständigen Gemeinde die Tatsache des Ausspruchs über den Ausschluss vom Wahlrecht im Sinne des § 22 der Nationalrats-Wahlordnung 1992 - NRWO sowie die Höhe der Haftstrafe unmittelbar mitzuteilen.
 (5) Die näheren Vorschriften über die Form der Strafkarten sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
 
 ## § 4
