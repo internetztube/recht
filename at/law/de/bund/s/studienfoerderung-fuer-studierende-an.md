@@ -34,7 +34,7 @@ language_status: "official"
 § 3. Auf Anträge von Studierenden, die am Prayner Konservatorium für Musik und Dramatische Kunst spätestens im Studienjahr 2008/09 den Hauptstudiengang „Schauspiel“ oder am Vienna Konservatorium spätestens im Studienjahr 2009/10 die Hauptstudiengänge „Modern Dance“ oder „Schauspiel“ begonnen haben, ist die Verordnung BGBl. II Nr. 390/2004 in der Fassung BGBl. II Nr. 415/2008 weiterhin anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40131841","since":"2011-09-14","amended_by":"BGBl. II Nr. 305/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40132170","since":"2011-10-07","amended_by":"BGBl. II Nr. 325/2011"} -->
 
 **In-Kraft-Treten**
 § 4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2004/05 anzuwenden.
@@ -44,6 +44,7 @@ language_status: "official"
 (5) Z 8 der Anlage in der Fassung der Verordnung BGBl. II Nr. 415/2008 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
 (6) §§ 1 und 3 sowie Z 6 bis 10 der Anlage in der Fassung der Z 6, 7, 8, 9, 11 und 13 der Verordnung BGBl. II Nr. 9/2011 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. § 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2010/11 anzuwenden. Z 7 der Anlage in der Fassung der Z 10 der Verordnung BGBl. II Nr. 9/2011 tritt mit Beginn des Schuljahres 2012/13 in Kraft. Z 8 der Anlage in der Fassung der Z 12 der Verordnung BGBl. II Nr. 9/2011 tritt mit Beginn des Schuljahres 2013/14 in Kraft.
 (7) Z 12 der Anlage in der Fassung der Verordnung BGBl. II Nr. 305/2011 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2011/12 anzuwenden.
+(8) Z 13 der Anlage dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 325/2011 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2011/12 anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40126015","since":"2011-01-15","amended_by":"BGBl. II Nr. 9/2011"} -->
@@ -52,7 +53,7 @@ language_status: "official"
 § 5. Z 7 der Anlage in der Fassung der Z 9 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2011/12 außer Kraft. Z 8 der Anlage in der Fassung der Z 11 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2012/13 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40131842","since":"2011-09-14","amended_by":"BGBl. II Nr. 305/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40132171","since":"2011-10-07","amended_by":"BGBl. II Nr. 325/2011"} -->
 
 **Anlage**
 **Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:**
@@ -314,3 +315,26 @@ language_status: "official"
 **12. Konservatorium Sunrise_Studios des Herrn Mike Loewenrosen**
 | Hauptstudiengang | Studiendauer (in Semester) |
 | Musical | 8 |
+**13. Internationales Musikkonservatorium (IMUK) Graz des Herrn Che-Chu Chen**
+| Hauptstudiengang | Studiendauer (in Semester) |
+| Klavier | 12 |
+| Cembalo | 12 |
+| Orgel | 12 |
+| Violine | 12 |
+| Viola | 12 |
+| Vioilincello | 12 |
+| Kontrabass | 12 |
+| Gitarre | 12 |
+| Harfe | 12 |
+| Blockflöte | 12 |
+| Flöte | 12 |
+| Oboe | 12 |
+| Klarinette | 12 |
+| Saxofon | 12 |
+| Fagott | 12 |
+| Horn | 12 |
+| Trompete | 12 |
+| Posaune | 12 |
+| Tuba, Basstuba-Kontrabasstuba-Cimbasso | 12 |
+| Schlagwerk | 12 |
+| Gesang | 12 |
