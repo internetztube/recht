@@ -34,9 +34,10 @@ erfolgen.
 (4) Der Bundesminister für Finanzen wird ermächtigt, bei Vergabe von Darlehen nach diesem Bundesgesetz Vorbelastungen gemäß § 45 des Bundeshaushaltsgesetzes einzugehen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40118379","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
+<!-- {"label":"§ 2a","id":"NOR40132174","since":"2011-10-08","amended_by":"BGBl. I Nr. 90/2011"} -->
 
-§ 2a. Der Bundesminister für Finanzen wird ermächtigt, namens des Bundes Haftungen für Maßnahmen gemäß der Entscheidung der Vertreter der Regierungen der Euro-Mitgliedstaaten und gemäß den Schlussfolgerungen des ECOFIN-Rates vom 9. Mai 2010 bis zum jeweils ausstehenden Gesamtbetrag von 15 Milliarden Euro zu übernehmen.
+§ 2a. (1) Zum Zwecke der Unterstützung von Mitgliedstaaten des Euro-Währungsgebiets wird der Bundesminister für Finanzen ermächtigt, in Abstimmung mit anderen Mitgliedstaaten der Europäischen Union namens des Bundes Haftungen in Form von Garantien für die Begebung von Finanzierungen durch die „European Financial Stability Facility“, einer Gesellschaft nach luxemburgischem Recht, oder durch ihren Rechtsnachfolger, bis zum jeweils ausstehenden Gesamtbetrag von 21 Milliarden 639 Millionen 190 Tausend Euro an Kapital zuzüglich Zinsen und Kosten zu übernehmen.
+(2) In Vereinbarungen gemäß Abs. 1 sind von § 66 des Bundeshaushaltsgesetzes abweichende Regelungen zulässig.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40118378","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
