@@ -13,14 +13,14 @@ language_status: "official"
 # Extraktionslösungsmittelverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12138887","since":"1996-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40132451","since":"2011-10-29","amended_by":"BGBl. II Nr. 345/2011"} -->
 
-§ 1. Diese Verordnung gilt für Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln oder Verzehrprodukten oder deren Zutaten verwendet werden; für Extraktionslösungsmittel zur Herstellung von Zusatzstoffen jedoch nur dann, wenn letztere ausdrücklich in den Anlagen angeführt sind.
+§ 1. Diese Verordnung gilt für Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln oder deren Zutaten verwendet werden; für Extraktionslösungsmittel zur Herstellung von Zusatzstoffen, Vitaminen oder sonstigen Nährzusatzstoffen jedoch nur dann, wenn diese ausdrücklich in den Anlagen angeführt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12138888","since":"1996-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40132452","since":"2011-10-29","amended_by":"BGBl. II Nr. 345/2011"} -->
 
-§ 2. Gemäß dieser Verordnung sind „Extraktionslösungsmittel“ Lösungsmittel, die in einem Extraktionsverfahren bei der Bearbeitung von Rohstoffen, Lebensmitteln, Verzehrprodukten oder deren Bestandteilen oder Zutaten verwendet und aus dem Enderzeugnis vollständig oder bis auf technisch unvermeidbare Rückstände oder Rückstandsderivate wieder entfernt werden.
+§ 2. Gemäß dieser Verordnung sind „Extraktionslösungsmittel“ Lösungsmittel, die in einem Extraktionsverfahren bei der Bearbeitung von Rohstoffen, Lebensmitteln oder deren Bestandteilen oder Zutaten verwendet und aus dem Enderzeugnis vollständig oder bis auf technisch unvermeidbare Rückstände oder Rückstandsderivate wieder entfernt werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12138889","since":"1996-01-01"} -->
@@ -47,9 +47,11 @@ zur allgemeinen Verwendung unter Einhaltung der nach redlichem Herstellerbrauch 
 (2) Abweichend davon dürfen die in Abs. 1 Z 2, 4, 5 und 6 genannten Angaben auch nur in den die Ware begleitenden Geschäftspapieren aufscheinen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12142989","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
+<!-- {"label":"§ 5","id":"NOR40132453","since":"2011-10-29","amended_by":"BGBl. II Nr. 345/2011"} -->
 
-§ 5. Waren, die nicht dieser Verordnung, jedoch den bisher geltenden Bestimmungen der Extraktionslösungsmittelverordnung, BGBl. Nr. 642/1995, entsprechen, dürfen bis 26. April 1999 in Verkehr gebracht und bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
+§ 5. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union umgesetzt:
+- – Richtlinie 2009/32/EG vom 23. April 2009 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 141 vom 6. 6. 2009, S. 3,
+- – Richtlinie 2010/59/EG vom 26. August 2010 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 225 vom 27. 8. 2010, S. 10
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12142990","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
@@ -67,7 +69,7 @@ _________________
 *) Aceton darf nicht bei der Raffinierung von Oliventresteröl verwendet werden.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12142991","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
+<!-- {"label":"Anl. 2","id":"NOR40132454","since":"2011-10-29","amended_by":"BGBl. II Nr. 345/2011"} -->
 
 **Anlage 2**
 **Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen und Rückstandshöchstwerten**
@@ -82,17 +84,19 @@ _________________
 | Dichlormethan | Extraktion von Inhaltsstoffen wie Koffein und Bitterstoffe aus Kaffee und Tee | 2 mg/kg in geröstetem Kaffee und 5 mg/kg im Tee |
 | Methanol | Lebensmittel und Verzehrprodukte allgemein | 10 mg/kg |
 | Propan-2-ol | Lebensmittel und Verzehrprodukte allgemein | 10 mg/kg |
+| Dimethylether | Herstellung von entfetteten tierischen Proteinerzeugnissen | 0,009 mg/kg im entfetteten Proteinerzeugnis |
+_____________________________
 1) Erzeugnis, das hauptsächlich aus aliphatischen gesättigten Kohlenwasserstoffen mit 6 Kohlenstoffatomen besteht, die zwischen 64 ºC und 70 ºC destillieren.
 2) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12142992","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
+<!-- {"label":"Anl. 3","id":"NOR40132462","since":"2011-10-29","amended_by":"BGBl. II Nr. 345/2011"} -->
 
 **Anlage 3**
 **Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen**
 | Bezeichnung | Restgehalte im verzehrfertigen aromatisierten Lebensmittel oder Verzehrprodukt |
 | Diethylether | 2 mg/kg |
-| Hexan *) | 1 mg/kg |
+| Hexan * | 1 mg/kg |
 | Cyclohexan | 1 mg/kg |
 | Methylacetat | 1 mg/kg |
 | Butan-1-ol | 1 mg/kg |
@@ -101,5 +105,7 @@ _________________
 | Dichlormethan | 0,02 mg/kg |
 | Propan-1-ol | 1 mg/kg |
 | 1,1,1,2-Tetrafluorethan | 0,02 mg/kg |
+| Methanol | 1,5 mg/kg |
+| Propan-2-ol | 1 mg/kg |
 ___________
 *) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
