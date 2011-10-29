@@ -258,6 +258,13 @@ language_status: "official"
 **Waffenembargoländer**
 **Armenien, Aserbaidschan, Belarus, Birma/Myanmar, Côte d’Ivoire, Demokratische Republik Kongo, Demokratische Volksrepublik Korea, Eritrea, Irak, Iran, Libanon, Liberia, Libyen, Republik Guinea, Ruanda, Simbabwe, Somalia, Sudan, Südsudan, Syrien**
 
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40132444","since":"2011-10-29","amended_by":"BGBl. II Nr. 6/2015"} -->
+
+**Anlage 2**
+**Waffenembargoländer – Einfuhrverbot**
+**Demokratische Volksrepublik Korea, Iran, Libyen**
+
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40132445","since":"2011-10-29"} -->
 
