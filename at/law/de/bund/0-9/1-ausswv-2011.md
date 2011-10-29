@@ -1,0 +1,285 @@
+---
+title: "Erste Außenwirtschaftsverordnung 2011"
+short: "1. AußWV 2011"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 343/2011"
+source_id: "20007504"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Erste Außenwirtschaftsverordnung 2011
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40132422","since":"2011-10-29"} -->
+
+**1. Abschnitt**
+**Verteidigungsgüter**
+**Verteidigungsgüter**
+§ 1. Verteidigungsgüter im Sinne von § 1 Abs. 1 Z 4 AußHG 2011 sind alle Güter der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C 86/01 vom 18.03. 2011 S. 1.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40132423","since":"2011-10-29"} -->
+
+**2. Abschnitt**
+**Endverwendung**
+**Beurteilung der Endverwendung**
+§ 2. (1) Dokumente zum Nachweis der Endverwendung im Sinne des § 13 AußHG 2011 haben insbesondere folgende Angaben zu enthalten:
+- 1. Güterbeschreibung;
+- 2. Menge der Güter;
+- 3. geschätzter Wert der Güter;
+- 4. Endverwendung der Güter;
+- 5. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse des Antragstellers;
+- 6. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse des Empfängers und des Endverwenders;
+- 7. Geschäftstätigkeit des Empfängers und des Endverwenders;
+- 8. Bestimmungsland und
+- 9. Endverbleibserklärung gemäß Abs. 2.
+(2) Der Empfänger hat sich zu verpflichten, das Gut keinem anderen als dem angegebenen Endverwender zu überlassen. Ist der Empfänger selbst der Endverwender, so hat er sich zu verpflichten, das Gut zu keinem anderen als dem angegebenen Zweck zu verwenden.
+(3) Sofern dies zu einer umfassenden Beurteilung der Genehmigungskriterien ausreicht, sind bei Lieferungen an Händler, die im Bestimmungsland zum Handel mit den gelieferten Gütern berechtigt sind, abweichend von Abs. 1 Z 6, 7 und 9 sowie von Abs. 2 folgende Angaben und Nachweise erforderlich:
+- 1. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse aller bekannten weiteren Empfänger und Endverwender sowie deren Geschäftstätigkeit;
+- 2. Verpflichtungserklärung, dass sämtliche Bescheidauflagen hinsichtlich der Zulässigkeit der Weitergabe der gelieferten Güter eingehalten werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40132424","since":"2011-10-29"} -->
+
+**3. Abschnitt**
+**Beschränkungen im Verkehr mit Drittstaaten**
+**Nationale Allgemeingenehmigung**
+§ 3. (1) Die Ausfuhr von Gütern mit doppeltem Verwendungszweck, die in Anhang I der Verordnung (EG) Nr. 428/2009 über eine Gemeinschaftsregelung für die Kontrolle der Ausfuhr, der Verbringung, der Vermittlung und der Durchfuhr von Gütern mit doppeltem Verwendungszweck, ABl. Nr. L 134 vom 29.05. 2009 S. 1, in der jeweils geltenden Fassung, angeführt sind, unterliegt einer nationalen Allgemeingenehmigung, wenn
+- 1. diese Güter in das Zollgebiet der Europäischen Union verbracht worden sind,
+- 2. nicht länger als drei Monate im Zollgebiet der Europäischen Union verblieben sind und
+- 3. danach entweder
+  - a) diese Güter unverändert in das Versendungsland wieder ausgeführt werden oder
+  - b) Güter der gleichen Anzahl und Beschaffenheit in das Versendungsland ausgeführt werden.
+(2) Die nationale Allgemeingenehmigung gemäß Abs. 1 gilt nicht für Ausfuhren
+- 1. von Gütern mit doppeltem Verwendungszweck, die in Anhang II, Teil 2, der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, angeführt sind oder
+- 2. in ein Bestimmungsland, das einer der in Anlage 1 angeführten Drittstaaten ist.
+(3) Die Inanspruchnahme einer nationalen Allgemeingenehmigung im Sinne von Abs. 1 ist in der für die Ausfuhr erforderlichen Zollanmeldung unter Anwendung der hierfür geltenden zollrechtlichen Vorschriften festzuhalten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40132425","since":"2011-10-29"} -->
+
+**Meldepflichten bei Verwendung von Globalgenehmigungen**
+§ 4. (1) Die Inhaber von Globalgenehmigungen gemäß § 17 AußHG 2011 haben bis spätestens 1. März jedes Kalenderjahres Meldungen über sämtliche im vorangegangenen Kalenderjahr getätigte Lieferungen vorzunehmen.
+(2) Die Meldungen gemäß Abs. 1 haben insbesondere zu enthalten:
+- 1. Name und Anschrift des Bescheidinhabers;
+- 2. Nummer der Globalgenehmigung;
+- 3. Angabe der Güter einschließlich Zolltarifnummer;
+- 4. Empfänger und bekannte Endverwender der Güter und
+- 5. Menge und Wert der ausgeführten Güter mit Datum der Verzollung.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40132426","since":"2011-10-29"} -->
+
+**Meldepflichten im Zusammenhang mit der Ausfuhr und Vermittlung von bestimmten Gütern mit doppeltem Verwendungszweck**
+§ 5. (1) Personen oder Gesellschaften, die beabsichtigen, Güter mit doppeltem Verwendungszweck auszuführen, die nicht in Anhang I der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, angeführt sind, oder die der Allgemeinen Ausfuhrgenehmigung gemäß Art. 9 Abs. 1 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, oder einer Allgemeingenehmigung gemäß § 3 Abs. 1 unterliegen, haben vor der Ausfuhr eine Meldung zu erstatten, wenn
+- 1. sie begründeten Verdacht haben, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 1 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind oder bestimmt sein können, oder
+- 2. ihnen bekannt ist, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 1, 2 oder 3 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind.
+(2) Eine Meldung gemäß Abs. 1 hat insbesondere zu enthalten:
+- 1. Beschreibung der Güter;
+- 2. Name und Anschrift des vorgesehenen Empfängers;
+- 3. Name und Anschrift des vorgesehenen Endverwenders, wenn dieser bekannt ist, und
+- 4. im Fall von Abs. 1 Z 1 die Angabe der Umstände, die zu dem begründeten Verdacht geführt haben, und im Fall von Abs. 1 Z 2 den bekannten Verwendungszweck.
+(3) Personen oder Gesellschaften, die beabsichtigen, Güter mit doppeltem Verwendungszweck zu vermitteln, haben, unabhängig davon, ob diese Güter in Anhang I der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, angeführt sind oder nicht, eine Meldung zu erstatten, wenn
+- 1. ihnen bekannt ist oder sie begründeten Verdacht haben, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 1 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind oder bestimmt sein können, oder
+- 2. ihnen bekannt ist, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 2 oder 3 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind.
+(4) Eine Meldung gemäß Abs. 3 hat insbesondere zu enthalten:
+- 1. Beschreibung der Güter einschließlich der Angabe der Position in der Liste in Anhang I der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, wenn es sich um darin angeführte Güter handelt;
+- 2. Name und Anschrift des vorgesehenen Empfängers;
+- 3. Name und Anschrift des vorgesehenen Endverwenders, wenn dieser bekannt ist;
+- 4. Name und Anschrift des Lieferanten und
+- 5. im Fall von Abs. 3 Z 1 den bekannten Verwendungszweck oder die Angabe der Umstände, die zu dem begründeten Verdacht geführt haben, und im Fall von Abs. 3 Z 2 den bekannten Verwendungszweck.
+(5) In den Fällen eines begründeten Verdachts im Sinne der Abs. 1 Z 1 und Abs. 3 Z 1 ist einer Meldung ein Dokument zum Nachweis der Endverwendung im Sinne von § 2 anzuschließen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40132427","since":"2011-10-29"} -->
+
+**4. Abschnitt**
+**Embargos**
+**Waffenembargos**
+§ 6. (1) Die in der Anlage 1 zu dieser Verordnung genannten Drittstaaten sind jene, gegenüber denen ein Waffenembargo aufgrund der in § 25 AußHG 2011 genannten völkerrechtlichen Verpflichtungen gilt.
+(2) Verboten sind:
+- 1. die Ausfuhr, Durchfuhr und Vermittlung von Verteidigungsgütern im Sinne des § 1 in Drittstaaten, die in der Anlage 1 angeführt sind,
+- 2. sonstige Vorgänge im Sinne von § 1 Abs. 1 Z 23 AußHG 2011, die zu einer Verbringung von Verteidigungsgütern in diese Drittstaaten führen, und
+- 3. die Einfuhr von Verteidigungsgütern im Sinne des § 1 aus Drittstaaten, die in der Anlage 2 angeführt sind.
+(3) Nicht dem Verbot gemäß Abs. 2, sondern einer Genehmigungspflicht unterliegen Vorgänge im Sinne des Abs. 2 Z 1 und Z 2, die von den in der Anlage 3 angeführten Ausnahmeregelungen erfasst sind.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40132432","since":"2011-10-29"} -->
+
+**6. Abschnitt**
+**Chemikalien**
+**Kategorien von Chemikalien**
+§ 11. Chemikalien der Kategorien 1 bis 6 sind die in der Anlage 4 in den jeweiligen Kategorien angeführten Güter.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40132433","since":"2011-10-29"} -->
+
+**Mengenschwellen für die Anwendung von Beschränkungen für Tätigkeiten im Zusammenhang mit Chemikalien**
+§ 12. Für Chemikalien der Kategorien 1 bis 6 gelten die in der Anlage 4 angegebenen Mengenschwellen. Die angegebenen Mengenschwellen beziehen sich immer auf eine berechnete 100% ige Reinheit der Chemikalien.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40132434","since":"2011-10-29"} -->
+
+**Mengenschwellen für die Anwendung von Beschränkungen bei Mischungen von Chemikalien und Fertigprodukten**
+§ 13. (1) Die in § 45 Abs. 1 AußHG 2011 genannten Verbote, Bewilligungs- oder Meldepflichten für alle oder einzelne Vorgänge oder Tätigkeiten bei Mischungen und Fertigprodukten, die Chemikalien der Anlage 4 enthalten, gelten nicht, wenn eine von der jeweiligen Beschränkung erfasste Chemikalie die in der Anlage 4 angegebenen Mengen- und Konzentrationsschwellen unterschreitet.
+(2) Als Mischung von Chemikalien gelten auch verdünnte Lösungen einer Chemikalie.
+(3) Die in Abs. 1 genannten Befreiungen gelten nicht für Mischungen, die Chemikalien der Kategorie 1 der Anlage 4 enthalten.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40132435","since":"2011-10-29"} -->
+
+**Meldepflichten**
+§ 14. (1) Erstmeldungen, periodische Meldungen und Meldungen über die Aufgabe einer Tätigkeit im Sinne von § 44 Abs. 2 AußHG 2011 haben für jede gemäß § 44 Abs. 1 Z 2 bis 4 meldepflichtige Chemikalie und jede Konzentration einer solchen Chemikalie getrennt zu erfolgen.
+(2) Alle Arten von Meldungen im Sinne von Abs. 1 haben insbesondere zu enthalten:
+- 1. Name und Anschrift des Meldepflichtigen und Anschriften aller Produktionsstätten in Österreich, in denen die betreffende Chemikalie entwickelt, hergestellt oder gelagert wird;
+- 2. Name und Anschrift des Eigentümers oder des Unternehmens, das die Produktionsstätten betreibt;
+- 3. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse eines verantwortlichen Beauftragten gemäß § 50 AußHG 2011;
+- 4. chemische Bezeichnung laut Nomenklatur der International Union of Pure and Applied Chemistry (IUPAC), Nummer gemäß dem Chemical Abstracts Service (CAS-Nummer) und allfällige Handelsnamen der Chemikalie;
+- 5. Konzentration der Chemikalie;
+- 6. Anzahl der Produktionsanlagen innerhalb eines Produktionsstandortes des Unternehmens, die meldepflichtige Tätigkeiten durchführen;
+- 7. Produktionsanlagentyp, wobei anzugeben ist, ob es sich um eine Anlage handelt, die speziell zur Produktion der meldepflichtigen Chemikalie verwendet wird, oder um eine Mehrzweckanlage;
+- 8. Produktionskapazität der Produktionsanlage, die die betreffende Chemikalie herstellt;
+- 9. Verwendungszweck der Chemikalie und
+- 10. Hauptaktivitäten des Meldepflichtigen.
+(3) Periodische Meldungen für jede der in Abs. 1 genannten Chemikalien und Konzentrationen sind zu folgenden Zeitpunkten zu übermitteln:
+- 1. Jahresvorausmeldungen, die sich auf die für das nachfolgende Kalenderjahr geplanten meldepflichtigen Tätigkeiten beziehen: bis spätestens 30. September jedes Kalenderjahres und
+- 2. Jahresabschlussmeldungen, die sich auf die im vorangegangenen Kalenderjahr erfolgten meldepflichtigen Tätigkeiten beziehen: bis spätestens 1. März jedes Kalenderjahres.
+(4) Periodische Meldungen betreffend Chemikalien im Sinne von § 44 Abs. 1 Z 2 AußHG 2011 haben überdies folgende Daten zu enthalten:
+- 1. Jahresvorausmeldung:
+  - a) im folgenden Kalenderjahr voraussichtlich entwickelte, produzierte und umgesetzte Gesamtmengen jeder Chemikalie oder Konzentration und
+  - b) für Chemikalien der Kategorie 2 der Zeitraum, in dem die betroffene Chemikalie voraussichtlich produziert werden soll, und
+- 2. Jahresabschlussmeldung:
+  - a) im vergangenen Kalenderjahr entwickelte, produzierte und umgesetzte Gesamtmengen jeder Chemikalie oder Konzentration;
+  - b) der Zeitraum, in dem die betroffene Chemikalie oder Konzentration produziert wurde;
+  - c) eingeführte und aus anderen EU-Mitgliedstaaten bezogene Gesamtmengen jeder Chemikalie, ihre Konzentration sowie Aufschlüsselung dieser Mengen nach Herkunftsland, Hersteller, Versender und Verwendungszweck;
+  - d) ausgeführte und in andere EU-Mitgliedstaaten verbrachte Gesamtmengen jeder Chemikalie, ihre Konzentration sowie Aufschlüsselung dieser Mengen nach Ausfuhrland, Hersteller, Endverwender, Versender und Verwendungszweck und
+  - e) Lagerbestand jeder Chemikalie und ihre Konzentration an allen Standorten des Unternehmens zu Beginn und am Ende des Kalenderjahres.
+(5) Periodische Meldungen betreffend Chemikalien im Sinne von § 44 Abs. 1 Z 3 AußHG 2011 haben überdies folgende Daten zu enthalten:
+- 1. Jahresvorausmeldung:
+  - a) im folgenden Kalenderjahr voraussichtlich entwickelte, produzierte und umgesetzte Gesamtmengen jeder Chemikalie oder Konzentration und
+  - b) Anzahl der für Chemikalien der Kategorie 4 verwendeten Produktionsanlagen sowie Anzahl der für Chemikalien der Kategorie 5 verwendeten Produktionsanlagen am Produktionsstandort des Unternehmens und
+- 2. Jahresabschlussmeldung:
+  - a) im vergangenen Kalenderjahr entwickelte, produzierte und umgesetzte Gesamtmengen jeder Chemikalie oder Konzentration und
+  - b) Anzahl der für Chemikalien der Kategorie 4 verwendeten Produktionsanlagen sowie Anzahl der für Chemikalien der Kategorie 5 verwendeten Produktionsanlagen am Produktionsstandort des Unternehmens.
+(6) Bei Chemikalien im Sinne von § 44 Abs. 1 Z 4 AußHG 2011 sind in der Jahresabschlussmeldung überdies folgende Daten anzugeben:
+- 1. im vergangenen Kalenderjahr entwickelte, produzierte und umgesetzte Gesamtmengen jeder Chemikalie und ihre Konzentration;
+- 2. eingeführte und aus anderen EU-Mitgliedstaaten bezogene Gesamtmengen jeder Chemikalie, ihre Konzentration sowie Aufschlüsselung dieser Mengen nach Herkunftsland, Hersteller, Versender und Verwendungszweck;
+- 3. ausgeführte und in andere EU-Mitgliedstaaten verbrachte Gesamtmengen jeder Chemikalie, ihre Konzentration sowie Aufschlüsselung dieser Mengen nach Ausfuhrland, Endverwender, Versender und Verwendungszweck und
+- 4. Lagerbestand jeder Chemikalie oder Konzentration an allen Standorten des Unternehmens zu Beginn und am Ende des Kalenderjahres.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40132436","since":"2011-10-29"} -->
+
+**7. Abschnitt**
+**Auflagen**
+**Nachweis des Einlangens von Gütern beim Empfänger**
+§ 15. (1) Personen oder Gesellschaften, die Verteidigungsgüter gemäß Teil ML1 der im § 1 genannten Gemeinsamen Militärgüterliste der Europäischen Union ausführen, durchführen oder vermitteln, ist als Auflage im Sinne von § 54 Abs. 2 Z 3 AußHG 2011 der Nachweis aufzuerlegen, dass die Güter tatsächlich beim angegebenen Empfänger im Sinne der Genehmigung im angegebenen Bestimmungsland eingelangt sind.
+(2) Dieser Nachweis ist durch eine vom Empfänger eigenhändig unterfertigte Erklärung zu erbringen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40132437","since":"2011-10-29"} -->
+
+**8. Abschnitt**
+**Meldepflichten bei der Verwendung von Allgemeingenehmigungen**
+**Meldepflichten**
+§ 16. (1) Zum Zweck der Registrierung ist dem Bundesminister für Wirtschaft, Familie und Jugend die Absicht zur Verwendung einer oder mehrerer Allgemeingenehmigungen im Sinne von § 1 Abs. 1 Z 26 AußHG 2011 vor Durchführung des ersten Vorgangs zu melden.
+(2) Diese Meldung hat für jede Art der Allgemeingenehmigung, die in Anspruch genommen werden soll, insbesondere folgende Daten zu enthalten:
+- 1. Angabe, ob es sich um eine Allgemeingenehmigung gemäß § 1 Abs. 1 Z 26 lit. a, b oder c AußHG 2011 handelt;
+- 2. Name und Anschrift der Person oder Gesellschaft, die diese Allgemeingenehmigung in Anspruch nehmen möchte;
+- 3. Beschreibung der Güter oder Güterkategorien, für die diese Allgemeingenehmigung verwendet werden soll, einschließlich Zolltarifnummern und
+- 4. voraussichtliche Empfänger- und Bestimmungsländer.
+(3) Alle registrierten Personen oder Gesellschaften sind zur jährlichen Meldung aggregierter Daten über alle in einem Kalenderjahr im Rahmen einer Allgemeingenehmigung durchgeführten Geschäftsvorgänge verpflichtet. Diese Meldung ist für jede Allgemeingenehmigung, die verwendet wurde, gesondert abzugeben.
+(4) Eine Meldung gemäß Abs. 3 hat bis spätestens 1. März des Folgejahres zu erfolgen.
+(5) Diese Meldung hat insbesondere folgende Daten zu enthalten:
+- 1. Angabe, ob es sich um eine Allgemeingenehmigung gemäß § 1 Abs. 1 Z 26 lit. a, b oder c AußHG 2011 handelt;
+- 2. Name und Anschrift der Person oder Gesellschaft, die die Allgemeingenehmigung in Anspruch genommen hat;
+- 3. Beschreibung der Güter oder Güterkategorien, für die die Allgemeingenehmigung verwendet wurde, einschließlich Zolltarifnummern;
+- 4. Empfänger und bekannte Endverwender der Güter und
+- 5. Gesamtmengen und -werte der ausgeführten oder verbrachten Güter.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40132438","since":"2011-10-29"} -->
+
+**9. Abschnitt**
+**Aufzeichnungspflichten**
+**Aufzeichnungen bei Waffen**
+§ 17. Personen oder Gesellschaften, die nicht zur Führung eines Waffenbuches im Sinne von § 144 der Gewerbeordnung, BGBl. Nr. 194/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 111/2010, verpflichtet sind, haben bei der Bezeichnung der Güter im Sinne von § 65 Abs. 2 Z 1 AußHG 2011, wenn es sich dabei um Verteidigungsgüter gemäß Teil ML1 der im § 1 genannten Gemeinsamen Militärgüterliste der Europäischen Union handelt, auch die Erzeugungsnummer anzugeben.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40132439","since":"2011-10-29"} -->
+
+**10. Abschnitt**
+**Voranfragen**
+**Inhalt der Anträge**
+§ 18. Eine Voranfrage hat sämtliche Angaben zu enthalten, die eine umfassende Beurteilung des beabsichtigten Vorgangs an Hand der Genehmigungskriterien gemäß dem 2. Hauptstück des AußHG 2011 ermöglichen. Es sind insbesondere anzugeben:
+- 1. Güterbeschreibung;
+- 2. Menge der Güter;
+- 3. geschätzter Wert der Güter;
+- 4. Endverwendung der Güter;
+- 5. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse des Antragstellers;
+- 6. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse des Empfängers und des Endverwenders;
+- 7. Geschäftstätigkeit des Empfängers und des Endverwenders und
+- 8. Bestimmungsland.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40132440","since":"2011-10-29"} -->
+
+**11. Abschnitt**
+**Befreiungsbestimmungen bei Einfuhrbeschränkungen**
+**Befreiungsbestimmungen**
+§ 19. Einfuhrbeschränkungen aufgrund von unmittelbar anwendbarem Recht der Europäischen Union im Sinne von § 1 Abs. 1 Z 24 lit. c AußHG 2011 gelten nicht für Einfuhren von
+  - 1. Waren mit einem Wert von bis zu 1 000 Euro;
+  - 2. Rückwaren im Sinne von Artikel 185 des Zollkodex der Gemeinschaften, Verordnung (EWG) Nr. 2913/92, ABl. Nr. L 302 vom 19.10. 1992 S. 1, in der jeweils geltenden Fassung;
+  - 3. Übersiedlungsgut im Sinne der Artikel 3 bis 11 der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12. 2009 S. 23, in der jeweils geltenden Fassung;
+  - 4. Erbschaftsgut im Sinne der Artikel 17 bis 20 der Verordnung (EG) Nr. 1186/2009, in der jeweils geltenden Fassung, und
+  - 5. für zur Absatzförderung, zu Prüfungs-, Analyse- oder Versuchszwecken bestimmte Waren sowie Sendungen an die für Urheberrechtsschutz oder gewerblichen Rechtsschutz zuständigen Stellen im Sinne der Artikel 86 bis 102 der Verordnung (EG) Nr. 1186/2009, in der jeweils geltenden Fassung.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40132441","since":"2011-10-29"} -->
+
+**12. Abschnitt**
+**Schlussbestimmungen**
+**Hinweis auf Notifikation**
+§ 20. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, ABl. Nr. L 24 vom 21.06. 1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12. 2006 S. 81, der Europäischen Kommission notifiziert (Notifikationsnummer 2011/318/A).
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40132442","since":"2011-10-29"} -->
+
+**Inkrafttreten**
+§ 21. Die §§ 7 bis 10 dieser Verordnung sowie deren § 16, soweit er sich auf Allgemeingenehmigungen im Sinne von § 1 Abs. 1 Z 26 lit. c AußHG 2011 bezieht, treten am 1. Juli 2012, die übrigen Bestimmungen dieser Verordnung treten am Tag nach deren Kundmachung in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40132443","since":"2011-10-29"} -->
+
+**Anlage 1**
+**Waffenembargoländer**
+**Armenien, Aserbaidschan, Belarus, Birma/Myanmar, Côte d’Ivoire, Demokratische Republik Kongo, Demokratische Volksrepublik Korea, Eritrea, Irak, Iran, Libanon, Liberia, Libyen, Republik Guinea, Ruanda, Simbabwe, Somalia, Sudan, Südsudan, Syrien**
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40132445","since":"2011-10-29"} -->
+
+**Anlage 3**
+**Waffenembargos - Ausnahmen**
+**Birma/Myanmar: Art. 2 des Beschlusses des Rates 2010/232/GASP zur Verlängerung der restriktiven Maßnahmen gegen Birma/Myanmar, ABl. Nr. L 105 vom 27.04. 2010 S. 22**
+Côte d’Ivoire: Art. 2 des Beschlusses des Rates 2010/656/GASP zur Verlängerung der restriktiven Maßnahmen gegen Côte d’Ivoire, ABl. Nr. L 285 vom 30.10. 2010 S. 28, in der Fassung des Beschlusses des Rates 2011/412/GASP, ABl. Nr. L 183 vom 13.07. 2011 S. 27
+Demokratische Republik Kongo: Art. 2 des Beschlusses des Rates 2010/788/GASP über restriktive Maßnahmen gegen die Demokratische Republik Kongo und zur Aufhebung des Gemeinsamen Standpunkts 2008/369/GASP, ABl. Nr. L 336 vom 21.12. 2010 S. 30
+Irak: Art. 1 Abs. 2 des Beschlusses des Rates 2003/495/GASP zu Irak und zur Aufhebung der Gemeinsamen Standpunkte 96/741/GASP und 2002/599/GASP, ABl. Nr. L 169 vom 08.07. 2003 S. 72 in der Fassung des Gemeinsamen Standpunkts 2004/553/GASP. ABl. Nr. L 246 vom 20.07. 2004 S. 32
+Iran: Art. 1 Abs. 2 des Beschlusses des Rates 2010/413/GASP über restriktive Maßnahmen gegen Iran und zur Aufhebung des Gemeinsamen Standpunkts 2007/140/GASP, ABl. Nr. L 195 vom 27.07. 2010 S. 39, in der Fassung der Berichtigung ABl. Nr. L 197, 29.07. 2010 S. 19
+Libanon: Art. 2 des Gemeinsamen Standpunkts 2006/625/GASP betreffend das Verbot des Verkaufs oder der Lieferung von Rüstungsgütern und zugehörigen Gütern und die Erbringung damit zusammenhängender Dienstleistungen an Einrichtungen oder Einzelpersonen im Libanon im Sinne der Resolution 1701 (2006) des Sicherheitsrates der Vereinten Nationen, ABl. Nr. L 253 vom 16.09. 2006 S. 36
+Liberia: Art. 2 des Gemeinsamen Standpunkts 2008/109/GASP betreffend restriktive Maßnahmen gegen Liberia, ABl. Nr. L 38 vom 13.02. 2008 S. 26 in der Fassung des Beschlusses des Rates 2010/129/GASP, ABl. Nr. L 51 vom 02.03. 2010 S. 23
+Libyen: Art. 2 des Beschlusses des Rates 2011/137/GASP über restriktive Maßnahmen angesichts der Lage in Libyen, ABl. Nr. L 58 vom 03.03. 2011 S. 53
+Republik Guinea: Art. 2 des Beschlusses des Rates 2010/638/GASP über restriktive Maßnahmen gegen die Republik Guinea, ABl. Nr. L 280 vom 26.10. 2010 S. 10
+Simbabwe: Art. 3 des Beschlusses des Rates 2011/101/GASP über restriktive Maßnahmen gegen Simbabwe, ABl. Nr. L 42 vom 16.02. 2011 S. 6 in der Fassung der Berichtigung ABl. Nr. L 100 vom 14.04. 2011 S. 1
+Somalia: Art. 1 Abs. 3 des Beschlusses des Rates 2010/231/GASP über restriktive Maßnahmen gegen Somalia und zur Aufhebung des Gemeinsamen Standpunkts 2009/138/GASP, ABl. Nr. L 105 vom 27.04. 2010 S. 17
+Sudan und Südsudan: Art. 5 des Beschlusses des Rates 2011/423/GASP über restriktive Maßnahmen gegen Sudan und Südsudan und zur Aufhebung des Gemeinsamen Standpunkts 2005/411/GASP, ABl. Nr. L 188 vom 19.07. 2011 S. 20
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40132446","since":"2011-10-29"} -->
+
+**Anlage 4**
+**Chemikalien**
+Chemikalien sind in einigen Fällen mit ihrer Bezeichnung und CAS-Nummer aufgelistet. Bei Chemikalien mit der gleichen Strukturformel (einschließlich Hydraten) erfolgt die Erfassung ohne Rücksicht auf die Bezeichnung oder die CAS-Nummer. Die CAS-Nummern sind angegeben, damit unabhängig von der Nomenklatur festgestellt werden kann, ob eine bestimmte Chemikalie oder Mischung erfasst ist. Die CAS-Nummern können nicht allein zur Identifikation verwendet werden, weil einige Formen der erfassten Chemikalien unterschiedliche CAS-Nummern haben und auch Mischungen, die eine erfasste Chemikalie enthalten, unterschiedliche CAS-Nummern haben können.
+(Anm.: Anlage 4 (Tabelle) ist als PDF dargestellt)
