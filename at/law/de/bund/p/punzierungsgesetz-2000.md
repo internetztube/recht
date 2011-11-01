@@ -197,10 +197,10 @@ zu erfolgen.
 § 16. Für Amtshandlungen der Punzierungskontrollorgane und des Edelmetallkontrolllabors sind keine Kommissionsgebühren gemäß § 77 AVG 1991, BGBl. Nr. 50, zu entrichten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40017026","since":"2001-04-01"} -->
+<!-- {"label":"§ 17","id":"NOR40132221","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
 
 **Registrierung**
-§ 17. (1) Die Inhaber von Betrieben, in denen Edelmetallgegenstände erzeugt, geprüft, gelagert, zum Verkauf angeboten, belehnt oder versteigert werden, haben spätestens 14 Tage vor Eröffnung eines Betriebes beim Bundesministerium für Finanzen schriftlich ihre Registrierung zu beantragen.
+§ 17. (1) Die Inhaber von Betrieben, in denen Edelmetallgegenstände erzeugt, geprüft, gelagert, zum Verkauf angeboten, belehnt oder versteigert werden, haben spätestens 14 Tage vor Eröffnung eines Betriebes beim Zollamt Wien schriftlich ihre Registrierung zu beantragen.
 (2) Gewerbetreibende haben
 - 1. ihren Namen,
 - 2. die Art des Gewerbes,
@@ -217,7 +217,7 @@ anzugeben.
 - 2. die Absolvierung einer in § 6 der Verordnung des Bundesministers für Unterricht und Kunst über die Beurteilung der Tätigkeit als freiberuflicher bildender Künstler durch eine Kommission im Hinblick auf die Sozialversicherungspflicht, BGBl. Nr. 55/1980, in der Fassung BGBl. Nr. 192/1994, genannten Bildungseinrichtungen,
 - 3. der Beibringung der Bestätigung der Künstlereigenschaft durch eine Berufsvereinigung für bildende Künstler
 erfolgen. In Zweifelsfällen sind vor der Registrierung der Bundeskanzler und die Gewerbebehörde anzuhören.
-(4) Gerichte, Verwaltungsbehörden, Pfandleih- und Versteigerungsanstalten haben das Bundesministerium für Finanzen spätestens eine Woche vor der öffentlichen Veräußerung von Edelmetallgegenständen zu verständigen.
+(4) Gerichte, Verwaltungsbehörden, Pfandleih- und Versteigerungsanstalten haben das Zollamt Wien spätestens eine Woche vor der öffentlichen Veräußerung von Edelmetallgegenständen zu verständigen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40017027","since":"2001-04-01"} -->
@@ -225,7 +225,7 @@ erfolgen. In Zweifelsfällen sind vor der Registrierung der Bundeskanzler und di
 § 18. Der Importeur von Edelmetallgegenständen, die zu Handelszwecken ins Bundesgebiet verbracht werden, hat bei der Zollabfertigung seine Registrierung gemäß § 17 nachzuweisen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40017028","since":"2001-04-01"} -->
+<!-- {"label":"§ 19","id":"NOR40132222","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
 
 § 19. (1) Die zur Registrierung beantragte Verantwortlichkeits- oder Ausfuhrpunze darf nicht mit
 - 1. anderen registrierten Verantwortlichkeits- oder Ausfuhrpunzen,
@@ -233,8 +233,8 @@ erfolgen. In Zweifelsfällen sind vor der Registrierung der Bundeskanzler und di
 - 3. Punzen einer unabhängigen ausländischen Edelmetallkontrollstelle
 verwechselt werden können.
 (2) Sofern Feingehaltsprüfungen gemäß § 9 nicht vom Verantwortlichen gemäß § 10 Abs. 1 selbst und auch nicht von einem Beauftragten gemäß § 11 Abs. 1 durchgeführt werden, hat der Verantwortliche bei den Angaben gemäß § 17 Abs. 2 Z 6 auch den Namen oder die Firma des mit den Feingehaltsüberprüfungen Beauftragten anzugeben.
-(3) Alle Änderungen der gemäß § 17 registrierten Daten sind binnen 14 Tagen dem Bundesministerium für Finanzen schriftlich bekannt zu geben.
-(4) Bei vorübergehender oder dauernder Betriebseinstellung sowie bei Entzug der Berechtigung zur Überprüfung und Punzierung auf bestimmte Zeit gemäß § 15 Abs. 3 sind innerhalb von 14 Tagen sämtliche Stempel für die Verantwortlichkeitspunze und die Ausfuhrpunze dem Bundesministerium für Finanzen zur amtlichen Verwahrung, im Falle des Erlöschens der Gewerbeberechtigung oder des dauernden Entzuges der Berechtigung zur Überprüfung und Punzierung gemäß § 15 Abs. 3 zur Unbrauchbarmachung vorzulegen.
+(3) Alle Änderungen der gemäß § 17 registrierten Daten sind binnen 14 Tagen dem Zollamt Wien schriftlich bekannt zu geben.
+(4) Bei vorübergehender oder dauernder Betriebseinstellung sowie bei Entzug der Berechtigung zur Überprüfung und Punzierung auf bestimmte Zeit gemäß § 15 Abs. 3 sind innerhalb von 14 Tagen sämtliche Stempel für die Verantwortlichkeitspunze und die Ausfuhrpunze dem Zollamt Wien zur amtlichen Verwahrung, im Falle des Erlöschens der Gewerbeberechtigung oder des dauernden Entzuges der Berechtigung zur Überprüfung und Punzierung gemäß § 15 Abs. 3 zur Unbrauchbarmachung vorzulegen.
 (5) In das Register (§ 28 Abs. 4) sind die Ergebnisse jeder amtlichen Überprüfung des Betriebes aufzunehmen. Die Registrierung kann auch automationsunterstützt erfolgen.
 
 ## § 20
@@ -259,31 +259,16 @@ verwechselt werden können.
 - 7. das Zollamt Feldkirch für das Bundesland Vorarlberg.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40051396","since":"2004-05-01","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 21","id":"NOR40132223","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
 
 **Zuständigkeit**
-§ 21. (1) Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes obliegt vorbehaltlich der §§ 20 und 27 Abs. 2 in erster und letzter Instanz dem Bundesminister für Finanzen. Er hat sich zur Erfüllung seiner Aufgaben zu bedienen:
-- 1. der Punzierungskontrollorgane bei den Zollämtern Wien, Linz, Salzburg und Graz;
-- 2. des Edelmetallkontrolllabors bei der Technischen Untersuchungsanstalt der Abgabenverwaltung des Bundes (TUA).
-(2) Die Fachaufsicht über die Punzierungskontrollorgane sowie das Edelmetallkontrolllabor obliegt dem Bundesminister für Finanzen. Die Sach- und Personalaufwendungen sind vom jeweils zuständigen Zollamt zu tragen.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40017031","since":"2001-04-01"} -->
-
-**Punzierungsbeirat**
-§ 22. (1) Zur Beratung des Bundesministers für Finanzen in Angelegenheiten dieses Bundesgesetzes ist ein Beirat einzurichten. Aufgabe des Beirates ist die Beratung des Bundesministers für Finanzen insbesondere in den Angelegenheiten
-- 1. effektive Durchführung der Punzierungskontrolle;
-- 2. technische Entwicklungen und Erfordernisse auf dem Gebiet der Prüfverfahren und Qualitätssicherungsmaßnahmen für Edelmetallgegenstände;
-- 3. internationale Entwicklungen im Bereich des Edelmetallhandels und -gewerbes;
-- 4. Konsumentenschutzfragen.
-(2) Der Beirat besteht aus einem Vorsitzenden, einem Stellvertreter und vier weiteren Mitgliedern. In den Beirat entsenden
-- 1. der Bundesminister für Finanzen zwei Mitglieder;
-- 2. die Wirtschaftskammer Österreich zwei Mitglieder;
-- 3. die Bundeskammer für Arbeiter und Angestellte ein Mitglied;
-- 4. der Verein für Konsumenteninformation ein Mitglied. Der Vorsitzende und sein Stellvertreter werden vom Bundesminister für Finanzen bestellt. Den Sitzungen des Beirates können Sachverständige mit beratender Stimme beigezogen werden.
-(3) Die Funktionsdauer der Mitglieder des Beirates beträgt drei Jahre; sie versehen ihr Amt unentgeltlich. Den Mitgliedern, die außerhalb Wiens wohnen, sind die durch die Teilnahme an den Sitzungen des Beirates entstehenden Reisekosten vom Bundesminister für Finanzen zu vergüten.
-(4) Beschlüsse sind mit einfacher Mehrheit zu fassen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
-(5) Der Beirat hat sich eine Satzung zu geben, die der Genehmigung des Bundesministers für Finanzen bedarf.
+§ 21. (1) Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes obliegt vorbehaltlich der §§ 20 und 27 Abs. 2 in erster Instanz dem Zollamt Wien. In zweiter und letzter Instanz ist der Unabhängige Verwaltungssenat Wien zuständig. Das Zollamt Wien hat sich zur Erfüllung seiner Aufgaben zu bedienen:
+- 1. der Punzierungskontrollorgane,
+- 2. des Edelmetallkontrolllabors.
+(2) Als Standort der Punzierungskontrollorgane können auch andere Zollämter vorgesehen werden. Der Bundesminister für Finanzen hat unter Bedachtnahme auf
+- 1. die Erfordernisse einer effizienten und kostengünstigen Kontrolle sowie
+- 2. die Erfordernisse der Wirtschaft und des Konsumentenschutzes, insbesondere im Hinblick auf § 13,
+diese Standorte durch Verordnung festzulegen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40017032","since":"2001-04-01"} -->
@@ -321,7 +306,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Liegt der Feingehalt nicht mehr als drei Tausendteile unter dem angebrachten Feingehalt, so sind bei fahrlässiger oder erstmaliger Begehung die in Abs. 1 Z 1 und 2 genannten Verwaltungsübertretungen mit Geldstrafe bis zu 360 Euro zu bestrafen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40017034","since":"2001-04-01"} -->
+<!-- {"label":"§ 25","id":"NOR40132225","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
 
 § 25. (1) Wer es unterlässt
 - 1. auf von ihm für das Verbringen aus dem Bundesgebiet erzeugten Edelmetallgegenständen eine Ausfuhrpunze gemäß § 7 Abs. 1 anzubringen,
@@ -336,11 +321,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 10. den Kontrollorganen bei der Nachschau alle überwachungspflichtigen Gegenstände vorzuzeigen,
 - 11. den Kontrollorganen die erforderlichen Auskünfte zu erteilen und Einsicht in die erforderlichen Unterlagen zu gewähren,
 - 12. die Edelmetallgegenstände gemäß § 15 Abs. 1 zur Überprüfung vorzulegen,
-- 13. dem Bundesministerium für Finanzen die Eröffnung eines Betriebes gemäß § 17 Abs. 1 bis 3 anzuzeigen,
+- 13. dem Zollamt Wien die Eröffnung eines Betriebes gemäß § 17 Abs. 1 bis 3 anzuzeigen,
 - 14. Meldungen gemäß § 17 Abs. 4 zu erstatten,
 - 15. die Änderung seiner registrierten Daten gemäß § 19 Abs. 3 bekannt zu geben,
 - 16. seine Stempel für die Verantwortlichkeitspunze oder für die Ausfuhrpunze dem § 19 Abs. 4 gemäß vorzulegen,
-- 17. dem Bundesministerium für Finanzen die gemäß § 29 Abs. 1 vorgesehenen Meldungen zu erstatten,
+- 17. dem Zollamt Wien die gemäß § 29 Abs. 1 vorgesehenen Meldungen zu erstatten,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro zu bestrafen.
 (2) Wer den Kontrollorganen bei der Nachschau
 - 1. den Zutritt zu Räumen verwehrt, in denen überwachungspflichtige Gegenstände verkauft, gelagert, erzeugt oder geprüft werden,
@@ -373,6 +358,14 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Das bisher von den Punzierungsbehörden gemäß § 37 der Durchführungsverordnung zum Punzierungsgesetz, BGBl. Nr. 385/1967, geführte Register ist ab Inkrafttreten dieses Bundesgesetzes vom Bundesministerium für Finanzen fortzuführen.
 (5) Die Strafbarkeit von Verletzungen der Vorschriften des Punzierungsgesetzes, BGBl. Nr. 68/1954, und der Durchführungsverordnung zum Punzierungsgesetz, BGBl. Nr. 385/1967, die vor dem Inkrafttreten dieses Bundesgesetzes begangen worden sind, ist nach dem zur Zeit der Tat geltenden Recht zu beurteilen. War die Strafverfolgung zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits eingeleitet, so ist das Verfahren nach bisherigem Recht fortzusetzen.
 
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40132227","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
+
+§ 28a. (1) Zum Zeitpunkt des Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2011 eingeleitete Verfahren gemäß §§ 13, 14, 15, 17, 19, 26 und 27 Abs. 2 zweiter Satz sind vom Zollamt Wien fortzuführen. Gebühren gemäß § 13 sind ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2011 vom Zollamt Wien einzuheben.
+(2) Das bisher beim Bundesministerium für Finanzen gemäß § 17 geführte Register ist ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2011 vom Zollamt Wien zu führen.
+(3) Bis zur Erlassung einer Verordnung des Bundesministers für Finanzen gemäß § 21 Abs. 2 gelten die Zollämter Wien, Linz, Salzburg und Graz als Standorte der Punzierungskontrollorgane gemäß § 21 Abs. 2.
+(4) Mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2011 endet die Mitgliedschaft der in den Punzierungsbeirat entsendeten Mitglieder.
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40017038","since":"2001-04-01"} -->
 
@@ -387,6 +380,12 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Beamte des Hauptpunzierungs- und Probieramtes, die mit Inkrafttreten dieses Bundesgesetzes gemäß Abs. 1 in den Personalstand einer Finanzlandesdirektion übernommen werden, können bis längstens 31. März 2002 mit Bescheid zum Bundesministerium für Finanzen - Zentralleitung versetzt werden.
 (4) Vertragsbedienstete des Hauptpunzierungs- und Probieramtes, die mit Inkrafttreten dieses Bundesgesetzes gemäß Abs. 1 in den Personalstand einer Finanzlandesdirektion übernommen werden, können bis längstens 31. März 2002 mit Dienstgebererklärung zum Bundesministerium für Finanzen - Zentralleitung versetzt werden.
 (5) Den im Abs. 1 genannten Bediensteten ist, zur Begründung eines vollbeschäftigten, privatrechtlichen Arbeitsverhältnisses in dem bisherigen oder einem verwandten Berufsfeld oder zur Aufnahme einer vergleichbaren, selbständigen Erwerbstätigkeit für die Dauer bis zu einem Jahr, Urlaub gegen Entfall der Bezüge zu gewähren. Dieser Rechtsanspruch endet, wenn eine Beurlaubung nicht bis zum 31. März 2002 beantragt wird. Die Zeit dieses Karenzurlaubes ist für alle dienstzeitabhängigen Rechte zu berücksichtigen.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40132228","since":"2011-11-01","amended_by":"BGBl. I Nr. 91/2011"} -->
+
+§ 30a. (1) Mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2011 werden die dem Personalstand des Bundesministeriums für Finanzen angehörenden ausschließlich mit Punzierungsagenden betrauten Bediensteten, die den Zollämtern Linz, Salzburg und Graz angehörenden Punzierungskontrollorgane und die Bediensteten des Edelmetallkontrolllabors dem Zollamt Wien mit ihrem jeweils bisherigen Standort zur dauernden Dienstleistung zugewiesen.
+(2) Für die Dauer ihrer Zugehörigkeit zu einem Planstellenbereich des Bundesministeriums für Finanzen tritt für die im Abs. 1 genannten Bediensteten auf Grund der Versetzung zum Zollamt Wien keine Änderung in ihrer dienst- und besoldungsrechtlichen Stellung ein.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40017040","since":"2001-04-01"} -->
