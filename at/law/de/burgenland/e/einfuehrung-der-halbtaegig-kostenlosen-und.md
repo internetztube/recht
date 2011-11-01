@@ -68,34 +68,53 @@ Vom Kindergartenerhalter festgelegter Zeitraum im Ausmaß von mindestens 16 bis 
 (2) Die Verpflichtung gemäß Abs. 1 umfasst nicht die Verabreichung von Mahlzeiten oder die Teilnahme an Spezialangeboten.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"LBG40009448","since":"2009-09-01"} -->
+<!-- {"label":"Art. 6","id":"LBG40013005","since":"2011-11-01","amended_by":"LGBl. Nr. 70/2011"} -->
 
 **Artikel 6**
 **Finanzierung durch den Bund**
-(1) Der Bund wird zur teilweisen Abdeckung des Mehraufwandes der Länder, Gemeinden und Erhalter für die Kindergartenjahre 2009/2010 und 2010/2011 Zuschüsse in der Höhe von jeweils 70 Millionen Euro zur Verfügung stellen.
+(1) Der Bund wird zur teilweisen Abdeckung des Mehraufwandes der Länder, Gemeinden und Erhalter für die Kindergartenjahre 2009/10, 2010/11, 2011/12, und 2012/13 Zuschüsse in der Höhe von jeweils 70 Millionen Euro zur Verfügung stellen.
 (2) Der Betrag in Höhe von 70 Millionen Euro wird im Kindergartenjahr 2009/10 auf die Länder nach dem Anteil der dann kindergartenpflichtigen 5-jährigen Kinder/Bundesland wie folgt aufgeteilt:
-Burgenland: 3,145 %
-Kärnten: 6,256 %
-Niederösterreich: 19,521 %
-Oberösterreich: 17,353 %
-Salzburg: 6,551 %
-Steiermark: 13,356 %
-Tirol: 8,906 %
-Vorarlberg: 4,993 %
-Wien: 19,919 %
+Burgenland:………………………………………………………………….. 3,145 %
+Kärnten:……………………………………………………………………… 6,256 %
+Niederösterreich:………………………………………………………….... 19,521 %
+Oberösterreich:……………………………………………………………… 17,353 %
+Salzburg:…………………………………………………………………….. 6,551 %
+Steiermark:…………………………………………………………………. 13,356 %
+Tirol:…………………………………………………………………………. 8,906 %
+Vorarlberg:…………………………………………………………………... 4,993 %
+Wien:……………………………………………………………………….. 19,919 %
 (3) Der Betrag in Höhe von 70 Millionen Euro wird im Kindergartenjahr 2010/11 auf die Länder nach dem Anteil der dann kindergartenpflichtigen 5-jährigen Kinder/Bundesland wie folgt aufgeteilt:
-Burgenland: 2,985 %
-Kärnten: 6,209 %
-Niederösterreich: 19,252 %
-Oberösterreich: 17,516 %
-Salzburg: 6,489 %
-Steiermark: 13,262 %
-Tirol: 8,574 %
-Vorarlberg: 5,127 %
-Wien: 20,586 %
-(4) Die Aufteilung der Mittel zwischen Ländern und Gemeinden ist zwischen diesen zu vereinbaren.
-(5) Tritt die Vereinbarung für ein Land oder mehrere Länder in einem Kindergartenjahr nicht in Kraft, so erhöht sich für die übrigen Länder ihr Anteil am Bundeszuschuss unter Neuberechnung des Verteilungsschlüssels im Sinne Abs. 2 entsprechend.
-(6) Für die Jahre 2011 bis 2013 hat der Bund im Bundesfinanzrahmengesetz jeweils 70 Millionen Euro vorgesehen, die wiederum auf die Länder nach dem Anteil der dann kindergartenpflichtigen 5-jährigen Kinder pro Bundesland aufgeteilt werden.
+Burgenland:………………………………………………………………….. 2,985 %
+Kärnten:……………………………………………………………………… 6,209 %
+Niederösterreich:………………………………………………………….... 19,252 %
+Oberösterreich:……………………………………………………………... 17,516 %
+Salzburg:…………………………………………………………………….. 6,489 %
+Steiermark:…………………………………………………………………. 13,262 %
+Tirol:…………………………………………………………………………. 8,574 %
+Vorarlberg:…………………………………………………………………... 5,127 %
+Wien:……………………………………………………………………….. 20,586 %
+(4) Der Betrag in Höhe von 70 Millionen Euro wird im Kindergartenjahr 2011/12 auf die Länder nach dem Anteil der dann kindergartenpflichtigen 5-jährigen Kinder/Bundesland wie folgt aufgeteilt:
+Burgenland:………………………………………………………………….. 3,019 %
+Kärnten:……………………………………………………………………… 6,312 %
+Niederösterreich:…………………………………………………………… 19,181 %
+Oberösterreich:……………………………………………………………... 17,324 %
+Salzburg:…………………………………………………………………….. 6,466 %
+Steiermark:…………………………………………………………………. 13,286 %
+Tirol:…………………………………………………………………………. 8,602 %
+Vorarlberg:…………………………………………………………………... 5,054 %
+Wien:……………………………………………………………………….. 20,756 %
+(5) Der Betrag in Höhe von 70 Millionen Euro wird im Kindergartenjahr 2012/13 auf die Länder nach dem Anteil der dann kindergartenpflichtigen 5-jährigen Kinder/Bundesland wie folgt aufgeteilt:
+Burgenland:………………………………………………………………..... 2,988 %
+Kärnten:……………………………………………………………………... 6,079 %
+Niederösterreich:…………………………………………………………… 18,922 %
+Oberösterreich:……………………………………………………………... 17,285 %
+Salzburg:…………………………………………………………………….. 6,479 %
+Steiermark:…………………………………………………………………. 13,265 %
+Tirol:…………………………………………………………………………. 8,776 %
+Vorarlberg:…………………………………………………………………... 4,938 %
+Wien:……………………………………………………………………….. 21,268 %
+(6) Die Aufteilung der Mittel zwischen Ländern und Gemeinden ist zwischen diesen zu vereinbaren.
+(7) Tritt die Vereinbarung für ein Land oder mehrere Länder in einem Kindergartenjahr nicht in Kraft, so erhöht sich für die übrigen Länder ihr Anteil am Bundeszuschuss unter Neuberechnung des Verteilungsschlüssels im Sinne der Abs. 2 bis 5 entsprechend.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"LBG40009449","since":"2009-09-01"} -->
@@ -138,12 +157,12 @@ Die Länder verpflichten sich Finanzmittel, die durch die Gewährung des Bundesz
 (2) Die Auszahlung erfolgt durch das Bundesministerium für Wirtschaft, Familie und Jugend. Bei der Auszahlung können allfällige Rückzahlungsverpflichtungen (Art. 8) aufgerechnet werden.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"LBG40009454","since":"2009-09-01"} -->
+<!-- {"label":"Art. 12","id":"LBG40013006","since":"2011-11-01","amended_by":"LGBl. Nr. 70/2011"} -->
 
 **Artikel 12**
 **Evaluierung und Controlling**
-(1) Der Einsatz der Zweckzuschussmittel sowie die Auswirkungen der kostenlosen Betreuung und der Besuchspflicht auf die kontinuierliche Inanspruchnahme von geeigneten institutionellen Kinderbetreuungseinrichtungen werden - im Einvernehmen mit den Vertragspartnern - einer begleitenden Evaluierung unterzogen. Die Kosten dafür trägt der Bund.
-(2) Die Länder sind verpflichtet die widmungsgemäße Verwendung der Zweckzuschussmittel durch die Erhalter der institutionellen Kinderbetreuungseinrichtungen zu überprüfen.
+(1) Der Einsatz der Zweckzuschussmittel sowie die Auswirkungen der Förderung werden im Einvernehmen mit den Ländern einer Evaluierung unterzogen. Die Kosten dafür trägt der Bund.
+(2) Die Länder sind verpflichtet die widmungsgemäße Verwendung der Zweckzuschussmittel durch die Erhalter der institutionellen Kinderbetreuungseinrichtungen zu überprüfen..
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"LBG40009455","since":"2009-09-01"} -->
