@@ -75,12 +75,12 @@ Folgende Veranstaltungen dürfen nur auf Grund einer Bewilligung durchgeführt w
 (2) Bewilligungen werden für standortgebundene Veranstaltungen oder für Veranstaltungen im Umherziehen erteilt. Sie sind hinsichtlich ihrer Dauer, der Art der Veranstaltung, der Veranstaltungszeiten oder hinsichtlich des Personenkreises, vor dem die Veranstaltung stattfinden soll, zu beschränken, wenn dies zur Abwehr von Gefahren für die Sicherheit von Personen oder der Beeinträchtigung von Sachen, aus Gründen des Jugendschutzes, zur Vermeidung störender Auswirkungen auf die Umgebung oder aus veterinärpolizeilichen Rücksichten erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12007308","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
+<!-- {"label":"§ 5","id":"LBG40012699","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
 
 **§ 5**
-**Persönliche Voraussetzungen**
+**Persönliche Voraussetzngen**
 (1) Die Bewilligung kann natürlichen oder juristischen Personen, Personengesellschaften des Handeslrechtes sowie eingetragenen Erwerbsgesellschaften erteilt werden.
-(2) Natürliche Personen müssen das 19. Lebensjahr vollendet haben, berechtigt sein, ihr Vermögen selbst zu verwalten, und verläßlich sein. Eine Person ist als verläßlich anzusehen, wenn Tatsachen die Annahme rechtfertigen, daß sie von der Bewilligung in einer den Bestimmungen dieses Gesetzes entsprechenden Weise Gebrauch machen wird. Als nicht verläßlich ist ein Bewilligungswerber insbesondere anzusehen,
+(2) Natürliche Personen müssen das 18. Lebensjahr vollendet haben, berechtigt sein, ihr Vermögen selbst zu verwalten, und verläßlich sein. Eine Person ist als verläßlich anzusehen, wenn Tatsachen die Annahme rechtfertigen, daß sie von der Bewilligung in einer den Bestimmungen dieses Gesetzes entsprechenden Weise Gebrauch machen wird. Als nicht verläßlich ist ein Bewilligungswerber insbesondere anzusehen,
 - 1. der von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt worden ist, wenn die Verurteilung weder getilgt ist, noch der Beschränkung der Auskunft aus dem Strafregister (§ 6 des Tilgungsgesetzes 1972, BGBl. Nr. 68, in der Fassung des Gesetzes BGBl. Nr. 762/1996) unterliegt. Dies gilt auch, wenn vergleichbare Tatbestände im Ausland verwirklicht wurden, oder
 - 2. der wenigstens dreimal wegen Übertretung von gewerbe-, veranstaltungs-, prostitutions-, jugendschutzrechtlicher oder sicherheitspolizeilicher Vorschriften, eines Landespolizeigesetzes oder wegen Übertretungen des Verbotsgesetzes, des Art. IX Abs. 1 Z 7 EGVG oder des Glückspielgesetzes bestraft worden ist.
 (3) Juristische Personen, Personengesellschaften des Handelsrechtes sowie eingetragenen Erwerbsgesellschaften darf die Bewilligung nur erteilt werden, wenn sie hiefür einen verantwortlichen Beauftragten bestellt haben, der den Erfordernissen des Abs. 2 entspricht.
@@ -374,7 +374,7 @@ zu bestrafen.
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12005152","since":"1994-02-01"} -->
+<!-- {"label":"§ 26","id":"LBG40012700","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
 
 **X. Abschnitt**
 **§ 26**
@@ -392,3 +392,11 @@ zu bestrafen.
 - 8. die Verordnung des Ministeriums für Landesverteidigung und öffentliche Sicherheit, des Ministeriums für Kultus und Unterricht und des Ministeriums des Inneren vom 1. Juli 1868, R 1868/81, betr. eine Änderung des Verbotes von Theatervorstellungen an bestimmten Tagen,
 - 9. das Gesetz vom 27. Juli 1945, StGBl. Nr. 101, über die Regelung des Berechtigungswesens in den Theater-, Konzert-, Kino-, Varieté-, Zirkus- und anderen Veranstaltungsbetrieben (Veranstaltungsbetriebsgesetz),
 - 10. das Gesetz vom 7. November 1983 über die Aufstellung und den Betrieb von Spielapparaten (Spielapparategesetz), LGBl. Nr. 8/1984.
+(4) Die Änderung des § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 59/2011 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+
+## § 27
+<!-- {"label":"§ 27","id":"LBG40012698","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
+
+**§ 27**
+**Umsetzungshinweis**
+Mit dem Gesetz LGBl. Nr. 59/2011 wird die Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 12.12.2006 S. 36, umgesetzt.
