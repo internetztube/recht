@@ -2053,17 +2053,14 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 § 225b. Die Anfechtung des Beschlusses, durch den die Hauptversammlung einer beteiligten Gesellschaft dem Verschmelzungsvertrag zugestimmt hat, kann nicht darauf gestützt werden, daß das Umtauschverhältnis oder die allfälligen baren Zuzahlungen nicht angemessen festgelegt sind oder daß die in den Verschmelzungsberichten (§ 220a), den Prüfungsberichten (§ 220b) oder den Berichten der Aufsichtsräte (§ 220c) enthaltenen Erläuterungen des Umtauschverhältnisses oder der baren Zuzahlungen den gesetzlichen Bestimmungen nicht entsprechen.
 
 ## § 225c
-<!-- {"label":"§ 225c","id":"NOR40109374","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 225c","id":"NOR40132743","since":"2011-11-10","amended_by":"BGBl. I Nr. 98/2011"} -->
 
 **Gerichtliche Überprüfung des Umtauschverhältnisses, Antragsberechtigte**
 § 225c. (1) Ist das Umtauschverhältnis oder sind die allfälligen baren Zuzahlungen nicht angemessen festgelegt, so hat jeder Aktionär einer der beteiligten Gesellschaften einen Anspruch gegen die übernehmende Gesellschaft auf Ausgleich durch bare Zuzahlungen.
 (2) Im Fall des Abs. 1 kann ein Antrag bei Gericht gestellt werden, daß das Umtauschverhältnis überprüft wird und die übernehmende Gesellschaft einen Ausgleich durch bare Zuzahlungen zu leisten hat.
 (3) Antragsberechtigt sind nur Aktionäre, die
   - 1. a) vom Zeitpunkt der Beschlußfassung der Hauptversammlung der übertragenden Gesellschaft bis zur Antragstellung Aktionäre waren und
-  - b) nicht auf Zuzahlungen und zusätzliche Aktien gemäß § 225d verzichtet haben, und
-- 2. entweder
-  - a) bei einer der beteiligten Gesellschaften, sei es auch nur gemeinsam, insgesamt jeweils über mindestens eins vom Hundert des Grundkapitals oder über Aktien im anteiligen Betrag von mindestens 70 000 Euro oder
-  - b) gemeinsam über alle Aktien verfügen, für die die Voraussetzungen gemäß Z 1 erfüllt sind.
+  - b) nicht auf Zuzahlungen und zusätzliche Aktien gemäß § 225d verzichtet haben.
 (4) Die Voraussetzung gemäß Abs. 3 Z 1 lit. a ist glaubhaft zu machen.
 
 ## § 225d
