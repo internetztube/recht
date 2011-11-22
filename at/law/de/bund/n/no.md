@@ -13,14 +13,14 @@ language_status: "official"
 # Notariatsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40094837","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40132265","since":"2011-11-22","amended_by":"BGBl. I Nr. 104/2011"} -->
 
-Notariatsordnung.
+**Notariatsordnung.**
 **I. Hauptstück.**
 **Wirkungskreis der Notarinnen und Notare**
 § 1. (1) Notarinnen und Notare werden vom Staat bestellt und in ihr öffentliches Amt eingeführt, damit sie nach Maßgabe dieses Gesetzes öffentliche Urkunden über Rechtserklärungen, Rechtsgeschäfte und rechtserhebliche Tatsachen aufnehmen und ausfertigen und zur Entlastung der Gerichte die von den Parteien anvertrauten Urkunden verwahren und Gelder und Wertpapiere zur Ausfolgung an Dritte oder zum Erlag bei Behörden übernehmen.
 (2) Den Notarinnen und Notaren obliegt die Durchführung von Amtshandlungen als Gerichtskommissäre nach besonderen gesetzlichen Vorschriften.
-(3) Notarinnen und Notare, die auf Grund gesetzlicher Bestimmungen öffentlich-rechtliche Tätigkeiten ausüben, handeln in Ausübung öffentlicher Gewalt.
+(3) Unbeschadet des Art. 51 des Vertrags über die Arbeitsweise der Europäischen Union besorgen Notarinnen und Notare, die auf Grund gesetzlicher Bestimmungen öffentlich-rechtliche Tätigkeiten ausüben, öffentliche Aufgaben.
 (4) Soweit in diesem Bundesgesetz in der Folge auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 1a
@@ -75,11 +75,12 @@ Notariatsordnung.
 § 5a. Sieht das Gesetz vor, dass eine Privaturkunde vor einem Notar zu errichten ist, ohne ein Beglaubigungserfordernis zu verlangen, so hat der Notar die Identität der Partei an Hand eines amtlichen Lichtbildausweises zu überprüfen, die Partei umfassend über die mögliche Gestaltung der Urkunde und deren Rechtswirkungen zu belehren und sich zu vergewissern, dass die Partei die Tragweite und die Auswirkungen ihrer rechtsgeschäftlichen Verfügung verstanden hat. Zum Nachweis der Erfüllung dieser Pflicht ist die Urkunde auch vom Notar unter Hinweis auf diese Gesetzesstelle zu unterfertigen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40094840","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40132266","since":"2011-11-22","amended_by":"BGBl. I Nr. 104/2011"} -->
 
-**II. Hauptstück Verleihung und Erlöschen des Amtes eines Notars, Urlaub.**
+**II. Hauptstück**
+**Verleihung und Erlöschen des Amtes eines Notars, Urlaub.**
 § 6. (1) Voraussetzungen für die Ernennung zum Notar sind:
-- 1. die österreichische Staatsbürgerschaft,
+- 1. die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft,
 - 2. Eigenberechtigung, freie Vermögensverwaltung und ehrenhaftes Vorleben,
 - 3. der Abschluss eines Studiums des österreichischen Rechts (§ 6a),
 - 4. die erfolgreiche Ablegung der Notariatsprüfung,
@@ -88,9 +89,9 @@ Notariatsordnung.
 (2) Von der Dauer der praktischen Verwendung im Sinn des Abs. 1 Z 5 sind mindestens drei Jahre als Notariatskandidat nach Ablegung der Notariatsprüfung zu verbringen. Die übrige Zeit kann als Notariatskandidat, Rechtspraktikant, Richteramtsanwärter, Richter, Staatsanwalt, Rechtsanwaltsanwärter, Rechtsanwalt, als rechtskundiger Beamter beim Bundesministerium für Justiz oder bei der Finanzprokuratur oder als rechtskundiger Angestellter der Österreichischen Notariatskammer, einer Notariatskammer oder der Versicherungsanstalt des österreichischen Notariates verbracht werden.
 (3) Auf die Dauer der praktischen Verwendung, die nicht zwingend als Notariatskandidat zu verbringen ist, sind anzurechnen:
 - 1. Zeiten einer den im Abs. 2 genannten rechtsberuflichen Tätigkeiten gleichartigen praktischen Verwendung im Ausland sowie einer rechtsberuflichen Verwendung im Inland oder im Ausland bei einer Verwaltungsbehörde, an einer Hochschule oder bei einem Wirtschaftsprüfer oder Steuerberater, wenn diese Verwendungen für die Ausübung des Notariatsberufs dienlich gewesen sind, bis zu einem Höchstausmaß von insgesamt einem Jahr;
-- 2. Zeiten eines auf Grund einer gesetzlichen Pflicht oder freiwillig geleisteten österreichischen Wehrdienstes oder Zivildienstes bis zu einem Höchstausmaß von insgesamt einem Jahr;
+- 2. Zeiten eines auf Grund einer gesetzlichen Pflicht oder freiwillig geleisteten Wehrdienstes oder Zivildienstes bis zu einem Höchstausmaß von insgesamt einem Jahr;
 - 3. Zeiten einer an ein Studium des österreichischen Rechts (§ 6a) anschließenden universitären Ausbildung bis zum Höchstausmaß von einem Jahr, wenn damit im Zusammenhang ein weiterer rechtswissenschaftlicher akademischer Grad erlangt wurde;
-- 4. beschäftigungslose Zeiten nach dem Mutterschutzgesetz 1979, dem Väter-Karenzgesetz oder den §§ 14a und 14b AVRAG, und zwar
+- 4. beschäftigungslose Zeiten nach dem Mutterschutzgesetz 1979, dem Väter-Karenzgesetz, den §§ 14a und 14b AVRAG oder einer gleichartigen Rechtsvorschrift eines Mitgliedstaats der Europäischen Union, eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft, und zwar
   - a) Zeiten einer als Notariatskandidat angetretenen Karenz oder Freistellung beziehungsweise
   - b) im Fall einer Teilzeitbeschäftigung oder Herabsetzung der Normalarbeitszeit jene Zeiten, um die die Normalarbeitszeit herabgesetzt wurde;
 insgesamt im Höchstausmaß von einem Jahr.
@@ -99,7 +100,7 @@ insgesamt im Höchstausmaß von einem Jahr.
 (5) Erfüllt ein geeigneter Bewerber um die zu besetzende Stelle alle gesetzlichen Voraussetzungen mit Ausnahme der Dauer der praktischen Verwendung, so genügt zur Erlangung dieser Stelle eine praktische Verwendung in der Dauer von vier Jahren, wenn sonst kein geeigneter, allen gesetzlichen Voraussetzungen entsprechender Bewerber vorhanden ist. Von diesen vier Jahren müssen ohne Rücksicht auf den Zeitpunkt der Ablegung der Notariatsprüfung mindestens zwei Jahre als Notariatskandidat verbracht worden sein. Die übrige Zeit kann auch in einer anderen der im Abs. 2 angeführten Verwendungen verbracht worden sein. Nach Abs. 3 angerechnete Zeiten sind hiebei nicht zu berücksichtigen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40097900","since":"2008-07-01","amended_by":"BGBl. I Nr. 68/2008"} -->
+<!-- {"label":"§ 6a","id":"NOR40132267","since":"2011-11-22","amended_by":"BGBl. I Nr. 104/2011"} -->
 
 § 6a. (1) Das für die Ernennung zum Notar erforderliche Studium des österreichischen Rechts ist an einer Universität zurückzulegen und mit einem rechtswissenschaftlichen akademischen Grad abzuschließen, wobei diesem auch mehrere Studien (§§ 54 ff Universitätsgesetz 2002) zu Grunde liegen können. Die Studiendauer hat mindestens vier Jahre mit einem Arbeitsaufwand von zumindest 240 ECTS-Anrechnungspunkten (§ 51 Abs. 2 Z 26 Universitätsgesetz 2002) zu betragen.
 (2) Im Rahmen des Studiums nach Abs. 1 sind nachweislich angemessene Kenntnisse über folgende Wissensgebiete zu erwerben:
@@ -110,10 +111,9 @@ insgesamt im Höchstausmaß von einem Jahr.
 - 5. Europarecht; allgemeines Völkerrecht,
 - 6. erforderlichenfalls sonstige rechtswissenschaftliche Wissensgebiete und
 - 7. Grundlagen des Rechts; wirtschaftswissenschaftliche Wissensgebiete; sonstige Wissensgebiete mit Bezug zum Recht.
-Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des Berufs des Notars erforderlichen rechtswissenschaftlichen Ausbildung angemessenen Umfang vorzusehen. Der Arbeitsaufwand für diese Wissensgebiete hat insgesamt zumindest 200 ECTS-Anrechnungspunkte zu betragen, wobei auf rechtswissenschaftliche Wissensgebiete zumindest
-150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 3 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissensgebieten entnommen sein kann.
+Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des Berufs des Notars erforderlichen rechtswissenschaftlichen Ausbildung angemessenen Umfang vorzusehen. Der Arbeitsaufwand für diese Wissensgebiete hat insgesamt zumindest 200 ECTS-Anrechnungspunkte zu betragen, wobei auf rechtswissenschaftliche Wissensgebiete zumindest 150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 3 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissensgebieten entnommen sein kann.
 (3) Im Rahmen des Studiums ist auch eine schriftliche, positiv beurteilte Arbeit zu erstellen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs. 2 genannten rechtswissenschaftlichen Wissensgebiete gelegen sein muss und die dem Nachweis der Fähigkeit zum selbständigen rechtswissenschaftlichen Arbeiten dient.
-(4) Ein von einem österreichischen Staatsangehörigen an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes zu erfolgen.
+(4) Ein von einem Staatsangehörigen eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes zu erfolgen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40094842","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -213,18 +213,19 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (2) Der Eintritt dieser Rechtsfolge ist durch das Bundesministerium für Justiz nach Anhörung der Notariatskammer festzustellen. Zugleich ist die Enthebung vom bisherigen Amt auszusprechen. Die Notariatskammer hat dem Bundesministerium für Justiz anzuzeigen, wenn die Frist nach dem ersten Absatz nicht eingehalten wurde.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40119957","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40132268","since":"2011-11-22","amended_by":"BGBl. I Nr. 104/2011"} -->
 
 § 19. (1) Das Amt eines Notars erlischt:
 - a) der dem Bundesministerium für Justiz und der Notariatskammer anzuzeigenden, unwiderruflichen und unbedingten Zurücklegung zu einem bestimmten Zeitpunkt;
 - b) durch den Übertritt zur Rechtsanwaltschaft oder zu einem nach § 7 Abs. 1 mit dem Notariat nicht vereinbaren Amt;
-- c) durch den Verlust der österreichischen Staatsbürgerschaft;
+- c) durch den Verlust der Staatsangehörigkeit zu einem der in § 6 Abs. 1 Z 1 genannten Staaten;
 - d) durch die rechtskräftige Eröffnung eines Insolvenzverfahrens oder dessen rechtskräftige Nichteröffnung mangels kostendeckenden Vermögens;
 - e) mit Ablauf des 31. Jänner nach dem Kalenderjahr, in dem der Notar das 70. Lebensjahr vollendet hat;
 - f) durch eine von einem inländischen Gericht ausgesprochene Verurteilung wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe;
 - g) durch die rechtskräftige Bestellung eines Sachwalters oder infolge der bleibenden Unfähigkeit zur Führung des Notariats wegen körperlicher oder geistiger Gebrechen (§ 183);
 - h) infolge eines auf Entsetzung vom Amte lautenden Disziplinarerkenntnisses;
 - i) durch den Tod des Notars.
+(1a) Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Notar Staatsangehöriger eines der in § 6 Abs. 1 Z 1 genannten Staaten bleibt.
 (2) Das Bundesministerium für Justiz hat in den in Abs. 1 lit. b bis d und lit. f genannten Fällen nach Anhörung der Notariatskammer die Enthebung des Notars vom Amt auszusprechen; die Notariatskammer hat die unter lit. b bis i genannten Fälle dem Bundesministerium für Justiz unverzüglich anzuzeigen.
 (3) Das Bundesministerium für Justiz hat die Enthebung in den Fällen des Abs. 1 lit. b bis d und f sowie das Erlöschen des Amtes in den Fällen des Abs. 1 lit. a, e und i den Präsidenten des Oberlandesgerichts sowie der diesem unterstellten Landesgerichte, die Enthebung überdies der Notariatskammer, mitzuteilen.
 (4) Das Verfahren wegen Unfähigkeit (Abs. 1 lit. g) und bei der Entsetzung eines Notars im Disziplinarwege (Abs. 1 lit. h) ist im X. Hauptstück geregelt.
@@ -1219,10 +1220,10 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 (6) Ein Notariatskandidat kann mit seiner Zustimmung und mit Zustimmung der beteiligten Notare innerhalb desselben Kammersprengels neben dem Notar, bei dem er eingetragen ist, auch bei einem zweiten Notar, im Fall einer Gesellschaft nach den §§ 22 bis 29 bei allen an der Gesellschaft beteiligten Notaren, in praktischer Verwendung stehen. Eine solche Verwendung ist nur zulässig, wenn bei allen beteiligten Notaren eine Ausbildung im Sinn des § 118 gewährleistet ist. Der Notar, bei dem der Notariatskandidat eingetragen ist, hat die Notariatskammer von der zusätzlichen praktischen Verwendung zu verständigen.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR40124534","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 117a","id":"NOR40132269","since":"2011-11-22","amended_by":"BGBl. I Nr. 104/2011"} -->
 
 § 117a. (1) Die Notariatskammer hat ein Verzeichnis über sämtliche Notariatskandidaten ihres Sprengels zu führen.
-(2) Auf Anzeige des Notars (§ 117 Abs. 2) darf als Notariatskandidat in dieses Verzeichnis nur eingetragen werden, wer nachweist, dass er österreichischer Staatsbürger und von ehrenhaftem Vorleben ist, ein Studium des österreichischen Rechts (§ 6a) abgeschlossen und mindestens fünf Monate bei Gericht oder einer Staatsanwaltschaft in rechtsberuflicher Tätigkeit verbracht hat. Außerdem darf er an dem Tag, mit dem seine erstmalige Eintragung wirksam würde, das 35. Lebensjahr nicht vollendet haben; eine neuerliche Eintragung in ein Verzeichnis nach dem 35. Lebensjahr ist nur zulässig, wenn der Betreffende bereits insgesamt mindestens ein Jahr als Notariatskandidat in einem Verzeichnis eingetragen gewesen ist. Der Nachweis der mindestens fünfmonatigen Gerichtspraxis ist nur bei der erstmaligen Eintragung zu erbringen.
+(2) Auf Anzeige des Notars (§ 117 Abs. 2) darf als Notariatskandidat in dieses Verzeichnis nur eingetragen werden, wer nachweist, dass er Staatsangehöriger eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft und von ehrenhaftem Vorleben ist, ein Studium des österreichischen Rechts (§ 6a) abgeschlossen und mindestens fünf Monate bei Gericht oder einer Staatsanwaltschaft in rechtsberuflicher Tätigkeit verbracht hat. Außerdem darf er an dem Tag, mit dem seine erstmalige Eintragung wirksam würde, das 35. Lebensjahr nicht vollendet haben; eine neuerliche Eintragung in ein Verzeichnis nach dem 35. Lebensjahr ist nur zulässig, wenn der Betreffende bereits insgesamt mindestens ein Jahr als Notariatskandidat in einem Verzeichnis eingetragen gewesen ist. Der Nachweis der mindestens fünfmonatigen Gerichtspraxis ist nur bei der erstmaligen Eintragung zu erbringen.
 (2a) Ist fraglich, ob das vom Bewerber abgeschlossene Studium des österreichischen Rechts den Voraussetzungen des § 6a entspricht, kann die Notariatskammer vor ihrer Entscheidung auf Kosten des Bewerbers im Wege des Präses der gemäß § 5 Abs. 4 ABAG zuständigen Ausbildungsprüfungskommission ein Gutachten eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren (§ 3 Abs. 3 ABAG) einholen.
 (3) Auch bei Vorliegen der Voraussetzungen des Abs. 2 kann die Eintragung aus einem wichtigen Grund verweigert werden; solche sind besonders mangelnde Vertrauenswürdigkeit, anstößiger oder liederlicher Lebenswandel, zerrüttete Vermögensverhältnisse oder unzureichende Ausbildungsmöglichkeit.
 (4) Über die Eintragung hat die Notariatskammer zu entscheiden. Soll die Eintragung verweigert werden, so hat die Notariatskammer den Bewerber und den Notar zu hören. Gegen die Entscheidung über die Eintragung steht sowohl dem Bewerber als auch dem anzeigenden Notar die Berufung (§ 138) zu.
@@ -1239,12 +1240,12 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 (5) Die Zeugnisse über die zurückgelegte Praxis werden vom Notare ausgestellt und sind von der Notariatskammer allenfalls nach vorläufiger Erhebung der Umstände zu bestätigen.
 
 ## § 118a
-<!-- {"label":"§ 118a","id":"NOR40015776","since":"1993-11-01","amended_by":"BGBl. Nr. 692/1993"} -->
+<!-- {"label":"§ 118a","id":"NOR40132270","since":"2011-11-22","amended_by":"BGBl. I Nr. 104/2011"} -->
 
 § 118a. (1) Der Notariatskandidat ist von der Notariatskammer aus dem Verzeichnis der Notariatskandidaten zu streichen,
 - a) wenn sein Austritt oder die Unterbrechung seiner praktischen Verwendung nach § 117 Abs. 4 angezeigt wird,
 - b) wenn die Notariatskammer in Ausübung ihrer Überwachungspflicht nach § 118 Abs. 4 feststellt, daß der Notariatskandidat nicht in der gesetzlich vorgeschriebenen Weise verwendet wird,
-- c) wenn er die österreichische Staatsbürgerschaft verliert,
+- c) wenn er die Staatsangehörigkeit zu einem der in § 117a Abs. 2 erster Satz genannten Staaten verliert,
 - d) wenn er die freie Vermögensverwaltung verliert,
 - e) wenn er das 70. Lebensjahr vollendet hat,
 - f) wenn er durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt worden ist,
@@ -1253,6 +1254,7 @@ Das Tagebuch und das Kassabuch können auch in Karteiform geführt werden.
 - i) wenn er eine fünfjährige praktische Verwendung als Notariatskandidat zurückgelegt hat, ohne bis dahin die erste Teilprüfung der Notariatsprüfung bestanden zu haben, oder wenn er eine zehnjährige praktische Verwendung als Notariatskandidat zurückgelegt hat, ohne bis dahin auch die zweite Teilprüfung der Notariatsprüfung bestanden zu haben,
 - j) im Fall des § 119 Abs. 4 mit dem Ende der Substitution,
 - k) wenn sich nachträglich herausstellt, daß die Voraussetzungen für die Eintragung nach § 117a Abs. 2 oder 3 nicht gegeben gewesen sind.
+(1a) Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Notariatskandidat Staatsangehöriger eines der in § 117a Abs. 2 erster Satz genannten Staaten bleibt.
 (2) Die Streichung ist mit dem Zeitpunkt zu verfügen, in dem der für die Streichung maßgebende Umstand eingetreten ist.
 (3) Vor der Streichung ist der Notariatskandidat, in den Fällen des Abs. 1 Buchstaben b und k auch der Notar, zu hören. Gegen die Streichung steht den Anhörungsberechtigten die Berufung (§ 138) zu. Wird der Austritt eines Notariatskandidaten angezeigt, der zum Dauersubstituten des Notars bestellt gewesen ist, und wird diese Anzeige vom Notariatskandidaten nicht mitunterschrieben, so hat die Notariatskammer im Sinn des § 134 Abs. 2 Z 3 zu vermitteln.
 
