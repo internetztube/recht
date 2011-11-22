@@ -73,13 +73,14 @@ language_status: "official"
 (2) Gastgewerbetreibende haben bei den für die Gäste bestimmten Sprechstellen den je Gebühreneinheit geforderten Preis auszuzeichnen. Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung zu bestimmen, daß zusätzlich der geforderte Preis für eine Zeiteinheit bestimmter Ferngespräche (Gesprächsverbindungen) auszuzeichnen ist, wenn dies zur ausreichenden Information der Verbraucher erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12090633","since":"2002-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40132483","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Inhalt der Auszeichnung**
 § 9. (1) Die Preise sind einschließlich der Umsatzsteuer sowie aller sonstigen Abgaben und Zuschläge auszuzeichnen (Bruttopreise).
 (2) Die Preise sind in österreichischer Währung auszuzeichnen.
 (3) Werden zusätzlich Teile des Preises oder der Preis in ausländischer Währung angegeben, so ist der gemäß Abs. 1 und 2 auszuzeichnende Preis mindestens in gleicher Schriftgröße und Auffälligkeit zu schreiben.
 (4) Wird zusätzlich der Nettopreis angegeben, so ist der Bruttopreis in dessen unmittelbarer Nähe auszuzeichnen.
+(5) Die Auszeichnung der Preise für Flugreisen hat nach Art. 23 der Verordnung (EG) Nr. 1008/2008 über gemeinsame Vorschriften für die Durchführung von Luftverkehrsdiensten in der Gemeinschaft, ABl. Nr. L 293 vom 31.10.2008 S. 3, zu erfolgen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40009455","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
@@ -143,9 +144,9 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (2) Wer in Österreich bei Letztverbrauchern für den Einkauf im Ausland wirbt, hat darauf hinzuweisen, daß zum angegebenen Preis noch die vom Käufer bei der Verbringung der Ware nach Österreich zu entrichtenden Eingangsabgaben, wie insbesondere Zölle, Ausgleichsabgaben und Einfuhrumsatzsteuer, hinzukommen. Diese sind in unmittelbarer Nähe des angegebenen Preises in ihrer jeweiligen Höhe in gleicher Schriftgröße und Auffälligkeit auszuzeichnen und in einer gemeinsamen Gesamtsumme auszuweisen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12078399","since":"1992-06-01"} -->
+<!-- {"label":"§ 13","id":"NOR40132484","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
 
-§ 13. (1) Die §§ 9 bis 12 gelten auch für freiwillig, insbesondere in der Werbung, in Katalogen oder Prospekten ausgezeichnete Preise.
+§ 13. (1) Die §§ 9 bis 12 gelten auch für freiwillig, insbesondere in der Werbung, in Katalogen oder Prospekten ausgezeichnete Preise. Dies gilt auch bei der Werbung für Dienstleistungen unbeschadet des § 22 Abs. 1 Z 9 des Dienstleistungsgesetzes, BGBl. INr. 100/2011, in der jeweils geltenden Fassung.
 (2) Die §§ 9 und 12 Abs. 2 gelten auch für Anbote und Kostenvoranschläge.
 
 ## § 14
@@ -174,7 +175,7 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (3) Die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40009463","since":"2000-07-12","amended_by":"BGBl. I Nr. 55/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40132485","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt.
@@ -185,6 +186,7 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (6) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2000 tritt mit 1. Jänner 2002 in Kraft.
 (7) Bis 28. Februar 2002 gilt § 10b Abs. 3 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2000 mit der Maßgabe, dass die Betriebsstätte über eine Verkaufsfläche von maximal 400 m² verfügt.
 (8) Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 55/2000 können bereits ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden, dürfen aber frühestens mit 1. September 2000 in Kraft gesetzt werden.
+(9) § 9 Abs. 5 und § 13 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 treten mit dem Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12078404","since":"1992-06-01"} -->
