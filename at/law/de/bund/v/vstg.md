@@ -742,7 +742,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 66a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40124487","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 66b","id":"NOR40132472","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Inkrafttreten**
 § 66b. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -761,6 +761,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (14) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2008 tritt mit 1. Jänner 2008 in Kraft.
 (15) § 26 Abs. 1, § 36 Abs. 3 erster Satz und Abs. 4 erster Satz, die Überschrift vor § 38 und § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (16) § 50 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(17) § 19 Abs. 2, § 33 Abs. 1, § 36 Abs. 3 und 4, § 44 Abs. 1 Z 2, § 46 Abs. 2, § 48 Abs. 1 Z 2, § 51a Abs. 1, § 54 Abs. 3 und § 54a Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 treten mit 1. Jänner 2012 in Kraft.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12063174","since":"1991-02-01"} -->

@@ -884,7 +884,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 81. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 78 ist die Bundesregierung betraut. Mit der Vollziehung des § 78 ist, unbeschadet der Zuständigkeit der Bundesregierung zur Erlassung von Verordnungen auf Grund des § 78 Abs. 2, der Bundesminister für Finanzen betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40124485","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 82","id":"NOR40133134","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -914,6 +914,7 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (16) § 13 Abs. 5 letzter Satz tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 (17) § 10 Abs. 4 sowie § 36a Abs. 1 Z 4 bis 6 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (18) § 44a Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(19) § 3 Z 2, § 10 Abs. 4, § 13 Abs. 5, § 38a Abs. 1, § 41 Abs. 1, § 61a Z 3 und 4, § 81 samt Überschrift und § 82 Abs. 6 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 treten mit 1. Jänner 2012 in Kraft.
 _____________________________________________________________________
 Anmerkung zu Abs. 7
 Etwaige materielle Derogationen von Rechtsvorschriften des Bundes und der Länder

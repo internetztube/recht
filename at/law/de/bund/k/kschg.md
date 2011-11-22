@@ -631,7 +631,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40130697","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
+<!-- {"label":"§ 41a","id":"NOR40132482","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -662,6 +662,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 (24) § 5e Abs. 4 und 5 sowie § 5f Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2011 treten mit 1. Mai 2011 in Kraft. Diese Bestimmungen sind auf Verträge anzuwenden, die nach dem 30. April 2011 ausgehandelt werden.
 (25) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 tritt mit 30. April 2011 in Kraft.
 (26) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2011 tritt mit 31. August 2011 in Kraft.
+(27) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 tritt mit 1. Jänner 2012 in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
