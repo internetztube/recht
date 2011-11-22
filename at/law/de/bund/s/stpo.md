@@ -4376,7 +4376,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40129917","since":"2011-07-30","amended_by":"BGBl. I Nr. 67/2011"} -->
+<!-- {"label":"§ 514","id":"NOR40132520","since":"2011-11-22","amended_by":"BGBl. I Nr. 103/2011"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4399,6 +4399,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (15) §§ 76a, 134 Z 2a und 5, 135, 137 Abs. 3, 138 Abs. 1, Abs. 2 und Abs. 5, 140 Abs. 1 Z 4, 144 Abs. 3, 145 Abs. 3, 147 Abs. 1 und 3 und § 381 Abs. 1 Z 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 33/2011 treten mit 1. April 2012 in Kraft.
 (16) § 446a in der Fassung des Bundesgesetzes, BGBl. I Nr. 43/2011 tritt mit 1. Oktober 2011 in Kraft.
 (17) §§ 19 Abs. 1 Z 3, 20a Abs. 1 Z 5 und 6 und 20b Abs. 3 in der Fassung BGBl. I Nr. 67/2011 treten mit 1. September 2011 in Kraft, § 20a Abs. 1 Z 2, 3, 4 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2010 treten mit 1. September 2012 in Kraft. § 20a Abs. 1 Z 2 bis 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2009 tritt mit Ablauf des 31. August 2011 außer Kraft.
+(18) Die §§ 30 Abs. 1 Z 5a, 5b, 6a, 8a und 8b und 123 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2011 treten mit 1. Jänner 2012 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
