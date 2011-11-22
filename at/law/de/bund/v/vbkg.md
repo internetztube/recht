@@ -27,7 +27,7 @@ language_status: "official"
 § 2. Zentrale Verbindungsstelle nach Art. 3 lit. d der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz ist die Bundesministerin für soziale Sicherheit, Generationen und Konsumentenschutz.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40081257","since":"2006-12-29"} -->
+<!-- {"label":"§ 3","id":"NOR40132537","since":"2011-11-22","amended_by":"BGBl. I Nr. 102/2011"} -->
 
 **Zuständige Behörden**
 § 3. (1) Zuständige Behörden nach Art. 3 lit. c der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz sind
@@ -36,16 +36,17 @@ language_status: "official"
 - 3. die Bundeswettbewerbsbehörde für die Vorschriften zur Umsetzung der im Anhang unter Z 3 angeführten Richtlinien,
 - 4. die Kommunikationsbehörde Austria („KommAustria“) und der Bundeskommunikationssenat für die Vorschriften zur Umsetzung der im Anhang unter Z 4 angeführten Richtlinie und
 - 5. das Bundesamt für Sicherheit im Gesundheitswesen für die Vorschriften zur Umsetzung der im Anhang unter Z 5 angeführten Richtlinie.
+- 6. Die in § 113 Abs. 2 des Telekommunikationsgesetzes 2003 – TKG 2003, BGBl. I Nr. 70/2003, genannten Fernmeldebüros für die Vorschrift zur Umsetzung der im Anhang unter Z 6 angeführten Richtlinie, wobei die Zuständigkeitsbestimmung des § 113 Abs. 3 TKG 2003 sinngemäß anzuwenden ist.
 (2) Wenn für einen vermuteten innergemeinschaftlichen Verstoß im Sinn des Art. 3 lit. b der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz nach Abs. 1 mehrere Behörden zuständig sind, haben diese einander über ihre Tätigkeit zu unterrichten und ihre weitere Vorgangsweise abzustimmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40081258","since":"2006-12-29"} -->
+<!-- {"label":"§ 4","id":"NOR40132538","since":"2011-11-22","amended_by":"BGBl. I Nr. 102/2011"} -->
 
 **2. Abschnitt**
 **Tätigkeit der zuständigen Behörde**
 **Ausübung der Befugnisse**
 § 4. (1) Die zuständige Behörde übt die ihr zukommenden Befugnisse nach den Bestimmungen dieses Abschnitts aus.
-(2) Die Bestimmungen dieses und des 4. Abschnitts gelten nicht für die in § 3 Abs. 1 Z 4 genannten Behörden.
+(2) Die Bestimmungen dieses und des 4. Abschnitts gelten nicht für die in § 3 Abs. 1 Z 4 und Z 6 genannten Behörden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40081259","since":"2006-12-29"} -->
@@ -144,7 +145,7 @@ language_status: "official"
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40081270","since":"2006-12-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40132539","since":"2011-11-22","amended_by":"BGBl. I Nr. 102/2011"} -->
 
 **Anhang**
 Richtlinien und Verordnungen nach § 3:
@@ -171,3 +172,5 @@ Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und
 Art. 10 – 21 der Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17. Oktober 1989, S. 23, zuletzt geändert durch die Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30. Juli 1997, S. 60.
 **5.**
 Art. 86 – 100 der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel, ABl. Nr. L 311 vom 28. November 2001, S. 67, zuletzt geändert durch die Richtlinie 2004/27/EG, ABl. Nr. L 136 vom 30. April 2004, S. 34.
+**6.**
+Art 13 der Richtlinie 2002/58/EG über die Verarbeitung personenbezogener Daten und den Schutz der Privatsphäre in der elektronischen Kommunikation (Datenschutzrichtlinie für elektronische Kommunikation, ABl. Nr. L 201 vom 31.7.2002, S. 37).
