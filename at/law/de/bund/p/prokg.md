@@ -181,12 +181,27 @@ language_status: "official"
 § 15. Die Rechtsanwaltsprüfung ist entsprechend den Bestimmungen des Rechtsanwaltsprüfungsgesetzes (RAPG), BGBl. Nr. 556/1985, abzulegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40100761","since":"2009-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40132319","since":"2011-11-22","amended_by":"BGBl. II Nr. 101/2011"} -->
 
 **5. Abschnitt**
 **Dienst- und besoldungsrechtliche Bestimmungen**
 **Allgemeines**
-§ 16. Für die Finanzprokuratur gelten die dienstrechtlichen und besoldungsrechtlichen Bestimmungen für die Bediensteten des Bundes (insbesondere BDG 1979, Gehaltsgesetz 1956 [GehG], BGBl. Nr. 54, Vertragsbedienstetengesetz 1948 [VBG], BGBl. Nr. 86) insoweit, als dieses Gesetz nichts anderes bestimmt.
+§ 16. (1) Für die Finanzprokuratur gelten die dienstrechtlichen und besoldungsrechtlichen Bestimmungen für die Bediensteten des Bundes (insbesondere BDG 1979, Gehaltsgesetz 1956 [GehG], BGBl. Nr. 54, Vertragsbedienstetengesetz 1948 [VBG], BGBl. Nr. 86) insoweit, als dieses Gesetz nichts anderes bestimmt.
+(2) Das Gehalt der Prokuraturanwälte nach § 11 Abs. 2 wird durch die Gehaltsstufe bestimmt und beträgt in der
+| Gehaltsstufe | Euro |
+| 1 | 3.893,90 |
+| 2 | 4.435,50 |
+| 3 | 4.927,50 |
+| 4 | 5.419,60 |
+| 5 | 5.972,90 |
+| 6 | 6.526,20 |
+| 7 | 7.079,70 |
+| 8 | 7.586,90 |
+Dem Präsidenten der Finanzprokuratur gebührt ein Fixgehalt der Funktionsgruppe 9 der Verwendungsgruppe A1 gemäß § 31 GehG.
+(3) Für die Gehaltsstufe und die Vorrückungen gilt § 8 Abs. 1 GehG bzw. § 19 VBG mit der Maßgabe, dass für die Vorrückungen von der Gehaltsstufe 1 in die Gehaltsstufe 2 ein Zeitraum von elf Jahren, im Übrigen an Stelle des zweijährigen Zeitraumes ein 4-jähriger Zeitraum erforderlich ist.
+(4) Dem Leitenden Prokuraturanwalt gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 250 Euro, allen Prokuraturanwälten eine Aufwandsentschädigung in Höhe von 45,10 Euro.
+(5) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Sonstige Zulagen sind ebenfalls nicht vorgesehen. Ändert sich das Fixgehalt der Funktionsgruppe 7 der Verwendungsgruppe A1 gemäß § 31 Abs. 2 Z 1 lit. a GehG, so ändern sich die in der Tabelle in Abs. 2 angeführten Beträge im selben Verhältnis.
+(6) Die juristischen Bediensteten im Anwaltsdienst, die nicht die Erfordernisse des § 11 erfüllen und noch nicht zum Prokuraturanwalt ernannt sind, sowie sämtliche nicht juristischen Bediensteten der Finanzprokuratur sind nach dem Besoldungsschema des allgemeinen Verwaltungsdienstes (GehG bzw. VBG) zu entlohnen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40100762","since":"2009-01-01"} -->
@@ -239,11 +254,12 @@ language_status: "official"
 § 22. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40100768","since":"2008-08-09"} -->
+<!-- {"label":"§ 23","id":"NOR40132320","since":"2011-11-22","amended_by":"BGBl. II Nr. 101/2011"} -->
 
 **Übergangsbestimmungen**
 § 23. (1) Sämtliche im Anwaltsdienst der Finanzprokuratur stehenden Bediensteten, die mit Inkrafttreten dieses Bundesgesetzes sowohl die gesetzlich oder vertraglich vorgesehene Prokuratur- als auch die Rechtsanwaltsprüfung erfolgreich absolviert haben, haben ab diesem Zeitpunkt die Stellung und Funktion eines Prokuraturanwaltes. Aus der Gesamtheit der Prokuraturanwälte sind die erforderliche Anzahl von Leitenden Prokuraturanwälten und ein dem Präsidium zuzuteilender Prokuraturanwalt zu bestellen. Dem bestellten Präsidenten kommt weiterhin diese Funktion zu.
 (2) Soweit die Besetzung von Funktionen den Bestimmungen des Ausschreibungsgesetzes unterliegt, ist die Ausschreibung so zeitgerecht vorzunehmen, dass eine Besetzung jedenfalls zum Zeitpunkt des Inkrafttretens des Gesetzes erfolgen kann.
+(3) Ein Bediensteter im Sinne des Abs. 1 kann durch schriftliche Erklärung seine Überleitung in die Besoldung nach § 16 frühestens mit Wirksamkeit zum 1. Jänner 2012 bewirken. Eine solche schriftliche Erklärung kann rechtswirksam frühestens am 1. Dezember 2011 und spätestens am 29. Feber 2012 abgegeben werden. Sie ist rechtsunwirksam, wenn ihr der Bedienstete eine Bedingung beigefügt hat. Die Überleitung wird mit dem Monatsersten wirksam, der der Abgabe der Erklärung folgt.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40100769","since":"2009-01-01"} -->
