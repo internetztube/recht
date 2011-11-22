@@ -589,7 +589,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (4) Bei der Beurteilung von behaupteten Verletzungen der werberechtlichen Bestimmungen der §§ 34, 37 bis 42 und 46 AMD-G sowie des 3. Abschnitts des ORF-Gesetzes ist auf die Spruchpraxis allgemein anerkannter unabhängiger Selbstregulierungseinrichtungen Bedacht zu nehmen. Als allgemein anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40119428","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40132541","since":"2011-11-22","amended_by":"BGBl. I Nr. 102/2011"} -->
 
 **Großverfahren**
 § 40. (1) Sind an einem Verfahren vor einer der in § 39 Abs. 1 genannten Regulierungsbehörden voraussichtlich mehr als 100 Personen beteiligt, so kann die Behörde die Einleitung des Verfahrens durch Edikt kundmachen.
@@ -598,11 +598,11 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 - 1. die Beschreibung des Verfahrensgegenstandes;
 - 2. die Frist gemäß Abs. 2;
 - 3. den Hinweis auf die Rechtsfolgen des Abs. 2;
-- 4. gegebenenfalls den Hinweis, dass das Verfahren unter Zuhilfenahme von elektronischen Kommunikationswegen geführt wird und somit sämtliche Kundmachungen und Zustellungen im Verfahren durch Edikt auf der Website der Regulierungsbehörde vorgenommen werden;
+- 4. gegebenenfalls den Hinweis, dass das Verfahren unter Zuhilfenahme von elektronischen Kommunikationswegen geführt wird und Kundmachungen und Zustellungen im Verfahren durch Edikt auf der Website der Regulierungsbehörde vorgenommen werden können;
 - 5. gegebenenfalls den Hinweis, dass die Regulierungsbehörde den Parteien Akteneinsicht auch elektronisch gewähren kann.
 (4) Die Regulierungsbehörde kann eine mündliche Verhandlung durch Edikt anberaumen, wenn die Einleitung des Verfahrens mit Edikt kundgemacht worden ist oder gleichzeitig kundgemacht wird. Es gelten die Rechtsfolgen des § 42 Abs. 1 AVG. § 44e Abs. 1 und 2 AVG sind anzuwenden.
 (5) Das Edikt zur Verfahrenseinleitung sowie das Edikt zur Anberaumung einer mündlichen Verhandlung sind auf der Website der Regulierungsbehörde kundzumachen.
-(6) Wurde die Einleitung eines Verfahrens mit Edikt kundgemacht, können sämtliche Kundmachungen und Zustellungen im Verfahren durch Edikt auf der Website der Regulierungsbehörde vorgenommen werden.
+(6) Wurde die Einleitung eines Verfahrens mit Edikt kundgemacht, können Kundmachungen und Zustellungen im Verfahren durch Edikt auf der Website der Regulierungsbehörde vorgenommen werden. § 44f AVG ist sinngemäß anzuwenden.
 (7) Die Verfahren können unter Zuhilfenahme von elektronischen Kommunikationswegen geführt werden.
 (8) Die Regulierungsbehörde kann die Akteneinsicht auch elektronisch gewähren.
 
@@ -625,7 +625,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40124483","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 44","id":"NOR40132542","since":"2011-11-22","amended_by":"BGBl. I Nr. 102/2011"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -651,6 +651,7 @@ entfallen.
 (13) (Verfassungsbestimmung) § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 tritt mit 1. Oktober 2010 in Kraft.
 (14) § 17 Abs. 3, § 34a samt Überschrift sowie die Überschrift des § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Jänner 2011 in Kraft.
 (15) Die Überschrift zu § 33 und § 33 Abs. 3a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(15) (Anm.: richtig: (16)) § 17a samt Überschrift und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2011 treten mit 26. Mai 2011 in Kraft. § 17a Abs. 3 Z 3 findet auf Geschäftsführer Anwendung, die nach dem 26. Mai 2011 bestellt werden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40119411","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
