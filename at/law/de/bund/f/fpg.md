@@ -1176,10 +1176,50 @@ kann die Schubhaft wegen desselben Sachverhalts innerhalb eines Zeitraumes von e
 (4) Sofern die Anhaltung noch andauert, hat der unabhängige Verwaltungssenat jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Schubhaft maßgeblichen Voraussetzungen vorliegen. Im Übrigen hat er im Rahmen der geltend gemachten Beschwerdepunkte zu entscheiden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40128978","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 84","id":"NOR40128865","since":"2011-12-01"} -->
 
-**10. Hauptstück**
-(Anm.: Die Überschrift des 10. Hauptstückes sowie die §§ 84 bis 86 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 treten mit 1. Dezember 2011 in Kraft; vgl. § 126 Abs. 9.)
+**10. Hauptstück:**
+**Rechtsberatung**
+**Rechtsberatung bei Rückkehrentscheidungen und Rückkehrverboten**
+§ 84. (1) In einem Verfahren zur Erlassung einer Rückkehrentscheidung oder eines Rückkehrverbotes, ist einem Fremden kostenlos ein Rechtsberater amtswegig zur Seite zu stellen.
+(2) Rechtsberater haben den Fremden in Verfahren gemäß §§ 52 und 54 zu beraten oder auf sein Ersuchen zu vertreten, soweit nicht die Zuziehung eines Rechtsanwaltes gesetzlich vorgeschrieben ist, sowie bei der Beischaffung eines Dolmetschers zu unterstützen. Rechtsberater sind berechtigt und auf Verlangen des Fremden verpflichtet, an allen Verfahrenshandlungen, die der Wahrung des Parteiengehörs dienen, teilzunehmen und haben an der Führung des Verfahrens so mitzuwirken, dass es zu keiner unnötigen Verzögerung kommt. § 7 AVG gilt.
+(3) Die Rechtsberatung hat ausschließlich in den Amtsräumen der Behörde stattzufinden, es sei denn der Fremde ist in Schub-, Straf- oder Untersuchungshaft angehalten; diesfalls hat die Rechtsberatung am Aufenthaltsort des Fremden stattzufinden.
+(4) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der Rechtsberatung betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die Rechtsberatung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenen Fremden. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR40128866","since":"2011-12-01"} -->
+
+**Rechtsberatung bei Abschiebung, Schubhaft, gelinderem Mittel und sonstiger Befehls- und Zwangsgewalt**
+§ 85. (1) Bei Abschiebung, Schubhaft, gelinderem Mittel oder sonstiger Befehls- und Zwangsgewalt, ist einem Fremden kostenlos ein Rechtsberater amtswegig bei der Behörde zur Seite zu stellen.
+(2) Rechtsberater haben den Fremden bei Maßnahmen zur Aufenthaltsbeendigung zu beraten oder auf sein Ersuchen zu vertreten, soweit nicht die Zuziehung eines Rechtsanwaltes gesetzlich vorgeschrieben ist, sowie bei der Beischaffung eines Dolmetschers. Rechtsberater sind berechtigt und auf Verlangen des Fremden verpflichtet, an allen Verfahrenshandlungen, die der Wahrung des Parteiengehörs dienen, teilzunehmen und haben an der Führung des Verfahrens so mitzuwirken, dass es zu keiner unnötigen Verzögerung kommt. § 7 AVG gilt.
+(3) Die Rechtsberatung hat ausschließlich in den Amtsräumen der Behörde stattzufinden, es sei denn der Fremde ist in Schub-, Straf- oder Untersuchungshaft angehalten; diesfalls hat die Rechtsberatung am Aufenthaltsort des Fremden stattzufinden.
+(4) Der Bundesminister für Inneres verordnet die Höhe der Entschädigung der Rechtsberater für den Zeit- und Arbeitsaufwand. Ist eine juristische Person mit der Rechtsberatung betraut, verordnet der Bundesminister für Inneres die Höhe der Entschädigung für den Zeit- und Arbeitsaufwand für die Rechtsberatung einschließlich der Dolmetschkosten in Form von Pauschalbeträgen pro beratenem Fremden. Die Entschädigung hat sich am zuvor eingeholten Angebot der betrauten juristischen Person zu orientieren.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR40128867","since":"2011-12-01"} -->
+
+**Anforderungsprofil für Rechtsberater und für juristische Personen**
+§ 86. (1) Rechtsberater haben nachzuweisen:
+- 1. den erfolgreichen Abschluss eines rechtswissenschaftlichen Studiums,
+- 2. den erfolgreichen Abschluss eines Studiums mit vierjähriger Mindestdauer, einschließlich einer dreijährigen durchgehenden Tätigkeit im Bereich des Fremdenrechts oder
+- 3. eine mindestens fünfjährige durchgehende Tätigkeit im Bereich des Fremdenrechts.
+(2) Rechtsberater sind unabhängig und haben ihre Aufgaben weisungsfrei wahrzunehmen. Sie haben ihre Beratungstätigkeit objektiv und nach bestem Wissen durchzuführen und sind in Wahrnehmung ihrer Aufgaben zur Amtsverschwiegenheit verpflichtet.
+(3) Ein Rechtsberater hat während der Dauer seines Vertragsverhältnisses Gewähr für seine Verlässlichkeit zu bieten und sich jeglichen Verhaltens zu enthalten, das geeignet ist
+- 1. die gewissenhafte Wahrnehmung seiner Aufgaben hintanzuhalten,
+- 2. den Eindruck einer seinen Aufgaben widersprechenden Wahrnehmung seiner Pflichten zu erwecken oder
+- 3. die Amtsverschwiegenheit zu gefährden.
+(4) Die Auswahl der Rechtsberater gemäß §§ 84 und 85 obliegt dem Bundesminister für Inneres.
+(5) Die Dauer des jeweiligen Rechtsberatungsverhältnisses richtet sich nach dem mit dem Bundesminister für Inneres abzuschließenden Vertrag. Eine Wiederbestellung als Rechtsberater begründet kein unbefristetes Vertragsverhältnis. Begeht ein Rechtsberater wiederholt und beharrlich Verletzungen seiner Pflichten, kann sein Vertrag mit sofortiger Wirkung gekündigt werden.
+(6) Der Bundesminister für Inneres kann auch juristische Personen mit der Besorgung der Rechtsberatung gemäß §§ 84 und 85 betrauen.
+(7) Die Betrauung ist nur zulässig, wenn die juristische Person insbesondere
+- 1. über eine ausreichende Anzahl an Rechtsberatern zur flächendeckenden Rechtsberatung im Bundesgebiet verfügt,
+- 2. auf eine ausreichende Anzahl an Dolmetschern zur Unterstützung der Rechtsberatung zugreifen kann,
+- 3. regelmäßige Fortbildungsmaßnahmen für die von ihr beschäftigten Rechtsberater gewährleistet.
+- 4. über die notwendigen Geld- und Sachmittel verfügt, die eine flächendeckende Rechtsberatung und Dolmetschleistung im Bundesgebiet sicherstellen und
+- 5. über die organisatorischen Möglichkeiten verfügt, die notwendig sind, ein Rechtsberatungssystem zu administrieren.
+Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen für eine ordnungsgemäße Erfüllung ihrer Aufgaben Gewähr bieten, insbesondere auf Grund ihrer entsprechenden Tätigkeitsfelder sowie ihrer finanziellen und wirtschaftlichen Leistungsfähigkeit.
+(8) Die juristische Person hat nur solche Rechtsberater zu beschäftigen, die die Voraussetzungen gemäß Abs. 1, 2 und 3 erfüllen und ist ihre Anstellung unverzüglich an die, die juristische Person betrauende Stelle zu melden.
+(9) Der Bundesminister für Inneres kann die Betrauung einzelner juristischer Personen mit sofortiger Wirkung aufheben und die damit erteilten Befugnisse widerrufen, wenn die juristische Person eine Voraussetzung gemäß Abs. 7 nicht mehr erfüllt oder ein von ihr mit der Durchführung der Rechtsberatung Beauftragter wiederholte und beharrliche Pflichtverletzungen begeht. In diesen Fällen stehen der juristischen Person keinerlei Ansprüche gegen den Bund zu, die über die Entschädigung für abgeschlossene Beratungen hinausgehen.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40112543","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
