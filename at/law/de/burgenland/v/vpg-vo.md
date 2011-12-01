@@ -13,26 +13,27 @@ language_status: "official"
 # Burgenländische Vergabe-Pauschalgebührenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010483","since":"2010-08-04","amended_by":"LGBl. Nr. 44/2010"} -->
+<!-- {"label":"§ 1","id":"LBG40012767","since":"2011-12-01","amended_by":"LGBl. Nr. 62/2011"} -->
 
+**§ 1**
 **Gebührensätze**
-§ 1. (1) Für Anträge auf Nachprüfung gemäß § 3 Abs. 1, auf Feststellung gemäß § 12 Abs. 1 und 2 oder auf Erlassung einer einstweiligen Verfügung gemäß § 8 Abs. 1 Bgld. VergRSG, hat die Antragstellerin oder der Antragsteller nach Maßgabe der folgenden Bestimmungen jeweils eine Pauschalgebühr zu entrichten:
-| Direktvergaben | 208 € |
-| Direkte Zuschlagserteilungen im Oberschwellenbereich | 623 € |
-| Direkte Zuschlagserteilungen im Unterschwellenbereich | 311 € |
+(1) Für Anträge auf Nachprüfung gemäß § 3 Abs. 1, auf Feststellung gemäß § 12 Abs. 1 und 2 oder auf Erlassung einer einstweiligen Verfügung gemäß § 8 Abs. 1 Bgld. VergRSG, hat die Antragstellerin oder der Antragsteller nach Maßgabe der folgenden Bestimmungen jeweils eine Pauschalgebühr zu entrichten:
+| Direktvergaben | 219 € |
+| Direkte Zuschlagserteilungen im Oberschwellenbereich | 657 € |
+| Direkte Zuschlagserteilungen im Unterschwellenbereich | 328 € |
 | Verhandlungsverfahren ohne vorherige Bekanntmachung im Unterschwellenbereich |
-| Bauaufträge | 415 € |
-| Liefer- und Dienstleistungsaufträge | 311 € |
-| Geistige Dienstleistungen | 363 € |
+| Bauaufträge | 438 € |
+| Liefer- und Dienstleistungsaufträge | 328 € |
+| Geistige Dienstleistungen | 383 € |
 | Nicht offene Verfahren ohne vorherige Bekanntmachung im Unterschwellenbereich |
-| Bauaufträge | 623 € |
-| Liefer- und Dienstleistungsaufträge | 363 € |
+| Bauaufträge | 657 € |
+| Liefer- und Dienstleistungsaufträge | 383 € |
 | Sonstige Verfahren im Unterschwellenbereich |
-| Bauaufträge | 2 594 € |
-| Liefer- und Dienstleistungsaufträge | 830 € |
+| Bauaufträge | 2 736 € |
+| Liefer- und Dienstleistungsaufträge | 875 € |
 | Sonstige Verfahren im Oberschwellenbereich |
-| Bauaufträge | 5 188 € |
-| Liefer- und Dienstleistungsaufträge | 1 660 € |
+| Bauaufträge | 5 472 € |
+| Liefer- und Dienstleistungsaufträge | 1 751 € |
 (2) Die von der Antragstellerin oder vom Antragsteller für den Antrag auf Erlassung einer einstweiligen Verfügung zu entrichtende Pauschalgebühr beträgt 50 % der jeweils im Abs. 1 angeführten Gebühr.
 (3) Werden im Rahmen desselben Vergabeverfahrens mehrere unterschiedliche Schritte der Auftraggeberin oder des Auftraggebers von derselben Unternehmerin oder demselben Unternehmer jeweils gesondert mit unterschiedlichen Nachprüfungs- oder Feststellungsanträgen angefochten, so ist nur der erste Nachprüfungs- oder Feststellungsantrag gemäß Abs. 1 voll zu vergebühren. Für jeden weiteren Nachprüfungs- oder Feststellungsantrag beträgt die Pauschalgebühr 80 % der jeweils in Abs. 1 angeführten Gebühr.
 (4) Bezieht sich ein Antrag im Sinne des Abs. 1 lediglich auf die Vergabe eines Loses, dessen geschätzter Auftragswert den jeweiligen Oberschwellenwert, nicht erreicht, so ist lediglich die Pauschalgebühr für das dem Los entsprechende Vergabeverfahren im Unterschwellenbereich zu entrichten.
@@ -49,10 +50,11 @@ language_status: "official"
 (2) Die über die Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind durch den Unabhängigen Verwaltungssenat nach Maßgabe der vorhandenen technischorganisatorischen Voraussetzungen festzulegen und entsprechend bekannt zu geben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40010484","since":"2010-08-04","amended_by":"LGBl. Nr. 44/2010"} -->
+<!-- {"label":"§ 3","id":"LBG40012768","since":"2011-12-01","amended_by":"LGBl. Nr. 62/2011"} -->
 
 **§ 3**
 **In-Kraft-Treten, Außer-Kraft-Treten**
 (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit In-Kraft-Treten dieser Verordnung LGBl. Nr. 31/2007 tritt die Bgld. Pauschalgebührenverordnung, LGBl. Nr. 52/2003, außer Kraft.
 (3) § 1 Abs. 1 und Abs. 5 bis 7 in der Fassung der Verordnung LGBl. Nr. 44/2010 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 62/2011 tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
