@@ -200,8 +200,8 @@ und örtlich für ganz Wien zuständig.
 (2) § 4 Abs. 2 Z 5 in der Fassung der Verordnung BGBl. II Nr. 204/2008 tritt mit 10. November 2008 in Kraft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40132104","since":"2011-10-01","amended_by":"BGBl. II Nr. 319/2011"} -->
+<!-- {"label":"§ 12","id":"NOR40133577","since":"2011-12-01","amended_by":"BGBl. II Nr. 396/2011"} -->
 
 § 12. (1) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 319/2011 tritt hinsichtlich des neuen Inhaltes der lit. f und g sowie hinsichtlich der neuen Bezeichnung ab der lit. h mit 11. Oktober 2011 in Kraft.
-(2) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 319/2011 tritt hinsichtlich des neuen Inhaltes der lit. j und k mit 1. Jänner 2012 in Kraft.
+(2) § 3 Z 6 lit. j und k in der Fassung der Verordnung BGBl. II Nr. 396/2011 tritt mit 1. Jänner 2012 in Kraft.
 (3) § 3 Z 3 in der Fassung der Verordnung BGBl. II Nr. 319/2011 tritt mit 1. Juni 2012 in Kraft.
