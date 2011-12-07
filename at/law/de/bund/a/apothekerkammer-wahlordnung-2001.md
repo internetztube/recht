@@ -191,21 +191,21 @@ language_status: "official"
 (5) Gegen die Entscheidung der Hauptwahlkommission über die Zulassung des Wahlvorschlages ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40024125","since":"2001-09-12"} -->
+<!-- {"label":"§ 19","id":"NOR40133640","since":"2011-12-07","amended_by":"BGBl. II Nr. 403/2011"} -->
 
 **Verlautbarung der Wahlvorschläge**
 § 19. (1) Wird kein Wahlvorschlag überreicht oder reicht der einzige Wahlvorschlag nicht aus, um den Kammervorstand und die Delegiertenversammlung der Apothekerkammer vollständig zu besetzen, so hat die Hauptwahlkommission das Wahlverfahren unverzüglich von neuem einzuleiten und die Wahl neuerlich auszuschreiben.
-(2) Liegt nach Ablauf der Einreichungsfrist in einem Wahlkreis für einen Wahlkörper nur ein zugelassener Wahlvorschlag vor, so hat das weitere Abstimmungsverfahren hinsichtlich des betreffenden Wahlkörpers in diesem Wahlkreis zu entfallen. Die Hauptwahlkommission hat von diesem Wahlvorschlag so viele Bewerber als Mitglieder des Kammervorstandes und der Delegiertenversammlung in der Reihenfolge des Wahlvorschlages als gewählt zu erklären, als Mandate zu vergeben sind. Ihre Namen sind mit dem Hinweis zu verlautbaren, dass das weitere Wahlverfahren für den betreffenden Wahlkörper im betreffenden Wahlkreis entfällt.
-(3) Liegen zwei oder mehrere zugelassene Wahlvorschläge vor, so sind diese von der Hauptwahlkommission spätestens sieben Wochen vor dem Wahltag kundzumachen. Die Reihenfolge der Wahlvorschläge in der Verlautbarung richtet sich nach der Anzahl der Mandate der wahlwerbenden Gruppen bei der letzten Wahl des Vorstandes und der Delegiertenversammlung im jeweiligen Wahlkreis. Bei gleicher Mandatszahl entscheidet die bei der letzten Wahl im Wahlkreis für die wahlwerbende Gruppe ermittelte Zahl der abgegebenen Stimmen. Wahlwerbende Gruppen, welche im Kammervorstand bzw. in der Delegiertenversammlung im Wahlkreis bisher nicht vertreten waren, werden nach den anderen wahlwerbenden Gruppen entsprechend dem Zeitpunkt des Einlangens des Wahlvorschlages gereiht.
-(4) Die zugelassenen Wahlvorschläge sind während der letzten zehn Tage vor dem Wahltag an den in der Wahlkundmachung bezeichneten Stellen zur Einsichtnahme aufzulegen.
+(2) Die zugelassenen Wahlvorschläge sind von der Hauptwahlkommission spätestens sieben Wochen vor dem Wahltag kundzumachen. Die Reihenfolge der Wahlvorschläge in der Verlautbarung richtet sich nach der Anzahl der Mandate der wahlwerbenden Gruppen bei der letzten Wahl des Vorstandes und der Delegiertenversammlung im jeweiligen Wahlkreis. Bei gleicher Mandatszahl entscheidet die bei der letzten Wahl im Wahlkreis für die wahlwerbende Gruppe ermittelte Zahl der abgegebenen Stimmen. Wahlwerbende Gruppen, welche im Kammervorstand bzw. in der Delegiertenversammlung im Wahlkreis bisher nicht vertreten waren, werden nach den anderen wahlwerbenden Gruppen entsprechend dem Zeitpunkt des Einlangens des Wahlvorschlages gereiht.
+(3) Die zugelassenen Wahlvorschläge sind während der letzten zehn Tage vor dem Wahltag an den in der Wahlkundmachung bezeichneten Stellen zur Einsichtnahme aufzulegen.
+(4) (Anm.: aufgehoben durch BGBl. II Nr. 403/2011)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40024126","since":"2001-09-12"} -->
+<!-- {"label":"§ 20","id":"NOR40133641","since":"2011-12-07","amended_by":"BGBl. II Nr. 403/2011"} -->
 
 **Amtliche Stimmzettel**
 § 20. (1) Die Wahl der Mitglieder des Kammervorstandes und der Delegiertenversammlung hat mittels amtlicher Stimmzettel nach dem Muster der Anlage 2 zu erfolgen. Für die beiden Wahlkörper sind einheitlich für das gesamte Bundesgebiet verschiedenfarbige Stimmzettel herzustellen.
-(2) Der amtliche Stimmzettel hat die Bezeichnungen der wahlwerbenden Gruppen einschließlich allfälliger Kurzbezeichnungen in der Reihenfolge, in der ihre Wahlvorschläge kundgemacht wurden (§ 19 Abs. 3), zu enthalten.
-(3) Es sind undurchsichtige Wahlkuverts nach dem Muster in Anlage 3 (Anm.: Anlage 3 nicht darstellbar) zu verwenden. Sie sind je nach Wahlkörper verschiedenfarbig zu gestalten.
+(2) Der amtliche Stimmzettel hat die Bezeichnungen der wahlwerbenden Gruppen einschließlich allfälliger Kurzbezeichnungen in der Reihenfolge, in der ihre Wahlvorschläge kundgemacht wurden (§ 19 Abs. 2), zu enthalten.
+(3) Es sind undurchsichtige Wahlkuverts nach dem Muster in Anlage 3 zu verwenden. Sie sind je nach Wahlkörper verschiedenfarbig zu gestalten.
 (4) Die amtlichen Stimmzettel und Wahlkuverts dürfen nur auf Anordnung der Hauptwahlkommission hergestellt werden.
 
 ## § 21
@@ -318,15 +318,16 @@ Z 3 nicht übereinstimmt.
 (6) Der Wahlakt der Kreiswahlkommission ist unverzüglich, spätestens jedoch drei Werktage nach dem Wahltag, der Hauptwahlkommission zu übermitteln. Hiemit endet die Tätigkeit der Kreiswahlkommission.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40024135","since":"2001-09-12"} -->
+<!-- {"label":"§ 29","id":"NOR40133642","since":"2011-12-07","amended_by":"BGBl. II Nr. 403/2011"} -->
 
 **Ermittlungsverfahren**
 § 29. (1) Die Hauptwahlkommission hat auf Grund der ihr von den Kreiswahlkommissionen übermittelten Wahlakten die Wahlergebnisse in den Wahlkreisen zu überprüfen, etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu berichtigen und die auf die einzelnen Wahlvorschläge entfallenden Mandate zu ermitteln.
 (2) Die Hauptwahlkommission hat in einem ersten Ermittlungsverfahren die auf die einzelnen wahlwerbenden Gruppen im Kammervorstand entfallenden Mandate zu ermitteln. In einem zweiten Ermittlungsvorgang sind die auf die einzelnen wahlwerbenden Gruppen entfallenden Mandate in der Delegiertenversammlung zu ermitteln.
 (3) Die in den Wahlkreisen zu vergebenden Mandate werden auf die Wahlvorschläge auf Grund der Wahlzahl verteilt. Die Wahlzahl wird gefunden, indem die für die einzelnen Wahlvorschläge abgegebenen Stimmensummen, nach ihrer Größe geordnet, nebeneinandergeschrieben werden. Unter jeder Summe wird die Hälfte, darunter das Drittel, das Viertel und nach Bedarf noch weiterfolgende Teilzahlen geschrieben. Als Wahlzahl gilt bei bloß einem zu vergebendem Mandat die größte, bei zwei zu vergebenden Mandaten die zweitgrößte, bei drei die drittgrößte usw. Zahl der so angeschriebenen Zahlen. Die Wahlzahl ist auf drei Dezimalzahlen zu errechnen.
 (4) Jede wahlwerbende Gruppe erhält so viele Mandate, als die Wahlzahl in ihrer Stimmensumme enthalten ist. Wenn nach dieser Berechnung zwei oder mehrere wahlwerbende Gruppen den gleichen Anspruch haben, entscheidet das Los. Die auf eine wahlwerbende Gruppe entfallenden Mandate sind den einzelnen Wahlwerbern nach der Reihenfolge der Nennung im Wahlvorschlag zuzuweisen.
+(4a) In einem Wahlkreis, in dem für einen Wahlkörper nur ein zugelassener Wahlvorschlag vorlag, sind so viele Bewerber als Mitglieder des Kammervorstandes und der Delegiertenversammlung in der Reihenfolge des Wahlvorschlages gewählt, als Mandate zu vergeben sind.
 (5) Die in einem Wahlvorschlag den in den Kammervorstand und in die Delegiertenversammlung gewählten Mandataren folgenden Wahlwerber sind in der im Wahlvorschlag angeführten Reihenfolge Ersatzdelegierte für den Fall, dass ein Mandat im selben Wahlvorschlag frei wird.
-(6) Die Hauptwahlkommission hat hierauf die gemäß Abs. 4 ermittelten Bewerber als gewählt zu erklären. Ihre Namen sind, nach Wahlkörpern sowie nach Kammervorstand und Delegiertenversammlung getrennt, in der Österreichischen Apotheker-Zeitung zu verlautbaren. Ebenso sind die Namen der gemäß § 34 Abs. 2 Apothekerkammergesetz wahlberechtigten Ersatzdelegierten kundzumachen.
+(6) Die Hauptwahlkommission hat hierauf die gemäß Abs. 4 und Abs. 4a ermittelten Bewerber als gewählt zu erklären. Ihre Namen sind, nach Wahlkörpern sowie nach Kammervorstand und Delegiertenversammlung getrennt, in der Österreichischen Apotheker-Zeitung zu verlautbaren. Ebenso sind die Namen der gemäß § 34 Abs. 2 Apothekerkammergesetz wahlberechtigten Ersatzdelegierten kundzumachen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40024136","since":"2001-09-12"} -->
