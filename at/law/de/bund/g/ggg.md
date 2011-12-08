@@ -874,7 +874,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 (Anm.: Z 3 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40130217","since":"2011-07-28","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"Art. 6","id":"NOR40133355","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **ARTIKEL VI**
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
@@ -948,7 +948,8 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
 - 42. § 2 Z 1 lit. c, § 7 Abs. 1 Z 1 und die Tarifpost 1 Z II in der Fassung des Budgetbegleitgesetzes 2011 treten mit 1. Juli 2011 in Kraft und sind auf Dolmetschleistungen anzuwenden, die nach dem 30. Juni 2011 erfolgen.
 - 43. §§ 6a und die Tarifpost 9 lit. d und e sowie die Anmerkungen 13 bis 17 zur Tarifpost 9 in der Fassung des Budgetbegleitgesetzes 2011 treten mit 7. Mai 2012 in Kraft. Mit dem Inkrafttreten der Tarifpost 9 lit. e in der Fassung des Budgetbegleitgesetzes 2011 tritt die Grundstücksdatenbankverordnung 2009 – GDBV 2009, BGBl. II Nr. 502/2008, außer Kraft. Diese Verordnung sowie § 6a sind noch auf Abfragen anzuwenden, die vor dem 7. Mai 2012 durchgeführt werden. § 26b Abs. 1, die Tarifpost 9 lit. d und e sowie die Anmerkungen 13 und 15 zur Tarifpost 9 sind auf alle Abfragen anzuwenden, die nach dem 6. Mai 2012 durchgeführt werden.
 - 44. § 31a ist auf die mit dem Budgetbegleitgesetz 2011 neu geschaffenen oder geänderten Gebührentatbestände und die in der Anmerkung 8 zur Tarifpost 7 angeführten Beträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung der zugrundeliegenden, geänderten oder neu eingeführten Beträge jeweils die für März 2009 verlautbarte Indexzahl des von der Bundesanstalt „Statistik Österreich“ veröffentlichten Verbraucherpreisindex 2000 ist.
-- 45. §§ 2 und 7 sowie die Tarifposten 10 und 14 jeweils in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. TP 10 Z I lit. b Z 13a ist auf Eintragungen anzuwenden, die nach dem 31. Juli 2011 erfolgen.
+- 45. §§ 2 und 7 sowie die Tarifposten 10 und 14 jeweils in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. TP 10 Z I lit. b Z 13a ist auf Eintragungen anzuwenden, die nach dem 31. Juli 2011 erfolgen. § 31a ist auf die mit dem Gesellschaftsrechts-Änderungsgesetz 2011, BGBl. I Nr. 53/2011, in den Tarifposten 10 I lit. b Z 13a und 14 Z 12 neu geschaffenen Gebührentatbestände mit der Maßgabe anzuwenden, dass die Neufestsetzung der Jahresgebühr nach Tarifpost 14 Z 12 jeweils erst mit 1. Jänner des der Neufestsetzung folgenden Kalenderjahres wirksam wird und Ausgangsgrundlage für die Neufestsetzung der Gebührenbeträge in den Tarifposten 10 I lit. b Z 13a und 14 Z 12 die für März 2009 veröffentlichte Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist, wobei deren erstmalige Neufestsetzung erst dann zu erfolgen hat, wenn ausgehend vom Basismonat März 2011 die Gebühren und Beträge dieses Bundesgesetzes neu festzusetzen sind.
+- 46. §§ 6a und 31a Abs. 1 sowie die Tarifposten 9, 10, 14 und 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 treten mit 1. Jänner 2012 in Kraft. Für die erste Neufestsetzung der Gebühren und Beträge dieses Bundesgesetzes nach § 31a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 ist – vorbehaltlich der Spezialregelung in Z 45 – die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 maßgeblich.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
