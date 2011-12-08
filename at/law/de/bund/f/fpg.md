@@ -138,14 +138,14 @@ den Vertretungsbehörden.
 (2) Hat der Fremde einen Wohnsitz im Bundesgebiet, richtet sich die örtliche Zuständigkeit im Ausland nach dem Aufenthalt des Fremden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40128820","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40133358","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Berufungen**
 § 9. (1) (Verfassungsbestimmung) Über Berufungen gegen Entscheidungen nach diesem Bundesgesetz entscheiden, sofern nicht anderes bestimmt ist,
 - 1. im Fall von EWR-Bürgern, Schweizer Bürgern und begünstigten Drittstaatsangehörigen die unabhängigen Verwaltungssenate in den Ländern und
 - 2. in allen anderen Fällen die Sicherheitsdirektionen in letzter Instanz.
 (1a) Über Berufungen gegen Rückkehrentscheidungen entscheiden die unabhängigen Verwaltungssenate in den Ländern. Wurde eine Rückkehrentscheidung gemäß §§ 52 iVm 53 Abs. 2 Z 2, 4, 5, 7 bis 9 oder Abs. 3 erlassen, hat der unabhängige Verwaltungssenat über die Berufung binnen drei Monaten zu entscheiden.
-(2) Gegen die Versagung, die Bewilligung und den Widerruf eines Durchsetzungsaufschubes ist eine Berufung nicht zulässig. Gegen die Anordnung der Schubhaft ist weder eine Vorstellung noch eine Berufung zulässig. Gegen die Versagung der Ausstellung einer Unbedenklichkeitsbescheinigung, einer Karte für Geduldete und einer Identitätskarte für Fremde sowie gegen den Entzug einer Karte für Geduldete und einer Identitätskarte für Fremde ist eine Berufung nicht zulässig.
+(2) Gegen die Versagung, die Bewilligung und den Widerruf eines Durchsetzungsaufschubes ist eine Berufung nicht zulässig. Gegen die Anordnung der Schubhaft ist weder eine Vorstellung noch eine Berufung zulässig. Gegen die Versagung der Ausstellung einer Unbedenklichkeitsbescheinigung und einer Identitätskarte für Fremde sowie gegen den Entzug einer Karte für Geduldete und einer Identitätskarte für Fremde ist eine Berufung nicht zulässig.
 (3) Gegen Entscheidungen über Anträge auf Erteilung von Einreisetiteln (§ 2 Abs. 1) an andere als begünstigte Drittstaatsangehörige (Abs. 4) ist eine Berufung nicht zulässig.
 (4) Über Berufungen gegen Entscheidungen über Anträge auf Erteilung von Einreisetiteln an begünstigte Drittstaatsangehörige durch Behörden gemäß § 8 ist jener unabhängige Verwaltungssenat zuständig, in dessen Sprengel sich der Wohnsitz oder beabsichtige Wohnsitz des Fremden befindet. Steht dieser Wohnsitz nicht fest, entscheidet der unabhängige Verwaltungssenat des Landes Wien.
 (5) Über Berufungen gegen sonstige Entscheidungen durch Behörden gemäß § 8 entscheidet der Bundesminister für Inneres. Dieser ist für diesen Bereich sachlich in Betracht kommende Oberbehörde.
@@ -1612,7 +1612,7 @@ begeht, ist vom Gericht mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahre
 § 119. Wer sich unter Berufung auf ein gemäß § 120 Abs. 2 erschlichenes Recht, soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung, Leistungen aus dem Titel der Sozialhilfe oder eines Bundes- oder Landesgesetzes, das die Grundversorgung nach Art. 15a B-VG, BGBl. I Nr. 80/2004 umsetzt, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40128882","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 120","id":"NOR40133359","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Rechtswidrige Einreise und rechtswidriger Aufenthalt**
 § 120. (1) Wer als Fremder nicht rechtmäßig in das Bundesgebiet einreist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 100 Euro bis zu 1 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen. Wer wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen. Als Tatort gilt der Ort der Betretung; bei Betretung in einem öffentlichen Beförderungsmittel die nächstgelegene Ausstiegsstelle, an der das Verlassen des öffentlichen Beförderungsmittels gemäß dem Fahrplan des Beförderungsunternehmers möglich ist.
@@ -1626,14 +1626,14 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 - 2. mit dem Vorsatz, das Verfahren zur Erlassung oder die Durchsetzung aufenthaltsbeendender Maßnahmen hintanzuhalten, einem Fremden den unbefugten Aufenthalt im Hoheitsgebiet eines Mitgliedstaates der Europäischen Union wissentlich erleichtert,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen.
 (4) Wer eine Tat nach Abs. 2 oder 3 begeht, obwohl er wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 5 000 Euro bis zu 15 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
-(5) Eine Verwaltungsübertretung gemäß Abs. 1 Z 2 liegt nicht vor,
+(5) Eine Verwaltungsübertretung gemäß Abs. 1a liegt nicht vor,
 - 1. wenn die Ausreise nur in ein Land möglich wäre, in das eine Abschiebung unzulässig (§ 50) ist;
 - 2. solange der Fremde geduldet ist (§ 46a),
 - 3. im Fall des Aufenthalts eines begünstigten Drittstaatsangehörigen ohne Visum,
 - 4. solange dem Fremden die persönliche Freiheit entzogen ist oder
 - 5. während der Frist für die freiwillige Ausreise gemäß §§ 55 oder 55a.
-(6) Eine Bestrafung gemäß Abs. 1 Z 2 schließt eine solche wegen der zugleich gemäß Abs. 1 Z 1 begangenen Verwaltungsübertretung aus.
-(7) Eine Verwaltungsübertretung nach Abs. 1 liegt nicht vor, wenn der Fremde einen Antrag auf internationalen Schutz gestellt hat und ihm der Status des Asylberechtigten oder subsidiär Schutzberechtigten zuerkannt wurde. Während des Asylverfahrens ist das Verwaltungsstrafverfahren unterbrochen.
+(6) Eine Bestrafung gemäß Abs. 1a schließt eine solche wegen der zugleich gemäß Abs. 1 begangenen Verwaltungsübertretung aus.
+(7) Eine Verwaltungsübertretung nach Abs. 1 oder 1a liegt nicht vor, wenn der Fremde einen Antrag auf internationalen Schutz gestellt hat und ihm der Status des Asylberechtigten oder subsidiär Schutzberechtigten zuerkannt wurde. Während des Asylverfahrens ist das Verwaltungsstrafverfahren unterbrochen.
 (8) Der Fremde, dem eine Tat nach Abs. 3 zu Gute kommt oder kommen sollte, ist wegen Anstiftung oder Beihilfe nicht strafbar.
 (9) Nach Abs. 3 ist nicht strafbar, wer die Tat in Bezug auf seinen Ehegatten, seinen eingetragenen Partner, seine Kinder oder seine Eltern begeht.
 (10) Der Versuch in den Fällen der Abs. 2 und 3 ist strafbar.
