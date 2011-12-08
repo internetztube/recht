@@ -66,13 +66,13 @@ zu beurteilen.
 (7) Kurzfristige Inlands- und Auslandsaufenthalte, insbesondere zu Besuchszwecken, unterbrechen nicht die anspruchsbegründende oder anspruchsbeendende Dauer eines Aufenthalts oder einer Niederlassung. Gleiches gilt für den Fall, dass der Fremde das Bundesgebiet in Folge einer nachträglich behobenen fremdenpolizeilichen Entscheidung verlassen hat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40128749","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40133356","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **2. Hauptstück**
 **Behördenzuständigkeiten**
 **Sachliche Zuständigkeit**
 § 3. (1) Behörde nach diesem Bundesgesetz ist der örtlich zuständige Landeshauptmann. Der Landeshauptmann kann, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit oder Sparsamkeit der Verwaltung gelegen ist, die Bezirksverwaltungsbehörden mit Verordnung ermächtigen, alle oder bestimmte Fälle in seinem Namen zu entscheiden.
-(2) Über Berufungen gegen die Entscheidungen des Landeshauptmannes entscheidet der Bundesminister für Inneres. Gegen Entscheidungen über Anträge auf Erteilung einer „Niederlassungsbewilligung – beschränkt“ gemäß § 44 Abs. 4 ist eine Berufung nicht zulässig.
+(2) Über Berufungen gegen die Entscheidungen des Landeshauptmannes entscheidet der Bundesminister für Inneres. Gegen Entscheidungen über Anträge auf Erteilung eines Aufenthaltstitels gemäß § 41a Abs. 10 oder § 43 Abs. 4 ist eine Berufung nicht zulässig.
 (3) Wird ein Antrag im Ausland gestellt (§ 22), ist die örtlich zuständige Berufsvertretungsbehörde zur Entgegennahme des Antrags zuständig. Diese entscheidet über Anträge, wenn das Verfahren schon aus formalen Gründen (§ 22 Abs. 2) einzustellen ist; gegen diese Entscheidung ist kein ordentliches Rechtsmittel zulässig.
 (4) Strafbehörde erster Instanz in den Fällen des § 77 ist die örtlich zuständige Bezirksverwaltungsbehörde.
 (5) Der Bundesminister für Inneres kann die Erteilung eines Aufenthaltstitels (§ 8) und die Ausstellung einer Dokumentation des unionsrechtlichen Aufenthalts- und Niederlassungsrechts (§ 9) in Ausübung seines Aufsichtsrechtes nach § 68 Abs. 4 Z 4 AVG mit Bescheid als nichtig erklären, wenn die Erteilung oder Ausstellung
