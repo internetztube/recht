@@ -228,7 +228,7 @@ language_status: "official"
 - 10. im Übrigen die/der Bundesminister/in für Unterricht, Kunst und Kultur.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40124792","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40133369","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 § 22. (1) Dieses Bundesgesetz sowie die Anlage A treten mit 1. Jänner 2002 in Kraft. Das Bundesmuseen-Gesetz, BGBl. I Nr. 115/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 (2) Die §§ 5 Abs. 4 und 15 Abs. 1 sowie die Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
@@ -236,6 +236,7 @@ language_status: "official"
 (4) § 2 Abs. 3, § 3 Abs. 1 erster Satz, Abs. 2 und 3, § 5 Abs. 1 erster und vierter Satz, § 5 Abs. 4 hinsichtlich der Bezeichnung der Bundesministerin/des Bundesministers, § 6 Abs. 1 erster Halbsatz, Z 3.1 und 3.2, § 6 Abs. 3 und 4, § 7 Abs. 1, 2 und 3, § 8 Abs. 1, § 10 Abs. 2 und 6, § 11 Abs. 1, § 12, § 16 Abs. 1, 2 und 3 und § 21 Z 1, 2, 3, 4, 8, 9 und 10 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, treten mit 1. März 2007 in Kraft.
 (5) Es treten mit 1. Jänner 2009 § 5 Abs. 4 erster Satz und der Entfall von § 5 Abs. 4 zweiter Satz sowie mit 1. Februar 2009 § 5 Abs. 1, § 7 Abs. 1 Z 4 und § 21 Z 2, 4 und 7 in der Fassung des Budgetbegleitgesetzes 2009, BGBl. I Nr. 52, in Kraft.
 (6) § 5 Abs. 5 und § 21 Z 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. Zugleich treten § 15 Abs. 2 und die Absatzbezeichnung des § 15 Abs. 1 außer Kraft.
+(7) § 5 Abs. 4 erster Satz, § 11a, die Überschrift zu Abschnitt 3 und § 14 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2012, BGBl. I Nr. 112/2011, treten mit 1. Jänner 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40059360","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
