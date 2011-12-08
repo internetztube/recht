@@ -122,15 +122,16 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (3) Haben sich in den Fällen der Abs. 1 und 2 die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, daß nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen zu ermitteln, in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt. Wird ein besonderer Einheitswert festgestellt, ist - abgesehen vom Fall des § 4 Abs. 2 Z 2 - das Dreifache des besonderen Einheitswertes (Teilbetrages des besonderen Einheitswertes) anzusetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40112943","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40133322","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Steuersatz**
-§ 7. Die Steuer beträgt beim Erwerb von Grundstücken:
+§ 7. (1) Die Steuer beträgt beim Erwerb von Grundstücken:
 - 1. durch den Ehegatten, den eingetragenen Partner, einen Elternteil, ein Kind, ein Enkelkind, ein Stiefkind, ein Wahlkind oder ein Schwiegerkind des Übergebers 2 v.H.,
-- 2. a) durch einen Ehegatten von dem anderen Ehegatten bei Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse anlässlich der Scheidung, Aufhebung oder Nichtigerklärung der Ehe 2 v.H.,
+  - 2. a) durch einen Ehegatten von dem anderen Ehegatten bei Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse anlässlich der Scheidung, Aufhebung oder Nichtigerklärung der Ehe 2 v.H.,
   - b) durch einen eingetragenen Partner von dem anderen eingetragenen Partner bei Aufteilung partnerschaftlichen Gebrauchsvermögens und partnerschaftlicher Ersparnisse anlässlich der Auflösung oder Nichtigerklärung der eingetragenen Partnerschaft 2 v.H.
 - 3. durch andere Personen 3,5 vH.
 Beim Erwerb von land- und forstwirtschaftlichen Grundstücken, wenn die Steuer nach § 4 Abs. 2 Z 1 oder Z 4 zu berechnen ist, ermäßigt sich diese um höchstens 110 Euro. Diese Ermäßigung steht innerhalb von zehn Jahren einmalig zu, wenn zwischen denselben Personen mehrere derartige Erwerbe von land- und forstwirtschaftlichen Grundstücken erfolgen.
+(2) Beim Erwerb durch eine privatrechtliche Stiftung oder durch eine damit vergleichbare Vermögensmasse erhöht sich in den Fällen des § 4 Abs. 1 und Abs. 2 Z 1 und 4 die Steuer gemäß Abs. 1 um 2,5% der jeweiligen Bemessungsgrundlage (Stiftungseingangssteueräquivalent). Dies gilt nur, wenn der Wert der Gegenleistung geringer ist als der halbe gemeine Wert des Grundstückes (§ 10 BewG).
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40099514","since":"2008-06-27","amended_by":"BGBl. I Nr. 85/2008"} -->
@@ -221,7 +222,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40124252","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40133323","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Übergangsbestimmungen und Aufhebung bisheriger Rechtsvorschriften**
 § 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
@@ -238,6 +239,7 @@ Bei Schenkungen, bei denen der Anspruch auf Übereignung vor dem 1. August 2008 
 Bei Schenkungsverträgen auf den Todesfall, die teils entgeltlich und teils unentgeltlich sind und bei denen die Steuerschuld für den entgeltlichen Teil vor dem 1. August 2008 entstanden ist, entsteht die Steuerschuld für den unentgeltlichen Teil im Zeitpunkt des Todes des Geschenkgebers.
 (2g) § 3 Abs. 1 Z 3 tritt mit Ablauf des 31. Juli 2008 außer Kraft und ist letztmalig auf Erwerbsvorgänge eines zum Nachlass gehörigen Grundstückes durch Miterben zur Teilung des Nachlasses anzuwenden, wenn der Erblasser vor dem 1. August 2008 verstorben ist.
 (2h) § 11 Abs. 2 erster Satz und § 15 Abs. 2, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. § 11 Abs. 2 dritter Satz tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
+(2i) § 3 Abs. 1 Z 8 tritt mit Ablauf des 31. Dezember 2011 außer Kraft und ist letztmalig auf Er-werbsvorgänge anzuwenden, für die die Steuerschuld vor dem 1. Jänner 2012 entsteht oder entstehen würde. § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 ist erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2011 entsteht.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
