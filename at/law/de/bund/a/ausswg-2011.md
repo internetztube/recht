@@ -370,6 +370,64 @@ so hat er dem Ausführer innerhalb von drei Arbeitstagen mit Bescheid mitzuteile
 - 1. jene Drittstaaten, die einem Waffenembargo unterliegen, und
 - 2. Vorgänge, die einer Genehmigungspflicht gemäß § 14 Abs. 1 Z 4, einem Verbot gemäß § 18 Abs. 1 Z 3 oder einer Meldepflicht gemäß § 19 Abs. 1 unterliegen.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40133378","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+
+**4. Abschnitt**
+**Beschränkung von Beteiligungen an Unternehmen im Interesse der öffentlichen Sicherheit und Ordnung**
+**Genehmigungspflichten**
+§ 25a. (1) Soweit die Abs. 2 bis 11 nichts anderes bestimmen, unterliegen folgende Vorgänge, die Unternehmen mit Sitz in Österreich betreffen, keinen Beschränkungen:
+- 1. der Erwerb des Unternehmens
+- 2. der Erwerb einer Beteiligung an diesem oder
+- 3. der Erwerb eines beherrschenden Einflusses auf dieses.
+Unter Unternehmen sind juristische Personen, Personengesellschaften des Handelsrechts oder eingetragene Erwerbsgesellschaften zu verstehen.
+(2) Unter den Voraussetzungen der Abs. 3, 4 und 10 bedarf ein in Abs. 1 genannter Vorgang einer Genehmigung des Bundesministers für Wirtschaft, Familie und Jugend, wenn das betroffene Unternehmen mit Sitz in Österreich den Rechnungslegungsvorschriften des Dritten Buches des Unternehmensgesetzbuches - UGB, dRGBl. S. 219/1897, unterliegt und in einem Bereich tätig ist, der die öffentliche Sicherheit und Ordnung im Sinne von Art. 52 und Art. 65 Abs. 1 AEUV betrifft. Derartige Bereiche sind solche
+- 1. der inneren und äußeren Sicherheit Österreichs, insbesondere
+  - a) Verteidigungsgüterindustrie,
+  - b) Sicherheitsdienste;
+- 2. der öffentlichen Ordnung und Sicherheit einschließlich der Daseins- und Krisenvorsorge, insbesondere
+  - a) Krankenhäuser, Rettungs- und Notarztwesen,
+  - b) Feuerwehrwesen und Katastrophenschutz,
+  - c) Energieversorgung im Sinne des Elektrizitätswirtschafts- und - organisationsgesetzes 2010 - ElWOG 2010, BGBl. I Nr. 110 und des Gaswirtschaftsgesetzes - GWG, BGBl. I Nr. 121/2000,
+  - d) Wasserversorgung im Sinne des Wasserrechtsgesetzes 1959 - WRG 1959, BGBl. Nr. 215,
+  - e) Telekommunikation im Sinne des Telekommunikationsgesetzes 2003 - TKG 2003, BGBl. I Nr. 70/2003,
+  - f) Verkehr im Sinne des Eisenbahngesetzes 1957 - EisbG, BGBl. Nr. 60, des Luftfahrtgesetzes - LFG, BGBl. Nr. 253/1957, des Schifffahrtsgesetzes - SchFG, BGBl. I Nr. 62/1997 und des Bundesstraßengesetzes 1971 - BStG 1971, BGBl. Nr. 286,
+  - g) Universitäten im Sinne des Universitätsgesetzes 2002 - UG, BGBl. I Nr. 120 Fachhochschulen im Sinne des Fachhochschul-Studiengesetzes - FHStG, BGBl. 340/1993, Schulen im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, Kindergärten und Kinderbetreuungseinrichtungen.
+(3) Eine Genehmigung nach Abs. 2 ist nur dann erforderlich, wenn entweder
+- 1. der Erwerber des Unternehmens, der Beteiligung oder des beherrschenden Einflusses eine Person oder Gesellschaft im Sinne von § 1 Abs. 1 Z 9 ist, die kein Unionsbürger oder Bürger des EWR oder der Schweiz ist oder ihren Sitz in einem Drittstaat hat, sofern es sich bei dem Drittstaat nicht um einen Mitgliedstaat des EWR oder die Schweiz handelt, oder
+- 2. eine Genehmigungspflicht von Amts wegen gemäß Abs. 10 vorgeschrieben wird.
+Vor Erteilung der Genehmigung darf der Vorgang nicht durchgeführt werden.
+(4) Von der Genehmigungspflicht gemäß Abs. 2 ausgenommen ist eine Beteiligung an Unternehmen, bei der der Stimmrechtsanteil eines Erwerbers im Sinne von Abs. 3 Z 1 nach dem Erwerb dieser Beteiligung 25 Prozent nicht erreicht. Bei der Berechnung dieses Stimmrechtsanteils sind hinzuzurechnen
+- 1. die Anteile anderer juristischer Personen oder Gesellschaften an dem zu erwerbenden Unternehmen, wenn der Erwerber 25 Prozent oder mehr der Stimmrechte an dieser anderen juristischen Person oder Gesellschaft hält, und
+- 2. Stimmrechte anderer Personen oder Gesellschaften im Sinne von Abs. 3 Z 1, mit denen der Erwerber eine Vereinbarung über die gemeinsame Ausübung von Stimmrechten abgeschlossen hat.
+(5) Der Erwerb eines beherrschenden Einflusses unterliegt sowohl dann einer Genehmigungspflicht, wenn er von einer Person oder Gesellschaft im Sinne von § 3 Z 1 allein als auch dann, wenn er durch mehrere Personen oder Gesellschaften im Sinne von § 3 Z 1 gemeinsam erfolgt.
+(6) Der Antrag auf Genehmigung ist von dem oder den Erwerbern zu stellen
+- 1. vor Abschluss des schuldrechtlichen Vertrags über den Erwerb des Unternehmens oder der Beteiligung oder vor Abschluss des oder der zum Erwerb des beherrschenden Einflusses erforderlichen Rechtsgeschäfte oder
+- 2. im Fall eines öffentlichen Angebots vor Veröffentlichung der Entscheidung zur Abgabe des Angebots.
+(7) Der Genehmigungsantrag hat insbesondere zu enthalten:
+- 1. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse des Erwerbers im Sinne von Abs. 3;
+- 2. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse des Unternehmens, an dem der Erwerb oder die Beteiligung erfolgen sollen;
+- 3. Beschreibung der Geschäftstätigkeit des Unternehmens im Sinne von Abs. 2 Z 1 oder 2;
+- 4. Darstellung des geplanten Erwerbsvorgangs und
+- 5. Namhaftmachung eines Zustellbevollmächtigten in Österreich.
+(8) Der Bundesminister für Wirtschaft, Familie und Jugend hat innerhalb eines Monats ab Einlangen des Antrags mit Bescheid mitzuteilen, dass entweder
+- 1. keine Bedenken gegen den Erwerb bestehen, weil keine Gefährdung der Interessen der öffentlichen Sicherheit und Ordnung im Sinne von Art. 52 und Art. 65 Abs. 1 AEUV zu befürchten ist, oder
+- 2. ein vertieftes Prüfverfahren eingeleitet wird, weil eine eingehendere Untersuchung der Auswirkungen auf diese Interessen erforderlich ist.
+Wird innerhalb dieser Frist kein Bescheid erlassen, so gilt der Vorgang als genehmigt.
+(9) Innerhalb von zwei Monaten ab Zustellung des Einleitungsbescheides im Sinne von Abs. 7 Z 2 ist mit Bescheid entweder
+- 1. der Vorgang zu genehmigen, wenn eine Gefährdung der in Abs. 7 Z 1 genannten Interessen nicht zu befürchten ist oder
+- 2. wenn durch den Vorgang eine tatsächliche und schwerwiegende Gefahr für die genannten Interessen zu befürchten ist,
+  - a) die Genehmigung mit zur Beseitigung dieser Gefahr notwendigen Auflagen zu erteilen, oder
+  - b) die Genehmigung zu verweigern, wenn Auflagen zur Beseitigung dieser Gefahr nicht ausreichen.
+Wird innerhalb dieser Frist kein Bescheid erlassen, so gilt der Vorgang als genehmigt.
+(10) Über den Umstand, dass ein Vorgang durch Verstreichen der Frist in Abs. 7 oder Abs. 8 als genehmigt gilt, ist auf Antrag eine Bestätigung auszustellen.
+(11) Der Bundesminister für Wirtschaft, Familie und Jugend kann mit Bescheid von Amts wegen eine Genehmigungspflicht für den Erwerb von, eine Beteiligung an oder den Erwerb eines beherrschenden Einflusses auf ein Unternehmen mit Sitz in Österreich durch andere als die in Abs. 3 Z 1 genannten Erwerber vorschreiben, wenn
+- 1. Personen oder Gesellschaften im Sinne von Abs. 3 Z 1 mindestens 25 Prozent der Stimmrechte am Erwerber halten oder einen beherrschenden Einfluss auf den Erwerber ausüben und
+- 2. begründeter Verdacht besteht, dass durch diesen Vorgang eine Genehmigungspflicht gemäß Abs. 3 Z 1 umgangen werden soll, und
+- 3. begründeter Verdacht besteht, dass durch den Vorgang eine Gefährdung der in Abs. 7 Z 1 genannten Interessen zu befürchten ist.
+(12) Auf das Verfahren gemäß Abs. 10 sind die Abs. 8 und 9 mit der Maßgabe anzuwenden, dass die Entscheidungsfrist von zwei Monaten ab Zustellung der Vorschreibung der Genehmigungspflicht zu laufen beginnt.
+(13) Der Bundesminister für Wirtschaft, Familie und Jugend kann mit Verordnung Ausnahmen von den Genehmigungspflichten für bestimmte Arten von Vorgängen im Sinne von Abs. 1 vorsehen, wenn im Vorhinein feststeht, dass durch diese Vorgänge eine Gefährdung der in Abs. 7 Z 1 genannten Interessen nicht zu befürchten ist.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40128000","since":"2011-10-01"} -->
 
@@ -812,7 +870,7 @@ an die Organe und Mitgliedstaaten der Europäischen Union, sowie an andere Staat
 (9) Für die Beratertätigkeit des Beirates ist die Anwesenheit von mindestens der Hälfte der Mitglieder erforderlich. Sollte jedoch zu Beginn der Sitzung die erforderliche Zahl der Mitglieder nicht anwesend sein, hat der Beirat eine Stunde nach dem in den Einladungen genannten Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der anwesenden Vertreter zu behandeln.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40128038","since":"2011-10-01"} -->
+<!-- {"label":"§ 79","id":"NOR40133376","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **10. Hauptstück**
 **Strafbestimmungen und zivilrechtliche Begleitbestimmungen**
@@ -842,14 +900,16 @@ an die Organe und Mitgliedstaaten der Europäischen Union, sowie an andere Staat
 - 20. die Erlassung eines Untersagungsbescheides gemäß § 20 Abs. 3 Z 2 durch unrichtige oder unvollständige Angaben hintanhält,
 - 21. durch unrichtige oder unvollständige Angaben einen Bescheid aufgrund einer Voranfrage gemäß § 62 über das Nichtbestehen eines Verbots oder einer Genehmigungspflicht für die Einfuhr, Ausfuhr, Durchfuhr, Vermittlung zwischen Drittstaaten, für technische Unterstützung oder sonstige Vorgänge oder über den Umstand, dass ein solcher Vorgang genehmigt werden kann oder dass eine Auflage nicht vorzuschreiben ist, erschleicht,
 - 22. Güter aus der Europäischen Union ohne die für den Vorgang nach dem Recht des EU-Mitgliedstaates, aus dem die Ausfuhr erfolgt, erforderliche Ausfuhrgenehmigung vermittelt,
-- 23. eine Genehmigungspflicht für oder ein Verbot von technischer Unterstützung dadurch umgeht, dass diese technische Unterstützung innerhalb des Bundesgebietes an Personen erbracht wird, die dieses technische Wissen danach außerhalb der Europäischen Union verwerten oder weitergeben sollen, oder
+- 23. eine Genehmigungspflicht für oder ein Verbot von technischer Unterstützung dadurch umgeht, dass diese technische Unterstützung innerhalb des Bundesgebietes an Personen erbracht wird, die dieses technische Wissen danach außerhalb der Europäischen Union verwerten oder weitergeben sollen,
 - 24. ein Verbot im Sinne von Z 1 oder eine Genehmigungspflicht im Sinne von Z 2 dadurch umgeht, dass er Rechte zur Produktion von Gütern in einem Drittstaat oder Immaterialgüterrechte zur Verwertung in einem Drittstaat überträgt,
+- 25. einen Vorgang im Sinne von § 25a Abs. 2 ohne Genehmigung gemäß § 25a Abs. 3 oder 10 durchführt oder gegen eine Auflage in einem Genehmigungsbescheid gemäß § 25a Abs. 8 Z 2 lit. a verstößt oder
+- 26. durch unrichtige oder unvollständige Angaben eine Genehmigung gemäß § 25a Abs. 8 erschleicht oder die Vorschreibung von Auflagen in einem Genehmigungsbescheid gemäß § 25a Abs. 8 hintanhält,
 ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Wer eine der in Abs. 1 mit Strafe bedrohten Handlungen
 - 1. gewerbsmäßig, oder
 - 2. durch Täuschung über Tatsachen unter Benützung einer falschen oder verfälschten Urkunde, falscher oder verfälschter Daten, eines anderen solchen Beweismittels oder eines unrichtigen Messgeräts
 begeht, ist vom Gericht mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(3) Wer fahrlässig eine der in den Abs. 1 Z 1, 2, 4, 8, 9, 10, 12, 15, 16, 17 oder 19 bezeichneten Handlungen begeht, ist mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(3) Wer fahrlässig eine der in den Abs. 1 Z 1, 2, 4, 8, 9, 10, 12, 15, 16, 17, 19 oder 25 bezeichneten Handlungen begeht, ist mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40128040","since":"2011-10-01"} -->
@@ -1011,7 +1071,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 § 92. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40128052","since":"2011-10-01"} -->
+<!-- {"label":"§ 93","id":"NOR40133377","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 93. (1) Das 4. Hauptstück und die §§ 55 und 80 dieses Bundesgesetzes treten mit 30. Juni 2012, die übrigen Bestimmungen treten mit 1. Oktober 2011 in Kraft.
@@ -1022,6 +1082,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 (6) Die §§ 39 bis 42 AußHG 2005 sind auf vor dem 1. Oktober 2011 begangene Verwaltungsübertretungen und auf vor dem 30. Juni 2012 begangene Verwaltungsübertretungen gemäß § 41 Abs. 1 Z 1 iVm § 9 Abs. 1 und gemäß § 41 Abs. 2 iVm Abs. 1 Z 1 und § 9 Abs. 1 weiterhin anwendbar.
 (7) Die Bestimmungen der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten zur Durchführung des Außenhandelsgesetzes 2005 (Außenhandelsverordnung 2005 – AußHV 2005), BGBl. II Nr. 121/2006, bleiben bis zum Zeitpunkt des Inkrafttretens von Verordnungsbestimmungen im selben Bereich aufgrund dieses Bundesgesetzes als Bundesgesetz in Kraft.
 (8) Verordnungen aufgrund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 2. Oktober 2011, Verordnungen aufgrund des 4. Hauptstücks frühestens mit 1. Juli 2012 in Kraft gesetzt werden.
+(9) Der 4. Abschnitt im 3. Hauptstück und § 79 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 treten am Tag nach dessen Kundmachung in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40128053","since":"2011-10-01"} -->
