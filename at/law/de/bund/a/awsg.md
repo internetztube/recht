@@ -34,7 +34,7 @@ language_status: "official"
 (11) Die Gesellschaft hat zum Zwecke der Durchführung der Aufgaben gemäß § 2 Abs. 2 lit. h Rücklagen zu bilden. Diese sind getrennt von den Rücklagen nach Abs. 9 zu führen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40102406","since":"2008-10-31","amended_by":"BGBl. I Nr. 137/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40133374","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Aufgaben der Gesellschaft**
 § 2. (1) Aufgabe der Gesellschaft ist die Vergabe und die Abwicklung von unternehmensbezogenen Wirtschaftsförderungen des Bundes sowie die Erbringung sonstiger, im öffentlichen Interesse liegender Finanzierungs- und Beratungsleistungen zur Unterstützung der Wirtschaft. Die Gesellschaft übt ihre Tätigkeit unter Beachtung der Vorschriften des europäischen Beihilfenkontrollrechtes mit dem Ziel der Stärkung der Wettbewerbsfähigkeit von Unternehmen mit Sitz oder Betriebsstätte in Österreich unter Berücksichtigung der besonderen Bedeutung der Technologie- und Innovationsförderung für die Wirtschaftsentwicklung und Wertschöpfung sowie der Standortsicherung und der Sicherung und Schaffung von Arbeitsplätzen aus. Die Gesellschaft hat das unternehmensbezogene Förderungswesen des Bundes effizient und serviceorientiert zu gestalten.
@@ -50,7 +50,11 @@ language_status: "official"
 - i) der Abschluss von Kreditverträgen und die Gewährung von Darlehen;
 - j) die Durchführung von Kreditoperationen zur Refinanzierung der Aufgaben gemäß lit. h und i).
 (3) Die Gesellschaft hat ihre Aufgaben nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit durchzuführen.
-(4) Die Gesellschaft erbringt ihre Leistungen an Förderungsnehmer sowie an den jeweiligen Auftraggeber grundsätzlich gegen Entgelt.
+(4) Die Finanzierung der Gesellschaft erfolgt aus:
+- 1. Zuwendungen des Bundes, vertreten durch den für den jeweiligen Aufgabenbereich zuständigen Bundesminister, zur Abdeckung der Verwaltungs- und Abwicklungskosten, die der Gesellschaft im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben für den Bund entstehen, nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke bereitgestellten Mittel;
+- 2. Entgelten für die Erbringung von Leistungen an Dritte;
+- 3. sonstigen öffentlichen oder privaten Zuwendungen;
+- 4. sonstigen Einnahmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40088305","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
