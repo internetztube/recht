@@ -430,7 +430,7 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 § 43. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 37 der Bundesminister für Justiz betraut, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40130322","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
+<!-- {"label":"§ 44","id":"NOR40133325","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
@@ -438,7 +438,7 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 (3) § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2006 tritt mit 1. Juli 2007 in Kraft. Die Anlage C in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2006 tritt mit 1. Jänner 2007 in Kraft.
 (4) § 7 Abs. 1, § 13 Abs. 3, § 14 Abs. 3, § 15 Abs. 2, § 19, § 22 Abs. 4, § 23 Abs. 3 (Anm.: richtig: § 23 Abs. 2), § 36 Abs. 1, § 38 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2008 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) § 34 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 tritt mit 1. Jänner 2010 in Kraft. Die Anzeigen gemäß § 34 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2009 können bis zum 30. Juni 2010 auch gemäß Immobilien-Investmentfondsgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2008 rechtsgültig erfüllt werden.
-(6) § 40 und § 42 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. April 2012 in Kraft. Davon abweichend gilt § 40 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, erstmals für nach dem 31. Dezember 2010 angeschaffte Anteilscheine; für bis zum 31. Dezember 2010 angeschaffte Anteilscheine gilt weiterhin § 40 Abs. 3 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010. § 42 Abs. 2 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, ist letztmalig bei der Veranlagung 2012 insoweit anzuwenden, als Ausschüttungen oder ausschüttungsgleiche Erträge vor dem 1. April 2012 zufließen oder als zugeflossen gelten.
+(6) § 40 und § 42 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. April 2012 in Kraft. Davon abweichend gilt § 40 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, erstmals für nach dem 31. Dezember 2010 angeschaffte Anteilscheine; für bis zum 31. Dezember 2010 angeschaffte Anteilscheine gilt weiterhin § 40 Abs. 3 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010. § 42 Abs. 2 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, ist letztmalig bei der Veranlagung 2012 insoweit anzuwenden, als Ausschüttungen oder ausschüttungsgleiche Erträge vor dem 1. April 2012 zufließen oder als zugeflossen gelten. Abweichend von § 40 Abs. 2 Z 2 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, kann der Nachweis der ausschüttungsgleichen Erträge ab dem 1. Jänner 2012 ausschließlich durch einen steuerlichen Vertreter erbracht werden. Als steuerlicher Vertreter kann nur ein inländischer Wirtschaftstreuhänder oder eine Person bestellt werden, die vergleichbare fachliche Qualifikationen nachweist.
 (7) § 3 Abs. 2 und 3 Z 1, § 6 Abs. 6, § 11 Abs. 4, § 32 Abs. 1 Z 3 und Abs. 2, § 33 Abs. 3 Z 1, § 34 Abs. 2 Z 8 und Abs. 5 und § 38 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2010 treten mit 1. September 2011 in Kraft.
 
 ## Art. 1
