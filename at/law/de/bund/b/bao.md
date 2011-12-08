@@ -1968,9 +1968,9 @@ A. Ordentliche Rechtsmittel.
 § 248. Der nach Abgabenvorschriften Haftungspflichtige kann unbeschadet der Einbringung einer Berufung gegen seine Heranziehung zur Haftung (Haftungsbescheid, § 224, Abs. 1) innerhalb der für die Einbringung der Berufung gegen den Haftungsbescheid offenstehenden Frist auch gegen den Bescheid über den Abgabenanspruch berufen. Beantragt der Haftungspflichtige die Mitteilung des ihm noch nicht zur Kenntnis gebrachten Abgabenanspruches, so gilt § 245 Abs. 2 und 4 sinngemäß.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR12057838","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 249","id":"NOR40133331","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
-§ 249. (1) Die Berufung ist bei der Abgabenbehörde einzubringen, die den angefochtenen Bescheid erlassen hat. Die Berufung kann jedoch auch bei der zur Entscheidung über die Berufung zuständigen Abgabenbehörde zweiter Instanz oder im Fall einer Änderung der Zuständigkeit bei der neu zuständigen Abgabenbehörde eingebracht werden.
+§ 249. (1) Die Berufung ist bei der Abgabenbehörde einzubringen, die den angefochtenen Bescheid erlassen hat. Die Berufung kann im Fall einer Änderung der Zuständigkeit jedoch auch bei der neu zuständigen Abgabenbehörde eingebracht werden. Wird eine Berufung innerhalb der Frist gemäß § 245 bei der Abgabenbehörde zweiter Instanz eingebracht, so gilt dies als rechtzeitige Einbringung; die Abgabenbehörde zweiter Instanz hat die bei ihr eingebrachte Berufung unverzüglich an die Abgabenbehörde erster Instanz weiterzuleiten.
 (2) In den Fällen des § 248 kann die Berufung gegen den Bescheid über den Abgabenanspruch auch bei der Abgabenbehörde eingebracht werden, die den Haftungsbescheid erlassen hat.
 
 ## § 250
