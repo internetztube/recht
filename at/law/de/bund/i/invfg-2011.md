@@ -2592,7 +2592,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 § 197. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40130947","since":"2011-09-01"} -->
+<!-- {"label":"§ 198","id":"NOR40133324","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Außer-Kraft-Treten**
 § 198. (1) Das Investmentfondsgesetz – InvFG 1993 (BGBl. Nr. 532/1993) in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 wird mit Ablauf des 31. August 2011 aufgehoben; die §§ 6 Abs. 1, 20a Abs. 7, 21a Abs. 1, 2 und 3, 23f und 35 sowie Anlage E Schema E jeweils betreffend den vereinfachten Prospekt sind auf OGAW und AIF, die vor dem 1. September 2011 bewilligt wurden und solange für diese der FMA noch kein KID übermittelt wurde, bis zum Ablauf des 30. Juni 2012 anzuwenden. Die §§ 3 Abs. 2 und 14 Abs. 4 sind auf Zusammenlegungen von Kapitalanlagefonds anzuwenden, hinsichtlich derer bis zum Ablauf des 31. August 2011 bei der FMA ein vollständiger Antrag auf Bewilligung eingereicht wurde. § 44 InvFG 1993 ist auf Taten, die vor dem 1. September 2011 gesetzt wurden, uneingeschränkt weiter anzuwenden.
@@ -2602,6 +2602,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
   - a) Geschäftsjahre des Fonds, die nach dem 30. Juni 2011 beginnen, auf einen Prozentsatz von 30 vH;
   - b) Geschäftsjahre des Fonds, die im Kalenderjahr 2012 beginnen, auf einen Prozentsatz von 40 vH;
 - 3. Die in § 40 Abs. 2 Z 2 vorgesehene Verpflichtung zur Meldung der Kapitalertragsteuer auf täglicher Basis entfällt ab dem 1. April 2012. Ab diesem Zeitpunkt gilt stattdessen, ungeachtet der Z 1, bereits § 186 Abs. 2 Z 2 bis 4 in der Fassung des Investmentfondsgesetzes 2011, BGBl. I Nr. 77/2011.
+- 4. Abweichend von § 40 Abs. 2 Z 2 kann der Nachweis der ausschüttungsgleichen Erträge ab dem 1. Jänner 2012 ausschließlich durch einen steuerlichen Vertreter erbracht werden. Als steuerlicher Vertreter kann nur ein inländischer Wirtschaftstreuhänder oder eine Person bestellt werden, die vergleichbare fachliche Qualifikationen nachweist.
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40130948","since":"2011-09-01"} -->
