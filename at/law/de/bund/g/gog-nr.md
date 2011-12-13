@@ -1273,17 +1273,19 @@ Die deutsche Sprache ist die ausschließliche Verhandlungssprache des Nationalra
 Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordneten (§ 26) geändert werden. Solche Anträge sind nach Durchführung der ersten Lesung einer Ausschußberatung zu unterziehen. Der Ausschuß hat schriftlich Bericht zu erstatten, worauf die zweite Lesung im Nationalrat und frühestens 24 Stunden nach Abschluß der zweiten Lesung die dritte Lesung stattfindet. Im übrigen gelten die Bestimmungen des § 82 Abs. 2 Z. 2.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40105279","since":"2009-04-07","amended_by":"BGBl. I Nr. 31/2009"} -->
+<!-- {"label":"§ 109","id":"NOR40133189","since":"2011-12-13","amended_by":"BGBl. I Nr. 114/2011"} -->
 
 § 109
 (1) Dieses Bundesgesetz tritt — mit Ausnahme des § 86 — mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
 (2) Mit Inkrafttreten dieses Bundesgesetzes verliert das Bundesgesetz vom 6. Juli 1961, BGBl. Nr. 178, betreffend die Geschäftsordnung des Nationalrates, seine Wirksamkeit.
 (3) § 8 Abs. 3, § 21 Abs. 1a, § 28b Abs. 2 bis 5, § 95 Abs. 5, § 96 Abs. 1 bis 4 und § 100 Abs. 1 Ziffer 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2009, treten mit 1. April 2009 in Kraft.
+(4) § 31f tritt mit Ablauf des gemäß § 12 Abs. 1 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 kundzumachenden Tages in Kraft. Hinsichtlich der Dokumente gemäß § 12 Abs. 2 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 findet § 31f jedoch erst mit dem Ablauf des gemäß § 12 Abs. 2 EU-Informationsgesetz im Bundesgesetzblatt kundzumachenden Tages Anwendung.
+(5) § 8 Abs. 3, § 21 Abs. 1, § 23 Abs. 1 und 3, § 25, § 26a, § 26b, § 28b Abs. 1 und 2, § 29 Abs. 2, § 31a, § 31b, § 31c, § 31d, § 31e, § 33 Abs. 3, § 34 Abs. 6, § 75 Abs. 3, § 76 Abs. 1, § 82 Abs. 2 Z 1a, § 98b, § 107 und die Anlage 2 zum Geschäftsordnungsgesetz 1975: „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union (Verteilungsordnung-EU – VO-EU)“, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2011 treten mit 1. Jänner 2012 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12016416","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
+<!-- {"label":"Anl. 1","id":"NOR40133190","since":"2011-12-13","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-**Anlage zum GOG**
+**Anlage 1 zum GOG**
 **VERFAHRENSORDNUNG FÜR PARLAMENTARISCHE UNTERSUCHUNGSAUSSCHÜSSE**
 **(VO-UA)**
 **1. Abschnitt**
@@ -1304,7 +1306,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 **2. Abschnitt**
 **Sitzungen und Beweisaufnahme**
 **III. Öffentlichkeit von Sitzungen**
-§ 4. (1) Bei der Anhörung von Auskunftspersonen und Sachverständigen wird Medienvertretern vom Präsidenten nach Maßgabe der räumlichen Möglichkeiten Zutritt gewährt; der Präsident kann sich hiebei der Vereinigung der Parlamentsredakteure und anderer beruflicher Interessenvertretungen von Journalisten bedienen. Fernseh- sowie Hörfunkaufnahmen und -übertragungen sowie Film- und Lichtbildaufnahmen sind unzulässig.
+§ 4. (1) Bei der Anhörung von Auskunftspersonen und Sachverständigen wird Medienvertretern vom Präsidenten nach Maßgabe der räumlichen Möglichkeiten Zutritt gewährt; der Präsident kann sich hiebei der Vereinigung der Parlamentsredakteure und anderer beruflicher Interessenvertretungen von Journalisten bedienen. Fernseh- sowie Hörfunkaufnahmen und übertragungen sowie Film- und Lichtbildaufnahmen sind unzulässig.
 (2) Auf Beschluß des Untersuchungsausschusses kann die Öffentlichkeit ausgeschlossen werden, wenn überwiegende schutzwürdige Interessen der Allgemeinheit oder des einzelnen dies gebieten, es zum Schutz von Betriebs- oder Geschäftsgeheimnissen notwendig ist oder wenn der Ausschluß der Öffentlichkeit im Interesse der Erlangung einer wahrheitsmäßigen Aussage erforderlich erscheint.
 (3) Die Befragung von Beamten, die gemäß § 6 zur Aussage verhalten wurden, findet immer unter Ausschluß der Öffentlichkeit statt.
 (4) Die Beratungen des Untersuchungsausschusses sind nicht öffentlich.
