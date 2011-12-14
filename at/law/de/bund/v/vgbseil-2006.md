@@ -13,30 +13,29 @@ language_status: "official"
 # Genehmigungsfreie Bauvorhaben bei Seilbahnen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40080646","since":"2006-08-02"} -->
+<!-- {"label":"§ 1","id":"NOR40133700","since":"2011-12-14","amended_by":"BGBl. II Nr. 412/2011"} -->
 
 **1. Abschnitt: Allgemeines**
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung findet auf Seilbahnen gemäß §§ 2 und 119 Abs. 2 Seilbahngesetz 2003 (SeilbG 2003) Anwendung.
-(2) Der Anwendungsbereich dieser Verordnung bezieht sich gemäß § 18 Abs. 1 SeilbG 2003 auf geringfügige Zu- und Umbauten sowie geringfügige Abtragungsmaßnahmen bei Seilbahnanlagen.
-(3) Abtragungsmaßnahmen sind als geringfügig anzusehen, wenn sie im Zuge von Zu- und Umbauten oder einer Änderung von Sicherheitsbauteilen erfolgen oder sich auf nicht betriebsnotwendige Teile der Seilbahninfrastruktur beziehen.
+(2) Der Anwendungsbereich dieser Verordnung bezieht sich gemäß § 18 Abs. 1 SeilbG 2003 auf nicht umfangreiche Zu- und Umbauten sowie damit verbundene Abtragungsmaßnahmen bei Seilbahnanlagen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 412/2011)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40080647","since":"2006-08-02"} -->
+<!-- {"label":"§ 2","id":"NOR40133701","since":"2011-12-14","amended_by":"BGBl. II Nr. 412/2011"} -->
 
 **Allgemeine Voraussetzungen**
-§ 2. Bauvorhaben bei Seilbahnen gemäß §§ 2 sowie 119 Abs. 2 SeilbG 2003 bedürfen keiner seilbahnrechtlichen Baugenehmigung und Betriebsbewilligung sowie keiner gesonderten Zustimmung des Verkehrs-Arbeitsinspektorates, sofern
+§ 2. Bauvorhaben bei Seilbahnen gemäß §§ 2 sowie 119 Abs. 2 SeilbG 2003 bedürfen keiner seilbahnrechtlichen Baugenehmigung und Betriebsbewilligung, sofern
 - 1. die in §§ 18 und 19 SeilbG 2003 angeführten Voraussetzungen gegeben sind,
-- 2. Sicherheitsfachkräfte und Arbeitsmediziner gemäß dem
-- 7. Abschnitt des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994 idgF, hinzu gezogen wurden und
-- 3. keine Ausnahme von Bestimmungen des Arbeitnehmerschutzes, insbesondere von Verordnungen in Durchführung des ArbeitnehmerInnenschutzgesetzes, erforderlich ist.
+- 2. kein unmittelbarer sachlicher und technischer Zusammenhang mit einem genehmigungspflichtigen Bauvorhaben besteht und
+- 3. keine innovativen Merkmale vorliegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40080648","since":"2006-08-02"} -->
+<!-- {"label":"§ 3","id":"NOR40133702","since":"2011-12-14","amended_by":"BGBl. II Nr. 412/2011"} -->
 
 § 3. Die Genehmigungsfreiheit von Bauvorhaben gemäß § 18 Abs. 1 SeilbG 2003 setzt weiters voraus, dass
 - 1. die Grenzzustände der Gebrauchstauglichkeit und der Tragfähigkeit der Bauwerke nicht beeinträchtigt werden und
-- 2. diese Bauvorhaben keinen nachteiligen Einfluss auf die Betriebssicherheit, wie beispielsweise die Freigängigkeit und den Bodenabstand, haben.
+- 2. diese Bauvorhaben keinen nachteiligen Einfluss auf die Betriebssicherheit haben.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40080649","since":"2006-08-02"} -->
@@ -51,78 +50,113 @@ language_status: "official"
 § 5. Nach anderen Rechtsvorschriften erforderliche Genehmigungen, Bewilligungen und Maßnahmen bleiben von dieser Verordnung unberührt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40080651","since":"2006-08-02"} -->
+<!-- {"label":"§ 6","id":"NOR40133703","since":"2011-12-14","amended_by":"BGBl. II Nr. 412/2011"} -->
 
 **2. Abschnitt: Genehmigungsfreie Bauvorhaben**
 **Genehmigungsfreie Bauvorhaben gemäß § 18 Abs. 1 Z 1 SeilbG 2003**
-§ 6. Genehmigungsfreie Bauvorhaben gemäß § 18 Abs. 1 Z 1 SeilbG 2003, die unter Leitung einer Person im Sinne des § 20 SeilbG 2003 ausgeführt werden können, sind nachstehend angeführte Zu- oder Umbauten:
+§ 6. Bauvorhaben gemäß § 18 Abs. 1 Z 1 SeilbG 2003, deren Durchführung unter Leitung einer Person im Sinne des § 20 SeilbG 2003 zu erfolgen hat, sind nachstehend angeführte Zu- oder Umbauten sowie damit verbundene Abtragungsmaßnahmen:
 - 1. Heizungsanlagen für Räume und Fußbodenheizungen bis zu einer Brennstoffwärmeleistung (Wärmebelastung) von 100 kW;
 - 2. Lüftungsanlagen bis zu einem Luftdurchsatz von 1 000 m3 pro Stunde in Gebäuden;
 - 3. Klimaanlagen bis zu einer Kälteleistung von 100 kW in Gebäuden;
 - 4. Brandmeldeeinrichtungen und sonstige Einrichtungen zur Brandbekämpfung in Gebäuden;
 - 5. Wagenpuffer in den Stationen bei Seilbahnen im Pendelbetrieb;
 - 6. Transporteinrichtungen für Skier und Snowboards an den Außenseiten von Fahrbetriebsmitteln;
-- 7. Signaleinrichtungen mit einer Verbindung zu elektrischen Teilsystemen, die nicht in Sicherheitskreise der Seilbahn eingebunden sind;
-- 8. Erdkabelverbindungen zwischen den Stationen einer oder mehrerer Seilbahnen sofern Verbindungen zu elektrischen Teilsystemen bestehen;
+- 7. Signaleinrichtungen, die nicht in Sicherheitskreise der Seilbahn eingebunden sind, mit einer Verbindung zu elektrischen Teilsystemen;
+- 8. Erdkabelverbindungen zwischen Stationen oder Stützen einschließlich der Stützenverkabelung, sofern Verbindungen zu elektrischen Teilsystemen bestehen;
 - 9. elektrische Antriebskomponenten, sofern das Antriebssystem nicht geändert wird;
-- 10. interne Telekommunikationsanlagen (beispielsweise Funk- und Antennenanlagen);
+- 10. Fenster von Betriebsräumen zur Beobachtung des Fahrgastverkehrs oder des Betriebsablaufes;
 - 11. Zu- und Abgangseinrichtungen, sofern sie eine betriebliche Steuerfunktion erfüllen;
 - 12. elektrische Bedienungs-, Abschalt- und Anzeigeeinrichtungen der Seilbahn;
 - 13. Führungsrollen für die Seilführung in den Stationen;
-- 14. Revisionsbühnen zur Wartung der Fahrbetriebsmittel;
-- 15. Podeste bei Stützen und in Stationen;
+- 14. Maßnahmen zur Kennzeichnung eines Luftfahrthindernisses gemäß Luftfahrtgesetz, BGBl. I Nr. 253/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2008;
+- 15. Arbeitspodeste und Ruhebühnen an Stützen und in Stationen, ausgenommen in den Abstellbahnhöfen oder bei Abstell- und Wartungsgleisen;
 - 16. Seilabhebevorrichtungen an den Stützen;
 - 17. Verstärkung der Tragkonstruktion von Stützen;
-- 18. konstruktive und steuerungstechnische Änderungen im Fahrbetriebsmittelbahnhof;
-- 19. Gebäude und Flugdächer bis maximal 100 m² bebauter Fläche mit höchstens einem oberirdischem Geschoss und einem Kellergeschoss, sofern sie nicht zum ständigen Aufenthalt von Personen oder der Lagerung gefährlicher Stoffe dienen;
+- 18. konstruktive und steuerungstechnische Änderungen in Abstellbahnhöfen;
+- 19. Gebäude und Flugdächer bis maximal 100 m² bebauter Fläche mit höchstens einem oberirdischen Geschoss und einem Kellergeschoss, sofern sie nicht zum ständigen Aufenthalt von Personen oder der Lagerung gefährlicher Stoffe dienen, einschließlich der damit verbundenen infrastrukturellen Einrichtungen;
 - 20. Stützmauern bis zu einer maximalen Höhe von 5,0 m und Hangsicherungsmaßnahmen; Einfriedungen mit einer Höhe von mehr als 1,5 m bis maximal 5,0 m;
 - 21. Verkehrswege, Bedienungsstiegen und –stege sowie Absturzsicherungen (beispielsweise Geländer, Fangnetze und Brüstungen);
-- 22. Windwarneinrichtungen;
-- 23. Beleuchtungsanlagen auf Streckenbauwerken;
+- 22. zusätzliche Windwarneinrichtungen mit einer Verbindung zur Seilbahnsteuerung, die nicht in Sicherheitskreise der Seilbahn eingebunden werden; Umbauten von derartig ausgeführten Windwarneinrichtungen, sofern deren Aufstellungsort nicht verändert wird;
+- 23. Beleuchtungsanlagen für Regelfahrten bei Dunkelheit bei Seilschwebebahnen;
 - 24. Verkleidungen und Wetterschutzabdeckungen;
-- 25. Bergegeräte;
-- 26. audiovisuelle Informationseinrichtungen (beispielsweise CD-Player in Fahrbetriebsmitteln);
+- 25. Abseilgeräte, die mit den bei der Seilbahn genehmigten nicht identisch sind;
+- 26. audiovisuelle Informationseinrichtungen für Fahrgäste;
 - 27. technische Einrichtungen für den Betrieb mit unbesetzter Station bei Schleppliften (beispielsweise Videoüberwachung);
 - 28. technische Einrichtungen für den Betrieb mit langen Bügeln oder Selbstbedienung bei Schleppliften, sofern sich die Spurweite, die Seilscheiben und die Streckenbauwerke nicht ändern;
-- 29. Lageüberwachungen von Förderseilscheiben und Verdrehüberwachungen von Umlenkscheibenachsen sowie konstruktive Änderungen zur Verhinderung eines Absturzes der Förderseilscheibe von der Achse sowie der Achse samt Seilscheibe bei Schleppliften;
-- 30. Erd- und Kurzschlussüberwachungseinrichtung des Streckensicherheitsstromkreises bei Schleppliften;
-- 31. Gehängerohre, Einziehvorrichtungen bei Schleppliften.
+- 29. Lageüberwachungen von Förderseilscheiben und Verdrehüberwachungen von Umlenkscheibenachsen sowie konstruktive Änderungen zur Verhinderung eines Absturzes der Förderseilscheibe von der Achse sowie der Achse samt Seilscheibe bei Schleppliften, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 30. Erd- und Kurzschlussüberwachungseinrichtungen des Streckensicherheitsstromkreises bei Schleppliften, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 31. Gehängerohre, Einziehvorrichtungen bei Schleppliften, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 32. niveaugleiche Kreuzungen von Schlepplifttrassen mit Schipisten, einschließlich der dafür notwendigen baulichen Einrichtungen (z. B. Bügelaufschlagrampe und zugehörige Sicherheitseinrichtungen, Absicherungen und Fahrgasthinweise);
+- 33. zusätzliche Sicherheitseinrichtungen zur Überwachung der eingezogenen Lage der Schleppliftgehänge und Überfahrsicherungen bei Schleppliften, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 34. Betrieb mit einer gegenüber dem bewilligten Zustand geringeren Anzahl an Gehängen (max. minus 10 %) bei Schleppliften;
+- 35. Lüftungseinrichtungen von Fahrbetriebsmitteln;
+- 36. zusätzlicher Einbau von Seilentgleisungsschaltern samt Montageteil und allenfalls schweren Rollen bei Schleppliften, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 37. Wippendrehbegrenzungen von Rollenbatterien;
+- 38. zusätzliche Montagefahrzeuge, die mit den bei der Seilbahn genehmigten identisch sind, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 39. zusätzliche Lastenfahrzeuge, die mit den bei der Seilbahn genehmigten identisch sind, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 40. Wartungsgehänge bei Schleppliften;
+- 41. Beleuchtungsanlagen für Fahrten bei Dunkelheit bei Schleppliften einschließlich der erforderlichen Zusatzeinrichtungen für Beleuchtung und Streckenlautsprecher bei Stromausfall (z. B. Batterien);
+- 42. zusätzlicher Einbau von Revisionsantrieben bei Schleppliften mit hoher Seilführung einschließlich der Überwachungseinrichtungen gegen gleichzeitigen Betrieb mit dem Antrieb, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 43. zusätzliche Einrichtungen zur Überwachung des offenen Zustandes der Bremsen bei Schleppliften, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 44. zusätzliche Einrichtungen zur Überwachung der Fahrgeschwindigkeit von drehzahlgeregelten Antrieben bei Schleppliften, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 45. zusätzliche Erdereinrichtungen für das Förderseil bei Schleppliften, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen;
+- 46. zusätzliche Überspannungsableiter und Erdungsschalter für Steuer- und Fernmeldeleitungen bei Schleppliften, sofern diese Baumaßnahmen nicht unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40080652","since":"2006-08-02"} -->
+<!-- {"label":"§ 7","id":"NOR40133704","since":"2011-12-14","amended_by":"BGBl. II Nr. 412/2011"} -->
 
 **Genehmigungsfreie Bauvorhaben gemäß § 18 Abs. 1 Z 2 SeilbG 2003**
-§ 7. Genehmigungsfreie Bauvorhaben gemäß § 18 Abs. 1 Z 2 SeilbG 2003, für die eine Beiziehung einer Person im Sinne des § 20 SeilbG 2003 nicht erforderlich ist, sind nachstehend angeführte Zu- oder Umbauten:
+§ 7. Bauvorhaben gemäß § 18 Abs. 1 Z 2 SeilbG 2003, für die eine Beiziehung einer Person im Sinne des § 20 SeilbG 2003 nicht erforderlich ist, sind nachstehend angeführte Zu- oder Umbauten sowie damit verbundene Abtragungsmaßnahmen:
 - 1. Elektroinstallationen im Umfang einer Hausinstallation;
-- 2. Maßnahmen zur Verbesserung des Energieversorgungsnetzes;
+- 2. Maßnahmen zur Verbesserung der Energieversorgung (elektrische Anlagen bis 1 000 Volt);
 - 3. Erdungs- und Blitzschutzanlage;
-- 4. Signaleinrichtungen ohne Verbindung zu elektrischen Teilsystemen, die nicht in Sicherheitskreise der Seilbahn eingebunden sind;
-- 5. Erdkabelverbindungen zwischen den Stationen einer oder mehrerer Seilbahnen, sofern keine Verbindungen zu elektrischen Teilsystemen bestehen;
+- 4. Signaleinrichtungen ohne Verbindung zu elektrischen Teilsystemen;
+- 5. Erdkabelverbindungen, sofern keine Verbindungen zu elektrischen Teilsystemen bestehen;
 - 6. Zu- und Abgangseinrichtungen, sofern sie keine betriebliche Steuerfunktion erfüllen;
 - 7. Schall- und Wärmedämmung von Gebäuden;
-- 8. Austausch von Fenstern;
+- 8. Fenster mit Ausnahme jener von Betriebsräumen zur Beobachtung des Fahrgastverkehrs oder des Betriebsablaufes;
 - 9. Innenausbau von Gebäuden (beispielsweise Veränderung von nicht tragenden Innenwänden, Zu- und Umbau von Sanitäranlagen);
 - 10. Unterstände zum Schutz vor Witterungseinflüssen;
 - 11. Anbringung oder Änderung von Außenjalousien und Markisen, Blendschutzmaßnahmen;
 - 12. Wand- und Bodenbeläge in Fahrbetriebsmitteln, Stationen und auf Verkehrswegen;
-- 13. Gebäude und Flugdächer (einschließlich Carports) bis 3,0 m Traufenhöhe und 20 m² bebauter Fläche, sofern sie nicht zum ständigen Aufenthalt von Personen oder der Lagerung gefährlicher Stoffe dienen;
+- 13. Gebäude und Flugdächer (einschließlich Carports) bis 3,0 m Traufenhöhe und 20 m² bebauter Fläche, sofern sie nicht zum ständigen Aufenthalt von Personen oder der Lagerung gefährlicher Stoffe dienen, einschließlich der damit verbundenen infrastrukturellen Einrichtungen;
 - 14. Einfriedungen bis zu einer maximalen Höhe von 1,5 m;
 - 15. Abschrankungen, Absperrvorrichtungen und Handläufe;
 - 16. Oberflächenbefestigungen für bestehende Kraftfahrzeug-Stellplätze und Lagerplätze;
 - 17. Werbeeinrichtungen an den Stationen sowie in den Stationsbereichen, sofern diese keine Sicherheitshinweise beeinträchtigen;
 - 18. Wasserversorgungsanlagen, Abwasserbeseitigungsanlagen, Abwasserreinigungsanlagen, Kläranlagen und Hauskanalanlagen;
 - 19. Solaranlagen;
-- 20. Installation der Leuchtschilder „BÜGEL ZU/CLOSE“ und des damit in Zusammenhang stehenden Leuchtbalkens „Rot-Grün“.
+- 20. Leuchtschilder „Bügel ZU/CLOSE“, Leuchtbalken „Rot-Grün“ sowie Hinweisschilder „Bügel ZU“;
+- 21. Bergegeräte, ausgenommen Abseilgeräte;
+- 22. zusätzliche bewegliche Bergeeinrichtungen oder Bauteile davon, die mit den bei der Seilbahn genehmigten identisch sind;
+- 23. Arbeitsbühnen in den Abstellbahnhöfen oder bei Abstell- und Wartungsgleisen;
+- 24. Windwarneinrichtungen ohne Verbindung zur Seilbahnsteuerung;
+- 25. zusätzliche Sicherheitseinrichtungen zur Überwachung der eingezogenen Lage der Schleppliftgehänge und Überfahrsicherungen bei Schleppliften, unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 26. Lageüberwachungen von Förderseilscheiben und Verdrehüberwachungen von Umlenkscheibenachsen sowie konstruktive Änderungen zur Verhinderung eines Absturzes der Förderseilscheibe von der Achse sowie der Achse samt Seilscheibe bei Schleppliften unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 27. Erd- und Kurzschlussüberwachungseinrichtungen des Streckensicherheitsstromkreises bei Schleppliften unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 28. Gehängerohre und Einziehvorrichtungen bei Schleppliften unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 29. interne Telekommunikationseinrichtungen;
+- 30. Betriebsfunkanlagen, sofern keine Systemänderung vorgenommen wird;
+- 31. technische Einrichtungen für betriebliche Durchsagen an die Fahrgäste in den Stationen und auf der Strecke, ausgenommen in Fahrbetriebsmitteln;
+- 32. Informationsträger an Sesselschließbügeln, sofern das Einvernehmen mit dem Hersteller des Sessels hergestellt wurde;
+- 33. zusätzlicher Einbau von Seilentgleisungsschaltern samt Montageteil und allenfalls schweren Rollen bei Schleppliften, unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 34. zusätzliche Montagefahrzeuge, die mit den bei der Seilbahn genehmigten identisch sind, unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 35. zusätzliche Lastenfahrzeuge, die mit den bei der Seilbahn genehmigten identisch sind, unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 36. zusätzlicher Einbau von Revisionsantrieben bei Schleppliften mit hoher Seilführung einschließlich der Überwachungseinrichtungen gegen gleichzeitigen Betrieb mit dem Antrieb, unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 37. zusätzliche Einrichtungen zur Überwachung des offenen Zustandes der Bremsen bei Schleppliften, unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 38. zusätzliche Einrichtungen zur Überwachung der Fahrgeschwindigkeit von drehzahlgeregelten Antrieben bei Schleppliften, unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 39. zusätzliche Erdereinrichtungen für das Förderseil bei Schleppliften, unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 40. zusätzliche Überspannungsableiter und Erdungsschalter für Steuer- und Fernmeldeleitungen bei Schleppliften, unter Beiziehung eines im Seilbahnbau tätigen Fachunternehmens;
+- 41. Halterungen für Geräte (beispielsweise für optische Seilprüfgeräte).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40080653","since":"2006-08-02"} -->
+<!-- {"label":"§ 8","id":"NOR40133705","since":"2011-12-14","amended_by":"BGBl. II Nr. 412/2011"} -->
 
 **3. Abschnitt: Änderung von Sicherheitsbauteilen**
-§ 8. (1) Über Änderungen von Sicherheitsbauteilen gemäß § 18 Abs. 3 SeilbG 2003 ist die zuständige Behörde vom Seilbahnunternehmen spätestens sechs Wochen vor vorgesehenem Baubeginn unter Anschluss einer detaillierten Beschreibung des Bauvorhabens und einer Sicherheitsanalyse in Kenntnis zu setzen. Die zuständige Behörde kann gemäß § 18 Abs. 3 Z 5 SeilbG 2003 verlangen, dass weitere Unterlagen zur Beurteilung der Genehmigungsfreiheit vorgelegt werden. Vor Durchführung der Änderung ist die Entscheidung der zuständigen Behörde abzuwarten.
-(2) Bei Änderungen von Sicherheitsbauteilen gemäß § 18 Abs. 3 SeilbG 2003 hat das Seilbahnunternehmen der zuständigen Behörde den Baufertigstellungsbericht und die Konformitätserklärungen jeweils in einfacher Ausfertigung umgehend nach Fertigstellung zu übermitteln.
+§ 8. Über Änderungen von Sicherheitsbauteilen gemäß § 18 Abs. 3 SeilbG 2003 ist die zuständige Behörde vom Seilbahnunternehmen spätestens sechs Wochen vor vorgesehenem Baubeginn unter Anschluss einer detaillierten Beschreibung des Bauvorhabens und einer Sicherheitsanalyse in Kenntnis zu setzen. Die zuständige Behörde kann gemäß § 18 Abs. 3 Z 5 SeilbG 2003 verlangen, dass weitere Unterlagen zur Beurteilung der Genehmigungsfreiheit vorgelegt werden. Vor Durchführung der Änderung ist die Entscheidung der zuständigen Behörde abzuwarten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40080654","since":"2006-08-02"} -->
+<!-- {"label":"§ 9","id":"NOR40133706","since":"2011-12-14","amended_by":"BGBl. II Nr. 412/2011"} -->
 
 **4. Abschnitt: Pflichten des Seilbahnunternehmens**
 **Unterlagen**
@@ -133,7 +167,8 @@ language_status: "official"
 (2) Für genehmigungsfreie Bauvorhaben gemäß § 18 Abs. 3 SeilbG 2003 sind zusätzlich folgende Unterlagen einzuholen und den Unterlagen gemäß Abs. 1 anzuschließen:
 - 1. Konformitätserklärungen gemäß Abschnitt 7 SeilbG 2003;
 - 2. Sicherheitsanalyse;
-- 3. Beurteilung durch eine Benannte Stelle, dass das Bauvorhaben keinen nachteiligen Einfluss auf andere Bauteile der Seilbahn hat.
+- 3. Bestätigung einer Benannten Stelle, dass das Bauvorhaben keinen nachteiligen Einfluss auf andere Bauteile der Seilbahn hat. Der zuständigen Behörde sind der Baufertigstellungsbericht und die Konformitätserklärungen jeweils in einfacher Ausfertigung umgehend nach Fertigstellung zu übermitteln.
+(3) Werden bei genehmigungsfreien Bauvorhaben gemäß § 18 Abs. 1 Z 1 und Z 2 SeilbG 2003 Sicherheitsbauteile gemäß § 9 SeilbG 2003 eingesetzt, sind Konformitätserklärungen gemäß Abschnitt 7 SeilbG 2003 einzuholen. Die Konformitätserklärungen sind der zuständigen Behörde jeweils in einfacher Ausfertigung umgehend nach Fertigstellung zu übermitteln.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40080655","since":"2006-08-02"} -->
@@ -172,9 +207,9 @@ language_status: "official"
 § 14. Der gemäß § 12 Abs. 1 bestellte Bauleiter hat einen Baufertigstellungsbericht zu erstellen, in welchem der ordnungsgemäße Zu- oder Umbau und die ordnungsgemäße Durchführung der für die Betriebssicherheit erforderlichen Erprobungen bzw. die ordnungsgemäße Abtragung zu bestätigen sind. Der Baufertigstellungsbericht ist zu datieren und vom Bauleiter sowie vom Seilbahnunternehmen zu unterfertigen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40080660","since":"2006-08-02"} -->
+<!-- {"label":"§ 15","id":"NOR40133707","since":"2011-12-14","amended_by":"BGBl. II Nr. 412/2011"} -->
 
-**5. Abschnitt: Personen gemäß § 20 SeilbG 2003**
+**6. Abschnitt: Personen gemäß § 20 SeilbG 2003**
 **Verzeichnis**
 § 15. (1) Das Verzeichnis der Personen gemäß § 20 SeilbG 2003 wird vom Bundesminister für Verkehr, Innovation und Technologie geführt und ist nach folgenden seilbahnspezifischen Fachgebieten unterteilt:
 - 1. Maschinenbautechnik: seilbahntechnische und allgemeine Maschinenbautechnik umfasst bei Bauvorhaben gemäß §§ 18 und 48 Abs. 1 SeilbG 2003 das gesamte Fachgebiet Maschinenbau einschließlich der verkehrstechnischen Belange sowie die damit im Zusammenhang stehenden einfachen baulichen Herstellungen.
@@ -231,3 +266,8 @@ language_status: "official"
 
 **Übergangsbestimmung**
 § 20. Hinsichtlich jener Teile von Schleppliftanlagen, die derzeit in die Bauordnungskompetenz der Länder fallen, tritt diese Verordnung zum Zeitpunkt der Rechtskraft der Novellierung der Gewerbeordnung, mit der Schlepplifte generell von Art. 10 Abs. 1 Z 8 des Bundes-Verfassungsgesetzes ausgenommen werden, in Kraft.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40133708","since":"2011-12-14","amended_by":"BGBl. II Nr. 412/2011"} -->
+
+§ 21. Soweit in dieser Verordnung personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
