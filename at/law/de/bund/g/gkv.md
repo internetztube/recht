@@ -13,7 +13,7 @@ language_status: "official"
 # Grenzwerteverordnung 2025
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40020027","since":"2001-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40135094","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Anwendungsbereich und Begriffsbestimmungen**
 § 1. (1) Diese Verordnung gilt für Arbeitsstätten, Baustellen und auswärtige Arbeitsstellen im Sinne des ASchG.
@@ -24,6 +24,7 @@ language_status: "official"
 (3) „Nichtflüchtige Schwebstoffe“ sind Schwebstoffe, deren Dampfdruck so klein ist, dass bei Raumtemperatur keine gefährlichen Konzentrationen in der Dampfphase auftreten können.
 (4) „Einatembare Fraktion“ ist der Massenanteil aller Schwebstoffe, der durch Mund und Nase eingeatmet wird.
 (5) „Alveolengängige Fraktion“ ist der Massenanteil der eingeatmeten Partikel, der bis in die nicht-ciliierten Luftwege vordringt.
+(6) „Absauggeräte“ im Sinne dieser Verordnung sind Entstauber, Industriestaubsauger, Kehrsaugmaschinen und Arbeitsmittel mit integrierter Absaugung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40090994","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
@@ -42,13 +43,12 @@ language_status: "official"
 (2) Die Einhaltung der TRK-Werte soll das Risiko einer Beeinträchtigung der Gesundheit vermindern, vermag dieses jedoch nicht vollständig auszuschließen. TRK-Werte werden für solche gesundheitsgefährdenden Arbeitsstoffe aufgestellt, für die nach dem Stand der Wissenschaft keine als unbedenklich anzusehende Konzentration angegeben werden kann.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40090996","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40135095","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Beurteilungszeitraum für MAK-Werte und TRK-Werte**
 § 4. (1) Der Beurteilungszeitraum für Grenzwerte im Sinne des § 45 Abs. 1 und 2 ASchG (MAK-Werte und TRK-Werte) wird wie folgt festgelegt:
 - 1. Wenn der Grenzwert als „Tagesmittelwert“ angegeben ist, gilt als Beurteilungszeitraum eine in der Regel achtstündige Exposition bei Einhaltung einer durchschnittlichen Wochenarbeitszeit von 40 Stunden (in Vierschichtbetrieben 42 Stunden je Woche im Durchschnitt von vier aufeinander folgenden Wochen).
-- 2. Wenn der Grenzwert als „Jahresmittelwert“ angegeben ist, gilt als Beurteilungszeitraum ein Jahr.
-- 3. Wenn der Grenzwert als „Kurzzeitwert“ angegeben ist, gilt als Beurteilungszeitraum
+- 2. Wenn der Grenzwert als „Kurzzeitwert“ angegeben ist, gilt als Beurteilungszeitraum
   - a) ein Zeitraum von 15 Minuten oder
   - b) wenn in Anhang I (Spalte 10) für einen bestimmten Arbeitsstoff ein anderer Zeitraum festgelegt ist, dieser Zeitraum.
 (2) Kurzzeitwerte mit einem Beurteilungszeitraum von 15 Minuten dürfen innerhalb von acht Stunden insgesamt höchstens eine Stunde lang erreicht werden.
@@ -71,16 +71,16 @@ language_status: "official"
 - 2. 10 mg/m³ alveolengängige Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40050742","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40135096","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **MAK-Werte für Kohlenwasserstoffdämpfe**
 § 6. (1) Treten in der Luft am Arbeitsplatz Dampfgemische von ausschließlich kohlenstoff- und wasserstoffhaltigen Kohlenwasserstoffen auf, gelten die folgenden MAK-Werte.
 (2) Der MAK-Wert für Kohlenwasserstoffdämpfe beträgt als Tagesmittelwert:
-- 1. 200 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von weniger als 1 %, an n-Hexan von weniger als 5 % und an Cyclo-/Isohexanen von weniger als 25 %,
-- 2. 70 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von 1 % bis 25 % und an Hexanen von weniger als 1 %,
-- 3. 20 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von mehr als 25 %,
-- 4. 50 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an n-Hexan von 5 % oder mehr,
-- 5. 170 ml/m³ für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von weniger als 1 %, an n-Hexan von weniger als 5 % und an Cyclo-/Isohexanen von 25 % oder mehr.
+- 1. 200 ml/m3 für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von weniger als 1 %, an n-Hexan von weniger als 5 % und an Cyclo-/Isohexanen von weniger als 25 %,
+- 2. 70 ml/m3 für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von 1 % bis 25 % und an Hexanen von weniger als 1 %,
+- 3. 20 ml/ m3 für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von mehr als 25 %,
+- 4. 50 ml/ m3 für Kohlenwasserstoffgemische mit einem Gehalt an n-Hexan von 5 % oder mehr,
+- 5. 170 ml/ m3 für Kohlenwasserstoffgemische mit einem Gehalt an aromatischen Kohlenwasserstoffen von weniger als 1 %, an n-Hexan von weniger als 5 % und an Cyclo-/Isohexanen von 25 % oder mehr.
 Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkeit zu verstehen.
 (3) In folgenden Fällen gilt der niedrigste nach Abs. 2 Z 1 bis 5 jeweils in Betracht kommende MAK-Wert:
 - 1. wenn die Zuordnung eines Kohlenwasserstoffgemisches zu Abs. 2 Z 1 bis 5 nicht bekannt ist oder
@@ -89,7 +89,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (5) Unbeschadet des Abs. 1
 - 1. gelten gegebenenfalls die MAK-Werte oder TRK-Werte der in den Dampfgemischen enthaltenen Stoffe und
 - 2. gilt, sofern in den Dampfgemischen ein krebserzeugender Kohlenwasserstoff enthalten ist, für den kein MAK-Wert oder TRK-Wert festgelegt ist, die Verpflichtung, gemäß § 45 Abs. 7 ASchG dafür zu sorgen, dass die Konzentration dieses Stoffes in der Luft am Arbeitsplatz stets so gering wie möglich ist.
-(6) Liefert ein Messverfahren zur Ermittlung der Kohlenwasserstoffdämpfe gemäß § 6 GKV 2003 Ergebnisse in der Einheit mg/m³, so ist unter Zugrundelegung der Molmasse von Octan auf die Einheit ml/m³ umzurechnen.
+(6) Liefert ein Messverfahren zur Ermittlung der Kohlenwasserstoffdämpfe gemäß Abs. 1 bis 4 Ergebnisse in der Einheit mg/ m3, so ist unter Zugrundelegung der Molmasse von Octan auf die Einheit ml/m3 umzurechnen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40020033","since":"2001-10-01"} -->
@@ -112,36 +112,57 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (3) ArbeitnehmerInnen, die einen Arbeitstoff verwenden, der in Anhang I (Spalte 12) mit dem Hinweis „H“ versehen ist, sind darüber zu informieren, dass hinsichtlich des Arbeitsstoffes eine besondere Gefahr der Aufnahme durch die Haut besteht.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40090999","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
+<!-- {"label":"§ 9","id":"NOR40135097","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Handhabung des Anhangs I**
 § 9. (1) In Anhang I werden MAK-Werte und TRK-Werte von Gasen, Dämpfen und flüchtigen Schwebstoffen angegeben:
-- 1. als Volumen pro Volumeneinheit in der im Allgemeinen von Temperatur und Luftdruck unabhängigen Einheit „ml/m³“ (Milliliter pro Kubikmeter) oder „ppm“ (parts per million) und
-- 2. als in der Einheit des Luftvolumens befindliche Masse eines Stoffes in der von Temperatur und Luftdruck abhängigen Einheit „mg/m³“ (Milligramm pro Kubikmeter) für eine Temperatur von 20 °C und einen Luftdruck von 1013 hPa (1013 mbar).
+- 1. als Volumen pro Volumeneinheit in der im Allgemeinen von Temperatur und Luftdruck unabhängigen Einheit „ml/m3“ (Milliliter pro Kubikmeter) oder „ppm“ (parts per million) und
+- 2. als in der Einheit des Luftvolumens befindliche Masse eines Stoffes in der von Temperatur und Luftdruck abhängigen Einheit „mg/m3“ (Milligramm pro Kubikmeter) für eine Temperatur von 20 °C und einen Luftdruck von 1013 hPa (1013 mbar).
 (2) Ergeben sich zwischen den in Abs. 1 genannten Werten Umrechnungsdifferenzen, so ist vom Wert nach Abs. 1 Z 1 auszugehen.
-(3) In Anhang I werden MAK-Werte und TRK-Werte von nichtflüchtigen Schwebstoffen in „mg/m³“ (Milligramm pro Kubikmeter) angegeben.
+(3) In Anhang I werden MAK-Werte und TRK-Werte von nichtflüchtigen Schwebstoffen in „mg/m3“ (Milligramm pro Kubikmeter) angegeben.
 (4) In Anhang I (Spalte 12) sind
 - 1. sensibilisierende Arbeitsstoffe, die auch bei Einhaltung des MAK-Wertes oder des TRK-Wertes allergische Reaktionen in weit überdurchschnittlichem Maß auslösen, mit „S“ gekennzeichnet und
 - 2. Arbeitsstoffe, die die äußere Haut leicht zu durchdringen vermögen und bei deren Verwendung die Gefahr der Aufnahme durch die Haut daher wesentlich größer sein kann als durch Einatmung, mit „H“ gekennzeichnet. Diese Kennzeichnung weist jedoch nicht auf eine eventuelle Hautreizungsgefahr hin, da die Hautresorption auch ohne jede Hautreizung erfolgen kann.
 (5) In Anhang I sind MAK-Werte und TRK-Werte für Schwebstoffe
 - 1. mit „E“ gekennzeichnet, wenn sie sich auf die einatembare Fraktion beziehen und
 - 2. mit „A“ gekennzeichnet, wenn sie sich auf die alveolengängige Fraktion beziehen.
-(6) In Anhang I (Spalte 4) findet sich bei krebserzeugenden Arbeitsstoffen ein Verweis auf Anhang III (Liste krebserzeugender Arbeitsstoffe).
-(7) In Anhang I werden TRK-Werte von Fasern als Konzentration in Fasern pro Kubikmetern (F/m³) angegeben. Eine Faser im Sinne des Anhangs I hat bei einem Verhältnis von Länge zu Durchmesser von größer als 3 : 1 eine Länge von mehr als fünf Mikrometer und einen Durchmesser von weniger als drei Mikrometer.
-(8) Wenn in Anhang I allgemein oder im Besonderen auf die Salze eines organischen Arbeitsstoffes Bezug genommen wird, ist, sofern nicht anderes angegeben, zur Beurteilung der Konzentration die Stammverbindung, von welcher das Salz abgeleitet ist, heranzuziehen.
+(6) In Anhang I (Spalte 4) sind fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Anhang VI)
+- 1. mit „F“ gekennzeichnet, wenn sie die Fruchtbarkeit beeinträchtigen können,
+- 2. mit „f“ gekennzeichnet, wenn sie vermutlich die Fruchtbarkeit beeinträchtigen können,
+- 3. mit“ D“ gekennzeichnet, wenn sie das Kind im Mutterleib schädigen können,
+- 4. mit „d“ gekennzeichnet, wenn sie vermutlich das Kind im Mutterleib schädigen können,
+- 5. mit „L“ gekennzeichnet, wenn sie Säuglinge über die Muttermilch schädigen können.
+(7) In Anhang I (Spalte 5) findet sich bei krebserzeugenden Arbeitsstoffen ein Verweis auf Anhang III (Liste krebserzeugender Arbeitsstoffe).
+(8) In Anhang I werden TRK-Werte von Fasern als Konzentration in Fasern pro Kubikmetern (F/m3) angegeben. Eine Faser im Sinne des Anhangs I hat bei einem Verhältnis von Länge zu Durchmesser von größer als 3 : 1 eine Länge von mehr als fünf Mikrometer und einen Durchmesser von weniger als drei Mikrometer.
+(9) Wenn in Anhang I allgemein oder im Besonderen auf die Salze eines organischen Arbeitsstoffes Bezug genommen wird, ist, sofern nicht anderes angegeben, zur Beurteilung der Konzentration die Stammverbindung, von welcher das Salz abgeleitet ist, heranzuziehen.
+(10) Bei Arbeitsstoffen, die in der Luft sowohl als Schwebstoff als auch teilweise als Dampf vorliegen, bezieht sich der Grenzwert auf die Gesamtkonzentration des Stoffes als Schwebstoff und als Dampf. Die Grenzwerte für Kühlschmierstoffe bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40020036","since":"2001-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR40135098","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **2. Abschnitt**
-**Krebserzeugende Arbeitsstoffe**
-**Einstufung und Unterteilung**
+**Krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe**
+**Einstufung und Unterteilung von krebserzeugenden Arbeitsstoffen**
 § 10. (1) Als krebserzeugend im Sinne des 4. Abschnittes des ASchG gelten jedenfalls Arbeitsstoffe, die
-- 1. in Anhang III (Liste krebserzeugender Arbeitsstoffe) genannt sind oder
-- 2. nach den Bestimmungen des Chemikaliengesetzes 1996 oder des Pflanzenschutzmittelgesetzes 1997 als krebserzeugend einzustufen oder zu kennzeichnen sind.
+- 1. in Anhang III (Liste krebserzeugender Arbeitsstoffe) oder Anhang V (Liste von Hölzern, deren Stäube als eindeutig krebserzeugend gelten) genannt sind oder
+- 2. nach den Bestimmungen des Chemikaliengesetzes 1996, der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1, oder des Pflanzenschutzmittelgesetzes 2011 als krebserzeugend einzustufen oder zu kennzeichnen sind.
 (2) Krebserzeugende Arbeitsstoffe werden unterteilt in
 - 1. eindeutig krebserzeugende Arbeitsstoffe, das sind Arbeitsstoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen oder sich im Tierversuch als krebserzeugend erwiesen haben, und
 - 2. Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potenzial.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40135113","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+
+**Einstufung und Unterteilung von fortpflanzungsgefährdenden (reproduktionstoxischen) Arbeitsstoffen**
+§ 10a. (1) Als fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe im Sinne des 4. Abschnittes des ASchG gelten jedenfalls Arbeitsstoffe, die
+- 1. in Anhang VI (fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe) genannt sind oder
+- 2. nach den Bestimmungen des Chemikaliengesetzes 1996, der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1, oder des Pflanzenschutzmittelgesetzes 2011 als fortpflanzungsgefährdende Stoffe einzustufen und zu kennzeichnen sind.
+(2) Fortpflanzungsgefährdende Stoffe werden unterteilt in:
+- 1. kann die Fruchtbarkeit beeinträchtigen,
+- 2. kann vermutlich die Fruchtbarkeit beeinträchtigen,
+- 3. kann das Kind im Mutterleib schädigen,
+- 4. kann vermutlich das Kind im Mutterleib schädigen,
+- 5. kann Säuglinge über die Muttermilch schädigen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40020037","since":"2001-10-01"} -->
@@ -175,119 +196,121 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 6. beabsichtigte Maßnahmen zur Gefahrenverhütung gemäß §§ 43 und 45 Abs. 5 ASchG.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40079285","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40135099","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Schutz- oder Arbeitskleidung**
 § 14. (1) ArbeitgeberInnen müssen den ArbeitnehmerInnen, für die die Gefahr einer Einwirkung von eindeutig krebserzeugenden Arbeitsstoffen besteht, zur Verfügung stellen:
 - 1. geeignete Schutzkleidung im Sinne der §§ 69 und 70 ASchG oder
 - 2. geeignete Arbeitskleidung im Sinne des § 71 Abs. 2 ASchG, sofern für die spezifischen chemischen Einwirkungen der verwendeten Arbeitsstoffe eine geeignete Schutzkleidung nicht erhältlich ist, und
 - 3. getrennte Aufbewahrungsmöglichkeiten für die Straßenkleidung einerseits und Arbeitskleidung oder persönliche Schutzausrüstung andererseits.
-(2) ArbeitgeberInnen müssen dafür sorgen, dass
-- 1. persönliche Schutzausrüstung nach jedem Gebrauch, erforderlichenfalls auch vor jedem Gebrauch, überprüft und gereinigt wird, und
-(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 242/2006)
+(2) ArbeitgeberInnen müssen dafür sorgen, dass persönliche Schutzausrüstung nach jedem Gebrauch, erforderlichenfalls auch vor jedem Gebrauch, überprüft und gereinigt wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40020041","since":"2001-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40135100","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
-**Umluftverbot und Ausnahmen**
-§ 15. (1) Bei Verwendung von eindeutig krebserzeugenden Arbeitsstoffen ist die Rückführung von Abluft, auch wenn diese gereinigt ist, in Räume verboten (Umluftverbot).
-(2) Bei Klimaanlagen, Lüftungsanlagen oder Absaugeinrichtungen (Absauganlagen oder Absauggeräten) mit Abluftführung ins Freie gilt das Umluftverbot nicht, wenn die Luftrückführung zur Wärmerückgewinnung während der Heizperiode genutzt wird, die belastete Luft nicht in vorher unbelastete Arbeitsbereiche geführt wird und die Voraussetzungen nach Abs. 4 vorliegen.
-(3) Bei Absauggeräten ohne Abluftführung ins Freie gilt das Umluftverbot nicht, wenn die belastete Luft nicht in vorher unbelastete Arbeitsbereiche geführt wird, die Voraussetzungen nach Abs. 4 vorliegen und
-- 1. wegen der räumlichen Beengtheit keine Absaugeinrichtung mit Abluftführung ins Freie installiert werden kann oder
-- 2. das Absauggerät ausschließlich zu folgenden Zwecken verwendet wird:
-  - a) zur Oberflächenreinigung (Industriestaubsauger, Kehrsaugmaschinen),
-  - b) zur Absaugung von handgeführten Arbeitsmitteln, bei denen ein Anschluss an ein Gerät mit Abluftführung ins Freie nicht möglich ist, oder
-  - c) zur Absaugung von ständig wechselnden Emissionsquellen oder ständig wechselnden Einsatzstellen.
-(4) Folgende Voraussetzungen müssen im Sinne des Abs. 2 und 3 vorliegen:
-- 1. Bei den eindeutig krebserzeugenden Arbeitsstoffen muss es sich um Schwebstoffe handeln, für die ein TRK-Wert festgelegt ist.
-- 2. Die Klimaanlage, Lüftungsanlage, Absauganlage und Absauggeräte müssen nachweislich (zB hinsichtlich der Filter und der Werte nach lit. b und c durch Prüfzertifikat des Herstellers) folgende Anforderungen erfüllen:
-  - a) der Anteil der rückgeführten Luft an der Zuluft darf maximal 50% betragen, wobei bei der Berechnung des erforderlichen Luftwechsels für natürliche Belüftung ein Zuluftstrom von einmal dem Raumvolumen (m³) pro Stunde anzunehmen ist,
-  - b) die Konzentration des krebserzeugenden Schwebstoffes in der rückgeführten Luft (nach dem Filter) darf ein Zehntel des TRK-Wertes nicht überschreiten,
-  - c) die gesamte Staubbeladung in der rückgeführten Luft darf insgesamt 1 mg/m³ nicht überschreiten.
+**Luftrückführung**
+§ 15. (1) Bei Verwendung von eindeutig krebserzeugenden Arbeitsstoffen (Gasen, Dämpfen, Schwebstoffen) ist die Rückführung der Abluft von Klimaanlagen, Lüftungsanlagen oder Absaugeinrichtungen (Absauganlagen oder Absauggeräten), auch wenn diese gereinigt ist, in Räume verboten (Umluftverbot).
+(2) Für Klima- und Lüftungsanlagen ist die Luftrückführung bei Verwendung von eindeutig krebserzeugenden Schwebstoffen jedoch im Falle der Wärmerückgewinnung während der Heizperiode erlaubt, sofern die belastete Luft nicht in vorher unbelastete Arbeitsbereiche geführt wird und folgende Voraussetzungen vorliegen:
+- 1. Entweder es wird durch eine staubtechnische Prüfung nachgewiesen, dass die Konzentration des krebserzeugenden Schwebstoffes in der rückgeführten Luft ein Zwanzigstel des TRK-Wertes unterschreitet, oder
+- 2. die Klima- oder Lüftungsanlage erfüllt nachweislich folgende Anforderungen:
+  - a) der Anteil der rückgeführten Luft an der Zuluft darf maximal 50 % betragen, wobei bei der Berechnung des erforderlichen Luftwechsels für natürliche Belüftung ein Zuluftstrom von einmal dem Raumvolumen (m3) pro Stunde anzunehmen ist,
+  - b) die Konzentration des krebserzeugenden Schwebstoffes in der rückgeführten Luft darf ein Zehntel des TRK-Wertes nicht überschreiten und
+  - c) die gesamte Staubbeladung in der rückgeführten Luft darf insgesamt 1 mg/m3 nicht überschreiten.
+(3) Für Absauganlagen und Absauggeräte ist die Luftrückführung bei Verwendung von eindeutig krebserzeugenden Schwebstoffen erlaubt, wenn die Voraussetzungen nach Abs. 2 Z 1 oder 2 erfüllt sind. Abweichend von Abs. 2 Z 1 und 2 können Industriestaubsauger zum Zwecke der Abreinigung oder zur Absaugung von Holzbearbeitungsmaschinen gemäß § 16a Abs. 5 eingesetzt werden, wenn die Konzentration des Schwebstoffes in der rückgeführten Luft ein Zehntel des TRK-Wertes nicht überschreitet.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40091000","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40135101","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **3. Abschnitt**
 **Sonderbestimmungen für Holzstaub**
-**Holzstaub: TRK-Wert und Pflicht zur Absaugung**
-§ 16. (1) Abweichend von § 3 Abs. 1 gilt bei Verwendung der in Anhang IV, Listen A und B angeführten Maschinenarten an Stelle des in Anhang I mit 2 mg/m³ festgelegten TRK-Wertes für Holzstaub ein TRK-Wert von 5 mg/m³. In diesen Fällen sind jedoch alle technisch und organisatorisch möglichen Maßnahmen so auszuschöpfen, dass dieser Grenzwert im Einzelfall so weit als möglich unterschritten wird.
-(2) Bei Verwendung der Maschinen laut Anhang IV, Liste A ist eine wirksame Absaugung nach dem Stand der Technik in der Regel nicht möglich, sodass im Sinne des § 43 Abs. 2 Z 5 ASchG keine Verpflichtung zur Absaugung von Holzstaub besteht.
+**Holzstaub: Luftrückführung und TRK-Wert**
+§ 16. (1) § 15 gilt für alle Holzstäube.
+(2) Wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass an einem Arbeitsplatz wegen Verwendung einer der in Abs. 3 angeführten Holzbearbeitungsmaschinen der Grenzwert von 2 mg/m³ nicht eingehalten werden kann, gilt Folgendes:
+- 1. Es sind alle technisch und organisatorisch möglichen Maßnahmen so auszuschöpfen, dass dieser Grenzwert im Einzelfall so wenig wie möglich überschritten wird,
+- 2. Arbeitgeber/innen müssen dafür sorgen, dass Arbeitnehmer/innen Atemschutz tragen und
+- 3. abweichend von § 3 Abs. 1 gilt an diesem Arbeitsplatz ein TRK-Wert von 5 mg/m³.
+(3) Abs. 2 gilt bei Verwendung folgender Holzbearbeitungsmaschinen:
+- 1. Doppelabkürzkreissägemaschinen, sofern sie keine Ausrückeinrichtung haben,
+- 2. Tischbandsägemaschinen,
+- 3. Tischoberfräsmaschinen in Industriebetrieben (soweit keine spiralförmigen Nutfräser eingesetzt werden können),
+- 4. Kopierfräsmaschinen, soweit sie nicht gekapselt werden können,
+- 5. Drechselbänke (in Drechslereien betrieben),
+- 6. Schleif- und Schwabbelböcke,
+- 7. Rundstabschleifmaschinen,
+- 8. Parkettschleifmaschinen und
+- 9. Handschleifmaschinen, sofern nicht Absaugung von Maschine und Schleiftisch erfolgt.
+(4) Auf Wunsch der Arbeitnehmer/innen ist ihnen auch bei Einhaltung des TRK-Wertes von 2 mg/m³ persönliche Schutzausrüstung (Atemschutz, Schutzbrille) zur Verfügung zu stellen.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40135114","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+
+**Holzstaub: Pflicht zur Absaugung**
+§ 16a. (1) Spanabhebende Holzbearbeitungsmaschinen müssen, sofern auf Grund des Arbeitsverfahrens eine Erfassung möglich ist und nach dem Stand der Technik eine Einrichtung zur Erfassung verfügbar ist, abgesaugt werden.
+(2) Folgende handgeführte Holzbearbeitungsmaschinen müssen mit einer Absauganlage oder einem Absauggerät mit Staubsammeleinrichtung im Gehäuse abgesaugt werden:
+- 1. Handkreissägen,
+- 2. Handhobelmaschinen,
+- 3. Handoberfräsmaschinen, sofern eine Einrichtung zur Erfassung nach dem Stand der Technik verfügbar ist,
+- 4. Flachdübelfräsmaschinen/Lamellendübelfräsmaschinen,
+- 5. Schleifmaschinen.
+(3) Bei Arbeiten mit handgeführten Schleifmaschinen muss ab 1. Januar 2015, über die Geräteabsaugung nach Abs. 2 hinausgehend, eine zusätzliche Absaugung erfolgen durch Verwendung:
+- 1. eines geeigneten Arbeitstisches für Schleifarbeiten mit integrierter Absaugung (Schleiftisch) oder
+- 2. einer anderen geeigneten Stauberfassung (zB Wand- oder Kabinenabsaugung).
+(4) Abweichend von Abs. 2 Z 5 und Abs. 3 dürfen handgeführte Schleifmaschinen mit integrierter Absaugung mit gehäuselosem Staubbeutel maximal eine Stunde pro Arbeitsschicht verwendet werden.
+(5) Von Abs. 1, 2 und 3 kann abgewichen werden, wenn sich aus der Ermittlung und Beurteilung der Gefahren eine Unterschreitung des Grenzwertes ergibt, weil Holzbearbeitungsmaschinen verwendet werden
+- 1. mit geringer Emission von einatembarem Holzstaub wie:
+  - a) Ständerbohrmaschinen bei Verwendung von Spiralbohrern,
+  - b) Astlochfräsmaschinen,
+  - c) Kettenstemmmaschinen,
+  - d) Maschinen mit geringer Zerspanung bei Montagearbeiten,
+  - e) Säge- und Spaneranlagen im Frischholzbereich in Sägewerken, wenn die Späne über Vibrorinnen (Rüttler) oder über Absaugung geführt werden,
+  - f) Streumaschinen (gekapselt) für die Spanplattenherstellung und
+  - g) Abbundanlagen (gekapselt).
+- 2. im Freien, in Hallen mit ausreichendem Luftdurchzug, unter Wetterschutzdächern oder auf Montagebaustellen mit beispielsweise folgenden Maschinen:
+  - a) transportable Kreissägemaschinen,
+  - b) Montagekreissägemaschinen,
+  - c) Zimmereihandmaschinen für Abbund,
+  - d) Motorkettensägen und
+  - e) Abbundanlagen.
+- 3. mit einer geringen Zerspanungsleistung wie:
+  - a) Furnierkreissägen,
+  - b) Langloch-, Dübel- und Reihenbohrmaschinen.
+- 4. mit geringen Maschinenlaufzeiten (bis zu einer Stunde pro Schicht) wie:
+  - a) Ausleger- und Gehrungskappkreissägemaschinen,
+  - b) Tischbandsägemaschinen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40020043","since":"2001-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR40135102","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Holzstaub: Maßnahmen bei der Absaugung**
-§ 17. (1) Für Absauggeräte, die für Umluftbetrieb konzipiert sind (wie zB Entstauber, Arbeitsmittel mit integrierter Absaugung und eigenem Staubfiltersack, Industriestaubsauger, Kehrsaugmaschinen) gilt Folgendes:
-- 1. Sie müssen so gestaltet sein, dass Staubmengen, die beim Betrieb, bei vorhersehbaren Störungen oder beim Abreinigen in Arbeitsräume austreten, dem Stand der Technik entsprechend so gering wie möglich gehalten werden.
-- 2. Die Filteranlage und die Staubsammeleinrichtung müssen ein Gehäuse aus nichtbrennbarem Material aufweisen. Bei handgeführten Arbeitsmitteln mit integrierter Absaugung können die Staubfiltersäcke auch ohne Gehäuse ausgeführt sein.
-(2) Für Absauganlagen gilt Folgendes:
+§ 17. (1) Bei der Verwendung von Holzstaub gilt für Absauganlagen Folgendes:
 - 1. Die Ablagerungen müssen in einem Silo oder Bunker oder in Staubsammeleinrichtungen erfolgen.
 - 2. Staubsammeleinrichtungen müssen im Freien oder in einem vom Arbeitsraum zumindest brandhemmend getrennten Raum untergebracht sein.
 - 3. Die Filteranlagen müssen im Freien oder in einem vom Arbeitsraum zumindest brandhemmend getrennten Raum untergebracht sein, wobei dies auch der Raum nach Z 2 sein kann.
 - 4. Alle Teile, von den Erfassungsstellen bis zur Ablagerung des Staubes, müssen so gestaltet sein, dass Staubmengen, die beim Betrieb, bei vorhersehbaren Störungen oder beim Abreinigen in Arbeitsräume austreten, dem Stand der Technik entsprechend so gering wie möglich gehalten werden.
-(3) Ist bei Absauganlagen die Unterbringung von Filteranlage oder Staubsammeleinrichtung nach Abs. 2 auf Grund der Konstruktion der Absauganlage in Verbindung mit der räumlichen Beengtheit innerhalb geschlossener Bebauung nicht möglich, so kann eine Aufstellung im Arbeitsraum unter folgenden Voraussetzungen erfolgen:
+- 5. Die Möglichkeit zur Umschaltung auf Abluftbetrieb muss bei Filteranlagen gemäß Z 3 gegeben sein.
+(2) Ist bei Absauganlagen die Unterbringung von Filteranlage oder Staubsammeleinrichtung nach Abs. 1 auf Grund der Konstruktion der Absauganlage in Verbindung mit der räumlichen Beengtheit innerhalb geschlossener Bebauung nicht möglich, so kann eine Aufstellung im Arbeitsraum unter folgenden Voraussetzungen erfolgen:
 - 1. Alle Teile der Absauganlage, von den Erfassungsstellen bis zur Ablagerung des Staubes, müssen so gestaltet sein, dass Staubmengen, die beim Betrieb, bei Störungen oder beim Abreinigen in Arbeitsräume austreten, dem Stand der Technik entsprechend so gering wie möglich gehalten werden.
-- 2. Filteranlage und Staubsammeleinrichtungen müssen ein Gehäuse aus nichtbrennbarem Material aufweisen.
+- 2. Filteranlagen und Staubsammeleinrichtungen müssen ein geeignetes Gehäuse aufweisen.
 - 3. Pro Brandabschnitt und Arbeitsraum darf nur eine Filteranlage und Staubsammeleinrichtung aufgestellt werden.
-(4) Der ordnungsgemäße Zustand von Absauganlagen oder Absauggeräten, die Holzstaub absaugen, ist gewährleistet, wenn
+(3) Der ordnungsgemäße Zustand von Absauganlagen oder Absauggeräten (Absaugeinrichtungen), die Holzstaub absaugen, ist gewährleistet, wenn
 - 1. die Erfassungselemente gereinigt und sachgemäß eingestellt sind und
-- 2. die mittlere Luftgeschwindigkeit am absaugenden Anschlussstutzen der Erfassungselemente und in den Abluftleitungen mindestens 20 m/s, bei feuchten Spänen mindestens 28 m/s, beträgt.
-(5) Wenn bei automatischer Messung die mittlere Luftgeschwindigkeit am absaugenden Anschlussstutzen der Erfassungselemente die Werte nach Abs. 4 Z 2 unterschreitet, ist die Absaugeinrichtung außer Betrieb zu nehmen und vor Inbetriebnahme der ordnungsgemäße Zustand durch eine fachkundige Person oder erforderlichenfalls von einem hiezu befugten Fachunternehmen wieder herzustellen.
-(6) Erfolgt keine automatische Messung der mittleren Luftgeschwindigkeit an einer für das Abluftleitungssystem der Absaugeinrichtung repräsentativen Stelle, so ist mindestens einmal wöchentlich der ordnungsgemäße Zustand durch Sichtprüfung von einer fachkundigen Person zu kontrollieren, insbesondere hinsichtlich der
+- 2. die mittlere Luftgeschwindigkeit am absaugenden Anschlussstutzen der Erfassungselemente und in den Abluftleitungen mindestens 20 m/s, bei feuchten Spänen mindestens 28 m/s, beträgt. Bei Kantenanleimmaschinen beträgt dieser Wert mindestens 12 m/s.
+(4) Wenn bei automatischer Messung die mittlere Luftgeschwindigkeit am absaugenden Anschlussstutzen der Erfassungselemente die Werte nach Abs. 3 Z 2 unterschreitet, ist die Absaugeinrichtung außer Betrieb zu nehmen und vor Inbetriebnahme der ordnungsgemäße Zustand durch eine fachkundige Person oder erforderlichenfalls von einem hiezu befugten Fachunternehmen wieder herzustellen.
+(5) Erfolgt keine automatische Messung der mittleren Luftgeschwindigkeit an einer für das Abluftleitungssystem der Absaugeinrichtung repräsentativen Stelle, so ist mindestens einmal wöchentlich der ordnungsgemäße Zustand durch Sichtprüfung von einer fachkundigen Person zu kontrollieren, insbesondere hinsichtlich der
 - 1. Erfassungselemente und deren Einstellung,
 - 2. Filterelemente,
 - 3. Funktion von Einrichtungen für das Abreinigen und das Austragen,
 - 4. Funktionsfähigkeit der Absaugeinrichtung an den Absauganschlussstutzen der Erfassungselemente.
-(7) Ergibt die Sichtprüfung Abweichungen, die darauf schließen lassen, dass der ordnungsgemäße Zustand nicht gewährleistet ist, ist die Absaugeinrichtung außer Betrieb zu nehmen. Vor Inbetriebnahme ist der ordnungsgemäße Zustand von einer fachkundigen Person oder erforderlichenfalls von einem hiezu befugten Fachunternehmen wieder herzustellen und die für den ordnungsgemäßen Zustand erforderliche Luftgeschwindigkeit am absaugenden Anschlussstutzen der Absaugeinrichtung durch eine Kontrollmessung zu bestätigen.
-(8) Alle ArbeitnehmerInnen, die Holzbe- oder -verarbeitung durchführen, sind über die korrekte Einstellung der Erfassungselemente zu informieren.
+(6) Ergibt die Sichtprüfung Abweichungen, die darauf schließen lassen, dass der ordnungsgemäße Zustand nicht gewährleistet ist, ist die Absaugeinrichtung außer Betrieb zu nehmen. Vor Inbetriebnahme ist der ordnungsgemäße Zustand von einer fachkundigen Person oder erforderlichenfalls von einem hiezu befugten Fachunternehmen wieder herzustellen und die für den ordnungsgemäßen Zustand erforderliche Luftgeschwindigkeit am absaugenden Anschlussstutzen der Absaugeinrichtung durch eine Messung zu bestätigen.
+(7) Alle ArbeitnehmerInnen, die Holzbe- oder -verarbeitung durchführen, sind über die korrekte Einstellung der Erfassungselemente zu informieren.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40020044","since":"2001-10-01"} -->
+<!-- {"label":"§ 18","id":"NOR40135103","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Holzstaub: Reinigung**
 § 18. (1) Betriebsräume und Arbeitsmittel müssen regelmäßig von Holzstaubablagerungen gereinigt werden. Dabei ist zu vermeiden, dass Staub aufgewirbelt wird und in die Atemluft von ArbeitnehmerInnen gelangt.
-(2) Abblasen von Holzstaub mit Druckluft oder Kehren ist unzulässig. Beim Abreinigen sind saugende Verfahren (zB Saugpistolen, Industriestaubsauger) zu verwenden. Ist dies aus technischen Gründen nicht möglich, hat der/die ArbeitgeberIn dafür zu sorgen, dass von den ArbeitnehmerInnen, die die Reinigung durchführen, geeigneter Atemschutz getragen wird und dass andere ArbeitnehmerInnen nicht beeinträchtigt werden.
+(2) Abblasen von Holzstaub (zB von Werkstücken, Kleidung) mit Druckluft oder trockenes Kehren ist unzulässig. Beim Abreinigen sind saugende Verfahren (zB Saugpistolen, Industriestaubsauger) zu verwenden. Ist dies aus technischen Gründen nicht möglich, hat der/die ArbeitgeberIn dafür zu sorgen, dass von den ArbeitnehmerInnen, die die Reinigung durchführen, geeigneter Atemschutz getragen wird und dass andere ArbeitnehmerInnen nicht beeinträchtigt werden.
 (3) Alle ArbeitnehmerInnen, die Reinigungsarbeiten von Holzstaub durchführen, sind in der korrekten Beseitigung der Staubablagerungen zu unterweisen.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40050743","since":"2004-04-01"} -->
-
-**Hartholzstaub: Umluftverbot und Ausnahmen**
-§ 19. (1) Für Holzstaub gilt das Umluftverbot (§ 15 Abs. 1) nur dann, wenn in der Arbeitsstätte eine Bearbeitung oder Verarbeitung von Hartholz in erheblichem Umfang (§ 20) erfolgt. Als Hartholz im Sinne der §§ 19 und 20 gelten insbesondere die in Anhang V (Hartholz-Liste) angeführten Harthölzer.
-(2) Bei Klimaanlagen, Lüftungsanlagen oder Absaugeinrichtungen (Absauganlagen oder Absauggeräten) mit Abluftführung ins Freie gilt das Umluftverbot für Holzstaub nicht, wenn die Luftrückführung zur Wärmerückgewinnung während der Heizperiode genutzt wird, die belastete Luft nicht in vorher unbelastete Arbeitsbereiche geführt wird und die Voraussetzungen nach Abs. 4 Z 1 oder Z 2 vorliegen.
-(3) Bei Absauggeräten ohne Abluftführung ins Freie gilt das Umluftverbot für Holzstaub nicht, wenn die belastete Luft nicht in vorher unbelastete Arbeitsbereiche geführt wird, die Voraussetzungen nach Abs. 4 Z 1 oder Z 2 vorliegen und
-- 1. wegen der räumlichen Beengtheit keine Absaugeinrichtung mit Abluftführung ins Freie installiert werden kann oder
-- 2. das Absauggerät ausschließlich zu folgenden Zwecken verwendet wird:
-  - a) zur Oberflächenreinigung (Industriestaubsauger, Kehrsaugmaschinen),
-  - b) zur Absaugung von handgeführten Arbeitsmitteln, bei denen ein Anschluss an ein Gerät mit Abluftführung ins Freie nicht möglich ist, oder
-  - c) zur Absaugung von ständig wechselnden Emissionsquellen oder ständig wechselnden Einsatzstellen.
-(4) Folgende Voraussetzungen müssen im Sinne des Abs. 2 und 3 vorliegen:
-- 1. Entweder es kann durch eine staubtechnische Prüfung nachgewiesen werden, dass die Konzentration des Holzstaubes in der rückgeführten Luft 0,1 mg/m³ unterschreitet, oder
-- 2. die Klimaanlage, Lüftungsanlage, Absauganlage und Absauggeräte erfüllt nachweislich (zB hinsichtlich der Filter und der Werte nach lit. b und c durch Prüfzertifikat der HerstellerInnen) folgende Anforderungen:
-  - a) der Anteil der rückgeführten Luft an der Zuluft darf maximal 50% betragen, wobei bei der Berechnung des erforderlichen Luftwechsels für natürliche Belüftung ein Zuluftstrom von einmal dem Raumvolumen (m³) pro Stunde anzunehmen ist,
-  - b) die Konzentration des krebserzeugenden Schwebstoffes in der rückgeführten Luft (nach dem Filter) darf ein Zehntel des TRK-Wertes nicht überschreiten,
-  - c) die gesamte Staubbeladung in der rückgeführten Luft darf insgesamt 1 mg/m³ nicht überschreiten.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40050744","since":"2004-04-01"} -->
-
-**Hartholzstaub: Erheblicher Umfang**
-§ 20. (1) Eine Bearbeitung oder Verarbeitung von Hartholz in erheblichem Umfang liegt vor, wenn der Anteil an Hartholz 10% des Volumens der Fertigmenge überschreitet. Die Fertigmenge ist die um den Verschnitt verminderte Rohmenge. Die Rohmenge ist der Rauminhalt in m³ der verarbeiteten Rohstoffe, berechnet als Jahresdurchschnittswert aus dem Verbrauch der letzten zwei Jahre.
-(2) Der/die ArbeitgeberIn hat zunächst den Anteil an Hartholz in der Rohmenge zu berechnen und in Prozent des Volumens der Rohmenge anzugeben. Die Rohmenge besteht aus den innerhalb der letzten zwei Jahre durchschnittlich verbrauchten Mengen an
-- 1. Massivholz in m³, ausgenommen Hartholz,
-- 2. Massivholz Hartholz in m³,
-- 3. Holzwerkstoffen in m³, abzüglich des Anteils an Hartholz in Holzwerkstoffen, und dem
-- 4. Anteil an Harthölzern in m³ in Holzwerkstoffen.
-(3) Abweichend von Abs. 2 Z 3 und 4 sind mit Harthölzern furnierte Platten bei der Durchführung von Schleifarbeiten dem Hartholz zuzuordnen. Im Übrigen sind Holzwerkstoffe, die in unterschiedlichen Anteilen Harthölzer enthalten, gesondert anzugeben, wobei für jeden Holzwerkstoff der jeweilige Anteil an Harthölzern anzuführen ist. Wenn keine Angaben der HerstellerInnen oder ImporteurInnen vorliegen, ist ein Anteil an Hartholz von 20 % anzunehmen.
-(4) Beträgt der Anteil an Hartholz maximal 10% des Volumens der Rohmenge, ist damit der Nachweis erbracht, dass der Anteil an Hartholz 10% des Volumens der Fertigmenge nicht überschreitet. Da in diesem Fall kein erheblicher Anteil an Hartholz vorliegt, gilt das Umluftverbot nicht.
-(5) Beträgt der Anteil an Hartholz mehr als 13% des Volumens der Rohmenge, ist damit der Nachweis erbracht, dass der Anteil an Hartholz 10% des Volumens der Fertigmenge überschreitet. Da in diesem Fall ein erheblicher Anteil an Hartholz vorliegt, gilt das Umluftverbot.
-(6) Beträgt der Anteil an Hartholz mehr als 10% bis einschließlich 13% des Volumens der Rohmenge, ist in einem zweiten Berechnungsgang aus der Rohmenge die Fertigmenge zu ermitteln und danach der darin enthaltene Anteil an Hartholz zu bestimmen und in Prozent des Volumens der Fertigmenge anzugeben.
-(7) Zur Berechnung der Fertigmenge sind als Verschnitt jeweils abzuziehen:
-- 1. von der in der Rohmenge enthaltenen Menge an Massivholz in m³ (ausgenommen Hartholz): 40%;
-- 2. von der in der Rohmenge enthaltenen Menge an Massivhartholz in m³: 60%;
-- 3. von den in der Rohmenge enthaltenen Holzwerkstoffen einschließlich des Anteils an Hartholz in m³: 10%.
-(8) Die verbleibenden Holzmengen und Holzwerkstoffmengen bilden die Fertigmenge. Überschreitet der Anteil an Hartholz 10% des Volumens der Fertigmenge, liegt Hartholz in erheblichem Umfang vor, es gilt daher das Umluftverbot.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40079286","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
@@ -381,7 +404,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 - 5. Nach Beendigung der Arbeiten ist noch im Arbeits- oder Schleusenbereich der den Schutzanzügen anhaftende Staub abzuwaschen oder abzusaugen. In der Schleuse ist für je höchstens fünf Arbeitnehmer/innen, die gleichzeitig ihre Arbeit beenden, eine Dusche vorzusehen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40079293","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 28","id":"NOR40135104","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **5. Abschnitt:**
 **Messungen**
@@ -390,22 +413,18 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (2) Grenzwert-Vergleichsmessungen sind repräsentative Messungen der Exposition der Arbeitnehmer/innen, deren Ergebnisse Grenzwertvergleiche ermöglichen. Sie sind an repräsentativen Stellen unter repräsentativen Bedingungen durchzuführen. Wenn später Kontrollmessungen mit vereinfachten Messverfahren durchgeführt werden sollen, sind im Rahmen der Grenzwert-Vergleichsmessung dafür Messpunkte festzulegen und Referenz-Messergebnisse festzustellen.
 (3) Ergibt eine Grenzwert-Vergleichsmessung eine Grenzwertüberschreitung, ist die Wirksamkeit der Maßnahmen zur Gefahrenverhütung (§ 43 ASchG) zu prüfen. Erforderlichenfalls sind diese Maßnahmen zu ergänzen oder ihre Wirksamkeit zu verbessern und ist danach eine neuerliche Grenzwert-Vergleichsmessung durchzuführen. Ergibt diese wieder eine Grenzwertüberschreitung, und sind alle Maßnahmen nach § 43 ASchG ausgeschöpft, sind keine weiteren Messungen mehr erforderlich.
 (4) Wirken sich Änderungen, Erweiterungen oder Umgestaltungen auf die Konzentrationsverhältnisse erhöhend aus, sind neuerlich Grenzwert-Vergleichsmessung durchzuführen.
-(5) Abweichend von Abs. 1 bis 3 sind Grenzwert-Vergleichsmessungen nicht erforderlich, wenn durch eine Bewertung nach dem Stand der Technik unter Berücksichtigung von Vergleichsdaten (insbesondere Betriebsanleitungen, Angaben von Hersteller/innen oder Inverkehrbringer/innen sowie Berechnungsverfahren) repräsentativ für den jeweiligen Arbeitsplatz nachgewiesen wird, dass
-- 1. gegebenenfalls die anzuwendenden Kurzzeitwerte eingehalten sind und
-  - a. 20% jedes anzuwendenden MAK-Wertes als Tages- oder Jahresmittelwert oder des Bewertungsindex unterschritten sind oder
-  - b. 10% jedes anzuwendenden TRK-Wertes als Tages- oder Jahresmittelwert unterschritten sind oder
-- 2. bei zeitlich begrenzten Arbeitsvorgängen, wie zB Abbruch-, Sanierungs-, Reparatur- oder Instandhaltungsarbeiten bis zu 3 Monaten,
-  - a. entweder die anzuwendenden Grenzwerte unterschritten sind oder
-  - b. im Fall einer Grenzwertüberschreitung der Atemschutz so ausgewählt ist, dass bei seiner Benutzung die Grenzwerte individuell unterschritten sind.
+(5) Abweichend von Abs. 1 sind Grenzwert-Vergleichsmessungen nicht erforderlich, wenn durch eine Bewertung nach dem Stand der Technik unter Berücksichtigung von Vergleichsdaten (insbesondere Betriebsanleitungen, Angaben von Hersteller/innen oder Inverkehrbringer/innen, Berechungsverfahren sowie Messergebnisse vergleichbarer Arbeitsplätze) repräsentativ für den jeweiligen Arbeitsplatz nachgewiesen wird, dass die anzuwendenden Grenzwerte unterschritten werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40079294","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 29","id":"NOR40135105","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Kontrollmessungen**
 § 29. (1) Auf Grundlage der Ermittlung und Beurteilung der Gefahren sind im Sicherheits- und Gesundheitsschutzdokument angemessene Zeitabstände für Kontrollmessungen nach § 46 Abs. 6 ASchG festzulegen.
 (2) Ergeben zwei aufeinanderfolgende Kontrollmessungen eine längerfristige Einhaltung der Grenzwerte an einem Arbeitsplatz, können die Zeitabstände für Kontrollmessungen verdoppelt werden. Ergibt danach eine weitere Kontrollmessung die langfristige Einhaltung der Grenzwerte, können weitere Kontrollmessungen entfallen.
 (3) Kontrollmessungen sind nicht erforderlich in den Fällen des § 30.
-(4) Wenn die Grenzwert-Vergleichsmessung im Bereich des halben bis einfachen Grenzwertes als Tages- oder Jahresmittelwert oder des halben bis einfachen Bewertungsindex liegt, sind Kontrollmessungen mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten durchzuführen.
+(4) Kontrollmessungen sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten durchzuführen, wenn
+- 1. die Ergebnisse der Grenzwert-Vergleichsmessung im Bereich des halben bis einfachen Grenzwertes als Tagesmittelwert liegen, oder
+- 2. durch die Bewertung nach § 28 Abs. 5 nur eine Grenzwerteunterschreitung, aber nicht die konkrete Höhe der Arbeitsstoffkonzentration nachgewiesen werden kann.
 (5) Kontrollmessungen können mit vereinfachten Messverfahren durchgeführt werden, mit denen repräsentativ geprüft wird, ob sich die Expositionsverhältnisse an den gemäß § 28 Abs. 2 festgelegten Messpunkten geändert haben. Kontrollmessungen können aber auch als neuerliche Grenzwert-Vergleichsmessungen durchgeführt werden.
 (6) Neuerliche Grenzwert-Vergleichsmessungen sind jedenfalls durchzuführen, wenn eine Kontrollmessung um mehr als ein Drittel über dem Messergebnis der Grenzwert-Vergleichsmessung bzw. des festgestellten Referenz-Messergebnisses liegt.
 
@@ -421,43 +440,37 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (3) Überwachungen nach Abs. 1 sind jedenfalls erforderlich für das Befahren (Inspektion) von und für Arbeiten in oder an Betriebseinrichtungen, die gesundheitsgefährdende Arbeitsstoffe enthalten oder enthalten haben, oder in denen sich gesundheitsgefährdende Gase oder Dämpfe bilden oder ansammeln können oder in denen die Luft einen Sauerstoffgehalt von weniger als 17% erreichen kann.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40079296","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 31","id":"NOR40135106","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Gemeinsame Bestimmungen**
 § 31. (1) Messungen können durch vereinfachte Messverfahren, wie Messverfahren zur Feststellung des ungünstigsten Falls (worst case) oder Messungen von Stoffgemischen mittels Leitsubstanzen, ersetzt werden, wenn aus den Messergebnissen Messverpflichtungen und Maßnahmen eindeutig und repräsentativ abgeleitet werden können.
-(2) Grenzwert-Vergleichsmessungen müssen von geeigneten, fachkundigen Personen durchgeführt werden. Das sind Personen, die neben jenen Qualifikationen, die für die betreffende Messung erforderlich sind, auch die fachlichen Kenntnisse und Berufserfahrungen sowie die notwendigen Einrichtungen besitzen und die Gewähr für die gewissenhafte und repräsentative Durchführung der Messungen nach dem Stand der Technik bieten. Kontrollmessungen mit vereinfachten Messverfahren können auch von unterwiesenen Betriebsangehörigen durchgeführt werden. Messverfahren können in Probenahme und Analyse aufgeteilt sein, wobei sich dann die Anforderungen an Personen und an die notwendigen Einrichtungen auf den jeweiligen Abschnitt des Messverfahrens beziehen.
-(3) Messungen sind so zu dokumentieren (§ 5 ASchG), dass Umfang und Ergebnisse der Messungen eindeutig und nachvollziehbar sind.
+(2) Grenzwert-Vergleichsmessungen und Bewertungen nach § 28 Abs. 5 müssen von geeigneten, fachkundigen Personen durchgeführt werden. Das sind Personen, die neben jenen Qualifikationen, die für die betreffende Messung oder Bewertung erforderlich sind, auch die fachlichen Kenntnisse und Berufserfahrungen sowie die notwendigen Einrichtungen besitzen und die Gewähr für die gewissenhafte und repräsentative Durchführung nach dem Stand der Technik bieten. Kontrollmessungen mit vereinfachten Messverfahren können auch von unterwiesenen Betriebsangehörigen durchgeführt werden. Messverfahren können in Probenahme und Analyse aufgeteilt sein, wobei sich dann die Anforderungen an Personen und an die notwendigen Einrichtungen auf den jeweiligen Abschnitt des Messverfahrens beziehen.
+(3) Messungen und Bewertungen sind so zu dokumentieren (§ 5 ASchG), dass Repräsentativität, Umfang und Ergebnisse der Messungen und Bewertungen eindeutig und nachvollziehbar sind.
+(4) Soweit in diesem Abschnitt auf Grenzwerte Bezug genommen wird, gelten die betreffenden Bestimmungen auch für Bewertungsindices im Sinne des § 7.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40079297","since":"2006-07-01","amended_by":"BGBl. II Nr. 242/2006"} -->
+<!-- {"label":"§ 32","id":"NOR40135107","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Prüfungen**
-§ 32. (1) Absaug- oder mechanische Lüftungsanlagen zur Abführung von gesundheitsgefährdenden Arbeitsstoffen dürfen
-- 1. nur dann in Betrieb genommen werden, wenn vor ihrer erstmaligen Inbetriebnahme ihre Wirksamkeit durch eine repräsentative Messung der Absaug- bzw. Lüftungsleistung nachgewiesen wurde, und
-- 2. nur verwendet werden, wenn sie mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, auf ihren ordnungsgemäßen Zustand überprüft wurden.
-(2) Werden an Anlagen gemäß Abs. 1 Änderungen, Erweiterungen oder Umgestaltungen vorgenommen, die sich auf die Absaug- oder Lüftungsleistung auswirken, ist die Prüfung zu ergänzen.
-(3) Prüfungen sind so zu dokumentieren (§ 5 ASchG), dass Umfang und Ergebnisse der Prüfungen eindeutig und nachvollziehbar sind.
-(4) Die Prüfungen müssen von geeigneten, fachkundigen und hiezu berechtigten Personen (zB befugte Gewerbetreibende, akkreditierte Prüf- und Überwachungsstellen, Ziviltechniker/innen, Technische Büros - Ingenieurbüros, qualifizierte Betriebsangehörige) nach den Regeln der Technik durchgeführt werden.
+§ 32. (1) Absaug- oder mechanische Lüftungsanlagen zur Abführung von gesundheitsgefährdenden Arbeitsstoffen dürfen nur dann in Betrieb genommen werden, wenn vor ihrer erstmaligen Inbetriebnahme ihre Wirksamkeit bezogen auf die zu erwartende Exposition am Arbeitsplatz durch eine repräsentative Messung der Absaug- bzw. Lüftungsleistung nachgewiesen wurde.
+(2) Absaug- oder mechanische Lüftungsanlagen oder Absauggeräte zur Abführung von gesundheitsgefährdenden Arbeitsstoffen sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, auf ihren ordnungsgemäßen Zustand zu überprüfen.
+(3) Werden an Anlagen gemäß Abs. 1 Änderungen, Erweiterungen oder Umgestaltungen vorgenommen, die sich auf die Absaug- oder Lüftungsleistung auswirken, ist die Prüfung zu ergänzen.
+(4) Prüfungen sind so zu dokumentieren (§ 5 ASchG), dass Umfang und Ergebnisse der Prüfungen eindeutig und nachvollziehbar sind.
+(5) Die Prüfungen müssen von geeigneten, fachkundigen und hiezu berechtigten Personen (zB befugte Gewerbetreibende, akkreditierte Prüf- und Überwachungsstellen, Ziviltechniker/innen, Technische Büros – Ingenieurbüros, qualifizierte Betriebsangehörige) nach den Regeln der Technik durchgeführt werden.
+(6) Abs. 1 bis Abs. 5 gilt nicht für Industriestaubsauger, die nur für die Abreinigung verwendet werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40091001","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
+<!-- {"label":"§ 33","id":"NOR40135108","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **6. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
 **Übergangsbestimmungen**
-§ 33. (1) Für die mit In-Kraft-Treten des 5. Abschnittes bereits bestehenden Arbeitsstätten, Baustellen und auswärtigen Arbeitsstellen müssen die Bestimmungen des 5. Abschnittes, ausgenommen bei Verwendung von Asbest, erst 12 Monate nach dem in § 34 Abs. 10 genannten Zeitpunkt erfüllt sein.
-(2) Messungen, die bereits vor In-Kraft-Treten des 5. Abschnittes durchgeführt wurden, gelten als Grenzwert-Vergleichsmessungen, sofern sie die Voraussetzungen nach § 28 Abs. 2 oder § 31 Abs. 1 erfüllen.
-(3) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
-(4) Bis zum 30. September 2009 beträgt abweichend von § 5 Abs. 2 und 3 für das Schmelzen und Entformen bei Sandgussarbeiten in Gießereien sowie für Arbeiten an Brechanlagen, Klassieranlagen (Siebmaschinen), Mahlanlagen und an untertägigen Förderanlagen bei der Sand-, Kies- und Schottergewinnung und –aufbereitung der MAK-Wert für biologisch inerte Schwebstoffe
-- 1. als Tagesmittelwert:
-  - a. 15 mg/m³ einatembare Fraktion,
-  - b. 6 mg/m³ alveolengängige Fraktion.
-- 2. als Kurzzeitwert:
-  - a. 30 mg/m³ einatembare Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
-  - b. 12 mg/m³ alveolengängige Fraktion in einem Beurteilungszeitraum von einer Stunde. Der Kurzzeitwert darf innerhalb von acht Stunden höchstens zwei Mal erreicht werden. § 4 Abs. 3 Z 2 und 3 ist anzuwenden.
+§ 33. (1) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
+(2) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen, Entstauber und Arbeitsmittel mit integrierter Absaugung dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 15 Abs. 3 erster Satz iVm § 15 Abs. 2 Z 1 nicht erfüllen. Soweit es sich dabei jedoch um Reinluftanlagen (Unterdruckanlagen), Entstauber und Arbeitsmittel mit integrierter Absaugung handelt, darf die Konzentration des Holzstaubes in der rückgeführten Luft ein Zehntel des TRK-Wertes nicht überschreiten.
+(3) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 17 Abs. 1 Z 2, 3 und 5 nicht erfüllen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40091002","since":"2007-09-12","amended_by":"BGBl. II Nr. 243/2007"} -->
+<!-- {"label":"§ 34","id":"NOR40135109","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
 **Schlussbestimmungen**
 § 34. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -473,74 +486,104 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (9) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass die gemäß § 123 Abs. 4 ASchG als Bundesgesetz geltende Verordnung über Beschränkungen des Inverkehrsetzens und des Herstellens, des Verwendens sowie über die Kennzeichnung asbesthaltiger Stoffe, Zubereitungen und Fertigwaren (Asbestverordnung), BGBl. Nr. 324/1990, außer Kraft getreten ist.
 (10) Der Titel der Verordnung „Grenzwerteverordnung 2006 - GKV 2006“, das Inhaltsverzeichnis zum 4. bis 6. Abschnitt, § 9 Abs. 6 Z 2, § 14 Abs. 2, der 4. und 5. Abschnitt, §§ 33 und 34 Abs. 6, in Anhang I/2003 (MAK-Liste) der Eintrag für Nickel, in Anhang II/2003 (TRK-Liste) die Einträge für Asbest und Nickelverbindungen, in der Fassung BGBl. II Nr. 242/2006, treten mit 1. Juli 2006 in Kraft.
 (11) Der Titel der Verordnung „Grenzwerteverordnung 2007 – GKV 2007, das Inhaltsverzeichnis zu § 9, § 2 Abs. 1, § 3 Abs. 1, § 4 Abs. 1 Z 3 lit. b, § 4 Abs. 3, § 5 Abs. 2 und 3, § 8 Abs. 2 und 3, die Überschrift zu § 9, § 9 Abs. 1 und 3, § 9 Abs. 4, § 9 Abs. 4 Z 1, § 9 Abs. 5 bis 8, § 16 Abs. 1, § 33 Abs. 4, Anhang I/2007 (Stoffliste), in der Fassung BGBl. II Nr. 243/2007 treten mit 1. Oktober 2007 in Kraft.
+(12) Mit 1. Januar 2015 tritt § 16 Abs. 3 Z 9 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40091003","since":"2007-10-01","amended_by":"BGBl. II Nr. 243/2007"} -->
+<!-- {"label":"Anl. 1","id":"NOR40135110","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
-**Anhang I/2007**
+**Anhang I/2011**
 **Stoffliste**
 **(MAK-Werte und TRK-Werte)**
-(Anm.: Anhang I/2007 als PDF dokumentiert)
+(Anm.: Anhang I/2011 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40050748","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
+<!-- {"label":"Anl. 3","id":"NOR40135111","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
-**Anhang III/2003**
+**Anhang III/2011**
 **LISTE KREBSERZEUGENDER ARBEITSSTOFFE**
 **A Eindeutig als krebserzeugend ausgewiesene Arbeitsstoffe**
-- A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:
+**A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:**
 4-Aminobiphenyl und seine Salze
-Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre Salze, zB Bleiarsenat,
-Calciumarsenat
-Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith, Tremolit) als Feinstaub und
-asbesthaltiger
-Feinstaub
+Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre
+Salze, zB Bleiarsenat, Calciumarsenat
+Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith,
+Tremolit) als Feinstaub und asbesthaltiger Feinstaub
 Benzidin und seine Salze
 Benzol
 Bis(chlormethyl)ether
+C.I. Pigment Black 25
+C.I. Pigment Yellow 157
 4-Chlor-o-toluidin
-2,2′-Dichlordiethylsulfid
+Chromtrioxid (Chrom(VI)-oxid)
+2,2’-Dichlordiethylsulfid
+Erionit
 N-Methyl-bis(2-chlorethyl)amin
 Monochlordimethylether
 2-Naphthylamin und seine Salze
-Nickel (Staub/Aerosole von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxid und
-Nickelcarbonat)
+Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxide und Nickelcarbonat) und Stäube, Rauch oder Nebel von Nickelverbindungen und Nickellegierungen
+Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
 Vinylchlorid
 Zinkchromat
-- A2 Stoffe, die sich bislang nur im Tierversuch als krebserzeugend erwiesen haben, und zwar unter Bedingungen, die der möglichen Exponierung des Menschen am Arbeitsplatz vergleichbar sind bzw. aus denen Vergleichbarkeit abgeleitet werden kann:
+**A2 Stoffe, die sich bislang nur im Tierversuch als krebserzeugend erwiesen haben, und zwar unter Bedingungen, die der möglichen Exponierung des Menschen am Arbeitsplatz vergleichbar sind bzw. aus denen Vergleichbarkeit abgeleitet werden kann:**
 Acrylamid
 Acrylnitril
 1-Allyloxy-2,3-epoxypropan
+4-Aminoazobenzol
 o-Aminoazotoluol
+1-(2-Amino-5-chlorphenyl)-2,2,2-trifluor-1,1-ethandiol, Hydrochlorid
 6-Amino-2-ethoxynaphthalin
+3-Amino-9-ethylcarbazol
+4-Amino-3-fluorphenol
 2-Amino-4-nitrotoluol
+Ammoniumdichromat
 Antimontrioxid
 Auramin und seine Salze
+Azobenzol
 Benz[a]anthrazen
 Benzo[b]fluoranthen
 Benzo[j]fluoranthen
 Benzo[k]fluoranthen
 Benzo[a]pyren
+Benzo[e]pyren
 Beryllium und seine Verbindungen
+Bleichromat
+Bleichromatmolybdatsulfatrot
+Bleisulfochromatgelb
 Bromethan
+Bromethen
 1,3-Butadien
 2,4-Butansulton
-Cadmium und seine Verbindungen, Cadmiumchlorid, Cadmiumoxid, Cadmiumsulfat, Cadmiumsulfid
-und andere bioverfügbare Verbindungen
+C.I. Basic Red 9
+C.I. Direct Black 38
+C.I. Direct Blue 6
+C.I. Direct Brown 95
+C.I. Direct Red 28
+C.I. Disperse Blue 1
+C.I. Pigment Yellow 34
+Cadmium und seine Verbindungen, Cadmiumchlorid, Cadmiumoxid,
+Cadmiumsulfat, Cadmiumsulfid und andere bioverfügbare Verbindungen
 p-Chloranilin
+p-Chlorbenzotrichlorid
+2-Chlor-1,3-butadien
 1-Chlor-2,3-epoxypropan (Epichlorhydrin)
+(2-Chlorethyl)(3-hydroxypropyl)ammoniumchlorid
 Chlorfluormethan
 N-Chlorformyl-morpholin
-Chlorierte Dibenzodioxine und -furane
-α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
-Chrom(VI)-Verbindungen (in Form von Staub/Aerosole); als Beispiele seien genannt: Alkalichromate,
-Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, Strontiumchromat.
+Chlorierte Dibenzodioxine und -furane α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
+Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, Strontiumchromat.
 Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bleichromat (s. III B), Bariumchromat [aber Zinkchromat in A 1].
 Chrysen
 Cobalt und seine Verbindungen
+Cobalt(II)-acetat
+Cobalt(II)-chlorid
+Cobalt(II)-carbonat
+Cobalt(II)-nitrat
+N,N’-Diacetyl-benzidin
 2,4-Diaminoanisol
-3,3′-Diaminobenzidin und seine Salze
-4,4′-Diaminodiphenylmethan
+2,4-Diaminoanisolsulfat
+3,3`-Diaminobenzidin und seine Salze
+4,4`-Diaminodiphenylmethan
+2,6-Diaminotoluol
 Diazomethan
 Dibenz[a,h]anthracen
 Dibenzo[a,e]pyren
@@ -549,20 +592,23 @@ Dibenzo[a,i]pyren
 Dibenzo[a,l]pyren
 1,2-Dibrom-3-chlorpropan
 1,2-Dibromethan
+2,3-Dibrom-1-propanol
 Dichloracetylen
-3,3′-Dichlorbenzidin und seine Salze
+3,3’-Dichlorbenzidin und seine Salze
 1,4-Dichlorbenzol
 1,4-Dichlor-2-buten
 1,2-Dichlorethan
 1,3-Dichlor-2-propanol
 E- und Z-1,3-Dichlorpropen (cis- und trans-)
 α,α-Dichlortoluol; s. auch α-Chlortoluole in Anhang III C Ziffer 5
+1,2,3,4-Diepoxybutan
 Diethylsulfat
 Diglycidylresorcinether
-3,3′-Dimethoxybenzidin (o-Dianisidin) und seine Salze
-3,3′-Dimethylbenzidin (o-Tolidin) und seine Salze
+N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]acetamid
+3,3’-Dimethoxybenzidin (o-Dianisidin) und seine Salze
+3,3’-Dimethylbenzidin (o-Tolidin) und seine Salze
 Dimethylcarbamidsäurechlorid
-3,3′-Dimethyl-4,4'-diaminodiphenylmethan
+3,3’-Dimethyl-4,4`-diaminodiphenylmethan
 1,1-Dimethylhydrazin
 1,2-Dimethylhydrazin
 Dimethylsulfamoylchlorid
@@ -571,24 +617,41 @@ Dinitrotoluole (Isomerengemische)
 1,2-Epoxybutan
 1,2-Epoxypropan
 2,3-Epoxy-1-propanol
+R- 2,3 Epoxy-1-Propanol
 Ethylcarbamat
+Ethyl-1-(2,4-dichlorphenyl)-5-(trichlormethyl)-1H-1,2,4-triazol-3-carboxylat
 Ethylenimin
 Ethylenoxid
+Furan
 Glycidyltrimethylammoniumchlorid
+Hexachlorbenzol
 Hexamethylphosphorsäuretriamid
-Hydrazin
+O-hexyl-N-ethoxycarbonyl-thiocarbamat
+Hydrazin, Hydrazinsalze und Verbindungen (z. B. Hydrazinbis(3-carboxy-4-hydroxybenzolsulfonat), Hydrazin-tri-nitromethan)
+Hydrazobenzol
+6-Hydroxy-1-(3-isopropoxypropyl)-4-methyl-2-oxo-5-[4-(phenylazo)phenylazo]-1,2-dihydro-3-pyridincarbonitril
 Indeno[1,2,3-cd]pyren
 Iodmethan (Methyliodid)
+O-Isobutyl-N-ethoxy-carbonylthiocarbamat
+Isobutylnitrit
+Isopren
+Kaliumbromat
 p-Kresidin (2-Methoxy-5-methylanilin)
 2-Methoxyanilin
+Methylacrylamidoglykolat
+Methylacrylamidomethoxy-acetat
 Methylazoxymethylacetat
-4,4′-Methylen-bis(2-chloranilin) und seine Salze
-4,4′-Methylen-bis(N,N-dimethylanilin)
+4,4’-Methylen-bis(2-chloranilin) und seine Salze
+4,4’-Methylen-bis(N,N-dimethylanilin)
 1-Methyl-3-nitro-1-nitrosoguanidin
+Methylphenylendiamin
+Michlers Keton
 1-Naphthylamin
 Nickeltetracarbonyl
 5-Nitroacenaphthen
+2-Nitroanisol
 4-Nitrobiphenyl
+Nitrofen
 2-Nitronaphthalin
 2-Nitropropan
 N-Nitrosodi-n-butylamin
@@ -604,168 +667,208 @@ N-Nitrosomorpholin
 N-Nitrosopiperidin
 N-Nitrosopyrrolidin
 o-Nitrotoluol
-4,4′-Oxydianilin
-Pentachlorphenol
+Oxiranmethanol
+4,4’-Oxydianilin
+Pentachlorphenol und seine Salze
+Phenolphthalein
 o-Phenylendiamin
 Phenylglycidylether
+Phenylhydrazin und seine Salze
 1,3-Propansulton
 β-Propiolacton
 Propylenimin
+Quinolin
+Safrol
 Styroloxid
 Sulfallat (ISO)
 2,3,7,8-Tetrachlordibenzo-p-dioxin
 Tetranitromethan
-4,4′-Thiodianilin
+Thioacetamid
+4,4`-Thiodianilin
 o-Toluidin und seine Salze
+Toluol-2,4-diammoniumsulfat
 2,4-Toluylendiamin
 2,3,4-Trichlor-1-buten
+Trichlorethen (Trichlorethylen)
+Trichlormethan
+Trichlorphenol und seine Salze
+1,2,3-Trichlorpropan
 α,α,α-Trichlortoluol (Benzotrichlorid); s. auch α-Chlortoluole in Anhang III C Ziffer 5
 2,4,5-Trimethylanilin
+2,4,5-Trimethylanilin-Hydrochlorid
+Trinatrium-(4’-(8-acetylamino-3,6-disulfonato-...-tetraolato-O,O’,O’’, O’’’)kupfer(II)
 4-Vinyl-1,2-cyclohexendiepoxid
 N-Vinyl-2-pyrrolidon
 **B Stoffe mit begründetem Verdacht auf krebserzeugendes Potential**
 Acetaldehyd
 Acetamid
-3-Amino-9-ethylcarbazol
+Acid Violet 49
+Aldrin
 Anilin
-Bleichromat
+Anilin, Salze von
+Antu (ISO)
+Biphenyl-2-ylamin
+N,N-Bis(carboxymethyl)-glycin, Trinatrium-Salz
+6,6’-Bis(diazo-5,5′,6,6′-tetrahydro-5,5′-dioxo)[methylenbis(5-(6-diazo-5,6-dihydro-5-oxo-1-naphthylsulphonyloxy)-6-methyl-2-phenylen]di(naphthalen-1-sulfonat)
+4,4’'-Bis(N-carbamoyl-4-methylbenzolsulfonamid)diphenylmethan
+Bleiacetat, basisch
 Bleichromatoxid
+5-Brom-1,2,3-trifluorobenzol
 Brommethan
+1-Brom-2-methylpropylpropionat
+2-Butanonoxim
 1,4-Butansulton
 2-Butenal
 1-n-Butoxy-2,3-epoxypropan
 1-tert-Butoxy-2,3-epoxypropan
-Chlordan
-Chlordecon
+C.I. Basic Violet 3
+C.I. Disperse Yellow 3
+C.I. Solvent Yellow 14
+Captan (ISO)
+Carbaryl (ISO)
+Chloracetaldehyd
+Chloralkane C10-13
+Chlordan (ISO)
+Chlordecon (ISO)
 Chlorethan
+(3-Chlor-2-hydroxypropyl)trimethylammoniumchlorid
 Chlorierte Biphenyle (technische Produkte)
+Chloriertes Camphen
 Chlormethan
 3-Chlor-2-methylpropen
 1-Chlor-2-nitrobenzol
 1-Chlor-4-nitrobenzol
 Chlorparaffine (bestimmte technische Produkte)
 3-Chlorpropen (Allylchlorid)
-Chlorthalonil
+Chlorpropham (ISO)
+Chlorthalonil (ISO)
 5-Chlor-o-toluidin
+Chlortoluron (ISO)
 Chromcarbonyl
+Cinidon-Ethyl (ISO)
+DDT (1,1,1-Trichlor-2,2 bis-(4-chlorphenyl)-ethan)
+2,2-Dibrom-2-nitroethanol
+2,2’-Dichlordiethylether
 1,1-Dichlorethen (Vinylidenchlorid)
 Dichlormethan
 1,2-Dichlormethoxyethan
+Dieldrin (ISO)
 Diethylcarbamidsäurechlorid
 1,1-Difluorethen
 Diglycidylether
+1,4-Dihydroxybenzol
+4-[4-(1,3-Dihydroxyprop-2-yl)-phenylamino]-1,8-dihydroxy-5-nitroanthrachinon
+2,4-Diisocyanattoluol
+2,6-Diisocyanattoluol
 N,N-Dimethylanilin
+N,N-Dimethylanilinium-tetrakis(pentafluorphenyl)borat
 Dimethylhydrogenphosphit
+Dimoxystrobin (ISO)
 Dinitrobenzol (alle Isomeren)
 Dinitronaphthaline (alle Isomeren)
 1,4-Dioxan
-Diphenylmethan-4,4′-diisocyanat
+Diphenylmethan-4,4’-diisocyanat
+Diuron (ISO)
+Droloxifen
+Epoxiconazol (ISO)
+1,2-Epoxy-3-(tolyloxy)propan
+Fentin acetat (ISO)
+Fentin hydroxid (ISO)
+Flusilazol (ISO)
+Folpet (ISO)
 Formaldehyd
-Heptachlor
+Furfurylalkohol
+2-Furymethanal
+Heptachlor (ISO)
+Heptachlorepoxid
 1,1,2,3,4,4-Hexachlor-1,3-butadien
+1,2,3,4,5,6-Hexachlorcyclohexan (techn. Gemisch aus α-HCH und β-HCH)
+Hydroxylamin und seine Salze (z. B. Hydroxylamindihydrogenphosphat, Hydroxylaminphosphat, Hydroxylammoniumhydrogensulfat, Hydroxylammoniumchlorid, Hydroxylammoniumnitrat, Hydroxylamin-4-methylbenzolsulfonat, Bis(hydroxylammonium)sulfat)
+(6-(4-Hydroxy-3-(2-methoxyphenylazo)-2-sulfonato-7-naphthylamino)-1,3,5-triazin-2,4-diyl)bis[(amino-1-methylethyl)-ammonium]format
 N-Hydroxymethyl-2-chloracetamid
+Iprodion (ISO)
 Isopropylglycidylether
-Michlers Keton
+Isoproturon (ISO)
+Kaliumtitanoxid
+Kresoxim-methyl (ISO)
+Lindan (ISO)
+Linuron (ISO)
+Mepanipyrim
+(Z)-2-Methoxyimino-2-[2-(tritylamino)thiazol-4-yl]essigsäure
+4,4’-Methylenbis(2-ethylanilin)
+8 von 9
+(Methylenbis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyridin-5,3-diyl)))-1,1’- dipyridiniumdichloriddihydrochlorid
+Mirex
+Molinat (ISO)
+Molybdäntrioxid
+Moschus-Keton
+Moschus-Xylol
+Naphthalin
+1,5-Naphthylendiamin
+1-(1-Naphthylmethyl)-quinolinium-chlorid
 2-Nitro-4-aminophenol
+Nitrobenzol
 1-Nitronaphthalin
 2-Nitro-p-phenylendiamin
 Nitropyrene (Mono-, Di-, Tri-, Tetra) (Isomere)
+5-Nitro-o-toluidin-Hydrochlorid
+Ozon
+Pentachlorethan
+Perfluoroctansäure und ihre Salze, z. B.: Kaliumperfluoroctansulfonat, Diethanolaminperfluor-octansulfonat, Ammoniumperfluoroctansulfonat, Lithiumperfluoroctansulfonat
+(4-Phenylbutyl)-phosphinsäure
 m-Phenylendiamin
 p-Phenylendiamin
-Phenylhydrazin
 N-Phenyl-2-naphthylamin
+Profoxydim (ISO)
+Propyzamid (ISO)
+Pymetrozine (ISO)
+Tepraloxydim (ISO)
 1,1,2,2-Tetrachlorethan
 Tetrachlorethen
 Tetrachlormethan
+2,2’-((3,3’',5,5’'-Tetramethyl-(1,1’-biphenyl)-4,4’-diyl)-bis(oxymethylen))-bis-oxiran
 Thioharnstoff
-p-Toluidin
+p-Toluidin p-Toluidin, Salze (z. B. p-Toluidiniumchlorid, p-Toluidinsulfat)
+m-Tolylidendiisocyanat
+Tribrommethan
+Tri-n-butylphosphat
 1,1,2-Trichlorethan
-Trichlorethen (Trichlorethylen)
-Trichlormethan (Chloroform)
+Trichlorphenol
+3,5,5-Trimethyl-2-cyclo-hexen-1-on
 Trimethylphosphat
 2,4,7-Trinitrofluorenon
 2,4,6-Trinitrotoluol (und Isomeren in technischen Gemischen)
+Tris(2-chlorethyl)phosphate
+Vinclozolin (ISO)
 Vinylacetat
 2,4-Xylidin
+2,6-Xylidin
 **C Krebserzeugende Stoffgruppen und Stoffgemische**
-- 1) Aromatenextrakte aus Erdöldestillaten gelten als eindeutig krebserzeugend.
-- 2) Arsen- oder teerhaltige Salben gelten als eindeutig krebserzeugend.
-- 3) Arzneimittel, denen ein gentoxischer therapeutischer Wirkungsmechanismus zugrunde liegt, wie insbesondere alkylierende Zytostatika, gelten als eindeutig krebserzeugend.
-- 4) Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend.
-- 5) Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
-- 6) Hartholzstäube gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
-- 7) Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend.
-- 8) Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen
-  - 1. beim Starke-Säure-Verfahren bei der Herstellung von iso-Propanol oder
-  - 2. als Schwebstoffe beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte.
-- 9) Isopropylöl (Rückstand aus der iso-Propanol-Herstellung) gilt als Arbeitsstoff mit begründetem Verdacht auf krebserzeugendes Potential, außer es trifft 8.1. zu.
-- 10) Kühlschmierstoffe, die Nitrit oder nitritliefernde Verbindungen und Reaktionspartner für die Nitrosaminbildung enthalten, gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
-- 11) Künstliche Mineralfasern gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. Dies gilt nicht, wenn nachgewiesen wird, dass der Stoff eine der nachstehenden Voraussetzungen erfüllt:
-  - a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als zehn Tage beträgt.
-  - b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als 40 Tage beträgt.
-  - c) Ein geeigneter Intraperitonealtest hat keine Anzeichen von übermäßiger Karzinogenität zum Ausdruck gebracht.
-  - d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest.
-Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm.
-Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß § 4 der Chemikalienverordnung, BGBl. II Nr. 81/2000, in Verbindung mit Anhang B, Teil 1, Punkt 4.2.1 ChemV, als „Krebserzeugend, Kategorie 1 oder 2“ einzustufen sind, als eindeutig krebserzeugend.
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40020051","since":"2001-10-01"} -->
-
-**Anhang IV**
-**MASCHINENLISTEN HOLZSTAUB**
-**Liste A: Liste der Maschinen, an denen nach dem Stand der Technik in der Regel nicht wirksam abgesaugt werden kann: hier gilt der Grenzwert von 5 mg/m.**
-Baustellenkreissägemaschinen
-Faßdaubenfügemaschinen
-Gattersägen
-Mobile Sägemaschinen für den Betrieb im Freien
-Tellerschleifmaschinen für die Fußbodenbearbeitung
-Türstemmapparate
-Zimmereihandmaschinen für den Betrieb im Freien
-Zylindersägen (Fassbinder)
-**Liste B: Liste der Maschinen, an denen abgesaugt werden muss, der Grenzwert von 2 mg/m³ nach derzeitigem Stand der Technik nicht immer eingehalten werden kann: hier gilt der Grenzwert 5 mg/m³.**
-Ablängsägen, inklusive Auslegerkreissägen, Doppelabkürzsägen, Hubsägemaschinen, Pendelsägen,
-Radialkreissägen, Stabschneidemaschinen, Untertischkappkreissägen, sofern kein passender
-Nachrüstsatz lieferbar
-Bandsägen
-Bandschleifmaschinen (inklusive Rahmenschleifmaschinen)
-Besäum- und Auftrennkreissägen, auch Mehrblattkreissägen
-(Massivholz)
-Bürstmaschinen
-CNC-Bearbeitungszentren, sofern die Größe des zu bearbeitenden Werkstückes die Verwendung der
-Kapselung bzw. der Abdeckung nicht zulässt
-Drechslermaschinen (inklusive Kopierdrehbank und Ovaldrehwerk)
-Feinschnittsägemaschinen, sofern kein passender Nachrüstsatz lieferbar
-Fußbodenschleifmaschinen
-Gargelapparate (Bindergewerbe)
-Handoberfräsen
-Holzwollehobelmaschinen
-Kantenschleifmaschinen
-Kervenfräsen
-Kombinierte Abrichthobelmaschinen
-Kombinierte Kreissägen
-Kettenfräsen
-Kopierfräsen (auch mit Schablonensteuerung)
-Mehrfach kombinierte Maschinen
-Plattenaufteilsägen
-Profilschleifmaschinen
-Profilzerspaner (Sägeindustrie) inklusive Profilfräsmaschinen
-Rundstabmaschinen
-Rundstabschleifmaschinen
-Sprosseneinfräsmaschinen
-Streif- und Aussparmaschinen (Bindergewerbe)
-Tischfräsmaschinen bei freiem Fräsen mit Schablonen
-Tischoberfräsmaschinen
-Tisch- und Formatkreissägen (inklusive Paneelkreissägen), sofern kein passender Nachrüstsatz lieferbar
-Topfbandbohrmaschinen
-Zapfen- und Schlitzmaschinen
+| 1) | Aromatenextrakte aus Erdöldestillaten gelten als eindeutig krebserzeugend. |
+| 2) | Arsen- oder teerhaltige Salben gelten als eindeutig krebserzeugend. |
+| 3) | Arzneimittel, denen ein gentoxischer therapeutischer Wirkungsmechanismus zugrunde liegt, wie insbesondere alkylierende Zytostatika, gelten als eindeutig krebserzeugend. |
+| 4) | Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend. |
+| 5) | Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe. |
+| 6) | Stäube von in Anhang V genannten Hölzern gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. |
+| 7) | Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend. |
+| 8) | Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen |
+| 1. beim Starke-Säure-Verfahren bei der Herstellung von iso-Propanol oder 2. als Schwebstoffe beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte. |
+| 9) | Isopropylöl (Rückstand aus der iso-Propanol-Herstellung) gilt als Arbeitsstoff mit begründetem Verdacht auf krebserzeugendes Potential, außer es trifft 8.1. zu. |
+| 10) | Kühlschmierstoffe, die Nitrit oder nitritliefernde Verbindungen und Reaktionspartner für die Nitrosaminbildung enthalten, gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. |
+| 11) | Künstliche Mineralfasern gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. Dies gilt nicht, wenn nachgewiesen wird, dass der Stoff eine der nachstehenden Voraussetzungen erfüllt: |
+| a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als zehn Tage beträgt. |
+| b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als 40 Tage beträgt. |
+| c) Ein geeigneter Intraperitonealtest hat keine Anzeichen von übermäßiger Karzinogenität zum Ausdruck gebracht. |
+| d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest. |
+| Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1 als krebserzeugend einzustufen sind, als eindeutig krebserzeugend. |
+| 12) | o-Tolidin basierte Farbstoffe |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40050746","since":"2004-04-01","amended_by":"BGBl. II Nr. 119/2004"} -->
+<!-- {"label":"Anl. 5","id":"NOR40135116","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
 
-**ANHANG V/2003**
-| HARTHOLZ-LISTE |
-| (gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995) |
-**Harthölzer sind insbesondere:**
+**Anhang V/2011**
+| LISTE VON HÖLZERN, DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN |
+| (Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995) |
 Afrikanisches Mahagony (Khaya)
 Afrormosioa (Pericopis Elata)
 Ahorn (Acer)
@@ -797,3 +900,300 @@ Ulme (Ulmus)
 Walnuss (Juglans)
 Weide (Salix)
 Weißbuche (Carpinus)
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40135117","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+
+**Anhang VI/2011**
+**LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE**
+**Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe**
+**Liste F: Kann die Fruchtbarkeit beeinträchtigen**
+Ammoniumdichromat
+Benomyl (ISO)
+Benzo[a]pyren
+Boroxid
+Borsäure
+1-Brompropan
+2-Brompropan
+2-Butyryl-3-hydroxy-5-thiocyclohexan-3-yl-cyclohex-2-en-1-on
+Cadmiumchlorid
+Cadmiumfluorid
+Cadmiumsulfat
+Carbendazim (ISO)
+Chlorierte Biphenyle
+Cobalt(II)-acetat
+Cobalt(II)-chlorid
+Cobalt(II)-carbonat
+Cobalt(II)-nitrat
+1,2-Dibrom-3-chlorpropan
+Dibutylzinndichlorid, DBTC
+Diethylenglykoldimethylether
+N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]-acetamid
+1,2-Dimethoxyethan, EGDME
+Dinatriumtetraborate
+Droloxifen
+2,3-Epoxypropan-1-ol,
+(R)-2,3-Epoxy-1-propanol
+3-(1,2-Ethandiylacetale)-estra-5(10),9(11)-dien-3,17-dion, zyklisch
+2-Ethoxyethanol
+2-Ethoxyethylacetat
+4-Ethoxyphenyl(3-(4-fluor-3-phenoxyphenyl)-propyl)dimethylsilan, Silafluofen
+3-Ethyl-2-methyl-2-(3-methylbutyl)-1,3-oxazolidin
+4,4-Isobutylethyliden-diphenol
+Kaliumdichromat
+Ketoconazol
+Methoxyessigsäure
+2-Methoxyethanol
+2-Methoxyethylacetat
+Natriumchromat
+Natriumdichromat
+Oxadiargyl (ISO)
+Dibutylphthalat
+Diisopentylphthalat
+Di-n-pentylphthalat
+Di-sec-octylphthalat
+Tri-n-butylzinn-verbindungen
+1,2,3-Trichlorpropan
+Vinclozolin (ISO)
+**Liste D: Kann das Kind im Mutterleib schädigen**
+2-(2-Aminoethylamino)-ethanol, AEEA
+Ammoniumdichromat
+Arsentrioxid und -pentoxid, arsenige Säure, Arsensäure und deren Salze
+Azafenidin (ISO)
+Benomyl (ISO)
+Benzo[a]pyren
+Binapacryl (ISO)
+Blei und seine Verbindungen
+Blei(II)-acetat
+Bleiacetat, basisch
+Bleiazid
+Bleichromat
+Bleichromatmolybdat-sulfatrot
+Blei(II)methansulfonat
+Bleisulfochromatgelb
+Bleitetraethyl
+Bleitetramethyl
+Boroxid
+Borsäure
+1-Brompropan
+C.I. Pigment Yellow 34
+Cadmiumchlorid
+Cadmiumfluorid
+Cadmiumsulfat
+Carbendazim (ISO)
+Chlor-N,N-dimethyl-formiminiumchlorid
+Chlorierte Biphenyle
+Cycloheximid (ISO)
+Dibutylzinndichlorid, DBTC
+1,2-Diethoxyethan
+Diethylenglykoldimethylether
+N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]-acetamid
+1,2-Dimethoxyethan, EGDME
+N,N-Dimethylacetamid
+N,N-(Dimethylamino)-thioacetamid-hydrochlorid
+Dimethylformamid
+Dinatriumtetraborate
+Dinocap (ISO)
+Dinoseb (ISO), seine Salze und Ester
+Dinoterb (ISO), seine Salze und Ester
+Etacelasil (ISO)
+2-Ethoxyethanol
+2-Ethoxyethylacetat
+Ethylenthioharnstoff
+2-Ethylhexyl-3,5-bis(1,1-dimethylethyl)-4-hydroxy-phenyl methylthioacetat
+Fluazifop-butyl (ISO)
+Flumioxazin (ISO)
+Flusilazol (ISO)
+Formamid
+2-[2-hydroxy-3-(2-chlor-phenyl)carbamoyl-1-naphthylazo]-7-[2-hydroxy-3-(3-methyl-phenyl)carbamoyl-1-naphthylazo]fluoren-9-on
+Kaliumdichromat
+Kalium-1-methyl-3-morpholinocarbonyl-4-[3-(1-methyl-3-morpholino-carbonyl-5-oxo-2-pyrazolin-4-yliden)-1-propenyl]¬pyrazol-5-olat
+Kohlenstoffmonoxid
+Linuron (ISO)
+Methoxyessigsäure
+2-Methoxyethanol
+2-Methoxyethylacetat
+7-Methoxy-6-(3-morpholin-4-yl-propoxy)-3H-quinazolin-4-on
+2-Methoxypropanol-1
+2-Methoxypropylacetat-1
+N-Methylacetamid
+Methylazoxymethylacetat
+N-Methylformamid
+Natriumchromat
+Natriumdichromat
+Natriumperborat
+Nickelverbindungen (z. B. Nickeldichlorid, Nickeldifluorid)
+Nitrofen (ISO)
+Octabromdiphenylether
+Pentachlorphenol und seine Salze
+Perfluoroctansäure und ihre Salze
+1,2-Benzoldicarbonsäure, Di-C6–8-verzweigte Alkylester, C7-reich
+1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
+Benzyl-n-butylphthalat
+Bis(2-methoxyethyl)-phthalat
+Dibutylphthalat
+Diisobutylphthalat
+Diisopentylphthalat
+Di-n-pentylphthalat
+Di-sec-octylphthalat
+Quecksilber und anorganische Quecksilberverbindungen
+Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
+Tetrahydrofurfuryl (R)-2-[4-(6-chlorchinoxalin-2-yloxy)phenyloxy]propionat
+Tetrahydrothiopyran-3-carboxaldehyd
+Tridemorph (ISO)
+Triethylenglykol-Dimethylether, TEGDME
+Vinclozolin (ISO)
+Warfarin (ISO) und seine Isomere
+**Arbeitsstoffe mit begründetem Verdacht auf fortpflanzungsgefährdendes Potential**
+**Liste f: Kann vermutlich die Fruchtbarkeit beeinträchtigen**
+N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5-diethylaminophenyl]-acetamid
+Acrylamid
+1-Allyloxy-2,3-epoxypropan
+(R,S)-2-Amino-3,3-dimethylbutanamid
+2-(2-Aminoethylamino)-ethanol, AEEA
+2-{4-(2-Ammoniopropyl-amino)-6-[4-hydroxy-3-(5-methyl-2-methoxy-4-sulfamoylphenylazo)-2-sulfonatonaphth-7-ylamino]-1,3,5-triazin-2-ylamino}-2-aminopropyl-hydroformiat
+Androsta-1,4,9(11)-trien-3,17-dion
+Arsentrioxid und -pentoxid, arsenige Säure, Arsensäure und deren Salze
+Azafenidin (ISO)
+Benfuracarb (ISO)
+Benzyl-2,4-dibrom-butanoat
+Bis(5cyclopenta-1,3-dienid-bis(2,6-difluor-3-(1H-pyrrol-1-yl)phenolid)titan(IV)
+Bisphenol A
+Blei und seine Verbindungen
+Blei(II)-acetat
+Bleiacetat, basisch
+Bleiazid
+Bleichromat
+Bleichromatmolybdat-sulfatrot
+Blei(II)methansulfonat
+Bleisulfochromatgelb
+Bleitetraethyl
+Bleitetramethyl
+(R)-5-Brom-3-(1-methyl-2-pyrrolidinyl-methyl)-1H-indol
+Butroxydim (ISO)
+2-(4-tert-Butylphenyl)-ethanol
+C.I. Pigment Yellow 34
+Cadmium
+Cadmiumoxid
+Cadmiumsulfid
+Chinomethionat (ISO)
+2-Chloracetamid
+p-Chlorbenzotrichlorid
+5-Chlor-1,3-dihydro-2H-indol-2-on
+2-Chlor-6-fluorphenol
+1-Chlor-2-nitrobenzol
+4-[(3-Chlorphenyl)(1H-imidazol-1-yl)methyl]-1,2-benzoldiamin-dihydrochlorid
+Chromtrioxid (Chrom(VI)-oxid)
+Cyclohexylamin
+trans-4-Cyclohexyl-L-prolin monohydrochlorid
+1-Cyclopropyl-6,7-difluor-1,4-dihydro-4-oxo-chinolin-3-carbonsäure
+Diammonium-1-hydroxy-2-(4-(4-carboxyphenylazo)-2,5-dimethoxyphenyl-azo)-7-amino-3-naphthalinsulfonat
+2,3-Dibrom-1-propanol
+1,2-Diethoxyethan
+N,N’-Dihexadecyl-N,N’-bis(2-Hydroxyethyl)-propandiamid
+(S)-2,3-Dihydro-1H-indol-2-carbonsäure
+N,N-Dimethylacetamid
+Dimethylpropylenharnstoff
+Dinitrotoluole
+Dinoseb (ISO), seine Salze und Ester
+1,3-Diphenylguanidin
+Epoxiconazol (ISO)
+O,O’-(Ethenylmethyl-silylen)dioxim-4-methyl-2-pentanon
+Fenarimol (ISO)
+Glycidyltrimethylammoniumchlorid
+n-Hexan
+2-Hexanon
+2-Hydroxyethyl-picraminsäure
+Kohlenstoffdisulfid
+Linuron (ISO)
+Mirex
+Molinat (ISO)
+Natriumperborat
+Nitrobenzol
+2-Nitro-4-methylsulfonyl-toluol
+o-Nitrotoluol
+Nonylphenol
+4-Nonylphenol, verzweigt
+Octabromdiphenylether
+Octamethylcyclotetrasiloxan
+3-Oxoandrost-4-en-17-β-carbonsäure
+4,4’-Oxydianilin
+Phenolphthalein
+4,4’-(1,3-Phenylen-bis(1-methylethyliden))bis-phenol
+(R)-α-Phenylethyl-ammonium-(–)-(1R,2S)-(1,2-epoxypropyl) phosphonatmonohydrat
+Trans-4-phenyl-L-prolin
+Phoxim (ISO)
+1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
+Benzyl-n-butylphthalat
+Bis(2-methoxyethyl)-phthalat
+Diisobutylphthalat
+Piperazin und seine Salze
+3-(Piperazin-1-yl)-benzo-[d]isothiazolhydrochlorid
+Quecksilber(II)-chlorid
+Tepraloxydim (ISO)
+5,6,12,13-Tetrachlor-anthra(2,1,9-def:6,5,10-d’e’f’)diisochinolin-1,3,8,10(2H,9H)-tetron
+Tetrahydrofurfuryl (R)-2-[4-(6-chlorchinoxalin-2-yloxy)phenyloxy]propionat
+2,4-Toluylendiamin
+Triammonium-4-[4-[7-(4-carboxylatoanilino)-1-hydroxy-3-sulfonato-2-naphthylazo]-2,5-dimeth-oxyphenylazo]benzoat
+Triethylenglykol-Dimethylether, TEGDME
+Valinamid
+**Liste d: Kann vermutlich das Kind im Mutterleib schädigen**
+Amitrol (ISO)
+Bromoxynil (ISO) und seine Salze
+Butroxydim (ISO)
+C.I. Direct Black 38
+C.I. Direct Blue 6
+C.I. Direct Red 28
+Cadmium
+Cadmiumoxid
+Cadmiumsulfid
+cis-1-(3-Chlorallyl)-3,5,7-triaza-1-azonia-adamantanchlorid
+α-Chlortoluol
+Chlortoluron (ISO)
+Cyproconazol (ISO)
+Dimoxystrobin (ISO)
+Epoxiconazol (ISO)
+2-Ethylhexansäure
+2-Ethylhexyl-2-ethylhexanoat
+Fenarimol (ISO)
+Fenpropimorph (ISO)
+Fentin acetat (ISO)
+Fentin hydroxid (ISO)
+Fluazifop-P-butyl (ISO)
+Ioxynil (ISO) und seine Salze
+Ioxynil Octanoat (ISO)
+Isoxaflutol (ISO)
+Kohlenstoffdisulfid
+Malachitgrün und seine Salze
+Mancozeb (ISO)
+Maneb (ISO)
+Metconazol (ISO)
+2-(2-Methoxyethoxy)-ethanol
+2-Methyl-5-tert-butyl-thiophenol
+Methylisocyanat
+Mirex
+Myclobutanil (ISO)
+Nonylphenol
+4-Nonylphenol, verzweigt
+Oxadiargyl (ISO)
+Piperazin und seine Salze
+Profoxydim (ISO)
+Propylenthioharnstoff
+Tebuconazol (ISO)
+Tepraloxydim (ISO)
+Tetrachlorethen
+Thioharnstoff
+Toluol
+1,2,4-Triazol
+Tri-n-butylzinn-verbindungen
+Trichlormethan (R 20)
+1,3,5-Trioxan
+Vanadiumpentoxid
+**Arbeitsstoffe, die erwiesenermaßen das Kind schädigen können**
+**Liste L: Kann Säuglinge über die Muttermilch schädigen**
+Chlorparaffine
+Fenarimol (ISO)
+Lindan (ISO)
+Mirex
+Pentabromdiphenylether
+Perfluoroctansäure und ihre Salze
