@@ -50,8 +50,9 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 § 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2011/1 bis 2011/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,4fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40123587","since":"2011-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40134390","since":"2011-12-20","amended_by":"BGBl. II Nr. 430/2011"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2011 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2010 treten die Verordnung des Bundesministers für Wirtschaft und Arbeit betreffend die Lohnzuschläge für die Urlaubs- und die Abfertigungsregelung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz, BGBl. II Nr. 20/2001, zuletzt geändert durch die Verordnung BGBl. II Nr. 366/2009, sowie die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend die Festsetzung des Zuschlags zum Lohn für den Sachbereich der Winterfeiertagsregelung außer Kraft. Sie sind jedoch für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Anwartschaftswochen bzw. Kalenderwochen (Beschäftigungswochen), die vor dem 1. Jänner 2011 liegen, in der bis dahin geltenden Fassung weiterhin anzuwenden.
+(3) § 5 in der Fassung der Verordnung BGBl. II Nr. 430/2011 tritt mit 1. Jänner 2012 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2012 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
