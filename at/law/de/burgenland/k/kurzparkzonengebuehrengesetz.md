@@ -42,19 +42,18 @@ Die Höhe der Kurzparkzonengebühr ist vom Gemeinderat durch Verordnung festzuse
 Die Art der Entrichtung der Kurzparkzonengebühr und die zu verwendenden Kontrolleinrichtungen sind durch Verordnung des Gemeinderates so zu bestimmen, daß die Entrichtung für den Fahrzeuglenker möglichst erleichtert, der mit der Einhebung verbundene Verwaltungsaufwand möglichst gering gehalten und das Ortsbild nicht beeinträchtigt wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40007190","since":"2006-09-07","amended_by":"LGBl. Nr. 46/2006"} -->
+<!-- {"label":"§ 5","id":"LBG40012803","since":"2011-12-22","amended_by":"LGBl. Nr. 73/2011"} -->
 
 **§ 5**
 **Auskunftspflicht**
-(1) Der Zulassungsbesitzer und jeder, der einer dritten Person das Lenken eines Kraftfahrzeuges überläßt, hat der Bezirksverwaltungsbehörde, wenn das Kraftfahrzeug ohne Entrichtung der erforderlichen Kurzparkzonengebühr abgestellt war, über Verlangen Auskunft zu geben, wem er das Kraftfahrzeug zu diesem Zeitpunkt überlassen hat.
-(2) Die Auskunft, welche den Namen und die Anschrift der betreffenden Person enthalten muß, ist unverzüglich, im Falle einer schriftlichen Aufforderung binnen zwei Wochen nach Zustellung zu erteilen. Wenn eine solche Auskunft ohne entsprechende Aufzeichnungen nicht erteilt werden könnte, sind Aufzeichnungen zu führen.
+Die Abgabenbehörde und jene Behörde, die zur Ahndung einer Verwaltungsübertretung nach § 13 zuständig ist, können Auskünfte darüber verlangen, wer ein nach dem Kennzeichen bestimmtes mehrspuriges Kraftfahrzeug zuletzt vor einem bestimmten Zeitpunkt gelenkt und in einer gebührenpflichtigen Kurzparkzone oder auf einem gebührenpflichtigen Parkplatz abgestellt hat. Diese Auskünfte, welche den Namen, das Geburtsdatum und die Anschrift der betreffenden Person enthalten müssen, hat der Zulassungsbesitzer, wenn dieser geschäftsunfähig oder beschränkt geschäftsfähig ist, sein gesetzlicher Vertreter, oder jeder, der einem Dritten das Lenken eines mehrspurigen Kraftfahrzeuges überlässt, zu erteilen. Können diese Personen die Auskunft nicht erteilen, haben sie die Person zu benennen, die die Auskunft erteilen kann; diese trifft dann die Auskunftspflicht. Die Angaben des Auskunftspflichtigen entbinden die Behörde nicht, diese Angaben zu überprüfen, wenn dies nach den Umständen des Falles geboten scheint. Die Auskunft ist unverzüglich, im Fall einer schriftlichen Aufforderung innerhalb von zwei Wochen nach deren Zustellung zu erteilen. Wenn eine solche Auskunft ohne entsprechende Aufzeichnungen nicht gegeben werden könnte, sind Aufzeichnungen zu führen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40007191","since":"2006-09-07","amended_by":"LGBl. Nr. 46/2006"} -->
+<!-- {"label":"§ 6","id":"LBG40012804","since":"2011-12-22","amended_by":"LGBl. Nr. 73/2011"} -->
 
 **§ 6**
 **Befreiung von der Abgabe**
-Die Kurzparkzonengebühr ist nicht zu entrichten für:
+(1) Die Kurzparkzonengebühr ist nicht zu entrichten für:
 - 1. Einsatzfahrzeuge und Fahrzeuge im öffentlichen Dienst gemäß §§ 26 und 26a StVO 1960;
 - 2. Fahrzeuge des Straßendienstes und der Müllabfuhr gemäß § 27 StVO 1960;
 - 3. Fahrzeuge, die von Ärzten bei einer Fahrt zur Leistung ärztlicher Hilfe gelenkt werden, sofern sie beim Abstellen mit einer Tafel gemäß § 24 Abs. 5 StVO 1960, gekennzeichnet sind;
@@ -62,6 +61,7 @@ Die Kurzparkzonengebühr ist nicht zu entrichten für:
 - 5. Fahrzeuge, die von dauernd stark gehbehinderten Personen abgestellt werden oder in denen solche Personen gemäß § 29b Abs. 3 StVO 1960 befördert werden, wenn die Fahrzeuge mit dem Ausweis gemäß § 29b Abs. 1 oder 5 StVO 1960 gekennzeichnet sind;
 - 6. Fahrzeuge, die für den Bund, eine andere Gebietskörperschaft oder einen Gemeindeverband zugelassen sind, ausgenommen Personenkraftwagen;
 - 7. Fahrzeuge, die lediglich zum Zwecke des Aus- und Einsteigens von Personen oder für die Dauer der Durchführung einer Ladetätigkeit halten.
+(2) Die Gemeinden werden ermächtigt durch Verordnung weitere Ausnahmen von der Verpflichtung zur Entrichtung der Kurzparkzonengebühr zu bestimmen, sofern diese nicht den Rechtsvorschriften oder allgemeinen Rechtsgrundsätzen widersprechen. In dieser Verordnung ist auch festzulegen, wie die von der Ausnahme betroffenen Fahrzeuge zu kennzeichnen sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12004317","since":"1992-07-01"} -->
@@ -147,9 +147,10 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 (3) Die Geldstrafen fließen der Gemeinde zu, in deren Gebiet die Abgabepflicht entstanden ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12004324","since":"1992-07-01"} -->
+<!-- {"label":"§ 14","id":"LBG40012805","since":"2011-12-22","amended_by":"LGBl. Nr. 73/2011"} -->
 
 **§ 14**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Juli 1992 in Kraft.
 (2) Verordnungen gemäß § 8 dieses Gesetzes dürfen bereits ab dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch frühestens zugleich mit diesem Gesetz in Kraft gesetzt werden.
+(3) Die §§ 5 und 6 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 73/2011 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
