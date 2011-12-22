@@ -13,8 +13,10 @@ language_status: "official"
 # Bgld. Sportförderungsgesetz 2004
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40003902","since":"2004-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40012807","since":"2011-12-22","amended_by":"LGBl. Nr. 75/2011"} -->
 
+**1. Abschnitt**
+**Förderung des Sports**
 **§ 1**
 **Allgemeines**
 Das Land als Träger von Privatrechten fördert den Sport in allen seinen Erscheinungsformen nach Maßgabe der Bestimmungen dieses Gesetzes.
@@ -127,16 +129,31 @@ Das österreichische Anti-Doping-Comitee (ÖADC) ist ermächtigt, im Sinne der A
 - 2. bei Sportveranstaltungen und Trainingseinheiten im Burgenland geeignete Dopingkontrollen vorzunehmen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40003912","since":"2004-01-01"} -->
+<!-- {"label":"§ 11","id":"LBG40012809","since":"2011-12-22","amended_by":"LGBl. Nr. 75/2011"} -->
 
+**2. Abschnitt**
+**Allgemeine Sportangelegenheiten**
 **§ 11**
+**Sicherheit beim Sport**
+(1) Die Erziehungsberechtigten und Aufsichtspersonen haben im Rahmen ihrer Möglichkeiten und des ihnen Zumutbaren sicherzustellen, dass Minderjährige bis zum vollendeten 15. Lebensjahr beim Befahren von Schipisten und pistenähnlichem freien Gelände beim Wintersport einen handelsüblichen Wintersporthelm tragen.
+(2) Die Erziehungsberechtigten und Aufsichtspersonen haben im Rahmen ihrer Möglichkeiten und des ihnen Zumutbaren sicherzustellen, dass Minderjährige bis zum vollendeten 12. Lebensjahr, wenn sie im Freien außerhalb von Hausgärten auf Landflächen, die keine Straßen mit öffentlichem Verkehr sind,
+- 1. selbst Rad fahren oder
+- 2. von einem Radfahrer mitgenommen werden,
+einen handelsüblichen Radhelm oder einen für die jeweilige Radsportart entwickelten Helm tragen.
+
+## § 12
+<!-- {"label":"§ 12","id":"LBG40012810","since":"2011-12-22","amended_by":"LGBl. Nr. 75/2011"} -->
+
+**3. Abschnitt**
+**Schlussbestimmungen**
+**§ 12**
 **Übergangsbestimmung**
 Der zum Zeitpunkt des In-Kraft-Tretens dieses Gesetzes bestehende Landessportbeirat behält bis zur Einrichtung eines Landessportbeirates gemäß § 6 seine Funktion.
 
-## § 12
-<!-- {"label":"§ 12","id":"LBG40003913","since":"2004-01-01"} -->
+## § 13
+<!-- {"label":"§ 13","id":"LBG40012811","since":"2011-12-22","amended_by":"LGBl. Nr. 75/2011"} -->
 
-**§ 12**
+**§ 13**
 **In-Kraft-Treten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2004 in Kraft.
 (2) Mit In-Kraft-Treten dieses Gesetzes tritt das Bgld. Sportförderungsgesetz, LGBl. Nr. 33/1985, außer Kraft.
