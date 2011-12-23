@@ -13,10 +13,10 @@ language_status: "official"
 # Binnenschifffahrts-Statistikverordnung 2005
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40064031","since":"2005-05-13"} -->
+<!-- {"label":"§ 1","id":"NOR40135306","since":"2011-12-23","amended_by":"BGBl. II Nr. 443/2011"} -->
 
 **Aufgabenbereich**
-§ 1. Die Bundesanstalt Statistik Österreich hat zur Erfüllung der Verpflichtungen Österreichs auf Grund der Richtlinie 80/1119/EWG des Rates vom 17. November 1980 über die statistische Erfassung des Güterverkehrs auf Binnenwasserstraßen, ABl. Nr. L 339 vom 15. Dezember 1980, S. 30 bis 53 (CELEX-Nr.: 31980L1119), entsprechend dieser Verordnung Erhebungen über den Güterverkehr und den Schiffsverkehr auf der Wasserstraße Donau (§ 15 Schifffahrtsgesetz, BGBl. I Nr. 62/1997) durchzuführen und darüber eine Statistik zu erstellen.
+§ 1. Die Bundesanstalt Statistik Österreich hat gemäß der Verordnung (EG) Nr. 1365/2006 über die Statistik des Güterverkehrs auf Binnenwasserstraßen und zur Aufhebung der Richtlinie 80/1119/EWG, ABl. Nr. L 264 vom 25.09.2006, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1304/2007, ABl. Nr. L 290 vom 08.11.2007 S. 14, im Folgenden „Verordnung (EG) Nr. 1365/2006“, Erhebungen über den Binnenschiffsverkehr auf der Wasserstraße Donau (§ 15 Schifffahrtsgesetz, BGBl. I Nr. 62/1997) durchzuführen und darüber eine Statistik zu erstellen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40064032","since":"2005-05-13"} -->
@@ -75,7 +75,7 @@ language_status: "official"
 § 8. Die Bundesanstalt Statistik Österreich hat die Erhebungsformulare einheitlich für das Bundesgebiet aufzulegen und für ihre kostenlose Zustellung an die Auskunftspflichtigen zu sorgen. Auf Verlangen sind die Erhebungsformulare auf elektronischem Weg zur Verfügung zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40064039","since":"2005-05-13"} -->
+<!-- {"label":"§ 9","id":"NOR40135307","since":"2011-12-23","amended_by":"BGBl. II Nr. 443/2011"} -->
 
 **Mitwirkungspflichten**
 § 9. (1) Die Auskunftspflichtigen gemäß § 7 Abs. 1 und Abs. 2 sind verpflichtet, die von der Bundesanstalt Statistik Österreich aufgelegten Erhebungsformulare zeitgerecht, vollständig und dem besten Wissen entsprechend auszufüllen.
@@ -86,13 +86,13 @@ language_status: "official"
 - 1. von der Hafenverwaltung sowie von der Schleusenaufsicht Ottensheim gemäß Abs. 2;
 - 2. vom Auskunftspflichtigen gemäß § 7 Abs. 1 Z 1 lit. b und § 7 Abs. 2.
 (4) Die Bundesanstalt Statistik Österreich hat Vorsorge zu treffen, dass die Auskunftserteilung und die Übermittlung der Erhebungsformulare auf elektronischem Weg erfolgen kann.
-(5) Die elektronisch übermittelten Meldungen gemäß § 8.02 der Wasserstraßen-Verkehrsordnung, BGBl. Nr. 265/1993 in der Fassung BGBl. II Nr. 216/1998, können zu diesem Zweck an die Bundesanstalt Statistik Österreich weitergeleitet werden.
+(5) Die elektronisch übermittelten Meldungen gemäß § 8.02 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 248/2005 in der Fassung BGBl. II Nr. 42/2011, können zu diesem Zweck an die Bundesanstalt Statistik Österreich weitergeleitet werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40064040","since":"2005-05-13"} -->
+<!-- {"label":"§ 10","id":"NOR40135308","since":"2011-12-23","amended_by":"BGBl. II Nr. 443/2011"} -->
 
 **Erstellung der Statistik**
-§ 10. Die Bundesanstalt Statistik Österreich hat monatlich bis spätestens zum Ablauf des dritten der Berichtsperiode folgenden Monats die Binnenschifffahrtsstatistik entsprechend der Richtlinie 80/1119/EWG zu erstellen, dem Statistischen Amt der Europäischen Gemeinschaften (EUROSTAT) zu übermitteln und zu veröffentlichen.
+§ 10. Die Bundesanstalt Statistik Österreich hat monatlich bis spätestens zum Ablauf des dritten der Berichtsperiode folgenden Monats die Binnenschifffahrtsstatistik entsprechend der Verordnung (EG) Nr. 1365/2006 zu erstellen, dem Statistischen Amt der Europäischen Gemeinschaften (EUROSTAT) zu übermitteln und zu veröffentlichen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40064041","since":"2005-05-13"} -->
@@ -107,7 +107,7 @@ language_status: "official"
 § 12. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Statistik im Bereich der Binnenschifffahrt (Binnenschifffahrts-Statistikverordnung), BGBl. II Nr. 147/2003, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40064043","since":"2005-05-13"} -->
+<!-- {"label":"Anl. 1","id":"NOR40135309","since":"2011-12-23","amended_by":"BGBl. II Nr. 443/2011"} -->
 
 **Anlage 1**
 Erhebungsmerkmale gemäß § 5 für den Güterverkehr
@@ -126,7 +126,6 @@ für die Güter:
 - - Bezeichnung, Zahl und Abmessung der Container (bei Containertransport)
 - - Art - Bruttogewicht
 - - Ein- und Ausladeort
-- - Herkunfts- und Bestimmungsland
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40064044","since":"2005-05-13"} -->
