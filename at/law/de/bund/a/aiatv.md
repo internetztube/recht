@@ -101,8 +101,9 @@ für den 19. Aufsichtsbezirk in Wels.
 (4) In Verwaltungsstrafverfahren wegen Übertretung des Heimarbeitsgesetzes 1960, die ohne Anzeige eines Arbeitsinspektorates eingeleitet wurden, ist im Sinne des § 15 Abs. 6 ArbIG jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich der Auftraggeber/die Auftraggeberin, auf die sich das Verfahren bezieht, seinen/ihren Standort hat. Ist in einem Verwaltungsstrafverfahren nicht das Arbeitsinspektorat für den 3. Aufsichtsbezirk zu beteiligen, sondern ein anderes Arbeitsinspektorat, und findet im Berufungsverfahren eine mündliche Verhandlung in Wien statt, so kann sich das zuständige Arbeitsinspektorat durch ein Organ des Arbeitsinspektorates für den 3. Aufsichtsbezirk vertreten lassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12109979","since":"1995-10-21","amended_by":"BGBl. Nr. 693/1995"} -->
+<!-- {"label":"§ 5","id":"NOR40134773","since":"2011-12-24","amended_by":"BGBl. II Nr. 451/2011"} -->
 
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit 1. April 1993 in Kraft.
 (2) Die Ausführungen in § 1 zum 4. und 5. Aufsichtsbezirk in der Fassung BGBl. Nr. 693/1995 treten mit 1. Jänner 1996 in Kraft.
+(3) Die Änderungen zu den Ausführungen in § 1 zum 12. Aufsichtsbezirk in der Fassung BGBl. II Nr. 451/2011 treten mit 1. Jänner 2012 in Kraft.
