@@ -96,9 +96,10 @@ Abweichungen von diesen Zeitwerten sind nur dann zu berücksichtigen, wenn der t
 - 5. begründete Angaben, ob die zusätzlichen Kriterien für die Stufen 5, 6 oder 7 vorliegen, wenn der Pflegebedarf durchschnittlich mehr als 180 Stunden monatlich beträgt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40103106","since":"2008-12-17","amended_by":"BGBl. II Nr. 469/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40135042","since":"2011-12-24","amended_by":"BGBl. II Nr. 453/2011"} -->
 
 **Inkrafttreten**
 § 9. (1) Diese Verordnung tritt mit 1. Februar 1999 in Kraft.
 (2) Die Einstufungsverordnung zum Bundespflegegeldgesetz, BGBl. Nr. 314/1993, wird mit Ablauf des 31. Jänner 1999 aufgehoben.
 (3) § 1 Abs. 3, 4, 5 und 6, § 2 Abs. 4 und § 6 in der Fassung der Verordnung BGBl. II Nr. 469/2008 treten mit 1. Jänner 2009 in Kraft.
+(4) § 8 in der Fassung der Verordnung BGBl. II Nr. 453/2011 tritt mit 1. Jänner 2012 in Kraft.
