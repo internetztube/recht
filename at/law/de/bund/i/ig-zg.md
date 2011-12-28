@@ -245,9 +245,10 @@ einschließlich der jeweils nach dem Statut eingerichteten Kammern und Anklagebe
 § 27. Rechtskräftige Entscheidungen des Internationalen Gerichtes auf Rückstellung von Eigentum oder Erträgen aus strafbaren Handlungen gelten als Erkenntnisse auswärtiger Gerichte, die die Bedingung des § 79 Abs. 2 der Exekutionsordnung erfüllen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12038511","since":"1996-06-01"} -->
+<!-- {"label":"§ 28","id":"NOR40134659","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
 
 **Inkrafttreten und Schlußbestimmungen**
 § 28. (1) Dieses Bundesgesetz tritt mit 1. Juni 1996 in Kraft.
+(1a) § 1 in der Fassung des Bundesgesetzes BGBl I Nr. 134/2011 tritt am 1. Juli 2012 in Kraft.
 (2) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisung auf die jeweils geltende Fassung zu verstehen.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für auswärtige Angelegenheiten, für Justiz und für Inneres je nach ihrem Wirkungsbereich betraut.
