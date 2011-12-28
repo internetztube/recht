@@ -7524,11 +7524,39 @@ Für die Berechnung der Zusatzbeiträge und des Ergänzungsbeitrages in der Kran
 (2) Die im § 479a Abs. 1 Z. 2 angeführten Versicherten haben keinen Anspruch auf Leistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit.
 
 ## § 480
-<!-- {"label":"§ 480","id":"NOR12094073","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
+<!-- {"label":"§ 480","id":"NOR40134270","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
 
-**ABSCHNITT III.**
-**Sonderbestimmungen über die Notarversicherung**
-(Anm.: 1. und 2. Unterabschnitt aufgehoben durch BGBl. Nr. 201/1967)
+**ABSCHNITT III**
+**Übertragung von Leistungen und Anwartschaften des Pensionsinstitutes für Verkehr und öffentliche Einrichtungen**
+**Besonderer Steigerungsbetrag für Zuschussleistungen**
+§ 480. Personen, die am 31. Dezember 2011 Anspruch auf eine Zuschussleistung aus dem leistungsorientierten System des Pensionsinstitutes haben (Abschnitt V der Satzung 2006, Verlautbarung Nr. 139/2005 in der Fassung der Verlautbarung Nr. 27/2009, kundgemacht unter der Internetadresse www.avsv.at), gebührt anstelle dieser Zuschussleistung ein besonderer Steigerungsbetrag im Sinne des § 248 Abs. 5, der vom zuständigen Pensionsversicherungsträger (§ 29) nach folgenden Maßgaben zu erbringen ist:
+- 1. Die Höhe des besonderen Steigerungsbetrages entspricht dem Ausmaß jener Ruhegenuss- oder Hinterbliebenenversorgungsgenuss-Zuschussleistung, die der anspruchsberechtigten Person zum 31. Dezember 2011 satzungsmäßig gebührt.
+- 2. Der besondere Steigerungsbetrag ist abweichend von § 108h mit jenem Faktor zu vervielfachen, der gegenüber der Vervielfachung mit dem Anpassungsfaktor nur eine Erhöhung von 50 % mit sich bringt.
+Über den besonderen Steigerungsbetrag hat das Pensionsinstitut einen Bescheid zum Stichtag 31. Dezember 2011 zu erlassen.
+
+## § 481
+<!-- {"label":"§ 481","id":"NOR40134271","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Besonderer Steigerungsbetrag für Anwartschaften auf Zuschussleistungen**
+§ 481. Personen, die am 31. Dezember 2011 eine Anwartschaft auf eine Zuschussleistung aus dem leistungsorientierten System des Pensionsinstitutes haben, gebührt an Stelle dieser Anwartschaft im Leistungsfall ein besonderer Steigerungsbetrag im Sinne des § 248 Abs. 5, der vom zuständigen Pensionsversicherungsträger (§ 29) nach folgenden Maßgaben zu erbringen ist:
+- 1. Die Höhe des Ausgangsbetrages für den besonderen Steigerungsbetrag entspricht dem Ausmaß jener Ruhegenuss-Zuschussleistung zum Regelpensionsalter (§ 253), die der anwartschaftsberechtigten Person in einem angenommenen Leistungsfall zum 31. Dezember 2011 satzungsmäßig gebührt hätte.
+- 2. Die Beiträge zur Höherversicherung, die der Bemessung des Ausgangsbetrages für den besonderen Steigerungsbetrag zugrunde zu legen sind, sind vom Pensionsinstitut an den Versicherungsträger zu leisten; § 77 Abs. 2 zweiter Satz ist nicht anzuwenden.
+- 3. Die Aufwertung der Beiträge nach Z 2 hat nach § 248 Abs. 4 so zu erfolgen, dass als Zeitpunkt der Leistung der Beiträge zur Höherversicherung der Tag ihrer Überweisung durch das Pensionsinstitut gilt.
+- 4. Der besondere Steigerungsbetrag ist abweichend von § 108h mit jenem Faktor zu vervielfachen, der gegenüber der Vervielfachung mit dem Anpassungsfaktor nur eine Erhöhung von 50 % mit sich bringt.
+Über den Ausgangsbetrag für den besonderen Steigerungsbetrag hat das Pensionsinstitut einen Bescheid zum Stichtag 31. Dezember 2011 zu erlassen.
+
+## § 482
+<!-- {"label":"§ 482","id":"NOR40134272","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Kapitalübertragung an die Versicherungsanstalt**
+§ 482. Jenes Kapital des Pensionsinstitutes, das nach Anwendung des § 481 gemäß der versicherungstechnischen Bilanz zum 31. Dezember 2011 zur Deckung der Ansprüche und Anwartschaften aus dem leistungsorientierten System verbleibt, ist – mit Ausnahme der Urlaubs-, Abfertigungs- und Verwaltungskostenrückstellungen – bis längstens 30. November 2012 an die zuständigen Versicherungsträger zu übertragen.
+
+## § 483
+<!-- {"label":"§ 483","id":"NOR40134273","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Beitragsorientiertes System**
+§ 483. (1) Ab 1. Jänner 2012 hat das Pensionsinstitut ausschließlich beitragsorientiert zu verfahren. Der Geltungsbereich des beitragsorientierten Systems bestimmt sich nach § 38 der Satzung 2006 in der am 1. Jänner 2011 geltenden Fassung. Die Beitragspflicht endet mit Ablauf des 31. Dezember 2013.
+(2) Ab 1. Jänner 2012 kann gegen das Vermögen des Pensionsinstitutes zur Hereinbringung von Ansprüchen aus dem leistungsorientierten System nach Abschnitt V der Satzung 2006 in der am 31. Dezember 2011 geltenden Fassung weder ein Pfandrecht wirksam begründet noch Exekution geführt werden.
 
 ## § 500
 <!-- {"label":"§ 500","id":"NOR12094098","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
@@ -10126,11 +10154,11 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (4) Ausgenommen bei Ausgleichszulagenbezieher/inne/n obliegt es abweichend von § 73a Abs. 2 erster, zweiter, vierter und fünfter Satz den Krankenversicherungsträgern, hinsichtlich jener inländischen Pensionsbezieher/innen, deren Stichtag vor dem 1. Jänner 2011 liegt, auf Basis der von den Pensionsversicherungsträgern zur Verfügung gestellten Datenlage betreffend Bezieher/innen ausländischer Pensionen festzustellen, in welcher Höhe ein Krankenversicherungsbeitrag von der ausländischen Rente zu entrichten ist. Die Krankenversicherungsträger haben dem für den Einbehalt zuständigen Pensionsversicherungsträger die Höhe des einzubehaltenden Betrages mitzuteilen. Erstmalige Sachverhaltsfeststellungen betreffend Pensionen mit Stichtag vor dem 1. Jänner 2011, die zum 31. Dezember 2011 noch nicht abgeschlossen sind, sind vom Krankenversicherungsträger weiter zu führen. Ab 1. Jänner 2012 sind sämtliche abgeschlossenen Sachverhaltsfeststellungen vom zuständigen Pensionsversicherungsträger zu übernehmen und allfällige Veränderungen von diesem festzustellen.
 
 ## § 658
-<!-- {"label":"§ 658","id":"NOR40125035","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 658","id":"NOR40134275","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Schlussbestimmungen zu Art. 115 Teil 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (75. Novelle)**
 § 658. (1) Es treten in Kraft:
-- 1. mit 1. Jänner 2011 die §§ 5 Abs. 1 Z 11, 8 Abs. 1, 11 Abs. 3, 17 Abs. 1 lit. d (Anm.: richtig 17 Abs. 5 lit. d), 31 Abs. 5 Z 27, 32c, 36 Abs. 1 Z 6, 44 Abs. 1 Z 7 und 15a, 47, 52 Abs. 3, 53 Abs. 3 lit. c, 56a Abs. 3, 59 Abs. 1, 60 Abs. 2, 76b Abs. 3, 79c samt Überschrift, 105 Abs. 1, 3, 3a und 4, 108h Abs. 1, 154a Abs. 7, 155 Abs. 3, 222 Abs. 1 Z 2 und Abs. 3, 227 Abs. 1 und 3, 251a Abs. 1, 253e samt Überschrift, 254 Abs. 1 Z 1 bis 4, 255 Abs. 2 bis 4, 270a samt Überschrift, 271 Abs. 1 Z 1 bis 4, 273 Abs. 1 und 2, 279 Abs. 1 Z 1 bis 4, 292 Abs. 1 und 8, 300 Abs. 1 und 3, 301 Abs. 1, 302 Abs. 1 Z 1a und Abs. 4, 305, 306 Abs. 1, 307a Abs. 1, 307d Abs. 6, 361 Abs. 1, 362 Abs. 2 und 3, 367 Abs. 1 und 617 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010;
+- 1. mit 1. Jänner 2011 die §§ 5 Abs. 1 Z 11, 8 Abs. 1, 11 Abs. 3, 17 Abs. 5 lit. d, 31 Abs. 5 Z 27, 32c, 36 Abs. 1 Z 6, 44 Abs. 1 Z 7 und 15a, 47, 52 Abs. 3, 53 Abs. 3 lit. c, 56a Abs. 3, 59 Abs. 1, 60 Abs. 2, 76b Abs. 3, 79c samt Überschrift, 105 Abs. 1, 3, 3a und 4, 108h Abs. 1, 154a Abs. 7, 155 Abs. 3, 222 Abs. 1 Z 2 und Abs. 3, 227 Abs. 1 und 3, 251a Abs. 1, 253e samt Überschrift, 254 Abs. 1 Z 1 bis 4, 255 Abs. 2 bis 4, 270a samt Überschrift, 271 Abs. 1 Z 1 bis 4, 273 Abs. 1 und 2, 279 Abs. 1 Z 1 bis 4, 292 Abs. 1 und 8, 300 Abs. 1 und 3, 301 Abs. 1, 302 Abs. 1 Z 1a und Abs. 4, 305, 306 Abs. 1, 307a Abs. 1, 307d Abs. 6, 361 Abs. 1, 362 Abs. 2 und 3, 367 Abs. 1 und 617 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010;
 - 2. mit 1. Februar 2011 § 607 Abs. 12 in der Fassung des Art. 115 Teil 1 Z 71 des Bundesgesetzes BGBl. I Nr. 111/2010;
 - 3. mit 1. Jänner 2012 die §§ 261 Abs. 4 und 284 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010.
 (2) Es treten außer Kraft:
@@ -10175,6 +10203,29 @@ des jeweiligen Richtsatzes.
 § 661. Es treten in Kraft:
 - 1. mit 1. Juli 2011 § 91 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011;
 - 2. mit 1. Jänner 2012 die §§ 70 Abs. 4 und 248c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011.
+
+## § 662
+<!-- {"label":"§ 662","id":"NOR40134277","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Auflösung des Pensionsinstitutes für Verkehr und öffentliche Einrichtungen**
+§ 662. Das Pensionsinstitut für Verkehr und öffentliche Einrichtungen wird mit Ablauf des 31. Dezember 2014 aufgelöst. Der Vorstand hat ab 1. Jänner 2014 das Vermögen sowie die Rechte und Verbindlichkeiten des Pensionsinstitutes abzuwickeln. Das Nähere über die Durchführung der Auflösung und ihre Rechtsfolgen wird durch ein eigenes, bis längstens 1. Juli 2013 zu erlassendes Bundesgesetz geregelt.
+
+## § 663
+<!-- {"label":"§ 663","id":"NOR40134278","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 122/2011 (76. Novelle)**
+§ 663. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2012 die §§ 81a, 95 Abs. 1, 324 Abs. 4, 441e Abs. 2a, 446 Abs. 1 und 658 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011;
+- 2. rückwirkend mit 1. Juli 2011 § 264 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011;
+- 3. rückwirkend mit 1. Jänner 2011 die §§ 11 Abs. 3 lit. b, 79c Abs. 1, 222 Abs. 2 und 3, 251a Abs. 1, 273 Abs. 2 und 3, 276e samt Überschrift, 279 Abs. 1 Z 1, 302 Abs. 1 Z 3, 306 Abs. 1 sowie die Überschriften zu den §§ 459g und 656 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2011 § 625 Abs. 8 bis 15;
+- 2. rückwirkend mit Ablauf des 31. Dezember 2010 § 223 Abs. 1 Z 2 lit. b.
+(3) Die Verwaltungskostenziele nach § 441e Abs. 2a für das Kalenderjahr 2012 sind bis zum 31. März 2012 von der Trägerkonferenz zu beschließen und mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz und dem Bundesminister für Gesundheit abzustimmen.
+(4) Abweichend von § 108h Abs. 1 erster Satz sind im Kalenderjahr 2012 nur jene Pensionen, die den Betrag von 3 300 € monatlich nicht übersteigen, mit dem Anpassungsfaktor zu vervielfachen. Beträgt die Pension monatlich
+- 1. mehr als 3 300 € bis zu 5 940 €, so ist sie um einen Prozentsatz zu erhöhen, der zwischen den genannten Werten von 2,7 % auf 1,5 % linear absinkt;
+- 2. mehr als 5 940 €, so ist sie um 1,5 % zu erhöhen.
+Ein besonderer Steigerungsbetrag (§ 248) ist jedenfalls mit dem Anpassungsfaktor zu vervielfachen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
