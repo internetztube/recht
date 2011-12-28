@@ -5478,6 +5478,19 @@ des jeweiligen Richtsatzes.
 - 1. mit 1. Juli 2011 § 56 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011;
 - 2. mit 1. Jänner 2012 die §§ 118b Abs. 4 und 134 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011.
 
+## § 332
+<!-- {"label":"§ 332","id":"NOR40134388","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 122/2011 (38. Novelle)**
+§ 332. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2012 die §§ 41a, 136 Abs. 1 Z 1 und 2, 173 Abs. 4, 206 Abs. 1 und 329 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011;
+- 2. rückwirkend mit 1. Juli 2011 § 136 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011;
+- 3. rückwirkend mit 1. Jänner 2011 die §§ 23a, 120 Abs. 1, 156 Abs. 1 und 182 Z 3 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011.
+(2) Abweichend von § 46 Abs. 1 erster Satz sind im Kalenderjahr 2012 nur jene Pensionen, die den Betrag von 3 300 € monatlich nicht übersteigen, mit dem Anpassungsfaktor zu vervielfachen. Beträgt die Pension monatlich
+- 1. mehr als 3 300 € bis zu 5 940 €, so ist sie um einen Prozentsatz zu erhöhen, der zwischen den genannten Werten von 2,7 % auf 1,5 % linear absinkt;
+- 2. mehr als 5 940 €, so ist sie um 1,5 % zu erhöhen.
+Ein besonderer Steigerungsbetrag (§ 132) ist jedenfalls mit dem Anpassungsfaktor zu vervielfachen.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
