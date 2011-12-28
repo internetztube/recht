@@ -232,7 +232,7 @@ so ist vorher die Entscheidung des Bundesministers für Verkehr, Innovation und 
 Wird der Landeshauptmann ermächtigt, so ist er als erste und letzte Instanz zuständig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40117167","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40134549","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Behördenaufgaben**
 § 13. (1) Die Behörde erteilt die zum Bau und Betrieb einer Eisenbahn erforderlichen Genehmigungen.
@@ -241,7 +241,7 @@ Wird der Landeshauptmann ermächtigt, so ist er als erste und letzte Instanz zus
 - 1. zu den Sitzungen der Organe eines Eisenbahninfrastrukturunternehmens, wenn in diesen Sitzungen nicht nur laufende Geschäftsfälle des Eisenbahninfrastrukturunternehmens behandelt werden oder
 - 2. zu den Sitzungen der Organe einer Gesellschaft, die mit mindestens 50 vH am Stamm-, Grund- oder Eigenkapital eines Eisenbahninfrastrukturunternehmens beteiligt ist, wenn diese Sitzungen das Eisenbahninfrastrukturunternehmen zum Gegenstand haben,
 einen Staatskommissär entsenden, der über die von ihm gemachten Wahrnehmungen zu berichten hat. Das Eisenbahninfrastrukturunternehmen oder die Gesellschaft hat dem Bundesminister für Verkehr, Innovation und Technologie für die Entsendung eines Staatskommissärs eine Vergütung zu entrichten, deren Höhe vom Bundesminister für Verkehr, Innovation und Technologie unter Bedachtnahme auf das Ausmaß der Tätigkeit des Staatskommissärs und der jeweiligen Schieneninfrastruktur durch Bescheid festzusetzen ist.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen für die auf Grund der Behördenzuständigkeit gemäß § 12 und gemäß dem 9. Teil durchzuführenden Verwaltungsverfahren durch Verordnung kostenträgerpflichtige Tatbestände und die Höhe der Kostenbeiträge festzulegen. Bei der Ermittlung der Höhe der Kostenbeiträge ist das Kostendeckungsprinzip sowie die Höhe bestehender Abgaben und Gebühren zu beachten.
+(4) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen für die auf Grund der Behördenzuständigkeit gemäß § 12 und gemäß dem 8. und dem 9. Teil durchzuführenden Verwaltungsverfahren durch Verordnung kostenträgerpflichtige Tatbestände und die Höhe der Kostenbeiträge festzulegen. Bei der Ermittlung der Höhe der Kostenbeiträge ist das Kostendeckungsprinzip sowie die Höhe bestehender Abgaben und Gebühren zu beachten.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40078900","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
@@ -498,13 +498,14 @@ erlassen worden ist.
 (4) Die Genehmigung kann mit der eisenbahnrechtlichen Baugenehmigung verbunden werden.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40078933","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 17b","id":"NOR40134551","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Werksverkehr, beschränkt-öffentlicher Verkehr**
 § 17b. (1) Auf nicht-öffentlichen Eisenbahnen kann nach Maßgabe der folgenden Absätze ein Werksverkehr oder ein beschränkt-öffentlicher Verkehr zugelassen werden, wenn die technische Ausstattung der Eisenbahn hinreichende Sicherheit bietet.
 (2) Der Werksverkehr umfasst die unentgeltliche Beförderung von Arbeitskräften, die Tätigkeiten zur Gewährleistung der Sicherheit des Betriebes der Eisenbahn, des Betriebes von Schienenfahrzeugen auf der Eisenbahn und des Verkehrs auf der Eisenbahn ausüben oder dem Unternehmen, dem die Eisenbahn dient, angehören. Die Behörde kann durch Bescheid die unentgeltliche Beförderung von Personen zulassen, deren Beförderung aus öffentlichen Interessen geboten erscheint, sowie von Personen, die das Unternehmen oder dessen Arbeitskräfte zu sich kommen lassen, soweit es sich hiebei nicht um Gäste von Gast- und Schankgewerbebetrieben handelt (erweiterter Werksverkehr).
-(3) Der beschränkt-öffentliche Verkehr umfasst über den Verkehr nach Abs. 2 hinausgehend die Beförderung - jedoch ohne Beförderungspflicht - von Personen oder Gütern, sofern der Umfang dieser Beförderung in einer den allgemeinen Verkehr ausschließenden Weise abgegrenzt werden kann und die Ausstattung der Eisenbahn sicherheitsmäßig der einer öffentlichen entspricht. Ein Entgelt für die Beförderung kann eingehoben werden.
-(4) Die Zulassung eines Werksverkehrs (erweiterten Werksverkehrs) oder eines beschränkt-öffentlichen Verkehrs ist zu entziehen, wenn das Eisenbahnunternehmen die Voraussetzungen, die für die Zulassung maßgebend waren, nicht mehr erfüllt.
+(3) Der beschränkt-öffentliche Verkehr umfasst über den Verkehr nach Abs. 2 hinausgehend die Beförderung ~ jedoch ohne Beförderungspflicht ~ von Personen oder Gütern, sofern der Umfang dieser Beförderung in einer den allgemeinen Verkehr ausschließenden Weise abgegrenzt werden kann und die Ausstattung der Eisenbahn sicherheitsmäßig der einer öffentlichen entspricht. Ein Entgelt für die Beförderung kann eingehoben werden.
+(4) In dem Verfahren, in dem über die Zulassung eines beschränkt-öffentlichen Verkehrs auf einer nicht-öffentlichen Eisenbahn zu entscheiden ist, bedarf es keiner Ermittlung darüber, ob die Ausstattung der Eisenbahn sicherheitsmäßig der einer öffentlichen entspricht, wenn die nicht-öffentliche Eisenbahn noch bis ein Jahr vor Antragstellung eine öffentliche Eisenbahn war.
+(5) Die Zulassung eines Werksverkehrs (erweiterten Werksverkehrs) oder eines beschränkt-öffentlichen Verkehrs ist zu entziehen, wenn das Eisenbahnunternehmen die Voraussetzungen, die für die Zulassung maßgebend waren, nicht mehr erfüllt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40078934","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
@@ -618,7 +619,7 @@ erlassen worden ist.
 (2) Während des selbständigen Bedienens und Führens eines Triebfahrzeuges auf Eisenbahnen ist die Einnahme von Alkohol, Suchtmittel oder die körperliche und geistige Verfassung beeinträchtigenden Medikamenten verboten.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40117197","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 21c","id":"NOR40134552","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Qualifizierte Tätigkeiten**
 § 21c. (1) Der Bundesminister für Verkehr, Innovation und Technologie kann durch Verordnung
@@ -628,7 +629,7 @@ erlassen worden ist.
 - 4. festlegen, wie die Teilnahme an der Ausbildung zu dokumentieren ist,
 - 5. festlegen, welche Voraussetzungen vor der Ausstellung eines Zeugnisses durch sachverständige Prüfer vorliegen müssen,
 - 6. festlegen, ob für Bedienstete, für die Zeugnisse vorliegen, in denen die für die Tätigkeit erforderliche Eignung dokumentiert ist, zusätzlich eine Bescheinigung auszustellen ist sowie Inhalt und äußere Merkmale einer solchen Bescheinigung festlegen,
-- 7. Zeitabstände festlegen, innerhalb der von den Eisenbahnbahninfrastrukturunternehmen und Eisenbahnverkehrsunternehmen zu prüfen oder prüfen zu lassen ist, ob die Eisenbahnbediensteten noch über die für die Ausführung der Tätigkeiten erforderliche Eignung verfügen, sowie die Art und Weise dieser Prüfung bestimmen,
+- 7. Zeitabstände festlegen, innerhalb der von den Eisenbahninfrastrukturunternehmen und Eisenbahnverkehrsunternehmen zu prüfen oder prüfen zu lassen ist, ob die Eisenbahnbediensteten noch über die für die Ausführung der Tätigkeiten erforderliche Eignung verfügen, sowie die Art und Weise dieser Prüfung bestimmen,
 - 8. die Eintragung derartiger Eisenbahnbediensteter in ein Register anordnen und die Ausgestaltung dieser Register, die Erteilung von Auskünften über die in diesen Registern enthaltenen Angaben und Daten und die Voraussetzungen für das Löschen von Registereintragungen regeln.
 (2) Wer ein Register gemäß Abs. 1 Z 8 führt, hat Vorkehrungen zu treffen, dass auf begründete schriftliche Anfrage
 - 1. dem Bundesminister für Verkehr, Innovation und Technologie und dem Landeshauptmann, wenn dies zur Wahrnehmung ihrer Aufgaben nach dem Eisenbahngesetz 1957 erforderlich ist,
@@ -637,6 +638,7 @@ erlassen worden ist.
 - 4. der Unfalluntersuchungsstelle, wenn dies zur Untersuchung von Vorfällen notwendig ist, im Hinblick auf die an den Vorfällen beteiligten, in das Register eingetragenen Eisenbahnbediensteten, wenn sie Tätigkeiten ausgeübt haben, die mit Verordnung gemäß Abs. 1 festgelegt worden sind,
 schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteilt wird.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie hat Personen, die zuverlässig und für die jeweilige Begutachtung besonders geeignet sind, auf die Dauer von höchstens fünf Jahren zu sachverständigen Prüfern zu bestellen. Eine ein- und mehrmalige Wiederbestellung eines Sachverständigen ist zulässig. Die Behörde hat ein Verzeichnis der bestellten sachverständigen Prüfer zu führen und im Internet bereitzustellen.
+(4) Der Betrieb einer Schulungseinrichtung zur Vermittlung der erforderlichen Eignung für diejenigen Kategorien von Tätigkeiten, die in einer Verordnung nach Abs. 1 Z 1 festgelegt sind, bedarf der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie, die zu erteilen ist, wenn qualifiziertes Ausbildungspersonal, die Ausbildungsmethode, der Ausbildungsinhalt, die Ausbildungsunterlagen und die für Schulungszwecke erforderlichen Einrichtungen die Vermittlung einer solchen Eignung gewährleisten.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40117169","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -664,10 +666,10 @@ schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteil
 § 23. Für die Beförderung von Personen, Reisegepäck und Gütern auf Haupt- oder Nebenbahnen haben die beteiligten Eisenbahnunternehmen eine direkte Abfertigung und einen durchgehenden Tarif im Vereinbarungsweg einzurichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40078949","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 24","id":"NOR40134553","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Gemeinwirtschaftliche Leistungen**
-§ 24. Die Zuständigkeit zur Bestellung oder Auferlegung von Leistungen nach der Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 richtet sich auf Bundesseite nach den Aufgaben gemäß den besonderen bundesgesetzlichen Bestimmungen. Diese gesondert geregelten Bestellzuständigkeiten des Bundes beziehen sich nicht auf die Schülerfreifahrten und Lehrlingsfreifahrten nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376.
+§ 24. Die Zuständigkeit zur Bestellung oder Auferlegung von Leistungen nach der Verordnung (EG) Nr. 1370/2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 des Rates, ABl. Nr. L 315 vom 03.12.2007 S 1, richtet sich auf Bundesseite nach den Aufgaben gemäß den besonderen bundesgesetzlichen Bestimmungen. Diese gesondert geregelten Bestellzuständigkeiten des Bundes beziehen sich nicht auf die Schülerfreifahrten und Lehrlingsfreifahrten nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40078950","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
@@ -689,33 +691,49 @@ schriftliche Auskunft über die im Register enthaltenen Daten und Angaben erteil
 § 27. Die Behörde hat für den Bau und für den Betrieb von Nebenbahnen, Straßenbahnen und nicht-öffentlichen Eisenbahnen sowie für den Betrieb von Schienenfahrzeugen und für den Verkehr auf diesen weitere Erleichterungen von sich aus den §§ 19 bis 26 und 30 ergebenden Verpflichtungen zu gewähren, soweit hiedurch die Sicherheit des Betriebes dieser Eisenbahnen, des Betriebes von Schienenfahrzeugen auf diesen Eisenbahnen und des Verkehrs auf diesen Eisenbahnen nicht gefährdet ist und private Rechte oder öffentliche Interessen nicht entgegenstehen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40078953","since":"2008-06-01","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 28","id":"NOR40134554","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Einstellung wegen wirtschaftlicher Unzumutbarkeit**
 § 28. (1) Ist die Weiterführung des Betriebes einer öffentlichen Eisenbahn oder eines Streckenteiles einer öffentlichen Eisenbahn wirtschaftlich nicht mehr zumutbar, so hat die Behörde auf Antrag des Eisenbahnunternehmens die vorübergehende oder dauernde Einstellung des Betriebes zu bewilligen.
 (2) Abgesehen von den Fällen einer vorübergehenden Störung des Betriebes (§ 18d, § 66) oder einer solchen Einstellung aus Sicherheitsgründen (§ 19b), ist eine vorübergehende Einstellung eines wirtschaftlich nicht mehr zumutbaren Betriebes auf höchstens drei Jahre befristet zu bewilligen. Im Falle einer Hauptbahn oder einer vernetzten Nebenbahn oder von Streckenteilen solcher Eisenbahnen ist die Bewilligung zu erteilen, wenn sich bei der Netzfahrplanerstellung herausstellte, dass Begehren auf Zuweisung von Zugtrassen nicht oder nur für ein geringfügiges Ausmaß vorliegen.
 (3) Im Antrag auf Bewilligung einer vorübergehenden Einstellung des Betriebes wegen wirtschaftlicher Unzumutbarkeit sind auch die Vorkehrungen anzuzeigen, die einerseits aus Sicherheitsgründen während der Einstellung des Betriebes notwendig sind und die andererseits die Möglichkeit zur Wiederaufnahme des Betriebes gewährleisten sollen. Falls aus diesen Gründen weitere Vorkehrungen notwendig sind, hat sie die Behörde bei einer Bewilligung der vorübergehenden Einstellung des Betriebes anzuordnen.
-(4) Vor der Bewilligung einer dauernden Einstellung des Betriebes wegen wirtschaftlicher Unzumutbarkeit der Weiterführung ist nachzuweisen, dass Bemühungen des antragstellenden Eisenbahnunternehmens zum Weiterbetrieb zu kaufmännisch gerechtfertigten Bedingungen erfolglos blieben. Die Erfolglosigkeit der Bemühungen ist anhand der Ergebnisse einer Interessentensuche mit Einholung verbindlicher Angebote zu belegen. Vor der Erteilung von Bewilligungen ist der Landeshauptmann, sofern er nicht selbst zuständig ist, anzuhören.
-(5) Die Anwendung der Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 bleibt unberührt.
+(4) Vor der Bewilligung einer dauernden Einstellung des Betriebes wegen wirtschaftlicher Unzumutbarkeit der Weiterführung ist nachzuweisen, dass Bemühungen des antragstellenden Eisenbahnunternehmens zum Weiterbetrieb zu kaufmännisch gerechtfertigten Bedingungen erfolglos blieben. Die Erfolglosigkeit der Bemühungen ist anhand der Ergebnisse einer zumindest drei Monate dauernden öffentlichen Interessentensuche mit Einholung verbindlicher Angebote zu belegen. Vor der Erteilung von Bewilligungen ist der Landeshauptmann, sofern er nicht selbst zuständig ist, anzuhören.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 124/2011)
 (6) Wird die dauernde Einstellung des Betriebes einer Eisenbahn oder eines Streckenteiles derselben bewilligt, so hat die Behörde gleichzeitig die Konzession insoweit für erloschen zu erklären.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40078954","since":"2008-06-01","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 29","id":"NOR40134555","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Auflassung einer Eisenbahn**
-§ 29. (1) Dauernd betriebseingestellte Eisenbahnen oder dauernd betriebseingestellte Teile einer Eisenbahn sind aufzulassen. Der Inhaber der aufzulassenden Eisenbahn oder von aufzulassenden Teilen einer Eisenbahn hat der im Abs. 2 angeführten Behörde anzuzeigen, welche Eisenbahnanlagen er zu beseitigen beabsichtigt und die Vorkehrungen anzuzeigen, die er im Hinblick auf die Belange der öffentlichen Sicherheit und zur Vermeidung von Schäden an öffentlichem oder privatem Gut zu treffen beabsichtigt, die durch die aufzulassende Eisenbahn oder von aufzulassenden Teilen einer Eisenbahn verursacht werden könnten.
+§ 29. (1) Dauernd betriebseingestellte Eisenbahnen oder dauernd betriebseingestellte Teile einer Eisenbahn sind aufzulassen, sofern sie nicht weiterhin dafür vorgesehen sind, ganz oder teilweise, unmittelbar oder mittelbar der Abwicklung oder der Sicherung des Betriebes einer Eisenbahn, des Betriebes von Schienenfahrzeugen auf einer Eisenbahn oder des Verkehrs auf einer Eisenbahn zu dienen. Solange nicht aufgelassen ist, gilt § 19 Abs. 2 auch für den Inhaber der dauernd betriebseingestellten Eisenbahn oder des dauernd betriebseingestellten Teiles einer Eisenbahn. Der Inhaber der aufzulassenden Eisenbahn oder von aufzulassenden Teilen einer Eisenbahn hat der im Abs. 2 angeführten Behörde anzuzeigen, welche Eisenbahnanlagen er zu beseitigen beabsichtigt und die Vorkehrungen anzuzeigen, die er im Hinblick auf die Belange der öffentlichen Sicherheit und zur Vermeidung von Schäden an öffentlichem oder privatem Gut zu treffen beabsichtigt, die durch die aufzulassende Eisenbahn oder von aufzulassenden Teilen einer Eisenbahn verursacht werden könnten.
 (2) Bei dauernder Einstellung des Betriebes einer öffentlichen Eisenbahn oder von Teilen einer öffentlichen Eisenbahn hat der Landeshauptmann, bei dauernder Einstellung des Betriebes einer nicht-öffentlichen Eisenbahn oder von Teilen einer nicht-öffentlichen Eisenbahn hat die Bezirksverwaltungsbehörde, unter Bedachtnahme auf die öffentlichen Interessen, insbesondere auf die Belange der öffentlichen Sicherheit, von Amts wegen zu verfügen, welche Eisenbahnanlagen über die bekannt gegebenen Eisenbahnanlagen hinaus zu beseitigen und welche über die angezeigten Vorkehrungen hinaus gehenden Vorkehrungen zu treffen sind, um Schäden an öffentlichem oder privatem Gut, die durch die aufzulassende Eisenbahn oder von aufzulassenden Teilen einer Eisenbahn verursacht werden könnten, zu vermeiden, insoweit nicht ohnedies der vor dem Bau der aufzulassenden Eisenbahn oder des aufzulassenden Teiles einer Eisenbahn bestandene Zustand hergestellt wird. Ist keine behördliche Verfügung notwendig, ist dies dem Inhaber der aufzulassenden Eisenbahn oder dem Inhaber von aufzulassenden Teilen einer Eisenbahn mitzuteilen.
 (3) Der Inhaber der aufzulassenden Eisenbahn oder der Inhaber eines aufzulassenden Teiles einer Eisenbahn hat die durchgeführte Auflassung der dauernd betriebseingestellten Eisenbahn oder von dauernd betriebseingestellten Teilen einer Eisenbahn der Behörde anzuzeigen.
-(4) Die dauernd betriebseingestellte Eisenbahn oder der dauernd betriebseingestellte Teil einer Eisenbahn gelten als aufgelassen, wenn der Inhaber der aufzulassenden Eisenbahn oder eines aufzulassenden Teiles einer Eisenbahn diese entsprechend seiner Anzeige, und falls die Behörde eine Verfügung gemäß Abs. 2 erlassen hat auch entsprechend dieser Verfügung, aufgelassen hat und die Behörde dies bescheidmäßig festgestellt hat.
+(4) Die dauernd betriebseingestellte Eisenbahn oder der dauernd betriebseingestellte Teil einer Eisenbahn gelten als aufgelassen, wenn der Inhaber der aufzulassenden Eisenbahn oder eines aufzulassenden Teiles einer Eisenbahn diese entsprechend seiner Anzeige, und falls die Behörde eine Verfügung gemäß Abs. 2 erlassen hat auch entsprechend dieser Verfügung, aufgelassen hat und die Behörde dies bescheidmäßig festgestellt hat. Mit dem Eintritt der Rechtskraft dieses Feststellungsbescheides ist die Auflassung beendet und erlischt die eisenbahnrechtliche Baugenehmigung für die aufgelassene Eisenbahn oder für den aufgelassenen Teil einer Eisenbahn.
 (5) Abs. 1 bis 4 gelten sinngemäß auch für Anlagen und Bauten, die auf Grundlage einer für erloschen erklärten eisenbahnrechtlichen Baugenehmigung bereits errichtet worden sind, mit der Maßgabe, dass zuständige Behörde der Landeshauptmann ist, wenn die eisenbahnrechtliche Baugenehmigung von diesem oder dem Bundesminister für Verkehr, Innovation und Technologie für erloschen erklärt worden ist, und dass zuständige Behörde die Bezirksverwaltungsbehörde ist, wenn die eisenbahnrechtliche Baugenehmigung von ihr für erloschen erklärt worden ist.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40078955","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40134556","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Eisenbahnaufsichtsorgane**
 § 30. (1) Eisenbahnunternehmen haben Eisenbahnbedienstete zur Überwachung des Verhaltens von Personen gegenüber Eisenbahnanlagen einer öffentlichen Eisenbahn, in auf öffentlichen Eisenbahnen betriebenen Schienenfahrzeugen und im Verkehr auf einer öffentlichen Eisenbahn zu bestimmen (Eisenbahnaufsichtsorgane). Die Überwachung schließt die der Ordnung auf den Bahnhofvorplätzen mit ein, sofern nicht die sonst zuständigen Organe zur Stelle sind. Bei Eisenbahnen, auf denen Zugangsrechte ausgeübt werden, hat die Überwachung auch das Verhalten der Eisenbahnbediensteten von Zugang ausübenden Eisenbahnunternehmen einzuschließen, soweit das für die Gewährung der Sicherheit und Ordnung der Abwicklung des jeweiligen Betriebes der Eisenbahn und des jeweiligen Verkehrs auf der Eisenbahn insgesamt erforderlich ist.
 (2) Die Eisenbahnaufsichtsorgane sind von der Behörde oder von Organen des Eisenbahnunternehmens, die von dieser hiezu ermächtigt wurden, in Eid zu nehmen. Eisenbahnaufsichtsorgane müssen bei Ausübung ihrer Überwachungstätigkeit mit einem Ausweis versehen sein, aus dem ihre Eigenschaft und ihre Überwachungsbefugnisse hervorgehen. Eisenbahnaufsichtsorgane, die sich zur Ausübung ihrer Befugnisse als nicht mehr geeignet erweisen, sind unverzüglich abzuberufen; dies ist der Behörde anzuzeigen.
-(3) Eisenbahnaufsichtsorgane dürfen Personen festnehmen, die sie bei einer Verwaltungsübertretung gemäß den §§ 43 Abs. 1, 46, 47 Abs. 1 und 47b auf frischer Tat betreten, sofern auch die übrigen Voraussetzungen des § 35 Verwaltungsstrafgesetz 1991 (VStG), BGBl. Nr. 52, vorliegen, aber kein Organ des öffentlichen Sicherheitsdienstes einschreiten kann. Die festgenommenen Personen sind, wenn der Grund der Festnahme nicht schon vorher entfallen ist, von den Eisenbahnaufsichtsorganen dem nächsten Organ des öffentlichen Sicherheitsdienstes so bald als möglich vorzuführen.
+(3) Eisenbahnaufsichtsorgane dürfen Personen festnehmen, die sie bei einer Zuwiderhandlung gegen die Bestimmungen der §§ 43 Abs. 1, 46, 47 Abs. 1, 47a und 47b einschließlich derjenigen, die auf Grund einer Verordnung gemäß § 47c erlassen sind, auf frischer Tat betreten, sofern auch die übrigen Voraussetzungen des § 35 Verwaltungsstrafgesetz 1991 (VStG), BGBl. Nr. 52, vorliegen, aber kein Organ des öffentlichen Sicherheitsdienstes einschreiten kann. Festgenommene Personen sind, wenn der Grund der Festnahme nicht schon vorher entfallen ist, von den Eisenbahnaufsichtsorganen dem nächsten Organ des öffentlichen Sicherheitsdienstes so bald wie möglich vorzuführen.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40134624","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Vorhandensein gefährlicher Stoffe**
+§ 30a. (1) Sind in einem Betrieb die in Anlage 5 der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194, genannten gefährlichen Stoffe mindestens in einer in dieser Anlage gegebenen Menge vorhanden, sind die §§ 84a Abs. 4, 84b, 84c Abs. 1 bis 2a und Abs. 3 bis 11, 84d Abs. 1 bis 9, 84e, § 366 Abs. 1 Einleitungssatz in Verbindung mit Z 7 und § 367 Einleitungssatz in Verbindung mit Z 55, 56 und 57 GewO 1994 sinngemäß mit der Maßgabe anzuwenden, dass
+- 1. unter der in §§ 84c Abs. 3, 84d Abs. 2 Z 2 und 84d Abs. 5a GewO 1994 angeführten Behörde die Unfalluntersuchungsstelle, und unter der in allen anderen Fällen angeführten Behörde die Bezirksverwaltungsbehörde zu verstehen sind,
+- 2. unter Betriebsinhaber das Eisenbahnunternehmen zu verstehen ist, und
+- 3. unter technischer Anlage nur eine solche zu verstehen ist, für die
+  - a) eine eisenbahnrechtliche Baugenehmigung und Betriebsbewilligung vorliegt oder erforderlich ist oder
+  - b) für die ausschließlich aufgrund des § 36 Abs. 1 keine eisenbahnrechtliche Baugenehmigung erforderlich ist.
+(2) Die im Abs. 1 angeführten Bestimmungen der Gewerbeordnung 1994 gelten nicht:
+- 1. für die außerhalb eines Betriebes erfolgende Beförderung gefährlicher Stoffe mit einem Schienenfahrzeug auf der Eisenbahn;
+- 2. für die außerhalb eines Betriebes erfolgende zeitlich begrenzte Zwischenlagerung gefährlicher Stoffe auf der Eisenbahn, wenn diese Zwischenlagerung im Zusammenhang mit einer Beförderung auf der Eisenbahn erfolgt;
+- 3. für die außerhalb eines Betriebes in einer für solche Zwecke vorgesehenen Eisenbahnanlage erfolgende Beladung eines Schienenfahrzeuges mit gefährlichen Stoffen, erfolgende Entladung gefährlicher Stoffe aus einem Schienenfahrzeug, erfolgende Umladung gefährlicher Stoffe von einem Schienenfahrzeug auf ein anderes Fahrzeug oder erfolgende Umladung gefährlicher Stoffe von einem Fahrzeug auf ein Schienenfahrzeug.
+(3) Die Anforderungen des Abs. 1 sind keine Voraussetzungen für die Erteilung von Genehmigungen und Bewilligungen nach diesem Gesetzesteil.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40078956","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
@@ -785,8 +803,15 @@ Vom Stand der Technik sind beantragte Abweichungen in Ausnahmefällen zulässig,
 **Bauausführungsfrist**
 § 31g. In der eisenbahnrechtlichen Baugenehmigung ist eine angemessene Frist vorzuschreiben, innerhalb der das Bauvorhaben auszuführen und im Falle seiner Ausführung in Betrieb zu nehmen ist. Die Behörde kann auf rechtzeitig gestellten Antrag diese Frist verlängern. Wird die Frist ohne zwingende Gründe nicht eingehalten, so hat die Behörde die eisenbahnrechtliche Baugenehmigung für erloschen zu erklären.
 
+## § 31h
+<!-- {"label":"§ 31h","id":"NOR40134625","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Höchstgerichtliche Aufhebung eines Baugenehmigungsbescheides**
+§ 31h. (1) Wird ein Baugenehmigungsbescheid vom Verwaltungs- oder Verfassungsgerichtshof aufgehoben, so darf die betreffende Eisenbahn, Eisenbahnanlage oder eisenbahnsicherungstechnische Einrichtung bis zur Rechtskraft des Ersatzbescheides, längstens jedoch ein Jahr, im Rahmen des aufgehobenen Baugenehmigungsbescheides weiter gebaut oder verändert sowie betrieben werden, falls im letzteren Falle für die gebaute oder veränderte Eisenbahn, Eisenbahnanlage oder eisenbahnsicherungstechnische Einrichtung bereits die Betriebsbewilligung erteilt wurde.
+(2) Abs. 1 gilt nicht, wenn der Verfassungsgerichtshof oder Verwaltungsgerichtshof einer Beschwerde, die zur Aufhebung des Baugenehmigungsbescheides geführt hat, die aufschiebende Wirkung zuerkannt hat.
+
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40078964","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 32","id":"NOR40134557","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **2. Abschnitt**
 **Bauartgenehmigung**
@@ -795,9 +820,8 @@ Vom Stand der Technik sind beantragte Abweichungen in Ausnahmefällen zulässig,
 **Erforderlichkeit einer Bauartgenehmigung**
 § 32. (1) Vor Erteilung einer Betriebsbewilligung ist für die Inbetriebnahme einzelner oder zahlenmäßig unbestimmter baugleicher Schienenfahrzeuge sowie veränderter einzelner oder zahlenmäßig unbestimmter baugleicher Schienenfahrzeuge eine Bauartgenehmigung erforderlich.
 (2) Keine Bauartgenehmigung ist erforderlich für die Inbetriebnahme von Reisezugwagen und Güterwagen, die
-- 1. internationalen einheitlichen Baumustern entsprechen,
-- 2. deren Verfügungsberechtigte ihren Hauptwohnsitz (Sitz) außerhalb Österreichs haben, und
-- 3. die in einem anderen Staat behördlich oder in einer sonst in diesem Staat zulässigen Form zugelassen sind.
+- 1. internationalen einheitlichen Baumustern entsprechen, und
+- 2. die in einem anderen Staat behördlich oder in einer sonst in diesem Staat zulässigen Form zugelassen sind.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR40078965","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
@@ -901,14 +925,14 @@ Vom Stand der Technik sind beantragte Abweichungen in Ausnahmefällen zulässig,
 § 34b. Die Erteilung der Betriebsbewilligung ist zu beantragen. Dem Antrag ist eine Prüfbescheinigung beizuschließen, aus der ersichtlich sein muss, ob die Eisenbahnanlagen, veränderten Eisenbahnanlagen, nicht ortsfesten eisenbahnsicherungstechnischen Einrichtungen oder veränderten nicht ortsfesten eisenbahnsicherungstechnischen Einrichtungen der eisenbahnrechtlichen Baugenehmigung entsprechen. Für die Ausstellung der Prüfbescheinigung gilt § 31a Abs. 2 sinngemäß. An Stelle einer Prüfbescheinigung kann eine dieser inhaltlich entsprechende Erklärung einer im Verzeichnis gemäß § 40 verzeichneten Person beigeschlossen werden, wenn die Eisenbahnanlagen, veränderten Eisenbahnanlagen, nicht ortsfesten eisenbahnsicherungstechnischen Einrichtungen oder veränderten nicht ortsfesten eisenbahnsicherungstechnischen Einrichtungen unter der Leitung dieser Person ausgeführt wurden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40078977","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 35","id":"NOR40134558","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Erteilung der Betriebsbewilligung**
-§ 35. (1) Die Behörde kann die beantragte Betriebsbewilligung für eine Eisenbahnanlage, veränderte Eisenbahnanlage, nicht ortsfeste eisenbahnsicherungstechnische Einrichtungen oder veränderte nicht ortsfeste eisenbahnsicherungstechnische Einrichtungen ohne weiteres erteilen, wenn diese unter der Leitung von im Verzeichnis gemäß § 40 geführten Personen ausgeführt wurden und keine Bedenken bestehen, dass ein sicherer Betrieb der Eisenbahn, ein sicherer Betrieb von Schienenfahrzeugen auf der Eisenbahn und ein sicherer Verkehr auf der Eisenbahn gewährleistet ist. Ansonsten ist nach Lage des Falles zu prüfen, ob die vorangeführte Eisenbahnanlage oder nicht ortsfeste eisenbahnsicherungstechnische Einrichtung der eisenbahnrechtlichen Baugenehmigung entsprechen.
+§ 35. (1) Die Behörde hat die beantragte Betriebsbewilligung für eine Eisenbahnanlage, veränderte Eisenbahnanlage, nicht ortsfeste eisenbahnsicherungstechnische Einrichtungen oder veränderte nicht ortsfeste eisenbahnsicherungstechnische Einrichtungen zu erteilen, wenn diese Eisenbahnanlagen oder eisenbahnsicherungstechnischen Einrichtungen der eisenbahnrechtlichen Baugenehmigung entsprechen.
 (2) Wenn keine Bedenken bestehen, dass die Sicherheit des Betriebes der Eisenbahn, des Betriebes von Schienenfahrzeugen auf der Eisenbahn und der Verkehr auf der Eisenbahn, auf der es betrieben werden soll, gewährleistet ist, kann die Behörde die beantragte Betriebsbewilligung für ein Schienenfahrzeug, ein verändertes Schienenfahrzeug oder ein gebrauchtes ausländisches Schienenfahrzeug unter der aufschiebenden Bedingung erteilen, dass eine Erklärung einer im Verzeichnis gemäß § 40 geführten Person vorgelegt wird, die eine anstandslose Erprobung des Schienenfahrzeuges einschließlich der Ergebnisse der Erprobung durch diese Person und seine Übereinstimmung mit der Bauartgenehmigung auf Basis einer Überprüfung durch diese Person ausweist. Für ein gebrauchtes ausländisches Schienenfahrzeug kann überdies die Betriebsbewilligung auch dann ohne weiteres erteilen werden, wenn der Nachweis erbracht wird, dass eine dieser Erprobung und Prüfung gleichwertige Erprobung in dem Staat, in dem dieses Schienenfahrzeug zugelassen wurde, erfolgt ist. Ansonsten ist nach der Lage des Falles zu prüfen, ob die vorangeführten Schienenfahrzeuge der Bauartgenehmigung entsprechen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40117170","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40134559","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **4. Abschnitt**
 **Genehmigungsfreie Vorhaben**
@@ -917,12 +941,12 @@ Vom Stand der Technik sind beantragte Abweichungen in Ausnahmefällen zulässig,
 - 2. bei Veränderungen eisenbahnsicherungstechnischer Einrichtungen und für die Inbetriebnahme von veränderten Schienenfahrzeugen, soweit die Veränderungen keine umfangreichen zu einer Verbesserung der Gesamtleistung führenden Arbeiten bedingen;
 - 3. für die Inbetriebnahme von Kleinstfahrzeugen mit Schienenfahrwerk sowie Zweiwegefahrzeugen, die ausschließlich in Bereichen eingesetzt werden, die für den sonstigen Verkehr auf der Eisenbahn gesperrt sind;
 - 4. bei Abtragungen.
-Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtragungen unter der Leitung einer im Verzeichnis gemäß § 40 geführten Person ausgeführt und subjektiv öffentliche Rechte Dritter, denen unter der Voraussetzung einer Baugenehmigungspflicht für die unter Z 1, 2 und 4 angeführten Bauten, Veränderungen und Abtragungen Parteistellung zugekommen wäre, nicht verletzt werden.
+Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtragungen unter der Leitung einer im Verzeichnis gemäß § 40 geführten Person ausgeführt und subjektiv öffentliche Rechte Dritter, denen unter der Voraussetzung einer Baugenehmigungspflicht für die unter Z 1, 2 und 4 angeführten Bauten, Veränderungen und Abtragungen Parteistellung zugekommen wäre, nicht verletzt werden. Derartige Bauten, Veränderungen, Inbetriebnahmen und Abtragungen sind dem Stand der Technik entsprechend auszuführen. Vom Stand der Technik sind Abweichungen in Ausnahmefällen zulässig, wenn mit Vorkehrungen die Sicherheit und Ordnung des Betriebes der Eisenbahn, des Betriebes von Schienenfahrzeugen auf der Eisenbahn und des Verkehrs auf der Eisenbahn auf andere Weise gewährleistet werden kann.
 (2) Der Bundesminister für Verkehr, Innovation und Technologie kann allgemein, für alle oder für einzelne Arten von Eisenbahnen durch Verordnung näher bezeichnen, für welche der in Abs. 1 Z 1 bis 4 angeführten Bauten, Veränderungen, Inbetriebnahmen und Abtragungen jedenfalls bei Einhaltung der im Abs. 1 angeführten Voraussetzung keine eisenbahnrechtliche Baugenehmigung oder Bauartgenehmigung erforderlich ist.
 (3) Keine eisenbahnrechtliche Baugenehmigung ist erforderlich für den Bau oder die Veränderung von eisenbahnsicherungstechnischen Einrichtungen, wenn deren Bau oder Veränderung entsprechend einer europäischen technischen Zulassung erfolgen soll oder für die jeweilige eisenbahnsicherungstechnische Einrichtung europäische Normen, europäische Spezifikationen oder gemeinsame technische Spezifikationen vorliegen und deren Bau oder Veränderung entsprechend dieser Normen und Spezifikationen erfolgen soll.
 (3a) Keine Bauartgenehmigung ist erforderlich für den Bau oder die Veränderung von eisenbahnsicherungstechnischen Einrichtungen, wenn deren Bau oder Veränderung entsprechend einer europäischen technischen Zulassung erfolgen soll oder für die jeweilige eisenbahnsicherungstechnische Einrichtung gemeinsame europäische technische Spezifikationen vorliegen und deren Bau oder Veränderung entsprechend dieser Spezifikationen erfolgen soll.
 (4) Keine Bauartgenehmigung ist für die Inbetriebnahme von Schienenfahrzeugen für folgende Fahrten erforderlich, wenn diese unter der Leitung von im Verzeichnis gemäß § 40 geführten Personen erfolgen und Vorkehrungen getroffen sind, die sicherstellen, dass die Sicherheit und Ordnung des Betriebes der Eisenbahn, des Betriebes des Schienenfahrzeuges auf der Eisenbahn und der Verkehr auf der Eisenbahn nicht gefährdet sind:
-- 1. außerhalb des allgemeinen Personen-, Reisegepäck- oder Güterverkehrs stattfindende Überstellungsfahrten, Probefahrten oder Messfahrten mit Schienenfahrzeugen, für die die Erteilung der Bauartgenehmigung oder Betriebsbewilligung beantragt ist und nur auf solchen Eisenbahnen, auf denen sie antragsgemäß betrieben werden sollen;
+- 1. außerhalb des allgemeinen Personen-, Reisegepäck- oder Güterverkehrs stattfindende Überstellungsfahrten, Probefahrten oder Messfahrten mit Schienenfahrzeugen;
 - 2. Überstellungsfahrten, Probefahrten oder Messfahrten mit Schienenfahrzeugen, die für den Export bestimmt sind und für die keine Bauartgenehmigung und Betriebsbewilligung erteilt werden soll;
 - 3. Überstellungsfahrten eines Schienenfahrzeuges auf einer Eisenbahn, auf der es genehmigungsgemäß nicht betrieben werden darf;
 - 4. Überstellungsfahrten eines ausländischen Schienenfahrzeuges im Transit durch Österreich;
@@ -932,14 +956,14 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 - 8. vereinzelt stattfindende Fahrten mit Schienenfahrzeugen, deren Verfügungsberechtigte ihren Hauptwohnsitz (Sitz) in einem anderen Staat haben und diese Schienenfahrzeuge in diesem Staat behördlich zugelassen sind, zum Zwecke der Gleis-Instandhaltung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40078979","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 37","id":"NOR40134560","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **8. Hauptstück**
 **Sicherheitsbescheinigung**
 **Erforderlichkeit einer Sicherheitsbescheinigung**
 § 37. Für die Ausübung von Zugang auf der Schieneninfrastruktur von Haupt- und vernetzten Nebenbahnen und die Art der dabei zu erbringenden Eisenbahnverkehrsleistung ist
-- 1. für Eisenbahnverkehrsunternehmen mit Sitz in Österreich eine Sicherheitsbescheinigung Teil A und B erforderlich, die sich auf die Art der zu erbringenden Eisenbahnverkehrsleistung und die Eisenbahn beziehen muss, auf der dieser Zugang ausgeübt wird und
-- 2. für Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft neben einer in ihrem Sitzstaat ausgestellten Sicherheitsbescheinigung eine Sicherheitsbescheinigung Teil B erforderlich.
+- 1. für Eisenbahnverkehrsunternehmen mit Sitz in Österreich eine Sicherheitsbescheinigung – Teil A und eine Sicherheitsbescheinigung – Teil B erforderlich, die sich auf die Art der zu erbringenden Eisenbahnverkehrsleistung und die Eisenbahn beziehen muss, auf der dieser Zugang ausgeübt wird und
+- 2. für Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft neben einer in ihrem Sitzstaat ausgestellten Sicherheitsbescheinigung – Teil A eine Sicherheitsbescheinigung – Teil B erforderlich, die sich auf die Art der zu erbringenden Eisenbahnverkehrsleistung und die Eisenbahn beziehen muss, auf der dieser Zugang ausgeübt wird.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40078980","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
@@ -956,36 +980,33 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 (6) Werden die gemäß Abs. 1 genehmigten Vorkehrungen vom Eisenbahnverkehrsunternehmen nicht oder nicht vollständig getroffen, hat der Bundesminister für Verkehr, Innovation und Technologie diese Genehmigung mit Bescheid zu entziehen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"NOR40078981","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 37b","id":"NOR40134561","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
-**Ausstellung von Bescheinigungen**
+**Ausstellung von Sicherheitsbescheinigungen**
 § 37b. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat
-- 1. einem Eisenbahnverkehrsunternehmen mit Sitz in Österreich auf Antrag eine als Sicherheitsbescheinigung Teil A und B bezeichnete Urkunde für eine Gültigkeitsdauer von höchstens fünf Jahren auszustellen, in der die Zertifizierung des eingeführten Sicherheitsmanagementsystems unter Anführung des Zertifikates und die Genehmigung der Vorkehrungen gemäß § 37a unter Anführung des Bescheides, der Art der Eisenbahnverkehrsleistung und der Eisenbahn, auf die sich die genehmigten Vorkehrungen beziehen, beurkundet sind und
-- 2. einem Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft eine als Sicherheitsbescheinigung Teil B bezeichnete Urkunde für eine Gültigkeitsdauer von höchstens fünf Jahren auszustellen, in der die Genehmigung der Vorkehrungen gemäß § 37a unter Anführung des Bescheides, der Art der Eisenbahnverkehrsleistung und der Eisenbahn, auf die sich die genehmigten Vorkehrungen beziehen, beurkundet ist.
-(2) Vor einer vom Eisenbahnverkehrsunternehmen beantragten Ausstellung einer neuen Sicherheitsbescheinigung Teil A und B hat dieses dem Bundesminister für Verkehr, Innovation und Technologie nachzuweisen, dass es über ein eingeführtes zertifiziertes Sicherheitsmanagementsystem verfügt und die für die Erteilung einer Genehmigung nach § 37a notwendigen Voraussetzungen noch erfüllt.
-(3) Vor einer vom Eisenbahnverkehrsunternehmen beantragten Ausstellung einer neuen Sicherheitsbescheinigung Teil B hat dieses dem Bundesminister für Verkehr, Innovation und Technologie nachzuweisen, dass es die für die Erteilung einer Genehmigung nach § 37a notwendigen Voraussetzungen noch erfüllt.
+- 1. einem Eisenbahnverkehrsunternehmen mit Sitz in Österreich auf Antrag eine als Sicherheitsbescheinigung – Teil A bezeichnete Urkunde für eine Gültigkeitsdauer von höchstens fünf Jahren auszustellen, in der die Zertifizierung des eingeführten Sicherheitsmanagementsystems unter Anführung des Zertifikates beurkundet ist und
+- 2. einem Eisenbahnverkehrsunternehmen mit Sitz in Österreich, in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft eine als Sicherheitsbescheinigung – Teil B bezeichnete Urkunde für eine Gültigkeitsdauer von höchstens fünf Jahren auszustellen, in der die Genehmigung der Vorkehrungen gemäß § 37a unter Anführung des Bescheides, der Art der Eisenbahnverkehrsleistung und der Eisenbahn, auf die sich die genehmigten Vorkehrungen beziehen, beurkundet ist.
+(2) Vor einer vom Eisenbahnverkehrsunternehmen beantragten Ausstellung einer neuen Sicherheitsbescheinigung – Teil A hat dieses dem Bundesminister für Verkehr, Innovation und Technologie nachzuweisen, dass es über ein eingeführtes zertifiziertes Sicherheitsmanagementsystem verfügt.
+(3) Vor einer vom Eisenbahnverkehrsunternehmen beantragten Ausstellung einer neuen Sicherheitsbescheinigung – Teil B hat dieses dem Bundesminister für Verkehr, Innovation und Technologie nachzuweisen, dass es die für die Erteilung einer Genehmigung nach § 37a notwendigen Voraussetzungen noch erfüllt.
 
 ## § 37c
-<!-- {"label":"§ 37c","id":"NOR40078982","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 37c","id":"NOR40134562","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
-**Entzug von Bescheinigungen**
+**Entzug von Sicherheitsbescheinigungen**
 § 37c. (1) Dem Eisenbahnverkehrsunternehmen ist vom Bundesminister für Verkehr, Innovation und Technologie
-- 1. die Sicherheitsbescheinigung Teil A und B während ihrer Gültigkeitsdauer mit Bescheid zu entziehen, wenn
-  - a) ihm die Genehmigung nach § 37a entzogen wurde,
-  - b) es nicht mehr über ein zertifiziertes Sicherheitsmanagement verfügt oder
-  - c) es innerhalb eines Jahres ab Zustellung der Sicherheitsbescheinigung Teil A und B keinen Zugang auf der Schieneninfrastruktur oder auf Teilen derselben, auf die sich die genehmigten Vorkehrungen beziehen, ausgeübt hat, oder
-- 2. die Sicherheitsbescheinigung Teil B während ihrer Gültigkeitsdauer mit Bescheid zu entziehen, wenn
+- 1. die Sicherheitsbescheinigung – Teil A während ihrer Gültigkeitsdauer mit Bescheid zu entziehen, wenn es seinen Sitz in Österreich hat und es nicht mehr über ein zertifiziertes Sicherheitsmanagement verfügt, oder
+- 2. die Sicherheitsbescheinigung – Teil B während ihrer Gültigkeitsdauer mit Bescheid zu entziehen, wenn
   - a) ihm die Genehmigung nach § 37a entzogen wurde oder
-  - b) es innerhalb eines Jahres ab Zustellung der Sicherheitsbescheinigung Teil B keinen Zugang auf der Schieneninfrastruktur oder auf Teilen derselben, auf die sich die genehmigten Vorkehrungen beziehen, ausgeübt hat.
-(2) Ein Eisenbahnverkehrsunternehmen mit Sitz in Österreich ist verpflichtet, dem Bundesminister für Verkehr, Innovation und Technologie das Vorliegen der Entziehungstatbestände des Abs. 1 Z 1 lit. b) oder c) zu melden. Ein Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft ist verpflichtet, dem Bundesminister für Verkehr, Innovation und Technologie das Vorliegen des Entziehungstatbestandes des Abs. 1 Z 2 lit. b) zu melden.
-(3) Eisenbahnverkehrsunternehmen haben der Behörde Sicherheitsbescheinigungen Teil A und B oder Sicherheitsbescheinigungen Teil B, die mit Bescheid entzogen wurden oder deren Gültigkeit abgelaufen ist, unaufgefordert zurückzustellen.
+  - b) es innerhalb eines Jahres ab Zustellung der Sicherheitsbescheinigung – Teil B keinen Zugang auf der Schieneninfrastruktur oder auf Teilen derselben, auf die sich die genehmigten Vorkehrungen beziehen, ausgeübt hat.
+(2) Ein Eisenbahnverkehrsunternehmen mit Sitz in Österreich ist verpflichtet, dem Bundesminister für Verkehr, Innovation und Technologie das Vorliegen des Entziehungstatbestandes des Abs. 1 Z 1 zu melden. Ein Eisenbahnverkehrsunternehmen mit Sitz in Österreich, in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft ist verpflichtet, dem Bundesminister für Verkehr, Innovation und Technologie das Vorliegen des Entziehungstatbestandes des Abs. 1 Z 2 lit. b) zu melden.
+(3) Eisenbahnverkehrsunternehmen haben der Behörde Sicherheitsbescheinigungen – Teil A oder Sicherheitsbescheinigungen – Teil B, die mit Bescheid entzogen wurden oder deren Gültigkeit abgelaufen ist, unaufgefordert zurückzustellen.
 
 ## § 37d
-<!-- {"label":"§ 37d","id":"NOR40078983","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 37d","id":"NOR40134563","since":"2011-12-28"} -->
 
 **Mitteilungspflichten**
-§ 37d. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat der Europäischen Eisenbahnagentur innerhalb einer Frist von vier Wochen die Ausstellung, Neuausstellung und den Entzug einer Sicherheitsbescheinigung Teil A und B unter Angabe des Namens und der Anschrift des Eisenbahnverkehrsunternehmens, des Datums der Ausstellung, Neuausstellung oder des Entzugs der Sicherheitsbescheinigung Teil A und B, der Gültigkeitsdauer einer ausgestellten oder neuausgestellten Sicherheitsbescheinigung Teil A und B und der davon erfassten Eisenbahnen mitzuteilen. Ist die Sicherheitsbescheinigung Teil A und B mit Bescheid entzogen worden, sind der Europäischen Eisenbahnagentur überdies die Gründe für den Entzug mitzuteilen.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat den Entzug einer Sicherheitsbescheinigung Teil B der ausländischen Behörde mitzuteilen, die dem Eisenbahnverkehrsunternehmen die Sicherheitsbescheinigung oder einen dieser entsprechenden Rechtsakt ausgestellt hat.
+§ 37d. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat der Europäischen Eisenbahnagentur innerhalb einer Frist von vier Wochen die Ausstellung, Neuausstellung und den Entzug einer Sicherheitsbescheinigung – Teil A und einer Sicherheitsbescheinigung – Teil B unter Angabe des Namens und der Anschrift des Eisenbahnverkehrsunternehmens, des Datums der Ausstellung, Neuausstellung oder des Entzugs der Sicherheitsbescheinigung – Teil A oder der Sicherheitsbescheinigung – Teil B, der Gültigkeitsdauer einer ausgestellten oder neuausgestellten Sicherheitsbescheinigung – Teil A oder einer Sicherheitsbescheinigung – Teil B und der von einer solchen erfassten Eisenbahnen mitzuteilen. Sind die Sicherheitsbescheinigung – Teil A oder die Sicherheitsbescheinigung – Teil B mit Bescheid entzogen worden, sind der Europäischen Eisenbahnagentur überdies die Gründe für den Entzug mitzuteilen.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat den Entzug einer Sicherheitsbescheinigung – Teil B der ausländischen Behörde mitzuteilen, die dem Eisenbahnverkehrsunternehmen die Sicherheitsbescheinigung – Teil A ausgestellt hat.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40078984","since":"2006-07-27"} -->
@@ -1058,10 +1079,10 @@ Voraussetzung ist, dass diese Bauten, Veränderungen, Inbetriebnahmen und Abtrag
 (2) Alle wesentlichen Bestandteile des Sicherheitsmanagementsystems müssen dokumentiert werden. Die Zuständigkeitsverteilung innerhalb der Unternehmensorganisation ist zu beschreiben. Es ist weiters zu beschreiben, wie die zur Vertretung oder Geschäftsführung Berechtigten die Kontrolle in den verschiedenen Unternehmensbereichen sicherstellen, die Eisenbahnbediensteten, die Tätigkeiten zur Gewährleistung der Sicherheit des Betriebes der Eisenbahn, des Betriebes von Schienenfahrzeugen auf der Eisenbahn oder des Verkehrs auf der Eisenbahn ausführen, sowie die Personalvertretung in allen Unternehmensebenen einbezogen werden und die fortlaufende Verbesserung des Sicherheitsmanagementsystems gewährleistet wird.
 
 ## § 39c
-<!-- {"label":"§ 39c","id":"NOR40078993","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 39c","id":"NOR40134878","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Zertifizierung des Sicherheitsmanagementsystems**
-§ 39c. Das Sicherheitsmanagementsystem ist im Hinblick darauf, ob es den §§ 39a und 39b entspricht und geeignet ist, die im § 39 Abs. 1 angeführten Ziele zu erreichen, von einer Stelle, die gemäß Akkreditierungsgesetz zur Zertifizierung von Qualitäts- und Sicherheitsmanagementsystemen akkreditiert ist, zertifizieren zu lassen. Das Zertifikat ist für eine Gültigkeitsdauer von fünf Jahren, gerechnet ab dem Datum seiner Ausstellung, zu befristen. Das Zertifikat ist der Behörde vorzulegen.
+§ 39c. Das eingerichtete Sicherheitsmanagementsystem ist von einer gemäß Akkreditierungsgesetz (AkkG), BGBl. Nr. 468/1992, hiezu befugten Stelle zertifizieren zu lassen. Aus dem Zertifikat hat ersichtlich zu sein, dass das Sicherheitsmanagementsystem den §§ 39a und 39b sowie unionsrechtlich vorgegebenen Kriterien entspricht und geeignet ist, die im § 39 angeführten Ziele zu erreichen. Das Zertifikat ist für eine Gültigkeitsdauer von fünf Jahren, gerechnet ab dem Datum seiner Ausstellung, zu befristen. Das Zertifikat ist der Behörde vorzulegen.
 
 ## § 39d
 <!-- {"label":"§ 39d","id":"NOR40078994","since":"2006-07-27"} -->
@@ -1230,7 +1251,7 @@ und demgemäß in die Kostenteilungsmasse einzubeziehen sind und in welchem Ausm
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann zwecks möglichster Hintanhaltung von Gefährdungen im Verkehr durch Verordnung Vorschriften über das Verhalten bei Annäherung an schienengleiche Eisenbahnübergänge und bei Übersetzung solcher Übergänge sowie über die Beachtung der den schienengleichen Eisenbahnübergang sichernden Verkehrszeichen erlassen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40117173","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 50","id":"NOR40134565","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Bildverarbeitende technische Einrichtungen**
 § 50. (1) Für Zwecke der automationsunterstützten Feststellung einer entgegen einer Verordnung nach § 49 Abs. 3 im Bereich von schienengleichen Eisenbahnübergängen durch Verkehrsteilnehmer begangenen
@@ -1239,7 +1260,7 @@ und demgemäß in die Kostenteilungsmasse einzubeziehen sind und in welchem Ausm
 dürfen Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, zwecks verwaltungsstrafrechtlicher Ahndung solcher Zuwiderhandlungen gegen eine Verordnung nach § 49 Abs. 3 bildverarbeitende technische Einrichtungen, im Falle der Z 2 solche, mit denen die Fahrgeschwindigkeit eines Fahrzeuges an einem Punkt gemessen werden kann (punktuelle Geschwindigkeitsmessung), verwenden. Diese technischen Einrichtungen umfassen jeweils alle Anlagenteile, die diesem Zweck dienen.
 (2) Die Ermittlung von Daten, die zur Identifizierung von Fahrzeugen oder Verkehrsteilnehmern geeignet sind, mittels Einrichtungen gemäß Abs. 1 ist jeweils auf den Fall einer festgestellten Missachtung eines Rotlichtzeichens oder jeweils auf den Fall einer festgestellten Überschreitung einer ziffernmäßig festgesetzten zulässigen Höchstgeschwindigkeit zu beschränken. Soweit die bildgebende Erfassung von Personen, die keine Verwaltungsübertretung begangen haben, technisch nicht ausgeschlossen werden kann, sind die Daten dieser Personen ohne unnötigen Verzug in nicht rückführbarer Weise unkenntlich zu machen.
 (3) Gemäß Abs. 1 ermittelte Daten dürfen ausschließlich für die Identifizierung des Fahrzeuges oder des Verkehrsteilnehmers verwendet werden, und zwar ausschließlich für Zwecke eines Verwaltungsstrafverfahrens wegen Missachtung eines Rotlichtzeichens oder einer Überschreitung einer ziffernmäßig festgesetzten zulässigen Höchstgeschwindigkeit.
-(4) Ob im Bereich eines schienengleichen Eisenbahnüberganges für die automationsunterstützte Feststellung einer der im Abs. 1 genannten Verwaltungsübertretungen von einem zum Bau und zum Betrieb einer Eisenbahn berechtigten Eisenbahnunternehmen eine bildverarbeitende technische Einrichtung einzurichten ist, hat die Behörde im Einzelfall nach Maßgabe der örtlichen Verhältnisse und Verkehrserfordernisse zu entscheiden. Die eingerichteten bildverarbeitenden technischen Einrichtungen sind den im Abs. 1 angeführten Bezirksverwaltungsbehörden und Bundespolizeidirektionen zur Verwendung zugänglich zu machen. Die Träger der Straßenbaulast sind zur kostenlosen Duldung der Anbringung von bildverarbeitenden technischen Einrichtungen oder Anlagenteilen solcher bildverarbeitender technischer Einrichtungen auf Straßengrund verpflichtet.
+(4) Ob im Bereich eines schienengleichen Eisenbahnüberganges für die automationsunterstützte Feststellung einer der im Abs. 1 genannten Verwaltungsübertretungen von einem zum Bau und zum Betrieb einer Eisenbahn berechtigten Eisenbahnunternehmen eine bildverarbeitende technische Einrichtung einzurichten ist, haben die im Abs. 1 angeführten Bezirksverwaltungsbehörden und Bundespolizeidirektionen im Einzelfall nach Maßgabe der örtlichen Verhältnisse und Verkehrserfordernisse zu entscheiden. Die eingerichteten bildverarbeitenden technischen Einrichtungen sind diesen Behörden zur Verwendung zugänglich zu machen. Die Träger der Straßenbaulast sind zur kostenlosen Duldung der Anbringung von bildverarbeitenden technischen Einrichtungen oder Anlagenteilen solcher bildverarbeitender technischer Einrichtungen auf Straßengrund verpflichtet.
 
 ## § 53a
 <!-- {"label":"§ 53a","id":"NOR40079012","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
@@ -1314,14 +1335,14 @@ zu gewährleisten.
 (3) Eisenbahnverkehrsunternehmen, deren Tätigkeit nicht ausschließlich auf Stadt-, Vorort- oder Regionalverkehr beschränkt ist, haben im Rechnungswesen für die Erbringung von Eisenbahnverkehrsleistungen im Güterverkehr auf der Schiene hiefür Gewinn- und Verlustrechnungen und Bilanzen zu erstellen und zu veröffentlichen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40079014","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 56","id":"NOR40134566","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **2. Hauptstück**
 **Zugang zur Schieneninfrastruktur der Haupt- und Nebenbahnen**
 **1. Abschnitt**
 **Allgemeines**
 **Zugang zur Schieneninfrastruktur**
-§ 56. Die Zuweisungsstelle hat Zugangsberechtigten den Zugang zur Schieneninfrastruktur der Haupt- und vernetzten Nebenbahnen durch Zuweisung von Zugtrassen diskriminierungsfrei einzuräumen, wobei Zugangsberechtigte mit Sitz in Österreich außerdem eine Sicherheitsbescheinigung Teil A und B, Zugangsberechtigte mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft außerdem neben einer in ihrem Sitzstaat ausgestellten Sicherheitsbescheinigung eine Sicherheitsbescheinigung Teil B vorzulegen haben.
+§ 56. Die Zuweisungsstelle hat Zugangsberechtigten den Zugang zur Schieneninfrastruktur der Haupt- und vernetzten Nebenbahnen durch Zuweisung von Zugtrassen diskriminierungsfrei einzuräumen, wobei Zugangsberechtigte außerdem eine Sicherheitsbescheinigung – Teil A und eine Sicherheitsbescheinigung – Teil B vorzulegen haben.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40117174","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -1398,10 +1419,10 @@ Zusätzlich ist im Einzelnen anzugeben, welche Maßnahmen getroffen wurden, um e
 (2) Die Eisenbahninfrastrukturunternehmen haben die Schienennetz-Nutzungsbedingungen sowie deren Änderungen mindestens vier Monate vor Ablauf der Frist (§ 65 Abs. 3) für die Einbringung von Begehren auf Zuweisung von Zugtrassen unentgeltlich im Internet bereitzustellen und der Schienen-Control GmbH innerhalb eines Monats ab Erstellung oder Änderung derselben vorzulegen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40110015","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
+<!-- {"label":"§ 59a","id":"NOR40134567","since":"2011-12-28"} -->
 
 **Allgemeine Geschäftsbedingungen**
-§ 59a. (1) Für die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb haben Eisenbahnverkehrsunternehmen allgemeine Geschäftsbedingungen zu erstellen, in denen sie die Bedingungen festlegen, unter denen sie diese Serviceleistungen zur Verfügung stellen. Diese allgemeinen Geschäftsbedingungen haben alle wesentlichen administrativen, technischen und finanziellen Modalitäten zu enthalten.
+§ 59a. (1) Für die Zurverfügungstellung von Serviceleistungen und die Zusatzleistung Durchführung von Verschubbetrieb haben Eisenbahnverkehrsunternehmen allgemeine Geschäftsbedingungen zu erstellen, in denen sie die Bedingungen festlegen, unter denen sie diese Serviceleistungen zur Verfügung stellen. Diese allgemeinen Geschäftsbedingungen haben alle wesentlichen administrativen, technischen und finanziellen Modalitäten zu enthalten.
 (2) Die Eisenbahnverkehrsunternehmen haben die allgemeinen Geschäftsbedingungen sowie deren Änderungen unentgeltlich im Internet bereitzustellen und der Schienen-Control GmbH innerhalb eines Monats ab Erstellung oder Änderung derselben vorzulegen.
 
 ## § 59b
@@ -1577,39 +1598,48 @@ Güterverkehrsleistungen, insbesondere grenzüberschreitenden Güterverkehrsleis
 (3) Die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb durch ein Eisenbahnverkehrsunternehmen hat in Form eines schriftlichen Vertrages zu erfolgen, der sämtliche mit der Zurverfügungstellung der Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb zusammenhängende Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten hat.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40117177","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 71","id":"NOR40134568","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Behandlung von Zuweisungs- und Leistungsbegehren**
 § 71. (1) Jede Zuweisungsstelle hat ein Begehren von Zugangsberechtigten auf Zuweisung von Zugtrassen oder auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens, welches in der in den Schienennetz-Nutzungsbedingungen angeführten Form eingebracht wird, zu prüfen und Verhandlungen zu führen; ist die Zuweisungsstelle nicht mit dem Eisenbahninfrastrukturunternehmen ident, ist letzteres in die Verhandlungen einzubinden. Das gleiche gilt sinngemäß für Eisenbahnverkehrsunternehmen im Hinblick auf an dieses gerichtete schriftliche Begehren auf Zurverfügungstellung von Serviceleistungen.
 (2) Richtet sich ein Begehren auf die Zuweisung von Zugtrassen auf Schieneninfrastruktur mehrerer Eisenbahninfrastrukturunternehmen, ist dieses vom Zugangsberechtigten bei einer Zuweisungsstelle seiner Wahl einzubringen. Diese Zuweisungsstelle ist verpflichtet, bei den anderen betroffenen Zuweisungsstellen im Auftrag des Zugangsberechtigten die Zuweisung der notwendigen Zugtrassen zu begehren.
-(3) Die Zuweisungsstelle hat über ein Begehren auf Zuweisung von Zugtrassen, das bei der Netzfahrplanerstellung berücksichtigt werden soll, in Abstimmung mit den anderen betroffenen Zuweisungsstellen ohne unnötigen Aufschub, spätestens aber einen Monat nach Ablauf der Begehrenseinbringungsfrist, im Falle der Durchführung eines Koordinierungsverfahrens spätestens einen Monat nach Abschluss eines solchen Verfahrens zu entscheiden. Alle anderen Begehren auf Zuweisung von Zugtrassen sind innerhalb von fünf Arbeitstagen ab Einlangen des schriftlichen Begehrens zu entscheiden. Begehren auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens sind von der Zuweisungsstelle und an Eisenbahnverkehrsunternehmen gerichtete Begehren auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb sind vom Eisenbahnverkehrsunternehmen spätestens einen Monat nach Einlangen des schriftlichen Begehrens zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung das Begehren als eingelangt gilt. Die Entscheidung hat nach Maßgabe der Vorgaben dieses Bundesgesetzes entweder in der im § 70a vorgesehenen Form oder durch schriftlich begründete Ablehnung des Begehrens zu erfolgen.
-(4) Bei der Entscheidung über Begehren auf die Zuweisung von Zugtrassen, die nicht bei der Netzfahrplanerstellung zu berücksichtigen sind (Ad-hoc-Begehren), und bei der Entscheidung über damit im Zusammenhang stehende Begehren auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens oder auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb eines Eisenbahnverkehrsunternehmens, sind die Begehren, die zur Erfüllung von öffentlichen Aufgaben notwendig sind, vorrangig zu berücksichtigen; das betrifft insbesondere Begehren auf Zuweisung von Zugtrassen, die für einen Einsatz des Bundesheeres oder die unmittelbare Vorbereitung eines Einsatzes gemäß § 2 des Wehrgesetzes 2001 oder für einsatzähnliche Übungen benötigt werden.
+(3) Die Zuweisungsstelle hat über ein Begehren auf Zuweisung von Zugtrassen, das bei der Netzfahrplanerstellung berücksichtigt werden soll, in Abstimmung mit den anderen betroffenen Zuweisungsstellen ohne unnötigen Aufschub, spätestens aber einen Monat nach Ablauf der Stellungnahmefrist zum Netzfahrplanentwurf, im Falle der Durchführung eines Koordinierungsverfahrens spätestens zehn Arbeitstage nach dessen Abschluss zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung das Begehren als eingelangt gilt. Die Entscheidung hat nach Maßgabe der Vorgaben dieses Bundesgesetzes entweder in der im § 70a vorgesehenen Form oder durch schriftlich begründete Ablehnung des Begehrens zu erfolgen.
+(4) Die Zuweisungsstelle hat über ein Begehren auf Zuweisung von Zugtrassen, das bei der Netzfahrplanerstellung nicht berücksichtigt werden soll, in Abstimmung mit den anderen betroffenen Zuweisungsstellen ohne unnötigen Aufschub, spätestens aber innerhalb von fünf Arbeitstagen ab Einlangen des schriftlichen Begehrens zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung das Begehren als eingelangt gilt. Die Entscheidung hat nach Maßgabe der Vorgaben dieses Bundesgesetzes entweder in der im § 70a vorgesehenen Form oder durch schriftlich begründete Ablehnung des Begehrens zu erfolgen.
+(5) Begehren auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens sind von der Zuweisungsstelle und an Eisenbahnverkehrsunternehmen gerichtete Begehren auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb sind vom Eisenbahnverkehrsunternehmen ohne unnötigen Aufschub, spätestens aber einen Monat nach Einlangen des schriftlichen Begehrens zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung das Begehren als eingelangt gilt. Die Entscheidung hat nach Maßgabe der Vorgaben dieses Bundesgesetzes entweder in der im § 70a vorgesehenen Form oder durch schriftlich begründete Ablehnung des Begehrens zu erfolgen.
+(6) Begehren auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens sind von der Zuweisungsstelle und an Eisenbahnverkehrsunternehmen gerichtete Begehren auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb sind vom Eisenbahnverkehrsunternehmen ohne unnötigen Aufschub, spätestens aber innerhalb von fünf Arbeitstagen nach Einlangen des schriftlichen Begehrens zu entscheiden, wenn diese im Zusammenhang mit einem Begehren auf Zuweisung von Zugtrassen, das nicht bei der Netzfahrplanerstellung berücksichtigt werden soll, gestellt werden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung das Begehren als eingelangt gilt. Die Entscheidung hat nach Maßgabe der Vorgaben dieses Bundesgesetzes entweder in der im § 70a vorgesehenen Form oder durch schriftlich begründete Ablehnung des Begehrens zu erfolgen.
+(7) Bei der Entscheidung über Begehren auf die Zuweisung von Zugtrassen, die nicht bei der Netzfahrplanerstellung zu berücksichtigen sind (Ad-hoc-Begehren), und bei der Entscheidung über damit im Zusammenhang stehende Begehren auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens oder auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb eines Eisenbahnverkehrsunternehmens, sind die Begehren, die zur Erfüllung von öffentlichen Aufgaben notwendig sind, vorrangig zu berücksichtigen; das betrifft insbesondere Begehren auf Zuweisung von Zugtrassen, die für einen Einsatz des Bundesheeres oder die unmittelbare Vorbereitung eines Einsatzes gemäß § 2 des Wehrgesetzes 2001 oder für einsatzähnliche Übungen benötigt werden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40051715","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 72","id":"NOR40134569","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Beschwerde gegen die Zuweisungsstelle**
-§ 72. (1) Wird das Begehren von Zugangsberechtigten auf Zuweisung von Zugtrassen oder Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens von der Zuweisungsstelle abgelehnt oder kommt eine Einigung zwischen der Zuweisungsstelle und dem Zugangsberechtigten binnen einem Monat ab Ablauf der Begehrenseinbringungsfrist, im Falle der Durchführung eines Koordinierungsverfahrens spätestens einen Monat nach Abschluss eines solchen Verfahrens und im Falle, dass die Zuweisung von Zugtrassen nicht bei der Erstellung des Netzfahrplanes berücksichtigt werden soll, binnen fünf Arbeitstagen ab Einlangen des Begehrens bei der Zuweisungsstelle nicht zustande, oder wurde die vom Begehren betroffene Zugtrasse einem anderen Zugangswerber zugewiesen, kann der Zugangsberechtigte Beschwerde an die Schienen-Control Kommission erheben. Die Beschwerde hat schriftlich zu erfolgen. Die Beschwerde hat wahlweise
+§ 72. (1) Wird das Begehren von Zugangsberechtigten auf Zuweisung von Zugtrassen oder Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens von der Zuweisungsstelle abgelehnt oder kommt eine Einigung zwischen der Zuweisungsstelle und dem Zugangsberechtigten
+- 1. über ein Begehren auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens binnen einem Monat ab Einlangen des Begehrens bei der Zuweisungsstelle,
+- 2. über ein Begehren auf Zurverfügungstellung sonstiger Leistungen eines Eisenbahninfrastrukturunternehmens, das im Zusammenhang mit einem Begehren auf Zuweisung von Zugtrassen, das bei der Netzfahrplanerstellung nicht berücksichtigt werden soll, gestellt wird, binnen fünf Arbeitstagen ab Einlangen des Begehrens bei der Zuweisungsstelle,
+- 3. über ein Begehren auf Zuweisung von Zugtrassen, das bei der Erstellung des Netzfahrplanes berücksichtigt werden soll, binnen einem Monat nach Ablauf der Stellungnahmefrist zum Netzfahrplanentwurf, im Falle der Durchführung eines Koordinierungsverfahrens binnen zehn Arbeitstagen nach dessen Abschluss und
+- 4. über ein Begehren auf Zuweisung von Zugtrassen, das bei der Erstellung des Netzfahrplanes nicht berücksichtigt werden soll, binnen fünf Arbeitstagen ab Einlangen des Begehrens bei der Zuweisungsstelle
+nicht zustande oder wurde die vom Begehren betroffene Zugtrasse einem anderen Zugangswerber zugewiesen, kann der Zugangsberechtigte Beschwerde an die Schienen-Control Kommission erheben.
+(1a) Die Beschwerde hat schriftlich zu erfolgen und wahlweise
 - 1. einen Antrag auf Zuweisung der begehrten Zugtrasse samt Bezeichnung des wesentlichen Inhaltes des angestrebten Vertrages oder der angestrebten Urkunde, oder
 - 2. einen Antrag auf Zurverfügungstellung sonstiger Leistungen samt Bezeichnung des wesentlichen Inhaltes des angestrebten Vertrages oder der angestrebten Urkunde, oder
 - 3. einen Antrag auf Feststellung, dass die Zuweisung der begehrten Zugtrasse entgegen den Bestimmungen dieses Bundesgesetzes nicht an den beschwerdeführenden, sondern an einen anderen Zugangsberechtigten erfolgt ist,
 zu enthalten.
-(2) Die Zuweisungsstelle, an die das Begehren gestellt wurde, hat der Schienen-Control Kommission die für die Entscheidung über die Beschwerde erforderlichen Unterlagen, insbesondere den Schriftverkehr mit sämtlichen betroffenen Zuweisungsstellen, binnen einer Woche nach Anforderung durch die Schienen-Control Kommission vorzulegen.
+(2) Die Zuweisungsstelle, an die das Begehren gestellt wurde, hat der Schienen-Control Kommission die für die Entscheidung über die Beschwerde erforderlichen Angaben, insbesondere den Schriftverkehr mit sämtlichen betroffenen Zuweisungsstellen, binnen einer Woche nach Anforderung durch die Schienen-Control Kommission vorzulegen.
 (3) Die Schienen-Control Kommission darf die in den Unterlagen gemäß Abs. 2 enthaltenen Angaben nur für die Entscheidung über die Beschwerde verwenden.
-(4) Die Schienen-Control Kommission hat nach Anhörung der für die Zuweisung zuständigen Zuweisungsstelle und des Zugangsberechtigten innerhalb einer Frist von zwei Monaten nach Einlangen der Beschwerde mit Bescheid zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung die Beschwerde als eingelangt gilt.
+(4) Die Schienen-Control Kommission hat nach Anhörung der für die Zuweisung zuständigen Zuweisungsstelle und des Zugangsberechtigten innerhalb einer Frist von zwei Monaten nach Einlangen der Beschwerde, im Falle der Anforderung von für die Entscheidung über die Beschwerde erforderlichen Angaben innerhalb einer Frist von zwei Monaten nach Vorlage dieser Angaben mit Bescheid zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung die Beschwerde als eingelangt gilt.
 (5) Der Beschwerde, mit der die Zuweisung einer Zugtrasse begehrt wird, ist stattzugeben, wenn die vom beschwerdeführenden Zugangsberechtigten begehrte Zugtrasse noch keinem anderen Zugangsberechtigten zugewiesen worden ist und die gesetzlichen Voraussetzungen für die Zuweisung der begehrten Zugtrasse vorliegen; in diesem Fall hat die Zuweisung der vom beschwerdeführenden Zugangsberechtigten begehrten Zugtrasse durch den die Beschwerde erledigenden Bescheid zu erfolgen, der den Abschluss eines schriftlichen Vertrages oder die Erstellung einer Urkunde über die Zuweisung von Zugtrassen ersetzt; der Bescheid hat sämtliche Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten.
 (6) Der Beschwerde, mit der die Zurverfügungstellung von sonstigen Leistungen begehrt wird, ist bei Vorliegen der gesetzlichen Voraussetzungen für die Zurverfügungstellung von sonstigen Leistungen stattzugeben; in diesem Fall hat die Zurverfügungstellung der vom beschwerdeführenden Zugangsberechtigten begehrten sonstigen Leistungen durch den die Beschwerde erledigenden Bescheid zu erfolgen, der den Abschluss eines Vertrages oder die Erstellung einer Urkunde über die Zurverfügungstellung sonstiger Leistungen ersetzt; der Bescheid hat sämtliche Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten.
 (7) Die Beschwerde, mit der die Feststellung beantragt wird, dass die Zuweisung der begehrten Zugtrasse entgegen den Bestimmungen dieses Bundesgesetzes nicht an den beschwerdeführenden, sondern an einen anderen Zugangsberechtigten erfolgt ist, ist zutreffendenfalls in der Form zu erledigen, dass der die Beschwerde erledigende Bescheid die Feststellung zu enthalten hat, dass die Zuweisung der vom beschwerdeführenden Zugangsberechtigten begehrten Zugtrasse an den anderen Zugangsberechtigten entgegen den Bestimmungen dieses Bundesgesetzes erfolgt ist.
 (8) Ein gemäß Abs. 5 und 6 erlassener Bescheid steht einem zeitlich späteren Abschluss eines schriftlichen Vertrages oder einer zeitlich späteren Erstellung einer Urkunde über die Zuweisung von Zugtrassen einschließlich der Zurverfügungstellung sonstiger Leistungen zwischen dem beschwerdeführenden Zugangsberechtigten und der Zuweisungsstelle nicht entgegen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40110018","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
+<!-- {"label":"§ 73","id":"NOR40134570","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Beschwerde gegen ein Eisenbahnverkehrsunternehmen**
-§ 73. (1) Wird das an ein Eisenbahnverkehrsunternehmen gerichtete Begehren von Zugangsberechtigten auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb abgelehnt oder kommt eine Einigung zwischen dem Eisenbahnverkehrsunternehmen und dem Zugangsberechtigten längstens binnen einem Monat ab Einlangen des Begehrens beim Eisenbahnverkehrsunternehmen nicht zustande, kann der Zugangsberechtigte Beschwerde an die Schienen-Control Kommission erheben. Die Beschwerde hat schriftlich zu erfolgen und einen Antrag auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb samt Bezeichnung des wesentlichen Inhaltes des angestrebten Vertrages zu enthalten.
-(2) Das Eisenbahnverkehrsunternehmen, an das das Begehren gestellt wurde, hat der Schienen-Control Kommission die für die Entscheidung über die Beschwerde erforderlichen Unterlagen binnen einer Woche nach Anforderung durch die Schienen-Control Kommission vorzulegen.
+§ 73. (1) Wird das an ein Eisenbahnverkehrsunternehmen gerichtete Begehren von Zugangsberechtigten auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb abgelehnt oder kommt eine Einigung zwischen dem Eisenbahnverkehrsunternehmen und dem Zugangsberechtigten binnen einem Monat, falls das Begehren im Zusammenhang mit einem Begehren auf Zuweisung von Zugtrassen gestellt wird, das nicht bei der Erstellung des Netzfahrplanes berücksichtigt werden soll, binnen fünf Arbeitstagen ab Einlangen des Begehrens beim Eisenbahnverkehrsunternehmen nicht zustande, kann der Zugangsberechtigte Beschwerde an die Schienen-Control Kommission erheben. Die Beschwerde hat schriftlich zu erfolgen und einen Antrag auf Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb samt Bezeichnung des wesentlichen Inhaltes des angestrebten Vertrages zu enthalten.
+(2) Das Eisenbahnverkehrsunternehmen, an das das Begehren gestellt wurde, hat der Schienen-Control Kommission die für die Entscheidung über die Beschwerde erforderlichen Angaben binnen einer Woche nach Anforderung durch die Schienen-Control Kommission vorzulegen.
 (3) Die Schienen-Control Kommission darf die in den Unterlagen gemäß Abs. 2 enthaltenen Angaben nur für die Entscheidung über die Beschwerde verwenden.
-(4) Die Schienen-Control Kommission hat nach Anhörung des Eisenbahnverkehrsunternehmens und des Zugangsberechtigten innerhalb einer Frist von zwei Monaten nach Einlangen der Beschwerde mit Bescheid zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung die Beschwerde als eingelangt gilt.
+(4) Die Schienen-Control Kommission hat nach Anhörung des Eisenbahnverkehrsunternehmens und des Zugangsberechtigten innerhalb einer Frist von zwei Monaten nach Einlangen der Beschwerde, im Falle der Anforderung von für die Entscheidung über die Beschwerde erforderlichen Angaben innerhalb einer Frist von zwei Monaten nach Vorliegen dieser Angaben mit Bescheid zu entscheiden. Ein Mängelbehebungsauftrag bewirkt, dass erst mit der vollständigen Mängelbehebung die Beschwerde als eingelangt gilt.
 (5) Der Beschwerde, mit der die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb begehrt wird, ist bei Vorliegen der gesetzlichen Voraussetzungen für die Zurverfügungstellung von SServiceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb stattzugeben; in diesem Fall hat die Zurverfügungstellung der vom beschwerdeführenden Zugangsberechtigten begehrten Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb durch den die Beschwerde erledigenden Bescheid zu erfolgen, der den Abschluss eines schriftlichen Vertrages über die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb ersetzt; der Bescheid hat sämtliche Bedingungen im Hinblick auf die administrativen, technischen und finanziellen Modalitäten zu enthalten.
 (6) Ein gemäß Abs. 5 erlassener Bescheid steht einem zeitlich späteren Abschluss eines Vertrages über die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb zwischen dem beschwerdeführenden Zugangsberechtigten und dem Eisenbahnverkehrsunternehmen nicht entgegen.
 
@@ -1662,12 +1692,12 @@ zu enthalten.
 (2) Die Zuweisung von Zugtrassen nach Abs. 1 hat in Form eines schriftlichen Vertrages zu erfolgen, der sämtliche mit diesem Zugang zusammenhängenden Bedingungen im Hinblick auf die administrativen und technischen Modalitäten zu enthalten hat. Ein solcher Vertrag ist der Behörde (§ 12) anzuzeigen. Im Vertrag kann vereinbart werden, dass das zugangsberechtigte Eisenbahnunternehmen im Falle einer Beschwerde bei Ausübung des Zugangs die Schienen-Control Kommission als Schlichtungsstelle anrufen kann; diesfalls ist der Vertrag auch der Schienen-Control GmbH vorzulegen.
 
 ## § 75c
-<!-- {"label":"§ 75c","id":"NOR40079025","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+<!-- {"label":"§ 75c","id":"NOR40134571","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **6b. Teil**
 **Schulungseinrichtungen**
 **Zugang zu Schulungseinrichtungen**
-§ 75c. (1) Betreiber einer Schulungseinrichtung zur Schulung von Eisenbahnbediensteten, die Tätigkeiten zur Gewährleistung der Sicherheit des Betriebes einer Eisenbahn, des Betriebes von Schienenfahrzeugen auf Eisenbahnen und des Verkehrs auf Eisenbahnen ausführen, haben Eisenbahnverkehrsunternehmen unter Ausschluss jeglicher Diskriminierung Zugang zu ihren Schulungseinrichtungen für die Schulung solcher Eisenbahnbediensteter zu gewähren, deren Schulung zur Ausstellung einer Sicherheitsbescheinigung Teil A und B oder einer Sicherheitsbescheinigung Teil B erforderlich ist.
+§ 75c. (1) Betreiber einer Schulungseinrichtung zur Schulung von Eisenbahnbediensteten, die Tätigkeiten zur Gewährleistung der Sicherheit des Betriebes einer Eisenbahn, des Betriebes von Schienenfahrzeugen auf Eisenbahnen und des Verkehrs auf Eisenbahnen ausführen, haben Eisenbahnverkehrsunternehmen unter Ausschluss jeglicher Diskriminierung Zugang zu ihren Schulungseinrichtungen für die Schulung solcher Eisenbahnbediensteter zu gewähren, deren Schulung zur Ausstellung einer Sicherheitsbescheinigung – Teil B erforderlich ist.
 (2) Das für die Schulung von Eisenbahnbediensteten zu entrichtende Entgelt ist nach dem Grundsatz eines angemessenen Kostenersatzes und branchenüblichen Entgeltes festzulegen.
 
 ## § 75d
@@ -1725,21 +1755,21 @@ zu enthalten.
 (2) Gegen Bescheide der Schienen-Control GmbH ist die Berufung an die Schienen-Control Kommission zulässig.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40117179","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 78a","id":"NOR40134572","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Schlichtungsstelle**
 § 78a. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte oder der Behörden können Gebietskörperschaften, Interessenvertretungen und Kunden Beschwerden, welche die Beförderung von Fahrgästen, Reisegepäck oder Gütern betreffen und die mit einem Eisenbahninfrastrukturunternehmen oder Eisenbahnverkehrsunternehmen nicht befriedigend gelöst worden sind, der Schienen-Control GmbH vorlegen. Die Schienen-Control GmbH hat die von Gebietskörperschaften und Interessenvertretungen vorgelegten Beschwerden jedenfalls und die von Kunden vorgelegten Beschwerden von grundsätzlicher Bedeutung oder überdurchschnittlicher Häufung gleich gelagerter Beschwerden zu behandeln.
 (2) Unbeschadet der Zuständigkeit der ordentlichen Gerichte oder der Behörden können Gebietskörperschaften, Interessenvertretungen und Fahrgäste Beschwerden wegen behaupteter Verstöße gegen anzuwendende Bestimmungen der Verordnung (EG) Nr. 1371/2007 und wegen behaupteter unrichtiger oder für die Fahrgäste unzumutbarer Regelungen in den Entschädigungsbedingungen gemäß § 22a bei der Schienen-Control GmbH erheben.
 (3) Die Schienen-Control GmbH hat sich sowohl zu Beschwerden gemäß Abs. 1 als auch zu Beschwerden gemäß Abs. 2 um eine einvernehmliche Lösung zwischen den Beteiligten zu bemühen. Ansonsten hat sie den Beteiligten ihre Ansicht mitzuteilen und kann eine Empfehlung, die nicht verbindlich und nicht anfechtbar ist, zur Regelung der Angelegenheit abgeben. Die Schienen-Control GmbH hat in einer Richtlinie eine Verfahrensweise gemäß Abs. 1 und Abs. 2 festzulegen und auf ihrer Internetseite zu veröffentlichen. Betroffene Unternehmen haben mitzuwirken und nach Anforderung durch die Schienen-Control GmbH alle zur Beurteilung des beschwerderelevanten Sachverhaltes erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen.
-(4) Die Schienen-Control GmbH hat über die Kundenzufriedenheit im Eisenbahnbereich im allgemeinen und über die anhängig gemachten Beschwerden im besonderen jährlich einen Bericht zu erstellen. Der Bericht ist in geeigneter Weise, jedenfalls auf ihrer Internetseite, zu veröffentlichen.
+(4) Die Schienen-Control GmbH hat über die Kundenzufriedenheit im Eisenbahnbereich im allgemeinen und über die anhängig gemachten Beschwerden im besonderen jährlich einen Bericht zu erstellen. Der Bericht ist in geeigneter Weise, jedenfalls auf ihrer Internetseite, zu veröffentlichen. Eisenbahnunternehmen haben der Schienen-Control GmbH auf deren Verlangen Auskünfte über die Kundenzufriedenheit zu erteilen.
 
 ## § 78b
-<!-- {"label":"§ 78b","id":"NOR40117200","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 78b","id":"NOR40134573","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Unwirksamkeit der Entschädigungsbedingungen**
 § 78b. (1) Die Schienen-Control GmbH hat die Schienen-Control Kommission über gemäß § 78a Abs. 2 behandelte und die Entschädigungsbedingungen betreffende Beschwerdefälle zu informieren, wenn es zu keiner einvernehmlichen Lösung kommt.
 (2) Die Schienen-Control Kommission hat von Amts wegen:
-- 1. die Entschädigungsbedingungen ganz oder teilweise für unwirksam zu erklären, wenn die Modalitäten für die Fahrpreisentschädigung für die Fahrgäste unangemessen und unzumutbar ist, oder wenn das Eisenbahnverkehrsunternehmen entgegen § 2 des Bundesgesetzes zur Verordnung (EG) Nr. 1371/2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr bei der Vorgabe des Pünktlichkeitsgrades nicht auf die Strecken- und Verkehrsverhältnisse für den Regelbetrieb Bedacht nimmt, den Pünktlichkeitsgrad nicht monatlich ermittelt oder die Entschädigungshöhe nicht mit mindestens 10% des rechnerisch auf einen Monat entfallenen Fahrpreises des konkret auf diese Strecke entfallenen Bahnanteiles einer Jahreskarte festsetzt;
+- 1. die Entschädigungsbedingungen ganz oder teilweise für unwirksam zu erklären, wenn die Modalitäten für die Fahrpreisentschädigung für die Fahrgäste unangemessen und unzumutbar sind, oder wenn das Eisenbahnverkehrsunternehmen entgegen § 2 des Bundesgesetzes zur Verordnung (EG) Nr. 1371/2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr bei der Vorgabe des Pünktlichkeitsgrades nicht auf die Strecken- und Verkehrsverhältnisse für den Regelbetrieb Bedacht nimmt, den Pünktlichkeitsgrad nicht monatlich ermittelt oder die Entschädigungshöhe nicht mit mindestens 10% des rechnerisch auf einen Monat entfallenen Fahrpreises des konkret auf diese Strecke entfallenen Bahnanteiles einer Jahreskarte festsetzt;
 - 2. die Entschädigungsbedingungen nach der Verordnung (EG) Nr. 1371/2007 ganz oder teilweise für unwirksam zu erklären, wenn sie das Eisenbahnverkehrsunternehmen nicht nach den Kriterien des Art. 17 der Verordnung (EG) Nr. 1371/2007 festsetzt.
 
 ## § 78c
@@ -1812,366 +1842,319 @@ zu enthalten.
 § 85. Die Mitglieder der Schienen-Control Kommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf ein Sitzungsgeld. Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen unter Bedachtnahme auf den Umfang der von der Schienen-Control Kommission zu besorgenden Aufgaben durch Verordnung pauschalierte Beträge für das Sitzungsgeld der Mitglieder festlegen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40051734","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 86","id":"NOR40134574","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **8. Teil**
 **Interoperabilität**
 **1. Hauptstück**
-**Interoperabilität – Hochgeschwindigkeitsbahnsystem**
-**1. Abschnitt**
-**Allgemeines**
-**Zweck**
-§ 86. Zweck der Bestimmungen dieses Hauptstückes ist die Sicherstellung der Interoperabilität des österreichischen Hochgeschwindigkeitsbahnsystems mit dem übrigen transeuropäischen Hochgeschwindigkeitsbahnsystem.
+**Anwendungsbereich**
+§ 86. (1) Dieser Gesetzesteil ist auf die zum österreichischen Eisenbahnsystem gehörigen Hauptbahnen, vernetzten Nebenbahnen und Anschlussbahnen zu oder von Güterterminals und Häfen sowie auf die Schienenfahrzeuge, die auf solchen Eisenbahnen betrieben werden oder betrieben werden sollen, anzuwenden.
+(2) Dieser Gesetzesteil ist nicht anzuwenden auf:
+- 1. Teilsysteme und die Erweiterung von Teilsystemen solcher vernetzter Nebenbahnen, die nicht in der Kartendarstellung 3.17 des Anhanges 1 des Beschlusses Nr. 661/2010/EU über Leitlinien der Union für den Aufbau eines transeuropäischen Verkehrsnetzes ausgewiesen sind, und
+  - a) die funktional von Hauptbahnen oder anderen Nebenbahnen getrennt sind und bis einschließlich zum Stichtag 1. September 2011 funktional getrennt waren und auf denen nur Eisenbahnverkehrsleistungen zur Beförderung von Personen im Stadt-, Vorort- oder Regionalverkehr erbracht werden dürfen und zum Stichtag 1. September 2011 erbracht werden durften, oder
+  - b) die nach den Verhältnissen ihrer Eisenbahnanlagen und ihrer eisenbahnsicherungstechnischen Einrichtungen vornehmlich für eine Betriebsführung zur Beförderung von Personen im Stadt-, Vorort- oder Regionalverkehr ausgelegt sind und bis einschließlich zum Stichtag 1. September 2011 ausgelegt waren,
+in dem Umfang, als sich diese Teilsysteme auf Eisenbahnanlagen und eisenbahnsicherungstechnische Einrichtungen beziehen;
+- 2. Teilsysteme vernetzter Nebenbahnen, die nicht in der Kartendarstellung 3.17 des Anhanges 1 des Beschlusses Nr. 661/2010/EU ausgewiesen sind, und
+  - a) die funktional von Hauptbahnen oder anderen Nebenbahnen getrennt sind und erst nach Ablauf des Stichtages 1. September 2011 funktional getrennt waren und auf denen nur Eisenbahnverkehrsleistungen zur Beförderung von Personen im Stadt-, Vorort- oder Regionalverkehr erbracht werden dürfen und erst nach Ablauf des Stichtages 1. September 2011 erbracht werden durften, oder
+  - b) die nach den Verhältnissen ihrer Eisenbahnanlagen und ihrer eisenbahnsicherungstechnischen Einrichtungen vornehmlich für eine Betriebsführung zur Beförderung von Personen im Stadt-, Vorort- oder Regionalverkehr ausgelegt sind und erst nach Ablauf des Stichtages 1. September 2011 ausgelegt waren,
+in dem Umfang, als sich diese Teilsysteme auf Eisenbahnanlagen und eisenbahnsicherungstechnische Einrichtungen beziehen, wenn die Erfüllung der für diese Teilsysteme erlassenen Technischen Spezifikationen für die Interoperabilität eine wirtschaftlich oder betrieblich unzumutbare Änderung oder Anpassung bereits bestehender Teilsysteme notwendig machen würde und die Sicherheit des Betriebes der Eisenbahn, des Betriebes von Schienenfahrzeugen auf der Eisenbahn und des Verkehrs auf der Eisenbahn auf andere Weise gewährleistet werden kann;
+- 3. Teilsysteme, insbesondere Schienenfahrzeuge, und Interoperabilitätskomponenten, die von Eisenbahnverkehrsunternehmen ausschließlich auf vernetzten Nebenbahnen gemäß Z 1 und 2 eingesetzt werden;
+- 4. Schienenfahrzeuge, die ausschließlich lokal, innerhalb bestimmter von Eisenbahninfrastrukturunternehmen festgelegter lokaler und funktional getrennter Betriebsbereiche eingesetzt werden;
+- 5. Nostalgieschienenfahrzeuge.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie kann, wenn dies im Interesse einer Vollziehung nach gleichförmigen Kriterien geboten erscheint, durch Verordnung vernetzte Nebenbahnen gemäß Abs. 2 bezeichnen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40051735","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
-
-**Anwendungsbereich**
-§ 87. Dieses Hauptstück ist auf das österreichische Hochgeschwindigkeitsbahnsystem anzuwenden.
-
-## § 88
-<!-- {"label":"§ 88","id":"NOR40079032","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
-
-**Österreichisches Hochgeschwindigkeitsbahnsystem**
-§ 88. Zum österreichischen Hochgeschwindigkeitsbahnsystem gehören:
-- 1. Hauptbahnen oder Teile derselben, die in der Entscheidung Nr. 1692/96/EG über gemeinschaftliche Leitlinien für den Aufbau eines transeuropäischen Verkehrsnetzes (ABl. Nr. L 228 vom 9.09.1996 S 1) in der Fassung der berichtigten Entscheidung Nr. 884/2004/EG (ABl. Nr. L 201 vom 7.06.2004 S 1) angeführt sind und die eigens
-  - a) für die Benützung durch Hochgeschwindigkeitszüge gebaut worden sind oder werden und die so ausgelegt sind, dass auf ihnen Hochgeschwindigkeitszüge im Allgemeinen mit einer Mindestgeschwindigkeit von 250 km/h zur Erbringung von Eisenbahnverkehrsleistungen eingesetzt werden oder eingesetzt werden sollen,
-  - b) für die Benützung durch Hochgeschwindigkeitszüge ausgebaut worden sind oder werden und die so ausgelegt sind, dass auf ihnen Hochgeschwindigkeitszüge mit einer Geschwindigkeit von rund 200 km/h zur Erbringung von Eisenbahnverkehrsleistungen eingesetzt werden oder eingesetzt werden sollen, oder
-  - c) für die Benützung durch Hochgeschwindigkeitszüge gebaut oder ausgebaut worden sind oder werden und die auf Grund der sich aus der Topographie, der Oberflächengestaltung oder der städtischen Umgebung ergebenden Notwendigkeiten von spezifischer Beschaffenheit sind und auf denen die Geschwindigkeit der Hochgeschwindigkeitszüge im Einzelfall festgelegt werden muss;
-- 2. Schienenfahrzeuge, die so ausgelegt sind, dass sie bei folgenden Geschwindigkeiten einen sicheren Fahrbetrieb ohne Unterbrechung erlauben:
-  - a) bei mindestens 250 km/h auf eigens für Hochgeschwindigkeitszüge gebauten oder zu bauenden Hauptbahnen, wobei es möglich sein muss, in geeigneten Fällen eine Geschwindigkeit von mehr als 300 km/h zu erzielen,
-  - b) bei rund 200 km/h auf eigens ausgebauten oder auszubauenden bestehenden Hauptbahnen,
-  - c) bei der jeweils höchsten Geschwindigkeit auf den in Z 1 lit. c angeführten Hauptbahnen.
-
-## § 89
-<!-- {"label":"§ 89","id":"NOR40029855","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
-
-**Interoperabilität**
-§ 89. Unter Interoperabilität versteht man die Tauglichkeit des transeuropäischen Hochgeschwindigkeitsbahnsystems für den sicheren und durchgehenden Verkehr von Hochgeschwindigkeitszügen, die den spezifizierten Leistungskennwerten entsprechen.
-
-## § 90
-<!-- {"label":"§ 90","id":"NOR40051736","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
-
-**Technische Spezifikationen für die Interoperabilität (TSI)**
-§ 90. Unter technischen Spezifikationen für die Interoperabilität (TSI) versteht man Spezifikationen, die für ein Teilsystem im Hinblick auf die Erfüllung der grundlegenden Anforderungen gelten.
-
-## § 90a
-<!-- {"label":"§ 90a","id":"NOR40079033","since":"2006-07-27"} -->
-
-**Umrüstung**
-§ 90a. Unter Umrüstung versteht man umfangreiche Arbeiten zur Änderung eines Teilsystems oder von Teilen desselben, die zu einer Verbesserung der Gesamtleistung des Teilsystems führen.
-
-## § 90b
-<!-- {"label":"§ 90b","id":"NOR40079034","since":"2006-07-27"} -->
-
-**Erneuerung**
-§ 90b. Unter Erneuerung versteht man umfangreiche Arbeiten zum Ersatz eines Teilsystems oder von Teilen desselben, die nicht zu einer Änderung der Gesamtleistung des Teilsystems führen.
-
-## § 91
-<!-- {"label":"§ 91","id":"NOR40051737","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
-
-**Benannte Stellen**
-§ 91. (1) Benannte Stellen sind für die in diesem Hauptstück vorgesehenen Prüfungen und Bewertungen
-- 1. auf Grund des Akkreditierungsgesetzes, BGBl. Nr. 468/1992, heranzuziehende akkreditierte Stellen oder
-- 2. heranzuziehende Stellen, die in der von der Europäischen Kommission gemäß Artikel 20 Abs. 1 der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems im Amtsblatt der Europäischen Gemeinschaften veröffentlichten Liste mit ihrer Kennnummer und mit Angabe ihres Zuständigkeitsbereiches eingetragen sind.
-(2) Der Bundesminister für Wirtschaft und Arbeit hat jene akkreditierten Stellen, die zur Durchführung von Verfahren zur Bewertung der Konformität und der Gebrauchstauglichkeit von Interoperabilitätskomponenten sowie zur Durchführung von EG-Prüfverfahren für Teilsysteme akkreditiert sind, der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Bekanntgabe des Umfanges der Akkreditierung mitzuteilen.
-
-## § 92
-<!-- {"label":"§ 92","id":"NOR40029858","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
-
-**Grundlegende Anforderungen**
-§ 92. Die grundlegenden Anforderungen sind jene Bedingungen, die das Hochgeschwindigkeitsbahnsystem, die Teilsysteme und die Interoperabilitätskomponenten erfüllen müssen und die im Anhang III der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems angeführt sind.
-
-## § 92a
-<!-- {"label":"§ 92a","id":"NOR40079035","since":"2006-07-27"} -->
-
-**Bereitstellung von Daten**
-§ 92a. Der Bundesminister für Verkehr, Innovation und Technologie hat der mit der Ausarbeitung der TSI beauftragten Europäischen Eisenbahnagentur alle Daten bereitzustellen, die erforderlich sind, um dieser bei der Ausarbeitung, Annahme oder Überarbeitung jeder TSI die Berücksichtigung aller absehbaren Kosten und des absehbaren Nutzens aller geprüften technischen Lösungen sowie der Schnittstelle zwischen ihnen mit dem Ziel zu ermöglichen, die vorteilhaftesten Lösungen zu ermitteln und zu verwirklichen. Die Eisenbahnunternehmen haben derartige, verfügbare Daten dem Bundesminister für Verkehr, Innovation und Technologie zur Verfügung zu stellen.
-
-## § 93
-<!-- {"label":"§ 93","id":"NOR40051748","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
-
-**2. Abschnitt**
-**Interoperabilitätskomponenten**
-**Begriffsbestimmung**
-§ 93. Interoperabilitätskomponenten sind Bauteile, Bauteilgruppen, Unterbaugruppen oder komplette Materialbaugruppen, die in ein Teilsystem eingebaut sind oder eingebaut werden sollen und von denen die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems direkt oder indirekt abhängt.
-
-## § 94
-<!-- {"label":"§ 94","id":"NOR40051749","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
-
-**In-Verkehr-Bringen**
-§ 94. (1) Es dürfen nur solche Interoperabilitätskomponenten in den inländischen Verkehr gebracht werden, die die Verwirklichung der Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems ermöglichen und den grundlegenden Anforderungen entsprechen. Dies gilt nicht für Interoperabilitätskomponenten, die anderwärtig oder für andere als im § 88 Z 1 angeführte Schienenbahnen verwendet werden. Als In-Verkehr-Bringen gilt nicht das Überlassen von Interoperabilitätskomponenten zum Zwecke der Lagerung, der Verschrottung, ihrer Konformitäts- oder Gebrauchstauglichkeitsprüfung.
-(2) Beeinträchtigt eine Interoperabiltätskomponente, für die eine EG-Erklärung (§ 96) vorliegt, die in Verkehr gebracht worden ist und die bestimmungsgemäß verwendet wird, die Einhaltung der grundlegenden Anforderungen, so hat der Bundesminister für Verkehr, Innovation und Technologie mit Verordnung ein Verbot des In-Verkehr-Bringens von und des freien Warenverkehrs mit Komponenten der gleichen Type zu erlassen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat die Erlassung einer Verordnung nach Abs. 2 der Europäischen Kommission unter Angabe der der Erlassung einer solchen Verordnung zugrunde liegenden Gründe mitzuteilen, wobei insbesondere anzuführen ist, ob die betreffende Interoperabilitätskomponente deshalb nicht konform ist, weil
-- 1. die grundlegenden Anforderungen nicht erfüllt werden,
-- 2. die in Anspruch genommenen europäischen Spezifikationen (§ 20 Z 16 Bundesvergabegesetz 2002, BGBl. I Nr. 99/2002 - BVergG) nicht ordnungsgemäß angewandt worden sind, oder
-- 3. die europäischen Spezifikationen unvollständig sind.
-(4) Die Verordnung ist vom Bundesminister für Verkehr, Innovation und Technologie aufzuheben, wenn die Europäische Kommission der Republik Österreich mitteilt, dass sie das Verbot des In-Verkehr-Bringens von und des freien Warenverkehrs mit dieser Interoperabilitätskomponente für unbegründet hält.
-(5) Die Überwachung der Einhaltung der Bestimmungen über das In-Verkehr-Bringen von und den freien Warenverkehr mit Interoperabilitätskomponenten nach Abs. 1 und 2 obliegt der Bezirksverwaltungsbehörde. Die Organe der Bezirksverwaltungsbehörde sind in Ausübung dieser Überwachung befugt, Geschäfts- und Betriebsräume sowie dem Geschäft und Betrieb dienende Grundstücke, in oder auf denen Interoperabilitätskomponenten hergestellt werden, zum Zwecke des In-Verkehr-Bringens lagern oder ausgestellt sind, zu den Betriebs- und Geschäftszeiten zu betreten, die Interoperabilitätskomponenten zu besichtigen und zu prüfen.
-
-## § 95
-<!-- {"label":"§ 95","id":"NOR40079036","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
-
-**Bewertung der Konformität oder der Gebrauchstauglichkeit**
-§ 95. (1) Zur Bewertung der Konformität oder der Gebrauchstauglichkeit einer Interoperabilitätskomponente ist eine solche den in der jeweiligen TSI oder den in einer in Ausführung einer TSI erstellten europäischen Spezifikation festgelegten Konformitäts- oder Gebrauchstauglichkeitsverfahren von einer in der jeweiligen TSI oder in Ausführung der TSI erstellten europäischen Spezifikation genannten Stelle zu unterziehen. Erweist sich eine solchen Verfahren unterzogene Interoperabilitätskomponente als konform oder gebrauchstauglich, ist dies von der Stelle, die das Konformitäts- oder Gebrauchstauglichkeitsverfahren durchgeführt hat, in einer Bescheinigung festzuhalten. Die Bescheinigung begründet die widerlegbare Vermutung, dass die Interoperabilitätskomponente den sie betreffenden grundlegenden Anforderungen entspricht.
-(2) Ist eine TSI nicht erlassen, ist die Konformität oder Gebrauchstauglichkeit einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen anhand vorliegender, einschlägiger europäischer Spezifikationen zu bewerten. Liegen auch keine einschlägigen europäischen Spezifikationen vor, so ist die Konformität oder Gebrauchstauglichkeit einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen anhand der gebräuchlichen Normen und technischen Spezifikationen zu bewerten.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat ein jeweils aktualisiertes Verzeichnis der gemäß Abs. 2 heranzuziehenden gebräuchlichen Normen und technischen Spezifikationen im Internet auf der Internetseite des Bundesministeriums für Verkehr, Innovation und Technologie zu veröffentlichen.
-
-## § 96
-<!-- {"label":"§ 96","id":"NOR40079037","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
-
-**EG-Erklärung**
-§ 96. (1) Für eine Interoperabilitätskomponente ist vom Hersteller oder seinem in der Gemeinschaft ansässigen Bevollmächtigten eine EG-Erklärung auszustellen, die dem Anhang IV der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems zu entsprechen hat. Dabei sind die die Interoperabilitätskomponente betreffenden TSI-Bestimmungen einschließlich der in Ausführung einer TSI erstellten europäischen Spezifikationen anzuwenden; liegt keine einschlägige TSI vor, sind einschlägige europäische Spezifikationen anzuwenden; liegen auch solche nicht vor, sind die gebräuchlichen Normen und technischen Spezifikationen anzuwenden.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 125/2006)
-(3) Hat eine Interoperabilitätskomponente auch noch anderen Anforderungen, die in anderen in Umsetzung von Gemeinschaftsrichtlinien ergangenen Bundesgesetzen normiert sind, zu entsprechen, muss aus der EG-Erklärung auch die Erfüllung dieser anderen Anforderungen ersichtlich sein.
-(4) Haben der Hersteller oder sein in der Gemeinschaft ansässiger Bevollmächtigter entgegen Abs. 1 keine EG-Erklärung ausgestellt, entgegen Abs. 2 keine benannte Stelle mit der Bewertung der Konformität oder Gebrauchstauglichkeit beauftragt oder entspricht die EG-Erklärung nicht dem Abs. 3, gehen die Verpflichtungen der Abs. 1 bis 3 auf denjenigen über, der die Interoperabilitätskomponente in Verkehr bringt.
-(5) Das Vorliegen einer EG-Erklärung für eine Interoperabilitätskomponente begründet die widerlegbare Vermutung, dass diese den sie betreffenden grundlegenden Anforderungen entspricht.
-
-## § 97
-<!-- {"label":"§ 97","id":"NOR40029863","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
-
-**Unrichtige EG-Erklärung**
-§ 97. Erweist sich eine Interoperabilitätskomponente, für die eine EG-Erklärung vorliegt, als nicht konform, hat der Bundesminister für Verkehr, Innovation und Technologie mit Bescheid die betreffende EG-Erklärung für ungültig zu erklären. Der Bundesminister für Verkehr, Innovation und Technologie hat diese Maßnahme der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Angabe der Gründe mitzuteilen.
-
-## § 98
-<!-- {"label":"§ 98","id":"NOR40051752","since":"2004-05-01","amended_by":"BGBl. I Nr. 38/2004"} -->
-
-**3. Abschnitt**
-**Teilsysteme**
-**Begriffsbestimmung**
-§ 98. Unter Teilsystemen versteht man die Unterteilung des Hochgeschwindigkeitsbahnsystems in strukturelle oder funktionale Teilsysteme gemäß Anhang II der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems.
-
-## § 99
-<!-- {"label":"§ 99","id":"NOR40079038","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
-
-**Erfüllung der grundlegenden Anforderungen**
-§ 99. (1) Die Teilsysteme müssen den grundlegenden Anforderungen entsprechen. Sofern eine einschlägige anzuwendende TSI vorliegt, ist die Interoperabilität eines Teilsystems im Hinblick auf die Erfüllung der grundlegenden Anforderungen anhand dieser festzustellen.
-(2) Liegt keine einschlägige TSI vor oder ist eine solche für nicht anwendbar erklärt, so ist
-- 1. eine Baugenehmigung, eine Bauartgenehmigung und eine Betriebsbewilligung für ein strukturelles Teilsystem zusätzlich zu anderen Genehmigungserfordernissen nur unter der Voraussetzung zu erteilen, dass es unter Zugrundelegung der gebräuchlichen technischen Vorschriften den grundlegenden Anforderungen entspricht und hat
-- 2. der Bundesminister für Verkehr, Innovation und Technologie den anderen Mitgliedstaaten der Europäischen Union und der Europäischen Kommission ein Verzeichnis dieser gebräuchlichen technischen Vorschriften vorzulegen; er hat dieses Verzeichnis überdies im Internet zu veröffentlichen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat im Internet auch die Fundstellen der die TSI erlassenden Rechtsakte im Amtsblatt der Europäischen Union und, soweit der Zeitpunkt ihres In-Kraft-Tretens nicht ohnehin aus diesen Rechtsakten selbst ersichtlich ist, den Zeitpunkt ihres In-Kraft-Tretens bekannt zu machen.
-
-## § 100
-<!-- {"label":"§ 100","id":"NOR40079039","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
-
-**Nichtanwendbarkeit der TSI**
-§ 100. (1) In folgenden Fällen hat der Bundesminister für Verkehr, Innovation und Technologie bestimmte TSI, auch solche für Schienenfahrzeuge, mit Bescheid für nicht anwendbar zu erklären:
-- 1. bei Vorhaben zum Neubau einer Hauptbahn sowie bei Vorhaben zur Erneuerung oder Umrüstung bestehender Hauptbahnen, die sich zum Zeitpunkt der Veröffentlichung der betreffenden TSI in einem fortgeschrittenen Entwicklungsstadium befinden oder die Gegenstand eines in der Durchführung befindlichen Vertrages sind;
-- 2. bei Vorhaben zur Erneuerung oder Umrüstung bestehender Hauptbahnen, wenn die TSI für das Lichtraumprofil, die Spurweite, den Gleisabstand oder die elektrische Spannung Werte vorsehen, die mit den entsprechenden Werten dieser bestehenden Hauptbahnen unvereinbar sind;
-- 3. bei Vorhaben zur Erneuerung, Erweiterung, oder Umrüstung einer bestehenden Hauptbahn, bei denen die Anwendung der betreffenden TSI die wirtschaftliche Lebensfähigkeit des Vorhabens gefährden würde oder die Kohärenz mit anderen Schienenbahnen beeinträchtigt werden würde;
-- 4. bei Vorhaben zur raschen Wiederherstellung einer durch Unfall oder einer durch Naturkatastrophe zerstörten oder beschädigten Hauptbahn, wenn die Bedingungen hiefür eine teilweise oder vollständige Anwendung der TSI wirtschaftlich oder technisch nicht erlauben.
-(2) In all den im Abs. 1 angeführten Fällen hat der Bundesminister für Verkehr, Innovation und Technologie im Ermittlungsverfahren die Europäische Kommission von der geplanten Ausnahme zu unterrichten und ihr eine Unterlage zu übermitteln, in der die TSI oder Teile davon, welche nicht angewendet werden sollen, sowie die entsprechenden anzuwendenden Spezifikationen aufgeführt sind. In den im Abs. 1 Z 2 und 3 angeführten Fällen ist vor Bescheiderlassung die Beschlussfassung der Europäischen Kommission abzuwarten.
-
-## § 101
-<!-- {"label":"§ 101","id":"NOR40079040","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
-
-**EG-Prüferklärung**
-§ 101. (1) Für ein Teilsystem, für das eine TSI vorliegt und die anzuwenden ist, ist vom Auftraggeber oder seinem Bevollmächtigten eine EG-Prüferklärung, die dem Anhang V der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems zu entsprechen hat, auszustellen. Diese haben bei einer benannten Stelle ihrer Wahl die EG-Prüfung durchführen zu lassen. Der Auftrag der mit der EG-Prüfung betrauten benannten Stelle hat sich über den gesamten Zeitraum von der Planung über den Bau bis hin zur Abnahme vor Inbetriebnahme des Teilsystems zu erstrecken. Der Auftrag hat auch die Prüfung der Schnittstellen des betreffenden Teilsystems mit dem System, dessen Teil es bildet, zu umfassen; soweit solche Informationen existieren, hat diese Prüfung auf Grundlage der in der jeweiligen TSI, ausgenommen eine solche, die für nicht anwendbar erklärt wurde, und der in dem Infrastruktur- und Schienenfahrzeugregister verfügbaren Informationen zu erfolgen.
-(2) Die benannte Stelle hat alle technischen Unterlagen zu erstellen, die einer EG-Prüferklärung beiliegen müssen. Die technischen Unterlagen müssen enthalten:
-- 1. alle erforderlichen Schriftstücke hinsichtlich der Merkmale des Teilsystems;
-- 2. gegebenenfalls alle Bescheinigungen über die Konformität der Interoperabilitätskomponenten;
-- 3. Angaben über Einsatzbedingungen und -beschränkungen, Wartung, laufende oder periodische Überwachung, Regelung und Instandhaltung.
-(3) Das Vorliegen einer EG-Prüferklärung begründet die widerlegbare Vermutung, dass das strukturelle Teilsystem den grundlegenden Anforderungen entspricht.
-(4) Eine Betriebsbewilligung für ein Teilsystem, für das eine TSI vorliegt und die anzuwenden ist, ist zusätzlich zu anderen Genehmigungserfordernissen nur unter der Voraussetzung zu erteilen, dass eine diesem Bundesgesetz entsprechende EG-Prüferklärung für dieses Teilsystem der Behörde vorgelegt wird.
-
-## § 102
-<!-- {"label":"§ 102","id":"NOR40029868","since":"2002-06-01","amended_by":"BGBl. I Nr. 67/2002"} -->
-
-**EG-Prüfung**
-§ 102. Auf die EG-Prüfung ist Anhang VI der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems anzuwenden.
-
-## § 103
-<!-- {"label":"§ 103","id":"NOR40051755","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+<!-- {"label":"§ 87","id":"NOR40134575","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **2. Hauptstück**
-**Interoperabilität – konventionelles transeuropäisches Eisenbahnsystem**
+**Interoperabilität des Eisenbahnsystems**
 **1. Abschnitt**
 **Allgemeines**
 **Zweck**
-§ 103. Zweck der Bestimmungen dieses Hauptstückes ist die Sicherstellung der Interoperabilität des konventionellen österreichischen Eisenbahnsystems mit dem übrigen transeuropäischen konventionellen Eisenbahnsystem.
+§ 87. Zweck der Bestimmungen dieses Hauptstückes ist die Sicherstellung der Interoperabilität der vom Anwendungsbereich dieses Gesetzesteiles erfassten Eisenbahnen und Schienenfahrzeuge.
 
-## § 104
-<!-- {"label":"§ 104","id":"NOR40079041","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
-
-**Konventionelles österreichisches Eisenbahnsystem**
-§ 104. Zum konventionellen österreichischen Eisenbahnsystem gehören:
-- 1. Nebenbahnen und vom Geltungsbereich des 1. Hauptstückes nicht erfasste Hauptbahnen, soweit diese Schienenbahnen in der Entscheidung Nr. 1692/96/EG über gemeinschaftliche Leitlinien für den Aufbau eines transeuropäischen Verkehrsnetzes (ABl. Nr. L 228 vom 9.09.1996 S 1) in der Fassung der berichtigten Entscheidung Nr. 884/2004/EG (ABl. Nr. L 201 vom 7.06.2004 S 1) angeführt sind;
-- 2. Schienenfahrzeuge, die für den Fahrbetrieb auf dem gesamten konventionellen transeuropäischen Eisenbahnsystem oder einem oder mehreren Teilen desselben geeignet sind;
-- 3. sonstige Hauptbahnen, sonstige vernetzte Nebenbahnen und sonstige Schienenfahrzeuge, die auf solchen Eisenbahnen betrieben werden, wenn diese Hauptbahnen, Nebenbahnen und Schienenfahrzeuge in den Anwendungsbereich einer Technischen Spezifikation für die Interoperabilität fallen.
-
-## § 105
-<!-- {"label":"§ 105","id":"NOR40051757","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+## § 88
+<!-- {"label":"§ 88","id":"NOR40134576","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Interoperabilität**
-§ 105. Unter Interoperabilität versteht man die Tauglichkeit des konventionellen transeuropäischen Eisenbahnsystems für den sicheren und durchgehenden Zugverkehr, indem den für die dazu gehörenden Haupt- und Nebenbahnen erforderlichen Leistungskennwerten entsprochen wird.
+§ 88. Unter Interoperabilität versteht man die Eignung eines Eisenbahnsystems für den sicheren und durchgehenden Zugverkehr, indem den für die dazu gehörenden Eisenbahnen erforderlichen Leistungskennwerten entsprochen wird.
 
-## § 106
-<!-- {"label":"§ 106","id":"NOR40051758","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+## § 89
+<!-- {"label":"§ 89","id":"NOR40134577","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Technische Spezifikationen für die Interoperabilität (TSI)**
-§ 106. Unter technischen Spezifikationen für die Interoperabilität (TSI) versteht man die Spezifikationen, die für jedes Teilsystem oder Teile davon im Hinblick auf die Erfüllung der grundlegenden Anforderungen gelten.
+§ 89. Unter technischen Spezifikationen für die Interoperabilität (TSI) versteht man die Spezifikationen, die für jedes Teilsystem oder Teile davon im Hinblick auf die Erfüllung der grundlegenden Anforderungen gelten und die die Interoperabilität des Eisenbahnsystems gewährleisten.
 
-## § 107
-<!-- {"label":"§ 107","id":"NOR40079042","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 90
+<!-- {"label":"§ 90","id":"NOR40134578","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Umrüstung**
-§ 107. Unter Umrüstung versteht man umfangreiche Arbeiten zur Änderung eines Teilsystems oder von Teilen desselben, die zu einer Verbesserung der Gesamtleistung des Teilsystems führen.
+§ 90. Unter Umrüstung versteht man umfangreiche Änderungsarbeiten an einem Teilsystem oder von Teilen desselben, mit denen die Gesamtleistung des Teilsystems verbessert wird.
 
-## § 108
-<!-- {"label":"§ 108","id":"NOR40079043","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 91
+<!-- {"label":"§ 91","id":"NOR40134579","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Erneuerung**
-§ 108. Unter Erneuerung versteht man umfangreiche Arbeiten zum Ersatz eines Teilsystems oder von Teilen desselben, die nicht zu einer Änderung der Gesamtleistung des Teilsystems führen.
+§ 91. Unter Erneuerung versteht man umfangreiche Arbeiten zum Austausch eines Teilsystems oder eines Teiles davon, mit denen die Gesamtleistung des Teilsystems nicht verändert wird.
 
-## § 109
-<!-- {"label":"§ 109","id":"NOR40079044","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 92
+<!-- {"label":"§ 92","id":"NOR40134580","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Benannte Stellen**
-§ 109. (1) Benannte Stellen sind für die in diesem Hauptstück vorgesehenen Prüfungen und Bewertungen
-- 1. aufgrund des Akkreditierungsgesetzes, BGBl. Nr. 468/1992, heranzuziehende akkreditierte Stellen oder
-- 2. heranzuziehende Stellen, die in der von der Europäischen Kommission gemäß Artikel 20 Abs. 1 der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen Eisenbahnsystems, ABl. Nr. L 110 vom 20.04.2001 S 1, im Amtsblatt der Europäischen Gemeinschaften veröffentlichten Liste mit ihrer Kennnummer und mit Angabe ihres Zuständigkeitsbereiches eingetragen sind.
-(2) Der Bundesminister für Wirtschaft und Arbeit hat jene akkreditierten Stellen, die zur Durchführung von Verfahren zur Bewertung der Konformität und der Gebrauchstauglichkeit von Interoperabilitätskomponenten sowie zur Durchführung von EG-Prüfverfahren für Teilsysteme akkreditiert sind, der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Bekanntgabe des Umfanges der Akkreditierung und der ihnen von der Europäischen Kommission zugeteilten Kennnummer mitzuteilen.
+§ 92. (1) Benannte Stellen sind für die in diesem Hauptstück vorgesehenen Prüfungen und Bewertungen
+- 1. aufgrund des Akkreditierungsgesetzes heranzuziehende akkreditierte, gemäß Abs. 2 mitgeteilte Stellen oder
+- 2. sonstige heranzuziehende Stellen, die in der von der Europäischen Kommission gemäß Artikel 28 Abs. 1 der Richtlinie 2008/57/EG über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft, ABl. Nr. L 191 vom 17.06.2008 S 1, im Amtsblatt der Europäischen Union veröffentlichten Liste mit ihrer Kennnummer und mit Angabe ihres Zuständigkeitsbereiches eingetragen sind.
+(2) Der Bundesminister für Wirtschaft, Jugend und Familie hat jene akkreditierten Stellen, die zur Durchführung von Verfahren zur Bewertung der Konformität und der Gebrauchstauglichkeit von Interoperabilitätskomponenten sowie zur Durchführung von EG-Prüfverfahren für Teilsysteme akkreditiert sind, der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Bekanntgabe des Umfanges der Akkreditierung und der ihnen von der Europäischen Kommission zugeteilten Kennnummer mitzuteilen.
 
-## § 110
-<!-- {"label":"§ 110","id":"NOR40079045","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 93
+<!-- {"label":"§ 93","id":"NOR40134581","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Grundlegende Anforderungen**
-§ 110. Die grundlegenden Anforderungen sind jene Bedingungen, die das konventionelle transeuropäische Eisenbahnsystem, die Teilsysteme und die Interoperabilitätskomponenten einschließlich der Schnittstellen erfüllen müssen und die im Anhang III der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen Eisenbahnsystems angeführt sind.
+§ 93. Die grundlegenden Anforderungen sind jene Bedingungen, die das Eisenbahnsystem, die Teilsysteme und die Interoperabilitätskomponenten einschließlich der Schnittstellen erfüllen müssen und die im Anhang III der Richtlinie 2008/57/EG angeführt sind.
 
-## § 111
-<!-- {"label":"§ 111","id":"NOR40079046","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 94
+<!-- {"label":"§ 94","id":"NOR40134582","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Bereitstellung von Daten**
-§ 111. Der Bundesminister für Verkehr, Innovation und Technologie hat der mit der Ausarbeitung der TSI beauftragten Europäischen Eisenbahnagentur alle Daten bereitzustellen, die erforderlich sind, um dieser bei der Ausarbeitung, Annahme oder Überarbeitung jeder TSI die Berücksichtigung aller absehbaren Kosten und des absehbaren Nutzens aller geprüften technischen Lösungen sowie der Schnittstelle zwischen ihnen mit dem Ziel zu ermöglichen, die vorteilhaftesten Lösungen zu ermitteln und zu verwirklichen. Die Eisenbahnunternehmen haben derartige, verfügbare Daten dem Bundesminister für Verkehr, Innovation und Technologie zur Verfügung zu stellen.
+§ 94. Der Bundesminister für Verkehr, Innovation und Technologie hat der mit der Ausarbeitung der TSI beauftragten Europäischen Eisenbahnagentur alle vorhandenen Daten bereitzustellen, die erforderlich sind, um dieser bei der Ausarbeitung, Annahme oder Überarbeitung jeder TSI die Berücksichtigung aller absehbarer Kosten und des absehbaren Nutzens aller geprüften technischen Lösungen sowie der Schnittstelle zwischen ihnen mit dem Ziel zu ermöglichen, die vorteilhaftesten Lösungen zu ermitteln und zu verwirklichen. Die Eisenbahnunternehmen haben derartige, verfügbare Daten dem Bundesminister für Verkehr, Innovation und Technologie zur Verfügung zu stellen.
 
-## § 112
-<!-- {"label":"§ 112","id":"NOR40051764","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+## § 95
+<!-- {"label":"§ 95","id":"NOR40134583","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **2. Abschnitt**
 **Interoperabilitätskomponenten**
 **Begriffsbestimmung**
-§ 112. Interoperabilitätskomponenten sind Bauteile, Bauteilgruppen, Unterbaugruppen oder komplette Materialbaugruppen, die in ein Teilsystem eingebaut sind oder eingebaut werden sollen und von denen die Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems direkt oder indirekt abhängt. Unter Komponenten sind materielle, aber auch immaterielle Produkte wie Software zu verstehen.
+§ 95. Interoperabilitätskomponenten sind Bauteile, Bauteilgruppen, Unterbaugruppen oder komplette Materialbaugruppen, die in ein Teilsystem eingebaut sind oder eingebaut werden sollen und von denen die Interoperabilität des Eisenbahnsystems direkt oder indirekt abhängt. Unter Komponenten sind materielle, aber auch immaterielle Produkte wie Software zu verstehen.
 
-## § 113
-<!-- {"label":"§ 113","id":"NOR40051765","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+## § 96
+<!-- {"label":"§ 96","id":"NOR40134584","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **In-Verkehr-Bringen**
-§ 113. (1) Es dürfen nur solche Interoperabilitätskomponenten in den inländischen Verkehr gebracht werden, die die Verwirklichung der Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems ermöglichen und den grundlegenden Anforderungen entsprechen. Dies gilt nicht für Interoperabilitätskomponenten, die anderwärtig oder für andere als im § 104 Z 1 angeführte Schienenbahnen verwendet werden. Als In-Verkehr-Bringen gilt nicht das Überlassen von Interoperabilitätskomponenten zum Zwecke der Lagerung, der Verschrottung, ihrer Konformitäts- oder Gebrauchstauglichkeitsprüfung.
-(2) Beeinträchtigt eine Interoperabiltätskomponente, für die eine EG-Erklärung (§ 115) vorliegt, die in Verkehr gebracht worden ist und die bestimmungsgemäß verwendet wird, die Einhaltung der grundlegenden Anforderungen, so hat der Bundesminister für Verkehr, Innovation und Technologie mit Verordnung ein Verbot des In-Verkehr-Bringens von und des freien Warenverkehrs mit Komponenten der gleichen Type zu erlassen.
+§ 96. (1) Es dürfen nur solche Interoperabilitätskomponenten in den inländischen Verkehr gebracht werden, die die Verwirklichung der Interoperabilität des Eisenbahnsystems ermöglichen und den grundlegenden Anforderungen entsprechen. Dies gilt nicht für Interoperabilitätskomponenten, die anderwärtig oder für andere als vom Anwendungsbereich dieses Gesetzesteiles erfasste Schienenbahnen und Schienenfahrzeuge verwendet werden. Als In-Verkehr-Bringen gilt nicht das Überlassen von Interoperabilitätskomponenten zum Zwecke der Lagerung, der Verschrottung, ihrer Konformitäts- oder Gebrauchstauglichkeitsprüfung.
+(2) Beeinträchtigt eine Interoperabilitätskomponente, für die eine EG-Erklärung vorliegt, die in Verkehr gebracht worden ist und die bestimmungsgemäß verwendet wird, die Einhaltung der grundlegenden Anforderungen, so hat der Bundesminister für Verkehr, Innovation und Technologie mit Verordnung ein Verbot des In-Verkehr-Bringens von und des freien Warenverkehrs mit Komponenten der gleichen Type zu erlassen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie hat die Erlassung einer Verordnung nach Abs. 2 der Europäischen Kommission unter Angabe der der Erlassung einer solchen Verordnung zugrunde liegenden Gründe mitzuteilen, wobei insbesondere anzuführen ist, ob die betreffende Interoperabilitätskomponente deshalb nicht konform ist, weil
-- 1. die grundlegenden Anforderungen nicht erfüllt werden,
-- 2. die in Anspruch genommenen europäischen Spezifikationen (§ 20 Z 16 BVergG) nicht ordnungsgemäß angewandt worden sind, oder
-- 3. die europäischen Spezifikationen unvollständig sind.
+- 1. die in Anspruch genommenen europäischen Spezifikationen nicht ordnungsgemäß angewandt worden sind, oder
+- 2. die europäischen Spezifikationen unvollständig sind.
 (4) Die Verordnung ist vom Bundesminister für Verkehr, Innovation und Technologie aufzuheben, wenn die Europäische Kommission der Republik Österreich mitteilt, dass sie das Verbot des In-Verkehr-Bringens von und des freien Warenverkehrs mit dieser Interoperabilitätskomponente für unbegründet hält.
 (5) Die Überwachung der Einhaltung der Bestimmungen über das In-Verkehr-Bringen von und den freien Warenverkehr mit Interoperabilitätskomponenten nach Abs. 1 und 2 obliegt der Bezirksverwaltungsbehörde. Die Organe der Bezirksverwaltungsbehörde sind in Ausübung dieser Überwachung befugt, Geschäfts- und Betriebsräume sowie dem Geschäft und Betrieb dienende Grundstücke, in oder auf denen Interoperabilitätskomponenten hergestellt werden, zum Zwecke des In-Verkehr-Bringens lagern oder ausgestellt sind, zu den Betriebs- und Geschäftszeiten zu betreten, die Interoperabilitätskomponenten zu besichtigen und zu prüfen.
 
-## § 114
-<!-- {"label":"§ 114","id":"NOR40079047","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 97
+<!-- {"label":"§ 97","id":"NOR40134585","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Bewertung der Konformität oder der Gebrauchstauglichkeit**
-§ 114. (1) Zur Bewertung der Konformität oder der Gebrauchstauglichkeit einer Interoperabilitätskomponente ist eine solche den in der jeweiligen TSI oder den in einer in Ausführung einer TSI erstellten europäischen Spezifikation festgelegten Konformitäts- oder Gebrauchstauglichkeitsverfahren von einer in der jeweiligen TSI oder in Ausführung der TSI erstellten europäischen Spezifikation genannten Stelle zu unterziehen. Erweist sich eine solchen Verfahren unterzogene Interoperabilitätskomponente als konform oder gebrauchstauglich, ist dies von der Stelle, die das Konformitäts- oder Gebrauchstauglichkeitsverfahren durchgeführt hat, in einer Bescheinigung festzuhalten. Die Bescheinigung begründet die widerlegbare Vermutung, dass die Interoperabilitätskomponente den sie betreffenden grundlegenden Anforderungen entspricht.
-(2) Ist eine TSI nicht erlassen, ist die Konformität oder Gebrauchstauglichkeit einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen anhand vorliegender, einschlägiger europäischer Spezifikationen zu bewerten. Liegen auch keine einschlägigen europäischen Spezifikationen vor, so ist die Konformität oder Gebrauchstauglichkeit einer Interoperabilitätskomponente mit den sie betreffenden grundlegenden Anforderungen anhand der gebräuchlichen Normen und technischen Spezifikationen zu bewerten.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat ein jeweils aktualisiertes Verzeichnis der gemäß Abs. 2 heranzuziehenden gebräuchlichen Normen und technischen Spezifikationen im Internet auf der Internetseite des Bundesministeriums für Verkehr, Innovation und Technologie zu veröffentlichen.
+§ 97. Jede Interoperabilitätskomponente ist dem in der einschlägigen TSI angegebenen Verfahren zur Bewertung der Konformität oder gegebenenfalls der Gebrauchstauglichkeit zu unterziehen und mit einer die Konformität oder gegebenenfalls die Gebrauchstauglichkeit ausweisenden Bescheinigung zu versehen. Ersatzteile von Teilsystemen, die bereits zum Zeitpunkt des Inkrafttretens der einschlägigen TSI in Betrieb genommen wurden, dürfen in dieses Teilsystem auch ohne dieses Verfahren eingebaut werden.
 
-## § 115
-<!-- {"label":"§ 115","id":"NOR40079048","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 98
+<!-- {"label":"§ 98","id":"NOR40134586","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **EG-Erklärung**
-§ 115. (1) Für eine Interoperabilitätskomponente ist vom Hersteller oder seinem in der Gemeinschaft ansässigen Bevollmächtigten eine EG-Erklärung auszustellen, die dem Anhang IV der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen Eisenbahnsystems zu entsprechen hat. Dabei sind die die Interoperabilitätskomponente betreffenden TSI-Bestimmungen einschließlich der in Ausführung einer TSI erstellten europäischen Spezifikationen anzuwenden; liegt keine einschlägige TSI vor, sind einschlägige europäische Spezifikationen anzuwenden; liegen auch solche nicht vor, sind die gebräuchlichen Normen und technischen Spezifikationen anzuwenden.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 125/2006)
+§ 98. (1) Für eine Interoperabilitätskomponente ist vom Hersteller oder seinem in der Gemeinschaft ansässigen Bevollmächtigten eine EG-Konformitäts- oder gegebenenfalls eine EG-Gebrauchstauglichkeitserklärung auszustellen, die dem Anhang IV der Richtlinie 2008/57/EG zu entsprechen hat. Dabei sind die die Interoperabilitätskomponente betreffenden TSI-Bestimmungen anzuwenden.
+(2) Die Konformität oder gegebenenfalls die Gebrauchstauglichkeit einer Interoperabilitätskomponente sind von der benannten Stelle zu bewerten, die der Hersteller oder sein in der Gemeinschaft ansässiger Bevollmächtigter beauftragt haben, wenn dies in der die Interoperabilitätskomponente betreffenden TSI vorgesehen ist.
 (3) Hat eine Interoperabilitätskomponente auch noch anderen Anforderungen, die in anderen in Umsetzung von Gemeinschaftsrichtlinien ergangenen Bundesgesetzen normiert sind, zu entsprechen, muss aus der EG-Erklärung auch die Erfüllung dieser anderen Anforderungen ersichtlich sein.
-(4) Haben der Hersteller oder sein in der Gemeinschaft ansässiger Bevollmächtigter entgegen Abs. 1 keine EG-Erklärung ausgestellt, entgegen Abs. 2 keine benannte Stelle mit der Bewertung der Konformität oder Gebrauchstauglichkeit beauftragt oder entspricht die EG-Erklärung nicht dem Abs. 3, gehen die Verpflichtungen der Abs. 1 bis 3 auf denjenigen über, der die Interoperabilitätskomponente in Verkehr bringt.
-(5) Das Vorliegen einer EG-Erklärung für eine Interoperabilitätskomponente begründet die widerlegbare Vermutung, dass diese den sie betreffenden grundlegenden Anforderungen entspricht.
+(4) Haben der Hersteller oder sein in der Gemeinschaft ansässiger Bevollmächtigter entgegen Abs. 1 keine EG-Konformitäts- oder keine EG-Gebrauchstauglichkeitserklärung ausgestellt, entgegen Abs. 2 keine benannte Stelle mit der Bewertung der Konformität oder gegebenenfalls der Gebrauchstauglichkeit beauftragt oder entspricht die EG-Konformitäts- oder die EG- Gebrauchstauglichkeitserklärung nicht dem Abs. 3, gehen die Verpflichtungen der Abs. 1 bis 3 auf denjenigen über, der die Interoperabilitätskomponente in Verkehr bringt.
+(5) Das Vorliegen einer EG-Konformitäts- oder einer EG-Gebrauchstauglichkeitserklärung für eine Interoperabilitätskomponente begründet die widerlegbare Vermutung, dass diese den sie betreffenden grundlegenden Anforderungen entspricht.
 
-## § 116
-<!-- {"label":"§ 116","id":"NOR40051768","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+## § 99
+<!-- {"label":"§ 99","id":"NOR40134587","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Unrichtige EG-Erklärung**
-§ 116. Erweist sich eine Interoperabilitätskomponente, für die eine EG-Erklärung vorliegt, als nicht konform, hat der Bundesminister für Verkehr, Innovation und Technologie mit Bescheid die betreffende EG-Erklärung für ungültig zu erklären. Der Bundesminister für Verkehr, Innovation und Technologie hat diese Maßnahme der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Angabe der Gründe mitzuteilen.
+§ 99. Erweist sich eine Interoperabilitätskomponente, für die eine EG-Konformitäts- oder eine EG-Gebrauchstauglichkeitserklärung vorliegt, als nicht konform oder gebrauchstauglich, hat der Bundesminister für Verkehr, Innovation und Technologie mit Bescheid die betreffende EG-Konformitäts- oder die betreffende EG-Gebrauchstauglichkeitserklärung für ungültig zu erklären. Der Bundesminister für Verkehr, Innovation und Technologie hat diese Maßnahme der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union unter Angabe der Gründe mitzuteilen.
 
-## § 117
-<!-- {"label":"§ 117","id":"NOR40079049","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 100
+<!-- {"label":"§ 100","id":"NOR40134588","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **3. Abschnitt**
 **Teilsysteme**
 **Begriffsbestimmung**
-§ 117. Unter Teilsystemen versteht man die Unterteilung des konventionellen transeuropäischen Eisenbahnsystems in strukturelle oder funktionale Teilsysteme gemäß Anhang II der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen Eisenbahnsystems.
+§ 100. Unter Teilsystemen versteht man die in Anhang II der Richtlinie 2008/57/EG angeführte Unterteilung des Eisenbahnsystems.
 
-## § 118
-<!-- {"label":"§ 118","id":"NOR40079050","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 101
+<!-- {"label":"§ 101","id":"NOR40134589","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Erfüllung der grundlegenden Anforderungen**
-§ 118. (1) Die Teilsysteme müssen den grundlegenden Anforderungen entsprechen. Sofern eine einschlägige anzuwendende TSI vorliegt, ist die Interoperabilität eines Teilsystems im Hinblick auf die Erfüllung der grundlegenden Anforderungen anhand dieser festzustellen.
+§ 101. (1) Die Teilsysteme müssen den grundlegenden Anforderungen entsprechen. Sofern eine einschlägige anzuwendende TSI vorliegt, ist die Interoperabilität eines Teilsystems im Hinblick auf die Erfüllung der grundlegenden Anforderungen anhand dieser oder anhand einer von der Europäischen Eisenbahnagentur veröffentlichten technischen Stellungnahme, mit der diese geändert wird, festzustellen.
 (2) Liegt keine einschlägige TSI vor oder ist eine solche für nicht anwendbar erklärt, so ist
-- 1. eine Baugenehmigung, eine Bauartgenehmigung und eine Betriebsbewilligung für ein strukturelles Teilsystem zusätzlich zu anderen Genehmigungserfordernissen nur unter der Voraussetzung zu erteilen, dass es unter Zugrundelegung der gebräuchlichen technischen Vorschriften den grundlegenden Anforderungen entspricht und hat
-- 2. der Bundesminister für Verkehr, Innovation und Technologie den anderen Mitgliedstaaten der Europäischen Union und der Europäischen Kommission ein Verzeichnis dieser gebräuchlichen technischen Vorschriften vorzulegen; er hat dieses Verzeichnis überdies im Internet zu veröffentlichen.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie hat im Internet auch die Fundstellen der die TSI erlassenden Rechtsakte im Amtsblatt der Europäischen Union und, soweit der Zeitpunkt ihres In-Kraft-Tretens nicht ohnehin aus diesen Rechtsakten selbst ersichtlich ist, den Zeitpunkt ihres In-Kraft-Tretens bekannt zu machen.
+- 1. eine Baugenehmigung, eine Bauartgenehmigung und eine Betriebsbewilligung für ein strukturelles Teilsystem zusätzlich zu anderen Genehmigungserfordernissen nur unter der Voraussetzung zu erteilen, dass es unter Zugrundelegung der gebräuchlichen technischen Vorschriften und der gemäß Artikel 8 der Richtlinie 2004/49/EG vom Bundesminister für Verkehr, Innovation und Technologie im Internet auf der Internetseite des Bundesministeriums für Verkehr, Innovation und Technologie veröffentlichten nationalen Sicherheitsvorschriften den grundlegenden Anforderungen entspricht und hat
+- 2. der Bundesminister für Verkehr, Innovation und Technologie den anderen Mitgliedstaaten der Europäischen Union und der Europäischen Kommission ein jeweils aktualisiertes Verzeichnis dieser gebräuchlichen technischen Vorschriften vorzulegen; er hat dieses Verzeichnis überdies im Internet auf der Internetseite des Bundesministeriums für Verkehr, Innovation und Technologie zu veröffentlichen.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie hat im Internet auf der Internetseite des Bundesministeriums für Verkehr, Innovation und Technologie auch die Fundstellen der die TSI erlassenden Rechtsakte im Amtsblatt der Europäischen Union und, soweit der Zeitpunkt ihres Inkrafttretens nicht ohnehin aus diesen Rechtsakten selbst ersichtlich ist, den Zeitpunkt ihres Inkrafttretens bekannt zu machen.
 
-## § 119
-<!-- {"label":"§ 119","id":"NOR40079051","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 102
+<!-- {"label":"§ 102","id":"NOR40134590","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Nichtanwendbarkeit der TSI**
-§ 119. (1) In folgenden Fällen hat der Bundesminister für Verkehr, Innovation und Technologie bestimmte TSI, auch solche für Schienenfahrzeuge, mit Bescheid für nicht anwendbar zu erklären:
-- 1. bei Vorhaben zum Neubau einer Haupt- oder Nebenbahn sowie bei Vorhaben zur Erneuerung oder Umrüstung bestehender Haupt- oder Nebenbahnen, die sich zum Zeitpunkt der Veröffentlichung der betreffenden TSI in einem fortgeschrittenen Entwicklungsstadium befinden oder die Gegenstand eines in der Durchführung befindlichen Vertrages sind;
-- 2. bei Vorhaben zur Erneuerung oder Umrüstung bestehender Haupt- oder Nebenbahnen, wenn die TSI für das Lichtraumprofil, die Spurweite, den Gleisabstand oder die elektrische Spannung Werte vorsehen, die mit den entsprechenden Werten dieser bestehenden Haupt- oder Nebenbahnen unvereinbar sind;
-- 3. bei Vorhaben zur Erneuerung, Erweiterung, oder Umrüstung einer bestehenden Haupt- oder Nebenbahn, bei denen die Anwendung der betreffenden TSI die wirtschaftliche Lebensfähigkeit des Vorhabens gefährden würde oder die Kohärenz mit anderen Schienenbahnen beeinträchtigt werden würde;
-- 4. bei Vorhaben zur raschen Wiederherstellung einer durch Unfall oder einer durch Naturkatastrophe zerstörten oder beschädigten Haupt- oder Nebenbahn, wenn die Bedingungen hiefür eine teilweise oder vollständige Anwendung der TSI wirtschaftlich oder technisch nicht erlauben.
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 125/2006)
-(2) In all den im Abs. 1 angeführten Fällen hat der Bundesminister für Verkehr, Innovation und Technologie im Ermittlungsverfahren die Europäische Kommission von der geplanten Ausnahme zu unterrichten und ihr eine Unterlage zu übermitteln, in der die TSI oder Teile davon, welche nicht angewendet werden sollen, sowie die entsprechenden anzuwendenden Spezifikationen aufgeführt sind. In den im Abs. 1 Z 2 und 3 angeführten Fällen ist vor Bescheiderlassung die Beschlussfassung der Europäischen Kommission abzuwarten.
+§ 102. (1) In folgenden Fällen hat der Bundesminister für Verkehr, Innovation und Technologie bestimmte TSI mit Bescheid für nicht anwendbar zu erklären:
+- 1. bei Vorhaben zum Neubau eines Teilsystems sowie bei Vorhaben zur Erneuerung oder Umrüstung bestehender Teilsysteme, die sich zum Zeitpunkt der Veröffentlichung der betreffenden TSI in einem fortgeschrittenen Entwicklungsstadium befinden oder die Gegenstand eines in der Durchführung befindlichen Vertrages sind;
+- 2. bei Vorhaben zur Erneuerung oder Umrüstung eines bestehenden Teilsystems, wenn die TSI für das Lichtraumprofil, die Spurweite, den Gleisabstand oder die elektrische Spannung Regelungen vorsieht, die mit dem bestehenden Teilsysteme unvereinbar sind;
+- 3. bei Vorhaben zur Erneuerung, Erweiterung, oder Umrüstung eines bestehenden Teilsystems, bei denen die Anwendung der betreffenden TSI die wirtschaftliche Lebensfähigkeit des Vorhabens gefährden würde oder die Kohärenz mit dem österreichischen Eisenbahnsystem beeinträchtigt werden würde;
+- 4. bei Vorhaben zur raschen Wiederherstellung eines durch Unfall oder eines durch Naturkatastrophe zerstörten oder beschädigten Teilsystems, wenn die Bedingungen hiefür eine teilweise oder vollständige Anwendung der TSI wirtschaftlich oder technisch nicht erlauben.
+(2) In all den im Abs. 1 angeführten Fällen hat der Bundesminister für Verkehr, Innovation und Technologie im Ermittlungsverfahren die Europäische Kommission von der geplanten Ausnahme zu unterrichten und ihr die in Anhang IX der Richtlinie 2008/57/EG angeführten Unterlagen zu übermitteln. In den im Abs. 1 Z 2 und 3 angeführten Fällen ist vor Bescheiderlassung, jedoch nur für eine Dauer von höchstens sechs Monaten, die Beschlussfassung der Europäischen Kommission abzuwarten.
 
-## § 120
-<!-- {"label":"§ 120","id":"NOR40079052","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 103
+<!-- {"label":"§ 103","id":"NOR40134591","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **EG-Prüferklärung**
-§ 120. (1) Für ein Teilsystem, für das eine TSI vorliegt und die anzuwenden ist, ist vom Auftraggeber oder seinem Bevollmächtigten eine EG-Prüferklärung, die dem Anhang V der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen Eisenbahnsystems zu entsprechen hat, auszustellen. Diese haben bei einer benannten Stelle ihrer Wahl die EG-Prüfung durchführen zu lassen. Der Auftrag der mit der EG-Prüfung betrauten benannten Stelle hat sich über den gesamten Zeitraum von der Planung über den Bau bis hin zur Abnahme vor Inbetriebnahme des Teilsystems zu erstrecken. Der Auftrag hat auch die Prüfung der Schnittstellen des betreffenden Teilsystems mit dem System, dessen Teil es bildet, zu umfassen; soweit solche Informationen existieren, hat diese Prüfung auf Grundlage der in der jeweiligen TSI, ausgenommen eine solche, die für nicht anwendbar erklärt wurde, und der in dem Infrastruktur- und Schienenfahrzeugregister verfügbaren Informationen zu erfolgen.
-(2) Die benannte Stelle hat alle technischen Unterlagen zu erstellen, die einer EG-Prüferklärung beiliegen müssen. Die technischen Unterlagen müssen enthalten:
+§ 103. (1) Für den Betrieb eines neuen, erneuerten oder umgerüsteten Teilsystems, für das eine TSI vorliegt und die anzuwenden ist, muss eine EG-Prüferklärung ausgestellt sein, die dem Anhang V der Richtlinie 2008/57/EG zu entsprechen hat und der eine EG-Prüfung zugrundeliegt.
+(2) Die EG-Prüferklärung ist vom Auftraggeber oder seinem Bevollmächtigten auszustellen. Diese haben bei einer benannten Stelle ihrer Wahl die EG-Prüfung durchführen zu lassen. Der Auftrag der mit der EG-Prüfung betrauten benannten Stelle hat sich über den gesamten Zeitraum von der Planung über den Bau bis hin zur Abnahme vor Inbetriebnahme des Teilsystems zu erstrecken. Der Auftrag hat auch die Prüfung der Schnittstellen des betreffenden Teilsystems mit dem System, dessen Teil es bildet, zu umfassen; soweit solche Informationen existieren, hat diese Prüfung auf Grundlage der in der jeweiligen TSI, ausgenommen eine solche, die für nicht anwendbar erklärt wurde, und der in dem Infrastrukturregister und in dem von der Europäischen Eisenbahnagentur errichteten und geführten Register der Fahrzeugtypen verfügbaren Informationen zu erfolgen.
+(3) Die benannte Stelle hat alle technischen Unterlagen zu erstellen, die einer EG-Prüferklärung beiliegen müssen. Die technischen Unterlagen müssen enthalten:
 - 1. alle erforderlichen Schriftstücke hinsichtlich der Merkmale des Teilsystems;
 - 2. gegebenenfalls alle Bescheinigungen über die Konformität der Interoperabilitätskomponenten;
-- 3. Angaben über Einsatzbedingungen und -beschränkungen, Wartung, laufende oder periodische Überwachung, Betrieb und Instandhaltung.
-(3) Das Vorliegen einer EG-Prüferklärung begründet die widerlegbare Vermutung, dass das strukturelle Teilsystem den grundlegenden Anforderungen entspricht.
-(4) Eine Betriebsbewilligung für ein Teilsystem, für das eine TSI vorliegt und die anzuwenden ist, ist zusätzlich zu anderen Genehmigungserfordernissen nur unter der Voraussetzung zu erteilen, dass eine diesem Bundesgesetz entsprechende EG-Prüferklärung für dieses Teilsystem der Behörde vorgelegt wird.
+- 3. Angaben über Einsatzbedingungen und ~beschränkungen, Wartung, laufende oder periodische Überwachung, Betrieb und Instandhaltung.
+(4) Das Vorliegen einer EG-Prüferklärung begründet die widerlegbare Vermutung, dass das strukturelle Teilsystem den grundlegenden Anforderungen entspricht.
 
-## § 121
-<!-- {"label":"§ 121","id":"NOR40051773","since":"2004-06-01","amended_by":"BGBl. I Nr. 38/2004"} -->
+## § 104
+<!-- {"label":"§ 104","id":"NOR40134592","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **EG-Prüfung**
-§ 121. Auf die EG-Prüfung ist Anhang VI der Richtlinie 2001/16/EG über die Interoperabilität des transeuropäischen konventionellen Eisenbahnsystems anzuwenden.
+§ 104. Auf die EG-Prüfung ist Anhang VI der Richtlinie 2008/57/EG anzuwenden.
 
-## § 122
-<!-- {"label":"§ 122","id":"NOR40079053","since":"2006-07-27","amended_by":"BGBl. I Nr. 125/2006"} -->
+## § 105
+<!-- {"label":"§ 105","id":"NOR40134593","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Sonderbestimmung für die Erteilung der Betriebsbewilligung**
+§ 105. (1) Bedingt die Neuerrichtung oder Veränderung einer Eisenbahnanlagen oder nicht ortsfesten eisenbahntechnische Einrichtungen sowie ein Schienenfahrzeug, ein verändertes Schienenfahrzeug oder ein gebrauchtes ausländisches Schienenfahrzeug ein neues, erneuertes oder umgerüstetes Teilsystem, für das eine TSI vorliegt und die anzuwenden ist, ist die Betriebsbewilligung zusätzlich zu anderen Betriebsbewilligungserfordernissen nur unter der Voraussetzung zu erteilen, dass der Behörde eine diesem Bundesgesetz entsprechende EG-Prüferklärung für dieses neue, erneuerte oder umgerüstete Teilsystem vorgelegt wird.
+(2) Setzt die Ausstellung einer EG-Prüferklärung für ein neues, erneuertes oder umgerüstetes Teilsystem jedoch voraus, dass vorher eine baugenehmigte Eisenbahnanlage, eine baugenehmigte nicht ortsfeste eisenbahntechnische Einrichtung oder ein bauartgenehmigtes Schienenfahrzeug in Betrieb zu nehmen ist, darf die Inbetriebnahme einer solchen Eisenbahnanlage, einer solchen nicht ortsfesten eisenbahntechnischen Einrichtung oder eines solchen Schienenfahrzeuges auch ohne erteilte Betriebsbewilligung für einen Zeitraum von höchstens einem Jahr erfolgen, wenn eine Prüfbescheinigung oder eine dieser inhaltlich entsprechende Erklärung einer im Verzeichnis gemäß § 40 verzeichneten Person vorliegt, dass der eisenbahnrechtlichen Baugenehmigung oder der Bauartgenehmigung entsprochen ist.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR40134594","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**4. Abschnitt**
+**Schienenfahrzeuge**
+**Sonderbestimmung für das Bauartgenehmigungsverfahren**
+§ 106. Wenn für ein Schienenfahrzeug eine Bauartgenehmigung und in einem anderen Mitgliedstaat der Europäischen Union oder in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum eine der Bauartgenehmigung entsprechende Genehmigung oder Bewilligung für dieses Schienenfahrzeug beantragt ist, hat die Behörde zu versuchen, mit den anderen nationalen Sicherheitsbehörden dieser Staaten zwecks Vereinfachung des Verwaltungsverfahrens und Minimierung des Verwaltungsaufwandes zusammenzuarbeiten und nach Möglichkeit aufgenommene Beweise dieser anderen nationalen Sicherheitsbehörden zu übernehmen und so zu würdigen, als ob sie die Behörde selbst aufgenommen hätte. § 32a ist mit der Maßgabe anzuwenden, dass die Gutachten auch erst nach Einbringung des Bauartgenehmigungsantrages vorgelegt werden können und die Behörde zu bestimmen hat, welche relevanten Fachgebiete diese Gutachten zu umfassen haben.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR40134595","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Unterrichtung der Europäischen Eisenbahnagentur**
+§ 107. Die Behörde hat die Europäische Eisenbahnagentur über auf neue oder veränderte Schienenfahrzeuge bezügliche Bauartgenehmigungs- und Betriebsbewilligungsbescheide zu unterrichten.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR40134596","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Europäische Fahrzeugnummer**
+§ 108. (1) Der Halter hat dafür zu sorgen, dass auf dem von ihm gehaltenen Schienenfahrzeug eine europäische Fahrzeugnummer angebracht ist.
+(2) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat einem Schienenfahrzeug mit der Eintragung in das Einstellungsregister eine europäische Fahrzeugnummer zuzuteilen. Wenn in den einschlägigen TSI nichts anderes bestimmt ist, ist für ein solches Schienenfahrzeug keine europäische Fahrzeugnummer zuzuteilen, soferne für ein solches schon eine europäische Fahrzeugnummer in einem anderen Mitgliedstaat der Europäischen Union oder einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zugeteilt wurde.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR40134597","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Eintragung in das Einstellungsregister**
+§ 109. (1) Der Halter eines von ihm gehaltenen Schienenfahrzeuges hat dafür zu sorgen,
+- 1. dass das Schienenfahrzeug im Einstellungsregister eingetragen ist, und
+- 2. dass Änderungen von Daten, die in dem für das Schienenfahrzeug im Einstellungsregister angelegten Datensatz aufscheinen, in das Einstellungsregister eingetragen werden.
+(2) Abs. 1 gilt nicht für solche Schienenfahrzeuge, die gemäß § 113 Abs. 2 von der Erfassung im Einstellungsregister ausgenommen sind.
+(3) Der Halter hat für die Rücknahme der Eintragung eines Schienenfahrzeuges aus dem Einstellungsregister zu sorgen, wenn das Schienenfahrzeug dauernd außer Betrieb genommen wird.
+
+## § 110
+<!-- {"label":"§ 110","id":"NOR40134598","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **3. Hauptstück**
-**Infrastruktur- und Schienenfahrzeugregister**
-**Inhalt der Register**
-§ 122. Für die unter das erste und zweite Hauptstück fallenden Hauptbahnen, Nebenbahnen und Schienenfahrzeuge haben die Eisenbahninfrastrukturunternehmen und die Eisenbahnverkehrsunternehmen sowie sonstige Unternehmen, die derartige Schienenfahrzeuge für den Verkehr zur Verfügung stellen, ein Infrastrukturregister und ein Schienenfahrzeugregister zu erstellen. In diesen Registern sind für das jeweilige Teilsystem oder Teilen davon die Hauptmerkmale und deren Übereinstimmung mit den in den anzuwendenden TSI vorgeschriebenen Merkmalen darzustellen. Weiters haben die Register die Angaben zu enthalten, deren Darstellung in den TSI hiefür vorgeschrieben sind.
+**Infrastrukturregister**
+**Inhalt des Registers**
+§ 110. (1) Für die unter den Anwendungsbereich dieses Gesetzesteiles fallenden Eisenbahnen haben die Eisenbahnunternehmen ein Infrastrukturregister zu erstellen. In dem Register sind für das jeweilige Teilsystem oder Teile davon die Hauptmerkmale und deren Übereinstimmung mit den in den anzuwendenden TSI vorgeschriebenen Merkmalen darzustellen. Weiters hat das Register die Angaben zu enthalten, deren Darstellung in den TSI hiefür vorgeschrieben sind.
+(2) Das Infrastrukturregister hat den von der Europäischen Kommission zu erlassenden Spezifikationen für seine Aufmachung, sein Format, seinen Aktualisierungsrhythmus sowie seinen Anweisungen für die Verwendung zu entsprechen.
 
-## § 123
-<!-- {"label":"§ 123","id":"NOR40079054","since":"2006-07-27"} -->
+## § 111
+<!-- {"label":"§ 111","id":"NOR40134599","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
-**Veröffentlichung der Register**
-§ 123. Die Infrastrukturregister und Schienenfahrzeugregister sind im Internet zu veröffentlichen und im Jahresabstand zu aktualisieren. Der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH sind unentgeltlich zwei Ausfertigungen dieser Register sowie deren jährliche Aktualisierung vorzulegen. Eine Ausfertigung dieser Register sowie der jährlichen Aktualisierung hat die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH der Europäischen Eisenbahnagentur zu übermitteln.
+**Veröffentlichung des Registers**
+§ 111. Die Infrastrukturregister sind im Internet auf der Internetseite der Eisenbahnunternehmen zu veröffentlichen und in dem in den Spezifikationen gemäß § 110 Abs. 2 festgelegten Aktualisierungsrhythmus zu aktualisieren.
 
-## § 123a
-<!-- {"label":"§ 123a","id":"NOR40079055","since":"2007-07-01"} -->
+## § 112
+<!-- {"label":"§ 112","id":"NOR40134600","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **4. Hauptstück**
 **Einstellungsregister**
-**Errichtung und Führung**
-§ 123a. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat für die Erfassung aller in Betrieb genommenen, unter den 8. Teil fallenden Schienenfahrzeuge ein Einstellungsregister zu errichten und zu führen. Sie hat den vom Einstellungsregister erfassten Schienenfahrzeugen einen alphanumerischen Code zuzuweisen. Diese Schienenfahrzeuge sind von Eisenbahnverkehrsunternehmen und sonstigen Unternehmen, die solche Schienenfahrzeuge für den Verkehr zur Verfügung stellen, zur Erfassung im Einstellungsregister und zur Zuweisung eines alphanumerischen Codes anzumelden.
+**Errichtung, Führung und Aktualisierung**
+§ 112. (1) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat ein Einstellungsregister zu errichten, zu führen und regelmäßig zu aktualisieren.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie kann der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH Weisungen zur Errichtung, Führung und regelmäßigen Aktualisierung des Einstellungsregisters erteilen.
 
-## § 123b
-<!-- {"label":"§ 123b","id":"NOR40079056","since":"2007-07-01"} -->
+## § 113
+<!-- {"label":"§ 113","id":"NOR40134601","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Inhalt**
-§ 123b. Das Einstellungsregister hat den gemeinsamen Spezifikationen, die in einem Verfahren nach Art. 21 Abs. 2 der Richtlinien 96/48/EG und 2001/16/EG festgelegt werden, zu entsprechen.
+§ 113. (1) Das Einstellungsregister hat den gemeinsamen Spezifikationen, die im Anhang der Entscheidung der Kommission zur Aufnahme einer gemeinsamen Spezifikation für das nationale Einstellungsregister (2007/756/EG) dargelegt sind, zu entsprechen.
+(2) Das Einstellungsregister dient der Erfassung von Schienenfahrzeugen. Soweit es gemäß der Entscheidung 2007/756/EG geboten ist, sind von der Erfassung im Einstellungsregister solche Schienenfahrzeuge ausgenommen, die schon in einem nationalen Einstellungsregister eines anderen Mitgliedstaates der Europäischen Union oder einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum eingetragen sind.
 
-## § 123c
-<!-- {"label":"§ 123c","id":"NOR40079057","since":"2007-07-01"} -->
+## § 114
+<!-- {"label":"§ 114","id":"NOR40134602","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
-**Zugang zu Daten**
-§ 123c. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat Vorkehrungen zu treffen, dass Zugang zu den im Einstellungsregister enthaltenen Daten erhält:
-- 1. der Bundesminister für Verkehr, Innovation und Technologie;
-- 2. bei Glaubhaftmachung eines berechtigten Interesses auch andere, wie insbesondere die Europäische Eisenbahnagentur, die Schienen-Control GmbH und Eisenbahninfrastrukturunternehmen.
+**Eintragungsverfahren**
+§ 114. (1) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat zur Entscheidung über Anträge auf Eintragung von Schienenfahrzeugen in das Einstellungsregister, auf Änderung bereits erfolgter Eintragungen in das Einstellungsregister oder auf Rücknahme einer bereits erfolgten Eintragung im Einstellungsregister das AVG anzuwenden. Gegen erlassene Bescheide der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH ist die Berufung zulässig. Berufungsbehörde ist der Bundesminister für Verkehr, Innovation und Technologie. Ist die Berufung gänzlich oder teilweise berechtigt, hat die Entscheidung über die Berufung abweichend von § 66 Abs. 4 AVG darin zu bestehen, dass die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH verpflichtet wird, der Berufung im Umfange ihrer Berechtigung zu entsprechen.
+(2) Der Halter eines Schienenfahrzeuges, das im Einstellungsregister erfasst sein muss, hat dessen Eintragung im Einstellungsregister, die Eintragung von Änderung von Daten, die in dem für das Schienenfahrzeug im Einstellungsregister angelegten Datensatz aufscheinen, oder die Rücknahme einer bereits erfolgten Eintragung aus dem Einstellungsregister zu beantragen. Der Antrag hat dem in der Entscheidung 2007/756/EG vorgegebenen Formblatt zu entsprechen und alle im Formblatt abgefragten Angaben zu enthalten. Dem Antrag ist stattzugeben, wenn die Richtigkeit der in ihm enthaltenen Angaben ermittelt worden ist. Der Antrag gilt mit der Durchführung der Eintragung, der Durchführung der Änderung der Eintragung oder der Rücknahme einer Eintragung als erledigt. Dem Antragsteller ist diesfalls ein schriftlicher Registerauszug zuzustellen. Im Falle der Zuteilung einer europäischen Fahrzeugnummer hat diese aus dem Registerauszug ersichtlich zu sein.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR40134603","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Auskunft über Daten und Angaben**
+§ 115. (1) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat Vorkehrungen zu treffen, dass
+- 1. der Behörde, wenn dies zur Wahrnehmung ihrer Aufgaben nach dem Eisenbahngesetz 1957 erforderlich ist,
+- 2. Personen, die im Einstellungsregister als Instandhaltungsstelle eingetragen sind, im Hinblick auf die ihnen in dieser Eigenschaft zugewiesenen Schienenfahrzeuge und auf ihre Person,
+- 3. Personen, die Schienenfahrzeuge im Einstellungsregister registriert haben lassen, im Hinblick auf diese Schienenfahrzeuge und auf ihre Person,
+- 4. der Europäischen Eisenbahnagentur, wenn die Auskunftserteilung zum Zwecke der Untersuchung, wie sich die Umsetzung der Richtlinie 2008/57/EG in der Praxis auswirkt, erforderlich ist,
+- 5. der Schienen-Control GmbH und der Schienen-Control Kommission, wenn dies für die Entscheidung einer Beschwerde, mit der die Zuweisung einer Zugtrasse begehrt wird, erforderlich ist,
+- 6. Eisenbahninfrastrukturunternehmen im Hinblick auf die Schienenfahrzeuge, die auf ihren Eisenbahnen betrieben werden oder betrieben werden sollen,
+- 7. Eisenbahnverkehrsunternehmen im Hinblick auf die Schienenfahrzeuge, die von ihnen befördert werden oder befördert werden sollen, oder
+- 8. der Unfalluntersuchungsstelle, wenn dies zur Untersuchung von Vorfällen erforderlich ist, im Hinblick auf in solche Vorfälle involvierte Schienenfahrzeuge,
+Auskunft über die im Einstellungsregister enthaltenen Daten und Angaben erteilt wird und die datenschutzrechtliche Zulässigkeit einer solchen Auskunftserteilung gewährleistet wird.
+(2) Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat denjenigen Behörden eines anderen Mitgliedstaates der Europäischen Union oder einer anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die für ein im Einstellungsregister erfasstes Schienenfahrzeug eine der Bauartgenehmigung und der Betriebsbewilligung entsprechende Genehmigung oder Bewilligung erteilt haben, Änderungen der auf dieses Schienenfahrzeug bezüglichen Daten, die Abwrackung dieses Schienenfahrzeuges oder die beabsichtigte Entscheidung, dieses Schienenfahrzeug nicht mehr länger im Einstellungsregister erfasst sein zu lassen, unverzüglich anzuzeigen.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR40134604","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**5. Hauptstück**
+**Instandhaltung von Schienenfahrzeugen**
+**Halter**
+§ 116. (1) Halter ist, wer als Eigentümer oder Verfügungsberechtigter ein Schienenfahrzeug als Beförderungsmittel nutzt und als solcher in dem für dieses Schienenfahrzeug angelegten Datensatz eines nationalen Einstellungsregisters eines Mitgliedstaates der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum eingetragen ist.
+(2) Als Halter darf in das inländische Einstellungsregister nur eingetragen werden, wer als Eigentümer oder Verfügungsberechtigter ein Schienenfahrzeug als Beförderungsmittel nutzt oder nutzen wird und das von ihm gehaltene Schienenfahrzeug in das inländische Einstellungsregister eingetragen ist oder gleichzeitig eingetragen werden soll.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR40134605","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Instandhaltungsstelle**
+§ 117. (1) Eine Instandhaltungsstelle ist eine Stelle, die für die Instandhaltung eines in einem nationalen Einstellungsregister eines Mitgliedstaates der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum eingetragenen Schienenfahrzeuges zuständig ist und in einem solchen Einstellungsregister in dem für dieses Schienenfahrzeug angelegten Datensatz als solche eingetragen ist.
+(2) Als Instandhaltungsstelle für die Instandhaltung eines Schienenfahrzeuges ist zuständig und kann sein:
+- 1. der Halter für ein von ihm gehaltenes Schienenfahrzeug, solange er die Funktion einer Instandhaltungsstelle selbst wahrnimmt, oder
+- 2. ein Dritter solange, als er gegenüber dem Halter zur Wahrnehmung der Funktion einer Instandhaltungsstelle für ein von diesem gehaltenes Schienenfahrzeug vertraglich verpflichtet ist.
+
+## § 118
+<!-- {"label":"§ 118","id":"NOR40134606","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Zuständigmachung einer Instandhaltungsstelle**
+§ 118. Ein Halter hat für ein von ihm gehaltenes Schienenfahrzeug eine Instandhaltungsstelle zuständig zu machen und diese für das betreffende Schienenfahrzeug im inländischen Einstellungsregister eintragen zu lassen, wenn das Schienenfahrzeug ins inländische Einstellungsregister eingetragen ist oder eingetragen werden soll.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR40134607","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Aufgabe einer Instandhaltungsstelle**
+§ 119. (1) Eine Instandhaltungsstelle ist für die Instandhaltung von Schienenfahrzeugen zuständig.
+(2) Eine Instandhaltungsstelle kann die Instandhaltung eines Schienenfahrzeuges selbst durchführen oder durch Werkstättenbetreiber durchführen lassen.
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR40134608","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Einrichtung eines Instandhaltungssystems**
+§ 120. (1) Eine Instandhaltungsstelle hat ein Instandhaltungssystem einzurichten, das gewährleistet, dass sich ein Schienenfahrzeug, für dessen Instandhaltung sie zuständig ist, in einem sicheren Betriebszustand befindet. Zu diesem Zwecke hat sie sicherzustellen, dass die Instandhaltung des Schienenfahrzeuges erfolgt:
+- 1. auf Grund der Instandhaltungsunterlagen des Schienenfahrzeuges;
+- 2. auf Grund von Instandhaltungsbestimmungen dieses Bundesgesetzes oder von Verordnungen, die auf Grund dieses Bundesgesetzes ergangen sind;
+- 3. auf Grund von Instandhaltungsbestimmungen im Bauartgenehmigungsbescheid oder falls eine Bauartgenehmigung nicht erforderlich ist, in Genehmigungen oder Bewilligungen anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, die einer Bauartgenehmigung entsprechen;
+- 4. auf Grund von Instandhaltungsbestimmungen in den einschlägigen TSI.
+(2) Die Instandhaltungsstelle hat den Halter, soweit er nicht selbst die Funktion einer Instandhaltungsstelle ausübt, zur Vorführung des von ihm gehaltenen Schienenfahrzeuges innerhalb einer Frist von acht Wochen aufzufordern, wenn Instandhaltungsmaßnahmen an dem Schienenfahrzeug gemäß der Instandhaltungsbestimmungen (Abs. 1 Z 1 bis 4) durchzuführen sind.
+
+## § 121
+<!-- {"label":"§ 121","id":"NOR40134609","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Zertifizierung des Instandhaltungssystems**
+§ 121. (1) Eine Instandhaltungsstelle für Güterwagen darf diese Tätigkeit nur ausüben, wenn sie über eine Instandhaltungsstellen-Bescheinigung, die von einer gemäß Akkreditierungsgesetz hiezu befugten Stelle auszustellen ist, verfügt, in der ausgewiesen ist, dass ihr Instandhaltungssystem für Güterwagen der von der Europäischen Kommission gemäß Artikel 14a Abs. 5 der Richtlinie 2004/49/EG erlassenen Maßnahme zur Einführung eines Zertifizierungssystems entspricht.
+(2) Eine von einer zur Durchführung von Zertifizierungen befugten Stelle mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder mit Sitz in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ausgestellte Instandhaltungsstellen-Bescheinigung, in der ausgewiesen ist, dass das Instandhaltungssystem für Güterwagen einer Instandhaltungsstelle der gemäß Artikel 14a Abs. 5 der Richtlinie 2004/49/EG erlassenen Maßnahme zur Einführung eines Zertifizierungssystems entspricht, ist einer von einer akkreditierten Stelle mit Sitz in Österreich ausgestellten gleichgehalten.
+(3) Eine Stelle (Abs. 1 und 2) hat der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH den Widerruf einer von ihr ausgestellten Instandhaltungsstellen-Bescheinigung unverzüglich bekannt zu geben. Scheint die davon betroffene Instandhaltungsstelle für Güterwagen in einem für ein Schienenfahrzeug angelegten Datensatz im Einstellungsregister auf, hat die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH die Halter, die diese Stelle mit der Instandhaltung von Güterwagen beauftragt haben, davon zu unterrichten. Ist die vom Widerruf einer Instandhaltungsstellen-Bescheinigung betroffene Instandhaltungsstelle für Güterwagen ein Eisenbahnverkehrsunternehmen oder ein Eisenbahninfrastrukturunternehmen, ist überdies die für die Ausstellung einer Sicherheitsbescheinigung – Teil A und einer Sicherheitsgenehmigung zuständige Behörde zu unterrichten.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR40134610","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
+
+**Sonderbestimmungen für Eisenbahnverkehrs- und Eisenbahninfrastrukturunternehmen**
+§ 122. (1) Ist eine vom Widerruf einer Instandhaltungsstellen-Bescheinigung betroffene Instandhaltungsstelle für Güterwagen ein Eisenbahnverkehrsunternehmen mit Sitz in Österreich, hat es einen Antrag auf Aktualisierung der Sicherheitsbescheinigung – Teil A beim Bundesminister für Verkehr, Innovation und Technologie einzubringen. Diesfalls ist eine neue Sicherheitsbescheinigung – Teil A mit aktualisiertem Inhalt auszustellen. Nach deren Zustellung hat das Eisenbahnverkehrsunternehmen die nicht mehr aktuelle Sicherheitsbescheinigung – Teil A unverzüglich abzuliefern.
+(2) Ist eine vom Widerruf einer Instandhaltungsstellen-Bescheinigung betroffene Instandhaltungsstelle für Güterwagen ein Eisenbahninfrastrukturunternehmen, hat es einen Antrag auf Aktualisierung der Sicherheitsgenehmigung bei der Behörde einzubringen. Diesfalls ist eine neue Sicherheitsgenehmigung mit aktualisiertem Inhalt auszustellen. Nach deren Zustellung hat das Eisenbahninfrastrukturunternehmen die nicht mehr aktuelle Sicherheitsgenehmigung unverzüglich abzuliefern.
 
 ## § 124
 <!-- {"label":"§ 124","id":"NOR40117201","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -2184,15 +2167,15 @@ zu enthalten.
 § 124. Ein Triebfahrzeugführer im Sinne dieses Gesetzesteiles ist, wer Inhaber einer gültigen Fahrerlaubnis ist.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40117202","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 125","id":"NOR40134611","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Anwendungsbereich**
-§ 125. (1) Eisenbahnen im Sinne dieses Gesetzesteiles sind solche, die zum österreichischen Hochgeschwindigkeitsbahnsystem oder zum konventionellen österreichischen Eisenbahnsystem gehören.
+§ 125. (1) Eisenbahnen im Sinne dieses Gesetzesteiles sind diejenigen inländischen Hauptbahnen, Nebenbahnen oder Teile derselben, die in der Kartendarstellung 3.17 des Anhanges 1 des Beschlusses Nr. 661/2010/EU ausgewiesen sind.
 (2) Dieser Gesetzesteil regelt die Berechtigung zum selbständigen Führen und Bedienen von Triebfahrzeugen durch Triebfahrzeugführer auf Eisenbahnen.
 (3) Dieser Gesetzesteil gilt nicht für das selbständige Führen und Bedienen eines Triebfahrzeuges innerhalb bestimmter, vom Eisenbahninfrastrukturunternehmen festgelegter lokaler und funktional getrennter Betriebsbereiche von Eisenbahnen, wenn das selbständige Führen und Bedienen des Triebfahrzeuges eisenbahnbetrieblichen Hilfstätigkeiten oder dem Verkehr von und zu Anschlussbahnen dient.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40117203","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 126","id":"NOR40134612","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Voraussetzungen zum Führen eines Triebfahrzeuges**
 § 126. (1) Ein Triebfahrzeug auf einer Eisenbahn darf nur selbständig führen und bedienen, wer
@@ -2206,7 +2189,7 @@ zu enthalten.
 - 4. Fahrten im Zuge der Auslieferung oder Vorführung von neuen Schienenfahrzeugen;
 - 5. Ausbildungs- und Prüffahrten;
 - 6. Fahrten zum Zwecke der Instandhaltung der Eisenbahn.
-(3) Wer Inhaber einer Fahrerlaubnis und einer Bescheinigung ist, in der ein Triebfahrzeug der Klasse B und eine Eisenbahn eingetragen sind, ist auch berechtigt, ein Triebfahrzeug der in seiner Bescheinigung eingetragenen Klasse B auf einer vernetzten Nebenbahn, die nicht zum österreichischen Hochgeschwindigkeitsbahnsystem oder zum konventionellen österreichischen Eisenbahnsystem gehört, selbständig zu führen und zu bedienen.
+(3) Wer Inhaber einer Fahrerlaubnis und einer Bescheinigung ist, in der ein Triebfahrzeug der Klasse B und eine Eisenbahn eingetragen sind, ist auch berechtigt, ein Triebfahrzeug der in seiner Bescheinigung eingetragenen Klasse B auf einer vernetzten Nebenbahn, die nicht in der Kartendarstellung 3.17 des Anhanges 1 des Beschlusses Nr. 661/2010/EU ausgewiesen ist, selbständig zu führen und zu bedienen, sofern er über die erforderliche Streckenkenntnis verfügt.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40117204","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -2421,7 +2404,7 @@ sachverständige Prüfer zu bestellen, die zuverlässig und für die jeweilige B
 (2) Das Entgelt, das für die Vermittlung der für den Erwerb einer Fahrerlaubnis oder der für den Erwerb einer Bescheinigung erforderlichen Kenntnisse und Fähigkeiten zu entrichten ist, ist nach dem Grundsatz eines angemessenen Kostenersatzes und branchenüblichen Entgeltes festzulegen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40117231","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 154","id":"NOR40134613","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Beschwerde an die Schienen-Control Kommission**
 § 154. (1) Wird jemandes Begehren auf Abschluss eines Vertrages zur Vermittlung der für die Erlangung einer Fahrerlaubnis oder für die Erlangung einer Bescheinigung notwendigen Kenntnisse und Fähigkeiten abgelehnt oder kommt eine Einigung mit dem Betreiber der Triebfahrzeugführer-Schulungseinrichtung längstens drei Monate ab Einlangen des Begehrens beim Betreiber der Triebfahrzeugführer-Schulungseinrichtung nicht zustande, kann der Begehrende Beschwerde an die Schienen-Control Kommission erheben. Die Beschwerde hat schriftlich zu erfolgen und einen Antrag auf Abschluss eines Vertrages zur Vermittlung der für die Erlangung einer Fahrerlaubnis oder der für die Erlangung einer Bescheinigung notwendigen Kenntnisse und Fähigkeiten samt Bezeichnung des wesentlichen Inhaltes des angestrebten Vertrages zu enthalten.
@@ -2430,7 +2413,7 @@ sachverständige Prüfer zu bestellen, die zuverlässig und für die jeweilige B
 (4) Die Schienen-Control Kommission darf die in den Unterlagen gemäß Abs. 3 enthaltenen Angaben nur für die Entscheidung über die Beschwerde verwenden.
 (5) Die Schienen-Control Kommission hat nach Anhörung des Betreibers der Triebfahrzeugführer-Schulungseinrichtung und des Beschwerdeführers nach Einlangen der Beschwerde mit Bescheid zu entscheiden.
 (6) Der Beschwerde ist bei Vorliegen der gesetzlichen Voraussetzungen für den begehrten Vertragsabschlusses stattzugeben; in diesem Fall hat der Zugang zur Triebfahrzeugführer-Schulungseinrichtung durch den die Beschwerde erledigenden Bescheid zu erfolgen, der den Abschluss eines schriftlichen Vertrages zur Vermittlung der für die Erlangung einer Fahrerlaubnis oder der Erlangung einer Bescheinigung notwendigen Kenntnisse und Fähigkeiten ersetzt; der Bescheid hat sämtliche Bedingungen im Hinblick auf die administrativen und finanziellen Modalitäten zu enthalten.
-(7) Ein gemäß Abs. 6 erlassener Bescheid steht einem zeitlich späteren Abschluss eines Vertrages zur Vermittlung der für die Erlangung einer Fahrerlaubnis oder der Erlangung einer Bescheinigung notwendigen Kenntnisse und Fähigkeiten nicht entgegen.
+(7) Ein gemäß Abs. 6 erlassener Bescheid steht einem zeitlich späteren Abschluss eines Vertrages zur Vermittlung der für die Erlangung einer Fahrerlaubnis oder die Erlangung einer Bescheinigung notwendigen Kenntnisse und Fähigkeiten nicht entgegen.
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR40117232","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -2449,14 +2432,14 @@ sachverständige Prüfer zu bestellen, die zuverlässig und für die jeweilige B
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH Weisungen zur Errichtung, Führung und regelmäßigen Aktualisierung des Fahrerlaubnis-Registers erteilen.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR40117234","since":"2011-11-01","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 157","id":"NOR40134614","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Inhalt**
-§ 157. (1) Das Fahrerlaubnis-Registers hat zumindest alle in der jeweiligen Fahrerlaubnis enthaltenen Daten und Angaben über die gemäß § 139 durchgeführten Überprüfungen zu beinhalten. Jedem Triebfahrzeugführer ist eine nationale Kennnummer zuzuweisen. Darüber hinaus haben die Eckdaten des Fahrerlaubnis-Registers, wie etwa die zu registrierenden Daten, das Format dieser Daten und das Datenaustauschprotokoll, die Zugriffsrechte, die Dauer der Speicherung der Daten und das einzuhaltende Verfahren im Falle einer Insolvenz, der Festlegung der Kommission gemäß Art. 22 Abs. 4 der Richtlinie 2007/59/EG zu entsprechen.
+§ 157. (1) Das Fahrerlaubnis-Register hat zumindest alle in der jeweiligen Fahrerlaubnis enthaltenen Daten und Angaben über die gemäß § 139 durchgeführten Überprüfungen zu beinhalten. Jedem Triebfahrzeugführer ist eine nationale Kennnummer zuzuweisen. Darüber hinaus haben die Eckdaten des Fahrerlaubnis-Registers, wie etwa die zu registrierenden Daten, das Format dieser Daten und das Datenaustauschprotokoll, die Zugriffsrechte, die Dauer der Speicherung der Daten und das einzuhaltende Verfahren im Falle einer Insolvenz, der Festlegung der Kommission gemäß Art. 22 Abs. 4 der Richtlinie 2007/59/EG zu entsprechen.
 (2) Das gemäß § 130 Abs. 2 zuständige Eisenbahnunternehmen hat der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH unverzüglich eine Kopie einer ausgestellten, in ihren Einzelangaben aktualisierten, erneuerten oder duplizierten Fahrerlaubnis zur Eintragung in das Fahrerlaubnis-Register vorzulegen.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40117235","since":"2011-11-01","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 158","id":"NOR40134615","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Auskunft über Daten und Angaben**
 § 158. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat Vorkehrungen zu treffen, dass auf begründete schriftliche Anfrage
@@ -2465,7 +2448,7 @@ sachverständige Prüfer zu bestellen, die zuverlässig und für die jeweilige B
 - 3. den für das Triebfahrzeugführerwesen in anderen Mitgliedstaaten der Europäischen Union oder in den anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum zuständigen Behörden, wenn der Inhaber einer Fahrerlaubnis in diesen Staaten als Triebfahrzeugführer eingesetzt wird oder eingesetzt werden soll, im Hinblick auf dessen Person,
 - 4. der Europäischen Eisenbahnagentur, wenn die Auskunftserteilung zum Zwecke der Untersuchung, wie sich die Umsetzung der Richtlinie 2007/59/EG in der Praxis auswirkt, erforderlich ist,
 - 5. dem Arbeitgeber von Triebfahrzeugführern im Hinblick auf die von ihm eingesetzten Triebfahrzeugführer,
-- 6. der Schienen-Control GmbH, wenn dies für die Entscheidung einer Beschwerde, mit der die Zuweisung einer Zugtrasse begehrt wird, erforderlich ist,
+- 6. der Schienen-Control GmbH und der Schienen-Control Kommission, wenn dies für die Entscheidung einer Beschwerde, mit der die Zuweisung einer Zugtrasse begehrt wird, erforderlich ist,
 - 7. Eisenbahninfrastrukturunternehmen, wenn der Inhaber einer Fahrerlaubnis auf deren Eisenbahnen als Triebfahrzeugführer eingesetzt wird oder eingesetzt werden soll, im Hinblick auf dessen Person, oder
 - 8. der Unfalluntersuchungsstelle, wenn dies zur Untersuchung von Vorfällen erforderlich ist, im Hinblick auf die an den Vorfällen beteiligten Triebfahrzeugführer,
 schriftlich Auskunft über die im Fahrerlaubnis-Register enthaltenen Daten und Angaben erteilt wird.
@@ -2485,20 +2468,20 @@ schriftlich Auskunft über die im Fahrerlaubnis-Register enthaltenen Daten und A
 § 160. Das Bescheinigungs-Register hat alle in der jeweiligen Bescheinigung enthaltenen Daten und Angaben zur Überprüfung, ob Inhaber einer Bescheinigung noch über die notwendigen schienenfahrzeugbezogenen und schienenbahnbezogenen Fachkenntnisse verfügen, zu beinhalten. Darüber hinaus haben die Eckdaten des Bescheinigungs-Registers, wie etwa die zu registrierenden Daten, das Format dieser Daten und das Datenaustauschprotokoll, die Zugriffsrechte, die Dauer der Speicherung der Daten und das einzuhaltende Verfahren im Falle einer Insolvenz, der Festlegung der Kommission gemäß Art. 22 Abs. 4 der Richtlinie 2007/59/EG zu entsprechen.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40117238","since":"2011-11-01","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 161","id":"NOR40134616","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Auskunft über Daten und Angaben**
 § 161. Wer ein Bescheinigungs-Register führt, hat Vorkehrungen zu treffen, dass auf begründete schriftliche Anfrage
 - 1. dem Bundesminister für Verkehr, Innovation und Technologie und dem Landeshauptmann, wenn dies zur Wahrnehmung ihrer Aufgaben nach dem Eisenbahngesetz 1957 erforderlich ist,
 - 2. einem Triebfahrzeugführer im Hinblick auf seine Person,
 - 3. den für das Triebfahrzeugführerwesen in anderen Mitgliedstaaten der Europäischen Union oder in den anderen Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum zuständigen Behörden, wenn ein Triebfahrzeugführer in ihrem Hoheitsgebiet als Triebfahrzeugführer eingesetzt wird oder eingesetzt werden soll, im Hinblick auf dessen Person,
-- 4. der Schienen-Control GmbH, wenn dies für die Entscheidung einer Beschwerde, mit der die Zuweisung einer Zugtrasse begehrt wird, erforderlich ist,
+- 4. der Schienen-Control GmbH und der Schienen-Control Kommission, wenn dies für die Entscheidung einer Beschwerde, mit der die Zuweisung einer Zugtrasse begehrt wird, erforderlich ist,
 - 5. Eisenbahninfrastrukturunternehmen, wenn ein Triebfahrzeugführer auf deren Eisenbahnen als Triebfahrzeugführer eingesetzt wird oder eingesetzt werden soll, im Hinblick auf dessen Person, oder
 - 6. der Unfalluntersuchungsstelle, wenn dies zur Untersuchung von Vorfällen erforderlich ist, im Hinblick auf die an den Vorfällen beteiligten Triebfahrzeugführer,
 schriftliche Auskunft über die im Bescheinigungs-Register enthaltenen Daten und Angaben erteilt wird.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40117181","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 162","id":"NOR40134617","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **10. Teil**
 **Schlussbestimmungen**
@@ -2511,23 +2494,22 @@ schriftliche Auskunft über die im Bescheinigungs-Register enthaltenen Daten und
 - 3. entgegen § 22 Abs. 5 die zur Berechnung der Beförderungspreise notwendigen Angaben sowie die wesentlichen Bestimmungen der Beförderungsbedingungen nicht durch Aushang an geeigneter Stelle bekannt macht,
 - 4. entgegen § 25 ohne die erforderliche Genehmigung eine öffentliche Eisenbahn oder Teile einer öffentlichen Eisenbahn veräußert oder verpachtet sowie den ganzen oder einen Teil des Betriebes einer öffentlichen Eisenbahn oder von Teilen einer öffentlichen Eisenbahn sonst überlässt oder die Abwicklung des Verkehrs auf einer öffentlichen Eisenbahn oder auf Teilen einer öffentlichen Eisenbahn sonst überlässt,
 - 5. entgegen § 26 der Behörde keine erforderlichen Auskünfte erteilt, den Behördenorganen nicht alle geschäftlichen Aufzeichnungen, Bücher und sonstige Belege zur Einsicht und Prüfung vorlegt oder über den Geschäftsbetrieb nicht so Buch führt, dass die Behörde jederzeit die für die Wahrnehmung ihrer Aufgaben erforderlichen Feststellungen treffen kann,
-- 6. entgegen § 37c Abs. 3 eine Sicherheitsbescheinigung Teil A und
-B oder eine Sicherheitsbescheinigung Teil B nicht unaufgefordert der Behörde zurückstellt,
+- 6. entgegen § 37c Abs. 3 eine Sicherheitsbescheinigung – Teil A oder eine Sicherheitsbescheinigung – Teil B nicht unaufgefordert der Behörde zurückstellt,
 - 7. entgegen § 38c Abs. 2 eine Sicherheitsgenehmigung nicht unaufgefordert der Behörde zurückstellt, oder
 - 8. gegen die Bestimmungen der gemäß § 19 Abs. 4 und 5 sowie § 47c erlassenen Verordnungen zuwider handelt.
-(3) Zuwiderhandlungen gegen die auf Grund dieses Bundesgesetzes erlassenen Vorschriften über das Verhalten bei Annäherung an schienengleiche Eisenbahnübergänge und bei Übersetzung solcher Übergänge sowie über die Beachtung der den schienengleichen Eisenbahnübergang sichernden Verkehrszeichen sind mit einer Geldstrafe bis zu 726 Euro zu bestrafen. Ist eine Person bereits einmal wegen einer derartigen Zuwiderhandlung bestraft worden, so kann an Stelle der Geldstrafe eine Arreststrafe bis zu zwei Wochen verhängt werden; ist eine solche Person bereits zweimal bestraft worden, so können Geld- und Arreststrafe auch nebeneinander verhängt werden. Die Verhängung einer Arreststrafe ist in diesen Fällen aber nur zulässig, wenn es ihrer bedarf, um die betreffende Person von weiteren Verwaltungsübertretungen der gleichen Art abzuhalten.
+(3) Zuwiderhandlungen gegen die auf Grund dieses Bundesgesetzes erlassenen Vorschriften über das Verhalten bei Annäherung an schienengleiche Eisenbahnübergänge und bei Übersetzung solcher Übergänge sowie über die Beachtung der den schienengleichen Eisenbahnübergang sichernden Verkehrszeichen sind mit einer Geldstrafe bis zu 726 Euro zu bestrafen. Ist eine Person bereits einmal wegen einer derartigen Zuwiderhandlung bestraft worden, so kann an Stelle der Geldstrafe eine Freiheitsstrafe bis zu zwei Wochen verhängt werden; ist eine solche Person bereits zweimal bestraft worden, so können die Geldstrafe und die Freiheitsstrafe auch nebeneinander verhängt werden. Die Verhängung einer Freiheitsstrafe ist in diesen Fällen aber nur zulässig, wenn es ihrer bedarf, um die betreffende Person von weiteren Verwaltungsübertretungen der gleichen Art abzuhalten.
 (4) Zuwiderhandlungen gegen Vorschriften gemäß Abs. 3, die sich ausschließlich auf im Verlaufe von Straßen mit öffentlichem Verkehr (§ 1 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159) angelegte schienengleiche Bahnübergänge beziehen, sind im örtlichen Wirkungsbereich einer Bundespolizeidirektion von dieser zu bestrafen.
 (5) Eine Verwaltungsübertretung liegt nicht vor:
 - 1. wenn durch die Tat Sachschaden an Sicherungseinrichtungen oder Verkehrszeichen an schienengleichen Bahnübergängen entstanden ist, sofern die nächste Bahndienststelle oder die nächste Polizeidienststelle hievon ohne unnötigen Aufschub und unter Bekanntgabe der Identität der Beteiligten verständigt wurde;
 - 2. wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
-(6) Die Bundespolizeidirektion und die Organe der Bundespolizei haben an der Vollziehung der §§ 43 Abs. 1, 46, 47 Abs. 1, 47a und 47b sowie der auf Grund der §§ 47c und 49 durch Verordnung erlassenen Vorschriften und des Art. IX Abs. 1 Z 5 EGVG mitzuwirken durch
+(6) Die Bundespolizeidirektion und die Organe der Bundespolizei haben an der Vollziehung der §§ 43 Abs. 1, 46, 47 Abs. 1, 47a und 47b sowie der auf Grund des § 49 durch Verordnung erlassenen Vorschriften und des Art. III Abs. 1 Z 2 des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen 2008 (EGVG), BGBl. I Nr. 87 mitzuwirken durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen;
-- 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind, wie insbesondere die Festnahme und Vorführung von auf frischer Tat betretenen Personen (§ 45 Abs. 3, §§ 35 und 36 VStG), die Festsetzung und Einhebung einer vorläufigen Sicherheit (§ 37a VStG) und die Erstattung von Anzeigen;
+- 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind, wie insbesondere die Festnahme und Vorführung von auf frischer Tat betretenen Personen (§ 30 Abs. 3, §§ 35 und 36 VStG), die Festsetzung und Einhebung einer vorläufigen Sicherheit (§ 37a VStG) und die Erstattung von Anzeigen;
 - 3. die Ahndung von Verwaltungsübertretungen, die in einem Zuwiderhandeln gegen Bestimmungen einer gemäß § 49 Abs. 3 erlassenen Verordnung bestehen, mit Organstrafverfügungen bis zu einem Höchstbetrag von 70 Euro, und die Ahndung sonstiger Verwaltungsübertretungen mit Organstrafverfügungen bis zu einem Höchstbetrag von 36 Euro (§ 50 VStG).
 50 vH der Strafgelder aus jenen Verwaltungsübertretungen, die von Organen der Bundespolizei wahrgenommen werden, fließen der Gebietskörperschaft zu, die den Aufwand für diese Organe zu tragen hat. 20 vH der Strafgelder aus Verwaltungsübertretungen gemäß Abs. 3, die durch eingerichtete bildverarbeitende technische Einrichtungen (§ 50) festgestellt worden sind, fließen dem Eisenbahnunternehmen zu.
 
 ## § 163
-<!-- {"label":"§ 163","id":"NOR40117182","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 163","id":"NOR40134618","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 § 163. Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer
 - 1. eine öffentliche Eisenbahn ohne die erforderliche Konzession oder eine nicht-öffentliche Eisenbahn ohne die erforderliche Genehmigung baut oder betreibt,
@@ -2544,12 +2526,12 @@ B oder eine Sicherheitsbescheinigung Teil B nicht unaufgefordert der Behörde zu
 - 12. ein Schienenfahrzeug entgegen § 32c zu Beförderungen im allgemeinen Personen-, Gepäck- oder Reiseverkehr in Betrieb nimmt,
 - 13. ein Schienenfahrzeug ohne die hiefür erforderliche Betriebsbewilligung in Betrieb nimmt,
 - 14. ein Schienenfahrzeug auf solchen Eisenbahnen in Betrieb nimmt, die nicht von der Bauartgenehmigung erfasst sind,
-- 15. entgegen § 37 ohne Sicherheitsbescheinigung Teil A und B oder ohne Sicherheitsbescheinigung Teil B Zugang auf Hauptbahnen oder vernetzten Nebenbahnen ausübt;
+- 15. entgegen § 37 ohne Sicherheitsbescheinigung – Teil A oder ohne Sicherheitsbescheinigung – Teil B Zugang auf Hauptbahnen oder vernetzten Nebenbahnen ausübt;
 - 16. der Meldepflicht gemäß § 37c Abs. 2 nicht nachkommt, oder
 - 17. entgegen § 38 ohne Sicherheitsgenehmigung Hauptbahnen oder vernetzte Nebenbahnen betreibt oder zum Betrieb solcher Eisenbahnen Schienenfahrzeuge betreibt.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40117183","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 164","id":"NOR40134619","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 § 164. (1) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen, sonstiges Eisenbahnunternehmen oder Zuweisungsstelle
 - 1. gegen die im § 74a vorgesehene Verpflichtung zur Auskunft, Einschau, Vorlage oder Unterrichtung verstößt oder
@@ -2559,13 +2541,12 @@ B oder eine Sicherheitsbescheinigung Teil B nicht unaufgefordert der Behörde zu
 (4) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als Eisenbahninfrastrukturunternehmen
 - 1. entgegen § 59 Abs. 1 der Verpflichtung zur Erstellung von Schienennetz-Nutzungsbedingungen nicht nachkommt,
 - 2. entgegen § 59 Abs. 2 die Schienennetz-Nutzungsbedingungen oder deren Änderungen nicht unentgeltlich im Internet bereitstellt oder die Schienennetz-Nutzungsbedingungen oder deren Änderungen nicht innerhalb eines Monats ab Erstellung oder Änderung derselben der Schienen-Control GmbH vorlegt,
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 125/2006)
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 125/2006)
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 125/2006)
 - 5. entgegen § 62 Abs. 3 die Funktion einer Zuweisungsstelle ausübt oder überträgt,
 - 6. entgegen § 65c Abs. 2 die Kapazitätsanalyse nicht durchführt, oder
 - 7. entgegen § 65e Abs. 1 dem Bundesminister für Verkehr, Innovation und Technologie keinen Plan zur Erhöhung der Fahrwegkapazität zur Kenntnisnahme vorlegt.
 (5) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als Eisenbahnverkehrsunternehmen
-- 1. entgegen § 59a Abs. 2 die allgemeinen Geschäftsbedingungen oder deren Änderungen nicht unentgeltlich im Internet bereitstellt oder allgemeinen Geschäftsbedingungen oder deren Änderungen nicht innerhalb eines Monats ab Erstellung oder Änderung derselben der Schienen-Control GmbH vorlegt,
+- 1. entgegen § 59a Abs. 2 die allgemeinen Geschäftsbedingungen oder deren Änderungen nicht unentgeltlich im Internet bereitstellt oder die allgemeinen Geschäftsbedingungen oder deren Änderungen nicht innerhalb eines Monats ab Erstellung oder Änderung derselben der Schienen-Control GmbH vorlegt,
 - 2. entgegen § 63 Abs. 2 zugewiesene Zugtrassen überträgt oder auf einer zugewiesenen Zugtrasse eine andere Art von Eisenbahnverkehrsleistung erbringt als die, für die ihm von der Zuweisungsstelle diese Zugtrasse zugewiesen worden ist, oder
 - 3. der Vorlagepflicht nach § 73a Abs. 2 nicht nachkommt.
 (6) Eine Verwaltungsübertretung begeht und ist vom Bundesminister für Verkehr, Innovation und Technologie mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer als Zuweisungsstelle
@@ -2578,15 +2559,19 @@ B oder eine Sicherheitsbescheinigung Teil B nicht unaufgefordert der Behörde zu
 - 3. als Eisenbahnverkehrsunternehmen trotz Vorliegens eines gültigen Vertrages oder eines rechtskräftigen Bescheides nach § 73 Abs. 5 faktisch die Zurverfügungstellung von Serviceleistungen und der Zusatzleistung Durchführung von Verschubbetrieb verhindert.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40117184","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 165","id":"NOR40134620","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
-§ 165. (1) Eine Verwaltungsübertretung begeht und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen, wer
-- 1. entgegen § 94 Abs. 1 oder § 113 Abs. 1 eine Interoperabilitätskomponente in Verkehr bringt,
-- 2. einer Verordnung nach § 94 Abs. 2 oder § 113 Abs. 2 zuwider handelt, oder
-- 3. entgegen § 94 Abs. 5 oder § 113 Abs. 5 den Organen der Bezirksverwaltungsbehörde den Zutritt zu den Geschäfts- und Betriebsräumen oder den dem Geschäft und Betrieb dienenden Grundstücken verweigert.
-(2) Eine Verwaltungsübertretung begeht und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 000 Euro, im Wiederholungsfall bis zu 10 000 Euro zu bestrafen, wer
-- 1. entgegen § 122 kein dieser Bestimmung entsprechendes Infrastruktur- oder Schienenfahrzeugregister erstellt, veröffentlicht oder jährlich aktualisiert, oder
-- 2. entgegen § 123 der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH ein dem § 122 entsprechendes Infrastruktur- oder Schienenfahrzeugregister oder dessen jährlich vorzunehmende Aktualisierung nicht in zweifacher Ausfertigung vorlegt.
+§ 165. Eine Verwaltungsübertretung begeht und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 000 Euro zu bestrafen, wer
+- 1. entgegen § 96 Abs. 1 eine Interoperabilitätskomponente in Verkehr bringt,
+- 2. einer Verordnung nach § 96 Abs. 2 zuwider handelt,
+- 3. entgegen § 96 Abs. 5 den Organen der Bezirksverwaltungsbehörde den Zutritt zu den Geschäfts- und Betriebsräumen oder den dem Geschäft und Betrieb dienenden Grundstücken verweigert,
+- 4. entgegen § 103 Abs. 1 ein Teilsystem betreibt,
+- 5. entgegen § 108 Abs. 1 nicht für die Anbringung einer europäischen Fahrzeugnummer auf einem Schienenfahrzeug sorgt;
+- 6. entgegen § 109 Abs. 1 nicht für die vorgeschriebenen Eintragungen in das Einstellungsregister sorgt,
+- 7. entgegen § 110 Abs. 1 kein Infrastrukturregister erstellt,
+- 8. entgegen § 118 keine Instandhaltungsstelle für ein Schienenfahrzeug zuständig macht,
+- 9. entgegen § 120 Abs. 2 ein Schienenfahrzeug nicht der Instandhaltungsstelle vorführt, oder
+- 10. entgegen § 121 Abs. 1 die Tätigkeit einer Instandhaltungsstelle ausübt.
 
 ## § 166
 <!-- {"label":"§ 166","id":"NOR40117239","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -2621,25 +2606,23 @@ B oder eine Sicherheitsbescheinigung Teil B nicht unaufgefordert der Behörde zu
 § 169. Die Aufgaben und Befugnisse des Verkehrs-Arbeitsinspektorates nach dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, insbesondere die Überwachung der Einhaltung der zum Schutz der Arbeitnehmer erlassenen Rechtsvorschriften und behördlichen Verfügungen, erstrecken sich auch auf Zugangsberechtigte mit Sitz im Ausland, insoweit Tätigkeiten nach diesem Bundesgesetz in Österreich ausgeübt werden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40117187","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 170","id":"NOR40134621","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
 § 170. Durch dieses Bundesgesetz werden folgende Rechtsakte der Europäischen Gemeinschaft umgesetzt:
-- 1. Richtlinie 91/440/EWG zur Entwicklung der Eisenbahnunternehmen der Gemeinschaft, ABl. Nr. L 237 vom 24.08.1991 S. 25, zuletzt geändert durch die Richtlinie 2007/58/EG, ABl. Nr. L 315 vom 3.12.2007 S 44;
-- 2. Richtlinie 95/18/EG über die Erteilung von Genehmigungen an Eisenbahnunternehmen, ABl. Nr. L 143 vom 27.06.1995 S 70, zuletzt geändert durch die Richtlinie 2004/49/EG, ABl. Nr. L 164 vom 30.04.2004 S. 44;
-- 3. Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur, ABl. Nr. L 75 vom 15.03.2001 S. 29 in der Fassung der Richtlinie 2007/58/EG, ABl. Nr. L 315 vom 3.12.2007 S 44;
-- 4. Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems, ABl. Nr. L 235 vom 17.09.1996 S. 06 in der Fassung der Richtlinie 2004/50/EG, ABl. Nr. L 164 vom 30.04.2006 S. 114;
-- 5. Richtlinie 2001/16/EG über die Interoperabilität des konventionellen Eisenbahnsystems, ABl. Nr. L 110 vom 20.04.2001 S. 01 in der Fassung der Richtlinie 2004/50/EG, ABl. Nr. L 164 vom 30.04.2006 S. 114;
-- 6. Richtlinie 2004/49/EG über Eisenbahnsicherheit in der Gemeinschaft und zur Änderung der Richtlinie 95/18/EG des Rates über die Erteilung von Genehmigungen an Eisenbahnunternehmen und der Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur und die Sicherheitsbescheinigung, ABl. Nr. L 164 vom 30.04.2004 S. 44;
-- 7. Richtlinie 2007/59/EG über die Zertifizierung von Triebfahrzeugführern, die Züge und Lokomotiven im Eisenbahnsystem in der Gemeinschaft führen, ABl. Nr. L 315 vom 3.12.2007 S. 51.
+- 1. Richtlinie 91/440/EWG zur Entwicklung der Eisenbahnunternehmen der Gemeinschaft, ABl. Nr. L 237 vom 24.08.1991 S. 25, zuletzt geändert durch die Richtlinie 2007/58/EG, ABl. Nr. L 315 vom 3.12.2007 S. 44;
+- 2. Richtlinie 95/18/EG über die Erteilung von Genehmigungen an Eisenbahnunternehmen, ABl. Nr. L 143 vom 27.06.1995 S. 70, zuletzt geändert durch die Richtlinie 2004/49/EG, ABl. Nr. L 164 vom 30.04.2004 S. 44;
+- 3. Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur, ABl. Nr. L 75 vom 15.03.2001 S. 29, zuletzt geändert durch die Richtlinie 2007/58/EG, ABl. Nr. L 315 vom 3.12.2007 S. 44;
+- 4. Richtlinie 2008/57/EG über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft, ABl. Nr. L 191 vom 18.07.2008 S. 01, zuletzt geändert durch die Richtlinie 2011/18/EU zur Änderung der Anhänge II, V und VI der Richtlinie 2008/57/EG über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft, ABl. Nr. L 57 vom 2.03.2011 S. 21;
+- 5. Richtlinie 2004/49/EG über Eisenbahnsicherheit in der Gemeinschaft und zur Änderung der Richtlinie 95/18/EG des Rates über die Erteilung von Genehmigungen an Eisenbahnunternehmen und der Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazität der Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur und die Sicherheitsbescheinigung, ABl. Nr. L 164 vom 30.04.2004 S. 44, zuletzt geändert durch die Richtlinie 2009/149/EG, ABl. Nr. L 313 vom 28.11.2009 S. 65;
+- 6. Richtlinie 2007/59/EG über die Zertifizierung von Triebfahrzeugführern, die Züge und Lokomotiven im Eisenbahnsystem in der Gemeinschaft führen, ABl. Nr. L 315 vom 3.12.2007 S. 51;
+- 7. Richtlinie 96/82/EG zur Beherrschung von Gefahren mit gefährlichen Stoffen, ABl. Nr. L 10 vom 14. Jänner 1997 S. 13, zuletzt geändert durch die Richtlinie 2003/105/EG, ABl. Nr. L 345 vom 31.12.2003 S. 97.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40117188","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 171","id":"NOR40134622","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Verweisungen**
-§ 171. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, ist die Verweisung auf die jeweils geltende Fassung zu verstehen.
-(2) Soweit in diesem Bundesgesetz auf die Anhänge der Richtlinie 96/48/EG über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems verwiesen wird, sind diese in der Fassung der Richtlinie 2004/50/EG anzuwenden.
-(3) Soweit in diesem Bundesgesetz auf die Anhänge der Richtlinie 2001/16/EG über die Interoperabilität des konventionellen Eisenbahnsystems verwiesen wird, sind diese in der Fassung der Richtlinie 2004/50/EG anzuwenden.
+§ 171. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, ist die Verweisung auf die jeweils geltende Fassung zu verstehen.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR40117189","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
@@ -2676,19 +2659,19 @@ B oder eine Sicherheitsbescheinigung Teil B nicht unaufgefordert der Behörde zu
 (11) (Anm.: aufgehoben durch BGBl. I Nr. 125/2006)
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40117192","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 175","id":"NOR40134623","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->
 
 **Übergangsbestimmungen zum Bundesgesetz BGBl. I Nr. 125/2006**
 § 175. (1) Zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 zum Bau und zum Betrieb einer nicht-öffentlichen Eisenbahn erteilte Genehmigungen berechtigen weiterhin zur Erbringung von Eisenbahnverkehrsleistungen auf den in der Genehmigung ausgewiesenen Eisenbahnen.
-(2) § 57 Z 4 ist auf Eisenbahnverkehrsunternehmen mit dem Sitz in der Schweizerischen Eidgenossenschaft, deren Tätigkeit nicht ausschließlich auf den Stadt-, Vorort- oder Regionalverkehr beschränkt ist, nur in dem Ausmaß anzuwenden, in dem die Gegenseitigkeit gewährleistet ist. Besteht keine Gegenseitigkeit, so ist Zugang zu Haupt- und vernetzten Nebenbahnen Eisenbahnverkehrsunternehmen mit Sitz in der Schweizerischen Eidgenossenschaft nur
+(2) § 57 Z 3 ist auf Eisenbahnverkehrsunternehmen mit dem Sitz in der Schweizerischen Eidgenossenschaft, deren Tätigkeit nicht ausschließlich auf den Stadt-, Vorort- oder Regionalverkehr beschränkt ist, nur in dem Ausmaß anzuwenden, in dem die Gegenseitigkeit gewährleistet ist. Besteht keine Gegenseitigkeit, so ist Zugang zu Haupt- und vernetzten Nebenbahnen Eisenbahnverkehrsunternehmen mit Sitz in der Schweizerischen Eidgenossenschaft nur
 - 1. für die Erbringung von Eisenbahnverkehrsleistungen im grenzüberschreitenden kombinierten Güterverkehr und
 - 2. für die Erbringung sonstiger grenzüberschreitender Eisenbahnverkehrsleistungen im Güterverkehr
 diskriminierungsfrei einzuräumen.
 (3) § 58 ist auf Eisenbahnverkehrsunternehmen mit Sitz in der Schweizerischen Eidgenossenschaft, deren Tätigkeit nicht ausschließlich auf den Stadt-, Vorort- oder Regionalverkehr beschränkt ist, nur in dem Ausmaß anzuwenden, im dem Gegenseitigkeit gewährleistet ist.
-(4) Bis zum Ablauf des 31. Dezember 2006 ist § 57 Z 4 mit der Maßgabe anzuwenden, dass Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft nur für die Erbringung grenzüberschreitender Eisenbahnverkehrsleistungen im Güterverkehr zugangsberechtigt sind.
-(5) Die vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 von Eisenbahninfrastrukturunternehmen für Eisenbahnverkehrsunternehmen mit Sitz in Österreich unbefristet oder mit einer über den Ablauf des 31. Dezember 2010 hinaus gehenden Befristung ausgestellten Sicherheitsbescheinigungen gelten, so sie nicht vorher entzogen werden, bis zum Ablauf des 31. Dezember 2010 als Sicherheitsbescheinigungen Teil A und B. Die vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 von Eisenbahninfrastrukturunternehmen für Eisenbahnverkehrsunternehmen mit Sitz in Österreich mit einer nicht über den Ablauf des 31. Dezember 2010 hinaus gehenden Befristung ausgestellten Sicherheitsbescheinigungen gelten, so sie nicht vorher entzogen werden, bis zum Ablauf dieser Befristung als Sicherheitsbescheinigungen Teil A und B. Wenn sechs Monate vor Ablauf der Befristung der Sicherheitsbescheinigung ein Antrag auf Ausstellung einer Sicherheitsbescheinigung Teil A und B beim Bundesminister für Verkehr, Innovation und Technologie eingebracht wurde, gelten solche Sicherheitsbescheinigungen, so sie nicht vorher entzogen werden, solange über die Befristung hinaus, längstens jedoch bis zum Ablauf des 31. Dezember 2010, als Sicherheitsbescheinigungen Teil A und B, als über diesen Antrag nicht entschieden wurde.
-(6) Die vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 von Eisenbahninfrastrukturunternehmen für Eisenbahnverkehrsunternehmen mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft ausgestellten Sicherheitsbescheinigungen gelten, so sie nicht vorher entzogen werden, bis zum Ablauf ihrer Befristung, längstens jedoch bis zum Ablauf des 31. Dezember 2010, als Sicherheitsbescheinigung Teil B. Die vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 für solche Eisenbahnverkehrsunternehmen in ihrem Sitzstaat ausgestellten Sicherheitsbescheinigungen gelten, so sie nicht vorher entzogen werden, bis zum Ablauf ihrer Befristung, längstens jedoch bis zum Ablauf des 31. Dezember 2010, im Übrigen als Nachweis einer Sicherheitsbescheinigung Teil A und B.
-(7) Bis zum Ablauf des 30. Juni 2008 gelten für die Inbetriebnahme von Hauptbahnen und vernetzten Nebenbahnen sowie deren Änderungen erteilte Betriebsbewilligungen als Sicherheitsgenehmigung im Sinne des § 38.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 124/2011)
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 124/2011)
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 124/2011)
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 124/2011)
 (8) Die vor Ablauf des Tages der Kundmachung des Bundesgesetzes 125/2006 und im Übergangszeitraum gemäß Abs. 14 für Hochbauten oder Kunstbauten erteilte Genehmigungen nach § 36 Abs. 2 in der Fassung vor dem In-Kraft-Treten des § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2006 gelten als erteilte eisenbahnrechtliche Baugenehmigungen.
 (9) Die vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 und im Übergangszeitraum gemäß Abs. 14 im Einzelfall für eisenbahnsicherungstechnische Einrichtungen erteilten Genehmigungen nach § 36 Abs. 3 in der bisher geltenden Fassung gelten als erteilte eisenbahnrechtliche Baugenehmigungen und auf Grund von Typenplänen für eisenbahnsicherungstechnische Einrichtungen erteilten Genehmigungen gemäß § 36 Abs. 3 in der bisher geltenden Fassung gelten als erteilte Bauartgenehmigungen.
 (10) Die vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 für Schienenfahrzeuge erteilten Genehmigungen nach § 36 Abs. 3 in der bisher geltenden Fassung gelten als erteilte Bauartgenehmigungen.
@@ -2705,7 +2688,7 @@ diskriminierungsfrei einzuräumen.
 (18) § 36 Abs. 1 ist auch auf solche vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 durchgeführten Bauten, Veränderungen und Abtragungen anzuwenden, für die zum Zeitpunkt ihrer Durchführung entgegen den Bestimmungen dieses Bundesgesetzes keine eisenbahnrechtliche Baugenehmigung erteilt worden ist, auch wenn sie nicht unter der Leitung einer im Verzeichnis gemäß § 40 geführten Person ausgeführt worden sind.
 (19) Die mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 125/2006 von der Behörde gemäß § 43 Abs. 7 in der bisher geltenden Fassung festgelegten Benützungsbewilligungen oder Bedingungen gelten als vom Eisenbahnunternehmen vorgeschriebene Bedingungen.
 (20) Ergebnisse einer Interessentensuche für den Weiterbetrieb einer Eisenbahn oder eines Streckenteiles derselben, die vor Ablauf des 31. Mai 2008 vorliegen, können bei einer Antragstellung nach diesem Zeitpunkt zum Beleg der Erfolglosigkeit der Bemühungen herangezogen werden.
-(21) Bis zum In-Kraft-Treten der §§ 28 und 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2006 ist § 29 in der Fassung vor dem In-Kraft-Treten dieser beiden Paragraphen anzuwenden.
+(21) (Anm.: aufgehoben durch BGBl. I Nr. 124/2011)
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR40117241","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
