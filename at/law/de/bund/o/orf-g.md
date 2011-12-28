@@ -1254,7 +1254,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (6) Soweit in diesem Bundesgesetz nicht Anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr. 314/1981, und das E-Commerce-Gesetz, BGBl. I Nr. 152/2001, sowie die Werbebestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, des Medizinproduktegesetzes, BGBl. Nr. 657/1996, und die in den Rechtsvorschriften für die Ausübung von Gesundheitsberufen bestehenden Werbebeschränkungen unberührt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40119482","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 49","id":"NOR40134285","since":"2011-12-28","amended_by":"BGBl. I Nr. 126/2011"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1266,6 +1266,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (7) §§ 1, 3, 9, 9b, 15, 20, 21, 26, 28, 39, 40 und 43 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2007 treten mit 1. August 2007 in Kraft.
 (8) § 32 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 tritt mit 1. Jänner 2008 in Kraft.
 (9) §§ 1 bis 21, 23, 26, 28, 30 bis 31, 31b bis 40 und 47 bis 50 samt Abschnittsbezeichnungen, Abschnittsüberschriften, Paragraphenbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft. § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 findet nur auf Sendungen Anwendung, die nach dem 19. Dezember 2009 produziert wurden. Die Bestimmung des § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 tritt mit 1. Jänner 2012 in Kraft.
+(10) § 31 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2011 tritt am 1.1.2012 in Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40119521","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
