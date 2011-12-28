@@ -2732,6 +2732,12 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 228. (1) Die §§ 7 Abs. 2 Z 2 und Abs. 3, 19 Abs. 4, 22a Abs. 1 und 3, 26c, 55 Abs. 3, 65a Abs. 5, 70a Abs. 3 und 133 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit 1. Jänner 2011 in Kraft.
 (2) Für Entsendungen ab 1. Jänner 2011 bis 30. Juni 2011 ist § 133 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2009 anzuwenden.
 
+## § 229
+<!-- {"label":"§ 229","id":"NOR40134488","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 122/2011 (38. Novelle)**
+§ 229. Die §§ 22b Abs. 1, 27a, 121 Abs. 4 und 152 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 treten mit 1. Jänner 2012 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
