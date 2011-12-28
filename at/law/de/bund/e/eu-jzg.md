@@ -429,24 +429,6 @@ language_status: "official"
 (3) Der von der Entscheidung Betroffene darf durch die Übernahme der Vollstreckung nicht ungünstiger gestellt werden als durch die Vollstreckung im Ausstellungsstaat.
 (4) Die §§ 38 und 66 des Strafgesetzbuches gelten sinngemäß.
 
-## § 43
-<!-- {"label":"§ 43","id":"NOR40095353","since":"2008-01-01"} -->
-
-**Behandlung einlangender Ersuchen**
-§ 43. (1) Ersuchen um Vollstreckung strafgerichtlicher Entscheidungen eines anderen Mitgliedstaats sind vom Bundesministerium für Justiz unmittelbar oder im Wege der Staatsanwaltschaft dem zuständigen Landesgericht (§ 44 Abs. 1) zuzuleiten.
-(2) Der Bundesminister für Justiz kann in jeder Lage des Verfahrens von sich aus oder auf Antrag des Landesgerichts von dem um Übernahme der Vollstreckung ersuchenden Staat eine Ergänzung der vorgelegten Unterlagen verlangen.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR40095354","since":"2008-01-01"} -->
-
-**Zuständigkeit und Verfahren**
-§ 44. (1) Die Entscheidung über ein Ersuchen um Vollstreckung und die Anpassung der Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme obliegt dem Landesgericht, in dessen Sprengel die betroffene Person ihren Wohnsitz oder Aufenthalt hat, in Ermangelung eines solchen, das Landesgericht, in dessen Sprengel sie betreten wurde. Befindet sie sich in gerichtlicher Haft, so ist der Haftort maßgebend. Kann auch dadurch eine örtliche Zuständigkeit nicht bestimmt werden, so ist das Landesgericht für Strafsachen Wien zuständig. Das Landesgericht entscheidet als Senat von drei Richtern (§ 31 Abs. 5 StPO) mit Beschluss.
-(2) Erweisen sich die vorliegenden Unterlagen für eine inländische Vollstreckungsentscheidung als unzureichend, so hat das Gericht die ausstellende Justizbehörde um die notwendige Ergänzung der Unterlagen zu ersuchen. Für das Einlangen dieser Unterlagen kann das Gericht eine angemessene Frist setzen. Ist das Ersuchen um Vollstreckung der ausländischen Entscheidung im Wege des Bundesministeriums für Justiz eingelangt, so ist die Ergänzung auf diesem Weg zu bewirken.
-(3) Der Bundesminister für Justiz hat dem Ausstellungsstaat den Beschluss über die Übernahme der Vollstreckung auf dem vorgesehenen Weg mitzuteilen und ihn von der erfolgten Vollstreckung zu verständigen. Wurde die Vollstreckung auf Grund eines Europäischen Haftbefehls übernommen, so hat das Gericht die ausstellende Justizbehörde von der Übernahme und vom Abschluss der Vollstreckung im unmittelbaren Behördenverkehr zu verständigen.
-(4) Nach Übernahme der Vollstreckung einer Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme darf ein Strafverfahren wegen der dem Urteil zu Grunde liegenden Tat nicht mehr eingeleitet werden.
-(5) Für den Vollzug, die bedingte Entlassung und das Gnadenrecht gelten die Bestimmungen des österreichischen Rechts.
-(6) Der Vollzug ist jedenfalls zu beenden, wenn die Vollstreckbarkeit der Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme nach dem Recht des Ausstellungsstaats erlischt.
-
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40052020","since":"2005-01-01"} -->
 
@@ -820,16 +802,6 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 3. wenn die Vollstreckung im Vollstreckungsstaat mangels Einbringlichkeit nicht möglich ist, oder
 - 4. wenn der Vollstreckungsstaat die Vollstreckung verweigert, es sei denn die Verweigerung ist auf den in § 53a Z 3 genannten Grund gestützt worden.
 
-## § 54
-<!-- {"label":"§ 54","id":"NOR40088454","since":"2007-06-30"} -->
-
-**Fünfter Abschnitt**
-**Vollstreckung von Freiheitsstrafen und vorbeugenden Maßnahmen**
-**Erwirkung der Vollstreckung**
-§ 54. (1) Die Vollstreckung österreichischer strafgerichtlicher Entscheidungen durch andere Mitgliedstaaten ist gemäß den Bestimmungen des § 76 ARHG zu erwirken.
-(2) Beträgt der Rest der zu vollstreckenden Strafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme mehr als ein Jahr, so ist die Möglichkeit der Übernahme der Strafvollstreckung durch den Mitgliedstaat zu prüfen in dem der Betroffene seinen Wohnsitz hatte.
-(3) Bedarf es auf Grund zwischenstaatlicher Vereinbarungen nicht der Zustimmung des Betroffenen zur Vollstreckung in einem Mitgliedstaat, so ist das Ersuchen um Übernahme der Strafvollstreckung unter der Bedingung der Beachtung des Grundsatzes des § 31 zu stellen.
-
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40052030","since":"2004-05-01"} -->
 
@@ -863,11 +835,11 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (2) Betrifft das Rechtshilfeersuchen Handlungen nach § 56 Abs. 1 Z 2, die nach dem Recht des ersuchenden Mitgliedstaats als Verwaltungsübertretungen oder Ordnungswidrigkeiten geahndet werden, wird Rechtshilfe durch die österreichischen Justizbehörden auch dann geleistet, wenn das Ersuchen von einer Verwaltungsbehörde des ersuchenden Mitgliedstaats ausgeht.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40052033","since":"2004-05-01"} -->
+<!-- {"label":"§ 58","id":"NOR40134712","since":"2011-12-28"} -->
 
 **Zulassung ausländischer Organe und am Verfahren Beteiligter zu Rechtshilfehandlungen**
 § 58. (1) Die Vornahme selbstständiger Ermittlungen oder Verfahrenshandlungen im Inland durch Organe der Mitgliedstaaten ist unzulässig. Soweit zwischenstaatliche Vereinbarungen die Vornahme einzelner Handlungen durch ausländische Beamte gestatten, haben diese immer unter Leitung einer österreichischen Behörde zu erfolgen. Für die erforderlichen Dienstverrichtungen der Beamten der Mitgliedstaaten bedarf es nicht der Bewilligung durch den Bundesminister für Justiz. § 59 Abs. 2 und 3 ARHG gilt sinngemäß.
-(2) Auf Ersuchen der zuständigen Behörde eines Mitgliedstaats ist die Teilnahme von Richtern, Staatsanwälten oder von diesen beauftragten Beamten sowie von anderen am Verfahren beteiligten Personen sowie ihren Rechtsbeiständen an den begehrten Rechtshilfehandlungen vom zuständigen Gericht zu bewilligen, wenn deren Anwesenheit und Mitwirkung bei den Rechtshilfehandlungen zur sachgerechten Erledigung des Ersuchens erforderlich erscheint.
+(2) Auf Ersuchen der zuständigen Behörde eines Mitgliedstaats ist die Teilnahme von Richtern, Staatsanwälten oder von diesen beauftragten Beamten sowie von anderen am Verfahren beteiligten Personen sowie ihren Rechtsbeiständen an den begehrten Rechtshilfehandlungen von der zuständigen Staatsanwaltschaft zu bewilligen, wenn deren Anwesenheit und Mitwirkung bei den Rechtshilfehandlungen zur sachgerechten Erledigung des Ersuchens erforderlich erscheint.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40052034","since":"2004-05-01"} -->
@@ -1017,10 +989,11 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 112/2007)
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40052050","since":"2004-05-01"} -->
+<!-- {"label":"§ 75","id":"NOR40134713","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
 
 **Siebenter Abschnitt**
 **Erwirkung der Rechtshilfe**
+**Erster Unterabschnitt**
 **Zustellung von Verfahrensurkunden**
 § 75. (1) Verfahrensurkunden und andere gerichtliche oder staatsanwaltschaftliche Schriftstücke sind an Personen, die sich im Hoheitsgebiet der Mitgliedstaaten befinden, unmittelbar durch die Post zuzustellen.
 (2) Eine Zustellung durch die Justizbehörden des ersuchten Mitgliedstaats darf nur erfolgen, wenn
@@ -1032,18 +1005,27 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (4) Soweit dem zuzustellenden Schriftstück eine Rechtsbelehrung nicht angeschlossen ist, muss im Schriftstück oder in einem beigefügten Vermerk jene Stelle bezeichnet werden, die dem Zustellempfänger auf sein Verlangen Auskünfte über seine Rechte und Pflichten im Zusammenhang mit der Zustellung des Schriftstücks erteilen kann.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40095424","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 76","id":"NOR40134714","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
 
+**Zweiter Unterabschnitt**
 **Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe**
 § 76. (1) Sind im Rahmen eines inländischen Strafverfahrens Ermittlungen in einem oder mehreren Mitgliedstaaten durchzuführen, die Anlass zur Bildung einer gemeinsamen Ermittlungsgruppe geben, so kann die Staatsanwaltschaft nach Maßgabe des § 60 Abs. 2 die zuständigen Justizbehörden dieser Mitgliedstaaten um die Bildung einer gemeinsamen Ermittlungsgruppe ersuchen.
 (2) Eine Beteiligung österreichischer Justizbehörden an einer in einem anderen Mitgliedstaat gebildeten gemeinsamen Ermittlungsgruppe kann stattfinden, wenn die zu Grunde liegenden Straftaten auch nach österreichischem Recht mit gerichtlicher Strafe bedroht sind und die Teilnahme auch der Aufklärung einer unter die Geltung der österreichischen Gesetze fallenden Straftat dient.
 (3) Über das Ergebnis der Teilnahme hat die Staatsanwaltschaft dem Bundesministerium für Justiz unter Anschluss einer Darstellung des zugrunde liegenden Sachverhalts zu berichten.
 
-## § 77
-<!-- {"label":"§ 77","id":"NOR40095425","since":"2007-12-29","amended_by":"BGBl. I Nr. 112/2007"} -->
+## § 81
+<!-- {"label":"§ 81","id":"NOR40134743","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
 
-**In-Kraft-Treten und Übergangsbestimmungen**
-§ 77. (1) Dieses Bundesgesetz tritt mit Ausnahme des Zweiten Abschnitts des III. Hauptstücks mit 1. Mai 2004 in Kraft. Ab diesem Zeitpunkt sind im Verhältnis zu jenen Mitgliedstaaten, die den europäischen Haftbefehl bereits anwenden, folgende völkerrechtliche Vereinbarungen durch dieses Bundesgesetz ersetzt:
+**V. Hauptstück**
+**Schluss-, Inkrafttretens- und Übergangsbestimmungen**
+**Verweisungen**
+§ 81. In diesem Bundesgesetz enthaltene Verweisungen auf andere Rechtsvorschriften des Bundes oder völkerrechtliche Vereinbarungen sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR40134744","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
+
+**Inkrafttretens- und Übergangsbestimmungen zur Stammfassung**
+§ 82. (1) Dieses Bundesgesetz tritt mit Ausnahme des Zweiten Abschnitts des III. Hauptstücks mit 1. Mai 2004 in Kraft. Ab diesem Zeitpunkt sind im Verhältnis zu jenen Mitgliedstaaten, die den europäischen Haftbefehl bereits anwenden, folgende völkerrechtliche Vereinbarungen durch dieses Bundesgesetz ersetzt:
 - 1. das Europäische Auslieferungsübereinkommen vom 13. Dezember 1957, BGBl. Nr. 320/1969, das dazugehörige Zweite Zusatzprotokoll vom 17. März 1978, BGBl. Nr. 297/1983, der Vertrag vom 31. Jänner 1972 zwischen der Republik Österreich und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung, BGBl. Nr. 35/1977, der Vertrag vom 20. Februar 1973 zwischen der Republik Österreich und der Italienischen Republik über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung, BGBl. Nr. 559/1977, und das Europäische Übereinkommen zur Bekämpfung des Terrorismus vom 27. Jänner 1977, BGBl. Nr. 446/1978, soweit es sich auf die Auslieferung bezieht,
 - 2. das Übereinkommen zwischen den Mitgliedstaaten der Europäischen Gemeinschaften über die Vereinfachung und Modernisierung der Verfahren zur Übermittlung von Auslieferungsersuchen vom 26. Mai 1989, BGBl. III Nr. 136/1999,
 - 3. das Übereinkommen vom 10. März 1995 über das vereinfachte Auslieferungsverfahren zwischen den Mitgliedstaaten der Europäischen Union, BGBl. III Nr. 169/2000,
@@ -1051,17 +1033,37 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 5. der Titel III Kapitel 4 des Übereinkommens vom 19. Juni 1990 zur Durchführung des Übereinkommens von Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, BGBl. III Nr. 90/1997.
 (2) (Verfassungsbestimmung) Bis zum 1. Jänner 2009 ist die Vollstreckung eines Europäischen Haftbefehls gegen einen österreichischen Staatsbürger auch dann abzulehnen, wenn die Tat, derentwegen der Europäische Haftbefehl erlassen worden ist, nach österreichischem Recht nicht mit gerichtlicher Strafe bedroht ist.
 (3) Dieses Bundesgesetz findet auf Auslieferungsersuchen keine Anwendung, die vor dem In-Kraft-Treten dieses Bundesgesetzes bei den österreichischen Behörden eingegangen sind.
-(4) Dieses Bundesgesetz gilt nicht für die Vollstreckung Europäischer Haftbefehle anderer Mitgliedstaaten, wenn die diesen Haftbefehlen zu Grunde liegenden Taten zumindest teilweise vor dem 7. August 2002 begangen worden sind. Auf solche Europäischen Haftbefehle sind das ARHG in der im Zeitpunkt der Entscheidung geltenden Fassung und die zwischenstaatlichen Vereinbarungen anzuwenden, die am 7. August 2002 in Geltung standen.
+(4) Dieses Bundesgesetz gilt nicht für die Vollstreckung Europäischer Haftbefehle anderer Mitgliedstaaten, wenn die diesen Haftbefehlen zu Grunde liegenden Taten zumindest teilweise vor dem 7. August 2002 begangen worden sind. Auf solche Europäischen Haftbefehle sind das ARHG in der im Zeitpunkt der Entscheidung geltenden Fassung, in diesem Zeitpunkt geltendes Recht der Europäischen Union sowie andere zwischenstaatliche Vereinbarungen anzuwenden, die am 1. Jänner 2004 in Geltung standen.
 (5) Ersucht ein Mitgliedstaat nach dem In-Kraft-Treten dieses Bundesgesetzes um die Übergabe einer Person wegen Taten, die ausschließlich nach dem 7. August 2002 begangen worden sind, ohne dass ein Europäischer Haftbefehl besteht, so ist dieses Bundesgesetz auch anzuwenden, wenn ein gerichtlicher Haftbefehl oder eine Urkunde gleicher Wirksamkeit oder eine vollstreckbare verurteilende Entscheidung dieses Staats vorliegt, die die Angaben eines Europäischen Haftbefehls enthält. § 19 Abs. 2 gilt sinngemäß.
-(6) Die Erwirkung einer Übergabe aus Frankreich wegen Taten, die zumindest teilweise vor dem 1. November 1993 begangen worden sind, und aus Italien, Luxemburg und Slowenien wegen Taten, die zumindest teilweise vor dem 7. August 2002 begangen worden sind, richtet sich nach den Bestimmungen des ARHG und den am 7. August 2002 mit diesen Staaten in Geltung gestandenen zwischenstaatlichen Vereinbarungen.
+(6) Die Erwirkung einer Übergabe aus Frankreich wegen Taten, die zumindest teilweise vor dem 1. November 1993 begangen worden sind, und aus Italien wegen Taten, die zumindest teilweise vor dem 7. August 2002 begangen worden sind, richtet sich nach den Bestimmungen des ARHG und den am 7. August 2002 mit diesen Staaten in Geltung gestandenen zwischenstaatlichen Vereinbarungen.
 (7) Der Zweite Abschnitt des III. Hauptstücks tritt mit 1. Jänner 2005 in Kraft.
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 112/2007)
-(9) In diesem Bundesgesetz enthaltene Verweisungen auf andere Rechtsvorschriften des Bundes oder völkerrechtliche Vereinbarungen sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-(10) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz und für Inneres – je nach ihrem Wirkungsbereich – betraut.
-(11) Abs. 6 und 7 und die §§ 24, 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
-(12) Die §§ 1, 2, 52 bis 52n und 53 bis 53m sowie die Anhänge I, V und VI in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2007 treten mit 1. Juli 2007 in Kraft.
-(13) Die Bestimmungen der §§ 3 Abs. 1, 4 Abs. 2, 7 Abs. 3, 16 Abs. 1 und Abs. 2, 17 Abs. 2 und Abs. 3, 19 Abs. 2 und Abs. 3, 20 Abs. 1 bis Abs. 4, 21 Abs. 1, Abs. 2 und Abs. 4, 23 Abs. 2, 24 Abs. 2 bis Abs. 4, 25 Abs. 1 und Abs. 2, 27 Abs. 1, 29 Abs. 1 bis Abs. 3, 31 Abs. 4 und Abs. 6, 43 Abs. 1 und Abs. 2, 44 Abs. 1, 46 Abs. 1 und Abs. 2, 48 Abs. 1, 50, 61 Abs. 1 bis Abs. 3 und Abs. 5, 68 Abs. 1, 70 Abs. 1 und Abs. 2, 71, 72 Abs. 1 und Abs. 3, 73 Abs. 1 und Abs. 2, 74, 76 Abs. 1 und Abs. 3 sowie die Überschrift vor § 13 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
-(14) (Verfassungsbestimmung) § 5 Abs. 6 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt mit 1. Jänner 2008 in Kraft.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40134745","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
+
+**Inkrafttretens- und Übergangsbestimmungen zu Novellen**
+§ 83. (1) Abs. 6 und 7 und die §§ 24, 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
+(2) Die §§ 1, 2, 52 bis 52n und 53 bis 53m sowie die Anhänge I, V und VI in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2007 treten mit 1. Juli 2007 in Kraft.
+(3) Die Bestimmungen der §§ 3 Abs. 1, 4 Abs. 2, 7 Abs. 3, 16 Abs. 1 und Abs. 2, 17 Abs. 2 und Abs. 3, 19 Abs. 2 und Abs. 3, 20 Abs. 1 bis Abs. 4, 21 Abs. 1, Abs. 2 und Abs. 4, 23 Abs. 2, 24 Abs. 2 bis Abs. 4, 25 Abs. 1 und Abs. 2, 27 Abs. 1, 29 Abs. 1 bis Abs. 3, 31 Abs. 4 und Abs. 6, 43 Abs. 1 und Abs. 2, 44 Abs. 1, 46 Abs. 1 und Abs. 2, 48 Abs. 1, 50, 61 Abs. 1 bis Abs. 3 und Abs. 5, 68 Abs. 1, 70 Abs. 1 und Abs. 2, 71, 72 Abs. 1 und Abs. 3, 73 Abs. 1 und Abs. 2, 74, 76 Abs. 1 und Abs. 3 sowie die Überschrift vor § 13 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
+(4) (Verfassungsbestimmung) § 5 Abs. 6 in der Fassung des Bundesgesetzes, BGBl. I Nr. 112/2007 tritt mit 1. Jänner 2008 in Kraft.
+(5) Vorbehaltlich Abs. 7 treten die §§ 2, 11, 21 Abs. 1, 29 Abs. 1, 32 Abs. 4, 39 bis 42g, 49, 52a Abs. 1 Z 8, 52b Abs. 1, 52d Abs. 3, 53a Z 10 und 10a, 53b Abs.1, und 53d Abs. 4 und 57a sowie die Anhänge II, V, VI, VII und VIII in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2011 mit 1. Jänner 2012 in Kraft. Ab diesem Zeitpunkt werden im Verhältnis zu jenen Mitgliedstaaten, die die Regelungen zur Vollstreckung ausländischer Freiheitsstrafen und mit Freiheitsentziehung verbundener vorbeugender Maßnahmen bereits umgesetzt haben, folgende völkerrechtliche Vereinbarungen durch dieses Bundesgesetz ersetzt:
+- 1. das Übereinkommen über die Überstellung verurteilter Personen vom 21. März.1983, ETS Nr. 112, BGBl. Nr. 524/1986, und das dazugehörige Zusatzprotokoll vom 18. Dezember 1997, ETS Nr. 167, BGBl. III Nr. 26/2001;
+- 2. das Übereinkommen über die internationale Geltung von Strafurteilen vom 28. Mai 1970, ETS Nr. 70, BGBl. Nr. 249/1980; und
+- 3. Titel III Kapitel 5 des Übereinkommens vom 19. Juni 1990 zur Durchführung des Übereinkommens von Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, BGBl. III Nr. 90/1997.
+(6) Die §§ 77 bis 80 sowie der Anhang IX in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2011 treten mit 27. April 2012 in Kraft.
+(7) Im Verhältnis zu Italien treten die §§ 11, 40 Z 11, 52a Abs. 1 Z 8, 53a Z 10 und 10a sowie die Anhänge II, V und VI in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2011 mit 1. Jänner 2014 in Kraft.
+(8) Die Bestimmungen des Ersten Unterabschnitts des Ersten Abschnitts des III. Hauptstücks finden auf Urteile samt Bescheinigungen nach Anhang VII, die vor dem 5. Dezember 2011 bei den österreichischen Behörden eingegangen sind, keine Anwendung.
+(9) Im Verhältnis zu Lettland, Litauen, den Niederlanden und Polen richtet sich die Vollstreckung von Freiheitsstrafen und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen sowie deren Erwirkung in den Fällen, in denen das Urteil vor Ablauf des 5. Dezember 2011 ergangen ist, nach den anwendbaren Bestimmungen des ARHG und den zum betreffenden Zeitpunkt mit den betreffenden Staaten in Geltung stehenden zwischenstaatlichen Vereinbarungen.
+(10) Im Verhältnis zu Polen setzt in jenen Fällen, in denen das Urteil vor Ablauf des 5. Dezember 2016 ergangen ist,
+- 1. die Zulässigkeit der Vollstreckung abweichend von § 39 Abs. 1 Z 1 lit. a sowie
+- 2. die Erwirkung der Vollstreckung abweichend von § 42 Abs. 1 Z 1 lit. a
+die Zustimmung des Verurteilten voraus.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR40134715","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
+
+**Vollziehung**
+§ 84. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz und für Inneres – je nach ihrem Wirkungsbereich – betraut.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095426","since":"2007-12-29"} -->
