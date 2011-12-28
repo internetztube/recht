@@ -288,6 +288,12 @@ weniger als 5% oder weniger als 36 Versicherungsmonate beträgt. Im Fall der Z 1
 - 2. mit 1. Jänner 2012 § 6 Abs. 1 in der Fassung des Art. 118 Z 1 und § 6 Abs. 2 Z 1 in der Fassung des Art. 118 Z 3 des Bundesgesetzes BGBl. I Nr. 111/2010;
 - 3. mit 1. Jänner 2016 § 6 Abs. 1 in der Fassung des Art. 118 Z 2 und § 6 Abs. 2 Z 1 in der Fassung des Art. 118 Z 4 des Bundesgesetzes BGBl. I Nr. 111/2010.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR40134471","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 122/2011 (8. Novelle)**
+§ 24. § 16 Abs. 7 und die Anlage 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 treten rückwirkend mit 1. Jänner 2011 in Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
