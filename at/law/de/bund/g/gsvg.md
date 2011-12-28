@@ -3486,6 +3486,17 @@ Name (Familien- oder Nachname und Vorname), Versicherungsnummer und Anschrift
 § 229f. (1) Der KünstlerSozialversicherungsfonds ist zur Mitwirkung bei der Feststellung der Ausnahme von der Pflichtversicherung nach § 4 Abs. 1 Z 9 verpflichtet und hat die Daten betreffend die Ruhendmeldung sowie die Meldung der Wiederaufnahme der selbständigen künstlerischen Erwerbstätigkeit dem Versicherungsträger auf elektronischem Weg zu übermitteln.
 (2) Der KünstlerSozialversicherungsfonds hat darüber hinaus dem Versicherungsträger im Einzelfall auf Anfrage die für die Wahrnehmung der Aufgaben nach den §§ 189b und 189c erforderlichen Auskünfte zu erteilen.
 
+## § 229g
+<!-- {"label":"§ 229g","id":"NOR40134330","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges ausländischer Renten (§ 29a)**
+§ 229g. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 zu Personen, die eine ausländische Rente (§ 29a Abs. 1) beziehen oder eine solche bezogen haben und die Anspruch auf Leistungen eines Krankenversicherungsträgers haben, aus den bei ihnen vorhandenen und aus einer Abgabenerklärung unmittelbar ableitbaren Daten folgende Angaben zu übermitteln:
+- 1. Namen (Familien- oder Nachname und Vorname), Anschrift, Geburtsdatum, in- und ausländische Sozialversicherungsnummer;
+- 2. Art und Höhe der ausländischen Rentenbezüge;
+- 3. rentenauszahlende Stelle.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen und für die Feststellung von Beitragspflichten nach diesem Bundesgesetz verwendet werden.
+(3) Das Verfahren der Übermittlung sowie der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten festzulegen. Die Datenübermittlungen sind vollständig in elektronischer Form im Wege des Hauptverbandes vorzunehmen.
+
 ## § 230
 <!-- {"label":"§ 230","id":"NOR40080779","since":"2006-07-01","amended_by":"BGBl. I Nr. 130/2006"} -->
 
@@ -5067,6 +5078,19 @@ des jeweiligen Richtsatzes.
 § 341. Es treten in Kraft:
 - 1. mit 1. Juli 2011 § 60 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011;
 - 2. mit 1. Jänner 2012 die §§ 127b Abs. 4 und 143 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011.
+
+## § 342
+<!-- {"label":"§ 342","id":"NOR40134333","since":"2011-12-28","amended_by":"BGBl. I Nr. 122/2011"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 122/2011 (38. Novelle)**
+§ 342. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2012 die §§ 35 Abs. 4a, 35c, 43a, 185 Abs. 4, 218 Abs. 1 und 339 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011;
+- 2. rückwirkend mit 1. Juli 2011 § 145 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011;
+- 3. rückwirkend mit 1. Jänner 2011 die §§ 26a, 129 Abs. 1, 164 Abs. 1, 194 Z 2 lit. a und die Überschrift zu § 337 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011.
+(2) Abweichend von § 50 Abs. 1 erster Satz sind im Kalenderjahr 2012 nur jene Pensionen, die den Betrag von 3 300 € monatlich nicht übersteigen, mit dem Anpassungsfaktor zu vervielfachen. Beträgt die Pension monatlich
+- 1. mehr als 3 300 € bis zu 5 940 €, so ist sie um einen Prozentsatz zu erhöhen, der zwischen den genannten Werten von 2,7 % auf 1,5 % linear absinkt;
+- 2. mehr als 5 940 €, so ist sie um 1,5 % zu erhöhen.
+Ein besonderer Steigerungsbetrag (§ 141) ist jedenfalls mit dem Anpassungsfaktor zu vervielfachen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
