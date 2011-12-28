@@ -13,16 +13,17 @@ language_status: "official"
 # KommAustria-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40119377","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40134533","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
 
 **1. Abschnitt**
 **Regulierungsbehörde**
 **Kommunikationsbehörde Austria**
 § 1. (1) Zur Verwaltungsführung und Besorgung der Regulierungsaufgaben im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien einschließlich der Aufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften, ist die Kommunikationsbehörde Austria („KommAustria“) eingerichtet.
 (2) Der KommAustria obliegt weiters die Förderungsverwaltung für Medien nach Maßgabe bundesgesetzlicher Vorschriften.
+(3) Der KommAustria obliegt schließlich die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen nach Maßgabe bundesgesetzlicher Vorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40119378","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40134534","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
@@ -36,7 +37,8 @@ language_status: "official"
 - 8. Verfahren nach dem KartG 2005, BGBl. I Nr. 61, und dem WettbewerbsG, BGBl. I Nr. 62/2002, soweit der KommAustria die Stellung einer Amtspartei zukommt,
 - 9. Wahrnehmung der Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften sowie Führen von Verwaltungsstrafverfahren nach Maßgabe des ORF-Gesetzes,
 - 10. Wahrnehmung der Aufgaben nach dem FERG, BGBl. I Nr. 85/2001,
-- 11. Verwaltungsstrafverfahren nach dem ZuKG, BGBl. I Nr. 60/2000.
+- 11. Verwaltungsstrafverfahren nach dem ZuKG, BGBl. I Nr. 60/2000,
+- 12. Wahrnehmung der Aufgaben nach dem MedKF-TG, BGBl. I Nr. 125/2011.
 (2) Die Förderungsverwaltung im Bereich der Medien im Sinne des § 1 Abs. 2 umfasst die der KommAustria durch gesonderte gesetzliche Bestimmungen übertragenen Aufgaben, insbesondere:
 - 1. Verwaltung und Vergabe der Mittel nach dem PresseFG 2004, BGBl. I Nr. 136/2003,
 - 2. Verwaltung und Vergabe der Mittel nach Abschnitt II des PubFG, BGBl. Nr. 369/2004,
@@ -149,7 +151,7 @@ language_status: "official"
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40119420","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40134536","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -187,6 +189,7 @@ language_status: "official"
   - b) Regionalförderung (Abschnitt III PresseFG 2004);
   - c) Qualitätsförderung/Zukunftssicherung (Abschnitt IV PresseFG 2004);
   - d) Publizistikförderung (Abschnitt II PubFG);
+- 3. Wahrnehmung der Aufgaben nach dem MedKF-TG.
 (5) Soweit Angelegenheiten aufgrund der vorstehenden Absätze nicht ausdrücklich der Zuständigkeit eines Einzelmitgliedes oder eines Senates zugeordnet werden, ist in der Geschäftsordnung die Zuständigkeit eines Senates vorzusehen. Ergibt sich in einem anhängigen Verfahren vor einem Einzelmitglied zu einem späteren Zeitpunkt die Zuständigkeit eines Senates, ist das Verfahren vor dem Senat fortzuführen.
 (6) Die Zuständigkeitsverteilung in Verwaltungsstrafverfahren folgt der Zuständigkeitsverteilung in Abs. 3 und Abs. 4 Z 1.
 
@@ -224,14 +227,14 @@ language_status: "official"
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40119425","since":"2011-01-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40134538","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
 
 **Aufgaben der RTR-GmbH**
 § 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
 - 1. die administrative Unterstützung in Verwaltungsverfahren sowie die Information der Öffentlichkeit über die Tätigkeiten der KommAustria und der RTR-GmbH;
 - 2. die fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt in diesem Bereich insbesondere die Erstellung technischer und wirtschaftlicher Gutachten, die Durchführung von Berechnungen des Versorgungsvermögens und Störpotentials von Übertragungskapazitäten, die Durchführung von Qualitätsmessungen, die Betreuung internationaler Koordinierungsverfahren und die Vorbereitung und Auswertung der Ergebnisse internationaler Konferenzen;
 - 3. die Unterstützung bei der Digitalisierung des Rundfunks in Österreich gemäß dem 6. Abschnitt des AMD-G, insbesondere die organisatorische Betreuung der Digitalen Plattform Austria, die Vorbereitung der Erstellung und Veröffentlichung eines Digitalisierungskonzeptes sowie der Digitalisierungsberichte, die Erstellung technischer Gutachten und die Durchführung von Berechnungen für die frequenztechnische Planung, die Vorbereitung der Ausschreibung der Multiplex-Plattform und der Zulassungsverfahren;
-- 4. die fachliche und administrative Unterstützung in allen Angelegenheiten der Verwaltung und der Vergabe von Fördermitteln nach § 2 Abs. 2.
+- 4. die fachliche und administrative Unterstützung in allen Angelegenheiten der Verwaltung und der Vergabe von Fördermitteln nach § 2 Abs. 2 und in den Angelegenheiten nach § 2 Abs. 3.
 (2) Die RTR-GmbH bildet den Geschäftsapparat der Telekom-Control-Kommission. Dabei unterstützt sie die Telekom-Control-Kommission unter deren fachlicher Leitung und Weisung bei der Erfüllung der der Telekom-Control-Kommission gesetzlich übertragenen Aufgaben (§ 117 TKG 2003) und Ziele (§ 1 Abs. 2 TKG 2003) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Telekom-Control-Kommission und der RTR-GmbH.
 (3) Die RTR-GmbH bildet den Geschäftsapparat der Post-Control-Kommission. Dabei unterstützt sie die Post-Control-Kommission unter deren fachlicher Leitung bei der Erfüllung und Erreichung der der Post-Control-Kommission gesetzlich übertragenen Aufgaben (§ 40 Postmarktgesetz, BGBl. I Nr. 123/2009) sowohl durch administrative Unterstützung als auch durch fachliche Unterstützung in wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt weiters die Information der Öffentlichkeit über die Tätigkeit der Post-Control-Kommission und der RTR-GmbH in Angelegenheiten des Postwesens.
 (4) Der RTR-GmbH obliegt unter der Verantwortung des Geschäftsführers für den Fachbereich Telekommunikation und Post die Wahrnehmung der ihr zugewiesenen Aufgaben nach dem TKG 2003, dem Postmarktgesetz, BGBl. I Nr. 123/2009, nach § 7 ECG, BGBl. I Nr. 152/2000, und nach dem KartG 2005.
@@ -271,13 +274,13 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 4 entstehenden Sach- und 
 (8) Erlischt die Funktion des Geschäftsführers gemäß Abs. 6 Z 2 bis 10, ist der Geschäftsführer für den Fachbereich Medien der RTR-GmbH interimistisch mit der Geschäftsführung des Fachbereiches Telekommunikation und Post betraut, bis ein neuer Geschäftsführer in Anwendung von Abs. 1 bestellt worden ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40132540","since":"2011-05-26","amended_by":"BGBl. I Nr. 102/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40134539","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
 
 **Aufträge und Aufsicht**
 § 18. (1) Im Rahmen ihrer Tätigkeit für die KommAustria ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden und der Mitglieder gebunden.
 (2) Im Rahmen ihrer Tätigkeit für die Telekom-Control-Kommission sowie die Post-Control-Kommission ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden oder des in der Geschäftsordnung der Telekom-Control-Kommission sowie der Post-Control-Kommission bezeichneten Mitglieds gebunden.
 (3) Unbeschadet der Rechte der Generalversammlung und des Aufsichtsrates gemäß dem GmbH-Gesetz, RGBl. Nr. 58/1906, obliegt die Aufsicht über die Tätigkeit der RTR-GmbH
-- 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien handelt, dem Vorsitzenden der KommAustria;
+- 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien und im Bereich der Wahrnehmung der Aufgaben nach dem MedKF-TG handelt, dem Vorsitzenden der KommAustria;
 - 2. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der von der RTR-GmbH im Fachbereich Medien eigenständig wahrzunehmenden Aufgaben handelt, dem Bundeskanzler;
 - 3. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Telekommunikations- und Postbereich handelt, dem Bundesminister für Verkehr, Innovation und Technologie.
 Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen erteilen; dies gilt jedoch nicht im Fall der Z 3, soweit die RTR-GmbH Aufgaben nach § 17 Abs. 2 und 3 wahrnimmt. Im Fall der Z 2 und 3 sind diese Weisungen schriftlich zu erteilen und zu veröffentlichen.
@@ -286,7 +289,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 (6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40119384","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40134542","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
 
 **Transparenz und Berichterstattung**
 § 19. (1) Entscheidungen der KommAustria, der RTR-GmbH und des Bundeskommunikationssenates sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
@@ -301,7 +304,8 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
   - b. aus dem Fernsehfonds Austria;
   - c. aus dem Fonds zur Förderung des nichtkommerziellen Rundfunks;
   - d. aus dem Fonds zur Förderung des privaten Rundfunks;
-- 6. gegebenenfalls über den Fortgang der Arbeiten im Bereich der Digitalisierung (§ 21 AMD-G).
+- 6. gegebenenfalls über den Fortgang der Arbeiten im Bereich der Digitalisierung (§ 21 AMD-G);
+- 7. über die Vollziehung des MedKFTG.
 (4) Der Bericht ist dem Bundeskanzler und dem Bundesminister für Verkehr, Innovation und Technologie jährlich bis zum 30. Juni zu übermitteln. Der Bericht ist vom Bundeskanzler, hinsichtlich jener Angelegenheiten, die in die Zuständigkeit des Bundesministers für Verkehr, Innovation und Technologie fallen, im Einvernehmen mit diesem, dem Nationalrat vorzulegen. Im Anschluss ist der Bericht durch die RTR-GmbH in geeigneter Weise zu veröffentlichen.
 
 ## § 20
@@ -625,7 +629,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40132542","since":"2011-11-22","amended_by":"BGBl. I Nr. 102/2011"} -->
+<!-- {"label":"§ 44","id":"NOR40134543","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -651,7 +655,8 @@ entfallen.
 (13) (Verfassungsbestimmung) § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 tritt mit 1. Oktober 2010 in Kraft.
 (14) § 17 Abs. 3, § 34a samt Überschrift sowie die Überschrift des § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Jänner 2011 in Kraft.
 (15) Die Überschrift zu § 33 und § 33 Abs. 3a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
-(15) (Anm.: richtig: (16)) § 17a samt Überschrift und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2011 treten mit 26. Mai 2011 in Kraft. § 17a Abs. 3 Z 3 findet auf Geschäftsführer Anwendung, die nach dem 26. Mai 2011 bestellt werden.
+(16) § 17a samt Überschrift und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2011 treten mit 26. Mai 2011 in Kraft. § 17a Abs. 3 Z 3 findet auf Geschäftsführer Anwendung, die nach dem 26. Mai 2011 bestellt werden.
+(17) § 12 Abs. 1, § 13 Abs. 4 Z 1 und 2, § 35 und § 45 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2011 treten mit 1. Jänner 2012 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria in Angelegenheiten des Medienkooperations- und -förderungs-Transparenzgesetz (MedKF-TG) notwendigen organisatorischen und personellen Maßnahmen können bereits vor Inkrafttreten der Regelungen des MedKF-TG getroffen werden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40119411","since":"2010-07-20","amended_by":"BGBl. I Nr. 50/2010"} -->
