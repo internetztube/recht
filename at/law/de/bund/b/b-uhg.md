@@ -19,15 +19,14 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt auf der Grundlage des Verursacherprinzips Maßnahmen zur Vermeidung und Sanierung von Umweltschäden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40105863","since":"2009-06-20"} -->
+<!-- {"label":"§ 2","id":"NOR40134812","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
 
 **Anwendungsbereich**
 § 2. (1) Dieses Bundesgesetz gilt für
 - 1. Schädigungen von Gewässern und für jede unmittelbare Gefahr solcher Schädigungen durch die Ausübung einer der in Anhang 1 angeführten beruflichen Tätigkeiten und
-- 2. Schädigungen des Bodens und für jede unmittelbare Gefahr solcher Schädigungen durch die Ausübung einer der in Anhang 1
-Z 1 bis 11 angeführten beruflichen Tätigkeiten.
+- 2. Schädigungen des Bodens und für jede unmittelbare Gefahr solcher Schädigungen durch die Ausübung einer der in Anhang 1 Z 1 bis 11 und Z 15 angeführten beruflichen Tätigkeiten.
 (2) Wird ein Umweltschaden oder eine unmittelbare Gefahr eines solchen durch eine nicht klar abgegrenzte Verschmutzung verursacht, ist dieses Bundesgesetz nur dann anzuwenden, wenn ein ursächlicher Zusammenhang zwischen dem Schaden und den Tätigkeiten einzelner Betreiber festgestellt werden kann.
-(3) Weitergehende Verpflichtungen auf Grund von unmittelbar anwendbaren gemeinschaftsrechtlichen Vorschriften sowie von Gesetzen und auf deren Grundlage erlassenen Verordnungen und Bescheiden, die die Vermeidung oder die Sanierung von Umweltschäden regeln, bleiben unberührt.
+(3) Weitergehende Verpflichtungen auf Grund von unmittelbar anwendbaren unionsrechtlichen Vorschriften sowie von Gesetzen und auf deren Grundlage erlassenen Verordnungen und Bescheiden, die die Vermeidung oder die Sanierung von Umweltschäden regeln, bleiben unberührt.
 (4) Die Bestimmungen des bürgerlichen Rechts auf dem Gebiet des Schadenersatzes bleiben unberührt.
 
 ## § 3
@@ -96,7 +95,7 @@ unverzüglich
 (6) Fällt ein Umweltschaden in den Anwendungsbereich dieses Gesetzes, gelten die vorerst nach anderen umweltrechtlichen Vorschriften des Bundes ergriffenen behördlichen Maßnahmen zur Verringerung oder Sanierung der Gefahr als Maßnahmen im Sinn dieser Bestimmung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40105869","since":"2009-06-20"} -->
+<!-- {"label":"§ 8","id":"NOR40134813","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
 
 **Kosten der Vermeidungs- und Sanierungstätigkeit**
 § 8. (1) Soweit in den folgenden Absätzen nicht anderes bestimmt wird, hat der Betreiber sämtliche sich aus § 4 Z 12 ergebende Kosten der nach diesem Bundesgesetz durchgeführten Vermeidungs- und Sanierungstätigkeiten zu tragen, unter Einschluss der Kosten von administrativen Rechtsmittelverfahren, in denen er unterlegen ist. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Wirtschaft, Familie und Jugend sowie nach Anhörung der Landeshauptleute mit Verordnung im Interesse der Vereinfachung der Ermittlung nähere Bestimmungen für die zu erstattenden Verwaltungs- und Verfahrenskosten, Kosten für die Durchsetzung der Maßnahmen und sonstigen Gemeinkosten festzulegen.
@@ -106,7 +105,7 @@ unverzüglich
 - 2. auf die Befolgung von Aufträgen oder Anordnungen einer Behörde zurückzuführen sind, sofern es sich nicht um Aufträge oder Anordnungen infolge von Emissionen oder Vorfällen handelt, die durch die eigenen Tätigkeiten des Betreibers verursacht wurden.
 Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm für die erforderlichen Vermeidungs- und Sanierungsmaßnahmen erwachsenen Kosten. Über Ansprüche nach diesem Absatz entscheidet die Behörde mit Bescheid.
 (4) Kostentragungspflichten nach den vorstehenden Absätzen gehen in Fällen gesellschaftsrechtlicher Gesamtrechtsnachfolge auf den Rechtsnachfolger über.
-(5) Können Kosten nach den vorstehenden Absätzen bei dem zur Kostentragung Verpflichteten nicht hereingebracht werden, dann kann zur Kostentragung der Eigentümer (jeder Miteigentümer) der Liegenschaft, von der die Schädigung ausgeht, verpflichtet werden, sofern er den Anlagen oder Maßnahmen, von denen die Schädigung ausgeht, zugestimmt oder sie freiwillig geduldet und ihm zumutbare Abwehrmaßnahmen unterlassen hat. Dies gilt unter den Voraussetzungen von § 31 Abs. 4 zweiter Satz WRG 1959 auch für den Rechtsnachfolger des Liegenschaftseigentümers.
+(5) Können Kosten nach den vorstehenden Absätzen bei dem zur Kostentragung Verpflichteten nicht hereingebracht werden, dann kann zur Kostentragung der Eigentümer (jeder Miteigentümer) der Liegenschaft, von der die Schädigung ausgeht, verpflichtet werden, sofern er den Anlagen oder Maßnahmen, von denen die Schädigung ausgeht, zugestimmt oder sie freiwillig geduldet und ihm zumutbare Abwehrmaßnahmen unterlassen hat. Dies gilt unter den Voraussetzungen von § 31 Abs. 4 zweiter Satz WRG 1959 auch für die Rechtsnachfolger des Liegenschaftseigentümers.
 (6) Die Befugnis einer nach den vorstehenden Absätzen zur Kostentragung herangezogenen Person, ihren eigenen Aufwand gegenüber Dritten vor den ordentlichen Gerichten geltend zu machen, bleibt unberührt.
 (7) Der Bund, vertreten durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hat in verwaltungsbehördlichen Verfahren betreffend Kosten und Ersätze nach den vorstehenden Absätzen Parteistellung.
 
@@ -120,12 +119,12 @@ Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm f�
 (4) Im Fall einer Sanierung des Bodens hat die Behörde die Gemeinde von dem der Sanierung zugrunde liegenden Sanierungsziel zu unterrichten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40105871","since":"2009-06-20"} -->
+<!-- {"label":"§ 10","id":"NOR40134814","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
 
 **Grenzüberschreitende Umweltschäden**
 § 10. (1) Ist ein Umweltschaden eingetreten, der Auswirkungen auf das Gebiet eines anderen Mitgliedstaats der Europäischen Union haben kann, hat die Behörde diesen Mitgliedstaat zu unterrichten.
-(2) Stellt eine Behörde einen Umweltschaden fest, der außerhalb des Staatsgebiets der Republik Österreich verursacht wurde, kann sie dies der Kommission der Europäischen Gemeinschaften und den in Betracht kommenden anderen Mitgliedstaaten der Europäischen Union melden und gegenüber diesen Mitgliedstaaten die bei den Rechtsträgern, die den Aufwand der Behörde tragen, angefallenen Kosten für Vermeidungs- und Sanierungsmaßnahmen geltend machen.
-(3) Bei grenzüberschreitenden Umweltschäden haben die Behörden, in deren Amtssprengel der Umweltschaden oder die unmittelbare Gefahr eines solchen Schadens in Österreich wirksam geworden ist, mit den zuständigen Behörden der in Betracht kommenden anderen Mitgliedstaaten der Europäischen Union zusammenzuarbeiten - einschließlich in Form eines angemessenen Informationsaustausches -, um zu gewährleisten, dass Vermeidungs- und erforderlichenfalls Sanierungstätigkeiten hinsichtlich eines solchen Schadens durchgeführt werden.
+(2) Stellt eine Behörde einen Umweltschaden fest, der außerhalb des Staatsgebiets der Republik Österreich verursacht wurde, kann sie dies der Europäischen Kommission und den in Betracht kommenden anderen Mitgliedstaaten der Europäischen Union melden und gegenüber diesen Mitgliedstaaten die bei den Rechtsträgern, die den Aufwand der Behörde tragen, angefallenen Kosten für Vermeidungs- und Sanierungsmaßnahmen geltend machen.
+(3) Bei grenzüberschreitenden Umweltschäden haben die Behörden, in deren Amtssprengel der Umweltschaden oder die unmittelbare Gefahr eines solchen Schadens in Österreich wirksam geworden ist, mit den zuständigen Behörden der in Betracht kommenden anderen Mitgliedstaaten der Europäischen Union zusammenzuarbeiten einschließlich in Form eines angemessenen Informationsaustausches , um zu gewährleisten, dass Vermeidungs- und erforderlichenfalls Sanierungstätigkeiten hinsichtlich eines solchen Schadens durchgeführt werden.
 (4) Besondere staatsvertragliche Regelungen bleiben unberührt.
 
 ## § 11
@@ -171,10 +170,10 @@ Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm f�
 (4) Eine Übertretung nach Abs. 1 bis 3 ist nicht zu bestrafen, wenn sie den Tatbestand einer gerichtlich strafbaren Handlung erfüllt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40105876","since":"2009-06-20"} -->
+<!-- {"label":"§ 15","id":"NOR40134815","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
 
 **Berichte**
-§ 15. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, mit Verordnung die der Kommission der Europäischen Gemeinschaften in Angelegenheiten der Umwelthaftung zu erstattenden Berichte zu regeln.
+§ 15. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wird ermächtigt, mit Verordnung die der Europäischen Kommission in Angelegenheiten der Umwelthaftung zu erstattenden Berichte zu regeln.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40105877","since":"2009-06-20"} -->
@@ -198,10 +197,10 @@ Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm f�
 - 3. auf Schäden, wenn seit den schadensverursachenden Emissionen, Ereignissen oder Vorfällen mehr als 30 Jahre vergangen sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40105880","since":"2009-06-20"} -->
+<!-- {"label":"§ 19","id":"NOR40134816","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
 
-**Bezugnahme auf Gemeinschaftsrecht**
-§ 19. Durch dieses Bundesgesetz wird die Richtlinie 2004/35/EG über Umwelthaftung zur Vermeidung und Sanierung von Umweltschäden, ABl. Nr. L 143/56 vom 30. April 2004, in der Fassung der Richtlinie 2006/21/EG über die Bewirtschaftung von Abfällen aus der mineralgewinnenden Industrie und zur Änderung der Richtlinie 2004/35/EG, ABl. Nr. L 102/15 vom 11. April 2006, in österreichisches Recht umgesetzt.
+**Bezugnahme auf Unionsrecht**
+§ 19. Durch dieses Bundesgesetz wird die Richtlinie 2004/35/EG über Umwelthaftung zur Vermeidung und Sanierung von Umweltschäden, ABl. Nr. L 143 vom 30. April 2004, S. 56, in der Fassung der Richtlinie 2006/21/EG über die Bewirtschaftung von Abfällen aus der mineralgewinnenden Industrie und zur Änderung der Richtlinie 2004/35/EG, ABl. Nr. L 102 vom 11. April 2006, S. 15, und der Richtlinie 2009/31/EG über die geologische Speicherung von Kohlendioxid, ABl. Nr. L 140 vom 5. Juni 2009, S. 114, in österreichisches Recht umgesetzt.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40105881","since":"2009-06-20"} -->
@@ -211,57 +210,58 @@ Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm f�
 (2) Mit der Vollziehung der §§ 2 Abs. 4 und 8 Abs. 6 ist der Bundesminister für Justiz betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40105882","since":"2009-06-20"} -->
+<!-- {"label":"Anl. 1","id":"NOR40134817","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
 
-ANHANG 1
-TÄTIGKEITEN IM SINN DES § 2 Abs. 1:
-- 1. Der Betrieb von Anlagen, die einer Genehmigung oder Bewilligung nach bundesrechtlichen Vorschriften bedürfen, die in Umsetzung der Richtlinie 96/61/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 257 vom 10. Oktober 1996, S. 26, erlassen wurden, wie insbesondere § 77a iVm Anlage 3 der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194, § 37 Abs. 1 iVm Anhang 5 des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102, § 121 des Mineralrohstoffgesetzes (MinroG), BGBl. I Nr. 38/1999, § 5 Abs. 3 des Emissionsschutzgesetzes für Kesselanlagen (EG-K), BGBl. I Nr. 150/2004. Dies gilt nicht für die Tätigkeiten, die der Z 12 unterliegen, sowie für den Betrieb von Anlagen oder Anlagenteilen, die überwiegend für Zwecke der Forschung, Entwicklung und Erprobung neuer Erzeugnisse und Verfahren genutzt werden.
-- 2. Abfallbewirtschaftungsmaßnahmen, wie das Einsammeln, die Beförderung, die Verwertung und die Beseitigung von nicht gefährlichen und gefährlichen Abfällen, einschließlich der Überwachung derartiger Vorgänge sowie der Überwachung der Deponien nach deren Schließung, sofern diese Maßnahmen von einem Abfallsammler oder -behandler gemäß § 2 Abs. 6 Z 3 oder 4 AWG 2002 durchgeführt werden.
+**ANHANG 1**
+**TÄTIGKEITEN IM SINN DES § 2 Abs. 1:**
+- 1. Der Betrieb von Anlagen, die in Anhang I der Richtlinie 2008/1/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 24 vom 29. Jänner 2008, S. 8, genannt sind und einer Genehmigung oder Bewilligung nach bundesrechtlichen Vorschriften bedürfen, wie insbesondere gemäß § 77a iVm Anlage 3 der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194, § 37 Abs. 1 iVm Anhang 5 des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102, § 121 und § 121f Abs. 1 des Mineralrohstoffgesetzes (MinroG), BGBl. I Nr. 38/1999, § 5 Abs. 3 des Emissionsschutzgesetzes für Kesselanlagen (EG-K), BGBl. I Nr. 150/2004. Dies gilt nicht für die Tätigkeiten, die der Z 12 unterliegen, sowie für den Betrieb von Anlagen oder Anlagenteilen, die überwiegend für Zwecke der Forschung, Entwicklung und Erprobung neuer Erzeugnisse und Verfahren genutzt werden.
+- 2. Abfallbewirtschaftungsmaßnahmen, wie das Einsammeln, die Beförderung, die Verwertung und die Beseitigung von nicht gefährlichen und gefährlichen Abfällen, einschließlich der Überwachung derartiger Vorgänge sowie der Überwachung der Deponien nach deren Schließung, sofern diese Maßnahmen von einem Abfallsammler oder behandler gemäß § 2 Abs. 6 Z 3 oder 4 AWG 2002 durchgeführt werden.
 - 3. Maßnahmen der Bewirtschaftung (Minimierung, Behandlung, Verwertung und Beseitigung) von mineralischen Abfällen, das sind Abfälle, die direkt beim Aufsuchen, Gewinnen, Aufbereiten und Lagern von mineralischen Rohstoffen sowie beim Betrieb von Steinbrüchen entstehen, durch Einrichtungen und Unternehmen, die mineralische Rohstoffe im Tagebau oder Untertagebau zu wirtschaftlichen Zwecken gewinnen, einschließlich der Gewinnung im Bohrlochbergbau und des Aufbereitens der gewonnenen Materialien. Dies gilt nicht für das wasserrechtlich ohne besondere Bewilligung zulässige Einleiten von Wasser und das Wiedereinleiten von abgepumptem Grundwasser. Dies gilt weiters nicht, soweit die zuständige Behörde die Anforderungen für die Ablagerung von nicht gefährlichen Abfällen, die beim Aufsuchen mineralischer Rohstoffe entstehen, mit Ausnahme von Öl und Evaporiten außer Gips und Anhydrit, sowie für die Ablagerung von unverschmutztem Boden und von Abfall, der beim Gewinnen, Aufbereiten und Lagern von Torf anfällt, verringert oder ausgesetzt hat.
 - 4. Sämtliche Ableitungen, Einleitungen oder Einbringungen in Gewässer, die einer Bewilligung nach dem WRG 1959 bedürfen.
 - 5. Wasserentnahme und Aufstauung von Gewässern, die einer Bewilligung nach dem WRG 1959 bedürfen.
 - 6. Die Herstellung, Verwendung, Lagerung, Verabreichung, das Abfüllen, die Freisetzung in die Umwelt und die innerbetriebliche Beförderung von
-  - - gefährlichen Stoffen und gefährlichen Zubereitungen im Sinn der §§ 2 und 3 des Chemikaliengesetzes 1996 (ChemG 1996), BGBl. I Nr. 53/1997,
-  - - Pflanzenschutzmitteln im Sinn des § 2 Abs. 1 des Pflanzenschutzmittelgesetzes 1997, BGBl. I Nr. 60, und
-  - - Biozid-Produkten im Sinn des § 2 Abs. 1 Z 2 des Biozid-Produkte-Gesetzes (BiozidG), BGBl. I Nr. 105/2000,
+  - – gefährlichen Stoffen und gefährlichen Zubereitungen im Sinn der §§ 2 und 3 des Chemikaliengesetzes 1996 (ChemG 1996), BGBl. I Nr. 53/1997,
+  - – Pflanzenschutzmitteln im Sinn des Art. 2 Abs. 1 der Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24. November 2009, S. 1, und
+  - – Biozid-Produkten im Sinn des § 2 Abs. 1 Z 2 des Biozid-Produkte-Gesetzes (BiozidG), BGBl. I Nr. 105/2000,
 soweit diese Tätigkeiten nicht von Z 13 erfasst werden.
 - 7. Die Beförderung gefährlicher oder umweltschädlicher Güter auf der Straße, auf der Schiene, auf Binnengewässern, auf See oder in der Luft (§ 1 Abs. 1 bis 3 des Gefahrgutbeförderungsgesetzes (GGBG), BGBl. I Nr. 145/1998).
 - 8. Der Betrieb der unter lit. a angeführten Anlagen, soweit sie nicht schon von einer der vorstehenden Ziffern erfasst sind, sofern für sie eine Genehmigung nach der GewO 1994, dem AWG 2002, dem MinroG oder dem EG-K erforderlich ist, in Bezug auf die Ableitung der unter lit. b angeführten Schadstoffe in die Atmosphäre:
   - a)
-    - - Kokereien
-    - - Raffinerien für Erdöl (ausgenommen Unternehmen, die nur Schmiermittel aus Erdöl herstellen)
-    - - Anlagen zur Kohlevergasung und Kohleverflüssigung
-    - - Wärmekraftwerke und andere Verbrennungsanlagen mit einer Wärme-Nennleistung von mehr als 50 MW
-    - - Röst- und Sinteranlagen mit einer Kapazität von mehr als 1 000 Tonnen Erz im Jahr
-    - - Integrierte Anlagen zur Erzeugung von Roheisen und Rohstahl
-    - - Eisengießereien mit Schmelzanlagen mit einem Fassungsvermögen von mehr als 5 Tonnen
-    - - Anlagen zur Erzeugung und zum Schmelzen von Nichteisenmetallen mit Anlagen mit einem Gesamtfassungsvermögen von mehr als 1 Tonne für Schwermetalle und 500 kg für Leichtmetalle
-    - - Anlagen zur Herstellung von Zement und Drehofenkalk
-    - - Anlagen zur Erzeugung und Verarbeitung von Asbest und zur Herstellung von Asbesterzeugnissen
-    - - Anlagen zur Herstellung von Glas- und Gesteinsfasern
-    - - Anlagen zur Herstellung von Normal- und Spezialglas mit einem Fassungsvermögen von mehr als 5 000 Tonnen pro Jahr
-    - - Anlagen zur Herstellung von Grobkeramik, insbesondere feuerfestem Normalstein, Steinrohren, Ziegelsteinen für Wände und Fußböden sowie Dachziegeln
-    - - chemische Anlagen für die Herstellung von Olefinen, Olefinderivaten, Monomeren und Polymeren
-    - - chemische Anlagen für die Herstellung anderer organischer Zwischenerzeugnisse
-    - - Anlagen für die Herstellung anorganischer Grundchemikalien
-    - - Anlagen, die dazu bestimmt sind, gefährliche Abfälle, einschließlich toxischer Abfälle, durch Verbrennen zu beseitigen
-    - - Anlagen zur Beseitigung anderer fester und flüssiger Abfälle durch Verbrennen
-    - - Anlagen zur chemischen Erzeugung von Papiermasse mit einer Produktionskapazität von mindestens 25 000 Tonnen im Jahr.
+  - – Kokereien
+  - – Raffinerien für Erdöl (ausgenommen Unternehmen, die nur Schmiermittel aus Erdöl herstellen)
+  - – Anlagen zur Kohlevergasung und Kohleverflüssigung
+  - – Wärmekraftwerke und andere Verbrennungsanlagen mit einer Wärme-Nennleistung von mehr als 50 MW
+  - – Röst- und Sinteranlagen mit einer Kapazität von mehr als 1 000 Tonnen Erz im Jahr
+  - – Integrierte Anlagen zur Erzeugung von Roheisen und Rohstahl
+  - – Eisengießereien mit Schmelzanlagen mit einem Fassungsvermögen von mehr als 5 Tonnen
+  - – Anlagen zur Erzeugung und zum Schmelzen von Nichteisenmetallen mit Anlagen mit einem Gesamtfassungsvermögen von mehr als 1 Tonne für Schwermetalle und 500 kg für Leichtmetalle
+  - – Anlagen zur Herstellung von Zement und Drehofenkalk
+  - – Anlagen zur Erzeugung und Verarbeitung von Asbest und zur Herstellung von Asbesterzeugnissen
+  - – Anlagen zur Herstellung von Glas- und Gesteinsfasern
+  - – Anlagen zur Herstellung von Normal- und Spezialglas mit einem Fassungsvermögen von mehr als 5 000 Tonnen pro Jahr
+  - – Anlagen zur Herstellung von Grobkeramik, insbesondere feuerfestem Normalstein, Steinrohren, Ziegelsteinen für Wände und Fußböden sowie Dachziegeln
+  - – chemische Anlagen für die Herstellung von Olefinen, Olefinderivaten, Monomeren und Polymeren
+  - – chemische Anlagen für die Herstellung anderer organischer Zwischenerzeugnisse
+  - – Anlagen für die Herstellung anorganischer Grundchemikalien
+  - – Anlagen, die dazu bestimmt sind, gefährliche Abfälle, einschließlich toxischer Abfälle, durch Verbrennen zu beseitigen
+  - – Anlagen zur Beseitigung anderer fester und flüssiger Abfälle durch Verbrennen
+  - – Anlagen zur chemischen Erzeugung von Papiermasse mit einer Produktionskapazität von mindestens 25 000 Tonnen im Jahr.
   - b)
-    - - Schwefeldioxid und andere Schwefelverbindungen
-    - - Stickstoffmonoxide und andere Stickstoffverbindungen
-    - - Kohlenmonoxid
-    - - organische Stoffe und insbesondere Kohlenwasserstoffe (außer Methan)
-    - - Schwermetalle und metallhaltige Verbindungen
-    - - Staub, Asbest (Schwebeteilchen und Fasern), Glas- und Gesteinsfasern
-    - - Chlor und Chlorverbindungen
-    - - Fluor und Fluorverbindungen
+  - – Schwefeldioxid und andere Schwefelverbindungen
+  - – Stickstoffmonoxide und andere Stickstoffverbindungen
+  - – Kohlenmonoxid
+  - – organische Stoffe und insbesondere Kohlenwasserstoffe (außer Methan)
+  - – Schwermetalle und metallhaltige Verbindungen
+  - – Staub, Asbest (Schwebeteilchen und Fasern), Glas- und Gesteinsfasern
+  - – Chlor und Chlorverbindungen
+  - – Fluor und Fluorverbindungen
 - 9. Jegliches Arbeiten mit gentechnisch veränderten Mikroorganismen in geschlossenen Systemen, einschließlich ihrer Beförderung (§ 4 Z 2, 3, 4 und 7 des Gentechnikgesetzes (GTG), BGBl. Nr. 510/1994).
 - 10. Jede absichtliche Freisetzung gentechnisch veränderter Organismen in die Umwelt, sowie die Beförderung und das Inverkehrbringen dieser Organismen (§ 4 Z 3, 20 und 21 GTG). Dies gilt nicht für Tätigkeiten, die der Z 14 unterliegen.
 - 11. Die Verbringung von Abfällen, für die eine Genehmigungspflicht oder ein Verbot im Sinn der Verordnung 1013/2006/EG des Europäischen Parlaments und des Rates über die Verbringung von Abfällen, ABl. Nr. L 190 vom 12. Juli 2006, S. 1 bis 98, besteht.
-- 12. Der Betrieb von Anlagen, die einer Genehmigung oder Bewilligung nach landesrechtlichen Vorschriften bedürfen, die in Umsetzung der Richtlinie 96/61/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 257 vom 10. Oktober 1996, S. 26, erlassen wurden.
+- 12. Der Betrieb von Anlagen, die in Anhang I der Richtlinie 2008/1/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 24 vom 29. Jänner 2008, S. 8, genannt sind und einer Genehmigung oder Bewilligung nach landesrechtlichen Vorschriften bedürfen.
 - 13. Die Verwendung von gefährlichen Stoffen und gefährlichen Zubereitungen, Pflanzenschutzmitteln und Biozid-Produkten zum Schutz der Pflanzen gegen Krankheiten und Schädlinge.
 - 14. Jedes sonstige absichtliche Ausbringen genetisch veränderter Organismen in die Umwelt im Sinn der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG, ABl. Nr. L 106 vom 17. April 2001.
+- 15. Der Betrieb von Speicherstätten gemäß der Richtlinie 2009/31/EG über die geologische Speicherung von Kohlendioxid, ABl. Nr. L 140 vom 5. Juni 2009, S. 114.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40105883","since":"2009-06-20"} -->

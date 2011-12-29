@@ -1281,6 +1281,12 @@ Die Umweltorganisationen haben das Recht, die Einhaltung von Umweltschutzvorschr
 
 § 121e. Der Inhaber einer in der Anlage 3 zur Gewerbeordnung 1994 angeführten Aufbereitungsanlage hat die Behörde (§§ 170, 171) unverzüglich über einen nicht unter § 182 fallenden Unfall mit erheblichen Auswirkungen auf die Umwelt zu unterrichten.
 
+## § 121f
+<!-- {"label":"§ 121f","id":"NOR40134798","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
+
+§ 121f. (1) §§ 121 bis 121e sind auch für die Abscheidung von Kohlenstoffdioxidströmen aus Anlagen im Sinne des § 121 Abs. 1 für die Zwecke der geologischen Speicherung anzuwenden.
+(2) Abs. 1 gilt nicht für Anlagen oder Anlagenteile, die ausschließlich der Forschung, Entwicklung und Erprobung neuer Erzeugnisse und Verfahren, insbesondere im Labor- oder Technikumsmaßstab, dienen.
+
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12091436","since":"1999-01-01"} -->
 
@@ -2222,7 +2228,7 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (3) Die von einer in der Anlage 3 der Gewerbeordnung 1994 angeführten Aufbereitungsanlage ausgehenden Lärmemissionen sind als Lden (Tag-Abend-Nacht-Lärmindex) und als Lnight (Nachtlärmindex) im Sinne der Verordnung gemäß § 11 Bundes-LärmG jeweils an der Aufbereitungsanlagengrenze anzugeben. Die Angabe des jeweiligen Wertes ist nur für jene Punkte der Aufbereitungsanlagengrenze erforderlich, an denen der Lden den Wert von 55 dB, A-bewertet, und bzw. oder der Lnight den Wert von 50 dB, A-bewertet, erreicht bzw. übersteigt; sonst genügt die begründete Angabe, dass der Lden den Wert von 55 dB, A-bewertet, und bzw. oder der Lnight den Wert von 50 dB, A-bewertet, unterschreitet. Es sind auf Verlangen der Behörde die für die Ausbreitungsrechnung erforderlichen weiteren schalltechnischen auf die Aufbereitungsanlage bezogenen Angaben (zB Schallleistungspegel, Schalldruckpegel, Emissionspunkte und Angaben über auf dem Betriebsgelände befindliche relevante Schallhindernisse) anzugeben.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40124661","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 223","id":"NOR40134797","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
 
 **Inkrafttreten**
 § 223. (1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, mit 1. Jänner 1999 in Kraft.
@@ -2245,6 +2251,7 @@ S. 13, zuletzt geändert durch die Richtlinie 2003/105/EG, ABl. Nr. L 345 vom 31
 (15) § 222a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2006 tritt mit 1. Jänner 2011 in Kraft.
 (16) Durch das Bundesgesetz BGBl. I Nr. 84/2006 wird die Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12 umgesetzt.
 (17) Abfallentsorgungsanlagen, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 115/2009 bewilligt sind oder die zu diesem Zeitpunkt bereits in Betrieb sind, müssen bis zum 1. Mai 2012 den Anforderungen des § 119a entsprechen; hievon ausgenommen ist § 119a Abs. 5 zweiter Satz, dem bis zum 1. Mai 2014 nachzukommen ist.
+(17a) Bestehende Deponien, in denen bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 144/2011 mehr als 80 % bergbauliche Abfälle abgelagert wurden und deren Deponiebetreiber ein Bergbauberechtigter ist, unterliegen als Abfallentsorgungsanlagen diesem Bundesgesetz, sofern der Konsens auf bergbauliche Abfälle eingeschränkt wird. Weiters gelten bereits geschlossene und in Stilllegung oder Nachsorge befindliche Deponien als Abfallentsorgungsanlagen, sofern mehr als 80 % bergbauliche Abfälle abgelagert wurden und der Deponiebetreiber ein Bergbauberechtigter war. Der Bergbauberechtigte hat im Rahmen seiner Mitwirkungspflicht glaubhaft zu machen, welche Abfälle abgelagert wurden. Bei Inkrafttreten des Bundesgesetzes BGBl. I Nr. 144/2011 anhängige Verfahren betreffend im ersten Satz genannte Deponien sind nach den bisher geltenden Rechtsvorschriften von den bisher zuständigen Behörden zu Ende zu führen.
 (18) Auf Abfallentsorgungsanlagen, die nach den bis zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 115/2009 geltenden Rechtsvorschriften stillgelegt worden sind, sind § 109 Abs. 3 vorletzter und letzter Satz sowie §§ 114 Abs. 2, 117a, 119a und 119b nicht anzuwenden.
 (19) Auf Abfallentsorgungsanlagen, bei denen die Betreiber
 - 1. die Annahme von Abfällen vor dem 1. Mai 2006 eingestellt haben und
@@ -2253,6 +2260,8 @@ sind die §§ 114 Abs. 2, 117a, 119a und 119b nicht anzuwenden, wenn diese Abfal
 (20) Durch das Bundesgesetz BGBl. I Nr. 115/2009 wird die Richtlinie 2006/21/EG über die Bewirtschaftung von Abfällen aus der mineralgewinnenden Industrie und zur Änderung der Richtlinie 2004/35/EG, ABl. Nr. L 102 vom 11.04.2006 S. 15, umgesetzt.
 (21) §§ 116 Abs. 2, 119 Abs. 3 Z 6 und § 120 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2010, treten am Tag nach der Veröffentlichung im Bundesgesetzblatt in Kraft.
 (22) Die Förderzinsverordnung 2006, BGBl. II Nr. 83, tritt mit Ablauf des 31. Dezember 2010 außer Kraft. § 69 Abs. 2, 3a, 3b und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft. § 69 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2010 und die Förderzinsverordnung 2006 sind auf die vor dem 1. Jänner 2011 geförderten Kohlenwasserstoffe auch dann anzuwenden, wenn die Abrechnung nach diesem Zeitpunkt erfolgt.
+(23) § 121f in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2011 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
+(24) Durch § 121f in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2011 werden Bestimmungen der Richtlinie 2008/1/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. L 24 vom 29.01.2008 S. 8-29, zuletzt geändert durch die Richtlinie 2009/31/EG über die geologische Speicherung von Kohlendioxid, ABl. L 140 vom 05.06.09 S. 114-135, umgesetzt.
 
 ## § 224
 <!-- {"label":"§ 224","id":"NOR40026510","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
