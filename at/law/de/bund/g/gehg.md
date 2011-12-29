@@ -944,7 +944,7 @@ das im Zeitpunkt des Ausscheidens noch lebt,
 freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten und auch das nur einmal die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hatten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 der Anspruch des älteren Ehegatten, in den Fällen der Z 2 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Eine Abfertigung nach Z 1 und 2 gebührt nicht, wenn im Zeitpunkt des Austritts ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40114981","since":"2007-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40133923","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Bemessung der Abfertigung**
 § 27. (1) Die Abfertigung beträgt, abgesehen von den Fällen des § 26 Abs. 3,
@@ -962,7 +962,7 @@ freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließ
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
 des Monatsbezuges.
-(2a) Für Beamte nach § 1 Abs. 14 PG 1965 und § 136b BDG 1979 ist Abs. 2 mit der Maßgabe anzuwenden, dass anstelle der ruhegenussfähigen Gesamtdienstzeit die gemäß § 20c Abs. 2 relevante Dienstzeit heranzuziehen ist. Dienstzeiten, die nicht im laufenden Dienstverhältnis zurückgelegt wurden, sind nicht heranzuziehen,
+(2a) Für Beamte nach § 1 Abs. 14 PG 1965 ist Abs. 2 mit der Maßgabe anzuwenden, dass anstelle der ruhegenussfähigen Gesamtdienstzeit die gemäß § 20c Abs. 2 relevante Dienstzeit heranzuziehen ist. Dienstzeiten, die nicht im laufenden Dienstverhältnis zurückgelegt wurden, sind nicht heranzuziehen,
 - 1. soweit die Dienstzeit im anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuss besteht,
 - 2. wenn das andere Dienstverhältnis noch andauert oder in einer Weise beendet wurde, durch die ein Abfertigungsanspruch erloschen ist, oder im anderen Dienstverhältnis ein Beitrag zur betrieblichen Mitarbeiter- und Selbständigenvorsorge geleistet wurde,
 - 3. wenn der Beamte bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß heranzuziehen. Eine Rückerstattung gemäß Abs. 4 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
@@ -2475,7 +2475,7 @@ ruhegenussfähig ist. Zeiten, in denen der Beamte des Exekutivdienstes Anspruch 
 so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR40103676","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 77a","id":"NOR40133960","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 77a. (1) Dem Beamten des Exekutivdienstes gebührt eine ruhegenussfähige Ergänzungszulage, wenn
@@ -2488,8 +2488,8 @@ so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage na
 - 2. mit den Qualitäten des Personalplans kann das Auslangen gefunden werden.
 (2) Die Ergänzungszulage gebührt,
 - 1. wenn dem Beamten des Exekutivdienstes im Fall einer Betrauung gemäß § 145d Abs. 1 BDG 1979 ein Fixgehalt gebührte, in der Höhe des Unterschiedes zwischen
-  - a) seinem Monatsbezug - mit Ausnahme der Kinderzulage – sowie der Vergütungen nach § 82 bis § 83 und
-  - b) dem jeweiligen Fixgehalt,“
+  - a) seinem Monatsbezug sowie der Vergütungen nach § 82 bis § 83 und
+  - b) dem jeweiligen Fixgehalt,
 - 2. wenn dem Beamten des Exekutivdienstes, dem eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebühren würde, in der Höhe des Unterschiedes zwischen
   - a) seiner Funktionszulage und
   - b) der jeweiligen höheren Funktionszulage,
@@ -2872,20 +2872,19 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (11) Auf Kompaniekommandanten, die bis zum 31. Dezember 1998 abberufen worden sind, ist § 93 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 weiter anzuwenden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40010732","since":"2003-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 94","id":"NOR40133969","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ergänzungszulage**
 § 94. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die von der Militärperson nicht zu vertreten sind, gebührt ihr bei Anwendung des § 93 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
 - 1. im ersten Jahr nach der Zuweisung: 90%,
-- 2. im zweiten Jahr nach der Zuweisung: 75
+- 2. im zweiten Jahr nach der Zuweisung: 75%,
 - 3. im dritten Jahr nach der Zuweisung: 50%
 des Unterschiedsbetrages zwischen ihrer jeweiligen neuen Funktionszulage und der für die bisherige Funktion vorgesehenen Funktionszulage. Ist für die neue Verwendung keine Funktionszulage vorgesehen, ist der Prozentsatz von der Höhe der bisherigen Funktionszulage zu bemessen.
 (2) In den Fällen des § 93 Abs. 6 gilt Abs. 1 mit der Abweichung, daß die Ergänzungszulage nach den Prozentsätzen des Unterschiedsbetrages zwischen
-- 1. dem jeweiligen Monatsbezug mit Ausnahme der Kinderzulage und der Teuerungszulage oder
+- 1. dem jeweiligen Monatsbezug mit Ausnahme der Teuerungszulage oder
 - 2. dem jeweiligen Fixgehalt
 und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt zu bemessen ist.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 138/1997)
 (5) Der Anspruch auf Ergänzungszulage nach den Abs. 1 oder 2 erlischt spätestens drei Jahre nach der Abberufung. Er erlischt schon vorher, wenn
 - 1. die Militärperson in dieselbe Funktionsgruppe eingestuft wird wie jene, der die Funktion zugeordnet war, aus der sie gemäß § 93 abberufen worden ist, oder in eine höhere Funktionsgruppe eingestuft wird oder
 - 2. die Militärperson der Aufforderung der Dienstbehörde, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt.
@@ -3290,16 +3289,16 @@ und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt h�
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend von Abs. 3a für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
 
 ## § 112a
-<!-- {"label":"§ 112a","id":"NOR12117421","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 112a","id":"NOR40133976","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **ABSCHNITT XI**
 **ÜBERGANGSBESTIMMUNGEN**
 **UNTERABSCHNITT A**
 **Allgemeine Übergangsbestimmungen**
-**Haushaltszulage und Kinderzulage**
+**Haushaltszulage, Kinderzulage und Kinderzuschuss**
 § 112a. (1) Ansprüche auf den Grundbetrag der Haushaltszulage enden spätestens mit Ablauf des 30. April 1995.
-(2) Wenn die Voraussetzungen nach wie vor gegeben sind, gelten Ansprüche auf einen Steigerungsbetrag der Haushaltszulage ab 1. Mai 1995 als Ansprüche auf Kinderzulage.
-(3) Das Außerkrafttreten des § 4 Abs. 3 in der bis zum Ablauf des 31. Juli 1999 geltenden Fassung bewirkt kein vorzeitiges Enden des Anspruches auf eine nach dieser Bestimmung oder einer gleichartigen früheren Bestimmung gewährten Kinderzulage.
+(2) Wenn die Voraussetzungen nach wie vor gegeben sind, gelten Ansprüche auf einen Steigerungsbetrag der Haushaltszulage ab 1. Mai 1995 als Ansprüche auf Kinderzulage und ab 1. Jänner 2012 als Ansprüche auf Kinderzuschuss.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 140/2011)
 
 ## § 112b
 <!-- {"label":"§ 112b","id":"NOR40020332","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
@@ -5107,7 +5106,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40125711","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 175","id":"NOR40133997","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5442,9 +5441,14 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 1. § 113 Abs. 11a letzter Satz mit 1. Jänner 2004,
 - 2. § 10 Abs. 4 Z 2 mit 19. August 2009,
 - 3. § 12 Abs. 2 Z 1 lit. b, § 12 Abs. 2 Z 7 lit. d, § 13d samt Überschrift, § 21g Abs. 7, § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 2, 4 und 6, § 59 Abs. 2, § 59a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 1 und 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 und 3, § 115 Abs. 1, § 116d Abs. 3, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2 und § 165 Abs. 1, 3 und 4 mit 1. Jänner 2011,
-- 4. § 61 Abs. 8 (Anm.: richtig: § 61 Abs. 8 letzter Satz idF Änderungsziffer 39) mit 1. September 2011,
+- 4. § 61 Abs. 8 in der Fassung des Art. 122 Z 39 des Bundesgesetzes BGBl. I Nr. 111/2010 mit 1. September 2011,
 - 5. § 22b mit 1. Jänner 2013,
 - 6. sowie der Entfall des § 83b samt Überschrift mit Ablauf des 31. Dezember 2011.
+(68) In der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten in Kraft:
+- 1. § 3 Abs. 2, § 4 samt Überschrift, § 12a Abs. 4 und 5, § 12c Abs. 1 und 6, § 12e, § 12f, § 12g Abs. 2, § 12h samt Überschrift, § 13c Abs. 1 und 4, § 20c Abs. 3, § 21a Z 8, § 21d Z 2, 21g Abs. 4, § 22 Abs. 9a, § 28 Abs. 3, § 36 Abs. 2 Z 1 und 2, § 36b Abs. 2, § 40 Abs. 3, § 54 Abs. 3, § 77 Abs. 7, § 82 Abs. 6a, § 83a Abs. 3, § 94a Abs. 2 und § 113g Abs. 2 und 6, sowie die Aufhebung des § 6 Abs. 4 und 5 und § 83a Abs. 2 mit 1. Jänner 2012,
+- 2. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 2, 4 und 6, § 59 Abs. 2, § 59a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 1 und 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2 und § 165 Abs. 1, 3 und 4 mit 1. Februar 2012.
+(69) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten mit 1. Jänner 2012 in Kraft und mit Ablauf des 31. Dezember 2012 außer Kraft.
+(70) Auf Beamtinnen und Beamte, deren Versetzung oder Übertritt in den Ruhestand spätestens mit 31. Dezember 2011 wirksam wird oder deren Erklärung nach § 15 BDG 1979 vor dem 1. Dezember 2011 unwiderruflich wurde, ist § 20c Abs. 3 in der am 31. Dezember 2011 geltenden Fassung weiter anzuwenden. Nicht dem § 20c Abs. 3 in der ab 1. Jänner 2012 geltenden Fassung entsprechende Bescheide, mit denen Jubiläumszuwendungen aus Anlass einer Versetzung oder eines Übertritts in den Ruhestand gewährt wurden, werden mit 1. Jänner 2012 wirkungslos.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
