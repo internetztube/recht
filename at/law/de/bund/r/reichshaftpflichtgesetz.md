@@ -105,6 +105,11 @@ Unberührt bleiben die Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs wo
 
 § 9d. Die §§ 7a und 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2007 treten mit 1. Juli 2007 in Kraft. Die geänderten Bestimmungen sind auf Schadensereignisse anzuwenden, die sich nach dem 30. Juni 2007 ereignet haben.
 
+## § 9e
+<!-- {"label":"§ 9e","id":"NOR40134662","since":"2011-12-29","amended_by":"BGBl. I Nr. 138/2011"} -->
+
+§ 9e. Die §§ 7a und 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2011 treten mit 1. Jänner 2012 in Kraft. Die geänderten Bestimmungen sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Dezember 2011 ereignet haben.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160134","since":"1943-09-01"} -->
 
