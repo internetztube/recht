@@ -13,16 +13,16 @@ language_status: "official"
 # Auslandszulagen- und -hilfeleistungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40115951","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40134217","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **1. TEIL**
-AUSLANDSZULAGEN
+**AUSLANDSZULAGEN**
 **1. Abschnitt**
 **Anspruch auf Auslandszulage**
 **Anspruchsvoraussetzungen**
 § 1. (1) Bediensteten des Bundes gebührt eine Auslandszulage für die Dauer
 - 1. ihrer Entsendung zu einem Einsatz gemäß § 1 Z 1 lit. a bis c des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997,
-- 2. der inländischen Vor- und Nachbereitung ihrer Entsendung zu einem Einsatz nach Z 1,
+- 2. der inländischen Vor- und Nachbereitung ihrer Entsendung in unmittelbarem zeitlichen und sachlichen Zusammenhang zu einem Einsatz nach Z 1,
   - 3. a) der sonstigen Vor- und Nachbereitung ihrer Entsendung in unmittelbarem zeitlichen und sachlichen Zusammenhang zu einem Einsatz nach Z 1 oder
   - b) ihrer Entsendung zu Übungen und Ausbildungsmaßnahmen gemäß § 1 Z 1 lit. d KSE-BVG,
 - 4. ihrer Entsendung zu Übungen und Ausbildungsmaßnahmen gemäß § 1 Z 2 KSE-BVG.
@@ -36,7 +36,7 @@ nicht anzuwenden.
 (5) Erhält der Bedienstete für die Tätigkeit selbst, zu der er entsandt worden ist, oder im Zusammenhang mit ihr Zuwendungen von dritter Seite, so hat er diese Zuwendungen dem Bund abzuführen.
 (6) Abs. 5 ist nicht anzuwenden, wenn
 - 1. die Zuwendung lediglich zur Bestreitung der notwendigen Unterkunft und Verpflegung dient oder
-- 2. die Zuwendung durch die Vereinten Nationen in Höhe von maximal einer Werteinheit als mission subsistence allowance erfolgt oder
+- 2. die Zuwendung durch die Vereinten Nationen in Höhe von maximal einer Werteinheit als Taggeld und/oder Urlaubsgeld erfolgt oder
 - 3. der Bedienstete auf alle nach dem 1. Abschnitt des 1. Teiles dieses Bundesgesetzes gebührenden Leistungen schriftlich verzichtet, wobei ein teilweiser Verzicht unzulässig ist. Ein Verzicht ist rechtsunwirksam, wenn ihm eine Bedingung beigefügt ist.
 
 ## § 2
@@ -70,13 +70,13 @@ nicht anzuwenden.
 | 4 | 26 |
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12017512","since":"1999-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40134218","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Zuschläge**
 § 4. Als Zuschläge kommen in Betracht
 - 1. der Zonenzuschlag auf Grund der geographischen Lage des Ortes, an dem der Einsatz oder die Übung oder die Ausbildungsmaßnahme stattfindet,
 - 2. der Klimazuschlag auf Grund außergewöhnlicher klimatischer oder besonderer Umweltverhältnisse, soweit diese nicht bereits mit dem Zonenzuschlag abgedeckt sind,
-- 3. der Krisenzuschlag auf Grund der besonderen Umstände des Auslandseinsatzes,
+- 3. der Einsatzzuschlag auf Grund der besonderen Umstände im Einsatzraum,
 - 4. der Ersteinsatzzuschlag auf Grund der besonderen Erschwernisse, die sich während der Anlaufphase eines Auslandseinsatzes ergeben,
 - 5. der Funktionszuschlag bei Ausübung bestimmter Funktionen,
 - 6. der Gefahrenzuschlag für Personen, die in einem Einsatz überwiegend und unmittelbar mit der Beseitigung von besonderen Gefahrenpotentialen oder der Überwachung dieser Tätigkeiten beauftragt sind,
@@ -98,61 +98,76 @@ nicht anzuwenden.
 § 6. Der Klimazuschlag beträgt bei einem Einsatz überwiegend in einem Wüstengebiet oder Steppengebiet oder Gebiet mit tropischem Regenwaldklima 2 Werteinheiten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40017122","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40134219","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
-**Krisenzuschlag**
-§ 7. (1) Der Krisenzuschlag beträgt
-- 1. bei einem Einsatz in Krisengebieten mit anhaltenden oder wiederholt aufflammenden bewaffneten Konflikten 9 Werteinheiten,
-- 2. bei einem Einsatz auf ehemals von einem bewaffneten Konflikt erfaßten Gebiet und einer damit verbundenen Gefährdung durch zurückgebliebene, verborgene oder nicht erkennbare Kampfmittel 6 Werteinheiten,
-- 3. bei einem Katastropheneinsatz 5 Werteinheiten,
-- 4. im Falle eines Seuchenbekämpfungseinsatzes, der nicht im Zuge eines Einsatzes gemäß Z 3 erfolgt, 6 Werteinheiten.
-(2) Treffen bei einem Einsatz mehrere Voraussetzungen nach Abs. 1 Z 1 bis 4 zusammen, so gebührt der Krisenzuschlag für die jeweils am höchsten abzugeltende Voraussetzung.
+**Einsatzzuschlag**
+§ 7. (1) Der Einsatzzuschlag beträgt
+| 1. bei einem Einsatz in Krisengebieten mit aktuell anhaltenden bewaffneten Konflikten | 10 Werteinheiten, |
+| 2. bei einem Einsatz in Krisengebieten mit wiederholt aufflammenden bewaffneten Konflikten („post-war“) | 7 Werteinheiten, |
+| 3. bei einem Einsatz in Krisengebieten mit wiederholt gegen das Leben von Personen gerichteten terroristischen Anschlägen | 5 Werteinheiten, |
+| 4. bei einem Einsatz auf ehemals von einem bewaffneten Konflikt erfassten Gebiet und einer damit verbundenen Gefährdung durch zurückgebliebene, verborgene oder nicht erkennbare Kampfmittel | 4 Werteinheiten, |
+| 5. bei einem Einsatz zur Katastrophenhilfe sowie zu Such- und Rettungsdiensten | 3 Werteinheiten, |
+| 6. bei einem Einsatz zur humanitären Hilfe | 2 Werteinheiten. |
+(2) Erhöht sich die Intensität eines Einsatzes durch vermehrte direkte Gewaltanwendung gegen entsendete Personen in einem Einsatz gemäß Abs. 1 Z 2 bis 6, erhöht sich der jeweilige Einsatzzuschlag um eine Werteinheit.
+(3) Treffen bei einem Einsatz mehrere Voraussetzungen nach Abs. 1 Z 1 bis 6 zusammen, so gebührt der Einsatzzuschlag für die jeweils am höchsten abzugeltende Voraussetzung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12017516","since":"1999-04-01"} -->
+<!-- {"label":"§ 8","id":"NOR40134220","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ersteinsatzzuschlag**
-§ 8. (1) Der Ersteinsatzzuschlag während der Anlaufphase eines Auslandseinsatzes einer geschlossenen Einheit beträgt im Falle eines Auslandseinsatzes zur
-- 1. Friedenssicherung 3 Werteinheiten,
-- 2. humanitären Hilfe, Katastrophenhilfe sowie zu Such- und Rettungsdiensten 1,5 Werteinheiten.
-(2) Die Dauer der Anlaufphase nach Abs. 1 ist im Fall eines Auslandseinsatzes zur
-- 1. Friedenssicherung mit höchstens sechs Monaten,
-- 2. humanitären Hilfe, Katastrophenhilfe sowie zu Such- und Rettungsdiensten mit höchstens drei Monaten
+§ 8. (1) Der Ersteinsatzzuschlag während der Anlaufphase eines Auslandseinsatzes beträgt im Falle eines Auslandseinsatzes zur
+| 1. Friedenssicherung | 3 Werteinheiten, |
+| 2. Katastrophenhilfe | 1,5 Werteinheiten. |
+(2) Die Dauer der Anlaufphase nach Abs. 1 ist im Fall eines Auslandseinsatzes von
+- 1. geschlossenen Einheiten zur
+  - a) Friedenssicherung mit höchstens sechs Monaten,
+  - b) Katastrophenhilfe mit höchstens drei Monaten und
+- 2. Einzelpersonen zur
+  - a) Friedenssicherung mit höchstens drei Monaten,
+  - b) Katastrophenhilfe mit höchstens einem Monat
 anzusetzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40115952","since":"2009-12-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40134221","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
-Funktionszuschlag
-§ 9. (1) Der Funktionszuschlag beträgt für eine dauernde Tätigkeit als
-- 1. Vorgesetzte oder Vorgesetzter und/oder Kommandantin oder Kommandant der entsandten Einheit oder Kommandantin oder Kommandant eines großen Verbandes 10 Werteinheiten,
-- 2. Bataillonskommandant 8 Werteinheiten,
-- 3. Kompaniekommandant 6 Werteinheiten,
-- 4. Zugskommandant 4 Werteinheiten,
-- 5. Gruppenkommandant 2 Werteinheiten,
-- 6. Arzt 6 Werteinheiten,
-- 7. Dienstführender Unteroffizier 3 Werteinheiten,
-- 8. Kommandogruppenkommandant 3 Werteinheiten,
-- 9. Stellvertreter des Vorgesetzen und/oder Stellvertreter des Kommandanten der entsandten Einheit 6 Werteinheiten,
-- 10. Stellvertreter des Bataillonskommandanten 5 Werteinheiten,
-- 11. Stellvertreter des Kompaniekommandanten 4 Werteinheiten,
-- 12. Stellvertreter des Zugskommandanten 3 Werteinheiten,
-- 13. Truppenpsychologe 6 Werteinheiten,
-- 14. leitender Offizier des Sachbereiches Logistik (S 4) 3 Werteinheiten,
-- 15. Karteimittelführer 2 Werteinheiten,
-- 16. Personalbearbeiter 2 Werteinheiten,
-- 17. Administrator einer Einheit 3 Werteinheiten.
-(2) Bei der Ausübung von mehr als einer Funktion gemäß Abs. 1 gebührt der Funktionszuschlag für die jeweils am höchsten abzugeltende Funktion.
-(3) Bei Entsendung gemäß § 1 Abs. 1 Z 3 und 4 gebührt der Funktionszuschlag in halber Höhe.
+**Funktionszuschlag**
+§ 9. (1) Der Funktionszuschlag beträgt für die dauernde Tätigkeit als
+| 1. Kommandantin oder Kommandant großer Verband | 10 Werteinheiten, |
+| 2. Kommandantin oder Kommandant kleiner Verband | 8 Werteinheiten, |
+| 3. Kompaniekommandantin oder Kompaniekommandant | 6 Werteinheiten, |
+| 4. Zugskommandantin oder Zugskommandant | 4 Werteinheiten, |
+| 5. Halbzugskommandantin oder Halbzugskommandant | 3 Werteinheiten, |
+| 6. Gruppenkommandantin oder Gruppenkommandant | 2 Werteinheiten, |
+| 7. Kommandogruppenkommandantin oder Kommandogruppenkommandant | 2 Werteinheiten, |
+| 8. Administratorin oder Administrator einer Einheit | 3 Werteinheiten. |
+(2) Der Funktionszuschlag erhöht sich für eine dauernde Tätigkeit als Vorgesetzte oder Vorgesetzter einer entsandten Einheit, wenn diese Tätigkeit zusätzlich zu einer anderen Tätigkeit gemäß Abs. 1 Z 1 bis 4 ausgeübt wird um zwei Werteinheiten.
+(3) Der Funktionszuschlag beträgt für die dauernde Tätigkeit als
+| 1. Chefin oder Chef des Stabes im Kommando eines großen Verbandes | 6 Werteinheiten, |
+| 2. Fachexpertin oder Fachexperte mit einem einschlägigen abgeschlossenen Universitätsstudium | 6 Werteinheiten, |
+| 3. Leitende Offizierin oder leitender Offizier eines Sachbereiches im Kommando eines großen Verbandes | 4 Werteinheiten, |
+| 4. Fachoffizierin oder Fachoffizier und Fachunteroffizierin oder Fachunteroffizier im Kommando eines großen Verbandes | 3 Werteinheiten |
+(4) Bei der Ausübung von mehr als einer Funktion gemäß Abs. 1 und 3 gebührt der Funktionszuschlag für die am höchsten abzugeltende Funktion.
+(5) Der Funktionszuschlag beträgt für eine Beobachtertätigkeit bei einer eigenständigen Mission als
+| 1. Sektorkommandantin oder Sektorkommandant | 4 Werteinheiten, |
+| 2. Kommandantin oder Kommandant eines Beobachterteams | 2 Werteinheiten. |
+(6) Wird ausschließlich die Tätigkeit als Vorgesetzte oder Vorgesetzter eines nationalen und/oder internationalen Kontingentes wahrgenommen, beträgt der Funktionszuschlag bei:
+| 1. Kontingenten ab der Stärke eines großen Verbandes | 12 Werteinheiten, |
+| 2. Kontingenten ab der Stärke eines kleinen Verbandes | 10 Werteinheiten, |
+| 3. kompaniestarken Kontingenten | 8 Werteinheiten, |
+| 4. zugsstarken Kontingenten | 6 Werteinheiten. |
+(7) Der Funktionszuschlag vermindert sich für Stellvertreterinnen oder Stellvertreter der in Abs. 1 Z 1 bis 3, Abs. 5 Z 1 und Abs. 6 genannten Tätigkeiten um zwei Werteinheiten.
+(8) Bei Entsendung gemäß § 1 Abs. 1 Z 3 und 4 gebührt der Funktionszuschlag in halber Höhe.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12017518","since":"1999-04-01"} -->
+<!-- {"label":"§ 10","id":"NOR40134222","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Gefahrenzuschlag**
 § 10. Der Gefahrenzuschlag beträgt für Personen, die in einem Einsatz überwiegend und unmittelbar
 - 1. mit der Beseitigung von Spreng- und Zündmitteln, Minen, Blindgängern und gefährlichen radioaktiven, biologischen, chemischen oder brennbaren Kampfstoffen oder der Überwachung dieser Tätigkeiten beauftragt sind 5 Werteinheiten,
 - 2. mit der Beseitigung von gefährlichen radioaktiven oder chemischen Stoffen oder der Überwachung dieser Tätigkeiten beauftragt sind 3 Werteinheiten,
-- 3. mit dem Suchen und Retten von Personen aus Vertrümmerungen, Verschüttungen und Einschließungen in gefährdeten Räumen, insbesondere im urbanen Bereich beauftragt sind 3 Werteinheiten.
+- 3. mit dem Suchen und Retten von Personen aus Vertrümmerungen, Verschüttungen und Einschließungen in gefährdeten Räumen, insbesondere im urbanen Bereich beauftragt sind 3 Werteinheiten,
+- 4. mit der Bekämpfung von Seuchen beauftragt sind ............................................... 4 Werteinheiten,
+- 5. mit Aufgaben der Spezialaufklärung beauftragt sind, sofern diese Aufgaben mit einer außergewöhnlichen Gefährdung für Leib und Leben verbunden ist und nicht durch § 1 Abs. 4 abgegolten wird......................................................... 4 Werteinheiten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40048745","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -161,7 +176,7 @@ Funktionszuschlag
 § 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch den jeweils zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler festzusetzen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40115956","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40134223","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Auszahlung der Auslandszulage**
 § 12. (1) Die Auslandszulage ist monatlich im nachhinein auszuzahlen.
@@ -170,7 +185,7 @@ Funktionszuschlag
 - 1. der Unterkunfts- und Verpflegszuschlag gemäß § 11,
 - 2. 50% der nach Abzug von Z 1 verbleibenden Auslandszulage.
 (4) Auszahlungsbeträge oder einzelne Bestandteile sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
-(5) Die Auslandszulage verringert sich bei einem Einsatz der Vereinten Nationen, bei dem eine mission subsistence allowance gemäß § 1 Abs. 6 Z 2 bezahlt wird, um 12,5 % einer Werteinheit.
+(5) Die Auslandszulage verringert sich bei einem Einsatz der Vereinten Nationen, bei dem ein Taggeld und/oder Urlaubsgeld gemäß § 1 Abs. 6 Z 2 bezahlt wird, um 12,5 % einer Werteinheit.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048823","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -328,21 +343,21 @@ zu Tode kommt.
 (Anm.: Abs. 5 tritt mit Ablauf des 31. 12. 2004 außer Kraft)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40115957","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 28","id":"NOR40134225","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Dauer des Anspruches**
 § 28. (1) Der Anspruch auf die Bereitstellungsprämie beginnt
-- 1. mit dem der Annahme der schriftlichen Meldung nachfolgenden Tag oder
+- 1. mit der Annahme der schriftlichen Meldung oder
 - 2. im Fall der unmittelbaren Weiterverpflichtung mit Beginn des Weiterverpflichtungszeitraumes.
 (2) Die Bereitstellungsprämie ist einzustellen für die Dauer
 - 1. des Bezuges der Auslandszulage gemäß § 1 Abs. 1 Z 1 oder
 - 2. einer mehr als einmonatigen krankheitsbedingten Abwesenheit, sofern diese nicht auf einen Dienstunfall zurück zu führen ist, oder
 - 3. des Entfalls der Bezüge.
 (3) Besteht der Anspruch auf Bereitstellungsprämie nicht für einen vollen Kalendermonat, so gebührt für jeden Kalendertag, für den ein Anspruch besteht, der verhältnismäßige Teil der entsprechenden Bereitstellungsprämie.
-(4) (Anm.: Tritt mit Ablauf des 31. 12. 2004 außer Kraft)
+(Anm.: Abs. 4 tritt mit Ablauf des 31. 12. 2004 außer Kraft)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40088926","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 29","id":"NOR40134226","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Rückerstattung und Ersatz zu Unrecht empfangener Leistungen**
 § 29. (1) Personen, deren Auslandseinsatzbereitschaft aus Gründen des § 25 Abs. 4 Z 1 und 2 vorzeitig endet, haben, sofern während ihrer jeweiligen Auslandseinsatzbereitschaft
@@ -352,6 +367,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (2) Zu Unrecht empfangene Beträge nach diesem Teil (Übergenüsse) sind, soweit sie nicht im guten Glauben empfangen wurden, dem Bund zu ersetzen.
 (3) Bei der Hereinbringung der rückzuerstattenden Bereitstellungsprämien sowie von Übergenüssen ist § 55 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31, anzuwenden.
 (4) Abs. 1 ist nicht anzuwenden, wenn die mangelnde Eignung gemäß § 25 Abs. 4 Z 2 auf Grund eines Dienstunfalls festgestellt wurde.
+(5) Abs. 1 ist nicht anzuwenden, wenn die mangelnde Eignung gemäß § 25 Abs. 4 Z 2 auf Grund des Eintritts einer Schwangerschaft festgestellt wurde.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40048834","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -370,7 +386,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 § 31. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40115958","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 32","id":"NOR40134227","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Inkrafttreten**
 § 32. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 12 Abs. 4 mit 1. April 1999 in Kraft.
@@ -391,6 +407,7 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (12) In der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 treten in Kraft:
 - 1. § 9 Abs. 1 Z 1 mit 1. Dezember 2009 und
 - 2. § 1 Abs. 6 Z 1, § 12 Abs. 5 und § 28 Abs. 2 mit 1. Jänner 2010.
+(13) § 1 Abs. 1 Z 2, § 1 Abs. 6 Z 2, § 4 Z 3, § 7 samt Überschrift, § 8, § 9, § 10 Z 4 und 5, § 12 Abs. 5, § 16 Abs. 4, § 28 Abs. 1 Z 1, § 29 Abs. 5 und § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten mit XX.XX.XXXX in Kraft.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40049144","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -401,12 +418,11 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (3) Mit Ablauf des 31. Dezember 2004 treten die §§ 27 Abs. 5 und 28 Abs. 4 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40048838","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 34","id":"NOR40134228","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Übergangsbestimmung**
-§ 34. (1) Auf Personen, die vor dem 1. April 1999 in das Ausland entsandt worden sind, sind bis zum Ablauf ihrer Entsendung die bisherigen Bestimmungen weiter anzuwenden.
-(2) Für die Anwendbarkeit dieses Bundesgesetzes werden Entsendungen, die nach dem 1. April 1999 verlängert werden, mit dem Tag als abgelaufen gewertet, an dem die Entsendung ohne diese Verlängerung abgelaufen wäre.
-(3) Der 2. Teil dieses Bundesgesetzes ist nur auf Todesfälle von Personen anzuwenden, deren Entsendung nach dem 30. Juni 2002 erfolgte oder nach diesem Zeitpunkt verlängert wurde.
+§ 34. (1) Auf Personen, die vor dem 1. Jänner 2012 in das Ausland entsandt worden sind, sind bis zum Ablauf ihrer Entsendung die bisherigen Bestimmungen weiter anzuwenden.
+(2) Für die Anwendbarkeit dieses Bundesgesetzes werden Entsendungen, die nach dem 1. Jänner 2012 verlängert werden, mit dem Tag als abgelaufen gewertet, an dem die Entsendung ohne diese Verlängerung abgelaufen wäre.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40048839","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
