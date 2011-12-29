@@ -137,11 +137,11 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) An die Stelle des in Abs. 2 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40089199","since":"2007-07-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40134230","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ruhegenussbemessungsgrundlage**
 § 5. (1) 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
-(2) Für jeden vollen Monat, der zwischen dem Tag der Wirksamkeit der Versetzung in den Ruhestand und dem Tag liegt, mit dessen Ablauf der Beamte frühestens jeweils seine Versetzung in den Ruhestand nach § 2 Abs. 1 Z 1 oder 3 in Verbindung mit § 54a Abs. 1 oder 2 bewirken hätte können, ist der Ruhebezug (mit Ausnahme der Kinderzulage) um 0,35% zu vermindern. Die Kürzung darf insgesamt 15% nicht überschreiten.
+(2) Für jeden vollen Monat, der zwischen dem Tag der Wirksamkeit der Versetzung in den Ruhestand und dem Tag liegt, mit dessen Ablauf der Beamte frühestens jeweils seine Versetzung in den Ruhestand nach § 2 Abs. 1 Z 1 oder 3 in Verbindung mit § 54a Abs. 1 oder 2 bewirken hätte können, ist der Ruhebezug (mit Ausnahme der Kinderzulage) um 0,35% zu vermindern. Die Kürzung darf insgesamt 15% nicht überschreiten. Bei Ruhestandsversetzungen nach § 2 Abs. 1 Z 4 findet keine Verminderung des Ruhebezuges statt.
 (3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,15% pro Monat, bei einer Ruhestandsversetzung nach § 2b 0,175% pro Monat.
 (4) Bleibt der Beamte nach Vollendung seines 65. Lebensjahres im Dienststand, so ist der Ruhebezug für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsletzten und dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand liegt, um 0,35% zu erhöhen. Die Erhöhung darf insgesamt 12,6% nicht überschreiten.
 (5) Abs. 2 ist nur auf Beamte anzuwenden, die nach dem 31. Dezember 1954 geboren sind.
@@ -238,14 +238,14 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (6) Der Versorgungsgenuss und die nach diesem Bundesgesetz gebührenden Zulagen bilden zusammen den Versorgungsbezug.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40080721","since":"2006-01-01","amended_by":"BGBl. I Nr. 129/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40134232","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ausmaß des Witwen- und Witwerversorgungsgenusses**
 § 14. (1) Das Ausmaß des Witwen- und Witwerversorgungsgenusses ergibt sich aus einem Prozentsatz des Ruhegenusses, der dem Beamten oder der Beamtin gebührte oder im Falle seines oder ihres Todes im Dienststand gebührt hätte, wenn er oder sie an seinem oder ihrem Todestag in den Ruhestand versetzt worden wäre. Ein gänzliches oder teilweises Ruhen des Ruhegenusses ist dabei außer Acht zu lassen.
 (2) Zur Ermittlung des Prozentsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten oder der überlebenden Ehegattin in Prozent an der Berechnungsgrundlage des verstorbenen Beamten oder der verstorbenen Beamtin errechnet. Bei einem Anteil von 100% beträgt der Prozentsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin mit 60 und nach unten hin mit Null begrenzt.
 (3) Berechnungsgrundlage des überlebenden oder verstorbenen Ehegatten oder der überlebenden oder verstorbenen Ehegattin ist jeweils das Einkommen nach Abs. 4 in den letzten zwei Kalenderjahren vor dem Todestag des Beamten oder der Beamtin, geteilt durch 24. Abweichend davon ist die Berechnungsgrundlage des verstorbenen Ehegatten oder der verstorbenen Ehegattin das Einkommen nach Abs. 4 der letzten vier Kalenderjahre vor dem Todestag, geteilt durch 48, wenn die Verminderung des Einkommens in den letzten beiden Kalenderjahren vor dem Tod auf Krankheit oder Arbeitslosigkeit zurückzuführen ist oder in dieser Zeit die selbständige oder unselbständige Erwerbstätigkeit wegen Krankheit, Gebrechen oder Schwäche eingeschränkt wurde und dies für die Witwe (den Witwer) günstiger ist.
 (4) Als Einkommen nach Abs. 3 gelten:
-- 1. Erwerbseinkommen nach § 55 Abs. 2 Z 4 lit. a bis c,
+- 1. Erwerbseinkommen nach § 55 Abs. 2 Z 4,
 - 2. wiederkehrende Geldleistungen
   - a) aus der gesetzlichen Sozialversicherung (mit Ausnahme eines Kinderzuschusses und eines besonderen Steigerungsbetrages zur Höherversicherung) und aus der Arbeitslosenversicherung sowie nach den Bestimmungen über die Arbeitsmarktförderung und die Sonderunterstützung,
   - b) auf Grund gleichwertiger landesgesetzlicher oder bundesgesetzlicher Regelungen der Unfallfürsorge,
@@ -313,7 +313,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40093860","since":"2008-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40134233","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Kinderzulage zu berücksichtigen gewesen ist.
@@ -339,7 +339,7 @@ des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienb
 - c) verheiratet ist und die Einkünfte des Ehegatten zur Bestreitung
 des angemessenen Lebensunterhaltes ausreichen.
 (11) Einkünfte im Sinne dieses Bundesgesetzes sind die im § 2 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, angeführten Einkünfte, soweit sie nicht steuerfrei sind. Als Einkünfte aus nichtselbstständiger Arbeit gelten jedoch auch
-- a) wiederkehrende Geldleistungen aus der gesetzlichen Unfall- und Krankenversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963, und gleichartigen landesgesetzlichen Vorschriften,
+- a) wiederkehrende Geldleistungen aus der gesetzlichen Unfall- und Krankenversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963, und gleichartigen landesgesetzlichen Vorschriften,
 - b) die Geldleistungen (abzüglich der Fahrtkostenvergütung) nach dem 2. Hauptstück sowie nach den §§ 45 Abs. 1 bis 4, 46 und 47 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31, die Verpflegung, die Abfindung für die Verpflegung, der Familienunterhalt, die Wohnkostenbeihilfe und die Entschädigung bei Übungen nach dem Heeresgebührengesetz 2001,
 - c) die Geldleistungen nach § 4 des Bundesgesetzes über die Entsendung von Soldaten zur Hilfeleistung in das Ausland, BGBl. I Nr. 55/2001,
 - d) die Beihilfen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, und
@@ -976,7 +976,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40104576","since":"2008-11-01","amended_by":"BGBl. I Nr. 15/2009"} -->
+<!-- {"label":"§ 60","id":"NOR40134235","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1001,6 +1001,7 @@ der Vollpension nicht überschreiten.
 (11) Die §§ 5 Abs. 3 und 16 Abs. 11 gelten auch für Personen, die am 30. Juni 2007 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
 (11a) § 639 ASVG ist sinngemäß anzuwenden.
 (12) § 638 Abs. 1 bis 3 und 5 ASVG ist sinngemäß anzuwenden.
+(13) Die §§ 14 und 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 sowie die Aufhebung des § 11 lit. a durch das Bundesgesetz BGBl. I Nr. 140/2011 gelten auch für Personen, die zum Zeitpunkt des In-Kraft-Tretens dieser Bestimmungen Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
@@ -1013,7 +1014,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40129910","since":"2011-07-28","amended_by":"BGBl. I Nr. 49/2011"} -->
+<!-- {"label":"§ 62","id":"NOR40134236","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1064,6 +1065,7 @@ der Vollpension nicht überschreiten.
 (23) § 67 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 tritt mit 1. Jänner 2005 in Kraft.
 (24) § 37 Abs. 2 und 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (25) § 55 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2011 tritt mit 1. Juli 2011 in Kraft.
+(26) § 31 samt Überschrift und § 54 sowie die Aufhebung des § 11 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten mit 1. Jänner 2012 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
