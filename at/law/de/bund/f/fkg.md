@@ -285,7 +285,7 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 § 17. Die FMA hat jede Aufsichtsmaßnahme zu ergreifen, die sie für erforderlich hält, um ein Umgehen der Branchenvorschriften durch die von ihr beaufsichtigten Unternehmen eines Finanzkonglomerats zu verhindern und gegen ein solches Vorgehen einzuschreiten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40119909","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40135032","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
 
 **3. HAUPTSTÜCK**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -294,6 +294,7 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 (3) § 14 Abs. 3 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2006 tritt mit 1. Jänner 2007 in Kraft.
 (4) § 9 Abs. 3, § 10 Abs. 3 und § 14 Abs. 3 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 treten am 1. April 2009 in Kraft.
 (5) § 13 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 tritt mit 1. August 2010 in Kraft.
+(6) § 4 Abs. 3, § 5 Abs. 6, § 11 Abs. 2 Z 4, § 12 Abs. 4 und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2011 treten mit 31. Dezember 2011 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053607","since":"2005-01-01"} -->
@@ -306,8 +307,10 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 § 20. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40104885","since":"2009-03-26"} -->
+<!-- {"label":"Art. 1","id":"NOR40135033","since":"2011-12-29"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 22/2009, zu den §§ 9, 10 und 14, BGBl. I Nr. 70/2004)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2007/44/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Änderung der Richtlinie 92/49/EWG des Rates sowie der Richtlinien 2002/83/EG, 2004/39/EG, 2005/68/EG und 2006/48/EG in Bezug auf Verfahrensregeln und Bewertungskriterien für die aufsichtsrechtliche Beurteilung des Erwerbs und der Erhöhung von Beteiligungen im Finanzsektor (ABl. Nr. L 247 vom 21.09.2007, S. 1)
+**(Anm.: aus BGBl. I Nr. 145/2011, zu den §§ 4, 5, 11 und 12, BGBl. I Nr. 70/2004)**
+Dieses Bundesgesetz dient der Umsetzung der
+- 1. Richtlinie 2010/76/EU zur Änderung der Richtlinien 2006/48/EG, 2006/49/EG im Hinblick auf die Eigenkapitalanforderungen für Handelsbuch und Wiederverbriefungen und im Hinblick auf die aufsichtliche Überprüfung der Vergütungspolitik (ABl. Nr. L 329/ vom 14.12.2010, S. 3) sowie
+- 2. Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) (ABl. Nr. L 331 vom 15.12.2010, S. 120).
