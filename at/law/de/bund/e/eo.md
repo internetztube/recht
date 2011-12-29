@@ -4506,6 +4506,11 @@ Eine zur Deckung der Kosten oder der Schadenersatzansprüche von der gefährdete
 **Inkrafttreten und Übergangsbestimmung zur Novelle BGBl. I Nr. 111/2010**
 § 415. § 78 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Mai 2011 in Kraft. § 80 Z 2 tritt mit 1. Jänner 2011 in Kraft und ist in dieser Fassung anzuwenden, wenn die Ladung oder Verfügung nach dem 30. Juni 2009 zugestellt worden ist. § 249 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Juli 2011 in Kraft und ist in dieser Fassung anzuwenden, wenn der Exekutionsantrag nach dem 30. Juni 2011 bei Gericht einlangt.
 
+## § 416
+<!-- {"label":"§ 416","id":"NOR40134796","since":"2011-12-29","amended_by":"BGBl. I Nr. 139/2011"} -->
+
+§ 416. § 290 Abs. 1 Z 10 und § 290a Abs. 1 Z 6 in der Fassung BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 
