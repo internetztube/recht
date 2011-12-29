@@ -77,12 +77,12 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40121112","since":"2010-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40133892","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Aufnahme**
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
   - 1. a) bei Verwendungen gemäß § 6c die österreichische Staatsbürgerschaft,
-  - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft, die Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgerinnen und Staatsbürgern (Inländerinnen und Inländern), oder die Anerkennung als Flüchtling oder Person mit subsidiärem Schutzstatus nach der Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304/2004 S. 12,
+  - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft oder unbeschränkter Zugang zum österreichischen Arbeitsmarkt,
 - 2. die volle Handlungsfähigkeit, ausgenommen ihre Beschränkung wegen Minderjährigkeit,
 - 3. die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit der vorgesehenen Verwendung verbunden sind, sowie die Erfüllung der in besonderen Vorschriften festgesetzten Bedingungen, und
 - 4. ein Lebensalter von mindestens 15 Jahren.
@@ -503,10 +503,10 @@ sobald feststeht, dass der jeweilige Anlass die Dauer eines Monats überschreite
 (2) Abweichend vom Abs. 1 entfällt bei einem nicht vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas v jener Teil der Funktionszulage oder des fixen Monatsentgelts, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Vertragsbedienstete in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40125751","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40134007","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Nebengebühren, Zulagen und Vergütungen**
-§ 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Kinderzulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt bzw. der Versetzung in den Ruhestand im Sinne des § 20c Abs. 3 Z 2 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54, ist das Enden des Dienstverhältnisses der Vertragsbediensteten oder des Vertragsbediensteten gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, oder dem Allgemeinen Pensionsgesetz (APG), BGBl. I Nr. 142/2004, ausgenommen auf eine Berufsunfähigkeits- oder Invaliditätspension, erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
+§ 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt bzw. der Versetzung in den Ruhestand im Sinne des § 20c Abs. 3 Z 2 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54, ist das Enden des Dienstverhältnisses der Vertragsbediensteten oder des Vertragsbediensteten gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, oder dem Allgemeinen Pensionsgesetz (APG), BGBl. I Nr. 142/2004, ausgenommen auf eine Berufsunfähigkeits- oder Invaliditätspension, erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie beträgt
 | in der Entlohnungsgruppe | Entlohnungsstufe | Euro |
 | p 1 bis p 5, e, d, c, b | 150,4 € |
@@ -717,13 +717,13 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 (3) Der blinde Vertragsbedienstete hat jedenfalls Anspruch auf Erhöhung des Urlaubsausmaßes um 40 Stunden.
 
 ## § 27c
-<!-- {"label":"§ 27c","id":"NOR40125757","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 27c","id":"NOR40134015","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Änderung des Urlaubsausmaßes**
 § 27c. (1) Das in den §§ 27a und 27b ausgedrückte Urlaubsausmaß ändert sich entsprechend, wenn die oder der Vertragsbedienstete
 - 1. nicht vollbeschäftigt ist oder
 - 2. eine Dienstfreistellung, ausgenommen eine solche nach § 25 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967, oder eine Außerdienststellung in Anspruch nimmt.
-(2) Anlässlich jeder Verfügung einer Änderung des Beschäftigungsausmaßes im Sinne des Abs. 1 und des § 27a Abs. 8 ist das gemäß §§ 27a und 27b ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend dem über das gesamte Kalenderjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
+(2) Anlässlich jeder Verfügung einer Änderung des Beschäftigungsausmaßes im Sinne des Abs. 1 und des § 27a Abs. 8 ist das gemäß §§ 27a und 27b ausgedrückte Urlaubsausmaß für das jeweilige Kalenderjahr entsprechend dem über das gesamte Kalenderjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Ergeben sich bei dieser Neuberechnung Teile von Stunden, sind sie auf ganze Stunden aufzurunden. Nicht verfallene Ansprüche auf Erholungsurlaub aus vorangegangenen Kalenderjahren bleiben davon unberührt.
 
 ## § 27e
 <!-- {"label":"§ 27e","id":"NOR12108368","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -1006,7 +1006,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (4) Die Zeit des Karenzurlaubes ist in dienst- und besoldungsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40047676","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 30","id":"NOR40134019","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Enden des Dienstverhältnisses**
 § 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet
@@ -1022,10 +1022,10 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (2) Ein Dienstverhältnis auf Probe kann von jedem Vertragsteil jederzeit gelöst werden.
 (3) Eine entgegen den Vorschriften des § 32 ausgesprochene Kündigung ist rechtsunwirksam. Eine entgegen den Vorschriften des § 34 ausgesprochene Entlassung gilt als Kündigung, wenn der angeführte Auflösungsgrund einen Kündigungsgrund im Sinne des § 32 Abs. 2 oder 4 darstellt; liegt auch kein Kündigungsgrund vor, so ist die ausgesprochene Entlassung rechtsunwirksam.
 (4) In den Fällen des Abs. 3 ist § 17 Abs. 3 zweiter und dritter Satz sinngemäß anzuwenden.
-(5) Ein Vertragsbediensteter hat dem Bund im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 Z 2), durch vorzeitige Auflösung (§ 34) oder durch Kündigung (§ 32) die Ausbildungskosten zu ersetzen, wenn die Ausbildungskosten für die betreffende Verwendung am Tag der Beendigung dieser Ausbildung das Sechsfache des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V zuzüglich allfälliger Teuerungszulagen übersteigen. Der Ersatz der Ausbildungskosten entfällt, wenn
-- 1. das Dienstverhältnis mehr als fünf Jahre (bei Piloten mehr als acht Jahre) nach der Beendigung der Ausbildung geendet hat,
-- 2. das Dienstverhältnis vom Dienstgeber aus den im § 32 Abs. 2 Z 2 und 5 und Abs. 4 angeführten Gründen gekündigt worden ist oder
-- 3. der Vertragsbedienstete aus den im § 34 Abs. 5 angeführten wichtigen Gründen aus dem Dienstverhältnis ausgetreten ist.
+(5) Eine Vertragsbedienstete oder ein Vertragsbediensteter hat dem Bund im Fall des Endens des Dienstverhältnisses durch einverständliche Lösung (Abs. 1 Z 2), durch vorzeitige Auflösung (§ 34) oder durch Kündigung (§ 32) die Ausbildungskosten zu ersetzen. Der Ersatz der Ausbildungskosten reduziert sich pro vollendetem Monat des Dienstverhältnisses nach der Beendigung der Ausbildung um ein Sechzigstel, bei Pilotinnen und Piloten um ein Sechsundneunzigstel. Der Ersatz der Ausbildungskosten entfällt, wenn
+- 1. das Dienstverhältnis vom Dienstgeber aus den im § 32 Abs. 2 Z 2 und 5 und Abs. 4 angeführten Gründen gekündigt worden ist,
+- 2. die oder der Vertragsbedienstete aus den im § 34 Abs. 5 angeführten wichtigen Gründen aus dem Dienstverhältnis ausgetreten ist oder
+- 3. die Ausbildungskosten für die betreffende Verwendung das Sechsfache des Gehaltes der Gehaltsstufe 2 der Dienstklasse V einer Beamtin oder eines Beamten der Allgemeinen Verwaltung zuzüglich allfälliger Teuerungszulagen nicht übersteigen.
 (6) Bei der Ermittlung der Ausbildungskosten sind
 - 1. die Kosten einer Grundausbildung,
 - 2. die Kosten, die dem Bund aus Anlaß der Vertretung des Vertragsbediensteten während der Ausbildung erwachsen sind, und
@@ -1095,7 +1095,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12117472","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 34","id":"NOR40134021","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Vorzeitige Auflösung des Dienstverhältnisses**
 § 34. (1) Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde (§ 4 Abs. 3), vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist von jedem Teil aus wichtigen Gründen gelöst werden.
@@ -1109,9 +1109,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (3) Ist ein strafgerichtliches Urteil gegen einen Vertragsbediensteten ergangen, das nach den bestehenden gesetzlichen Vorschriften den Verlust jedes öffentlichen Amtes unmittelbar zur Folge hat, so gilt das Dienstverhältnis mit dem Zeitpunkt der Rechtskraft des Urteiles als aufgelöst und jeder Anspruch des Vertragsbediensteten aus dem Dienstvertrag als erloschen.
 (4) Das gleiche gilt
 - 1. bei Vertragsbediensteten in einer gemäß § 6c Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
-- 2. bei anderen Vertragsbediensteten
-  - a) für den Fall des Verlustes der österreichischen Staatsbürgerschaft, wenn weder die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lt. b erfaßten Landes gegeben ist noch die Nachsicht nach § 3 Abs. 2 vor dem Verlust erteilt worden ist,
-  - b) für den Fall des Verlustes der Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes oder die österreichische Staatsbürgerschaft gegeben ist oder die Nachsicht nach § 3 Abs. 2 vor dem Verlust erteilt worden ist.
+- 2. bei anderen Vertragsbediensteten für den Fall des Wegfalls der Erfüllung der Aufnahmeerfordernisse gemäß § 3 Abs. 1 Z 1 lit. b, wenn nicht die Nachsicht nach § 3 Abs. 2 vor dem Wegfall erteilt worden ist.
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
@@ -1134,7 +1132,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (4) Auf Sonderverträge, die anläßlich der Betrauung mit einer Leitungsfunktion befristet abgeschlossen werden, ist § 4 Abs. 4 nicht anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40089031","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 36a","id":"NOR40134022","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Abschnitt Ia**
 **Verwaltungspraktikum**
@@ -1147,10 +1145,10 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 - 5. Lehrabschluss nach dem Berufsausbildungsgesetz oder
 - 6. beendete Schulpflicht.
 (2) Das Verwaltungspraktikum umfasst eine Einführung in die einschlägige Verwaltungstätigkeit, nach Möglichkeit eine ergänzende kursmäßige Ausbildung sowie die praktische Erprobung auf einem Arbeitsplatz. Das Verwaltungspraktikum endet spätestens nach einer Gesamtdauer von zwölf Monaten.
-(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme der §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50d BDG 1979 bezieht, §§ 21 bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
+(3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50d BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40093684","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 36b","id":"NOR40134023","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Rechte des Verwaltungspraktikanten**
 § 36b. (1) Dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt 50% des Monatsentgelts eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2, v3 oder v4, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzunehmen:
@@ -1158,13 +1156,12 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 - 2. sonstige Universitätsabsolventen gemäß § 87 Abs. 1 des Universitätsgesetzes 2002, sonstige Fachhochschulabsolventen gemäß § 5 Abs. 2 des Fachhochschul-Studiengesetzes und Absolventen einer höheren Schule (Reife- und Diplomprüfung bzw. Reifeprüfung) zur Entlohnungsgruppe v2,
 - 3. Absolventen einer mittleren Schule oder nach Erlernung eines Lehrberufes zur Entlohnungsgruppe v3 und
 - 4. sonstige Verwaltungspraktikanten zur Entlohnungsgruppe v4.
-(2) Außer dem monatlichen Ausbildungsbeitrag gebührt dem Verwaltungspraktikanten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50% des Ausbildungsbeitrages und der Kinderzulage, die ihm für den Monat der Auszahlung zustehen. Steht der Verwaltungspraktikant während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuss des vollen Ausbildungsbeitrages und der vollen Kinderzulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Beendigung des Verwaltungspraktikums jedenfalls der Monat des Ausscheidens.
+(2) Außer dem monatlichen Ausbildungsbeitrag gebührt dem Verwaltungspraktikanten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50% des Ausbildungsbeitrages, der ihm für den Monat der Auszahlung zusteht. Steht der Verwaltungspraktikant während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuss des vollen Ausbildungsbeitrages und der vollen Kinderzulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Beendigung des Verwaltungspraktikums jedenfalls der Monat des Ausscheidens.
 (3) Gebührt der Ausbildungsbeitrag nur für einen Teil des Monats, so entfällt auf jeden Kalendertag der verhältnismäßige Teil des monatlichen Ausbildungsbeitrages.
-(4) Hinsichtlich der Ansprüche bei Verhinderung an der Teilnahme durch Unfall oder Krankheit ist § 24 Abs. 1 mit der Maßgabe anzuwenden, dass ein Anspruch auf den Ausbildungsbeitrag nach Abs. 1 und die Kinderzulage bis zur Dauer von höchstens 28 Kalendertagen besteht.
+(4) Hinsichtlich der Ansprüche bei Verhinderung an der Teilnahme durch Unfall oder Krankheit ist § 24 Abs. 1 mit der Maßgabe anzuwenden, dass ein Anspruch auf den Ausbildungsbeitrag nach Abs. 1 bis zur Dauer von höchstens 28 Kalendertagen besteht.
 (4a) Dem Verwaltungspraktikanten gebührt ein Fahrtkostenzuschuss nach Maßgabe des § 20b GehG. Der Anspruch auf Fahrtkostenzuschuss kann immer nur für Zeiträume bestehen, für die ein Ausbildungsbeitrag gebührt.
 (5) Für Verwaltungspraktikanten gilt die Reisegebührenvorschrift 1955 nach Maßgabe der für Vertragsbedienstete der Gebührenstufe 1 geltenden Bestimmungen.
-(6) Der Verwaltungspraktikant hat für ein Verwaltungspraktikum in der Dauer von zwölf Monaten Anspruch auf Freistellung im Ausmaß von 200 Stunden, wobei in den ersten sechs Monaten des Verwaltungspraktikums der Verbrauch des Freistellungsanspruches 16 Stunden für jeden begonnenen Kalendermonat nicht übersteigen darf.
-§ 27e Abs. 1 und §§ 27g bis 28 sind mit der Maßgabe anzuwenden, dass an die Stelle des Erholungsurlaubes der Freistellungsanspruch tritt.
+(6) Der Verwaltungspraktikant hat für ein Verwaltungspraktikum in der Dauer von zwölf Monaten Anspruch auf Freistellung im Ausmaß von 200 Stunden, wobei in den ersten sechs Monaten des Verwaltungspraktikums der Verbrauch des Freistellungsanspruches 16 Stunden für jeden begonnenen Kalendermonat nicht übersteigen darf. § 27e Abs. 1 und §§ 27g bis 28 sind mit der Maßgabe anzuwenden, dass an die Stelle des Erholungsurlaubes der Freistellungsanspruch tritt.
 (7) Aus wichtigen persönlichen Gründen kann dem Verwaltungspraktikanten über das im Abs. 6 angeführte Ausmaß hinaus eine dem Anlass angemessene Freistellung bis zu drei Arbeitstagen gewährt werden.
 
 ## § 36c
@@ -3243,7 +3240,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40134047","since":"2010-12-31","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 100","id":"NOR40134048","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
