@@ -545,3 +545,12 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (22) § 1, die Überschrift des Abschnitts 2, §§ 3a Abs. 3, §§ 5 Abs. 4a und b, 5c, 7 Abs. 3 und 4, Abschnitt 5 samt Überschrift, die Überschrift des Abschnitts 5a, §§ 25 und 25a, § 26a und 33 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 treten mit 1. Jänner 2010 in Kraft und sind auf Geburten nach dem 30. September 2009 anzuwenden, sofern 2009 kein Antrag auf Kinderbetreuungsgeld für Zeiträume nach dem 30. September 2009 und vor dem 1. Jänner 2010 gestellt worden ist; wird 2010 rückwirkend Kinderbetreuungsgeld für Zeiträume zwischen 1. Oktober 2009 und 31. Dezember 2009 beantragt, so besteht kein Anspruch auf Auszahlung von Kinderbetreuungsgeld für diese Zeiträume.
 (23) Die §§ 1, 8 Abs. 2, 8a, Abschnitt 3 und 4, §§ 24 und 25 jeweils in der Fassung BGBl. I Nr. 24/2009 treten mit Ablauf des 31. Dezember 2009 außer Kraft, sind jedoch auf Geburten bis 31. Dezember 2009 weiter anzuwenden. Letzteres gilt nur, sofern kein Anwendungsfall des Abs. 22 vorliegt.
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40134793","since":"2011-12-29","amended_by":"BGBl. I Nr. 139/2011"} -->
+
+§ 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
+(2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
+(3) §§ 8 Abs. 1 Z 1, 9 Abs. 3 und 24 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind auf Bezugszeiträume ab 1. Jänner 2012 anzuwenden.
+(4) § 40 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2011 tritt mit Ablauf des 31. Dezember 2011 außer Kraft, ist jedoch für Geburten bis 31. Dezember 2009 weiter anzuwenden.
+(5) § 48 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 tritt mit 1. Jänner 2012 in Kraft, ist jedoch in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2011 für Geburten bis 31. Dezember 2009 weiter anzuwenden.
