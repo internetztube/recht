@@ -448,7 +448,7 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (9) Der Inhaber einer Konzession gemäß § 3 und der Inhaber eines Unternehmens, welches unter die Ausnahmebestimmung des § 4 fällt, haben für eine Rohrleitungsanlage, für deren Inbetriebnahme zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 151/2001 bereits eine Betriebsaufnahmebewilligung erteilt wurde, den Bestimmungen des § 14a spätestens fünf Jahre nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 151/2001 erstmals nachzukommen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40119973","since":"2010-07-28","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 44","id":"NOR40134682","since":"2011-12-29","amended_by":"BGBl. I Nr. 138/2011"} -->
 
 **Vollziehung**
 § 44. (1) Dieses Bundesgesetz tritt sechs Monate nach dem seiner Kundmachung folgenden Monatsersten in Kraft. §§ 5 Abs. 1 Z 1 lit. c, 6a, 41 Abs. 2 Z 6a und 42 zweiter Halbsatz treten mit Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
@@ -456,6 +456,7 @@ sind von der Inanspruchnahme durch die Enteignung ausgenommen, sofern hiedurch i
 (1b) Die §§ 11 und 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2004 treten mit 1. Oktober 2004 in Kraft. Die geänderten Bestimmungen des § 11 sind nur auf Schadenereignisse anzuwenden, die sich nach dem 30. September 2004 ereignet haben. Bestehende Versicherungsverträge sind mit diesem Zeitpunkt an die geänderten Bestimmungen anzupassen.
 (1c) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2007 tritt mit 1. Juli 2007 in Kraft. Die geänderten Bestimmungen sind nur auf Schadenereignisse anzuwenden, die sich nach dem 30. Juni 2007 ereignet haben. Bestehende Versicherungsverträge sind mit diesem Zeitpunkt an die geänderten Bestimmungen anzupassen.
 (1d) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 tritt mit 1. August 2010 in Kraft.
+(1e) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2011 tritt mit 1. Jänner 2012 in Kraft. Die geänderten Bestimmungen sind nur auf Schadenereignisse anzuwenden, die sich nach dem 31. Dezember 2011 ereignet haben. Bestehende Versicherungsverträge sind mit diesem Zeitpunkt an die geänderten Bestimmungen anzupassen.
 (2) Verordnungen auf Grund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr betraut und zwar
 - 1. im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft hinsichtlich des § 16, soweit Verordnungen über die Vermeidung der Verunreinigung der ober- und unterirdischen Gewässer, der Vermeidung von Beeinträchtigungen von Wasseranlagen und der Vermeidung der Verschlechterung der physikalischen und biologischen Beschaffenheit der Grundstücke in Betracht kommen;
