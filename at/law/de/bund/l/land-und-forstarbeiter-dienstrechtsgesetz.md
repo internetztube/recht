@@ -550,7 +550,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 47. Dienstnehmern mit eigener Wirtschaft ist die zur Verrichtung von unaufschiebbaren Arbeiten notwendige Zeit in gegenseitigem Einvernehmen ohne Entlohnung freizugeben. Diese Freizeit bedeutet keine Unterbrechung des Dienstverhältnisses.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40125440","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 48","id":"NOR40134162","since":"2011-12-29","amended_by":"BGBl. I Nr. 1402011"} -->
 
 **Urlaub**
 § 48. (1) Dem Dienstnehmer gebührt für jedes Dienstjahr ein ununterbrochener bezahlter Urlaub. Das Urlaubsausmaß beträgt bei einer Dienstzeit von weniger als 25 Jahren 200 Stunden und erhöht sich nach Vollendung des 25. Jahres auf 240 Stunden.
@@ -564,7 +564,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (6) Das in den Abs. 1 bis 5 ausgedrückte Urlaubsausmaß
 - 1. erhöht sich entsprechend, wenn der Dienstnehmer einer verlängerten Arbeitszeit im Sinne des § 37 Abs. 5 unterliegt,
 - 2. vermindert sich entsprechend, wenn der Dienstnehmer nicht vollbeschäftigt ist.
-(7) Anlässlich jeder Änderung des Beschäftigungsausmaßes im Sinne des Abs. 6 Z 1 oder 2 ist das gemäß Abs. 1 bis 6 ausgedrückte Urlaubsausmaß für das jeweilige Dienstjahr entsprechend dem über das gesamte Dienstjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Nicht verjährte Ansprüche auf Urlaub aus vorangegangenen Dienstjahren bleiben davon unberührt.
+(7) Anlässlich jeder Änderung des Beschäftigungsausmaßes im Sinne des Abs. 6 Z 1 oder 2 ist das gemäß Abs. 1 bis 6 ausgedrückte Urlaubsausmaß für das jeweilige Dienstjahr entsprechend dem über das gesamte Dienstjahr gemessenen durchschnittlichen Beschäftigungsausmaß neu zu berechnen. Ergeben sich bei dieser Neuberechnung Teile von Stunden, sind sie auf ganze Stunden aufzurunden. Nicht verjährte Ansprüche auf Urlaub aus vorangegangenen Dienstjahren bleiben davon unberührt.
 (8) Dem Dienstnehmer sind für die Zeit seines Urlaubes so viele Urlaubsstunden als verbraucht anzurechnen, als er in diesem Zeitraum aufgrund der sich aus der regelmäßigen Wochenarbeitszeit ergebenden Arbeitszeit Arbeit zu leisten hätte.
 
 ## § 49
