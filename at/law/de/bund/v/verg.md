@@ -202,7 +202,7 @@ language_status: "official"
 (4) § 17 Abs. 1 gilt für das ZVR sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40124651","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40134923","since":"2011-12-29","amended_by":"BGBl. I Nr. 137/2011"} -->
 
 **Verwendung der Daten des Zentralen Vereinsregisters**
 § 19. (1) Die Vereinsbehörden dürfen die im Zentralen Vereinsregister verarbeiteten Daten gemeinsam benützen und Auskünfte daraus erteilen. Für die Erteilung von Auskünften gilt § 17 sinngemäß, wobei diese - abweichend von § 9 Abs. 3 - unabhängig vom Sitz eines Vereins von jeder Vereinsbehörde erster Instanz zu erteilen sind.
@@ -222,7 +222,7 @@ language_status: "official"
 - 2. schutzwürdige Geheimhaltungsinteressen Betroffener von Auskünften verletzt wurden,
 - 3. gegen Datensicherheitsmaßnahmen gemäß Abs. 4 Z 1 bis 7 verstoßen wurde oder
 - 4. ausdrücklich auf sie verzichtet wird.
-(5) Nach Maßgabe der technischen Möglichkeiten können Änderungen im ZVR, die sonst auf Grund von Mitteilungen gemäß § 14 Abs. 2 und 3 vorgenommen werden, durch einen vom Verein der Behörde namhaft gemachten organschaftlichen Vertreter unter Verwendung der Bürgerkarte (EGovG, BGBl. I Nr. 10/2004) für die Behörde vorgenommen werden. Auf diese Weise durchgeführte Änderungen sind unverzüglich den lokalen Vereinsregistern zur Verfügung zu stellen.
+(6) Nach Maßgabe der technischen Möglichkeiten können Änderungen im ZVR, die sonst auf Grund von Mitteilungen gemäß § 14 Abs. 2 und 3 vorgenommen werden, durch einen vom Verein der Behörde namhaft gemachten organschaftlichen Vertreter unter Verwendung der Bürgerkarte (EGovG, BGBl. I Nr. 10/2004) für die Behörde vorgenommen werden. Auf diese Weise durchgeführte Änderungen sind unverzüglich den lokalen Vereinsregistern zur Verfügung zu stellen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40029831","since":"2002-07-01"} -->
@@ -351,20 +351,6 @@ begeht - wenn die Tat nicht von den Strafgerichten zu verfolgen ist - eine Verwa
 **Verweisungen**
 § 32. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR40124652","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
-
-**In-Kraft-Treten, Außer-Kraft-Treten und Übergangsbestimmungen**
-§ 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 2002 in Kraft, gleichzeitig tritt das Vereinsgesetz 1951, BGBl. Nr. 233/1951, außer Kraft.
-(2) Zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Verfahren sind nach den Bestimmungen des Vereinsgesetzes 1951 zu Ende zu führen.
-(3) Vereinsstatuten der zu diesem Zeitpunkt bestehenden Vereine sind - soweit erforderlich - bis spätestens 30. Juni 2006 an die Bestimmungen dieses Bundesgesetzes anzupassen.
-(4) Die Bestimmungen über die Rechnungslegung (§ 21) und über die qualifizierte Rechnungslegung für große Vereine (§ 22) sind erstmalig auf Rechnungsjahre anzuwenden, die nach dem 31. Dezember 2002 beginnen. Die Rechtsfolgen der Größenmerkmale gemäß § 22 Abs. 1 und 2 treten ein, wenn diese Merkmale an den beiden dem 1. Jänner 2005 vorangehenden Abschlussstichtagen zutreffen; hat ein Verein ein vom Kalenderjahr abweichendes Rechnungsjahr (§ 21 Abs. 1 letzter Satz), entsprechend später.
-(5) § 19 in der Fassung des Artikels 6 des Bundesgesetzes BGBl. I Nr. 10/2004 tritt mit 1. März 2004 in Kraft. Die §§ 18 Abs. 3 und 31 Z 4 lit. e in der Fassung des Artikels 6 des Bundesgesetzes BGBl. I Nr. 10/2004 treten drei Monate nach dem durch Verordnung des Bundesministers für Inneres gemäß § 19 Abs. 4 festzulegenden Zeitpunkt der Aufnahme des Echtbetriebes des Zentralen Vereinsregisters in Kraft.
-(6) § 22 Abs. 1 und 2 und § 24 Abs. 4 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005 (Anm.: richtig: in der Fassung BGBl. I Nr. 124/2005), treten mit 1. Jänner 2007 in Kraft.
-(7) Die §§ 17 Abs. 1 und 9, 18 Abs. 4 und 19 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2008 treten mit 1. Juli 2008 in Kraft. § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2005 tritt mit Ablauf des 30. Juni 2008 außer Kraft.
-(8) Die §§ 24 Abs. 2 und 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
-(9) § 19 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40029845","since":"2002-07-01"} -->
