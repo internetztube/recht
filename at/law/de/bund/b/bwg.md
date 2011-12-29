@@ -263,7 +263,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 - 76. Freiwillige Rentenzahlungen: zusätzliche Pensionsleistungen, die einem Mitarbeiter von einem Kreditinstitut nach Ermessen im Rahmen seines variablen Vergütungspakets gewährt werden. Diese Leistungen umfassen keine Zusatzpensionen, auf die im Rahmen der betrieblichen Vorsorge ein Anspruch besteht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40130284","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40134887","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -307,6 +307,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
 § 27 ist nicht auf die Aktiva der Veranlagungsgemeinschaft anzuwenden;
 - d) unabhängig von den Eigenmittelanforderungen gemäß Z 1 und § 20 BMSVG dürfen die Eigenmittel der Mitarbeitervorsorgekasse zu keiner Zeit unter den gemäß § 9 Abs. 2 WAG 2007 zu ermittelnden Betrag absinken, wobei zur Ermittlung der Betriebsaufwendungen Anlage 1 zu § 40 BMSVG, Formblatt B, Position B.2. heranzuziehen ist.
 (8) Für Kreditinstitute, die zum Betrieb des Investmentgeschäfts, des Immobilienfondsgeschäfts oder des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind; die Vor-Ort-Prüfung umfasst auch die jeweiligen Depotbanken im Hinblick auf die Einhaltung der Bestimmungen des InvFG 2011, ImmoInvFG oder BMSVG. § 70 Abs. 1a und 1b und § 79 Abs. 4 sind für diese Kreditinstitute nicht anwendbar. § 79 Abs. 4a ist mit der Maßgabe anwendbar, dass nur Satz eins bis drei und der letzte Satz gelten.
+(9) In Bezug auf die Einhaltung der § 39 Abs. 2b Z 11, §§ 40 bis 41 sowie der Verordnung (EG) 1781/2006 findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind. § 70 Abs. 1a und 1b sowie § 79 Abs. 4 sind diesbezüglich nicht anwendbar.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40123875","since":"2011-04-30","amended_by":"BGBl. I Nr. 107/2010"} -->
@@ -3861,7 +3862,7 @@ Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40130290","since":"2011-08-02","amended_by":"BGBl. I Nr. 77/2011"} -->
+<!-- {"label":"§ 107","id":"NOR40134910","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3941,6 +3942,7 @@ Die Oesterreichische Nationalbank hat die Kostenschätzung gemäß § 79 Abs. 4b
 (71) § 41 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2010 tritt mit 1. Jänner 2011 in Kraft.
 (72) § 1 Abs. 2 Z 8 und Abs. 3, § 4 Abs. 5 Z 1, 2 und 3, § 5 Abs. 1 Z 13, § 20b Abs. 1 Z 4, § 23 Abs. 13 Z 3 und 4, § 40a Abs. 2 Z 1, § 69 Abs. 1, § 93 Abs. 2 Z 2, § 105 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 treten mit 30. April 2011 in Kraft; § 3 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 tritt mit 1. Mai 2011 in Kraft; § 30 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2010 tritt mit dem der Kundmachung folgenden Tag in Kraft; § 1 Abs. 1 Z 20, § 2 Z 58, § 3 Abs. 6 und § 9 Abs. 1 vorletzter und letzter Satz treten mit Ablauf des 29. April 2011 außer Kraft; die § 30 Abs. 2a und § 73 Abs. 7 treten mit Ablauf des Tages der Kundmachung außer Kraft.
 (73) § 1 Abs. 1 Z 13, § 2 Z 35, § 3 Abs. 4 und 8, § 22a Abs. 5 Z 5, § 23 Abs. 9 Z 3, § 25 Abs. 10 Z 9 lit. a, § 73 Abs. 1 Z 3 und § 93 Abs. 5 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2011 treten mit 1. September 2011 in Kraft.
+(74) Das Inhaltsverzeichnis hinsichtlich der §§ 8, 39c und 77b, § 2 Z 31, 61a und 65a, § 3 Abs. 3 Z 6, § 8 samt Überschrift, § 10 Abs. 8, § 15 Abs. 2 und 3, § 20 Abs. 3 (Anm.: richtig wäre: § 20b Abs. 3), § 22 Abs. 1, § 22d Abs. 6, § 22p Abs. 2, 5 Z 7 und 8, § 23 Abs. 13 Z 4c bis 4e, § 23 Abs. 14 Z 8, § 24 Abs. 3a, § 26 Abs. 9, § 27 Abs. 16a und 23, § 30 Abs. 9a, § 39c samt Überschrift, § 40 Abs. 4 und 8, § 40a Abs. 7, § 41 Abs. 3b und 9, § 69 Abs. 5 und 6, § 73 Abs. 1 Z 9 und 3, § 74 Abs. 2 und 7, § 77 Abs. 2, 5, 7 und 8, § 77a Abs. 1 bis 3, § 77b Abs. 1, 3 Z 4 und 5 sowie Abs. 4 bis 6 samt Überschrift, § 77c Abs. 4 und 9, § 105 Abs. 5 und 7 und Z 13 der Anlage zu § 39b in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2011 treten mit 31. Dezember 2011 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3958,11 +3960,13 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40130291","since":"2011-08-02"} -->
+<!-- {"label":"Art. 1","id":"NOR40134915","since":"2011-12-29"} -->
 
 **Artikel 1**
-**(Anm.: aus BGBl. I Nr. 77/2011, zu den §§ 1 3, 22a, 23, 25, 73 und 93, BGBl. Nr. 532/1993)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. Nr. L 302 vom 17.11.2009, S. 32) sowie der Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. L 176 vom 10.07.2010, S. 42) und der Richtlinie 2010/42/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren (ABl. L 176 vom 10.07.2010, S. 28) sowie der Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) – ABl. Nr. L 331 vom 15.12.2010, S. 120). Im Rahmen der Neufassung des Investmentfondsgesetzes (Artikel 2) wird auch die bereits mit BGBl. I Nr. 69/2008 umgesetzte Richtlinie 2007/16/EG berücksichtigt.
+**(Anm.: aus BGBl. I Nr. 145/2011, zu den §§ 2, 3, 8, 10, 15, 20b, 22, 22d, 22p, 23, 24, 26, 27, 30, 39c, 40, 40a, 41, 69, 73, 74, 77 77c, 105 und Z 13 der Anlage zu § 39b (dokumentalistisch Anlage 4), BGBl. Nr. 532/1993)**
+Dieses Bundesgesetz dient der Umsetzung der
+- 1. Richtlinie 2010/76/EU zur Änderung der Richtlinien 2006/48/EG, 2006/49/EG im Hinblick auf die Eigenkapitalanforderungen für Handelsbuch und Wiederverbriefungen und im Hinblick auf die aufsichtliche Überprüfung der Vergütungspolitik (ABl. Nr. L 329/ vom 14.12.2010, S. 3) sowie
+- 2. Richtlinie 2010/78/EU zur Änderung der Richtlinien 98/26/EG, 2002/87/EG, 2003/6/EG, 2003/41/EG, 2003/71/EG, 2004/39/EG, 2004/109/EG, 2005/60/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG im Hinblick auf die Befugnisse der Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung) und der Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde) (ABl. Nr. L 331 vom 15.12.2010, S. 120).
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
