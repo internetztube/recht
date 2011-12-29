@@ -822,7 +822,7 @@ tritt.
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40126078","since":"2011-02-16","amended_by":"BGBl. I Nr. 6/2011"} -->
+<!-- {"label":"§ 47","id":"NOR40134215","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -853,6 +853,9 @@ tritt.
 (18) § 1 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
 (19) § 4a, § 10 Abs. 1 und 2, § 11 Abs. 2, § 11a Abs. 2 erster Satz, § 11b Abs. 1, § 11c, § 18c Abs. 1, § 20, § 21, § 23a Abs. 5 2. Satz, § 24 Abs. 5, § 27 Abs. 3, § 37, § 38 Abs. 1 und § 41 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 treten mit 1. Jänner 2010 in Kraft.
 (20) Die den § 6a betreffende Zeile des Inhaltsverzeichnisses, § 1 Abs. 1 Z 5, § 4a Abs. 5, § 6a samt Überschrift, § 13a Abs. 4, § 19 Abs. 3, § 37, § 39 Abs. 3 und § 41 Abs. 3 sowie der Entfall des § 24 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2011 treten mit 1. März 2011 in Kraft.
+(21) In der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten in Kraft:
+- 1. Die den § 20c betreffende Zeile des Inhaltsverzeichnisses, § 6a Abs. 3, § 7 Abs. 5, § 9, § 11 Abs. 2, § 11b Abs. 1, § 11c, § 20c samt Überschrift, § 23a Abs. 1 Z 1, § 23a Abs. 2 Z 2 lit. a, § 23a Abs. 10, § 25 Abs. 2, § 27 Abs. 4, § 40 Z 11 bis 15 und § 41 Abs. 1 mit 1. Jänner 2012,
+- 2. § 6a Abs. 1 letzter Satz mit 1. Jänner 2013.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
