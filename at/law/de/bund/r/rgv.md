@@ -798,7 +798,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40125153","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 77","id":"NOR40134068","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 77. (1) § 21 Abs. 1 und § 25c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
@@ -864,6 +864,10 @@ Mit Ablauf des 31. Juli 1999 tritt § 62 samt Überschrift in der bis zu diesem 
 (31) § 35d Abs. 1, § 39 Abs. 1 bis 3, § 43 Z 1 und der Entfall des § 44 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2009 treten mit 1. Jänner 2010 in Kraft.
 (32) § 35d Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2010 in Kraft.
 (33) § 3, § 4 Z 1, § 5 Abs. 1 und 3, § 7, § 8, § 10 Abs. 3 und 4, § 11 Abs. 1 zweiter Satz, § 12 Abs. 5, § 13 Abs. 1 und 7, § 16 Abs. 6, § 22 Abs. 1, 2 und 8, § 24 erster und letzter Satz, § 25c Abs. 1, § 30 Abs. 1 und 2, § 39 Abs. 1, § 41, § 48, § 49a Abs. 2 zweiter Satz, § 74 samt Überschrift, § 74a und § 75a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. § 10 Abs. 7, § 12 Abs. 3, § 25d Abs. 3 und § 77 Abs. 28 zweiter Satz treten mit Ablauf des 31. Dezember 2010 außer Kraft.
+(34) In der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten in Kraft:
+- 1. § 11 Abs. 5 mit 1. Jänner 2011,
+- 2. § 2 Abs. 6, § 24, § 25a Abs. 2, § 25b Abs. 4, § 29, § 30 Abs. 1 zweiter Satz und Abs. 3, § 32, § 34 Abs. 1, § 35b Abs. 1 und 3, § 35c, § 35d Abs. 1 bis 3, § 35i Abs. 1, § 35j Abs. 1, § 36 Abs. 2, § 42, § 46, § 72 Abs. 1 und 4 und § 75a Abs. 2 mit 1. Jänner 2012.
+§ 34 Abs. 2, die Überschrift zu § 35j, § 42 letzter Satz und das IIIa. Hauptstück mit § 74a samt Überschrift treten mit Ablauf des 31. Dezember 2011 außer Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
