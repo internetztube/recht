@@ -294,7 +294,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Bei der Einführung von Kontrollmaßnahmen bezüglich des Umgangs von Bediensteten mit automationsunterstützten Datenverarbeitungssystemen ist mit dem Zentralausschuss im Sinne des § 10 das Einvernehmen herzustellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40115500","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40134160","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Berufung der Mitglieder der Dienststellenausschüsse**
 § 15. (1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von fünf Jahren - vom Tage der Wahl an gerechnet - berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
@@ -305,7 +305,8 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 - 1. das 19. Lebensjahr vollendet haben,
 - 2. sich mindestens sechs Monate in einem Dienst- oder Lehrverhältnis zum Bund befinden und
   - 3. a) die österreichische Staatsbürgerschaft oder
-  - b) die Staatsangehörigkeit eines Landes besitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgerinnen und Staatsbürgern (Inländerinnen und Inländern).
+  - b) den unbeschränkten Zugang zum österreichischen Arbeitsmarkt
+besitzen.
 (5a) Im Fall des Abs. 5 Z 3 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest eine Bedienstete oder einen Bediensteten in gemäß § 42a BDG 1979 oder § 6c des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, Inländerinnen oder Inländern vorbehaltener Verwendung umfasst.
 (6) Vom passiven Wahlrecht sind ausgeschlossen:
 - a) die Mitglieder der Bundesregierung, die Staatssekretärinnen oder Staatssekretäre, die Präsidentin oder der Präsident des Rechnungshofes sowie die Mitglieder einer Landesregierung (des Wiener Stadtsenates),
@@ -534,11 +535,11 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (2) § 9 Abs. 1 lit. h findet auf Lehrerinnen oder Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12108836","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
+<!-- {"label":"§ 37","id":"NOR40134161","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **ABSCHNITT III**
 **Sonderbestimmungen für im Ausland verwendete Bedienstete**
-§ 37. (1) Dieses Bundesgesetz ist auf Bedienstete bei österreichischen Dienststellen im Ausland nicht anzuwenden, wenn diese Bediensteten weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines Landes besitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern.
+§ 37. (1) Dieses Bundesgesetz ist auf Bedienstete bei österreichischen Dienststellen im Ausland nicht anzuwenden, wenn diese Bediensteten weder die österreichische Staatsbürgerschaft noch den unbeschränkten Zugang zum österreichischen Arbeitsmarkt besitzen.
 (2) Wahlberechtigte Bedienstete bei österreichischen Dienststellen im Ausland dürfen ihre Stimme entweder auf dem Weg durch die Post nach § 20 Abs. 7 oder unter Benützung der Dienst- oder Kurierpost abgeben.
 
 ## § 37a
