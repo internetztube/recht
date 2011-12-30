@@ -981,7 +981,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 § 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40118858","since":"2010-06-16","amended_by":"BGBl. I Nr. 40/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40134479","since":"2011-12-30","amended_by":"BGBl. I Nr. 148/2011"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974 (§ 162 Abs. 1 Z 5), 399/1974 (Art. IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art. VII), 617/1987 (Art. I), 23/1993, 256/1993 (Art. 17), BGBl. I Nr. 67/1997 und BGBl. I Nr. 100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. § 8b, § 13 Abs. 2 lit. j und Abs. 6, § 15 Abs. 1 und 2, § 18 Abs. 1, § 27 Abs. 4 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2000 treten mit 1. September 2000 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
@@ -991,6 +991,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 (5) § 19c Abs. 2 und § 31b in der Fassung des BGBl. I Nr. 82/2008 treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (6) § 8b Abs. 14 und 22, § 15 Abs. 1 und 2, § 15a, § 15b, § 19c Abs. 1 und 3 bis 8, § 19d, § 19e, § 19f, § 19g, § 30, § 30b, § 31 Abs. 2 lit. d und Abs. 4 sowie § 31a Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 28. Juni 2008 in Kraft.
 (7) Die § 2 Abs. 1, 4, 5 lit. c und e, § 3 Abs. 1 Z 1, § 8 Abs. 13 und 14, § 8b Abs. 5, 6, 8, 10, 11, 13 und 14, § 8c, § 12 Abs. 3 Z 2, § 13 Abs. 1, 1a und 2 lit. e, i und h, § 15a Abs. 8, § 19 Abs. 4a, § 20 Abs. 7, § 24 Abs. 2, § 25 Abs. 1 und 5, § 26 Abs. 5, § 27a, § 27c, § 28 Abs. 3, § 29 Abs. 2 und 4, § 29e Abs. 1 § 30b Abs. 1 und 2, § 30c, § 31 Abs. 2 und 3 sowie § 31a Abs. 2, 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2010 treten mit 1. Juli 2010 in Kraft.
+(8) § 19c Abs. 1 bis 4 und 8, die Überschrift vor § 19d, § 19d Abs. 4, § 19e, § 19g Abs. 4, § 23 Abs. 11, § 31b Abs. 1, § 31c samt Überschrift und § 35 in der Fassung des BGBl. I Nr. 148/2011 treten mit 1. Jänner 2012 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
