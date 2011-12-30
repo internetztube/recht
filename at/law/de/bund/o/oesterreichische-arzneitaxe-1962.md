@@ -129,8 +129,13 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 
 § 10a. Für die Umsätze der hausapothekenführenden Ärztinnen/Ärzte mit den begünstigten Beziehern in den Jahren 2009 bis einschließlich 2011 gelten §§ 3a Abs. 3 und 10 Abs. 4 mit der Maßgabe, dass der Sondernachlass 4,02 vH beträgt.
 
+## § 10b
+<!-- {"label":"§ 10b","id":"NOR40135243","since":"2011-12-30","amended_by":"BGBl. II Nr. 464/2011"} -->
+
+§ 10b. Für die Umsätze der hausapothekenführenden Ärztinnen/Ärzte mit den begünstigten Beziehern in den Jahren 2012 bis einschließlich 2015 gelten die §§ 3a Abs. 3 und 10 Abs. 4 mit der Maßgabe, dass der Sondernachlass 3,85 vH beträgt.
+
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40129207","since":"2011-06-16","amended_by":"BGBl. II Nr. 178/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40135242","since":"2011-12-30","amended_by":"BGBl. II Nr. 464/2011"} -->
 
 § 11. (1) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 34/1993 tritt mit 1. Februar 1993 in Kraft.
 (2) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 399/1993 tritt mit 1. Juli 1993 in Kraft.
@@ -172,6 +177,7 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 (38) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 160/2010 tritt mit 1. Juli 2010 in Kraft.
 (39) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 434/2010 tritt mit 1. Jänner 2011 in Kraft.
 (40) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 178/2011 tritt mit 1. Juli 2011 in Kraft.
+(41) Die Anlagen A und B in der Fassung der Verordnung BGBl. II Nr. 464/2011 treten mit 1. Jänner 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40048939","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
