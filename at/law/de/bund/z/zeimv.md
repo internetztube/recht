@@ -13,23 +13,25 @@ language_status: "official"
 # Zahlungs- und E-Geld-Institute-Meldeverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40111276","since":"2009-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR40135180","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
 
 **Vermögens-, Erfolgs- und Risikodaten**
-§ 1. Zahlungsinstitute haben entsprechend der Anlagen A1 und A1a insbesondere Informationen zur Bilanz, zu Posten unter der Bilanz, zur Gewinn- und Verlustrechnung, zu Pflichtangaben des Anhangs und ebenso Informationen über Kreditgewährungen (§ 5 Abs. 5 ZaDiG), die Sicherung der Kundengelder (§ 17 ZaDiG) und über die organisatorischen Anforderungen unter Einschluss von zahlungsdienstgeschäftlichen und zahlungsdienstbetrieblichen Risken (§ 19 ZaDiG) zu übermitteln. Zahlungsinstitute haben die Daten zu den Anlagen A1 und A1a unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 1. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend den Anlagen A1 und A1a insbesondere Informationen zur Bilanz, zu Posten unter der Bilanz, zur Gewinn- und Verlustrechnung und zu Pflichtangaben des Anhangs und ebenso zusätzlich Informationen über Kreditgewährungen (§ 5 Abs. 5 ZaDiG bzw. § 3 Abs. 3 Z 2 E-Geldgesetz 2010), die Sicherung der Kundengelder (§ 17 ZaDiG bzw. § 12 E-Geldgesetz 2010) und über die organisatorischen Anforderungen unter Einschluss von zahlungsdienstgeschäftlichen, zahlungsdienstbetrieblichen bzw. E-Geld-geschäftlichen und E-Geld-betrieblichen Risiken (§ 19 ZaDiG bzw. § 13 E-Geldgesetz 2010) zu übermitteln.
+(2) Zahlungsinstitute und E-Geld-Institute haben die Daten zu den Anlagen A1 und A1a unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40111277","since":"2009-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40135183","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
 
 **Ordnungsnormen**
-§ 2. Zahlungsinstitute haben entsprechend der Anlage A2 Daten über die Einhaltung der Eigenmittel gemäß den §§ 15 und 16 ZaDiG zu übermitteln. Diese Meldungen haben sowohl Angaben zur Kontrolle der Einhaltung dieser Ordnungsnormen als auch die für ihre Herleitung maßgeblichen Angaben zu umfassen. Zahlungsinstitute haben die Daten zur Anlage A2 unverzüglich nach Ablauf eines jeden Kalendermonats, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 2. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend der Anlage A2 Daten über die Einhaltung der Eigenmittel gemäß §§ 15 und 16 ZaDiG und § 11 E-Geldgesetz 2010 zu übermitteln. Diese Meldungen haben sowohl Angaben zur Kontrolle der Einhaltung dieser Ordnungsnormen als auch die für ihre Herleitung maßgeblichen Angaben zu umfassen.
+(2) Zahlungsinstitute und E-Geld-Institute haben die Daten zur Anlage A2 unverzüglich nach Ablauf eines jeden Kalendermonats, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40111278","since":"2009-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR40135181","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
 
 **Stammdaten**
-§ 3. (1) Zahlungsinstitute haben entsprechend der Anlage A3 Meldungen über die unternehmensbezogenen Stammdaten zu übermitteln. Mit Ausnahme des Mitarbeiterstandes, dessen Meldung zum Jahresultimo bis spätestens 31. Jänner des Folgejahres zu erfolgen hat, ist jede Veränderung der gemäß diesem Absatz zu übermittelnden Stammdaten unverzüglich zu melden.
-(2) Nach Ablauf eines jeden Kalenderhalbjahres teilt die Oesterreichische Nationalbank jedem Zahlungsinstitut den aktuellen Stand der bei ihr gespeicherten Stammdaten zu diesem Zahlungsinstitut mit. Jedes Zahlungsinstitut hat die Richtigkeit der gespeicherten Daten bis zum 25. Bankarbeitstag des Folgehalbjahres zu bestätigen.
+§ 3. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend der Anlage A3 Meldungen über die unternehmensbezogenen Stammdaten zu übermitteln. Mit Ausnahme des Mitarbeiterstandes, dessen Meldung zum Jahresultimo bis spätestens 31. Jänner des Folgejahres zu erfolgen hat, ist jede Veränderung der gemäß diesem Absatz zu übermittelnden Stammdaten unverzüglich zu melden.
+(2) Nach Ablauf eines jeden Kalenderhalbjahres teilt die Oesterreichische Nationalbank jedem Zahlungsinstitut und jedem E-Geld-Institut den aktuellen Stand der bei ihr gespeicherten Stammdaten zu diesem Zahlungsinstitut oder E-Geld-Institut mit. Jedes Zahlungsinstitut und jedes E-Geld-Institut hat die Richtigkeit der gespeicherten Daten bis zum 25. Bankarbeitstag des Folgehalbjahres zu bestätigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40111279","since":"2009-11-01"} -->
@@ -49,27 +51,40 @@ language_status: "official"
 (2) Eine Übermittlung der Meldungen gemäß den §§ 1 bis 4 an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40111282","since":"2009-11-01"} -->
+<!-- {"label":"§ 7","id":"NOR40135182","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
 
 **Inkrafttreten**
-§ 7. Diese Verordnung tritt mit 1. November 2009 in Kraft.
+§ 7. (1) Diese Verordnung tritt mit 1. November 2009 in Kraft.
+(2) Die Anlagen A1, A1a, A2 und A3 in der Fassung der Verordnung BGBl. II Nr. 463/2011 sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2011 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40111283","since":"2009-11-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40135184","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
 
+**Anlage A1**
+**Bilanz und**
+**Gewinn- und Verlustrechnung**
+**gemäß § 1 ZEIMV**
 (Anm.: Anlage A1 ist als PDF dokumentiert.)
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR40111290","since":"2009-11-01"} -->
+<!-- {"label":"Anl. 1a","id":"NOR40135185","since":"2011-12-30"} -->
 
+**Anlage A1a**
+**Beurteilung und Überwachung der Risken:**
+**Transaktionen und Funktionalitäten gemäß § 1 ZEIMV**
 (Anm.: Anlage A1a ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40111284","since":"2009-11-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40135186","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
 
+**Anlage A2**
+**Ordnungsnormenausweis**
+**gemäß § 2 ZEIMV**
 (Anm.: Anlage A2 ist als PDF dokumentiert.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40111285","since":"2009-11-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40135187","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
 
+**Anlage A3**
+**Stammdaten gemäß § 3 ZEIMV**
 (Anm.: Anlage A3 ist als PDF dokumentiert.)
