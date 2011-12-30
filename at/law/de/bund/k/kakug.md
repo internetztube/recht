@@ -46,14 +46,14 @@ bestimmt sind.
 (3) Einrichtungen, die eine gleichzeitige Behandlung von mehreren Personen ermöglichen und durch die Anstellung insbesondere von Angehörigen von Gesundheitsberufen eine Organisationdichte und -struktur aufweisen, die insbesondere im Hinblick auf das arbeitsteilige Zusammenwirken und das Leistungsvolumen eine Anstaltsordnung erfordern, sind nicht als Ordinationsstätten von Ärzten oder Zahnärzten anzusehen. Sie unterliegen den krankenanstaltenrechtlichen Vorschriften.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40129952","since":"2011-07-30","amended_by":"BGBl. I Nr. 69/2011"} -->
+<!-- {"label":"§ 2a","id":"NOR40134456","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 § 2a. (1) Allgemeine Krankenanstalten sind einzurichten als
-- a) Standardkrankenanstalten mit bettenführenden Abteilungen zumindest für:
+- a) Standardkrankenanstalten nach Maßgabe der Abs. 4 und 5 mit Abteilungen zumindest für:
   - 1. Chirurgie und
   - 2. Innere Medizin;
 ferner müssen Einrichtungen für Anästhesiologie, für Röntgendiagnostik und für die Vornahme von Obduktionen vorhanden sein und durch Fachärzte des betreffenden Sonderfaches betreut werden; auf den nach dem Anstaltszweck und dem Leistungsangebot in Betracht kommenden weiteren medizinischen Sonderfächern muß eine ärztliche Betreuung durch Fachärzte als Konsiliarärzte gesichert sein;
-- b) Schwerpunktkrankenanstalten mit bettenführenden Abteilungen zumindest für:
+- b) Schwerpunktkrankenanstalten nach Maßgabe des Abs. 5 mit Abteilungen zumindest für:
   - 1. Augenheilkunde,
   - 2. Chirurgie,
   - 3. Frauenheilkunde und Geburtshilfe einschließlich Perinatologie,
@@ -67,9 +67,48 @@ ferner müssen Einrichtungen für Anästhesiologie, für Röntgendiagnostik und 
   - 11. Urologie;
 ferner müssen Einrichtungen für Anästhesiologie, für Hämodialyse, für Strahlendiagnostik und -therapie sowie Nuklearmedizin, für Physikalische Medizin, und für Intensivpflege vorhanden sein und durch Fachärzte des entsprechenden Sonderfaches betreut werden; entsprechend dem Bedarf hat die Betreuung auf dem Sonderfach Mund-, Kiefer- und Gesichtschirurgie durch eigene Einrichtungen oder durch Fachärzte als Konsiliarärzte zu erfolgen. Auf den nach dem Anstaltszweck und dem Leistungsangebot in Betracht kommenden weiteren medizinischen Sonderfächern muss eine ärztliche Betreuung durch Fachärzte als Konsiliarärzte gesichert sein; schließlich müssen eine Anstaltsapotheke, ein Pathologisches Institut sowie ein Institut für medizinische und chemische Labordiagnostik geführt werden;
 - c) Zentralkrankenanstalten mit grundsätzlich allen dem jeweiligen Stand der medizinischen Wissenschaft entsprechenden spezialisierten Einrichtungen.
-(2) Krankenanstalten, die neben den Aufgaben gemäß § 1 ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, sind jedenfalls in diesem Umfang Zentralkrankenanstalten im Sinne des Abs. 1 lit. c.
-(3) Die Landesgesetzgebung kann bestimmen, dass die Voraussetzungen des Abs. 1 lit. b und c auch erfüllt sind, wenn die dort vorgesehenen Abteilungen oder sonstigen Organisationseinheiten örtlich getrennt untergebracht sind, sofern diese Abteilungen oder sonstigen Organisationseinheiten funktionell-organisatorisch verbunden sind. Dabei ist die örtlich getrennte Unterbringung auch in einem anderen Bundesland und unter den in § 3b geregelten Voraussetzungen auch auf dem Gebiet eines anderen Staates zulässig. Ferner kann die Landesgesetzgebung bestimmen, dass von der Errichtung einzelner im Abs. 1 lit. b vorgesehenen Abteilungen abgesehen werden kann, wenn in jenem Einzugsbereich, in dem die Krankenanstalt vorgesehen ist, die betreffenden Abteilungen, Departments oder Fachschwerpunkte in einer anderen Krankenanstalt bereits bestehen und ein zusätzlicher Bedarf nicht gegeben ist.
-(4) Die Landesgesetzgebung kann für Krankenanstalten gemäß Abs. 1 lit. a und b für die medizinischen Sonderfächer Augenheilkunde und Optometrie, Hals-, Nasen- und Ohrenkrankheiten, Orthopädie und Orthopädische Chirurgie sowie Urologie weiters die Errichtung von Fachschwerpunkten als bettenführende Organisationseinheit mit acht bis vierzehn Betten und eingeschränktem Leistungsangebot vorsehen. Voraussetzung dafür ist, dass ein wirtschaftlicher Betrieb einer bettenführenden Abteilung mangels Auslastung nicht erwartet werden kann. Die Landesgesetzgebung kann weiters bestimmen, dass im Rahmen von Abteilungen für Innere Medizin Departments für Akutgeriatrie/Remobilisation und Psychosomatik, im Rahmen von Abteilungen für Chirurgie Departments für Unfallchirurgie, Plastische Chirurgie und Mund-, Kiefer- und Gesichtschirurgie, im Rahmen von Abteilungen für Neurologie Departments für Akutgeriatrie/Remobilisation und im Rahmen von Abteilungen für Kinder- und Jugendheilkunde Departments für Psychosomatik geführt werden können.
+(2) Krankenanstalten, die neben den Aufgaben gemäß § 1 ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, sind Zentralkrankenanstalten im Sinne des Abs. 1 lit. c.
+(3) Die Landesgesetzgebung kann bestimmen, dass die Voraussetzungen des Abs. 1 auch erfüllt sind, wenn die dort vorgesehenen Abteilungen oder sonstigen Organisationseinheiten örtlich getrennt untergebracht sind, sofern diese Abteilungen oder sonstigen Organisationseinheiten funktionell-organisatorisch verbunden sind. Dabei ist die örtlich getrennte Unterbringung auch in einem anderen Bundesland und unter den in § 3d geregelten Voraussetzungen auch auf dem Gebiet eines anderen Staates zulässig. Ferner kann die Landesgesetzgebung bestimmen, dass von der Errichtung einzelner im Abs. 1 lit. b vorgesehenen Abteilungen abgesehen werden kann, wenn in jenem Einzugsbereich, in dem die Krankenanstalt vorgesehen ist, die betreffenden Abteilungen, Departments oder Fachschwerpunkte in einer anderen Krankenanstalt bereits bestehen und ein zusätzlicher Bedarf nicht gegeben ist.
+(4) Die Landesgesetzgebung kann vorsehen, dass Standardkrankenanstalten, die mit 1. Jänner 2011 über eine rechtskräftige Errichtungs- und Betriebsbewilligung verfügen, als Standardkrankenanstalten der Basisversorgung geführt werden dürfen, wenn sie über einen natürlichen Einzugsbereich von weniger als 50.000 Einwohnern verfügen und/oder wenn eine rasche Erreichbarkeit einer Standardkrankenanstalt gemäß Abs. 1 lit. a oder einer Krankenanstalt höherer Versorgungsstufe gemäß Abs. 1 lit. b oder c vorliegt. Für Standardkrankenanstalten der Basisversorgung gilt Folgendes:
+- 1. Standardkrankenanstalten der Basisversorgung müssen zumindest:
+  - a) eine Abteilung für Innere Medizin ohne weitere Spezialisierung führen,
+  - b) eine auf Basisversorgungsleistungen im Sinne der Leistungsmatrix des Österreichischen Strukturplan Gesundheit (ÖSG) beschränkte und in einer reduzierten Organisationsform gemäß § 2b Abs. 2 Z 3 oder 4 geführte Organisationseinheit zur Sicherstellung der Basisversorgung in der Chirurgie führen und
+  - c) eine permanente Erstversorgung von Akutfällen samt Beurteilung des weiteren Behandlungsbedarfes und Weiterleitung zur Folgebehandlung in die dafür zuständige Versorgungsstruktur gewährleisten.
+- 2. Darüber hinaus können weitere auf Basisversorgungsleistungen im Sinne der Leistungsmatrix des ÖSG beschränkte reduzierte Organisationsformen gemäß § 2b in Verbindung mit Abs. 5 für operativ tätige Fachrichtungen geführt werden.
+- 3. Die Organisation der entsprechend dem Patientenbedarf erforderlichen komplexeren medizinischen Versorgung ist durch Kooperation mit einer Standardkrankenanstalt gemäß Abs. 1 lit. a, einer Krankenanstalt höherer Versorgungsstufe gemäß Abs. 1 lit. b oder c oder einer geeigneten Sonderkrankenanstalt gemäß § 2 Abs. 1 Z 2 sicherzustellen.
+- 4. Eine Erweiterung des Leistungsspektrums über die Basisversorgungsleistungen im Sinne der Leistungsmatrix des ÖSG hinaus ist unzulässig.
+- 5. Bei Bedarf sind entsprechend § 18 ergänzende Einrichtungen für Akutgeriatrie/Remobilisation oder Remobilisation/Nachsorge mit zu berücksichtigen. Die Fortführung sonstiger bestehender Fachrichtungen, soweit sie konservativ tätig sind, in einer Organisationsform gemäß § 2b ist nur in Ausnahmefällen zulässig und wenn dies im jeweiligen Regionalen Strukturplan Gesundheit vorgesehen ist.
+- 6. Standardkrankenanstalten der Basisversorgung können auch als dislozierte Betriebsstätten einer räumlich nahen Standardkrankenanstalt gemäß Abs. 1 lit. a oder einer Krankenanstalt einer höheren Versorgungsstufe gemäß Abs. 1 lit. b oder c geführt werden.
+(5) Die Landesgesetzgebung kann für Krankenanstalten gemäß Abs. 1 lit. a und b sowie Abs. 4, soweit dort vorgesehen, und nach Maßgabe des § 2b die Errichtung folgender reduzierter Organisationsformen vorsehen:
+- 1. Departments
+  - a) für Unfallchirurgie in Form von Satellitendepartments (§ 2b Abs. 2 Z 1),
+  - b) für Akutgeriatrie/Remobilisation im Rahmen von Abteilungen für Innere Medizin oder Abteilungen für Neurologie,
+  - c) für Plastische, Ästhetische und Rekonstruktive Chirurgie im Rahmen von Abteilungen für Chirurgie,
+  - d) für Psychosomatik für Erwachsene vorrangig im Rahmen von Abteilungen für Psychiatrie oder für Innere Medizin und
+  - e) für Kinder- und Jugendpsychosomatik vorrangig im Rahmen von Abteilungen für Kinder- und Jugendheilkunde oder für Kinder- und Jugendpsychiatrie.
+- 2. Fachschwerpunkte für die medizinischen Sonderfächer Augenheilkunde und Optometrie, Hals-, Nasen- und Ohrenkrankheiten, Mund-, Kiefer und Gesichtschirurgie, Orthopädie und Orthopädische Chirurgie sowie Urologie,
+- 3. dislozierte Wochenkliniken für jedes Sonderfach sowie
+- 4. dislozierte Tageskliniken für jedes Sonderfach.
+Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments für Psychosomatik (Z 1 lit. d und e) nur in begründeten Ausnahmefällen, etwa zur Abdeckung von Versorgungslücken in peripheren Regionen oder zur Herstellung einer regional ausgewogenen Versorgung zulässig, wenn der wirtschaftliche Betrieb einer Abteilung mangels ausreichender Auslastung nicht erwartet werden kann.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40134466","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+
+**Fachrichtungsbezogene Organisationsformen**
+§ 2b. (1) Abteilungen sind bettenführende Einrichtungen, die zeitlich uneingeschränkt zu betreiben sind und die im Rahmen der Abdeckung des fachrichtungsbezogenen Versorgungsbedarfs der Bevölkerung in ihrem Einzugsbereich nach Maßgabe des § 8 Abs. 1 die jederzeitige Verfügbarkeit fachärztlicher Akutversorgung anstaltsbedürftiger Personen im jeweiligen Sonderfach sicherzustellen haben.
+(2) Neben Abteilungen bzw. an Stelle von Abteilungen können nach Maßgabe des § 2a Abs. 5 folgende fachrichtungsbezogene Organisationsformen als Organisationseinheiten vorgehalten werden:
+- 1. Departments als bettenführende Einrichtungen mit eingeschränktem Leistungsangebot im Sinne der Leistungsmatrix des ÖSG für Unfallchirurgie (Satellitendepartment) oder Plastische, Ästhetische und Rekonstruktive Chirurgie mit jeweils 15 bis 24 Betten, für Akutgeriatrie/Remobilisation mit mindestens 20 Betten sowie für Psychosomatik und Kinder- und Jugendpsychosomatik mit mindestens 12 Betten. Departments müssen mit Ausnahme von Satellitendepartments für Unfallchirurgie nach Maßgabe des § 8 Abs. 1 zeitlich uneingeschränkt betrieben werden, über mindestens drei Fachärzte der vorgehaltenen Fachrichtung verfügen und im Rahmen einer Fachabteilung innerhalb der Krankenanstalt nach Maßgabe des § 2a Abs. 5 Z 1 eingerichtet werden. Satellitendepartments für Unfallchirurgie sind organisatorisch Teil jener Krankenanstalt, in der sie betrieben werden. Die ärztliche Versorgung der Satellitendepartments ist von einer Abteilung für Unfallchirurgie einer anderen Krankenanstalt oder – im Falle einer Krankenanstalt mit mehreren Standorten – von einer Abteilung für Unfallchirurgie an einem anderen Krankenanstaltenstandort sicherzustellen.
+- 2. Fachschwerpunkte als bettenführende Einrichtungen mit acht bis vierzehn Betten und mit auf elektive Eingriffe eingeschränktem Leistungsangebot im Sinne der Leistungsmatrix des ÖSG für die medizinischen Sonderfächer gemäß § 2a Abs. 5 Z 2. Fachschwerpunkte können eingeschränkte Betriebszeiten aufweisen, wenn außerhalb dieser Betriebszeiten eine Rufbereitschaft sichergestellt ist. Fachschwerpunkte müssen über mindestens zwei Fachärzte der vorgehaltenen Fachrichtung sowie erforderlichenfalls über weitere Fachärzte zur Abdeckung der Rufbereitschaft verfügen und an eine Abteilung derselben Fachrichtung einer anderen Krankenanstalt angebunden sein. Die Einrichtung von Fachschwerpunkten kann in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a und § 2a Abs. 4 in Ergänzung zu den vorzuhaltenden Abteilungen sowie in Schwerpunktkrankenanstalten gemäß § 2a Abs. 1 lit. b auch als Ersatz von vorzuhaltenden Abteilungen erfolgen.
+- 3. Dislozierte Wochenkliniken als bettenführende Einrichtungen, deren ärztliche Versorgung durch eine Abteilung derselben Fachrichtung erfolgt, die in einer anderen Krankenanstalt bzw. an einem anderen Krankenanstaltenstandort eingerichtet ist (Mutterabteilung). Sie dienen zur Durchführung von Behandlungen mit kurzer Verweildauer, wobei das Leistungsangebot auf Basisversorgungsleistungen im Sinne der Leistungsmatrix des ÖSG eingeschränkt ist. Die Einrichtung dislozierter Wochenkliniken ist nur in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a und in Schwerpunktkrankenanstalten gemäß § 2a Abs. 1 lit. b in Ergänzung zu den vorzuhaltenden Abteilungen der Krankenanstalten sowie in Standardkrankenanstalten der Basisversorgung gemäß § 2a Abs. 4 als Ersatz einer Abteilung für Chirurgie sowie in anderen Fachrichtungen ergänzend zulässig. Dislozierte Wochenkliniken müssen, sofern die Anstaltsordnung keine abweichenden Regelungen für Feiertage im Sinne des § 6 Abs. 1 lit. b enthält, jedenfalls von Montag früh bis Freitag abends zeitlich uneingeschränkt betrieben werden. Im Bedarfsfall ist durch die Mutterabteilung die erforderliche Weiterbetreuung nicht entlassener Patientinnen und Patienten außerhalb der Betriebszeit sicherzustellen.
+- 4. Dislozierte Tageskliniken als bettenführende Einrichtungen an Standorten von Krankenanstalten ohne vollstationäre bettenführende Einrichtung (Abteilung, Department oder Fachschwerpunkt) desselben Sonderfaches mit einem auf tagesklinisch elektiv erbringbare konservative und operative Leistungen eingeschränkten Leistungsangebot im Sinne der Leistungsmatrix des ÖSG. Dislozierte Tageskliniken können in der betreffenden Krankenanstalt entweder eigenständig geführt und an eine Abteilung derselben Fachrichtung einer anderen Krankenanstalt angebunden werden oder auch als bettenführende Einrichtungen eingerichtet werden, deren ärztliche Versorgung durch eine Abteilung derselben Fachrichtung erfolgt, die in einer anderen Krankenanstalt bzw. an einem anderen Krankenanstaltenstandort eingerichtet ist (Mutterabteilung). Sie weisen eingeschränkte Betriebszeiten auf. Außerhalb der Betriebszeit ist jedenfalls die erforderliche postoperative und konservative Nachsorge sicherzustellen. Dislozierte Tageskliniken können in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a und in Schwerpunktkrankenanstalten gemäß § 2a Abs. lit. b in Ergänzung zu den vorzuhaltenden Abteilungen sowie in Standardkrankenanstalten gemäß § 2a Abs. 4 als Ersatz einer Abteilung für Chirurgie sowie in anderen Fachrichtungen ergänzend eingerichtet werden.
+
+## § 2c
+<!-- {"label":"§ 2c","id":"NOR40134467","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+
+**Referenzzentren**
+§ 2c. Als Referenzzentren werden spezialisierte Strukturen im Rahmen der bettenführenden Organisationsstrukturen bezeichnet, die grundsätzlich in Schwerpunkt- oder Zentralkrankenanstalten zur Bündelung der Erbringung komplexer Leistungen für folgende Bereiche eingerichtet werden können:
+- 1. Herzchirurgie, Thoraxchirurgie, Gefäßchirurgie, Transplantationschirurgie, Interventionelle Kardiologie, Onkologische Versorgung, Stammzelltransplantation, Nuklearmedizinische stationäre Therapie und Nephrologie für Erwachsene einschließlich Kinder, die das 15. Lebensjahr vollendet haben, sowie
+- 2. Herzchirurgie, Transplantationschirurgie, Interventionelle Kardiologie, Onkologische Versorgung und Stammzelltransplantation für Kinder, die das 15. Lebensjahr noch nicht vollendet haben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40120522","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -190,7 +229,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (3) Die für den Eingriff vorgemerkte Person ist auf ihr Verlangen über die gegebene Wartezeit zu informieren. Dabei ist nach Maßgabe der technischen Möglichkeiten tunlichst eine Auskunftseinholung auf elektronischem Weg zu ermöglichen.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40051452","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 5b","id":"NOR40134457","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 **Qualitätssicherung**
 § 5b. (1) Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, im Rahmen der Organisation Maßnahmen der Qualitätssicherung vorzusehen und dabei auch ausreichend überregionale Belange zu wahren. Die Maßnahmen sind so zu gestalten, daß vergleichende Prüfungen mit anderen Krankenanstalten ermöglicht werden. Bei der Führung von Fachschwerpunkten ist eine bettenführende Abteilung desselben Sonderfaches einer anderen Krankenanstalt in die Maßnahmen der Qualitätssicherung einzubinden.
@@ -198,6 +237,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (3) Die kollegiale Führung hat die Durchführung umfassender Qualitätssicherungsmaßnahmen sicherzustellen. In Krankenanstalten ohne kollegiale Führung hat der Träger der Krankenanstalt für jeden Bereich dafür zu sorgen, daß die jeweiligen Verantwortlichen die Durchführung von Maßnahmen der Qualitätssicherung sicherstellen.
 (4) In jeder bettenführenden Krankenanstalt ist eine Kommission für Qualitätssicherung einzusetzen, die unter der Leitung einer fachlich geeigneten Person steht. Dieser Kommission haben zumindest ein Vertreter des ärztlichen Dienstes, des Pflegedienstes, des medizinisch-technischen Dienstes und des Verwaltungsdienstes anzugehören. In Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, gehört der Kommission auch das Rektorat oder ein von der Universität vorgeschlagener Universitätsprofessor der Medizinischen Universität an.
 (5) Aufgabe der Kommission ist es, Qualitätssicherungsmaßnahmen zu initiieren, zu koordinieren, zu unterstützen sowie die Umsetzung der Qualitätssicherung zu fördern und die kollegiale Führung der Krankenanstalt bzw. in Krankenanstalten ohne kollegiale Führung den jeweiligen Verantwortlichen über alle hiefür erforderlichen Maßnahmen zu beraten.
+(6) Die Landesgesetzgebung hat die Träger der Krankenanstalten zu verpflichten, an einer regelmäßigen österreichweiten Qualitätsberichterstattung teilzunehmen und die dafür gemäß § 6 des Bundesgesetzes zur Qualität von Gesundheitsleistungen, BGBl. I Nr. 179/2004, erforderlichen nicht personenbezogenen Daten dem für das Gesundheitswesen zuständigen Bundesministerium zur Verfügung zu stellen, soweit diese nicht ohnehin aufgrund anderer Dokumentationsverpflichtungen zu melden sind.
 
 ## § 5c
 <!-- {"label":"§ 5c","id":"NOR40120533","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -212,20 +252,28 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (4) Die Versicherer sind verpflichtet, der Landesregierung unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen der Landesregierung über solche Umstände Auskunft zu erteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40093963","since":"2007-12-29","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 6","id":"NOR40134458","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 **Anstaltsordnung.**
 § 6. (1) Der innere Betrieb der Krankenanstalt wird durch die Anstaltsordnung geregelt. Die Landesgesetzgebung hat nähere Vorschriften über den Inhalt der Anstaltsordnung zu erlassen, die insbesondere zu enthalten hat:
-- a) die Aufgaben und Einrichtungen der Krankenanstalt, bei allgemeinen Krankenanstalten und Sonderkrankenanstalten auch eine allfällige Gliederung in Abteilungen für Akutkranke und, neben diesen Abteilungen, auch in zusätzliche Abteilungen für Langzeitbehandlung, oder in Pflegegruppen für die Behandlung Akutkranker und für Langzeitbehandlung innerhalb von Abteilungen;
-- b) die Grundzüge ihrer Verwaltung und ihrer Betriebsform, insbesondere, ob anstatt oder neben der herkömmlichen Art der Betriebsform anstaltsbedürftige Personen nur einmalig über Tag (Tagesklinik) oder über Nacht (Nachtklinik), oder längerfristig im halbstationären Bereich, wo sie nur über Tag oder nur über Nacht verweilen, aufgenommen werden.
-- c) die Dienstobliegenheiten der in der Krankenanstalt beschäftigten Personen sowie Bestimmungen über die regelmäßige Abhaltung von Dienstbesprechungen zwischen den dafür in Betracht kommenden Berufsgruppen;
-- d) das von Pfleglingen und Besuchern in der Krankenanstalt zu beobachtende Verhalten;
-- e) die Festlegung von Räumen, in denen das Rauchen gestattet ist.
-(2) Die einzelnen Abteilungen und Pflegegruppen sind hinsichtlich ihrer Bettenanzahl unter Berücksichtigung des Faches und des Fortschrittes der Medizin in einer überschaubaren Größe zu halten. Sofern Betten für Pfleglinge verschiedener Abteilungen zur Verfügung stehen (interdisziplinäre Belegung), ist durch geeignete Maßnahmen sicherzustellen, dass die Pfleglinge jederzeit zweifelsfrei einer bestimmten Abteilung zugeordnet werden können.
-(3) Die Anstaltsordnung darf keine Bestimmungen enthalten, die die Durchführung eines straflosen Schwangerschaftsabbruchs oder die Mitwirkung daran verbieten oder die Weigerung, einen solchen Schwangerschaftsabbruch durchzuführen oder daran mitzuwirken, mit nachteiligen Folgen verbinden.
+  - a) die Aufgaben und Einrichtungen der Krankenanstalt, bei allgemeinen Krankenanstalten und Sonderkrankenanstalten auch eine allfällige Gliederung in Abteilungen und/oder in andere fachrichtungsbezogene Organisationsformen für Akutkranke und, neben diesen, auch in zusätzliche Einrichtungen für Langzeitbehandlung, oder in Pflegegruppen für die Behandlung Akutkranker und für Langzeitbehandlung innerhalb von Abteilungen;
+  - b) die Grundzüge ihrer Verwaltung und ihrer Betriebsform, insbesondere, ob anstatt oder neben der herkömmlichen Art der Betriebsform anstaltsbedürftige Personen nur einmalig über Tag (Tagesklinik) oder über Nacht (Nachtklinik), oder längerfristig im halbstationären Bereich, wo sie nur über Tag oder nur über Nacht verweilen, oder in sonstigen Betriebsformen gemäß Abs. 7 aufgenommen werden;
+  - c) Regelungen betreffend die Leitung der in § 2b genannten fachrichtungsbezogenen Organisationsformen sowie der in Abs. 7 genannten Betriebsformen;
+  - d) Regelungen über den Betrieb von dislozierten Wochenkliniken an Feiertagen;
+  - e) die Dienstobliegenheiten der in der Krankenanstalt beschäftigten Personen sowie Bestimmungen über die regelmäßige Abhaltung von Dienstbesprechungen zwischen den dafür in Betracht kommenden Berufsgruppen;
+  - f) das von Pfleglingen und Besuchern in der Krankenanstalt zu beobachtende Verhalten;
+  - g) die Festlegung von Räumen, in denen das Rauchen gestattet ist;
+  - h) Regelungen zum Innenverhältnis zwischen Krankenanstalten bei fachrichtungsbezogenen Organisationseinheiten (§ 2b) oder in dislozierten Betriebsformen (§ 6 Abs. 7).
+(2) Die einzelnen Organisationseinheiten und Pflegegruppen sind hinsichtlich ihrer Bettenanzahl unter Berücksichtigung des Faches und des Fortschrittes der Medizin in einer überschaubaren Größe zu halten. Sofern Betten für Pfleglinge von Organisationseinheiten verschiedener Sonderfächer zur Verfügung stehen (interdisziplinär geführte Bereiche), ist durch geeignete Maßnahmen sicherzustellen, dass die Pfleglinge jederzeit zweifelsfrei einer bestimmten fachrichtungsspezifischen Organisationseinheit zugeordnet werden können.(3) Die Anstaltsordnung darf keine Bestimmungen enthalten, die die Durchführung eines straflosen Schwangerschaftsabbruchs oder die Mitwirkung daran verbieten oder die Weigerung, einen solchen Schwangerschaftsabbruch durchzuführen oder daran mitzuwirken, mit nachteiligen Folgen verbinden.
 (4) Die Anstaltsordnung für eine Krankenanstalt, die ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dient, hat die Bedürfnisse der Forschung und Lehre zu berücksichtigen. Vor ihrer Genehmigung hat der Träger der Krankenanstalt das Rektorat der Medizinischen Universität zu hören.
 (5) Die Anstaltsordnungen und jede Änderung derselben bedürfen der Genehmigung durch die Landesregierung.
 (6) Die Anstaltsordnung ist an geeigneter, für das Personal leicht zugänglicher Stelle aufzulegen. Überdies sind die Teile der Anstaltsordnung gemäß Abs. 1 lit. a und b sowie d und e den Pfleglingen zugänglich zu machen.
+(7) Folgende Arten der Betriebsformen sind in Krankenanstalten neben der herkömmlichen Art der fachrichtungsspezifischen und/oder zeitlich durchgängigen Betriebsform möglich:
+- 1. Interdisziplinär geführte Bereiche zur Behandlung von Pfleglingen aus verschiedenen Sonderfächern, die in der Krankenanstalt in einer der fachrichtungsbezogenen Organisationsformen gemäß § 2b vorgehalten werden. Es ist sicherzustellen, dass die Pfleglinge jederzeit zweifelsfrei einem bestimmten Sonderfach zugeordnet werden können.
+- 2. Als Wochenklinik geführte Bettenbereiche für stationäre Behandlungen von Fällen, in denen die Entlassung innerhalb der bewilligten Betriebszeit zu erwarten ist. Wochenkliniken können fachspezifisch oder interdisziplinär im Sinne der Z 1 betrieben werden.
+- 3. Als Tagesklinik geführte Bettenbereiche zur tagesklinischen Behandlung (Aufnahme und Entlassung am selben Tag). Das Leistungsspektrum ist auf tagesklinisch erbringbare konservative und elektive operative Leistungen beschränkt. Tageskliniken können fachspezifisch oder interdisziplinär im Sinne der Z 1 betrieben werden.
+- 4. Zentrale Aufnahme- und Erstversorgungseinheiten als Einrichtungen mit uneingeschränkter Betriebszeit, die aus einer Erstversorgungsambulanz und einem Aufnahmebereich mit bewilligungspflichtigen (systemisierten) Betten zur stationären Beobachtung von Pfleglingen für längstens 24 Stunden bestehen. Das zulässige Leistungsspektrum umfasst die Durchführung ambulanter Erstversorgung von Akut- und Notfällen inklusive basaler Unfallversorgung sowie Erstbegutachtung und erforderlichenfalls Erstbehandlung sonstiger ungeplanter Zugänge samt Beurteilung des weiteren Behandlungsbedarfes und Weiterleitung zur Folgebehandlung in die dafür zuständige Fachstruktur innerhalb oder außerhalb der jeweiligen erstversorgenden Krankenanstalt im stationären oder ambulanten Bereich, die kurze stationäre Behandlung oder Beobachtung bis zu 24 Stunden sowie die organisatorische Übernahme ungeplanter stationärer Aufnahmen außerhalb der Routine-Betriebszeiten (Nachtaufnahmen) mit Verlegung auf geeignete Normalpflegebereiche bei Beginn der Routinedienste (Tagdienst). Eine dislozierte Führung dieser Einrichtungen ist nur in begründeten Ausnahmefällen, etwa zur Abdeckung von Versorgungslücken in peripheren Regionen oder zur Herstellung einer regional ausgewogenen Versorgung zulässig.
+- 5. Ambulante Erstversorgungseinheit als interdisziplinäre Struktur zur Erstbegutachtung und erforderlichenfalls Erstbehandlung samt Beurteilung des weiteren Behandlungsbedarfes und erforderlichenfalls Weiterleitung der Pfleglinge in die erforderliche ambulante oder stationäre Versorgungsstruktur. Die Ambulante Erstversorgungseinheit kann über eine angemessene Zahl von nicht bewilligungspflichtigen Betten (Funktionsbetten) verfügen, die für eine kurzfristige Unterbringung zur Durchführung ambulanter diagnostischer und therapeutischer Maßnahmen unentbehrlich ist. Disloziert geführte ambulante Erstversorgungseinheiten sind zeitlich uneingeschränkt zu betreiben. Ambulante Erstversorgungseinheiten, die örtlich in einer Krankenanstalt oder in unmittelbarer Nähe einer Krankenanstalt betrieben werden, können den Betrieb für maximal 8 Stunden, die tageszeitlich in der Anstaltsordnung festzulegen sind, einstellen, wenn die Erfüllung der Aufgaben der ambulanten Erstversorgungseinheit durch die Krankenanstalt in anderer Form sichergestellt ist. Im Übrigen sind Z 4 und § 26 sinngemäß anzuwenden.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40051454","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
@@ -261,7 +309,7 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 (2) In Gemeinsamen Einrichtungen von Kliniken und Instituten an Medizinischen Universitäten, zu deren Aufgaben auch die Erbringung ärztlicher Leistungen gehört, kommt die Verantwortung für diese ärztlichen Aufgaben dem Leiter der Gemeinsamen Einrichtung zu.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40129954","since":"2011-07-30","amended_by":"BGBl. I Nr. 69/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40134459","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 § 8. (1) Der ärztliche bzw. zahnärztliche Dienst muss so eingerichtet sein, dass
 - 1. ärztliche Hilfe in der Anstalt jederzeit sofort erreichbar ist;
@@ -269,9 +317,11 @@ eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht 
 - 3. in Schwerpunktkrankenanstalten jedenfalls in Abteilungen und Organisationseinheiten für Anästhesiologie und Intensivmedizin, Chirurgie, Innere Medizin, Frauenheilkunde und Geburtshilfe, Kinder- und Jugendheilkunde, Neurochirurgie, Psychiatrie und Unfallchirurgie ein Facharzt des betreffenden Sonderfaches in der Anstalt dauernd anwesend ist; im übrigen kann im Nacht- sowie vorübergehend im Wochenend- und Feiertagsdienst von einer ständigen Anwesenheit von Fachärzten der sonst in Betracht kommenden Sonderfächer abgesehen werden, wenn statt dessen eine Rufbereitschaft eingerichtet ist;
 - 4. in Standardkrankenanstalten im Nacht- und Wochenend- und Feiertagsdienst jederzeit eine sofortige notfallmedizinische Versorgung durch einen in der Krankenanstalt anwesenden Facharzt aus den Sonderfächern Anästhesiologie und Intensivmedizin oder Chirurgie oder Innere Medizin oder Unfallchirurgie gewährleistet ist sowie eine Rufbereitschaft von Fachärzten der jeweiligen sonst in Betracht kommenden Sonderfächer gegeben ist; im übrigen müssen auch in Standardkrankenanstalten Fachärzte der in Betracht kommenden Sonderfächer in der Anstalt dauernd anwesend sein;
 - 5. in Fachschwerpunkten kann außerhalb der Betriebszeiten von einer dauernden ärztlichen Anwesenheit von Fachärzten der in Betracht kommenden Sonderfächer abgesehen werden, wenn statt dessen eine Rufbereitschaft eingerichtet ist;
-- 6. in Krankenanstalten in der Betriebsform selbständiger Ambulatorien für physikalische Therapie, in denen keine Turnusärzte ausgebildet werden, kann an Stelle einer dauernden ärztlichen Anwesenheit der ärztliche Dienst so organisiert sein, dass ärztliche Hilfe jederzeit erreichbar ist und durch regelmäßige tägliche Anwesenheit die erforderlichen ärztlichen Anordnungen für das Personal nach dem MTD-Gesetz, BGBl. Nr. 460/1992, zuletzt geändert durch BGBl. I Nr. 169/2002, und für Heilmasseure nach dem MMHmG, BGBl. I Nr. 169/2002, zuletzt geändert durch BGBl. I Nr. 66/2003, sowie, neben ärztlichen Anordnungen, auch die erforderliche Aufsicht über medizinische Masseure nach dem MMHmG und Personal nach dem MTF-SHD-G, BGBl. Nr. 102/1961, zuletzt geändert durch BGBl. I Nr. 169/2002, gewährleistet ist;
-- 7. die in der Krankenanstalt tätigen Ärzte und Zahnärzte sich im erforderlichen Ausmaß fortbilden können;
-- 8. in Krankenanstalten bzw. Organisationseinheiten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, die Ausbildung der Turnusärzte gewährleistet ist.
+- 6. in dislozierten Wochenkliniken gelten die Bestimmung zur Rufbereitschaft gemäß Z 3 und 4 sinngemäß und kann außerhalb der Betriebszeiten von einer dauernden Anwesenheit von Fachärzten der in Betracht kommenden Sonderfächer abgesehen werden, wenn im Bedarfsfall die Weiterbetreuung der Pfleglinge durch die Mutterabteilung außerhalb der Betriebszeit sichergestellt ist;
+- 7. in dislozierten Tageskliniken kann außerhalb der Betriebszeiten von einer dauernden Anwesenheit von Fachärzten der in Betracht kommenden Sonderfächer abgesehen werden, wenn die erforderliche postoperative und konservative Nachsorge sichergestellt ist;
+- 8 in Krankenanstalten in der Betriebsform selbständiger Ambulatorien für physikalische Therapie, in denen keine Turnusärzte ausgebildet werden, kann an Stelle einer dauernden ärztlichen Anwesenheit der ärztliche Dienst so organisiert sein, dass ärztliche Hilfe jederzeit erreichbar ist und durch regelmäßige tägliche Anwesenheit die erforderlichen ärztlichen Anordnungen für das Personal nach dem MTD-Gesetz, BGBl. Nr. 460/1992, zuletzt geändert durch BGBl. I Nr. 169/2002, und für Heilmasseure nach dem MMHmG, BGBl. I Nr. 169/2002, zuletzt geändert durch BGBl. I Nr. 66/2003, sowie, neben ärztlichen Anordnungen, auch die erforderliche Aufsicht über medizinische Masseure nach dem MMHmG und Personal nach dem MTF-SHD-G, BGBl. Nr. 102/1961, zuletzt geändert durch BGBl. I Nr. 169/2002, gewährleistet ist;
+- 9. die in der Krankenanstalt tätigen Ärzte und Zahnärzte sich im erforderlichen Ausmaß fortbilden können;
+- 10. in Krankenanstalten bzw. Organisationseinheiten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, die Ausbildung der Turnusärzte gewährleistet ist.
 (2) Pfleglinge von Krankenanstalten dürfen nur nach den Grundsätzen und anerkannten Methoden der medizinischen bzw. zahnmedizinischen Wissenschaft ärztlich bzw. zahnärztlich behandelt werden.
 (3) Behandlungen dürfen an einem Pflegling nur mit dessen Einwilligung durchgeführt werden; fehlt dem Pflegling in diesen Angelegenheiten die Einsichts- und Urteilsfähigkeit, so ist – sofern die Vornahme der medizinischen Behandlung nicht durch eine verbindliche Patientenverfügung ausgeschlossen ist – die Zustimmung seines gesetzlichen Vertreters erforderlich. Die Einwilligung oder Zustimmung ist nicht erforderlich, wenn die Behandlung so dringend notwendig ist, dass der mit der Einholung der Einwilligung des Pfleglings oder der Zustimmung seines gesetzlichen Vertreters oder mit der Bestellung eines gesetzlichen Vertreters verbundene Aufschub das Leben gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre. Über die Notwendigkeit oder Dringlichkeit einer Behandlung entscheidet der ärztliche Leiter der Krankenanstalt oder der für die Leitung der betreffenden Anstaltsabteilung verantwortliche Arzt.
 (4) Den Mitgliedern der Ausbildungskommissionen der Ärztekammern in den Bundesländern ist zur Wahrnehmung ihrer Aufgaben der Zutritt zu Krankenanstalten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, zu gestatten, und in alle Unterlagen Einsicht zu gewähren, die die Ausbildung der Turnusärzte betreffen. Weiters sind ihnen alle erforderlichen Auskünfte zu erteilen.
@@ -386,17 +436,19 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (5) Die Landesgesetzgebung kann die Rechtsträger von Krankenanstalten ermächtigen, die Speicherung, Verarbeitung und Aufbewahrung von Krankengeschichten anderen Rechtsträgern zu übertragen, wenn für diese Rechtsträger und die in ihnen beschäftigten Personen eine gesetzliche Verschwiegenheitspflicht besteht oder durch die Landesgesetzgebung auferlegt wird. Die Ermächtigung kann auch die Speicherung, Verarbeitung und Aufbewahrung mittels automationsunterstützter Datenverarbeitung beinhalten. Weitergaben von personenbezogenen Daten durch Rechtsträger, denen die Speicherung, Verarbeitung und Aufbewahrung übertragen wurde, sind nur an Ärzte oder Zahnärzte oder Krankenanstalten zulässig, in deren Behandlung der Betroffene steht.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40120528","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 10a","id":"NOR40134460","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 § 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, im Rahmen eines regionalen Strukturplanes Gesundheit für Fondskrankenanstalten einen Landeskrankenanstaltenplan durch Verordnung zu erlassen, der sich im Rahmen des Österreichischen Strukturplanes Gesundheit (im Folgenden: ÖSG) befindet. Dabei sind, um eine verbindliche österreichweit auf einheitlichen Grundsätzen basierende Krankenanstalten- und Großgeräteplanung mit integrierter Leistungsangebotsplanung zu gewährleisten, die im ÖSG vereinbarten Zielvorstellungen, Planungsgrundsätze und -methoden zu berücksichtigen.
 (2) Im Landeskrankenanstaltenplan ist jedenfalls festzulegen:
 - 1. die Standorte der Fondskrankenanstalten,
 - 2. die maximale Gesamtbettenzahlen (für Normalpflege und Intensivbereich) je Standort,
 - 3. die medizinischen Fachbereiche je Standort,
-- 4. die für die Fachbereiche jeweils vorgesehenen Organisationseinheiten je Standort,
+- 4. die für die Fachbereiche jeweils vorgesehenen fachrichtungsbezogenen Organisationsformen je Standort,
 - 5. Art und Anzahl der medizinisch technischen Großgeräte je Standort,
-- 6. die maximalen Bettenzahlen je Fachbereich bezogen auf das Land, die Versorgungsregion oder bezogen auf die Standorte,
-- 7. Festlegung von Referenzzentren und speziellen Versorgungsbereichen je Standort.
+- 6. die maximale Bettenzahl je Fachbereich bezogen auf das Land und die Versorgungsregionen oder bezogen auf die Standorte,
+7. Festlegung von Referenzzentren und speziellen Versorgungsbereichen je Standort.
+(3) Erfolgen die Festlegungen gemäß Abs. 2 Z 6 nicht bezogen auf die Standorte, sind in Zusammenhang mit § 3 Abs. 2b und 2c die zur Realisierung beabsichtigten Bettenkapazitäten je Fachbereich und Standort im Regionalen Strukturplan Gesundheit zumindest unverbindlich mit Informationscharakter auszuweisen.
+(4) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, den auf Landesebene zwischen dem Land und der Sozialversicherung in der Landesgesundheitsplattform abgestimmten Regionalen Strukturplan Gesundheit auf der Homepage des jeweiligen Landes in der jeweils aktuellen Fassung zu veröffentlichen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40060868","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
@@ -458,13 +510,13 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (2) Die näheren Bestimmungen über die bei Zuwiderhandlungen gegen die Vorschriften des Abs. 1 zu verhängenden Strafen sind durch die Landesgesetzgebung zu erlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12130365","since":"1957-01-08"} -->
+<!-- {"label":"§ 14","id":"NOR40134461","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 **Hauptstück C.**
 **Besondere Bestimmungen für öffentliche Krankenanstalten.**
 **I. ABSCHNITT.**
 **Allgemeines.**
-§ 14. Unter öffentlichen Krankenanstalten sind Krankenanstalten der im § 2 Abs. 1 Z 1 bis 5 bezeichneten Arten zu verstehen, denen das Öffentlichkeitsrecht verliehen worden ist.
+§ 14. Unter öffentlichen Krankenanstalten sind Krankenanstalten der im § 2 Abs. 1 Z 1 bis 3 bezeichneten Arten zu verstehen, denen das Öffentlichkeitsrecht verliehen worden ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12130366","since":"1996-12-31","amended_by":"BGBl. Nr. 751/1996"} -->
@@ -493,11 +545,11 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (2) Bei Erweiterung einer öffentlichen Krankenanstalt durch Einrichtung einer neuen Abteilung, sonstigen bettenführenden Organisationseinheiten oder eines neuen Ambulatoriums, bei ihrer Verlegung und bei sonstigen erheblichen Veränderungen in ihrem Betriebe sind die Voraussetzungen für das Öffentlichkeitsrecht erneut zu überprüfen. Der Fortbestand oder das Erlöschen des Öffentlichkeitsrechtes ist im Sinne des Abs. 1 zu verlautbaren.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12130369","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 18","id":"NOR40134462","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 **Sicherstellung öffentlicher Krankenanstaltspflege.**
 § 18. (1) Jedes Land ist verpflichtet, unter Bedachtnahme auf den Landes-Krankenanstaltenplan (§ 10 a) Krankenanstaltspflege für anstaltsbedürftige Personen (§ 22 Abs. 3) im eigenen Land entweder durch Errichtung und Betrieb öffentlicher Krankenanstalten oder durch Vereinbarung mit Rechtsträgern anderer Krankenanstalten sicherzustellen. Dabei sind auch der Bedarf auf dem Gebiet der Langzeitversorgung und die in diesem Zusammenhang zu erwartende künftige Entwicklung zu berücksichtigen. Für Personen, die im Grenzgebiet zweier oder mehrerer Länder wohnen, kann die Anstaltspflege auch dadurch sichergestellt werden, daß diese Personen im Falle der Anstaltsbedürftigkeit in Krankenanstalten eines benachbarten Landes eingewiesen werden.
-(2) Je nach den örtlichen Verhältnissen ist für 50.000 bis 90.000 Bewohner eine Standardkrankenanstalt und für 250.000 bis 300.000 Bewohner eine Schwerpunktkrankenanstalt einzurichten; in jedem Land, dessen Einwohnerzahl eine Million übersteigt, soll ferner eine Zentralkrankenanstalt eingerichtet werden. Die Landesgesetzgebung kann bestimmen, daß bei Vorliegen besonderer topographischer oder verkehrsmäßiger Verhältnisse diese Zahlen sowohl unter- als auch überschritten werden dürfen, jedoch ist in jedem Land mindestens eine Schwerpunktkrankenanstalt einzurichten.
+(2) Je nach den örtlichen Verhältnissen ist für 50.000 bis 90.000 Bewohner eine Standardkrankenanstalt (§ 2a Abs. 1 lit. a und Abs. 4) und für 250.000 bis 300.000 Bewohner eine Schwerpunktkrankenanstalt (§ 2a Abs. 1 lit. b) einzurichten; von der Errichtung einer Standardkrankenanstalt kann abgesehen werden, wenn im jeweiligen Einzugsgebiet die Voraussetzungen des § 2a Abs. 1 lit. a oder Abs. 4 durch Abteilungen oder sonstige Organisationseinheiten erfüllt werden, die von einer Schwerpunktkrankenanstalt disloziert geführt werden; in jedem Land, dessen Einwohnerzahl eine Million übersteigt, soll ferner eine Zentralkrankenanstalt (§ 2a Abs. 1 lit. c) eingerichtet werden. Die Landesgesetzgebung kann bestimmen, dass bei Vorliegen besonderer topographischer oder verkehrsmäßiger Verhältnisse diese Zahlen sowohl unter- als auch überschritten werden dürfen, jedoch ist in jedem Land mindestens eine Schwerpunktkrankenanstalt einzurichten.
 (3) Durch die Landesgesetzgebung ist sicherzustellen, daß für anstaltsbedürftige Personen (§ 22 Abs. 3), insbesondere für unabweisbare Kranke (§ 22 Abs. 4), eine zureichende Zahl an Betten der allgemeinen Gebührenklasse vorhanden ist.
 (4) Zur Sicherstellung einer ordnungsgemäßen Krankenanstaltspflege kann die Landesgesetzgebung für die Errichtung und den Ausbau öffentlicher Krankenanstalten die Enteignung von Grundstücken und anderer dinglicher Rechte, vorsehen.
 
@@ -550,7 +602,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (3) Nähere Vorschriften über die Ausschreibung von zur Besetzung gelangenden Stellen, Begutachtung der Bewerber durch den Landessanitätsrat sowie über deren Reihung sind durch die Landesgesetzgebung zu erlassen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40015071","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40134463","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 **Aufnahme der Pfleglinge.**
 § 22. (1) Pfleglinge können nur durch die Anstaltsleitung auf Grund der Untersuchung durch den hiezu bestimmten Anstaltsarzt aufgenommen werden. Soll die Aufnahme des Pfleglings nur bis zur Dauer eines Tages (tagesklinisch) auf dem Gebiet eines Sonderfaches erfolgen, für das eine Abteilung, ein Department oder ein Fachschwerpunkt nicht vorhanden sind, so dürfen nur solche Pfleglinge aufgenommen werden, bei denen nach den Umständen des Einzelfalles das Vorhandensein einer derartigen Organisationseinheit für allfällige Zwischenfälle voraussichtlich nicht erforderlich sein wird.
@@ -558,6 +610,7 @@ Für jedes Mitglied ist ein in gleicher Weise qualifizierter Vertreter zu bestel
 (3) Anstaltsbedürftig im Sinne des Abs. 2 sind Personen, deren auf Grund ärztlicher Untersuchung festgestellter geistiger oder körperlicher Zustand die Aufnahme in Krankenanstaltspflege erfordert, Personen, die ein Sozialversicherungsträger oder ein Gericht im Zusammenhang mit einem Verfahren über Leistungssachen zum Zweck einer Befundung oder einer Begutachtung in die Krankenanstalt einweist, gesunde Personen zur Vornahme einer klinischen Prüfung eines Arzneimittels oder eines Medizinproduktes sowie Personen, die der Aufnahme in die Krankenanstalt zur Vornahme von Maßnahmen der Fortpflanzungsmedizin bedürfen.
 (4) Als unabweisbar im Sinne des Abs. 2 sind Personen zu betrachten, deren geistiger oder körperlicher Zustand wegen Lebensgefahr oder wegen Gefahr einer sonst nicht vermeidbaren schweren Gesundheitsschädigung sofortige Anstaltsbehandlung erfordert, sowie jedenfalls Frauen, wenn die Entbindung unmittelbar bevorsteht. Ferner sind Personen, die auf Grund besonderer Vorschriften von einer Behörde eingewiesen werden, als unabweisbar anzusehen.
 (5) Ist die Aufnahme eines unabweisbaren Kranken (Abs. 4) in die allgemeine Gebührenklasse wegen Platzmangels nicht möglich, hat ihn die Krankenanstalt ohne Verrechnung von Mehrkosten so lange in die Sonderklasse aufzunehmen, bis der Platzmangel in der allgemeinen Gebührenklasse behoben ist und der Zustand des Kranken die Verlegung zuläßt.
+(6) Im Fall der Behandlung eines Pfleglings in fachrichtungsbezogenen Organisationseinheiten (§ 2b) oder in dislozierten Betriebsformen (§ 6 Abs. 7) ist der Pflegling einer der Krankenanstalt, in der er sich befindet.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12130374","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
@@ -778,13 +831,13 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 (2) Die Rechte und Pflichten, die sich aus der Aufnahme in eine private Krankenanstalt ergeben, sind nach den Bestimmungen des bürgerlichen Rechtes zu beurteilen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40120529","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 40","id":"NOR40134464","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 § 40. (1) Für die Errichtung und den Betrieb privater Krankenanstalten gelten die Bestimmungen der Hauptstücke A und B zur Gänze und die des Hauptstückes C wie folgt:
 - a) In Bundesländern, in denen öffentliche Krankenanstalten in einem ihrer Größe und der Zahl der Bevölkerung entsprechenden Ausmaße nicht bestehen, sind die von einer Gebietskörperschaft betriebenen Krankenanstalten zu verpflichten, Personen im Sinne des § 22 Abs. 2, 3 und 4 in Krankenanstaltspflege zu nehmen.
 - b) Leichenöffnungen (§ 25) dürfen nur mit Zustimmung der nächsten Angehörigen des Verstorbenen und nur dann, wenn ein geeigneter Raum vorhanden ist, vorgenommen werden. Über jede Leichenöffnung ist eine Niederschrift aufzunehmen.
-- c) Die §§ 16, 19a, ausgenommen Abs. 4, 23 Abs. 1, 24 Abs. 1 zweiter und dritter Satz, 24 Abs. 2 mit der Maßgabe, dass der Erstattungskodex und die Richtlinie über die ökonomische Verschreibweise bei Empfehlungen über die weitere Medikation nur dann zu berücksichtigen sind, wenn der Pflegling die Heilmittel auf Kosten eines Trägers der Krankenversicherung beziehen wird, 24 Abs. 4, 26, 27, 32 und 35 Abs. 3.
-- d) Für gemeinnützige Krankenanstalten (§ 16) finden darüber hinaus auch die §§ 19a Abs. 4, 27a und 28 Abs. 3 Anwendung.
+  - c) Die §§ 16, 19a, ausgenommen Abs. 4, 23 Abs. 1, 24 Abs. 1 zweiter und dritter Satz, 24 Abs. 2 mit der Maßgabe, dass der Erstattungskodex und die Richtlinie über die ökonomische Verschreibweise bei Empfehlungen über die weitere Medikation nur dann zu berücksichtigen sind, wenn der Pflegling die Heilmittel auf Kosten eines Trägers der Krankenversicherung beziehen wird, §§ 24 Abs. 4, 26 und 35 Abs. 3.
+- d) Für gemeinnützige Krankenanstalten (§ 16) finden darüber hinaus auch die §§ 19a Abs. 4, 27, 27a, 28 Abs. 3 und 4 und 32 Anwendung.
 - e) Der § 20 mit der Maßgabe, dass Konsiliarapotheker den Arzneimittelvorrat von selbstständigen Ambulatorien entsprechend deren Anstaltszweck regelmäßig, mindestens aber einmal jährlich zu kontrollieren haben.
 (2) Durch die Landesgesetzgebung können nähere Vorschriften darüber erlassen werden, ob, unter welchen Voraussetzungen und in welchem Umfang bei den von physischen Personen betriebenen Krankenanstalten Fortbetriebsrechte zulässig sind.
 
@@ -1104,6 +1157,15 @@ für jedes der so bestellten Mitglieder der Bundesgesundheitskommission kann ein
 (2) Die von der Bundesgesundheitsagentur in unmittelbarer Erfüllung ihrer Aufgaben ausgestellten Schriften und die von ihr abgeschlossenen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
 (3) Die finanziellen Leistungen der Bundesgesundheitsagentur an die Landesgesundheitsfonds und die Mittel gemäß §§ 59d und 59e unterliegen weder der Umsatzsteuer noch den Steuern vom Einkommen und Vermögen.
 
+## § 59j
+<!-- {"label":"§ 59j","id":"NOR40134468","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
+
+§ 59j. Die/Der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister hat auf der Homepage des Bundesministeriums jedenfalls
+- 1. den als objektiviertes Sachverständigengutachten anzusehenden aktuellen Österreichischen Strukturplan Gesundheit,
+- 2. das aktuelle Modell der leistungsorientierten Krankenanstaltenfinanzierung und
+- 3. die aktuellen Grundlagen für die Dokumentation auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen
+zu veröffentlichen.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40120530","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
@@ -1212,7 +1274,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 § 64a. Soweit in diesem Bundesgesetz bei personenbezogenen Bezeichnungen nur die männlichen Formen angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40129960","since":"2011-07-30","amended_by":"BGBl. I Nr. 69/2011"} -->
+<!-- {"label":"§ 65","id":"NOR40134465","since":"2011-12-30","amended_by":"BGBl. I Nr. 147/2011"} -->
 
 § 65. (1) Dieses Bundesgesetz tritt gegenüber den Bundesländern für die Ausführungsgesetzgebung mit dem Tage der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
 (2) Die Ausführungsgesetze der Bundesländer zu den im Ersten Teil dieses Bundesgesetzes enthaltenen grundsatzgesetzlichen Bestimmungen sind binnen Jahresfrist, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen (Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
@@ -1224,6 +1286,9 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (4d) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 10 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2008 innerhalb von sechs Monaten zu erlassen.
 (4e) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 2 Abs. 1, § 2a Abs. 1 lit. b, § 3 Abs. 4 lit. e, § 7 Abs. 1, § 7a, § 7b, § 8 Abs. 1 Einleitungssatz, § 8 Abs. 1 Z 7, § 8 Abs. 2, § 8a Abs. 1, § 8c Abs. 1, 2, 3, 3a, 4, 4a, 5a, 6a und 7, § 10 Abs. 1 Z 2 lit. a, § 10 Abs. 1 Z 4, § 10 Abs. 3 Z 1, § 10 Abs. 5, § 21 Abs. 1, § 24 Abs. 2, § 24 Abs. 4, § 25 Abs. 1, § 26 Abs. 1 Z 4, § 27a Abs. 1, 3, 5 und 6 und § 38e in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2009 innerhalb von sechs Monaten zu erlassen.
 (4f) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 2a Abs. 4, § 5a Abs. 2 und 3 samt Überschrift zu § 5a, § 8 Abs. 1 Z 3, § 8c Abs. 1, § 8c Abs. 4 Z 8, § 8e samt Überschrift, § 24 Abs. 3, § 27a Abs. 1, Abs. 3 und Abs. 5 und § 38a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2011 innerhalb von acht Monaten zu erlassen.
+(4g) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den § 2a Abs. 1 lit. a und b sowie Abs. 3 bis 5, § 2b, § 2c, § 5b Abs. 1 und 6, § 6 Abs. 1, 2 und 7, § 8 Abs. 1, § 10a Abs. 2 Z 4 und 6 sowie Abs. 3 bis 5, § 18 Abs. 2 und § 40 Abs. 1 lit. c und d in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2011 innerhalb von sechs Monaten zu erlassen.
+(4h) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass die vor dem 1. Jänner 2012 im Rahmen von Abteilungen für Chirurgie eingerichteten Departments für Unfallchirurgie bis 31. Dezember 2015 in Satellitendepartments gemäß § 2a Abs. 5 Z 1 lit. a umzuwandeln sind.
+(4i) (Grundsatzbestimmung) Die Landesgesetzgebung hat vorzusehen, dass die vor dem 1. Jänner 2012 im Rahmen von Abteilungen für Chirurgie eingerichteten Departments für Mund-, Kiefer- und Gesichtschirurgie bis 31. Dezember 2015 in Fachschwerpunkte gemäß § 2a Abs. 5 Z 2 umzuwandeln sind.
 (5) Mit der Wahrnehmung der Rechte des Bundes gemäß Artikel 15 Abs. 8 B-VG hinsichtlich des Ersten Teiles ist der Bundesminister für Gesundheit und Frauen betraut.
 (6) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich § 27a in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 steht dem Bundesminister für Gesundheit und Frauen zu.
 
