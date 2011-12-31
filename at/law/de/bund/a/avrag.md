@@ -431,7 +431,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40127924","since":"2011-04-29","amended_by":"BGBl. I Nr. 24/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40134651","since":"2011-12-31","amended_by":"BGBl. I Nr. 152/2011"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -457,7 +457,7 @@ begründet ist.
 - 19. § 14a Abs. 1 und § 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 treten mit dem der Kundmachung folgenden Tag in Kraft. § 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2006 gilt für eine Begleitung von schwersterkrankten Kindern, die nach dem In-Kraft-Treten dieses Bundesgesetzes verlangt wird. Arbeitnehmer und Arbeitgeber können bei einer Begleitung von schwersterkrankten Kindern, die vor dem In-Kraft-Treten dieses Bundesgesetzes verlangt wurde, vereinbaren, dass die Maßnahme bei ihrem Ablauf von sechs Monaten auf insgesamt höchstens neun Monate verlängert wird.
 - 20. § 7b Abs. 4 Z 4, 9 und 10 und Abs. 5 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2007 tritt mit 1. Jänner 2008 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2007 ereignen.
 - 21. § 11 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 tritt mit 1. Jänner 2008 in Kraft und gilt für nach dem 31. Dezember 2007 vereinbarte Bildungskarenzen. Arbeitnehmer und Arbeitgeber, die bereits vor dem Inkrafttreten dieses Bundesgesetzes eine Bildungskarenz vereinbart haben, können eine neuerliche Bildungskarenz frühestens drei Jahre nach der Rückkehr aus dieser Bildungskarenz vereinbaren.
-- 22. § 11 Abs. 1 erster und dritter Satz und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt mit 1. August 2009 in Kraft und gilt für nach dem 31. Juli 2009 bis längstens 31. Dezember 2011 vereinbarte Bildungskarenzen. Für ab dem 1. Jänner 2012 vereinbarte Bildungskarenzen gelten diese Bestimmungen in der Fassung vor diesem Bundesgesetz.
+- 22. § 11 Abs. 1 erster und dritter Satz und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 tritt mit 1. August 2009 in Kraft und gilt für nach dem 31. Juli 2009 vereinbarte Bildungskarenzen.
 - 23. §§ 14a und 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 - 24. § 7b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2009 tritt mit 1. Jänner 2010 in Kraft.
 - 25. § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2010 tritt mit 1. Juli 2010 in Kraft und ist bei Sanierungs- und Konkursverfahren anzuwenden, die nach dem 30. Juni 2010 eröffnet oder wieder aufgenommen werden.
