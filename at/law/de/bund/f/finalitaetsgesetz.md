@@ -22,13 +22,13 @@ language_status: "official"
 - 3. für Sicherheiten im Zusammenhang mit der Teilnahme an einem System und für Sicherheiten im Zusammenhang mit Maßnahmen der Zentralbanken der Vertragsstaaten des EWR-Abkommens oder der Europäischen Zentralbank auf Grund ihrer besonderen Aufgabenstellung als Zentralbanken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40122548","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40135007","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
 
 § 2. (1) System im Sinne dieses Bundesgesetzes ist eine Vereinbarung über das Clearing, mit oder ohne Einschaltung einer zentralen Vertragspartei, oder die Durchführung von Zahlungs- und Übertragungsaufträgen gemäß § 10 nach gemeinsamen Regeln und vereinheitlichten Vorgaben, die
 - 1. von - unbeschadet der Regelung in Abs. 3 zweiter Satz - mindestens drei Teilnehmern geschlossen wird, ohne Mitrechnung des Betreibers des Systems, einer etwaigen Verrechnungsstelle, zentralen Vertragspartei oder Clearingstelle oder eines etwaigen indirekten Teilnehmers;
 - 2. dem Recht eines von den Teilnehmern gewählten Vertragsstaates des EWR-Abkommens unterliegt. Die Teilnehmer haben sich für das Recht eines Vertragsstaates des EWR-Abkommens zu entscheiden, in dem einer der Teilnehmer seine Hauptverwaltung hat;
 - 3. der Europäischen Kommission gemäß Art. 10 Abs. 1 der Richtlinie 98/26/EG von dem Vertragsstaat des EWR-Abkommens, dessen Recht gemäß Z 2 maßgeblich ist, als dem Art. 2 lit. a dritter Gedankenstrich der Richtlinie 98/26/EG entsprechend, gemeldet worden ist.
-(2) Die Oesterreichische Nationalbank hat über Antrag der Teilnehmer eine dem inländischen Recht unterliegende Vereinbarung zur Durchführung von Zahlungs- und Übertragungsaufträgen gemäß § 10 nach gemeinsamen Regeln und vereinheitlichten Vorgaben, die den Voraussetzungen der Z 1 und 2 entspricht, durch Bescheid als System anzuerkennen, wenn die Regeln zweckdienlich sind. Sobald sie die Vereinbarung als System anerkannt hat, hat sie diese als dem Artikel 2 lit. a dritter Gedankenstrich der Richtlinie 98/26/EG entsprechend, sowie den Systembetreiber in ihrer Eigenschaft als gemäß Art. 10 Abs. 1 der Richtlinie 98/26/EG zuständige Stelle der Europäischen Kommission zu melden.
+(2) Die Oesterreichische Nationalbank hat über Antrag der Teilnehmer eine dem inländischen Recht unterliegende Vereinbarung zur Durchführung von Zahlungs- und Übertragungsaufträgen gemäß § 10 nach gemeinsamen Regeln und vereinheitlichten Vorgaben, die den Voraussetzungen der Z 1 und 2 entspricht, durch Bescheid als System anzuerkennen, wenn die Regeln zweckdienlich sind. Sobald sie die Vereinbarung als System anerkannt hat, hat sie diese als dem Artikel 2 lit. a dritter Gedankenstrich der Richtlinie 98/26/EG entsprechend, sowie den Systembetreiber in ihrer Eigenschaft als gemäß Art. 10 Abs. 1 der Richtlinie 98/26/EG zuständige Stelle der Europäischen Wertpapier- und Marktaufsichtsbehörde – ESMA (Verordnung (EU) Nr. 1095/2010) zu melden.
 (3) Zur Vermeidung allfälliger Systemrisiken kann eine Vereinbarung im Sinne des Abs. 1 Z 1 und 2 auch dann als System anerkannt werden, wenn neben Zahlungs- und Übertragungsaufträgen gemäß § 10 in beschränktem Umfang andere Anlageinstrumente betreffende Aufträge ausgeführt werden sollen. Weiters, jedoch nicht für den vorgenannten Fall, kann zur Vermeidung allfälliger Systemrisiken eine Vereinbarung im Sinne des Abs. 1 als System anerkannt werden, wenn es sich um eine Vereinbarung bloß zwischen zwei Teilnehmern handelt, ohne Mitrechnung einer etwaigen Verrechnungsstelle, zentralen Vertragspartei oder Clearingstelle oder eines etwaigen indirekten Teilnehmers.
 (4) Als System gelten auch von den anderen Vertragsstaaten des EWR-Abkommens nach der Durchführung eines Verfahrens in der Art des Abs. 3 gemeldete Vereinbarungen. Ebenso hat die Oesterreichische Nationalbank Systeme, die sie gemäß Abs. 3 anerkannt hat, der Europäischen Kommission im Sinne des Abs. 2 zu melden.
 (5) Eine Vereinbarung zwischen interoperablen Systemen stellt kein System dar.
@@ -157,15 +157,15 @@ Sicherheiten dieser Art können zur Befriedigung der besicherten Forderungen ver
 - 3. wenn die Rechte durch Verbuchung auf einem Konto in einem Vertragsstaat des EWR-Abkommens entstanden sind, das Recht dieses Staates.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12057963","since":"1999-12-10"} -->
+<!-- {"label":"§ 19","id":"NOR40135008","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
 
 **Straf- und Schlußbestimmungen**
-§ 19. Der Bundesminister für Finanzen informiert die Europäische Kommission darüber, daß die Oesterreichische Nationalbank als inländische Behörde gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG von Insolvenzverfahren in den anderen EWR-Mitgliedstaaten über Vermögen von Teilnehmern an einem System zu verständigen ist.
+§ 19. Die Oesterreichische Nationalbank informiert die ESMA darüber, dass sie als inländische Behörde gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG von Insolvenzverfahren in den anderen EWR-Mitgliedstaaten über Vermögen von Teilnehmern an einem System zu verständigen ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40118808","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40135009","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
 
-§ 20. Die Oesterreichische Nationalbank hat die ihr gemäß § 75 Abs. 1 Z 3 IO und § 5 Abs. 1 Z 3 AO erstatteten Mitteilungen unverzüglich an die anderen Behörden gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG weiterzuleiten.
+§ 20. Die Oesterreichische Nationalbank hat die ihr gemäß § 75 Abs. 1 Z 3 IO erstatteten Mitteilungen unverzüglich an den Europäischen Ausschuss für Systemrisiken, die anderen Behörden gemäß Art. 6 Abs. 2 der Richtlinie 98/26/EG sowie der ESMA weiterzuleiten. Die Oesterreichische Nationalbank hat gemäß der Verordnung (EU) Nr. 1095/2010 für die Zwecke dieses Gesetzes mit der ESMA zusammenzuarbeiten. Die Oesterreichische Nationalbank hat der ESMA gemäß Artikel 35 der Verordnung (EU) Nr. 1095/2010 alle für die Ausführung ihrer Aufgaben erforderlichen Informationen zur Verfügung zu stellen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40122559","since":"2011-06-30","amended_by":"BGBl. I Nr. 91/2010"} -->
@@ -191,9 +191,9 @@ Sicherheiten dieser Art können zur Befriedigung der besicherten Forderungen ver
 (4) § 2 Abs. 2, § 19, § 20 und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2011 treten mit 31. Dezember 2011 in Kraft.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40122561","since":"2010-11-18","amended_by":"BGBl. I Nr. 91/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40135011","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
 
-§ 24. Mit diesem Bundesgesetz wird die Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und –abrechnungssystemen (ABl. Nr. L 166 vom 11.06.1998, S. 45-50) in der Fassung der Richtlinie 2009/44/EG zur Änderung der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und –abrechnungssystemen und der Richtlinie 2002/47/EG über Finanzsicherheiten im Hinblick auf verbundene Systeme und Kreditforderungen (ABl. Nr. L 146 vom 10.06.2009, S. 37) in österreichisches Recht umgesetzt.
+§ 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 15, 16, 17 und 18 der Bundesminister für Justiz, hinsichtlich der anderen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40135012","since":"2011-12-29"} -->
