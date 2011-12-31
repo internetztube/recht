@@ -2166,7 +2166,7 @@ handelt.
 - 5. es besteht kein Verdacht gemäß § 40 Abs. 1 Z 3.
 (5) Die Kredit- und Finanzinstitute haben ausreichende Informationen aufzubewahren, um nachweisen zu können, dass die Voraussetzungen für die Anwendung der vereinfachten Sorgfaltspflichten vorliegen.
 (6) Die Bundesregierung hat im Einvernehmen mit dem Hauptausschuss des Nationalrates durch Verordnung zu verfügen, dass die Erleichterungen gemäß Abs. 1, 2 oder 4 nicht mehr anzuwenden sind, wenn die Europäische Kommission eine Entscheidung nach Art. 40 Abs. 4 der Richtlinie 2005/60/EG trifft.
-(7) Die FMA unterrichtet die zuständigen Behörden in den anderen Mitgliedstaaten und die Europäische Kommission über Fälle, in denen ein Drittland ihres Erachtens die in den Abs. 1, 2 oder 4 festgelegten Bedingungen erfüllt.
+(7) Die FMA unterrichtet die zuständigen Behörden in den anderen Mitgliedstaaten, die Europäische Kommission sowie in dem Umfang, in dem es für die Zwecke der Richtlinie 2005/60/EG relevant ist und in Übereinstimmung mit den einschlägigen Bestimmungen der Verordnung (EU) Nr. 1093/2010, der Verordnung (EU) Nr. 1094/2010 und der Verordnung (EU) Nr. 1095/2010 die EBA, die EIOPA und die ESMA über Fälle, in denen ein Drittland ihres Erachtens die in den Abs. 1, 2 oder 4 festgelegten Bedingungen erfüllt.
 
 ## § 40b
 <!-- {"label":"§ 40b","id":"NOR40118563","since":"2010-07-01","amended_by":"BGBl. I Nr. 37/2010"} -->
