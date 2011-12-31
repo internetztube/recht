@@ -29,7 +29,7 @@ language_status: "official"
 (3) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht ausdrücklich anderes festgelegt wird, die Begriffsbestimmungen des ZaDiG anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40123741","since":"2011-04-30"} -->
+<!-- {"label":"§ 2","id":"NOR40135004","since":"2011-12-31","amended_by":"BGBl. I Nr. 145/2011"} -->
 
 **Ausnahmen**
 § 2. (1) Dieses Bundesgesetz ist auf die Europäische Zentralbank und Zentralbanken anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes, wenn sie in ihrer Eigenschaft als Währungsbehörde oder sonst als Behörde handeln, und auf die Oesterreichische Nationalbank, wenn sie in ihrer Eigenschaft als Währungsbehörde oder im Rahmen der ihr durch dieses Bundesgesetz, das BWG, das Nationalbankgesetz 1984 – NBG, BGBl. Nr. 50/1984, das Devisengesetz 2004, BGBl. I Nr. 123/2003, das Finalitätsgesetz, BGBl. I Nr. 123/1999, das Scheidemünzengesetz 1988, BGBl. Nr. 597/1988, das Sanktionengesetz, BGBl. I Nr. 36/2010, das ZaDiG oder das Finanzmarktaufsichtsbehördengesetz – FMABG, BGBl. I Nr. 97/2001, übertragenen Aufgaben handelt, nicht anzuwenden.
@@ -42,6 +42,7 @@ language_status: "official"
 (3) Kein E-Geld im Sinne dieses Bundesgesetz ist:
 - 1. Ein monetärer Wert, der auf Instrumenten gespeichert ist, die für den Erwerb von Waren oder Dienstleistungen nur in den Geschäftsräumen des Ausstellers oder im Rahmen einer Geschäftsvereinbarung mit dem Aussteller entweder nur für den Erwerb innerhalb eines begrenzten Netzes von Dienstleistern oder nur für den Erwerb einer begrenzten Auswahl von Waren oder Dienstleistungen verwendet werden können (§ 2 Abs. 3 Z 11 ZaDiG);
 - 2. ein monetärer Wert, der für Zahlungsvorgänge verwendet wird, die über ein Telekommunikations-, ein Digital- oder IT-Gerät ausgeführt werden, wenn die Waren oder Dienstleistungen an ein Telekommunikations-, ein Digital- oder ein IT-Gerät geliefert werden und mittels eines solchen genutzt werden sollen, vorausgesetzt, dass der Betreiber des Telekommunikations-, Digital- oder IT-Systems oder -Netzes nicht ausschließlich als zwischengeschaltete Stelle zwischen dem Zahlungsdienstnutzer und dem Lieferanten der Waren und Dienstleistungen fungiert (§ 2 Abs. 3 Z 12 ZaDiG).
+(4) § 25 Abs. 2 Z 4 findet in Bezug auf die Einhaltung des § 19 Abs. 3 Z 6 ZaDiG, der §§ 40 bis 41 BWG sowie der Verordnung (EG) 1781/2006 einschließlich der mit diesen Bestimmungen im Zusammenhang stehenden Verfahren und Datenverarbeitungssysteme im Sinne des § 19 Abs. 3 Z 4 ZaDiG derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind. Abweichend von § 22 Abs. 3 und § 25 Abs. 3 dieses Bundesgesetzes sind die §§ 70 Abs. 1a und 1b sowie 79 Abs. 4 BWG diesbezüglich nicht anwendbar.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40123742","since":"2011-04-30"} -->
