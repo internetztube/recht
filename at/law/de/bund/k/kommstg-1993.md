@@ -44,7 +44,7 @@ language_status: "official"
 (2) Bei einem Schiffahrtsunternehmen gilt als im Inland gelegene Betriebsstätte auch der inländische Heimathafen oder der inländische Ort, an dem ein Schiff in einem Schiffsregister eingetragen ist. Gleiches gilt für auf solchen Schiffen befindliche Einrichtungen zur Ausübung einer unternehmerischen Tätigkeit.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40105891","since":"2010-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40130730","since":"2012-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 **Bemessungsgrundlage**
 § 5. (1) Bemessungsgrundlage ist die Summe der Arbeitslöhne, die an die Dienstnehmer der in der Gemeinde gelegenen Betriebsstätte gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer (Lohnsteuer) unterliegen. Arbeitslöhne sind
@@ -54,7 +54,7 @@ language_status: "official"
 (2) Zur Bemessungsgrundlage gehören nicht:
 - a) Ruhe- und Versorgungsbezüge;
 - b) die im § 67 Abs. 3 und 6 des Einkommensteuergesetzes 1988 genannten Bezüge;
-- c) die im §3 Abs. 1 Z 10, 11 und 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge;
+- c) die in § 3 Abs. 1 Z 11 und Z 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge sowie 60% der in § 3 Abs. 1 Z 10 des Einkommensteuergesetzes 1988 genannten laufenden Bezüge;
 - d) Gehälter und sonstige Vergütungen jeder Art, die für eine ehemalige Tätigkeit im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 gewährt werden;
 - e) Arbeitslöhne an Dienstnehmer, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden.
 (3) Die Arbeitslöhne sind nur insoweit steuerpflichtig, als sie mit der unternehmerischen Tätigkeit zusammenhängen. Ist die Feststellung der mit der unternehmerischen Tätigkeit zusammenhängenden Arbeitslöhne mit einem unverhältnismäßigen Aufwand verbunden, können die erhebungsberechtigten Gemeinden mit dem Steuerschuldner eine Vereinbarung über die Höhe der Bemessungsgrundlage treffen.
