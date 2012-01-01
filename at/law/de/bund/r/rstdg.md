@@ -25,18 +25,18 @@ language_status: "official"
 (2) Der Richteramtsanwärter ist ohne Bestimmung eines Dienstortes für einen Oberlandesgerichtssprengel zu ernennen. Eine spätere Ernennung für einen anderen Oberlandesgerichtssprengel ist auf Ansuchen des Richteramtsanwärters zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40103821","since":"2009-09-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40125863","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Aufnahmeerfordernisse**
-§2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
+§ 2. (1) Erfordernisse für die Aufnahme in den richterlichen Vorbereitungsdienst sind:
 - 1. die österreichische Staatsbürgerschaft;
 - 2. die volle Handlungsfähigkeit;
-- 3. die uneingeschränkte persönliche und fachliche Eignung einschließlich der erforderlichen sozialen Fähigkeiten (§14 Abs.2) für die mit der Ausübung des richterlichen Amtes verbundenen Aufgaben;
-- 4. a) der Abschluss eines Studiums des österreichischen Rechts (§2a) oder
-  - b) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über die Studien an den Universitäten, BGBl.I Nr.48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr.140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
-  - c) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr.164/1945,
+- 3. die uneingeschränkte persönliche und fachliche Eignung einschließlich der erforderlichen sozialen Fähigkeiten (§ 14 Abs. 2) für die mit der Ausübung des richterlichen Amtes verbundenen Aufgaben;
+- 4. a) der Abschluss eines Studiums des österreichischen Rechts (§ 2a) oder
+  - b) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
+  - c) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
 und
-- 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von neun Monaten.
+- 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von fünf Monaten.
 (2) Vom Erfordernis einer Gerichtspraxis kann bei einem Aufnahmewerber, der als Rechtspfleger tätig war, teilweise abgesehen werden. Das Ausmaß der Nachsicht hat sich nach dem Verwendungserfolg, dem Arbeitsgebiet und der Dauer der bisherigen Rechtspflegertätigkeit zu richten.
 
 ## § 2a
@@ -106,7 +106,7 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 § 8. Wird der Richteramtsanwärter zu einer Strafe verurteilt, die den Verlust des Amtes kraft Gesetzes nach sich zieht, so ist vom Präsidenten des Oberlandesgerichtes die Dienstentlassung zu vollziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40103822","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40134077","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **II. ABSCHNITT**
 **Ausbildung des Richteramtsanwärters**
@@ -141,7 +141,7 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 (2) § 118 Abs. 1 der Notariatsordnung ist sinngemäß anzuwenden. Geschäfte der im § 118 Abs. 2 der Notariatsordnung aufgezählten Art können dem Richteramtsanwärter nicht aufgetragen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12103639","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 10","id":"NOR40134078","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Gestaltung des Ausbildungsdienstes**
 § 10. (1) Der Ausbildungsdienst ist so einzurichten, daß der Richteramtsanwärter in sämtlichen Geschäftszweigen des gerichtlichen und des staatsanwaltschaftlichen Dienstes einschließlich der Justizverwaltungssachen und des Dienstes in der Geschäftsstelle unterwiesen wird und die zur selbständigen Ausübung des Amtes eines Richters oder Staatsanwaltes erforderlichen Kenntnisse und Fähigkeiten erwerben kann. Es ist ihm Gelegenheit zu geben, unter Aufsicht des Richters Vernehmungen durchzuführen, bei mündlichen Streitverhandlungen und Hauptverhandlungen jedoch nur dann, wenn nicht vor einem Senat verhandelt wird und der Richter anwesend ist. Der Richteramtsanwärter ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit in Zivil- und in Strafsachen heranzuziehen. Er ist auch als Schriftführer zu beschäftigen, jedoch nur insoweit, als dies mit dem Zweck der Ausbildung vereinbar ist.
@@ -395,7 +395,7 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 § 35. Der Bewerber hat im Bewerbungsgesuch auf ein Angehörigenverhältnis nach § 34 zu einem Richter des Gerichtes, bei dem die Planstelle zu besetzen ist, hinzuweisen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40125867","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40134079","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **IV. ABSCHNITT**
 **Personalsenate**
@@ -635,7 +635,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 § 56. Die Dienstbeschreibung der Richter, die bei einer anderen Behörde als einem Gericht verwendet werden, ist nach den für diese Behörde geltenden Qualifikationsvorschriften und nur für die Dauer der Verwendung bei dieser Behörde vorzunehmen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40103827","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 57","id":"NOR40134080","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **VI. ABSCHNITT**
 **Pflichten**
@@ -784,7 +784,7 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40125869","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40134083","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Gehalt des Richters**
 § 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -1136,7 +1136,7 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40066791","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 76d","id":"NOR40134087","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im halben Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 75e, 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
@@ -1168,7 +1168,7 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 § 76g. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40103836","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 77","id":"NOR40134088","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **VIII. ABSCHNITT**
 **Änderung der Verwendung, des Dienstverhältnisses und Auflösung des Dienstverhältnisses**
@@ -1347,7 +1347,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 99. Der Richter tritt mit Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, in den dauernden Ruhestand.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40115687","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 100","id":"NOR40134134","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Auflösung des Dienstverhältnisses**
 § 100. (1) Das Dienstverhältnis wird aufgelöst durch
@@ -1368,7 +1368,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (5) Durch die Auflösung des Dienstverhältnisses erlöschen, soweit gesetzlich nicht anderes bestimmt ist, alle aus dem Dienstverhältnis sich ergebenden Anwartschaften, Rechte und Befugnisse des Richters und seiner Angehörigen. Ansprüche des Richters, die sich auf die Zeit vor der Auflösung des Dienstverhältnisses beziehen, bleiben unberührt.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40048407","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 101","id":"NOR40134089","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **2. TEIL**
 **Disziplinarrecht**
@@ -1383,7 +1383,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 - 2. die wissentliche Täuschung über die Erfüllung unmittelbarer oder mittelbarer gesetzlicher Voraussetzungen für das Richteramt.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40103837","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 102","id":"NOR40134090","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Verjährung**
 § 102. (1) Durch Verjährung wird die Verfolgung des Richters wegen Verletzung der Standes- oder Amtspflichten ausgeschlossen, wenn gegen ihn innerhalb der Verjährungsfristen ein Disziplinarverfahren nicht eingeleitet, über ihn eine Ordnungsstrafe nicht verhängt oder zu seinem Nachteil ein rechtskräftig beendetes Disziplinarverfahren nicht wieder aufgenommen worden ist.
@@ -1394,7 +1394,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (6) Der Lauf der Verjährungsfrist wird für die Dauer des Strafverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, oder des Verwaltungsstrafverfahrens gehemmt, wenn die Pflichtverletzung des Richters Gegenstand eines solchen Verfahrens ist.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40048409","since":"2003-12-31"} -->
+<!-- {"label":"§ 103","id":"NOR12094664","since":"1962-05-01"} -->
 
 **Ordnungsstrafen**
 § 103. (1) Ordnungsstrafen sind:
@@ -1405,7 +1405,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (4) Ordnungsstrafen können nur vom Disziplinargericht verhängt werden.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40048410","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 104","id":"NOR40134091","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Disziplinarstrafen**
 § 104. (1) Disziplinarstrafen sind:
@@ -1425,20 +1425,20 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 105. Auf Ausschließung von der Vorrückung kann nicht für mehr als drei Jahre erkannt werden.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40048412","since":"2003-12-31"} -->
+<!-- {"label":"§ 106","id":"NOR12094667","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
 
 **Dauer der Minderung der Bezüge**
 § 106. (1) Auf Minderung der Bezüge kann nicht für mehr als drei Jahre erkannt werden. Sie ist mit höchstens 25 v.H. festzusetzen. Von der Minderung der Bezüge ist die Kinderzulage ausgenommen.
 (2) Tritt der Richter vor Ende der Strafdauer in den Ruhestand, so vermindert sich der Ruhegenuß für den Rest der Strafdauer in dem durch das Erkenntnis festgesetzten Ausmaß.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12116613","since":"1999-01-01"} -->
+<!-- {"label":"§ 107","id":"NOR12094668","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
 
 **Ausschluß von der Ernennung auf eine Planstelle mit einem höheren Bezug**
 § 107. Wurde auf Ausschließung von der Vorrückung oder Minderung der Bezüge erkannt, so kann der Richter vor Ablauf der Ausschließung oder der Minderung nicht auf eine Planstelle mit einem höheren Bezugsanspruch ernannt werden.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40048413","since":"2003-12-31"} -->
+<!-- {"label":"§ 108","id":"NOR12094669","since":"1962-05-01"} -->
 
 **Dauer der Versetzung in den Ruhestand mit gemindertem Ruhegenuß**
 **Ausmaß der Minderung**
@@ -1452,13 +1452,13 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 109. Mit der Disziplinarstrafe der Dienstentlassung sind die im § 100 Abs. 5 bestimmten Rechtsfolgen verbunden.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40048415","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 110","id":"NOR40134092","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Recht zur Verhängung von Disziplinarstrafen**
 § 110. Disziplinarstrafen können nur vom Disziplinargericht nach vorangegangener mündlicher Verhandlung durch Erkenntnis verhängt werden.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40048416","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 111","id":"NOR40134093","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **II. ABSCHNITT**
 **Disziplinargericht und Parteien**
@@ -1471,7 +1471,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 - 5. der Oberste Gerichtshof für die Richter des Obersten Gerichtshofes und für die Präsidenten und Vizepräsidenten der Oberlandesgerichte.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40048417","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 112","id":"NOR40134094","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Besetzung des Disziplinargerichtes**
 § 112. (1) Das Disziplinargericht hat in einem Senat von fünf Richtern, von denen einer den Vorsitz führt, zu verhandeln und zu entscheiden. Die Vorerhebungen und die Disziplinaruntersuchung sind von einem Mitglied des Disziplinargerichtes als Untersuchungskommissär durchzuführen.
@@ -1480,21 +1480,21 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (4) Die Zusammensetzung der Disziplinarsenate ist dem Bundesministerium für Justiz, vom Präsidenten des Oberlandesgerichtes auch dem Obersten Gerichtshof anzuzeigen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40048418","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 113","id":"NOR40134095","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Schriftführer**
 § 113. (1) Jeder Sitzung und jeder mündlichen Verhandlung des Disziplinarsenates ist ein Schriftführer beizuziehen.
 (2) Der Schriftführer ist vom Präsidenten des Oberlandesgerichtes (Präsidenten des Obersten Gerichtshofes) auf Antrag des Vorsitzenden des Disziplinarsenates aus der Zahl der ihm unterstellten Richteramtsanwärter oder Richter zu bestimmen.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40048419","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 114","id":"NOR40134096","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Abstimmung**
 § 114. (1) Der Disziplinarsenat hat seine Beschlüsse mit absoluter Stimmenmehrheit zu fassen. Der Berichterstatter hat zuerst, der Vorsitzende zuletzt abzustimmen. Die anderen Mitglieder haben nach dem Lebensalter abzustimmen und zwar die älteren vor den jüngeren.
 (2) Die Strafe der Entlassung kann nur dann verhängt werden, wenn sich wenigstens vier Mitglieder des Senates dafür aussprechen.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40048420","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 115","id":"NOR40134097","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ausschließung und Ablehnung von Gerichtspersonen**
 § 115. (1) Von der Mitwirkung im Disziplinarverfahren als Richter ist ausgeschlossen, wer selbst Beschuldigter in einem Disziplinarverfahren ist oder eine Disziplinarstrafe noch zu verbüßen hat.
@@ -1527,7 +1527,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 119. Als Disziplinaranwalt ist ausgeschlossen, wer selbst Beschuldigter in einem Disziplinarverfahren ist oder eine Disziplinarstrafe noch zu verbüßen hat. Im übrigen sind auf die Ausschließung des Disziplinaranwaltes die Vorschriften der Strafprozeßordnung sinngemäß anzuwenden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40048425","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 120","id":"NOR40134098","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Verteidigung**
 § 120. (1) Der Beschuldigte kann einen Richter des Dienst- oder Ruhestandes oder eine in die Verteidigerliste eingetragene Person als Verteidiger beiziehen.
@@ -1536,7 +1536,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (4) Der Verteidiger ist zur Verschwiegenheit über alle ihm in seiner Eigenschaft als Verteidiger zukommenden vertraulichen Mitteilungen verpflichtet.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40048426","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 121","id":"NOR40134443","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **III. ABSCHNITT**
 **Disziplinarverfahren**
@@ -1552,7 +1552,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (2) Der Untersuchungskommissär hat bei Durchführung dieser Vorerhebungen die gleichen Rechte und Pflichten wie in der Disziplinaruntersuchung.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40048428","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 123","id":"NOR40134099","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Disziplinaruntersuchung**
 § 123. (1) Die Disziplinaruntersuchung kann nur durch Beschluß des Disziplinarsenates eingeleitet werden (Einleitungsbeschluß). Vor der Beschlußfassung ist der Beschuldigte durch den Vorsitzenden oder ein von diesem beauftragtes Mitglied des Disziplinarsenates zu hören.
@@ -1583,7 +1583,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 126. Während der Disziplinaruntersuchung hat der Untersuchungskommissär dem Beschuldigten und seinem Verteidiger Akteneinsicht zu gewähren, soweit er es mit dem Zwecke des Verfahrens vereinbar findet. Hat der Untersuchungskommissär Bedenken, Akteneinsicht zu gewähren, so hat er den Beschluß des Disziplinarsenates einzuholen.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40048432","since":"2003-12-31"} -->
+<!-- {"label":"§ 127","id":"NOR12094688","since":"1962-05-01"} -->
 
 **Untersagung der Mitteilung an die Öffentlichkeit**
 § 127. Mitteilungen an die Öffentlichkeit über den Verlauf und das Ergebnis der Vorerhebungen und der Disziplinaruntersuchung sowie über den Inhalt der Disziplinarakten sind untersagt.
@@ -1605,7 +1605,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (4) Der Disziplinarsenat kann von Amts wegen die Ergänzung der Disziplinaruntersuchung anordnen.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40048435","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 130","id":"NOR40134100","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Einstellungs- und Verweisungsbeschluß**
 § 130. (1) Erachtet der Disziplinarsenat, daß kein Grund zur Fortsetzung des Disziplinarverfahrens vorliegt, so hat er das Disziplinarverfahren durch Beschluß einzustellen und nach Rechtskraft des Einstellungsbeschlusses bei Vorliegen einer Ordnungswidrigkeit gemäß den Vorschriften des § 121 eine Ordnungsstrafe zu verhängen. Nach Rechtskraft des Einstellungsbeschlusses sind die Akten dem Präsidenten des Oberlandesgerichtes (Obersten Gerichtshofes) zur Einsicht zu übermitteln.
@@ -1620,7 +1620,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 131. Gegen den Einstellungsbeschluß des Oberlandesgerichtes kann der Disziplinaranwalt Beschwerde an den Obersten Gerichtshof erheben, sofern er nicht die Einstellung selbst beantragt oder ihr zugestimmt hat.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40048437","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 132","id":"NOR40134101","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Mündliche Verhandlung**
 § 132. (1) Den Tag der mündlichen Verhandlung hat der Vorsitzende des Disziplinarsenates zu bestimmen und dem Disziplinaranwalt mitzuteilen. Zur mündlichen Verhandlung sind der Beschuldigte unter Übermittlung eines Verzeichnisses der Mitglieder und der Ersatzmitglieder des Disziplinarsenates sowie sein Verteidiger zu laden. Zwischen dem Tag der Zustellung der Ladung des Beschuldigten und dem Tag der mündlichen Verhandlung sollen zwei Wochen liegen.
@@ -1628,7 +1628,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (3) Der Vorsitzende hat die mündliche Verhandlung zu eröffnen, zu leiten und zu schließen. Erforderlichenfalls kann er die Fortsetzung der mündlichen Verhandlung auf einen anderen Tag verlegen. Er kann das Wort erteilen und es demjenigen entziehen, der seinen Anordnungen nicht Folge leistet. Er hat die Vernehmungen durchzuführen und die Entscheidungen des Senates zu verkünden. Er hat die zur Aufrechterhaltung der Ruhe und Ordnung bei der mündlichen Verhandlung notwendigen Verfügungen zu treffen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40048438","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 133","id":"NOR40134102","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ausschluß der Öffentlichkeit**
 § 133. (1) Die mündliche Verhandlung ist nicht öffentlich. Dem Beschuldigten steht es jedoch frei, die Zulassung von drei Personen seines Vertrauens zu begehren.
@@ -1657,7 +1657,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 136. Das Disziplinargericht hat bei Fällung seines Erkenntnisses nur auf das Rücksicht zu nehmen, was in der mündlichen Verhandlung vorgekommen ist; es hat nach seiner freien, aus der gewissenhaften Prüfung aller vorgebrachten Beweismittel gewonnenen Überzeugung zu erkennen.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40048442","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 137","id":"NOR40134103","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Inhalt und Verkündung des Erkenntnisses**
 § 137. (1) Durch das Erkenntnis des Disziplinargerichtes muß der Beschuldigte entweder von der ihm zur Last gelegten Pflichtverletzung freigesprochen oder dieser für schuldig erklärt werden. Wird ein Schuldspruch gefällt und vom Ausspruch über die Verhängung einer Disziplinarstrafe nicht abgesehen, so hat das Erkenntnis zugleich den Ausspruch über die Disziplinar- oder Ordnungsstrafe zu enthalten.
@@ -1695,7 +1695,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 141. Wenn die Berufung nur die Entscheidung über den Kostenersatz betrifft, hat der Oberste Gerichtshof ohne mündliche Verhandlung zu entscheiden.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40048447","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 142","id":"NOR40134104","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Mitteilung des Erkenntnisses**
 § 142. Das Erkenntnis ist nach Eintritt der Rechtskraft dem Präsidenten des Oberlandesgerichtes (Präsidenten des Obersten Gerichtshofes) zum Zwecke der erforderlichen Veranlassung mitzuteilen.
@@ -1707,7 +1707,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 143. Das Disziplinarverfahren ist einzustellen, wenn der Beschuldigte vor Rechtskraft des Erkenntnisses stirbt oder aus dem Dienstverhältnis austritt.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40103838","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 144","id":"NOR40134105","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ruhen des Disziplinarverfahrens**
 § 144. Wird gegen den Richter wegen der ihm zur Last gelegten Pflichtverletzung auch ein strafgerichtliches Verfahren eingeleitet, so ruht das Disziplinarverfahren bis zum Abschluß des Strafverfahrens nach der StPO.
@@ -1729,7 +1729,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (2) Für die Dauer der Suspendierung darf der Richter auch Nebentätigkeiten nicht ausüben.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40048451","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 147","id":"NOR40134106","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Einstweilige Suspendierung**
 § 147. In dringenden Fällen können sowohl der unmittelbar vorgesetzte Gerichtsvorsteher (Präsident) als auch die übergeordneten Gerichtshofpräsidenten die einstweilige Suspendierung verfügen; sie sind jedoch verpflichtet, die Sache gleichzeitig und unmittelbar an das zuständige Disziplinargericht zu verweisen, das ohne Verzug nach Anhörung des Disziplinaranwaltes über die Suspendierung zu entscheiden hat. Mit dieser Entscheidung tritt die einstweilige Suspendierung außer Kraft.
@@ -1748,7 +1748,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (2) Die Beschwerde hat keine aufschiebende Wirkung.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40031354","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 150","id":"NOR40134107","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Kürzung der Bezüge für die Dauer der Suspendierung**
 § 150. (1) Die durch Beschluß des Disziplinargerichtes verfügte Suspendierung hat für deren Dauer die Kürzung der Bezüge - mit Ausnahme der Kinderzulage - auf zwei Drittel zur Folge. Das Disziplinargericht kann jedoch auf Antrag des Richters oder von Amts wegen die Kürzung der Bezüge mindern oder aufheben, wenn und soweit dies für den notwendigen Lebensunterhalt des Richters und seiner unterhaltsberechtigten Angehörigen unbedingt erforderlich ist.
@@ -1766,7 +1766,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 § 151. Der zu einer Disziplinarstrafe rechtskräftig verurteilte Richter oder nach dessen Tod diejenigen Personen, die für den Fall, daß gesetzliche Erbfolge einträte, als gesetzliche Erben in Betracht kämen, können die Wiederaufnahme auch nach Vollzug der Strafe verlangen, wenn sie neue Tatsachen oder Beweismittel beibringen, die allein oder in Verbindung mit den früher erhobenen Beweisen geeignet sind, den Freispruch, die Verhängung einer Ordnungsstrafe oder einer milderen Disziplinarstrafe zu begründen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40048455","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 152","id":"NOR40134108","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Wiederaufnahme zum Nachteil des Richters**
 § 152. Zum Nachteil des Richters kann das Disziplinarverfahren nur auf Antrag des Disziplinaranwaltes wieder aufgenommen werden, wenn Verjährung noch nicht eingetreten ist und neue Tatsachen oder Beweismittel hervorgekommen sind, die allein oder in Verbindung mit den früher erhobenen Beweisen geeignet sind,
@@ -1789,14 +1789,14 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 (2) Durch die Wiederaufnahme tritt die Sache in diesem Umfang in den Stand der Disziplinaruntersuchung. Soweit das Erkenntnis im Ausspruch über die Disziplinarstrafe und die Kosten bereits vollzogen worden ist, bleibt der Vollzug vorläufig bis zur rechtskräftigen Erledigung des Disziplinarverfahrens unberührt.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40048458","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 155","id":"NOR40134109","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Erkenntnis nach der Wiederaufnahme**
 § 155. (1) Das Disziplinargericht, das die Wiederaufnahme zugunsten des Beschuldigten bewilligt hat, kann mit Zustimmung des Disziplinaranwaltes ohne mündliche Verhandlung auf Freispruch oder eine Ordnungsstrafe erkennen.
 (2) Wird der Beschuldigte, zu dessen Gunsten die Wiederaufnahme bewilligt worden ist, neuerlich schuldig erkannt, so kann keine strengere als die im aufgehobenen Erkenntnis verhängte Strafe ausgesprochen werden. Bei der Bemessung der Strafe ist auf die bereits erlittene Strafe Rücksicht zu nehmen.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40048459","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 156","id":"NOR40134110","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ersatz der entgangenen Bezüge**
 § 156. Wird das wiederaufgenommene Disziplinarverfahren eingestellt, der zu einer Disziplinarstrafe verurteilte Richter in diesem Verfahren freigesprochen oder nur zu einer Ordnungsstrafe oder einer milderen Disziplinarstrafe verurteilt, so hat ihm der Bund die durch die aufgehobene Verurteilung entgangenen Bezüge zu ersetzen.
@@ -1820,7 +1820,7 @@ Das Dienstverhältnis wird jedoch nicht aufgelöst, wenn diese Rechtsfolge bedin
 - 2. wegen grober Verletzung der ihm nach diesem Bundesgesetz im Ruhestand obliegenden Verpflichtungen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40048462","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 159","id":"NOR40134111","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Disziplinarstrafen**
 § 159. Disziplinarstrafen sind:
@@ -1872,7 +1872,7 @@ bei besonders erschwerenden Umständen
 (2) Die Fristen beginnen mit dem der Zustellung folgenden Tag. Der Beginn oder Lauf einer Frist wird durch Sonntage und Feiertage nicht gehemmt. Fällt das Ende einer Frist auf einen Samstag, einen Sonntag, einen Feiertag oder den Karfreitag, so endet die Frist mit dem nächsten Werktag. Die Tage des Postenlaufes werden in die Frist nicht eingerechnet.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR40093735","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 166","id":"NOR40134112","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **3. TEIL**
 **Übergangsvorschriften**
@@ -1893,7 +1893,7 @@ bei besonders erschwerenden Umständen
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40125877","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 166d","id":"NOR40134113","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001**
 **Versetzung in den Ruhestand von vor 1954 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
@@ -1991,7 +1991,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 § 166g. § 75a Abs. 2 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 166h
-<!-- {"label":"§ 166h","id":"NOR40125878","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 166h","id":"NOR40134114","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Versetzung in den Ruhestand von nach 1953 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
 § 166h. (1) § 87 ist – auch nach seinem Außerkrafttreten – auf nach dem 31. Dezember 1953 geborene Richterinnen und Richter weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem die Richterin oder der Richter ihr oder sein 62. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweist.
@@ -2168,7 +2168,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 173. Die bei den Staatsanwaltschaften ernannten und ständig tätigen Staatsanwälte sowie die in § 205 genannten Organe arbeiten selbständig und in eigener Verantwortung im Rahmen der Weisungen ihrer Vorgesetzten.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR40093745","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 174","id":"NOR40134119","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ernennungserfordernisse**
 § 174. (1) Zum Staatsanwalt kann nur ernannt werden, wer die Ernennungserfordernisse nach § 26 erfüllt und eine zumindest einjährige Praxis als Richter bei einem Gericht oder als Staatsanwalt aufweist.
@@ -2534,7 +2534,7 @@ Es beträgt:
 (6) Der Staatsanwalt, dessen Gesamtbeurteilung für zwei aufeinanderfolgende Kalenderjahre auf nicht entsprechend lautet, ist mit der Rechtskraft der zweiten Feststellung entlassen.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40093775","since":"2008-01-01"} -->
+<!-- {"label":"§ 204","id":"NOR40234359","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
 
 **Disziplinarverfahren**
 § 204. (1) Als Disziplinargericht ist zuständig:
@@ -2732,7 +2732,7 @@ anzuwenden und
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
-<!-- {"label":"Art. 2a","id":"NOR40115606","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"Art. 2a","id":"NOR40134076","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Artikel IIa**
 **Staatsanwälte**
