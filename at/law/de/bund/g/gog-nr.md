@@ -76,12 +76,12 @@ language_status: "official"
 Abgeordnete derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Für die Anerkennung eines solchen Zusammenschlusses ist die Zahl von mindestens fünf Mitgliedern erforderlich. Abgeordnete, die nicht derselben wahlwerbenden Partei angehören, können sich in einem Klub nur mit Zustimmung des Nationalrates zusammenschließen. Die Ergebnisse der Konstituierung eines Klubs sowie Veränderungen derselben sind dem Präsidenten unverzüglich schriftlich mitzuteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40105273","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40133172","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 8
+**§ 8**
 (1) Die Präsidenten und die Obmänner der Klubs bilden die Präsidialkonferenz. Die Obmänner der Klubs können sich vertreten lassen.
 (2) Die Präsidialkonferenz ist ein beratendes Organ. Sie erstattet insbesondere Vorschläge zur Durchführung der Arbeitspläne, zur Festlegung der Tagesordnungen und der Sitzungszeiten des Nationalrates, zur Zuweisung von Vorlagen an die Ausschüsse und zur Koordinierung der Sitzungszeiten derselben sowie bezüglich der Wahrnehmung internationaler parlamentarischer Beziehungen.
-(3) Die Erlassung der Hausordnung (§ 14 Abs. 1), die Anwendung des Shapley’schen Verfahrens (§ 32 Abs. 2) sowie die Verfügungen des Präsidenten hinsichtlich der Liste der Abgeordneten (§ 14 Abs. 7), der Anzahl der Verlangen gemäß § 28b Abs. 4, der Redezeitbeschränkung (§ 57 Abs. 2 Z 2 und Abs. 3), der Redeordnung (§ 60 Abs. 8), des Zeitpunktes der Debatte gemäß § 81 Abs. 2 und des Entfalls der Fragestunde (§ 94 Abs. 4) bedürfen jedenfalls der vorherigen Beratung in der Präsidialkonferenz.
+(3) Die Erlassung der Hausordnung (§ 14 Abs. 1), die Anwendung des Shapley’schen Verfahrens (§ 32 Abs. 2) sowie die Verfügungen des Präsidenten hinsichtlich der Liste der Abgeordneten (§ 14 Abs. 7), der Anzahl der Verlangen gemäß § 28b Abs. 4 und § 31c Abs. 13, der Regelungen gemäß § 7 Abs. 2 der Anlage 2 zu diesem Bundesgesetz „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union“, der Redezeitbeschränkung (§ 57 Abs. 2 Z 2 und Abs. 3), der Redeordnung (§ 60 Abs. 8), des Zeitpunktes der Debatte gemäß § 81 Abs. 2, des Entfalls der Fragestunde (§ 94 Abs. 4) und die Festlegung des Ablaufs einer Enquete gemäß § 98b bedürfen jedenfalls der vorherigen Beratung in der Präsidialkonferenz.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12008314","since":"1975-10-01"} -->
@@ -196,14 +196,17 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 § 20b. Die zuständigen Ausschüsse des Nationalrates sind befugt, die Anwesenheit des Leiters eines gemäß Art. 20 Abs. 2 B-VG weisungsfreien Organs in den Sitzungen der Ausschüsse zu verlangen und diesen zu allen Gegenständen der Geschäftsführung zu befragen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40105274","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
+<!-- {"label":"§ 21","id":"NOR40133173","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
 **V. Gegenstände der Verhandlung**
 **§ 21**
 (1) Gegenstände der Verhandlung des Nationalrates sowie der Vorberatung seiner Ausschüsse sind folgende schriftliche Vorlagen:
 Selbständige Anträge von Abgeordneten;
 Vorlagen der Bundesregierung;
-Berichte und Anträge des Hauptausschusses gemäß § 31d Abs. 5;
+Vorlagen über Initiativen und Beschlüsse des Europäischen Rates und des Rates gemäß Art. 23i Abs. 1, 3 und 4 B-VG sowie Art. 23j Abs. 1 B-VG;
+Berichte und Anträge des Hauptausschusses gemäß § 31d Abs. 5 und von dessen Ständigem Unterausschuss in Angelegenheiten der Europäischen Union gemäß § 31e Abs. 1;
+Anträge von Abgeordneten auf Erhebung einer Klage gemäß § 26a beim Gerichtshof der Europäischen Union;
+Anträge von Abgeordneten auf Ablehnung einer Initiative oder eines Vorschlags gemäß Art. 23i Abs. 2 B-VG gemäß § 26b;
 Gesetzesanträge des Bundesrates;
 Volksbegehren;
 Einsprüche des Bundesrates;
@@ -238,12 +241,12 @@ Berichte der Bundesregierung und ihrer Mitglieder im Sinne des § 28b Abs. 1 bis
 § 22. Die im § 21 angeführten Gegenstände der Verhandlung mit Ausnahme der Petitionen und Bürgerinitiativen gelten als Bestandteile der Verhandlungen in den öffentlichen Sitzungen des Nationalrates (Art. 33 B-VG). Dasselbe gilt für die Berichte der Ausschüsse beziehungsweise die Minderheitsberichte gemäß § 42 Abs. 4 und die Stellungnahmen gemäß § 42 Abs. 5.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12015908","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 23","id":"NOR40133174","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 23
-(1) Nach Einlangen von Vorlagen der Bundesregierung, Gesetzesanträgen des Bundesrates, Volksbegehren, Einsprüchen des Bundesrates, Stenographischen Protokollen über parlamentarische Enqueten, Berichten von Enquete-Kommissionen, Berichten der Bundesregierung und ihrer Mitglieder, Berichten des Rechnungshofes beziehungsweise Bundesrechnungsabschlüssen, Berichten der Volksanwaltschaft sowie schriftlichen Anfragen und schriftlichen Anfragebeantwortungen verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten. Die Vervielfältigung und Verteilung von Berichten der vom Nationalrat oder von Nationalrat und Bundesrat in internationale parlamentarische Organisationen entsendeten Delegierten sowie der an Veranstaltungen der Interparlamentarischen Union teilnehmenden Mitglieder des Nationalrates und des Bundesrates verfügt der Präsident nach Rücksprache mit den Mitgliedern der Präsidialkonferenz zu einem geeignet erscheinenden Zeitpunkt.
+**§ 23**
+(1) Nach Einlangen von Vorlagen der Bundesregierung, Vorlagen über Initiativen und Beschlüsse des Europäischen Rates und des Rates gemäß Art. 23i Abs. 1, 3 und 4 B-VG sowie Art. 23j Abs. 1 B-VG, Gesetzesanträgen des Bundesrates, Volksbegehren, Einsprüchen des Bundesrates, Stenographischen Protokollen über parlamentarische Enqueten, Berichten von Enquete-Kommissionen, Berichten der Bundesregierung und ihrer Mitglieder, Berichten des Rechnungshofes beziehungsweise Bundesrechnungsabschlüssen, Berichten der Volksanwaltschaft sowie schriftlichen Anfragen und schriftlichen Anfragebeantwortungen verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten. Die Vervielfältigung und Verteilung von Berichten der vom Nationalrat oder von Nationalrat und Bundesrat in internationale parlamentarische Organisationen entsendeten Delegierten sowie der an Veranstaltungen der Interparlamentarischen Union teilnehmenden Mitglieder des Nationalrates und des Bundesrates verfügt der Präsident nach Rücksprache mit den Mitgliedern der Präsidialkonferenz zu einem geeignet erscheinenden Zeitpunkt.
 (2) Der Präsident kann von der Vervielfältigung von Verhandlungsgegenständen beziehungsweise von Teilen von Verhandlungsgegenständen nach Rücksprache mit den Mitgliedern der Präsidialkonferenz ausnahmsweise absehen, wenn dies die gebotene Rücksicht auf eine sparsame und zweckmäßige Verwaltung notwendig erscheinen läßt. Er hat jedoch in jedem dieser Fälle zu verfügen, daß die gesamte Vorlage in der Parlamentsdirektion zur Einsichtnahme aufliegt.
-(3) Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und Mitteilungen von Behörden gemäß § 10 Abs. 5, Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates sowie Zuschriften über die Ernennung von Mitgliedern der Bundesregierung und von Staatssekretären werden nicht vervielfältigt und verteilt. Die Vervielfältigung und Verteilung von dem Nationalrat zu übermittelnden Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen in Zusammenhang mit Art. 23c, 23e und 23f B-VG richten sich nach § 31b, jene von Petitionen und Bürgerinitiativen nach § 100 Abs. 5.
+(3) Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und Mitteilungen von Behörden gemäß § 10 Abs. 5, Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates sowie Zuschriften über die Ernennung von Mitgliedern der Bundesregierung und von Staatssekretären werden nicht vervielfältigt und verteilt. Die Vervielfältigung und Verteilung von dem Nationalrat zu übermittelnden Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen in Zusammenhang mit Art. 23c, 23e, 23f Abs. 1 und 3, 23g Abs. 1 und 2, 23h, 23i und 23j B-VG richten sich nach § 31b, jene von Petitionen und Bürgerinitiativen nach § 100 Abs. 5.
 (4) Die schriftlich eingelangten Verhandlungsgegenstände und deren Zuweisungen — mit Ausnahme der Selbständigen Anträge von Ausschüssen sowie der Berichte von Untersuchungsausschüssen und des Hauptausschusses — sind in den Sitzungen des Nationalrates mitzuteilen bzw. vorzunehmen. Dies kann auch durch einen Hinweis auf eine schriftliche, im Sitzungssaal verteilte Unterlage geschehen. Die Mitteilungen über eingelangte Verhandlungsgegenstände (§ 49 Abs. 1 oder 2) haben bei den gemäß Abs. 1 beziehungsweise § 26 Abs. 6 zu vervielfältigenden und zu verteilenden Verhandlungsgegenständen in der auf die Verteilung nächstfolgenden Sitzung, bei den im Abs. 3 aufgezählten Verhandlungsgegenständen in der auf das Einlangen folgenden Sitzung zu erfolgen.
 
 ## § 24
@@ -254,10 +257,10 @@ Berichte der Bundesregierung und ihrer Mitglieder im Sinne des § 28b Abs. 1 bis
 (2) Die Vorberatung eines Volksbegehrens hat innerhalb eines Monates nach Zuweisung an den Ausschuß zu beginnen. Nach weiteren vier Monaten ist dem Nationalrat jedenfalls ein Bericht zu erstatten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12011643","since":"1986-09-01","amended_by":"BGBl. Nr. 353/1986"} -->
+<!-- {"label":"§ 25","id":"NOR40133175","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 25
-Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschuß ändern oder zurückziehen. Das gleiche gilt für Berichte der Bundesregierung bzw. ihrer Mitglieder. Nach Einlangen der diesbezüglichen Note verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten. Überdies ist jede solche Änderung beziehungsweise Zurückziehung in der nächstfolgenden Sitzung des Nationalrates mitzuteilen (§ 49 Abs. 1 oder 2).
+**§ 25**
+Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschuß ändern oder zurückziehen. Das gleiche gilt für Vorlagen über Initiativen und Beschlüsse des Europäischen Rates und des Rates gemäß Art. 23i Abs. 1, 3 und 4 B-VG sowie Art. 23j Abs. 1 B-VG und für Berichte der Bundesregierung bzw. ihrer Mitglieder. Nach Einlangen der diesbezüglichen Note verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten. Überdies ist jede solche Änderung beziehungsweise Zurückziehung in der nächstfolgenden Sitzung des Nationalrates mitzuteilen (§ 49 Abs. 1 oder 2).
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12015909","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
@@ -274,6 +277,22 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (9) Verlangen gemäß Abs. 7 und 8 sind dem Präsidenten schriftlich zu übermitteln, der dem Nationalrat Mitteilung macht und die Verständigung des Obmannes des Ausschusses veranlaßt.
 (10) Berichte der Ausschüsse gemäß Abs. 8 sind auf eine der Tagesordnungen der beiden nächstfolgenden Sitzungswochen zu stellen.
 (11) Der Selbständige Antrag von Abgeordneten kann vom Antragsteller (von den Antragstellern) bis zum Beginn der Abstimmung im Ausschuß zurückgezogen werden. Der Präsident verfügt die Vervielfältigung des diesbezüglichen Schreibens sowie dessen Verteilung an die Abgeordneten. Überdies ist jede solche Zurückziehung eines Antrages in der nächstfolgenden Sitzung des Nationalrates mitzuteilen (§ 49 Abs. 1 oder 2).
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40133191","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
+
+§ 26a. (1) Jeder Abgeordnete kann innerhalb der gemäß Artikel 8 des Protokolls über die Anwendung der Grundsätze der Subsidiarität und Verhältnismäßigkeit vorgesehenen Frist in den Sitzungen des Nationalrates einen selbständigen Antrag auf Erhebung einer Klage gegen einen Gesetzgebungsakt im Rahmen der Europäischen Union beim Gerichtshof der Europäischen Union wegen eines Verstoßes gegen das Subsidiaritätsprinzip einbringen.
+(2) Der Antrag muss mit der Formel versehen sein: „Der Nationalrat wolle beschließen“ und hat den Wortlaut des vom Nationalrat zu fassenden Beschlusses der Klageschrift zu enthalten. Sie hat den Voraussetzungen der geltenden Satzung und der Verfahrensordnung des Gerichtshofes der Europäischen Union zu entsprechen. Der Antrag hat Angaben betreffend die Fristwahrung zu enthalten. Der Rechtsakt, dessen Nichtigerklärung beantragt wird, ist beizulegen. Der Antrag ist dem Präsidenten schriftlich, mit der eigenhändigen Unterschrift des Antragstellers oder der Antragsteller versehen, zu übergeben. Die Eigenschaft als Antragsteller muss aus dem Antrag deutlich ersichtlich sein. Jedem Antrag sind mindestens vier Abschriften beizulegen.
+(3) Die Bestimmungen des § 26 Abs. 4 bis 6 sowie 11 sind sinngemäß anzuwenden.
+(4) Anträge auf Erhebung einer Klage gemäß Abs. 1 weist der Präsident dem Hauptausschuss sofort nach dem Einlangen zu. Der Hauptausschuss hat solche Anträge unverzüglich in Verhandlung zu nehmen.
+(5) Der Beschluss über die Erhebung einer Klage gemäß Abs. 1 ist unverzüglich an das Bundeskanzleramt zu übermitteln und an den Präsidenten des Bundesrates weiterzuleiten.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40133192","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
+
+§ 26b. (1) Jeder Abgeordnete ist berechtigt, in den Sitzungen des Nationalrates einen selbständigen Antrag auf Ablehnung einer Initiative oder eines Vorschlags gemäß Art. 23i Abs. 2 B-VG einzubringen.
+(2) Die Bestimmungen des § 26 Abs. 2 und 4 bis 6 sowie 11 sind sinngemäß anzuwenden.
+(3) Anträge auf Ablehnung einer Initiative oder eines Vorschlags gemäß Abs. 1 weist der Präsident dem zuständigen Ausschuss sofort nach dem Einlangen zu. Der zuständige Ausschuss hat solche Anträge unverzüglich in Verhandlung zu nehmen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40115890","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
@@ -298,29 +317,32 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (2) Wird gegen diesen Vorschlag des Präsidenten Widerspruch erhoben, so hat die Zuweisung zur Vorberatung durch Ausschüsse zu erfolgen.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40105275","since":"2009-04-01","amended_by":"BGBl. I Nr. 31/2009"} -->
+<!-- {"label":"§ 28b","id":"NOR40133176","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 28b. (1) Berichte der Bundesregierung und ihrer Mitglieder werden vom Präsidenten einem Ausschuß zur Enderledigung zugewiesen.
-(2) Bei der Debatte und Abstimmung über Berichte der Bundesregierung und ihrer Mitglieder wird der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt. Ton- und Bildaufnahmen sind zulässig.
+§ 28b. (1) Berichte der Bundesregierung und ihrer Mitglieder sowie Berichte der Bundesminister in EU-Angelegenheiten gemäß Art. 23f Abs. 2 B-VG werden vom Präsidenten einem Ausschuss zur Enderledigung zugewiesen. Berichte der Bundesminister in EU-Angelegenheiten gemäß Art. 23f Abs. 2 B-VG sind binnen zwei Monaten in Verhandlung zu nehmen.
+(2) Bei der Debatte und Abstimmung über Berichte der Bundesregierung und ihrer Mitglieder sowie über Berichte der Bundesminister in EU-Angelegenheiten gemäß Art. 23f Abs. 2 B-VG wird der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt. Ton- und Bildaufnahmen sind zulässig.
 (3) Für die Debatte soll am Beginn der Sitzung ein zeitlicher Rahmen in Aussicht genommen werden. Keine Wortmeldung soll zehn Minuten übersteigen.
 (4) Aus wichtigen Gründen kann der Ausschuss bis zum Schluss der Debatte beschließen, den Bericht nicht endzuerledigen. Eine Vorberatung durch den Ausschuss findet auch statt, wenn ein Klub dies verlangt. Wie viele Verlangen von einem Klub eingebracht werden können, verfügt der Präsident nach Beratung in der Präsidialkonferenz, wobei jedem Klub in einem Jahr mindestens ein solches Verlangen zusteht. In diesen Fällen folgt der Vorberatung durch den Ausschuss die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
 (5) Gemeinsam mit einem Verlangen gemäß Abs. 4 2. Satz kann der Klub auch verlangen, dass der betreffende Bericht im Rahmen der zwei auf das Verlangen nächstfolgenden Sitzungswochen im Sinne des § 13 Abs. 5 vom Nationalrat behandelt wird.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40115891","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
+<!-- {"label":"§ 29","id":"NOR40133177","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
 **VI. Bildung der Ausschüsse und Geschäftsbehandlung in deren Sitzungen**
 **§ 29**
 (1) Der Nationalrat wählt aus seiner Mitte nach dem Grundsatz der Verhältniswahl den Hauptausschuß.
-(2) Dem Hauptausschuß obliegen insbesondere folgende Angelegenheiten:
-- a) Herstellung des Einvernehmens mit der Bundesregierung im Rahmen der österreichischen Mitwirkung an der Ernennung von Mitgliedern der Kommission, des Gerichtshofes, des Gerichtes erster Instanz, des Rechnungshofes und des Verwaltungsrates der Europäischen Investitionsbank gemäß Art. 23c Abs. 2 B-VG;
-- b) Stellungnahme zu Vorhaben im Rahmen der Europäischen Union gem. Art. 23e und Art. 23f B-VG;
-- c) Vorberatung über einen Antrag auf Abhaltung einer Volksbefragung gem. Art. 49b B-VG;
-- d) Herstellung des Einvernehmens mit der Bundesregierung oder einem Bundesminister über bestimmte Verordnungen, für die dies gem. Art. 55 B-VG durch Bundesgesetz festgesetzt ist;
-- e) Entgegennahme von Berichten der Bundesregierung oder eines Bundesministers, soweit dies durch Bundesgesetz gem. Art. 55 B-VG vorgesehen ist;
-- f) Erstattung eines Vorschlages für die Wahl des Präsidenten des Rechnungshofes gem. Art. 122 Abs. 4 B-VG;
-- g) Erstattung eines Gesamtvorschlages für die Wahl der Mitglieder der Volksanwaltschaft gem. Art. 148g Abs. 2 B-VG;
-- h) Erstattung eines Gesamtvorschlages für die Wahl der Mitglieder der Parlamentarischen Bundesheerkommission gemäß § 4 Abs. 9 Wehrgesetz 2001.
+(2) Dem Hauptausschuss obliegen insbesondere folgende Angelegenheiten:
+- a) Herstellung des Einvernehmens mit der Bundesregierung im Rahmen der österreichischen Mitwirkung an der Ernennung von Mitgliedern der Europäischen Kommission, des Gerichtshofes der Europäischen Union, des Rechnungshofes und des Verwaltungsrates der Europäischen Investitionsbank gemäß Art. 23c Abs. 2 B-VG;
+- b) Stellungnahme zu Vorhaben im Rahmen der Europäischen Union gemäß Art. 23e und Art. 23j B-VG;
+- c) Mitteilungen an die Organe der Europäischen Union gemäß Art. 23f B-VG;
+- d) Begründete Stellungnahme zu einem Entwurf eines Gesetzgebungsakts im Rahmen der Europäischen Union gemäß Art. 23g B-VG;
+- e) Vorberatung eines Antrags auf Erhebung einer Klage gemäß § 26a;
+- f) Vorberatung über einen Antrag auf Abhaltung einer Volksbefragung gemäß Art. 49b B-VG;
+- g) Herstellung des Einvernehmens mit der Bundesregierung oder einem Bundesminister über bestimmte Verordnungen, für die dies gemäß Art. 55 B-VG durch Bundesgesetz festgesetzt ist;
+- h) Entgegennahme von Berichten der Bundesregierung oder eines Bundesministers, soweit dies durch Bundesgesetz gemäß Art. 55 B-VG vorgesehen ist;
+- i) Erstattung eines Vorschlages für die Wahl des Präsidenten des Rechnungshofes gemäß Art. 122 Abs. 4 B-VG;
+- j) Erstattung eines Gesamtvorschlages für die Wahl der Mitglieder der Volksanwaltschaft gemäß Art. 148g Abs. 2 B-VG;
+- k) Erstattung eines Gesamtvorschlages für die Wahl der Mitglieder der Parlamentarischen Bundesheerkommission gemäß § 4 Abs. 9 Wehrgesetz 2001.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12008326","since":"1975-10-01"} -->
@@ -339,53 +361,64 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (2) Für jedes Mitglied der Ständigen Unterausschüsse ist jeweils ein Ersatzmitglied zu wählen. Die Mitglieder und Ersatzmitglieder der Ständigen Unterausschüsse behalten ihre Mandate so lange, bis der Hauptausschuß des Nationalrates andere Mitglieder und Ersatzmitglieder in den betreffenden Ständigen Unterausschuß gewählt hat.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR12016413","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
+<!-- {"label":"§ 31a","id":"NOR40133178","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 31a. Der Hauptausschuß hat Anträge gemäß § 29 Abs. 2 lit. a und d unverzüglich in Verhandlung zu nehmen. Wenn über sie zwischen der Bundesregierung (dem Bundesminister) und dem Hauptausschuß Einvernehmen erzielt wird, hat der zuständige Bundesminister die vereinbarte Neuregelung unter Hinweis auf die Zustimmung des Hauptausschusses kundzumachen.
+§ 31a. Der Hauptausschuß hat Anträge gemäß § 29 Abs. 2 lit. a und g unverzüglich in Verhandlung zu nehmen. Wenn über sie zwischen der Bundesregierung (dem Bundesminister) und dem Hauptausschuß Einvernehmen erzielt wird, hat der zuständige Bundesminister die vereinbarte Neuregelung unter Hinweis auf die Zustimmung des Hauptausschusses kundzumachen.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR12015914","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 31b","id":"NOR40133179","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 31b. (1) Mitteilungen der Bundesregierung gem. Art. 23c Abs. 2 letzter Satz und Art. 23c Abs. 5 B-VG sind an alle Mitglieder des Nationalrates zu verteilen.
-(2) Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union gem. Art. 23e Abs. 1 B-VG sind in zwei Exemplaren oder in gleichwertiger Weise auf elektronischem Weg an die Klubs zu verteilen. Sie liegen für die Mitglieder des Nationalrates in der Parlamentsdirektion zur Einsicht auf, wenn dies die Geheimhaltungsvorschriften der Europäischen Union zulassen.
-(3) Wird ein Vorhaben im Rahmen der Europäischen Union gem. Art. 23e und 23f B-VG auf die Tagesordnung des Hauptausschusses gesetzt, sind die darauf Bezug habenden Unterlagen (Abs. 2) an die Mitglieder des Hauptausschusses zu verteilen.
-(4) Berichte des zuständigen Bundesministers gem. Art. 23e Abs. 4 B-VG sind an alle Mitglieder des Nationalrates zu verteilen.
+§ 31b. (1) Vorschläge gemäß Art. 23c Abs. 2 B-VG sind an die Mitglieder des Hauptausschusses zu verteilen. Beschlüsse des Hauptausschusses gemäß Art. 23c Abs. 2 B-VG und Mitteilungen gemäß Art. 23c Abs. 5 B-VG sind an die Mitglieder des Nationalrates zu verteilen.
+(2) Die Unterrichtung über Vorhaben im Rahmen der Europäischen Union erfolgt gemäß den Bestimmungen der Art. 23e bis 23j B-VG sowie den Bestimmungen des EU-Informationsgesetzes in der Fassung BGBl. I Nr. 113/2011, sofern dieses Bundesgesetz nichts anderes bestimmt.
+(3) Für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union gelten die „Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union“, die als Anlage 2 zu diesem Bundesgesetz einen Bestandteil desselben bilden.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40115892","since":"2010-02-12","amended_by":"BGBl. I Nr. 12/2010"} -->
+<!-- {"label":"§ 31c","id":"NOR40133180","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 31c. (1) Vorhaben der Europäischen Union gemäß Art. 23e und 23f B-VG (§ 29 Abs. 2 lit. b), über die die zuständigen Mitglieder der Bundesregierung den Nationalrat zu unterrichten haben, Berichte des zuständigen Mitgliedes der Bundesregierung gemäß Art. 23e Abs. 4, wenn eine Stellungnahme nach Art. 23e Abs. 2 abgegeben wurde, sowie alle von Organen der Europäischen Union den nationalen Parlamenten der Mitgliedstaaten der Europäischen Union direkt zugeleiteten Dokumente zu Vorhaben im Rahmen der Europäischen Union sind Gegenstand der Verhandlung des Hauptausschusses.
-(2) Abgesehen von § 34 Abs. 4 ist ein Vorhaben der Europäischen Union gem. Art. 23e und 23f B-VG bzw. ein Bericht gem. Art. 23e Abs. 4 B-VG auf die Tagesordnung eines Hauptausschusses zu setzen, wenn dies
-- 1. das zuständige Mitglied der Bundesregierung verlangt oder
-- 2. ein Viertel der Mitglieder des Nationalrates verlangt oder
+§ 31c. (1) Vorhaben der Europäischen Union gemäß Art. 23e und 23j B-VG (§ 29 Abs. 2 lit. b), über die die zuständigen Bundesminister den Nationalrat zu unterrichten haben, Berichte des zuständigen Bundesministers gemäß Art. 23e Abs. 3 B-VG, wenn eine Stellungnahme nach dieser Bestimmung abgegeben wurde, sowie alle von Organen der Europäischen Union den nationalen Parlamenten direkt zugeleiteten Dokumente zu Vorhaben im Rahmen der Europäischen Union sind Gegenstand der Verhandlung des Hauptausschusses.
+(2) Der Vorsitzende hat innerhalb einer Tagung eine Sitzung des Hauptausschusses in Angelegenheiten der Europäischen Union so einzuberufen, dass der Hauptausschuss binnen zwei Wochen zusammentreten kann, wenn dies der zuständige Bundesminister oder 20 Mitglieder des Nationalrates verlangen, wobei jeder Abgeordnete ein solches Verlangen nur einmal im Jahr unterstützen darf.
+(3) Abgesehen von § 34 Abs. 4 ist ein Vorhaben der Europäischen Union gemäß Art. 23e und 23j B-VG bzw. ein Bericht gemäß Art. 23e Abs. 3 B-VG auf die Tagesordnung eines Hauptausschusses zu setzen, wenn dies
+- 1. der zuständige Bundesminister verlangt oder
+- 2. 20 Mitglieder des Nationalrates verlangen oder
 - 3. ein Mitglied des Hauptausschusses bis längstens 48 Stunden vor einer Sitzung verlangt und das Vorhaben voraussichtlich in der nächsten Sitzung des Rates der Europäischen Union beschlossen werden wird, wobei Abgeordnete desselben Klubs nur ein solches Verlangen stellen können.
-(3) Auf Beschluß des Hauptausschusses kann der Vorsitzende zu Beginn und während der Sitzung eine Umstellung der Gegenstände der Tagesordnung vornehmen.
-(4) Die Beratungen des Hauptausschusses über Vorhaben im Rahmen der Europäischen Union sind vertraulich, wenn Vorschriften der Europäischen Union betreffend die Geheimhaltung von solchen Vorhaben bzw. von Unterlagen, die sich darauf beziehen, dies erfordern.
-(5) Verhandlungen des Hauptausschusses über Vorhaben im Rahmen der Europäischen Union sind unbeschadet des Abs. 4 im Sinne des § 47 Abs. 1 öffentlich. Ton- und Bildaufnahmen sind zulässig. Auf Antrag eines Abgeordneten kann aus wichtigen Gründen – auch für Teile der Beratung – die Öffentlichkeit ausgeschlossen werden.
-(6) Über die Beratungen des Hauptausschusses in Angelegenheiten der Europäischen Union ist eine auszugsweise Darstellung zu verfassen, soferne der Ausschuß nichts anderes beschließt. Auszugsweise Darstellungen über öffentliche Teile von Verhandlungen sind als Beilage zu den Stenographischen Protokollen herauszugeben.
-(7) Die in Österreich gewählten Mitglieder des Europäischen Parlaments sind berechtigt, bei den Verhandlungen des Hauptausschusses in Angelegenheiten der Europäischen Union mit beratender Stimme anwesend zu sein.
-(8) Ein Mitglied des Hauptausschusses kann sich bei der Verhandlung in Angelegenheiten der Europäischen Union durch einen anderen Abgeordneten desselben Klubs nach schriftlicher Meldung beim Obmann vertreten lassen.
-(9) Die Redezeit der Abgeordneten und der in Österreich gewählten Mitglieder des Europäischen Parlaments wird auf Vorschlag des Obmannes am Beginn der Sitzung mit Beschluss festgelegt. Dabei ist auf die Stärke der in diesem Ausschuss vertretenen Klubs unter Berücksichtigung der Anzahl der in Österreich gewählten Mitglieder des Europäischen Parlaments sowie unter Berücksichtigung jener in Österreich gewählten Mitglieder des Europäischen Parlaments, die keinem bzw. keinem in diesem Ausschuss vertretenen Klub angehören, abzustellen.
+(4) Sofern die in Artikel 6 des Protokolls über die Anwendung der Grundsätze der Subsidiarität und Verhältnismäßigkeit festgelegte Frist noch nicht verstrichen ist, ist ein Entwurf eines Gesetzgebungsaktes im Rahmen der Europäischen Union gemäß Art. 23g Abs. 1 B-VG auf die Tagesordnung zu setzen, wenn dies ein Mitglied des Hauptausschusses bis längstens 48 Stunden vor einer Sitzung verlangt. Abs. 12 findet auf ein solches Verlangen keine Anwendung.
+(5) Auf Beschluß des Hauptausschusses kann der Vorsitzende zu Beginn und während der Sitzung eine Umstellung der Gegenstände der Tagesordnung vornehmen.
+(6) Die Beratungen des Hauptausschusses über Vorhaben im Rahmen der Europäischen Union sind vertraulich, wenn Vorschriften der Europäischen Union betreffend die Geheimhaltung von solchen Vorhaben bzw. von Unterlagen, die sich darauf beziehen, dies erfordern.
+(7) Verhandlungen des Hauptausschusses über Vorhaben im Rahmen der Europäischen Union sind unbeschadet des Abs. 4 im Sinne des § 47 Abs. 1 öffentlich. Ton- und Bildaufnahmen sind zulässig. Auf Antrag eines Abgeordneten kann aus wichtigen Gründen – auch für Teile der Beratung – die Öffentlichkeit ausgeschlossen werden.
+(8) Über die Beratungen des Hauptausschusses in Angelegenheiten der Europäischen Union ist eine auszugsweise Darstellung zu verfassen, soferne der Ausschuß nichts anderes beschließt. Auszugsweise Darstellungen über öffentliche Teile von Verhandlungen sind als Beilage zu den Stenographischen Protokollen herauszugeben.
+(9) Die in Österreich gewählten Mitglieder des Europäischen Parlaments sind berechtigt, bei den Verhandlungen des Hauptausschusses in Angelegenheiten der Europäischen Union mit beratender Stimme anwesend zu sein.
+(10) Ein Mitglied des Hauptausschusses kann sich bei der Verhandlung in Angelegenheiten der Europäischen Union durch einen anderen Abgeordneten desselben Klubs nach schriftlicher Meldung beim Obmann vertreten lassen.
+(11) Die Redezeit der Abgeordneten und der in Österreich gewählten Mitglieder des Europäischen Parlaments wird auf Vorschlag des Obmannes am Beginn der Sitzung mit Beschluss festgelegt. Dabei ist auf die Stärke der in diesem Ausschuss vertretenen Klubs unter Berücksichtigung der Anzahl der in Österreich gewählten Mitglieder des Europäischen Parlaments sowie unter Berücksichtigung jener in Österreich gewählten Mitglieder des Europäischen Parlaments, die keinem bzw. keinem in diesem Ausschuss vertretenen Klub angehören, abzustellen.
+(12) Sobald feststeht, dass ein Vorhaben gemäß § 31c Abs. 1 in einer Sitzung des Hauptausschusses in Angelegenheiten der Europäischen Union bzw. des Ständigen Unterausschusses des Hauptausschusses in Angelegenheiten der Europäischen Union gemäß § 31e Abs. 1 als Tagesordnungspunkt behandelt werden soll, fordert der Präsident vom zuständigen Bundesminister eine schriftliche Information gemäß den Bestimmungen des EU-Informationsgesetzes in der Fassung BGBl. I Nr. 113/2011 an.
+(13) Wenn ein Klub, der im Hauptausschuss vertreten ist, dies verlangt, fordert der Präsident vom zuständigen Bundesminister eine schriftliche Information zu einem Europäischen Dokument gemäß den Bestimmungen des EU-Informationsgesetzes in der Fassung BGBl. I Nr. 113/2011 an. Wie viele Verlangen von einem Klub eingebracht werden können, verfügt der Präsident nach Beratung in der Präsidialkonferenz, wobei jedem Klub in einem Jahr mindestens drei solcher Verlangen zustehen. Darüber hinaus kann jeder Klub eine schriftliche Information über einen bevorstehenden Beschluss in Angelegenheiten gemäß § 5 Z 1 bis 5 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 mit der Einschränkung verlangen, dass zu jedem bevorstehenden Beschluss nur ein solches Verlangen eingebracht werden kann.
+(14) Der Hauptausschuss kann durch den Präsidenten vom zuständigen Bundesminister eine Äußerung gemäß Art. 23g Abs. 2 B-VG zur Vereinbarkeit von Entwürfen eines Gesetzgebungsakts im Rahmen der Europäischen Union mit dem Subsidiaritätsprinzip anfordern.
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR12015916","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 31d","id":"NOR40133181","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 31d. (1) Der Hauptausschuß kann
-- 1. zu Vorhaben im Rahmen der Europäischen Union auch wiederholt Stellungnahmen gem. Art. 23e Abs. 1 B-VG abgeben,
-- 2. einer beabsichtigten Abweichung durch das zuständige Mitglied der Bundesregierung gem. Art. 23e Abs. 3 B-VG widersprechen, wenn der in Vorbereitung befindliche Rechtsakt eine Änderung des geltenden Bundesverfassungsrechts bedeuten würde,
-- 3. Berichte des zuständigen Mitgliedes der Bundesregierung über die Abweichung von einer Stellungnahme des Nationalrates zur Kenntnis nehmen oder die Kenntnisnahme verweigern.
+§ 31d. (1) Der Hauptausschuss kann
+- 1. zu Vorhaben im Rahmen der Europäischen Union auch wiederholt Stellungnahmen gemäß Art. 23e Abs. 1 B-VG abgeben und Mitteilungen an die Organe der Europäischen Union gemäß Art. 23f Abs. 4 B-VG beschließen sowie eine begründete Stellungnahme gemäß Art. 23g Abs. 1 B-VG abgeben;
+- 2. einer beabsichtigten Abweichung durch den zuständigen Bundesminister gemäß Art. 23e Abs. 3 B-VG widersprechen, wenn der in Vorbereitung befindliche Rechtsakt die Erlassung bundesverfassungsrechtlicher Regelungen erfordern würde oder Regelungen enthält, die nur durch solche Bestimmungen getroffen werden könnten;
+- 3. Berichte des zuständigen Bundesministers gemäß Art. 23e Abs. 3 B-VG über die Abweichung von einer Stellungnahme des Nationalrates zur Kenntnis nehmen oder die Kenntnisnahme verweigern.
 (2) Vor Eingang in die Debatte über ein Vorhaben im Rahmen der Europäischen Union kann der Obmann dem zuständigen Bundesminister bzw. einem von diesem entsandten Angehörigen des Ressorts das Wort zu einem einleitenden Bericht über das Vorhaben und die Haltung des zuständigen Bundesministers zu dem Vorhaben erteilen.
-(3) Nach Eröffnung der Debatte kann jedes Mitglied des Hauptausschusses schriftlich Anträge auf Beschlüsse im Sinne des Abs. 1 einbringen. Anträge auf Stellungnahmen haben Ausführungen darüber zu enthalten, ob das Vorhaben durch Bundesgesetz oder Bundesverfassungsgesetz umzusetzen ist oder auf die Erlassung eines unmittelbar anwendbaren Rechtsaktes gerichtet ist, der Angelegenheiten betrifft, die durch Bundesgesetz oder Bundesverfassungsgesetz umzusetzen wären.
-(4) Der Präsident des Nationalrates hat Stellungnahmen und andere Beschlüsse des Hauptausschusses in Angelegenheiten der Europäischen Union unverzüglich an den Bundeskanzler, den Bundesminister für auswärtige Angelegenheiten und das zuständige Mitglied der Bundesregierung zu übermitteln. Wenn der Hauptausschuß nichts anderes beschließt, sind Stellungnahmen und Beschlüsse weiters an den Präsidenten des Bundesrates, alle Mitglieder des Nationalrates sowie die österreichischen Mitglieder des Europäischen Parlaments zu verteilen.
-(5) Der Hauptausschuß kann beschließen, daß ein Vorhaben oder ein Bericht in Angelegenheiten der Europäischen Union vom Nationalrat verhandelt wird. In diesem Fall hat der Hauptausschuß einen Bericht zu erstatten, der Anträge gem. Abs. 1 sowie Anträge gem. § 27 Abs. 1 und 3 enthalten kann. Der Bericht und darin enthaltene Anträge sind Gegenstand der Verhandlungen des Nationalrates.
-(6) Der Hauptausschuß kann beschließen, auf welche Weise eine neuerliche Befassung des Hauptausschusses durch das zuständige Mitglied der Bundesregierung, das von einer Stellungnahme des Nationalrates gem. Art. 23e Abs. 3 abweichen will, zu erfolgen hat. Hiebei kann der Hauptausschuß auch die Befassung des Ständigen Unterausschusses in Angelegenheiten der Europäischen Union bzw. die Konsultierung des Komitees gemäß § 31e Abs. 3 beschließen.
+(3) Nach Eröffnung der Debatte kann jedes Mitglied des Hauptausschusses schriftlich folgende Anträge auf Beschlüsse im Sinne des Abs. 1 einbringen:
+- 1. Anträge auf Stellungnahmen gemäß Art. 23e B-VG haben Ausführungen darüber zu enthalten, ob das Vorhaben auf die Erlassung eines verbindlichen Rechtsaktes gerichtet ist, der sich auf die Erlassung von Bundesgesetzen auf dem im Rechtsakt geregelten Gebiet auswirken würde oder die Erlassung bundesverfassungsgesetzlicher Bestimmungen erfordern würde bzw. Regelungen enthält, die nur durch solche Bestimmungen getroffen werden könnten.
+- 2. Anträge auf Beschluss einer Mitteilung gemäß Art. 23f Abs. 4 B-VG haben die Vorhaben gemäß § 31c Abs. 1, auf die sich die Mitteilung bezieht, und die Adressaten sowie weitere Empfänger genau zu bezeichnen.
+- 3. Anträge auf begründete Stellungnahme gemäß Art. 23g Abs. 1 B-VG haben Ausführungen darüber zu enthalten, weshalb der Entwurf nicht mit dem Subsidiaritätsprinzip vereinbar ist.
+(4) Der Präsident des Nationalrates hat
+- 1. Stellungnahmen und andere Beschlüsse des Hauptausschusses in Angelegenheiten der Europäischen Union unverzüglich an alle Mitglieder der Bundesregierung zu übermitteln,
+- 2. Mitteilungen gemäß Art. 23f Abs. 4 B-VG unverzüglich an die jeweiligen Adressaten und weitere Empfänger zu übermitteln,
+- 3. begründete Stellungnahmen gemäß Art. 23g Abs. 1 B-VG unverzüglich an die Präsidenten des Europäischen Parlaments, des Rates und der Kommission zu übermitteln.
+Wenn der Hauptausschuss nichts anderes beschließt, sind Stellungnahmen und Beschlüsse weiters an den Präsidenten des Bundesrates, alle Mitglieder des Nationalrates sowie die österreichischen Mitglieder des Europäischen Parlaments zu verteilen.
+(5) Der Hauptausschuss kann beschließen, dass ein Vorhaben oder ein Bericht in Angelegenheiten der Europäischen Union vom Nationalrat verhandelt wird. In diesem Fall hat der Hauptausschuss einen Bericht zu erstatten, der Anträge gemäß Abs. 1 sowie Anträge gemäß § 27 Abs. 1 und 3 enthalten kann. Der Bericht und darin enthaltene Anträge sind Gegenstand der Verhandlungen des Nationalrates.
+(6) Der Hauptausschuss kann beschließen, auf welche Weise eine neuerliche Befassung des Hauptausschusses durch den zuständigen Bundesminister, der von einer Stellungnahme des Nationalrates gemäß Art. 23e Abs. 3 B-VG abweichen will, zu erfolgen hat. Hiebei kann der Hauptausschuss auch die Befassung des Ständigen Unterausschusses in Angelegenheiten der Europäischen Union bzw. die Konsultierung des Komitees gemäß § 31e Abs. 3 beschließen.
 
 ## § 31e
-<!-- {"label":"§ 31e","id":"NOR12015917","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 31e","id":"NOR40133182","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 31e. (1) Der Hauptausschuß kann Aufgaben in Angelegenheiten der Europäischen Union gem. Art. 23e und 23f B-VG dem Ständigen Unterausschuß in Angelegenheiten der Europäischen Union übertragen. Der Hauptausschuß kann auch im Einzelfall beschließen, übertragene Aufgaben wieder an sich zu ziehen.
-(2) Im Rahmen der übertragenen Aufgaben gelten für den Ständigen Unterausschuß in Angelegenheiten der Europäischen Union die für den Hauptausschuß geltenden Vorschriften mit Ausnahme des § 31d Abs. 5.
-(3) Wenn keine neuerliche Befassung des Nationalrates im Sinne des Art. 23e Abs. 3 B-VG erforderlich ist, können Aufgaben des Ständigen Unterausschusses in Angelegenheiten der Europäischen Union auch von einem Komitee wahrgenommen werden, dem der Vorsitzende (oder ein Vertreter) des Ständigen Unterausschusses als Vorsitzender und ein von jedem Klub namhaft gemachtes Mitglied angehört. Beschlüsse können nicht gefaßt werden. Nach Beendigung der Beratungen teilt der Vorsitzende die Meinungen der Mitglieder des Komitees dem Präsidenten des Nationalrates mit, der sie dem österreichischen Vertreter im Rat der Europäischen Union übermittelt.
+§ 31e. (1) Der Hauptausschuss kann Aufgaben und Kompetenzen in Angelegenheiten der Europäischen Union gemäß Art. 23e, 23f, 23g und 23j B-VG dem Ständigen Unterausschuss in Angelegenheiten der Europäischen Union übertragen. Der Hauptausschuss kann auch im Einzelfall beschließen, übertragene Aufgaben und Kompetenzen wieder an sich zu ziehen.
+(2) Im Rahmen der übertragenen Aufgaben gelten für den Ständigen Unterausschuss in Angelegenheiten der Europäischen Union die für den Hauptausschuss geltenden Vorschriften.
+(3) Wenn keine neuerliche Befassung des Nationalrates im Sinne des Art. 23e Abs. 3 B-VG erforderlich ist, können Aufgaben des Hauptausschusses bzw. des Ständigen Unterausschusses in Angelegenheiten der Europäischen Union auch von einem Komitee wahrgenommen werden, dem der Vorsitzende (oder ein Vertreter) des Ständigen Unterausschusses als Vorsitzender und ein von jedem Klub namhaft gemachtes Mitglied angehört. Beschlüsse können nicht gefasst werden. Nach Beendigung der Beratungen teilt der Vorsitzende die Meinungen der Mitglieder des Komitees dem Präsidenten des Nationalrates mit, der sie dem österreichischen Vertreter im Europäischen Rat bzw. im Rat übermittelt.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12014638","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
@@ -437,14 +470,14 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (5) Für diesen Unterausschuß gelten die Bestimmungen über Organisation und Verfahren der Unterausschüsse sowie die Bestimmungen des § 32b Abs. 2.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12016414","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
+<!-- {"label":"§ 33","id":"NOR40133183","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
 § 33. (1) Der Nationalrat kann auf Grund eines Antrages zur Geschäftsbehandlung den Beschluß auf Einsetzung eines Untersuchungsausschusses fassen. Ein solcher Antrag ist dem Präsidenten schriftlich zu überreichen und hat den Gegenstand der Untersuchung, den Untersuchungsauftrag sowie die Zusammensetzung des Untersuchungsausschusses zu enthalten. Jedem Untersuchungsausschuß muß jedoch mindestens ein Mitglied jeder im Hauptausschuß vertretenen Partei angehören.
 (2) Die Debatte – falls fünf Abgeordnete, der beziehungsweise die Antragsteller eingeschlossen, eine solche verlangen oder der Nationalrat sie beschließt – und Abstimmung über den Antrag erfolgen nach Erledigung der Tagesordnung. Die Debatte richtet sich nach den §§ 57a und 57b. Von Abgeordneten, die demselben Klub angehören, kann nur ein solches Verlangen pro Sitzungswoche eingebracht werden. Wird ein solches Verlangen von Abgeordneten mehrerer Klubs unterstützt, ist es dem Klub, dem der Erstunterzeichner angehört, anzurechnen. Gehört dieser keinem Klub an, gilt diese Bestimmung hinsichtlich des Zweitunterzeichners und so weiter. Wenn ein Fünftel der Abgeordneten dies schriftlich verlangt, ist die Abstimmung an den Beginn der nächsten Sitzung zu verlegen.
-(3) Für das Verfahren des Untersuchungsausschusses gilt die „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“, die als Anlage zu diesem Bundesgesetz einen Bestandteil desselben bildet. Sofern diese Verfahrensordnung nicht anderes bestimmt, kommen für das Verfahren die Bestimmungen des Geschäftsordnungsgesetzes zur Anwendung.
+(3) Für das Verfahren des Untersuchungsausschusses gilt die „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“, die als Anlage 1 zu diesem Bundesgesetz einen Bestandteil desselben bildet. Sofern diese Verfahrensordnung nicht anderes bestimmt, kommen für das Verfahren die Bestimmungen des Geschäftsordnungsgesetzes zur Anwendung.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12014644","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
+<!-- {"label":"§ 34","id":"NOR40133184","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
 **§ 34**
 (1) Zur Konstituierung wird der Ausschuß vom Präsidenten des Nationalrates einberufen.
@@ -455,6 +488,7 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 - 1. der Ausschuß dies beschließt oder
 - 2. eine solche Aussprache von einem Mitglied des Ausschusses verlangt wird und seit mehr als sechs Monaten nicht stattgefunden hat.
 Die Erörterung einer anhängigen Gebarungsüberprüfung im Rechnungshofausschuß (§ 79 Abs. 2) ist unzulässig. In der Aussprache können nur Anträge zur Geschäftsbehandlung gestellt werden. Der Obmann hat das Recht, die Aussprache nach einer ausreichenden Erörterung für beendet zu erklären.
+(6) Abs. 5 gilt sinngemäß für die „Aussprache über aktuelle Fragen in Angelegenheiten der Europäischen Union im Zusammenhang mit dem Arbeitsbereich des Ausschusses.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12012443","since":"1989-01-01","amended_by":"BGBl. Nr. 720/1988"} -->
@@ -923,20 +957,20 @@ gewidmet. § 31d Abs. 5 bleibt unberührt.
 (5) In der Debatte über eine EU-Erklärung dürfen nur Entschließungsanträge gestellt werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12008358","since":"1975-10-01"} -->
+<!-- {"label":"§ 75","id":"NOR40133185","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
 **XI. Besondere Bestimmungen über die Behandlung anderer Verhandlungsgegenstände**
 **§ 75**
 (1) Selbständige Anträge von Abgeordneten, die keine Gesetzesvorschläge enthalten, werden vom Präsidenten in der auf die Verteilung nächstfolgenden Sitzung einem Ausschuß zur Vorberatung zugewiesen.
 (2) Selbständige Anträge von Ausschüssen auf Fassung von Beschlüssen, die nicht die Erlassung von Gesetzen betreffen, sind ohne jede weitere Vorberatung vom Nationalrat in Verhandlung zu nehmen. Dies gilt auch für Berichte von Untersuchungsausschüssen und Berichte des Hauptausschusses (§ 21 Abs. 2).
-(3) Die Debatte und Abstimmung über die im Abs. 1 und 2 genannten Vorlagen erfolgen gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
+(3) Die Debatte und Abstimmung über die im Abs. 1 und 2 genannten Vorlagen sowie über Anträge auf Ablehnung einer Initiative oder eines Vorschlags gemäß § 26b erfolgen gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
 (4) Nimmt der Nationalrat den Bericht eines Untersuchungsausschusses zur Kenntnis, so ist damit die Tätigkeit dieses Untersuchungsausschusses beendet.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40115896","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
+<!-- {"label":"§ 76","id":"NOR40133186","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 76
-(1) Vorlagen der Bundesregierung, die keine Gesetzesvorschläge enthalten, werden vom Präsidenten in der auf die Verteilung nächstfolgenden Sitzung einem Ausschuß zur Vorberatung zugewiesen.
+**§ 76**
+(1) Vorlagen der Bundesregierung, die keine Gesetzesvorschläge enthalten, sowie Vorlagen über Initiativen und Beschlüsse des Europäischen Rates und des Rates gemäß Art. 23i Abs. 1, 3 und 4 B-VG sowie Art. 23j Abs. 1 B-VG werden vom Präsidenten in der auf die Verteilung nächstfolgenden Sitzung einem Ausschuß zur Vorberatung zugewiesen.
 (2) Der Vorberatung durch den Ausschuß folgen die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
 (3) Anlässlich der Genehmigung des Abschlusses eines Staatsvertrages gemäß Art. 50 Abs. 1 Z 1 B-VG kann der Nationalrat beschließen, in welchem Umfang dieser Staatsvertrag durch Erlassung von Gesetzen zu erfüllen ist (Art. 50 Abs. 2 Z 3 B-VG). Weiters kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile desselben nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind (Art. 49 Abs. 2 B-VG).
 (4) Sieht ein Staatsvertrag seine vereinfachte Änderung (Art. 50 Abs. 2 Z 1 B-VG) vor, so kann sich der Nationalrat die Genehmigung dieser Änderungen vorbehalten. Anträge auf Fassung von Beschlüssen nach Abs. 3 bzw. Abs. 4 können auch im Zuge der Vorberatung gestellt werden. Ein Antrag auf Fassung eines diesbezüglichen Beschlusses des Nationalrates kann als Antrag eines Ausschusses gemäß § 27 Abs. 3 oder in Form eines Zusatzantrages im Rahmen der Debatte des Nationalrates gestellt werden.
@@ -981,14 +1015,14 @@ gewidmet. § 31d Abs. 5 bleibt unberührt.
 (3) Werden gegen die sofortige Durchführung der Debatte (Abs. 1) Einwendungen erhoben, entscheidet der Nationalrat. In diesem Fall darf die Debatte jedoch nicht später als am Ende der nächstfolgenden Sitzung — bei Außerachtlassung der Sitzungen gemäß § 94 Abs. 5 dritter und vierter Satz — stattfinden.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40115897","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
+<!-- {"label":"§ 82","id":"NOR40133187","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
 **XII. Beschlüsse und Wahlen**
 **§ 82**
 (1) Zu einem Beschluß des Nationalrates ist, soweit im folgenden nicht anderes bestimmt ist, die Anwesenheit von einem Drittel der Abgeordneten und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich.
 (2) Abweichende Beschlußerfordernisse gelten in folgenden Fällen:
 - 1. Verfassungsgesetze oder in einfachen Gesetzen enthaltene Verfassungsbestimmungen können nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
-- 1a. Die Genehmigung des Abschlusses von Staatsverträgen, durch welche die vertraglichen Grundlagen der Europäischen Union geändert werden (Art. 50 Abs. 1 Z 2 B-VG), sowie von Beschlüssen des Europäischen Rates über eine gemeinsame Verteidigung (Art. 23f Abs. 1 B-VG) kann nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
+- 1a. Die Genehmigung des Abschlusses von Staatsverträgen gemäß Art. 50 Abs. 1 Z 2 B-VG, durch welche die vertraglichen Grundlagen der Europäischen Union geändert werden, die Ermächtigung des österreichischen Mitglieds im Europäischen Rat zur Zustimmung zu einer Initiative gemäß Art. 23i Abs. 1 B-VG sowie die Genehmigung von Beschlüssen des Rates, durch die neue Kategorien von Eigenmitteln der Europäischen Union gemäß Art. 23i Abs. 3 B-VG eingeführt werden, von anderen Beschlüssen des Europäischen Rates oder des Rates gemäß Art. 23i Abs. 4 B-VG und von Beschlüssen des Europäischen Rates über eine gemeinsame Verteidigung gemäß Art. 23j Abs. 1 B-VG kann nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 - 2. Dieses Bundesgesetz kann nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
 - 3. Zur Wiederholung eines Gesetzesbeschlusses, gegen den der Bundesrat Einspruch erhoben hat, ist die Anwesenheit der Hälfte der Abgeordneten notwendig.
 - 4. Zu einem Beschluß des Nationalrates, mit dem der Bundesregierung oder einzelnen ihrer Mitglieder das Vertrauen versagt wird, ist die Anwesenheit der Hälfte der Abgeordneten erforderlich.
@@ -1162,6 +1196,14 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (4) Über die Verhandlungen in einer parlamentarischen Enquete werden — sofern die dem Teilnehmerkreis der Enquete angehörenden Abgeordneten für Teile derselben nicht anderes beschließen — Stenographische Protokolle verfaßt und gedruckt herausgegeben. Weitere die Enquete betreffende Veröffentlichungen obliegen dem Präsidenten.
 (5) Die dem Teilnehmerkreis der Enquete angehörenden Abgeordneten können beschließen, das Stenographische Protokoll als Verhandlungsgegenstand dem Nationalrat vorzulegen.
 
+## § 98b
+<!-- {"label":"§ 98b","id":"NOR40133194","since":"2012-01-01"} -->
+
+§ 98b. (1) Der Hauptausschuss kann auf Antrag eines seiner Mitglieder die Abhaltung einer Enquete des Nationalrates über Angelegenheiten der Europäischen Union beschließen. Eine solche Enquete soll insbesondere der Aussprache mit Vertretern von Organen der EU dienen.
+(2) Alle Mitglieder des Nationalrates sind berechtigt, an einer solchen Enquete teilzunehmen. Der Hauptausschuss kann beschließen, die Bundesräte und die österreichischen Abgeordneten zum Europäischen Parlament zu den Verhandlungen beizuziehen. Die Enquete ist öffentlich, sofern der Hauptausschuss nichts anderes beschlossen hat.
+(3) § 98 Abs. 1 bis 3 und § 98a Abs. 1, 3 und 4 gelten sinngemäß.
+(4) Der Hauptausschuss kann dem Präsidenten des Nationalrates die Festlegung des näheren Ablaufs der Enquete übertragen. Einer solchen Festlegung hat eine Beratung in der Präsidialkonferenz voranzugehen.
+
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12014664","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
 
@@ -1261,9 +1303,9 @@ Die deutsche Sprache ist die ausschließliche Verhandlungssprache des Nationalra
 § 106. Verlangen eines Drittels der Mitglieder des Immunitätsausschusses auf Einholung einer Entscheidung des Nationalrates im Sinne des § 10 Abs. 3, Verlangen auf Einberufung einer außerordentlichen Tagung gemäß § 46 Abs. 2, Verlangen auf Durchführung einer Volksabstimmung gemäß §§ 84 Abs. 1 oder 85 sowie Begehren auf Aufhebung eines Bundesgesetzes durch den Verfassungsgerichtshof gemäß § 86 sind schriftlich mit den eigenhändigen Unterschriften der Abgeordneten an den Präsidenten zur weiteren verfassungsmäßigen Behandlung zu richten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12015944","since":"1996-09-15","amended_by":"BGBl. Nr. 438/1996"} -->
+<!-- {"label":"§ 107","id":"NOR40133188","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
 
-§ 107. In den Fällen der §§ 2 Abs. 1 Z 2, 10 Abs. 4, 24 Abs. 2, 26 Abs. 7, 32e Abs. 4, 69 Abs. 4, 79 Abs. 3 und 92 Abs. 2 wird der Lauf der jeweiligen Frist durch die tagungsfreie Zeit gehemmt. Dasselbe gilt für den Fall des § 7 Abs. 1 des Unvereinbarkeitsgesetzes 1983, BGBl. Nr. 330.
+§ 107. In den Fällen der §§ 2 Abs. 1 Z 2, 10 Abs. 4, 24 Abs. 2, 26 Abs. 7, 28b Abs. 1, 32e Abs. 4, 69 Abs. 4, 79 Abs. 3 und 92 Abs. 2 wird der Lauf der jeweiligen Frist durch die tagungsfreie Zeit gehemmt. Dasselbe gilt für den Fall des § 7 Abs. 1 des Unvereinbarkeitsgesetzes 1983, BGBl. Nr. 330.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12008381","since":"1975-10-01"} -->
@@ -1383,3 +1425,27 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 § 26. (1) Der Untersuchungsausschuß erstattet auf Grund der durchgeführten Beweise einen Bericht an den Nationalrat. Für die Berichterstattung sind die Vorschriften des Geschäftsordnungsgesetzes sinngemäß anzuwenden.
 (2) Der Bericht hat neben dem Verlauf des Verfahrens und den aufgenommenen Beweisen jedenfalls eine Darstellung der festgestellten Tatsachen, gegebenenfalls eine Beweiswürdigung sowie schließlich das Ergebnis der Untersuchung zu enthalten.
 (3) Der Bericht des Untersuchungsausschusses kann auch Empfehlungen enthalten.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40133195","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
+
+**Anlage 2 zum GOG**
+**Bestimmungen für den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union**
+**(Verteilungsordnung-EU - VO-EU)**
+§ 1. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union stehen im Nationalrat auf elektronischem Wege zur Verfügung, sofern § 3 nichts anderes bestimmt.
+§ 2. Die Mitglieder des Nationalrates, von den Klubs namhaft gemachte Personen und Bedienstete der Parlamentsdirektion haben Zugang zu Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union gemäß § 3 Z 1 bis 3, die in der Datenbank gemäß § 2 Abs. 1 und 2 EU-Informationsgesetz in der Fassung BGBl. I Nr. 113/2011 erfasst sind.
+§ 3. Der Nationalrat beachtet die Sicherheitseinstufung der Organe der Europäischen Union über eine besondere Vertraulichkeit der Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union. Für die Erfassung und Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union sowie die Einsichtnahme in diese gelten die folgenden Bestimmungen:
+- 1. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union werden in der EU-Datenbank erfasst und sind öffentlich zugänglich, sofern auf Grund der Z 2 bis 6 und § 5 nichts anderes bestimmt ist. Die Erfassung dieser Dokumente in der EU-Datenbank gilt als Verteilung im Sinne des Geschäftsordnungsgesetzes.
+- 2. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die nicht zur Veröffentlichung geeignet sind und nicht unter die Z 3 bis 6 fallen, werden in der EU-Datenbank erfasst und sind für die Mitglieder des Nationalrates, Personen, die zur Unterstützung ihrer parlamentarischen Aufgaben beschäftigt und in ihrem Auftrag tätig sind, von den Klubs namhaft gemachte Personen und zuständige Bedienstete der Parlamentsdirektion zugänglich. Die Erfassung dieser Dokumente in der EU-Datenbank gilt als Verteilung im Sinne des Geschäftsordnungsgesetzes.
+- 3. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die als „Restreint UE/EU Restricted“ klassifiziert sind, werden in der EU-Datenbank erfasst und sind für die Mitglieder des Nationalrates, von den Klubs namhaft gemachte Personen und zuständige Bedienstete der Parlamentsdirektion zugänglich. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des Hauptausschusses gesetzt, sind die darauf Bezug habenden Unterlagen im Sinne dieser Bestimmung an die Mitglieder des Hauptausschusses zu verteilen.
+- 4. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die als „Confidentiel UE/EU Confidential“ klassifiziert sind, werden an die Mitglieder der Präsidialkonferenz und jeweils zwei von den Klubs namhaft gemachte Personen, für die die Nennung einer Vertretung zulässig ist, übermittelt. Darüber hinaus liegen solche Dokumente für die Mitglieder des Nationalrates zur Einsichtnahme in der Parlamentsdirektion auf. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des Hauptausschusses gesetzt, sind die darauf Bezug habenden Unterlagen im Sinne dieser Bestimmung an die Mitglieder des Hauptausschusses zu verteilen.
+- 5. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die als „Secret UE/EU Secret“ klassifiziert sind, werden an die Mitglieder der Präsidialkonferenz übermittelt. Darüber hinaus liegen solche Dokumente für jeweils zwei von den Klubs namhaft gemachte Personen bzw. deren Vertretung gemäß Z 4 zur Einsicht in der Parlamentsdirektion auf. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des Hauptausschusses gesetzt, sind die darauf Bezug habenden Unterlagen im Sinne dieser Bestimmung für die Dauer der Sitzung an die Mitglieder des Hauptausschusses zu verteilen.
+- 6. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die als „Trés Secret UE/EU Top Secret" klassifiziert sind, werden an die Mitglieder der Präsidialkonferenz übermittelt. Wird ein Vorhaben im Rahmen der Europäischen Union auf die Tagesordnung des Hauptausschusses gesetzt, sind die darauf Bezug habenden Unterlagen im Sinne dieser Bestimmung für die Dauer der Sitzung an die Mitglieder des Hauptausschusses zu verteilen.
+§ 4. (1) Wenn in einer Sitzung des Hauptausschusses Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union behandelt werden, die als „Secret UE/EU Secret“ oder „Trés Secret UE/EU Top Secret" klassifiziert sind, sind die anwesenden Mitglieder des Hauptausschusses vom Präsidenten des Nationalrates auf Wahrung der Vertraulichkeit zu vereidigen.
+(2) Über die Teilnahme von Personen, die nicht dem Hauptausschuss als Mitglieder angehören, oder deren Teilnahme sich nicht aus Art. 75 B-VG ergibt, entscheidet bei der Behandlung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen der Europäischen Union gemäß Abs. 1 der Hauptausschuss durch Beschluss. Personen, die aufgrund eines solchen Beschlusses an der Sitzung teilnehmen, sind vom Präsidenten auf die Wahrung der Vertraulichkeit zu vereidigen.
+(3) Die gemäß § 3 Z 4 von den Klubs namhaft gemachten Personen, sind über die Wahrung der Vertraulichkeit vom Präsidenten des Nationalrates zu belehren.
+§ 5. Für den Umgang mit und die Verteilung von Dokumenten zu Vorhaben im Rahmen der Europäischen Union, die von österreichischen Organen erstellt wurden, gelten dieselben Bestimmungen wie für den Umgang mit und die Verteilung von jenen Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, auf die sie sich beziehen.
+§ 6. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union, die gemäß § 3 Z 2 bis 6 sowie § 5 nicht der Öffentlichkeit zugänglich sind, sollen der Öffentlichkeit gemäß § 3 Z 1 zur Verfügung gestellt werden, wenn die Umstände, die einer Veröffentlichung dieser Unterlagen entgegengestanden sind, weggefallen sind.
+§ 7. (1) Der Präsident des Nationalrates kann Vorschriften über die bei der Übermittlung und Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union zu beachtenden technischen Anforderungen sowie deren Kennzeichnung zur Wahrung der Vertraulichkeit erlassen.
+(2) Der Präsident des Nationalrates kann im Einzelfall nach Beratung in der Präsidialkonferenz von § 3 Z 2 bis 6 abweichende Regelungen hinsichtlich des Umganges mit und der Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union erlassen.
+§ 8. Der Parlamentsdirektion obliegt die Erteilung von Auskünften über den Zugang der Öffentlichkeit zu Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union.
