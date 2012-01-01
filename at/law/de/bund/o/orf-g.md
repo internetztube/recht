@@ -669,11 +669,11 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 (3) Der Generaldirektor hat jene Geschäfte, die weder dem Stiftungsrat noch dem Publikumsrat noch ihm selbst vorbehalten sind, unter Wahrung des § 24 so zu verteilen, dass eine initiative Führung der wesentlichen Sach- und Gebietsbereiche ermöglicht wird.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40019613","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40119465","since":"2012-01-01","amended_by":"BGBl. I Nr. 50/2010"} -->
 
 **Direktoren und Landesdirektoren**
 § 24. (1) Die Direktoren und Landesdirektoren werden vom Stiftungsrat auf Vorschlag des Generaldirektors für die Dauer dessen Funktionsperiode bestellt. Wird die Funktion eines Direktors oder Landesdirektors vor Ablauf der Funktionsperiode vakant, so ist eine Nachbestellung nur für den Rest dieser Funktionsperiode vorzunehmen. Bestellt der Stiftungsrat innerhalb von sechs Wochen nach Erstattung von Vorschlägen des Generaldirektors keine Direktoren oder Landesdirektoren, so hat der Generaldirektor nach Ablauf dieser Frist dem Stiftungsrat unverzüglich einen neuen Vorschlag vorzulegen.
-(2) Es sind mindestens vier und höchstens sechs Direktoren zu bestellen, deren Geschäftsbereich vom Stiftungsrat auf Vorschlag des Generaldirektors (§ 23 Abs. 2 Z 3) festgelegt wird.
+(2) Es sind höchstens vier Direktoren zu bestellen, deren Geschäftsbereich vom Stiftungsrat auf Vorschlag des Generaldirektors (§ 23 Abs. 2 Z 3) festgelegt wird.
 (3) Für jedes Landesstudio ist ein Landesdirektor zu bestellen.
 
 ## § 25
@@ -911,7 +911,7 @@ der Stiftung 45 vH beträgt.
 § 30p. Die Stiftung hat jährlich jeweils zum Stichtag 31. Oktober eine statistische Auswertung ihrer Personalstruktur zu erstellen und der Gleichstellungskommission sowie der Arbeitsgruppe für Gleichstellungsfragen zu übermitteln. Dabei sind insbesondere die Anteile der Geschlechter in Bezug auf Funktionen, Verwendungen, Entlohnung, Teilzeit, Verwendungsdauer und Bewerbungen darzustellen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40119470","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40134284","since":"2012-01-01","amended_by":"BGBl. I Nr. 126/2011"} -->
 
 **6. Abschnitt**
 **Programmentgelt**
