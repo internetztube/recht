@@ -36,7 +36,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40132101","since":"2011-10-11","amended_by":"BGBl. II Nr. 319/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40133576","since":"2012-01-01","amended_by":"BGBl. II Nr. 396/2011"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -112,8 +112,8 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - g) Arbeitsmarktservice Graz-West und Umgebung für die Grazer Stadtbezirke 4 (Lend), 5 (Gries), 13 (Gösting), 14 (Eggenberg), 15 (Wetzelsdorf), 16 (Straßgang), 17 (Puntigam) sowie den politischen Bezirk Graz-Umgebung
   - h) Arbeitsmarktservice Gröbming in Gröbming für die politische Expositur Gröbming mit Ausnahme der Gemeinde Niederöblarn
   - i) Arbeitsmarktservice Hartberg in Hartberg für den politischen Bezirk Hartberg
-  - j) Arbeitsmarktservice Judenburg in Judenburg für den politischen Bezirk Judenburg
-  - k) Arbeitsmarktservice Knittelfeld in Knittelfeld für den politischen Bezirk Knittelfeld
+  - j) Arbeitsmarktservice Judenburg in Judenburg für den Gerichtsbezirk Judenburg
+  - k) Arbeitsmarktservice Knittelfeld in Knittelfeld für den Gerichtsbezirk Knittelfeld
   - l) Arbeitsmarktservice Leibnitz in Leibnitz für den olitischen Bezirk Leibnitz
   - m) Arbeitsmarktservice Leoben in Leoben für den politischen Bezirk Leoben
   - n) Arbeitsmarktservice Liezen in Liezen für den politischen Bezirk Liezen einschließlich der Gemeinde Niederöblarn mit Ausnahme der politischen Expositur Gröbming
