@@ -13,7 +13,7 @@ language_status: "official"
 # Verordnung über empfohlene Impfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40086089","since":"2006-12-29"} -->
+<!-- {"label":"§ 1","id":"NOR40138845","since":"2012-01-01","amended_by":"BGBl. II Nr. 148/2012"} -->
 
 § 1. Impfungen im Sinne des § 1b Abs. 2 des Impfschadengesetzes sind Impfungen - auch in Kombination - gegen
 - 1. Diphtherie,
@@ -21,13 +21,14 @@ language_status: "official"
 - 3. Haemophilus influenzae b,
 - 4. Hepatitis B,
 - 5. Masern,
-- 6. Mumps,
-- 7. Pertussis (Keuchhusten),
-- 8. Pneumokokken,
-- 9. Poliomyelitis (Kinderlähmung),
-- 10. Rotavirus-Infektionen,
-- 11. Röteln,
-- 12. Tetanus (Wundstarrkrampf).
+- 6. Meningokokken,
+- 7. Mumps,
+- 8. Pertussis (Keuchhusten),
+- 9. Pneumokokken,
+- 10. Poliomyelitis (Kinderlähmung),
+- 11. Rotavirus-Infektionen,
+- 12. Röteln,
+- 13. Tetanus (Wundstarrkrampf).
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40086090","since":"2006-12-29"} -->
