@@ -29,7 +29,13 @@ das Gewerbliche Sozialversicherungsgesetz, BGBl. Nr. 560/1978, in der jeweils ge
 das Bauern-Sozialversicherungsgesetz, BGBl. Nr. 559/1978, in der jeweils geltenden Fassung;
 - 6. „NVG 1972“
 das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden Fassung;
-- 7. „Abkommen“ ein von Österreich geschlossenes Abkommen im Bereich der sozialen Sicherheit.
+- 7. „Abkommen“ ein von Österreich geschlossenes Abkommen im Bereich der sozialen Sicherheit;
+- 8. „Hauptverband“
+der Hauptverband der österreichischen Sozialversicherungsträger;
+- 9. „Zugangstelle“
+die Zugangsstelle nach Art. 1 Abs. 2 lit. a der Durchführungsverordnung;
+- 10. „Verbindungsstelle“
+die Verbindungsstelle nach Art. 1 Abs. 2 lit. b der Durchführungsverordnung.
 (2) In diesem Bundesgesetz haben andere Ausdrücke die Bedeutung, die ihnen nach der Verordnung und der Durchführungsverordnung zukommt.
 
 ## § 2
