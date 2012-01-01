@@ -192,11 +192,11 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (4) Disziplinarrechtliche Maßnahmen sind bei der Bemessung des Ruhegenusses zu beachten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40115919","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40134231","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Verlust des Anspruches auf Ruhegenuss**
 § 11. Der Anspruch auf Ruhegenuss erlischt durch
-- a) Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit eines vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes oder die österreichische Staatsbürgerschaft gegeben ist,
+(Anm.: lit. a) aufgehoben durch BGBl. I Nr. 140/2011)
 - b) Verzicht,
 - c) Austritt,
 - d) Ablösung.
@@ -511,6 +511,13 @@ nicht übersteigen.
 (2) Die monatlich wiederkehrenden Geldleistungen sind unteilbar und jeweils am Monatsersten im Voraus fällig.
 (3) Ist der Fälligkeitstag ein Samstag, ein Sonntag oder ein gesetzlicher Feiertag, so ist am vorhergehenden Werktag auszuzahlen. Darüber hinaus ist eine vorzeitige Auszahlung nur zulässig, um verspätete Auszahlungen zu vermeiden.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR40134237","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+
+**Ruhen der wiederkehrenden Geldleistungen wegen Strafhaft**
+§ 31. (1) Die wiederkehrenden Geldleistungen nach diesem Bundesgesetz ruhen auf die Dauer des Vollzugs einer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen verhängten Freiheitsstrafe oder der zugleich mit einer solchen Freiheitsstrafe angeordneten, mit Freiheitsentziehung verbundenen Maßnahme. Das Ruhen tritt nicht ein, wenn die Freiheitsstrafe oder die Anhaltung nicht länger als einen Monat währt oder durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, vollzogen wird.
+(2) Für die Dauer des Ruhens der Geldleistungen gebühren den Angehörigen einer inhaftierten Beamtin bzw. eines inhaftierten Beamten monatliche Geldleistungen in Höhe der Richtsätze gemäß § 293 Abs. 1 lit. b und c ASVG, wenn sie im Fall ihres oder seines Todes Anspruch auf Hinterbliebenenversorgung hätten. Die Summe dieser Geldleistungen darf den Ruhebezug der inhaftierten Beamtin bzw. des inhaftierten Beamten nicht übersteigen; erforderlichenfalls sind die Geldleistungen gleichmäßig zu kürzen. Diese Geldleistung ruht während der Dauer einer Strafhaft der oder des Angehörigen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40103813","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
 
@@ -808,10 +815,10 @@ abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
 (5) Die in den Abs. 3 und 4 genannten Beträge sowie der Divisor in Abs. 4 Z 1 sind mit dem jeweiligen Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG zu vervielfachen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40020654","since":"2000-10-01"} -->
+<!-- {"label":"§ 54","id":"NOR40134234","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ausnahmen von der Voraussetzung des Besitzes der österreichischen Staatsbürgerschaft**
-§ 54. Abweichend von den Bestimmungen der §§ 3 Abs. 2 lit. a und 11 lit. a bleibt Personen, die am 1. März 1985 nach der Bundesbahn-Pensionsordnung 1966 ungeachtet des Nichtbesitzes der österreichischen Staatsbürgerschaft eine Anwartschaft beziehungsweise einen Anspruch auf Pensionsversorgung (auch Unterhaltsbeitrag und dergleichen) gehabt haben, die Anwartschaft beziehungsweise der Anspruch auf Pensionsversorgung gewahrt. Wird jedoch von diesen Personen die österreichische Staatsbürgerschaft nach diesem Zeitpunkt erworben und später wieder verloren, so erlöschen damit die Anwartschaft beziehungsweise der Anspruch auf Pensionsversorgung.
+§ 54. Abweichend von § 3 Abs. 2 lit. a bleibt Personen, die am 1. März 1985 nach der Bundesbahn-Pensionsordnung 1966 ungeachtet des Nichtbesitzes der österreichischen Staatsbürgerschaft eine Anwartschaft beziehungsweise einen Anspruch auf Pensionsversorgung (auch Unterhaltsbeitrag und dergleichen) gehabt haben, die Anwartschaft beziehungsweise der Anspruch auf Pensionsversorgung gewahrt. Wird jedoch von diesen Personen die österreichische Staatsbürgerschaft nach diesem Zeitpunkt erworben und später wieder verloren, so erlöschen damit die Anwartschaft beziehungsweise der Anspruch auf Pensionsversorgung.
 
 ## § 54a
 <!-- {"label":"§ 54a","id":"NOR40043234","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
