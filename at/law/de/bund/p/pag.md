@@ -267,10 +267,16 @@ der zu zahlenden Anmeldegebühr;
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40125544","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-Erneuerungsgebühren
+**Erneuerungsgebühren**
 § 24. (1) Die Erneuerungsgebühr beträgt vorbehaltlich der Abs. 1a und 1b
 - 1. für eine Marke 650 Euro,
 - 2. für eine Verbandsmarke 2 600 Euro.
+(1a) Die zweite Erneuerungsgebühr beträgt
+- 1. für eine Marke 750 Euro,
+- 2. für eine Verbandsmarke 3 000 Euro.
+(1b) Die dritte und jede weitere Erneuerungsgebühr beträgt
+- 1. für eine Marke 850 Euro,
+- 2. für eine Verbandsmarke 3 400 Euro.
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende eingezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist außer der Erneuerungsgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
 
 ## § 25
