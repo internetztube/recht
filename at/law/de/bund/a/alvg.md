@@ -714,16 +714,14 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (4) Dieses Bundesgesetz tritt, soweit nicht anderes bestimmt ist, mit 1. Jänner 1992 in Kraft.
 
 ## Art. 3 § 44
-<!-- {"label":"Art. 3 § 44","id":"NOR12117826","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"Art. 3 § 44","id":"NOR40134510","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **ARTIKEL III**
 **Verfahren**
 **Zuständigkeit**
 § 44. (1) Die Zuständigkeit der regionalen Geschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „regionale Geschäftsstellen“ genannt) und der Landesgeschäftsstellen des Arbeitsmarktservice (in den übrigen Bestimmungen „Landesgeschäftsstellen“ genannt) richtet sich
 - 1. soweit Rechte und Pflichten des Arbeitgebers betroffen sind, nach dem Sitz des Betriebes;
-- 2. soweit Rechte und Pflichten des Arbeitnehmers betroffen sind,
-  - a) in Angelegenheiten der Sondernotstandshilfe nach dem Hauptwohnsitz (§ 1 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Hauptwohnsitzgesetzes, BGBl. Nr. 505/1994) und
-  - b) in den übrigen Angelegenheiten nach dessen Wohnsitz, mangels eines solchen nach dessen gewöhnlichem Aufenthaltsort.
+- 2. soweit Rechte und Pflichten der arbeitslosen Person betroffen sind, nach deren Wohnsitz, mangels eines solchen nach deren gewöhnlichem Aufenthaltsort; nach Beendigung des Bezuges einer Leistung nach diesem Bundesgesetz bleibt die bisherige Zuständigkeit auch bei Wechsel des Wohnsitzes oder gewöhnlichen Aufenthaltsortes, insbesondere betreffend den Widerruf oder auch die Rückforderung von Leistungen, so lange aufrecht, bis ein neuer Anspruch geltend gemacht wird.
 (2) Ist auf Grund internationaler Verträge bei einem Wohnsitz im Ausland der Bezug von Arbeitslosengeld oder Notstandshilfe im Inland zulässig, so ist die regionale Geschäftsstelle zuständig, in deren Bezirk der Arbeitslose zuletzt beschäftigt war. Dies gilt auch für die Geltendmachung des Anspruches (§ 46), die Einhaltung der Kontrollmeldungen (§ 49) und die Erfüllung der Meldepflicht (§ 50). Das gleiche gilt für den Bezug eines Pensionsvorschusses gemäß § 23. Für die Krankenversicherung des Leistungsbeziehers (§ 40 Abs. 1) ist die nach dem Sitz der regionalen Geschäftsstelle örtlich zuständige Gebietskrankenkasse zuständig.
 
 ## Art. 3 § 45
