@@ -47,23 +47,25 @@ language_status: "official"
 
 **Bezüge**
 § 3. (1) Dem Beamten gebühren Monatsbezüge.
-(2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Funktionszulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Kinderzulage, Teuerungszulagen).
+(2) Der Monatsbezug besteht aus dem Gehalt und allfälligen Zulagen (Dienstalterszulagen, Dienstzulagen, Funktionszulagen, Verwaltungsdienstzulage, Verwendungszulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Ergänzungszulagen, Exekutivdienstzulage, Heeresdienstzulage, Omnibuslenkerzulage, Erzieherzulage, Wachdienstzulage, Truppendienstzulage, Teuerungszulagen).
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40133910","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
-**Kinderzulage**
-§ 4. (1) Eine Kinderzulage von 14,5 Euro monatlich gebührt - soweit im Abs. 3 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, bezogen wird oder für das nur deshalb keine Familienbeihilfe bezogen wird, weil für dieses Kind eine gleichartige ausländische Beihilfe bezogen wird:
+**Kinderzuschuss**
+§ 4. (1) Ein Kinderzuschuss von 15,6 € monatlich gebührt, soweit im Abs. 3 nicht anderes bestimmt ist, für jedes Kind für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, bezogen wird oder für das nur deshalb keine Familienbeihilfe bezogen wird, weil für dieses Kind eine gleichartige ausländische Beihilfe bezogen wird. Als Kinder gelten:
 - 1. eheliche Kinder,
 - 2. legitimierte Kinder,
 - 3. Wahlkinder,
 - 4. uneheliche Kinder,
-- 5. sonstige Kinder, wenn sie dem Haushalt des Beamten angehören und der Beamte überwiegend für die Kosten des Unterhaltes aufkommt.
-(2) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf die Kinderzulage nach Abs. 1 wegfällt, infolge Krankheit oder Gebrechens erwerbsunfähig ist, gebührt die Kinderzulage, wenn weder das Kind noch dessen Ehegattin oder Ehegatte oder eingetragene Partnerin oder eingetragener Partner über eigene Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, verfügt, die den Betrag nach § 5 Abs. 2 erster Satz des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, monatlich übersteigen.
-(3) Für ein und dasselbe Kind gebührt die Kinderzulage nur einmal. Hätten mehrere Personen für ein und dasselbe Kind Anspruch auf diese Zulage oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, so gebührt die Kinderzulage nur dem Beamten, dessen Haushalt das Kind angehört. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch des älteren Beamten vor.
-(4) Dem Haushalt des Beamten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung des Beamten dessen Wohnung teilt oder aus Gründen der Erziehung, Ausbildung, Krankheit oder eines Gebrechens woanders untergebracht ist. Durch die Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
-(5) Der Beamte ist verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn er aber nachweist, daß er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis, seiner Dienstbehörde zu melden.
+- 5. sonstige Kinder, wenn sie dem Haushalt der Beamtin oder des Beamten angehören und diese oder dieser überwiegend für die Kosten des Unterhaltes aufkommt.
+(2) Für ein Kind, das seit dem Zeitpunkt, in dem der Anspruch auf den Kinderzuschuss nach Abs. 1 wegfällt, infolge Krankheit oder Gebrechens erwerbsunfähig ist, gebührt der Kinderzuschuss, wenn weder das Kind noch dessen Ehegattin oder Ehegatte oder eingetragene Partnerin oder eingetragener Partner über eigene Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, verfügt, die den Betrag nach § 5 Abs. 2 erster Satz des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, monatlich übersteigen.
+(3) Für ein und dasselbe Kind gebührt der Kinderzuschuss nur einmal. Hätten mehrere Personen für ein und dasselbe Kind Anspruch auf diesen Zuschuss oder eine ähnliche Leistung aus einem Dienstverhältnis zu einer inländischen Gebietskörperschaft, gebührt der Kinderzuschuss nur der Person, deren Haushalt das Kind angehört. Hiebei geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch der älteren Person vor.
+(4) Dem Haushalt der Beamtin oder des Beamten gehört ein Kind an, wenn es bei einheitlicher Wirtschaftsführung unter der Leitung der Beamtin oder des Beamten die Wohnung teilt oder aus Gründen der Erziehung, der Ausbildung, einer Krankheit oder eines Gebrechens woanders untergebracht ist. Durch die Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes wird die Haushaltszugehörigkeit nicht berührt.
+(5) Die Beamtin oder der Beamte ist verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung des Kinderzuschusses von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie oder er aber nachweist, dass erst später von dieser Tatsache Kenntnis erlangt wurde, binnen einem Monat nach Kenntnis, der Dienstbehörde zu melden.
+(6) Bei rechtzeitiger Meldung nach Abs. 5 gebührt der Kinderzuschuss ab dem Monat, in dem die Voraussetzungen für den Anspruch entstehen. Bei verspäteter Meldung gebührt der Anspruch erst mit dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, mit diesem Tag.
+(7) Auf die Dauer des gänzlichen Entfalls des Monatsbezuges entfällt auch der Kinderzuschuss.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40114950","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
@@ -78,8 +80,8 @@ language_status: "official"
 § 6. (1) Der Anspruch auf den Monatsbezug beginnt mit dem auf den Tag des Dienstantrittes nächstfolgenden Monatsersten oder, wenn der Dienst an einem Monatsersten angetreten wird, mit diesem Tage. Der Anspruch auf Monatsbezug beginnt auch dann mit einem Monatsersten, wenn der Dienst zwar nicht am Ersten des Monats, wohl aber am ersten Arbeitstag des betreffenden Monats angetreten wird.
 (2) Der Anspruch auf den Monatsbezug endet mit Ablauf des Monates, in dem der Beamte aus dem Dienststand ausscheidet.
 (3) Änderungen des Monatsbezuges werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Maßgebend ist, unbeschadet der Bestimmungen der Abs. 4 und 5, wenn die Änderungen keiner bescheidmäßigen Verfügung bedürfen, der Tag des die Änderung bewirkenden Ereignisses, wenn sie durch Bescheid verfügt werden, der im Bescheid festgesetzte Tag oder, wenn ein solcher nicht festgesetzt ist, der Tag des Eintrittes der Rechtskraft des Bescheides.
-(4) Hat der Beamte die Meldung nach § 4 Abs. 5 rechtzeitig erstattet, so gebührt die Kinderzulage schon ab dem Monat, in dem die Voraussetzungen für den Anspruch eintreten.
-(5) Hat der Beamte die Meldung nach § 4 Abs. 5 nicht rechtzeitig erstattet, so gebührt die Kinderzulage erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 140/2011)
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 140/2011)
 (6) Wird eine Kündigung oder eine Entlassung aufgehoben, gebühren dem Beamten die Monatsbezüge und Sonderzahlungen für die Dauer des aufgelösten Dienstverhältnisses unter Einrechnung dessen, was er durch anderweitige Verwendung erworben hat. Für die ersten drei Monate dieses Zeitraumes hat die Anrechnung zu unterbleiben.
 
 ## § 7
@@ -222,10 +224,7 @@ erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungssti
 **Überstellung**
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
 (2) Für die Ermittlung des in der neuen Besoldungs- oder Verwendungsgruppe gebührenden Gehaltes werden die nachstehenden Besoldungs- und Verwendungsgruppen wie folgt zusammengefaßt:
-- 1. Verwendungsgruppen A 1 bis A 7, B, C, D, E, P 1 bis P 5, L 2b,
-L 3, E 1, E 2a, E 2b, E 2c, W 1, W 2, M BO 1, M BO 2,
-M BUO 1, M B UO 2, M ZO 1, M ZO 2, M ZUO 1, M ZUO 2, M ZCh,
-H 2, PT 1 bis PT 9, PF 1 bis PF 6 und K 1 bis K 6;
+- 1. Verwendungsgruppen A 1 bis A 7, B, C, D, E, P 1 bis P 5, L 2b, L 3, E 1, E 2a, E 2b, E 2c, W 1, W 2, M BO 1, M BO 2, M BUO 1, M B UO 2, M ZO 1, M ZO 2, M ZUO 1, M ZUO 2, M ZCh, H 2, PT 1 bis PT 9, PF 1 bis PF 6 und K 1 bis K 6;
 - 2. Verwendungsgruppen L 2a;
 - 3. Verwendungsgruppen A, L PH, L 1 und H 1, Richteramtsanwärter, Richter und Staatsanwälte, Universitätsdozenten und Universitätsassistenten.
 (3) Wird ein Beamter aus einer Besoldungs- oder Verwendungsgruppe in eine gleichwertige oder höhere Besoldungs- oder Verwendungsgruppe derselben Ziffer des Abs. 2 überstellt,so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben würde, wenn er die in der Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der neuen Besoldungs- oder Verwendungsgruppe zurückgelegt hätte.
@@ -234,12 +233,11 @@ H 2, PT 1 bis PT 9, PF 1 bis PF 6 und K 1 bis K 6;
 | von der | in die |
 | Besoldungs- oder Verwendungsgruppe gemäß Abs. 2 Z | Jahre |
 | 1 | 2 | 2 |
-| 1 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 | 4 |
+| 1 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 | 4 |
 | 1 | 3 | in den übrigen Fällen | 6 |
-| 2 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 | 2 |
+| 2 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 | 2 |
 | 2 | 3 | in den übrigen Fällen | 4 |
-(5) Erfüllt ein Beamter das im Abs. 4 angeführte
-Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
+(5) Erfüllt ein Beamter das im Abs. 4 angeführte Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
 (6) Wird ein Beamter in eine niedrigere Verwendungsgruppe überstellt, so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben hätte, wenn er die in der bisherigen Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der niedrigeren Verwendungsgruppe zurückgelegt hätte.
 (7) Ist ein Beamter in eine höhere Besoldungs- oder Verwendungsgruppe überstellt worden und wird er nachher in eine niedrigere Verwendungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Verwendungsgruppe in der Verwendungsgruppe geblieben wäre, aus der er in die höhere Besoldungs- oder Verwendungsgruppe überstellt worden ist.
 (8) Bei Überstellungen nach den Abs. 3, 4, 6 und 7 und bei einer Änderung der besoldungsrechtlichen Stellung nach Abs. 5 ist die in der höchsten Gehaltsstufe einer Besoldungs- oder Verwendungsgruppe oder einer Dienstklasse, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, verbrachte Zeit bis zum Ausmaß von vier Jahren für die Vorrückung und den Anfall der Dienstalterszulage zu berücksichtigen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
@@ -265,11 +263,14 @@ Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 197
 **Entfall der Bezüge**
 § 12c. (1) Die Bezüge entfallen
 - 1. für die Dauer eines Karenzurlaubes oder einer Karenz;
-- 2. wenn der Beamte eigenmächtig länger als drei Tage dem Dienst fernbleibt, ohne einen ausreichenden Entschuldigungsgrund nachzuweisen, für die Gesamtdauer der ungerechtfertigten Abwesenheit vom Dienst.
+- 2. wenn der Beamte eigenmächtig länger als drei Tage dem Dienst fernbleibt, ohne einen ausreichenden Entschuldigungsgrund nachzuweisen, für die Gesamtdauer der ungerechtfertigten Abwesenheit vom Dienst;
+- 3. auf die Dauer des Vollzuges einer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen verhängten Freiheitsstrafe oder der zugleich mit einer solchen Freiheitsstrafe angeordneten, mit Freiheitsentziehung verbundenen Maßnahme. Der Entfall tritt nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, vollzogen wird;
+- 4. auf die Dauer eines Tätigkeitsverbotes gemäß § 220b des Strafgesetzbuches, BGBl. Nr. 60/1974.
 (2) In den Fällen des Abs. 1 ist für jeden Kalendertag vom ersten Tag der ungerechtfertigten Abwesenheit bzw. des Karenzurlaubes bis zum Tag des Wiederantrittes des Dienstes der verhältnismäßige Teil des Monatsbezuges abzuziehen. Umfaßt ein solcher Fall einen ganzen Kalendermonat, entfällt für den betreffenden Monat der Anspruch auf Monatsbezug. Bereits ausbezahlte, nicht gebührende Bezüge sind hereinzubringen.
 (3) Ist jedoch im Fall des Abs. 1 Z 1 der Beamte nach Beendigung des Karenzurlaubs am Dienstantritt wegen Krankheit, Unfall oder anderer wichtiger seine Person betreffende Gründe, an denen ihn kein Verschulden trifft, verhindert, tritt an die Stelle des Tages des Wiederantritts des Dienstes der auf das Ende des Karenzurlaubs folgende Arbeitstag.
 (4) Die Dienstbezüge eines Beamten, der gemäß § 17 Abs. 3 oder 4 letzter Satz, § 19 oder § 78b BDG 1979 außer Dienst oder gemäß § 78d Abs. 1 Z 3 BDG 1979 gänzlich dienstfrei gestellt wurde, entfallen für die Dauer der Außerdienststellung oder Dienstfreistellung. Abs. 2 ist mit der Maßgabe anzuwenden, dass an die Stelle des Karenzurlaubes die Außerdienststellung oder Dienstfreistellung und an die Stelle des Monatsbezuges die Dienstbezüge im Sinne des § 12d Abs. 4 (einschließlich der Geldleistungen für zeit- oder mengenmäßige Mehrleistungen) treten.
 (5) Unbeschadet des Abs. 4 kann ein Universitätsprofessor oder ein Universitätsdozent, der Mitglied des Europäischen Parlaments oder der Kommission der Europäischen Gemeinschaften ist, für eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit Ansprüche auf Dienstbezüge erwerben. Die Dienstbezüge für diese Tätigkeit gebühren entsprechend den tatsächlich erbrachten Leistungen, höchstens jedoch im Ausmaß von 25% jener Dienstbezüge, auf die der Beamte Anspruch hätte, wenn er nicht außer Dienst gestellt wäre.
+(6) Für die Dauer des Entfalls der Bezüge nach Abs. 1 Z 3 gebühren den Angehörigen im Sinne des § 1 Abs. 7 PG 1965 monatliche Geldleistungen in Höhe der Richtsätze gemäß § 293 Abs. 1 lit. b und c ASVG, wenn sie im Fall des Todes der Beamtin oder des Beamten Anspruch auf Hinterbliebenenversorgung hätten. Die Summe dieser Geldleistungen darf die Bezüge der inhaftierten Beamtin bzw. des inhaftierten Beamten nicht übersteigen; erforderlichenfalls sind die Geldleistungen gleichmäßig zu kürzen. Diese Geldleistung ruht während der Dauer einer Strafhaft der oder des Angehörigen.
 
 ## § 12d
 <!-- {"label":"§ 12d","id":"NOR40031034","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -284,26 +285,27 @@ Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 197
 ## § 12e
 <!-- {"label":"§ 12e","id":"NOR40133914","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
-**Bezüge bei Dienstfreistellung nach § 78a Abs. 1 BDG 1979**
-§ 12e. (1) Eine dem Beamten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß § 78a Abs. 1 oder § 78d Abs. 1 Z 2 BDG 1979 bewirkt eine Kürzung der Dienstbezüge, die dem Ausmaß der Dienststunden entspricht, die durch die Dienstfreistellung entfallen, ausgenommen die Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133. Wird das Ausmaß der Dienstfreistellung nicht einheitlich für alle Wochen eines Kalendervierteljahres festgelegt, ist für das Ausmaß der Kürzung der Monatsdurchschnitt des jeweiligen Kalendervierteljahres heranzuziehen. Abweichend vom § 6 wird diese Kürzung für den Zeitraum wirksam, für den dem Beamten die Dienstfreistellung gewährt wurde.
-(2) Dienstbezüge im Sinne des Abs. 1 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührenden Geldleistungen.
+**Bezüge bei Teilbeschäftigung und teilweiser Dienstfreistellung**
+§ 12e. (1) Einer Beamtin oder einem Beamten,
+- 1. deren oder dessen regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt worden ist, oder
+- 2. der oder dem unter anteiliger Kürzung der Bezüge eine Dienstfreistellung gemäß § 78a Abs. 1 oder § 78d Abs. 1 Z 2 BDG 1979 gewährt wurde, oder
+- 3. die oder der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt,
+gebührt der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Wochendienstzeit an der für eine Vollbeschäftigung vorgesehenen Dienstzeit entspricht. Wird das Ausmaß der Dienstfreistellung nicht einheitlich für alle Wochen eines Kalendervierteljahres festgelegt, ist für das Ausmaß der Kürzung der Monatsdurchschnitt des jeweiligen Kalendervierteljahres heranzuziehen.
+(2) Der Monatsbezug einer Lehrperson, deren Lehrverpflichtung nach
+- 1. § 8 Abs. 2 Z 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, oder
+- 2. § 44 Abs. 1 Z 1 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, oder
+- 3. § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296,
+aus gesundheitlichen Gründen, die in der Person der Lehrperson liegen, herabgesetzt ist, gebührt im Ausmaß von 75%. Ist die Lehrverpflichtung auf ein Ausmaß von mehr als 75% herabgesetzt, gebührt jedoch der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Lehrverpflichtung an der vollen Lehrverpflichtung entspricht.
+(3) Abweichend von § 6 wird die Verminderung der Bezüge für den Zeitraum wirksam, für den die Maßnahmen gemäß Abs. 1 oder Abs. 2 erfolgen.
+(4) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie – bei Erfüllung der dort genannten Anspruchsvoraussetzungen – auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 1 bis 3 unberührt.
 
 ## § 12f
 <!-- {"label":"§ 12f","id":"NOR40133915","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
-**Bezüge bei Herabsetzung der regelmäßigen Wochendienstzeit**
-**oder der Lehrverpflichtung und bei Teilzeitbeschäftigung**
-§ 12f. (1) Bei einem Beamten,
-- 1. dessen regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt worden ist oder
-- 2. der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt,
-entfällt jener Teil des Monatsbezuges, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Beamte in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet.
-(2) Der übrige Teil des Monatsbezuges gebührt in dem Ausmaß, das dem Anteil der herabgesetzten Wochendienstzeit an der für eine Vollbeschäftigung vorgesehenen Dienstzeit entspricht. Der Entfall und die Verminderung werden abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 und 2 gilt. In den Fällen des Abs. 1 Z 2 ruht der Anspruch auf Kinderzulage, soweit diese gemäß § 3 Abs. 2 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, eine Erhöhung des Karenzurlaubsgeldes bewirkt.
-(3) Der Monatsbezug eines Lehrers, dessen Lehrverpflichtung nach
-- 1. § 8 Abs. 2 Z 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, oder
-- 2. § 44 Abs. 1 Z 1 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, oder
-- 3. § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296,
-aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, herabgesetzt ist, gebührt im Ausmaß von 75%. Ist die Lehrverpflichtung auf ein Ausmaß von mehr als 75% herabgesetzt, gebührt jedoch der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Lehrverpflichtung an der vollen Lehrverpflichtung entspricht. Die Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 bis 3 gilt.
-(4) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie - bei Erfüllung der dort genannten Anspruchsvoraussetzungen - auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 1 bis 3 und von § 12e unberührt.
+**Vertretungsabgeltung**
+§ 12f. (1) Haben Beamte und Beamtinnen mit Vorgesetztenfunktion, die gemäß § 12e Abs. 1 teilbeschäftigt oder teilfreigestellt sind und deren Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht durch ein Fixgehalt, eine Zulage oder eine Vergütung als abgegolten gelten, eine ständige Stellvertretung, so gebührt der Stellvertreterin oder dem Stellvertreter eine Vertretungsabgeltung. Die Vertretungsabgeltung gebührt nicht, wenn die Stellvertreterin oder der Stellvertreter Besoldungsbestandteile bezieht, mit denen alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht als abgegolten gelten.
+(2) Bemessungsbasis der Vertretungsabgeltung sind diejenigen Besoldungsbestandteile, mit denen alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht als abgegolten gelten, die der Stellvertreterin oder dem Stellvertreter gebührten, hätte sie oder er die Vorgesetztenfunktion inne. Sie gebührt in jenem Prozentausmaß der Bemessungsbasis, um den diese Besoldungsbestandteile bei der Vorgesetzten oder dem Vorgesetzten gemäß § 12e Abs. 1 zu kürzen sind.
+(3) Mehreren Stellvertreterinnen oder Stellvertretern gebührt die Vertretungsabgeltung anteilig. § 15 Abs. 5 ist auf die Vertretungsabgeltung sinngemäß anzuwenden. Die Vertretungsabgeltung ruht weiters während eines Zeitraumes, in dem der Monatsbezug der Beamtin oder des Beamten entfällt. Sie ist mit dem jeweiligen Monatsbezug auszuzahlen.
 
 ## § 12g
 <!-- {"label":"§ 12g","id":"NOR40133916","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -311,8 +313,9 @@ aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, herabgesetz
 **Bezüge während des Sabbaticals**
 § 12g. (1) Für die Dauer der Rahmenzeit nach § 78e BDG 1979 gebührt dem Beamten der Monatsbezug in dem Ausmaß, das
 - 1. seiner besoldungsrechtlichen Stellung und
-- 2. dem Anteil der Dienstleistungszeit an der gesamten Rahmenzeit entspricht.
-(2) Der Anspruch auf allfällige Nebengebühren, Vergütungen, Funktionsabgeltungen und Verwendungsabgeltungen besteht während der Dienstleistungszeit in demjenigen Ausmaß, in dem sie gebühren würden, wenn kein Sabbatical nach § 78e BDG 1979 gewährt worden wäre. Während der Freistellung besteht – abgesehen von einer allfälligen Jubiläumszuwendung - kein Anspruch auf Nebengebühren, Vergütungen, Funktionsabgeltungen und Verwendungsabgeltungen.
+- 2. dem Anteil der Dienstleistungszeit an der gesamten Rahmenzeit
+entspricht.
+(2) Der Anspruch auf allfällige Nebengebühren, Vergütungen, Funktionsabgeltungen und Verwendungsabgeltungen besteht während der Dienstleistungszeit in demjenigen Ausmaß, in dem sie gebühren würden, wenn kein Sabbatical nach § 78e BDG 1979 gewährt worden wäre. Während der Freistellung besteht – abgesehen von einem Kinderzuschuss und einer allfälligen Jubiläumszuwendung kein Anspruch auf Nebengebühren, Vergütungen, Funktionsabgeltungen und Verwendungsabgeltungen.
 (3) Besteht während der Dienstleistungszeit ein unterschiedliches Ausmaß der Wochendienstzeit oder ändert sich dieses während der Dienstleistungszeit, ist Abs. 1 mit der Maßgabe anzuwenden, dass der Monatsbezug während der (restlichen) Dienstleistungszeit bei möglichst gleichmäßiger Aufteilung über die (restliche) Rahmenzeit höchstens in dem Ausmaß gebührt, das der jeweiligen tatsächlichen Wochendienstzeit entspricht. Wird die Freistellung vorzeitig beendet, so sind die Bezüge entsprechend der Dauer der abgelaufenen Rahmenzeit abzurechnen. Gegen eine sich daraus allenfalls ergebende Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden.
 (4) Wird das Sabbatical vorzeitig beendet, sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zur Beendigung tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Bundesforderung ist, sofern möglich, unter Anwendung des § 13a bzw. § 39 des Pensionsgesetzes 1965 durch Abzug von den Bezügen bzw. Ruhebezügen des Beamten hereinzubringen. Gegen eine solche Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden. Ist eine Hereinbringung durch Abzug von den Bezügen oder Ruhebezügen nicht möglich, so ist die Ersatzpflicht durch Bescheid festzusetzen. Solche Bescheide sind nach dem VVG, BGBl. Nr. 53/1991, zu vollstrecken. Besteht wegen Karenz kein Anspruch auf Bezüge, ist die Bundesforderung auf Antrag bis zum Wiederantritt des Dienstes zu stunden.
 (5) Die Abs. 1 bis 4 sind auf Lehrer mit folgenden Abweichungen anzuwenden:
@@ -320,7 +323,17 @@ aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, herabgesetz
 - 2. Auf die nach Abschnitt V dieses Bundesgesetzes gebührenden Dienstzulagen und Ergänzungszulagen und auf die Erzieherzulage ist die Aliquotierungsbestimmung des Abs. 1 nicht anzuwenden.
 - 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 (6) Abs. 5 Z 2 und 3 ist auch auf die Dienstzulage nach § 52 Abs. 1 anzuwenden.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 96/2007)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 96/2007)
+
+## § 12h
+<!-- {"label":"§ 12h","id":"NOR40133998","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+
+**Ergänzungszulage aus Anlass einer Maßnahme gemäß § 14 Abs. 5 BDG 1979**
+§ 12h. Wird der Beamtin oder dem Beamten gemäß § 14 Abs. 5 BDG 1979 dauernd ein neuer Arbeitsplatz zugewiesen, so gebührt ihr oder ihm, wenn der Monatsbezug in der bisherigen Verwendung höher ist als in der neuen Verwendung, eine ruhegenussfähige Ergänzungszulage.
+(2) Die Höhe der Ergänzungszulage entspricht dem Unterschied zwischen
+- 1. dem Monatsbezug, der der Beamtin oder dem Beamten zukommen würde, wäre sie oder er nicht versetzt worden, und
+- 2. dem nach der Versetzung gebührenden Monatsbezug.
+Spätere Vorrückungen sind sowohl beim Monatsbezug gemäß Z 1 als auch bei demjenigen gemäß Z 2 zu berücksichtigen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40031042","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -355,10 +368,10 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 <!-- {"label":"§ 13c","id":"NOR40133917","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ansprüche bei Dienstverhinderung**
-§ 13c. (1) Ist der Beamte durch Unfall (ausgenommen Dienstunfall) oder durch Krankheit an der Dienstleistung verhindert, gebührt dem Beamten ab einer Dauer der Dienstverhinderung von 182 Kalendertagen der Monatsbezug in der Höhe von 80% des Ausmaßes, das dem Beamten ohne diese Dienstverhinderung gebührt hätte. Die Kinderzulage ist von einer solchen Kürzung ausgenommen.
+§ 13c. (1) Ist der Beamte durch Unfall (ausgenommen Dienstunfall) oder durch Krankheit an der Dienstleistung verhindert, gebührt dem Beamten ab einer Dauer der Dienstverhinderung von 182 Kalendertagen der Monatsbezug in der Höhe von 80% des Ausmaßes, das dem Beamten ohne diese Dienstverhinderung gebührt hätte.
 (2) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalls ein, gilt sie als Fortsetzung der früheren Dienstverhinderung.
 (3) Die Kürzung gemäß Abs. 1 vermindert sich um 80% der Bemessungsbasis gemäß Abs. 4, höchstens jedoch um das Gesamtausmaß der Kürzung gemäß Abs. 1.
-(4) Bemessungsbasis im Sinne des Abs. 3 ist die Summe der Zulagen (ohne Sonderzahlung), Vergütungen, Abgeltungen und Nebengebühren (ausgenommen jene gemäß den §§ 19, 20b oder 20c), die der Beamte ohne Dienstverhinderung beziehen würde und die ihm zufolge der Abwesenheit vom Dienst nicht mehr gebühren. Bei nicht pauschalierten Nebengebühren im Sinne des ersten Satzes ist von einem Zwölftel der Summe dieser Nebengebühren auszugehen, die der Beamte für die letzten 12 Monate vor Beginn des ersten Krankenstandes der gemäß Abs. 2 zusammenzuzählenden Krankenstände bezogen hat.
+(4) Bemessungsbasis im Sinne des Abs. 3 ist die Summe der Zulagen (ohne Sonderzahlung), Vergütungen, Abgeltungen und Nebengebühren (ausgenommen jene gemäß §§ 12f Abs. 2, 19, 20b oder 20c), die der Beamte ohne Dienstverhinderung beziehen würde und die ihm zufolge der Abwesenheit vom Dienst nicht mehr gebühren. Bei nicht pauschalierten Nebengebühren im Sinne des ersten Satzes ist von einem Zwölftel der Summe dieser Nebengebühren auszugehen, die der Beamte für die letzten 12 Monate vor Beginn des ersten Krankenstandes der gemäß Abs. 2 zusammenzuzählenden Krankenstände bezogen hat.
 (5) Die Verringerung des Monatsbezuges wird mit dem Tag des Beginns der jeweiligen Dienstverhinderung, frühestens aber mit dem auf den Ablauf der im Abs. 1 angeführten Frist von 182 Kalendertagen folgenden Tag, bis einschließlich zu dem Tag wirksam, der dem Tag des Wiederantritts des Dienstes unmittelbar vorangeht. Ergeben sich daraus innerhalb desselben Kalendermonats Tage mit unterschiedlichen Bezugsansprüchen, ist für jeden Tag der Kürzung der verhältnismäßige Teil des Kürzungsbetrages nach den Abs. 1 bis 4 für die Bemessung des Monatsbezuges zu berücksichtigen.
 (6) Sinkt der Monatsbezug durch die Maßnahmen nach den Abs. 1 bis 5 unter die nach der jeweiligen Ergänzungszulagenverordnung zum Pensionsgesetz 1965 geltenden Mindestsätze ab, gebührt dem Beamten die dort vorgesehene Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem gekürzten Monatsbezug und den in Betracht kommenden Mindestsätzen. Die für die Ergänzungszulage geltenden Bestimmungen des Pensionsgesetzes 1965 sind anzuwenden. Die Ergänzungszulage darf das Ausmaß der Kürzung des Monatsbezuges nicht übersteigen und ist der Bemessung der Sonderzahlung zugrunde zu legen.
 (7) Allfällige Übergenüsse, die sich aus der Anwendung der Abs. 1 bis 6 ergeben, sind dem Bund abweichend vom § 13a in jedem Fall zu ersetzen.
@@ -606,10 +619,7 @@ ab 1.1.2013: 100,00 €)
 - 5. Dienstzeiten als Universitäts(Hochschul)assistent, die gemäß § 49 in der bis zum Ablauf des 30. September 1988 geltenden Fassung für die Vorrückung nicht wirksam sind,
 - 6. die in einem Unternehmen zurückgelegte Zeit, wenn das Unternehmen vom Bund übernommen worden und der Bund gegenüber den Dienstnehmern in die Rechte des Dienstgebers eingetreten ist.
 (2a) Die in einem Dienstverhältnis zu einer anderen inländischen Gebietskörperschaft als dem Bund oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 12 Abs. 2f zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
-(3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren
-- 1. durch Tod aus dem Dienststand ausscheidet oder
-- 2. gemäß § 13 BDG 1979 oder gemäß § 99 RStDG, BGBl. Nr. 305/1961, in den Ruhestand übertritt oder gemäß § 15 oder § 15a, jeweils in Verbindung mit § 236b oder § 236c, gemäß § 15b oder § 15c BDG 1979 oder gemäß § 87 Abs. 1 (in Verbindung mit § 166d oder § 166e) oder § 87a des RStDG in den Ruhestand versetzt wird.
-In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug im Zeitpunkt des Ausscheidens aus dem Dienststand zugrunde zu legen.
+(3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn die Beamtin oder der Beamte durch Tod aus dem Dienststand ausscheidet oder gemäß § 13 BDG 1979 oder gemäß § 99 RStDG in den Ruhestand übertritt oder gemäß § 15 oder § 15a (nicht jedoch in Verbindung mit den §§ 236b oder 236d) BDG 1979 oder gemäß § 87 Abs. 1 (nicht jedoch in Verbindung mit den §§ 166d oder § 166h) RStDG in den Ruhestand versetzt wird und beim Ausscheiden aus dem Dienststand eine Dienstzeit von mindestens 35 Jahren aufweist. In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug, der der besoldungsrechtlichen Stellung im Zeitpunkt des Übertritts oder der Versetzung in den Ruhestand entspricht, zugrunde zu legen.
 (4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
 (5) Die Jubiläumszuwendung ist im Monat Jänner oder Juli auszuzahlen, der dem Monat
 - 1. der Vollendung des betreffenden Dienstjubiläums oder
@@ -645,13 +655,7 @@ als nächster folgt. Scheidet jedoch der Beamte aus dem Dienstverhältnis aus, w
 - 5. einem Härtezuschlag, wenn am ausländischen Dienst- und Wohnort im Vergleich zu Wien dauernd besonders schwierige Lebensverhältnisse in Form von politischer oder kultureller Isolation, Umweltbelastung, Sicherheits-, Versorgungs- oder Infrastrukturmängeln vorliegen,
 - 6. einem Krisenzuschlag auf die begrenzte Dauer außerordentlicher Ereignisse am ausländischen Dienst- und Wohnort wie Krieg, Bürgerkrieg, Aufruhr und Terror sowie Katastrophen, wenn diese Ereignisse dem Beamten zusätzliche besondere Kosten verursachen,
 - 7. einem Ehegattenzuschlag, solange sich der Ehegatte bei gemeinsamer Haushaltsführung mit dem Beamten ständig am ausländischen Dienst- und Wohnort aufhält, und
-- 8. einem Kinderzuschlag für jedes
-  - a) eheliche Kind,
-  - b) legitimierte Kind,
-  - c) Wahlkind,
-  - d) uneheliche Kind,
-  - e) Stiefkind
-des Beamten, für das er gemäß § 4 Anspruch auf Kinderzulage hat, solange es sich ständig am ausländischen Dienst- und Wohnort des Beamten aufhält.
+- 8. einem Kinderzuschlag für jedes Kind, Wahl-, Pflege- oder Stiefkind des Beamten, für das er gemäß § 4 Anspruch auf Kinderzuschuss hat, solange es sich ständig am ausländischen Dienst- und Wohnort des Beamten aufhält.
 
 ## § 21b
 <!-- {"label":"§ 21b","id":"NOR40088993","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -680,7 +684,7 @@ des Beamten, für das er gemäß § 4 Anspruch auf Kinderzulage hat, solange es 
 - 1. ein Ausbildungskostenzuschuss für jedes Kind, für das er Anspruch auf Kinderzuschlag gemäß § 21a Z 8 hat, zu den Kosten für
   - a) die frühe Förderung in institutionellen Kinderbetreuungseinrichtungen, die mit Bedacht auf die besonderen Lebensverhältnisse am ausländischen Dienst- und Wohnort so weit wie möglich den Zielsetzungen der Vereinbarung gemäß Art. 15a B-VG, BGBl. I Nr. 99/2009, gerecht wird, in jenem Schuljahr, das dem Beginn der Schulpflicht nach österreichischem Schulrecht vorangeht, und
   - b) die Schul- oder Berufsausbildung am ausländischen Dienst- und Wohnort bis zur Volljährigkeit des Kindes oder, wenn die Reife- und Diplomprüfung bzw. Reifeprüfung oder ein gleichwertiges Diplom erst danach erlangt wird, bis zu diesem Zeitpunkt,
-- 2. ein Kinderzuschuss für jedes im § 21a Z 8 angeführte Kind des Beamten, für das er gemäß § 4 Anspruch auf Kinderzulage hat, wenn es bisher ständig im Haushalt des Beamten gelebt hat, jedoch nach der Versetzung des Beamten aus Gründen der Erziehung, der Schul- oder Berufsausbildung oder anderen gleich bedeutenden Gründen (ausgenommen der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes) im Inland bleibt oder vom ausländischen Dienst- und Wohnort des Beamten ins Inland zurückkehrt,
+- 2. ein Kinderzuschuss für jedes im § 21a Z 8 angeführte Kind des Beamten, für das er gemäß § 4 Anspruch auf Kinderzuschuss hat, wenn es bisher ständig im Haushalt des Beamten gelebt hat, jedoch nach der Versetzung des Beamten aus Gründen der Erziehung, der Schul- oder Berufsausbildung oder anderen gleich bedeutenden Gründen (ausgenommen der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes) im Inland bleibt oder vom ausländischen Dienst- und Wohnort des Beamten ins Inland zurückkehrt,
 - 3. ein Ehegattenzuschuss, wenn der Beamte mit seinem Ehegatten bisher ständig einen gemeinsamen Haushalt geführt hat, der Ehegatte jedoch im Interesse eines Kindes aus den in Z 2 genannten Gründen nach der Versetzung des Beamten im Inland bleibt oder vom ausländischen Dienst- und Wohnort des Beamten ins Inland zurückkehrt, und
 - 4. ein Zuschuss zur Vorbeugung vor Tropenkrankheiten für Familienangehörige, für die der Beamte Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat, wenn am ausländischen Dienst- und Wohnort die besondere Gefahr einer parasitären oder tropischen Erkrankung besteht.
 Der Anspruch für einen Familienangehörigen auf einen Zuschuss nach Z 2 und 3 ist ausgeschlossen, solange der Beamte für diesen Familienangehörigen Anspruch auf einen Zuschlag gemäß § 21a Z 7 oder 8 hat.
@@ -712,6 +716,7 @@ entstanden sind, deren Ursache zwingend in der früheren Verwendung im Ausland l
 (4) Festzusetzen sind
 - 1. die Auslandsverwendungszulage und die Zuschüsse gemäß § 21d Z 2 bis 4 und § 21e in Pauschalbeträgen und
 - 2. die Zuschüsse gemäß § 21c, § 21d Z 1 und § 21f im jeweils zu bemessenden Betrag.
+Die Pauschalbeträge nach Z 1 ändern sich jährlich zum 1. Jänner in dem Maß, in dem sich nach dem von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2005 oder dem an seine Stelle tretenden Index der Durchschnitt der Indexzahlen für die Monate Oktober des vorvergangenen Jahres bis September des vergangenen Jahres gegenüber dem Durchschnitt der Indexzahlen für den jeweils davor liegenden zwölfmonatigen Vergleichszeitraum ändert. Die Bundeskanzlerin oder der Bundeskanzler hat die neuen Beträge und den Zeitpunkt, in dem diese wirksam werden, im Bundesgesetzblatt kundzumachen.
 (5) Die Auslandsverwendungszulage und die Kaufkraftausgleichszulage sind mit dem jeweiligen Monatsbezug im Voraus auszuzahlen. Abrechnungszeitraum für die Zuschüsse gemäß den §§ 21c, 21d und 21f ist der Kalendermonat, in dem die besonderen Kosten entstanden sind.
 (6) Auf den Funktionszuschlag gemäß § 21a Z 2 ist § 15 Abs. 5 anzuwenden. Innerhalb des Ruhenszeitraumes ruhen weiters die Auslandsverwendungszulage und die Kaufkraftausgleichszulage jeweils für Zeiträume, in denen sich der Beamte nicht am ausländischen Dienst- und Wohnort aufhält.
 (7) Ist der Familienangehörige innerhalb eines Kalenderjahres mehr als 91 Kalendertage vom Dienst- und Wohnort des Beamten abwesend, ruht während des verbleibenden Kalenderjahres der jeweilige Zuschlag gemäß § 21a Z 7 oder 8 an jedem weiteren Tag der Abwesenheit. Zeiträume, in denen der Familienangehörige auf Grund
@@ -975,7 +980,7 @@ des Monatsbezuges.
 
 **ABSCHNITT II**
 **ALLGEMEINER VERWALTUNGSDIENST**
-Gehalt
+**Gehalt**
 § 28. (1) Das Gehalt des Beamten des Allgemeinen Verwaltungsdienstes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
 | in der Gehalts- stufe | in der Verwendungsgruppe |
 | A 1 | A 2 | A 3 | A 4 | A 5 | A 6 | A 7 |
@@ -1000,6 +1005,8 @@ Gehalt
 | 18 | 4 452,6 | 3 257,8 | 2 357,1 | 2 065,4 | 2 028,1 | 1 760,0 | 1 650,6 |
 | 19 | 4 695,9 | 3 461,3 | 2 430,6 | 2 091,9 | 2 055,2 | 1 782,2 | 1 666,5 |
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
+(3) An die Stelle der in Abs. 1 vorgesehenen Beträge treten bei Beamtinnen und Beamten der Verwendungsgruppe A 1, die das Ernennungserfordernis der Hochschulbildung ausschließlich gemäß Z 1.12a der Anlage 1 zum BDG 1979 erfüllen, folgende Beträge:
+/Dokumente/Bundesnormen/NOR40133924/image001.png
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12109205","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -1012,8 +1019,8 @@ Gehalt
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40133925","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
-Funktionszulage
-§30. (1) Dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach §137 BDG1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt für Beamte
+**Funktionszulage**
+§ 30. (1) Dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 137 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt für Beamte
 | der Ver-wendungs-gruppe | in der Funktions-gruppe | in der Funktionsstufe |
 | 1 | 2 | 3 | 4 |
 | Euro |
@@ -1053,10 +1060,10 @@ Funktionszulage
 - 2. außerhalb des Allgemeinen Verwaltungsdienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
 (3a) Erfüllt ein Beamter mit Anspruch auf eine Funktionszulage der Funktionsstufe 3 der Funktionsgruppe 6 der Verwendungsgruppe A 1 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der Funktionsgruppe 5 der Verwendungsgruppe A 1, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 der Funktionsgruppe 5.
 (4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und die Funktionsgruppe 8 der Verwendungsgruppe A 2 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(4a) Beamtinnen und Beamte der Funktionsgruppen5 und 6 der VerwendungsgruppeA1 und der Funktionsgruppe8 der VerwendungsgruppeA2 können durch schriftliche Erklärung die Anwendbarkeit des Abs.4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird und sie nicht bis zum 31.Dezember des vorangegangenen Kalenderjahres abgegeben wurde.
-(4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs.4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung und Pauschalierung von Mehrleistungen bis zu höchstens 40 Stunden pro Monat möglich. Zeiten darüber hinausgehender Diensterbringung sind Zeiten gemäß §49 Abs.9 BDG1979 gleichzuhalten.
+(4a) Beamtinnen und Beamte der Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und der Funktionsgruppe 8 der Verwendungsgruppe A 2 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
+(4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (5) Ist ein Beamter einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
-(6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs.1 bis 5 an die Stelle der dauernden Betrauung mit einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
+(6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 5 an die Stelle der dauernden Betrauung mit einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40125633","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -1137,7 +1144,7 @@ angehört hat,
 - 3. im dritten Jahr nach der Zuweisung: 50%
 des Unterschiedsbetrages zwischen seiner jeweiligen neuen Funktionszulage und der für die bisherige Funktion vorgesehenen Funktionszulage. Ist für die neue Verwendung keine Funktionszulage vorgesehen, ist der Prozentsatz von der Höhe der bisherigen Funktionszulage zu bemessen.
 (2) In den Fällen des § 35 Abs. 6 gilt Abs. 1 mit der Abweichung, daß die Ergänzungszulage nach den Prozentsätzen des Unterschiedsbetrages zwischen
-- 1. dem jeweiligen Monatsbezug mit Ausnahme der Kinderzulage und der Teuerungszulage oder
+- 1. dem jeweiligen Monatsbezug mit Ausnahme der Teuerungszulage oder
 - 2. dem jeweiligen Fixgehalt
 und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt zu bemessen ist.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 138/1997)
@@ -1185,7 +1192,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Ab
 - 2. mit den Qualitäten des Personalplans kann das Auslangen gefunden werden.
 (2) Die Ergänzungszulage gebührt,
 - 1. wenn dem Beamten im Fall einer Betrauung gemäß § 141 Abs. 1 BDG 1979 ein Fixgehalt gebührte, in der Höhe des Unterschiedes zwischen
-  - a) seinem Monatsbezug mit Ausnahme der Kinderzulage und
+  - a) seinem Monatsbezug
   - b) dem jeweiligen Fixgehalt,
 - 2. wenn dem Beamten, dem eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebühren würde, in der Höhe des Unterschiedes zwischen
   - a) seiner Funktionszulage und
@@ -1270,7 +1277,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 **Überstellung**
 § 40. (1) Bei einer Überstellung aus einer Verwendungsgruppe des Allgemeinen Verwaltungsdienstes in eine andere Verwendungsgruppe des Allgemeinen Verwaltungsdienstes ändern sich die Gehaltsstufenbezeichnung und der nächste Vorrückungstermin nicht.
 (2) Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen anzuwenden.
-(3) Wird ein Beamter, der keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 aufweist, in die Verwendungsgruppe A 1 ernannt,
+(3) Wird ein Beamter, der keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 aufweist, in die Verwendungsgruppe A 1 ernannt,
 - 1. gebühren dem Beamten im Falle des Abs. 1 die der Bezeichnung nach nächstniedrigere Gehaltsstufe und derselbe Vorrückungstermin,
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
 
@@ -1557,17 +1564,12 @@ in dem Ausmaß, das der Wochendienstzeit entspricht. Diese Verringerung der Verg
 **Abfertigung**
 § 54. (1) Dem Universitätsassistenten, dessen Dienstverhältnis durch Ablauf der Bestellungsdauer gemäß § 175 BDG 1979 oder mit Zeitablauf von Gesetzes wegen gemäß § 177 Abs. 3 BDG 1979 endet, gebührt eine Abfertigung.
 (2) Die Abfertigung beträgt im Falle des
-1. § 175 BDG 1979 ............................ 6 Monatsbezüge,
-2. § 175 im Zusammenhang mit § 189 BDG 1979
-a) bei einer tatsächlichen Verwendungsdauer
-bis zu sechs Jahren .................... 6 Monatsbezüge,
-b) bei einer tatsächlichen Verwendungsdauer
-von mehr als sechs Jahren .............. 8 Monatsbezüge
-ohne die
-Dienstzulage
-gemäß § 49 Abs. 2,
-3. § 177 BDG 1979 ............................ 10 Monatsbezüge.
-(3) Wird ein ehemaliger Universitätsassistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst oder in ein Arbeitsverhältnis zu einer Universität aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Kinderzulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
+| 1. § 175 BDG 1979 | 6 Monatsbezüge, |
+| 2. § 175 im Zusammenhang mit § 189 BDG 1979 |
+| a) bei einer tatsächlichen Verwendungsdauer bis zu sechs Jahren | 6 Monatsbezüge, |
+| b) bei einer tatsächlichen Verwendungsdauer von mehr als sechs Jahren | 8 Monatsbezüge ohne die Dienstzulage gemäß § 49 Abs. 2, |
+| 3. § 177 BDG 1979 | 10 Monatsbezüge. |
+(3) Wird ein ehemaliger Universitätsassistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst oder in ein Arbeitsverhältnis zu einer Universität aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13 a Abs. 2 bis 4 hereinzubringen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40125651","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -2332,7 +2334,7 @@ für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
 <!-- {"label":"§ 74","id":"NOR40133957","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Funktionszulage**
-§74. (1) Dem Beamten der Verwendungsgruppe E 1 oder E 2a gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach §143 BDG1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt:
+§ 74. (1) Dem Beamten der Verwendungsgruppe E 1 oder E 2a gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 143 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt:
 | in der Ver-wendungs-gruppe | in der Funktions-gruppe | in der Funktionsstufe |
 | 1 | 2 | 3 | 4 |
 | Euro |
@@ -2363,10 +2365,10 @@ für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
 - 1. einer höheren Funktionsgruppe angehört hat oder
 - 2. außerhalb des Exekutivdienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten
 Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
-(3a) Erfüllt ein Beamter des Exekutivdienstes mit Anspruch auf eine Funktionszulage der Funktionsstufe 3 der Funktionsgruppe 9, 10 oder 11 der Verwendungsgruppe E 1 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 einer niedrigeren im Abs.3 angeführten Funktionsgruppe, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe. Erfüllt der Beamte die zeitlichen Voraussetzungen für die Funktionsstufe 4 von mehreren dieser niedrigeren Funktionsgruppen, so gebührt ihm anstelle seiner Funktionszulage die Funktionszulage der Funktionsstufe 4 der höchsten dieser Funktionsgruppen.
+(3a) Erfüllt ein Beamter des Exekutivdienstes mit Anspruch auf eine Funktionszulage der Funktionsstufe 3 der Funktionsgruppe 9, 10 oder 11 der Verwendungsgruppe E 1 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 einer niedrigeren im Abs. 3 angeführten Funktionsgruppe, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe. Erfüllt der Beamte die zeitlichen Voraussetzungen für die Funktionsstufe 4 von mehreren dieser niedrigeren Funktionsgruppen, so gebührt ihm anstelle seiner Funktionszulage die Funktionszulage der Funktionsstufe 4 der höchsten dieser Funktionsgruppen.
 (4) Durch die für die Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(4a) Beamtinnen und Beamte der Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E1 können durch schriftliche Erklärung die Anwendbarkeit des Abs.4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird und sie nicht bis zum 31.Dezember des vorangegangenen Kalenderjahres abgegeben wurde.
-(4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs.4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung und Pauschalierung von Mehrleistungen bis zu höchstens 40 Stunden pro Monat möglich. Zeiten darüber hinausgehender Diensterbringung sind Zeiten gemäß §49 Abs.9 BDG1979 gleichzuhalten.
+(4a) Beamtinnen und Beamte der Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
+(4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (5) Ist ein Beamter des Exekutivdienstes einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
 ## § 74a
@@ -2454,13 +2456,14 @@ des Unterschiedsbetrages zwischen seiner jeweiligen neuen Funktionszulage und de
 - 3. wenn sich der ausgeschriebene Arbeitsplatz an einem anderen Dienstort befindet, die Bewerbung dem Beamten unter Berücksichtigung seiner persönlichen, familiären und sozialen Verhältnisse zumutbar ist.
 (4) Waren durch die bisherige Funktionszulage alle Mehrleistungen des Beamten des Exekutivdienstes in zeitlicher und mengenmäßiger Hinsicht abgegolten und
 - 1. ist dies bei der neuen Funktionszulage nicht der Fall oder
-- 2. besteht für die neue Verwendung kein Anspruch auf eine Funktionszulage, so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
+- 2. besteht für die neue Verwendung kein Anspruch auf eine Funktionszulage,
+so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
 (5) Die Ergänzungszulage nach Abs. 4 ist der Bemessung von Nebengebühren für zeit- oder mengenmäßige Mehrleistungen abweichend von den §§ 15 bis 19 nicht zugrunde zu legen.
 (6) Eine Ergänzungszulage nach den Abs. 1 bis 5 gebührt nicht,
 - 1. wenn der Beamte des Exekutivdienstes in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
 - 2. wenn der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion oder
 - 3. aus Anlass einer früheren Tätigkeit auf einem höher bewerteten Arbeitsplatz, wenn der Beamte des Exekutivdienstes während der gesamten Dauer dieser Tätigkeit an Stelle des für diese Funktionsgruppe vorgesehenen Fixgehaltes oder der für diese Funktionsgruppe vorgesehenen Funktionszulage eine Ergänzungszulage nach § 77a erhalten hat.
-(7) In den Fällen des § 76 Abs. 10 gilt Abs. 1 mit der Abweichung, dass die Ergänzungszulage nach den Prozentsätzen des Unterschiedsbetrages zwischen dem jeweiligen Monatsbezug mit Ausnahme der Kinderzulage und der Teuerungszulage und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt zu bemessen ist.
+(7) In den Fällen des § 76 Abs. 10 gilt Abs. 1 mit der Abweichung, dass die Ergänzungszulage nach den Prozentsätzen des Unterschiedsbetrages zwischen dem jeweiligen Monatsbezug mit Ausnahme der Teuerungszulage und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt zu bemessen ist.
 (8) § 32 ist auf die Ergänzungszulage nach Abs. 7 mit der Maßgabe anzuwenden, dass diese Ergänzungszulage, wenn sie der Beamte des Exekutivdienstes im letzten Monat des Aktivstandes bezogen hat, bei einer Anspruchsdauer von
 - 1. vier Jahren im Ausmaß von 50%,
 - 2. fünf Jahren im Ausmaß von 60%,
@@ -2591,6 +2594,7 @@ Die Verordnung bedarf der Zustimmung des Bundeskanzlers.
 - 2. § 15 Abs. 4 und 5,
 - 3. § 15a Abs. 2.
 - 4. (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+(6a) Erfolgt eine dienstliche Verwendung bei gleichzeitiger vorübergehender Einschränkung der Exekutivdienstfähigkeit auf Grund eines Dienstunfalls, gebührt für die während der Dauer dieser vorübergehenden Einschränkung ausgeübte Verwendung die Vergütung nach Abs. 1 und Abs. 3 Z 1 jedenfalls in der Höhe, die dem Beamten oder der Beamtin für die Verwendung vor dem Dienstunfall gebührt hat.
 (7) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (8) Die Abs. 1 bis 7 sind auf die Teilnehmer an der kursmäßigen Grundausbildung an der Justizwachschule nicht anzuwenden.
 
@@ -2636,13 +2640,10 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 ## § 83a
 <!-- {"label":"§ 83a","id":"NOR40133964","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
-**Besondere Bestimmungen für Beamte des Exekutivdienstes mit**
-**langer Exekutivdienstzeit**
+**Besondere Bestimmungen für Beamte des Exekutivdienstes mit langer Exekutivdienstzeit**
 § 83a. (1) Für Beamte des Exekutivdienstes, die wegen dauernder Dienstunfähigkeit in den Ruhestand versetzt worden sind, beträgt das Ausmaß der Kürzung der Ruhegenussbemessungsgrundlage und der Bemessungsgrundlage der Vergleichsruhegenusszulage nach § 93 Abs. 12 des Pensionsgesetzes 1965 für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Tages liegt, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung nach § 15 BDG 1979, allenfalls in Verbindung mit § 236c Abs. 1 BDG 1979, bewirken können hätte oder nach § 13 Abs. 1 BDG 1979 in der ab 31. Dezember 2016 geltenden Fassung in den Ruhestand übergetreten wäre, höchstens jedoch für 36 Monate, abweichend von § 5 Abs. 2 des Pensionsgesetzes 1965 0,196 Prozentpunkte, wenn der Beamte eine tatsächlich im Exekutivdienst zurückgelegte Dienstzeit von mindestens 180 Monaten aufweist. Dieser Wert verringert sich für jeweils weitere zwölf Monate tatsächlich im Exekutivdienst zurückgelegter Dienstzeit um 0,0042 Prozentpunkte, darf jedoch 0,112 nicht unterschreiten.
-(2) Weist der Beamte des Exekutivdienstes, der eine tatsächlich im Exekutivdienst zurückgelegte Dienstzeit von mindestens 15 Jahren aufweist und dessen Versetzung in den Ruhestand innerhalb eines Zeitraums von 36 Monaten vor dem Ablauf des Tages wirksam wird, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte, zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine für die Bemessung der Jubiläumszuwendung maßgebende Dienstzeit von mindestens 35, aber weniger als 40 Jahren auf, so kann ihm gemäß § 20c, aber abweichend vom § 20c Abs. 3, eine Jubiläumszuwendung im Ausmaß von 200 vH des Monatsbezuges im Zeitpunkt des Ausscheidens aus dem Dienststand gewährt werden. Dieses Ausmaß erhöht sich
-- 1. auf 250 vH, wenn die Versetzung in den Ruhestand innerhalb eines Zeitraums von 24 Monaten vor dem Ablauf des Tages wirksam wird, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte, und
-- 2. auf 300 vH, wenn die Versetzung in den Ruhestand innerhalb eines Zeitraums von zwölf Monaten vor dem Ablauf des Tages wirksam wird, zu dem der Beamte frühestens seine Versetzung in den Ruhestand durch Erklärung bewirken können hätte.
-(3) Zur tatsächlich im Exekutivdienst zurückgelegten Dienstzeit im Sinne der Abs. 1 und 2 zählt jeder Monat, für den dem Beamten eine Vergütung für besondere Gefährdung nach § 74a oder § 82 oder nach einer gleichartigen Bestimmung dieses Bundesgesetzes oder eine gleichartige Vergütung im vertraglichen Dienstverhältnis gebührte, deren Höhe ohne Berücksichtigung der Erhöhung der Vergütung für außerhalb des Dienstplanes erbrachte Dienstleistungen mindestens 7,31% des jeweiligen Gehaltes der Gehaltsstufe 2 der Dienstklasse V betragen hat. Hat das öffentlich-rechtliche Dienstverhältnis des Beamten vor dem 1. Dezember 1972 begonnen und hat der Beamte in mindestens 31 Monaten im Zeitraum vom 1. Dezember 1972 bis zum 30. November 1977 eine derartige Vergütung bezogen, so gilt die Zeit vom Beginn des öffentlich-rechtlichen Dienstverhältnisses als Wachebeamter bis zum 30. November 1972, ausgenommen die Zeit der Grundausbildung, als tatsächlich im Exekutivdienst zurückgelegte Dienstzeit im Sinne der Abs. 1 und 2. Andernfalls wird unwiderlegbar das Gegenteil vermutet.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 140/2011)
+(3) Zur tatsächlich im Exekutivdienst zurückgelegten Dienstzeit im Sinne des Abs. 1 zählt jeder Monat, für den dem Beamten eine Vergütung für besondere Gefährdung nach § 74a oder § 82 oder nach einer gleichartigen Bestimmung dieses Bundesgesetzes oder eine gleichartige Vergütung im vertraglichen Dienstverhältnis gebührte, deren Höhe ohne Berücksichtigung der Erhöhung der Vergütung für außerhalb des Dienstplanes erbrachte Dienstleistungen mindestens 7,31% des jeweiligen Gehaltes der Gehaltsstufe 2 der Dienstklasse V betragen hat. Hat das öffentlich-rechtliche Dienstverhältnis des Beamten vor dem 1. Dezember 1972 begonnen und hat der Beamte in mindestens 31 Monaten im Zeitraum vom 1. Dezember 1972 bis zum 30. November 1977 eine derartige Vergütung bezogen, so gilt die Zeit vom Beginn des öffentlich-rechtlichen Dienstverhältnisses als Wachebeamter bis zum 30. November 1972, ausgenommen die Zeit der Grundausbildung, als tatsächlich im Exekutivdienst zurückgelegte Dienstzeit im Sinne des Abs. 1. Andernfalls wird unwiderlegbar das Gegenteil vermutet.
 (4) Die für Feststellungen und Verfügungen in Angelegenheiten der Geldbezüge jeweils zuständige Dienstbehörde erster Instanz hat anläßlich jeder Ruhestandsversetzung wegen dauernder Dienstunfähigkeit von Beamten des Exekutivdienstes die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit im Sinne der Abs. 1 bis 3 mit Bescheid festzustellen.
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
 
@@ -2770,8 +2771,8 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 
 **UNTERABSCHNITT C**
 **Gemeinsame Bestimmungen**
-Funktionszulage
-§91. (1) Militärpersonen gebührt eine ruhegenußfähige Funktionszulage, wenn sie dauernd mit einem Arbeitsplatz betraut sind, der nach §147 BDG1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt
+**Funktionszulage**
+§ 91. (1) Militärpersonen gebührt eine ruhegenußfähige Funktionszulage, wenn sie dauernd mit einem Arbeitsplatz betraut sind, der nach § 147 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt
 | in der Ver-wendungs-gruppe | in der Funktions-gruppe | in der Funktionsstufe |
 | 1 | 2 | 3 | 4 |
 | Euro |
@@ -2808,10 +2809,12 @@ Funktionszulage
 - 1. einer höheren Funktionsgruppe angehört hat oder
 - 2. außerhalb des Militärischen Dienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die in einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
 (3a) Erfüllt eine Militärperson mit Anspruch auf eine Funktionszulage der Funktionsstufe 3
-1. der Funktionsgruppe 6 der Verwendungsgruppe M BO 1 oder M ZO 1 oder 2. der Funktionsgruppe 9 der Verwendungsgruppe M BO 2 oder M ZO 2 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der nächstniedrigeren Funktionsgruppe der betreffenden Verwendungsgruppe, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe.
+- 1. der Funktionsgruppe 6 der Verwendungsgruppe M BO 1 oder M ZO 1 oder
+- 2. der Funktionsgruppe 9 der Verwendungsgruppe M BO 2 oder M ZO 2
+außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der nächstniedrigeren Funktionsgruppe der betreffenden Verwendungsgruppe, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 dieser niedrigeren Funktionsgruppe.
 (4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und die Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 vorgesehene Funktionszulage gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(4a) Beamtinnen und Beamte der Funktionsgruppen5 und 6 der Verwendungsgruppen MBO1 oder MZO1 und der Funktionsgruppen8 und 9 der Verwendungsgruppen MBO2 oder MZO2 können durch schriftliche Erklärung die Anwendbarkeit des Abs.4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird und sie nicht bis zum 31.Dezember des vorangegangenen Kalenderjahres abgegeben wurde.
-(4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs.4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung und Pauschalierung von Mehrleistungen bis zu höchstens 40 Stunden pro Monat möglich. Zeiten darüber hinausgehender Diensterbringung sind Zeiten gemäß §49 Abs.9 BDG1979 gleichzuhalten.
+(4a) Beamtinnen und Beamte der Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und der Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 4 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
+(4b) Hat die Beamtin oder der Beamte eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (5) Ist eine Militärperson einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihr die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in ihrer Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
 ## § 92
@@ -2915,7 +2918,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 152b Abs. 2 Z 2 und A
 - 2. mit den Qualitäten des Personalplans kann das Auslangen gefunden werden.
 (2) Die Ergänzungszulage gebührt,
 - 1. wenn der Militärperson im Fall einer Betrauung gemäß § 152b Abs. 1 BDG 1979 ein Fixgehalt gebührte, in der Höhe des Unterschiedes zwischen
-  - a) ihrem Monatsbezug mit Ausnahme der Kinderzulage und der Truppendienstzulage und
+  - a) ihrem Monatsbezug und der Truppendienstzulage und
   - b) dem jeweiligen Fixgehalt,
 - 2. wenn der Militärperson, der eine Funktionszulage gebührt, im Fall einer dauernden Betrauung eine höhere Funktionszulage gebühren würde, in der Höhe des Unterschiedes zwischen
   - a) ihrer Funktionszulage und
@@ -3516,8 +3519,8 @@ gebührt dem Beamten, der ausschließlich aus diesem Grund mit einem niedriger b
 **Maßnahmen im Bereich der Zollwache**
 § 113g. (1) Dem Beamten, der auf Grund einer Organisationsänderung im Bereich der Zollwache von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden ist, gebühren an Stelle der Ergänzungszulage nach § 12b eine ruhegenussfähige Ergänzungszulage und ein Differenzausgleich.
 (2) Die Höhe der Ergänzungszulage nach Abs. 1 ergibt sich aus dem Unterschied zwischen
-- 1. dem Monatsbezug (mit Ausnahme der Kinderzulage), der der vom Beamten im letzten Monat vor der Überstellung im Exekutivdienst oder als Wachebeamter erreichten besoldungsrechtlichen Stellung entspricht, und
-- 2. dem Monatsbezug (mit Ausnahme der Kinderzulage), der dem Beamten nach der Überstellung in die Besoldungsgruppe Allgemeiner Verwaltungsdienst gebührt,
+- 1. dem Monatsbezug, der der vom Beamten im letzten Monat vor der Überstellung im Exekutivdienst oder als Wachebeamter erreichten besoldungsrechtlichen Stellung entspricht, und
+- 2. dem Monatsbezug, der dem Beamten nach der Überstellung in die Besoldungsgruppe Allgemeiner Verwaltungsdienst gebührt,
 solange der in Z 1 angeführte Bezug den in Z 2 angeführten Bezug übersteigt.
 (3) Die Höhe des Differenzausgleiches nach Abs. 1 ergibt sich aus dem Unterschied zwischen
 - 1. der Summe der Vergütungen gemäß den §§ 82, 82a und 83, auf die der Beamte vor der Überstellung unmittelbar Anspruch gehabt hat, und
@@ -3527,7 +3530,7 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. B
 - 1. § 15 Abs. 4 und 5 und
 - 2. § 15a Abs. 2.
 (5) Übersteigt der sich aus Abs. 3 Z 2 ergebende Betrag den sich aus Abs. 3 Z 1 ergebenden Betrag, vermindert sich eine allfällige Ergänzungszulage nach Abs. 2 um 6/7 der Differenz zwischen den Beträgen, die sich aus Abs. 3 Z 1 und 2 ergeben. Übersteigt der sich aus Abs. 2 Z 2 ergebende Betrag den sich aus Abs. 2 Z 1 ergebenden Betrag, vermindert sich ein allfälliger Differenzausgleich nach Abs. 3 um 7/6 der Differenz zwischen den Beträgen, die sich aus Abs. 2 Z 1 und 2 ergeben.
-(6) Der Anspruch auf Ergänzungszulage und Differenzausgleich nach Abs. 1 erlischt, wenn die Höhe des jeweiligen Monatsbezuges (mit Ausnahme der Kinderzulage) samt Nebengebühren gemäß den §§ 18, 19a, 19b und Art. XII der 47. GehG-Novelle, Vergütungen und Abgeltungen, die dem Beamten in der neuen Verwendung gebühren, die Höhe des Betrages erreicht, der dem Monatsbezug (mit Ausnahme der Kinderzulage) samt Vergütungen und Nebengebühren gemäß Abs. 2 Z 1 und Abs. 3 Z 1, auf die der Beamte vor seiner Überstellung Anspruch gehabt hat, entspricht.
+(6) Der Anspruch auf Ergänzungszulage und Differenzausgleich nach Abs. 1 erlischt, wenn die Höhe des jeweiligen Monatsbezuges samt Nebengebühren gemäß den §§ 18, 19a, 19b und Art. XII der 47. GehG-Novelle, Vergütungen und Abgeltungen, die dem Beamten in der neuen Verwendung gebühren, die Höhe des Betrages erreicht, der dem Monatsbezug samt Vergütungen und Nebengebühren gemäß Abs. 2 Z 1 und Abs. 3 Z 1, auf die der Beamte vor seiner Überstellung Anspruch gehabt hat, entspricht.
 (7) § 83a ist auf Beamte, die gemäß Abs. 1 von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden sind, im Falle ihrer Versetzung in den Ruhestand wegen dauernder Dienstunfähigkeit mit der Maßgabe weiter anzuwenden, dass die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit spätestens mit dem Tag vor der Wirksamkeit der Überstellung endet.
 
 ## § 113h
