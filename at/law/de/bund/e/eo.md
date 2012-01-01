@@ -2987,10 +2987,10 @@ Die Bestimmungen der §§. 283 bis 287 haben für die Verwendung des Erlöses si
 § 289. Gegen Beschlüsse, durch die die Verwahrung bewilligt wird, ist kein Rekurs zulässig.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR40041588","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 290","id":"NOR40134794","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
-Zweite Abtheilung.
-Exekution auf Geldforderungen.
+**Zweite Abtheilung.**
+**Exekution auf Geldforderungen.**
 **Unpfändbare Forderungen.**
 § 290. (1) Unpfändbar sind Forderungen auf folgende Leistungen:
 - 1. Aufwandsentschädigungen, soweit sie den in Ausübung der Berufstätigkeit tatsächlich erwachsenden Mehraufwand abgelten, insbesondere für auswärtige Arbeiten, für Arbeitsmaterial und Arbeitsgerät, das vom Arbeitnehmer selbst beigestellt wird, sowie für Kauf und Reinigen typischer Arbeitskleidung;
@@ -3002,10 +3002,9 @@ Exekution auf Geldforderungen.
 - 7. Leistungen aus dem Unterstützungsfonds und besondere Unterstützungen nach den Sozialversicherungsgesetzen;
 - 8. gesetzliche Beihilfen zur Zahlung des Mietzinses oder zur Deckung des sonstigen Wohnungsaufwands;
 - 9. gesetzliche Familienbeihilfe einschließlich Mehrkindzuschlag und Schulfahrtbeihilfe sowie die nach den jeweils geltenden einkommensteuerrechtlichen Bestimmungen zur Abgeltung gesetzlicher Unterhaltsverpflichtungen gegenüber Kindern auszuzahlenden Absetzbeträge;
-- 10. gesetzliche Leistungen, die aus Anlaß der Geburt eines Kindes zu gewähren sind, soweit sie nicht unter § 290a Abs. 1 Z 6 fallen, insbesondere das Kinderbetreuungsgeld, das Karenzurlaubsgeld, die Karenzurlaubshilfe, die Teilzeitbeihilfe, die Sondernotstandshilfe und das Sonderkarenzurlaubsgeld sowie die Geburtenbeihilfe und die Sonderzahlung zur Geburtenbeihilfe;
+- 10. gesetzliche Leistungen, die aus Anlass der Geburt eines Kindes zu gewähren sind, soweit sie nicht unter § 290a Abs. 1 Z 6 fallen, insbesondere das pauschale Kinderbetreuungsgeld und die Beihilfe zum pauschalen Kinderbetreuungsgeld;
 - 11. Beihilfen und Stipendien, die Schülern und Studenten gewährt werden;
-- 12. (Anm.: aufgehoben durch BGBl. Nr. 624/1994)
-- 13. (Anm.: aufgehoben durch BGBl. Nr. 624/1994)
+(Anm.: Z 12 und 13 aufgehoben durch BGBl. Nr. 624/1994)
 - 14. Leistungen nach dem Kriegsopferversorgungsgesetz und dem Opferfürsorgegesetz;
 - 15. Leistungen der Tuberkulosehilfe, soweit es sich nicht um regelmäßige Geldbeihilfen handelt;
 - 16. Ansprüche auf die Arbeitsvergütung nach dem Strafvollzugsgesetz und daraus herrührende Beträge während der Haft, soweit sie nicht unter § 291d fallen.
@@ -3013,7 +3012,7 @@ Exekution auf Geldforderungen.
 (3) Die Unpfändbarkeit von Renten und Beihilfen nach Abs. 1 Z 14 gilt nicht bei einer Exekution wegen einer Forderung nach § 291b Abs. 1 Z 1.
 
 ## § 290a
-<!-- {"label":"§ 290a","id":"NOR40099726","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 290a","id":"NOR40134795","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Beschränkt pfändbare Forderungen**
 § 290a. (1) Forderungen auf folgende Leistungen dürfen nur nach Maßgabe des § 291a oder des § 291b gepfändet werden:
@@ -3028,7 +3027,7 @@ Exekution auf Geldforderungen.
   - d) Übergangsgeld,
   - e) Familien- und Taggeld,
   - f) Krankengeld;
-- 6. Leistungen der gesetzlichen Sozialversicherung aus dem Versicherungsfall der Mutterschaft, insbesondere das Wochengeld aus der Krankenversicherung und nach dem Betriebshilfegesetz sowie die Sonderunterstützung nach dem Mutterschutzgesetz;
+- 6. Leistungen der gesetzlichen Sozialversicherung aus dem Versicherungsfall der Mutterschaft, insbesondere das Wochengeld und die Betriebshilfe, sowie das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens nach dem Kinderbetreuungsgeldgesetz;
 - 7. Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, wie das Arbeitslosengeld, die Notstandshilfe, die Überbrückungshilfe und die erweiterte Überbrückungshilfe nach dem Überbrückungshilfegesetz, das Weiterbildungsgeld sowie die Sonderunterstützung nach dem Sonderunterstützungsgesetz;
 - 8. Beihilfen des Arbeitsmarktservice, die zur Deckung des Lebensunterhalts gewährt werden;
 - 9. wiederkehrende Leistungen aus Versicherungsverträgen, wenn diese Verträge zur Versorgung des Versicherungsnehmers oder seiner unterhaltsberechtigten Angehörigen eingegangen sind;
