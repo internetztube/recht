@@ -34,13 +34,14 @@ language_status: "official"
 (4) Der Fonds erbringt einmalige oder wiederkehrende Geldleistungen. Nähere Vorschriften über die Leistungen können in Richtlinien des Fonds erlassen werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40123330","since":"2010-12-15","amended_by":"BGBl. I Nr. 99/2010"} -->
+<!-- {"label":"§ 2a","id":"NOR40134545","since":"2012-01-01","amended_by":"BGBl. I Nr. 128/2011"} -->
 
 § 2a. (1) Der Fonds hat weiters folgende Aufgaben:
 - 1. Die Verwertung der gemäß § 2 Abs. 1 Z 2 des Bundesgesetzes über die Rückgabe von Kunstgegenständen aus den österreichischen Bundesmuseen und Sammlungen, BGBl. I Nr. 181/1998, übereigneten Kunstgegenstände;
 - 2. die Erbringung von Leistungen aus dem Verwertungserlös gem. Z 1 an natürliche Personen, die als Folge von direkt gegen sie gerichteter nationalsozialistischer Verfolgung Schaden an Gesundheit oder Verlust von Freiheit, Vermögen oder Einkommen erlitten haben, sofern sie aus Österreich stammen oder vertrieben wurden oder einen vergleichbaren Bezug zu Österreich haben;
 - 3. die Erbringung von Leistungen aus Geldmitteln gemäß dem Bundesgesetz betreffend Zuwendungen an den Internationalen Fonds für Opfer des Nationalsozialismus, BGBl. I Nr. 182/1998, an Personen im Sinne der Z 2;
-- 4. die Besorgung der administrativen Aufgaben des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich gemäß § 4 des Bundesgesetzes über die Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich, BGBl. I Nr. 99/2010.
+- 4. die Besorgung der administrativen Aufgaben des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich gemäß § 4 des Bundesgesetzes über die Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich, BGBl. I Nr. 99/2010;
+- 5. den Abschluss und die Durchführung von Vereinbarungen gemäß § 2c Abs. 2 und 3.
 (2) Die Mittel gemäß Abs. 1 Z 1 bis 3 können auch für Projekte verwendet werden, die mit Hilfeleistungen und Unterstützungen an Opfer der nationalsozialistischen Verfolgung zusammenhängen, insbesondere solche Projekte, die der Hilfe an durch nationalsozialistische Verfolgung schwer betroffene Gemeinschaften dienen.
 (3) Die Mittel gemäß Abs. 1 Z 1 bis 3 sind nicht für Leistungen zu verwenden, die bereits gemäß § 2 erbracht werden.
 (4) Die Mittel gemäß Abs. 1 Z 4 sind im Rahmen eines eigenen Verrechnungskreises zu verwalten.
@@ -65,9 +66,18 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 (8) Ist der Leistungsberechtigte am oder nach dem 24. Oktober 2000 verstorben, treten an seine Stelle die Erben nach dem jeweiligen nationalen Recht.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40016478","since":"2001-02-23","amended_by":"BGBl. I Nr. 11/2001"} -->
+<!-- {"label":"§ 2c","id":"NOR40134548","since":"2012-01-01","amended_by":"BGBl. I Nr. 128/2011"} -->
 
-§ 2c. Der Fonds kann von jedem Rechtsträger Zuwendungen zur Gewährung von Leistungen an Opfer des Nationalsozialismus und Unterstützung von Projekten entgegennehmen und zu diesem Zweck Verträge abschließen, in denen insbesondere die Art der Leistungen und Projekte zu regeln sind.
+§ 2c. (1) Unbeschadet der Zuwendungen gemäß § 7 wendet der Bund dem Fonds einen Betrag von 6 Millionen Euro für die Renovierung und Instandhaltung der Gedenkstätte Auschwitz-Birkenau zu. Dieser Betrag ist für die Dotierung der Stiftung Auschwitz-Birkenau und für die Sanierung des Pavillons der Gedenkstätte, in dem sich die österreichische Dauerausstellung befindet, zu verwenden.
+(2) Der Fonds schließt mit der Stiftung Auschwitz-Birkenau eine Dotierungsvereinbarung, die insbesondere die Teilbeträge und Termine der Dotierung unter Bedachtnahme auf die Kosten der Sanierung des in Abs. 1 genannten Pavillons, die mit der Österreichischen Bundesfinanzierungsagentur GmbH abzustimmenden Grundsätze der Veranlagung der Gelder und eine angemessene Vertretung Österreichs in den Gremien der Stiftung regelt.
+(3) Der Fonds schließt Vereinbarungen über die Sanierung des in Abs. 1 genannten Pavillons, die insbesondere angemessene Kontrollrechte des Fonds im Rahmen der Sanierung regeln.
+(4) Der Bund leistet dem Fonds die zur Erfüllung der Aufgaben gemäß Abs. 1 erforderliche administrative Unterstützung.
+(5) Die Zuwendung des Bundes an den Fonds gemäß Abs. 1 erfolgt in Teilbeträgen entsprechend dem tatsächlichen Bedarf; sie ist vom Fonds in einem eigenen Verrechnungskreis zu verwalten.
+
+## § 2d
+<!-- {"label":"§ 2d","id":"NOR40134546","since":"2012-01-01","amended_by":"BGBl. I Nr. 128/2011"} -->
+
+§ 2d. Der Fonds kann von jedem Rechtsträger Zuwendungen zur Gewährung von Leistungen an Opfer des Nationalsozialismus und Unterstützung von Projekten entgegennehmen und zu diesem Zweck Verträge abschließen, in denen insbesondere die Art der Leistungen und Projekte zu regeln sind.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12054520","since":"1995-04-27"} -->
