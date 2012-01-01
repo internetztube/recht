@@ -13,7 +13,7 @@ language_status: "official"
 # Stiftungseingangssteuergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40105885","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40133327","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 § 1. (1) Der Stiftungseingangssteuer nach diesem Bundesgesetz unterliegen unentgeltliche Zuwendungen an eine privatrechtliche Stiftung oder auf damit vergleichbare Vermögensmassen.
 (2) Die Steuerpflicht ist gegeben, wenn
@@ -22,7 +22,7 @@ language_status: "official"
 im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sitz oder den Ort der Geschäftsleitung im Inland haben.
 (3) Steuerschuldner ist der Erwerber. Bei Zuwendungen unter Lebenden ist Steuerschuldner der Zuwendende, wenn der Erwerber weder den Sitz noch den Ort der Geschäftsleitung im Inland hat. Für die Steuer haftet der jeweils andere sowie bei Erwerben von Todes wegen der Nachlass.
 (4) Die Steuerschuld entsteht im Zeitpunkt der Zuwendung.
-(5) Die Steuer ist vom zugewendeten Vermögen nach Abzug von Schulden und Lasten, die in wirtschaftlicher Beziehung zum zugewendeten Vermögen stehen, zu berechnen. Für die Wertermittlung ist der Zeitpunkt des Entstehens der Steuerschuld maßgeblich. Für die Bewertung ist – vorbehaltlich § 3 Abs. 4 – § 19 des Erbschafts- und Schenkungssteuergesetzes 1955 anzuwenden, wobei in den Fällen des § 19 Abs. 2 des Erbschafts- und Schenkungssteuergesetzes 1955 der Abzug von Schulden und Lasten nur bis zur Höhe des dreifachen Einheitswertes oder des nachgewiesenen niedrigeren gemeinen Wertes zulässig ist.
+(5) Die Steuer ist vom zugewendeten Vermögen nach Abzug von Schulden und Lasten, die in wirtschaftlicher Beziehung zum zugewendeten Vermögen stehen, zu berechnen. Für die Wertermittlung ist der Zeitpunkt des Entstehens der Steuerschuld maßgeblich. Die Bewertung richtet sich nach den Vorschriften des Ersten Teiles des Bewertungsgesetzes (Allgemeine Bewertungsvorschriften).
 (6) Steuerfrei bleiben
 - 1. Zuwendungen unter Lebenden von körperlichen beweglichen Sachen und Geldforderungen an
   - - inländische juristische Personen, die gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen,
@@ -33,24 +33,24 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
   - a) von Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Zuwendenden der Steuerabgeltung gemäß § 97 Abs. 1 erster Satz sowie § 97 Abs. 2 erster bis dritter Satz des Einkommensteuergesetzes 1988 in der Fassung des Bundesgesetzes, BGBl. Nr. 12/1993, unterliegen, sowie von vergleichbaren Kapitalvermögen, soweit dessen Erträge im Zeitpunkt des Todes des Zuwendenden der besonderen Einkommensteuer gemäß § 37 Abs. 8 des Einkommensteuergesetzes 1988 unterliegen; dies gilt für Forderungswertpapiere nur dann, wenn sie bei der Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden;
   - b) von Anteilen an in- und ausländischen Kapitalgesellschaften, wenn der Erwerber nachweist, dass der Zuwendende im Zeitpunkt des Entstehens der Steuerschuld unter 1 vH am gesamten Nennkapital der Gesellschaft beteiligt ist;
 - 4. Zuwendungen an Privatstiftungen im Sinne des § 4 Abs. 11 Z 1 Einkommensteuergesetz 1988.
+- 5. Zuwendungen von Grundstücken im Sinne des § 2 des Grunderwerbsteuergesetzes 1987.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40105886","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40133328","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 § 2. (1) Die Steuer beträgt 2,5 vH der Zuwendungen. Davon abweichend beträgt die Steuer 25 vH bei Zuwendungen, wenn
 - a) die Stiftung oder vergleichbare Vermögensmasse nicht mit einer Privatstiftung nach dem Privatstiftungsgesetz oder mit einer unter § 5 Z 6 des Körperschaftsteuergesetzes 1988 fallenden Stiftung vergleichbar ist oder
 - b) sämtliche Dokumente in der jeweils geltenden Fassung, die die innere Organisation der Stiftung oder vergleichbaren Vermögensmasse, die Vermögensverwaltung oder die Vermögensverwendung betreffen (wie insbesondere Stiftungsurkunde, Stiftungszusatzurkunden und damit vergleichbare Unterlagen), nicht spätestens im Zeitpunkt der Fälligkeit der Stiftungseingangssteuer dem zuständigen Finanzamt offen gelegt worden sind oder
 - c) mit dem Ansässigkeitsstaat der Stiftung oder vergleichbaren Vermögensmasse keine umfassende Amts- und Vollstreckungshilfe besteht.
-(2) Die sich nach Abs. 1 ergebende Steuer erhöht sich bei Zuwendungen inländischer Grundstücke im Sinne des § 2 Grunderwerbsteuergesetz 1987 um 3,5 vH des Wertes der durch die Zuwendung erworbenen Grundstücke.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 112/2011)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40099505","since":"2008-06-27"} -->
+<!-- {"label":"§ 3","id":"NOR40133329","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 § 3. (1) Der Steuerschuldner hat die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des zweitfolgenden Monats nach Entstehen der Steuerschuld zu entrichten.
 (2) Der Steuerschuldner hat bis zum Fälligkeitstag eine Steuererklärung elektronisch einzureichen. Ist die elektronische Übermittlung nicht zumutbar, hat die Übermittlung unter Verwendung eines amtlichen Vordruckes zu erfolgen.
 (3) Der Bundesminister für Finanzen kann durch Verordnung das Verfahren und den Inhalt der elektronischen Übermittlung näher regeln.
-(4) Soweit es sich bei dem Vermögen nach § 1 um in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums belegenes land- und forstwirtschaftliches Vermögen, belegenes Grundvermögen oder belegene Betriebsgrundstücke handelt und der Steuerschuldner eine Bewertung nach § 19 Abs. 1 des Erbschafts- und Schenkungssteuergesetzes 1955 der Steuerbemessung nicht zugrunde legen möchte, kann er statt einer Selbstberechnung und –entrichtung nach Abs. 1 den Vorgang dem zuständigen Finanzamt insoweit bloß anzeigen. Im daraufhin vom Finanzamt einzuleitenden Abgabenverfahren hat der betroffene Steuerschuldner die erforderlichen Daten vorzulegen, um eine Bewertung nach § 19 Abs. 2 des Erbschafts- und Schenkungssteuergesetzes 1955 auf das in anderen Mitgliedstaaten belegene Vermögen in angepasster Weise zu ermöglichen.
-(5) Rechtsanwälte und Notare (Parteienvertreter) sind befugt, unter Verwendung des amtlichen Vordrucks gegenüber dem Grundbuchsgericht je Zuwendungsvorgang von inländischen Grundstücken zu erklären, dass Stiftungseingangssteuer entrichtet wird; diesfalls haften sie für die Entrichtung der Abgabe.
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 112/2011)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40099506","since":"2008-06-27"} -->
