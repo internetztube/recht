@@ -192,7 +192,7 @@ Die von einem Arbeitnehmer in der Sommerperiode für eine Entschädigung gemäß
 (7) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 tritt mit 1. Jänner 2012 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40108858","since":"2009-08-01","amended_by":"BGBl. I Nr. 90/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40134515","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Übergangsbestimmungen**
-§ 20. In den Jahren 2007 bis 2011 ist zur Deckung des Aufwandes ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik in der Höhe von jeweils 2,5 Mio. € zu leisten. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
+§ 20. In den Jahren 2007 bis 2014 ist zur Deckung des Aufwandes ein jährlicher Beitrag aus der Gebarung Arbeitsmarktpolitik in der Höhe von jeweils 2,5 Mio. € zu leisten. § 12 Abs. 3, 6 und 7 sind während dieser Zeit nicht anzuwenden.
