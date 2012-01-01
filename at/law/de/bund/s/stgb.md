@@ -302,7 +302,7 @@ language_status: "official"
 (3) Im allgemeinen ist die Strafe umso strenger zu bemessen, je größer die Schädigung oder Gefährdung ist, die der Täter verschuldet hat oder die er zwar nicht herbeigeführt, aber auf die sich sein Verschulden erstreckt hat, je mehr Pflichten er durch seine Handlung verletzt, je reiflicher er seine Tat überlegt, je sorgfältiger er sie vorbereitet oder je rücksichtsloser er sie ausgeführt hat und je weniger Vorsicht gegen die Tat hat gebraucht werden können.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12039035","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 33","id":"NOR40134356","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
 
 **Besondere Erschwerungsgründe**
 § 33. Ein Erschwerungsgrund ist es insbesondere, wenn der Täter
@@ -646,7 +646,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40123663","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 64","id":"NOR40134357","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
@@ -1805,17 +1805,17 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (2) Weiß der Täter, daß die Kampfmittel in ein Gebiet gelangen sollen, in dem ein Krieg oder ein bewaffneter Konflikt ausgebrochen ist oder unmittelbar auszubrechen droht, so ist er mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, weiß er aber, daß die Kampfmittel zum Einsatz gelangen sollen, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 177b
-<!-- {"label":"§ 177b","id":"NOR40077300","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 177b","id":"NOR40132522","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
 
 **Unerlaubter Umgang mit Kernmaterial, radioaktiven Stoffen oder Strahleneinrichtungen**
-§ 177b. (1) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Kernmaterial herstellt, bearbeitet, verarbeitet oder sonst verwendet, aufbewahrt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag radioaktive Stoffe oder Strahleneinrichtungen so herstellt, bearbeitet, verarbeitet oder sonst verwendet, aufbewahrt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt, dass dadurch
+§ 177b. (1) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Kernmaterial herstellt, bearbeitet, verarbeitet, verwendet, besitzt, beseitigt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag radioaktive Stoffe oder Strahleneinrichtungen so herstellt, bearbeitet, verarbeitet, verwendet, besitzt, beseitigt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt, dass dadurch
 - 1. eine Gefahr für das Leben oder einer schweren Körperverletzung (§ 84 Abs. 1) eines anderen oder sonst für die Gesundheit oder körperliche Sicherheit einer größeren Zahl von Menschen,
 - 2. eine Gefahr für den Tier- oder Pflanzenbestand in erheblichem Ausmaß,
 - 3. eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft oder
 - 4. ein Beseitigungsaufwand, der 50 000 Euro übersteigt,
 entstehen kann.
-(3) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Kernmaterial oder radioaktive Stoffe herstellt, bearbeitet, verarbeitet oder sonst verwendet, aufbewahrt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt und dadurch die Gefahr herbeiführt, dass Kernmaterial oder radioaktive Stoffe der Herstellung oder Verarbeitung von zur Massenvernichtung geeigneten atomaren Kampfmitteln zugänglich werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Kernmaterial oder radioaktive Stoffe herstellt, bearbeitet, verarbeitet, verwendet, besitzt, beseitigt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt und dadurch die Gefahr herbeiführt, dass Kernmaterial oder radioaktive Stoffe der Herstellung oder Verarbeitung von zur Massenvernichtung geeigneten atomaren Kampfmitteln zugänglich werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist zu bestrafen, wer eine der in Abs. 1 oder Abs. 2 erwähnten Handlungen gewerbsmäßig begeht.
 (4) Wird durch eine der im Abs. 1 oder Abs. 2 erwähnten Handlungen die im § 171 Abs. 1 genannte Gefahr herbeigeführt, der Tier- oder Pflanzenbestand erheblich geschädigt oder eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft bewirkt, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Hat die Tat eine der im § 169 Abs. 3 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
 (5) Der Begriff Kernmaterial bezeichnet Ausgangsmaterial und besonderes spaltbares Material sowie Ausrüstung, Technologie und Material, die dem Sicherheitskontrollsystem nach dem Sicherheitskontrollgesetz 1991, BGBl. Nr. 415/1992, unterliegen. Der Begriff radioaktive Stoffe bezeichnet Stoffe, die ein oder mehrere Radionuklide enthalten, sofern deren Aktivität oder Konzentration nach dem Stand der Technik im Zusammenhang mit dem Strahlenschutz nicht außer Acht gelassen werden kann; Gegenstände, die radioaktive Stoffe enthalten oder an deren Oberfläche sich solche Stoffe befinden, stehen radioaktiven Stoffen gleich. Unter Strahleneinrichtungen sind solche Geräte oder Anlagen zu verstehen, die, ohne radioaktive Stoffe zu enthalten, imstande sind, ionisierende Strahlung auszusenden, und deren Betrieb einer Bewilligungspflicht nach dem Strahlenschutzgesetz, BGBl. Nr. 227/1969 in der jeweils geltenden Fassung, unterliegt.
 
@@ -1825,6 +1825,18 @@ entstehen kann.
 **Fahrlässiger unerlaubter Umgang mit Kernmaterial, radioaktiven Stoffen oder Strahleneinrichtungen**
 § 177c. (1) Wer fahrlässig entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag eine der im § 177b Abs. 1, 2 oder 3 mit Strafe bedrohten Handlungen begeht, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wird durch die Tat die im § 171 Abs. 1 genannte Gefahr herbeigeführt, der Tier- oder Pflanzenbestand erheblich geschädigt oder eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft bewirkt, so ist der Täter mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Hat die Tat eine der im § 170 Abs. 2 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
+
+## § 177d
+<!-- {"label":"§ 177d","id":"NOR40132528","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+
+**Vorsätzlicher unerlaubter Umgang mit Stoffen, die zum Abbau der Ozonschicht beitragen**
+§ 177d. Wer Stoffe, die zum Abbau der Ozonschicht beitragen, entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag herstellt, einführt, ausführt, in Verkehr setzt oder verwendet, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 177e
+<!-- {"label":"§ 177e","id":"NOR40132529","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+
+**Grob fahrlässiger unerlaubter Umgang mit Stoffen, die zum Abbau der Ozonschicht beitragen**
+§ 177e. Wer grob fahrlässig entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag eine der im § 177d mit Strafe bedrohten Handlungen begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 178
 <!-- {"label":"§ 178","id":"NOR12029875","since":"1975-01-01"} -->
@@ -1864,23 +1876,25 @@ entstehen kann, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 § 181a. Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Lärm in einem solchen Ausmaß oder unter solchen Umständen erzeugt, daß die Tat eine nachhaltige und schwere Beeinträchtigung des körperlichen Befindens vieler Menschen nach sich zieht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 181b
-<!-- {"label":"§ 181b","id":"NOR40077304","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 181b","id":"NOR40132523","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
 
 **Vorsätzliches umweltgefährdendes Behandeln und Verbringen von Abfällen**
-§ 181b. (1) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Abfälle so behandelt, lagert oder ablagert, ablässt oder sonst beseitigt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt, dass dadurch
+§ 181b. (1) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Abfälle so sammelt, befördert, verwertet, beseitigt, diese Tätigkeiten betrieblich überwacht oder so kontrolliert, dass dadurch
 - 1. eine Gefahr für das Leben oder einer schweren Körperverletzung (§ 84 Abs. 1) eines anderen oder sonst für die Gesundheit oder körperliche Sicherheit einer größeren Zahl von Menschen,
 - 2. eine Gefahr für den Tier- oder Pflanzenbestand in erheblichem Ausmaß,
 - 3. eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft oder
 - 4. ein Beseitigungsaufwand, der 50 000 Euro übersteigt,
 entstehen kann, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wird durch die Tat der Tier- oder Pflanzenbestand erheblich geschädigt, eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft oder einen Beseitigungsaufwand, der 50 000 Euro übersteigt, bewirkt, so ist der Täter mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Hat die Tat eine der im § 169 Abs. 3 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
+(3) Wer außer dem Fall des Abs. 2 Abfälle entgegen Art. 2 Nummer 35 der Verordnung 1013/2006/EG über die Verbringung von Abfällen in nicht unerheblicher Menge verbringt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 181c
-<!-- {"label":"§ 181c","id":"NOR40077305","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 181c","id":"NOR40132524","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
 
 **Fahrlässiges umweltgefährdendes Behandeln und Verbringen von Abfällen**
 § 181c. (1) Wer fahrlässig entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag eine der im § 181b mit Strafe bedrohten Handlungen begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wird durch die Tat der Tier- oder Pflanzenbestand erheblich geschädigt, eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft oder ein Beseitigungsaufwand, der 50 000 Euro übersteigt, bewirkt, so ist der Täter mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Hat die Tat eine der im § 170 Abs. 2 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
+(3) Wer außer den Fällen der Abs. 1 und 2 grob fahrlässig Abfälle entgegen Art. 2 Nummer 35 der Verordnung 1013/2006/EG über die Verbringung von Abfällen in nicht unerheblicher Menge verbringt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 181d
 <!-- {"label":"§ 181d","id":"NOR40077306","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
@@ -1901,6 +1915,32 @@ entstehen kann, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe b
 § 181e. (1) Wer grob fahrlässig entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag die im § 181d Abs. 1 mit Strafe bedrohte Handlung begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wird durch die Tat der Tier- oder Pflanzenbestand erheblich geschädigt, eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft oder ein Beseitigungsaufwand, der 50 000 Euro übersteigt, bewirkt, so ist der Täter mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Hat die Tat eine der im § 170 Abs. 2 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
 
+## § 181f
+<!-- {"label":"§ 181f","id":"NOR40132530","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+
+**Vorsätzliche Schädigung des Tier- oder Pflanzenbestandes**
+§ 181f. (1) Wer eine erhebliche Menge von Exemplaren einer geschützten wildlebenden Tierart entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag tötet, besitzt oder deren Entwicklungsformen zerstört oder aus der Natur entnimmt oder eine erhebliche Menge von Exemplaren einer geschützten wildlebenden Pflanzenart zerstört, besitzt oder aus der Natur entnimmt und dadurch eine erhebliche Auswirkung auf den Erhaltungszustand der Art bewirkt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Geschützte wildlebende Tierarten sind die in Anhang IV lit. a) der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen oder des Anhangs I der Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten aufgezählten Arten; geschützte wildlebende Pflanzenarten sind die in Anhang IV lit. b) der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen aufgezählten Arten.
+
+## § 181g
+<!-- {"label":"§ 181g","id":"NOR40132531","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+
+**Grob fahrlässige Schädigung des Tier- oder Pflanzenbestandes**
+§ 181g. Wer grob fahrlässig entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag eine der im § 181f mit Strafe bedrohten Handlungen begeht, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 181h
+<!-- {"label":"§ 181h","id":"NOR40132532","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+
+**Vorsätzliche Schädigung von Lebensräumen in geschützten Gebieten**
+§ 181h. (1) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag einen Lebensraum innerhalb eines geschützten Gebiets erheblich schädigt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Lebensraum innerhalb eines geschützten Gebiets ist jeder Lebensraum einer Art, für die ein Gebiet durch Gesetz oder Verordnung zu einem Schutzgebiet gemäß Art. 4 Abs. 2 oder Anhang I der Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten erklärt wurde oder jeder natürliche Lebensraum oder Lebensraum einer Art, für die ein Gebiet durch Gesetz oder Verordnung zu einem besonderen Schutzgebiet gemäß Art. 4 Abs. 4 der Richtlinie 92/43/EWG zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen erklärt wurde.
+
+## § 181i
+<!-- {"label":"§ 181i","id":"NOR40132533","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+
+**Grob fahrlässige Schädigung von Lebensräumen in geschützten Gebieten**
+§ 181i. Wer grob fahrlässig entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag die im § 181h mit Strafe bedrohte Handlung begeht, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
 ## § 182
 <!-- {"label":"§ 182","id":"NOR40077308","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
 
@@ -1918,11 +1958,11 @@ ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagess
 § 183. Wer eine der im § 182 mit Strafe bedrohten Handlungen fahrlässig begeht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 183a
-<!-- {"label":"§ 183a","id":"NOR40077309","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 183a","id":"NOR40132525","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
 
 **Irrtum über Rechtsvorschriften und behördliche Aufträge**
-§ 183a. (1) Hat sich der Täter in den Fällen der §§ 180, 181a, 181b, 181d und 182 mit einer Rechtsvorschrift oder einem behördlichen Auftrag nicht bekannt gemacht, obwohl er seinem Beruf, seiner Beschäftigung oder sonst den Umständen nach dazu verpflichtet gewesen wäre, oder ist ihm ein Irrtum über die Rechtsvorschrift oder den behördlichen Auftrag sonst vorzuwerfen, so ist er, wenn er im übrigen vorsätzlich handelt, gleichwohl nach diesen Bestimmungen zu bestrafen.
-(2) Abs. 1 gilt in den Fällen der §§ 181, 181c und 183 entsprechend, wenn der Täter fahrlässig handelt, im Falle des § 181e, wenn er grob fahrlässig handelt.
+§ 183a. (1) Hat sich der Täter in den Fällen der §§ 180, 181a, 181b, 181d, 181f, 181h und 182 mit einer Rechtsvorschrift oder einem behördlichen Auftrag nicht bekannt gemacht, obwohl er seinem Beruf, seiner Beschäftigung oder sonst den Umständen nach dazu verpflichtet gewesen wäre, oder ist ihm ein Irrtum über die Rechtsvorschrift oder den behördlichen Auftrag sonst vorzuwerfen, so ist er, wenn er im übrigen vorsätzlich handelt, gleichwohl nach diesen Bestimmungen zu bestrafen.
+(2) Abs. 1 gilt in den Fällen der §§ 181, 181c Abs. 1 und 2 und 183 entsprechend, wenn der Täter fahrlässig handelt, in den Fällen der §§ 181c Abs. 3, 181e, 181g und 181i, wenn er grob fahrlässig handelt.
 
 ## § 183b
 <!-- {"label":"§ 183b","id":"NOR12029732","since":"1989-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -2188,7 +2228,7 @@ unter Ausnützung seiner Stellung dieser Person gegenüber eine geschlechtliche 
 § 215. Wer eine Person der Prostitution zuführt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 215a
-<!-- {"label":"§ 215a","id":"NOR40077312","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 215a","id":"NOR40134358","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
 
 **Förderung der Prostitution und pornographischer Darbietungen Minderjähriger**
 § 215a. (1) Wer eine minderjährige Person, mag sie auch bereits der Prostitution nachgehen, zur Ausübung der Prostitution oder zur Mitwirkung an einer pornographischen Darbietung anwirbt oder einem anderen zu einem solchen Zweck anbietet oder vermittelt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer eine minderjährige Person, die der Prostitution nachgeht oder an einer pornographischen Darbietung mitwirkt, ausnützt, um sich oder einem anderen einen Vermögensvorteil zuzuwenden.
@@ -2773,7 +2813,7 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 2
 (3) Eine terroristische Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern dieser Vereinigung eine oder mehrere terroristische Straftaten (§ 278c) ausgeführt werden oder Terrorismusfinanzierung (§ 278d) betrieben wird.
 
 ## § 278c
-<!-- {"label":"§ 278c","id":"NOR40033829","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 278c","id":"NOR40132526","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
 
 **Terroristische Straftaten**
 § 278c. (1) Terroristische Straftaten sind
@@ -2785,7 +2825,8 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 2
 - 6. schwere Sachbeschädigung (§ 126) und Datenbeschädigung (§ 126a), wenn dadurch eine Gefahr für das Leben eines anderen oder für fremdes Eigentum in großem Ausmaß entstehen kann,
 - 7. vorsätzliche Gemeingefährdungsdelikte (§§ 169, 171, 173, 175, 176, 177a, 177b, 178) oder vorsätzliche Beeinträchtigung der Umwelt (§ 180),
 - 8. Luftpiraterie (§ 185),
-- 9. vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186) oder
+- 9. vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186),
+- 9a. Aufforderung zu terroristischen Straftaten und Gutheißung terroristischer Straftaten (§ 282a) oder
 - 10. eine nach § 50 des Waffengesetzes 1996 oder § 7 des Kriegsmaterialgesetzes strafbare Handlung,
 wenn die Tat geeignet ist, eine schwere oder längere Zeit anhaltende Störung des öffentlichen Lebens oder eine schwere Schädigung des Wirtschaftslebens herbeizuführen, und mit dem Vorsatz begangen wird, die Bevölkerung auf schwerwiegende Weise einzuschüchtern, öffentliche Stellen oder eine internationale Organisation zu einer Handlung, Duldung oder Unterlassung zu nötigen oder die politischen, verfassungsrechtlichen, wirtschaftlichen oder sozialen Grundstrukturen eines Staates oder einer internationalen Organisation ernsthaft zu erschüttern oder zu zerstören.
 (2) Wer eine terroristische Straftat im Sinne des Abs. 1 begeht, ist nach dem auf die dort genannte Tat anwendbaren Gesetz zu bestrafen, wobei das Höchstmaß der jeweils angedrohten Strafe um die Hälfte, höchstens jedoch auf zwanzig Jahre, hinaufgesetzt wird.
@@ -2814,6 +2855,13 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 § 278e. (1) Wer eine andere Person in der Herstellung oder im Gebrauch von Sprengstoff, Schuss- oder sonstigen Waffen oder schädlichen oder gefährlichen Stoffen oder in einer anderen ebenso schädlichen oder gefährlichen spezifisch zur Begehung einer terroristischen Straftat nach § 278c Abs. 1 Z 1 bis 9 oder 10 geeigneten Methode oder einem solchen Verfahren zum Zweck der Begehung einer solchen terroristischen Straftat unterweist, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen, wenn er weiß, dass die vermittelten Fähigkeiten für diesen Zweck eingesetzt werden sollen.
 (2) Wer sich in der Herstellung oder im Gebrauch von Sprengstoff, Schuss- oder sonstigen Waffen oder schädlichen oder gefährlichen Stoffen oder in einer anderen ebenso schädlichen oder gefährlichen spezifisch zur Begehung einer terroristischen Straftat nach § 278c Abs. 1 Z 1 bis 9 oder 10 geeigneten Methode oder einem solchen Verfahren unterweisen lässt, um eine solche terroristische Straftat unter Einsatz der erworbenen Fähigkeiten zu begehen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die beabsichtigte Tat androht.
 
+## § 278f
+<!-- {"label":"§ 278f","id":"NOR40132534","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+
+**Anleitung zur Begehung einer terroristischen Straftat**
+§ 278f. (1) Wer ein Medienwerk, das nach seinem Inhalt dazu bestimmt ist, zur Begehung einer terroristischen Straftat (§ 278c Abs. 1 Z 1 bis 9 oder 10) mit den im § 278e genannten Mitteln anzuleiten, oder solche Informationen im Internet in einer Art anbietet oder einer anderen Person zugänglich macht, um zur Begehung einer terroristischen Straftat aufzureizen, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer sich ein Medienwerk im Sinne des Abs. 1 oder solche Informationen aus dem Internet verschafft, um eine terroristische Straftat (§ 278c Abs. 1 Z 1 bis 9 oder 10) zu begehen.
+
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12029828","since":"1975-01-01"} -->
 
@@ -2841,12 +2889,19 @@ verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren 
 § 282. (1) Wer in einem Druckwerk, im Rundfunk oder sonst auf eine Weise, daß es einer breiten Öffentlichkeit zugänglich wird, zu einer mit Strafe bedrohten Handlung auffordert, ist, wenn er nicht als an dieser Handlung Beteiligter (§ 12) mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer auf die im Abs. 1 bezeichnete Weise eine vorsätzlich begangene, mit einer ein Jahr übersteigenden Freiheitsstrafe bedrohte Handlung in einer Art gutheißt, die geeignet ist, das allgemeine Rechtsempfinden zu empören oder zur Begehung einer solchen Handlung aufzureizen.
 
+## § 282a
+<!-- {"label":"§ 282a","id":"NOR40132535","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+
+**Aufforderung zu terroristischen Straftaten und Gutheißung terroristischer Straftaten**
+§ 282a. (1) Wer in einem Druckwerk, im Rundfunk oder in einem anderen Medium oder sonst öffentlich auf eine Weise, dass es vielen Menschen zugänglich wird, zur Begehung einer terroristischen Straftat (§ 278c Abs. 1 Z 1 bis 9 oder 10) auffordert, ist, wenn er nicht als an dieser Handlung Beteiligter (§ 12) mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer auf die im Abs. 1 bezeichnete Weise eine terroristische Straftat (§ 278c Abs. 1 Z 1 bis 9 oder 10) in einer Art gutheißt, die geeignet ist, die Gefahr der Begehung einer oder mehrerer solcher Straftaten herbeizuführen.
+
 ## § 283
-<!-- {"label":"§ 283","id":"NOR12039063","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 283","id":"NOR40132527","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
 
 **Verhetzung**
-§ 283. (1) Wer öffentlich auf eine Weise, die geeignet ist, die öffentliche Ordnung zu gefährden, zu einer feindseligen Handlung gegen eine im Inland bestehende Kirche oder Religionsgesellschaft oder gegen eine durch ihre Zugehörigkeit zu einer solchen Kirche oder Religionsgesellschaft, zu einer Rasse, zu einem Volk, einem Volksstamm oder einem Staat bestimmte Gruppe auffordert oder aufreizt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer öffentlich gegen eine der im Abs. 1 bezeichneten Gruppen hetzt oder sie in einer die Menschenwürde verletzenden Weise beschimpft oder verächtlich zu machen sucht.
+§ 283. (1) Wer öffentlich auf eine Weise, die geeignet ist, die öffentliche Ordnung zu gefährden, oder wer für eine breite Öffentlichkeit wahrnehmbar zu Gewalt gegen eine Kirche oder Religionsgesellschaft oder eine andere nach den Kriterien der Rasse, der Hautfarbe, der Sprache, der Religion oder Weltanschauung, der Staatsangehörigkeit, der Abstammung oder nationalen oder ethnischen Herkunft, des Geschlechts, einer Behinderung, des Alters oder der sexuellen Ausrichtung definierte Gruppe von Personen oder gegen ein Mitglied einer solchen Gruppe ausdrücklich wegen dessen Zugehörigkeit zu dieser Gruppe auffordert oder aufreizt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer für eine breite Öffentlichkeit wahrnehmbar gegen eine in Abs. 1 bezeichnete Gruppe hetzt oder sie in einer die Menschenwürde verletzenden Weise beschimpft und dadurch verächtlich zu machen sucht.
 
 ## § 284
 <!-- {"label":"§ 284","id":"NOR12029833","since":"1975-01-01"} -->
@@ -3217,13 +3272,12 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 (2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40093666","since":"2008-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40132536","since":"2012-01-01"} -->
 
-**Artikel III**
-**Ermittlungsbefugnisse der Finanzstraf- und Abgabenbehörden und ihrer Organe zur Verfolgung des Sozialbetruges**
-**(Anm.: aus BGBl. I Nr. 152/2004, zu den §§ 88, 121, 153c bis 153e und 167, BGBl. Nr. 60/1974)**
-(1) Die Staatsanwaltschaft kann bei der Verfolgung von Straftaten nach den §§ 153c bis 153e StGB die Hilfe der Finanzstraf- und Abgabenbehörden und ihrer Organe in Anspruch nehmen. Ermittlungen der Kriminalpolizei darf die Staatsanwaltschaft in diesen Fällen nur anordnen, wenn die Finanzstraf- und Abgabenbehörden oder ihre Organe nicht rechtzeitig zu erreichen sind. Sie kann sich aber der Kriminalpolizei stets bedienen, wenn der aufzuklärende Sozialbetrug zugleich auch den Tatbestand einer anderen mit gerichtlicher Strafe bedrohten Handlung erfüllt, die kein Finanzvergehen ist.
-(2) Die im Abs. 1 genannten Behörden und Organe der Bundesfinanzverwaltung haben zur Aufklärung der in Abs. 1 erwähnten Straftaten nur im Umfang einer darauf gerichteten Anordnung der Staatsanwaltschaft tätig zu werden oder soweit im Rahmen einer Maßnahme gemäß §§ 86, 89 EStG auf Grund bestimmter Tatsachen anzunehmen ist, der Beschuldigte habe eine solche Straftat begangen. In diesem Umfang werden sie im Dienste der Strafrechtspflege (Art. 10 Abs. 1 Z 6 B-VG) tätig und haben die in der Strafprozessordnung der Kriminalpolizei zukommenden Aufgaben und Befugnisse unter sinngemäßer Geltung des § 196 Abs. 4 FinStrG wahrzunehmen.
+**Artikel 3**
+**Umsetzung von Richtlinien der europäischen Union**
+**(Anm.: aus BGBl. I Nr. 103/2011, zu den §§ 177b, 177d, 177e, 181b, 181c, 181f, 181g, 181h, 181i und 183a, BGBl. Nr. 60/1974)**
+Artikel 1 Z 2 bis 10 dieses Bundesgesetzes dient der Umsetzung der Richtlinie 2008/99/EG über den Schutz der Umwelt durch das Strafrecht, ABl. L 328 vom 6.12.2008, S. 28.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40110135","since":"2009-08-19"} -->

@@ -269,7 +269,7 @@ language_status: "official"
 (2) Soweit sich die Zuständigkeit der Gerichte nach der Höhe der angedrohten Freiheitsstrafe richtet, sind die Beschränkung der Strafbemessung durch § 287 Abs. 1 letzter Satz StGB und die Möglichkeit einer Überschreitung des Höchstmaßes der Strafe nach § 313 StGB bei der Bestimmung der sachlichen Zuständigkeit zu berücksichtigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40110147","since":"2009-09-01","amended_by":"BGBl. I Nr. 98/2009"} -->
+<!-- {"label":"§ 30","id":"NOR40132518","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
 
 **Bezirksgericht**
 § 30. (1) Dem Bezirksgericht obliegt das Hauptverfahren wegen Straftaten, die nur mit einer Geldstrafe oder mit einer Geldstrafe und einer ein Jahr nicht übersteigenden Freiheitsstrafe oder nur mit einer solchen Freiheitsstrafe bedroht sind, mit Ausnahme
@@ -279,9 +279,14 @@ language_status: "official"
 - 3a. des Vergehens der Geschenkannahme durch Machthaber (§ 153a StGB),
 - 4. des Vergehens der grob fahrlässigen Beeinträchtigung von Gläubigerinteressen (§ 159 StGB),
 - 5. des Vergehens des fahrlässigen unerlaubten Umganges mit Kernmaterial, radioaktiven Stoffen oder Strahleneinrichtungen (§ 177c StGB),
+- 5a. des Vergehens des vorsätzlichen unerlaubten Umgangs mit Stoffen, die zum Abbau der Ozonschicht beitragen (§ 177d StGB),
+- 5b. des Vergehens des grob fahrlässigen unerlaubten Umgangs mit Stoffen, die zum Abbau der Ozonschicht beitragen (§ 177e StGB),
 - 6. des Vergehens der fahrlässigen Beeinträchtigung der Umwelt (§ 181 StGB),
+- 6a. des Vergehens des vorsätzlichen umweltgefährdenden Behandelns und Verbringens von Abfällen (§ 181b Abs. 3 StGB),
 - 7. des Vergehens des fahrlässigen umweltgefährdenden Behandelns von Abfällen (§ 181c StGB),
 - 8. des Vergehens des grob fahrlässigen umweltgefährdenden Betreibens von Anlagen (§ 181e StGB),
+- 8a. des Vergehens der grob fahrlässigen Schädigung des Tier- oder Pflanzenbestandes (§ 181g StGB),
+- 8b. des Vergehens der grob fahrlässigen Schädigung von Lebensräumen in geschützten Gebieten (§ 181i StGB)
 - 9. des Vergehens der pornographischen Darstellung Minderjähriger (§ 207a Abs. 3 1. Fall und 3a StGB) und
 - 10. der Vergehen, für die auf Grund besonderer Bestimmungen das Landesgericht zuständig ist.
 (2) Das Bezirksgericht entscheidet durch Einzelrichter.
@@ -1328,7 +1333,7 @@ erforderlich scheint.
 (3) In jedem Fall ist dem Betroffenen sogleich oder längstens binnen 24 Stunden eine Bestätigung über die Durchsuchung und deren Ergebnis sowie gegebenenfalls die Anordnung der Staatsanwaltschaft samt gerichtlicher Entscheidung auszufolgen oder zuzustellen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40050582","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 123","id":"NOR40132519","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
 
 **Körperliche Untersuchung**
 § 123. (1) Eine körperliche Untersuchung ist zulässig, wenn
@@ -1338,7 +1343,9 @@ erforderlich scheint.
 (2) Eine körperliche Untersuchung nach Abs. 1 Z 1 ist auch an Personen zulässig, die einem durch bestimmte Merkmale individualisierbaren Personenkreis angehören, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass sich der Täter in diesem Personenkreis befindet und die Aufklärung einer mit mehr als fünf Jahren Freiheitsstrafe bedrohten Straftat oder eines Verbrechens nach dem 10. Abschnitt des Strafgesetzbuches andernfalls wesentlich erschwert wäre.
 (3) Eine körperliche Untersuchung ist von der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen. Bei Gefahr im Verzug kann die Untersuchung auch auf Grund einer Anordnung der Staatsanwaltschaft durchgeführt werden, doch hat die Staatsanwaltschaft in diesem Fall unverzüglich die gerichtliche Bewilligung einzuholen. Wird diese nicht erteilt, so hat die Staatsanwaltschaft die Anordnung sofort zu widerrufen und das Ergebnis der körperlichen Untersuchung vernichten zu lassen. Einen Mundhöhlenabstrich kann die Kriminalpolizei jedoch von sich aus abnehmen.
 (4) Operative Eingriffe und alle Eingriffe, die eine Gesundheitsschädigung von mehr als dreitägiger Dauer bewirken könnten, sind unzulässig. Andere Eingriffe dürfen vorgenommen werden, wenn die zu untersuchende Person nach vorheriger Aufklärung über die möglichen Folgen ausdrücklich zustimmt. Ohne Einwilligung des Betroffenen darf eine Blutabnahme oder ein vergleichbar geringfügiger Eingriff, bei dem der Eintritt von anderen als bloß unbedeutenden Folgen ausgeschlossen ist, vorgenommen werden, wenn
-- 1. die Person im Verdacht steht, durch Ausübung einer gefährlichen Tätigkeit in alkoholisiertem oder sonst durch ein berauschendes Mittel beeinträchtigtem Zustand eine Straftat gegen Leib oder Leben begangen zu haben, oder
+- 1. die Person im Verdacht steht,
+  - a) eine Straftat nach § 178 StGB oder
+  - b) eine Straftat gegen Leib und Leben durch Ausübung einer gefährlichen Tätigkeit in alkoholisiertem oder sonst durch ein berauschendes Mittel beeinträchtigtem Zustand begangen zu haben, oder
 - 2. die körperliche Untersuchung des Beschuldigten zur Aufklärung einer mit mehr als fünf Jahren Freiheitsstrafe bedrohten Straftat oder eines Verbrechens nach dem 10. Abschnitt des Strafgesetzbuches erforderlich ist.
 (5) Jede körperliche Untersuchung ist von einem Arzt vorzunehmen; ein Mundhöhlenabstrich kann jedoch auch von einer anderen Person, die für diesen Zweck besonders geschult ist, abgenommen werden. Im Übrigen gelten die Bestimmungen der §§ 121 sowie 122 Abs. 1 letzter Satz und 3 über die Durchsuchung sinngemäß.
 (6) Als Beweismittel dürfen die Ergebnisse einer körperlichen Untersuchung nur verwendet werden, wenn
