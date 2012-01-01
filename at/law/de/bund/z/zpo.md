@@ -882,11 +882,10 @@ Der Lauf einer richterlichen Frist beginnt, sofern nicht bei Festsetzung derselb
 (3) Das Ende einer Frist kann auch durch Angabe eines bestimmten Kalendertages bezeichnet werden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12020259","since":"1898-01-01"} -->
+<!-- {"label":"§ 126","id":"NOR40138482","since":"2012-01-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
-§. 126.
-(1) Der Beginn und Lauf von gesetzlichen und richterlichen Fristen wird durch Sonn- und Feiertage nicht behindert.
-(2) Fällt das Ende einer Frist auf einen Sonntag oder Feiertag, so ist der nächste Werktag als letzter Tag der Frist anzusehen.
+§ 126. (1) Der Beginn und Lauf von gesetzlichen und richterlichen Fristen werden durch Samstage, Sonntage, Feiertage oder den Karfreitag nicht behindert.
+(2) Fällt das Ende einer Frist auf einen Samstag, Sonntag, Feiertag oder Karfreitag, so ist der nächste Tag, der nicht einer der vorgenannten Tage ist, als letzter Tag der Frist anzusehen.
 
 ## § 128
 <!-- {"label":"§ 128","id":"NOR12020261","since":"1898-01-01"} -->
