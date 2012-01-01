@@ -281,6 +281,105 @@ language_status: "official"
 | 13. | Mitarbeit bei Audits |
 | 14. | Fachgerechte Moderation von Besprechungen und Präsentation von Arbeitsergebnissen unter Anwendung von Präsentationshilfen (wie Flipchart, Folien, Präsentationsprogramme) |
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40119209","since":"2012-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Gliederung**
+§4.(1)Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2)Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Wirtschaftsrechnen und Fachzeichnen.
+(3)Die theoretische Prüfung entfällt, wenn der Kandidat die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4)Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40119210","since":"2012-01-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§5.(1)Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2)Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3)Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
+(4)Die schriftlichen Arbeiten des/der Prüfungskandidaten/in sind entsprechend zu kennzeichnen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40119211","since":"2012-01-01"} -->
+
+**Fachkunde**
+§6.(1)Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
+- 1. Werkstoffe,
+- 2. Roh- und Hilfsstoffe,
+- 3. Werkzeuge, Geräte und Maschinen,
+- 4. Fertigungstechniken,
+- 5. Arbeitsverfahren.
+(2)Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40119212","since":"2012-01-01"} -->
+
+**Wirtschaftsrechnen**
+§7.(1)Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
+- 1. Längen- und Flächenberechnung,
+- 2. Prozent- und Proportionsberechnung,
+- 3. Materialbedarfsberechnung,
+- 4. einfache Kalkulation.
+(2)Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
+(3)Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40119213","since":"2012-01-01"} -->
+
+**Fachzeichnen**
+§8.(1)Die Prüfung hat das Zeichnen eines einfachen Schnittes nach Angabe zu umfassen.
+(2)Die Aufgabe ist so zu stellen, dass sie in 60 Minuten durchgeführt werden kann. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40119214","since":"2012-01-01"} -->
+
+**Praktische Prüfung**
+**Prüfarbeit**
+§9.(1)Die Prüfarbeit basiert auf der Erledigung eines betrieblichen Arbeitsauftrages.
+(2)Der Arbeitsauftrag umfasst Kenntnisse und Fertigkeiten, die während der Ausbildung gemäß den im Lehrvertrag vereinbarten Modulen vermittelt wurden. Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+(3)Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und des absolvierten Hauptmoduls eine Prüfarbeit zu stellen, die in der Regel in sechs Stunden durchgeführt werden kann. Sofern ein weiteres Hauptmodul oder ein Spezialmodul vermittelt wurde, ist der Prüfarbeit eine Dauer von acht Stunden zu Grunde zu legen. Die verlängerte Prüfungszeit umfasst eine erweiterte Aufgabenstellung gemäß Abs.4 oder 5.
+(4)Die erweiterte Aufgabenstellung gemäß Abs.3 während der verlängerten Prüfungszeit bei Absolvierung eines weiteren Hauptmoduls umfasst folgende Aufgabe:
+- 1. Einen betrieblichen Arbeitsauftrag welcher Kenntnisse und Fertigkeiten umfasst, die während der Ausbildung im weiteren Hauptmodul vermittelt wurden. Dieser Arbeitsauftrag kann in den Arbeitsauftrag des ersten Hauptmoduls integriert werden bzw. diesen ergänzen. Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+(5)Die erweiterte Aufgabenstellung gemäß Abs.3 während der verlängerten Prüfungszeit bei Absolvierung eines Spezialmoduls umfasst eine der folgenden Aufgaben:
+- 1. Einen betrieblichen Arbeitsauftrag welcher Kenntnisse und Fertigkeiten umfasst, die während der Ausbildung im Spezialmodul vermittelt wurden. Dieser Arbeitsauftrag kann in den Arbeitsauftrag des Hauptmoduls integriert werden bzw. diesen ergänzen. Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
+- 2. Eine schriftliche Bearbeitung von Aufgabenstellungen welche Kenntnisse umfassen die während der Ausbildung im Spezialmodul vermittelt wurden. Für die Bearbeitung der Aufgabenstellung erhält der Kandidat von der Prüfungskommission Unterlagen zur Verfügung gestellt. Auf Basis dieser Unterlagen hat er seine Aufgabenlösung zu entwickeln, die er schriftlich zu dokumentieren hat.
+(6)Die Prüfarbeit ist nach sieben Stunden, sofern ein weiteres Hauptmodul oder ein Spezialmodul vermittelt wurden, nach neun Stunden zu beenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40119215","since":"2012-01-01"} -->
+
+**Fachgespräch**
+§10.(1)Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2)Beim Fachgespräch hat die Prüfungskommission dem/der Prüfungskandidaten/in Themenstellungen aus der betrieblichen Praxis gemäß den im Lehrvertrag vereinbarten Modulen erworbenen Kenntnissen und Fertigkeiten vorzugeben. Der/die Prüfungskandidat/in hat geeignete Lösungsvorschläge zu entwickeln. Zur Unterstützung können dafür Materialproben, Werkzeuge und sonstige Demonstrationsobjekte herangezogen werden. Themenstellungen zu einschlägigen Sicherheitsvorschriften, Schutzmaßnahmen und Maßnahmen zur Unfallverhütung sind mit einzubeziehen.
+(3)Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 20 Minuten, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder ein Spezialmodul 30 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40119216","since":"2012-01-01"} -->
+
+**Wiederholungsprüfung**
+§11.(1)Die Lehrabschlussprüfung kann wiederholt werden.
+(2)Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
+(3)Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40119217","since":"2012-01-01"} -->
+
+**Zusatzprüfung**
+§12.Nach erfolgreich abgelegter Lehrabschlussprüfung in zumindest einem Hauptmodul des Lehrberufs Bekleidungsgestaltung oder erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Damenkleidermacher, Herrenkleidermacher, Wäschewarenerzeuger, Modist, Kappenmacher/in, Hutmacher, Kürschner/Kürschnerin oder Säckler/in (Lederbekleidungserzeuger) kann eine Zusatzprüfung gemäß §27 Abs.1 des BAG in einem Hauptmodul und/oder Spezialmodul des Lehrberufs Bekleidungsgestaltung abgelegt werden. Die Zusatzprüfung in einem Hauptmodul hat sich in diesem Fall auf die Gegenstände Prüfarbeit und Fachgespräch, in einem Spezialmodul auf die Gegenstände Prüfarbeit eingeschränkt auf die erweiterte Aufgabenstellung und Fachgespräch zu erstrecken. Für diese Zusatzprüfungen gelten §§9, 10 und 11 sinngemäß.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40119218","since":"2012-01-01"} -->
+
+**Übergangsbestimmungen**
+§13.Personen, die die Lehrabschlussprüfung in den folgenden Lehrberufen abgelegt haben, sind auf Grund des §24 Abs.5 des BAG unmittelbar zur Führung der nachfolgenden Bezeichnung berechtigt:
+- 1. Damenkleidermacher: Bekleidungsgestaltung - Hauptmodul Damenbekleidung
+- 2. Herrenkleidermacher: Bekleidungsgestaltung - Hauptmodul Herrenbekleidung
+- 3. Wäschewarenerzeuger: Bekleidungsgestaltung - Hauptmodul Wäschewarenerzeugung
+- 4. Modist, Kappenmacher oder Hutmacher: Bekleidungsgestaltung - Hauptmodul Modist/in und Hutmacher/in
+- 5. Kürschner oder Säckler (Lederbekleidungserzeuger): Bekleidungsgestaltung - Hauptmodul Kürschner/in und Säckler/in
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40119219","since":"2010-06-26"} -->
 
