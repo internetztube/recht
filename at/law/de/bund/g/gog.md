@@ -245,12 +245,13 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 § 28a. Die Gültigkeit von Amtshandlungen wird durch einen Verstoß gegen die Geschäftsverteilung nicht beeinträchtigt; § 260 Abs. 4 der Zivilprozeßordnung, RGBl. Nr. 113/1895, sowie die §§ 281 Abs. 1 Z 1 und 345 Abs. 1 Z 1 der Strafprozeßordnung 1975, BGBl. Nr. 631, bleiben unberührt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12014779","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 29","id":"NOR40134431","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
 
 § 29. (1) Der Bundesminister für Justiz kann die Abhaltung regelmäßiger Gerichtstage zur Vornahme gerichtlicher Geschäfte außerhalb des Gerichtssitzes anordnen, wobei er den Gerichtstagsort, den Gerichtstagsbereich, die Anzahl der Gerichtstage und die Arbeitstage, an denen die Gerichtstage abzuhalten sind, unter Bedachtnahme auf den jeweiligen Bedarf festzusetzen hat. Diese Anordnung ist im „Amtsblatt der österreichischen Justizverwaltung“ kundzumachen.
 (2) Die genaue Zeit, während der die regelmäßigen Gerichtstage abzuhalten sind, ist vom Präsidenten des Oberlandesgerichtes zu bestimmen; sie ist vor Ablauf des Geschäftsverteilungsjahres für das nächstfolgende Geschäftsverteilungsjahr an der Gerichtstafel des Bezirksgerichtes zu verlautbaren und außerdem in allen Gemeinden des Gerichtstagsbereiches in ortsüblicher Weise kundzumachen.
 (3) Der Gerichtstagsort gilt für die dort vorzunehmenden Geschäfte als Amtssitz des Bezirksgerichtes.
 (4) Die Einteilung der Richter zu den Gerichtstagen hat der Personalsenat im Rahmen der Geschäftsverteilung nach § 26 Abs. 1 vorzunehmen.
+(5) Bei der Organisation und Abwicklung der Gerichtstage können Voranmeldesysteme mit der Maßgabe eingesetzt werden, dass ohne entsprechende zeitgerechte Voranmeldung die Abhaltung des jeweiligen Gerichtstags zum betreffenden Termin unterbleibt.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12017348","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -363,9 +364,9 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 § 42. Der Präsident leitet das Oberlandesgericht, übt die Dienstaufsicht über das gesamte Personal des Oberlandesgerichtes sowie der unterstellten Gerichte aus und führt die anderen Justizverwaltungsgeschäfte für den Gerichtshof, soweit diese nicht auf Grund des Gesetzes durch Senate zu erledigen sind. Insbesondere nimmt er auch die ihm übertragenen dienstbehördlichen Aufgaben wahr. Die Dienstaufsicht des Präsidenten erstreckt sich unbeschadet der §§ 25 Abs. 1 und 31 Abs. 1 auch auf die unterstellten Gerichtshöfe erster Instanz und Bezirksgerichte.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40020401","since":"2001-09-01","amended_by":"BGBl. I Nr. 95/2001"} -->
+<!-- {"label":"§ 43","id":"NOR40134432","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
 
-§ 43. (1) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen durch den Vizepräsidenten sowie auch durch Senatspräsidenten und/oder andere Richter unterstützt und vertreten. Für die Mitarbeit von Senatspräsidenten und Richtern des Oberlandesgerichtes sind Planstellen des Oberlandesgerichtes im Ausmaß von 0,85 vH der dem Oberlandesgerichtssprengel zugewiesenen Richterplanstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung) gebunden.
+§ 43. (1) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen durch den Vizepräsidenten (beim Oberlandesgericht Wien durch die beiden Vizepräsidenten) sowie auch durch Senatspräsidenten und/oder andere Richter unterstützt und vertreten. Für die Mitarbeit von Senatspräsidenten und Richtern des Oberlandesgerichtes sind Planstellen des Oberlandesgerichtes im Ausmaß von 1 vH der dem Oberlandesgerichtssprengel zugewiesenen Richterplanstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung) gebunden.
 (2) Die Einbeziehung der Senatspräsidenten und der Richter des Oberlandesgerichtes in die Geschäftseinteilung für Justizverwaltungssachen bedarf der Zustimmung dieser Richter. Soweit nicht genügend Zustimmungserklärungen vorliegen, hat der Personalsenat beim Oberlandesgericht ernannte Richter in einem solchen Ausmaß für die Mitarbeit in Justizverwaltungssachen zu bestimmen, daß die im Abs. 1 vorgesehene Arbeitskapazität erreicht wird.
 (3) Von den nach Abs. 1 für die Justizverwaltung gebundenen Planstellen sind der inneren Revision bei jedem Oberlandesgericht vorbehalten:
 - 1. 0,4 Planstellen und
@@ -390,10 +391,19 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 (2) Bei Senatsabteilungen, in denen neben dem Vorsitzenden mehr als zwei weitere Richter tätig sind, hat die Geschäftsverteilung festzulegen, nach welchen generellen Grundsätzen der jeweils zur Entscheidung der Sache im Einzelfall zuständige Senat zu bilden ist. Innerhalb dieses Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat unter Bedachtnahme auf seine Aufgaben als Vorsitzender zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen. Die Leitung einer Senatsabteilung schließt nicht aus, daß der Senatsvorsitzende in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40105069","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 47","id":"NOR40134433","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
 
 § 47. (1) Die Geschäftsverteilung hat auch Regelungen für die Vertretung der einzelnen Richter zu enthalten, wobei für jeden Richter zumindest drei Vertreter und die Reihenfolge, in der die Vertreter einzutreten haben, zu bestimmen sind.
 (2) § 26a, § 27 Abs. 2 bis 4, § 27a, § 28a, § 34 Abs. 1, § 36 und § 37 Abs. 1 Z 1 bis 8 sind anzuwenden. Der Begutachtungssenat des Oberlandesgerichtes hat überdies das im § 82 vorgesehene Gutachten über den Gang der Rechtspflege abzugeben.
+(3) § 27 Abs. 5 und 6 ist mit der Maßgabe sinngemäß anzuwenden, dass
+- 1. der Personalsenat des Oberlandesgerichtes zu der Beschwerde eine Stellungnahme abgeben kann und
+- 2. zur Entscheidung über die Beschwerde der Außensenat des Obersten Gerichtshofes zuständig ist.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40134436","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
+
+**Justiz-Ombudsstellen**
+§ 47a. Bei jedem Oberlandesgericht ist eine Justiz-Ombudsstelle zur Behandlung von Anfragen und Beschwerden über die Tätigkeit der Gerichte einzurichten.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12000123","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -545,6 +555,13 @@ Die einzelnen Abtheilungen der Gerichtskanzlei haben die dienstlichen Aufträge 
 - 3. die Richter, die Staatsanwälte, die Beamten des gehobenen Dienstes einschließlich der Rechtspfleger und das übrige Personal der Gerichte und Staatsanwaltschaften zur Besorgung ihrer Aufgaben anzuhalten und erforderlichenfalls Hilfe anzubieten.
 (2) Alle Organe der Justizverwaltung haben darauf zu achten, daß kein Eingriff in die richterliche Unabhängigkeit erfolgt.
 (3) Die Gerichte und Staatsanwaltschaften sind hinsichtlich der Geschäfte der monokratischen Justizverwaltung dem Bundesminister für Justiz untergeordnet. Diese Geschäfte werden von Richtern und Staatsanwälten geführt und mit der erforderlichen Unterstützung durch die jeweils zugeordneten Beamten und Vertragsbediensteten besorgt. Im Rahmen der Geschäftseinteilung für die Justizverwaltungssachen können bestimmte Aufgaben der Justizverwaltung hiefür besonders ausgebildeten Beamten des gehobenen Dienstes zur eigenverantwortlichen Ausführung übertragen werden.
+
+## § 73a
+<!-- {"label":"§ 73a","id":"NOR40134437","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
+
+**Vereinigung der österreichischen Richterinnen und Richter**
+§ 73a. (1) Der Bundesminister bzw. die Bundesministerin für Justiz informiert die Vereinigung der österreichischen Richterinnen und Richter zur Wahrung der Interessen der Richterinnen und Richter über wichtige Änderungen des Dienstbetriebs und gibt ihr Gelegenheit, vor grundlegenden Umgestaltungen des richterlichen Arbeitsumfelds angehört zu werden und Beratungen darüber zu verlangen. Darüber hinaus kann die Vereinigung der österreichischen Richterinnen und Richter zum Zwecke der Förderung des Dienstbetriebs in der Justiz Vorschläge an den Bundesminister bzw. die Bundesministerin für Justiz erstatten und Stellungnahmen abgeben.
+(2) Jedenfalls anzuhören ist die Vereinigung der österreichischen Richterinnen und Richter vor Erlassung der näheren Vorschriften zu den §§ 78a und 78b und bei der inhaltlichen Gestaltung des Auswahlverfahrens sowie des richterlichen Vorbereitungsdienstes. Weiters ist sie in den einzelnen Verfahren zur Aufnahme in den richterlichen Vorbereitungsdienst über deren Ergebnisse zu informieren und ihr Gelegenheit zur Stellungnahme zu geben.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12014797","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -785,18 +802,12 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (2) Den Parteien kann auch elektronische Einsicht in sämtliche gemäß § 219 Abs. 1 ZPO oder den §§ 51, 57 Abs. 2 und 68 Abs. 1 und 2 StPO zugängliche, ihre Sache betreffende Daten, die in der Verfahrensautomation Justiz gespeichert sind, nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen ermöglicht werden.
 
 ## § 89j
-<!-- {"label":"§ 89j","id":"NOR40058168","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 89j","id":"NOR40134434","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
 
 **Ediktsdatei**
 § 89j. (1) Der Bundesminister für Justiz hat eine allgemein zugängliche Datenbank (Ediktsdatei) einzurichten, in die von den Gerichten die Daten jener gerichtlichen Bekanntmachungen aufzunehmen sind, die auf Grund gesetzlicher Vorschriften durch die Aufnahme in die Ediktsdatei bekanntzumachen sind. Wird eine solche Bekanntmachung angeordnet, so treten ihre Wirkungen mit der Aufnahme ihrer Daten in die Ediktsdatei ein.
-(2) Die Daten gerichtlicher Bekanntmachungen, die nicht durch die Aufnahme in die Ediktsdatei bekanntzumachen sind, können zur Erleichterung ihrer Kenntnisnahme nach Maßgabe des Abs. 3 Z 4 in die Ediktsdatei aufgenommen werden; einer solchen Aufnahme in die Ediktsdatei kommt die Wirkung einer gerichtlichen Bekanntmachung jedoch nicht zu.
-(3) Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Mißbrauch durch Verordnung insbesondere festzulegen,
-- 1. welche Übermittlungsstellen für die Abfrage einzurichten sind,
-- 2. welche Abfragen anhand bestimmter Kriterien (etwa zeitliche oder örtliche Grenzen, Verfahrensumstände, Verfahrensarten oder Namen), die eine Vielzahl von Ergebnissen erwarten lassen, auch zulässig und wie diese durchzuführen sind (Sammelabfragen),
-- 3. welche Bedingungen für einen sicheren Betrieb der Ediktsdatei einzuhalten sind sowie
-- 4. - im Fall des Abs. 2 - welche Daten ab welchem Zeitpunkt von den Gerichten in die Ediktsdatei aufzunehmen sind und ab welchem Zeitpunkt diese Daten zur Abfrage nicht mehr zur Verfügung zu stehen haben.
-(4) Fehler von Dateneingaben in die Ediktsdatei und fehlerhafte Abfragemöglichkeiten sind auf Antrag oder von Amts wegen von dem Gericht zu berichtigen, das für jenes Verfahren zuständig ist, in dem die Bekanntmachung vorgenommen worden ist. Der Antrag kann von jedem gestellt werden, der von einem Fehler der Dateneingabe oder ihrer Abfragbarkeit betroffen ist.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 128/2004)
+(2) Ist in Verfahrensgesetzen oder sonstigen Rechtsvorschriften ein Anschlag an der Gerichtstafel angeordnet, so kann dieser Anordnung auch durch eine Aufnahme in die Ediktsdatei entsprochen werden, sofern dies dem Zweck der Bekanntmachung entspricht. Die betreffenden Daten sind dabei für den jeweils vorgesehenen Zeitraum zur Abfrage zur Verfügung zu stellen.
+(3) Fehler von Dateneingaben in die Ediktsdatei und fehlerhafte Abfragemöglichkeiten sind auf Antrag oder von Amts wegen von dem Gericht zu berichtigen, das für jenes Verfahren zuständig ist, in dem die Bekanntmachung vorgenommen worden ist. Der Antrag kann von jedem gestellt werden, der von einem Fehler der Dateneingabe oder ihrer Abfragbarkeit betroffen ist.
 
 ## § 89k
 <!-- {"label":"§ 89k","id":"NOR12016285","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -822,6 +833,12 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - 2. ob gegen den Verband als Beschuldigten ein Strafverfahren geführt wird.
 (2) Anträge sind unter genauer Bezeichnung des Verbandes, gegebenenfalls unter Anführung der Firmenbuchnummer oder der Vereinsregisterzahl (ZVR-Zahl), zu stellen.
 (3) Auskünfte nach Abs. 1 Z 2 sind im Rahmen der Verfahrensautomation Justiz auf Grundlage einer Namensabfrage zu erstellen. Wird gegen einen Verband kein Strafverfahren als Beschuldigten geführt, so hat die Auskunft nach Abs. 1 Z 2 zu lauten, dass der Verband bei einer Namensabfrage in der Verfahrensautomation Justiz nicht als Beschuldigter aufscheint. Ebenso hat die Auskunft zu lauten, wenn die in § 50 letzter Satz StPO genannten Voraussetzungen vorliegen.
+
+## § 89n
+<!-- {"label":"§ 89n","id":"NOR40134438","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
+
+**Automationsunterstützte Verarbeitung von Verfahrensinhalten**
+§ 89n. Die personenbezogene, automationsunterstützte Verarbeitung von Daten über die inhaltliche Ausübung des richterlichen Amtes ist außerhalb eines gerichtlichen Verfahrens nur in generalisierender Form zulässig.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12012935","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
