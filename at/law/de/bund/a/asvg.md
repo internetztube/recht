@@ -6786,13 +6786,12 @@ Es ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustelle
 - 3. die Beiträge nach § 3 DAG;
 - 4. die Einnahmen nach § 447f Abs. 9;
 - 5. sonstige Einnahmen.
-(4) Die Gebietskrankenkassen haben einen Beitrag im Ausmaß von 2,0 % ihrer Beitragseinnahmen zu entrichten. Dieser Beitrag ist von der Summe der für das vorhergehende Kalenderjahr fällig gewordenen Beiträge zu ermitteln; er ist in zwei gleichen Teilbeträgen jeweils am 1. April und am 1. Oktober eines jeden Kalenerjahres dem Hauptverband zu überweisen. Der Betrag nach Abs. 3 Z 2 ist monatlich bis zum 25. des Folgemonates vom Bundesminister für Finanzen an den Ausgleichsfonds der Gebietskrankenkassen zu überweisen.
+(4) Die Gebietskrankenkassen haben einen Beitrag im Ausmaß von 1,64 % ihrer Beitragseinnahmen zu entrichten. Dieser Beitrag ist von der Summe der für das vorhergehende Kalenderjahr fällig gewordenen Beiträge zu ermitteln; er ist in zwei gleichen Teilbeträgen jeweils am 1. April und am 1. Oktober eines jeden Kalenerjahres dem Hauptverband zu überweisen. Der Betrag nach Abs. 3 Z 2 ist monatlich bis zum 25. des Folgemonates vom Bundesminister für Finanzen an den Ausgleichsfonds der Gebietskrankenkassen zu überweisen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 52/2009)
 (6) Die Einnahmen des Fonds nach Abs. 3 Z 1 bis 4, einschließlich allfälliger Vermögenserträgnisse, sind für die Bereiche
 - 1. Ausgleich unterschiedlicher Strukturen,
-- 2. Ausgleich unterschiedlicher Liquidität,
-- 3. Betrieb einer allgemeinen Krankenanstalt und
-- 4. Deckung eines besonderen Ausgleichsbedarfs
+- 2. Ausgleich unterschiedlicher Liquidität und
+- 3. Deckung eines besonderen Ausgleichsbedarfs
 zu verwenden.
 (7) Das Aufteilungsverhältnis der Mittel zwischen den Bereichen nach Abs. 6 sowie der Zeitraum, für den dieses gilt, ist von der Trägerkonferenz festzusetzen und in den Richtlinien nach § 447b Abs. 3 im Internet kundzumachen. Falls nach Ablauf dieses Zeitraumes kein neues Aufteilungsverhältnis festgesetzt wird, gilt das bisher geltende weiter.
 (8) Die Aufteilung der Mittel auf die Gebietskrankenkassen erfolgt
@@ -6829,9 +6828,9 @@ zu ermitteln. Alle Berechnungen nach Abs. 1 haben durch den Hauptverband zu erfo
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Landesgesundheitsfonds für die Jahre 2008 bis 2013 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Die Pauschalbeiträge für die Jahre 2009 bis 2013 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Mehreinnahmen aus
-- – der Erhöhung der Höchstbeitragsgrundlagen auf Grund des Pensionsharmonisierungsgesetzes, BGBl. I Nr. 142/2004,
-- – der Erhöhung der Beitragssätze in der Krankenversicherung um 0,1 Prozentpunkte zum 1. Jänner 2005 auf Grund des Bundesgesetzes BGBl. I Nr. 156/2004 und des Bundesgesetzes BGBl. I Nr. 101/2007 und
-- – der auf Grund der Beitragssatzerhöhung um 0,15 Prozentpunkte für Pensionisten und Pensionistinnen ab 1. Jänner 2008 aus Budgetmittel des Bundes erhöhten Überweisung der Pensionsversicherungsträger an die Krankenversicherung
+- - der Erhöhung der Höchstbeitragsgrundlagen auf Grund des Pensionsharmonisierungsgesetzes, BGBl. I Nr. 142/2004,
+- - der Erhöhung der Beitragssätze in der Krankenversicherung um 0,1 Prozentpunkte zum 1. Jänner 2005 auf Grund des Bundesgesetzes BGBl. I Nr. 156/2004 und des Bundesgesetzes BGBl. I Nr. 101/2007 und
+- - der auf Grund der Beitragssatzerhöhung um 0,15 Prozentpunkte für Pensionisten und Pensionistinnen ab 1. Jänner 2008 aus Budgetmittel des Bundes erhöhten Überweisung der Pensionsversicherungsträger an die Krankenversicherung
 sind bei der Berechnung der Steigerungssätze für die Jahre 2008 bis 2013 nicht zu berücksichtigen.
 (2) Der vorläufige Pauschalbeitrag nach Abs. 1 ist bis zum 31. Dezember des jeweiligen Vorjahres aus dem Jahresbetrag des Pauschalbeitrages nach endgültiger Abrechnung für das jeweils zweitvorangegangene Jahr, vervielfacht mit den vorläufigen Prozentsätzen des jeweiligen Folgejahres, zu errechnen. Die vorläufigen Prozentsätze sind die geschätzten prozentuellen Steigerungen der Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr. Die endgültige Abrechnung des Pauschalbeitrages nach Abs. 3 Z 1 und 2 hat bis zum 31. Oktober des Folgejahres zu erfolgen, wobei Abrechnungsreste unverzüglich zu überweisen sind.
 (3) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung überweist an die Landesgesundheitsfonds der Länder
@@ -6893,29 +6892,29 @@ Abs. 4a letzter Satz ist anzuwenden.
 | Sozialversicherungsanstalt der Bauern (als Träger der Pensionsversicherung) | 0,00279%. |
 Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferenz festzulegen.
 (11) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 2 werden aufgebracht
-- 1. durch den Zusatzbeitrag in der Krankenversicherung (§ 51b dieses Bundesgesetzes, § 27a GSVG, § 24a BSVG, § 20a B-KUVG);
+- 1. durch den Zusatzbeitrag in der Krankenversicherung (§ 51b dieses Bundesgesetzes, § 27a GSVG, § 24a BSVG, § 20a BKUVG);
 - 2. soweit die Zusatzbeiträge nach Z 1 nicht ausreichen, durch Überweisungen der Krankenversicherungsträger (§ 31 Abs. 1) nach folgendem Schlüssel:
-| Wiener Gebietskrankenkasse | 23,14400% |
-| Niederösterreichische Gebietskrankenkasse | 11,14579% |
-| Burgenländische Gebietskrankenkasse | 1,27077% |
-| Oberösterreichische Gebietskrankenkasse | 13,49732% |
-| Steiermärkische Gebietskrankenkasse | 8,13567% |
-| Kärntner Gebietskrankenkasse | 3,58838% |
-| Salzburger Gebietskrankenkasse | 4,98860% |
-| Tiroler Gebietskrankenkasse | 5,27556% |
-| Vorarlberger Gebietskrankenkasse | 3,39621% |
-| Betriebskrankenkasse Austria Tabak | 0,09185% |
-| Betriebskrankenkasse der Wiener Verkehrsbetriebe | 0,34935% |
-| Betriebskrankenkasse Mondi | 0,06630% |
-| Betriebskrankenkasse voestalpine Bahnsysteme | 0,21829% |
-| Betriebskrankenkasse Zeltweg | 0,08442% |
-| Betriebskrankenkasse Kapfenberg | 0,16313% |
-| Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung A (als Träger der Krankenversicherung) | 1,12820% |
-| Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung B (als Träger der Krankenversicherung) | 2,11171% |
-| Versicherungsanstalt öffentlich Bediensteter (als Träger der Krankenversicherung) | 11,25569% |
-| Sozialversicherungsanstalt der gewerblichen Wirtschaft (als Träger der Krankenversicherung) | 8,06567% |
-| Sozialversicherungsanstalt der Bauern (als Träger der Krankenversicherung) | 2,02309% |
-Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2005, unter Berücksichtigung der Entwicklung der Beitragseinnahmen der einzelnen Krankenversicherungsträger von diesem Geschäftsjahr zum Geschäftsjahr 2003, in weiterer Folge vom laufenden Geschäftsjahr zum vorangegangenen Geschäftsjahr vom Hauptverband neu festzusetzen. Hiebei sind als Beitragseinnahmen die Beiträge für pflichtversicherte Erwerbstätige, für freiwillig Versicherte und für Arbeitslose heranzuziehen. Die Zusatzbeiträge nach Z 1 sind außer Betracht zu lassen. Abs. 10 letzter Satz ist anzuwenden.
+| Wiener Gebietskrankenkasse | 18,81319 % |
+| Niederösterreichische Gebietskrankenkasse | 11,47897 % |
+| Burgenländische Gebietskrankenkasse | 1,29897 % |
+| Oberösterreichische Gebietskrankenkasse | 14,33519 % |
+| Steiermärkische Gebietskrankenkasse | 8,41037 % |
+| Kärntner Gebietskrankenkasse | 3,70268 % |
+| Salzburger Gebietskrankenkasse | 5,23748 % |
+| Tiroler Gebietskrankenkasse | 5,42572 % |
+| Vorarlberger Gebietskrankenkasse | 3,48345 % |
+| Betriebskrankenkasse Austria Tabak | 0,06479 % |
+| Betriebskrankenkasse der Wiener Verkehrsbetriebe | 0,35058 % |
+| Betriebskrankenkasse Mondi | 0,05842 % |
+| Betriebskrankenkasse voestalpine Bahnsysteme | 0,21491 % |
+| Betriebskrankenkasse Zeltweg | 0,09834 % |
+| Betriebskrankenkasse Kapfenberg | 0,16160 % |
+| Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung A (als Träger der Krankenversicherung) | 1,40884 % |
+| Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung B (als Träger der Krankenversicherung) | 1,47376 % |
+| Versicherungsanstalt öffentlich Bediensteter (als Träger der Krankenversicherung) | 13,60647 % |
+| Sozialversicherungsanstalt der gewerblichen Wirtschaft (als Träger der Krankenversicherung) | 7,38738 % |
+| Sozialversicherungsanstalt der Bauern (als Träger der Krankenversicherung) | 2,98889 % |
+Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2012, unter Berücksichtigung der Entwicklung der Beitragseinnahmen der einzelnen Krankenversicherungsträger von diesem Geschäftsjahr zum Geschäftsjahr 2010 in weiterer Folge vom laufenden Geschäftsjahr zum vorangegangenen Geschäftsjahr vom Hauptverband neu festzusetzen. Hiebei sind als Beitragseinnahmen die Beiträge für pflichtversicherte Erwerbstätige, für freiwillig Versicherte und für Arbeitslose heranzuziehen. Die Zusatzbeiträge nach Z 1 sind außer Betracht zu lassen. Abs. 10 letzter Satz ist anzuwenden. Für das Geschäftsjahr 2011 ist § 447f Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011 anzuwenden.
 (12) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 3 und Abs. 6 werden aufgebracht durch Überweisungen der Krankenversicherungsträger nach einem Schlüssel, der sich aus den Gesamtüberweisungen nach Abs. 3 Z 1 und 2 anteilsmäßig für jeden einzelnen Krankenversicherungsträger errechnet. Die Prozentsätze des Schlüssels sind auf fünf Dezimalstellen zu runden. Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferenz festzulegen.
 (13) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zu überweisenden Beträge sind so zu überweisen, dass die betreffenden Beträge beim Hauptverband am jeweils letzten Bankarbeitstag vor den Überweisungsterminen nach den Abs. 3 und 6 bereits eingetroffen sind.
 (14) Die Sozialversicherungsträger leisten an den Fonds nach § 149 Abs. 3 zweiter Satz für die Jahre 2008 bis 2013 jährlich einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 149 Abs. 3. Die Höhe des Pauschalbeitrages richtet sich nach § 149 Abs. 3 und 3a. Die Höhe und Fälligkeitstermine der monatlichen Teilzahlungen für die vorläufigen Beträge nach § 149 Abs. 3a sind zwischen dem Hauptverband und dem nach dem Privatkrankenanstalten-Finanzierungsfondsgesetz eingerichteten Fonds zu vereinbaren.
@@ -10150,12 +10149,14 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 1. mit Ablauf des 31. Dezember 2010 die §§ 8 Abs. 1 Z 5, 14 Abs. 1 Z 8, 254 Abs. 2, 271 Abs. 2, 279 Abs. 2 und 300 Abs. 2;
 - 2. mit Ablauf des 31. Dezember 2015 § 255 Abs. 3a und 3b.
 (3) § 52 Abs. 4 Z 3 ist für die Kalenderjahre 2011 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 75 der Prozentsatz von 72 tritt.
-(4) § 73 Abs. 2 ist für die Kalenderjahre 2010 bis 2014 so anzuwenden, dass an die Stelle des Prozentsatzes von 318 (322) folgende Prozentsätze treten:
+(4) § 73 Abs. 2 ist für die Kalenderjahre 2010 bis 2016 so anzuwenden, dass an die Stelle des Prozentsatzes von 318 (322) folgende Prozentsätze treten:
 - 1. im Jahr 2010 der Prozentsatz von 290,
 - 2. im Jahr 2011 der Prozentsatz von 297,
-- 3. im Jahr 2012 der Prozentsatz von 301,
-- 4. im Jahr 2013 der Prozentsatz von 309 und
-- 5. im Jahr 2014 der Prozentsatz von 315.
+- 3. im Jahr 2012 der Prozentsatz von 289,
+- 4. im Jahr 2013 der Prozentsatz von 297,
+- 5. im Jahr 2014 der Prozentsatz von 303,
+- 6. im Jahr 2015 der Prozentsatz von 310 und
+- 7. im Jahr 2016 der Prozentsatz von 310.
 (5) Die §§ 76b Abs. 3 und 227 Abs. 3 in der am 31. Dezember 2010 geltenden Fassung sind weiterhin anzuwenden, wenn der Antrag auf Beitragsentrichtung vor Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 111/2010 gestellt wird.
 (6) Abweichend von § 108h Abs. 1 erster Satz sind im Kalenderjahr 2011 nur jene Pensionen, die den Betrag von 2 310 € monatlich nicht übersteigen, zu erhöhen. Beträgt die Pension monatlich
 - 1. nicht mehr als 2 000 €, so ist sie mit dem Anpassungsfaktor zu vervielfachen;
@@ -10167,6 +10168,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 3. im Jahr 2013 ein Betrag von 16 %
 des jeweiligen Richtsatzes.
 (8) Auf Personen, die die Voraussetzungen für den Anspruch auf eine vorzeitige Alterspension nach § 607 Abs. 12 bis zum Ablauf des 31. Dezember 2010 erfüllt haben, ist die zitierte Bestimmung in der am 31. Dezember 2010 geltenden Fassung weiterhin anzuwenden.
+(9) Beiträge, die nach § 607 Abs. 12 erster Satz fünfter Teilstrich entrichtet wurden, damit Ersatzzeiten nach § 116 Abs. 1 Z 1 GSVG und § 107 Abs. 1 Z 1 BSVG als Beitragsmonate berücksichtigt werden, sind der versicherten Person oder den anspruchsberechtigten Hinterbliebenen in dem Umfang vom leistungspflichtigen Versicherungsträger zu erstatten, als die Berücksichtigung dieser Ersatzzeiten als Beitragsmonate nicht eintritt. Die Erstattung hat von Amts wegen innerhalb eines Jahres nach Eintritt der Rechtskraft der Entscheidung über die Zuerkennung der Leistung zu erfolgen. Die Beiträge sind entsprechend ihrer zeitlichen Lagerung mit den Aufwertungsfaktoren (§ 108 Abs. 4) zum Stichtag der zuerkannten Leistung aufzuwerten. Mit der Erstattung erlöschen alle Ansprüche und Berechtigungen, die auf der Beitragsentrichtung beruhen.
 
 ## § 659
 <!-- {"label":"§ 659","id":"NOR40125036","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
