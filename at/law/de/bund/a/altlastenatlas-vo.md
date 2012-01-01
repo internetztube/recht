@@ -87,7 +87,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40127861","since":"2011-04-15","amended_by":"BGBl. II Nr. 113/2011"} -->
+<!-- {"label":"Anl. 2","id":"NOR40135331","since":"2012-01-01","amended_by":"BGBl. II Nr. 442/2011"} -->
 
 **Anhang 2**
 **Kärnten**
@@ -318,14 +318,12 @@ language_status: "official"
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 12.2.2004 |
 | ALTLAST K26: Holzimprägnierung Leitgeb |
-| Bezirk: | Völkermarkt |
-| Gemeinde: | Eberndorf |
-| Katastralgemeinde: | Kühnsdorf (76108) |
-| Grundstücksnummern: | .327, .328, 627, 628/2, 629/1, 629/3-4, 630, 631, 1195, 1196 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Völkermarkt Eberndorf Kühnsdorf (76108) .327, 624/1, 627, 628/2, 629/4, 629/5, 630, 631 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.9.2007 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| *) Mit der Verordnung BGBl. II Nr. 442/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .328, 629/3, 1195 und 1196 wurden gestrichen, die Grundstücksnummern 624/1 und 629/5 wurden ergänzt. |
 | ALTLAST K27: Katz Klumpp |
 | Bezirk: | Villach-Land |
 | Gemeinde: | Finkenstein am Faaker See |
@@ -343,7 +341,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.11.2010 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40127869","since":"2011-04-15","amended_by":"BGBl. II Nr. 113/2011"} -->
+<!-- {"label":"Anl. 3","id":"NOR40135335","since":"2012-01-01","amended_by":"BGBl. II Nr. 442/2011"} -->
 
 **Anhang 3**
 **Niederösterreich**
@@ -438,14 +436,11 @@ language_status: "official"
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 10.5.1994 |
 | ALTLAST N11: Mülldeponie St. Valentin VA 01 |
-| Bezirk: | Amstetten |
-| Gemeinde: | Sankt Valentin |
-| Katastralgemeinde: | Rems (3128) |
-| Grundstücksnummern: | 671 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Amstetten Sankt Valentin Rems (03128) 671 |
 | Art der Altlast: | Altablagerung |
-| Datum der Altlastausweisung: | 13.5.1991 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| Datum der Altlastausweisung: | 13.05.1991 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 | ALTLAST N12: Kapellerfeld |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Wien-Umgebung Gerasdorf bei Wien Gerasdorf (1708) 2781/2, 2819/2, 2844/2, 2905/2, 2921/3, 2935/2, 2944/3, 2944/4 |
 | Art der Altlast: | Altablagerung |
@@ -1676,7 +1671,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 12.2.2004 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40127938","since":"2011-04-15","amended_by":"BGBl. II Nr. 113/2011"} -->
+<!-- {"label":"Anl. 6","id":"NOR40135336","since":"2012-01-01","amended_by":"BGBl. II Nr. 442/2011"} -->
 
 **Anhang 6**
 **Steiermark**
@@ -1803,14 +1798,11 @@ language_status: "official"
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 10.11.1993 |
 | ALTLAST ST15: Alte Gemeindedeponie Frohnleiten |
-| Bezirk: | Graz-Umgebung |
-| Gemeinde: | Frohnleiten |
-| Katastralgemeinde: | Laas (63013) |
-| Grundstücksnummern: | 2/1, 2/4, .5, 8, 9, 10, 11, 18/1, 18/2, 19/1, 19/2, 19/3, 19/4, 19/5, 19/6, 20, 23, 24 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Frohnleiten Laas (63013) 11/1, 11/2 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 6.12.1994 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 27.8.1998 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 | ALTLAST ST16: Schwellenimprägnierung Stainach |
 | Bezirk: | Liezen |
 | Gemeinde: | Stainach |
@@ -1830,14 +1822,11 @@ language_status: "official"
 | Prioritätenklasse: | - |
 | Datum der Prioritätenklassifizierung: | - |
 | ALTLAST ST18: Putzerei Scherf |
-| Bezirk: | Graz-Umgebung |
-| Gemeinde: | Frohnleiten |
-| Katastralgemeinde: | Frohnleiten (63004) |
-| Grundstücksnummern: | .46 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Frohnleiten Frohnleiten (63004) .46 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 13.2.1998 |
-| Prioritätenklasse: | - |
-| Datum der Prioritätenklassifizierung: | - |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 | ALTLAST ST19: Gerbereideponie Schmidt |
 | Bezirk: | Weiz |
 | Gemeinde: | Weiz |
@@ -1857,14 +1846,11 @@ language_status: "official"
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 9.6.1999 |
 | ALTLAST ST21: Putzerei Hlatky |
-| Bezirk: | Judenburg |
-| Gemeinde: | Judenburg |
-| Katastralgemeinde: | Judenburg (65013) |
-| Grundstücksnummern: | .58/1, .949 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Judenburg Judenburg Judenburg (65013) .58/1, .949 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 26.3.2001 |
-| Prioritätenklasse: | - |
-| Datum der Prioritätenklassifizierung: | - |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 | ALTLAST ST22: Ventrex |
 | Bezirk: | Graz |
 | Gemeinde: | Graz |
@@ -1900,7 +1886,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.4.2011 |
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40127939","since":"2011-04-15","amended_by":"BGBl. II Nr. 113/2011"} -->
+<!-- {"label":"Anl. 7","id":"NOR40135337","since":"2012-01-01","amended_by":"BGBl. II Nr. 442/2011"} -->
 
 **Anhang 7**
 **Tirol**
@@ -1975,8 +1961,8 @@ language_status: "official"
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Landeck St. Anton am Arlberg St. Anton am Arlberg (84010) 2524/1 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 24.2.1997 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 1.5.1997 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 | ALTLAST T13: Deponie Kleinsöll-Unterholzen |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Kufstein Breitenbach am Inn Breitenbach (83104) 1228, 5871 |
 | Art der Altlast: | Altablagerung |
@@ -2021,7 +2007,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 28.6.1995 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40127940","since":"2011-04-15","amended_by":"BGBl. II Nr. 113/2011"} -->
+<!-- {"label":"Anl. 9","id":"NOR40135338","since":"2012-01-01","amended_by":"BGBl. II Nr. 442/2011"} -->
 
 **Anhang 9**
 **Wien**
@@ -2178,3 +2164,9 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.9.2007 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| ALTLAST W26: Frachtenbahnhof Praterstern – Bereich Werkstätte |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/54, 1502/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1.10.2011 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.0.2012 |
