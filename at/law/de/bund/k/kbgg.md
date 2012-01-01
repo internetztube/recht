@@ -133,7 +133,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 - 2. der Nachweis bis spätestens zur Vollendung des dritten Lebensjahres des Kindes nachgebracht wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40111560","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40152711","since":"2012-01-01","amended_by":"BGBl. I Nr. 117/2013"} -->
 
 **Gesamtbetrag der maßgeblichen Einkünfte**
 § 8. (1) Maßgebliche Einkünfte sind die Einkünfte gemäß § 2 Abs. 3 Z 1 bis 4 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400. Der Gesamtbetrag der maßgeblichen Einkünfte (§ 2 Abs. 1 Z 3) ist wie folgt zu ermitteln:
@@ -149,16 +149,16 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 (2) Übersteigt der Gesamtbetrag der maßgeblichen Einkünfte gemäß § 8 den Grenzbetrag nach § 9 Abs. 3 oder § 12, so verringert sich die für das betreffende Kalenderjahr gebührende Beihilfe zum pauschalen Kinderbetreuungsgeld um die Summe der übersteigenden Beträge, sofern beide Grenzbeträge jeweils um nicht mehr als 15 % überstiegen werden. Bei einer Überschreitung auch nur eines Grenzbetrages von mehr als 15 %, ist die gesamte in dem Kalenderjahr bezogene Beihilfe zurückzuzahlen.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40111586","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 8b","id":"NOR40134778","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Individueller Grenzbetrag**
 § 8b. (1) Der individuelle Grenzbetrag beträgt 60 % des Gesamtbetrages der maßgeblichen Einkünfte. Maßgebliche Einkünfte sind die Einkünfte gemäß § 2 Abs. 3 Z 1 bis 4 des EStG 1988. Der Gesamtbetrag der maßgeblichen Einkünfte nach dieser Bestimmung ist wie folgt zu ermitteln:
-- 1. Soweit im Gesamtbetrag der maßgeblichen Einkünfte solche aus nichtselbständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die für das letzte Kalenderjahr vor der Geburt des Kindes, in dem kein Kinderbetreuungsgeld bezogen wurde (relevanter Zeitraum), in dem zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das betreffende Kalenderjahr ausgewiesen sind. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für das betreffende Kalenderjahr vor, so ist der erste erlassene Einkommensteuerbescheid für das betreffende Kalenderjahr heranzuziehen. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30 % zu erhöhen. Das Arbeitslosengeld und die Notstandshilfe gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom letzten Satz ist der ermittelte Betrag um 15% zu erhöhen. Dem Wochengeld gleichartige Leistungen bleiben außer Ansatz. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sowie die einem Abgeordneten zum Europäischen Parlament oder seinem Hinterbliebenen nach Artikel 9 des Abgeordnetenstatuts des Europäischen Parlaments gebührenden Bezüge sind bei der Ermittlung des individuellen Grenzbetrages wie steuerpflichtige Einkünfte zu behandeln.
-- 2. Andere maßgebliche Einkünfte (§§ 21 bis 23 EStG 1988) sind mit jenem Betrag zu berücksichtigen, der in die Ermittlung des Einkommens für den relevanten Zeitraum (Z 1) eingeht und der im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das betreffende Kalenderjahr ausgewiesen ist. Z 1 zweiter Satz ist anzuwenden. Einkünfte aus Betätigungen, die Grundlage für Pflichtbeiträge in der gesetzlichen Sozialversicherung darstellen, sind um die im relevanten Zeitraum vorgeschriebenen Beiträge zur gesetzlichen Sozialversicherung zu erhöhen.
+- 1. Soweit im Gesamtbetrag der maßgeblichen Einkünfte solche aus nichtselbständiger Arbeit (§ 25 EStG 1988) enthalten sind, ist von jenen Einkünften auszugehen, die für das letzte Kalenderjahr vor der Geburt des Kindes, in dem kein Kinderbetreuungsgeld bezogen wurde, maximal jedoch in dem für das der Geburt drittvorangegangenen Kalenderjahr (relevanter Zeitraum), in dem zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das betreffende Kalenderjahr ausgewiesen sind. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für das betreffende Kalenderjahr vor, so ist der erste erlassene Einkommensteuerbescheid für das betreffende Kalenderjahr heranzuziehen. Sonstige Bezüge im Sinne des § 67 EStG 1988 bleiben außer Ansatz. Der danach ermittelte Betrag ist um 30 % zu erhöhen. Das Arbeitslosengeld und die Notstandshilfe gelten als Einkünfte aus nichtselbständiger Arbeit, abweichend vom letzten Satz ist der ermittelte Betrag um 15% zu erhöhen. Dem Wochengeld gleichartige Leistungen bleiben außer Ansatz. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sowie die einem Abgeordneten zum Europäischen Parlament oder seinem Hinterbliebenen nach Artikel 9 des Abgeordnetenstatuts des Europäischen Parlaments gebührenden Bezüge sind bei der Ermittlung des individuellen Grenzbetrages wie steuerpflichtige Einkünfte zu behandeln.
+- 2. Andere maßgebliche Einkünfte (§§ 21 bis 23 EStG 1988) sind mit jenem Betrag zu berücksichtigen, der in die Ermittlung des Einkommens für den relevanten Zeitraum (Z 1) eingeht und der im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das betreffende Kalenderjahr ausgewiesen ist. Z 1 zweiter Satz ist anzuwenden. Einkünfte aus Betätigungen, die Grundlage für Pflichtbeiträge in der gesetzlichen Sozialversicherung darstellen, sind um 30 % zu erhöhen.
 (2) Spätere Abänderungen und Aufhebungen des nach Z 1 und 2 relevanten Einkommensteuerbescheides (insbesondere nach den §§ 276 Absatz 1, 293 bis 303 Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961) wirken sich bei der Überprüfung der Einhaltung des Grenzbetrages nur dann aus, sofern dies bis spätestens zum Ende des Leistungsbezuges ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist. Liegt binnen drei Jahren ab Bezugsbeginn kein Einkommensteuerbescheid vor, ist der Grenzbetrag von 16.200 € maßgeblich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40111562","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40134779","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Abschnitt 3**
 **Beihilfe zum pauschalen Kinderbetreuungsgeld**
@@ -169,7 +169,7 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 - 3. nicht alleinstehende Mütter oder Väter nach Maßgabe des § 13 und
 - 4. Frauen oder Männer, die allein oder gemeinsam mit dem anderen Elternteil ein Kind, welches das dritte Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen oder in Pflege genommen haben, nach Maßgabe der §§ 11, 12 oder 13.
 (2) Voraussetzung für den Anspruch auf Beihilfe zum pauschalen Kinderbetreuungsgeld für ein Kind ist, dass für dieses Kind ein Anspruch auf Auszahlung des pauschalen Kinderbetreuungsgeldes besteht. Während Verlängerungszeiten nach § 5 Abs. 4a und 4b gebührt keine Beihilfe zum pauschalen Kinderbetreuungsgeld. § 4 Abs. 2 gilt sinngemäß auch für die Beihilfe.
-(3) Ausgeschlossen von der Beihilfe sind Personen, deren Gesamtbetrag der maßgeblichen Einkünfte (§ 8) den Grenzbetrag von 5 800 € übersteigt.
+(3) Ausgeschlossen von der Beihilfe sind Personen, deren Gesamtbetrag der maßgeblichen Einkünfte (§ 8) den Grenzbetrag von 6 100 € übersteigt.
 (4) Auf den Anspruch auf Beihilfe kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichtes verkürzt. Die §§ 2 Abs. 5 und 5 Abs. 6 gelten sinngemäß.
 
 ## § 10
@@ -224,30 +224,31 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 § 17. Die Krankenversicherungsträger haben den Abgabenbehörden die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen. Dies sind insbesondere Name, Sozialversicherungsnummer, Geschlecht und Adresse der bezugsberechtigten Person, Name und Sozialversicherungsnummer des Kindes, für welches Kinderbetreuungsgeld bezogen wird, Anspruchsvoraussetzung gemäß § 9, die Höhe des Auszahlungsbetrages, die Länge des Bezugszeitraumes dieser Leistung sowie Name, Geschlecht und Sozialversicherungsnummer des zweiten Elternteils bei Abgabepflicht gemäß § 18 Abs. 1 Z 1 und 2.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40111587","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 24","id":"NOR40134780","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Abschnitt 5**
 **Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens**
 **Anspruchsberechtigung**
 § 24. (1) Anspruch auf Kinderbetreuungsgeld nach diesem Abschnitt hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind), sofern
 - 1. die Anspruchsvoraussetzungen nach § 2 Abs. 1 Z 1, 2, 4 und 5 erfüllt sind,
-- 2. dieser Elternteil in den letzten 6 Kalendermonaten unmittelbar vor der Geburt des Kindes, für das Kinderbetreuungsgeld bezogen werden soll, durchgehend erwerbstätig gemäß Abs. 2 war, wobei sich Unterbrechungen von insgesamt nicht mehr als 14 Kalendertagen nicht anspruchsschädigend auswirken und
-- 3. dieser Elternteil während des Bezuges des Kinderbetreuungsgeldes keine Erwerbseinkünfte, erzielt, wobei sich ein Gesamtbetrag an maßgeblichen Einkünften (§ 8 Abs. 1) von nicht mehr als 5.800 € pro Kalenderjahr nicht schädlich auswirkt, und keine Leistungen aus der Arbeitslosenversicherung erhält.
-(2) Unter Erwerbstätigkeit im Sinne dieses Bundesgesetzes versteht man die tatsächliche Ausübung einer in Österreich sozialversicherungspflichtigen Erwerbstätigkeit. Als der Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit gleichgestellt gelten Zeiten der vorübergehenden Unterbrechung dieser Erwerbstätigkeit während eines Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder gleichartigen anderen österreichischen Rechtsvorschriften, sowie Zeiten der vorübergehenden Unterbrechung dieser Erwerbstätigkeit zum Zwecke der Kindererziehung während Inanspruchnahme einer Karenz nach dem MSchG oder Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder gleichartigen anderen österreichischen Rechtsvorschriften, bis maximal zum Ablauf des zweiten Lebensjahres eines Kindes.
+- 2. dieser Elternteil in den letzten 6 Kalendermonaten unmittelbar vor der Geburt des Kindes, für das Kinderbetreuungsgeld bezogen werden soll, durchgehend erwerbstätig gemäß Abs. 2 war sowie in diesem Zeitraum keine Leistungen aus der Arbeitslosenversicherung erhalten hat, wobei sich Unterbrechungen von insgesamt nicht mehr als 14 Kalendertagen nicht anspruchsschädigend auswirken, und
+- 3. dieser Elternteil während des Bezuges des Kinderbetreuungsgeldes keine Erwerbseinkünfte, erzielt, wobei sich ein Gesamtbetrag an maßgeblichen Einkünften (§ 8 Abs. 1) von nicht mehr als 6 100 € pro Kalenderjahr nicht schädlich auswirkt, und keine Leistungen aus der Arbeitslosenversicherung erhält.
+(2) Unter Erwerbstätigkeit im Sinne dieses Bundesgesetzes versteht man die tatsächliche Ausübung einer in Österreich sozialversicherungspflichtigen Erwerbstätigkeit. Als der Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit gleichgestellt gelten Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 6 Monate andauernden Erwerbstätigkeit während eines Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221, oder gleichartigen anderen österreichischen Rechtsvorschriften, sowie Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 6 Monate andauernden Erwerbstätigkeit zum Zwecke der Kindererziehung während Inanspruchnahme einer Karenz nach dem MSchG oder Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder gleichartigen anderen österreichischen Rechtsvorschriften, bis maximal zum Ablauf des zweiten Lebensjahres eines Kindes.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40111588","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 24a","id":"NOR40134781","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Höhe**
 § 24a. (1) Das Kinderbetreuungsgeld beträgt täglich
-- 1. 80 % des auf den Kalendertag entfallenden Wochengeldes nach österreichischen oder ausländischen Rechtsvorschriften, welches anlässlich der Geburt jenes Kindes, für welches Kinderbetreuungsgeld beantragt wird, gebührt, sofern Z 2 bis 4 nicht anwendbar sind oder
-- 2. 80 % des auf den Kalendertag entfallenden Teiles des durchschnittlichen in den letzten drei Kalendermonaten vor Beginn des Beschäftigungsverbotes gebührenden Monatsbezuges zuzüglich der auf diesen Zeitraum entfallenden Sonderzahlungen, vermindert um die gesetzlichen Abzüge, sofern Z 1, 3 und 4 nicht anwendbar sind oder
-- 3. 80 % des auf den Kalendertag entfallenden Teiles des durchschnittlichen in den letzten drei Kalendermonaten vor den letzten acht Wochen vor Geburt des Kindes gebührenden Monatsbezuges zuzüglich der auf diesen Zeitraum entfallenden Sonderzahlungen, vermindert um die gesetzlichen Abzüge, sofern Z 1, 2 und 4 nicht anwendbar sind oder
-- 4. 80 % des nach § 162 Abs. 3 und 4 ASVG mit der Maßgabe zu berechnenden Betrages, dass auf den Zeitraum vor den letzten acht Wochen vor Geburt des Kindes und nicht auf den Eintritt des Versicherungsfalles der Mutterschaft abzustellen ist, sofern Z 1 bis 3 nicht anwendbar sind oder
+- 1. für eine Wochengeldbezieherin 80 % des auf den Kalendertag entfallenden Wochengeldes nach österreichischen Rechtsvorschriften, welches anlässlich der Geburt jenes Kindes, für welches Kinderbetreuungsgeld beantragt wird, gebührt,
+- 2. für eine Beamtin 80 % des auf den Kalendertag entfallenden fiktiv zu berechnenden Wochengeldes, welches anlässlich der Geburt jenes Kindes, für welches Kinderbetreuungsgeld beantragt wird, einer Vertragsbediensteten an ihrer Stelle gebühren würde,
+- 3. für einen Vater, sofern nicht Z 4 gilt, 80 % des auf den Kalendertag entfallenden fiktiv zu berechnenden Wochengeldes, welches anlässlich der Geburt jenes Kindes, für welches Kinderbetreuungsgeld beantragt wird, einer Frau an seiner Stelle gebühren würde,
+- 4. für einen Beamten 80 % des auf den Kalendertag entfallenden fiktiv zu berechnenden Wochengeldes, welches anlässlich der Geburt jenes Kindes, für welches Kinderbetreuungsgeld beantragt wird, einer Vertragsbediensteten an seiner Stelle gebühren würde oder
 - 5. sofern Z 1 bis 4 nicht anwendbar sind:
 | Summe der maßgeblichen Einkünfte x 0,62 + 4000 365 |
+Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe, dass auf den Zeitraum vor den letzten acht Wochen vor Geburt des Kindes und nicht auf den Eintritt des Versicherungsfalles der Mutterschaft abzustellen ist.
 (2) Das Kinderbetreuungsgeld nach Abs. 1 beträgt in jedem Fall mindestens den Tagsatz nach Abs. 1 Z 5, höchstens jedoch 66 € täglich.
-(3) Maßgebliche Einkünfte sind jene Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 des EStG 1988 sowie Einkünfte gemäß § 2 Abs. 3 Z 4 des EStG 1988, wenn sie auf Grund eines bestehenden Dienstverhältnisses erzielt wurden, die im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das letzte Kalenderjahr vor der Geburt des Kindes, in dem kein Kinderbetreuungsgeld bezogen wurde, ausgewiesen sind. Danach sind die Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 EStG 1988 um 3,5 % zu erhöhen. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für das betreffende Kalenderjahr vor, ist der erste erlassene Einkommensteuerbescheid für das betreffende Kalenderjahr heranzuziehen. Bis zur Feststellung der tatsächlichen Höhe gebührt Kinderbetreuungsgeld vorläufig in der nach § 33 Abs. 5 festgelegten Höhe. Abweichend von § 30 erfolgt eine Berichtigung der Leistungshöhe aufgrund späterer Abänderungen und Aufhebungen dieses Einkommensteuerbescheides (insbesondere nach den §§ 276 Absatz 1, 293 bis 303 BAO), sofern die Berichtigung ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sowie die einem Abgeordneten zum Europäischen Parlament oder seinem Hinterbliebenen nach Artikel 9 des Abgeordnetenstatuts des Europäischen Parlaments gebührenden Bezüge sind bei der Ermittlung der Höhe des Kinderbetreuungsgeldes wie steuerpflichtige Einkünfte zu behandeln.
+(3) Maßgebliche Einkünfte sind jene Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 des EStG 1988 sowie Einkünfte gemäß § 2 Abs. 3 Z 4 des EStG 1988, wenn sie auf Grund eines bestehenden Dienstverhältnisses erzielt wurden, die im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das letzte Kalenderjahr vor der Geburt des Kindes, in dem kein Kinderbetreuungsgeld bezogen wurde, maximal jedoch in dem der Geburt drittvorangegangenen Kalenderjahr, ausgewiesen sind. Danach sind die Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 EStG 1988 um 3,5 % zu erhöhen. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für das betreffende Kalenderjahr vor, ist der erste erlassene Einkommensteuerbescheid für das betreffende Kalenderjahr heranzuziehen. Bis zur Feststellung der tatsächlichen Höhe gebührt Kinderbetreuungsgeld vorläufig in der nach § 33 Abs. 5 festgelegten Höhe. Abweichend von § 30 erfolgt eine Berichtigung der Leistungshöhe aufgrund späterer Abänderungen und Aufhebungen dieses Einkommensteuerbescheides (insbesondere nach den §§ 276 Absatz 1, 293 bis 303 BAO), sofern die Berichtigung ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist. Die auf Grund von völkerrechtlichen Verträgen steuerbefreiten Einkünfte sowie die einem Abgeordneten zum Europäischen Parlament oder seinem Hinterbliebenen nach Artikel 9 des Abgeordnetenstatuts des Europäischen Parlaments gebührenden Bezüge sind bei der Ermittlung der Höhe des Kinderbetreuungsgeldes wie steuerpflichtige Einkünfte zu behandeln.
 (4) Werden die im § 24c vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, wird der Tagesbetrag ab dem 10. Lebensmonat des Kindes um 16,5 € reduziert.
 
 ## § 24b
@@ -272,14 +273,14 @@ besteht, sofern fünf Untersuchungen während der Schwangerschaft und weitere f�
 § 24d. § 1, 2 Abs. 2, 3, 5 und 6, § 4, § 5 Abs. 3 bis 6, § 6, § 7 Abs. 1, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein einmaliger Umstieg vom Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld nach § 5c ist pro Elternteil binnen drei Jahren ab Bezugsbeginn dieses Elternteiles möglich, sofern der für diesen Elternteil nach § 24a Abs. 1 ermittelte Tagesbetrag unter 33 € liegt oder dieser Elternteil die Anspruchsvoraussetzung nach § 24 Abs. 1 Z 2 nicht erfüllt. Der Umstieg bewirkt einen Anspruch auf Kinderbetreuungsgeld nach § 5c, so als ob diese Leistungsart anstatt des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens beantragt und bezogen worden wäre, der Antrag auf Umstieg bindet jedoch abweichend von § 26a nicht den anderen Elternteil. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche. Der Bezug von Kinderbetreuungsgeld nach diesem Abschnitt schließt einen Bezug von Kinderbetreuungsgeld nach Abschnitt 2 aus.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40111575","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40134782","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Abschnitt 5a**
 **Zuständigkeit und Verfahren**
 **Zuständigkeit**
 § 25. (1) In Angelegenheiten des Kinderbetreuungsgeldes sowie der Beihilfe zu dieser Leistung ist jener gesetzliche Krankenversicherungsträger zuständig, dessen Zuständigkeit sich aus § 28 für die Durchführung der Krankenversicherung ergibt.
-(2) Die Krankenversicherungsträger haben die im Abs. 1 genannten Angelegenheiten im übertragenen Wirkungsbereich zu vollziehen.
-(3) Für die finanzielle Abwicklung und die Koordinierung der Krankenversicherungsträger in Angelegenheiten der Leistungen nach diesem Bundesgesetz wird die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum unter Bedachtnahme auf Abs. 4 eingerichtet. Der Niederösterreichischen Gebietskrankenkasse obliegt auch die Auszahlung dieser Leistungen. Die Durchführung des Verfahrens obliegt dem nach Abs. 1 zuständigen Krankenversicherungsträger.
+(2) Die Krankenversicherungsträger haben die im Abs. 1 genannten Angelegenheiten im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend zu vollziehen.
+(3) Für die finanzielle Abwicklung und die Koordinierung der Krankenversicherungsträger in Angelegenheiten der Leistungen nach diesem Bundesgesetz wird die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum unter Bedachtnahme auf Abs. 4 und als Verbindungsstelle im Sinne der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit eingerichtet. Der Niederösterreichischen Gebietskrankenkasse obliegt auch die Auszahlung dieser Leistungen. Die Durchführung des Verfahrens obliegt dem nach Abs. 1 zuständigen Krankenversicherungsträger.
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger hat den Betrieb eines entsprechenden Datennetzes bis längstens 1. Oktober 2001 sicherzustellen.
 
 ## § 25a
@@ -342,13 +343,13 @@ Als versichert im Sinne der Z 2 gelten auch Angehörige, für die Anspruch auf L
 (2) Wenn sich die Zuerkennung oder die Bemessung einer Leistung nach diesem Bundesgesetz nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40111578","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 31","id":"NOR40134783","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Rückforderung**
 § 31. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Leistungsbezieher zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen musste, dass die Leistung nicht oder nicht in dieser Höhe gebührte.
 (2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn rückwirkend eine Tatsache festgestellt wurde, bei deren Vorliegen kein Anspruch besteht oder die zur Ermittlung des Gesamtbetrages der maßgeblichen Einkünfte (§§ 8, 8b) erforderliche Mitwirkung trotz Aufforderung innerhalb angemessener Frist verweigert wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund des von der Abgabenbehörde an die Niederösterreichische Gebietskrankenkasse übermittelten Gesamtbetrages der maßgeblichen Einkünfte ergibt, dass die Leistung nicht oder nicht in diesem Umfang gebührt hat.
 (3) Wenn eine dritte Person eine ihr obliegende Anzeige vorsätzlich oder grob fahrlässig unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht hat, kann sie zum Ersatz verpflichtet werden. Hat der Partner (§§ 12, 13) den unberechtigten Bezug der Beihilfe zum pauschalen Kinderbetreuungsgeld verursacht, kann er zum Ersatz der Leistung verpflichtet werden. § 31 Abs. 2 letzter Satz gilt sinngemäß auch für den Partner.
-(4) Rückforderungen, die gemäß den Abs. 1 bis 3 vorgeschrieben wurden, können auf die zu erbringenden Leistungen bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Leistungsanspruch entsprechend. Der Krankenversicherungsträger kann unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers
+(4) Rückforderungen, die gemäß den Abs. 1 bis 3 vorgeschrieben wurden, können auf die zu erbringenden Leistungen bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Leistungsanspruch entsprechend. Zum Zwecke der Forderungssicherung kann eine vorläufige Aufrechnung bis zur Hälfte der zu erbringenden Leistungen erfolgen. Der Krankenversicherungsträger kann unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers
 - 1. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen (Ratenzahlungen) zulassen,
 - 2. die rechtskräftige Rückforderung stunden,
 - 3. auf die rechtskräftige Rückforderung ganz oder teilweise verzichten.
@@ -358,11 +359,12 @@ Dabei sind die §§ 60 bis 62 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1
 (7) Die Ausstellung von Bescheiden über Rückforderungen von Leistungen nach diesem Bundesgesetz ist nur binnen 7 Jahren, gerechnet ab Ablauf des Kalenderjahres, in welchem diese Leistungen zu Unrecht bezogen wurden, zulässig. Ein Bescheid über eine Rückforderung tritt nach Ablauf von 3 Jahren ab dem Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde; § 68 Abs. 2 ASVG zweiter und dritter Satz gelten sinngemäß. Das Recht auf Berichtigung (§ 30) der vorläufigen Auszahlung gemäß § 33 Abs. 5 mangels Vorliegen eines erlassenen Einkommensteuerbescheides für das betreffende Kalenderjahr sowie das Recht auf Berichtigung aufgrund Abänderungen und Aufhebungen des Einkommensteuerbescheides nach § 24a Abs. 2 verjähren nach Ablauf von 3 Jahren ab Bezugsbeginn.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40111579","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 32","id":"NOR40134784","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Mitwirkungspflichten**
-§ 32. (1) Die Antragsteller haben bei der Feststellung des für den Anspruch auf Leistungen nach diesem Bundesgesetz maßgeblichen Sachverhaltes mitzuwirken.
+§ 32. (1) Der Antragsteller und der andere Elternteil haben bei der Feststellung des für den Anspruch auf Leistungen nach diesem Bundesgesetz maßgeblichen Sachverhaltes mitzuwirken.
 (2) Dienstgeber (§ 35 ASVG, § 13 B-KUVG) und sonstige meldepflichtige Personen und Stellen (§ 36 ASVG) sind verpflichtet, den Krankenversicherungsträgern alle für den Vollzug dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
+(3) Wer seinen Mitteilungs- oder Mitwirkungspflichten (§ 29, § 32 Abs. 1 und 2) trotz Aufforderung nicht oder nicht gehörig nachkommt, kann zum Ersatz der dadurch ausgelösten Verwaltungs- und Verfahrenskosten dem Krankenversicherungsträger gegenüber verpflichtet werden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40111580","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
@@ -401,7 +403,7 @@ Dabei sind die §§ 60 bis 62 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1
 (8) Der Hauptverband der österreichischen Sozialversicherungsträger hat auf Verlangen die in seinem Wirkungsbereich befindlichen Daten betreffend das Mutter-Kind-Pass-Untersuchungsprogramm dem Bundesminister für soziale Sicherheit und Generationen oder von diesem Bundesminister beauftragten Experten für den ausschließlichen Zweck der Evaluierung des Mutter-Kind-Pass-Untersuchungsprogrammes zur Verfügung zu stellen. Eine Weitergabe personenbezogener Daten ist untersagt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40111581","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 36","id":"NOR40134785","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Abschnitt 10**
 **Datenerhebung**
@@ -418,7 +420,7 @@ Dabei sind die §§ 60 bis 62 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1
 - 10. Bankverbindung und Kontonummer;
 - 11. Vertreter, Zahlungsempfänger sowie die Art und Dauer der Vollmacht;
 - 12. Zahlungsbeträge.
-(2) Die mit der Vollziehung betrauten Krankenversicherungsträger sind verpflichtet, im Wege der Niederösterreichischen Gebietskrankenkasse dem Bundesminister für soziale Sicherheit und Generationen insbesondere folgende Daten zur automationsunterstützten Besorgung der Statistik zu übermitteln:
+(2) Die mit der Vollziehung betrauten Krankenversicherungsträger sind verpflichtet, im Wege der Niederösterreichischen Gebietskrankenkasse dem Bundesminister für Wirtschaft, Familie und Jugend insbesondere folgende Daten zur automationsunterstützten Besorgung der Statistik zu übermitteln:
 - 1. Anzahl der Bezieher aufgegliedert nach Geschlecht und Varianten;
 - 2. Dauer des Bezuges;
 - 3. Häufigkeit des Wechsels;
@@ -427,22 +429,22 @@ Dabei sind die §§ 60 bis 62 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1
 - 6. Anzahl der Bezieher nach § 5 Abs. 4a und 4b.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40111582","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40134786","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Datenübermittlung**
-§ 37. (1) Die Abgabenbehörden haben den Krankenversicherungsträgern jene Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben darstellen, elektronisch zu übermitteln. Der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, Art und Weise des Verfahrens der elektronischen Übermittlung durch Verordnung festzulegen.
+§ 37. (1) Die Abgabenbehörden haben den Krankenversicherungsträgern jene Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben darstellen, elektronisch zu übermitteln. Der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend wird ermächtigt, Art und Weise des Verfahrens der elektronischen Übermittlung durch Verordnung festzulegen.
 (2) Im Sinne des Abs. 1 haben die Abgabenbehörden für Personen, deren Einkünfte zur Feststellung des Anspruches auf Leistungen nach diesem Bundesgesetz heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte Daten gemäß §§ 8, 8b sowie 24a sowie jene Daten, aus denen Ansprüche auf Familienbeihilfe hervorgehen, auf Anfrage den Krankenversicherungsträgern bekannt zu geben. Die abgabenrechtliche Geheimhaltungspflicht des § 48a BAO ist zu beachten.
 (3) Die Krankenversicherungsträger sind verpflichtet, den anderen Krankenversicherungsträgern auf deren Ersuchen die für die ordnungsgemäße Vollziehung dieses Bundesgesetzes erforderlichen Daten gemäß Abs. 1 und 2 sowie § 36 im Wege automationsunterstützter Datenübermittlung zur Verfügung zu stellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40111583","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 38","id":"NOR40134787","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Abschnitt 11**
 **Finanzierung**
 **Deckung des Aufwandes**
 § 38. (1) Für die finanzielle Abwicklung dieses Bundesgesetzes sind eigene Rechnungskreise einzurichten, die eine Zuordnung des erforderlichen Aufwandes der Krankenversicherungsträger unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit eindeutig ermöglichen. Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse die nachgewiesenen, erforderlichen und zuordenbaren Aufwendungen für die Leistungen, die Verfahrenskosten, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen.
-(2) Die anteiligen Verwaltungsaufwendungen einschließlich der Kosten für den Betrieb des Kompetenzzentrums gemäß 25 Abs. 3 können pauschal ermittelt und in der Höhe der festgesetzten Pauschalbeträge ersetzt werden. Der Bundesminister für soziale Sicherheit und Generationen hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen. Die Pauschalbeträge sind neu festzusetzen, wenn die anteiligen Verwaltungsaufwendungen, insbesondere auf Grund von Gesetzesänderungen, um mehr als 5 vH zu- oder abnehmen. Mit Wirkung ab 1. Jänner eines jeden Jahres sind die Pauschalbeträge mit der Aufwertungszahl des jeweiligen Kalenderjahres (§ 108a ASVG) zu vervielfachen und auf einen Cent zu runden.
-(3) Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand einschließlich der Implementierungskosten aller Krankenversicherungsträger zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen nach diesem Absatz und die Fälligkeit ist jeweils vom Bundesminister für soziale Sicherheit und Generationen auf der Grundlage der von der Niederösterreichischen Gebietskrankenkasse vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen. Die anteiligen erforderlichen und zuordenbaren Errichtungs- und Entwicklungskosten des Datennetzes sind dem Hauptverband der Sozialversicherungsträger zu ersetzen.
+(2) Die anteiligen Verwaltungsaufwendungen einschließlich der Kosten für den Betrieb des Kompetenzzentrums und der Verbindungsstelle gemäß 25 Abs. 3 können pauschal ermittelt und in der Höhe der festgesetzten Pauschalbeträge ersetzt werden. Der Bundesminister für Wirtschaft, Familie und Jugend hat die Pauschalbeträge nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen. Die Pauschalbeträge sind neu festzusetzen, wenn die anteiligen Verwaltungsaufwendungen, insbesondere auf Grund von Gesetzesänderungen, um mehr als 5 vH zu- oder abnehmen. Mit Wirkung ab 1. Jänner eines jeden Jahres sind die Pauschalbeträge mit der Aufwertungszahl des jeweiligen Kalenderjahres (§ 108a ASVG) zu vervielfachen und auf einen Cent zu runden.
+(3) Der Ausgleichsfonds für Familienbeihilfen hat der Niederösterreichischen Gebietskrankenkasse den nachgewiesenen, für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erforderlichen einmaligen Aufwand einschließlich der Implementierungskosten aller Krankenversicherungsträger zu ersetzen. Die Höhe des zustehenden Ersatzes der einmaligen Aufwendungen nach diesem Absatz und die Fälligkeit ist jeweils vom Bundesminister für Wirtschaft, Familie und Jugend auf der Grundlage der von der Niederösterreichischen Gebietskrankenkasse vorzulegenden Nachweise zu ermitteln und durch Verordnung festzusetzen. Die anteiligen erforderlichen und zuordenbaren Errichtungs- und Entwicklungskosten des Datennetzes sind dem Hauptverband der Sozialversicherungsträger zu ersetzen.
 (4) Für nachträgliche Anpassungen oder Investitionen insbesondere technischer Natur, die anlässlich der Vollziehung oder von Änderungen dieses Bundesgesetzes erforderlich werden, ist Abs. 3 sinngemäß anzuwenden.
 
 ## § 39
@@ -450,12 +452,6 @@ Dabei sind die §§ 60 bis 62 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1
 
 **Verrechnung**
 § 39. Der Ausgleichsfonds für Familienbeihilfen kann der Niederösterreichischen Gebietskrankenkasse die Aufwendungen aller zuständigen Krankenversicherungsträger für die Leistungen nach diesem Bundesgesetz bevorschussen. Die Endabrechnung ist jährlich im Nachhinein vorzunehmen.
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR40021491","since":"2002-01-01"} -->
-
-**Abgabe für Zuschüsse**
-§ 40. Die Abgabe für Zuschüsse zum Kinderbetreuungsgeld fließt dem Ausgleichsfonds für Familienbeihilfen zu.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40021492","since":"2002-01-01"} -->
@@ -468,17 +464,17 @@ Dabei sind die §§ 60 bis 62 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1
 (3) Die Krankenversicherungsträger sind berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das zentrale Gewerberegister und in das automationsunterstützt geführte Firmenbuch zu nehmen, soweit dies zur Erfüllung der Aufgaben nach diesem Bundesgesetz notwendig ist. Die Berechtigung zur Einsicht in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsicht in das Firmenbuch umfasst auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40091844","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+<!-- {"label":"§ 42","id":"NOR40134789","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Unterhaltsanspruch**
-§ 42. Das Kinderbetreuungsgeld und der Zuschuss zum Kinderbetreuungsgeld gelten weder als eigenes Einkommen des Kindes noch des beziehenden Elternteils und mindern nicht deren Unterhaltsansprüche.
+§ 42. Das Kinderbetreuungsgeld und die Beihilfe zum pauschalen Kinderbetreuungsgeld gelten weder als eigenes Einkommen des Kindes noch des beziehenden Elternteils und mindern nicht deren Unterhaltsansprüche.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40091845","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+<!-- {"label":"§ 43","id":"NOR40134790","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Pfändungsverbot und Steuerbefreiung**
-§ 43. (1) Der Anspruch auf Kinderbetreuungsgeld und der Anspruch auf Zuschuss zum Kinderbetreuungsgeld sind gemäß § 290 der Exekutionsordnung (EO), RGBl. Nr. 79/1896, nicht pfändbar.
-(2) Kinderbetreuungsgeld und Zuschuss zum Kinderbetreuungsgeld sind von der Einkommensteuer befreit und gehören auch nicht zur Bemessungsgrundlage für sonstige Abgaben und öffentlich-rechtliche Beiträge.
+§ 43. (1) Das pauschale Kinderbetreuungsgeld und die Beihilfe zum pauschalen Kinderbetreuungsgeld sind gemäß § 290 der Exekutionsordnung (EO), RGBl. Nr. 79/1896, nicht pfändbar.
+(2) Das Kinderbetreuungsgeld und die Beihilfe zum pauschalen Kinderbetreuungsgeld sind von der Einkommensteuer befreit und gehören auch nicht zur Bemessungsgrundlage für sonstige Abgaben und öffentlich-rechtliche Beiträge.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40021495","since":"2002-01-01"} -->
@@ -488,12 +484,14 @@ Dabei sind die §§ 60 bis 62 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1
 (2) Der Ersatz des Aufwandes gemäß § 38 stellt kein Entgelt im Sinne des Umsatzsteuergesetzes 1994 (UStG 1994), BGBl. Nr. 663, dar.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40091846","since":"2008-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
+<!-- {"label":"§ 45","id":"NOR40134791","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Verwaltungsstrafbestimmung**
-§ 45. Personen, die grob fahrlässig oder vorsätzlich unwahre Angaben gemacht haben oder maßgebliche Tatsachen verschwiegen haben und dadurch
-- 1. zu Unrecht eine Leistung nach diesem Bundesgesetz bezogen haben oder
-- 2. einer anderen Person zum unrechtmäßigen Bezug einer Leistung nach diesem Bundesgesetz verholfen haben
+§ 45. Personen,
+- 1. die grob fahrlässig oder vorsätzlich unwahre Angaben gemacht haben oder maßgebliche Tatsachen verschwiegen haben und dadurch
+  - a) zu Unrecht eine Leistung nach diesem Bundesgesetz bezogen haben oder
+  - b) einer anderen Person zum unrechtmäßigen Bezug einer Leistung nach diesem Bundesgesetz verholfen haben oder
+- 2. die ihren Mitteilungs- und Mitwirkungspflichten (§§ 29, 32 Abs. 1 und 2) nicht oder nicht gehörig nachgekommen sind,
 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2 000 € zu bestrafen.
 
 ## § 46
@@ -509,12 +507,12 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 47. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, soweit nicht ausdrücklich anderes bestimmt ist, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40021499","since":"2002-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40134792","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
 
 **Vollzug**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind betraut
-- 1. hinsichtlich des Abschnittes 4 sowie des § 37 Abs. 1 und 2 der Bundesminister für Finanzen,
-- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Sicherheit und Generationen.
+- 1. hinsichtlich des § 37 Abs. 1 und 2 der Bundesminister für Finanzen,
+- 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft, Familie und Jugend.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40111584","since":"2009-11-18","amended_by":"BGBl. I Nr. 116/2009"} -->
