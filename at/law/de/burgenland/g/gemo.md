@@ -216,13 +216,13 @@ Dieses Gelöbnis ist durch die Worte „Ich gelobe” abzulegen.
 (3) Die näheren Bestimmungen über das Enden des Mandats eines Mitglieds des Gemeinderats, das Enden des Amts eines Mitglieds des Gemeindevorstands und des Bürgermeisters sowie über die Neubesetzung frei gewordener Stellen enthält die Gemeindewahlordnung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40004124","since":"2003-08-13"} -->
+<!-- {"label":"§ 20","id":"LBG40013264","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
 
 **5. Abschnitt**
 **Gemeindeverbände und Verwaltungsgemeinschaften**
 **§ 20**
 **Gemeindeverbände**
-(1) Soweit nicht die Bundesgesetzgebung zuständig ist, kann durch Landesgesetz für einzelne Zwecke die Bildung von Gemeindeverbänden vorgesehen werden. Soweit solche Gemeindeverbände Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde besorgen sollen, ist den verbandsangehörigen Gemeinden ein maßgebender Einfluss auf die Besorgung der Aufgaben des Verbands einzuräumen. Bei der nach Maßgabe besonderer Gesetze zulässigen Bildung von Gemeindeverbänden im Wege der Vollziehung sind die beteiligten Gemeinden vorher zu hören.
+(1) Soweit nicht die Bundesgesetzgebung zuständig ist, kann durch Landesgesetz zur Besorgung von Angelegenheiten der Wirkungsbereiche der Gemeinde die Bildung von Gemeindeverbänden vorgesehen werden. Soweit solche Gemeindeverbände Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde besorgen sollen, sind die Organe der Gemeindeverbände nach demokratischen Grundsätzen zu bilden. Bei der nach Maßgabe besonderer Gesetze zulässigen Bildung von Gemeindeverbänden im Wege der Vollziehung sind die beteiligten Gemeinden vorher zu hören.
 (2) Das Nähere wird durch Landesgesetz bestimmt.
 
 ## § 21
@@ -733,11 +733,20 @@ Der übertragene Wirkungsbereich umfasst die Angelegenheiten, die die Gemeinde n
 **Eigentumsverzeichnis**
 Das gesamte Eigentum der Gemeinde, ihre Rechte und Verpflichtungen sowie ihre Beteiligungen sind laufend zu erfassen.
 
-## § 67
-<!-- {"label":"§ 67","id":"LBG40004171","since":"2003-08-13"} -->
+## § 66a
+<!-- {"label":"§ 66a","id":"LBG40013265","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
 
 **2. Abschnitt**
 **Haushaltsführung**
+**§ 66a**
+**Mittelfristiger Finanzplan**
+(1) Die Gemeinde hat für einen Zeitraum von fünf Haushaltsjahren einen mittelfristigen Finanzplan aufzustellen. Bei der Beschlussfassung über den Voranschlag hat sich die Gemeinde an den Vorgaben des mittelfristigen Finanzplans zu orientieren. Das erste Haushaltsjahr des mittelfristigen Finanzplans fällt mit dem Haushaltsjahr zusammen, für das jeweils der Voranschlag erstellt wird.
+(2) Die Erstellung des mittelfristigen Finanzplans hat unter Berücksichtigung jener Grundsätze und Empfehlungen zu erfolgen, die das nach Art. 6 der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über eine Weiterführung der stabilitätsorientierten Budgetpolitik (Österreichischer Stabilitätspakt 2011), LGBl. Nr. 72/2011, eingerichtete Koordinationskomitee des Landes festlegt. Nähere Regelungen zur Erstellung des mittelfristigen Finanzplans entsprechend dem Österreichischen Stabilitätspakt 2011 werden durch Verordnung der Landesregierung festgelegt.
+(3) Der mittelfristige Finanzplan ist jährlich zugleich mit dem Voranschlag für das nächste Haushaltsjahr der Entwicklung anzupassen und um ein weiteres Haushaltsjahr fortzuführen.
+
+## § 67
+<!-- {"label":"§ 67","id":"LBG40020789","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
+
 **§ 67**
 **Voranschlag**
 (1) Der Gemeindehaushalt ist nach dem Voranschlag zu führen. Dieser ist für jedes Haushaltsjahr so rechtzeitig zu erstellen und zu beschließen, dass er mit Beginn des Haushaltsjahres in Wirksamkeit treten kann.
@@ -754,19 +763,20 @@ Außerordentliche Einnahmen sind:
 (6) Im Voranschlag jener Gemeinden, die in Ortsverwaltungsteile gemäß § 1 Abs. 3 unterteilt sind, müssen - unbeschadet der gemäß § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 erfolgten Regelung der Voranschläge - Ausgaben den einzelnen Ortsverwaltungsteilen zugeordnet werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40010441","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
+<!-- {"label":"§ 68","id":"LBG40013266","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
 
 **§ 68**
 **Beschlussfassung über den Voranschlag**
 (1) Der Bürgermeister hat nach Anhörung des Gemeindevorstands den Voranschlagsentwurf zu erstellen und im Gemeindeamt zur öffentlichen Einsicht aufzulegen. Die Auflage ist in ortsüblicher Weise mit dem Hinweis kundzumachen, dass es jedem wahlberechtigten Gemeindemitglied freisteht, zum Voranschlagsentwurf innerhalb der Auflagefrist beim Gemeindeamt schriftliche Einwendungen einzubringen. Eingebrachte Einwendungen sind dem Voranschlagsentwurf beizuschließen und bei den Beratungen des Gemeinderats über den Voranschlag auch in Erwägung zu ziehen. Jeder Gemeinderatspartei ist binnen drei Tagen nach Beginn der Auflagefrist eine Ausfertigung des Voranschlagsentwurfs kostenlos zuzusenden.
 (2) Bei der Beratung und Beschlussfassung über den Voranschlag hat der Gemeinderat gleichzeitig zu beschließen:
-- 1. die Abgaben, insbesondere die festzusetzenden Abgabensätze und die Entgelte für die Benützung von Gemeindeeinrichtungen und - anlagen; bei bereits in den Gemeinden bestehenden Abgaben bedarf es lediglich eines Beschlusses des Gemeinderats, wenn Änderungen gegenüber dem vorangegangenen Haushaltsjahr beabsichtigt oder erforderlich sind;
+- 1. die Abgaben, insbesondere die festzusetzenden Abgabensätze und die Entgelte für die Benützung von Gemeindeeinrichtungen und -anlagen; bei bereits in den Gemeinden bestehenden Abgaben bedarf es lediglich eines Beschlusses des Gemeinderats, wenn Änderungen gegenüber dem vorangegangenen Haushaltsjahr beabsichtigt oder erforderlich sind;
 - 2. die Höhe der zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts erforderlichen Kassenkredite (§ 74);
-- 3. den Gesamtbetrag der Darlehen, die zur Deckung der Erfordernisse des außerordentlichen Voranschlags aufzunehmen sind, und
-- 4. den Dienstpostenplan.
-(3) Bei der Beschlussfassung des Voranschlags sind die Grundsätze über die Haushaltskoordinierung, die das nach Art. 1 der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden betreffend die Koordination der Haushaltsführung von Bund, Ländern und Gemeinden (Österreichischer Stabilitätspakt), LGBl. Nr. 40/1999, eingerichtete Koordinationskomitee des Landes festlegt, einzuhalten.
-(4) Nach Beschlussfassung hat der Bürgermeister den Voranschlag unverzüglich der Aufsichtsbehörde vorzulegen. Sofern der Voranschlag nicht rechtzeitig beschlossen werden kann, hat der Bürgermeister bis spätestens 31. Jänner des Haushaltsjahres den Entwurf des Voranschlags der Aufsichtsbehörde vorzulegen.
-(5) Der Bürgermeister hat den Voranschlag oder den Entwurf des Voranschlags (Abs. 4) der Aufsichtsbehörde im Wege der Datenfernverarbeitung zu übermitteln. Solange die Gemeinde über diese technische Möglichkeit nicht verfügt, kann die Datenübermittlung mittels maschinell lesbarer Datenträger erfolgen. Über Verlangen der Aufsichtsbehörde sind dieser zwei Ausfertigungen des Voranschlags oder Voranschlagsentwurfs auch in schriftlicher Form vorzulegen.
+- 3. den Gesamtbetrag der Darlehen, die zur Deckung der Erfordernisse des außerordentlichen Voranschlags aufzunehmen sind;
+- 4. den Dienstpostenplan und
+- 5. den mittelfristigen Finanzplan (§ 66a).
+(3) Bei der Beschlussfassung des Voranschlags sind die Grundsätze über die Haushaltskoordinierung, die das nach Art. 6 der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über eine Weiterführung der stabilitätsorientierten Budgetpolitik (Österreichischer Stabilitätspakt 2011), LGBl. Nr. 72/2011, eingerichtete Koordinationskomitee des Landes festlegt, einzuhalten.
+(4) Nach Beschlussfassung hat der Bürgermeister den Voranschlag und den mittelfristigen Finanzplan unverzüglich der Aufsichtsbehörde vorzulegen. Sofern der Voranschlag nicht rechtzeitig beschlossen werden kann, hat der Bürgermeister bis spätestens 31. Jänner des Haushaltsjahres den Entwurf des Voranschlags der Aufsichtsbehörde vorzulegen. Gleiches gilt für den mittelfristigen Finanzplan.
+(5) Der Bürgermeister hat den Voranschlag oder den Entwurf des Voranschlags (Abs. 4) und den mittelfristigen Finanzplan oder den Entwurf des mittelfristigen Finanzplans (Abs. 4) der Aufsichtsbehörde im Wege der Datenfernverarbeitung zu übermitteln. Über Verlangen der Aufsichtsbehörde sind dieser zwei Ausfertigungen des Voranschlags oder Voranschlagsentwurfes und des mittelfristigen Finanzplans oder Entwurfes des mittelfristigen Finanzplans auch in schriftlicher Form vorzulegen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"LBG40004173","since":"2003-08-13"} -->
@@ -801,23 +811,25 @@ Außerordentliche Einnahmen sind:
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen außer- und überplanmäßigen Ausgaben unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40004176","since":"2003-08-13"} -->
+<!-- {"label":"§ 72","id":"LBG40013267","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
 
 **§ 72**
 **Aufnahme von Darlehen**
 (1) Darlehen dürfen nur im Rahmen des außerordentlichen Voranschlags zur Bestreitung eines außerordentlichen Bedarfs aufgenommen werden, wenn eine anderweitige Bedeckung fehlt und die Verzinsung und Tilgung des aufzunehmenden Darlehens die Erfüllung der der Gemeinde obliegenden gesetzlichen Aufgaben und der privatrechtlichen Verpflichtungen nicht gefährdet.
 (2) Darlehen, die das nach dem Voranschlags- und Rechnungsquerschnitt zu ermittelnde Maastricht-Defizit (Finanzierungssaldo) nachteilig verändern, dürfen nur aufgenommen werden, wenn
-- 1. sie den Grundsätzen über die Haushaltskoordinierung entsprechen, die das nach Art. 1 der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden betreffend die Koordination der Haushaltsführung von Bund, Ländern und Gemeinden (Österreichischer Stabilitätspakt), LGBl. Nr. 40/1999, eingerichtete Koordinationskomitee des Landes festlegt, und
-- 2. die Prüfung aller anderen Finanzierungsmöglichkeiten sie unumgänglich erscheinen lassen.
+- 1. sie den Grundsätzen über die Haushaltskoordinierung entsprechen, die das nach Art. 6 der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über eine Weiterführung der stabilitätsorientierten Budgetpolitik (Österreichischer Stabilitätspakt 2011), LGBl. Nr. 72/2011, eingerichtete Koordinationskomitee des Landes festlegt, und
+- 2. die Prüfung aller anderen Finanzierungsmöglichkeiten sie unumgänglich erscheinen lässt.
 (3) Darlehen, die für Zwecke einer wirtschaftlichen Unternehmung aufgenommen werden sollen, die in Form eines marktbestimmten Betriebs geführt werden könnte, dürfen unbeschadet anderer gesetzlicher Bestimmungen nur aufgenommen werden, wenn die Gemeinde für diesen Zweck einen marktbestimmten Betrieb einrichtet.
 (4) Wenn Darlehen aufgenommen werden, die mit dem Gesamtbetrag auf einmal zur Rückzahlung fällig werden, sind die Mittel zur Tilgung in einer Tilgungsrücklage anzusammeln.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40004177","since":"2003-08-13"} -->
+<!-- {"label":"§ 73","id":"LBG40013268","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
 
 **§ 73**
-**Gewährung von Darlehen und Übernahme von Bürgschaften**
-Die Gemeinde darf Darlehen nur gewähren sowie Bürgschaften nur übernehmen, wenn hiefür ein besonderes Interesse der Gemeinde gegeben ist und der Schuldner den Nachweis erbringt, dass eine ordnungsgemäße Verzinsung und Tilgung gesichert ist.
+**Gewährung von Darlehen und Übernahme von Haftungen**
+(1) Die Gemeinde darf Darlehen nur gewähren sowie Bürgschaften und sonstige Haftungen nur übernehmen, wenn hiefür ein besonderes Interesse der Gemeinde gegeben ist und der Schuldner den Nachweis erbringt, dass eine ordnungsgemäße Verzinsung und Tilgung gesichert ist.
+(2) Die Gemeinde darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Gemeinde liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
+(3) Soweit dies zur Erfüllung der Verpflichtung aus der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden betreffend die Koordination der Haushaltsführung von Bund, Ländern und Gemeinden (Österreichischer Stabilitätspakt 2011, LGBl. Nr. 72/2011) erforderlich ist, hat die Landesregierung durch Verordnung weitere Voraussetzungen für die Übernahme von Haftungen, insbesondere eine Haftungsobergrenze festzulegen und zu bestimmen, welche Risikovorsorge für den Fall einer Inanspruchnahme zu bilden ist.
 
 ## § 74
 <!-- {"label":"§ 74","id":"LBG40004178","since":"2003-08-13"} -->
@@ -827,11 +839,11 @@ Die Gemeinde darf Darlehen nur gewähren sowie Bürgschaften nur übernehmen, we
 Zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts kann die Gemeinde Kassenkredite aufnehmen. Diese sind aus ordentlichen Einnahmen innerhalb des Haushaltsjahres zurückzuzahlen und dürfen ein Sechstel der veranschlagten Einnahmen des ordentlichen Haushalts nicht überschreiten.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40010443","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
+<!-- {"label":"§ 75","id":"LBG40013269","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
 
 **§ 75**
 **Erstellung des Rechnungsabschlusses**
-(1) Nach Ablauf des Haushaltsjahres hat der Bürgermeister den Rechnungsabschluss zu erstellen. Der Rechnungsabschluss umfasst den Kassenabschluss, die Haushaltsrechnung und die Vermögensrechnung. Der Kassenabschluss hat die gesamte Kassengebarung nachzuweisen. Die Haushaltsrechnung hat alle Einnahmen und Ausgaben des Haushaltsplans in der Gliederung des Voranschlags zu enthalten; sie muss im Besonderen nachweisen, inwieweit der Voranschlag eingehalten wurde und welcher Überschuss oder Fehlbetrag sich am Ende des Haushaltsjahres ergibt. In der Vermögensrechnung sind der Stand des Vermögens und der Schulden am Beginn und am Ende des Haushaltsjahres sowie Änderungen, die im Laufe des Haushaltsjahres eingetreten sind, anzugeben.
+(1) Nach Ablauf des Haushaltsjahres hat der Bürgermeister den Rechnungsabschluss zu erstellen. Der Rechnungsabschluss umfasst den Kassenabschluss, die Haushaltsrechnung und die Vermögensrechnung. Der Kassenabschluss hat die gesamte Kassengebarung nachzuweisen. Die Haushaltsrechnung hat alle Einnahmen und Ausgaben des Haushaltsplans in der Gliederung des Voranschlags zu enthalten; sie muss im Besonderen nachweisen, inwieweit der Voranschlag eingehalten wurde und welcher Überschuss oder Fehlbetrag sich am Ende des Haushaltsjahres ergibt. In der Vermögensrechnung sind der Stand des Vermögens und der Schulden am Beginn und am Ende des Haushaltsjahres sowie Änderungen, die im Laufe des Haushaltsjahres eingetreten sind, anzugeben. Alle Haftungen aus dem Verantwortungsbereich der Gemeinde sind übersichtlich darzustellen, wobei zu jeder Haftung der Haftungsrahmen, der Stand am Beginn des Haushaltsjahres, die Veränderungen während des Haushaltsjahres (Zu- und Abgänge) und der Stand am Schluss des Haushaltsjahres auszuweisen sind.
 (2) Bei Erstellung des Rechnungsabschlusses sind die vom Bundesministerium für Finanzen im Einvernehmen mit dem Rechnungshof auf Grund des § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 erlassenen Vorschriften und Richtlinien zu beachten.
 (3) Der Rechnungsabschluss ist vor der Vorlage an den Gemeinderat, die spätestens drei Monate nach Ablauf des Haushaltsjahres zu erfolgen hat, im Gemeindeamt zur öffentlichen Einsicht aufzulegen. Die Auflage ist mit dem Hinweis kundzumachen, dass es jedem wahlberechtigten Gemeindemitglied freisteht zum Rechnungsabschluss innerhalb der Auflagefrist (§ 81) beim Gemeindeamt schriftliche Einwendungen einzubringen. Allfällig eingebrachte Einwendungen sind dem Rechnungsabschluss bei Vorlage an den Gemeinderat anzuschließen. Jeder Gemeinderatspartei ist binnen drei Tagen nach Beginn der Auflagefrist eine Ausfertigung des Rechnungsabschlusses kostenlos zuzusenden.
 (4) Falls sich bei der Beratung des Rechnungsabschlusses durch den Gemeinderat keine Anstände ergeben oder die Anstände behoben wurden, hat der Gemeinderat über den Rechnungsabschluss zu beschließen.
@@ -1067,12 +1079,14 @@ Die Interessenvertretungen der Gemeinden sind vor Erlassung von Gesetzen und Ver
 Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"LBG40010447","since":"2010-05-29","amended_by":"LGBl. Nr. 33/2010"} -->
+<!-- {"label":"§ 97","id":"LBG40013270","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
 
 **§ 97**
 **Übergangsbestimmungen**
 (1) Die Gemeinden bleiben in ihrem bisherigen Umfang als solche bestehen, ihre Namen und die ihnen verliehenen Berechtigungen zur Führung von Gemeindewappen, zur Bezeichnung als Städte, Märkte und Großgemeinden bleiben durch die Bestimmungen dieses Verfassungsgesetzes unberührt. Änderungen sind nur nach den Bestimmungen dieses Verfassungsgesetzes zulässig.
 (2) Bei den im Zeitpunkt des Inkrafttretens der Novelle LGBl. Nr. 33/2010 bestehenden Unternehmungen gemäß § 63 Abs. 2, die unter beherrschendem Einfluss der Gemeinde stehen, ist der Bericht gemäß § 63 Abs. 4 erstmalig im Kalenderjahr 2011 vorzulegen.
+(3) Wegen des rückwirkenden Inkrafttretens der Novelle LGBl. Nr. 27/2012 haben die Gemeinden den mittelfristigen Finanzplan gemäß § 66a im Haushaltsjahr 2012 erst mit dem Rechnungsabschluss für das Jahr 2011 zu beschließen und der Aufsichtsbehörde gemeinsam mit dem Rechnungsabschluss 2011 vorzulegen.
+(4) Verordnungen aufgrund der § 66a Abs. 2 und § 73 Abs. 3 können ab dem der Kundmachung folgenden Tag erlassen werden; sie können rückwirkend in Kraft gesetzt werden, jedoch frühestens mit dem im § 99 genannten Zeitpunkt.
 
 ## § 98
 <!-- {"label":"§ 98","id":"LBG40004202","since":"2003-08-13"} -->
@@ -1080,6 +1094,13 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 **§ 98**
 **Umsetzung von gemeinschaftsrechtlichen Bestimmungen**
 § 12 zweiter Satz, § 15 Abs. 2 erster Satz und § 17 Abs. 4 erster Satz ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122/14.
+
+## § 99
+<!-- {"label":"§ 99","id":"LBG40013271","since":"2012-01-01","amended_by":"LGBl. Nr. 27/2012"} -->
+
+**§ 99**
+**Inkrafttreten und Außerkrafttreten von Bestimmungen**
+Die Änderungen des Inhaltsverzeichnisses, des § 20 Abs. 1, § 66a, § 68 Abs. 2, 3, 4 und 5, § 72 Abs. 2, § 73, § 75 Abs. 1 und § 97 Abs. 3 und 4 in der Fassung des Verfassungsgesetzes LGBl. Nr. 27/2012 treten mit 1. Jänner 2012 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004097","since":"2003-08-13"} -->
