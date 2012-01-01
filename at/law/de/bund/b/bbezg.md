@@ -191,7 +191,7 @@ sind nach den für Bundesbeamte der höchsten Gebührenstufe geltenden Bestimmun
 (2) Abs. 1 und 1a und die §§ 13 und 14 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40060211","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40143383","since":"2012-01-01","amended_by":"BGBl. I Nr. 104/2012"} -->
 
 **Anrechnungsbetrag**
 § 13. (1) Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Bundesgesetz, so hat der Bund an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten. Als Pensionsversicherungsträger gelten auch die Versorgungseinrichtungen der gesetzlichen beruflichen Vertretungen der nach § 5 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, von der Pensionsversicherung ausgenommenen Personen.
@@ -290,3 +290,10 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 
 **Übergangsbestimmung für Mitglieder des Europäischen Parlaments**
 § 23. Auf Mitglieder des Europäischen Parlaments, die vor dem Inkrafttreten des Abgeordnetenstatuts des Europäischen Parlaments diesem bereits angehörten und wiedergewählt wurden und dem Präsidenten des Europäischen Parlaments bis zum 13. August 2009 schriftlich erklärt haben, dass auf sie weiterhin die Bestimmungen dieses Bundesgesetzes anzuwenden sind, sind § 1 Abs. 1, § 3 Abs. 1 Z 13 und Abs. 3, die Überschrift zu § 10, § 10 Abs. 9 und § 20 Z 1 in der bis zum Ablauf des 13. Juli 2009 geltenden Fassung weiter anzuwenden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40130033","since":"2012-01-01","amended_by":"BGBl. I Nr. 52/2011"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 52/2011**
+§ 24. (1) Abweichend von § 13 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2011 ist bis zum 31. März 2012 ein Anrechnungsbetrag für alle Kalenderjahre vor dem Jahr 2012 zu leisten, wenn in diesen Jahren Pensionsversicherungsbeiträge nach § 12 Abs. 1 entrichtet worden sind und für diese Zeiten noch kein Anrechnungsbetrag nach § 13 Abs. 3 geleistet wurde.
+(2) Für Aufwendungen parlamentarischer Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes, die im Jahr 2011 entstehen, gelten abweichend von dem in § 10 Abs. 10 vorgesehenen Prozentsatz von höchstens 2 % bzw. 1 % des Ausgangsbetrages 1 % bzw. 0,5 % des Ausgangsbeitrages
