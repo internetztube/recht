@@ -84,16 +84,10 @@ Abweichungen von diesen Zeitwerten sind nur dann zu berücksichtigen, wenn der t
 § 7. Zeitlich unkoordinierbare Betreuungsmaßnahmen liegen dann vor, wenn ein Pflegeplan wegen einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung des pflegebedürftigen Menschen nicht eingehalten werden kann und die Betreuungsmaßnahme unverzüglich erbracht werden muß.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12116304","since":"1999-02-01"} -->
+<!-- {"label":"§ 8","id":"NOR40135041","since":"2012-01-01","amended_by":"BGBl. II Nr. 453/2011"} -->
 
 **Sachverständigengutachten**
-§ 8. (1) Die Grundlage der Entscheidung bildet ein ärztliches Sachverständigengutachten. Erforderlichenfalls sind zur ganzheitlichen Beurteilung der Pflegesituation Personen aus anderen Bereichen, beispielsweise dem gehobenen Dienst für Gesundheits- und Krankenpflege, der Heil- und Sonderpädagogik, der Sozialarbeit, der Psychologie sowie der Psychotherapie beizuziehen.
-(2) Das Sachverständigengutachten hat jedenfalls zu enthalten:
-- 1. die Anamnese, die Diagnose und die voraussichtliche Entwicklung der Behinderung,
-- 2. den Befund über die Funktionsausfälle und die zumutbare Verwendung von Hilfsmitteln bzw. die Beschreibung der Defizite auf Grund der geistigen oder psychischen Behinderung,
-- 3. die Angabe, zu welchen Verrichtungen ständige Betreuung und Hilfe benötigt wird,
-- 4. eine Begründung für eine Abweichung von den in den §§ 1 Abs. 3 und 4 sowie 4 Abs. 2 festgelegten Richtwerten und Mindestwerten,
-- 5. begründete Angaben, ob die zusätzlichen Kriterien für die Stufen 5, 6 oder 7 vorliegen, wenn der Pflegebedarf durchschnittlich mehr als 180 Stunden monatlich beträgt.
+§ 8. Die Grundlage der Entscheidung über die Zuerkennung von Pflegegeld bildet jedenfalls ein ärztliches Sachverständigengutachten. Der Entscheidung über die Neubemessung des Pflegegeldes kann auch ein Sachverständigengutachten von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zugrunde gelegt werden. Erforderlichenfalls sind zur ganzheitlichen Beurteilung der Pflegesituation Personen aus anderen Bereichen, beispielsweise der Heil- und Sonderpädagogik, der Sozialarbeit, der Psychologie sowie der Psychotherapie beizuziehen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40135042","since":"2011-12-24","amended_by":"BGBl. II Nr. 453/2011"} -->
