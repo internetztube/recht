@@ -133,10 +133,10 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 (2) § 2b Abs. 1 zweiter und dritter Satz ist anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40115935","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40134070","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ruhegenuß.**
-§ 3. (1) Den im § 1 Abs. 1 bis 2 genannten Bundestheaterbediensteten gebührt, wenn sie in den Ruhestand treten oder in den Ruhestand versetzt werden, ein monatlicher Ruhegenuß unter der Voraussetzung, daß sie im Zeitpunkt der Versetzung in den Ruhestand anrechenbare Dienstzeiten von insgesamt mindestens 15 Jahren aufweisen. Der Anspruch auf Ruhegenuss erlischt durch den Verlust der österreichischen Staatsbürgerschaft oder der Staatsangehörigkeit eines vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes, wenn nicht die Staatsangehörigkeit eines anderen vom § 4 Abs. 1 Z 1 lit. b BDG 1979 erfassten Landes oder die österreichische Staatsbürgerschaft gegeben ist.
+§ 3. (1) Den im § 1 Abs. 1 bis 2 genannten Bundestheaterbediensteten gebührt, wenn sie in den Ruhestand treten oder in den Ruhestand versetzt werden, ein monatlicher Ruhegenuß unter der Voraussetzung, daß sie im Zeitpunkt der Versetzung in den Ruhestand anrechenbare Dienstzeiten von insgesamt mindestens 15 Jahren aufweisen.
 (2) Unter anrechenbaren Dienstzeiten im Sinne dieses Bundesgesetzes sind die der Ruhegenußbemessung zugrunde zu legenden Dienstzeiten (§ 7) zu verstehen.
 (3) Im Falle der Auflösung des Dienstverhältnisses wegen groben Verschuldens des Bundestheaterbediensteten gebührt kein Ruhegenuß.
 
@@ -356,6 +356,12 @@ Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst m
 - 2. für jede Vollwaise 36%
 des Ruhegenusses.
 
+## § 17c
+<!-- {"label":"§ 17c","id":"NOR40134075","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+
+**Kinderzuschuss**
+§ 17c. Bundestheaterbediensteten, die Anspruch auf Ruhegenuss haben, gebührt ein Kinderzuschuss nach den für Bundesbeamtinnen und Bundesbeamte und ihre Hinterbliebenen jeweils geltenden bundesgesetzlichen Vorschriften.
+
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR40066968","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
@@ -422,11 +428,11 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 § 18d. Anläßlich der Bemessung des Ruhegenusses ist ein Vergleichsruhegenuß gemäß § 18e zu berechnen. Soweit § 18e nichts anderes vorsieht, sind dabei die Bestimmungen dieses Bundesgesetzes sowie die auf dem Gebiete des Pensionsrechtes für Bundesbeamte und ihre Hinterbliebenen jeweils geltenden bundesgesetzlichen Vorschriften anzuwenden.
 
 ## § 18e
-<!-- {"label":"§ 18e","id":"NOR40043475","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 18e","id":"NOR40134071","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 § 18e. (1) Der Vergleichsruhegenuß wird auf der Grundlage der Ruhegenußermittlungsgrundlage ermittelt.
 (2) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußermittlungsgrundlage.
-(3) Als Ruhegenußermittlungsgrundlage gilt, abgesehen von den Bestimmungen der Abs. 5 bis 7, der letzte vertragsmäßig monatlich im voraus gebührende volle Dienstbezug bis zum Höchstausmaß von monatlich 5 096,3 €. Der Betrag von 5 096,3 € ändert sich jeweils um den gleichen Hundertsatz, um den das Gehalt eines Beamten des Dienststandes der Dienstklasse VIII, Gehaltsstufe 7, zuzüglich allfälliger Teuerungszulagen geändert wird. Sonderzulagen, die Kinderzulage, Pauschalien aller Art, Zulagen für besonders bezeichnete Dienstleistungen, insbesondere den Nebengebühren nach § 15 des Gehaltsgesetzes 1956, BGBl. Nr. 54, entsprechende Zulagen, bleiben außer Betracht.
+(3) Als Ruhegenußermittlungsgrundlage gilt, abgesehen von den Bestimmungen der Abs. 5 bis 7, der letzte vertragsmäßig monatlich im voraus gebührende volle Dienstbezug bis zum Höchstausmaß von monatlich 5 096,3 €. Der Betrag von 5 096,3 € ändert sich jeweils um den gleichen Hundertsatz, um den das Gehalt eines Beamten des Dienststandes der Dienstklasse VIII, Gehaltsstufe 7, zuzüglich allfälliger Teuerungszulagen geändert wird. Sonderzulagen, der Kinderzuschuss, Pauschalien aller Art, Zulagen für besonders bezeichnete Dienstleistungen, insbesondere den Nebengebühren nach § 15 des Gehaltsgesetzes 1956, BGBl. Nr. 54, entsprechende Zulagen, bleiben außer Betracht.
 (4) Ist zum Zeitpunkt des Ausscheidens eines Bundestheaterbediensteten aus dem Dienststand der
 - 1. für die nächste Vorrückung oder
 - 2. für das Erreichen der Dienstalterszulage
