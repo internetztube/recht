@@ -77,16 +77,16 @@ zu verstehen.
 
 **Übergangsbestimmungen**
 § 6. (1) Die Bundesanstalt „Statistik Österreich“ hat die Liste gemäß § 4 Abs. 1 zum Stichtag 30. Juni 2011 binnen 14 Tagen nach Kundmachung dieses Bundesgesetzes zu übermitteln.
-(2) (Anm.: tritt mit 1.1.2012 in Kraft)
-(3) (Anm.: tritt mit 1.1.2012 in Kraft)
+(2) Die erstmalige Erlassung der Verordnung gemäß § 3 Abs. 1 hat bis spätestens 31. Jänner 2012 zu erfolgen.
+(3) Die erstmalige Meldung der in die Verordnung aufgenommenen außerbudgetären Einheiten des Bundes gemäß § 3 Abs. 3 Z 2 hat binnen vier Wochen nach Inkrafttreten der Verordnung gemäß § 3 Abs. 1 zu erfolgen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40134828","since":"2012-01-01"} -->
 
 **Schlussbestimmungen**
-§ 7. (1) (Anm.: tritt mit 1.1.2012 in Kraft)
+§ 7. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nicht ausdrücklich etwas anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
-(3) (Anm.: tritt mit 1.1.2012 in Kraft)
+(3) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40134829","since":"2012-01-01"} -->
