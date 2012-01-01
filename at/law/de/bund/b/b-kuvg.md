@@ -298,7 +298,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
 - 1. für die in § 1 Abs. 1 Z. 1 bis 5 und 14 lit. a genannten Versicherten
   - a) das Gehalt oder der sonstige monatliche Bezug,
-  - b) die Haushaltszulage sowie die Kinderzulage,
+  - b) die Haushaltszulage sowie Kinderzulage und Kinderzuschuss,
   - c) die ruhegenußfähigen (pensionsfähigen) Zulagen,
   - d) die Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Pensionsgesetzes 1965,
   - e) allfällige Teuerungszulagen,
@@ -321,9 +321,10 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen.
 (8) Monatliche Beitragsgrundlage für die in der Krankenversicherung nach § 7a Selbstversicherten ist der Betrag gemäß § 5 Abs. 2 Z 2 ASVG.
 (__________________
-Anm. 1: Ab 1. 1. 2011 beträgt die Höchstbeitragsgrundlage 4 200,00 € vgl. BGBl. II Nr. 398/2010.
-Ab 1.1.2012 beträgt die Höchstbeitragsgrundlage 4 230,00 € vgl. BGBl. II Nr. 421/2011.
-Ab 1.1.2013 beträgt die Höchstbeitragsgrundlage 4 440,00 € vgl. BGBl. II Nr. 392/2012.)
+Anm. 1: Ab 1.1.2012 beträgt die Höchstbeitragsgrundlage 4 230,00 € vgl. BGBl. II Nr. 421/2011.
+Ab 1.1.2013 beträgt die Höchstbeitragsgrundlage 4 440,00 € vgl. BGBl. II Nr. 392/2012.
+Ab 1.1.2014 beträgt die Höchstbeitragsgrundlage 4 530,00 € vgl. BGBl. II Nr. 498/2013.
+Ab 1.1.2015 beträgt die Höchstbeitragsgrundlage 4 650,00 € vgl. BGBl. II Nr. 289/2014.)
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40066228","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
