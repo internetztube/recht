@@ -654,6 +654,16 @@ Die Höchstpreise haben sich an der Preisentwicklung in vergleichbaren europäis
 
 § 42. Fehlergrenzen dürfen nicht einseitig ausgenützt werden.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR40124111","since":"2012-01-01","amended_by":"BGBl. I Nr. 115/2010"} -->
+
+§ 43. (1) Im rechtsgeschäftlichen Verkehr mit losen Produkten dürfen der Preisermittlung auf Basis der Masse nur Nettogewichtswerte zugrunde gelegt werden.
+(2) Die Bestimmungen des Abs. 1 sind nicht anzuwenden auf:
+- 1. das Mitverwiegen von Trennblättern mit einer Masse von höchstens 1 g pro Blatt;
+- 2. den rechtsgeschäftlichen Verkehr mit Personen, die die Produkte in ihrer selbständigen beruflichen oder gewerblichen Tätigkeit verwenden;
+- 3. vom Käufer selbst durchgeführte Messvorgänge;
+- 4. handelsübliche Schutzpapiere loser Süßwaren, insbesondere Pralinen oder Bonbons.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40124112","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
 
