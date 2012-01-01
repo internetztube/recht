@@ -420,7 +420,7 @@ zu fördern.
 (4) Die Urlaubs- und Abfertigungskasse hat der Betrieblichen Vorsorgekasse nach § 33b von den eingehobenen Zuschlägen nach Abs. 3 binnen zwei Wochen nach deren Fälligkeit die Abfertigungsbeiträge zu überweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40108442","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+<!-- {"label":"§ 21a","id":"NOR40130016","since":"2012-01-01","amended_by":"BGBl. I Nr. 51/2011"} -->
 
 **Zuschlagsentrichtung**
 § 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 zu entrichten.
@@ -431,6 +431,7 @@ zu fördern.
 (6) Der Zuschlag nach Abs. 5 ist auch für die Dauer des Krankenstandes eines Arbeitnehmers zu entrichten (§ 5 lit. c), sofern der Arbeitnehmer in der dem Krankenstand vorausgehenden Anwartschaftswoche mehr als die Hälfte der gesetzlichen oder vertraglich vereinbarten Arbeitszeit im Akkord beschäftigt war.
 (7) Die Berechnung der Zuschläge für Zeiten, die die Urlaubs- und Abfertigungskasse gemäß Abs. 2 selbst zu leisten hat, richtet sich nach den Zuschlägen, die zuletzt vom Arbeitgeber zu entrichten waren.
 (8) Die für den einzelnen Arbeitnehmer zu berechnenden Zuschlagsleistungen sind in Euro, gerundet auf zwei Dezimalstellen, zu berechnen.
+(9) Für überlassene Arbeitnehmer kann der Beschäftiger die Zuschläge entrichten, mit der Wirkung, dass insoweit die Zuschlagspflicht des Überlassers entfällt. Der Beschäftiger hat dabei den Überlasser, die Arbeitnehmer und die Zeiträume, für die die Zuschläge entrichtet werden, eindeutig zu bezeichnen und den der Berechnung der Lohnzuschläge der jeweiligen Arbeitnehmer zugrundeliegenden kollektivvertraglichen Stundenlohn bekannt zu geben. Die entrichteten Zuschläge wirken für den Beschäftiger gegenüber dem Überlasser schuldbefreiend. Soweit der Beschäftiger für überlassene Arbeitnehmer die Zuschläge entrichtet, entfällt seine Haftung gemäß § 14 des Arbeitskräfteüberlassungsgesetzes (AÜG), BGBl. Nr. 196/1988. Der Beschäftiger hat den Überlasser zu informieren, wenn er beabsichtigt, die Lohnzuschläge für überlassene Arbeitnehmer zu entrichten.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40068668","since":"2006-05-01","amended_by":"BGBl. I Nr. 104/2005"} -->
