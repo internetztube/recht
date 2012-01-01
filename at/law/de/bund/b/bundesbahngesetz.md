@@ -377,10 +377,10 @@ Als monatliche Höchstbeitragsgrundlage nach § 45 ASVG gilt jeweils das Dreißi
 - 4. Annäherung des Berechnungssystems der Nebengebühren bei der Pension an jenes der Bundesbeamten durch schrittweise Anhebung des pauschalierten Nebengebührendurchschnittssatzes von 10% auf 15% und schrittweiser Anhebung der fixen Obergrenze um 25%.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40110046","since":"2009-08-19","amended_by":"BGBl. I Nr. 95/2009"} -->
+<!-- {"label":"§ 52a","id":"NOR40124730","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
-**Administrative Durchführung der Pensionsangelegenheiten sowie der Angelegenheiten nach dem Bundespflegegeldgesetz und dem Kriegsgefangenenentschädigungsgesetz**
-§ 52a. Die ÖBB-Holding AG oder eine von dieser beauftragte Gesellschaft oder Einrichtung führt die Pensionsangelegenheiten sowie die Angelegenheiten nach dem Bundespflegegeldgesetz und dem Kriegsgefangenenentschädigungsgesetz aller Personen, die Anspruch auf Leistungen nach dem Bundesbahn-Pensionsgesetz haben, administrativ durch.
+**Administrative Durchführung der Pensionsangelegenheiten**
+§ 52a. Die ÖBBHolding AG oder eine von dieser beauftragte Gesellschaft oder Einrichtung führt die Pensionsangelegenheiten aller Personen, die Anspruch auf Leistungen nach dem Bundesbahn-Pensionsgesetz haben, administrativ durch.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40048021","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
