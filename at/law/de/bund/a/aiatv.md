@@ -13,7 +13,7 @@ language_status: "official"
 # Verordnung Arbeitsinspektorate
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12109978","since":"1996-01-01","amended_by":"BGBl. Nr. 693/1995"} -->
+<!-- {"label":"§ 1","id":"NOR40134772","since":"2012-01-01","amended_by":"BGBl. II Nr. 451/2011"} -->
 
 **Aufsichtsbezirke der allgemeinen Arbeitsinspektorate**
 § 1. Das Bundesgebiet wird in folgende Aufsichtsbezirke der allgemeinen Arbeitsinspektorate eingeteilt:
@@ -26,11 +26,9 @@ language_status: "official"
 - 4. Aufsichtsbezirk:
 7., 12., 13., 14. und 15. Wiener Gemeindebezirk;
 - 5. Aufsichtsbezirk:
-- 23. Wiener Gemeindebezirk; die Verwaltungsbezirke Bruck a. d.
-Leitha, Mödling und Tulln; das rechts der Donau gelegene Gebiet des Verwaltungsbezirks Wien-Umgebung;
+23. Wiener Gemeindebezirk; die Verwaltungsbezirke Bruck a. d. Leitha, Mödling und Tulln; das rechts der Donau gelegene Gebiet des Verwaltungsbezirks Wien-Umgebung;
 - 6. Aufsichtsbezirk:
-- 21. und 22. Wiener Gemeindebezirk; die Verwaltungsbezirke
-Gänserndorf, Hollabrunn, Korneuburg und Mistelbach; das links der Donau gelegene Gebiet des Verwaltungsbezirks Wien-Umgebung;
+21. und 22. Wiener Gemeindebezirk; die Verwaltungsbezirke Gänserndorf, Hollabrunn, Korneuburg und Mistelbach; das links der Donau gelegene Gebiet des Verwaltungsbezirks Wien-Umgebung;
 - 7. Aufsichtsbezirk:
 die Stadt Wiener Neustadt; die Verwaltungsbezirke Baden, Neunkirchen und Wiener Neustadt;
 - 8. Aufsichtsbezirk:
@@ -42,7 +40,7 @@ das Land Salzburg;
 - 11. Aufsichtsbezirk:
 die Stadt Graz; die politischen Bezirke Deutschlandsberg, Feldbach, Fürstenfeld, Graz-Umgebung, Hartberg, Leibnitz, Radkersburg, Voitsberg und Weiz;
 - 12. Aufsichtsbezirk:
-die politischen Bezirke Bruck a. d. Mur, Judenburg, Knittelfeld, Leoben, Liezen, Mürzzuschlag und Murau;
+die politischen Bezirke Bruck a. d. Mur, Murtal, Leoben, Liezen, Mürzzuschlag und Murau;
 - 13. Aufsichtsbezirk:
 das Land Kärnten;
 - 14. Aufsichtsbezirk:
