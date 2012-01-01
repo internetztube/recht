@@ -292,7 +292,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40125161","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 19","id":"NOR40146679","since":"2012-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -334,7 +334,7 @@ Ab 1.1.2013 beträgt die Höchstbeitragsgrundlage 4 440,00 € vgl. BGBl. II Nr.
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40123589","since":"2011-01-01","amended_by":"BGBl. II Nr. 403/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40137788","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus Abs. 2 etwas anderes ergibt, 7,05% der Beitragsgrundlage (§ 19) zu leisten.
@@ -386,7 +386,7 @@ der Beitragsgrundlage.
 (2) Der Zusatzbeitrag nach § 20a sowie der Pauschalbeitrag nach § 20d sind unter Bedachtnahme auf Abs. 1 auch von den Sonderzahlungen zu leisten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40094917","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 22","id":"NOR40137790","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Aufteilung der Beitragslast**
 § 22. (1) Von den nach den §§ 20 Abs. 1 und 21 festgesetzten Beiträgen entfallen auf den Versicherten 3,75% der Beitragsgrundlage und auf den Dienstgeber 3,3% der Beitragsgrundlage. ist die Beitragsgrundlage ein Waisenversorgungsgenuß, so hat der Dienstgeber den Beitrag zur Gänze allein zu tragen.
@@ -405,14 +405,14 @@ der Beitragsgrundlage.
 (3) Die Abs. 1 und 2 sind auf nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte nicht anzuwenden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40123311","since":"2010-12-15","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 22b","id":"NOR40134484","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Beiträge in der Krankenversicherung von mit inländischen Pensionsleistungen (Ruhe- und Versorgungsbezüge) vergleichbaren ausländischen Renten**
 § 22b. (1) Wird eine ausländische Rente bezogen, die vom Geltungsbereich
 - – der Verordnungen (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit und 987/2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 oder
 - – der Verordnungen (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der Gemeinschaft zu- und abwandern und 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71 oder
 - – eines auch Regelungen über die Krankenversicherung beinhaltenden bilateralen Abkommens über die soziale Sicherheit
-erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländischen Rente auf Leistungen der Krankenversicherung besteht, auch von dieser ausländischen Rente der Dienstnehmeranteil des nach § 20 Abs. 1 und 2 iVm § 22 Abs. 1 zu entrichtenden Krankenversicherungsbeitrages zu entrichten. Dieser Beitrag ist in dem Zeitpunkt fällig, in dem die ausländische Rente ausgezahlt wird.
+erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländischen Rente auf Leistungen der Krankenversicherung besteht, auch von dieser ausländischen Rente der Dienstnehmeranteil des nach § 20 Abs. 1 iVm den §§ 22 Abs. 1, 20 Abs. 2, 20a Abs. 1 Z 1 und 20c Abs. 1 zu entrichtenden Krankenversicherungsbeitrages zu entrichten. Dieser Beitrag ist in dem Zeitpunkt fällig, in dem die ausländische Rente ausgezahlt wird.
 (2) Die Versicherungsanstalt hat in regelmäßigen Abständen zu ermitteln, ob eine Rente nach Abs. 1 bezogen wird. Sie hat deren Höhe, deren Leistungsbestandteile, die auszahlende Stelle – einschließlich allfälliger Veränderungen – festzustellen sowie zu ermitteln, in welcher Höhe Beiträge von der ausländischen Rente zu entrichten sind und dies der pensionsauszahlenden Stelle zwecks Einbehalt mitzuteilen. Im Falle eines/einer nach diesem Bundesgesetz Versicherten, der/die Bezieher/in einer Pension nach dem ASVG ist, obliegen diese Aufgaben der Pensionsversicherungsanstalt. Die Versicherungsanstalt hat über die Beitragspflicht auf Antrag des Leistungsbeziehers mit Bescheid abzusprechen (§ 129 iVm §§ 409 ff. ASVG). Bei Zusammentreffen einer oder mehreren ausländische Renten mit einem Ruhegenuss oder einer auf Grund einer nach diesem Bundesgesetz versicherten Tätigkeit zu gewährenden Pension nach dem ASVG mit einer Hinterbliebenenpension, ist die Versicherungsanstalt bzw. die Pensionsversicherungsanstalt zuständig; bei Zusammentreffen eines Ruhegenusses mit einer Eigenpension, die auf Grund einer anderen als nach diesem Bundesgesetz versicherten Tätigkeit erworben wurde, ist jener Versicherungsträger zuständig, bei dem die höhere Leistung gebührt.
 (3) Wird die ausländische Rente gleichzeitig mit einem Ruhe- oder Versorgungsbezug oder einer inländischen Pension bezogen, hat die die inländische Pensionsleistung auszahlende Stelle den für die ausländische Rente zu entrichtenden Krankenversicherungsbeitrag nach Abs. 1 und 2 vom Ruhe- oder Versorgungsgenuss oder von der inländischen Pension einzubehalten und unmittelbar an die Versicherungsanstalt abzuführen.
 (4) Übersteigt der von einer ausländischen Rente zu entrichtende Krankenversicherungsbeitrag nach Abs. 1 die Höhe der gleichzeitig bezogenen inländischen Pensionsleistung, so ist, außer die ausländische Rente ist vom Geltungsbereich der Verordnungen (EWG) Nr. 1408/71 und 574/72 erfasst, dem/der Versicherten der Restbetrag von der Versicherungsanstalt vorzuschreiben.
@@ -519,10 +519,10 @@ gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €)
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die von der Versicherungsanstalt errichtet (gegründet) wurden, zulässig.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40050211","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 27a","id":"NOR40134485","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Informations- und Aufklärungspflicht**
-§ 27a. Die Versicherungsanstalt, das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Die Versicherungsanstalt hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für Gesundheit und Frauen bzw. des Bundesministeriums für soziale Sicherheit und Generationen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend. Die Versicherungsanstalt ist verpflichtet, in ihren Informations- und Aufklärungsschriften auch fachbezogene Informationen und Aufklärungen des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz bzw. des Bundesministeriums für Gesundheit und Frauen zu veröffentlichen.
+§ 27a. Die Versicherungsanstalt, das Bundesministerium für Gesundheit und Frauen bzw. das Bundesministerium für soziale Sicherheit und Generationen haben die Versicherten (Dienstgeber, LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40027196","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
@@ -1633,13 +1633,13 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 § 120. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40050222","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 121","id":"NOR40134486","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Ersatzanspruch des Trägers der Sozialhilfe**
 § 121. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung bzw. eine Dienststelle des Bundes oder eines Landes auf Grund der Vereinbarung gemäß Art. 15a B-VG über die Grundversorgung für hilfs- und schutzbedürftige Fremde einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat die Versicherungsanstalt dem Träger der Sozialhilfe bzw. dem Bund oder Land die von diesem geleisteten Unterstützungen gemäß § 123 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind dem Träger der Sozialhilfe bzw. dem Bund oder Land die erwachsenen Kosten so weit zu ersetzen, als der Versicherungsanstalt selbst Kosten für derartige Sachleistungen erwachsen wären.
 (2) Der Ersatz nach Abs. 1 gebührt sowohl für Sachleistungen als auch für Geldleistungen, für letztere jedoch nur, wenn sie entweder während des Laufes des Verfahrens zur Feststellung der Versicherungsleistung oder bei nachgewiesener nicht rechtzeitiger Auszahlung einer bereits festgestellten Versicherungsleistung gewährt werden.
 (3) Wird ein Rentenberechtigter auf Kosten eines Trägers der Sozialhilfe in einem Alters(Siechen)heim oder Fürsorgeerziehungsheim, einer Trinkerheilstätte oder einer ähnlichen Einrichtung bzw. außerhalb einer dieser Einrichtungen im Rahmen eines Familienverbandes oder auf einer von einem Träger der öffentlichen Wohlfahrtspflege oder von einer kirchlichen oder anderen karitativen Vereinigung geführten Pflegestelle verpflegt, so geht für die Zeit dieser Pflege der Anspruch auf Rente bis zur Höhe der Verpflegskosten, höchstens jedoch bis zu 80 vH der Rente auf den Träger der Sozialhilfe über; das gleiche gilt in Fällen, in denen ein Rentenberechtigter auf Kosten eines Landes im Rahmen der Behindertenhilfe in einer der genannten Einrichtungen oder auf einer der genannten Pflegestellen untergebracht wird, mit der Maßgabe, daß der vom Anspruchsübergang erfaßte Teil der Rente auf das jeweilige Land übergeht. Hat der Rentenberechtigte auf Grund einer gesetzlichen Verpflichtung für den Unterhalt von Angehörigen zu sorgen, so sind ihm 50 v. H. der Rente für den ersten und je 10 v. H. für jeden weiteren unterhaltsberechtigten Angehörigen zu belassen. Der vom Anspruchsübergang erfaßte Betrag vermindert sich in dem Maß, als der dem unterhaltsberechtigten Angehörigen verbleibende Teil der Rente zuzüglich seines sonstigen Nettoeinkommens (§ 292 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) den jeweils geltenden Richtsatz gemäß § 293 Abs. 1 lit. a bb des Allgemeinen Sozialversicherungsgesetzes nicht erreicht. Die dem Rentenberechtigten für seine Angehörigen zu belassenden Beträge können von der Versicherungsanstalt unmittelbar an die Angehörigen ausgezahlt werden.
-(4) Abs. 3 ist in den Fällen, in denen ein Rentenberechtigter auf Kosten des Bundes in einer Anstalt für geistig abnorme Rechtsbrecher gemäß § 21 Abs. 1 des Strafgesetzbuches untergebracht ist, mit der Maßgabe sinngemäß anzuwenden, daß der vom Anspruchsübergang erfaßte Betrag dem Bund gebührt.
+(4) Abs. 3 ist sinngemäß auch in den Fällen anzuwenden, in denen eine rentenberechtigte Person nach § 21 Abs. 1 des Strafgesetzbuches oder nach § 179a des Strafvollzugsgesetzes auf Kosten des Bundes in einer Anstalt oder Einrichtung untergebracht ist, und zwar so, dass der vom Anspruchsübergang erfasste Betrag dem Bund gebührt. Diesen Betrag kann die Versicherungsanstalt unmittelbar an jene Anstalt oder Einrichtung auszahlen, in der die rentenberechtigte Person untergebracht ist.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12095609","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
@@ -2025,16 +2025,16 @@ Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) gemäß Z 4 od
 (5) Die Versicherungsanstalt hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40114684","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 152","id":"NOR40134487","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Vermögensanlage**
 § 152. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 153 nur angelegt werden:
-- 1. in verzinslichen Wertpapieren, die in Euro von Mitgliedstaaten des EWR begeben wurden, oder
+- 1. in verzinslichen Wertpapieren, die in Euro von Mitgliedstaaten des EWR begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
 - 2. in verzinslichen Wertpapieren, die in Euro von Kreditinstituten begeben wurden, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
 - 3. in auf Euro lautenden Einlagen bei Kreditinstituten, deren Bonität als zweifelsfrei vorhanden erachtet wird, oder
 - 4. in Fonds, ausgenommen Immobilienfonds, unter den Beschränkungen nach den Z 1 bis 3 und nach Abs. 2 oder
 - 5. in Immobilienfonds.
-Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings der vom Markt anerkannten Rating-Agenturen herangezogen werden. Veranlagungen in Aktien und Aktienfonds sind nicht zulässig.
+Für die Beurteilung der Bonität von Mitgliedstaaten des EWR sowie von Kreditinstituten können Mindest-Ratings der vom Markt anerkannten Rating-Agenturen herangezogen werden. Veranlagungen in Aktien und Aktienfonds sind nicht zulässig.
 (2) Der Einsatz derivativer Instrumente im Sinne der besonderen außerbilanzmäßigen Geschäfte nach Z 1 der Anlage 2 zu § 22 des Bankwesengesetzes ist zulässig, wenn er nachweislich zur Absicherung bestehender Positionen nach Abs. 1 dient.
 (3) Beschlüsse der Verwaltungskörper über Vermögensanlagen, die von den Vorschriften der Abs. 1 und 2 abweichen, bedürfen zu ihrer Wirksamkeit der Genehmigung der Bundesministerin für Gesundheit und Frauen; handelt es sich um Angelegenheiten, die auch in den Wirkungsbereich des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz fallen, so bedürfen solche Beschlüsse der Genehmigung durch die Bundesministerin für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz. Dabei ist jeweils das Einvernehmen mit dem Bundesminister für Finanzen herzustellen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
 (4) Der Versicherungsträger hat dafür Sorge zu tragen, dass die Veranlagung durch Personen erfolgt, die dafür fachlich geeignet sind und eine entsprechende Berufserfahrung nachweisen können. Für jede Vermögensanlage ist begleitend ein Risikomanagement durchzuführen.
