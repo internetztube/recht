@@ -305,7 +305,7 @@ language_status: "official"
 <!-- {"label":"§ 33","id":"NOR40134356","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
 
 **Besondere Erschwerungsgründe**
-§ 33. Ein Erschwerungsgrund ist es insbesondere, wenn der Täter
+§ 33. (1) Ein Erschwerungsgrund ist es insbesondere, wenn der Täter
 - 1. mehrere strafbare Handlungen derselben oder verschiedener Art begangen oder die strafbare Handlung durch längere Zeit fortgesetzt hat;
 - 2. schon wegen einer auf der gleichen schädlichen Neigung beruhenden Tat verurteilt worden ist;
 - 3. einen anderen zur strafbaren Handlung verführt hat;
@@ -313,6 +313,7 @@ language_status: "official"
 - 5. aus rassistischen, fremdenfeindlichen oder anderen besonders verwerflichen Beweggründen gehandelt hat;
 - 6. heimtückisch, grausam oder in einer für das Opfer qualvollen Weise gehandelt hat;
 - 7. bei Begehung der Tat die Wehr- oder Hilflosigkeit eines anderen ausgenützt hat.
+(2) Ein Erschwerungsgrund ist es außer in den Fällen des § 39a Abs. 1 auch, wenn ein volljähriger Täter die Tat unter Anwendung von Gewalt oder gefährlicher Drohung gegen eine unmündige Person begangen hat.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40017123","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
@@ -375,6 +376,17 @@ erlitten hat, und zwar in beiden Fällen nur soweit die Haft nicht bereits auf e
 **Strafschärfung bei Rückfall**
 § 39. (1) Ist der Täter schon zweimal wegen Taten, die auf der gleichen schädlichen Neigung beruhen, zu einer Freiheitsstrafe verurteilt worden und hat er diese Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft oder der mit dem Vollzug einer vorbeugenden Maßnahme verbundenen Freiheitsentziehung, verbüßt, so kann, wenn er nach Vollendung des neunzehnten Lebensjahres neuerlich aus der gleichen schädlichen Neigung eine strafbare Handlung begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden. Doch darf die zeitliche Freiheitsstrafe die Dauer von zwanzig Jahren nicht überschreiten.
 (2) Eine frühere Strafe bleibt außer Betracht, wenn seit ihrer Verbüßung bis zur folgenden Tat mehr als fünf Jahre vergangen sind. In diese Frist werden Zeiten, in denen der Verurteilte auf behördliche Anordnung angehalten worden ist, nicht eingerechnet. Ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so beginnt die Frist erst mit Rechtskraft des Urteils.
+
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40134359","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
+
+**Änderung der Strafdrohung bei strafbaren Handlungen gegen unmündige Personen**
+§ 39a. (1) Hat ein volljähriger Täter eine vorsätzliche strafbare Handlung unter Anwendung von Gewalt oder gefährlicher Drohung gegen eine unmündige Person begangen, so tritt an die Stelle der Androhung
+- 1. einer Freiheitsstrafe bis zu einem Jahr oder der Androhung einer solchen Freiheitsstrafe oder einer Geldstrafe die Androhung einer Freiheitsstrafe von zwei Monaten bis zu einem Jahr,
+- 2. einer Freiheitsstrafe, die kein Mindestmaß vorsieht und deren Höchstmaß ein Jahr übersteigt, die Androhung eines Mindestmaßes von drei Monaten Freiheitsstrafe,
+- 3. einer Freiheitsstrafe, deren Mindestmaß sechs Monate beträgt, die Androhung eines Mindestmaßes von einem Jahr Freiheitsstrafe,
+- 4. einer Freiheitsstrafe, deren Mindestmaß ein Jahr beträgt, die Androhung eines Mindestmaßes von zwei Jahren Freiheitsstrafe.
+(2) Bei der Anwendung der §§ 36 und 41 ist von den nach Abs. 1 geänderten Strafdrohungen auszugehen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12029582","since":"1975-01-01"} -->
@@ -653,8 +665,11 @@ in allen übrigen Fällen.
 - 1. Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands (§ 124), Hochverrat (§ 242), Vorbereitung eines Hochverrats (§ 244), staatsfeindliche Verbindungen (§ 246), Angriffe auf oberste Staatsorgane (§§ 249 bis 251), Landesverrat (§§ 252 bis 258) und strafbare Handlungen gegen das Bundesheer (§§ 259 und 260);
 - 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Abs. 1 Z 4) oder österreichischen Amtsträger (§ 74 Abs. 1 Z 4a) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter oder österreichischer Amtsträger begeht.
 - 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
-- 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), grenzüberschreitender Prostitutionshandel (§ 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
-- 4a. schwerer sexueller Mißbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen nach § 207b Abs. 2 und 3 und Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
+- 4. Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
+- 4a. Genitalverstümmelung im Sinne von § 90 Abs. 3, erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, verbotene Adoptionsvermittlung (§ 194), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
+  - a) der Täter oder das Opfer Österreicher ist oder seinen gewöhnlichen Aufenthalt im Inland hat,
+  - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
+  - c) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
 - 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
 - 5. Luftpiraterie (§ 185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186), wenn
   - a) die strafbare Handlung gegen ein österreichisches Luftfahrzeug gerichtet ist,
@@ -664,7 +679,7 @@ in allen übrigen Fällen.
 - 6. sonstige strafbare Handlungen, zu deren Verfolgung Österreich, auch wenn sie im Ausland begangen worden sind, unabhängig von den Strafgesetzen des Tatorts verpflichtet ist;
 - 7. strafbare Handlungen, die ein Österreicher gegen einen Österreicher begeht, wenn beide ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben;
 - 8. Beteiligung (§ 12) an einer strafbaren Handlung, die der unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäscherei (§ 165) in bezug auf eine im Inland begangene Tat;
-- 9. terroristische Vereinigung (§ 278b) und terroristische Straftaten (§ 278c) sowie damit im Zusammenhang begangene strafbare Handlungen nach den §§ 128 bis 131, 144 und 145 sowie 223 und 224, ferner Ausbildung für terroristische Zwecke (§ 278e) wenn
+- 9. terroristische Vereinigung (§ 278b) und terroristische Straftaten (§ 278c) sowie damit im Zusammenhang begangene strafbare Handlungen nach den §§ 128 bis 131, 144 und 145 sowie 223 und 224, ferner Ausbildung für terroristische Zwecke (§ 278e) und Anleitung zur Begehung einer terroristischen Straftat (§ 278f) wenn
   - a) der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt,
   - b) der Täter seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat,
   - c) die Tat zugunsten einer juristischen Person mit Sitz in Österreich begangen wurde,
@@ -2184,6 +2199,16 @@ soweit es sich um reißerisch verzerrte, auf sich selbst reduzierte und von ande
 § 208. (1) Wer eine Handlung, die geeignet ist, die sittliche, seelische oder gesundheitliche Entwicklung von Personen unter sechzehn Jahren zu gefährden, vor einer unmündigen Person oder einer seiner Erziehung, Ausbildung oder Aufsicht unterstehenden Person unter sechzehn Jahren vornimmt, um dadurch sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen, es sei denn, daß nach den Umständen des Falles eine Gefährdung der unmündigen oder Person unter sechzehn Jahren ausgeschlossen ist.
 (2) Übersteigt das Alter des Täters im ersten Fall des Abs. 1 das Alter der unmündigen Person nicht um mehr als vier Jahre, so ist der Täter nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
 
+## § 208a
+<!-- {"label":"§ 208a","id":"NOR40134360","since":"2012-01-01","amended_by":"BGBl. I Nr. 130/2011"} -->
+
+**Anbahnung von Sexualkontakten zu Unmündigen**
+§ 208a. (1) Wer einer unmündigen Person in der Absicht, an ihr eine strafbare Handlung nach den §§ 201 bis 207a Abs. 1 Z 1 zu begehen,
+- 1. im Wege einer Telekommunikation, unter Verwendung eines Computersystems oder
+- 2. auf sonstige Art unter Täuschung über seine Absicht
+ein persönliches Treffen vorschlägt oder ein solches mit ihr vereinbart und eine konkrete Vorbereitungshandlung zur Durchführung des persönlichen Treffens mit dieser Person setzt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, sein Vorhaben aufgibt und der Behörde sein Verschulden offenbart.
+
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12029760","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
@@ -2233,6 +2258,7 @@ unter Ausnützung seiner Stellung dieser Person gegenüber eine geschlechtliche 
 **Förderung der Prostitution und pornographischer Darbietungen Minderjähriger**
 § 215a. (1) Wer eine minderjährige Person, mag sie auch bereits der Prostitution nachgehen, zur Ausübung der Prostitution oder zur Mitwirkung an einer pornographischen Darbietung anwirbt oder einem anderen zu einem solchen Zweck anbietet oder vermittelt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer eine minderjährige Person, die der Prostitution nachgeht oder an einer pornographischen Darbietung mitwirkt, ausnützt, um sich oder einem anderen einen Vermögensvorteil zuzuwenden.
 (2) Wer die Tat im Rahmen einer kriminellen Vereinigung, unter Anwendung schwerer Gewalt oder so begeht, dass durch die Tat das Leben der Person vorsätzlich oder grob fahrlässig gefährdet wird oder die Tat einen besonders schweren Nachteil für die Person zur Folge hat, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Wer die Tat gegen eine unmündige Person begeht, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2a) Wer wissentlich eine pornographische Darbietung, an der eine mündige minderjährige Person mitwirkt, betrachtet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen. Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer wissentlich eine pornographische Darbietung, an der eine unmündige Person mitwirkt, betrachtet.
 (3) An einer pornographischen Darbietung wirkt mit, wer dabei eine auf sich selbst reduzierte, von anderen Lebensäußerungen losgelöste und der sexuellen Erregung eines Betrachters dienende geschlechtliche Handlung an sich selbst, an einer anderen Person oder mit einem Tier vornimmt, eine solche geschlechtliche Handlung an sich vornehmen lässt oder auf solche Weise seine Genitalien oder seine Schamgegend zur Schau stellt.
 
 ## § 216
