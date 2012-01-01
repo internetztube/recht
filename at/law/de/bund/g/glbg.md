@@ -118,14 +118,14 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (2) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40126420","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40126084","since":"2012-01-01","amended_by":"BGBl. I Nr. 7/2011"} -->
 
 **Strafbestimmungen**
 § 10. (1) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 9 Abs. 1 einen Arbeitsplatz nur für Männer oder Frauen ausschreibt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder einer Regionalanwältin von der Bezirksverwaltungsbehörde mit Geldstrafe bis 360 Euro zu bestrafen.
-(2) (Anm.: Tritt mit 1.1.2012 in Kraft.)
+(2) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 9 Abs. 2 in die Stellenausschreibung die in Abs. 2 angeführten Angaben nicht aufnimmt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder einer Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
 (3) Wer als Arbeitgeber/in
 - 1. entgegen den Bestimmungen des § 9 Abs. 1 einen Arbeitsplatz nur für Männer oder Frauen ausschreibt oder
-- 2. (Anm.: Tritt mit 1.1.2012 in Kraft.)
+- 2. entgegen den Bestimmungen des § 9 Abs. 2 in die Stellenausschreibung die in darin angeführten Angaben nicht aufnimmt,
 ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder einer Regionalanwältin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
 (4) In einem auf Antrag der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder einer Regionalanwältin eingeleiteten Verwaltungsstrafverfahren wegen Verletzung des § 9 sind die Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder die Regionalanwältin Partei. Der Anwältin für die Gleichbehandlung von Frauen und Männern in der Arbeitswelt oder der Regionalanwältin steht das Recht auf Berufung gegen Bescheide und Einspruch gegen Strafverfügungen zu.
 
@@ -300,14 +300,14 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (2) Der/die Arbeitgeber/in oder private Arbeitsvermittler/in gemäß den §§ 2 ff des Arbeitsmarktförderungsgesetzes oder eine mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts ist verpflichtet, in der Ausschreibung das für den ausgeschriebenen Arbeitsplatz geltende kollektivvertragliche oder das durch Gesetz oder andere Normen der kollektiven Rechtsgestaltung geltende Mindestentgelt anzugeben und auf die Bereitschaft zur Überzahlung hinzuweisen, wenn eine solche besteht.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40126427","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
+<!-- {"label":"§ 24","id":"NOR40126089","since":"2012-01-01","amended_by":"BGBl. I Nr. 7/2011"} -->
 
 **Strafbestimmungen**
 § 24. (1) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 23 Abs. 1 einen Arbeitsplatz in diskriminierender Weise ausschreibt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder eines/einer Regionalvertreters/Regionalvertreterin von der Bezirksverwaltungsbehörde mit Geldstrafe bis 360 Euro zu bestrafen.
-(2) (Anm.: Tritt mit 1.1.2012 in Kraft.)
+(2) Wer als Arbeitsvermittler/in entgegen den Bestimmungen des § 23 Abs. 2 in die Stellenausschreibung die in Abs. 2 angeführten Angaben nicht aufnimmt, ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder eines/einer Regionalvertreters/Regionalvertreterin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
 (3) Wer als Arbeitgeber/in
 - 1. entgegen den Bestimmungen des § 23 Abs. 1 einen Arbeitsplatz in diskriminierender Weise ausschreibt oder
-- 2. (Anm.: Tritt mit 1.1.2012 in Kraft.)
+- 2. entgegen den Bestimmungen des § 23 Abs. 2 in die Stellenausschreibung die darin angeführten Angaben nicht aufnimmt,
 ist auf Antrag eines/einer Stellenwerbers/Stellenwerberin, des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder eines/einer Regionalvertreters/Regionalvertreterin beim ersten Verstoß von der Bezirksverwaltungsbehörde zu ermahnen und bei weiteren Verstößen mit Geldstrafe bis 360 Euro zu bestrafen.
 (4) In einem auf Antrag des/der Anwalts/Anwältin für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in der Arbeitswelt oder eines/einer Regionalvertreters/Regionalvertreterin eingeleiteten Verwaltungsstrafverfahren sind der/die Anwalt/Anwältin für die Gleichbehandlung oder der/die Regionalvertreter/in Partei. Dem/der Anwalt/Anwältin für die Gleichbehandlung oder dem/der Regionalvertreter/in steht das Recht auf Berufung gegen Bescheide und Einspruch gegen Strafverfügungen zu.
 
