@@ -349,7 +349,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 <!-- {"label":"Art. 1 § 29a","id":"NOR40138650","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **VIII. Abschriftgebühr im Strafverfahren**
-§ 29a. Die Tarifpost 15 ist auch auf die Strafverfahren anzuwenden, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben; § 52 Abs. 2 und 3 StPO bleibt unberührt.
+§ 29a. Die Tarifpost 15 ist auch in Strafverfahren, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben, auf die bei Gericht, bei der Staatsanwaltschaft oder bei der Kriminalpolizei im Rahmen der Gewährung von Akteneinsicht hergestellten Abschriften, Ablichtungen, Kopien oder Ausdrucke anzuwenden; § 52 Abs. 2 und 3 StPO bleibt unberührt.
 
 ## Art. 1 § 30
 <!-- {"label":"Art. 1 § 30","id":"NOR12041047","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
@@ -434,7 +434,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 | über | 280 000 Euro bis | 350 000 Euro | 9 728 Euro |
 | über | 350 000 Euro | 1,8% vom jeweiligen Beru- fungsinteresse zuzüglich 3 620 Euro |
 **Anmerkungen**
-1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO) , über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
+1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO), über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
 1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen anzuwenden. Kommt es in Wettbewerbs- und Immaterialgüterrechtssachen (§ 24 UWG, § 56 Abs. 3 Markenschutzgesetz, § 87c Urheberrechtsgesetz, § 151b Patentgesetz, § 41 GMG, § 34 Musterschutzgesetz, § 9 ZuKG), auf die sich das Verfahren über die einstweilige Verfügung bezieht, zu einem Berufungsverfahren, so ist die vom Rechtsmittelwerber entrichtete Gebühr für das Verfahren zweiter Instanz über die Erlassung der einstweiligen Verfügung auf sein Verlangen zur Hälfte in die von ihm zu entrichtende Pauschalgebühr für das Berufungsverfahren einzurechnen.
 2. Neben den Pauschalgebühren nach Tarifpost 2 sind in Verfahren zweiter Instanz keine weiteren Gerichtsgebühren zu entrichten. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 3. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 2 wird dadurch nicht berührt, daß eine im Verfahren zweiter Instanz ergangene Entscheidung aufgehoben oder abgeändert wird. Die Gebührenpflicht erlischt auch dann nicht, wenn über das Rechtsmittel nicht entschieden wird.
@@ -698,7 +698,7 @@ Zu Z III:
 Zu Z IV:
 21. Für Firmenbuchabfragen nach § 34 Abs. 2 FBG (Sammelabfragen) ist zusätzlich zur Pauschalgebühr nach Tarifpost 10 Z IV lit. b) eine Eingabengebühr in Höhe von 955 Euro je Sammelabfrage zu entrichten.
 22. Die Übermittlungs- und Verrechnungsstellen können bei Abfragen nach Tarifpost 10 Z IV einen von der Bundesministerin für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag in Rechnung stellen.
-23. § 31a ist auf die Gebührenbeträge in Tarifpost 10 Z IV lit. a Z 1 bis 9, 12 und 15 bis 17 sowie lit. b mit der Maßgabe anzuwenden, dass der aus dem Verhältnis der Indexzahlen berechnete Betrag auf die nächsten vollen 10 Cent aufzurunden ist; auf die Gebührenbeträge in Tarifpost 10 Z IV lit. a Z 10, 11, 13 und 14 mit der Maßgabe, dass der aus dem Verhältnis der Indexzahlen berechnete Betrag auf den nächsten vollen Cent aufzurunden ist.
+23. (Anm.: aufgehoben durch BGBl. I Nr. 112/2011)
 | Tarif-post | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 11 | E. Beglaubigungen und Beurkundungen |
 | a) | 1. Beglaubigungen von Unterschriften bei einer Bemessungsgrundlage | für jede Unterschrift |
@@ -770,7 +770,7 @@ Zu Z IV:
 4. Wird eine der in Tarifpost 12 lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 122 Euro zu entrichten.
 5. Mit der Pauschalgebühr nach Tarifpost 12 lit. e sind Eintragungsgebühren nach Tarifpost 10 nicht abgegolten.
 6. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Regelung des Besuchsrechts zu entrichten. Sie ist auch für einen Antrag auf Änderung einer bestehenden Regelung und für einen Antrag auf Durchsetzung zu entrichten.
-7. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Durchsetzung einer bestehenden Regelung des Besuchsrechts dann nicht zu entrichten, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte. Dasselbe gilt für Anträge nach § 178 Abs 1 und 2 ABGB, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte.
+7. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Durchsetzung einer bestehenden Regelung des Besuchsrechts dann nicht zu entrichten, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte. Dasselbe gilt für Anträge nach § 178 Abs. 1 und 2 ABGB, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte.
 - 8. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 12 lit. h wird dadurch nicht berührt, dass die Entscheidung über die Bestellung des Kinderbeistands mit einem Rechtsmittel angefochten wird. Wird die Bestellung eines Kinderbeistands aufgrund eines Rechtmittels aufgehoben, so ist die entrichtete Gebühr rückzuerstatten.
 **IVa. Rechtsmittelgebühren in den unter II. bis IV. angeführten Verfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
@@ -824,7 +824,7 @@ Zu Z IV:
 4. Für Rechtsmittel gegen Entscheidungen in Justizverwaltungsangelegenheiten ist keine Gebühr zu entrichten.
 5. Neben den Gebühren nach Tarifpost 14 sind keine weiteren Justizverwaltungsgebühren zu entrichten.
 6. Die Gebühr nach Tarifpost 14 Z 12 ist für die erste Veröffentlichung eines Rechtsträgers im Kalenderjahr zu entrichten. Bei jeder weiteren Veröffentlichung hat der Rechtsträger darauf hinzuweisen, dass in diesem Kalenderjahr bereits eine Veröffentlichung vorgenommen und dafür die Gebühr entrichtet wurde, und dabei die für die Zuordnung dieser Zahlung maßgeblichen Angaben anzuführen.
-7. § 31a ist auf den Gebührenbetrag in Anmerkung 3 mit der Maßgabe anzuwenden, dass der aus dem Verhältnis der Indexzahlen berechnete Betrag auf die nächsten vollen 10 Cent aufzurunden ist.
+7. (Anm.: aufgehoben durch BGBl. I Nr. 112/2011)
 **VII. Gemeinsame Bestimmungen zu I bis VI**
 | Tarif-post | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 15 | Pauschalgebühren |
@@ -843,11 +843,11 @@ Zu Z IV:
   - g) Amtsbestätigungen, die in Pflegschafts- und Sachwalterschaftssachen sowie in Verlassenschaftssachen, in denen von Amts wegen keine Verlassenschaftsabhandlung stattfindet, ausgestellt werden.
 4. Für gerichtlich beglaubigte oder nicht beglaubigte Abschriften, die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren nachträglich zu entrichten, wenn die Abschrift zu einem anderen Zweck verwendet wird. Die Befreiung und ihr Grund sind auf der Abschrift zu vermerken. Dies gilt sinngemäß für Auszüge aus den öffentlichen Büchern und Registern.
 - 5. Wenn in Grundbuchsachen eine Urkundenabschrift für die Urkundensammlung herzustellen ist, ohne daß die Partei die Gebühr beigebracht hat, ist im Falle einer von Amts wegen stattfindenden Eintragung sowie in den Fällen, in denen eine Eintragung bei mehreren Grundbuchsgerichten erbeten wird (§ 90 letzter Satz GBG 1955) das Doppelte, wenn aber die Abschrift nur aus Anlaß des Einbindens der Urkundensammlung hergestellt werden muß, das Einfache der Gebühr nach Tarifpost 15 zu entrichten.
-6. Für unbeglaubigte Aktenabschriften oder -ablichtungen und sonstige Kopien sowie Ausdrucke ist eine Gebühr in Höhe von 1,10 Euro für jede Seite zu entrichten, werden sie von der Partei selbst hergestellt, eine Gebühr in Höhe von 60 Cent für jede Seite. Dies gilt für die einer Partei ausgestellte Kopie einer elektronischen Datei – unter der Voraussetzung, dass die Datei nicht auf Betreiben der Partei erstellt wurde – mit der Maßgabe, dass die Datei einer Seite gleichzuhalten ist.
+6. Für unbeglaubigte Aktenabschriften oder -ablichtungen und sonstige Kopien sowie Ausdrucke ist eine Gebühr in Höhe von 60 Cent für jede Seite zu entrichten, werden sie von der Partei unter Inanspruchnahme gerichtlicher Infrastruktur zur Herstellung solcher Abschriften, Ablichtungen, Kopien oder Ausdrucke selbst angefertigt, eine Gebühr in Höhe von 30 Cent für jede Seite. Dies gilt für die einer Partei ausgestellte Kopie einer elektronischen Datei – unter der Voraussetzung, dass die Datei nicht auf Betreiben der Partei erstellt wurde – mit der Maßgabe, dass die Datei einer Seite gleichzuhalten ist.
 6a. Für Ausdrucke aus der Ediktsdatei, die im Weg der automationsunterstützten Datenverarbeitung bei Gericht hergestellt werden, betragen die Gerichtsgebühren 11 Euro.
 6b. Für die Ausstellung einer Apostille nach dem Bundesgesetz BGBl. Nr. 28/1968 ist eine Gebühr von 13 Euro zu entrichten.
 7. Sämtliche gebührenpflichtige Abschriften, Ausdrucke, Dateien und Vervielfältigungen sowie Amtsbestätigungen, Zeugnisse und Apostillen nach der Tarifpost 15 (einschließlich deren Anmerkungen) werden der Partei erst überlassen, wenn die Gebühr hiefür beigebracht wird.
-8. § 31a ist auf die Gebührenbeträge in Tarifpost 15 lit. a und b sowie in der Anmerkung 6 zur Tarifpost 15 mit der Maßgabe anzuwenden, dass der aus dem Verhältnis der Indexzahlen berechnete Betrag auf die nächsten vollen 10 Cent aufzurunden ist.
+8. (Anm.: aufgehoben durch BGBl. I Nr. 112/2011)
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40047086","since":"2003-12-17"} -->
