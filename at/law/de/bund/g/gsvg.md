@@ -457,7 +457,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40123626","since":"2011-01-01","amended_by":"BGBl. II Nr. 403/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40133501","since":"2012-01-01","amended_by":"BGBl. II Nr. 398/2011"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -718,7 +718,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 § 34b. Der Bund leistet in den Geschäftsjahren 1996 und 1997 zur Tragung des Verwaltungs- und Verrechnungsaufwandes des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger einen Beitrag in der Höhe des Verwaltungs- und Verrechnungsaufwandes des Jahres 1995 mit Ausnahme der Vergütungen an Sozialversicherungsträger. Unterschreitet der tatsächliche Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger im betreffenden Geschäftsjahr den für ihn geltenden Betrag, so leistet der Bund den Zuschuß in der Höhe des tatsächlichen Aufwandes.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40125176","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40134321","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Verzugszinsen**
 § 35. (1) Die Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, mit dem Ablauf des Kalendermonates fällig, für den sie zu leisten sind. Der Beitragsschuldner hat auf seine Gefahr und Kosten die Beiträge an den Versicherungsträger unaufgefordert einzuzahlen. Sie bilden mit den Beiträgen zur Unfallversicherung eine einheitliche Schuld. Soweit der Versicherungsträger Beiträge für die Allgemeine Unfallversicherungsanstalt (§ 250) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Verzugszinsen, sonstigen Nebengebühren (§ 37 Abs. 2), Gerichts- und Justizverwaltungsgebühren sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
@@ -750,7 +750,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (5) Ergibt sich nach Feststellung der endgültigen Differenzbeitragsgrundlage nach Abs. 4, dass noch Beiträge zur Krankenversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des zweiten Monates des Kalendervierteljahres fällig, in dem die Vorschreibung erfolgt. Übersteigt die vorläufige Differenzbeitragsgrundlage die endgültige Differenzbeitragsgrundlage, so sind die auf diesen Differenzbetrag entfallenden Beitragsteile dem/der Versicherten zu vergüten.
 
 ## § 35c
-<!-- {"label":"§ 35c","id":"NOR40120906","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 35c","id":"NOR40134322","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Rechtsstellung der Erben und Erbinnen**
 § 35c. Im Fall des Todes der versicherten Person gehen die sich aus diesem Abschnitt ergebenden Rechte und Pflichten der versicherten Person auf den Rechtsnachfolger oder die Rechtsnachfolgerin über. Für den Umfang der Inanspruchnahme des Rechtsnachfolgers oder der Rechtsnachfolgerin gelten die Bestimmungen des bürgerlichen Rechtes.
@@ -827,7 +827,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, zulässig.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40043299","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 43a","id":"NOR40134323","since":"2012-01-01"} -->
 
 **Informations- und Aufklärungspflicht**
 § 43a. Der Versicherungsträger und das Bundesministerium für soziale Sicherheit und Generationen sowie das Bundesministerium für Gesundheit und Frauen haben die Versicherten (LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären. Der Versicherungsträger hat Informationen und Aufklärungen im Sinne des ersten Satzes mit jenen des Bundesministeriums für soziale Sicherheit und Generationen bzw. des Bundesministeriums für Gesundheit und Frauen abzustimmen; Informationen (Aufklärungen) gelten als abgestimmt, wenn sich das Bundesministerium für soziale Sicherheit und Generationen bzw. das Bundesministerium für Gesundheit und Frauen binnen 48 Stunden nach Zustellung nicht dazu äußert; § 108 BAO gilt entsprechend. Der Versicherungsträger ist verpflichtet, in Informations- und Aufklärungsschriften auch fachbezogene Informationen und Aufklärungen des Bundesministeriums für soziale Sicherheit, Generationen und Konsumentenschutz bzw. des Bundesministeriums für Gesundheit und Frauen zu veröffentlichen.
@@ -2026,7 +2026,7 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 (10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 127b
-<!-- {"label":"§ 127b","id":"NOR40120895","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 127b","id":"NOR40130039","since":"2012-01-01","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 § 127b. (1) Überschreitet in einem Kalenderjahr bei einer oder mehreren die Pflichtversicherung nach dem ASVG begründenden Beschäftigungen und einer oder mehreren die Pflichtversicherung begründenden selbständigen Erwerbstätigkeiten nach diesem Bundesgesetz die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach den Abs. 2 und 3. Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG.
@@ -2262,13 +2262,13 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 138. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 128 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenpension nur auf besonderen Antrag gewährt.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40050018","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 139","id":"NOR40125190","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Alters(Erwerbsunfähigkeits)pension, Ausmaß**
 § 139. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Erwerbsunfähigkeitspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 141 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 125).
 (2) Die Höhe des Prozentsatzes gemäß Abs. 1 ist die Summe der erworbenen Steigerungspunkte. Für je zwölf Versicherungsmonate gebühren 1,78 Steigerungspunkte. Bleibt ein Rest von weniger als zwölf Versicherungsmonaten, so gebührt für jeden Restmonat ein Zwölftel von 1,78 Steigerungspunkten. Die Summe der Steigerungspunkte ist auf drei Dezimalstellen zu runden.
 (3) Bei Inanspruchnahme der Erwerbsunfähigkeitspension ist jeder Monat ab dem Stichtag bis zum Monatsersten nach Vollendung des 60. Lebensjahres bei der Berechnung der Steigerungspunkte gemäß Abs. 2 einem Versicherungsmonat gleichzuhalten. Fällt der Zeitpunkt der Vollendung des 60. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
-(4) Bei Inanspruchnahme einer Leistung vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§ 130 Abs. 1) ist die Leistung, ausgenommen ein besonderer Steigerungsbetrag (§ 141), zu vermindern. Das Ausmaß der Verminderung beträgt für je zwölf Monate der früheren Inanspruchnahme 4,2% der Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Verminderung für jeden Restmonat 0,35% dieser Leistung. Das Höchstausmaß der Verminderung beträgt 15% der genannten Leistung. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(4) Bei Inanspruchnahme einer Leistung vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§ 130 Abs. 1) ist die Leistung, ausgenommen ein besonderer Steigerungsbetrag (§ 141), zu vermindern. Das Ausmaß der Verminderung beträgt für je zwölf Monate der früheren Inanspruchnahme 4,2% der Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Verminderung für jeden Restmonat 0,35% dieser Leistung. Das Höchstausmaß der Verminderung beträgt 15% der genannten Leistung. Handelt es sich jedoch um Erwerbsunfähigkeitspension, so beträgt das Höchstausmaß der Verminderung 13,8% der Leistung. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 (5) Wenn bei der Berechnung der Höhe der Erwerbsunfähigkeitspension nach Abs. 3 zusätzliche Versicherungsmonate angerechnet werden, darf die Leistung, mit Ausnahme eines besonderen Steigerungsbetrages (§ 141), – nach der Verminderung nach Abs. 4 – höchstens 60% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) betragen. Dies gilt nicht, wenn die Leistung ohne Berücksichtigung der Monate nach Abs. 3 und nach der Verminderung nach Abs. 4 höher ist; in diesem Fall gebührt die Leistung ohne Berücksichtigung der Monate nach Abs. 3.
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 71/2003)
 (7) Besteht bei Eintritt eines Versicherungsfalles der Erwerbsunfähigkeit oder des Alters ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 4 für diese Pension auch für die hinzutretende Leistung.
@@ -2291,7 +2291,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 142. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 116a oder § 116b handelt.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40110423","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 143","id":"NOR40130040","since":"2012-01-01","amended_by":"BGBl. I Nr. 52/2011"} -->
 
 **Besondere Höherversicherung für erwerbstätige PensionsbezieherInnen**
 § 143. (1) Wird neben dem Bezug einer Alterspension ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz oder dem ASVG oder dem BSVG begründende Erwerbstätigkeit ausgeübt, so gebührt dem (der) Versicherten ein besonderer Höherversicherungsbetrag, der nach Abs. 2 zu berechnen ist. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
@@ -2852,7 +2852,7 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 184. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR40050031","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 185","id":"NOR40134327","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Ersatzanspruch des Trägers der Sozialhilfe**
 § 185. (1) Unterstützt ein Träger der Sozialhilfe auf Grund einer gesetzlichen Verpflichtung bzw. eine Dienststelle des Bundes oder eines Landes auf Grund der Vereinbarung gemäß Art. 15a B-VG über die Grundversorgung für hilfs- und schutzbedürftige Fremde einen Hilfsbedürftigen für eine Zeit, für die er einen Anspruch auf eine Versicherungsleistung nach diesem Bundesgesetz hat, so hat der Versicherungsträger dem Träger der Sozialhilfe bzw. dem Bund oder Land die von diesem geleisteten Unterstützungen gemäß den Bestimmungen der §§ 186 und 187 zu ersetzen, jedoch bei Geldleistungen nur bis zur Höhe der Versicherungsleistung, auf die der Unterstützte während dieser Zeit Anspruch hat; für Sachleistungen sind dem Träger der Sozialhilfe bzw. dem Bund oder Land die erwachsenen Kosten so weit zu ersetzen, als dem Versicherungsträger selbst Kosten für derartige Sachleistungen erwachsen wären. Das gleiche gilt, wenn Angehörige des Berechtigten unterstützt werden, für solche Ansprüche, die dem Berechtigten mit Rücksicht auf diese Angehörigen zustehen.
@@ -3293,7 +3293,7 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 § 217. Unbeschadet der Bestimmungen des § 216 Abs. 2 hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Kranken- und Pensionsversicherung nach § 2 Abs. 1 Z 4 und § 3 Abs. 1 Z 2 pflichtversicherten Personen zu führen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40114582","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 218","id":"NOR40134329","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
 **Vermögensanlage**
 § 218. (1) Die zur Anlage verfügbaren Mittel des Versicherungsträgers sind zinsenbringend anzulegen. Sie dürfen unbeschadet des Abs. 3 und des § 219 nur angelegt werden:
@@ -5039,7 +5039,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzustellen, ab wann die technischen Mittel für den Einbehalt bzw. die Einhebung von Beiträgen für ausländische Renten (§ 29a) zur Verfügung stehen. Zielsetzung dabei ist, dass Krankenversicherungsbeiträge im Sinne des § 29a ehestmöglich, tunlichst jedoch erstmals für ausländische Renten, die ab Juli 2011 ausgezahlt werden, einzubehalten bzw. einzuheben sind.
 
 ## § 339
-<!-- {"label":"§ 339","id":"NOR40125254","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 339","id":"NOR40137694","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Schlussbestimmungen zu Art. 116 Teil 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (37. Novelle)**
 § 339. (1) Es treten in Kraft:
