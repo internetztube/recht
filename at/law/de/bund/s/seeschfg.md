@@ -181,7 +181,7 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 (4) Bei der Zulassung von Jachten mit einer Länge von weniger als 24 m ist die erforderliche Ausrüstung im Zulassungsbescheid vorzuschreiben; in diesem Fall ist abweichend von Abs. 2 ein Zeugnis über die Sicherheit der Ausrüstung nicht auszustellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40064493","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40126240","since":"2012-01-01","amended_by":"BGBl. I Nr. 3/2011"} -->
 
 **Befähigungsausweise**
 § 15. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung Vorschriften über die Erlangung von Befähigungsausweisen zur selbständigen Führung von Jachten zu erlassen, insbesondere über
@@ -190,7 +190,7 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 - 3. Durchführung der Prüfung in theoretischer Hinsicht betreffend Gesetzeskunde, Nautik und Seemannschaft sowie in praktischer Hinsicht betreffend Anwendung der theoretischen Kenntnisse in der Praxis und Schiffsführung;
 - 4. Bestellung geeigneter Personen als Prüfungskommissäre aus dem Mitgliederstand des Motorboot-Sportverbandes für Österreich (MSVÖ) bzw. Österreichischen Segelverbandes (ÖSV);
 - 5. Ausstellung der Befähigungsausweise.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat aus Gründen der Zweckmäßigkeit, Raschheit und Kostenersparnis einen vom Motorboot-Sportverband für Österreich (MSVÖ) oder vom Österreichischen Segelverband (ÖSV) ausgestellten Befähigungsausweis gegenüber einem gemäß Abs. 1 ausgestellten Befähigungsausweis als gleichwertig anzusehen, wenn er unter Voraussetzungen erlangt wurde, die den Anforderungen gemäß Abs. 1 Z 2 bis 4 entsprechen.
+(2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 3/2011)
 (3) Eine Verpflichtung zum Erwerb eines Befähigungsausweises gemäß Abs. 1 bzw. Abs. 2 besteht nicht.
 (4) Der Bundesminister für Verkehr, Innovation und Technologie hat die Entziehung von Befähigungsausweisen durch Verordnung zu regeln, wenn eines der Erfordernisse für die Zulassung zur Prüfung im Zeitpunkt der Zulassung nicht gegeben war oder nicht mehr gegeben ist oder grobe Verletzungen der den Verkehr auf See betreffenden Vorschriften vorliegen.
 
