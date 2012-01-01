@@ -163,10 +163,10 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 Z 6 ist auf jene Dienststellen im Bereich des Bundesministeriums für Landesverteidigung und Sport nicht anzuwenden, durch deren Anführung im Personalverzeichnis militärische Geheimnisse verletzt werden könnten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40115535","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40133895","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Allgemeine Dienstpflichten und Pflichtenangelobung**
-§ 5. (1) § 43, § 43a, § 45a, § 45b, § 46 Abs. 1 bis 4, § 47, § 53, § 54 Abs. 1 und 2 und die §§ 55 bis 59 BDG 1979, BGBl. Nr. 333, sind anzuwenden. Bei der Anwendung des § 56 Abs. 4 Z 3 BDG 1979 tritt an die Stelle eines Karenzurlaubes nach § 75c BDG 1979 ein Karenzurlaub nach § 29e.
+§ 5. (1) § 43, § 43a, § 45a, § 45b, § 46 Abs. 1 bis 4, § 47, § 53, § 53a, § 54 Abs. 1 und 2 und die §§ 55 bis 59 BDG 1979, BGBl. Nr. 333, sind anzuwenden. Bei der Anwendung des § 56 Abs. 4 Z 3 BDG 1979 tritt an die Stelle eines Karenzurlaubes nach § 75c BDG 1979 ein Karenzurlaub nach § 29e.
 (2) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
 (3) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 
@@ -252,15 +252,15 @@ Bei der Versetzung an einen anderen Dienstort sind die persönlichen, familiäre
 beinhalten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12092800","since":"1948-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40133897","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Dienstverhinderung**
-§ 7. (1) Ist ein Vertragsbediensteter durch Krankheit oder aus anderen wichtigen Gründen verhindert, seinen Dienst zu versehen, so hat er dies ohne Verzug seinem Vorgesetzten anzuzeigen und auf dessen Verlangen den Grund der Verhinderung zu bescheinigen.
-(2) Ein wegen Krankheit vom Dienst abwesender Vertragsbediensteter ist verpflichtet, sich auf Anordnung seines Vorgesetzten der amtsärztlichen Untersuchung zu unterziehen.
+§ 7. (1) Ist ein Vertragsbediensteter durch Krankheit oder aus anderen wichtigen Gründen verhindert, seinen Dienst zu versehen, so hat er dies ohne Verzug seinem Vorgesetzten anzuzeigen und auf dessen Verlangen den Grund der Verhinderung zu bescheinigen. Der Grund ist jedenfalls zu bescheinigen, wenn die Dienstverhinderung länger als drei Arbeitstage dauert.
+(2) Ein wegen Krankheit vom Dienst abwesender Vertragsbediensteter ist verpflichtet, sich auf Anordnung seines Vorgesetzten der ärztlichen Untersuchung zu unterziehen.
 (3) Kommt der Vertragsbedienstete diesen Verpflichtungen nicht nach, so verliert er für die Dauer der Säumnis den Anspruch auf seine Bezüge, es sei denn, er macht glaubhaft, daß der Erfüllung dieser Verpflichtung unabwendbare Hindernisse entgegengestanden sind.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40001975","since":"2000-01-14","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 8a","id":"NOR40206084","since":"2012-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Bezüge**
 § 8a. (1) Dem Vertragsbediensteten gebühren das Monatsentgelt und allfällige Zulagen (Dienstzulagen, Funktionszulage, Exekutivdienstzulage, Verwaltungsdienstzulage, Erzieherzulage, Ergänzungszulagen, Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Kinderzulage, Teuerungszulagen). Soweit in diesem Bundesgesetz Ansprüche nach dem Monatsentgelt zu bemessen sind, sind Dienstzulagen, die Funktionszulage, die Exekutivdienstzulage, die Verwaltungsdienstzulage, die Erzieherzulage, die Pflegedienstzulage, die Pflegedienst-Chargenzulage, die Heeresdienstzulage und Ergänzungszulagen dem Monatsentgelt zuzuzählen.
@@ -360,7 +360,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40093679","since":"2007-10-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 15","id":"NOR40133901","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Überstellung**
 § 15. (1) Überstellung ist die Einreihung eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
@@ -370,30 +370,21 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 - 3. Entlohnungsgruppen a, l ph und l 1, Vertragsassistenten an Universitäten und Universitäten der Künste und Vertragsdozenten an Universitäten und Universitäten der Künste.
 (3) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine gleichwertige oder höhere Entlohnungsgruppe derselben Ziffer des Abs. 2 überstellt, so ändern sich seine Entlohnungsstufe und sein Vorrückungstermin nicht.
 (4) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine höhere Entlohnungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in seiner bisherigen Entlohnungsgruppe maßgebend war, in dem Ausmaß in der neuen Entlohnungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
----------------------+-------------------------------+-------------
-Überstellung I I Zeitraum
----------+-----------I I
-von der I in die I Ausbildung im Sinne der für I-------------
----------+-----------I Beamte geltenden I
-Entlohnungsgruppe I Ernennungserfordernisse I
-gemäß Abs. 2 Z 2 I I Jahre
----------------------+-------------------------------+-------------
-1 2 2
-1 3 mit abgeschlossener 4
-Hochschulbildung gemäß
-Anlage 1 Z 1.12 BDG 1979
-1 3 in den übrigen Fällen 6
-2 3 mit abgeschlossener 2
-Hochschulbildung gemäß
-2 3 Anlage 1 Z 1.12 BDG 1979 4
-in den übrigen Fällen
-(5) Erfüllt ein Vertragsbediensteter das im Abs. 4 angeführte Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten Entlohnungsgruppen, sind seine Entlohnungsstufe und sein Vorrückungstermin mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
+| Überstellung | Ausbildung im Sinne der für Beamte geltenden Ernennungserfordernisse | Zeitraum |
+| von der | in die |
+| Entlohnungsgruppe gemäß Abs. 2 Z 2 | Jahre |
+| 1 | 2 | 2 |
+| 1 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 | 4 |
+| 1 | 3 | in den übrigen Fällen | 6 |
+| 2 | 3 | mit abgeschlossener Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 | 2 |
+| 2 | 3 | in den übrigen Fällen | 4 |
+(5) Erfüllt ein Vertragsbediensteter das im Abs. 4 angeführte Erfordernis der abgeschlossenen Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 erst nach der Überstellung in eine der im Abs. 2 Z 3 angeführten Entlohnungsgruppen, sind seine Entlohnungsstufe und sein Vorrückungstermin mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 4 neu festzusetzen.
 (6) Wird ein Vertragsbediensteter in eine niedrigere Entlohnungsgruppe überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben hätten, wenn er die Zeit, die für die Vorrückung in der bisherigen Entlohnungsgruppe maßgebend war, als Vertragsbediensteter der niedrigeren Entlohnungsgruppe zurückgelegt hätte.
 (7) Ist ein Vertragsbediensteter in eine höhere Entlohnungsgruppe überstellt worden und wird er nachher in eine niedrigere Entlohnungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Entlohnungsgruppe in der Entlohnungsgruppe geblieben wäre, aus der er in die höhere Entlohnungsgruppe überstellt worden ist.
 (8) (Anm.: vgl. jetzt § 15a)
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12116813","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 15a","id":"NOR40133902","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ergänzungszulage aus Anlaß einer Überstellung**
 § 15a. (1) Ist nach einer Überstellung das jeweilige Monatsentgelt in der neuen Entlohnungsgruppe niedriger als das Monatsentgelt, das dem Vertragsbediensteten jeweils in seiner bisherigen Entlohnungsgruppe zukommen würde, gebührt dem Vertragsbediensteten eine Ergänzungszulage auf dieses Monatsentgelt.
@@ -402,35 +393,35 @@ in den übrigen Fällen
 - 2. in eine niedrigere Entlohnungsgruppe
 überstellt wird.
 (3) Bei der Ermittlung der Ergänzungszulage sind die im § 8a Abs. 1 angeführten Zulagen dem Monatsentgelt zuzurechnen. Nicht zuzurechnen sind jedoch
-- 1. die Kinderzulage,
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 140/2011)
 - 2. die Funktionszulage,
 - 3. Dienstzulagen, soweit sie nur für die Dauer einer bestimmten Verwendung gebühren.
 (4) Ist jedoch in der neuen Entlohnungsgruppe die Summe aus Monatsentgelt und Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 2 und 3 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 2 und 3 genannten Zulagen, vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12110539","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 16","id":"NOR40133903","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
-**Kinderzulage**
-§ 16. Die Vertragsbediensteten beziehen Kinderzulagen, soweit ihnen nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses gleichartige Zulagen gebühren. Der Anspruch auf die Zulagen sowie Ausmaß, Anfall und Einstellung der Zulagen richten sich, sofern sich aus § 17 nicht etwas anderes ergibt, nach den für die Bundesbeamten geltenden Vorschriften.
+**Kinderzuschuss**
+§ 16. Vertragsbedienstete haben Anspruch auf Kinderzuschuss, soweit ihnen nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses gleichartige Zuschüsse gebühren. § 4 GehG ist sinngemäß anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40093680","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 17","id":"NOR40133904","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Anfall und Einstellung des Entgeltes**
 § 17. (1) Der Anspruch auf das Monatsentgelt beginnt mit dem Tag des Dienstantrittes.
 (2) Bei Änderungen des Monatsentgeltes ist, wenn nicht etwas anderes festgelegt wird oder sich aus den Bestimmungen dieses Bundesgesetzes ergibt, der Tag des Wirksamwerdens der bezüglichen Maßnahme bestimmend.
 (3) Der Anspruch auf das Monatsentgelt endet mit der Beendigung des Dienstverhältnisses. Wenn jedoch den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Vertragsbediensteten trifft, so behält dieser seine vertragsmäßigen Ansprüche auf das Monatsentgelt für den Zeitraum, der bis zur Beendigung des Dienstverhältnisses durch Ablauf der bestimmten Vertragszeit oder durch ordnungsmäßige Kündigung durch den Dienstgeber hätte verstreichen müssen, unter Einrechnung dessen, was er durch anderweitige Verwendung erworben hat. Für die ersten drei Monate dieses Zeitraumes hat die Einrechnung zu unterbleiben.
 (4) Gebührt das Monatsentgelt nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe des Monatsentgeltes, so entfällt auf jeden Kalendertag der verhältnismäßige Teil des entsprechenden Monatsentgeltes.
-(5) Die Bestimmungen der Abs. 1 bis 4 sind auf die Kinderzulage sinngemäß anzuwenden.
+(5) Die Bestimmungen der Abs. 1 bis 4 sind auf den Kinderzuschuss sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40047664","since":"2005-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40133905","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Auszahlung**
-§ 18. (1) Das Monatsentgelt und die Kinderzulage sind für den Kalendermonat zu berechnen und am 15. jedes Monats oder, wenn dieser Tag kein Arbeitstag ist, am vorhergehenden Arbeitstag für den laufenden Kalendermonat, spätestens aber am Ende des Dienstverhältnisses auszuzahlen.
+§ 18. (1) Das Monatsentgelt und der Kinderzuschuss sind für den Kalendermonat zu berechnen und am 15. jedes Monats oder, wenn dieser Tag kein Arbeitstag ist, am vorhergehenden Arbeitstag für den laufenden Kalendermonat, spätestens aber am Ende des Dienstverhältnisses auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 15. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 15. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 15. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 15. November auszuzahlen. Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen. Scheidet ein Vertragsbediensteter vor Ablauf eines Kalendervierteljahres aus dem Dienstverhältnis aus, so ist die Sonderzahlung binnen einem Monat nach Beendigung des Dienstverhältnisses auszuzahlen.
 (3) Auszahlungsbeträge oder einzelne Bestandteile der Bezüge sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
-(4) Der Vertragsbedienstete ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß das Monatsentgelt, die Kinderzulage und die Sonderzahlung spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen. Die im ersten Satz angeführte Verpflichtung gilt nicht für Vertragsbedienstete, die für den vorübergehenden Bedarf aufgenommen werden.
+(4) Der Vertragsbedienstete ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß das Monatsentgelt, der Kinderzuschuss und die Sonderzahlung spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen. Die im ersten Satz angeführte Verpflichtung gilt nicht für Vertragsbedienstete, die für den vorübergehenden Bedarf aufgenommen werden.
 
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12113038","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -484,26 +475,26 @@ Auf die in Z 2 angeführte Obergrenze von fünf Jahren zählen auch Zeiten in fr
 sobald feststeht, dass der jeweilige Anlass die Dauer eines Monats überschreitet.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40089024","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 20b","id":"NOR40133906","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Bezüge während des Sabbaticals**
 § 20b. (1) Für die Dauer der Rahmenzeit nach § 20a gebührt dem Vertragsbediensteten das Monatsentgelt in dem Ausmaß, das
 - 1. seiner besoldungsrechtlichen Stellung und
 - 2. dem Anteil der Dienstleistungszeit an der gesamten Rahmenzeit entspricht.
-(2) Der Anspruch auf allfällige Nebengebühren, Vergütungen und Abgeltungen besteht während der Dienstleistungszeit in demjenigen Ausmaß, in dem sie gebühren würden, wenn kein Sabbatical nach § 20a gewährt worden wäre. Während der Freistellung besteht kein Anspruch auf Nebengebühren, Vergütungen und Abgeltungen abgesehen von einer allfälligen Jubiläumszuwendung.
+(2) Der Anspruch auf allfällige Nebengebühren, Vergütungen und Abgeltungen besteht während der Dienstleistungszeit in demjenigen Ausmaß, in dem sie gebühren würden, wenn kein Sabbatical nach § 20a gewährt worden wäre. Während der Freistellung besteht kein Anspruch auf Nebengebühren, Vergütungen und Abgeltungen abgesehen von einem Kinderzuschuss und einer allfälligen Jubiläumszuwendung.
 (3) Besteht während der Dienstleistungszeit ein unterschiedliches Beschäftigungsausmaß oder ändert sich dieses während der Dienstleistungszeit, ist Abs. 1 mit der Maßgabe anzuwenden, dass das Monatsentgelt während der (restlichen) Dienstleistungszeit bei möglichst gleichmäßiger Aufteilung über die (restliche) Rahmenzeit höchstens in dem Ausmaß gebührt, das dem jeweiligen Beschäftigungsausmaß entspricht. Wird die Freistellung vorzeitig beendet, so sind die Bezüge entsprechend der Dauer der abgelaufenen Rahmenzeit abzurechnen. Gegen eine sich daraus allenfalls ergebende Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden.
 (4) Wird das Sabbatical vorzeitig beendet, sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zur Beendigung tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Bundesforderung ist, sofern möglich, durch Abzug von den Bezügen des Vertragsbediensteten hereinzubringen. Gegen eine solche Bundesforderung kann Verbrauch in gutem Glauben nicht eingewendet werden. Besteht wegen Karenz kein Anspruch auf Bezüge, ist die Bundesforderung auf Antrag bis zum Wiederantritt des Dienstes zu stunden.
 (5) Abs. 4 ist nicht anzuwenden, wenn der Vertragsbedienstete unmittelbar nach Beendigung des vertraglichen Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis aufgenommen wird. In diesem Fall ist das Sabbatical nach den für Beamte geltenden Bestimmungen weiterzuführen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12116815","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 21","id":"NOR40133907","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
-**Entlohnung der nicht vollbeschäftigten Vertragsbediensteten**
-§ 21. (1) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgeltes und der Kinderzulage.
-(2) Abweichend vom Abs. 1 entfällt bei einem nicht vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas v jener Teil der Funktionszulage oder des fixen Monatsentgelts, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Vertragsbedienstete in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet.
+**Entlohnung bei Teilzeitbeschäftigung**
+§ 21. (1) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgelts.
+(2) § 12f GehG ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40134007","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 22","id":"NOR40134008","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Nebengebühren, Zulagen und Vergütungen**
 § 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt bzw. der Versetzung in den Ruhestand im Sinne des § 20c Abs. 3 Z 2 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54, ist das Enden des Dienstverhältnisses der Vertragsbediensteten oder des Vertragsbediensteten gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, oder dem Allgemeinen Pensionsgesetz (APG), BGBl. I Nr. 142/2004, ausgenommen auf eine Berufsunfähigkeits- oder Invaliditätspension, erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
@@ -539,16 +530,16 @@ tritt.
 § 23. Auf die Vertragsbediensteten sind die §§ 60 und 80 BDG 1979 und die §§ 24 bis 24c des Gehaltsgesetzes 1956 samt den dazu ergangenen Übergangsbestimmungen mit der Maßgabe anzuwenden, daß dem Ausscheiden des Beamten aus dem Dienststand ohne gleichzeitige Auflösung des Dienstverhältnisses (§ 80 Abs. 5 Z 1 BDG 1979) das Enden des Dienstverhältnisses des Vertragsbediensteten gleichzuhalten ist, wenn aus diesem Anlaß eine Pensionsleistung nach dem ASVG gebührt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40115541","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 24","id":"NOR40134010","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ansprüche bei Dienstverhinderung**
-§ 24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
-(2) Wenn die Dienstverhinderung die Folge einer Gesundheitsschädigung ist, für die der Vertragsbedienstete eine Rente nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, oder dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, bezieht, verlängern sich die Zeiträume, während derer der Anspruch auf das Monatsentgelt und die Kinderzulage fortbesteht, wenn die Minderung der Erwerbsfähigkeit mindestens 50 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zu zwei Dritteln auf die im Abs. 1 angeführten Zeiträume angerechnet wird, wenn jedoch die Minderung der Erwerbsfähigkeit mindestens 70 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zur Hälfte auf die im Abs. 1 angeführten Zeiträume angerechnet wird.
-(3) Dauert die Dienstverhinderung über die in den Abs. 1 und 2 bestimmten Zeiträume hinaus an, so gebührt den Vertragsbediensteten für die gleichen Zeiträume die Hälfte des Monatsentgeltes und der Kinderzulage.
+§ 24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
+(2) Wenn die Dienstverhinderung die Folge einer Gesundheitsschädigung ist, für die der Vertragsbedienstete eine Rente nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, oder dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, bezieht, verlängern sich die Zeiträume, während derer der Anspruch auf das Monatsentgelt fortbesteht, wenn die Minderung der Erwerbsfähigkeit mindestens 50 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zu zwei Dritteln auf die im Abs. 1 angeführten Zeiträume angerechnet wird, wenn jedoch die Minderung der Erwerbsfähigkeit mindestens 70 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zur Hälfte auf die im Abs. 1 angeführten Zeiträume angerechnet wird.
+(3) Dauert die Dienstverhinderung über die in den Abs. 1 und 2 bestimmten Zeiträume hinaus an, so gebührt den Vertragsbediensteten für die gleichen Zeiträume die Hälfte des Monatsentgeltes.
 (4) Die in den Abs. 1 bis 3 vorgesehenen Ansprüche enden, wenn nicht nach Abs. 6 etwas anderes bestimmt wird, jedenfalls mit dem Ende des Dienstverhältnisses.
 (5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
 (6) Bei einer Dienstverhinderung infolge eines Dienstunfalls, die der Vertragsbedienstete nicht selbst vorsätzlich oder grob fahrlässig herbeigeführt hat, können die Leistungen des Dienstgebers gemäß Abs. 1 und 3 über die in den Abs. 1 bis 3 angegebenen Zeiträume, selbst über das Ende des Dienstverhältnisses hinaus, ganz oder zum Teil gewährt werden.
-(7) Wird der Vertragsbedienstete nach wenigstens einmonatiger Dienstleistung durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert, so gebühren ihm das Monatsentgelt und die Kinderzulage für die ersten 15 Kalendertage in voller Höhe, für weitere 15 Kalendertage in halber Höhe.
+(7) Wird der Vertragsbedienstete nach wenigstens einmonatiger Dienstleistung durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert, so gebühren ihm das Monatsentgelt für die ersten 15 Kalendertage in voller Höhe, für weitere 15 Kalendertage in halber Höhe.
 (8) Weiblichen Vertragsbediensteten gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221, nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs. 1.
 (9) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des Abs. 7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, daß vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung. Der Dienstgeber hat den Vertragsbediensteten spätestens drei Monate vor Ablauf der Frist nachweislich vom bevorstehenden Ende des Dienstverhältnisses gemäß Satz 1 zu verständigen. Erfolgt die nachweisliche Verständigung später, so endet das Dienstverhältnis drei Monate nach dieser Verständigung, sofern der Vertragsbedienstete bis dahin den Dienst nicht wieder angetreten hat und vor Ablauf dieser Frist auch keine Verlängerung des Dienstverhältnisses vereinbart worden ist. Die Verständigung gilt auch dann als nachweislich erfolgt, wenn sie auf eine Weise zugestellt oder hinterlegt wurde, die den Vorschriften des Zustellgesetzes, BGBl. Nr. 200/1982, über die Zustellung zu eigenen Handen oder über eine nachfolgende Hinterlegung entspricht. Abgabestelle ist jedenfalls auch eine vom Vertragsbediensteten dem Dienstgeber bekanntgegebene Wohnadresse.
 (10) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs. 1 und 7 zuzurechnen.
@@ -763,7 +754,7 @@ erst nach seiner Einstufung in diese Entlohnungsgruppe, ist sein Vorrückungssti
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40185704","since":"2004-08-02","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 28b","id":"NOR40185705","since":"2012-01-01","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ansprüche bei Beendigung des Dienstverhältnisses**
 § 28b. (1) Dem Vertragsbediensteten gebührt für das Kalenderjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Kalenderjahr im Verhältnis zum gesamten Kalenderjahr entsprechenden Erholungsurlaub. Bereits verbrauchter Erholungsurlaub dieses Kalenderjahres ist auf das aliquote Urlaubsausmaß anzurechnen.
@@ -906,7 +897,7 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 (9) Die oder der Vertragsbedienstete hat für Kinder ihrer eingetragenen Partnerin oder seines eingetragenen Partners nach Maßgabe der Abs. 1 bis 8 insoweit Anspruch auf Pflegefreistellung, als kein Elternteil für die Pflege oder Betreuung zur Verfügung steht.
 
 ## § 29g
-<!-- {"label":"§ 29g","id":"NOR40066760","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 29g","id":"NOR40134017","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Dienstfreistellung für Gemeindemandatare**
 § 29g. (1) Dem vollbeschäftigten Vertragsbediensteten, der
@@ -926,7 +917,7 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
 (6) Der Ersatz für die Dienstfreistellung hat zu umfassen:
 - 1. den der Zeit der Dienstfreistellung entsprechenden Aktivitätsaufwand für den Vertragsbediensteten und
 - 2. einen Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden
-  - a) Bezüge nach § 8a (mit Ausnahme der Kinderzulage) und
+  - a) Bezüge nach § 8a und
   - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten pensionsbeitragspflichtig wären.
 (7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung sind § 12e und § 12f Abs. 4 GehG anzuwenden.
 (8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
@@ -1032,6 +1023,21 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 - 3. die dem Vertragsbediensteten während der Ausbildung zugeflossenen Bezüge, mit Ausnahme der durch die Teilnahme an der Ausbildung verursachten Reisegebühren,
 nicht zu berücksichtigen.
 (7) Bei der Berechnung der Frist nach Abs. 5 Z 1 sind Zeiten eines Karenzurlaubes, mit Ausnahme einer Karenz nach dem MSchG oder VKG, nicht zu berücksichtigen.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40134020","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+
+**Folgebeschäftigungen**
+§ 30a. (1) Der oder dem Vertragsbediensteten ist es nach Beendigung des Dienstverhältnisses für die Dauer von sechs Monaten untersagt, für einen Rechtsträger,
+- 1. der nicht der Kontrolle des Rechnungshofes, eines Landesrechnungshofes oder einer vergleichbaren internationalen oder ausländischen Kontrolleinrichtung unterliegt, und
+- 2. auf dessen Rechtsposition ihre oder seine dienstlichen Entscheidungen im Zeitraum von zwölf Monaten vor der Beendigung des Dienstverhältnisses maßgeblichen Einfluss hatten,
+tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer oder seiner vormals dienstlichen Aufgaben zu beeinträchtigen. Für den Fall des Zuwiderhandelns hat die oder der Vertragsbedienstete dem Bund eine Konventionalstrafe in Höhe des Dreifachen des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgelts zu leisten. Der Anspruch auf Erfüllung oder auf Ersatz eines weiteren Schadens ist ausgeschlossen.
+(2) Abs. 1 ist nicht anzuwenden, wenn
+- 1. dadurch das Fortkommen der oder des Vertragsbediensteten unbillig erschwert wird,
+- 2. das für den letzten Monat des Dienstverhältnisses gebührende Entgelt das Siebzehnfache der täglichen Höchstbeitragsgrundlage nach § 45 ASVG nicht übersteigt,
+- 3. der Dienstgeber oder einer seiner Vertreterinnen oder Vertreter durch schuldhaftes Verhalten der oder dem Vertragsbediensteten begründeten Anlass zur vorzeitigen Auflösung oder zur Kündigung des Dienstverhältnisses gegeben hat,
+- 4. der Dienstgeber das Dienstverhältnis löst, sofern keiner der in § 32 Abs. 2 Z 1, 3 und 4, sowie 6 bis 8 oder § 34 Abs. 2 aufgezählten Gründe vorliegt, oder
+- 5. das Dienstverhältnis gemäß § 30 Abs. 1 Z 8 endet.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12094513","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
@@ -1148,7 +1154,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50d BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2, § 27f, § 28b, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40134023","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 36b","id":"NOR40206105","since":"2012-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Rechte des Verwaltungspraktikanten**
 § 36b. (1) Dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt 50% des Monatsentgelts eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2, v3 oder v4, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzunehmen:
@@ -1185,6 +1191,12 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 § 36d. (1) Verwaltungspraktikanten sind in der Kranken-, Unfall- und Pensionsversicherung nach Maßgabe des Allgemeinen Sozialversicherungsgesetzes pflichtversichert sowie in der Arbeitslosenversicherung auf Grund des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, versichert, und sie sind in Angelegenheiten der Arbeitslosenversicherung Dienstnehmern gleichgestellt (§ 1 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977). Die nach diesen Vorschriften dem Dienstgeber obliegenden Aufgaben hat der Bund wahrzunehmen.
 (2) Die §§ 3 bis 9 des Mutterschutzgesetzes 1979 gelten für Verwaltungspraktikantinnen sinngemäß.
 (3) Verwaltungspraktikantinnen gebührt für die Zeit, während der sie in sinngemäßer Anwendung des § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 am Verwaltungspraktikum nicht teilnehmen können, kein Ausbildungsbeitrag, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe des vollen Ausbildungsbeitrages erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf den vollen Ausbildungsbeitrag.
+
+## § 36e
+<!-- {"label":"§ 36e","id":"NOR40134030","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+
+**Verbot unentgeltlicher Ausbildungs- und Beschäftigungsverhältnisse**
+§ 36e. Die Begründung eines unentgeltlichen Ausbildungs- oder Beschäftigungsverhältnisses zum Bund ist unzulässig.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40134024","since":"2011-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -1260,7 +1272,7 @@ aufweisen.
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40125763","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40134011","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für Schul- und Unterrichtspraktika im Entlohnungsschema I L**
 § 41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
@@ -1288,7 +1300,7 @@ aufweisen.
 | 18 | 5 609,6 | 4 668,3 | 4 229,1 | 3 690,1 | 3 170,2 | 2 567,8 |
 | 19 | 5 876,6 | 5 000,2 | 4 380,7 | 3 809,7 | 3 280,4 | 2 661,6 |
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
-(3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Kinderzulage.
+(3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte.
 (4) Den Vertragslehrern des Entlohnungsschemas I L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
 - 1. die Vergütung für die Führung der Klassenvorstandsgeschäfte nach den §§ 61a, 61c und 61e Abs. 1 Z 1 und Abs. 2 Z 1,
 - 2. die Vergütung für Kustodiate und Nebenleistungen nach den §§ 61b, 61d und 61e Abs. 1 Z 2 und 3 und Abs. 2 Z 2 bis 4,
@@ -1497,12 +1509,12 @@ Schülergruppen je Schuljahr leistungsdifferenzierten Unterricht erteilen. Abwei
 (3) Vertragslehrern des Entlohnungsschemas II L, die mit weniger als dem Ausmaß von drei Achtel ihrer Lehrverpflichtung als Erzieher verwendet werden, gebührt keine Erzieherzulage.
 
 ## § 44d
-<!-- {"label":"§ 44d","id":"NOR40125768","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 44d","id":"NOR40134012","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Auszahlung der Jahresentlohnung und der Zulagen**
 § 44d. (1) Die Jahresentlohnung ist in zwölf gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen.
-(2) Wechselt das vertragliche Beschäftigungsausmaß, so ist dies bei der Bemessung des Monatsentgelts und der Kinderzulage anteilsmäßig zu berücksichtigen.
-(3) Hat das Dienstverhältnis nicht während des gesamten Unterrichtsjahres angedauert oder hat das vertragliche Beschäftigungsausmaß während des Unterrichtsjahres gewechselt, so ist dies bei der Bemessung des Monatsentgeltes und der Kinderzulage in den Hauptferien entsprechend zu berücksichtigen. Dies gilt nicht, wenn der Vertragslehrer spätestens ab Oktober des folgenden Schuljahres wieder als Lehrkraft beim selben Dienstgeber tätig ist.
+(2) Wechselt das vertragliche Beschäftigungsausmaß, so ist dies bei der Bemessung des Monatsentgelts anteilsmäßig zu berücksichtigen.
+(3) Hat das Dienstverhältnis nicht während des gesamten Unterrichtsjahres angedauert oder hat das vertragliche Beschäftigungsausmaß während des Unterrichtsjahres gewechselt, so ist dies bei der Bemessung des Monatsentgeltes in den Hauptferien entsprechend zu berücksichtigen. Dies gilt nicht, wenn der Vertragslehrer spätestens ab Oktober des folgenden Schuljahres wieder als Lehrkraft beim selben Dienstgeber tätig ist.
 (4) Endet das Dienstverhältnis vor Ablauf des Unterrichtsjahres, so gebührt dem Vertragslehrer für die Zeit seiner Verwendung in diesem Unterrichtsjahr an Stelle des Monatsentgeltes nach Abs. 1 ein Monatsentgelt in der Höhe von einem Zehntel der Jahresentlohnung.
 (5) Die Abs. 1 bis 4 gelten auch für die Berechnung der monatlichen Teilbeträge der im § 8a Abs. 1 Satz 2 angeführten Zulagen. Soweit Zulagen nach diesem Bundesgesetz nicht in Form einer Jahresentlohnung, sondern in monatlichen Beträgen ausgedrückt sind, ist vom zwölffachen Monatsbetrag auszugehen.
 (6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach § 8a Abs. 2.
@@ -1527,12 +1539,12 @@ des Gehaltsgesetzes 1956.
 (3) Einem Vertragslehrer des Entlohnungsschemas II L gebührt für jede gemäß § 61 Abs. 1 des Gehaltsgesetzes 1956 zu bezahlende Stunde einer solchen Vertretung 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung der Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40125769","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 46","id":"NOR40134013","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ansprüche bei Dienstverhinderung**
 § 46. (1) Für die Vertragslehrer des Entlohnungsschemas II L treten folgende Bestimmungen an die Stelle des § 24.
-(2) Ist der Vertragslehrer nach Antritt des Dienstes durch Unfall oder 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen. In besonderen Ausnahmefällen kann dem Vertragslehrer über den angegebenen Zeitraum hinaus bis zur Dauer von weiteren 42 Kalendertagen das Monatsentgelt und die Kinderzulage in voller Höhe zuerkannt werden, wenn seine weitere Verwendung infolge seiner besonderen Eignung für die ihm übertragenen Pflichten oder mangels eines anderen Bewerbers unbedingt nötig ist.
-(3) Dauert die Dienstverhinderung über den im Abs. 2 bestimmten Zeitraum hinaus an, so gebührt dem Vertragslehrer für den gleichen Zeitraum 50 vH des Monatsentgeltes und der Kinderzulage. Der zweite Satz des Abs. 2 findet mit der Abweichung Anwendung, daß an Stelle des vollen Monatsentgeltes und der vollen Kinderzulage 50 vH des Monatsentgeltes und der Kinderzulage gewährt werden können.
+(2) Ist der Vertragslehrer nach Antritt des Dienstes durch Unfall oder 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt bis zur Dauer von 42 Kalendertagen. In besonderen Ausnahmefällen kann dem Vertragslehrer über den angegebenen Zeitraum hinaus bis zur Dauer von weiteren 42 Kalendertagen das Monatsentgelt in voller Höhe zuerkannt werden, wenn seine weitere Verwendung infolge seiner besonderen Eignung für die ihm übertragenen Pflichten oder mangels eines anderen Bewerbers unbedingt nötig ist.
+(3) Dauert die Dienstverhinderung über den im Abs. 2 bestimmten Zeitraum hinaus an, so gebührt dem Vertragslehrer für den gleichen Zeitraum 50 vH des Monatsentgeltes. Der zweite Satz des Abs. 2 findet mit der Abweichung Anwendung, daß an Stelle des vollen Monatsentgeltes 50 vH des Monatsentgeltes gewährt werden können.
 (4) Die Leistungen des Dienstgebers nach den Abs. 2 und 3 sind in jedem Falle mit dem Ende des Dienstverhältnisses einzustellen.
 (5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
 (6) Das Dienstverhältnis endet mit dem Ablauf des Zeitraumes, für welchen der Vertragslehrer auf Grund der Bestimmungen der Abs. 2 und 3 entlohnt wird, es sei denn, daß vorher seine Fortsetzung vereinbart wurde.
@@ -1951,7 +1963,7 @@ der Semesterstunde anzurechnen.
 (3) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf die im Abs. 1 angeführten Vertragslehrer nicht anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40047725","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 51","id":"NOR40134033","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Vertragsassistenten**
 § 51. (1) Vertragsassistenten sind Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und des § 30 Abs. 5 und 6 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
@@ -1959,7 +1971,7 @@ der Semesterstunde anzurechnen.
 (3) Die Aufnahme ist nur zulässig
 - 1. als teilbeschäftigter Vertragsassistent,
 - 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitätsassistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
-- 3. als vollbeschäftigter Vertragsassistent, wenn der Bewerber die Voraussetzungen für eine Ernennung zum Universitätsassistenten mit Ausnahme des in § 4 Abs. 1 Z 4 BDG 1979 genannten Erfordernisses erfüllt.
+- 3. als vollbeschäftigter Vertragsassistent, wenn der Bewerber die Voraussetzungen für eine Ernennung zum Universitätsassistenten erfüllt.
 (4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur in besonders begründeten Ausnahmefällen zulässig, in denen es Umstände in Forschung (Entwicklung und Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
 (5) Außer in den Fällen des Abs. 3 können Personen, die weder die österreichische Staatsbürgerschaft noch eine Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, abweichend vom § 3 als Vertragsassistenten aufgenommen werden. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitätsassistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 70 des Universitäts-Studiengesetzes, BGBl. I Nr. 48/1997) ist nicht erforderlich.
 (6) Aufnahmen gemäß Abs. 2 bis 5 mit Wirksamkeit nach dem 30. September 2001 sind unzulässig.
@@ -2581,10 +2593,10 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 | 21 | 2 150,5 | 2 004,1 | 1 955,9 |
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40125780","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 73","id":"NOR40134041","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Funktionszulage**
-§73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach §65 Abs.4 oder 5 in Verbindung mit §137 BDG1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
+§ 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
 (2) Die Funktionszulage beträgt für Vertragsbedienstete
 | in der Bewertungs-gruppe | Euro |
 | v1/2 | 427,7 |
@@ -2602,11 +2614,11 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 | v4/2, h2/2 | 36,8 |
 | v4/3, h2/3 | 88,0 |
 (3) Durch die für die Bewertungsgruppen v1/4 und v2/6 vorgesehene Funktionszulage gelten alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(3a) Vertragsbedienstete der Bewertungsgruppen v1/4 und v2/6 können durch schriftliche Erklärung die Anwendbarkeit des Abs.3 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird und sie nicht bis zum 31.Dezember des vorangegangenen Kalenderjahres abgegeben wurde.
-(3b) Hat die oder der Vertragsbedienstete eine solche schriftliche Erklärung abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung und Pauschalierung von Mehrleistungen bis zu höchstens 40 Stunden pro Monat möglich. Zeiten darüber hinausgehender Diensterbringung sind Zeiten gemäß §49 Abs.9 BDG1979 gleichzuhalten.
+(3a) Vertragsbedienstete der Bewertungsgruppen v1/4 und v2/6 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 3 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
+(3b) Hat die Vertragsbedienstete oder der Vertragsbedienstete eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (4) Ist ein Vertragsbediensteter des Entlohnungsschemas h einer niedrigeren Entlohnungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Entlohnungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Entlohnungsgruppe vorgesehene Funktionszulage anstelle der in seiner Entlohnungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, gebührt sie anstelle der in der höheren Entlohnungsgruppe vorgesehenen Funktionszulage.
-(5) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs.1 bis 4 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der gemäß §2e zuständigen Personalstelle ein Jahr übersteigen soll.
-(6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach §66 besteht kein Anspruch auf Funktionszulage.
+(5) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 4 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der gemäß § 2e zuständigen Personalstelle ein Jahr übersteigen soll.
+(6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40125782","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -2681,12 +2693,12 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 (5) Für die Leistungsprämie sind alljährlich 0,25% der Entgeltsumme (Monatsentgelte, Zulagen und Sonderzahlungen) der Vertragsbediensteten der Entlohnungsschemata v und h bereitzustellen. Diese finanziellen Mittel sind auf die einzelnen Dienststellen oder Teile von Dienststellen entsprechend ihren Personalständen an Vertragsbediensteten der Entlohnungsschemata v und h aufzuteilen und den Fachvorgesetzten anteilig zur Vergabe von Leistungsprämien zur Verfügung zu stellen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40093705","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 77","id":"NOR40134045","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Überstellung**
 § 77. (1) Bei einer Überstellung aus einer Entlohnungsgruppe der Entlohnungsschemata v oder h in eine andere Entlohnungsgruppe dieser Entlohnungsschemata ändern sich die Entlohnungsstufe und der nächste Vorrückungstermin nicht.
 (2) Wird ein Vertragsbediensteter eines anderen Entlohnungsschemas in das Entlohnungsschema v oder h überstellt, richten sich seine Entlohnungsstufe und der nächste Vorrückungstermin nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages nach § 26 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. § 19, § 29c, § 29e Abs. 5 und § 29h Abs. 2 sind in allen Fällen anzuwenden.
-(3) Wird ein Vertragsbediensteter, der keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 BDG 1979 aufweist, in die Entlohnungsgruppe v1 überstellt,
+(3) Wird ein Vertragsbediensteter, der keine abgeschlossene Hochschulbildung gemäß Anlage 1 Z 1.12 oder Z 1.12a BDG 1979 aufweist, in die Entlohnungsgruppe v1 überstellt,
 - 1. gebühren dem Vertragsbediensteten im Falle des Abs. 1 die der Bezeichnung nach nächstniedrigere Entlohnungsstufe und derselbe Vorrückungstermin,
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
 
@@ -2872,7 +2884,7 @@ nicht auf die dreijährige Verjährungsfrist des § 18a dieses Bundesgesetzes an
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40125786","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 84","id":"NOR40134014","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Abfertigung**
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
@@ -2912,8 +2924,8 @@ durch den Vertragsbediensteten gekündigt wird.
 Der Anspruch auf Abfertigung gemäß Z 2 entsteht mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
 (3d) Hat der Vertragsbedienstete eine Abfertigung gemäß Abs. 3c erhalten, sind die bis zum Zeitpunkt des Wirksamwerdens der Gleitpension zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
 (3e) Hat eine Abfertigung gemäß Abs. 3c das nach Abs. 4 mögliche Höchstausmaß erreicht, so entsteht ab dem Zeitpunkt des Wirksamwerdens der Gleitpension kein weiterer Abfertigungsanspruch. In allen übrigen Fällen entsteht ein weiterer Abfertigungsanspruch nur insoweit, als
-- 1. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Inanspruchnahme der Gleitpension und
-- 2. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Beendigung der Inanspruchnahme der Gleitpension
+- 1. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte anläßlich der Inanspruchnahme der Gleitpension und
+- 2. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte anläßlich der Beendigung der Inanspruchnahme der Gleitpension
 zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
@@ -2922,7 +2934,7 @@ zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 15 Jahren das Sechsfache,
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
-des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage.
+des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes.
 (4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
 (4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
 (5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
@@ -2932,7 +2944,7 @@ des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses geb
   - b) in einer Weise beendet wurde, durch die ein Abfertigungsanspruch erlosch oder, falls Abs. 2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre;
 - 3. wenn der Vertragsbedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
 Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
-(6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
+(6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
 (7) Wird ein Vertragsbediensteter, der gemäß Abs. 3
 - 1. das Dienstverhältnis gekündigt oder
 - 2. seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt hat,
@@ -3072,12 +3084,12 @@ gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 § 92b. Die Entlohnungsgruppen l 2b 2 und l 2b 3 werden aufgelassen. Vertragslehrer, die am 31. August 2002 einer dieser Entlohnungsgruppen angehören und nicht mit Ablauf dieses Tages aus dem Dienstverhältnis ausscheiden, sind mit Wirksamkeit vom 1. September 2002 Vertragslehrer der Entlohnungsgruppe l 2a 1 des betreffenden Entlohnungsschemas. Auf diese Überleitung sind bei Lehrern des Entlohnungsschemas I L die Überstellungsbestimmungen des § 15 anzuwenden.
 
 ## § 92c
-<!-- {"label":"§ 92c","id":"NOR40103780","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 92c","id":"NOR40134046","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Abfertigung der Vertragslehrer**
 § 92c. (1) § 84 Abs. 2 Z 1 ist nicht anzuwenden, wenn das Dienstverhältnis auf die Dauer von Unterrichtsperioden (§ 38 Abs. 2) eingegangen und ohne Unterbrechung erneuert oder verlängert wurde. Schulferien gelten dabei nicht als Unterbrechung im Sinne dieser Bestimmung.
 (2) Für die Bemessung der Abfertigung sind diese Dienstzeiten wie Zeiten eines einzigen durchgehenden Dienstverhältnisses zu behandeln; eine Abfertigung gebührt daher nach Abs. 1 in Verbindung mit § 84 lediglich am Ende dieser gesamten Periode.
-(3) Bei Vertragslehrern des Entlohnungsschemas II L sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage das Monatsentgelt und die Kinderzulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
+(3) Bei Vertragslehrpersonen des Entlohnungsschemas II L ist der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgelts dasjenige Monatsentgelt zu Grunde zu legen, das sich bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergibt.
 (4) Wird ein Vertragslehrer des Entlohnungsschemas II L gemäß § 42g in das Entlohnungsschema I L eingereiht, besteht kein Anspruch auf Abfertigung.
 (5) Ist ein Vertragslehrer des Entlohnungsschemas II L aus dem Dienstverhältnis ausgeschieden und wird er innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein öffentlichrechtliches Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anlässlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
