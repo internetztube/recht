@@ -2219,8 +2219,8 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 
 **Witwen(Witwer)pension, Ausmaß**
 § 136. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
-- 1. des 65. (60.) Lebensjahres noch nicht vollendet und keinen Anspruch auf Erwerbsunfähigkeits(Alters)pension hatte, die Pension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
-- 2. des 65. (60.) Lebensjahres vollendet und keinen Anspruch auf Erwerbsunfähigkeits(Alters)pension hatte, die Alterspension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
+- 1. das 65. (60.) Lebensjahr noch nicht vollendet und keinen Anspruch auf Erwerbsunfähigkeits(Alters)pension hatte, die Pension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
+- 2. das 65. (60.) Lebensjahr vollendet und keinen Anspruch auf Erwerbsunfähigkeits(Alters)pension hatte, die Alterspension, auf die er (sie) in diesem Zeitpunkt Anspruch gehabt hätte;
 - 3. Anspruch auf Erwerbsunfähigkeits(Alters)pension hatte, ohne nach dem Stichtag weitere Beitragszeiten der Pflichtversicherung erworben zu haben, diese Pension;
 - 4. Anspruch auf Erwerbsunfähigkeitspension und nach dem Stichtag weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Sozialversicherungsgesetz erworben hatte, diese Erwerbsunfähigkeitspension; hiebei ist das Ausmaß des in der Erwerbsunfähigkeitspension berücksichtigten Steigerungsbetrages (§ 130) um den auf die weiteren Beitragszeiten entfallenden Steigerungsbetrag und das Ausmaß des in der Erwerbsunfähigkeitspension berücksichtigten besonderen Steigerungsbetrages (§ 132) unter Berücksichtigung weiterer Höherversicherungsbeiträge zu erhöhen. Wurden gemäß § 130 Abs. 3 Monate bei der Erwerbsunfähigkeitspension angerechnet, so sind diese unter Berücksichtigung der weiteren Beitragszeiten entsprechend zu vermindern. Der Steigerungsbetrag der Pension darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen;
 - 5. Anspruch auf eine Leistung aus den Versicherungsfällen des Alters und nach deren Anfall weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Gewerblichen Sozialversicherungsgesetz erworben hatte, die unter Anwendung des § 134 zum Zeitpunkt des Todes zu ermittelnde Pension.
@@ -2268,7 +2268,7 @@ das 60fache der Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange die
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 119 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 119 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 403/2010 für 2011: 1 716,63 €)
+Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 1 762,98 €)
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR40006187","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
