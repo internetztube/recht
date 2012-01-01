@@ -283,12 +283,12 @@ Die Organe der Landwirtschaftskammer sind:
 (10) Im Falle der Auflösung der Vollversammlung bleiben der Präsident und der Vizepräsident bis zur Wahl des Präsidenten durch die nächste Vollversammlung im Amt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40005396","since":"2002-07-16"} -->
+<!-- {"label":"§ 21","id":"LBG40013130","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
 
 **§ 21**
 **Bezüge des Präsidenten (Vizepräsidenten)**
 (1) Der Präsident sowie der Vizepräsident haben nach Maßgabe der folgenden Bestimmungen Anspruch auf Bezüge.
-(2) Der Ausgangsbetrag für den Bezug des Präsidenten ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.270 Euro. Einschließlich der Sonderzahlungen entspricht dies einer jährlichen Gesamtsumme von 101.750 Euro. Die Anpassung des Ausgangsbetrages richtet sich nach Art. I § 3 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997 idF des Bundesverfassungsgesetzes BGBl. I Nr. 119/2001.
+(2) Der Ausgangsbetrag für den Bezug des Präsidenten ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.270 Euro. Einschließlich der Sonderzahlungen entspricht dies einer jährlichen Gesamtsumme von 101.750 Euro. Die Anpassung des Ausgangsbetrages richtet sich nach Art. I § 3 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 76/2010.
 (3) Die Höhe des Bezuges des Präsidenten wird von der Vollversammlung beschlossen und darf 100 % des Ausgangsbetrages (Abs. 2) nicht überschreiten.
 (4) Die Höhe des Bezuges des Vizepräsidenten wird gleichfalls von der Vollversammlung beschlossen und darf 50 % des Bezuges des Präsidenten nicht überschreiten.
 (5) Auf Verlangen des Präsidenten ist ein Betrag von 10 % des ihm nach Abs. 3 gebührenden Bezuges und der Sonderzahlungen einzubehalten und in die von der Vollversammlung der Landwirtschaftskammer ausgewählte Pensionskasse oder ein von ihr ausgewähltes Versicherungsunternehmen für einen Versicherungsvertrag für eine Rentenversicherung ohne Rückkaufrecht abzuführen.
@@ -305,7 +305,7 @@ Die Organe der Landwirtschaftskammer sind:
 (4) Scheidet ein Mitglied der Vollversammlung während der Funktionsperiode aus, so ist das Ersatzmitglied aus der Liste jener Wählergruppe zu berufen, der das ausgeschiedene Mitglied angehört hat. Für die Berufung ist § 100 maßgebend.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40005398","since":"2002-07-16"} -->
+<!-- {"label":"§ 23","id":"LBG40013131","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
 
 **§ 23**
 **Kammerdirektion**
@@ -313,7 +313,7 @@ Die Organe der Landwirtschaftskammer sind:
 (2) Den Aufbau und die Einrichtung von regionalen Dienststellen - den Landwirtschaftlichen Bezirksreferaten - regelt die Geschäftsordnung.
 (3) Voraussetzung für die Anstellung als Kammerbediensteter ist die österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines Mitgliedstaates der Europäischen Union oder die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR). Der Kammerdirektor und sein Stellvertreter müssen österreichische Staatsbürger sein.
 (4) Die dienst- und besoldungsrechtlichen Bestimmungen für Kammerbedienstete sind in einer Dienst- und Besoldungsordnung (§ 13 Abs. 2 Z 7) nach den Grundsätzen der für die öffentlichen Bediensteten des Landes geltenden Gesetze zu regeln.
-(5) Die Landwirtschaftskammer kann Gruppen von Bediensteten auf der Grundlage des Betriebspensionsgesetzes, BGBl. Nr. 282/1990 idF des Gesetzes BGBl. I Nr. 139/1997, eine freiwillige Pensionskassenvorsorge durch Abschluss von Vereinbarungen nach dem Pensionskassengesetz, BGBl. Nr. 281/1990 idF des Gesetzes BGBl. I Nr. 97/2001, anbieten.
+(5) Die Landwirtschaftskammer kann Gruppen von Bediensteten auf der Grundlage des Betriebspensionsgesetzes, BGBl. Nr. 282/1990, in der Fassung des Gesetzes BGBl. I Nr. 58/2010, eine freiwillige Pensionskassenvorsorge durch Abschluss von Vereinbarungen nach dem Pensionskassengesetz, BGBl. Nr. 281/1990, in der Fassung des Gesetzes BGBl. I Nr. 77/2011, anbieten.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG40005399","since":"2002-07-16"} -->
@@ -331,17 +331,17 @@ Die Kosten der Landwirtschaftskammer werden gedeckt durch:
 - 6. allfällige sonstige Zuwendungen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40005400","since":"2002-07-16"} -->
+<!-- {"label":"§ 25","id":"LBG40013132","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
 
 **§ 25**
 **Kammerumlagen**
 (1) Die Kammerumlagen sind von den Mitgliedern der Landwirtschaftskammer gemäß § 3 Abs. 1 Z 1 und 2 zu entrichten.
 (2) Die Kammerumlagen bestehen aus einem Grundbetrag (Abs. 3) und einem Betrag, der sich aus der Vervielfältigung der Beitragsgrundlage (Abs. 4) mit einem Hebesatz (Abs. 5) ergibt. Die Kammerumlagen werden jeweils für ein Kalenderjahr (Erhebungszeitraum) erhoben. Sie werden fällig, wenn die Voraussetzungen für ihre Vorschreibung am 1. Jänner des betreffenden Jahres vorliegen.
-(3) Der Grundbetrag ist mit Verordnung der Landesregierung unter Berücksichtigung der Lebenshaltungskosten, ausgehend von einem Betrag von 15 Euro zum 1. Jänner 2001, festzusetzen. Dabei sind Schwankungen bis zu 5 % der Lebenshaltungskosten nicht zu berücksichtigen. Der Grundbetrag wird von allen Mitgliedern der Landwirtschaftskammer (Abs. 1) erhoben, die gemäß §§ 22 Abs. 2 lit. a und 30 Abs. 1 und 2 Bauernsozialversicherungsgesetz, BGBl. Nr. 559/1978 idF des Gesetzes BGBl. I Nr. 131/2001, zur Entrichtung eines Betriebsbeitrages verpflichtet sind.
+(3) Der Grundbetrag ist mit Verordnung der Landesregierung unter Berücksichtigung der Lebenshaltungskosten, ausgehend von einem Betrag von 27 Euro zum 1. Jänner 2012, festzusetzen. Dabei sind Schwankungen bis zu 5 % der Lebenshaltungskosten nicht zu berücksichtigen. Der Grundbetrag wird von allen Mitgliedern der Landwirtschaftskammer (Abs. 1) erhoben, die gemäß §§ 22 Abs. 2 lit. a und 30 Abs. 1 und 2 Bauernsozialversicherungsgesetz, BGBl. Nr. 559/1978, in der Fassung des Gesetzes BGBl. I Nr. 52/2011, zur Entrichtung eines Betriebsbeitrages verpflichtet sind.
 (4) Beitragsgrundlage der Kammerumlage
-- 1. hinsichtlich der Mitglieder der Landwirtschaftskammer gemäß § 3 Abs. 1, die Eigentümer eines land- und forstwirtschaftlichen Betriebes im Sinne des § 1 Abs. 2 Z 1 des Grundsteuergesetzes 1955, BGBl. Nr. 149, zuletzt geändert mit BGBl. I Nr. 59/2001, sind und
+- 1. hinsichtlich der Mitglieder der Landwirtschaftskammer gemäß § 3 Abs. 1, die Eigentümer eines land- und forstwirtschaftlichen Betriebes im Sinne des § 1 Abs. 2 Z 1 des Grundsteuergesetzes 1955, BGBl. Nr. 149, in der Fassung des Gesetzes BGBl. I Nr. 34/2010, sind und
 - 2. hinsichtlich der Mitglieder der Landwirtschaftskammer gemäß § 3 Abs. 1, die Eigentümer eines land- und forstwirtschaftlichen Grundstückes im Sinne des § 1 Abs. 2 Z 2 des Grundsteuergesetzes 1955 sind, soweit es sich um unbebaute Grundstücke handelt, die nachhaltig land- und forstwirtschaftlich genutzt werden,
-ist der für Zwecke der Grundsteuer ermittelte Messbetrag bzw. jener besondere Messbetrag, der sich nach den Vorschriften des Grundsteuergesetzes 1955 ergeben würde, wenn das Grundstück als land- und forstwirtschaftliches Vermögen im Sinne des Bewertungsgesetzes 1955, BGBl. Nr. 148, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 59/2001, bewertet worden wäre.
+ist der für Zwecke der Grundsteuer ermittelte Messbetrag bzw. jener besondere Messbetrag, der sich nach den Vorschriften des Grundsteuergesetzes 1955 ergeben würde, wenn das Grundstück als land- und forstwirtschaftliches Vermögen im Sinne des Bewertungsgesetzes 1955, BGBl. Nr. 148, in der Fassung des Gesetzes BGBl. I Nr. 111/2010, bewertet worden wäre.
 (5) Der Hebesatz der Beitragsgrundlage wird alljährlich von der Vollversammlung festgesetzt. Der sich aus der Vervielfältigung der Beitragsgrundlage mit dem Hebesatz ergebende Betrag ist von allen Mitgliedern der Landwirtschaftskammer gemäß Abs. 1 zu entrichten.
 (6) Hebesatz und Grundbetrag sind erstmalig bei der Berechnung der Kammerumlagen für jenen Erhebungszeitraum anzuwenden, welcher auf den Zeitpunkt ihrer Festsetzung folgt; sie gelten für die nachfolgenden Erhebungszeiträume weiter, bis ein neu festgesetzter Hebesatz und Grundbetrag anzuwenden ist.
 (7) Der Jahresbetrag der Kammerumlage ist mit Bescheid festzusetzen. Diese Festsetzung gilt innerhalb des Hauptveranlagungszeitraumes der Grundsteuermessbeträge auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Bescheid zu erlassen ist. Bezüglich der Entrichtung der Kammerumlagen gelten sinngemäß die Vorschriften des Grundsteuergesetzes 1955. Im Übrigen finden hinsichtlich der Erhebung der Kammerumlagen die für bundesrechtlich geregelte öffentliche Abgaben geltenden Bestimmungen Anwendung.
@@ -556,24 +556,24 @@ Hat eine wahlwerbende Gruppe gemäß § 42 Abs. 1 keinen Anspruch auf Berufung e
 (4) Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesondere am Wahltag, nicht in beschlussfähiger Anzahl zusammentritt oder während einer Amtshandlung beschlussunfähig wird und deren Dringlichkeit einen Aufschub nicht zulässt, hat der Wahlleiter die Amtshandlung selbständig durchzuführen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40005422","since":"2002-07-16"} -->
+<!-- {"label":"§ 47","id":"LBG40013133","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
 
 **3. Abschnitt**
 **Wahlrecht, Wählbarkeit**
 **§ 47**
 **Wahlberechtigung**
 Zur Wahl der Mitglieder der Vollversammlung sind berechtigt:
-- 1. alle natürlichen Personen, die am Stichtag Mitglieder der Landwirtschaftskammer sind und die am Stichtag oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das gemäß § 20 Abs. 1 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung, geforderte Wahlalter besitzen;
+- 1. alle natürlichen Personen, die am Stichtag Mitglieder der Landwirtschaftskammer sind und am Wahltag das 16. Lebensjahr vollendet haben;
 - 2. alle juristischen Personen und rechtsfähigen Personenmehrheiten, die am Stichtag Mitglieder der Landwirtschaftskammer sind;
 - 3. alle Miteigentumsgemeinschaften, die am Stichtag Mitglieder der Landwirtschaftskammer sind;
 - 4. alle Miteigentümer, deren Gemeinschaft am Stichtag Mitglied der Landwirtschaftskammer gemäß § 3 Abs. 1 Z 1 ist, wenn ihr Miteigentumsanteil nach der Fläche gerechnet mindestens 5 700 m2 oder auf den Einheitswert berechnet 1.500 Euro übersteigt und die übrigen Voraussetzungen der Z 1 vorliegen, sofern sie nicht bereits aus einem anderen Rechtsgrund im Wählerverzeichnis aufscheinen; der Gemeinschaft selbst steht in diesem Falle das Wahlrecht nicht zu.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40005423","since":"2002-07-16"} -->
+<!-- {"label":"§ 48","id":"LBG40013134","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
 
 **§ 48**
 **Wählbarkeit**
-In die Vollversammlung wählbar sind alle Wahlberechtigten gemäß § 47 Z 1 und 4, die am Stichtag oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das gemäß § 21 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996 in der jeweils geltenden Fassung, geforderte Wahlalter und die österreichische Staatsbürgerschaft besitzen oder Staatsangehörige eines Mitgliedstaates der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR) sind.
+In die Vollversammlung wählbar sind alle Wahlberechtigten gemäß § 47 Z 1 und 4, die am Wahltag das 18. Lebensjahr vollendet haben und die österreichische Staatsbürgerschaft besitzen oder Staatsangehörige eines Mitgliedstaates der Europäischen Union oder einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR) sind.
 
 ## § 49
 <!-- {"label":"§ 49","id":"LBG40005424","since":"2002-07-16"} -->
@@ -611,11 +611,11 @@ In die Vollversammlung wählbar sind alle Wahlberechtigten gemäß § 47 Z 1 und
 (5) Der Betroffene kann binnen drei Tagen nach Zustellung der Verständigung mündlich oder schriftlich Einwendungen beim Gemeindeamt vorbringen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40005427","since":"2002-07-16"} -->
+<!-- {"label":"§ 52","id":"LBG40013135","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
 
 **§ 52**
 **Entscheidung über Einsprüche**
-(1) Über Einsprüche hat die Gemeindewahlbehörde binnen sechs Tagen nach Ende des Einsichtszeitraumes (§ 50 Abs. 1) mit Bescheid zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 137/2001, findet Anwendung. Der Bescheid ist dem Einspruchswerber sowie dem durch die Entscheidung Betroffenen nachweislich zuzustellen.
+(1) Über Einsprüche hat die Gemeindewahlbehörde binnen sechs Tagen nach Ende des Einsichtszeitraumes (§ 50 Abs. 1) mit Bescheid zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, in der Fassung des Gesetzes BGBl. I Nr. 111/2010, findet Anwendung. Der Bescheid ist dem Einspruchswerber sowie dem durch die Entscheidung Betroffenen nachweislich zuzustellen.
 (2) Verspätet eingelangte Einsprüche sind von der Gemeindewahlbehörde zurückzuweisen.
 
 ## § 53
@@ -1183,12 +1183,12 @@ Im zweiten Ermittlungsverfahren nehmen wahlwerbende Gruppen teil, die
 Jedes Mitglied der Vollversammlung erhält nach seiner Wahl oder nach seiner gemäß § 100 erfolgten Berufung von der Landeswahlbehörde einen Wahlschein, der ihn zur Teilnahme an den Sitzungen der Vollversammlung berechtigt.
 
 ## § 103
-<!-- {"label":"§ 103","id":"LBG40005477","since":"2002-07-16"} -->
+<!-- {"label":"§ 103","id":"LBG40013136","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
 
 **§ 103**
 **Fristen**
 (1) Der Beginn und der Lauf einer im zweiten Hauptstück dieses Gesetzes vorgesehenen Frist wird durch Samstage, Sonntage, Feiertage oder den Karfreitag nicht behindert. Fällt das Ende der Frist auf einen solchen Tag, ist der nächste Werktag als letzter Tag der Frist anzusehen.
-(2) Für die Berechnung der Fristen gilt § 32 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 137/2001.
+(2) Für die Berechnung der Fristen gilt § 32 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, in der Fassung des Gesetzes BGBl. I Nr. 111/2010.
 (3) Die Tage des Postlaufes werden in die Frist eingerechnet.
 
 ## § 104
@@ -1253,14 +1253,14 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (3) Fällt der Befragungstag mit dem Tag der Wahl zusammen, gebühren den Gemeinden für die Befragung keine zusätzliche Entschädigung.
 
 ## § 109
-<!-- {"label":"§ 109","id":"LBG40009957","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
+<!-- {"label":"§ 109","id":"LBG40013137","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
 
 **4. Hauptstück**
 **Verfahrens-, Übergangs- und Schlussbestimmungen**
 **§ 109**
 **Allgemeine Verfahrensbestimmungen**
-(1) Für das Verfahren der Landwirtschaftskammer zur Vorschreibung der Kammerumlage gemäß § 25 Abs. 10 und zur Vorschreibung der Kammerbeiträge gemäß § 26 sind die für Landesabgaben geltenden Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, zuletzt geändert durch das Gesetz BGBl. I Nr. 52/2009, anzuwenden.
-(2) Bei Besorgung sonstiger behördlicher Aufgaben ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 137/2001, anzuwenden.
+(1) Für das Verfahren der Landwirtschaftskammer zur Vorschreibung der Kammerumlage gemäß § 25 Abs. 10 und zur Vorschreibung der Kammerbeiträge gemäß § 26 sind die für Landesabgaben geltenden Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, in der Fassung des Gesetzes BGBl. I Nr. 76/2011, anzuwenden.
+(2) Bei Besorgung sonstiger behördlicher Aufgaben ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, in der Fassung des Gesetzes BGBl. I Nr. 111/2010, anzuwenden.
 
 ## § 110
 <!-- {"label":"§ 110","id":"LBG40005484","since":"2002-07-16"} -->
@@ -1274,12 +1274,13 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (5) Die gemäß § 26 Abs. 2 des Gesetzes über die Errichtung einer Landwirtschaftskammer für das Burgenland, LGBl. Nr. 71/1926, zuletzt geändert mit Gesetz LGBl. Nr. 17/1998, erlassenen Vorschriften über den Pensionsfonds gelten für jene Bediensteten weiter, deren Pensionsansprüche nach diesen Vorschriften bestehen, sofern mit ihnen nicht einvernehmlich andere Regelungen getroffen wurden.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40009958","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
+<!-- {"label":"§ 111","id":"LBG40013138","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
 (1) Mit dem Inkrafttreten dieses Gesetzes treten das Gesetz über die Errichtung einer Landwirtschaftskammer für das Burgenland, LGBl. Nr. 71/1926, zuletzt geändert mit Gesetz LGBl. Nr. 17/1998, und das Gesetz über die Wahlordnung für die Landwirtschaftskammer (Bauernkammer) für das Burgenland, LGBl. Nr. 72/1926, zuletzt geändert mit Gesetz LGBl. Nr. 10/1972, außer Kraft.
 (2) Die Änderung des § 109 Abs. 1, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
+(3) Die Änderungen des § 21 Abs. 2 dritter Satz, § 23 Abs. 5, § 25 Abs. 3 erster und dritter Satz, § 25 Abs. 4 Z 1 und letzter Halbsatz, § 47 Z 1, §§ 48, 52 Abs. 1 zweiter Satz, § 103 Abs. 2 und § 109 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 8/2012 treten mit 1. Jänner 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->
