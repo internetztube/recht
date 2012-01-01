@@ -95,7 +95,7 @@ eine weniger günstige Behandlung erfährt.
 § 6. Bei der Einreihung von Verwendungen und Arbeitsplätzen in für den Monatsbezug oder das Monatsentgelt bedeutsame Kategorien, wie Besoldungs-, Verwendungs- und Funktionsgruppen oder Dienstklassen, sind keine Kriterien für die Beurteilung der Tätigkeit der Frauen einerseits und der Männer andererseits zu verwenden, die zu einer Diskriminierung führen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40126079","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
+<!-- {"label":"§ 6a","id":"NOR40134203","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Einkommensberichte des Bundes**
 § 6a. (1) Die Bundeskanzlerin oder der Bundeskanzler ist verpflichtet, jährlich bis zum 1. Oktober einen Bericht zur Einkommensanalyse der Dienstnehmerinnen und Dienstnehmer des Bundes zu erstellen. Berichtszeitraum ist das jeweilige vorangegangene Kalenderjahr. Dieser Bericht hat Angaben über
@@ -103,7 +103,7 @@ eine weniger günstige Behandlung erfährt.
 - 2. das Medianeinkommen von vollbeschäftigten Frauen und Männern in der jeweiligen Verwendungs-, Entlohnungs- oder Gehaltsgruppe
 zu enthalten.
 (2) Der Bericht ist derart zu anonymisieren, dass keine Rückschlüsse auf Einzelpersonen möglich sind.
-(3) Der Bericht ist unverzüglich nach seiner Fertigstellung von der Bundeskanzlerin oder vom Bundeskanzler auf der Internethomepage des Bundeskanzleramtes zu veröffentlichen und den Leiterinnen und Leitern der Zentralstellen zu übermitteln. Von den Leiterinnen und Leitern der Zentralstelle ist der Bericht an die zuständigen Zentralausschüsse weiterzuleiten.
+(3) Der Bericht ist unverzüglich nach seiner Fertigstellung von der Bundeskanzlerin oder vom Bundeskanzler auf der Website des Bundeskanzleramtes zu veröffentlichen und den Leiterinnen und Leitern der Zentralstellen zu übermitteln. Von den Leiterinnen und Leitern der Zentralstelle ist der Bericht an die zuständigen Zentralausschüsse weiterzuleiten.
 (4) Für Dienstnehmerinnen und Dienstnehmer, für die es kein anzuwendendes Verwendungs-, Entlohnungs- oder Gehaltsgruppenschema gibt, gilt abweichend von Abs. 1 und 3, dass
 - 1. ein Bericht nur zu erstatten ist, wenn die Anzahl dieser Dienstnehmerinnen und Dienstnehmer in der jeweiligen Dienststelle mehr als 150 beträgt,
 - 2. der Bericht entsprechend der für sie zur Anwendung gelangenden Besoldungsstruktur zu erstellen ist,
@@ -111,15 +111,16 @@ zu enthalten.
 - 4. der Bericht dem jeweils zuständigen Personalvertretungsorgan zu übermitteln ist, das den Dienstnehmerinnen und Dienstnehmern auf ihr Verlangen Einsicht in diesen zu gewähren hat.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40052819","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40134205","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Ausschreibung von Arbeitsplätzen und Funktionen**
 § 7. (1) Die beabsichtigte Besetzung eines Arbeitsplatzes, der innerhalb einer Verwendungs- oder Entlohnungsgruppe einer Funktionsgruppe oder einer höheren Bewertungsgruppe zugeordnet ist und nicht bereits auf Grund von in anderen Bundesgesetzen enthaltenen Bestimmungen über die Ausschreibung von Funktionen oder Arbeitsplätzen auszuschreiben ist, ist in der Dienststelle, in der der Arbeitsplatz besetzt werden soll, auf geeignete Weise bekannt zu machen.
 (2) In Ausschreibungen von Arbeitsplätzen oder Funktionen sind die mit dem Arbeitsplatz (der Funktion) verbundenen Erfordernisse und Aufgaben so zu formulieren, dass sie Frauen und Männer gleichermaßen betreffen. Die Ausschreibung darf auch keine zusätzlichen Anmerkungen enthalten, die auf ein bestimmtes Geschlecht schließen lassen.
 (3) Unbeschadet des Abs. 2 hat die Ausschreibung jedoch zu enthalten:
 - 1. den Hinweis, dass Bewerbungen von Frauen für Arbeitsplätze einer bestimmten Verwendung (Einstufung) oder für eine bestimmte Funktion besonders erwünscht sind, wenn der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde in einer solchen Verwendung oder Funktion unter 50% liegt und
-- 2. – wenn Fördermaßnahmen nach den §§ 11b und 11c geboten sind – den Hinweis auf diesen Umstand.
+- 2. – wenn Fördermaßnahmen nach den §§ 11b und 11c geboten sind den Hinweis auf diesen Umstand.
 (4) Die Abs. 2 und 3 gelten nicht für Arbeitsplätze oder für Funktionen, für die ein bestimmtes Geschlecht unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit ist.
+(5) In den Ausschreibungen von Arbeitsplätzen und Funktionen ist das für den ausgeschriebenen Arbeitplatz oder die ausgeschriebene Funktion gebührende monatliche Mindestgehalt bzw. Mindestentgelt bekannt zu geben und dass sich dieses eventuell auf Basis der gesetzlichen Vorschriften durch anrechenbare Vordienstzeiten sowie sonstige mit den Besonderheiten des Arbeitsplatzes verbundene Bezugs- bzw. Entlohnungsbestandteile erhöht. Die Ausschreibung hat auch den Hinweis zu enthalten, dass das Gehalt bzw. Entgelt während der Ausbildungsphase niedriger ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40100108","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
@@ -148,10 +149,10 @@ zu enthalten.
 (3) Eine Diskriminierung liegt auch bei Anweisung zur Belästigung einer Person vor.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40052822","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40134206","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Diskriminierung als Dienstpflichtverletzung**
-§ 9. Jede unmittelbare oder mittelbare Diskriminierung auf Grund des Geschlechtes nach den §§ 4 und 5 bis 8a durch eine Bedienstete oder einen Bediensteten verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
+§ 9. Jede unmittelbare oder mittelbare Diskriminierung auf Grund des Geschlechtes nach den §§ 4, 5, 6 und 7 bis 8a durch eine Bedienstete oder einen Bediensteten verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40115739","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -171,7 +172,7 @@ zu enthalten.
 (2) Abs. 1 gilt nicht für Ausschreibungen, bei denen ein bestimmtes Geschlecht unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40115740","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40134207","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **2. Abschnitt**
 **Besondere Fördermaßnahmen für Frauen**
@@ -182,9 +183,9 @@ zu enthalten.
 hinzuwirken (Frauenförderungsgebot).
 (2) Frauen sind unterrepräsentiert, wenn der Anteil der Frauen an der Gesamtzahl der
 - 1. dauernd Beschäftigten in der betreffenden Besoldungsgruppe, im betreffenden Entlohnungsschema oder in der betreffenden Verwendungs- oder Entlohnungsgruppe oder
-- 2. – wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht – dauernd Beschäftigten in der betreffenden Gruppe oder
+- 2. – wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht dauernd Beschäftigten in der betreffenden Gruppe oder
 - 3. sonstigen hervorgehobenen Verwendungen (Funktionen), welche auf die dauernd Beschäftigten in der betreffenden, keine Unterteilung in Gruppen aufweisende Kategorie nach Z 1 entfallen,
-im Wirkungsbereich der jeweiligen Dienstbehörde weniger als 45% beträgt. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese in den Vergleich mit einzubeziehen. Arbeitsplätze der Entlohnungsschemata v und h sind dabei der ihrer Bewertung im Beamtenrecht entsprechenden Verwendungsgruppe und Funktionsgruppe (einschließlich Grundlaufbahn) zuzuordnen.
+im Wirkungsbereich der jeweiligen Dienstbehörde weniger als 50% beträgt. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese in den Vergleich mit einzubeziehen. Arbeitsplätze der Entlohnungsschemata v und h sind dabei der ihrer Bewertung im Beamtenrecht entsprechenden Verwendungsgruppe und Funktionsgruppe (einschließlich Grundlaufbahn) zuzuordnen.
 (3) Die Abs. 1 und 2 sind nicht auf die in § 1 Abs. 2 genannten Verwendungen anzuwenden.
 
 ## § 11a
@@ -200,23 +201,23 @@ im Wirkungsbereich der jeweiligen Dienstbehörde weniger als 45% beträgt. Steht
 im Wirkungsbereich jeder Dienstbehörde festzulegen. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese mit der Verwendungsgruppe gemeinsam zu behandeln.
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"NOR40115742","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 11b","id":"NOR40134208","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Vorrangige Aufnahme in den Bundesdienst**
 § 11b. (1) Bewerberinnen, die für die angestrebte Planstelle gleich geeignet sind wie der bestgeeignete Mitbewerber, sind, sofern nicht in der Person eines Mitbewerbers liegende Gründe überwiegen, entsprechend den Vorgaben des Frauenförderungsplanes solange vorrangig aufzunehmen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
 - 1. in der betreffenden Besoldungsgruppe, im betreffenden Entlohnungsschema oder in der betreffenden Verwendungs- oder Entlohnungsgruppe oder
-- 2. – wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht – in der betreffenden Gruppe
-im Wirkungsbereich der jeweiligen Dienstbehörde mindestens 45% beträgt. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese in den Vergleich miteinzubeziehen. Verwendungen gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
+- 2. – wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht in der betreffenden Gruppe
+im Wirkungsbereich der jeweiligen Dienstbehörde mindestens 50% beträgt. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese in den Vergleich miteinzubeziehen. Verwendungen gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
 (2) Die in der Person eines Mitbewerbers liegenden Gründe gemäß Abs. 1 dürfen gegenüber Bewerberinnen keine unmittelbar oder mittelbar diskriminierende Wirkung haben.
 
 ## § 11c
-<!-- {"label":"§ 11c","id":"NOR40115743","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 11c","id":"NOR40134209","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Vorrang beim beruflichen Aufstieg**
 § 11c. Bewerberinnen, die für die angestrebte hervorgehobene Verwendung (Funktion) gleich geeignet sind wie der bestgeeignete Mitbewerber, sind, sofern nicht in der Person eines Mitbewerbers liegende Gründe überwiegen, entsprechend den Vorgaben des Frauenförderungsplanes solange vorrangig zu bestellen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
 - 1. in der betreffenden Funktionsgruppe (einschließlich Grundlaufbahn), Gehaltsgruppe oder Bewertungsgruppe oder
 - 2. in den sonstigen hervorgehobenen Verwendungen (Funktionen), welche auf die betreffende, nicht unterteilte Kategorie nach § 11 Abs. 2 Z 1 entfallen,
-im Wirkungsbereich der jeweiligen Dienstbehörde 45% beträgt. § 11 Abs. 2 zweiter und dritter Satz und § 11b Abs. 2 sind anzuwenden. Verwendungen (Funktionen) gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
+im Wirkungsbereich der jeweiligen Dienstbehörde 50% beträgt. § 11 Abs. 2 zweiter und dritter Satz und § 11b Abs. 2 sind anzuwenden. Verwendungen (Funktionen) gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
 
 ## § 11d
 <!-- {"label":"§ 11d","id":"NOR40052828","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -425,6 +426,15 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 **Benachteiligungsverbot**
 § 20b. Die Dienstnehmerinnen oder die Dienstnehmer dürfen durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch eine andere Dienstnehmerin oder ein anderer Dienstnehmer, die als Zeugin oder Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde einer Dienstnehmerin oder eines Dienstnehmers unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 20a ist anzuwenden.
 
+## § 20c
+<!-- {"label":"§ 20c","id":"NOR40134216","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+
+**Informationspflicht**
+§ 20c. Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März des auf den Ablauf jedes zweijährigen Geltungszeitraumes der Frauenförderungspläne folgenden Jahres die Bundeskanzlerin oder den Bundeskanzler in anonymisierter Form über die bei den Dienstbehörden und Gerichten wegen der Verletzung des Gleichbehandlungsgebotes geltend gemachten Ansprüche zu informieren. Die Information hat Angaben über
+- 1. die Art der Verletzung des Gleichbehandlungsgebotes und deren Anzahl sowie
+- 2. die durch die Verletzung des Gleichbehandlungsgebotes eingetretenen Rechtsfolgen
+zu enthalten und ist unverzüglich von der Bundeskanzlerin oder dem Bundeskanzler auf der Website des Bundeskanzleramtes zu veröffentlichen.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40115749","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
 
@@ -498,16 +508,16 @@ Wiederbestellungen sind zulässig.
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung von Frauen und Männern, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40115750","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 23a","id":"NOR40134210","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Gutachten**
 § 23a. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat der dafür zuständige Senat der Kommission ein Gutachten zu erstatten,
-- 1. ob eine Verletzung des Gleichbehandlungsgebotes nach den §§ 4 und 5 bis 8a, 13 und 14 bis 16 oder
+- 1. ob eine Verletzung des Gleichbehandlungsgebotes nach den §§ 4, 5, 6 und 7 bis 8a, 13 und 14 bis 16 oder
 - 2. ob eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d vorliegt.
 (2) Zur Antragstellung an die Kommission sind berechtigt:
 - 1. jede Bewerberin und jeder Bewerber um Aufnahme in ein Dienst- oder Ausbildungsverhältnis, und
 - 2. jede Dienstnehmerin und jeder Dienstnehmer, die oder der
-  - a) eine ihr oder ihm zugefügte Diskriminierung nach den §§ 4 und 5 bis 8a, 13 und 14 bis 16,
+  - a) eine ihr oder ihm zugefügte Diskriminierung nach den §§ 4, 5, 6 und 7 bis 8a, 13 und 14 bis 16,
   - b) eine Benachteiligung nach § 20b oder
   - c) eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d
 behauptet,
@@ -529,7 +539,7 @@ behauptet,
   - b) die für die Verletzung des Gebotes verantwortliche Bundesbedienstete oder den für die Verletzung des Gebotes verantwortlichen Bundesbediensteten nach den dienst- oder disziplinarrechtlichen Vorschriften zu verfolgen.
 (9) Betreffen die Vorschläge nach Abs. 8 eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes nach dem
 1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 12a aufzunehmen.
-(10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Homepage des Bundeskanzleramtes kostenlos zu veröffentlichen.
+(10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Website des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40126074","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
@@ -546,11 +556,11 @@ behauptet,
 (7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40100124","since":"2008-09-01","amended_by":"BGBl. I Nr. 97/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40134211","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Verfahren vor der Gleichbehandlungskommission**
 § 25. (1) Auf das Verfahren vor den Senaten der Kommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden. Für die Beiziehung von Dolmetschern und Übersetzern gelten die Bestimmungen der §§ 39a, 52 Abs. 3 und 4 sowie 53 AVG, wobei die Kosten von Amts wegen zu tragen sind.
-(2) Die §§ 45 und 46 AVG sind jedoch mit der Maßgabe anzuwenden, dass eine Antragstellerin oder ein Antragsteller, der eine ihr oder ihm zugefügte Diskriminierung nach den §§ 4, 4a, 6 bis 8a, 13 Abs. 1 und 14 bis 16 oder eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d behauptet, diesen Umstand lediglich glaubhaft zu machen hat. Die Vertreterin oder der Vertreter des Dienstgebers hat darzulegen, dass
+(2) Die §§ 45 und 46 AVG sind jedoch mit der Maßgabe anzuwenden, dass eine Antragstellerin oder ein Antragsteller, der eine ihr oder ihm zugefügte Diskriminierung nach den §§ 4, 4a, 6 und 7 bis 8a, 13 Abs. 1 und 14 bis 16 oder eine Verletzung des Frauenförderungsgebotes nach den §§ 11 und 11b bis 11d behauptet, diesen Umstand lediglich glaubhaft zu machen hat. Die Vertreterin oder der Vertreter des Dienstgebers hat darzulegen, dass
 - 1. bei Berufung auf § 4 oder § 13 Abs. 1 bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass ein anderes von ihr oder ihm glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist oder ein Rechtfertigungsgrund im Sinne des § 13b vorliegt,
 - 2. bei Berufung auf § 8, § 8a oder § 16 bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, dass die von ihr oder ihm glaubhaft gemachten Tatsachen der Wahrheit entsprechen.
 (3) Jede Vertreterin und jeder Vertreter des Dienstgebers ist verpflichtet, dem befassten Senat der Kommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
@@ -577,13 +587,13 @@ behauptet,
 - 2. der Vertretung weiblicher Bediensteter in Personalvertretungsorganen oder in Gremien der Gewerkschaft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40115753","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 27","id":"NOR40134212","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Aufgaben der Gleichbehandlungsbeauftragten**
 § 27. (1) Die Gleichbehandlungsbeauftragten haben sich mit allen die Gleichbehandlung von Frauen und Männern, die Frauenförderung und die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung in ihrem Vertretungsbereich betreffenden Fragen im Sinne dieses Bundesgesetzes zu befassen.
 (2) Die Gleichbehandlungsbeauftragten haben Anfragen, Wünsche, Beschwerden, Anzeigen oder Anregungen einzelner Bediensteter ihres Vertretungsbereiches zu Fragen der Gleichbehandlung entgegenzunehmen, zu beantworten oder der Arbeitsgruppe für Gleichbehandlungfragen, der sie angehören, weiterzugeben. Über Wünsche Beschwerden, Anzeigen und Anregungen zur Gleichbehandlung haben sie dieser jedenfalls zu berichten, sofern dies von einer oder einem Bediensteten verlangt wird.
-(3) Die Gleichbehandlungsbeauftragten sind verpflichtet, mindestens einmal jährlich eine Besprechung mit den Kontaktfrauen (Frauenbeauftragten) ihres Vertretungsbereiches und – im Bereich der Pädagogischen Hochschulen - mit jeweils einem Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 abzuhalten.
-(4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung nach den §§ 4 und 5 bis 8a, 13 Abs. 1 und 14 bis 16 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten. Wurde eine Disziplinaranzeige auf Grund eines begründeten Verdachts einer sexuellen Belästigung erstattet, hat die Dienstbehörde in jedem Fall die Disziplinaranzeige an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten.
+(3) Die Gleichbehandlungsbeauftragten sind verpflichtet, mindestens einmal jährlich eine Besprechung mit den Kontaktfrauen (Frauenbeauftragten) ihres Vertretungsbereiches und – im Bereich der Pädagogischen Hochschulen mit jeweils einem Mitglied des Arbeitskreises für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005 abzuhalten.
+(4) Die Gleichbehandlungsbeauftragten sind berechtigt, bei jedem begründeten Verdacht einer Diskriminierung nach den §§ 4, 5, 6 und 7 bis 8a, 13 Abs. 1 und 14 bis 16 durch eine Beamtin oder einen Beamten mit schriftlicher Zustimmung jener oder jenes Bediensteten, die oder der eine ihr oder ihm zugefügte Diskriminierung behauptet, unverzüglich und unmittelbar der Dienstbehörde Disziplinaranzeige zu erstatten. Wurde eine Disziplinaranzeige auf Grund eines begründeten Verdachts einer sexuellen Belästigung erstattet, hat die Dienstbehörde in jedem Fall die Disziplinaranzeige an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission und an die Disziplinaranwältin oder den Disziplinaranwalt weiterzuleiten.
 (5) Gleichbehandlungsbeauftragte sind in Angelegenheiten, in denen sie selbst gemäß Abs. 4 Disziplinaranzeige erstattet haben, von der betroffenen Disziplinarkommission als Zeuginnen oder Zeugen zu vernehmen.
 (6) Gleichbehandlungsbeauftragte sind berechtigt, in Angelegenheiten, die ihren Vertretungsbereich betreffen, an den Sitzungen der Gleichbehandlungskommission mit beratender Stimme teilzunehmen.
 
@@ -725,7 +735,7 @@ behauptet,
 - 2. die mit ihrer oder seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40093850","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 40","id":"NOR40134213","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **III. Teil**
 **Sonderbestimmungen**
@@ -743,16 +753,19 @@ behauptet,
 - 8. an die Stelle der „Kommission“ bzw. ihrer Senate das landesgesetzlich zur Wahrnehmung der Aufgaben der Gleichbehandlungskommission berufene Organ tritt,
 - 9. die Aufgaben der Gleichbehandlungsbeauftragten von jener Person oder jenen Personen wahrzunehmen sind, die dafür von den landesgesetzlich hiezu berufenen Organen bestellt werden,
 - 10. die Aufgaben der Arbeitsgruppen und deren Vorsitzenden von Organisationseinheiten, die aus den gemäß Z 9 bestellten Personen gebildet werden, oder, sofern nur eine solche Person bestellt worden ist, von dieser wahrzunehmen sind,
-- 11. an Stelle der Veröffentlichung auf der Homepage des Bundeskanzleramtes die Veröffentlichung auf einer entsprechenden Homepage des Landes zu erfolgen hat und
-- 12. soweit gemäß den §§ 17 bis 20b Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind.
+- 11. an Stelle der Veröffentlichung auf der Homepage des Bundeskanzleramtes die Veröffentlichung auf einer entsprechenden Homepage des Landes zu erfolgen hat,
+- 12. soweit gemäß den §§ 17 bis 20b Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind,
+- 13. an die Stelle der Bundeskanzlerin oder des Bundeskanzlers jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist,
+- 14. an die Stelle der Veröffentlichung des Einkommensberichts auf der Website des Bundeskanzleramtes die Veröffentlichung auf der Website jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist und
+- 15. an die Stelle der Übermittlung des Einkommensberichts an die Leiterin oder den Leiter der Zentralstelle die Übermittlung an das gemäß § 42 lit. b des Bundes-Personalvertretungsgesetzes-PVG, BGBl. Nr. 133/1967, zuständige Personalvertretungsorgan zu erfolgen hat.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40126077","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
+<!-- {"label":"§ 41","id":"NOR40134214","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **2. Abschnitt**
 **Sonderbestimmungen für Angehörige von Universitäten**
 **Anwendungsbereich**
-§ 41. (1) Dieses Bundesgesetz ist auf alle Angehörigen der Universität sowie auf die Bewerberinnen und Bewerber um Aufnahme in ein Arbeitsverhältnis oder ein anderes für eine der in § 94 Abs. 1 Z 2 bis 6 des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002, genannten Funktionen bestimmtes Rechtsverhältnis zur Universität oder um Aufnahme als Studierende, mit Ausnahme des 3. Abschnittes des 1. Hauptstückes des I. Teiles und des 3. und 4. Abschnitts des 1. Hauptstückes des II. Teiles mit der Maßgabe anzuwenden, dass die Universität als Dienststelle und als Zentralstelle (§ 2 Abs. 1 und 2) gilt und sie die Pflicht zur Leistung von Schadenersatz gemäß § 17 Abs. 1 trifft.
+§ 41. (1) Dieses Bundesgesetz ist auf alle Angehörigen der Universität sowie auf die Bewerberinnen und Bewerber um Aufnahme in ein Arbeitsverhältnis oder ein anderes für eine der in § 94 Abs. 1 Z 2 bis 6 des Universitätsgesetzes 2002, BGBl. I Nr. 120/2002, genannten Funktionen bestimmtes Rechtsverhältnis zur Universität oder um Aufnahme als Studierende, mit Ausnahme des 3. Abschnittes des 1. Hauptstückes des I. Teiles, des § 20c und des 3. und 4. Abschnittes des 1. Hauptstückes des II. Teiles mit der Maßgabe anzuwenden, dass die Universität als Dienststelle und als Zentralstelle (§ 2 Abs. 1 und 2) gilt und sie die Pflicht zur Leistung von Schadenersatz gemäß § 17 Abs. 1 trifft.
 (2) Das Recht, sich mit der Gleichbehandlung und Frauenförderung im Bereich der Universitäten im Sinne dieses Bundesgesetzes besonders zu befassen (§ 27) steht dem gemäß § 42 des Universitätsgesetzes 2002 an jeder Universität einzurichtenden Arbeitskreis für Gleichbehandlungsfragen zu. Ihm obliegt insbesondere
 - 1. die Erstellung eines Vorschlags für den Frauenförderungsplan (§ 11a Abs. 1) und
 - 2. die Antragstellung auf Erstattung eines Gutachtens an den jeweiligen Senat der Kommission (§ 23a).
