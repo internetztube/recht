@@ -117,7 +117,8 @@ Die demnach zuständige Behörde entscheidet endgültig.
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40132458","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
-§ 13. (1) § 7 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 472/1995 tritt mit 1. Juli 1995 in Kraft.
+**Inkrafttreten**
+§ 13. (1) § 7 zweiter und dritter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 472/1995 tritt mit 1. Juli 1995 in Kraft.
 (2) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
 (3) § 3 Abs. 3 und § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft.
 (4) § 1 Abs. 2, § 5 Abs. 4, § 10 Abs. 1 und Abs. 3 zweiter Satz, § 11 Abs. 4 und § 15 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2008 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.

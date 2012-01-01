@@ -720,13 +720,13 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 § 59c. Die in § 45 Abs. 1 und 2, in § 51 Abs. 1 und in § 54 Abs. 1 Z 3 bezeichneten Werknutzungen sind auch zur Verfolgung kommerzieller Zwecke zulässig, wenn der Nutzer die hiefür erforderlichen Rechte von der zuständigen Verwertungsgesellschaft (§ 3 VerwGesG, BGBl. Nr. 112/1936) erworben hat. Mit Beziehung auf diese Bewilligung haben auch die Urheber, die mit der Verwertungsgesellschaft keinen Wahrnehmungsvertrag geschlossen haben und deren Rechte auch nicht auf Grund eines Gegenseitigkeitsvertrags mit einer ausländischen Verwertungsgesellschaft wahrgenommen werden, dieselben Rechte und Pflichten wie die Bezugsberechtigten der Verwertungsgesellschaft.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40074748","since":"2006-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
+<!-- {"label":"§ 60","id":"NOR40075576","since":"2012-01-01","amended_by":"BGBl. I Nr. 22/2006"} -->
 
 **VIII. Abschnitt.**
 Dauer des Urheberrechtes.
 **Werke der Literatur, der Tonkunst und der bildenden Künste.**
-§60. (1) Das Urheberrecht an Werken der Literatur, der Tonkunst und der bildenden Künste, deren Urheber (§10 Abs.1) auf eine Art bezeichnet worden ist, die nach §12 die Vermutung der Urheberschaft begründet, endet siebzig Jahre nach dem Tode des Urhebers (§10 Abs.1), bei einem von mehreren Urhebern gemeinsam geschaffenen Werke (§11) endet das Urheberrecht siebzig Jahre nach dem Tode des letztlebenden Miturhebers (§10 Abs.1).
-(2) Abweichend von Abs.1 endet das Folgerecht nach §16b mit dem Tod des Urhebers, bei einem von mehreren Urhebern geschaffenen Werk jedoch mit dem Tod des letztlebenden Miturhebers.
+§ 60. (1) Das Urheberrecht an Werken der Literatur, der Tonkunst und der bildenden Künste, deren Urheber (§ 10 Abs. 1) auf eine Art bezeichnet worden ist, die nach § 12 die Vermutung der Urheberschaft begründet, endet siebzig Jahre nach dem Tode des Urhebers (§ 10 Abs. 1), bei einem von mehreren Urhebern gemeinsam geschaffenen Werke (§ 11) endet das Urheberrecht siebzig Jahre nach dem Tode des letztlebenden Miturhebers (§ 10 Abs. 1).
+(2) (Anm.: Tritt mit Ablauf des 31.12.2011 außer Kraft.)
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12038412","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
