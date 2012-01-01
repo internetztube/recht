@@ -36,14 +36,14 @@ language_status: "official"
 - 11. geographische Angaben und Ursprungsbezeichnungen: Geographische Angaben und Ursprungsbezeichnungen gemäß der Verordnung (EG) Nr. 510/2006 zum Schutz von geographischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 93 vom 31. März 2006 S. 12.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40113637","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40125531","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **2. Hauptstück**
 **Gebühren**
 **1. Abschnitt**
 **Nationale Patentanmeldungen und Patente**
 **Recherchen- und Prüfungsgebühr, Anspruchsgebühr, Veröffentlichungsgebühr, Einspruchsgebühr**
-§ 3. (1) Für die Anmeldung eines Patentes ist eine Recherchen- und Prüfungsgebühr von 180 Euro zu zahlen.
+§ 3. (1) Für die Anmeldung eines Patentes ist eine Recherchen- und Prüfungsgebühr von 280 Euro zu zahlen.
 (2) Enthält eine Patentanmeldung mehr als zehn Patentansprüche, ist zusätzlich zur Recherchen- und Prüfungsgebühr für jeweils zehn weitere Patentansprüche eine Anspruchsgebühr von 100 Euro zu zahlen. Ist die Anzahl der Patentansprüche bei Abschluss der Gesetzmäßigkeitsprüfung höher als im Zeitpunkt der Anmeldung, ist die Anspruchsgebühr neu zu berechnen. Die sich aus dieser Neuberechnung ergebenden Unterschiedsbeträge sind nachzuzahlen.
 
 ## § 4
@@ -154,12 +154,12 @@ language_status: "official"
 (2) Von der Gebühr gemäß Abs. 1 sind 90 % zurückzuzahlen, wenn der Antrag zurückgewiesen oder vor der Erstellung des Gutachtens zurückgezogen worden ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40113647","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40125533","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **5. Abschnitt**
 **Gebrauchsmusteranmeldungen und Gebrauchsmuster**
 **Recherchengebühr, Anspruchsgebühr, Veröffentlichungsgebühr, Zuschlagsgebühr**
-§ 15. (1) Für die Anmeldung eines Gebrauchsmusters ist eine Recherchengebühr von 50 Euro zu zahlen.
+§ 15. (1) Für die Anmeldung eines Gebrauchsmusters ist eine Recherchengebühr von 150 Euro zu zahlen.
 (2) Enthält eine Gebrauchsmusteranmeldung mehr als zehn Ansprüche, ist zusätzlich zur Recherchengebühr für jeweils zehn weitere Ansprüche eine Anspruchsgebühr von 100 Euro zu zahlen. Werden innerhalb der Frist zur Zahlung der Veröffentlichungsgebühr neue Ansprüche vorgelegt und ist die Anzahl der Ansprüche höher als im Zeitpunkt der Anmeldung, ist die Anspruchsgebühr neu zu berechnen. Aus dieser Neuberechnung sich ergebende Unterschiedsbeträge sind nachzuzahlen.
 (3) Für die Veröffentlichung eines Gebrauchsmusters ist eine Veröffentlichungsgebühr von 130 Euro zu zahlen.
 (4) Für die beschleunigte Veröffentlichung und Registrierung eines Gebrauchsmusters ist eine Zuschlagsgebühr von 50 Euro zu zahlen.
@@ -265,7 +265,7 @@ der zu zahlenden Anmeldegebühr;
 § 23. Für den Widerspruch gegen die Markenregistrierung ist eine Gebühr von 150 Euro zu zahlen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40125539","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40125544","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 Erneuerungsgebühren
 § 24. (1) Die Erneuerungsgebühr beträgt vorbehaltlich der Abs. 1a und 1b
@@ -350,11 +350,12 @@ Erneuerungsgebühren
 § 30. Die Art der Zahlung der im Wirkungsbereich des Patentamtes zu zahlenden Gebühren ist mit Verordnung des Präsidenten des Patentamtes festzulegen. In der Verordnung ist insbesondere zu bestimmen, wann eine Zahlung als rechtzeitig gilt, wie gegebenenfalls der Nachweis der erfolgten Zahlung zu erbringen ist und in welchen Fällen eine Zahlung erst nach Aufforderung durch das Patentamt zu erfolgen hat. Bei der Erlassung dieser Verordnung ist einerseits auf die den Einzahlern anstelle der Barzahlung zur Verfügung stehenden Zahlungsformen und anderseits auf eine einfache und Kosten sparende Kontrollmöglichkeit durch das Patentamt Bedacht zu nehmen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40113652","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 31","id":"NOR40125542","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **Änderung des Gebührenausmaßes**
 § 31. (1) Gestundete Gebühren sind in dem Ausmaß zu zahlen, das zur Zeit der Stundungsbewilligung in Geltung stand.
 (2) Bei Wiedereinsetzungsanträgen sind Gebühren, deren Zahlung versäumt wurde, in dem zur Zeit der Einbringung des Wiedereinsetzungsantrages geltenden Ausmaß zu zahlen.
+(3) Der Präsident des Patentamts wird ermächtigt, zur Abgeltung der Inflation alle festen Gebührensätze dieses Gesetzes einmal jährlich im Verordnungsweg zu erhöhen. Der Vergleichsstichtag für die erste Inflationsanpassung ist der 31. Dezember 2011. Die Verordnung ist bis spätestens 30. Juni eines jeden Kalenderjahres im Patentblatt kundzumachen und gilt für die jeweiligen Gebühren ab 1. Juli des Jahres der Kundmachung.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40059739","since":"2005-07-01"} -->
