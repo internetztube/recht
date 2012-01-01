@@ -32,12 +32,12 @@ language_status: "official"
 - c) der von den Abgabenbehörden der Länder und Gemeinden zuzuerkennenden oder rückzufordernden landesrechtlich geregelten Erstattungen von Abgaben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40124284","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40130705","since":"2012-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im § 1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im § 2 lit. a und c angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art.
 (2) Zu den Nebenansprüchen gehören insbesondere
 - a) die Abgabenerhöhungen,
-- b) der Verspätungszuschlag und die Anspruchszinsen,
+- b) der Verspätungszuschlag, die Berufungszinsen und die Anspruchszinsen,
 - c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs-, Ordnungs- und Mutwillensstrafen, Verwaltungskostenbeiträge sowie die Kosten der Ersatzvornahme,
 - d) die Nebengebühren der Abgaben, wie die Stundungszinsen, die Aussetzungszinsen, die Säumniszuschläge und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
 (3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Bundesabgabenordnung sowie alle Abgaben im Sinn des Abs. 1 und Monopole (§ 2 lit. b) regelnden oder sichernden
@@ -1465,7 +1465,7 @@ Feststellungsbescheide (§ 188) wirken gegen alle, denen Einkünfte zugerechnet 
 (4) Die Abs. 1 und 2 gelten sinngemäß für Bescheide, mit denen festgestellt wird, daß eine Veranlagung unterbleibt, oder die aussprechen, daß eine Abgabe nicht festgesetzt wird.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40104667","since":"2009-11-01","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 201","id":"NOR40130706","since":"2012-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 201. (1) Ordnen die Abgabenvorschriften die Selbstberechnung einer Abgabe durch den Abgabepflichtigen an oder gestatten sie dies, so kann nach Maßgabe des Abs. 2 und muss nach Maßgabe des Abs. 3 auf Antrag des Abgabepflichtigen oder von Amts wegen eine erstmalige Festsetzung der Abgabe mit Abgabenbescheid erfolgen, wenn der Abgabepflichtige, obwohl er dazu verpflichtet ist, keinen selbst berechneten Betrag der Abgabenbehörde bekannt gibt oder wenn sich die bekanntgegebene Selbstberechnung als nicht richtig erweist.
 (2) Die Festsetzung kann erfolgen,
@@ -1475,8 +1475,9 @@ Feststellungsbescheide (§ 188) wirken gegen alle, denen Einkünfte zugerechnet 
 - 4. (Anm.: aufgehoben durch BGBl. I Nr. 20/2009)
 - 5. wenn bei sinngemäßer Anwendung des § 293b oder des § 295a die Voraussetzungen für eine Abänderung vorliegen würden.
 (3) Die Festsetzung hat zu erfolgen,
-- 1. wenn der Antrag auf Festsetzung binnen einer Frist von einem Monat ab Bekanntgabe des selbst berechneten Betrages eingebracht ist, oder
-- 2. wenn bei sinngemäßer Anwendung der §§ 303 bis 304 die Voraussetzungen für eine Wiederaufnahme des Verfahrens auf Antrag der Partei vorliegen würden.
+- 1. wenn der Antrag auf Festsetzung binnen einer Frist von einem Monat ab Bekanntgabe des selbst berechneten Betrages eingebracht ist,
+- 2. wenn bei sinngemäßer Anwendung der §§ 303 bis 304 die Voraussetzungen für eine Wiederaufnahme des Verfahrens auf Antrag der Partei vorliegen würden,
+- 3. wenn bei sinngemäßer Anwendung des § 295 die Voraussetzungen für eine Änderung vorliegen würden.
 (4) Innerhalb derselben Abgabenart kann die Festsetzung mehrerer Abgaben desselben Kalenderjahres (Wirtschaftsjahres) in einem Bescheid zusammengefasst erfolgen.
 
 ## § 201a
@@ -1526,6 +1527,11 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
   - c) die für die Höhe der Bemessungsgrundlage der Zinsen maßgebenden Angaben.
 (3) Zinsen sind nur insoweit festzusetzen, als ein Bescheid in Punkten angefochten wird, in denen er von dem ihm zugrunde liegenden Anbringen abweicht oder ein Bescheid angefochten wird, dem kein Anbringen zugrunde liegt.
 (4) Die Zinsen betragen pro Jahr 2% über dem Basiszinssatz. Zinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
+
+## § 205b
+<!-- {"label":"§ 205b","id":"NOR40130708","since":"2012-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+
+§ 205b. Für Landes- und Gemeindeabgaben gilt § 205a nicht.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40047419","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
