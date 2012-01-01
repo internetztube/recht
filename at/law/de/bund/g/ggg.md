@@ -89,11 +89,11 @@ Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der 
 (3) Wenn ein Betrag in anderer Währung als Euro die Grundlage für die Gebührenermittlung bildet, so ist der entsprechende Eurobetrag nach den für den Bereich der Verkehrsteuern vom Bundesminister für Finanzen verlautbarten Umrechnungswerten zu ermitteln.
 
 ## Art. 1 § 6a
-<!-- {"label":"Art. 1 § 6a","id":"NOR40087521","since":"2007-07-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 1 § 6a","id":"NOR40133351","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Elektronische Einsicht**
 § 6a. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung ist bei einer Einsicht in Geschäftsbehelfe des Exekutionsverfahrens (§ 73a der Exekutionsordnung) eine Justizverwaltungsgebühr von 0,04 Cent je dem Einsichtnehmenden übermitteltem Zeichen, bei einer Einsicht in die Geschäftsregister der Verfahrensautomation Justiz eine Justizverwaltungsgebühr von 20 Cent je abgefragtem Geschäftsfall und bei einer Einsicht in die Urkundensammlung des Grundbuchs eine Justizverwaltungsgebühr von 70 Cent je abgefragter Urkunde zu entrichten. Wird zur Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist die Justizverwaltungsgebühr dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
-(2) § 31a ist auf die in Abs. 1 angeführten Gebührenbeträge nicht anzuwenden.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 112/2011)
 (3) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
 
 ## Art. 1 § 7
@@ -346,7 +346,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 § 29. Die Gebühr für die Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen sowie für die Ermittlung des Kostenersatzes nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 ist vom ermittelten Entschädigungs- bzw. Ersatzbetrag ohne Abzug der mit der Ermittlung der Entschädigung bzw. des Ersatzes verbundenen Kosten zu bemessen.
 
 ## Art. 1 § 29a
-<!-- {"label":"Art. 1 § 29a","id":"NOR40100034","since":"2009-01-01"} -->
+<!-- {"label":"Art. 1 § 29a","id":"NOR40138650","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **VIII. Abschriftgebühr im Strafverfahren**
 § 29a. Die Tarifpost 15 ist auch auf die Strafverfahren anzuwenden, die von Amts wegen zu verfolgende Straftaten zum Gegenstand haben; § 52 Abs. 2 und 3 StPO bleibt unberührt.
@@ -378,14 +378,14 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (5) Wurde in den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt nicht oder in zu geringer Höhe entrichtet, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 400 Euro nicht übersteigen. Für den Fehlbetrag sowie den Mehrbetrag haftet als Bürge und Zahler mit den zur Zahlung der Gebühr verpflichteten Personen der im § 11 Abs. 1 des Grunderwerbsteuergesetzes 1987 bzw. § 23a Abs. 1 des Erbschafts- und Schenkungssteuergesetzes 1955 angeführte Parteienvertreter, der den Schriftsatz, durch dessen Überreichung der Anspruch des Bundes auf die Eintragungsgebühr begründet wurde, verfaßt oder überreicht hat.
 
 ## Art. 1 § 31a
-<!-- {"label":"Art. 1 § 31a","id":"NOR40124864","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 1 § 31a","id":"NOR40133352","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Neufestsetzung von Gebühren und Bemessungsgrundlagen**
-§ 31a. (1) Der Bundesminister für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in der Anmerkung 8 zur Tarifpost 7 angeführten Beträge neu festzusetzen, sobald und soweit sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index gegenüber der für März 2001 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für März 2001 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen. Die so berechneten Beträge sind auf volle Eurobeträge auf- oder abzurunden, wobei Beträge bis einschließlich 50 Cent abgerundet und Beträge über 50 Cent aufgerundet werden. Die neuen Beträge gelten ab dem der Verlautbarung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten.
+§ 31a. (1) Die Bundesministerin für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in dessen Tarif angeführten Beträge neu festzusetzen, sobald und soweit sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2000 oder der an seine Stelle tretende Index gegenüber der für März 2001 veröffentlichten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für März 2001 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden endgültigen Indexzahl zu berechnen. Die so berechneten Beträge über 15 Euro sind auf volle Eurobeträge kaufmännisch zu runden. Beträge zwischen 5 und 15 Euro sind auf die nächsten vollen 10 Cent, Beträge unter 5 Euro auf den nächsten vollen Cent jeweils kaufmännisch zu runden. Die neuen Beträge gelten ab dem der Veröffentlichung der endgültigen Indexzahl durch die Bundesanstalt Statistik Österreich drittfolgenden Monatsersten.
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40130692","since":"2011-08-01","amended_by":"BGBl. II Nr. 242/2011"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40137630","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
