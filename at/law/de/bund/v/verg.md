@@ -60,11 +60,11 @@ language_status: "official"
 (2) Der Sitz des Vereins muss im Inland liegen. Als Sitz ist der Ort zu bestimmen, an dem der Verein seine tatsächliche Hauptverwaltung hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40029816","since":"2002-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40134922","since":"2012-01-01","amended_by":"BGBl. I Nr. 137/2011"} -->
 
 **Organe, Prüfer**
 § 5. (1) Die Statuten haben jedenfalls Organe zur gemeinsamen Willensbildung der Vereinsmitglieder (Mitgliederversammlung) sowie zur Führung der Vereinsgeschäfte und zur Vertretung des Vereins nach außen (Leitungsorgan) vorzusehen.
-(2) Die Mitgliederversammlung ist zumindest alle vier Jahre einzuberufen. Der gemeinsame Wille der Mitglieder kann auch im Rahmen eines Repräsentationsorgans (Delegiertenversammlung) gebildet werden. Mindestens ein Zehntel der Mitglieder kann vom Leitungsorgan die Einberufung einer Mitgliederversammlung verlangen.
+(2) Die Mitgliederversammlung ist zumindest alle fünf Jahre einzuberufen. Der gemeinsame Wille der Mitglieder kann auch im Rahmen eines Repräsentationsorgans (Delegiertenversammlung) gebildet werden. Mindestens ein Zehntel der Mitglieder kann vom Leitungsorgan die Einberufung einer Mitgliederversammlung verlangen.
 (3) Das Leitungsorgan muss aus mindestens zwei Personen bestehen. Zu seinen Mitgliedern dürfen nur natürliche Personen bestellt werden. Mit der Geschäftsführung und der Vertretung können auch mehrere beziehungsweise verschiedene Vereinsorgane betraut sein. Innerhalb eines Vereinsorgans können die Geschäfte und Vertretungsaufgaben auch aufgeteilt werden.
 (4) Sehen die Statuten ein Aufsichtsorgan vor, so muss dieses aus mindestens drei natürlichen Personen bestehen. Seine Bestellung obliegt der Mitgliederversammlung. Die Mitglieder eines Aufsichtsorgans müssen unabhängig und unbefangen sein. Sie dürfen keinem Organ mit Ausnahme der Mitgliederversammlung angehören, dessen Tätigkeit Gegenstand der Aufsicht ist. Sehen die Statuten eines Vereins, der zwei Jahre lang im Durchschnitt mehr als dreihundert Arbeitnehmer hat, ein Aufsichtsorgan vor, so müssen ihm zu einem Drittel Arbeitnehmer angehören. Der jeweilige Durchschnitt bestimmt sich nach den Arbeitnehmerzahlen an den jeweiligen Monatsletzten innerhalb des vorangegangenen Rechnungsjahrs. Das Leitungsorgan hat jeweils zum Jahresletzten die Durchschnittsanzahl festzustellen und dem Aufsichtsorgan mitzuteilen. Im Übrigen sind die §§ 110 und 132 ArbVG sinngemäß anzuwenden.
 (5) Jeder Verein hat mindestens zwei Rechnungsprüfer zu bestellen, ein großer Verein im Sinne des § 22 Abs. 2 einen Abschlussprüfer. Rechnungsprüfer wie Abschlussprüfer müssen unabhängig und unbefangen sein, Abs. 4 vierter Satz gilt sinngemäß. Sofern die Statuten nicht anderes vorsehen, wird der Abschlussprüfer für ein Rechnungsjahr bestellt. Die Auswahl der Rechnungsprüfer und des Abschlussprüfers obliegt der Mitgliederversammlung. Ist eine Bestellung noch vor der nächsten Mitgliederversammlung notwendig, so hat das Aufsichtsorgan, fehlt ein solches, das Leitungsorgan den oder die Prüfer auszuwählen.
@@ -202,7 +202,7 @@ language_status: "official"
 (4) § 17 Abs. 1 gilt für das ZVR sinngemäß.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40134923","since":"2011-12-29","amended_by":"BGBl. I Nr. 137/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40134934","since":"2012-01-01","amended_by":"BGBl. I Nr. 137/2011"} -->
 
 **Verwendung der Daten des Zentralen Vereinsregisters**
 § 19. (1) Die Vereinsbehörden dürfen die im Zentralen Vereinsregister verarbeiteten Daten gemeinsam benützen und Auskünfte daraus erteilen. Für die Erteilung von Auskünften gilt § 17 sinngemäß, wobei diese - abweichend von § 9 Abs. 3 - unabhängig vom Sitz eines Vereins von jeder Vereinsbehörde erster Instanz zu erteilen sind.
@@ -243,14 +243,14 @@ language_status: "official"
 (5) Stellen die Rechnungsprüfer fest, dass das Leitungsorgan beharrlich und auf schwerwiegende Weise gegen die ihm obliegenden Rechnungslegungspflichten verstößt, ohne dass zu erwarten ist, dass im Verein in absehbarer Zeit für wirksame Abhilfe gesorgt wird, so haben sie vom Leitungsorgan die Einberufung einer Mitgliederversammlung zu verlangen. Sie können auch selbst eine Mitgliederversammlung einberufen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40070362","since":"2007-01-01","amended_by":"BGBl. I Nr. 124/2005"} -->
+<!-- {"label":"§ 22","id":"NOR40134924","since":"2012-01-01","amended_by":"BGBl. I Nr. 137/2011"} -->
 
 **Qualifizierte Rechnungslegung für große Vereine**
 § 22. (1) Das Leitungsorgan eines Vereins, dessen gewöhnliche Einnahmen oder gewöhnliche Ausgaben in zwei aufeinander folgenden Rechnungsjahren jeweils höher als eine Million Euro waren, hat ab dem folgenden Rechnungsjahr an Stelle der Einnahmen- und Ausgabenrechnung einen Jahresabschluss (Bilanz, Gewinn- und Verlustrechnung) aufzustellen. § 21 und die §§ 190 bis 193 Abs. 1 und 193 Abs. 3 bis 216 UGB sind sinngemäß anzuwenden. Die Verpflichtung zur Aufstellung eines Jahresabschlusses entfällt, sobald der Schwellenwert in zwei aufeinander folgenden Rechnungsjahren nicht mehr überschritten wird.
 (2) Das Leitungsorgan eines Vereins, dessen gewöhnliche Einnahmen oder gewöhnliche Ausgaben in zwei aufeinander folgenden Rechnungsjahren jeweils höher als 3 Millionen Euro waren oder dessen jährliches Aufkommen an im Publikum gesammelten Spenden in diesem Zeitraum jeweils den Betrag von einer Million Euro überstieg, hat einen erweiterten Jahresabschluss (Bilanz, Gewinn- und Verlustrechnung, Anhang) aufzustellen und überdies für die Abschlussprüfung durch einen Abschlussprüfer gemäß Abs. 4 zu sorgen. Dabei sind zusätzlich die §§ 222 bis 226 Abs. 1, 226 Abs. 3 bis 234, 236 bis 239, 242, 269 Abs. 1 und 272 bis 276 UGB sinngemäß anzuwenden. Im Anhang sind jedenfalls Mitgliedsbeiträge, öffentliche Subventionen, Spenden und sonstige Zuwendungen sowie Einkünfte aus wirtschaftlichen Tätigkeiten und die ihnen jeweils zugeordneten Aufwendungen auszuweisen. Der Abschlussprüfer übernimmt die Aufgaben der Rechnungsprüfer. Diese Verpflichtungen entfallen, sobald die im ersten Satz genannten Schwellenwerte in zwei aufeinander folgenden Rechnungsjahren nicht mehr überschritten werden.
 (3) Wenn und soweit ein öffentlicher Subventionsgeber zu einer gleichwertigen Prüfung verpflichtet ist, bleibt ein hievon erfasster Rechnungskreis von der Berechnung der Schwellenwerte gemäß Abs. 1 und 2 und von der Prüfung durch den Abschlussprüfer oder durch die Rechnungsprüfer ausgenommen. Auf einen solchen Rechnungskreis sind die Rechnungslegungsbestimmungen entsprechend dem darin erreichten Schwellenwert anzuwenden. Das Ergebnis der Prüfung durch den öffentlichen Subventionsgeber ist im Fall des Abs. 2 dem Abschlussprüfer, sonst den Rechnungsprüfern innerhalb von drei Monaten ab Aufstellung des Jahresabschlusses beziehungsweise ab Erstellung der Einnahmen- und Ausgabenrechnung mitzuteilen.
-(4) Als Abschlussprüfer können beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften, beeidete Buchprüfer und Steuerberater oder Buchprüfungs- und Steuerberatungsgesellschaften sowie Revisoren im Sinne des § 13 Genossenschaftsrevisionsgesetz 1997, BGBl. I Nr. 127/1997, herangezogen werden.
-(5) Stellt der Abschlussprüfer bei seiner Prüfung Tatsachen fest, die erkennen lassen, dass der Verein seine bestehenden Verpflichtungen nicht erfüllen kann, oder die erwarten lassen, dass der Verein in Zukunft zur Erfüllung seiner Verpflichtungen nicht in der Lage sein wird, so hat er dies der Vereinsbehörde mitzuteilen. Die Vereinsbehörde hat diesen Umstand im Vereinsregister ersichtlich zu machen. Die Eintragung ist wieder zu löschen, wenn der Abschlussprüfer mitteilt, dass die ihr zu Grunde liegenden Tatsachen nicht mehr bestehen. Die Eintragung ist in einer Weise zu löschen, dass sie - abweichend von § 16 Abs. 2 - nicht weiter abfragbar ist.
+(4) Als Abschlussprüfer können Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften sowie Revisoren im Sinne des § 13 Genossenschaftsrevisionsgesetz 1997, BGBl. I Nr. 127/1997, herangezogen werden.
+(5) Stellt der Abschlussprüfer bei seiner Prüfung Tatsachen fest, die erkennen lassen, dass der Verein seine bestehenden Verpflichtungen nicht erfüllen kann, oder die erwarten lassen, dass der Verein in Zukunft zur Erfüllung seiner Verpflichtungen nicht in der Lage sein wird, so hat er dies der Vereinsbehörde mitzuteilen. Die Vereinsbehörde hat diesen Umstand im Vereinsregister ersichtlich zu machen. Die Eintragung ist wieder zu löschen, wenn der Abschlussprüfer mitteilt, dass die ihr zu Grunde liegenden Tatsachen nicht mehr bestehen. Die Eintragung ist in einer Weise zu löschen, dass sie – abweichend von § 16 Abs. 2 – nicht weiter abfragbar ist.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40029834","since":"2002-07-01"} -->
@@ -261,10 +261,10 @@ language_status: "official"
 § 23. Für Verbindlichkeiten des Vereins haftet der Verein mit seinem Vermögen. Organwalter und Vereinsmitglieder haften persönlich nur dann, wenn sich dies aus anderen gesetzlichen Vorschriften oder auf Grund persönlicher rechtsgeschäftlicher Verpflichtung ergibt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40119862","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40134925","since":"2012-01-01","amended_by":"BGBl. I Nr. 137/2011"} -->
 
-**Haftung von Organwaltern und Rechnungsprüfern gegenüber dem Verein**
-§ 24. (1) Verletzt ein Mitglied eines Vereinsorgans unter Missachtung der Sorgfalt eines ordentlichen und gewissenhaften Organwalters seine gesetzlichen oder statutarischen Pflichten oder rechtmäßige Beschlüsse eines zuständigen Vereinsorgans, so haftet es dem Verein für den daraus entstandenen Schaden nach den §§ 1293 ff ABGB; dies gilt sinngemäß auch für Rechnungsprüfer. Bei der Beurteilung des Sorgfaltsmaßstabs ist eine Unentgeltlichkeit der Tätigkeit zu berücksichtigen. Vereinsmitglieder sind in ihrer Eigenschaft als Teilnehmer der Mitgliederversammlung keine Organwalter.
+**Haftung von Organwaltern und Rechnungsprüfern**
+§ 24. (1) Verletzt ein Mitglied eines Vereinsorgans unter Missachtung der Sorgfalt eines ordentlichen und gewissenhaften Organwalters seine gesetzlichen oder statutarischen Pflichten oder rechtmäßige Beschlüsse eines zuständigen Vereinsorgans, so haftet es dem Verein für den daraus entstandenen Schaden nach den §§ 1293 ff ABGB; dies gilt sinngemäß auch für Rechnungsprüfer. Ist der Organwalter oder der Rechnungsprüfer unentgeltlich tätig, so haftet er nur bei Vorsatz oder grober Fahrlässigkeit, wenn nicht anderes vereinbart oder in den Statuten festgelegt ist. Vereinsmitglieder sind in ihrer Eigenschaft als Teilnehmer der Mitgliederversammlung keine Organwalter.
 (2) Organwalter können insbesondere schadenersatzpflichtig werden, wenn sie schuldhaft
 - 1. Vereinsvermögen zweckwidrig verwendet,
 - 2. Vereinsvorhaben ohne ausreichende finanzielle Sicherung in Angriff genommen,
@@ -275,6 +275,9 @@ language_status: "official"
 haben.
 (3) Die Ersatzpflicht tritt nicht ein, wenn die Handlung auf einem seinem Inhalt nach gesetzmäßigen und ordnungsgemäß zustande gekommenen Beschluss eines zur Entscheidung statutengemäß zuständigen Vereinsorgans beruht. Die Ersatzpflicht entfällt jedoch nicht, wenn der Organwalter dieses Vereinsorgan irregeführt hat.
 (4) Für Rechnungsprüfer gelten die Haftungshöchstgrenzen des § 275 Abs. 2 UGB sinngemäß.
+(5) Ist ein unentgeltlich tätiger Organwalter oder Rechnungsprüfer einem Dritten zum Ersatz eines in Wahrnehmung seiner Pflichten verursachten Schadens verpflichtet, so kann er vom Verein die Befreiung von der Verbindlichkeit verlangen. Das gilt nicht, wenn er den Schaden vorsätzlich oder grob fahrlässig verursacht hat oder wenn anderes vereinbart oder in den Statuten festgelegt ist.
+(6) Unterlässt es der Organwalter oder Rechnungsprüfer, dem Verein den Streit zu verkünden, so verliert er zwar nicht das Recht auf die Befreiung von der Verbindlichkeit gegen den Verein, doch kann ihm der Verein alle gegen den Dritten unausgeführt gebliebenen Einwendungen entgegensetzen und sich dadurch insoweit von seiner Verpflichtung befreien, als erkannt wird, dass diese Einwendungen eine andere Entscheidung gegen den Dritten veranlasst hätten, wenn von ihnen gehörig Gebrauch gemacht worden wäre.
+(7) Eine von einem Verein abgeschlossene Haftpflichtversicherung hat auch den in Abs. 5 genannten Anspruch eines Organwalters oder Rechnungsprüfers gegen den Verein zu decken.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40029836","since":"2002-07-01"} -->
