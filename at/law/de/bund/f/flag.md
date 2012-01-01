@@ -741,7 +741,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40188454","since":"2010-01-01","amended_by":"BGBl. I Nr. 109/2016"} -->
+<!-- {"label":"§ 41","id":"NOR40188453","since":"2012-01-01","amended_by":"BGBl. I Nr. 109/2016"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -749,7 +749,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (4) Zur Beitragsgrundlage gehören nicht:
 - a) Ruhe- und Versorgungsbezüge,
 - b) die im § 67 Abs. 3 und 6 des Einkommensteuergesetzes 1988 genannten Bezüge,
-- c) die im § 3 Abs. 1 Z 10, 11 und 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge,
+- c) die in § 3 Abs. 1 Z 11 und Z 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge sowie 60% der in § 3 Abs. 1 Z 10 des Einkommensteuergesetzes 1988 genannten laufenden Bezüge;
 - d) Gehälter und sonstige Vergütungen jeder Art, die für eine ehemalige Tätigkeit im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 gewährt werden.
 - e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden,
 - f) Arbeitslöhne von Personen, die ab dem Kalendermonat gewährt werden, der dem Monat folgt, in dem sie das 60. Lebensjahr vollendet haben.
