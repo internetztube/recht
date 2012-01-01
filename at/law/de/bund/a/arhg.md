@@ -298,26 +298,26 @@ ist unzulässig.
 (3) Ein Jugendlicher, dessen Auslieferung voraussichtlich zu bewilligen sein wird, kann schon vor der Entscheidung über das Auslieferungsersuchen übergeben werden, wenn das notwendig erscheint, um von ihm mit einem längeren Auslieferungsverfahren verbundene Nachteile abzuwenden, und die Beachtung des Grundsatzes der Spezialität gewährleistet ist. Über die vorzeitige Übergabe hat der Bundesminister für Justiz zu entscheiden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40095035","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 37","id":"NOR40134683","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
 
 **Aufschub der Übergabe**
 § 37. Das Gericht hat auf Antrag der betroffenen Person oder der Staatsanwaltschaft oder von Amts wegen die Übergabe aufzuschieben, wenn
 - 1. die auszuliefernde Person nicht transportfähig ist oder
-- 2. gegen die auszuliefernde Person ein Strafverfahren bei der Staatsanwaltschaft oder bei Gericht geführt wird, sie sich in finanzbehördlicher Untersuchungshaft befindet oder an ihr eine verhängte Freiheitsstrafe oder vorbeugende Maßnahme zu vollstrecken ist. Wird jedoch von der Verfolgung oder Vollstreckung wegen der Auslieferung abgesehen (§ 192 Abs. 1 Z 2 StPO; §§ 4 und 157 StVG), so hat die Staatsanwaltschaft die Übergabe unverzüglich durchzuführen.
+- 2. gegen die auszuliefernde Person ein Strafverfahren bei der Staatsanwaltschaft oder bei Gericht geführt wird, sie sich in finanzbehördlicher Untersuchungshaft befindet oder an ihr eine verhängte Freiheitsstrafe oder vorbeugende Maßnahme zu vollstrecken ist. Wird jedoch von der Verfolgung oder Vollstreckung wegen der Auslieferung abgesehen (§ 192 Abs. 1 Z 2 StPO; §§ 4 und 157 StVG), so hat das Gericht die Übergabe unverzüglich durchzuführen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12031582","since":"1980-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR40134684","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
 
 **Vorläufige Übergabe**
-§ 38. (1) Ungeachtet des Aufschubes der Übergabe nach § 37 Z 3 kann eine Person, an der eine Freiheitsstrafe oder vorbeugende Maßnahme vollzogen wird, einem anderen Staat auf sein Ersuchen zur Durchführung bestimmter Verfahrenshandlungen, insbesondere der Hauptverhandlung und Urteilsfällung, vorläufig übergeben werden, wenn ihre Zurückstellung nach Durchführung dieser Verfahrenshandlungen gewährleistet ist. Die vorläufige Übergabe hat zu unterbleiben, wenn sie unangemessene Nachteile für die auszuliefernde Person zur Folge haben könnte.
+§ 38. (1) Ungeachtet des Aufschubes der Übergabe nach § 37 Z 2 kann eine Person, an der eine Freiheitsstrafe oder vorbeugende Maßnahme vollzogen wird, einem anderen Staat auf sein Ersuchen zur Durchführung bestimmter Verfahrenshandlungen, insbesondere der Hauptverhandlung und Urteilsfällung, vorläufig übergeben werden, wenn ihre Zurückstellung nach Durchführung dieser Verfahrenshandlungen gewährleistet ist. Die vorläufige Übergabe hat zu unterbleiben, wenn sie unangemessene Nachteile für die auszuliefernde Person zur Folge haben könnte.
 (2) Die vorläufige Übergabe unterbricht den Vollzug der inländischen Freiheitsstrafe oder vorbeugenden Maßnahme nicht.
 (3) Über das Ersuchen um vorläufige Übergabe entscheidet der Bundesminister für Justiz.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40095036","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 39","id":"NOR40134685","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
 
 **Wiederaufnahme des Auslieferungsverfahrens**
-§ 39. Das Auslieferungsverfahren ist auf Antrag der betroffenen Person oder der Staatsanwaltschaft oder von Amts wegen wiederaufzunehmen, wenn sich neue Tatsachen oder Beweismittel ergeben, die geeignet erscheinen, erhebliche Bedenken gegen die Richtigkeit des Beschlusses zu bewirken. Über die Wiederaufnahme entscheidet das Gericht (§ 43 Abs. 4 StPO) in sinngemäßer Anwendung der Bestimmungen des § 357 Abs. 2 zweiter bis fünfter Satz und Abs. 3 StPO. Für das weitere Verfahren nach einem Beschluss, durch den das Auslieferungsverfahren wiederaufgenommen wird, gelten die Bestimmungen des §§ 31, 33 und 34.
+§ 39. Das Auslieferungsverfahren ist auf Antrag der betroffenen Person oder der Staatsanwaltschaft oder von Amts wegen wiederaufzunehmen, wenn sich neue Tatsachen oder Beweismittel ergeben, die geeignet erscheinen, erhebliche Bedenken gegen die Richtigkeit des Beschlusses zu bewirken. Über die Wiederaufnahme entscheidet das Gericht (§ 43 Abs. 4 StPO) in sinngemäßer Anwendung der Bestimmungen des § 357 Abs. 2 zweiter bis fünfter Satz und Abs. 3 StPO. Für das weitere Verfahren nach einem Beschluss, durch den das Auslieferungsverfahren wiederaufgenommen wird, gelten die Bestimmungen des §§ 31, 33 und 34; § 43 Abs. 2 StPO ist sinngemäß anzuwenden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40095037","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -584,10 +584,10 @@ ist unzulässig.
 § 66. Ersuchen um Vollstreckung ausländischer strafgerichtlicher Entscheidungen sind vom Bundesministerium für Justiz dem zuständigen Landesgericht (§ 67 Abs. 1) zuzuleiten. Liegen bereits zum Zeitpunkt des Einlangens des Ersuchens Umstände zutage, die eine Übernahme der Vollstreckung aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe unzulässig machen, oder ist das Ersuchen zur gesetzmäßigen Behandlung ungeeignet, so hat der Bundesminister für Justiz das Ersuchen sogleich abzulehnen. Der Bundesminister für Justiz kann in jeder Lage des Verfahrens von sich aus oder auf Antrag des Gerichtshofes erster Instanz von dem um Übernahme der Vollstreckung ersuchenden Staat eine Ergänzung der Unterlagen verlangen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40095054","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 67","id":"NOR40134686","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
 
 **Zuständigkeit und Verfahren**
-§ 67. (1) Für Ersuchen um Vollstreckung und die Anpassung der Strafe, vorbeugenden Maßnahme oder Abschöpfung der Bereicherung ist das Landesgericht zuständig, in dessen Sprengel die betroffene Person ihren Wohnsitz oder Aufenthalt hat. Ergibt sich nach diesen Bestimmungen keine Zuständigkeit eines bestimmten Landesgerichts, so ist das Landesgericht für Strafsachen Wien zuständig. Für Ersuchen um Vollstreckung einer Entscheidung über den Verfall oder die Einziehung ist das Landesgericht (§ 31 Abs. 5 StPO) zuständig, in dessen Sprengel sich der Vermögenswert oder Gegenstand befindet.
+§ 67. (1) Für Ersuchen um Vollstreckung und die Anpassung der Strafe, vorbeugenden Maßnahme oder Abschöpfung der Bereicherung ist das Landesgericht zuständig, in dessen Sprengel die betroffene Person ihren Wohnsitz oder Aufenthalt hat oder zuletzt hatte. Ergibt sich nach diesen Bestimmungen keine Zuständigkeit eines bestimmten Landesgerichts, so ist das Landesgericht für Strafsachen Wien zuständig. Bezieht sich das Ersuchen auf die Vollstreckung einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme im Ausmaß von mindestens fünf Jahren, so entscheidet das Landesgericht als Senat von drei Richtern (§ 31 Abs. 6 StPO). Für Ersuchen um Vollstreckung einer Entscheidung über den Verfall oder die Einziehung ist das Landesgericht zuständig, in dessen Sprengel sich der Vermögenswert oder Gegenstand befindet.
 (2) Der Bundesminister für Justiz hat dem ersuchenden Staat die Entscheidung über das Ersuchen um Übernahme der Vollstreckung auf dem vorgesehenen Weg mitzuteilen und ihn von der Vollstreckung zu verständigen.
 (3) Nach der Übernahme der Vollstreckung einer Strafe oder vorbeugenden Maßnahme darf ein Strafverfahren wegen der dem Urteil zugrundeliegenden Tat nicht mehr eingeleitet werden.
 (4) Auf den Vollzug, die bedingte Entlassung und das Gnadenrecht sind die Bestimmungen des österreichischen Rechts anzuwenden.
@@ -619,7 +619,7 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 § 69. Liegen die Voraussetzungen zur Erwirkung der Auslieferung vor, so kann das zuständige Gericht auf Antrag der Staatsanwaltschaft das zuständige ausländische Gericht auf dem vorgesehenen Weg um die Verhängung der Auslieferungshaft ersuchen. Dies ist dem Bundesministerium für Justiz unverzüglich mitzuteilen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40095060","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 70","id":"NOR40134687","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
 
 **Spezialität der Auslieferung**
 § 70. (1) Eine Person, die nach Österreich ausgeliefert wurde, darf ohne Zustimmung des ersuchten Staates weder wegen einer vor ihrer Übergabe begangenen Handlung, auf die sich die Auslieferungsbewilligung nicht erstreckt, noch ausschließlich wegen einer oder mehrerer für sich allein nicht der Auslieferung unterliegenden Handlungen verfolgt, bestraft, in ihrer persönlichen Freiheit beschränkt oder an einen dritten Staat weitergeliefert werden. Die Spezialität der Auslieferung steht solchen Maßnahmen jedoch nicht entgegen, wenn
@@ -627,9 +627,9 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 - 2. die ausgelieferte Person das Gebiet der Republik Österreich verläßt und freiwillig zurückkehrt oder aus einem dritten Staat rechtmäßig zurückgebracht wird, oder
 - 3. der ersuchte Staat auf die Einhaltung der Spezialität verzichtet.
 (2) Soll die der Auslieferung zugrunde liegende Handlung rechtlich anders als im Auslieferungsersuchen gewürdigt werden oder sollen andere als die ursprünglich angenommenen strafgesetzlichen Bestimmungen zur Anwendung kommen, so darf die ausgelieferte Person nur insoweit verfolgt und bestraft werden, als die Auslieferung auch unter den neuen Gesichtspunkten zulässig wäre.
-(3) Wurde die Auslieferung einer wegen mehrerer zusammentreffender strafbarer Handlungen verurteilten Person nur zur Vollstreckung des auf einzelne dieser strafbaren Handlungen entfallenden Teiles der Strafe bewilligt, so darf nur dieser Teil vollstreckt werden. Das Ausmaß der zu vollstreckenden Strafe ist von dem Gericht, das in erster Instanz erkannt hat, durch Beschluß festzusetzen. Hat in erster Instanz ein Geschwornen- oder Schöffengericht erkannt, so entscheidet das Landesgericht durch einen Senat von drei Richtern (§ 32 Abs. 3 StPO).
+(3) Wurde die Auslieferung einer wegen mehrerer zusammentreffender strafbarer Handlungen verurteilten Person nur zur Vollstreckung des auf einzelne dieser strafbaren Handlungen entfallenden Teiles der Strafe bewilligt, so darf nur dieser Teil vollstreckt werden. Das Ausmaß der zu vollstreckenden Strafe ist von dem Gericht, das in erster Instanz erkannt hat, durch Beschluß festzusetzen.
 (4) Das im Abs. 3 genannte Gericht hat auf Antrag der Staatsanwaltschaft mit Beschluss festzustellen, welcher Teil einer verhängten Strafe auf die einzelnen einem Auslieferungsersuchen zugrundeliegenden strafbaren Handlungen entfällt.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 112/2007)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 112/2007)
 (6) Die Bestimmungen der Abs. 1 bis 4 sind sinngemäß auch auf die Durchlieferung anzuwenden.
 
 ## § 71
