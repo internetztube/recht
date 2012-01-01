@@ -1201,30 +1201,29 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (4) Der Beschwerdeführer kann sich in einer Beschwerde nach den Abs. 1 oder 2 nicht auf ausländisches Recht berufen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40061885","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 117","id":"NOR40133334","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Unterabschnitt 3**
 **Vollstreckungshilfe**
 § 117. (1) Amtshilfe zur Einhebung und zwangsweisen Einbringung (Vollstreckung) von Einfuhr- oder Ausfuhrabgaben wird nur geleistet nach Maßgabe
 - a) völkerrechtlicher Vereinbarungen oder
-- b) der Richtlinie 76/308/EWG des Rates vom 15. März 1976 über die gegenseitige Unterstützung bei der Beitreibung von Forderungen in Bezug auf bestimmte Abgaben, Zölle, Steuern und sonstige Maßnahmen, ABl. EG Nr. L 73 vom 19. März 1976, S. 18, (Beitreibungsrichtlinie).
+- b) der Richtlinie 2010/24/EU über die Amtshilfe bei der Beitreibung von Forderungen in Bezug auf bestimmte Steuern, Abgaben und sonstige Maßnahmen, Abl. Nr. L 84 vom 31.3.2010 S. 1 (Beitreibungsrichtlinie).
 (2) In einem Ersuchen an eine ausländische Zollbehörde ist, wenn einem gleichartigen Ersuchen dieser Behörde nicht entsprochen werden könnte, auf das Fehlen der Gegenseitigkeit hinzuweisen.
 (3) Bedingungen, die eine ausländische Zollbehörde anläßlich der Gewährung von Amtshilfe gestellt hat, sind einzuhalten.
 (4) § 112 Abs. 1 und 2 gelten für die Vollstreckungshilfe sinngemäß.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40061886","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 118","id":"NOR40133335","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 § 118. (1) Die Vollstreckungshilfe wird anderen Mitgliedstaaten gegenüber auf nicht vom Geltungsbereich der Beitreibungsrichtlinie erfasste Geldstrafen und Geldbußen, die von einer Zollbehörde wegen einer Zollzuwiderhandlung einzuheben sind, ausgedehnt, wenn der ersuchende Mitgliedstaat Gegenseitigkeit gewährt.
 (2) Das Verfahren richtet sich nach den für die Vollstreckung österreichischer Abgabenansprüche maßgeblichen Vorschriften, soweit in diesem Unterabschnitt nicht anderes bestimmt ist. Im Übrigen sind die in der Beitreibungsrichtlinie getroffenen Bestimmungen unmittelbar anzuwenden.
-(3) Zuständige Behörde im Sinne des Artikels 3 der Beitreibungsrichtlinie ist der Bundesminister für Finanzen. Zuständige Behörde im Rahmen völkerrechtlicher Vereinbarungen gemäß § 117 Abs. 1 Buchstabe a ist der Bundesminister für Finanzen, sofern in den Vereinbarungen selbst nicht ausdrücklich anderes bestimmt ist.
+(3) Zuständige Behörde im Sinne des Art. 4 Abs. 1 der Beitreibungsrichtlinie ist der Bundesminister für Finanzen; zentrales Verbindungsbüro im Sinne des Art. 4 Abs. 2 der Beitreibungsrichtlinie ist der Bundesminister für Finanzen oder dessen ermächtigter Vertreter. Zuständige Behörde im Rahmen völkerrechtlicher Vereinbarungen gemäß § 117 Abs. 1 Buchstabe a ist der Bundesminister für Finanzen, sofern in den Vereinbarungen selbst nicht ausdrücklich anderes bestimmt ist.
 (4) Der Bundesminister für Finanzen kann diese Zuständigkeit mit Verordnung ganz oder teilweise den in seinem Wirkungsbereich gelegenen Zollbehörden übertragen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40043955","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 119","id":"NOR40133336","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
 
-§ 119. (1) Der ausländische Vollstreckungstitel ist mit Bescheid anzuerkennen, wenn die Voraussetzungen dieses Bundesgesetzes für die Vollstreckung gegeben sind.
-(2) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
+§ 119. Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40133337","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
