@@ -178,7 +178,7 @@ language_status: "official"
   - f) sonstige Verfahren über Beschwerden und Anträge.
 (4) Folgende Angelegenheiten sind jedenfalls durch Einzelmitglieder zu erledigen:
 - 1. bei elektronischen Audiomedien und elektronischen audiovisuelle Medien:
-  - a) Zuordnungs- und Zulassungsverfahren nach dem PrR-G und AMD-G, sofern es sich um Einparteienverfahren handelt;
+  - a) Zuordnungs- und Zulassungsverfahren nach dem PrR-G und AMD-G, sofern es sich um Einparteienverfahren handelt, sowie Ausschreibungen von Amts wegen;
   - b) Rechtsaufsicht im Rahmen der Werbebeobachtung (§ 2 Abs. 1 Z 7), einschließlich der Rechtsaufsicht über den Österreichischen Rundfunk und seine Tochtergesellschaften;
   - c) Angelegenheiten der anzeigepflichtigen Dienste außerhalb der Rechtsaufsicht;
   - d) Erteilung der fernmelderechtlichen Bewilligungen für Rundfunk nach dem TKG 2003, soweit es sich um Einparteienverfahren handelt;
@@ -189,6 +189,7 @@ language_status: "official"
   - b) Regionalförderung (Abschnitt III PresseFG 2004);
   - c) Qualitätsförderung/Zukunftssicherung (Abschnitt IV PresseFG 2004);
   - d) Publizistikförderung (Abschnitt II PubFG);
+  - e. Förderungen aus dem Fonds nach § 33.
 - 3. Wahrnehmung der Aufgaben nach dem MedKF-TG.
 (5) Soweit Angelegenheiten aufgrund der vorstehenden Absätze nicht ausdrücklich der Zuständigkeit eines Einzelmitgliedes oder eines Senates zugeordnet werden, ist in der Geschäftsordnung die Zuständigkeit eines Senates vorzusehen. Ergibt sich in einem anhängigen Verfahren vor einem Einzelmitglied zu einem späteren Zeitpunkt die Zuständigkeit eines Senates, ist das Verfahren vor dem Senat fortzuführen.
 (6) Die Zuständigkeitsverteilung in Verwaltungsstrafverfahren folgt der Zuständigkeitsverteilung in Abs. 3 und Abs. 4 Z 1.
