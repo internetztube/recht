@@ -429,6 +429,15 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 § 37. (1) Zur Regelung des Eisenbahnbetriebes auf Haupt- und Nebenbahnen gemäß § 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sowie Anschlussbahnen gemäß § 7 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale gemäß Anlage 1 der Eisenbahnverordnung 2003, BGBl. II Nr. 209/2003, zu verwenden.
 (2) Zur Regelung des Straßenbahnbetriebes auf Straßenbahnen gemäß § 5 Abs. 1 und Abs. 2 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale Sh 3b, Sh 3c, Vb 1, Vb 2 und Vb 3 gemäß Anlage 2 der Straßenbahnverordnung 1999, BGBl. II Nr. 76/2000, zu verwenden.
 
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR40128663","since":"2012-01-01","amended_by":"BGBl. II Nr. 156/2011"} -->
+
+**Kennzeichnung von Hindernissen und Gefahrenstellen**
+§ 37a. (1) Zur Kennzeichnung von Einschränkungen des seitlichen Sicherheitsabstandes (§ 6) müssen Sicherheitsfarben dem Muster rot/weiss gemäß Anhang 2 der Kennzeichnungsverordnung, BGBl. II Nr. 101/1997, entsprechen.
+(2) Zur Kennzeichnung von Einschränkungen des Bedienungsraumes (§ 7) müssen Sicherheitsfarben dem Muster schwarz/gelb gemäß Anhang 2 der Kennzeichnungsverordnung, BGBl. II Nr. 101/1997, entsprechen.
+(3) Zur Kennzeichnung von Einbauten, die sowohl den seitlichen Sicherheitsabstand (§ 6) als auch den Bedienungsraum (§ 7) einschränken, müssen Sicherheitsfarben dem Muster gemäß Abs. 1 entsprechen.
+(4) Müssen Signale als Gefahrenstellen gekennzeichnet sein, so darf das Signalbild dadurch nicht verändert werden.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40128656","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
 
