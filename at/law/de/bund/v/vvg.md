@@ -26,10 +26,10 @@ language_status: "official"
 (3) Die öffentlichen Abgaben und Beiträge und die ihnen gesetzlich gleichgehaltenen Geldleistungen werden, soweit durch besondere Vorschriften nicht anderes bestimmt ist, nach den für die Einhebung, Einbringung und Sicherung der öffentlichen Abgaben geltenden Vorschriften von den hiezu berufenen Organen eingebracht.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12063178","since":"1991-02-01"} -->
+<!-- {"label":"§ 2","id":"NOR40132455","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 § 2. (1) Bei der Handhabung der in diesem Bundesgesetz geregelten Zwangsbefugnisse haben die Vollstreckungsbehörden an dem Grundsatz festzuhalten, daß jeweils das gelindeste noch zum Ziel führende Zwangsmittel anzuwenden ist.
-(2) Geldleistungen dürfen nur insoweit zwangsweise eingebracht werden, als dadurch der notdürftige Unterhalt des Verpflichteten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
+(2) Geldleistungen dürfen nur insoweit zwangsweise eingebracht werden, als dadurch der notwendige Unterhalt des Verpflichteten und der Personen, für die er nach dem Gesetz zu sorgen hat, nicht gefährdet wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40024061","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
@@ -84,10 +84,10 @@ language_status: "official"
 (3) Unter den gesetzlichen Voraussetzungen kann die Vollstreckungsbehörde nötigenfalls auch die Mitwirkung des Bundesheeres in Anspruch nehmen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40095512","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40132456","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Verfahren**
-§ 10. (1) Auf das Vollstreckungsverfahren sind, soweit sich aus diesem Bundesgesetz nicht anderes ergibt, der I. Teil, hinsichtlich der Rechtsmittelbelehrung die §§ 58 Abs. 1 und 61, § 61a und der IV. Teil mit Ausnahme der §§ 67a bis 67h des AVG sinngemäß anzuwenden.
+§ 10. (1) Auf das Vollstreckungsverfahren sind, soweit sich aus diesem Bundesgesetz nicht anderes ergibt, der I. Teil, hinsichtlich der Rechtsmittelbelehrung die §§ 58 Abs. 1 und 61, § 61a und der IV. Teil mit Ausnahme der §§ 67a bis 67h des AVG sinngemäß anzuwenden. Im Verfahren vor dem unabhängigen Verwaltungssenat sind ferner die §§ 51 bis 51i VStG und, soweit sich aus dem VStG nicht anderes ergibt, die für dieses Verfahren geltenden Bestimmungen des AVG anzuwenden.
 (2) Die Berufung gegen eine nach diesem Bundesgesetz erlassene Vollstreckungsverfügung kann nur ergriffen werden, wenn
 - 1. die Vollstreckung unzulässig ist oder
 - 2. die Vollstreckungsverfügung mit dem zu vollstreckenden Bescheid nicht übereinstimmt oder
@@ -95,7 +95,8 @@ language_status: "official"
 (3) Die Berufung hat keine aufschiebende Wirkung. Sie geht
 - 1. in einer Angelegenheit der Sicherheitsverwaltung an die Sicherheitsdirektion,
 - 2. in einer sonstigen Angelegenheit der Bundesverwaltung an den Landeshauptmann und
-- 3. in einer Angelegenheit der Landesverwaltung an die Landesregierung.
+- 3. in einer Angelegenheit der Landesverwaltung an die Landesregierung,
+- 4. im Verfahren wegen Verwaltungsübertretungen jedoch an den unabhängigen Verwaltungssenat (§ 51 VStG).
 Die demnach zuständige Behörde entscheidet endgültig.
 
 ## § 11
@@ -108,13 +109,13 @@ Die demnach zuständige Behörde entscheidet endgültig.
 (4) Soweit der Verpflichtete die Kosten der Vollstreckung für Maßnahmen nach § 4 nicht vor der Durchführung der Ersatzvornahme entrichtet hat (§ 4 Abs. 2) und die Durchführung der Ersatzvornahme unaufschiebbar ist, zählen zu den Kosten der Vollstreckung auch angemessene Finanzierungskosten, die ab dem Zeitpunkt entstanden sind, in dem die Behörde in Vorlage getreten ist. Diese Kosten sind jedenfalls angemessen, wenn sie jährlich den jeweils geltenden Basiszinssatz um nicht mehr als 2% übersteigen. Maßgebend ist der Zeitpunkt der Erlassung der Vollstreckungsverfügung durch die Behörde erster Instanz.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12063188","since":"1991-02-01"} -->
+<!-- {"label":"§ 12","id":"NOR40132457","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
-**Schlußbestimmungen**
+**Besondere Zwangsbefugnisse**
 § 12. Die den Verwaltungsbehörden in den Verwaltungsvorschriften eingeräumten besonderen Zwangsbefugnisse bleiben unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40133135","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40132458","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 § 13. (1) § 7 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 472/1995 tritt mit 1. Juli 1995 in Kraft.
 (2) § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -123,9 +124,10 @@ Die demnach zuständige Behörde entscheidet endgültig.
 (5) § 2 Abs. 2, § 10 Abs. 1 letzter Satz und Abs. 3 zweiter Satz, die Überschrift zu § 12, die Überschrift zu § 13, § 13 Abs. 1 und § 14 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 treten mit 1. Jänner 2012 in Kraft.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12066864","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 14","id":"NOR40132459","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
-§ 14. Mit der Vollziehung ist der Bundeskanzler betraut.
+**Vollziehung**
+§ 14. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40095516","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->

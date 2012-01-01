@@ -137,11 +137,11 @@ language_status: "official"
 § 18. Verfallene Gegenstände sind, sofern in den Verwaltungsvorschriften nicht anderes bestimmt ist oder die Gegenstände nicht wegen ihrer Beschaffenheit vernichtet werden müssen, nutzbringend zu verwerten. Nähere Vorschriften darüber können durch Verordnung getroffen werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12063101","since":"1991-02-01"} -->
+<!-- {"label":"§ 19","id":"NOR40132463","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Strafbemessung**
 § 19. (1) Grundlage für die Bemessung der Strafe ist stets das Ausmaß der mit der Tat verbundenen Schädigung oder Gefährdung derjenigen Interessen, deren Schutz die Strafdrohung dient, und der Umstand, inwieweit die Tat sonst nachteilige Folgen nach sich gezogen hat.
-(2) Im ordentlichen Verfahren (§§ 40 bis 46) sind überdies die nach dem Zweck der Strafdrohung in Betracht kommenden Erschwerungs- und Milderungsgründe, soweit sie nicht schon die Strafdrohung bestimmen, gegeneinander abzuwägen. Auf das Ausmaß des Verschuldens ist besonders Bedacht zu nehmen. Unter Berücksichtigung der Eigenart des Verwaltungsstrafrechtes sind die §§ 32 bis 35 des Strafgesetzbuches sinngemäß anzuwenden. Die Einkommens-, Vermögens- und Familienverhältnisse des Beschuldigten sind bei der Bemessung von Geldstrafen zu berücksichtigen.
+(2) Im ordentlichen Verfahren (§§ 40 bis 46) sind überdies die nach dem Zweck der Strafdrohung in Betracht kommenden Erschwerungs- und Milderungsgründe, soweit sie nicht schon die Strafdrohung bestimmen, gegeneinander abzuwägen. Auf das Ausmaß des Verschuldens ist besonders Bedacht zu nehmen. Unter Berücksichtigung der Eigenart des Verwaltungsstrafrechtes sind die §§ 32 bis 35 des Strafgesetzbuches sinngemäß anzuwenden. Die Einkommens- und Vermögensverhältnisse und allfällige Sorgepflichten des Beschuldigten sind bei der Bemessung von Geldstrafen zu berücksichtigen.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR12063102","since":"1991-02-01"} -->
@@ -256,9 +256,9 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Eine Verfolgungshandlung, die gegen einen zur Vertretung nach außen Berufenen (§ 9 Abs. 1) gerichtet ist, gilt auch als Verfolgungshandlung gegen die anderen zur Vertretung nach außen Berufenen und die verantwortlichen Beauftragten. Eine Verfolgungshandlung, die gegen den Unternehmer (§ 9 Abs. 3) gerichtet ist, gilt auch als Verfolgungshandlung gegen die verantwortlichen Beauftragten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12066840","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 33","id":"NOR40132464","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
-§ 33. (1) Jeder Beschuldigte ist bei Beginn seiner ersten Vernehmung über den Vor- und Familiennamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Familienstand, die Beschäftigung und den Wohnort sowie über die Vermögens-, Einkommens- und Familienverhältnisse zu befragen. Sind die Angaben darüber schon in den Akten enthalten, so sind sie dem Beschuldigten zur Anerkennung oder Richtigstellung vorzuhalten.
+§ 33. (1) Jeder Beschuldigte ist bei Beginn seiner ersten Vernehmung über den Vornamen und den Familiennamen oder Nachnamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort sowie über die Einkommens- und Vermögensverhältnisse und allfällige Sorgepflichten zu befragen. Sind die Angaben darüber schon in den Akten enthalten, so sind sie dem Beschuldigten zur Anerkennung oder Richtigstellung vorzuhalten.
 (2) Der Beschuldigte kann zur Beantwortung der an ihn gestellten Fragen nicht gezwungen werden.
 (3) Eine Mutwillensstrafe darf gegen ihn nicht verhängt werden.
 
@@ -279,12 +279,12 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 - 3. der Betretene trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40112955","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 36","id":"NOR40132465","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 § 36. (1) Jeder Festgenommene ist unverzüglich der nächsten sachlich zuständigen Behörde zu übergeben oder aber, wenn der Grund der Festnahme schon vorher wegfällt, freizulassen. Er ist ehestens, womöglich bei seiner Festnahme, in einer ihm verständlichen Sprache über die Gründe seiner Festnahme und die gegen ihn erhobenen Anschuldigungen zu unterrichten. Die Behörde hat den Angehaltenen unverzüglich zu vernehmen. Er darf keinesfalls länger als 24 Stunden angehalten werden.
 (2) Bei der Festnahme und Anhaltung ist unter Achtung der Menschenwürde und mit möglichster Schonung der Person vorzugehen. Für die Anhaltung gilt § 53c Abs. 1 und 2 sinngemäß; das Erfordernis genügenden Tageslichtes kann jedoch entfallen, sofern ausreichende künstliche Beleuchtung vorhanden ist.
-(3) Dem Festgenommenen ist ohne unnötigen Aufschub zu gestatten, eine in § 36a Abs. 1 AVG genannte Person oder eine sonstige Person seines Vertrauens und einen Rechtsbeistand zu verständigen; über dieses Recht ist der Festgenommene zu belehren. Bestehen gegen eine Verständigung durch den Festgenommenen selbst Bedenken, so hat die Behörde die Verständigung vorzunehmen.
-(4) Der Angehaltene darf von in § 36a Abs. 1 AVG genannten Personen, von seinen Rechtsbeiständen sowie von den diplomatischen oder konsularischen Vertretern seines Heimatstaates besucht werden. Für den Brief- und Besuchsverkehr gilt § 53c Abs. 3 bis 5 sinngemäß.
+(3) Dem Festgenommenen ist ohne unnötigen Aufschub zu gestatten, einen Angehörigen (§ 36a AVG) oder eine sonstige Person seines Vertrauens und einen Rechtsbeistand zu verständigen; über dieses Recht ist der Festgenommene zu belehren. Bestehen gegen eine Verständigung durch den Festgenommenen selbst Bedenken, so hat die Behörde die Verständigung vorzunehmen.
+(4) Der Angehaltene darf von Angehörigen (§ 36a AVG), von seinen Rechtsbeiständen sowie von den diplomatischen oder konsularischen Vertretern seines Heimatstaates besucht werden. Für den Brief- und Besuchsverkehr gilt § 53c Abs. 3 bis 5 sinngemäß.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40024046","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
@@ -356,11 +356,11 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Der Beschuldigte kann zur mündlichen Verhandlung eine an der Sache nicht beteiligte Person seines Vertrauens beiziehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12065027","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 44","id":"NOR40132466","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 § 44. (1) Die Niederschrift über den Gang der mündlichen Verhandlung hat zu enthalten:
 - 1. die Behörde;
-- 2. den Vor- und Familiennamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Familienstand, die Beschäftigung und den Wohnort des Beschuldigten;
+- 2. den Vornamen und den Familiennamen oder Nachnamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort des Beschuldigten;
 - 3. die deutliche Bezeichnung der dem Beschuldigten zur Last gelegten Tat;
 - 4. die wesentlichen Aussagen der Zeugen und Sachverständigen und die sonstigen Beweisergebnisse;
 - 5. die Rechtfertigung oder das Geständnis des Beschuldigten;
@@ -394,10 +394,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (2) Wird die Einstellung verfügt, so genügt ein Aktenvermerk mit Begründung, es sei denn, daß einer Partei Berufung gegen die Einstellung zusteht oder die Erlassung eines Bescheides aus anderen Gründen notwendig ist. Die Einstellung ist, soweit sie nicht bescheidmäßig erfolgt, dem Beschuldigten mitzuteilen, wenn er nach dem Inhalt der Akten von dem gegen ihn gerichteten Verdacht wußte.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12063132","since":"1991-02-01"} -->
+<!-- {"label":"§ 46","id":"NOR40132467","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 § 46. (1) Den Parteien, denen gegen den Bescheid Berufung zusteht, ist von Amts wegen eine Ausfertigung des Bescheides mitzuteilen, wenn ihnen der Bescheid nicht mündlich verkündet worden ist. Sonst ist eine schriftliche Ausfertigung nur auf Verlangen einer Partei zuzustellen.
-(2) Die schriftliche Ausfertigung des Bescheides hat die Bezeichnung der Behörde, Vor- und Familiennamen sowie Wohnort der Parteien, den Spruch, die Begründung, die Rechtsmittelbelehrung und das Datum des Bescheides zu enthalten.
+(2) Die schriftliche Ausfertigung des Bescheides hat die Bezeichnung der Behörde, den Vornamen und den Familiennamen oder Nachnamen sowie den Wohnort der Parteien, den Spruch, die Begründung, die Rechtsmittelbelehrung und das Datum des Bescheides zu enthalten.
 (3) Wird über einen Soldaten eine Strafe verhängt, so ist davon dem Disziplinarvorgesetzten Mitteilung zu machen.
 
 ## § 47
@@ -409,11 +409,11 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (2) Die Behörde kann durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie unter Verwendung automationsunterstützter Datenverarbeitung durch Strafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 in der Verordnung im Vorhinein festgesetzte Geldstrafe bis zu 300 Euro verhängen darf.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40024049","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 48","id":"NOR40132468","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 § 48. (1) In der Strafverfügung müssen angegeben sein:
 - 1. die Behörde, die die Strafverfügung erläßt;
-- 2. der Vor- und Familienname sowie der Wohnort des Beschuldigten;
+- 2. der Vorname und der Familienname oder Nachname sowie der Wohnort des Beschuldigten;
 - 3. die Tat, die als erwiesen angenommen ist, ferner die Zeit und der Ort ihrer Begehung;
 - 4. die Verwaltungsvorschrift, die durch die Tat verletzt worden ist;
 - 5. die verhängte Strafe und die angewendete Gesetzesbestimmung;
@@ -476,10 +476,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (7) Sind in einem Verfahren seit dem Einlangen der Berufung gegen ein Straferkenntnis 15 Monate vergangen, so tritt das Straferkenntnis von Gesetzes wegen außer Kraft; das Verfahren ist einzustellen. Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Gemeinschaften ist in diese Frist nicht einzurechnen.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR40104722","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 51a","id":"NOR40132469","since":"2012-01-01"} -->
 
 **Verfahrenshilfeverteidiger**
-§ 51a. (1) Ist der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und seine Familie, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die Kosten der Verteidigung zu tragen, so hat der unabhängige Verwaltungssenat auf Antrag des Beschuldigten zu beschließen, daß diesem ein Verteidiger beigegeben wird, dessen Kosten der Beschuldigte nicht zu tragen hat, wenn und soweit dies im Interesse der Verwaltungsrechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist.
+§ 51a. (1) Ist der Beschuldigte außerstande, ohne Beeinträchtigung des für ihn und Personen, für deren Unterhalt er zu sorgen hat, zu einer einfachen Lebensführung notwendigen Unterhaltes die Kosten der Verteidigung zu tragen, so hat der unabhängige Verwaltungssenat auf Antrag des Beschuldigten zu beschließen, daß diesem ein Verteidiger beigegeben wird, dessen Kosten der Beschuldigte nicht zu tragen hat, wenn und soweit dies im Interesse der Verwaltungsrechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich ist.
 (2) Der Antrag auf Beigebung eines Verteidigers kann schriftlich oder mündlich gestellt werden. Er ist ab Erlassung des Bescheides bis zur Vorlage der Berufung bei der Behörde, ab Vorlage der Berufung beim unabhängigen Verwaltungssenat einzubringen. Wird der Antrag innerhalb der Berufungsfrist beim unabhängigen Verwaltungssenat eingebracht, so gilt er als rechtzeitig gestellt. In dem Antrag ist die Strafsache bestimmt zu bezeichnen, für die die Beigebung eines Verteidigers begehrt wird.
 (3) Der unabhängige Verwaltungssenat hat über den Antrag durch Einzelmitglied zu entscheiden. Hat der unabhängige Verwaltungssenat die Beigebung eines Verteidigers beschlossen, so hat er den Ausschuß der nach dem Sitz des unabhängigen Verwaltungssenates zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuß einen Rechtsanwalt zum Verteidiger bestelle. Dabei hat der Ausschuß Wünschen des Beschuldigten zur Auswahl der Person des Verteidigers im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
 (4) Die Bestellung eines Verteidigers erlischt mit dem Einschreiten eines Bevollmächtigten.
@@ -618,20 +618,20 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (2) Auf den Strafvollzug an Jugendlichen in gerichtlichen Gefangenenhäusern oder Strafvollzugsanstalten sind die Bestimmungen des Jugendgerichtsgesetzes 1988, BGBl. Nr. 599, über den Jugendstrafvollzug sinngemäß anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40095501","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+<!-- {"label":"§ 54","id":"NOR40132470","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Unzulässigkeit des Vollzuges von Freiheitsstrafen**
 § 54. (1) An psychisch kranken oder körperlich schwer kranken Personen und an Jugendlichen unter 16 Jahren darf eine Freiheitsstrafe nicht vollzogen werden.
 (2) Der Vollzug der Freiheitsstrafe an einer Bestraften, die schwanger ist oder entbunden hat, ist bis zum Ablauf der achten Woche nach der Entbindung und darüber hinaus so lange auszusetzen, als sich das Kind in ihrer Pflege befindet, höchstens aber bis zum Ablauf eines Jahres nach der Entbindung. Die Freiheitsstrafe kann jedoch vollzogen werden, wenn es die Bestrafte verlangt.
-(3) Auf Verlangen des Standeskörpers ist der Vollzug einer Freiheitsstrafe an Soldaten, die Präsenz- oder Ausbildungsdienst leisten, und im Fall eines Einsatzes des Bundesheeres (§ 2 Abs. 1 des Wehrgesetzes 2001, BGBl. I Nr. 146) oder der unmittelbaren Vorbereitung eines solchen Einsatzes auch an anderen Soldaten auszusetzen. Auf Verlangen des Bundesministers für Inneres ist auch der Vollzug einer Freiheitsstrafe an Personen, die Zivildienst leisten, auszusetzen.
+(3) Auf Verlangen des Standeskörpers ist der Vollzug einer Freiheitsstrafe an Soldaten, die Präsenz- oder Ausbildungsdienst leisten, und im Fall eines Einsatzes des Bundesheeres (§ 2 Abs. 1 des Wehrgesetzes 2001, BGBl. I Nr. 146) oder der unmittelbaren Vorbereitung eines solchen Einsatzes auch an anderen Soldaten auszusetzen. Auf Verlangen der Zivildienstserviceagentur ist auch der Vollzug einer Freiheitsstrafe an Personen, die Zivildienst leisten, auszusetzen.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40024055","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 54a","id":"NOR40132471","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Aufschub und Unterbrechung des Strafvollzuges**
 § 54a. (1) Auf Antrag des Bestraften kann aus wichtigem Grund der Strafvollzug aufgeschoben werden, insbesondere wenn
 - 1. durch den sofortigen Vollzug der Freiheitsstrafe die Erwerbsmöglichkeit des Bestraften oder der notwendige Unterhalt der ihm gegenüber gesetzlich unterhaltsberechtigten Personen gefährdet würde oder
-- 2. dringende Familienangelegenheiten zu ordnen sind.
+- 2. dringende Angelegenheiten, die Angehörige (§ 36a AVG) betreffen, zu ordnen sind.
 (2) Auf Antrag des Bestraften kann aus wichtigem Grund (Abs. 1) auch die Unterbrechung des Vollzuges der Freiheitsstrafe bewilligt werden. Die Zeit der Unterbrechung des Strafvollzuges ist nicht in die Strafzeit einzurechnen.
 (3) Ein Aufschub oder eine Unterbrechung des Strafvollzuges ist dem Bestraften auf Antrag für die Dauer von mindestens sechs Monaten zu bewilligen, wenn er während der letzten sechs Monate schon ununterbrochen sechs Wochen wegen einer von einer Verwaltungsbehörde verhängten Strafe in Haft war. Besteht jedoch begründete Sorge, dass sich der Bestrafte dem Strafvollzug durch Flucht entziehen werde, so ist der Antrag auf Aufschub oder Unterbrechung des Strafvollzuges abzuweisen, wenn die Umstände, die Anlass zur begründeten Sorge geben, bereits im Zeitpunkt der Entscheidung über den Antrag vorliegen.
 (4) Der Aufschub oder die Unterbrechung des Vollzuges der Freiheitsstrafe ist zu widerrufen, wenn begründete Sorge besteht, daß sich der Bestrafte dem Strafvollzug durch Flucht entziehen werde.

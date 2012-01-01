@@ -26,11 +26,11 @@ language_status: "official"
 § 2. Enthalten die in § 1 erwähnten Vorschriften über die sachliche Zuständigkeit keine Bestimmungen, so sind in den Angelegenheiten der Bundesverwaltung in erster Instanz die Bezirksverwaltungsbehörden und in zweiter Instanz der Landeshauptmann sachlich zuständig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12066785","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40132473","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 § 3. Soweit die in § 1 erwähnten Vorschriften über die örtliche Zuständigkeit nichts bestimmen, richtet sich diese
 - 1. in Sachen, die sich auf ein unbewegliches Gut beziehen: nach der Lage des Gutes;
-- 2. in Sachen, die sich auf den Betrieb einer Unternehmung oder sonstigen dauernden Tätigkeit beziehen: nach dem Ort, an dem das Unternehmen betrieben oder die Tätigkeit ausgeübt wird oder werden soll;
+- 2. in Sachen, die sich auf den Betrieb eines Unternehmens oder einer sonstigen dauernden Tätigkeit beziehen: nach dem Ort, an dem das Unternehmen betrieben oder die Tätigkeit ausgeübt wird oder werden soll;
 - 3. in sonstigen Sachen: zunächst nach dem Hauptwohnsitz (Sitz) des Beteiligten, und zwar im Zweifelsfall des belangten oder verpflichteten Teiles, dann nach seinem Aufenthalt, dann nach seinem letzten Hauptwohnsitz (Sitz) im Inland, schließlich nach seinem letzten Aufenthalt im Inland, wenn aber keiner dieser Zuständigkeitsgründe in Betracht kommen kann oder Gefahr im Verzug ist, nach dem Anlaß zum Einschreiten; kann jedoch auch danach die Zuständigkeit nicht bestimmt werden, so ist die sachlich in Betracht kommende oberste Behörde zuständig.
 
 ## § 4
@@ -77,13 +77,13 @@ language_status: "official"
 § 9. Insoweit die persönliche Rechts- und Handlungsfähigkeit von Beteiligten in Frage kommt, ist sie von der Behörde, wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, nach den Vorschriften des bürgerlichen Rechts zu beurteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40112950","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40132474","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Vertreter**
 § 10. (1) Die Beteiligten und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, durch eigenberechtigte natürliche Personen, juristische Personen oder eingetragene Personengesellschaften vertreten lassen. Bevollmächtigte haben sich durch eine schriftliche, auf Namen oder Firma lautende Vollmacht auszuweisen. Vor der Behörde kann eine Vollmacht auch mündlich erteilt werden; zu ihrer Beurkundung genügt ein Aktenvermerk. Schreitet eine zur berufsmäßigen Parteienvertretung befugte Person ein, so ersetzt die Berufung auf die ihr erteilte Vollmacht deren urkundlichen Nachweis.
 (2) Inhalt und Umfang der Vertretungsbefugnis richten sich nach den Bestimmungen der Vollmacht; hierüber auftauchende Zweifel sind nach den Vorschriften des bürgerlichen Rechts zu beurteilen. Die Behörde hat die Behebung etwaiger Mängel unter sinngemäßer Anwendung des § 13 Abs. 3 von Amts wegen zu veranlassen.
 (3) Als Bevollmächtigte sind solche Personen nicht zuzulassen, die unbefugt die Vertretung anderer zu Erwerbszwecken betreiben.
-(4) Die Behörde kann von einer ausdrücklichen Vollmacht absehen, wenn es sich um die Vertretung durch amtsbekannte Familienmitglieder, in § 36a Abs. 1 genannte Personen, Haushaltsangehörige, Angestellte oder durch amtsbekannte Funktionäre von beruflichen oder anderen Organisationen handelt und Zweifel über Bestand und Umfang der Vertretungsbefugnis nicht obwalten.
+(4) Die Behörde kann von einer ausdrücklichen Vollmacht absehen, wenn es sich um die Vertretung durch amtsbekannte Angehörige (§ 36a), Haushaltsangehörige, Angestellte oder durch amtsbekannte Funktionäre von beruflichen oder anderen Organisationen handelt und Zweifel über Bestand und Umfang der Vertretungsbefugnis nicht obwalten.
 (5) Die Beteiligten können sich eines Rechtsbeistandes bedienen und auch in seiner Begleitung vor der Behörde erscheinen.
 (6) Die Bestellung eines Bevollmächtigten schließt nicht aus, daß der Vollmachtgeber im eigenen Namen Erklärungen abgibt.
 
@@ -98,7 +98,7 @@ language_status: "official"
 § 12. Die Vorschriften dieses Bundesgesetzes über die Beteiligten sind auch auf deren gesetzliche Vertreter und Bevollmächtigte zu beziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40095818","since":"2011-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40132475","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **3. Abschnitt: Verkehr zwischen Behörden und Beteiligten**
 **Anbringen**
@@ -106,7 +106,7 @@ language_status: "official"
 (2) Schriftliche Anbringen können der Behörde in jeder technisch möglichen Form übermittelt werden, mit E-Mail jedoch nur insoweit, als für den elektronischen Verkehr zwischen der Behörde und den Beteiligten nicht besondere Übermittlungsformen vorgesehen sind. Etwaige technische Voraussetzungen oder organisatorische Beschränkungen des elektronischen Verkehrs zwischen der Behörde und den Beteiligten sind im Internet bekanntzumachen.
 (3) Mängel schriftlicher Anbringen ermächtigen die Behörde nicht zur Zurückweisung. Die Behörde hat vielmehr von Amts wegen unverzüglich deren Behebung zu veranlassen und kann dem Einschreiter die Behebung des Mangels innerhalb einer angemessenen Frist mit der Wirkung auftragen, dass das Anbringen nach fruchtlosem Ablauf dieser Frist zurückgewiesen wird. Wird der Mangel rechtzeitig behoben, so gilt das Anbringen als ursprünglich richtig eingebracht.
 (4) Bei Zweifeln über die Identität des Einschreiters oder die Authentizität eines Anbringens gilt Abs. 3 mit der Maßgabe sinngemäß, dass das Anbringen nach fruchtlosem Ablauf der Frist als zurückgezogen gilt.
-(5) Die Behörde ist nur während der Amtsstunden verpflichtet, schriftliche Anbringen entgegenzunehmen oder Empfangsgeräte empfangsbereit zu halten, und, außer bei Gefahr im Verzug, nur während der für den Parteienverkehr bestimmten Zeit verpflichtet, mündliche oder telefonische Anbringen entgegenzunehmen. Die Amtsstunden und die für den Parteienverkehr bestimmte Zeit sind im Internet und durch Anschlag an der Amtstafel bekanntzumachen.
+(5) Die Behörde ist nur während der Amtsstunden verpflichtet, schriftliche Anbringen entgegenzunehmen oder Empfangsgeräte empfangsbereit zu halten, und, außer bei Gefahr im Verzug, nur während der für den Parteienverkehr bestimmten Zeit verpflichtet, mündliche oder telefonische Anbringen entgegenzunehmen. Die Amtsstunden und die für den Parteienverkehr bestimmte Zeit sind im Internet und an der Amtstafel bekanntzumachen.
 (6) Die Behörde ist nicht verpflichtet, Anbringen, die sich auf keine bestimmte Angelegenheit beziehen, in Behandlung zu nehmen.
 (7) Anbringen können in jeder Lage des Verfahrens zurückgezogen werden.
 (8) Der verfahrenseinleitende Antrag kann in jeder Lage des Verfahrens geändert werden. Durch die Antragsänderung darf die Sache ihrem Wesen nach nicht geändert und die sachliche und örtliche Zuständigkeit nicht berührt werden.
@@ -308,9 +308,9 @@ language_status: "official"
 § 38. Sofern die Gesetze nicht anderes bestimmen, ist die Behörde berechtigt, im Ermittlungsverfahren auftauchende Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen und diese Beurteilung ihrem Bescheid zugrunde zu legen. Sie kann aber auch das Verfahren bis zur rechtskräftigen Entscheidung der Vorfrage aussetzen, wenn die Vorfrage schon den Gegenstand eines anhängigen Verfahrens bei der zuständigen Behörde bildet oder ein solches Verfahren gleichzeitig anhängig gemacht wird.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR12064996","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
+<!-- {"label":"§ 38a","id":"NOR40132476","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
-§ 38a. (1) Hat eine auf Grund der einschlägigen gemeinschaftsrechtlichen Vorschriften hiefür in Betracht kommende Behörde beim Gerichtshof der Europäischen Gemeinschaften einen Antrag auf Fällung einer Vorabentscheidung gestellt, so darf sie bis zum Einlangen der Vorabentscheidung nur solche Verfahrenshandlungen vornehmen oder Entscheidungen treffen, die durch die Vorabentscheidung nicht beeinflußt werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+§ 38a. (1) Hat die Behörde dem Gerichtshof der Europäischen Union eine Frage zur Vorabentscheidung nach Art. 267 des Vertrags über die Arbeitsweise der Europäischen Union vorgelegt, so dürfen bis zum Einlangen der Vorabentscheidung nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch die Vorabentscheidung nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
 (2) Erachtet die Behörde die noch nicht ergangene Vorabentscheidung für ihre Entscheidung in der Sache als nicht mehr erforderlich, so hat sie ihren Antrag unverzüglich zurückzuziehen.
 
 ## § 39
@@ -336,9 +336,9 @@ language_status: "official"
 (2) Die Behörde hat darüber zu wachen, daß die Vornahme eines Augenscheins nicht zur Verletzung eines Kunst-, Betriebs- oder Geschäftsgeheimnisses mißbraucht werde.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12066796","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 41","id":"NOR40132477","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
-§ 41. (1) Die Anberaumung einer mündlichen Verhandlung hat durch persönliche Verständigung der bekannten Beteiligten zu erfolgen. Wenn noch andere Personen als Beteiligte in Betracht kommen, ist die Verhandlung überdies durch Anschlag in der Gemeinde oder durch Verlautbarung in der für amtliche Kundmachungen der Behörde bestimmten Zeitung kundzumachen.
+§ 41. (1) Die Anberaumung einer mündlichen Verhandlung hat durch persönliche Verständigung der bekannten Beteiligten zu erfolgen. Wenn noch andere Personen als Beteiligte in Betracht kommen, ist die Verhandlung überdies an der Amtstafel der Gemeinde oder durch Verlautbarung in der für amtliche Kundmachungen der Behörde bestimmten Zeitung kundzumachen.
 (2) Die Verhandlung ist so anzuberaumen, daß die Teilnehmer rechtzeitig und vorbereitet erscheinen können. Die Verständigung (Kundmachung) über die Anberaumung der Verhandlung hat die für Ladungen vorgeschriebenen Angaben einschließlich des Hinweises auf die gemäß § 42 eintretenden Folgen zu enthalten. Falls für Zwecke der Verhandlung Pläne oder sonstige Behelfe zur Einsicht der Beteiligten aufzulegen sind, ist dies bei der Anberaumung der Verhandlung unter Angabe von Zeit und Ort der Einsichtnahme bekanntzugeben.
 
 ## § 42
@@ -583,13 +583,13 @@ language_status: "official"
 (5) (Anm.: aufgehoben durch BGBl. I Nr. 158/1998)
 
 ## § 61a
-<!-- {"label":"§ 61a","id":"NOR12066816","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 61a","id":"NOR40132478","since":"2012-01-01"} -->
 
 § 61a. In Bescheiden, die in letzter Instanz erlassen werden, ist hinzuweisen:
 - 1. auf die Möglichkeit einer Beschwerde beim Verfassungsgerichtshof und, sofern die Angelegenheit nicht nach Art. 133 B-VG von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist, auf die Möglichkeit einer Beschwerde beim Verwaltungsgerichtshof;
 - 2. auf die bei der Einbringung solcher Beschwerden einzuhaltenden Fristen;
-- 3. auf das Erfordernis der Unterschrift eines Rechtsanwalts;
-- 4. auf die für solche Beschwerden zu entrichtenden Gebühren.
+- 3. auf die gesetzlichen Erfordernisse der Einbringung solcher Beschwerden durch einen bevollmächtigten Rechtsanwalt;
+- 4. auf die für solche Beschwerden zu entrichtenden Eingabengebühren.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12063053","since":"1991-02-01"} -->
@@ -878,13 +878,13 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 § 80a. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12066833","since":"1998-10-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 81","id":"NOR40132479","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Vollziehung**
-§ 81. Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 78 ist die Bundesregierung betraut. Mit der Vollziehung des § 78 ist, unbeschadet der Zuständigkeit der Bundesregierung zur Erlassung von Verordnungen auf Grund des § 78 Abs. 2, der Bundesminister für Finanzen betraut.
+§ 81. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40133134","since":"2011-11-22","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 82","id":"NOR40132480","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
