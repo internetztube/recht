@@ -721,7 +721,7 @@ Der übertragene Wirkungsbereich umfasst die Angelegenheiten, die die Stadt nach
 Das gesamte Gemeindeeigentum, die Rechte und Verpflichtungen sowie die Beteiligungen der Stadt sind laufend zu erfassen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"LBG40004275","since":"2003-08-14"} -->
+<!-- {"label":"§ 65","id":"LBG40020790","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
 
 **2. Abschnitt**
 **Haushaltsführung**
@@ -741,7 +741,7 @@ Außerordentliche Einnahmen sind:
 (6) Im Voranschlag müssen - unbeschadet der gemäß § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 erfolgten Regelung der Voranschläge - Ausgaben den einzelnen Stadtbezirken zugeordnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"LBG40004276","since":"2003-08-14"} -->
+<!-- {"label":"§ 66","id":"LBG40013324","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
 
 **§ 66**
 **Beschlussfassung über den Voranschlag**
@@ -794,7 +794,7 @@ Außerordentliche Einnahmen sind:
 (2) Wenn Darlehen aufgenommen werden, die mit dem Gesamtbetrag auf einmal zur Rückzahlung fällig werden, sind die Mittel zur Tilgung in einer Tilgungsrücklage anzusammeln.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40004281","since":"2003-08-14"} -->
+<!-- {"label":"§ 71","id":"LBG40013325","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
 
 **§ 71**
 **Gewährung von Darlehen und Übernahme von Bürgschaften**
@@ -808,7 +808,7 @@ Die Stadt darf Darlehen nur gewähren sowie Bürgschaften nur übernehmen, wenn 
 Zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts kann die Stadt Kassenkredite aufnehmen. Diese sind aus ordentlichen Einnahmen innerhalb des Haushaltsjahres zurückzuzahlen und dürfen ein Sechstel der veranschlagten Einnahmen des ordentlichen Haushalts nicht überschreiten.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40004283","since":"2003-08-14"} -->
+<!-- {"label":"§ 73","id":"LBG40013326","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
 
 **§ 73**
 **Erstellung des Rechnungsabschlusses**
