@@ -720,11 +720,20 @@ Der übertragene Wirkungsbereich umfasst die Angelegenheiten, die die Stadt nach
 **Eigentumsverzeichnis**
 Das gesamte Gemeindeeigentum, die Rechte und Verpflichtungen sowie die Beteiligungen der Stadt sind laufend zu erfassen.
 
-## § 65
-<!-- {"label":"§ 65","id":"LBG40020790","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
+## § 64a
+<!-- {"label":"§ 64a","id":"LBG40013329","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
 
 **2. Abschnitt**
 **Haushaltsführung**
+**§ 64a**
+**Mittelfristiger Finanzplan**
+(1) Die Stadt hat für einen Zeitraum von fünf Haushaltsjahren einen mittelfristigen Finanzplan aufzustellen. Bei der Beschlussfassung über den Voranschlag hat sich die Stadt an den Vorgaben des mittelfristigen Finanzplans zu orientieren. Das erste Haushaltsjahr des mittelfristigen Finanzplans fällt mit dem Haushaltsjahr zusammen, für das jeweils der Voranschlag erstellt wird.
+(2) Die Erstellung des mittelfristigen Finanzplans hat unter Berücksichtigung jener Grundsätze und Empfehlungen zu erfolgen, die das nach Art. 6 der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über eine Weiterführung der stabilitätsorientierten Budgetpolitik (Österreichischer Stabilitätspakt 2011), LGBl. Nr. 72/2011, eingerichtete Koordinationskomitee des Landes festlegt. Nähere Regelungen zur Erstellung des mittelfristigen Finanzplans entsprechend dem Österreichischen Stabilitätspakt 2011 werden durch Verordnung der Landesregierung festgelegt.
+(3) Der mittelfristige Finanzplan ist jährlich zugleich mit dem Voranschlag für das nächste Haushaltsjahr der Entwicklung anzupassen und um ein weiteres Haushaltsjahr fortzuführen.
+
+## § 65
+<!-- {"label":"§ 65","id":"LBG40020790","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
+
 **§ 65**
 **Voranschlag**
 (1) Der Gemeindehaushalt ist nach dem Voranschlag zu führen. Dieser ist für jedes Haushaltsjahr so rechtzeitig zu erstellen und zu beschließen, dass er mit Beginn des Haushaltsjahres in Wirksamkeit treten kann.
@@ -746,12 +755,13 @@ Außerordentliche Einnahmen sind:
 **§ 66**
 **Beschlussfassung über den Voranschlag**
 (1) Der Bürgermeister hat nach Anhörung des Stadtsenats den Voranschlagsentwurf zu erstellen und im Magistrat zur öffentlichen Einsicht aufzulegen. Die Auflage ist in ortsüblicher Weise mit dem Hinweis kundzumachen, dass es jedem wahlberechtigten Gemeindemitglied freisteht, zum Voranschlagsentwurf innerhalb der Auflagefrist beim Magistrat schriftliche Einwendungen einzubringen. Eingebrachte Einwendungen sind dem Voranschlagsentwurf beizuschließen und bei den Beratungen des Gemeinderats über den Voranschlag auch in Erwägung zu ziehen. Jeder Gemeinderatspartei ist binnen drei Tagen nach Beginn der Auflagefrist eine Ausfertigung des Voranschlagsentwurfs kostenlos zuzusenden.
-(2) Bei der Beratung und Beschlussfassung über den Voranschlag hat der Gemeinderat gleichzeitig zu beschließen
+(2) Bei der Beratung und Beschlussfassung über den Voranschlag hat der Gemeinderat gleichzeitig zu beschließen:
 - 1. die Abgaben, insbesondere die jährlich festzusetzenden Abgabensätze und die Entgelte für die Benützung von Gemeindeeinrichtungen und -anlagen;
 - 2. die Höhe der zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts erforderlichen Kassenkredite (§ 72);
-- 3. den Gesamtbetrag der Darlehen, die zur Deckung der Erfordernisse des außerordentlichen Voranschlags aufzunehmen sind, und
-- 4. den Dienstpostenplan.
-(3) Nach der Beschlussfassung sind zwei Ausfertigungen des Voranschlags der Aufsichtsbehörde vorzulegen.
+- 3. den Gesamtbetrag der Darlehen, die zur Deckung der Erfordernisse des außerordentlichen Voranschlags aufzunehmen sind;
+- 4. den Dienstpostenplan und
+- 5. den mittelfristigen Finanzplan (§ 64a).
+(3) Nach der Beschlussfassung sind zwei Ausfertigungen des Voranschlags und des mittelfristigen Finanzplans der Aufsichtsbehörde vorzulegen.
 
 ## § 67
 <!-- {"label":"§ 67","id":"LBG40004277","since":"2003-08-14"} -->
@@ -797,8 +807,10 @@ Außerordentliche Einnahmen sind:
 <!-- {"label":"§ 71","id":"LBG40013325","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
 
 **§ 71**
-**Gewährung von Darlehen und Übernahme von Bürgschaften**
-Die Stadt darf Darlehen nur gewähren sowie Bürgschaften nur übernehmen, wenn hiefür ein besonderes Interesse der Stadt gegeben ist und der Schuldner den Nachweis erbringt, dass eine ordnungsgemäße Verzinsung und Tilgung gesichert ist.
+**Gewährung von Darlehen und Übernahme von Haftungen**
+(1) Die Stadt darf Darlehen nur gewähren sowie Bürgschaften und sonstige Haftungen nur übernehmen, wenn hiefür ein besonderes Interesse der Stadt gegeben ist und der Schuldner den Nachweis erbringt, dass eine ordnungsgemäße Verzinsung und Tilgung gesichert ist.
+(2) Die Stadt darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Stadt liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
+(3) Soweit dies zur Erfüllung der Verpflichtung aus der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über eine Weiterführung der stabilitätsorientierten Budgetpolitik (Österreichischer Stabilitätspakt 2011, LGBl. Nr. 72/2011) erforderlich ist, hat die Landesregierung durch Verordnung weitere Voraussetzungen für die Übernahme von Haftungen, insbesondere eine Haftungsobergrenze festzulegen und zu bestimmen, welche Risikovorsorge für den Fall einer Inanspruchnahme zu bilden ist.
 
 ## § 72
 <!-- {"label":"§ 72","id":"LBG40004282","since":"2003-08-14"} -->
@@ -812,7 +824,7 @@ Zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts kann die Stad
 
 **§ 73**
 **Erstellung des Rechnungsabschlusses**
-(1) Nach Ablauf des Haushaltsjahres hat der Bürgermeister den Rechnungsabschluss zu erstellen. Der Rechnungsabschluss umfasst den Kassenabschluss, die Haushaltsrechnung und die Vermögensrechnung. Der Kassenabschluss hat die gesamte Kassengebarung nachzuweisen. Die Haushaltsrechnung hat alle Einnahmen und Ausgaben des Haushaltsplans in der Gliederung des Voranschlags zu enthalten; sie muss im Besonderen nachweisen, inwieweit der Voranschlag eingehalten wurde und welcher Überschuss oder Fehlbetrag sich am Ende des Haushaltsjahres ergibt. In der Vermögensrechnung sind der Stand des Vermögens und der Schulden am Beginn und am Ende des Haushaltsjahres sowie Änderungen, die im Laufe des Haushaltsjahres eingetreten sind, anzugeben. Für die wirtschaftlichen Unternehmungen der Stadt sind ebenfalls Rechnungsabschlüsse (Bilanzen) zu erstellen und dem Rechnungsabschluss beizufügen; sie bilden einen Teil des Rechnungsabschlusses.
+(1) Nach Ablauf des Haushaltsjahres hat der Bürgermeister den Rechnungsabschluss zu erstellen. Der Rechnungsabschluss umfasst den Kassenabschluss, die Haushaltsrechnung und die Vermögensrechnung. Der Kassenabschluss hat die gesamte Kassengebarung nachzuweisen. Die Haushaltsrechnung hat alle Einnahmen und Ausgaben des Haushaltsplans in der Gliederung des Voranschlags zu enthalten; sie muss im Besonderen nachweisen, inwieweit der Voranschlag eingehalten wurde und welcher Überschuss oder Fehlbetrag sich am Ende des Haushaltsjahres ergibt. In der Vermögensrechnung sind der Stand des Vermögens und der Schulden am Beginn und am Ende des Haushaltsjahres sowie Änderungen, die im Laufe des Haushaltsjahres eingetreten sind, anzugeben. Alle Haftungen aus dem Verantwortungsbereich der Stadt sind übersichtlich darzustellen, wobei zu jeder Haftung der Haftungsrahmen, der Stand am Beginn des Haushaltsjahres, die Veränderungen während des Haushaltsjahres (Zu- und Abgänge) und der Stand am Schluss des Haushaltsjahres auszuweisen sind. Für die wirtschaftlichen Unternehmungen der Stadt sind ebenfalls Rechnungsabschlüsse (Bilanzen) zu erstellen und dem Rechnungsabschluss beizufügen; sie bilden einen Teil des Rechnungsabschlusses.
 (2) Bei Erstellung des Rechnungsabschlusses sind die vom Bundesministerium für Finanzen im Einvernehmen mit dem Rechnungshof auf Grund des Finanz-Verfassungsgesetzes 1948 erlassenen Vorschriften und Richtlinien zu beachten.
 (3) Der Rechnungsabschluss ist vor der Vorlage an den Gemeinderat, die spätestens drei Monate nach Ablauf des Haushaltsjahres zu erfolgen hat, im Magistrat zur öffentlichen Einsicht aufzulegen. Die Auflage ist mit dem Hinweis kundzumachen, dass es jedem wahlberechtigten Gemeindemitglied freisteht, zum Rechnungsabschluss innerhalb der Auflagefrist (§ 79) beim Magistrat schriftliche Einwendungen einzubringen. Allfällig eingebrachte Einwendungen sind dem Rechnungsabschluss bei Vorlage an den Gemeinderat anzuschließen. Jeder Gemeinderatspartei ist binnen drei Tagen nach Beginn der Auflagefrist eine Ausfertigung des aufgelegten Rechnungsabschlusses kostenlos zuzusenden.
 (4) Falls sich bei der Beratung des Rechnungsabschlusses durch den Gemeinderat keine Anstände ergeben oder die Anstände behoben wurden, hat der Gemeinderat über den Rechnungsabschluss zu beschließen.
@@ -1031,6 +1043,13 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 **§ 94**
 **Umsetzung von gemeinschaftsrechtlichen Bestimmungen**
 § 4, § 7 Abs. 1 erster Satz und § 8 Abs. 4 erster Satz ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, ABl. 1996 Nr. L 122/14.
+
+## § 96
+<!-- {"label":"§ 96","id":"LBG40013328","since":"2012-01-01","amended_by":"LGBl. Nr. 34/2012"} -->
+
+**§ 96**
+**Inkrafttreten und Außerkrafttreten von Bestimmungen**
+Die Änderungen des Inhaltsverzeichnisses, des § 64a, § 66 Abs. 2 und 3, § 71, § 73 Abs. 1 und § 95 in der Fassung des Verfassungsgesetzes LGBl. Nr. 34/2012 treten mit 1. Jänner 2012 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004203","since":"2003-08-14"} -->
