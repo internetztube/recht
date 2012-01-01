@@ -221,14 +221,14 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 (2) Der Kurbezirk hat das gesamte Gebiet zu umfassen, auf dem Einrichtungen bestehen, die der Nutzung eines Heilvorkommens dienen. Die Grenzen des Kurbezirkes sind grundsätzlich vom Verlauf der Gemeindegrenzen unabhängig, sollen aber nach Möglichkeit über die Gemeindegrenzen nicht hinausgehen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40010538","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 17","id":"LBG40012115","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 17**
 **Kurfonds**
 (1) Die Anerkennung als Kurort (§ 12) bewirkt die Errichtung eines Fonds mit eigener Rechtspersönlichkeit, der insbesondere berechtigt ist, Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Dienstverträge abzuschließen, den Haushalt selbständig zu führen und wirtschaftliche Unternehmungen zu betreiben, soweit diese zur Erfüllung seiner Aufgaben unerläßlich sind.
 (2) Der Fonds hat seinen Sitz in der Gemeinde, die mit dem größten Gebiet dem Kurbezirk angehört und hat die Bezeichnung „Kurfonds (Name des Kurortes)“ zu führen. Der Kurfonds ist zur Führung des Wappens jener Gemeinde berechtigt, in der er seinen Sitz hat.
 (3) Die Mittel des Kurfonds werden aufgebracht durch
-- a) 70 % der Kurtaxe (§ 21 Abs. 1);
+- a) 70 % des Grundbetrags der Kurtaxe (§ 21 Abs. 1);
 - b) die Widmung von Geldstrafen sowie des Erlöses verfallener Gegenstände (§ 37 Abs. 4);
 - c) die freiwilligen Beiträge der örtlichen Tourismusinteressenten;
 - d) die Tourismusförderungsbeiträge und die Tourismusabgabe von Ferienwohnungen gemäß § 24 Abs. 2 lit. b und c des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36;
@@ -311,21 +311,25 @@ Der Vorsitzende (Vorsitzende-Stellvertreter) der Kurkommission hat bei Bedarf, m
 Wem die Bezeichnung “Kurfonds”, “Kurversammlung” oder Kurkommission im Sinne dieses Gesetzes nicht zukommt, ist es verboten, diese Bezeichnung oder eine solche zu führen, die den Anschein erwecken könnte, daß es sich um einen Kurfonds, eine Kurversammlung oder eine Kurkommission im Sinne dieses Gesetzes handelt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40010544","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 21","id":"LBG40012116","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 21**
 **Kurtaxe**
-(1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden von den Kurgästen Kurtaxen eingehoben. Von deren Ertrag fließen 70 % dem Kurfonds, 20 % den die Kurtaxen einhebenden Gemeinden und 10 % dem Landesverband “Burgenland Tourismus” (§ 17 des Burgenländischen Tourismusgesetzs 1992, LGBl. Nr. 36) zu.
-(2) Die vereinnahmten Kurtaxen dürfen nur für kurörtliche Belange, die Ausgestaltung, die Verbesserung der hygienischen und sanitären sowie der für die Wohlfahrt und das Vergnügen der Kurgäste bestimmten Einrichtungen verwendet werden.
+(1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden von den Kurgästen Kurtaxen eingehoben, die sich aus einem Grundbetrag und einem Marketingbeitrag zusammensetzen.
+(2) Der Grundbetrag der Kurtaxe gemäß § 25 Abs. 1 fließt zu 70 % dem Kurfonds, zu 20 % den die Kurtaxen einhebenden Gemeinden und zu 10 % dem Landesverband „Burgenland Tourismus“ (§ 17 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, in der jeweils geltenden Fassung) zu.
+(3) Der Marketingbeitrag gebührt zur Gänze dem Landesverband „Burgenland Tourismus“.
+(4) Der Grundbetrag darf nur für kurörtliche Belange, die Ausgestaltung, die Verbesserung der hygienischen und sanitären sowie der für die Wohlfahrt und das Vergnügen der Kurgäste bestimmten Einrichtungen verwendet werden.
+(5) Der Marketingbeitrag ist ausschließlich für Werbemaßnahmen des burgenländischen Tourismus zu verwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40010545","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 22","id":"LBG40012117","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 22**
 **Kurgäste: Begriffsbestimmungen**
 (1) Als Kurgäste sind ohne Rücksicht auf ihre Staatsangehörigkeit alle Besucher des Kurbezirkes zu betrachten, die im Kurbezirk verweilen, gleichgültig, ob sie die Kurmittel gebrauchen oder nicht. Diese Besucher sind für sich und ihre Begleitung zur Zahlung der Kurtaxe verpflichtet, doch ist die Kurtaxe nur bis einschließlich der dritten Person desselben Familienverbandes einzuheben. Als demselben Familienverband angehörig gelten: die Ehegattin, die Eltern, Kinder (auch Wahl- und Pflegekinder) und Enkelkinder, die ständig sich im Familienhaushalt befinden.
 (2) Eigentümer (Beisitzer) und Mieter von im Kurbezirk befindlichen Wohngebäuden sin, sofern sie nicht mehr als sechs Monate ständig im Kurbezirk wohnen, als Kurgäste zu betrachten, haben jedoch für sich und ihre Familienangehörigen (Abs. 1) nur die halbe Kurtaxe zu entrichten.
 (3) Von ortsfremden Personen, die zwar nicht im Kurbezirk nächtigen, aber zur Benützung der Kurmittel vorübergehend den Kurbezirk aufsuchen, ist die Kurtaxe gleichfalls einzuheben.
+(4) Von ortsfremden Personen, die aus Anlass der medizinischen Rehabilitation oder Gesundheitsvorsorge in einer Sonderkrankenanstalt gemäß dem Burgenländischen Krankenanstaltengesetz 2000 - Bgld. KAG 2000, LGBl. Nr. 52, in der jeweils geltenden Fassung, oder in einer Kuranstalt oder Kureinrichtung innerhalb des Kurbezirkes nächtigen, ist die Kurtaxe gleichfalls einzuheben.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40012118","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
@@ -352,11 +356,11 @@ Für folgende Personen wird eine Ermäßigung des Grundbetrags der Kurtaxe im na
 | c) | Personen, die von einem Sozialversicherungsträger eingewiesen werden | 25 % |
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40002065","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 25","id":"LBG40012120","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 25**
 **Ausmaß und Berechnung der Kurtaxen**
-(1) Die Kurtaxe beträgt pro Person und Tag des Aufenthaltes im Kurbezirk mindestens ein und höchstens 2,10 Euro. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§ 17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
+(1) Der Grundbetrag der Kurtaxe beträgt pro Person und Nächtigung mindestens 1,60 Euro und höchstens 2,50 Euro; der Marketingbeitrag der Kurtaxe beträgt 0,20 Euro. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§ 17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
 (2) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigem Aufenthalt der Ankunfts- und Abreisetag als 1 Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu 3 Monaten berechnet werden.
 
 ## § 26
@@ -371,11 +375,11 @@ Für folgende Personen wird eine Ermäßigung des Grundbetrags der Kurtaxe im na
 (4) Die in den Absätzen 1 bis 3 festgesetzten Pflichten der Unterkunftsgeber bestehen nur dann, wenn die Unterkunft entgeltlich gewährt wird.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40010553","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 27","id":"LBG40012121","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
 
 **§ 27**
-**Abführung der Kurtaxe durch die Gemeinden**
-Die Gemeinden haben jeweils am Monatsende 70 % der bei ihnen eingezahlten Kurtaxen an den Kurfonds und 10 % an den Landesverband “Burgenland Tourismus” (§ 17 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36) abzuführen.
+**Abführung der Kurtaxen durch die Gemeinden**
+Die Gemeinden haben jeweils am Monatsende 70 % des bei ihnen eingezahlten Grundbetrags der Kurtaxen an den Kurfonds und 10 % an den Landesverband „Burgenland Tourismus“ (§ 17 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, in der jeweils geltenden Fassung) abzuführen. Der Marketingbeitrag der Kurtaxen ist zur Gänze an den Landesverband „Burgenland Tourismus“ abzuführen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG40010554","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
