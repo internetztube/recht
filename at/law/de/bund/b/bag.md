@@ -439,38 +439,41 @@ im Falle eines Lehrberufes, der gemäß § 5 Abs. 3a und § 8 Abs. 4 als modular
 § 19b. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften hinsichtlich der Vergabe von Beihilfen für die betriebliche Ausbildung von Lehrlingen, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
 
 ## § 19c
-<!-- {"label":"§ 19c","id":"NOR40118831","since":"2010-06-16","amended_by":"BGBl. I Nr. 40/2010"} -->
+<!-- {"label":"§ 19c","id":"NOR40134472","since":"2012-01-01","amended_by":"BGBl. I Nr. 148/2011"} -->
 
 **Beihilfen für die betriebliche Ausbildung von Lehrlingen**
-§ 19c. (1) Zur Förderung der betrieblichen Ausbildung von Lehrlingen können Beihilfen an Lehrberechtigte gemäß § 2 sowie an Lehrberechtigte gemäß § 2 Abs. 1 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, gewährt werden. Die Beihilfen dienen insbesondere folgenden Zwecken:
+§ 19c. (1) Zur Förderung der betrieblichen Ausbildung von Lehrlingen können Beihilfen an Lehrberechtigte gemäß § 2 und an Lehrberechtigte gemäß § 2 Abs. 1 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, gewährt sowie ergänzende Unterstützungsstrukturen, auch unter Einbeziehung von dazu geeigneten Einrichtungen, zur Verfügung gestellt werden. Die Beihilfen und ergänzenden Unterstützungsstrukturen dienen insbesondere folgenden Zwecken:
 - 1. Förderung des Anreizes zur Ausbildung von Lehrlingen, insbesondere durch Abgeltung eines Teiles der Lehrlingsentschädigung,
 - 2. Steigerung der Qualität in der Lehrlingsausbildung,
 - 3. Förderung von Ausbildungsverbünden,
 - 4. Aus- und Weiterbildung von Ausbilder/innen,
 - 5. Zusatzausbildungen von Lehrlingen,
 - 6. Förderung der Ausbildung in Lehrberufen entsprechend dem regionalen Fachkräftebedarf,
-- 7. Förderung des gleichmäßigen Zugangs von jungen Frauen und jungen Männern zu den verschiedenen Lehrberufen.
-(2) Die näheren Bestimmungen über Art, Höhe, Dauer, Gewährung und Rückforderbarkeit der Beihilfen werden durch Richtlinien des Förderausschusses (§ 31b) festgelegt. Die Richtlinien bedürfen der Bestätigung des Bundesministers für Wirtschaft, Familie und Jugend.
-(3) Die Vergabe der Beihilfen hat im übertragenen Wirkungsbereich der Landeskammern der gewerblichen Wirtschaft durch die Lehrlingsstellen im Namen und auf Rechnung des Bundes zu erfolgen.
+- 7. Förderung des gleichmäßigen Zugangs von jungen Frauen und jungen Männern zu den verschiedenen Lehrberufen,
+- 8. Förderung von Beratungs-, Betreuungs- und Unterstützungsleistungen zur Erhöhung der Chancen auf eine erfolgreiche Berufsausbildung und auch zur Anhebung der Ausbildungsbeteiligung insbesondere in Bereichen mit wenigen Ausbildungsbetrieben oder Lehrlingen.
+(2) Die näheren Bestimmungen über Art, Höhe, Dauer, Gewährung und Rückforderbarkeit der Beihilfen gemäß Abs. 1, ausgenommen für Zwecke gemäß Z 8, werden durch Richtlinien des Förderausschusses (§ 31b), die der Bestätigung des Bundesministers für Wirtschaft, Familie und Jugend bedürfen, festgelegt. Die näheren Bestimmungen über Art, Höhe, Dauer, Gewährung und Rückforderbarkeit der Beihilfen sowie für die ergänzenden Unterstützungsstrukturen für Zwecke gemäß Abs. 1 Z 8 werden durch Richtlinien des Bundesministers für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz (§ 31c) festgelegt.
+(3) Die Vergabe der Beihilfen an Lehrberechtigte hat im übertragenen Wirkungsbereich der Landeskammern der gewerblichen Wirtschaft durch die Lehrlingsstellen im Namen und auf Rechnung des Bundes zu erfolgen. Die Vergabe der Beihilfen und die Administration und Organisation der ergänzenden Unterstützungsstrukturen, u.a. die Beauftragung geeigneter Einrichtungen, gemäß Abs. 1 Z 8 hat, soweit nicht ausnahmsweise in den Richtlinien gemäß § 31c anderes vorgesehen ist, im übertragenen Wirkungsbereich der Landeskammern der gewerblichen Wirtschaft durch die Lehrlingsstellen im Namen und auf Rechnung des Bundes zu erfolgen.
 (4) Die Gewährung der Beihilfen erfolgt auf Antrag des Lehrberechtigten. Auf Beihilfen besteht kein Rechtsanspruch. Der Lehrberechtigte hat der Lehrlingsstelle die zur Beurteilung der Voraussetzungen für die Gewährung der Beihilfe erforderlichen Unterlagen und Dokumente vorzulegen. Der Lehrberechtigte hat der Lehrlingsstelle Einsicht in die betriebsbezogenen Unterlagen und Zugang zu den betrieblichen Einrichtungen zu gewähren, soweit dies für die Beurteilung der Voraussetzungen erforderlich ist.
 (5) Die Lehrlingsstellen haben der jeweils zuständigen Arbeiterkammer vor der Gewährung von in den Richtlinien bestimmten Beihilfen, bei denen ein Ermessensspielraum zur Beurteilung des Vorliegens der Voraussetzungen besteht, Gelegenheit zur Stellungnahme zu geben. Zu diesem Zweck hat die Lehrlingsstelle der Arbeiterkammer die für die Entscheidung maßgeblichen Angaben zu übermitteln. Spricht sich die Arbeiterkammer binnen vierzehn Tagen gegen die Gewährung der Beihilfe aus, ist der Landes-Berufsausbildungsbeirat anzuhören. Der Landes-Berufsausbildungsbeirat entscheidet über seine Stellungnahme mit einfacher Mehrheit.
 (6) Die Lehrlingsstellen haben die Vergabe der Beihilfen zu dokumentieren und den Landes-Berufsausbildungsbeiräten mindestens halbjährlich über die wichtigsten Umstände zu berichten. Den Kammern für Arbeiter und Angestellte sowie dem Bundesminister für Wirtschaft, Familie und Jugend ist die stichprobenartige und anlassfallbezogene Einsichtnahme in die Dokumentation zum Zwecke der Kontrolle der rechtmäßigen und zweckmäßigen Mittelverwendung bzw. der Wahrnehmung der Aufsicht nach § 19d zu gewähren. Die Dokumentation hat die für jeden Beihilfenfall maßgeblichen Sachverhaltsangaben samt den zugehörigen Nachweisen zu enthalten.
 (7) Die Wirtschaftskammern können sich zur Vorbereitung und Durchführung der Entscheidungen der Lehrlingsstellen einer eigenen Gesellschaft oder sonstiger geeigneter Einrichtungen als Dienstleister bedienen, soweit dem die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nicht entgegenstehen. Dadurch dürfen schutzwürdige Interessen Dritter im Sinne des § 1 Abs. 1 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, nicht verletzt werden.
-(8) Den Wirtschaftskammern ist der durch die Schaffung und Aufrechterhaltung der Voraussetzungen für die Vergabe der Beihilfen, durch die Vergabe der Beihilfen und durch die Erfüllung der Informations- und Dokumentationspflichten entstehende unvermeidliche Personal- und Sachaufwand vom Bund aus den vom Insolvenz-Entgelt-Fonds gemäß § 13e IESG zur Verfügung gestellten Mitteln zu ersetzen. Der Einsatz dieser Mittel unterliegt der nachprüfenden Kontrolle durch den Bundesminister für Wirtschaft, Familie und Jugend.
+(8) Den Wirtschaftskammern ist der durch die Schaffung und Aufrechterhaltung der Voraussetzungen für die Vergabe der Beihilfen sowie der ergänzenden Unterstützungsstrukturen, durch die Vergabe der Beihilfen und durch die Erfüllung der Informations- und Dokumentationspflichten entstehende unvermeidliche Personal- und Sachaufwand vom Bund aus den vom Insolvenz-Entgelt-Fonds gemäß § 13e IESG zur Verfügung gestellten Mitteln zu ersetzen. Der Einsatz dieser Mittel unterliegt der nachprüfenden Kontrolle durch den Bundesminister für Wirtschaft, Familie und Jugend, hinsichtlich der Mittel für Zwecke gemäß Abs. 1 Z 8 im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 19d
-<!-- {"label":"§ 19d","id":"NOR40118832","since":"2010-06-16","amended_by":"BGBl. I Nr. 40/2010"} -->
+<!-- {"label":"§ 19d","id":"NOR40134473","since":"2012-01-01","amended_by":"BGBl. I Nr. 148/2011"} -->
 
-**Aufsicht des Bundesministers für Wirtschaft und Arbeit**
+**Aufsicht**
 § 19d. (1) Soweit die Lehrlingsstellen Beihilfen gemäß § 19c vergeben, unterstehen sie der Aufsicht des Bundesministers für Wirtschaft, Familie und Jugend und, soweit dies für die gesetzes- und richtlinienkonforme Erfüllung der Aufgaben erforderlich ist, auch dem Weisungsrecht des Bundesministers für Wirtschaft und Arbeit.
 (2) Die Lehrlingsstellen sind verpflichtet, dem Bundesminister für Wirtschaft, Familie und Jugend sowie dem gemäß § 31b eingerichteten Förderausschuss auf Verlangen alle für die Wahrnehmung der Aufsicht erforderlichen Auskünfte zu geben und die erforderlichen Unterlagen zur Verfügung zu stellen.
 (3) Bei der Ausübung der Aufsicht sind die Gesetzmäßigkeit und die Einhaltung der nach diesem Gesetz ergangenen Vorschriften zu prüfen.
+(4) Soweit Beihilfen oder ergänzende Unterstützungsstrukturen gemäß § 19c Abs. 1 Z 8 betroffen sind, stehen die Befugnisse gemäß Abs. 1 dem Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zu; die Verpflichtungen der Lehrlingsstellen gemäß Abs. 2 bestehen in diesen Fällen auch gegenüber dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 19e
-<!-- {"label":"§ 19e","id":"NOR40118833","since":"2010-06-16","amended_by":"BGBl. I Nr. 40/2010"} -->
+<!-- {"label":"§ 19e","id":"NOR40134474","since":"2012-01-01","amended_by":"BGBl. I Nr. 148/2011"} -->
 
 **Prüfung der Zweckmäßigkeit und Wirkung der Beihilfen**
-§ 19e. Der Bundesminister für Wirtschaft, Familie und Jugend hat die Zweckmäßigkeit und Wirkung der vom Förderausschuss gemäß § 19c festgelegten Beihilfen zu prüfen. Er kann sich dabei erforderlichenfalls geeigneter externer Einrichtungen als Dienstleister bedienen. Dadurch dürfen schutzwürdige Interessen Dritter im Sinne des § 1 Abs. 1 DSG 2000 nicht verletzt werden.
+§ 19e. (1) Der Bundesminister für Wirtschaft, Familie und Jugend hat die Zweckmäßigkeit und Wirkung der vom Förderausschuss gemäß § 19c festgelegten Beihilfen zu prüfen. Er kann sich dabei erforderlichenfalls geeigneter externer Einrichtungen als Dienstleister bedienen. Dadurch dürfen schutzwürdige Interessen Dritter im Sinne des § 1 Abs. 1 DSG 2000 nicht verletzt werden.
+(2) Die Prüfung der Zweckmäßigkeit und Wirkung von Beihilfen oder ergänzenden Unterstützungsstrukturen gemäß § 19c Abs. 1 Z 8 obliegt dem Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 19f
 <!-- {"label":"§ 19f","id":"NOR40099536","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
@@ -479,7 +482,7 @@ im Falle eines Lehrberufes, der gemäß § 5 Abs. 3a und § 8 Abs. 4 als modular
 § 19f. Alle Behörden und Ämter, die Träger der Sozialversicherung sowie die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sind verpflichtet, die Lehrlingsstellen in der Erfüllung ihrer Aufgaben zu unterstützen. Die Träger der Sozialversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, zum Zweck der Beurteilung der Voraussetzungen für die Vergabe von Beihilfen gemäß § 19c auf automationsunterstütztem Weg gespeicherte Daten (§ 31 Abs. 4 Z 3 lit. b ASVG) über die Versicherungszeiten der Lehrlinge und die Beiträge, mit denen sie versichert waren, an die Lehrlingsstellen zu übermitteln, soweit diese Daten eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
 
 ## § 19g
-<!-- {"label":"§ 19g","id":"NOR40118834","since":"2010-06-16","amended_by":"BGBl. I Nr. 40/2010"} -->
+<!-- {"label":"§ 19g","id":"NOR40134475","since":"2012-01-01","amended_by":"BGBl. I Nr. 148/2011"} -->
 
 **Datenverarbeitung**
 § 19g. (1) Die Lehrlingsstellen und das Bundesministerium für Wirtschaft, Familie und Jugend sind zur Verarbeitung nachstehender Daten ermächtigt, soweit deren Verwendung für die Erfüllung der Aufgaben eine wesentliche Voraussetzung ist. Die in Frage kommenden Datenarten sind:
@@ -526,6 +529,7 @@ im Falle eines Lehrberufes, der gemäß § 5 Abs. 3a und § 8 Abs. 4 als modular
   - c) Beihilfenzeitraum (Beginn und Ende).
 (2) Die von den Lehrlingsstellen oder vom Bundesministerium für Wirtschaft, Familie und Jugend verarbeiteten Daten gemäß Abs. 1 dürfen an Behörden, Gerichte, Träger der Sozialversicherung, die Arbeiterkammern, die Wirtschaftskammern, das Arbeitsmarktservice und die Bundesanstalt Statistik Österreich im Wege der automationsunterstützten Datenverarbeitung übermittelt werden, soweit die entsprechenden Daten für die Vollziehung der jeweiligen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden. Die Behörden, Gerichte, Träger der Sozialversicherung, die Arbeiterkammern, die Wirtschaftskammern und das Arbeitsmarktservice dürfen von ihnen verarbeitete Daten gemäß Abs. 1 an die Lehrlingsstellen und an das Bundesministerium für Wirtschaft, Familie und Jugend im Wege der automationsunterstützten Datenverarbeitung übermitteln, soweit diese Daten für die Vollziehung der den Lehrlingsstellen und dem Bundesministerium für Wirtschaft, Familie und Jugend gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
 (3) Die Lehrlingsstellen und das Bundesministerium für Wirtschaft, Familie und Jugend dürfen die von ihnen verarbeiteten Daten gemäß Abs. 1 an beauftragte Dienstleister im Wege der automationsunterstützten Datenverarbeitung überlassen, soweit die entsprechenden Daten eine unabdingbare Voraussetzung für die Erfüllung der übertragenen Aufgaben bilden. Eine derartige Aufgabe kann auch die Erfüllung eines vergebenen Forschungsauftrages zur Beurteilung der Zweckmäßigkeit und Wirkung der Beihilfen an Lehrberechtigte sein.
+(4) Die dem Bundesministerium für Wirtschaft, Familie und Jugend gemäß Abs. 1 bis 3 eingeräumten Ermächtigungen gelten auch für das Bundesministerium für Arbeit, Soziales und Konsumentenschutz, soweit Aufgaben nach diesem Bundesgesetz dem Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zukommen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40118835","since":"2010-07-01","amended_by":"BGBl. I Nr. 40/2010"} -->
@@ -584,7 +588,7 @@ im Falle eines Lehrberufes, der gemäß § 5 Abs. 3a und § 8 Abs. 4 als modular
 (3) Der Prüfungskandidat hat vor Antritt zur Prüfung eine Prüfungsgebühr für die Mitglieder der Kommission in der Höhe der gemäß § 11 Abs. 1 des Berufsreifeprüfungsgesetzes vorgesehenen Prüfungstaxe zu entrichten. Diese Prüfungsgebühr ersetzt nicht die Prüfungsgebühr gemäß § 21 Abs. 4.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40118836","since":"2010-06-16","amended_by":"BGBl. I Nr. 40/2010"} -->
+<!-- {"label":"§ 23","id":"NOR40134476","since":"2012-01-01","amended_by":"BGBl. I Nr. 148/2011"} -->
 
 **Zulassung zur Lehrabschlußprüfung**
 § 23. (1) Zur Lehrabschlußprüfung im erlernten oder in einem verwandten Lehrberuf sind unter der Voraussetzung, daß die im Abs. 3 geforderten Nachweise erbracht werden, zuzulassen:
@@ -609,6 +613,7 @@ Der von der Lehrlingsstelle festzusetzende Prüfungstermin darf nicht vor dem Ze
 (9) Die Lehrlingsstelle hat Prüfungswerber, die eine Schule mit einer zusätzlichen systematischen Ausbildung in einem Lehrberuf besuchen, am Ende der 12. Schulstufe zur Lehrabschlussprüfung zuzulassen, wenn auf Grund der vermittelten fachlichen Ausbildung eine erfolgreiche Ablegung der Lehrabschlussprüfung erwartet werden kann. Der Antrag auf Zulassung zur Lehrabschlussprüfung kann bereits ein halbes Jahr vor dem Ende dieser Schulstufe beantragt werden und ist nach Wahl des Prüfungswerbers entweder bei der nach dem Schulstandort oder der nach seinem Wohnort örtlich zuständigen Lehrlingsstelle zu stellen. Bei erfolgreicher Absolvierung der
 12. Schulstufe der betreffenden Schule entfällt bei der Lehrabschlussprüfung die theoretische Prüfung. Davon unberührt bleibt die Bestimmung des § 27 Abs. 4.
 (10) Hinsichtlich Prüfungswerbern gemäß Abs. 5 und 6 kann die Lehrlingsstelle auf Antrag festlegen, dass bei der Lehrabschlussprüfung die theoretische Prüfung teilweise oder zur Gänze entfällt, wenn dies aufgrund des vom Prüfungswerber glaubhaft gemachten Qualifikationserwerbs - allenfalls auch im Zusammenhang mit der erfolgreichen Absolvierung eines Vorbereitungskurses gemäß § 23 Abs. 7 - und im Hinblick auf den im § 21 Abs. 1 festgelegten Zweck der Lehrabschlussprüfung sachlich vertretbar ist.
+(11) Bei Absolvierung von Bildungsmaßnamen im Rahmen von Projekten zur Höherqualifizierung, die vom Landes-Berufsausbildungsbeirat hinsichtlich ihrer Eignung zur Heranführung der Teilnehmerinnen und Teilnehmer an die Lehrabschlussprüfung positiv beschlossen wurden, kann die Lehrlingsstelle festlegen, dass die praktische Prüfung der Lehrabschlussprüfung gemäß Abs. 5 lit. a in zwei Teilen abgelegt werden kann. In diesem Fall besteht der erste Teil aus einer Feststellung der erworbenen Qualifikationen durch die Lehrlingsstelle unter Beiziehung eines gemäß § 22 nominierten Kommissionsmitglieds. Im zweiten Teil hat der Prüfungskandidat vor der Prüfungskommission die noch fehlenden Qualifikationen nachzuweisen. Insgesamt sind alle Teile der praktischen Prüfung abzudecken. Für den Antritt zur praktischen Prüfung in dieser Form ist die Vollendung des 22. Lebensjahres des Prüfungskandidaten Voraussetzung.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40118863","since":"2010-07-01","amended_by":"BGBl. I Nr. 40/2010"} -->
@@ -889,10 +894,10 @@ Bei der Erstattung von Vorschlägen und der Abgabe von Stellungnahmen hat der Be
 (10) Die Mitglieder (Ersatzmitglieder) des Landes-Berufsausbildungsbeirates versehen ihr Amt auf Grund einer öffentlichen Verpflichtung als ein Ehrenamt; sie und die sonst bei den Sitzungen des Beirates Anwesenden sind verpflichtet, über den Verlauf der Beratungen des Beirates Verschwiegenheit zu bewahren. Die Mitglieder und die Ersatzmitglieder des Beiraten haben das Recht, der Durchführung von Lehrabschlußprüfungen, Ausbilderprüfungen und Ausbilderkursen und allfälligen Teilprüfungen jederzeit beizuwohnen.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40118854","since":"2010-06-16","amended_by":"BGBl. I Nr. 40/2010"} -->
+<!-- {"label":"§ 31b","id":"NOR40134477","since":"2012-01-01","amended_by":"BGBl. I Nr. 148/2011"} -->
 
 **Förderausschuss**
-§ 31b. (1) Beim Bundes-Berufsausbildungsbeirat wird ein Ausschuss eingerichtet. Dieser hat Richtlinien betreffend Beihilfen für die betriebliche Ausbildung von Lehrlingen gemäß § 19c festzulegen.
+§ 31b. (1) Beim Bundes-Berufsausbildungsbeirat wird ein Ausschuss eingerichtet. Dieser hat Richtlinien betreffend Beihilfen für die betriebliche Ausbildung von Lehrlingen gemäß § 19c Abs. 1, ausgenommen für Zwecke gemäß Z 8, festzulegen.
 (2) Der Ausschuss setzt sich aus insgesamt neun Mitgliedern zusammen. Die Mitglieder werden vom Bundesminister für Wirtschaft, Familie und Jugend bestellt, davon drei Mitglieder auf Vorschlag der Wirtschaftskammer Österreich und drei Mitglieder auf Vorschlag der Bundesarbeitskammer. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (3) Der Ausschuss wählt einen Vorsitzenden sowie zwei Stellvertreter. Die Funktionen des Vorsitzenden und der beiden Stellvertreter sind auf die vom Bundesminister für Wirtschaft, Familie und Jugend ohne Vorschlag bestellten sowie auf die von der Wirtschaftskammer Österreich und von der Bundesarbeitskammer vorgeschlagenen Mitglieder so aufzuteilen, dass je eine Funktion auf eine der drei genannten Gruppen von Mitgliedern entfällt.
 (4) Die Funktionsperiode der Mitglieder (Ersatzmitglieder) beträgt vier Jahre. Die Wiederbestellung ist zulässig.
@@ -900,6 +905,13 @@ Bei der Erstattung von Vorschlägen und der Abgabe von Stellungnahmen hat der Be
 (6) Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf der Zeit, für die es bestellt ist, aus, so ist für den Rest der Funktionsperiode ein neues Mitglied (Ersatzmitglied) zu bestellen.
 (7) Die Mitglieder (Ersatzmitglieder) sind zur gewissenhaften und unparteiischen Ausübung ihrer Funktion und zur Verschwiegenheit über ihnen in Ausübung ihrer Funktion bekannt gewordene personenbezogene Daten verpflichtet. Der Bundesminister für Wirtschaft, Familie und Jugend hat die Bestellung eines Mitgliedes (Ersatzmitgliedes) zu widerrufen, wenn ein wichtiger Grund, insbesondere bei grober Pflichtverletzung oder dauernder Unfähigkeit zur Ausübung der Funktion, vorliegt.
 (8) Die näheren Bestimmungen über das einzuhaltende Verfahren sind in einer vom Ausschuss zu erlassenden Geschäftsordnung zu regeln. Die Geschäftsordnung bedarf der Bestätigung des Bundesministers für Wirtschaft und Arbeit. Soweit die Geschäftsordnung nicht anderes vorsieht, obliegt die Einberufung und Leitung der Sitzungen des Ausschusses dem Vorsitzenden, ist die Beschlussfähigkeit des Ausschusses bei Anwesenheit von mindestens sieben Mitgliedern gegeben und bedürfen Beschlüsse einer qualifizierten Mehrheit der abgegebenen Stimmen von zwei Dritteln und einer Stimme. Bis zur Wahl des Vorsitzenden obliegt die Einberufung und Leitung der Sitzungen des Ausschusses einem vom Bundesminister für Wirtschaft, Familie und Jugend bestimmten Mitglied. Die Geschäftsordnung kann die Beiziehung von Experten mit beratender Stimme vorsehen.
+
+## § 31c
+<!-- {"label":"§ 31c","id":"NOR40134480","since":"2012-01-01","amended_by":"BGBl. I Nr. 148/2011"} -->
+
+**Richtlinien des Bundesministers für Wirtschaft, Familie und Jugend**
+§ 31c. (1) Der Bundesminister für Wirtschaft, Familie und Jugend hat im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz Richtlinien für Beihilfen und ergänzende Unterstützungsstrukturen zum Zweck der Förderung von Beratungs,- Betreuungs- und Unterstützungsleistungen zur Erhöhung der Chancen auf eine erfolgreiche Berufsausbildung und auch zur Anhebung der Ausbildungsbeteiligung insbesondere in Bereichen mit wenigen Ausbildungsbetrieben oder Lehrlingen (§ 19c Abs. 1 Z 8) zu erlassen. Der Förderausschuss gemäß § 31b sowie die Wirtschaftskammer Österreich und die Bundesarbeitskammer sind berechtigt, Vorschläge für entsprechende Richtlinien zu erstatten.
+(2) Die Richtlinien gemäß Abs. 1 sollen insbesondere auch die Bereitstellung von Mitteln für den Auf- und Ausbau geeigneter Beratungs,- Betreuungs- und Unterstützungsstrukturen vorsehen. Die Richtlinien können auch die unmittelbare Vergabe von Aufträgen an geeignete Einrichtungen vorsehen, soweit diese zur Zielerreichung zweckmäßiger ist. Die Richtlinien haben darauf zu achten, dass eine entsprechende Bedeckung aus den vom Insolvenz-Entgelt-Fonds gemäß § 13e IESG zur Verfügung gestellten Mitteln gegeben ist.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40023572","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
@@ -975,10 +987,10 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 § 34a. Für den Bereich der beruflichen Qualifikationen, des Arbeitsrechtes einschließlich der Kollektivverträge sowie des Sozialversicherungsrechtes gilt das Prüfungszeugnis, mit dem der erfolgreiche Abschluß einer mindestens dreijährigen berufsbildenden mittleren Schule, einer mindestens dreijährigen land- und forstwirtschaftlichen Fachschule, einer berufsbildenden höheren Schule oder deren Sonderformen einschließlich der Schulversuche nachgewiesen wird, zumindest als Nachweis einer mit einer facheinschlägigen Lehrabschlußprüfung abgeschlossenen beruflichen Ausbildung.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40118857","since":"2010-06-16","amended_by":"BGBl. I Nr. 40/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40134478","since":"2012-01-01","amended_by":"BGBl. I Nr. 148/2011"} -->
 
 **Vollziehung**
-§ 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend betraut.
+§ 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend, hinsichtlich der §§ 19c Abs. 1 Z 8, Abs. 2 und Abs. 8, 19d Abs. 4, 19e Abs. 2, 19g Abs. 4 und 31c im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, betraut.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40134479","since":"2011-12-30","amended_by":"BGBl. I Nr. 148/2011"} -->
