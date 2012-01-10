@@ -77,10 +77,10 @@ zu melden. Gleichzeitig hat der Meldepflichtige in den Fällen der Z 1 und 2 die
 (6) Im Falle einer Abwesenheit der in Abs. 1 genannten Personen trifft die jeweilige Meldepflicht denjenigen/diejenige, der/die mit der Ausübung der jeweiligen Funktion betraut ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40099343","since":"2008-07-01","amended_by":"BGBl. II Nr. 219/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40135295","since":"2012-01-10","amended_by":"BGBl. II Nr. 6/2012"} -->
 
 **Jahresmeldungen ernster unerwünschter Reaktionen und Fehltransfusionen**
-§ 4. Die Meldepflichtigen gemäß § 3 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle ernsten unerwünschten Reaktionen gemäß § 2 Abs. 3 und über alle Fehltransfusionen des vorangegangenen Jahres in ihrem Bereich zu übermitteln.
+§ 4. Die Meldepflichtigen gemäß § 3 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle ernsten unerwünschten Reaktionen gemäß § 2 Abs. 3 und über alle Fehltransfusionen des vorangegangenen Jahres in ihrem Bereich zu übermitteln. Das Bundesamt für Sicherheit im Gesundheitswesen hat jährlich bis spätestens 1. September einen zusammenfassenden Bericht aller gemeldeten ernsten unerwünschten Reaktionen gemäß § 2 Abs. 3 und aller Fehltransfusionen des vorangegangenen Jahres auf seiner Website zu veröffentlichen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40099344","since":"2008-07-01","amended_by":"BGBl. II Nr. 219/2008"} -->
@@ -97,10 +97,10 @@ zu melden. Gleichzeitig hat der Meldepflichtige in den Fällen der Z 1 und 2 die
 (6) Im Falle einer Abwesenheit der in Abs. 1 genannten Personen trifft die jeweilige Meldepflicht denjenigen/diejenige, der/die mit der Ausübung der jeweiligen Funktion betraut ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40099345","since":"2008-07-01","amended_by":"BGBl. II Nr. 219/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40135296","since":"2012-01-10","amended_by":"BGBl. II Nr. 6/2012"} -->
 
 **Jahresmeldungen ernster Zwischenfälle**
-§ 6. Die Meldepflichtigen gemäß § 5 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle in ihrem Bereich im vorangegangenen Jahr aufgetretenen ernsten Zwischenfälle, die die Qualität oder Sicherheit von Blut und Blutbestandteilen beeinträchtigt haben, zu übermitteln. Das Bundesamt für Sicherheit im Gesundheitswesen hat einen zusammenfassenden Bericht aller gemeldeten ernsten Zwischenfälle auf ihrer Website zu veröffentlichen.
+§ 6. Die Meldepflichtigen gemäß § 5 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle in ihrem Bereich im vorangegangenen Jahr aufgetretenen ernsten Zwischenfälle, die die Qualität oder Sicherheit von Blut und Blutbestandteilen beeinträchtigt haben, zu übermitteln. Das Bundesamt für Sicherheit im Gesundheitswesen hat jährlich bis spätestens 1. September einen zusammenfassenden Bericht aller gemeldeten ernsten Zwischenfälle des vorangegangenen Jahres auf seiner Website zu veröffentlichen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40099346","since":"2008-07-01","amended_by":"BGBl. II Nr. 219/2008"} -->
@@ -108,6 +108,20 @@ zu melden. Gleichzeitig hat der Meldepflichtige in den Fällen der Z 1 und 2 die
 **Form der Meldungen**
 § 7. (1) Meldungen gemäß dieser Verordnung haben mittels Meldeformularen zu erfolgen, die auf der Website des Bundesamtes für Sicherheit im Gesundheitswesen veröffentlicht sind.
 (2) In den Meldeformularen gemäß Abs. 1 dürfen personenbezogene Daten nicht enthalten sein. Dies gilt nicht für Angaben über meldende Personen oder Institutionen.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40135297","since":"2012-01-10","amended_by":"BGBl. II Nr. 6/2012"} -->
+
+**Tätigkeitsbericht der Blutspendeeinrichtung**
+§ 7a. Jede Blutspendeeinrichtung ist verpflichtet, dem Bundesamt für Sicherheit im Gesundheitswesen bis spätestens 30. April des Folgejahres einen Jahresbericht über die Gewinnung und Verteilung von Blut und Blutbestandteilen an Krankenanstalten, Krankenhausblutdepots und Betriebe, die Arzneimittel herstellen, kontrollieren oder in Verkehr bringen, vorzulegen. Der jährliche Bericht hat insbesondere folgende Angaben zu enthalten:
+- 1. die Gesamtzahl der Spender von Blut und Blutbestandteilen,
+- 2. die Gesamtzahl der Spenden,
+- 3. eine Liste der belieferten Krankenhausblutdepots und Krankenanstalten,
+- 4. die Gesamtzahl der nicht verwendeten Spenden,
+- 5. die Anzahl jeder hergestellten und verteilten Blutbestandteile,
+- 6. Inzidenz und Prävalenz von durch Transfusionen übertragbaren Infektionsmarkern in Blut oder Blutbestandteilen,
+- 7. die Anzahl von Produktrückrufen und
+- 8. die Anzahl der gemeldeten ernsten Zwischenfälle und unerwünschten Reaktionen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40088546","since":"2007-07-04"} -->
