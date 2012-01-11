@@ -27,14 +27,14 @@ language_status: "official"
 § 2. Zentrale Verbindungsstelle nach Art. 3 lit. d der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz ist die Bundesministerin für soziale Sicherheit, Generationen und Konsumentenschutz.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40132537","since":"2011-11-22","amended_by":"BGBl. I Nr. 102/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40135077","since":"2012-01-11","amended_by":"BGBl. I Nr. 2/2012"} -->
 
 **Zuständige Behörden**
 § 3. (1) Zuständige Behörden nach Art. 3 lit. c der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz sind
 - 1. der Bundeskartellanwalt für die Vorschriften zur Umsetzung der im Anhang unter Z 1 angeführten Richtlinien,
 - 2. der Bundesminister für Verkehr, Innovation und Technologie für die im Anhang unter Z 2 angeführte Verordnung und die zu deren Ausführung ergangenen Vorschriften,
 - 3. die Bundeswettbewerbsbehörde für die Vorschriften zur Umsetzung der im Anhang unter Z 3 angeführten Richtlinien,
-- 4. die Kommunikationsbehörde Austria („KommAustria“) und der Bundeskommunikationssenat für die Vorschriften zur Umsetzung der im Anhang unter Z 4 angeführten Richtlinie und
+- 4. die Kommunikationsbehörde Austria („KommAustria“) für die Vorschriften zur Umsetzung der im Anhang unter Z 4 angeführten Richtlinie und
 - 5. das Bundesamt für Sicherheit im Gesundheitswesen für die Vorschriften zur Umsetzung der im Anhang unter Z 5 angeführten Richtlinie.
 - 6. Die in § 113 Abs. 2 des Telekommunikationsgesetzes 2003 – TKG 2003, BGBl. I Nr. 70/2003, genannten Fernmeldebüros für die Vorschrift zur Umsetzung der im Anhang unter Z 6 angeführten Richtlinie, wobei die Zuständigkeitsbestimmung des § 113 Abs. 3 TKG 2003 sinngemäß anzuwenden ist.
 (2) Wenn für einen vermuteten innergemeinschaftlichen Verstoß im Sinn des Art. 3 lit. b der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz nach Abs. 1 mehrere Behörden zuständig sind, haben diese einander über ihre Tätigkeit zu unterrichten und ihre weitere Vorgangsweise abzustimmen.
@@ -145,16 +145,16 @@ language_status: "official"
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40132539","since":"2011-11-22","amended_by":"BGBl. I Nr. 102/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40135078","since":"2012-01-11","amended_by":"BGBl. I Nr. 2/2012"} -->
 
 **Anhang**
 Richtlinien und Verordnungen nach § 3:
 1.
 - a) Richtlinie 85/577/EWG betreffend den Verbraucherschutz im Falle von außerhalb von Geschäftsräumen geschlossenen Verträgen, ABl. Nr. L 372 vom 31. Dezember 1985, S. 31;
-- b) Richtlinie 87/102/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über den Verbraucherkredit, ABl. Nr. L 42 vom 12. Februar 1987, S. 48, zuletzt geändert durch die Richtlinie 98/7/EG, ABl. Nr. L 101 vom 1. April 1998, S. 17, soweit diese Richtlinie nicht die in Z 3 lit. b angeführten Bereiche betrifft;
+- b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai. 2008, S. 66, soweit diese Richtlinie nicht die in Z 3 lit. b angeführten Bereiche betrifft.
 - c) Richtlinie 90/314/EWG 1990 über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie nicht die in Z 3 lit. c angeführten Bereiche betrifft;
-- d) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21. April 1993, S. 29, geändert durch die Entscheidung 2002/995/EG der Kommission, ABl. Nr. L 353 vom 30. Dezember 2002, S. 1;
-- e) Richtlinie 94/47/EG zum Schutz der Erwerber im Hinblick auf bestimmte Aspekte von Verträgen über den Erwerb von Teilzeitnutzungsrechten an Immobilien, ABl. Nr. L 280 vom 29. Oktober 1994, S. 83;
+- d) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21. April 1993, S. 29;
+- e) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. L 33 vom 3. Februar 2009, S. 10;
 - f) Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S. 19, geändert durch die Richtlinie 2002/65/EG, ABl. Nr. L 271 vom 9. Oktober 2002, S. 16;
 - g) Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S. 12;
 - h) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt („Richtlinie über den elektronischen Geschäftsverkehr“), ABl. Nr. L 178 vom 17. Juli 2000, S. 1;
@@ -162,14 +162,14 @@ Richtlinien und Verordnungen nach § 3:
 2.
 Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Falle der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen, ABl. Nr. L 46 vom 17. Februar 2004, S. 1.
 3.
-- a) Richtlinie 84/450/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über irreführende Werbung, ABl. Nr. L 250 vom 19. September 1984, S. 17, zuletzt geändert durch die Richtlinie 97/55/EG, ABl. Nr. L 290 vom 23. Oktober 1997, S. 18;
-- b) Richtlinie 87/102/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über den Verbraucherkredit, ABl. Nr. L 42 vom 12. Februar 1987, S. 48, zuletzt geändert durch die Richtlinie 98/7/EG, ABl. Nr. L 101 vom 1. April 1998, S. 17, soweit diese Richtlinie auch gewerberechtliche Bestimmungen über Leasingverträge und Abzahlungsgeschäfte betrifft;
+- a) Artikel 1, 2 Buchstabe c, 4, 5, 6, 7 und 8 der Richtlinie 2006/114/EG über irreführende und vergleichende Werbung, ABl. L 376 vom 27. Dezember 2006, S. 21;
+- b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai 2008, S. 66, soweit diese Richtlinie auch gewerberechtliche Bestimmungen über die Vermittlung von Personalkrediten und Finanzierungen betrifft.
 - c) Richtlinie 90/314/EWG über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
-- d) Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S. 18;
+- d) (Anm.: aufgehoben durch BGBl. I Nr. 2/2012)
 - e) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18. März 1998, S. 27;
 - f) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken im binnenmarktinternen Geschäftsverkehr zwischen Unternehmern und Verbrauchern und zur Änderung der Richtlinie 84/450/EWG des Rates, der Richtlinie 97/7/EG, 98/27/EG und 2002/65/EG des Europäischen Parlamentes und des Rates sowie der Verordnung Nr. (EG) 2006/2004 des Europäischen Parlamentes und des Rates (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11. Juni 2005, S. 22.
 **4.**
-Art. 10 – 21 der Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der Fernsehtätigkeit, ABl. Nr. L 298 vom 17. Oktober 1989, S. 23, zuletzt geändert durch die Richtlinie 97/36/EG, ABl. Nr. L 202 vom 30. Juli 1997, S. 60.
+Art. 9–11 und 19–26 Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. L 95 vom 15. April 2010, S. 1.
 **5.**
 Art. 86 – 100 der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel, ABl. Nr. L 311 vom 28. November 2001, S. 67, zuletzt geändert durch die Richtlinie 2004/27/EG, ABl. Nr. L 136 vom 30. April 2004, S. 34.
 **6.**
