@@ -13,14 +13,14 @@ language_status: "official"
 # Bgld. Veranstaltungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12007307","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
+<!-- {"label":"§ 1","id":"LBG40013046","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
 **§ 1**
 **Anwendungsbereich**
-(1) Öffentliche Veranstaltungen im Sinne dieses Gesetzes sind allgemein zugängliche, zum Vergnügen oder zur Erbauung der Teilnehmer bestimmte Darbietungen und Einrichtungen; hiezu gehören insbesondere Theatervorstellungen, Konzerte, Musikfestivals, Ausstellungen, Tierschauen, Schaustellungen, Belustigungen, Volksfeste, Weinkosten, sportliche Wettkämpfe und Vorführungen, sowie die Aufstellung und der Betrieb von jenen Spielapparaten, die der Gesetzgebungskompetenz des Landes unterliegen.
-(2) Eine Veranstaltung ist auch dann als öffetnlich anzusehen, wenn sie von einem Verein oder einer sonstigen Personenvereinigung abgehalten wird, wobei die Mitgliedschaft lediglich durch die Teilnahme an der Veranstaltung, allenfalls verbunden mit der Leistung eines Beitrages an den Verein und dgl., erworben wird.
+(1) Öffentliche Veranstaltungen im Sinne dieses Gesetzes sind allgemein zugängliche, zum Vergnügen oder zur Erbauung der Teilnehmerinnen und der Teilnehmer bestimmte Darbietungen und Einrichtungen; hiezu gehören insbesondere Theatervorstellungen, Konzerte, Musikfestivals, Ausstellungen, Tierschauen, Schaustellungen, Belustigungen, Volksfeste, Weinkosten, sportliche Wettkämpfe und Vorführungen, sowie die Aufstellung und der Betrieb von jenen Spielautomaten, die der Gesetzgebungskompetenz des Landes unterliegen.
+(2) Eine Veranstaltung ist auch dann als öffentlich anzusehen, wenn sie von einem Verein oder einer sonstigen Personenvereinigung abgehalten wird, wobei die Mitgliedschaft lediglich durch die Teilnahme an der Veranstaltung, allenfalls verbunden mit der Leistung eines Beitrages an den Verein und dgl., erworben wird.
 (3) Öffentliche Veranstaltungen - im folgenden als Veranstaltungen bezeichnet - dürfen, soweit sich aus Abs. 4 nichts anderes ergibt, nur nach Maßgabe der Bestimmungen dieses Gesetzes abgehalten werden.
 (4) Von der Anwendung dieses Gesetzes sind ausgenommen:
 - 1. Veranstaltungen der Religionsausübung,
@@ -29,7 +29,7 @@ language_status: "official"
 - 4. Veranstaltungen von Volksbildungseinrichtungen,
 - 5. Veranstaltungen ortsüblichen Brauchtums,
 - 6. Veranstaltungen von Rundfunk- und Fernsehübertragungen sowie die Haltung von erlaubten Spielen nach den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung des Bundesgesetzes BGBl. I Nr. 116/1998, in einer genehmigten gastgewerblichen Betriebsanlage,
-- 7. der Betrieb von Musikautomaten,
+- 7. der Betrieb von Musikautomaten, Billardtischen, Fußballtischen, Kegel- und Bowlingbahnen und Automaten, die ihrer Art und Funktion nach ausschließlich der Unterhaltung von nicht schulpflichtigen Kindern dienen,
 - 8. Veranstaltungen mit Unterhaltungsmusik im Rahmen eines Gastgewerbebetriebes und auf Rechnung und Gefahr des Betriebsinhabers in der betriebseigenen gewerbebehördlich genehmigten gastgewerblichen Betriebsanlage,
 - 9. Veranstaltungen von dem Glücksspielmonopol des Bundes unterliegenden Glücksspielen,
 - 10. Veranstaltungen von Gebietskörperschaften im Rahmen der Hoheitsverwaltung und Veranstaltungen anderer Körperschaften des öffentlichen Rechtes im Rahmen ihres Wirkungsbereiches (z. B. Leistungsbewerbe der Feuerwehren und des Roten Kreuzes),
@@ -42,14 +42,14 @@ language_status: "official"
 - 17. alle nicht ausdrücklich aufgezählten Veranstaltungen, die in die ausschließliche Gesetzgebungskompetenz des Bundes fallen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12005134","since":"1994-02-01"} -->
+<!-- {"label":"§ 2","id":"LBG40013047","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **§ 2**
-**Veranstalter**
-Veranstalter im Sinne dieses Gesetzes ist jede natürliche oder juristische Person, Personengesellschaft des Handelsrechtes (offene Handelsgesellschaften und Kommanditgesellschaften) sowie jede eingetragene Erwerbsgesellschaft (offene Erwerbsgesellschaften und Kommandit-Erwerbsgesellschaften), die eine Veranstaltung abhält oder jeder, der öffentlich oder der Behörde gegenüber als Veranstalter auftritt. Im Zweifel hat als Veranstalter zu gelten, wer über die Veranstaltungsstätte verfügungsberechtigt ist.
+**Veranstalterin oder Veranstalter**
+Veranstalterin oder Veranstalter im Sinne dieses Gesetzes ist jede natürliche oder juristische Person oder eingetragene Personengesellschaft, die eine Veranstaltung abhält, oder öffentlich oder der Behörde gegenüber als Veranstalterin oder Veranstalter auftritt sowie jede Bewilligungsinhaberin von Glücksspielautomaten gemäß § 8b. Im Zweifel hat als Veranstalterin oder Veranstalter zu gelten, wer über die Veranstaltungsstätte, die Betriebsräumlichkeit mit Einzelaufstellung oder den Automatensalon verfügungsberechtigt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12005135","since":"1994-02-01"} -->
+<!-- {"label":"§ 3","id":"LBG40013048","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **II. Abschnitt**
 **Bestimmungen über die Bewilligung von Veranstaltungen**
@@ -61,7 +61,8 @@ Folgende Veranstaltungen dürfen nur auf Grund einer Bewilligung durchgeführt w
 - 3. Zirkusveranstaltungen,
 - 4. Tierschauen mit Raubtieren,
 - 5. Veranstaltungen, die im Umherziehen durchgeführt werden,
-- 6. Sonstige Veranstaltungen, deren Durchführung sich über den Bereich einer Gemeinde hinaus erstreckt.
+- 6. Sonstige Veranstaltungen, deren Durchführung sich über den Bereich einer Gemeinde hinaus erstreckt,
+- 7. Aufstellung sowie Betrieb von Glücksspielautomaten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12005136","since":"1994-02-01"} -->
@@ -75,15 +76,15 @@ Folgende Veranstaltungen dürfen nur auf Grund einer Bewilligung durchgeführt w
 (2) Bewilligungen werden für standortgebundene Veranstaltungen oder für Veranstaltungen im Umherziehen erteilt. Sie sind hinsichtlich ihrer Dauer, der Art der Veranstaltung, der Veranstaltungszeiten oder hinsichtlich des Personenkreises, vor dem die Veranstaltung stattfinden soll, zu beschränken, wenn dies zur Abwehr von Gefahren für die Sicherheit von Personen oder der Beeinträchtigung von Sachen, aus Gründen des Jugendschutzes, zur Vermeidung störender Auswirkungen auf die Umgebung oder aus veterinärpolizeilichen Rücksichten erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40012699","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
+<!-- {"label":"§ 5","id":"LBG40013049","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **§ 5**
-**Persönliche Voraussetzngen**
-(1) Die Bewilligung kann natürlichen oder juristischen Personen, Personengesellschaften des Handeslrechtes sowie eingetragenen Erwerbsgesellschaften erteilt werden.
+**Persönliche Voraussetzungen**
+(1) Die Bewilligung kann natürlichen oder juristischen Personen sowie eingetragenen Personengesellschaften erteilt werden.
 (2) Natürliche Personen müssen das 18. Lebensjahr vollendet haben, berechtigt sein, ihr Vermögen selbst zu verwalten, und verläßlich sein. Eine Person ist als verläßlich anzusehen, wenn Tatsachen die Annahme rechtfertigen, daß sie von der Bewilligung in einer den Bestimmungen dieses Gesetzes entsprechenden Weise Gebrauch machen wird. Als nicht verläßlich ist ein Bewilligungswerber insbesondere anzusehen,
-- 1. der von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt worden ist, wenn die Verurteilung weder getilgt ist, noch der Beschränkung der Auskunft aus dem Strafregister (§ 6 des Tilgungsgesetzes 1972, BGBl. Nr. 68, in der Fassung des Gesetzes BGBl. Nr. 762/1996) unterliegt. Dies gilt auch, wenn vergleichbare Tatbestände im Ausland verwirklicht wurden, oder
+- 1. wenn ein Ausschlussgrund nach § 13 Gewerbeordnung 1994 vorliegt oder
 - 2. der wenigstens dreimal wegen Übertretung von gewerbe-, veranstaltungs-, prostitutions-, jugendschutzrechtlicher oder sicherheitspolizeilicher Vorschriften, eines Landespolizeigesetzes oder wegen Übertretungen des Verbotsgesetzes, des Art. IX Abs. 1 Z 7 EGVG oder des Glückspielgesetzes bestraft worden ist.
-(3) Juristische Personen, Personengesellschaften des Handelsrechtes sowie eingetragenen Erwerbsgesellschaften darf die Bewilligung nur erteilt werden, wenn sie hiefür einen verantwortlichen Beauftragten bestellt haben, der den Erfordernissen des Abs. 2 entspricht.
+(3) Juristischen Personen oder eingetragenen Personengesellschaften darf die Bewilligung nur erteilt werden, wenn sie hiefür eine verantwortliche Person bestellt haben, die den Erfordernissen des Abs. 2 entspricht.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG12005137","since":"1994-02-01"} -->
@@ -97,11 +98,11 @@ Folgende Veranstaltungen dürfen nur auf Grund einer Bewilligung durchgeführt w
 (2) Ist im Hinblick auf die Art der Veranstaltung, die Besucheranzahl oder das Erfordernis besonderer Vorkehrungen mit einer Gefährdung der Sicherheit von Menschen oder Sachen zu rechnen, so hat die Behörde die Bewilligung von der Erfüllung bestimmter, zur Abwehr dieser Gefahren geeigneter Auflagen und vom Nachweis des Abschlusses einer ausreichenden Haftpflichtversicherung zur Deckung der nach der Art der Veranstaltung in Betracht kommenden Schäden in der erforderlichen Höhe abhängig zu machen. Reicht es nach der Art der Veranstaltung aus, so genügt es, in der Bewilligung die zur Abwehr der Gefahren erforderlichen Auflagen zu erteilen. Erweisen sich Maßnahmen zur Abwehr von Gefahren oder zur Deckung möglicher Schäden erst nach erteilter Bewilligung als notwendig, so sind diese unter Bestimmung einer angemessenen Frist anzuordnen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12005138","since":"1994-02-01"} -->
+<!-- {"label":"§ 7","id":"LBG40013050","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **§ 7**
 **Bewilligungsverfahren**
-(1) Das Ansuchen um Erteilung einer Bewilligung für Veranstaltungen gemäß § 3 hat zu enthalten:
+(1) Das Ansuchen um Erteilung einer Bewilligung für Veranstaltungen gemäß § 3 Z 1 bis 6 hat zu enthalten:
 - 1. die Bezeichnung der Veranstaltung,
 - 2. Name, Wohnsitz, Geburtsdatum und Staatsbürgerschaft des Veranstalters, wenn es sich um eine natürliche Person handelt,
 - 3. Bezeichnung und Sitz des Veranstalters, wenn es sich um eine juristische Person, Personengesellschaft des Handelsrechtes oder eingetragene Erwerbsgesellschaft handelt, sowie die Daten des verantwortlichen Beauftragten gemäß Z 2,
@@ -113,19 +114,321 @@ Folgende Veranstaltungen dürfen nur auf Grund einer Bewilligung durchgeführt w
 (3) Im örtlichen Wirkungsbereich einer Bundespolizeibehörde ist auch diese vor Erteilung einer Bewilligung zu hören.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12005139","since":"1994-02-01"} -->
+<!-- {"label":"§ 8","id":"LBG40013051","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **§ 8**
 **Entziehung der Bewilligung**
-Eine Bewilligung ist zu entziehen, wenn
+Eine Bewilligung für Veranstaltungen gemäß § 3 Z 1 bis 6 ist zu entziehen, wenn
 - 1. nachträglich Umstände eintreten, die die Erteilung der Bewilligung ausgeschlossen hätten, oder
 - 2. ein den Bestimmungen dieses Gesetzes widersprechender Mangel der Veranstaltungsstätte innerhalb einer von der Bewilligungsbehörde gesetzten angemessenen Frist nicht behoben wird, oder
 - 3. der Veranstalter oder sein verantwortlicher Beauftragter bereits dreimal wegen Übertretungen dieses Gesetzes bestraft worden ist.
 
-## § 9
-<!-- {"label":"§ 9","id":"LBG12005140","since":"1994-02-01"} -->
+## § 8a
+<!-- {"label":"§ 8a","id":"LBG40013052","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **III. Abschnitt**
+**Glücksspielautomaten und Automatensalons**
+**§ 8a**
+**Begriffsbestimmungen**
+Im Sinne dieses Landesgesetzes sind:
+- 1. Spielautomaten: Vorrichtungen, die zur Durchführung von Spielen bestimmt sind und durch den Einsatz einer vermögenswerten Leistung betrieben werden;
+- 2. Geschicklichkeitsautomaten: Spielautomaten,
+  - a) bei denen bei Erreichen eines bestimmten Spielerfolgs keine Gewinne ausbezahlt oder ausgefolgt werden,
+  - b) die nur der Erprobung der Geschicklichkeit dienen und
+  - c) bei denen der Spielerfolg nicht ausschließlich oder nicht vorwiegend vom Zufall abhängt,
+Freispiele, die beim Betrieb solcher Geschicklichkeitsautomaten erzielt werden, gelten nicht als Gewinn;
+- 3. Glücksspiel: Spiel, bei dem die Entscheidung über das Spielergebnis ausschließlich oder vorwiegend vom Zufall abhängt;
+- 4. Ausspielung: Glückspiel, das eine Unternehmerin oder ein Unternehmer veranstaltet, organisiert, anbietet oder zugänglich macht, bei dem eine vermögenswerte Leistung in Zusammenhang mit der Teilnahme am Glücksspiel erbracht (Einsatz) und eine vermögenswerte Leistung in Aussicht gestellt (Gewinn) wird, sofern es sich nicht um eine Warenausspielung gemäß § 4 Abs. 3 des Glücksspielgesetzes handelt;
+- 5. Ausspielung mit Glücksspielautomaten: die Entscheidung über das Spielergebnis erfolgt nicht zentralseitig, sondern durch eine mechanische oder elektronische Vorrichtung im Glücksspielautomaten selbst;
+- 6. Automatensalon: ortsfeste öffentlich zugängliche Betriebsstätte mit mindestens 10 und höchstens 20 bewilligten Glücksspielautomaten;
+- 7. Vertragspartnerin oder Vertragspartner: Person, in deren Betriebsräumlichkeiten eine Einzelaufstellung von Glücksspielautomaten erfolgt;
+- 8. Betriebsräumlichkeiten: Räumlichkeiten, für die eine aufrechte Betriebsanlagengenehmigung für die Ausübung der Gastgewerbeberechtigung vorliegt;
+- 9. Einzelaufstellung: Aufstellung und der Betrieb von bis zu drei Glücksspielautomaten in derselben Betriebsräumlichkeit.
+
+## § 8b
+<!-- {"label":"§ 8b","id":"LBG40013053","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8b**
+**Ausspielbewilligung**
+(1) Die Ausspielung mit Glücksspielautomaten darf nur mit Bewilligung der Landesregierung erfolgen. Dabei darf einer Bewilligungswerberin nur jeweils eine der nachfolgenden Bewilligungen zum Aufstellen und Betrieb von Glücksspielautomaten im Bundesland Burgenland erteilt werden:
+- 1. eine Bewilligung für 110 Glücksspielautomaten in Automatensalons gemäß § 8a Z 6,
+- 2. zwei Bewilligungen für je 63 Glücksspielautomaten in Einzelaufstellung gemäß § 8a Z 9.
+(2) Eine Bewilligung nach Abs. 1 darf nur einer juristischen Person erteilt werden, die
+- 1. eine Kapitalgesellschaft mit einem Aufsichtsrat ist,
+- 2. keine Gesellschafter hat, die über einen beherrschenden Einfluss verfügen und durch deren Einfluss eine Zuverlässigkeit in ordnungspolitischer Hinsicht nicht gewährleistet ist,
+- 3. über ein eingezahltes Stamm- oder Grundkapital von mindestens 8 000 Euro je betriebsberechtigtem Glücksspielautomaten verfügt, wobei die rechtmäßige Mittelherkunft in geeigneter Art und Weise nachzuweisen ist und die Mittel mit einem Haftungsbetrag von zumindest 20 % des Mindeststamm - oder Mindestgrundkapitals sicher zu stellen sind,
+- 4. eine oder mehrere Geschäftsleiterinnen oder einen oder mehrere Geschäftsleiter bestellt, die auf Grund entsprechender Vorbildung fachlich geeignet sind, über die für den ordnungsgemäßen Geschäftsbetrieb erforderlichen Eigenschaften und Erfahrungen verfügen und gegen die kein Ausschließungsgrund nach § 13 Gewerbeordnung 1994 vorliegt,
+- 5. keine Konzernstruktur aufweist, die eine wirksame Aufsicht über die Bewilligungsinhaberin verhindert,
+- 6. Maßnahmen, die gemäß § 2 Abs. 3 GSpG eine über einen Zentralcomputer vernetzt durchgeführte Abrechnung von Glücksspielautomaten und die Sicherstellung der verpflichtenden elektronischen Anbindung an die Bundesrechenzentrum GmbH ermöglichen,
+- 7. ein Konzept über die Schulung der Mitarbeiterinnen oder Mitarbeiter im Umgang mit Spielsucht und über die Zusammenarbeit mit einer oder mehreren Spielerschutzeinrichtungen vorweist,
+- 8. ein Konzept über die Einrichtung eines Warnsystems mit abgestuften Spielerschutzmaßnahmen von der Spielinformation bis zur Spielersperre abhängig vom Ausmaß der Besuche der Spielerin oder des Spielers in den Automatensalons sowie in Betriebsräumlichkeiten mit Einzelaufstellung vorlegt sowie
+- 9. ein Entsenderecht der Bundesministerin oder des Bundesministers für Finanzen für einen Staatskommissär und dessen Stellvertreter mit Kontrollrechten im Sinne von § 76 des Bankwesengesetzes, BGBl. Nr. 532/1993, in der Fassung des Gesetzes BGBl. I Nr. 118/2010, vorsieht.
+(3) Die Bewilligung ist schriftlich mit Bescheid zu erteilen, wobei eine Bewilligungswerberin, welcher eine Bewilligung erteilt wird, jeweils nur eine der insgesamt drei Ausspielbewilligungen erhalten darf. Sie kann mit Auflagen und Bedingungen versehen sein, wenn dies im öffentlichen Interesse gelegen ist und insbesondere der Sicherung der Entrichtung der Abgaben, der Einhaltung der Bestimmungen über den Spielerschutz, der Geldwäschevorbeugung sowie der Aufsicht dient. Im Bewilligungsbescheid ist insbesondere festzusetzen:
+- 1. die Dauer der Bewilligung, welche mit höchstens 10 Jahren zu begrenzen ist,
+- 2. die Höhe und Art der zu leistenden Sicherstellung,
+- 3. die Bezeichnung und die Art der Durchführung der Glücksspiele, die in Automatensalons oder in Einzelaufstellung betrieben werden dürfen,
+- 4. die Anzahl der zulässigen Glücksspielautomaten einschließlich der Frist für ihre Aufstellung,
+- 5. die Einhaltung der Maßnahmen zum Spielerschutz, der Geldwäschevorbeugung und der Aufsicht und
+- 6. eine Betriebspflicht im Sinne des Abs. 6.
+(4) Bei der Anzahl der zulässigen Glücksspielautomaten gemäß Abs. 3 Z 4 darf ein höchstzulässiges Verhältnis von einem Glücksspielautomaten pro 1 200 Einwohnerinnen und Einwohner im gesamten Bundesland Burgenland nicht überschritten werden. Die Zahl der Einwohnerinnen und Einwohner des gesamten Bundeslandes Burgenland bestimmt sich nach dem für den jeweiligen Finanzausgleich von der Bundesanstalt Statistik Österreich zuletzt festgestellten und kundgemachten Ergebnis der Statistik des Bevölkerungsstandes oder der Volkszählung zum Stichtag 31. Oktober, wobei das zuletzt kundgemachte Ergebnis zum Zeitpunkt der Erteilung der Bewilligung maßgeblich ist.
+(5) Treten mehrere Bewilligungswerberinnen, welche die Voraussetzungen nach Abs. 2 erfüllen, gleichzeitig auf, so hat die Landesregierung derjenigen Bewilligungswerberin den Vorzug zu geben, welche die Voraussetzungen nach Abs. 2 Z 4, 5, 7, 8 und 9 am besten erfüllt. Hiefür ist von der Landesregierung eine Bewertungskommission einzurichten, wobei alle Mitglieder derselben von der Landesregierung durch kollegiale Beschlußfassung im Sinne des § 2 der Geschäftsordnung der Burgenländischen Landesregierung zu bestellen sind. Die Bewertungskommission besteht aus fünf Mitgliedern, wobei zwei Mitglieder der Abteilung 5 - Anlagenrecht, Umweltschutz und Verkehr, ein Mitglied der Abteilung 3 - Finanzen und Buchhaltung und ein Mitglied der Landesamtsdirektion - Stabstelle Generalsekretariat des Amtes der Burgenländischen Landesregierung angehören müssen. Als weiteres Mitglied ist ein Experte aus dem Bereich des Vergaberechts zu bestellen.
+(5a) Die Bewertungskommission beschließt bei Anwesenheit aller Mitglieder mit einfacher Mehrheit ihre Geschäftsordnung. Änderungen der Geschäftsordnung bedürfen ebenso der Anwesenheit aller Mitglieder und der einfachen Mehrheit der Stimmen.
+(6) Die Bewilligungsinhaberin ist verpflichtet, die bewilligten Ausspielungen gemäß § 2 Abs. 3 GSpG ununterbrochen und unter vollständiger Aufstellung aller bewilligten Glücksspielautomaten durchzuführen. Bei Verzicht auf die erteilte Bewilligung oder Zurücklegung der Bewilligung nach Beginn der Betriebsaufnahme hat die Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten während einer von der Landesregierung mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben. Die Frist ist so zu bestimmen, dass mit ihrem Ablauf eine neue Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten durchführen kann.
+(7) Die Bewilligungsinhaberin hat bei ihren Werbeauftritten einen verantwortungsvollen Maßstab zu wahren. Die Einhaltung dieses verantwortungsvollen Maßstabes ist in Zusammenarbeit der Landesbehörden mit dem Bundesministerium für Finanzen ausschließlich im Aufsichtswege zu überwachen und nicht dem Klagswege nach §§ 1 ff UWG zugänglich. Abs. 1 Satz 1 stellt kein Schutzgesetz im Sinne des § 1311 ABGB dar.
+(8) Die Landesregierung hat die Bundesministerin oder den Bundesminister für Finanzen von jedem Verfahren über die Vergabe einer Ausspielbewilligung bei Abschluss des Verfahrens unverzüglich zu verständigen.
+
+## § 8c
+<!-- {"label":"§ 8c","id":"LBG40013054","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8c**
+**Herstellung des gesetzmäßigen Zustands**
+(1) Liegen nach Erteilung der Bewilligung die Voraussetzungen gemäß § 8b Abs. 2 nicht mehr vor oder verletzt die Bewilligungsinhaberin Bestimmungen dieses Abschnitts oder die im Bewilligungsbescheid vorgeschriebenen Auflagen, so hat die Landesregierung
+- 1. der Bewilligungsinhaberin unter Androhung einer Zwangsstrafe aufzutragen, den entsprechenden Zustand binnen jener Frist herzustellen, die im Hinblick auf die Erfüllung ihrer Aufgaben und im Interesse der Spielerinnen oder Spieler angemessen ist;
+- 2. im Wiederholungsfall der zuständigen Geschäftsleiterin oder dem zuständigen Geschäftsleiter der Bewilligungsinhaberin die Geschäftsleitung ganz oder teilweise zu untersagen;
+- 3. die Bewilligung zu entziehen, wenn andere Maßnahmen nach diesem Abschnitt die Funktionsfähigkeit der Spieldurchführung nicht sicherstellen können.
+(2) Bei Verstoß einer Bewilligungsinhaberin gegen die in diesem Abschnitt genannten Verpflichtungen oder gegen die Auflagen im Bewilligungsbescheid sowie gegen die Verpflichtungen aus der elektronischen Datenübermittlung kann die Bundesministerin oder der Bundesminister für Finanzen einen Antrag auf die Verhängung von Sanktionen im Sinne des Abs. 1 an die Landesregierung stellen.
+(3) Werden Mängel bei einem Automatensalon oder einer Betriebsräumlichkeit für Glücksspielautomaten bei Einzelaufstellung festgestellt, hat die Behörde mit Bescheid der Eigentümerin oder dem Eigentümer oder der oder dem Verfügungsberechtigten des Automatensalons oder der Betriebsräumlichkeit aufzutragen, diese Mängel zu beheben oder - wenn erforderlich - den Automatensalon oder Aufstellungsraum bis zur Behebung der Mängel zu sperren. Die Besucherinnen oder Besucher haben die getroffenen Anordnungen zu befolgen, insbesondere bei Beendigung oder Untersagung oder bei Sperre den Automatensalon oder die Betriebsräumlichkeit für Glücksspielautomaten bei Einzelaufstellung sofort zu verlassen. Bei Nichtbefolgung sind die Organe des öffentlichen Sicherheitsdienstes befugt, in Ausübung unmittelbaren Zwanges das Verlassen des Automatensalons oder der Betriebsräumlichkeit für Glücksspielautomaten durchzusetzen.
+
+## § 8d
+<!-- {"label":"§ 8d","id":"LBG40013055","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8d**
+**Erlöschen der Ausspielbewilligung**
+(1) Die Bewilligung erlischt
+- 1. durch Ablauf der Bewilligungsdauer oder
+- 2. durch Zurücklegung der oder Verzicht auf die Bewilligung nach Ablauf der aufgrund des § 8b Abs. 6 gesetzten Frist oder
+- 3. durch Beendigung der Rechtsform der Bewilligungsinhaberin oder
+- 4. durch Zurücknahme der Bewilligung durch die Bewilligungsbehörde.
+(2) In den Fällen der Z 3 und 4 hat die Bewilligungsinhaberin die Ausspielung mit Glückspielautomaten während einer von der Landesregierung mit längstens einem Jahr festzusetzenden Frist weiter zu betreiben.
+
+## § 8e
+<!-- {"label":"§ 8e","id":"LBG40013056","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8e**
+**Automatensalons**
+(1) Bei Ausspielungen mit Glücksspielautomaten in Automatensalons ist unbeschadet sonstiger Bewilligungen eine Standortbewilligung der Landesregierung nach § 8f für jeden einzelnen Automatensalon erforderlich.
+(2) Automatensalons mit mehr als 15 Glücksspielautomaten müssen zum Standort einer Spielbank im Sinne des Glücksspielgesetzes mindestens 15 Kilometer Luftlinie entfernt sein; zudem dürfen im Umkreis von 300 Metern oder in Gemeinden mit mehr als 10 000 Einwohnerinnen und Einwohner von 150 Metern Luftlinie eines Automatensalons mit mehr als 15 Glücksspielautomaten keine weiteren Automatensalons mit mehr als 15 Glücksspielautomaten eröffnet werden; schließlich muss zwischen Automatensalons derselben Bewilligungsinhaberin jedenfalls ein Mindestabstand von 100 Metern Gehweg eingehalten werden. Die Einwohnerzahl der Gemeinden richtet sich nach dem von der Bundesanstalt Statistik Österreich kundgemachten Ergebnis der letzten Volkszählung.
+(3) Die Entfernung des Standortes eines Automatensalons von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren muss mehr als 200 Meter Luftlinie (gemessen von der Mitte der Ein- und Ausgänge) betragen. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
+(4) Automatensalons dürfen nur in gekennzeichneten Gebäuden oder in einem als Automatensalon gekennzeichneten vom übrigen Gebäude räumlich getrennten Bereich des Gebäudes in der Anzahl von mindestens 10 und höchstens 20 Glücksspielautomaten betrieben werden.
+
+## § 8f
+<!-- {"label":"§ 8f","id":"LBG40013057","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8f**
+**Bewilligung des Standorts für Automatensalons**
+(1) Eine Standortbewilligung für einen Automatensalon kann nur einer Inhaberin einer Ausspielbewilligung erteilt werden.
+(2) Der Antrag auf Bewilligung hat folgende Angaben zu enthalten:
+- 1. Name und Anschrift der zuständigen Geschäftsleiterin oder des zuständigen Geschäftsleiters,
+- 2. die Anschrift des Standorts sowie der Nachweis, dass keine Bestimmungen gemäß § 8e verletzt werden,
+- 3. die Betriebszeiten,
+- 4. die Höchstzahl der aufzustellenden Glücksspielautomaten.
+(3) Die Bewilligung ist schriftlich zu erteilen. Sie kann mit Auflagen und Bedingungen versehen sein, wenn dies dem öffentlichen Interesse, insbesondere der Sicherung der Entrichtung der Abgaben, der Einhaltung der Bestimmungen über den Spielerschutz, der Geldwäschevorbeugung sowie der Aufsicht dient. Im Bewilligungsbescheid ist insbesondere festzusetzen:
+- 1. die Dauer der Bewilligung; diese ist mit längstens 10 Jahren zu begrenzen,
+- 2. die Höchstzahl der aufzustellenden Glücksspielautomaten,
+- 3. die Betriebszeiten und
+- 4. die Verpflichtung, diese Automaten in der Höchstzahl aufzustellen und zu betreiben.
+(4) Vor Erteilung einer Bewilligung ist die zuständige Standortgemeinde zu hören.
+(5) Die Bewilligung erlischt durch
+- 1. den Ablauf der Bewilligungsdauer,
+- 2. die Auflassung des Standortes oder
+- 3. das Erlöschen der Ausspielbewilligung der Bewilligungsinhaberin.
+(6) Jede Auflassung eines bewilligten Standortes ist von der Bewilligungsinhaberin der Landesregierung vor Auflassung zu melden. Die Landesregierung hat die örtlich zuständige Straf- und Überwachungsbehörde sowie die Bundesministerin oder den Bundesminister für Finanzen über die Erteilung und zeitgerecht vor der Erlöschung einer Standortbewilligung zu verständigen.
+(7) Die zuständige Geschäftsleiterin oder der zuständige Geschäftsleiter hat während der Betriebszeiten des Automatensalons persönlich anwesend zu sein oder für den Fall der Abwesenheit eine oder mehrere verantwortliche Personen zu bestellen und deren Verantwortungsbereich festzulegen.
+(8) Als verantwortliche Person gemäß Abs. 7 darf nur bestellt werden, wer
+- 1. die persönlichen Voraussetzungen des § 8b Abs. 2 Z 4 erfüllt und
+- 2. der Bestellung nachweislich zugestimmt hat.
+(9) Die Bestellung einer verantwortlichen Person ist der Landesregierung unverzüglich schriftlich anzuzeigen. Der Anzeige sind die Nachweise über das Vorliegen der Voraussetzungen nach Abs. 8 und über den festgelegten Verantwortungsbereich anzuschließen. Stellt die Landesregierung fest, dass die Voraussetzung für die Bestellung nicht oder nicht mehr vorliegen, ist die Bestellung durch Bescheid zu untersagen.
+
+## § 8g
+<!-- {"label":"§ 8g","id":"LBG40013058","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8g**
+**Einzelaufstellung**
+(1) Die Einzelaufstellung ist nur in Betriebsräumlichkeiten einer Person zulässig, die eine aufrechte Gastgewerbeberechtigung nach § 111 Abs. 1 Gewerbeordnung 1994 hat. Die Aufstellung und der Betrieb von Glücksspielautomaten hat hiebei in einem gesonderten, entsprechend gekennzeichneten Raum zu erfolgen, zu dem Minderjährige keinen Zutritt haben dürfen.
+(2) Die Entfernung der Betriebsräumlichkeiten von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren muss mehr als 200 Meter Luftlinie (gemessen von der Mitte der Ein- und Ausgänge) betragen. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
+
+## § 8h
+<!-- {"label":"§ 8h","id":"LBG40013059","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8h**
+**Bewilligung von Glücksspielautomaten**
+(1) Die Aufstellung und der Betrieb eines Glücksspielautomaten in Automatensalons oder in Betriebsräumlichkeiten mit Einzelaufstellung bedarf einer Bewilligung der Landesregierung. Die Adresse des Automatensalons, bei Einzelaufstellung die Adresse der Betriebsräumlichkeiten sowie der Name der Vertragspartnerin oder des Vertragspartners, sind dem Antrag auf Bewilligung beizulegen.
+(2) Die Bewilligung zur Aufstellung eines Glücksspielautomaten einschließlich seiner Spielprogramme und der Spielinhalte ist zu erteilen, wenn
+- 1. ein Gutachten eines allgemein beeideten und gerichtlich zertifizierten Sachverständigen oder eine in einem Mitgliedstaat der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum akkreditierten Organisation zur Zertifizierung von Glücksspielprodukten vorgelegt und gemäß § 2 Abs. 3 GSpG nachgewiesen wird, dass der Glücksspielautomat, die elektronische Anbindung sowie jedes einzelne Spielprogramm und jeder Spielinhalt den im § 8l geregelten Voraussetzungen entspricht,
+- 2. der Glücksspielautomat mit einer Geräte-, Erzeuger- oder Seriennummer ausgestattet und der Glücksspielautomat gemäß § 2 Abs. 3 GSpG eindeutig zu identifizieren ist,
+- 3. die für die Bewilligungswerberin festgelegte höchst zulässige Anzahl von Glücksspielautomaten nicht überschritten wird,
+- 4. die im Bewilligungsbescheid für den Automatensalon, in dem der Glücksspielapparat betrieben und aufgestellt wird, höchst zulässige Anzahl nicht überschritten wird,
+- 5. bei Einzelaufstellung die höchstzulässige Anzahl von drei Glücksspielautomaten in den Betriebsräumlichkeiten einer Vertragspartnerin oder eines Vertragspartners nicht überschritten wird,
+- 6. sich die Bewilligungswerberin verpflichtet, die technischen Voraussetzungen zur elektronischen Anbindung an das Datenrechenzentrum der Bundesrechenzentrum GmbH gemäß § 2 Abs. 3 GSpG zu erfüllen und
+- 7. die Entfernung des Standortes des Automatensalons oder der Betriebsräumlichkeiten bei Einzelaufstellung von Kindergärten, Schulen, Horten, Jugendheimen und Jugendzentren mehr als 200 Meter Luftlinie (gemessen von der Mitte der Ein- und Ausgänge) beträgt. Die Bewilligungswerberin hat die Einhaltung des erforderlichen Abstands mit einem technischen Gutachten nachzuweisen.
+(3) Zur Sicherstellung der für die Bewilligung von Glücksspielautomaten erforderlichen Voraussetzungen kann diese auch mit Bedingungen und Auflagen erteilt werden. Die Bewilligungsdauer darf 10 Jahre nicht übersteigen.
+(4) Eine Abschrift jedes Bewilligungsbescheids ist von der Landesregierung der örtlich zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion dieser, sowie gemäß § 5 Abs. 7 Z 5 GSpG der Bundesministerin oder dem Bundesminister für Finanzen zu übermitteln.
+(5) Der Zeitpunkt der Aufstellung und der erstmaligen Inbetriebnahme jedes bewilligten Glücksspielautomaten ist von der Bewilligungsinhaberin der örtlich zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion dieser, sowie der Bundesministerin oder dem Bundesminister für Finanzen zeitgerecht vor der Inbetriebnahme zu melden.
+
+## § 8i
+<!-- {"label":"§ 8i","id":"LBG40013060","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8i**
+**Änderung und Erlöschen der Bewilligung von Glückspielautomaten**
+(1) Jede Änderung oder Erweiterung der Spielprogramme ist der Landesregierung unter Erfüllung der Kriterien des § 8h Abs. 2 Z 1 vor Inbetriebnahme anzuzeigen und bedarf einer Bewilligung durch die Landesregierung; diese Anzeige ist nicht erforderlich, wenn lediglich ein in der Bewilligung angeführtes Spielprogramm gegen ein anderes in der Bewilligung angeführtes Spielprogramm ausgewechselt wird.
+(2) Die Bewilligung erlischt durch
+- 1. den Ablauf der Bewilligungsdauer oder
+- 2. die Entfernung des Glücksspielautomaten oder
+- 3. das Erlöschen der Standortbewilligung bei Automatensalons oder
+- 4. die Schließung der Betriebsräumlichkeit bei Einzelaufstellung oder
+- 5. das Erlöschen der Ausspielbewilligung der Bewilligungsinhaberin oder
+- 6. durch die Entziehung der Ausspielbewilligung gemäß § 8c Abs. 1 Z 3.
+(3) Die Bewilligungsinhaberin hat jede Entfernung eines bewilligten Glücksspielautomaten von seinem Standort der Landesregierung vor der Entfernung bekanntzugeben.
+(4) Die Landesregierung hat jede Änderung oder jedes Erlöschen der Bewilligung von Glückspielautomaten der örtlich zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion dieser, sowie der Bundesministerin oder dem Bundesminister für Finanzen unverzüglich nach der Bekanntgabe bekanntzugeben.
+
+## § 8j
+<!-- {"label":"§ 8j","id":"LBG40013061","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8j**
+**Besuch eines Automatensalons**
+(1) Der Besuch eines Automatensalons ist nur volljährigen Personen gestattet, die ihre Volljährigkeit durch Vorlage eines amtlichen Lichtbildausweises nachgewiesen haben, der den Anforderungen § 40 Abs. 1 des Bankwesengesetzes entspricht. Die Geschäftsleitung eines Automatensalons hat die Identität der Besucherin oder des Besuchers und die Daten des amtlichen Lichtbildausweises, mit dem diese Identität nachgewiesen wurde, festzuhalten und diese Aufzeichnungen mindestens fünf Jahre aufzubewahren. Ein entsprechendes Zutrittssystem ist einzurichten, welches auch eine Kontrolle der Spielzeiten ermöglicht.
+(2) Kindern und Jugendlichen ist der Aufenthalt in einem Automatensalon verboten. Auf dieses Verbot ist im Eingangsbereich zu diesen Räumlichkeiten durch einen entsprechenden Anschlag hinzuweisen.
+(3) Die Geschäftsleitung eines Automatensalons kann Personen ohne Angabe von Gründen vom Besuch des Automatensalons ausschließen. Die Geschäftsleitung hat ihre Mitarbeiter in Zusammenarbeit mit zumindest einer Spielerschutzeinrichtung im Umgang mit Spielsucht wiederkehrend alle drei Jahre zu schulen.
+(4) Entsteht bei einer Spielerin oder einem Spieler die begründete Annahme, dass Häufigkeit und Intensität ihrer oder seiner Teilnahme am Spiel für den Zeitraum, in welchem sie oder er mit dieser Intensität und Häufigkeit spielt, das Existenzminimum gefährden, hat die Geschäftsleitung wie folgt vorzugehen:
+- 1. Es sind Auskünfte bei einer unabhängigen Einrichtung einzuholen, die Bonitätsauskünfte erteilt.
+  - a) Wird durch diese Auskünfte die begründete Annahme, dass die fortgesetzte und veränderte Teilnahme am Spiel das konkrete Existenzminimum dieser Spielerin oder dieses Spielers gefährdet, bestätigt, hat die Bewilligungsinhaberin durch besonders geschulte Mitarbeiterinnen oder Mitarbeiter mit der Spielerin oder dem Spieler ein Beratungsgespräch zu führen, in welchem die Spielerin oder der Spieler auf die Gefahren der Spielteilnahme und der möglichen Gefährdung des Existenzminimums hingewiesen wird und sind der Spielerin oder dem Spieler Informationen über Beratungseinrichtungen anzubieten.
+  - b) Nimmt die Spielerin oder der Spieler trotz dieses Beratungsgesprächs unverändert häufig und intensiv am Spiel teil oder verweigert sie oder er dieses Beratungsgespräch, ist die Geschäftsleitung verpflichtet, ihr oder ihm den Besuch dieses sowie sämtlicher von der Bewilligungsinhaberin betriebenen Automatensalons oder Betriebsräumlichkeiten mit Einzelaufstellung dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken.
+- 2. Ist die Einholung unabhängiger Bonitätsauskünfte nicht möglich oder sind diese nicht aussagekräftig, so hat die Geschäftsleitung
+  - a) durch besonders geschulte Mitarbeiterinnen oder Mitarbeiter mit der Spielerin oder dem Spieler ein Beratungsgespräch zu führen, in welchem die Spielerin oder der Spieler auf die Gefahren der Spielteilnahme und der möglichen Gefährdung des Existenzminimums hingewiesen wird und sind der Spielerin oder dem Spieler Informationen über Beratungseinrichtungen anzubieten.
+  - b) Im Anschluss daran ist die Spielerin oder der Spieler zu befragen, ob ihre oder seine Einkommens- und Vermögenssituation derart ist, dass durch ihre oder seine Teilnahme am Spiel ihr oder sein konkretes Existenzminimum gefährdet ist.
+  - c) Wird durch das Beratungsgespräch und die Befragung der Spielerin oder des Spielers über eine allfällige Gefährdung ihres oder seines Existenzminimums die begründete Annahme bestätigt, dass die fortgesetzte und nach Häufigkeit und Intensität unveränderte Teilnahme am Spiel ihr oder sein konkretes Existenzminimum gefährden würde, oder verweigert die Spielerin oder der Spieler das Beratungsgespräch oder die Auskunft, ob eine Gefährdung ihres oder seines Existenzminimums vorliegt, ist die Geschäftsleitung verpflichtet, ihr oder ihm den Besuch des Automatensalons oder der Betriebsräumlichkeiten mit Einzelaufstellung dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken.
+(5) Eine über die Einholung der unabhängigen Bonitätsauskünfte, das Beratungsgespräch oder die Befragung der Spielerin oder des Spielers hinausgehende Überprüfungs- und Nachforschungspflicht der Geschäftsleitung besteht nicht.
+(6) Verletzt die Geschäftsleitung ihre vorgeschriebenen Pflichten und beeinträchtigt die Spielerin oder der Spieler durch die deshalb unveränderte Teilnahme am Spiel ihr oder sein konkretes Existenzminimum, haftet die Bewilligungsinhaberin für die dadurch während der unveränderten Teilnahme am Spiel eintretenden Verluste. Die Haftung ist der Höhe nach mit der Differenz zwischen dem nach Verlusten das Existenzminimum unterschreitenden Nettoeinkommen der Spielerin oder des Spielers unter Berücksichtigung seines liquidierbaren Vermögens einerseits und dem Existenzminimum andererseits abschließend beschränkt; höchstens beträgt der Ersatz das konkrete Existenzminimum.
+(7) Die Haftung ist innerhalb von drei Jahren nach dem jeweiligen Verlust gerichtlich geltend zu machen. Die Haftung der Bewilligungsinhaberin besteht nicht, sofern die Spielerin oder der Spieler bei ihrer oder seiner Befragung nicht offensichtlich unrichtige oder unvollständige Angaben macht oder wenn ihr bei der Erfüllung ihrer Pflichten nur leichte Fahrlässigkeit vorwerfbar ist.
+(8) Den Besucherinnen oder den Besuchern eines Automatensalons ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
+(9) Ergeben sich begründete Anhaltspunkte dafür, dass eine Person technische Hilfsmittel im Sinne des Abs. 8 mit sich führt, so hat die Geschäftsleitung diese vom Besuch des Automatensalons auszuschließen.
+
+## § 8k
+<!-- {"label":"§ 8k","id":"LBG40013062","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8k**
+**Maßnahmen bei Einzelaufstellung**
+(1) Die Bewilligungsinhaberin hat durch ein Identifikationssystem sicher zu stellen, dass an den Glücksspielautomaten in Betriebsräumlichkeiten mit Einzelaufstellung nur volljährige Personen spielen, die ihre Volljährigkeit durch einen amtlichen Lichtbildausweis nachgewiesen haben. Dieses System muss auch eine zeitliche Begrenzung der Spielzeiten an den Glücksspielautomaten ermöglichen. Die Glücksspielautomaten dürfen nur in Räumlichkeiten aufgestellt werden, zu denen Kinder und Jugendliche keinen Zutritt haben. Auf dieses Zutrittsverbot ist im Eingangsbereich zu diesen Räumlichkeiten durch einen entsprechenden Anschlag hinzuweisen.
+(2) Die Bewilligungsinhaberin oder deren Vertragspartnerin oder Vertragspartner haben für jede Spielerin und jeden Spieler eine laufend nummerierte Spielerkarte zur Einhaltung der höchstzulässigen Tagesspieldauer auszustellen, auf der der Name der Bewilligungsinhaberin sowie Name, Geburtsdatum und Lichtbild der Spielerin oder des Spielers sowie das (Erst-) Ausstellungsdatum angebracht sind; dabei ist sicherzustellen, dass pro Spielerin oder Spieler nur jeweils eine Spielerkarte ausgestellt ist, oder, wenn mehrere Spielerkarten für eine Spielerin oder einen Spieler ausgestellt wurden, jeweils nur eine Spielerkarte für eine Spielerin oder einen Spieler gültig ist, und nur diese Spielerkarte zur Teilnahme am Spiel berechtigt; die Dauer der bereits absolvierten Spielteilnahmen muss bei Ausstellung einer neuen Spielerkarte für eine Spielerin oder einen Spieler auf diese Spielerkarte übertragen werden.
+(3) Entsteht bei einer Spielerin oder einem Spieler die begründete Annahme, dass Häufigkeit und Intensität ihrer oder seiner Teilnahme am Spiel für den Zeitraum, in welchem sie oder er mit dieser Intensität und Häufigkeit spielt, das Existenzminimum gefährden, hat die Vertragspartnerin oder der Vertragspartner der Bewilligungsinhaberin dies zu melden. Die Bestimmungen des § 8j Abs. 4 bis 7 gelten sinngemäß.
+(4) Der Spielerin oder dem Spieler ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
+(5) Ergeben sich begründete Anhaltspunkte dafür, dass eine Person technische Hilfsmittel im Sinne des Abs. 4 mit sich führt, so hat die Bewilligungsinhaberin oder deren Vertragspartnerin oder Vertragspartner diese Person vom Spiel an den aufgestellten Glücksspielautomaten auszuschließen.
+
+## § 8l
+<!-- {"label":"§ 8l","id":"LBG40013063","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8l**
+**Spielverlauf und Spielprogramme**
+(1) Die Bewilligungsinhaberin hat für einen Spielerschutz orientierten Spielverlauf Sorge zu tragen. Ein Spielerschutz orientierter Spielverlauf besteht bei Aufstellung in Automatensalons, wenn
+- 1. die vermögenswerte Leistung der Spielerinnen oder Spieler höchstens 10 Euro pro Spiel beträgt;
+- 2. die in Aussicht gestellten vermögenswerten Leistungen (Gewinne in Geld, Waren oder geldwerten Leistungen) 10 000 Euro pro Spiel nicht überschreiten;
+- 3. jedes Spiel zumindest eine Sekunde dauert und von den Spielerinnen oder Spielern gesondert ausgelöst wird;
+- 4. keine parallel laufenden Spiele auf einem Glücksspielautomaten spielbar sind, wobei aber Ein- sätze auf mehreren Gewinnlinien des Spieles erlaubt sind, wenn die vermögenswerte Leistung pro Spiel weder den Höchsteinsatz nach Z 1 übersteigt, noch der erzielbare Höchstgewinn nach Z 2 überschritten wird;
+- 5. eine Einsatz- oder Gewinnsteigerung oder Vervielfachung über den Höchsteinsatz nach Z 1 oder Höchstgewinn nach Z 2 mit vor oder nach dem Spiel oder während des Spieles durchgeführter Begleitspiele nicht möglich ist;
+- 6. keine Jackpots ausgespielt werden;
+- 7. nach zwei Stunden ununterbrochener Spieldauer einer Spielerin oder eines Spielers der Glücksspielautomat nach zeitgerechter Ankündigung auf dem Display für mindestens fünf Minuten abschaltet, sodass keine neuen Spiele mehr gestartet werden können (Abkühlungsphase - während dieser Zeit dürfen weder Einsätze angenommen noch Gewinne erzielt werden, die Auszahlung eines Spielguthabens ist davon jedoch nicht betroffen) und
+- 8. der Aufenthalt im Automatensalon nur höchstens für drei Stunden innerhalb von 24 Stunden erlaubt ist (höchstzulässige Tagesspieldauer).
+(2) Ein am Spielerschutz orientierter Spielverlauf besteht bei Einzelaufstellung von bis zu drei Glücksspielautomaten in den Betriebsräumlichkeiten einer Vertragspartnerin oder eines Vertragspartners, wenn
+- 1. die vermögenswerte Leistung der Spielerinnen oder Spieler höchstens 1 Euro pro Spiel beträgt;
+- 2. die in Aussicht gestellten vermögenswerten Leistungen (Gewinne in Geld, Waren oder geldwerten Leistungen) 1 000 Euro pro Spiel nicht überschreiten;
+- 3. jedes Spiel zumindest 2 Sekunden dauert und von den Spielerinnen oder Spielern gesondert ausgelöst wird;
+- 4. keine parallel laufenden Spiele auf einem Glücksspielautomaten spielbar sind, wobei aber Ein- sätze auf mehreren Gewinnlinien des Spieles erlaubt sind, wenn die vermögenswerte Leistung pro Spiel weder den Höchsteinsatz nach Z 1 übersteigt, noch der erzielbare Höchstgewinn nach Z 2 überschritten wird;
+- 5. eine Einsatz- oder Gewinnsteigerung oder Vervielfachung über den Höchsteinsatz nach Z 1 oder Höchstgewinn nach Z 2 mit vor oder nach dem Spiel oder während des Spieles durchgeführter Begleitspiele nicht möglich ist;
+- 6. keine Jackpots ausgespielt werden und
+- 7. das Spielen auf Glücksspielautomaten nur höchstens für 1,5 Stunden je Spielerin oder Spieler innerhalb von 24 Stunden möglich ist (höchstzulässige Tagesspieldauer).
+(3) Die mathematisch ermittelte Gewinnausschüttungsquote des jeweiligen Spielprogramms bei der gewählten Einsatzgröße ist am Glücksspielautomaten anzuzeigen, wobei diese ausgehend von einer unendlichen Serie und Einzelspielen in Automatensalons in einer Bandbreite von 85 % bis 95 %, bei Einzelaufstellung in einer Bandbreite von 82 % bis 92 % liegen muss und nur nach vorheriger Bekanntgabe an die Landesregierung geändert werden darf. Werden der Spielerin oder dem Spieler in einem Spielprogramm verschiedene Gewinnchancen zur Auswahl angeboten, so darf keine dieser Gewinnchancen für sich alleine betrachtet, ausgehend von einer unendlichen Serie und Einzelspielen, bei Aufstellung in Automatensalons über 95 %, bei Einzelaufstellung über 92 % liegen.
+(4) Spielinhalte mit aggressiven, gewalttätigen, kriminellen, rassistischen oder pornografischen Darstellungen sind verboten.
+(5) Die Bewilligungsinhaberin hat sicherzustellen, dass jeder Spieler jederzeit in eine deutsche Fassung der Spielbeschreibungen aller Spiele der Glücksspielautomaten Einsicht nehmen kann.
+
+## § 8m
+<!-- {"label":"§ 8m","id":"LBG40013064","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8m**
+**Maßnahmen zur Geldwäschevorbeugung**
+(1) Die Bewilligungsinhaberin, die Geschäftsleiterinnen und Geschäftsleiter und die Vertragspartnerinnen und Vertragspartner haben jeder Tätigkeit und jeder Transaktion besondere Aufmerksamkeit zu widmen und schriftlich festzuhalten, deren Art ihres Erachtens besonders nahe liegt, dass sie mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängen könnte. Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme,
+- 1. dass eine Transaktion einer Besucherin oder eines Besuchers in einem Automatensalon oder den Betriebsräumlichkeiten der Vertragspartnerin oder des Vertragspartners der Geldwäscherei dient, oder
+- 2. dass die Besucherin oder der Besucher des Automatensalons oder der Betriebsräumlichkeiten mit Einzelaufstellung einer terroristischen Vereinigung gemäß § 278b Strafgesetzbuch angehört oder eine Transaktion der Besucherin oder des Besuchers im Automatensalon oder den Betriebsräumlichkeiten der Terrorismusfinanzierung gemäß § 278d Strafgesetzbuch dient, so hat die Bewilligungsinhaberin oder seine Vertragspartnerin oder sein Vertragspartner unverzüglich die Geldwäschemeldestelle (§ 4 Bundeskriminalamtgesetz) in Kenntnis zu setzen. In diesen Fällen dürfen laufende Transaktionen bis zur Entscheidung der Behörde nicht abgewickelt werden. § 41 Abs. 1 vorletzter Satz und Abs. 3, 4 und 7 Bankwesengesetz sind auf die Bewilligungsinhaberin nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden.
+(2) Ergibt sich der Verdacht oder der berechtigte Grund zur Annahme, dass die Besucherin oder der Besucher eines Automatensalons oder einer Betriebsräumlichkeit mit Einzelaufstellung nicht auf eigene Rechnung handelt, so hat die Geschäftsleiterin oder der Geschäftsleiter oder die Vertragspartnerin oder der Vertragspartner die Besucherin oder den Besucher aufzufordern, die Identität des Treugebers mit dem gemäß § 40 Abs. 2 Bankwesengesetz erforderlichen Mitteln nachzuweisen. Wird dieser Aufforderung nicht nachgekommen oder ist der Identitätsnachweis ungenügend, so ist der Besuch des Automatensalons bzw. das Spiel an den Glücksspielautomaten in den Betriebsräumlichkeiten zu untersagen und die Geldwäschemeldestelle in Kenntnis zu setzen.
+(3) Ergibt sich bei der für die Überprüfung zuständigen Behörde der Verdacht oder der berechtigte Grund zur Annahme, dass eine Transaktion der Geldwäscherei oder der Terrorismusfinanzierung dient, so hat sie die Geldwäschemeldestelle hievon unverzüglich in Kenntnis zu setzen.
+(4) Die Bewilligungsinhaberin hat zur Vorbeugung und Verhinderung von Transaktionen, die mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängen, § 41 Abs. 4 Bankwesengesetz nach Maßgabe der gemäß Richtlinie 2005/60/EG für Kasinos geltenden Pflichten anzuwenden. Die Geldwäschemeldestelle hat der Bewilligungsinhaberin Zugang zu aktuellen Informationen über Methoden der Geldwäscherei und der Terrorismusfinanzierung und über Anhaltspunkte zu verschaffen, an denen sich verdächtige Transaktionen erkennen lassen.
+
+## § 8n
+<!-- {"label":"§ 8n","id":"LBG40013065","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8n**
+**Pflichten der Bewilligungsinhaberin**
+(1) Sämtliche Glückspielautomaten sind von der Bewilligungsinhaberin verpflichtend gemäß § 2 Abs. 3 GSpG an das Datenrechenzentrum der Bundesrechenzentrum GmbH elektronisch anzubinden. Die Abrechnung ist von der Bewilligungsinhaberin über einen Zentralcomputer vernetzt durchzuführen.
+(2) Die Bewilligungsinhaberin hat sicherzustellen, dass
+- 1. keine anderen Glückspiele in Automatensalons oder in Betriebsräumlichkeiten mit Einzelaufstellung als solche der Bewilligungsinhaberin angeboten werden,
+- 2. Glücksspielautomaten keine anderen Funktionseigenschaften haben als jene, die in einem am Aufstellungsort aufliegenden technischen Handbuch angegeben und beschrieben sind.
+(3) Gegen Datenverlust bei Stromausfall und gegen äußere elektromagnetische, elektrostatische oder durch Radiowellen hervorgerufene Einflüsse hat die Bewilligungsinhaberin eine entsprechende Sicherung zu installieren.
+(5) Die Bewilligungsinhaberin hat Rahmenspielbedingungen aufzulegen und im Internet zu veröffentlichen. Auf Nachfrage hat sie diese an den Standorten den Spielerinnen und Spielern kostenfrei auszuhändigen.
+(6) Die Bewilligungsinhaberin hat der Bundesministerin oder dem Bundesminister für Finanzen über Spenden an einzelne Spendenempfänger von mehr als 10 000 Euro im Kalenderjahr bis zum 15. März des Folgejahres jährlich zu berichten.
+
+## § 8o
+<!-- {"label":"§ 8o","id":"LBG40013066","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8o**
+**Spielgeheimnis**
+(1) Die Bewilligungsinhaberin, Geschäftsleiterinnen, Geschäftsleiter, Beschäftigte sowie Vertragspartnerinnen und Vertragspartner haben über die Spielerinnen und Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so haben sie das Spielgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen.
+(2) Die Verpflichtung zur Wahrung des Spielgeheimnisses besteht nicht
+- 1. in Verfahren vor Zivilgerichten und in Zusammenhang mit einem Strafverfahren gemäß der Strafprozessordnung;
+- 2. gegenüber Verlassenschaftsabhandlungs- und Pflegschaftsgerichten;
+- 3. gegenüber Abgaben- und Finanzstrafbehörden für Zwecke von Abgabenverfahren und verwaltungsbehördlichen Finanzstrafverfahren;
+- 4. wenn die Spielerin oder der Spieler der Offenbarung des Geheimnisses ausdrücklich zustimmt;
+- 5. in den Fällen des § 8m;
+- 6. in Fällen des § 8s;
+- 7. in Ermittlungs- und Verwaltungsverfahren nach diesem Landesgesetz.
+
+## § 8p
+<!-- {"label":"§ 8p","id":"LBG40013067","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8p**
+**Besuchs- und Spielordnung**
+(1) Die Bewilligungsinhaberin hat für jeden von ihr betriebenen Automatensalon eine Besuchs- und Spielordnung festzusetzen und diese in geeigneter Weise durch Anschlag den Besuchern zur Kenntnis zu bringen. Die Besuchs- und Spielordnung hat insbesondere zu enthalten:
+- 1. die näheren Spielregeln und Spielbedingungen für die im Bewilligungsbescheid zugelassenen Glücksspiele sowie die Mindest- und Höchsteinsätze;
+- 2. die Bedingungen für den Eintritt in den Automatensalon;
+- 3. die Spielzeiten und
+- 4. falls ein gesonderter Eintrittspreis verlangt wird, den Preis der Eintrittskarten.
+(2) Die Bewilligungsinhaberin hat für Glücksspielautomaten, die in Betriebsräumlichkeiten einer Vertragspartnerin oder eines Vertragspartners aufgestellt sind, eine Spielordnung zu erlassen, für die die Bestimmungen des Abs. 1 Z 1 sinngemäß gelten.
+(3) Die Besuchs- und Spielordnung ist vor Anschlag im Automatensalon sowie der Betriebsräumlichkeit der Vertragspartnerin oder des Vertragspartners der Landesregierung bekanntzugeben und darf die Vorschriften dieses Landesgesetzes nicht verletzen.
+
+## § 8q
+<!-- {"label":"§ 8q","id":"LBG40013068","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8q**
+**Behörden**
+(1) Behörden im Sinne des III. Abschnitts sind
+- 1. die Landesregierung für die Verfahren nach §§ 8b, 8c, 8f, 8h, 8i
+- 2. die Bezirksverwaltungsbehörde, in Städten mit eigenem Statut die Bundespolizeidirektion, für alle sonstigen Verfahren.
+(2) Gegen Bescheide der Bezirksverwaltungsbehörde oder Bundespolizeidirektion kann Berufung an den Unabhängigen Verwaltungssenat erhoben werden.
+(3) Der Bundesministerin oder dem Bundesminister für Finanzen kommt in allen Verfahren nach diesem Abschnitt Parteistellung zu. Alle Behörden haben mit der Bundesministerin oder dem Bundesminister für Finanzen in Aufsichtsangelegenheiten verpflichtend zusammenzuarbeiten.
+
+## § 8r
+<!-- {"label":"§ 8r","id":"LBG40013069","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8r**
+**Mitwirkung von Organen des öffentlichen Sicherheitsdienstes bei der Vollziehung**
+(1) Die Organe des öffentlichen Sicherheitsdienstes haben unbeschadet der Bestimmungen des § 22 an der Vollziehung der § 8c Abs. 3, §§ 8s und 25 mitzuwirken durch
+- 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen und
+- 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind.
+(2) Die Organe des öffentlichen Sicherheitsdienstes haben den nach diesem Abschnitt zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Vollziehung dieses Abschnitts im Rahmen ihres gesetzmäßigen Wirkungsbereichs Hilfe zu leisten.
+
+## § 8s
+<!-- {"label":"§ 8s","id":"LBG40013070","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**§ 8s**
+**Überprüfung**
+(1) Die Organe der Behörde, die von ihr beigezogenen Sachverständigen und die Organe des öffentlichen Sicherheitsdienstes sind berechtigt, jederzeit und unangekündigt die Einhaltung der Bestimmungen des III. Abschnitts zu überprüfen und so zu diesem Zweck Automatensalons, Betriebsräumlichkeiten mit Einzelaufstellung oder jene Räumlichkeiten, in denen ein begründeter Verdacht für die Ausübung einer Tätigkeit, die diesem Abschnitt unterliegt, zu betreten.
+(2) Den Organen der Behörde und den von ihr beigezogenen Sachverständigen sind die erforderlichen Auskünfte zu erteilen und auf Verlangen die Bewilligungsbescheide und sonstigen Aufzeichnungen vorzulegen.
+(3) Die Überprüfungsbefugnis schließt die Überprüfung der Glücksspielautomaten und der verwendeten Spielprogramme sowie einzelner Spielprogrammteile außerhalb des Aufstellortes mit ein. Zu diesem Zweck ist den überprüfenden Organen die Durchführung von Spielen ohne Entgelt zu ermöglichen sowie die Glücksspielautomaten zu öffnen und die Datenträger (Platinen, Festplatten, etc.) der Spielprogramme auszuhändigen.
+(4) Die im Abs. 1 genannten Personen haben bei der Wahrnehmung ihres Überprüfungs- und Anweisungsrechtes einen ihre Organeigenschaft bestätigenden Ausweis mit sich zu führen und diesen auf Verlangen vorzuweisen.
+(5) Zur Durchsetzung der Zutritts- und Überprüfungsrechte dürfen erforderlichenfalls Maßnahmen der unmittelbaren verwaltungsbehördlichen Befehls- und Zwangsgewalt, einschließlich der Anwendung körperlichen Zwangs, gesetzt werden. Die Organe haben sich dabei der jeweils gelindesten noch zum Ziel führenden Maßnahme zu bedienen.
+
+## § 9
+<!-- {"label":"§ 9","id":"LBG40013080","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
+
+**IV. Abschnitt**
 **Bestimmungen über die Anmeldung von Veranstaltungen**
 **§ 9**
 **Anmeldepflichtige Veranstaltungen**
@@ -181,13 +484,13 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 - 6. der Veranstalter die gemäß § 10 Abs. 2 erforderlichen Daten und Unterlagen der Behörde nicht oder nicht rechtzeitig bekanntgibt bzw. vorlegt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12007309","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
+<!-- {"label":"§ 12","id":"LBG40013071","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
-**IV. Abschnitt**
+**V. Abschnitt**
 **Veranstaltungsstätten**
 **§ 12**
 **Genehmigung der Veranstaltungsstätte**
-(1) Veranstaltungen dürfen nur in Veranstaltungsstätten (Räume, Plätze, Anlagen, Einrichtungen u. dgl.) durchgeführt werden, die für die jeweilige Art der Veranstaltung nach § 13 genehmigt wurde.
+(1) Veranstaltungen unbeschadet der Bestimmungen des III. Abschnitts, dürfen nur in Veranstaltungsstätten (Räume, Plätze, Anlagen, Einrichtungen u. dgl.) durchgeführt werden, die für die jeweilige Art der Veranstaltung nach § 13 genehmigt wurde.
 (2) Keiner Genehmigung im Sinne des Abs. 1 bedürfen
 - 1. genehmigte Räume und Flächen von Gastgewerbebetrieben, wenn die Veranstaltung ihrer Art nach und im Hinblick auf die voraussichtliche Besucherzahl keine über den Rahmen des regelmäßigen Gastgewerbebetriebes hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
 - 2. nach dem Burgenländischen Lichtspielgesetz 1960, LGBl. Nr. 1/1962, in der jeweils geltenden Fassung, genehmigte Lichtspielanlagen, wenn die Veranstaltung ihrer Art nach keine über den Rahmen der Genehmigung hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
@@ -212,9 +515,9 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 (7) Der Stand der Technik im Sinne dieses Gesetzes ist der auf den einschlägigen wissenschaftlichen Erkenntissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen, Bau- und Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Bei der Bestimmung des Standes der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12005144","since":"1994-02-01"} -->
+<!-- {"label":"§ 14","id":"LBG40013081","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
-**V. Abschnitt**
+**VI. Abschnitt**
 **Betriebsvorschriften**
 **§ 14**
 (1) Der Veranstalter - bei juristischen Personen, Personengesellschaften des Handelsrechtes sowie eingetragenen Erwerbsgesellschaften der verantwortliche Beauftragte - hat bei allen Veranstaltungen entweder selbst anwesend zu sein oder dafür zu sorgen, daß eine für die Veranstaltung verantwortliche Person, die die Voraussetzungen des § 5 Abs. 2 erfüllen muß, während der gesamten Dauer der Veranstaltung anwesend ist.
@@ -222,20 +525,18 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 (3) Der Bewilligungsbescheid für Veranstaltungen im Umherziehen ist vom Veranstalter bzw. von der für die Veranstaltung verantwortlichen Person vor Beginn der Veranstaltung unter Angabe des Ortes und der Zeit der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde dieser, zur Einsichtnahme vorzulegen. Diese Einsichtnahme ist auf dem Bewilligungsbescheid zu vermerken.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12007310","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
+<!-- {"label":"§ 15","id":"LBG40013072","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
-**VI. Abschnitt**
+**VII. Abschnitt**
 **Beschränkungen**
 **§ 15**
 **Verbotene Veranstaltungen**
-(1) Verboten sind
+Verboten sind
 - 1. Experimente, durch welche die Besucher der Veranstaltung gefährdet werden könnten, insbesondere Experimente auf dem Gebiet der Hypnose und der Suggestion oder Telepathie, bei denen sich der Veranstalter Personen aus dem Kreis der Besucher der Veranstaltung bedient,
 - 2. Peepshows oder solche Veranstaltungen, die eine verrohende Wirkung ausüben oder das sittliche Empfinden verletzen,
-- 3. das Aufstellen oder der Betrieb von Spielapparaten, wenn die Veranstaltungsstätte nicht mindestens 150 m von Hauptschulen und Polytechnischen Lehrgängen, mittleren und höheren Schulen, vergleichbaren Privatschulen oder Jugendzentren entfernt ist, wobei die Entfernung aus der kürzesten Gehverbindung zwischen dem Eingang der Veranstaltungsstätte und dem Eingang der in Betracht kommenden Einrichtung auf Verkehrsflächen, die zumindest für den Fußgängerverkehr von jedermann unter den gleichen Bedingungen genützt werden können, zu ermitteln ist,
-- 4. das Aufstellen und der Betrieb von mehr als drei Spielapparaten je Veranstaltungsstätte, ausgenommen bei örtlich vorübergehender Verwendung in Ausübung von Schaustellergeschäften in mobilen Veranstaltungsstätten,
-- 5. das Aufstellen oder der Betrieb von Spielapparaten, die eine verrohende Wirkung ausüben oder das sittliche Empfinden erheblich verletzen oder von Geldspielapparaten. Dies ist jedenfalls anzunehmen, wenn Gegenstand des Spieles die in naturalistischer Weise dargestellte Tötung, Verletzung oder Herabsetzung von Menschen wegen ihres Geschlechtes, ihrer Rasse, ihrer nationalen oder ethnischen Herkunft oder ihres religiösen Bekenntnisses ist. Vom Verbot der Aufstellung und des Betriebes von Geldspielapparaten ausgenommen sind Warenausspielungen im Sinne des § 4 Abs. 3 des Glücksspielgesetzes, BGBl. Nr. 620/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 90/1998.
-(2) Spielapparate im Sinne dieses Gesetzes sind zur Durchführung von Spielen bestimmte Geräte mit mechanischen oder elektronischen Vorrichtungen. Geräte mit Vorrichtungen, die über einen Münzeinwurf oder über eine elektronische Registrierung des Spielergebnisses verfügen, gelten nicht als Spielapparate, wenn der Spielerfolg ausschließlich von der Geschicklichkeit des Spielenden abhängt, mit ihnen nicht um vermögenswerte Gewinne oder Verluste gespielt werden kann und sie nicht bei Erreichung eines bestimmten Spielerfolges eine weitere Spielzeit ohne neuerlichen Münzeinwurf (Freispiele) ermöglichen.
-(3) Geldspielapparate im Sinne dieses Gesetzes sind Spielapparate, mit denen um vermögenswerte Gewinne oder Verluste gespielt werden kann. Ob die Entscheidung über Gewinn oder Verlust ausschließlich oder überwiegend vom Zufall oder von der Geschicklichkeit des Spielers abhängt oder ob der Gewinn vom Geldspielapparat selbst oder auf andere Weise ausgefolgt wird, ist unerheblich. Spielapparate, die nach ihrer Art und Beschaffenheit (insbesondere Aufzählvorrichtungen) zur Verwendung als Geldspielapparate geeigent sind, gelten selbst dann als solche, wenn in Hinweisen und Ankündigungen die Erzielung eines Gewinnes ausgeschlossen wird. Freispiele gelten nicht als Gewinn.
+- 3. das Aufstellen oder der Betrieb von Geschicklichkeitsautomaten, wenn die Veranstaltungsstätte nicht mindestens 150 m von Kindergärten, Schulen, Horten, Jugendheimen sowie Jugendzentren entfernt ist, wobei die Entfernung aus der kürzesten Gehverbindung zwischen dem Eingang der Veranstaltungsstätte und dem Eingang der in Betracht kommenden Einrichtung auf Verkehrsflächen, die zumindest für den Fußgängerverkehr von jedermann unter den gleichen Bedingungen genützt werden können, zu ermitteln ist,
+- 4. das Aufstellen und der Betrieb von mehr als drei Geschicklichkeitsautomaten je Veranstaltungsstätte, ausgenommen bei örtlich vorübergehender Verwendung in Ausübung von Schaustellergeschäften in mobilen Veranstaltungsstätten,
+- 5. das Aufstellen oder der Betrieb von Spielautomaten, die eine verrohende Wirkung ausüben oder das sittliche Empfinden erheblich verletzen. Dies ist jedenfalls anzunehmen, wenn Gegenstand des Spieles die in naturalistischer Weise dargestellte Tötung, Verletzung oder Herabsetzung von Menschen wegen ihres Geschlechtes, ihrer Rasse, ihrer nationalen oder ethnischen Herkunft oder ihres religiösen Bekenntnisses ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG12005145","since":"1994-02-01"} -->
@@ -246,15 +547,15 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 (2) Bei Staats- oder Landestrauer kann die Landesregierung durch Verordnung während des durch den Anlaß gebotenen Zeitraumes die Durchführung von bestimmten, mit der öffentlichen Trauer in Widerspruch stehenden Veranstaltungen untersagen. Eine solche Verordnung ist im Rundfunk oder in der im Burgenland auflagenstärksten Tageszeitung zu verlautbaren. Sie wird mit der Verlautbarung rechtswirksam.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12005146","since":"1994-02-01"} -->
+<!-- {"label":"§ 17","id":"LBG40013073","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
-**VII. Abschnitt**
+**VIII. Abschnitt**
 **Überwachung**
 **§ 17**
 **Allgemeines**
 (1) Die Behörde (§ 23) hat die Abhaltung von Veranstaltungen darauf zu überwachen, daß die Bestimmungen dieses Gesetzes, die auf Grund dieses Gesetzes erlassenen Verordnungen und Bescheide sowie die gesundheits-, bau-, feuer- und sicherheitspolizeilichen Erfordernisse beachtet werden.
 (2) Den mit der Überwachung betrauten Organen sowie den zugezogenen Sachverständigen ist jederzeit Zutritt zu allen Grundstücken und Räumen, die Veranstaltungsstätten sind, oder in denen sonst Veranstaltungen stattfinden, zu gewähren.
-(3) Die mit der Überwachung betrauten Organe sowie die zugezogenen Sachverständigen sind berechtigt, Spielapparate jederzeit auf ihre Betriebssicherheit sowie dahingehend zu überprüfen, ob ihre Aufstellung oder ihr Betrieb den Bestimmungen dieses Gesetzes entspricht. Diese Berechtigung schließt die Überprüfung des Apparates oder einzelner Teile desselben außerhalb des Aufstellungsortes mit ein. Ist zur Überprüfung des Gerätes die Durchführung von Spielen erforderlich, so ist dies den behördlichen Organen oder den zugezogenen Sachverständigen unentgeltlich zu ermöglichen.
+(3) Die mit der Überwachung betrauten Organe sowie die zugezogenen Sachverständigen sind berechtigt, Spielautomaten jederzeit auf ihre Betriebssicherheit sowie dahingehend zu überprüfen, ob ihre Aufstellung oder ihr Betrieb den Bestimmungen dieses Gesetzes entspricht. Diese Berechtigung schließt die Überprüfung des Spielautomaten oder einzelner Teile desselben außerhalb des Aufstellungsortes mit ein. Ist zur Überprüfung des Gerätes die Durchführung von Spielen erforderlich, so ist dies den behördlichen Organen oder den zugezogenen Sachverständigen unentgeltlich zu ermöglichen.
 (4) Zur Durchsetzung der Zutritts- und Überprüfungsrechte gemäß Abs. 2 und 3 kann unmittelbare behördliche Befehls- und Zwangsgewalt angewendet werden, wenn dies auf andere Weise nicht möglich ist.
 (5) Die mit der Überwachung der Veranstaltung betrauten Organe sind befugt, die für den ordnungsgemäßen Ablauf der Veranstaltung erforderlichen Anordnungen zu treffen und die dazu notwendigen Personenkontrollen und Zwangsmaßnahmen durchzuführen.
 (6) Der Veranstalter hat bei Veranstaltungen, bei denen den Besuchern Sitzplätze zur Verfügung stehen, den mit der Überwachung der Veranstaltung betrauten Organen die erforderlichen Anzahl geeigneter Sitzplätze unentgeltlich zur Verfügung zu halten, von denen aus der Gang der Veranstaltung und der Zuschauerraum genau beobachtet werden können.
@@ -289,20 +590,20 @@ Soweit es im Hinblick auf die Art der Veranstaltung erforderlich erscheint, kann
 (5) Bei Nichtbefolgung sind die Organe des öffentlichen Sicherheitsdienstes befugt, in Ausübung unmittelbaren Zwanges das Verlassen der Veranstaltungsstätte durchzusetzen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12005149","since":"1994-02-01"} -->
+<!-- {"label":"§ 21","id":"LBG40013074","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **§ 21**
-**Besondere Anordnungen bei Spielapparaten**
-(1) Besteht der begründete Verdacht, daß mit Spielapparaten gegen § 15 Abs. 1 Z 3 bis 5 verstoßen wird, haben die mit der Überwachung betrauten Organe diese Spielapparate samt ihrem Inhalt auf Kosten und Gefahr des Betreibers ohne vorausgehendes Verfahren zu entfernen.
-(2) Die Entfernung von Apparaten gemäß Abs. 1 ist durch Anschlag an der Amtstafel der für die Überwachung zuständigen Behörde (§ 23) kundzumachen, wenn der Eigentümer der Apparate der Behörde nicht bekannt ist. Der Anschlag hat die Aufforderung an den Eigentümer zu enthalten, sich innerhalb eines Monats bei der Behörde zu melden und sein Eigentum an den entfernten Spielapparaten nachzuweisen. Meldet sich der Eigentümer innerhalb dieser Frist nicht, so hat die Behörde die Beschlagnahme der Spielapparate samt ihrem Inhalt anzuordnen.
-(3) Ist der Eigentümer des Spielapparate der Behörde bekannt oder meldet er sich innerhalb der Frist des Abs. 2 zweiter Satz, hat die Behörde die Beschlagnahme der Spielapparate samt ihrem Inhalt anzuordnen, wenn dies erforderlich ist, um den Verfall zu sichern (§ 39 Abs. 1 VStG) oder um sicherzustellen, daß die Verwaltungsübertretungen nicht fortgesetzt begangen oder wiederholt werden.
+**Besondere Anordnungen bei Spielautomaten**
+(1) Besteht der begründete Verdacht, daß mit Spielautomaten gegen § 15 Z 3 bis 5 oder die Bestimmungen des III. Abschnitts verstoßen wird, haben die mit der Überwachung betrauten Organe diese Spielautomaten samt ihrem Inhalt auf Kosten und Gefahr der Betreiberin oder des Betreibers ohne vorausgehendes Verfahren zu entfernen.
+(2) Die Entfernung von Spielautomaten gemäß Abs. 1 ist durch Anschlag an der Amtstafel der für die Überwachung zuständigen Behörde (§ 23) kundzumachen, wenn die Eigentümerin oder der Eigentümer der Spielautomaten der Behörde nicht bekannt ist. Der Anschlag hat die Aufforderung an die Eigentümerin oder den Eigentümer zu enthalten, sich innerhalb eines Monats bei der Behörde zu melden und sein Eigentum an den entfernten Spielautomaten nachzuweisen. Meldet sich die Eigentümerin oder der Eigentümer innerhalb dieser Frist nicht, so hat die Behörde die Beschlagnahme der Spielautomaten samt ihrem Inhalt anzuordnen.
+(3) Ist die Eigentümerin oder der Eigentümer des Spielautomaten der Behörde bekannt oder meldet sie oder er sich innerhalb der Frist des Abs. 2 zweiter Satz, hat die Behörde die Beschlagnahme der Spielautomaten samt ihrem Inhalt anzuordnen, wenn dies erforderlich ist, um den Verfall zu sichern (§ 39 Abs. 1 VStG) oder um sicherzustellen, daß die Verwaltungsübertretungen nicht fortgesetzt begangen oder wiederholt werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40009909","since":"2005-07-01","amended_by":"LGBl. Nr. 7/2010"} -->
+<!-- {"label":"§ 22","id":"LBG40013075","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **§ 22**
 **Mitwirkung der Bundespolizei**
-Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 17 und des § 25 a - zur Unterstützung der Bezirksverwaltungsbehörde einzuschreiten durch:
+Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 30 und des § 25 a - zur Unterstützung der Bezirksverwaltungsbehörde einzuschreiten durch:
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen,
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 - 3. Überwachungsdienste gemäß § 17,
@@ -310,13 +611,13 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 17 un
 - 5. Zwangsmaßnahmen gemäß § 20 Abs. 5.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12005150","since":"1994-02-01"} -->
+<!-- {"label":"§ 23","id":"LBG40013076","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
-**VIII. Abschnitt**
+**IX. Abschnitt**
 **Behörden**
 **§ 23**
-(1) Die Landesregierung ist zuständig für die Erteilung der Bewilligung von Veranstaltungen im Umherziehen.
-(2) Die Bezirksverwaltungsbehörde ist zuständig für alle sonstigen bewilligungspflichtigen Veranstaltungen, für die Genehmigungen von Veranstaltungsstätten im Sinne des § 13 und für Überwachungen, soweit sie nicht unter Abs. 3 und 4 fallen.
+(1) Die Landesregierung ist unbeschadet der Bestimmungen des III. Abschnitts zuständig für die Erteilung der Bewilligung von Veranstaltungen im Umherziehen.
+(2) Die Bezirksverwaltungsbehörde ist unbeschadet der Bestimmungen des III. Abschnitts zuständig für alle sonstigen bewilligungspflichtigen Veranstaltungen, für die Genehmigungen von Veranstaltungsstätten im Sinne des § 13 und für Überwachungen, soweit sie nicht unter Abs. 3 und 4 fallen.
 (3) Die Gemeinde ist zuständig für anmeldepflichtige Veranstaltungen gemäß § 9 Abs. 1 und für deren Überwachung.
 (4) Im örtlichen Wirkungsbereich einer Bundespolizeibehörde ist diese für die Überwachung in sicherheitspolizeilicher Hinsicht zuständig.
 
@@ -328,55 +629,70 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 17 un
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 10 Abs. 3 bis 6, 11; 14 Abs. 3.; 17 Abs. 1; 19; 20) fallen in deren eigenen Wirkungsbereich.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40002116","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 25","id":"LBG40013077","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
-**IX. Abschnitt**
+**X. Abschnitt**
 **§ 25**
 **Strafbestimmungen**
 (1) Eine Verwaltungsübertretung begeht, wer
-- 1. bewilligungspflichtige Veranstaltungen (§ 3) ohne Bewilligung durchführt oder gegen die vorgeschriebenen Auflagen verstößt,
+- 1. gemäß § 3 Z 1 bis 6 bewilligungspflichtige Veranstaltungen ohne Bewilligung durchführt oder gegen die vorgeschriebenen Auflagen verstößt,
 - 2. anmeldepflichtige Veranstaltungen ohne rechtzeitige Anmeldung (§ 10 Abs. 1) oder vor Wirksamkeit der Anmeldung (§ 10 Abs. 10) durchführt, oder gegen die gemäß § 10 Abs. 4 bis 6 vorgeschriebenen Auflagen verstößt,
-- 3. es unterläßt, für eine vollständige Erfüllung der Aufgaben des Ordnerdienstes zu sorgen (§ 10 Abs. 7),
-- 4. eine gemäß § 11 Z 1 und Z 5 untersagte Veranstaltung abhält,
+- 3. es unterläßt für eine vollständige Erfüllung der Aufgaben des Ordnerdienstes zu sorgen (§ 10 Abs. 7),
+- 4. eine gemäß § 11 Z 1 und 5 untersagte Veranstaltung abhält,
 - 5. Veranstaltungen in einer nicht genehmigten Veranstaltungsstätte durchführt oder gegen gemäß § 13 vorgeschriebene Auflagen verstößt,
-- 6. als Veranstalter oder verantwortlicher Beauftragter bei der Veranstaltung nicht anwesend ist oder nicht dafür Sorge trägt, daß eine verläßliche und für die Veranstaltung verantwortliche Person während der ganzen Dauer der Veranstaltung anwesend ist,
+- 6. als Veranstalterin oder Veranstalter oder verantwortliche Beauftragte oder verantwortlicher Beauftragter bei der Veranstaltung nicht anwesend ist oder nicht dafür Sorge trägt, dass eine verlässliche und für die Veranstaltung verantwortliche Person während der ganzen Dauer der Veranstaltung anwesend ist,
 - 7. den Bewilligungsbescheid oder die Anmeldebestätigung nicht während der Dauer der Veranstaltung in Urschrift zur jederzeitigen Einsicht durch die Überwachungsorgane bereithält,
-- 8. den Bewilligungsbescheid für Veranstaltungen im Umherziehen nicht vor Beginn der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde dieser, zur Einsichtnahme vorlegt,
-- 9. nach § 15 Abs. 1 Z 1 und 2 und § 16 verbotene Veranstaltungen durchführt,
-- 10. Spielapparate innerhalb des im § 15 Abs. 1 Z 3 festgelegten Bereiches von 150m aufstellt oder betreibt oder wer mehr als drei Spielapparate je Veranstaltungsstätte aufstellt oder betreibt (§ 15 Abs. 1 Z 4),
-- 11. einen verbotenen Spielapparat (§ 15 Abs. 1 Z 5) aufstellt oder betreibt oder als Verfügungsberechtigter über den Aufstellungsort das Aufstellen oder Betreiben verbotener Spielapparate duldet oder eine Person einen verbotenen Spielapparat zur Aufstellung oder zum Betrieb im Land Burgenland überläßt, auch wenn der Ort der Übergabe außerhalb des Landes Burgenland gelegen ist,
-- 12. den mit der Überwachung betrauten Organen sowie den zugezogenen Sachverständigen den Zutritt zu den Veranstaltungsstätten verweigert (§ 17 Abs. 2),
-- 13. als Veranstalter den mit der Überwachung betrauten Organen nicht die erforderliche Zahl geeigneter Sitzplätze zur Verfügung stelle (§ 17 Abs. 6),
-- 14. entgegen der behördlichen Anordnung gemäß § 19 keinen ärztlichen Präsenzdienst bzw. Feuerwehr-Bereitschaftsdienst für die Dauer der Veranstaltung einrichtet,
-- 15. die Anordnungen der mit der Überwachung betrauten Behörde oder der Organe des öffentlichen Sicherheitsdienstes nicht befolgt,
-- 16. Gegenstände der in § 10 Abs. 7 Z 3 erwähnten Art in Veranstaltungsstätten einbringt (§ 10 Abs. 9).
-- 17. als Veranstalter von pferdesportlichen Veranstaltungen nach den näheren Bestimmungen des § 25a Pferde, die in einem österreichischen Zuchtbuch eingetragen sind oder sonst ihren Ursprung in Österreich haben, gegenüber Pferden, die in einem anderen Mitgliedsstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum in einem Zuchtbuch eingetragen sind oder sonst dort ihren Ursprung haben, bevorzugt behandelt oder eine solche Behandlung zulässt.
-(2) Übertretungen nach Abs. 1 sind, sofern keine gerichtlich strafbare Handlung vorliegt, von der Bezirksverwaltungsbehörde
-- 1. in den Fällen der Z 2 bis 8 und Z 12 bis 17 mit Geldstrafe bis zu 1.450 Euro,
-- 2. in den Fällen der Z 1 und 9 mit Geldstrafe bis zu 3.600 Euro,
-- 3. in den Fällen der Z 10 und 11 mit Geldstrafe bis zu 14.500 Euro
+- 8. den Bewilligungsbescheid für Veranstaltungen im Umherziehen nicht vor Beginn der Veranstaltung der Gemeinde des Veranstaltungsortes und der zuständigen Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion dieser, zur Einsichtnahme vorlegt,
+- 9. am Ort der Aufstellung von Glücksspielautomaten den Bewilligungsbescheid oder dessen Kopie den überprüfenden Organen auf Verlangen nicht vorweist oder gegen die Mitwirkungs- und Duldungspflichten des § 8s verstößt,
+- 10. nach § 15 Z 1 und 2 und § 16 verbotene Veranstaltungen durchführt,
+- 11. Geschicklichkeitsautomaten innerhalb des im § 15 Z 3 festgelegten Bereichs von 150 m aufstellt sowie betreibt oder wer mehr als drei Geschicklichkeitsautomaten je Veranstaltungsstätte aufstellt sowie betreibt (§ 15 Z 4),
+- 12. einen verbotenen Spielautomaten (§ 15 Z 5) aufstellt sowie betreibt oder als Verfügungsberechtigte oder Verfügungsberechtigter über den Aufstellungsort die Aufstellung sowie den Betrieb verbotener Spielautomaten duldet oder einer Person einen verbotenen Spielautomaten zur Aufstellung sowie zum Betrieb im Land Burgenland überlässt, auch wenn der Ort der Übergabe außerhalb des Landes Burgenland gelegen ist,
+- 13. im Zusammenhang mit dem Betrieb von Geschicklichkeitsautomaten Gewinne ausbezahlt,
+- 14. Geschicklichkeitsautomaten ohne Anmeldung aufstellt sowie betreibt,
+- 15. Automatensalons ohne Bewilligung betreibt,
+- 16. Glücksspielautomaten ohne Bewilligung aufstellt, betreibt oder zugänglich macht,
+- 17. als Vertragspartnerin oder Vertragspartner der Bewilligungsinhaberin zulässt, dass Glücksspielautomaten ohne Bewilligung aufgestellt, betrieben oder zugänglich gemacht werden,
+- 18. gegen Bewilligungsauflagen des III. Abschnitts nach diesem Landesgesetz verstößt,
+- 19. in einem Automatensalon oder in Betriebsräumlichkeiten mit Einzelaufstellung technische Hilfsmittel bereithält, mit sich führt oder einsetzt, die geeignet sind, sich selbst oder anderen einen Spielvorteil zu verschaffen oder den Spielablauf zu beeinflussen,
+- 20. als Geschäftsleiterin oder Geschäftsleiter oder als verantwortliche Person eines Automatensalons die Pflichten nach diesem Landesgesetz verletzt,
+- 21. als Vertragspartnerin oder Vertragspartner der Bewilligungsinhaberin die Pflichten nach diesem Landesgesetz verletzt,
+- 22. minderjährigen Personen den Zugang zu einem Automatensalon oder zu Betriebsräumlichkeiten mit Einzelaufstellung oder die Spielteilnahme an Glücksspielautomaten ermöglicht,
+- 23. den behördlichen Organen die Überprüfungen im Sinne des § 20 nicht ermöglicht,
+- 24. die Pflichten der Geldwäschevorbeugung verletzt,
+- 25. den mit der Überwachung betrauten Organen sowie den zugezogenen Sachverständigen den Zutritt zu den Veranstaltungsstätten, Automatensalons oder Betriebsräumlichkeiten mit Einzelaufstellung verweigert,
+- 26. als Veranstalterin oder Veranstalter den mit der Überwachung betrauten Organen nicht die erforderliche Zahl geeigneter Sitzplätze zur Verfügung stellt (§ 17 Abs. 6),
+- 27. entgegen der behördlichen Anordnung gemäß § 19 keinen ärztlichen Präsenzdienst bzw. Feuerwehr-Bereitschaftsdienst für die Dauer der Veranstaltung einrichtet,
+- 28. die Anordnungen der mit der Überwachung betrauten Behörde oder der Organe des öffentlichen Sicherheitsdienstes nicht befolgt,
+- 29. Gegenstände der in § 10 Abs. 7 Z 3 erwähnten Art in Veranstaltungsstätten einbringt (§ 10 Abs. 9),
+- 30. als Veranstalterin oder Veranstalter von pferdesportlichen Veranstaltungen nach den näheren Bestimmungen des § 25a Pferde, die in einem österreichischen Zuchtbuch eingetragen sind oder sonst ihren Ursprung in Österreich haben, gegenüber Pferden, die in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum in einem Zuchtbuch eingetragen sind oder sonst dort ihren Ursprung haben, bevorzugt behandelt oder eine solche Behandlung zuläßt.
+(2) Übertretungen nach Abs. 1 und 3 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde
+- 1. in den Fällen der Z 2 bis 9 und 25 bis 30 mit Geldstrafe bis zu 1 450 Euro,
+- 2. in den Fällen der Z 1 und 10 mit Geldstrafe bis zu 3 600 Euro,
+- 3. in den Fällen der Z 11 und 12 mit Geldstrafe bis zu 14 500 Euro,
+- 4. in den Fällen der Z 13 bis 24 mit Geldstrafe bis zu 22 000 Euro oder im Fall der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu sechs Wochen,
 zu bestrafen.
 (3) Der Versuch ist strafbar.
-(4) Im Wiederholungsfall oder bei Vorliegen sonstiger erschwerender Umstände können Gegenstände, die zur Begehung einer Verwaltungsübertretung verwendet wurden, nach Maßgabe des § 17 VStG für verfallen erklärt werden. Beim gesetzwidrigen Betrieb von Spielapparaten unterliegt auch der darin befindliche Inhalt dem Verfall.
+(4) Im Wiederholungsfall oder bei Vorliegen sonstiger erschwerender Umstände können Gegenstände, die zur Begehung einer Verwaltungsübertretung verwendet wurden, nach Maßgabe des § 17 VStG für verfallen erklärt werden. Beim gesetzwidrigen Betrieb von Spielautomaten unterliegt auch der darin befindliche Inhalt dem Verfall.
+(5) Glücksspielautomaten und alle an solche Automaten angeschlossenen Geräte, Spielprogramme oder sonstige technische Hilfsmittel, die entgegen diesem Landesgesetz aufgestellt, betrieben oder verwendet werden, können von der Behörde unabhängig von einer Bestrafung gemäß Abs. 2 samt ihrem Inhalt als verfallen erklärt werden.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"LBG12007314","since":"1999-07-03","amended_by":"LGBl. Nr. 38/1999"} -->
+<!-- {"label":"§ 25a","id":"LBG40013078","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
 **§ 25a**
 **Strafrechtliche Verantwortlichkeit bei pferdesportlichen Veranstaltungen**
-(1) Die Bestimmungen des § 25 Abs. 1 Z 17 gelten insbesondere für
+(1) Die Bestimmungen des § 25 Abs. 1 Z 30 gelten insbesondere für
 - 1. die Mindest- und Höchstanforderungen für die Meldung zu einer pferdesportlichen Veranstaltung,
 - 2. die schiedsrichterliche Beurteilung auf der Veranstaltung,
 - 3. die Einkünfte oder Gewinne aus derartigen Veranstaltungen.
-(2) Die Durchführung folgender Veranstaltungen bleibt von den Bestimmungen des § 25 Abs. 1 Z 17 unberührt:
+(2) Die Durchführung folgender Veranstaltungen bleibt von den Bestimmungen des § 25 Abs. 1 Z 30 unberührt:
 - 1. Veranstaltungen mit in einem bestimmten Zuchtbuch eingetragenen Pferden zwecks Verbesserung der Rasse,
 - 2. regionale Veranstaltungen zur Auswahl von Pferden,
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40012700","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
+<!-- {"label":"§ 26","id":"LBG40013079","since":"2012-01-11","amended_by":"LGBl. Nr. 2/2012"} -->
 
-**X. Abschnitt**
+**XI. Abschnitt**
 **§ 26**
 **Übergangs- und Schlußbestimmungen**
 (1) Dieses Gesetz tritt mit Beginn des der Verlautbarung folgenden Monats in Kraft.
@@ -393,6 +709,8 @@ zu bestrafen.
 - 9. das Gesetz vom 27. Juli 1945, StGBl. Nr. 101, über die Regelung des Berechtigungswesens in den Theater-, Konzert-, Kino-, Varieté-, Zirkus- und anderen Veranstaltungsbetrieben (Veranstaltungsbetriebsgesetz),
 - 10. das Gesetz vom 7. November 1983 über die Aufstellung und den Betrieb von Spielapparaten (Spielapparategesetz), LGBl. Nr. 8/1984.
 (4) Die Änderung des § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 59/2011 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Die im Gesetz in der Fassung der Novelle LGBl. Nr. 2/2012 vorgesehenen Verpflichtungen im Zusammenhang mit der elektronischen Anbindung an die Bundesrechenzentrum GmbH bestehen erst, wenn seitens der Bundesrechenzentrum GmbH eine Anbindung tatsächlich möglich ist.
+(6) Das Gesetz LGBl. Nr. 2/2012 wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG des Europäischen Parlaments und des Rates vom 20. Juli 1998, ABl. Nr. L 217 vom 05.08.1998 S. 18, unterzogen (Notifikationsnummer 2011/303/A).
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40012698","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
