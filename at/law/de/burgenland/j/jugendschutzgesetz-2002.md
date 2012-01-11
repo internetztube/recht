@@ -154,10 +154,11 @@ Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen
 (Anm: entfallen mit LGBl. Nr. 4/2007)
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40007513","since":"2007-01-20","amended_by":"LGBl. Nr. 4/2007"} -->
+<!-- {"label":"§ 15","id":"LBG40013026","since":"2012-01-11","amended_by":"LGBl. Nr. 3/2012"} -->
 
 **§ 15**
 **Schlussbestimmungen**
 (1) Dieses Gesetz tritt mit 1. Jänner 2002 in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das Burgenländische Jugendschutzgesetz 1986, LGBl. Nr. 19/1987, außer Kraft.
 (3) Die Änderungen des Titels sowie der §§ 1, 3 Z 4, § 6 Abs. 1, 2, 3, § 10 Abs. 1, 5, § 11 Abs. 1, 3, § 12 Abs. 2, 4, 5, 7 und § 13 Abs. 2 und der Entfall des § 14 durch die Novelle LGBl. Nr. 4/2007 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) Die Änderung des § 9 Abs. 1 und die Anfügungen der § 9 Abs. 3 und § 11 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 3/2012 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
