@@ -75,7 +75,7 @@ language_status: "official"
 § 8. Die Bundesanstalt Statistik Österreich hat die Erhebungsformulare einheitlich für das Bundesgebiet aufzulegen und für ihre kostenlose Zustellung an die Auskunftspflichtigen zu sorgen. Auf Verlangen sind die Erhebungsformulare auf elektronischem Weg zur Verfügung zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40135307","since":"2011-12-23","amended_by":"BGBl. II Nr. 443/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40135674","since":"2012-01-24","amended_by":"BGBl. II Nr. 18/2012"} -->
 
 **Mitwirkungspflichten**
 § 9. (1) Die Auskunftspflichtigen gemäß § 7 Abs. 1 und Abs. 2 sind verpflichtet, die von der Bundesanstalt Statistik Österreich aufgelegten Erhebungsformulare zeitgerecht, vollständig und dem besten Wissen entsprechend auszufüllen.
@@ -86,7 +86,7 @@ language_status: "official"
 - 1. von der Hafenverwaltung sowie von der Schleusenaufsicht Ottensheim gemäß Abs. 2;
 - 2. vom Auskunftspflichtigen gemäß § 7 Abs. 1 Z 1 lit. b und § 7 Abs. 2.
 (4) Die Bundesanstalt Statistik Österreich hat Vorsorge zu treffen, dass die Auskunftserteilung und die Übermittlung der Erhebungsformulare auf elektronischem Weg erfolgen kann.
-(5) Die elektronisch übermittelten Meldungen gemäß § 8.02 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 248/2005 in der Fassung BGBl. II Nr. 42/2011, können zu diesem Zweck an die Bundesanstalt Statistik Österreich weitergeleitet werden.
+(5) Die elektronisch übermittelten Meldungen gemäß § 8.02 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 289/2011, zuletzt geändert durch BGBl. II Nr. 410/2011, können zu diesem Zweck an die Bundesanstalt Statistik Österreich weitergeleitet werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40135308","since":"2011-12-23","amended_by":"BGBl. II Nr. 443/2011"} -->
