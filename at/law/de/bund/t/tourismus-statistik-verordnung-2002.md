@@ -13,13 +13,13 @@ language_status: "official"
 # Tourismus-Statistik-Verordnung 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038074","since":"2003-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40135845","since":"2012-01-27","amended_by":"BGBl. II Nr. 24/2012"} -->
 
 **Anordnung zur Erstellung der Statistik**
 § 1. (1) Die Bundesanstalt Statistik Österreich hat folgende Statistiken über den Tourismus zu erstellen:
 - 1. bis zum Ende eines jeden Kalendermonats eine Statistik der Ankünfte und Übernachtungen von Gästen des vorangegangenen Kalendermonats, gegliedert nach Unterkunftsarten und Herkunftsländern;
 - 2. jährlich bis Ende Oktober eine Statistik über die Zahl der Beherbergungsbetriebe und -betten zum Stichtag 31. Mai, gegliedert nach Wintersaison und Sommersaison.
-(2) Zur Erfüllung der Verpflichtungen Österreichs auf Grund der Richtlinie 95/57/EG über die Erhebung statistischer Daten im Bereich des Tourismus, ABl. Nr. L 291 vom 6. Dezember 1995, S 32 bis 39 (CELEX-Nr. 395L0057), ergänzt durch die Durchführungsbestimmungen 1999/35/EG, ABl. Nr. L 9 vom 15. Jänner 1999, S 23 bis 47 (CELEX-Nr. 399D0035), und für die Statistiken gemäß Abs. 1 hat die Bundesanstalt Statistik Österreich statistische Erhebungen gemäß dieser Verordnung durchzuführen.
+(2) Zur Erfüllung der Verpflichtungen Österreichs auf Grund der Verordnung (EU) Nr. 692/2011 über die europäische Tourismusstatistik und zur Aufhebung der Richtlinie 95/57/EG, ABl. Nr. L 192 vom 22.07.2011 S. 17, sowie für die Statistiken gemäß Abs. 1 hat die Bundesanstalt Statistik Österreich statistische Erhebungen gemäß dieser Verordnung durchzuführen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40038075","since":"2003-01-01"} -->
@@ -50,22 +50,22 @@ language_status: "official"
 (2) Die Bundesanstalt Statistik Österreich hat nach Anhörung der zuständigen Landesregierung festzustellen, bei welchen Gemeinden die Voraussetzungen gemäß Abs. 1 Z 7 vorliegen und bei welchen Erhebungsgemeinden diese wieder weggefallen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40038076","since":"2003-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40135846","since":"2012-01-27","amended_by":"BGBl. II Nr. 24/2012"} -->
 
 **Statistische Einheiten**
 § 3. Erhebungseinheiten sind:
-- 1. Beherbergungsbetriebe gemäß NACE Rev. 1 der Verordnung (EWG) Nr. 3037/90, ABl. Nr. L 293 vom 24. Oktober 1990, betreffend die statistische Systematik der Wirtschaftszweige ABl. Nr. L 293 vom 24. Oktober 1990;
+- 1. Beherbergungsbetriebe gemäß NACE Revision 2 der Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30.12.2006 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 295/2008, ABl. Nr. L 97 vom 9.4.2008 S. 13;
 - 2. Gäste.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40038077","since":"2003-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40135847","since":"2012-01-27","amended_by":"BGBl. II Nr. 24/2012"} -->
 
 **Erhebungsmerkmale, Periodizität der Erhebung**
 § 4. (1) In den Erhebungsgemeinden sind monatlich die Ankünfte, Übernachtungen und Herkunftsländer der Gäste zu erheben.
 (2) In den Erhebungsgemeinden ist zum Stichtag 31. Mai jährlich weiters zu erheben:
 - 1. Bei allen Beherbergungsbetrieben:
 Die Art des Beherbergungsbetriebes, die in der Winter- und Sommersaison verfügbare Anzahl der Gästebetten, Zusatzbetten und die Anzahl der Schlafplätze bei Matratzenlager, die Kalendermonate, in denen die Beherbergungsbetriebe voll oder auch teilweise geöffnet sind.
-- 2. Bei Hotels und hotelähnlichen Beherbergungsbetrieben zusätzlich:
+- 2. Bei Hotels und ähnlichen Beherbergungsbetrieben zusätzlich:
 Die Betriebsgruppe gemäß Klassifizierungsrichtlinien des Fachverbandes Hotellerie der Wirtschaftskammer Österreich und die Anzahl der Zimmer.
 
 ## § 5
@@ -77,11 +77,11 @@ Die Betriebsgruppe gemäß Klassifizierungsrichtlinien des Fachverbandes Hotelle
 - 2. bei Campingplätzen das verantwortliche Aufsichtsorgan, in Ermangelung eines solchen der Inhaber.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40060611","since":"2005-01-01","amended_by":"BGBl. II Nr. 502/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40135848","since":"2012-01-27","amended_by":"BGBl. II Nr. 24/2012"} -->
 
 **Durchführung der Erhebung der Ankünfte und Übernachtungen der Gäste**
 § 6. (1) Die Gemeinden gemäß § 2 Abs. 1 Z 7 haben die in § 4 Abs.1 angeführten Daten zu erheben. Zu diesem Zweck haben die Auskunftspflichtigen der Erhebungsgemeinde zu übermitteln:
-- 1. unverzüglich, spätestens jedoch innerhalb von 48 Stunden nach der Ankunft und nach der Abreise des jeweiligen Gastes die Meldedaten (§ 10 Meldegesetz 1991) “Ankunft” und “Abreise” jeweils verknüpft mit den Meldedaten des Gastes “Vornamen”, “Geburtsjahr” und “Herkunftsland” oder
+- 1. unverzüglich, spätestens jedoch innerhalb von 48 Stunden nach der Ankunft und nach der Abreise des jeweiligen Gastes die Meldedaten (§ 10 Meldegesetz 1991) „Ankunft“ und „Abreise“ jeweils verknüpft mit „Herkunftsland“ oder
 - 2. bis zum 5. eines jeden Kalendermonats den an Hand der in Z 1 angeführten Meldedaten “Ankunft”, “Abreise” und “Herkunftsland” des jeweiligen Gastes vollständig ausgefüllten und unterfertigten Betriebsbogen gemäß Abs. 3 über das vorangegangene Kalendermonat.
 (2) Die Bundesanstalt Statistik Österreich hat nach Anhörung der jeweiligen Erhebungsgemeinde unter Berücksichtigung deren technischen Gegebenheiten festzulegen, welche Art der Datenübermittlung gemäß Abs. 1 in der Gemeinde zur Anwendung kommt.
 (3) Die Bundesanstalt Statistik Österreich hat für die Datenübermittlung gemäß Abs. 1 Z 2 ein Erhebungsformular (“Betriebsbogen”) mit folgenden Datenfeldern aufzulegen:
@@ -100,7 +100,7 @@ Die Betriebsgruppe gemäß Klassifizierungsrichtlinien des Fachverbandes Hotelle
 - 4. die gemäß § 6 Abs. 1 Z 1 erhobenen Daten („Gästeblatt“) sowie die Betriebsbogen bis zum 31. Oktober des folgenden Kalenderjahres aufzubewahren und für allfällige Datenkorrektur- und Datenabgleichzwecke auf Aufforderung der Bundesanstalt Statistik Österreich jederzeit zu übermitteln.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40038080","since":"2003-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40135849","since":"2012-01-27","amended_by":"BGBl. II Nr. 24/2012"} -->
 
 **Durchführung der Erhebung der Zahl und Kapazität der Beherbergungsbetriebe**
 § 7. (1) Zur Durchführung der Erhebung der Kapazität der Beherbergungsbetriebe hat die Bundesanstalt Statistik Österreich ein Erhebungsformular für die Erhebung bei den Beherbergungsbetrieben (“Bestandsbogen”) und ein Formular für die Erhebung der Gemeindeergebnisse (“Gemeindebestandsbogen”) aufzulegen.
@@ -113,7 +113,7 @@ Die Betriebsgruppe gemäß Klassifizierungsrichtlinien des Fachverbandes Hotelle
 politischer Bezirk;
 - 2. Erhebungsstichtag;
 - 3. Gesamtsummen der einzelnen Erhebungsmerkmale gemäß § 4 Abs. 2 gegliedert nach Winter- und Sommersaison und Art der Beherbergungsbetriebe;
-- 4. Anzahl der in den einzelnen Kalendermonaten verfügbaren Betten in Hotels und hotelähnlichen Betrieben.
+- 4. Anzahl der in den einzelnen Kalendermonaten verfügbaren Betten in Hotels und ähnlichen Beherbergungsbetrieben.
 (4) Der Auskunftspflichtige hat den Bestandsbogen jährlich mit Stichtag 31. Mai auszufüllen und unterfertigt bis zum 5. Juni der Erhebungsgemeinde, in der sich der Beherbergungsbetrieb befindet, zu übermitteln.
 (5) Die jeweilige Erhebungsgemeinde hat:
 - 1. die Einhaltung der Auskunftspflicht gemäß Abs. 4 zu überwachen;
@@ -130,25 +130,23 @@ politischer Bezirk;
 (3) Die Bundesanstalt Statistik Österreich hat die Gemeindebogen und Gemeindebestandsbogen den Erhebungsgemeinden auch auf elektronischem Wege unentgeltlich zur Verfügung zu stellen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40060612","since":"2005-01-01","amended_by":"BGBl. II Nr. 502/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40135850","since":"2012-01-27","amended_by":"BGBl. II Nr. 24/2012"} -->
 
 **Aufwand- und Kostenersatz**
 § 9. (1) Die Bundesanstalt Statistik Österreich hat den Erhebungsgemeinden die bei der Mitwirkung an den Erhebungen entstandenen Kosten wie folgt abzufinden:
 - 1. monatlich mit einem Pauschalbetrag für die Mitwirkung bei den Erhebungen gemäß § 4 Abs. 1, der sich aus dem Grundbetrag in der Höhe von 3,58 Euro zuzüglich 0,42 Euro für jeden Beherbergungsbetrieb gemäß § 2 Abs. 1 Z 4 lit. a und b und 0,12 Euro für jeden Beherbergungsbetrieb gemäß § 2 Abs. 1 Z 4 lit. c bis h, Z 5 und 6, bei denen eine Erhebung durchgeführt worden ist, errechnet;
 - 2. für die Mitwirkung bei der Erhebung gemäß § 4 Abs. 2 zusätzlich ein Monatspauschalbetrag gemäß Z 1.
-(2) Der Bundesminister für Wirtschaft und Arbeit leistet der Bundesanstalt Statistik Österreich für die Erhebung im Bereich der privaten Beherbergungsbetriebe im Jahr 2005 einen Kostenersatz in der Höhe von 115 648 Euro. Dieser Betrag ist jährlich mit 3% zu valorisieren und gegebenenfalls auf volle Euro zu runden.
+(2) Der Bundesminister für Wirtschaft, Familie und Jugend leistet der Bundesanstalt für die Erhebung im Bereich der privaten Beherbergungsbetriebe jährlich einen pauschalen Kostenersatz. Dieser beträgt für das Jahr 2012 115 318 Euro. Dieser Beitrag ist jährlich mit 3% zu valorisieren und gegebenenfalls auf volle Euro zu runden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40060613","since":"2004-12-22","amended_by":"BGBl. II Nr. 502/2004"} -->
+<!-- {"label":"§ 10","id":"NOR40135851","since":"2012-01-27","amended_by":"BGBl. II Nr. 24/2012"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 10. (1) Diese Verordnung tritt mit Ausnahme von Abs. 2 mit 1. Jänner 2004 in Kraft.
 (2) § 17 der Verordnung über statistische Erhebungen auf dem Gebiet des Fremdenverkehrs, BGBl. Nr. 284/1986, in der Fassung BGBl. II Nr. 186/2001 wird wie folgt ergänzt:
-1. In Z 1 durch die Wortfolge “in den Jahren
-2000 bis 2002 .............................. 3,58 Euro”
-2. In Z 2 durch die Wortfolge “in den Jahren
-2000 bis 2002 .............................. 0,42 Euro”
-3. In Z 3 durch die Wortfolge “in den Jahren
-2000 bis 2002 .............................. 0,12 Euro”
+- 1. In Z 1 durch die Wortfolge “in den Jahren 2000 bis 2002 3,58 Euro”
+- 2. In Z 2 durch die Wortfolge “in den Jahren 2000 bis 2002 0,42 Euro”
+- 3. In Z 3 durch die Wortfolge “in den Jahren 2000 bis 2002 0,12 Euro”
 (3) § 9 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 564/2003 tritt mit 1. Jänner 2004 in Kraft.
 (4) § 6 Abs. 5 Z 4 und § 9 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 502/2004 treten mit 1. Jänner 2005 in Kraft.
+(5) Der Titel, § 1 Abs. 2, § 3 Z 1, § 4 Abs. 2 Z 2, § 6 Abs. 1 Z 1, § 7 Abs. 3 Z 4 und § 9 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 24/2012 treten mit dem der Kundmachung folgenden Tag in Kraft.
