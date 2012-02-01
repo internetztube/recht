@@ -500,9 +500,9 @@ sobald feststeht, dass der jeweilige Anlass die Dauer eines Monats überschreite
 § 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt oder der Versetzung in den Ruhestand im Sinne des § 20c GehG ist das Enden des Dienstverhältnisses gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 oder § 253b in der am 31. Dezember 2003 geltenden Fassung in Verbindung mit § 607 Abs. 10 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie beträgt
 | in der Entlohnungsgruppe | Entlohnungsstufe | Euro |
-| p 1 bis p 5, e, d, c, b | 150,4 € |
-| a | 1 bis 8I |
-| a | ab 9 | 191,0 € |
+| p 1 bis p 5, e, d, c, b | 154,8 € |
+| a | 1 bis 8 |
+| a | ab 9 | 196,6 € |
 (3) Ein Anspruch auf Verwaltungsdienstzulage besteht nicht für Zeiträume, für die ein Anspruch auf die Heeresdienstzulage nach § 85 besteht.
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 (5) (Anm.: mit Ablauf des 31.12.2003 außer Kraft getreten)
@@ -1276,29 +1276,29 @@ aufweisen.
 
 **Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für Schul- und Unterrichtspraktika im Entlohnungsschema I L**
 § 41. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
-| in der Entloh-nungs-stufe | in der |
-| Entlohnungsgruppe |
-| l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
-| Euro |
-| 1 | 2 382,8 | 2 156,5 | 1 963,7 | 1 837,3 | 1 681,0 | 1 513,3 |
-| 2 | 2 382,8 | 2 225,8 | 2 022,1 | 1 891,3 | 1 711,3 | 1 538,8 |
-| 3 | 2 382,8 | 2 295,2 | 2 080,4 | 1 945,6 | 1 743,2 | 1 563,5 |
-| 4 | 2 581,1 | 2 372,2 | 2 138,9 | 2 000,1 | 1 775,5 | 1 588,8 |
-| 5 | 2 779,9 | 2 538,8 | 2 197,0 | 2 054,3 | 1 809,4 | 1 614,1 |
-| 6 | 2 978,6 | 2 713,7 | 2 316,2 | 2 165,1 | 1 897,3 | 1 653,4 |
-| 7 | 3 178,0 | 2 888,7 | 2 458,6 | 2 279,9 | 1 986,9 | 1 714,1 |
-| 8 | 3 378,4 | 3 058,1 | 2 600,4 | 2 393,3 | 2 076,1 | 1 779,1 |
-| 9 | 3 579,6 | 3 234,3 | 2 764,1 | 2 523,7 | 2 164,8 | 1 846,5 |
-| 10 | 3 781,2 | 3 415,5 | 2 927,8 | 2 654,7 | 2 253,8 | 1 915,0 |
-| 11 | 3 982,8 | 3 575,7 | 3 093,9 | 2 787,2 | 2 342,1 | 1 984,3 |
-| 12 | 4 185,7 | 3 750,9 | 3 260,7 | 2 918,8 | 2 463,9 | 2 052,2 |
-| 13 | 4 387,4 | 3 926,1 | 3 426,8 | 3 051,7 | 2 585,9 | 2 121,7 |
-| 14 | 4 589,4 | 4 101,5 | 3 593,4 | 3 185,2 | 2 707,4 | 2 191,2 |
-| 15 | 4 791,7 | 4 276,8 | 3 760,0 | 3 318,3 | 2 828,9 | 2 285,9 |
-| 16 | 5 073,3 | 4 446,7 | 3 907,8 | 3 434,4 | 2 936,4 | 2 380,5 |
-| 17 | 5 341,3 | 4 668,3 | 4 063,6 | 3 558,1 | 3 049,0 | 2 473,9 |
-| 18 | 5 609,6 | 4 668,3 | 4 229,1 | 3 690,1 | 3 170,2 | 2 567,8 |
-| 19 | 5 876,6 | 5 000,2 | 4 380,7 | 3 809,7 | 3 280,4 | 2 661,6 |
+| in der | in der |
+| Entloh- | Entlohnungsgruppe |
+| nungs- | l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
+| stufe | Euro |
+| 1 | 2 454,9 | 2 222,8 | 2 025,1 | 1 895,4 | 1 735,1 | 1 563,1 |
+| 2 | 2 454,9 | 2 293,9 | 2 085,0 | 1 950,8 | 1 766,2 | 1 589,3 |
+| 3 | 2 454,9 | 2 365,1 | 2 144,8 | 2 006,5 | 1 798,9 | 1 614,6 |
+| 4 | 2 658,3 | 2 444,0 | 2 204,8 | 2 062,4 | 1 832,1 | 1 640,6 |
+| 5 | 2 862,2 | 2 614,9 | 2 264,3 | 2 118,0 | 1 866,8 | 1 666,5 |
+| 6 | 3 066,0 | 2 794,3 | 2 386,6 | 2 231,6 | 1 957,0 | 1 706,8 |
+| 7 | 3 270,5 | 2 973,8 | 2 532,6 | 2 349,4 | 2 048,9 | 1 769,1 |
+| 8 | 3 476,0 | 3 147,5 | 2 678,1 | 2 465,7 | 2 140,3 | 1 835,7 |
+| 9 | 3 682,3 | 3 328,2 | 2 846,0 | 2 599,4 | 2 231,3 | 1 904,9 |
+| 10 | 3 889,1 | 3 514,0 | 3 013,9 | 2 733,8 | 2 322,6 | 1 975,1 |
+| 11 | 4 095,9 | 3 678,3 | 3 184,2 | 2 869,7 | 2 413,2 | 2 046,2 |
+| 12 | 4 304,0 | 3 858,0 | 3 355,3 | 3 004,6 | 2 538,1 | 2 115,8 |
+| 13 | 4 510,8 | 4 037,7 | 3 525,6 | 3 140,9 | 2 663,2 | 2 187,1 |
+| 14 | 4 718,0 | 4 217,6 | 3 696,5 | 3 277,8 | 2 787,8 | 2 258,4 |
+| 15 | 4 925,5 | 4 397,4 | 3 867,4 | 3 414,3 | 2 912,4 | 2 355,5 |
+| 16 | 5 214,3 | 4 571,6 | 4 018,9 | 3 533,4 | 3 022,7 | 2 452,5 |
+| 17 | 5 489,1 | 4 798,9 | 4 178,7 | 3 660,3 | 3 138,2 | 2 548,3 |
+| 18 | 5 764,3 | 4 798,9 | 4 348,5 | 3 795,7 | 3 262,5 | 2 644,6 |
+| 19 | 6 038,1 | 5 139,3 | 4 503,9 | 3 918,3 | 3 375,5 | 2 740,8 |
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte.
 (4) Den Vertragslehrern des Entlohnungsschemas I L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
@@ -2601,21 +2601,23 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 **Funktionszulage**
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
 (2) Die Funktionszulage beträgt für Vertragsbedienstete
-| in der Bewertungs-gruppe | Euro |
-| v1/2 | 427,7 |
-| v1/3 | 535,5 |
-| v1/4 | 1 293,0 |
-| v2/2 | 46,4 |
-| v2/3 | 240,2 |
-| v2/4 | 350,9 |
-| v2/5 | 461,8 |
-| v2/6 | 895,9 |
-| v3/2, h1/2 | 34,2 |
-| v3/3, h1/3 | 120,1 |
-| v3/4, h1/4 | 212,4 |
-| v3/5 | 314,0 |
-| v4/2, h2/2 | 36,8 |
-| v4/3, h2/3 | 88,0 |
+| in der |
+| Bewertungs- | Euro |
+| gruppe |
+| v1/2 | 440,3 |
+| v1/3 | 551,3 |
+| v1/4 | 1 331,1 |
+| v2/2 | 47,8 |
+| v2/3 | 247,3 |
+| v2/4 | 361,3 |
+| v2/5 | 475,4 |
+| v2/6 | 922,3 |
+| v3/2, h1/2 | 35,2 |
+| v3/3, h1/3 | 123,6 |
+| v3/4, h1/4 | 218,7 |
+| v3/5 | 323,3 |
+| v4/2, h2/2 | 37,9 |
+| v4/3, h2/3 | 90,6 |
 (3) Durch die für die Bewertungsgruppen v1/4 und v2/6 vorgesehene Funktionszulage gelten alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (3a) Vertragsbedienstete der Bewertungsgruppen v1/4 und v2/6 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 3 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
 (3b) Hat die Vertragsbedienstete oder der Vertragsbedienstete eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
