@@ -561,7 +561,7 @@ Anm. 1: Art. 3 Z 24 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 15 Abs. 3 
 (4) Sämtliche Mitglieder der Stiftungsorgane sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen im Rahmen ihrer Tätigkeit bekannt werdenden Umstände der Stiftung und der mit ihr verbundenen Unternehmen verpflichtet. Diese Geheimhaltungsverpflichtung besteht auch nach ihrem Ausscheiden als Mitglied eines Stiftungsorgans fort. Bei Ausscheiden sind alle schriftlichen Unterlagen, welche Angelegenheiten der Stiftung und der mit ihr verbundenen Unternehmen betreffen, an die Stiftung zurückzustellen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40119462","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40136842","since":"2012-02-01","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Stiftungsrat**
 § 20. (1) Die Mitglieder des Stiftungsrates werden nach Maßgabe der nachfolgenden Bestimmungen bestellt:
@@ -580,7 +580,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 - 3. Personen, die in einem anderen Organ des Österreichischen Rundfunks tätig sind; dieser Ausschlussgrund gilt nicht für die gemäß Abs. 1 Z 4 bestellten Mitglieder;
 - 4. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem sonstigen Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) stehen;
 - 5. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, ferner Personen die Angestellte einer politischen Partei sind oder eine leitende Funktion einer Bundes- oder Landesorganisation einer politischen Partei bekleiden sowie Volksanwälte, der Präsident des Rechnungshofes und Personen, die eine der genannten Funktionen innerhalb der letzten vier Jahre ausgeübt haben;
-- 6. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes;
+- 6. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes;
 - 7. Personen, die einem Klub eines allgemeinen Vertretungskörpers zur Dienstleistung zugewiesen sind;
 - 8. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
 - 9. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in § 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
@@ -685,7 +685,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 (3) Die Direktoren und Landesdirektoren haben das Recht, vom Stiftungsrat gehört zu werden, wenn der Generaldirektor Vorschlägen von ihrer Seite nicht Rechnung trägt. In diesem Falle sind die Betroffenen den diesbezüglichen Beratungen des Stiftungsrates beizuziehen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40119466","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40136844","since":"2012-02-01","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Qualifikation**
 § 26. (1) Personen, die im Österreichischen Rundfunk die Funktion des Generaldirektors, eines Direktors, eines Landesdirektors oder eines leitenden Angestellten ausüben, müssen folgende Voraussetzungen erfüllen:
@@ -696,7 +696,7 @@ Mit den Funktionen des Generaldirektors, eines Direktors oder eines Landesdirekt
 - 1. Personen, die in einem Arbeitsverhältnis zu einem mit dem Österreichischen Rundfunk im Sinne des § 228 Abs. 3 UGB verbundenen Unternehmens stehen;
 - 2. Personen, die in einem anderen Organ des Österreichischen Rundfunks tätig sind;
 - 3. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem sonstigen Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) stehen;
-- 4. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes;
+- 4. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes;
 - 5. Personen, die einem Klub eines allgemeinen Vertretungskörpers zur Dienstleistung zugewiesen sind;
 - 6. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
 - 7. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
@@ -712,7 +712,7 @@ nicht betraut werden.
 (2) Bei der Auswahl von Bewerbern um eine ausgeschriebene Stelle sowie bei der Beförderung von Dienstnehmern ist in erster Linie die fachliche Eignung zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40132742","since":"2011-11-10","amended_by":"BGBl. I Nr. 97/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40136845","since":"2012-02-01","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Publikumsrat**
 § 28. (1) Zur Wahrung der Interessen der Hörer und Seher ist am Sitz des Österreichischen Rundfunks ein Publikumsrat einzurichten.
@@ -721,7 +721,7 @@ nicht betraut werden.
 - 2. Personen, die in einem anderen Organ des Österreichischen Rundfunks tätig sind; dieser Ausschlussgrund gilt nicht für die vom Publikumsrat bestellten Mitglieder des Stiftungsrates;
 - 3. Personen, die in einem Arbeits- oder Gesellschaftsverhältnis zu einem sonstigen Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) stehen;
 - 4. Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments, ferner Personen, die Angestellte einer politischen Partei sind oder eine leitende Funktion einer Bundes- oder Landesorganisation einer politischen Partei bekleiden sowie Volksanwälte, der Präsident des Rechnungshofes und Personen, die eine der genannten Funktionen innerhalb der letzten vier Jahre ausgeübt haben;
-- 5. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeitergesetzes;
+- 5. Personen, die in einem Dienstverhältnis zu einem Klub eines allgemeinen Vertretungskörpers stehen sowie parlamentarische Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes;
 - 6. Personen, die einem Klub eines allgemeinen Vertretungskörpers zur Dienstleistung zugewiesen sind;
 - 7. Angestellte von Rechtsträgern der staatsbürgerlichen Bildungsarbeit im Bereich der politischen Parteien (§ 1 PubFG, BGBl. Nr. 369/1984);
 - 8. Mitarbeiter des Kabinetts eines Bundesministers oder Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes genannten Organs des Bundes oder eines Landes;
