@@ -88,12 +88,13 @@ Unbeschadet der in den §§ 5 und 6 bestehenden Verpflichtungen ist es jedermann
 Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen Veranstaltungen ist jungen Menschen bis zur Vollendung des 14. Lebensjahres nur in der Zeit von 5.00 Uhr bis 22.00 Uhr und bis zur Vollendung des 16. Lebensjahres nur in der Zeit von 5.00 Uhr bis 1.00 Uhr erlaubt. Darüber hinaus dürfen sich junge Menschen bis zur Vollendung des 16. Lebensjahres jeweils nur mit einer Begleitperson an allgemein zugänglichen Orten aufhalten oder öffentliche Veranstaltungen besuchen oder wenn ein rechtfertigender Grund (z. B. Heimweg) vorliegt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40002731","since":"2002-01-01"} -->
+<!-- {"label":"§ 9","id":"LBG40013024","since":"2012-02-01","amended_by":"LGBl. Nr. 3/2012"} -->
 
 **§ 9**
 **Für junge Menschen verbotene Lokale und Betriebsräumlichkeiten**
-(1) Junge Menschen dürfen sich nicht in Lokalen oder Betriebsräumlichkeiten aufhalten, sofern diese wegen ihrer Art, Lage, Ausstattung oder Betriebsweise junge Menschen in ihrer Entwicklung im Sinne des § 1 dieses Gesetzes gefährden könnten, wie z. B. Lokale und Räumlichkeiten in denen Prostitution oder die Anbahnung von Prostitution ausgeübt wird, Peepshows, Swingerclubs, Branntweinschenken, Wettbüros oder Glücksspielhallen.
+(1) Junge Menschen dürfen sich nicht in Lokalen oder Betriebsräumlichkeiten aufhalten, sofern diese wegen ihrer Art, Lage, Ausstattung oder Betriebsweise junge Menschen in ihrer Entwicklung im Sinne des § 1 dieses Gesetzes gefährden könnten, wie z. B. Lokale und Räumlichkeiten in denen Prostitution oder die Anbahnung von Prostitution ausgeübt wird, Peepshows, Swingerclubs, Wettbüros oder Glücksspielhallen.
 (2) Die Landesregierung kann darüber hinaus durch Verordnung bestimmen, in welchen sonstigen Lokalen und Räumlichkeiten, die wegen ihrer Art, Lage, Ausstattung oder Betriebsweise junge Menschen in ihrer Entwicklung gefährden können, der Aufenthalt von jungen Menschen verboten ist.
+(3) Jungen Menschen ist der Zutritt zu Räumlichkeiten, in denen Glücksspielautomaten im Rahmen der Einzelaufstellung aufgestellt sind, verboten. Personen, in deren Räumlichkeiten Glücksspielautomaten im Rahmen der Einzelaufstellung betrieben werden, sind verpflichtet, zu gewährleisten, dass junge Menschen keinen Zutritt zu diesen Räumlichkeiten haben, und in diesem Sinne durch ein Identifikationssystem sicher zu stellen, dass junge Menschen diese Räumlichkeiten nicht betreten können.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40007508","since":"2007-01-20","amended_by":"LGBl. Nr. 4/2007"} -->
@@ -110,13 +111,14 @@ Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen
 (5) Die Landesregierung kann mit Verordnung Medien, Datenträger (zB Abbildungen, Schriften, Filme, Videos, CD, DVD, Disketten oder ähnliche Informationsträger), Gegenstände und Dienstleistungen, die eine Gefährdung im Sinne des Abs. 1 bewirken können, als jugendgefährdend bezeichnen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40007509","since":"2007-01-20","amended_by":"LGBl. Nr. 4/2007"} -->
+<!-- {"label":"§ 11","id":"LBG40013025","since":"2012-02-01","amended_by":"LGBl. Nr. 3/2012"} -->
 
 **§ 11**
 **Alkohol, Tabakwaren und sonstige Rausch- und Suchtmittel**
 (1) Jungen Menschen bis zum vollendeten 16. Lebensjahr ist der Erwerb, der Besitz und der Konsum von alkoholischen Getränken und Tabakwaren an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen verboten.
 (2) Junge Menschen dürfen Drogen und Stoffe, die geeignet sind, rauschähnliche Zustände, Süchtigkeit, Betäubung oder physische und psychische Erregungszustände hervorzurufen und nicht unter das Suchtmittelgesetz, BGBl. I Nr. 112/1997 in der Fassung BGBl. I Nr. 51/2001 fallen, nicht besitzen oder zu sich nehmen. Dies gilt nicht, wenn deren Anwendung über ärztliche Anordnung zu Heilzwecken erfolgt.
 (3) Es ist verboten, jungen Menschen bis zum vollendeten 16. Lebensjahr alkoholische Getränke und Tabakwaren an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen anzubieten oder an sie abzugeben.
+(4) Abweichend von Abs. 1 und 2 ist der Erwerb und Besitz der genannten Substanzen nicht verboten, wenn der Erwerb oder Besitz Folge eines Testkaufes ist, der durch eine Einrichtung veranlasst wurde, die von der Behörde zur Durchführung solcher Testkäufe ermächtigt worden ist.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40007510","since":"2007-01-20","amended_by":"LGBl. Nr. 4/2007"} -->
