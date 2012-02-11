@@ -27,18 +27,20 @@ Der Schulsprengel der Landesberufsschule Pinkafeld umfasst das gesamte Landesgeb
 Baumaschinentechnik, Bürsten- und Pinselmacherin/Bürsten- und Pinselmacher, Fertigteilhausbau, Hafnerin/Hafner, Korb- und Möbelflechterin/Korb- und Möbelflechter, Kraftfahrzeugtechnik, Landmaschinentechnikerin/Landmaschinentechniker, Maschinenbautechnik, Maschinenfertigungstechnik, Maurerin/Maurer, Metalltechnik - Metallbautechnik, Metalltechnik - Metallbearbeitungstechnik, Platten- und Fliesenlegerin/Platten- und Fliesenleger, Schalungsbauerin/Schalungsbauer, Straßenerhaltungsfachfrau/Straßenerhaltungsfachmann, Tiefbauerin/Tiefbauer, Tischlerei, Zimmerei.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40004061","since":"2004-06-24"} -->
+<!-- {"label":"§ 3","id":"LBG40013147","since":"2012-02-11","amended_by":"LGBl. Nr. 10/2012"} -->
 
 **§ 3**
-Der Schulsprengel der Berufsschule Mattersburg umfasst das gesamte Landesgebiet für die Schulpflichtigen der nachstehenden Lehrberufe:
+(1) Der Schulsprengel der Berufsschule Mattersburg umfasst das gesamte Landesgebiet für die Schulpflichtigen der nachstehenden Lehrberufe:
 Metalltechnik - Blechtechnik, Karosseriebautechnik, Kupferschmiedin/Kupferschmied, Rohrleitungsmonteurin/Rohrleitungsmonteur, Sanitär- und Klimatechnikerin - Lüftungsinstallation/Sanitär- und Klimatechniker - Lüftungsinstallation, Sanitär- und Klimatechnikerin - Gas- und Wasserleitungsinstallation/Sanitär- und Klimatechniker - Gas- und Wasserleitungsinstallation, Sanitär- und Klimatechnikerin - Gas- und Wasserleitungsinstallation sowie Heizungsinstallation/Sanitär- und Klimatechniker - Gas- und Wasserleitungsinstallation sowie Heizungsinstallation (Doppellehrberuf), Spenglerin/Spengler, Spenglerin sowie Sanitär- und Klimatechniker - Gas- und Wasserleitungsinstallation/Spengler sowie Sanitär- und Klimatechniker - Gas- und Wasserleitungsinstallation (Doppellehrberuf).
+(2) Der Schulsprengel der Berufsschule Mattersburg umfasst die Freistädte Eisenstadt und Rust sowie alle Gemeinden der Bezirke Neusiedl am See, Eisenstadt-Umgebung und Mattersburg für die Schulpflichtigen des Lehrberufs Mechatronikerin/Mechatroniker.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40004062","since":"2004-06-24"} -->
+<!-- {"label":"§ 4","id":"LBG40013148","since":"2012-02-11","amended_by":"LGBl. Nr. 10/2012"} -->
 
 **§ 4**
-Der Schulsprengel der Berufsschule Oberwart umfasst das gesamte Landesgebiet für die Schulpflichtigen der nachstehenden Lehrberufe:
-Elektrobetriebstechnik mit Schwerpunkt Prozess- und Busleittechnik, Elektroanlagentechnik, Elektroinstallationstechnik mit Schwerpunkt Busleittechnik, Elektroenergietechnik, Mechatronik.
+(1) Der Schulsprengel der Berufsschule Oberwart umfasst das gesamte Landesgebiet für die Schulpflichtigen der nachstehenden Lehrberufe:
+Elektrobetriebstechnik mit Schwerpunkt Prozess- und Busleittechnik, Elektroanlagentechnik, Elektroinstallationstechnik mit Schwerpunkt Busleittechnik, Elektroenergietechnik.
+(2) Der Schulsprengel der Berufsschule Oberwart umfasst alle Gemeinden der Bezirke Oberpullendorf, Oberwart, Güssing und Jennersdorf für die Schulpflichtigen des Lehrberufs Mechatronikerin/Mechatroniker.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40004063","since":"2004-06-24"} -->
@@ -176,7 +178,8 @@ Mobilitätsservice, Reisebüroassistentin/Reisebüroassistent;
 Veranstaltungstechnik.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40004064","since":"2004-06-24"} -->
+<!-- {"label":"§ 6","id":"LBG40013149","since":"2012-02-11","amended_by":"LGBl. Nr. 10/2012"} -->
 
 **§ 6**
-Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 19. Mai 1998 über die Schulsprengel der öffentlichen Berufsschulen, LGBl. Nr. 44, außer Kraft.
+(1) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 19. Mai 1998 über die Schulsprengel der öffentlichen Berufsschulen, LGBl. Nr. 44, außer Kraft.
+(2) § 3 Abs. 1 und 2, § 4 Abs. 1 und 2 und § 6 Abs. 1 der Novelle LGBl. Nr. 10/2012 treten mit dem der Kundmachung folgenden Tag in Kraft.
