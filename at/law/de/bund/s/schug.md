@@ -623,6 +623,7 @@ Wenn für ein Prüfungsgebiet mehrere Lehrer als Prüfer gemäß Z 4 in Betracht
 § 36. (1) Vorprüfungen haben nach den Aufgaben und dem Lehrplan der betreffenden Schulform für das erstmalige Antreten am Ende der vorletzten oder in der letzten Schulstufe, jedoch vor dem Haupttermin der Hauptprüfung stattzufinden. Die konkreten Prüfungstermine für die einzelnen Prüfungsgebiete (Teilprüfungen) sind nach Maßgabe näherer Regelungen durch Verordnung des zuständigen Bundesministers sowie unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse durch die zuständige Schulbehörde festzulegen.
 (2) Hauptprüfungen haben stattzufinden:
 - 1. für die erstmalige Abgabe der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1 innerhalb des 2. Semesters der letzten Schulstufe,
+- 1a. für die Präsentation und Diskussion der abschließenden Arbeit im Zeitraum nach erfolgter Abgabe gemäß Z 1 und dem Ende des als Haupttermin vorgesehenen Prüfungstermins,
 - 2. für das erstmalige Antreten zur Klausurprüfung und zur mündlichen Prüfung innerhalb der letzten neun oder, wenn es die Terminorganisation erfordert, zehn Wochen des Unterrichtsjahres (Haupttermin) und
 - 3. im Übrigen
   - a) innerhalb der ersten sieben Wochen des Schuljahres,
