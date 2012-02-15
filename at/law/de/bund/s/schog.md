@@ -156,7 +156,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - m) unter Freizeitpädagogen (Erziehern für die Freizeit an ganztägigen Schulformen) Personen mit erfolgreichem Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40119284","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
+<!-- {"label":"§ 8a","id":"NOR40136101","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
 § 8a. (1) Der zuständige Bundesminister hat für die öffentlichen Schulen, ausgenommen Schulen für Berufstätige mit modularer Unterrichtsorganisation, unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, insbesondere in Klassen mit einer Klassenschülerzahl von mehr als 30 Schülern, sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
@@ -167,7 +167,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - e) unter welchen Voraussetzungen in leistungsdifferenzierten Pflichtgegenständen Schülergruppen im Hinblick auf die Leistungsgruppen zu führen sind,
 - f) bei welcher Mindestzahl von zum Betreuungsteil angemeldeten Schülern an ganztägigen Schulformen Gruppen zu bilden sind und
 - g) bei welcher Mindestzahl von Schülern mit mangelnder Kenntnis der Unterrichtssprache Sprachförderkurse zu führen sind.
-Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
+Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse nicht erreicht, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefasst werden.
 (2) Wenn den Schulbehörden erster Instanz für die Schulen ihres Aufsichtsbereiches ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Erlassung von Verordnungen im Sinne des Abs. 1 der Schulbehörde erster Instanz, soweit keine verordnungsmäßige Regelung durch den zuständigen Bundesminister erfolgt ist (regionale Festlegung von Eröffnungs- und Teilungszahlen). Wenn ein Rahmen für die einsetzbaren Lehrerwochenstunden der einzelnen Schule zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch die Schulbehörde erster Instanz oder den zuständigen Bundesminister erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen). An Praxisschulen gemäß § 33a Abs. 1 obliegt die Regelung im Sinne des Abs. 1 gemäß § 33a Abs. 3 dem Rektor der Pädagogischen Hochschule, soweit keine verordnungsmäßige Regelung durch den zuständigen Bundesminister erfolgt ist (hochschulautonome Festlegung von Eröffnungs- und Teilungszahlen).
 (2a) An Schulen für Berufstätige mit modularer Unterrichtsorganisation hat der Schulleiter die in Abs. 1 und 2 genannten Bestimmungen zu erlassen.
 (3) (Grundsatzbestimmung) Anstelle der Abs. 1 und 2 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, die dort genannten Bestimmungen zu erlassen. Hiebei hat sich die Ausführungsgesetzgebung an den für die Erstellung der Stellenpläne (Art. IV Abs. 2 des Bundesverfassungsgesetzes BGBl. Nr. 215/1962) vorgegebenen Grundsätzen zu orientieren. Die diesbezüglichen Regelungen können an durch die Ausführungsgesetzgebung zu bestimmenden Behörden oder an die Schulen übertragen werden. Sofern eine Übertragung an die Schulen erfolgt, ist die Zuständigkeit zur Regelung dem Schulforum oder dem Schulgemeinschaftsausschuß zu übertragen.
@@ -348,10 +348,10 @@ zu führen.
 (4) Hauptschulen können als ganztägige Hauptschulen geführt werden.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40100883","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 18a","id":"NOR40136102","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Organisationsformen der Hauptschule**
-§ 18a. (1) Hauptschulen sind je nach den örtlichen Erfordernissen zu führen
+§ 18a. Hauptschulen sind je nach den örtlichen Erfordernissen zu führen
 - 1. als selbständige Hauptschulen oder
 - 2. als Hauptschulklassen, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Hauptschule.
@@ -393,11 +393,11 @@ Lehrplan der Sonderschule
 (2) Soweit für einzelne Arten der Sonderschule eigene Lehrpläne erlassen werden, ist in diesen vorzusehen, daß Schüler in jenen Unterrichtsgegenständen nach dem Lehrplan der Volksschule, der Hauptschule oder der Polytechnischen Schule unterrichtet werden können, in denen ohne Überforderung die Erreichung des Lehrzieles erwartet werden kann.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12127401","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40136103","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Sonderschulen.**
 **Aufbau der Sonderschule**
-§ 24. (1) Die Sonderschule umfaßt acht, im Falle der Einbeziehung der Polytechnischen Schule oder eines Berufsvorbereitungsjahres neun Schulstufen.
+§ 24. (1) Die Sonderschule umfasst neun Schulstufen. Die letzte Schulstufe ist das Berufsvorbereitungsjahr.
 (2) Die Einteilung der Klassen richtet sich nach dem Alter und der Bildungsfähigkeit der Schüler. In den Unterrichtsgegenständen Deutsch und Mathematik ist die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen, wenn dadurch der individuellen Lernsituation der Schüler besser entsprochen werden kann.
 (3) Für Sonderschulen, die nach dem Lehrplan der Volksschule, der Hauptschule oder der Polytechnischen Schule geführt werden, finden die §§ 11, 18 und 30 insoweit Anwendung, als dies die Aufgabe der Sonderschule zuläßt.
 (4) Sonderschulen können als ganztägige Sonderschulen geführt werden.
@@ -473,13 +473,14 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der Polytechnischen Schule (§ 28) Abweichungen vom Lehrplan festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12126504","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 30","id":"NOR40136106","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Polytechnischen Schulen.**
 **§ 30. Aufbau der Polytechnischen Schule.**
 (1) Die Polytechnische Schule umfaßt ein Schuljahr (9. Schulstufe).
 (2) Die Schüler der Polytechnischen Schule sind unter Bedachtnahme auf eine für die Unterrichtsführung erforderliche Mindestschülerzahl in Klassen zusammenzufassen.
-(3) Die Schüler mehrerer Klassen sind in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik entsprechend der Einstufung in Leistungsgruppen nach Möglichkeit in Schülergruppen zusammenzufassen.
+(3) Die Schüler mehrerer Klassen sind in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik entsprechend der Einstufung in Leistungsgruppen nach Möglichkeit in Schülergruppen zusammenzufassen. Die Zusammenfassung in Schülergruppen kann bei einem gemeinsamen Unterricht von Schülern mit sonderpädagogischem Förderbedarf und Schülern ohne sonderpädagogischen Förderbedarf entfallen.
+(3a) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von Schülern ohne sonderpädagogischen Förderbedarf und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Klassen der Polytechnischen Schule und Sonderschulklassen gemeinsam geführt werden.
 (4) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
 ## § 31
@@ -493,18 +494,18 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulgemeinschaftsausschusses, des Schulerhalters und des Bezirksschulrates (Kollegium) zu entscheiden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12126506","since":"1996-12-31","amended_by":"BGBl. Nr. 766/1996"} -->
+<!-- {"label":"§ 32","id":"NOR40136107","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-§ 32. Lehrer.
-(1) Der Unterricht in den Klassen der Polytechnischen Schule ist durch Fachlehrer zu erteilen.
+**§ 32. Lehrer.**
+(1) Der Unterricht in den Klassen der Polytechnischen Schule ist durch Fachlehrer zu erteilen. Für den integrativen Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen; für einzelne Unterrichtsgegenstände dürfen mit ihrer Zustimmung auch Lehrer eingesetzt werden, die keine besondere Ausbildung zur sonderpädagogischen Förderung besitzen.
 (2) Für die Polytechnischen Schulen sind die erforderlichen Lehrer zu bestellen. Für Polytechnische Schulen, die als selbständige Schule geführt werden, ist überdies ein Leiter zu bestellen.
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40100887","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40136108","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-§ 33. Klassenschülerzahl
-Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart.
+**§ 33. Klassenschülerzahl**
+Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
 
 ## § 33a
 <!-- {"label":"§ 33a","id":"NOR40100888","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
@@ -731,10 +732,10 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die Schulbehörde erster Instanz unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden mittleren Schule Abweichungen vom Lehrplan festzulegen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40119292","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
+<!-- {"label":"§ 56","id":"NOR40136113","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **§ 56. Lehrer.**
-(1) Der Unterricht in den Klassen der berufsbildenden mittleren Schulen und in den Modulen der Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
+(1) Der Unterricht in den Klassen der berufsbildenden mittleren Schulen und in den Modulen der Sonderformen mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
 (2) Für jede berufsbildende mittlere Schule sind, sofern sie nicht nach § 54 Abs. 2 einer berufsbildenden höheren Schule eingegliedert ist, ein Leiter sowie die erforderlichen Lehrer, im Falle der Gliederung in Fachabteilungen auch Abteilungsvorstände zu bestellen.
 (3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können in der Fachschule für Sozialberufe bei Bedarf Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 
@@ -1177,25 +1178,26 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden und der Kontrolle durch den Rechnungshof.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40082178","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 129","id":"NOR40136131","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **III. HAUPTSTÜCK.**
 **Übergangs- und Schlußbestimmungen.**
-(Anm.: § 129 aufgehoben durch BGBl. I Nr. 113/2006)
+**Kundmachung von Verordnungen**
+§ 129. Verordnungen auf Grund dieses Bundesgesetzes, die sich nur auf einzelne Schulen beziehen, sind einen Monat lang durch Anschlag in der betreffenden Schule kund zu machen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen und zumindest für die Dauer ihrer Geltung aufzubewahren. Auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40079543","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 130","id":"NOR40136132","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-§ 130.
-(1) Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
+**Schulbezeichnungen**
+§ 130. (1) Durch die Bestimmungen dieses Bundesgesetzes über die Bezeichnung von Schulen werden eigennamenähnliche Bezeichnungen einzelner Schulen nicht berührt.
 (2) Weiters können Schulen mit schulautonomen Schwerpunkten zusätzlich zur Schulart(form) eine auf die schulautonome Schwerpunktsetzung hinweisende Bezeichnung führen. Diese Zusatzbezeichnung ist in der schulautonomen Lehrplanbestimmung festzulegen.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Praxisschulen gemäß § 33a Abs. 1, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40130079","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 131","id":"NOR40136133","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-**§ 131.**
-(1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
+**Inkrafttreten, Außerkrafttreten**
+§ 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
 - a) Gegenüber den Ländern für die Ausführungsgesetzgebung zu den §§ 11 bis 14, 18 bis 21, 24 bis 27, 30 bis 33, 48 bis 51 und 129 Abs. 4 bis 6 mit dem Tage der Kundmachung; die Ausführungsgesetze der Länder sind innerhalb eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen;
 - b) für die Erlassung von Verordnungen auf Grund der Bestimmungen dieses Bundesgegesetzes mit dem Tage der Kundmachung, wobei diese Verordnungen jedoch erst gleichzeitig mit dem Inkrafttreten der Bestimmungen dieses Bundesgesetzes über die jeweilige Schulart, auf die sie sich beziehen, in Kraft zu setzen sind;
 - c) die §§ 130 bis 133 mit dem Tage der Kundmachung;
@@ -1297,10 +1299,19 @@ hinsichtlich des 2. Semesters mit 1. Februar 2010 und hinsichtlich der weiteren 
 (23) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2010 treten wie folgt in Kraft:
 - 1. § 8e Abs. 1, § 40 Abs. 1 sowie § 63 Abs. 5 treten mit 1. September 2010 in Kraft,
 - 2. (Grundsatzbestimmung) § 8e Abs. 3 erster Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2010 in Kraft zu setzen,
-- 3. § 8a Abs. 1 und 2a, § 8b Abs. 2a, § 35 Abs. 3, § 42 Abs. 1, § 43 Abs. 1 und 2, § 53 Abs. 2, § 56 Abs. 1, § 57, § 59 Abs. 1 Z 3, § 59 Abs. 1 letzter Satz, § 61 Abs. 1 lit. a und lit. d, § 62a, § 63a, § 66 Abs. 2, § 70 Abs. 1, § 71, § 73 Abs. 1 lit. a, b und c, § 75 Abs. 1 lit. a, b und c, § 77 Abs. 1 lit. a, b und c, § 95 Abs. 3 und 3a, § 99 Abs. 1, § 100, § 103 Abs. 3, § 107 Abs. 1, § 108 treten mit 1. September 2010 in Kraft und finden an den einzelnen in den Anwendungsbereich des Schulunterrichtsgesetzes für Berufstätige (SchUG-B), BGBl. I Nr. 33/1997, fallenden Schulen nach Maßgabe einer Verordnung der Bundesministerin für Unterricht, Kunst und Kultur ab dem Schuljahr 2010/11 oder ab dem Schuljahr 2011/12 Anwendung.
+- 3. § 8a Abs. 1 und 2a, § 8b Abs. 2a, § 35 Abs. 3, § 42 Abs. 1, § 43 Abs. 1 und 2, § 53 Abs. 2, § 56 Abs. 1, § 57, § 59 Abs. 1 Z 3, § 59 Abs. 1 letzter Satz, § 61 Abs. 1 lit. a und lit. d, § 62a, § 63a, § 66 Abs. 2, § 70 Abs. 1, § 71, § 73 Abs. 1 lit. a, b und c, § 75 Abs. 1 lit. a, b und c, § 77 Abs. 1 lit. a, b und c, § 95 Abs. 3 und 3a, § 99 Abs. 1, § 100, § 103 Abs. 3, § 107 Abs. 1, § 108 treten mit 1. September 2010 in Kraft und finden an den einzelnen in den Anwendungsbereich des Schulunterrichtsgesetzes für Berufstätige (SchUG-BKV), BGBl. I Nr. 33/1997, fallenden Schulen nach Maßgabe einer Verordnung der Bundesministerin für Unterricht, Kunst und Kultur ab dem Schuljahr 2010/11 oder ab dem Schuljahr 2011/12 Anwendung.
 (24) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2011 treten wie folgt in Kraft:
 - 1. § 8 lit. k, l und m, § 8d Abs. 1 sowie § 42 Abs. 2a treten mit 1. September 2011 in Kraft,
 - 2. (Grundsatzbestimmung) § 8d Abs. 3 sowie § 13 Abs. 2a treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2011 in Kraft zu setzen.
+(25) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 9/2012 geänderten oder eingefügten Bestimmungen und für das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmung sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 8a Abs. 1, § 18a, § 129 samt Überschrift, die Überschrift der §§ 130 und 131, die Überschrift des § 133 sowie § 133 Abs. 1 und 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 8 lit. c, § 8a Abs. 2a, § 28 Abs. 4, § 29 Abs. 2, § 52 Abs. 3, § 53 Abs. 2 und 4, § 55 Abs. 1, § 55a Abs. 1a, § 56 Abs. 1a, § 57 Abs. 1 und 3, § 59 Abs. 1 sowie Abs. 1 Z 2 und 3, § 61 Abs. 1 lit. a und d, § 62a, § 63a, § 66 Abs. 2, § 70 Abs. 1, § 71 Abs. 1, § 73 Abs. 1 lit. a, b und c, § 75 Abs. 1 lit. a, b und c, § 77 Abs. 1 lit. a, b und c, § 95 Abs. 3 und 3a, § 99 Abs. 1, § 100 Abs. 1, § 103 Abs. 3, § 107 Abs. 1 sowie § 108 Abs. 1 treten mit 1. September 2012 in Kraft,
+- 3. § 132 samt Überschrift tritt mit 1. September 2013 in Kraft,
+- 4. (Grundsatzbestimmung) § 24 Abs. 1, § 30 Abs. 3 und 3a, § 32 Abs. 1 und § 33 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen eines Jahres zu erlassen und mit 1. September 2012 in Kraft zu setzen,
+- 5. § 6 Abs. 2 tritt hinsichtlich der 10. Schulstufen von zumindest dreijährigen mittleren und höheren Schulen mit 1. September 2017 und hinsichtlich der weiteren Schulstufen dieser Schularten jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft,
+- 6. § 8a Abs. 2b, § 43 Abs. 1b, § 57 Abs. 2, § 71 Abs. 2, § 100 Abs. 2 sowie § 108 Abs. 2 treten mit 1. September 2017 in Kraft,
+- 7. § 132a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2012 folgenden Tag an erlassen werden, Verordnungen auf Grund der in Z 5 genannten Bestimmung allerdings bis spätestens zum Ablauf des 31. August 2016; sie treten frühestens mit den in Z 1, 2, 3 und 6 genannten Zeitpunkten bzw. mit den in Z 5 genannten Zeitpunkten in Kraft.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
@@ -1309,16 +1320,12 @@ hinsichtlich des 2. Semesters mit 1. Februar 2010 und hinsichtlich der weiteren 
 (1) Mit dem jeweiligen Wirksamwerden der Bestimmungen dieses Bundesgesetzes (§ 131) treten die entsprechenden bisherigen gesetzlichen Vorschriften über die Organisation der in diesem Bundesgesetz geregelten Schularten außer Kraft.
 (2) Die Bestimmungen des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, werden durch dieses Bundesgesetz nur insoweit berührt, als die Vorschriften dieses Bundesgesetzes über die Organisation der entsprechenden Schularten auch für die für die Minderheit in Betracht kommenden Schulen und Einrichtungen gelten.
 
-## § 132a
-<!-- {"label":"§ 132a","id":"NOR40067221","since":"2006-09-01"} -->
-
-§ 132a. Auf Studiengänge an Akademien für Sozialarbeit, die vor dem 1. September 2006 begonnen wurden, finden die Bestimmungen dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 91/2005 Anwendung.
-
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40019393","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
+<!-- {"label":"§ 133","id":"NOR40136135","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-§ 133. (1) Mit der Vollziehung des Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, ist der Bundesminister für Bildung, Wissenschaft und Kultur, hinsichtlich der Vorbereitung und Erlassung der Verordnungen auf Grund des § 5 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
-(2) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
+**Vollziehung**
+§ 133. (1) Mit der Vollziehung des Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, ist der Bundesminister für Unterricht, Kunst und Kultur, hinsichtlich der Vorbereitung und Erlassung der Verordnungen auf Grund des § 5 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
+(2) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Unterricht, Kunst und Kultur betraut.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161643","since":"1990-09-01"} -->
