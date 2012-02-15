@@ -79,10 +79,10 @@ language_status: "official"
 (11) Im Falle des Widerrufes der vorzeitigen Aufnahme bzw. im Falle des Abmeldens vom Besuch der 1. Schulstufe (Abs. 8) können die Eltern oder sonstigen Erziehungsberechtigten das Kind zum Besuch der Vorschulstufe anmelden. Die Anmeldung ist beim Leiter der Volksschule, an der das Kind die Vorschulstufe besuchen soll, vorzunehmen. Die Dauer des Besuches der Vorschulstufe ist in die Dauer der allgemeinen Schulpflicht nur einzurechnen, wenn während der allgemeinen Schulpflicht die 9. Schulstufe erfolgreich abgeschlossen wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12126169","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40136173","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Schulbesuch bei sonderpädagogischem Förderbedarf**
-§ 8. (1) Der Bezirksschulrat hat den sonderpädagogischen Förderbedarf für ein Kind auf Antrag der Eltern oder sonstigen Erziehungsberechtigten des Kindes, auf Antrag des Leiters der Schule, dem das Kind zur Aufnahme vorgestellt worden ist oder dessen Schule es besucht oder sonst von Amts wegen festzustellen, sofern dieses infolge physischer oder psychischer Behinderung dem Unterricht in der Volks- oder Hauptschule oder im Polytechnischen Schule ohne sonderpädagogische Förderung nicht zu folgen vermag, aber dennoch schulfähig ist. Zuständig zur Entscheidung ist der Bezirksschulrat, in dessen Bereich das Kind seinen Wohnsitz hat; wenn das Kind bereits eine Schule besucht, ist der Bezirksschulrat, in dessen Bereich die Schule gelegen ist, zuständig. Der Bezirksschulrat hat zur Feststellung, ob ein sonderpädagogischer Förderbedarf besteht, ein sonderpädagogisches Gutachten sowie erforderlichenfalls ein schul- oder amtsärztliches Gutachten und mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes ein schulpsychologisches Gutachten einzuholen. Ferner können Eltern oder sonstige Erziehungsberechtigte im Rahmen des Verfahrens Gutachten von Personen, welche das Kind bisher pädagogisch, therapeutisch oder ärztlich betreut haben, vorlegen. Auf Antrag der Eltern oder sonstigen Erziehungsberechtigten ist eine mündliche Verhandlung anzuberaumen. Der Bezirksschulrat hat die Eltern oder sonstigen Erziehungsberechtigten auf die Möglichkeit der genannten Antragstellungen hinzuweisen.
+§ 8. (1) Der Bezirksschulrat hat den sonderpädagogischen Förderbedarf für ein Kind auf Antrag der Eltern oder sonstigen Erziehungsberechtigten des Kindes, auf Antrag des Leiters der Schule, dem das Kind zur Aufnahme vorgestellt worden ist oder dessen Schule es besucht oder sonst von Amts wegen festzustellen, sofern dieses infolge physischer oder psychischer Behinderung dem Unterricht in der Volks- oder Hauptschule oder im Polytechnischen Schule ohne sonderpädagogische Förderung nicht zu folgen vermag. Zuständig zur Entscheidung ist der Bezirksschulrat, in dessen Bereich das Kind seinen Wohnsitz hat; wenn das Kind bereits eine Schule besucht, ist der Bezirksschulrat, in dessen Bereich die Schule gelegen ist, zuständig. Der Bezirksschulrat hat zur Feststellung, ob ein sonderpädagogischer Förderbedarf besteht, ein sonderpädagogisches Gutachten sowie erforderlichenfalls ein schul- oder amtsärztliches Gutachten und mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes ein schulpsychologisches Gutachten einzuholen. Ferner können Eltern oder sonstige Erziehungsberechtigte im Rahmen des Verfahrens Gutachten von Personen, welche das Kind bisher pädagogisch, therapeutisch oder ärztlich betreut haben, vorlegen. Auf Antrag der Eltern oder sonstigen Erziehungsberechtigten ist eine mündliche Verhandlung anzuberaumen. Der Bezirksschulrat hat die Eltern oder sonstigen Erziehungsberechtigten auf die Möglichkeit der genannten Antragstellungen hinzuweisen.
 (2) Im Rahmen der Verfahren gemäß Abs. 1 kann auf Verlangen oder mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten das Kind, sofern es die Volksschule oder die Hauptschule noch nicht besucht, für höchstens fünf Monate in die Volksschule oder die Hauptschule oder eine Sonderschule der beantragten Art, sofern es die Volksschule oder die Hauptschule bereits besucht, in eine Sonderschule der beantragten Art zur Beobachtung aufgenommen werden.
 (3) Sobald bei einem Kind auf die sonderpädagogische Förderung verzichtet werden kann, hat der Bezirksschulrat die Feststellung gemäß Abs. 1 aufzuheben. Für das Verfahren findet Abs. 1 Anwendung. Im Rahmen des Verfahrens kann auf Verlangen oder mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten das Kind für höchstens fünf Monate in die Volksschule oder die Hauptschule zur Beobachtung aufgenommen werden.
 (3a) Bei körperbehinderten und sinnesbehinderten Schülern, die in eine Sekundarschule nach Erfüllung der allgemeinen Aufnahmsvoraussetzungen der jeweiligen Schulart aufgenommen werden, ist die Feststellung gemäß Abs. 1 aufzuheben. Dies gilt nicht beim Besuch einer Sonderschule.
@@ -135,13 +135,12 @@ language_status: "official"
 (4) Der zureichende Erfolg eines im Abs. 1 oder 2 genannten Unterrichtes ist jährlich vor Schulschluß durch eine Prüfung an einer im § 5 genannten entsprechenden Schule nachzuweisen, soweit auch die Schüler dieser Schulen am Ende des Schuljahres beurteilt werden. Wird ein solcher Nachweis nicht erbracht, so hat der Bezirksschulrat anzuordnen, daß das Kind seine Schulpflicht im Sinne des § 5 zu erfüllen hat. Gegen die Entscheidung des Bezirksschulrates ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40019337","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40136176","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-**Besuch von Schulen, die keiner gesetzlich geregelten Schulart**
-**entsprechen**
+**Besuch von Schulen, die keiner gesetzlich geregelten Schulart entsprechen**
 § 12. (1) Die allgemeine Schulpflicht kann durch den Besuch von Schulen, die keiner gesetzlich geregelten Schulart entsprechen, erfüllt werden, wenn
 - 1. dies in zwischenstaatlichen Vereinbarungen vorgesehen ist, oder
-- 2. in dem vom Bundesminister für Bildung, Wissenschaft und Kultur erlassenen oder genehmigten Organisationsstatut (§ 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, in der jeweils geltenden Fassung) die Schule als zur Erfüllung der Schulpflicht geeignet anerkannt wird und die Schule das Öffentlichkeitsrecht besitzt.
+- 2. in dem vom zuständigen Bundesminister erlassenen oder genehmigten Organisationsstatut (§ 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, in der jeweils geltenden Fassung) die Schule als zur Erfüllung der Schulpflicht geeignet anerkannt wird und die Schule das Öffentlichkeitsrecht besitzt.
 (2) Der Abschluß solcher zwischenstaatlicher Vereinbarungen beziehungsweise eine solche Anerkennung darf nur erfolgen, wenn der Unterricht im wesentlichen jenem an einer der im § 5 genannten Schulen gleichkommt. Soweit es sich um die Erfüllung der Schulpflicht durch Kinder österreichischer Staatsbürgerschaft handelt, ist die Erreichung des Lehrzieles einer entsprechenden österreichischen Schule Voraussetzung.
 
 ## § 13
@@ -154,23 +153,23 @@ language_status: "official"
 (4) Gegen die Entscheidungen des Bezirksschulrates gemäß Abs. 1 und 3 ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40074682","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40187222","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-**D. Befreiung von der allgemeinen Schulpflicht**
+**D. Befreiung vom Schulbesuch**
 **Befreiung schulpflichtiger Kinder vom Schulbesuch**
 § 15. (1) Sofern medizinische Gründe dem Besuch der Schule entgegenstehen oder dieser dadurch zu einer für den Schüler unzumutbaren Belastung würde, ist der Schüler für die unumgänglich notwendige Dauer vom Besuch der Schule zu befreien.
 (2) Bei einer voraussichtlich über die Dauer eines Semesters hinausgehenden Zeit der Befreiung gemäß Abs. 1 hat der Bezirksschulrat die Eltern oder sonstigen Erziehungsberechtigten des Kindes darüber zu beraten, welche Fördermöglichkeiten außerhalb der Schule bestehen.
 (3) Auf das Verfahren findet § 8 sinngemäß Anwendung. Gemäß § 15 in der Fassung vor der Novelle BGBl. I Nr. 20/2006 erfolgte Befreiungen von der allgemeinen Schulpflicht wegen Schulunfähigkeit gelten für die festgestellte Dauer der Befreiung von der allgemeinen Schulpflicht als Befreiungen im Sinne des Abs. 1.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12121414","since":"1985-02-22"} -->
+<!-- {"label":"§ 16","id":"NOR40136178","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **E. Feststellung der Schulpflichtigen**
 **Schulpflichtmatrik**
 § 16. (1) Zur Ermittlung der der allgemeinen Schulpflicht unterliegenden Kinder ist von den Ortsgemeinden ein Verzeichnis der in ihrem Gebiet wohnenden schulpflichtigen Kinder (Schulpflichtmatrik) zu führen.
 (2) Die Schulleitungen haben den Schuleintritt und den Schulaustritt jedes schulpflichtigen Kindes der Ortsgemeinde, in deren Schulpflichtmatrik das Kind geführt wird, anzuzeigen.
-(3) Die Führung der Schulpflichtmatrik unterliegt der Aufsicht des Bezirksschulrates, der im besonderen darüber zu wachen hat, daß alle schulpflichtigen und alle gemäß § 15 von der allgemeinen Schulpflicht befreiten Kinder erfaßt werden und die schulpflichtigen Kinder ihre Schulpflicht erfüllen. (BGBl. Nr. 366/1982, Art. I Z 5)
-(4) Die näheren Vorschriften über die Einrichtung, die Art der Führung und den Umfang der Schulpflichtmatrik hat der Landesschulrat nach den örtlichen Erfordernissen durch Verordnung nach Anhören der Landesregierung festzusetzen. Hiebei kann die Führung der Schulpflichtmatrik mit Hilfe der automationsunterstützten Datenverarbeitung nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit vorgesehen werden. Im Wege der automationsunterstützten Datenverarbeitung dürfen alle zur Erfassung der schulpflichtigen Kinder und Überwachung der Einhaltung der allgemeinen Schulpflicht erforderlichen Daten ermittelt und verarbeitet werden. (BGBl. Nr. 366/1982, Art. I Z 5)
+(3) Die Führung der Schulpflichtmatrik unterliegt der Aufsicht des Bezirksschulrates, der im besonderen darüber zu wachen hat, daß alle schulpflichtigen und alle gemäß § 15 vom Schulbesuch befreiten Kinder erfaßt werden und die schulpflichtigen Kinder ihre Schulpflicht erfüllen.
+(4) Die näheren Vorschriften über die Einrichtung, die Art der Führung und den Umfang der Schulpflichtmatrik hat der Landesschulrat nach den örtlichen Erfordernissen durch Verordnung nach Anhören der Landesregierung festzusetzen. Hiebei kann die Führung der Schulpflichtmatrik mit Hilfe der automationsunterstützten Datenverarbeitung nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit vorgesehen werden. Im Wege der automationsunterstützten Datenverarbeitung dürfen alle zur Erfassung der schulpflichtigen Kinder und Überwachung der Einhaltung der allgemeinen Schulpflicht erforderlichen Daten ermittelt und verarbeitet werden.
 (5) Sofern in einem Bundesland die Gewähr für die Erfassung der schulpflichtigen Kinder auf eine andere Art gegeben ist, kann der Landesschulrat nach Anhören der Landesregierung durch Verordnung von der Verpflichtung der Ortsgemeinden zur Führung der Schulpflichtmatrik absehen.
 
 ## § 17
@@ -181,17 +180,17 @@ language_status: "official"
 § 17. Kinder, die sich in Österreich nur vorübergehend aufhalten, sind unter den gleichen sonstigen Voraussetzungen, wie sie für Schulpflichtige vorgesehen sind, zum Schulbesuch berechtigt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12126173","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40136179","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-Weiterbesuch der Volks-, Haupt- oder Sonderschule im 9. Schuljahr
-§ 18. Schüler, die nach Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht das Lehrziel der Volks-, Haupt- oder Sonderschule nicht erreicht haben, sind berechtigt, ihre allgemeine Schulpflicht im 9. Schuljahr durch den Weiterbesuch der Volks-, Haupt- oder Sonderschule an Stelle des Besuches der Polytechnischen Schule zu erfüllen. (BGBl. Nr. 322/1975, Art. I Z 19)
+**Weiterbesuch der Volks-, Haupt- oder Sonderschule im 9. Schuljahr**
+§ 18. Schüler, die nach Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht das Lehrziel der letzten Schulstufe der Volksschuloberstufe oder der Hauptschule nicht erreicht haben, sowie weiters Schüler mit sonderpädagogischem Förderbedarf, die im 8. Jahr der allgemeinen Schulpflicht gemäß § 8a Abs. 1 die Volksschuloberstufe oder die Hauptschule besucht haben, sind berechtigt, ihre allgemeine Schulpflicht im 9. Schuljahr durch den Weiterbesuch der Volksschuloberstufe oder der Hauptschule an Stelle des Besuches der Polytechnischen Schule zu erfüllen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12126175","since":"1997-09-01","amended_by":"BGBl. Nr. 768/1996"} -->
+<!-- {"label":"§ 19","id":"NOR40136180","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Weiterbesuch der Schule in einem freiwilligen 10. Schuljahr**
-§ 19. (1) Schüler, die ihre allgemeine Schulpflicht im 9. Schuljahr durch den Weiterbesuch einer Volks-, Haupt- oder Sonderschule erfüllt haben, ohne dadurch das Lehrziel der betreffenden Schulart erreicht zu haben, sind berechtigt, in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr die Volks-, Haupt- oder Sonderschule weiter zu besuchen.
-(2) Schüler, die nach Erfüllung ihrer allgemeinen Schulpflicht den Polytechnischen Lehrgang noch nicht besucht haben, sind - ohne Rücksicht darauf, ob sie das Lehrziel der Volks-, Haupt- oder Sonderschule erreicht haben - berechtigt, die Polytechnische Schule in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr zu besuchen. (BGBl. Nr. 322/1975, Art. I Z 19)
+§ 19. (1) Schüler, die ihre allgemeine Schulpflicht im 9. Schuljahr durch den Weiterbesuch einer Volks- oder Hauptschule erfüllt haben, ohne dadurch das Lehrziel der betreffenden Schulart erreicht zu haben, sind berechtigt, in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr die Volks- oder Hauptschule weiter zu besuchen.
+(2) Schüler, die nach Erfüllung ihrer allgemeinen Schulpflicht den Polytechnischen Lehrgang noch nicht besucht haben, sind - ohne Rücksicht darauf, ob sie das Lehrziel der Volks- oder Hauptschule erreicht haben - berechtigt, die Polytechnische Schule in dem der Beendigung ihrer allgemeinen Schulpflicht unmittelbar folgenden Schuljahr zu besuchen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40042684","since":"2009-01-01","amended_by":"BGBl. I Nr. 57/2003"} -->
@@ -284,7 +283,7 @@ Weiterbesuch der Volks-, Haupt- oder Sonderschule im 9. Schuljahr
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40079566","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 30","id":"NOR40136181","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -318,9 +317,12 @@ Weiterbesuch der Volks-, Haupt- oder Sonderschule im 9. Schuljahr
 (11) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2006 treten wie folgt in Kraft:
 - 1. § 8b tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 9 Abs. 6 tritt mit 1. Oktober 2007 in Kraft.
+(12) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 treten wie folgt in Kraft:
+- 1. § 8 Abs. 1, § 12 Abs. 1 Z 2, die Überschrift des Unterabschnittes D in Abschnitt I, § 16 Abs. 3, § 18, § 19 und § 31 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 8a Abs. 1 bis 3 und § 8b treten mit 1. September 2012 in Kraft.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40019340","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40136182","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-§ 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Bildung, Wissenschaft und Kultur erlassen werden, hat er vorher die Landesschulräte anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit vorzugehen.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung, Wissenschaft und Kultur, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit betraut; mit der Vollziehung des § 24a ist jedoch der Bundesminister für Finanzen betraut.
+§ 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Unterricht, Kunst und Kultur erlassen werden, hat er vorher die Landesschulräte anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend vorzugehen.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht, Kunst und Kultur, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend betraut; mit der Vollziehung des § 24a ist jedoch der Bundesminister für Finanzen betraut.
