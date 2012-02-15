@@ -45,7 +45,7 @@ language_status: "official"
 Sofern in anderen Rechtsvorschriften auf Klassen an Schulen für Berufstätige abgestellt wird, gilt für jedes Halbjahr die Zahl der Studierenden geteilt durch 23 als eine Klasse im Sinne dieser Bestimmungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40119679","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40136189","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **2. ABSCHNITT**
 **Aufnahme in die Schule**
@@ -53,7 +53,7 @@ Sofern in anderen Rechtsvorschriften auf Klassen an Schulen für Berufstätige a
 § 5. (1) Als ordentlicher Studierender ist aufzunehmen, wer
 - 1. die gesetzlichen Aufnahmsvoraussetzungen erfüllt,
 - 2. die Eignung für die betreffende Schulart besitzt, zu deren Feststellung im Zweifelsfalle ein Gutachten des Schularztes oder des Amtsarztes einzuholen ist, und
-- 3. nicht den Besuch einer gleichen Ausbildung gemäß § 32 Abs. 1 Z 1 und 3 bis 5 dieses Bundesgesetzes beendet hat.
+- 3. nicht den Besuch einer gleichen Ausbildung gemäß § 32 Abs. 1 Z 1 und 3 bis 7 dieses Bundesgesetzes beendet hat.
 (2) Der im Schulorganisationsgesetz als Aufnahmsvoraussetzung vorgeschriebene erfolgreiche Abschluß der 8. Schulstufe bzw. die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht sind gegeben, wenn die Voraussetzungen für die Aufnahme in die 1. Stufe einer mittleren oder einer höheren Schule gemäß § 28 Abs. 3 bis 5 des Schulunterrichtsgesetzes gegeben sind.
 (3) Aufnahmsbewerber in ein weiterführendes Semester sind innerhalb einer vom Schulleiter nach Anhörung des Studierenden festzusetzenden Frist zu einer Einstufungsprüfung über den Lehrstoff sämtlicher Module über Pflichtgegenstände der vorhergehenden Semester der betreffenden Ausbildung zuzulassen. Die Ablegung von Einstufungsprüfungen kann insoweit entfallen, als der Studierende nachweist, dass er die Lerninhalte der betreffenden Module erfüllt. Der Nachweis kann erfolgen:
 - 1. bei Modulen über lehrplanmäßig abgeschlossene Pflichtgegenstände durch die Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder eines Externistenprüfungszeugnisses und
@@ -124,7 +124,7 @@ Die Feststellung über den Entfall von Einstufungsprüfungen trifft der das betr
 (4) Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie findet Abs. 2 nicht Anwendung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40119685","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40136190","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Pflichtgegenstände und verbindliche Übungen**
 § 13. (1) Soweit alternative Pflichtgegenstände vorgesehen sind, haben die Studierenden zwischen diesen innerhalb einer vom Schulleiter einzuräumenden Frist zu wählen. Wenn die Wahl nicht innerhalb dieser Frist getroffen wird, hat der Schulleiter dem Studierenden nach Einräumung eines Anhörungsrechtes einen der alternativen Pflichtgegenstände zuzuweisen. Die Wahl bzw. die Zuweisung gilt vorbehaltlich der nachstehenden Absätze für das gesamte Studium.
@@ -135,7 +135,7 @@ Die Feststellung über den Entfall von Einstufungsprüfungen trifft der das betr
 (4) Abs. 1 und 2 gelten sinngemäß, wenn in einem Pflichtgegenstand Wahlmöglichkeiten bestehen (zB Lebende Fremdsprache, Instrumentalunterricht).
 (5) Der Schulleiter hat einen Studierenden auf seinen Antrag von der Teilnahme an einzelnen Pflichtgegenständen und verbindlichen Übungen zu befreien, wenn dieser
 - 1. aus gesundheitlichen Gründen daran nicht teilnehmen kann, oder
-- 2. durch Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule, einer Hochschule oder Universität oder eines Externistenprüfungszeugnisses nachweist, dass er das Bildungsziel des betreffenden Pflichtgegenstandes erreicht hat bzw. einen der betreffenden verbindlichen Übung entsprechenden Unterrichtsgegenstand besucht hat, oder
+- 2. durch Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule, einer Pädagogischen Hochschule, einer anerkannten privaten Pädagogischen Hochschule, eines anerkannten privaten Studienganges, einer Universität, einer akkreditierten Privatuniversität, einer Fachhochschule, eines Fachhochschul-Studienganges oder eines Externistenprüfungszeugnisses nachweist, dass er das Bildungsziel des betreffenden Pflichtgegenstandes erreicht hat bzw. einen der betreffenden verbindlichen Übung entsprechenden Unterrichtsgegenstand besucht hat, oder
 - 3. an berufsbildenden mittleren oder höheren Schulen nach erfolgreicher Ablegung einer Lehrabschlussprüfung eine Befreiung vom praktischen Unterricht in jenen Werkstätten beantragt, deren Lehrstoff durch die Ausbildung im Lehrberuf nachgewiesen wird.
 Eine Befreiung gemäß Z 1 ist nur zulässig, wenn die Bildungsziele einschließlich der mit dem Besuch verbundenen Berechtigungen grundsätzlich auch ohne den Besuch des betreffenden Pflichtgegenstandes oder der betreffenden verbindlichen Übung erreicht werden können; wenn dies nicht der Fall ist, ist eine Befreiung nur mit der Auflage eines Kolloquiums zulässig, sofern nach der Bildungsaufgabe des betreffenden Unterrichtsgegenstandes der Nachweis durch ein Kolloquium erfolgen kann.
 
@@ -309,18 +309,18 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (2) Wenn ein Studierender an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Kindergartenpädagogik oder für Sozialpädagogik in Kindergarten-, Hort- oder Heimpraxis oder Leibeserziehung oder Bewegungserziehung; Bewegung und Sport mehr als das Vierfache der wöchentlichen Stundenzahl eines Moduls ohne eigenes Verschulden versäumt, ist ihm Gelegenheit zu geben, die in diesem Modul geforderten Kenntnisse und Fertigkeiten durch ein Kolloquium nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Bei Versäumnis des Unterrichtes im genannten Ausmaß oder bei Nichtablegen des Kolloquiums ist der Studierende in diesem Modul nicht zu beurteilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40119699","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 28","id":"NOR40136194","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Wiederholen**
 § 28. (1) Ein nicht erfolgreich abgeschlossenes Modul darf auf Antrag höchstens ein Mal in einem weiteren Halbjahr besucht werden. Werden die Leistungen in diesem Modul nach dessen Wiederholung nicht oder mit „Nicht genügend“ beurteilt, so entfällt die zweite Wiederholungsmöglichkeit eines allenfalls negativ beurteilten Kolloquiums.
 (2) In besonders berücksichtigungswürdigen Fällen kann der Schulleiter eine weitere Wiederholung eines gemäß Abs. 1 besuchten und nicht erfolgreich abgeschlossenen Moduls bewilligen. Werden die Leistungen in diesem Modul abermals nicht oder mit „Nicht genügend“ beurteilt, so entfallen sämtliche Wiederholungsmöglichkeiten eines allenfalls negativ beurteilten Kolloquiums.
-(3) Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie ist ein Studierender, der in einem Modul nicht oder mit „Nicht genügend” beurteilt wurde, ist zum höchstens zweimaligen Wiederholen des betreffenden Semesters oder des nicht oder mit „Nicht genügend” beurteilten Moduls berechtigt. Eine dritte Wiederholung kann auf Ansuchen des Studierenden vom Schulleiter bei Vorliegen wichtiger Gründe bewilligt werden. Wenn das betreffende Modul im folgenden Halbjahr nicht geführt wird, dann ist der Studierende berechtigt, das unmittelbar vorangegangene Semester freiwillig zu wiederholen, sofern dadurch zusätzliche Raum-, Ausstattungs- und Personalressourcen nicht erforderlich werden.
+(3) Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie ist ein Studierender, der in einem Modul nicht oder mit „Nicht genügend” beurteilt wurde, zum höchstens zweimaligen Wiederholen des betreffenden Semesters oder des nicht oder mit „Nicht genügend” beurteilten Moduls berechtigt. Eine dritte Wiederholung kann auf Ansuchen des Studierenden vom Schulleiter bei Vorliegen wichtiger Gründe bewilligt werden. Wenn das betreffende Modul im folgenden Halbjahr nicht geführt wird, dann ist der Studierende berechtigt, das unmittelbar vorangegangene Semester freiwillig zu wiederholen, sofern dadurch zusätzliche Raum-, Ausstattungs- und Personalressourcen nicht erforderlich werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40119700","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40136195","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Anrechnungen beim Übertritt in eine andere Schulart (Schulform, Fachrichtung, Ausbildung)**
-§ 30. Der Schulleiter hat einen Studierenden auf seinen Antrag von der Teilnahme an einzelnen Modulen zu befreien, wenn dieser durch Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule, einer Hochschule oder Universität oder eines Externistenprüfungszeugnisses nachweist, dass er das Bildungsziel des betreffenden Moduls erlangt hat.
+§ 30. Der Schulleiter hat einen Studierenden auf seinen Antrag von der Teilnahme an einzelnen Modulen zu befreien, wenn dieser durch Vorlage eines Zeugnisses einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule, einer Pädagogischen Hochschule, einer anerkannten privaten Pädagogischen Hochschule, eines anerkannten privaten Studienganges, einer Universität, einer akkreditierten Privatuniversität, einer Fachhochschule, eines Fachhochschul-Studienganges oder eines Externistenprüfungszeugnisses nachweist, dass er das Bildungsziel des betreffenden Moduls erlangt hat.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12126957","since":"1997-03-01"} -->
@@ -709,7 +709,7 @@ abzulegen.
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40119722","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 69","id":"NOR40136198","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -721,6 +721,9 @@ abzulegen.
 (4) § 27 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt mit 1. September 2006 in Kraft.
 (5) § 5 Abs. 1 Z 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2006 tritt mit 1. September 2006 in Kraft.
 (6) Das Inhaltsverzeichnis, § 4 Z 4 und 5, § 5 Abs. 3, § 6 samt Überschrift, § 7 Abs. 1, § 9 Abs. 1, § 11 samt Überschrift, § 12 samt Überschrift, § 13 samt Überschrift, § 14 Abs. 1 und 2, § 15 Abs. 2, § 16 Abs. 2, § 17 Abs. 3, § 18 Abs. 4, § 19 Abs. 1, § 21 samt Überschrift, § 22 Abs. 1 und 3, § 23 Abs. 1, 2, 4, 6, 7 und 8, § 23a samt Überschrift, § 24 samt Überschrift, § 25 samt Überschrift, die Überschrift des 6. Abschnittes, § 26, § 27 samt Überschrift, § 28 samt Überschrift, § 30 samt Überschrift, § 32 Abs. 1 und 2, § 34 Abs. 2 Z 2, § 35 Abs. 2 Z 1 und Abs. 4, § 36 Abs. 1, § 37 Abs. 2 Z 5, § 38 Abs. 4, § 39 Abs. 2 Z 5 und Abs. 3, § 42 Abs. 1, 2, 3, 4, 5, § 43 Abs. 1, § 45 samt Überschrift, § 47 Abs. 2, § 52 samt Überschrift, § 54 Abs. 2 und 4, § 56 Abs. 2, § 57 Abs. 1, 2 und 4, § 58 Abs. 4, § 62 Abs. 1 und 3, § 67, § 69 Abs. 5 sowie § 70 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2010 treten mit 1. September 2010 in Kraft und finden an den einzelnen in den Anwendungsbereich dieses Bundesgesetzes fallenden Schulen nach Maßgabe einer auf die konkreten technischen und organisatorischen Gegebenheiten am Schulstandort abstellenden Verordnung der Bundesministerin für Unterricht, Kunst und Kultur ab dem Schuljahr 2010/11 oder ab dem Schuljahr 2011/12 Anwendung; § 29 samt Überschrift, § 50, § 57 Abs. 3 sowie § 69a samt Überschrift treten mit Ablauf des 31. August 2010 außer Kraft, finden jedoch nach Maßgabe der genannten Verordnung auf einzelne Schulen noch bis zum Ablauf des 31. August 2011 Anwendung.
+(7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 treten wie folgt in Kraft:
+- 1. § 5 Abs. 1 Z 3, § 13 Abs. 5 Z 2, § 28 Abs. 3 sowie § 30 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. der Titel (samt Kurztitel und Abkürzung), das Inhaltsverzeichnis, § 1 samt Überschrift, § 2 samt Überschrift, § 15 Abs. 3, § 18 Abs. 1, § 26 Abs. 1, § 30 sowie § 41a samt Überschrift, § 42 Abs. 1 sowie § 44 Abs. 1 treten mit 1. September 2012 in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40119720","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
