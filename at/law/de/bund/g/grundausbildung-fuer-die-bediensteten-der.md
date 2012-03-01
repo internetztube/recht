@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (1) Diese Verordnung regelt die Grundausbildung für die Bediensteten der Entlohnungsgruppe v1 im Planstellenbereich Justizanstalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40128303","since":"2011-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR40137570","since":"2012-03-01","amended_by":"BGBl. II Nr. 85/2012"} -->
 
 **Ziele und Grundsätze der Grundausbildung**
 § 2. (1) Vorrangige Ziele der Grundausbildung sind es, den Auszubildenden diejenigen Kenntnisse zu vermitteln, die den Besonderheiten der Bedingungen des Strafvollzugs und der Insassenpopulation Rechnung tragen, wodurch eine qualitativ hochwertige Erfüllung der damit verbundenen Aufgaben gewährleistet werden soll.
@@ -29,16 +29,16 @@ language_status: "official"
 - 1. die Auszubildenden sind zur Selbständigkeit und Mitarbeit anzuleiten;
 - 2. die Ausbildung hat berufsspezifisches Wissen, praxisrelevante Fähigkeiten und Fertigkeiten nach dem neuesten Stand der Wissenschaft und entsprechend den dienstlichen Erfordernissen zu vermitteln;
 - 3. der Unterricht ist anschaulich und gegenwartsbezogen zu gestalten, moderne Instrumente zur Wissensvermittlung, wie insbesondere interaktive Lehr- und Lernmethoden (wie e-Learning), sind sinnvoll zu nutzen;
-- 4. auf aktuelle Entwicklungen im Bereich der Pädagogik ist Bedacht zu nehmen;
+- 4. auf aktuelle Entwicklungen in den Bereichen der Psychologie, der Pädagogik und des Rechts ist Bedacht zu nehmen;
 - 5. Qualitätssicherung ist durch regelmäßige Evaluierung vorzunehmen.
 (3) Die Grundausbildung zielt inhaltlich und methodisch sowohl auf die Vermittlung von Fach- und Sachwissen, als auch auf den Erwerb von Methoden- und Handlungswissen im Sinne einer praxisorientierten Ausbildung ab. Dabei werden unter Berücksichtigung wissenschaftlicher Erkenntnisse und Methoden die persönliche Kompetenz sowie berufspraktische Fähigkeiten und Kenntnisse vermittelt, die zu einer qualitativ hochwertigen Erfüllung der Aufgaben erforderlich sind, um den Anforderungen professionell und verantwortungsvoll nachkommen zu können.
 (4) Durch die Grundausbildung sollen die individuelle Entwicklung unterstützt und die persönliche Arbeitszufriedenheit gefördert werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40128304","since":"2011-05-01"} -->
+<!-- {"label":"§ 3","id":"NOR40137571","since":"2012-03-01","amended_by":"BGBl. II Nr. 85/2012"} -->
 
 **Allgemeine Gesichtspunkte**
-§ 3. (1) Bei der Umsetzung der vorliegenden Regelung ist insbesondere den Anforderungen der Vollzugspraxis, den pädagogischen Erfordernissen sowie den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Rechnung zu tragen.
+§ 3. (1) Bei der Umsetzung der vorliegenden Regelung ist insbesondere den Anforderungen der Vollzugspraxis, den psychologischen, pädagogischen und rechtlichen Erfordernissen sowie den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Rechnung zu tragen.
 (2) Im Sinne des Abs. 1 ist insbesondere von geeigneten Ausbildungs- und Schulungsangeboten der anderen Planstellenbereiche der Justiz und des Bundes außerhalb der Justiz (wie etwa der Verwaltungsakademie) im größtmöglichen Umfang Gebrauch zu machen und bei der Auswahl von Zuteilungsdienststellen auf die damit verbundenen Reisegebührenansprüche besonders Bedacht zu nehmen.
 (3) Erfolgreich abgeschlossene Ausbildungsmodule oder sonstige Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständige Tätigkeiten können – auch über das in § 9 Abs. 2 genannte Ausmaß hinaus – von der Vollzugsdirektion mit Zustimmung des Bundesministeriums für Justiz nach Maßgabe des § 30 BDG 1979 ganz oder teilweise angerechnet werden. Dabei ist festzustellen, ob, welche und in welchem Umfang Elemente der Grundausbildung dadurch ersetzt werden.
 
@@ -169,12 +169,12 @@ ganz oder teilweise angerechnet werden. § 3 Abs. 3 bleibt unberührt.
 (5) Mit Zustimmung des Bundesministeriums für Justiz können auch Teilprüfungen (§ 28 Abs. 2 BDG 1979) abgehalten werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40128315","since":"2011-05-01"} -->
+<!-- {"label":"§ 14","id":"NOR40137572","since":"2012-03-01","amended_by":"BGBl. II Nr. 85/2012"} -->
 
 **Prüfungskommission und Prüfungssenate**
 § 14. (1) Für die Durchführung von Dienstprüfungen im Rahmen der Grundausbildung für die Entlohnungsgruppe v1 im Planstellenbereich Justizanstalten hat das Bundesministerium für Justiz als oberste Dienstbehörde nach Einholung eines Vorschlags der Vollzugsdirektion eine gemeinsame Prüfungskommission zu bilden (§ 29 Abs. 1 BDG 1979).
 (2) Vorsitzender der Prüfungskommission ist der Leiter der Vollzugsdirektion. Stellvertreter des Vorsitzenden der Prüfungskommission ist der Stellvertreter des Leiters der Vollzugsdirektion.
-(3) Die weiteren Mitglieder der Prüfungskommission sind aus dem Kreis der Justizbediensteten der Verwendungsgruppe E 1, des höheren und des gehobenen Dienstes sowie gleichzuhaltender Verwendungs-, Entlohnungs- und Besoldungsgruppen zu bilden. Das Bundesministerium für Justiz hat, nach Einholung eines Vorschlags der Vollzugsdirektion, welche dazu die Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 12 Abs. 2 letzter Satz StVG) einbindet, die weiteren Mitglieder der Prüfungskommission unter Bedachtnahme auf deren fachliche und pädagogische Qualifikation auf die Dauer von fünf Jahren zu bestellen.
+(3) Die weiteren Mitglieder der Prüfungskommission sind aus dem Kreis der Justizbediensteten der Verwendungsgruppe E 1, des höheren und des gehobenen Dienstes (Verwendungs-/Entlohnungsgruppe A1/v1 bzw. A2/v2) sowie gleichzuhaltender Verwendungs-, Entlohnungs- und Besoldungsgruppen zu bilden. Das Bundesministerium für Justiz hat, nach Einholung eines Vorschlags der Vollzugsdirektion, welche dazu die Bildungseinrichtung für den Straf- und Maßnahmenvollzug (§ 12 Abs. 2 letzter Satz StVG) einbindet, die weiteren Mitglieder der Prüfungskommission unter Bedachtnahme auf deren fachliche und pädagogische Qualifikation auf die Dauer von fünf Jahren zu bestellen.
 (4) Die Mitglieder der Prüfungskommission sollen tunlichst eine langjährige praktische Erfahrung in Fragen des Strafvollzugs sowie der Aus- und Fortbildung im Strafvollzug aufweisen.
 (5) Ein Prüfungssenat besteht jeweils aus drei Mitgliedern. Der Vorsitzende der Prüfungskommission, im Falle seiner Verhinderung sein Stellvertreter, bestimmt vor jeder Dienstprüfung aus dem Kreis der Mitglieder der Prüfungskommission den Vorsitzenden des Prüfungssenats und die beiden weiteren Mitglieder. Als Vorsitzende von Prüfungssenaten sollen tunlichst der Leiter der Vollzugsdirektion oder sein Stellvertreter, leitende Beamte der Vollzugsdirektion, Leiter von Justizanstalten, Vertreter der im § 12 Abs. 2 letzter Satz StVG genannten Einrichtung sowie leitende Beamte des Bundesministeriums für Justiz herangezogen werden. Mindestens ein Mitglied, möglichst jedoch mehrere Mitglieder des jeweiligen Prüfungssenats sind aus dem Kreis der Vortragenden des betreffenden Ausbildungslehrgangs zu bestimmen.
 (6) Die Zugehörigkeit zur Prüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Bundes. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit einer (auch vorläufigen oder einstweiligen) Suspendierung vom Dienst sowie im Fall einer Außerdienststellung.
@@ -188,10 +188,10 @@ ganz oder teilweise angerechnet werden. § 3 Abs. 3 bleibt unberührt.
 (2) Originale von Zeugnissen sind jeweils den Bediensteten auszuhändigen, Ablichtungen der Zeugnisse sind in den jeweiligen Personalakten abzulegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40128317","since":"2011-05-01"} -->
+<!-- {"label":"§ 16","id":"NOR40137573","since":"2012-03-01","amended_by":"BGBl. II Nr. 85/2012"} -->
 
 **Fortbildungsmodule**
-§ 16. (1) Zur Hebung der Qualifikation können nach Maßgabe des Bedarfs und der vorhandenen Kapazitäten für Absolventen der Grundausbildung weitere Seminare und Lehrveranstaltungen zu Themen wie Mitarbeiterführung, Teamarbeit, Inspektionsdienst etc. angeboten und kann die Übertragung von besonderen Aufgaben von deren erfolgreicher Absolvierung abhängig gemacht werden.
+§ 16. (1) Zur Hebung der Qualifikation, insbesondere auch für Leitungsfunktionen, können nach Maßgabe des Bedarfs und der vorhandenen Kapazitäten für Absolventen der Grundausbildung weitere Seminare und Lehrveranstaltungen zu Themen wie Mitarbeiterführung, Teamarbeit, Inspektionsdienst etc. angeboten und kann die Übertragung von besonderen Aufgaben von deren erfolgreicher Absolvierung abhängig gemacht werden.
 (2) Weiters können Bedienstete zu einem Leitungspraktikum in der Dauer von bis zu drei Monaten in einer anderen Justizanstalt zugelassen werden, in deren Verlauf der Anstaltsleiter zumindest einen Monat lang unmittelbar bei der Verrichtung seiner Arbeit zu begleiten ist.
 
 ## § 17
