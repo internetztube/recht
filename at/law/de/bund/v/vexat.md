@@ -43,14 +43,13 @@ language_status: "official"
 (2) Arbeitsmittel (§ 2 Abs. 5 ASchG) im Sinne dieser Verordnung sind insbesondere solche, die eigene potentielle Zündquellen aufweisen (zB Geräte und Schutzsysteme im Sinne der Explosionsschutzverordnung 1996 – ExSV 1996, BGBl. Nr. 252/1996, in der geltenden Fassung, elektrische Betriebsmittel, medizinische elektrische Geräte) oder die in Verbindung mit Arbeitsvorgängen potentielle Zündquellen darstellen können (wie elektrostatische Entladungen oder mechanisch erzeugte Funken).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40054117","since":"2004-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40136144","since":"2012-03-01","amended_by":"BGBl. II Nr. 33/2012"} -->
 
 **Explosionsfähige Atmosphären und explosionsgefährdete Bereiche**
 § 3. (1) Explosionsfähige Atmosphäre ist ein Gemisch aus Luft oder anderer oxidativer Atmosphäre und brennbaren Gasen, Dämpfen, Nebeln oder Stäuben, in dem sich der Verbrennungsvorgang nach erfolgter Entzündung auf das gesamte unverbrannte Gemisch überträgt.
 (2) Bei Verwendung von brennbaren Flüssigkeiten ist das Auftreten explosionsfähiger Atmosphären, sofern nicht der Stand der Technik eine höhere Sicherheit erfordert, jedenfalls dann anzunehmen, wenn die maximal erreichbare Flüssigkeitstemperatur, Verarbeitungstemperatur oder Umgebungstemperatur
 - 1. nicht mindestens 5°C unter der Temperatur des Flammpunktes liegt, oder
-- 2. bei einem Gemisch, für das kein Flammpunkt bestimmt ist, nicht mindestens 15°C unter der Temperatur des niedrigsten Flammpunktes liegt, oder
-- 3. beim Vernebeln oder Zerstäuben nicht mindestens 15°C unter der Temperatur des Flammpunktes liegt.
+- 2. bei einem Gemisch, für das kein Flammpunkt bestimmt ist, nicht mindestens 15°C unter der Temperatur des niedrigsten Flammpunktes liegt.
 (3) Explosionsgefährdete Bereiche sind alle Bereiche, in denen explosionsfähige Atmosphären in gefahrdrohenden Mengen auftreten können, sodass besondere Schutzmaßnahmen für die Aufrechterhaltung des Schutzes von Sicherheit und Gesundheit der betroffenen Arbeitnehmer/innen erforderlich werden. Ein Bereich, in dem explosionsfähige Atmosphären nicht in solchen Mengen zu erwarten sind, dass besondere Schutzmaßnahmen erforderlich werden, gilt als nicht explosionsgefährdeter Bereich.
 (4) Ein explosionsgefährdeter Bereich liegt jedenfalls dann vor, wenn 50% der unteren Explosionsgrenze (UEG) erreicht werden können, sofern nicht diese Verordnung oder der Stand der Technik eine höhere Sicherheit erfordert.
 (5) Werden Arbeitsvorgänge oberhalb der oberen Explosionsgrenze (OEG) durchgeführt, liegt ein explosionsgefährdeter Bereich dann vor, wenn die OEG unterschritten werden kann. Dabei sind insbesondere auch Ingangsetzen, Stillsetzen und vorhersehbare Störungen zu berücksichtigen.
@@ -113,7 +112,7 @@ language_status: "official"
 (7) Wenn es auf Grund der Ermittlung und Beurteilung der Explosionsgefahren erforderlich ist, ist im Explosionsschutzdokument festzulegen, für welche anderen als die in Abs. 3 genannten Arbeiten schriftliche Anweisungen zu erstellen sind und ein Arbeitsfreigabesystem festzulegen ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40054121","since":"2004-08-01"} -->
+<!-- {"label":"§ 7","id":"NOR40136145","since":"2012-03-01","amended_by":"BGBl. II Nr. 33/2012"} -->
 
 **Prüfungen**
 § 7. (1) Vor der erstmaligen Inbetriebnahme müssen überprüft werden:
@@ -127,10 +126,16 @@ language_status: "official"
 - 8. Sicherheits-, Kontroll- und Regeleinrichtungen, die sich außerhalb der explosionsgefährdeten Bereiche befinden, daraufhin, ob sie das ordnungsgemäße Funktionieren der Arbeitsmittel gewährleisten;
 - 9. diverse Verbindungseinrichtungen daraufhin, ob sie eine Explosionsgefahr darstellen können, wobei auch die Gefahr des Vertauschens zu berücksichtigen ist;
 - 10. Arbeitskleidung (einschließlich der Arbeitsschuhe) und persönliche Schutzausrüstung daraufhin, ob sie bestimmungsgemäß für die Verwendung in den entsprechenden explosionsgefährdeten Bereichen geeignet sind (§ 15 Abs. 2).
-(2) In folgenden Zeitabständen sind elektrische Anlagen und elektrische Betriebsmittel, die in explosionsgefährdeten Bereichen verwendet werden, auf ihren ordnungsgemäßen Zustand zu prüfen:
-- 1. längstens ein Jahr im Fall einer außergewöhnlichen Beanspruchung, zB durch mechanische Einwirkungen, starke Verschmutzung, Chemikalien, Feuchtigkeit, Kälte oder Hitze, sowie in übertägigen Bergbauen;
-- 2. längstens ein Monat in untertägigen Bergbauen;
-- 3. im Übrigen längstens drei Jahre.
+(2) Elektrische Anlagen und elektrische Betriebsmittel dürfen in explosionsgefährdeten Bereichen nur verwendet werden, wenn sie in Zeitabständen von längstens drei Jahren wiederkehrenden Prüfungen auf ihren ordnungsgemäßen Zustand hinsichtlich der Explosionssicherheit unterzogen werden.
+(2a) Abweichend von Abs. 2 betragen die Zeitabstände
+- 1. längstens sechs Monate bei Untertagebauarbeiten und im Untertagebergbau,
+- 2. längstens ein Jahr auf Baustellen und im Tagbau,
+- 3. längstens ein Jahr im Fall einer außergewöhnlichen Beanspruchung z. B. durch
+  - a) Feuchtigkeit oder Nässe oder wenn Kondenswasser oder Spritzwasser nicht ausgeschlossen werden kann,
+  - b) Umgebungstemperaturen von weniger als 20°C oder mehr als 40°C,
+  - c) Einwirkung von Säuren, Laugen, Lösemitteln oder deren Dämpfen, die Korrosion bewirken können,
+  - d) direkte Einwirkungen von Witterungseinflüssen, soweit sie nicht schon durch lit. a oder b erfasst sind,
+  - e) Einwirkung von Staub, der durch die Arbeitsvorgänge entsteht.
 (3) Mechanische Lüftungs- und Absauganlagen zur Abführung von explosionsfähigen Atmosphären sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, auf ihren ordnungsgemäßen Zustand zu prüfen.
 (4) Werden Änderungen, Erweiterungen oder Umgestaltungen vorgenommen, die sich auf die Explosionssicherheit auswirken, sind die Prüfungen zu ergänzen.
 (5) Die Prüfungen müssen von geeigneten, fachkundigen Personen durchgeführt werden. Das sind Personen, die neben jenen Qualifikationen, die für die betreffende Prüfung jeweils erforderlich sind, auch die fachlichen Kenntnisse und Berufserfahrungen auf dem Gebiet des Explosionsschutzes besitzen und auch die Gewähr für eine gewissenhafte Durchführung der ihnen übertragenen Arbeiten bieten. Als fachkundige Personen können auch Betriebsangehörige eingesetzt werden.
@@ -271,7 +276,7 @@ aa. bei Normalbetrieb des betreffenden Arbeitsmittels, bb. bei vorhersehbaren St
 - 6. Geeignete Arbeitskleidung (einschließlich Arbeitsschuhen) muss für die Arbeitnehmer/innen zur Verfügung gestellt und von diesen getragen werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40054129","since":"2004-08-01"} -->
+<!-- {"label":"§ 15","id":"NOR40136146","since":"2012-03-01","amended_by":"BGBl. II Nr. 33/2012"} -->
 
 **Anforderungen an elektrische Anlagen und an Gegenstände in explosionsgefährdeten Bereichen**
 § 15. (1) Elektrische Anlagen in explosionsgefährdeten Bereichen müssen die im Anhang angeführten Anforderungen erfüllen.
@@ -279,23 +284,24 @@ aa. bei Normalbetrieb des betreffenden Arbeitsmittels, bb. bei vorhersehbaren St
 - 1. die Vermeidung von wirksamen Zündquellen,
 - 2. äußere Einflüsse, die den Schutz vor Explosionen beeinträchtigen können (zB chemische, mechanische, thermische, elektrische oder physikalische Einflüsse oder Staub, Nässe oder Feuchtigkeit) sowie
 - 3. die Wirkung von Sicherheits-, Kontroll- und Regeleinrichtungen.
-(3) Werden in explosionsgefährdeten Bereichen Geräte und Schutzsysteme im Sinne der Explosionsschutzverordnung 1996 - ExSV 1996, BGBl. Nr. 252/1996, verwendet, müssen sie der Gruppe II nach der ExSV 1996 entsprechen, und zwar
-- 1. in Zone 0: Geräte und Schutzsysteme der Kategorie 1G (G steht für Gase, Dämpfe, Nebel)
-- 2. in Zone 1: Geräte und Schutzsysteme der Kategorie 1G oder der Kategorie 2G
-- 3. in Zone 2: Geräte und Schutzsysteme der Kategorie 1G, der Kategorie 2G oder der Kategorie 3G
-- 4. in Zone 20: Geräte und Schutzsysteme der Kategorie 1D (D steht für Staub/Luft-Gemische)
-- 5. in Zone 21: Geräte und Schutzsysteme der Kategorie 1D oder der Kategorie 2D
-- 6. in Zone 22: Geräte und Schutzsysteme der Kategorie 1D, der Kategorie 2D oder der Kategorie 3D.
-(4) In medizinisch genutzten Räumen dürfen in explosionsgefährdeten Bereichen nur medizinische elektrische Geräte verwendet werden, die den Anforderungen folgender Klassen im Sinne der ÖVE EN 60601-1 (A1+A2 eingearbeitet) + A12 + A13:1996-03, “Medizinische elektrische Geräte, Allgemeine Festlegungen für die Sicherheit”, entsprechen:
-- 1. in Zone G: der Klasse “APG” (Anästhesiemittel-Prüfung der Klasse G),
-- 2. in Zone M: der Klasse “APG” (Anästhesiemittel-Prüfung der Klasse G) oder der Klasse “AP” (Anästhesiemittel-Prüfung der Klasse M).
+(3) Werden in explosionsgefährdeten Bereichen Geräte im Sinne der Explosionsschutzverordnung 1996 – ExSV 1996, BGBl. Nr. 252/1996, verwendet, müssen sie der Gruppe II nach der ExSV 1996 entsprechen, und zwar
+- 1. in Zone 0: Geräte der Kategorie 1G (G steht für Gase, Dämpfe, Nebel)
+- 2. in Zone 1: Geräte der Kategorie 1G oder der Kategorie 2G
+- 3. in Zone 2: Geräte der Kategorie 1G, der Kategorie 2G oder der Kategorie 3G
+- 4. in Zone 20: Geräte der Kategorie 1D (D steht für Staub/Luft-Gemische)
+- 5. in Zone 21: Geräte der Kategorie 1D oder der Kategorie 2D
+- 6. in Zone 22: Geräte der Kategorie 1D, der Kategorie 2D oder der Kategorie 3D.
+(3a) Schutzsysteme in explosionsgefährdeten Bereichen müssen entsprechend den geltenden Inverkehrbringer/innenvorschriften zur bestimmungsgemäßen Verwendung ausgeführt sein und benutzt werden. Werden Schutzsysteme verwendet, die keinen Inverkehrbringer/innenvorschriften entsprechen müssen, sind sie entsprechend dem Stand der Technik unter Berücksichtigung erforderlicher Berechnungen (wie jene für Druckentlastungsflächen oder für reduzierte Explosionsdrücke) explosionssicher gemäß § 10 Abs. 1 Z 3 auszuführen.
+(4) In medizinisch genutzten Räumen dürfen in explosionsgefährdeten Bereichen nur medizinische elektrische Geräte verwendet werden, die den Anforderungen folgender Klassen im Sinne der ÖVE EN 60601-1 (A1+A2 eingearbeitet) + A12 + A13:1996-03, „Medizinische elektrische Geräte, Allgemeine Festlegungen für die Sicherheit“, entsprechen:
+- 1. in Zone G: der Klasse „APG“ (Anästhesiemittel-Prüfung der Klasse G),
+- 2. in Zone M: der Klasse „APG“ (Anästhesiemittel-Prüfung der Klasse G) oder der Klasse „AP“ (Anästhesiemittel-Prüfung der Klasse M).
 (5) Wenn in medizinisch genutzten Räumen explosionsgefährdete Bereiche durch andere explosionsfähige Atmosphären als durch Anästhesiemittel oder medizinische Hautreinigungs- oder Desinfektionsmittel auftreten, müssen medizinische elektrische Geräte zusätzlich den Anforderungen der Gruppe II nach ExSV 1996 entsprechen.
 (6) Arbeitsmittel dürfen nur verwendet werden, wenn sie laut Herstellerangaben für den betreffenden Arbeitsstoff geeignet sind oder wenn
 - 1. die Temperaturklasse des Gerätes oder Schutzsystems
   - a. die Zündtemperatur der jeweiligen gas-, dampf- oder nebelförmigen explosionsfähigen Atmosphären nicht überschreitet oder
   - b. zwei Drittel der Zündtemperatur der jeweiligen explosionsfähigen Staubatmosphären nicht überschreitet oder
   - c. für mögliche Staubablagerungen die um 75°C verminderte Glimmtemperatur des jeweiligen Staubes nicht überschreitet, wobei die Schichtdicken 5 mm nicht überschreiten dürfen; ansonsten ist eine größere Verminderung als 75°C nach Stand der Technik festzulegen und
-- 2. die Geräteuntergruppe von Geräten oder Schutzsystemen der Zündschutzart “druckfeste Kapselung (d)” oder “Eigensicherheit (i)” so ausgewählt wird, dass je nach Art der Gase und Dämpfe, die die explosionsfähigen Atmosphären bilden können, die zünddurchschlagsichere Normspaltweite oder bei Eigensicherheit der Mindestzündstrom (Stand der Technik) nicht überschritten wird, und
+- 2. die Geräteuntergruppe von Geräten oder Schutzsystemen der Zündschutzart „druckfeste Kapselung (d)“ oder „Eigensicherheit (i)“ so ausgewählt wird, dass je nach Art der Gase und Dämpfe, die die explosionsfähigen Atmosphären bilden können, die zünddurchschlagsichere Normspaltweite oder bei Eigensicherheit der Mindestzündstrom (Stand der Technik) nicht überschritten wird, und
 - 3. in der vorliegenden Zone die Geräte oder Schutzsysteme mit Zündschutzarten ausgestattet sind, die den Sicherheits- und Gesundheitsschutzanforderungen entsprechen.
 (7) Geräte, Schutzsysteme oder medizinische elektrische Geräte, die anders klassifiziert sind als im Sinne des Abs. 3 oder 4, dürfen in explosionsgefährdeten Bereichen nur dann verwendet werden, wenn durch eine geeignete, fachkundige Person (§ 7 Abs. 5) schriftlich festgestellt wurde, dass sie für die Zonen, in denen sie verwendet werden sollen, eindeutig geeignet und technisch sicher sind.
 (8) Geräte, Schutzsysteme oder medizinische elektrische Geräte, die nicht für die Verwendung in explosionsgefährdeten Bereichen klassifiziert sind oder für die nach Abs. 7 keine eindeutige Eignung für die vorliegende Zone festgestellt werden konnte, dürfen in explosionsgefährdeten Bereichen dann verwendet werden, wenn die Gefahrenanalyse (§ 9) ergeben hat, dass sie für die Zonen, in denen sie verwendet werden sollen, eindeutig geeignet und technisch sicher sind.
@@ -434,9 +440,10 @@ Bestimmungen der AAV: § 59 Abs. 8 letzter Satz, in § 59 Abs. 13 die Wortfolge 
 (10) § 3 Abs. 2, § 7 Abs. 2 und 2a, § 15 Abs. 3 und 3a und im Anhang die Punkte 21, 25 sowie 29 jeweils samt Überschrift, in der Fassung der Verordnung BGBl. II Nr. 33/2012 treten mit 1. März 2012 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40054137","since":"2004-08-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40136148","since":"2012-03-01","amended_by":"BGBl. II Nr. 33/2012"} -->
 
 **Anhang**
+**(gemäß § 15 Abs. 1)**
 **Elektrische Anlagen in explosionsgefährdeten Bereichen**
 **Kabel und Leitungen**
 **Allgemeines**
@@ -465,23 +472,34 @@ Bestimmungen der AAV: § 59 Abs. 8 letzter Satz, in § 59 Abs. 13 die Wortfolge 
 - 16. In elektrischen Anlagen mit eigensicheren und nichteigensicheren Stromkreisen, zB in Schränken der Mess-, Steuer- und Regelungstechnik, müssen die Anschlussklemmen der eigensicheren Stromkreise zuverlässig von den nichteigensicheren Stromkreisen getrennt sein. (zB durch eine Trennplatte mit einem Fadenmaß von 50 mm oder einem Abstand von 50 mm). Dies gilt auch für die Trennung eigensicherer Stromkreise der Zonen 0 und 1 voneinander. Die Anschlussklemmen eigensicherer Stromkreise müssen als solche gekennzeichnet sein.
 - 17. Kabel und Leitungen, die eigensichere Stromkreise enthalten, müssen gekennzeichnet sein. Wenn Mäntel oder Umhüllungen durch eine Farbe gekennzeichnet sind, muss die verwendete Farbe hellblau sein. Für andere Zwecke dürfen derart gekennzeichnete Kabel und Leitungen nicht verwendet werden.
 - 18. Innerhalb von Schränken, in denen die Gefahr der Verwechslung von Kabeln und Leitungen eigensicherer und nichteigensicherer Stromkreise besteht (wenn zB ein blauer Neutralleiter vorhanden ist), müssen andere Maßnahmen getroffen werden, wie:
-* Verlegung der Adern in einem gemeinsamen hellblauen
-Kabelbaum
+* Verlegung der Adern in einem gemeinsamen hellblauen Kabelbaum
 * besonders sorgfältige Beschriftung
 * übersichtliche Anordnung und räumliche Trennung.
 **Ergänzungen für staubexplosionsgefährdete Bereiche**
 - 19. Kabel und Leitungen sind so zu führen, dass sich eine möglichst geringe Staubmenge ansammelt und dass sie für die Reinigung zugänglich sind. Falls zur Aufnahme von Kabeln und Leitungen Pritschen, Kanäle oder Gräben verwendet werden, müssen Vorkehrungen gegen das Eindringen und Ansammeln von brennbarem Staub getroffen werden.
 - 20. Bei Staubarten mit niedriger Glimmtemperatur ist, wenn die Staubablagerungen auf Kabeln und Leitungen nicht verhindert werden kann, die Strombelastbarkeit besonders zu prüfen und allenfalls herabzusetzen.
 **Für Kabel und Leitungen eigensicherer Stromkreise gilt in Zone 0 und 20 zusätzlich:**
-- 21. Leiter bzw. Aderleitungen von eigensicheren Stromkreisen der Zone 0 und 1 dürfen in Kabeln, Leitungen, Rohren und Leiterbündeln nicht gemeinsam geführt werden.
+**21. Für vor dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:**
+Leiter bzw. Aderleitungen von eigensicheren Stromkreisen der Zone 0 und 1 dürfen in Kabeln, Leitungen, Rohren und Leiterbündeln nicht gemeinsam geführt werden.
+Für nach dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:
+„Ungeschirmte Leiter bzw. ungeschirmte Aderleitungen von eigensicheren Stromkreisen der Zone 0 oder Zone 20 (eigensichere Kreise der Kategorie „ia“) dürfen in Kabeln, Leitungen, Rohren oder Leiterbündeln nicht gemeinsam mit Leitungen oder Aderleitungen der Zone 1 oder Zone 21 (eigensichere Kreise der Kategorie „ib“) geführt werden.
 - 22. Eigensichere Stromkreise für die Zone 0 oder 20 dürfen außerhalb von Geräten nicht mit anderen Stromkreisen galvanisch verbunden werden.
 - 23. Die Verbindung mit dem Potentialausgleich muss in der Zone 0 oder 20 oder in deren unmittelbarer Nähe vorgenommen werden.
 - 24. Bei Verwendung von Leitungen in eigensicheren Stromkreisen der Zone 0 oder 20 ist die zulässige Betriebsspannung aus der größtmöglichen Leitungskapazität zu ermitteln.
-- 25. An Anlagenteilen der Zone 0 (wie Lagertanks für brennbare Flüssigkeiten, Destillationskolonnen in petrochemischen Fabriken, Kläranlagen usw.) sowie in Anlagenteilen der Zone 20 (wie Silos), in denen eigensichere Stromkreise in das Innere geführt werden, gilt zum Schutz gegen Eindringen von gefährlichen Überspannungen (zB Blitzschlag, Schaltüberspannungen):
-  - a. Installation einer Überspannungsschutzeinrichtung möglichst nahe an der Einführung in die Zone 0 bzw. 20.
-  - b. Besonderer Schutz der eigensicheren Kreise durch Abdeckungen.
-  - c. Verlegung der Leitungen im Stahlpanzerrohr.
+25. Für vor dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:
+An Anlagenteilen der Zone 0 (wie Lagertanks für brennbare Flüssigkeiten, Destillationskolonnen, in petrochemischen Fabriken, Kläranlagen usw.) sowie in Anlagenteilen der Zone 20 (wie Silos), in denen eigensichere Stromkreise in das Innere geführt werden, gilt zum Schutz gegen Eindringen von gefährlichen Überspannungen (z. B. Blitzschlag, Schaltüberspannungen):
+- a) Installation einer Überspannungsschutzeinrichtung möglichst nahe an der Einführung in die Zone 0 bzw. Zone 20.
+- b) Besonderer Schutz der eigensicheren Kreise durch Abdeckungen.
+- c) Verlegung der Leitungen im Stahlpanzerrohr.
+Für nach dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:
+An Anlagenteilen der Zone 0 (z. B. Lagertanks für brennbare Flüssigkeiten, Destillationskolonnen in petrochemischen Fabriken, Kläranlagen usw.) sowie in Anlagenteilen der Zone 20 (z. B. Silos), in denen eigensichere Stromkreise in das Innere geführt werden und die Gefahr von gefährlichen Überspannungen (z. B. Blitzschlag, Schaltüberspannungen) besteht, müssen folgende Maßnahmen zum Schutz gegen Eindringen von gefährlichen Überspannungen angewendet werden:
+- a) Installation einer Überspannungsschutzeinrichtung möglichst nahe an der Einführung in die Zone 0 bzw. Zone 20, und
+- b) Verlegung der Leitungen in durchgehend verbundenen Stahlrohren. In technisch begründeten notwendigen Ausnahmefällen (z. B. zur Vermeidung von Kondensatbildung, Zonenverschleppung, Schaffung von Detonationsgebilden usw.), wo die Durchgängigkeit der Stahlrohre unterbrochen sein kann, muss ein besonderer mechanischer Schutz der eigensicheren Kreise und geeignete Schirmungsmaßnahmen zur Abwehr von gefährlichen Überspannungen angewendet werden.
+- c) Von der Anwendung der Maßnahme in a) kann abgewichen werden, soweit dies in Baumusterprüfbescheinigungen und/oder Sicherheitsanweisungen des Herstellers/der Herstellerin des eigensicheren Gerätes angegeben wird.
 **Für Kabel und Leitungen nicht eigensicherer Stromkreise gilt in Zone 0 und 20 zusätzlich:**
-- 26. Für feste Verlegung sind nur Kabel und Leitungen mit Metallmantel, Metallgeflecht aus Kupfer oder mit einem Schirm zulässig. Sie müssen zusätzlich einen flammwidrigen äußeren Mantel aus Gummi oder Kunststoff haben. Diese Kabel und Leitungen müssen ständig auf den Isolationszustand der Leiter gegen die metallenen Umhüllungen überwacht werden. Sinkt der Isolationswiderstand unter 100 Omega/V Nennspannung, so muss der betreffende Stromkreis selbsttätig und allpolig abgeschaltet werden. Einschalten darf nur möglich sein, wenn der Isolationswiderstand mindestens 100 Omega/V Nennspannung beträgt (Wiedereinschaltsperre). Der Messstromkreis der Isolationseinrichtung muss eigensicher nach Kategorie „ia“ sein. Die Funktionsfähigkeit der Isolationseinrichtung muss überprüfbar sein.
+- 26. Für feste Verlegung sind nur Kabel und Leitungen mit Metallmantel, Metallgeflecht aus Kupfer oder mit einem Schirm zulässig. Sie müssen zusätzlich einen flammwidrigen äußeren Mantel aus Gummi oder Kunststoff haben. Diese Kabel und Leitungen müssen ständig auf den Isolationszustand der Leiter gegen die metallenen Umhüllungen überwacht werden. Sinkt der Isolationswiderstand unter 100 Ω/V Nennspannung, so muss der betreffende Stromkreis selbsttätig und allpolig abgeschaltet werden. Einschalten darf nur möglich sein, wenn der Isolationswiderstand mindestens 100 Ω/V Nennspannung beträgt (Wiedereinschaltsperre). Der Messstromkreis der Isolationseinrichtung muss eigensicher nach Kategorie „ia“ sein. Die Funktionsfähigkeit der Isolationseinrichtung muss überprüfbar sein.
 - 27. Im Kurzschlussfall muss der betreffende Stromkreis innerhalb von 0,25 s abgeschaltet sein.
 - 28. Abzweige und Verbindungen sind im Zuge der Kabel- und Leitungsführung nicht zulässig.
+**Verbindungen durch Gießharzmuffen und Schrumpfschläuche:**
+29. Für nach dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:
+In Zone 0 und Zone 20 sind solche Verbindungen nicht erlaubt. In allen anderen Zonen dürfen zum Verbinden von Kabeln und Leitungen auch Gießharzmuffen und Schrumpfschläuche verwendet werden, wenn diese nicht mechanisch beansprucht sind.
