@@ -1304,13 +1304,13 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (5) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40109740","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 91","id":"NOR40130201","since":"2012-03-01","amended_by":"BGBl. I Nr. 45/2011"} -->
 
 **8. Abschnitt**
 **Studienbeitrag**
-§ 91. (1) Studierende, welche die österreichische Staatsbürgerschaft besitzen, EU Bürger sind oder denen Österreich auf Grund eines völkerrechtlichen Vertrages (wie zB der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955) dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, haben, wenn sie die vorgesehene Studienzeit pro Studienabschnitt um nicht mehr als zwei Semester überschreiten, keinen Studienbeitrag zu entrichten. Wird ein Studienabschnitt in der vorgesehenen Studienzeit absolviert, kann einem weiteren Studienabschnitt ein Semester zugerechnet werden. Zeiten des Präsenz- und Zivildienstes, der während der Studienzeit absolviert wird, werden auf die vorgesehene Studienzeit nicht angerechnet.
-(2) Studierende, die die Voraussetzungen gemäß Abs. 1 nicht erfüllen, haben jedes Semester einen Studienbeitrag in der Höhe von 363,36 Euro zu entrichten. Der Studienbeitrag erhöht sich bei Entrichtung innerhalb der Nachfrist um 10 vH.
-(3) Studierende, die zu mehreren Studien, auch an mehreren Universitäten, zugelassen sind, haben den Studienbeitrag nur einmal zu entrichten.
+§ 91. (1) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 45/2011)
+(2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 45/2011)
+(3) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 45/2011)
 (4) Der Studienbeitrag ist für jedes Semester im Voraus zu entrichten. Zur Sicherstellung der Einhebung des Studienbeitrages hat die Bundesrechenzentrum GmbH einen Datenverbund der Universitäten zu betreiben, der folgende Daten der Studierenden zum Zweck der Sicherstellung der Einhebung des Studienbeitrags zu enthalten hat:
 - 1. die Matrikelnummer;
 - 2. die Namen einschließlich allfälliger akademischer Grade und das Geschlecht;
@@ -1320,7 +1320,7 @@ Bei Zeugnissen über die Beurteilung wissenschaftlicher Arbeiten sowie künstler
 (5) Die Studienbeiträge verbleiben der jeweiligen Universität. Der Studienbeitrag von Studierenden, die ein von mehreren Universitäten gemeinsam eingerichtetes Studium betreiben oder die zu mehreren Studien verschiedener Universitäten zugelassen sind, ist unter den beteiligten Universitäten aufzuteilen.
 (6) Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch Verordnung der Bundesministerin oder des Bundesministers festzulegen.
 (7) Für den Besuch von Universitätslehrgängen haben die Teilnehmerinnen und Teilnehmer einen Lehrgangsbeitrag zu entrichten. Er ist unter Berücksichtigung der tatsächlichen Kosten des Universitätslehrgangs vom Rektorat festzusetzen. Ordentlichen Studierenden, die eine Studienbeihilfe beziehen, ist auf Antrag unter Bedachtnahme auf ihre Leistungsfähigkeit eine Ermäßigung des Lehrgangsbeitrags zu gewähren. Außerordentliche Studierende, die ausschließlich zum Studium eines Universitätslehrganges zugelassen sind, haben den Lehrgangsbeitrag und keinen Studienbeitrag zu entrichten. Für Vorbereitungslehrgänge ist kein Lehrgangsbeitrag und kein Studienbeitrag einzuheben.
-(8) Anlässlich der Entrichtung des Studienbeitrages sind die Studierenden berechtigt, zwischen den vom Senat gemäß § 25 Abs. 1 Z 13 festgelegten Möglichkeiten der Zweckwidmung der Studienbeiträge zu wählen.
+(8) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 45/2011)
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40109741","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
