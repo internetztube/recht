@@ -39,7 +39,7 @@ language_status: "official"
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40097348","since":"2008-07-01","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40130001","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
 
 **Berufsberechtigung**
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
@@ -60,11 +60,12 @@ language_status: "official"
 - 2. der Verordnung gemäß Abs. 5 entspricht.
 (4a) Die Urkunde gemäß Abs. 4 hat die entsprechende Berufsbezeichnung (§ 10) zu enthalten.
 (5) Der (Die) Bundesminister (Bundesministerin) für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 4 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen.
-(6) Der Fachhochschulrat hat
-- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Änderung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in den gehobenen medizinisch-technischen Diensten zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 5 beizuziehen,
-- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Änderung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in den gehobenen medizinisch-technischen Diensten dem (der) Bundesminister (Bundesministerin) für Gesundheit und Frauen zu übermitteln und
-- 3. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in den gehobenen medizinisch-technischen Diensten im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem (der) Bundesminister (Bundesministerin) für Gesundheit und Frauen zu erstatten.
-Bei Änderung von Fachhochschul-Bachelorstudiengängen, die die Anforderungen der Verordnung gemäß Abs. 5 nur geringfügig betreffen, kann der Fachhochschulrat von der Beiziehung von Sachverständigen absehen, sofern der (die) Bundesminister(in) für Gesundheit, Familie und Jugend diesem zustimmt.
+(6) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Änderung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in den gehobenen medizinisch-technischen Diensten zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 5 beizuziehen,
+- 2. bei der Entscheidung über Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in den gehobenen medizinisch-technischen Diensten das Einvernehmen des (der) Bundesministers (Bundesministerin) für Gesundheit einzuholen,
+- 3. eine Abschrift der Entscheidung über die Akkreditierung, die Änderung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in den gehobenen medizinisch-technischen Diensten dem (der) Bundesminister (Bundesministerin) für Gesundheit zu übermitteln und
+- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in den gehobenen medizinisch-technischen Diensten im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem (der) Bundesminister (Bundesministerin) für Gesundheit zu erstatten.
+Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 5 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei vom (von der) Bundesminister (Bundesministerin) für Gesundheit nominierte Sachverständige beizuziehen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40097349","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -106,43 +107,43 @@ vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter a
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Zulassungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40097351","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 6c","id":"NOR40130002","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
 
 **Anpassungslehrgang**
 § 6c. (1) Ein Anpassungslehrgang gemäß § 6b Abs. 5
 - 1. ist die Ausübung des entsprechenden gehobenen medizinisch-technischen Dienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Berufsangehörigen an oder in Verbindung mit einer entsprechenden medizinisch-technischen Akademie oder einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4,
 - 2. hat, sofern diese fachlich erforderlich ist, mit einer Zusatzausbildung an einer entsprechenden medizinisch-technischen Akademie oder einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4 einherzugehen,
-- 3. ist durch den (die) Direktor(in) einer entsprechenden medizinisch-technischen Akademie oder an Fachhochschulen vom Fachhochschulkollegium des Fachhochschul-Bachelorstudiengangs bzw. an fachhochschulischen Einrichtungen vom Fachhochschulrat zu bewerten und
+- 3. ist durch den (die) Direktor(in) einer entsprechenden medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen vom jeweiligen Kollegium zu bewerten und
 - 4. kann im Rahmen eines Dienstverhältnisses absolviert werden.
-(2) Ein Anpassungslehrgang, der in Verbindung mit einer medizinisch-technischen Akademie oder einem Fachhochschul-Bachelorstudiengang erfolgt, bedarf der schriftlichen Zustimmung des (der) Direktors(-in) der medizinisch-technischen Akademie oder an Fachhochschulen des Fachhochschulkollegiums des Fachhochschul-Bachelorstudiengangs bzw. an fachhochschulischen Einrichtungen des Fachhochschulrats. Er hat an jenen Einrichtungen gemäß der MTD-Ausbildungsverordnung, BGBl. Nr. 678/1993, bzw. der FH-MTD-Ausbildungsverordnung, BGBl. II Nr. 2/2006, zu erfolgen, die den Erwerb der erforderlichen fachlich-methodischen Kompetenzen zur Ausübung des Berufs gewährleisten.
+(2) Ein Anpassungslehrgang, der in Verbindung mit einer medizinisch-technischen Akademie oder einem Fachhochschul-Bachelorstudiengang erfolgt, bedarf der schriftlichen Zustimmung des (der) Direktors(-in) der medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen des jeweiligen Kollegiums. Er hat an jenen Einrichtungen gemäß der MTD-Ausbildungsverordnung, BGBl. Nr. 678/1993, bzw. der FH-MTD-Ausbildungsverordnung, BGBl. II Nr. 2/2006, zu erfolgen, die den Erwerb der erforderlichen fachlich-methodischen Kompetenzen zur Ausübung des Berufs gewährleisten.
 (3) Die Zustimmung ist zu erteilen, sofern
 - 1. die in der Einrichtung bzw. die durch den (die) qualifizierten Berufsangehörige(n) erbrachten Leistungen nach Inhalt und Umfang die zu erlernenden Fähigkeiten und Fertigkeiten vermitteln und
 - 2. die fachliche und pädagogische Eignung des (der) qualifizierten Berufsangehörigen, unter dessen (deren) Anleitung und Aufsicht der Anpassungslehrgang absolviert wird, vorliegt.
 (4) Personen, die einen Anpassungslehrgang absolvieren, dürfen nur Tätigkeiten des entsprechenden gehobenen medizinisch-technischen Dienstes ausüben, die in unmittelbarem Zusammenhang mit den zu erlernenden Fähigkeiten und Fertigkeiten stehen. Sie haben Aufzeichnungen über die durchgeführten Tätigkeiten zu führen, die
 - 1. vom (von der) qualifizierten Berufsangehörigen, unter dessen (deren) Anleitung und Aufsicht der Anpassungslehrgang absolviert wird, unter Hinzufügung einer Kurzbeurteilung schriftlich abzuzeichnen und
-- 2. nach Abschluss des Anpassungslehrgangs dem (der) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen dem Fachhochschulkollegium des Fachhochschul-Bachelorstudiengangs bzw. an fachhochschulischen Einrichtungen dem Fachhochschulrat zur Durchführung der Bewertung vorzulegen
+- 2. nach Abschluss des Anpassungslehrgangs dem (der) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen dem jeweiligen Kollegium zur Durchführung der Bewertung vorzulegen
 sind.
 
 ## § 6d
-<!-- {"label":"§ 6d","id":"NOR40097352","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 6d","id":"NOR40130003","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
 
 **Eignungsprüfung**
-§ 6d. (1) Eine Eignungsprüfung gemäß § 6b Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des (der) Antragstellers(-in) betreffende Prüfung an einer entsprechenden medizinisch-technischen Akademie oder einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4, mit der die Fähigkeit des (der) Antragstellers(-in), in Österreich den entsprechenden gehobenen medizinisch-technischen Dienst auszuüben, vom (von der) Direktor(in) einer entsprechenden medizinisch-technischen Akademie oder an Fachhochschulen vom Fachhochschulkollegium des Fachhochschul-Bachelorstudiengangs bzw. an fachhochschulischen Einrichtungen vom Fachhochschulrat beurteilt wird.
+§ 6d. (1) Eine Eignungsprüfung gemäß § 6b Abs. 5 ist eine ausschließlich die beruflichen Kenntnisse und Fertigkeiten des (der) Antragstellers(-in) betreffende Prüfung an einer entsprechenden medizinisch-technischen Akademie oder einem entsprechenden Fachhochschul-Bachelorstudiengang gemäß § 3 Abs. 4, mit der die Fähigkeit des (der) Antragstellers(-in), in Österreich den entsprechenden gehobenen medizinisch-technischen Dienst auszuüben, vom (von der) Direktor(in) einer entsprechenden medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen vom jeweiligen Kollegium beurteilt wird.
 (2) Die Eignungsprüfung ist anhand eines Verzeichnisses jener Sachgebiete,
 - 1. die auf Grund eines Vergleichs zwischen der im Rahmen der österreichischen Ausbildung im entsprechenden gehobenen medizinisch-technischen Dienst vorgeschriebenen Unterrichtsfächer und Fachbereiche und der von der betreffenden Person absolvierten Ausbildung von dieser nicht abgedeckt werden und
 - 2. deren Kenntnis eine wesentliche Voraussetzung für die Ausübung des entsprechenden gehobenen medizinisch-technischen Dienstes ist,
 durchzuführen.
 
 ## § 6e
-<!-- {"label":"§ 6e","id":"NOR40097353","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 6e","id":"NOR40130004","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
 
 **Beurteilung, Bestätigung und Berichte**
 § 6e. (1) Die Leistungen im Rahmen des Anpassungslehrgangs bzw. der Prüfungserfolg im Rahmen der Eignungsprüfung sind mit den Beurteilungsstufen
 - 1. „bestanden“ oder
 - 2. „nicht bestanden“
 zu beurteilen. Ein Anpassungslehrgang oder eine Eignungsprüfung, der bzw. die mit „nicht bestanden“ beurteilt wird, darf höchstens zweimal wiederholt werden.
-(2) Über den absolvierten Anpassungslehrgang oder die absolvierte Eignungsprüfung ist eine Bestätigung vom (von der) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen vom Fachhochschulkollegium des Fachhochschul-Bachelorstudiengangs bzw. an fachhochschulischen Einrichtungen vom Fachhochschulrat auszustellen. Die Bestätigung ist zu unterzeichnen, mit der Stampiglie der Akademie oder der Fachhochschule bzw. der fachhochschulischen Einrichtung zu versehen und dem Zulassungsbescheid anzufügen.
-(3) Der (Die) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen das Fachhochschulkollegium des Fachhochschul-Bachelorstudiengangs bzw. an fachhochschulischen Einrichtungen der Fachhochschulrat hat jährlich spätestens bis zum 15. März des jeweils folgenden Kalenderjahrs einen Bericht an den (die) Bundesminister(in) für Gesundheit, Familie und Jugend über die Anzahl der erfolgreich bzw. nicht erfolgreich absolvierten Anpassungslehrgänge und Eignungsprüfungen zu erstatten.
+(2) Über den absolvierten Anpassungslehrgang oder die absolvierte Eignungsprüfung ist eine Bestätigung vom (von der) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen vom jeweiligen Kollegium auszustellen. Die Bestätigung ist zu unterzeichnen, mit der Stampiglie der Akademie oder der Fachhochschule bzw. der fachhochschulischen Einrichtung zu versehen und dem Zulassungsbescheid anzufügen.
+(3) Der (Die) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen das jeweilige Kollegium hat jährlich spätestens bis zum 15. März des jeweils folgenden Kalenderjahrs einen Bericht an den (die) Bundesminister(in) für Gesundheit, Familie und Jugend über die Anzahl der erfolgreich bzw. nicht erfolgreich absolvierten Anpassungslehrgänge und Eignungsprüfungen zu erstatten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40120604","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
