@@ -167,9 +167,9 @@ zu enthalten.
 - 5. in das Hebammenregister eingetragen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40097175","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40129998","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
 
-**Qualifikationsnachweis - Inland**
+**Qualifikationsnachweis – Inland**
 § 11. (1) Als Qualifikationsnachweis gilt ein Diplom über eine Ausbildung an
 - 1. einer Hebammenakademie nach den Bestimmungen dieses Bundesgesetzes oder
 - 2. einer Bundeshebammenlehranstalt nach dem Hebammengesetz 1963, BGBl. Nr. 3/1964, oder
@@ -182,11 +182,12 @@ zu enthalten.
 - 2. den Hinweis „Diplom gemäß Anhang V Nr. 5.5.2. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen“
 zu enthalten.
 (3) Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 2 unter Zugrundelegung der europarechtlichen Regelungen nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildung durch Verordnung festzulegen.
-(4) Der Fachhochschulrat hat
-- 1. bei der Bearbeitung der Anträge auf Akkreditierung, auf Änderung, auf Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme zwei von der Bundesministerin/vom Bundesminister für Gesundheit und Frauen nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 beizuziehen,
-- 2. eine Abschrift der Entscheidung über die Akkreditierung, die Änderung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung zur Hebamme der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu übermitteln und
-- 3. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin/dem Bundesminister für Gesundheit und Frauen zu erstatten.
-Bei Änderungen von Fachhochschul-Bachelorstudiengängen, die die Anforderungen der Verordnung gemäß Abs. 2 nur geringfügig betreffen, kann der Fachhochschulrat von der Befassung der Sachverständigen absehen, sofern die Bundesministerin/der Bundesminister für Gesundheit, Familie und Jugend diesem zustimmt.
+(4) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme zwei von der Bundesministerin/vom Bundesminister für Gesundheit nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 beizuziehen,
+- 2. bei der Entscheidung über Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung zur Hebamme das Einvernehmen der Bundesministerin / des Bundesministers für Gesundheit einzuholen,
+- 3. eine Abschrift der Entscheidung über die Akkreditierung, die Änderung, die Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung zur Hebamme der Bundesministerin / dem Bundesminister für Gesundheit zu übermitteln und
+- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen zur Hebamme im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres der Bundesministerin / dem Bundesminister für Gesundheit zu erstatten.
+Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei von der Bundesministerin / vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40120585","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
@@ -219,10 +220,10 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (7) Gegen Bescheide des Österreichischen Hebammengremiums gemäß Abs. 4 steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes, in dessen Bereich der Wohnsitz der Antragstellerin/des Antragstellers oder der/des Zustellungsbevollmächtigten gelegen ist, offen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40097179","since":"2008-07-01","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40129999","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
 
-**Qualifikationsnachweise - außerhalb des EWR**
-§ 13. (1) Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung zur Hebamme, die nicht unter § 12 fällt, gilt als Qualifikationsnachweis, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß § 11 Abs. 2 erworbener akademischer Grad gemäß § 5 Abs. 4 FHStG nostrifiziert wurde.
+**Qualifikationsnachweise – außerhalb des EWR**
+§ 13. (1) Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung zur Hebamme, die nicht unter § 12 fällt, gilt als Qualifikationsnachweis, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß § 11 Abs. 2 erworbener akademischer Grad gemäß § 6 Abs. 6 FHStG nostrifiziert wurde.
 (2) Weiters gilt als Qualifikationsnachweis eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung zur Hebamme, wenn
 - 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 14 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 57/2008 festgestellt oder die Urkunde nach dem Hebammengesetz 1963 oder nach dem Bundesgesetz betreffend die Regelung des Hebammenwesens, BGBl. Nr. 214/1925, gültig erklärt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
