@@ -1078,7 +1078,7 @@ Verordnung
 - 2. Lehrgänge universitären Charakters gemäß UniStG,
 - 3. ordentliche Studien gemäß UniStG und Universitätsgesetz 2002,
 - 4. Fachhochschul-Studiengänge oder Lehrgänge zur Weiterbildung gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, und
-- 5. Studien gemäß Universitäts-Akkreditierungsgesetz - UniAkkG, BGBl. I Nr. 168/1999,
+- 5. Studien gemäß Universitäts-Akkreditierungsgesetz - UniAkkG, BGBl. I Nr. 168/1999, und gemäß Privatuniversitätengesetz – PUG, BGBl. I Nr. 74/2011,
 der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65 Abs. 1 gleichzuhalten, sofern sie die Vermittlung einer die Erfordernisse des gehobenen Dienstes für Gesundheits- und Krankenpflege berücksichtigenden ausreichenden Ausbildung gewährleisten. Zur Beurteilung der Gleichwertigkeit kann ein Gutachten des Akkreditierungsbeirates gemäß § 65c eingeholt werden.
 (2) Dem Bundesminister für Gesundheit und Frauen sind
 - 1. alle Änderungen von Studienplänen von Ausbildungen, die gemäß Abs. 1 gleichgehalten sind und
