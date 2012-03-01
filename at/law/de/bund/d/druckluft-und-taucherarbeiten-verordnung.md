@@ -131,15 +131,6 @@ language_status: "official"
 **Beleuchtung**
 § 15. Arbeitskammern einschließlich der Schächte und Stollen für das Ein- und Ausfahren sowie das Innere der Schleusen und Rekompressionskammern sind ausreichend elektrisch zu beleuchten. Eine Notbeleuchtungsanlage muß vorhanden sein, die sich bei Ausfall der normalen Beleuchtung selbsttätig einschaltet.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR12096645","since":"1995-01-01"} -->
-
-**Elektrische Anlagen und elektrische Betriebsmittel**
-§ 16. (1) Für die Beleuchtung der Arbeitskammern einschließlich der Schächte und Stollen für das Ein- und Ausfahren, der Schleusen sowie der Rekompressionskammern darf die elektrische Anlage nur mit Kleinspannung betrieben werden; dies gilt nicht für jene festverlegten Teile der Anlage, die sich in einer Höhe von mehr als 2,50 m über dem Boden oder dem Standplatz befinden. Die Betriebsspannung elektrischer Arbeitsgeräte darf nicht mehr als 380 Volt betragen. Bei den Zuleitungen sind höhere Spannungen zulässig, jedoch dürfen Öltransformatoren nicht verwendet werden.
-(2) In den im Abs. 1 angeführten Räumen darf bei der elektrischen Anlage als Schutzmaßnahme gegen zu hohe Berührungsspannung nur Schutzisolierung, Kleinspannung, Schutztrennung oder Fehlstrom-Schutzschaltung angewendet werden.
-(3) In Arbeitskammern muß ein auffällig gekennzeichneter Hauptschalter angebracht sein, mit dem die elektrische Anlage einschließlich der elektrischen Betriebsmittel allpolig abgeschaltet werden kann; ausgenommen hievon ist die Beleuchtungsanlage, soweit sie mit Kleinspannung betrieben wird.
-(4) Die elektrische Anlage einschließlich der elektrischen Betriebsmittel in Arbeitskammern muß den Anforderungen der elektrotechnischen Vorschriften für nasse Räume entsprechen. Soweit infolge des Auftretens von brennbaren Gasen oder Dämpfen die Bildung eines zündfähigen Gas-Luft-Gemisches erwartet werden kann, muß jedoch diese Anlage nach den hiefür in Betracht kommenden elektrotechnischen Vorschriften ausgeführt sein, wobei die durch die Druckluft bedingte erhöhte Gefährdung zu berücksichtigen ist.
-
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12096646","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
@@ -174,15 +165,15 @@ language_status: "official"
 (4) Zur Messung der Luftfeuchtigkeit in den Arbeitskammern muß ein geeignetes Hygrometer im Büro der fachkundigen Aufsicht bereitgehalten werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12096650","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 21","id":"NOR40136151","since":"2012-03-01","amended_by":"BGBl. II Nr. 33/2012"} -->
 
 **Prüfung von Betriebseinrichtungen und Betriebsmitteln**
 § 21. (1) Schleusen, Rekompressionskammern, Schachtrohre und Druckbehälter für die Versorgung mit Atemluft, die für einen Überdruck von mehr als 0,5 jedoch nicht mehr als 1 kp/cm2 bestimmt sind, müssen vor der ersten Verwendung einer äußeren und, soweit dies möglich ist, auch einer inneren Besichtigung sowie einer Druckprobe mit Wasser unterzogen worden sein, wobei der Probedruck das 1,5-fache des höchstzulässigen Betriebsdruckes betragen muß. Für die Prüfung von Anlageteilen der genannten Art, die mit einem Überdruck von mehr als 1 kp/cm2 betrieben werden, sind die Bestimmungen der Dampfkesselverordnung maßgebend.
 (2) Die innere Besichtigung und die Wasserdruckprobe nach Abs. 1 sind nach größeren Instandsetzungen oder wesentlichen Änderungen zu wiederholen; dies ist auch vor Verwendung auf einer neuen Arbeitsstelle erforderlich, wenn die letzte Besichtigung und Druckprobe drei oder mehr Jahre zurückliegt.
 (3) Vor Beginn der Arbeiten in der Arbeitskammer sind die gesamte Druckluftanlage, die Schleusen, Rekompressionskammern und Schachtrohre durch eine Probe mit Luft, deren Druck etwas über dem höchsten zu erwartenden Überdruck liegt, auf Dichtheit zu prüfen. Eine derartige Prüfung ist ferner nach einer Verwendungsdauer von höchstens drei Jahren auf der gleichen Arbeitsstelle durchzuführen; in solchen Fällen darf jedoch der seit der letzten inneren Besichtigung und Wasserdruckprobe verstrichene Zeitraum nicht mehr als sechs Jahre betragen.
-(4) Vor Inbetriebnahme der elektrischen Anlage einschließlich der elektrischen Betriebsmittel müssen diese auf ihren ordnungsgemäßen Zustand geprüft werden.
-(5) Prüfungen nach Abs. 1 erster Satz, Abs. 2 und Abs. 4 müssen von einem Ziviltechniker des hiefür in Betracht kommenden Fachgebietes, einem fachkundigen Organ des Technischen Überwachungs-Vereines oder einem Amtssachverständigen durchgeführt werden. Prüfungen nach Abs. 3 können von den gleichen Personen oder von anderen geeigneten, fachkundigen Personen vorgenommen werden. Als geeignet und fachkundig sind Personen anzusehen, wenn sie die für die Prüfungen notwendigen Fachkenntnisse und Erfahrungen besitzen und auch die Gewähr für die gewissenhafte Durchführung der Prüfarbeiten bieten.
-(6) Die in den Abs. 1 bis 4 angeführten Betriebseinrichtungen und Betriebsmittel dürfen nur verwendet werden, wenn die in diesen Absätzen geforderten Prüfungen durchgeführt wurden und sich die Einrichtungen und Mittel darnach in ordnungsgemäßem Zustand befinden. Die Ergebnisse dieser Prüfungen haben die mit deren Durchführung beauftragten Personen in die dafür bestimmten Vormerke einzutragen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 33/2012)
+(5) Prüfungen nach Abs. 1 erster Satz, Abs. 2 müssen von einem Ziviltechniker des hiefür in Betracht kommenden Fachgebietes, einem fachkundigen Organ des Technischen Überwachungs-Vereines oder einem Amtssachverständigen durchgeführt werden. Prüfungen nach Abs. 3 können von den gleichen Personen oder von anderen geeigneten, fachkundigen Personen vorgenommen werden. Als geeignet und fachkundig sind Personen anzusehen, wenn sie die für die Prüfungen notwendigen Fachkenntnisse und Erfahrungen besitzen und auch die Gewähr für die gewissenhafte Durchführung der Prüfarbeiten bieten.
+(6) Die in den Abs. 1 bis 3 angeführten Betriebseinrichtungen und Betriebsmittel dürfen nur verwendet werden, wenn die in diesen Absätzen geforderten Prüfungen durchgeführt wurden und sich die Einrichtungen und Mittel darnach in ordnungsgemäßem Zustand befinden. Die Ergebnisse dieser Prüfungen haben die mit deren Durchführung beauftragten Personen in die dafür bestimmten Vormerke einzutragen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40057666","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
