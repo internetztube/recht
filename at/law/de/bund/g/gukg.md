@@ -481,9 +481,9 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zu befürchten ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40113500","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 28","id":"NOR40130006","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
 
-**Qualifikationsnachweis - Inland**
+**Qualifikationsnachweis – Inland**
 § 28. (1) Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung an
 - 1. einer Schule für Gesundheits- und Krankenpflege nach den Bestimmungen dieses Bundesgesetzes oder
 - 2. einer Schule für Kinder- und Jugendlichenpflege nach den Bestimmungen dieses Bundesgesetzes oder
@@ -493,14 +493,14 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 1. unter der Leitung eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, der zur Ausübung von Lehraufgaben in der Gesundheits- und Krankenpflege berechtigt ist, steht und
 - 2. der Verordnung gemäß Abs. 3 entspricht.
 (3) Der Bundesminister für Gesundheit, Familie und Jugend hat für Ausbildungen gemäß Abs. 2 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen. Vor Erlassung der Verordnung ist die gesetzliche Interessenvertretung der Dienstnehmer aus dem Bereich der Gesundheits- und Krankenpflege zu hören.
-(4) Der Fachhochschulrat hat
-- 1. bei der Bearbeitung der Anträge auf Akkreditierung, Änderung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zwei vom Bundesminister für Gesundheit, Familie und Jugend nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 heranzuziehen,
-- 2. bei der Entscheidung über Anträge auf Akkreditierung, Änderung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege das Einvernehmen des Bundesministers für Gesundheit, Familie und Jugend einzuholen,
-- 3. eine Abschrift der Entscheidung über die Akkreditierung, Änderung, Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege dem Bundesminister für Gesundheit, Familie und Jugend zu übermitteln und
-- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem Bundesminister für Gesundheit, Familie und Jugend zu erstatten.
-Bei Änderungen von Fachhochschul-Bachelorstudiengängen, die die Anforderungen der Verordnung gemäß Abs. 3 nur geringfügig betreffen, kann der Fachhochschulrat von der Einholung von Sachverständigengutachten absehen, sofern der Bundesminister für Gesundheit, Familie und Jugend zustimmt.
+(4) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat
+- 1. bei der Bearbeitung der Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege zwei vom Bundesminister für Gesundheit nominierte Sachverständige zur Beurteilung der Übereinstimmung der Anträge bzw. der Fachhochschul-Bachelorstudiengänge mit den Anforderungen der Verordnung gemäß Abs. 3 heranzuziehen,
+- 2. bei der Entscheidung über Anträge auf Akkreditierung, Verlängerung oder bei Widerruf der Akkreditierung von Fachhochschul-Bachelorstudiengängen für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege das Einvernehmen des Bundesministers für Gesundheit einzuholen,
+- 3. eine Abschrift der Entscheidung über die Akkreditierung, Verlängerung oder den Widerruf der Akkreditierung eines Fachhochschul-Bachelorstudienganges für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege dem Bundesminister für Gesundheit zu übermitteln und
+- 4. einen jährlichen Bericht über den Stand der Entwicklungen betreffend Ausbildungen in der allgemeinen Gesundheits- und Krankenpflege im Fachhochschulbereich im abgelaufenen Kalenderjahr einschließlich Informationen über die einzelnen Studienbetriebe und den kurz-, mittel- und längerfristigen Bedarf bis 1. März eines jeden Jahres dem Bundesminister für Gesundheit zu erstatten.
+Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 (5) Die Urkunde gemäß Abs. 2 hat
-- 1. die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenschwester“/„Diplomierter Gesundheits- und Krankenpfleger“ und
+- 1. die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenschwester“/“Diplomierter Gesundheits- und Krankenpfleger“ und
 - 2. den Hinweis „Diplom gemäß Anhang V Nr. 5.2.2. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen
 zu enthalten.
 
@@ -1068,7 +1068,7 @@ erfolgreich absolviert wurden, sind auf die entsprechenden Prüfungen und Prakti
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 6/2004)
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR40066083","since":"2005-07-06","amended_by":"BGBl. I Nr. 69/2005"} -->
+<!-- {"label":"§ 65a","id":"NOR40141360","since":"2012-03-01","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Gleichhaltungsverordnung**
 § 65a. (1) Der Bundesminister für Gesundheit und Frauen hat durch
@@ -1086,7 +1086,7 @@ der Sonderausbildung für Lehraufgaben oder für Führungsaufgaben gemäß § 65
 innerhalb von vier Wochen nach deren In-Kraft-Treten zur Kenntnis zu bringen.
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR40113504","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 65b","id":"NOR40141361","since":"2012-03-01"} -->
 
 **Individuelle Gleichhaltung**
 § 65b. (1) Personen, die zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege berechtigt sind und eine oder mehrere
