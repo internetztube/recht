@@ -208,31 +208,6 @@ Absturzsicherungen, Abgrenzungen und Schutzeinrichtungen entfallen, wenn die Arb
 **Arbeiten an bestehenden Bauwerken**
 § 12. Vor dem Beginn von Bauarbeiten an bestehenden Bauwerken sind jene Bauwerks- oder Baukonstruktionsteile, auf die sich diese Arbeiten erstrecken oder die durch diese beeinflußt werden, durch eine fachkundige Person auf ihre Standsicherheit und Tragfähigkeit zu prüfen. Sind Standsicherheit und Tragfähigkeit nicht ausreichend gewährleistet, darf erst nach Durchführung der notwendigen Sicherungen mit den Arbeiten begonnen werden.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40034934","since":"2002-08-10"} -->
-
-**Allgemeine Bestimmungen über elektrische Anlagen und Betriebsmittel**
-§ 13. (1) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
-(2) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
-(3) Elektrische Anlagen für den Betrieb der Baustelle dürfen nur von fachkundigen Personen im Sinne der SNT-Vorschriften oder unter fachkundiger Aufsicht errichtet, instandgesetzt oder geändert werden. Sie sind vor ihrer Inbetriebnahme sowie nach einer größeren Instandsetzung oder wesentlichen Änderung vor der neuerlichen Inbetriebnahme einer Abnahmeprüfung und darüber hinaus in regelmäßigen Zeitabständen einer wiederkehrenden Prüfung zu unterziehen.
-(4) (Anm.: aufgehoben durch BGBl. Nr. 706/1995)
-(5) Darüber hinaus sind die elektrischen Anlagen für den Betrieb der Baustelle und die Betriebsmittel durch eine fachkundige Person oder einen besonders unterwiesenen Arbeitnehmer in regelmäßigen Zeitabständen, mindestens einmal wöchentlich, auf offenkundige Mängel zu prüfen.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR40044993","since":"2003-09-13"} -->
-
-**Schutzabstände bei elektrischen Anlagen und Betriebsmitteln**
-§ 14. (1) In der Nähe von elektrischen Anlagen und Betriebsmitteln, die nicht gegen direktes Berühren geschützt sind, wie Freileitungen, und die über 50 V Wechsel- oder 120 V Gleichspannung führen können, darf nur gearbeitet werden, wenn
-- 1. deren spannungsfreier Zustand hergestellt und für die Dauer der Arbeiten sichergestellt ist, oder
-- 2. nur Betriebseinrichtungen und -mittel verwendet werden, durch deren Höhe und Reichweite ein gefahrbringendes Annähern an unter Spannung stehende Teile nicht möglich ist, oder
-- 3. durch geeignete technische Maßnahmen, wie Prallseile, Abschrankungen, Dreh-, Höhen- oder Auslegerbegrenzungen von Maschinen, oder durch geeignete betriebliche oder organisatorische Maßnahmen, wie Warneinrichtungen, sichergestellt ist, daß ein gefahrbringendes Annähern an unter Spannung stehende Teile verhindert ist.
-(2) Um ein gefahrbringendes Annähern nach Abs. 1 Z 3 zu verhindern, muß durch eine fachkundige Person nach § 13 Abs. 3 die Einhaltung der Schutzabstände gemäß ÖVE EN 50110-1:1997-06 (EN 50110- 2-100 eingearbeitet) sichergestellt sein. § 2 Abs. 3 der Elektroschutzverordnung 2003 - ESV 2003, BGBl. II Nr. 424/2003, ist anzuwenden.
-(3) Abs. 2 gilt nicht, wenn in besonders gelagerten Einzelfällen aus arbeitstechnischen Gründen die Einhaltung der Schutzabstände nicht möglich ist. In diesen Fällen sind
-- 1. von einer fachkundigen und hiezu berechtigten Person des Betreibers der elektrischen Anlage oder
-- 2. im Einvernehmen mit dem Betreiber der Anlage von einem Ziviltechniker für Elektrotechnik oder einem fachkundigen Organ einer staatlich autorisierten Anstalt
-andere Maßnahmen festzulegen, die den Schutz der Arbeitnehmer sicherstellen.
-(4) Abs. 1 und 2 gilt nicht für Elektrizitätsversorgungsunternehmen und für Eisenbahnen, deren Stromversorgung durch Oberleitungen oder Stromschienen erfolgt.
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12108445","since":"1995-01-01"} -->
 
@@ -780,14 +755,14 @@ beträgt.
 (8) Der Belag von Schutzdächern muß mit mindestens 50 cm hohen Blenden versehen sein. Schutzdächer müssen mindestens 1,50 m über die Absturzkante oder, wenn das Schutzdach in Verbindung mit einem Arbeitsgerüst errichtet wird, über den äußeren Rand des Gerüstes hinausragen. Bei geneigten Schutzdächern in Verbindung mit Arbeitsgerüsten muß die Vorderkante des Schutzdaches oder die Oberkante der Blende mindestens 50 cm über dem Ansatzpunkt der Schräge am Außensteher des Arbeitsgerüstes liegen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40061925","since":"2005-01-22","amended_by":"BGBl. II Nr. 17/2005"} -->
+<!-- {"label":"§ 60","id":"NOR40136149","since":"2012-03-01","amended_by":"BGBl. II Nr. 33/2012"} -->
 
 **Aufstellen und Abtragen von Gerüsten**
 § 60. (1) Gerüste müssen entsprechend der Regelausführung oder der statischen Berechnung gemäß § 56 errichtet werden.
 (2) Beim Aufstellen von Gerüsten sind alle zur Verwendung kommenden Gerüstbauteile durch eine fachkundige Person auf offensichtliche Mängel zu prüfen. Gerüstbauteile mit offensichtlichen Mängeln dürfen nicht verwendet werden.
 (3) Gerüste, die an verkehrsreichen Stellen oder auf einer unübersichtlichen Fahrbahn aufgestellt sind, müssen für Verkehrsteilnehmer deutlich und gut wahrnehmbar sowie bei Dunkelheit und schlechter Sicht durch eine geeignete Warnbeleuchtung gekennzeichnet sein. In einem entsprechenden Abstand vor dem Gerüst muß auf dieses aufmerksam gemacht werden. Erforderlichenfalls ist ein geeigneter Anfahrschutz in einem entsprechenden Abstand vom Gerüst vorzusehen.
 (4) Gerüste sind auf entsprechend tragfähigen und unverrückbaren Unterlagen, wie Fußplatten, Kanthölzern oder Pfosten, zu errichten. Mauersteine, Kisten, Paletten und ähnliches dürfen als Unterlagen nicht verwendet werden. Bei der Verteilung der Stützlasten auf den Untergrund muß dessen Tragfähigkeit beachtet werden. Höhenunterschiede sind durch geeignete Einrichtungen, wie Leiterfüße oder Schraubspindeln, auszugleichen. Ist ein mehrlagiger Unterbau erforderlich, muß er kippsicher ausgebildet sein. Schrägstützen müssen gegen Ausweichen gesichert sein.
-(5) In der Nähe von unter Spannung stehenden, nicht isolierten Teilen elektrischer Anlagen dürfen Gerüste nur aufgestellt, geändert, benützt oder abgetragen werden, wenn der spannungsfreie Zustand hergestellt und sichergestellt ist oder wenn durch andere Maßnahmen, wie Abdeckungen oder Abschrankungen, ein unbeabsichtigtes Berühren oder gefahrbringendes Annähern gemäß §§ 13 und 14 verhindert ist.
+(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 33/2012)
 (6) Gerüste dürfen nur von geeigneten und mit diesen Arbeiten vertrauten Personen aufgestellt, wesentlich geändert oder abgetragen werden. Andere geeignete Arbeitnehmer dürfen nur nach erfolgter besonderer Unterweisung und unter Anleitung von mit den Arbeiten vertrauten Personen eingesetzt werden. Alle nicht mit den Gerüstarbeiten beschäftigten Arbeitnehmer haben sich außerhalb des Gefahrenbereiches aufzuhalten. Die besondere Unterweisung hat sich auf Folgendes zu erstrecken:
 - 1. Verstehen des Plans für den Auf-, Ab- oder Umbau des betreffenden Gerüsts;
 - 2. sicherer Auf-, Ab- oder Umbau des betreffenden Gerüsts;
@@ -1188,22 +1163,6 @@ ist unverzüglich die überwachende fachkundige Person nach Abs. 2 beizuziehen. 
 (7) (Anm.: aufgehoben durch BGBl. II Nr. 358/2004)
 (8) Zeigen die Meßwerte gemäß Abs. 5 eine Überschreitung der in den Abs. 1 Z 1 und 2 angeführten Werte, dürfen die Arbeitsplätze vor Ort erst betreten werden, wenn durch entsprechende technische Maßnahmen, wie eine verstärkte Bewetterung oder Besprühung des Haufwerks zur Staubvermeidung, die angeführten Werte unterschritten sind. Abweichend hievon dürfen, wenn trotz dieser technischen Maßnahmen der in der Grenzwerteverordnung in der jeweils geltenden Fassung verlautbarte MAK-Wert für Quarzstaub überschritten wird, Arbeitnehmer die Arbeitsplätze vor Ort betreten, wenn sie mit geeigneten Feinstaubfiltermasken ausgerüstet sind.
 (9) (Anm.: aufgehoben durch BGBl. II Nr. 309/2004)
-
-## § 97
-<!-- {"label":"§ 97","id":"NOR40055053","since":"2004-10-01"} -->
-
-**Elektrische Anlagen und Beleuchtung**
-§ 97. (1) Innerhalb von Untertagebauten müssen die elektrischen Anlagen und Betriebsmittel zusätzlich zu den für Baustellen geltenden SNT-Vorschriften auch jenen für feuchte und nasse Räume entsprechen.
-(2) Schalt- und Verteilerschränke müssen gegen Beschädigung geschützt aufgestellt und jederzeit zugänglich sein. Leitungen sind so zu verlegen, daß sie gegen mechanische Beschädigung geschützt sind. Zwischen Leitungen und metallischen oder ähnlich guten elektrischen Leitern muß ein ausreichender Abstand oder eine ausreichende zusätzliche Isolierung vorhanden sein.
-(3) Zur Erzielung eines einheitlichen Erdpotentials muß ein zusätzlicher Leiter aus Kupfer oder Stahl mit mindestens 50 mm2 Querschnitt unabhängig von der elektrischen Versorgungsleitung mitgeführt werden. Dieser Leiter ist in Abständen von nicht mehr als 100 m mit vorhandenen metallischen Leitern, wie Rohrleitungen und Schienen, elektrisch leitend zu verbinden und über Tage fachgemäß zu erden.
-(4) Leuchten müssen strahlwassergeschützt ausgeführt und dort, wo sie der Gefahr einer mechanischen Beschädigung ausgesetzt sind, insbesondere im Vortriebsbereich, gegen diese geschützt sein. Leuchten und elektrische Betriebsmittel, wie Lampen und Werkzeuge, die bei ihrer Verwendung in der Hand gehalten werden, dürfen nur an Steckvorrichtungen angeschlossen werden, die mit Fehlerstromschutzschaltung mit einem Auslösestrom von nicht mehr als 30 mA, mit Schutzkleinspannung oder mit einem Schutztrenntrafo betrieben werden.
-(5) Es dürfen, ausgenommen in abgeschlossenen elektrischen Betriebsräumen, nur Transformatoren mit Luftkühlung oder mit Kühlmitteln, die auch bei einem Brand keine gefahrbringenden Gase oder Dämpfe entwickeln, aufgestellt werden.
-(6) Zusätzlich zu den gemäß § 13 vorgeschriebenen Prüfungen sind elektrische Anlagen und Betriebsmittel für den Untertagebau wie folgt zu prüfen:
-- 1. Fehlerstromschutzschalter sind durch Betätigung der Prüftaste wöchentlich und mit geeigneten Meßgeräten monatlich zu prüfen,
-- 2. Einrichtungen zur Erfassung von Erdschlüssen und zur Überwachung des Schutzleiters, Schutzmaßnahmen bei ortsveränderlichen Betriebsmitteln, Beleuchtungen einschließlich der Notbeleuchtungen sowie Einrichtungen zur Notabschaltung sind ebenfalls wöchentlich zu prüfen,
-- 3. Potentialausgleichsleiter, Anschlußleitungen und Verlängerungsleitungen mit Steckern sowie Überstromschutzeinrichtungen sind mindestens monatlich, stationäre Anlagen, ortsfeste Betriebsmittel, abgeschlossene elektrische Betriebsräume und Transformatorstationen mindestens halbjährlich, zu prüfen.
-(7) Die Prüfungen nach Abs. 6 sind durch eine geeignete fachkundige Person durchzuführen. Festgestellte Mängel sind der Aufsichtsperson zu melden und unverzüglich zu beheben. Bei Gefahr im Verzug ist der entsprechende Anlagenteil sofort außer Betrieb zu setzen. Über diese Prüfungen sind Vormerke zu führen.
-(8) Die Verwendung von Leuchten mit offenem Licht, wie Karbidlampen, ist nicht zulässig.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40112441","since":"2010-01-01","amended_by":"BGBl. II Nr. 408/2009"} -->
