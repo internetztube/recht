@@ -120,10 +120,11 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 § 12. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40108478","since":"2010-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40136978","since":"2012-03-27","amended_by":"BGBl. I Nr. 13/2012"} -->
 
 **Inkrafttreten**
-§ 13. Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
+§ 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
+(2) Die §§ 1, 4 und 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2012 treten mit 1. April 2012 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40108479","since":"2010-01-01"} -->
