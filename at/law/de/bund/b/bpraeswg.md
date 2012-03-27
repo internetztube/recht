@@ -286,7 +286,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 § 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a Abs. 4, 7 Abs. 4 und 6 und des Hinweises der Anlage 6 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 10 Abs. 3 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut. Die Vollziehung des § 24 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40129393","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40137007","since":"2012-03-27","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 § 28. (1) Die §§ 3 Abs. 1 und 3, 5 Abs. 2, 5a, 7, 8 Abs. 3 bis 5, 9 Abs. 1 (Anm.: fehlt Abs. 3), 10, 10a, 11 Abs. 1 (Anm.: richtig Abs. 2) und 3 bis 8, 12 Abs. 3 bis 5, 13 Abs. 1 und 3, 14, 15, 16 Abs. 1, 5 und 6, 17 bis 19, 24 Abs. 1 und 27 sowie die Anlagen 1, 4, 5 und 6 (Anm.: fehlt Anlage 7) in der Fassung des Bundesgesetzes BGBl. I Nr. 159/1998 treten am 1. Jänner 1999 in Kraft.
 (2) Die §§ 7 Abs. 9, 11 Abs. 7 und 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
@@ -294,6 +294,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (4) Die §§ 2, 3 Abs. 2, 5a, 6 Abs. 1, 9 Abs. 1, 10, 10a Abs. 2 und 3, 11 Abs. 3, 14 Abs. 3, 25 Abs. 2 und 3, 27 sowie die Anlagen 4, 5, 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2007 treten mit 1. Juli 2007 in Kraft. § 23 tritt mit Ablauf des 30. Juni 2007 außer Kraft.
 (5) Die §§ 2, 5a Abs. 5 und 6, 7 Abs. 2 und 7 Z 1 und 3, 8 Abs. 2, 9 Abs. 1, 10 Abs. 3 bis 6, 11 Abs. 2 und 3, 12 Abs. 1 und 3, 14 Abs. 3, 19 Abs. 1, 20 Abs. 2, 21 Abs. 1 und 2 sowie Anlagen 1, 2, 4, 5, 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft.
 (6) Die §§ 5 Abs. 2, 5a Abs. 4, 7 bis 15, 6, 7 Abs. 1, 8 Abs. 5, 9 Abs. 1, 10 Abs. 2 bis 6, 11 Abs. 3 und 4, 14 Abs. 3, 15 Abs. 2, 18, 19 Abs. 1, 25 Abs. 1 und 2 sowie die Anlagen 4 Vorderseite, 5 Vorderseite und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 treten mit 1. Oktober 2011 in Kraft.
+(7) § 1 Abs. 1 und § 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten mit 1. April 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116325","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
