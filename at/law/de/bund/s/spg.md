@@ -1337,7 +1337,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40135067","since":"2012-01-11","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 94","id":"NOR40136970","since":"2012-03-27","amended_by":"BGBl. I Nr. 13/2012"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1373,6 +1373,7 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (29) § 54 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2009 tritt mit 1. Jänner 2010 in Kraft
 (30) §§ 53 Abs. 3a, 3b, 3c, 3d und Abs. 4, 91c Abs 1 sowie § 91d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2011 treten mit 1. April 2012 in Kraft.
 (31) Das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2012 tritt mit 1. Juli 2012 in Kraft. Gleichzeitig treten die §§ 15a bis 15c samt Überschriften und § 93 Abs. 2 letzter Satz außer Kraft.
+(32) Die §§ 10 Abs. 2 Z 5a und Abs. 7, 16 Abs. 2 Z 4 und 5, 21 Abs. 3, 24 Abs. 1 Z 2, 38 Abs. 2 und 5, 49b, 53 Abs. 1 Z 6 und 7, 53 Abs. 3b und 5, 54 Abs. 2a, 55a Abs. 2 Z 1 und Abs. 4, 57 Abs. 1 Einleitungsteil sowie Z 1 und 10a, 58 Abs. 1 Z 8, 58c Abs. 2, 63 Abs. 1a und 1b, 65 Abs. 1, 68 Abs. 1, 73 Abs. 6, 74 Abs. 3, 75 Abs. 1, 76 Abs. 1, 2 und 6, 80 Abs. 1, 81 Abs. 1, 82 Abs. 1, 83 Abs. 1, 83a Abs. 1, 83b samt Überschrift, 84 Abs. 1 und 1a, 86 Abs. 2, 91c Abs. 1 bis 3, 91 d Abs. 4, die Überschrift des 7. Teiles, 92 samt Überschrift, 93a Abs. 1 samt Überschrift sowie die Einträge in das Inhaltsverzeichnis zu den §§ 83b, 92 und 93a und zum 7. Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 treten mit 1. April 2012 in Kraft, gleichzeitig tritt § 76 Abs. 7 außer Kraft. § 13a samt Überschrift und der Eintrag in das Inhaltsverzeichnis zu § 13a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 treten mit 1. Jänner 2014 in Kraft, gleichzeitig treten die Absatzbezeichnung in § 13 und § 13 Abs. 2 außer Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
