@@ -56,14 +56,14 @@ Umstellungszeitraum ist der Zeitraum vom Beginn des Arbeitsjahres bis zum Ende d
 (4) Fallen anrechenbare Zeiten zusammen, so sind sie für die Bemessung der Urlaubsdauer nur einmal zu berücksichtigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40031556","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40137145","since":"2012-03-28","amended_by":"BGBl. I Nr. 19/2012"} -->
 
 **Verbrauch des Urlaubes**
 § 4. (1) Der Zeitpunkt des Urlaubsantrittes ist zwischen dem Arbeitgeber und dem Arbeitnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes und die Erholungsmöglichkeiten des Arbeitnehmers zu vereinbaren. Die Vereinbarung hat so zu erfolgen, daß der Urlaub möglichst bis zum Ende des Urlaubsjahres, in dem der Anspruch entstanden ist, verbraucht werden kann.
 (2) Für Zeiträume, während deren ein Arbeitnehmer aus einem der im § 2 Entgeltfortzahlungsgesetz 1974, BGBl. Nr. 399, genannten Gründe an der Arbeitsleistung verhindert ist, während deren er Anspruch auf Pflegefreistellung oder während deren er sonst Anspruch auf Entgeltfortzahlung bei Entfall der Arbeitsleistung hat, darf der Urlaubsantritt nicht vereinbart werden, wenn diese Umstände bereits bei Abschluß der Vereinbarung bekannt waren. Geschieht dies dennoch, gilt der Zeitraum der Arbeitsverhinderung nicht als Urlaub.
 (3) Der Urlaub kann in zwei Teilen verbraucht werden, doch muß ein Teil mindestens sechs Werktage betragen.
 (4) Hat der Arbeitnehmer in Betrieben, in denen ein für ihn zuständiger Betriebsrat errichtet ist, den von ihm gewünschten Zeitpunkt für den Antritt seines Urlaubes oder eines Urlaubsteiles in der Dauer von mindestens zwölf Werktagen dem Arbeitgeber mindestens drei Monate vorher bekanntgegeben und kommt eine Einigung zwischen dem Arbeitgeber und dem Arbeitnehmer nicht zustande, so sind die Verhandlungen unter Beiziehung des Betriebsrates fortzusetzen. Kommt auch dann keine Einigung zustande, so kann der Arbeitnehmer den Urlaub zu dem von ihm vorgeschlagenen Zeitpunkt antreten, es sei denn, der Arbeitgeber hat während eines Zeitraumes, der nicht mehr als acht und nicht weniger als sechs Wochen vor dem vom Arbeitnehmer vorgeschlagenen Zeitpunkt des Urlaubsantrittes liegen darf, wegen des Zeitpunktes des Urlaubsantrittes die Klage beim zuständigen Arbeitsgericht eingebracht.
-(5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab dem Ende des Urlaubsjahres, in dem er entstanden ist. Diese Frist verlängert sich bei Inanspruchnahme einer Karenz gemäß dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder gemäß dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221/1979, um jenen Zeitraum, um den die Karenz zehn Monate übersteigt.
+(5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab dem Ende des Urlaubsjahres, in dem er entstanden ist. Diese Frist verlängert sich bei Inanspruchnahme einer Karenz gemäß dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder gemäß dem Mutterschutzgesetz 1979 (MSchG), BGBl. Nr. 221/1979, um den Zeitraum der Karenz.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12097974","since":"1976-08-04"} -->
