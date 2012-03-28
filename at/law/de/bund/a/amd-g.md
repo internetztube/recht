@@ -26,7 +26,7 @@ language_status: "official"
 (3) Auf die Tätigkeit des Österreichischen Rundfunks und seiner Tochtergesellschaften als Fernsehveranstalter (Abs. 1 Z 1) oder Mediendiensteanbieter (Abs. 1 Z 2) findet ausschließlich das ORF-Gesetz, BGBl. I Nr. 83/2001, Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40119524","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40136879","since":"2012-03-28","amended_by":"BGBl. I Nr. 16/2012"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Gesetzes ist:
@@ -61,7 +61,7 @@ Die Anwendung von lit. b und c setzt voraus, dass in dem betreffenden Drittstaat
 - 19. Kabelnetz: eine für die Verbreitung und Weiterverbreitung genutzte Kabelinfrastruktur;
 - 20. Mediendiensteanbieter: die natürliche oder juristische Person, die die redaktionelle Verantwortung für die Auswahl der audiovisuellen Inhalte des audiovisuellen Mediendienstes trägt und bestimmt, wie diese gestaltet werden;
 - 21. Medieninhaber: ein in- oder ausländischer Inhaber einer Tages- oder Wochenzeitung oder ein in- oder ausländischer Fernseh- oder Hörfunkveranstalter;
-- 22. Medienverbund: zumindest zwei Personen oder Personengesellschaften, darunter jedenfalls ein Medieninhaber, die auf Grund der in § 11 Abs. 6 angeführten Beteiligungs- oder Einflussverhältnisse als miteinander verbunden anzusehen sind;
+- 22. Medienverbund: zumindest zwei Personen oder Personengesellschaften, darunter jedenfalls ein Medieninhaber, die auf Grund der in § 11 Abs. 5 angeführten Beteiligungs- oder Einflussverhältnisse als miteinander verbunden anzusehen sind;
 - 23. mobiler terrestrischer Rundfunk: die Verbreitung oder Weiterverbreitung von Rundfunkprogrammen auf drahtlosem terrestrischem Weg über eine Multiplex-Plattform unter Nutzung von Standards, die speziell für den Fernsehempfang auf mobilen kleinformatigen Endgeräten optimiert sind;
 - 24. Multiplex: eine technische Einrichtung zur Umwandlung von analogen in digitale Signale und/oder zur Bündelung derselben in einen digitalen Datenstrom;
 - 25. Multiplex-Betreiber: wer die technische Infrastruktur zur Verbreitung und Bündelung der in einem digitalen Datenstrom zusammengefassten digitalen Programme und Zusatzdienste zur Verfügung stellt;
@@ -195,7 +195,7 @@ Liegt auch keines dieser beiden Kriterien vor, unterliegt der Mediendiensteanbie
 hat sie im Fall der Z 1 die Anzeige mit Bescheid zurückzuweisen. In den Fällen der Z 2 und 3 hat sie die Aufnahme der Tätigkeit nach Durchführung einer öffentlichen mündlichen Verhandlung mit Bescheid zu untersagen. Kann dieses Verfahren nicht rechtzeitig vor Aufnahme der Tätigkeit abgeschlossen werden, ist ein Verfahren zur Untersagung nach § 63 einzuleiten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40119530","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40136880","since":"2012-03-28","amended_by":"BGBl. I Nr. 16/2012"} -->
 
 **4. Abschnitt**
 **Zulassungsvoraussetzungen**
@@ -216,15 +216,15 @@ hat sie im Fall der Z 1 die Anzeige mit Bescheid zurückzuweisen. In den Fällen
   - b. Kabelfernsehprogramme mit einer Dauer von nicht mehr als 120 Minuten pro Tag, wobei Wiederholungen der Programme oder von Teilen dieser Programme sowie die Übertragung von Sitzungen allgemeiner Vertretungskörper nicht in diesen Zeitraum eingerechnet werden, ebenso Programme in einem Gebäude oder Gebäudekomplex in einem funktionellen Zusammenhang mit den dort zu erfüllenden Aufgaben, Kabelinformationsprogramme, die keine Werbung enthalten, und Teletext.
 (4) Ist der Mediendiensteanbieter in der Rechtsform einer Kapitalgesellschaft, Personengesellschaft oder Genossenschaft organisiert, dürfen höchstens 49 vH der Anteile im Eigentum Fremder oder im Eigentum von juristischen Personen oder Personengesellschaften stehen, die unter der einheitlichen Leitung eines Fremden oder eines Unternehmens mit Sitz im Ausland stehen oder bei welchem Fremde oder juristische Personen oder Personengesellschaften mit Sitz im Ausland die in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten haben.
 (5) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern, juristische Personen und Personengesellschaften mit Sitz im Hoheitsgebiet einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind solchen mit Sitz im Inland gleichgestellt.
-(6) Aktien des Mediendiensteanbieters eines zulassungspflichtigen Mediendienstes (§ 3) und seiner Gesellschafter haben auf Namen zu lauten. Treuhandverhältnisse sind offen zu legen. Treuhändisch gehaltene Anteile werden Anteilen des Treugebers gleichgehalten. Anteile einer Privatstiftung nach dem Privatstiftungsgesetz, BGBl. Nr. 694/1993, werden Anteilen des Stifters gleichgehalten, sofern dem Stifter auf Grund faktischer Verhältnisse ein Einfluss auf die Tätigkeit der Stiftung zukommt, der einem in § 11 Abs. 6 angeführten Einfluss vergleichbar ist. Diese Bestimmung gilt auch für ausländische Rechtspersonen, die einer Stiftung gleichzuhalten sind.
+(6) Aktien des Mediendiensteanbieters eines zulassungspflichtigen Mediendienstes (§ 3) und seiner Gesellschafter haben auf Namen zu lauten. Treuhandverhältnisse sind offen zu legen. Treuhändisch gehaltene Anteile werden Anteilen des Treugebers gleichgehalten. Anteile einer Privatstiftung nach dem Privatstiftungsgesetz, BGBl. Nr. 694/1993, werden Anteilen des Stifters gleichgehalten, sofern dem Stifter auf Grund faktischer Verhältnisse ein Einfluss auf die Tätigkeit der Stiftung zukommt, der einem in § 11 Abs. 5 angeführten Einfluss vergleichbar ist. Diese Bestimmung gilt auch für ausländische Rechtspersonen, die einer Stiftung gleichzuhalten sind.
 (7) Der Mediendiensteanbieter hat die zum Zeitpunkt der Antragstellung um eine Zulassung oder einer Anzeige bestehenden Eigentumsverhältnisse oder Mitgliederverhältnisse zusammen mit dem Antrag oder der Anzeige sowie alle diesbezüglichen Änderungen binnen zwei Wochen ab Rechtswirksamkeit der Abtretung oder Anteilsübertragung der Regulierungsbehörde mitzuteilen. Stehen Anteile des Mediendiensteanbieters im direkten oder indirekten Eigentum von Kapitalgesellschaften, Personengesellschaften oder Genossenschaften, so sind auch deren Eigentumsverhältnisse bekannt zu geben, Treuhandverhältnisse sind offen zu legen. Diese Verpflichtungen lassen andere gesetzliche Offenlegungsverpflichtungen unberührt.
 (8) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Fernsehveranstalter bestehen, an Dritte übertragen, hat der Fernsehveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen weiterhin den Bestimmungen des § 4 Abs. 3, §§ 10 und 11 entsprochen wird. Die Zulassung ist nach Durchführung einer öffentlichen mündlichen Verhandlung zu widerrufen, wenn der Fernsehveranstalter entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40119531","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40136881","since":"2012-03-28","amended_by":"BGBl. I Nr. 16/2012"} -->
 
 **Beteiligungen von Medieninhabern**
-§ 11. (1) Eine Person oder Personengesellschaft kann Inhaber mehrerer Zulassungen für terrestrisches Fernsehen sein, solange sich die von den Zulassungen umfassten Versorgungsgebiete nicht überschneiden. Ferner dürfen sich die einer Person oder Personengesellschaft zuzurechnenden Versorgungsgebiete für terrestrisches Fernsehen nicht überschneiden. Ein Versorgungsgebiet ist einer Person dann zuzurechnen, wenn sie bei einem Zulassungsinhaber unmittelbar über Beteiligungs- oder Einflussmöglichkeiten im Sinne des Abs. 6 Z 1 verfügt.
+§ 11. (1) Eine Person oder Personengesellschaft kann Inhaber mehrerer Zulassungen für digitales terrestrisches Fernsehen sein, solange sich nicht mehr als drei von den Zulassungen erfasste Versorgungsgebiete überschneiden.
 (2) Ein Medieninhaber ist vom Anbieten von Fernsehprogrammen im Sinne des BVG-Rundfunk nach diesem Bundesgesetz ausgeschlossen, wenn er in einem der angeführten Märkte die nachstehenden Reichweiten oder Versorgungsgrade überschreitet:
 - 1. terrestrischer Hörfunk (mehr als 30 vH bundesweite Reichweite),
 - 2. Tagespresse (mehr als 30 vH der bundesweiten Reichweite der Tagespresse),
@@ -235,7 +235,7 @@ hat sie im Fall der Z 1 die Anzeige mit Bescheid zurückzuweisen. In den Fällen
 - 2. Tagespresse (mehr als 30 vH Reichweite im Verbreitungsgebiet),
 - 3. Wochenpresse (mehr als 30 vH Reichweite im Verbreitungsgebiet),
 - 4. Kabelnetz (mehr als 30 vH Versorgungsgrad der Bevölkerung mittels Kabelnetzen im Verbreitungsgebiet).
-(4) Personen oder Personengesellschaften desselben Medienverbundes dürfen denselben Ort des Bundesgebietes, abgesehen von technisch unvermeidbaren Überschneidungen (spill over), mit nicht mehr als einem terrestrischen Hörfunkprogramm und zwei terrestrischen Fernsehprogrammen sowie mit nicht mehr als zwei terrestrischen Fernsehprogrammen versorgen. Dieser Absatz gilt nicht für Fernsehprogramme, die über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk verbreitet werden.
+(4) Ein Medienverbund darf abgesehen von technisch unvermeidbaren Überschneidungen (spill over) denselben Ort des Bundesgebietes gleichzeitig mit nur einem nach dem Privatradiogesetz zugelassenen Programm und höchstens einem Drittel der an diesem Ort empfangbaren terrestrischen Fernsehprogramme versorgen. Gehören einem Medienverbund keine Zulassungsinhaber im Sinne des PrR-G an, so gilt, dass der Medienverbund denselben Ort des Bundesgebietes mit nicht mehr als einem Drittel der an diesem Ort empfangbaren terrestrischen Fernsehprogramme versorgen darf.
 (5) Als mit einem Medieninhaber verbunden gelten Personen oder Personengesellschaften,
 - 1. die bei einem Medieninhaber mehr als 25 vH der Kapitalanteile oder Stimmrechte halten oder einen beherrschenden Einfluss haben oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügen;
 - 2. bei welchen eine der in Z 1 genannten Personen oder Personengesellschaften mehr als 25 vH der Kapitalanteile oder Stimmrechte hält oder einen beherrschenden Einfluss hat oder über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügt;
@@ -366,7 +366,7 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (7) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Multiplex-Betreiber bestehen, an Dritte übertragen, hat der Fernsehveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen weiterhin den Bestimmungen dieses Bundesgesetzes entsprochen wird. Die Zulassung ist nach Durchführung einer öffentlichen mündlichen Verhandlung zu widerrufen, wenn der Multiplex-Betreiber entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40119540","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 25a","id":"NOR40136882","since":"2012-03-28","amended_by":"BGBl. I Nr. 16/2012"} -->
 
 **Multiplex-Plattform für mobilen terrestrischen Rundfunk**
 § 25a. (1) Nach Maßgabe der technischen Entwicklung und Verfügbarkeit von Übertragungskapazitäten sowie des gemäß § 21 erstellten Digitalisierungskonzeptes hat die Regulierungsbehörde die Planung, den technischen Ausbau und den Betrieb einer Multiplex-Plattform für mobilen terrestrischen Rundfunk auszuschreiben. Für die Ausschreibung der Zulassung gilt § 23.
@@ -393,9 +393,9 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (7) Der Multiplexbetreiber ist auf das Betreiben eines Kommunikationsdienstes beschränkt. Dem Multiplexbetreiber einer Plattform gemäß § 25a ist es untersagt,
 - 1. selbst Rundfunk zu veranstalten,
 - 2. selbst als Programmaggregator zu fungieren,
-- 3. die inhaltliche Gestaltung des elektronischen Programmführers dieser Plattform einem Medienunternehmen oder einem Unternehmen, das mit einem Medienunternehmen im Sinn des § 11 Abs. 6 verbunden ist, zu übertragen,
+- 3. die inhaltliche Gestaltung des elektronischen Programmführers dieser Plattform einem Medienunternehmen oder einem Unternehmen, das mit einem Medienunternehmen im Sinn des § 11 Abs. 5 verbunden ist, zu übertragen,
 - 4. auf die Programmbelegung des Basispakets Einfluss zu nehmen oder nachträglich den Transport des Signals eines Rundfunkveranstalters aus anderen als technischen Gründen abzulehnen.
-(8) Dem Multiplexbetreiber dürfen keine Zustimmungsrechte oder gleichwertige Instrumente hinsichtlich der Programmbelegung eingeräumt sein. Ferner dürfen hinsichtlich der Programmbelegung keine Weisungsrechte, Zustimmungsrechte, Widerspruchsrechte oder diesen vergleichbare Rechte von Gesellschaftern des Multiplexbetreibers oder von Gesellschaften, die mit dem Multiplexbetreiber in sinngemäßer Anwendung des § 11 Abs. 6 verbunden sind oder von Gesellschaften, die mit einem Medienunternehmen im Sinne des § 11 Abs. 6 verbunden sind, eingeräumt sein.
+(8) Dem Multiplexbetreiber dürfen keine Zustimmungsrechte oder gleichwertige Instrumente hinsichtlich der Programmbelegung eingeräumt sein. Ferner dürfen hinsichtlich der Programmbelegung keine Weisungsrechte, Zustimmungsrechte, Widerspruchsrechte oder diesen vergleichbare Rechte von Gesellschaftern des Multiplexbetreibers oder von Gesellschaften, die mit dem Multiplexbetreiber in sinngemäßer Anwendung des § 11 Abs. 5 verbunden sind oder von Gesellschaften, die mit einem Medienunternehmen im Sinne des § 11 Abs. 5 verbunden sind, eingeräumt sein.
 (9) Die Regulierungsbehörde hat die Einhaltung der Bestimmungen der Abs. 5, 7 und 8 und auf der Grundlage dieser Bestimmungen erteilter Auflagen von Amts wegen oder aufgrund einer Beschwerde einer nach § 61 Abs. 1 Z 1 oder 4 hierzu berechtigten Person zu überprüfen. Die Regulierungsbehörde hat dabei allenfalls festzustellen, ob und durch welchen Sachverhalt eine Bestimmung oder eine Auflage verletzt wurde. Wird eine Verletzung festgestellt, die im Zeitpunkt der Feststellung noch andauert, so hat der Multiplexbetreiber unverzüglich einen der Rechtsansicht der Regulierungsbehörde entsprechenden Zustand herzustellen. Im Falle wiederholter oder schwer wiegender Rechtsverletzungen ist das Verfahren zum Entzug der Zulassung einzuleiten und unter sinngemäßer Anwendung der Regelungen des § 63 Abs. 2 und § 63 Abs. 3 Z 1 und Z 2 erster Fall zu führen.
 (10) Änderungen bei der Programmbelegung im Basispaket und Änderungen der nach Abs. 5 Z 4 für die Verbreitung digitaler Programme in einem Basispaket zur Verfügung stehenden Datenrate sind der Regulierungsbehörde im Vorhinein anzuzeigen. Die Regulierungsbehörde hat innerhalb von sechs Wochen festzustellen, ob den Grundsätzen des Abs. 2, 3 und 5 weiterhin entsprochen wird oder gegebenenfalls die Vorschreibung weiterer Auflagen erforderlich ist. Auf Antrag des Multiplex-Betreibers hat die Regulierungsbehörde diesfalls den Zulassungsbescheid entsprechend abzuändern und die Auflagen vorzuschreiben. Im Fall von Änderungen ohne vorhergehende Feststellung der Regulierungsbehörde oder entgegen einer Feststellung ist das Verfahren zum Entzug der Zulassung (Abs. 9 letzter Satz) einzuleiten.
 (11) Werden mehr als 50 vH der Anteile, wie sie zum Zeitpunkt der Erteilung der Zulassung oder einer Feststellung nach diesem Absatz beim Multiplex-Betreiber bestehen, an Dritte übertragen, hat der Fernsehveranstalter diese Übertragung der Regulierungsbehörde im Vorhinein anzuzeigen. Mehrere Übertragungen sind zusammenzurechnen. Die Regulierungsbehörde hat spätestens innerhalb einer Frist von acht Wochen ab der Anzeige festzustellen, ob unter den geänderten Verhältnissen weiterhin den Bestimmungen dieses Bundesgesetzes entsprochen wird. Die Zulassung ist nach Durchführung einer öffentlichen mündlichen Verhandlung zu widerrufen, wenn der Multiplex-Betreiber entgegen dieser Feststellung eine Übertragung der Anteile vorgenommen hat.
@@ -500,11 +500,11 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 § 33. Jede Form der audiovisuellen kommerziellen Kommunikation für Zigaretten oder andere Tabakerzeugnisse ist verboten.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40119548","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40136883","since":"2012-03-28","amended_by":"BGBl. I Nr. 16/2012"} -->
 
 **Audiovisuelle kommerzielle Kommunikation für Arzneimittel, Medizinprodukte und therapeutische Behandlungen**
-§ 34. (1) Jede Form der audiovisuellen kommerzielle Kommunikation für Arzneimittel, die nur auf Verschreibung erhältlich sind, sowie für Medizinprodukte, die einer Verschreibungspflicht gemäß einer Verordnung nach § 100 des Medizinproduktegesetzes, BGBl. Nr. 657/1996, unterliegen, ist untersagt.
-(2) Audiovisuelle kommerzielle Kommunikation für alle anderen Arzneimittel, Medizinprodukte und für therapeutische Behandlungen muss leicht als solche erkennbar, ehrlich, wahrheitsgemäß und nachprüfbar sein. Sie darf den Menschen nicht schaden.
+§ 34. (1) Jede Form der audiovisuellen kommerzielle Kommunikation für Arzneimittel oder therapeutische Behandlungen, die nur auf Verschreibung erhältlich sind, sowie für Medizinprodukte, die einer Verschreibungspflicht gemäß einer Verordnung nach § 100 des Medizinproduktegesetzes, BGBl. Nr. 657/1996, unterliegen, ist untersagt.
+(2) Audiovisuelle kommerzielle Kommunikation für alle anderen Arzneimittel, Medizinprodukte und therapeutischen Behandlungen muss leicht als solche erkennbar, ehrlich, wahrheitsgemäß und nachprüfbar sein. Sie darf den Menschen nicht schaden.
 (3) Teleshopping für Arzneimittel und therapeutische Behandlungen ist untersagt.
 (4) Die Werbebestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, und des Medizinproduktegesetzes, BGBl. Nr. 657/1996, sowie die in den Rechtsvorschriften für die Ausübung von Gesundheitsberufen enthaltenen Werbebeschränkungen bleiben unberührt.
 
@@ -545,17 +545,17 @@ Die Regulierungsbehörde kann dem Multiplex-Betreiber bei Erteilung der Zulassun
 (4) Nachrichtensendungen und Sendungen zur politischen Information dürfen nicht gesponsert werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40119552","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40136884","since":"2012-03-28","amended_by":"BGBl. I Nr. 16/2012"} -->
 
 **Produktplatzierung**
 § 38. (1) Produktplatzierung ist vorbehaltlich der Regelungen der Abs. 2 und 3 unzulässig.
 (2) Nicht unter das Verbot des Abs. 1 fällt die kostenlose Bereitstellung von Waren oder Dienstleistungen wie Produktionshilfen oder Preise im Hinblick auf ihre Einbeziehung in eine Sendung.
 (3) Ausgenommen vom Verbot des Abs. 1 sind Kinofilme, Fernsehfilme und Fernsehserien sowie Sportsendungen und Sendungen der leichten Unterhaltung. Diese Ausnahme gilt nicht für Kindersendungen.
 (4) Sendungen, die Produktplatzierungen enthalten, müssen folgenden Anforderungen genügen:
-- 1. Ihr Inhalt und bei Fernsehprogrammen ihr Programmplatz dürfen keinesfalls so beeinflusst werden, dass die redaktionelle Verantwortung und Unabhängigkeit des Österreichischen Rundfunks beeinträchtigt wird.
+- 1. Ihr Inhalt und bei Fernsehprogrammen ihr Programmplatz dürfen keinesfalls so beeinflusst werden, dass die redaktionelle Verantwortung und Unabhängigkeit des Mediendiensteanbieters beeinträchtigt wird.
 - 2. Sie dürfen nicht unmittelbar zu Kauf, Miete oder Pacht von Waren oder Dienstleistungen auffordern, insbesondere nicht durch spezielle verkaufsfördernde Hinweise auf diese Waren oder Dienstleistungen.
 - 3. Sie dürfen das betreffende Produkt nicht zu stark herausstellen.
-- 4. Sie sind zu Sendungsbeginn und -ende sowie bei Fortsetzung einer Sendung nach einer Werbeunterbrechung eindeutig durch einen Hinweis zu kennzeichnen, um jede Irreführung des Zuschauers zu verhindern.
+- 4. Sie sind zu Sendungsbeginn und ende sowie bei Fortsetzung einer Sendung nach einer Werbeunterbrechung eindeutig durch einen Hinweis zu kennzeichnen, um jede Irreführung des Zuschauers zu verhindern.
 (5) Unbeschadet der Regelung des § 33 dürfen Sendungen jedenfalls auch keine Produktplatzierungen zu Gunsten von Unternehmen enthalten, deren Haupttätigkeit die Herstellung oder der Verkauf von Zigaretten und anderen Tabakerzeugnissen ist.
 (6) Abs. 4 Z 4 kommt nicht zur Anwendung, sofern die betreffende Sendung nicht vom Mediendiensteanbieter selbst oder von einem mit dem Mediendiensteanbieter verbundenen Unternehmen produziert oder in Auftrag gegeben wurde und der Mediendiensteanbieter keine Kenntnis vom Vorliegen einer Produktplatzierung hatte.
 
