@@ -10214,6 +10214,12 @@ des jeweiligen Richtsatzes.
 - 2. mehr als 5 940 €, so ist sie um 1,5 % zu erhöhen.
 Ein besonderer Steigerungsbetrag (§ 248) ist jedenfalls mit dem Anpassungsfaktor zu vervielfachen.
 
+## § 664
+<!-- {"label":"§ 664","id":"NOR40136866","since":"2012-03-28","amended_by":"BGBl. I Nr. 17/2012"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 17/2012**
+§ 664. Die §§ 4 Abs. 1 Z 11 sowie Abs. 2 Z 2 und 3, 10 Abs. 5, 14 Abs. 1 Z 9, 35 Abs. 2, 44 Abs. 1 Z 8a, 51 Abs. 4, 138 Abs. 2 lit. e, 162 Abs. 5 Z 1, 252 Abs. 2 sowie 292 Abs. 4 lit. p und r in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 treten mit 1. Juni 2012 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
