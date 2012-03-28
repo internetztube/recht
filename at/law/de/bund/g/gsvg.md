@@ -5097,6 +5097,12 @@ des jeweiligen Richtsatzes.
 - 2. mehr als 5 940 €, so ist sie um 1,5 % zu erhöhen.
 Ein besonderer Steigerungsbetrag (§ 141) ist jedenfalls mit dem Anpassungsfaktor zu vervielfachen.
 
+## § 343
+<!-- {"label":"§ 343","id":"NOR40136869","since":"2012-03-28","amended_by":"BGBl. I Nr. 17/2012"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 17/2012**
+§ 343. Die §§ 128 Abs. 2 sowie 149 Abs. 4 lit. p und r in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 treten mit 1. Juni 2012 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
