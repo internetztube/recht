@@ -13,46 +13,23 @@ language_status: "official"
 # Marktordnungs-Überleitungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40117096","since":"2010-04-23","amended_by":"BGBl. I Nr. 23/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40137053","since":"2012-03-28","amended_by":"BGBl. I Nr. 21/2012"} -->
 
 **Weitergeltung von Verordnungen**
 § 1. (1) Soweit nicht im Nachstehenden angeführte, auf Grund des Abschnitts F des MOG (Marktordnungsgesetz 1985 – MOG, BGBl. Nr. 210) erlassene Verordnungen als Bundesgesetz in Geltung bleiben, werden alle auf Grund des Abschnitts F des MOG erlassenen Verordnungen aufgehoben.
 (2) Als Bundesgesetz in Geltung bleiben:
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 2. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 3. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Registrierung von Verträgen über die Vermehrung von Saatgut in Drittländern, BGBl. Nr. 99/1995 in der Fassung BGBl. II Nr. 108/1999,
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 5. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 6. (Anm.: aufgehoben durch BGBl. I Nr. 23/2010)
-- 7. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Anerkennung von Erzeugergemeinschaften und deren Vereinigungen, BGBl. Nr. 726/1995 in der Fassung BGBl. II Nr. 351/1999,
-- 8. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 9. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 10. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 11. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 12. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 13. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 14. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 15. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 16. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 17. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 18. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 19. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 20. (Anm.: aufgehoben durch BGBl. I Nr. 86/2009)
-- 21. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 22. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 23. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer Beihilfe für die Erzeugung von Trockenfutter (Trockenfutterbeihilfe-Verordnung 2005), BGBl. II Nr. 127,
-- 24. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 25. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Zuteilung von Referenzmengen im Rahmen der GMO Milch (Referenzmengen-Zuteilungs-Verordnung 2006 – RZV 2006), BGBl. II Nr. 102,
-- 26. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
-- 27. (Anm.: aufgehoben durch BGBl. I Nr. 72/2008)
+- 1. bis 31. März 2015 die Verordnung des Bundesministers für Land- und Forstwirtschaft über die Registrierung von Verträgen über die Vermehrung von Saatgut in Drittländern, BGBl. Nr. 99/1995 in der Fassung BGBl. II Nr. 108/1999,
+- 2. bis zum 31. März 2012 die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung einer Beihilfe für die Erzeugung von Trockenfutter (Trockenfutterbeihilfe-Verordnung 2005), BGBl. II Nr. 127, und
+- 3. bis zum 31. März 2015 die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Zuteilung von Referenzmengen im Rahmen der GMO Milch (Referenzmengen-Zuteilungs-Verordnung 2006 – RZV 2006), BGBl. II Nr. 102.
+Die in Z 1 bis 3 genannten Verordnungen sind weiterhin auf Sachverhalte anzuwenden, die sich bis zu den in Z 1 bis 3 genannten Stichtagen verwirklicht haben.
 (3) Die Verordnung des Bundesministers für Land- und Forstwirtschaft über die Kennzeichnung und Registrierung von Rindern (Rinderkennzeichnungs-Verordnung 1998), BGBl. II Nr. 408/1997, zuletzt geändert durch BGBl. II Nr. 489/2006, bleibt bis zum 31. Dezember 2007 als Bundesgesetz in Geltung. Diese Verordnung ist weiterhin auf Sachverhalte anwendbar, die sich bis zum 31. Dezember 2007 verwirklicht haben.
 (4) Bis längstens 31. Jänner 2008 bleiben als Bundesgesetz in Geltung:
-- 1. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Einbeziehung von durch Landesgesetz eingerichteten Rechtsträgern bei der Flächen-Basiserfassung (Flächen-Basiserfassungsverordnung - FBV), BGBl. Nr. 964/1994,
+- 1. Verordnung des Bundesministers für Land- und Forstwirtschaft über die Einbeziehung von durch Landesgesetz eingerichteten Rechtsträgern bei der Flächen-Basiserfassung (Flächen-Basiserfassungsverordnung FBV), BGBl. Nr. 964/1994,
 - 2. Verordnung des Bundesministers für Land- und Forstwirtschaft zur Durchführung der Intervention von Rindfleisch, Schweinefleisch und Schaf- und Ziegenfleisch, BGBl. Nr. 1018/1994 in der Fassung BGBl. II Nr. 311/1997,
 - 3. Verordnung des Bundesministers für Land- und Forstwirtschaft über Sicherheiten für Marktordnungswaren, BGBl. Nr. 1021/1994 zuletzt geändert durch BGBl. II Nr. 154/2006,
 - 4. Verordnung des Bundesministers für Land- und Forstwirtschaft über Meldepflichten in der Vieh-, Fleisch-, Eier- und Geflügelwirtschaft (Vieh-Meldeverordnung), BGBl. Nr. 800/1995 in der Fassung BGBl. II Nr. 54/1998,
 - 5. Verordnung des Bundesministers für Land- und Forstwirtschaft zur Durchführung der Gemeinsamen Marktorganisation für Rohtabak (Rohtabak-Durchführungsverordnung), BGBl. II Nr. 97/1999 zuletzt geändert durch BGBl. II Nr. 241/2003,
-- 6. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung von Beihilfen für an Schüler abgegebene Milchprodukte (Schulmilch-Beihilfen-Verordnung 2001 - SBV), BGBl. II Nr. 413/2000 zuletzt geändert durch BGBl. II Nr. 359/2006,
+- 6. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung von Beihilfen für an Schüler abgegebene Milchprodukte (Schulmilch-Beihilfen-Verordnung 2001 SBV), BGBl. II Nr. 413/2000 zuletzt geändert durch BGBl. II Nr. 359/2006,
 - 7. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Gewährung von Beihilfen für die Erstverarbeitung von Flachs und Hanf (Flachs- und Hanfverarbeitungsbeihilfenverordnung 2001), BGBl. II Nr. 300 in der Fassung BGBl. II Nr. 329/2006,
 - 8. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über Lizenzen für Marktordnungswaren, BGBl. II Nr. 59/2002 zuletzt geändert durch BGBl. II Nr. 465/2005,
 - 9. Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Einhaltung der anderweitigen Verpflichtungen und über das integrierte Verwaltungs- und Kontrollsystem im Bereich der Direktzahlungen (INVEKOS-Umsetzungs-Verordnung 2005), BGBl. II Nr. 474/2004 zuletzt geändert durch BGBl. II Nr. 485/2006 und
