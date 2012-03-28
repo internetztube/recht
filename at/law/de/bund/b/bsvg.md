@@ -5492,6 +5492,12 @@ des jeweiligen Richtsatzes.
 - 2. mehr als 5 940 €, so ist sie um 1,5 % zu erhöhen.
 Ein besonderer Steigerungsbetrag (§ 132) ist jedenfalls mit dem Anpassungsfaktor zu vervielfachen.
 
+## § 333
+<!-- {"label":"§ 333","id":"NOR40136872","since":"2012-03-28","amended_by":"BGBl. I Nr. 17/2012"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 17/2012**
+§ 333. Die §§ 119 Abs. 2 sowie 149 (Anm.: richtig 140) Abs. 4 lit. p und r in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 treten mit 1. Juni 2012 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
