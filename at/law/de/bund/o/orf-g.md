@@ -133,7 +133,7 @@ zu sorgen.
 (8) Die Regulierungsbehörde hat aufgrund einer Beschwerde gemäß § 36 Abs. 1 Z 1 die Einhaltung des Verfahrens der Erstellung und Überarbeitung des Qualitätssicherungssystems zu überprüfen und festzustellen, ob und durch welchen Sachverhalt gegen die vorstehenden gesetzlichen Bestimmungen verstoßen wurde und kann dazu im Falle des Verstoßes Aufträge zur Einhaltung des Verfahrens erteilen. Eine Überprüfung durch die Regulierungsbehörde hat jedenfalls alle zwei Jahre stattzufinden.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40119485","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 4b","id":"NOR40136835","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Besonderer Auftrag für ein Sport-Spartenprogramm**
 § 4b. (1) Der Österreichische Rundfunk hat nach Maßgabe der wirtschaftlichen Tragbarkeit ein Fernseh-Spartenprogramm zu veranstalten, das der insbesondere aktuellen Berichterstattung über Sportarten und Sportbewerbe – einschließlich der Ausstrahlung von Übertragungen von Sportbewerben – dient, denen üblicherweise in der österreichischen Medienberichterstattung kein breiter Raum zukommt. In diesem Programm hat der Österreichische Rundfunk insbesondere:
@@ -154,7 +154,8 @@ Es ist überwiegend über Sportarten und –bewerbe zu berichten, die in Österr
 - 4. Bewerbe von olympischen Sommer- und Winterspielen, sofern nicht ausnahmsweise diesen Bewerben in der österreichischen Medienberichterstattung kein breiter Raum zukommt;
 - 5. Bewerbe der Formel 1.
 Eine Ausstrahlung der im ersten Satz genannten Sportbewerbe in einem angemessenen Zeitabstand zum Bewerb, welcher dazu führt, dass die Qualifikation als Premium-Sportbewerb nicht mehr besteht, ist zulässig.
-(5) Für das Sport-Spartenprogramm ist ein Angebotskonzept (§ 5a) zu erstellen.
+(5) Einem Sportbewerb, der in Österreich stattfindet oder an dem österreichische Sportler oder Mannschaften beteiligt sind, kommt jedenfalls dann kein breiter Raum in der österreichischen Medienberichterstattung zu, wenn private Rundfunkveranstalter das Übertragungsrecht, insbesondere nachdem der ORF dieses privaten Rundfunkveranstaltern zeitgerecht, diskriminierungsfrei und transparent angeboten hat, zu marktüblichen Konditionen erwerben hätten können und der ORF das Vorliegen dieser Voraussetzungen glaubhaft macht. Dies gilt nicht für die in Abs. 4 Z 1 bis 5 angeführten Sportbewerbe.
+(6) Für das Sport-Spartenprogramm ist ein Angebotskonzept (§ 5a) zu erstellen.
 
 ## § 4c
 <!-- {"label":"§ 4c","id":"NOR40119486","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -189,7 +190,7 @@ Sendungsbegleitende Inhalte sind jeweils durch Angabe der Bezeichnung und des Au
 (5) Das Online-Angebot gemäß Abs. 1 bis 4 darf erst nach Erstellung eines Angebotskonzeptes (§ 5a) bereitgestellt werden und ist keiner Auftragsvorprüfung zu unterziehen. Sind durch die kommerzielle Verwertung der Angebote gemäß Abs. 1 die Voraussetzungen des § 6 erfüllt, ist eine Auftragsvorprüfung (§§ 6 bis 6b) durchzuführen.
 
 ## § 4f
-<!-- {"label":"§ 4f","id":"NOR40119489","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 4f","id":"NOR40136836","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Bereitstellung weiterer Online-Angebote**
 § 4f. (1) Der Österreichische Rundfunk hat nach Maßgabe der technischen Entwicklung und der wirtschaftlichen Tragbarkeit über das Angebot nach § 4e hinaus weitere Online-Angebote bereitzustellen, die einen wirksamen Beitrag zur Erfüllung des öffentlich-rechtlichen Kernauftrags (§ 4) leisten. Darunter fallen auch Abrufdienste. Solche Angebote dürfen nur nach Erstellung eines Angebotskonzepts (§ 5a) erbracht werden; sind die Voraussetzungen des § 6 erfüllt, ist eine Auftragsvorprüfung (§§ 6 bis 6b) durchzuführen.
@@ -208,7 +209,7 @@ Sendungsbegleitende Inhalte sind jeweils durch Angabe der Bezeichnung und des Au
 - 12. Softwareangebote, soweit nicht zur Wahrnehmung des eigenen Angebots erforderlich,
 - 13. Routenplaner, ausgenommen im Zusammenhang mit Verkehrsinformation,
 - 14. Musikdownload von kommerziellen Fremdproduktionen,
-- 15. Spiele und Unterhaltungsangebote, sofern sie nicht einen über § 4 Abs. 1 Z 8 ORF-G hinausgehenden Bezug zum öffentlich-rechtlichen Kernauftrag und haben; jedenfalls unzulässig sind Spiele und Unterhaltungsangebote, die keinen Sendungs- oder Angebotsbezug haben,
+- 15. Spiele und Unterhaltungsangebote, sofern sie nicht einen über § 4 Abs. 1 Z 8 ORF-G hinausgehenden Bezug zum öffentlich-rechtlichen Kernauftrag haben; jedenfalls unzulässig sind Spiele und Unterhaltungsangebote, die keinen Sendungs- oder Angebotsbezug haben,
 - 16. SMS-Dienste, ausgenommen solche, die sich auf das eigene Programm oder Angebot beziehen oder sendungsbegleitend im Sinne des § 4e Abs. 3 sind,
 - 17. Suchdienste, ausgenommen solche, die sich auf die eigenen Programme oder Angebote beziehen;
 - 18. Online-Auktionen, ausgenommen nicht-kommerzielle Auktionen für gemeinnützige Zwecke;
@@ -216,7 +217,7 @@ Sendungsbegleitende Inhalte sind jeweils durch Angabe der Bezeichnung und des Au
 - 20. Klingeltöne und ECards;
 - 21. Fotodownload ohne Sendungsbezug;
 - 22. Veranstaltungskalender, soweit sie nicht Angebote nach § 4e Abs. 1 und § 4f Abs. 1 begleiten und nicht ein umfassendes und eigenständiges Angebot darstellen;
-- 23. Foren, Chats und sonstige Angebote zur Veröffentlichung von Inhalten durch Nutzer; zulässig sind jedoch redaktionell begleitete, nicht-ständige Angebote zur Übermittlung oder Veröffentlichung von Inhalten durch Nutzer in inhaltlichem Zusammenhang mit österreichweit gesendeten Fernseh- oder Hörfunkprogrammen. Voraussetzung für die Veröffentlichung von Nutzerinhalten in solchen Angeboten sind die Registrierung des Nutzers unter Angabe von Vor- und Nachname und der Wohnadresse. Die Registrierung ist nur zulässig, wenn der Nutzer ohne Zwang und in Kenntnis der Sachlage für den konkreten Fall in die Verwendung seiner Daten ausdrücklich eingewilligt hat. Der Österreichische Rundfunk hat Nutzer bei begründetem Verdacht auf unrichtige Registrierungsangaben zum Nachweis der Richtigkeit der Angaben binnen angemessener Frist bei sonstiger Löschung des Registrierungsprofils aufzufordern und Nutzer mit offenkundig unrichtigen Angaben von vornherein von der Registrierung auszuschließen. Die bei der Registrierung übermittelten Daten dürfen zu keinem über die Registrierung hinausgehenden Zweck verwendet werden. Auf Verlangen des Nutzers sind sämtliche Daten, einschließlich des Registrierungsprofils, zu löschen;
+- 23. Foren, Chats und sonstige Angebote zur Veröffentlichung von Inhalten durch Nutzer; zulässig sind jedoch redaktionell begleitete, nicht-ständige Angebote zur Übermittlung oder Veröffentlichung von Inhalten durch Nutzer in inhaltlichem Zusammenhang mit österreichweit gesendeten Fernseh- oder Hörfunkprogrammen. Voraussetzung für die Veröffentlichung von Nutzerinhalten in solchen Angeboten ist die Registrierung des Nutzers unter Angabe von Vorname und Familienname oder Nachname und der Wohnadresse. Die Registrierung ist nur zulässig, wenn der Nutzer ohne Zwang und in Kenntnis der Sachlage für den konkreten Fall in die Verwendung seiner Daten ausdrücklich eingewilligt hat. Der Österreichische Rundfunk hat Nutzer bei begründetem Verdacht auf unrichtige Registrierungsangaben zum Nachweis der Richtigkeit der Angaben binnen angemessener Frist bei sonstiger Löschung des Registrierungsprofils aufzufordern und Nutzer mit offenkundig unrichtigen Angaben von vornherein von der Registrierung auszuschließen. Die bei der Registrierung übermittelten Daten dürfen zu keinem über die Registrierung hinausgehenden Zweck verwendet werden. Auf Verlangen des Nutzers sind sämtliche Daten, einschließlich des Registrierungsprofils, zu löschen;
 - 24. Verlinkungen, die nicht der Ergänzung, Vertiefung oder Erläuterung eines Eigeninhalts (auch von Beteiligungsunternehmen) dienen; diese dürfen nicht unmittelbar zu Kaufaufforderungen führen;
 - 25. soziale Netzwerke sowie Verlinkungen zu und sonstige Kooperationen mit diesen, ausgenommen im Zusammenhang mit der eigenen tagesaktuellen Online-Überblicksberichterstattung;
 - 26. Fach- und Zielgruppenangebote, die in Form und Inhalt über ein nicht-spezialisiertes Angebot von allgemeinem Interesse hinausgehen, soweit es sich nicht um sendungsbegleitende Angebote handelt; zulässig sind jedenfalls Angebote zu wohltätigen Zwecken;
@@ -327,12 +328,12 @@ Ein Indiz für eine wesentliche Unterscheidung liegt vor, wenn der aus der Neusc
 (3) Dem Beirat ist weiters in jenen Verfahren Gelegenheit zur Stellungnahme zu geben, in denen durch die Regulierungsbehörde von Amts wegen oder aufgrund einer Beschwerde oder eines Antrags festzustellen ist, ob ein gemäß § 3 Abs. 5 Z 2 bereitgestelltes Angebot oder ein gemäß § 3 Abs. 8 veranstaltetes Programm dem durch die §§ 4b bis 4f und die Angebotskonzepte (§ 5a), einschließlich allfälliger nach § 6b Abs. 2 erteilter Auflagen, gezogenen Rahmen entsprechen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40119448","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40136837","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **1b. Abschnitt**
 **Berichtspflichten**
 **Jahresbericht**
-§ 7. (1) Der Österreichische Rundfunk hat bis zum 31. März eines jeden Jahres dem Bundeskanzler und der Regulierungsbehörde einen Bericht über die Erfüllung der Aufträge nach den §§ 3 bis 5 und über die Durchführung des § 11 im vorangegangenen Kalenderjahr zu erstellen. Der Bericht ist entsprechend den Aufträgen nach §§ 3 bis 5 sowie den Anforderungen des § 11 aufzugliedern und hat eine detaillierte Darstellung der entsprechend den Aufträgen unternommenen Maßnahmen und Tätigkeiten insbesondere im Vergleich zum jeweiligen Vorjahr zu enthalten. Der Bericht hat auch Darstellungen zu den erzielten Reichweiten, die nach anerkannten wissenschaftlichen Methoden zu erheben sind, zu enthalten und das Ausmaß der aus kommerzieller Kommunikation erzielten Einnahmen auszuweisen. In einem eigenen Teil sind darüber hinaus Art und Umfang der kommerziellen Tätigkeiten des Österreichischen Rundfunks und seiner Tochtergesellschaften darzustellen. Dem Bericht ist schließlich eine Darstellung über die Anwendung und Einhaltung der durch das Qualitätssicherungssystem (§ 4a) vorgegebenen Kriterien und Verfahren bei der Gestaltung des Inhaltsangebots anzuschließen.
+§ 7. (1) Der Österreichische Rundfunk hat bis zum 31. März eines jeden Jahres dem Bundeskanzler und der Regulierungsbehörde einen Bericht über die Erfüllung der Aufträge nach den §§ 3 bis 5 und über die Durchführung der §§ 11 und 12 im vorangegangenen Kalenderjahr zu erstellen. Der Bericht ist entsprechend den Aufträgen nach §§ 3 bis 5 sowie den Anforderungen der §§ 11 und 12 aufzugliedern und hat eine detaillierte Darstellung der entsprechend den Aufträgen unternommenen Maßnahmen und Tätigkeiten insbesondere im Vergleich zum jeweiligen Vorjahr zu enthalten. Der Bericht hat auch Darstellungen zu den erzielten Reichweiten, die nach anerkannten wissenschaftlichen Methoden zu erheben sind, zu enthalten und das Ausmaß der aus kommerzieller Kommunikation erzielten Einnahmen auszuweisen. In einem eigenen Teil sind darüber hinaus Art und Umfang der kommerziellen Tätigkeiten des Österreichischen Rundfunks und seiner Tochtergesellschaften darzustellen. Dem Bericht ist schließlich eine Darstellung über die Anwendung und Einhaltung der durch das Qualitätssicherungssystem (§ 4a) vorgegebenen Kriterien und Verfahren bei der Gestaltung des Inhaltsangebots anzuschließen.
 (2) Der Bericht ist vom Bundeskanzler dem Nationalrat und dem Bundesrat vorzulegen.
 (3) Der Bericht ist weiters vom Österreichischen Rundfunk auf seiner Website für die Öffentlichkeit leicht, unmittelbar und ständig zugänglich zu machen.
 (4) Der Jahresabschluss und der Konzernabschluss sind nach ihrer Offenlegung (§§ 277 und 280 UGB) vom Österreichischen Rundfunk auf seiner Website jeweils bis zur Veröffentlichung des Jahresabschlusses des Folgejahres leicht, ständig und unmittelbar zugänglich zu machen.
@@ -361,7 +362,7 @@ Ein Indiz für eine wesentliche Unterscheidung liegt vor, wenn der aus der Neusc
 - 2. die Werbemittlung für Dritte oder vergleichbare Vermarktungsaktivitäten für Dritte.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40119450","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40136838","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Kommerzielle Spartenprogramme**
 § 9. (1) Der Österreichische Rundfunk kann im Rahmen seines Unternehmensgegenstandes über die Aufträge nach den §§ 3 bis 5 hinaus durch
@@ -369,22 +370,20 @@ Ein Indiz für eine wesentliche Unterscheidung liegt vor, wenn der aus der Neusc
 - 2. diese Tochtergesellschaften in vertraglicher Zusammenarbeit mit anderen Unternehmen
 Rundfunkprogramme im Inland mit im Wesentlichen gleichartigen Inhalten (Spartenprogramme) über Satellit, Kabel oder digitale terrestrische Übertragungskapazitäten veranstalten.
 (2) Die Veranstaltung dieser Programme stellt eine kommerzielle Tätigkeit (§ 8a) dar.
-(3) Auf derartige Programme finden die Regelungen der § 5 Abs. 2 letzter Satz, § 10 Abs. 1, 2, 11 bis 14, § 11, § 13, § 14 Abs. 1, 2, 5 zweiter und dritter Satz, Abs. 8 und Abs. 9, § 15 Abs. 1 und 3 sowie §§ 16 und 17 Abs. 1 bis 3 und 6 Anwendung. § 14 Abs. 6 Z 1 gilt mit der Maßgabe, dass nur Hinweise auf Sendungen und Begleitmaterialen des betreffenden nach § 9 veranstalteten Programms nicht in die höchstzulässige Werbezeit dieses Programms einzurechnen sind. Werbung in diesen Programmen darf 10 vH der täglichen Sendezeit nicht überschreiten.
-(4) Für die Veranstaltung dieser Programme finden § 10 Abs. 1, 2 und Abs. 11 bis 13, § 11, § 12, § 13 Abs. 1 bis 4 erster Satz, Abs. 5 zweiter und dritter Satz, Abs. 7 vorletzter und letzter Satz und Abs. 8, § 14 Abs. 1 bis 6 sowie die §§ 15 bis 17 sinngemäß Anwendung.
-(5) Spartenprogramme dürfen nicht unter den Marken „Österreichischer Rundfunk“, „ORF“ sowie sonstiger im Bereich der Erfüllung des öffentlich-rechtlichen Auftrags geschaffener oder damit verwechselbarer Marken angeboten werden.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 50/2010)
+(3) Auf derartige Programme finden die Regelungen der § 5 Abs. 2 letzter Satz, § 10 Abs. 1, 2, 11 bis 14, § 11, § 13, § 14 Abs. 1, 2, 5 vierter und fünfter Satz, Abs. 8 und Abs. 9, § 15 Abs. 1 und 3 sowie §§ 16 und 17 Abs. 1 bis 3 und 6 Anwendung. § 14 Abs. 6 Z 1 gilt mit der Maßgabe, dass nur Hinweise auf Sendungen und Begleitmaterialen des betreffenden nach § 9 veranstalteten Programms nicht in die höchstzulässige Werbezeit dieses Programms einzurechnen sind. Werbung in diesen Programmen darf 10 vH der täglichen Sendezeit nicht überschreiten.
+(4) Spartenprogramme dürfen nicht unter den Marken „Österreichischer Rundfunk“, „ORF“ sowie sonstiger im Bereich der Erfüllung des öffentlich-rechtlichen Auftrags geschaffener oder damit verwechselbarer Marken angeboten werden.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40119451","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 9a","id":"NOR40136839","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Mobiles terrestrisches Fernsehen**
 § 9a. (1) Der Österreichische Rundfunk kann im Rahmen seines Unternehmensgegenstandes über die Aufträge nach den §§ 3 bis 5 hinaus durch
 - 1. Tochtergesellschaften, bei denen der Österreichische Rundfunk über eine der in § 244 Abs. 2 in Verbindung mit Abs. 4 und 5 des Unternehmensgesetzbuches geregelten Einflussmöglichkeiten verfügen muss, oder
 - 2. diese Tochtergesellschaften in vertraglicher Zusammenarbeit mit anderen Unternehmen
-höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung aufbereiteten und zur Verbreitung über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk nach § 25a AMD-G bestimmten Inhalten veranstalten. Eines dieser beiden Fernsehprogramme ist auf die Aufbereitung und Verwertung des Angebots des im Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 52/2007 nach § 9 veranstalteten Programms beschränkt, wobei Änderungen dieses Programms im Hinblick auf eine verstärkte Informationsausrichtung zu übernehmen sind. Eines dieser beiden Fernsehprogramme bildet die Ausstrahlung des nach § 4c veranstalteten Programms.
+höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung aufbereiteten und zur Verbreitung über eine Multiplex-Plattform für mobilen terrestrischen Rundfunk nach § 25a AMD-G bestimmten Inhalten veranstalten. Eines dieser beiden Fernsehprogramme bildet die Ausstrahlung des nach § 4c veranstalteten Programms.
 (2) Die Veranstaltung dieser Programme stellt eine kommerzielle Tätigkeit (§ 8a) dar.
 (3) Auf derartige Programme finden die Regelungen der § 5 Abs. 2 letzter Satz, § 10 Abs. 1, 2, 11 bis 14, § 11, § 13, § 14 Abs. 1, 2, 5 zweiter und dritter Satz, Abs. 8 und Abs. 9, § 15 Abs. 1 und 3 sowie §§ 16 und 17 Abs. 1 bis 3 und 6 Anwendung. § 14 Abs. 6 Z 1 gilt mit der Maßgabe, dass nur Hinweise auf Sendungen und Begleitmaterialien des betreffenden nach § 9a veranstalteten Programms nicht in die höchstzulässige Werbezeit dieses Programms einzurechnen sind. Werbung in diesen Programmen darf 10 vH der täglichen Sendezeit nicht überschreiten.
-(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 50/2010)
+(Anm.: Abs. 4 und Abs. 5 aufgehoben durch BGBl. I Nr. 50/2010)
 
 ## § 9b
 <!-- {"label":"§ 9b","id":"NOR40119496","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -421,10 +420,10 @@ höchstens zwei Fernsehprogramme im Inland mit speziell für die mobile Nutzung 
 (2) Der Österreichische Rundfunk hat dafür Sorge zu tragen, dass mindestens 10 vH der Sendezeit seiner Fernsehprogramme, die nicht aus Nachrichten, Sportberichten, Spielshows oder Werbe- und Teletextleistungen besteht oder alternativ mindestens 10 vH seiner Haushaltsmittel für die Programmgestaltung der Sendung europäischer Werke von Herstellern vorbehalten bleibt, die von Fernsehveranstaltern unabhängig sind. Dieser Anteil soll in den Bereichen Information, Bildung, Kultur und Unterhaltung schrittweise anhand geeigneter Kriterien erreicht werden. Dazu muss ein angemessener Anteil neueren Werken vorbehalten bleiben, das sind Werke, die innerhalb eines Zeitraums von fünf Jahren nach ihrer Herstellung ausgestrahlt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40119454","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40136840","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Europäische Werke in Abrufdiensten**
-§ 12. Unbeschadet der Vorgaben der §§ 4e und 4f iVm den Bestimmungen des Abschnitts 1a hat im Rahmen des praktisch Durchführbaren und unter Einsatz angemessener Mittel der Hautpanteil der Sendungen der vom Österreichischen Rundfunk oder seinen Tochtergesellschaften angebotenen Abrufdienste aus europäischen Werken entsprechend Art. 1 Abs. 1 lit. n und Abs. 2 bis 4 der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010 S. 1 zu bestehen.
+§ 12. Unbeschadet der Vorgaben der §§ 4e und 4f iVm den Bestimmungen des Abschnitts 1a hat im Rahmen des praktisch Durchführbaren und unter Einsatz angemessener Mittel der Hauptanteil der Sendungen der vom Österreichischen Rundfunk oder seinen Tochtergesellschaften angebotenen Abrufdienste aus europäischen Werken entsprechend Art. 1 Abs. 1 lit. n und Abs. 2 bis 4 der Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L 95 vom 15.4.2010 S. 1 zu bestehen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40119455","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -525,11 +524,11 @@ Anm. 1: Art. 3 Z 24 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 15 Abs. 3 
 (6) Die Gestaltung von Sendungen oder Sendungsteilen nach thematischen Vorgaben Dritter gegen Entgelt ist unzulässig. Die Ausstrahlung einer Sendung darf nicht von der Bedingung abhängig gemacht werden, dass ein Beitrag zur Finanzierung der Sendung geleistet wird.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40119460","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40136841","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **4. Abschnitt**
 **Anforderungen an Teletext und Online-Angebote**
-§ 18. (1) Auf die Veranstaltung und die Bereitstellung von Online-Angeboten im öffentlich-rechtlichen Auftrag finden die Regelungen dieses Bundesgesetzes uneingeschränkt Anwendung. Die Einnahmen des Österreichischen Rundfunks aus kommerzieller Kommunikation in seinen Online-Angeboten im öffentlich-rechtlichen Auftrag dürfen in jedem Geschäftsjahr die Höhe von 3 vH, ab 1. Jänner 2013 4 vH und ab 1. Jänner 2016 5 vH der Einnahmen des im vorangegangenen Kalenderjahr im Weg von § 31 Abs. 1 eingehobenen Programmentgelts nicht übersteigen.
+§ 18. (1) Auf die Veranstaltung von Teletext und die Bereitstellung von Online-Angeboten im öffentlich-rechtlichen Auftrag finden die Regelungen dieses Bundesgesetzes uneingeschränkt Anwendung. Die Einnahmen des Österreichischen Rundfunks aus kommerzieller Kommunikation in seinen Online-Angeboten im öffentlich-rechtlichen Auftrag dürfen in jedem Geschäftsjahr die Höhe von 3 vH, ab 1. Jänner 2013 4 vH und ab 1. Jänner 2016 5 vH der Einnahmen des im vorangegangenen Kalenderjahr im Weg von § 31 Abs. 1 eingehobenen Programmentgelts nicht übersteigen.
 (2) Auf die Veranstaltung von Teletext und die Bereitstellung von Online-Angeboten im Rahmen der kommerziellen Tätigkeiten (§ 8a) finden in inhaltlicher Hinsicht §§ 10 und 13 bis 17 Anwendung, soweit nicht etwas anderes bestimmt ist. Der Anteil kommerzieller Kommunikation in diesen Angeboten wird durch Beschluss des Stiftungsrates festgelegt.
 (3) Die in § 4f Abs. 2 Z 1 bis 7, 9, 11, 13, 14, 16, 20, 21 und 23 bis 28 genannten Angebote dürfen im Rahmen der kommerziellen Tätigkeiten nicht bereitgestellt werden.
 (4) Kommerzielle Kommunikation in Teletext- und Online-Angeboten ist nur in standardisierten Formen und Formaten zulässig. Unzulässig sind Formen, bei denen eine leistungsbezogene Abrechnung dergestalt erfolgt, dass Marketinginstrumente mit dem Ziel eingesetzt werden, eine messbare Reaktion oder Transaktion mit dem Nutzer zu erreichen (Performance Marketing), sowie jene Formen, bei denen auf Basis der Speicherung von Nutzerverhaltensdaten eine Individualisierung erfolgt. Die Preisgestaltung der kommerziellen Kommunikation in Online-Angeboten hat in Form eines bestimmten Geldbetrages pro Sichtkontakt zu erfolgen. Die Gewährung von Rabatten beim Vertrieb von kommerzieller Kommunikation in Online-Angeboten ist ausschließlich aufgrund von Mengenstaffeln in derselben Mediengattung zulässig. Die Gewährung von Rabatten in der Form, dass kommerzielle Kommunikation in größerem Umfang bereitgestellt wird als nach standardisierten Preisen erworben wurde (Naturalrabatte), ist unzulässig. Sämtliche Formen, Leistungen, Preise, Rabatte und Skonti sind im Tarifwerk für kommerzielle Kommunikation festzulegen und zu veröffentlichen.
@@ -594,7 +593,7 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 (10) Wenn der Stiftungsrat drei Monate nach Ausschreibung der Funktion des Generaldirektors (§ 27 Abs. 1) keinen Generaldirektor bestellt, ein Monat nach vorzeitiger Vakanz der Funktion des Generaldirektors keine geeignete Person mit der vorläufigen Führung der Geschäfte des Generaldirektors betraut (§ 22 Abs. 1) oder in einer Angelegenheit des § 21 Abs. 1 Z 3 bis 6 und 7 bis 15 und Abs. 2 innerhalb von drei Monaten nach der erstmaligen Befassung nicht entscheidet, ist dies vom Bundeskommunikationssenat unverzüglich festzustellen. Ist innerhalb von vier Wochen nach dieser Feststellung noch immer keine Erledigung erfolgt, stellt der Bundeskommunikationssenat die Auflösung des Stiftungsrates fest. In diesem Fall sind die Mitglieder des Stiftungsrates unverzüglich neu zu bestellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40119463","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40136843","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Aufgaben des Stiftungsrates**
 § 21. (1) Dem Stiftungsrat obliegt, abgesehen von den sonstigen ihm durch dieses Bundesgesetz übertragenen Aufgaben,
@@ -605,15 +604,15 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 - 5. die Bestellung und Abberufung der Direktoren und Landesdirektoren auf Vorschlag des Generaldirektors;
 - 6. die Genehmigung der langfristigen Pläne für das Inhaltsangebot in Übereinstimmung mit den Kriterien des Qualitätssicherungssystems sowie der langfristigen Pläne für Technik und Finanzen und von Stellenplänen;
 - 6a. die Genehmigung des Qualitätssicherungssystems (§ 23 Abs. 1 Z 1a);
-- 6b. zu den für die audiovisuelle kommerzielle Kommunikation geltenden Richtlinien insbesondere im Hinblick auf an Minderjährige gerichtete audiovisuelle kommerzielle Kommunikation;
-- 6c. zu den von der Geschäftsführung vorgelegten Plänen über den Ausbau des barrierefreien Angebots für hör- und sehbehinderte Menschen;
+- 6b. die Beschlussfassung über die für die audiovisuelle kommerzielle Kommunikation geltenden Richtlinien insbesondere im Hinblick auf an Minderjährige gerichtete audiovisuelle kommerzielle Kommunikation;
+- 6c. die Beschlussfassung über die von der Geschäftsführung vorgelegten Pläne über den Ausbau des barrierefreien Angebots für hör- und sehbehinderte Menschen;
 - 7. die Beschlussfassung über die Festsetzung des Programmentgeltes (§ 23 Abs. 2 Z 8 und § 31) sowie die Genehmigung von Tarifwerken der kommerziellen Kommunikation (§ 23 Abs. 2 Z 8);
 - 8. die Genehmigung des Abschlusses von Kollektivverträgen, Vertragswerken mit kollektivvertragsähnlicher Wirkung und des Redakteurstatuts;
 - 9. die Beschlussfassung über eine Dienstordnung für den Österreichischen Rundfunk;
 - 10. die Beschlussfassung über Maßnahmen, die auf Grund von Prüfungsberichten zu ergreifen sind, einschließlich der Veröffentlichung von Prüfungsberichten soweit diese nicht nach § 39 zu veröffentlichen sind;
 - 11. die Prüfung und Genehmigung des Jahresabschlusses, die Prüfung des Konzernabschlusses sowie die Entlastung des Generaldirektors;
 - 12. die Beratung von grundsätzlichen Problemen des Rundfunks und seiner Programmgestaltung sowie der Einführung von Qualitätssicherungssystemen im Zusammenwirken mit der Geschäftsführung für Programme, die Entgegennahme von Berichten des Generaldirektors sowie die Beschlussfassung über Empfehlungen hierzu;
-- 13. die Beschlussfassung über Beschränkungen bei der Werbung und der audiovisuellen kommerziellen Kommunikation gemäß § 13 Abs. 7 und 8 sowie § 14 Abs. 3;
+- 13. die Beschlussfassung über Beschränkungen bei der Werbung und der audiovisuellen kommerziellen Kommunikation gemäß § 13 Abs. 8 und 9 sowie § 14 Abs. 3;
 - 14. die Beschlussfassung über den Jahresbericht (§ 7);
 - 15. auf Vorschlag des Generaldirektors die Festlegung des Umfangs und der Art der Verbreitung des Hörfunkprogramms gemäß § 3 Abs. 6 sowie die Beschlussfassung über kommerzielle Aktivitäten im Sinne der §§ 9 bis 9b.
 (2) Weiters ist die Zustimmung des Stiftungsrates in den nachstehend angeführten Fällen notwendig:
@@ -859,7 +858,7 @@ der Stiftung 45 vH beträgt.
 (8) Die Stiftung stellt die erforderlichen personellen und materiellen Ressourcen für die Ausübung der Tätigkeit der Gleichstellungskommission zur Verfügung.
 
 ## § 30k
-<!-- {"label":"§ 30k","id":"NOR40119508","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 30k","id":"NOR40136846","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **Verfahren vor der Gleichstellungskommission**
 § 30k. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat die Gleichstellungskommission festzustellen, ob eine Verletzung des Gleichbehandlungsgebotes gemäß dem I. Teil des Bundesgesetzes über die Gleichbehandlung, BGBl. I 66/2004, in der geltenden Fassung, oder eine Verletzung des Gleichstellungsgebotes nach den §§ 30a bis 30g vorliegt.
@@ -870,7 +869,7 @@ der Stiftung 45 vH beträgt.
 - 4. jede und jeder Gleichstellungsbeauftragte für ihren oder seinen Vertretungsbereich.
 (3) Betrifft ein Antrag eine Einzelperson, bedarf dieser der nachweislichen Zustimmung der betroffenen Bewerberin oder Arbeitnehmerin oder des betroffenen Bewerbers oder Arbeitnehmers. Die Antragstellerin oder der Antragsteller hat das Recht, sich durch eine Person ihres oder seines Vertrauens im Verfahren vor der Gleichstellungskommission vertreten zu lassen, insbesondere durch die Gleichstellungsbeauftragte oder den Gleichstellungsbeauftragten oder eine Vertreterin oder einen Vertreter einer Interessenvertretung.
 (4) Ist die Gleichstellungskommission der Auffassung, dass eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes vorliegt, so hat sie dies festzustellen und der Generaldirektorin oder dem Generaldirektor schriftlich einen Vorschlag zur Verwirklichung der Gleichbehandlung oder Gleichstellung zu übermitteln und sie oder ihn aufzufordern, die Diskriminierung zu beenden oder die Gleichstellung sicherzustellen und gegebenenfalls die oder den für die Verletzung des Gebotes verantwortliche Vertreterin oder Arbeitnehmerin oder den verantwortlichen Vertreter oder Arbeitnehmer der Stiftung nach den arbeitsrechtlichen Vorschriften zu belangen. Die Generaldirektorin oder der Generaldirektor hat dazu innerhalb von zwei Monaten schriftlich und begründet Stellung zu nehmen. Kommt die Generaldirektorin oder der Generaldirektor diesen Vorschlägen nicht nach, ist dieser Umstand in den dem Stiftungsrat vorzulegenden Bericht über die Tätigkeit der Gleichbehandlungskommission (§ 30j Abs. 7) aufzunehmen.
-(5) Die Sitzungen der Gleichstellungskommission sind nicht-öffentlich und vertraulich. Die Gleichstellungskommission kann Auskunftspersonen, insbesondere informierte Vertreterinnen oder Vertreterinnen der Stiftung, sowie Sachverständige ihren Sitzungen beiziehen. Die Gleichstellungskommission ist berechtigt, Auskünfte oder Stellungnahmen der Vertreterinnen oder Vertreter der Stiftung einzuholen; diese sind verpflichtet, die erbetenen Auskünfte oder Stellungnahmen zu erteilen. Die Gleichstellungskommission gibt sich eine Geschäfts- und Verfahrensordnung, in welcher insbesondere die Präsenz- und Konsensquoren, die Sitzungsperioden, die Formen der Einberufung der Sitzungen sowie die näheren Vorschriften über das Verfahren geregelt werden.
+(5) Die Sitzungen der Gleichstellungskommission sind nicht-öffentlich und vertraulich. Die Gleichstellungskommission kann Auskunftspersonen, insbesondere informierte Vertreterinnen oder Vertreter der Stiftung, sowie Sachverständige ihren Sitzungen beiziehen. Die Gleichstellungskommission ist berechtigt, Auskünfte oder Stellungnahmen der Vertreterinnen oder Vertreter der Stiftung einzuholen; diese sind verpflichtet, die erbetenen Auskünfte oder Stellungnahmen zu erteilen. Die Gleichstellungskommission gibt sich eine Geschäfts- und Verfahrensordnung, in welcher insbesondere die Präsenz- und Konsensquoren, die Sitzungsperioden, die Formen der Einberufung der Sitzungen sowie die näheren Vorschriften über das Verfahren geregelt werden.
 
 ## § 30l
 <!-- {"label":"§ 30l","id":"NOR40119509","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
@@ -977,7 +976,7 @@ Die Strukturmaßnahmen sind vom Generaldirektor so festzulegen, dass mittelfrist
 (3) Kommerzielle Tätigkeiten des Österreichischen Rundfunks, seiner Tochtergesellschaften oder der mit ihm verbundenen Unternehmen haben dem Grundsatz des wirtschaftlich handelnden Privatinvestors im Sinne des Art. 107 AEUV zu entsprechen. Insbesondere darf eine Investition zur Anfangsfinanzierung neuer kommerzieller Tätigkeiten nur dann vorgenommen werden, wenn eine Rentabilität dieser Investition zu erwarten ist, aufgrund der auch ein wirtschaftlich handelnder Privatinvestor die Investition vornehmen würde.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40119471","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 32","id":"NOR40136847","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **7. Abschnitt**
 **Stellung der programmgestaltenden Mitarbeiter**
@@ -1254,7 +1253,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (6) Soweit in diesem Bundesgesetz nicht Anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr. 314/1981, und das E-Commerce-Gesetz, BGBl. I Nr. 152/2001, sowie die Werbebestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, des Medizinproduktegesetzes, BGBl. Nr. 657/1996, und die in den Rechtsvorschriften für die Ausübung von Gesundheitsberufen bestehenden Werbebeschränkungen unberührt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40134285","since":"2011-12-28","amended_by":"BGBl. I Nr. 126/2011"} -->
+<!-- {"label":"§ 49","id":"NOR40136848","since":"2012-03-28","amended_by":"BGBl. I Nr. 15/2012"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1267,6 +1266,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (8) § 32 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 tritt mit 1. Jänner 2008 in Kraft.
 (9) §§ 1 bis 21, 23, 26, 28, 30 bis 31, 31b bis 40 und 47 bis 50 samt Abschnittsbezeichnungen, Abschnittsüberschriften, Paragraphenbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft. § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 findet nur auf Sendungen Anwendung, die nach dem 19. Dezember 2009 produziert wurden. Die Bestimmung des § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 tritt mit 1. Jänner 2012 in Kraft.
 (10) § 31 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2011 tritt am 1.1.2012 in Kraft.
+(11) § 20 Abs. 3, § 26 Abs. 2 und § 28 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2012 treten am 1. Februar 2012 in Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40119521","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
