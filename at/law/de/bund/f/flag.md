@@ -599,7 +599,7 @@ in Anspruch nehmen, in besonderen Härtefällen eine Geldzuwendung gewähren.
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40093961","since":"2008-06-01","amended_by":"BGBl. I Nr. 103/2007"} -->
+<!-- {"label":"§ 39","id":"NOR40136853","since":"2012-03-28","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
@@ -609,7 +609,8 @@ in Anspruch nehmen, in besonderen Härtefällen eine Geldzuwendung gewähren.
   - b) vom Aufkommen an Einkommensteuer sind jährlich 690 392 000 € vor Abzug aller im jeweiligen Finanzausgleichsgesetz vorgesehenen Ertragsanteile dem Ausgleichsfonds für Familienbeihilfen zuzuweisen, wobei die Zuweisung zu 25 vH zu Lasten des Aufkommens an veranlagter Einkommensteuer und zu 75 vH zu Lasten des Aufkommens an Lohnsteuer zu erfolgen hat. Die Zuweisung aus dem Aufkommen an veranlagter Einkommensteuer hat in Teilbeträgen von je 43 149 500 € in den Monaten Februar, Mai, August und November zu erfolgen. Die Zuweisung aus dem Aufkommen an Lohnsteuer hat monatlich in Teilbeträgen von je 43 149 500 € zu erfolgen. Die länderweise Aufteilung hat verhältnismäßig dem in den einzelnen Ländern im vorhergehenden Kalenderjahr erzielten Aufkommen an veranlagter Einkommensteuer bzw. an Lohnsteuer zu entsprechen;
   - c) durch Anteile am Aufkommen an Körperschaftsteuer und an Einkommensteuer nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
   - d) durch Beiträge von land- und forstwirtschaftlichen Betrieben;
-  - e) durch Ersatz des jährlichen Aufwandes für die Heimfahrtbeihilfe für Lehrlinge aus allgemeinen Budgetmitteln.
+  - e) durch Ersatz des jährlichen Aufwandes für die Heimfahrtbeihilfe für Lehrlinge aus allgemeinen Budgetmitteln,
+  - f) der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz hat bis zum 31. Dezember 2013 einen Pauschalbetrag von 600 000 Euro für den Aufwand an Familienbeihilfen gemäß §§ 2 Abs. 1 lit. l und 6 Abs. 2 lit. k an den Ausgleichsfonds für Familienbeihilfen zu überweisen.
 (3) Die im Abs. 2 lit. a und lit. d angeführten Beiträge sind ausschließliche Bundesabgaben im Sinne des § 6 Abs. 1 Z 1 des Finanz-Verfassungsgesetzes 1948.
 (4) Die Mittel des Ausgleichsfonds für Familienbeihilfen sind zweckgebunden für den Aufwand an den nach diesem Bundesgesetz vorgesehenen Leistungen.
 (5) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die nach dem Unterhaltsvorschussgesetz 1985, BGBl. Nr. 451/1985, zu leistenden Vorschüsse auf den gesetzlichen Unterhalt zu zahlen. Die Rückzahlungen für die Vorschüsse fließen dem Ausgleichsfonds für Familienbeihilfen zu.
@@ -1066,7 +1067,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40130717","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 55","id":"NOR40136854","since":"2012-03-28","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1103,6 +1104,11 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
   - h) §§ 30g Abs. 1 und 30k Abs. 1 treten mit 1. September 2011 in Kraft.
   - i) § 8 Abs. 8 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf den September 2011 anzuwenden.
 (18) § 41 Abs. 4 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011 tritt mit 1. Jänner 2012 in Kraft. § 41 Abs. 4 lit. c in der Fassung vor dem Bundesgesetz BGBl. I Nr. 76/2011 ist weiterhin anzuwenden, wenn die Bestimmung des § 124b Z 195 des Einkommensteuergesetzes 1988 für Bezüge nach § 3 Abs. 1 Z 10 des Einkommensteuergesetzes 1988 zur Anwendung kommt.
+(19) Für das Inkrafttreten durch das Bundesgesetz BGBl. I Nr. 17/2012, eingefügter Bestimmungen gilt Folgendes samt ergänzender Maßgaben:
+  - a) §§ 2 Abs. 1 lit. l und 6 Abs. 2 lit. k treten mit 1. Juni 2012 in Kraft,
+  - b) § 2 Abs. 1 lit. k ist bis 31. Dezember 2020 mit der Maßgabe anzuwenden, dass für Kinder, für die die Familienbeihilfe nach § 2 Abs. 1 lit. l gewährt wurde, ein Anspruch nach § 2 Abs. 1 lit. k ausgeschlossen ist,
+  - c) § 6 Abs. 2 lit. j ist bis 31. Dezember 2020 mit der Maßgabe anzuwenden, dass für Vollwaisen, für die die Familienbeihilfe nach § 6 Abs. 1 lit. k gewährt wurde, ein Anspruch nach § 6 Abs. 2 lit. j ausgeschlossen ist,
+  - d) § 39 Abs. 2 lit. f tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
