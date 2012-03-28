@@ -551,7 +551,7 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (16) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Soziales und Konsumentenschutz und die beteiligten Bundesminister betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40114194","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40136933","since":"2012-03-28","amended_by":"BGBl. I Nr. 18/2012"} -->
 
 § 19. (1) Der Abs. 5 des § 11 und der Abs. 2 des § 11a in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
 (2) § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
@@ -568,6 +568,8 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (11) § 18 Abs. 14 bis 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2008 tritt mit 1. Jänner 2008 in Kraft.
 (12) § 17e in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2008 tritt mit 1. November 2008 in Kraft.
 (13) § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
+(14) (Verfassungsbestimmung) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2012 tritt mit 1. April 2012 in Kraft. Nähere Bestimmungen über den Übergang zur neuen Rechtslage können bundesgesetzlich getroffen werden.
+(15) Die §§ 3 Abs. 2 bis 4, 4 Abs. 1 und 3, 11b Abs. 2, 11c Abs. 1 und 2, Abs. 4 erster Satz sowie die Überschrift zu § 11 c, 13d Abs. 1 bis 3, 15 Abs. 4, 15a Abs. 2 und 3, 17 Abs. 1 vierter Satz und 18 Abs. 16 bis 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2012 treten mit 1. April 2012 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12161947","since":"1947-09-02"} -->
