@@ -29,9 +29,10 @@ language_status: "official"
 § 3. Sicherheitserklärungen von Volljährigen, die mit einem Menschen, der Zugang zu streng geheimer Information hat, im gemeinsamen Haushalt leben (§ 55a Abs. 2 Z 5 SPG), haben einschließlich der Zustimmungserklärung nach dem Muster der Anlage C zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40006897","since":"2000-05-01"} -->
+<!-- {"label":"§ 4","id":"NOR40137942","since":"2012-03-30","amended_by":"BGBl. II Nr. 99/2012"} -->
 
-§ 4. Diese Verordnung tritt mit 1. Mai 2000 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. Mai 2000 in Kraft.
+(2) Die §§ 1, 2, 2a, und 3 des Art. I samt Titel sowie die Anlagen A,B,C und D in der Fassung der Verordnung BGBl. II Nr. 99/2012 treten mit 1. April 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40006898","since":"2000-05-01"} -->
