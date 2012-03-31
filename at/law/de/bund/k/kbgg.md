@@ -367,12 +367,12 @@ Dabei sind die §§ 60 bis 62 des Bundeshaushaltsgesetzes (BHG), BGBl. Nr. 213/1
 (3) Wer seinen Mitteilungs- oder Mitwirkungspflichten (§ 29, § 32 Abs. 1 und 2) trotz Aufforderung nicht oder nicht gehörig nachkommt, kann zum Ersatz der dadurch ausgelösten Verwaltungs- und Verfahrenskosten dem Krankenversicherungsträger gegenüber verpflichtet werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40111580","since":"2010-01-01","amended_by":"BGBl. I Nr. 116/2009"} -->
+<!-- {"label":"§ 33","id":"NOR40162123","since":"2012-03-31","amended_by":"BGBl. I Nr. 35/2014"} -->
 
 **Abschnitt 8**
 **Auszahlung der Leistungen**
 **Art der Auszahlung**
-§ 33. (1) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils monatlich im Nachhinein auf ein Konto bei einem inländischen Geldinstitut oder per Post an eine inländische Adresse bis zum Zehnten des Folgemonats.
+§ 33. (1) Die Auszahlung der Leistungen nach diesem Bundesgesetz erfolgt jeweils monatlich im Nachhinein auf ein Konto bei einem Zahlungsdienstleister, für das Art. 9 der Verordnung (EU) Nr. 260/2012 zur Festlegung der technischen Vorschriften und der Geschäftsanforderungen für Überweisungen und Lastschriften in Euro, ABl. Nr. L 94 vom 30.03.2012 S. 22 gilt, oder per Post an eine inländische Adresse bis zum Zehnten des Folgemonats.
 (2) In besonders berücksichtigungswürdigen Fällen, wie zB im Falle einer besonderen finanziellen Notlage oder einer Rückbuchung, kann eine vorzeitige Auszahlung im Höchstausmaß von einem Monatsbetrag unter Bedachtnahme auf die vorliegenden Anspruchstage erfolgen. Diese kann auch vor der Zuerkennung des Anspruches erfolgen, sofern mit der Zuerkennung gerechnet werden kann. Eine wiederholte Vorauszahlung ist jedoch nicht vorzunehmen, wenn sie in der Absicht begehrt wird, die im Abs. 1 festgelegte monatliche Auszahlung zu umgehen.
 (3) Soweit die nach diesem Bundesgesetz gebührenden Beträge Bruchteile eines Cents ergeben, sind diese kaufmännisch auf einen Cent zu runden.
 (4) Das von den Leistungsbeziehern zu entrichtende Service-Entgelt für die ecard (§ 31c Abs. 2 und 3 ASVG) ist mit den Leistungen nach diesem Bundesgesetz aufzurechnen.
