@@ -13,27 +13,29 @@ language_status: "official"
 # Überwachungskostenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40109490","since":"2009-09-01","amended_by":"BGBl. II Nr. 261/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40138500","since":"2012-04-01","amended_by":"BGBl. II Nr. 133/2012"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich**
-§ 1. (1) Der Ersatz der Kosten für die Mitwirkung eines Anbieters (§ 92 Abs. 3 Z 1 TKG) an der Auskunftserteilung über Daten einer Nachrichtenübermittlung sowie der Überwachung von Nachrichten nach den Bestimmungen der Strafprozessordnung 1975 (StPO), BGBl. Nr. 531, ist nach den Bestimmungen dieser Verordnung geltend zu machen und zu bestimmen.
-(2) Ein Kostenersatz kann nur für jene Leistungen begehrt werden, die dem Anbieter (§ 92 Abs. 3 Z 1 TKG) gemäß § 138 Abs. 3 StPO aufgetragen und von ihm auch tatsächlich erbracht wurden. Bestehen Zweifel über Inhalt und Umfang der Anordnung, so ist die Staatsanwaltschaft oder das Gericht, die oder das den Anbieter zur Mitwirkung verpflichtet hat (§§ 138 Abs. 3, 210 Abs. 3 StPO) um deren Ergänzung zu ersuchen.
-(3) Ist die Maßnahme aus Verschulden des Anbieters ergebnislos geblieben, so gebührt kein Ersatz der Kosten. Kann die Maßnahme aus Verschulden des Anbieters nicht im Sinne der Anordnung durchgeführt werden, so ist die Höhe des Ersatzes nach freiem Ermessen unter Bedachtnahme auf das den Betreiber treffende Verschulden, die Dringlichkeit des Verfahrens und das Ausmaß der Nichterfüllung um insgesamt bis zu einem Viertel zu mindern.
+§ 1. (1) Der Ersatz der Kosten für die Mitwirkung eines Anbieters (§ 92 Abs. 3 Z 1 TKG) an der Auskunftserteilung über Stamm- und Zugangsdaten gemäß § 76a Abs. 2 StPO, über Daten einer Nachrichtenübermittlung und über Vorratsdaten sowie der Überwachung von Nachrichten gemäß § 135 Abs. 2 bis 3 StPO ist nach den Bestimmungen dieser Verordnung geltend zu machen und zu bestimmen.
+(2) Ein Kostenersatz kann nur für jene Leistungen begehrt werden, die dem Anbieter (§ 92 Abs. 3 Z 1 TKG) gemäß § 76a Abs. 2 StPO und § 138 Abs. 3 StPO aufgetragen und von ihm auch tatsächlich erbracht wurden. Bestehen Zweifel über Inhalt und Umfang der Anordnung, so ist die Staatsanwaltschaft oder das Gericht, die oder das den Anbieter zur Mitwirkung verpflichtet hat (§§ 76a Abs. 2 138 Abs. 3, 210 Abs. 3 StPO) um deren Ergänzung zu ersuchen.
+(3) Ist die Maßnahme aus Gründen der Rufnummernportierung oder aus Verschulden des Anbieters ergebnislos geblieben, so gebührt kein Ersatz der Kosten. Kann die Maßnahme aus Gründen der Rufnummernportierung oder aus Verschulden des Anbieters nicht im Sinne der Anordnung durchgeführt werden, so ist die Höhe des Ersatzes nach freiem Ermessen unter Bedachtnahme auf das den Betreiber treffende Verschulden, die Dringlichkeit des Verfahrens und das Ausmaß der Nichterfüllung um insgesamt bis zu einem Viertel zu mindern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40109491","since":"2009-09-01","amended_by":"BGBl. II Nr. 261/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40138501","since":"2012-04-01","amended_by":"BGBl. II Nr. 133/2012"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeutet
-- 1. "Standortbestimmung" die Ermittlung des aktuellen oder historischen geografischen Standorts der Telekommunikationsendeinrichtung eines Nutzers eines Telekommunikationsdienstes oder eines Dienstes der Informationsgesellschaft (§ 134 Z 2 StPO);
-- 2. "Ermittlung der Vermittlungsdaten" die Feststellung, welche Teilnehmeranschlüsse (Verkehrs- und Zugangsdaten) Ursprung oder Ziel einer Telekommunikation oder eines Dienstes der Informationsgesellschaft sind oder waren (§ 134 Z 2 StPO);
-- 3. "Überwachung von Nachrichten" das Mithören, Abhören, Aufzeichnen, Abfangen oder sonstige Überwachen des Inhalts von Nachrichten samt Inhaltsdaten, Anrufen und elektronischer Post im Sinne des § 92 Abs. 3 TKG, die über ein Kommunikationsnetz oder einen Dienst der Informationsgesellschaft ausgetauscht oder weitergeleitet werden (§ 134 Z 3 StPO);
-- 4. "IMEI-Nummer" ("International Mobile Equipment Identity") die mit dem Telekommunikationsendgerät verbundene Geräteseriennummer;
-- 5. "IMSI-Nummer" ("International Mobile Subscriber Identification") die zur internationalen Kennung des Benutzers dienende Nummer;
-- 6. "PIN-Code" ("Personal Identification Number") die persönliche Identifikationsnummer des Benutzers;
-- 7. "PUK-Code" ("Personal Unlocking Key") die vom Anbieter vergebene Nummer, die dem Teilnehmer die Überwindung der Sperre des PIN- Codes ermöglicht.
+- 1. „Standortbestimmung“ die Ermittlung des aktuellen oder historischen geografischen Standorts der Telekommunikationsendeinrichtung eines Nutzers eines Telekommunikationsdienstes oder eines Dienstes der Informationsgesellschaft (§ 134 Z 2 StPO);
+- 2. „Ermittlung der Verkehrsdaten“ die Feststellung, welche Teilnehmeranschlüsse (Verkehrs- und Zugangsdaten) Ursprung oder Ziel einer Telekommunikation oder eines Dienstes der Informationsgesellschaft sind oder waren (§ 134 Z 2 StPO);
+- 3. „Überwachung von Nachrichten“ das Mithören, Abhören, Aufzeichnen, Abfangen oder sonstige Überwachen des Inhalts von Nachrichten samt Inhaltsdaten, Anrufen und elektronischer Post im Sinne des § 92 Abs. 3 TKG, die über ein Kommunikationsnetz oder einen Dienst der Informationsgesellschaft ausgetauscht oder weitergeleitet werden (§ 134 Z 3 StPO);
+- 4. „IMEI-Nummer“ („International Mobile Equipment Identity“) die mit dem Telekommunikationsendgerät verbundene Geräteseriennummer;
+- 5. „IMSI-Nummer“ („International Mobile Subscriber Identification“) die zur internationalen Kennung des Benutzers dienende Nummer;
+- 6. „PIN-Code“ („Personal Identification Number“) die persönliche Identifikationsnummer des Benutzers;
+- 7. „PUK-Code“ („Personal Unlocking Key“) die vom Anbieter vergebene Nummer, die dem Teilnehmer die Überwindung der Sperre des PIN- Codes ermöglicht;
+- 8. „Ermittlung von Vorratsdaten“ die Feststellung jener Daten, die nach § 134 Z 2a StPO einer Auskunftserteilung unterliegen;
+- 9. „Ermittlung von Stamm- und Zugangsdaten“ die Feststellung und Auskunft jener Daten, die nach § 76a Abs. 2 StPO einer Auskunftserteilung unterliegen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40109492","since":"2009-09-01","amended_by":"BGBl. II Nr. 261/2009"} -->
@@ -43,9 +45,9 @@ language_status: "official"
 (2) Der Ersatz der Kosten umfasst auch die vom Anbieter zu entrichtende Umsatzsteuer, die in den Tarifen des 2. Abschnitts nicht enthalten und gesondert an- und zuzusprechen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40109493","since":"2009-09-01","amended_by":"BGBl. II Nr. 261/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40138502","since":"2012-04-01","amended_by":"BGBl. II Nr. 133/2012"} -->
 
-§ 4. Die zur Erteilung einer Auskunft über Daten einer Nachrichtenübermittlung oder einer Überwachung von Nachrichten notwendige Einrichtung umfasst die Aufrechterhaltung, Wartung und Kontrolle der Auskunfts- oder Überwachungseinrichtung sowie Auskünfte darüber an Staatsanwaltschaft oder Gericht und an die mit der Durchführung der Überwachung beauftragte kriminalpolizeiliche Einheit für jede zu überwachenden Telekommunikationsendeinrichtung eines Nutzers eines Telekommunikationsdienstes oder eines Dienstes der Informationsgesellschaft. Werden für eine Telekommunikationsendeinrichtung gleichzeitig oder in Ergänzung einer bereits laufenden Auskunftserteilung oder Überwachung mehrere Maßnahmen nach § 134 Z 2 oder Z 3 StPO angeordnet, so sind die Kosten nicht für jede einzelne Einrichtung oder Auswertung, sondern nur einfach nach dem höchsten für diese Leistung im 2. Abschnitt vorgesehenen Tarif geltend zu machen und zu bestimmen, es sei denn, dass die Anordnung sowohl einen vergangenen als auch einen aktuellen oder zukünftigen Zeitraum umfasst.
+§ 4. Die zur Erteilung einer Auskunft über Daten einer Nachrichtenübermittlung, über Vorratsdaten oder einer Überwachung von Nachrichten notwendige Einrichtung umfasst die Aufrechterhaltung, Wartung und Kontrolle der Auskunfts- oder Überwachungseinrichtung sowie Auskünfte darüber an Staatsanwaltschaft oder Gericht und an die mit der Durchführung der Überwachung beauftragte kriminalpolizeiliche Einheit für jede zu überwachenden Telekommunikationsendeinrichtung eines Nutzers eines Telekommunikationsdienstes oder eines Dienstes der Informationsgesellschaft. Werden für eine Telekommunikationsendeinrichtung gleichzeitig oder in Ergänzung einer bereits laufenden Auskunftserteilung oder Überwachung mehrere Maßnahmen nach § 134 Z 2 bis Z 3 StPO angeordnet, so sind die Kosten nicht für jede einzelne Einrichtung oder Auswertung, sondern nur einfach nach dem höchsten für diese Leistung im 2. Abschnitt vorgesehenen Tarif geltend zu machen und zu bestimmen, es sei denn, dass die Anordnung sowohl einen vergangenen als auch einen aktuellen oder zukünftigen Zeitraum umfasst.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40109494","since":"2009-09-01","amended_by":"BGBl. II Nr. 261/2009"} -->
@@ -83,26 +85,35 @@ language_status: "official"
   - c) Plandarstellung/Landkarte pro Abfrage Euro 16,00
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40054628","since":"2004-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40138503","since":"2012-04-01","amended_by":"BGBl. II Nr. 133/2012"} -->
 
-Ermittlung von Vermittlungsdaten
-§ 8. Die Kosten für die Ermittlung von Vermittlungsdaten auf Basis
-der Rufnummer, IMEI- Nummer oder IMSI- Nummer betragen
-1. für die Ermittlung von historischen Vermittlungsdaten
-a) Einrichtung ..................................... Euro 64,00
-b) Auswertung pro überwachten Tag .................. Euro 06,50
-c) Zusätzliche Ermittlung einer verwendeten
-IMEI-Nummer (im Mobilnetz) ...................... Euro 60,00
-2. für die laufende Ermittlung von Vermittlungsdaten
-für einen zukünftigen Überwachungszeitraum
-a) Einrichtung ..................................... Euro 64,00
-b) Auswertung pro überwachten Tag .................. Euro 06,50
-3. für die Ermittlung von Rufnummern auf Basis von
-IMEI- oder IMSI-Nummern
-a) Datenrasterung .................................. Euro 60,00
-b) Laufende Ermittlung von Rufnummern auf Basis von
-IMEI- oder IMSI-Nummern für einen zukünftigen
-Überwachungszeitraum pro überwachten Tag ........ Euro 06,50
+**Ermittlung von Verkehrsdaten**
+§ 8. Die Kosten für die Ermittlung von Vermittlungsdaten auf Basis der Rufnummer, IMEI- Nummer oder IMSI- Nummer betragen
+- 1. für die Ermittlung von historischen Verkehrsdaten
+  - a) Einrichtung Euro 64,00
+  - b) Auswertung pro überwachten Tag Euro 06,50
+  - c) Zusätzliche Ermittlung einer verwendeten IMEI-Nummer (im Mobilnetz) Euro 60,00
+- 2. für die laufende Ermittlung von Verkehrsdaten für einen zukünftigen Überwachungszeitraum
+  - a) Einrichtung Euro 64,00
+  - b) Auswertung pro überwachten Tag Euro 06,50
+- 3. für die Ermittlung von Rufnummern auf Basis von IMEI- oder IMSI-Nummern
+  - a) Datenrasterung Euro 60,00
+  - b) Laufende Ermittlung von Rufnummern auf Basis von IMEI- oder IMSI-Nummern für einen zukünftigen Überwachungszeitraum pro überwachten Tag Euro 06,50
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40138505","since":"2012-04-01","amended_by":"BGBl. II Nr. 133/2012"} -->
+
+**Ermittlung von Vorratsdaten**
+§ 8a. Die Kosten für die Ermittlung von Vorratsdaten betragen:
+- a) Einrichtung Euro 64,00
+- b) Auswertung pro überwachten Tag Euro 06,50
+- c) für die Datenrasterung im Zusammenhang mit der Ermittlung von Rufnummern oder Teilnehmerkennungen auf Basis von IMEI- oder IMSI- Nummern oder öffentlicher IP-Adressen Euro 60,00
+
+## § 8b
+<!-- {"label":"§ 8b","id":"NOR40138506","since":"2012-04-01","amended_by":"BGBl. II Nr. 133/2012"} -->
+
+**Ermittlung von Stamm- und Zugangsdaten**
+§ 8b. Die Kosten für die Ermittlung von Stamm- und Zugangsdaten betragen Euro 40,00.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40109496","since":"2009-09-01","amended_by":"BGBl. II Nr. 261/2009"} -->
