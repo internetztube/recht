@@ -26,13 +26,13 @@ language_status: "official"
 (2) Hat eine politische Partei mehrere Rechtsträger errichtet, so darf als Förderungswerber nur ein einziger bezeichnet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40124480","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40137494","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 § 2. (1) Jedem förderungswürdigen Rechtsträger sind auf sein Verlangen Förderungsmittel zuzuweisen, die aus einem Grundbetrag und aus einem Zusatzbetrag bestehen.
 (2) Der Grundbetrag entspricht dem Jahresbruttobezug von fünf Ordentlichen Universitätsprofessoren der 8. Gehaltsstufe sowie sieben Vertragsbediensteten der Entlohnungsgruppe b, Entlohnungsstufe 17, jeweils einschließlich der Sonderzahlungen. Als Zusatzbetrag erhält der Rechtsträger für jeden Abgeordneten der politischen Partei gemäß § 1 Abs. 1 Z 3 einen Jahresbruttobezug eines Vertragsbediensteten der Entlohnungsgruppe c, Entlohnungsstufe 15, einschließlich der Sonderzahlungen. Veränderungen der oben genannten Jahresbruttobezüge während eines Kalenderjahres sind aliquot nach Monaten zu berücksichtigen. Für die Jahre 2011 bis 2014 sind jeweils die Gehalts- und Entgeltsansätze des Jahres 2010 als Berechnungsgrundlage heranzuziehen und für das Jahr 2011 um 3,6 vH, für das Jahr 2012 um 5,6 vH, für das Jahr 2013 um 6,5 vH und für das Jahr 2014 um 7,2 vH zu reduzieren.
-(3) Die einem Rechtsträger gewährten Förderungsmittel dürfen nicht in unbeweglichem Vermögen oder in anderer Art dauernd angelegt werden. Die Rechtsträger dürfen jedoch jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die der Erhaltung und Erneuerung des von den Rechtsträgern gemäß § 12 Abs. 1 erworbenen unbeweglichen Vermögens dient. Die Rechtsträger dürfen ferner jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die für Abfertigungen, freiwillige Pensionsleistungen und Einrichtungen zur Fortbildung der Dienstnehmer dient. Diese Rücklage darf ein Drittel der im betreffenden Jahr zugewendeten Förderungsmittel nicht übersteigen.
+(3) Die einem Rechtsträger gewährten Förderungsmittel dürfen nicht in unbeweglichem Vermögen oder in anderer Art dauernd angelegt werden. Die Rechtsträger dürfen jedoch jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die dem Erwerb und der Erhaltung und Erneuerung des von den Rechtsträgern gemäß § 12 Abs. 1 oder 10 erworbenen unbeweglichen Vermögens dient. Die Rechtsträger dürfen ferner jährlich höchstens 5 vH der ihnen in diesem Jahr zugewendeten Förderungsmittel zur Bildung einer Rücklage verwenden, die für Abfertigungen, freiwillige Pensionsleistungen und Einrichtungen zur Fortbildung der Dienstnehmer dient. Diese Rücklage darf ein Drittel der im betreffenden Jahr zugewendeten Förderungsmittel nicht übersteigen.
 (4) Jedem förderungswürdigen Rechtsträger sind auf sein Verlangen zusätzliche Förderungsmittel für internationale politische Bildungsarbeit in der Höhe von 40 vH der ihm gemäß Abs. 2 gebührenden Förderungsmittel zuzuweisen. Diese Förderungsmittel sind für internationale politische Bildungsarbeit, zu höchstens 15 vH für den daraus erwachsenden Verwaltungsaufwand, zu verwenden. Nicht für internationale politische Bildungsarbeit verbrauchte Förderungsmittel können auch für staatsbürgerliche Bildungsarbeit gemäß § 1 Abs. 1 Z 2 verwendet werden. Projekte der internationalen politischen Bildungsarbeit mit Kosten von mehr als 10 vH der gesamten zusätzlichen Förderungsmittel für internationale politische Bildungsarbeit sind zuvor vom Beirat (§ 3 Abs. 2) auf Grund der von diesem in Ausführung zu § 1 selbst zu erstellenden Richtlinien zu begutachten.
-(5) Der Grundbetrag ist bis zum 15. Februar, der Zusatzbetrag sowie die zusätzlichen Förderungsmittel für internationale politische Bildungsarbeit sind bis zum 15. April auszuzahlen.
+(5) Der Grundbetrag ist bis zum 15. Februar, der Zusatzbetrag sowie die zusätzlichen Förderungsmittel für internationale politische Bildungsarbeit sind bis zum 15. April auszuzahlen. Für die Jahre 2012 bis 2016 ist die Gesamtsumme, die sich aus dem Zusatzbetrag sowie zusätzlichen Fördermitteln für internationale politische Bildungsarbeit ergibt, jeweils um den Betrag von 550 000 Euro zu reduzieren, wobei die Aufteilung dieses Reduktionsbetrages auf die einzelnen Rechtsträger im Verhältnis der Anzahl der Abgeordneten der den jeweiligen Rechtsträger gemäß § 1 Abs. 1 Z 3 bezeichnenden politischen Partei zu erfolgen hat.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40079562","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
@@ -123,7 +123,7 @@ Ihm gehören an:
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40124481","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40137495","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
@@ -135,6 +135,7 @@ Ihm gehören an:
 (7) § 2 Abs. 2 und § 12 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2003 in Kraft.
 (8) Die Bestimmungen des § 7 Abs. 2a, § 8 Abs. 2, § 9 Abs. 1, 4 und 5, § 10 Abs. 1, § 11, § 12 und § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 treten mit 1. Jänner 2004 in Kraft.
 (9) § 2 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(10) In den Jahren 2013 bis 2018 gilt § 2 Abs. 3 mit der Maßgabe, dass bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für den Ankauf von unbeweglichem Vermögen aufgewendet werden können, das der Unterbringung dieser Rechtsträger dient. Bei Weiterveräußerung des derart angekauften unbeweglichen Vermögens oder bei Auflösung gebildeter Rücklagen, welche für den Ankauf von unbeweglichem Vermögen gebildet wurden, hat der Rechtsträger die frei werdenden Mittel nach den Zielsetzungen des ersten Abschnittes dieses Bundesgesetzes zu verwenden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048074","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
