@@ -2679,7 +2679,7 @@ ein falsches Beweismittel herstellt oder ein echtes verfälscht, vernichtet, bes
 **Strafbare Handlungen bei Wahlen und Volksabstimmungen**
 **Geltungsbereich**
 § 261. (1) Die Bestimmungen dieses Abschnitts gelten für die Wahl des Bundespräsidenten, für die Wahlen zu den allgemeinen Vertretungskörpern und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen, für die allgemeinen und unmittelbaren Wahlen in die mit der Vollziehung betrauten Organe einer Gemeinde, für die Wahl zum Europäischen Parlament sowie für Volksabstimmungen.
-(2) Einer Wahl oder Volksabstimmung steht das Unterschreiben eines Wahlvorschlags oder das Verfahren für ein Volksbegehren gleich.
+(2) Einer Wahl oder Volksabstimmung steht das Unterschreiben eines Wahlvorschlags, das Verfahren für ein Volksbegehren und die Abgabe einer Unterstützungsbekundung für eine Europäische Bürgerinitiative gleich.
 
 ## § 262
 <!-- {"label":"§ 262","id":"NOR12029811","since":"1975-01-01"} -->
@@ -2713,7 +2713,7 @@ ein falsches Beweismittel herstellt oder ein echtes verfälscht, vernichtet, bes
 <!-- {"label":"§ 266","id":"NOR40136990","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Fälschung bei einer Wahl oder Volksabstimmung**
-§ 266. (1) Wer, ohne wahl- oder stimmberechtigt zu sein, oder namens eines anderen ohne oder gegen dessen Auftrag oder sonst unzulässigerweise wählt oder stimmt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 266. (1) Wer, ohne wahl- oder stimmberechtigt zu sein, oder namens eines anderen ohne oder gegen dessen Auftrag unzulässigerweise wählt oder stimmt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wer das Ergebnis einer Wahl oder Volksabstimmung fälscht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 267
