@@ -218,7 +218,7 @@ language_status: "official"
 (2) Die Arbeitsinspektorate können vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz zur Erstattung von Gutachten und Vorschlägen in Angelegenheiten des Arbeitnehmerschutzes herangezogen werden. Solche Gutachten und Vorschläge können die Arbeitsinspektorate auch ohne besondere Aufforderung erstatten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40130057","since":"2011-08-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 20","id":"NOR40130059","since":"2012-04-01","amended_by":"BGBl. I Nr. 51/2011"} -->
 
 **Rechtshilfe**
 § 20. (1) Alle Behörden und öffentlich-rechtlichen Körperschaften, insbesondere die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer, haben im Rahmen ihres Wirkungsbereiches die Arbeitsinspektion bei der Erfüllung ihrer Aufgaben zu unterstützen.
@@ -232,7 +232,7 @@ language_status: "official"
   - b. Arbeitnehmer/innendaten (Name, Geburtsdatum, Sozialversicherungsnummer, Sozialversicherungsträger, Wohnsitz, Entgelthöhe, Beschäftigungsdauer, Beschäftigungsort),
   - c. Daten inländischer Auftraggeber/innen (Firmenname und Adresse des Beschäftigerbetriebes oder Generalunternehmers in Österreich) sowie
   - d. Daten der beauftragten Person (weisungsberechtigt gegenüber dem/der entsandten Arbeitnehmer/in).
-(8) Die Arbeitsinspektion ist berechtigt, zur Erstellung von Webanwendungen für elektronische Meldungen im Sinn des § 97 Abs. 8 des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994 in der geltenden Fassung, und elektronische Vorankündigungen im Sinn des § 6 Abs. 2 letzter Satz des Bauarbeitenkoordinationsgesetzes – BauKG, BGBl. I Nr. 37/1999 in der geltenden Fassung, die Bauarbeiter-Urlaubs- und Abfertigungskasse (§ 14 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972 in der geltenden Fassung) in Anspruch zu nehmen.
+(8) Die Arbeitsinspektion ist berechtigt, zur Erstellung von Webanwendungen für elektronische Meldungen im Sinn des § 97 Abs. 8 des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994 in der geltenden Fassung, und elektronische Vorankündigungen im Sinn des § 6 Abs. 2 letzter Satz des Bauarbeitenkoordinationsgesetzes – BauKG, BGBl. I Nr. 37/1999 in der geltenden Fassung, die Bauarbeiter-Urlaubs- und Abfertigungskasse (§ 14 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972 in der geltenden Fassung) in Anspruch zu nehmen. Die Arbeitsinspektion ist auch berechtigt, die Bauarbeiter-Urlaubs- und Abfertigungskasse zum Betreiben dieser Webanwendungen sowie zur Verarbeitung der Daten aus diesen Meldungen und Vorankündigungen in Anspruch zu nehmen.
 (9) Die Arbeitsinspektorate haben nach Maßgabe der innerstaatlichen Vorschriften mit Behörden anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes, die für die Kontrolle der Einhaltung arbeitnehmerschutzrechtlicher Vorschriften zuständig sind oder Auskünfte geben können, ob ein/e Arbeitgeber/in die Arbeitnehmerschutzvorschriften einhält, zusammenzuarbeiten und sind berechtigt, Auskünfte bei begründeten Anfragen von Behörden anderer Mitgliedstaaten zu geben. Die Gewährung von Amtshilfe an diese Behörden erfolgt unentgeltlich. Die Arbeitsinspektorate sind berechtigt, die zuständigen Arbeitsaufsichtsbehörden anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes zu verständigen, wenn Arbeitgeber/innen mit Sitz in diesen Mitgliedstaaten die Arbeitnehmerschutzvorschriften in Österreich nicht einhalten.
 
 ## § 21
