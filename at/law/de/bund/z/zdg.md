@@ -126,10 +126,10 @@ zu leisten.
 - 2. als Einsatz gemäß § 8a Abs. 6 zu leisten.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40122111","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 6b","id":"NOR40136849","since":"2012-04-01","amended_by":"BGBl. I Nr. 14/2012"} -->
 
 **Erlöschen der Zivildienstpflicht nach Ableistung des ordentlichen Zivildienstes**
-§ 6b. (1) Der Zivildienstpflichtige kann nach Ableistung des ordentlichen Zivildienstes bis zur Vollendung des 28. Lebensjahres einmalig das Erlöschen seiner Zivildienstpflicht beantragen, um Dienst als
+§ 6b. (1) Der Zivildienstpflichtige kann nach Ableistung des ordentlichen Zivildienstes einmalig das Erlöschen seiner Zivildienstpflicht beantragen, um Dienst als
 - 1. Organ des öffentlichen Sicherheitsdienstes gemäß § 5 Abs. 2 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, oder
 - 2. Bediensteter des rechtskundigen Dienstes beim Bundesasylamt, der gemäß § 58 Abs. 7 des Asylgesetzes 2005, BGBl I Nr. 100/2005, zur Ausübung exekutivdienstlicher Befehls- und Zwangsgewalt ermächtigt ist, oder
 - 3. Soldat, der dem Bundesheer auf Grund eines Dienstverhältnisses oder als Präsenz- oder Ausbildungsdienstleistender angehört, oder
