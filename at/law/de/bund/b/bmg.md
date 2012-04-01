@@ -647,7 +647,7 @@ Dazu gehören insbesondere auch die Legistik und die Aufsicht in diesen Angelege
 - 13. (Anm.: aufgehoben durch BGBl. I Nr. 3/2009)
 
 ## Anl. 2F
-<!-- {"label":"Anl. 2F","id":"NOR40103945","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2F","id":"NOR40136988","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Anlage zu § 2**
 **F. BUNDESMINISTERIUM FÜR INNERES**
@@ -679,7 +679,7 @@ Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einr
 - 5. Personenstandsangelegenheiten, soweit sie nicht von Justizbehörden zu vollziehen sind.
 Dazu gehören insbesondere auch:
 Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und administrative Eheangelegenheiten.
-- 6. Angelegenheiten der auf Grund der Bundesverfassung vorgesehenen Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmungen.
+- 6. Angelegenheiten der Wahlen, Volksbegehren, Volksabstimmungen und Volksbefragungen auf Grund der Bundesverfassung sowie Angelegenheiten der Wahlen zum Europäischen Parlament und der Europäischen Bürgerinitiativen.
 - 7. Angelegenheiten der Organisation der inneren Verwaltung in den Ländern.
 - 8. Angelegenheiten der Gemeinden und Gemeindeverbände, soweit sie nicht in den Wirkungsbereich des Bundeskanzleramtes fallen.
 - 9. Angelegenheiten des Stiftungs- und Fondswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
