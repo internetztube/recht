@@ -13,15 +13,15 @@ language_status: "official"
 # Volksbefragungsgesetz 1989
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40021204","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40137027","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
-§ 1. Volksbefragungen auf Grund des Artikels 49b des Bundes-Verfassungsgesetzes in der Fassung von 1929 unterliegen dem in diesem Bundesgesetz geregelten Verfahren.
+§ 1. Volksbefragungen auf Grund des Artikels 49b des Bundes-Verfassungsgesetzes unterliegen dem in diesem Bundesgesetz geregelten Verfahren.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12012793","since":"1989-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40137028","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 § 2. (1) Die Volksbefragung ist vom Bundespräsidenten anzuordnen.
-(2) Wird eine Volksbefragung gemäß Abs. 1 angeordnet, so hat die Bundesregierung den Tag der Volksbefragung, der auf einen Sonntag oder einen anderen öffentlichen Ruhetag fallen muß, festzusetzen und den Stichtag zu bestimmen. Der Stichtag darf jedoch nicht vor dem Tag der Anordnung der Volksbefragung liegen.
+(2) Wird eine Volksbefragung gemäß Abs. 1 angeordnet, so hat die Bundesregierung den Tag der Volksbefragung, der auf einen Sonntag oder einen gesetzlichen Feiertag fallen muß, festzusetzen und den Stichtag zu bestimmen. Der Stichtag darf jedoch nicht vor dem Tag der Anordnung der Volksbefragung liegen.
 (3) Die Entschließung, mit der die Volksbefragung angeordnet wurde, ist im Bundesgesetzblatt kundzumachen. Die Kundmachung hat zu enthalten:
 - a) den Tag der Befragung (Abs. 2),
 - b) die der Volksbefragung zugrundezulegende Fragestellung,
@@ -140,9 +140,9 @@ language_status: "official"
 § 17. Die Bundeswahlbehörde hat auf Grund ihrer rechtskräftigen Ermittlung oder gegebenenfalls auf Grund des Erkenntnisses des Verfassungsgerichtshofes die Zahl der auf „ja“ und „nein“ lautenden gültigen Antworten oder die Zahl der auf die beiden alternativen Lösungsvorschläge entfallenden gültigen Zustimmungen dem Nationalrat und der Bundesregierung bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12014522","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 18","id":"NOR40137029","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
-§ 18. (1) Der Beginn und Lauf einer in diesem Bundesgesetz vorgesehenen Frist wird durch Sonntage oder andere öffentliche Ruhetage nicht behindert. Das gleiche gilt für Samstage und den Karfreitag. Fällt das Ende der Frist auf einen Samstag, auf einen Sonntag oder einen anderen öffentlichen Ruhetag, so haben die mit dem Verfahren nach diesem Bundesgesetz befaßten Behörden entsprechend vorzusorgen, daß ihnen die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen können.
+§ 18. (1) Der Beginn und Lauf einer in diesem Bundesgesetz vorgesehenen Frist wird durch Sonntage oder gesetzliche Feiertage nicht behindert. Das gleiche gilt für Samstage und den Karfreitag. Fällt das Ende der Frist auf einen Samstag, auf einen Sonntag oder einen gesetzlichen Feiertag, so haben die mit dem Verfahren nach diesem Bundesgesetz befaßten Behörden entsprechend vorzusorgen, daß ihnen die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen können.
 (2) Die Tage des Postlaufes werden in die Frist eingerechnet.
 (3) Soweit Termine, die in der NRWO festgesetzt sind, auch im Verfahren bei Volksbefragungen zur Anwendung gelangen, gelten für diese Termine die Bestimmungen des § 12 Abs. 6 NRWO.
 
@@ -160,9 +160,9 @@ gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 0,77 Euro
 gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40088222","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40137030","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
-§ 20. (1) Sofortmeldungen können nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, fernschriftlich, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise erfolgen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
+§ 20. (1) Sofortmeldungen können nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise erfolgen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
 (2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 

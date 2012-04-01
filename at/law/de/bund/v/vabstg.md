@@ -19,9 +19,9 @@ language_status: "official"
 (2) Die Entschließung, mit der die Volksabstimmung angeordnet wird, ist von sämtlichen Mitgliedern der Bundesregierung gegenzuzeichnen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12014492","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 2","id":"NOR40137023","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
-§ 2. (1) Wird eine Volksabstimmung gemäß § 1 angeordnet, so hat die Bundesregierung den Tag der Volksabstimmung, der auf einen Sonntag oder einen anderen öffentlichen Ruhetag fallen muß, festzusetzen und den Stichtag zu bestimmen. Der Stichtag darf jedoch nicht vor dem Tag der Anordnung der Volksabstimmung liegen. (BGBl. Nr. 230/1972, Art. I Z 1)
+§ 2. (1) Wird eine Volksabstimmung gemäß § 1 angeordnet, so hat die Bundesregierung den Tag der Volksabstimmung, der auf einen Sonntag oder einen gesetzlichen Feiertag fallen muß, festzusetzen und den Stichtag zu bestimmen. Der Stichtag darf jedoch nicht vor dem Tag der Anordnung der Volksabstimmung liegen. (BGBl. Nr. 230/1972, Art. I Z 1)
 (2) Die Entschließung, mit der die Volksabstimmung angeordnet wurde, ist im Bundesgesetzblatt kundzumachen. Die Kundmachung hat zu enthalten:
 - a) den Tag der Abstimmung (Abs. 1),
 - b) falls es sich um eine Volksabstimmung nach Art. 43 oder 44 Abs. 3 B-VG handelt, den Hinweis, daß das Bundesvolk bei dieser Abstimmung entscheiden wird, ob der vom Nationalrat gefaßte Gesetzesbeschluß Gesetzeskraft erlangen soll, sowie den Gesetzesbeschluß mit seinem vollen Wortlaut,
@@ -134,15 +134,15 @@ language_status: "official"
 (2) Das Ergebnis der Volksabstimmung ist, unbeschadet der Bestimmungen des § 14 Abs. 1, von der Bundesregierung im Bundesgesetzblatte zu verlautbaren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12014504","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 16","id":"NOR40137024","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
-§ 16. Sofortmeldungen können nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, fernschriftlich, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise erfolgen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
+§ 16. Sofortmeldungen können nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise erfolgen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12014505","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 17","id":"NOR40137025","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
-§ 17. (1) Der Beginn und Lauf einer in diesem Bundesgesetze vorgesehenen Frist wird durch Sonntage oder andere öffentliche Ruhetage nicht behindert. Das gleiche gilt für Samstage und den Karfreitag. Fällt das Ende einer Frist auf einen Samstag, auf einen Sonntag oder einen anderen öffentlichen Ruhetag, so haben die mit dem Verfahren nach diesem Bundesgesetz befaßten Behörden entsprechend vorzusorgen, daß ihnen die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen können. (BGBl. Nr. 230/1972, Art. I Z 10 lit. a)
-(2) Die Tage des Postenlaufes werden in die Frist eingerechnet.
+§ 17. (1) Der Beginn und Lauf einer in diesem Bundesgesetze vorgesehenen Frist wird durch Sonntage oder gesetzliche Feiertage nicht behindert. Das gleiche gilt für Samstage und den Karfreitag. Fällt das Ende einer Frist auf einen Samstag, auf einen Sonntag oder einen gesetzlichen Feiertag, so haben die mit dem Verfahren nach diesem Bundesgesetz befaßten Behörden entsprechend vorzusorgen, daß ihnen die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen können. (BGBl. Nr. 230/1972, Art. I Z 10 lit. a)
+(2) Die Tage des Postlaufes werden in die Frist eingerechnet.
 (3) Soweit Termine, die in der NRWO festgesetzt sind, auch im Verfahren bei Volksabstimmungen zur Anwendung gelangen, gelten für diese Termine die Bestimmungen des § 12 Abs. 6 NRWO.
 
 ## § 18

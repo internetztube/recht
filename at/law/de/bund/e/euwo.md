@@ -19,10 +19,10 @@ language_status: "official"
 § 1. Die Mitglieder des Europäischen Parlaments im Sinne des Art. 23a B-VG werden nach den Bestimmungen dieses Bundesgesetzes gewählt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40129398","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40137011","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Ausschreibung der Wahl, Wahltag, Stichtag**
-§ 2. (1) Die Wahl ist von der Bundesregierung durch Verordnung im Bundesgesetzblatt auszuschreiben. Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrats auf einen Sonntag oder anderen öffentlichen Ruhetag festzusetzen ist. Die Verordnung hat weiters den Stichtag zu enthalten.
+§ 2. (1) Die Wahl ist von der Bundesregierung durch Verordnung im Bundesgesetzblatt auszuschreiben. Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrats auf einen Sonntag oder gesetzlichen Feiertag festzusetzen ist. Die Verordnung hat weiters den Stichtag zu enthalten.
 (2) Der Stichtag darf nicht vor dem Tag der Ausschreibung der Wahl und nicht nach dem zweiundsiebzigsten Tag vor dem Wahltag liegen.
 (3) Die Verordnung der Bundesregierung über die Wahlausschreibung ist in allen Gemeinden durch öffentlichen Anschlag bekanntzumachen.
 
@@ -125,11 +125,11 @@ language_status: "official"
 (2) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40129399","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40137012","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Auflegung des Wählerverzeichnisses**
 § 13. (1) Am einundzwanzigsten Tag nach dem Stichtag ist das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch einen Zeitraum von zehn Tagen zur öffentlichen Einsicht aufzulegen. In Gemeinden, in denen Kundmachungen gemäß § 14 angeschlagen werden, kann der Einsichtszeitraum auf eine Woche verkürzt werden. In diesen Fällen beginnt der Einsichtszeitraum am vierundzwanzigsten Tag nach dem Stichtag. In Wien ist in jedem Gemeindebezirk mindestens eine Auflegungsstelle einzurichten.
-(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die – ausgenommen an Sonntagen und an Feiertagen – nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 16 und 21 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, dass die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird. An Sonntagen und an Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
+(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die – ausgenommen an Sonntagen und an gesetzlichen Feiertagen – nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 16 und 21 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, dass die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird. An Sonntagen und an gesetzlichen Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
 (3) Innerhalb des Einsichtszeitraums kann jedermann in das Wählerverzeichnis Einsicht nehmen oder Vervielfältigungen herstellen.
 (4) Vom ersten Tag der Auflegung an dürfen Änderungen in den Wählerverzeichnissen nur mehr auf Grund des Einspruchs- und Berufungsverfahrens vorgenommen werden. Ausgenommen hiervon sind Streichungen nach § 12 Abs. 2, die Beseitigung von offenbaren Unrichtigkeiten in den Eintragungen von Wahlberechtigten sowie die Behebung von Formgebrechen, insbesondere die Berichtigung von Schreibfehlern oder EDV-Fehlern.
 (5) Der Gemeindewahlleiter hat Wahlbeobachtern (§ 9a Abs. 1) auch nach Ende des Einsichtszeitraumes zu den Amtsstunden Einsicht in die Wählerverzeichnisse sowie in Akten über Einsprüche (§ 16) und Berufungen (§ 20) zu gewähren.
@@ -792,17 +792,17 @@ language_status: "official"
 (2) Es sind jeweils eigene Drucksorten und Wahlurnen zu verwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12015737","since":"1996-03-15"} -->
+<!-- {"label":"§ 83","id":"NOR40137015","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Schriftliche Anbringen und Sofortmeldungen**
-§ 83. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, fernschriftlich, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
+§ 83. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
 (2) Gleiches gilt für Sofortmeldungen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12015738","since":"1996-03-15"} -->
+<!-- {"label":"§ 84","id":"NOR40137016","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Fristen**
-§ 84. (1) Der Beginn und Lauf einer in diesem Bundesgesetz vorgesehenen Frist wird durch Sonntage oder andere öffentliche Ruhetage nicht behindert. Das gleiche gilt für Samstage und den Karfreitag. Fällt das Ende einer Frist auf einen Samstag, auf einen Sonntag oder einen anderen öffentlichen Ruhetag, so haben die mit dem Wahlverfahren befaßten Behörden entsprechend vorzusorgen, daß ihnen die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen könnten.
+§ 84. (1) Der Beginn und Lauf einer in diesem Bundesgesetz vorgesehenen Frist wird durch Sonntage oder gesetzliche Feiertage nicht behindert. Das gleiche gilt für Samstage und den Karfreitag. Fällt das Ende einer Frist auf einen Samstag, auf einen Sonntag oder einen gesetzlichen Feiertag, so haben die mit dem Wahlverfahren befaßten Behörden entsprechend vorzusorgen, daß ihnen die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen könnten.
 (2) Die Tage des Postlaufes werden in die Frist eingerechnet.
 
 ## § 85
@@ -826,9 +826,9 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 86. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12015741","since":"1996-03-15"} -->
+<!-- {"label":"§ 87","id":"NOR40137371","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
-**Weibliche Formen der Funktionsbezeichnungen**
+**Weibliche Form der Funktionsbezeichnungen**
 § 87. Wenn Funktionen nach diesem Bundesgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
 ## § 88
@@ -844,7 +844,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 90. Mit der Vollziehung des § 2 Abs. 1 und 2 ist die Bundesregierung, mit der Vollziehung des § 9a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, betraut. Mit der Vollziehung der übrigen Bestimmungen mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres, hinsichtlich der §§ 9a Abs. 4, 27 Abs. 1, 39 Abs. 8 und 69 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 46 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport, betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40129419","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 91","id":"NOR40137017","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Inkrafttreten**
 § 91. (1) Die §§ 16 Abs. 4, 31 Abs. 5 und 6, 45 Abs. 3, 48 Abs. 3, 50 Abs. 2, 52 Abs. 4 und 61 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -857,6 +857,9 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (6) Die §§ 6 Abs. 2 und 3, 13 Abs. 1 und 2, 27 Abs. 2, 30 Abs. 2, 34 Abs. 1, 37 Abs. 1, 39 Abs. 4 und 5, 46 Abs. 1, 2 und 3, 66 Abs. 1, 67 Abs. 2 Z 8, 69 Abs. 3, 72 Abs. 3, 4 und 5, 74 Abs. 3, 76 Abs. 1, 77 Abs. 5, die Überschrift zu § 91, die Anlagen 2, 3 und 5 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2009 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (7) Die §§ 6 Abs. 1, 9 Abs. 2, 14 Abs. 1, 16 Abs. 3, 24 Abs. 3, 27 Abs. 2 bis 4, 30 Abs. 3, 31 Abs. 1 Z 2 und 3 und Abs. 3 und 4, 34 Abs. 4, 36 Abs. 1, 41, 46 Abs. 2 bis 5, 47 Abs. 1, 48 Abs. 2, 63 Abs. 2, 66 Abs. 5, 67 Abs. 3, 68 Abs. 2, 72 Abs. 2, 3, 5 und 8, 76 Abs. 6, 78 Abs. 4 und 5, 80, 81 Abs. 2 und 4, 91 Abs. 3 und 4 Z 2 sowie die Anlagen 1, 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft.
 (8) Die §§ 2 Abs. 2, 13 Abs. 2, 27, 28 Abs. 1, 29, 30 Abs. 1, 31 Abs. 3 und 4, 34 Abs. 2, 3 und 4, 35, 36 Abs. 1, 37 Abs. 1 und 2, 39 Abs. 2, 46, 56 Abs. 3, 67 Abs. 2 Z 9 und Z 10 und Abs. 3 Z 8, 9 und 10, 67 Abs. 7, 68 Abs. 2, 70, 72, 74 Abs. 1 und 3, 85 Abs. 1 und 2 sowie die Anlagen 1 und 2 Vorderseite in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 treten mit 1. Oktober 2011 in Kraft.
+(9) In der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten in Kraft:
+- 1. § 29 und § 36 Abs. 1 mit 1. Oktober 2011;
+- 2. die sonstigen Bestimmungen mit 1. April 2012.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129420","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
