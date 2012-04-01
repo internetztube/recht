@@ -13,10 +13,10 @@ language_status: "official"
 # Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40108466","since":"2010-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40136975","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
 
 **Einrichtung**
-§ 1. Zur wirksamen bundesweiten Vorbeugung, Verhinderung und Bekämpfung von Korruption, insbesondere zur Zusammenarbeit mit der Zentralen Staatsanwaltschaft zur Verfolgung von Korruption (Korruptionsstaatsanwaltschaft – KStA), sowie zur Wahrnehmung zentraler Funktionen im Bereich der sicherheits- und kriminalpolizeilichen Zusammenarbeit mit in diesem Bereich tätigen ausländischen und internationalen Einrichtungen besteht als organisatorisch außerhalb der Generaldirektion für die öffentliche Sicherheit eingerichtete Organisationseinheit des Bundesministeriums für Inneres für das gesamte Bundesgebiet das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung [§ 6 Abs. 1 Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991].
+§ 1. Zur wirksamen bundesweiten Vorbeugung, Verhinderung und Bekämpfung von Korruption, insbesondere zur Zusammenarbeit mit der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA), sowie zur Wahrnehmung zentraler Funktionen im Bereich der sicherheits- und kriminalpolizeilichen Zusammenarbeit mit in diesem Bereich tätigen ausländischen und internationalen Einrichtungen besteht als organisatorisch außerhalb der Generaldirektion für die öffentliche Sicherheit eingerichtete Organisationseinheit des Bundesministeriums für Inneres für das gesamte Bundesgebiet das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung [§ 6 Abs. 1 Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991].
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40108467","since":"2010-01-01"} -->
@@ -36,17 +36,17 @@ language_status: "official"
 § 3. Der Direktor hat festzulegen, wem die Genehmigung von Entscheidungen im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten ihm die Genehmigung vorbehalten ist und wem die Genehmigung im Fall von Verhinderungen obliegt (Geschäftsordnung).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40108469","since":"2010-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40136976","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
 
 **Aufgaben**
 § 4. (1) Das Bundesamt ist bundesweit für sicherheits- und kriminalpolizeiliche Angelegenheiten wegen folgender strafbarer Handlungen zuständig:
 - 1. Missbrauch der Amtsgewalt (§ 302 des Strafgesetzbuches - StGB, BGBl. Nr. 60/1974),
 - 2. Bestechlichkeit (§ 304 StGB),
 - 3. Vorteilsannahme (§ 305 StGB),
-- 4. Vorbereitung der Bestechlichkeit (§ 306 StGB),
+- 4. Vorbereitung der Bestechlichkeit oder der Vorteilsannahme (§ 306 StGB),
 - 5. Bestechung (§ 307 StGB),
 - 6. Vorteilszuwendung (§ 307a StGB),
-- 7. Vorbereitung der Bestechung oder der Vorteilsannahme (§ 307b StGB),
+- 7. Vorbereitung der Bestechung (§ 307b StGB),
 - 8. Verbotene Intervention (§ 308 StGB),
 - 9. Untreue unter Ausnützung einer Amtsstellung oder unter Beteiligung eines Amtsträgers (§§ 153 Abs. 2 zweiter Fall, 313 oder in Verbindung mit § 74 Abs. 1 Z 4a StGB),
 - 10. Geschenkannahme durch Machthaber (§ 153a StGB),
@@ -66,11 +66,11 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 § 5. Die Sicherheitsbehörden oder dienststellen, die von einer Straftat im Sinne des § 4 Abs. 1 Z 1 bis 15 Kenntnis erlangen, haben diese unbeschadet ihrer Berichtspflichten nach der Strafprozessordnung 1975 StPO, BGBl. Nr. 631/1975, unverzüglich schriftlich dem Bundesamt zu berichten (Meldepflicht). Kein Bundesbediensteter darf davon abgehalten werden, einen Verdacht oder Vorwurf im Sinne des § 4 Abs. 1 Z 1 bis 15 auch direkt und außerhalb des Dienstweges an das Bundesamt zu melden (Melderecht).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40108471","since":"2010-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40136977","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
 
 **Zusammenarbeit mit anderen Behörden und Dienststellen**
-§ 6. (1) Unbeschadet der Meldepflicht nach § 5 haben die Sicherheitsbehörden oder Sicherheitsdienststellen unaufschiebbare Ermittlungshandlungen, etwa zur Verhinderung eines drohenden Beweismittelverlustes, selbständig vorzunehmen, es sei denn das Bundesamt oder die KStA (§ 20a Abs. 2 StPO) trifft eine abweichende Anordnung.
-(2) Das Bundesamt kann aus Zweckmäßigkeitsgründen andere Sicherheitsbehörden und -dienst-stellen mit der Durchführung einzelner Ermittlungen beauftragen. Auch kann es anordnen, dass ihm die beauftragte Stelle direkt über den Fortgang einer Angelegenheit laufend oder zu bestimmten Zeitpunkten zu berichten hat.
+§ 6. (1) Unbeschadet der Meldepflicht nach § 5 haben die Sicherheitsbehörden oder Sicherheitsdienststellen unaufschiebbare Ermittlungshandlungen, etwa zur Verhinderung eines drohenden Beweismittelverlustes, selbständig vorzunehmen, es sei denn das Bundesamt oder die WKStA (§ 20a Abs. 2 StPO) trifft eine abweichende Anordnung.
+(2) Das Bundesamt kann aus Zweckmäßigkeitsgründen andere Sicherheitsbehörden und dienst-stellen mit der Durchführung einzelner Ermittlungen beauftragen. Auch kann es anordnen, dass ihm die beauftragte Stelle direkt über den Fortgang einer Angelegenheit laufend oder zu bestimmten Zeitpunkten zu berichten hat.
 (3) Das Bundesamt kann die Durchführung von Ermittlungen an andere zuständige Sicherheitsbehörden und –dienststellen übertragen, wenn ein besonderes öffentliches Interesse wegen der Bedeutung der Straftat oder der Person, gegen die ermittelt wird, nicht besteht. Von der Übertragung ist die zuständige Staatsanwaltschaft zu verständigen.
 
 ## § 7
