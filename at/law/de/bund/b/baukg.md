@@ -91,13 +91,13 @@ Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie in Art. II des 
 (4) Stellt der Baustellenkoordinator bei Besichtigungen der Baustelle Gefahren für Sicherheit und Gesundheit der Arbeitnehmer fest, hat er unverzüglich den Bauherrn oder den Projektleiter sowie die Arbeitgeber und die allenfalls auf der Baustelle tätigen Selbständigen zu informieren. Der Baustellenkoordinator hat das Recht, sich an das Arbeitsinspektorat zu wenden, wenn er der Auffassung ist, daß die getroffenen Maßnahmen und bereitgestellten Mittel nicht ausreichen, um die Sicherheit und den Gesundheitsschutz am Arbeitsplatz sicherzustellen, nachdem er erfolglos eine Beseitigung dieser Mißstände verlangt hat.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR12116328","since":"1999-07-01"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40130052","since":"2012-04-01","amended_by":"BGBl. I Nr. 51/2011"} -->
 
 **Vorankündigung**
 § 6. (1) Der Bauherr hat eine Vorankündigung zu erstellen für Baustellen, bei denen voraussichtlich
 - 1. die Dauer der Arbeiten mehr als 30 Arbeitstage beträgt und auf denen mehr als 20 Arbeitnehmer gleichzeitig beschäftigt werden, oder
 - 2. deren Umfang 500 Personentage übersteigt.
-(2) Die Vorankündigung ist spätestens zwei Wochen vor Beginn der Arbeiten an das zuständige Arbeitsinspektorat zu übermitteln. In Katastrophenfällen, bei unaufschiebbaren oder bei kurzfristig zu erledigenden Arbeiten, ist die Vorankündigung spätestens am Tag des Arbeitsbeginnes zu übermitteln.
+(2) Die Vorankündigung ist spätestens zwei Wochen vor Beginn der Arbeiten an das zuständige Arbeitsinspektorat zu übermitteln. In Katastrophenfällen, bei unaufschiebbaren oder bei kurzfristig zu erledigenden Arbeiten, ist die Vorankündigung spätestens am Tag des Arbeitsbeginnes zu übermitteln. Zum Zweck der Kontrolle von Baustellen ist die Vorankündigung auch an die Bauarbeiter-Urlaubs- und Abfertigungskasse (§ 14 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972) zu übermitteln. Die Vorankündigung an das Arbeitsinspektorat und an die Bauarbeiter-Urlaubs- und Abfertigungskasse kann auch elektronisch mittels Webanwendung vorgenommen werden.
 (3) Die Vorankündigung ist sichtbar auf der Baustelle auszuhängen.
 (4) Die Vorankündigung muß beinhalten:
 - 1. das Datum der Erstellung,
