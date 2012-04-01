@@ -13,10 +13,10 @@ language_status: "official"
 # Bausparkassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40068127","since":"2005-09-01","amended_by":"BGBl. I Nr. 103/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40137551","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 **Begriffsbestimmungen**
-§ 1. (1) Bausparkassen sind Kreditinstitute, die auf Grund einer Konzession nach dem Bankwesengesetz (BWG) berechtigt sind, Einlagen von Bausparern (Bauspareinlagen) entgegenzunehmen und aus den angesammelten Beträgen den Bausparern für wohnungswirtschaftliche Maßnahmen und für Maßnahmen der Bildung und Pflege Gelddarlehen (Bauspardarlehen) zu gewähren (Bauspargeschäft). Das Bauspargeschäft darf nur von Bausparkassen betrieben werden.
+§ 1. (1) Bausparkassen sind Kreditinstitute, die auf Grund einer Konzession nach dem Bankwesengesetz (BWG) berechtigt sind, Einlagen von Bausparern (Bauspareinlagen) entgegenzunehmen und aus den angesammelten Beträgen den Bausparern für wohnungswirtschaftliche Maßnahmen und für Maßnahmen der Bildung und Pflege Gelddarlehen (Bauspardarlehen) zu gewähren (Bauspargeschäft). Das Bauspargeschäft darf nur von Bausparkassen betrieben werden. Bausparkassen sind auch zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend ihrem Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, berechtigt.
 (2) Bausparer ist, wer mit einer Bausparkasse einen Vertrag schließt, durch den er nach Leistung von Bauspareinlagen einen Rechtsanspruch auf Gewährung eines Bauspardarlehens erwirbt (Bausparvertrag). Zuteilung ist die Bereitstellung der Vertragssumme (Bausparguthaben und Bauspardarlehen) durch die Bausparkasse.
 (3) Wohnungswirtschaftliche Maßnahmen im Sinne dieses Gesetzes sind:
 - 1. die Errichtung, Beschaffung, Erhaltung und Verbesserung von überwiegend zu Wohnzwecken bestimmten Gebäuden und Wohnungen.
@@ -25,12 +25,13 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 - 3. der Erwerb von Baugründen für die in Z 1 oder 2 genannten Zwecke,
 - 4. die Ablöse von Verpflichtungen, die für unter Z 1 bis 3 genannte Zwecke eingegangen worden sind,
 - 5. die Auszahlung weichender Erben, insoweit damit Erbansprüche auf Wohnhäuser, Eigenheime, Eigentumswohnungen oder auf einen für solche Bauten bestimmten Baugrund abgelöst werden,
-- 6. Maßnahmen zur Erschließung und zur Förderung von Wohngebieten, soweit sie im Zusammenhang mit Maßnahmen nach Z 1 bis 3 stehen.
+- 6. Maßnahmen zur Erschließung und zur Förderung von Wohngebieten,
+- 7. Gewerbliche Bauvorhaben, wenn sie in Zusammenhang mit dem Bau von Wohnungen oder in Gebieten durchgeführt werden, die dem Wohnen dienen, und wenn sie dazu bestimmt sind, zur Versorgung dieser Gebiete beizutragen.
 (4) Maßnahmen der Bildung sind Ausgaben für die Berufsausbildung und die berufliche Weiterbildung sowie die damit in unmittelbarem Zusammenhang stehenden Nebenkosten.
 (5) Maßnahmen der Pflege sind Ausgaben für die Betreuung und Hilfe sowie die medizinische Behandlung des pflegebedürftigen Bausparers oder eines pflegebedürftigen nahen Angehörigen des Bausparers, der Ersatz des durch die Pflege eines pflegebedürftigen nahen Angehörigen bedingten Verdienstentganges des Bausparers sowie die damit in unmittelbarem Zusammenhang stehenden Nebenkosten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40068128","since":"2005-09-01","amended_by":"BGBl. I Nr. 103/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40137552","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 **Geschäftsgegenstand**
 § 2. (1) Bausparkassen dürfen keine anderen als die nachstehend angeführten Bankgeschäfte betreiben:
@@ -41,8 +42,7 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
   - c) Gelddarlehen im eigenen oder fremden Namen und für Rechnung Dritter, wenn diese der Finanzierung wohnungswirtschaftlicher Maßnahmen dienen,
   - d) Gelddarlehen an Unternehmen, an denen die Bausparkasse beteiligt ist,
 - 3. das Einlagengeschäft nach § 1 Abs. 1 Z 1 BWG,
-- 4. das sonstige Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 10
-BWG;
+- 4. das Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 9 BWG, eingeschränkt auf die Ausgabe von Pfandbriefen und fundierten Bankschuldverschreibungen und das sonstige Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 10 BWG;
 - 5. die Übernahme von Bürgschaften, Garantien und sonstigen Haftungen für andere nach § 1 Abs. 1 Z 8 BWG, sofern die übernommene Verpflichtung auf Geldleistungen lautet und im Zusammenhang mit der Gewährung von Darlehen einer Bausparkasse für wohnungswirtschaftliche Maßnahmen gemäß § 1 Abs. 3 sowie für Maßnahmen der Bildung oder Pflege gemäß § 1 Abs. 4 und 5 steht;
 - 6. den Vertrieb prämienbegünstigter Zukunftsvorsorge (§ 108g Einkommensteuergesetz 1988) für Einrichtungen der Zukunftsvorsorge (§ 108h Einkommensteuergesetz 1988).
 (2) Bausparkassen dürfen eine Beteiligung an einem Unternehmen nur erwerben, wenn dadurch der Betrieb des Bauspargeschäftes gefördert wird und die Haftung der Bausparkasse aus der Beteiligung durch die Rechtsform des Unternehmens beschränkt ist.
@@ -110,13 +110,13 @@ BWG;
 § 6 Abs. 2 Z 3 KSchG ist nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40054305","since":"2004-08-01","amended_by":"BGBl. I Nr. 90/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40137553","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 **Zweckbindung und Sicherung der Bausparmittel**
 § 8. (1) Die Spar- und Tilgungszahlungen der Bausparer sind für das Bauspargeschäft, vor allem zur angemessenen Verkürzung der Wartezeit, einzusetzen. Sie bilden mit verfügbaren Eigen- und Fremdmitteln sowie mit den wartenden Bausparern gutgeschriebenen kapitalisierten Zinsen die Zuteilungsmasse. Für künftige Auszahlungsverpflichtungen müssen zu Lasten der Zuteilungsmasse notwendige Vorsorgen in einem durch die kaufmännische Sorgfaltspflicht und die besonderen bauspartechnischen Liquiditätserfordernisse gebotenen Ausmaß getroffen werden.
 (2) Von den bereits zugeteilten, aber von Bausparern noch nicht in Anspruch genommenen Mitteln (Trägheitsreserve) dürfen bis zu 60 vH zur vorübergehenden Anlage in Zwischendarlehen verwendet werden.
 (3) Die Bausparkassen dürfen Mittel zur Vorsorge gemäß Absatz 1 letzter Satz nur in folgender Weise anlegen:
-- 1. in Zwischendarlehen, deren voraussichtliche Restlaufzeiten die fristgerechte Verwendung der veranlagten Mittel zur Erfüllung künftiger Auszahlungsverpflichtungen gewährleisten;
+- 1. in Zwischendarlehen und sonstigen Gelddarlehen, deren voraussichtliche Restlaufzeiten die fristgerechte Verwendung der veranlagten Mittel zur Erfüllung künftiger Auszahlungsverpflichtungen gewährleisten;
 - 2. bei einem Kreditinstitut eines Mitgliedstaates (§ 2 Z 5 BWG);
 - 3. durch Ankauf von festverzinslichen Wertpapieren, die zum amtlichen Börsenhandel im Inland, in einem Mitgliedstaat oder zum Handel auf einem Markt zugelassen sind, der von staatlich anerkannten Stellen geregelt und überwacht wird, regelmäßig stattfindet und der Öffentlichkeit direkt oder indirekt zugänglich ist.
 (4) Soweit Bauspareinlagen die Bauspardarlehen übersteigen, sind sie im Sinne der Absätze 2 und 3 zu veranlagen. Ein aus dieser Zwischenveranlagung im Vergleich zu Bauspardarlehen erzielter Mehrertrag ist zu 70 vH einem Fonds zur bauspartechnischen Absicherung zuzuführen. Beträge, die zum Bilanzstichtag 3 vH der Bauspareinlagen übersteigen, können dem Fonds wieder entnommen werden.
