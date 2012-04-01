@@ -2567,7 +2567,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40130714","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 323","id":"NOR40137492","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2606,6 +2606,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (29) § 205a in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, tritt mit 1. Jänner 2012 in Kraft und ist erstmals für ab diesem Zeitpunkt erfolgte Abgabenherabsetzungen anwendbar, wobei vor Inkrafttreten erfolgte Entrichtungen für die Verzinsung nur für Zeiträume ab Inkrafttreten zu berücksichtigen sind.
 (30) Die §§ 3 Abs. 2 lit. b, 201 Abs. 3 und 205b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. Jänner 2012 in Kraft.
 (31) Die §§ 208 Abs. 1 lit. f, 209a Abs. 4, 282 Abs. 3, 293c und 295 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. September 2011 in Kraft.
+(32) § 118a in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 22/2012, tritt mit 1. Jänner 2013 in Kraft.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
