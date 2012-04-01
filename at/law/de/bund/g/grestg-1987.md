@@ -222,7 +222,7 @@ Die Selbstberechnungserklärung muß diese Angaben auch dann enthalten, wenn kei
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40133323","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40137481","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 **Übergangsbestimmungen und Aufhebung bisheriger Rechtsvorschriften**
 § 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
@@ -240,6 +240,7 @@ Bei Schenkungsverträgen auf den Todesfall, die teils entgeltlich und teils unen
 (2g) § 3 Abs. 1 Z 3 tritt mit Ablauf des 31. Juli 2008 außer Kraft und ist letztmalig auf Erwerbsvorgänge eines zum Nachlass gehörigen Grundstückes durch Miterben zur Teilung des Nachlasses anzuwenden, wenn der Erblasser vor dem 1. August 2008 verstorben ist.
 (2h) § 11 Abs. 2 erster Satz und § 15 Abs. 2, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft. § 11 Abs. 2 dritter Satz tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 (2i) § 3 Abs. 1 Z 8 tritt mit Ablauf des 31. Dezember 2011 außer Kraft und ist letztmalig auf Er-werbsvorgänge anzuwenden, für die die Steuerschuld vor dem 1. Jänner 2012 entsteht oder entstehen würde. § 7 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 ist erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2011 entsteht.
+(2j) § 10 Abs. 1 und 2 in der Fassung des 1. Stabilitätsgesetzes 2012, BGBl. I Nr. 22/2012, tritt mit 1. Jänner 2013 in Kraft und ist erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2012 entsteht oder entstehen würde.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
