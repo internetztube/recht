@@ -71,7 +71,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (2) Die Bestimmungen der §§ 11a, 14, 18, 19 bis 22, 32, 35a, 46b, 49, 51 bis 54a, 55a bis 55c, 61, 62, 64, 91a, 113 und 113a Abs. 8 und 9 des Kriegsopferversorgungsgesetzes 1957 sind sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12092768","since":"1980-07-01","amended_by":"BGBl. Nr. 225/1980"} -->
+<!-- {"label":"§ 3","id":"NOR40136924","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
 
 **Anmeldung und Verfahren.**
 § 3. (1) Der Antrag auf Ausstellung einer Amtsbescheinigung oder eines Opferausweises sowie auf orthopädische Versorgung (§ 32 KOVG 1957) und Sterbegeld (§ 12a) ist bei der nach dem Wohnsitz des Antragstellers örtlich zuständigen Bezirksverwaltungsbehörde einzubringen. Von Personen, die ihren dauernden Aufenthalt im Ausland haben, ist der Antrag bei der österreichischen Vertretungsbehörde, in deren Bereich der Antragsteller seinen Aufenthalt hat, oder beim Amt der Wiener Landesregierung einzubringen. Der Antragsteller hat die Voraussetzungen nach § 1 nachzuweisen.
@@ -79,7 +79,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 (3) Zugleich mit dem Antrag auf Ausstellung einer Amtsbescheinigung oder eines Opferausweises können auch andere Ansprüche nach diesem Bundesgesetz geltend gemacht werden, soweit die Entscheidung über diese Ansprüche dem Landeshauptmann zusteht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40016482","since":"2002-03-01","amended_by":"BGBl. I Nr. 12/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40136925","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
 
 **Amtsbescheinigung und Opferausweis.**
 § 4. (1) Wird dem Antrag (§ 3) auf Anerkennung der Anspruchsberechtigung nach § 1 Abs. 1, Abs. 2 lit. c oder Abs. 3 lit. a oder b stattgegeben, so hat der Landeshauptmann eine „Amtsbescheinigung“ auszustellen; in der Amtsbescheinigung sind die Gesetzesstellen, auf die sich die Anspruchsberechtigung (§ 1) gründet, zu vermerken.
@@ -246,14 +246,14 @@ ab 1.1.2015: 1 553,60 €)
 (5) Zur Wertsicherung der Renten kann Beziehern von Versorgungsleistungen nach diesem Bundesgesetz ohne Anspruch auf eine einkommensabhängige Leistung ein Wertausgleich entsprechend der Bestimmung des § 299a des Allgemeinen Sozialversicherungsgesetzes gewährt werden.
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"NOR12105770","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 11b","id":"NOR40136926","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
 
 **Pfändung, Verpfändung und Abtretung von Versorgungsleistungen**
 § 11b. (1) Inwieweit Leistungsansprüche nach diesem Bundesgesetz pfändbar sind, wird durch die Exekutionsordnung, RGBl. Nr. 79/1896, geregelt.
 (2) Mit Zustimmung des Landeshauptmannes, der vorher die Rentenkommission zu hören hat, kann der Versorgungsberechtigte beim Vorliegen berücksichtigungswürdiger Gründe seine Versorgungsgebühren ganz oder zum Teil abtreten oder verpfänden. Die Zustimmung gilt als erteilt, wenn der Landeshauptmann binnen drei Monaten nicht abschlägig entschieden hat und dem Abtretungsbegehren entsprochen wurde.
 
 ## § 11c
-<!-- {"label":"§ 11c","id":"NOR40065061","since":"2005-01-01","amended_by":"BGBl. I Nr. 48/2005"} -->
+<!-- {"label":"§ 11c","id":"NOR40136927","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
 
 **Rentenkommissionen.**
 § 11c. (1) Über Anträge auf Zuerkennung von Renten gemäß § 11 entscheidet der Landeshauptmann nach Anhören einer beim Amt der Landesregierung gebildeten Rentenkommission.
@@ -374,7 +374,7 @@ ab 1.1.2026: 732,30 €)
 (4) Von der Entschädigung sind Personen ausgeschlossen, die für die erlittene Haft einen Anspruch auf Entschädigung gegenüber einem anderen Staat haben.
 
 ## § 13d
-<!-- {"label":"§ 13d","id":"NOR12092785","since":"1970-01-01","amended_by":"BGBl. Nr. 205/1969"} -->
+<!-- {"label":"§ 13d","id":"NOR40136928","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
 
 § 13d. (1) Ansprüche nach den §§ 13a und 13b sind bei der örtlich zuständigen Bezirksverwaltungsbehörde geltend zu machen; soweit im Abs. 4 nicht anderes bestimmt ist, gelten die Bestimmungen des § 3 Abs. 2.
 (2) Ansprüche nach § 13c sowie von im Ausland wohnhaften österreichischen Staatsbürgern sind bei der österreichischen Vertretungsbehörde, in deren Bereich die Anspruchswerber ihren Wohnsitz (Aufenthalt) haben oder beim Amt der Wiener Landesregierung geltend zu machen. Die Anspruchswerber haben alle verfügbaren Nachweise für die Anspruchsberechtigung dem Antrag anzuschließen, in Ermangelung dieser Nachweise die für die Feststellung der Anspruchsberechtigung maßgeblichen Tatsachen bekanntzugeben und die in Betracht kommenden Beweismittel anzubieten.
@@ -428,7 +428,7 @@ ab 1.1.2026: 732,30 €)
 (3) Auf Verfahren, betreffend Ansprüche nach den §§ 14, 14a bis c sind die Bestimmungen des § 13d sinngemäß anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40067007","since":"2005-07-01","amended_by":"BGBl. I Nr. 86/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40136929","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
 
 **Erlöschen und Verwirkung der Anspruchsberechtigung.**
 § 15. (1) Eine zuerkannte Anspruchsberechtigung erlischt
@@ -447,7 +447,7 @@ ab 1.1.2026: 732,30 €)
 Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bestimmung des § 11 Abs. 5 gewährt.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12092793","since":"1984-06-01","amended_by":"BGBl. Nr. 212/1984"} -->
+<!-- {"label":"§ 15a","id":"NOR40136930","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
 
 **Härteausgleich**
 § 15a. (1) Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für soziale Verwaltung nach Anhören der Opferfürsorgekommission (§ 17) einen Ausgleich gewähren.
@@ -463,7 +463,7 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (3) Die Verpflichtung zur Erlassung von Bescheiden über die Neubemessung von Versorgungsleistungen als Folge von Änderungen dieses Bundesgesetzes oder über die Anpassung von Versorgungsleistungen gemäß § 11a oder über die Neubemessung von Versorgungsleistungen infolge von gesetzlichen Änderungen bei Pensionen, Renten oder sonstigen Bezügen oder einer Pensions- oder Rentenanpassung oder der Anpassung von Einkommensbeträgen oder der Änderung der Bewertungssätze besteht nur, wenn dies der Versorgungsberechtigte innerhalb einer Frist von zwei Monaten nach der Auszahlung der geänderten Rente beantragt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12092795","since":"1983-01-01","amended_by":"BGBl. Nr. 650/1982"} -->
+<!-- {"label":"§ 17","id":"NOR40136931","since":"2012-04-01","amended_by":"BGBl. I Nr. 18/2012"} -->
 
 **Opferfürsorgekommission.**
 § 17. (1) Beim Bundesministerium für soziale Verwaltung wird eine Opferfürsorgekommission gebildet. Die Mitglieder dieser Kommission und die erforderlichen Stellvertreter werden von der Bundesregierung bestellt. Die Opferfürsorgekommission hat die Aufgabe, den Bundesminister für soziale Verwaltung in Angelegenheiten der Durchführung dieses Bundesgesetzes zu beraten. Sie ist bei Entscheidungen des Bundesministers für soziale Verwaltung über Berufungen gegen Bescheide des Landeshauptmannes in Rentenangelegenheiten und bei der Vergabe von Mitteln aus der Sonderfürsorge in Notstandsfällen zu hören.
@@ -531,7 +531,7 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40095235","since":"2008-01-01","amended_by":"BGBl. I Nr. 16/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40136932","since":"2012-04-01"} -->
 
 § 18. (1) Das Opferfürsorgegesetz vom 17. Juli 1945, St. G. Bl. Nr. 90, und seine Durchführungsverordnung vom 31. Oktober 1945, B. G. Bl. Nr. 34/46, treten mit dem Tage des Wirksamkeitsbeginnes dieses Bundesgesetzes insoweit außer Kraft, als sie Angelegenheiten regeln, die in die Zuständigkeit des Bundes fallen.
 (2) Auf Verwaltungsgebieten, die in die Zuständigkeit der Länder fallen, obliegt der Landesgesetzgebung die Erlassung von Bestimmungen über die Behandlung der Opfer des Kampfes um ein freies, demokratisches Österreich und die Opfer der politischen Verfolgung.
@@ -548,7 +548,12 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (13) Beziehern von rechtskräftig zuerkannten Beihilfen gemäß § 11 Abs. 7 des Opferfürsorgegesetzes in der bis zum In-Kraft-Treten des BGBl. I Nr. 86/2005 geltenden Fassung ist amtswegig Hinterbliebenenrente im Sinne des § 11 Abs. 6 zu gewähren. Anträge auf Beihilfe, über die bis zum In-Kraft-Treten des BGBl. I Nr. 86/2005 nicht rechtskräftig entschieden wurde, gelten ab diesem Zeitpunkt als Anträge auf Hinterbliebenenrente gemäß § 11 Abs. 6. Werden Anträge auf Zuerkennung von Rentenleistungen auf Grund der Änderung des § 11 Abs. 6 mit BGBl. I Nr. 86/2005 innerhalb eines Jahres ab In-Kraft-Treten des BGBl. I Nr. 86/2005 eingebracht, sind die Leistungen vom Zeitpunkt des Zutreffens der Voraussetzungen, frühestens jedoch ab diesem Zeitpunkt des In-Kraft-Tretens zuzuerkennen.
 (14) Werden Anträge auf Zuerkennung von Opferrente auf Grund der Änderung des Kriegsopferversorgungsgesetzes 1957 durch das Bundesgesetz BGBl. I Nr. 16/2008 innerhalb eines Jahres ab Inkrafttreten des Bundesgesetzes BGBl. I Nr. 16/2008 eingebracht, ist die Leistung bei Zutreffen der Voraussetzungen ab diesem Zeitpunkt des Inkrafttretens zuzuerkennen.
 (15) In Verfahren, in denen der Antrag auf Gewährung von Opferrente vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 16/2008 eingebracht wurde und das Verfahren noch nicht rechtskräftig abgeschlossen ist, ist die Opferrente auf Grund der Änderung des Kriegsopferversorgungsgesetzes 1957 durch das Bundesgesetz BGBl. I Nr. 16/2008 bei Zutreffen der Voraussetzungen ab diesem Zeitpunkt des Inkrafttretens zuzuerkennen.
-(16) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Soziales und Konsumentenschutz und die beteiligten Bundesminister betraut.
+(16) Beim Amt einer Landesregierung mit 1. April 2012 anhängige Verfahren sind vom Landeshauptmann nach der bisherigen Rechtslage zu Ende zu führen. Dies betrifft sowohl antragsgebundene als auch von Amts wegen vor dem 1. April 2012 einzuleitende Verfahren.
+(17) Soweit in anderen Bundesgesetzen auf den Landeshauptmann oder auf ein Amt der Landesregierung im Zusammenhang mit dem Opferfürsorgegesetz Bezug genommen wird, gilt dies als Bezugnahme auf das Bundesamt für Soziales und Behindertenwesen.
+(18) Die Ämter der Landesregierungen sind verpflichtet, dem Bundesamt für Soziales und Behindertenwesen sämtliche für die Übernahme und Verarbeitung der zum oder nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 18/2012 voraussichtlich zahlungsrelevanten Opferfürsorgefälle erforderlichen Daten und Aktenunterlagen zeitgerecht zu übermitteln. Die BRZ GmbH hat bei dieser Übergabe und Verarbeitung entsprechend mitzuwirken.
+(19) Die Ämter der Landesregierungen haben auf Anfrage dem Bundesamt für Soziales und Behindertenwesen die nötigen Auskünfte aus den bei den Ländern verbliebenen Akten zu erteilen und ihm die vorhandenen Daten und Unterlagen zu übermitteln.
+(20) Organisatorische und personelle Maßnahmen sowie Durchführungsmaßnahmen, die für die Vollziehung der neuen Bestimmungen erforderlich sind, können bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 18/2012 folgenden Tag an gesetzt werden.
+(21) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Soziales und Konsumentenschutz und die beteiligten Bundesminister betraut.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40136933","since":"2012-03-28","amended_by":"BGBl. I Nr. 18/2012"} -->
