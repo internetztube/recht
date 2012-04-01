@@ -13,7 +13,7 @@ language_status: "official"
 # Nationalrats-Wahlordnung 1992
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12013898","since":"1993-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40136991","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **I. HAUPTSTÜCK**
 **Wahlausschreibung, Einteilung des Bundesgebietes für Zwecke der Wahl, Wahlbehörden**
@@ -21,7 +21,7 @@ language_status: "official"
 **Mitgliederzahl, Wahlausschreibung, Wahlkreise**
 **Mitgliederzahl, Wahlausschreibung, Wahltag, Stichtag**
 § 1. (1) Der Nationalrat besteht aus 183 Mitgliedern, die nach den Bestimmungen dieses Bundesgesetzes gewählt werden.
-(2) Die Wahl ist von der Bundesregierung durch Verordnung im Bundesgesetzblatt auszuschreiben. Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates auf einen Sonntag oder einen anderen öffentlichen Ruhetag festzusetzen ist. Die Verordnung hat weiters den Tag zu bestimmen, der als Stichtag gilt. Dieser darf jedoch nicht vor dem Tag der Wahlausschreibung liegen. Nach dem Stichtag bestimmen sich die in den §§ 13, 14, 16 und 25 dieses Bundesgesetzes festgesetzten Fristen sowie die Voraussetzungen des Wahlrechts (§ 21 Abs. 1) und der Wählbarkeit (§ 41).
+(2) Die Wahl ist von der Bundesregierung durch Verordnung im Bundesgesetzblatt auszuschreiben. Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates auf einen Sonntag oder einen gesetzlichen Feiertag festzusetzen ist. Die Verordnung hat weiters den Tag zu bestimmen, der als Stichtag gilt. Dieser darf jedoch nicht vor dem Tag der Wahlausschreibung liegen. Nach dem Stichtag bestimmen sich die in den §§ 13, 14, 16 und 25 dieses Bundesgesetzes festgesetzten Fristen sowie die Voraussetzungen des Wahlrechts (§ 21 Abs. 1) und der Wählbarkeit (§ 41).
 (3) Die Verordnung der Bundesregierung über die Wahlausschreibung ist auch in allen Gemeinden durch öffentlichen Anschlag bekanntzumachen.
 
 ## § 2
@@ -220,7 +220,7 @@ language_status: "official"
 (3) Außer in den Fällen der Abs. 1 und 2 sowie der §§ 15 Abs. 2, 42 Abs. 1 und 113 kann der Wahlleiter unaufschiebbare Amtshandlungen vornehmen, zu deren Vornahme ihn die Wahlbehörde ausdrücklich ermächtigt hat.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12013916","since":"1993-05-01"} -->
+<!-- {"label":"§ 19","id":"NOR40136992","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Änderung in der Zusammensetzung der Wahlbehörden, Amtsdauer**
 § 19. (1) Übt ein Beisitzer oder Ersatzbeisitzer sein Mandat in der Wahlbehörde aus irgendeinem Grund, ausgenommen die vorübergehende Verhinderung, nicht aus, so hat die Partei, die den Vorschlag auf seine Entsendung erstattet hat, einen neuen Vorschlag für die Besetzung des freigewordenen Mandates zu erstatten.
@@ -228,7 +228,7 @@ language_status: "official"
 (3) Hat eine Partei, auf deren Antrag Beisitzer und Ersatzbeisitzer in eine Wahlbehörde berufen wurden, in einem Landeswahlkreis keinen Landeswahlvorschlag eingebracht (§ 42) oder wurde ihr Landeswahlvorschlag nicht veröffentlicht (§ 49), so verlieren diese Beisitzer und Ersatzbeisitzer in der betreffenden Landeswahlbehörde sowie in allen ihr nachgeordneten Wahlbehörden ihre Mandate, in der Bundeswahlbehörde jedoch nur dann, wenn die Partei in keinem Landeswahlkreis einen Landeswahlvorschlag eingebracht hat oder von ihr in keinem Landeswahlkreis ein Landeswahlvorschlag veröffentlicht wurde. In diesem Fall sind alle Mandate der Beisitzer und der Ersatzbeisitzer nach den Vorschriften des § 15 Abs. 3 auf die wahlwerbenden Parteien, gleichgültig, ob sie bisher in der Wahlbehörde vertreten waren oder nicht, neu aufzuteilen.
 (4) Entspricht die Zusammensetzung einer Wahlbehörde nach der Wahl des Nationalrates nicht mehr den Vorschriften des § 15 Abs. 3, so sind die der neuen Parteienstärke entsprechenden Änderungen durchzuführen.
 (5) Bei den Änderungen nach den Abs. 1 bis 4 sind die Bestimmungen des § 14 Abs. 1 bis 3, 5 und 6 sowie die §§ 15 und 16 sinngemäß anzuwenden, bei Änderungen nach Abs. 4 jedoch mit der Maßgabe, daß der vorgesehene Fristenlauf mit dem dreißigsten Tag nach dem Wahltag beginnt.
-(6) Die vor jeder Wahl gebildeten und nach Abs. 1 bis 5 allenfalls geänderten Wahlbehörden bleiben bis zur Konstituierung der Wahlbehörden anläßlich der nächsten Wahl im Amt.
+(6) Die vor jeder Wahl gebildeten und nach Abs. 1 bis 5 allenfalls geänderten Wahlbehörden bleiben bis zur Konstituierung der Wahlbehörden anlässlich der nächsten Wahl im Amt, es sei denn, die nachträgliche Bildung einer Wahlbehörde gemäß § 14 Abs. 4 ist unabweislich geworden. In einem solchen Fall sind die Vorschläge für die Beisitzer und Ersatzbeisitzer der neu zu bildenden Wahlbehörden spätestens am zehnten Tag nach Eintritt der Gebietsänderung einzubringen. Spätestens am 20. Tag nach diesem Zeitpunkt sind Beisitzer und Ersatzbeisitzer zu berufen. Spätestens am 30. Tag nach diesem Zeitpunkt hat die konstituierende Sitzung der betroffenen Wahlbehörde (§ 16) stattzufinden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40116249","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
@@ -303,11 +303,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40129346","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40136993","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Auflegung des Wählerverzeichnisses**
 § 25. (1) Am einundzwanzigsten Tag nach dem Stichtag ist das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch einen Zeitraum von zehn Tagen zur öffentlichen Einsicht aufzulegen. In Gemeinden, in denen Kundmachungen gemäß § 26 angeschlagen werden, kann der Einsichtszeitraum auf eine Woche verkürzt werden. In diesen Fällen beginnt der Einsichtszeitraum am vierundzwanzigsten Tag nach dem Stichtag. In Wien ist in jedem Gemeindebezirk mindestens eine Auflegungsstelle einzurichten.
-(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die – ausgenommen an Sonntagen und an Feiertagen – nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 28 und 33 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, dass die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird. An Sonntagen und an Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
+(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die – ausgenommen an Sonntagen und an gesetzlichen Feiertagen – nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Einsprüche gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 28 und 33 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, dass die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird. An Sonntagen und an Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
 (3) Innerhalb des Einsichtszeitraums kann jedermann in das Wählerverzeichnis Einsicht nehmen oder Vervielfältigungen herstellen.
 (4) Vom ersten Tag der Auflegung an dürfen Änderungen in den Wählerverzeichnissen nur mehr auf Grund des Einspruchs- und Berufungsverfahrens vorgenommen werden. Ausgenommen hiervon sind Streichungen nach § 24 Abs. 4, die Beseitigung von offenbaren Unrichtigkeiten in den Eintragungen von Wahlberechtigten sowie die Behebung von Formgebrechen, insbesondere die Berichtigung von Schreibfehlern oder EDV-Fehlern.
 (5) Der Gemeindewahlleiter hat Wahlbeobachtern (§ 20a Abs. 1) auch nach Ende des Einsichtszeitraumes zu den Amtsstunden Einsicht in die Wählerverzeichnisse sowie in Akten über Einsprüche (§ 28) und Berufungen (§ 32) zu gewähren.
@@ -536,10 +536,10 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 51. Wird ein Landeswahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 43 Abs. 4) zurückzuerstatten.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40129356","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 52","id":"NOR40136996","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **IV. HAUPTSTÜCK**
-Abstimmungsverfahren
+**Abstimmungsverfahren**
 **1. Abschnitt**
 **Wahlort und Wahlzeit**
 **Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden, in Wien des Magistrates**
@@ -547,7 +547,7 @@ Abstimmungsverfahren
 (2) Außerhalb Wiens bestimmen die Gemeindewahlbehörden, ob eine Gemeinde gemäß § 53 in Wahlsprengel einzuteilen ist. Die Gemeindewahlbehörden, in Wien der Magistrat, setzen die Wahlsprengel fest und bestimmen nach Maßgabe der folgenden Vorschriften auch die zugehörigen Wahllokale, die im § 58 Abs. 1 vorgesehenen Verbotszonen und die Wahlzeit. Das Ende der Wahlzeit darf nicht später als auf 17.00 Uhr festgelegt werden. Die Wahlsprengel, Wahllokale, Verbotszonen und die Wahlzeit sind spätestens am einundzwanzigsten Tag vor dem Wahltag festzusetzen.
 (3) Die getroffenen Verfügungen sind von der Gemeinde unverzüglich ortsüblich, jedenfalls aber auch durch Anschlag am Gebäude des Wahllokals kundzumachen. In der Kundmachung ist auch an das im § 58 ausgesprochene Verbot der Wahlwerbung, der Ansammlungen und des Waffentragens zu erinnern und darauf hinzuweisen, dass Übertretungen dieser Verbote bestraft werden.
 (4) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wie viele besondere Wahlbehörden gemäß § 73 eingerichtet werden. Diese Verfügung ist ortsüblich kundzumachen.
-(5) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte Wähler sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
+(5) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Gemeindebezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte Wähler sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
 (6) Die von der Gemeindewahlbehörde getroffenen Verfügungen, insbesondere jene, die die Orte der Wahllokale und die Wahlzeit betreffen, sind unverzüglich im Weg der Bezirkswahlbehörden an die Landeswahlbehörden weiterzuleiten. Spätestens am dreizehnten Tag vor der Wahl haben die Länder die so gesammelten Daten der Bundeswahlbehörde auf elektronischem Weg zu übermitteln.
 (7) Die Bundeswahlbehörde hat die ihr gemäß Abs. 6 übermittelten Daten spätestens am neunten Tag vor der Wahl in einer elektronischen Datei zusammen zu fassen und dem Bundesministerium für europäische und internationale Angelegenheiten zur Weiterleitung an die im Bereich der OSZE für die Durchführung der Wahlbeobachtung zuständige Stelle zu übermitteln.
 
@@ -621,11 +621,11 @@ Abstimmungsverfahren
 (5) Am Wahltag sowie am Tag vor der Wahl hat die Bezirkswahlbehörde jeweils von 8.00 bis 17.00 Uhr für die Entgegennahme von Wahlkarten aus dem eigenen Stimmbezirk, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, Sorge zu tragen. Vor der Entgegennahme einer Wahlkarte hat sie zu überprüfen, ob es sich bei dieser um eine Wahlkarte des eigenen Stimmbezirks handelt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40116259","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 61","id":"NOR40136997","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **2. Abschnitt**
 **Wahlzeugen**
-§ 61. (1) Zu jeder örtlichen Wahlbehörde und in jede besondere Wahlbehörde können von jeder Partei, deren Landeswahlvorschlag veröffentlicht wurde, zwei wahlberechtigte Wahlzeugen entsendet werden. Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den zustellungsbevollmächtigten Vertreter der Partei oder einer von diesem bevollmächtigten Person schriftlich namhaft zu machen; jeder Wahlzeuge erhält vom Gemeindewahlleiter, in Wien vom Leiter der Bezirkswahlbehörde, einen Eintrittschein, der ihn zum Eintritt in das Wahllokal ermächtigt und beim Betreten des Wahllokals der Wahlbehörde vorzuweisen ist.
+§ 61. (1) Zu jeder örtlichen Wahlbehörde und in jede besondere Wahlbehörde können von jeder Partei, deren Landeswahlvorschlag veröffentlicht wurde, zwei wahlberechtigte Wahlzeugen entsendet werden. Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den zustellungsbevollmächtigten Vertreter der Partei oder einer von diesem bevollmächtigten Person schriftlich namhaft zu machen; jeder Wahlzeuge erhält vom Gemeindewahlleiter, in Wien vom Bezirkswahlleiter, einen Eintrittschein, der ihn zum Eintritt in das Wahllokal ermächtigt und beim Betreten des Wahllokals der Wahlbehörde vorzuweisen ist.
 (2) Die Wahlzeugen haben lediglich als Vertrauensleute der wahlwerbenden Partei zu fungieren; ein weiterer Einfluß auf den Gang der Wahlhandlung steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Verschwiegenheit über ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen auferlegt.
 
 ## § 62
@@ -1200,11 +1200,11 @@ Abstimmungsverfahren
 (2) Bei der Wiederholung des Wahlverfahrens sind die Wahlbehörden an die tatsächlichen Feststellungen und an die Rechtsanschauung gebunden, von denen der Verfassungsgerichtshof bei seinem Erkenntnis ausgegangen ist (§ 70 Abs. 4 des Verfassungsgerichtshofgesetzes 1953).
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR12014013","since":"1993-05-01"} -->
+<!-- {"label":"§ 116","id":"NOR40136998","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Ausschreibung der Wiederholungswahl**
 § 116. (1) Ist das Abstimmungsverfahren einer Nationalratswahl ganz oder teilweise zu wiederholen, so hat die Bundesregierung die Wiederholungswahl unverzüglich durch Verordnung auszuschreiben.
-(2) Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates auf einen Sonntag oder anderen öffentlichen Ruhetag festzusetzen ist. Ein Stichtag ist nur dann zu bestimmen, wenn auf Grund der Aufhebung des Wahlverfahrens bei der Wiederholungswahl die Wahlbehörden neu zu bestellen oder die Wählerverzeichnisse neu anzulegen oder aufzulegen sind. Ist dies nicht der Fall, so hat als Stichtag für die Wiederholungswahl der Stichtag der aufgehobenen Wahl zu gelten. In der Verordnung ist auch festzustellen, in welchen Wahlkreisen das Abstimmungsverfahren durchzuführen ist.
+(2) Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates auf einen Sonntag oder einen gesetzlichen Feiertag festzusetzen ist. Ein Stichtag ist nur dann zu bestimmen, wenn auf Grund der Aufhebung des Wahlverfahrens bei der Wiederholungswahl die Wahlbehörden neu zu bestellen oder die Wählerverzeichnisse neu anzulegen oder aufzulegen sind. Ist dies nicht der Fall, so hat als Stichtag für die Wiederholungswahl der Stichtag der aufgehobenen Wahl zu gelten. In der Verordnung ist auch festzustellen, in welchen Wahlkreisen das Abstimmungsverfahren durchzuführen ist.
 (3) Ist das Abstimmungsverfahren nicht in allen Wahlkreisen zu wiederholen, so können Wahlkartenwähler dennoch im gesamten Bundesgebiet und nach Maßgabe der Bestimmungen des § 60 im Ausland ihr Wahlrecht mittels Wahlkarte ausüben.
 
 ## § 117
@@ -1251,19 +1251,19 @@ Abstimmungsverfahren
 (3) Die Ermittlung der Wahlkartenstimmen darf erst dann vorgenommen werden, wenn anzunehmen ist, daß weitere Wahlkuverts von Wahlkartenwählern (§ 120 Abs. 2, 3, 5 und 6) nicht mehr einlangen werden.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR12014019","since":"1993-05-01"} -->
+<!-- {"label":"§ 122","id":"NOR40136999","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **VIII. HAUPTSTÜCK**
 **Schlußbestimmungen**
 **Schriftliche Anbringen und Sofortmeldungen**
-§ 122. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, fernschriftlich, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
+§ 122. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
 (2) Gleiches gilt für Sofortmeldungen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40129372","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 123","id":"NOR40137000","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Fristen**
-§ 123. (1) Der Beginn und Lauf einer in diesem Bundesgesetz vorgesehenen Frist wird durch Sonntage oder andere öffentliche Ruhetage nicht behindert. Das gleiche gilt für Samstage und den Karfreitag. Fällt das Ende einer Frist auf einen Samstag, auf einen Sonntag oder einen anderen öffentlichen Ruhetag, so haben die mit dem Wahlverfahren befaßten Behörden entsprechend vorzusorgen, daß ihnen die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen könnten.
+§ 123. (1) Der Beginn und Lauf einer in diesem Bundesgesetz vorgesehenen Frist wird durch Sonntage oder gesetzliche Feiertage nicht behindert. Das gleiche gilt für Samstage und den Karfreitag. Fällt das Ende einer Frist auf einen Samstag, auf einen Sonntag oder einen gesetzlichen Feiertag, so haben die mit dem Wahlverfahren befaßten Behörden entsprechend vorzusorgen, daß ihnen die befristeten Handlungen auch an diesen Tagen zur Kenntnis gelangen könnten.
 (2) Die Tage des Postlaufes werden in die Frist eingerechnet.
 
 ## § 124
@@ -1286,9 +1286,9 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 125. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40129374","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 126","id":"NOR40137001","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
-**Weibliche Formen der Funktionsbezeichnungen**
+**Weibliche Form der Funktionsbezeichnungen**
 § 126. Wenn Funktionen nach diesem Bundesgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
 
 ## § 128
@@ -1298,8 +1298,9 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40129378","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 129","id":"NOR40137002","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
+**Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
 (1a) § 24 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (1b) Die §§ 28 Abs. 4, 43 Abs. 4, 58 Abs. 3, 62 Abs. 3, 64 Abs. 2, 66 Abs. 4 und 77 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
@@ -1307,9 +1308,12 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (1d) Die §§ 2 Abs. 2, 4 Abs. 2 und 3, 5, 12 Abs. 2, 15 Abs. 2 und 3, 20a samt Überschrift, 21 Abs. 1, 25 Abs. 4 und 5, 26 Abs. 1, 38 Abs. 1, 39, 40 Abs. 1 und 3, 41, 42 Abs. 3, 45 samt Überschrift, 46 Abs. 3, 49 Abs. 6, 52 Abs. 2, 6 und 7, 54, 56 Abs. 1, 59, 60 samt Überschrift, 61 Abs. 1, 65 samt Überschrift, 66 Abs. 3, 67 Abs. 3, 68 samt Überschrift, 69 Abs. 1, 71 samt Überschrift, 72 Abs. 1, 73, 76 Abs. 3, 77 Abs. 1, 78 Abs. 1, 79 Abs. 3, 84, 85, 86 Abs. 2, 87 Abs. 2, 90, 94 Abs. 2, 95, 96, 98 Abs. 2 und 5, 99 Abs. 2 und 5, 102 Abs. 2, 103 Abs. 2 und 5, 104, 106, 108 Abs. 5, 111 Abs. 2 und 4, 114 Abs. 1, 118 Abs. 2 und 4, 119 samt Überschrift, 124 Abs. 2 und 3, 125, 128 samt Überschrift, 129 Abs. 2 sowie die Anlage 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2007 treten mit 1. Juli 2007 in Kraft.
 (1e) Die §§ 10 Abs. 3, 11 Abs. 3, 12 Abs. 4, 15 Abs. 3, 17 Abs. 1, 20 Abs. 2, 25 Abs. 1 und 2, 26 Abs. 1, 36 Abs. 3, 39 Abs. 2 bis 4, 42 Abs. 3, 43 Abs. 1 Z 2 und 3, 52 Abs. 3 und 4, 54, 60 Abs. 2 bis 5, 61 Abs.1, 62 Abs. 2, 70 Abs. 1 und 2, 75 Abs. 1, 79 Abs. 2, 84 Abs. 1, 6 und 7, 85 Abs. 2 lit. h und Abs. 3 lit. h und i und Abs. 8, 86 Abs. 2, 87 Abs. 3, 90 Abs. 2 bis 5 und 8, 93 Abs. 3 und 4, 96 Abs. 1 Z 5 und Abs. 3, 102 Abs. 2, 105 Abs. 1, 106 Abs. 3 Z 3 und Abs. 4 und 6, 108 Abs. 4, 111 Abs. 2, 119 sowie die Anlagen 2, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2010 treten mit 1. März 2010 in Kraft. Gleichzeitig tritt § 128 außer Kraft.
 (2) Die §§ 22, 25 Abs. 2, 39, 40 Abs. 1, 41, 42 Abs. 1, 46 Abs. 2 und 3, 47, 48 Abs. 1 und 2, 49 Abs. 1 und 3, 50 Abs. 1 und 2, 52 Abs. 2, 60, 70 Abs. 3, 85 Abs. 2 lit. j und k, 85 Abs. 3 lit. i, j und k und Abs. 9, 86 Abs. 2, 88, 90, 92, 93 Abs. 1 und 3, 94 Abs. 1 und 3, 96 Abs. 1 und 2, 98 Abs. 2, 100 Abs. 2, 102 Abs. 2, 111 Abs. 1, 120 Abs. 2 und 3, 123 Abs. 2, 124 Abs. 1 und 2 sowie die Anlagen 2 und 3 Vorderseite in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 treten mit 1. Oktober 2011 in Kraft.
+(3) In der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten in Kraft:
+- 1. § 48 Abs. 1 und § 49 Abs. 1 mit 1. Oktober 2011;
+- 2. die sonstigen Bestimmungen mit 1. April 2012.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12014027","since":"1993-05-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40137003","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Anlage 1**
 | Wahlkreis | Regional-wahlkreis | Bezeichnung | umfaßt |
@@ -1341,7 +1345,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 | 6 E | Steiermark Ost | die politischen Bezirke: Hartberg, Weiz |
 | 6 F | Steiermark Nord | die politischen Bezirke: Bruck a. d. Mur, Mürzzuschlag |
 | 6 G | Steiermark Nord-West | die politischen Bezirke: Leoben, Liezen |
-| 6 H | Steiermark West | die politischen Bezirke: Judenburg, Knittelfeld, Murau |
+| 6 H | Steiermark West | die politischen Bezirke: Murau, Murtal |
 | Tirol | 7 A | Innsbruck | die Stadt Innsbruck |
 | 7 B | Innsbruck-Land | die politischen Bezirke: Innsbruck-Land, Schwaz |
 | 7 C | Unterland | die politischen Bezirke: Kitzbühel, Kufstein |
