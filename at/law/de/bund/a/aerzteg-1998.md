@@ -2196,10 +2196,10 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 - 5. die Deckung der Kosten.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12142768","since":"1998-11-11"} -->
+<!-- {"label":"§ 130","id":"NOR40141313","since":"2012-04-01","amended_by":"BGBl. I Nr. 80/2012"} -->
 
 **Kammeramt**
-§ 130. (1) Das Kammeramt wird geleitet durch einen Kammeramtsdirektor, der dem Präsidenten gegenüber weisungsgebunden ist. Der Kammeramtsdirektor führt die Dienstaufsicht und ist fachlich und dienstlich Vorgesetzter der Kammerangestellten. Er ist verantwortlich für die innere Organisation des Kammeramtes und hat dabei auf eine möglichst effiziente und sparsame Erfüllung der Aufgaben des Kammeramtes hinzuwirken.
+§ 130. (1) Das Kammeramt wird geleitet durch einen Kammeramtsdirektor, der dem Präsidenten gegenüber weisungsgebunden ist. Der Kammeramtsdirektor führt die Dienstaufsicht und ist fachlich und dienstlich Vorgesetzter der Kammerangestellten. Er ist verantwortlich für die innere Organisation des Kammeramtes und hat dabei auf eine möglichst effiziente und sparsame Erfüllung der Aufgaben des Kammeramtes hinzuwirken. Die Bestellung eines zweiten gleichrangigen Kammeramtsdirektors ist zulässig. Wenn ein zweiter Kammeramtsdirektor bestellt wird, hat zumindest ein Kammeramtsdirektor rechtskundig zu sein.
 (2) Das Kammeramt hat die zur Erfüllung der Aufgaben der Österreichischen Ärztekammer notwendigen fachlichen und administrativen Arbeiten zu leisten. Das Kammeramt hat insbesondere
 - 1. die Beschlüsse der Organe der Österreichischen Ärztekammer unparteiisch durchzuführen,
 - 2. die von den Organen der Österreichischen Ärztekammer angeforderten Stellungnahmen zu erstellen,
