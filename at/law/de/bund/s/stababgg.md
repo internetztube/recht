@@ -75,6 +75,16 @@ language_status: "official"
 (2) Die Stabilitätsabgabe ist vom Kreditinstitut selbst zu berechnen und vierteljährlich jeweils bis zum 31. Jänner, 30. April, 31. Juli und 31. Oktober zu gleichen Teilen zu entrichten (Fälligkeitstage). Soweit sich aus der Abgabenerklärung und dem Betrag, der den vierteljährlichen Zahlungen zu Grunde gelegt wird, ein Unterschiedsbetrag ergibt, mindert oder erhöht dieser die Zahlung am 31. Oktober entsprechend.
 (3) Bei Neugründung eines Kreditinstitutes nach dem 31. Oktober eines Kalenderjahres ist die Stabilitätsabgabe dieses Kalenderjahres erstmals zum 31. Jänner des Folgejahres zu entrichten. Die Abgabenerklärung für dieses Kalenderjahr ist bis zum 31. Jänner des Folgejahres abzugeben.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40137518","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+
+§ 7a. (1) Zusätzlich zur Abgabenschuld der Stabilitätsabgabe wird für die Kalenderjahre 2012 bis 2017 ein Sonderbeitrag zur Stabilitätsabgabe erhoben. Der Sonderbeitrag zur Stabilitätsabgabe beträgt
+  - a) 50% des jeweils am 31. Juli 2012 bzw. am 31. Oktober 2012 zu entrichtenden Betrages im Sinne des § 7 Abs. 2;
+  - b) 25% der in den Kalenderjahren 2013 bis 2017 zu entrichtenden Beträge im Sinne des § 7 Abs. 2.
+Auf den Sonderbeitrag zur Stabilitätsabgabe sind die §§ 6, 7 und 8 sinngemäß anzuwenden.
+(2) Der Sonderbeitrag zur Stabilitätsabgabe ist eine ausschließliche Bundesabgabe.
+(3) Beim Bundesministerium für Finanzen wird für den Zeitraum 2012 bis 2017 ein Verwaltungsfonds „Fonds für Maßnahmen gemäß FinStaG“ eingerichtet. Dieser wird vom Bundesminister für Finanzen verwaltet. Das Aufkommen aus dem Sonderbeitrag zur Stabilitätsabgabe fließt in den „Fonds für Maßnahmen gemäß FinStaG“ und ist im Rahmen dieses Fonds zweckgebunden für Maßnahmen, die im Bundesgesetz über Maßnahmen zur Sicherung der Stabilität des Finanzmarktes, BGBl. I Nr. 136/2008, vorgesehen sind, zu verwenden.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40124213","since":"2011-01-01"} -->
 
@@ -88,10 +98,10 @@ language_status: "official"
 § 9. Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40124215","since":"2011-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40137517","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
 
 **Schlussbestimmungen**
-§ 10. (1) Die Stabilitätsabgabe ist eine Betriebsausgabe (§ 4 Abs. 4 des Einkommensteuergesetzes 1988, BGBl. Nr. 400).
+§ 10. (1) Die Stabilitätsabgabe und der Sonderbeitrag zur Stabilitätsabgabe sind Betriebsausgaben (§ 4 Abs. 4 des Einkommensteuergesetzes 1988, BGBl. Nr. 400).
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-(3) Der Bundesminister für Finanzen hat im Hinblick auf die Entwicklungen in der Europäischen Union die Stabilitätsabgabe unter Einbeziehung der Oesterreichischen Nationalbank spätestens bis 30. September 2012 zu evaluieren.
+(3) Der Bundesminister für Finanzen hat im Hinblick auf die Entwicklungen in der Europäischen Union die Stabilitätsabgabe unter Einbeziehung der Oesterreichischen Nationalbank spätestens bis 30. September 2012 und im Hinblick auf die Wirkungsweise des Fonds gemäß § 7a Abs. 3 spätestens bis 30. September 2013 zu evaluieren.
 (4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
