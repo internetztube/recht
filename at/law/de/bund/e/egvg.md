@@ -13,11 +13,10 @@ language_status: "official"
 # Einführungsgesetz zu den Verwaltungsverfahrensgesetzen 2008
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40104712","since":"2010-01-01","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"Art. 1","id":"NOR40136984","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Artikel I**
-(1) Die Verwaltungsverfahrensgesetze (Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, Verwaltungsstrafgesetz 1991 -
-VStG und Verwaltungsvollstreckungsgesetz 1991 - VVG) regeln das Verfahren der nachstehend bezeichneten Verwaltungsorgane, soweit sie behördliche Aufgaben besorgen und im Folgenden nicht anderes bestimmt ist.
+(1) Die Verwaltungsverfahrensgesetze (Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, Verwaltungsstrafgesetz 1991 - VStG und Verwaltungsvollstreckungsgesetz 1991 - VVG) regeln das Verfahren der nachstehend bezeichneten Verwaltungsorgane, soweit sie behördliche Aufgaben besorgen und im Folgenden nicht anderes bestimmt ist.
 (2) Von den Verwaltungsverfahrensgesetzen sind anzuwenden:
 A. das AVG und das VStG – unbeschadet der lit. F – auf das behördliche Verfahren
 - 1. der Behörden der allgemeinen staatlichen Verwaltung in den Ländern;
@@ -72,16 +71,16 @@ F. das VVG auf das behördliche Verfahren der unter den Z 1, 3, 6 und 7 genannte
 - 1. in den Angelegenheiten der öffentlichen Abgaben und Beiträge, die von den Abgabenbehörden erhoben werden, mit Ausnahme der Verwaltungsabgaben nach § 78 AVG;
 - 2. in den Angelegenheiten des Familienlastenausgleiches mit Ausnahme des in diesen Angelegenheiten durchzuführenden Strafverfahrens;
 - 3. in den Angelegenheiten des öffentlich-rechtlichen Dienst-, Ruhe- und Versorgungsverhältnisses zum Bund, zu den Ländern, zu den Gemeinden und Gemeindeverbänden sowie zu den sonstigen Körperschaften, Fonds und Anstalten des öffentlichen Rechts;
-- 4. in den Angelegenheiten der Durchführung der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern und zum Europäischen Parlament, der Wahl des Bürgermeisters durch die zur Wahl des Gemeinderates Berechtigten und von Wahlen der Organe der gesetzlichen beruflichen Vertretungen, in den Angelegenheiten der Durchführung von Volksbegehren, Volksabstimmungen und Volksbefragungen auf Grund der Bundesverfassung oder einer Landesverfassung sowie in den Angelegenheiten der unmittelbaren Mitwirkung der zum Gemeinderat Wahlberechtigten an der Besorgung der Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde mit Ausnahme des in allen diesen Angelegenheiten durchzuführenden Strafverfahrens;
+- 4. in den Angelegenheiten der Durchführung der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern und zum Europäischen Parlament, der Wahl des Bürgermeisters durch die zur Wahl des Gemeinderates Berechtigten und von Wahlen der Organe der gesetzlichen beruflichen Vertretungen, in den Angelegenheiten der Durchführung von Volksbegehren, Volksabstimmungen und Volksbefragungen auf Grund der Bundesverfassung oder einer Landesverfassung und von Europäischen Bürgerinitiativen sowie in den Angelegenheiten der unmittelbaren Mitwirkung der zum Gemeinderat Wahlberechtigten an der Besorgung der Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde mit Ausnahme des in allen diesen Angelegenheiten durchzuführenden Strafverfahrens;
 - 5. in den Angelegenheiten des Disziplinarrechts;
 - 6. auf die Durchführung von Prüfungen, die der Beurteilung der Kenntnisse von Personen auf bestimmten Sachgebieten dienen, soweit es sich nicht um die Zulassung zur Prüfung handelt.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40099729","since":"2008-07-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40136985","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
 
 **Artikel II**
 (1) Wo im AVG oder im VStG von Behörden gesprochen wird, sind darunter die Verwaltungsorgane zu verstehen, für deren behördliches Verfahren diese Bundesgesetze gemäß Art. I gelten.
-(2) Verwaltungsvorschriften im Sinne der Verwaltungsverfahrensgesetze sind alle die verschiedenen Gebiete der Verwaltung regelnden, von den im Abs. 1 bezeichneten Behörden zu vollziehenden Gesetze – dieses Bundesgesetz inbegriffen –, Verordnungen, Staatsverträge und unmittelbar geltenden Vorschriften des Gemeinschaftsrechts.
+(2) Verwaltungsvorschriften im Sinne der Verwaltungsverfahrensgesetze sind alle die verschiedenen Gebiete der Verwaltung regelnden, von den im Abs. 1 bezeichneten Behörden zu vollziehenden Gesetze – dieses Bundesgesetz inbegriffen –, Verordnungen, Staatsverträge und unmittelbar geltenden Vorschriften des Unionsrechts.
 (3) Verwaltungsübertretungen im Sinne des VStG sind die von den im Abs. 1 bezeichneten Behörden zu ahndenden Übertretungen.
 
 ## Art. 3
