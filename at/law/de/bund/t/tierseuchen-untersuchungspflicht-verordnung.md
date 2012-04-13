@@ -32,10 +32,10 @@ language_status: "official"
 - 2. Ziegen, welche gemeinsam mit Milchkühen gehalten wurden, sofern bei diesen Tieren nicht gemäß Abs. 1 Z 2 eine Schlachttier- und Fleischuntersuchung erforderlich ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40087121","since":"2007-04-19"} -->
+<!-- {"label":"§ 3","id":"NOR40138399","since":"2012-04-13","amended_by":"BGBl. II Nr. 129/2012"} -->
 
 **Zusätzliche Untersuchungen**
-§ 3. Bei Rindern ab einem Alter von 30 Monaten ist ein Test auf das Vorliegen von BSE, bei Schafen und Ziegen gemäß § 2 Abs. 1 Z 2 ein Test auf das Vorliegen von Scrapie durchzuführen. Einhufer sind auf Rotz zu untersuchen.
+§ 3. Bei Rindern, welche in Österreich oder in einem in der Anlage genannten Land geboren sind, ist ein Test auf das Vorliegen von BSE ab einem Alter von 72 Monaten durchzuführen. Andere Rinder sind ab einem Alter von 30 Monaten auf das Vorliegen von BSE zu testen. Bei Schafen und Ziegen gemäß § 2 Abs. 1 Z 2 ist ein Test auf das Vorliegen von Scrapie durchzuführen. Einhufer sind auf Rotz zu untersuchen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40087123","since":"2007-04-19"} -->
@@ -55,3 +55,34 @@ language_status: "official"
 **Kostentragung**
 § 6. (1) Die Kosten für die Schlachttier- und Fleischuntersuchung – ausgenommen für die Untersuchungen nach Abs. 2 – sind vom Tierhalter entsprechend den fleischuntersuchungsrechtlichen Bestimmungen zu tragen.
 (2) Die Kosten für den Schnelltest auf das Vorliegen von Scrapie sind nach den Bestimmungen des § 7 Abs. 1 Tiergesundheitsgesetz, BGBl. I Nr. 133/1999 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2003 vom Tierbesitzer zu tragen. Zuwendungen Dritter sind gestattet.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40138400","since":"2012-04-13","amended_by":"BGBl. II Nr. 129/2012"} -->
+
+**Anlage**
+**gemäß § 3**
+**Liste der Länder, aus denen Rinder stammen, die ab einem Alter von 72 Monaten auf das Vorliegen von BSE zu untersuchen sind:**
+- 1. Belgien,
+- 2. Dänemark,
+- 3. Deutschland,
+- 4. Estland,
+- 5. Finnland,
+- 6. Frankreich,
+- 7. Griechenland,
+- 8. Irland,
+- 9. Italien,
+- 10. Lettland,
+- 11. Litauen,
+- 12. Luxemburg,
+- 13. Malta,
+- 14. Niederlande,
+- 15. Polen,
+- 16. Portugal,
+- 17. Schweden,
+- 18. Slowakei,
+- 19. Slowenien,
+- 20. Spanien,
+- 21. Tschechische Republik,
+- 22. Ungarn,
+- 23. Vereinigtes Königreich, die Kanalinseln und die Isle of Man,
+- 24. Zypern.
