@@ -54,7 +54,7 @@ language_status: "official"
 (7) Z 17 bis 19a samt Überschrift in Teil 2 Abschnitt 2 in der Fassung der Verordnung BGBl. II Nr. 125/2012 treten mit 15. April 2012 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40131369","since":"2011-09-01","amended_by":"BGBl. II Nr. 273/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40138300","since":"2012-04-15","amended_by":"BGBl. II Nr. 125/2012"} -->
 
 | 2. Teil Gebühren 1. Abschnitt Allgemeine Gebühren |
 | Euro |
@@ -103,10 +103,11 @@ language_status: "official"
 | 14. | Bewilligung der Ausgabe von Genußscheinen (§ 7 Abs. 2 des Beteiligungsfondsgesetzes - BeteilFG, BGBl. Nr. 111/1982, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 97/2001) ……………………….…...……. | 70 |
 | 15. | Bewilligung von Ausnahmen zu den Veranlagungsvorschriften (§ 14 Abs. 4 BeteilFG) ……………………………………………………………………..… | 70 |
 | 16. | Bewilligung der Fondsrichtlinien (§ 15 Abs. 3 BeteilFG) …………………...…. | 140 |
-| Betriebliches Mitarbeitervorsorgegesetz | Euro |
-| 17. | Bewilligung der Veranlagungsbestimmungen (§ 29 Abs. 1 des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 135/2003) ………………….……………. | 330 |
-| 18. | Bewilligung der Änderung der Veranlagungsbestimmungen (§ 29 Abs. 1 BMVG) ……………………………………………………………………….… | 175 |
-| 19. | Bewilligung der Bestellung und des Wechsels der Depotbank (§ 32 Abs. 1 BMVG) ……......................................................................................................... | 330 |
+| Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz | Euro |
+| 17. | Bewilligung der Veranlagungsbestimmungen (§ 29 Abs. 1 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 77/2011) | 330 |
+| 18. | Bewilligung der Änderung der Veranlagungsbestimmungen (§ 29 Abs. 1 BMSVG) | 220 |
+| 19. | Bewilligung der Bestellung und des Wechsels der Depotbank (§ 32 Abs. 1 BMSVG) | 330 |
+| 19a. | Bewilligung der Verfügung über ein als Daueranlage gewidmetes Wertpapier (§ 31 Abs. 1 Z 3a BMSVG) | 300 |
 | Hypothekenbankgesetz | Euro |
 | 20 | Genehmigung der Änderung der Satzung (§ 1 des Hypothekenbankgesetzes, dRGBl. S 375/1899, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 97/2001) ………………………………………………………….………… | 210 |
 | Immobilien-Investmentfondsgesetz | Euro |
