@@ -1822,7 +1822,7 @@ betraut.
 - 3. Durchführungsverordnung (EU) Nr. 842/2011 zur Einführung von Standardformularen für die Veröffentlichung von Vergabebekanntmachungen auf dem Gebiet der öffentlichen Aufträge und zur Aufhebung der Verordnung (EG) Nr. 1564/2005, ABl. Nr. L 222 vom 27. August 2011 S. 1.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40136503","since":"2012-04-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40138486","since":"2012-04-19","amended_by":"BGBl. II Nr. 132/2012"} -->
 
 **Anhang I**
 **Liste der Militärausrüstung**
@@ -1871,7 +1871,7 @@ betraut.
 - 15. Ausschließlich für die Entwicklung, Herstellung, Prüfung und Kontrolle der in dieser Liste aufgeführten Waffen, Munition und rein militärischen Geräte entwickelte Maschinen, Ausrüstungen und Werkzeuge.
 **TEIL B**
 **Militärgüter gemäß der Militärgüterliste der EU**
-Militärgüter, die in der Militärgüterliste der Europäischen Union, ABl. Nr. C 86 vom 18. März 2011, S. 1, angeführt sind
+Militärgüter, die in der Militärgüterliste der Europäischen Union, ABl. Nr. C 85 vom 22. März 2012 S. 1, angeführt sind
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40136504","since":"2012-04-01"} -->
