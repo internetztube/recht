@@ -800,28 +800,6 @@ Dabei ist jeweils das gelindeste noch zum Ziel führende Mittel anzuwenden.
 (3) Wenn die Verwaltungsabgaben gemäß Abs. 1 nicht anlässlich der Amtshandlung entrichtet werden, sind diese vom Bundesamt für Eich- und Vermessungswesen automationsunterstützt vorzuschreiben.
 (4) Zur Sicherung des Anspruches auf Bezahlung der Verwaltungsabgaben gemäß Abs. 1 steht dem Bund schon vor der Entscheidung über den Anspruch das Zurückbehaltungsrecht an den zur Eichung eingereichten Meßgeräten zu.
 
-## § 58
-<!-- {"label":"§ 58","id":"NOR40124122","since":"2010-12-31"} -->
-
-**Dritter Teil**
-**Prüfwesen**
-**Abschnitt A**
-**Kalibrierdienst**
-§ 58. (1) Jede juristische und physische Person oder eingetragene Personengesellschaft, die sich regelmäßig mit dem Messen physikalischer Größen und mit dem meßtechnischen Beurteilen nicht eichpflichtiger Meßgeräte, Maßverkörperungen oder Meßeinrichtungen befaßt und über das Meßergebnis Zeugnisse ausstellt, kann vom Bundesminister für Wirtschaft, Familie und Jugend als staatlich akkreditierte Kalibrierstelle zugelassen werden.
-(2) Die von den staatlich akkreditierten Kalibrierstellen ausgestellten Zeugnisse sind öffentliche Urkunden.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 85/2002)
-(4) Soweit dieses Bundesgesetz nicht besondere Regelungen enthält, sind die Bestimmungen der Abschnitte II bis VI des Akkreditierungsgesetzes, BGBl. Nr. 468/1992, zusätzlich zur Anwendung zu bringen.
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR40124123","since":"2010-12-31"} -->
-
-§ 59. (1) Durch Verordnung des Bundesministers für Wirtschaft, Familie und Jugend sind unter Bedachtnahme auf den Stand der Wissenschaft und Technik, völkerrechtliche Verpflichtungen der Republik Österreich, vergleichbare Vorschriften des Auslandes sowie Richtlinien internationaler Organisationen und Staatengemeinschaften durch Verordnung festzulegen:
-- 1. die Rechte und Pflichten der Kalibrierstellen;
-- 2. die Anforderungen an Kalibrierstellen, insbesondere hinsichtlich Personal und Ausstattung;
-- 3. die Überwachung und Kontrolle von Kalibrierstellen;
-- 4. Kalibrierzeichen.
-(2) Die Berechtigung zur Führung einer Kalibrierstelle ist vom Bundesminister für Wirtschaft, Familie und Jugend zu entziehen, wenn die Voraussetzungen nicht mehr erfüllt sind und die Mängel nicht innerhalb einer angemessenen Frist behoben werden können.
-
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40124124","since":"2010-12-31","amended_by":"BGBl. I Nr. 115/2010"} -->
 
