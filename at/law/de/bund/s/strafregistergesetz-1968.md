@@ -126,14 +126,14 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 (2) Zwischenstaatliche Vereinbarungen, nach denen Verurteilungen durch inländische Strafgerichte und die sich darauf beziehenden Entschließungen des Bundespräsidenten und rechtskräftige Entscheidungen inländischer Strafgerichte ausländischen Staaten ohne besonderes Verlangen mitzuteilen sind, bleiben unberührt.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40105187","since":"2009-12-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 9a","id":"NOR40138543","since":"2012-04-21","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Sonderauskünfte zu Sexualstraftätern**
 § 9a. (1) Die Bundespolizeidirektion Wien hat kostenfrei und wenn möglich im Wege des Datenfernverkehrs
 - 1. Gerichten in Strafverfahren, Verfahren nach dem Strafvollzugsgesetz, in Verfahren über die Annahme an Kindes statt und über die Regelung der Obsorge und des persönlichen Verkehrs zwischen Eltern und minderjährigen Kindern, über die Sachwalterschaft sowie in Unterbringungsverfahren,
 - 2. Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Strafverfolgung und der Überwachung der gerichtlichen Aufsicht und der Überprüfung von Tätigkeitsverboten,
-- 3. Strafvollzugsbehörden für Zwecke des Strafvollzugs und
-- 4. Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Vorbeugung und Abwehr gefährlicher Angriffe
+- 3. Strafvollzugsbehörden für Zwecke des Strafvollzugs,
+- 4. Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Vorbeugung und Abwehr gefährlicher Angriffe und
 Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
 (2) Nach Maßgabe besonderer gesetzlicher Regelungen hat die Bundespolizeidirektion Wien den Jugendwohlfahrtsträgern, Schulbehörden sowie Dienstbehörden und Personalstellen der Gebietskörperschaften im Zusammenhang mit der Anstellung von Personen an Einrichtungen zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie über Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
 (3) Für Auskünfte gemäß Abs. 1 und 2 gelten die Auskunftsbeschränkungen des § 6 Tilgungsgesetz nicht.
@@ -184,7 +184,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (3) Das Gericht hat nach Anhörung der Staatsanwaltschaft den Verurteilten nach Möglichkeit von der Strafnachsicht in Kenntnis zu setzen, sofern Abs. 1 anzuwenden ist. Andernfalls hat das Gericht das Strafregisteramt davon zu verständigen, dass die Voraussetzungen nach Abs. 1 nicht vorliegen, und die Berichtigung des Strafregisters zu veranlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40129613","since":"2011-07-08","amended_by":"BGBl. I Nr. 42/2011"} -->
+<!-- {"label":"§ 14","id":"NOR40138138","since":"2012-04-21","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
@@ -200,6 +200,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (7) § 2 Abs. 1 Z 4 in der Fassung des Bundesgesetzes, BGBl. I Nr. 142/2009 tritt am 1. Jänner 2010 in Kraft.
 (8) § 13b samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (9) § 3 Abs. 2 Z 9 und 10 und Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2011 treten mit 1. Oktober 2011 in Kraft.
+(10) Die §§ 2 Abs. 1 Z 8 und 9, 2 Abs. 1a, 3 Abs. 2 Z 2 und 5 und Abs. 4a, 8 Abs. 1 und 4, 9 Abs. 1 Z 2 und 3, 9a Abs. 1 Z 5 und Abs. 2, 9b, 9c, 10, 10a, 10b, 11 Abs. 4, 5 und 6, 11a, 12 und 14a in der Fassung des Bundesgesetzes, BGBl. I Nr. 29/2012, treten am 27. April 2012 in Kraft.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40105193","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
