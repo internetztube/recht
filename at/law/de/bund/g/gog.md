@@ -934,7 +934,7 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40134435","since":"2011-12-29","amended_by":"BGBl. I Nr. 136/2011"} -->
+<!-- {"label":"§ 98","id":"NOR40137589","since":"2012-04-21","amended_by":"BGBl. I Nr. 26/2012"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -954,6 +954,11 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 - 2. § 89c Abs. 6 mit 1. Oktober 2011 und
 - 3. § 89m mit 1. Jänner 2011, wobei Auskünfte bis zur Änderung der Bezeichnung der Zentralen Staatsanwaltschaft zur Verfolgung von Korruption (KStA) in Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA) von erstgenannter zu erteilen sind.
 (14) § 29 Abs. 5, § 43 Abs. 1, § 47 Abs. 3, § 47a, § 73a, § 89j und § 89n jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2011 treten mit 1. Jänner 2012 in Kraft.
+(15) In der Fassung des Bundesgesetzes BGBl. I Nr. 26/2012 treten in Kraft:
+- 1. § 15, § 89a Abs. 2, § 89c Abs. 5 Z 1 und 2, § 89c Abs. 6 und § 89d Abs. 2 mit 1. Mai 2012;
+- 2. § 89c Abs. 7 mit 1. Mai 2012, wobei § 89c Abs. 7 mit Ablauf des 30. September 2012 außer Kraft tritt;
+- 3. § 89c Abs. 5 Z 3 und 4 mit 1. Oktober 2012;
+- 4. § 89c Abs. 5 Z 5 bis 7 mit 1. Jänner 2014.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
