@@ -150,6 +150,11 @@ IV. Schlußbestimmung.
 § 20.
 Mit dem Vollzuge dieses Gesetzes sind Mein Minister für öffentliche Arbeiten und Meine Minister der Justiz und der Finanzen betraut.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40138424","since":"2012-04-21","amended_by":"BGBl. I Nr. 30/2012"} -->
+
+§ 21. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 tritt mit 1. Mai 2012 in Kraft und ist auf Verfahren anzuwenden, bei denen der verfahrenseinleitende Antrag nach dem 30. April 2012 gestellt wurde. Die Überschrift vor § 20 tritt mit 1. Mai 2012 in Kraft. § 14 tritt mit Ablauf des 30. April 2012 außer Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160263","since":"1990-07-01"} -->
 
