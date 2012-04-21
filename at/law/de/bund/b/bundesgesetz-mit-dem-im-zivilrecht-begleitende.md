@@ -147,15 +147,16 @@ language_status: "official"
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 10 § 1
-<!-- {"label":"Art. 10 § 1","id":"NOR40094189","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 10 § 1","id":"NOR40138484","since":"2012-04-21","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 **Artikel X**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
 **Inkrafttreten**
-§ 1. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 63, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+§ 1. (Anm. : Abs. 1 durch Art. 2 § 2 Abs. 2 Z 63, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes angeordnet ist, mit 1. Jänner 1999 in Kraft.
 (3) Die Aufhebung des Artikels X § 2 Abs. 3 durch das Bundesgesetz BGBl. I Nr. 41/2001 tritt rückwirkend mit 1. Jänner 1999 in Kraft.
 (3) Art. I § 9 Abs. 1 letzter Satz, §§ 14 und 15 sowie Art. X § 7 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft.
+(4) Art. I § 5 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 tritt mit 1. Mai 2012 in Kraft und ist auf Verfahren anzuwenden, bei denen der verfahrenseinleitende Antrag nach dem 30. April 2012 gestellt wurde.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR40024064","since":"2002-01-01"} -->
