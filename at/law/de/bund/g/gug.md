@@ -299,7 +299,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 29. Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40099953","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 30","id":"NOR40138291","since":"2012-04-21","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 **Inkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1981 in Kraft.
@@ -308,6 +308,9 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (4) Verordnungen auf Grund der §§ 2a und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie werden jedoch frühestens mit 1. Jänner 2009 wirksam.
 (5) Ab dem 1. Jänner 2009 sind die Eisenbahneinlagen nach § 3 EisBG als Einlagen des Eisenbahnbuchs zu bezeichnen.
 (6) Die §§ 8a und 18a bis 18c in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 sind nur anzuwenden, soweit das Grundbuch nach § 2a in der Fassung dieses Bundesgesetzes elektronisch umgeschrieben ist; die §§ 24b und 24c in der Fassung dieses Bundesgesetzes sind nur anzuwenden, soweit das Eisenbahnbuch nach § 24a in der Fassung dieses Bundesgesetzes elektronisch umgeschrieben ist.
+(7) § 5 Abs. 2a, § 8a, § 10 Abs. 2, § 18c, § 18d und § 24c Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 treten mit 1. Mai 2012 in Kraft.
+(8) § 8a, § 18c und § 24c Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 sind nur anzuwenden, soweit das Grundbuch nach § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 elektronisch umgeschrieben ist.
+(9) Entspricht die zum Zeitpunkt der elektronischen Umschreibung nach § 2a im Grundbuch eingetragene Schreibweise des Namens oder der Firma einer natürlichen oder juristischen Person mangels Verwendung diakritischer Zeichen nicht der tatsächlichen Schreibweise dieses Namens oder dieser Firma, so ist die Schreibweise auf Antrag zu berichtigen. Eine solche Eingabe ist von Gerichtsgebühren befreit, wenn sie keine anderen Anträge enthält und auf die Inanspruchnahme der Gebührenbefreiung nach dieser Bestimmung hingewiesen wird.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40099954","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
