@@ -219,14 +219,6 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 
 § 34. Die Bestimmungen der §§ 15 bis 22 sind auf bereits anhängige Fälle der Verbücherung von Straßen-, Weg- und Wasserbauanlagen anzuwenden, sofern nicht die Anordnungen im Sinne der §§ 3 und 16 des Gesetzes vom 11. Mai 1894, R. G. Bl. Nr. 126, schon getroffen worden sind.
 
-## § 35
-<!-- {"label":"§ 35","id":"NOR40099967","since":"2009-01-01"} -->
-
-§ 35. Gebührenfrei sind:
-- 1. Die Eintragungen gemäß § 3 dieses Gesetzes;
-- 2. die Beurkundungen gemäß § 13, hinsichtlich der festen Stempelgebühr;
-- 3. Amtshandlungen, Ausfertigungen, Protokolle, Eingaben und Beilagen, sofern sie nur die Anwendung der Bestimmungen der §§ 15 bis 22 und 28 betreffen und nicht das Ansuchen einer Partei um Bewilligung einer bücherlichen Eintragung zum Gegenstande haben.
-
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12023842","since":"1930-04-07"} -->
 
@@ -243,13 +235,14 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 38. Soweit in anderen Gesetzen auf die Vorschriften des Gesetzes vom 6. Februar 1869, R. G. Bl. Nr. 18, verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Gesetzes.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40099968","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 39","id":"NOR40138417","since":"2012-04-21","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 § 39. (1) Mit der Vollziehung dieses Gesetzes, das drei Monate nach seiner Kundmachung in Kraft tritt, ist der Bundesminister für Justiz betraut.
 (2) §§ 2, 13, 14 Abs. 1, §§ 15, 16, 18 bis 20, 22, 32, 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft. Gleichzeitig treten §§ 17, 22a, 28a und 30 außer Kraft.
 (3) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 gilt nicht für Pläne, deren Bescheinigung nach § 39 VermG vor dem 1. Jänner 2009 ausgestellt worden ist.
 (4) Auf Pläne und Bescheinigungen, die nach dem 31. Dezember 2008 noch nicht im Geschäftsregister der Vermessungsbehörde gespeichert sind, ist § 2 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 100/2008 geltenden Fassung weiter anzuwenden.
 (5) Nach dem 31. Dezember 2008 sind die §§ 13, 15, 16, 18 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 auch dann anzuwenden und § 17 ist auch dann nicht mehr anzuwenden, wenn der Anmeldungsbogen vor dem 1. Jänner 2009 beim Grundbuchsgericht eingelangt ist.
+(6) § 2, § 3 Abs. 3, § 4 Abs. 4, § 18, § 20 Abs. 1 und § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 treten mit 1. Mai 2012 in Kraft. § 3a in der Fassung dieses Bundesgesetzes tritt mit 1. November 2012 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160184","since":"1961-07-06"} -->
