@@ -137,12 +137,12 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) An die Stelle des in Abs. 2 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40134230","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40137732","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Ruhegenussbemessungsgrundlage**
 § 5. (1) 83% der Ruhegenussberechnungsgrundlage bilden die volle Ruhegenussbemessungsgrundlage.
 (2) Für jeden vollen Monat, der zwischen dem Tag der Wirksamkeit der Versetzung in den Ruhestand und dem Tag liegt, mit dessen Ablauf der Beamte frühestens jeweils seine Versetzung in den Ruhestand nach § 2 Abs. 1 Z 1 oder 3 in Verbindung mit § 54a Abs. 1 oder 2 bewirken hätte können, ist der Ruhebezug (mit Ausnahme der Kinderzulage) um 0,35% zu vermindern. Die Kürzung darf insgesamt 15% nicht überschreiten. Bei Ruhestandsversetzungen nach § 2 Abs. 1 Z 4 findet keine Verminderung des Ruhebezuges statt.
-(3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,15% pro Monat, bei einer Ruhestandsversetzung nach § 2b 0,175% pro Monat.
+(3) Bei einer Ruhestandsversetzung nach § 2a beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,15% pro Monat, bei einer Ruhestandsversetzung nach § 2b 0,525% pro Monat.
 (4) Bleibt der Beamte nach Vollendung seines 65. Lebensjahres im Dienststand, so ist der Ruhebezug für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsletzten und dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand liegt, um 0,35% zu erhöhen. Die Erhöhung darf insgesamt 12,6% nicht überschreiten.
 (5) Abs. 2 ist nur auf Beamte anzuwenden, die nach dem 31. Dezember 1954 geboren sind.
 
@@ -1021,7 +1021,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40134236","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 62","id":"NOR40137734","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1073,6 +1073,10 @@ der Vollpension nicht überschreiten.
 (24) § 37 Abs. 2 und 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (25) § 55 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2011 tritt mit 1. Juli 2011 in Kraft.
 (26) § 31 samt Überschrift und § 54 sowie die Aufhebung des § 11 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten mit 1. Jänner 2012 in Kraft.
+(27) In der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten in Kraft:
+- 1. § 5 Abs. 3 mit Ablauf des Tages der Kundmachung,
+- 2. §§ 2b Abs. 1, § 5 Abs. 2 letzter Satz, § 14c Abs. 1 und § 65c samt Überschrift mit 1. Jänner 2013,
+- 3. § 1 Abs. 12, § 66 Abs. 3 und Abschnitt XIII mit 1. Jänner 2014.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
