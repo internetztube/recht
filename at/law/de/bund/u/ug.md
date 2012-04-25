@@ -1960,7 +1960,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (4) Die Universitäten haben dafür zu sorgen, dass bestehenden Auflagen, Bedingungen und Widmungen bestmöglich entsprochen wird. Eine interne personenbezogene Drittmittel-Zuweisung des damit verbundenen Vermögenswertes ist dadurch nicht ausgeschlossen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40124787","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 141","id":"NOR40138084","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **6. Abschnitt**
 **Budget**
@@ -1969,7 +1969,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 - 1. Bezugserhöhungen der Beamten, Vertragsbediensteten und der Personen, die von ihrem Optionsrecht (§ 125 Abs. 8 oder 9, § 126 Abs. 5 oder 7) Gebrauch machen;
 - 2. Mietaufwendungen aus bis 28. Februar 2002 abgeschlossenen Verträgen mit der BIG, die ab 2003 finanziell wirksam werden, für das Jahr 2004 um 5 204 000 Euro und für die Jahre 2005 und 2006 um jeweils 6 213 000 Euro;
 - 3. den finanziellen Verpflichtungen aus bestehenden Vereinbarungen im Rahmen der Hochschulraumbeschaffung für folgende Objekte:
-  - a) Universität Wien - Altes AKH, Mietzinszahlungen bis einschließlich 2013;
+  - a) Universität Wien – Altes AKH, Mietzinszahlungen bis einschließlich 2013;
   - b) Universität Wien, Fakultät für Wirtschaftswissenschaften und Informatik, Brünner Straße 72, bis einschließlich 2005;
   - c) Universität Graz, Institutsgebäude Merangasse, bis einschließlich 2004;
   - d) Universität für Bodenkultur Wien, Institutsgebäude Muthgasse II, bis einschließlich 2006;
@@ -1986,6 +1986,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 - 2. die Differenz zwischen 157 Mio. € und dem Betrag gemäß Z 1 wird entsprechend dem Anteil der jeweiligen Universität an der Gesamtzahl jener ordentlichen Studierenden des dem Kalenderjahr vorangegangenen Studienjahres aufgeteilt, die im betreffenden Studienjahr im Rahmen eines Diplom-, Bachelor- oder Masterstudiums mindestens 8 ECTS-Punkte erworben bzw. Prüfungen über mindestens 4 Semesterstunden erfolgreich abgelegt haben oder im betreffenden Studienjahr im Rahmen eines Doktoratsstudiums zumindest in einem Semester zugelassen waren und die vorgesehene Studiendauer um nicht mehr als zwei Semester überschritten haben.
 (9) Die Universitäten haben gegenüber dem Bund Anspruch auf die durch die Änderung der Rechtslage durch BGBl. I Nr. 134/2008 entstehenden nachgewiesenen Mehrkosten bezüglich der Studienbeiträge sowie auf die nachgewiesenen Mehrkosten für die gemäß § 13 zu vereinbarenden zusätzlichen Studienplätze.
 (10) Ab Beginn des Jahres 2014 hat die Bundesministerin oder der Bundesminister den als Ersatz für den Entfall der Studienbeiträge jährlich zur Verfügung stehenden Betrag einvernehmlich mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens Ende des zweiten Jahres jeder Leistungsvereinbarungsperiode gemäß § 13 festzusetzen. Die Festsetzung dieses Betrages erfolgt unter Berücksichtigung der in der jeweils vorangegangenen Leistungsvereinbarungsperiode eingetretenen Veränderung der Studierendenzahlen. Die Aufteilung dieses Betrages erfolgt unter sinngemäßer Anwendung des Abs. 8. Für das zweite und dritte Jahr der Leistungsvereinbarungsperiode 2013 bis 2015 erfolgt die Festlegung bis zum 31. Dezember 2011.
+(11) Für die Leistungsvereinbarungsperiode 2013 bis 2015 gilt § 12 Abs. 7 letzter Satz mit der Maßgabe, dass anstelle des Grundbudgets das bisherige Grund- und formelgebundene Budget für die Leistungsvereinbarungsperiode 2010 bis 2012 heranzuziehen ist.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40034036","since":"2002-10-01"} -->
@@ -1998,7 +1999,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40127535","since":"2011-03-31","amended_by":"BGBl. I Nr. 13/2011"} -->
+<!-- {"label":"§ 143","id":"NOR40138085","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2030,6 +2031,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (26) Personen, die am 30. September 2009 als Universitätsprofessorin oder Universitätsprofessor gemäß § 99 aufgenommen sind, haben das Recht, Anträge auf Verlängerung ihrer Bestellung zu stellen, wobei insgesamt eine Bestellungsdauer von bis zu fünf Jahren zulässig ist.
 (27) § 60 Abs. 1b sowie § 66 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 sind auf Studierende, die das Studium ab dem Wintersemester 2011/2012 beginnen, anzuwenden.
 (28) § 66 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2011 treten mit Ablauf des 30. September 2014 außer Kraft.
+(29) § 12 Abs. 2, Abs. 3 erster Satz und Abs. 5 bis 9 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft, wobei die im Jahr 2012 stattfindenden Verhandlungen für die Leistungsvereinbarungen der Leistungsvereinbarungsperiode 2013 bis 2015 sowie deren Abschlüsse bereits in Hinblick auf die ab 1. Jänner 2013 geltenden Rechtslage erfolgen. Die Verordnung gemäß § 12 Abs. 9 in der Fassung des 2. Stabilitätsgesetzes 2012 kann bereits vor dem 1. Jänner 2013 erlassen werden, sie darf aber frühestens mit 1. Jänner 2013 in Kraft treten.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40034038","since":"2002-10-01"} -->
