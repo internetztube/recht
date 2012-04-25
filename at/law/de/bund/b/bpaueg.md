@@ -140,11 +140,12 @@ im Jahr 2011 in Höhe von 14 082 900 Euro.
 § 14. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40078347","since":"2007-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40137615","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **In-Kraft-Treten**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2007 in Kraft.
 (2) Das Bundesgesetz über die Errichtung des Bundespensionsamtes (BPA-Gesetz), BGBl. Nr. 758/1996, tritt mit Ablauf des 31. Dezember 2006 außer Kraft.
+(3) § 4 samt Überschrift und § 5 Abs. 1 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40078348","since":"2007-01-01"} -->
