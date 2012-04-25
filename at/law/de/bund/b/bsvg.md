@@ -5436,7 +5436,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzustellen, ab wann die technischen Mittel für den Einbehalt bzw. die Einhebung von Beiträgen für ausländische Renten (§ 26a) zur Verfügung stehen. Zielsetzung dabei ist, dass Krankenversicherungsbeiträge im Sinne des § 26a ehestmöglich, tunlichst jedoch erstmals für ausländische Renten, die ab Juli 2011 ausgezahlt werden, einzubehalten bzw. einzuheben sind.
 
 ## § 329
-<!-- {"label":"§ 329","id":"NOR40134387","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
+<!-- {"label":"§ 329","id":"NOR40137716","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Schlussbestimmungen zu Art. 117 Teil 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (37. Novelle)**
 § 329. (1) Es treten in Kraft:
@@ -5445,7 +5445,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 3. mit 1. Jänner 2012 § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010.
 (2) Es treten außer Kraft:
 - 1. mit Ablauf des 31. Dezember 2010 § 150 Abs. 2;
-- 2. mit Ablauf des 31. Dezember 2015 § 124 Abs. 1a und 1b.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 35/2012)
 (3) § 24e Z 2 ist für die Kalenderjahre 2011 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 75 der Prozentsatz von 72 tritt.
 (4) § 26 Abs. 2 ist für die Kalenderjahre 2011 bis 2014 so anzuwenden, dass an die Stelle des Prozentsatzes von 397 (403) folgende Prozentsätze treten:
 - 1. im Jahr 2011 der Prozentsatz von 374,
@@ -5497,6 +5497,27 @@ Ein besonderer Steigerungsbetrag (§ 132) ist jedenfalls mit dem Anpassungsfakto
 
 **Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 17/2012**
 § 333. Die §§ 119 Abs. 2 sowie 149 (Anm.: richtig 140) Abs. 4 lit. p und r in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 treten mit 1. Juni 2012 in Kraft.
+
+## § 334
+<!-- {"label":"§ 334","id":"NOR40137713","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Schlussbestimmung zu Art. 50 Teil 1 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35 (39. Novelle)**
+§ 334. § 30 Abs. 3 letzter Satz und Abs. 5 sowie § 204 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 treten mit 1. Juli 2012 in Kraft.
+
+## § 335
+<!-- {"label":"§ 335","id":"NOR40137714","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Schlussbestimmungen zu Art. 50 Teil 2 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35 (39. Novelle)**
+§ 335. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 in Kraft:
+- 1. mit 1. Juli 2012 § 24 Abs. 2;
+- 2. mit 1. Jänner 2013 die §§ 23 Abs. 10 lit. a sublit. ba, 124 Abs. 2, 136 Abs. 6a, 217 Abs. 2c und 5 sowie 287 Abs. 10 und 10a;
+- 3. mit 1. Jänner 2015 § 140 Abs. 7.
+(2) Abweichend von § 46 Abs. 1 erster Satz sind die Pensionen in den Kalenderjahren 2013 und 2014 so zu erhöhen, dass der dem jeweiligen Anpassungsfaktor (§ 108f ASVG) entsprechende Erhöhungsprozentsatz
+- 1. im Kalenderjahr 2013 um einen Prozentpunkt und
+- 2. im Kalenderjahr 2014 um 0,8 Prozentpunkte
+vermindert wird.
+(3) § 124 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2012 liegt, und zwar so, dass an die Stelle des vollendeten 60. Lebensjahres in den Kalenderjahren 2013 und 2014 das vollendete 58. Lebensjahr und in den Kalenderjahren 2015 und 2016 das vollendete 59. Lebensjahr tritt.
+(4) Abweichend von § 140 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen im Jahr 2015 ein Betrag von 14 % des jeweiligen Richtsatzes.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
