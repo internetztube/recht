@@ -127,7 +127,7 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40128678","since":"2011-05-24","amended_by":"BGBl. I Nr. 39/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40138048","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -173,6 +173,10 @@ language_status: "official"
 (40) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt mit 1. Jänner 2010 in Kraft.
 (41) § 1 Abs. 3 und § 13 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (42) § 1 Abs. 1 Z 2 und Abs. 2 Z 2 und 9, § 2 Abs. 8, § 3 Abs. 1, § 9, § 14 samt Überschrift und § 15 samt Überschrift sowie Abs. 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2011 treten mit 1. Juli 2011 in Kraft.
+(43) § 14 und § 15 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft.
+(44) § 1 Abs. 1 Z 3, § 6 und § 13 (Anm.: von Novelle nicht betroffen) in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft.
+(45) § 2b in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft und gilt, wenn ein arbeitslosenversicherungspflichtiges Dienstverhältnis oder freies Dienstverhältnis nach dem 31. Dezember 2012 endet.
+(46) § 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft und gilt für Personen, die nach dem 1. Juni 1953 geboren wurden. Für Personen, die vor dem 2. Juni 1953 geboren wurden, gilt § 2 weiterhin in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2011.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40108792","since":"2009-08-19","amended_by":"BGBl. I Nr. 90/2009"} -->
