@@ -607,7 +607,7 @@ Anm. 7: ab 1.4.2011: 94,78 €
 ab 1.1.2013: 100,00 €)
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR40133918","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 20c","id":"NOR40137657","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Jubiläumszuwendung**
 § 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200 vH und bei einer Dienstzeit von 40 Jahren 400 vH des Monatsbezuges, der der besoldungsrechtlichen Stellung des Beamten in dem Monat entspricht, in den das Dienstjubiläum fällt.
@@ -618,7 +618,7 @@ ab 1.1.2013: 100,00 €)
 - 4. die im Ausbildungs- oder Dienstverhältnis zu einer inländischen Gebietskörperschaft, einem inländischen Gemeindeverband oder einer gemäß § 12 Abs. 2f diesen Einrichtungen gleichzuhaltenden Einrichtung zurückgelegten Zeiten, die für die Vorrückung bloß deshalb nicht wirksam sind, weil sie vor der Vollendung des 18. Lebensjahres liegen oder durch die Anwendung der Überstellungsbestimmungen für die Vorrückung unwirksam geworden sind,
 - 5. Dienstzeiten als Universitäts(Hochschul)assistent, die gemäß § 49 in der bis zum Ablauf des 30. September 1988 geltenden Fassung für die Vorrückung nicht wirksam sind,
 - 6. die in einem Unternehmen zurückgelegte Zeit, wenn das Unternehmen vom Bund übernommen worden und der Bund gegenüber den Dienstnehmern in die Rechte des Dienstgebers eingetreten ist.
-(2a) Die in einem Dienstverhältnis zu einer anderen inländischen Gebietskörperschaft als dem Bund oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 12 Abs. 2f zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
+(2a) Die in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 12 Abs. 2f zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
 (3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn die Beamtin oder der Beamte durch Tod aus dem Dienststand ausscheidet oder gemäß § 13 BDG 1979 oder gemäß § 99 RStDG in den Ruhestand übertritt oder gemäß § 15 oder § 15a (nicht jedoch in Verbindung mit den §§ 236b oder 236d) BDG 1979 oder gemäß § 87 Abs. 1 (nicht jedoch in Verbindung mit den §§ 166d oder § 166h) RStDG in den Ruhestand versetzt wird und beim Ausscheiden aus dem Dienststand eine Dienstzeit von mindestens 35 Jahren aufweist. In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug, der der besoldungsrechtlichen Stellung im Zeitpunkt des Übertritts oder der Versetzung in den Ruhestand entspricht, zugrunde zu legen.
 (4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
 (5) Die Jubiläumszuwendung ist im Monat Jänner oder Juli auszuzahlen, der dem Monat
@@ -5131,7 +5131,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40133997","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 175","id":"NOR40137659","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5474,6 +5474,10 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 2. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 53b Abs. 1, § 55 Abs. 1, § 57 Abs. 2, § 58 Abs. 2, 4 und 6, § 59 Abs. 2, § 59a, § 59b, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 1 und 5, § 65 Abs. 1, § 72 Abs. 1, § 74 Abs. 1, § 74a Abs. 1, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 und 3, § 115 Abs. 1, § 117a Abs. 2, § 117c Abs. 1 und 3, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2 und § 165 Abs. 1, 3 und 4 mit 1. Februar 2012.
 (69) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten mit 1. Jänner 2012 in Kraft und mit Ablauf des 31. Dezember 2012 außer Kraft.
 (70) Auf Beamtinnen und Beamte, deren Versetzung oder Übertritt in den Ruhestand spätestens mit 31. Dezember 2011 wirksam wird oder deren Erklärung nach § 15 BDG 1979 vor dem 1. Dezember 2011 unwiderruflich wurde, ist § 20c Abs. 3 in der am 31. Dezember 2011 geltenden Fassung weiter anzuwenden. Nicht dem § 20c Abs. 3 in der ab 1. Jänner 2012 geltenden Fassung entsprechende Bescheide, mit denen Jubiläumszuwendungen aus Anlass einer Versetzung oder eines Übertritts in den Ruhestand gewährt wurden, werden mit 1. Jänner 2012 wirkungslos.
+(71) In der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten in Kraft:
+- 1. § 10 Abs. 1 Z 1, § 12a Abs. 1 und 1a, § 12b Abs. 3 Z 3, § 12b Abs. 5 und § 16a mit 1. Juli 2012,
+- 2. § 22 Abs. 1a mit 1. Jänner 2014,
+- 3. § 20c Abs. 2a mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
