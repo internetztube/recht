@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Bankwesengesetzes BWG, BGBl. Nr. 532/1993, finden mit Ausnahme des § 39 Abs. 1 und 2 BWG sowie der §§ 40 bis 41 BWG keine Anwendung. Ebenso sind die Bestimmungen des Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, und die Bestimmungen der Gewerbeordnung 1994 GewO 1994, BGBl. Nr. 194/1994, auf die Tätigkeiten der ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40120553","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40137607","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -43,6 +43,7 @@ language_status: "official"
 - 2. Währungstauschverträge abzuschließen, um sodann Verträge mit Ländern einzugehen, um Verpflichtungen aus Kreditoperationen dieser Länder durch inhaltliche Überbindung der Forderungen und Verpflichtungen aus diesen Währungstauschverträgen nachträglich zu ändern.
 (5) Die ÖBFA kann auch im Namen und auf Rechnung sonstiger Rechtsträger, an denen der Bund mehrheitlich beteiligt ist, oder für deren Kreditoperationen der Bund aufgrund einer Ermächtigung im Bundesfinanzgesetz oder in einem besonderen Bundesgesetz gemäß Art. 42 Abs. 5 B-VG die Haftung als Bürge und Zahler gemäß § 1357 ABGB oder in Form von Garantien übernehmen darf, die Verwaltung und Abwicklung von Krediten, die Durchführung von Veranlagungen, Kontendispositionen, des Zahlungsverkehrs, sowie von sonstigen Finanzoperationen besorgen.
 (6) Die ÖBFA hat im Namen und auf Rechnung des Bundes die Finanzierung der Sonderdotation für die Forschungsmilliarde durchzuführen.
+(7) Die ÖBFA hat im Namen und auf Rechnung des Bundes die Aufgaben eines Auktionators gemäß Art. 23 der Verordnung (EU) Nr. 1031/2010 über den zeitlichen und administrativen Ablauf sowie sonstige Aspekte der Versteigerung von Treibhausgasemissionszertifikaten gemäß der Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausemissionszertifikaten in der Gemeinschaft gegen Kostenersatz durch das Bundesministerium für Finanzen wahrzunehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40120554","since":"2010-08-19","amended_by":"BGBl. I Nr. 67/2010"} -->
