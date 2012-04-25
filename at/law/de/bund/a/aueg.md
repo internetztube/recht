@@ -305,7 +305,7 @@ des Betriebes zulässig ist;
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40127949","since":"2011-04-29","amended_by":"BGBl. I Nr. 24/2011"} -->
+<!-- {"label":"§ 23","id":"NOR40137994","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Abschnitt V**
 **Schlussbestimmungen**
@@ -323,6 +323,7 @@ des Betriebes zulässig ist;
 (11) § 14 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 tritt mit 1. Juli 2008 in Kraft.
 (12) § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2009 tritt mit 1. August 2009 in Kraft.
 (13) § 1, § 17 und § 20 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2011 treten mit 1. Mai 2011 in Kraft.
+(14) § 26 Z 3 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 26 Z 2 außer Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40032730","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
