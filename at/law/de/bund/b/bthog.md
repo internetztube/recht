@@ -44,7 +44,7 @@ language_status: "official"
 (5) Die Volksoper Wien ist als repräsentatives Repertoiretheater für Oper, Spieloper, Operette, Musical und für Ballett und modernen Tanz zu führen. Durch die Förderung sängerischer Entwicklungen soll ein genuines Volksopernensemble weiterentwickelt werden. Die „Volksoper“ soll eine Ergänzung und Erweiterung des österreichischen Musiktheater – und Tanzangebotes in Richtung Innovation hinsichtlich Spielplan und Interpreten sein und dadurch auf eine zeitgemäße Weiterentwicklung des Begriffes „Volksoper“ einwirken sowie den Aspekt der Kulturvermittlung für ein breites Publikum mitberücksichtigen. Die Stellung der Volksoper Wien im Kreis der internationalen Häuser ähnlicher Ausrichtung ist zu erhalten und auszubauen. Das qualitativ hervorragende Angebot an Operette und Spieloper ist zu erhalten. Wesentliche Grundlage der künstlerischen Qualität des Repertoiretheaters mit breitgefächertem Spielplan ist das Orchester, das im erforderlichen Umfang aufrechtzuerhalten ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40087609","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40137932","since":"2012-04-25","amended_by":"BGBl. I Nr. 33/2012"} -->
 
 **2. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -52,14 +52,13 @@ language_status: "official"
 § 3. (1) Zur Führung des Betriebes im Sinne des kulturpolitischen Auftrages gemäß § 2 der im Bundestheaterverband vereinten Bühnen „Burgtheater”, „Staatsoper” und „Volksoper” wird der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen folgende Gesellschaften mit beschränkter Haftung mit einem Stammkapital von jeweils zwei Millionen Schilling mit folgenden Firmen zu errichten:
 - 1. die „Bundestheater-Holding Gesellschaft mit beschränkter Haftung”, abgekürzt „Bundestheater-Holding GmbH”;
 - 2. die „Burgtheater Gesellschaft mit beschränkter Haftung”, abgekürzt „Burgtheater GmbH”;
-- 3. die „Wiener Staatsoper Gesellschaft mit beschränkter Haftung”,
-abgekürzt „Wiener Staatsoper GmbH”;
+- 3. die „Wiener Staatsoper Gesellschaft mit beschränkter Haftung”, abgekürzt „Wiener Staatsoper GmbH”;
 - 4. die „Volksoper Wien Gesellschaft mit beschränkter Haftung”, abgekürzt „Volksoper Wien GmbH”;
-- 5. die „Theaterservice Gesellschaft mit beschränkter Haftung”, abgekürzt „Theaterservice GmbH”.
+- 5. die „ART for ART Theaterservice Gesellschaft mit beschränkter Haftung, abgekürzt „ART for ART Theaterservice GmbH“ (im Folgenden „Theaterservice GmbH”).
 (2) Soweit dieses Gesetz keine abweichenden Vorschriften enthält, ist auf die Gesellschaften gemäß Abs. 1 das Gesetz über die Gesellschaften mit beschränkter Haftung (GmbHG), RGBl. Nr. 58/1906, anzuwenden.
 (3) Die Bundestheater-Holding GmbH steht zu 100% im Eigentum des Bundes und wird mit der Eintragung der Gesellschaften gemäß Abs. 1 Z 2 bis 5 in das Firmenbuch Eigentümerin aller Geschäftsanteile dieser Gesellschaften. Die Übertragung von Geschäftsanteilen an den Gesellschaften gemäß Abs. 1 Z 1 bis 4 an Dritte ist unzulässig. Ab dem 1. September 2004 ist der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen bis zu 49 vH der Geschäftsanteile an der Theaterservice GmbH an Dritte zu übertragen. Die Übertragung bedarf der Zustimmung der Bundesregierung.
 (4) Die Gesellschaften gemäß Abs. 1 Z 2 bis 5 werden im folgenden auch als Tochtergesellschaften und die Gesellschaften gemäß Abs. 1 Z 2 bis 4 auch als Bühnengesellschaften bezeichnet.
-(5) Die Ausübung der Gesellschafterrechte an der Bundestheater-Holding GmbH für den Bund obliegt der Bundesministerin für Unterricht, Kunst und Kultur.
+(5) Die Ausübung der Gesellschafterrechte an der Bundestheater-Holding GmbH für den Bund obliegt dem Bundesminister/der Bundesministerin für Unterricht, Kunst und Kultur.
 (6) Der Sitz der Gesellschaften ist Wien. Das Geschäftsjahr beginnt jeweils mit dem 1. September.
 (7) Die Gründererklärungen sind für alle Gesellschaften vom Bundesminister / von der Bundesministerin für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Finanzen abzugeben.
 
@@ -155,7 +154,7 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 § 11. Die Bundestheater-Holding GmbH ist als Arbeitgeber für ihre Arbeitnehmer und für die Arbeitnehmer der Tochtergesellschaften kollektivvertragsfähig. Die Bundestheater-Holding GmbH ist zuständig, für die Tochtergesellschaften Kollektivverträge zu schließen. In den Kollektivverträgen sind die Tochtergesellschaften zu ermächtigen, Betriebsvereinbarungen zu schließen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40087612","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40137933","since":"2012-04-25","amended_by":"BGBl. I Nr. 33/2012"} -->
 
 **3. Abschnitt**
 **Organisation der Gesellschaften**
@@ -164,10 +163,10 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 (2) Die Bühnengesellschaften haben jeweils zwei Geschäftsführer, einen für die künstlerischen Angelegenheiten (künstlerischer Geschäftsführer) und einen für die kaufmännischen Angelegenheiten (kaufmännischer Geschäftsführer).
 (3) Auf die Bestellung der künstlerischen Geschäftsführer findet das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, mit der Maßgabe Anwendung, daß mit dieser Funktion auch Personen betraut werden können, die sich nicht im Rahmen der Ausschreibung um diese Funktion beworben haben. Die erstmalige Wiederbestellung kann ohne Ausschreibung erfolgen. Die Bestellung der künstlerischen Geschäftsführer erfolgt durch den Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur nach Anhörung des Aufsichtsrates der betreffenden Bühnengesellschaft. Sie können die Bezeichnung „Direktor” führen und sind in künstlerischen Belangen weisungsfrei.
 (4) Vor der Bestellung der kaufmännischen Geschäftsführer der Bühnengesellschaften ist der betreffende künstlerische Geschäftsführer zu hören.
-(5) Besteht in den Angelegenheiten der Geschäftsführung der Bühnengesellschaften, die vom kaufmännischen und künstlerischen Geschäftsführer gemeinsam zu besorgen sind, keine Einigung, ist die Auffassung des künstlerischen Geschäftsführers entscheidend (Dirimierungsrecht). Derartige Entscheidungen sind dem Aufsichtsrat zur Kenntnis zu bringen. Die Geschäftsführer sind an die Beschlüsse des Aufsichtsrates gebunden.
+(5) Besteht in den Angelegenheiten der Geschäftsführung der Bühnengesellschaften, die vom kaufmännischen und künstlerischen Geschäftsführer gemeinsam zu besorgen sind, keine Einigung, ist die Auffassung des künstlerischen Geschäftsführers entscheidend (Dirimierungsrecht). Derartige Entscheidungen sind dem Aufsichtsrat unverzüglich zur Kenntnis zu bringen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40087613","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 13","id":"NOR40137934","since":"2012-04-25","amended_by":"BGBl. I Nr. 33/2012"} -->
 
 **Aufsichtsrat**
 § 13. (1) Die Gesellschaften gemäß § 3 Abs. 1 haben jeweils einen Aufsichtsrat.
@@ -185,41 +184,61 @@ Der Bund räumt der Bundestheater-Holding GmbH an den Liegenschaften gemäß Z 1
 - 4. ein Mitglied wird vom Bundeskanzler entsandt und
 - 5. ein Mitglied wird von der Bundestheater-Holding GmbH entsandt.
 (5) Die Aufsichtsräte gemäß Abs. 4 Z 1, Z 3 und 4 sind für die Tochtergesellschaften gemäß § 3 Abs. 4 jeweils personenident zu bestellen beziehungsweise zu entsenden.
-(6) Die Aufsichtsräte gemäß Abs. 3 Z 1, 3 und 4 sowie gemäß Abs. 4 Z 1, 3 und 4 sind gegenüber der Bundesministerin für Unterricht, Kunst und Kultur bzw. gegenüber dem entsendenden Bundesminister über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
+(6) Die Aufsichtsräte gemäß Abs. 3 Z 1, 3 und 4 sowie gemäß Abs. 4 Z 1, 3 und 4 sind gegenüber dem Bundesminister/der Bundesministerin für Unterricht, Kunst und Kultur bzw. gegenüber dem entsendenden Bundesminister/der entsendenden Bundesministerin über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
 (7) Die Aufsichtsräte gemäß Abs. 3 und Abs. 4 werden auf die Funktionsdauer von fünf Jahren bestellt. Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Aufsichtsrates. Scheidet ein Mitglied vorzeitig aus dem Aufsichtsrat aus, ist der Aufsichtsrat durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat der Aufsichtsrat die Geschäfte so lange weiterzuführen, bis der neu bestellte Aufsichtsrat zusammentritt.
 (8) Die in Abs. 7 angeführten Aufsichtsratmitglieder können vor Ablauf der Funktionsperiode vom bestellenden oder entsendenden Organ von ihrer Funktion abberufen werden, wenn
 - 1. das Mitglied dies beantragt;
 - 2. das Mitglied sich der Vernachlässigung seiner Pflichten schuldig macht;
 - 3. das Mitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist.
 (9) Der Aufsichtsrat der Bundestheater-Holding GmbH hat folgende Aufgaben:
-- 1. Erstattung von Vorschlägen an den Gesellschafter der Bundestheater-Holding GmbH zur Bestellung der Abschlußprüfer des Jahresabschlusses und Feststellung des Jahresabschlusses der Gesellschaft;
-- 2. Genehmigung der mehrjährigen Gesamtplanungen der Holding;
-- 3. Entgegennahme von Berichten über die Gestion, den Kosten- und Ertragsverlauf und die innerbetriebliche Budgetkontrolle der Holding und der Tochtergesellschaften;
-- 4. Genehmigung der Richtlinien gemäß § 4 Abs. 1 Z 2;
-- 5. Genehmigung der Konzernrichtlinien für die Holding und für die Tochtergesellschaften;
-- 6. Genehmigung der Kollektivverträge und von Betriebsvereinbarungen von grundsätzlicher Bedeutung der Holding und der Tochtergesellschaften;
-- 7. Erlassung einer Geschäftsordnung für Geschäftsführung der Bundestheater-Holding GmbH, in der unter Beachtung des § 30j GmbHG Betragsgrenzen für Investitionen, Kreditaufnahmen und Dienstverträge, ab denen die Zustimmung des Aufsichtsrates einzuholen ist, festzulegen sind;
-- 8. Genehmigung von Beteiligungen und Austöchterungen der Holding und der Tochtergesellschaften;
-- 9. Zustimmung zur Abberufung der kaufmännischen Geschäftsführer der Töchter mit zwei Drittel Mehrheit;
-- 10. Zustimmung zur Bestellung der Abschlußprüfer des Jahresabschlusses der Tochtergesellschaften;
-- 11. Zustimmung zur Feststellung des Jahresabschlusses der Tochtergesellschaften;
-- 12. Genehmigung der Controllingberichte der Holding;
-- 13. Genehmigung des Vorschlages gemäß § 7 Abs. 4 an den Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur;
-- 14. Genehmigung der Geschäftsordnungen der Aufsichtsräte der Tochtergesellschaften.
+- 1. Erstattung von Vorschlägen an den Gesellschafter der Bundestheater-Holding GmbH zur Bestellung der Abschlussprüfer des Jahresabschlusses und Feststellung des Jahresabschlusses der Gesellschaft;
+- 2. Entgegennahme von Berichten über die Gestion, den Kosten- und Ertragsverlauf und die innerbetriebliche Budgetkontrolle der Holding und der Tochtergesellschaften;
+- 3. Erlassung einer Geschäftsordnung für Geschäftsführung der Bundestheater-Holding GmbH, in der unter Beachtung des § 30j GmbHG Betragsgrenzen für Investitionen, Kreditaufnahmen und Dienstverträge, ab denen die Zustimmung des Aufsichtsrates einzuholen ist, festzulegen sind;
+- 4. Genehmigung der Geschäftsordnungen der Aufsichtsräte der Tochtergesellschaften;
+- 5. Genehmigung der Controllingberichte der Holding.
+(9a) Folgende Geschäfte sollen nur mit Zustimmung des Aufsichtsrats vorgenommen werden:
+- 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 UGB), der Erwerb, die Veräußerung und die Stilllegung von Unternehmen und Betrieben sowie Austöchterungen der Holding und der Tochtergesellschaften;
+- 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
+- 3. die Errichtung und die Schließung von Zweigniederlassungen;
+- 4. Investitionen, die bestimmte Anschaffungskosten im Einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 5. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten Betrag im Einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 6. die Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehört;
+- 7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
+- 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik; insbesondere der mehrjährigen Gesamtplanungen der Holding;
+- 9. die Festlegung des Jahresbudgets der Gesellschaft im Rahmen der mehrjährigen Gesamtplanung;
+- 10. die Festlegung von Konzernrichtlinien für die Holding und deren Tochtergesellschaften sowie der Richtlinien gemäß § 4 Abs. 1 Z 2;
+- 11. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an Geschäftsführer und leitende Angestellte im Sinne des § 80 Abs. 1 des Aktiengesetzes 1965;
+- 12. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten; dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat;
+- 13. die Übernahme einer leitenden Stellung (§ 80 des Aktiengesetzes) in der Gesellschaft innerhalb von zwei Jahren nach Zeichnung des Bestätigungsvermerks durch den Abschlussprüfer, durch den Konzernabschlussprüfer, durch den Abschlussprüfer eines bedeutenden verbundenen Unternehmens oder durch den den jeweiligen Bestätigungsvermerk unterzeichnenden Wirtschaftsprüfer sowie eine für ihn tätige Person, die eine maßgeblich leitende Funktion bei der Prüfung ausgeübt hat, soweit dies nicht gemäß § 271c UGB untersagt ist;
+- 14. der Abschluss von Kollektivverträgen und von Betriebsvereinbarungen von grundsätzlicher Bedeutung der Holding und der Tochtergesellschaften;
+- 15. die Abberufung der kaufmännischen Geschäftsführer der Tochtergesellschaften mit Zweidrittelmehrheit;
+- 16. die Bestellung der Abschlussprüfer des Jahresabschlusses der Tochtergesellschaften;
+- 17. die Feststellung des Jahresabschlusses der Tochtergesellschaften;
+- 18. Erstattung des Vorschlages gemäß § 7 Abs. 4 an den Bundesminister/die Bundesministerin für Unterricht, Kunst und Kultur.
+(9b) Zu den in Abs. 9a Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betragsgrenzen festsetzen, zu den in Abs. 9a Z 4, 5 und 6 genannten Geschäften hat er Betragsgrenzen festzusetzen. Der Gesellschaftsvertrag oder der Aufsichtsrat kann auch anordnen, dass bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
 (10) Die Aufsichtsräte der Tochtergesellschaften haben jeweils folgende Aufgaben:
-- 1. Erstattung von Vorschlägen an die Bundestheater-Holding GmbH zur Bestellung der Abschlußprüfer des Jahresabschlusses und zur Feststellung des Jahresabschlusses der Gesellschaft;
-- 2. Genehmigung der Richtlinien für die Gesellschaft;
-- 3. Genehmigung der Controllingberichte der Gesellschaft;
-- 4. Genehmigung der mehrjährigen Gesamtplanungen der Gesellschaft;
-- 5. Genehmigung der Jahresbudgets der Gesellschaft im Rahmen der mehrjährigen Gesamtplanung;
-- 6. Entgegennahme von Berichten über Gestion, den Kosten- und Ertragsverlauf und die innerbetriebliche Budgetkontrolle und interne Revision sowie über die künstlerische und administrative Planung der Gesellschaft;
-- 7. Genehmigung der Betriebsvereinbarungen der Gesellschaft;
-- 8. Genehmigung von Beteiligungen und Austöchterungen der Gesellschaft;
-- 9. Genehmigung des Erwerbs der Veräußerung und Belastung von Liegenschaften der Gesellschaft;
-- 10. Genehmigung der dauernden Errichtung von zusätzlichen Spielstätten oder der Aufgabe von Spielstätten durch die Bühnengesellschaft;
-- 11. Erlassung einer Geschäftsordnung für die Geschäftsführung, in der unter Beachtung des § 30j GmbHG Betragsgrenzen für Investitionen, Kreditaufnahmen und Dienstverträge, ab denen die Zustimmung des Aufsichtsrates einzuholen ist, festzulegen sind;
-- 12. Genehmigung der Festlegung der grundlegenden Struktur der Eintritts- und Abonnementpreise der Bühnengesellschaft.
-(11) Die Aufsichtsräte nehmen die in Abs. 9 und 10 vorgesehenen Aufgaben zusätzlich zu den in anderen Bundesgesetzen normierten Aufgaben wahr.
+- 1. Erstattung von Vorschlägen an den/die Gesellschafter zur Bestellung der Abschlussprüfer des Jahresabschlusses und zur Feststellung des Jahresabschlusses der Gesellschaft;
+- 2. Entgegennahme von Berichten über Gestion, den Kosten- und Ertragsverlauf und die innerbetriebliche Budgetkontrolle und interne Revision sowie über die künstlerische und administrative Planung der Gesellschaft;
+- 3. Erlassung einer Geschäftsordnung für die Geschäftsführung, in der unter Beachtung des § 30j GmbHG Betragsgrenzen für Investitionen, Kreditaufnahmen und Dienstverträge, ab denen die Zustimmung des Aufsichtsrates einzuholen ist, festzulegen sind;
+- 4. die Genehmigung der Controllingberichte der Gesellschaft.
+(10a) Folgende Geschäfte sollen nur mit Zustimmung des Aufsichtsrats vorgenommen werden:
+- 1. der Erwerb und die Veräußerung von Beteiligungen (§ 228 UGB), der Erwerb, die Veräußerung und die Stilllegung von Unternehmen und Betrieben sowie Austöchterungen der Gesellschaft;
+- 2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften;
+- 3. die Errichtung und die Schließung von Zweigniederlassungen sowie die dauernde Errichtung von zusätzlichen Spielstätten oder der Aufgabe von Spielstätten durch die Bühnengesellschaft;
+- 4. Investitionen, die bestimmte Anschaffungskosten im Einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 5. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten Betrag im Einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+- 6. die Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehört;
+- 7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
+- 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik, insbesondere der mehrjährigen Gesamtplanungen der Gesellschaft;
+- 9. die Festlegung des Jahresbudgets der Gesellschaft im Rahmen der mehrjährigen Gesamtplanung;
+- 10. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an Geschäftsführer und leitende Angestellte im Sinne des § 80 Abs. 1 des Aktiengesetzes;
+- 11. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten; dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat;
+- 12. die Übernahme einer leitenden Stellung (§ 80 des Aktiengesetzes) in der Gesellschaft innerhalb von zwei Jahren nach Zeichnung des Bestätigungsvermerks durch den Abschlussprüfer, durch den Konzernabschlussprüfer, durch den Abschlussprüfer eines bedeutenden verbundenen Unternehmens oder durch den den jeweiligen Bestätigungsvermerk unterzeichnenden Wirtschaftsprüfer sowie eine für ihn tätige Person, die eine maßgeblich leitende Funktion bei der Prüfung ausgeübt hat, soweit dies nicht gemäß § 271c UGB untersagt ist.
+- 13. der Abschluss der Betriebsvereinbarungen der Gesellschaft;
+- 14. die Festlegung der grundlegenden Struktur der Eintritts- und Abonnementpreise der Bühnengesellschaft.
+(10b) Zu den in Abs. 10a Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betragsgrenzen festsetzen, zu den in Abs. 10a Z 4, 5 und 6 genannten Geschäften hat er Betragsgrenzen festzusetzen. Der Gesellschaftsvertrag oder der Aufsichtsrat kann auch anordnen, dass bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
+(11) Die Aufsichtsräte nehmen die in Abs. 9 bis 10b vorgesehenen Aufgaben zusätzlich zu den in anderen Bundesgesetzen normierten Aufgaben wahr.
+(11a) Beschlüsse über Maßnahmen, die der Zustimmung oder Genehmigung des Aufsichtsrates bedürfen, sind für die Geschäftsführung bindend.
 (12) Beschlüsse des Aufsichtsrates, zu deren Umsetzung zusätzliche Budgetmittel zu den in § 7 Abs. 2 vorgesehenen aufzuwenden sind, bedürfen der Zustimmung der vom Bundesminister / von der Bundesministerin für Unterricht, Kunst und Kultur gemäß § 13 Abs. 3 Z 1 und Abs. 4 Z 1 bestellten und der vom Bundesminister für Finanzen gemäß § 13 Abs. 3 Z 3 und Abs. 4 Z 3 entsandten Mitglieder
 
 ## § 14
@@ -379,20 +398,21 @@ Teilnahmeberechtigt und aktiv wahlberechtigt an der Wahlveranstaltung sind Perso
 § 31. Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag sind, soweit nicht bereits erfolgt, alle Maßnahmen zu setzen, die für eine unverzügliche Aufnahme der Tätigkeit der Gesellschaften erforderlich sind. Der Vorsitzende des Aufsichtsrates der Bundestheater-Holding GmbH hat unverzüglich nach Eintritt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 die Wahl der Mitglieder des Publikumsforums gemäß § 16 Abs. 2 durchzuführen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40124796","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 31a","id":"NOR40137936","since":"2012-04-25","amended_by":"BGBl. I Nr. 33/2012"} -->
 
 § 31a. (1) § 7 Abs. 2 in der Fassung BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Es treten mit 1. Jänner 2007 § 7 Abs. 2 und 4 sowie mit 1. März 2007 §§ 3, 4, 12, 13, 17, 18 und 32 in der Fassung des Budgetbegleitgesetzes 2007, BGBl. I Nr. 24, in Kraft.
 (3) Es treten mit 1. Jänner 2009 § 7 Abs. 2 sowie mit 1. Februar 2009 § 32 Z 4 und 7 in der Fassung des Budgetbegleitgesetzes 2009, BGBl. I Nr. 52, in Kraft.
 (4) § 5 Abs. 3, § 7 Abs. 2 und § 10 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(5) § 13 Abs. 2, 3 und 8 sowie § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2012, treten mit 1. September 2014 in Kraft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40106156","since":"2009-02-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 32","id":"NOR40137937","since":"2012-04-25","amended_by":"BGBl. I Nr. 33/2012"} -->
 
 **Vollziehung**
 § 32. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 3 Abs. 1, Abs. 3 und 7, § 7 Abs. 2 und 3, § 13 Abs. 12 und des § 27 der Bundesminister / die Bundesministerin für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. hinsichtlich des § 5 Abs. 1 und 2 der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Unterricht, Kunst und Kultur;
+- 2. hinsichtlich des § 5 Abs. 1 und 2 der Bundesminister/die Bundesministerin für Finanzen im Einvernehmen mit dem Bundesminister der Bundesministerin für Unterricht, Kunst und Kultur;
 - 3. hinsichtlich des § 5 Abs. 2 vorletzter Satz, § 7 Abs. 1, § 8, soweit dieser nicht Gerichts- und Justizverwaltungsgebühren oder Bundesverwaltungsabgaben betrifft, § 13 Abs. 3 Z 3, § 13 Abs. 4 Z 3, § 17 Abs. 5, § 21 Abs. 1 bis 3 der Bundesminister für Finanzen;
 - 4. hinsichtlich des § 11, § 17 Abs. 4, § 21 Abs. 4 und § 22 der Bundesminister für Arbeit, Soziales und Konsumentenschutz;
 - 5. hinsichtlich des § 13 Abs. 3 Z 4 und § 13 Abs. 4 Z 4 der Bundeskanzler;
