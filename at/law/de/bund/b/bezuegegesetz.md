@@ -692,7 +692,7 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
   - b) für die darüber liegenden Teile der wiederkehrenden Leistung sowie für die diesen Teilen entsprechenden Teile der Sonderzahlungen um jeweils 11,7 Prozentpunkte.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR40113177","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR40137742","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 ABSCHNITT III
 **Artikel VII**
@@ -747,6 +747,7 @@ ABSCHNITT III
 (23) § 34 Abs. 2 und § 42 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten mit 1. Juli 2004 in Kraft.
 (24) § 49e Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2009 tritt mit 14. Juli 2009 in Kraft.
 (25) Die §§ 28 Abs. 2 und 44e Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(26) § 44n Z 2 lit. a und b in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
