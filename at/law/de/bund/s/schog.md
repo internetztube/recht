@@ -131,13 +131,13 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (7) (Grundsatzbestimmung) Die Ausführungsgesetze der Länder haben jene Regelungen vorzusehen, die zur Durchführung von Schulmodellen im Sinne dieser Bestimmung erforderlich sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40130075","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40138546","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 § 8. Begriffsbestimmungen
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - a) Unter öffentlichen Schulen jene Schulen, die von gesetzlichen Schulerhaltern (Artikel 14 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung des Bundesverfassungsgesetzes vom 18. Juli 1962, BGBl. Nr. 215) errichtet und erhalten werden;
 - b) unter Privatschulen jene Schulen, die von anderen als den gesetzlichen Schulerhaltern errichtet und erhalten werden und gemäß den Bestimmungen des Privatschulgesetzes, BGBl. Nr. 244/1962, zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind;
-- c) unter Schülern auch Studierende an Schulen für Berufstätige;
+- c) unter Schülern auch Studierende an in Semester gegliederten Sonderformen mit modularer Unterrichtsorganisation;
 - d) unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit oder im Falle des Religionsunterrichtes auf Grund der Bestimmungen des Religionsunterrichtsgesetzes vom Besuch abgemeldet worden sind;
 - e) unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen gewählt werden kann und der gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
 - f) unter verbindlichen Übungen jene Unterrichtsveranstaltungen, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit sind, und die nicht beurteilt werden;
@@ -154,6 +154,7 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
 - k) unter Richtwert jene Klassenschülerzahl, welche durch landesausführungsgesetzliche Regelungen unter Bedachtnahme auf Über- und Unterschreitungen anzustreben ist. Der Richtwert bildet zugleich eine der Grundlagen für die im Rahmen der Stellenpläne vom Bund zur Verfügung zu stellenden Ressourcen, die bei Überschreitung des Richtwertes auch für andere Maßnahmen der Förderung am jeweiligen Schulstandort zum Einsatz kommen können;
 - l) unter Erziehern Personen, die die Reife- und Diplomprüfung bzw. die Diplomprüfung einer Bildungsanstalt für Sozialpädagogik oder einer Bildungsanstalt für Kindergartenpädagogik (Zusatzausbildung Hortpädagogik) erfolgreich abgelegt haben;
 - m) unter Freizeitpädagogen (Erziehern für die Freizeit an ganztägigen Schulformen) Personen mit erfolgreichem Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006.
+- n) unter differenzierten Pflichtgegenständen die Unterrichtsgegenstände Deutsch, Mathematik und Lebende Fremdsprache, in denen an der Neuen Mittelschule ab der 7. Schulstufe eine Unterscheidung nach grundlegender und vertiefter Allgemeinbildung erfolgt, wobei die Inhalte der vertieften Allgemeinbildung eine Auseinandersetzung mit den grundlegenden Bildungsinhalten in einer über die Grundanforderungen hinausgehenden Art auf einem höheren Komplexitätsgrad vorzusehen haben;
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40136101","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -216,7 +217,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen-, schul- oder schulartenübergreifende Tagesbetreuung jedenfalls ab 15, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung jedenfalls ab 12 angemeldeten Schülern zu führen ist.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40119286","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
+<!-- {"label":"§ 8e","id":"NOR40138547","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Sprachförderkurse**
 § 8e. (1) In den Schuljahren 2010/11 und 2011/12 können Sprachförderkurse eingerichtet werden, die die Aufgabe haben, Schülern von Volksschulen, Hauptschulen, Polytechnischen Schulen sowie der Unterstufe der allgemein bildenden höheren Schulen, die gemäß § 4 Abs. 2 lit. a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen wurden, jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen. Sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch einzelne Schüler auch nach kürzerer Dauer beendet werden.
@@ -224,7 +225,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 - 1. in der Volksschule an Stelle der in § 10 Abs. 1, Abs. 2 lit. a und Abs. 3 Z 1 genannten Pflichtgegenstände der Lehrplan-Zusatz „Deutsch für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“,
 - 2. in der Hauptschule an Stelle der in § 16 Abs. 1 Z 1 genannten Pflichtgegenstände der Pflichtgegenstand „Deutsch“ unter Zugrundelegung der für Deutsch als Zweitsprache vorgesehenen besonderen didaktischen Grundsätze und
 - 3. in der Polytechnischen Schule an Stelle der in § 29 Abs. 1 lit. a und b genannten Pflichtgegenstände der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“ Anwendung. Sprachförderkurse können auch integrativ im Unterricht der in Z 1 bis 3 genannten Pflichtgegenstände stattfinden.
-(3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2010/11 und 2011/12 Sprachförderkurse jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens zwei Unterrichtsjahre und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
+(3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2010/11 und 2011/12 Sprachförderkurse jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens zwei Unterrichtsjahre und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40100878","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
@@ -276,7 +277,7 @@ Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtli
 (7) Volksschulen können als ganztägige Volksschulen geführt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40100880","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40138323","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Organisationsformen der Volksschule**
 § 12. (1) Volksschulen sind
@@ -286,7 +287,7 @@ zu führen.
 (2) Die Grundschule ist in der Grundstufe I 1. mit einem getrennten Angebot von Vorschulstufe (bei Bedarf) sowie 1. und 2. Schulstufe oder 2. mit einem gemeinsamen Angebot von Schulstufen der Grundstufe I zu führen.
 (2a) Volksschulen sind je nach den örtlichen Erfordernissen zu führen
 - 1. als selbständige Volksschulen oder
-- 2. als Volksschulklassen, die einer Hauptschule oder einer Sonderschule angeschlossen sind, oder
+- 2. als Volksschulklassen, die einer Hauptschule, einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Volksschule.
 (3) Über die Organisationsform gemäß Abs. 1 bis 2a entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium).
 
@@ -377,6 +378,46 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 **Klassenschülerzahl**
 § 21. Die Klassenschülerzahl an der Hauptschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
 
+## § 21d
+<!-- {"label":"§ 21d","id":"NOR40138327","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+
+**b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Neuen Mittelschulen**
+**Aufbau der Neuen Mittelschule**
+§ 21d. (1) Die Neue Mittelschule umfasst vier Schulstufen (5. bis 8. Schulstufe).
+(2) Die Schüler der Neuen Mittelschule sind in Klassen zusammenzufassen. Jeder Schulstufe hat eine Klasse zu entsprechen. Nach Maßgabe pädagogischer oder organisatorischer Anforderungen (zB geringe Schülerzahl) können mehrere Schulstufen in einer Klasse zusammengefasst werden.
+(3) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von nicht behinderten Schülern und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Klassen der Neuen Mittelschule und Sonderschulklassen gemeinsam geführt werden.
+(4) Neue Mittelschulen können als ganztägige Schulen geführt werden.
+
+## § 21e
+<!-- {"label":"§ 21e","id":"NOR40138328","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+
+**Organisationsformen der Neuen Mittelschule**
+§ 21e. Neue Mittelschulen sind je nach den örtlichen Erfordernissen zu führen
+- 1. als selbstständige Neue Mittelschulen oder
+- 2. als Klassen einer Neuen Mittelschule, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
+- 3. als Expositurklassen einer selbstständigen Neuen Mittelschule.
+Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Bezirksschulrates (Kollegium) zu entscheiden.
+
+## § 21f
+<!-- {"label":"§ 21f","id":"NOR40138329","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+
+**Sonderformen der Neuen Mittelschule**
+§ 21f. Als Sonderformen können Neue Mittelschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung geführt werden.
+
+## § 21g
+<!-- {"label":"§ 21g","id":"NOR40138330","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+
+**Lehrer**
+§ 21g. (1) Der Unterricht in den Neuen Mittelschulen ist durch Fachlehrer zu erteilen. Für den Unterricht von Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrer zusätzlich einzusetzen.
+(2) Für jede Neue Mittelschule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
+(3) § 13 Abs. 2a und 3 ist anzuwenden.
+
+## § 21h
+<!-- {"label":"§ 21h","id":"NOR40138331","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+
+**Klassenschülerzahl**
+§ 21h. Die Klassenschülerzahl an der Neuen Mittelschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12126494","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
 
@@ -393,22 +434,22 @@ Lehrplan der Sonderschule
 (2) Soweit für einzelne Arten der Sonderschule eigene Lehrpläne erlassen werden, ist in diesen vorzusehen, daß Schüler in jenen Unterrichtsgegenständen nach dem Lehrplan der Volksschule, der Hauptschule oder der Polytechnischen Schule unterrichtet werden können, in denen ohne Überforderung die Erreichung des Lehrzieles erwartet werden kann.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40136103","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40138334","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **b) Grundsatzgesetzliche Bestimmungen über die äußere Organisation der öffentlichen Sonderschulen.**
 **Aufbau der Sonderschule**
 § 24. (1) Die Sonderschule umfasst neun Schulstufen. Die letzte Schulstufe ist das Berufsvorbereitungsjahr.
 (2) Die Einteilung der Klassen richtet sich nach dem Alter und der Bildungsfähigkeit der Schüler. In den Unterrichtsgegenständen Deutsch und Mathematik ist die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen, wenn dadurch der individuellen Lernsituation der Schüler besser entsprochen werden kann.
-(3) Für Sonderschulen, die nach dem Lehrplan der Volksschule, der Hauptschule oder der Polytechnischen Schule geführt werden, finden die §§ 11, 18 und 30 insoweit Anwendung, als dies die Aufgabe der Sonderschule zuläßt.
+(3) Für Sonderschulen, die nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule geführt werden, finden die §§ 11, 18, 21d und 30 insoweit Anwendung, als dies die Aufgabe der Sonderschule zulässt.
 (4) Sonderschulen können als ganztägige Sonderschulen geführt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12127402","since":"1998-08-19","amended_by":"BGBl. I Nr. 132/1998"} -->
+<!-- {"label":"§ 25","id":"NOR40138335","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
-§ 25. Organisationsformen der Sonderschule.
+**§ 25. Organisationsformen der Sonderschule.**
 (1) Sonderschulen sind je nach den örtlichen Erfordernissen zu führen
 - a) als selbständige Schulen oder
-- b) als Sonderschulklassen, die einer Volks- oder Hauptschule oder einer Polytechnischen Schule oder einer Sonderschule anderer Art angeschlossen sind.
+- b) als Sonderschulklassen, die einer Volks- oder Hauptschule, einer Neuen Mittelschule oder einer Polytechnischen Schule oder einer Sonderschule anderer Art angeschlossen sind.
 Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet § 12 Abs. 2 und 3 Anwendung. Im Falle der lit. b ist bei ganztägigen Schulformen im Betreuungsteil eine integrative Gruppenbildung anzustreben. Ferner können in einer Sonderschulklasse Abteilungen eingerichtet werden, die verschiedenen Sonderschularten entsprechen.
 (2) Folgende Arten von Sonderschulen kommen in Betracht:
 - a) Allgemeine Sonderschule (für leistungsbehinderte oder lernschwache Kinder);
@@ -421,10 +462,10 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 - h) Sondererziehungsschule (für erziehungsschwierige Kinder);
 - i) Sonderschule für schwerstbehinderte Kinder;
 (Anm.: lit. j aufgehoben durch BGBl. Nr. 323/1975)
-(3) Die im Abs. 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung „Volksschule“, „Hauptschule“ bzw. „Polytechnische Schule“ in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
-(4) In Krankenanstalten und ähnlichen Einrichtungen könnnen für schulpflichtige Kinder nach Maßgabe der gesundheitlichen Voraussetzungen Klassen bzw. ein kursmäßiger Unterricht nach dem Lehrplan der Volksschule, der Hauptschule, der Polytechnischen Schule oder einer Sonderschule eingerichtet werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen und Kurse können auch „Heilstättenschulen“ eingerichtet werden.
+(3) Die im Abs. 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung „Volksschule“, „Hauptschule“, „Neue Mittelschule“ bzw. „Polytechnische Schule“ in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
+(4) In Krankenanstalten und ähnlichen Einrichtungen könnnen für schulpflichtige Kinder nach Maßgabe der gesundheitlichen Voraussetzungen Klassen bzw. ein kursmäßiger Unterricht nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule, der Polytechnischen Schule oder einer Sonderschule eingerichtet werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen und Kurse können auch „Heilstättenschulen“ eingerichtet werden.
 (5) Den im Abs. 2 angeführten Arten von Sonderschulen können Klassen für mehrfach behinderte Kinder angeschlossen werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen können auch Sonderschulen für mehrfach behinderte Kinder geführt werden.
-(6) An Volks-, Haupt- und Sonderschulen sowie an Polytechnischen Schulen können therapeutische und funktionelle Übungen in Form von Kursen durchgeführt werden. Ferner können für Schüler an Volks- und Hauptschulen, bezüglich deren ein Verfahren gemäß § 8 des Schulpflichtgesetzes 1985 eingeleitet wurde, Kurse zur Überprüfung des sonderpädagogischen Förderbedarfs durchgeführt werden.
+(6) An Volks- und Hauptschulen, Neuen Mittelschulen und Sonderschulen sowie an Polytechnischen Schulen können therapeutische und funktionelle Übungen in Form von Kursen durchgeführt werden. Ferner können für Schüler an Volksschulen, Hauptschulen und Neuen Mittelschulen, bezüglich deren ein Verfahren gemäß § 8 des Schulpflichtgesetzes 1985 eingeleitet wurde, Kurse zur Überprüfung des sonderpädagogischen Förderbedarfs durchgeführt werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12118434","since":"1962-08-09"} -->
@@ -484,12 +525,12 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 (4) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40100886","since":"2008-08-09","amended_by":"BGBl. I Nr. 116/2008"} -->
+<!-- {"label":"§ 31","id":"NOR40138336","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Organisationsformen der Polytechnischen Schule**
 § 31. Polytechnische Schulen sind je nach den örtlichen Erfordernissen zu führen
 - 1. als selbständige Polytechnische Schulen oder
-- 2. als Klassen von Polytechnischen Schulen, die einer Volksschule, einer Hauptschule oder einer Sonderschule angeschlossen sind, oder
+- 2. als Klassen von Polytechnischen Schulen, die einer Volksschule, einer Hauptschule, einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Polytechnischen Schule.
 Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulgemeinschaftsausschusses, des Schulerhalters und des Bezirksschulrates (Kollegium) zu entscheiden.
 
@@ -1194,7 +1235,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Praxisschulen gemäß § 33a Abs. 1, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40136133","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 131","id":"NOR40138344","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1312,6 +1353,9 @@ hinsichtlich des 2. Semesters mit 1. Februar 2010 und hinsichtlich der weiteren 
 - 6. § 8a Abs. 2b, § 43 Abs. 1b, § 57 Abs. 2, § 71 Abs. 2, § 100 Abs. 2 sowie § 108 Abs. 2 treten mit 1. September 2017 in Kraft,
 - 7. § 132a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2012 folgenden Tag an erlassen werden, Verordnungen auf Grund der in Z 5 genannten Bestimmung allerdings bis spätestens zum Ablauf des 31. August 2016; sie treten frühestens mit den in Z 1, 2, 3 und 6 genannten Zeitpunkten bzw. mit den in Z 5 genannten Zeitpunkten in Kraft.
+(26) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten wie folgt in Kraft:
+- 1. § 3 Abs. 4 Z 2 und 2a, § 3 Abs. 6 Z 1, § 7 Abs. 7, § 7a samt Überschrift, § 8 lit. m und o, § 8e Abs. 1 und 2 Z 2, § 10 Abs. 3, II. Hauptstück, Teil A, Abschnitt I, 2a. Unterabschnitt hinsichtlich der §§ 21a bis 21c (nach Maßgabe des § 130a), § 22, § 23, § 33a Abs. 1, § 39 Abs. 2, § 40 Abs. 2a und 3a, § 55 Abs. 1a, § 68 Abs. 1 und Abs. 1 Z 3 und Z 4, § 97 Abs. 1a, § 105 Abs. 1a, sowie § 130a samt Überschrift treten mit 1. September 2012 in Kraft,
+- 2. (Grundsatzbestimmung) § 8e Abs. 3, § 12 Abs. 2a Z 2, II. Hauptstück, Teil A, Abschnitt I, 2a. Unterabschnitt hinsichtlich der §§ 21d bis 21h (nach Maßgabe des § 130a), § 24 Abs. 3, § 25 Abs. 1 lit. b, Abs. 3, 4 und 6 sowie § 31 Z 2 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
