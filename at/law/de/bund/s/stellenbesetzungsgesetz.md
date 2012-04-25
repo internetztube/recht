@@ -51,18 +51,28 @@ language_status: "official"
 (2) Die Veröffentlichung hat im „Amtsblatt zur Wiener Zeitung“ und zumindest einer weiteren bundesweit verbreiteten Tageszeitung zu erfolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12090332","since":"1998-03-01"} -->
+<!-- {"label":"§ 6","id":"NOR40137562","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Vertragsschablonen**
 § 6. (1) Die Bundesregierung hat Vertragsschablonen zu beschließen, die von Unternehmungen im Sinne des § 1, bei denen die finanzielle Beteiligung des Bundes gleich oder größer ist als die Summe der Beteiligung anderer Gebietskörperschaften, beim Abschluß von Verträgen zur Bestellung von Mitgliedern des Leitungsorgans anzuwenden sind. Im Falle von Unternehmungen weiterer Stufen im Sinne des Art. 126b Abs. 2 letzter Satz Bundes-Verfassungsgesetz ist das Vorliegen der Voraussetzungen des ersten Satzes für jede Stufe gesondert zu beurteilen.
-(2) Die Vertragsschablonen haben alle Elemente vorzusehen, die in Verträge zur Besetzung von Mitgliedern des Leitungsorgans aufgenommen werden dürfen. Sie haben einen Gesamtjahresbezug vorzusehen, neben dem nur erfolgsabhängige sonstige Leistungen zulässig sind. Die leistungs- und erfolgsorientierten Komponenten haben sich an der wirtschaftlichen Entwicklung der Unternehmung, insbesondere im Hinblick auf die Gewinn-, Umsatz- und Exportentwicklung sowie die Sicherung und Schaffung von Arbeitsplätzen, zu orientieren.
+(2) Die Vertragsschablonen haben alle Elemente vorzusehen, die in Verträge zur Besetzung von Mitgliedern des Leitungsorgans aufgenommen werden dürfen. Sie haben einen Gesamtjahresbezug vorzusehen, neben dem nur erfolgsabhängige sonstige Leistungen zulässig sind.
 (3) Eine allfällige Pensionsregelung in den Vertragsschablonen hat sich an § 15 Bundesbezügegesetz, BGBl. I Nr. 64/1997, zu orientieren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12090333","since":"1998-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR40137563","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Vertrag**
-§ 7. Die Verträge zur Bestellung von Mitgliedern des Leitungsorgans haben den Vertragsschablonen gemäß § 6 zu entsprechen. Weiters haben sich derartige Verträge an den in der jeweiligen Branche üblichen Verträgen zu orientieren und sind unter Zuziehung von Personalberatern, Wirtschaftstreuhändern oder ähnlicher fachlicher Beratung zu erstellen.
+§ 7. (1) Die Verträge zur Bestellung von Mitgliedern des Leitungsorgans haben den Vertragsschablonen gemäß § 6 zu entsprechen. Weiters haben sich derartige Verträge an den in der jeweiligen Branche üblichen Verträgen in folgender Weise zu orientieren:
+- 1. Bei Unternehmen, die
+  - a) überwiegend Leistungen im Rahmen eines „inhouse-Verhältnisses“ an den Bund zur Deckung dessen eigenen Bedarfs an Sach- und Dienstleistungen erbringen oder
+  - b) überwiegend aus Budgetmitteln des Bundes finanziert werden, es sei denn, sie oder mit ihnen verbundene Unternehmen bieten ihre Leistungen überwiegend im Wettbewerb an oder dienen der Förderungsabwicklung des Bundes,
+ist der Gesamtjahresbezug der Mitglieder des Leitungsorgans in Anlehnung an die im Bund für die Bediensteten in vergleichbarer Verantwortung und in vom Gesetz zeitlich begrenzten Funktionen vorgesehenen zu bemessen.
+- 2. Bei Unternehmen, die nicht unter Z 1 fallen, gelten für den Gesamtjahresbezug der Mitglieder des Leitungsorgans folgende Bemessungskriterien:
+  - a) Aufgaben des Mitglieds der Geschäftsleitung,
+  - b) durchschnittlicher Gesamtjahresbezug der Mitglieder von Leitungsorganen mit, soweit vorhanden, vergleichbaren Aufgaben in der Branche oder allenfalls in vergleichbaren Branchen, wobei auf vergleichbare Unternehmen der öffentlichen Hand im Inland und allenfalls in anderen Mitgliedstaaten der Europäischen Union Bedacht zu nehmen ist, sowie
+  - c) die wirtschaftliche Lage, der nachhaltige Erfolg und die Zukunftsaussichten des Unternehmens.
+(2) Leistungs- und erfolgsorientierte Komponenten zum Gesamtjahresbezug haben sich an der wirtschaftlichen Entwicklung des Unternehmens und den notwendigen Ressourcen der öffentlichen Hand zu orientieren.
+(3) Näheres zu Abs. 1 und 2 ist in der Vertragsschablonenverordnung zu regeln.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12090334","since":"1998-03-01"} -->
@@ -71,10 +81,11 @@ language_status: "official"
 § 8. (Verfassungsbestimmung) Die Landesgesetzgebung ist befugt, gleichartige Regelungen auf dem Gebiet des Zivilrechtes, wie sie in § 6 enthalten sind, für Unternehmungen gemäß § 1, soweit sie nicht unter § 6 fallen, zu erlassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12090335","since":"1998-03-01"} -->
+<!-- {"label":"§ 9","id":"NOR40137564","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten**
-§ 9. Dieses Bundesgesetz tritt mit 1. März 1998 in Kraft.
+§ 9. (1) Dieses Bundesgesetz tritt mit 1. März 1998 in Kraft.
+(2) §§ 6 und 7 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, sind auf alle bei Unternehmen gemäß § 6 Abs. 1 nach dem Inkrafttreten des genannten Bundesgesetzes vorgenommenen Betrauungen (Wiederbetrauungen) mit einer Geschäftsführungsfunktion anzuwenden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12090336","since":"1998-03-01"} -->
