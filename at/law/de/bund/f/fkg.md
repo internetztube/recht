@@ -287,7 +287,7 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 § 17. Die FMA hat jede Aufsichtsmaßnahme zu ergreifen, die sie für erforderlich hält, um ein Umgehen der Branchenvorschriften durch die von ihr beaufsichtigten Unternehmen eines Finanzkonglomerats zu verhindern und gegen ein solches Vorgehen einzuschreiten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40135032","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40137637","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **3. HAUPTSTÜCK**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -297,6 +297,7 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 (4) § 9 Abs. 3, § 10 Abs. 3 und § 14 Abs. 3 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 treten am 1. April 2009 in Kraft.
 (5) § 13 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 tritt mit 1. August 2010 in Kraft.
 (6) § 4 Abs. 3, § 5 Abs. 6, § 11 Abs. 2 Z 4, § 12 Abs. 4 und Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2011 treten mit 31. Dezember 2011 in Kraft.
+(7) § 16 Abs. 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053607","since":"2005-01-01"} -->
