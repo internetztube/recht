@@ -2739,6 +2739,16 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 **Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 122/2011 (38. Novelle)**
 § 229. Die §§ 22b Abs. 1, 27a, 121 Abs. 4 und 152 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 treten mit 1. Jänner 2012 in Kraft.
 
+## § 230
+<!-- {"label":"§ 230","id":"NOR40137792","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Schlussbestimmungen zu Art. 52 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35**
+§ 230. Es treten in Kraft:
+- 1. mit 1. Mai 2012 § 63 Abs. 4 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012;
+- 2. mit 1. Jänner 2014 § 20 Abs. 1 in der Fassung des Art. 52 Z 2 und § 22 Abs. 1 in der Fassung des Art. 52 Z 4 des Bundesgesetzes BGBl. I Nr. 35/2012;
+- 3. mit 1. Jänner 2017 die §§ 20 Abs. 1 und 22 Abs. 1 in der Fassung des Art. 7 Z 2 und 5 des Bundesgesetzes BGBl. I Nr. 101/2007;
+- 4. rückwirkend mit 1. Jänner 2012 § 20 Abs. 1 in der Fassung des Art. 52 Z 1 und § 22 Abs. 1 in der Fassung des Art. 52 Z 3 des Bundesgesetzes BGBl. I Nr. 35/2012.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
