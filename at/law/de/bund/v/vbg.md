@@ -997,7 +997,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (4) Die Zeit des Karenzurlaubes ist in dienst- und besoldungsrechtlicher Hinsicht wie eine Karenz nach dem VKG zu behandeln.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40134019","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 30","id":"NOR40137677","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Enden des Dienstverhältnisses**
 § 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet
@@ -1022,7 +1022,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 - 2. die Kosten, die dem Bund aus Anlaß der Vertretung des Vertragsbediensteten während der Ausbildung erwachsen sind, und
 - 3. die dem Vertragsbediensteten während der Ausbildung zugeflossenen Bezüge, mit Ausnahme der durch die Teilnahme an der Ausbildung verursachten Reisegebühren,
 nicht zu berücksichtigen.
-(7) Bei der Berechnung der Frist nach Abs. 5 Z 1 sind Zeiten eines Karenzurlaubes, mit Ausnahme einer Karenz nach dem MSchG oder VKG, nicht zu berücksichtigen.
+(7) Bei der Reduktion des Ersatzes der Ausbildungskosten nach Abs. 5 zweiter Satz sind Zeiten eines Karenzurlaubs, mit Ausnahme einer Karenz nach dem MSchG oder VKG, nicht zu berücksichtigen.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR40134020","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -2596,7 +2596,7 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 | 21 | 2 216,7 | 2 066,5 | 2 017,1 |
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40134042","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 73","id":"NOR40137681","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Funktionszulage**
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
@@ -2620,7 +2620,7 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 | v4/3, h2/3 | 90,6 |
 (3) Durch die für die Bewertungsgruppen v1/4 und v2/6 vorgesehene Funktionszulage gelten alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (3a) Vertragsbedienstete der Bewertungsgruppen v1/4 und v2/6 können bis 31. März 2012 durch schriftliche Erklärung die Anwendbarkeit des Abs. 3 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
-(3b) Hat die Vertragsbedienstete oder der Vertragsbedienstete eine solche schriftliche Erklärung gemäß Abs. 4a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
+(3b) Hat die Vertragsbedienstete oder der Vertragsbedienstete eine solche schriftliche Erklärung gemäß Abs. 3a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (4) Ist ein Vertragsbediensteter des Entlohnungsschemas h einer niedrigeren Entlohnungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Entlohnungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Entlohnungsgruppe vorgesehene Funktionszulage anstelle der in seiner Entlohnungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, gebührt sie anstelle der in der höheren Entlohnungsgruppe vorgesehenen Funktionszulage.
 (5) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 4 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der gemäß § 2e zuständigen Personalstelle ein Jahr übersteigen soll.
 (6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
@@ -3257,7 +3257,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40134048","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 100","id":"NOR40137680","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -3467,7 +3467,7 @@ mit 30. September 2001,
 - 2. Die den § 24b und den § 29o betreffenden Zeilen des Inhaltsverzeichnisses, § 1 Abs. 3 Z 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 24b samt Überschrift, § 26 Abs. 2 Z 1 lit. b, § 26 Abs. 2 Z 7 lit. d, § 27c Abs. 1 und 2, § 27h, § 29o samt Überschrift, § 41 Abs. 1, § 44, § 44a, § 44b, § 44c Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 82b Abs. 3, § 95 Abs. 1 und 1a mit 1. Jänner 2011.
 Auf Vertragslehrpersonen des Entlohnungsschemas II L, deren Dienstverhältnis vor dem 1. Jänner 2011 begonnen hat, ist § 46 Abs. 7 weiterhin in der Fassung vom 30. Dezember 2010 anzuwenden.
 (58) In der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 treten in Kraft:
-- 1. § 100 Abs. 57a (Anm.: richtig: § 100 Abs. 57) mit 31. Dezember 2010,
+- 1. § 100 Abs. 57 letzter Satz mit 31. Dezember 2010,
 - 2. § 37 Abs. 2 mit 1. Jänner 2011,
 - 3. die den § 16, den § 21, den § 30a, sowie den § 36e betreffenden Zeilen des Inhaltsverzeichnisses, § 5 Abs. 1, § 7 Abs. 1 und 2, § 8a Abs. 1 und 2, § 15 Abs. 4 und 5, § 16 samt Überschrift, § 17 Abs. 5, § 18 Abs. 1 und 4, § 20b Abs. 2, § 21 samt Überschrift, § 22 Abs. 1 dritter Satz, § 24 Abs. 1 bis 3 und 7, § 28b Abs. 2, 4 und 5, § 29g Abs. 6 Z 2, § 30a samt Überschrift, § 36e samt Überschrift, § 41 Abs. 3, § 44d Abs. 2 und 3, § 46 Abs. 2 und 3, § 51 Abs. 3 Z 3, § 77 Abs. 3, § 84 Abs. 3e, 4 und 6, § 92c Abs. 3 sowie der Entfall des § 15a Abs. 3 Z 1 mit 1. Jänner 2012,
 - 4. § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 41 Abs. 1, § 44, § 44a, § 44b, § 44c Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und Abs. 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 und 1a mit 1. Februar 2012,
@@ -3478,6 +3478,7 @@ Auf Vertragslehrpersonen des Entlohnungsschemas II L, deren Dienstverhältnis vo
 - 2. eine einvernehmliche Lösung vereinbart haben oder
 - 3. gemäß § 32 Abs. 2 Z 7 vom Dienstgeber gekündigt wurden,
 wenn die Auflösung des Dienstverhältnisses spätestens bis zum 31. Mai 2012 wirksam wird.
+(61) § 30 Abs. 7 und § 73 Abs. 3b in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
