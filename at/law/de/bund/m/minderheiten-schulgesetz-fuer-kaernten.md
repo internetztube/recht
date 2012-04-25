@@ -259,8 +259,13 @@ einzurichten.
 
 § 33. Im übrigen regelt sich die Ausübung der Schulaufsicht über die im § 31 lit. a und c genannten Schulen und über den in den §§ 31 lit. b und 32 genannten Unterricht nach den für die Schulaufsicht allgemein geltenden Bestimmungen.
 
+## Art. 7 § 33a
+<!-- {"label":"Art. 7 § 33a","id":"NOR40138438","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+
+§ 33a. (Grundsatzbestimmung) Die Bestimmungen dieses Bundesgesetzes, in welchen auf die Hauptschule verwiesen wird, finden sinngemäß auf Neue Mittelschulen gemäß dem II. Hauptstück, Teil A, Abschnitt I, 2a. Unterabschnitt (§§ 21a bis h) des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, Anwendung.
+
 ## Art. 7 § 34
-<!-- {"label":"Art. 7 § 34","id":"NOR40093614","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 7 § 34","id":"NOR40138437","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Artikel VII.**
 **Schlußbestimmungen.**
@@ -272,6 +277,7 @@ einzurichten.
 - 3. der Entfall des § 11 Abs. 1 Z 1 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsbestimmungen sind mit 1. September 1999 in Kraft zu setzen.
 (2b) § 16 Abs. 1 und 2a, § 16a Z 1 bis 3 und § 36 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2001 treten mit 1. September 2001 in Kraft.
 (3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie können jedoch frühestens mit dem Tage des Inkrafttretens jener Bestimmungen dieses Bundesgesetzes, auf Grund deren sie erlassen werden, in Kraft gesetzt werden.
+(4) § 33a in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
 
 ## Art. 7 § 36
 <!-- {"label":"Art. 7 § 36","id":"NOR40019366","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2001"} -->
