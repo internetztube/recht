@@ -2639,7 +2639,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40130949","since":"2011-09-01"} -->
+<!-- {"label":"§ 200","id":"NOR40137826","since":"2012-04-25","amended_by":"BGBl. II Nr. 35/2012"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2647,6 +2647,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 1. § 186 Abs. 3 gilt erstmals für Veräußerungen nach dem 31. März 2012, von nach dem 31. Dezember 2010 angeschafften Anteilscheinen. Für solche Anteilscheine ist eine Berichtigung der Anschaffungskosten gemäß § 186 Abs. 3, für Ausschüttungen und ausschüttungsgleiche Erträge vorzunehmen, die nach dem 31. Dezember 2010 zufließen bzw. als zugeflossen gelten. § 40 Abs. 3 des Investmentfondsgesetzes 1993 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 111/2010 ist bis 31. März 2012 anzuwenden.
 - 2. Abweichend von § 186 Abs. 2 Z 1 tritt bei nicht in einem Betriebsvermögen gehaltenen Anteilen an Stelle des Prozentsatzes von 60 vH für Geschäftsjahre des Fonds, die im Kalenderjahr 2013 beginnen, ein Prozentsatz von 50 vH.
 (3) Die §§ 157 bis 161 gelten rückwirkend ab 1. Juli 2011. Für Verwaltungsgesellschaften gemäß Art. 6 der Richtlinie 2009/65/EG, welche in einem anderen Mitgliedstaat konzessioniert sind und über eine Zweigstelle, im Wege der Dienstleistungsfreiheit oder kollektiven Portfolioverwaltung in Österreich tätig werden, gelten rückwirkend ab 1. Juli 2011 die im Folgenden genannten Bestimmungen samt den in ihnen verwiesenen Normen: §§ 10 bis 36; § 38; §§ 46 bis 142; § 143 Abs. 1 Z 2, 3, 4 und 5; § 145; § 147; § 151; § 152; § 153 Abs. 2; § 162 Abs. 1 und 2; § 195 Abs. 2.
+(4) § 190 Abs. 1 bis 6 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40130953","since":"2011-09-01"} -->
