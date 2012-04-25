@@ -121,11 +121,11 @@ language_status: "official"
 - 4. der Erlaß des Staatsamtes für Volksaufklärung, für Unterricht und Erziehung und für Kultusangelegenheiten vom 7. Juni 1945, Z 505, betreffend die vorläufige Regelung des Religionsunterrichtes an öffentlichen Schulen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12118075","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 9","id":"NOR40138481","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
-§ 9. (1) Dieses Bundesgesetz tritt in jedem Bundesland mit dem
-1. jenes Monates in Kraft, der der Kundmachung des mit diesem Bundesgesetze übereinstimmenden Landesgesetzes des betreffenden Bundeslandes nachfolgt, die Bestimmungen des § 3, Abs. (1) und Abs. (2), lit. a, sowie der §§ 4, 6 und 7 jedoch nicht vor dem 1. Jänner 1950.
+§ 9. (1) Dieses Bundesgesetz tritt in jedem Bundesland mit dem 1. jenes Monates in Kraft, der der Kundmachung des mit diesem Bundesgesetze übereinstimmenden Landesgesetzes des betreffenden Bundeslandes nachfolgt, die Bestimmungen des § 3, Abs. (1) und Abs. (2), lit. a, sowie der §§ 4, 6 und 7 jedoch nicht vor dem 1. Jänner 1950.
 (2) § 7c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 tritt mit 1. Juli 1993 in Kraft.
+(3) § 1 Abs. 1 lit. a und b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12118076","since":"1988-09-01","amended_by":"BGBl. Nr. 329/1988"} -->
