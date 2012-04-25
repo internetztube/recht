@@ -333,9 +333,10 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 § 40. Von § 4 Abs. 2, § 6, § 7 und § 13 kann nicht zum Nachteil des Auftraggebers abgegangen werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40058543","since":"2004-11-30","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 41","id":"NOR40138363","since":"2012-04-25","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 41. § 26 Abs. 2, § 27 Abs. 2, § 28 Z 1 und § 31a in der Fassung BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
+§ 41. (1) § 26 Abs. 2, § 27 Abs. 2, § 28 Z 1 und § 31a in der Fassung BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
+(2) § 28 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2012 tritt mit 1. Juli 2012 in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12038554","since":"1996-07-01"} -->
