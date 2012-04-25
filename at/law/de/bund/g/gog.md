@@ -934,7 +934,7 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtigen Gesetzes sofern anzuwenden, als sie sich ihrer Beschaffenheit nach dazu eignen und durch Vorschriften über das strafgerichtliche Verfahren keine besonderen Anordnungen darüber getroffen werden.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40137589","since":"2012-04-21","amended_by":"BGBl. I Nr. 26/2012"} -->
+<!-- {"label":"§ 98","id":"NOR40138628","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 §. 98.
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -959,6 +959,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 - 2. § 89c Abs. 7 mit 1. Mai 2012, wobei § 89c Abs. 7 mit Ablauf des 30. September 2012 außer Kraft tritt;
 - 3. § 89c Abs. 5 Z 3 und 4 mit 1. Oktober 2012;
 - 4. § 89c Abs. 5 Z 5 bis 7 mit 1. Jänner 2014.
+(16) § 16 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juni 2012 in Kraft. § 29 tritt mit Ablauf des 30. September 2012 mit der Maßgabe außer Kraft, dass § 29 in der bis zum Ablauf des 30. September 2012 geltenden Fassung für die nach Anlage 2 der Vereinbarung gemäß Art.15a B-VG zwischen dem Bund und dem Land Niederösterreich über die bezirksgerichtliche Organisation im Land Niederösterreich, BGBl. Nr. 585/1991, vorgesehenen Gerichtstage weiterhin auslaufend anzuwenden ist.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
