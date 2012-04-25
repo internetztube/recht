@@ -1389,7 +1389,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. die auf Grund des Bundes-Bedienstetenschutzgesetzes erlassenen Verordnungen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40094200","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 107","id":"NOR40138019","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten**
 § 107. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1401,6 +1401,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 1. mit Ablauf des 31. Dezember 2003 außer Kraft: §§ 10 Abs. 2 zweiter Satz, 40 Abs. 6 Z 1, 2 und 5, 58 Abs. 3, 79 Abs. 3 sowie 85 Abs. 1 Z 3 und 4;
 - 2. mit 1. Jänner 2004 in Kraft: das Inhaltsverzeichnis zum 7. Abschnitt, §§ 1 Abs. 3, 2 Abs. 2 und 12, 4 Abs. 2, 8 Abs. 2 Z 3 und 4 und Abs. 3, 10 Abs. 3, 14 Abs. 2 und 3, 15 Abs. 3, 30 Abs. 2, 35 Abs. 1 Z 3, 4 und 5, Abs. 2, Abs. 4 Z 2 und 3 und Abs. 5, 40 Abs. 3 Z 1 und 2, Abs. 4 und 5, 41 Abs. 4 Z 1 und 2, 62 Abs. 5, 68 Abs. 6, 73 Abs. 1, 75 Abs. 1 bis 4 samt Überschrift, 77 Abs. 3 Z 1, 78 Abs. 1 bis 4 samt Überschrift, 80 Abs. 1 bis 3 und Abs. 4 Z 3, 84 samt Überschrift, 84a samt Überschrift, 86 Abs. 1, 87 Abs. 3, 89 Abs. 7 bis 9 (Anm.: richtig: § 89 Abs. 7), 101 Abs. 2, 104 Abs. 3 sowie 106 in der Fassung BGBl. I Nr. 131/2003.
 (7) Das Inhaltsverzeichnis zum 7. Abschnitt, § 4 Abs. 6, § 11 Abs. 5 und 6, § 15 Abs. 2, § 25 Abs. 4, § 26 Abs. 3, § 73 Abs. 1, § 76 Abs. 2 bis 8, die Überschriften der §§ 77 und 78, § 77 Abs. 1 bis 4, § 78 Abs. 1 und 4, § 79 Abs. 1, § 84 Abs. 3 Z 4, § 85 samt Überschrift und § 102 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 treten mit 1. September 2007 in Kraft.
+(8) § 63 Abs. 1 Z 2 und 4 sowie § 101 Abs. 6 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 63 Abs. 1 Z 3 außer Kraft.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40115515","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
