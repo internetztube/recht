@@ -260,7 +260,7 @@ language_status: "official"
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40136987","since":"2012-03-27","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 17b","id":"NOR40137556","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -321,6 +321,9 @@ language_status: "official"
 übernommenen Bediensteten anzuwenden.
 - 3. § 3a und § 7 Abs. 5a treten mit 1. Jänner 2013 in Kraft. Die durch sie erforderlich werdenden Maßnahmen sind jedoch so rechtzeitig zu treffen, dass sie spätestens mit dem genannten Zeitpunkt wirksam werden.
 (21) Abschnitt F Z 6 des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 tritt mit 1. April 2012 in Kraft.
+(22) Für das Inkrafttreten der durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, geänderten oder neu gefassten Bestimmungen, für das Außerkrafttreten der durch dasselbe Bundesgesetz aufgehobenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gelten § 16 Z 6 sowie die folgenden Bestimmungen:
+- 1. § 7 Abs. 6 erster Satz sowie Abschnitt A Z 2, 6 und 13 des Teiles 2 der Anlage zu § 2 treten mit 1. Mai 2012 in Kraft;
+- 2. Abschnitt C Z 1 lit. b des Teiles 2 der Anlage zu § 2 tritt mit 1. Juli 2012 in Kraft; gleichzeitig tritt Abschnitt K Z 10 des Teiles 2 der Anlage zu § 2 außer Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
@@ -434,7 +437,7 @@ TEIL 1
 - 17. Legalisierung (Überbeglaubigung) von Urkunden, deren Ausstellung in den Ressortbereich fällt.
 
 ## Anl. 2A
-<!-- {"label":"Anl. 2A","id":"NOR40103936","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2A","id":"NOR40147765","since":"2012-04-25","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Anlage zu § 2**
 **TEIL 2**
