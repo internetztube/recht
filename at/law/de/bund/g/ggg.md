@@ -434,7 +434,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 | über | 280 000 Euro bis | 350 000 Euro | 9 728 Euro |
 | über | 350 000 Euro | 1,8% vom jeweiligen Beru- fungsinteresse zuzüglich 3 620 Euro |
 **Anmerkungen**
-1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO), über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
+1. Der Pauschalgebühr nach Tarifpost 2 unterliegen folgende Rechtsmittelverfahren: Berufungsverfahren, Verfahren über Rekurse gegen Endbeschlüsse in Besitzstörungsverfahren (§ 459 ZPO) , über Rekurse in Beweissicherungsverfahren und über Rekurse gegen Beschlüsse, mit denen über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte (Artikel XXIII EGZPO) entschieden wird.
 1a. Die Pauschalgebühr nach Tarifpost 2 ist auch für Verfahren zweiter Instanz über die Erlassung einstweiliger Verfügungen anzuwenden. Kommt es in Wettbewerbs- und Immaterialgüterrechtssachen (§ 24 UWG, § 56 Abs. 3 Markenschutzgesetz, § 87c Urheberrechtsgesetz, § 151b Patentgesetz, § 41 GMG, § 34 Musterschutzgesetz, § 9 ZuKG), auf die sich das Verfahren über die einstweilige Verfügung bezieht, zu einem Berufungsverfahren, so ist die vom Rechtsmittelwerber entrichtete Gebühr für das Verfahren zweiter Instanz über die Erlassung der einstweiligen Verfügung auf sein Verlangen zur Hälfte in die von ihm zu entrichtende Pauschalgebühr für das Berufungsverfahren einzurechnen.
 2. Neben den Pauschalgebühren nach Tarifpost 2 sind in Verfahren zweiter Instanz keine weiteren Gerichtsgebühren zu entrichten. In den Fällen, in denen eine Partei mehr als zwei Protokollabschriften begehrt, sind für die weiteren Protokollabschriften Gerichtsgebühren nach Tarifpost 15 zu entrichten.
 3. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 2 wird dadurch nicht berührt, daß eine im Verfahren zweiter Instanz ergangene Entscheidung aufgehoben oder abgeändert wird. Die Gebührenpflicht erlischt auch dann nicht, wenn über das Rechtsmittel nicht entschieden wird.
@@ -770,7 +770,7 @@ Zu Z IV:
 4. Wird eine der in Tarifpost 12 lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 122 Euro zu entrichten.
 5. Mit der Pauschalgebühr nach Tarifpost 12 lit. e sind Eintragungsgebühren nach Tarifpost 10 nicht abgegolten.
 6. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Regelung des Besuchsrechts zu entrichten. Sie ist auch für einen Antrag auf Änderung einer bestehenden Regelung und für einen Antrag auf Durchsetzung zu entrichten.
-7. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Durchsetzung einer bestehenden Regelung des Besuchsrechts dann nicht zu entrichten, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte. Dasselbe gilt für Anträge nach § 178 Abs. 1 und 2 ABGB, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte.
+7. Die Gebühr nach TP 12 lit. g ist für einen Antrag auf Durchsetzung einer bestehenden Regelung des Besuchsrechts dann nicht zu entrichten, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte. Dasselbe gilt für Anträge nach § 178 Abs 1 und 2 ABGB, wenn der Antragsteller in den sechs Monaten vor Antragstellung bereits eine Gebühr für einen solchen Antrag zu entrichten hatte.
 - 8. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 12 lit. h wird dadurch nicht berührt, dass die Entscheidung über die Bestellung des Kinderbeistands mit einem Rechtsmittel angefochten wird. Wird die Bestellung eines Kinderbeistands aufgrund eines Rechtmittels aufgehoben, so ist die entrichtete Gebühr rückzuerstatten.
 **IVa. Rechtsmittelgebühren in den unter II. bis IV. angeführten Verfahren**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
@@ -828,7 +828,7 @@ Zu Z IV:
 **VII. Gemeinsame Bestimmungen zu I bis VI**
 | Tarif-post | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 15 | Pauschalgebühren |
-| a) für Abschriften (Kopien, Ablichtungen, Ausdrucke aus der Urkundensammlung), die einer Partei ausgestellt werden, | für jede angefangene Seite der Abschrift | 1,10 Euro |
+| a) für Abschriften (Kopien, Ablichtungen, Ausdrucke) aus der Urkundensammlung des Grund- oder Firmenbuchs, die einer Partei ausgestellt werden, | für jede angefangene Seite der Abschrift | 1,10 Euro |
 | b) für sonstige Amtsbestätigungen (Zeugnisse), die einer Partei ausgestellt werden. | für jede angefangene Seite | 3,40 Euro |
 **Anmerkungen**
 - 1. Beglaubigungen nach § 190 AußStrG sind als Amtsbestätigungen anzusehen.
