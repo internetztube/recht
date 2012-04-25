@@ -957,7 +957,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40136876","since":"2012-03-28","amended_by":"BGBl. I Nr. 17/2012"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40138042","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1080,6 +1080,11 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (118) § 26 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 tritt mit 1. Juli 2011 in Kraft.
 (119) § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 tritt mit 1. Jänner 2012 in Kraft.
 (10x) § 1 Abs. 2, § 7 Abs. 5 und § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 tritt mit 1. Juni 2012 in Kraft.
+(121) § 8 Abs. 4, § 22 Abs. 2 und 3, § 39 und § 45 Abs. 3 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft.
+(122) § 27 Abs. 2, 3, und 5 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft und gelten für Ansprüche auf Altersteilzeitgeld, die zur Gänze für Zeiträume nach Ablauf des 31. Dezember 2012 zuerkannt werden.
+(123) § 23 und § 39a Abs. 4 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft und gelten für Vorschussleistungen auf Grund der Beantragung von im § 23 Abs. 1 genannten Leistungen nach dem 31. Dezember 2012.
+(124) § 1 Abs. 2 lit. e in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft und gilt für Personen, die nach dem 31. Dezember 1952 geboren sind.
+(125) § 20 Abs. 6, § 36 Abs. 7, § 41 Abs. 1 und § 42 Abs. 1 in der Fassung des 2. Stabilitätsgesetzes 2012 BGBl. I Nr. 35/2012 treten mit 1. Jänner 2013 in Kraft und gelten hinsichtlich der Teilnahme an Maßnahmen, die nach dem 31. Dezember 2012 beginnen.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40095449","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
@@ -1123,20 +1128,22 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (11) Für Personen, die die Voraussetzungen des § 3 Abs. 1 im Jahr 2009 erfüllen und deren Erwerbstätigkeit bereits vor dem 1. Jänner 2009 begonnen hat, endet die Frist gemäß § 3 Abs. 3 erster Satz mit Ablauf des Jahres 2009.
 
 ## Art. 7 § 82
-<!-- {"label":"Art. 7 § 82","id":"NOR40124839","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"Art. 7 § 82","id":"NOR40138043","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Übergangsregelungen für Altersteilzeitvereinbarungen**
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
 (2) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters nur auf Grund des § 607 Abs. 12 und 14 ASVG, des § 298 Abs. 12 und 13a GSVG oder des § 287 Abs. 12 und 13a BSVG vor und wird eine derartige Leistung aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld auf Grund einer Altersteilzeitvereinbarung, die vor dem 1. Jänner 2005 wirksam geworden ist, nicht entgegen. Bei später wirksam gewordenen Altersteilzeitvereinbarungen gilt das nur dann, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
 (3) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters auf Grund des § 4 Abs. 2 oder 3 APG vor und wird eine derartige Korridorpension oder Schwerarbeitspension aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld nicht entgegen, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
+(4) Altersteilzeitvereinbarungen, die eine kontinuierliche Arbeitszeitverkürzung vorsehen, vor dem 1. Jänner 2013 wirksam geworden sind und kürzer als fünf Jahre dauern, können auf bis zu fünf Jahre verlängert werden. Außerdem können Altersteilzeitvereinbarungen bis zum frühestmöglichen Pensionsantritt verlängert werden, wenn der Pensionsstichtag für die frühestmögliche Inanspruchnahme einer Pensionsleistung auf Grund von Änderungen im Pensionsrecht auf einen späteren Zeitpunkt fällt. Für die Verlängerungszeit gelten im Übrigen die zuvor geltenden Regelungen weiter.
 
 ## Art. 7 § 83
-<!-- {"label":"Art. 7 § 83","id":"NOR40095451","since":"2007-12-29","amended_by":"BGBl. I Nr. 104/2007"} -->
+<!-- {"label":"Art. 7 § 83","id":"NOR40138044","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Evaluierung**
 § 83. (1) Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der Änderung des § 22 Abs. 1 durch das Bundesgesetz BGBl. I Nr. 142/2004 bis zum Ende des Jahres 2007 evaluiert werden.
 (2) Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der unbefristeten Rahmenfristerstreckung gemäß § 15 Abs. 5 zwei Jahre nach Inkrafttreten dieser Bestimmung in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 evaluiert werden.
 (3) Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der Neuregelung des § 12 Abs. 4 durch das Bundesgesetz BGBl. I Nr. 104/2007 ein Jahr nach dem Inkrafttreten evaluiert werden.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat dafür zu sorgen, dass die Auswirkungen des mit 1. Jänner 2013 eingeführten Zusatzbetrages gemäß § 20 Abs. 6 nach zwei Jahren evaluiert werden.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
