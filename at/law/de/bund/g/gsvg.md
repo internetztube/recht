@@ -5049,7 +5049,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 3. mit 1. Jänner 2012 § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010.
 (2) Es treten außer Kraft:
 - 1. mit Ablauf des 31. Dezember 2010 § 157 Abs. 2;
-- 2. mit Ablauf des 31. Dezember 2015 § 133 Abs. 2a und 2b.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 35/2012)
 (3) § 27e Z 2 ist für die Kalenderjahre 2011 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 75 der Prozentsatz von 72 tritt.
 (4) § 29 Abs. 2 ist für die Kalenderjahre 2011 bis 2016 so anzuwenden, dass an die Stelle des Prozentsatzes von 201 (203) folgende Prozentsätze treten:
 - 1. im Jahr 2011 der Prozentsatz von 185,
