@@ -385,7 +385,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40137630","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40137633","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -874,7 +874,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 (Anm.: Z 3 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40133355","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"Art. 6","id":"NOR40137631","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **ARTIKEL VI**
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
@@ -950,13 +950,14 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
 - 44. § 31a ist auf die mit dem Budgetbegleitgesetz 2011 neu geschaffenen oder geänderten Gebührentatbestände und die in der Anmerkung 8 zur Tarifpost 7 angeführten Beträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung der zugrundeliegenden, geänderten oder neu eingeführten Beträge jeweils die für März 2009 verlautbarte Indexzahl des von der Bundesanstalt „Statistik Österreich“ veröffentlichten Verbraucherpreisindex 2000 ist.
 - 45. §§ 2 und 7 sowie die Tarifposten 10 und 14 jeweils in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011, BGBl. I Nr. 53/2011, treten mit 1. August 2011 in Kraft. TP 10 Z I lit. b Z 13a ist auf Eintragungen anzuwenden, die nach dem 31. Juli 2011 erfolgen. § 31a ist auf die mit dem Gesellschaftsrechts-Änderungsgesetz 2011, BGBl. I Nr. 53/2011, in den Tarifposten 10 I lit. b Z 13a und 14 Z 12 neu geschaffenen Gebührentatbestände mit der Maßgabe anzuwenden, dass die Neufestsetzung der Jahresgebühr nach Tarifpost 14 Z 12 jeweils erst mit 1. Jänner des der Neufestsetzung folgenden Kalenderjahres wirksam wird und Ausgangsgrundlage für die Neufestsetzung der Gebührenbeträge in den Tarifposten 10 I lit. b Z 13a und 14 Z 12 die für März 2009 veröffentlichte Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist, wobei deren erstmalige Neufestsetzung erst dann zu erfolgen hat, wenn ausgehend vom Basismonat März 2011 die Gebühren und Beträge dieses Bundesgesetzes neu festzusetzen sind.
 - 46. §§ 6a und 31a Abs. 1 sowie die Tarifposten 9, 10, 14 und 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 treten mit 1. Jänner 2012 in Kraft. Für die erste Neufestsetzung der Gebühren und Beträge dieses Bundesgesetzes nach § 31a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 ist – vorbehaltlich der Spezialregelung in Z 45 – die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 maßgeblich.
+- 47. § 29a und die Anmerkung 6 zur Tarifpost 15 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2012 in Kraft und sind auf Aktenabschriften, -ablichtungen und sonstige Kopien sowie Ausdrucke anzuwenden, die nach dem 31. Dezember 2011 angefertigt wurden; für nach diesem Zeitpunkt durch die Partei selbst ohne Inanspruchnahme gerichtlicher Infrastruktur hergestellte Aktenabschriften, -ablichtungen und sonstige Kopien ist daher keine Gebühr mehr zu entrichten. Die Tarifposten 1 Z II und 9 lit. d und e in der Fassung des genannten Bundesgesetzes treten mit 7. Mai 2012 in Kraft. Die Tarifpost 1 Z II in der genannten Fassung ist auf Dolmetschleistungen anzuwenden, die nach dem 6. Mai 2012 erbracht werden. § 31a ist in Ansehung der mit dem 2. Stabilitätsgesetz 2012 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für März 2011 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2000 ist.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Artikel VII**
 **Vollziehung**
-Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut; in Ansehung des § 29a für die bei der Kriminalpolizei im Rahmen der Gewährung von Akteneinsicht hergestellten Abschriften, Ablichtungen, Kopien oder Ausdrucke jedoch die Bundesministerin für Inneres.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160300","since":"1994-03-05"} -->
