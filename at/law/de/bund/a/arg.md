@@ -500,7 +500,7 @@ zu bestrafen.
 - 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates (ABl. Nr. L 102 vom 11.4.2006, S. 35), zuletzt geändert durch die Richtlinie 2009/5/EG der Kommission vom 30. Jänner 2009 (ABl. Nr. L 29 vom 31.1.2009, S. 45).
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40123066","since":"2010-12-15","amended_by":"BGBl. I Nr. 100/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40137996","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
@@ -521,6 +521,7 @@ zu bestrafen.
 (1o) § 2 Abs. 3, § 27 Abs. 2, 2b und 2c sowie § 32b Z 7 und 8, in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2009, treten mit 1. Jänner 2010 in Kraft.
 (1p) Der Entfall des § 20 samt Überschrift durch das Bundesgesetz BGBl. I Nr. 93/2010 tritt mit 1. November 2010 in Kraft.
 (1q) § 1 Abs. 2 Z 8 in der Fassung des Bundesgesetzes BGBl. I. Nr. 100/2010 tritt mit 1. Jänner 2011 in Kraft.
+(1r) § 34 Abs. 1 Z 2 in der Fassung vor dem 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, tritt mit Ablauf des 30. Juni 2012 außer Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34

@@ -5554,7 +5554,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40124557","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 906","id":"NOR40137585","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5580,6 +5580,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (21) Die §§ 198 Abs. 3, 203 Abs. 5, 207, 210, 226 Abs. 1 und 2, 231 Abs. 2 Z 7 lit. a, 249 Abs. 2 und 261 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2009 treten mit 1. Jänner 2010 in Kraft und sind auf Jahresabschlüsse (Konzernabschlüsse) für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2009 beginnen. Für Aktivposten nach § 198 Abs. 3, die in Geschäftsjahren, die vor dem 1. Jänner 2010 begonnen haben, ausgewiesen worden sind, sind die §§ 198 Abs. 3, 210, 226 Abs. 1 und 2 und 231 Abs. 2 Z 7 lit. a in der bis dahin geltenden Fassung weiter anzuwenden.
 (22) Die §§ 34 Abs. 1 und Abs. 5, 38 Abs. 5, 131 Z 3 und 5, 136 Abs. 2, 141 Abs. und 3 (Anm.: richtig: 141 Abs. 1 und 3), 143 Abs. 1, 144 Abs. 1, 145 Abs. 1 und 2, 146 Abs. 3, 171 Abs. 2, 187 Abs. 1 und 2, die Überschrift vor § 188, § 188 Abs. 1 und 2 sowie §§ 370 Abs. 1, 888 und 889 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft. § 144 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 ist anzuwenden, wenn das Insolvenzverfahren nach dem 30. Juni 2010 eröffnet oder wieder aufgenommen (§ 158 Abs. 2 IO) wurde.
 (23) § 283 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft. § 283 in der Fassung des genannten Bundesgesetzes ist auf Verstöße gegen die in § 283 Abs. 1 genannten Pflichten anzuwenden, die nach dem 1. Jänner 2011 gesetzt werden oder fortdauern. Hat die Offenlegungsfrist vor dem 1. März 2011 geendet und ist die Offenlegung nicht bis zum 28. Februar 2011 erfolgt, so ist mit einer Zwangsstrafverfügung nach § 283 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011 gegen das offenlegungspflichtige Organ sowie die Gesellschaft vorzugehen. Erst bei Unterbleiben der Offenlegung für jeweils weitere zwei Monate nach dem 28. Februar 2011 kommen die Bestimmungen des § 283 Abs. 4 und 5 jeweils in der Fassung des genannten Bundesgesetzes zur Anwendung. In Ansehung von Säumnissen der jeweiligen Organe vor dem 1. Jänner 2011 ist § 283 in der bis dahin geltenden Fassung anzuwenden.
+(24) § 241 Abs. 4 und § 243b Abs. 2 Z 2 und 3 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft und sind auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2011 begonnen haben.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->

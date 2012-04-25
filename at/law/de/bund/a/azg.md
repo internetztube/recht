@@ -992,7 +992,7 @@ S. 415/1944.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung der jeweiligen Verordnungsermächtigung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten der jeweiligen Verordnungsermächtigung in Kraft treten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40114811","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 33","id":"NOR40138004","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -1019,6 +1019,7 @@ S. 415/1944.
 (1u) § 1a, § 4, § 4a Abs. 2 und 4, § 4b Abs. 4, § 5a Abs. 4, § 6 Abs. 1a, § 7 Abs. 4, 4a, 6 und 6a, § 9 Abs. 2, § 15f Z 3, § 18 Abs. 5, § 19d Abs. 1, 2, 3a bis 3f und 8, § 19f, § 26 Abs. 8 sowie § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2007 treten mit 1. Jänner 2008 in Kraft. § 26 Abs. 8 ist nur auf Verfallsfristen anzuwenden, die ab diesem Zeitpunkt zu laufen beginnen würden.
 (1v) § 18 Abs. 1 Z 1, § 18a samt Überschrift, § 18e, Unterabschnitt 5a, § 20, § 23, § 24, § 32 sowie § 32c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2008 treten am 16. Juli 2008 in Kraft. § 28 Abs. 1 Z 3, Abs. 2 und Abs. 7 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (1w) § 2 Abs. 3, § 13 Abs. 1 Z 2 und 6 und Abs. 2 bis 4, § 15e Abs. 1, § 17, § 28 Abs. 3a und 4 bis 6, § 32 Z 7 und 8 sowie § 32c Abs. 7, in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2009, treten mit 1. Jänner 2010 in Kraft.
+(1x) § 33 Abs. 3 lit. f und g sowie Abs. 4 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 33 Abs. 3 lit. a und b außer Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - a) hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektionsgesetz unterliegen, der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz;

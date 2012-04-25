@@ -10138,7 +10138,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (4) Ausgenommen bei Ausgleichszulagenbezieher/inne/n obliegt es abweichend von § 73a Abs. 2 erster, zweiter, vierter und fünfter Satz den Krankenversicherungsträgern, hinsichtlich jener inländischen Pensionsbezieher/innen, deren Stichtag vor dem 1. Jänner 2011 liegt, auf Basis der von den Pensionsversicherungsträgern zur Verfügung gestellten Datenlage betreffend Bezieher/innen ausländischer Pensionen festzustellen, in welcher Höhe ein Krankenversicherungsbeitrag von der ausländischen Rente zu entrichten ist. Die Krankenversicherungsträger haben dem für den Einbehalt zuständigen Pensionsversicherungsträger die Höhe des einzubehaltenden Betrages mitzuteilen. Erstmalige Sachverhaltsfeststellungen betreffend Pensionen mit Stichtag vor dem 1. Jänner 2011, die zum 31. Dezember 2011 noch nicht abgeschlossen sind, sind vom Krankenversicherungsträger weiter zu führen. Ab 1. Jänner 2012 sind sämtliche abgeschlossenen Sachverhaltsfeststellungen vom zuständigen Pensionsversicherungsträger zu übernehmen und allfällige Veränderungen von diesem festzustellen.
 
 ## § 658
-<!-- {"label":"§ 658","id":"NOR40137773","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 658","id":"NOR40137776","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Schlussbestimmungen zu Art. 115 Teil 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (75. Novelle)**
 § 658. (1) Es treten in Kraft:
@@ -10219,6 +10219,34 @@ Ein besonderer Steigerungsbetrag (§ 248) ist jedenfalls mit dem Anpassungsfakto
 
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 17/2012**
 § 664. Die §§ 4 Abs. 1 Z 11 sowie Abs. 2 Z 2 und 3, 10 Abs. 5, 14 Abs. 1 Z 9, 35 Abs. 2, 44 Abs. 1 Z 8a, 51 Abs. 4, 138 Abs. 2 lit. e, 162 Abs. 5 Z 1, 252 Abs. 2 sowie 292 Abs. 4 lit. p und r in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 treten mit 1. Juni 2012 in Kraft.
+
+## § 665
+<!-- {"label":"§ 665","id":"NOR40137777","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Schlussbestimmungen zu Art. 48 Teil 1 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35 (77. Novelle)**
+§ 665. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 in Kraft:
+- 1. mit 1. Jänner 2013 § 8 Abs. 1 Z 3 lit. e;
+- 2. rückwirkend mit 1. Jänner 2012 bis zum Ablauf des 31. Dezember 2020 die §§ 447a Abs. 4 erster Satz und Abs. 6 sowie 447f Abs. 11;
+- 3. rückwirkend mit 1. Jänner 2012 § 658 Abs. 4.
+(2) Die §§ 447a Abs. 4 erster Satz und Abs. 6 sowie 447f Abs. 11 treten mit 1. Jänner 2021 in der am 31. Dezember 2011 geltenden Fassung in Kraft.
+(3) Die §§ 32a bis 32g samt Überschriften, 593 Abs. 7 sowie der Abschnitt IVb des Achten Teiles samt Überschriften treten mit Ablauf des 31. Dezember 2012 außer Kraft.
+
+## § 666
+<!-- {"label":"§ 666","id":"NOR40137778","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Schlussbestimmungen zu Art. 48 Teil 2 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35 (77. Novelle)**
+§ 666. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 in Kraft:
+- 1. mit 1. Juli 2012 die §§ 31 Abs. 13 sowie 365 Abs. 2 und 3;
+- 2. mit 1. Jänner 2013 die §§ 108 Abs. 3, 255 Abs. 4, 264 Abs. 6a sowie 607 Abs. 10 und 10a;
+- 3. mit 1. Jänner 2014 § 354 Z 4 und 5;
+- 4. mit 1. Jänner 2015 § 292 Abs. 8.
+(2) Die §§ 79b und 363 Abs. 3 Z 2 treten mit Ablauf des 30. Juni 2012 außer Kraft.
+(3) Abweichend von § 108h Abs. 1 erster Satz sind die Pensionen in den Kalenderjahren 2013 und 2014 so zu erhöhen, dass der dem jeweiligen Anpassungsfaktor (§ 108f) entsprechende Erhöhungsprozentsatz
+- 1. im Kalenderjahr 2013 um einen Prozentpunkt und
+- 2. im Kalenderjahr 2014 um 0,8 Prozentpunkte
+vermindert wird.
+(4) § 255 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2012 liegt, und zwar so, dass an die Stelle des vollendeten 60. Lebensjahres in den Kalenderjahren 2013 und 2014 das vollendete 58. Lebensjahr und in den Kalenderjahren 2015 und 2016 das vollendete 59. Lebensjahr tritt.
+(5) Abweichend von § 292 Abs. 8 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen im Jahr 2015 ein Betrag von 14 % des jeweiligen Richtsatzes.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->

@@ -1102,6 +1102,15 @@ Die Beglaubigung von Unterschriften, die Vidimirung von Abschriften und die geri
 **Mehrheit von Bezirksgerichten an einem Orte.**
 § 122. Sind die zur nicht streitigen Gerichtsbarkeit gehörigen Rechtssachen bei dem Bezirksgericht an einem Ort anzubringen, für den mehrere Bezirksgerichte eingerichtet sind, so wird das zuständige Gericht durch den Wohnsitz, den gewöhnlichen Aufenthalt oder, wenn sie an diesem Ort keines von beiden hat, durch den Aufenthalt derjenigen Personen bestimmt, deren allgemeiner Gerichtsstand in Streitsachen für die Zuständigkeit entscheiden soll. Hat diese Person an diesem Ort weder Wohnsitz noch Aufenthalt, so kann die Rechtssache bei jedem der an diesem Ort befindlichen Bezirksgericht anhängig gemacht werden.
 
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40137600","since":"2012-04-25"} -->
+
+**Artikel 9**
+**Inkrafttretens- und Übergangsbestimmungen zu Art. 8 und Aufhebung der Gerichtstagsverordnung**
+**(Anm.: aus BGBl. I Nr. 35/2012, zu den §§ 49, 51 und 52, RGBl. Nr. 111/1895)**
+(1) Art. 8 (Änderung der Jurisdiktionsnorm) tritt mit 1. Jänner 2013 mit der Maßgabe in Kraft, dass sich die Betragshöhe danach richtet, ob die Klage oder der verfahrenseinleitende Antrag in dem jeweiligen in Z 1, 2 oder 3 genannten Zeitraum bei Gericht angebracht wird.
+(2) Die Gerichtstagsverordnung, BGBl. Nr. 174/1986, zuletzt geändert durch Verordnung BGBl. Nr. 757/1993, wird aufgehoben; sie tritt mit Ablauf des 30. September 2012 außer Kraft.
+
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40106052","since":"2009-06-18"} -->
 

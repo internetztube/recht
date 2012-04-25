@@ -174,7 +174,7 @@ Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie in Art. II des 
 (2) Wurden Verwaltungsübertretungen nach Abs. 1 nicht im Inland begangen, gelten sie als an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR40130053","since":"2011-07-28","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40138006","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Juli 1999 in Kraft.
@@ -182,6 +182,7 @@ Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie in Art. II des 
 (3) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (4) §§ 1 Abs. 3 Z 2, 2 Abs. 1, 2, 6 und 7, 3 Abs. 1 bis 5, 5 Abs. 3 Z 4 und Abs. 4, 7 Abs. 3 und 6a, 8 Abs. 2 und 6 sowie 10 Abs. 1 und 2 in der Fassung BGBl. I Nr. 159/2001 treten mit 1. Jänner 2002 in Kraft.
 (5) § 6 Abs. 2 vorletzter und letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2011 tritt mit dem Zeitpunkt in Kraft, den der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung als jenen feststellt, ab dem die zur Verfügung stehenden technischen Mittel zur Erfassung der Vorankündigung gemäß § 6 geeignet sind. Er darf diesen Zeitpunkt frühestens mit 1. Jänner 2012 festsetzen.
+(6) § 12 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
 
 ## Art. 2 § 12
 <!-- {"label":"Art. 2 § 12","id":"NOR40026541","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->

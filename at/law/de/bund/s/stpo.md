@@ -4399,7 +4399,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40138545","since":"2012-04-21","amended_by":"BGBl. I Nr. 29/2012"} -->
+<!-- {"label":"§ 514","id":"NOR40138630","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4424,6 +4424,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (17) §§ 19 Abs. 1 Z 3, 20a Abs. 1 Z 5 und 6 und 20b Abs. 3 in der Fassung BGBl. I Nr. 67/2011 treten mit 1. September 2011 in Kraft, § 20a Abs. 1 Z 2, 3, 4 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2010 treten mit 1. September 2012 in Kraft. § 20a Abs. 1 Z 2 bis 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2009 tritt mit Ablauf des 31. August 2011 außer Kraft.
 (18) Die §§ 30 Abs. 1 Z 5a, 5b, 6a, 8a und 8b und 123 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2011 treten mit 1. Jänner 2012 in Kraft.
 (18) §§ 20a Abs. 1, 31 Abs. 6, 112, 113 Abs. 2, 116 Abs. 6, 176 Abs. 3, 189 Abs. 2, 194 Abs. 3, 196 Abs. 1 und 3, 204 Abs. 2, 357 Abs. 2, 480 und 490 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2012, treten mit 1. Juni 2012 in Kraft.
+(19) §§ 70, 115e, 116 Abs. 1, 175 Abs. 4 und 409b in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. September 2012 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

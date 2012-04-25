@@ -2458,7 +2458,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40130164","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 262","id":"NOR40137568","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2494,6 +2494,7 @@ die Verhältnisse der Gesellschaft oder mit ihr verbundener Unternehmen oder erh
 (28) Ab 1. Jänner 2014 sind Gesellschaften mit Inhaberaktien zur Befolgung des § 10 Abs. 2 zweiter und dritter Satz verpflichtet. Ab diesem Zeitpunkt gelten auf Inhaber lautende Aktien, die die Voraussetzungen des § 10 Abs. 1 und 2 nicht erfüllen, sowie Zwischenscheine als Namensaktien; auf Verlangen eines Aktionärs hat ihm die Gesellschaft im Austausch gegen seine Inhaberaktie oder seinen Zwischenschein eine Namensaktie auszustellen.
 (29) Soweit ausgegebene Inhaberaktien sowie Zwischenscheine aufgrund des Gesellschaftsrechts-Änderungsgesetzes 2011 oder wegen dieses Gesetzes beschlossener Änderungen der Satzung unzulässig geworden sind, können diese gemäß § 67 für kraftlos erklärt werden.
 (30) Eine Gesellschaft, deren Aktien am 1. August 2011 am Dritten Markt gehandelt wurden, gilt für die Dauer der Einbeziehung der Aktien in den Dritten Markt als börsenotierte Gesellschaft im Sinn des § 10 in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2011. Die Wiener Börse AG hat der Gesellschaft auf Verlangen eine schriftliche Bestätigung darüber auszustellen, dass ihre Aktien am 1. August 2011 am Dritten Markt in den Handel einbezogen waren. Dritter Markt im Sinn dieser Bestimmung ist das von der Wiener Börse AG in Fortführung des ungeregelten dritten Marktes gemäß § 69 Börsegesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2007 betriebene multilaterale Handelssystem.
+(31) § 78 Abs. 1, § 86 Abs. 4, § 87 Abs. 2a und § 92 Abs. 1a in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft. Sie sind auf den Abschluss von Vergütungsvereinbarungen mit Vorstandsmitgliedern sowie auf die Wahl von Aufsichtsratsmitgliedern nach dem 31. August 2012 anzuwenden.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
