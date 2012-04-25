@@ -19,18 +19,10 @@ language_status: "official"
 § 1. Die bundeseigenen Schlösser des Marchfeldes SchloßHof und Niederweiden sind ein wichtiger Teil des kulturellen Erbes Österreichs. Deren Restaurierung, Erhaltung, Öffnung und Belebung unter Bedachtnahme auf deren historische Konzeption und auf Grundlage kunsthistorischer und denkmalpflegerischer Erkenntnisse, zählen daher zu den kulturellen Aufgaben des Staates. Durch den Aufbau von Kooperationen mit kulturell und touristisch bedeutenden benachbarten Schlössern soll darüber hinaus eine “historische Schlösserstraße” entwickelt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40030404","since":"2002-05-25"} -->
+<!-- {"label":"§ 2","id":"NOR40137919","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
-**Gesellschaftsgründung**
-§ 2. (1) Zur Durchführung des kulturpolitischen Auftrages gemäß § 1 (Projektierung bis einschließlich Betrieb) werden die Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. und die Schönbrunner Tiergarten-Gesellschaft m.b.H. ermächtigt, eine gemeinsame Tochtergesellschaft mit dem Firmenwortlaut Marchfeldschlösser Revitalisierungs- und Betriebsgesellschaft m.b.H. (im Folgenden Gesellschaft genannt) zu errichten. Sitz der Gesellschaft ist Engelhartstetten.
-(2) Bei Gründung der Gesellschaft ist eine Kapitaleinlage von 70 000 Euro vom Bund zu leisten und sind der Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. und der Schönbrunner Tiergarten-Gesellschaft m.b.H. jeweils 50% der Anteile vorbehalten. Künftige Beteiligungen im Sinne des kulturpolitischen Auftrages gemäß § 1 sind zulässig.
-(3) Der Gesellschaftsvertrag der Gesellschaft sowie künftige Änderungen dieses bedürfen der Zustimmung des Bundesministers für Wirtschaft und Arbeit und des Bundesministers für Finanzen.
-
-## § 2a
-<!-- {"label":"§ 2a","id":"NOR40078049","since":"2006-06-10"} -->
-
-**Geschäftsanteile**
-§ 2a. Der Bundesminister für Wirtschaft und Arbeit wird ermächtigt bis zu 100% der Geschäftsanteile der Marchfeldschlösser Revitalisierungs- und Betriebsgesellschaft m.b.H. zu erwerben. Nach erfolgtem Erwerb der Geschäftsanteile durch die Republik Österreich sind jedoch auch künftig Beteiligungen anderer Gesellschafter an der Marchfeldschlösser Revitalisierungs- und Betriebsgesellschaft m. b.H., unter Beachtung des kulturpolitischen Auftrages gemäß § 1, zulässig.
+**Gesellschaftsübertragung**
+§ 2. Der Bundesminister für Wirtschaft, Familie und Jugend wird ermächtigt, im Einvernehmen mit der Bundesministerin für Finanzen die Geschäftsanteile an der Marchfeldschlösser Revitalisierungs- und Betriebsgesellschaft m.b.H. zum Nominalwert in Höhe von 70 000 € an die Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. zu veräußern.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40030405","since":"2002-05-25"} -->
