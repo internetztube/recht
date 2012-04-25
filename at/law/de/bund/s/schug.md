@@ -1382,7 +1382,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40136247","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 82","id":"NOR40138392","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1466,6 +1466,7 @@ Anwendung,
   - a) hinsichtlich der allgemein bildenden höheren Schulen (ausgenommen dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik) auf Reifeprüfungen mit Haupttermin ab 2014 und
   - b) hinsichtlich der berufsbildenden mittleren und höheren Schulen, der höheren Anstalten der Lehrerbildung und der Erzieherbildung, dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik auf abschließende Prüfungen mit Haupttermin ab 2015
 Anwendung.
+(5t) § 12 Abs. 6a und 7, § 13b Abs. 1, § 17 Abs. 1b, § 18 Abs. 2 und 2a, § 19 Abs. 1a, 2, 3b und 8, § 20 Abs. 6a, § 22 Abs. 1a und 2 lit. d und f bis h, § 23 Abs. 3, § 26a Abs. 2, § 28 Abs. 1, 3, 4 und 6, § 29 Abs. 1, 5 und 7, § 30b samt Überschrift, § 31a samt Überschrift, § 31e Abs. 2, § 32 Abs. 2a und 7, § 57 Abs. 4, § 59 Abs. 2 Z 2, § 63 Abs. 4 und § 63a Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten mit 1. September 2012 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
