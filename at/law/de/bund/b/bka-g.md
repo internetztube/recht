@@ -67,11 +67,12 @@ language_status: "official"
 § 7. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40118610","since":"2010-06-16","amended_by":"BGBl. I Nr. 37/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40137890","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **In-Kraft-Treten**
 § 8. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
 (2) § 4 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 37/2010 tritt mit 1. Juli 2010 in Kraft.
+(3) § 4 Abs. 2 und § 12 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Jänner 2013 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40027534","since":"2002-01-01"} -->

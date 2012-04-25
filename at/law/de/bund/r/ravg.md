@@ -80,6 +80,12 @@ language_status: "official"
 **Übergangsbestimmung**
 § 10. Auf Verfahren zur Registrierung von Ratingagenturen, bei denen der Registrierungsantrag bis zum 7. September 2010 bei den zuständigen Behörden des Herkunftsmitgliedstaats oder dem betreffenden Kollegium eingegangen ist und die nicht nach Art. 40a Abs. 1 der EG-Verordnung an ESMA abzugeben sind, findet dieses Gesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2010 Anwendung.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40137850","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Inkrafttreten**
+§ 11. § 5 Abs. 1 und 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40135170","since":"2011-12-29"} -->
 
