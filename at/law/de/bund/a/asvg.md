@@ -10147,7 +10147,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 - 3. mit 1. Jänner 2012 die §§ 261 Abs. 4 und 284 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010.
 (2) Es treten außer Kraft:
 - 1. mit Ablauf des 31. Dezember 2010 die §§ 8 Abs. 1 Z 5, 14 Abs. 1 Z 8, 254 Abs. 2, 271 Abs. 2, 279 Abs. 2 und 300 Abs. 2;
-- 2. mit Ablauf des 31. Dezember 2015 § 255 Abs. 3a und 3b.
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 35/2012)
 (3) § 52 Abs. 4 Z 3 ist für die Kalenderjahre 2011 bis 2015 so anzuwenden, dass an die Stelle des Prozentsatzes von 75 der Prozentsatz von 72 tritt.
 (4) § 73 Abs. 2 ist für die Kalenderjahre 2010 bis 2016 so anzuwenden, dass an die Stelle des Prozentsatzes von 318 (322) folgende Prozentsätze treten:
 - 1. im Jahr 2010 der Prozentsatz von 290,
