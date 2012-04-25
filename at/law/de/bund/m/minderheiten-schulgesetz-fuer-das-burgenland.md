@@ -90,19 +90,19 @@ Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig g
 (3) § 5 ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12127955","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40138434","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
-§ 10. (Grundsatzbestimmung) (1) Hauptschulen und Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen bzw. ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und die Sicherung des Bestandes dieser Schule.
-(2) An Hauptschulen und Polytechnischen Schulen, die im Einzugsbereich von gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland geführten zweisprachigen Volksschulen liegen, sind Abteilungen gemäß § 8 Abs. 1 Z 2 einzurichten.
-(3) Neben den gemäß Abs. 2 festgelegten Schulen sind jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht kommende Hauptschulen und Polytechnischen Schulen festzulegen, bei denen ein nachhaltiger Bedarf an der Befriedigung des im § 1 Abs. 1 festgelegten Rechtsanspruches besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Hauptschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 1 und einer Abteilung auf jeder Schulstufe für Hauptschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 2. Bei der Feststellung des Bedarfes ist davon auszugehen, daß ab der folgenden Anzahl von Anmeldungen geführt werden darf:
+§ 10. (Grundsatzbestimmung) (1) Hauptschulen, Neue Mittelschulen und Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen bzw. ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und die Sicherung des Bestandes dieser Schule.
+(2) An Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen, die im Einzugsbereich von gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland geführten zweisprachigen Volksschulen liegen, sind Abteilungen gemäß § 8 Abs. 1 Z 2 einzurichten.
+(3) Neben den gemäß Abs. 2 festgelegten Schulen sind jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht kommende Hauptschulen, Neue Mittelschulen und Polytechnische Schulen festzulegen, bei denen ein nachhaltiger Bedarf an der Befriedigung des im § 1 Abs. 1 festgelegten Rechtsanspruches besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Hauptschulen, Neue Mittelschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 1 und einer Abteilung auf jeder Schulstufe für Hauptschulen, Neue Mittelschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 2. Bei der Feststellung des Bedarfes ist davon auszugehen, dass ab der folgenden Anzahl von Anmeldungen geführt werden darf:
 - 1. eine Klasse ab neun Anmeldungen,
-- 2. eine Abteilung an Hauptschulen ab fünf Anmeldungen.
-(4) Die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig geführten Hauptschulen oder Hauptschulklassen sind weiterhin zu führen, sofern die Voraussetzungen der äußeren Organisation (insbesondere der Schülerzahlen) im wesentlichen jenen des Schulversuches entsprechen.
+- 2. eine Abteilung an Hauptschulen oder an Neuen Mittelschulen ab fünf Anmeldungen.
+(4) Die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig geführten Hauptschulen oder Hauptschulklassen sind weiterhin als Hauptschulen oder Neue Mittelschulen zu führen, sofern die Voraussetzungen der äußeren Organisation (insbesondere der Schülerzahlen) im wesentlichen jenen des Schulversuches entsprechen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12127956","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
+<!-- {"label":"§ 11","id":"NOR40138435","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
-§ 11. (Grundsatzbestimmung) Für die Hauptschulen und Polytechnischen Schulen gemäß § 8 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich Burgenlands erfaßt wird.
+§ 11. (Grundsatzbestimmung) Für die Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen gemäß § 8 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich Burgenlands erfaßt wird.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12125555","since":"1994-09-01"} -->
@@ -168,7 +168,7 @@ einzurichten.
 (2) (Grundsatzbestimmung) Soweit § 7 des Burgenländischen Landesschulgesetzes 1937 Bestimmungen der äußeren Schulorganisation enthält, ist er außer Kraft zu setzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40094122","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40138436","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 § 19. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 53, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Der § 2 Abs. 1, die §§ 3 bis 5, 8, 9, 12 bis 17 und der § 18 Abs. 1 treten mit 1. September 1994 in Kraft.
@@ -176,6 +176,9 @@ einzurichten.
 (4) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 136/1998 treten wie folgt in Kraft:
 - 1. Die Überschrift des 3. Abschnittes, § 8 Abs. 1, 2 und 3, § 9 Abs. 1, § 14 Abs. 3, § 15 Z 1 und 2 und § 20 Abs. 2 und 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. der Entfall des § 6 Abs. 3 Z 1, § 6 Abs. 4, § 10 Abs. 1, 2 und 3 sowie § 11 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsbestimmungen sind mit 1. September 1999 in Kraft zu setzen.
+(5) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten wie folgt in Kraft:
+- 1. Die Überschrift des 3. Abschnitts, § 8 Abs. 1 und 2, § 9 Abs. 1 sowie § 13 Abs. 2 treten mit 1. September 2012 in Kraft,
+- 2. (Grundsatzbestimmung) §§ 10 und 11 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12127960","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
