@@ -283,7 +283,7 @@ language_status: "official"
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40136181","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 30","id":"NOR40138398","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -320,6 +320,7 @@ language_status: "official"
 (12) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 treten wie folgt in Kraft:
 - 1. § 8 Abs. 1, § 12 Abs. 1 Z 2, die Überschrift des Unterabschnittes D in Abschnitt I, § 16 Abs. 3, § 18, § 19 und § 31 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 8a Abs. 1 bis 3 und § 8b treten mit 1. September 2012 in Kraft.
+(12) § 5 Abs. 2, § 8 Abs. 1, 2 und 3, § 8a, § 8b, § 18 samt Überschrift und § 19 samt Überschrift dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten mit 2. September 2012 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40136182","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
