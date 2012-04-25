@@ -455,7 +455,7 @@ Koordination in Angelegenheiten der Telekommunikation, Informationstechnologien 
 Koordination in kulturellen Angelegenheiten.
 - 2. Informationstätigkeit der Bundesregierung.
 Dazu gehören insbesondere auch:
-Angelegenheiten der Information der Regierung; Information der Öffentlichkeit über die Arbeit der Regierung. Pressedienst mit Ausnahme der Angelegenheiten der Presseattachés; Verbindungsdienst zu den allgemeinen Informationsmitteln Presse, Hörfunk und Fernsehen. Angelegenheiten der Wiener Zeitung GmbH; Organisations- und Personalangelegenheiten des Amtes der Österreichischen Staatsdruckerei.
+Angelegenheiten der Information der Regierung; Information der Öffentlichkeit über die Arbeit der Regierung. Pressedienst mit Ausnahme der Angelegenheiten der Presseattachés; Verbindungsdienst zu den allgemeinen Informationsmitteln Presse, Hörfunk und Fernsehen sowie audiovisuelle Berichterstattung. Angelegenheiten der Wiener Zeitung GmbH; Organisations- und Personalangelegenheiten des Amtes der Österreichischen Staatsdruckerei.
 - 3. Angelegenheiten der staatlichen Verfassung.
 Dazu gehören insbesondere auch:
 Angelegenheiten der Bundesverfassung mit Ausnahme der Finanzverfassung und der in der Bundesverfassung vorgesehenen Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmungen; verfassungsrechtliche Angelegenheiten der staatlichen Organisation; Wahrnehmung der verfassungsmäßigen Führung der Regierungsgeschäfte des Bundes.
@@ -492,7 +492,7 @@ Allgemeine Angelegenheiten der Dienstprüfungen. Allgemeine Angelegenheiten der 
 Allgemeine Angelegenheiten der Besoldung sowie des Personalinformations- und Berichtswesens.
 Hinwirken auf eine gleichwertige Entwicklung des Dienstrechtes, des Personalvertretungsrechtes und des Dienstnehmerschutzes der öffentlich Bediensteten des Bundes, der Länder und der Gemeinden.
 Angelegenheiten der Personalvertretungs-Aufsichtskommission sowie der Disziplinaroberkommission und der Berufungskommission.
-Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
+Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes und Setzung von Maßnahmen zur Förderung der Mobilität im Bundesdienst (Mobilitätsmanagement).
 - 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für europäische und internationale Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
 - 8. Führung der Kanzleigeschäfte der Bundesregierung und sonstiger Kollegialorgane, in denen der Bundeskanzler den Vorsitz führt.
 - 9. Angelegenheiten der OECD und der in ihrem Rahmen errichteten Organisationen, Einrichtungen und Unternehmungen sowie des Verkehrs mit diesen, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
@@ -501,6 +501,8 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 - 11. Allgemeine Angelegenheiten der Information und Dokumentation sowie des Datenschutzes.
 - 12. Angelegenheiten der Information über Fragen der gemeinsamen europäischen Währung.
 - 13. Angelegenheiten der Archive.
+Dazu gehören insbesondere auch:
+Führung des Österreichischen Staatsarchivs; Koordination und Zusammenarbeit mit Bundesmuseen.
 - 14. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
 - 15. Koordination in Angelegenheiten des Gender Mainstreaming.
 - 16. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission und der Anwaltschaft für Gleichbehandlungsfragen; Angelegenheiten der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
