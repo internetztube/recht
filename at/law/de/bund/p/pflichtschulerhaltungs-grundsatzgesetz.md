@@ -13,12 +13,12 @@ language_status: "official"
 # Pflichtschulerhaltungs-Grundsatzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12126161","since":"1996-12-31","amended_by":"BGBl. Nr. 771/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40138402","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Abschnitt I.**
 Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auflassung und der Sprengel der öffentlichen Pflichtschulen und der öffentlichen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind, werden folgende Grundsätze aufgestellt:
-§ 1. (1) Öffentliche Pflichtschulen im Sinne dieses Bundesgesetzes sind die vom gesetzlichen Schulerhalter errichteten und erhaltenen Volks-, Haupt- und Sonderschulen, Polytechnische Schulen sowie Berufsschulen jedoch mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen; öffentliche Schülerheime im Sinne dieses Bundesgesetzes sind die vom gesetzlichen Heimerhalter errichteten und erhaltenen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind; nicht darunter fallen öffentliche Übungsschulen und öffentliche Übungsschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Übungsschulen bestimmt sind, ferner das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehörlosenbildung in Wien und die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
-(2) Die Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volks-, Haupt- oder Sonderschule oder einer öffentlichen Polytechnischen Schule als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern; die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
+§ 1. (1) Öffentliche Pflichtschulen im Sinne dieses Bundesgesetzes sind die vom gesetzlichen Schulerhalter errichteten und erhaltenen Volks-, Haupt- und Sonderschulen, Neue Mittelschulen, Polytechnische Schulen sowie Berufsschulen jedoch mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen; öffentliche Schülerheime im Sinne dieses Bundesgesetzes sind die vom gesetzlichen Heimerhalter errichteten und erhaltenen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind; nicht darunter fallen öffentliche Übungsschulen und öffentliche Übungsschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Übungsschulen bestimmt sind, ferner das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehörlosenbildung in Wien und die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
+(2) Die Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volks-, Haupt- oder Sonderschule, einer Neuen Mittelschule oder einer öffentlichen Polytechnischen Schule als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern; die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
 (3) Als gesetzliche Schulerhalter der öffentlichen Pflichtschulen und gesetzliche Heimerhalter der öffentlichen Schülerheime sind das Land, die Gemeinden oder Gemeindeverbände zu bestimmen.
 
 ## § 2
@@ -27,19 +27,19 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 § 2. Öffentliche Volksschulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl innerhalb eines durch die Landesgesetzgebung näher zu bestimmenden Umkreises in solcher Zahl und an solchen Orten zu bestehen, daß alle schulpflichtigen Kinder bei einem ihnen zumutbaren Schulweg eine Volksschule besuchen können.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12118173","since":"1955-08-06"} -->
+<!-- {"label":"§ 3","id":"NOR40138403","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
-§ 3. Öffentliche Hauptschulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß möglichst alle, jedenfalls aber die in dichtbesiedelten oder verkehrsbegünstigten Gebieten wohnenden hauptschulfähigen Kinder bei einem ihnen zumutbaren Schulweg eine Hauptschule besuchen können.
+§ 3. Öffentliche Hauptschulen und Neue Mittelschulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, dass möglichst alle, jedenfalls aber die in dichtbesiedelten oder verkehrsbegünstigten Gebieten wohnenden Kinder bei einem ihnen zumutbaren Schulweg eine Hauptschule oder eine Neue Mittelschule besuchen können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12118174","since":"1993-07-31","amended_by":"BGBl. Nr. 515/1993"} -->
+<!-- {"label":"§ 4","id":"NOR40138404","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
-§ 4. Öffentliche Sonderschulen oder an öffentliche Volks- oder Hauptschulen angeschlossene Sonderschulklassen haben nach Maßgabe des Bedarfes unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl und erforderlichenfalls unter Angliederung eines Schülerheimes (§ 6) in solcher Zahl und an solchen Orten zu bestehen, daß möglichst alle Kinder mit einem sonderpädagogischen Förderbedarf (§ 8 Abs. 1 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der Fassung BGBl. Nr. 513/1993), die nicht eine allgemeine Schule besuchen, eine ihrer Behinderung entsprechende Sonderschule oder Sonderschulklasse bei einem ihnen zumutbaren Schulweg besuchen können.
+§ 4. Öffentliche Sonderschulen oder an öffentliche Volks- oder Hauptschulen oder Neue Mittelschulen angeschlossene Sonderschulklassen haben nach Maßgabe des Bedarfes unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl und erforderlichenfalls unter Angliederung eines Schülerheimes (§ 6) in solcher Zahl und an solchen Orten zu bestehen, daß möglichst alle Kinder mit einem sonderpädagogischen Förderbedarf (§ 8 Abs. 1 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der Fassung BGBl. Nr. 513/1993), die nicht eine allgemeine Schule besuchen, eine ihrer Behinderung entsprechende Sonderschule oder Sonderschulklasse bei einem ihnen zumutbaren Schulweg besuchen können.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR12126162","since":"1996-12-31","amended_by":"BGBl. Nr. 771/1996"} -->
+<!-- {"label":"§ 4a","id":"NOR40138405","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
-§ 4a. Öffentliche Polytechnische Schulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß alle schulpflichtigen Kinder im neunten Jahr ihrer allgemeinen Schulpflicht, soweit sie diese nicht anderweitig erfüllen, bei einem ihnen zumutbaren Schulweg die Polytechnische Schule besuchen können. Öffentliche Polytechnische Schulen können sowohl als selbständige Schulen als auch im organisatorischen Zusammenhang mit öffentlichen Volks-, Haupt- oder Sonderschulen bestehen.
+§ 4a. Öffentliche Polytechnische Schulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß alle schulpflichtigen Kinder im neunten Jahr ihrer allgemeinen Schulpflicht, soweit sie diese nicht anderweitig erfüllen, bei einem ihnen zumutbaren Schulweg die Polytechnische Schule besuchen können. Öffentliche Polytechnische Schulen können sowohl als selbständige Schulen als auch im organisatorischen Zusammenhang mit öffentlichen Volks-, Haupt- oder Sonderschulen oder Neuen Mittelschulen bestehen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12118176","since":"1975-06-12","amended_by":"BGBl. Nr. 325/1975"} -->
@@ -55,11 +55,11 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (2) Die Bestimmungen des § 7 Abs. 1, 2 und 4 sowie der §§ 8, 10, 11 Abs. 3 und des § 12 finden auf solche Schülerheime sinngemäß mit der Maßgabe Anwendung, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12126163","since":"1996-12-31","amended_by":"BGBl. Nr. 771/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40138406","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 § 7. (1) In jeder Schule ist eine der Anzahl der Klassen entsprechende Zahl von Unterrichts- und Nebenräumen einzurichten.
 (2) Jede Schule hat in ihrer baulichen Gestaltung und in ihrer Einrichtung den Grundsätzen der Pädagogik und der Schulhygiene zu entsprechen und jene Lehrmittel aufzuweisen, die im Lehrplan für die betreffende Schulart vorgesehen sind. Als staatliche Symbole sind zumindest in jedem Klassenraum das Bundeswappen und in jeder Schule ein Bild des Bundespräsidenten anzubringen.
-(3) Die Schulen, insbesondere die Volks-, Haupt- und Sonderschulen, die Polytechnischen Schulen sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Hauptschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein.
+(3) Die Schulen haben nach Tunlichkeit mit einem Turn- und Spielplatz und – vor allem die Hauptschulen und Neuen Mittelschulen – mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein.
 (4) Wohnungen für den Schulleiter und die Lehrer sowie für den Schulwart können inner- oder außerhalb des Schulgebäudes vorgesehen werden.
 
 ## § 8
@@ -99,13 +99,13 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (5) Die Widmung von Baulichkeiten und Liegenschaften für Schulzwecke kann vom gesetzlichen Schulerhalter nur mit Bewilligung der nach dem Ausführungsgesetz zuständigen Behörde unter Mitwirkung des Landesschulrates aufgehoben werden. Die nach dem Ausführungsgesetz zuständige Behörde kann nach Anhörung des Landesschulrates die Aufhebung der Widmung von Amts wegen anordnen, wenn die Baulichkeiten oder Liegenschaften für Schulzwecke nicht mehr geeignet sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12127950","since":"1998-08-19","amended_by":"BGBl. I Nr. 135/1998"} -->
+<!-- {"label":"§ 13","id":"NOR40138407","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 § 13. (1) Für jede öffentliche Pflichtschule hat ein Schulsprengel zu bestehen. Für Vorschulklassen an Volksschulen können von den anderen Stufen der Volksschule abweichende Schulsprengel festgelegt werden.
-(2) Der Schulsprengel kann für Haupt- und Sonderschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden.
-(3) Die Schulsprengel der Volksschulen und der Polytechnischen Schulen sowie zumindest die Berechtigungssprengel der Hauptschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinanderzugrenzen.
+(2) Der Schulsprengel kann für Haupt- und Sonderschulen sowie für Neue Mittelschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden.
+(3) Die Schulsprengel der Volksschulen und der Polytechnischen Schulen sowie zumindest die Berechtigungssprengel der Hauptschulen und der Neuen Mittelschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinanderzugrenzen.
 (3a) Bestehen in einer Gemeinde oder im Gebiet eines Gemeindeverbandes mehrere Schulen derselben Schulart, so kann für mehrere oder alle Schulen derselben Schulart ein gemeinsamer Schulsprengel festgelegt werden. In diesen Fällen hat die Landesausführungsgesetzgebung zu bestimmen, wer zur Entscheidung darüber zuständig ist, welche dieser Schulen die sprengelangehörigen Schüler zu besuchen haben.
-(3b) Für Hauptschulen und Hauptschulklassen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 nicht gilt.
+(3b) Für Hauptschulen und Hauptschulklassen sowie für Neue Mittelschulen und Klassen von Neuen Mittelschulen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 nicht gilt.
 (3c) Um Schülern der Polytechnischen Schulen die Wahlmöglichkeit für verschiedene Fachbereiche einzuräumen, können für Polytechnische Schulen eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 nicht gilt.
 (4) Soferne sich ein Schulsprengel auf zwei oder mehrere Bundesländer oder auf das gesamte Bundesgebiet erstrecken soll, haben die Bundesländer einvernehmlich vorzugehen.
 (5) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch die nach dem Ausführungsgesetz zuständige Behörde unter Mitwirkung des Landes- oder Bezirksschulrates nach Anhörung aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
@@ -122,14 +122,19 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (4) Die in den Absätzen 2 und 3 angeführten Beiträge haben jene Personen zu leisten, die für den Unterhalt des Schülers aufzukommen haben.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12118186","since":"1955-08-06"} -->
+<!-- {"label":"§ 15","id":"NOR40138408","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
-§ 15. In den behördlichen Verfahren, die sich in Vollziehung der Ausführungsgesetze zu diesem Bundesgesetz ergeben, kommt den gesetzlichen Schulerhaltern sowie den zu einem Schulsprengel gehörenden oder in sonstiger Weise an einer öffentlichen Pflichtschule beteiligten Gebietskörperschaften Parteienstellung im Sinne des Allgemeinen Verwaltungsverfahrensgesetzes 1950 zu.
+§ 15. In den behördlichen Verfahren, die sich in Vollziehung der Ausführungsgesetze zu diesem Bundesgesetz ergeben, kommt den gesetzlichen Schulerhaltern sowie den zu einem Schulsprengel gehörenden oder in sonstiger Weise an einer öffentlichen Pflichtschule beteiligten Gebietskörperschaften Parteienstellung im Sinne des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991 zu.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12118187","since":"1955-08-06"} -->
 
 § 16. Mit dem Zeitpunkte des Wirksamwerdens des Landesausführungsgesetzes sind für das betreffende Bundesland alle bisherigen landesgesetzlichen Vorschriften auf dem Gebiete der Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen, soweit diese Vorschriften noch in Geltung stehen, außer Kraft zu setzen.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40138410","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+
+§ 16a. Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/13 zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schule auszugehen, bestehende Bescheide und Bewilligungen erstrecken sich auf die Neue Mittelschule.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12118188","since":"1955-08-06"} -->
@@ -147,7 +152,7 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40130098","since":"2011-07-30","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40138409","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Abschnitt IV.**
 | Gemeinsame Bestimmungen. |
@@ -163,6 +168,7 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 (7) § 12 Abs. 1 und 2, § 13 Abs. 1 bis 3 sowie § 13 Abs. 3c dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 135/1998 treten gegenüber den Ländern für die Ausführungsgesetzgebung mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze zu § 13 sind mit 1. September 1999 in Kraft zu setzen.
 (8) § 14 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2006 in Kraft zu setzen.
 (9) § 10 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2011 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2011 in Kraft zu setzen.
+(10) § 1 Abs. 1 und 2, §§ 3 bis 4a, § 7 Abs. 3, § 13 Abs. 2, 3 und 3b, § 15 und § 16a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
