@@ -523,6 +523,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 39/2011**
 § 28. § 5 Abs. 2, § 12, § 13 Abs. 1, § 14 Abs. 4, § 14a Abs. 1, § 18 Abs. 3 Z 1, 2 und 6 sowie § 19 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2011 treten mit 1. Juli 2011 in Kraft.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR40137969","since":"2012-04-25"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 35/2012**
+§ 29. § 12 Abs. 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Jänner 2013 in Kraft und gilt für Personen, die nach dem 31. Dezember 1952 geboren sind.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40062854","since":"2005-02-16"} -->
 
