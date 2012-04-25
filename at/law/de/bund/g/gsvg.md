@@ -5040,7 +5040,7 @@ Gesamtpensionseinkommen ist die Summe aller Pensionen aus der gesetzlichen Pensi
 (2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat im Einvernehmen mit dem Bundesminister für Gesundheit durch Verordnung festzustellen, ab wann die technischen Mittel für den Einbehalt bzw. die Einhebung von Beiträgen für ausländische Renten (§ 29a) zur Verfügung stehen. Zielsetzung dabei ist, dass Krankenversicherungsbeiträge im Sinne des § 29a ehestmöglich, tunlichst jedoch erstmals für ausländische Renten, die ab Juli 2011 ausgezahlt werden, einzubehalten bzw. einzuheben sind.
 
 ## § 339
-<!-- {"label":"§ 339","id":"NOR40137694","since":"2012-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 339","id":"NOR40137695","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Schlussbestimmungen zu Art. 116 Teil 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010 (37. Novelle)**
 § 339. (1) Es treten in Kraft:
@@ -5102,6 +5102,27 @@ Ein besonderer Steigerungsbetrag (§ 141) ist jedenfalls mit dem Anpassungsfakto
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 17/2012**
 § 343. Die §§ 128 Abs. 2 sowie 149 Abs. 4 lit. p und r in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 treten mit 1. Juni 2012 in Kraft.
+
+## § 344
+<!-- {"label":"§ 344","id":"NOR40137696","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Schlussbestimmung zu Art. 49 Teil 1 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35 (39. Novelle)**
+§ 344. § 339 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 tritt rückwirkend mit 1. Jänner 2012 in Kraft.
+
+## § 345
+<!-- {"label":"§ 345","id":"NOR40137697","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Schlussbestimmungen zu Art. 49 Teil 2 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35 (39. Novelle)**
+§ 345. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 in Kraft:
+- 1. mit 1. Jänner 2013 die §§ 25 Abs. 4 Z 1, 27 Abs. 2, 133 Abs. 3, 145 Abs. 6a sowie 298 Abs. 10 und 10a;
+- 2. mit 1. Jänner 2015 § 149 Abs. 7.
+(2) § 25 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 tritt mit 1. Jänner 2013 in Kraft. § 25 Abs. 4a in der am 31. Dezember 2012 geltenden Fassung ist weiterhin auf Beitragsgrundlagen für die Jahre bis einschließlich 2012 anzuwenden.
+(3) Abweichend von § 50 Abs. 1 erster Satz sind die Pensionen in den Kalenderjahren 2013 und 2014 so zu erhöhen, dass der dem jeweiligen Anpassungsfaktor (§ 108f ASVG) entsprechende Erhöhungsprozentsatz
+- 1. im Kalenderjahr 2013 um einen Prozentpunkt und
+- 2. im Kalenderjahr 2014 um 0,8 Prozentpunkte
+vermindert wird.
+(4) § 133 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2012 liegt, und zwar so, dass an die Stelle des vollendeten 60. Lebensjahres in den Kalenderjahren 2013 und 2014 das vollendete 58. Lebensjahr und in den Kalenderjahren 2015 und 2016 das vollendete 59. Lebensjahr tritt.
+(5) Abweichend von § 149 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen im Jahr 2015 ein Betrag von 14 % des jeweiligen Richtsatzes.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
