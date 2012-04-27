@@ -13,14 +13,14 @@ language_status: "official"
 # Tilgungsgesetz 1972
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12029048","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 1","id":"NOR40138145","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Tilgung von Verurteilungen**
 § 1. (1) Die Tilgung gerichtlicher Verurteilungen tritt, sofern sie nicht ausgeschlossen ist (§ 5), mit Ablauf der Tilgungsfrist kraft Gesetzes ein.
 (2) Mit der Tilgung einer Verurteilung erlöschen alle nachteiligen Folgen, die kraft Gesetzes mit der Verurteilung verbunden sind, soweit sie nicht in dem Verlust besonderer auf Wahl, Verleihung oder Ernennung beruhender Rechte bestehen.
 (3) Rechte dritter Personen, die sich auf die Verurteilung gründen, werden durch die Tilgung nicht berührt.
 (4) Ist eine Verurteilung getilgt, so gilt der Verurteilte fortan als gerichtlich unbescholten, soweit dem nicht eine andere noch ungetilgte Verurteilung entgegensteht. Er ist nicht verpflichtet, die getilgte Verurteilung anzugeben.
-(5) Eine getilgte Verurteilung darf weder in Strafregisterauskünfte und in Strafregisterbescheinigungen aufgenommen, noch darin auf irgendeine Art ersichtlich gemacht werden.
+(5) Eine getilgte Verurteilung darf weder in Strafregisterauskünfte und in Strafregisterbescheinigungen aufgenommen, noch darin auf irgendeine Art ersichtlich gemacht werden. Dies gilt nicht für Auskünfte gemäß §§ 9b und10a Strafregistergesetz.
 (6) Unter Verurteilungen sind in diesem Bundesgesetz auch Urteile zu verstehen, mit denen die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches angeordnet wird.
 
 ## § 2
@@ -75,7 +75,7 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 (2) Verurteilungen wegen einer im 10. Abschnitt des Besonderen Teils des StGB bezeichneten strafbaren Handlung zu einer Freiheitsstrafe von mehr als fünf Jahren werden nicht getilgt. Das erkennende Gericht hat auf Antrag des Verurteilten zu prüfen, ob unter Berücksichtigung der gesamten Umstände, insbesondere der Persönlichkeit des Täters und seiner Entwicklung die Tilgbarkeit auszusprechen ist. Ein solcher Antrag ist frühestens fünfzehn Jahre nach dem Beginn der Tilgungsfrist (§ 2) zulässig. Wird der Antrag abgewiesen, so ist eine erneute Antragstellung erst nach Ablauf von fünf Jahren ab Rechtskraft der Entscheidung zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40112647","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40138146","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Beschränkung der Auskunft**
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
@@ -88,7 +88,8 @@ wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Un
 - 4. den Sicherheitsbehörden zum Zwecke der Mitwirkung an der Vollziehung der gewerberechtlichen Bestimmungen über Waffengewerbe, Erzeugung von pyrotechnischen Artikeln sowie von Zündmitteln und sonstigen Sprengmitteln, die nicht dem Schieß- und Sprengmittelgesetz unterliegen, und Handel mit diesen Erzeugnissen, Sprengungsunternehmen, Herstellung von Arzneimitteln und Großhandel mit Arzneimitteln, Pfandleiher, Berufsdetektive, Bewachungsgewerbe und Errichtung von Alarmanlagen,
 - 5. den Sicherheitsbehörden zur Durchführung einer Sicherheitsüberprüfung (§ 55 des Sicherheitspolizeigesetzes),
 - 6. den mit Aufgaben der nachrichtendienstlichen Abwehr betrauten militärischen Dienststellen zur Durchführung einer Verlässlichkeitsprüfung (§ 23 des Militärbefugnisgesetzes),
-- 7. den Passbehörden, den Staatsbürgerschaftsbehörden, den Fremdenpolizeibehörden, dem Bundesasylamt, dem Asylgerichtshof und den mit der Erteilung, Versagung und Entziehung von Aufenthaltstiteln befassten Behörden zur Durchführung von Verfahren nach dem Passgesetz 1992, dem Staatsbürgerschaftsgesetz 1985, dem Fremdenpolizeigesetz 2005, dem Asylgesetz 2005 und dem Niederlassungs- und Aufenthaltsgesetz.
+- 7. den Passbehörden, den Staatsbürgerschaftsbehörden, den Fremdenpolizeibehörden, dem Bundesasylamt, dem Asylgerichtshof und den mit der Erteilung, Versagung und Entziehung von Aufenthaltstiteln befassten Behörden zur Durchführung von Verfahren nach dem Passgesetz 1992, dem Staatsbürgerschaftsgesetz 1985, dem Fremdenpolizeigesetz 2005, dem Asylgesetz 2005 und dem Niederlassungs- und Aufenthaltsgesetz,
+- 8. den Jugendwohlfahrtsträgern, soweit dies zur Vermeidung oder zur Abwehr einer konkreten Gefährdung eines bestimmten minderjährigen Kindes durch eine bestimmte Person erforderlich ist.
 (2) Die Beschränkung nach Abs. 1 tritt sofort mit Rechtskraft des Urteils ein, wenn
 - 1. keine strengere Strafe als eine höchstens dreimonatige Freiheitsstrafe verhängt worden ist,
 - 2. die Verurteilung nur wegen Straftaten erfolgt ist, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurden, und keine strengere Strafe als eine höchstens sechsmonatige Freiheitsstrafe verhängt worden ist, oder
@@ -100,13 +101,14 @@ Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer 
 (6) Urteile, in denen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist, unterliegen der Beschränkung der Auskunft auch dann, wenn über andere Verurteilungen unbeschränkt Auskunft zu erteilen ist. Ist jemand sonst mehrmals verurteilt worden, so sind die Bestimmungen der Abs. 1 bis 4 nur anzuwenden, wenn für jede der Verurteilungen die Voraussetzungen des Abs. 2 oder 3 erfüllt sind und die Zahl der Verurteilungen vier und die Summe der Freiheitsstrafen und Ersatzfreiheitsstrafen neun Monate, wenn es sich aber um Verurteilungen nur wegen Straftaten handelt, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurden, achtzehn Monate nicht übersteigt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40105173","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40138147","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Ausländische Verurteilungen**
 § 7. (1) Ausländische Verurteilungen stehen tilgungsrechtlich inländischen Verurteilungen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 (2) Die Tilgungsfrist ausländischer Verurteilungen beginnt mit dem Tag, der sich ergibt, wenn man dem Tag ihrer Rechtskraft die Dauer der mit ihr ausgesprochenen Freiheits- oder Ersatzfreiheitsstrafe oder der Summe dieser Strafen hinzurechnet. Ist keine Freiheits- oder Ersatzfreiheitsstrafe verhängt worden, so beginnt die Tilgungsfrist mit Rechtskraft der Verurteilung.
 (3) Ausländische Verurteilungen gelten aber auch dann als getilgt, wenn sie nach dem Recht des Staates, in dem sie erfolgt sind, getilgt sind, sobald dies durch eine öffentliche Urkunde bescheinigt wird.
 (4) §§ 4a und 5 Abs. 2 gelten für ausländische Verurteilungen wegen solcher Taten sinngemäß. Abs. 3 gilt hingegen für derartige Verurteilungen nicht.
+(5) Die gemäß § 2 Abs. 1 Z 9 Strafregistergesetz gespeicherten Verurteilungen eines Mitgliedstaats der Europäischen Union und die damit zusammenhängenden Informationen sind über Mitteilung des Urteilsstaates zu löschen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12029055","since":"1974-01-01"} -->
