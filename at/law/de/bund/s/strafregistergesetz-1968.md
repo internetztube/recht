@@ -137,8 +137,9 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 - 2. Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Strafverfolgung und der Überwachung der gerichtlichen Aufsicht und der Überprüfung von Tätigkeitsverboten,
 - 3. Strafvollzugsbehörden für Zwecke des Strafvollzugs,
 - 4. Sicherheitsbehörden und Sicherheitsdienststellen für Zwecke der Vorbeugung und Abwehr gefährlicher Angriffe und
+- 5. ausländischen Gerichten, Staatsanwaltschaften und Sicherheitsbehörden eines Mitgliedstaates der Europäischen Union in Strafverfahren sowie allen ausländischen Gerichten, Staatsanwaltschaften und Sicherheitsbehörden in Strafverfahren, sofern Gegenseitigkeit besteht
 Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
-(2) Nach Maßgabe besonderer gesetzlicher Regelungen hat die Bundespolizeidirektion Wien den Jugendwohlfahrtsträgern, Schulbehörden sowie Dienstbehörden und Personalstellen der Gebietskörperschaften im Zusammenhang mit der Anstellung von Personen an Einrichtungen zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie über Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
+(2) Nach Maßgabe besonderer gesetzlicher Regelungen hat die Bundespolizeidirektion Wien den Jugendwohlfahrtsträgern, Schulbehörden sowie Dienstbehörden und Personalstellen der Gebietskörperschaften im Zusammenhang mit der Anstellung von Personen an Einrichtungen zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen sowie zur Eignungsbeurteilung von Pflege- oder Adoptivwerberinnen und –werbern Auskunft über die gemäß § 2 Abs. 1a gekennzeichneten Verurteilungen sowie über Daten gemäß § 2 Abs. 1 Z 7 und 8 zu erteilen.
 (3) Für Auskünfte gemäß Abs. 1 und 2 gelten die Auskunftsbeschränkungen des § 6 Tilgungsgesetz nicht.
 
 ## § 9b
