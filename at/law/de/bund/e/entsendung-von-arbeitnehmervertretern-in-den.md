@@ -314,9 +314,10 @@ sind von der Gesamtheit der in den beherrschten Unternehmen bestellten Betriebsr
 § 33. Die Tätigkeitsdauer der im Zeitpunkt des Inkrafttretens dieser Verordnung gemäß § 14 Abs. 3 Z 6 des Betriebsrätegesetzes, BGBl. Nr. 97/1947, in den Aufsichtsrat gewählten Betriebsratsmitglieder endet mit der Entsendung der Arbeitnehmervertreter nach den Bestimmungen dieser Verordnung.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12097281","since":"1990-11-17","amended_by":"BGBl. Nr. 690/1990"} -->
+<!-- {"label":"§ 34","id":"NOR40139024","since":"2012-04-27","amended_by":"BGBl. II Nr. 142/2012"} -->
 
-§ 34. Diese Verordnung tritt mit 1. Juli 1974 in Kraft. §§ 15, 18, 19 Abs. 3 und 20a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 690/1990 treten mit 1. Dezember 1990 in Kraft.
+§ 34. (1) Diese Verordnung tritt mit 1. Juli 1974 in Kraft. §§ 15, 18, 19 Abs. 3 und 20a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 690/1990 treten mit 1. Dezember 1990 in Kraft.
+(2) § 31b Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 142/2012 tritt mit 1. Mai 2012 in Kraft.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12097282","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->

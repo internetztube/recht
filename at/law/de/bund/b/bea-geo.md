@@ -199,9 +199,9 @@ je eine Ausfertigung der Festsetzung der Lehrlingsentschädigung unter Angabe de
 (7) Die Abs. 1 bis 6 gelten sinngemäß für die Änderung oder Aufhebung der festgesetzten Lehrlingsentschädigung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12102723","since":"1987-08-29"} -->
+<!-- {"label":"§ 18","id":"NOR40139041","since":"2012-04-27","amended_by":"BGBl. II Nr. 142/2012"} -->
 
-**Abschnitt 6**
+**Abschnitt 7**
 **Einigungsverhandlungen bei Kollektivvertragsstreitigkeiten**
 § 18. (1) Stellt bei Streitigkeiten über den Abschluß oder die Änderung eines Kollektivvertrages eine am Streit beteiligte Partei beim Bundeseinigungsamt einen Antrag auf Vermittlung, so hat der Vorsitzende unverzüglich einen Senat zur Durchführung einer Einigungsverhandlung einzuberufen. Zur Verhandlung sind sämtliche am Streit beteiligten Parteien zu laden.
 (2) In der Einigungsverhandlung ist zwischen den Streitteilen zu vermitteln und auf eine Vereinbarung der Streitteile zur Beilegung der Streitigkeit hinzuwirken.
@@ -213,11 +213,16 @@ je eine Ausfertigung der Festsetzung der Lehrlingsentschädigung unter Angabe de
 (5) Sowohl eine Vereinbarung nach Abs. 2 als auch ein Schiedsspruch nach Abs. 4 bedürfen der Schriftform.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12102724","since":"1987-08-29"} -->
+<!-- {"label":"§ 19","id":"NOR40139042","since":"2012-04-27","amended_by":"BGBl. II Nr. 142/2012"} -->
 
-**Abschnitt 7**
+**Abschnitt 8**
 **Schlußbestimmungen**
 § 19. Mit dem Inkrafttreten dieser Verordnung treten das 2. Hauptstück und, soweit darin die Geschäftsführung des Obereinigungsamtes geregelt wird, das 4. Hauptstück der Einigungsamts-Geschäftsordnung (EA-Geo), BGBl. Nr. 354/1974, in der Fassung BGBl. Nr. 561/1975, außer Kraft.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40139045","since":"2012-04-27","amended_by":"BGBl. II Nr. 142/2012"} -->
+
+§ 20. § 1 Abs. 3, § 2 Abs. 1 erster Satz und Abs. 3, § 6 Abs. 10, § 7 Abs. 2 erster Satz, § 8 Abs. 1 und 2, § 9, § 11, § 14, § 16, § 17 Abs. 4 und 6, die Bestimmungen des Abschnittes 6 sowie die Anlagen 1 bis 5 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 142/2012 treten mit 1. Mai 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12102725","since":"1987-08-29"} -->
