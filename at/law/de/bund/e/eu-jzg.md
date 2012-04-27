@@ -1243,6 +1243,35 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (2) Eine Beteiligung österreichischer Justizbehörden an einer in einem anderen Mitgliedstaat gebildeten gemeinsamen Ermittlungsgruppe kann stattfinden, wenn die zu Grunde liegenden Straftaten auch nach österreichischem Recht mit gerichtlicher Strafe bedroht sind und die Teilnahme auch der Aufklärung einer unter die Geltung der österreichischen Gesetze fallenden Straftat dient.
 (3) Über das Ergebnis der Teilnahme hat die Staatsanwaltschaft dem Bundesministerium für Justiz unter Anschluss einer Darstellung des zugrunde liegenden Sachverhalts zu berichten.
 
+## § 77
+<!-- {"label":"§ 77","id":"NOR40134738","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
+
+**Dritter Unterabschnitt**
+**Einholung von Strafregisterauskünften über Staatsangehörige anderer Mitgliedstaaten**
+**Voraussetzungen**
+§ 77. Wird in einem inländischen Strafverfahren eine Strafregisterauskunft über einen Staatsangehörigen eines anderen Mitgliedstaats benötigt, so ist die Zentralbehörde dieses Mitgliedstaats nach den Bestimmungen dieses Unterabschnitts um die Übermittlung einer Strafregisterauskunft zu ersuchen.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR40134739","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
+
+**Inhalt und Form des Ersuchens**
+§ 78. (1) Ersuchen um Übermittlung einer Strafregisterauskunft sind unter Verwendung des Formblatts laut Anhang IX dieses Bundesgesetzes zu stellen und haben die dort angeführten Angaben zu enthalten.
+(2) Ersuchen um Übermittlung einer Strafregisterauskunft sind in der oder in einer der Amtssprachen des ersuchten Mitgliedstaats zu stellen.
+(3) Wenn Mitgliedstaaten Ersuchen um Übermittlung einer Strafregisterauskunft auch in anderen als ihren eigenen Amtssprachen akzeptieren, hat die Bundesministerin für Justiz dies durch Verordnung zu verlautbaren.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR40134740","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
+
+**Geschäftsweg**
+§ 79. (1) Ersuchen um Übermittlung einer Strafregisterauskunft nach diesem Bundesgesetz sind im Wege des Strafregisteramts der Bundespolizeidirektion Wien zu übermitteln.
+(2) Art. 13 in Verbindung mit Art. 15 des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20.4.1959, BGBl Nr. 41/1969, bleibt unberührt.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR40134741","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
+
+**Bedingungen für die Verwendung personenbezogener Daten**
+§ 80. Nach den Bestimmungen dieses Abschnitts erlangte personenbezogene Daten dürfen nur für die Zwecke des Strafverfahrens verwendet werden, für das sie erbeten wurden.
+
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40134743","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
 
@@ -1493,3 +1522,10 @@ ___________________
 **Anhang VIII**
 **Formblatt zur Unterrichtung der verurteilten Person**
 (Anm.: Anhang VIII ist als PDF dokumentiert.)
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR40134748","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
+
+**Anhang IX**
+**Formblatt nach den Artikeln 6, 7, 8, 9 und 10 des Rahmenbeschlusses des Rates 2009/315/JI des Rates über die Durchführung und den Inhalt des Austauschs von Informationen aus dem Strafregister zwischen den Mitgliedstaaten**
+(Anm.: Anhang IX ist als PDF dokumentiert.)
