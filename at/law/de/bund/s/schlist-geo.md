@@ -128,8 +128,9 @@ Zusammensetzung der Schlichtungsstelle und Bestellung der Mitglieder
 § 15. Nach rechtskräftiger Erledigung des Verfahrens ist dem Bundesministerium für Arbeit und Soziales sowie den zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer je eine Ausfertigung der Entscheidung der Schlichtungsstelle zu übermitteln.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12102705","since":"1987-09-16"} -->
+<!-- {"label":"§ 16","id":"NOR40139072","since":"2012-04-27","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Schlußbestimmung**
-§ 16. Mit dem Inkrafttreten dieser Verordnung treten das
+§ 16. (1) Mit dem Inkrafttreten dieser Verordnung treten das
 3. Hauptstück und, soweit darin die Geschäftsführung der Schlichtungsstellen geregelt wird, das 4. Hauptstück der Einigungsamts-Geschäftsordnung (EA-Geo), BGBl. Nr. 354/1974 in der Fassung BGBl. Nr. 561/1975 außer Kraft.
+(2) § 2 Abs. 2, § 5 Abs. 2 und 3, § 6, § 7 Abs. 1, § 8 Abs. 2, § 12 und § 13 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 142/2012 treten mit 1. Mai 2012 in Kraft.
