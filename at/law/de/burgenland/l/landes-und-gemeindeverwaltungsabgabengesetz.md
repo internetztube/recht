@@ -31,10 +31,10 @@ language_status: "official"
 (4) Schriften, die unmittelbar durch die Geburt eines Kindes veranlasst sind (insbesondere die Ausstellung eines Staatsbürgerschaftsnachweises und in diesem Zusammenhang stehende Amtshandlungen), sofern sie innerhalb von zwei Jahren ab der Geburt ausgestellt werden, sind von den Landesverwaltungsabgaben befreit.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40002092","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 3","id":"LBG40013273","since":"2012-04-28","amended_by":"LGBl. Nr. 28/2012"} -->
 
 **§ 3**
-(1) Für das Ausmaß der Verwaltungsabgaben ist ein durch Verordnung der Landesregierung zu erlassender Tarif maßgebend, in dem die Abgaben mit festen Ansätzen, die nach sachlichen Merkmalen abgestuft sein können, bis zum Höchstbetrag von 508 Euro festzusetzen sind.
+(1) Für das Ausmaß der Verwaltungsabgaben ist ein durch Verordnung der Landesregierung zu erlassender Tarif maßgebend, in dem die Abgaben mit festen Ansätzen, die nach sachlichen Merkmalen abgestuft sein können, bis zum Höchstbetrag von 2 000 Euro, in Angelegenheiten des Glücksspiels bis zu 20 000 Euro festzusetzen sind.
 (2) Der Tarif bleibt gültig, wenn zwar die Rechtsvorschriften über die Amtshandlungen, für die eine Verwaltungsabgabe auferlegt wird, nicht aber diese selbst ihrem Wesen und Inhalt nach geändert werden.
 (3) Eine nach allgemeinen Merkmalen vorgesehene Abgabe ist nur dann einzuheben, wenn für die betreffende Amtshandlung nicht eine solche nach besonderen Merkmalen bestimmt ist.
 
@@ -103,8 +103,9 @@ Die Art der Entrichtung der Verwaltungsabgaben ist durch Verordnung der Landesre
 Das Gesetz vom 3. Juli 1929, betreffend die Einhebung der Verwaltungsabgaben in den Angelegenheiten der Landes- und Gemeindeverwaltung (Landes-Verwaltungsabgabengesetz), LGBl. Nr. 60, in der Fassung des Gesetzes vom 11. Oktober 1947, LGBl. Nr. 8, wird aufgehoben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40009950","since":"2010-01-01","amended_by":"LGBl. Nr. 10/2010"} -->
+<!-- {"label":"§ 14","id":"LBG40013274","since":"2012-04-28","amended_by":"LGBl. Nr. 28/2012"} -->
 
 **§ 14**
 (1) Dieses Gesetz tritt mit dem dritten der Verlautbarung folgenden Monatsersten in Kraft.
 (2) Die Änderung des § 7, in der Fassung des Gesetzes LGBl. Nr. 10/2010, tritt mit 1. Jänner 2010 in Kraft.
+(3) § 3 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 28/2012 tritt mit dem der Kundmachung folgenden Tag in Kraft.
