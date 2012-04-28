@@ -24,7 +24,7 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 25/1995)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40113322","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40138769","since":"2012-04-28","amended_by":"BGBl. I Nr. 37/2012"} -->
 
 **Voraussetzungen der Bewilligung**
 § 2. (1) Ein Grund für die Änderung des Familiennamens liegt vor, wenn
@@ -35,7 +35,7 @@ language_status: "official"
 - 5. der Antragsteller einen Familiennamen erhalten will, den er früher zu Recht geführt hat;
 - 6. die Vor- und Familiennamen sowie der Tag der Geburt des Antragstellers mit den entsprechenden Daten einer anderen Person derart übereinstimmen, daß es zu Verwechslungen der Personen kommen kann;
 - 7. der Antragsteller einen Familiennamen erhalten will, den er durch eine befristete namensrechtliche Rechtshandlung erlangt hätte, jedoch die rechtzeitige Rechtshandlung ohne sein Verschulden oder bloß mit einem minderen Grad hievon unterlassen hat, oder der Antragsteller einen Doppelnamen nach § 93 Abs. 2 ABGB wünscht oder bereits zu führen hat und den gemeinsamen Familiennamen ohne Voran- oder Nachstellung seines früheren Familiennamens führen will;
-- 7a. der Antragsteller einen Nachnamen erhalten will, der gleich lautet wie der seines eingetragenen Partners und dies gemeinsam mit der Begründung der eingetragenen Partnerschaft beantragt; damit kann auch der Antrag verbunden sein, als höchstpersönliches, nicht ableitbares Recht seinen bisherigen Nachnamen voran- oder nachzustellen;
+- 7a. der Antragsteller einen Nachnamen erhalten will, der gleich lautet wie der seines eingetragenen Partners; damit kann auch der Antrag verbunden sein, als höchstpersönliches, nicht ableitbares Recht seinen bisherigen Nachnamen voran- oder nachzustellen;
 - 8. der Antragsteller den Familiennamen seiner Eltern oder eines Elternteils erhalten will oder der Antragsteller den Familiennamen einer Person erhalten will, von der er seinen Familiennamen abgeleitet hat und deren Familienname geändert worden ist oder dessen Änderung beantragt ist;
 - 9. der minderjährige Antragsteller den Familiennamen der Person erhalten soll, der die Obsorge für ihn zukommt oder in deren Pflege er sich befindet und das Pflegeverhältnis nicht nur für kurze Zeit beabsichtigt ist;
 - 10. der Antragsteller glaubhaft macht, daß die Änderung des Familiennamens notwendig ist, um unzumutbare Nachteile in wirtschaftlicher Hinsicht oder in seinen sozialen Beziehungen zu vermeiden und diese Nachteile auf andere Weise nicht abgewendet werden können;
