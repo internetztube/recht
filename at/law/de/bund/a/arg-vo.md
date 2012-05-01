@@ -31,10 +31,10 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40135547","since":"2012-01-17","amended_by":"BGBl. II Nr. 15/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40138986","since":"2012-05-01","amended_by":"BGBl. II Nr. 144/2012"} -->
 
 **Anlage**
-Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
+**Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)**
 I. Urproduktion
 - 1. Bergbau
   - a) Arbeiten, die keine Unterbrechung erleiden dürfen;
@@ -767,6 +767,8 @@ Unaufschiebbare und vorübergehende Tätigkeiten
 zu gesetzgebenden Körperschaften, Bundespräsidenten- und Gemeinderatswahlen, Wahlen zu gesetzlichen Interessenvertretungen, Volksabstimmungen, Volksbegehren
 Alle Tätigkeiten, die zur Vorbereitung und Durchführung von Wahlen, Volksabstimmungen und Volksbegehren unbedingt notwendig sind.
 - 17. Überwachungstätigkeiten der gesetzlichen Interessenvertretungen Überwachung der Einhaltung der arbeitsrechtlichen und gewerberechtlichen Bestimmungen durch die gesetzlichen Interessenvertretungen, soweit dies zu deren gesetzlichen Aufgaben gehört.
+- 17a. Bauarbeiter-Urlaubs- und Abfertigungskasse
+Baustellenkontrollen zur Durchführung von Erhebungen über die Einhaltung der Bestimmungen des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972, und der einschlägigen Bestimmungen des Arbeitsvertragsrechts-Anpassungsgesetzes – AVRAG, BGBl. Nr. 459/1993.
 - 18. Kreditunternehmungen und deren Rechenzentren Unaufschiebbare Rechnungs- und Postarbeiten zur Erstellung des Jahresabschlusses in den hiefür zuständigen organisatorischen Einheiten am 1. und 6. Jänner.
 - 19. Banken im Internationalen Zentrum Wien
 Bankgeschäfte im Sinne des § 1 Abs. 2 des Bankwesengesetzes, BGBl. Nr. 532/1993, an jenen Feiertagen, die nach den bei den internationalen Organisationen geltenden Regelungen als Werktag anzusehen sind.
