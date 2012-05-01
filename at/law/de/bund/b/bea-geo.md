@@ -13,7 +13,7 @@ language_status: "official"
 # Bundeseinigungsamts-Geschäftsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12102706","since":"1987-08-29"} -->
+<!-- {"label":"§ 1","id":"NOR40139031","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Abschnitt 1**
 **Allgemeine Bestimmungen**
@@ -30,14 +30,18 @@ language_status: "official"
 (2) Das Bundeseinigungsamt ist weiters berufen
 - 1. zur Erledigung der im Zeitpunkt des Inkrafttretens des ASGG (1. Jänner 1987) bei den Einigungsämtern noch anhängigen Verfahren nach den Bestimmungen des Arbeitsverfassungsgesetzes, des Mutterschutzgesetzes 1979 und des Arbeitsplatz-Sicherungsgesetzes, die von den Einigungsämtern bis 31. Dezember 1987 nicht abgeschlossen werden oder die auf Grund von Entscheidungen des Verwaltungsgerichtshofes oder des Verfassungsgerichtshofes nach dem 31. Dezember 1987 neu durchzuführen sind (Art. VIII Abs. 3 Arbeits- und Sozialgerichts-Anpassungsgesetz, BGBl. Nr. 563/1986);
 - 2. zur Besorgung der sonstigen Angelegenheiten der Einigungsämter, die von diesen bis 31. Dezember 1986 nicht erledigt wurden und die gemäß Art. VIII Abs. 5 Arbeits- und Sozialgerichts-Anpassungsgesetz, BGBl. Nr. 563/1986, auf das Bundeseinigungsamt übergegangen sind.
+(3) Das Bundeseinigungsamt hat weiters die Aufgabe, die Arbeits- und Lieferungsbedingungen für Heimarbeit zu regeln. In Durchführung dieser Aufgabe hat es insbesondere
+- 1. Heimarbeitstarife zu erlassen,
+- 2. auf Ersuchen eines Gerichtes oder einer Verwaltungsbehörde Gutachten über die Auslegung eines Heimarbeitsgesamtvertrages abzugeben,
+- 3. einen Kataster der von ihm erlassenen Heimarbeitstarife zu führen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12102707","since":"1987-08-29"} -->
+<!-- {"label":"§ 2","id":"NOR40139032","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Senate**
-§ 2. (1) Das Bundeseinigungsamt verhandelt und entscheidet in den in § 1 Abs. 1 Z 1 bis 7 angeführten Angelegenheiten in Senaten. Dies gilt auch für die in § 1 Abs. 2 angeführten Angelegenheiten, soweit sie nach den bis 31. Dezember 1986 geltenden Vorschriften Senaten der Einigungsämter vorbehalten waren.
+§ 2. (1) Das Bundeseinigungsamt verhandelt und entscheidet in den in § 1 Abs. 1 Z 1 bis 7 und Abs. 3 Z 1 und 2 angeführten Angelegenheiten in Senaten. Dies gilt auch für die in § 1 Abs. 2 angeführten Angelegenheiten, soweit sie nach den bis 31. Dezember 1986 geltenden Vorschriften Senaten der Einigungsämter vorbehalten waren.
 (2) Den Vorsitz im Senat führt der Vorsitzende (Stellvertreter) des Bundeseinigungsamtes.
-(3) In einen Senat sind mindestens je vier Mitglieder aus den Gruppen der Arbeitgeber und der Arbeitnehmer zu berufen.
+(3) In einen Senat sind mindestens je vier Mitglieder aus den Gruppen der Arbeitgeber und der Arbeitnehmer zu berufen. In Angelegenheiten des § 1 Abs. 3 gelten auch Auftraggeber als der Gruppe der Arbeitgeber und auch Heimarbeiter als der Gruppe der Arbeitnehmer zugehörig.
 (4) Ein Senat ist verhandlungs- und beschlußfähig, wenn außer dem Senatsvorsitzenden je zwei Mitglieder aus den Gruppen der Arbeitgeber und der Arbeitnehmer anwesend sind.
 (5) Sind die Mitglieder einer Gruppe in der Überzahl, so haben in dieser Gruppe die dem Alter nach jüngsten Mitglieder, soweit sie in der Überzahl sind, kein Stimmrecht.
 (6) Die Beschlüsse werden mit einfacher Mehrheit der Stimmberechtigten gefaßt. Der Senatsvorsitzende hat seine Stimme als letzter abzugeben; er darf sich der Stimme nicht enthalten.
@@ -63,7 +67,7 @@ language_status: "official"
 § 5. Werden dem Vorsitzenden Umstände bekannt, welche die Enthebung eines Mitgliedes rechtfertigen oder erforderlich machen (§ 141 Abs. 6 ArbVG), so hat er dies dem Bundesminister für Arbeit und Soziales unverzüglich bekanntzugeben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12102711","since":"1987-08-29"} -->
+<!-- {"label":"§ 6","id":"NOR40139033","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Verfahren**
 § 6. (1) Das Verfahren vor dem Bundeseinigungsamt wird auf schriftlichen Antrag einer Partei, das Verfahren auf Aberkennung der Kollektivvertragsfähigkeit (§ 1 Abs. 1 Z 1) wird auch von Amts wegen eingeleitet und durchgeführt.
@@ -75,28 +79,28 @@ language_status: "official"
 (7) Der Senatsvorsitzende hat für die ordnungsgemäße schriftliche Ausfertigung eines Beschlusses und seiner Begründung zu sorgen.
 (8) Die Verhandlung ist nicht öffentlich. Der Verhandlung können Sachverständige und Auskunftspersonen beigezogen werden.
 (9) Gegen die Entscheidung des Bundeseinigungsamtes ist eine Berufung nicht zulässig.
-(10) Auf das Verfahren vor dem Bundeseinigungsamt ist, soweit das ArbVG nicht anderes bestimmt, das AVG 1950 anzuwenden.
+(10) Auf das Verfahren vor dem Bundeseinigungsamt ist, soweit das ArbVG nicht anderes bestimmt, das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG) anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12102712","since":"1987-08-29"} -->
+<!-- {"label":"§ 7","id":"NOR40139034","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Register**
 § 7. (1) Alle beim Bundeseinigungsamt einlangenden Geschäftsfälle sind in ein allgemeines Register einzutragen.
-(2) Neben dem allgemeinen Register ist über die Zuerkennung und Aberkennung der Kollektivvertragsfähigkeit ein Register nach Muster I (Anm.: Muster nicht darstellbar), über die dem Kataster eingereihten Satzungen ein Register nach Muster II (Anm.: Muster nicht darstellbar), über die dem Kataster eingereihten Mindestlohntarife ein Register nach Muster III (Anm.: Muster nicht darstellbar) und über die dem Kataster eingereihten Lehrlingsentschädigungen ein Register nach Muster IV (Anm.: Muster nicht darstellbar) zu führen. Im Bedarfsfalle kann der Vorsitzende des Bundeseinigungsamtes die Führung weiterer Register für bestimmte Gruppen von Geschäftsfällen anordnen.
+(2) Neben dem allgemeinen Register ist über die Zuerkennung und Aberkennung der Kollektivvertragsfähigkeit ein Register nach Muster I, über die dem Kataster eingereihten Satzungen ein Register nach Muster II, über die dem Kataster eingereihten Mindestlohntarife ein Register nach Muster III, über die dem Kataster eingereihten Lehrlingsentschädigungen ein Register nach Muster IV und über die dem Kataster eingereihten Heimarbeitstarife ein Register nach Muster V zu führen. Im Bedarfsfalle kann der Vorsitzende des Bundeseinigungsamtes die Führung weiterer Register für bestimmte Gruppen von Geschäftsfällen anordnen.
 (3) Das allgemeine Register kann auch in Karteiform geführt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12102713","since":"1987-08-29"} -->
+<!-- {"label":"§ 8","id":"NOR40139035","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Kataster**
-§ 8. (1) Das Bundeseinigungsamt hat Kataster der von ihm beschlossenen Satzungen, Mindestlohntarife und Lehrlingsentschädigungen zu führen.
-(2) Die Kataster sind entsprechend der vom Österreichischen Statistischen Zentralamt erstellten Grundsystematik der Wirtschaftstätigkeiten nach Wirtschaftsabteilungen und Wirtschaftsklassen zu gliedern. Innerhalb dieser Gliederung ist jede Satzung, jeder Mindestlohntarif und jede Lehrlingsentschädigung in der Reihenfolge der Erlassung abzulegen und zu verwahren. Der Vorsitzende des Bundeseinigungsamtes kann eine andere zweckentsprechende Katastergliederung veranlassen.
+§ 8. (1) Das Bundeseinigungsamt hat Kataster der von ihm beschlossenen Satzungen, Mindestlohntarife, Lehrlingsentschädigungen und Heimarbeitstarife zu führen.
+(2) Die Kataster sind entsprechend der von der Bundesanstalt Statistik Austria erstellten Grundsystematik der Wirtschaftstätigkeiten nach Wirtschaftsabteilungen und Wirtschaftsklassen zu gliedern. Innerhalb dieser Gliederung ist jede Satzung, jeder Mindestlohntarif und jede Lehrlingsentschädigung in der Reihenfolge der Erlassung abzulegen und zu verwahren. Der Vorsitzende des Bundeseinigungsamtes kann eine andere zweckentsprechende Katastergliederung veranlassen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12102714","since":"1987-08-29"} -->
+<!-- {"label":"§ 9","id":"NOR40139036","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Einsichtnahme**
-§ 9. Die vom Bundeseinigungsamt beschlossenen und in den Katastern abgelegten Mindestlohntarife, Satzungen und Lehrlingsentschädigungen können während der Amtsstunden von jedem eingesehen werden.
+§ 9. Die vom Bundeseinigungsamt beschlossenen und in den Katastern abgelegten Mindestlohntarife, Satzungen, Lehrlingsentschädigungen und Heimarbeitstarife können während der Amtsstunden von jedem eingesehen werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12102715","since":"1987-08-29"} -->
@@ -105,10 +109,10 @@ language_status: "official"
 § 10. Mit der Führung der laufenden Geschäfte und der Vorbereitung der Verhandlungen unter Leitung des Vorsitzenden (Stellvertreters) können Bedienstete des Bundesministeriums für Arbeit und Soziales betraut werden. Die Kanzleigeschäfte des Bundeseinigungsamtes sind von Bediensteten aus dem Personalstand des Bundesministeriums für Arbeit und Soziales zu besorgen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12102716","since":"1987-08-29"} -->
+<!-- {"label":"§ 11","id":"NOR40139037","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Gebührenfreiheit**
-§ 11. Die im Verfahren vor dem Bundeseinigungsamt erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit. Barauslagen gemäß § 76 Abs. 1 AVG 1950 sind von Amts wegen zu tragen.
+§ 11. Die im Verfahren vor dem Bundeseinigungsamt erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit. Barauslagen gemäß § 76 Abs. 1 AVG sind von Amts wegen zu tragen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12102717","since":"1987-08-29"} -->
@@ -137,21 +141,19 @@ Im übrigen gelten die Abs. 2 bis 6 sinngemäß.
 (4) Die Abs. 1 bis 3 sind auch auf das Verfahren zur Änderung oder Aufhebung einer Satzungserklärung anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12102719","since":"1987-08-29"} -->
+<!-- {"label":"§ 14","id":"NOR40139038","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Kundmachung und Veröffentlichung der Satzung**
-§ 14. (1) Das Bundeseinigungsamt hat die Erklärung eines Kollektivvertrages zur Satzung im „Amtsblatt zur Wiener Zeitung“ kundzumachen und den vollen Wortlaut der Satzung in den „Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales“ zu veröffentlichen. In der Kundmachung der Satzungserklärung ist auf die folgende Veröffentlichung des Wortlautes der Satzung in den „Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales“ hinzuweisen.
+§ 14. (1) Das Bundeseinigungsamt hat die Erklärung eines Kollektivvertrages zur Satzung im Bundesgesetzblatt II kundzumachen.
 (2) Eine Ausfertigung der Satzung ist dem Kataster der Satzungen (§ 8) einzureihen.
 (3) Das Bundeseinigungsamt hat
-- 1. dem Bundesministerium für Arbeit und Soziales,
+- 1. dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz,
 - 2. jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof,
-- 3. dem Österreichischen Statistischen Zentralamt,
-- 4. den nach dem Geltungsbereich der Satzung zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer,
-- 5. der antragstellenden Partei sowie
-- 6. den anderen Vertragsparteien des Kollektivvertrags, der die Grundlage für die beschlossene Satzung bildet,
-je eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) unter Angabe des Kundmachungsdatums der Satzungserklärung im „Amtsblatt zur Wiener Zeitung“ und der Zahlen, unter denen die Satzung im Register nach Muster II (Anm.: Muster nicht darstellbar) eingetragen und im Kataster eingereiht ist, zu übermitteln.
-(4) Die Kosten der Kundmachung der Satzungserklärung im „Amtsblatt zur Wiener Zeitung“ und der Veröffentlichung des Wortlauts der Satzung in den „Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales“ trägt der Bund.
-(5) Die Abs. 1 bis 4 gelten sinngemäß für die Änderung und Aufhebung einer Satzungserklärung.
+- 3. den nach dem Geltungsbereich der Satzung zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer,
+- 4. der antragstellenden Partei sowie
+- 5. den anderen Vertragsparteien des Kollektivvertrages, der die Grundlage für die beschlossene Satzung bildet,
+je eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) unter Angabe der Nummer und des Kundmachungsdatums der Satzungserklärung im Bundesgesetzblatt II und der Zahlen, unter denen die Satzung im Register nach Muster II eingetragen und im Kataster eingereiht ist, zu übermitteln.
+(4) Die Abs. 1 bis 3 gelten sinngemäß für die Änderung und Aufhebung einer Satzungserklärung.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12102720","since":"1987-08-29"} -->
@@ -163,40 +165,60 @@ je eine Ausfertigung der Satzung (Satzungserklärung und Wortlaut der Satzung) u
 (3) Nach Einlangen der Stellungnahmen oder nach Ablauf der zur Stellungnahme eingeräumten Frist (Abs. 2) oder nach Durchführung allenfalls erforderlicher weiterer Erhebungen ist ein Senat zur Verhandlung und Beschlußfassung über den Antrag einzuberufen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12102721","since":"1987-08-29"} -->
+<!-- {"label":"§ 16","id":"NOR40139039","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Kundmachung des Mindestlohntarifs**
-§ 16. (1) Das Bundeseinigungsamt hat den Beschluß auf Festsetzung eines Mindestlohntarifs im „Amtsblatt zur Wiener Zeitung“ sowie den Wortlaut des Mindestlohntarifs in den „Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales“ zu verlautbaren. In der Kundmachung im „Amtsblatt zur Wiener Zeitung“ ist auf die folgende Veröffentlichung des vollen Wortlautes in den „Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales“ hinzuweisen.
+§ 16. (1) Das Bundeseinigungsamt hat den Beschluss auf Festsetzung eines Mindestlohntarifs im Bundesgesetzblatt II kundzumachen.
 (2) Eine Ausfertigung des Mindestlohntarifs ist dem Kataster der Mindestlohntarife (§ 8) einzureihen.
 (3) Das Bundeseinigungsamt hat
-- 1. dem Bundesministerium für Arbeit und Soziales,
+- 1. dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz,
 - 2. jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof,
 - 3. jedem nach dem räumlichen Geltungsbereich des Mindestlohntarifs zuständigen Landeshauptmann,
-- 4. dem Österreichischen Statistischen Zentralamt,
-- 5. den zuständigen gesetzlichen Interessenvertretungen der Arbeitnehmer und
-- 6. der antragstellenden Partei
-je eine Ausfertigung des beschlossenen Mindestlohntarifs unter Angabe der Zahlen, unter denen der Mindestlohntarif im Register nach Muster III (Anm.: Muster nicht darstellbar) eingetragen und im Kataster eingereiht ist, sowie des Kundmachungsdatums im „Amtsblatt zur Wiener Zeitung“ zu übermitteln.
-(4) Die Kosten der Kundmachung eines Mindestlohntarifs im „Amtsblatt zur Wiener Zeitung“ und der Veröffentlichung des vollen Wortlauts in den „Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales“ trägt der Bund.
-(5) Die Abs. 1 bis 4 sowie § 15 gelten sinngemäß für das Verfahren zur Abänderung oder Aufhebung eines Mindestlohntarifs.
+- 4. den zuständigen gesetzlichen Interessenvertretungen der Arbeitnehmer und
+- 5. der antragstellenden Partei
+je eine Ausfertigung des beschlossenen Mindestlohntarifs unter Angabe der Nummer und des Kundmachungsdatums im Bundesgesetzblatt II und der Zahlen, unter denen der Mindestlohntarif im Register nach Muster III eingetragen und im Kataster eingereiht ist, zu übermitteln.
+(4) Die Abs. 1 bis 3 sowie § 15 gelten sinngemäß für das Verfahren zur Abänderung oder Aufhebung eines Mindestlohntarifs.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12102722","since":"1987-08-29"} -->
+<!-- {"label":"§ 17","id":"NOR40139040","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Abschnitt 5**
 **Lehrlingsentschädigung**
 § 17. (1) Das Verfahren zur Festsetzung einer Lehrlingsentschädigung ist auf Antrag einer kollektivvertragsfähigen Körperschaft einzuleiten. Der Antrag hat die zur Beurteilung der Notwendigkeit der Festsetzung erforderlichen Angaben sowie einen Vorschlag über die Höhe der festzusetzenden Lehrlingsentschädigung zu enthalten. Der Vorsitzende hat vorerst zu prüfen, ob der Antrag die in den §§ 26 Abs. 1 und 27 Abs. 1 ArbVG geforderten Voraussetzungen erfüllt, und allenfalls erforderliche Ergänzungen durch die antragstellende Partei zu veranlassen.
 (2) Vor Festsetzung einer Lehrlingsentschädigung ist den von ihr betroffenen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer eine Ausfertigung des Antrages zur Stellungnahme innerhalb einer angemessenen, zumindest jedoch dreiwöchigen Frist zu übermitteln. Dabei ist darauf hinzuweisen, daß Einverständnis mit dem Antrag angenommen wird, wenn innerhalb der gesetzten Frist keine Stellungnahme erfolgt.
 (3) Nach Einlangen der Stellungnahmen oder nach Ablauf der zur Stellungnahme eingeräumten Frist oder nach Durchführung allenfalls erforderlicher weiterer Erhebungen ist ein Senat zur Verhandlung und Beschlußfassung über den Antrag einzuberufen.
-(4) Die Festsetzung der Lehrlingsentschädigung ist im vollen Wortlaut im „Amsblatt (Anm.: richtig: Amtsblatt) zur Wiener Zeitung“ kundzumachen. Die Kosten dieser Kundmachung trägt der Bund.
+(4) Das Bundeseinigungsamt hat den Beschluss auf Festsetzung einer Lehrlingsentschädigung im Bundesgesetzblatt II kundzumachen.
 (5) Eine Ausfertigung der Festsetzung der Lehrlingsentschädigung ist dem Kataster der Festsetzungen der Lehrlingsentschädigungen (§ 8) einzureihen.
 (6) Das Bundeseinigungsamt hat
-- 1. dem Bundesministerium für Arbeit und Soziales,
+- 1. dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz,
 - 2. jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof,
-- 3. dem Österreichischen Statistischen Zentralamt,
-- 4. den zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sowie
-- 5. der antragstellenden Partei
-je eine Ausfertigung der Festsetzung der Lehrlingsentschädigung unter Angabe der Zahlen, unter denen die Lehrlingsentschädigung im Register nach Muster IV (Anm.: Muster nicht darstellbar) eingetragen und im Kataster eingereiht ist, sowie des Kundmachungsdatums im „Amtsblatt zur Wiener Zeitung“ zu übermitteln.
+- 3. den zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sowie
+- 4. der antragstellenden Partei
+je eine Ausfertigung der Festsetzung der Lehrlingsentschädigung unter Angabe der Nummer und des Kundmachungsdatums im Bundesgesetzblatt II und der Zahlen, unter denen die Lehrlingsentschädigung im Register nach Muster IV eingetragen und im Kataster eingereiht ist, zu übermitteln.
 (7) Die Abs. 1 bis 6 gelten sinngemäß für die Änderung oder Aufhebung der festgesetzten Lehrlingsentschädigung.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40139043","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+
+**Abschnitt 6**
+**Heimarbeitstarif**
+§ 17a. (1) Das Verfahren zur Erlassung eines Heimarbeitstarifes ist auf Antrag einer kollektivvertragsfähigen Körperschaft der Arbeitnehmer einzuleiten. Ein Heimarbeitstarif kann nur erlassen werden, wenn für die von dem Heimarbeitstarif zu erfassenden Personen die im Heimarbeitstarif festzulegenden Arbeits- und Lieferungsbedingungen nicht bereits in einem Heimarbeitsgesamtvertrag im Sinne des § 43 des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2009, geregelt sind.
+(2) Vor Erlassung eines Heimarbeitstarifes ist allen von ihr betroffenen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer eine Ausfertigung des Antrages zur Stellungnahme innerhalb einer angemessenen, zumindest jedoch dreiwöchigen Frist zu übermitteln. Dabei ist darauf hinzuweisen, dass Einverständnis mit dem Antrag angenommen wird, wenn innerhalb der gesetzten Frist keine Stellungnahme erfolgt.
+(3) Nach Einlangen der Stellungnahmen oder nach Ablauf der zur Stellungnahme eingeräumten Frist (Abs. 2) oder nach Durchführung allenfalls erforderlicher weiterer Erhebungen ist ein Senat zur Verhandlung und Beschlussfassung über den Antrag einzuberufen.
+(4) Die Abs. 1 bis 3 gelten auch für die Abänderung oder Aufhebung eines Heimarbeitstarifes.
+
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR40139044","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+
+**Kundmachung des Heimarbeitstarifes**
+§ 17b. (1) Das Bundeseinigungsamt hat den Beschluss auf Erlassung eines Heimarbeitstarifes im Bundesgesetzblatt II kundzumachen.
+(2) Eine Ausfertigung des Heimarbeitstarifes ist dem Kataster der Heimarbeitstarife (§ 8) einzureihen.
+(3) Das Bundeseinigungsamt hat
+- 1. dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz,
+- 2. den nach dem örtlichen Wirkungsbereich des Heimarbeitstarifes zuständigen Arbeitsinspektoraten und
+- 3. den in Betracht kommenden Interessenvertretungen der Arbeitgeber und der Arbeitnehmer
+je eine Ausfertigung des Heimarbeitstarifes unter Angabe der Nummer und des Kundmachungsdatums im Bundesgesetzblatt II und der Zahlen, unter denen der Heimarbeitstarif im Register nach Muster V eingetragen und im Kataster eingereiht ist, zu übermitteln.
+(4) Die Abs. 1 bis 3 gelten auch für die Abänderung oder Aufhebung eines Heimarbeitstarifes.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40139041","since":"2012-04-27","amended_by":"BGBl. II Nr. 142/2012"} -->
@@ -225,41 +247,46 @@ je eine Ausfertigung der Festsetzung der Lehrlingsentschädigung unter Angabe de
 § 20. § 1 Abs. 3, § 2 Abs. 1 erster Satz und Abs. 3, § 6 Abs. 10, § 7 Abs. 2 erster Satz, § 8 Abs. 1 und 2, § 9, § 11, § 14, § 16, § 17 Abs. 4 und 6, die Bestimmungen des Abschnittes 6 sowie die Anlagen 1 bis 5 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 142/2012 treten mit 1. Mai 2012 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12102725","since":"1987-08-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40139060","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Anlage 1**
-Muster I
----------------------------------------------------------------------
-Anlagen nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Muster I**
+**Register für die Zuerkennung und Aberkennung der Kollektivvertragsfähigkeit**
+| 1 | 2 | 3 | 4a | 4b | 5 | 6a | 6b | 7 |
+| Fortl. Zl. | Tag des Antrages | Antragsteller/in | Tag des Beschlusses auf Zu- erkennung | Tag der Kund- machung im Amtsblatt zur Wiener Zeitung | Wirkungs- bereich | Tag des Beschlusses auf Ab- erkennung | Tag der Kund- machung im Amtsblatt zur Wiener Zeitung | Anmerkungen |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12102726","since":"1987-08-29"} -->
+<!-- {"label":"Anl. 2","id":"NOR40139061","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Anlage 2**
-Muster II
----------------------------------------------------------------------
-Anlagen nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Muster II**
+**Register für Satzungen**
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Fortl. Zl. | Tag des Antrages | Antragsteller/in | Bezeichnung des der Satzung zu- grunde liegenden Kollektivvertrages | Geltungs- bereich der Satzung | Tag des Beschlusses | Tag des Wirksam- keitsbeginnes | Nummer der Verlautbarung im BGBl. II | Nummer des Katasters | Anmerkungen |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12102727","since":"1987-08-29"} -->
+<!-- {"label":"Anl. 3","id":"NOR40139062","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Anlage 3**
-Muster III
----------------------------------------------------------------------
-Anlagen nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Muster III**
+**Register für Mindestlohntarife**
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Fortl. Zl. | Tag des Antrages | Antragsteller/in | Geltungsbereich des Mindest- lohntarifs | Tag des Beschlusses | Wirksam- keitsbeginn | Nummer der Verlautbarung im BGBl. II | Außerkraftsetzung des Mindestlohn- tarifs | Nummer des Katasters | Anmerkungen |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12102728","since":"1987-08-29"} -->
+<!-- {"label":"Anl. 4","id":"NOR40139063","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Anlage 4**
-Muster IV
----------------------------------------------------------------------
-Anlagen nicht darstellbar!
-Es wird auf die gedruckte Form des BGBl. verwiesen.
----------------------------------------------------------------------
+**Muster IV**
+**Register für Lehrlingsentschädigungen**
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Fortl. Zl. | Tag des Antrages | Antragsteller/in | Geltungsbereich der Festsetzung der Lehrlings- entschädigung | Tag des Beschlusses | Tag des Wirksam- keitsbeginnes | Nummer der Verlautbarung im BGBl. II | Außerkraftsetzung der Lehrlings- entschädigung | Nummer des Katasters | Anmerkungen |
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40139064","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+
+**Anlage 5**
+**Muster V**
+**Register für Heimarbeitstarife**
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+| Fortl. Zl. | Kataster- zahl | Fachlicher Geltungs-bereich | Persönlicher Geltungs- bereich Arbeit-geber/in | Persönlicher Geltungs- bereich Arbeit-nehmer/in | Örtlicher Geltungs-bereich | Tag der Beschluss-fassung | Wirksam-keits-beginn | Nummer der Verlautbarung im BGBl. II | Außerkraft-setzung des Heimarbeits-tarifs | Tag des Antrages Anmerkun-gen |
