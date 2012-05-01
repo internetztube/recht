@@ -136,6 +136,19 @@ language_status: "official"
 (3) Für die Geltendmachung von Ansprüchen nach Abs. 1 oder 2 gilt das Amtshaftungsgesetz.
 (4) Ein mit der Sicherheitskontrolle Beauftragter eines Sicherheitsunternehmers haftet diesem für Regreßleistungen nach Abs. 2, sofern er den Schaden vorsätzlich oder grob fahrlässig verursacht hat. Im übrigen gilt das Dienstnehmerhaftpflichtgesetz, BGBl. Nr. 80/1965.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR40137952","since":"2012-05-01","amended_by":"BGBl. I Nr. 26/2012"} -->
+
+**Dokumentation von Angriffen und ernstzunehmenden Drohungen**
+§ 15. (1) Von den Justizverwaltungsorganen sind für ihren Zuständigkeitsbereich insbesondere folgende Gewaltakte zu dokumentieren und in der Verfahrensautomation Justiz (§ 80) im Register Justizverwaltung (Jv) zu erfassen:
+- 1. Angriffe und ernstzunehmende Drohungen gegen
+  - a) Organe der Gerichtsbarkeit und der Staatsanwaltschaft,
+  - b) sonstige Justizbedienstete aller Planstellenbereiche einschließlich der übrigen für die Justiz tätigen Personen,
+  - c) sonstige Beteiligte im Zusammenhang mit gerichtlichen und staatsanwaltschaftlichen Verfahren (wie berufliche Parteienvertreterinnen und Parteienvertreter, Sachverständige, Dolmetscherinnen und Dolmetscher sowie Expertinnen und Experten);
+- 2. jede sonstige Form einer gewalttätigen Auseinandersetzung in gerichtlichen oder staatsanwaltschaftlichen Gebäuden und deren räumlichem Nahbereich;
+- 3. Sachbeschädigungen in und an gerichtlichen und staatsanwaltschaftlichen Gebäuden sowie in deren räumlichem Nahbereich.
+(2) Das Bundesministerium für Justiz führt darüber hinaus eine Evidenz derartiger Vorfälle für den Bereich aller Gerichte und Staatsanwaltschaften.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12016082","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
 
@@ -733,11 +746,11 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (3) Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolgen; insbesondere kann die Erhebung der Berufung, Revision oder des Recurses telegraphisch geschehen. Die näheren Vorschriften über die geschäftliche Behandlung solcher Depeschen sind im Verordnungswege zu erlassen.
 
 ## § 89a
-<!-- {"label":"§ 89a","id":"NOR40124618","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 89a","id":"NOR40137949","since":"2012-05-01","amended_by":"BGBl. I Nr. 26/2012"} -->
 
 **Elektronische Eingaben und Erledigungen (elektronischer Rechtsverkehr)**
 § 89a. (1) Eingaben können, soweit dies durch eine Regelung nach § 89b vorgesehen ist, statt mittels eines Schriftstücks elektronisch angebracht werden.
-(2) Anstelle schriftlicher Ausfertigungen gerichtlicher Erledigungen sowie anstelle von Gleichschriften und Rubriken von Eingaben, die elektronisch angebracht worden sind, kann das Gericht die darin enthaltenen Daten an Einschreiter, die Eingaben elektronisch anbringen (Abs. 1), auch elektronisch übermitteln.
+(2) Anstelle schriftlicher Ausfertigungen gerichtlicher Erledigungen sowie anstelle von Gleichschriften von Eingaben, die elektronisch angebracht worden sind, kann das Gericht die darin enthaltenen Daten an Einschreiter, die Eingaben elektronisch anbringen (Abs. 1), auch elektronisch übermitteln. Die Übermittlung von Rubriken an den Einbringer kann bei elektronischen Anbringen unterbleiben.
 (3) Ist die Zustellung im elektronischen Rechtsverkehr nach den folgenden Bestimmungen nicht möglich, kann sie auch über elektronische Zustelldienste nach den Bestimmungen des 3. Abschnitts des Zustellgesetzes, BGBl. Nr. 200/1982, in der jeweils geltenden Fassung erfolgen.
 
 ## § 89b
@@ -749,7 +762,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Die nähere Vorgangsweise bei der elektronischen Übermittlung von Eingaben, Beilagen und Erledigungen ist durch Verordnung des Bundesministers für Justiz zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur der Justiz (§ 89c Abs. 3) und deren Überprüfung (§ 89c Abs. 4). In der Regelung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
-<!-- {"label":"§ 89c","id":"NOR40124619","since":"2011-10-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 89c","id":"NOR40137950","since":"2012-05-01","amended_by":"BGBl. I Nr. 26/2012"} -->
 
 § 89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB; § 4 Abs. 2 SigG ist insoweit nicht anzuwenden.
 (2) Soweit dies in der Verordnung nach § 89b Abs. 2 angeordnet ist,
@@ -758,14 +771,21 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 - 3. sind Beilagen zu elektronischen Eingaben in Form von elektronischen Urkunden (Urschriften oder elektronischen Abschriften von Papierurkunden) anzuschließen.
 (3) Für elektronisch übermittelte gerichtliche Erledigungen gelten die Bestimmungen über den Inhalt schriftlicher Ausfertigungen gerichtlicher Erledigungen. In der Ausfertigung ist zwingend der Name des Entscheidungsorgans anzuführen. Die Ausfertigungen gerichtlicher Erledigungen sind mit der elektronischen Signatur der Justiz zu versehen, soweit dies in der Verordnung nach § 89b Abs. 2 vorgesehen ist. Die elektronische Signatur der Justiz ist eine fortgeschrittene elektronische Signatur. Soweit die Rückführung der Ansicht des gesamten Dokuments in eine Form, die die Signaturprüfung zulässt, möglich ist, gelten für die Prüfbarkeit der elektronischen Signatur der Justiz und die Rückführbarkeit von Ausdrucken § 19 Abs. 3 und § 20 E-GovG. Im Übrigen sind die Bestimmungen des SigG anzuwenden.
 (4) Der Bundesminister für Justiz hat die notwendigen Zertifizierungsdienste für die elektronische Signatur der Justiz sowie die qualifizierten elektronischen Signaturen der zur Überbeglaubigung berechtigten Organe sicherzustellen. Jede Verwendung der elektronischen Signatur der Justiz ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
-(5) Eingaben und im Original vorzulegende Beilagen im Grundbuchs- oder Firmenbuchverfahren, welche elektronisch eingebracht werden dürfen, sind von Rechtsanwälten und Notaren nach Maßgabe der technischen Möglichkeiten im elektronischen Rechtsverkehr einzubringen.
-(6) Eingaben und im Original vorzulegende Beilagen im Grundbuchs- oder Firmenbuchverfahren, welche elektronisch eingebracht werden dürfen, sind von Kredit- und Finanzinstituten nach § 1 Abs. 1 und 2 BWG und inländischen Versicherungsunternehmen nach § 1 Abs. 1 VAG nach Maßgabe der technischen Möglichkeiten im elektronischen Rechtsverkehr einzubringen.
+(5) Nach Maßgabe der technischen Möglichkeiten sind
+- 1. Rechtsanwälte,
+- 2. Notare,
+- 3. (Anm.: Tritt mit 1.10.2012 in Kraft)
+- 4. (Anm.: Tritt mit 1.10.2012 in Kraft)
+- 5. (Anm.: Tritt mit 1.1.2014 in Kraft)
+zur Teilnahme am elektronischen Rechtsverkehr verpflichtet.
+(6) Ein Verstoß gegen Abs. 5 ist wie ein Formmangel zu behandeln, der zu verbessern ist.
+(7) Eingaben und im Original vorzulegende Beilagen im Grundbuchs- oder Firmenbuchverfahren, welche elektronisch eingebracht werden dürfen, sind von Kredit- und Finanzinstituten nach § 1 Abs. 1 und 2 BWG und inländischen Versicherungsunternehmen nach § 1 Abs. 1 VAG nach Maßgabe der technischen Möglichkeiten im elektronischen Rechtsverkehr einzubringen.
 
 ## § 89d
-<!-- {"label":"§ 89d","id":"NOR12016061","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
+<!-- {"label":"§ 89d","id":"NOR40137951","since":"2012-05-01","amended_by":"BGBl. I Nr. 26/2012"} -->
 
 § 89d. (1) Elektronische Eingaben (§ 89a Abs. 1) gelten als bei Gericht angebracht, wenn ihre Daten zur Gänze bei der Bundesrechenzentrum GmbH eingelangt sind. Ist vorgesehen, daß die Eingaben über eine Übermittlungsstelle zu leiten sind (§ 89b Abs. 2), und sind sie auf diesem Weg bei der Bundesrechenzentrum GmbH tatsächlich zur Gänze eingelangt, so gelten sie als bei Gericht mit demjenigen Zeitpunkt angebracht, an dem die Übermittlungsstelle dem Einbringer rückgemeldet hatte, daß sie die Daten der Eingabe zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen hat.
-(2) Elektronisch übermittelte gerichtliche Erledigungen und Eingaben (§ 89a Abs. 2) gelten als zugestellt, sobald ihre Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind.
+(2) Als Zustellungszeitpunkt elektronisch übermittelter gerichtlicher Erledigungen und Eingaben (§ 89a Abs. 2) gilt jeweils der auf das Einlangen in den elektronischen Verfügungsbereich des Empfängers folgende Werktag, wobei Samstage nicht als Werktage gelten.
 
 ## § 89e
 <!-- {"label":"§ 89e","id":"NOR40058164","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
