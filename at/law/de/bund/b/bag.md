@@ -992,6 +992,19 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 **Vollziehung**
 § 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend, hinsichtlich der §§ 19c Abs. 1 Z 8, Abs. 2 und Abs. 8, 19d Abs. 4, 19e Abs. 2, 19g Abs. 4 und 31c im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, betraut.
 
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40135651","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+
+**Lehrberuf in der Zahnärztliche Fachassistenz**
+§ 35a. (1) Hinsichtlich eines Lehrberufs in der Zahnärztlichen Fachassistenz sind
+- 1. die Verordnungen gemäß § 6 Abs. 6 und §§ 7, 8, 8a, 24 und 27b im Einvernehmen mit dem Bundesminister für Gesundheit zu erlassen und
+- 2. die §§ 8b, 8c, 27, 27a, 28, 29, 30 und 30b nicht anzuwenden.
+(2) Für einen Lehrberuf gemäß Abs. 1 gelten folgende Sonderbestimmungen:
+- 1. Die Lehrlingsstelle hat die Eintragung des Lehrvertrags gemäß § 20 Abs. 3 auch zu verweigern, wenn der Lehrling nicht die Voraussetzungen der für die Berufsausübung erforderlichen gesundheitlichen Eignung und Vertrauenswürdigkeit erfüllt.
+- 2. Der Vorsitzende der Prüfungskommission für die Lehrabschlussprüfung gemäß § 22 ist ein vom Landeshauptmann entsandter Angehöriger des zahnärztlichen Berufs.
+- 3. Voraussetzung für die Zulassung zur Lehrabschlussprüfung gemäß § 23 Abs. 5 ist der Nachweis der für die Ausübung der Zahnärztlichen Assistenz erforderlichen Qualifikation; § 23 Abs. 7 und 9 ist nicht anzuwenden.
+- 4. Dem Bundes-Berufsausbildungsbeirat gemäß § 31 gehören zwei vom Bundesminister für Gesundheit zu bestellende Mitglieder mit beratender Stimme an.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40138078","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
 
