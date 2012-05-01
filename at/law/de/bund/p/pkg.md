@@ -953,14 +953,14 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 § 45. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG 1950 vorgesehenen Betrages von 10 000 S der Betrag von 30 000 Euro.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40076243","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 46","id":"NOR40137914","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
-§ 46. (1) Wer den Bestimmungen der §§ 43 und 44 zuwider handelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 30 000 Euro, bei fahrlässiger Begehung mit einer Geldstrafe bis zu 15 000 Euro zu bestrafen.
+§ 46. (1) Wer den Bestimmungen der §§ 43 und 44 zuwider handelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 60 000 Euro, bei fahrlässiger Begehung mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (2) Dem Zuwiderhandelnden ist aufzutragen, seine gesetzwidrige Handlung unverzüglich einzustellen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 8/2005)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 8/2005)
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40076244","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 46a","id":"NOR40137915","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 § 46a. (1) Wer als Verantwortlicher (§ 9 VStG) einer Pensionskasse
 - 1. die Anzeige der beabsichtigten Tätigkeit im Hoheitsgebiet eines anderen Mitgliedstaates nach § 11a Abs. 2 und 3 unterlässt;
@@ -980,16 +980,16 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 - 14. die in § 23 Abs. 1 Z 3a festgelegten Grenzen verletzt;
 - 15. den Veranlagungsvorschriften des § 25 zuwiderhandelt oder
 - 16. Pensionskassengeschäfte durchführt, die nicht dem bewilligten Geschäftsplan entsprechen,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 bis 13 mit Geldstrafe bis zu 3 000 Euro, hinsichtlich der Z 14 und 15 mit Geldstrafe bis zu 15 000 Euro und hinsichtlich der Z 16 mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
-(2) Wer als Prüfaktuar die unverzügliche schriftliche Anzeige von in § 21 Abs. 9 genannten Sachverhalten an die FMA unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
-(3) Wer als Abschlussprüfer die unverzügliche schriftliche Anzeige von in § 31 Abs. 3 genannten Sachverhalten an die FMA unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
-(4) Wer als Verantwortlicher (§ 9 VStG) einer Depotbank erforderliche Maßnahmen nach § 26 Abs. 2 unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 bis 13 mit Geldstrafe bis zu 6 000 Euro, hinsichtlich der Z 14 und 15 mit Geldstrafe bis zu 30 000 Euro und hinsichtlich der Z 16 mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(2) Wer als Prüfaktuar die unverzügliche schriftliche Anzeige von in § 21 Abs. 9 genannten Sachverhalten an die FMA unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(3) Wer als Abschlussprüfer die unverzügliche schriftliche Anzeige von in § 31 Abs. 3 genannten Sachverhalten an die FMA unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(4) Wer als Verantwortlicher (§ 9 VStG) einer Depotbank erforderliche Maßnahmen nach § 26 Abs. 2 unterlässt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (5) Wer als Arbeitgeber oder als Verantwortlicher (§ 9 VStG) des Arbeitgebers dem Auskunftsbegehren eines Anwartschafts- oder Leistungsberechtigten gemäß § 19 Abs. 2 auch nach dessen Mahnung nicht nachkommt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 3 000 Euro zu bestrafen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40076245","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 47","id":"NOR40137916","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
-§ 47. Wer eine Pensionskasse ohne die hiefür erforderliche Berechtigung errichtet oder betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
+§ 47. Wer eine Pensionskasse ohne die hiefür erforderliche Berechtigung errichtet oder betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
 
 ## § 47a
 <!-- {"label":"§ 47a","id":"NOR40062638","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
