@@ -261,7 +261,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40122545","since":"2010-11-30","amended_by":"BGBl. I Nr. 93/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40135839","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Inkrafttreten und Vollziehung**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
@@ -276,6 +276,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 (2h) § 1 Abs. 2 Z 1a und § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 treten mit 1. Jänner 2006 in Kraft.
 (2i) § 1 Abs. 1 Z 9 bis Z 11, die Überschrift zu § 5, § 5 Abs. 4 und 5, § 11 Abs. 4, § 11a sowie § 12 Abs. 1 und 1a in der Fassung des BGBl. I Nr. 125/2008 treten mit 1. September 2008 in Kraft. § 11 Abs. 4 ist nur auf Verfallsfristen anzuwenden, die ab diesem Zeitpunkt zu laufen beginnen würden.
 (2j) § 7a und § 12 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2010 treten mit 1. November 2010 in Kraft.
+(2k) § 1 Abs. 2 und § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2012 treten mit 1. Jänner 2013 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. für Dienstverhältnisse zum Bund der/die Bundeskanzler/in, in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers/einer Bundesministerin betreffen, diese/r Bundesminister/in; soweit der Wirkungsbereich der Arbeitsinspektion betroffen ist, jeweils im Einvernehmen mit dem/der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz,
 - 2. für andere Dienstverhältnisse der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz.
