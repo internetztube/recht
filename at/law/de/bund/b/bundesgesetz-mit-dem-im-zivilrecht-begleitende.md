@@ -54,12 +54,13 @@ language_status: "official"
 (5) In automationsunterstützt hergestellten schriftlichen Ausfertigungen gerichtlicher Erledigungen sind ab 1. Jänner 1999 Endbeträge, die auf Schilling lauten, auch in Euro anzugeben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12040559","since":"1999-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40138483","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 **Eintragungen in das Grundbuch**
 § 5. (1) Bei Eintragungen in das Grundbuch, die auf Euro oder eine andere Währungseinheit als Schilling lauten, ist die Währungsbezeichnung im Antrag und im Grundbuch anzuführen. Bei Eintragungen, die auf Schilling lauten, entfällt eine Währungsbezeichnung.
 (2) Eintragungen im Grundbuch, die keine Währungsbezeichnung enthalten, gelten als Eintragungen auf Schilling.
 (3) Eintragungen auf Währungen von Staaten, die nicht der Europäischen Union oder dem Europäischen Wirtschaftsraum angehören, sind nicht zulässig.
+(4) Eintragungen auf Schilling oder andere Währungseinheiten, die in den Euro aufgegangen sind, sind auch dann nicht zulässig, wenn eine solche Eintragung geändert werden soll. In diesem Fall sind im Antrag der zu ändernde Betrag in Euro umzurechnen, der Änderungsbetrag in Euro anzugeben und die Eintragung auf den sich so ergebenden Eurobetrag zu beantragen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12040560","since":"1999-01-01"} -->
