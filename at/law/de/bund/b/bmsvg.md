@@ -534,17 +534,17 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 unverzüglich bekannt zu geben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40131012","since":"2011-09-01","amended_by":"BGBl. I Nr. 77/2011"} -->
+<!-- {"label":"§ 44","id":"NOR40137829","since":"2012-05-01","amended_by":"BGBl. II Nr. 35/2012"} -->
 
-§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52) einer BV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt oder die in § 31 Abs. 1 Z 3a festgelegten Grenzen verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52) einer BV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt oder die in § 31 Abs. 1 Z 3a festgelegten Grenzen verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (2) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40076248","since":"2006-03-31","amended_by":"BGBl. I Nr. 48/2006"} -->
+<!-- {"label":"§ 45","id":"NOR40137830","since":"2012-05-01","amended_by":"BGBl. II Nr. 35/2012"} -->
 
 § 45. (1) Wer den Bestimmungen der §§ 22 und 23 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher
-Begehung mit einer Geldstrafe bis zu 30 000 Euro, bei fahrlässiger
-Begehung mit einer Geldstrafe bis zu 15 000 Euro zu bestrafen.
+Begehung mit einer Geldstrafe bis zu 60 000 Euro, bei fahrlässiger
+Begehung mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (2) Dem Zuwiderhandelnden ist aufzutragen, seine gesetzwidrige Handlung unverzüglich einzustellen.
 (3) Die Verjährungsfrist (§ 31 VStG) beträgt bei Verwaltungsübertretungen nach Abs. 1 18 Monate.
 
