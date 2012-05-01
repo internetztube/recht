@@ -1,0 +1,23 @@
+---
+title: "Verwendung von Erlösen veräußerter Ehrengeschenke"
+short: "Verwendung von Erlösen veräußerter Ehrengeschenke"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 123/2012"
+source_id: "20007785"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Verwendung von Erlösen veräußerter Ehrengeschenke
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40138190","since":"2012-05-01"} -->
+
+§ 1. Vereinnahmte Erlöse aus Veräußerungen von Ehrengeschenken, die Bediensteten im Bereich des Bundesministeriums für Landesverteidigung und Sport übergeben wurden, sind den Vereinigten Altösterreichischen Militärstiftungen zu Wohlfahrtszwecken zu überweisen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40138191","since":"2012-05-01"} -->
+
+§ 2. Diese Verordnung tritt mit 1. Mai 2012 in Kraft.
