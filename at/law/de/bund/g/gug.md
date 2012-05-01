@@ -78,11 +78,12 @@ language_status: "official"
 (2) Die Hilfsverzeichnisse (Grundstücks-, Anschriften- und Personenverzeichnis) sind nur durch Verknüpfung der in der Grundstücksdatenbank gespeicherten Eintragungen des Grundbuchs und des Grundsteuer- oder Grenzkatasters zu führen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40099942","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40138286","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 **Grundbuchsabschriften und Grundbuchseinsicht bei Gericht**
 § 5. (1) An der Stelle von Grundbuchsauszügen sind Abschriften auszufertigen.
 (2) Die Einsicht in das Hauptbuch, die Urkundensammlung und die Hilfsverzeichnisse ist durch die Ausfertigung von Abschriften zu gewähren. Auf Verlangen hat der Grundbuchsführer jedoch kurze Mitteilungen über Eintragungen im Hauptbuch oder in Hilfsverzeichnissen mündlich zu erteilen; statt dessen kann auch die Einsicht in Abschriften oder mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
+(2a) Abschriften von Plänen aus der Urkundensammlung sind nur nach Maßgabe der technischen Möglichkeiten zu erteilen. Soweit eine Erteilung von Abschriften demnach nicht möglich ist, ist die Einsicht auf Verlangen mit Hilfe geeigneter technischer Vorrichtungen zu gewähren.
 (3) Abschriften aus dem Hauptbuch, der Urkundensammlung und den Hilfsverzeichnissen sind nur auf Verlangen mit dem Gerichtssiegel zu versehen und zu unterfertigen.
 (4) Abschriften und Mitteilungen aus dem Personenverzeichnis sind den dort eingetragenen Personen über die sie betreffenden Eintragungen zu erteilen. Darüber hinaus sind Abschriften und Mitteilungen aus dem Personenverzeichnis nur denjenigen Personen, die ein rechtliches Interesse daran darlegen, in dem dadurch gerechtfertigten Umfang zu erteilen. Über die Verweigerung der Erteilung einer Abschrift ist mit Beschluß zu entscheiden. Die Anfechtung dieses Beschlusses richtet sich nach den Vorschriften über das Verfahren außer Streitsachen.
 (5) Abschriften (Abs. 1) und Einsicht (Abs. 2) sowie Abschriften aus der Urkundensammlung sind auch über Grundbücher zu gewähren, die bei anderen Gerichten geführt werden.
@@ -114,17 +115,18 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 8. Der Bundesminister für Justiz kann durch Verordnung Auflagen für die Durchführung der Grundbuchsabfrage anordnen, soweit dies zur Sicherung des ordnungsgemäßen Betriebs notwendig ist.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40099944","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 8a","id":"NOR40138287","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 **Liegenschaftsgruppen**
-§ 8a. Der Eigentümer kann beantragen, dass die Zugehörigkeit mehrerer Liegenschaften oder Liegenschaftsanteile zu einer Liegenschaftsgruppe mit einem bestimmten Namen in der Aufschrift der betroffenen Einlagen ersichtlich gemacht wird; dieser Name darf in der Grundstücksdatenbank nur einmal für eine Liegenschaftsgruppe vorkommen.
+§ 8a. (1) Der Eigentümer kann beantragen, dass die Zugehörigkeit mehrerer Liegenschaften oder Liegenschaftsanteile zu einer Liegenschaftsgruppe mit einem bestimmten Namen in der Aufschrift der betroffenen Einlagen ersichtlich gemacht wird; dieser Name darf in der Grundstücksdatenbank nur einmal für eine Liegenschaftsgruppe vorkommen.
+(2) Der Antrag kann für alle Liegenschaften oder Liegenschaftsanteile der Liegenschaftsgruppe bei einem der Grundbuchsgerichte gestellt werden, in deren Sprengel eine Liegenschaft oder ein Liegenschaftsanteil liegt. Dieses Gericht entscheidet auch über die Ersichtlichmachung der Zugehörigkeit von im Sprengel anderer Grundbuchsgerichte liegender Liegenschaften oder Liegenschaftsanteile zu der Liegenschaftsgruppe.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40105963","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40138288","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 **Anträge**
 § 10. (1) Der Bundesminister für Justiz kann für die Einbringung von Grundbuchsanträgen mit Verordnung die Verwendung von amtlichen Formularen anordnen, um deren zweckmäßigere Behandlung zu ermöglichen.
-(2) Der für das Einlangen einer elektronischen Eingabe beim Grundbuchsgericht maßgebliche Zeitpunkt ist der Zeitpunkt, in dem die Daten der Eingabe zur Gänze beim Gericht eingelangt sind. Werden zeitlich unmittelbar anschließend mehrere Eingaben eingebracht, so kann der Einbringer erklären, dass diese Eingaben gleichzeitig oder in einer bestimmten Reihenfolge bei Gericht als eingelangt anzusehen sind. Die Erklärung wird wirksam, wenn und sobald die Daten aller Eingaben bei Gericht eingelangt sind.
+(2) Der für das Einlangen einer elektronischen Eingabe beim Grundbuchsgericht maßgebliche Zeitpunkt ist der Zeitpunkt, in dem die Daten der Eingabe zur Gänze beim Gericht eingelangt sind. Werden zeitlich unmittelbar anschließend mehrere Eingaben eingebracht, die keine Anträge nach § 18a bis § 18c enthalten, so kann der Einbringer erklären, dass diese Eingaben gleichzeitig oder in einer bestimmten Reihenfolge bei Gericht als eingelangt anzusehen sind. Die Erklärung wird wirksam, wenn und sobald die Daten aller Eingaben bei Gericht eingelangt sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12032136","since":"1981-01-01"} -->
@@ -202,10 +204,16 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (2) Der Antrag auf Eintragung einer Simultanhypothek bei mehreren Grundbuchsgerichten ist bei einem dieser Gerichte zu stellen; das Gleiche gilt für Anträge, die sich auf ein solches Pfandrecht beziehen.
 
 ## § 18c
-<!-- {"label":"§ 18c","id":"NOR40099948","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 18c","id":"NOR40138289","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 **Ab- und Zuschreibung**
-§ 18c. Sind die Verfügungen über die Ab- und Zuschreibung im Sinn des § 23 LiegTeilG in den Büchern zweier Gerichte zu vollziehen, so hat das Gericht, das die Abschreibung vornehmen soll, auch über die Zuschreibung zu entscheiden.
+§ 18c. Sind die Verfügungen über die Ab- und Zuschreibung im Sinn des § 23 LiegTeilG in den Büchern zweier Gerichte zu vollziehen, so hat das Gericht, das die Abschreibung vornehmen soll, auch über die Zuschreibung zu entscheiden. Hätten beide Gerichte eine Abschreibung vorzunehmen, so ist jenes dieser Gerichte für sämtliche Ab- und Zuschreibungen zuständig, bei dem der Antrag gestellt wird.
+
+## § 18d
+<!-- {"label":"§ 18d","id":"NOR40138292","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
+
+**Anmerkung der Rangordnung**
+§ 18d. Die Bundesministerin für Justiz kann für Rangordnungsbeschlüsse nach § 54 GBG 1955 nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine Sicherung vor Missbrauch durch Verordnung ein Verfahren für die Ausnutzung der Rangordnung vorsehen, bei dem eine Vorlage des Rangordnungsbeschlusses nicht erforderlich ist (elektronischer Rangordnungsbeschluss).
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40021740","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -271,11 +279,11 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (3) Soweit sich bundesgesetzliche Vorschriften auf Einlagen des Eisenbahnbuchs beziehen, gelten sie – gegebenenfalls sinngemäß – auch für Eisenbahneinlagen im Sinn des Abs. 1.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40099951","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 24c","id":"NOR40138290","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 **Bücherliche Einheit**
 § 24c. (1) In jeder Eisenbahneinlage ist die Zugehörigkeit zu einer bestimmten bücherlichen Einheit im Sinn des § 5 EisBG unter Angabe des Namens und der Richtung der Bahn sowie des für die Anlegung und Führung der bücherlichen Einheit zuständigen Grundbuchsgerichts (Abs. 2) einzutragen. Die §§ 2 und 5 bis 7 EisBG gelten für die Gesamtheit der zu einer bücherlichen Einheit gehörenden Eisenbahneinlagen sinngemäß, § 44 Abs. 1 bis 3 und 5 sowie § 45 Abs. 1 bis 3 EisBG mit der Maßgabe, dass an die Stelle von Zuschreibungen und Abschreibungen die entsprechenden Änderungen der Anmerkung der Zugehörigkeit zu einer bücherlichen Einheit treten.
-(2) Zur Anlegung und Führung von Eisenbahneinlagen ist dasjenige Grundbuchsgericht zuständig, das über die jeweilige bücherliche Einheit für die Anlegung und Führung des Eisenbahnbuchs zuständig wäre.
+(2) Zur Anlegung und Führung von Eisenbahneinlagen ist dasjenige Grundbuchsgericht zuständig, das über die jeweilige bücherliche Einheit für die Anlegung und Führung des Eisenbahnbuchs zuständig wäre. Für die Abschreibung einzelner Grundstücksteile aus einer Eisenbahneinlage und deren Zuschreibung in das allgemeine Grundbuch ist jedoch das Grundbuchsgericht als Abschreibegericht im Sinn des § 18c zuständig, in dessen Sprengel sich der abzuschreibende Grundstücksteil befindet.
 (3) In der Grundstücksdatenbank ist sicherzustellen, dass alle zu einer bestimmten bücherlichen Einheit gehörenden Eisenbahneinlagen gemeinsam abgefragt werden können.
 
 ## § 25
