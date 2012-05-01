@@ -22,24 +22,41 @@ language_status: "official"
 § 1. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40097410","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40135605","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 2. Durch dieses Bundesgesetz werden
-- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141;
+- 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
 - 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
 - 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
+- 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
+- 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
 in österreichisches Recht umgesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40120485","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40135606","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Geltungsbereich**
 § 3. (1) Der zahnärztliche Beruf darf nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
 (2) Auf die Ausübung des zahnärztlichen Berufs findet die Gewerbeordnung 1994, BGBl. Nr. 194, keine Anwendung.
 (3) Nachbarschaftshilfe und Hilfeleistungen in der Familie und sowie die der Gewerbeordnung 1994 unterliegenden Tätigkeiten der Zahntechniker/Zahntechnikerinnen werden durch dieses Bundesgesetz nicht berührt.
 (4) § 2 Wirtschaftskammergesetz 1998, BGBl. I Nr. 103, ist für den Geltungsbereich dieses Bundesgesetzes nicht anzuwenden.
+(5) Durch dieses Bundesgesetz werden das
+- 1. Apothekengesetz, RGBl. Nr. 5/1907,
+- 2. Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169,
+- 3. Berufsausbildungsgesetz – BAG, BGBl. Nr. 142/1969,
+- 4. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997,
+- 5. Hebammengesetz – HebG, BGBl. Nr. 310/1994,
+- 6. Kardiotechnikergesetz – KTG, BGBl. I Nr. 96/1998,
+- 7. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
+- 8. MTD-Gesetz, BGBl. Nr. 460/1992,
+- 9. MTF-SHD-G, BGBl. Nr. 102/1961,
+- 10. Musiktherapiegesetz – MuthG, BGBl. I Nr. 93/2008,
+- 11. Psychologengesetz, BGBl. Nr. 360/1990,
+- 12. Psychotherapiegesetz, BGBl. Nr. 361/1990,
+- 13. Sanitätergesetz – SanG, BGBl. I Nr. 30/2002,
+nicht berührt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40097411","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -88,7 +105,7 @@ sind, mit Bescheid die Berechtigung zur Führung des Berufstitels „Primarius�
 ist verboten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40070379","since":"2006-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40135607","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung**
@@ -102,7 +119,7 @@ ist verboten.
 - 6. die Eintragung in die Zahnärzteliste.
 (2) Die Vertrauenswürdigkeit im Sinne des Abs. 1 Z 2 liegt jedenfalls nicht vor
 - 1. bei Verurteilung zu einer Freiheitsstrafe wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen, solange die Verurteilung nicht getilgt ist, und
-- 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des/der Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des zahnärztlichen Berufs zu befürchten ist.
+- 2. wenn nach der Eigenart der strafbaren Handlung die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des zahnärztlichen Berufs zu befürchten ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40097412","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -128,7 +145,7 @@ erbracht werden.
 gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40097413","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 9","id":"NOR40135608","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Qualifikationsnachweise – EWR**
 § 9. (1) Folgende Qualifikationsnachweise, die einem/einer Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als zahnärztliche Qualifikationsnachweise nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
@@ -139,7 +156,9 @@ gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 - 5. Ausbildungsnachweise des/der Zahnarztes/Zahnärztin gemäß Artikel 10 lit. g einschließlich einer Bescheinigung gemäß Artikel 3 Abs. 3 der Richtlinie 2005/36/EG.
 (2) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
 - 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
-- 2. als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder von Österreichern/Österreicherinnen zum Aufenthalt berechtigt sind und über eine Daueraufenthaltskarte gemäß § 54 NAG verfügen,
+- 2. als Angehörige von unionsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern/Österreicherinnen zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
+- 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines/einer Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines/einer subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben oder
+- 4. über einen Aufenthaltstitel „Blaue Karte EU“ gemäß § 42 NAG verfügen.
 sind Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
 (3) Der/Die Bundesminister/Bundesministerin für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
 
@@ -282,7 +301,7 @@ aufzuklären.
 (5) Angehörige des zahnärztlichen Berufs haben die Inhalte der Autonomen Honorar-Richtlinien der Österreichischen Zahnärztekammer sowie der Verordnung gemäß Abs. 4 in einer für die Patienten/Patientinnen leicht ersichtlichen Form zugänglich zu machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40070392","since":"2006-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40135609","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Dokumentationspflicht**
 § 19. (1) Angehörige des zahnärztlichen Berufs sind verpflichtet, Aufzeichnungen über jede zur zahnärztlichen Beratung oder Behandlung übernommene Person, insbesondere über
@@ -293,10 +312,9 @@ aufzuklären.
 zu führen (Dokumentation).
 (2) Den betroffenen Patienten/Patientinnen oder deren gesetzlichen Vertretern/Vertreterinnen ist auf Verlangen Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien einschließlich Röntgenduplikaten zu ermöglichen.
 (3) Die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen sind mindestens zehn Jahre aufzubewahren.
-(4) Der/Die
-Kassenplanstellennachfolger/Kassenplanstellennachfolgerin oder, sofern ein/eine solcher/solche nicht gegeben ist, der/die Ordinationsstättennachfolger/Ordinationsstättennachfolgerin,
-- 1. hat die Dokumentation von seinem/seiner Vorgänger/Vorgängerin zu übernehmen und für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren und
-- 2. darf diese nur mit Zustimmung des/der betroffenen Patienten/Patientin zur Erbringung zahnärztlicher Leistungen verwenden.
+(4) Im Falle einer Kassenplanstellen- bzw. Ordinationsstättennachfolge kann der/die Vorgänger/Vorgängerin die Dokumentation seinem/seiner bzw. ihrem/ihrer Nachfolger/Nachfolgerin übergeben; bei Berufseinstellung hat der/die Vorgänger/Vorgängerin die Dokumentation an den/die Nachfolger/Nachfolgerin zu übergeben. Dieser/Diese
+- 1. hat die Dokumentation zu übernehmen und für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren und
+- 2. darf die Dokumentation nur mit Zustimmung des/der betroffenen Patienten/Patientin zur Erbringung zahnärztlicher Leistungen verwenden.
 (5) Bei Auflösung der Ordinationsstätte ohne zahnärztlichen/zahnärztliche Nachfolger/Nachfolgerin ist die Dokumentation vom/von der bisherigen Ordinationsstätteninhaber/Ordinationsstätteninhaberin für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren. Gleiches gilt für die Tätigkeit als Wohnsitzzahnarzt/Wohnsitzzahnärztin.
 (6) Im Falle des Ablebens des/der bisherigen Ordinationsstätteninhabers/Ordinationsstätteninhaberin oder des/der Wohnsitzzahnarztes/Wohnsitzzahnärztin, sofern nicht Abs. 4 Anwendung findet, ist sein/seine Erbe/Erbin oder sonstiger/sonstige Rechtsnachfolger/Rechtsnachfolgerin unter Wahrung des Datenschutzes verpflichtet, die Dokumentation für die der Aufbewahrungspflicht entsprechende Dauer gegen Kostenersatz dem Amt der zuständigen Landesregierung oder einem/einer von diesem Amt benannten Dritten zu übermitteln; dieser/diese unterliegt der dem § 21 entsprechenden Verschwiegenheitspflicht. Im Falle automationsunterstützter Führung der Dokumentation ist diese, falls erforderlich, nach entsprechender Sicherung der Daten auf geeigneten Datenträgern zur Einhaltung der Aufbewahrungspflicht, unwiederbringlich zu löschen; dies gilt auch in allen anderen Fällen, insbesondere nach Ablauf der Aufbewahrungsfrist, in denen die Dokumentation nicht mehr weitergeführt wird.
 
@@ -472,11 +490,11 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
 (4) Die freiberufliche Ausübung des zahnärztlichen Berufs ohne Berufssitz (Wanderpraxis) ist – unbeschadet des § 29 – verboten.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40070401","since":"2006-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40135610","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Dienstort**
 § 28. (1) Dienstort ist der Ort, an dem der/die Angehörige des zahnärztlichen Berufs seine/ihre Tätigkeit im Dienstverhältnis ausübt.
-(2) Der/Die Dienstgeber/Dienstgeberin eines/einer Angehörigen des zahnärztlichen Berufs hat der Österreichischen Zahnärztekammer den Dienstort sowie den Beginn und die Beendigung des Dienstverhältnisses innerhalb einer Woche im Wege der örtlich zuständigen Landeszahnärztekammer zu melden.
+(2) Der/Die Dienstgeber/Dienstgeberin eines/einer Angehörigen des zahnärztlichen Berufs hat der Österreichischen Zahnärztekammer den Dienstort bzw. einen allfälligen Wechsel des Dienstortes sowie den Beginn und die Beendigung des Dienstverhältnisses innerhalb einer Woche im Wege der örtlich zuständigen Landeszahnärztekammer zu melden.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40097420","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -552,11 +570,11 @@ Vorführung komplementär- oder alternativmedizinischer Heilverfahren
 (2) Tätigkeiten gemäß Abs. 1 dürfen nur über höchstens sechs Monate ausgeübt werden. Eine neuerliche Aufnahme dieser Tätigkeiten darf erst nach Ablauf eines Jahres nach Beendigung der vorangegangen Vorführung erfolgen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40070408","since":"2006-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40135611","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Verbot standeswidrigen Verhaltens, Werbebeschränkung und Provisionsverbot**
 § 35. (1) Angehörige des zahnärztlichen Berufs haben im Zusammenhang mit der Ausübung ihres Berufs jedes standeswidrige Verhalten zu unterlassen. Ein Verhalten ist standeswidrig, wenn es geeignet ist, das Ansehen des Berufsstandes zu beeinträchtigen oder Interessen des Berufsstandes zu schädigen.
-(2) Angehörige des zahnärztlichen Berufs haben sich jeder unwahren, unsachlichen oder diskriminierenden Anpreisung oder Werbung ihrer zahnärztlichen Leistungen zu enthalten.
+(2) Angehörige des zahnärztlichen Berufs haben sich jeder unwahren, unsachlichen, diskriminierenden oder das Ansehen des Berufsstandes beeinträchtigenden Anpreisung oder Werbung ihrer zahnärztlichen Leistungen zu enthalten.
 (3) Angehörige des zahnärztlichen Berufs dürfen keine Vergütungen für die Zuweisung von Kranken an sie oder durch sie, sich oder einem anderen versprechen oder zusichern lassen, geben oder nehmen. Rechtsgeschäfte, die gegen dieses Verbot verstoßen, sind nichtig. Leistungen aus solchen Rechtsgeschäften können zurückgefordert werden.
 (4) Die Vornahme der gemäß Abs. 2 und 3 verbotenen Tätigkeiten ist auch sonstigen natürlichen und juristischen Personen untersagt.
 (5) Die Österreichische Zahnärztekammer kann nähere Vorschriften über die Art und Form des in Abs. 1 bis 3 genannten Verhaltens erlassen.
@@ -626,16 +644,17 @@ schriftlich erklärt hat, dass die Vergleichsverhandlungen als gescheitert anges
 (5) Gegen Bescheide gemäß Abs. 4 ist kein Rechtsmittel zulässig.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40099835","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 43","id":"NOR40135612","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **7. Abschnitt**
 **Beendigung der Berufsausübung**
 **Berufseinstellung**
-§ 43. (1) Angehörige des zahnärztlichen Berufs, die ihre Berufsausübung beenden wollen (Berufseinstellung), haben dies der Österreichischen Zahnärztekammer im Wege der örtlich zuständigen Landeszahnärztekammer mitzuteilen.
+§ 43. (1) Angehörige des zahnärztlichen Berufs, die ihre Berufsausübung beenden wollen (Berufseinstellung), haben dies der Österreichischen Zahnärztekammer im Wege der örtlich zuständigen Landeszahnärztekammer mitzuteilen. Die Meldung der Berufseinstellung darf nicht rückwirkend erfolgen.
 (1a) Eine Berufseinstellung liegt auch dann vor, wenn der/die Angehörige des zahnärztlichen Berufs
 - 1. die Berufsausübung in Österreich tatsächlich eingestellt hat und
 - 2. trotz dreimaliger Aufforderung keine entsprechende Mitteilung an die Österreichische Zahnärztekammer gemacht hat.
 In diesem Fall hat die Österreichische Zahnärztekammer die Berufseinstellung mit Bescheid festzustellen. Gegen diesen Bescheid steht die Berufung an den unabhängigen Verwaltungssenat jenes Landes offen, in dem der/die Angehörige des zahnärztlichen Berufs zuletzt seinen/ihren Berufssitz, Dienstort oder Wohnsitz hatte.
+(1b) Im Fall des Abs. 1a können, wenn der Aufenthalt des/der Betroffenen unbekannt ist oder er/sie sich nicht bloß vorübergehend im Ausland aufhält und keine zustellungsbevollmächtigte Person im Inland namhaft gemacht hat, Zustellungen gemäß Abs. 1a an diesen/diese solange rechtswirksam an die zuständige Landeszahnärztekammer vorgenommen werden, bis dieser/diese seinen/ihren Aufenthalt im Inland bekannt gibt oder eine zustellungsbevollmächtigte Person namhaft macht.
 (2) Im Falle einer Berufseinstellung gemäß Abs. 1 oder 1a hat die Österreichische Zahnärztekammer
 - 1. die Streichung aus der Zahnärzteliste durchzuführen und
 - 2. die betroffene Person und den örtlich zuständigen Landeshauptmann hievon zu verständigen.
