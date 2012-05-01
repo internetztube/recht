@@ -92,18 +92,10 @@ Bei der Exekution auf ein mit Baurecht belastetes Grundstück sind die Vorschrif
 Die bestehenden Vorschriften über die Benützung der Unter- und Oberfläche eines Grundstückes bleiben unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40125018","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40138422","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
-II. Verfahren.
-§ 13.
-(1) Wenn dem Ansuchen um Eintragung des Baurechtes nach dem Grundbuchsstand und den vorliegenden Urkunden stattgegeben werden kann, ist es zunächst im Grundbuch anzumerken. Diese Anmerkung hat die Wirkungen einer Anmerkung der Rangordnung nach §§ 53 bis 56 des allgemeinen Grundbuchsgesetzes.
-(2) Zugleich sind die zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge, Vermögensübertragungsgebühren und sonstigen öffentlichen Abgaben berufenen Organe, soweit diese Abgaben ein Vorzugsrecht vor den im Grundbuch eingetragenen Pfandrechten genießen, aufzufordern, ihre Ansprüche binnen 14 Tagen bei Gericht anzumelden, widrigens sie dem einzutragenden Baurecht im Range nachstehen würden. Die Aufzufordernden sind in dem Gesuch um Eintragung des Baurechtes anzugeben. Der Beschluss ist den Aufgeforderten mit Zustellnachweis zuzustellen. Die Zustellung an einen Ersatzempfänger ist zulässig.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12023185","since":"1912-06-15"} -->
-
-§ 14.
-Ist innerhalb der Aufforderungsfrist kein das Vorzugsrecht genießender Anspruch angemeldet worden, so ist unverzüglich über die Eintragung des Baurechtes zu entscheiden. Sind solche Ansprüche angemeldet worden, so ist der Gesuchsteller von den Anmeldungen durch Beschluß in Kenntnis zu setzen. Die Eintragung des Baurechtes darf nur bewilligt werden, wenn die Berichtigung oder Sicherstellung der angemeldeten Ansprüche dargetan ist. Wenn dieser Nachweis nicht binnen sechzig Tagen nach der Verständigung von der Anmeldung dem Gericht erbracht wird, so ist die Anmerkung des Ansuchens von Amts wegen zu löschen.
+**II. Verfahren.**
+§ 13. Dem Ansuchen um Eintragung des Baurechtes sind Bescheinigungen der zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern und sonstigen öffentlichen Abgaben berufenen Stellen darüber anzuschließen, dass keine Ansprüche bestehen, die ein Vorzugsrecht vor den im Grundbuch eingetragenen Pfandrechten genießen. Diese Bescheinigungen dürfen im Zeitpunkt der Antragstellung nicht älter als drei Monate sein.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12023206","since":"1912-06-15"} -->
@@ -144,10 +136,10 @@ Geht die Dauer des Baurechtes aus dem Vertrage, mit dem es eingeräumt wurde, ni
 Insoweit den im Sinne des § 12 des Gesetzes vom 22. Dezember 1910, R. G. Bl. Nr. 242, und des hierzu erlassenen Statuts als gemeinnützig zu behandelnden Bauvereinigungen, welche die im § 4 desselben Gesetzes erwähnten Zwecke verfolgen, hinsichtlich der Gebühren für die Erwerbung oder Veräußerung unbeweglicher Sachen oder hinsichtlich des Gebührenäquivalents von ihrem unbeweglichen Vermögen im Wege der Gesetzgebung Begünstigungen eingeräumt werden, sind diese Begünstigungen auf die Gebühren für die Erwerbung und Weiterveräußerung des Baurechtes durch die angeführten Bauvereinigungen und auf das Gebührenäquivalent von dem Werte des solchen Bauvereinigungen zustehenden Baurechtes sinngemäß anzuwenden. In Absicht auf die Anwendung der einschlägigen Bestimmungen ist das Baurecht, insolange das mit demselben belastete Grundstück unverbaut ist, einem unverbauten Grundstück, nach erfolgter Verbauung aber einem Gebäude rechtlich gleichzuachten; die näheren Vorschriften hierüber werden im Verordnungswege erlassen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12023190","since":"1912-06-15"} -->
+<!-- {"label":"§ 20","id":"NOR40138423","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
-IV. Schlußbestimmung.
-§ 20.
+**IV. Schlussbestimmungen**
+**§ 20.**
 Mit dem Vollzuge dieses Gesetzes sind Mein Minister für öffentliche Arbeiten und Meine Minister der Justiz und der Finanzen betraut.
 
 ## § 21
