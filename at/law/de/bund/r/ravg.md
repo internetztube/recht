@@ -39,11 +39,11 @@ language_status: "official"
 § 4. Die FMA unterstützt die Europäische Wertpapier- und Marktaufsichtsbehörde (European Securities and Markets Authority – ESMA) und deren Bevollmächtigte gemäß den Vorschriften der EG-Verordnung. Die FMA kann dabei auch Hilfeleistungen gemäß § 21 Abs. 1, 2 und 4 FMABG in Anspruch nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40135166","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40137849","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Strafbestimmungen**
-§ 5. (1) Wer Ratings entgegen Art. 4 Abs. 1 UA 1 der EG-Verordnung verwendet, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 30 000 Euro zu bestrafen
-(2) Wer gegen die Informationspflicht in Prospekten nach Art. 4 Abs. 1 UA 2 der EG-Verordnung verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 30 000 Euro zu bestrafen.
+§ 5. (1) Wer Ratings entgegen Art. 4 Abs. 1 UA 1 der EG-Verordnung verwendet, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 60 000 Euro zu bestrafen
+(2) Wer gegen die Informationspflicht in Prospekten nach Art. 4 Abs. 1 UA 2 der EG-Verordnung verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe von bis zu 60 000 Euro zu bestrafen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40135167","since":"2011-12-29","amended_by":"BGBl. I Nr. 145/2011"} -->
