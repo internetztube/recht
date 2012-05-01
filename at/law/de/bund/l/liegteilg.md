@@ -25,28 +25,28 @@ language_status: "official"
 (3) Die durch eine Verordnung gemäß Abs. 2 verliehene Berechtigung erlischt, wenn kein Bediensteter, der die genannten Voraussetzungen aufweist, dieser Dienststelle mehr angehört.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40099956","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40138411","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
-§ 2. (1) Ein Plan im Sinn des § 1 darf nur zur Gänze grundbücherlich durchgeführt werden.
-(2) Im Grundbuchsantrag ist auf die Speicherung des Plans und der Bescheinigung nach § 39 VermG im Geschäftsregister der Vermessungsbehörde hinzuweisen. Diese Urkunden sind dem Antrag nicht beizulegen, sie sind auch nicht zur Urkundensammlung (§ 1 GBG) zu nehmen.
+§ 2. (1) Ein Plan im Sinn des § 1 darf nur zur Gänze grundbücherlich durchgeführt werden. In einem Grundbuchsantrag darf nur die Durchführung eines Plans begehrt werden.
+(2) Im Grundbuchsantrag ist auf die Speicherung des Plans und der Bescheinigung nach § 39 VermG im Geschäftsregister der Vermessungsbehörde hinzuweisen. Diese Urkunden sind dem Antrag nicht beizulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12023809","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+<!-- {"label":"§ 3","id":"NOR40138412","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
-II. Abschreibung.
+**II. Abschreibung.**
 **A. Allgemeine Bestimmungen**
 § 3. (1) Zur Abschreibung einzelner Bestandteile eines Grundbuchskörpers ist die Zustimmung der Personen, für die dingliche Rechte an dem Grundbuchskörper bücherlich eingetragen sind (Buchberechtigte), nicht erforderlich, wenn für das Trennstück eine neue Einlage eröffnet wird und die Rechte der Buchberechtigten in diese, und zwar die Pfandrechte als Simultanhypotheken, eingetragen werden.
 (2) Bei Grunddienstbarkeiten, die auf bestimmte räumliche Grenzen beschränkt sind (§ 12, Absatz 2, GBG 1955), entfällt die Eintragung in der neuen Einlage, wenn sich diese Lasten auf das abzuschreibende Trennstück nicht beziehen (§ 847 a. b. G. B.).
-(3) Eine Anmerkung der Rangordnung hindert die Abschreibung, sofern nicht die Ausfertigung des die Anmerkung bewilligenden Bescheides vorgelegt wird; in diesem Fall ist die Abschreibung sowie die Bezeichnung der für das Trennstück eröffneten neuen Einlage auf der vorgelegten Ausfertigung zu vermerken.
+(3) Eine Anmerkung der Rangordnung hindert die Abschreibung, sofern nicht entweder die Ausfertigung des die Anmerkung bewilligenden Beschlusses oder die beglaubigte Zustimmung dessen vorgelegt wird, für den die Rangordnung angemerkt ist (§ 57a Abs. 3 GBG 1955), oder ein Rechtsanwalt oder Notar als Treuhänder den Antrag stellt (§ 57a Abs. 4 GBG 1955).
 (4) Von der Abschreibung und der Eröffnung der neuen Einlage sind alle Beteiligten zu verständigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12023810","since":"1930-04-07"} -->
+<!-- {"label":"§ 4","id":"NOR40138413","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
 § 4. (1) Soll das Trennstück lastenfrei abgeschrieben werden, so kann der Eigentümer des Grundbuchskörpers, von dem es abgetrennt werden soll, die Buchberechtigten durch das Grundbuchsgericht auffordern lassen, gegen die lastenfreie Abtrennung binnen 30 Tagen vom Tage der Zustellung der Aufforderung an Einspruch zu erheben, widrigens die Abschreibung bewilligt wird und der Aufgeforderte sein Recht an dem Trennstück zugleich mit der Abschreibung verliert.
 (2) Haften auf dem Grundbuchskörper, von dem das Trennstück lastenfrei abgeschrieben werden soll, nach dem Kaiserlichen Patent vom 5. Juli 1853, R. G. Bl. Nr. 130, regulierte Nutzungsrechte oder noch nicht regulierte Nutzungsrechte solcher Art, so ist von dem Antrag auch die Agrarbehörde von Amts wegen zu verständigen, der die Rechte eines Buchberechtigten zustehen.
 (3) Der Antrag hat das Trennstück genau zu beschreiben; nötigenfalls ist ein entsprechender Teilungsplan anzuschließen.
-(4) Die Bestimmungen des § 3, Absatz 2 und 3, sind auf die lastenfreie Abschreibung sinngemäß anzuwenden; auf der Ausfertigung des Rangordnungsbescheides ist zu vermerken, daß das Trennstück lastenfrei abgeschrieben wurde.
+(4) Die Bestimmungen des § 3 Abs. 2 und 3 sind auf die lastenfreie Abschreibung sinngemäß anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12023811","since":"1930-04-07"} -->
@@ -137,9 +137,9 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 16. Die Vermessungsbehörde kann den Antrag auf lastenfreie Ab- und Zuschreibung der in § 15 angeführten Grundstücke beurkunden; wenn der Antragsteller gegenüber der Vermessungsbehörde erklärt, dass bestimmte Dienstbarkeiten, die auf diesen Grundstücken lasten, aufrecht bleiben sollen, ist der Antrag auf Mitübertragung dieser Dienstbarkeiten zu beurkunden. Überdies hat die Vermessungsbehörde in der Beurkundung nach Maßgabe der tatsächlichen Verhältnisse zu bestätigen, dass eine der in § 15 angeführten Anlagen errichtet bzw. aufgelassen wurde.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40099961","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 18","id":"NOR40138414","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
-§ 18. Der Beschluss über die die Ab- und Zuschreibung ergeht auf Grund dieser Beurkundung und des dem Anmeldungsbogen zugrundeliegenden Planes. Eines Nachweises der Zustimmung der Eigentümer oder der Buchberechtigten bedarf es nicht.
+§ 18. Der Beschluss über die Ab- und Zuschreibung ergeht auf Grund dieser Beurkundung, des dem Anmeldungsbogen zugrundeliegenden Planes sowie allfälliger Erhebungen des Gerichts. Eines Nachweises der Zustimmung der Eigentümer oder der Buchberechtigten bedarf es nicht.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40099962","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
@@ -148,9 +148,9 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 (2) Für Personen, an die der Beschluss nicht zugestellt werden kann, weil sie unbekannten Aufenthaltes sind, hat das Gericht auf Kosten des Antragstellers von Amts wegen Kuratoren zu bestellen. Vor Bestellung eines Kurators ist dem Antragsteller Gelegenheit zur Äußerung zu geben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40099963","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 20","id":"NOR40138415","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
-§ 20. (1) Ein Eigentümer oder ein Buchberechtigter, der behauptet, durch die bücherliche Durchführung der Änderungen in seinen bücherlichen Rechten verletzt zu sein, weil weder Einvernehmen über die Rechtsabtretung bzw. den Rechtsverlust besteht, noch ein förmliches Enteignungsverfahren durchgeführt wurde, kann innerhalb von 30 Tagen nach Zustellung des Beschlusses Einspruch erheben. Der Einspruch eines Buchberechtigten ist jedoch unbegründet, soweit die Voraussetzungen für die lastenfreie Abschreibung nach § 13 Abs. 4 gegeben sind und innerhalb eines Zeitraums von fünf Jahren auch keine Abschreibung auf Grund des § 18 vorgenommen worden ist. § 14 Abs. 1 zweiter bis fünfter Satz und Abs. 2 gelten für den Einspruch des Eigentümers oder eines Buchberechtigten nach dieser Bestimmung sinngemäß. Wird dem Einspruch stattgegeben, so ist nach Rechtskraft des Beschlusses der frühere Grundbuchsstand von Amts wegen nur in dem Grundbuchskörper wiederherzustellen, an dem die bücherlichen Rechte desjenigen bestehen, der den Einspruch erhoben hat.
+§ 20. (1) Ein Eigentümer oder ein Buchberechtigter, der behauptet, durch die bücherliche Durchführung der Änderungen in seinen bücherlichen Rechten verletzt zu sein, weil weder Einvernehmen über die Rechtsabtretung bzw. den Rechtsverlust besteht, noch ein förmliches Enteignungsverfahren durchgeführt wurde, kann innerhalb von 30 Tagen nach Zustellung des Beschlusses Einspruch erheben. Der Einspruch eines Buchberechtigten ist jedoch unbegründet, soweit die Voraussetzungen für die lastenfreie Abschreibung nach § 13 Abs. 4 gegeben sind und innerhalb eines Zeitraums von fünf Jahren auch keine Abschreibung auf Grund des § 18 vorgenommen worden ist. § 14 Abs. 1 zweiter bis fünfter Satz und Abs. 2 gelten für den Einspruch des Eigentümers oder eines Buchberechtigten nach dieser Bestimmung sinngemäß. Wird dem Einspruch stattgegeben, so ist nach Rechtskraft des Beschlusses der frühere Grundbuchsstand von Amts wegen nur hinsichtlich des Grundstücks wiederherzustellen, an dem die bücherlichen Rechte desjenigen bestehen, der den Einspruch erhoben hat.
 (2) Wer einen Antrag nach § 16 stellt, ohne dass zuvor das Einvernehmen über eine Rechtsabtretung oder einen Rechtsverlust hergestellt oder ein förmliches Enteignungsverfahren durchgeführt wurde, haftet dem in seinen bücherlichen Rechten Verletzten für den Schaden, der durch die bücherliche Durchführung der Veränderungen entstanden ist. Der Ersatzanspruch verjährt in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekannt geworden ist, keinesfalls aber vor einem Jahr nach Rechtskraft der Eintragung. Ist dem Geschädigten der Schaden nicht bekannt geworden oder ist der Schaden aus einem Verbrechen entstanden, so verjährt der Anspruch erst nach zehn Jahren nach der Entstehung des Schadens.
 
 ## § 21
@@ -205,9 +205,9 @@ Die Bestimmungen der §§ 15 bis 22a des Liegenschaftsteilungsgesetzes sind auf 
 § 31. Gesuche um Grundteilungen, um Abschreibung und Zuschreibung zu einem demselben Eigentümer gehörigen Grundbuchskörper oder um Bildung eines selbständigen Grundbuchskörpers für denselben Eigentümer sowie um Aufforderung der Buchgläubiger gemäß § 4 bedürfen keiner Beglaubigung der Unterschrift des Antragstellers.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40099966","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 32","id":"NOR40138416","since":"2012-05-01","amended_by":"BGBl. I Nr. 30/2012"} -->
 
-§ 32. Die Anfechtung von Beschlüssen, die sich auf das Ansuchen einer Partei um Bewilligung einer grundbücherlichen Eintragung beziehen, richtet sich nach den Bestimmungen der §§ 122 ff. GBG 1955. Für die Anfechtung von Beschlüssen über Anträge, die von Vermessungsbehörden beurkundet wurden, und für die Anfechtung sonstiger Beschlüsse über die in diesem Bundesgesetz geregelten Angelegenheiten gelten die Grundsätze des Verfahrens außer Streitsachen. Wird einem Rekurs gegen einen Beschluss nach § 18 stattgegeben, so ist nach Rechtskraft des Beschlusses der frühere Grundbuchsstand nur in demjenigen Grundbuchskörper wiederherzustellen, an dem die bücherlichen Rechte des Rekurswerbers bestehen.
+§ 32. Die Anfechtung von Beschlüssen, die sich auf das Ansuchen einer Partei um Bewilligung einer grundbücherlichen Eintragung beziehen, einschließlich solcher Anträge, die vom Vermessungsamt beurkundet wurden, richtet sich nach den Bestimmungen der §§ 122 ff. GBG 1955. Für die Anfechtung sonstiger Beschlüsse über die in diesem Bundesgesetz geregelten Angelegenheiten gelten die Grundsätze des Verfahrens außer Streitsachen. Wird einem Rekurs gegen einen Beschluss nach § 18 stattgegeben, so ist nach Rechtskraft des Beschlusses der frühere Grundbuchsstand nur hinsichtlich des Grundstücks wiederherzustellen, an dem die bücherlichen Rechte des Rekurswerbers bestehen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12023839","since":"1930-04-07"} -->
