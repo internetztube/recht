@@ -13,18 +13,18 @@ language_status: "official"
 # Betriebsratsfonds-Verordnung 1974
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12097417","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+<!-- {"label":"§ 1","id":"NOR40138935","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **1. ABSCHNITT**
 **Errichtung und Verwaltung des Betriebsratsfonds**
 **Betriebsratsumlage**
 § 1. (1) Zur Deckung der Kosten der Geschäftsführung des Betriebsrates und der Konzernvertretung sowie zur Errichtung und Erhaltung von Wohlfahrtseinrichtungen und zur Durchführung von Wohlfahrtsmaßnahmen zugunsten der Arbeitnehmerschaft und der ehemaligen Arbeitnehmer des Betriebes kann die Betriebs(Gruppen)versammlung auf Antrag des Betriebsrates die Einhebung einer Betriebsratsumlage beschließen (§ 49 Abs. 3 zweiter Satz ArbVG). Sie darf höchstens ein halbes Prozent des Bruttoarbeitsentgeltes betragen.
-(2) Zur Stellung des Antrages an die Betriebs(Gruppen)versammlung ist ein Beschluß des Betriebsrates erforderlich. Der Antrag ist spätestens eine Woche vor dem Stattfinden der Betriebs(Gruppen)versammlung durch Anschlag im Betrieb kundzumachen.
+(2) Zur Stellung des Antrages an die Betriebs(Gruppen)versammlung ist ein Beschluß des Betriebsrates erforderlich. Der Antrag ist spätestens eine Woche vor dem Stattfinden der Betriebs(Gruppen)versammlung durch Anschlag oder durch eine sonstige geeignete schriftliche oder elektronische Mitteilung im Betrieb kundzumachen.
 (3) Zur Vorbereitung und Erleichterung der Beschlußfassung soll der Antrag auf Einhebung der Betriebsratsumlage folgendes enthalten:
 - 1. eine Übersicht über die zur Deckung der Kosten der Geschäftsführung des Betriebsrates und der Konzernvertretung sowie für die Errichtung und Erhaltung von Wohlfahrtseinrichtungen und die Durchführung von Wohlfahrtsmaßnahmen zugunsten der Arbeitnehmerschaft und der ehemaligen Arbeitnehmer des Betriebes voraussichtlich erforderlichen Beträge mit entsprechenden Angaben über deren Errechnung;
 - 2. einen Vorschlag über die Höhe der Umlage;
 - 3. Vorschläge über die Regelung der vertretungsweisen Verwaltung des Betriebsratsfonds (§ 10) und über die Art und Weise der Auflösung des Betriebsratsfonds, insbesondere die Verwendung seiner Mittel (§ 12 Abs. 1).
-(4) Der Vorsitzende der Betriebs(Gruppen)versammlung hat den Beschluß auf Einhebung einer Betriebsratsumlage dem Betriebsinhaber und der zuständigen Kammer für Arbeiter und Angestellte (Arbeiterkammer) unverzüglich schriftlich bekanntzugeben sowie durch Anschlag im Betrieb kundzumachen.
+(4) Der Vorsitzende der Betriebs(Gruppen)versammlung hat den Beschluss auf Einhebung einer Betriebsratsumlage dem Betriebsinhaber und der zuständigen Kammer für Arbeiter und Angestellte (Arbeiterkammer) unverzüglich schriftlich bekannt zu geben sowie durch Anschlag oder durch eine sonstige geeignete schriftliche oder elektronische Mitteilung im Betrieb kundzumachen.
 (5) Abs. 1, 2 und 4 gelten sinngemäß für die Änderung der Höhe der Betriebsumlage.
 
 ## § 2
@@ -67,7 +67,7 @@ language_status: "official"
 (3) Werden Mängel wahrgenommen, so sind unverzüglich geeignete Maßnahmen zu ihrer Beseitigung zu treffen. Erforderlichenfalls hat der Vorsitzende des Betriebsrates dem Kassaverwalter aufzutragen, sich bis zu einer Beschlußfassung durch den Betriebsrat der Fortführung der Geschäfte zu enthalten, die in der Verwahrung des Kassaverwalters befindlichen Barmittel an sich zu nehmen und den Betriebsrat, die Rechnungsprüfer (§ 21) sowie die zuständige Arbeiterkammer unverzüglich davon in Kenntnis zu setzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12097424","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+<!-- {"label":"§ 8","id":"NOR40138936","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 § 8. (1) Spätestens vierzehn Tage vor Ablauf seiner Tätigkeitsdauer, bei deren vorzeitiger Beendigung binnen einer Woche, hat der Betriebsrat bzw. haben die ehemaligen Mitglieder des Betriebsrates über die Verwaltung des Betriebsratsfonds schriftlich Rechnung zu legen. Eingänge und Ausgaben sind gesondert auszuweisen.
 (2) Bei den Eingängen sind gesondert auszuweisen:
@@ -79,7 +79,7 @@ language_status: "official"
 - 3. die Beträge, die zur Errichtung und Erhaltung von Wohlfahrtseinrichtungen sowie zur Durchführung von Wohlfahrtsmaßnahmen zugunsten der Arbeitnehmerschaft aufgewendet wurden.
 (4) Die Betriebsratsmitglieder haben die Barauslagen (Abs. 3 Z 1) binnen drei Monaten mit dem Betriebsratsfonds zu verrechnen.
 (5) Der Rechenschaftsbericht und der Gebarungsausweis sind vom Betriebsratsvorsitzenden und dem Kassaverwalter zu unterfertigen und von den Rechnungsprüfern gegenzuzeichnen.
-(6) Der Rechenschaftsbericht und der Gebarungsausweis sind zum Gegenstand eines Berichtes in der nächsten Betriebs(Gruppen)versammlung zu machen sowie zur Einsicht für alle Arbeitnehmer des Betriebes aufzulegen; Zeit und Ort der Einsichtnahme sind durch Anschlag bekanntzumachen.
+(6) Der Rechenschaftsbericht und der Gebarungsausweis sind zum Gegenstand eines Berichtes in der nächsten Betriebs(Gruppen)versammlung zu machen sowie zur Einsicht für alle Arbeitnehmer des Betriebes aufzulegen; Zeit und Ort der Einsichtnahme sind durch Anschlag oder durch eine sonstige geeignete schriftliche oder elektronische Mitteilung im Betrieb bekannt zu machen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12097425","since":"1974-08-17"} -->
@@ -87,15 +87,15 @@ language_status: "official"
 § 9. Bei Beendigung seiner Tätigkeitsdauer hat der Betriebsrat die vorhandenen Mittel sowie die Kassabücher, die Belege und sonstigen Aufzeichnungen und Urkunden dem nachfolgenden Betriebsrat zu übergeben. Darüber ist eine Niederschrift anzufertigen, die der nachfolgende Betriebsrat bis zur Beendigung seiner Tätigkeitsdauer zu verwahren hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12097426","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+<!-- {"label":"§ 10","id":"NOR40138937","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Vertretungsweise Verwaltung**
 § 10. (1) In der Versammlung, in der die Einhebung einer Betriebsratsumlage beschlossen wurde (§ 1), hat die Betriebs(Gruppen)versammlung auch eine Regelung über die Verwaltung und Vertretung des Betriebsratsfonds bei zeitweiligem Fehlen eines ordentlichen Verwaltungs(Vertretungs)organs (§ 4) zu beschließen. Dieser Beschluß hat die notwendige Verwaltungstätigkeit zu umschreiben, die Höchstdauer der vertretungsweisen Verwaltung und die dafür vorgesehene Person (Personenmehrheit) zu bestimmen sowie eine Regelung zu enthalten, wie die Verständigung der für die vertretungsweise Verwaltung vorgesehenen Person (Personenmehrheit) im Einzelfall zu erfolgen hat.
 (2) Die vertretungsweise Verwaltung (Vertretung) des Betriebsratsfonds kann stimmberechtigten Arbeitnehmern (§ 49 Abs. 1 ArbVG) sowie anderen eigenberechtigten Personen (Personenmehrheiten), die in keinem Geschäfts- oder Rechtsverhältnis zum Betriebsratsfonds stehen, mit deren Zustimmung übertragen werden.
-(3) Der Vorsitzende der Betriebs(Gruppen)versammlung hat den gemäß Abs. 1 gefaßten Beschluß den Rechnungsprüfern, dem Betriebsinhaber, der für die Vertretung vorgesehenen Person (Personenmehrheit) sowie der zuständigen Arbeiterkammer schriftlich bekanntzugeben und im Betrieb durch Anschlag kundzumachen.
+(3) Der Vorsitzende der Betriebs(Gruppen)versammlung hat den gemäß Abs. 1 gefassten Beschluss den Rechnungsprüfern, dem Betriebsinhaber, der für die Vertretung vorgesehenen Person (Personenmehrheit) sowie der zuständigen Arbeiterkammer schriftlich bekannt zu geben und im Betrieb durch Anschlag oder durch eine sonstige geeignete schriftliche oder elektronische Mitteilung kundzumachen.
 (4) Wurde kein Beschluß nach Abs. 1 gefaßt, so obliegt die vertretungsweise Verwaltung des Betriebsratsfonds für die Dauer der Funktionsunfähigkeit des Betriebsrates, längstens aber für ein Jahr, dem an Lebensjahren ältesten Rechnungsprüfer. Bestehen keine funktionsfähigen Rechnungsprüfer, so hat die zuständige Arbeiterkammer den Betriebsratsfonds vertretungsweise zu verwalten. In diesem Fall kann jeder Arbeitnehmer des Betriebes die zuständige Arbeiterkammer vom Fehlen eines ordentlichen Verwaltungs- und Vertretungsorgans verständigen. Die vertretungsweise Verwaltung hat sich auf die Besorgung laufender Angelegenheiten, das ist insbesondere die Gebarung von bestehenden Wohlfahrtseinrichtungen, zu beschränken.
 (4a) Der zur vertretungsweisen Verwaltung nach Abs. 4 berufene Rechnungsprüfer oder die Arbeiterkammer kann eine Betriebs(Gruppen)versammlung einberufen, die durch Beschluß eine andere Person (Personenmehrheit) mit der vertretungsweisen Verwaltung für die Dauer der Funktionsunfähigkeit des Betriebsrates, längstens aber für ein Jahr, beauftragen kann. Im übrigen gilt Abs. 4 letzter Satz.
-(5) Die gemäß Abs. 1 oder 4a mit der vertretungsweisen Verwaltung Betrauten haben die zuständige Arbeiterkammer, den Betriebsinhaber sowie - außer in den Fällen des Abs. 4 - die Rechnungsprüfer unverzüglich schriftlich von der Aufnahme oder Beendigung ihrer Tätigkeit in Kenntnis zu setzen. Sie haben bei Aufnahme der Tätigkeit eine Zwischenrechnung vorzunehmen. §§ 8 und 9 gelten sinngemäß.
+(5) Die gemäß Abs. 1 oder 4a mit der vertretungsweisen Verwaltung Betrauten haben die zuständige Arbeiterkammer, den Betriebsinhaber sowie – außer in den Fällen des Abs. 4 – die Rechnungsprüfer unverzüglich schriftlich von der Aufnahme oder Beendigung ihrer Tätigkeit in Kenntnis zu setzen. Sie haben bei Aufnahme der Tätigkeit eine Zwischenrechnung vorzunehmen. §§ 8 und 9 gelten sinngemäß.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR12097427","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
@@ -117,17 +117,17 @@ language_status: "official"
 § 11. Wird der Betrieb dauernd eingestellt oder ist die durch Gesetz oder durch Beschluß der Betriebs(Gruppen)versammlung vorgesehene Höchstdauer der vertretungsweisen Verwaltung (§ 10 Abs. 1, 4 und 4a) abgelaufen, so ist der Betriebsratsfonds aufzulösen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12097429","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+<!-- {"label":"§ 12","id":"NOR40138938","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Art und Weise der Auflösung**
 § 12. (1) Die Betriebs(Gruppen)versammlung hat in der Versammlung, in der die Einhebung einer Betriebsratsumlage beschlossen wird (§ 1), auch eine nähere Regelung über die Art und Weise der Auflösung des Betriebsratsfonds und die Verwendung seiner Mittel für den Fall der dauernden Betriebseinstellung zu beschließen. Später gefaßte Beschlüsse sind nur gültig, wenn sie mindestens ein Jahr vor der dauernden Betriebseinstellung gefaßt wurden oder in angemessener Weise bei der Verwendung des Fondsvermögens auch jene Arbeitnehmer berücksichtigen, die innerhalb des letzten Jahres vor der Betriebseinstellung ausgeschieden sind.
-(2) Der Vorsitzende der Betriebs(Gruppen)versammlung hat jeden Beschluß über die Art und Weise der Auflösung des Betriebsratsfonds und die Verwendung seiner Mittel der zuständigen Arbeiterkammer unverzüglich schriftlich bekanntzugeben und durch Anschlag im Betrieb kundzumachen.
+(2) Der Vorsitzende der Betriebs(Gruppen)versammlung hat jeden Beschluss über die Art und Weise der Auflösung des Betriebsratsfonds und die Verwendung seiner Mittel der zuständigen Arbeiterkammer unverzüglich schriftlich bekannt zu geben und durch Anschlag oder durch eine sonstige geeignete schriftliche oder elektronische Mitteilung im Betrieb kundzumachen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12097430","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+<!-- {"label":"§ 13","id":"NOR40138939","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Durchführung der Auflösung**
-§ 13. (1) Wird der Betrieb dauernd eingestellt, so obliegt die Durchführung der Auflösung des Betriebsratsfonds bis zur Beendigung seiner Tätigkeitsdauer dem Betriebsrat. Der Betriebsrat hat die bevorstehende Auflösung dem Betriebsinhaber, den Rechnungsprüfern sowie der zuständigen Arbeiterkammer schriftlich bekanntzugeben und durch Anschlag im Betrieb kundzumachen.
+§ 13. (1) Wird der Betrieb dauernd eingestellt, so obliegt die Durchführung der Auflösung des Betriebsratsfonds bis zur Beendigung seiner Tätigkeitsdauer dem Betriebsrat. Der Betriebsrat hat die bevorstehende Auflösung dem Betriebsinhaber, den Rechnungsprüfern sowie der zuständigen Arbeiterkammer schriftlich bekannt zu geben und durch Anschlag oder durch eine sonstige geeignete schriftliche oder elektronische Mitteilung im Betrieb kundzumachen.
 (2) Der Betriebsrat hat unverzüglich einen Rechenschaftsbericht und einen Gebarungsausweis zu erstellen; § 8 gilt sinngemäß. Ist im Zeitpunkt der Beendigung der Tätigkeitsdauer des Betriebsrates die Auflösung des Betriebsratsfonds noch nicht abgeschlossen, so hat der ehemalige Betriebsratsvorsitzende gemeinsam mit den ehemaligen Rechnungsprüfern den Betriebsratsfonds aufzulösen. Nach Durchführung der Auflösung sind sämtliche Unterlagen, die den aufgelösten Betriebsratsfonds betreffen, der zuständigen Arbeiterkammer zu übermitteln.
 (3) Wird der Betriebsratsfonds infolge Ablaufs der Höchstdauer der vertretungsweisen Verwaltung (§ 10 Abs. 1, 4 und 4a) aufgelöst, so hat die zuständige Arbeiterkammer die Auflösung durchzuführen.
 
@@ -215,10 +215,10 @@ language_status: "official"
 (3) Wurden keine Wahlvorschläge eingebracht, so können Stimmen gültig für jeden in der Betriebs(Gruppen)versammlung stimmberechtigten Arbeitnehmer, der nicht Mitglied (Ersatzmitglied) des Betriebsrates ist (Wahlwerber), abgegeben werden. Für jeden Rechnungsprüfer (Stellvertreter) ist ein gesonderter Wahlgang durchzuführen. Als gewählt gilt jeweils jener Wahlwerber, der die Mehrheit der abgegebenen Stimmen erhalten hat. Im übrigen gilt Abs. 2 sinngemäß.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12097443","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+<!-- {"label":"§ 25","id":"NOR40138940","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 § 25. (1) Unmittelbar nach der Feststellung des Wahlergebnisses hat der Vorsitzende der Betriebs(Gruppen)versammlung die Gewählten von ihrer Wahl zu verständigen. Erklärt ein Gewählter nicht binnen drei Tagen, daß er die Wahl ablehnt, so gilt sie als angenommen.
-(2) Der Vorsitzende hat das Ergebnis der Wahl im Betrieb durch Anschlag an der Ankündigungstafel des Betriebsrates kundzumachen und dem Betriebsinhaber, den zuständigen freiwilligen Berufsvereinigungen der Arbeitnehmer sowie der zuständigen Arbeiterkammer schriftlich mitzuteilen.
+(2) Der Vorsitzende hat das Ergebnis der Wahl im Betrieb durch Anschlag an der Ankündigungstafel des Betriebsrates oder durch eine sonstige geeignete schriftliche oder elektronische Mitteilung kundzumachen und dem Betriebsinhaber, den zuständigen freiwilligen Berufsvereinigungen der Arbeitnehmer sowie der zuständigen Arbeiterkammer schriftlich mitzuteilen.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12097444","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
@@ -243,12 +243,12 @@ language_status: "official"
 § 26. Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert vier Jahre. Sie beginnt mit der Feststellung des Wahlergebnisses oder mit Ablauf der Tätigkeitsdauer der früheren Rechnungsprüfer (Stellvertreter), wenn die Wahl vor diesem Zeitpunkt erfolgte. Die Wiederwahl ist zulässig.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12097446","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+<!-- {"label":"§ 27","id":"NOR40138941","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Vorzeitige Beendigung der Tätigkeitsdauer**
 § 27. (1) Vor Ablauf des im § 26 bezeichneten Zeitraumes endet die Tätigkeitsdauer der Rechnungsprüfer (Stellvertreter)
 - 1. wenn die Betriebs(Gruppen)versammlung die Enthebung der Rechnungsprüfer (Stellvertreter) beschließt (§ 28);
-- 2. bei Auflösung, Verschmelzung, Trennung, Aufteilung und Zusammenlegung des Betriebsratsfonds ;
+- 2. bei Auflösung, Verschmelzung, Trennung, Aufteilung und Zusammenlegung des Betriebsratsfonds;
 - 3. wenn das Gericht die Wahl der Rechnungsprüfer für ungültig erklärt;
 - 4. wenn die Rechnungsprüfer (Stellvertreter) funktionsunfähig werden.
 (2) Erfolgt eine Wahl nach § 25a vor dem Ablauf des in § 26 bezeichneten Zeitraumes, so endet die Tätigkeitsdauer der Rechnungsprüfer (Stellvertreter) mit der Feststellung des Ergebnisses dieser Wahl.
@@ -256,7 +256,7 @@ language_status: "official"
 - 1. der Rechnungsprüfer (Stellvertreter) die Funktion zurücklegt;
 - 2. der Rechnungsprüfer (Stellvertreter) zum Mitglied (Ersatzmitglied) des Betriebsrates gewählt wird;
 - 3. der Rechnungsprüfer (Stellvertreter) aus dem Betrieb ausscheidet.
-(4) Der Betriebsrat hat die vorzeitige Beendigung der Tätigkeitsdauer durch Anschlag im Betrieb kundzumachen und dem Betriebsinhaber, den zuständigen freiwilligen Berufsvereinigungen der Arbeitnehmer sowie der zuständigen Arbeiterkammer schriftlich mitzuteilen.
+(4) Der Betriebsrat hat die vorzeitige Beendigung der Tätigkeitsdauer durch Anschlag oder durch eine sonstige geeignete schriftliche oder elektronische Mitteilung im Betrieb kundzumachen und dem Betriebsinhaber, den zuständigen freiwilligen Berufsvereinigungen der Arbeitnehmer sowie der zuständigen Arbeiterkammer schriftlich mitzuteilen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12097447","since":"1974-08-17"} -->
