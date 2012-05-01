@@ -3444,9 +3444,9 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40136905","since":"2012-03-28","amended_by":"BGBl. I Nr. 20/2012"} -->
+<!-- {"label":"§ 98","id":"NOR40137586","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
-§ 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
+§ 98. (1) Wer Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstituts oder, bei einem Kreditinstitute-Verbund im Falle der Z 1, 2, 4b, 7, 7a, 8 und 11 als Verantwortlicher (§ 9 VStG) der Zentralorganisation
 - 1. die schriftliche Anzeige nach § 10 Abs. 5 über Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 an die FMA unterläßt;
 - 2. die Anzeige der Tätigkeiten nach den Nummern 1 bis 14 des Anhangs I zur Richtlinie 2006/48/EG gemäß § 10 Abs. 6 an die FMA unterlässt;
@@ -3463,7 +3463,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 - 9. seiner Großkreditmeldepflicht gemäß § 75 nicht nachkommt,
 - 10. unzulässige Werbung mit der Zugehörigkeit zu einem Einlagensicherungs- oder Anlegerentschädigungssystem betreibt (§ 93 Abs. 11),
 - 11. die in den §§ 21a Abs. 3 Z 1 und 2, 21c Abs. 3 Z 1 und 2, 21d Abs. 3 Z 1 und 2, 21e Abs. 4 Z 1 und 2, 21f Abs. 7 Z 1 und 2, 22o Abs. 4, 22q Abs. 3, und 73 Abs. 4 und 4a vorgesehenen Anzeigepflichten oder die in § 44 Abs. 1 bis 6 vorgesehenen Vorlage- und Übermittlungspflichten verletzt;
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. den für eine Spareinlage geltenden Jahreszinssatz nicht gemäß § 32 Abs. 6 in der Sparurkunde an auffälliger Stelle ersichtlich macht;
 - 2. Änderungen des Jahreszinssatzes nicht unter Angabe des Tages, von dem an sie gelten, gemäß § 32 Abs. 6 bei der nächsten Vorlage der Sparurkunde in dieser vermerkt;
@@ -3478,12 +3478,12 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 11. (Anm.: aufgehoben durch BGBl. I Nr. 28/2010)
 - 11a. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 12. die Sorgfaltspflichten des § 36 verletzt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 000 Euro zu bestrafen.
-(4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 50 000 Euro zu bestrafen.
-(5) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, die Pflichten der §§ 40, 40a, 40b, 40d und 41 Abs. 1 bis 4 verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 75 000 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
+(4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
+(5) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, die Pflichten der §§ 40, 40a, 40b, 40d und 41 Abs. 1 bis 4 verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40136906","since":"2012-03-28","amended_by":"BGBl. I Nr. 20/2012"} -->
+<!-- {"label":"§ 99","id":"NOR40137587","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 § 99. (1) Wer
 - 1. es als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes unterläßt, der FMA die Angaben gemäß § 12 Abs. 3 oder die Anzeige gemäß § 12 Abs. 5 zu übermitteln;
@@ -3507,8 +3507,8 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 17. entgegen unmittelbar anzuwendenden EU-Rechtsvorschriften Verfügungen über Konten durchführt oder sonst Finanzdienstleistungen erbringt, ohne dass die Handlung eine Verwaltungsübertretung nach dem Devisengesetz darstellt;
 - 18. entgegen § 31 Abs. 5 Sparurkunden, für die noch keine Identitätsfeststellung gemäß § 40 Abs. 1 erfolgt ist, rechtsgeschäftlich überträgt oder erwirbt;
 - 19. entgegen den Art. 5 bis 14 der Verordnung (EG) Nr. 1781/2006 über die Übermittlung von Angaben zum Auftraggeber bei Geldtransfers die Sammlung, Aufbewahrung, Überprüfung oder Weiterleitung der erforderlichen Angaben unterlässt oder Geldtransfers vornimmt oder entgegennimmt oder Aufbewahrungspflichten oder Mitteilungspflichten verletzt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 30 000 Euro, im Falle der Z 10 jedoch mit bis zu 50 000 Euro, zu bestrafen.
-(2) Wer als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes die Pflichten der §§ 40, 40a, 40b, 40d und 41 Abs. 1 bis 4 verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 75 000 Euro zu bestrafen.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro, im Falle der Z 10 jedoch mit bis zu 100 000 Euro, zu bestrafen.
+(2) Wer als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes die Pflichten der §§ 40, 40a, 40b, 40d und 41 Abs. 1 bis 4 verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
 
 ## § 99a
 <!-- {"label":"§ 99a","id":"NOR40020703","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
