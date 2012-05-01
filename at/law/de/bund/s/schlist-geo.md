@@ -19,10 +19,10 @@ language_status: "official"
 § 1. Eine Schlichtungsstelle gemäß § 144 ArbVG ist für einen Streitfall auf Antrag eines der Streitteile zu errichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12102691","since":"1987-09-16"} -->
+<!-- {"label":"§ 2","id":"NOR40139065","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 § 2. (1) Die Schlichtungsstelle ist am Sitz des mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshofes (§ 3 ASGG), in dessen Sprengel der Betrieb liegt, zu errichten.
-(2) Bei Streitigkeiten über den Abschluß, die Änderung oder die Aufhebung einer Betriebsvereinbarung, deren Geltungsbereich Betriebe umfaßt, die in zwei oder mehreren Sprengeln liegen, ist für die Errichtung der Schlichtungsstelle der Sitz des Unternehmens, dem die Betriebe angehören, maßgebend. Der Sitz des Unternehmens bestimmt sich nach der Eintragung im Handelsregister; liegt eine solche nicht vor, so ist der Ort, an dem die Verwaltung des Unternehmens geführt wird, maßgebend.
+(2) Bei Streitigkeiten über den Abschluß, die Änderung oder die Aufhebung einer Betriebsvereinbarung, deren Geltungsbereich Betriebe umfaßt, die in zwei oder mehreren Sprengeln liegen, ist für die Errichtung der Schlichtungsstelle der Sitz des Unternehmens, dem die Betriebe angehören, maßgebend. Der Sitz des Unternehmens bestimmt sich nach der Eintragung im Firmenbuch; liegt eine solche nicht vor, so ist der Ort, an dem die Verwaltung des Unternehmens geführt wird, maßgebend.
 (3) Durch Vereinbarung der Streitteile kann die Schlichtungsstelle am Sitz eines anderen mit Arbeits- und Sozialrechtssachen in erster Instanz befaßten Gerichtshofes errichtet werden. Liegt eine solche Vereinbarung nicht bereits bei der Antragstellung (§ 3) vor, so ist sie spätestens mit dem Antrag auf Bestellung des Vorsitzenden der Schlichtungsstelle dem Präsidenten des nach Abs. 1 oder 2 in Betracht kommenden Gerichtshofes vorzulegen. Dieser hat den Antrag auf Entscheidung der Streitigkeit durch die Schlichtungsstelle unverzüglich dem Präsidenten des Gerichtshofes, an dessen Sitz nach der vorgelegten Vereinbarung die Schlichtungsstelle errichtet werden soll, weiterzuleiten.
 
 ## § 3
@@ -43,37 +43,37 @@ language_status: "official"
 (2) Liegt kein gemeinsamer Antrag der Streitteile vor, so hat der Präsident des Gerichtshofes, an dessen Sitz die Schlichtungsstelle zu errichten ist, unbeschadet der Verständigungspflicht des Antragstellers nach § 3 Abs. 1, den anderen Streitteil vom Antrag in Kenntnis zu setzen. Gleichzeitig ist jedem der Streitteile eine Ausfertigung der für die jeweilige Gruppe (Arbeitgeber oder Arbeitnehmer) vom Bundesminister für Arbeit und Soziales erstellten und beim Gerichtshof aufliegenden Beisitzerliste (§ 145 ArbVG) mit der Aufforderung zur fristgerechten Nominierung der Beisitzer (§ 5 Abs. 4) zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12102694","since":"1987-09-16"} -->
+<!-- {"label":"§ 5","id":"NOR40139066","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
-Zusammensetzung der Schlichtungsstelle und Bestellung der Mitglieder
+**Zusammensetzung der Schlichtungsstelle und Bestellung der Mitglieder**
 § 5. (1) Die Schlichtungsstelle besteht aus einem Vorsitzenden und vier Beisitzern.
-(2) Liegt ein einvernehmlicher Antrag der Streitteile hinsichtlich der Person des Vorsitzenden vor, so ist diese vom Präsidenten des Gerichtshofes zum Vorsitzenden der Schlichtungsstelle zu bestellen, sofern sie das 24. Lebensjahr vollendet hat, die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllt und zur Übernahme des Amtes bereit ist.
-(3) Kommt eine Einigung der Streitteile auf die Person des Vorsitzenden innerhalb von zwei Wochen ab Antragstellung (§ 3) nicht zustande, so ist der Vorsitzende auf Antrag eines der Streitteile vom Präsidenten des Gerichtshofes zu bestellen. Diese Bestellung hat aus dem Kreis der Berufsrichter, die bei dem Gerichtshof mit Arbeits- und Sozialrechtssachen befaßt sind, zu erfolgen und bedarf der Zustimmung des zu Bestellenden.
+(2) Liegt ein einvernehmlicher Antrag der Streitteile hinsichtlich der Person des Vorsitzenden vor, so ist diese vom Präsidenten des Gerichtshofes zum Vorsitzenden zu bestellen, sofern sie dem Kreis der Berufsrichter angehört, die bei dem Gerichtshof mit Arbeits- und Sozialrechtssachen befasst sind, und zur Übernahme des Amtes bereit ist.
+(3) Kommt eine Einigung der Streitteile auf die Person des Vorsitzenden innerhalb von zwei Wochen ab Antragstellung (§ 3) nicht zustande, so ist der Vorsitzende auf Antrag eines der Streitteile vom Präsidenten des Gerichtshofes aus dem Kreis der Berufsrichter, die bei dem Gerichtshof mit Arbeits- und Sozialrechtssachen befasst sind, zu bestellen. Die Bestellung bedarf der Zustimmung des zu Bestellenden.
 (4) Jeder der Streitteile hat dem Präsidenten des Gerichtshofes schriftlich zwei Beisitzer namhaft zu machen. Einer der beiden Beisitzer ist der für die betreffende Gruppe (Arbeitgeber oder Arbeitnehmer) vom Bundesminister für Arbeit und Soziales erstellten und vom Präsidenten des Gerichtshofes den Streitteilen übermittelten Beisitzerliste zu entnehmen. Der zweite Beisitzer soll aus dem Kreis der im Betrieb bzw. Unternehmen Beschäftigten namhaft gemacht werden; er muß eingenberechtigt sein und die österreichische Staatsbürgerschaft besitzen. Hat einer der beiden Streitteile binnen zwei Wochen ab Antragstellung die Nominierung der Beisitzer nicht oder nicht vollständig vorgenommen, so hat der Präsident des Gerichtshofes die noch fehlenden Beisitzer aus der Liste der Beisitzer jener Gruppe (Arbeitgeber oder Arbeitnehmer), welcher der Säumige angehört, zu bestellen.
 (5) Mit der Nominierung haben die Streitteile eine Erklärung des Nominierten über dessen Zustimmung zur Bestellung vorzulegen, sofern dieser nicht aus einer Beisitzerliste namhaft gemacht wird. Fehlt diese Zustimmungserklärung, so ist dem betreffenden Streitteil die Behebung dieses Mangels binnen einer angemessenen Frist aufzutragen, nach deren fruchtlosem Ablauf die Nominierung nicht mehr zu berücksichtigen ist.
 (6) Der Präsident des Gerichtshofes hat den Vorsitzenden der Schlichtungsstelle sowie die Beisitzer unverzüglich mit Bescheid zu bestellen. Die Bestellung des Vorsitzenden und der Beisitzer ist jedem Streitteil bekanntzugeben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12102695","since":"1987-09-16"} -->
+<!-- {"label":"§ 6","id":"NOR40139067","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Angelobung**
-§ 6. Der Präsident des Gerichtshofes hat dem Vorsitzenden der Schlichtungsstelle, sofern er nicht dem Kreise der Berufsrichter angehört, und den Beisitzern vor Antritt ihres Amtes durch Handschlag das Gelöbnis gewissenhafter Ausübung ihres Amtes und der Amtsverschwiegenheit abzunehmen. Die Tatsache der Angelobung ist in einer Niederschrift festzuhalten.
+§ 6. Der Präsident des Gerichtshofes hat den Beisitzern vor Antritt ihres Amtes durch Handschlag das Gelöbnis gewissenhafter Ausübung ihres Amtes und der Amtsverschwiegenheit abzunehmen. Die Tatsache der Angelobung ist in einer Niederschrift festzuhalten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12102696","since":"1987-09-16"} -->
+<!-- {"label":"§ 7","id":"NOR40139068","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Befangenheit**
-§ 7. (1) Der Vorsitzende der Schlichtungsstelle sowie Beisitzer, die von den Streitteilen aus einer Beisitzerliste namhaft gemacht worden sind oder in Ermangelung eines Nominierungsvorschlages vom Präsidenten des Gerichtshofes aus einer Beisitzerliste bestellt worden sind, haben sich der Ausübung ihres Amtes zu enthalten, wenn Gründe der im § 7 AVG 1950 angeführten Art vorliegen.
+§ 7. (1) Der Vorsitzende der Schlichtungsstelle sowie Beisitzer, die von den Streitteilen aus einer Beisitzerliste namhaft gemacht worden sind oder in Ermangelung eines Nominierungsvorschlages vom Präsidenten des Gerichtshofes aus einer Beisitzerliste bestellt worden sind, haben sich der Ausübung ihres Amtes zu enthalten, wenn Gründe der im § 7 AVG angeführten Art vorliegen.
 (2) Die in Abs. 1 angeführten Mitglieder der Schlichtungsstelle haben ihre Befangenheit dem Präsidenten des Gerichtshofes unverzüglich bekanntzugeben; dieser hat sie mit Bescheid ihres Amtes zu entheben. Beisitzer haben außerdem den Vorsitzenden der Schlichtungsstelle von ihrer Befangenheit in Kenntnis zu setzen.
 (3) Der Präsident des Gerichtshofes hat im Falle der Amtsenthebung des Vorsitzenden oder eines Beisitzers wegen Befangenheit unverzüglich eine Ersatzbestellung vorzunehmen. Wurde der befangene Beisitzer von einem Streitteil namhaft gemacht, so hat der Präsident des Gerichtshofes zuvor diesen Streitteil aufzufordern, binnen acht Tagen nach Zustellung der Aufforderung eine Ersatznominierung vorzunehmen; § 5 Abs. 4 ist sinngemäß anzuwenden.
 (4) Der Präsident des Gerichtshofes hat den Streitteilen sowie dem Vorsitzenden der Schlichtungsstelle die Ersatzbestellung unverzüglich bekanntzugeben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12102697","since":"1987-09-16"} -->
+<!-- {"label":"§ 8","id":"NOR40139069","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Verfahren**
 § 8. (1) Die Schlichtungsstelle hat in einer mündlichen Verhandlung zwischen den Streitteilen zu vermitteln, Vorschläge zur Beilegung der Streitigkeit zu erstatten und auf eine Vereinbarung der Streitteile hinzuwirken. Kommt zwischen den Streitteilen keine Vereinbarung zustande und wird der Antrag nicht zurückgezogen, so hat die Schlichtungsstelle eine Entscheidung zu fällen. Vor der Beschlußfassung über die Entscheidung ist den Streitteilen Gelegenheit zu geben, Regelungsvorschläge zu erstatten.
-(2) Der Vorsitzende der Schlichtungsstelle beruft die Verhandlung ein, führt den Vorsitz und leitet das Verfahren. Die Mitglieder der Schlichtungsstelle sind zur Verhandlung rechtzeitig und schriftlich zu laden. Der Verhandlungsort ist nach den Bestimmungen des § 40 Abs. 1 AVG 1950 festzulegen; auf einvernehmlichen Antrag der Streitteile hat die Verhandlung im Betrieb stattzufinden.
+(2) Der Vorsitzende der Schlichtungsstelle beruft die Verhandlung ein, führt den Vorsitz und leitet das Verfahren. Die Mitglieder der Schlichtungsstelle sind zur Verhandlung rechtzeitig und schriftlich zu laden. Der Verhandlungsort ist nach den Bestimmungen des § 40 Abs. 1 AVG festzulegen; auf einvernehmlichen Antrag der Streitteile hat die Verhandlung im Betrieb stattzufinden.
 (3) Die Verhandlung ist nicht öffentlich. Der Verhandlung können Sachverständige und Auskunftspersonen sowie rechtskundige Bedienstete aus dem Personalstand des Bundesministeriums für Arbeit und Soziales beigezogen werden.
 
 ## § 9
@@ -103,16 +103,16 @@ Zusammensetzung der Schlichtungsstelle und Bestellung der Mitglieder
 (3) Den Streitteilen sind schriftliche Ausfertigungen der Entscheidung der Schlichtungsstelle auszufolgen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12102701","since":"1987-09-16"} -->
+<!-- {"label":"§ 12","id":"NOR40139070","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
-**Anwendung des AVG 1950**
-§ 12. Auf das Verfahren vor der Schlichtungsstelle ist im übrigen, soweit im ArbVG nicht anderes bestimmt wird, das AVG 1950 anzuwenden.
+**Anwendung des AVG**
+§ 12. Auf das Verfahren vor der Schlichtungsstelle ist im Übrigen, soweit im ArbVG nicht anderes bestimmt wird, das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12102702","since":"1987-09-16"} -->
+<!-- {"label":"§ 13","id":"NOR40139071","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
 
 **Gebührenfreiheit**
-§ 13. Die im Verfahren vor den Schlichtungsstellen erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit. Barauslagen gemäß § 76 Abs. 1 AVG 1950 sind von Amts wegen zu tragen.
+§ 13. Die im Verfahren vor den Schlichtungsstellen erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit. Barauslagen gemäß § 76 Abs. 1 AVG sind von Amts wegen zu tragen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12102703","since":"1987-09-16"} -->
