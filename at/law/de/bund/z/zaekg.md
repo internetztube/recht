@@ -78,13 +78,16 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 zu übermitteln. Die Weitergabe von Daten durch Empfänger gemäß Z 1 und 2 ist nicht zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40097449","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40135634","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Amtshilfe**
 § 7. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind gegenüber den Organen des Bundes, der Länder und der Gemeinden im Rahmen ihres gesetzmäßigen Wirkungsbereichs zur Hilfeleistung verpflichtet.
 (2) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereichs der Österreichischen Zahnärztekammer und den Landeszahnärztekammern auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen.
 (3) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den Behörden, gesetzlichen beruflichen Vertretungen, den Trägern der Sozialversicherung, den gesetzlich eingerichteten Patientenanwaltschaften sowie der Volksanwaltschaft auf Verlangen die zur Erfüllung derer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen.
-(4) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaaten) und der Schweizerischen Eidgenossenschaft die zur Anwendung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20.12.2006 S. 141, erforderlichen Auskünfte gemäß Abs. 5 zu erteilen.
+(4) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den zuständigen Behörden der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaaten) und der Schweizerischen Eidgenossenschaft die zur Anwendung
+- 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie
+- 2. (Anm.: Tritt mit 25.10.2013 in Kraft.)
+erforderlichen Auskünfte gemäß Abs. 5, insbesondere im Wege des Binnenmarktinformationssystems (IMI), zu erteilen.
 (5) Die Auskunftspflicht gemäß Abs. 4 umfasst Informationen betreffend Angehörige des zahnärztlichen Berufs,
 - 1. die in Österreich in die Zahnärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des zahnärztlichen Berufs auswirken könnten, und
 - 2. die in Österreich den zahnärztlichen Beruf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend zahnärztliche Dienstleistungen erbringen wollen, über die Rechtmäßigkeit der Ausübung des zahnärztlichen Berufs des/der Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen disziplinarrechtlichen oder strafrechtlichen Sanktionen vorliegen.
@@ -222,12 +225,13 @@ in die Zahnärzteliste eintragen lassen.
 - 2. für die Wahrung des Berufs- und Standesansehens und der Berufs- und Standespflichten des zahnärztlichen Berufs zu sorgen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40071851","since":"2006-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40135635","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Eigener Wirkungsbereich**
 § 19. (1) Im eigenen Wirkungsbereich hat die Österreichische Zahnärztekammer insbesondere folgende Aufgaben wahrzunehmen:
 - 1. Abschluss und Auflösung von Verträgen zur Regelung der Beziehungen der Angehörigen des zahnärztlichen Berufs zu den Trägern der Sozialversicherung (Verbänden), der Fürsorge und der Krankenfürsorge;
 - 2. Abschluss von Kollektivverträgen als gesetzliche Interessenvertretung auf Arbeitgeberseite;
+- 2a. Abschluss von verbindlichen Rahmenbedingungen für Berufshaftpflichtversicherungen gemäß § 26c Zahnärztegesetz (ZÄG), BGBl. I Nr. 126/2005;
 - 3. Errichtung, Beteiligung bzw. Beauftragung einer Einrichtung für zahnärztliche Qualitätssicherung und Mitwirkung bei der Kontrolle von Qualitätssicherungsmaßnahmen;
 - 4. Verleihung von Fort- und Weiterbildungsdiplomen an Berufsangehörige und Anerkennung von im Inland oder Ausland absolvierten fachlichen Fort- und Weiterbildungen;
 - 5. Durchführung von Aus- und Fortbildungen für zahnärztliches Hilfspersonal;
@@ -475,7 +479,7 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 (4) Die Österreichische Zahnärztekammer hat die Übertragung der in Abs. 2 und 3 genannten Aufgaben an die Landeszahnärztekammern festzulegen und kann weitere Aufgaben im Sinne des Abs. 1 an die Landeszahnärztekammern übertragen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40071868","since":"2006-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40135637","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **2. Abschnitt**
 **Organe der Landeszahnärztekammer**
@@ -483,12 +487,12 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 § 36. Organe der Landeszahnärztekammer sind:
 - 1. der Landesausschuss,
 - 2. der Landesvorstand,
-- 3. der/die Präsident/Präsidentin und der/die Vizepräsident/Vizepräsidentin,
+- 3. der/die Präsident/Präsidentin und der/die Vizepräsident/Vizepräsidentin bzw. die Vizepräsidenten/Vizepräsidentinnen,
 - 4. der/die Landesfinanzreferent/Landesfinanzreferentin,
 - 5. die Landesrechnungsprüfer/Landesrechnungsprüferinnen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40071869","since":"2006-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40135638","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Delegierte**
 § 37. (1) Der Landesausschuss besteht
@@ -499,13 +503,13 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 - 5. in Bundesländern mit mehr als 1000 Kammermitgliedern aus mindestens elf und höchstens dreizehn Delegierten.
 (2) Auf Antrag des Landesausschusses hat der Bundesausschuss die Zahl der Delegierten (Abs. 1) sowie deren Funktionen (Abs. 3) festzulegen.
 (3) Jeder Delegierte wird für eine festgelegte Funktion gewählt, wobei
-- 1. jedenfalls die Funktionen des/der Präsident/Präsidentin, des/der Vizepräsident/Vizepräsidentin sowie des/der Landesfinanzreferent/Landesfinanzreferentin festzulegen sind und
+- 1. jedenfalls die Funktionen des/der Präsident/Präsidentin, des/der Vizepräsident/Vizepräsidentin, in Bundesländern mit mehr als 1000 Kammermitgliedern eines/einer zweiten Vizepräsidenten/Vizepräsidentin sowie des/der Landesfinanzreferent/Landesfinanzreferentin festzulegen sind und
 - 2. für die verbleibende Zahl der Delegierten die Funktionen von Referenten/Referentinnen festgelegt werden können.
 (4) Die Delegierten werden durch allgemeine und gleiche Wahl nach den Grundsätzen des Persönlichkeitswahlrechts für die Dauer von fünf Jahren gewählt. Bei allfälligen Nachwahlen oder vorzeitigen Neuwahlen endet die Mandatsdauer ebenfalls mit dieser Funktionsperiode.
 (5) Das Wahlrecht ist durch geheime und persönliche Abgabe der Stimme oder durch Übermittlung des Stimmzettels in Form eines eingeschriebenen Briefs auszuüben. Die Funktionsperiode des Landesausschusses endet mit der Konstituierung des neu gewählten Landesausschusses.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40071870","since":"2006-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40135639","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Wahl der Delegierten**
 § 38. (1) Der Bundesausschuss ordnet vor Ablauf der Funktionsperiode der Organe der Österreichischen Zahnärztekammer und der Landeszahnärztekammern in allen Bundesländern einen einheitlichen Wahltermin für die Wahl der Delegierten an.
@@ -524,7 +528,8 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 - 5. die Stimmabgabe,
 - 6. das Abstimmungs- und Ermittlungsverfahren,
 - 7. die Einberufung der gewählten Delegierten und
-- 8. allenfalls erforderliche Nachwahlen und Nachbesetzungen, durch Verordnung festzulegen.
+- 8. allenfalls erforderliche Nachwahlen und Nachbesetzungen,
+einschließlich allfälliger Verwaltungsstrafbestimmungen durch Verordnung festzulegen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40097454","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -559,15 +564,15 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 (3) Gibt es im Wirkungsbereich einer Landeszahnärztekammer nur drei Delegierte, sind die Aufgaben des Landesausschusses vom Landesvorstand wahrzunehmen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40071873","since":"2006-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40135640","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Landesvorstand**
 § 41. (1) Dem Landesvorstand gehören jene Delegierten an, die als
 - 1. Präsident/Präsidentin,
-- 2. Vizepräsident/Vizepräsidentin und
+- 2. Vizepräsident/Vizepräsidentin bzw. Vizepräsidenten/Vizepräsidentinnen und
 - 3. Landesfinanzreferent/Landesfinanzreferentin
 der Landeszahnärztekammer gewählt wurden.
-(2) Der/Die Präsident/Präsidentin, der/die Vizepräsident/Vizepräsidentin und der/die Landesfinanzreferent/Landesfinanzreferentin der Landeszahnärztekammer werden von den der jeweiligen Landeszahnärztekammer zugeordneten wahlberechtigten Kammermitgliedern direkt für die Dauer von fünf Jahren gewählt.
+(2) Der/Die Präsident/Präsidentin, der/die Vizepräsident/Vizepräsidentin, in Bundesländern mit mehr als 1000 Kammermitgliedern der/die zweite Vizepräsident/Vizepräsidentin und der/die Landesfinanzreferent/Landesfinanzreferentin der Landeszahnärztekammer werden von den der jeweiligen Landeszahnärztekammer zugeordneten wahlberechtigten Kammermitgliedern direkt für die Dauer von fünf Jahren gewählt.
 (3) Der/Die Präsident/Präsidentin und der/die Vizepräsident/Vizepräsidentin der Landeszahnärztekammer haben nach ihrer Wahl in die Hand des/der Bundesministers/Bundesministerin für Gesundheit und Frauen das Gelöbnis auf Einhaltung der Gesetze und die getreuliche Erfüllung ihrer Obliegenheiten abzulegen.
 
 ## § 42
@@ -579,17 +584,17 @@ der Landeszahnärztekammer gewählt wurden.
 (3) Nähere Bestimmungen über die Beschlussfassung im Landesvorstand sind in der Satzung festzulegen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40097456","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 43","id":"NOR40135641","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Präsident/Präsidentin**
 § 43. (1) Der/Die Präsident/Präsidentin vertritt die Landeszahnärztekammer nach außen. Ihm/Ihr obliegt die Vorbereitung und Durchführung der Beschlüsse der Organe der Landeszahnärztekammer.
 (2) Der/Die Präsident/Präsidentin leitet die Geschäfte und fertigt die Geschäftsstücke der Landeszahnärztekammer.
-(3) Der/Die Präsident/Präsidentin wird im Falle seiner/ihrer Verhinderung vom/von der Vizepräsidenten/Vizepräsidentin vertreten. Im Fall der Verhinderung des/der Präsidenten/Präsidentin und des/der Vizepräsidenten/Vizepräsidentin geht die Vertretung des/der Präsidenten/Präsidentin auf das an Lebensjahren älteste Mitglied des Landesausschusses über.
-(4) Entzieht der Landesausschuss dem/der Präsidenten/Präsidentin oder dem/der Vizepräsidenten/Vizepräsidentin das Vertrauen, so ist unverzüglich die Nachwahl des/der Präsidenten/Präsidentin bzw. Vizepräsidenten/Vizepräsidentin durchzuführen. Bis zur Nachwahl ist Abs. 3 anzuwenden.
+(3) Der/Die Präsident/Präsidentin wird im Falle seiner/ihrer Verhinderung vom/von der Vizepräsidenten/Vizepräsidentin bzw. von den Vizepräsidenten/Vizepräsidentinnen in der Reihenfolge ihrer Wahl vertreten. Im Fall der Verhinderung des/der Präsidenten/Präsidentin und des/der Vizepräsidenten/Vizepräsidentin bzw. der Vizepräsidenten/Vizepräsidentinnen geht die Vertretung des/der Präsidenten/Präsidentin auf das an Lebensjahren älteste Mitglied des Landesausschusses über.
+(4) Entzieht der Landesausschuss dem/der Präsidenten/Präsidentin oder dem/der Vizepräsidenten/Vizepräsidentin bzw. den Vizepräsidenten/Vizepräsidentinnen das Vertrauen, so ist unverzüglich die Nachwahl des/der Präsidenten/Präsidentin bzw. Vizepräsidenten/Vizepräsidentin bzw. der Vizepräsidenten/Vizepräsidentinnen durchzuführen. Bis zur Nachwahl ist Abs. 3 anzuwenden.
 (5) Abs. 4 ist auch dann anzuwenden, wenn der/die Präsident/Präsidentin bzw. Vizepräsident/Vizepräsidentin sein/ihr Amt aus anderen Gründen während seiner Funktionsperiode zurücklegt oder verstirbt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40097457","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 44","id":"NOR40135642","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Landesfinanzreferent/Landesfinanzreferentin**
 § 44. (1) Der/Die Landesfinanzreferent/Landesfinanzreferentin hat die wirtschaftlichen Belange der Landeszahnärztekammer unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bei der Erfüllung der gesetzlichen Aufgaben wahrzunehmen.
@@ -597,7 +602,7 @@ der Landeszahnärztekammer gewählt wurden.
 - 1. die Erstellung des Jahresvoranschlags und des Rechnungsabschlusses sowie
 - 2. die Erstattung von Vorschlägen für die Festsetzung der Höhe der Landeskammerbeiträge und sonstiger Gebühren.
 (3) Jede Ausfertigung von Geschäftsstücken der Landeszahnärztekammer, die eine finanzielle Angelegenheit betreffen, ist vom/von der Landesfinanzreferenten/Landesfinanzreferentin unter Beisetzung der Funktionsbezeichnung „Landesfinanzreferent“/„Landesfinanzreferentin“ mitzuzeichnen.
-(4) Bei dauernder Verhinderung des/der Landesfinanzreferenten/Landesfinanzreferentin oder für den Fall der Entziehung des Vertrauens durch den Landesausschuss ist unverzüglich die Nachwahl des/der Landesfinanzreferenten/Landesfinanzreferentin durchzuführen. In dringenden Fällen übt zwischenzeitlich der/die Präsident/Präsidentin das Amt des/der Landesfinanzreferenten/Landesfinanzreferentin aus.
+(4) Bei dauernder Verhinderung des/der Landesfinanzreferenten/Landesfinanzreferentin oder für den Fall der Entziehung des Vertrauens durch den Landesausschuss rückt jene Person als Landesfinanzreferent/Landesfinanzreferentin nach, der/die in jenem Wahlvorschlag, in dem der/die bisherige Landesfinanzreferent/Landesfinanzreferentin enthalten war, als Sukzessor/Sukzessorin für den/die Landesfinanzreferenten/Landesfinanzreferentin genannt ist.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40071877","since":"2006-01-01"} -->
@@ -1263,12 +1268,12 @@ zu beschließen und unverzüglich der Österreichischen Zahnärztekammer zu übe
 § 106. Die Österreichische Zahnärztekammer ist im übertragenen Wirkungsbereich an die Weisungen des/der Bundesministers/Bundesministerin für Gesundheit und Frauen gebunden.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40071939","since":"2006-01-01"} -->
+<!-- {"label":"§ 107","id":"NOR40135643","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Rechtsakte im übertragenen Wirkungsbereich**
 § 107. (1) Die Erlassung der Vorschriften der Österreichischen Zahnärztekammer im übertragenen Wirkungsbereich gemäß § 20 Abs. 4 unterliegen den Weisungen des/der Bundesministers/Bundesministerin für Gesundheit und Frauen.
 (2) Die Rechtsakte gemäß Abs. 1 sind vor Beschlussfassung dem/der Bundesminister/Bundesministerin für Gesundheit und Frauen zur Prüfung vorzulegen und können vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen zur Verbesserung zurückgestellt werden, insbesondere wenn sie bestehenden Vorschriften widersprechen.
-(3) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im Internet allgemein zugänglich oder im offiziellen Presseorgan der Österreichischen Zahnärztekammer kundzumachen und treten, soweit sie keinen späteren In-Kraft-Tretens-Zeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft.
+(3) Die beschlossenen Rechtsakte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im Internet allgemein zugänglich oder im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer kundzumachen und treten, soweit sie keinen späteren In-Kraft-Tretens-Zeitpunkt vorsehen, nach Ablauf des Tags der Kundmachung in Kraft.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40071940","since":"2006-01-01"} -->
@@ -1283,7 +1288,7 @@ zu beschließen und unverzüglich der Österreichischen Zahnärztekammer zu übe
 Im Fall der Z 3 hat der/die Bundesminister/Bundesministerin für Gesundheit und Frauen einen/eine Regierungskommissär/Regierungskommissärin zu ernennen, der/die die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der/Die Regierungskommissär/Regierungskommissärin ist aus dem Kreis der rechtskundigen Bediensteten der Aufsichtsbehörde zu bestellen. Ihm/Ihr ist ein Beirat, bestehend aus zwei Kammermitgliedern, zur Seite zu stellen. Die aus der Bestellung eines/einer Regierungskommissärs/Regierungskommissärin erwachsenden Kosten sind von der Österreichischen Zahnärztekammer zu tragen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40097461","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 109","id":"NOR40135644","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **Rechtsakte im eigenen Wirkungsbereich**
 § 109. (1) Die Österreichische Zahnärztekammer hat
@@ -1302,7 +1307,7 @@ Im Fall der Z 3 hat der/die Bundesminister/Bundesministerin für Gesundheit und 
 nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
 (2) Der/Die Bundesminister/Bundesministerin für Gesundheit und Frauen hat die Akte gemäß Abs. 1 innerhalb von vier Monaten nach Vorlage zu untersagen, wenn sie den Bestimmungen dieses Bundesgesetzes oder des Zahnärztegesetzes oder sonstigen gesetzlichen Vorschriften widersprechen.
 (3) Der/Die Präsident/Präsidentin kann einen in Aussicht genommenen Beschluss eines Rechtsaktes gemäß Abs. 1 vor der Beschlussfassung der Aufsichtsbehörde zur Prüfung vorlegen. Die Aufsichtsbehörde kann den in Aussicht genommenen Beschluss zur Verbesserung zurückstellen, insbesondere wenn dieser gesetzlichen Vorschriften widerspricht.
-(4) Die Akte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im Internet allgemein zugänglich oder im offiziellen Presseorgan der Österreichischen Zahnärztekammer kundzumachen. Eine Untersagung gemäß Abs. 2 ist ebenfalls im Volltext im Internet allgemein zugänglich oder im offiziellen Presseorgan der Österreichischen Zahnärztekammer kundzumachen und hebt den untersagten Akt rückwirkend auf.
+(4) Die Akte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im Internet allgemein zugänglich oder im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer kundzumachen. Eine Untersagung gemäß Abs. 2 ist ebenfalls im Volltext im Internet allgemein zugänglich oder im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer kundzumachen und hebt den untersagten Akt rückwirkend auf.
 (5) Die Akte gemäß Abs. 1 Z 1 und 3 bis 12 werden, sofern nicht ein anderes In-Kraft-Tretens-Datum festgelegt ist, mit dem Datum der Kundmachung, die Beitragsordnung wird mit 1. Jänner des Kalenderjahres, für welches die Beitragsordnung erlassen bzw. der Beitrag festgesetzt wurde, wirksam.
 (6) Die Bestellung
 - 1. der beiden zahnärztlichen Beisitzer/Beisitzerinnen des Disziplinarrats und deren Stellvertreter/Stellvertreterinnen (§ 62),
@@ -1495,7 +1500,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40097462","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 126","id":"NOR40135645","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
 
 **2. Abschnitt**
 **Schlussbestimmungen**
@@ -1506,6 +1511,9 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 (4) Mit 20. Oktober 2007 treten
 - 1. das Inhaltsverzeichnis, § 7 Abs. 4 und 5 und § 20 Abs. 1 Z 8 bis 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008 in Kraft sowie
 - 2. § 21 samt Überschrift außer Kraft.
+(5) § 19 Abs. 1 Z 5 und § 35 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2012 treten mit 1. Jänner 2013 in Kraft.
+(6) Die erstmalige Wahl des/der zweiten Vizepräsidenten/Vizepräsidentin in Bundesländern mit mehr als 1000 Kammermitgliedern sowie des/der Sukzessors/Sukzessorin des/der Landesfinanzreferenten/Landesfinanzreferentin hat durch den Landesausschuss aus dem Kreis seiner Mitglieder und Sukzessoren/Sukzessorinnen innerhalb von drei Monaten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 38/2012 zu erfolgen.
+(7) § 7 Abs 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2012 tritt mit 25. Oktober 2013 in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40097463","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
