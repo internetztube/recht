@@ -123,17 +123,10 @@ language_status: "official"
 (4) Dampfkessel dürfen im Freien aufgestellt werden, wenn abhängig von der Dampfkesselgröße (§ 9) ausreichende Abstände oder bauliche Maßnahmen zum Schutz von zum ständigen Aufenthalt von Personen dienenden Bereichen vorgesehen sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12156111","since":"1995-05-24"} -->
+<!-- {"label":"§ 11","id":"NOR40139096","since":"2012-05-03","amended_by":"BGBl. II Nr. 147/2012"} -->
 
-**Alternative technische Regeln**
-§ 11. Ausrüstungsteile, einschließlich Regel- und Begrenzereinrichtungen, welche den in § 3 Abs. 5, § 4 Abs. 3, § 5 Abs. 2 und § 6 Abs. 2 angeführten technischen Regeln nur teilweise entsprechen, müssen mindestens die gleiche Sicherheit gewährleisten wie Ausrüstungsteile, die diesen technischen Regeln vollständig entsprechen.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12156112","since":"1995-05-24"} -->
-
-**Übergangsbestimmungen**
-§ 12. (1) Dampfkessel, die mit einer Ausrüstung versehen sind, welche nach den bisher geltenden gesetzlichen Bestimmungen gefertigt und geprüft wurde, dürfen bis zum 31. Dezember 1997 in Verkehr gebracht werden.
-(2) Die Übereinstimmung von Baumusterprüfungen der Ausrüstung mit den Bestimmungen dieser Verordnung ist von einer Erstprüfstelle zu bescheinigen, wenn festgestellt wird, daß die einschlägigen Bestimmungen dieser Verordnung materiell erfüllt sind. Erforderlichenfalls sind hiezu Ergänzungsprüfungen vorzunehmen.
+**Übergangsbestimmung**
+§ 11. Die Bestimmungen des § 1 Abs. 1 Z 1 bis 4 und der §§ 3 bis 7 sind auf Dampfkessel, die nach Inkrafttreten der Verordnung des Bundesministers für Wirtschaft, Familie und Jugend über den automatisierten Betrieb von Dampfkesseln – ABDV, BGBl. II Nr. 147/2012, rechtmäßig in Betrieb genommen werden, nicht anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12156113","since":"1995-05-24"} -->
