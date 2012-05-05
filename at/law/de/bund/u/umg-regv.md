@@ -1,0 +1,112 @@
+---
+title: "Errichtung weiterer nationaler Register für Organisationen, die zu EMAS gleichwertige Umweltmanagementsysteme anwenden"
+short: "UMG-RegV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 152/2012"
+source_id: "20007820"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Errichtung weiterer nationaler Register für Organisationen, die zu EMAS gleichwertige Umweltmanagementsysteme anwenden
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40139108","since":"2012-05-05"} -->
+
+**Ziel**
+§ 1. Das Ziel der Verordnung ist die Schaffung nationaler Register für Organisationen sowie die Festlegung von Kriterien für die Eintragung in diesen Registern.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40139109","since":"2012-05-05"} -->
+
+**Begriffsbestimmungen**
+§ 2. (1) Entsorgungsfachbetriebe (EFB-Betriebe) sind Organisationen, die Abfälle sammeln, befördern, sortieren, lagern, verwerten oder anderweitig behandeln und die eine Vereinbarung mit dem Verein für Entsorgungsfachbetriebe (V.EFB) über die Anwendung der Vorgaben des V.EFB getroffen haben.
+(2) Responsible Care-Betriebe sind Organisationen, die einer freiwilligen Initiative der chemischen Industrie zum Zweck einer Verbesserung der Gesundheits-, Sicherheits- und Umweltsituation unterliegen.
+(3) ISO 14001 Betriebe sind Organisationen, die über ein zertifiziertes Umweltmanagementsystem gemäß ISO 14001 verfügen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40139110","since":"2012-05-05"} -->
+
+**Eintragungsvoraussetzungen**
+§ 3. (1) Der Antrag auf Eintragung eines EFB-Betriebes, eines Responsible Care-Betriebes oder eines ISO 14001 Betriebes ist beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Wege des Umweltbundesamtes einzubringen. Der Registrierungsantrag hat Folgendes zu enthalten:
+- 1. einen von einem EMAS-Umweltgutachter validierten Bericht gemäß § 4 Abs.1 Z 3, Abs. 2 Z 3 oder Abs. 3 Z 2,
+- 2. Vorlage einer von einem EMAS-Umweltgutachter unterzeichneten Zertifizierungsempfehlung, eines gültigen V.EFB-Zertifikates, das auf Basis der Regelungen über die Anforderungen an Entsorgungsfachbetriebe (RAEF) ausgestellt wurde sowie eine Stellungnahme des V.EFB Beirates zum gemäß § 4 erstellten Bericht bzw.
+- 3. Vorlage eines gültigen „Responsible Care-Zertifikates“ einschließlich einer Erklärung des EMAS Umweltgutachters, durch die bestätigt wird, dass die über die Anforderungen des Responsible Care-Zertifikates hinausgehenden Inhalte der EMAS Verordnung erfüllt sind bzw.
+- 4. Vorlage eines aktuellen ISO 14001 Zertifikates, das von einem zugelassenen EMAS Umweltgutachter ausgestellt ist und
+- 5. Nachweise über die Zahlung des für das Führen der Register durch das Umweltbundesamt als Dienstleister anfallenden Aufwandersatzes.
+(2) Das Umweltbundesamt hat das Vorliegen der Eintragungsvoraussetzungen zu prüfen und binnen zwölf Wochen nach Antragsstellung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Verfahrensergebnisse sowie einen Entscheidungsvorschlag vorzulegen. Sind die Voraussetzungen für die Eintragung erfüllt, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft binnen einer Woche die Eintragung zu veranlassen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40139111","since":"2012-05-05"} -->
+
+**Anforderungen**
+§ 4. (1) V.EFB-Betriebe müssen
+- 1. über ein gültiges V.EFB-Zertifikat verfügen;
+- 2. über eine von einem EMAS-Umweltgutachter unterzeichnete Zertifizierungsempfehlung sowie über eine Bestätigung des EMAS-Umweltgutachters über die Einbeziehung der Mitarbeiter gemäß Anhang II Teil B.4 der EMAS-Verordnung verfügen;
+- 3. einen Bericht erstellen, der folgende Informationen enthält:
+  - a) klare und unmissverständliche Beschreibung der Organisation, eine Zusammenfassung ihrer Tätigkeiten, Produkte und Dienstleistungen sowie gegebenenfalls der Beziehung zu etwaigen Mutterorganisationen;
+  - b) Beschreibung der Umweltpolitik der Organisation und Beschreibung des umweltbezogenen Managementsystems;
+  - c) Beschreibung aller bedeutenden direkten und indirekten Umweltaspekte, die zu bedeutenden Umweltauswirkungen des Betriebes führen, und Erklärung der Art der auf diese Umweltaspekte bezogenen Auswirkungen;
+  - d) Beschreibung der Umweltzielsetzungen und -einzelziele im Zusammenhang mit den bedeutenden Umweltaspekten und -auswirkungen;
+  - e) Zusammenfassung der verfügbaren Daten über die Umweltleistung, gemessen an den Umweltzielsetzungen und -einzelzielen des Betriebes und bezogen auf die bedeutenden Umweltauswirkungen. Die Umweltleistung ist mittels Kernindikatoren gemäß Anhang IV Abschnitt C der Verordnung (EG) Nr. 1221/2009 darzustellen. [Verordnung (EG) Nr. 1221/2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG, ABl. Nr. L 342 vom 22.12.2009 S.1.];
+  - f) sonstige Faktoren der Umweltleistung, einschließlich der Einhaltung von Rechtsvorschriften im Hinblick auf ihre bedeutenden Umweltauswirkungen;
+  - g) Bezugnahme auf die geltenden Umweltvorschriften;
+  - h) Name und Akkreditierungs- oder Lizenznummer des EMAS-Umweltgutachters und Datum der Validierung.
+Dem Umweltbundesamt sind im Dreijahresintervall der Bericht, die Stellungnahme des V.EFB Beirates zum Bericht, das Zertifikat und die Zertifizierungsempfehlung sowie jährlich die aktualisierten Daten im Bericht vorzulegen. Der Bericht und die jährlich aktualisierten Daten im Bericht sind von einem EMAS-Umweltgutachter zu validieren.
+(2) Responsible Care-Betriebe müssen
+- 1. über ein gültiges Responsible Care-Zertifikat verfügen;
+- 2. über eine Erklärung des EMAS-Umweltgutachters, durch die bestätigt wird, dass die über die Anforderungen des Responsible Care-Zertifikates hinausgehenden Inhalte der EMAS Verordnung erfüllt sind und
+- 3. einen Bericht erstellen, der folgende Informationen enthält:
+  - a) klare und unmissverständliche Beschreibung der Organisation, eine Zusammenfassung ihrer Tätigkeiten, Produkte und Dienstleistungen sowie gegebenenfalls der Beziehung zu etwaigen Mutterorganisationen;
+  - b) Beschreibung der Umweltpolitik der Organisation und Beschreibung des umweltbezogenen Managementsystems;
+  - c) Beschreibung aller bedeutenden direkten und indirekten Umweltaspekte, die zu bedeutenden Umweltauswirkungen der Organisation führen, und Erklärung der Art der auf diese Umweltaspekte bezogenen Auswirkungen;
+  - d) Beschreibung der Umweltzielsetzungen und -einzelziele im Zusammenhang mit den bedeutenden Umweltaspekten und -auswirkungen;
+  - e) Zusammenfassung der verfügbaren Daten über die Umweltleistung, gemessen an den Umweltzielsetzungen und -einzelzielen der Organisation und bezogen auf ihre bedeutenden Umweltauswirkungen. Die Umweltleistung ist mittels Kernindikatoren gemäß Anhang IV Abschnitt C der Verordnung (EG) Nr. 1221/2009 darzustellen. [Verordnung (EG) Nr. 1221/2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG, ABl. Nr. L 342 vom 22.12.2009 S.1.];
+  - f) sonstige Faktoren der Umweltleistung, einschließlich der Einhaltung von Rechtsvorschriften im Hinblick auf ihre bedeutenden Umweltauswirkungen;
+  - g) Bezugnahme auf die geltenden Umweltvorschriften;
+  - h) Name und Akkreditierungs- oder Lizenznummer des EMAS-Umweltgutachters und Datum der Validierung.
+Dem Umweltbundesamt sind im Dreijahresintervall der Bericht, das Zertifikat und die Erklärung des Umweltgutachters sowie jährlich die aktualisierten Daten im Bericht vorzulegen. Der Bericht und die jährlich aktualisierten Daten im Bericht sind von einem EMAS-Umweltgutachter zu validieren.
+(3) ISO 14001-Betriebe müssen
+- 1. über ein aktuelles von einem EMAS-Umweltgutachter ausgestelltes ISO 14001 Zertifikat sowie über eine Bestätigung des EMAS-Umweltgutachters über die Einbeziehung der Mitarbeiter gemäß Anhang II Teil B.4 der EMAS-Verordnung verfügen und
+- 2. einen Bericht erstellen, der folgende Informationen enthält:
+  - a) klare und unmissverständliche Beschreibung der Organisation, eine Zusammenfassung ihrer Tätigkeiten, Produkte und Dienstleistungen sowie gegebenenfalls der Beziehung zu etwaigen Mutterorganisationen;
+  - b) Beschreibung der Umweltpolitik der Organisation und Beschreibung des umweltbezogenen Managementsystems;
+  - c) Beschreibung aller bedeutenden direkten und indirekten Umweltaspekte, die zu bedeutenden Umweltauswirkungen der Organisation führen, und Erklärung der Art der auf diese Umweltaspekte bezogenen Auswirkungen;
+  - d) Beschreibung der Umweltzielsetzungen und -einzelziele im Zusammenhang mit den bedeutenden Umweltaspekten und -auswirkungen;
+  - e) Zusammenfassung der verfügbaren Daten über die Umweltleistung, gemessen an den Umweltzielsetzungen und -einzelzielen der Organisation und bezogen auf ihre bedeutenden Umweltauswirkungen. Die Umweltleistung ist mittels Kernindikatoren gemäß Anhang IV Abschnitt C der Verordnung (EG) Nr. 1221/2009 darzustellen. [Verordnung (EG) Nr. 1221/2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG, ABl. Nr. L 342 vom 22.12.2009 S.1.];
+  - f) sonstige Faktoren der Umweltleistung, einschließlich der Einhaltung von Rechtsvorschriften im Hinblick auf ihre bedeutenden Umweltauswirkungen;
+  - g) Bezugnahme auf die geltenden Umweltvorschriften;
+  - h) Name und Akkreditierungs- oder Lizenznummer des EMAS-Umweltgutachters und Datum der Validierung.
+Dem Umweltbundesamt sind im Dreijahresintervall der Bericht, das Zertifikat sowie jährlich die aktualisierten Daten im Bericht vorzulegen. Der Bericht und die jährlich aktualisierten Daten im Bericht sind von einem EMAS-Umweltgutachter zu validieren.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40139112","since":"2012-05-05"} -->
+
+**Aufwandsersatz**
+§ 5. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann sich bei der Errichtung und Führung der Register gemäß § 15 Abs. 5 UMG idgF eines Dienstleisters bedienen. Für die Eintragung bzw. für die Aufrechterhaltung der Eintragung in die weiteren nationalen Register ist die Umweltbundesamt GmbH (UBA) Dienstleister. Der Umweltbundesamt GmbH ist der dadurch entstehende Aufwand pro Kalenderjahr zu ersetzen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40139113","since":"2012-05-05"} -->
+
+**Führung der nationalen Register**
+§ 6. Zuständig für die Führung der nationalen Register gemäß § 15 Abs. 5 UMG in der jeweils geltenden Fassung ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, der sich bei dieser Aufgabe des Umweltbundesamtes bedient. Das öffentlich zugängliche Register hat folgende Mindestangaben zu enthalten:
+- 1. Name bzw. Bezeichnung der Organisation,
+- 2. Anschrift der Organisation und Telefonnummer,
+- 3. Kontaktperson,
+- 4. Registernummer,
+- 5. Datum der Eintragung der Organisation,
+- 6. Datum einer Aussetzung bzw. Streichung der Organisation.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40139114","since":"2012-05-05"} -->
+
+**Geschlechtsneutrale Funktionsbezeichnungen**
+§ 7. Die in dieser Verordnung verwendeten Bezeichnungen sind geschlechtsneutral zu verstehen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40139115","since":"2012-05-05"} -->
+
+**Inkrafttreten**
+§ 8. Diese Verordnung tritt an dem der Kundmachung folgenden Tag in Kraft.
