@@ -83,3 +83,9 @@ language_status: "official"
 (2) Flächen gleicher rechtlicher Zusatzinformation werden in der DKM gesondert dargestellt und mit einem Rechtssymbol versehen.
 (3) Die Flächensumme der Teilflächen gleicher Nutzung sowie gleicher rechtlicher Zusatzinformation und die Flächensumme der Benützungsarten auf einem Grundstück werden im Grundstücksverzeichnis ersichtlich gemacht.
 (4) Die Darstellung der Nutzungssymbole und Rechtssymbole hat entsprechend dem im Anhang der Vermessungsverordnung 2010 – VermV, BGBl. II Nr. 115/2010, festgelegten Zeichenschlüssel zu erfolgen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40121083","since":"2012-05-07","amended_by":"BGBl. II Nr. 242/2010"} -->
+
+**Inkrafttreten**
+§ 6. Diese Verordnung tritt mit dem Tag in Kraft, an dem die elektronische Umschreibung der Daten des Grundbuchs gemäß § 2a GUG erfolgt. Die Änderung der bestehenden Benützungsarten im Kataster auf die Benützungsarten und Nutzungen gemäß dieser Verordnung hat bis spätestens 1. Jänner des darauf folgenden Jahres zu erfolgen.
