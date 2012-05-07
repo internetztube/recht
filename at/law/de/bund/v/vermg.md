@@ -43,11 +43,12 @@ language_status: "official"
 (5) Das Bundesamt für Eich- und Vermessungswesen kann nach Maßgabe der Erfordernisse der Landesvermessung vermessungstechnische Arbeiten von Ingenieurkonsulenten für Vermessungswesen durchführen lassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40100050","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40138255","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
 
 § 3. (1) Auf das behördliche Verfahren des Bundesamtes für Eich- und Vermessungswesen sowie der Vermessungsämter ist das Allgemeine Verwaltungsverfahrensgesetz – AVG. 1950, BGBl. Nr. 172, anzuwenden.
-(2) In den Fällen der §§ 34, 38, 40 und 41 ist ein Bescheid nur zu erlassen, wenn dem Antrag der Parteien nicht oder nicht vollinhaltlich stattgegeben wird.
+(2) In den Fällen der §§ 12, 34, 38, 40 und 41 ist ein Bescheid nur zu erlassen, wenn dem Antrag der Parteien nicht oder nicht vollinhaltlich stattgegeben wird.
 (3) Verordnungen, die vom Bundesamt für Eich- und Vermessungswesen auf Grund dieses Gesetzes erlassen werden, sind in dem in elektronischer Form herauszugebenden „Amtsblatt für das Vermessungswesen“ kundzumachen und unter der Webadresse www.bev.gv.at zur Abfrage bereit zu halten. Die kundgemachten Verordnungen treten, soweit darin nicht ein späteres Inkrafttreten angeordnet ist, mit Ablauf des Tages der Freigabe zur Abfrage in Kraft.
+(4) In den Fällen des § 25 Abs. 2 entscheidet das Bundesamt für Eich- und Vermessungswesen endgültig. Gegen diese Bescheide ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40138256","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
@@ -126,7 +127,7 @@ language_status: "official"
 (7) Die Daten aus dem Zentralen Melderegister sind der Vermessungsbehörde zur Erfüllung ihres gesetzlichen Auftrages zur Verfügung zu stellen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40138258","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 9a","id":"NOR40138269","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
 
 § 9a. (1) Das Adressregister enthält alle geocodierten (raumbezogenen) Adressen von Grundstücken und Gebäuden, die von der örtlich zuständigen Gemeinde vergeben wurden.
 (2) Eine geocodierte Adresse enthält folgende Angaben:
@@ -242,10 +243,10 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 § 18. Dem Antrag auf Umwandlung gemäß § 17 Z 1 ist ein Plan einer der im § 1 Abs. 1 Z 1, 3 und 4 sowie Abs. 2 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930, bezeichneten Personen oder Dienststellen, der den Voraussetzungen des § 39 Abs. 3 entspricht, anzuschließen.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR12147447","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
+<!-- {"label":"§ 18a","id":"NOR40138261","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
 
 § 18a. (1) Die Eigentümer der angrenzenden Grundstücke, für die keine Zustimmungserklärung beigebracht worden ist, sind von der beabsichtigten Umwandlung gemäß § 17 Z. 1 oder 3, unter Anschluß einer Belehrung über die Rechtsfolgen der Umwandlung, in Kenntnis zu setzen.
-(2) Werden innerhalb von vier Wochen keine Einwendungen gegen die beabsichtigte Umwandlung erhoben, so gelten die im Plan dargestellten Grenzen als anerkannt und ist die Umwandlung vorzunehmen.
+(2) Werden innerhalb von vier Wochen keine Einwendungen gegen den Grenzverlauf erhoben, so gelten die im Plan dargestellten Grenzen als anerkannt und ist die Umwandlung vorzunehmen.
 (3) Werden solche Einwendungen erhoben, so ist
 - 1. der Antrag gemäß § 17 Z. 1 zurückzuweisen,
 - 2. im Falle des § 17 Z. 3 die Eintragung im Grundsteuerkataster vorzunehmen.
@@ -391,7 +392,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (3) Die näheren Vorschriften über die Vermessungen gemäß Abs. 1 und 2 sowie über die Fehlergrenzen erläßt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40100061","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 37","id":"NOR40138263","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
 
 § 37. (1) Pläne im Sinne des § 35 haben zu enthalten
 - 1. das Datum der Vermessung und der Planausfertigung,
@@ -401,7 +402,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 - 5. die vermessungstechnischen Angaben zur Lagebestimmung der von der Vermessung betroffenen Grenzen und
 - 6. die rechtlich erforderliche elektronische Signatur des Vermessungsbefugten.
 (2) Enthält ein Plan nur Grundstücke, die durch eine neue Flureinteilung bei einem Verfahren der Agrarbehörden in den Angelegenheiten der Bodenreform in der Natur nicht mehr bestehen, sind die die Vermessung und die Kennzeichnung der Grenzen betreffenden Angaben nicht erforderlich.
-(3) Die näheren Vorschriften über die gemäß Abs. 1 Z 3 bis 6 erforderlichen Angaben sowie die zulässigen Formate und technischen Anforderungen für die Einbringung von Plänen erlässt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wirtschaft und Arbeit durch Verordnung.
+(3) Die näheren Vorschriften über die gemäß Abs. 1 Z 3 bis 6 erforderlichen Angaben, die zulässigen Formate und technischen Anforderungen für die Einbringung von Plänen sowie die Inhalte des Protokolls über die Grenzfestlegung gemäß § 43 Abs. 6 erlässt nach dem jeweiligen Stand der Wissenschaft und der Technik sowie den Erfordernissen der Wirtschaftlichkeit im Hinblick auf Bodenwert und technische Gegebenheiten der Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12147468","since":"1975-07-01","amended_by":"BGBl. Nr. 238/1975"} -->
@@ -413,7 +414,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (3) Die Abgrenzungen der Benützungsarten sind so zu vermessen, daß sie in der Katastralmappe lagerichtig darstellbar sind.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40100062","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
+<!-- {"label":"§ 39","id":"NOR40138264","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
 
 § 39. (1) Pläne der im § 1 Abs. 1 Z 1, 3 und 4 sowie Abs. 2 des Liegenschaftsteilungsgesetzes bezeichneten Personen oder Dienststellen bedürfen zu ihrer grundbücherlichen Durchführung einer Bescheinigung des Vermessungsamtes, die innerhalb von 18 Monaten vor dem Einlangen des Antrages auf Verbücherung beim Grundbuchsgericht erteilt worden ist.
 (2) Diese Pläne sind beim Vermessungsamt in automationsunterstützter Form einzubringen und mit einem elektronischen Zeitstempel gemäß § 10 Signaturgesetz, BGBl. I Nr. 190/1999 in der jeweils geltenden Fassung, zu versehen. Pläne von Ingenieurkonsulenten für Vermessungswesen sind direkt aus dem Urkundenarchiv der Ziviltechniker gemäß § 16 Abs. 8 des Ziviltechnikergesetzes 1993, BGBl. Nr. 156/1994 in der jeweils geltenden Fassung, zu übermitteln.
@@ -424,7 +425,7 @@ Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerke
 (4) Die Bescheinigung umfasst
 - 1. die Festsetzung der für die grundbücherliche Durchführung erforderlichen Grundstücksnummern und
 - 2. erforderlichenfalls die Bedingung, dass ein angemerkter Plan (Vorausplan) oder Anmeldungsbogen vorab grundbücherlich durchgeführt werden muss.
-(5) Die Pläne und die Bescheinigungen sind in das Geschäftsregister aufzunehmen und gemeinsam mit der Trennstücktabelle dem Grundbuch im Wege der automationsunterstützten Datenverarbeitung zur Verfügung zu stellen.
+(5) Die Pläne und die Bescheinigungen sind in das Geschäftsregister aufzunehmen und nach Rechtskraft der Bescheinigung gemeinsam mit der Trennstücktabelle dem Grundbuch im Wege der automationsunterstützten Datenverarbeitung zur Verfügung zu stellen. Eine Bestätigung der Rechtskraft des Planbescheinigungsbescheides ist nicht erforderlich.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12147470","since":"1969-01-01"} -->
@@ -444,7 +445,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (3) Bei Grenzvermessungen gemäß Abs. 1 Z. 1 ist hinsichtlich der Grundstücke, deren Grenzen zur Gänze von der Grenzvermessung erfaßt worden sind, der Grundsteuerkataster von Amts wegen in den Grenzkataster umzuwandeln.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40138265","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 43","id":"NOR40138270","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
 
 **ABSCHNITT V**
 **Sonderbestimmungen für Vermessungsbefugte**
@@ -481,7 +482,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 46. Die Abgabenbehörden des Bundes sind berechtigt, zur automationsunterstützten Erhebung von Abgaben Verknüpfungen von Daten der Abgabenbehörden mit Daten des Grenzkatasters in diesem vorzunehmen. Abgabenrechtlich bedeutsame Änderungen des Grenzkatasters sind den Abgabenbehörden des Bundes automationsunterstützt zur Verfügung zu stellen. Die näheren Vorschriften über die zur Verfügung zu stellenden Daten und die technischen Anforderungen erlässt nach den Erfordernissen der Wirtschaftlichkeit und den technischen Gegebenheiten der Bundesminister für Wirtschaft, Familie und Jugend im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40138266","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 47","id":"NOR40138271","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
 
 **ABSCHNITT VIII**
 **Verwaltungsabgaben und Kosten**
@@ -565,7 +566,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 56. (Anm.: Änderung des Allgemeinen Grundbuchsanlegungsgesetzes, BGBl. Nr. 2/1930)
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40138267","since":"2012-04-25","amended_by":"BGBl. I Nr. 31/2012"} -->
+<!-- {"label":"§ 57","id":"NOR40138272","since":"2012-05-07","amended_by":"BGBl. I Nr. 31/2012"} -->
 
 **ABSCHNITT XIII**
 **Schlußbestimmungen**
