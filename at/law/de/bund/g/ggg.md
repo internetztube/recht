@@ -89,10 +89,10 @@ Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer beziehungsweise der 
 (3) Wenn ein Betrag in anderer Währung als Euro die Grundlage für die Gebührenermittlung bildet, so ist der entsprechende Eurobetrag nach den für den Bereich der Verkehrsteuern vom Bundesminister für Finanzen verlautbarten Umrechnungswerten zu ermitteln.
 
 ## Art. 1 § 6a
-<!-- {"label":"Art. 1 § 6a","id":"NOR40133351","since":"2012-01-01","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"Art. 1 § 6a","id":"NOR40133350","since":"2012-05-07","amended_by":"BGBl. I Nr. 112/2011"} -->
 
 **Elektronische Einsicht**
-§ 6a. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung ist bei einer Einsicht in Geschäftsbehelfe des Exekutionsverfahrens (§ 73a der Exekutionsordnung) eine Justizverwaltungsgebühr von 0,04 Cent je dem Einsichtnehmenden übermitteltem Zeichen, bei einer Einsicht in die Geschäftsregister der Verfahrensautomation Justiz eine Justizverwaltungsgebühr von 20 Cent je abgefragtem Geschäftsfall und bei einer Einsicht in die Urkundensammlung des Grundbuchs eine Justizverwaltungsgebühr von 70 Cent je abgefragter Urkunde zu entrichten. Wird zur Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist die Justizverwaltungsgebühr dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
+§ 6a. (1) Für die Inanspruchnahme automationsunterstützter Datenübermittlung ist bei einer Einsicht in Geschäftsbehelfe des Exekutionsverfahrens (§ 73a der Exekutionsordnung) eine Justizverwaltungsgebühr von 0,04 Cent je dem Einsichtnehmenden übermitteltem Zeichen, bei einer Einsicht in die Geschäftsregister der Verfahrensautomation Justiz eine Justizverwaltungsgebühr von 20 Cent je abgefragtem Geschäftsfall zu entrichten. Wird zur Einsicht eine Übermittlungsstelle in Anspruch genommen, so ist die Justizverwaltungsgebühr dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 112/2011)
 (3) Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
 
@@ -385,7 +385,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40137633","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40137629","since":"2012-05-07","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -406,7 +406,7 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 | über | 210 000 Euro bis | 280 000 Euro | 5 292 Euro |
 | über | 280 000 Euro bis | 350 000 Euro | 6 615 Euro |
 | über | 350 000 Euro | 1,2% vom jeweiligen Streitwert zuzüglich 2 525 Euro |
-| II. Pauschalgebühren im sozialgerichtlichen Verfahren für die Beiziehung eines vom Bundesministerium für Justiz (Justizbetreuungsagentur) zur Verfügung gestellten Dolmetschers | 159 Euro je Sprache |
+| II. Pauschalgebühren im sozialgerichtlichen Verfahren für die Beiziehung eines vom Bundesministerium für Justiz (Justizbetreuungsagentur) zur Verfügung gestellten Dolmetschers | 167 Euro je Sprache |
 **Anmerkungen**
 1. Der Pauschalgebühr nach Tarifpost 1 unterliegen alle mittels Klage einzuleitenden gerichtlichen Verfahren in bürgerlichen Rechtssachen, Verfahren über Nichtigkeitsbeschwerden gegen Erkenntnisse der Börsenschiedsgerichte, Bestandverfahren, Verfahren über Anträge auf Erlass eines Europäischen Zahlungsbefehls und Verfahren über Beweissicherungsanträge. Die Pauschalgebühr ist ohne Rücksicht darauf zu entrichten, ob das Verfahren bis zum Ende durchgeführt wird.
 2. Die Pauschalgebühr nach Tarifpost 1 ist auch für prätorische Vergleiche (§ 433 ZPO) sowie für Verfahren zur Erlassung einstweiliger Verfügungen außerhalb eines Zivilprozesses zu entrichten; in diesen Fällen ermäßigt sich die Pauschalgebühr nach Tarifpost 1 auf die Hälfte.
@@ -555,7 +555,28 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 | 5. Anmerkungen der Rangordnung der beabsichtigten Verpfändung, | vom Wert des Rechtes | 6 vT |
 | 6. nachträgliche Eintragung des Pfandrechtes in der angemerkten Rangordnung der beabsichtigten Verpfändung; | vom Wert des Rechtes | 6 vT |
 | c) (Anm.: aufgehoben durch BGBl. I Nr. 131/2001) |
-| d) Abschriften aus dem Hauptbuch des Grundbuchs und aus dessen Hilfsverzeichnissen | für je 850 angefangene Zeilen | 11 Euro |
+| d) Auszüge aus dem Hauptbuch des Grundbuchs und aus dessen Hilfsverzeichnissen | 13 Euro |
+| e) Abfragen nach §§ 6 und 7 GUG |
+| 1. Vollabfrage einer Einlagezahl (GBAuszug aktuell) | je abgefragter EZ | 3,20 Euro |
+| 2. Abfrage des A-, B- oder CBlattes einer EZ (GBTeilauszug aktuell) | je abgefragtem Blatt einer EZ | 1,70 Euro |
+| 3. Abfrage der letzten Tagebuchzahl (Plombe) | je abgefragter TZ | 1,60 Euro |
+| 4. Abfrage der Urkundensammlung | je abgefragter Urkunde | 1 Euro |
+| 5. Abfrage des Personenverzeichnisses | je abgefragter Person | 1,60 Euro |
+| 6. Abfrage der historischen Einlagezahl (Verzeichnis der gelöschten Eintragungen) | aa) für die letzten fünf Jahre | 1,60 Euro |
+| bb) ohne zeitliche Begrenzung | 3,80 Euro |
+| 7. GBAuszug zu einem bestimmten Stichtag | je abgefragter EZ | 3,80 Euro |
+| 8. GBTeilauszug zu einem bestimmten Stichtag | je abgefragtem Blatt einer EZ | 2,20 Euro |
+| 9. Abfrage der letzten TZ (Plombe) zu einem bestimmten Stichtag | je abgefragter TZ | 1,90 Euro |
+| 10. Abfrage der Informationen zu einer Tagebuchzahl (Zusatzinformation) | je abgefragter TZ | 1,60 Euro |
+| 11. Suche nach Kaufverträgen je Katastralgemeinde (KG) | je abgefragter KG | 1,60 Euro |
+| 12. Informationen zu einer Liegenschaftsgruppe im Gruppenverzeichnis | je Liegenschaftsgruppe | 1,60 Euro |
+| 13. Abfrage aus der Digitalen Katastralmappe (DKM-Grafik) je in der Grafik dargestelltem Naturmaß | aa) bis zu 500m bb) bis zu 1 000m cc) bis zu 2 000m | 3,20 Euro 11 Euro 42 Euro |
+| 14. Auszug aus dem Grundstücksverzeichnis ohne Grundstücksadresse (GSTAuszug) | aa) für 1 bis 10 Grundstücke | 3,20 Euro |
+| bb) für 11 bis 100 Grundstücke | 11 Euro |
+| 15. Auszug aus dem Grundstücksverzeichnis mit Grundstücksadresse | aa) für 1 bis 10 Grundstücke | 3,40 Euro |
+| bb) für 11 bis 100 Grundstücke | 13 Euro |
+| 16. Suche nach Grundstücksadressen im Anschriftenverzeichnis (Adresssuche) | aa) bis zu 10 Treffern bb) bis zu 100 Treffern cc) bis zu 1 000 Treffern | 1 Euro 3,20 Euro 32 Euro |
+| 17. Abfragen nach Z 1 bis 3 sowie Z 5 bis 12 von Körperschaften öffentlichen Rechts | je abgefragter EZ, TZ, KG, Liegenschaftsgruppe, Person oder je abgefragtem Blatt | 1,50 Euro |
 **Anmerkungen**
 Zu a:
 1. Der Eingabengebühr nach Tarifpost 9 lit. a unterliegen alle Eingaben um Eintragung in das Grundbuch (Landtafel, Eisenbahnbuch, Bergbuch). Unter die Gebührenpflicht nach Tarifpost 9 lit. a fallen auch alle Anträge im Sinne des § 4 LiegTeilG auf Einleitung des Aufforderungsverfahrens, der Antrag des Erstehers nach § 237 EO und die Rechtsmittelschriften gegen Beschlüsse des Grundbuchsgerichtes.
@@ -584,9 +605,11 @@ erworben werden.
 - d) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 - e) die Eintragung einer Ersatzhypothek nach § 222 EO.
 Zu c und d:
-13. (Anm.: aufgehoben durch BGBl. Nr. 694/1991)
-14. Die Gebühren für Abfragen nach den §§ 6 und 7 GUG bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
-15. Abschriften aus dem Hauptbuch des Grundbuchs und aus dessen Hilfsverzeichnissen werden erst ausgefolgt, wenn die Gebühr hiefür beigebracht wird.
+13. Die Übermittlungs- und Verrechnungsstellen können bei Abfragen nach Tarifpost 9 lit. e einen von der Bundesministerin für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag in Rechnung stellen.
+14. Die Voraussetzungen zur Beauftragung als Übermittlungs- und Verrechnungsstelle für geeignete Rechtsträger legt die Bundesministerin für Justiz im Vertragsweg fest. Die Bundesrechenzentrum GmbH fungiert als Übermittlungs- und Verrechnungsstelle für die Körperschaften öffentlichen Rechts und hat die Gebühr nach Tarifpost 9 lit. e Z 17 auf Grund der Verrechnungsvorgabe der Bundesministerin für Justiz an den Bund zu entrichten.
+15. Auszüge aus dem Hauptbuch des Grundbuchs und aus dessen Hilfsverzeichnissen werden erst ausgefolgt, wenn die Gebühr hiefür beigebracht wird.
+16. Die Grundbuchsdatenbank ist eine geschützte Datenbank im Sinn von § 76c Urheberrechtsgesetz. Der Bund ist im Sinn von § 76d Urheberrechtsgesetz Inhaber des Schutzrechtes an dieser Datenbank. Die Befugnis zur Grundbuchsabfrage nach Tarifpost 9 lit. e und die Entrichtung der Gebühren nach dieser Tarifpost berechtigen nicht zu Verwertungshandlungen, die dem Bund als Datenbankhersteller nach §§ 76c ff. Urheberrechtsgesetz vorbehalten sind.
+17. (Anm.: aufgehoben durch BGBl. I Nr. 112/2011)
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 10 | D. Firmenbuch- und Schiffsregistersachen |
 | I. Firmenbuch |
@@ -615,12 +638,12 @@ Zu c und d:
 | 5a. Einreichung des Jahresabschlusses und des Konzernabschlusses | 19 Euro |
 | 6. Einbringung | 86 Euro |
 | 7. Vermögensübertragung | 86 Euro |
-| 8. Übernahme oder Übertragung von Betrieben/Teilbetrieben | 86 Euro |
+| 8. Übernahme oder Übertragung von Betrieben/Teilbetrieben | 86Euro |
 | 9. Umwandlung einer Kapitalgesellschaft gemäß UmwG | 340 Euro |
 | 10. Umwandlung einer Kapitalgesellschaft gemäß AktG 1965 und SEG sowie einer Genossenschaft nach dem SCEG | 194 Euro |
 | 11. Spaltung | 312 Euro |
 | 12. Realteilung einer Personengesellschaft | 174 Euro |
-| 13. Verschmelzung | 2312 Euro |
+| 13. Verschmelzung | 312 Euro |
 | 13a. Ausschluss von Minderheitsgesellschaftern | 297 Euro |
 | 14. Gesellschaftsvertrag (Erklärung über die Errichtung einer Gesellschaft mit beschränkter Haftung), Genossenschaftsvertrag und Gründungsvertrag einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV) | 97 Euro |
 | 15. Satzung, Stiftungs(zusatz)urkunde, Verlegungsplan, die beabsichtigte Verlegung des Sitzes einer Europäischen Gesellschaft (SE) oder einer Europäischen Genossenschaft (SCE) in einen anderen Mitgliedstaat, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Gesellschaft auf eine Kapitalgesellschaft oder eine Europäische Gesellschaft (SE) mit Sitz im Ausland, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE | 145 Euro |
@@ -709,8 +732,8 @@ Zu Z IV:
 | über | 7 270 Euro bis | 36 340 Euro | 38 Euro |
 | über | 36 340 Euro bis | 72 670 Euro | 51 Euro |
 | über | 72 670 Euro |
-| für jede weitere angefangene 72 670 Euro | je 24 Euro mehr |
-| 2. wenn der Wert nicht bestimmbar ist | 12 Euro |
+| für jede weitere angefangene 72 670 Euro | je 25 Euro mehr |
+| 2. wenn der Wert nicht bestimmbar ist | 13 Euro |
 | b) Beglaubigungen von Abschriften, die von den Parteien überreicht werden; | für jede angefangene Seite der Abschrift | 2 Euro |
 | c) | 1. Aufnahme von Urkunden über Rechtsgeschäfte, die einer gerichtlichen Beurkundung bedürfen, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
 | 2. Aufnahme von Testamenten, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
@@ -800,7 +823,7 @@ Zu Z IV:
 | 14 | Pauschalgebühren: |
 | 1. für das Zeugnis über das in Österreich geltende Recht (§ 186 Abs. 2 AußStrG), | 53 Euro |
 | 2. für Zwischenbeglaubigungen von Urkunden für den Auslandsverkehr, | 13 Euro |
-| 3. für Anträge um Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste oder um Rezertifizierung (§§ 4, 6 SDG) ... | 50 Euro |
+| 3. für Anträge um Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste oder um Rezertifizierung (§§ 4, 6 SDG) ... | 53 Euro |
 | 3a. für die Zusatzeintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste gemäß § 3a Abs. 5 SDG im ersten Kalenderjahr | 183 Euro |
 | in jedem weiteren Kalenderjahr | 37 Euro |
 | 4. für Anträge um Eintragung in die Liste der Verteidiger in Strafsachen(§ 39 Abs. 3 1975) | 84 Euro |
@@ -813,8 +836,8 @@ Zu Z IV:
 | 9. für Anträge auf Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 24 Abs. 1 des Zivilrechts-Mediations-Gesetzes) |
 | a) von Ausbildungseinrichtungen | 1 172 Euro |
 | b) von Lehrgängen | 586 Euro |
-| 10. für Anträge auf Aufrechterhaltung der Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 25 Abs. 1 des Zivilrechts-Mediations-Gesetzes) | 1 172 Euro |
-| 11. für Anträge auf Erteilung einer Registerauskunft für einen Verband (§ 2 Abs. 1 Verbandsverantwortlichkeitsgesetz) über strafgerichtliche Verurteilungen und Strafverfahren (§ 89m Abs. 1 Z 1 und 2 GOG) | je angefragtem Rechtsträger 50 Euro |
+| 10. für Anträge auf Aufrechterhaltung der Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 25 Abs. 1 des Zivilrechts-Mediations-Gesetzes) | 1172Euro |
+| 11. für Anträge auf Erteilung einer Registerauskunft für einen Verband (§ 2 Abs. 1 Verbandsverantwortlichkeitsgesetz) über strafgerichtliche Verurteilungen und Strafverfahren (§ 89m Abs. 1 Z 1 und 2 GOG) | je angefragtem Rechtsträger 53 Euro |
 | 12. für gesellschafts- und firmenbuchrechtliche Veröffentlichungen, die ein Rechtsträger aufgrund gesetzlicher Ermächtigung in der Ediktsdatei selbst vornimmt | 106 Euro pro Kalenderjahr |
 **Anmerkungen**
 1. Die in der Tarifpost 14 Z 2 angeführte Amtshandlung wird erst vorgenommen, wenn die Gebühr hiefür beigebracht wird.
