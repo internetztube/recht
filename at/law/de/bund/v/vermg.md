@@ -137,7 +137,7 @@ language_status: "official"
 - 4. die Orientierungsnummer (Hausnummer, Konskriptionsnummer, ua.),
 - 5. die Katastralgemeinde und die Grundstücksnummer(n), auf die sich die Adresse bezieht,
 - 6. die repräsentative Koordinate im System der Landvermessung als räumliche Referenz der Adresse,
-- 7. die Postleitzahl und etwaige sonstige Bezeichnungen zum leichteren Auffinden der Adresse, wie Vulgo- und Hofnamen,
+- 7. die Postleitzahl, den Zustellort und etwaige sonstige Bezeichnungen zum leichteren Auffinden der Adresse, wie Vulgo- und Hofnamen,
 - 8. die Eignung für Wohnzwecke,
 - 9. von der Gemeinde allenfalls gemachte sonstige Angaben und
 - 10. den vom Adressregister vergebenen Adresscode.
@@ -455,9 +455,9 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 3. alle erforderlichen Vermessungszeichen vorübergehend und Grenzzeichen anzubringen.
 (2) Bei Ausübung der Befugnisse nach Abs. 1 sind Beeinträchtigungen der Ausübung von Rechten an den Grundstücken soweit wie möglich zu vermeiden.
 (3) Für die Schadloshaltung gemäß § 1323 des allgemeinen bürgerlichen Gesetzbuches für Schäden, die durch Arbeiten nach Abs. 1 entstehen, haben die Bestimmungen des § 5 Anwendung zu finden.
-(4) Vermessungen für die in den §§ 34 und 52 Z 5 angeführten Zwecke sind gemäß § 36 durchzuführen.
+(4) Vermessungen für die in den §§ 34, 35 und 52 Z 5 angeführten Zwecke sind gemäß § 36 durchzuführen.
 (5) Die Pläne über Vermessungen nach Abs. 4 haben neben den in § 37 angeführten Angaben einen Hinweis auf die Berechtigung des Planverfassers zu enthalten. Werden von einer Teilung sowohl im Grenzkataster als auch im Grundsteuerkataster enthaltene Grundstücke betroffen, so ist der Plan derart anzulegen, dass sämtliche Grenzen der ersteren festgelegt sind.
-(6) Sind von Plänen über Vermessungen nach Abs. 4 Grundstücke betroffen, die noch nicht im Grenzkataster enthalten sind, so ist ein beurkundetes Protokoll über die Festlegung des Grenzverlaufes anzuschließen. Wenn die Unterschriften der Eigentümer der angrenzenden Grundstücke zum Verlauf der Grenze dieser Grundstücke (Zustimmungserklärungen) nicht zu erlangen waren, hat der Plan eine Erklärung des Planverfassers hierüber unter Angabe der Namen und Adressen der betreffenden Eigentümer zu enthalten. Bei Mappenberichtigungen hat das Protokoll überdies die Erklärung der Eigentümer zu enthalten, dass der Grenzverlauf seit der letzten Vermessung unverändert geblieben ist.
+(6) Sind von Plänen über Vermessungen nach Abs. 4 Grundstücke betroffen, die noch nicht im Grenzkataster enthalten sind, so ist ein beurkundetes Protokoll über die Festlegung des Grenzverlaufes anzuschließen. Wenn die Unterschriften der Eigentümer der angrenzenden Grundstücke zum Verlauf der Grenze dieser Grundstücke (Zustimmungserklärungen) nicht zu erlangen waren, hat das Protokoll eine Erklärung des Planverfassers hierüber unter Angabe der Namen und Adressen der betreffenden Eigentümer zu enthalten. Bei Mappenberichtigungen hat das Protokoll überdies die Erklärung der Eigentümer zu enthalten, dass der Grenzverlauf seit der letzten Vermessung unverändert geblieben ist.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40100064","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
@@ -493,6 +493,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 3. Amtshandlungen nach den §§ 12 (auf Antrag des Eigentümers), 18, 34, 38 Abs. 1 Z 1 (auf Antrag des Eigentümers), 39, 40 und 41 sowie Beurkundungen gemäß § 13 des Liegenschaftsteilungsgesetzes.
 (3) Für Abschriften aus dem Hauptbuch des Grundbuches und aus den Hilfsverzeichnissen sind Gerichtsgebühren gemäß den Tarifposten des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984, in der jeweils geltenden Fassung zu entrichten.
 (4) Auszüge gemäß Abs. 2 und Abschriften gemäß Abs. 3 sind nur auf Antrag amtlich zu beglaubigen. Auszüge und Abschriften, die nicht amtlich beglaubigt sind und im Wege der automationsunterstützten Datenverarbeitung hergestellt werden, sind von den Stempelgebühren befreit.
+(5) Die besonderen Verwaltungsabgaben gemäß Abs. 2 und die Gerichtsgebühren für Abschriften aus dem Grundbuch gemäß Abs. 3 sind vom Bundesamt für Eich- und Vermessungswesen automationsunterstützt vorzuschreiben.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40100068","since":"2008-07-04","amended_by":"BGBl. I Nr. 100/2008"} -->
@@ -601,7 +602,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (6) § 8 Z 2, § 9 Abs. 1, 2 und 7, § 14 Abs. 1, § 18, § 20, § 37, § 39, § 43Abs. 5 und 6, § 45, § 46, § 47 Abs. 2 Z 3 und Abs. 3 in der Fassung des BGBl. I Nr. 100/2008 treten mit 1. Jänner 2009 in Kraft. Der Zeitpunkt der technischen Umsetzung des Geschäftsregisters und der Trennstücktabelle gemäß § 9 Abs. 2 Z 4 sowie der Ersichtlichmachung gemäß § 8 Z 2 lit. c wird nach Maßgabe der technischen und personellen Möglichkeiten mit Verordnung des Bundesministers für Wirtschaft, Familie und Jugend festgesetzt.
 (7) Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit dem Inkrafttreten der durchzuführenden Gesetzesbestimmung wirksam werden.
 (8) Bis zur Erlassung einer Verordnung gemäß § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 bleibt § 46 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 100/2008 in Kraft.
-(Anm.: (Abs. 9 tritt mit 7.5.2012 in Kraft)
+(9) Mit erfolgter Umschreibung des Grundbuches gemäß § 2a Abs. 1 GUG sind je Katastralgemeinde alle umgeschriebenen Grundstücke im Amtsblatt für das Vermessungswesen kundzumachen. Innerhalb von sechs Monaten nach dieser Kundmachung können die betroffenen Eigentümer Rechtsmittel oder Rechtsbehelfe hinsichtlich der Richtigkeit der Grenzkatastereigenschaft der umgeschriebenen Grundstücke beim Vermessungsamt erheben. Nach Ablauf von sechs Monaten nach Kundmachung im Amtsblatt für das Vermessungswesen können keine Rechtsmittel oder Rechtsbehelfe mehr gegen die Einverleibung eines Grundstückes in den Grenzkataster mehr erhoben werden.
 (10) § 3 Abs. 2 und Abs. 4, § 9a Abs. 2 Z 7, § 18a Abs. 2, § 37 Abs. 3, § 39 Abs. 5, § 43 Abs. 4 und Abs. 6, § 47 Abs. 5, § 57 Abs. 9 in der Fassung BGBl. I Nr. 31/2012 treten mit 7. Mai 2012 in Kraft.
 
 ## § 58
