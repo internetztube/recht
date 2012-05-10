@@ -77,7 +77,7 @@ language_status: "official"
 (6) In Betrieben, wo mehrere Untersuchungsorgane gleichzeitig tätig sind, sind im Rahmen der Diensteinteilung Untersuchungsteams unter Leitung eines dienstführenden amtlichen Tierarztes zu bilden. Weiters ist vom Landeshauptmann ein für den Betrieb hauptverantwortlicher amtlicher Tierarzt, der für die Organisation des ordnungsgemäßen Ablaufes der Schlachttier- und Fleischuntersuchung und der vorgeschriebenen Kontrollen im Betrieb verantwortlich ist, und ein Stellvertreter zu bestellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40115805","since":"2010-01-22","amended_by":"BGBl. II Nr. 29/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40139217","since":"2012-05-10","amended_by":"BGBl. II Nr. 156/2012"} -->
 
 **Aufzeichnungen der Schlachttier- und Fleischuntersuchung**
 § 8. (1) Die Ergebnisse der Schlachttier- und Fleischuntersuchung gemäß Abs. 2 sind unter Verantwortung des amtlichen Tierarztes in das gemäß Anhang I, Abschnitt II, Kapitel I, Z 3 der Verordnung (EG) Nr. 854/2004 eingerichtete Register der Schlachttier- und Fleischuntersuchung, das einen Teil des Verbrauchergesundheitsinformationssystems darstellt, einzutragen. Der Landeshauptmann hat für die Datenerhebung am Schlachthof und deren Überspielung in die genannte Datenbank auch von den Betrieben eingerichtete, mit der genannten Datenbank kompatible Datenerfassungssysteme heranzuziehen. Dabei ist in größtmöglichem Umfang auf die vom Betrieb zur Verfügung gestellten Daten und personellen Hilfestellungen zurückzugreifen. Werden derartige Datenerfassungssysteme von den Betrieben nicht zur Verfügung gestellt, so hat die Datenerfassung über vom Landeshauptmann zu betreibende Eingabestellen zu erfolgen.
@@ -89,7 +89,7 @@ language_status: "official"
 - 5. das System muss zum Datenabgleich mit dem Register der Schlachttier- und Fleischuntersuchung kompatibel ausgestaltet sein;
 - 6. die Übertragungswege zum Register der Schlachttier- und Fleischuntersuchung und den Untersuchungsstellen gemäß LMSVG müssen zum Zwecke des Datenschutzes gesichert sein.
 (1b) Die gemäß Abs. 2 erhobenen Daten sind dem Schlachthofbetreiber, dem Herkunftsbetrieb der Tiere und seinem Betreuungstierarzt, dem Landeshauptmann, dem Bundesminister für Gesundheit und der Statistik Austria zugänglich zu machen. Die Ergebnisse der Rückstandsuntersuchungen dürfen dem Herkunftsbetrieb der Tiere und dessen Betreuungstierarzt nur dann zugänglich gemacht werden, wenn die Beweissicherung zur Aufklärung der Ursache des nachgewiesenen Rückstandes nicht beeinflusst wird. Dem Schlachthofbetreiber sind nur jene Ergebnisse der Rückstandsuntersuchungen bekannt zu geben, soweit diese für die Beurteilung der Tierkörper relevant sind.
-(1c) Die Pflicht zur Aufzeichnung und Meldung besteht auch für alle nicht durch das Register der Schlachttier- und Fleischuntersuchung erfassten Untersuchungen und Kontrollen auf Basis der §§ 51 und 54 bis 59 LMSVG entsprechend den Erlässen des Bundesministers für Gesundheit.
+(1c) Die Pflicht zur Aufzeichnung und Meldung besteht auch für alle nicht durch das Register der Schlachttier- und Fleischuntersuchung erfassten Untersuchungen und Kontrollen auf Basis der §§ 51 und 53 bis 59 LMSVG entsprechend den Erlässen des Bundesministers für Gesundheit.
 (2) Jedes Untersuchungsorgan hat - allenfalls unter Mithilfe des Schlachthofbetreibers - bei der Schlachttier- und Fleischuntersuchung zumindest folgende Daten aufzuzeichnen und zu melden:
 - 1. Zahl, Herkunft, Alter und Kennzeichnungen sämtlicher zur Untersuchung angemeldeter Tiere,
 - 2. die Ergebnisse der Untersuchungen der lebenden Tiere vor der Schlachtung, der Tierkörper - einschließlich der Nebenprodukte der Schlachtung - nach der Schlachtung sowie allfälliger zusätzlicher Untersuchungen gemäß §§ 55 bis 58 LMSVG, aufgegliedert nach Tierarten und Tierkategorien, wobei die Beanstandungsgründe in Form eines Code-Systems zu erfassen sind,
@@ -101,13 +101,15 @@ Diese Aufzeichnungs- und Meldepflichten gelten für Wild aus freier Wildbahn sin
 (6) Meldungen an ausländische Behörden bzw. Herkunftsbetriebe sind entsprechend der Verordnung (EG) Nr. 2074/2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004 (Text von Bedeutung für den EWR), (ABl Nr. L 338 vom 22.12.2005 S. 27) über das Bundesministerium für Gesundheit, Familie und Jugend durchzuführen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40115806","since":"2010-01-22","amended_by":"BGBl. II Nr. 29/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40139218","since":"2012-05-10","amended_by":"BGBl. II Nr. 156/2012"} -->
 
 **Zusätzliche Untersuchungen**
 § 9. (1) Ergibt die Untersuchung einen Verdacht auf krankhafte Veränderungen, so sind vom amtlichen Tierarzt weitere geeignete Untersuchungen, wie zum Beispiel mikrobiologische Untersuchungen, durchzuführen oder zu veranlassen.
 (2) Liegt ein Verdacht auf Fleischmängel vor, so sind die erforderlichen Untersuchungen, zum Beispiel Koch- oder Bratprobe, pH-Messung sowie die Untersuchung auf Ausblutung, Tiefenfäulnis, Farbstoffe und dergleichen, vorzunehmen.
 (3) Besteht der Verdacht, dass im Fleisch Stoffe im Sinne des Anhanges der Rückstandskontrollverordnung 2006 vorhanden sind, die nach Art und Menge geeignet sind, die menschliche Gesundheit zu schädigen oder zu gefährden, so sind weitere Untersuchungen zu veranlassen und Proben an eine hierfür zugelassene Untersuchungsanstalt einzusenden. Die Bestimmungen des § 10 Abs. 2 und 3 sind anzuwenden.
 (4) Für die Übermittlung der Begleitdokumente von den gemäß §§ 55 bis 58 LMSVG einzusendenden Proben an die Untersuchungsstellen gemäß LMSVG und die Rückübermittlung der Ergebnisse sind, soweit als möglich und gemäß den Erlässen des Bundesministers für Gesundheit, die in § 8 Abs. 1 genannten Datensysteme zu verwenden.
+(5) Sind von Schlachtkörpern Proben zur Untersuchung auf Trichinen gemäß § 55 Abs. 1 Z 1 LMSVG zu entnehmen und erfolgt die Untersuchung nicht direkt in einem im Schlacht- oder Wildbearbeitungsbetrieb befindlichen Labor, so sind die Proben nach der Entnahme gemäß Art. 11 Abs. 7 der Verordnung (EG) Nr. 882/2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz, ABl. Nr. L 165 vom 30. April 2004, zuletzt geändert durch die Verordnung (EU) Nr. 880/2011, ABl. Nr. L 228 vom 3. September 2011, zu kennzeichnen und zur Untersuchung einzusenden. Die Einsendung oder der Transport der Proben kann auch durch den Schlacht- oder Wildbearbeitungsbetrieb durchgeführt werden. Die Einsendung hat an ein Labor gemäß Art. 12 der Verordnung (EG) Nr. 882/2004, das vom Landeshauptmann zu benennen ist, zu erfolgen, wobei der Betrieb entsprechende Labors vorschlagen kann.
+(6) Erfolgt die Einsendung der Proben durch den amtlichen Tierarzt, hat das Labor das Untersuchungsergebnis diesem zu übermitteln. Erfolgt die Einsendung durch den Schlacht- oder Wildbearbeitungsbetrieb, hat dieser das vom Labor erhaltene Untersuchungsergebnis unverzüglich dem amtlichen Tierarzt zu übermitteln oder dessen unverzügliche Übermittlung durch das untersuchende Labor unter Nennung des Unternehmens zu veranlassen. Der amtliche Tierarzt hat das Untersuchungsergebnis bei der Beurteilung der Tiere zu berücksichtigen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40115807","since":"2010-01-22","amended_by":"BGBl. II Nr. 29/2010"} -->
@@ -140,26 +142,27 @@ Diese Aufzeichnungs- und Meldepflichten gelten für Wild aus freier Wildbahn sin
 Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. Nr. L 18 vom 23. Jänner 2003) tierseuchenrechtlichen Beschränkungen unterliegen, für die aber kein Schlachtverbot besteht, sofern keine sonstigen Beanstandungsgründe vorliegen und durch die Bundesministerin für Gesundheit und Frauen keine diesbezüglichen Ausnahmen oder abweichenden Bestimmungen erlassen wurden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40115808","since":"2011-01-01","amended_by":"BGBl. II Nr. 29/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40139219","since":"2012-05-10","amended_by":"BGBl. II Nr. 156/2012"} -->
 
 **Beurteilung nach mikrobiologischen Kriterien**
 § 13. (1) Nach den Ergebnissen der mikrobiologischen Fleischuntersuchung ist das Fleisch in folgender Weise zu beurteilen:
 - 1. Sind Erreger einer anzeigepflichtigen Tierseuche nachgewiesen worden und ist gemäß Verordnung (EG) Nr. 854/2004 nichts anderes festgelegt, so ist gemäß dem Tierseuchengesetz vorzugehen.
 - 2. Werden humanpathogene Mikroorganismen oder humanpathogene Stoffwechselprodukte in einer der Muskelproben oder in einem der Muskellymphknoten nachgewiesen, so ist das Fleisch im Sinne des Anhangs I, Abschnitt II, Kapitel V, Z 1 lit. f der Verordnung (EG) Nr. 854/2004 genussuntauglich. Erfolgt der Nachweis nur in den Organen, so sind nur diese genussuntauglich.
 - 3. Sind in Muskelproben andere als die unter Z 2 genannten Mikroorganismen hochgradig vorhanden, so liegen fortgeschrittene Fäulnis oder Zersetzungsvorgänge vor, und das Fleisch ist genussuntauglich.
-(2) Wenn bei Geflügel einer Herde, nach einer Untersuchung gemäß § 37 Abs. 1 oder 2 der Geflügelhygieneverordnung 2007, BGBl. II Nr. 100/2007, oder bei nicht aus Österreich stammendem Geflügel nach einer dieser gleichwertigen Untersuchung kein negativer Salmonellenbefund vorliegt, so sind diese Herden gesondert zu schlachten, die Schlachtkörper dieser Herden zu den Stichproben gemäß der Verordnung (EG) Nr. 2073/2005 über mikrobiologische Kriterien für Lebensmittel, ABl. Nr. L 338 vom 22. Dezember 2005, berichtigt durch ABl. Nr. L 278 vom 10. Oktober 2006, heranzuziehen und entsprechend den Ergebnissen Maßnahmen zu setzen, wobei die Vorschriften für Hühner und Puten sinngemäß für alle Geflügelarten anzuwenden sind.
+(2) Wenn bei Geflügel einer Herde nach einer Untersuchung gemäß § 37 Abs. 1 oder 2 der Geflügelhygieneverordnung 2007, BGBl. II Nr. 100/2007, oder bei nicht aus Österreich stammendem Geflügel nach einer dieser gleichwertigen Untersuchung kein negativer Salmonellenbefund vorliegt, so sind diese Herden gesondert zu schlachten, die Schlachtkörper dieser Herden zu den Stichproben gemäß der Verordnung (EG) Nr. 2073/2005 über mikrobiologische Kriterien für Lebensmittel, ABl. Nr. L 338 vom 22. Dezember 2005, zuletzt geändert durch die Verordnung (EU) Nr. 1086/2011, ABl. Nr. L 281 vom 28. Oktober 2011, heranzuziehen und entsprechend den Ergebnissen die erforderlichen Maßnahmen zu setzen. Für anderes Geflügel als Hühner und Puten sind nur die Maßnahmen der Prozesshygienekriterien gemäß der Verordnung (EG) Nr. 2073/2005 anzuwenden.
 (3) Bei Hühnern und Puten ist Anhang II lit. E der Verordnung (EG) Nr. 2160/2003 zur Bekämpfung von Salmonellen und bestimmten anderen durch Lebensmittel übertragbaren Zoonoseerregern, ABl. Nr. L 325 vom 12. Dezember 2003, anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40076384","since":"2006-03-14"} -->
+<!-- {"label":"§ 14","id":"NOR40139220","since":"2012-05-10","amended_by":"BGBl. II Nr. 156/2012"} -->
 
 **Kennzeichnung**
 § 14. (1) Die Kennzeichnung hat gemäß Verordnung (EG) Nr. 854/2004 Anhang I Abschnitt I Kapitel III zu erfolgen.
-(2) Fleisch von Tieren, die der Trichinenuntersuchung unterliegen, das mittels Kompressionsmethode untersucht wurde und bei dem Trichinen nicht nachweisbar waren, und Fleisch von Tieren, die gemäß Anhang III Abschnitt I Kapitel VI der Verordnung (EG) Nr. 853/2004 außerhalb von Schlachtbetrieben notgeschlachtet wurden, das für genusstauglich befunden wurde, ist durch ein kreisrundes Genusstauglichkeitskennzeichen mit mindestens 3,5 cm Durchmesser zu kennzeichnen.
+(2) Fleisch von Tieren, die gemäß Anhang III Abschnitt I Kapitel VI der Verordnung (EG) Nr. 853/2004 außerhalb von Schlachtbetrieben notgeschlachtet wurden, das für genusstauglich befunden wurde, ist durch ein kreisrundes Genusstauglichkeitskennzeichen mit mindestens 3,5 cm Durchmesser zu kennzeichnen.
 (3) Das in Abs. 2 genannte Genusstauglichkeitskennzeichen hat den Namen des Landes, in dem die Untersuchung erfolgt ist, oder eine Abkürzung hiervon zu enthalten.
 (4) Die in Abs. 1 und 2 genannten Genusstauglichkeitskennzeichen haben eine Zahl zur Identifizierung des begutachtenden amtlichen Tierarztes oder des Untersuchungsteams oder im Falle des § 19 Abs. 3 des amtlichen Fachassistenten zu enthalten. Über die zugeordneten, auf den Genusstauglichkeitskennzeichen aufscheinenden Zahlen hat der Landeshauptmann Aufzeichnungen zu führen.
 (5) Fleisch von Tieren, welches im Falle von Tierseuchen nach § 12 als tauglich nach Brauchbarmachung beurteilt wurde, ist mit einem Genusstauglichkeitskennzeichen gemäß Abs. 1 zu kennzeichnen, wobei der Stempelaufdruck entsprechend der Richtlinie 2002/99/EG mit einem schräg liegenden Kreuz, bestehend aus zwei senkrecht zueinander laufenden Strichen, so durchgestrichen sein muss, dass der Schnittpunkt des Kreuzes im Mittelpunkt des Genusstauglichkeitskennzeichens liegt und dessen Angaben lesbar bleiben.
 (6) Genussuntaugliche Schlachtkörper sind mit liegenden Kreuzen mit einer Balkenlänge von mindestens 6 cm und einer Balkenstärke von ca. 1 cm zu kennzeichnen. Die liegenden Kreuze sollen einen Abstand von ca. 1 cm aufweisen.
+(7) Wird frisches Fleisch gemäß Anhang III, Abschnitt I, Kapitel VI, Z 9 der Verordnung (EG) Nr. 853/2004 oder daraus hergestellte Fleischerzeugnisse, Fleischzubereitungen und Faschiertes oder Faschiertes gemäß § 7 der Lebensmittelhygiene-Anpassungsverordnung, BGBl. II Nr. 91/2006, mit einem Identitätskennzeichen versehen, so ist ein kreisrundes Kennzeichen zu verwenden, das die Zulassungsnummer des Betriebes mit einem vorangestellten „AT“ enthält, wobei der Ausdruck „EG“ nicht anzuführen ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40076385","since":"2006-03-14"} -->
@@ -308,12 +311,13 @@ Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtl
 - 14. Kollagen-Verordnung, BGBl. II Nr. 535/2003.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40115809","since":"2010-01-22","amended_by":"BGBl. II Nr. 29/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40139221","since":"2012-05-10","amended_by":"BGBl. II Nr. 156/2012"} -->
 
 **Übergangsbestimmung**
 § 30. (1) Der Landeshauptmann hat die Untersuchungspläne gemäß § 7 Abs. 4 bis 31. August 2006 zu erstellen. Die Bestimmungen des § 10 Abs. 1 und 2 Fleischuntersuchungsverordnung, BGBl. Nr. 395/1994, zuletzt geändert durch die Verordnung BGBl. II Nr. 236/2004, bleiben bis 31. August 2006 weiter in Kraft.
 (2) § 1 Abs. 2, § 7 Abs. 2, § 16 Abs. 2 und§ 17 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 82/2007, treten am 1. Mai 2007 in Kraft. § 8 und § 17 Abs. 1 in der Fassung von BGBl. II Nr. 82/2007, treten am 1. Jänner 2008 in Kraft.
 (3) Der Landeshauptmann hat die Bestimmungen des § 8 Abs. 1 bis 1b, Abs. 2 Z 2 und Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 29/2010 ab spätestens 1. Jänner 2011 anzuwenden. Die Bestimmungen des § 8 Abs. 1 der Fleischuntersuchungsverordnung 2006 in der Fassung BGBl. II Nr. 250/2008 bleiben bis 31. Dezember 2010 weiter in Kraft.
+(4) § 9 Abs. 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 156/2012 ist spätestens ab 1. Jänner 2014 anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40115810","since":"2010-01-22","amended_by":"BGBl. II Nr. 29/2010"} -->
@@ -367,14 +371,14 @@ Die in den Tabellen angegebenen Zeiten inkludieren auch geringfügig wechselnde 
 Als zusätzlicher Zeitaufwand sind die Schlachttieruntersuchung, ein mehr als geringfügiges Zurichten des Schlachtkörpers, eine Probenahme zur BSE-Testung, eine Probenahme für die mikrobiologische Untersuchung (MFU), eine Probenahme für die Untersuchung auf Rückstände oder für sonstige Untersuchungen, die Endbeurteilung von ausgeschleusten Tierkörpern, die Zusammenfassung und die Eingabe der Befunde in das Register der Schlachttier- und Fleischuntersuchung, soweit die Eingabe nicht direkt am Untersuchungsplatz erfolgte, sowie die Organisation der Schlachttier-und Fleischuntersuchung gemäß § 7 Abs. 6 entsprechend der tatsächlich durch den amtlichen Tierarzt oder amtlichen Fachassistenten aufgewendeten Zeit zu verrechnen, sofern nicht vom Landeshauptmann im Untersuchungsplan gemäß § 7 Abs. 4 hierfür Fixzeiten festgelegt sind.
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR40100194","since":"2008-07-15","amended_by":"BGBl. II Nr. 250/2008"} -->
+<!-- {"label":"Anl. 1a","id":"NOR40139222","since":"2012-05-10","amended_by":"BGBl. II Nr. 156/2012"} -->
 
 **Anhang Ia**
 **Berechnung der Großvieheinheiten gemäß § 7 Abs. 5**
 | Tiergattung | GVE |
 | Rinder bis 6 Wochen | 0.15 |
-| Rinder von 6 Wochen bis 6 Monate | 0.4 |
-| Rinder von 6 Monate bis 2 Jahre | 0.6 |
+| Rinder von 6 Wochen bis 8 Monate | 0.4 |
+| Rinder von 8 Monate bis 2 Jahre | 0.6 |
 | Rinder über 2 Jahre | 1.0 |
 | Einhufer bis 1 Jahr | 0.5 |
 | Einhufer über 1 Jahr | 1.0 |
