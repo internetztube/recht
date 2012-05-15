@@ -19,7 +19,7 @@ language_status: "official"
 Der Schulsprengel einer öffentlichen Volksschule umfasst die Gemeinde, in der sie errichtet ist. Hievon ausgenommen sind die in § 2 angeführten Volksschulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40003690","since":"2003-07-25"} -->
+<!-- {"label":"§ 2","id":"LBG40013341","since":"2012-05-15","amended_by":"LGBl. Nr. 36/2012"} -->
 
 **§ 2**
 Die Schulsprengel der nachstehenden öffentlichen Volksschulen umfassen die jeweils angeführten Gemeinden:
@@ -28,16 +28,18 @@ Die Schulsprengel der nachstehenden öffentlichen Volksschulen umfassen die jewe
 | 2. Draßburg: | Baumgarten und Draßburg |
 | 3. Dürnbach: | Schachendorf und Schandorf |
 | 4. Eberau: | Bildein und Eberau |
-| 5. Gattendorf: | Gattendorf und Potzneusiedl |
-| 6. Großmürbisch: | Großmürbisch und Kleinmürbisch |
-| 7. Inzenhof: | Inzenhof und Tschanigraben |
-| 8. Kittsee: | Edelstal und Kittsee |
-| 9. Kohfidisch: | Badersdorf und Kohfidisch |
-| 10. St. Michael im Burgenland: | Rauchwart und St. Michael im Burgenland |
-| 11. Siegendorf: | Siegendorf und Zagersdorf |
-| 12. Sigleß: | Krensdorf und Sigleß |
-| 13. Steinbrunn: | Steinbrunn und Zillingtal |
-| 14. Zemendorf: | Pöttelsdorf und Zemendorf |
+| 5. Forchtenstein: | Forchtenstein und die Rotte Heuberg der KG Ofenbach der Gemeinde Lanzenkirchen (Niederösterreich) |
+| 6. Gattendorf: | Gattendorf und Potzneusiedl |
+| 7. Großmürbisch: | Großmürbisch und Kleinmürbisch |
+| 8. Güssing | Güssing und Neustift bei Güssing |
+| 9. Inzenhof: | Inzenhof und Tschanigraben |
+| 10. Kittsee: | Edelstal und Kittsee |
+| 11. Kohfidisch: | Badersdorf und Kohfidisch |
+| 12. St. Michael im Burgenland: | Rauchwart und St. Michael im Burgenland |
+| 13. Siegendorf: | Siegendorf und Zagersdorf |
+| 14. Sigleß: | Krensdorf und Sigleß |
+| 15. Steinbrunn: | Steinbrunn und Zillingtal |
+| 16. Zemendorf: | Pöttelsdorf und Zemendorf |
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40003691","since":"2003-07-25"} -->
