@@ -13,15 +13,14 @@ language_status: "official"
 # Epidemiegesetz 1950
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40098498","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40138657","since":"2012-05-16","amended_by":"BGBl. I Nr. 43/2012"} -->
 
-I. HAUPTSTÜCK.
-Ermittlung der Krankheit.
+**I. HAUPTSTÜCK.**
+**Ermittlung der Krankheit.**
 **Anzeigepflichtige Krankheiten.**
 § 1. (1) Der Anzeigepflicht unterliegen:
-- 1. Verdachts-, Erkrankungs- und Todesfälle an Cholera, Gelbfieber, virusbedingtem hämorrhagischem Fieber, infektiöser Hepatitis (Hepatitis A, B, C, D, E, G), Hundbandwurm (Echinococcus granulosus) und Fuchsbandwurm (Echinococcus multilocularis), Infektion mit dem Influenzavirus A/H5N1 oder einem anderen Vogelgrippevirus, Kinderlähmung, bakteriellen und viralen Lebensmittelvergiftungen, Lepra, Leptospiren-Erkrankungen, Masern, Milzbrand, Psittakose, Paratyphus, Pest, Pocken, Rickettsiose durch R. prowazekii, Rotz, übertragbare Ruhr (Amöbenruhr), SARS (Schweres Akutes respiratorisches Syndrom), Tularämie, Typhus (Abdominaltyphus), Puerpalfieber und Wutkrankheit (Lyssa) und Bissverletzungen durch wutkranke oder - verdächtige Tiere,
-- 2. Erkrankungs- und Todesfälle an Bang`scher Krankheit, Diphtherie, virusbedingten Meningoencephalitiden, invasiven bakteriellen Erkrankungen (Meningitiden und Sepsis), Keuchhusten, Legionärskrankheit, Malaria, Röteln, Scharlach, Rückfallfieber, Trachom, Trichinose und Tuberkulose, hervorgerufen durch Mycobakterium bovis,
-- 3. Todesfälle an subakuten spongiformen Encephalopathien.
+- 1. Verdachts-, Erkrankungs- und Todesfälle an Cholera, Gelbfieber, virusbedingtem hämorrhagischem Fieber, infektiöser Hepatitis (Hepatitis A, B, C, D, E, G), Hundebandwurm (Echinococcus granulosus) und Fuchsbandwurm (Echinococcus multilocularis), Infektionen mit dem Influenzavirus A/H5N1 oder einem anderen Vogelgrippevirus, Kinderlähmung, bakteriellen und viralen Lebensmittelvergiftungen, Lepra, Leptospiren-Erkrankungen, Masern, Milzbrand, Psittakose, Paratyphus, Pest, Pocken, Rickettsiose durch R. prowazekii, Rotz, übertragbarer Ruhr (Amöbenruhr), SARS (Schweres Akutes Respiratorisches Syndrom), transmissiblen spongiformen Enzephalopathien, Tularämie, Typhus (Abdominaltyphus), Puerperalfieber, Wutkrankheit (Lyssa) und Bissverletzungen durch wutkranke oder verdächtige Tiere,
+- 2. Erkrankungs- und Todesfälle an Bang`scher Krankheit, Diphtherie, virusbedingten Meningoenzephalitiden, invasiven bakteriellen Erkrankungen (Meningitiden und Sepsis), Keuchhusten, Legionärskrankheit, Malaria, Röteln, Scharlach, Rückfallfieber, Trachom, Trichinose, Tuberkulose, hervorgerufen durch Mycobakterium bovis und schwer verlaufenden Clostridium difficile assoziierten Erkrankungen.
 (2) Der Bundesminister für Gesundheit und Frauen kann, wenn dies aus epidemiologischen Gründen gerechtfertigt oder auf Grund internationaler Verpflichtungen erforderlich ist, durch Verordnung weitere übertragbare Krankheiten der Meldepflicht unterwerfen oder bestehende Meldepflichten erweitern.
 
 ## § 2
@@ -52,14 +51,14 @@ Ermittlung der Krankheit.
 (2) Die Verpflichtung zur Anzeige obliegt den unter Z 2 bis 8 bezeichneten Personen nur dann, wenn ein in der obigen Aufzählung unter Z 1 bis 7 früher genannter Verpflichteter nicht vorhanden ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40098509","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40138658","since":"2012-05-16","amended_by":"BGBl. I Nr. 43/2012"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
 § 4. (1) Der Bundesminister für Gesundheit, Familie und Jugend hat ein elektronisches Register in Form eines Informationsverbundsystems (§ 4 Z 13 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999) betreffend die Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2 sowie die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, einzurichten und zu betreiben. Der Bundesminister für Gesundheit, Familie und Jugend ist Auftraggeber und Betreiber des Registers, weitere Auftraggeber sind die Bezirksverwaltungsbehörden, die Daten dem Register überlassen. Den Bundesminister für Gesundheit, Familie und Jugend trifft für alle Auftraggeber die Meldepflicht gemäß §§ 17f Datenschutzgesetz 2000.
 (2) Das Anzeigenregister dient der Erfüllung der Aufgaben der Bezirksverwaltungsbehörden zur Durchführung von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten (§ 5 Epidemiegesetz 1950 und § 6 Tuberkulosegesetz) sowie zur Verhütung der Weiterverbreitung und Bekämpfung anzeigepflichtiger Krankheiten (§§ 6 bis 26 Epidemiegesetz 1950 und §§ 7 bis 14, 21 und 33 Tuberkulosegesetz) und der Erfüllung der Aufgaben der der Landeshauptmänner im Rahmen ihrer Koordinierungsfunktion gemäß § 43 Abs. 6 und 7.
 (3) Die Bezirksverwaltungsbehörden sind verpflichtet, die Daten aus Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2, die Daten, die im Rahmen von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten. Die Bezirksverwaltungsbehörden sind weiters verpflichtet, die Daten aus Anzeigen nach §§ 5 und 11 Tuberkulosegesetz, die Daten, die im Rahmen von Erhebungen über das Auftreten von Tuberkulose gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten.
 (4) Im Register werden folgende Datenarten verarbeitet:
-- 1. Daten zur Identifikation von Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheidern (Name, Geschlecht, Geburtsjahr, Sozialversicherungsnummer und bereichsspezifisches Personenkennzeichen (§ 9 E-GovG, BGBl. I Nr. 10/2004)),
+- 1. Daten zur Identifikation von Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheidern (Name, Geschlecht, Geburtsdatum, Sozialversicherungsnummer und bereichsspezifisches Personenkennzeichen (§ 9 E-GovG, BGBl. I Nr. 10/2004)),
 - 2. gegebenenfalls Sterbedaten (Datum, Todesursache, Autopsiestatus),
 - 3. die für die anzeigepflichtige Krankheit relevanten klinischen Daten (Vorgeschichte und Krankheitsverlauf) und Labordaten,
 - 4. Daten zum Umfeld des Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheiders, soweit sie in Bezug zur anzeigepflichtigen Erkrankung stehen, und
@@ -74,8 +73,9 @@ Ermittlung der Krankheit.
 (12) Der Bezirkshauptmann, der Landeshauptmann und der Bundesminister für Gesundheit, Familie und Jugend sind verpflichtet, die Zugriffsberechtigung für die einzelnen Benutzer individuell zuzuweisen und zu dokumentieren. Die Zugriffsberechtigten sind über die Bestimmungen gemäß § 15 Datenschutzgesetz 2000 zu belehren. Zugriffsberechtigte sind von der weiteren Ausübung ihrer Zugriffsberechtigung auszuschließen, wenn sie diese zur weiteren Erfüllung der ihnen übertragenen Aufgaben nicht mehr benötigen oder sie die Daten nicht entsprechend ihrer Zweckbestimmung verwenden.
 (13) Die Bezirksverwaltungsbehörden und der Landeshauptmann haben durch organisatorische und technische Vorkehrungen sicherzustellen, dass der Zutritt zu Räumen, in denen sich eine Zugriffsmöglichkeit auf das Register befindet, grundsätzlich nur Bediensteten der Behörde möglich ist. Ist es erforderlich, dass in Räumen mit einer Zugriffsmöglichkeit auf das Register Parteienverkehr stattfindet, ist jedenfalls sicherzustellen, dass eine Einsichtnahme in die Daten des Registers durch Außenstehende nicht möglich ist.
 (14) Wird die kommunikationstechnische Einrichtung, die den Zugang zum Register ermöglicht, aus dem Behördenbereich entfernt, ist sicherzustellen, dass eine unberechtigte Einsichtnahme und Verwendung ausgeschlossen ist.
-(15) Der Bundesminister für Gesundheit, Familie und Jugend kann durch Verordnung nach Maßgabe der technischen Möglichkeiten vorsehen, dass Labors ihrer Meldeverpflichtung nach § 1 in Verbindung mit § 3 Abs. 1 Z 1a elektronisch durch Eingabe der Meldung in das Register nachzukommen haben.
+(15) Der Bundesminister für Gesundheit, Familie und Jugend kann durch Verordnung nach Maßgabe der technischen Möglichkeiten vorsehen, dass Labors ihrer Meldeverpflichtung nach § 1 in Verbindung mit § 3 Abs. 1 Z 1a elektronisch durch Eingabe der Meldung in das Register nachzukommen haben. Dabei sind von den Labors sinngemäß die in den Abs. 12 bis 14 vorgesehenen Datensicherheitsmaßnahmen zu ergreifen.
 (16) Die Österreichische Agentur für Gesundheit und Ernährungssicherheit als nationale Referenzzentrale und Referenzlabor für Tuberkulose hat ihrer Meldeverpflichtung nach § 1 in Verbindung mit § 3 Abs. 1 Z 1a (Laborbefunde) elektronisch durch Eingabe der Meldung in das Register nachzukommen. Weiters sind die Ergebnisse der Resistenzprüfung und Typisierung elektronisch in das Register einzugeben.
+(17) Der Bundesminister für Gesundheit kann durch Verordnung nach Maßgabe der technischen Möglichkeiten vorsehen, dass Meldepflichtige nach § 3 Abs. 1 Z 1 ihrer Meldeverpflichtung nach § 1 auch elektronisch durch Eingabe der Meldung in das Register nachkommen können. Dabei sind von den Meldepflichtigen sinngemäß die in den Abs. 12 bis 14 vorgesehenen Datensicherheitsmaßnahmen zu ergreifen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40098516","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
@@ -464,6 +464,11 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 <!-- {"label":"§ 50a","id":"NOR40098523","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
 
 § 50a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 50b
+<!-- {"label":"§ 50b","id":"NOR40138659","since":"2012-05-16","amended_by":"BGBl. I Nr. 43/2012"} -->
+
+§ 50b. Mit dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2012 tritt die Verordnung des Bundesministers für Gesundheit betreffend anzeigepflichtige übertragbare Krankheiten 2009, BGBl. II Nr. 359, zuletzt geändert durch die Verordnung BGBl. II Nr. 359/2011, außer Kraft.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40079916","since":"2006-07-25","amended_by":"BGBl. I Nr. 114/2006"} -->
