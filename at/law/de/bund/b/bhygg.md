@@ -13,7 +13,7 @@ language_status: "official"
 # Bäderhygienegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40107273","since":"2009-07-16","amended_by":"BGBl. I Nr. 64/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40138633","since":"2012-05-16","amended_by":"BGBl. I Nr. 42/2012"} -->
 
 **I. ABSCHNITT**
 **Anwendungsbereich, Begriffsbestimmungen**
@@ -28,7 +28,7 @@ language_status: "official"
 - 8. Badegewässer
 anzuwenden.
 (2) Der Begriff Bäder umfaßt Hallenbäder, künstliche Freibäder, Warmsprudelbäder(Whirl Pools) und Bäder an Oberflächengewässern.
-(3) Warmsprudelwannen (Whirlwannen) sind Wannen, die in Betrieb ein Wasservolumen von mehr als 30 Liter aufweisen und für die Benutzung nur durch eine einzelne Person zur Teil- und/oder Ganzkörperanwendung bestimmt sind.
+(3) Warmsprudelwannen (Whirlwannen) sind Wannen mit einer Wasser und/oder Luft umwälzenden Einrichtung, die in Betrieb ein Wasservolumen von mehr als 30 Liter aufweisen und zur Teil- und/oder Ganzkörperanwendung bestimmt sind.
 (4) Bäder, Warmsprudelwannen (Whirlwannen), Saunaanlagen, Warmluft- und Dampfbäder und Kleinbadeteiche, die im Rahmen einer der Gewerbeordnung unterliegenden Tätigkeit betrieben werden, sind genehmigungspflichtige Betriebsanlagen im Sinne des § 74 der Gewerbeordnung 1994; der II. Abschnitt dieses Bundesgesetzes ist auf solche Einrichtungen nicht anzuwenden, die Bestimmungen des III. Abschnitts – mit Ausnahme der Bestimmungen, die sich auf Badegewässer und die Zulassung eines Überprüfungsbetriebs beziehen – gelten als Vorschriften zum Schutz der Gesundheit der Kunden im Sinne des § 82 Abs. 1 der Gewerbeordnung 1994.
 (5) Der II. Abschnitt dieses Bundesgesetzes ist auf Bäder und Warmsprudelwannen (Whirlwannen), die im Rahmen der Rechtsvorschriften auf den Gebieten der natürlichen Heilvorkommen und des Kurortewesens oder der Heil- und Pflegeanstalten betrieben werden, nicht anzuwenden. Anlässlich von Überprüfungen in Vollziehung der sanitären Aufsicht ist auch die Einhaltung der Hygienevorschriften des III. Abschnitts zu überwachen. Werden Mängel festgestellt, so sind die für ihre Behebung im Rahmen der sanitären Aufsicht vorgesehenen Bestimmungen anzuwenden.
 (6) Dieses Bundesgesetz ist ferner auf Bäder, Warmsprudelwannen (Whirlwannen), Saunaanlagen, Warmluft- und Dampfbäder und Kleinbadeteiche, die im Rahmen einer Wohnanlage mit weniger als sechs Wohneinheiten gemeinschaftlich betrieben werden, nicht anzuwenden.
@@ -86,13 +86,13 @@ anzuwenden.
 (14) Massenvermehrung von Cyanobakterien ist ein kumuliertes Auftreten von Cyanobakterien in Form von Blüten, Matten oder Schlieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40107275","since":"2009-07-16","amended_by":"BGBl. I Nr. 64/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40138634","since":"2012-05-16","amended_by":"BGBl. I Nr. 42/2012"} -->
 
 **II. ABSCHNITT**
 **Bewilligungsbestimmungen, behördliche Kontrolle und Maßnahmen**
 § 3. (1) Die Errichtung von Hallenbädern, künstlichen Freibädern, Warmsprudelbädern und Kleinbadeteichen bedarf einer Bewilligung der Bezirksverwaltungsbehörde.
 (2) Eine Bewilligung nach Abs. 1 ist zu erteilen, wenn für den Schutz der Gesundheit der Badegäste, insbesondere in hygienischer Hinsicht, in ausreichendem Maße Vorsorge getroffen wird. In den Bescheid sind erforderlichenfalls Auflagen aufzunehmen, deren Einhaltung diesen Schutz gewährleisten soll.
-(3) Dem Antrag auf Erteilung einer Bewilligung gemäß Abs. 1 sind die zur Beurteilung des Vorhabens erforderlichen Unterlagen, wie eine genaue Beschreibung der Anlage unter besonderer Berücksichtigung der Beschaffenheit des dem Becken zuzuführenden Frischwassers, der Einrichtungen zur Badewasseraufbereitung und Angaben über die vorgesehene Besucherkapazität, samt Plänen und Auflistung der berücksichtigten ÖNORMEN und Regelwerke in dreifacher Ausfertigung anzuschließen.
+(3) Dem Antrag auf Erteilung einer Bewilligung gemäß Abs. 1 sind die zur Beurteilung des Vorhabens erforderlichen Unterlagen, wie eine genaue Beschreibung der Anlage unter besonderer Berücksichtigung der Beschaffenheit des dem Becken zuzuführenden Füllwassers, der Einrichtungen zur Wasseraufbereitung und Angaben über die vorgesehene Besucherkapazität, samt Plänen und Auflistung der berücksichtigten ÖNORMEN und Regelwerke in dreifacher Ausfertigung anzuschließen.
 (4) Über das Vorliegen der gemäß Abs. 2 geforderten Voraussetzungen ist jedenfalls ein Gutachten eines Sachverständigen der Hygiene gemäß § 14 Abs. 3 Z 3 einzuholen.
 
 ## § 4
@@ -147,14 +147,14 @@ anzuwenden.
 zu enthalten.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40107296","since":"2011-01-01","amended_by":"BGBl. I Nr. 64/2009"} -->
+<!-- {"label":"§ 9a","id":"NOR40138635","since":"2012-05-16","amended_by":"BGBl. I Nr. 42/2012"} -->
 
 § 9a. (1) Dem Landeshauptmann obliegt die Koordinierung und Kontrolle aller Maßnahmen zur Bewirtschaftung der Badegewässer. Zur Sicherstellung dieser Aufgabe auf Landesebene hat er für die Koordinierung der Zusammenarbeit und Vernetzung der einschlägigen Fachgebiete Wasserrecht und Gesundheitswesen zu sorgen.
 (2) Der Landeshauptmann hat die Badegewässer und Badestellen durch Verordnung zu bestimmen und jede beabsichtigte Änderung unter Angabe der Gründe dafür und der für die Sicherstellung einer ausreichenden Badegewässerqualität erforderlichen Bewirtschaftungsmaßnahmen einschließlich einer Kostenschätzung nach Abstimmung mit der Maßnahmenplanung nach dem Wasserrechtsgesetz 1959, BGBl. Nr. 215/1959, dem Bundesminister für Gesundheit zu übermitteln.
 (3) Der Landeshauptmann hat dem Bundesminister für Gesundheit bis spätestens 15. April eines jeden Kalenderjahres alle als Badegewässer ausgewiesenen Abschnitte eines Oberflächengewässers (Badegewässerliste), ungeachtet, ob diese bereits in einer Verordnung nach Abs. 2 enthalten sind, die Gründe für jede Änderung gegenüber dem Vorjahr sowie einen für die Badesaison für jede Badestelle erstellten Überwachungszeitplan (§ 2a Abs. 9 Z 2) zu übermitteln.
 (4) Der Landeshauptmann hat für jedes bestehende Badegewässer bis spätestens 31. Dezember 2010 ein Badegewässerprofil zu erstellen sowie dieses regelmäßig zu überprüfen und zu aktualisieren. Für neue Badegewässer ist das Badegewässerprofil bis zur Aufnahme des Badegewässers in die Verordnung des Landeshauptmanns zu erstellen.
 (5) Ist ein Badegewässer nach dem Badegewässerprofil für kurzzeitige Verschmutzungen anfällig, hat der Landeshauptmann angemessene Bewirtschaftungsmaßnahmen zu ergreifen, um die Ursachen der Verschmutzung zu vermeiden, zu verringern oder zu beseitigen.
-(6) Der Landeshauptmann hat spätestens mit Beginn der Badesaison 2012 sicherzustellen, dass während der Badesaison für die Öffentlichkeit bestimmte und relevante Informationen entsprechend einer Verordnung nach § 15a an leicht zugänglicher Stelle in nächster Nähe jedes Badegewässers bereit gestellt werden. Weiters hat er spätestens mit Beginn der Badesaison 2012 sicherzustellen, dass für die Öffentlichkeit bestimmte weitergehende Informationen entsprechend einer Verordnung gemäß § 15a unverzüglich mittels geeigneter Medien und Technologien einschließlich des Internets veröffentlicht werden.
+(6) Der Landeshauptmann hat spätestens mit Beginn der Badesaison 2012 sicherzustellen, dass während der Badesaison für die Öffentlichkeit bestimmte Informationen entsprechend einer Verordnung nach § 15a an leicht zugänglicher Stelle in nächster Nähe jedes Badegewässers bereit gestellt werden. Zu diesem Zweck sind die vom Landeshauptmann herangezogenen Organe der ihm unterstellten Landesbehörden und/oder die von diesen herangezogenen Sachverständigen berechtigt, die den Badegewässern anliegenden und von jedermann unter gleichen Bedingungen zum Baden benutzbaren Grundstücke zu betreten und die zur Information der Öffentlichkeit erforderlichen Maßnahmen, wie das Aufstellen und Warten von Informationstafeln einschließlich des Aushangs und der Aktualisierung von Informationen vorzunehmen. Dabei ist nach Möglichkeit im Einvernehmen mit den Verfügungsberechtigten vorzugehen. Die über diese Grundstücke Verfügungsberechtigten haben das Aufstellen der Informationstafeln, deren Wartung sowie den Aushang und die Aktualisierung von Informationen zu dulden und dürfen diese weder entfernen noch verändern oder in anderer Weise die Information der Öffentlichkeit behindern. Weiters hat der Landeshauptmann spätestens mit Beginn der Badesaison 2012 sicherzustellen, dass für die Öffentlichkeit bestimmte weitergehende Informationen entsprechend einer Verordnung gemäß § 15a unverzüglich mittels geeigneter Medien und Technologien einschließlich des Internet veröffentlicht werden.
 (7) Der Landeshauptmann kann, wenn es Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit erfordern, Bewirtschaftungsmaßnahmen gemäß § 2a Abs. 9 Z 7 und 9 mit Verordnung den örtlich zuständigen Gemeinden übertragen. Die vorgenommene Übertragung ist zurückzunehmen, wenn eine Gemeinde diese Aufgaben nicht erfüllt.
 (8) Der Landeshauptmann hat dem Bundesminister für Gesundheit – innerhalb von sechs Wochen nach Ende der Badesaison – einen zusammenfassenden Bericht über die abgelaufene Badesaison zu übermitteln. Der zusammenfassende Bericht hat zu jedem Badegewässer zumindest
 - 1. die Daten laut Überwachungszeitplan und die Daten der tatsächlich durchgeführten Überwachungen,
@@ -223,19 +223,19 @@ zu enthalten.
 (2) Der Bewilligungsinhaber eines Bades, einer Einrichtung mit Warmsprudelwanne (Whirlwanne), einer Saunaanlage, eines Warmluft- oder Dampfbades oder eines Kleinbadeteiches hat das von den Badegästen oder Gästen einer Saunaanlage oder eines Warmluft- oder Dampfbades zum Schutz ihrer Gesundheit, insbesondere in hygienischer Hinsicht, zu beobachtende Verhalten im Rahmen einer Badeordnung zu regeln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40107288","since":"2009-07-16","amended_by":"BGBl. I Nr. 64/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40138636","since":"2012-05-16","amended_by":"BGBl. I Nr. 42/2012"} -->
 
 § 14. (1) Der Bewilligungsinhaber eines Hallenbades, künstlichen Freibades, Warmsprudelbades (Whirl Pools), einer Einrichtung mit Warmsprudelwanne (Whirlwanne), einer Saunaanlage, eines Warmluft- oder Dampfbades oder eines Kleinbadeteiches hat dafür zu sorgen, dass während der Betriebszeiten eine Person erreichbar ist, die mit der Wahrnehmung des Schutzes der Gesundheit der Badegäste oder der Gäste der Saunaanlage oder des Warmluft- oder Dampfbades, insbesondere in hygienischer Hinsicht, betraut ist und die entsprechenden Kenntnisse aufweist.
 (2) Der Bewilligungsinhaber eines Hallenbades, künstlichen Freibades, Warmsprudelbades, einer Einrichtung mit Warmsprudelwanne (Whirlwanne) oder eines Kleinbadeteiches hat einmal jährlich ein wasserhygienisches Gutachten über die Beschaffenheit des Wassers in Beckenbädern, des Wassers in Warmsprudelwannen (Whirlwannen) und Kleinbadeteichen sowie über die Beschaffenheit des Wasch- und Brausewassers, wenn dieses nicht aus einer Wasserversorgungsanlage gemäß der Trinkwasserverordnung stammt, durch einen Sachverständigen der Hygiene einzuholen und unverzüglich nach Vorliegen der Bezirksverwaltungsbehörde vorzulegen.
-(3) Als Sachverständige der Hygiene, die über besondere fachliche Kenntnisse und Fertigkeiten auf den Gebieten der Badewasseraufbereitung, Badewasserchemie, Hygiene und Mikrobiologie, zur Beurteilung der technischen Einrichtungen eines Badebetriebs und auf dem Gebiet des Bäderhygienerechts zu verfügen haben, sind heranzuziehen:
+(3) Als Sachverständige der Hygiene, die über besondere fachliche Kenntnisse und Fertigkeiten auf den Gebieten der Badewasseraufbereitung, Badewasserchemie, Hygiene und Mikrobiologie, zur Beurteilung der hygienerelevanten technischen Einrichtungen eines Badebetriebs und auf dem Gebiet des Bäderhygienerechts zu verfügen haben, sind heranzuziehen:
 - 1. zur Erstellung eines wasserhygienischen Gutachtens:
-  - a) die Institute für medizinische Mikrobiologie und Hygiene, die Institute für Lebensmitteluntersuchung, das Kompetenzzentrum für Hydroanalytik der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH (AGES) und Untersuchungsanstalten gemäß § 72 LMSVG, oder
-  - b) Institutionen und Personen, die gemäß §73 LMSVG zur Untersuchung und Begutachtung von Trinkwasser berechtigt sind und über eine für die erforderlichen Untersuchungsparameter akkreditierte Prüf- und Inspektionsstelle verfügen, oder
+  - a) Institute der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH (AGES) aus den Bereichen öffentliche Gesundheit und Lebensmittelsicherheit und Untersuchungsanstalten der Länder gemäß § 72 des Lebensmittelsicherheits- und Verbraucherschutzgesetzes (LMSVG), BGBl. I Nr. 13/2006, oder
+  - b) Personen, die gemäß § 73 LMSVG zur Untersuchung und Begutachtung von Trinkwasser in chemischer und mikrobiologischer Hinsicht berechtigt sind und über eine für die erforderlichen Untersuchungsparameter akkreditierte Prüf- und Inspektionsstelle verfügen, oder
   - c) Fachärzte für Hygiene und Mikrobiologie unter der Voraussetzung, dass sie im Zuge der Erstellung des wasserhygienischen Gutachtens zumindest auch den Ortsaugenschein und die Messungen vor Ort selbst durchführen, den Ortsbefund erstellen und sich einer für die erforderlichen Untersuchungsparameter akkreditierten Prüfstelle bedienen oder
   - d) Einrichtungen oder Personen anderer Vertragsparteien des Abkommens über den europäischen Wirtschaftsraum, die gleichwertige Qualifikationen und Anforderungen erfüllen;
 - 2. zur Überwachung eines Überprüfungsbetriebs gemäß § 15 Abs. 3:
   - a) Hygiene-Institute von österreichischen Medizinischen Universitäten oder
-  - b) Institute für medizinische Mikrobiologie und Hygiene der AGES oder
+  - b) Institute der AGES aus dem Bereich öffentliche Gesundheit oder
   - c) gleichqualifizierte Einrichtungen anderer Vertragsparteien des Abkommens über den europäischen Wirtschaftsraum;
 - 3. in behördlichen Bewilligungs- und Überprüfungsverfahren (behördliche Kontrolle) Amtsärzte in Zusammenarbeit mit geeigneten technischen Amtssachverständigen und
 - 4. zur Überwachung der Badegewässer die in einer Verordnung gemäß § 15a angeführten Sachverständigen.
@@ -245,7 +245,7 @@ zu enthalten.
 (7) Der Bewilligungsinhaber eines Hallenbades, künstlichen Freibades, Warmsprudelbades, einer Einrichtung mit Warmsprudelwanne (Whirlwanne) oder eines Kleinbadeteiches hat ferner dafür zu sorgen, dass hinsichtlich der hygienischen Betriebsführung innerbetriebliche Kontrollen vorgenommen und hierüber Aufzeichnungen geführt werden. Gutachten gemäß Abs. 2 und 5 sind diesen Aufzeichnungen anzuschließen und zumindest durch drei Jahre hindurch aufzubewahren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40107289","since":"2009-07-16","amended_by":"BGBl. I Nr. 64/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40138637","since":"2012-05-16","amended_by":"BGBl. I Nr. 42/2012"} -->
 
 § 15. (1) Soweit es zum Schutz der Gesundheit der Badegäste oder der Gäste der Saunaanlagen, Warmluft- oder Dampfbäder, insbesondere in hygienischer Hinsicht, erforderlich ist, hat der Bundesminister für Gesundheit – soweit es sich im Sinne des § 1 Abs. 4 um Vorschriften zum Schutz der Kunden im Sinne des § 82 Abs. 1 der Gewerbeordnung 1994 handelt, im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend – unter Bedachtnahme auf den jeweiligen Stand der wissenschaftlichen Erkenntnisse und Technik durch Verordnung nähere Vorschriften darüber zu erlassen,
 - 1. welche Anforderungen das dem Becken oder einer Warmsprudelwanne (Whirlwanne) zugeführte Wasser und das Beckenwasser und Warmsprudelwannen- (Whirlwannen)wasser in mikrobiologischer, parasitologischer, physikalischer und chemischer Hinsicht zu erfüllen hat,
@@ -257,20 +257,25 @@ zu enthalten.
 - 7. welche Komponenten eines Aufbereitungsverfahrens, Verfahrenskombinationen, Flockungsmittel, Desinfektionsmittel und Mittel zur pH-Wert-Einstellung zur Aufbereitung des Beckenwassers und Warmsprudelwannen- (Whirlwannen)wassers verwendet werden dürfen einschließlich der Bedingungen für ihre Verwendung und erlaubten Höchstmengen oder Restmengen im Badewasser,
 - 8. welchen Anforderungen das Füllwasser und Wasser von Kleinbadeteichen, insbesondere in bakteriologischer, physikalischer und chemischer Hinsicht zu entsprechen hat.
 (2) Durch Verordnung gemäß Abs. 1 können auch ÖNORMEN oder Normen und technische Spezifikationen, insoweit sie den gleichen Schutz der Gesundheit sicherstellen, anderer Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum für verbindlich erklärt werden.
-(3) Der Bundesminister für Gesundheit hat, wenn das mit dem Schutz der Gesundheit der Badegäste vereinbar ist, unter Bedachtnahme auf den jeweiligen Stand der wissenschaftlichen Erkenntnisse und Technik, auf Antrag in der Verordnung nach Abs. 1 nicht enthaltene Komponenten eines Aufbereitungsverfahrens, Verfahren, Verfahrenskombinationen und Mittel wie Flockungsmittel, Desinfektionsmittel oder Mittel zur pH-Wert-Einstellung mit Bescheid für einen Überprüfungsbetrieb zuzulassen, bestimmte geeignete Auflagen vorzuschreiben, Bedingungen für die Verwendung anzugeben, gegebenenfalls die erlaubten Höchstmengen oder Restmengen im Badewasser festzulegen und die Mindestdauer des Überprüfungsbetriebs zu bestimmen.
-(4) Mit dem Antrag auf Zulassung eines Überprüfungsbetriebs hat der Antragsteller alle Unterlagen vorzulegen, die eine Beurteilung im Sinne des Abs. 3 ermöglichen, insbesondere Unterlagen betreffend
-- 1. das Bad, in welchem ein Überprüfungsbetrieb durchgeführt werden soll (wie Genehmigungsbescheid samt allfälligen Änderungsbescheiden, Untersuchungsbefunde der letzten drei Jahre, Öffnungs- und Betriebszeiten, Gesamtbesucherzahl im Jahresschnitt, Angaben zur bestehenden Badewasseraufbereitung, zu Beckenkreislauf, Filteranlage, messtechnischer Ausrüstung, eingesetzten Chemikalien und Dosierverfahren, Frischwasserzugabe, Wasserführung, Wasserprobenahmestellen, bestehende Verfahrenskombination, Installationsschema, Füllwasserherkunft und -beschaffenheit),
-- 2. die technische Beschreibung und Spezifizierung einer im Überprüfungsbetrieb zum Einsatz gelangenden Komponente, des Ablaufs des Überprüfungsbetriebs, der für den Überprüfungsbetrieb relevanten Parameter, Messwerte, Messwertintervalle, Betriebsparameter, Datenerfassung, Betriebskontrolle,
+(3) Der Bundesminister für Gesundheit hat, wenn das mit dem Schutz der Gesundheit der Badegäste vereinbar ist, unter Bedachtnahme auf den jeweiligen Stand der wissenschaftlichen Erkenntnisse und Technik, auf Antrag in der Verordnung nach Abs. 1 nicht enthaltene Mittel (wie Flockungsmittel, Desinfektionsmittel, Oxidationsmittel oder Mittel zur pH-Wert-Einstellung), Komponenten eines Aufbereitungsverfahrens, Verfahrenskombinationen und Verfahren mit Bescheid für einen Überprüfungsbetrieb zuzulassen, bestimmte geeignete Auflagen vorzuschreiben, Bedingungen für die Verwendung anzugeben, gegebenenfalls die erlaubten Höchstmengen oder Restmengen festzulegen und die Mindestdauer des Überprüfungsbetriebs zu bestimmen.
+(4) Mit dem Antrag auf Zulassung eines Überprüfungsbetriebs hat der Antragsteller alle Unterlagen vorzulegen, die eine Beurteilung eines Antrags gemäß Abs. 3 ermöglichen, insbesondere Unterlagen betreffend
+- 1. das Bad, in welchem der Überprüfungsbetrieb durchgeführt werden soll (wie Genehmigungsbescheid samt allfälligen Änderungsbescheiden, Untersuchungsbefunde der letzten drei Jahre, Öffnungs- und Betriebszeiten, Gesamtbesucherzahl im Jahresschnitt, Angaben zu bestehender Badewasseraufbereitung, Beckenkreislauf, Filteranlage, messtechnischer Ausrüstung, eingesetzten Chemikalien und Dosierverfahren, Füllwasserzugabe, Wasserführung, Wasserprobenahmestellen, bestehender Verfahrenskombination, Installationsschema, Füllwasserherkunft und -beschaffenheit),
+- 2. die technische Beschreibung und Spezifikation einer im Überprüfungsbetrieb zum Einsatz gelangenden Komponente, Verfahrenskombination oder eines Verfahrens, des Ablaufs des Überprüfungsbetriebs, die für den Überprüfungsbetrieb relevanten Parameter, Messwerte, Messwertintervalle, Betriebsparameter samt Datenerfassung und Betriebskontrolle,
 - 3. die chemisch physikalische Beschreibung eines neuen zum Einsatz kommenden Mittels,
-- 4. die Unbedenklichkeit von Komponenten eines Aufbereitungsverfahrens, Verfahrens oder einer Verfahrenskombination oder eines Mittels in gesundheitlicher Hinsicht,
-- 5. die Wirksamkeit von Komponenten eines Aufbereitungsverfahrens, Verfahrens oder einer Verfahrenskombination oder eines Mittels zur Erreichung der durch Verordnung bestimmten Wasserqualität (zB. Inaktivierungsgeschwindigkeit bei Desinfektionsmitteln),
-- 6. die einwandfreie Messbarkeit der Konzentration des im Beckenwasser eingesetzten Mittels oder dessen Reaktionsprodukte vor Ort sowie
-- 7. ein Verfahren zur Beurteilung und Kontrolle anhand der durch Verordnung bestimmten Parameter oder anhand neu erarbeiteter Eckdaten.
+- 4. die Unbedenklichkeit eines Mittels, von Komponenten eines Aufbereitungsverfahrens, einer Verfahrenskombination oder eines Verfahrens in gesundheitlicher Hinsicht,
+- 5. die Wirkung eines Mittels und/oder die Wirksamkeit von Komponenten eines Aufbereitungsverfahrens, einer Verfahrenskombination oder eines Verfahrens im Sinne des Antrags und zur Erreichung der durch Verordnung bestimmten Wasserqualität (zB Inaktivierungsgeschwindigkeit bei Desinfektionsmitteln),
+- 6. die einwandfreie Messbarkeit der Konzentration des eingesetzten Mittels oder dessen Reaktionsprodukte vor Ort sowie
+- 7. ein Verfahren zur Beurteilung und Kontrolle anhand der durch Verordnung bestimmten Parameter oder neu erarbeiteter Eckdaten.
 (5) Im Verfahren zur Zulassung eines Überprüfungsbetriebs sind Prüf- und Inspektionsberichte und Zertifikate von in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum für die Beurteilung von Aufbereitungsverfahren, Verfahrenskombinationen oder neuen Technologien akkreditierten Prüf-, Inspektions- und Zertifizierungsstellen, die Versuche mit zur Aufbereitung von Badewasser bestimmten chemischen Erzeugnissen wie Flockungsmitteln, Desinfektionsmitteln, Mitteln zur pH-Wert-Einstellung oder neuen Technologien durchführen, entsprechenden inländischen Prüfberichten und Zertifikaten gleichzuhalten.
 (6) Der Bescheid ist zu befristen, wobei die Befristung drei Jahre nicht übersteigen darf. Er ist aufzuheben, wenn die Voraussetzungen für die Zulassung nicht mehr gegeben sind.
 (7) Der Bundesminister für Gesundheit hat einen vom Antragsteller zugleich mit dem Antrag (Abs. 3) zu nominierenden, für den Überprüfungsbetrieb verantwortlichen Sachverständigen der Hygiene (§ 14 Abs. 3 Z 2) mit der Überwachung des Überprüfungsbetriebs zu betrauen. Bei Vorliegen von Befangenheit im Sinne des § 7 AVG hat die Behörde den Sachverständigen mit gesondertem Bescheid abzulehnen. Über den Verlauf des Überprüfungsbetriebs sind Aufzeichnungen zu führen. Auf Verlangen der Behörde hat der Bewilligungsinhaber ein vom betrauten Sachverständigen erstelltes Gutachten über den bisherigen Verlauf des Überprüfungsbetriebs vorzulegen. Die Kosten für den Sachverständigen hat der Bewilligungsinhaber zu tragen. § 9 ist sinngemäß anzuwenden.
-(8) Der Testbetrieb darf erst aufgenommen werden, wenn in den Bädern, in denen er durchgeführt wird, die Badegäste durch den Bewilligungsinhaber in geeigneter Weise auf den Testbetrieb hingewiesen werden. Der Hinweis muß für die Dauer des Testbetriebs angebracht werden. Wird der Hinweis entfernt, muß der Testbetrieb eingestellt werden.
-(9) Hat der Überprüfungsbetrieb gemäß Abs. 3 bis 7 die Unbedenklichkeit in gesundheitlicher Hinsicht sowie die Wirksamkeit zur Erreichung der durch Verordnung bestimmten Wasserqualität erwiesen und sind sowohl die einwandfreie Messbarkeit und Beurteilung der Konzentration des im Beckenwasser eingesetzten Mittels oder dessen Reaktionsprodukte vor Ort, die einwandfreie Beurteilung einer bisher nicht zugelassenen Technologie als auch ein Verfahren zur Beurteilung und Kontrolle anhand der durch Verordnung bestimmten Parameter oder anhand neu erarbeiteter Eckdaten gegeben, ist die Komponente eines Aufbereitungsverfahrens, das Verfahren oder die Verfahrenskombination oder das Mittel in die Verordnung gemäß Abs. 1 aufzunehmen, bestimmte geeignete Bedingungen für die Verwendung anzugeben und gegebenenfalls die erlaubten Höchstmengen und Restmengen im Badewasser festzulegen.
+(8) Der Überprüfungsbetrieb darf erst aufgenommen werden, wenn in den Bädern, in denen er durchgeführt wird, die Badegäste durch den Bewilligungsinhaber in geeigneter Weise auf den Überprüfungsbetrieb hingewiesen werden. Der Hinweis muss für die Dauer des Überprüfungsbetriebs angebracht werden. Wird der Hinweis entfernt, muss der Überprüfungsbetrieb eingestellt werden.
+(9) Hat der Überprüfungsbetrieb gemäß Abs. 3 bis 7 die Unbedenklichkeit in gesundheitlicher Hinsicht, die Sicherstellung der durch Verordnung bestimmten Wasserqualität sowie die im Antrag angegebene Wirkung und/oder Wirksamkeit erwiesen und sind erforderlichenfalls
+- 1. die einwandfreie Messbarkeit und Beurteilbarkeit der Konzentration des eingesetzten Mittels und/oder von dessen Auswirkungen im Rahmen der innerbetrieblichen Kontrolle,
+- 2. die einwandfreie Messbarkeit und Beurteilbarkeit von Reaktionsprodukten,
+- 3. die einwandfreie Beurteilbarkeit einer bisher nicht zugelassenen Technologie anhand allgemeingültiger Spezifikationen und
+- 4. ein Verfahren zur Beurteilung und Kontrolle anhand der durch Verordnung bestimmten Parameter oder neu erarbeiteter Eckdaten
+gegeben, sind das Mittel, die Komponente eines Aufbereitungsverfahrens, die Verfahrenskombination oder das Verfahren in die Verordnung gemäß Abs. 1 aufzunehmen und bestimmte geeignete Bedingungen für die Verwendung anzugeben und gegebenenfalls die erlaubten Höchstmengen und Restmengen festzulegen.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40107300","since":"2009-07-16","amended_by":"BGBl. I Nr. 64/2009"} -->
@@ -297,7 +302,7 @@ zu enthalten.
 (2) Die gleichwertigen Analysenmethoden oder Regeln sind in eine Verordnung gemäß § 15a aufzunehmen und bestimmte geeignete Bedingungen für die Verwendung anzugeben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40107290","since":"2009-07-16","amended_by":"BGBl. I Nr. 64/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40138638","since":"2012-05-16","amended_by":"BGBl. I Nr. 42/2012"} -->
 
 **IV. ABSCHNITT**
 **Strafbestimmungen**
@@ -317,7 +322,7 @@ zuwiderhandeln, machen sich einer Verwaltungsübertretung schuldig und sind mit 
 - 2. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Geboten oder Verboten oder
 - 3. den Verfügungen, die auf Grund dieses Bundesgesetzes erlassen worden sind,
 zuwiderhandeln, machen sich einer Verwaltungsübertretung schuldig und sind mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
-(5) Wer durch Handlungen oder Unterlassungen den Bestimmungen des § 9c Abs. 1 zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
+(5) Wer als über ein einem Badegewässer anliegendes Grundstück Verfügungsberechtigter durch Handlungen oder Unterlassungen den Bestimmungen des § 9a Abs. 6 oder § 9c Abs. 1 zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen.
 (6) Der Versuch ist strafbar.
 (7) Wer gegen § 17a Abs. 1 oder Abs. 4 zweiter Satz verstößt, ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
 
