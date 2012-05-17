@@ -13,9 +13,9 @@ language_status: "official"
 # Genehmigung der Begründung weiterer Vorbelastungen durch die Bundesministerin für Verkehr, Innovation und Technologie
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40124503","since":"2010-12-31"} -->
+<!-- {"label":"§ 1","id":"NOR40139351","since":"2012-05-17","amended_by":"BGBl. I Nr. 45/2012"} -->
 
-§ 1. (1) Die Bundesministerin für Verkehr, Innovation und Technologie wird ermächtigt, beim Voranschlagsansatz 1/41148 weitere Vorbelastungen hinsichtlich der Finanzjahre 2012 bis 2017 in der Höhe von bis zu 8 650 Millionen Euro zu begründen.
+§ 1. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 45/2012)
 (2) Die Bundesministerin für Verkehr, Innovation und Technologie wird ermächtigt, beim Voranschlagsansatz 1/41158 Vorbelastungen hinsichtlich der Finanzjahre 2011 bis 2019 in der Höhe von bis zu 5 760 Millionen Euro zu begründen.
 
 ## § 2
