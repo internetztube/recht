@@ -230,6 +230,8 @@ im Internet auf der Webseite des Bundesministeriums für Verkehr, Innovation und
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40140389","since":"2012-05-17"} -->
 
+**V. ABSCHNITT**
+**Führung österreichischer Seeschiffe**
 **Ordnung an Bord**
 § 22. Der Kapitän ist für die Ordnung an Bord verantwortlich. Alle an Bord befindlichen Personen haben die Anweisungen des Kapitäns zu befolgen, die er zur Aufrechterhaltung der Ordnung an Bord sowie zur Vermeidung einer Gefahr für die körperliche Sicherheit der Menschen oder der Beschädigung von Sachen erteilt.
 
