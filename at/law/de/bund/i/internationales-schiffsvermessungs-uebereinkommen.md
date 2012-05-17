@@ -61,11 +61,11 @@ language_status: "official"
 § 7. Abweichungen von den Bestimmungen des Schiffsvermessungsübereinkommens im Zuge der in § 2 Abs. 1 vorgesehenen Ermittlung sind von der Behörde dem Eigentümer eines österreichischen Seeschiffes zu genehmigen, sofern die Anwendung dieser Bestimmungen auf neuartige Schiffstypen in Anbetracht ihrer Konstruktionsmerkmale mit wirtschaftlich nicht vertretbaren Kosten verbunden oder undurchführbar ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12149186","since":"1982-07-18"} -->
+<!-- {"label":"§ 8","id":"NOR40138817","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Kosten**
 § 8. (1) Die Kosten für die Mühewaltung der in § 2 Abs. 2 bezeichneten Einrichtungen bzw. Personen einschließlich der Ausstellung von Meßbriefen sind vom Eigentümer des österreichischen Seeschiffes zu tragen.
-(2) Hat die Behörde wegen eines österreichischen Seeschiffes eine Amtshandlung im Ausland durchzuführen, so hat der Eigentümer die Kosten der Reise als Barauslagen (§ 76 AVG 1950) zu ersetzen.
+(2) Hat die Behörde wegen eines österreichischen Seeschiffes eine Amtshandlung im Ausland durchzuführen, so hat der Eigentümer die Kosten der Reise als Barauslagen (§ 76 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991) zu ersetzen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12149187","since":"1982-07-18"} -->
@@ -82,25 +82,26 @@ language_status: "official"
 (3) Gegen Bescheide des Amtes für Schiffahrt ist die Berufung an den Bundesminister für Verkehr zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40026724","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 11","id":"NOR40138818","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Strafbestimmungen**
 § 11. (1) Einer Verwaltungsübertretung, auch wenn die Tat im Ausland begangen wurde, macht sich schuldig und ist mit einer Geldstrafe bis zu 2 180 Euro zu bestrafen, wer
 - 1. als Eigentümer ein österreichisches Seeschiff ohne gültigen Meßbrief einsetzt (§ 5 Abs. 2);
 - 2. als Eigentümer eines österreichischen Seeschiffes einen ungültig erklärten Meßbrief nicht binnen sechs Wochen dem Bundesministerium für Verkehr zurückstellt (§ 6 Abs. 2);
 - 3. als Kapitän ein österreichisches Seeschiff ohne gültigen Meßbrief einsetzt (§ 5 Abs. 2).
-(2) Wurde gegen den Kapitän eines österreichischen Seeschiffes ein Verwaltungsstrafverfahren wegen einer Verwaltungsübertretung eingeleitet, so ist der Eigentümer als Zustellungsbevollmächtigter im Sinne des § 26 AVG 1950 anzusehen. Dies gilt nicht, wenn der Kapitän im Einzelfall eine andere Person mit dem Wohnsitz im Inland als Vertreter bzw. Zustellungsbevollmächtigten im Sinne der §§ 10 und 26 AVG 1950 bestellt.
+(2) Wurde gegen den Kapitän eines österreichischen Seeschiffes ein Verwaltungsstrafverfahren wegen einer Verwaltungsübertretung gemäß Abs. 1 eingeleitet, so gilt der Eigentümer als Vertreter im Sinne des § 10 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, und als Zustellungsbevollmächtigter im Sinne des § 9 des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982. Dies gilt nicht, soweit sich der Kapitän im Einzelfall durch eine andere Person mit Wohnsitz im Inland vertreten lässt oder einer solchen Person eine Zustellungsvollmacht erteilt hat.
 (3) Verstößt ein Kapitän eines österreichischen Seeschiffes gegen die Bestimmungen des Schiffsvermessungsübereinkommens in den Hoheitsgewässern eines anderen Staates, der diesem Übereinkommen angehört, und hat dieser Staat wegen dieser Handlung den Kapitän bestraft, so ist die ausländische Strafe in die von der Behörde zu verhängende einzurechnen. Von der Verhängung einer Strafe ist jedoch abzusehen, wenn die solcherart von der Behörde zu verhängende Strafe gegenüber der ausländischen nicht ins Gewicht fiele.
 (4) Die Durchführung eines Verwaltungsstrafverfahrens gemäß Abs. 1 steht der Erlassung und Vollstreckung eines Bescheides, mit dem der Auftrag erteilt wird, einen den Vorschriften dieses Bundesgesetzes zuwiderlaufenden Zustand zu beseitigen, nicht entgegen.
 (5) Die wegen Verwaltungsübertretungen nach diesem Bundesgesetz eingehobenen Strafgelder fließen dem Bund zu und sind zur Fürsorge für Seeleute zu verwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40026725","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40138819","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 18. Juli 1982 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
+(4) § 8 Abs. 2 und § 11 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2012 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12149191","since":"1982-07-18"} -->
