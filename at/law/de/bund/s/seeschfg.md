@@ -13,59 +13,59 @@ language_status: "official"
 # Seeschifffahrtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12148831","since":"1981-04-15"} -->
+<!-- {"label":"§ 1","id":"NOR40138793","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **I. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. Die Bestimmungen dieses Bundesgesetzes finden auf österreichische Seeschiffe Anwendung.
+§ 1. (1) Die Bestimmungen dieses Bundesgesetzes finden auf österreichische Jachten Anwendung.
+(2) Anderen Seeschiffen als Jachten werden keine Rechte als österreichisches Seeschiff erteilt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40064473","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40138794","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gilt als
-- 1. “Österreichisches Seeschiff”:
-ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
-- 2. “Seeschiff”: ein Fahrzeug, das nach Größe, Bauart und Ausrüstung für Fahrten auf See verwendet werden kann (Fahrgastschiff, Frachtschiff, Jacht, Sonderfahrzeug). Als solches gilt nicht ein Ruder- und Paddelboot, Schlauchboot sowie ein Bootstyp, der in der Regel nur für Fahrten in unmittelbarer Nähe der Küste verwendbar ist;
-- 3. “Fahrgastschiff”: ein Fahrzeug, das für die Beförderung von mehr als zwölf Fahrgästen bestimmt ist;
-- 4. “Frachtschiff”: ein Fahrzeug, das für die Beförderung von Gütern bestimmt ist;
-- 5. “Jacht”: ein Fahrzeug, das für Sport- oder Vergnügungszwecke bestimmt ist;
-- 6. “Sonderfahrzeug”: ein Fahrzeug, das nicht unter Z 3 bis 5 fällt, insbesondere
+- 1. „Österreichisches Seeschiff“: ein Seeschiff, das nach diesem Bundesgesetz zur Seeschifffahrt zugelassen ist;
+- 2. „Seeschiff“: ein Fahrzeug, das nach Größe, Bauart und Ausrüstung für Fahrten auf See verwendet werden kann (Fahrgastschiff, Frachtschiff, Jacht, Sonderfahrzeug). Als solches gilt nicht ein Ruder- und Paddelboot, Schlauchboot sowie ein Bootstyp, der in der Regel nur für Fahrten in unmittelbarer Nähe der Küste verwendbar ist;
+- 3. „Fahrgastschiff“: ein Fahrzeug, das für die Beförderung von mehr als zwölf Fahrgästen bestimmt ist;
+- 4. „Frachtschiff“: ein Fahrzeug, das für die Beförderung von Gütern bestimmt ist;
+- 5. „Jacht“: ein Fahrzeug mit einer Länge bis zu 24 m und einer Bruttoraumzahl von weniger als 300, das für Sport- oder Vergnügungszwecke bestimmt ist;
+- 6. „Sonderfahrzeug“: ein Fahrzeug, das nicht unter Z 3 bis 5 fällt, insbesondere
   - a) ein Fahrzeug, das für die Beförderung von zwölf oder weniger Fahrgästen bestimmt ist,
   - b) ein Fahrzeug ohne eigenen Antrieb, wie Leichter, Prahm,
   - c) Schlepper, Fischereifahrzeug, Barkasse,
   - d) schwimmendes Gerät, wie Bagger, Schwimmkran, Ramme, Bohrinsel, Hubinsel;
-- 7. “Reeder”: der Eigentümer eines ihm zum Erwerb durch die Seefahrt dienenden österreichischen Seeschiffes (§ 484 HGB);
-- 8. “Seeschiffsregister”: das vom Bezirksgericht Innere Stadt Wien geführte Verzeichnis österreichischer Seeschiffe;
-- 9. “Registerhafen”: der bei Registrierung von österreichischen Seeschiffen vorgeschriebene Heimathafen Wien;
-- 10. “Seebrief”: die vom Bundesminister für Verkehr, Innovation und Technologie nach dem Muster der Anlage (Anm.: Anlage nicht darstellbar) zu diesem Bundesgesetz ausgestellte Urkunde für österreichische Seeschiffe;
-- 11. “Konsul”: eine konsularische Vertretungsbehörde oder eine diplomatische Vertretungsbehörde mit konsularischen Aufgaben.
+- 7. „Reeder“: der Eigentümer eines ihm zum Erwerb durch die Seefahrt dienenden österreichischen Seeschiffes (§ 484 HGB);
+- 8. „Seeschiffsregister“: das vom Bezirksgericht Innere Stadt Wien geführte Verzeichnis österreichischer Seeschiffe;
+- 9. „Registerhafen“: der bei Registrierung von österreichischen Seeschiffen vorgeschriebene Heimathafen Wien;
+- 10. „Seebrief“: die vom Bundesminister für Verkehr, Innovation und Technologie nach dem Muster der Anlage zu diesem Bundesgesetz ausgestellte Urkunde für österreichische Seeschiffe;
+- 11. „Konsul“: eine konsularische Vertretungsbehörde oder eine diplomatische Vertretungsbehörde mit konsularischen Aufgaben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40064476","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 3","id":"NOR40138795","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Flaggenführung und Reedereizeichen**
 § 3. (1) Die Flagge der Republik Österreich zur See (Seeflagge) in der Form gemäß Abs. 2 darf nur von österreichischen Seeschiffen geführt werden; sie dürfen die Seeflagge eines anderen Staates nicht führen.
 (2) Die Seeflagge besteht aus drei gleichbreiten, waagrechten Streifen, von denen der mittlere weiß, der obere und der untere rot ist. Das Verhältnis der Höhe der Flagge zu ihrer Länge ist zwei zu drei. Andere Hinweise auf die österreichische Nationalität eines Seeschiffes (zB durch rot-weiß-rote Wimpel, Stander) sind unzulässig.
 (3) Die Seeflagge ist in der für Seeschiffe der betreffenden Gattung üblichen Art und Weise zu führen. An der Stelle, an der die Seeflagge gesetzt ist oder regelmäßig geführt wird, dürfen andere Flaggen nicht gesetzt werden.
-(4) Die Führung von Reedereiflaggen und -zeichen auf österreichischen Seeschiffen bedarf der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie. Die Genehmigung darf nur erteilt werden, wenn das Bild der Flaggen bzw. Zeichen dem Ansehen der Republik Österreich nicht abträglich ist und nicht zu Verwechslungen mit der österreichischen Staatsflagge, der Seeflagge, den Flaggen anderer Staaten oder mit Signalflaggen Anlaß gibt.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 46/2012)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40064478","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40138796","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Kennzeichen**
-§ 4. (1) Jedes österreichische Seeschiff hat einen Namen, der auch eine Devise sein kann, zu führen. Der Name ist am Heck, gegebenenfalls auf beiden Seiten sowie auf beiden Seiten des Buges anzubringen.
+§ 4. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 46/2012)
 (2) Der Name des österreichischen Seeschiffes hat sich von Namen anderer österreichischer Seeschiffe deutlich zu unterscheiden und ist so zu wählen, daß er dem Ansehen der Republik Österreich nicht abträglich ist.
-(3) Der Name des Registerhafens “Wien” ist am Heck, gegebenenfalls unter dem Namen des österreichischen Seeschiffes, anzubringen.
+(3) Der Name des Registerhafens „Wien“ ist am Heck, gegebenenfalls unter dem Namen des österreichischen Seeschiffes, anzubringen.
 (4) Der Name des österreichischen Seeschiffes und des Registerhafens sind in mindestens acht Zentimeter hohen, jederzeit gut lesbaren lateinischen Schriftzeichen und arabischen oder römischen Ziffern anzubringen.
 (5) Jede Änderung des Namens eines österreichischen Seeschiffes bedarf der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie. Der Seebrief ist dem Bundesministerium für Verkehr, Innovation und Technologie zur Berichtigung einzureichen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40064480","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40138797","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Maßnahmen zur Wahrung der Sicherheit und der immerwährenden Neutralität der Republik Österreich**
-§ 5. Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten, soweit militärische Belange berührt werden, auch im Einvernehmen mit dem Bundesminister für Landesverteidigung im Einzelfall durch Bescheid oder allgemein durch Verordnung die erforderlichen Maßnahmen zu treffen, um zu verhindern, daß durch ein österreichisches Seeschiff die Sicherheit oder die immerwährende Neutralität der Republik Österreich gefährdet wird oder die Beziehungen der Republik Österreich zu anderen Staaten bzw. zu zwischenstaatlichen Organisationen in schwerwiegender Weise beeinträchtigt werden. Durch solche Verordnungen oder Bescheide kann österreichischen Seeschiffen das Befahren bestimmter Seegebiete, das Anlaufen bestimmter Häfen, die Beförderung bestimmter Güter oder Personen allgemein oder zwischen bestimmten Häfen, die Ausübung bestimmter Arten der Fischerei, die Anstellung bestimmter Personen als Besatzungsmitglieder verboten oder nur unter entsprechenden Bedingungen gestattet werden.
+§ 5. Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, soweit militärische Belange berührt werden, auch im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport im Einzelfall durch Bescheid oder allgemein durch Verordnung die erforderlichen Maßnahmen zu treffen, um zu verhindern, daß durch ein österreichisches Seeschiff die Sicherheit oder die immerwährende Neutralität der Republik Österreich gefährdet wird oder die Beziehungen der Republik Österreich zu anderen Staaten bzw. zu zwischenstaatlichen Organisationen in schwerwiegender Weise beeinträchtigt werden. Durch solche Verordnungen oder Bescheide kann österreichischen Seeschiffen das Befahren bestimmter Seegebiete, das Anlaufen bestimmter Häfen, die Beförderung bestimmter Güter oder Personen allgemein oder zwischen bestimmten Häfen, die Ausübung bestimmter Arten der Fischerei, die Anstellung bestimmter Personen als Besatzungsmitglieder verboten oder nur unter entsprechenden Bedingungen gestattet werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12148836","since":"1981-04-15"} -->
@@ -76,56 +76,50 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 (3) Ist eine strafbare Handlung auf einem österreichischen Seeschiff oder mit Bezug auf ein österreichisches Seeschiff begangen worden und ist nicht bereits die Zuständigkeit eines anderen inländischen Gerichtes begründet, so steht das Strafverfahren dem Gericht zu, an dessen Sitz das Seeschiffsregister geführt wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40064481","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40138798","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **II. ABSCHNITT**
-**Zulassung zur Seeschiffahrt und Eintragung**
+**Zulassung zur Seeschifffahrt und Eintragung**
 **Allgemeines**
-§ 7. (1) Die Zulassung zur Seeschiffahrt ist mit Bescheid des Bundesministers für Verkehr, Innovation und Technologie auf bestimmte oder unbestimmte Zeit auszusprechen; sie ist an die Person des Eigentümers und das Seeschiff gebunden. Eine Bescheidausfertigung ist dem Seeschiffsregister zuzustellen.
-(2) Mit der Zulassung zur Seeschiffahrt ist das Recht und die Pflicht zur Führung der Seeflagge verbunden.
-(3) Das Bundesministerium für Verkehr, Innovation und Technologie hat über die Zulassung zur Seeschiffahrt eine Urkunde auszustellen, welche die Bezeichnung Seebrief führt.
+§ 7. (1) Die Zulassung zur Seeschifffahrt ist mit Bescheid des Bundesministers für Verkehr, Innovation und Technologie auf bestimmte oder unbestimmte Zeit auszusprechen; sie ist an die Person des Eigentümers und das Seeschiff gebunden.
+(2) Mit der Zulassung zur Seeschifffahrt ist das Recht und die Pflicht zur Führung der Seeflagge verbunden.
+(3) Das Bundesministerium für Verkehr, Innovation und Technologie hat über die Zulassung zur Seeschifffahrt eine Urkunde auszustellen, welche die Bezeichnung Seebrief führt.
 (4) Der Eigentümer eines österreichischen Seeschiffes hat dafür Sorge zu tragen, daß der Seebrief im Original stets an Bord mitgeführt wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40064484","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 8","id":"NOR40138799","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
-**Zulassung zur Seeschiffahrt**
-§ 8. (1) Die Zulassung zur Seeschiffahrt darf nur erteilt werden,
+**Zulassung zur Seeschifffahrt**
+§ 8. (1) Die Zulassung zur Seeschifffahrt darf nur erteilt werden,
 - 1. einer natürlichen Person, wenn sie
   - a) die österreichische Staatsbürgerschaft besitzt,
-  - b) in bezug auf die Ausübung der Seeschiffahrt verläßlich ist, als nicht verläßlich ist insbesondere anzusehen, wer wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung wegen einer aus Gewinnsucht begangenen oder gegen die öffentliche Sittlichkeit verstoßenden sonstigen strafbaren Handlung, wegen eines Vergehens gemäß § 158 bis § 161 des Strafgesetzbuches, BGBl. Nr. 60/1974, oder wegen eines Finanzvergehens von einem Gericht verurteilt worden und die Verurteilung noch nicht getilgt ist und nach der Eigenart der strafbaren Handlung sowie nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen Straftat bei Ausübung der Seeschiffahrt zu befürchten ist oder wer wegen der Finanzvergehen des Schmuggels, der Hinterziehung von Eingangs- oder Ausgangsabgaben, der Abgabenhehlerei nach § 37 Abs. 1 des Finanzstrafgesetzes, BGBl. Nr. 129/1958, der Hinterziehung von Monopoleinnahmen, des vorsätzlichen Eingriffes in ein staatliches Monopolrecht oder der Monopolhehlerei nach § 46 Abs. 1 des Finanzstrafgesetzes, BGBl. Nr. 129/1958, von einer Finanzstrafbehörde bestraft worden ist, wenn über ihn wegen eines solchen Finanzvergehens eine Geldstrafe von mehr als 726 Euro oder neben einer Geldstrafe eine Freiheitsstrafe verhängt wurde, die Bestrafung noch nicht getilgt ist und nach der Eigenart der strafbaren Handlung sowie nach der Persönlichkeit des Bestraften die Begehung der gleichen oder einer ähnlichen Straftat bei Ausübung der Seeschiffahrt zu befürchten ist,
-  - c) ihren Hauptwohnsitz in Österreich oder im Hoheitsgebiet einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum hat
+(Anm.: lit. b und c aufgehoben durch BGBl. I Nr. 46/2012)
   - d) zu mehr als 50 vH Eigentümer des Seeschiffes ist,
-  - e) eine einschlägige Berufserfahrung auf dem Gebiet der Seeschiffahrt in der Dauer von mindestens acht Jahren, davon mindestens vier Jahre in leitender Stellung, nachweist;
+(Anm.: lit. e aufgehoben durch BGBl. I Nr. 46/2012)
 - 2. einer Personengesellschaft des Handelsrechtes, wenn mehr als 50 vH ihrer persönlich haftenden und zur Vertretung berechtigten Gesellschafter die Voraussetzungen gemäß Z 1 lit. a bis c erfüllen, die Mehrheit dieser Personen die Voraussetzungen der Z 1 lit. e erfüllt und die Gesellschaft ihren Sitz in Österreich oder im Hoheitsgebiet einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum hat sowie die Voraussetzung gemäß Z 1 lit. d erfüllt;
 - 3. einer juristischen Person, wenn die Mehrheit der Mitglieder jedes ihrer Organe (zB Geschäftsführer, Vorstand) einschließlich des Vorsitzenden die Voraussetzungen gemäß Z 1 lit. a bis c und e erfüllt, die Mehrheit der Mitglieder des Aufsichtsrates einschließlich des Vorsitzenden die Voraussetzungen gemäß Z 1 lit. a bis c erfüllt, die Stimmrecht gewährenden Anteilsrechte zu mehr als 50 vH österreichischen Staatsbürgern, dem Bund, einem Land, einer Gemeinde oder einem Gemeindeverband zustehen und die juristische Person ihren Sitz in Österreich oder im Hoheitsgebiet einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum hat sowie die Voraussetzung gemäß Z 1 lit. d erfüllt;
 - 4. dem Bund, den Ländern, den Gemeinden und den Gemeindeverbänden, wenn sie die Voraussetzung gemäß Z 1 lit. d erfüllen.
-(2) Die Zulassung zur Seeschiffahrt darf darüber hinaus nur erteilt werden, wenn
-- 1. der Bewerber über wirtschaftliche Mittel in einem für die Aufnahme und Fortführung des Schiffahrtsbetriebes hinreichenden Ausmaß verfügt und diese Mittel zu mehr als 50 vH von österreichischen Staatsbürgern stammen; österreichischen Staatsbürgern sind gleichzuhalten der Bund, die Länder, die Gemeinden und die Gemeindeverbände sowie Personengesellschaften des Handelsrechtes bzw. juristische Personen unter den Voraussetzungen des Abs. 1 Z 2 bzw. 3;
+(2) Die Zulassung zur Seeschifffahrt darf darüber hinaus nur erteilt werden, wenn
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 46/2012)
 - 2. der Bewerber nachweist, daß das Seeschiff, falls es bereits im Register eines anderen Staates eingetragen war, dort gelöscht ist;
 - 3. kein begründeter Verdacht besteht, daß der Bewerber das Ansehen der Republik Österreich schädigt;
 - 4. das Seeschiff nur für friedliche Zwecke bestimmt ist;
 - 5. das Seeschiff entsprechend den Bestimmungen des § 4 Abs. 1 bis 4 gekennzeichnet ist;
-- 6. das Seeschiff von einer anerkannten Klassifikationsgesellschaft klassifiziert wurde;
-- 7. für das Seeschiff entsprechende Zeugnisse über die Sicherheit des Baues, der Ausrüstung und der Funkanlage, ferner über den Freibord sowie über die Hauptabmessungen und das Vermessungsergebnis ausgestellt wurden;
-- 8. für das Seeschiff die Schiffspläne beigebracht wurden;
-- 9. für das Seeschiff ein Nachweis über die Versicherung gemäß § 18 beigebracht wurde.
+(Anm.: Z 6 bis 9aufgehoben durch BGBl. I Nr. 46/2012)
 (3) Einer nicht eigenberechtigten Person darf die Zulassung gemäß Abs. 1 nur erteilt werden, wenn die Voraussetzungen des Abs. 1 Z 1 lit. a bis c und e auf deren gesetzlichen Vertreter zutreffen.
 (4) Stehen einer Person die in Abs. 1 Z 1 bis 3 und Abs. 2 Z 1 erwähnten Rechtsstellungen nur als Treuhänder zu, so muß auch der Treugeber die im Abs. 1 Z 1 lit. a bis c und e angeführten Voraussetzungen erfüllen. Ist in den Fällen des Abs. 1 Z 2 und 3 ein Gesellschafter keine natürliche Person, so muß auch diese die Voraussetzungen des Abs. 1 Z 2 bis 4 erfüllen; bei einer Zwischenschaltung weiterer juristischer Personen muß letztlich die erforderliche Mehrheit von Beteiligten die Voraussetzungen des Abs. 1 Z 1 lit. a bis c und e bzw. 4 erfüllen.
-(5) Abweichend von den Bestimmungen des Abs. 1 Z 1 bis 4 genügt ein geringeres als das dort festgesetzte Beteiligungsausmaß, wenn die Bundesregierung im Einzelfalle feststellt, daß die Zulassung eines Seeschiffes zur Seeschiffahrt im besonderen wirtschaftlichen Interesse der Republik Österreich liegt; die Dauer der im Abs. 1 Z 1 lit. e genannten Berufserfahrung kann bis auf die Hälfte herabgesetzt werden, wenn der Bewerber seine Befähigung durch eine Prüfung nachweist; Inhalt, Umfang und Durchführung der Prüfung sind durch Verordnung festzulegen.
-(6) Der Bundesminister für Verkehr, Innovation und Technologie kann vom Reeder zur Feststellung, ob die zur Fortführung des Schiffahrtsbetriebes erforderlichen Mittel in hinreichendem Ausmaß zur Verfügung stehen, jederzeit einen entsprechenden Nachweis verlangen.
+(Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 46/2012)
 (7) Der Eigentümer eines österreichischen Seeschiffes hat dem Bundesminister für Verkehr, Innovation und Technologie jede Änderung in den Zulassungsvoraussetzungen innerhalb von vier Wochen zu melden.
 (8) Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40064486","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40138800","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Eintragung in das Seeschiffsregister**
-§ 9. (1) Österreichische Seeschiffe müssen binnen zwei Wochen nach der Zulassung zur Seeschiffahrt zur Eintragung in das Seeschiffsregister angemeldet werden.
-(2) Das Seeschiffsregister hat dem Bundesministerium für Verkehr, Innovation und Technologie von jeder Eintragung eines österreichischen Seeschiffes eine Beschlußausfertigung zu übersenden.
+§ 9. Eine Verpflichtung zur Eintragung von Jachten in das Seeschiffsregister besteht nicht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40064487","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40138801","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Erlöschen und Widerruf der Zulassung**
 § 10. (1) Die Zulassung erlischt
@@ -133,36 +127,34 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 - 2. durch Zurücklegung des Rechtes zur Führung der Seeflagge;
 - 3. mit dem Tod oder dem Erlöschen der Rechtspersönlichkeit des Berechtigten;
 - 4. durch Untergang oder dauernde Seeuntüchtigkeit eines österreichischen Seeschiffes;
-- 5. mit rechtskräftiger Abweisung der Anmeldung eines österreichischen Seeschiffes zum Seeschiffsregister.
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 46/2012)
 (2) Die Zulassung ist zu widerrufen,
 - 1. bei Nichteinhaltung der Verpflichtung zur Führung der Seeflagge gemäß § 7 Abs. 2;
 - 2. wenn eines der im § 8 Abs. 1 bis 4 angeführten Erfordernisse im Zeitpunkt der Zulassung nicht gegeben war oder nicht mehr gegeben ist;
-- 3. bei Nichteinhaltung der Verpflichtung zur Vorlage eines Nachweises gemäß § 8 Abs. 6;
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 46/2012)
 - 4. bei Nichteinhaltung der Frist der Meldung gemäß § 8 Abs. 7;
-- 5. bei Nichteinhaltung der Frist für die Anmeldung zur Eintragung in das Seeschiffsregister gemäß § 9 Abs. 1;
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 46/2012)
 - 6. wenn eines der im § 13 angeführten Erfordernisse im Zeitpunkt der Zulassung nicht gegeben war oder nicht mehr gegeben ist;
-- 7. bei Nichteinhaltung der Vorschreibung über die Betriebsorganisation gemäß § 17;
-- 8. bei Nichteinhaltung der Bestimmungen des § 19;
+(Anm.: Z 7 und 8 aufgehoben durch BGBl. I Nr. 46/2012)
 - 9. wenn durch das Verhalten des Eigentümers oder des Kapitäns das Ansehen der Seeflagge herabgewürdigt oder gegen eine gemäß § 5 durch Verordnung oder Bescheid getroffene Maßnahme verstoßen wird;
 - 10. bei Eintragung eines österreichischen Seeschiffes in ein ausländisches Schiffsregister.
-(3) Der Eigentümer eines österreichischen Seeschiffes kann - abweichend von Abs. 1 Z 2 - das Recht zur Führung der Seeflagge bei Eintritt eines Falles gemäß den Bestimmungen betreffend die Sicherung einer ungestörten Produktion und der Versorgung der Bevölkerung und sonstiger Bedarfsträger mit wichtigen Wirtschafts- und Bedarfsgütern oder bei Inanspruchnahme einer Förderung gemäß § 40 Z 1 und 2 nur mit Genehmigung des Bundesministers für Verkehr, Innovation und Technologie zurücklegen.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie hat den Widerruf gemäß Abs. 2 Z 5 nicht auszusprechen, sofern die Anmeldung bis zur Entscheidung über den Widerruf nachgeholt wurde.
-(5) Der Bundesminister für Verkehr, Innovation und Technologie hat jedoch – abweichend von Abs. 2 Z 7 – vor einem Widerruf wegen Nichteinhaltung der Vorschreibung über die Betriebsorganisation dem Reeder eines österreichischen Seeschiffes eine Frist von höchstens vier Wochen zu setzen, binnen welcher er für die Einrichtung einer Betriebsorganisation zu sorgen hat.
+(Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 46/2012)
 (6) Das Erlöschen bzw. der Widerruf der Zulassung ist mit Bescheid des Bundesministers für Verkehr, Innovation und Technologie auszusprechen. Eine Bescheidausfertigung ist dem Seeschiffsregister zuzustellen.
 (7) Das Seeschiffsregister hat dem Bundesministerium für Verkehr, Innovation und Technologie von der Löschung eines österreichischen Seeschiffes eine Beschlußausfertigung zu übersenden.
 (8) Der Eigentümer eines österreichischen Seeschiffes ist im Falle des Erlöschens bzw. des Widerrufes der Zulassung verpflichtet, binnen sechs Wochen den Seebrief dem Bundesministerium für Verkehr, Innovation und Technologie zurückzustellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40064489","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40138802","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **III. ABSCHNITT**
 **Sondervorschriften für Jachten**
 **Allgemeines**
-§ 11. (1) Auf Jachten sind nicht anzuwenden: § 3 Abs. 4, § 4 Abs. 1, § 7 Abs. 1 letzter Satz, § 8 Abs. 1 Z 1 lit. b, c und e, § 8 Abs. 2 Z 1 und Z 6 bis 9, § 8 Abs. 5 und 6, § 9 Abs. 1, § 10 Abs. 1 Z 5, § 10 Abs. 2 Z 3, 5, 7 und 8, § 10 Abs. 3 bis 5, §§ 16 bis 21, § 23, §§ 25 bis 33, § 34 Z 3 bis 5 sowie §§ 35 bis 44 dieses Bundesgesetzes.
-(2) Für die Zulassung von Jachten mit einer Länge von weniger als 24 m ist abweichend von den Bestimmungen der § 2 Z 10, § 4 Abs. 5, § 7 Abs. 1 und 3, § 8 Abs. 7 sowie § 10 Abs. 6 und 8 der Landeshauptmann zuständig, in dessen Bereich der Wohnsitz (Sitz) des Eigentümers der Jacht liegt; in Ermangelung eines Wohnsitzes ist der Landeshauptmann von Wien zuständig.
+§ 11. (1) (Anm.: aufgehoben durch BGBl. I Nr. 46/2012)
+(2) Für die Zulassung von Jachten ist abweichend von den Bestimmungen der § 2 Z 10, § 4 Abs. 5, § 7 Abs. 1 und 3, § 8 Abs. 7 sowie § 10 Abs. 6 und 8 der Landeshauptmann zuständig, in dessen Bereich der Wohnsitz (Sitz) des Eigentümers der Jacht liegt; in Ermangelung eines Wohnsitzes ist der Landeshauptmann von Wien zuständig.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 41/2005)
 (4) Für die Zulassung von Jachten ist abweichend von § 8 Abs. 1 Z 2 und 3 ein Sitz in Österreich erforderlich; abweichend von § 8 Abs. 8 und § 11 Abs. 1 müssen Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ihren Hauptwohnsitz in Österreich haben.
 (5) Die Zulassung von Jachten ist abweichend von § 7 Abs. 1 auf zehn Jahre zu befristen.
+(6) Die Zulassungen von Jachten mit einer Länge von 24 m oder mehr gelten nach Maßgabe deren Befristung bis zu deren Ablauf weiter.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40064491","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
@@ -172,85 +164,74 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 (2) Dem amtlichen Kennzeichen kann ein frei wählbarer Name angeschlossen werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12148843","since":"1994-01-01","amended_by":"BGBl. Nr. 692/1992"} -->
+<!-- {"label":"§ 13","id":"NOR40138803","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **Zulassung**
-§ 13. (1) Die Zulassung einer Jacht zur Seeschiffahrt darf nur erteilt werden, wenn die Voraussetzungen des § 8 unter Berücksichtigung des § 11 gegeben sind.
-(2) Die Zulassung zur Seeschiffahrt gemäß Abs. 1 darf darüber hinaus nur erteilt werden, wenn für die Jacht ein entsprechendes Zeugnis über die Sicherheit der Ausrüstung sowie über die Hauptabmessungen und das Vermessungsergebnis ausgestellt wurde.
+§ 13. (1) Die Zulassung einer Jacht zur Seeschifffahrt darf nur erteilt werden, wenn die Voraussetzungen des § 8 unter Berücksichtigung des § 11 gegeben sind.
+(2) Die Zulassung zur Seeschifffahrt gemäß Abs. 1 darf darüber hinaus nur erteilt werden, wenn für die Jacht ein entsprechendes Zeugnis über die Hauptabmessungen und das Vermessungsergebnis ausgestellt wurde.
 (3) Die Zeugnisse gemäß Abs. 2 können durch eine österreichische Zulassungsurkunde für Binnengewässer ersetzt werden, sofern die Länge der Jacht über alles nicht mehr als zehn Meter beträgt und sie nur kurzzeitig für Watt- oder Tagesfahrten unter Beachtung der Wetterlage eingesetzt wird.
-(4) Bei der Zulassung von Jachten mit einer Länge von weniger als 24 m ist die erforderliche Ausrüstung im Zulassungsbescheid vorzuschreiben; in diesem Fall ist abweichend von Abs. 2 ein Zeugnis über die Sicherheit der Ausrüstung nicht auszustellen.
+(4) Bei der Zulassung von Jachten ist die erforderliche Ausrüstung im Zulassungsbescheid vorzuschreiben.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40126240","since":"2012-01-01","amended_by":"BGBl. I Nr. 3/2011"} -->
+<!-- {"label":"§ 15","id":"NOR40138804","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
-**Befähigungsausweise**
-§ 15. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung Vorschriften über die Erlangung von Befähigungsausweisen zur selbständigen Führung von Jachten zu erlassen, insbesondere über
-- 1. Arten, Form und Inhalt der Befähigungsausweise;
-- 2. die zur Zulassung zur Prüfung erforderlichen Voraussetzungen hinsichtlich Alter, körperliche und geistige Eignung und Nachweis der seemännischen Praxis und Seefahrterfahrung;
-- 3. Durchführung der Prüfung in theoretischer Hinsicht betreffend Gesetzeskunde, Nautik und Seemannschaft sowie in praktischer Hinsicht betreffend Anwendung der theoretischen Kenntnisse in der Praxis und Schiffsführung;
-- 4. Bestellung geeigneter Personen als Prüfungskommissäre aus dem Mitgliederstand des Motorboot-Sportverbandes für Österreich (MSVÖ) bzw. Österreichischen Segelverbandes (ÖSV);
-- 5. Ausstellung der Befähigungsausweise.
-(2) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 3/2011)
-(3) Eine Verpflichtung zum Erwerb eines Befähigungsausweises gemäß Abs. 1 bzw. Abs. 2 besteht nicht.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie hat die Entziehung von Befähigungsausweisen durch Verordnung zu regeln, wenn eines der Erfordernisse für die Zulassung zur Prüfung im Zeitpunkt der Zulassung nicht gegeben war oder nicht mehr gegeben ist oder grobe Verletzungen der den Verkehr auf See betreffenden Vorschriften vorliegen.
+**Internationale Zertifikate für die Führung von Jachten**
+§ 15. (1) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat unter den Voraussetzungen gemäß Abs. 2 über Antrag einer natürlichen, eigenberechtigten oder gemäß § 8 Gewerbeordnung 1994, BGBl. Nr. 194/1994 in der jeweils geltenden Fassung, nicht eigenberechtigten Person, einer Personengesellschaft oder einer juristischen Person (im Folgenden: Prüfungsorganisation) mit Bescheid festzustellen, dass die von dieser im privaten Rechtsverhältnis ausgestellten Befähigungsausweise für die selbstständige Führung von Jachten auf See als Grundlage zur Ausstellung von Internationalen Zertifikaten für die Führung von Jachten gemäß den Empfehlungen der Europäischen Wirtschaftskommission der Vereinten Nationen (UNECE) im Umfang der Resolution Nr. 40 vom 16. Oktober 1998 geeignet sind. Die Gültigkeit der Feststellung ist mit fünf Jahren zu befristen. Die wiederholte Feststellung bedarf eines neuerlichen Antrags.
+(2) Eine Feststellung gemäß Abs. 1 hat zu erfolgen, wenn die Prüfungsorganisation die Beurteilung der Befähigung von die Voraussetzungen gemäß Abs. 3 Z 3 erfüllenden Bewerberinnen und Bewerbern um Befähigungsausweise zur Führung von Jachten auf See durch theoretische und praktische Prüfungen sicherstellen kann. Dies gilt als gegeben, wenn die Prüfungsorganisation
+- 1. eine Regelung für die Bestellung von Prüferinnen und Prüfern nachweist, die deren fachliche Qualifikation, insbesondere hinsichtlich seemännischer Ausbildung und Praxis sowie Ausbildung für die Leistung Erster Hilfe gemäß Abs. 12, sicherstellt;
+- 2. eine Regelung für die Einteilung von Prüferinnen und Prüfern nachweist, die eine objektive Beurteilung der Kenntnisse der Bewerberinnen und Bewerber sicherstellt und insbesondere gewährleistet, dass sich die Prüfungstätigkeit von Prüferinnen und Prüfern nicht auf von ihnen zuvor zur selbstständigen Führung von Jachten auf See maßgeblich ausgebildete Bewerberinnen und Bewerber bezieht;
+- 3. eine administrative Infrastruktur für die Abwicklung der Prüfungszulassungen und der Prüfungen, für die Dokumentation und Evidenthaltung der ausgestellten Befähigungsausweise, für die Bestellung der Prüferinnen und Prüfer sowie für die Führung des Verzeichnisses der Prüferinnen und Prüfer nachweist;
+- 4. das Vorhandensein einer Prüfungsordnung einschließlich eines Lernzielkatalogs nachweist.
+Mit Aufnahme einer Tätigkeit zum Zwecke der Ausstellung von Befähigungsausweisen, auf deren Grundlage Internationale Zertifikate gemäß Abs. 1 ausgestellt werden sollen, hat die Prüfungsorganisation einen Sitz oder eine nicht nur vorübergehende Niederlassung in Österreich nachzuweisen.
+(3) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung Vorschriften über die Erlangung und Ausstellung des Internationalen Zertifikats zu erlassen, insbesondere über
+- 1. Form und Inhalt des Internationalen Zertifikats (Abs. 1);
+- 2. Berechtigungsumfang der Zertifikate, insbesondere nach Motor- bzw. Segeljacht und nach Fahrtbereichen;
+- 3. Alter, geistige und körperliche Eignung sowie Nachweis der seemännischen Praxis und Seefahrterfahrung der Bewerberinnen und Bewerber;
+- 4. Mindestanforderungen an die Prüfungsordnung, insbesondere hinsichtlich Inhalt und Umfang der Prüfung betreffend Gesetzeskunde, Nautik und Seemannschaft, die praktische Anwendung dieser Kenntnisse sowie die Schiffsführung;
+- 5. Mindestanforderungen an die fachliche Qualifikation der Prüferinnen und Prüfer, insbesondere hinsichtlich seemännischer Ausbildung und Praxis.
+(4) Die Prüfungsorganisationen gemäß Abs. 1 haben jede Änderung der Prüfungsordnung gemäß Abs. 2 Z 4 der Bundesministerin bzw. dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorzulegen.
+(5) Die Prüfungsorganisationen gemäß Abs. 1 haben in den von ihnen ausgestellten Befähigungsausweisen, auf deren Grundlage Internationale Zertifikate gemäß Abs. 1 ausgestellt werden sollen, unter Anführung der Geschäftszahl des Feststellungsbescheids gemäß Abs. 1 den Vermerk anzubringen, dass die genehmigte Prüfungsordnung, im Falle des Bestehens einer gemäß Abs. 8 mit Verordnung der Bundesministerin bzw. des Bundesministers für Verkehr, Innovation und Technologie erlassenen Prüfungsordnung diese, eingehalten wurde.
+(6) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat
+- 1. das Verzeichnis der Prüfungsorganisationen gemäß Abs. 1 sowie
+- 2. die gemäß Abs. 4 genehmigten Prüfungsordnungen der Prüfungsorganisationen gemäß Abs. 1
+im Internet auf der Webseite des Bundesministeriums für Verkehr, Innovation und Technologie zu veröffentlichen. Mit der Einbringung eines Antrags auf Feststellung gemäß Abs. 1 gilt die Zustimmung der Prüfungsorganisationen gemäß Abs. 1 zu dieser Veröffentlichung als erteilt.
+(7) Die Prüfungsorganisationen gemäß Abs. 1 haben das Verzeichnis der Prüferinnen und Prüfer für Befähigungsausweise, auf deren Grundlage Internationale Zertifikate gemäß Abs. 1 ausgestellt werden sollen, einschließlich des Berechtigungsumfangs im Internet zu veröffentlichen und im Fall von Änderungen umgehend zu aktualisieren.
+(8) Die Prüfungsorganisationen gemäß Abs. 1 haben mit den anderen derartigen Prüfungsorganisationen im Interesse der Weiterentwicklung des Prüfungswesens sowie der weitestgehenden Vereinheitlichung der Prüfungsordnungen zusammenzuarbeiten und gemeinsam jährlich der Bundesministerin bzw. dem Bundesminister für Verkehr, Innovation und Technologie zu berichten, widrigenfalls drei Monate nach erfolgloser Ermahnung durch die Bundesministerin bzw. den Bundesminister für Verkehr, Innovation und Technologie diese bzw. dieser durch Verordnung eine einheitliche Prüfungsordnung zu erlassen hat. Diesfalls haben die Prüfungsorganisationen gemäß Abs. 1 für Tätigkeiten zum Zwecke der Austellung von Befähigungsausweisen, auf deren Grundlage Internationale Zertifikate gemäß Abs. 1 ausgestellt werden sollen, die verordnete Prüfungsordnung anzuwenden.
+(9) Die Prüfungsorganisationen gemäß Abs. 1 unterliegen hinsichtlich der Voraussetzungen gemäß Abs. 2 und der Erfüllung von mit der Feststellung verbundenen Pflichten gemäß Abs. 4, 5 und 7 der Kontrolle durch die Bundesministerin bzw. den Bundesminister für Verkehr, Innovation und Technologie. Zu diesem Zweck haben die Prüfungsorganisationen gemäß Abs. 1 für die Dauer von drei Jahren Dokumentationen über die abgehaltenen Prüfungen einschließlich der Prüfungsarbeiten der theoretischen Prüfungen und der Logbücher bzw. Aufzeichnungen der praktischen Prüfungen aufzubewahren und zur Einsicht bereitzuhalten.
+(10) Die Feststellung gemäß Abs. 1 ist mit Bescheid zu widerrufen, wenn eine der Voraussetzungen gemäß Abs. 2, die Erfüllung von mit der Feststellung verbundenen Pflichten gemäß Abs. 4, 5 und 7 oder die Zustimmung gemäß Abs. 6 nicht mehr gegeben ist oder die betreffende Prüfungsorganisation bzw. eines ihrer Organe in Ausübung dieser Funktion wettbewerbsrechtliche Vorschriften wiederholt verletzt hat.
+(11) Die „via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H.“ (§ 4 Abs. 1 Wasserstraßengesetz, BGBl. I Nr. 177/2004) hat auf Grundlage von im privaten Rechtsverhältnis von Prüfungsorganisationen gemäß Abs. 1 ausgestellten Befähigungsausweisen, welche den Vermerk gemäß Abs. 5 enthalten, bei gleichzeitiger Vorlage eines Nachweises über die Ausbildung für die Leistung Erster Hilfe Internationale Zertifikate gemäß Abs. 1 auszustellen. Diese gelten als amtlich anerkannte Befähigungsausweise zur selbstständigen Führung von Jachten auf See.
+(12) Der Nachweis über die Ausbildung für die Leistung Erster Hilfe gilt durch ein Kapitänspatent, das Schiffsführerpatent – 20 m oder das Schiffsführerpatent – 20 m – Seen und Flüsse gemäß 7. Teil des Schifffahrtsgesetzes – SchFG, BGBl. I Nr. 62/1997 in der jeweils geltenden Fassung, eine inländische, zu Recht bestehende Lenkberechtigung für Kraftfahrzeuge der Klasse D gemäß § 2 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997 in der jeweils geltenden Fassung, eine gemäß § 1 Abs. 4 FSG gleichgestellte Lenkberechtigung oder durch eine entsprechende Bescheinigung einer der gemäß § 3 Abs. 3 FSG benannten Institutionen, bei der die Ausbildung vorgenommen wurde, als erbracht.
+(13) Als Ersatz für die mit der Ausstellung Internationaler Zertifikate ursächlich im Zusammenhang stehenden Kosten haben Bewerberinnen und Bewerber vor Ausfolgung eines Internationalen Zertifikats einen pauschalierten Geldbetrag an die „via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H.“ zu entrichten, welcher die Umsatzsteuer und die mit dem Antrag zur Ausstellung des Internationalen Zertifikats anfallenden Gebühren und Verwaltungsabgaben beinhaltet. Der Pauschalbetrag ist von der „via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H.“ nach ihrem Aufwand unter Berücksichtigung steuer-, gebühren- und abgabenrechtlicher Vorschriften zu bemessen und von der Bundesministerin bzw. dem Bundesminister für Verkehr, Innovation und Verkehr zu genehmigen.
+(14) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat Internationale Zertifikate zu entziehen, wenn die geistige und körperliche Eignung gemäß Abs. 3 Z 3 nicht bzw. nicht mehr gegeben ist.
+(15) Eine Verpflichtung zum Erwerb eines Internationalen Zertifikats gemäß Abs. 1 besteht nicht.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR12148846","since":"1981-04-15"} -->
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40138807","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
+
+**Aufsichtsrecht des Bundes**
+§ 15a. (1) In Erfüllung der Aufgaben gemäß § 15 Abs. 11 unterliegt die „via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H.“ unbeschadet der Rechte der Generalversammlung und des Aufsichtsrates der Aufsicht und Weisung der Bundesministerin bzw. des Bundesministers für Verkehr, Innovation und Technologie, der bzw. dem von der Geschäftsführung alle zur Erfüllung ihrer bzw. seiner Aufgaben erforderlichen Auskünfte zu erteilen und alle entsprechenden Unterlagen zu übermitteln sind.
+(2) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie kann der Gesellschaft in Erfüllung dieses Aufsichtsrechtes allgemeine Weisungen oder Weisungen im Einzelfall erteilen und die Bestellung zur Geschäftsführerin bzw. zum Geschäftsführer widerrufen, wenn diese bzw. dieser eine Weisung nicht befolgt oder eine Auskunft gemäß Abs. 1 nicht erteilt. § 16 GmbHG wird dadurch nicht berührt.
+(3) In Erfüllung der Aufgaben gemäß § 15 Abs. 11 unterliegen die dafür eingesetzten Bediensteten der Gesellschaft der Aufsicht der Bundesministerin bzw. des Bundesministers für Verkehr, Innovation und Technologie. Sie sind an ihre bzw. seine Weisung gebunden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40138810","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **IV. ABSCHNITT**
 **Betrieb österreichischer Seeschiffe**
-**Der Reeder**
-§ 16. Der Reeder eines österreichischen Seeschiffes hat für dessen Ausrüstung, Bemannung und Verproviantierung zu sorgen. Er bestellt und enthebt den Kapitän. Unter Vorbehalt seiner gesetzlichen Befugnisse und Pflichten werden die Aufgaben des Kapitäns vom Reeder im Rahmen des Arbeitsvertrages bestimmt.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40064495","since":"2005-06-10"} -->
-
-**Betriebliche Maßnahmen**
-§ 17. (1) Die Organisation zum Betrieb eines österreichischen Seeschiffes ist von einer Geschäftsstelle der Reederei in Österreich zu führen. Diese Geschäftsstelle hat alle betrieblichen Maßnahmen anzuordnen und zu überwachen; sie gilt als Abgabestelle im Sinne des § 4 des Zustellgesetzes, BGBl. Nr. 200/1982.
-(2) Die Reederei hat dem Bundesminister für Verkehr, Innovation und Technologie einen bevollmächtigten Vertreter mit einem Hauptwohnsitz in Österreich zu nennen, der als Vertreter im Sinne des § 10 AVG, des § 9 VStG bzw. als Zustellbevollmächtigter im Sinne des § 9 des Zustellgesetzes gilt. Jeder Wechsel des Bevollmächtigten ist bekanntzugeben; für den Fall der vorübergehenden Abwesenheit des Bevollmächtigten hat dieser für einen Vertreter zu sorgen.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR12148848","since":"1981-04-15"} -->
-
 **Versicherung**
-§ 18. Der Reeder eines österreichischen Seeschiffes hat eine ausreichende Haftpflichtversicherung für das Seeschiff abzuschließen und deren Aufrechterhaltung nachzuweisen.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR12148849","since":"1981-04-15"} -->
-
-**Überlassung**
-§ 19. Die Überlassung eines österreichischen Seeschiffes an einen Ausländer ist nur in bemanntem und ausgerüstetem Zustand zulässig.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR12148850","since":"1981-04-15"} -->
-
-**V. ABSCHNITT**
-**Führung Österreichischer Seeschiffe**
-**Der Kapitän**
-§ 20. (1) Der vom Reeder für ein österreichisches Seeschiff bestellte Kapitän (§ 511 HGB) ist zur Ausübung der Befehlsgewalt an Bord berechtigt und verpflichtet.
-(2) Der Kapitän eines österreichischen Seeschiffes muß sich während der ganzen Dauer der Reise an Bord befinden und die Befehlsgewalt selbst ausüben, es sei denn, daß er in einem Hafen notwendiger- oder üblicherweise an Land geht.
-(3) Ist der Kapitän nicht an Bord oder ist er an der Ausübung seiner Tätigkeit verhindert, so nimmt das im Range nächste Mitglied der Decksbesatzung die Pflichten und Befugnisse des Kapitäns wahr.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR12148851","since":"1981-04-15"} -->
-
-**Sorge für sichere Fahrt**
-§ 21. (1) Der Kapitän eines österreichischen Seeschiffes ist dem Reeder dafür verantwortlich, daß es sich in einem seetüchtigen Zustand befindet und für die ganze Dauer der Reise ausgerüstet, bemannt und verproviantiert ist. Soweit der Reeder die vorgenannten Verpflichtungen erfüllt, ist der Kapitän davon entbunden.
-(2) Droht Menschen, die sich auf einem österreichischen Seeschiff oder zur See in unmittelbarer Nähe eines österreichischen Seeschiffes befinden, oder einem österreichischen Seeschiff oder seiner Ladung eine unmittelbare Gefahr, so kann der Kapitän die zu deren Abwendung erforderlichen Anordnungen notfalls mit angemessenen und unerläßlichen Zwangsmitteln durchsetzen.
+§ 18. (1) Spätestens drei Monate nach Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes, mit dem das Seeschiffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, haben Fahrzeuge mit einer Bruttoraumzahl von 300 oder mehr eine oder mehrere Bescheinigungen an Bord mitzuführen, welche gemäß Art. 4 der Richtlinie 2009/20/EG über die Versicherung von Schiffseigentümern für Seeforderungen, ABl. Nr. L 131 vom 28.05.2009, S. 128, nachweisen, dass der Schiffseigentümer über eine aufrechte Versicherung für das Fahrzeug verfügt, die Seeforderungen abdeckt, welche der Haftungsbeschränkung nach dem Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen, das von der Internationalen Seeschifffahrts-Organisation (IMO) angenommen wurde, in seiner durch das Protokoll von 1996 geänderten Fassung unterliegen. Der Versicherungsbetrag je Fahrzeug und je Vorfall hat dem jeweiligen Haftungshöchstbetrag nach dem Übereinkommen zu entsprechen.
+(2) Die vom Versicherungsgeber ausgestellten Bescheinigungen müssen folgende Angaben enthalten:
+  - a) Name des Schiffes, dessen IMO-Nummer und Name des Heimathafens;
+  - b) Name und Hauptgeschäftssitz des Schiffseigentümers;
+  - c) Art und Laufzeit der Versicherung;
+  - d) Name und Hauptgeschäftssitz des Versicherungsgebers sowie gegebenenfalls Geschäftssitz, an dem die Versicherung gewährt wird.
+(3) Ist die in der Bescheinigung verwendete Sprache weder Englisch noch Französisch noch Spanisch, so ist eine Übersetzung in einer dieser Sprachen beizufügen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12148852","since":"1981-04-15"} -->
+<!-- {"label":"§ 22","id":"NOR40140389","since":"2012-05-17"} -->
 
 **Ordnung an Bord**
 § 22. Der Kapitän ist für die Ordnung an Bord verantwortlich. Alle an Bord befindlichen Personen haben die Anweisungen des Kapitäns zu befolgen, die er zur Aufrechterhaltung der Ordnung an Bord sowie zur Vermeidung einer Gefahr für die körperliche Sicherheit der Menschen oder der Beschädigung von Sachen erteilt.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR12148853","since":"1981-04-15"} -->
-
-**Anhaltung von Personen**
-§ 23. (1) Ist die Abwehr einer durch das Verhalten oder den Zustand eines Menschen drohenden ernstlichen Gefahr für das Leben, die Gesundheit oder die körperliche Sicherheit der an Bord befindlichen Menschen oder für fremdes Eigentum nicht auf andere Weise möglich, so ist auch die auf angemessene Weise vorgenommene Anhaltung einer Person zulässig.
-(2) Der Kapitän hat dafür zu sorgen, daß eine Anhaltung nach Abs. 1 unverzüglich beendet wird, wenn die Voraussetzungen dafür nicht mehr vorliegen. Die Anhaltung ist spätestens im nächsten angelaufenen Hafen zu beenden.
-(3) Ist der Angehaltene verdächtig, eine nach österreichischem Recht gerichtlich strafbare Handlung begangen zu haben, so hat der Kapitän die zur Feststellung des Sachverhaltes dienlichen Erhebungen zu pflegen, insbesondere den Angehaltenen zu hören und hierüber ein Protokoll aufzunehmen. Er hat dieses Protokoll und sonstige Beweisgegenstände zur Verfügung der zuständigen Behörde zu halten. In schwerwiegenden Fällen hat er den nächsten österreichischen Konsul zu verständigen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12148854","since":"1981-04-15"} -->
@@ -258,189 +239,17 @@ ein Seeschiff, das nach diesem Bundesgesetz zur Seeschiffahrt zugelassen ist;
 **Hilfeleistung in Seenot**
 § 24. Der Kapitän eines österreichischen Seeschiffes hat bei dessen Führung die Bestimmmungen der in Österreich rechtswirksamen internationalen Übereinkommen betreffend in Gefahr oder Seenot befindlichen Seeschiffen oder Personen sowie die diese Übereinkommen erfüllenden Gesetze zu befolgen.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR40064497","since":"2005-06-10"} -->
-
-**Schiffspapiere und Tagebücher**
-§ 25. (1) Der Kapitän eines österreichischen Seeschiffes hat dafür zu sorgen, daß sich die zum Ausweis für das Seeschiff, die Schiffsbesatzung, die Fahrgäste und die Ladung erforderlichen Papiere an Bord befinden.
-(2) Durch Verordnung wird bestimmt,
-- 1. auf welchen österreichischen Seeschiffen und in welchem Fahrtgebiet Tagebücher zu führen sind;
-- 2. welche für die Sicherheit der Seeschiffahrt oder die Rechtspflege bedeutungsvolle Tatsachen einzutragen sind;
-- 3. wie und von wem die Bücher zu führen und die Einhaltung der Vorschrift zu überwachen sind.
-(3) Auszüge aus den Schiffstagebüchern sowie Abschriften der Protokolle, Berichte und sonstige vom Kapitän oder der Schiffsbesatzung ausgefertigte Urkunden sind Personen, die ein rechtliches Interesse glaubhaft machen, durch Vermittlung des Bundesministeriums für Verkehr, Innovation und Technologie gegen Bezahlung der Kosten zur Verfügung zu stellen.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR12148856","since":"1981-04-15"} -->
-
-**Geburten und Sterbefälle**
-§ 26. (1) Der Kapitän eines österreichischen Seeschiffes hat Geburten und Sterbefälle, die sich an Bord ereignen, in das Schiffstagebuch einzutragen.
-(2) Stirbt jemand an Bord eines österreichischen Seeschiffes, so sind die von dem Verstorbenen mitgeführten Gegenstände vom Kapitän in einem Inventar zu verzeichnen und über etwa vom Verstorbenen mitgeführte letztwillige Verfügungen eine Niederschrift zu verfassen, in der Angaben über die äußere Form, gegebenenfalls auch über die Seitenanzahl und den Zeitpunkt der Errichtung der letztwilligen Verfügungen enthalten sein müssen. Das Inventar und die Niederschrift sind auch von einem weiteren Mitglied der Schiffsbesatzung zu unterschreiben. Soweit letztwillige Verfügungen verschlossen sind, dürfen sie nicht geöffnet werden. Vorhandene Gegenstände und letztwillige Verfügungen des Verstorbenen, das Inventar und die Niederschrift sind zu verwahren und ehestens dem nächsten österreichischen Konsul zu übergeben.
-
-## § 27
-<!-- {"label":"§ 27","id":"NOR40064508","since":"2005-06-10"} -->
+## § 34
+<!-- {"label":"§ 34","id":"NOR40138811","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **VI. ABSCHNITT**
 **Besatzung österreichischer Seeschiffe**
-**Zusammensetzung der Besatzung**
-§ 27. (1) Die Besatzung eines österreichischen Seeschiffes muß nach Zahl und Befähigung (§§ 30 bis 32) ausreichen, damit
-- 1. die Sicherheit des Seeschiffes und der Seeschiffahrt und der Schutz des menschlichen Lebens auf See gewährleistet sind;
-- 2. der Schiffsdienst ordnungsgemäß durchgeführt wird;
-- 3. die Bestimmungen über die Arbeitszeit eingehalten werden;
-- 4. eine übermäßige Beanspruchung durch Überstundenarbeit nach den Bestimmungen des Arbeitsrechtes vermieden wird.
-(2) Die Schiffsbesatzung besteht aus dem Kapitän und den anderen Seeleuten.
-(3) Schiffsoffiziere sind diejenigen Seeleute, die einen entsprechenden Befähigungsausweis besitzen und in dieser Eigenschaft angeheuert worden sind.
-(4) Unter Zugrundelegung der Anforderungen gemäß Abs. 1 ist im Bescheid über die Zulassung eines Seeschiffes zur Seeschiffahrt die Besatzung unter Beachtung der Art und Größe des Seeschiffes und seines Fahrtbereiches festzulegen.
-(5) Der Bundesminister für Verkehr, Innovation und Technologie kann sich zur Überwachung der Bestimmungen der §§ 30 bis 32 jederzeit die Befähigungsausweise vorlegen lassen.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR40064510","since":"2005-06-10"} -->
-
-**Ärztliche Untersuchung**
-§ 28. (1) Zur Beschäftigung auf einem österreichischen Seeschiff darf niemand angeheuert werden, der seine Eignung für die Arbeit auf See, für die er verwendet werden soll, nicht durch ein ärztliches Zeugnis nachgewiesen hat. Die Kosten der ärztlichen Untersuchung trägt der Reeder, der berechtigt ist, einen für diese Untersuchung geeigneten Arzt zu bezeichnen.
-(2) Die Art der ärztlichen Untersuchung, die Vorschreibung von Nachuntersuchungen, der Inhalt und die Gültigkeitsdauer des ärztlichen Zeugnisses sind durch Verordnung zu regeln.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie kann sich zur Überwachung der Bestimmungen der Abs. 1 und 2 jederzeit die ärztlichen Zeugnisse vorlegen lassen.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR40064511","since":"2005-06-10"} -->
-
-**Musterrolle**
-§ 29. (1) Der Kapitän hat während der Reise eine Musterrolle zu führen, die über die jeweilige Zusammensetzung der Schiffsbesatzung und über die sonstigen im Rahmen des Schiffsbetriebes an Bord tätigen Personen Auskunft geben muß.
-(2) Jeder für den Dienst an Bord eines österreichischen Seeschiffes angeheuerte Seemann ist vor seiner ersten Ausfahrt nach der Anheuerung in der Musterrolle einzutragen. Die Eintragung hat über die Personalien des Seemannes, seine Stellung an Bord und über die der Anheuerung zugrunde liegenden Bedingungen sowie über die vorgelegten Zeugnisse, Ausweise und Nachweise Aufschluß zu geben. Soweit der Besatzung Minderjährige angehören, sind sie unter Angabe ihres Geburtstages gesondert zu verzeichnen.
-(3) Verläßt der Seemann den Dienst an Bord, so hat ihn der Kapitän in der Musterrolle unter Angabe der Gründe des Ausscheidens zu streichen.
-(4) Wer sich an Bord befindet, ohne einen Dienst zu versehen, ist, sofern er nicht in der Passagierliste aufgenommen ist, vom Kapitän in der Musterrolle zu vermerken.
-(5) Die näheren Bestimmungen über Form, Inhalt und Führung der Musterrolle unter Berücksichtigung der Abs. 1 bis 4 sind durch Verordnung zu erlassen.
-(6) Der Bundesminister für Verkehr, Innovation und Technologie kann sich jederzeit die Musterrolle zur Überprüfung der Eintragungen vorlegen lassen.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR40064513","since":"2005-06-10"} -->
-
-**Befähigungsausweise für Kapitäne und Schiffsoffiziere**
-§ 30. (1) An Bord eines österreichischen Seeschiffes darf niemand weder die Dienste eines Kapitäns, eines Wachoffiziers des Decksdienstes, des leitenden Schiffsingenieurs oder eines wachhabenden Schiffsingenieurs oder Schiffsfunkers ausüben noch zur Ausübung solcher Dienste eingesetzt werden, wenn er nicht einen Befähigungsausweis besitzt, aus dem sich seine Eignung zur Ausübung dieses Dienstes ergibt.
-(2) Die Befähigungsausweise des Kapitäns und der übrigen Offiziere - ausgenommen Schiffsfunker - gelten als anerkannt, wenn sie von der zuständigen Stelle eines Staates ausgestellt worden sind, der ein Übereinkommen über das Mindestausmaß beruflicher Befähigung der Schiffsführer und Schiffsoffiziere auf Handelsschiffen der Internationalen Arbeitsorganisation ratifiziert und durchgeführt hat.
-(3) Abweichend von Abs. 2 kann der Bundesminister für Verkehr, Innovation und Technologie auch die Befähigungsausweise anderer Staaten ausnahmsweise anerkennen, wenn der Offizier tatsächlich eine praktische Erfahrung besitzt, die für die Ausübung der dem betreffenden Befähigungsausweis entsprechenden Dienste genügt.
-(4) Befähigungsausweise für Schiffsfunker richten sich nach den Bestimmungen des Fernmelderechtes.
-
-## § 31
-<!-- {"label":"§ 31","id":"NOR40064515","since":"2005-06-10"} -->
-
-**Befähigungsausweis für Vollmatrosen**
-§ 31. (1) An Bord eines österreichischen Seeschiffes darf niemand als Vollmatrose angeheuert werden, ohne einen Befähigungsausweis als Vollmatrose zu besitzen.
-(2) Die Befähigungsausweise für Vollmatrosen gelten als anerkannt, wenn sie von der zuständigen Stelle eines Staates ausgestellt worden sind, der ein Übereinkommen über die Befähigungsausweise für Vollmatrosen der Internationalen Arbeitsorganisation ratifiziert und durchgeführt hat.
-(3) Abweichend von Abs. 2 kann der Bundesminister für Verkehr, Innovation und Technologie auch die Befähigungsausweise anderer Staaten ausnahmsweise anerkennen, wenn der Vollmatrose tatsächlich eine praktische Erfahrung besitzt, die für die Ausübung der dem betreffenden Befähigungsausweis entsprechenden Dienste genügt.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie kann Ausnahmen von den Bestimmungen des Abs. 1 gewähren, wenn der Seemann tatsächlich eine ausreichende praktische Erfahrung besitzt, die für die Ausübung des entsprechenden Dienstes genügt.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR40064517","since":"2005-06-10"} -->
-
-**Befähigungsausweis für Schiffsköche**
-§ 32. (1) An Bord eines österreichischen Seeschiffes darf niemand als Schiffskoch angeheuert werden, ohne einen Befähigungsausweis über die Befähigung zur Ausübung des Berufes als Schiffskoch zu besitzen.
-(2) Die Befähigungsausweise für Schiffsköche gelten als anerkannt, wenn sie von der zuständigen Stelle eines Staates ausgestellt worden sind, der ein Übereinkommen über den Befähigungsausweis für Schiffsköche der Internationalen Arbeitsorganisation ratifiziert und durchgeführt hat.
-(3) Der Bundesminister für Verkehr, Innovation und Technologie kann Ausnahmen von den Bestimmungen des Abs. 1 gewähren, wenn ein Mangel an Schiffsköchen mit Befähigungsausweis besteht.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR40064518","since":"2005-06-10"} -->
-
-**Seedienstbuch**
-§ 33. (1) Österreichische Staatsbürger müssen bei einer Verheuerung auf österreichischen Seeschiffen ein Seedienstbuch besitzen; dieses wird über Antrag vom Bundesminister für Verkehr, Innovation und Technologie ausgestellt. Österreichischen Staatsbürgern kann bei einer Verheuerung auf ausländischen Seeschiffen, Staatsangehörigen einer Vertragspartei des Europäischen Wirtschaftsraumes bei einer Verheuerung auf österreichischen Seeschiffen über Antrag ein Seedienstbuch ausgestellt werden; eine Verpflichtung zum Besitz eines Seedienstbuches besteht in diesen Fällen nicht.
-(2) Die Ausstellung des Seedienstbuches muß auf ausreichende urkundliche Belege gestützt sein, aus denen insbesondere die Staatsangehörigkeit, die Identität, die Art der Befähigung des Bewerbers und das Heuerverhältnis hervorgehen.
-(3) Die näheren Bestimmungen über Form, Inhalt und Führung des Seedienstbuches unter Berücksichtigung der Abs. 1 und 2 sind durch Verordnung zu erlassen.
-(4) Das Bundesministerium für Verkehr, Innovation und Technologie hat über die von ihm ausgestellten Seedienstbücher ein Verzeichnis zu führen.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12148864","since":"1981-04-15"} -->
-
 **Krankenfürsorge an Bord**
 § 34. Um den an Bord von österreichischen Seeschiffen befindlichen Personen im Krankheitsfalle zu helfen, sind durch Verordnung Vorschriften über
 - 1. Ausrüstung der Seeschiffe und ihrer Rettungsboote mit Arznei- und anderen Hilfsmitteln der Krankenfürsorge;
 - 2. Überprüfung und Aufbewahrung der Ausrüstung sowie Verwahrung und Bezeichnung der Arznei- und anderen Hilfsmittel;
-- 3. Form, Inhalt und Führung von Kranken-, Suchtgiftvormerk- und Gesundheitstagebüchern;
-- 4. Bau, Ausrüstung und Einrichtung der Krankenräume und zugehörigen Nebenräume;
-- 5. Vorschreibung eines Schiffsarztes und sonstiger Sanitätspersonen
+(Anm.: Z 3 bis 5 aufgehoben durch BGBl. I Nr. 46/2012)
 zu erlassen.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12148865","since":"1981-04-15"} -->
-
-**Verproviantierung und Verköstigung der an Bord befindlichen Personen**
-§ 35. Zur Gewährleistung einer angemessenen Verproviantierung und Verköstigung der an Bord von österreichischen Seeschiffen befindlichen Personen sind durch Verordnung Vorschriften über
-- 1. Anordnung, Größe, Bau, Ausstattung, Einrichtung und Instandhaltung der Küchen und sonstigen Wirtschaftsräume;
-- 2. Nahrungsmittel- und Wasservorräte und Verköstigung;
-- 3. die Überprüfung der Nahrungsmittel- und Wasservorräte sowie der Küchen und sonstigen Wirtschaftsräume
-zu erlassen.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR40064519","since":"2005-06-10"} -->
-
-**Quartierräume und Gegenstände des persönlichen Bedarfes der Besatzung**
-§ 36. (1) Der Reeder hat der Besatzung geeignete Quartierräume (zB Schlaf-, Mess-, Erholungs- und Krankenräume samt den dazugehörenden sanitären Einrichtungen) zur Verfügung zu stellen und die Besatzung ausreichend mit Gegenständen des persönlichen Bedarfes zu versorgen.
-(2) Vorschriften über Anordnung, Größe, Bau, Ausstattung, Einrichtung und Instandhaltung der Quartierräume sowie über Versorgung der Besatzung mit Gegenständen des persönlichen Bedarfes werden durch Verordnung erlassen.
-(3) Im Einzelfall kann der Bundesminister für Verkehr, Innovation und Technologie Abweichungen von den Bestimmungen gemäß Abs. 2 zulassen, soweit deren Anwendung nicht ohne wesentliche bauliche Veränderungen, ohne unverhältnismäßig großen Kostenaufwand oder ohne größere Betriebsstörungen möglich ist.
-(4) Das Besatzungsmitglied ist verpflichtet die Quartierräume und die ihm anvertrauten Gegenstände des persönlichen Bedarfes pfleglich zu behandeln und ist im Falle von verschuldeter Beschädigung oder verschuldetem Verlust dem Reeder nach den bestehenden Gesetzen ersatzpflichtig.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR40064522","since":"2005-06-10"} -->
-
-**Beschwerden der Besatzungsmitglieder**
-§ 37. (1) Der Kapitän hat Beschwerden der Besatzungsmitglieder über Mangel hinsichtlich der Quartierräume, der Verköstigung und der ärztlichen Untersuchung sowie Beschwerden wegen Arbeitseinteilung, Arbeitszeit und Überstundenleistung entgegenzunehmen; er hat im Schiffstagebuch eine bei ihm eingegangene Beschwerde zu vermerken und anzuführen, welche Untersuchungs- und Abhilfemaßnahmen getroffen wurden.
-(2) Wenn nach Ansicht des Besatzungsmitgliedes weder der Kapitän noch der Reeder die erforderlichen Abhilfemaßnahmen getroffen haben, so kann es dies dem Bundesministerium für Verkehr, Innovation und Technologie mitteilen, das die erforderlichen Erhebungen durchzuführen und Abhilfemaßnahmen zu veranlassen hat.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR12148868","since":"1981-04-15"} -->
-
-**VII. ABSCHNITT**
-**Förderungsmaßnahmen**
-**Zweck der Förderung**
-§ 38. Der Bund kann, soweit es für die wirtschaftliche Landesverteidigung erforderlich ist,
-- 1. die Anschaffung oder die Herstellung von geeigneten Seeschiffen;
-- 2. die Fortführung des Betriebes eines österreichischen Seeschiffes;
-- 3. die Ausbildung österreichischer Staatsbürger zu seemännischen Berufen
-fördern.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR12148869","since":"1981-04-15"} -->
-
-**Anspruch**
-§ 39. Ein Rechtsanspruch auf Gewährung von Förderungen nach diesem Bundesgesetz besteht nicht.
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR12148870","since":"1981-04-15"} -->
-
-**Arten der Förderung**
-§ 40. Die Förderung kann gewährt werden durch
-- 1. Annuitäten-, Zinsen- und Kreditkostenzuschüsse (§ 38 Z 1 und 2);
-- 2. zins- oder amortisationsbegünstigte Gelddarlehen (§ 38 Z 1 und 2);
-- 3. Beitragsleistungen zu den Ausbildungskosten, die österreichischen Staatsbürgern aus dem Besuch einer Seefahrtschule erwachsen (§ 38 Z 3).
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR40064524","since":"2005-06-10"} -->
-
-**Förderung der Anschaffung und Herstellung von Seeschiffen**
-§ 41. (1) Ein im § 38 Z 1 umschriebenes Vorhaben darf nur gefördert werden, wenn dessen Durchführung ohne Förderung aus Bundesmitteln nicht oder nicht in dem notwendigen Umfange möglich sein würde und an der ordnungsgemäßen Geschäftsführung sowie an den zur Durchführung des Vorhabens erforderlichen fachlichen Fähigkeiten des Förderungswerbers keine Zweifel bestehen.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen die weiteren Voraussetzungen, Bedingungen und Auflagen für die Gewährung einer solchen Förderung durch Richtlinien zu regeln.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR40064525","since":"2005-06-10"} -->
-
-**Förderung des Betriebes von österreichischen Seeschiffen**
-§ 42. (1) Die im § 38 Z 2 vorgesehene Förderung des Betriebes von österreichischen Seeschiffen darf nur gewährt werden, wenn die Aufrechterhaltung des Betriebes ohne Förderung aus Bundesmitteln nicht oder nicht in dem notwendigen Umfange möglich sein würde und an der ordnungsgemäßen Geschäftsführung sowie an den zur Durchführung des Vorhabens erforderlichen fachlichen Fähigkeiten des Förderungswerbers keine Zweifel bestehen.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen die weiteren Voraussetzungen, Bedingungen und Auflagen für die Gewährung einer solchen Förderung durch Richtlinien zu regeln.
-
-## § 43
-<!-- {"label":"§ 43","id":"NOR40064527","since":"2005-06-10"} -->
-
-**Förderung der Ausbildung zu seemännischen Berufen**
-§ 43. (1) Eine Beitragsleistung nach § 40 Z 3 darf nur dann zuerkannt werden, wenn sich der Bewerber zum Offizier des Decks- oder Maschinendienstes oder zum Kapitän ausbilden läßt, sofern die Ausbildung an einer international anerkannten Seefahrtschule erfolgt.
-(2) Eine Beitragsleistung nach § 40 Z 3 stellt eine teilweise Vergütung für die während der Ausbildungszeit gemachten Aufwendungen für Unterkunft, Verpflegung, Schulgeld und Lehrmittel sowie für die Versicherungsprämien für die Kranken- und Unfallversicherung dar.
-(3) In Fällen, in denen dies zur Erreichung des Förderungszweckes notwendig erscheint, darf für eine Beitragsleistung nach § 40 Z 3 auch ein Vorschuß gewährt werden.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen die weiteren Voraussetzungen, Bedingungen und Auflagen für die Gewährung einer solchen Förderung durch Richtlinien zu regeln.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR12148874","since":"1981-04-15"} -->
-
-**Rückzahlung von Geldzuwendungen**
-§ 44. Bei Gewährung von Förderungen ist vorbehaltlich sonstiger bürgerlich-rechtlicher Ansprüche des Bundes die Rückzahlung einer Geldzuwendung zuzüglich einer Verzinsung in der Höhe von drei vH über den jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr für den Fall vorzusehen, daß
-- 1. das die Förderung gewährende Organ des Bundes über wesentliche Umstände getäuscht oder unvollständig unterrichtet worden ist oder
-- 2. der Empfänger der Förderung gegen die Auflagen oder Bedingungen, unter denen die Förderung gewährt wurde, verstößt.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12148875","since":"1981-04-15"} -->
@@ -505,46 +314,29 @@ fördern.
 § 53. Wer, wenn auch nur fahrlässig, ein Seeschiff einer von der zuständigen österreichischen Behörde verfügten Beschlagnahme, Versteigerung oder Enteignung entzieht oder die Verwendung eines Seeschiffes für die Versorgung des Landes in Krisenzeiten vereitelt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40064529","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 54","id":"NOR40138812","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
-IX. ABSCHNITT
-Verwaltungsstrafen
-Strafbestimmungen
+**IX. ABSCHNITT**
+**Verwaltungsstrafen**
+**Strafbestimmungen**
 § 54. (1) Einer Verwaltungsübertretung, auch wenn die Tat im Ausland begangen wurde, macht sich schuldig und ist mit einer Geldstrafe bis zu 2 180 Euro zu bestrafen, wer gegen die Vorschriften dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen verstößt.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht, wer
-- 1. ohne Zulassung zur Seeschiffahrt die österreichische Seeflagge führt (§ 3 Abs. 1);
-- 2. ohne Zulassung zur Seeschiffahrt auf die österreichische Nationalität eines Seeschiffes hinweist (§ 3 Abs. 2 dritter Satz);
+- 1. ohne Zulassung zur Seeschifffahrt die österreichische Seeflagge führt (§ 3 Abs. 1);
+- 2. ohne Zulassung zur Seeschifffahrt auf die österreichische Nationalität eines Seeschiffes hinweist (§ 3 Abs. 2 dritter Satz);
 - 3. als Eigentümer eines österreichischen Seeschiffes die Seeflagge eines anderen Staates führt (§ 3 Abs. 1);
-- 4. als Eigentümer eines österreichischen Seeschiffes dessen Namen bzw. den Namen des Registerhafens “Wien” nicht an den im § 4 Abs. 1 und 3 bzw. § 12 Abs. 1 angeführten Stellen oder nicht in der im § 4 Abs. 4 genannten Art anbringt;
+- 4. als Eigentümer eines österreichischen Seeschiffes dessen Namen bzw. den Namen des Registerhafens „Wien“ nicht an den im § 4 Abs. 3 bzw. § 12 Abs. 1 angeführten Stellen oder nicht in der im § 4 Abs. 4 genannten Art anbringt;
 - 5. als Eigentümer eines österreichischen Seeschiffes eine Änderung des Namens ohne Genehmigung des Bundesministers für Verkehr, Innovation und Technologie vornimmt (§ 4 Abs. 5);
-- 6. als Eigentümer eines österreichischen Seeschiffes nicht dafür Sorge trägt, daß der Seebrief stets an Bord mitgeführt wird (§ 7 Abs. 4);
+- 6. als Eigentümer eines österreichischen Seeschiffes nicht dafür Sorge trägt, dass der Seebrief und die Versicherungsbescheinigung stets an Bord mitgeführt werden (§ 7 Abs. 4, § 18);
 - 7. als Eigentümer eines österreichischen Seeschiffes im Falle des Erlöschens bzw. des Widerrufes der Zulassung nicht binnen sechs Wochen den Seebrief dem Bundesministerium für Verkehr, Innovation und Technologie zurückstellt (§ 10 Abs. 8);
-- 8. als Reeder eines österreichischen Seeschiffes ohne Genehmigung des Bundesministers für Verkehr, Innovation und Technologie Reedereiflaggen oder -zeichen führt (§ 3 Abs. 4);
-- 9. als Reeder eines österreichischen Seeschiffes nicht für dessen Ausrüstung, Bemannung und Verproviantierung sorgt (§ 16 erster Satz);
-- 10. als Reeder eines österreichischen Seeschiffes die vorgeschriebene Besatzungsstärke nach Befähigung und Zahl nicht einhält (§ 27 Abs. 4);
-- 11. als Reeder eines österreichischen Seeschiffes eine Person ohne die im § 28 Abs. 1 vorgesehene ärztliche Untersuchung anheuert bzw. einsetzt;
-- 12. als Reeder eines österreichischen Seeschiffes eine Person ohne entsprechenden Befähigungsausweis gemäß §§ 30 Abs. 1, 31 Abs. 1 oder 32 Abs. 1 anheuert bzw. einsetzt;
-- 13. als Reeder eines österreichischen Seeschiffes einen österreichischen Staatsbürger ohne Seedienstbuch anheuert bzw. einsetzt (§ 33 Abs. 1);
-- 14. als Reeder eines österreichischen Seeschiffes gegen die Versorgung der an Bord befindlichen Personen im Krankheitsfall (§ 34), gegen die angemessene Verproviantierung und Verköstigung der an Bord befindlichen Personen (§ 35) oder gegen die Versorgung der Besatzung mit geeigneten Quartierräumen und ausreichenden Gegenständen des persönlichen Bedarfes (§ 36 Abs. 1) sowie gegen die in den hiezu erlassenen Verordnungen enthaltenen Bestimmungen verstößt;
+(Anm.: Z 8 bis 13 aufgehoben durch BGBl. I Nr. 46/2012)
+- 14. als Reeder eines österreichischen Seeschiffes gegen die Versorgung der an Bord befindlichen Personen im Krankheitsfall (§ 34) sowie gegen die in den hiezu erlassenen Verordnungen enthaltenen Bestimmungen verstößt;
 - 15. als Kapitän eines österreichischen Seeschiffes die Seeflagge eines anderen Staates führt (§ 3 Abs. 1);
-- 16. als Kapitän eines österreichischen Seeschiffes die Befehlsgewalt nicht selbst ausübt (§ 20 Abs. 1 und 2);
-- 17. als Kapitän eines österreichischen Seeschiffes der ihm obliegenden Sorgepflicht nicht nachkommt (§ 21 Abs. 1);
-- 18. als Kapitän eines österreichischen Seeschiffes gegen die ihm obliegenden Befugnisse hinsichtlich der Verwahrung von an Bord befindlichen Personen, der Einhaltung des damit verbundenen Verfahrens und der allfälligen Übergabe an die Behörden des angelaufenen Küstenstaates verstößt (§ 23);
-- 19. als Kapitän eines österreichischen Seeschiffes gegen die Verpflichtung, daß sich die zum Ausweis für das Seeschiff, die Schiffsbesatzung, die Fahrgäste und die Ladung erforderlichen Papiere an Bord befinden (§ 25) sowie gegen die in den hiezu erlassenen Verordnungen enthaltenen Bestimmungen verstößt;
-- 20. als Kapitän eines österreichischen Seeschiffes die im § 26 Abs. 1 vorgesehene Eintragung von Geburten und Sterbefällen im Schiffstagebuch nicht vornimmt bzw. das in § 26 Abs. 2 geregelte Verfahren in Sterbefällen nicht einhält;
-- 21. als Kapitän eines österreichischen Seeschiffes die vorgeschriebene Besatzungsstärke nach Befähigung und Zahl nicht einhält (§ 27 Abs. 4);
-- 22. als Kapitän eines österreichischen Seeschiffes eine Person ohne die im § 28 Abs. 1 vorgesehene ärztliche Untersuchung anheuert bzw. einsetzt;
-- 23. als Kapitän eines österreichischen Seeschiffes gegen die Pflicht zur Führung einer Musterrolle in der im § 29 vorgesehenen Art sowie gegen die in den hiezu erlassenen Verordnungen enthaltenen Bestimmungen verstößt;
-- 24. als Kapitän eines österreichischen Seeschiffes eine Person ohne entsprechenden Befähigungsausweis gemäß §§ 30 Abs. 1, 31 Abs. 1 und 32 Abs. 1 anheuert bzw. einsetzt;
-- 25. als Kapitän eines österreichischen Seeschiffes einen österreichischen Staatsbürger ohne Seedienstbuch anheuert bzw. einsetzt (§ 33 Abs. 1);
-- 26. als Kapitän eines österreichischen Seeschiffes gegen die Versorgung der an Bord befindlichen Personen im Krankheitsfall (§ 34) und gegen die angemessene Verproviantierung und Verköstigung der an Bord befindlichen Personen (§ 35) sowie gegen die in den hiezu erlassenen Verordnungen enthaltenen Bestimmungen verstößt;
-- 27. als Kapitän eines österreichischen Seeschiffes Beschwerden der Besatzungsmitglieder nicht entgegennimmt bzw. das damit verbundene Verfahren nicht einhält (§ 37 Abs. 1);
-- 28. als Mitglied der Besatzung eines österreichischen Seeschiffes gegen die ihm obliegende Übernahme der Pflichten und Befugnisse des Kapitäns verstößt (§ 20 Abs. 3);
-- 29. sich ohne entsprechenden Befähigungsausweis gemäß §§ 30 Abs. 1, 31 Abs. 1 und 32 Abs. 1 auf einem österreichischen Seeschiff anheuern bzw. einsetzen läßt;
-- 30. sich als österreichischer Staatsbürger ohne Seedienstbuch auf einem österreichischen Seeschiff anheuern bzw. einsetzen läßt (§ 33 Abs. 1);
+(Anm.: Z 16 bis 25 aufgehoben durch BGBl. I Nr. 46/2012)
+- 26. als Kapitän eines österreichischen Seeschiffes gegen die Versorgung der an Bord befindlichen Personen im Krankheitsfall (§ 34) sowie gegen die in den hiezu erlassenen Verordnungen enthaltenen Bestimmungen verstößt;
+(Anm.: Z 27 bis 30 aufgehoben durch BGBl. I Nr. 46/2012)
 - 31. als an Bord eines österreichischen Seeschiffes befindliche Person die Anweisungen des Kapitäns nicht befolgt, die von ihm zur Aufrechterhaltung der Ordnung an Bord sowie zur Vermeidung einer Gefahr für die körperliche Sicherheit der Menschen oder der Beschädigung von Sachen erteilt werden (§ 22).
 (3) Verwaltungsübertretungen gemäß Abs. 1 sind von der Behörde nicht zu ahnden, wenn sie den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bilden.
-(4) Wurde gegen ein Besatzungsmitglied eines österreichischen Seeschiffes ein Verwaltungsstrafverfahren wegen einer Verwaltungsübertretung gemäß Abs. 1 eingeleitet, so ist der Eigentümer als Vertreter bzw. Zustellungsbevollmächtigter im Sinne der §§ 10 und 26 AVG 1950 anzusehen. Dies gilt nicht, wenn das Besatzungsmitglied im Einzelfall eine andere Person mit dem Wohnsitz im Inland als Vertreter bzw. Zustellungsbevollmächtigten im Sinne der §§ 10 und 26 des AVG 1950 bevollmächtigt.
+(4) Wurde gegen ein Besatzungsmitglied eines österreichischen Seeschiffes ein Verwaltungsstrafverfahren wegen einer Verwaltungsübertretung gemäß Abs. 1 eingeleitet, so gilt der Eigentümer als Vertreter im Sinne des § 10 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, und als Zustellungsbevollmächtigter im Sinne des § 9 des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982. Dies gilt nicht, soweit sich das Besatzungsmitglied im Einzelfall durch eine andere Person mit Wohnsitz im Inland vertreten lässt oder einer solchen Person eine Zustellungsvollmacht erteilt hat.
 (5) Die Durchführung eines Verwaltungsstrafverfahrens gemäß Abs. 1 steht der Erlassung und Vollstreckung eines Bescheides, mit dem der Auftrag erteilt wird, einen den Vorschriften dieses Bundesgesetzes zuwiderlaufenden Zustand zu beseitigen, nicht entgegen.
 (6) Die wegen Verwaltungsübertretungen nach diesem Bundesgesetz eingehobenen Strafgelder fließen dem Bund zu und sind zur Fürsorge für Seeleute zu verwenden.
 
@@ -556,14 +348,20 @@ Strafbestimmungen
 (2) Behörde zweiter Instanz für Verwaltungsstrafverfahren ist der unabhängige Verwaltungssenat.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40064530","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 56","id":"NOR40138813","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **X. ABSCHNITT**
 **Übergangsbestimmungen**
-§ 56. (1) Die nach den bisherigen Rechtsvorschriften erteilten Bewilligungen zur Führung der Seeflagge ersetzen die Zulassung zur Seeschiffahrt nach diesem Bundesgesetz.
+§ 56. (1) Die nach den bisherigen Rechtsvorschriften erteilten Bewilligungen zur Führung der Seeflagge ersetzen die Zulassung zur Seeschifffahrt nach diesem Bundesgesetz.
 (2) Den Eigentümern österreichischer Seeschiffe gemäß Abs. 1 ist von Amts wegen ein Seebrief auszustellen.
 (3) Für Jachten, deren Verfahren zur Zulassung zur Seeschifffahrt im Zeitpunkt des In-Kraft-Tretens der Schifffahrtsrechtsnovelle 2005, BGBl. I Nr. 41, anhängig ist, gilt die bis zum In-Kraft-Treten dieses Bundesgesetzes geltende Rechtslage weiter.
 (4) Die Namen der Jachten, die nach der bis zum In-Kraft-Treten der Schifffahrtsrechtsnovelle 2005, BGBl. I Nr. 41, geltenden Rechtslage zur Seeschifffahrt zugelassen wurden, gelten als amtliche Kennzeichen.
+(5) Zulassungen zur Seeschifffahrt, die gemäß § 7 Abs. 1 in der bis zum Inkrafttreten des Bundesgesetzes, mit dem das Seeschiffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, geltenden Fassung erteilt wurden, gelten unter Berücksichtigung zeitlicher Beschränkungen ihrer Geltungsdauer weiter.
+(6) Befähigungsausweise, die gemäß § 15 Abs. 2 in der bis 31. Dezember 2011 geltenden Fassung als gleichwertig anerkannt wurden, gelten weiter.
+(7) Über eine Feststellung gemäß § 15 Abs. 1 verfügende Prüfungsorganisationen können auf nach dem 31. Dezember 2011 im privaten Rechtsverhältnis ausgestellten Befähigungsausweisen den Vermerk gemäß § 15 Abs. 5 anbringen, sofern
+- 1. die Befähigungsausweise unter den für eine Feststellung gemäß § 15 Abs. 1 erforderlichen Voraussetzungen ausgestellt wurden und
+- 2. die Feststellung gemäß § 15 Abs. 1 spätestens sechs Monate nach Inkrafttreten des Bundesgesetzes, mit dem das Seeschiffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, beantragt wird.
+Die Bestimmung gemäß Z 1 gilt als erfüllt, wenn der Nachweis der Voraussetzung gemäß § 15 Abs. 2 Z 4 nicht als bei Einbringung des Antrags gemäß § 15 Abs. 1 inhaltlich wesentlich mangelhaft zu beurteilen ist.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12148887","since":"1981-04-15"} -->
@@ -573,11 +371,11 @@ Strafbestimmungen
 § 57. (Anm.: Änderung bestehender Rechtsvorschriften)
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12148888","since":"1981-04-15"} -->
+<!-- {"label":"§ 58","id":"NOR40138814","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **XII. ABSCHNITT**
 **Außerkrafttreten bestehender Rechtsvorschriften**
-§ 58. Mit dem Inkrafttreten dieses Bundesgesetzes verlieren alle Rechtsvorschriften, die Gegenstände betreffen, die in diesem Bundesgesetz geregelt sind, ihre Wirksamkeit. Es sind dies nachstehende Rechtsvorschriften, soweit sie bis zum Inkrafttreten dieses Bundesgesetzes noch in Geltung standen:
+§ 58. (1) Mit dem Inkrafttreten dieses Bundesgesetzes verlieren alle Rechtsvorschriften, die Gegenstände betreffen, die in diesem Bundesgesetz geregelt sind, ihre Wirksamkeit. Es sind dies nachstehende Rechtsvorschriften, soweit sie bis zum Inkrafttreten dieses Bundesgesetzes noch in Geltung standen:
 - 1. das Politische Navigationsedikt vom 25. April 1774 samt den dazugehörenden Kundmachungen und Zirkularen;
 - 2. das Kaiserliche Patent vom 16. April 1850, RGBl. Nr. 249, wodurch für die österreichische Handelsmarine eine eigene Ehrenflagge zur Belohnung ausgezeichneter seemännischer Leistungen errichtet wird;
 - 3. die Verordnung der Ministerien des Innern, der Finanzen und des Cultus, dann des Marine-Ober-Commandos vom 25. August 1860, RGBl. Nr. 210, betreffend die Registrirung der auf österreichischen Handels- und k. k. österreichischen Kriegsschiffen vorkommenden Geburts- und Todfälle von Civilpersonen;
@@ -608,9 +406,7 @@ Strafbestimmungen
 - 28. die Verordnung des Handelsministeriums vom 28. December 1899, RGBl. Nr. 254 betreffend die gleichförmige Einrichtung, Überwachung und Untersuchung der Lichter und Signalmittel auf Grund der Vorschriften zur Verhütung von Zusammenstößen auf See (Verordnung des k. k. Handelsministeriums vom 17. April 1897 R. G. Bl. Nr. 95);
 - 29. die Verordnung der Ministerien des Handels und des Ackerbaues im Einvernehmen mit dem Ministerium für Inneres vom 19. Jänner 1900, RGBl. Nr. 12, womit der erste Absatz des § 11 der Verordnung vom 5. December 1884, R. G. Bl. Nr. 188 betreffend die Seefischerei abgeändert wird;
 - 30. die Verordnung des Handelsministeriums vom 1. März 1901, RGBl. Nr. 18, betreffend das Verhalten der Seehandelsschiffe und Yachten gegenüber Kriegsschiffen und Befestigungswerken;
-- 31. die Verordnung des Handelsministeriums vom 17. Februar 1902, RGBl. Nr. 38, womit der 1. Nachtrag zur Verordnung vom
-  - 28. December 1899, R. G. Bl. Nr. 254 betreffend die
-gleichförmige Einrichtung, Überwachung und Untersuchung der Lichter und Signalmittel, auf Grund der Vorschriften zur Verhütung von Zusammenstößen auf See, erlassen und der § 40 derselben ergänzt wird;
+- 31. die Verordnung des Handelsministeriums vom 17. Februar 1902, RGBl. Nr. 38, womit der 1. Nachtrag zur Verordnung vom 28. December 1899, R. G. Bl. Nr. 254 betreffend die gleichförmige Einrichtung, Überwachung und Untersuchung der Lichter und Signalmittel, auf Grund der Vorschriften zur Verhütung von Zusammenstößen auf See, erlassen und der § 40 derselben ergänzt wird;
 - 32. die Verordnung des Handelsministeriums vom 1. März 1902, RGBl. Nr. 45, betreffend den Nachweis der Befähigung zur Erlangung der seemännischen Rangseigenschaften in der Handelsmarine;
 - 33. die Verordnung des Handelsministeriums vom 28. Mai 1902, RGBl. Nr. 176, womit eine neue Vorschrift über die Uniformirung der k. k. Hafen- und Seesanitäts-Beamten, dann der Bootsmänner, Hafenwächter und Hafenlootsen der k. k. Seeverwaltung erlassen wird;
 - 34. die Kaiserliche Verordnung vom 26. Dezember 1903, RGBl. Nr. 267, betreffend die Erstreckung der Geltungsdauer des Gesetzes vom 27. Dezember 1893, R. G. Bl. Nr. 189, über die Unterstützung der Handelsmarine, und der kaiserlichen Verordnung vom 27. Dezember 1900, R. G. Bl. Nr. 229, über die Steuerbefreiung der Seehandelsschiffe;
@@ -635,34 +431,39 @@ gleichförmige Einrichtung, Überwachung und Untersuchung der Lichter und Signal
 - 53. das Bundesgesetz vom 17. Juli 1957, BGBl. Nr. 187, über das Recht zur Führung der Flagge der Republik Österreich zur See (Seeflaggengesetz), in der Fassung der Bundesgesetze BGBl. Nr. 133/1960 und BGBl. Nr. 266/1972;
 - 54. das Bundesgesetz vom 16. April 1958, BGBl. Nr. 92, betreffend Abgabenbefreiung für Seeschiffahrtsunternehmungen (Seeschiffahrtsbegünstigungsgesetz);
 - 55. die Verordnung des Bundesministers für Verkehr vom 5. November 1973, BGBl. Nr. 625, betreffend die Seeschiffahrt (Seeschiffahrts-Verordnung), in der Fassung der Verordnungen BGBl. Nr. 446/1976 und BGBl. Nr. 159/1978.
+(2) § 3 Abs. 4, § 4 Abs. 1, § 7 Abs. 1 letzter Satz, § 8 Abs. 1 Z 1 lit. b, c und e, § 8 Abs. 2 Z 1 und Z 6 bis 9, § 8 Abs. 5 und 6, § 10 Abs. 1 Z 5, § 10 Abs. 2 Z 3, 5, 7 und 8, § 10 Abs. 3 bis 5, § 11 Abs. 1, §§ 16 und 17 samt Überschriften, §§ 19 bis 21 samt Überschriften, § 23 samt Überschrift, §§ 25 bis 33 samt Überschriften, § 34 Z 3 bis 5, §§ 35 bis 44 samt Überschriften, § 54 Abs. 2 Z 8 bis 13, 16 bis 25 und 27 bis 30 sowie § 60 Abs. 1 Z 1 und 5 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes, mit dem das Seeschiffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, außer Kraft.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40026723","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 59","id":"NOR40138815","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **XIII. ABSCHNITT**
 **Inkrafttreten**
 § 59. (1) Dieses Bundesgesetz tritt mit 15. April 1981 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) § 54 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
+(4) § 1, § 2 Z 5, § 9, § 11 Abs. 2 und 6, § 13 Abs. 2 und 4, § 15, § 15a, § 18, § 54 Abs. 2 Z 4, 6, 14 und 26 und Abs. 4, § 56 Abs. 5 bis 7 sowie § 60 Abs. 1 Z 3, 4, 6 und 8 in der Fassung des Bundesgesetzes, mit dem das Seeschifffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40064531","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 60","id":"NOR40138816","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
 **XIV. ABSCHNITT**
 **Vollziehung**
 § 60. (1) Mit der Vollziehung dieses Bundesgesetzes ist betraut
-- 1. hinsichtlich des § 8 Abs. 5 die Bundesregierung;
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 46/2012)
 - 2. hinsichtlich der §§ 6 und 45 bis 53 der Bundesminister für Justiz;
-- 3. hinsichtlich des § 5 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten, soweit militärische Belange berührt werden, auch im Einvernehmen mit dem Bundesminister für Landesverteidigung;
-- 4. hinsichtlich des § 10 Abs. 2 Z 9 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten;
-- 5. hinsichtlich der §§ 20, 27 Abs. 1 Z 3 und 4, 28 Abs. 2 und 36 Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz;
-- 6. hinsichtlich der §§ 18, 23, 25 Abs. 2 Z 2, 26 Abs. 2 und 57 Z 1 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Justiz;
+- 3. hinsichtlich des § 5 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, soweit militärische Belange berührt werden, auch im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport;
+- 4. hinsichtlich des § 10 Abs. 2 Z 9 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten;
+(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 46/2012)
+- 6. hinsichtlich der §§ 18 und 57 Z 1 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Justiz;
 - 7. hinsichtlich des § 26 Abs. 1 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Inneres;
-- 8. hinsichtlich des § 34 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit den Bundesministern für Gesundheit und Frauen, für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für soziale Sicherheit, Generationen und Konsumentenschutz;
+- 8. hinsichtlich des § 34 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit den Bundesministern für Gesundheit, für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für Arbeit, Soziales und Konsumentenschutz;
 - 9. hinsichtlich der §§ 38 bis 44 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen;
 (2) Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12148891","since":"1981-04-15"} -->
+<!-- {"label":"Anl. 1","id":"NOR40139353","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
-(Anm.: Anlage wird nicht dargestellt, es wird auf das BGBl. Nr. 174/1981 verwiesen.)
+**Anlage**
+**Zu § 2 Z 10**
+/Dokumente/Bundesnormen/NOR40139353/image001.png
+/Dokumente/Bundesnormen/NOR40139353/image002.png
