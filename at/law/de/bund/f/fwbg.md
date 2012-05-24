@@ -92,10 +92,11 @@ language_status: "official"
 § 10. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der §§ 5 und 8 der Bundesminister für Wirtschaft und Arbeit und im übrigen der Bundesminister für Justiz betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40023319","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40138838","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1977 in Kraft.
 (2) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+(3) § 8 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40065979","since":"2006-01-01","amended_by":"BGBl. I Nr. 62/2005"} -->
