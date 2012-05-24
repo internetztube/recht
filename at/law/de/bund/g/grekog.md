@@ -202,7 +202,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Die im Abs. 2 genannten und die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund zwischenstaatlicher Vereinbarungen bestehenden Grenzübergänge sind, soweit dies gemäß § 5 in Betracht kommt, innerhalb von zwei Jahren ab dem Inkrafttreten dieses Bundesgesetzes mit den hiefür vorgesehenen Tafeln zu kennzeichnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40093361","since":"2007-12-29","amended_by":"BGBl. I Nr. 114/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40138994","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt am 1. September 1996 in Kraft.
@@ -212,6 +212,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Wird das Beitrittsübereinkommen für einen Staat in Kraft gesetzt, so hat der Bundesminister für Inneres dies unverzüglich im Bundesgesetzblatt kundzumachen.
 (4) Die §§ 12 Abs. 1a und 15 Abs. 3 des BGBl. I Nr. 151/2004 treten mit 1. Jänner 2005 in Kraft.
 (5) § 12 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2007 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(6) § 3 Abs. 1, 3 und 4, § 8 Abs. 1, 2 und 3, § 9 Abs. 2, § 13 Abs. 4 sowie § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12065631","since":"1996-09-01"} -->
