@@ -128,7 +128,7 @@ mitzuwirken.
 - 3. Richtlinie 2006/130/EG der Kommission vom 11. Dezember 2006 zur Durchführung der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates in Bezug auf die Festlegung von Kriterien für die Ausnahme bestimmter Tierarzneimittel, die für zur Nahrungsmittelerzeugung genutzte Tiere bestimmt sind (ABl. L 349 vom 12.12.2006, S. 15 ).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40100873","since":"2008-08-09","amended_by":"BGBl. I Nr. 115/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40139002","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 8. (1) Die Bestimmungen der §§ 2 Abs. 2 und 3, 3, 4 und 6 dieses Bundesgesetzes treten am 1. Oktober 1973 in Kraft.
 (2) Mit Ausnahme der §§ 3, 4 und 6 tritt dieses Bundesgesetz hinsichtlich der Abgabe pharmazeutischer Spezialitäten, die bis 30. September 1973 gemäß den Bestimmungen der Spezialitätenordnung, BGBl. Nr. 99/1947, in der Fassung der Verordnungen BGBl. Nr. 112/1948 und BGBl. Nr. 126/1952 zugelassen wurden, erst am 1. Oktober 1974 in Kraft; bis zu diesem Zeitpunkt hat das Bundesministerium für Gesundheit und Umweltschutz die gemäß § 7 der Spezialitätenordnung erlassenen Bescheide hinsichtlich des Vermerkes, daß die pharmazeutische Spezialität nur über ärztliche oder tierärztliche Verschreibung abgegeben werden darf, entsprechend den Bestimmungen dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnung abzuändern.
@@ -139,6 +139,7 @@ mitzuwirken.
 (7) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 tritt mit 1. Jänner 2006 in Kraft.
 (8) § 3 Abs. 1 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2008 tritt am 1. Jänner 2008 in Kraft.
 (9) § 2a in der Fassung BGBl. I Nr. 115/2008 tritt mit 1. August 2008 in Kraft; wird dieses Bundesgesetz nach dem 31. Juli 2008 kundgemacht, mit Ablauf des Tages der Kundmachung.
+(10) § 6b in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40027761","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
