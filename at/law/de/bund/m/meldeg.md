@@ -340,7 +340,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40113344","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40138786","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästeblätter, die der Anlage B in der Stammfassung dieses Bundesgesetzes entsprechen, dürfen bis 31. Dezember 1996 weiterverwendet werden. Wohnungen, die bisher als ordentlicher Wohnsitz gemeldet waren, sind nunmehr als Hauptwohnsitz gemeldet, es sei denn, der Betroffene hätte mehrere ordentliche Wohnsitze gemeldet. Wird in solchen Fällen der Betroffene an einem ordentlichen Wohnsitz in der Wählerevidenz geführt, so gilt dieser als sein Hauptwohnsitz, sonst ist dies der zuletzt begründete ordentliche Wohnsitz.
@@ -354,6 +354,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (8) Die §§ 3 Abs. 2, 11 Abs. 1a und 2 und die Anlage A (Anm.: wurde im Parlament nicht beschlossen) in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2006 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig treten §§ 14 Abs. 3 und 21a außer Kraft.
 (9) Die Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2006 tritt mit 1. Juli 2006 in Kraft.
 (10) Die §§ 10 Abs. 3, 11 Abs. 1a, 16 Abs. 1, 17 Abs. 3a sowie 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft. Die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
+(11) § 13 Abs. 2, § 15 Abs. 7 und § 20 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12063650","since":"1992-03-01"} -->
