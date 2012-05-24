@@ -1044,7 +1044,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40115496","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 90","id":"NOR40138705","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten**
 § 90. (1) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1103,6 +1103,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 1. § 72 auf die Aufnahme von Personen, mit welchen bis zum 31. Dezember 2009 ein Ausbildungsverhältnis als Verwaltungspraktikantin oder Verwaltungspraktikant nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948 begründet wurde;
 - 2. § 74 auf Personen, die bis zum 31. Dezember 2009 als Ersatzkraft aufgenommen wurden;
 - 3. § 79 Abs. 3 auf Personen, die bis zum 31. Dezember 2009 als Bedienstete nach § 25 Z 1 bis 3 aufgenommen wurden.
+(8) § 3 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
