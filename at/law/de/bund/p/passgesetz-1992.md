@@ -365,7 +365,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40113337","since":"2009-12-31","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40138836","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft. Die §§ 3, 4a, 5, 6, 9, 10a, 11a, 13, 14, 15, 15a, 16, 19, 20, 22, 22a, 22b, 22c, 24, 25, 25a und 25b in der Fassung des Bundesgesetzes BGBl. Nr. 507/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -383,6 +383,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (12) § 8 Abs. 5, die Überschrift des § 9 und § 17 Abs. 2 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2009 treten mit 15. Juni 2009 in Kraft; gleichzeitig tritt § 9 Abs. 1 bis 4 außer Kraft.
 (13) In § 15a entfallen mit Ablauf des 14. Juni 2012 in Abs. 1 die Z 2 und in Abs. 2 Z 2 der erste Halbsatz; zu diesem Zeitpunkt bestehende Miteintragungen werden ungültig.
 (14) Die §§ 5 Abs. 1 Z 4 und 5, 6 Abs. 1 Z 7 und 8 sowie 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009, treten mit 1. Jänner 2010 in Kraft.
+(15) Der Titel, § 16 Abs. 1 Z 1, § 19 Abs. 5, § 22 Abs. 2 und § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12065323","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
