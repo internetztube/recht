@@ -68,9 +68,10 @@ language_status: "official"
 § 10. Wer den Bestimmungen des § 6 zuwiderhandelt oder das Befreiungs-Ehrenzeichen in einer seine Bedeutung herabwürdigenden Weise verwendet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit einer Geldstrafe bis 3000 S, im Fall der Uneinbringlichkeit mit Arrest bis zu zwei Wochen zu bestrafen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12060085","since":"1976-02-25"} -->
+<!-- {"label":"§ 11","id":"NOR40138831","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 11. Das Bundesgesetz vom 12. April 1946 über die Schaffung der Österreichischen Befreiungsmedaille, BGBl. Nr. 118, tritt mit dem Inkrafttreten dieses Bundesgesetzes außer Kraft.
+§ 11. (1) Das Bundesgesetz vom 12. April 1946 über die Schaffung der Österreichischen Befreiungsmedaille, BGBl. Nr. 118, tritt mit dem Inkrafttreten dieses Bundesgesetzes außer Kraft.
+(2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12060086","since":"1976-02-25"} -->

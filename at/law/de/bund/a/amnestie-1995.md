@@ -87,10 +87,11 @@ language_status: "official"
 § 8. Die Anstalten zum Vollzug von Freiheitsstrafen (Justizanstalten) haben jene Verurteilungen, die für eine bedingte Nachsicht eines Teiles der Strafe nach § 3 in Betracht kommen, auf Grund der Vollzugsanordnungen zu erfassen und dem nach § 7 zuständigen Gericht mitzuteilen. Das nach § 7 Abs. 2 zuständige Gericht hat, sofern es im Sinne des § 3 Beschluß faßt, die Strafvollzugsanordnung und die Aufforderung zum Strafantritt zu widerrufen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12038019","since":"1995-06-01"} -->
+<!-- {"label":"§ 9","id":"NOR40138720","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten, Wirksamwerden und Vollziehung**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Juni 1995 in Kraft.
 (2) Die Bestimmung des § 3 wird mit 4. Juli 1995, bei Freiheitsstrafen mit einer Strafzeit von mehr als drei Jahren mit 1. September 1995 wirksam.
 (3) Vor diesen Zeitpunkten dürfen jedoch alle Verfahrenshandlungen vorgenommen werden, durch welche die Amnestie nach § 3 vorbereitet wird, insbesondere dürfen Beschlüsse nach § 7 gefaßt werden.
 (4) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz und Inneres, je nach ihrem Wirkungskreis, betraut.
+(5) § 5 Abs. 5 und § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
