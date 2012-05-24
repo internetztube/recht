@@ -70,10 +70,11 @@ zu erlassen.
 § 6. Wer den Bestimmungen des § 4 Abs. 3, 5 oder 6 oder einer nach § 4 Abs. 4 erlassenen Verordnung zuwiderhandelt oder die Verwundetenmedaille in einer ihre Bedeutung herabwürdigenden Weise verwendet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde von dieser, mit einer Geldstrafe bis zu 220 €, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen, zu bestrafen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40011328","since":"2000-08-11","amended_by":"BGBl. I Nr. 87/2000"} -->
+<!-- {"label":"§ 6a","id":"NOR40139130","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 6a. (1) § 2 Abs. 1 in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 38/1997 ist mit 22. April 1997 in Kraft getreten.
 (2) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2000 tritt mit 1. Jänner 2002 in Kraft.
+(3) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12059971","since":"1975-07-09"} -->
