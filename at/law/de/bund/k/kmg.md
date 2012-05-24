@@ -105,7 +105,7 @@ durchzuführen, soweit dem keine völkerrechtlichen Verpflichtungen oder überwi
 (2) Mit 1. Juli 2001 treten die Verordnungen über die Untersagung der Ausfuhr von Kriegsmaterial sowie von zivilen Waffen und ziviler Munition in die Republik Irak, BGBl. Nr. 545a/1990 in der Fassung BGBl. Nr. 850/1995, in die Demokratische Republik Somalia, BGBl. Nr. 102/1992 in der Fassung BGBl. Nr. 74/1993, in die Republik Armenien sowie in die Republik Aserbeidschan, BGBl. Nr. 233/1992, in die Sozialistische Libysch-Arabische Volks-Dschamahirija, BGBl. Nr. 234/1992, in die Republik Liberia, BGBl. Nr. 73/1993, in die Republik Ruanda, BGBl. Nr. 453/1994, sowie die Verordnung über die Untersagung der Ausfuhr von Kriegsmaterial nach Bosnien und Herzegowina, in die Bundesrepublik Jugoslawien und in die Republik Kroatien, BGBl. Nr. 234/1996, außer Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40129946","since":"2011-07-30","amended_by":"BGBl. I Nr. 72/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40138775","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1978 in Kraft.
@@ -113,6 +113,7 @@ durchzuführen, soweit dem keine völkerrechtlichen Verpflichtungen oder überwi
 (2a) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2b) Die §§ 1 Abs. 4, 3 Abs. 4 und 5, 3a Abs. 1, 3 und 4 in der Fassung des Artikels II des Bundesgesetzes BGBl. I Nr.50/2005 treten mit 1. Oktober 2005 in Kraft.
 (2c) Der § 1 Abs. 2, § 3 Abs. 1, 1a Z 2, Abs. 2, 2a, 3, 4, 5, 7, 8 und 9, § 3a Abs. 3, 4 und 5, § 4, § 5 Abs. 1, 2, 2a und 3, § 6 Abs. 1 und 2, § 7 Abs. 1, 2 und 2a, § 8 Abs. 1 und 3, § 11, die §§ 12 bis 14, die Paragraphenüberschriften sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2011 treten mit 30. Juni 2012 in Kraft.
+(2d) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (3) Verordnungen aufgrund der Vorschriften dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem in diesem Paragraphen bezeichneten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 11
