@@ -89,7 +89,7 @@ zu verstehen.
 (3) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40134829","since":"2012-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40138875","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 8. (1) § 6 Abs. 1 und § 7 Abs. 2 treten mit Ablauf des Tages ihrer Kundmachung in Kraft. Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2012 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2011 treten außer Kraft:
@@ -99,6 +99,7 @@ zu verstehen.
 - 4. Bundesgesetz vom 24. Jänner 1979 betreffend die Übernahme der Bundeshaftung für die Konversion von Anleihen, Darlehen und sonstigen Krediten der Österreichischen Elektrizitätswirtschafts-Aktiengesellschaft (Verbundgesellschaft) und der Sondergesellschaften, BGBl. Nr. 59/1979,
 - 5. das Bundesgesetz vom 21. Oktober 1982 betreffend die Übernahme der Bundeshaftung für Anleihen, Darlehen und sonstige Kredite der Österreichischen Elektrizitätswirtschafts-Aktiengesellschaft (Verbundgesellschaft) und der Sondergesellschaften (Energieanleihegesetz 1982) BGBl. Nr. 547/1982,
 - 6. das Bundesgesetz betreffend die Haftungsübernahme zur Zukunftssicherung der BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse AG (BAWAG P.S.K.-Sicherungsgesetz), BGBl. I Nr. 61/2006.
+(3) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40134830","since":"2012-01-01"} -->
