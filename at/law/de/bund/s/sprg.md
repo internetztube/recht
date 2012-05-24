@@ -543,11 +543,12 @@ und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespoliz
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Schieß- und Sprengmittelgesetzes, BGBl. Nr. 196/1935, verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40112231","since":"2010-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40139059","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft, die §§ 11 und 12 treten mit 5. April 2012 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) § 38 Abs. 1 und 2 und § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40112232","since":"2010-01-01"} -->

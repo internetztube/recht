@@ -1071,7 +1071,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 § 92. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40133377","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 93","id":"NOR40138707","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 93. (1) Das 4. Hauptstück und die §§ 55 und 80 dieses Bundesgesetzes treten mit 30. Juni 2012, die übrigen Bestimmungen treten mit 1. Oktober 2011 in Kraft.
@@ -1083,6 +1083,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 (7) Die Bestimmungen der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten zur Durchführung des Außenhandelsgesetzes 2005 (Außenhandelsverordnung 2005 – AußHV 2005), BGBl. II Nr. 121/2006, bleiben bis zum Zeitpunkt des Inkrafttretens von Verordnungsbestimmungen im selben Bereich aufgrund dieses Bundesgesetzes als Bundesgesetz in Kraft.
 (8) Verordnungen aufgrund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 2. Oktober 2011, Verordnungen aufgrund des 4. Hauptstücks frühestens mit 1. Juli 2012 in Kraft gesetzt werden.
 (9) Der 4. Abschnitt im 3. Hauptstück und § 79 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 treten am Tag nach dessen Kundmachung in Kraft.
+(10) § 87 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40128053","since":"2011-10-01"} -->
