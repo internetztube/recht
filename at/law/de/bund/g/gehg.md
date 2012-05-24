@@ -5131,7 +5131,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40137659","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 175","id":"NOR40138967","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5478,6 +5478,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 1. § 10 Abs. 1 Z 1, § 12a Abs. 1 und 1a, § 12b Abs. 3 Z 3, § 12b Abs. 5 und § 16a mit 1. Juli 2012,
 - 2. § 22 Abs. 1a mit 1. Jänner 2014,
 - 3. § 20c Abs. 2a mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag.
+(72) § 40a Abs. 1 Z 1, 2 und 3 sowie Abs. 3 Z 3 und 4, Abs. 5 und § 82 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
