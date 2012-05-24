@@ -793,7 +793,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (6) Für die Erhebung der Gebühren ist das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel in erster Instanz zuständig. Die Gebühren fließen dem Bund zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40130728","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 60","id":"NOR40138988","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 60. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -830,6 +830,7 @@ Der Bundesminister für Finanzen hat die Höhe des aktuellen Steuersatzes dem Ko
 (27) Dem Bundesministerium für Finanzen sind zur Überwachung der Einhaltung der Bestimmungen des Glücksspielgesetzes von den zuständigen Landesbehörden die Standortbewilligungen für Glücksspielautomaten nach § 4 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 73/2010 in geeigneter elektronischer Form zu übermitteln.
 (28) Die Änderungen in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten am Tag nach der Kundmachung dieses Bundesgesetzes in Kraft.
 (29) § 58 Abs. 3 und § 59 Abs. 1 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2011, treten mit 1. September 2011 in Kraft und sind auf Glücksspiele im Rahmen von Gewinnspielen (Preisausschreiben) ohne vermögenswerte Leistung gemäß § 2 Abs. 1 Z 2 (Einsatz) anzuwenden, deren Spielvertrag ab dem 1. September 2011 zustande kommt.
+(30) § 50 Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40119852","since":"2010-07-20","amended_by":"BGBl. I Nr. 54/2010"} -->
