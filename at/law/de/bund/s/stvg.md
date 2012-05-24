@@ -1801,7 +1801,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde aber dieser zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40135071","since":"2012-01-11","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 181","id":"NOR40139152","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -1828,6 +1828,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (21) Die §§ 17 und 99 sowie 156b bis 156d in der Fassung des Bundesgesetzes, BGBl. I Nr. 64/2010 treten mit 1. September 2010 in Kraft.
 (22) §§ 54a Abs. 1 und 150 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (23) § 12 Abs. 2 und § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2012 treten mit 1. Juli 2012 in Kraft. Gleichzeitig treten § 14 Abs. 4 und § 18 samt Überschrift außer Kraft. Die am 31. Dezember 2011 gemäß § 18 Abs. 3 bestellten Vertrauenspersonen gelten als bis zum Ablauf des 30. Juni 2012 bestellt.
+(24) § 132 Abs. 7 und § 180a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
