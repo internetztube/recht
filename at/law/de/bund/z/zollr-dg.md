@@ -1226,7 +1226,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 § 119. Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40133337","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 120","id":"NOR40139162","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1249,6 +1249,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 (1p) Die Aufhebung des § 95 tritt mit Ablauf des 30. November 2008 in Kraft.
 (1q) § 54a Abs. 2 und 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 52/2009 tritt mit 1. Juli 2009 außer Kraft.
 (1r) Die §§ 117 Abs. 1 lit. b, 118 Abs. 3 und 119, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011, treten mit 1. Jänner 2012 in Kraft. Für Amtshilfeersuchen, die vor dem 1. Jänner 2012 gestellt wurden, ist die Bestimmung des § 119 Abs. 1 in der zuvor geltenden Fassung jedoch weiter anzuwenden.
+(1s) § 29 Abs. 1 und § 35 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
