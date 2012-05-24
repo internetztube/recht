@@ -106,9 +106,10 @@ begeht, hinsichtlich der Tat nach Z 4 dann, wenn sie nicht gerichtlich strafbar 
 Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40138080","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 5","id":"NOR40138945","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Artikel V**
 (1) Art. I Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
 (2) Art. I Abs. 4 Z 4 und Art. II Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten mit 1. April 2012 in Kraft.
 (3) Art. I Abs. 2 Z 39 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
+(4) Art. I Abs. 2 Z 7 und 42 sowie Art. III Abs. 1 erster Satz und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft; gleichzeitig treten Art. I Abs. 2 Z 6 und 11 außer Kraft.
