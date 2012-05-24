@@ -118,7 +118,7 @@ zulassen.
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40120366","since":"2010-08-19","amended_by":"BGBl. I Nr. 77/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40138891","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 10. (1) Die mit Art. VIII der B-VG-Novelle 1988, BGBl. Nr. 685, in das Bundesrecht übergeleiteten landesrechtlichen Vorschriften über die Luftreinhaltung treten - soweit sie noch als partikuläres Bundesrecht in Geltung stehen - mit In-Kraft-Treten dieses Bundesgesetzes außer Kraft.
@@ -143,3 +143,4 @@ Dazu zählen insbesondere:
 - 16. Tiroler Ölfeuerungsverordnung, LGBl. Nr. 28/1982, soweit sie als Partikuläres Bundesrecht noch in Geltung steht;
 - 17. Burgenländisches Gasgesetz, LGBl. Nr. 22/1974: § 2.
 (2) Der Titel, § 1a samt Überschrift, § 2 Abs. 2, die §§ 3 und 7 samt Überschriften, § 8 Abs. 1 Z 2 bis 4, die Überschrift zu § 10 sowie § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2010 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft; gleichzeitig treten § 4 Abs. 2 sowie das Bundesgesetz über das Verbot des Verbrennens biogener Materialien außerhalb von Anlagen, BGBl. Nr. 405/1993, außer Kraft.
+(3) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.

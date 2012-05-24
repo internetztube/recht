@@ -2721,7 +2721,7 @@ ist eine Ermittlung dahingehend, ob die im § 129 angeführten Voraussetzungen v
 § 177. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40138021","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 178","id":"NOR40138948","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkraftreten, Außerkrafttreten**
 § 178. (1) § 10a, § 14 Abs. 6 erster Satz, § 17 Abs. 2, § 22 Abs. 1 letzter Satz, § 28, § 30 lit. b, § 52 Abs. 1, die §§ 54 bis 75 samt Überschriften, die §§ 77 bis 85 samt Überschriften, § 88, § 91 Abs. 7 und 8, § 93 Abs. 4 und § 96 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 sowie die Änderung der Bezeichnung der §§ 54 bis 61 treten mit 1. Jänner 2000 in Kraft.
@@ -2733,3 +2733,4 @@ ist eine Ermittlung dahingehend, ob die im § 129 angeführten Voraussetzungen v
 (7) Die §§ 123a bis 123c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2006 treten mit 1. Juli 2007 in Kraft. Die §§ 28 und 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2006 treten mit 1. Juni 2008 in Kraft.
 (8) Das 6. Hauptstück und das 7. Hauptstück des 9. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2010, treten mit 1. November 2011 in Kraft.
 (9) § 169 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
+(10) § 50 Abs. 1 und 4 sowie § 162 Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.

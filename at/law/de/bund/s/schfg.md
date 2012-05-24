@@ -1903,7 +1903,7 @@ ist das Erfordernis gemäß § 125 Abs. 2 Z 3 für die Dauer von sechs Monaten, 
 § 148. Nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, sowie des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995 erteilte Bewilligungen gelten als Bewilligungen im Sinne dieses Teiles.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40104816","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 149","id":"NOR40139104","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1916,6 +1916,7 @@ ist das Erfordernis gemäß § 125 Abs. 2 Z 3 für die Dauer von sechs Monaten, 
 (6) § 37, § 49 und § 71 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. In diesem Zeitpunkt anhängige Verwaltungsverfahren sind nach den bisherigen Bestimmungen weiterzuführen.
 (7) § 31 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2005 tritt mit 1. Jänner 2006 in Kraft.
 (8) § 112 Abs. 5 tritt mit 1. Juli 2009 in Kraft.
+(9) § 6 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR12158506","since":"1997-07-01"} -->

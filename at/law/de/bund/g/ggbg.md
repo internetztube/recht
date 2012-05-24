@@ -695,9 +695,9 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (7) In den Fällen des Abs. 2 Z 8 gilt als Tatort der Ort der Kontrolle, an dem die den Tatvorwurf begründenden Mängel festgestellt worden sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40128953","since":"2011-05-21","amended_by":"BGBl. I Nr. 35/2011"} -->
+<!-- {"label":"§ 38","id":"NOR40138964","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-**Außerkrafttreten**
+**In- und Außerkrafttreten**
 § 38. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten außer Kraft:
 - 1. das Bundesgesetz über die Beförderung gefährlicher Güter auf der Straße und über eine Änderung des Kraftfahrgesetzes 1967 und der Straßenverkehrsordnung 1960 (Gefahrgutbeförderungsgesetz-Straße - GGSt), BGBl. Nr. 209/1979, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 430/1995;
 - 2. die Verordnung des Bundesministers für Verkehr über Vergütungen für die Gutachtertätigkeit zur Erstattung der nach dem GGSt von den gemäß § 125 KFG 1967 bestellten Sachverständigen einzuholenden Gutachten, BGBl. Nr. 404/1979;
@@ -713,6 +713,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 12. die Verordnung des Bundesministers für Verkehr über die Beförderung gefährlicher Güter mit österreichischen Frachtschiffen, BGBl. Nr. 565/1982.
 (2) Mit Inkrafttreten der GGBG-Novelle 2011, BGBl. I Nr. 35/2011 tritt außer Kraft:
 die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Beförderung gefährlicher Güter auf Wasserstraßen (ADN-Verordnung), BGBl. II Nr. 13/2005, zuletzt geändert durch BGBl. II Nr. 292/2009.
+(3) § 8 Abs. 6 und § 35 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40128954","since":"2011-05-21","amended_by":"BGBl. I Nr. 35/2011"} -->

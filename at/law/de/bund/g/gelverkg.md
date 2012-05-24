@@ -319,12 +319,13 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 (2) Am Tag des Inkrafttretens dieses Bundesgesetzes, in der Fassung BGBl. Nr. 129/1993, anhängige Verfahren sind nach der bis zum Inkrafttreten des Bundesgesetzes BGBl. Nr. 129/1993 geltenden Rechtslage zu Ende zu führen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40073508","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 21","id":"NOR40138972","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Wirksamkeitsbeginn und Vollziehung**
 § 21. (1) Mit der Vollziehung, ausgenommen § 1 Abs. 3, ist der Bundesminister für Verkehr, Innovation und Technologie betraut.
 (2) (Verfassungsbestimmung) Mit der Vollziehung des § 1 Abs. 3 ist die Bundesregierung betraut.
 (3) § 15 Abs. 1, 2 und 4 und § 15a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
+(4) § 11 Abs. 4 und § 16 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40081352","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->

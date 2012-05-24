@@ -867,7 +867,7 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (4) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweis auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40138016","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 77","id":"NOR40138896","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft. Gleichzeitig treten das Chemikaliengesetz, BGBl. Nr. 326/1987, und das Waschmittelgesetz, BGBl. Nr. 300/1984, außer Kraft.
@@ -880,6 +880,7 @@ begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltung
 (8) Die Einstufung, Kennzeichnung und Verpackung von Stoffen erfolgt bis zum 1. Dezember 2010 nach den Bestimmungen der Richtlinie 67/548/EWG; ab diesem Zeitpunkt nach den entsprechenden Bestimmungen der CLP-V; dessen ungeachtet wird gemäß Art. 61 Abs. 3 der CLP-V bis zum 1. Juni 2015 auch die Einstufung von Stoffen nach den Bestimmungen der Richtlinie 67/548/EWG durchgeführt und wird diese im Sicherheitsdatenblatt des Stoffes und des Gemisches, in dem der Stoff enthalten ist, gemäß Art. 31 Abs. 10 der REACH-V ausgewiesen. Die Einstufung, Kennzeichnung und Verpackung von Gemischen erfolgt bis zum 1. Juni 2015 nach den Bestimmungen der Richtlinie 1999/45/EG; ab diesem Zeitpunkt nach den entsprechenden Bestimmungen der CLP-V. Neben anderen Ermächtigungen des Art. 61 der CLP-V, insbesondere Art. 61 Abs. 4 (Abverkaufsregelungen), bleibt auch die Ermächtigung gemäß Art. 61. Abs. 2 der CLP-V, vor den obgenannten Zeitpunkten Stoffe und Gemische nach der CLP-V einzustufen, zu kennzeichnen und zu verpacken, davon unbeschadet. Diesfalls findet neben Art. 61 der CLP-V auch Art. 31 Abs. 10 der REACH-V Anwendung.
 (9) In Bezug auf Pflanzenschutzmittel als Gifte im Sinne des § 35 Z 1 finden die §§ 41 und 42 für berufliche Verwender im Sinne des Art. 3 der Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden ab 26. November 2015 keine Anwendung, insoweit die in § 41 Abs. 3 angeführten Berufe bezüglich des verpflichtenden Besitzes einer Ausbildungsbescheinigung im Sinne des Art. 5 der oben genannten Richtlinie (EG) in den Ausführungsgesetzen der Länder zu § 13 des Pflanzenschutzmittelgesetzes 2011 (Grundsatzbestimmung) erfasst sind.
 (6) (Anm.: richtig.: (10) ) § 57 Abs. 3 letzter Satz in der Fassung vor dem 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, tritt mit Ablauf des 30. Juni 2012 außer Kraft.
+(11) § 48 und § 62 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40136333","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->

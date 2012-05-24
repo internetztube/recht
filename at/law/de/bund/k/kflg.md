@@ -652,13 +652,13 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 § 50. Der Bundesminister für Verkehr, Innovation und Technologie kann gegen Bescheide der Unabhängigen Verwaltungssenate Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40030094","since":"2002-05-01","amended_by":"BGBl. I Nr. 77/2002"} -->
+<!-- {"label":"§ 51","id":"NOR40138773","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
-(2) Das Kraftfahrliniengesetz 1952, BGBl. Nr. 84, und die
-1. Durchführungsverordnung zum Kraftfahrliniengesetz 1952, BGBl. Nr. 206/1954, treten mit Inkrafttreten dieses Bundesgesetzes außer Kraft.
+(2) Das Kraftfahrliniengesetz 1952, BGBl. Nr. 84, und die 1. Durchführungsverordnung zum Kraftfahrliniengesetz 1952, BGBl. Nr. 206/1954, treten mit Inkrafttreten dieses Bundesgesetzes außer Kraft.
 (3) § 47 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2002 tritt mit 1. Jänner 2002 in Kraft.
+(4) § 9 Abs. 3, § 33 Abs. 1 sowie § 47 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40074092","since":"2006-01-14","amended_by":"BGBl. I Nr. 12/2006"} -->
