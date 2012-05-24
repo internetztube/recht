@@ -134,8 +134,9 @@ language_status: "official"
 § 20. Mit der Vollziehung dieses Bundesgesetzes, ausgenommen des § 19a, ist der Bundesminister für Inneres betraut; mit der Vollziehung des § 19a ist der Bundesminister für Justiz betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40034329","since":"2002-08-14","amended_by":"BGBl. I Nr. 127/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40139172","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 21. (1) § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
 (2) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (3) Die §§ 9, 9a, 19 und 19a in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2002 treten mit 1. September 2002 in Kraft.
+(4) § 16 lit. a und b sowie §§ 18 und 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.

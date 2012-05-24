@@ -356,7 +356,7 @@ begeht - wenn die Tat nicht von den Strafgerichten zu verfolgen ist - eine Verwa
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40134926","since":"2012-01-29","amended_by":"BGBl. I Nr. 137/2011"} -->
+<!-- {"label":"§ 33","id":"NOR40139166","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **In-Kraft-Treten, Außer-Kraft-Treten und Übergangsbestimmungen**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 2002 in Kraft, gleichzeitig tritt das Vereinsgesetz 1951, BGBl. Nr. 233/1951, außer Kraft.
@@ -369,6 +369,7 @@ begeht - wenn die Tat nicht von den Strafgerichten zu verfolgen ist - eine Verwa
 (8) Die §§ 24 Abs. 2 und 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 (9) § 19 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (10) § 5 Abs. 2, § 19 Abs. 2, § 22 Abs. 4 und § 24 samt Überschrift in der Fassung der Vereinsgesetz-Novelle 2011, BGBl. I Nr. 137/2011, treten mit 1. Jänner 2012 in Kraft. Die Bestimmungen des § 24 Abs. 1, 5 und 6 in der Fassung dieses Bundesgesetzes sind auf Handlungen und Unterlassungen anzuwenden, die nach dem 31. Dezember 2011 gesetzt werden. § 24 Abs. 7 in dieser Fassung ist anzuwenden, wenn die Haftpflichtversicherung nach dem 31. Dezember 2011 abgeschlossen wird.
+(11) § 9 Abs. 1 und 2, § 16 Abs. 5 und § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40029845","since":"2002-07-01"} -->
