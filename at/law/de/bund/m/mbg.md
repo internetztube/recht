@@ -863,7 +863,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 § 60. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt ist, in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40109912","since":"2009-08-19","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 61","id":"NOR40138790","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **In- und Außerkrafttreten**
 § 61. (1) Dieses Bundesgesetz tritt, mit Ausnahme des § 61 Abs. 4, mit 1. Juli 2001 in Kraft.
@@ -876,6 +876,7 @@ begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z
 (1g) § 11 Abs. 1 und 5, § 25 Abs. 1a, § 35 Abs. 1 sowie § 57 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2008, treten mit 1. Jänner 2008 in Kraft.
 (1h) § 1 Abs. 2, § 9 Abs. 1, § 10 Abs. 1, § 22a Abs. 1 und 2, § 24 Abs. 1, § 25 Abs. 1 bis 6, § 26 Abs. 4, § 31 Abs. 2, § 33 Abs. 3, § 48 Abs. 2 und 3, § 54 Abs. 2 und 6, § 56, § 57 Abs. 1 bis 3 und 5 sowie § 63, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009, treten mit 1. September 2009 in Kraft.
 (1i) (Verfassungsbestimmung) § 22 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009 tritt mit 1. September 2009 in Kraft.
+(1j) § 58 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (2) Mit Ablauf des 30. Juni 2001 treten außer Kraft:
 - 1. das Militärleistungsgesetz, BGBl. Nr. 174/1968, und
 - 2. der Art. I Z 8 des III. Hauptstückes des Militärstrafgesetzes.
