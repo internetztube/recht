@@ -572,11 +572,12 @@ zu bestrafen.
 (2) Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40113800","since":"2010-01-04"} -->
+<!-- {"label":"§ 45","id":"NOR40139207","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 4. Jänner 2010 in Kraft.
 (2) Verordnungen aufgrund dieses Bundesgesetzes können bereits vor dem Inkrafttreten dieses Bundesgesetzes erlassen werden; sie treten jedoch frühestens gleichzeitig mit diesem in Kraft.
+(3) § 5 Abs. 1 sowie § 6 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40113801","since":"2010-01-04"} -->
