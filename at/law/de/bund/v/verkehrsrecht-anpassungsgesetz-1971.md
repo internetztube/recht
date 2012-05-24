@@ -20,10 +20,11 @@ language_status: "official"
 (2) Die Zeit von der Erstattung der Strafanzeige wegen eines Verkehrsunfalles bis zum Einlangen der im Abs. 1 genannten Mitteilung bei der zuständigen Verwaltungsbehörde ist in die Verjährungsfrist (§ 31 Abs. 2 des Verwaltungsstrafgesetzes 1950) nicht einzurechnen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12147769","since":"1971-08-17"} -->
+<!-- {"label":"Art. 5","id":"NOR40139311","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Artikel V**
-Dieses Bundesgesetz tritt am 15. Tage nach der Kundmachung in Kraft.
+(1) Dieses Bundesgesetz tritt am 15. Tage nach der Kundmachung in Kraft.
+(2) Art. IV Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12147770","since":"1971-08-17"} -->

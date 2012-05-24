@@ -63,3 +63,8 @@ language_status: "official"
 <!-- {"label":"§ 10","id":"NOR12118675","since":"1964-08-19"} -->
 
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40138822","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+
+§ 11. § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
