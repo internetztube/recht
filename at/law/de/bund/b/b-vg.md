@@ -1832,7 +1832,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40136983","since":"2012-03-27","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"Art. 151","id":"NOR40139079","since":"2012-05-24","amended_by":"BGBl. I Nr. 49/2012"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -1920,7 +1920,8 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 (47) Art. 15 Abs. 10 zweiter Satz, Art. 116a Abs. 1 erster Satz, Art. 116a Abs. 1 Z 1 und Z 2, Art. 116a Abs. 2, Abs. 3 und Abs. 6 und Art. 116b in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 60/2011 treten mit 1. Oktober 2011 in Kraft.
 (48) Art. 22, Art. 148a, Art. 148b Abs. 1 erster Satz und Abs. 3, Art. 148c letzter Satz, Art. 148d, Art. 148g Abs. 2 bis 5, Art. 148h Abs. 3 und 4 und Art. 148i Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2012 treten mit 1. Juli 2012 in Kraft. Die für die Aufnahme der Tätigkeit der Kommissionen und des Menschenrechtsbeirats erforderlichen organisatorischen und personellen Maßnahmen können von der Volksanwaltschaft bereits mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 1/2012 getroffen werden. Steht am 1. Juli 2012 in einem Land ein Landesverfassungsgesetz in Geltung, durch das die Volksanwaltschaft gemäß Art. 148i Abs. 1 auch für den Bereich der Landesverwaltung für zuständig erklärt worden ist, so gilt es als Land, das von dieser Ermächtigung auch hinsichtlich der Aufgaben nach Art. 148a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 1/2012 Gebrauch gemacht hat. Landesverfassungsgesetze gemäß Art. 148i Abs. 3 sind spätestens bis zum Ablauf des 31. Dezember 2012 zu erlassen.
 (49) Art. 10 Abs. 1 Z 1a und Z 17, Art. 26 Abs. 3 erster Satz, Art. 26a erster Satz und Art. 141 Abs. 3 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten mit 1. April 2012 in Kraft; gleichzeitig tritt Art. 10 Abs. 1 Z 18 außer Kraft.
----------------------------------------------------------------------
+(50) Art. 15 Abs. 3 und 4, Art. 78a Abs. 1, Art. 78b, Art. 78c, Art. 78d Abs. 2 und Art. 102 Abs. 1 in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 49/2012 treten mit 1. September 2012 in Kraft; gleichzeitig tritt die Verordnung der Bundesregierung über die Errichtung von Bundespolizeidirektionen und die Festlegung ihres örtlichen Wirkungsbereiches (Bundespolizeidirektionen-Verordnung), BGBl. II Nr. 56/1999, außer Kraft.
+___________________________
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 152
