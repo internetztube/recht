@@ -1298,7 +1298,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (7) Der Zweite Abschnitt des III. Hauptstücks tritt mit 1. Jänner 2005 in Kraft.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40134745","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 83","id":"NOR40138717","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen**
 § 83. (1) Abs. 6 und 7 und die §§ 24, 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
@@ -1317,6 +1317,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 1. die Zulässigkeit der Vollstreckung abweichend von § 39 Abs. 1 Z 1 lit. a sowie
 - 2. die Erwirkung der Vollstreckung abweichend von § 42 Abs. 1 Z 1 lit. a
 die Zustimmung des Verurteilten voraus.
+(11) § 53b Abs. 4, § 53i Z 1 und § 79 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40134715","since":"2011-12-28","amended_by":"BGBl. I Nr. 134/2011"} -->
