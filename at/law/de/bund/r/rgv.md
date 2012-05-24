@@ -794,7 +794,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40134068","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 77","id":"NOR40139000","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 77. (1) § 21 Abs. 1 und § 25c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
@@ -864,6 +864,7 @@ Mit Ablauf des 31. Juli 1999 tritt § 62 samt Überschrift in der bis zu diesem 
 - 1. § 11 Abs. 5 mit 1. Jänner 2011,
 - 2. § 2 Abs. 6, § 24, § 25a Abs. 2, § 25b Abs. 4, § 29, § 30 Abs. 1 zweiter Satz und Abs. 3, § 32, § 34 Abs. 1, § 35b Abs. 1 und 3, § 35c, § 35d Abs. 1 bis 3, § 35i Abs. 1, § 35j Abs. 1, § 36 Abs. 2, § 42, § 46, § 72 Abs. 1 und 4 und § 75a Abs. 2 mit 1. Jänner 2012.
 § 34 Abs. 2, die Überschrift zu § 35j, § 42 letzter Satz und das IIIa. Hauptstück mit § 74a samt Überschrift treten mit Ablauf des 31. Dezember 2011 außer Kraft.
+(35) Die Überschrift des § 39, § 39 Abs. 1a und Abs. 2, § 42 sowie § 43 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft; gleichzeitig treten die Ziffernbezeichnung in § 39 Abs. 1a und § 39 Abs. 1a Z 2 bis 4 außer Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
