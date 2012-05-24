@@ -134,6 +134,13 @@ language_status: "official"
 
 § 19. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der §§ 1 bis 4, 6 bis 9 und 15, 16 lit. a und 17 das Bundesministerium für Justiz, hinsichtlich des § 5 das Bundesministerium für Justiz und das Bundesministerium für Handel und Wiederaufbau, je nach ihrem Wirkungskreis, hinsichtlich der §§ 10 bis 12 und 18 das Bundesministerium für Inneres im Einvernehmen mit dem Bundesministerium für Unterricht, hinsichtlich der §§ 13 und 14 das Bundesministerium für Inneres und hinsichtlich des § 16 lit. b die Bundesregierung betraut.
 
+## Art. 5 § 20
+<!-- {"label":"Art. 5 § 20","id":"NOR40139303","since":"2012-05-24","amended_by":"BGBl. II Nr. 50/2012"} -->
+
+**Artikel V.**
+**Inkrafttreten**
+§ 20. Art. II § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
+
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095517","since":"2007-12-29"} -->
 
