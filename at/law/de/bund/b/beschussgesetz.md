@@ -152,6 +152,7 @@ language_status: "official"
 § 23. Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft. Mit seiner Vollziehung ist der Bundesminister für Bauten und Technik, hinsichtlich § 19 im Einvernehmen mit dem Bundesminister für Inneres, betraut.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40023542","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40138709","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 24. § 18 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+§ 24. (1) § 18 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+(2) § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.

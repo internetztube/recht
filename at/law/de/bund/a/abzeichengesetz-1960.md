@@ -36,3 +36,8 @@ language_status: "official"
 <!-- {"label":"§ 4","id":"NOR12058753","since":"1960-04-16"} -->
 
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Inneres betraut.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40138699","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+
+§ 5. § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
