@@ -972,7 +972,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (10) Auf jene Verfahren betreffend Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, die vor dem 1. Juni 2011 bereits eingeleitet wurden, ist § 34 in der bis zum Ablauf des 31. Mai 2011 geltenden Fassung anzuwenden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40136850","since":"2012-03-27","amended_by":"BGBl. I Nr. 14/2012"} -->
+<!-- {"label":"§ 76c","id":"NOR40139145","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 76c. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -1002,6 +1002,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (26) Die §§ 3 Abs. 2, 4 Abs. 1 Z 1 bis 3, 4 Abs. 5, 5 Abs. 1, 3 und 5, 6 Abs. 2, 3 und 5, 6b, 7 Abs. 4, 7a, 8 Abs. 1 und 3, 9 Abs. 1, 12, 13 Abs. 1 Z 2 und Abs. 4, 15 Abs. 2 Z 2 bis 4, 16 samt Überschrift, 19a Abs. 2, 20, 22 Abs. 1a, 23 Abs. 4, 23a Abs. 1 und 4a, 23b, 23c Abs. 3, 25 Abs. 1 Z 4, 27 Abs. 3, 28a Abs. 1, 1a und 2, 32 Abs. 2 und 5, 33, 34 Abs. 1 bis 3, 37d Abs. 2, 39 Abs. 1 Z 2 und Abs. 4, 48 Abs. 3, 53, 57a, 58 Abs. 1a, 60 samt Überschrift, 66, 70 und 76b Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2010, treten mit 1. November 2010 in Kraft. Gleichzeitig treten die §§ 4 Abs. 5a, 7 Abs. 3, 12 Abs. 2, 13 Abs. 5, 19b, 37e, 43 Abs. 2 Z 3 und 4, die Überschrift des § 61 sowie § 69 außer Kraft.
 (27) Die §§ 23c Abs. 2 Z 2, 28 Abs. 2, 28 Abs. 4 Z 1 und 2, 33, 76b Abs. 8 und 10 und 77 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit 1. Jänner 2011 in Kraft. Gleichzeitig tritt § 7a außer Kraft. Die §§ 34 Abs. 2 und 3 sowie 57a Abs. 3 Z 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010 treten mit 1. Juni 2011 in Kraft.
 (28) § 6b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2012 tritt mit 1. April 2012 in Kraft.
+(29) § 5 Abs. 5 und § 57a Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
