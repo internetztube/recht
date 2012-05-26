@@ -25,52 +25,52 @@ language_status: "official"
 (3) Die Bestimmungen des Teils M dieser Verordnung finden auf österreichische Staatsbürger nach Maßgabe des § 194 Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40105789","since":"2009-06-10","amended_by":"BGBl. II Nr. 171/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40140082","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gilt als
-- 1. „Österreichisches Seeschiff”: ein Seeschiff, das nach dem Seeschiffahrtsgesetz zur Seeschiffahrt zugelassen ist (im folgenden kurz Schiff genannt);
-- 2. „Seeschiff”: ein Fahrzeug, das nach Größe, Bauart und Ausrüstung für Fahrten auf See verwendet werden kann (Fahrgastschiff, Frachtschiff, Jacht, Sonderfahrzeug). Als solches gilt nicht ein Ruder- und Paddelboot, Schlauchboot sowie ein Bootstyp, der in der Regel nur für Fahrten in unmittelbarer Nähe der Küste verwendbar ist;
-- 3. „Fahrgastschiff”: ein Fahrzeug, das für die Beförderung von mehr als zwölf Fahrgästen bestimmt ist;
-- 4. „Frachtschiff”: ein Fahrzeug, das für die Beförderung von Gütern bestimmt ist;
-- 5. „Jacht”: ein Fahrzeug, das für Sport- oder Vergnügungszwecke bestimmt ist;
+- 1. „Österreichisches Seeschiff“: ein Seeschiff, das nach dem Seeschifffahrtsgesetz zur Seeschifffahrt zugelassen ist (im folgenden kurz Schiff genannt);
+- 2. „Seeschiff“: ein Fahrzeug, das nach Größe, Bauart und Ausrüstung für Fahrten auf See verwendet werden kann (Fahrgastschiff, Frachtschiff, Jacht, Sonderfahrzeug). Als solches gilt nicht ein Ruder- und Paddelboot, Schlauchboot sowie ein Bootstyp, der in der Regel nur für Fahrten in unmittelbarer Nähe der Küste verwendbar ist;
+- 3. „Fahrgastschiff“: ein Fahrzeug, das für die Beförderung von mehr als zwölf Fahrgästen bestimmt ist;
+- 4. „Frachtschiff“: ein Fahrzeug, das für die Beförderung von Gütern bestimmt ist;
+- 5. „Jacht“: ein Fahrzeug, das für Sport- oder Vergnügungszwecke bestimmt ist;
   - a) Motorjacht: ein Fahrzeug, das seinen Antrieb vornehmlich durch einen Motor erhält, unabhängig davon, ob auch eine Stützbesegelung vorhanden ist,
   - b) Segeljacht: ein Fahrzeug, das seinen Antrieb vornehmlich durch Wind erhält, auch wenn ein Motor eingebaut oder angehängt ist. Darunter fallen auch die sogenannten Motorsegler;
-- 6. „Sonderfahrzeug”: ein Fahrzeug, das nicht unter Z 3 bis 5 fällt, insbesondere
+- 6. „Sonderfahrzeug“: ein Fahrzeug, das nicht unter Z 3 bis 5 fällt, insbesondere
   - a) ein Fahrzeug, das für die Beförderung von zwölf oder weniger Fahrgästen bestimmt ist,
   - b) ein Fahrzeug ohne eigenen Antrieb, wie Leichter, Prahm,
   - c) Schlepper, Fischereifahrzeug, Barkasse,
   - d) schwimmendes Gerät, wie Bagger, Schwimmkran, Ramme, Bohrinsel, Hubinsel;
-- 7. „Watt- oder Tagesfahrt“: Fahrt in Küstennähe und auf geschützten Gewässern, wie Golfen, Buchten Lagunen, Flussmündungen oder Watten; die Watt- oder Tagesfahrt erstreckt sich auf einen Bereich von drei Seemeilen, gemessen von der Küste, das ist vom Festland bzw. von Inseln (Fahrtbereich 1);
-- 8. „Küstenfahrt”: die Fahrt zwischen nahegelegenen Häfen entlang der Küste. Die Küstenfahrt erstreckt sich auf einen Bereich von 20 Seemeilen, gemessen von der Küste (Fahrtbereich 2);
-- 9. „Küstennahe Fahrt”: die Fahrt in küstennahen Gewässern. Die Küstennahe Fahrt erstreckt sich auf einen Bereich von 200 Seemeilen, gemessen von der Küste (Fahrtbereich 3);
-- 10. „Weltweite Fahrt”: die Fahrt, die über den Bereich der Küstennahen Fahrt hinausgeht (Fahrtbereich 4);
-- 11. „Küstennahe Fischerei”: die Fischerei in küstennahen Gewässern. Die Küstennahe Fischerei erstreckt sich auf einen Bereich von 200 Seemeilen, gemessen von der Küste (Fahrtbereich 3);
-- 12. „Weltweite Fischerei”: die Fischerei, die über den Bereich der Küstennahen Fischerei hinausgeht (Fahrtbereich 4);
-- 13. „Beschränkte Fahrt”: ein Fahrtbereich gemäß Z 7 bis 9 und 11 oder ein davon abweichender, der besonders festgesetzt wurde;
-- 14. „Schiffssicherheitsvertrag”: das Internationale Übereinkommen von 1960 zum Schutz des menschlichen Lebens auf See, BGBl. Nr. 380/1972;
-- 15. „Seestraßenordnung”: das Übereinkommen von 1972 über die internationalen Regeln zur Verhütung von Zusammenstößen auf See, BGBl. Nr. 529/1977;
-- 16. „Freibord-Übereinkommen”: das Internationale Freibord-Übereinkommen von 1966, BGBl. Nr. 381/1972;
-- 17. „Erfüllungsgesetz”: das Bundesgesetz zur Erfüllung des Internationalen Übereinkommens von 1960 zum Schutz des menschlichen Lebens auf See, der Regeln zur Verhütung von Zusammenstößen auf See sowie des Internationalen Freibord-Übereinkommens von 1966, BGBl. Nr. 382/1972, in der Fassung des Bundesgesetzes BGBl. Nr. 611/1977;
-- 18. „Schiffspatentverordnung”: die mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gehobene Verordnung des Bundesministers für Handel und Verkehr, betreffend die Zulassung von Schiffen der Binnenschiffahrt zum Verkehre, BGBl. Nr. 120/1936;
-- 19. „Bodensee–Schiffahrts–Ordnung”: die Verordnung des Bundesministers für Verkehr über die Schiffahrt auf dem Bodensee, BGBl. Nr. 93/1976;
-- 20. „Arbeitsräume”: Werkstättenräume, Fischverarbeitungsräume, Küchen u. dgl.;
-- 21. „Schiffsräume”: Maschinen- und Kesselräume, Hilfsmaschinen- und Hilfskesselräume, Räume, in denen sich Teile einer Ölfeuerungs- oder sonstigen Heizungsanlage befinden, Kältemaschinenräume, Pumpenräume insbesondere auf Tankschiffen, Farbenlagerräume, Wellentunnel u. dgl.;
-- 22. „Quartierräume”: Schlaf-, Mess- und Erholungsräume sowie die dazugehörenden sanitären Einrichtungen;
-- 23. „Anerkannte Klassifikationsgesellschaften”: mit Bescheid des Bundesministers für Verkehr gemäß § 2 des Erfüllungsgesetzes anerkannte Klassifikationsgesellschaften;
-- 24. „Beauftragte Klassifikationsgesellschaften”: anerkannte Klassifikationsgesellschaften, denen mit Bescheid des Bundesministers für Verkehr Aufgaben gemäß § 3 des Erfüllungsgesetzes übertragen worden sind;
-- 25. „Seemeile”: Längenmaß von 1,852 km.
+- 7. „Watt- oder Tagesfahrt“: Fahrt in Küstennähe und auf geschützten Gewässern, wie Golfen, Buchten, Lagunen, Flussmündungen oder Watten; die Watt- oder Tagesfahrt erstreckt sich auf einen Bereich von drei Seemeilen, gemessen von der Küste, das ist vom Festland bzw. von Inseln (Fahrtbereich 1);
+- 8. „Küstenfahrt“: die Fahrt zwischen nahegelegenen Häfen entlang der Küste. Die Küstenfahrt erstreckt sich auf einen Bereich von 20 Seemeilen, gemessen von der Küste (Fahrtbereich 2);
+- 9. „Küstennahe Fahrt“: die Fahrt in küstennahen Gewässern. Die Küstennahe Fahrt erstreckt sich auf einen Bereich von 200 Seemeilen, gemessen von der Küste (Fahrtbereich 3);
+- 10. „Weltweite Fahrt“: die Fahrt, die über den Bereich der Küstennahen Fahrt hinausgeht (Fahrtbereich 4);
+- 11. „Küstennahe Fischerei“: die Fischerei in küstennahen Gewässern. Die Küstennahe Fischerei erstreckt sich auf einen Bereich von 200 Seemeilen, gemessen von der Küste (Fahrtbereich 3);
+- 12. „Weltweite Fischerei“: die Fischerei, die über den Bereich der Küstennahen Fischerei hinausgeht (Fahrtbereich 4);
+- 13. „Beschränkte Fahrt“: ein Fahrtbereich gemäß Z 7 bis 9 und 11 oder ein davon abweichender, der besonders festgesetzt wurde;
+- 14. „Schiffssicherheitsvertrag“: das Internationale Übereinkommen von 1960 zum Schutz des menschlichen Lebens auf See, BGBl. Nr. 380/1972;
+- 15. „Seestraßenordnung“: das Übereinkommen von 1972 über die internationalen Regeln zur Verhütung von Zusammenstößen auf See, BGBl. Nr. 529/1977;
+- 16. „Freibord-Übereinkommen“: das Internationale Freibord-Übereinkommen von 1966, BGBl. Nr. 381/1972;
+- 17. „Erfüllungsgesetz“: das Bundesgesetz zur Erfüllung des Internationalen Übereinkommens von 1960 zum Schutz des menschlichen Lebens auf See, der Regeln zur Verhütung von Zusammenstößen auf See sowie des Internationalen Freibord-Übereinkommens von 1966, BGBl. Nr. 382/1972, in der Fassung des Bundesgesetzes BGBl. Nr. 611/1977;
+- 18. „Schiffspatentverordnung“: die mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gehobene Verordnung des Bundesministers für Handel und Verkehr, betreffend die Zulassung von Schiffen der Binnenschifffahrt zum Verkehre, BGBl. Nr. 120/1936;
+- 19. „Bodensee–Schifffahrts–Ordnung“: die Verordnung des Bundesministers für Verkehr über die Schifffahrt auf dem Bodensee, BGBl. Nr. 93/1976;
+- 20. „Arbeitsräume“: Werkstättenräume, Fischverarbeitungsräume, Küchen u. dgl.;
+- 21. „Schiffsräume“: Maschinen- und Kesselräume, Hilfsmaschinen- und Hilfskesselräume, Räume, in denen sich Teile einer Ölfeuerungs- oder sonstigen Heizungsanlage befinden, Kältemaschinenräume, Pumpenräume insbesondere auf Tankschiffen, Farbenlagerräume, Wellentunnel u. dgl.;
+- 22. „Quartierräume“: Schlaf-, Mess- und Erholungsräume sowie die dazugehörenden sanitären Einrichtungen;
+- 23. „Anerkannte Klassifikationsgesellschaften“: mit Bescheid des Bundesministers für Verkehr gemäß § 2 des Erfüllungsgesetzes anerkannte Klassifikationsgesellschaften;
+- 24. „Beauftragte Klassifikationsgesellschaften“: anerkannte Klassifikationsgesellschaften, denen mit Bescheid des Bundesministers für Verkehr Aufgaben gemäß § 3 des Erfüllungsgesetzes übertragen worden sind;
+- 25. „Seemeile“: Längenmaß von 1,852 km.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12148916","since":"1981-04-15"} -->
+<!-- {"label":"§ 3","id":"NOR40140083","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
-| II. ABSCHNITT |
-| Allgemeine Bestimmungen für Fahrgastschiffe, Frachtschiffe und Sonderfahrzeuge ausgenommen Fischereifahrzeuge |
+**II. ABSCHNITT**
+**Allgemeine Bestimmungen für Fahrgastschiffe, Frachtschiffe und Sonderfahrzeuge ausgenommen Fischereifahrzeuge**
 **Neue Schiffe, vorhandene Schiffe**
 § 3. (1) Schiffe, deren Kiel vor dem Inkrafttreten dieser Verordnung, jedoch nach dem Inkrafttreten des Schiffssicherheitsvertrages (26. Mai 1965) gelegt worden ist (neue Schiffe), müssen innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung den Anforderungen dieser Verordnung entsprechen, soweit in den nachfolgenden Vorschriften nichts anderes bestimmt ist.
 (2) Schiffe, deren Kiel vor dem Inkrafttreten des Schiffssicherheitsvertrages gelegt worden ist (vorhandene Schiffe), müssen innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung den Vorschriften des Schiffssicherheitsvertrages und dieser Verordnung entsprechen, soweit es ohne Umbau möglich ist.
 (3) Umbauten, Instandsetzungen, Erneuerungen und Ergänzungen sowie Einrichtungs- und Ausrüstungsgegenstände, die neu beschafft werden, müssen den Vorschriften dieser Verordnung entsprechen. Für die Schiffssicherheit bisher vorgeschriebene Gegenstände oder Anlagen dürfen nicht ohne entsprechende Neubeschaffung von Bord gegeben werden.
-(4) Der Bundesminister für Verkehr kann auf Antrag des Eigentümers Schiffe gemäß Abs. 1 und 2 von der Einhaltung einzelner Bestimmungen der Verordnung befreien, sofern die Einhaltung der Bestimmungen mit wirtschaftlich nicht vertretbaren Kosten verbunden wäre und die Sicherheit der an Bord befindlichen Personen und der Seeschiffahrt nicht beeinträchtigt wird.
+(4) Der Bundesminister für Verkehr kann auf Antrag des Eigentümers Schiffe gemäß Abs. 1 und 2 von der Einhaltung einzelner Bestimmungen der Verordnung befreien, sofern die Einhaltung der Bestimmungen mit wirtschaftlich nicht vertretbaren Kosten verbunden wäre und die Sicherheit der an Bord befindlichen Personen und der Seeschifffahrt nicht beeinträchtigt wird.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12148917","since":"1981-04-15"} -->
@@ -79,7 +79,7 @@ language_status: "official"
 § 4. Der Bundesminister für Verkehr kann für ein Schiff technisch neuer Bauart Ausnahmen von den Bestimmungen dieser Verordnung zulassen, wenn deren Anwendung die technische Entwicklung behindern würde oder mit wirtschaftlich nicht vertretbaren Kosten verbunden wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12148918","since":"1981-04-15"} -->
+<!-- {"label":"§ 5","id":"NOR40140084","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
 **Auflagen**
 § 5. (1) Der Bundesminister für Verkehr hat bei
@@ -88,7 +88,7 @@ language_status: "official"
 - 3. einer Befreiung für ein Schiff auf einer einzelnen Auslandfahrt (Kapitel I Regel 4 des Schiffssicherheitsvertrages bzw. § 17 dieser Verordnung);
 - 4. einer Befreiung für ein Schiff auf Fahrten in Landnähe und von geringer Gefahr (Kapitel II Regel 1 lit. c und d und Kapitel III Regel 3 lit. a des Schiffssicherheitsvertrages bzw. § 17 dieser Verordnung);
 - 5. einer Ausnahme für ein Schiff geringer Größe oder besonderer Bauart (§ 28)
-besondere Auflagen für die Bauausführung, die Ausrüstung, den Betrieb und die Fahrt des Schiffes zu erteilen, die für die Sicherheit der an Bord befindlichen Personen und der Seeschiffahrt erforderlich sind.
+besondere Auflagen für die Bauausführung, die Ausrüstung, den Betrieb und die Fahrt des Schiffes zu erteilen, die für die Sicherheit der an Bord befindlichen Personen und der Seeschifffahrt erforderlich sind.
 (2) Abs. 1 gilt sinngemäß für ein Schiff, das in der Bauausführung, der Ausrüstung oder seinem Betrieb erhebliche Besonderheiten aufweist.
 (3) Nach den Abs. 1 und 2 erteilte Auflagen sind in einem mit dem Sicherheitszeugnis zu verbindenden Anhang einzutragen.
 
@@ -105,13 +105,13 @@ besondere Auflagen für die Bauausführung, die Ausrüstung, den Betrieb und die
 § 7. Ist im Schiffssicherheitsvertrag, im Freibord-Übereinkommen oder in dieser Verordnung vorgeschrieben, daß Geräte, Anlagen, Einrichtungen, Anordnungen, Werkstoffe, Rettungsmittel oder Aussetzvorrichtungen zugelassen sein müssen, so gilt der Bauteil oder Gegenstand als zugelassen, wenn er den Anforderungen einer anerkannten Klassifikationsgesellschaft entspricht oder gemäß § 5 Abs. 2 des Erfüllungsgesetzes genehmigt wurde oder als genehmigt gilt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12148921","since":"1981-04-15"} -->
+<!-- {"label":"§ 8","id":"NOR40140085","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
 **Besichtigungen**
 § 8. (1) Der Schiffskörper, die Maschinen und die Ausrüstung von Frachtschiffen sind gemäß Kapitel I Regel 10 des Schiffssicherheitsvertrages zu besichtigen:
 - 1. bei Fertigstellung;
 - 2. danach mindestens alle fünf Jahre;
-- 3. bei Zulassung zur Seeschiffahrt, es sei denn, es werden gültige Klassenbescheinigungen und Sicherheitszeugnisse vorgelegt;
+- 3. bei Zulassung zur Seeschifffahrt, es sei denn, es werden gültige Klassenbescheinigungen und Sicherheitszeugnisse vorgelegt;
 - 4. nach jedem die Seetüchtigkeit beeinträchtigenden Unfall, bei Feststellung von Mängeln sowie bei größeren Instandsetzungen oder Erneuerungen entsprechend den Grundsätzen der Regel 7 lit. b Z iii des Kapitels I des Schiffssicherheitsvertrages;
 - 5. im Einzelfall nach Anordnung des Bundesministers für Verkehr, wenn begründeter Zweifel an der Seetüchtigkeit des Schiffes besteht.
 (2) Für die Besichtigung von Frachtschiffen, auf die Kapitel I bis III des Schiffssicherheitsvertrages keine Anwendung finden, und von Sonderfahrzeugen gelten die Vorschriften des Kapitels I Regeln 7, 8 und 10 des Schiffssicherheitsvertrages, insbesondere die dort festgelegten Fristen sowie der vorstehende Abs. 1 sinngemäß.
@@ -700,10 +700,10 @@ An dem Verbindungsstag der Davits muß mindestens für jede obere Ducht ein Mann
 (2) Für die in Abs. 1 genannten Schiffe gelten die Vorschriften des Kapitels II und des Kapitels III Regeln 2 bis 26 des Schiffssicherheitsvertrages sowie die hiezu erlassenen Zusatzvorschriften dieser Verordnung (§§ 18 bis 26) sinngemäß, soweit in den nachfolgenden Vorschriften nichts anderes bestimmt ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12148941","since":"1981-04-15"} -->
+<!-- {"label":"§ 28","id":"NOR40140086","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
 **Ausnahmen**
-§ 28. Ist die Anwendung von Vorschriften dieses Teils technisch nicht möglich oder mit wirtschaftlich nicht vertretbaren Kosten verbunden, bestimmt der Bundesminister für Verkehr auf Grund eines Gutachtens einer beauftragten Klassifikationsgesellschaft, welche Anforderungen erfüllt werden müssen, damit die Sicherheit der an Bord befindlichen Personen und der Seeschiffahrt nicht beeinträchtigt wird.
+§ 28. Ist die Anwendung von Vorschriften dieses Teils technisch nicht möglich oder mit wirtschaftlich nicht vertretbaren Kosten verbunden, bestimmt der Bundesminister für Verkehr auf Grund eines Gutachtens einer beauftragten Klassifikationsgesellschaft, welche Anforderungen erfüllt werden müssen, damit die Sicherheit der an Bord befindlichen Personen und der Seeschifffahrt nicht beeinträchtigt wird.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12148942","since":"1981-04-15"} -->
@@ -1083,11 +1083,11 @@ Die Rettungsboote und flöße sind darüber hinaus mit Wasser und Proviant gemä
 (6) Für die Aufbewahrung von Trinkwasser sind geeignete Einrichtungen vorzusehen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12148990","since":"1981-04-15"} -->
+<!-- {"label":"§ 78","id":"NOR40140087","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
 **Nahrungsmittel- und Wasservorräte sowie Verköstigung**
 § 78. (1) Der Reeder und der Kapitän sind dafür verantwortlich, daß jedes Schiff zum Schutz der Gesundheit und des Wohlergehens der Besatzung nach Dauer und Art der Reise mit genügend frischen Nahrungsmitteln und frischem Trinkwasser verproviantiert ist.
-(2) Jedes Besatzungsmitglied hat Anspruch auf Verpflegung an Bord. Die Verpflegung soll, soweit dies den Gebräuchen und Gepflogenheiten der Seeschiffahrt entspricht, für alle Besatzungsmitglieder die gleiche sein.
+(2) Jedes Besatzungsmitglied hat Anspruch auf Verpflegung an Bord. Die Verpflegung soll, soweit dies den Gebräuchen und Gepflogenheiten der Seeschifffahrt entspricht, für alle Besatzungsmitglieder die gleiche sein.
 (3) Die Verpflegung hat, unter Berücksichtigung der Art und Dauer der Reise und der klimatischen Verhältnisse, nach Menge, Nährwert, Güte und Abwechslung ausreichend zu sein und muß gut und fachmännisch zubereitet werden.
 (4) Jedes Besatzungsmitglied erhält täglich drei Mahlzeiten. Diese bestehen aus Frühstück, Mittagessen und Abendessen zu den üblichen Zeiten. Bei Ausübung des Dienstes während der Nachtzeit ist eine entsprechende zusätzliche, wenn nötig warme Verpflegung zu gewähren.
 
@@ -2114,117 +2114,98 @@ diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen
 (2) Ein gemäß Abs. 1 neu ausgestelltes Seedienstbuch erhält die Seedienstbuchnummer der Erstausfertigung; die Zahl der Ausfertigung ist daneben zu vermerken. Geschäftszahlen bereits ausgestellter Seedienstbücher sowie Angaben über den Grund der Neuausstellung sind vom Bundesminister für Verkehr unter „Eintragungen und Bemerkungen“ anzuführen.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR12149110","since":"1981-04-15"} -->
+<!-- {"label":"§ 199","id":"NOR40140088","since":"2012-05-26"} -->
 
 **TEIL N**
-**Befähigungsausweise**
+**Internationale Zertifikate für die Führung von Jachten**
 **Anwendungsbereich**
-§ 199. Die Vorschriften dieses Teils gelten für die Führung von Jachten.
+§ 199. Die Vorschriften dieses Teils gelten für die Ausstellung von Internationalen Zertifikaten für die Führung von Jachten.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR12149111","since":"1981-04-15"} -->
+<!-- {"label":"§ 200","id":"NOR40140089","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
-**Allgemeines**
-§ 200. Zur selbständigen Führung von Jachten können Befähigungsausweise nach Maßgabe des § 201 erworben werden.
+**Form und Inhalt des Internationalen Zertifikats**
+§ 200. Form und Inhalt des Internationalen Zertifikats müssen dem Muster der Anlage 30 unter Einhaltung von Sicherheitsvorschriften (Sicherheitsdruck) gemäß § 2 Abs. 3 des Staatsdruckereigesetzes 1996, BGBl. I Nr. 1/1997, entsprechen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40105790","since":"2009-06-10","amended_by":"BGBl. II Nr. 171/2009"} -->
+<!-- {"label":"§ 201","id":"NOR40140090","since":"2012-05-26"} -->
 
-**Umfang der Befähigungsausweise**
-§ 201. Befähigungsausweise für Jachten:
-- 1. Befähigungsausweise für Motorjachten:
-  - a) Befähigungsausweis für Watt- oder Tagesfahrt – Berechtigung zur selbständigen Führung von Motorjachten mit einer Länge bis zu 8 m im Fahrtbereich 1,
-  - b) Befähigungsausweis für Küstenfahrt - Berechtigung zur selbständigen Führung von Motorjachten im Fahrtbereich 2,
-  - c) Befähigungsausweis für Küstennahe Fahrt - Berechtigung zur selbständigen Führung von Motorjachten im Fahrtbereich 3,
-  - d) Befähigungsausweis für Weltweite Fahrt - Berechtigung zur selbständigen Führung von Motorjachten im Fahrtbereich 4;
-- 2. Befähigungsausweise für Segeljachten:
-  - a) Befähigungsausweis für Watt- oder Tagesfahrt – Berechtigung zur selbständigen Führung von Segeljachten mit einer Länge bis zu 8 m im Fahrtbereich 1,
-  - b) Befähigungsausweis für Küstenfahrt - Berechtigung zur selbständigen Führung von Segeljachten im Fahrtbereich 2,
-  - c) Befähigungsausweis für Küstennahe Fahrt - Berechtigung zur selbständigen Führung von Segeljachten im Fahrtbereich 3,
-  - d) Befähigungsausweis für Weltweite Fahrt - Berechtigung zur selbständigen Führung von Segeljachten im Fahrtbereich 4.
+**Berechtigungsumfang der Zertifikate**
+§ 201. Internationale Zertifikate für die Führung von Jachten sind bei Vorliegen der jeweiligen Voraussetzungen für Motorjachten, Segeljachten oder beide Arten von Jachten für folgende Berechtigungsumfänge auszustellen:
+- 1. für Watt- oder Tagesfahrt – Berechtigung zur selbstständigen Führung von Jachten mit einer Länge bis zu 10 m im Fahrtbereich 1;
+- 2. für Küstenfahrt – Berechtigung zur selbstständigen Führung von Jachten im Fahrtbereich 2;
+- 3. für Küstennahe Fahrt – Berechtigung zur selbstständigen Führung von Jachten im Fahrtbereich 3;
+- 4. für Weltweite Fahrt – Berechtigung zur selbstständigen Führung von Jachten im Fahrtbereich 4.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40105791","since":"2009-06-10","amended_by":"BGBl. II Nr. 171/2009"} -->
+<!-- {"label":"§ 202","id":"NOR40140091","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
-**Zulassung zur Prüfung**
-§ 202. (1) Zur Ablegung der Prüfung zur selbständigen Führung von Jachten darf nur zugelassen werden, wer
-- 1. das 18. Lebensjahr, für einen Befähigungsausweis für Watt- oder Tagesfahrt das 16. Lebensjahr, vollendet hat;
-- 2. körperlich und geistig zur Führung einer Jacht geeignet ist;
-- 3. die erforderlichen nautischen und technischen Kenntnisse (seemännische Praxis) und Seefahrterfahrung zur Führung einer Jacht nachgewiesen hat.
-(2) Bewerber, die das 18. Lebensjahr noch nicht vollendet haben, bedürfen zur Zulassung gemäß Abs. 1 der schriftlichen Zustimmung des gesetzlichen Vertreters.
-(3) Die körperliche und geistige Eignung des Bewerbers, insbesondere ein ausreichendes Hör-, Seh- oder Farbenunterscheidungsvermögen, ist durch ein ärztliches Zeugnis nachzuweisen. Bestehen Zweifel an der Eignung, kann die Vorlage eines amts- oder fachärztlichen Zeugnisses verlangt werden.
-(4) Von der Beibringung eines ärztlichen Zeugnisses kann abgesehen werden, wenn der Bewerber ein im Inland zu Recht bestehendes Befähigungszeugnis für die selbständige Führung von Triebwagen, Kraft- oder Luftfahrzeugen oder ein Kapitäns- oder Schiffsführerpatent für österreichische Binnengewässer vorlegt.
-(5) Bewerbern, die beschränkt körperlich geeignet sind, kann der Befähigungsausweis unter Auflagen erteilt werden. Die Auflagen sind im Befähigungsausweis zu vermerken. Tritt nach dem Erwerb des Befähigungsausweises eine Beschränkung der körperlichen Eignung ein, können nachträglich Auflagen erteilt werden, soweit dadurch die mit dem Mangel der Eignung verbundenen Gefahren ausgeglichen werden können.
-(6) Die seemännische Praxis und die Seefahrterfahrung gemäß Abs. 1 Z 3 sind für den Erwerb des Befähigungsausweises für Motor- und für Segeljachten für Watt- oder Tagesfahrt (§ 2 Z 7) durch 50 Seemeilen, für Küstenfahrt (§ 2 Z 8) durch 500 Seemeilen, für Küstennahe Fahrt (§ 2 Z 9) durch 1000 Seemeilen und für Weltweite Fahrt (§ 2 Z 10) durch 3500 Seemeilen, insbesondere als Schiffsführer oder Wachführer, in Berücksichtigung des Fahrtbereiches, der Art (Segel- oder Motorjacht) und Größe der Jacht und deren unterschiedlicher Bedienung und Führung bei Tag und Nacht nachzuweisen.
+**Anforderungen an Bewerberinnen und Bewerber**
+§ 202. (1) Bewerberinnen und Bewerber um ein Internationales Zertifikat für die Führung von Jachten müssen zum Zeitpunkt der Ablegung der Prüfung
+- 1. das 18. Lebensjahr, für ein Internationales Zertifikat für Watt- oder Tagesfahrt das 16. Lebensjahr, vollendet haben;
+- 2. geistig und körperlich zur Führung einer Jacht geeignet sein;
+- 3. die erforderlichen nautischen und technischen Kenntnisse (seemännische Praxis) und Seefahrterfahrung zur Führung einer Jacht nachgewiesen haben.
+(2) Bewerberinnen und Bewerber, die das 18. Lebensjahr noch nicht vollendet haben, bedürfen zur Ablegung der Prüfung der schriftlichen Zustimmung des gesetzlichen Vertreters.
+(3) Die geistige und körperliche Eignung der Bewerberin bzw. des Bewerbers ist durch ein ärztliches Zeugnis nachzuweisen. Sie hat jener zum Lenken eines Kraftfahrzeugs der Klasse B gemäß § 2 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997 in der jeweils geltenden Fassung, mit der Maßgabe zu entsprechen, dass darüber hinaus ein ausreichendes Farbunterscheidungsvermögen nachgewiesen sein muss.
+(4) Von der Beibringung eines ärztlichen Zeugnisses kann abgesehen werden, wenn die Bewerberin bzw. der Bewerber ein im Inland zu Recht bestehendes Befähigungszeugnis für die selbstständige Führung von Triebwagen, Kraft- oder Luftfahrzeugen oder ein Kapitäns- oder Schiffsführerpatent für österreichische Binnengewässer vorlegt. Ist für ein solches der Nachweis des Farbunterscheidungsvermögens nicht erforderlich, ist dieser gesondert zu erbringen.
+(5) Die seemännische Praxis und die Seefahrterfahrung gemäß Abs. 1 Z 3 sind für
+- 1. Watt- oder Tagesfahrt (§ 2 Z 7) durch 50 Seemeilen, insbesondere als Wachführer,
+- 2. für Küstenfahrt (§ 2 Z 8) durch 500 Seemeilen und 18 Bordtage, insbesondere als Wachführer,
+- 3. für Küstennahe Fahrt (§ 2 Z 9) durch 1000 Seemeilen und 30 Bordtage, insbesondere als Wachführer, jedoch mindestens 250 Seemeilen als Schiffsführer,
+- 4. für Weltweite Fahrt (§ 2 Z 10) durch 3500 Seemeilen und 70 Bordtage, insbesondere als Wachführer, jedoch mindestens 1000 Seemeilen als Schiffsführer,
+in Berücksichtigung des Fahrtbereichs, der Art (Segel- oder Motorjacht) und Größe der Jacht und deren unterschiedlicher Bedienung und Führung bei Tag und bei Nacht mittels Logbuch, vom Schiffsführer unterfertigter auszugsweiser Abschrift des Logbuchs oder sonstiger logbuchähnlicher Aufzeichnungen nachzuweisen.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40105792","since":"2009-06-10","amended_by":"BGBl. II Nr. 171/2009"} -->
+<!-- {"label":"§ 203","id":"NOR40140092","since":"2012-05-26"} -->
 
-**Ansuchen**
-§ 203. (1) Das Ansuchen um Zulassung zur Prüfung ist beim Bundesministerium für Verkehr einzubringen.
-(2) Das Ansuchen gemäß Abs. 1 hat folgende Angaben und Belege zu enthalten:
-- 1. Familienname, Vornamen, Geburtsdatum, Geburtsort, Hauptwohnsitz und Staatsangehörigkeit;
-- 2. Geburts- oder Taufschein;
-- 3. ein Lichtbild (Paßbild) des Bewerbers in der Größe von ca. 3 x 4 cm;
-- 4. ein ärztliches Zeugnis über ausreichendes Hör-, Seh- und Farbenunterscheidungsvermögen;
-- 5. allenfalls ein im Inland zu Recht bestehendes Befähigungszeugnis für die selbständige Führung von Triebwagen, Kraft- oder Luftfahrzeugen oder ein Kapitäns- oder Schiffsführerpatent für österreichische Binnengewässer;
-- 6. bei Bewerbern, die das 18. Lebensjahr noch nicht vollendet haben, die schriftliche Zustimmung des gesetzlichen Vertreters;
-- 7. als Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen eine inländische, nach dem 1. Jänner 1973 ausgestellte und zu Recht bestehende Lenkberechtigung für Kraftfahrzeuge (§ 2 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997) oder eine entsprechende Bescheinigung einer der gemäß § 3 Abs. 3 FSG benannten Institutionen;
-- 8. eine Bestätigung über die seemännische Praxis und Seefahrterfahrung;
+**Prüfungsordnung**
+§ 203. (1) Die Prüfungsordnung muss eine theoretische und eine praktische Prüfung vorsehen, in denen Bewerberinnen und Bewerber um ein Internationales Zertifikat für die Führung von Jachten folgendes nachweisen:
+- 1. Ausreichende Kenntnisse der für die Führung von Jachten auf See maßgeblichen Verkehrsvorschriften und die erforderlichen nautischen und technischen Kenntnisse für sichere Schifffahrt auf See und
+- 2. die Fähigkeit zur Anwendung dieser Kenntnisse in der Praxis.
+(2) Die Prüfung muss mindestens folgende Fachgebiete umfassen:
+- 1. ausreichende Kenntnis der geltenden Vorschriften und der nautischen Veröffentlichungen, insbesondere die Kollisionsverhütungsregeln einschließlich der Vorschriften für die Fahrwasserbezeichnung;
+- 2. allgemeine Kenntnisse über Jachttypen, Jachtbau, Verwendung und Mitführen von Sicherheitsausrüstung, Betrieb und Wartung von Segeln bzw. Antriebsmaschinen;
+- 3. Schiffsführung und Kenntnisse über den Einfluss von Wind, Strom und begrenztem Flottwasser;
+- 4. Verhalten beim Begegnen und Überholen anderer Fahrzeuge;
+- 5. Ankern und Festmachen unter allen Umgebungsbedingungen;
+- 6. Manövrieren in Schleusen und Häfen;
+- 7. allgemeine Kenntnisse der Wetterkunde;
+- 8. allgemeine Navigationskenntnisse, insbesondere Bestimmung eines Standorts und Festlegen eines sicheren Kurses;
+- 9. Verhalten unter besonderen Umständen, insbesondere
+  - a) Grundlagen der Unfallverhütung einschließlich Mann-über-Bord-Manöver,
+  - b) Maßnahmen im Fall von Zusammenstößen, Maschinenversagen oder Grundberührung, einschließlich Leckabdichtung und Hilfeleistung in Notfällen,
+  - c) Verwendung von Rettungsmitteln und Rettungsausrüstung,
+  - d) Brandverhütung und -bekämpfung und
+  - e) Vermeidung von Gewässerverschmutzung;
+- 10. Besonderheiten der Leistung Erster Hilfe unter Berücksichtigung des Fahrtbereichs;
+- 11. Umweltschutz auf See.
+(3) Die Prüfungsordnung muss einen die Fachgebiete gemäß Abs. 2 umfassenden Lernzielkatalog enthalten, anhand dessen die Kenntnisse der Bewerberinnen und Bewerber zu beurteilen sind.
+(4) Die theoretische Prüfung muss eine Kartenarbeit mit einer dem Fahrtbereich angemessenen Navigationsaufgabe, für die Fahrtbereiche 2 bis 4 jedenfalls einschließlich Stromeinfluss, enthalten.
+(5) Die praktische Prüfung ist in Form einer Prüfungsfahrt abzuhalten, deren Dauer und Fahrtstrecke entsprechend dem jeweiligen Fahrtbereich die Beurteilung der Fähigkeiten der Bewerberin bzw. des Bewerbers hinsichtlich Schiffsführung, allgemeiner Seemannschaft, Navigation, Hafenmanöver und Verhalten in Notfällen (insbesondere Mann-über-Bord-Manöver) bei Tag und bei Nacht erlauben.
+(6) Die praktische Prüfung ist an Bord einer Jacht abzuhalten, welche nach Art (Segel- oder Motorjacht), Größe und Ausrüstung für den entsprechenden Fahrtbereich und für die Beurteilung der Kenntnisse entsprechend dem angestrebten Berechtigungsumfang des Internationalen Zertifikats geeignet ist.
+(7) Die praktische Prüfung darf erst abgenommen werden, wenn die theoretische Prüfung mit Erfolg abgelegt worden ist. Zwischen der theoretischen und der praktischen Prüfung dürfen nicht mehr als zwei Jahre liegen. Nach Ablauf dieser Frist ist die theoretische Prüfung zu wiederholen.
+(8) In der Prüfungsordnung kann vorgesehen werden, dass bereits erfolgreich abgelegte Prüfungsteile bei Ablegung einer Prüfung für einen erweiterten Berechtigungsumfang nicht wiederholt werden müssen.
+(9) Die erfolgreich abgelegte praktische Prüfung für die Fahrtbereiche 2, 3 oder 4 ersetzt unabhängig von der Art der Jacht die praktische Prüfung für den Fahrtbereich 1.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40105793","since":"2009-06-10","amended_by":"BGBl. II Nr. 171/2009"} -->
+<!-- {"label":"§ 204","id":"NOR40140093","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
-**Prüfung**
-§ 204. (1) Nach der Überprüfung des Ansuchens ist dem Bewerber Ort und Zeit der Prüfung mitzuteilen.
-(2) Die Prüfung wird von Prüfungskommissären als Sachverständige abgenommen; sie besteht aus einer theoretischen und praktischen Prüfung.
-(3) Die theoretische Prüfung wird schriftlich abgehalten und erstreckt sich auf die genaue Kenntnis der schiffahrtsrechtlichen Vorschriften, Grundzüge der Wetterkunde, die Kenntnis der terrestrischen und astronomischen Navigationsmethoden, die Kenntnis der zur Bedienung und Führung einer Jacht notwendigen Manöver, das Verhalten bei Schiffsunfällen aller Art, Kenntnisse über Motorenbedienung und -behandlung, seemännische Arbeiten, allgemeine Kenntnis der Bauart der Schiffe sowie der Einrichtungen der Jacht und ihrer Betätigung.
-(4) Die praktische Prüfung umfaßt die Anwendung der theoretischen Kenntnisse in der Praxis und Schiffsführung. Sie ist an Bord einer Jacht abzuhalten, welche für den entsprechenden Fahrtbereich des zu erlangenden Befähigungsausweises geeignet ist.
-(5) Die praktische Prüfung darf erst abgenommen werden, wenn die theoretische Prüfung mit Erfolg abgelegt worden ist. Zwischen der theoretischen und der praktischen Prüfung dürfen nicht mehr als zwei Jahre liegen. Nach Ablauf dieser Frist ist die theoretische Prüfung zu wiederholen.
-(6) Das Ergebnis der schriftlichen und praktischen Prüfung, über die von den Prüfungskommissären je eine Niederschrift aufzunehmen ist, wird in das Urteil „bestanden“ oder „nicht bestanden“ zusammengefaßt; sie ist vom Prüfungskommissär dem Bundesministerium für Verkehr zu übermitteln.
-(7) Der Bundesminister für Verkehr hat die Einhaltung der Bestimmungen gemäß Abs. 3 und 4 zu überwachen.
-
-## § 205
-<!-- {"label":"§ 205","id":"NOR12149116","since":"1981-04-15"} -->
-
-**Prüfungskommissäre**
-§ 205. Der Bundesminister für Verkehr hat zur Begutachtung der fachlichen Befähigung von Personen, Jachten selbständig zu führen, einen oder mehrere Prüfungskommissäre als Sachverständige aus dem Mitgliederstand des Motorboot-Sportverbandes für Österreich (MSVÖ) bzw. Österreichischen Segelverbandes (ÖSV) zu bestellen. Die Sachverständigen müssen für diese Begutachtung über eine entsprechende Qualifikation verfügen. Ein Verzeichnis der bestellten Sachverständigen ist beim Bundesministerium für Verkehr aufzulegen.
-
-## § 206
-<!-- {"label":"§ 206","id":"NOR40127477","since":"2012-01-01"} -->
-
-**Ausstellung des Befähigungsausweises**
-§ 206. (1) Auf Grund der bestandenen Prüfung ist vom Bundesminister für Verkehr, Innovation und Technologie ein Befähigungsausweis nach dem Muster der Anlage 29 auszustellen.
-(2) Ein vom Motorboot-Sportverband für Österreich (MSVÖ) oder vom Österreichischen Segel-Verband (ÖSV) gemäß § 15 Abs. 2 des Seeschifffahrtsgesetzes ausgestellter Befähigungsausweis gilt einem gemäß § 15 Abs. 1 des Seeschifffahrtsgesetzes ausgestellten gegenüber als gleichwertig. MSVÖ und ÖSV sind ermächtigt, in den gemäß § 15 Abs. 2 des Seeschifffahrtsgesetzes ausgestellten Befähigungsausweisen folgenden Vermerk anzubringen: “Gilt gemäß § 15 Abs. 2 des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981, und § 206 Abs. 2 der Seeschifffahrts-Verordnung, BGBl. Nr. 189/1981, als amtlicher Befähigungsausweis der Republik Österreich.”. Dem Vermerk kann das Bundeswappen beigestellt, dem Befähigungsausweis das Bundeswappen unterlegt werden.
-(3) Die Herstellung und Ausfertigung dieser Ausweise erfolgt unter Einhaltung von Sicherheitsvorschriften (Sicherheitsdruck) gemäß § 2 Abs. 3 des Staatsdruckereigesetzes 1996, BGBl. I Nr. 1/1997, ebenso wie deren Zustellung durch die Österreichische Staatsdruckerei GmbH. Die Kosten sind vom Berechtigungsinhaber zu tragen und werden diesem von der Österreichischen Staatsdruckerei GmbH direkt verrechnet. Die näheren Bestimmungen werden durch eine zwischen dem Bundesminister für Verkehr, Innovation und Technologie und der Österreichischen Staatsdruckerei GmbH abzuschließende Vereinbarung geregelt.
-
-## § 207
-<!-- {"label":"§ 207","id":"NOR12149118","since":"1981-04-15"} -->
-
-**Entziehung des Befähigungsausweises**
-§ 207. (1) Der Befähigungsausweis ist vom Bundesminister für Verkehr zu entziehen, wenn der Berechtigte
-- 1. körperlich, geistig oder auf Grund seines Verhaltens im Verkehr zur Führung von Jachten nicht mehr geeignet ist;
-- 2. den Befähigungsausweis durch wissentlich falsche Angaben erschlichen hat;
-- 3. den Befähigungsausweis durch arglistige Täuschung, Drohung oder Bestechung erwirkt hat;
-- 4. eine Auflage nicht erfüllt, wenn diese mit dem Befähigungsausweis verbunden war;
-- 5. grobe Verletzungen der den Verkehr auf See betreffenden Vorschriften begangen hat.
-(2) Besteht Anlaß zu der Annahme, daß der Inhaber zur Führung von Jachten ungeeignet ist, so kann die Vorlage amts- oder fachärztlicher Zeugnisse verlangt werden.
-(3) Der Bundesminister für Verkehr kann Fristen und Bedingungen für die Erteilung eines neuen Befähigungsausweises festsetzen.
-
-## § 208
-<!-- {"label":"§ 208","id":"NOR12149119","since":"1981-04-15"} -->
-
-**Verzeichnis**
-§ 208. (1) Das Bundesministerium für Verkehr hat ein Verzeichnis über die ausgestellten bzw. anerkannten Befähigungsausweise zu führen.
-(2) Das Verzeichnis gemäß Abs. 1 besteht aus einer nach den Namen der Inhaber und der Art der Befähigungsausweise alphabetisch geordneten Aufstellung.
-(3) Personen, die ein rechtliches Interesse glaubhaft machen, ist über die Person des Inhabers und die Art des Befähigungsausweises Auskunft zu erteilen.
+**Qualifikation der Prüferinnen und Prüfer**
+§ 204. (1) Die geistige und körperliche Eignung der Prüferinnen und Prüfer muss den Anforderungen gemäß § 202 Abs. 3 entsprechen.
+(2) Die fachliche Qualifikation der Prüferinnen und Prüfer, getrennt nach Motor- und Segeljachten, hat jeweils mindestens zu umfassen:
+- 1. seit mindestens drei Jahren Besitz des Befähigungsausweises für den der Prüfung entsprechenden Fahrtbereich, zumindest jedoch für den Fahrtbereich 2;
+- 2. seemännische Praxis im Ausmaß von mindestens 5000 Seemeilen, davon mindestens 2000 als verantwortliche Schiffsführerin bzw. verantwortlicher Schiffsführer;
+- 3. mindestens 30 Bordtage innerhalb der letzten fünf Jahre als verantwortliche Schiffsführerin bzw. verantwortlicher Schiffsführer. Diese seemännische Praxis ist im Abstand von fünf Jahren jeweils neuerlich nachzuweisen; die Prüfungstätigkeit begründet keine derartigen Bordtage;
+- 4. für die Fahrtbereiche 2 und 3 Besitz zumindest eines UKW-Betriebszeugnisses II (SRC), für den Fahrtbereich 4 zumindest eines Allgemeinen Betriebszeugnisses II (LRC) gemäß Funker-Zeugnisgesetz 1998 – FZG, BGBl. I Nr. 26/1999 in der jeweils geltenden Fassung;
+- 5. einen Nachweis über die Ausbildung für die Leistung Erster Hilfe (§ 15 Abs. 11 SeeSchFG).
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR12149120","since":"1981-04-15"} -->
+<!-- {"label":"§ 209","id":"NOR40140094","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
 **TEIL O**
 **Inkrafttreten**
-§ 209. Diese Verordnung tritt mit 15. April 1981 in Kraft.
+§ 209. (1) Diese Verordnung tritt mit 15. April 1981 in Kraft.
+(2) § 2 Z 7 und Teil N in der Fassung BGBl. II Nr. 169/2012 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12149121","since":"1981-04-15"} -->
@@ -2448,18 +2429,14 @@ Verbandpäckchen verschiedener Größen
 | § 195 Abs. 1 |
 (Anm.: Anlage 28 ist als PDF dokumentiert.)
 
-## Anl. 29
-<!-- {"label":"Anl. 29","id":"NOR12149149","since":"1981-04-15"} -->
-
-| Anlage 29 |
-| § 206 |
-(Anm.: Anlage 29 ist als PDF dokumentiert.)
-
 ## Anl. 30
-<!-- {"label":"Anl. 30","id":"NOR40054570","since":"2004-07-07","amended_by":"BGBl. II Nr. 274/2004"} -->
+<!-- {"label":"Anl. 30","id":"NOR40140095","since":"2012-05-26","amended_by":"BGBl. II Nr. 169/2012"} -->
 
 **Anlage 30**
-**zu § 206 Abs. 3**
-**Internationales Zertifikat für Führer von Sportfahrzeugen**
+**zu § 200 SeeSchFVO**
+**Internationales Zertifikat für die Führung von Jachten**
 **Farbe: weiß; Format: 85 mm x 54 mm**
-(Anm.: Anlage 30 ist als PDF dokumentiert.)
+**Vorderseite**
+/Dokumente/Bundesnormen/NOR40140095/image001.png
+**Rückseite**
+/Dokumente/Bundesnormen/NOR40140095/image002.png
