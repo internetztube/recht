@@ -85,7 +85,8 @@ language_status: "official"
 § 10. Die Wahlakten (Wahlvorschläge, Stimmzettel, schriftlicher Vermerk über das Wahlergebnis) sind vom Klassenlehrer oder Klassenvorstand in einem Umschlag unter Verschluß bis zur nächsten Wahl aufzubewahren und sodann zu vernichten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12122199","since":"1988-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40140198","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 § 11. (1) Diese Verordnung tritt mit 1. September 1988 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht, Kunst und Sport über die Wahl der Klassenelternvertreter, BGBl. Nr. 446/1986, außer Kraft.
+(3) § 1 Z 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 tritt mit 1. September 2012 in Kraft.
