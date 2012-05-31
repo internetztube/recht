@@ -206,7 +206,7 @@ language_status: "official"
 (2) Zeugnisformulare gemäß § 2 sind spätestens ab dem Schuljahr 2005/06 unter Zugrundelegung der Neuregelung der deutschen Rechtschreibung abzufassen. Zeugnisformulare, die in der alten Rechtschreibung abgefasst sind, können bis zum Ablauf des 31. August 2005 verwendet werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40105003","since":"2009-03-26","amended_by":"BGBl. II Nr. 81/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40140166","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Inkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -226,6 +226,7 @@ language_status: "official"
 (11) Die nachstehend genannten Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 81/2009 treten wie folgt in Kraft:
 - 1. § 3 Abs. 10, § 8 Abs. 1 sowie § 10 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 - 2. § 6 Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf abschließende Prüfungen ab dem Haupttermin des Schuljahres 2009/10 anzuwenden.
+(12) § 2 Abs. 6, § 3 Abs. 1 Z 1b, 8c und 8d bis 8g, § 5 Abs. 2 Z 4 sowie Anlage 2a dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
