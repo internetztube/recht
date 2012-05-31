@@ -124,8 +124,9 @@ bis spätestens Donnerstag oder Freitag der letzten Woche des Unterrichtsjahres 
 § 9a. Im Jahr 2008 gelten § 3 Abs. 3 und § 3a Abs. 3 mit der Maßgabe, dass an die Stelle des 5. Montags nach den Semesterferien der 4. Montag nach den Semesterferien tritt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40091718","since":"2007-10-31","amended_by":"BGBl. II Nr. 297/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40140185","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **In-Kraft-Treten**
 § 10. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 3 samt Überschrift, § 3a samt Überschrift, § 4 samt Überschrift, § 5 Abs. 1 und 2, § 6 Abs. 1, § 7 samt Überschrift, § 8 Abs. 1 und 2 sowie § 9a samt Überschrift dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 297/2007 treten mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
+(3) Die Überschrift zu § 3 und § 7 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
