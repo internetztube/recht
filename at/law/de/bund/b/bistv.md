@@ -64,11 +64,12 @@ in Betracht.
 (5) Die Bestimmungen über die Leistungsfeststellungen und -beurteilungen bleiben von dieser Verordnung unberührt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40131436","since":"2011-09-01","amended_by":"BGBl. II Nr. 282/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40140191","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 2009 in Kraft.
 (2) § 1, die Paragraphenbezeichnung des § 5, die Absatzbezeichnung des § 5 Abs. 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 282/2011 treten mit 1. September 2011 in Kraft.
+(3) § 1 Abs. 1, § 1 Abs. 1 Z 2 sowie die Überschrift zum 2. Teil der Anlage dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40131435","since":"2011-09-01","amended_by":"BGBl. II Nr. 282/2011"} -->
