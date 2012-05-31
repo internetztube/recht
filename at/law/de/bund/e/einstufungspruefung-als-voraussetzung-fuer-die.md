@@ -148,7 +148,8 @@ language_status: "official"
 (2) Abs. 1 erster und zweiter Satz finden sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat von einer Teilprüfung zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die betreffende Teilprüfung ist zu beurteilen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12120218","since":"1992-08-19","amended_by":"BGBl. Nr. 501/1992"} -->
+<!-- {"label":"§ 16","id":"NOR40140182","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Inkrafttreten**
-§ 16. § 1 Abs. 1 und 2, § 3, § 4 Abs. 2 und 7, § 6, § 7 Abs. 2, 3 und 7, § 13 Abs. 3 und § 14 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 501/1992 treten mit 1. September 1992 in Kraft.
+§ 16. (1) § 1 Abs. 1 und 2, § 3, § 4 Abs. 2 und 7, § 6, § 7 Abs. 2, 3 und 7, § 13 Abs. 3 und § 14 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 501/1992 treten mit 1. September 1992 in Kraft.
+(2) § 1 Abs. 1, § 2 Abs. 2, § 4 Abs. 2 bis 5, § 5, § 7 Abs. 2 bis 5, § 8 sowie § 14 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
