@@ -71,7 +71,7 @@ language_status: "official"
 § 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40120990","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40136855","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **ABSCHNITT II.**
 **Umfang der Versicherung.**
@@ -89,13 +89,14 @@ language_status: "official"
 - 8. Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt;
 - 9. Personen mit österreichischer Staatsbürgerschaft, die von einer Entwicklungshilfeorganisation gemäß § 1 Abs. 2 des Entwicklungshilfegesetzes, BGBl. Nr. 474/1974, im Rahmen der Entwicklungshilfe als Entwicklungshelfer oder Experte beschäftigt bzw. ausgebildet werden;
 - 10. Personen, die an einer Eignungsausbildung im Sinne der §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, teilnehmen;
-(Anm.: Z 11 aufgehoben durch BGBl. I Nr. 132/2005)
+- 11. die Teilnehmer/innen des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012;
 - 12. Personen, die eine Geldleistung gemäß § 4 des Militärberufsförderungsgesetzes, BGBl. Nr. 524/1994, beziehen;
 - 13. geistliche Amtsträger der Evangelischen Kirchen AB und HB hinsichtlich der Seelsorgetätigkeit und der sonstigen Tätigkeit, die sie in Erfüllung ihrer geistlichen Verpflichtung ausüben, zum Beispiel des Religionsunterrichtes, ferner Lehrvikare, Pfarramtskandidaten, Diakonissen und die Mitglieder der evangelischen Kirchenleitung, letztere soweit sie nicht ehrenamtlich tätig sind;
 - 14. die den Dienstnehmern im Sinne des Abs. 4 gleichgestellten Personen.
 (2) Dienstnehmer im Sinne dieses Bundesgesetzes ist, wer in einem Verhältnis persönlicher und wirtschaftlicher Abhängigkeit gegen Entgelt beschäftigt wird; hiezu gehören auch Personen, bei deren Beschäftigung die Merkmale persönlicher und wirtschaftlicher Abhängigkeit gegenüber den Merkmalen selbständiger Ausübung der Erwerbstätigkeit überwiegen. Als Dienstnehmer gelten jedenfalls Personen, die mit Dienstleistungsscheck nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005, entlohnt werden. Als Dienstnehmer gilt jedenfalls auch, wer nach § 47 Abs. 1 in Verbindung mit Abs. 2 EStG 1988 lohnsteuerpflichtig ist, es sei denn, es handelt sich um
 - 1. Bezieher von Einkünften nach § 25 Abs. 1 Z 4 lit. a oder b EStG 1988 oder
-- 2. Bezieher von Einkünften nach § 25 Abs. 1 Z 4 lit. c EStG 1988, die in einem öffentlich-rechtlichen Verhältnis zu einer Gebietskörperschaft stehen.
+- 2. Bezieher von Einkünften nach § 25 Abs. 1 Z 4 lit. c EStG 1988, die in einem öffentlich-rechtlichen Verhältnis zu einer Gebietskörperschaft stehen oder
+- 3. Bezieher/innen von Geld- oder Sachleistungen nach dem Freiwilligengesetz.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 139/1997)
 (4) Den Dienstnehmern stehen im Sinne dieses Bundesgesetzes Personen gleich, die sich auf Grund freier Dienstverträge auf bestimmte oder unbestimmte Zeit zur Erbringung von Dienstleistungen verpflichten, und zwar für
 - 1. einen Dienstgeber im Rahmen seines Geschäftsbetriebes, seiner Gewerbeberechtigung, seiner berufsrechtlichen Befugnis (Unternehmen, Betrieb usw.) oder seines statutenmäßigen Wirkungsbereiches (Vereinsziel usw.), mit Ausnahme der bäuerlichen Nachbarschaftshilfe,
@@ -258,7 +259,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40123285","since":"2011-01-01","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40136856","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **Beginn der Pflichtversicherung.**
 § 10. (1) Die Pflichtversicherung der Dienstnehmer, der Personen hinsichtlich einer geringfügigen Beschäftigung nach § 5 Abs. 2, der in § 4 Abs. 4 bezeichneten Personen, ferner der gemäß § 4 Abs. 1 Z 9, 10 und 13 Pflichtversicherten, der gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen, der in einem Lehr- oder Ausbildungsverhältnis stehenden Personen, der Personen, denen eine Leistung der beruflichen Ausbildung gewährt wird, sowie der Heimarbeiter und der diesen gleichgestellten Personen beginnt unabhängig von der Erstattung einer Anmeldung mit dem Tag des Beginnes der Beschäftigung bzw. des Lehr- oder Ausbildungsverhältnisses. Für das Ausscheiden aus einem öffentlich-rechtlichen Dienstverhältnis, ohne daß dem Ausgeschiedenen ein Ruhegenuß und seinen Hinterbliebenen ein Versorgungsgenuß aus dem Dienstverhältnis zusteht, gilt hinsichtlich des Beginnes der Pflichtversicherung nach diesem Bundesgesetz die Bestimmung des § 11 Abs. 5 entsprechend.
@@ -266,7 +267,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 (2) Die Pflichtversicherung der selbständig Erwerbstätigen (§ 8 Abs. 1 Z 3 lit. a) beginnt mit dem Tag der Aufnahme der pflichtversicherten Tätigkeit, bei den nach § 2 Abs. 1 Z 4 GSVG oder nach § 3 Abs. 1 Z 2 GSVG pflichtversicherten Personen mit dem Tag, an dem die Pflichtversicherung in der Kranken- bzw. Pensionsversicherung nach dem GSVG beginnt. Die Pflichtversicherung der fachkundigen Laienrichter und der fachmännischen Laienrichter sowie der Schöffen und Geschworenen (§ 8 Abs. 1 Z 3 lit. k), der Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen Ausbildungslehrgängen sowie der Lehrenden bei solchen Lehrgängen und der Volontäre (§ 8 Abs. 1 Z 3 lit. c) sowie der Mitglieder der Organe der gesetzlichen beruflichen Vertretungen und der kollektivvertragsfähigen Berufsvereinigungen der Dienstnehmer und Dienstgeber (§ 8 Abs. 1 Z 3 lit. g) beginnt mit dem Tag der Aufnahme der versicherungspflichtigen Tätigkeit.
 (3) Die Pflichtversicherung der Vorstandsmitglieder (Geschäftsleiter), der Versicherungsvertreter und der Beiratsmitglieder (§ 8 Abs. 1 Z 3 lit. e) sowie der im § 8 Abs. 1 Z 3 lit. j genannten Personen beginnt mit der Erteilung der amtlichen Bewilligung zur Ausübung der versicherungspflichtigen Tätigkeit bzw. der Bestellung zum öffentlichen Verwalter, Vorstandsmitglied (Geschäftsleiter), Versicherungsvertreter, Kommissions- oder Beiratsmitglied.
 (4) Die Pflichtversicherung der Angehörigen der Orden und Kongregationen der Katholischen Kirche sowie der Anstalten der Evangelischen Diakonie (§ 8 Abs. 1 Z. 3 lit. d) beginnt mit dem Tage der Aufnahme der versicherungspflichtigen Tätigkeit.
-(5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 12 und 8 Abs. 1 Z 1 lit. c und e, Z 3 lit. h, i und l sowie Z 4 und 5 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der Rehabilitation, Gesundheitsvorsorge oder Beschäftigungstherapie dient (§ 8 Abs. 1 Z 3 lit. c und m), und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
+(5) Die Pflichtversicherung der in den §§ 4 Abs. 1 Z 11 und 12 und 8 Abs. 1 Z 1 lit. c und e, Z 3 lit. h, i und l sowie Z 4 und 5 bezeichneten Personen und der Personen, die in einer Einrichtung untergebracht sind, die der Rehabilitation, Gesundheitsvorsorge oder Beschäftigungstherapie dient (§ 8 Abs. 1 Z 3 lit. c und m), und die Krankenversicherung der nach § 9 einbezogenen Personen beginnt mit dem Eintritt des Tatbestandes, der den Grund der Versicherung bildet. Das Nähere hinsichtlich der Krankenversicherung der nach § 9 einbezogenen Personen wird durch die Verordnung über die Einbeziehung geregelt.
 (6) Die Krankenversicherung der Pensionisten (§ 8 Abs. 1 Z 1 lit. a, b und d) beginnt mit dem Tage des Anfalls der Pension, die Krankenversicherung der Übergangsgeldbezieher (§ 8 Abs. 1 Z 1 lit. a) beginnt mit dem Tage, ab dem das Übergangsgeld gebührt.
 (6a) Die Krankenversicherung der KinderbetreuungsgeldbezieherInnen (§ 8 Abs. 1 Z 1 lit. f) beginnt mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht.
 (6b) Die Pensionsversicherung nach § 8 Abs. 1 Z 2 beginnt
@@ -321,7 +322,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen. Zur Pensionsversicherung der Arbeiter gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40124919","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40136857","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **b) Pensionsversicherung der Angestellten.**
 § 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
@@ -333,7 +334,7 @@ sind; ferner die Gesellschafter/Gesellschafterinnen einer offenen Gesellschaft, 
 - 6. wenn die gemäß § 4 Abs. 1 Z. 8 pflichtversicherten Personen vor der im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 gewährten beruflichen Ausbildung auf Grund eines Beschäftigungsverhältnisses gemäß Z. 1 bis 4 der Pensionsversicherung der Angestellten zugehört haben;
 - 7. wenn sie gemäß § 4 Abs. 1 Z 12 als geistliche Amtsträger, Lehrvikare, Pfarramtskandidaten, Diakonissen oder Mitglieder der evangelischen Kirchenleitung versichert sind;
 (Anm.: Z 8 aufgehoben durch BGBl. I Nr. 111/2010)
-- 9. wenn sie gemäß § 4 Abs. 1 Z 10 versichert sind;
+- 9. wenn sie nach § 4 Abs. 1 Z 10 oder 11 als Teilnehmer/innen an einer Eignungsausbildung oder als Teilnehmer/innen des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland versichert sind;
 - 10. wenn sie gemäß § 4 Abs. 1 Z 12 als ehemalige Militärpersonen auf Zeit versichert sind;
 - 11. wenn sie am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigt waren und ihr Beschäftigungsverhältnis zu den Österreichischen Bundesbahnen oder zu einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen oder zu einer Rechtsnachfolgerin eines dieser Unternehmen, oder zu einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, oder zu einem Unternehmen, auf das ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges übergegangen sind, keine Anwartschaft auf Ruhe- und Versorgungsgenüsse begründet;
 - 12. wenn sie nach § 8 Abs. 1 Z 2 lit. h als Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) versichert sind;
@@ -968,11 +969,11 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 § 34a. Zur Durchführung des im § 58a geregelten Jahresausgleiches haben die Dienstgeber (§ 35) der dort bezeichneten Gruppen von Versicherten dem zuständigen Versicherungsträger Meldungen über die Höhe des in den Beitragszeiträumen des abgelaufenen Kalenderjahres von diesen Personen tatsächlich erzielten Arbeitsverdienstes einschließlich der fällig gewordenen Sonderzahlungen bis längstens 31. Jänner des folgenden Kalenderjahres zu erstatten. In den nach § 41 Abs. 3 vom Hauptverband zu erlassenden verbindlichen Richtlinien über Form und Inhalt der Meldungen (Anzeigen, Listen) sind auch Bestimmungen über die vorstehenden Meldungen aufzunehmen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40123290","since":"2011-01-01","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40136858","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **Dienstgeber**
 § 35. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt derjenige, für dessen Rechnung der Betrieb (die Verwaltung, die Hauswirtschaft, die Tätigkeit) geführt wird, in dem der Dienstnehmer (Lehrling) in einem Beschäftigungs(Lehr)verhältnis steht, auch wenn der Dienstgeber den Dienstnehmer durch Mittelspersonen in Dienst genommen hat oder ihn ganz oder teilweise auf Leistungen Dritter an Stelle des Entgeltes verweist. Dies gilt entsprechend auch für die gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen.
-(2) Bei den nach § 4 Abs. 1 Z 4 und 5 Pflichtversicherten sowie den nach § 8 Abs. 1 Z 3 lit. c und m Teilversicherten gilt der Träger der Einrichtung, in der die Ausbildung, Beschäftigungstherapie oder Unterbringung erfolgt, bei den nach § 4 Abs. 1 Z 8 Pflichtversicherten der Versicherungsträger, der die berufliche Ausbildung gewährt, bei den nach § 4 Abs. 1 Z 9 Pflichtversicherten die Entwicklungshilfeorganisation, bei der die Versicherten beschäftigt oder ausgebildet werden, als Dienstgeber. Bei Heimarbeitern (§ 4 Abs. 1 Z. 7) gilt als Dienstgeber der Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit, auch wenn sich der Auftraggeber zur Weitergabe der Arbeit an die Heimarbeiter einer Mittelsperson bedient. Bei den im § 3 Abs. 3 vorletzter Satz genannten Personen gilt der Beschäftiger im Sinne des § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes als Dienstgeber.
+(2) Bei den nach § 4 Abs. 1 Z 4 und 5 Pflichtversicherten sowie den nach § 8 Abs. 1 Z 3 lit. c und m Teilversicherten gilt der Träger der Einrichtung, in der die Ausbildung, Beschäftigungstherapie oder Unterbringung erfolgt, bei den nach § 4 Abs. 1 Z 8 Pflichtversicherten der Versicherungsträger, der die berufliche Ausbildung gewährt, bei den nach § 4 Abs. 1 Z 9 Pflichtversicherten die Entwicklungshilfeorganisation, bei der die Versicherten beschäftigt oder ausgebildet werden, bei den nach § 4 Abs. 1 Z 11 Pflichtversicherten der jeweilige Träger nach dem Freiwilligengesetz als Dienstgeber. Bei Heimarbeitern (§ 4 Abs. 1 Z. 7) gilt als Dienstgeber der Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit, auch wenn sich der Auftraggeber zur Weitergabe der Arbeit an die Heimarbeiter einer Mittelsperson bedient. Bei den im § 3 Abs. 3 vorletzter Satz genannten Personen gilt der Beschäftiger im Sinne des § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes als Dienstgeber.
 (3) Der Dienstgeber kann die Erfüllung der ihm nach den §§ 33 und 34 obliegenden Pflichten auf Bevollmächtigte übertragen. Name und Anschrift dieser Bevollmächtigten sind unter deren Mitfertigung dem zuständigen Versicherungsträger bekanntzugeben.
 (4) Der Dienstnehmer hat die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten,
 - a) wenn der Dienstgeber die Vorrechte der Exterritorialität genießt oder wenn dem Dienstgeber im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind, oder
@@ -1123,7 +1124,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 § 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40133551","since":"2012-01-01","amended_by":"BGBl. II Nr. 398/2011"} -->
+<!-- {"label":"§ 44","id":"NOR40136859","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1139,6 +1140,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 - 6. bei den nach § 4 Abs. 1 Z 6 pflichtversicherten Personen die Bezüge, die diese Personen aus der die Pflichtversicherung begründenden Tätigkeit erzielen;
 - 7. bei den nach § 8 Abs. 1 Z 1 lit. e pflichtversicherten Personen das Monatsgeld, die Dienstgradzulage, die Anerkennungsprämie, die Monatsprämie, die Einsatzvergütung, die Ausbildungsprämie, die Journaldienstvergütung und die Auslandsübungszulage nach dem Heeresgebührengesetz 2001, BGBl. I Nr. 31;
 - 8. bei den nach § 4 Abs. 1 Z 10 pflichtversicherten Personen der Ausbildungsbeitrag (§ 2c Abs. 2 und 3 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86);
+- 8a. bei den nach § 4 Abs. 1 Z 11 pflichtversicherten Personen der Betrag nach § 5 Abs. 2 Z 2;
 - 9. bei den nach § 4 Abs. 1 Z 12 pflichtversicherten Personen die Geldleistung gemäß § 4 Abs. 1 des Militärberufsförderungsgesetzes;
 - 10. bei Dienstnehmern, für die dem Dienstgeber ein Altersteilzeitgeld, eine Altersteilzeitbeihilfe oder eine Beihilfe zum Solidaritätsprämienmodell gewährt wird – abweichend von Z 1 –, die Beitragsgrundlage vor Herabsetzung der Normalarbeitszeit;
 - 11. bei den nach § 8 Abs. 1 Z 2 lit. h pflichtversicherten Personen der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit;
@@ -1255,7 +1257,7 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40094981","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"§ 51","id":"NOR40136861","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
@@ -1282,7 +1284,7 @@ der allgemeinen Beitragsgrundlage.
 des (der) Versicherten auf 10,25%,
 des Dienstgebers auf 12,55%
 der allgemeinen Beitragsgrundlage.
-(4) Die Bestimmungen der Abs. 1 und 3 gelten auch für die in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4 und 5), für die pflichtversicherten Heimarbeiter und die diesen gleichgestellten Personen (§ 4 Abs. 1 Z. 7) sowie für Entwicklungshelfer und Experten (§ 4 Abs. 1 Z. 9) mit der Maßgabe, daß der auf den Dienstgeber entfallende Teil des Beitrages vom Träger der Einrichtung, in der die Ausbildung erfolgt, bzw. vom Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit bzw. von der Entwicklungshilfeorganisation, in der die Pflichtversicherten beschäftigt oder ausgebildet werden, zu tragen ist.
+(4) Die Bestimmungen der Abs. 1 und 3 gelten auch für die in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4 und 5), für die pflichtversicherten Heimarbeiter und die diesen gleichgestellten Personen (§ 4 Abs. 1 Z. 7), für Entwicklungshelfer und Experten (§ 4 Abs. 1 Z. 9) sowie für Teilnehmer/innen des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes und des Friedens- und Sozialdienstes im Ausland (§ 4 Abs. 1 Z 11) mit der Maßgabe, daß der auf den Dienstgeber entfallende Teil des Beitrages vom Träger der Einrichtung, in der die Ausbildung erfolgt, bzw. vom Auftraggeber im Sinne der gesetzlichen Vorschriften über die Heimarbeit bzw. von der Entwicklungshilfeorganisation, in der die Pflichtversicherten beschäftigt oder ausgebildet werden, bzw. vom jeweiligen Träger nach dem Freiwilligengesetz zu tragen ist.
 (5) Für die gemäß § 4 Abs. 1 Z 6 Vollversicherten sind die Beiträge mit den gleichen Hundertsätzen der allgemeinen Beitragsgrundlage zu bemessen, wie sie für vollversicherte Dienstnehmer in der betreffenden Versicherung für die in Betracht kommende Versichertengruppe gemäß Abs. 1 festgesetzt sind. Diese Beiträge sind zur Gänze vom Versicherten zu tragen, jedoch hat dieser gegenüber der Unternehmung, bei der er tätig ist, Anspruch auf Erstattung der Hälfte der Beiträge.
 (6) Abweichend von Abs. 3 Einleitung ist für Lehrlinge für die Dauer des gesamten Lehrverhältnisses sowie für Personen, die das 60. Lebensjahr vollendet haben, der allgemeine Beitrag zur Unfallversicherung aus Mitteln der Unfallversicherung zu zahlen.
 
@@ -2118,7 +2120,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 § 96. Das Ruhen von Renten- und Pensionsansprüchen wird mit dem Tag des Eintritts des Ruhensgrundes wirksam. Die Renten bzw. Pensionen sind von dem Tag an wieder zu gewähren, mit dem der Ruhensgrund weggefallen ist.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12093560","since":"1984-01-01","amended_by":"BGBl. Nr. 590/1983"} -->
+<!-- {"label":"§ 97","id":"NOR40178761","since":"2012-06-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Wirksamkeitsbeginn von Änderungen in den Rentenansprüchen aus der Unfall- und Pensionsversicherung.**
 § 97. (1) Die Erhöhung einer Pension aus der Pensionsversicherung bzw. eine wiederzuerkannte oder neu festgestellte Versehrtenrente (§ 183) wird mit dem Zeitpunkt der Anmeldung des Anspruches bzw. der Einleitung des amtswegigen Verfahrens wirksam.
@@ -2827,7 +2829,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40121013","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 138","id":"NOR40136862","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
@@ -2838,7 +2840,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - b) die gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen sowie die gemäß § 4 Abs. 1 Z. 4 und 5 und gemäß § 7 Z. 1 lit. e pflichtversicherten, in Ausbildung stehenden Personen ohne Bezüge,
 - c) in der Krankenversicherung der Rentner Bezieher einer Rente aus der Pensionsversicherung gemäß § 8 Abs. 1 Z. 1,
 - d) gemäß § 9 in die Krankenversicherung einbezogene Personen;
-(Anm.: lit. e aufgehoben durch BGBl. I Nr. 139/1997)
+- e) die nach § 4 Abs. 1 Z 11 pflichtversicherten Personen;
 (Anm.: lit. f aufgehoben durch BGBl. I Nr. 101/2007)
 - g) die nach § 8 Abs. 1 Z 1 lit. f Teilversicherten.
 (3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die der Österreichischen Zahnärztekammer angehörenden Dentisten/Dentistinnen haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
@@ -3114,7 +3116,7 @@ An die Stelle dieser Zuzahlungsbeträge treten ab 1. Jänner eines jeden Jahres,
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40133562","since":"2012-01-01","amended_by":"BGBl. II Nr. 398/2011"} -->
+<!-- {"label":"§ 162","id":"NOR40136863","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -3131,7 +3133,7 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
 (4) Die auf die letzten 13 Wochen bzw. auf die letzten drei Kalendermonate entfallenden Sonderzahlungen sind bei der Bemessung des Wochengeldes in der Weise zu berücksichtigen, daß der nach Abs. 3 ermittelte Netto-Arbeitsverdienst um einen durch die Satzung des Versicherungsträgers allgemein festzusetzenden Hundertsatz erhöht wird; der Hundertsatz kann einheitlich oder gesondert für bestimmte Gruppen von Versicherten unter Bedachtnahme auf den Durchschnittswert der Sonderzahlungen festgesetzt werden. Werden jedoch die Sonderzahlungen auf Grund einer Festsetzung gemäß § 54 Abs. 2 mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt, so ist der Netto-Arbeitsverdienst um den gleichen Hundertsatz zu erhöhen, der der Berechnung des Sonderbeitrages zugrunde gelegt worden ist.
 (5) Vom Anspruch auf Wochengeld sind ausgeschlossen:
-- 1. Pflichtversicherte, die gemäß § 138 Abs. 2 lit. a bis d vom Anspruch auf Krankengeld ausgeschlossen sind,
+- 1. Pflichtversicherte, die nach § 138 Abs. 2 lit. a bis e vom Anspruch auf Krankengeld ausgeschlossen sind,
 - 2. Selbstversicherte (§ 16),
 - 3. Teilversicherte nach § 8 Abs. 1 Z 1 lit. f außer jene, die aufgrund der dem Kinderbetreuungsgeld-Bezug zugrundeliegenden Entbindung Anspruch auf Wochengeld hatten oder deren Kinderbetreuungsgeld-Bezug eine Inpflegenahme oder Adoption zu Grunde liegt und denen Wochengeld gebührt hätte, wenn an Stelle der Inpflegenahme oder Adoption eine Entbindung stattgefunden hätte.
 
@@ -4334,7 +4336,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR40034265","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
+<!-- {"label":"§ 252","id":"NOR40147018","since":"2012-06-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Kinder**
 § 252. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
@@ -4845,7 +4847,7 @@ zu überweisen. Die Zahlung hat bis zum 10. Jänner des jeweiligen Jahres zu erf
 § 291j. Der aus der Vollziehung der Bestimmungen über den Fonds erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 292
-<!-- {"label":"§ 292","id":"NOR40133570","since":"2012-01-01","amended_by":"BGBl. II Nr. 398/2011"} -->
+<!-- {"label":"§ 292","id":"NOR40147162","since":"2012-06-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **ABSCHNITT V**
 **Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
