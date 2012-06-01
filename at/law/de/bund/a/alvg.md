@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40163661","since":"2008-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40163662","since":"2012-06-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -112,7 +112,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und bei Begleitung von schwerst erkrankten Kindern nach Maßgabe der §§ 29 bis 32.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40127880","since":"2011-05-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40136874","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **Abschnitt 1**
 **Arbeitslosengeld**
@@ -127,7 +127,9 @@ Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und 
 - 2. die sich berechtigt im Bundesgebiet aufhält, um eine unselbständige Beschäftigung aufzunehmen und auszuüben.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 25/2011)
 (4) Von der Voraussetzung der Arbeitsfähigkeit ist bei Arbeitslosen abzusehen, denen Maßnahmen der beruflichen Rehabilitation gewährt wurden, die das Ziel dieser Maßnahmen (§ 300 Abs. 1 und 3 des Allgemeinen Sozialversicherungsgesetzes) erreicht und die erforderliche Anwartschaft nach dieser Maßnahme zurückgelegt haben.
-(5) Während des Bezuges von Kinderbetreuungsgeld liegt die Voraussetzung des Abs. 3 Z 1 nur dann vor, wenn das Kind von einer anderen geeigneten Person oder in einer geeigneten Einrichtung betreut wird.
+(5) Die Voraussetzungen des Abs. 3 Z 1 liegen
+- 1. während der Teilnahme am Freiwilligen Sozialjahr, am Freiwilligen Umweltschutzjahr, am Gedenkdienst und am Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz nicht vor;
+- 2. während des Bezuges von Kinderbetreuungsgeld nur dann vor, wenn das Kind von einer anderen geeigneten Person oder in einer geeigneten Einrichtung betreut wird.
 (6) Personen, die gemäß § 5 AuslBG befristet beschäftigt sind, halten sich nach Beendigung ihrer Beschäftigung nicht berechtigt im Bundesgebiet auf, um eine unselbständige Beschäftigung aufzunehmen und auszuüben.
 (7) Als auf dem Arbeitsmarkt üblicherweise angebotene, den gesetzlichen und kollektivvertraglichen Voraussetzungen entsprechende Beschäftigung gilt ein Arbeitsverhältnis mit einer wöchentlichen Normalarbeitszeit von mindestens 20 Stunden. Personen mit Betreuungsverpflichtungen für Kinder bis zum vollendeten zehnten Lebensjahr oder behinderte Kinder, für die nachweislich keine längere Betreuungsmöglichkeit besteht, erfüllen die Voraussetzung des Abs. 3 Z 1 auch dann, wenn sie sich für ein Arbeitsverhältnis mit einer wöchentlichen Normalarbeitszeit von mindestens 16 Stunden bereithalten.
 (8) Eine Person, die eine die Gesamtdauer von drei Monaten nicht überschreitende Ausbildung gemäß § 12 Abs. 4 macht oder an Maßnahmen der Nach- und Umschulung sowie zur Wiedereingliederung in den Arbeitsmarkt im Auftrag des Arbeitsmarktservice gemäß § 12 Abs. 5 teilnimmt, erfüllt die Voraussetzung des Abs. 3 Z 1 auch dann, wenn sie sich auf Grund der Ausbildung nur in einem geringeren als dem im Abs. 7 festgelegten zeitlichen Ausmaß für ein Arbeitsverhältnis bereithält. Die übrigen Voraussetzungen, insbesondere auch die Arbeitswilligkeit, müssen jedenfalls gegeben sein.
@@ -230,7 +232,7 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 (8) Sonstige Zeiten der Versicherung in der Arbeitslosenversicherung gemäß Abs. 4 lit. a sind auf die Anwartschaft nur anzurechnen, soweit für diese Beiträge entrichtet wurden.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40130047","since":"2011-07-01","amended_by":"BGBl. I Nr. 52/2011"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40136875","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -242,7 +244,8 @@ so verliert sie für die Dauer der Weigerung, mindestens jedoch für die Dauer d
 - 7. ein außerordentliches Entgelt im Sinne des § 17 des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, bezogen hat;
 - 8. eine Sonderunterstützung nach den Bestimmungen des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, bezogen hat;
 - 9. auf behördliche Anordnung angehalten worden ist;
-- 10. bei Sterbebegleitung eines nahen Verwandten oder bei Begleitung eines schwersterkrankten Kindes gemäß § 29 oder § 32 krankenversichert war oder im Sinne des § 31 Anspruch auf Leistungen der Krankenfürsorge hatte.
+- 10. bei Sterbebegleitung eines nahen Verwandten oder bei Begleitung eines schwersterkrankten Kindes gemäß § 29 oder § 32 krankenversichert war oder im Sinne des § 31 Anspruch auf Leistungen der Krankenfürsorge hatte;
+- 11. am Freiwilligen Sozialjahr, am Freiwilligen Umweltschutzjahr, am Gedenkdienst oder am Friedens- und Sozialdienst im Ausland nach dem Freiwilligengesetz teilnimmt und gemäß § 4 Abs. 1 Z 11 ASVG versichert ist.
 (2) Die Rahmenfrist verlängert sich um höchstens fünf Jahre um Zeiträume, in denen der Arbeitslose im Ausland
 - 1. sich einer Ausbildung unterzogen hat, durch die er überwiegend in Anspruch genommen wurde;
 - 2. eine der in Abs. 1 angeführten vergleichbaren Leistungen wegen Arbeitslosigkeit oder Kindererziehung bezogen hat, soweit mit dem betreffenden Staat zwischenstaatliche Regelungen über Arbeitslosenversicherung getroffen wurden oder dies in internationalen Verträgen festgelegt ist.
