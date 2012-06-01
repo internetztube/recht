@@ -313,7 +313,7 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40134233","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40141316","since":"2012-06-01","amended_by":"BGBl. I Nr. 76/2012"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Kinderzulage zu berücksichtigen gewesen ist.
@@ -332,6 +332,7 @@ Eine Studienbehinderung von jeweils drei Monaten bewirkt dabei eine Verlängerun
 - 1. das Kind eines verstorbenen Beamten, das das 27. Lebensjahr noch nicht vollendet hat, gemäß § 6 Abs. 2 lit. a oder
 - 2. eine andere Person für ein solches Kind gemäß § 2 Abs. 1 lit. b
 des Familienlastenausgleichsgesetzes, BGBl. Nr. 376/1967, Anspruch auf Familienbeihilfe, so gelten die Voraussetzungen des Abs. 2 als erfüllt. Abs. 1 letzter Satz wird dadurch nicht berührt.
+(8a) Dem Kind einer verstorbenen Beamtin oder eines verstorbenen Beamten, das das 18. Lebensjahr vollendet hat, gebührt auf Antrag ein monatlicher Waisenversorgungsgenuss, wenn und solange das Kind als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland tätig ist, längstens bis zur Vollendung des 27. Lebensjahres.
 (9) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr vollendet hat, gebührt auf Antrag ein monatlicher Waisenversorgungsgenuss, wenn es seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des im Abs. 2 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 (10) Der Anspruch auf Waisenversorgungsgenuss nach den Abs. 2 und 9 ruht, wenn das Kind
 - a) Einkünfte bezieht, die zur Bestreitung seines angemessenen Lebensunterhaltes ausreichen,
