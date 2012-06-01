@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40130700","since":"2011-09-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 14","id":"NOR40136877","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -203,7 +203,8 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 8 Abs. 1, Abs. 5a und Abs. 5b, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
 - 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
-- 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz.
+- 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz;
+- 28. Eingaben um Ausstellung von Strafregisterbescheinigungen für freiwilliges Engagement im Rahmen von Freiwilligenorganisationen gemäß § 3 Abs. 1 Freiwilligengesetz.
 Tarifpost
 **7 Protokolle (Niederschriften)**
 | (1) 1. | Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie vertreten, in der Tarifpost 6 festgesetzten Gebühr. Dies gilt nicht für Protokolle, die Eingaben an die Gerichte vertreten; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist |
