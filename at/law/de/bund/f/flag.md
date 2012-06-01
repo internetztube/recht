@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40124775","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40136851","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -30,13 +30,18 @@ language_status: "official"
 - e) für volljährige Kinder, die das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen der Beendigung des Präsenz- oder Ausbildungs- oder Zivildienstes und dem Beginn oder der Fortsetzung der Berufsausbildung, wenn die Berufsausbildung zum frühestmöglichen Zeitpunkt nach dem Ende des Präsenz- oder Zivildienstes begonnen oder fortgesetzt wird,
 (Anm.: lit. f aufgehoben durch BGBl. I Nr. 111/2010)
 - g) für volljährige Kinder, die in dem Monat, in dem sie das 24. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 25. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; für Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
-- h) für volljährige Kinder, die erheblich behindert sind (§ 8 Abs. 5), das 25. Lebensjahr noch nicht vollendet haben und die für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; § 2 Abs. 1 lit. b zweiter bis letzter Satz sind nicht anzuwenden,
+- h) für volljährige Kinder, die erheblich behindert sind (§ 8 Abs. 5), das 25 Lebensjahr noch nicht vollendet haben und die für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; § 2 Abs. 1 lit. b zweiter bis letzter Satz sind nicht anzuwenden,
 - i) für volljährige Kinder, die sich in dem Monat, in dem sie das 24. Lebensjahr vollenden, in Berufsausbildung befinden und die vor Vollendung des 24. Lebensjahres ein Kind geboren haben oder an dem Tag, an dem sie das 24. Lebensjahr vollenden, schwanger sind, bis längstens zur Vollendung des 25. Lebensjahres; für Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
 - j) für volljährige Kinder, die das 24. Lebensjahr vollendet haben bis zur Vollendung des 25. Lebensjahres, bis längstens zum erstmöglichen Abschluss eines Studiums, wenn sie
   - aa) bis zu dem Kalenderjahr, in dem sie das 19. Lebensjahr vollendet haben, dieses Studium begonnen haben, und
   - bb) die gesetzliche Studiendauer dieses Studiums bis zum erstmöglichen Studienabschluss zehn oder mehr Semester beträgt, und
   - cc) die gesetzliche Studiendauer dieses Studiums nicht überschritten wird,
-- k) für volljährige Kinder, die das 24. Lebensjahr vollendet haben bis zur Vollendung des 25. Lebensjahres, und die sich in Berufsausbildung befinden, wenn sie vor Vollendung des 24. Lebensjahres einmalig in der Dauer von acht bis zwölf Monaten eine freiwillige praktische Hilfstätigkeit bei einer von einem gemeinnützigen Träger der freien Wohlfahrtspflege zugewiesenen Einsatzstelle im Inland ausgeübt haben; für Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer.
+- k) für volljährige Kinder, die das 24. Lebensjahr vollendet haben bis zur Vollendung des 25. Lebensjahres, und die sich in Berufsausbildung befinden, wenn sie vor Vollendung des 24. Lebensjahres einmalig in der Dauer von acht bis zwölf Monaten eine freiwillige praktische Hilfstätigkeit bei einer von einem gemeinnützigen Träger der freien Wohlfahrtspflege zugewiesenen Einsatzstelle im Inland ausgeübt haben; für Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
+- l) für volljährige Kinder, die das 24. Lebensjahr noch nicht vollendet haben und die teilnehmen am
+  - aa) Freiwilligen Sozialjahr nach Abschnitt 2 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
+  - bb) Freiwilligen Umweltschutzjahr nach Abschnitt 3 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
+  - cc) Gedenkdienst, Friedens- und Sozialdienst im Ausland nach Abschnitt 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
+  - dd) Europäischen Freiwilligendienst nach dem Beschluss Nr. 1719/2006/EG des Europäischen Parlaments und des Rates vom 15. November 2006 über die Einführung des Programms „Jugend in Aktion“ im Zeitraum 2007 – 2013.
 (2) Anspruch auf Familienbeihilfe für ein im Abs. 1 genanntes Kind hat die Person, zu deren Haushalt das Kind gehört. Eine Person, zu deren Haushalt das Kind nicht gehört, die jedoch die Unterhaltskosten für das Kind überwiegend trägt, hat dann Anspruch auf Familienbeihilfe, wenn keine andere Person nach dem ersten Satz anspruchsberechtigt ist.
 (3) Im Sinne dieses Abschnittes sind Kinder einer Person
 - a) deren Nachkommen,
@@ -92,7 +97,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40124778","since":"2011-07-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40136852","since":"2012-06-01","amended_by":"BGBl. I Nr. 17/2012"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -111,7 +116,12 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
   - aa) bis zu dem Kalenderjahr, in dem sie das 19. Lebensjahr vollendet haben, dieses Studium begonnen haben, und
   - bb) die gesetzliche Studiendauer dieses Studiums bis zum erstmöglichen Studienabschluss zehn oder mehr Semester beträgt, und
   - cc) die gesetzliche Studiendauer dieses Studiums nicht überschritten wird,
-- j) das 24. Lebensjahr vollendet haben bis zur Vollendung des 25. Lebensjahres, und sich in Berufsausbildung befinden, wenn sie vor Vollendung des 24. Lebensjahres einmalig in der Dauer von acht bis zwölf Monaten eine freiwillige praktische Hilfstätigkeit bei einer von einem gemeinnützigen Träger der freien Wohlfahrtspflege zugewiesenen Einsatzstelle im Inland ausgeübt haben; Vollwaisen, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer.
+- j) das 24. Lebensjahr vollendet haben bis zur Vollendung des 25. Lebensjahres, und sich in Berufsausbildung befinden, wenn sie vor Vollendung des 24. Lebensjahres einmalig in der Dauer von acht bis zwölf Monaten eine freiwillige praktische Hilfstätigkeit bei einer von einem gemeinnützigen Träger der freien Wohlfahrtspflege zugewiesenen Einsatzstelle im Inland ausgeübt haben; Vollwaisen, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
+- k) das 24. Lebensjahr noch nicht vollendet haben und teilnehmen am
+  - aa) Freiwilligen Sozialjahr nach Abschnitt 2 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
+  - bb) Freiwilligen Umweltschutzjahr nach Abschnitt 3 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
+  - cc) Gedenkdienst, Friedens- und Sozialdienst im Ausland nach Abschnitt 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
+  - dd) Europäischen Freiwilligendienst nach dem Beschluss Nr. 1719/2006/EG des Europäischen Parlaments und des Rates vom 15. November 2006 über die Einführung des Programms „Jugend in Aktion“ im Zeitraum 2007 – 2013.
 (3) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 18. Lebensjahr vollendet hat und in dem sie ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 10 000 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens der Vollwaise bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
