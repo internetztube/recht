@@ -1000,7 +1000,7 @@ mit dem Anpassungsfaktor (§ 45) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 § 59. Das Ruhen von Renten- und Pensionsansprüchen wird mit dem Tag des Eintritts des Ruhensgrundes wirksam. Die Renten bzw. Pensionen sind von dem Tag an wieder zu gewähren, mit dem der Ruhensgrund weggefallen ist.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40006081","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 60","id":"NOR40178514","since":"2012-06-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Wirksamkeitsbeginn von Änderungen in den Renten(Pensions)ansprüchen aus der Unfall- und Pensionsversicherung**
 § 60. (1) Die Erhöhung einer Pension aus der Pensionsversicherung bzw. eine wiederzuerkannte oder neu festgestellte Betriebsrente (§ 148h) wird mit dem Zeitpunkt der Anmeldung des Anspruches bzw. der Einleitung des amtswegigen Verfahrens wirksam.
@@ -1963,7 +1963,7 @@ jeweils aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfa
 - 7. nach § 106 Abs. 1 Z 6 die Beitragsgrundlage gemäß § 12 Abs. 1 des Bundesbezügegesetzes bzw. die der Bemessung der Pensionsbeiträge gemäß den §§ 12, 19a und 23g des Bezügegesetzes zugrundeliegenden Bezüge, soweit hiefür gemäß § 49h Abs. 3 des Bezügegesetzes ein Überweisungsbetrag geleistet worden ist.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40034972","since":"2002-09-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 119","id":"NOR40146705","since":"2012-06-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Kinder**
 § 119. (1) Als Kinder gelten bis zum vollendeten 18. Lebensjahr:
@@ -1977,7 +1977,8 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
   - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
   - b) zwar keine Familienbeihilfe bezogen wird, sie jedoch ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 betreiben;
-- 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
+- 2. als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, tätig ist, längstens bis zur Vollendung des 27. Lebensjahres;
+- 3. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z 1 oder des in Z 2 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40134381","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
@@ -2299,7 +2300,7 @@ Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 1 762,98 €)
 (3) Die Witwe (Der Witwer) oder der/die hinterbliebene eingetragene PartnerIn hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe oder früherer eingetragener Partnerschaft nach § 137 Abs. 2 wieder auflebt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40125278","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 140","id":"NOR40146712","since":"2012-06-01","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage**
@@ -2322,7 +2323,9 @@ Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 1 762,98 €)
 - m) Versehrtengeld nach § 149g Abs. 3;
 - n) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen;
 - o) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz;
-- p) Zins- und Kapitalerträge nach Abzug der Kapitalertragsteuer (§ 95 EStG 1988), wenn diese den Betrag von 50 € (Anm. 3) jährlich nicht übersteigen; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag, gerundet auf volle Euro.
+- p) Zins- und Kapitalerträge nach Abzug der Kapitalertragsteuer (§ 95 EStG 1988), wenn diese den Betrag von 50 € (Anm. 3) jährlich nicht übersteigen; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag, gerundet auf volle Euro;
+(Anm.: lit. q wurde nicht vergeben);
+- r) das Taschengeld nach § 8 Abs. 4 Z 6 des Freiwilligengesetzes.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (6) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen, sofern bei dessen Ermittlung die Bewirtschaftung durch mehrere Personen nicht bereits berücksichtigt wurde, nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
 (7) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 9), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) oder dem/der eingetragenen PartnerIn im gemeinsamen Haushalt leben, bei einem Einheitswert von 5 600 € und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 3 900 € und darüber ein Betrag von 15 % des jeweiligen Richtsatzes, und zwar
@@ -2336,12 +2339,15 @@ gerundet auf Cent. Diese Beträge vermindern sich für Einheitswerte unter 5 600
 (12) In den Fällen des § 64 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 7, 9 und 10 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (13) Bestehen begründete Zweifel am gewöhnlichen Aufenthalt im Inland nach Abs. 1, so ist ein Verfahren zur Entziehung der Ausgleichszulage einzuleiten. In diesem Verfahren ist der Beweis für den gewöhnlichen Aufenthalt im Inland von der pensionsbeziehenden Person zu erbringen.
 (________________
-Anm. 1: gemäß BGBl. II Nr. 403/2010 für 2011: 253,51 €
-gemäß BGBl. II Nr. 398/2011 für 2012: 260,35 €
-Anm. 2: für 2011: 188,76 €
-für 2012: 189,89 €
-Anm. 3: für 2011: 52,00 €
-für 2012: 52,00 €)
+Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 260,35 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 267,64 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 274,06 €
+Anm. 2: für 2012: 189,89 €
+für 2013: 195,21 €
+für 2014: 199,50 €
+Anm. 3: für 2012: 52,00 €
+für 2013: 53,00 €
+für 2014: 54,00 €)
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40120844","since":"2010-09-01","amended_by":"BGBl. I Nr. 63/2010"} -->
@@ -5491,6 +5497,12 @@ des jeweiligen Richtsatzes.
 - 1. mehr als 3 300 € bis zu 5 940 €, so ist sie um einen Prozentsatz zu erhöhen, der zwischen den genannten Werten von 2,7 % auf 1,5 % linear absinkt;
 - 2. mehr als 5 940 €, so ist sie um 1,5 % zu erhöhen.
 Ein besonderer Steigerungsbetrag (§ 132) ist jedenfalls mit dem Anpassungsfaktor zu vervielfachen.
+
+## § 333
+<!-- {"label":"§ 333","id":"NOR40146708","since":"2012-06-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 17/2012**
+§ 333. Die §§ 119 Abs. 2 sowie 140 Abs. 4 lit. p und r in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2012 treten mit 1. Juni 2012 in Kraft.
 
 ## § 334
 <!-- {"label":"§ 334","id":"NOR40137713","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
