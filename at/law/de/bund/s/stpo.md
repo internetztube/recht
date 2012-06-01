@@ -169,14 +169,14 @@ language_status: "official"
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40130090","since":"2011-09-01","amended_by":"BGBl. I Nr. 67/2011"} -->
+<!-- {"label":"§ 20a","id":"NOR40138162","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
 § 20a. (1) Der WKStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
 - 1. Veruntreuung, schwerer oder gewerbsmäßig schwerer Betrug, betrügerischer Datenverarbeitungsmissbrauch, Untreue, Förderungsmissbrauch und betrügerische Krida, soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass der durch die Tat herbeigeführte Schaden 5 000 000 Euro übersteigt (§§ 133 Abs. 2 2. Fall, 147 Abs. 3, 148 2. Fall, 148a Abs. 2 2. Fall, § 153 Abs. 2 zweiter Fall, 153b Abs. 4 und 156 Abs. 2 StGB);
 (Anm.: Z 2 bis 4 treten mit 1.9.2012 in Kraft)
 - 5. Geschenkannahme durch Machthaber (§ 153a StGB), wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB), Geschenkannahme durch Bedienstete oder Beauftragte (§ 168c Abs. 2 StGB) und soweit auf Grund bestimmter Tatsachen anzunehmen ist, dass die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begangen wurde, Bestechlichkeit (§ 304 StGB), Vorteilsannahme (§ 305 StGB), Vorbereitung der Bestechlichkeit oder der Vorteilsannahme (§ 306 StGB), Bestechung (§ 307 StGB), Vorteilszuwendung (§ 307a StGB), Vorbereitung der Bestechung (§ 307b StGB) und Verbotene Intervention (§ 308 StGB);
-- 6. Vergehen gemäß § 255 Aktiengesetz, BGBl. Nr. 98/1965, § 122 GmbH-Gesetz, RGBl. Nr. 58/1906, § 89 Genossenschaftsgesetz, RGBl. Nr. 70/1873 § 37 Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, § 44 Investmentfondsgesetz, BGBl. Nr. 532/1993, § 15 Kapitalmarktgesetz, BGBl. Nr. 625/1991, § 43 ORF-Gesetz, BGBl. Nr. 379/1984, § 41 PSG, BGBl. Nr. 694/1993, § 64 SE-Gesetz, BGBl. I Nr. 67/2004, § 18 SpaltG, BGBl. Nr. 304/1996, und § 114 VAG, BGBl. Nr. 569/1978, jeweils jedoch nur soweit die betroffene Gesellschaft über ein Stammkapital von zumindest 5 000 000 Euro oder über mehr als 2000 Beschäftigte verfügt, sowie Verfahren gemäß § 48b BörseG, BGBl. Nr. 555/1989;
+- 6. Vergehen nach dem Aktiengesetz, BGBl. Nr. 98/1965, GmbH-Gesetz, RGBl. Nr. 58/1906, Genossenschaftsgesetz, RGBl. Nr. 70/1873, Immobilien-Investmentfondsgesetz, BGBl. I Nr. 80/2003, Investmentfondsgesetz 2011, BGBl. I Nr. 77/2011, Kapitalmarktgesetz, BGBl. Nr. 625/1991, ORF-Gesetz, BGBl. Nr. 379/1984, PSG, BGBl. Nr. 694/1993, SE-Gesetz, BGBl. I Nr. 67/2004, SpaltG, BGBl. Nr. 304/1996, und VAG, BGBl. Nr. 569/1978, jeweils jedoch nur soweit die betroffene Gesellschaft über ein Stammkapital von zumindest 5 000 000 Euro oder über mehr als 2000 Beschäftigte verfügt, sowie Verfahren nach dem BörseG, BGBl. Nr. 555/1989;
 (Anm.: Z 7 tritt mit 1.9.2012 in Kraft)
 - 8. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einer in den vorstehenden Ziffern genannten Straftat herrühren;
 - 9. Kriminelle Vereinigung oder kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation oder die Begehung auf eine der in den vorstehenden Ziffern genannten Straftaten ausgerichtet ist.
@@ -292,7 +292,7 @@ language_status: "official"
 (2) Das Bezirksgericht entscheidet durch Einzelrichter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40124595","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 31","id":"NOR40138163","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Landesgericht**
 § 31. (1) Dem Einzelrichter des Landesgerichts obliegt im Ermittlungsverfahren
@@ -330,7 +330,7 @@ language_status: "official"
 - 2. über die Bestimmung der Gebühren der Sachverständigen und Dolmetscher nach dem Gebührenanspruchsgesetz, BGBl. Nr. 136/1975.
 (6) Dem Landesgericht als Senat von drei Richtern obliegt
 - 1. das Verfahren über Rechtsmittel und Rechtsbehelfe gegen Urteile und gegen andere als in Abs. 5 angeführte Beschlüsse des Bezirksgerichts und über einen Kompetenzkonflikt untergeordneter Bezirksgerichte (§ 38),
-- 2. die Entscheidung über einen Antrag auf Wiederaufnahme nach § 357, soweit nicht das Bezirksgericht zuständig ist, und über Beschlüsse nach § 495 in den Fällen, in denen nach § 494a Abs. 2 eine Zuständigkeit des Einzelrichters ausgeschlossen wäre, und
+- 2. die Entscheidung über einen Antrag auf Wiederaufnahme nach § 357, soweit nicht das Bezirksgericht (§ 480) oder der Einzelrichter (§ 490) zuständig ist, und über Beschlüsse nach § 495 in den Fällen, in denen nach § 494a Abs. 2 eine Zuständigkeit des Einzelrichters ausgeschlossen wäre, und
 - 3. die Entscheidung über Anträge auf Fortführung (§ 195).
 
 ## § 32
@@ -1199,18 +1199,20 @@ erforderlich scheint.
 (4) In jedem Fall ist der von der Sicherstellung betroffenen Person sogleich oder längstens binnen 24 Stunden eine Bestätigung über die Sicherstellung auszufolgen oder zuzustellen und sie über das Recht, Einspruch zu erheben (§ 106) und eine gerichtliche Entscheidung über die Aufhebung oder Fortsetzung der Sicherstellung zu beantragen (§ 115), zu informieren. Von einer Sicherstellung zur Sicherung einer Entscheidung über privatrechtliche Ansprüche (§ 110 Abs. 1 Z 2) ist, soweit möglich, auch das Opfer zu verständigen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40105987","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 112","id":"NOR40138164","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
-§ 112. Widerspricht die von der Sicherstellung betroffene oder bei ihr anwesende Person der Sicherstellung von schriftlichen Aufzeichnungen oder Datenträgern unter Berufung auf eine gesetzlich anerkannte Pflicht zur Verschwiegenheit, so sind diese Aufzeichnungen und Datenträger auf geeignete Art und Weise gegen unbefugte Einsichtnahme oder Veränderung zu sichern und dem Gericht vorzulegen; zuvor dürfen sie nicht eingesehen werden. Das Gericht hat die Aufzeichnungen und Datenträger zu sichten und zu entscheiden, ob und in welchem Umfang sie zu beschlagnahmen (§ 115) oder dem Betroffenen zurückzustellen sind. Eine dagegen erhobene Beschwerde hat aufschiebende Wirkung.
+§ 112. (1) Widerspricht die von der Sicherstellung betroffene oder anwesende Person, auch wenn sie selbst der Tat beschuldigt ist, der Sicherstellung von schriftlichen Aufzeichnungen oder Datenträgern unter Berufung auf ein gesetzlich anerkanntes Recht auf Verschwiegenheit, das bei sonstiger Nichtigkeit nicht durch Sicherstellung umgangen werden darf, so sind diese Unterlagen auf geeignete Art und Weise gegen unbefugte Einsichtnahme oder Veränderung zu sichern und bei Gericht zu hinterlegen. Auf Antrag des Betroffenen sind die Unterlagen jedoch bei der Staatsanwaltschaft zu hinterlegen, die sie vom Ermittlungsakt getrennt aufzubewahren hat. In beiden Fällen dürfen die Unterlagen von Staatsanwaltschaft oder Kriminalpolizei nicht eingesehen werden, solange nicht über die Einsicht nach den folgenden Absätzen entschieden worden ist.
+(2) Der Betroffene ist aufzufordern, binnen einer angemessenen, 14 Tage nicht unterschreitenden Frist jene Teile der Aufzeichnungen oder Datenträger konkret zu bezeichnen, deren Offenlegung eine Umgehung seiner Verschwiegenheit bedeuten würde; zu diesem Zweck ist er berechtigt, in die hinterlegten Unterlagen Einsicht zu nehmen. Unterlässt der Betroffene eine solche Bezeichnung, so sind die Unterlagen zum Akt zu nehmen und auszuwerten. Anderenfalls hat das Gericht, im Fall eines Antrags nach Abs. 1 vorletzter Satz jedoch die Staatsanwaltschaft die Unterlagen unter Beiziehung des Betroffenen sowie gegebenenfalls geeigneter Hilfskräfte oder eines Sachverständigen zu sichten und anzuordnen, ob und in welchem Umfang sie zum Akt genommen werden dürfen. Unterlagen, die nicht zum Akt genommen werden, sind dem Betroffenen auszufolgen. Aus deren Sichtung gewonnene Erkenntnisse dürfen bei sonstiger Nichtigkeit nicht für weitere Ermittlungen oder als Beweis verwendet werden.
+(3) Gegen die Anordnung der Staatsanwaltschaft kann der Betroffene Einspruch erheben, in welchem Fall die Unterlagen dem Gericht vorzulegen sind, das zu entscheiden hat, ob und in welchem Umfang sie zum Akt genommen werden dürfen; Abs. 2 letzter Satz gilt. Einer Beschwerde gegen den Beschluss des Gerichts kommt aufschiebende Wirkung zu.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40105989","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 113","id":"NOR40138165","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 § 113. (1) Die Sicherstellung endet,
 - 1. wenn die Kriminalpolizei sie aufhebt (Abs. 2),
 - 2. wenn die Staatsanwaltschaft die Aufhebung anordnet (Abs. 3),
 - 3. wenn das Gericht die Beschlagnahme anordnet.
-(2) Die Kriminalpolizei hat der Staatsanwaltschaft über jede Sicherstellung unverzüglich, längstens jedoch binnen 14 Tagen zu berichten (§ 100 Abs. 2 Z 2), soweit sie eine Sicherstellung nach § 110 Abs. 3 nicht zuvor wegen Fehlens oder Wegfalls der Voraussetzungen aufhebt. Dieser Bericht kann jedoch mit dem nächstfolgenden verbunden werden, wenn dadurch keine wesentlichen Interessen des Verfahrens oder von Personen beeinträchtigt werden und die sichergestellten Gegenstände geringwertig sind, sich in niemandes Verfügungsmacht befinden oder ihr Besitz allgemein verboten ist (§ 445a Abs. 1). Im Fall des § 110 Abs. 3 Z 5 hat die Kriminalpolizei nach den Bestimmungen der §§ 3, 4 und 6 des Produktpirateriegesetzes 2004, BGBl. I Nr. 56/2004, vorzugehen.
+(2) Die Kriminalpolizei hat der Staatsanwaltschaft über jede Sicherstellung unverzüglich, längstens jedoch binnen 14 Tagen zu berichten (§ 100 Abs. 2 Z 2), soweit sie eine Sicherstellung nach § 110 Abs. 3 nicht zuvor wegen Fehlens oder Wegfalls der Voraussetzungen aufhebt. Dieser Bericht kann jedoch mit dem nächstfolgenden verbunden werden, wenn dadurch keine wesentlichen Interessen des Verfahrens oder von Personen beeinträchtigt werden und die sichergestellten Gegenstände geringwertig sind, sich in niemandes Verfügungsmacht befinden oder ihr Besitz allgemein verboten ist (§ 445a Abs. 1). Im Fall des § 110 Abs. 3 Z 4 hat die Kriminalpolizei nach den Bestimmungen der §§ 3, 4 und 6 des Produktpirateriegesetzes 2004, BGBl. I Nr. 56/2004, vorzugehen.
 (3) Die Staatsanwaltschaft hat im Fall einer Sicherstellung nach § 109 Z 1 lit. b sogleich bei Gericht die Beschlagnahme zu beantragen oder, wenn deren Voraussetzungen nicht vorliegen oder weggefallen sind, die Aufhebung der Sicherstellung anzuordnen.
 (4) Im Fall einer Sicherstellung von Gegenständen (§ 109 Z 1 lit. a) findet eine Beschlagnahme auch auf Antrag nicht statt, wenn sich die Sicherstellung auf Gegenstände im Sinne des § 110 Abs. 3 Z 1 lit. a und d oder Z 2 bezieht oder der Sicherungszweck durch andere behördliche Maßnahmen erfüllt werden kann. In diesen Fällen hat die Staatsanwaltschaft die erforderlichen Verfügungen über die sichergestellten Gegenstände und ihre weitere Verwahrung zu treffen und gegebenenfalls die Sicherstellung aufzuheben.
 
@@ -1269,7 +1271,7 @@ erforderlich scheint.
 (3) Ein Ersatz für zu Gunsten des Bundes verwertete Vermögenswerte (§ 115a Abs. 1) ist nur in Geld zu leisten. Der Bund ist dabei wie ein redlicher Besitzer zu behandeln (§ 330 ABGB).
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40123714","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 116","id":"NOR40138544","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Auskunft über Bankkonten und Bankgeschäfte**
 § 116. (1) Auskunft über Bankkonten und Bankgeschäfte ist zulässig, wenn sie zur Aufklärung einer vorsätzlich begangenen Straftat oder eines Vergehens, das in die Zuständigkeit des Landesgerichts fällt (§ 31 Abs. 2 bis 4), erforderlich erscheint.
@@ -1286,7 +1288,7 @@ erforderlich scheint.
 - 5. im Fall einer Anordnung nach Abs. 2 Z 3 den von ihr umfassten Zeitraum.
 (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 38/2010)
 (5) Die Anordnung samt gerichtlicher Bewilligung ist dem Kredit- oder Finanzinstitut, dem Beschuldigten und den aus der Geschäftsverbindung verfügungsberechtigten Personen zuzustellen, sobald diese der Staatsanwaltschaft bekannt geworden sind. Die Zustellung an den Beschuldigten und an die Verfügungsberechtigten kann aufgeschoben werden, solange durch sie der Zweck der Ermittlungen gefährdet wäre. Hierüber ist das Kredit- oder Finanzinstitut zu informieren, das die Anordnung und alle mit ihr verbundenen Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten hat.
-(6) Kredit- oder Finanzinstitute und ihre Mitarbeiter sind verpflichtet, die Auskünfte zu erteilen sowie die Urkunden und Unterlagen einsehen zu lassen und herauszugeben. Dies hat auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu erfolgen, wenn zur Führung der Geschäftsverbindung automationsunterstützte Datenverarbeitung verwendet wird. Erklärt das Kredit- oder Finanzinstitut Beschwerde gegen die gerichtliche Bewilligung zu erheben und Auskünfte nicht zu erteilen oder Unterlagen nicht herauszugeben, so ist nach §§ 93 Abs. 2 und 112 mit der Maßgabe vorzugehen, dass die Unterlagen dem Oberlandesgericht vorzulegen sind. Eine Durchsuchung des Kredit- oder Finanzinstituts bedarf stets einer Anordnung der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung. §§ 110 Abs. 4 und 111 Abs. 3 sind anzuwenden.
+(6) Kredit- oder Finanzinstitute und ihre Mitarbeiter sind verpflichtet, die Auskünfte zu erteilen sowie die Urkunden und Unterlagen einsehen zu lassen und herauszugeben. Dies hat auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu erfolgen, wenn zur Führung der Geschäftsverbindung automationsunterstützte Datenverarbeitung verwendet wird. Einer Beschwerde gegen die gerichtliche Bewilligung kommt aufschiebende Wirkung zu; erklärt das Kredit- oder Finanzinstitut jedoch bestimmte Auskünfte nicht zu erteilen oder Unterlagen nicht herauszugeben, so ist nach §§ 93 Abs. 2 und 112 mit der Maßgabe vorzugehen, dass das Gericht (§ 31 Abs. 1 Z 3) nach § 112 Abs. 2 zu entscheiden hat, in welchem Ausmaß Auskünfte zu erteilen bzw. in welchem Umfang Unterlagen für weitere Ermittlungen zu verwenden sind. Eine Durchsuchung des Kredit- oder Finanzinstituts bedarf stets einer Anordnung der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung. §§ 110 Abs. 4 und 111 Abs. 3 sind anzuwenden.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40050576","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -1929,7 +1931,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (5) Nach Einbringen der Anklage ist die Wirksamkeit eines Beschlusses auf Verhängung oder Fortsetzung der Untersuchungshaft durch die Haftfrist nicht mehr begrenzt; Haftverhandlungen finden nach diesem Zeitpunkt nur statt, wenn der Beschuldigte seine Enthaftung beantragt und darüber nicht ohne Verzug in einer Hauptverhandlung entschieden werden kann.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40124603","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 176","id":"NOR40138166","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Haftverhandlung**
 § 176. (1) Eine Haftverhandlung hat das Gericht von Amts wegen anzuberaumen:
@@ -1937,7 +1939,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 - 2. ohne Verzug, wenn der Beschuldigte seine Freilassung beantragt und sich die Staatsanwaltschaft dagegen ausspricht oder die Anordnung des Hausarrests (§ 173a) beantragt wird,
 - 3. sofern das Gericht Bedenken gegen die Fortsetzung der Untersuchungshaft hegt.
 (2) Die Haftverhandlung leitet das Gericht; sie ist nicht öffentlich. Die Staatsanwaltschaft, der Beschuldigte, sein gesetzlicher Vertreter, sein Verteidiger, die Kriminalpolizei, soweit sie darum ersucht hat, und der Bewährungshelfer sind vom Termin zu verständigen.
-(3) Der Beschuldigte ist zur Verhandlung vorzuführen, es sei denn, dass dies wegen Krankheit nicht möglich ist. Er muss durch einen Verteidiger vertreten sein. Anstelle der Vorführung kann bei Beschuldigten, die nicht in der Justizanstalt des zuständigen Gerichts angehalten werden (§ 183), gemäß § 153 Abs. 4 vorgegangen werden.
+(3) Der Beschuldigte ist zur Verhandlung vorzuführen, es sei denn, dass dies wegen Krankheit nicht möglich ist. Er muss durch einen Verteidiger vertreten sein. Anstelle der Vorführung kann bei Beschuldigten, die in einer Außenstelle der Justizanstalt des zuständigen Gerichts oder in einer anderen als der Justizanstalt des zuständigen Gerichts (§ 183) angehalten werden, gemäß § 153 Abs. 4 vorgegangen werden.
 (4) Zunächst trägt die Staatsanwaltschaft ihren Antrag auf Fortsetzung der Untersuchungshaft vor und begründet ihn. Der Beschuldigte, sein gesetzlicher Vertreter und sein Verteidiger haben das Recht zu erwidern. Der Bewährungshelfer kann sich zur Haftfrage äußern. Staatsanwaltschaft und Beschuldigter können ergänzende Feststellungen aus dem Akt begehren. Das Gericht kann von Amts wegen oder auf Anregung Zeugen vernehmen oder andere Beweise aufnehmen, soweit dies für die Beurteilung der Haftfrage erforderlich ist. Dem Beschuldigten oder seinem Verteidiger gebührt das Recht der letzten Äußerung. Sodann entscheidet das Gericht über die Aufhebung oder Fortsetzung der Untersuchungshaft. § 174 Abs. 3 Z 1 bis 5 und 8 gilt sinngemäß.
 (5) Eine Beschwerde gegen einen Beschluss nach Abs. 4 ist binnen drei Tagen nach Verkündung des Beschlusses einzubringen; § 174 Abs. 4 zweiter Satz ist anzuwenden.
 
@@ -2056,11 +2058,11 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Für die Überwachung des mündlichen und schriftlichen Verkehrs des angehaltenen Beschuldigten mit seinem Verteidiger gilt § 59 Abs. 2.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40050648","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 189","id":"NOR40138167","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Zuständigkeit für Entscheidungen**
 § 189. (1) Die Entscheidung darüber, mit welchen Personen angehaltene Beschuldigte schriftlich verkehren und welche Besuche sie empfangen dürfen, die Überwachung ihres Briefverkehrs und ihrer Besuche sowie alle übrigen Anordnungen und Entscheidungen, die sich auf den Verkehr der angehaltenen Beschuldigten mit der Außenwelt (§§ 86 bis 100 des Strafvollzugsgesetzes) beziehen, stehen, mit Ausnahme der Überwachung der Paketsendungen, im Ermittlungsverfahren der Staatsanwaltschaft, im Hauptverfahren dem Gericht zu. Von der Überwachung des Brief- und Telefonverkehrs darf nur insoweit abgesehen werden, als davon keine Beeinträchtigung des Haftzweckes zu befürchten ist.
-(2) Die Entscheidungen nach § 16 Abs. 2 Z 2, 4 und 5 des Strafvollzugsgesetzes stehen dem für die Entscheidung über die Verhängung und Fortsetzung der Untersuchungshaft zuständigen Gericht zu.
+(2) Die Entscheidungen nach § 16 Abs. 2 Z 4 und 5 des Strafvollzugsgesetzes stehen dem für die Entscheidung über die Verhängung und Fortsetzung der Untersuchungshaft zuständigen Gericht zu.
 (3) Im Übrigen stehen alle Anordnungen und Entscheidungen hinsichtlich der Anhaltung in Untersuchungshaft dem Anstaltsleiter oder dem von diesem dazu bestellten Vollzugsbediensteten zu. Vor jeder Entscheidung nach den §§ 185 Abs. 2, 186 Abs. 2 und 187 Abs. 1 ist im Ermittlungsverfahren die Staatsanwaltschaft, nach Einbringung der Anklage das Gericht zu hören. Ordnungswidrigkeiten, die von angehaltenen Beschuldigten begangen wurden, sind der Staatsanwaltschaft und dem Gericht mitzuteilen. Das gleiche gilt von Vorfällen, von denen eine Beeinträchtigung der Haftzwecke zu befürchten ist.
 
 ## § 190
@@ -2104,15 +2106,15 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (3) Die Fortführung eines nach § 192 beendeten Ermittlungsverfahrens kann die Staatsanwaltschaft anordnen, wenn sie sich die spätere Verfolgung vorbehalten hat (§ 192 Abs. 2) oder die Voraussetzungen des Abs. 2 Z 2 vorliegen.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40123718","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 194","id":"NOR40138168","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Verständigungen**
 § 194. (1) Von der Einstellung und der Fortführung des Verfahrens hat die Staatsanwaltschaft neben dem Beschuldigten und der Kriminalpolizei alle Personen zu verständigen, die zur Einbringung eines Antrags auf Fortführung berechtigt sind (§ 195 Abs. 1). Das Gericht ist zu verständigen, wenn es mit dem Verfahren befasst war; ein Zustellnachweis ist in keinem Fall erforderlich.
 (2) In einer Verständigung von der Einstellung des Ermittlungsverfahrens ist anzuführen, aus welchem Grund (§§ 190 bis 192) das Verfahren eingestellt wurde; gegebenenfalls ist der Vorbehalt späterer Verfolgung (§ 192 Abs. 2) aufzunehmen. Überdies sind Personen, die zur Einbringung eines Antrags auf Fortführung berechtigt sind (§ 195 Abs. 1), über die Möglichkeit der Einbringung eines Antrags auf Fortführung und seine Voraussetzungen sowie darüber zu informieren, dass sie binnen 14 Tagen eine Begründung verlangen können, in welcher die Tatsachen und Erwägungen, die der Einstellung zu Grunde gelegt wurden, in gedrängter Darstellung anzuführen sind.
 (3) Von der Einstellung eines Ermittlungsverfahrens,
-- 1. das von der WKStA geführt wurde und an dem wegen der Bedeutung der Straftat oder der Person des Beschuldigten ein besonderes öffentliches Interesse besteht, oder in dem noch nicht hinreichend geklärte Rechtsfragen von grundsätzlicher Bedeutung beurteilt wurden, oder
-- 2. das sonst wegen einer Straftat geführt wurde, für das im Hauptverfahren das Landesgericht zuständig wäre und in dem kein Opfer im Sinne des § 65 Z 1 ermittelt werden konnte,
-ist überdies der Rechtsschutzbeauftragte unter Anführung des Grundes der Einstellung (§§ 190 bis 192) zu verständigen. Auf sein Verlangen ist ihm der Ermittlungsakt zu übersenden, in welchem Fall die Frist zur Einbringung eines Antrags auf Fortführung (§ 195 Abs. 2) mit dem Einlangen des Aktes in Lauf gesetzt wird. Die Staatsanwaltschaft hat dem Rechtsschutzbeauftragten auf sein innerhalb der erwähnten Frist gestelltes Verlangen für die Einbringung eines Antrags auf Fortführung eine angemessene, sechs Monate nicht übersteigende Frist zu setzen.
+- 1. das von der WKStA gemäß den Bestimmungen der §§ 20a oder 20b oder von einer anderen Staatsanwaltschaft wegen der in diesen Bestimmungen angeführten Vergehen oder Verbrechen geführt wurde und an dem wegen der Bedeutung der Straftat oder der Person des Beschuldigten ein besonderes öffentliches Interesse besteht, oder in dem noch nicht hinreichend geklärte Rechtsfragen von grundsätzlicher Bedeutung beurteilt wurden, oder
+- 2. das sonst wegen einer Straftat geführt wurde, für das im Hauptverfahren das Landesgericht als Geschworenen- oder Schöffengericht zuständig wäre und an dem kein Opfer im Sinne des § 65 Z 1 beteiligt war,
+ist überdies der Rechtsschutzbeauftragte unter Anführung des Grundes der Einstellung (§§ 190 bis 192) samt einer Begründung nach Abs. 2 zu verständigen. Auf sein Verlangen ist ihm der Ermittlungsakt zu übersenden, in welchem Fall die Frist zur Einbringung eines Antrags auf Fortführung (§ 195 Abs. 2) mit dem Einlangen des Aktes auf sechs Monate verlängert wird.
 
 ## § 195
 <!-- {"label":"§ 195","id":"NOR40123719","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
@@ -2127,11 +2129,11 @@ ist überdies der Rechtsschutzbeauftragte unter Anführung des Grundes der Einst
 (3) Erachtet die Staatsanwaltschaft den Antrag für berechtigt, so hat sie das Verfahren unabhängig von den Voraussetzungen des § 193 Abs. 2 Z 1 oder 2 fortzuführen. Andernfalls hat sie ihn mit dem Akt und einer Stellungnahme dem Gericht zu übermitteln.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40124605","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 196","id":"NOR40138169","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
-§ 196. (1) Das Gericht entscheidet in nichtöffentlicher Sitzung. Zuvor hat es dem Beschuldigten und dem Antragsteller Gelegenheit zur Äußerung zur Stellungnahme der Staatsanwaltschaft binnen angemessener Frist einzuräumen, wobei der Antragsteller gegebenenfalls auf die Pflicht zur bestimmten Bezeichnung der geltend gemachten Fortführungsgründe hinzuweisen ist. Vor seiner Entscheidung kann es auch die Kriminalpolizei mit Ermittlungen beauftragen oder von der Staatsanwaltschaft tatsächliche Aufklärungen über die behaupteten Rechtsverletzungen oder Verfahrensmängel verlangen. Gegebenenfalls kann es nach § 107 Abs. 2 vorgehen.
+§ 196. (1) Das Gericht entscheidet in nichtöffentlicher Sitzung, gegen seine Entscheidung steht ein Rechtsmittel nicht zu. Zuvor hat es dem Beschuldigten und dem Antragsteller Gelegenheit zur Äußerung zur Stellungnahme der Staatsanwaltschaft binnen angemessener Frist einzuräumen, wobei der Antragsteller gegebenenfalls auf die Pflicht zur bestimmten Bezeichnung der geltend gemachten Fortführungsgründe hinzuweisen ist. Vor seiner Entscheidung kann es auch die Kriminalpolizei mit Ermittlungen beauftragen oder von der Staatsanwaltschaft tatsächliche Aufklärungen über die behaupteten Rechtsverletzungen oder Verfahrensmängel verlangen. Gegebenenfalls kann es nach § 107 Abs. 2 vorgehen.
 (2) Anträge, die verspätet oder von einer nicht berechtigten Person eingebracht wurden, bereits rechtskräftig erledigt sind oder den Voraussetzungen des § 195 nicht entsprechen, hat das Gericht als unzulässig zurückzuweisen und im Übrigen in der Sache zu entscheiden. Wird ein Antrag zurück- oder abgewiesen, so ist die Zahlung eines Pauschalkostenbeitrags von 90 Euro aufzutragen. Haben mehrere Opfer wegen derselben Handlung erfolglos eine Fortführung beantragt, so haften sie für den Pauschalkostenbeitrag zur ungeteilten Hand; dem Rechtsschutzbeauftragten ist in keinem Fall ein Pauschalkostenbeitrag aufzuerlegen. § 391 gilt sinngemäß.
-(3) Gibt das Gericht dem Antrag statt, so hat die Staatsanwaltschaft das Verfahren fortzuführen. Gegen seine Entscheidung steht ein Rechtsmittel nicht zu.
+(3) Gibt das Gericht dem Antrag statt, so hat die Staatsanwaltschaft das Verfahren fortzuführen.
 
 ## § 197
 <!-- {"label":"§ 197","id":"NOR40105156","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
@@ -2204,11 +2206,11 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 (4) Nach Ablauf der Probezeit und Erfüllung allfälliger Pflichten hat die Staatsanwaltschaft von der Verfolgung endgültig zurückzutreten, sofern das Verfahren nicht gemäß § 205 nachträglich fortzusetzen ist.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40092947","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 204","id":"NOR40138170","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Tatausgleich**
 § 204. (1) Unter den Voraussetzungen des § 198 kann die Staatsanwaltschaft von der Verfolgung einer Straftat zurücktreten, wenn durch die Tat Rechtsgüter einer Person unmittelbar beeinträchtigt sein könnten und der Beschuldigte bereit ist, für die Tat einzustehen und sich mit deren Ursachen auseinander zu setzen, wenn er allfällige Folgen der Tat auf eine den Umständen nach geeignete Weise ausgleicht, insbesondere dadurch, dass er aus der Tat entstandenen Schaden gutmacht oder sonst zum Ausgleich der Folgen der Tat beiträgt, und wenn er erforderlichenfalls Verpflichtungen eingeht, die seine Bereitschaft bekunden, Verhaltensweisen, die zur Tat geführt haben, künftig zu unterlassen.
-(2) Das Opfer ist in Bemühungen um einen Tatausgleich einzubeziehen, soweit er dazu bereit ist. Das Zustandekommen eines Ausgleichs ist von seiner Zustimmung abhängig, es sei denn, dass es diese aus Gründen nicht erteilt, die im Strafverfahren nicht berücksichtigungswürdig sind. Seine berechtigten Interessen sind jedenfalls zu berücksichtigen (§ 206).
+(2) Das Opfer ist in Bemühungen um einen Tatausgleich einzubeziehen, soweit es dazu bereit ist. Das Zustandekommen eines Ausgleichs ist von seiner Zustimmung abhängig, es sei denn, dass es diese aus Gründen nicht erteilt, die im Strafverfahren nicht berücksichtigungswürdig sind. Seine berechtigten Interessen sind jedenfalls zu berücksichtigen (§ 206).
 (3) Die Staatsanwaltschaft kann einen Konfliktregler ersuchen, das Opfer und den Beschuldigten über die Möglichkeit eines Tatausgleichs sowie im Sinne der §§ 206 und 207 zu informieren und bei ihren Bemühungen um einen solchen Ausgleich anzuleiten und zu unterstützen (§ 29a des Bewährungshilfegesetzes).
 (4) Der Konfliktregler hat der Staatsanwaltschaft über Ausgleichsvereinbarungen zu berichten und deren Erfüllung zu überprüfen. Einen abschließenden Bericht hat er zu erstatten, wenn der Beschuldigte seinen Verpflichtungen zumindest soweit nachgekommen ist, dass unter Berücksichtigung seines übrigen Verhaltens angenommen werden kann, er werde die Vereinbarungen weiter einhalten, oder wenn nicht mehr zu erwarten ist, dass ein Ausgleich zustande kommt.
 
@@ -3423,10 +3425,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 - 3. sich als ein Verbrechen darstellt, während der Angeklagte nur wegen eines mit nicht mehr als einjähriger Freiheitsstrafe bedrohten Vergehens verurteilt wurde.
 
 ## § 357
-<!-- {"label":"§ 357","id":"NOR40106015","since":"2009-06-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 357","id":"NOR40138171","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 § 357. (1) Der Antrag auf Wiederaufnahme des Strafverfahrens ist im Fall einer gerichtlichen Einstellung im Ermittlungsverfahren bei dem Landesgericht einzubringen, das die Einstellung beschlossen hat, im Falle eines nicht bloß vorläufigen Rücktritts der Staatsanwaltschaft von der Verfolgung nach den im 11. Hauptstück enthaltenen Bestimmungen bei dem Landesgericht, das im Ermittlungsverfahren zuständig gewesen wäre, in den übrigen Fällen jedoch bei dem Landesgericht, das für das Hauptverfahren zuständig war.
-(2) Das Landesgericht (§ 31 Abs. 5 Z 2) hat den Antrag dem Gegner des Antragstellers mit der Belehrung zuzustellen, dass er seine Gegenäußerung binnen 14 Tagen überreichen könne. Das Landesgericht kann Ermittlungen durch die Kriminalpolizei anordnen oder Beweise selbst aufnehmen, wenn dies erforderlich ist, um die Gefahr abzuwenden, dass ein Beweismittel für eine erhebliche Tatsache verloren geht. Zum Ergebnis dieser Ermittlungen oder Beweisaufnahmen hat es Antragsteller und Antragsgegner Gelegenheit zur Äußerung binnen 14 Tagen einzuräumen. Sodann entscheidet das Landesgericht grundsätzlich nach nichtöffentlicher Sitzung mit Beschluss. Sofern sich jedoch die Tatsachen, durch die der Antrag begründet wird, und ihre Eignung, eine Änderung der rechtskräftigen Entscheidung im Sinne der vorstehenden Bestimmungen herbeizuführen, nur durch eine unmittelbare Beweisaufnahme klären lassen, kann das Gericht von Amts wegen oder auf Antrag eine mündliche Verhandlung anberaumen und in dieser über die Wiederaufnahme entscheiden. Die Verhandlung ist nicht öffentlich, doch hat das Gericht Antragsteller und Antragsgegner Gelegenheit zur Teilnahme und Stellungnahme zu geben.
+(2) Das Landesgericht (§ 31 Abs. 6 Z 2) hat den Antrag dem Gegner des Antragstellers mit der Belehrung zuzustellen, dass er seine Gegenäußerung binnen 14 Tagen überreichen könne. Das Landesgericht kann Ermittlungen durch die Kriminalpolizei anordnen oder Beweise selbst aufnehmen, wenn dies erforderlich ist, um die Gefahr abzuwenden, dass ein Beweismittel für eine erhebliche Tatsache verloren geht. Zum Ergebnis dieser Ermittlungen oder Beweisaufnahmen hat es Antragsteller und Antragsgegner Gelegenheit zur Äußerung binnen 14 Tagen einzuräumen. Sodann entscheidet das Landesgericht grundsätzlich nach nichtöffentlicher Sitzung mit Beschluss. Sofern sich jedoch die Tatsachen, durch die der Antrag begründet wird, und ihre Eignung, eine Änderung der rechtskräftigen Entscheidung im Sinne der vorstehenden Bestimmungen herbeizuführen, nur durch eine unmittelbare Beweisaufnahme klären lassen, kann das Gericht von Amts wegen oder auf Antrag eine mündliche Verhandlung anberaumen und in dieser über die Wiederaufnahme entscheiden. Die Verhandlung ist nicht öffentlich, doch hat das Gericht Antragsteller und Antragsgegner Gelegenheit zur Teilnahme und Stellungnahme zu geben.
 (3) Der Antrag eines Verurteilten auf Wiederaufnahme des Verfahrens hemmt den Vollzug der Strafe nicht, es sei denn, dass das Gericht nach Anhörung der Staatsanwaltschaft oder des Privatanklägers die Hemmung des Strafvollzuges nach den Umständen des Falles für angemessen erachtet und mit Beschluss die Hemmung ausspricht.
 
 ## § 358
@@ -4174,9 +4176,9 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 479. Gegen die Urteile der Landesgerichte über eine gemäß den §§ 463, 464 und 478 an sie gelangte Berufung ist ein weiteres Rechtsmittel nicht zulässig.
 
 ## § 480
-<!-- {"label":"§ 480","id":"NOR40093582","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 480","id":"NOR40138172","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
-§ 480. Für die Wiederaufnahme und die Erneuerung des Strafverfahrens sowie für die Wiedereinsetzung in den vorigen Stand gelten die im 16. Hauptstück enthaltenen Bestimmungen. In den Fällen der §§ 353 bis 356 entscheidet das Bezirksgericht über die Bewilligung der Wiederaufnahme.
+§ 480. Für die Wiederaufnahme und die Erneuerung des Strafverfahrens sowie für die Wiedereinsetzung in den vorigen Stand gelten die im 16. Hauptstück enthaltenen Bestimmungen. In den Fällen der §§ 352 bis 356 entscheidet das Bezirksgericht über die Bewilligung der Wiederaufnahme.
 
 ## § 483
 <!-- {"label":"§ 483","id":"NOR40093583","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -4217,9 +4219,9 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (3) Von der Verhandlung und Entscheidung über eine Berufung sind auch Mitglieder des Oberlandesgerichts ausgeschlossen, die im vorangegangenen Verfahren an der Entscheidung über eine Beschwerde gegen die vom Landesgericht als Einzelrichter beschlossene Zurückweisung oder Einstellung (§ 485) beteiligt waren.
 
 ## § 490
-<!-- {"label":"§ 490","id":"NOR40093588","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 490","id":"NOR40138173","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
-§ 490. Für die Wiederaufnahme und die Erneuerung des Strafverfahrens sowie für die Wiedereinsetzung in den vorigen Stand gelten die im 16. Hauptstück enthaltenen Bestimmungen. In den Fällen der §§ 353 bis 356 entscheidet das Landesgericht als Einzelrichter über die Bewilligung der Wiederaufnahme.
+§ 490. Für die Wiederaufnahme und die Erneuerung des Strafverfahrens sowie für die Wiedereinsetzung in den vorigen Stand gelten die im 16. Hauptstück enthaltenen Bestimmungen. In den Fällen der §§ 352 bis 356 entscheidet das Landesgericht als Einzelrichter über die Bewilligung der Wiederaufnahme.
 
 ## § 491a
 <!-- {"label":"§ 491a","id":"NOR12030825","since":"1975-12-31"} -->
