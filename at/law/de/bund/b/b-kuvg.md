@@ -1466,7 +1466,7 @@ ihrer Versehrtenrente oder der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten nach diesem Bundesgesetz entsprechend anzuwenden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40021343","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 105","id":"NOR40146683","since":"2012-06-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Kinderzuschuß**
 § 105. (1) Schwerversehrten wird für jedes Kind bis zum vollendeten 18. Lebensjahr ein Kinderzuschuß im Ausmaß von 10 v. H. der Versehrtenrente gewährt. Für die Dauer eines Anspruches auf Kinderzuschuß für ein im Abs. 2 zweiter Satz bezeichnetes Kind gebührt für dieses Kind, wenn es gleichzeitig als Kind im Sinne des Abs. 2 erster Satz gilt, aus diesen Gründen kein weiterer Kinderzuschuß. Der sich aus der Summe von Versehrtenrente und Zusatzrente (§ 104) ergebende Betrag des Kinderzuschusses darf den Betrag von 76,31 € nicht übersteigen. Die Rente und die Kinderzuschüsse dürfen zusammen die Bemessungsgrundlage nicht übersteigen.
@@ -1477,9 +1477,12 @@ ihrer Versehrtenrente oder der Summe ihrer Versehrtenrenten.
 - 4. die Stiefkinder;
 - 5. die Enkel.
 Die in Z 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 141 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts- (Pflegschafts-)gerichtes in Pflege eines Dritten befindet.
-(3) Der Kinderzuschuß ist auch nach Vollendung des 18. Lebensjahres, jedoch nur auf besonderen Antrag zu gewähren oder weiterzugewähren, wenn und solange das Kind
-- 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, betreiben;
-- 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
+(3) Der Kinderzuschuss ist auch nach Vollendung des 18. Lebensjahres, jedoch nur auf besonderen Antrag zu gewähren oder weiterzugewähren, wenn und solange das Kind
+- 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
+  - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
+  - b) zwar keine Familienbeihilfe bezogen wird, sie jedoch ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 betreiben;
+- 2. als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland nach dem Freiwilligengesetz, BGBl. I Nr. 17/2012, tätig ist, längstens bis zur Vollendung des 27. Lebensjahres;
+- 3. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z 1 oder des in Z 2 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12095592","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
