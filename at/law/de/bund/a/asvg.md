@@ -4350,7 +4350,8 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, verlängert sich nur dann, wenn für sie
   - a) entweder Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 bezogen wird oder
   - b) zwar keine Familienbeihilfe bezogen wird, sie jedoch ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992 betreiben;
-- 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
+- 2. als Teilnehmer/in des Freiwilligen Sozialjahres, des Freiwilligen Umweltschutzjahres, des Gedenkdienstes oder des Friedens- und Sozialdienstes im Ausland tätig ist, längstens bis zur Vollendung des 27. Lebensjahres;
+- 3. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z 1 oder des in Z 2 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 253
 <!-- {"label":"§ 253","id":"NOR40043193","since":"2004-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -4870,7 +4871,9 @@ zu überweisen. Die Zahlung hat bis zum 10. Jänner des jeweiligen Jahres zu erf
 - m) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen;
 - n) das Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz;
 - o) Versehrtengeld nach § 149g Abs. 3 BSVG;
-- p) Zins- und Kapitalerträge nach Abzug der Kapitalertragsteuer (§ 95 EStG 1988), wenn diese den Betrag von 52,00 € jährlich nicht übersteigen; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag, gerundet auf volle Euro.
+- p) Zins- und Kapitalerträge nach Abzug der Kapitalertragsteuer (§ 95 EStG 1988), wenn diese den Betrag von 52,00 € jährlich nicht übersteigen; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2010, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag, gerundet auf volle Euro;
+(Anm.: lit. q wurde nicht vergeben)
+- r) das Taschengeld nach § 8 Abs. 4 Z 6 des Freiwilligengesetzes.
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf Cent, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (Anm.: Abs. 6 aufgehoben durch Art. IV Z 28 lit. d, BGBl. Nr. 704/1976)
 (7) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
