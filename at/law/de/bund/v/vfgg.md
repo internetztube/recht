@@ -835,7 +835,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Entscheidungen und Verfügunge
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40124392","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 94","id":"NOR40139462","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -867,6 +867,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Entscheidungen und Verfügunge
 (22) § 1 Abs. 2 bis 4, § 2 Abs. 1 letzter Satz, § 7 Abs. 2 lit. b, § 8 Abs. 2, § 13a Abs. 2, § 17a Z 1 und 4, § 19 Abs. 3 Z 1, § 19a samt Überschrift, § 28 Abs. 1 erster Satz und Abs. 2, § 33, § 34, § 36c Abs. 1, § 42 Abs. 1, § 43 Abs. 1, § 46 Abs. 1, § 47 Abs. 1, § 50 Abs. 1, § 56 Abs. 3, § 68 Abs. 1 letzter Satz, § 72 Abs. 3, § 74 Abs. 3 und Abs. 5 erster Satz, § 75 Abs. 1, § 80 Abs. 2 und 3, die Überschrift zu Abschnitt K, § 82 Abs. 1a, Abs. 2 Z 2 und Abs. 3, § 83 Abs. 1, § 84, § 85 Abs. 2 bis 4, § 86a, § 88a, die Überschrift zu Abschnitt L, § 93 Z 1 und § 94a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft; gleichzeitig tritt § 11 außer Kraft.
 (23) § 15 Abs. 1, § 22, § 36 und die Überschrift zu Abschnitt A des 2. Hauptstückes in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2010 treten mit 1. Jänner 2011 in Kraft.
 (24) § 17a Z 4 und 5 in der Fassung des Art. 1 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(25) § 1 Abs. 3, § 12 Abs. 4 letzter Satz, § 19a Abs. 1 erster Satz, § 66 Einleitung und § 86a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft; gleichzeitig treten die Überschriften zu § 19a und § 94a außer Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40095775","since":"2008-07-01"} -->

@@ -623,7 +623,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
   - d) entgegen § 23 Abs. 1 und 2 Erhebungen, Kontrollen oder Probenahmen nicht ermöglicht oder behindert oder Auskünfte nicht erteilt oder verlangte Unterlagen nicht zur Verfügung stellt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40134768","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
+<!-- {"label":"§ 46","id":"NOR40139435","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Inkrafttreten, Außerkraftreten, Übergangsbestimmungen**
 § 46. (1) Dieses Bundesgesetz tritt, sofern im folgenden nichts anderes bestimmt wird, am 1. Juli 1994 in Kraft.
@@ -669,6 +669,7 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 - 6. Auf Vorhaben des Anhanges 1, die nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 87/2009 nicht mehr unter den Anwendungsbereich dieses Bundesgesetzes fallen und für die zum Zeitpunkt des Inkrafttretens dieser Novelle bereits ein Genehmigungsverfahren nach diesem Bundesgesetz anhängig ist, ist dieses Bundesgesetz in seiner novellierten Fassung weiterhin anzuwenden.
 - 7. Auf Vorhaben, auf die gemäß Abs. 18 Z 5 und Abs. 19 der dritte Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2004 nicht anzuwenden ist, findet auch das Bundesgesetz BGBl. I Nr. 87/2009 keine Anwendung.
 (21) § 1 Abs. 2 sowie Anhang 1 Z 4 lit. b und c, Z 13 lit. b bis d samt Schlusssatz, Z 29a und Z 89 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2011 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
+(22) (Verfassungsbestimmung) § 40a in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 tritt mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. § 19 Abs. 7 letzter Satz sowie der Ausdruck „(Verfassungsbestimmung)“ und die Wortfolge „mit 1. Jänner 2014“ in § 40a treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40058763","since":"2005-01-01","amended_by":"BGBl. I Nr. 153/2004"} -->

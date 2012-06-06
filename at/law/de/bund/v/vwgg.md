@@ -730,7 +730,7 @@ fassen.
 § 80. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 24 Abs. 3 der Bundesminister für Finanzen, im übrigen, soweit die §§ 24 Abs. 4, 49 und 54 bis 56 nicht anderes bestimmen, die Bundesregierung betraut.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40124394","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 81","id":"NOR40139456","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Inkrafttreten**
 § 81. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
@@ -746,6 +746,7 @@ fassen.
 Durch die aufgehobenen Bundesgesetze geänderte gesetzliche Bestimmungen bleiben unberührt; durch diese aufgehobene gesetzliche Bestimmungen treten nicht wieder in Kraft.
 (8) § 1 Abs. 2 bis 4, § 11 Abs. 2, § 21 Abs. 1, § 22 zweiter Satz, § 23 Abs. 1 zweiter Satz, Abs. 4 und Abs. 5, § 24 Abs. 2 erster Satz, Abs. 2a und Abs. 3 Z 2 und 5, § 25 Abs. 1, § 27, § 28 Abs. 1 Z 2, Abs. 3 und 5, § 31 Abs. 1 Z 1, § 33 Abs. 2, § 34 Abs. 2 und 4, § 36 Abs. 2 zweiter Satz, Abs. 5, Abs. 6 und Abs. 7 letzter Satz, § 38 Abs. 2, § 38a Abs. 3 Z 1 lit. c, § 42 Abs. 4 erster Satz, § 43 Abs. 3, § 47 Abs. 2 Z 1 und Abs. 5, § 48 Abs. 1, Abs. 2 Z 1 und Abs. 3, § 49 Abs. 1, 2, 4 und 5, § 50, § 52 Abs. 2 dritter Satz, § 53 Abs. 2, § 54 Abs. 2 und 3, die §§ 55 bis 57, § 59 Abs. 2 Z 4 und Abs. 3 dritter Satz, § 61 Abs. 2, § 62 Abs. 2, die Überschrift zum 2. Unterabschnitt des II. Abschnittes, § 64, § 65 Abs. 1 und 3, § 70 samt Überschrift, der dritte Unterabschnitt des II. Abschnittes, der bisherige § 71 (§ 79 samt Überschrift neu) und die Paragraphenbezeichnungen der bisherigen §§ 72 bis 74 (§§ 80 bis 82 neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft; gleichzeitig treten § 31 Abs. 1 Z 2, § 36 Abs. 4 und § 60 außer Kraft.
 (9) § 24 Abs. 3 Z 5 und 6 in der Fassung des Art. 2 des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
+(10) § 14 Abs. 4, § 15 Abs. 3, § 24 Abs. 1, § 25 Abs. 2, § 27 Abs. 2 erster Satz, § 33a, § 37 Abs. 1, § 38a Abs. 2, die Überschrift zu § 38b, § 38b Abs. 1 erster Satz, § 41 Abs. 2, § 42 Abs. 1 und 3a, § 43 Abs. 7, § 45 Abs. 4, § 47 Abs. 1 und Abs. 2 Z 1, § 53 Abs. 2 erster Satz, § 54 Abs. 3 zweiter Satz, § 55 Abs. 2 Z 2, § 62 Abs. 2, § 76 Abs. 3 und 5 und § 80 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40095718","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
