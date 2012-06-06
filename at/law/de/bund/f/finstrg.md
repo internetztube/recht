@@ -2272,7 +2272,7 @@ ARTIKEL III.
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40123268","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40139654","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2291,6 +2291,7 @@ ARTIKEL III.
 (1n) § 58 Abs. 1 lit. e in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2010 tritt mit 1. Juli 2010 in Kraft.
 (1o) § 2 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 54/2010, tritt mit 1. Jänner 2011 in Kraft.
 (1p) Die Änderungen im Finanzstrafgesetz in der Fassung des Bundesgesetzes, BGBl. I Nr. 104/2010, treten mit 1. Jänner 2011 in Kraft. Dabei gilt: Die §§ 38, 39, 40 und 44 in der vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2010 geltenden Fassung sind auf vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2010 begangene Finanzvergehen weiterhin anzuwenden. Die Änderungen der Zuständigkeitsgrenzen der §§ 53 und 58 sind auf Verfahren, die bei Inkrafttreten des Bundesgesetzes BGBl. I Nr. 104/2010 bei den Staatsanwaltschaften, Gerichten und Spruchsenaten bereits anhängig sind, nicht anzuwenden. Auf zum 1. Jänner 2011 anhängige Rechtsmittel gegen Bescheide über die Einleitung eines Finanzstrafverfahrens ist § 83 Abs. 2 in der Fassung dieses Bundesgesetzes nicht anzuwenden.
+(1q) (Verfassungsbestimmung) § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 tritt mit 1. Jänner 2014 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (Anm.: Abs. 4 wurde durch Art. 2 § 2 Abs. 2 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
