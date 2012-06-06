@@ -38,7 +38,7 @@ language_status: "official"
 - 7. von Kundmachungen über das Inkrafttreten oder das Außerkrafttreten eines Bundesgesetzes oder einer in § 5 Abs. 1 Z 1 oder Z 5 genannten Rechtsvorschrift, soweit an deren Inkrafttreten oder Außerkrafttreten in den im Bundesgesetzblatt I zu verlautbarenden Rechtsvorschriften Rechtsfolgen geknüpft sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40135073","since":"2012-02-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40140122","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Bundesgesetzblatt II**
 § 4. (1) Das Bundesgesetzblatt II (BGBl. II) ist bestimmt zur Verlautbarung
@@ -48,37 +48,43 @@ language_status: "official"
 - 4. der Kundmachungen der Bundesregierung oder der zuständigen Bundesminister über die Aufhebung einer Verordnung durch den Verfassungsgerichtshof und über den Ausspruch des Verfassungsgerichtshofes, dass eine Verordnung gesetzwidrig war, einschließlich der sonstigen Aussprüche im Erkenntnis des Verfassungsgerichtshofes (Art. 139 Abs. 5 und 6 B-VG; §§ 60 Abs. 2 und 61 VfGG);
 - 5. der Geschäftsordnung des Verwaltungsgerichtshofes (Art. 136 B-VG; § 19 VwGG) und der Geschäftsordnung des Verfassungsgerichtshofes (Art. 148 B-VG; § 14 VfGG);
 - 6. der Geschäftsordnung und der Geschäftsverteilung der Volksanwaltschaft (Art. 148h Abs. 3 B-VG; § 4 VolksanwG);
+- 6a. der Geschäftsordnung des ständigen gemeinsamen Ausschusses gemäß § 9 Abs. 5 F-VG 1948;
 - 7. der Vereinbarungen zwischen dem Bund und den Ländern oder zwischen dem Bund und einzelnen Ländern (Art. 15a Abs. 1 B-VG), soweit sie nicht unter § 3 Z 6 fallen;
 - 8. von Kundmachungen über das Inkrafttreten oder das Außerkrafttreten einer in § 5 Abs. 1 Z 1 oder Z 5 genannten Rechtsvorschrift, soweit an deren Inkrafttreten oder Außerkrafttreten in den im Bundesgesetzblatt II zu verlautbarenden Rechtsvorschriften Rechtsfolgen geknüpft sind.
 (2) Sonstige Kundmachungen der Bundesregierung oder der Bundesminister, des Präsidenten des Nationalrates, des Präsidenten des Rechnungshofes, des Präsidenten des Verwaltungsgerichtshofes, des Präsidenten des Verfassungsgerichtshofes und des Vorsitzenden der Volksanwaltschaft, können, soweit sie nicht im Bundesgesetzblatt III zu verlautbaren sind, im Bundesgesetzblatt II dann verlautbart werden, wenn sie verbindliche Kraft haben oder wenn ihre Verlautbarung im Bundesgesetzblatt in anderen Rechtsvorschriften angeordnet ist.
 (3) Durch Verordnung des Bundeskanzlers kann im Einvernehmen mit dem zuständigen Bundesminister die Verlautbarung der Verordnungen anderer Bundesbehörden im Bundesgesetzblatt II angeordnet werden, wenn dies im Interesse der erleichterten Zugänglichkeit gelegen ist. Die sonstigen Kundmachungen der in einer solchen Verordnung genannten Bundesbehörden können im Bundesgesetzblatt II dann verlautbart werden, wenn sie verbindliche Kraft haben oder wenn ihre Verlautbarung im Bundesgesetzblatt II in anderen Rechtsvorschriften angeordnet ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40135074","since":"2012-02-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40139427","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Bundesgesetzblatt III**
 § 5. (1) Das Bundesgesetzblatt III (BGBl. III) ist bestimmt zur Verlautbarung
-- 1. der Staatsverträge des Bundes einschließlich ihrer Übersetzung in die deutsche Sprache, der Beschlüsse des Nationalrates nach Art. 49 Abs. 2 und Art. 50 Abs. 2 Z 3 B-VG, der Anordnungen des Bundespräsidenten nach Art. 65 Abs. 1 zweiter Satz B-VG sowie der Erklärungen des Beitritts zu solchen Staatsverträgen;
+- 1. der Staatsverträge des Bundes einschließlich ihrer Übersetzung in die deutsche Sprache, der Beschlüsse des Nationalrates nach Art. 49 Abs. 2 und Art. 50 Abs. 2 Z 4 B-VG, der Anordnungen des Bundespräsidenten nach Art. 65 Abs. 1 zweiter Satz B-VG sowie der Erklärungen des Beitritts zu solchen Staatsverträgen;
 - 2. der gemeinsamen Kundmachungen des Bundeskanzlers und der zuständigen Bundesminister über die Wiederverlautbarung eines im Bundesgesetzblatt kundgemachten Staatsvertrages (Art. 49a Abs. 1 B-VG);
 - 3. der Kundmachungen der Bundesregierung oder der zuständigen Bundesminister über die Feststellung der Gesetzwidrigkeit und der Kundmachungen des Bundeskanzlers über die Feststellung der Verfassungswidrigkeit eines Staatsvertrages durch den Verfassungsgerichtshof einschließlich der sonstigen Aussprüche im Erkenntnis des Verfassungsgerichtshofes (Art. 140a Abs. 1 B-VG; § 66 VfGG);
 - 4. der gemeinsamen Kundmachungen des Bundeskanzlers und der zuständigen Bundesminister über die Aufhebung von Kundmachungen über die Wiederverlautbarung eines Staatsvertrages durch den Verfassungsgerichtshof und über den Ausspruch des Verfassungsgerichtshofes, dass eine solche Kundmachung gesetzwidrig war, einschließlich der sonstigen Aussprüche im Erkenntnis des Verfassungsgerichtshofes (Art. 139a B-VG; § 61b VfGG);
 - 4a. der Beschlüsse des Nationalrates und des Bundesrates nach Art. 23i B-VG;
 - 5. der für oder in Österreich verbindlichen Beschlüsse von internationalen Organen, die nicht auf andere allgemein zugängliche Weise verlautbart werden, einschließlich ihrer Übersetzung in die deutsche Sprache;
 - 6. sonstiger Kundmachungen oder Verordnungen, die eine in Z 1 oder Z 5 genannte Rechtsvorschrift betreffen.
-(2) Hat der Nationalrat anlässlich der Genehmigung eines in Art. 50 B-VG bezeichneten Staatsvertrages einen Beschluss nach Art. 49 Abs. 2 B-VG gefasst, so sind die Kundmachungen und Verordnungen gemäß Abs. 1 Z 6, die diesen Staatsvertrag (oder nur dessen nicht im Bundesgesetzblatt kundgemachte Teile) betreffen, auf dieselbe Weise kundzumachen wie der Staatsvertrag (dessen nicht im Bundesgesetzblatt kundgemachte Teile) selbst.
+(2) Hat der Nationalrat anlässlich der Genehmigung eines Staatsvertrages gemäß Art. 50 Abs. 1 B-VG einen Beschluss nach Art. 49 Abs. 2 B-VG gefasst, so sind die Kundmachungen und Verordnungen gemäß Abs. 1 Z 6, die diesen Staatsvertrag (oder nur dessen nicht im Bundesgesetzblatt kundgemachte Teile) betreffen, auf dieselbe Weise kundzumachen wie der Staatsvertrag (dessen nicht im Bundesgesetzblatt kundgemachte Teile) selbst.
 (3) Ist
-- 1. ein nicht gemäß Art. 50 Abs. 1 B-VG genehmigter Staatsvertrag gemäß Abs. 1 Z 1 oder
+- 1. ein Staatsvertrag gemäß Abs. 1 Z 1, der nicht unter Art. 50 B-VG fällt, oder
 - 2. ein Beschluss gemäß Abs. 1 Z 5 oder
 - 3. eine amtlich kundzumachende ausländische Rechtsvorschrift
 nur für einen beschränkten Kreis von Personen von Interesse und würde die Kundmachung dieser Rechtsvorschrift einschließlich ihrer Übersetzung in die deutsche Sprache im Bundesgesetzblatt (insbesondere im Hinblick auf ihren Umfang und die technische Gestaltung) einen wirtschaftlich nicht vertretbaren Aufwand verursachen, so kann der Bundeskanzler durch Verordnung anordnen, auf welche andere Weise (insbesondere durch Auflage zur öffentlichen Einsichtnahme während der Amtsstunden bei Behörden und sonstigen Ämtern) die Kundmachung der Rechtsvorschrift oder einzelner genau zu bezeichnender Teile derselben zu erfolgen hat. Verlautbarungen gemäß dem ersten Satz müssen allgemein zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können. Hat der Bundeskanzler eine solche Verordnung erlassen, so sind die Kundmachungen und Verordnungen gemäß Abs. 1 Z 6, die diese Rechtsvorschrift (oder nur deren nicht im Bundesgesetzblatt kundgemachte Teile) betreffen, auf dieselbe Weise kundzumachen wie die Rechtsvorschrift (deren nicht im Bundesgesetzblatt kundgemachte Teile) selbst.
+(4) Ist ein Staatsvertrag in mehr als zwei Sprachen authentisch festgelegt worden, reicht es aus, wenn
+- 1. zwei authentischen Sprachfassungen und eine Übersetzung in die deutsche Sprache,
+- 2. wenn jedoch die deutsche Sprachfassung authentisch ist, diese und eine weitere authentische Sprachfassung
+kundgemacht werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40045909","since":"2004-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40139428","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Rechtsinformationssystem des Bundes**
 § 6. Das Rechtsinformationssystem des Bundes ist eine vom Bundeskanzler betriebene elektronische Datenbank. Es dient
-- 1. der Kundmachung der im Bundesgesetzblatt zu verlautbarenden Rechtsvorschriften (§ 7) sowie
-- 2. der Information über das Recht der Republik Österreich (§ 13).
+- 1. der Kundmachung der im Bundesgesetzblatt zu verlautbarenden Rechtsvorschriften (§ 7),
+- 2. einer allfälligen Kundmachung von in einem Landesgesetzblatt zu verlautbarenden Rechtsvorschriften sowie
+- 3. der Information über das Recht der Republik Österreich (§ 13).
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40045910","since":"2004-01-01"} -->
@@ -138,7 +144,7 @@ www.ris.bka.gv.at
 zur Abfrage bereit gehalten werden. Für die Richtigkeit und Vollständigkeit dieser nicht authentischen Daten wird nicht gehaftet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40135075","since":"2012-02-01","amended_by":"BGBl. I Nr. 1/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40139429","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Inkrafttreten**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Zugleich tritt das Bundesgesetz über das Bundesgesetzblatt 1996, BGBl. Nr. 660, in der Fassung der Bundesgesetze BGBl. I Nr. 158/1998 und BGBl. I Nr. 47/2001 und der Kundmachungen BGBl. I Nr. 35/1998 und BGBl. I Nr. 24/2003 außer Kraft.
@@ -146,6 +152,7 @@ zur Abfrage bereit gehalten werden. Für die Richtigkeit und Vollständigkeit di
 (3) In der Fassung des Bundesgesetzes BGBl. I Nr. 1/2012 treten in Kraft:
 - 1. § 4 Abs. 1 Z 6 mit 1. Juli 2012;
 - 2. die sonstigen Bestimmungen mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes.
+(4) § 4 Abs. 1 Z 6a, § 5 und § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40045918","since":"2004-01-01"} -->
