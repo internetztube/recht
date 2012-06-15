@@ -732,7 +732,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (5) Die Neuwahl des Vorstandes ist spätestens drei Monate nach Ernennung des Verwalters vorzunehmen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40033204","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 74","id":"NOR40139473","since":"2012-06-15","amended_by":"BGBl. I Nr. 54/2012"} -->
 
 **6. Hauptstück**
 **Übergangs- und Schlussbestimmungen**
@@ -750,6 +750,7 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 (11) § 28 Abs. 4 Gehaltskassengesetz 1959 findet Anwendung auf alle Fälle des Wochengeldbezuges auf Grund von Entbindungen vor In-Kraft-Treten dieses Bundesgesetzes.
 (12) Für die Anrechnung von Zeiten der Ableistung der Wehrpflicht oder des Zivildienstes gelten, sofern diese Zeiten vor In-Kraft-Treten dieses Bundesgesetzes geendet haben, weiterhin die Regelungen des Gehaltskassengesetzes 1959.
 (13) Für Zeiten, hinsichtlich derer für von der Gehaltskasse zu besoldende Dienstnehmer im Teildienst noch die aliquote Vorrückung gemäß § 12 Abs. 6 des Gehaltskassengesetzes 1959 Anwendung fand, können Dienstnehmern, die aus nicht in ihrer Person gelegenen Gründen an der Leistung des Volldienstes verhindert waren, Teildienste von 2/10 bis 4/10 auf 5/10 und von 5/10 und darüber auf 10/10 gegen Entrichtung eines Betrages, der der Differenz des tatsächlich geleisteten Mitgliedsbeitrages auf den Mitgliedsbeitrag entspricht, der auf Grund des aufgewerteten Dienstausmaßes zu leisten gewesen wäre, bis zu einem Höchstausmaß der Aufwertung von drei Jahren angerechnet werden.
+(14) § 41 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2012 tritt mit 1. Jänner 2013 in Kraft.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40026089","since":"2002-01-01"} -->
