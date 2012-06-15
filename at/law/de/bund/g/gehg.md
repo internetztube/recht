@@ -1718,12 +1718,12 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 - 13. den Fachvorständen an selbständig geführten Hotelfachschulen und an Hotelfachschulen, die einer anderen Lehranstalt als einer höheren Lehranstalt für Tourismus (höheren Lehranstalt für Fremdenverkehrsberufe) eingegliedert sind.
 (2) Die Dienstzulage gemäß Abs. 1 beträgt zwei Drittel der Dienstzulage, die dem Inhaber der Funktion in seiner Verwendungsgruppe und in der Dienstzulagengruppe, in der die Schule (das Universitätsinstitut) eingereiht ist, nach § 57 Abs. 1 und 8 zustehen würde, wenn er Leiter wäre.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 165/2005)
-(4) Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 75,4 €. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 138,1 €.
+(4) Lehrern der Verwendungsgruppe L 2b 1, die an Neuen Mittelschulen oder Hauptschulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 75,4 €. Lehrern der Verwendungsgruppe L 2b 1, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt eine Dienstzulage in der Höhe von 138,1 €.
 (5) Den nachstehend angeführten Lehrern der Verwendungsgruppe L 3 gebührt eine Dienstzulage:
-- 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Schulen,
+- 1. Fremdsprachlehrern an Neuen Mittelschulen, Hauptschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den den Akademien verwandten Lehranstalten mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
-- 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
-- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
+- 3. Lehrern für Werkerziehung an Neuen Mittelschulen, Hauptschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Neuen Mittelschulen oder Hauptschulen,
+- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Neuen Mittelschulen oder Hauptschulen.
 Lehrern, die auf den in Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Verwendungsgruppe L 2b 1 angehören.
 (6) Die im Abs. 5 angeführte Dienstzulage beträgt
 | in der Verwendungs-gruppe | in den Gehaltsstufen | ab der Gehaltsstufe 12 |
