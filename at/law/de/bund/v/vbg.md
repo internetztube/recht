@@ -1362,10 +1362,10 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 § 42a. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 40 Abs. 2 entsprechenden Entlohnungsgruppen treten.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR12117474","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 42b","id":"NOR40139652","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 **Einreihung in das Entlohnungsschema II L**
-§ 42b. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volks-, Haupt- und Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
+§ 42b. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volksschulen, Neuen Mittelschulen, Haupt- und Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
 (2) Als nicht gesicherte Verwendung gelten
 - 1. Verwendung zur Vertretung einer konkret bestellten Person (konkret bestellter Personen),
 - 2. Verwendung im Rahmen eines Schulversuches, wenn dessen Änderung oder Wegfall zu einem Entfall von Werteinheiten oder zum Entfall von Stunden eines bestimmten Unterrichtsgegenstandes führen kann,
@@ -1450,28 +1450,28 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 | l 3 | 853,2 |
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40134027","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 44a","id":"NOR40139655","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 § 44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
-- 1. Fremdsprachlehrern an Hauptschulen und Polytechnischen Schulen,
+- 1. Fremdsprachlehrern an Neuen Mittelschulen, Hauptschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den Akademien mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
-- 3. Lehrern für Werkerziehung an Hauptschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
+- 3. Lehrern für Werkerziehung an Neuen Mittelschulen, Hauptschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
 - 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die auf den in Abs. 1 Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Entlohnungsgruppe l 2b 1 angehören. Die Dienstzulage beträgt für jede Jahreswochenstunde
 in der Entlohnungsgruppe l 3 ..................... 59,5 €,
 in der Entlohnungsgruppe l 2b 1 .................. 18,0 €.
 In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs. 1 Z 1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 21,6 € jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 6,5 € jährlich.
-(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Hauptschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 39,9 € jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 73,1 € jährlich.
+(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Neuen Mittelschulen oder Hauptschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 39,9 € jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 73,1 € jährlich.
 (4) Vertragslehrern des Entlohnungsschemas II L
-- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Hauptschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 39,9 € jährlich;
-- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 39,9 € jährlich;
+- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Neuen Mittelschulen, Hauptschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 39,9 € jährlich;
+- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Neuen Mittelschulen, Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 39,9 € jährlich;
 - 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 73,1 € jährlich.
 - 4. (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 26,1 € jährlich:
 - 1. Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs. 1 Z 3 oder 4 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, und
 - 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Hauptschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden;
-die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 21,6 €. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß § 43 Abs. 2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG 1979 ausschließlich nach Z 26.2 lit. b oder Z 26.8 in der gemäß § 248a BDG 1979 anzuwendenden Fassung dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 7,9 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 6,5 € beträgt; Abs. 4 ist auf diese Lehrer nicht anzuwenden.
+die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 21,6 €. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß § 43 Abs. 2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG 1979 ausschließlich nach Z 26.2 lit. b oder Z 26.8 in der gemäß § 248a Abs. 1 BDG 1979 anzuwendenden Fassung dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 7,9 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 6,5 € beträgt; Abs. 4 ist auf diese Lehrer nicht anzuwenden.
 (6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 44,5 € jährlich.
 (7) Vertragslehrern des Entlohnungsschemas II L im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 9,5 € jährlich.
 (8) Vertragslehrern des Entlohnungsschemas II L gebührt für die Dauer einer Verwendung als Klassenlehrer an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen eine Dienstzulage. Die Dienstzulage beträgt für jede Jahreswochenstunde der Verwendung als Klassenlehrer
@@ -3257,7 +3257,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40137680","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 100","id":"NOR40139748","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -3479,6 +3479,13 @@ Auf Vertragslehrpersonen des Entlohnungsschemas II L, deren Dienstverhältnis vo
 - 3. gemäß § 32 Abs. 2 Z 7 vom Dienstgeber gekündigt wurden,
 wenn die Auflösung des Dienstverhältnisses spätestens bis zum 31. Mai 2012 wirksam wird.
 (61) § 30 Abs. 7 und § 73 Abs. 3b in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+(62) In der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 treten in Kraft:
+- 1. § 44b Abs. 1a mit 1. September 2012,
+- 2. § 41 Abs. 4 und § 44e mit 1. September 2013,
+- 3. das Inhaltsverzeichnis, § 44a Abs. 5, die §§ 48a bis 48d (ausgenommen § 48c zweiter Satz), die §§ 48e bis 48q (IIa. Abschnitt), die Neubezeichnung des bisherigen IIa. Abschnittes, § 84 Abs. 1 und die §§ 92d und 92e (3a. Unterabschnitt) mit 1. Oktober 2013,
+- 4. § 48c zweiter Satz mit 1. September 2015.
+§ 48n Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 tritt mit Ablauf des 31. August 2017 außer Kraft. § 48n Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 tritt mit Ablauf des 31. August 2015 außer Kraft.
+(63) Festlegungen der dienstlichen Aufgaben der Vertragshochschullehrperson gemäß § 48h in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012, dürfen bereits ab Kundmachung des genannten Bundesgesetzes vorgenommen werden; sie werden mit 1. September 2013 wirksam.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
