@@ -1700,7 +1700,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (11) Die Dienstzulage eines Leiters, dessen Funktion gemäß § 207k BDG 1979 oder § 26a LDG 1984 oder § 26a LLDG 1985 endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40139625","since":"2012-02-01","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 58","id":"NOR40139626","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1737,7 +1737,7 @@ In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40133942","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 59","id":"NOR40139627","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern, die mit der Leitung eines Instituts einer Pädagogischen Hochschule oder einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 557,9 €.
@@ -1753,7 +1753,7 @@ unterrichten und die Ernennungserfordernisse für die entsprechenden Verwendunge
 § 58 Abs. 7 ist anzuwenden.
 (5) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und auf einem für Lehrer dieser Verwendungsgruppe vorgesehenen Arbeitsplatz oder an einer einer Pädagogischen Hochschule eingegliederten Praxisschule verwendet werden,
-- 2. der Verwendungsgruppe L 2b 1, die als Lehrer für Werkerziehung die weiterführende Ausbildung zum Hauptschullehrer erfolgreich abgeschlossen haben, die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und als Hauptschullehrer in beiden ihrer Ausbildung entsprechenden Gegenständen verwendet werden,
+- 2. der Verwendungsgruppe L 2b 1, die als Lehrer für Werkerziehung die weiterführende Ausbildung zum Hauptschullehrer erfolgreich abgeschlossen haben, die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 erfüllen und als Lehrperson an der Neuen Mittelschule oder als Hauptschullehrperson in beiden ihrer Ausbildung entsprechenden Gegenständen verwendet werden,
 gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) eines Lehrers der Verwendungsgruppe L 2a 2 jener Gehaltsstufe, der sie im Falle einer Überstellung in diese Verwendungsgruppe angehören würden; § 58 Abs. 7 gilt sinngemäß.
 (6) Lehrern der Verwendungsgruppe L 2b 1, die die bis zum 31. Dezember 1977 geltenden Erfordernisse für die Anstellung in der Verwendungsgruppe L 2b 2 oder L 2b 3 erfüllen und auf einem für Lehrer einer der beiden Verwendungsgruppen vorgesehenen Arbeitsplatz verwendet werden, gebührt für die Dauer dieser Verwendung eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem
 Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das sie im Fall einer Überstellung in die Verwendungsgruppe L 2a 1 erhalten würden.
@@ -1806,7 +1806,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (13) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40133943","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 59a","id":"NOR40139629","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 83,7 €,
@@ -1821,15 +1821,15 @@ Diese Dienstzulage gebührt nicht aus Anlaß des Unterrichtes eines oder mehrere
 L 2a 1 oder L 2a 2, die als Praxisschullehrer an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Religionsunterrichts betraut sind,
 - 2. Klassenlehrern der Verwendungsgruppe L 2b 1 an Volksschulen, die mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2b 1, die als Praxisschullehrer an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Religionsunterrichts betraut sind,
 - 3. Lehrern der Verwendungsgruppe L 2a 2, die
-  - a) an Hauptschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts im Umfang des Unterrichts an Praxisschulen betraut sind,
+  - a) an Neuen Mittelschulen, Hauptschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts im Umfang des Unterrichts an Praxisschulen betraut sind,
   - b) als Praxisschullehrer an Pädagogischen Hochschulen oder als Religionslehrer an Praxisschulen der Pädagogischen Hochschulen verwendet werden,
   - c) an Berufsschulen mit der Führung einer lehrgangsmäßig oder ganzjährig praxisschulmäßig eingerichteten Berufsschulklasse sowie an berufsbildenden mittleren und höheren Schulen mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind,
-- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Hauptschulen, an Polytechnischen Schulen oder an Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in den im Rahmen der Hauptschullehrer- oder Sonderschullehrer-Ausbildung vorgesehenen Gegenständen „Textiles Werken“ und „Ernährung und Haushalt“ oder an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand „Textiles Werken“ jeweils im Umfang des Unterrichts an Praxisschulen betraut sind,
+- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Neuen Mittelschulen, an Hauptschulen, an Polytechnischen Schulen oder an Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in den im Rahmen der Ausbildung der Lehrpersonen an Neuen Mittelschulen, Hauptschulen oder Sonderschulen vorgesehenen Gegenständen „Textiles Werken“ und „Ernährung und Haushalt“ oder an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand „Textiles Werken“ jeweils im Umfang des Unterrichts an Praxisschulen betraut sind,
 - 5. Lehrern der Verwendungsgruppen
   - a) L 3,
   - b) L 2b 1 und
   - c) L 2a 1,
-die an Volks- oder Hauptschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in einer Fremdsprache im Umfang des Unterrichts an Praxisschulen betraut sind oder
+die an Volksschulen, Neuen Mittelschulen oder Hauptschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in einer Fremdsprache im Umfang des Unterrichts an Praxisschulen betraut sind oder
 - 6. Lehrern der Verwendungsgruppen
   - a) L 3 und
   - b) L 2b 1,
@@ -1851,7 +1851,7 @@ Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage
 (6) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR40133944","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 59b","id":"NOR40139630","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 § 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
@@ -1892,7 +1892,7 @@ Der Anspruch nach den Z 1 bis 5 besteht auch während des Beobachtungszeitraumes
 - 1. 89,4 € in einer der Verwendungsgruppen L 2 oder L 3,
 - 2. 104,8 € in der Verwendungsgruppe L 1.
 Die Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 9 bis 12 Klassen zu koordinieren hat. Sie erhöht sich in der jeweiligen Verwendungsgruppe um 80 vH, wenn der Fachkoordinator den Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in 13 oder mehr Klassen zu koordinieren hat.
-(4) Dem Lehrer, der als Schülerberater an einer Hauptschule verwendet wird, gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt an Hauptschulen mit
+(4) Dem Lehrer, der als Schülerberater an einer Neuen Mittelschule oder an einer Hauptschule verwendet wird, gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt an Neuen Mittelschulen oder an Hauptschulen mit
 - bis zu 4 Klassen 60%
 - 5 bis 7 Klassen 75%
 - 8 oder 9 Klassen 90%
@@ -1900,7 +1900,7 @@ Die Dienstzulage erhöht sich in der jeweiligen Verwendungsgruppe um 40 vH, wenn
 - 13 bis 15 Klassen 110%
 - 16 bis 18 Klassen 120%
 - mehr als 18 Klassen 130%
-von 116,7 €. Die Dienstzulage gebührt je Hauptschule nur einem Lehrer. Je Hauptschule darf nur ein Lehrer als Schülerberater verwendet werden.
+von 116,7 €. Die Dienstzulage gebührt je Neuer Mittelschule oder je Hauptschule nur einem Lehrer. Je Neuer Mittelschule oder je Hauptschule darf nur ein Lehrer als Schülerberater verwendet werden.
 (5) Dem Lehrer, der als Schülerberater an einer Sonderschule mit mindestens zwei Klassen der fünften bis neunten Schulstufe verwendet wird, gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt an Sonderschulen mit
 - 2 Klassen der 5. bis 9. Schulstufe 60%
 - 3 Klassen der 5. bis 9. Schulstufe 80%
@@ -1938,18 +1938,18 @@ der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter 
 § 59d. Die Dienstzulagen nach den §§ 57 bis 59c, 71 und 71a und die Ergänzungszulagen nach § 58 Abs. 8 sind ruhegenussfähig.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40133945","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 60","id":"NOR40139632","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 § 60. (1) Lehrern
 - 1. der Verwendungsgruppe L 2a 1, die, ohne die Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2a 2 zu erfüllen, auf einem für
-  - a) Haupt-, Sonder- oder Berufsschullehrer oder Lehrer an Polytechnischen Schulen,
-  - b) Religionslehrer an Haupt-, Sonder- oder Berufsschulen oder an Polytechnischen Schulen oder
-  - c) Lehrer für Fremdsprachen an Haupt- oder Sonderschulen oder an Polytechnischen Schulen
+  - a) Lehrpersonen an der Neuen Mittelschule, Haupt-, Sonder- oder Berufsschullehrpersonen oder Lehrpersonen an Polytechnischen Schulen,
+  - b) Religionslehrpersonen an Neuen Mittelschulen, Haupt-, Sonder- oder Berufsschulen oder an Polytechnischen Schulen oder
+  - c) Lehrpersonen für Fremdsprachen an Neuen Mittelschulen, Haupt- oder Sonderschulen oder an Polytechnischen Schulen
 der Verwendungsgruppe L 2a 2 vorgesehenen Arbeitsplatz verwendet werden,
 - 2. der Verwendungsgruppe L 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 2 zu erfüllen, auf einem für
-  - a) Haupt- oder Sonderschullehrer,
-  - b) Religionslehrer an Haupt- oder Sonderschulen oder
-  - c) Lehrer für Fremdsprachen an Haupt- oder Sonderschulen oder an Polytechnischen Schulen
+  - a) Lehrpersonen an der Neuen Mittelschule, Haupt- oder Sonderschullehrpersonen,
+  - b) Religionslehrpersonen an Neuen Mittelschulen, Haupt- oder Sonderschulen oder
+  - c) Lehrpersonen für Fremdsprachen an Neuen Mittelschulen, Haupt- oder Sonderschulen oder an Polytechnischen Schulen
 vorgesehenen Arbeitsplatz verwendet werden,
 - 3. der Verwendungsgruppe L 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für eine Anstellung in der Verwendungsgruppe L 2b 3 zu erfüllen, auf einem für
   - a) Berufsschullehrer oder Lehrer an Polytechnischen Schulen oder
@@ -1967,7 +1967,7 @@ gebührt für die Dauer dieser Verwendung eine Dienstzulage. Sie beträgt
 Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (3) Für die Dauer der betreffenden Verwendung gebührt
 - 1. Lehrern der Verwendungsgruppe L 3, die - ohne die im § 58 Abs. 5 Z 3 oder 4 angeführten Befähigungen aufzuweisen - in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden und
-- 2. Religionslehrern der Verwendungsgruppe L 3, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden,
+- 2. Religionslehrern der Verwendungsgruppe L 3, die an Neuen Mittelschulen, Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden,
 eine Dienstzulage von 49,3 €. Sie erhöht sich bei den an Polytechnischen Schulen verwendeten Lehrern um 41,5 €. Die Aliquotierungsbestimmungen des § 58 Abs. 7 sind anzuwenden.
 (4) Abs. 3 ist auf Lehrer der Verwendungsgruppe L 2b 1, die das Ernennungserfordernis für diese Verwendungsgruppe ausschließlich nach Z 26.2 lit. b oder Z 26.8 der Anlage 1 zum BDG 1979 in der gemäß § 248a BDG 1979 anzuwendenden Fassung erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 14,7 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 12,4 € beträgt; Abs. 1 ist auf diese Lehrer nicht anzuwenden.
 (5) Erziehern der Verwendungsgruppe L 2b 1 mit der Befähigung und Verwendung als Sondererzieher, die nicht die Voraussetzungen des § 59a Abs. 3 erfüllen, gebührt eine Dienstzulage in halber Höhe der Dienstzulage nach § 59a Abs. 3.
@@ -2120,12 +2120,12 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 (6) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 oder 2 oder auf Grund einer Verordnung gemäß Abs. 3 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61c
-<!-- {"label":"§ 61c","id":"NOR40133950","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 61c","id":"NOR40139634","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 **Vergütung für die Klassenführung bei den Landeslehrern**
 § 61c. (1) Einem Lehrer
 - 1. an Volksschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 82,2 €,
-- 2. an Hauptschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 82,2 €,
+- 2. an Neuen Mittelschulen, Hauptschulen, Polytechnischen Schulen oder an Sonderschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 82,2 €,
 - 3. an Berufsschulen, der mit der Führung der Klassenvorstandsgeschäfte betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von 137,1 €, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 (3) Wird während eines Monats ein anderer Lehrer mit der Führung der Klassenvorstandsgeschäfte betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
@@ -3645,10 +3645,10 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 5/1999)
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40133979","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 115","id":"NOR40139637","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 **Dienstzulage gemäß § 58 Abs. 6**
-§ 115. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volks- und Hauptschulen um 46,8 €.
+§ 115. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volksschulen, Neuen Mittelschulen und Hauptschulen um 46,8 €.
 (2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
 
 ## § 115a
@@ -5131,7 +5131,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40138967","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 175","id":"NOR40139640","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5479,6 +5479,12 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 2. § 22 Abs. 1a mit 1. Jänner 2014,
 - 3. § 20c Abs. 2a mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag.
 (72) § 40a Abs. 1 Z 1, 2 und 3 sowie Abs. 3 Z 3 und 4, Abs. 5 und § 82 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(72) In der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 treten in Kraft:
+- 1. § 58 Abs. 1 und 2 mit Ablauf des 30. September 2010,
+- 2. § 59b Abs. 1a mit 1. September 2012,
+- 3. § 63c (Anm.: richtig: samt Überschrift) mit 1. September 2013,
+- 4. § 2, die §§ 54a bis 54e samt Überschriften (Abschnitt IVa), § 59 Abs. 2 und 4, § 60 Abs. 4, § 64b (Anm.: richtig: samt Überschrift) und die §§ 169b und 169c (Unterabschnitt K) mit 1. Oktober 2013.
+§ 116b tritt mit Ablauf des 30. September 2010 außer Kraft; § 59 Abs. 3 und § 115a treten mit 1. Oktober 2013 außer Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5700,7 +5706,7 @@ Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nac
 - 6. fraulich-lebenskundliche Unterrichtsgegenstände an wirtschaftskundlichen Realgymnasien für Mädchen (Frauenoberschulen), an Handelsakademien und Handelsschulen, an den für Mädchen bestimmten gewerblichen, technischen und kunstgewerblichen Fachschulen, an Fachschulen für wirtschaftliche Frauenberufe und an berufspädagogischen Lehranstalten, sowie an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung landwirtschaftliche Frauenberufe.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40093561","since":"2007-12-29","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"Anl. 4","id":"NOR40139641","since":"2012-06-15"} -->
 
 **Anlage 4**
 **Nebenleistungen gemäß § 61b Abs. 1 Z 3 und 4 des Gehaltsgesetzes 1956**
@@ -5710,7 +5716,7 @@ Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nac
 - 3. Bücherei,
 - 4. Schulwerkstätte,
 - 5. Turnsaaleinrichtung.
-- B. An Praxishauptschulen die Verwaltung der
+- B. An Pädagogischen Hochschulen eingegliederten Neuen Mittelschulen oder an Praxishauptschulen die Verwaltung der
 - 1. Sammlung für Geschichte und Sozialkunde sowie Geographie und Wirtschaftskunde,
 - 2. Sammlung für Biologie und Umweltkunde,
 - 3. Sammlung für Physik und Chemie,
@@ -5726,7 +5732,7 @@ Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nac
 unterrichtet.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40014478","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Anl. 5","id":"NOR40139642","since":"2012-06-15"} -->
 
 **Anlage 5**
 **Kustodiate und Nebenleistungen der Landeslehrer gemäß § 61d des Gehaltsgesetzes 1956**
@@ -5740,7 +5746,7 @@ die Verwaltung
 - 1.5 der Turnsaaleinrichtung,
 - 1.6 der Lehrküche,
 wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden. Die in Z 1.4 und 1.6 angeführten Tätigkeiten sollen nur jenen Lehrern zugewiesen werden, die einen entsprechenden Unterricht erteilen.
-- 2. Für Lehrer an Hauptschulen, ferner für Lehrer an Sonderschulen an Klassen mit einem dem Hauptschulunterricht vergleichbaren Fachunterricht
+- 2. Für Lehrpersonen an Neuen Mittelschulen oder an Hauptschulen, ferner für Lehrer an Sonderschulen an Klassen mit einem dem Unterricht an der Neuen Mittelschule oder Hauptschule vergleichbaren Fachunterricht
 die Verwaltung
 - 2.1 der Sammlung für Geschichte und Sozialkunde sowie Geographie und Wirtschaftskunde,
 - 2.2 der Sammlung für Biologie und Umweltkunde,
@@ -5750,12 +5756,12 @@ die Verwaltung
 - 2.6 der Lehrküche,
 - 2.7 des Lehrgartens,
 - 2.8 der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger),
-- 2.9 der Sammlung für Musikerziehung an Hauptschulen unter besonderer Berücksichtigung der musischen Ausbildung,
+- 2.9 der Sammlung für Musikerziehung an Neuen Mittelschulen oder Hauptschulen unter besonderer Berücksichtigung der musischen Ausbildung,
 - 2.10 der Turnsaaleinrichtung einschließlich der Sportgeräte,
 - 2.11 (nur für Lehrer an Sonderschulen) der einschlägigen Sonderunterrichtsmittel und der Behelfe für therapeutische und funktionelle Übungen,
 wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden.
-- 2.12 An Hauptschulen unter besonderer Berücksichtigung des sportlichen Schwerpunktes gebührt die Vergütung für die Verwaltung der Turnsaaleinrichtung einschließlich der Sportgeräte (Z 2.10) im Ausmaß von 200%.
-- 2.13 Sind die für die besondere Berücksichtigung der sportlichen Ausbildung zusätzlich erforderlichen Sportgeräte in einer eigenen Sammlung zusammengefasst und wird diese nicht von einem anderen Bediensteten besorgt, kann anstelle der Erhöhung auf 200% die Verwaltung einem anderen Lehrer übertragen werden, dem hiefür ebenfalls eine Vergütung nach § 61d gebührt. Als Hauptschulen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung gelten auch Hauptschulen mit mindestens drei Klassen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung.
+- 2.12 An Neuen Mittelschulen oder Hauptschulen unter besonderer Berücksichtigung des sportlichen Schwerpunktes gebührt die Vergütung für die Verwaltung der Turnsaaleinrichtung einschließlich der Sportgeräte (Z 2.10) im Ausmaß von 200%.
+- 2.13 Sind die für die besondere Berücksichtigung der sportlichen Ausbildung zusätzlich erforderlichen Sportgeräte in einer eigenen Sammlung zusammengefasst und wird diese nicht von einem anderen Bediensteten besorgt, kann anstelle der Erhöhung auf 200% die Verwaltung einem anderen Lehrer übertragen werden, dem hiefür ebenfalls eine Vergütung nach § 61d gebührt. Als Neue Mittelschulen oder Hauptschulen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung gelten auch Hauptschulen mit mindestens drei Klassen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung.
 - 3. Für Lehrer an Sonderschulen, soweit sie nicht unter Z 2 fallen, die Verwaltung
 - 3.1 der Lehrmittelsammlung für den Sachunterricht einschließlich der Sonderunterrichtsmittel,
 - 3.2 der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger) einschließlich der einschlägigen Behelfe für therapeutische und funktionelle Übungen,
@@ -5764,8 +5770,8 @@ wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsäc
 - 3.5 Verwaltung der Turnsaaleinrichtung und der Behelfe für therapeutische und funktionelle Übungen, soweit sie nicht unter eine der vorstehenden Verwaltungstätigkeiten fallen,
 - 3.6 Verwaltung der Lehrküche,
 wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden. Die in Z 3.4 bis 3.6 angeführten Tätigkeiten sollen nur jenen Lehrern zugewiesen werden, die einen entsprechenden Unterricht erteilen.
-- 4. Für die für Kinder mit sonderpädagogischem Förderbedarf an Volksschulen, Hauptschulen und in der Unterstufe der allgemeinbildenden höheren Schulen zusätzlich eingesetzten Lehrer
-die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich vorhandenen Sammlung von sonderpädagogischen Unterrichtsmitteln an Hauptschulen mit mindestens drei Klassen mit Kindern mit sonderpädagogischem Förderbedarf.
+- 4. Für die für Kinder mit sonderpädagogischem Förderbedarf an Volksschulen, Neuen Mittelschulen, Hauptschulen und in der Unterstufe der allgemeinbildenden höheren Schulen zusätzlich eingesetzten Lehrer
+die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich vorhandenen Sammlung von sonderpädagogischen Unterrichtsmitteln an Neuen Mittelschulen oder Hauptschulen mit mindestens drei Klassen mit Kindern mit sonderpädagogischem Förderbedarf.
 - 5. Für Lehrer an Polytechnischen Schulen
 die Verwaltung
 - 5.1 der Bücherei,
@@ -5773,7 +5779,7 @@ die Verwaltung
 - 5.3 der Laboreinrichtung Elektro (Materialien, Werkzeuge, Maschinen für den Fachbereich Elektro),
 - 5.4 der Schulwerkstätte Holz (Materialien, Werkzeuge, Maschinen für den Fachbereich Holz),
 - 5.5 der Schulwerkstätte Bau (Materialien, Werkzeuge, Maschinen für den Fachbereich Bau),
-- 5.6 der Lehrbüroeinrichtungen (Materialien, Geräte für den Fachbereich Handel - Büro),
+- 5.6 der Lehrbüroeinrichtungen (Materialien, Geräte für den Fachbereich Handel Büro),
 - 5.7 der Lehrküche (inklusive Materialien, Geräte für den Fachbereich Tourismus),
 - 5.8 der Sammlung für den berufs- und wirtschaftskundlichen Bereich,
 - 5.9 der Sammlung für den Bereich Naturkunde, Ökologie und Gesundheitslehre,
