@@ -213,16 +213,17 @@ language_status: "official"
 (5) Vollstreckbar entzogene Reisepässe sind der Paßbehörde unverzüglich vorzulegen. Sie stellen keine gültigen Reisedokumente dar und sind von der Behörde zu entwerten.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40017734","since":"2001-05-01","amended_by":"BGBl. I Nr. 44/2001"} -->
+<!-- {"label":"§ 15a","id":"NOR40105906","since":"2012-06-15","amended_by":"BGBl. I Nr. 48/2009"} -->
 
 **Abnahme des Reisepasses**
 § 15a. (1) Die Behörden und Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen ihnen vorgelegten Reisepass abzunehmen, wenn
 - 1. dieser vollstreckbar entzogen,
-- 2. in diesem eine Miteintragung für ungültig erklärt worden ist oder
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 48/2009)
+oder
 - 3. dieser zur Entwertung (§ 10a) vorzulegen ist.
 (2) Der Reisepaß ist unverzüglich der Behörde vorzulegen, in deren örtlichem Wirkungsbereich das Organ eingeschritten ist. Diese hat
 - 1. im Fall des Abs. 1 Z 1 den Reisepaß an jene Behörde weiterzuleiten, welche die Entziehung verfügt hat, und
-- 2. im Fall des Abs. 1 Z 2 die Streichung der Miteintragung, im Fall des Abs. 1 Z 3 die Entwertung vorzunehmen und sodann unverzüglich den Reisepass seinem Besitzer wieder auszufolgen.
+- 2. im Fall des Abs. 1 Z 3 die Entwertung vorzunehmen und sodann unverzüglich den Reisepass seinem Besitzer wieder auszufolgen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40104180","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
