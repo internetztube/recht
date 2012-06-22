@@ -13,31 +13,28 @@ language_status: "official"
 # Lebensmittelhygiene-Direktvermarktungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40076353","since":"2006-03-11"} -->
+<!-- {"label":"§ 1","id":"NOR40140393","since":"2012-06-22","amended_by":"BGBl. II Nr. 210/2012"} -->
 
 **Geltungsbereich**
-§ 1. Diese Verordnung regelt die direkte Abgabe kleiner Mengen bestimmter Lebensmittel an den Endverbraucher oder an örtliche Einzelhandelsunternehmen, die diese direkt an den Endverbraucher abgeben.
+§ 1. Diese Verordnung regelt die Hygieneanforderungen bei der direkten Abgabe kleiner Mengen bestimmter Lebensmittel an den Endverbraucher oder an örtliche Einzelhandelsunternehmen, die diese direkt an den Endverbraucher abgeben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40076354","since":"2006-03-11"} -->
+<!-- {"label":"§ 2","id":"NOR40140394","since":"2012-06-22","amended_by":"BGBl. II Nr. 210/2012"} -->
 
-**Wild lebende Fische und wild wachsende pflanzliche Lebensmittel**
-§ 2. Lebensmittelunternehmer, die geschlachtete (einschließlich Entbluten, Köpfen, Ausnehmen, Entfernen der Flossen), wild lebende Fische oder gesammelte, wild wachsende pflanzliche Lebensmittel gemäß § 1 abgeben, haben folgende Vorschriften einzuhalten:
+**Fische und pflanzliche Erzeugnisse**
+§ 2. Lebensmittelunternehmer, die geschlachtete (einschließlich Entbluten, Köpfen, Ausnehmen, Entfernen der Flossen, Kühlung und Umhüllung für die Beförderung), wild lebende Fische oder Fische aus eigenen Aquakulturanlagen oder gesammelte, wild wachsende pflanzliche Erzeugnisse oder Erzeugnisse pflanzlichen Ursprungs aus eigenem Anbau gemäß § 1 abgeben, haben folgende Vorschriften einzuhalten:
 - 1. Es ist soweit das nach dem jeweiligen Stand der Wissenschaft möglich und nach der Verkehrsauffassung nicht unzumutbar ist, sicherzustellen, dass die Primärerzeugnisse vor Kontaminationen geschützt werden.
 - 2. Die für die Abgabe und damit zusammenhängenden Vorgänge verwendeten Anlagen, Behälter, Transportkisten, Ausrüstungen und Fahrzeuge müssen bei ihrer Verwendung sauber sein. Mehrwegbehälter, Transportkisten, Ausrüstungen und Fahrzeuge sind nach jeder Verwendung zu reinigen und erforderlichenfalls in geeigneter Weise zu desinfizieren.
 - 3. Lebensmittelunternehmer, die geschlachtete Fische abgeben, müssen die Erzeugnisse bei einer Temperatur lagern und befördern, die jener von Schmelzeis entspricht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40076355","since":"2006-03-11"} -->
+<!-- {"label":"§ 3","id":"NOR40140395","since":"2012-06-22","amended_by":"BGBl. II Nr. 210/2012"} -->
 
 **Rohmilch und Rohrahm**
-§ 3. Lebensmittelunternehmer, die Rohmilch oder Rohrahm, von Tieren aus eigener Haltung stammend, gemäß § 1 abgeben, haben zusätzlich zu den Bestimmungen des § 2 Z 1 und 2 folgende Vorschriften einzuhalten:
-- 1. Die §§ 2 bis 5 der Verordnung über Rohmilch und Rohrahm (Rohmilchverordnung), BGBl. II Nr. 106/2006 in der jeweils geltenden Fassung.
-- 2. Rohmilch muss folgende Kriterien erfüllen:
-  - a) Rohe Kuhmilch: Keimzahl bei 30°C (pro ml): ≤ 50 000;
-  - b) Rohmilch von anderen Tierarten: Keimzahl bei 30°C (pro ml):
-≤ 500 000.
-- 3. Rohrahm darf nur aus Rohmilch, die die Kriterien gemäß Z 2 erfüllt, hergestellt werden.
+§ 3. Lebensmittelunternehmer, die Rohmilch oder Rohrahm, von Tieren aus eigener Haltung stammend, gemäß § 1 abgeben, haben folgende Vorschriften einzuhalten:
+- 1. § 2 Z 1 und 2.
+- 2. §§ 2 bis 6 der Rohmilchverordnung, BGBl. II Nr. 106/2006, in der jeweils geltenden Fassung.
+- 3. Der abgegebene Rohrahm darf nur aus Rohmilch, welche die Kriterien gemäß § 6 der Rohmilchverordnung erfüllt, hergestellt sein.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40076356","since":"2006-03-11"} -->
@@ -83,12 +80,12 @@ erforderlichenfalls müssen die Tiere entblutet werden. Es müssen insbesondere 
 - 3. Bei der Abgabe ist das Fleisch in geeigneter Weise mit dem Hinweis „Wildbret aus Direktvermarktung“ unter Nennung des Jagdgebietes zu kennzeichnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40076360","since":"2006-03-11"} -->
+<!-- {"label":"§ 8","id":"NOR40140396","since":"2012-06-22","amended_by":"BGBl. II Nr. 210/2012"} -->
 
 **Geflügel- und Kaninchenfleisch**
 § 8. Landwirtschaftliche Lebensmittelunternehmer, die insgesamt weniger als 10 000 Stück Hühner, Enten, Gänse, Puten oder 5000 Stück Kaninchen aus eigener Produktion jährlich in ihrem Unternehmen schlachten und das Fleisch dieser Tiere gemäß § 1 vermarkten, haben folgende Vorschriften einzuhalten:
 - 1. Die Tiere müssen im Herkunftsbetrieb regelmäßig einer Kontrolle durch einen amtlichen oder zugelassenen Tierarzt hinsichtlich Tierseuchen, Zoonosen und Rückstände unterzogen werden. Diese Kontrollen sind mindestens einmal jährlich durchzuführen.
-- 2. Die Tiere beziehungsweise die Tierkörper sind vor und nach der Schlachtung vom Betriebsinhaber oder von einer von ihm beauftragten kundigen Person zu untersuchen, um festzustellen, ob
+- 2. Die Tiere beziehungsweise die Tierkörper sind vor und nach der Schlachtung von einer dafür ausgebildeten Person zu untersuchen, um festzustellen, ob
   - a) bei der letzten Kontrolle gemäß Z 1 Tierseuchen, Zoonosen, unzulässige Rückstände oder Anwendung von Arzneimitteln festgestellt wurden;
   - b) Anzeichen einer anzeigepflichtigen Tierseuche oder einer Krankheit oder Erscheinungen vorliegen, die das Fleisch zum menschlichen Verzehr ungeeignet machen;
   - c) unzulässige Rückstände zu erwarten sind.
