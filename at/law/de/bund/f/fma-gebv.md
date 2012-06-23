@@ -43,7 +43,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40138299","since":"2012-04-13","amended_by":"BGBl. II Nr. 125/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40140432","since":"2012-06-23","amended_by":"BGBl. II Nr. 211/2012"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2004 in Kraft. Sie ist auf zum Zeitpunkt ihres In-Kraft-Tretens anhängige Verwaltungsverfahren nicht anzuwenden.
 (2) Z 9, Z 51a, Z 52, Z 52a sowie die Z 73 bis 76 im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 234/2005 treten mit 10. August 2005 in Kraft.
@@ -52,9 +52,10 @@ language_status: "official"
 (5) Z 33a bis 33e im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 350/2009 treten mit 1. November 2009 in Kraft.
 (6) Z 27 bis 32f sowie Z 33f bis 33k im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 273/2011 treten mit 1. September 2011 in Kraft.
 (7) Z 17 bis 19a samt Überschrift in Teil 2 Abschnitt 2 in der Fassung der Verordnung BGBl. II Nr. 125/2012 treten mit 15. April 2012 in Kraft.
+(8) Teil 2 Abschnitt 2 Z 9y, Z 9z und Z 10a in der Fassung der Verordnung BGBl. II Nr. 211/2012 treten mit 30. Juni 2012 in Kraft. Teil 2 Abschnitt 2 Z 73 bis 75 in der Fassung der Verordnung BGBl. II Nr. 211/2012 treten mit 1. September 2012 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40138300","since":"2012-04-15","amended_by":"BGBl. II Nr. 125/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40140433","since":"2012-06-23","amended_by":"BGBl. II Nr. 211/2012"} -->
 
 | 2. Teil Gebühren 1. Abschnitt Allgemeine Gebühren |
 | Euro |
@@ -237,4 +238,4 @@ language_status: "official"
 | 73. | Zulassung als qualifizierter Anleger (§ 1 Abs. 1 Z 5a lit. d und e des Kapitalmarktgesetzes – KMG, BGBl. Nr. 625/1991 Art. I, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 78/2005) …………………………………. | 200 |
 | 74. | Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1 KMG, § 74 BörseG) …... | 250 |
 | 75. | Bewilligung der Nichtaufnahme bestimmter Angaben in einem Prospekt (§ 7 Abs. 6 KMG, § 74 BörseG) .………………………………………….…………. | 75 |
-| 76. | Billigung von Prospekten (§ 8a Abs. 1 KMG, § 74 BörseG) ……………….….. | 800 |
+| 76. | (Anm.: aufgehoben durch BGBl. II Nr. 211/2012) |
