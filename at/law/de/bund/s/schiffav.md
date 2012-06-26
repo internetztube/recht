@@ -349,8 +349,9 @@ language_status: "official"
 (2) §§ 28 Abs. 1 und 29 dieser Verordnung gelten nicht für schwimmende Geräte auf Binnengewässern, für die vor dem 1. Jänner 2009 die Zulassung gemäß § 102 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997, erteilt wurde.
 (3) Abs. 1 und 2 gelten nicht für Fahrzeuge und schwimmende Geräte, die den Bestimmungen dieser Verordnung bereits entsprechen.
 
-## § 47
-<!-- {"label":"§ 47","id":"NOR40109480","since":"2009-09-01"} -->
+## § 57
+<!-- {"label":"§ 57","id":"NOR40140582","since":"2012-06-26","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Inkrafttreten**
-§ 47. Diese Verordnung tritt am 1. September 2009 in Kraft.
+§ 57. (1) Diese Verordnung tritt am 1. September 2009 in Kraft.
+(2) Das Inhaltsverzeichnis zum 4. und 5. Abschnitt, § 1 Abs. 1 bis 4, der 4. Abschnitt samt Überschrift sowie der 5. Abschnitt samt Überschrift in der Fassung BGBl. II Nr. 215/2012 treten mit 1. Juli 2012 in Kraft.
