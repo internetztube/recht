@@ -618,7 +618,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (12) Bescheide zur Bestellung von Betriebsleitern von Anschlussbahnen gemäß § 48 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007, die vor dem 1. Jänner 2008 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung. Bescheide zur Bestellung von Betriebsleitern von Hauptbahnen, Nebenbahnen und Straßenbahnen gemäß § 48 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 208/2009, die vor dem 1. Jänner 2010 erlassen wurden, bleiben unberührt und gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40128662","since":"2011-05-12","amended_by":"BGBl. II Nr. 156/2011"} -->
+<!-- {"label":"§ 53","id":"NOR40140565","since":"2012-06-26","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Inkrafttreten**
 § 53. (1) Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
@@ -626,6 +626,7 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 (3) Die Bestimmungen der §§ 1 Abs. 7 und 48 bis 52 sowie die Anhänge 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 281/2007 treten am 1. Jänner 2008 in Kraft.
 (4) Die Bestimmungen des § 37a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 156/2011 treten am 1. Jänner 2012 in Kraft.
 (5) Die Bestimmungen der §§ 26a Abs. 3 und 4, 38 Abs. 5, 39 Abs. 4, 40 Abs. 3, 41 Abs. 4, 41a samt Überschrift und 50 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 156/2011 treten mit Ablauf des Tages ihrer Kundmachung in Kraft, gleichzeitig treten die Bestimmungen der § 6 Abs. 2 zweiter Satz und §§ 7 Abs. 7 sowie 46 Abs. 4 zweiter Satz außer Kraft.
+(6) § 1 Abs. 1 bis 5 und Abs. 7 in der Fassung BGBl. II Nr. 215/2012 tritt mit 1. Juli 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40091423","since":"2008-01-01","amended_by":"BGBl. II Nr. 281/2007"} -->
