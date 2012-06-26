@@ -703,10 +703,11 @@ heranzuziehen. Für die Verzinsung der Errichtungskosten sind bei Fremdfinanzier
 § 58. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr betreffend Schifffahrtsanlagen sowie sonstige Anlagen und Arbeiten an Wasserstraßen (Schifffahrtsanlagenverordnung), BGBl. Nr. 334/1991, zuletzt geändert durch BGBl. II Nr. 249/2005, außer Kraft.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40101421","since":"2008-08-28"} -->
+<!-- {"label":"§ 59","id":"NOR40140596","since":"2012-06-26","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Inkrafttreten**
-§ 59. Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
+§ 59. (1) Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
+(2) Das Inhaltsverzeichnis in der Fassung BGBl. II Nr. 215/2012 tritt mit 1. Juli 2012 in Kraft. § 1 Abs. 3, die Überschrift des 4. Teils sowie die §§ 31 bis 40 und § 56 Abs. 2 treten mit Ablauf des 30. Juni 2012 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40101422","since":"2008-08-28"} -->

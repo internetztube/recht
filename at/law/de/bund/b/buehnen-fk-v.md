@@ -163,7 +163,7 @@ angeführten Ausbildungsinhalten entspricht, nachdem diese Person über die nich
 (2) Der Nachweis der Fachkenntnisse im Sinne dieser Verordnung wird weiters durch das Lehrabschlusszeugnis im Lehrberuf Veranstaltungstechnik erbracht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40086286","since":"2007-01-11","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40140557","since":"2012-06-26","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 10. (1) § 1 Abs. 3, 6 und 7 tritt mit 1. Jänner 2004 in Kraft, die übrigen Bestimmungen treten mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
@@ -172,3 +172,4 @@ angeführten Ausbildungsinhalten entspricht, nachdem diese Person über die nich
 (4) Einrichtungen, denen eine Ermächtigung gemäß § 8 dieser Verordnung erteilt wird, dürfen binnen drei Jahren ab Ermächtigung Zeugnisse gemäß § 5 an Personen ausstellen, die vor In-Kraft-Treten dieser Verordnung an dieser Einrichtung eine Ausbildung zum Nachweis der Fachkenntnisse für die Vorbereitung und Organisation von bühnentechnischen oder beleuchtungstechnischen Arbeiten nachweislich absolviert haben, wenn der Inhalt dieser Ausbildung weitgehend dem § 2 entspricht und die Ausbildung mit einer Prüfung abgeschlossen wurde. Eine solche Ausbildung gilt als Ausbildung zum Nachweis der Fachkenntnisse im Sinne dieser Verordnung.
 (5) Gemäß § 95 Abs. 1 ASchG wird festgelegt, dass die zuständige Behörde von § 1 Abs. 3 und 6 keine Ausnahme zulassen darf.
 (6) § 1 Abs. 7 und § 6, jeweils in der Fassung BGBl. II Nr. 13/2007, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(7) § 6 Abs. 7 in der Fassung BGBl. II Nr. 215/2012 tritt mit 1. Juli 2012 in Kraft.

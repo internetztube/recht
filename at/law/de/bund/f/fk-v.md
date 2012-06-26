@@ -243,7 +243,7 @@ nachweist.
 - 5. Einrichtungen des berufsbildenden mittleren und höheren Schulwesens.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40086280","since":"2007-02-01"} -->
+<!-- {"label":"§ 16","id":"NOR40140561","since":"2012-06-26","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 16. (1) Zeugnisse über den Nachweis von Fachkenntnissen, die vor In-Kraft-Treten dieser Verordnung durch Unterrichtsanstalten oder ermächtigte Einrichtungen gemäß § 7 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, oder durch ermächtigte Einrichtungen gemäß § 5 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für die Vorbereitung und Organisation von bestimmten Arbeiten unter elektrischer Spannung über 1 kV, BGBl. Nr. 10/1982, ausgestellt wurden, gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung.
@@ -260,6 +260,7 @@ nachweist.
 - 3. die gemäß § 119 Abs. 1 ASchG als Bundesgesetz geltenden § 31 Abs. 6 bis 8 und § 32 Abs. 2 sowie Anhang 5 hinsichtlich des Nachweises über Taucherarbeiten (Ausbildung für Taucherarbeiten) sowie der Ausbildung als Taucher/in und als Signalperson der Druckluft- und Taucherarbeitenverordnung, BGBl. Nr. 501/1973, zuletzt geändert durch BGBl. II Nr. 358/2004.
 (10) § 2, § 8 Abs. 1 Z 3 und § 9 Abs. 2 Z 2 treten jeweils hinsichtlich Taucharbeiten (Tätigkeit als Signalperson) mit 1. Jänner 2008 in Kraft. Für die Zulassung zum Ausbildungsgebiet „Durchführung von Sprengarbeiten unter Wasser“ (§ 6 Z 3 lit. c) sind bis dahin ausreichende Tauchkenntnisse in geeigneter Form nachzuweisen.
 (11) Im Übrigen tritt diese Verordnung mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
+(12) § 12 Abs. 7, § 13 Abs. 1 und § 14 Abs. 1 in der Fassung BGBl. II Nr. 215/2012 treten mit 1. Juli 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40086385","since":"2007-02-01"} -->
