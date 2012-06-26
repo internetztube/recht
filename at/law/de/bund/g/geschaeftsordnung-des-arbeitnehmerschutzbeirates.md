@@ -71,7 +71,8 @@ language_status: "official"
 § 5. Teilnehmer/innen an Sitzungen des Arbeitnehmerschutzbeirates und der Fachausschüsse sind zur Verschwiegenheit über Inhalt und Ergebnis der Beratungen verpflichtet. Davon ausgenommen ist die Berichterstattung an die entsendende oder beiziehende Institution.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12110246","since":"1995-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40140563","since":"2012-06-26","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Inkrafttreten**
-§ 6. Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
+(2) § 4 Abs. 1 in der Fassung BGBl. II Nr. 215/2012 tritt mit 1. Juli 2012 in Kraft.
