@@ -39,7 +39,7 @@ language_status: "official"
 (3) Scheidet ein/e öffentlich-rechtlicher Bediensteter/Bedienstete aus dem Dienststand oder ein/e Bediensteter/Bedienstete aus dem privatrechtlichen Dienstverhältnis aus, ist der Dienstausweis von der bisherigen Dienstbehörde/Personalstelle einzuziehen. Gleichzeitig sind alle damit verbundenen Berechtigungen zu widerrufen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40108612","since":"2009-07-15"} -->
+<!-- {"label":"§ 5","id":"NOR40140698","since":"2012-06-28","amended_by":"BGBl. II Nr. 217/2012"} -->
 
 **Inhalt**
 § 5. (1) Der Dienstausweis hat folgende Daten zu enthalten:
@@ -59,6 +59,4 @@ language_status: "official"
   - g) Schriftzug „a.sign premium“ und Kartennummer des Dienstausweises,
   - h) Schriftzug „Gebührenbefr. § 2 GebG“.
 (2) Der Dienstausweis für Bedienstete der Zentralleitung enthält zusätzlich auf der Rückseite den Schriftzug „BM Arbeit, Soziales u Konsumentenschutz“ oder „BMASK – Zentral-Arbeitsinspektorat“.
-(3) Der Dienstausweis für Bedienstete der Arbeitsinspektorate enthält zusätzlich auf der Vorderseite folgende Daten:
-  - a) gegebenenfalls die zutreffende Funktionsbezeichnung (Arbeitsinspektor, Arbeitsinspektorin, Verwaltungskraft, Arbeitsinspektionsarzt, Arbeitsinspektionsärztin oder Entgeltberechner),
-  - b) Schriftzug „Dienstausweis gem. §4 ArbIG“.
+(3) Ferner kann der Dienstausweis auf der Vorderseite (Bildseite) die Bezeichnung der Funktion und/oder einer bestimmten Befugnis enthalten.
