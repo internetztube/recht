@@ -56,10 +56,11 @@ language_status: "official"
 (2) Fremdwährungspositionen sind unter Zugrundelegung des EuroReferenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag in Euro umzurechnen. Ist für eine Währung kein EuroReferenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40116897","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40140814","since":"2012-06-28","amended_by":"BGBl. II Nr. 218/2012"} -->
 
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft und ist auf Meldungen zu einem nach dem 31. Dezember 2007 endenden Geschäftsjahr anzuwenden.
 (2) Die Anlagen in der Fassung der Verordnung BGBl. II Nr. 88/2010 treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmals auf die Meldungen zu einem nach dem 31. Dezember 2009 endenden Geschäftsjahr anzuwenden.
+(3) § 5b in der Fassung der Verordnung BGBl. II Nr. 218/2012 tritt mit 30. Juni 2012 in Kraft und ist auf Meldungen zu einem nach dem 31. Dezember 2011 endenden Geschäftsjahr anzuwenden.
 
 ## Anl. 1/1
 <!-- {"label":"Anl. 1/1","id":"NOR40116899","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
