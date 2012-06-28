@@ -93,6 +93,12 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 
 § 11. Der Risikoausweis gemäß den Anlagen B3 und C3 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40140803","since":"2012-06-28","amended_by":"BGBl. II Nr. 218/2012"} -->
+
+**Kreditinstitute-Verbund**
+§ 11a. Den für übergeordnete Kreditinstitute geltenden Meldepflichten dieser Verordnung hat für den Kreditinstitute-Verbund die Zentralorganisation nachzukommen.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40116836","since":"2010-03-19","amended_by":"BGBl. II Nr. 88/2010"} -->
 
@@ -130,7 +136,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (2) Eine Übermittlung der Meldungen an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40135175","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
+<!-- {"label":"§ 17","id":"NOR40140802","since":"2012-06-28","amended_by":"BGBl. II Nr. 218/2012"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -139,6 +145,7 @@ hinsichtlich jedes Mitgliedstaates und Drittlandes zu melden haben, in dem Aktiv
 (4) Die Anlagen in der Fassung der Verordnung BGBl. II Nr. 88/2010 sind erstmals auf die Meldung zum Stichtag 30. Juni 2010 anzuwenden.
 (5) § 5 Abs. 1 Z 4 und die Anlage A3d in der Fassung der Verordnung BGBl. II Nr. 297/2010 sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2010 anzuwenden.
 (6) § 5 Abs. 1 Z 4 und Abs. 2, § 9 Abs. 1 Z 4 sowie die Anlagen A1a, A3d, B3d und C3d in der Fassung der Verordnung BGBl. II Nr. 463/2011 sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2011 anzuwenden.
+(7) § 11a in der Fassung der Verordnung BGBl. II Nr. 218/2012 ist erstmals auf Meldungen zum Meldestichtag 30. Juni 2012 anzuwenden.
 
 ## Anl. 1/1a
 <!-- {"label":"Anl. 1/1a","id":"NOR40135176","since":"2011-12-30","amended_by":"BGBl. II Nr. 463/2011"} -->
