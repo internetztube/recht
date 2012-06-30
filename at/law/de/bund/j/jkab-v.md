@@ -42,6 +42,11 @@ language_status: "official"
 
 § 5a. Bei Kreditinstitutsgruppen, deren übergeordnetes Institut eine Finanz-Holdinggesellschaft oder eine Mutterfinanz-Holdinggesellschaft oder eine EWR-Mutterfinanz-Holdinggesellschaft mit Sitz in einem anderen Mitgliedstaat gemäß § 30 Abs. 2 BWG ist, hat das übergeordnete Kreditinstitut die Meldung gemäß § 4 oder § 5 sowohl unter Einbeziehung als auch unter Ausklammerung dieser Finanz-Holdinggesellschaft oder Mutterfinanz-Holdinggesellschaft oder EWR-Mutterfinanz-Holdinggesellschaft mit Sitz in einem anderen Mitgliedstaat (mehrfache Konsolidierung) vorzunehmen.
 
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40140815","since":"2012-06-30"} -->
+
+§ 5b. Den für übergeordnete Kreditinstitute geltenden Meldepflichten dieser Verordnung hat für den Kreditinstitute-Verbund die Zentralorganisation nachzukommen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40085426","since":"2007-01-01"} -->
 
