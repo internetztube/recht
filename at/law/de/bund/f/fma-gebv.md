@@ -55,7 +55,7 @@ language_status: "official"
 (8) Teil 2 Abschnitt 2 Z 9y, Z 9z und Z 10a in der Fassung der Verordnung BGBl. II Nr. 211/2012 treten mit 30. Juni 2012 in Kraft. Teil 2 Abschnitt 2 Z 73 bis 75 in der Fassung der Verordnung BGBl. II Nr. 211/2012 treten mit 1. September 2012 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40140433","since":"2012-06-23","amended_by":"BGBl. II Nr. 211/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40140434","since":"2012-06-30","amended_by":"BGBl. II Nr. 211/2012"} -->
 
 | 2. Teil Gebühren 1. Abschnitt Allgemeine Gebühren |
 | Euro |
@@ -95,7 +95,10 @@ language_status: "official"
 | 9v. | Bewilligung der Rückkehr zum Basisindikatoransatz gemäß § 22j BWG (§ 22i Abs. 2 BWG) ……………………………………………………………….…… | 2 000 |
 | 9w. | Bewilligung der Rückkehr zum Basisindikatoransatz gemäß § 22j BWG oder zum Standardansatz gemäß § 22k BWG (§ 22i Abs. 3 BWG) …………….….... | 2 000 |
 | 9x. | Bewilligung der Verwendung eines alternativen Indikators für die Berechnung des Mindesteigenmittelerfordernisses für die Geschäftsfelder Privatkundengeschäft und Firmenkundengeschäft (§ 22k Abs. 8 BWG) ……..… | 5 500 |
+| 9y. | Bewilligung der Kündigung oder vorzeitigen Rückzahlung des hybriden Kapitals (§ 23 Abs. 4b BWG) ............................................................................................. | 500 |
+| 9z. | Bewilligung der nachträglichen Ersatzbeschaffung (§ 23 Abs. 7 Z 5 und Abs. 8 Z 1 BWG) ............................................................................................................. | 500 |
 | 10. | Bewilligung für Gewicht 20 vH für andere als auf Veranlagungen gegebene Garantien, die auf Rechts- und Verwaltungsvorschriften beruhen und die von Kreditgarantiegemeinschaften, die den Status eines Kreditinstitutes besitzen, den ihnen angeschlossenen Kunden geboten werden (§ 27 Abs. 3 Z 2 lit. e BWG)………..…………………………………………………………………... | 500 |
+| 10a. | Bewilligung der Bildung eines Kreditinstitute-Verbundes (§ 30a Abs. 3 BWG).... | 3 000 |
 | Bausparkassengesetz | Euro |
 | 11. | Bewilligung der treuhändigen Entgegennahme von Bauspareinlagen (§ 6 Abs. 1 des Bausparkassengesetzes - BSpG, BGBl. Nr. 532/1993 Art. III, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 97/2001) ……………………….. | 500 |
 | 12. | Genehmigung der Änderung des Geschäftsplanes einer Bausparkasse und der Allgemeinen Bedingungen für das Bauspargeschäft (§ 7 Abs. 1 BSpG) ….…… | 500 |
