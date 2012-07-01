@@ -22,17 +22,17 @@ language_status: "official"
 (2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe” bezeichnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40002071","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 2","id":"LBG40014141","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
 
 **2. Abschnitt**
 **Bezüge und Sonderzahlungen**
 **§ 2**
 **Ausgangsbetrag**
-(1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.267,30 Euro.
+(1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.418,62 Euro.
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40003987","since":"2004-07-01","amended_by":"LGBl. Nr. 16/2004"} -->
+<!-- {"label":"§ 3","id":"LBG40014142","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
 
 **§ 3**
 **Höhe der Bezüge**
@@ -53,7 +53,7 @@ language_status: "official"
 des Ausgangsbetrages nach § 2.
 (2) Hätte ein Organ gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1, gebührt ihm nur der jeweils höchste Bezug.
 (3) Der Präsident des Landtages sowie jeder Klubobmann im Landtag haben innerhalb von vier Wochen nach Übernahme der Funktion zu erklären, ob auf die weitere Ausübung eines Berufes mit Erwerbsabsicht verzichtet wird.
-(4) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach den bezügerechtlichen Regelungen des Bundes, der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2001, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
+(4) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach den bezügerechtlichen Regelungen des Bundes, der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12007105","since":"1998-07-01"} -->
@@ -72,12 +72,12 @@ des Ausgangsbetrages nach § 2.
 Außer den Bezügen gebührt dem Organ für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von einem Sechstel der Summe der Bezüge, die ihm nach diesem Gesetz für das betreffende Kalendervierteljahr tatsächlich zustehen (13. und 14. Monatsbezug).
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40003988","since":"2004-07-01","amended_by":"LGBl. Nr. 16/2004"} -->
+<!-- {"label":"§ 6","id":"LBG40014143","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
 
 **§ 6**
 **Bezugsfortzahlung**
 (1) Haben Organe keinen Anspruch auf die Fortsetzung einer Erwerbstätigkeit, gebührt ihnen bei Beendigung ihrer Funktionsausübung auf Antrag eine Fortzahlung von 75 % der monatlichen Bezüge unter anteilsmäßiger Berücksichtigung der Sonderzahlungen.
-(1a) Bestehen Einkünfte nach § 2 Abs. 3 Z 5 bis 7 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003, bzw. Ansprüche auf solche Einkünfte, ist jeweils ein Zwölftel dieser Jahreseinkünfte von den monatlichen Bezugsfortzahlungsansprüchen nach Abs. 1 in Abzug zu bringen.
+(1a) Bestehen Einkünfte nach § 2 Abs. 3 Z 5 bis 7 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2012, bzw. Ansprüche auf solche Einkünfte, ist jeweils ein Zwölftel dieser Jahreseinkünfte von den monatlichen Bezugsfortzahlungsansprüchen nach Abs. 1 in Abzug zu bringen.
 (2) Der Anspruch auf Bezugsfortzahlung besteht nur solange, als nicht ein Anspruch auf Geldleistungen
 - 1. für die Ausübung einer neuerlichen Funktion nach diesem Gesetz, nach vergleichbaren bundes- oder landesrechtlichen Vorschriften oder für eine Funktion im Rahmen der Europäischen Gemeinschaften,
 - 2. für eine sonstige Erwerbstätigkeit oder
@@ -124,7 +124,7 @@ besteht.
 (6) Ändern sich die für die Berechnung maßgebenden Verhältnisse wesentlich und auf Dauer, ist eine Neuberechnung durchzuführen. Das Mitglied des Burgenländischen Landtages hat derartige Änderungen anzuzeigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40002475","since":"2002-02-07","amended_by":"LGBl. Nr. 25/2002"} -->
+<!-- {"label":"§ 10","id":"LBG40014144","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
 
 **§ 10**
 **Vergütung für Dienstreisen**
@@ -132,7 +132,7 @@ besteht.
 - 1. des Landeshauptmannes, des Landeshauptmannstellvertreters und der Mitglieder der Burgenländischen Landesregierung,
 - 2. der Mitglieder des Burgenländischen Landtages im Auftrag des Präsidenten des Landtages und
 - 3. des Amtsführenden Präsidenten und Vizepräsidenten des Landesschulrates sowie des Direktors des Landes-Rechnungshofes
-sind nach den für Landesbeamte der höchsten Gebührenstufe geltenden Bestimmungen der Reisegebührenvorschrift 1955 abzugelten, soweit in Abs. 2 nicht anderes bestimmt wird.
+sind nach den nach den Bestimmungen des 3. Hauptstücks des Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, LGBl. Nr. 67, in der für die Landesbeamtinnen und Landesbeamten jeweils geltenden Fassung abzugelten, soweit in Abs. 2 nicht anderes bestimmt wird.
 (2) Für die im Abs. 1 Z 1 angeführten Organe ist die Nächtigungsgebühr in der Höhe der tatsächlichen Kosten festzusetzen. Diesen Organen gebührt für Reisen im Inland keine Tagesgebühr.
 (3) Die Abs. 1 und 2 sind auf Dienstreisen insoweit nicht anzuwenden, als ihre Kosten vom Land unmittelbar getragen werden (Staatsreisen).
 
@@ -178,10 +178,10 @@ in die vom jeweiligen Organ ausgewählte Pensionskasse oder an ein von ihm ausge
 - 2. ist für das Organ ein Beitrag von 10% der gemäß Z 1 verringerten Bezüge und Sonderzahlungen an die Pensionskasse zu leisten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12007116","since":"1998-07-01"} -->
+<!-- {"label":"§ 15","id":"LBG40014147","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
 
 **6. Abschnitt**
-**Schlußbestimmungen**
+**Übergangs- und Schlussbestimmungen**
 **§ 15**
 **Verzichtsverbot**
 Die Organe dürfen auf Geldleistungen nach diesem Gesetz nicht verzichten.
@@ -194,21 +194,25 @@ Die Organe dürfen auf Geldleistungen nach diesem Gesetz nicht verzichten.
 Auf das Verfahren nach diesem Gesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12007118","since":"1998-07-01"} -->
+<!-- {"label":"§ 17","id":"LBG40014148","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
 
 **§ 17**
 **Verweisungen auf andere Gesetze**
 Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
-- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997,
-- 2. Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 79/1997,
-- 3. Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 471/1995,
-- 4. Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der für die Landesbeamten jeweils geltenden Fassung,
-- 5. Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 64/1997.
+- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 59/2012,
+- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012,
+- 3. Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011,
+- 4. Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330, in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2008,
+- 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2012.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12007119","since":"1998-07-01"} -->
+<!-- {"label":"§ 18","id":"LBG40014149","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
 
 **§ 18**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Juli 1998 in Kraft.
 (2) Personen, die am 1. Juli 1998 die Funktion des Präsidenten des Landtages oder eines Klubobmannes ausüben, haben die Erklärung gemäß § 3 Abs. 3 bis längstens 31. Juli 1998 abzugeben.
+(3) In der Fassung des Gesetzes LGBl. Nr 7/2013 treten in Kraft:
+- 1. § 2 Abs 1, § 3 Abs. 4, § 6 Abs. 1a, § 10 Abs. 1, § 12 Abs. 1, 2 und 4, § 17 Z 1 bis 5, § 19 Abs. 2 und die Überschrift zum 6. Abschnitt mit 1. Juli 2012,
+- 2. § 11 Abs. 1a und 2, § 12 Abs. 3 und § 19 Abs. 1 mit 1. Jänner 2013.
+(4) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für die Kalenderjahre 2010, 2011, 2012 und 2013 nach § 11 Abs. 14, 15, 16, 17, 18, 19 und 20 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
