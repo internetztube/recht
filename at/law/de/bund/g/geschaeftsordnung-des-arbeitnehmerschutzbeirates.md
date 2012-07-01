@@ -47,12 +47,12 @@ language_status: "official"
 (3) Sind auf Grund des Beratungsgegenstandes mehrere Sitzungen des Arbeitnehmerschutzbeirates notwendig, ist zusätzlich ein zusammenfassender Bericht über die Ergebnisse der Sitzungen, der auch allenfalls abweichende Standpunkte der einzelnen Institutionen zu enthalten hat, anzufertigen. Der Bericht ist dem Bundesminister für Arbeit und Soziales sowie den Institutionen, die zu den Sitzungen eingeladen wurden, zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12110244","since":"1995-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40140562","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Fachausschüsse**
 § 4. (1) Fachausschüsse werden vom Arbeitnehmerschutzbeirat zur Vorbereitung der Beratungen des Arbeitnehmerschutzbeirates nach Bedarf eingesetzt. Fachausschüsse werden entweder für einen bestimmten Beratungsgegenstand im Einzelfall oder als ständiger Fachausschuß für regelmäßig zu behandelnde Beratungsgegenstände eingerichtet. Jedem Fachausschuß gehören an:
 - 1. ein/e Vertreter/in des Zentral-Arbeitsinspektorates,
-- 2. ein/e Vertreter/in des Verkehrs-Arbeitsinspektorates,
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 215/2012)
 - 3. ein/e Vertreter/in der Bundesarbeitskammer,
 - 4. ein/e Vertreter/in der Wirtschaftskammer Österreich,
 - 5. ein/e Vertreter/in des Österreichischen Gewerkschaftsbundes und
