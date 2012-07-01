@@ -198,12 +198,12 @@ Der Gemeinderat kann den sonstigen Mitgliedern des Gemeinderates einen einheitli
 Den Mitgliedern des Gemeinderates und der Gemeinderatsausschüsse gebührt - sofern sie nicht einen Bezug nach den §§ 6 bis 21 erhalten - für die Teilnahme an einer Sitzung ein Sitzungsgeld in der Höhe von 35 Euro.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12007000","since":"1998-07-01"} -->
+<!-- {"label":"§ 23","id":"LBG40014153","since":"2012-07-01","amended_by":"LGBl. Nr. 8/2013"} -->
 
 **§ 23**
 **Vergütung für Dienstreisen**
-(1) Bei auswärtigen Dienstreisen gebühren den Mitgliedern der Organe der Gemeinden außer dem Ersatz der Barauslagen für die Fahrt mit dem billigsten Massenbeförderungsmittel (Bahn, Autobus) die nach der jeweils in Geltung stehenden Reisegebührenvorschrift einem Gemeindebeamten der Dienstklasse VI, Gehaltsstufe 1, zustehenden Tages- und Nächtigungsgebühren.
-(2) Für die Benützung eines eigenen Kraftfahrzeuges zur Durchführung von Dienstreisen erhalten die Mitglieder der Organe der Gemeinden anstelle der Barauslagen für ein Massenbeförderungsmittel eine besondere Entschädigung (Kilometergeld). Die Höhe der besonderen Entschädigung bestimmt sich nach der jeweils in Geltung stehenden Reisegebührenvorschrift für Gemeindebeamte.
+(1) Bei auswärtigen Dienstreisen gebühren den Mitgliedern der Organe der Gemeinden außer dem Ersatz der Barauslagen für die Fahrt mit dem billigsten Massenbeförderungsmittel (Bahn, Autobus) die einer Gemeindebeamtin oder einem Gemeindebeamten jeweils zustehenden Tages- und Nächtigungsgebühren.
+(2) Für die Benützung eines eigenen Kraftfahrzeuges zur Durchführung von Dienstreisen erhalten die Mitglieder der Organe der Gemeinden anstelle der Barauslagen für ein Massenbeförderungsmittel eine besondere Entschädigung (Kilometergeld). Die Höhe der besonderen Entschädigung bestimmt sich nach den für Gemeindebeamtinnen und Gemeindebeamten jeweils geltenden reisegebührenrechtlichen Vorschriften.
 (3) Die Reisekosten gemäß Abs. 1 und 2 können auf Beschluß des Gemeinderates auch in Form eines Pauschales gewährt werden.
 
 ## § 24
@@ -265,10 +265,10 @@ Der Bürgermeister kann sich durch Erklärung zur Leistung eines Beitrages in ei
 - 2. ist von der jeweiligen Gemeinde für den Bürgermeister ein Beitrag von 10% der gemäß Z 1 verringerten Bezüge und Sonderzahlungen an die Pensionskasse zu leisten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12007007","since":"1998-07-01"} -->
+<!-- {"label":"§ 30","id":"LBG40014156","since":"2012-07-01","amended_by":"LGBl. Nr. 8/2013"} -->
 
 **9. Abschnitt**
-**Schlußbestimmungen**
+**Übergangs- und Schlussbestimmungen**
 **§ 30**
 **Verfahren**
 Über strittige Bezüge, Sitzungsgelder und Reisekosten hat der Gemeinderat mit Bescheid zu entscheiden.
@@ -281,14 +281,14 @@ Der Bürgermeister kann sich durch Erklärung zur Leistung eines Beitrages in ei
 Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG12007008","since":"1998-07-01"} -->
+<!-- {"label":"§ 31","id":"LBG40014157","since":"2012-07-01","amended_by":"LGBl. Nr. 8/2013"} -->
 
 **§ 31**
 **Verweisungen auf andere Gesetze**
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
-- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997,
-- 2. Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 64/1997,
-- 3. Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der für die Landesbeamten jeweils geltenden Fassung.
+- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 59/2012,
+- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012,
+- 3. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2012.
 (2) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32
@@ -299,12 +299,16 @@ Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
 Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40008289","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
+<!-- {"label":"§ 33","id":"LBG40014158","since":"2012-07-01","amended_by":"LGBl. Nr. 8/2013"} -->
 
 **§ 33**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Juli 1998 in Kraft.
 (2) § 2 Abs. 1, §§ 6, 10, 11, 17 und 22 in der Fassung der Novelle LGBl. Nr. 17/2008 treten mit 1. Jänner 2008 in Kraft.
+(3) In der Fassung des Gesetzes LGBl. Nr. 8/2013 treten in Kraft:
+- 1. § 23 Abs. 1 und 2, § 27 Abs. 1, 2 und 4, § 31 Abs. 1 Z 1 bis 3, § 35 Abs. 2 und die Überschrift zum 9. Abschnitt mit 1 Juli 2012,
+- 2. § 26 Abs. 1a und 2, § 27 Abs. 3 und § 35 Abs. 1 mit 1. Jänner 2013.
+(4) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für die Kalenderjahre 2010, 2011, 2012 und 2013 nach § 11 Abs. 14, 15, 16, 17, 18, 19 und 20 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG12007010","since":"1998-07-01"} -->
