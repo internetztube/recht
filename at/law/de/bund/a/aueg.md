@@ -338,13 +338,13 @@ des Betriebes zulässig ist;
 § 25. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze ohne Bezugnahme auf eine bestimmte Fassung verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40032732","since":"2002-08-01","amended_by":"BGBl. I Nr. 111/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40137995","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Vollziehung**
 § 26. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 7 Abs. 1 in Bezug auf das Dienstnehmerhaftpflichtgesetz der Bundesminister für Justiz;
-- 2. hinsichtlich des § 19 Abs. 2 und des § 20, soweit das Verkehrs-Arbeitsinspektorat berufen ist, der Bundesminister für Verkehr, Innovation und Technologie;
-- 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft und Arbeit.
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 35/2012);
+- 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12103832","since":"1988-07-01"} -->
