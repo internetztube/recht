@@ -28,6 +28,12 @@ language_status: "official"
 § 1a. (1) Stellt der Versicherungsnehmer seinen Antrag auf Schließung eines Versicherungsvertrags auf einem vom Versicherer verwendeten Formblatt, so ist eine Erklärung, während einer bestimmten Frist an den Antrag gebunden zu bleiben, insoweit unwirksam, als diese Frist sechs Wochen übersteigt. Die Vereinbarung einer längeren Bindungsfrist ist nur rechtswirksam, wenn sie im einzelnen ausgehandelt worden ist.
 (2) Stellt der Versicherungsnehmer seinen Antrag auf Schließung eines Versicherungsvertrags auf einem vom Versicherer verwendeten Formblatt, so ist er soweit nicht vorläufige Deckung gewährt worden ist darauf hinzuweisen, daß der Versicherungsvertrag erst mit Zugang des Versicherungsscheins oder einer gesonderten Annahmeerklärung zustandekommt und vor diesem Zeitpunkt kein Versicherungsschutz besteht. Kann der Versicherer einen solchen Hinweis nicht beweisen, so hat er den beantragten Versicherungsschutz ab Zugang des Antrags an ihn selbst oder an seinen Versicherungsagenten bis zum Zustandekommen des Vertrags zu gewähren, es sei denn, daß er dieses Risiko nach den für seinen Geschäftsbetrieb maßgebenden Grundsätzen überhaupt nicht versichert; ist ein späterer Beginn der Versicherung beantragt, so besteht diese Deckungspflicht frühestens ab diesem Zeitpunkt. Kommt der Vertrag nicht zustande, so endet die Deckungspflicht, sobald der Versicherungsnehmer nicht mehr an seinen Antrag gebunden ist. Dem Versicherer gebührt für diese Deckungspflicht die ihrer Dauer entsprechende Prämie.
 
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40138474","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+
+§ 1b. (1) Soweit dieses Bundesgesetz für Erklärungen die Schriftform (Schriftlichkeit) verlangt, sind § 886 ABGB und § 4 SigG anzuwenden. Soweit dieses Bundesgesetz die geschriebene Form verlangt, ist keine Unterschrift oder qualifizierte elektronische Signatur erforderlich, wenn aus der Erklärung die Person des Erklärenden hervorgeht.
+(2) Wenn sich der Versicherer auf die Unwirksamkeit einer nicht in Schriftform abgegebenen Erklärung berufen will, so hat er dies dem Erklärenden unverzüglich nach dem Zugang der Erklärung mitzuteilen. Dem Empfänger steht es frei, das Formgebrechen sodann binnen 14 Tagen durch Absendung einer schriftlichen Erklärung fristwahrend zu beseitigen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12037658","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
 
@@ -36,49 +42,81 @@ language_status: "official"
 (3) Wird der Vertrag durch einen Bevollmächtigten oder einen Vertreter ohne Vertretungsmacht geschlossen, so kommt in den Fällen des Abs. 2 nicht nur die Kenntnis des Vertreters, sondern auch die des Vertretenen in Betracht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12026416","since":"1959-04-06"} -->
+<!-- {"label":"§ 3","id":"NOR40138447","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 3. (1) Der Versicherer ist verpflichtet, eine von ihm unterzeichnete Urkunde über den Versicherungsvertrag (Versicherungsschein) dem Versicherungsnehmer auszuhändigen. Eine Nachbildung der eigenhändigen Unterschrift genügt.
+§ 3. (1) Der Versicherer hat eine von ihm unterzeichnete Urkunde über den Versicherungsvertrag (Versicherungsschein) dem Versicherungsnehmer auf Papier oder in Folge einer Vereinbarung der elektronischen Kommunikation (§ 5a) elektronisch zu übermitteln. Eine Nachbildung der eigenhändigen Unterschrift genügt. Bezieht sich der Versicherungsvertrag auf eine Lebens-, Berufsunfähigkeits- oder Pensionsversicherung, so ist der Versicherungsschein trotz der Vereinbarung der elektronischen Kommunikation zusätzlich auch auf Papier zu übermitteln. Ist der Versicherungsschein auf den Inhaber ausgestellt (§ 4 Abs. 1), so darf er nur auf Papier übermittelt werden.
 (2) Ist ein Versicherungsschein abhanden gekommen oder vernichtet, so kann der Versicherungsnehmer vom Versicherer die Ausstellung einer Ersatzurkunde verlangen. Unterliegt der Versicherungsschein der Kraftloserklärung, so ist der Versicherer erst nach der Kraftloserklärung zur Ausstellung verpflichtet.
-(3) Der Versicherungsnehmer kann jederzeit Abschriften der Erklärungen fordern, die er mit Bezug auf den Vertrag abgegeben hat. Der Versicherer hat ihn bei der Aushändigung des Versicherungsscheines auf dieses Recht aufmerksam zu machen. Braucht der Versicherungsnehmer die Abschriften für die Vornahme von Handlungen gegenüber dem Versicherer, die an eine bestimmte Frist gebunden sind, und sind sie ihm nicht schon früher vom Versicherer ausgehändigt worden, so ist der Lauf der Frist von der Stellung des Begehrens bis zum Einlangen der Abschriften gehemmt.
+(3) Der Versicherungsnehmer kann jederzeit Abschriften der Erklärungen fordern, die er mit Bezug auf den Vertrag abgegeben hat. Der Versicherer hat ihn bei der Übermittlung des Versicherungsscheins auf dieses Recht aufmerksam zu machen. Braucht der Versicherungsnehmer die Abschriften für die Vornahme von Handlungen gegenüber dem Versicherer, die an eine bestimmte Frist gebunden sind, und sind sie ihm nicht schon früher vom Versicherer ausgehändigt worden, so ist der Lauf der Frist von der Stellung des Begehrens bis zum Einlangen der Abschriften gehemmt.
 (4) Die Kosten der Ersatzurkunde und der Abschriften hat der Versicherungsnehmer zu tragen und auf Verlangen vorzuschießen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12026417","since":"1959-04-06"} -->
+<!-- {"label":"§ 4","id":"NOR40138448","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 4. (1) Wird ein Versicherungsschein auf den Inhaber ausgestellt, so kann der Versicherer gleichwohl die Leistung an den Inhaber verweigern, wenn dessen Berechtigung nicht nachgewiesen ist. Der gutgläubige Versicherer wird durch die Leistung an den Inhaber oder Überbringer befreit. Der Versicherer ist nur gegen Aushändigung der Urkunde zur Leistung verpflichtet.
+§ 4. (1) Wird ein Versicherungsschein auf den Inhaber ausgestellt, so kann der Versicherer gleichwohl die Leistung an den Inhaber verweigern, wenn dessen Berechtigung nicht nachgewiesen ist. Der gutgläubige Versicherer wird durch die Leistung an den Inhaber oder Überbringer befreit. Der Versicherer ist nur gegen Aushändigung der Urkunde auf Papier zur Leistung verpflichtet.
 (2) Ist im Vertrag bestimmt, daß der Versicherer nur gegen Rückgabe des Versicherungsscheines zu leisten hat, so genügt, wenn der Versicherungsnehmer behauptet, zur Rückgabe außerstande zu sein, das gerichtlich oder notariell beglaubigte Anerkenntnis, daß die Schuld erloschen sei. Diese Vorschrift ist nicht anzuwenden, wenn der Versicherungsschein auf den Inhaber oder an Order lautet.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12026418","since":"1959-04-06"} -->
+<!-- {"label":"§ 5","id":"NOR40138449","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 5. (1) Weicht der Inhalt des Versicherungsscheines vom Antrag oder den getroffenen Vereinbarungen ab, so gilt die Abweichung als genehmigt, wenn der Versicherungsnehmer nicht innerhalb eines Monates nach Empfang des Versicherungsscheines schriftlich widerspricht.
-(2) Diese Genehmigung ist jedoch nur dann anzunehmen, wenn der Versicherer den Versicherungsnehmer bei Aushändigung des Versicherungsscheines darauf hingewiesen hat, daß Abweichungen als genehmigt gelten, wenn der Versicherungsnehmer nicht innerhalb eines Monates nach Empfang des Versicherungscheines schriftlich widerspricht. Der Hinweis hat durch besondere schriftliche Mitteilung oder durch einen auffälligen Vermerk im Versicherungsschein, der aus dem übrigen Inhalt des Versicherungsscheines hervorzuheben ist, zu geschehen; auf die einzelnen Abweichungen ist besonders aufmerksam zu machen.
+§ 5. (1) Weicht der Inhalt des Versicherungsscheines vom Antrag oder den getroffenen Vereinbarungen ab, so gilt die Abweichung als genehmigt, wenn der Versicherungsnehmer nicht innerhalb eines Monates nach Empfang des Versicherungsscheines in geschriebener Form widerspricht.
+(2) Diese Genehmigung ist jedoch nur dann anzunehmen, wenn der Versicherer den Versicherungsnehmer bei Übermittlung des Versicherungsscheins darauf hingewiesen hat, dass Abweichungen als genehmigt gelten, wenn der Versicherungsnehmer nicht innerhalb eines Monates nach Empfang des Versicherungsscheins in geschriebener Form widerspricht. Der Hinweis hat durch besondere Mitteilung in geschriebener Form oder durch einen auffälligen Vermerk im Versicherungsschein, der aus dem übrigen Inhalt des Versicherungsscheins hervorzuheben ist, zu geschehen; auf die einzelnen Abweichungen ist besonders aufmerksam zu machen.
 (3) Hat der Versicherer den Vorschriften des Abs. 2 nicht entsprochen, so ist die Abweichung für den Versicherungsnehmer unverbindlich und der Inhalt des Versicherungsantrages insoweit als vereinbart anzusehen.
 (4) Eine Vereinbarung, durch welche der Versicherungsnehmer darauf verzichtet, den Vertrag wegen Irrtums anzufechten, ist unwirksam.
 
-## § 5b
-<!-- {"label":"§ 5b","id":"NOR40058544","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40138475","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 5b. (1) Gibt der Versicherungsnehmer seine schriftliche Vertragserklärung dem Versicherer oder seinem Beauftragten persönlich ab, so hat dieser ihm unverzüglich eine Kopie dieser Vertragserklärung auszuhändigen.
+§ 5a. (1) Die Vereinbarung der elektronischen Kommunikation bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss. Sie kann von jeder der Vertragsparteien jederzeit widerrufen werden. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung hinzuweisen.
+(2) Bei Vereinbarung der elektronischen Kommunikation können sich die Vertragsparteien die Schriftform nur für Erklärungen, die Bestand oder Inhalt des Versicherungsverhältnisses betreffen, ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss.
+(3) Bei Vereinbarung der elektronischen Kommunikation kann der Versicherer Versicherungsbedingungen, Versicherungsscheine nach Maßgabe des § 3 Abs. 1, Erklärungen und andere Informationen, der Versicherungsnehmer Erklärungen und andere Informationen elektronisch übermitteln.
+(4) Auch bei Vereinbarung der elektronischen Kommunikation haben die Vertragsparteien das Recht, ihre Erklärungen und Informationen auf Papier zu übermitteln. Macht der Versicherer davon oder vom Recht des Widerrufs dieser Vereinbarung Gebrauch, so muss er den Versicherungsnehmer rechtzeitig elektronisch davon verständigen und ihn dabei auf die Rechtsfolgen des § 10 hinweisen.
+(5) Hat der Versicherungsnehmer Versicherungsbedingungen, Versicherungsscheine, Erklärungen oder andere Informationen nur elektronisch erhalten, so kann er jederzeit – jeweils einmalig kostenfrei – auch deren Ausfolgung auf Papier oder in einer anderen von ihm gewünschten und vom Versicherer allgemein zur Auswahl gestellten Art verlangen. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung zur elektronischen Kommunikation hinzuweisen.
+(6) Von der Vereinbarung der elektronischen Kommunikation bleibt die Erfüllung der Informationspflichten nach den §§ 9a, 18b und 75 VAG unberührt.
+(7) Bei elektronischer Übermittlung von vertragsrelevanten Inhalten ist der Versicherungsnehmer klar und deutlich darauf hinzuweisen, dass die Sendung einen Versicherungsschein oder eine bestimmte andere vertragsrelevante Information betrifft.
+(8) Die elektronische Übermittlung erfordert, dass
+- 1. die Vereinbarung über die elektronische Kommunikation die Übermittlungsart sowie die Verpflichtung beider Vertragspartner enthält, Angaben über ihren Zugang zum Internet zu machen und eine Änderung dieser Daten bekanntzugeben;
+- 2. der Versicherungsnehmer nachweislich über einen regelmäßigen Zugang zum Internet verfügt; dies gilt als nachgewiesen, wenn er bei seiner Zustimmung entsprechende Angaben gemacht hat und der Versicherer keinen Anhaltspunkt darauf hat, dass dem Zugang ein Hindernis entgegenstehen könnte;
+- 3. die vertragsrelevanten Inhalte direkt an den nach Z 1 angegebenen Zugang zum Internet übermittelt werden oder an diesen Zugang eine Mitteilung ergeht, die dem Versicherungsnehmer gemäß Abs. 9 Zugang zu den vertragsrelevanten Inhalten ermöglicht;
+- 4. es dem Versicherungsnehmer möglich ist, die jeweils von der Übermittlung betroffenen Inhalte (Versicherungsbedingungen, Versicherungsscheine, Erklärungen und andere Informationen) dauerhaft zu speichern und laufend wiederzugeben.
+(9) Bezieht der Versicherer Inhalte einer Website, die der Öffentlichkeit frei zur Verfügung gestellt werden oder die sich in einem nur dem Versicherungsnehmer zugänglichen Bereich der Website befinden, in die elektronische Übermittlung nach Abs. 8 mit ein, so muss er bei vertragsrelevanten Inhalten
+- 1. dem Versicherungsnehmer die Adresse der Website und die Stelle, an der diese Inhalte (Versicherungsbedingungen, Erklärungen und andere Informationen) auf dieser Website zu finden sind, klar und deutlich mitteilen und ihm einen leichten und einfachen Zugang darauf ermöglichen sowie
+- 2. Versicherungsbedingungen während der gesamten Vertragslaufzeit, Erklärungen und andere Informationen während der Zeit, in der sie bedeutend sind, unverändert auf der bekanntgegebenen Stelle dieser Website dauerhaft zur Abfrage bereitstellen und es dem Versicherungsnehmer auch ermöglichen, die Versicherungsbedingungen dauerhaft zu speichern und laufend wiederzugeben.
+(10) Sind die Erfordernisse der Abs. 8 und 9 erfüllt und bei der Übermittlung auch beachtet worden, so wird vermutet, dass die Sendung dem Empfänger elektronisch zugegangen ist.
+(11) Die Abs. 1 bis 9 gelten auch für die elektronische Kommunikation zwischen dem Versicherer und einem Versicherten oder einem sonstigen Dritten.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40138450","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+
+§ 5b. (1) Gibt der Versicherungsnehmer seine Vertragserklärung dem Versicherer oder seinem Beauftragten persönlich ab, so hat dieser ihm unverzüglich eine Kopie dieser Vertragserklärung auszuhändigen.
 (2) Der Versicherungsnehmer kann binnen zweier Wochen vom Vertrag zurücktreten, sofern er
 - 1. entgegen Abs. 1 keine Kopie seiner Vertragserklärung erhalten hat,
 - 2. die Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie, soweit diese nicht im Antrag bestimmt ist, und über vorgesehene Änderungen der Prämie nicht vor Abgabe seiner Vertragserklärung erhalten hat oder
-- 3. die in den §§ 9a und 18b VAG und, sofern die Vermittlung durch einen Versicherungsvermittler in der Form “Versicherungsagent” erfolgte, die in den §§ 137f Abs. 7 bis 8 und 137g GewO 1994 unter Beachtung des § 137h GewO 1994 vorgesehenen Mitteilungen nicht erhalten hat.
+- 3. die in den §§ 9a und 18b VAG und, sofern die Vermittlung durch einen Versicherungsvermittler in der Form „Versicherungsagent“ erfolgte, die in den §§ 137f Abs. 7 bis 8 und 137g GewO 1994 unter Beachtung des § 137h GewO 1994 vorgesehenen Mitteilungen nicht erhalten hat.
 (3) Dem Versicherer obliegt der Beweis, daß die in Abs. 2 Z 1 und 2 angeführten Urkunden rechtzeitig ausgefolgt und die in Abs. 2 Z 3 angeführten Mitteilungspflichten rechtzeitig erfüllt worden sind.
 (4) Die Frist zum Rücktritt nach Abs. 2 beginnt erst zu laufen, wenn die in Abs. 2 Z 3 angeführten Mitteilungspflichten erfüllt worden sind, dem Versicherungsnehmer der Versicherungsschein und die Versicherungsbedingungen ausgefolgt worden sind und er über sein Rücktrittsrecht belehrt worden ist.
-(5) Der Rücktritt bedarf zu seiner Rechtwirksamkeit der Schriftform; es genügt, wenn die Erklärung innerhalb der Frist abgesendet wird. Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
+(5) Der Rücktritt bedarf zu seiner Rechtwirksamkeit der geschriebenen Form; es genügt, wenn die Erklärung innerhalb der Frist abgesendet wird. Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
 (6) Das Rücktrittsrecht gilt nicht, wenn die Vertragslaufzeit weniger als sechs Monate beträgt.
 
+## § 5c
+<!-- {"label":"§ 5c","id":"NOR40138476","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+
+§ 5c. (1) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so kann er vom Versicherungsvertrag oder seiner Vertragserklärung ohne Angabe von Gründen binnen 14 Tagen in geschriebener Form zurücktreten. Hat der Versicherer dem Versicherungsnehmer vorläufige Deckung gewährt, so gebührt ihm dafür die ihrer Dauer entsprechende Prämie.
+(2) Die Frist zur Ausübung des Rücktrittsrechts beginnt mit dem Tag zu laufen, an dem dem Versicherungsnehmer
+- 1. der Versicherungsschein und die Versicherungsbedingungen einschließlich der Bestimmungen über die Prämienfestsetzung oder änderung,
+- 2. die in §§ 9a und 18b VAG sowie in den §§ 137f Abs. 7 und 8 und 137g in Verbindung mit § 137h GewO 1994 vorgesehenen Informationen und
+- 3. eine Belehrung über das Rücktrittsrecht
+zugegangen sind.
+(3) Das Rücktrittsrecht nach Abs. 1 steht dem Versicherungsnehmer nicht zu, wenn die Vertragslaufzeit weniger als sechs Monate beträgt. Es erlischt spätestens einen Monat nach dem Zugang des Versicherungsscheins und einer Belehrung über das Rücktrittsrecht.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12037660","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 6","id":"NOR40138451","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 § 6. (1) Ist im Vertrag bestimmt, daß bei Verletzung einer Obliegenheit, die vor dem Eintritt des Versicherungsfalles dem Versicherer gegenüber zu erfüllen ist, der Versicherer von der Verpflichtung zur Leistung frei sein soll, so tritt die vereinbarte Rechtsfolge nicht ein, wenn die Verletzung als eine unverschuldete anzusehen ist. Der Versicherer kann den Vertrag innerhalb eines Monates, nachdem er von der Verletzung Kenntnis erlangt hat, ohne Einhaltung einer Kündigungsfrist kündigen, es sei denn, daß die Verletzung als eine unverschuldete anzusehen ist. Kündigt der Versicherer innerhalb eines Monates nicht, so kann er sich auf die vereinbarte Leistungsfreiheit nicht berufen.
 (1a) Bei der Verletzung einer Obliegenheit, die die dem Versicherungsvertrag zugrundeliegende Äquivalenz zwischen Risiko und Prämie aufrechterhalten soll, tritt die vereinbarte Leistungsfreiheit außerdem nur in dem Verhältnis ein, in dem die vereinbarte hinter der für das höhere Risiko tarifmäßig vorgesehenen Prämie zurückbleibt. Bei der Verletzung von Obliegenheiten zu sonstigen bloßen Meldungen und Anzeigen, die keinen Einfluß auf die Beurteilung des Risikos durch den Versicherer haben, tritt Leistungsfreiheit nur ein, wenn die Obliegenheit vorsätzlich verletzt worden ist.
-(2) Ist eine Obliegenheit verletzt, die vom Versicherungsnehmer zum Zweck der Verminderung der Gefahr oder der Verhütung einer Erhöhung der Gefahr dem Versicherer gegenüber - unabhängig von der Anwendbarkeit des Abs. 1a - zu erfüllen ist, so kann sich der Versicherer auf die vereinbarte Leistungsfreiheit nicht berufen, wenn die Verletzung keinen Einfluß auf den Eintritt des Versicherungsfalls oder soweit sie keinen Einfluß auf den Umfang der dem Versicherer obliegenden Leistung gehabt hat.
+(2) Ist eine Obliegenheit verletzt, die vom Versicherungsnehmer zum Zweck der Verminderung der Gefahr oder der Verhütung einer Erhöhung der Gefahr dem Versicherer gegenüber unabhängig von der Anwendbarkeit des Abs. 1a zu erfüllen ist, so kann sich der Versicherer auf die vereinbarte Leistungsfreiheit nicht berufen, wenn die Verletzung keinen Einfluß auf den Eintritt des Versicherungsfalls oder soweit sie keinen Einfluß auf den Umfang der dem Versicherer obliegenden Leistung gehabt hat.
 (3) Ist die Leistungsfreiheit für den Fall vereinbart, daß eine Obliegenheit verletzt wird, die nach dem Eintritt des Versicherungsfalles dem Versicherer gegenüber zu erfüllen ist, so tritt die vereinbarte Rechtsfolge nicht ein, wenn die Verletzung weder auf Vorsatz noch auf grober Fahrlässigkeit beruht. Wird die Obliegenheit nicht mit dem Vorsatz verletzt, die Leistungspflicht des Versicherers zu beeinflussen oder die Feststellung solcher Umstände zu beeinträchtigen, die erkennbar für die Leistungspflicht des Versicherers bedeutsam sind, so bleibt der Versicherer zur Leistung verpflichtet, soweit die Verletzung weder auf die Feststellung des Versicherungsfalls noch auf die Feststellung oder den Umfang der dem Versicherer obliegenden Leistung Einfluß gehabt hat.
 (4) Eine Vereinbarung, nach welcher der Versicherer bei Verletzung einer Obliegenheit zum Rücktritt berechtigt sein soll, ist unwirksam.
-(5) Der Versicherer kann aus einer fahrlässigen Verletzung einer vereinbarten Obliegenheit Rechte nur ableiten, wenn dem Versicherungsnehmer vorher die Versicherungsbedingungen ausgefolgt worden sind oder ihm eine andere Urkunde ausgefolgt worden ist, in der die Obliegenheit mitgeteilt wird.
+(5) Der Versicherer kann aus der fahrlässigen Verletzung einer vereinbarten Obliegenheit Rechte nur ableiten, wenn dem Versicherungsnehmer vorher die Versicherungsbedingungen oder eine andere Urkunde zugegangen sind, in der die Obliegenheit mitgeteilt wird.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12026421","since":"1959-04-06"} -->
@@ -86,11 +124,11 @@ language_status: "official"
 § 7. Ist die Dauer der Versicherung nach Tagen, Wochen, Monaten oder nach einem mehrere Monate umfassenden Zeitraum bestimmt, so beginnt die Haftung des Versicherers am Mittag des Tages, an welchem der Vertrag abgeschlossen wird. Sie endet am Mittag des letzten Tages der Frist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12037661","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 8","id":"NOR40138452","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 § 8. (1) Eine Vereinbarung, nach welcher ein Versicherungsverhältnis als stillschweigend verlängert gilt, wenn es nicht vor dem Ablauf der Vertragszeit gekündigt wird, ist insoweit nichtig, als sich die jedesmalige Verlängerung auf mehr als ein Jahr erstreckt.
 (2) Ist ein Versicherungsverhältnis auf unbestimmte Zeit eingegangen (dauernde Versicherung), so kann es von beiden Teilen nur für den Schluß der laufenden Versicherungsperiode gekündigt werden. Die Kündigungsfrist muß für beide Teile gleich sein und darf nicht weniger als einen Monat, nicht mehr als drei Monate betragen. Auf das Kündigungsrecht können die Parteien einverständlich bis zur Dauer von zwei Jahren verzichten.
-(3) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so kann er ein Versicherungsverhältnis, das er für eine Dauer von mehr als drei Jahren eingegangen ist, zum Ende des dritten Jahres oder jedes darauffolgenden Jahres unter Einhaltung einer Frist von einem Monat schriftlich kündigen. Eine allfällige Verpflichtung des Versicherungsnehmers zum Ersatz von Vorteilen, besonders Prämiennachlässen, die ihm wegen einer vorgesehenen längeren Laufzeit des Vertrags gewährt worden sind, bleibt unberührt.
+(3) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so kann er ein Versicherungsverhältnis, das er für eine Dauer von mehr als drei Jahren eingegangen ist, zum Ende des dritten Jahres oder jedes darauffolgenden Jahres unter Einhaltung einer Frist von einem Monat kündigen. Eine allfällige Verpflichtung des Versicherungsnehmers zum Ersatz von Vorteilen, besonders Prämiennachlässen, die ihm wegen einer vorgesehenen längeren Laufzeit des Vertrags gewährt worden sind, bleibt unberührt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12026423","since":"1959-04-06"} -->
@@ -136,10 +174,10 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (5) Gemäß Abs. 1 und 2 erhobene Gesundheitsdaten unterliegen dem besonderen Geheimnisschutz des § 108a VAG mit der Maßgabe, daß das Vorliegen eines berechtigten privaten Interesses an der Weitergabe außerhalb der Fälle der Abs. 1 und 3 ausgeschlossen ist. Derartige Daten sind umgehend zu löschen, sobald sie nicht mehr für einen rechtlich zulässigen Zweck aufbewahrt werden; dies gilt insbesondere im Zusammenhang mit Gesundheitsdaten, die in Vorbereitung eines nicht zustande gekommenen Versicherungsvertrags erhoben wurden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12037664","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 12","id":"NOR40138454","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 § 12. (1) Die Ansprüche aus dem Versicherungsvertrag verjähren in drei Jahren. Steht der Anspruch einem Dritten zu, so beginnt die Verjährung zu laufen, sobald diesem sein Recht auf die Leistung des Versicherers bekanntgeworden ist; ist dem Dritten dieses Recht nicht bekanntgeworden, so verjähren seine Ansprüche erst nach zehn Jahren.
-(2) Ist ein Anspruch des Versicherungsnehmers beim Versicherer angemeldet worden, so ist die Verjährung bis zum Einlangen einer schriftlichen Entscheidung des Versicherers gehemmt, die zumindest mit der Anführung einer der Ablehnung derzeit zugrunde gelegten Tatsache und gesetzlichen oder vertraglichen Bestimmung begründet ist. Nach zehn Jahren tritt jedoch die Verjährung jedenfalls ein.
+(2) Ist ein Anspruch des Versicherungsnehmers beim Versicherer angemeldet worden, so ist die Verjährung bis zum Einlangen einer in geschriebener Form übermittelten Entscheidung des Versicherers gehemmt, die zumindest mit der Anführung einer der Ablehnung derzeit zugrunde gelegten Tatsache und gesetzlichen oder vertraglichen Bestimmung begründet ist. Nach zehn Jahren tritt jedoch die Verjährung jedenfalls ein.
 (3) Der Versicherer ist von der Verpflichtung zur Leistung frei, wenn der Anspruch auf die Leistung nicht innerhalb eines Jahres gerichtlich geltend gemacht wird. Die Frist beginnt erst, nachdem der Versicherer dem Versicherungsnehmer gegenüber den erhobenen Anspruch in einer dem Abs. 2 entsprechenden Weise sowie unter Angabe der mit dem Ablauf der Frist verbundenen Rechtsfolge abgelehnt hat; sie ist für die Dauer von Vergleichsverhandlungen über den erhobenen Anspruch und für die Zeit, in der der Versicherungsnehmer ohne sein Verschulden an der rechtzeitigen gerichtlichen Geltendmachung des Anspruchs gehindert ist, gehemmt.
 
 ## § 13
@@ -159,9 +197,10 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 15. Soweit sich die Versicherung auf unpfändbare Sachen bezieht, kann die Forderung aus der Versicherung nur an solche Gläubiger des Versicherungsnehmers übertragen werden, die diesem zum Ersatz der zerstörten oder beschädigten Sachen andere Sachen geliefert haben. Die Zwangsvollstreckung in die Forderung aus der Versicherung unterliegt denselben Beschränkungen.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12037665","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 15a","id":"NOR40138455","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 15a. Auf eine Vereinbarung, die von den Vorschriften des § 1a, § 3 Abs. 3, § 5 Abs. 1 bis 3, § 5a, § 5b, § 6 Abs. 1 bis 3 und Abs. 5, § 8 Abs. 2 und 3, § 11, § 11a, § 12 und § 14 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
+§ 15a. (1) Auf eine Vereinbarung, die von den Vorschriften des § 1a, § 1b, § 3, § 5 Abs. 1 bis 3, § 5a, § 5b, § 5c, § 6 Abs. 1 bis 3 und Abs. 5, § 8 Abs. 2 und 3, § 11, §§ 11a bis 11d, § 12 und § 14 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
+(2) Wenn die Vertragsparteien nicht die elektronische Kommunikation (§ 5a) vereinbart haben, können sie die Schriftform ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss.
 
 ## § 15b
 <!-- {"label":"§ 15b","id":"NOR12039848","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
@@ -171,11 +210,11 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Der Abs. 1 ist insoweit zur Gänze oder zum Teil nicht anzuwenden, als nach Völkerrecht oder besonderen gesetzlichen Anordnungen ausdrücklich anderes bestimmt ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12037666","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 16","id":"NOR40138456","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 **Zweites Kapitel.**
 **Anzeigepflicht. Erhöhung der Gefahr.**
-§ 16. (1) Der Versicherungsnehmer hat beim Abschluß des Vertrages alle ihm bekannten Umstände, die für die Übernahme der Gefahr erheblich sind, dem Versicherer anzuzeigen. Erheblich sind jene Gefahrumstände, die geeignet sind, auf den Entschluß des Versicherers, den Vertrag überhaupt oder zu den vereinbarten Bestimmungen abzuschließen, einen Einfluß auszuüben. Ein Umstand, nach welchem der Versicherer ausdrücklich und schriftlich gefragt hat, gilt im Zweifel als erheblich.
+§ 16. (1) Der Versicherungsnehmer hat beim Abschluß des Vertrages alle ihm bekannten Umstände, die für die Übernahme der Gefahr erheblich sind, dem Versicherer anzuzeigen. Erheblich sind jene Gefahrumstände, die geeignet sind, auf den Entschluß des Versicherers, den Vertrag überhaupt oder zu den vereinbarten Bestimmungen abzuschließen, einen Einfluß auszuüben. Ein Umstand, nach welchem der Versicherer ausdrücklich und in geschriebener Form gefragt hat, gilt im Zweifel als erheblich.
 (2) Ist dieser Vorschrift zuwider die Anzeige eines erheblichen Umstandes unterblieben, so kann der Versicherer vom Vertrag zurücktreten. Das gleiche gilt, wenn die Anzeige eines erheblichen Umstandes deshalb unterblieben ist, weil sich der Versicherungsnehmer der Kenntnis des Umstandes arglistig entzogen hat.
 (3) Der Rücktritt ist ausgeschlossen, wenn der Versicherer den nicht angezeigten Umstand kannte. Er ist auch ausgeschlossen, wenn die Anzeige ohne Verschulden des Versicherungsnehmers unterblieben ist; hat jedoch der Versicherungsnehmer einen Umstand nicht angezeigt, nach dem der Versicherer nicht ausdrücklich und genau umschrieben gefragt hat, so kann dieser vom Vertrag nur dann zurücktreten, wenn die Anzeige vorsätzlich oder grob fahrlässig unterblieben ist.
 
@@ -186,9 +225,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Der Rücktritt ist ausgeschlossen, wenn die Unrichtigkeit dem Versicherer bekannt war oder die Anzeige ohne Verschulden des Versicherungsnehmers unrichtig gemacht worden ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12037667","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 18","id":"NOR40138457","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 18. Hatte der Versicherungsnehmer die Gefahrumstände an der Hand schriftlicher, vom Versicherer gestellter Fragen anzuzeigen, so kann der Versicherer wegen unterbliebener Anzeige eines Umstandes, nach dem nicht ausdrücklich und genau umschrieben gefragt worden ist, nur im Falle arglistiger Verschweigung zurücktreten.
+§ 18. Hatte der Versicherungsnehmer die Gefahrenumstände an Hand von vom Versicherer in geschriebener Form gestellter Fragen anzuzeigen, so kann der Versicherer wegen unterbliebener Anzeige eines Umstandes, nach dem nicht ausdrücklich und genau umschrieben gefragt worden ist, nur im Falle arglistiger Verschweigung zurücktreten.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12026434","since":"1959-04-06"} -->
@@ -283,16 +322,16 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Belege kann der Versicherer insoweit fordern, als die Beschaffung dem Versicherungsnehmer billigerweise zugemutet werden kann.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR12026450","since":"1959-04-06"} -->
+<!-- {"label":"§ 34a","id":"NOR40138458","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 34a. Auf eine Vereinbarung, die von den Vorschriften der §§ 16 bis 30 und des § 34 Abs. 2 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen. Jedoch kann für die dem Versicherungsnehmer obliegenden Anzeigen die Schriftform ausbedungen werden.
+§ 34a. Auf eine Vereinbarung, die von den Vorschriften der §§ 16 bis 30 und des § 34 Abs. 2 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen. Jedoch kann für die dem Versicherungsnehmer obliegenden Anzeigen die geschriebene Form ausbedungen werden, die Schriftform aber nur unter den Voraussetzungen des § 5a Abs. 2 bei elektronischer Kommunikation bzw. des § 15a Abs. 2 außerhalb der elektronischen Kommunikation.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12026451","since":"1959-04-06"} -->
+<!-- {"label":"§ 35","id":"NOR40138459","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 **Drittes Kapitel.**
 **Prämie.**
-§ 35. Der Versicherungsnehmer hat die Prämie und, wenn laufende Prämien bedungen sind, die erste Prämie sofort nach dem Abschluß des Vertrages zu zahlen. Er ist zur Zahlung nur gegen Aushändigung des Versicherungsscheines verpflichtet, es sei denn, daß die Ausstellung eines Versicherungsscheines ausgeschlossen ist.
+§ 35. Der Versicherungsnehmer hat die Prämie und, wenn laufende Prämien bedungen sind, die erste Prämie sofort nach dem Abschluß des Vertrages zu zahlen. Er ist zur Zahlung nur gegen Übermittlung des Versicherungsscheins verpflichtet, es sei denn, dass die Ausstellung eines Versicherungsscheins ausgeschlossen ist.
 
 ## § 35a
 <!-- {"label":"§ 35a","id":"NOR12026452","since":"1959-04-06"} -->
@@ -312,9 +351,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Hat der Versicherungsnehmer die Versicherung in seinem Gewerbebetrieb genommen, so tritt, wenn er seine gewerbliche Niederlassung an einem anderen Ort hat, der Ort der Niederlassung an die Stelle des Wohnsitzes.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12026455","since":"1959-04-06"} -->
+<!-- {"label":"§ 37","id":"NOR40138460","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 37. Ist die Prämie regelmäßig beim Versicherungsnehmer eingehoben worden, so ist dieser zur Übermittlung der Prämie erst verpflichtet, wenn ihm schriftlich angezeigt wird, daß die Übermittlung verlangt wird.
+§ 37. Ist die Prämie regelmäßig beim Versicherungsnehmer eingehoben worden, so ist dieser zur Übermittlung der Prämie erst verpflichtet, wenn ihm in geschriebener Form angezeigt wird, daß die Übermittlung verlangt wird.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12037672","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
@@ -366,7 +405,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 42. Auf eine Vereinbarung, die von den Vorschriften der §§ 37 bis 41a zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40119967","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40138461","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 **Viertes Kapitel.**
 **Versicherungsagenten.**
@@ -374,7 +413,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Ein Versicherungsagent gilt, auch wenn er nur mit der Vermittlung von Versicherungsgeschäften betraut ist, als bevollmächtigt in dem Versicherungszweig, für den er bestellt ist:
 - 1. Anträge auf Abschluß, Verlängerung oder Änderung eines Versicherungsvertrages sowie den Widerruf solcher Anträge entgegenzunehmen;
 - 2. die Anzeigen, welche während der Dauer des Versicherungsverhältnisses zu machen sind, sowie Kündigungs- und Rücktrittserklärungen oder sonstige das Versicherungsverhältnis betreffende Erklärungen vom Versicherungsnehmer entgegenzunehmen;
-- 3. die vom Versicherer ausgefertigten Versicherungsscheine oder Verlängerungsscheine auszuhändigen;
+- 3. die vom Versicherer ausgefertigten Versicherungsscheine oder Verlängerungsscheine zu übermitteln;
 - 4. Prämien nebst Zinsen und Kosten anzunehmen, sofern er sich im Besitz einer vom Versicherer unterzeichneten Prämienrechnung befindet; zur Unterzeichnung genügt eine Nachbildung der eigenhändigen Unterschrift.
 (3) Hat ein Versicherungskunde dem Versicherungsagenten einen für den Versicherer bestimmten Geldbetrag gezahlt, so gilt die Zahlung als direkt an den Versicherer erfolgt. Geldbeträge, die der Versicherer dem Versicherungsagenten zur Weiterleitung an den Versicherungsnehmer zahlt, gelten erst dann als an den Versicherungsnehmer gezahlt, wenn dieser sie tatsächlich erhält.
 (4) Der Versicherungsagent hat gegenüber dem Versicherungskunden die Pflicht, die Informationen gemäß § 137f Abs. 7 bis 8 und § 137g der GewO 1994 unter Beachtung des § 137h der GewO 1994 zu erteilen.
@@ -564,9 +603,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Die Verpflichtung des Versicherers zur Leistung bleibt bestehen, wenn ihm die Veräußerung in dem Zeitpunkt bekannt war, in welchem ihm die Anzeige hätte zugehen müssen, oder wenn die Anzeige nicht vorsätzlich unterlassen worden ist und die Veräußerung keinen Einfluß auf den Eintritt des Versicherungsfalls oder soweit sie keinen Einfluß auf den Umfang der dem Versicherer obliegenden Leistung gehabt hat. Das gleiche gilt, wenn zur Zeit des Eintrittes des Versicherungsfalles die Frist für die Kündigung des Versicherers abgelaufen und eine Kündigung nicht erfolgt ist.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12026492","since":"1959-04-06"} -->
+<!-- {"label":"§ 72","id":"NOR40138462","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 72. Auf eine Bestimmung des Versicherungsvertrages, die von den Vorschriften der §§ 69 bis 71 zum Nachteil des Erwerbers abweicht, kann sich der Versicherer nicht berufen. Jedoch kann für die Kündigung, zu der nach § 70 Abs. 2 der Erwerber berechtigt ist, und für die Anzeige der Veräußerung Schriftform ausbedungen werden.
+§ 72. Auf eine Bestimmung des Versicherungsvertrages, die von den Vorschriften der §§ 69 bis 71 zum Nachteil des Erwerbers abweicht, kann sich der Versicherer nicht berufen. Jedoch kann für die Kündigung, zu der nach § 70 Abs. 2 der Erwerber berechtigt ist, und für die Anzeige der Veräußerung geschriebene Form ausbedungen werden; die Schriftform nur unter den Voraussetzungen des § 5a Abs. 2 bei elektronischer Kommunikation bzw. des § 15a Abs. 2 außerhalb der elektronischen Kommunikation.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12026493","since":"1959-04-06"} -->
@@ -581,9 +620,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Wird die Versicherung für einen anderen genommen, so ist, auch wenn der andere benannt wird, im Zweifel anzunehmen, daß der Vertragschließende nicht als Vertreter, sondern im eigenen Namen für fremde Rechnung handelt.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12026495","since":"1959-04-06"} -->
+<!-- {"label":"§ 75","id":"NOR40138463","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 75. (1) Bei der Versicherung für fremde Rechnung stehen die Rechte aus dem Versicherungsvertrag dem Versicherten zu. Die Aushändigung eines Versicherungsscheines kann jedoch nur der Versicherungsnehmer verlangen.
+§ 75. (1) Bei der Versicherung für fremde Rechnung stehen die Rechte aus dem Versicherungsvertrag dem Versicherten zu. Die Übermittlung eines Versicherungsscheines kann jedoch nur der Versicherungsnehmer verlangen.
 (2) Der Versicherte kann ohne Zustimmung des Versicherungsnehmers über seine Rechte nur dann verfügen und diese Rechte nur dann gerichtlich geltend machen, wenn er im Besitz eines Versicherungsscheines ist.
 
 ## § 76
@@ -1108,16 +1147,16 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (5) Ein Recht des Dritten, den Versicherer unmittelbar in Anspruch zu nehmen, wird durch diese Vorschriften nicht begründet.
 
 ## § 158d
-<!-- {"label":"§ 158d","id":"NOR12026585","since":"1959-04-06"} -->
+<!-- {"label":"§ 158d","id":"NOR40138464","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 158d. (1) Macht der Dritte seinen Anspruch gegen den Versicherungsnehmer außergerichtlich geltend, so hat er dies dem Versicherer innerhalb von zwei Wochen schriftlich anzuzeigen.
-(2) Macht der Dritte den Anspruch gegen den Versicherungsnehmer gerichtlich geltend, so hat er dies dem Versicherer unverzüglich schriftlich anzuzeigen.
+§ 158d. (1) Macht der Dritte seinen Anspruch gegen den Versicherungsnehmer außergerichtlich geltend, so hat er dies dem Versicherer innerhalb von zwei Wochen in geschriebener Form anzuzeigen.
+(2) Macht der Dritte den Anspruch gegen den Versicherungsnehmer gerichtlich geltend, so hat er dies dem Versicherer unverzüglich in geschriebener Form anzuzeigen.
 (3) Der Versicherer kann vom Dritten Auskunft verlangen, soweit sie zur Feststellung des Schadensereignisses und der Höhe des Schadens erforderlich ist. Zur Vorlegung von Belegen ist der Dritte nur insoweit verpflichtet, als ihm die Beschaffung billigerweise zugemutet werden kann.
 
 ## § 158e
-<!-- {"label":"§ 158e","id":"NOR12026586","since":"1959-04-06"} -->
+<!-- {"label":"§ 158e","id":"NOR40138465","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 158e. (1) Verletzt der Dritte die Verpflichtungen nach § 158d Abs. 2 und 3, so beschränkt sich die Haftung des Versicherers nach § 158c auf den Betrag, den er auch bei gehöriger Erfüllung der Verpflichtungen zu leisten gehabt hätte. Liegt eine Verletzung der Verpflichtung nach § 158d Abs. 3 vor, so tritt diese Rechtsfolge nur ein, wenn der Dritte vorher ausdrücklich und schriftlich auf die Folgen der Verletzung hingewiesen worden ist.
+§ 158e. (1) Verletzt der Dritte die Verpflichtungen nach § 158d Abs. 2 und 3, so beschränkt sich die Haftung des Versicherers nach § 158c auf den Betrag, den er auch bei gehöriger Erfüllung der Verpflichtungen zu leisten gehabt hätte. Liegt eine Verletzung der Verpflichtung nach § 158d Abs. 3 vor, so tritt diese Rechtsfolge nur ein, wenn der Dritte vorher ausdrücklich und in geschriebener Form auf die Folgen der Verletzung hingewiesen worden ist.
 (2) Die Vorschrift des Abs. 1 Satz 1 gilt sinngemäß, wenn der Versicherungsnehmer mit dem Dritten ohne Einwilligung des Versicherers einen Vergleich abschließt oder dessen Anspruch anerkennt; § 154 Abs. 2 ist entsprechend anzuwenden.
 
 ## § 158f
@@ -1156,10 +1195,10 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Auf das dem Versicherungsnehmer nach Abs. 1 erster Satz zustehende Recht ist hinzuweisen, wenn der Versicherungsnehmer die Beistellung eines Rechtsvertreters für ein Gerichts- oder Verwaltungsverfahren verlangt; auf das nach Abs. 1 zweiter Satz zustehende Recht ist bei Eintritt einer Interessenkollision hinzuweisen. Hat der Versicherer mit der Schadenregulierung ein anderes Unternehmen betraut (§ 158j zweiter Satz), so treffen die Hinweispflichten dieses Unternehmen.
 
 ## § 158l
-<!-- {"label":"§ 158l","id":"NOR12037698","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 158l","id":"NOR40138466","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 § 158l. (1) Für den Fall von Meinungsverschiedenheiten zwischen dem Versicherer und dem Versicherungsnehmer über das Vorgehen zur Beilegung des Streitfalls, für den Deckung begehrt wird, besonders über die Erfolgsaussichten der Rechtsverfolgung oder Rechtsverteidigung, hat der Versicherungsvertrag vorzusehen, daß der Versicherungsnehmer ein Schiedsgutachterverfahren (§ 64) in Anspruch nehmen kann.
-(2) Der Versicherer beziehungsweise das andere Unternehmen (§ 158j zweiter Satz) hat den Versicherungsnehmer bei gänzlicher oder teilweiser Ablehnung der Leistungspflicht schriftlich auf die Möglichkeit hinzuweisen, ein Verfahren nach Abs. 1 in Anspruch zu nehmen. Sieht der Versicherungsvertrag kein solches Verfahren vor oder wird der Hinweis unterlassen, so gilt das Rechtsschutzbedürfnis des Versicherungsnehmers im Einzelfall als anerkannt.
+(2) Der Versicherer beziehungsweise das andere Unternehmen (§ 158j zweiter Satz) hat den Versicherungsnehmer bei gänzlicher oder teilweiser Ablehnung der Leistungspflicht in geschriebener Form auf die Möglichkeit hinzuweisen, ein Verfahren nach Abs. 1 in Anspruch zu nehmen. Sieht der Versicherungsvertrag kein solches Verfahren vor oder wird der Hinweis unterlassen, so gilt das Rechtsschutzbedürfnis des Versicherungsnehmers im Einzelfall als anerkannt.
 (3) Nimmt der Versicherungsnehmer das Verfahren nach Abs. 1 binnen der im Versicherungsvertrag vorgesehenen Frist in Anspruch, so wird die Frist des § 12 Abs. 3 bis zum Abschluß dieses Verfahrens, längstens jedoch für einen Zeitraum von zwei Monaten, gehemmt.
 
 ## § 158m
@@ -1169,9 +1208,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Kann der Versicherer die Erfüllung der im Abs. 1 genannten Verpflichtungen nicht beweisen, so kann er dem Versicherungsnehmer gegenüber aus der späteren fahrlässigen Verletzung einer vereinbarten Obliegenheit keine Rechte ableiten.
 
 ## § 158n
-<!-- {"label":"§ 158n","id":"NOR12037700","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 158n","id":"NOR40138467","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 158n. (1) Der Versicherer hat binnen zweier Wochen ab Geltendmachung des Deckungsanspruchs dem Versicherungsnehmer schriftlich den Versicherungsschutz grundsätzlich zu bestätigen oder abzulehnen; die Ablehnung ist zumindest mit der Anführung einer ihr derzeit zugrunde gelegten Tatsache und gesetzlichen oder vertraglichen Bestimmung zu begründen. Der Versicherer ist berechtigt, binnen dieser Frist deren Verlängerung um höchstens zwei weitere Wochen zu verlangen.
+§ 158n. (1) Der Versicherer hat binnen zweier Wochen ab Geltendmachung des Deckungsanspruchs dem Versicherungsnehmer in geschriebener Form den Versicherungsschutz grundsätzlich zu bestätigen oder abzulehnen; die Ablehnung ist zumindest mit der Anführung einer ihr derzeit zugrunde gelegten Tatsache und gesetzlichen oder vertraglichen Bestimmung zu begründen. Der Versicherer ist berechtigt, binnen dieser Frist deren Verlängerung um höchstens zwei weitere Wochen zu verlangen.
 (2) Hat der Versicherungsnehmer dem Versicherer nicht sämtliche zur Prüfung des Deckungsanspruchs erforderlichen Unterlagen übermittelt, so kann der Versicherer ihn binnen der im Abs. 1 genannten Frist auffordern, die Unterlagen nachzureichen. In diesem Fall beginnt die Frist des Abs. 1 erster Satz neu zu laufen; die Möglichkeit einer Fristverlängerung gemäß Abs. 1 zweiter Satz entfällt.
 (3) Kann der Versicherer die rechtzeitige Erfüllung der in Abs. 1 genannten Verpflichtungen nicht beweisen, so ist er jedenfalls zur Deckung all jener Kosten verpflichtet, die zwischen dem Zeitpunkt, in dem er zum Deckungsanspruch hätte Stellung nehmen müssen, und der verspäteten, im übrigen jedoch dem Abs. 1 entsprechenden Ablehnung des Deckungsanspruchs aufgelaufen sind. Dies gilt jedoch nicht für die Deckung solcher Kosten, die nach der vertraglichen Risikoumschreibung nicht vom Versicherungsschutz umfaßt sind.
 
@@ -1216,9 +1255,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 163. Wegen einer Verletzung der dem Versicherungsnehmer beim Abschluß des Vertrages obliegenden Anzeigepflicht kann der Versicherer vom Vertrag nicht mehr zurücktreten, wenn seit dem Abschluß drei Jahre verstrichen sind. Das Rücktrittsrecht bleibt bestehen, wenn die Anzeigepflicht arglistig verletzt worden ist.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR12037704","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 164","id":"NOR40138468","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 164. (1) Als Erhöhung der Gefahr gilt nur eine solche Änderung der Gefahrumstände, welche nach ausdrücklicher Vereinbarung als Erhöhung der Gefahr angesehen werden soll; die Erklärung des Versicherungsnehmers bedarf der Schriftform.
+§ 164. (1) Als Erhöhung der Gefahr gilt nur eine solche Änderung der Gefahrumstände, welche nach ausdrücklicher Vereinbarung als Erhöhung der Gefahr angesehen werden soll; die Erklärung des Versicherungsnehmers bedarf der geschriebenen Form.
 (2) Eine Erhöhung der Gefahr kann der Versicherer nicht mehr geltend machen, wenn seit der Erhöhung drei Jahre verstrichen sind. Der Versicherer bleibt jedoch zur Geltendmachung befugt, wenn die Pflicht, seine Einwilligung einzuholen oder ihm Anzeige zu machen, arglistig verletzt worden ist.
 
 ## § 164a
@@ -1233,10 +1272,11 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (2) Ist eine Kapitalversicherung für den Todesfall in der Art genommen, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, so steht das Kündigungsrecht dem Versicherungsnehmer auch dann zu, wenn die Prämie in einer einmaligen Zahlung besteht.
 
 ## § 165a
-<!-- {"label":"§ 165a","id":"NOR40078521","since":"2007-01-01","amended_by":"BGBl. I Nr. 95/2006"} -->
+<!-- {"label":"§ 165a","id":"NOR40138469","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 § 165a. (1) Der Versicherungsnehmer ist berechtigt, binnen 30 Tagen nach seiner Verständigung vom Zustandekommen des Vertrags von diesem zurückzutreten. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
 (2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 9a Abs. 1 Z 1 VAG) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
+(2a) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so beginnt die Frist zum Rücktritt nach Abs. 1 und 2 erst dann zu laufen, wenn er auch über dieses Rücktrittsrecht belehrt worden ist.
 (3) Die vorstehenden Absätze gelten nicht für Gruppenversicherungsverträge und für Verträge mit einer Laufzeit von höchstens sechs Monaten.
 
 ## § 166
@@ -1299,7 +1339,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Die im § 39 vorgesehene Bestimmung einer Zahlungsfrist muß einen Hinweis auf die eintretende Umwandlung der Versicherung enthalten.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40078523","since":"2007-01-01","amended_by":"BGBl. I Nr. 95/2006"} -->
+<!-- {"label":"§ 176","id":"NOR40138470","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 § 176. (1) Wird eine Kapitalversicherung für den Todesfall, die in der Art genommen ist, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, durch Rücktritt, Kündigung oder Anfechtung aufgehoben, so hat der Versicherer den auf die Versicherung entfallenden Rückkaufswert zu erstatten.
 (2) Das gleiche gilt bei einer Versicherung der in Abs. 1 bezeichneten Art auch dann, wenn nach dem Eintritt des Versicherungsfalls der Versicherer von der Verpflichtung zur Zahlung des vereinbarten Kapitals frei ist. Im Fall des § 170 Abs. 1 ist jedoch der Versicherer zur Erstattung des Rückkaufswerts nicht verpflichtet.
@@ -1308,7 +1348,7 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (3) Der Rückkaufswert ist nach den anerkannten Regeln der Versicherungsmathematik auf Grund der Rechnungsgrundlagen der Prämienkalkulation für den Schluß der laufenden Versicherungsperiode als Zeitwert der Versicherung zu berechnen. Prämienrückstände werden vom Rückkaufswert abgesetzt.
 (4) Der Versicherer ist zu einem Abzug nur berechtigt, wenn dieser vereinbart und angemessen ist.
 (5) Wird eine kapitalbildende Lebensversicherung vor dem Ablauf von fünf Jahren oder einer vereinbarten kürzeren Laufzeit beendet, so dürfen bei der Berechnung des Rückkaufswerts die rechnungsmäßig einmaligen Abschlusskosten höchstens mit jenem Anteil berücksichtigt werden, der dem Verhältnis zwischen der tatsächlichen Laufzeit und dem Zeitraum von fünf Jahren oder der vereinbarten kürzeren Laufzeit entspricht. Ebenso sind diese Kosten bei der Umwandlung in eine prämienfreie Versicherung für die Berechnung der Grundlage der prämienfreien Versicherungsleistung höchstens nach dem Verhältnis zwischen der tatsächlichen Prämienzahlungsdauer und dem Zeitraum von fünf Jahren oder einer vereinbarten kürzeren Prämienzahlungsdauer zu berücksichtigen.
-(6) Der Vermittler hat in den Fällen des Abs. 5 Anspruch auf jenen Teil der Provision samt Nebengebühren, der dem Verhältnis zwischen der tatsächlichen Laufzeit (Prämienzahlungsdauer) und dem Zeitraum von fünf Jahren oder der vereinbarten kürzeren Laufzeit (Prämienzahlungsdauer) entspricht. Eine Vereinbarung, wonach dem Vermittler ein höherer Provisionsanspruch zusteht, ist unwirksam. Der Vermittler hat dem Versicherer eine Provision insoweit zurückzuzahlen, als sie das Ausmaß des anteiligen Provisionsanspruchs übersteigt.
+(6) Der Vermittler hat in den Fällen des Abs. 5 Anspruch auf jenen Teil der Provision samt Nebengebühren, der dem Verhältnis zwischen der tatsächlichen Laufzeit (Prämienzahlungsdauer) und dem Zeitraum von fünf Jahren oder der vereinbarten kürzeren Laufzeit (Prämienzahlungsdauer) entspricht. Eine Vereinbarung, wonach dem Vermittler ein höherer Provisionsanspruch zusteht, ist unwirksam. Der Vermittler hat dem Versicherer eine Provision insoweit zurückzuzahlen, als sie das Ausmaß des anteiligen Provisionsanspruchs übersteigt.Die voranstehenden Bestimmungen sind auf Vereinbarungen, nach denen der Versicherungsnehmer die Provision unmittelbar dem Vermittler zu leisten hat, sinngemäß anzuwenden.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR40119970","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
@@ -1323,9 +1363,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 § 177a. Gepfändete Ansprüche aus einem Lebensversicherungsvertrag werden durch Überweisung zur Einziehung verwertet. Diese ermächtigt den betreibenden Gläubiger insbesondere, namens des Verpflichteten das Versicherungsverhältnis zu kündigen.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12037710","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 178","id":"NOR40138471","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 178. (1) Auf eine Vereinbarung, die von den Vorschriften der §§ 162 bis 164, der §§ 165, 165a und 169 oder des § 171 Abs. 1 Satz 2 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen. Jedoch kann für die Kündigung, zu der nach § 165 der Versicherungsnehmer berechtigt ist, die Schriftform ausbedungen werden.
+§ 178. (1) Auf eine Vereinbarung, die von den Vorschriften der §§ 162 bis 164, der §§ 165, 165a und 169 oder des § 171 Abs. 1 Satz 2 zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen. Jedoch kann für die Kündigung, zu der nach § 165 der Versicherungsnehmer berechtigt ist, geschriebene Form ausbedungen werden; die Schriftform nur unter den Voraussetzungen des § 5a Abs. 2 bei elektronischer Kommunikation bzw. des § 15a Abs. 2 außerhalb der elektronischen Kommunikation.
 (2) Auf eine Vereinbarung, die von den Vorschriften der §§ 172 bis 177 zum Nachteil des Versicherungsnehmers oder des Eintrittsberechtigten abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 178a
@@ -1347,9 +1387,9 @@ unerläßlich ist. Das Verbot der Ermittlung genanalytischer Daten gemäß § 67
 (5) Die Kosten und Risiken der medizinischen Betreuung und Behandlung im Zusammenhang mit der Schwangerschaft, der Entbindung und der Mutterschaft dürfen in der Krankenversicherung nicht zu unterschiedlichen Prämien oder Leistungen zwischen Frauen und Männern führen.
 
 ## § 178c
-<!-- {"label":"§ 178c","id":"NOR12038777","since":"1996-09-01","amended_by":"BGBl. Nr. 447/1996"} -->
+<!-- {"label":"§ 178c","id":"NOR40138472","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
-§ 178c. (1) Sagt der Versicherer allgemein zu, bestimmte medizinische Leistungen zur Gänze zu vergüten (Kostendeckungszusage), so endet die Wirksamkeit dieser Zusage nicht vor ihrem schriftlichen Widerruf. Die Zusage hat die Angabe zu umfassen, zu welchem Termin sie frühestens widerrufen werden kann; unterläßt der Versicherer diese Angabe, so kann er die Kostendeckungszusage vor Ablauf zweier Jahre nicht widerrufen.
+§ 178c. (1) Sagt der Versicherer allgemein zu, bestimmte medizinische Leistungen zur Gänze zu vergüten (Kostendeckungszusage), so endet die Wirksamkeit dieser Zusage nicht vor ihrem Widerruf in geschriebener Form. Die Zusage hat die Angabe zu umfassen, zu welchem Termin sie frühestens widerrufen werden kann; unterläßt der Versicherer diese Angabe, so kann er die Kostendeckungszusage vor Ablauf zweier Jahre nicht widerrufen.
 (2) Der Widerruf der Kostendeckungszusage wird nach Ablauf von drei Wochen wirksam. Ein Widerruf ist für solche stationären Heilbehandlungen ohne Wirkung, die vor dem Wirksamwerden der entsprechenden Mitteilung des Versicherers begonnen haben.
 
 ## § 178d
