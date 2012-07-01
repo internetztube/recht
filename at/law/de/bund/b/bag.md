@@ -956,14 +956,14 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 (5) Soweit in bundesgesetzlichen Vorschriften auf Bestimmungen verwiesen wird, die gemäß § 34 dieses Bundesgesetzes außer Kraft treten, gilt nunmehr die Verweisung auf die entsprechenden Bestimmungen dieses Bundesgesetzes und der hiezu ergangenen Verordnungen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40118856","since":"2010-06-16","amended_by":"BGBl. I Nr. 40/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40138077","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Schlußbestimmungen**
 § 34. (1) § 19, soweit die Möglichkeit der Übertragung der Besorgung der Angelegenheiten der Lehrlingsstellen an andere Lehrlingsstellen geregelt wird, und § 31 dieses Bundesgesetzes treten nach Ablauf des Tages der Kundmachung, die sonstigen Bestimmungen dieses Bundesgesetzes am 1. Jänner 1970 in Kraft. Auf dieses Bundesgesetz gestützte Verordnungen können schon vor diesem Zeitpunkt erlassen werden, treten aber frühestens zugleich mit diesem Bundesgesetz in Kraft.
 (2) Soweit in diesem Bundesgesetz hinsichtlich des Lehrverhältnisses nicht ausdrücklich anderes bestimmt ist, bleiben die Vorschriften des Arbeitsrechtes unberührt.
 (3) Durch dieses Bundesgesetz bleiben insbesondere unberührt:
-- 1. Das Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 150/2009,
-- 2. Das Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. I Nr. 650/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 150/2009,
+- 1. Das Arbeitsinspektionsgesetz, 1993, BGBl. Nr. 27/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 35/2012,
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 35/2012)
 - 3. §§ 10, 19, 31 und 43 des Wirtschaftskammergesetzes, BGBl. I Nr. 103/1998, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 2/2008,
 - 4. §§ 4, 5, 9 und 93 Abs. 2 des Arbeiterkammergesetzes 1993, BGBl. Nr. 626/1991, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 147/2009.
 (4) Mit Inkrafttreten dieses Bundesgesetzes verlieren die Wirksamkeit:
