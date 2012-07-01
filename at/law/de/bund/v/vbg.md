@@ -77,7 +77,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40133892","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40133893","since":"2012-07-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Aufnahme**
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -243,13 +243,23 @@ Bei der Versetzung an einen anderen Dienstort sind die persönlichen, familiäre
 (2) Abs. 1 ist abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR12116810","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 6c","id":"NOR40133896","since":"2012-07-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Verwendungsbeschränkungen**
-§ 6c. Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann, sind ausschließlich Vertragsbediensteten mit österreichischer Staatsbürgerschaft zuzuweisen. Solche Verwendungen sind insbesondere jene, die
+§ 6c. (1) Verwendungen, die ein Verhältnis besonderer Verbundenheit zu Österreich voraussetzen, die nur von Personen mit österreichischer Staatsbürgerschaft erwartet werden kann, sind ausschließlich Vertragsbediensteten mit österreichischer Staatsbürgerschaft zuzuweisen. Solche Verwendungen sind insbesondere jene, die
 - 1. die unmittelbare oder mittelbare Teilnahme an der Besorgung hoheitlicher Aufgaben und
 - 2. die Wahrnehmung allgemeiner Belange des Staates
 beinhalten.
+(2) Vertragsbedienstete, die miteinander verheiratet sind, die in eingetragener Partnerschaft leben, die zueinander in einem Wahlkindschaftsverhältnis stehen oder die miteinander in auf- oder absteigender Linie oder bis einschließlich zum dritten Grad der Seitenlinie verwandt oder verschwägert sind, dürfen nicht in folgenden Naheverhältnissen verwendet werden:
+- 1. Weisungs- oder Kontrollbefugnis der oder des einen gegenüber der oder dem anderen Vertragsbediensteten,
+- 2. Verrechnung oder Geld- oder Materialgebarung.
+Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Vertragsbediensteten und Beamtinnen und Beamten, Lehrlingen oder Verwaltungspraktikantinnen und Verwaltungspraktikanten.
+(3) Die Zentralstelle kann Ausnahmen von den Verwendungsbeschränkungen des Abs. 2 genehmigen, wenn aus besonderen Gründen eine Beeinträchtigung dienstlicher Interessen nicht zu befürchten ist.
+(4) Die Genehmigung einer Ausnahme gemäß Abs. 3 ist an der Amtstafel der betroffenen Dienststelle zu veröffentlichen. Die Veröffentlichung hat
+- 1. die Namen der betroffenen Bediensteten und ihre Funktionen,
+- 2. das zwischen diesen Bediensteten bestehende Weisungs-, Kontroll- oder sonstige in Abs. 2 angeführte dienstliche Verhältnisse und
+- 3. jene besonderen Gründe, die eine Beeinträchtigung dienstlicher Interessen im konkreten Fall nicht befürchten lassen,
+anzuführen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40133897","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -1101,7 +1111,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40134021","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 34","id":"NOR40133894","since":"2012-07-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
 **Vorzeitige Auflösung des Dienstverhältnisses**
 § 34. (1) Das Dienstverhältnis kann, wenn es für bestimmte Zeit eingegangen wurde (§ 4 Abs. 3), vor Ablauf dieser Zeit, sonst aber ohne Einhaltung einer Kündigungsfrist von jedem Teil aus wichtigen Gründen gelöst werden.
