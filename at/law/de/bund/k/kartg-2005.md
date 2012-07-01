@@ -269,10 +269,10 @@ sofern sie keine Preisbindung enthalten und den Wettbewerb nicht ausschließen. 
 § 23. Als bestimmte Ware (Leistung) im Sinn dieses Bundesgesetzes gelten alle Waren (Leistungen), die unter den gegebenen Marktverhältnissen der Deckung desselben Bedarfes dienen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40065809","since":"2006-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40139422","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Anwendungsbereich**
-§ 24. (1) (Verfassungsbestimmung) Dieses Bundesgesetz ist auch in Angelegenheiten anzuwenden, die in Gesetzgebung oder Vollziehung Landessache sind.
+§ 24. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 51/2012)
 (2) Dieses Bundesgesetz ist nur anzuwenden, soweit sich ein Sachverhalt auf den inländischen Markt auswirkt, unabhängig davon, ob er im Inland oder im Ausland verwirklicht worden ist.
 (3) Dieses Bundesgesetz ist nicht anzuwenden
 - 1. auf einen Sachverhalt der auf Grund gesetzlicher Bestimmungen der Aufsicht der Finanzmarktaufsichtsbehörde über Kreditinstitute, Bausparkassen oder private Versicherungsunternehmungen oder des Bundesministers für Verkehr, Innovation und Technologie über Verkehrsunternehmen unterliegt; dies gilt jedoch nicht für Prämienbeträge des Unternehmenstarifs in der Kraftfahrzeug-Haftpflichtversicherung,
