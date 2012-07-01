@@ -778,7 +778,7 @@ Im Fall der Rücknahme der Bewilligung gemäß Z 1, 2 oder 3 hat die Depotbank g
 § 52. Nur die Verwaltungsgesellschaft ist berechtigt, über die Vermögenswerte eines von ihr verwalteten OGAW zu verfügen und die Rechte an den Vermögenswerten auszuüben; sie handelt dabei im eigenen Namen auf Rechnung der Anteilinhaber. Sie hat die Interessen der Anteilinhaber zu wahren, die Sorgfalt eines ordentlichen Geschäftsleiters im Sinne von § 84 Abs. 1 AktG anzuwenden und die Bestimmungen dieses Bundesgesetzes und der auf der Grundlage dieses Bundesgesetzes erlassenen Verordnungen sowie die Fondsbestimmungen einzuhalten.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40130802","since":"2011-07-01"} -->
+<!-- {"label":"§ 53","id":"NOR40141301","since":"2012-07-01","amended_by":"BGBl. I Nr. 83/2012"} -->
 
 **Fondsbestimmungen**
 § 53. (1) Die Fondsbestimmungen sind von der Verwaltungsgesellschaft aufzustellen und regeln das Rechtsverhältnis der Anteilinhaber zur Verwaltungsgesellschaft und zur Depotbank. Nach Zustimmung des Aufsichtsrates der Verwaltungsgesellschaft sind sie der Depotbank zur Zustimmung vorzulegen.
@@ -798,7 +798,7 @@ Im Fall der Rücknahme der Bewilligung gemäß Z 1, 2 oder 3 hat die Depotbank g
 - 12. Firma und Sitz der Verwaltungsgesellschaft;
 - 13. Firma und Sitz der Depotbank;
 - 14. ob und bejahendenfalls, welche Gattungen von Anteilscheinen (§ 46 Abs. 4) ausgegeben werden.
-(4) Die Verwaltungsgesellschaft darf die Fondsbestimmungen mit Zustimmung ihres Aufsichtsrates und mit Zustimmung der Depotbank ändern; die Änderung bedarf der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Änderung der Fondsbestimmungen den berechtigten Interessen der Anteilinhaber nicht widerspricht. Die Änderung ist gemäß § 136 Abs. 4 zu veröffentlichen. Sie tritt mit dem in der Veröffentlichung angegebenen Tag, frühestens jedoch drei Monate nach der Veröffentlichung, in Kraft. Die Veröffentlichung kann unterbleiben, wenn die Änderung der Fondsbestimmungen sämtlichen Anteilinhabern gemäß § 133 mitgeteilt wird; in diesem Fall tritt die Änderung mit dem in der Mitteilung angegebenen Tag, frühestens jedoch 30 Tage nach Mitteilung an die Anteilinhaber in Kraft.
+(4) Die Verwaltungsgesellschaft darf die Fondsbestimmungen mit Zustimmung ihres Aufsichtsrates und mit Zustimmung der Depotbank ändern; die Änderung bedarf der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Änderung der Fondsbestimmungen den berechtigten Interessen der Anteilinhaber nicht widerspricht. Die Änderung ist gemäß § 136 Abs. 4 zu veröffentlichen. Sie tritt mit dem in der Veröffentlichung angegebenen Tag, frühestens jedoch drei Monate nach der Veröffentlichung, in Kraft. Die Veröffentlichung kann unterbleiben, wenn die Änderung der Fondsbestimmungen sämtlichen Anteilinhabern gemäß § 133 mitgeteilt wird; in diesem Fall gelten die Interessen der Anteilinhaber als ausreichend gewahrt und tritt die Änderung mit dem in der Mitteilung angegebenen Tag, frühestens jedoch 30 Tage nach Mitteilung an die Anteilinhaber in Kraft.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40130803","since":"2011-07-01"} -->
@@ -851,7 +851,7 @@ Im Fall der Rücknahme der Bewilligung gemäß Z 1, 2 oder 3 hat die Depotbank g
 (3) Das Recht der Verwaltungsgesellschaft zur Verwaltung eines OGAW erlischt mit dem Wegfall der Konzession für das Investmentgeschäft (§ 1 Abs. 1 Z 13 BWG in Verbindung mit § 6 Abs. 2 dieses Bundesgesetzes) oder der Zulassung gemäß Art. 6 der Richtlinie 2009/65/EG oder mit dem Beschluss ihrer Auflösung oder mit dem Entzug der Berechtigung gemäß § 50 Abs. 7.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40130810","since":"2011-07-01"} -->
+<!-- {"label":"§ 61","id":"NOR40141302","since":"2012-07-01","amended_by":"BGBl. I Nr. 83/2012"} -->
 
 **Wechsel der Verwaltungsgesellschaft oder der Depotbank**
 § 61. (1) Die Verwaltungsgesellschaft kann die Verwaltung eines OGAW ohne Kündigung nach § 60 Abs. 1 auf eine andere Verwaltungsgesellschaft übertragen, wenn folgende Voraussetzungen vorliegen:
@@ -859,7 +859,7 @@ Im Fall der Rücknahme der Bewilligung gemäß Z 1, 2 oder 3 hat die Depotbank g
 - 2. Zustimmung des Aufsichtsrates der Verwaltungsgesellschaft und der Depotbank und
 - 3. Zustimmung der Geschäftsleiter und des Aufsichtsrates der Verwaltungsgesellschaft, auf die die Verwaltung übertragen werden soll.
 Dem Anteilinhaber dürfen durch diese Vorgangsweise keine Kosten und keine Nachteile entstehen. Die Übertragung der Verwaltung ist gemäß § 136 Abs. 4 zu veröffentlichen. Sie tritt mit dem in der Veröffentlichung angegebenen Tag, frühestens jedoch drei Monate nach der Veröffentlichung, in Kraft. Die Veröffentlichung kann unterbleiben, wenn die Übertragung der Verwaltung an eine andere Verwaltungsgesellschaft sämtlichen Anteilinhabern gemäß § 133, mindestens jedoch 30 Tage vor der Übertragung der Verwaltung mitgeteilt wird.
-(2) Der Wechsel der Depotbank bedarf ebenfalls der Bewilligung der FMA. Dabei ist bei diesem Wechsel auf den Schutz der Anteilinhaber Bedacht zu nehmen.
+(2) Der Wechsel der Depotbank bedarf ebenfalls der Bewilligung der FMA und tritt, soweit keine darüber hinausgehenden Änderungen der Fondsbestimmungen beantragt wurden, mit dem in der Veröffentlichung angegebenen Tag in Kraft. Bei diesem Wechsel ist auf den Schutz der Anteilinhaber Bedacht zu nehmen. Wurde bei einer Depotbank ein Regierungskommissär gemäß § 70 Abs. 2 Z 2 BWG oder eine Aufsichtsperson gemäß § 84 BWG bestellt und erfolgt ein Wechsel der Depotbank, so ist die gemäß § 53 Abs. 4 erforderliche Zustimmung der Depotbank zur Änderung von Fondsbestimmungen lediglich von der neu zu bestellenden Depotbank zu erteilen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40130811","since":"2011-07-01"} -->
