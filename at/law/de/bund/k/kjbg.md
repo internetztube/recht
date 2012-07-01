@@ -432,14 +432,14 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 § 33. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40138002","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 34","id":"NOR40138003","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Vollziehung**
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 11 Abs. 6 und 11a der Bundesminister für Unterricht, Kunst und Kultur im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz;
 - 2. hinsichtlich des § 17 Abs. 6 und 7 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler;
 - 3. hinsichtlich des § 27b der Bundesminister für Finanzen;
-- 4. hinsichtlich der Betriebe, die in den Wirkungsbereich der Verkehrs-Arbeitsinspektion fallen, der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz;
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 35/2012)
 - 5. hinsichtlich aller anderen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 (2) Die §§ 18 Abs. 3a, 19 Abs. 2 und 3 sowie § 27a, in der Fassung des Bundesgesetzes BGBl. Nr. 175/1992, treten mit 1. Mai 1992 in Kraft.
 (3) § 6 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 tritt mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren ist er jedoch noch nicht anzuwenden.
