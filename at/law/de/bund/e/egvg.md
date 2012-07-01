@@ -13,7 +13,7 @@ language_status: "official"
 # Einführungsgesetz zu den Verwaltungsverfahrensgesetzen 2008
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40136984","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"Art. 1","id":"NOR40138079","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Artikel I**
 (1) Die Verwaltungsverfahrensgesetze (Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, Verwaltungsstrafgesetz 1991 - VStG und Verwaltungsvollstreckungsgesetz 1991 - VVG) regeln das Verfahren der nachstehend bezeichneten Verwaltungsorgane, soweit sie behördliche Aufgaben besorgen und im Folgenden nicht anderes bestimmt ist.
@@ -60,7 +60,7 @@ C. das AVG auf das behördliche Verfahren
 - 37. des Bundesvergabeamtes;
 D. das AVG, dessen § 64 jedoch nur, wenn nicht anderes ausdrücklich bestimmt ist, auf das behördliche Verfahren
 - 38. der Landesgeschäftsstellen und der regionalen Geschäftsstellen des Arbeitsmarktservice, des Bundesamtes für Sozial- und Behindertenwesen und der Bundesberufungskommission für Sozialentschädigungs- und Behindertenangelegenheiten;
-- 39. der Arbeitsinspektorate und des Verkehrs-Arbeitsinspektorates;
+- 39. der Arbeitsinspektorate;
 - 40. der Land- und Forstwirtschaftsinspektionen;
 E. das VStG auf das Verwaltungsstrafverfahren
 - 41. der Agrarbehörden;
