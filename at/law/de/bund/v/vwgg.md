@@ -240,7 +240,7 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 <!-- {"label":"§ 27","id":"NOR40139440","since":"2012-07-01"} -->
 
 § 27. (1) Beschwerde wegen Verletzung der Entscheidungspflicht (Säumnisbeschwerde) nach Art. 132 B-VG kann erst erhoben werden, wenn die oberste Behörde, die im Verwaltungsverfahren, sei es im administrativen Instanzenzug, sei es im Wege eines Antrages auf Übergang der Entscheidungspflicht, oder der unabhängige Verwaltungssenat, der nach Erschöpfung des administrativen Instanzenzuges, sei es durch Berufung oder im Wege eines Antrages auf Übergang der Entscheidungspflicht, angerufen werden konnte, von einer Partei angerufen worden ist und nicht binnen sechs Monaten, wenn aber das das einzelne Gebiet der Verwaltung regelnde Gesetz für den Übergang der Entscheidungspflicht eine kürzere oder längere Frist vorsieht, nicht binnen dieser in der Sache entschieden hat. Die Frist läuft von dem Tag, an dem der Antrag auf Sachentscheidung bei der Stelle eingelangt ist, bei der er einzubringen war.
-(2) Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 oder 140a B-VG oder eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Gemeinschaften ist in die Entscheidungsfrist nach Abs. 1 nicht einzurechnen. Solange ein solches Verfahren anhängig ist, kann eine Säumnisbeschwerde nicht erhoben werden.
+(2) Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 oder 140a B-VG oder eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Union ist in die Entscheidungsfrist nach Abs. 1 nicht einzurechnen. Solange ein solches Verfahren anhängig ist, kann eine Säumnisbeschwerde nicht erhoben werden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40095672","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
@@ -301,7 +301,7 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 <!-- {"label":"§ 33a","id":"NOR40139441","since":"2012-07-01"} -->
 
 **Ablehnung**
-§ 33a. Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates oder des Bundesvergabeamtes durch Beschluss ablehnen, wenn die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil sie von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird, in Verwaltungsstrafsachen außerdem nur dann, wenn eine Geldstrafe von höchstens 750 Euro verhängt wurde.
+§ 33a. Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates, des unabhängigen Finanzsenates oder einer Behörde gemäß Art. 20 Abs. 2 Z 2 oder 3 B-VG durch Beschluss ablehnen, wenn die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil der Bescheid von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird, in Verwaltungsstrafsachen und Finanzstrafsachen jedoch nur dann, wenn eine Geldstrafe von höchstens 1500 Euro verhängt wurde.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40095675","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
