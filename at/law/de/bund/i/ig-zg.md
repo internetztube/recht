@@ -13,14 +13,15 @@ language_status: "official"
 # Zusammenarbeit mit den internationalen Gerichten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12038484","since":"1996-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40134658","since":"2012-07-01","amended_by":"BGBl. I Nr. 134/2011"} -->
 
 **1. TEIL**
 **Allgemeine Bestimmungen**
 **Internationales Gericht**
 § 1. Der Begriff „Internationales Gericht“ im Sinne dieses Bundesgesetzes bezeichnet
-- 1. das durch die Resolution 827 (1993) des Sicherheitsrates der Vereinten Nationen vom 25. Mai 1993, BGBl. Nr. 37/1995, errichtete Internationale Gericht für das ehemalige Jugoslawien und
-- 2. das durch die Resolution 955 (1994) des Sicherheitsrates der Vereinten Nationen vom 8. November 1994 errichtete Internationale Gericht für Ruanda,
+- 1. das durch die Resolution 827 (1993) des Sicherheitsrates der Vereinten Nationen vom 25. Mai 1993, BGBl. Nr. 37/1995, errichtete Internationale Gericht für das ehemalige Jugoslawien,
+- 2. das durch die Resolution 955 (1994) des Sicherheitsrates der Vereinten Nationen vom 8. November 1994 errichtete Internationale Gericht für Ruanda und
+- 3. den durch die Resolution 1966 (2010) des Sicherheitsrates der Vereinten Nationen vom 22. Dezember 2010 geschaffenen Residualmechanismus für die in Z 1 und 2 genannten Gerichte,
 einschließlich der jeweils nach dem Statut eingerichteten Kammern und Anklagebehörden und der Mitglieder dieser Kammern und Anklagebehörden.
 
 ## § 2
