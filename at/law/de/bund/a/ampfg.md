@@ -196,8 +196,7 @@ language_status: "official"
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40141589","since":"2012-07-01","amended_by":"BGBl. I Nr. 75/2012"} -->
 
-**Finanzielle Bedeckung von Aktivierungsbeihilfen und Beihilfen bei Kurzarbeit**
-§ 13. In den Jahren 2011 bis 2014 sind Ausgaben für Aktivierungsbeihilfen gemäß § 37d AMSG jeweils bis zu einer Obergrenze von 56 Mio. € und Ausgaben für Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG wie Ausgaben nach dem AlVG zu behandeln.
+§ 13. In den Jahren 2011 bis 2014 sind Ausgaben für Aktivierungsbeihilfen gemäß § 37d AMSG und Ausgaben für Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG wie Ausgaben nach dem AlVG zu behandeln. Für die Bedeckung von Aktivierungsbeihilfen gilt eine Obergrenze, die im Jahr 2012 76 Mio. € und in den übrigen Jahren jeweils 56 Mio. € beträgt.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40138049","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
