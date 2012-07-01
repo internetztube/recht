@@ -38,7 +38,7 @@ language_status: "official"
 - 7. von Kundmachungen über das Inkrafttreten oder das Außerkrafttreten eines Bundesgesetzes oder einer in § 5 Abs. 1 Z 1 oder Z 5 genannten Rechtsvorschrift, soweit an deren Inkrafttreten oder Außerkrafttreten in den im Bundesgesetzblatt I zu verlautbarenden Rechtsvorschriften Rechtsfolgen geknüpft sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40140122","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40140121","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Bundesgesetzblatt II**
 § 4. (1) Das Bundesgesetzblatt II (BGBl. II) ist bestimmt zur Verlautbarung
@@ -47,7 +47,7 @@ language_status: "official"
 - 3. der Kundmachungen der Bundesregierung oder der zuständigen Bundesminister über das Außerkrafttreten einer im Bundesgesetzblatt kundgemachten Verordnung infolge des Inkrafttretens von Landesgesetzen oder Verordnungen einer Landesbehörde (Art. 16 Abs. 4 B-VG und Art. 23d Abs. 5 B-VG);
 - 4. der Kundmachungen der Bundesregierung oder der zuständigen Bundesminister über die Aufhebung einer Verordnung durch den Verfassungsgerichtshof und über den Ausspruch des Verfassungsgerichtshofes, dass eine Verordnung gesetzwidrig war, einschließlich der sonstigen Aussprüche im Erkenntnis des Verfassungsgerichtshofes (Art. 139 Abs. 5 und 6 B-VG; §§ 60 Abs. 2 und 61 VfGG);
 - 5. der Geschäftsordnung des Verwaltungsgerichtshofes (Art. 136 B-VG; § 19 VwGG) und der Geschäftsordnung des Verfassungsgerichtshofes (Art. 148 B-VG; § 14 VfGG);
-- 6. der Geschäftsordnung und der Geschäftsverteilung der Volksanwaltschaft (Art. 148h Abs. 3 B-VG; § 4 VolksanwG);
+- 6. der Geschäftsordnung und der Geschäftsverteilung der Volksanwaltschaft (Art. 148h Abs. 4 B-VG; § 4 VolksanwG);
 - 6a. der Geschäftsordnung des ständigen gemeinsamen Ausschusses gemäß § 9 Abs. 5 F-VG 1948;
 - 7. der Vereinbarungen zwischen dem Bund und den Ländern oder zwischen dem Bund und einzelnen Ländern (Art. 15a Abs. 1 B-VG), soweit sie nicht unter § 3 Z 6 fallen;
 - 8. von Kundmachungen über das Inkrafttreten oder das Außerkrafttreten einer in § 5 Abs. 1 Z 1 oder Z 5 genannten Rechtsvorschrift, soweit an deren Inkrafttreten oder Außerkrafttreten in den im Bundesgesetzblatt II zu verlautbarenden Rechtsvorschriften Rechtsfolgen geknüpft sind.
