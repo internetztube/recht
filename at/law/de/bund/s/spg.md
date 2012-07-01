@@ -191,31 +191,6 @@ werden von den Landespolizeikommanden in unmittelbarer Unterstellung unter den B
 § 15. (1) Die Bezirksverwaltungsbehörden und die Bundespolizeidirektionen haben den Sicherheitsdirektor über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß lokaler Bedeutung zu informieren.
 (2) Die Sicherheitsdirektoren haben den Bundesminister für Inneres über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß regionaler Bedeutung zu informieren.
 
-## § 15a
-<!-- {"label":"§ 15a","id":"NOR40094040","since":"2008-01-01"} -->
-
-**Menschenrechtsbeirat**
-§ 15a. (1) Der Bundesminister für Inneres wird in Fragen der Wahrung der Menschenrechte vom Menschenrechtsbeirat beraten. Hiezu obliegt es dem Menschenrechtsbeirat, die Tätigkeit der Sicherheitsbehörden, der sonst dem Bundesminister für Inneres nachgeordneten Behörden und der zur Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ermächtigten Organe unter dem Gesichtspunkt der Wahrung der Menschenrechte zu beobachten und begleitend zu überprüfen. Der Menschenrechtsbeirat wird hiezu aus eigenem oder über Ersuchen des Bundesministers für Inneres tätig und hat diesem Verbesserungen vorzuschlagen.
-(2) Dem Menschenrechtsbeirat gehören elf Mitglieder und ebenso viele Ersatzmitglieder an, die bei Besorgung ihrer Aufgaben an keine Weisungen gebunden sind. Für die Vorsitzende oder den Vorsitzenden und den Vertreter oder die Vertreterin des oder der Vorsitzenden kommt dem Präsidenten des Verfassungsgerichtshofes das Vorschlagsrecht zu; sie sind aus dem Kreis der Mitglieder des Verfassungs- und Verwaltungsgerichtshofs sowie jener Menschen auszuwählen, denen an einer österreichischen Universität die Lehrbefugnis für Verfassungsrecht zukommt.
-
-## § 15b
-<!-- {"label":"§ 15b","id":"NOR40093225","since":"2008-01-01"} -->
-
-**Mitglieder des Menschenrechtsbeirates**
-§ 15b. (1) Die Mitglieder und Ersatzmitglieder des Menschenrechtsbeirates werden mit deren Zustimmung vom Bundesminister für Inneres für eine Funktionsperiode von drei Jahren bestellt; sie üben ihre Funktion ehrenamtlich aus. Dem Vorsitzenden und im Falle seiner Verhinderung seinem Vertreter gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung, deren Höhe in der Verordnung gemäß § 15c Abs. 6 festgelegt wird. Die Funktion endet mit Ablauf der Funktionsperiode, durch Abberufung seitens des Bundesministers für Inneres oder durch Verzicht oder Tod des Mitglieds.
-(2) Für je ein Mitglied und Ersatzmitglied kommt dem Bundeskanzler und dem Bundesminister für Justiz, für je ein Mitglied und Ersatzmitglied kommt jeweils einer von fünf vom Bundesminister für Inneres bestimmten privaten gemeinnützigen Einrichtungen, die sich der Wahrung der Menschenrechte widmen, das Vorschlagsrecht zu; die Abberufung dieser Mitglieder und Ersatzmitglieder sowie der oder des Vorsitzenden und des Vertreters oder der Vertreterin des oder der Vorsitzenden erfolgt schriftlich und begründet.
-
-## § 15c
-<!-- {"label":"§ 15c","id":"NOR12067197","since":"1999-09-01"} -->
-
-**Erfüllung der Aufgaben des Menschenrechtsbeirates**
-§ 15c. (1) Der Menschenrechtsbeirat ist ermächtigt, jede Dienststelle der Sicherheitsexekutive und jeden Ort der Ausübung verwaltungsbehördlicher Befehls- und Zwangsgewalt durch die Sicherheitsexekutive durch eine Delegation oder eine Kommission zu besuchen. Die begleitende Überprüfung der Anhaltung von Menschen an Dienststellen der Sicherheitsexekutive erfolgt durch Kommissionen; diese sind nach regionalen Gesichtspunkten in solcher Anzahl einzurichten, daß die Aufgabenerfüllung gewährleistet ist.
-(2) Eine Delegation besteht aus vom Beirat bestimmten und nicht vertretbaren Mitgliedern oder Ersatzmitgliedern. Eine Kommission besteht aus Experten unter der Leitung einer auf dem Gebiet der Menschenrechte anerkannten Persönlichkeit, die vom Beirat beigezogen und im voraus oder aus bestimmtem Anlaß benannt worden sind. Experten, die der Sicherheitsexekutive angehören, sind als Mitglieder solcher Kommissionen ausgeschlossen, die Dienststellen der Sicherheitsexekutive besuchen sollen, an denen Menschen angehalten werden können.
-(3) Die Mitglieder des Menschenrechtsbeirates und die beigezogenen Experten unterliegen der Verpflichtung zur Wahrung des Amtsgeheimnisses und sind nicht verpflichtet, die Identität einer Auskunftsperson preiszugeben oder gerichtlich strafbares Verhalten anzuzeigen.
-(4) Die Sicherheitsexekutive ist verpflichtet, den Menschenrechtsbeirat bei seiner Tätigkeit zu unterstützen. Der Leiter einer besuchten Dienststelle ist verpflichtet, Einsicht in Unterlagen zu gewähren und Auskünfte zu erteilen und unterliegt hiebei nicht der Verpflichtung zur Wahrung des Amtsgeheimnisses. Außerdem hat er der Delegation oder Kommission Zutritt zu sämtlichen Räumlichkeiten zu gewähren und dem Wunsch der Delegation oder Kommission nach Kontakt mit bestimmten Angehaltenen ohne Anwesenheit Dritter zu entsprechen.
-(5) Zur Bewältigung der Aufgaben stellt der Bundesminister für Inneres dem Menschenrechtsbeirat die notwendigen Mittel zur Verfügung.
-(6) Der Bundesminister für Inneres hat nach Anhörung des Beirates mit Verordnung eine Geschäftsordnung des Menschenrechtsbeirates zu erlassen und hiebei vorzusehen, daß bei Stimmengleichheit dem Vorsitz die entscheidende Stimme zukommt; im übrigen regelt die Geschäftsordnung insbesondere die Einberufung, den Ablauf und die Protokollierung von Sitzungen, die Willensbildung bei der Erstattung von Empfehlungen, die Kriterien für das Vorliegen einer qualifizierten Mindermeinung und die Durchführung von Besuchen bei Dienststellen durch Delegationen und Kommissionen.
-
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40136941","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
 
@@ -1350,13 +1325,13 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (2) Die Gebühren sind, soferne sie nicht ohne weiteres entrichtet werden, von den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion von dieser vorzuschreiben.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40108484","since":"2011-01-01","amended_by":"BGBl. I Nr. 72/2009"} -->
+<!-- {"label":"§ 93","id":"NOR40135066","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
 **8. Teil**
 **Informationspflichten**
 **Sicherheitsbericht**
 § 93. (1) Die Bundesregierung hat dem National- und dem Bundesrat jährlich den Bericht über die innere Sicherheit zu erstatten.
-(2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden, der Sicherheitsakademie und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, das Ergebnis der stichprobenweise vorgenommenen Überprüfung der Gesetzmäßigkeit einzelner DNA-Untersuchungen (§ 67), statistische Angaben über die in diesem Jahr gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht. Des Weiteren enthält der Sicherheitsbericht einen Bericht über die Tätigkeiten und Wahrnehmungen des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung. Schließlich enthält der Sicherheitsbericht die in diesem Jahr vom Menschenrechtsbeirat erstatteten Empfehlungen samt den zugehörigen qualifizierten Mindermeinungen und den in diesem Zusammenhang getroffenen Maßnahmen.
+(2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden, der Sicherheitsakademie und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, das Ergebnis der stichprobenweise vorgenommenen Überprüfung der Gesetzmäßigkeit einzelner DNA-Untersuchungen (§ 67), statistische Angaben über die in diesem Jahr gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht. Des Weiteren enthält der Sicherheitsbericht einen Bericht über die Tätigkeiten und Wahrnehmungen des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung.
 
 ## § 93a
 <!-- {"label":"§ 93a","id":"NOR40136969","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
