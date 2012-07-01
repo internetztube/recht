@@ -992,7 +992,7 @@ S. 415/1944.
 (7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung der jeweiligen Verordnungsermächtigung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten der jeweiligen Verordnungsermächtigung in Kraft treten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40138004","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 33","id":"NOR40138005","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
@@ -1022,10 +1022,11 @@ S. 415/1944.
 (1x) § 33 Abs. 3 lit. f und g sowie Abs. 4 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 33 Abs. 3 lit. a und b außer Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- a) hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektionsgesetz unterliegen, der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz;
-- b) hinsichtlich aller anderen Arbeitnehmer der Bundesminister für Arbeit, Soziales und Konsumentenschutz;
+- a) (Anm.: aufgehoben durch BGBl. I Nr. 35/2012);
+- b) (Anm.: aufgehoben durch BGBl. I Nr. 35/2012);
 - c) hinsichtlich § 26 Abs. 7 und § 27 Abs. 4 der Bundesminister für Finanzen;
 - d) Hinsichtlich des Abschnittes 6a der Bundesminister für Arbeit, Soziales und Konsumentenschutz;
 - e) hinsichtlich des § 15f der Bundesminister für Justiz;
-- f) hinsichtlich des § 15e Abs. 2 die Bundesregierung.
-(4) Die in Abs. 4 lit. a und b genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
+- f) hinsichtlich des § 15e Abs. 2 die Bundesregierung;
+- g) im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
+(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 3821/85 betraut.
