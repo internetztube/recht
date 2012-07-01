@@ -125,13 +125,13 @@ Zeile 8: „SIDE WALL STRENGTH ..... P“ oder „RESISTANCE DE LA PAROI LATERAL
 Die bereits begonnene Beförderung darf allerdings bis zu ihrem Endpunkt fortgesetzt werden, wenn dieser im Inland liegt und die Behörde hievon in Kenntnis gesetzt worden ist. Die Beförderung eines Containers, die ausschließlich der Behebung eines Mangels im Sinne der Z 1 bis 3 dient, ist jedenfalls zulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12157020","since":"1996-08-01"} -->
+<!-- {"label":"§ 10","id":"NOR40138026","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Kontrolle**
 § 10. (1) In Wahrnehmung ihrer sonstigen Kontrollbefugnisse haben
 - 1. die Organe des öffentlichen Sicherheitsdienstes und die Organe der Straßenaufsicht,
-- 2. die Organe und die in § 38 des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, genannten Hilfsorgane der Schiffahrtspolizei,
-- 3. die Organe des Verkehrs-Arbeitsinspektorates und
+- 2. die Organe und die in § 38 des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989, genannten Hilfsorgane der Schiffahrtspolizei und
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 35/2012)
 - 4. die Zollorgane und die Organe der Zollwache
 die Einhaltung der Bestimmungen des § 9 zu überwachen und Verstöße der Behörde anzuzeigen.
 (2) Bei Kontrollen anläßlich des Einbringens eines Containers in das Bundesgebiet kann von einer Anzeige abgesehen werden, wenn der beanstandete Container unverzüglich wieder in das Ausland verbracht wird.
