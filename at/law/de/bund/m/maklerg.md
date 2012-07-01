@@ -225,12 +225,12 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 (3) Der Versicherungsmakler ist mangels abweichender Vereinbarung mit dem Versicherer nicht befugt, Erklärungen und Zahlungen des Versicherungskunden für den Versicherer rechtswirksam entgegenzunehmen. § 2 Abs. 2 bleibt unberührt. Er hat kein Aufrechnungs- oder Zurückbehaltungsrecht an Zahlungen, die er für den Versicherungskunden oder für den Versicherer entgegennimmt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40058541","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 28","id":"NOR40138362","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 **Wahrung der Interessen des Versicherungskunden**
 § 28. Die Interessenwahrung gemäß § 3 Abs. 1 und Abs. 3 und gemäß § 27 Abs. 1 umfaßt die Aufklärung und Beratung des Versicherungskunden über den zu vermittelnden Versicherungsschutz sowie insbesondere auch folgende Pflichten des Versicherungsmaklers:
 - 1. Erstellung einer angemessenen Risikoanalyse und eines angemessenen Deckungskonzeptes sowie Erfüllung der Dokumentationspflicht gemäß § 137g GewO 1994;
-- 2. Beurteilung der Solvenz des Versicherers im Rahmen der einem Makler zugänglichen fachlichen Informationen;
+- 2. Beurteilung der Solvenz des Versicherers im Rahmen der zugänglichen fachlichen Informationen, soweit dies bei der Auswahl des Versicherers zur sorgfältigen Wahrung der Interessen des Versicherungskunden im Einzelfall notwendig ist;
 - 3. Vermittlung des nach den Umständen des Einzelfalls bestmöglichen Versicherungsschutzes, wobei sich die Interessenwahrung aus sachlich gerechtfertigten Gründen auf bestimmte örtliche Märkte oder bestimmte Versicherungsprodukte beschränken kann, sofern der Versicherungsmakler dies dem Versicherungskunden ausdrücklich bekanntgibt;
 - 4. Bekanntgabe der für den Versicherungskunden durchgeführten Rechtshandlungen sowie Aushändigung einer Durchschrift der Vertragserklärung des Versicherungskunden, sofern sie schriftlich erfolgte; Aushändigung des Versicherungsscheins (Polizze) sowie der dem Vertrag zugrundeliegenden Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie;
 - 5. Prüfung des Versicherungsscheins (Polizze);
