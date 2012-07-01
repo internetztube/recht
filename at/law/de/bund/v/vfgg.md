@@ -13,13 +13,13 @@ language_status: "official"
 # Verfassungsgerichtshofgesetz 1953
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40095743","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40139457","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **1. Teil**
 **Organisation des Verfassungsgerichtshofes**
 § 1. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
 (2) Wird die Stelle eines Mitgliedes oder Ersatzmitgliedes des Verfassungsgerichtshofes voraussichtlich innerhalb der nächsten drei Monate frei oder ist ein solches Amt erledigt, so hat der Präsident dies dem Vorsitzenden jenes Organs mitzuteilen, das gemäß Art. 147 Abs. 2 B-VG den Ernennungsvorschlag zu erstatten hat.
-(3) Der Vorsitzende (Abs. 1) hat die Stelle unverzüglich, spätestens jedoch einen Monat nach ihrem Freiwerden zur allgemeinen Bewerbung auszuschreiben. Soweit sie vom selben Vorsitzenden (Abs. 1) auszuschreiben sind, können mehrere Stellen gemeinsam ausgeschrieben werden und kann mit der Ausschreibung einer Stelle die Ausschreibung der durch die Ernennung allenfalls freiwerdenden Stelle verbunden werden.
+(3) Der Vorsitzende (Abs. 2) hat die Stelle unverzüglich, spätestens jedoch einen Monat nach ihrem Freiwerden zur allgemeinen Bewerbung auszuschreiben. Soweit sie vom selben Vorsitzenden (Abs. 2) auszuschreiben sind, können mehrere Stellen gemeinsam ausgeschrieben werden und kann mit der Ausschreibung einer Stelle die Ausschreibung der durch die Ernennung allenfalls freiwerdenden Stelle verbunden werden.
 (4) Die Ausschreibung ist im „Amtsblatt zur Wiener Zeitung“ und in den für amtliche Kundmachungen bestimmten Landeszeitungen zu veröffentlichen.
 
 ## § 2
@@ -149,14 +149,14 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (4) Ein Erkenntnis des Verfassungsgerichtshofes nach Abs. 1 kann nur mit einer Mehrheit von wenigstens zwei Dritteln der Mitglieder beschlossen werden und hat auf Enthebung des Mitgliedes (Ersatzmitgliedes) vom Amte zu lauten. Im Falle des Abs. 1 lit. b hat sich der Verfassungsgerichtshof auf die Feststellung zu beschränken, daß das Mitglied (Ersatzmitglied) drei aufeinanderfolgenden Einladungen zu einer Verhandlung des Verfassungsgerichtshofes ohne genügende Entschuldigung keine Folge geleistet hat; diese Feststellung steht einem Erkenntnis auf Enthebung vom Amte gleich.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40045925","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40139458","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 § 12. (1) Die Ablehnung eines Mitgliedes (Ersatzmitgliedes) in einer vor dem Verfassungsgerichtshof zur Verhandlung gelangenden Angelegenheit ist nicht zulässig.
 (2) Ein Mitglied (Ersatzmitglied) des Verfassungsgerichtshofes ist von der Ausübung seines Amtes ausgeschlossen:
 - a) in den Fällen, in denen ein Richter nach den in diesem Gesetze bezogenen Prozeßgesetzen ausgeschlossen wäre;
 - b) wenn es in der dem Verfassungsgerichtshofe vorliegenden Angelegenheit an der Erlassung eines Bescheides im Verwaltungsverfahren mitgewirkt hat.
 (3) Von der Verhandlung und Entscheidung über eine Wahlanfechtung sind die Mitglieder (Ersatzmitglieder) ausgeschlossen, die in der Sache an der Entscheidung einer Wahlbehörde teilgenommen haben.
-(4) Bei Prüfung der Gesetzmäßigkeit von Verordnungen oder Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) sind die Mitglieder (Ersatzmitglieder) ausgeschlossen, die im Zeitpunkt der Erlassung der Verordnung oder Kundmachung der Bundesregierung oder der jeweiligen Landesregierung angehört haben. Bei Prüfung der Verfassungsmäßigkeit von Gesetzen sind die Mitglieder (Ersatzmitglieder) ausgeschlossen, die der gesetzgebenden Körperschaft, die das Gesetz beschlossen hat, im Zeitpunkt des Gesetzesbeschlusses angehört haben. Ebenso sind bei Prüfung der Verfassungsmäßigkeit von Bundesgesetzen auch die Mitglieder (Ersatzmitglieder) ausgeschlossen, die dem Bundesrat im Zeitpunkt der Abstimmung über den Gesetzesbeschluss des Nationalrates angehört haben. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen sind die Bestimmungen des ersten Satzes, soweit es sich um gemäß Art. 50 Abs. 1 B-VG genehmigte oder um gesetzändernde oder gesetzesergänzende Staatsverträge gemäß Art. 16 Abs. 1 B-VG handelt, überdies die Bestimmungen des zweiten und dritten Satzes sinngemäß anzuwenden.
+(4) Bei Prüfung der Gesetzmäßigkeit von Verordnungen oder Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) sind die Mitglieder (Ersatzmitglieder) ausgeschlossen, die im Zeitpunkt der Erlassung der Verordnung oder Kundmachung der Bundesregierung oder der jeweiligen Landesregierung angehört haben. Bei Prüfung der Verfassungsmäßigkeit von Gesetzen sind die Mitglieder (Ersatzmitglieder) ausgeschlossen, die der gesetzgebenden Körperschaft, die das Gesetz beschlossen hat, im Zeitpunkt des Gesetzesbeschlusses angehört haben. Ebenso sind bei Prüfung der Verfassungsmäßigkeit von Bundesgesetzen auch die Mitglieder (Ersatzmitglieder) ausgeschlossen, die dem Bundesrat im Zeitpunkt der Abstimmung über den Gesetzesbeschluss des Nationalrates angehört haben. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen sind die Bestimmungen des ersten Satzes, und, soweit es sich um politische, gesetzändernde oder gesetzesergänzende Staatsverträge oder Staatsverträge, durch die die vertraglichen Grundlagen der Europäischen Union geändert werden, handelt, auch die Bestimmungen des zweiten und dritten Satzes sinngemäß anzuwenden.
 (5) Bei Prüfung der Gesetzmäßigkeit von Verordnungen, der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), der Verfassungsmäßigkeit von Gesetzen oder der Rechtmäßigkeit von Staatsverträgen sind, wenn die Prüfung auf Antrag eines Gerichtes (eines unabhängigen Verwaltungssenates, des Bundesvergabeamtes) durchzuführen ist, die Mitglieder (Ersatzmitglieder) ausgeschlossen, die dem antragstellenden Gericht (unabhängigen Verwaltungssenat, Bundesvergabeamt) angehören.
 (6) Ob ein Ausschließungsgrund vorliegt, entscheidet der Verfassungsgerichtshof selbst, und zwar in nichtöffentlicher Sitzung.
 
@@ -239,10 +239,9 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (5) Ferner ist durch einen in nichtöffentlicher Sitzung zu fassenden Beschluß - abgesehen von den Fällen, die in diesem Gesetz und in den im § 35 Abs. 1 bezeichneten Gesetzen vorgesehen sind - zu entscheiden, über Anträge auf Vollstreckung der Erkenntnisse des Verfassungsgerichtshofes gemäß Art. 146 Abs. 2 des Bundes-Verfassungsgesetzes und über Anträge auf Kostenbestimmung im Fall einer Einstellung des Verfahrens.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40095750","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 19a","id":"NOR40139459","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-**Einholung einer Vorabentscheidung des Gerichtshofes der Europäischen Gemeinschaften**
-§ 19a. (1) Beschlüsse des Verfassungsgerichtshofes, dem Gerichtshof der Europäischen Gemeinschaften eine Frage zur Vorabentscheidung nach Art. 234 des EG-Vertrages oder Art. 150 des EAG-Vertrages vorzulegen, sind den Parteien zuzustellen. Hat der Verfassungsgerichtshof einen solchen Beschluss gefasst, so darf er bis zum Einlangen der Vorabentscheidung nur solche Handlungen vornehmen und nur solche Entscheidungen und Verfügungen treffen, die durch die Vorabentscheidung nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+§ 19a. (1) Beschlüsse des Verfassungsgerichtshofes, dem Gerichtshof der Europäischen Union eine Frage zur Vorabentscheidung nach Art. 267 des Vertrags über die Arbeitsweise der Europäischen Union vorzulegen, sind den Parteien zuzustellen. Hat der Verfassungsgerichtshof einen solchen Beschluss gefasst, so darf er bis zum Einlangen der Vorabentscheidung nur solche Handlungen vornehmen und nur solche Entscheidungen und Verfügungen treffen, die durch die Vorabentscheidung nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
 (2) Ist die beantragte Vorabentscheidung noch nicht ergangen und hat der Verfassungsgerichtshof die Bestimmung, die Gegenstand seines Vorabentscheidungsantrages war, nicht mehr anzuwenden, so hat er diesen unverzüglich zurückzuziehen.
 
 ## § 20
@@ -613,10 +612,10 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 65a. Wurde das Gesetzesprüfungsverfahren auf Antrag einer Person, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, eingeleitet, so sind ihr im Falle des Obsiegens die erwachsenen Prozeßkosten im Falle eines Bundesgesetzes vom Bund, im Falle eines Landesgesetzes vom betreffenden Land zu ersetzen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40045953","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 66","id":"NOR40139460","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **H. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen (Art. 140a des Bundes-Verfassungsgesetzes)**
-§ 66. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen sind auf die gemäß Art. 50 Abs. 1 B-VG genehmigten und die gesetzändernden oder gesetzesergänzenden Staatsverträge gemäß Art. 16 Abs. 1 B-VG die Bestimmungen des Abschnittes G, auf alle anderen Staatsverträge die Bestimmungen des Abschnittes E sinngemäß mit folgenden Maßgaben anzuwenden:
+§ 66. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen sind auf die politischen, gesetzändernden und gesetzesergänzenden Staatsverträge und auf die Staatsverträge, durch die die vertraglichen Grundlagen der Europäischen Union geändert werden, die Bestimmungen des Abschnittes G, auf alle anderen Staatsverträge die Bestimmungen des Abschnittes E sinngemäß mit folgenden Maßgaben anzuwenden:
 - 1. Zur Verhandlung sind der Antragsteller und die Verwaltungsbehörde, die den Staatsvertrag abgeschlossen hat, zu laden. Zur Vertretung eines vom Bundespräsidenten abgeschlossenen Staatsvertrages ist die Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 B-VG, die Landesregierung berufen. Ist der Antrag von einem Gericht (einem unabhängigen Verwaltungssenat, dem Bundesvergabeamt) gestellt worden, so sind auch die an der Sache beteiligten Parteien zu laden.
 - 2. Das Erkenntnis hat auszusprechen, ob der ganze Inhalt des Staatsvertrages oder bestimmte Stellen wegen Rechtswidrigkeit von den zu seiner Vollziehung berufenen Organen nicht anzuwenden sind.
 - 3. Das Erkenntnis des Verfassungsgerichtshofes ist auch jener Verwaltungsbehörde zuzustellen, die den Staatsvertrag abgeschlossen hat. Hat der Bundespräsident den Staatsvertrag abgeschlossen, so ist das Erkenntnis der Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 des Bundes-Verfassungsgesetzes, der Landesregierung zuzustellen. Betrifft das Erkenntnis einen Staatsvertrag, der mit Genehmigung des Nationalrates abgeschlossen wurde, so ist es überdies dem Bundeskanzler zuzustellen, betrifft das Erkenntnis einen Staatsvertrag, der mit Genehmigung eines Landtages abgeschlossen wurde, so ist es überdies dem Landeshauptmann zuzustellen.
@@ -772,13 +771,13 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 86. Wird vor Schluß der Verhandlung über die Beschwerde der Nachweis erbracht, daß der Beschwerdeführer klaglos gestellt erscheint, so hat der Verfassungsgerichtshof nach Einvernehmung des Beschwerdeführers die Beschwerde als gegenstandslos geworden zu erklären und das Verfahren einzustellen.
 
 ## § 86a
-<!-- {"label":"§ 86a","id":"NOR40095770","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 86a","id":"NOR40139461","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 § 86a. (1) Ist beim Verfassungsgerichtshof eine erhebliche Anzahl von Verfahren über Beschwerden anhängig, in denen gleichartige Rechtsfragen zu lösen sind, oder besteht Grund zur Annahme, dass eine erhebliche Anzahl solcher Beschwerden eingebracht werden wird, so kann der Verfassungsgerichtshof dies mit Beschluss aussprechen. Ein solcher Beschluss hat zu enthalten:
 - 1. die in diesen Verfahren anzuwendenden Rechtsvorschriften;
 - 2. die auf Grund dieser Rechtsvorschriften zu lösenden Rechtsfragen;
 - 3. die Angabe, welche der Beschwerden der Verfassungsgerichtshof behandeln wird.
-(2) Beschlüsse gemäß Abs. 1 verpflichten, soweit es sich bei den darin genannten Rechtsvorschriften zumindest auch um Gesetze, gemäß Art. 50 Abs. 1 B-VG genehmigte Staatsverträge oder Staatsverträge gemäß Art. 16 Abs. 1 B-VG, die gesetzändernd oder gesetzesergänzend sind, handelt, den Bundeskanzler oder den zuständigen Landeshauptmann, ansonsten die zuständige oberste Behörde des Bundes oder des Landes zu ihrer unverzüglichen Kundmachung.
+(2) Beschlüsse gemäß Abs. 1 verpflichten, soweit es sich bei den darin genannten Rechtsvorschriften zumindest auch um Gesetze, politische, gesetzändernde oder gesetzesergänzende Staatsverträge oder Staatsverträge, durch die die vertraglichen Grundlagen der Europäischen Union geändert werden, handelt, den Bundeskanzler oder den zuständigen Landeshauptmann, ansonsten die zuständige oberste Behörde des Bundes oder des Landes zu ihrer unverzüglichen Kundmachung.
 (3) Mit Ablauf des Tages der Kundmachung des Beschlusses gemäß Abs. 1 treten folgende Wirkungen ein:
 - 1. in Rechtssachen, in denen eine zur Entscheidung in oberster Instanz berufene Verwaltungsbehörde die im Beschluss genannten Rechtsvorschriften anzuwenden und eine darin genannte Rechtsfrage zu beurteilen hatte oder hat:
   - a) Es dürfen nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
@@ -870,9 +869,8 @@ Es dürfen nur solche Handlungen vorgenommen oder Entscheidungen und Verfügunge
 (25) § 1 Abs. 3, § 12 Abs. 4 letzter Satz, § 19a Abs. 1 erster Satz, § 66 Einleitung und § 86a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft; gleichzeitig treten die Überschriften zu § 19a und § 94a außer Kraft.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR40095775","since":"2008-07-01"} -->
+<!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-**Sprachliche Gleichbehandlung**
 § 94a. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 95

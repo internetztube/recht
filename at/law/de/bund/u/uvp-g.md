@@ -575,6 +575,11 @@ Bei der Entscheidung im Einzelfall ist § 24 Abs. 5 anzuwenden.
 (2) Die Berufung ist von der Partei binnen vier Wochen einzubringen.
 (3) Bescheide, die entgegen der Bestimmung des § 3 Abs. 6 erlassen wurden, sind von der sachlich in Betracht kommenden Oberbehörde oder, wenn eine solche nicht vorgesehen ist, von der Behörde, die den Bescheid erlassen hat, als nichtig zu erklären.
 
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40139433","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+
+§ 40a. (Verfassungsbestimmung) Über Beschwerden gegen Entscheidungen nach diesem Bundesgesetz entscheidet mit 1. Jänner 2014 das Bundesverwaltungsgericht.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40108747","since":"2009-08-19","amended_by":"BGBl. I Nr. 87/2009"} -->
 

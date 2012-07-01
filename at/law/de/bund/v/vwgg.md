@@ -122,16 +122,16 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (2) Eine Beschlußfassung auf Verstärkung des Senates im Sinne des Abs. 1 ist für Entscheidungen über den Aufwandersatz nicht zulässig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12011199","since":"1985-01-05"} -->
+<!-- {"label":"§ 14","id":"NOR40139436","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 | Berichter |
 § 14. (1) Der Präsident weist jede anfallende Rechtssache dem nach der Geschäftsverteilung zuständigen Senat zu und bestellt ein Mitglied desselben zum Berichter. Für die Beratungen der verstärkten Senate (§ 13) ist ein zweites, nötigenfalls ein drittes Mitglied als Mitberichter zu bestellen.
-(2) Anordnungen prozeßleitender Art im Vorverfahren und Verfügungen, die nur zur Vorbereitung der Entscheidung dienen, ferner Entscheidungen und Verfügungen, die sich nur auf die Verfahrenshilfe beziehen (§ 61), sowie Entscheidungen über den Antrag, der Beschwerde aufschiebende Wirkung zuzuerkennen, trifft der Berichter ohne Senatsbeschluß. (BGBl. Nr. 298/1984, Art. I Z 8)
-(3) Der Berichter kann sich der Mithilfe eines rechtskundigen Bediensteten bedienen. (BGBl. Nr. 298/1984, Art. I Z 9)
-(4) Dem Berichter (Mitberichter) dürfen die ihm zukommenden Aufgaben nur im Falle seiner Behinderung abgenommen werden. (BGBl. Nr. 298/1984, Art. I Z 10)
+(2) Anordnungen prozeßleitender Art im Vorverfahren und Verfügungen, die nur zur Vorbereitung der Entscheidung dienen, ferner Entscheidungen und Verfügungen, die sich nur auf die Verfahrenshilfe beziehen (§ 61), sowie Entscheidungen über den Antrag, der Beschwerde aufschiebende Wirkung zuzuerkennen, trifft der Berichter ohne Senatsbeschluß.
+(3) Der Berichter kann sich der Mithilfe eines rechtskundigen Bediensteten bedienen.
+(4) Dem Berichter (Mitberichter) darf eine Rechtssache nur im Fall seiner Verhinderung oder dann abgenommen werden, wenn er wegen des Umfangs seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12011200","since":"1985-01-05"} -->
+<!-- {"label":"§ 15","id":"NOR40148052","since":"2012-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 | Beratung und Abstimmung |
 § 15. (1) Die Beratungen und Abstimmungen der Vollversammlung und der Senate sind nicht öffentlich.
@@ -195,10 +195,10 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (5) Die einem Rechtsanwalt (Steuerberater oder Wirtschaftsprüfer) für das Verfahren vor dem Verwaltungsgerichtshof erteilte Vollmacht ermächtigt ihn, wenn die Partei während des Verfahrens stirbt, deren Rechtsnachfolger zu vertreten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40124393","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40139438","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 | Schriftsätze |
-§ 24. (1) Die Beschwerden und sonstigen Schriftsätze sind unmittelbar beim Verwaltungsgerichtshof einzubringen. Von jedem Schriftsatz samt Beilagen sind so viele gleichlautende Ausfertigungen beizubringen, daß jeder vom Verwaltungsgerichtshof zu verständigenden Partei oder Behörde eine Ausfertigung zugestellt und überdies eine für die Akten des Gerichtshofes zurückbehalten werden kann. Sind die Beilagen sehr umfangreich, so kann die Beigabe von Abschriften unterbleiben. Beilagen gemäß § 28 Abs. 5 sind nur in einfacher Ausfertigung beizubringen.
+§ 24. (1) Die Beschwerden und sonstigen Schriftsätze sind unmittelbar beim Verwaltungsgerichtshof einzubringen. Von jedem Schriftsatz samt Beilagen sind so viele gleichlautende Ausfertigungen beizubringen, daß jeder vom Verwaltungsgerichtshof zu verständigenden Partei oder Behörde eine Ausfertigung zugestellt und überdies eine für die Akten des Gerichtshofes zurückbehalten werden kann. Sind die Beilagen sehr umfangreich, so kann die Beigabe von Ausfertigungen unterbleiben. Beilagen gemäß § 28 Abs. 5 sind nur in einfacher Ausfertigung beizubringen.
 (2) Die Beschwerden und die Anträge auf Wiederaufnahme des Verfahrens und auf Wiedereinsetzung in den vorigen Stand (§§ 45 und 46) sind durch einen bevollmächtigten Rechtsanwalt (Steuerberater oder Wirtschaftsprüfer) einzubringen. Dies gilt nicht für
 - 1. Beschwerden und Anträge, die vom Bund, von einem Land, von einer Stadt mit eigenem Statut oder von einer Stiftung, einem Fonds oder einer Anstalt, die von Organen dieser Gebietskörperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Gebietskörperschaften bestellt sind, oder von deren Behörden oder Organen eingebracht werden;
 - 2. Beschwerden und Anträge in Dienstrechtssachen von dem Dienst- oder Ruhestand angehörenden rechtskundigen Bediensteten des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbandes.
@@ -216,11 +216,11 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 89/2004)
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40095669","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 25","id":"NOR40139439","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 | Akteneinsicht |
 § 25. (1) Die Parteien können beim Verwaltungsgerichtshof in die ihre Rechtssache betreffenden Akten Einsicht nehmen und sich von Akten oder Aktenteilen an Ort und Stelle Abschriften selbst anfertigen oder auf ihre Kosten Kopien oder Ausdrucke erstellen lassen. Soweit der Verwaltungsgerichtshof die die Rechtssache betreffenden Akten elektronisch führt, kann der Partei auf Verlangen die Akteneinsicht in jeder technisch möglichen Form gewährt werden. Entwürfe zu Erkenntnissen und Beschlüssen des Verwaltungsgerichtshofes und Niederschriften über seine Beratungen und Abstimmungen sind von der Akteneinsicht ausgeschlossen.
-(2) Die Behörden können bei der Vorlage von Akten an den Verwaltungsgerichtshof verlangen, daß bestimmte Akten oder Aktenteile im öffentlichen Interesse von der Einsicht und Abschrift ausgeschlossen werden. Hält der Berichter das Verlangen für zu weitgehend, so hat er die Behörde über seine Bedenken zu hören und allenfalls einen Beschluß des Senates einzuholen. Doch darf ohne Zustimmung der belangten Behörde die Einsicht in jene Akten oder Aktenteile nicht gewährt werden, die die Behörde im Verwaltungsverfahren der Parteieneinsicht zu entziehen nach geltender Vorschrift berechtigt war. Die belangte Behörde hat die in Betracht kommenden Stellen im Vorlagebericht zu bezeichnen.
+(2) Die Behörden können bei der Vorlage von Akten an den Verwaltungsgerichtshof verlangen, daß bestimmte Akten oder Aktenteile im öffentlichen Interesse von der Akteneinsicht ausgeschlossen werden. Hält der Berichter das Verlangen für zu weitgehend, so hat er die Behörde über seine Bedenken zu hören und allenfalls einen Beschluß des Senates einzuholen. Doch darf ohne Zustimmung der belangten Behörde die Einsicht in jene Akten oder Aktenteile nicht gewährt werden, die die Behörde im Verwaltungsverfahren der Parteieneinsicht zu entziehen nach geltender Vorschrift berechtigt war. Die belangte Behörde hat die in Betracht kommenden Stellen im Vorlagebericht zu bezeichnen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12013202","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
@@ -236,7 +236,7 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (3) Hat die Partei innerhalb der Frist zur Erhebung der Beschwerde die Bewilligung der Verfahrenshilfe beantragt (§ 61), so beginnt für sie die Frist zur Erhebung der Beschwerde mit der Zustellung des Bescheides über die Bestellung des Rechtsanwaltes an diesen. Der Bescheid ist durch den Verwaltungsgerichtshof zuzustellen. Wird der rechtzeitig gestellte Antrag auf Bewilligung der Verfahrenshilfe abgewiesen, so beginnt die Frist zur Erhebung der Beschwerde mit der Zustellung des abweisenden Beschlusses an die Partei.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40095670","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 27","id":"NOR40139440","since":"2012-07-01"} -->
 
 § 27. (1) Beschwerde wegen Verletzung der Entscheidungspflicht (Säumnisbeschwerde) nach Art. 132 B-VG kann erst erhoben werden, wenn die oberste Behörde, die im Verwaltungsverfahren, sei es im administrativen Instanzenzug, sei es im Wege eines Antrages auf Übergang der Entscheidungspflicht, oder der unabhängige Verwaltungssenat, der nach Erschöpfung des administrativen Instanzenzuges, sei es durch Berufung oder im Wege eines Antrages auf Übergang der Entscheidungspflicht, angerufen werden konnte, von einer Partei angerufen worden ist und nicht binnen sechs Monaten, wenn aber das das einzelne Gebiet der Verwaltung regelnde Gesetz für den Übergang der Entscheidungspflicht eine kürzere oder längere Frist vorsieht, nicht binnen dieser in der Sache entschieden hat. Die Frist läuft von dem Tag, an dem der Antrag auf Sachentscheidung bei der Stelle eingelangt ist, bei der er einzubringen war.
 (2) Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 oder 140a B-VG oder eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Gemeinschaften ist in die Entscheidungsfrist nach Abs. 1 nicht einzurechnen. Solange ein solches Verfahren anhängig ist, kann eine Säumnisbeschwerde nicht erhoben werden.
@@ -297,7 +297,7 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (2) Beruht die Beschwerde auf einer Rechtsansicht, die der bisherigen Rechtsprechung des Verwaltungsgerichtshofes widerspricht, so kann der Berichter den Beschwerdeführer mit Zustimmung des Vorsitzenden unter Hinweis auf die einschlägigen Erkenntnisse oder Beschlüsse des Verwaltungsgerichtshofes und unter Setzung einer angemessenen Frist auffordern, die Beschwerde durch Angabe der Gründe zu ergänzen, aus denen er die der bisherigen Rechtsprechung zugrunde liegende Rechtsansicht für unrichtig hält; die Versäumung dieser Frist gilt als Zurückziehung.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40054239","since":"2004-08-01","amended_by":"BGBl. I Nr. 89/2004"} -->
+<!-- {"label":"§ 33a","id":"NOR40139441","since":"2012-07-01"} -->
 
 **Ablehnung**
 § 33a. Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates oder des Bundesvergabeamtes durch Beschluss ablehnen, wenn die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil sie von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird, in Verwaltungsstrafsachen außerdem nur dann, wenn eine Geldstrafe von höchstens 750 Euro verhängt wurde.
@@ -334,9 +334,9 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (9) In den Fällen des Art. 132 B-VG kann der Verwaltungsgerichtshof das zur Feststellung des maßgebenden Sachverhaltes erforderliche Ermittlungsverfahren durch die von ihm selbst zu bestimmende Gerichts- oder Verwaltungsbehörde durchführen oder ergänzen lassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12011222","since":"1985-01-05"} -->
+<!-- {"label":"§ 37","id":"NOR40139442","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-§ 37. (1) Wurde nach § 28 Abs. 4 die Begründung der Rechtswidrigkeit des angefochtenen Bescheides für das Vorverfahren vorbehalten, so hat der Verwaltungsgerichtshof zunächst eine Ausfertigung der Beschwerde samt Beilagen der belangten Behörde zu übermitteln und dem Beschwerdeführer mitzuteilen, daß ihm die Einsicht und Abschrift der Akten bei der belangten Behörde freisteht. Gleichzeitig ist er aufzufordern, binnen einer mit längstens sechs Wochen festzusetzenden Frist die Begründung der Rechtswidrigkeit des angefochtenen Bescheides nachzutragen; wird die Frist versäumt, so gilt die Beschwerde als zurückgezogen.
+§ 37. (1) Wurde nach § 28 Abs. 4 die Begründung der Rechtswidrigkeit des angefochtenen Bescheides für das Vorverfahren vorbehalten, so hat der Verwaltungsgerichtshof zunächst eine Ausfertigung der Beschwerde samt Beilagen der belangten Behörde zu übermitteln und dem Beschwerdeführer mitzuteilen, daß ihm die Akteneinsicht bei der belangten Behörde freisteht. Gleichzeitig ist er aufzufordern, binnen einer mit längstens sechs Wochen festzusetzenden Frist die Begründung der Rechtswidrigkeit des angefochtenen Bescheides nachzutragen; wird die Frist versäumt, so gilt die Beschwerde als zurückgezogen.
 (2) Hat der Beschwerdeführer die Begründung der Rechtswidrigkeit des angefochtenen Bescheides rechtzeitig nachgetragen, so findet das weitere Verfahren wie sonst statt.
 
 ## § 38
@@ -347,7 +347,7 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (3) (Anm.: aufgehoben durch BGBl. Nr. 330/1990)
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40095678","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 38a","id":"NOR40139443","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Gleichartige Rechtsfragen in einer erheblichen Anzahl von Verfahren**
 § 38a. (1) Ist beim Verwaltungsgerichtshof eine erhebliche Anzahl von Verfahren über Beschwerden gegen Bescheide nach Art. 131 Abs. 1 Z 1 B-VG anhängig, in denen gleichartige Rechtsfragen zu lösen sind, oder besteht Grund zur Annahme, dass eine erhebliche Anzahl solcher Beschwerden eingebracht werden wird, so kann der Verwaltungsgerichtshof dies mit Beschluss aussprechen. Ein solcher Beschluss hat zu enthalten:
@@ -355,7 +355,7 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 - 2. die auf Grund dieser Rechtsvorschriften zu lösenden Rechtsfragen;
 - 3. die Angabe, welche der Beschwerden der Verwaltungsgerichtshof behandeln wird.
 Die Beschlüsse werden von dem nach der Geschäftsverteilung zuständigen Senat gefasst.
-(2) Beschlüsse gemäß Abs. 1 verpflichten, soweit es sich bei den darin genannten Rechtsvorschriften zumindest auch um Gesetze, gemäß Art. 50 Abs. 1 B-VG genehmigte Staatsverträge oder Staatsverträge gemäß Art. 16 Abs. 1 B-VG, die gesetzändernd oder gesetzesergänzend sind, handelt, den Bundeskanzler oder den zuständigen Landeshauptmann, ansonsten die zuständige oberste Behörde des Bundes oder des Landes zu ihrer unverzüglichen Kundmachung.
+(2) Beschlüsse gemäß Abs. 1 verpflichten, soweit es sich bei den darin genannten Rechtsvorschriften zumindest auch um Gesetze, politische, gesetzändernde oder gesetzesergänzende Staatsverträge oder Staatsverträge, durch die die vertraglichen Grundlagen der Europäischen Union geändert werden, handelt, den Bundeskanzler oder den zuständigen Landeshauptmann, ansonsten die zuständige oberste Behörde des Bundes oder des Landes zu ihrer unverzüglichen Kundmachung.
 (3) Mit Ablauf des Tages der Kundmachung des Beschlusses gemäß Abs. 1 treten folgende Wirkungen ein:
 - 1. in Rechtssachen, in denen eine zur Entscheidung in oberster Instanz berufene Verwaltungsbehörde die im Beschluss genannten Rechtsvorschriften anzuwenden und eine darin genannte Rechtsfrage zu beurteilen hatte oder hat:
   - a) Es dürfen nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verwaltungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
@@ -366,10 +366,10 @@ Es dürfen nur solche Handlungen vorgenommen oder Entscheidungen und Verfügunge
 (4) In seinem Erkenntnis fasst der Verwaltungsgerichtshof seine Rechtsanschauung in einem oder mehreren Rechtssätzen zusammen, die nach Maßgabe des Abs. 2 unverzüglich kundzumachen sind. Mit Ablauf des Tages der Kundmachung beginnt eine unterbrochene Beschwerdefrist neu zu laufen und enden die sonstigen Wirkungen des Abs. 3.
 
 ## § 38b
-<!-- {"label":"§ 38b","id":"NOR40054244","since":"2004-08-01","amended_by":"BGBl. I Nr. 89/2004"} -->
+<!-- {"label":"§ 38b","id":"NOR40139444","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-**Einholung einer Vorabentscheidung des Gerichtshofes der Europäischen Gemeinschaften**
-§ 38b. (1) Beschlüsse des Verwaltungsgerichtshofes, dem Gerichtshof der Europäischen Gemeinschaften eine Frage zur Vorabentscheidung nach Art. 234 des EG-Vertrages oder Art. 150 des EAG-Vertrages vorzulegen, sind den Parteien zuzustellen. Hat der Verwaltungsgerichtshof einen solchen Beschluss gefasst, so darf er bis zum Einlangen der Vorabentscheidung nur solche Handlungen vornehmen und nur solche Entscheidungen und Verfügungen treffen, die durch die Vorabentscheidung nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+**Einholung einer Vorabentscheidung des Gerichtshofes der Europäischen Union**
+§ 38b. (1) Beschlüsse des Verwaltungsgerichtshofes, dem Gerichtshof der Europäischen Union eine Frage zur Vorabentscheidung nach Art. 267 des Vertrags über die Arbeitsweise der Europäischen Union vorzulegen, sind den Parteien zuzustellen. Hat der Verwaltungsgerichtshof einen solchen Beschluss gefasst, so darf er bis zum Einlangen der Vorabentscheidung nur solche Handlungen vornehmen und nur solche Entscheidungen und Verfügungen treffen, die durch die Vorabentscheidung nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
 (2) Ist die beantragte Vorabentscheidung noch nicht ergangen und hat der Verwaltungsgerichtshof die Bestimmung, die Gegenstand seines Vorabentscheidungsantrages war, nicht mehr anzuwenden, so hat er diesen unverzüglich zurückzuziehen.
 
 ## § 39
@@ -401,18 +401,17 @@ Es dürfen nur solche Handlungen vorgenommen oder Entscheidungen und Verfügunge
 (8) Eine Verhandlung darf nur aus erheblichen Gründen vertagt werden; im Zuge einer Verhandlung beschließt die Vertagung der Senat, sonst verfügt sie der Vorsitzende.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12013208","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
+<!-- {"label":"§ 41","id":"NOR40139445","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 | Prüfung des angefochtenen Bescheides |
 § 41. (1) Der Verwaltungsgerichtshof hat, soweit er nicht Rechtswidrigkeit wegen Unzuständigkeit der belangten Behörde oder wegen Verletzung von Verfahrensvorschriften gegeben findet (§ 42 Abs. 2 Z 2 und 3) und nicht § 38 Abs. 2 anwendbar ist, den angefochtenen Bescheid auf Grund des von der belangten Behörde angenommenen Sachverhaltes im Rahmen der geltend gemachten Beschwerdepunkte (§ 28 Abs. 1 Z 4) oder im Rahmen der Erklärung über den Umfang der Anfechtung (§ 28 Abs. 2) zu überprüfen. Ist er der Ansicht, daß für die Entscheidung über die Rechtswidrigkeit des Bescheides in einem der Beschwerdepunkte oder im Rahmen der Erklärung über den Umfang der Anfechtung Gründe maßgebend sein könnten, die einer Partei bisher nicht bekanntgegeben wurden, so hat er die Parteien darüber zu hören und, wenn nötig, eine Vertagung zu verfügen.
-(2) In den Fällen des Art. 132 B-VG hat der Gerichtshof den Sachverhalt unter Bedachtnahme auf § 36 Abs. 9 festzustellen.
+(2) In den Fällen, in welchen der Verwaltungsgerichtshof in der Sache selbst entscheidet, hat er den Sachverhalt unter Bedachtnahme auf § 36 Abs. 9 festzustellen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40095679","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 42","id":"NOR40139446","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 | Erkenntnisse |
-§ 42. (1) Der Verwaltungsgerichtshof hat alle Rechtssachen, soweit dieses Bundesgesetz nicht anderes bestimmt, mit Erkenntnis zu erledigen. Das Erkenntnis hat, abgesehen von den Fällen der Säumnisbeschwerden (Art. 132 B-VG), entweder
-die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzuheben.
+§ 42. (1) Der Verwaltungsgerichtshof hat alle Rechtssachen, soweit dieses Bundesgesetz nicht anderes bestimmt, mit Erkenntnis zu erledigen. Das Erkenntnis hat, abgesehen von den Fällen der Säumnisbeschwerden (Art. 132 B-VG), entweder die Beschwerde als unbegründet abzuweisen, den angefochtenen Bescheid aufzuheben oder in der Sache selbst zu entscheiden.
 (2) Der angefochtene Bescheid ist aufzuheben
 - 1. wegen Rechtswidrigkeit seines Inhaltes,
 - 2. wegen Rechtswidrigkeit infolge Unzuständigkeit der belangten Behörde,
@@ -421,6 +420,7 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
   - b) der Sachverhalt in einem wesentlichen Punkt einer Ergänzung bedarf oder
   - c) Verfahrensvorschriften außer acht gelassen wurden, bei deren Einhaltung die belangte Behörde zu einem anderen Bescheid hätte kommen können.
 (3) Durch die Aufhebung des angefochtenen Bescheides nach Abs. 2 tritt die Rechtssache in die Lage zurück, in der sie sich vor Erlassung des angefochtenen Bescheides befunden hatte.
+(3a) Der Verwaltungsgerichtshof kann in der Sache selbst entscheiden, wenn sie entscheidungsreif ist und die Entscheidung in der Sache selbst im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis liegt.
 (4) In den Fällen des Art. 132 B-VG kann der Verwaltungsgerichtshof sein Erkenntnis vorerst auf die Entscheidung einzelner maßgebender Rechtsfragen beschränken und der belangten Behörde auftragen, den versäumten Bescheid unter Zugrundelegung der hiemit festgelegten Rechtsanschauung binnen bestimmter, acht Wochen nicht übersteigender Frist zu erlassen. Macht der Verwaltungsgerichtshof von dieser Möglichkeit keinen Gebrauch oder kommt die belangte Behörde dem Auftrag nicht nach, so entscheidet er über die Säumnisbeschwerde durch Erkenntnis in der Sache selbst, wobei er auch das sonst der Verwaltungsbehörde zustehende freie Ermessen handhabt.
 
 ## § 42a
@@ -431,7 +431,7 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (BGBl. Nr. 316/1976, Art. I Z 14)
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40095680","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 43","id":"NOR40139447","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 § 43. (1) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
 (2) Jedes Erkenntnis ist zu begründen. Soweit die Rechtsfrage durch die bisherige Rechtsprechung klargestellt ist, genügt es, diese anzuführen.
@@ -439,7 +439,7 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (4) Hat eine Verhandlung in Anwesenheit von Parteien stattgefunden, so hat in der Regel der Vorsitzende das Erkenntnis mit den wesentlichen Entscheidungsgründen sogleich zu verkünden.
 (5) Die Verkündung des Erkenntnisses entfällt, wenn sich die Parteien vorzeitig entfernt haben oder wenn die Beratung vertagt werden muß. In diesen Fällen wird das Erkenntnis den Parteien nur in schriftlicher Ausfertigung zugestellt.
 (6) Eine schriftliche Ausfertigung des Erkenntnisses ist auch den Parteien zuzustellen, denen es verkündet wurde.
-(7) Schreib- oder Rechnungsfehler oder andere offenbar auf einem Versehen beruhende Unrichtigkeiten im Erkenntnis können jederzeit von Amts wegen berichtigt werden.
+(7) Schreib- oder Rechenfehler oder andere offenbar auf einem Versehen beruhende Unrichtigkeiten im Erkenntnis können jederzeit von Amts wegen berichtigt werden.
 (8) Zur Herstellung der für die Kenntnis durch jedermann bestimmten Ausdrucke (Speicherungen auf Datenträgern) sind personenbezogene Daten im Erkenntnis nur so weit unkenntlich zu machen, als es die berechtigten Interessen der Parteien an der Geheimhaltung dieser Daten gebieten (wie etwa Umstände des Privat- und Familienlebens, Steuergeheimnis), ohne hiedurch die Verständlichkeit des Erkenntnisses zu beeinträchtigen. Die Anordnungen hiefür hat der erkennende Senat, in Fällen des § 14 Abs. 2 der Berichter zu beschließen.
 (9) Die Abs. 2 bis 8 gelten entsprechend, wenn das Verfahren durch Beschluß beendet wird.
 
@@ -449,7 +449,7 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 § 44. Eine schriftliche Ausfertigung des Erkenntnisses oder Beschlusses ist in den Fällen des § 36 Abs. 3 auch dem zuständigen Bundesminister oder der zuständigen Landesregierung zuzustellen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12011230","since":"1985-01-05"} -->
+<!-- {"label":"§ 45","id":"NOR40139448","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 | Wiederaufnahme des Verfahrens |
 § 45. (1) Die Wiederaufnahme eines durch Erkenntnis oder Beschluß abgeschlossenen Verfahrens ist auf Antrag einer Partei zu bewilligen, wenn
@@ -460,8 +460,8 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 - 5. das Verfahren vor dem Gerichtshof wegen Klaglosstellung oder wegen einer durch Klaglosstellung veranlaßten Zurückziehung der Beschwerde eingestellt, die behördliche Maßnahme, die die Klaglosstellung bewirkt hatte, jedoch nachträglich behoben wurde.
 (2) Der Antrag ist beim Verwaltungsgerichtshof binnen zwei Wochen von dem Tag, an dem der Antragsteller von dem Wiederaufnahmegrund Kenntnis erlangt hat, jedoch spätestens binnen drei Jahren nach der Zustellung des Erkenntnisses oder des Beschlusses zu stellen.
 (3) Über den Antrag ist in nichtöffentlicher Sitzung mit Beschluß zu entscheiden.
-(4) Wenn der Verwaltungsgerichtshof über eine Säumnisbeschwerde (Art. 132 B-VG) in der Sache selbst entschieden hatte, gilt für die Wiederaufnahme § 69 AVG sinngemäß.
-(5) Eine Wiederaufnahme des Verfahrens ist in Angelegenheiten der Verfahrenshilfe (§ 61) nicht zulässig. (BGBl. Nr. 298/1984, Art. I Z 15)
+(4) Wenn der Verwaltungsgerichtshof in der Sache selbst entschieden hatte, gilt für die Wiederaufnahme § 69 AVG sinngemäß.
+(5) Eine Wiederaufnahme des Verfahrens ist in Angelegenheiten der Verfahrenshilfe (§ 61) nicht zulässig.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12011434","since":"1986-02-01","amended_by":"BGBl. Nr. 564/1985"} -->
@@ -475,12 +475,12 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (6) Gegen die Versäumung der Frist zur Stellung des Wiedereinsetzungsantrages findet keine Wiedereinsetzung statt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40095681","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 47","id":"NOR40139449","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 | Kosten |
-§ 47. (1) Die vor dem Verwaltungsgerichtshof obsiegende Partei hat Anspruch auf Ersatz ihrer Aufwendungen durch die unterlegene Partei nach Maßgabe der §§ 47 bis 60.
+§ 47. (1) Die vor dem Verwaltungsgerichtshof obsiegende Partei hat Anspruch auf Ersatz ihrer Aufwendungen durch die unterlegene Partei nach Maßgabe der §§ 47 bis 59.
 (2) Unbeschadet der folgenden Bestimmungen ist im Sinne des Abs. 1
-- 1. der Beschwerdeführer obsiegende, die belangte Behörde unterlegene Partei im Fall der Aufhebung des angefochtenen Bescheides;
+- 1. der Beschwerdeführer obsiegende, die belangte Behörde unterlegene Partei im Fall der Aufhebung des angefochtenen Bescheides oder der Entscheidung in der Sache selbst;
 - 2. die belangte Behörde obsiegende, der Beschwerdeführer unterlegene Partei im Falle der Abweisung der Beschwerde.
 (3) Mitbeteiligte sind in keinem Falle als unterlegene Partei anzusehen; als obsiegende Partei sind sie im Falle des Obsiegens der belangten Behörde neben dieser anzusehen.
 (4) In den Fällen des Art. 81a Abs. 4 und des Art. 131 Abs. 1 Z 2 und 3 sowie Abs. 2 B-VG findet für den Beschwerdeführer und die belangte Behörde kein Aufwandersatz statt.
@@ -534,28 +534,28 @@ die Beschwerde als unbegründet abzuweisen oder den angefochtenen Bescheid aufzu
 (3) Haben in den Fällen des ersten Satzes des Abs. 2 für die Fahrtkosten einer obsiegenden Partei gemäß § 47 Abs. 4 mehrere Rechtsträger aufzukommen, so sind sie von diesen Rechtsträgern zu gleichen Teilen zu tragen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40095691","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 53","id":"NOR40139450","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 § 53. (1) Haben mehrere Beschwerdeführer einen Bescheid gemeinsam in einer Beschwerde angefochten, so ist die Frage des Anspruches auf Aufwandersatz (§ 47) so zu beurteilen, wie wenn die Beschwerde nur von dem in der Beschwerde erstangeführten Beschwerdeführer eingebracht worden wäre. Die belangte Behörde kann in diesem Fall mit befreiender Wirkung an den in der Beschwerde erstangeführten Beschwerdeführer zahlen. Welche Ansprüche die Beschwerdeführer untereinander haben, ist nach den Bestimmungen des bürgerlichen Rechtes zu beurteilen. Aufwandersatz haben die Beschwerdeführer zu gleichen Teilen zu leisten.
-(2) Abs. 1 gilt sinngemäß auch für die Beschwerdeführer, die in getrennten, jedoch die Unterschrift desselben Rechtsanwaltes (Steuerberaters oder Wirtschaftsprüfers) aufweisenden Beschwerden denselben Bescheid angefochten haben. An die Stelle des erstangeführten tritt hier der Beschwerdeführer, dessen Beschwerde die niedrigste Geschäftszahl des Verwaltungsgerichtshofes trägt.
+(2) Haben mehrere Beschwerdeführer einen Bescheid in getrennten Beschwerden angefochten und wurden diese Beschwerden durch denselben Rechtsanwalt (Steuerberater oder Wirtschaftsprüfer) eingebracht, so gilt Abs. 1 sinngemäß. An die Stelle des erstangeführten tritt hier der Beschwerdeführer, dessen Beschwerde die niedrigste Geschäftszahl des Verwaltungsgerichtshofes trägt.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40095693","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 54","id":"NOR40139451","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 § 54. (1) Wird die Wiederaufnahme eines Verfahrens gemäß § 45 Abs. 1 Z 1 oder gemäß § 45 Abs. 4 dieses Bundesgesetzes in Verbindung mit § 69 Abs. 1 Z 1 AVG bewilligt, so hat die Partei, die die Wiederaufnahme beantragt hat, gegen jene Partei, die das Erkenntnis beziehungsweise den Beschluß durch eine gerichtlich strafbare Handlung herbeigeführt oder sonstwie erschlichen hat, einen Anspruch
 - 1. auf Ersatz des Aufwandes, der für sie mit dem Antrag auf Wiederaufnahme des Verfahrens verbunden war (Schriftsatzaufwand);
 - 2. auf Ersatz der Geldleistungen, die sie auf Grund der §§ 47 bis 59 dieses Bundesgesetzes im anhängigen Verfahren vor dessen Wiederaufnahme zu erbringen hatte.
 (2) Für den Schriftsatzaufwand gemäß Abs. 1 Z 1 gelten die Bestimmungen des § 49 Abs. 1 und 2 über den Schriftsatzaufwand sinngemäß.
-(3) Wurde die Wiederaufnahme des Verfahrens von mehreren Parteien beantragt, so hat jede von ihnen einen Anspruch auf Aufwandersatz gemäß den Abs. 1 und 2. Wurde aber von mehreren Parteien ein gemeinsamer Wiederaufnahmeantrag gestellt oder weisen mehrere Wiederaufnahmeanträge die Unterschrift desselben Rechtsanwaltes (Steuerberaters oder Wirtschaftsprüfers) auf, so gilt § 53 Abs. 1 und 2 sinngemäß.
+(3) Wurde die Wiederaufnahme des Verfahrens von mehreren Parteien beantragt, so hat jede von ihnen einen Anspruch auf Aufwandersatz gemäß den Abs. 1 und 2. Wurde jedoch von mehreren Parteien ein gemeinsamer Wiederaufnahmeantrag gestellt oder wurden getrennte Wiederaufnahmeanträge von mehreren Parteien durch denselben Rechtsanwalt (Steuerberater oder Wirtschaftsprüfer) eingebracht, so gilt § 53 Abs. 1 und 2 sinngemäß.
 (4) Soweit die Abs. 1 und 2 nicht anderes bestimmen, gelten die allgemeinen Bestimmungen über den Aufwandersatz auch für das wiederaufgenommene Verfahren.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40095695","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 55","id":"NOR40139452","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 § 55. (1) In den Fällen einer Säumnisbeschwerde, in denen der Verwaltungsgerichtshof gemäß § 42 Abs. 4 vorgeht, ist die Frage des Anspruches auf Aufwandersatz (§ 47) so zu beurteilen, wie wenn der Beschwerdeführer obsiegende Partei im Sinne des § 47 Abs. 1 wäre. Im Fall einer Säumnisbeschwerde, in dem das Verfahren wegen Nachholung des versäumten Bescheides eingestellt wurde, ist der Pauschalbetrag für den Ersatz des Schriftsatzaufwandes in der Verordnung gemäß § 49 Abs. 1 um die Hälfte niedriger festzusetzen als der sonst auf Grund dieser Bestimmung für den Ersatz des Schriftsatzaufwandes festzustellende Pauschalbetrag.
 (2) Abs. 1 ist nicht anzuwenden, wenn
 - 1. die belangte Behörde Gründe nachzuweisen vermag, die eine fristgerechte Erlassung des Bescheides unmöglich gemacht haben, und diese Gründe dem Beschwerdeführer vor Einbringung der Säumnisbeschwerde bekannt gegeben hat,
-- 2. die Verzögerung der behördlichen Entscheidung ausschließlich auf das Verschulden der Partei zurückzuführen war oder
+- 2. die Verzögerung der behördlichen Entscheidung ausschließlich auf das Verschulden des Beschwerdeführers zurückzuführen war oder
 - 3. die der Säumnisbeschwerde zugrunde liegende Verwaltungssache mutwillig betrieben wird.
 
 ## § 56
@@ -597,11 +597,11 @@ Alle Anträge sind schriftlich zu stellen und zu begründen.
 (4) Hat der Verfassungsgerichtshof eine Beschwerde gemäß Art. 144 Abs. 3 B-VG an den Verwaltungsgerichtshof abgetreten, so gilt eine von ihm bewilligte Verfahrenshilfe und die Bestellung eines Rechtsanwaltes auch für das verwaltungsgerichtliche Verfahren.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40095701","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 62","id":"NOR40139453","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 | Anzuwendendes Recht |
 § 62. (1) Soweit dieses Bundesgesetz nicht anderes bestimmt, gilt in Verfahren vor dem Verwaltungsgerichtshof das AVG.
-(2) Hat der Verwaltungsgerichtshof bei Säumnisbeschwerden in der Sache selbst zu entscheiden, so hat er, soweit dieses Bundesgesetz nicht anderes bestimmt, jene Verwaltungsvorschriften anzuwenden, die die belangte Behörde anzuwenden gehabt hätte.
+(2) Entscheidet der Verwaltungsgerichtshof in der Sache selbst, so hat er, soweit dieses Bundesgesetz nicht anderes bestimmt, jene Verwaltungsvorschriften anzuwenden, die die belangte Behörde anzuwenden gehabt hätte.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12015250","since":"1995-07-22","amended_by":"BGBl. Nr. 470/1995"} -->
@@ -696,13 +696,14 @@ fassen.
 § 75. Die Durchführung einer Verhandlung bleibt dem Verwaltungsgerichtshof überlassen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40095711","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 76","id":"NOR40139454","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Erkenntnis**
 § 76. (1) Der Verwaltungsgerichtshof hat über eine Grundsatzentscheidung – sofern die Vorlage nicht als unzulässig zurückzuweisen ist – immer in der Sache selbst zu entscheiden. Der Gerichtshof ist berechtigt, sowohl im Spruch als auch in der Begründung seine Anschauung an die Stelle jener des Asylgerichtshofes zu setzen und die Grundsatzentscheidung nach jeder Richtung abzuändern.
 (2) Entscheidet der Verwaltungsgerichtshof nicht innerhalb von sechs Monaten nach Vorlage der Grundsatzentscheidung, so gilt die Grundsatzentscheidung als bestätigt.
-(3) Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 oder 140a B-VG, die Zeit eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Gemeinschaften oder die Zeit, die dem Asylgerichtshof gemäß § 74 Abs. 2 für die notwendigen Ergänzungen des Ermittlungsverfahrens eingeräumt worden ist, ist in die Entscheidungsfrist nach Abs. 2 nicht einzurechnen.
+(3) Die Zeit eines Verfahrens vor dem Verfassungsgerichtshof gemäß Art. 139, 139a, 140 oder 140a B-VG, die Zeit eines Vorabentscheidungsverfahrens vor dem Gerichtshof der Europäischen Union oder die Zeit, die dem Asylgerichtshof gemäß § 74 Abs. 2 für die notwendigen Ergänzungen des Ermittlungsverfahrens eingeräumt worden ist, ist in die Entscheidungsfrist nach Abs. 2 nicht einzurechnen.
 (4) Grundsatzentscheidungen sind für alle Fälle verbindlich, in denen die mit ihnen beantwortete Rechtsfrage zu lösen ist.
+(5) Die Rechtssätze von Grundsatzentscheidungen des Verwaltungsgerichtshofes sind durch den Bundeskanzler unverzüglich kundzumachen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40095712","since":"2008-07-01"} -->
@@ -725,9 +726,10 @@ fassen.
 § 79. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40095715","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 80","id":"NOR40139455","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
-§ 80. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 24 Abs. 3 der Bundesminister für Finanzen, im übrigen, soweit die §§ 24 Abs. 4, 49 und 54 bis 56 nicht anderes bestimmen, die Bundesregierung betraut.
+**Vollziehung**
+§ 80. Mit der Vollziehung des § 24 Abs. 3 ist, soweit darin nicht anderes bestimmt ist, der Bundesminister für Finanzen betraut, mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes, soweit in den §§ 49 und 54 bis 56 nicht anderes bestimmt ist, die Bundesregierung.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40139456","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
