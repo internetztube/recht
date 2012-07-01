@@ -501,27 +501,19 @@ gemäß BGBl. II Nr. 288/2014 für 2015: 1 694,39 €)
 - 3. nach § 2 Abs. 1 Z 4 bis zum Höchstausmaß von 50 % des auf die Nebentätigkeit entfallenden Beitragsgrundlagenteiles zulässig. Die Zurechnung ist hinsichtlich jeder betrieblichen Tätigkeit nur auf jeweils eine Person bis zu deren jeweils maßgeblicher Höchstbeitragsgrundlage zulässig.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40125260","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 24","id":"NOR40137704","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
 § 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,05% der Beitragsgrundlage zu leisten.
-(2) Die in der Pensionsversicherung Pflichtversicherten haben für die Dauer der Pflichtversicherung als Beitrag 22,8 % der Beitragsgrundlage zu leisten. Dieser Beitrag wird aufgebracht
+(2) Die in der Pensionsversicherung Pflichtversicherten haben für die Dauer der Pflichtversicherung als Beitrag 22,8% der Beitragsgrundlage zu leisten. Dieser Beitrag wird aufgebracht
 - 1. durch Leistungen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-  - – ab 1. Jänner 2005 14,5%,
-  - – ab 1. Jänner 2006 14,75%,
-  - – ab 1. Jänner 2007 15%,
-  - – ab 1. Jänner 2011 15,25%,
-  - – ab 1. Jänner 2012 15,5%,
-  - – ab 1. Jänner 2013 15,75%,
-  - – ab 1. Jänner 2014 16%;
+– ab 1. Juli 2012 16 %,
+– ab 1. Juli 2013 16,5 %,
+– ab 1. Jänner 2015 17 %;
 - 2. durch eine Leistung aus dem Steueraufkommen der Pflichtversicherten in der Höhe folgender Prozentsätze der Beitragsgrundlage:
-  - – ab 1. Jänner 2005 8,3%,
-  - – ab 1. Jänner 2006 8,05%,
-  - – ab 1. Jänner 2007 7,8%,
-  - – ab 1. Jänner 2011 7,55%,
-  - – ab 1. Jänner 2012 7,3%,
-  - – ab 1. Jänner 2013 7,05%,
-  - – ab 1. Jänner 2014 6,8%.
+– ab 1. Juli 2012 6,8 %,
+– ab 1. Juli 2013 6,3 %,
+– ab 1. Jänner 2015 5,8 %.
 Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 (3) Für die gemäß § 2 Abs. 1 Z. 2 Pflichtversicherten, die das 18. Lebensjahr noch nicht vollendet haben, ist die Hälfte des sich gemäß Abs. 1 bzw. gemäß Abs. 2 Z 1 ergebenden Beitrages zu leisten. Der Prozentsatz nach Abs. 2 Z 2 ist diesfalls so zu erhöhen, dass insgesamt 22,8% erreicht werden.
 (4) In den Fällen des § 2 Abs. 5 ist für alle gemäß § 2 Abs. 1 Z. 1 als pflichtversichert geltenden Personen ein Beitrag zur Krankenversicherung in dem Ausmaß zu leisten, in dem er zuletzt für den verstorbenen Pflichtversicherten fällig wurde. Für die weiterhin als gemäß § 2 Abs. 1 Z. 2 pflichtversichert geltenden Angehörigen sind die Beiträge im gleichen Ausmaß zu leisten, in dem sie vor dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten fällig wurden. Ändert sich dadurch der Prozentsatz nach Abs. 2 Z 1, so ist der Prozentsatz nach Abs. 2 Z 2 so zu erhöhen, dass insgesamt 22,8% erreicht werden.
@@ -649,6 +641,31 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 
 **Solidaritätsbeitrag**
 § 29a. Von jeder nach diesem Bundesgesetz zur Auszahlung gelangenden Pension und Pensionssonderzahlung ist ein Betrag von 0,5% einzubehalten. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40137705","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Beiträge zur Unfallversicherung**
+§ 30. (1) Die Beitragsgrundlage für den Betriebsbeitrag gemäß § 22 Abs. 2 lit. a ist in entsprechender Anwendung der für die Pensionsversicherung geltenden Bestimmungen des § 23 mit der Maßgabe festzustellen, dass im Falle der Option nach § 23 Abs. 1a die Mindestbeitragsgrundlage in der Krankenversicherung nach § 23 Abs. 10 lit. a erster Satz zweiter Halbsatz heranzuziehen ist. Die gemäß § 3 Abs. 1 Z 1 pflichtversicherten Betriebsführer haben als Beitrag 1,9 vH der Beitragsgrundlage zu leisten. Der Beitrag ist auf Cent zu runden. Wenn mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen, ist der Betriebsbeitrag nur von einer Person zu leisten, jedoch haften alle Beteiligten für den Betriebsbeitrag zur ungeteilten Hand.
+(2) Den nach Abs. 1 ermittelten Betriebsbeitrag schuldet der/die BetriebsführerIn; im Fall einer Pflichtversicherung nach § 2 Abs. 1 Z 1a in Verbindung mit § 3 Abs. 1 Z 1 schulden die unbeschränkt haftenden GesellschafterInnen den Beitrag nach Abs. 6 unter entsprechender Anwendung des Abs. 1 letzter Satz. Hiebei ist anzunehmen, dass der Eigentümer des land(forst)-wirtschaftlichen Betriebes (der land[forst]wirtschaftlichen Fläche) diesen Betrieb (diese Fläche) auf seine Rechnung und Gefahr führt (bewirtschaftet). Diese Vermutung gilt bis zu dem Ersten des Kalendermonates, in dem der Eigentümer nachweist, daß der ihm gehörige Betrieb (die ihm gehörige Fläche) durch eine andere Person (andere Personen) bewirtschaftet wird (werden).
+(3) Der Zuschlag gemäß § 22 Abs. 2 lit. b ist
+- 1. für alle land(forst)wirtschaftlichen Betriebe im Sinne des § 1 Abs. 2 Z. 1 des Grundsteuergesetzes 1955,
+- 2. für alle Grundstücke im Sinne des § 1 Abs. 2 Z. 2 des Grundsteuergesetzes 1955, soweit es sich um unbebaute Grundstücke handelt, die nachhaltig land(forst)wirtschaftlich genutzt werden,
+in einem Hundertsatz der Beitragsgrundlage zu entrichten. Beitragsgrundlage hinsichtlich der in Z. 1 angeführten Betriebe ist der für Zwecke der Grundsteuer ermittelte Meßbetrag. Hinsichtlich der in Z. 2 angeführten Grundstücke bildet die Beitragsgrundlage nicht der für Zwecke der Grundsteuer ermittelte Meßbetrag, sondern ein besonderer Meßbetrag, der sich nach den Vorschriften des Grundsteuergesetzes 1955 ergäbe, wenn das Grundstück als land(forst)wirtschaftliches Vermögen im Sinne des Bewertungsgesetzes bewertet worden wäre. Der Hundertsatz beträgt 300 %.
+(4) Den Zuschlag gemäß Abs. 3 hebt das örtlich zuständige Finanzamt ein. Für die Veranlagung, Festsetzung und Einhebung gelten die abgabenrechtlichen Bestimmungen. Die Beiträge sind vom Grundstückseigentümer zu entrichten. Für Grundstücke, die der Eigentümer nicht selbst bewirtschaftet, kann er von demjenigen, der sie bewirtschaftet, die Rückerstattung der Beiträge verlangen. Die Fälligkeit des Beitrages richtet sich nach den Vorschriften des Grundsteuergesetzes. Eine allfällige Nachsicht der Grundsteuer bleibt jedoch bei der Einhebung der Beiträge unberücksichtigt.
+(5) Der Bund erhält zur Abgeltung der Kosten, die ihm durch die Einziehung und Abfuhr des Zuschlages gemäß Abs. 3 entstehen, eine Vergütung im Ausmaß von 1,33 % der abgeführten Beiträge.
+(6) Für gemäß § 3 Abs. 1 Z. 1 pflichtversicherte Betriebsführer, für die hinsichtlich einer diese Unfallversicherung begründenden Tätigkeit weder ein Betriebsbeitrag gemäß § 22 Abs. 2 lit. a noch ein Beitrag gemäß den §§ 51 oder 74 des Allgemeinen Sozialversicherungsgesetzes ermittelt werden kann, und für Personen, deren land(forst)wirtschaftliche Tätigkeit in der Ausübung der sich aus einer Jagd- oder Fischereipachtung ergebenden Berechtigung besteht, sind Beiträge zu entrichten, die zur Gänze vom Inhaber (von den Inhabern) des Betriebes zu tragen sind. Die Beiträge sind von einer kalendertäglichen Beitragsgrundlage zu bemessen, deren Höhe durch die Satzung des Versicherungsträgers einheitlich für alle in Betracht kommenden Versicherten mit einem festen Betrag im Rahmen des Erforderlichen, mindestens mit 2,18 €, höchstens mit dem Betrag der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes festzusetzen ist. Der Beitragssatz und die Einziehung der Beiträge sind in der Satzung des Versicherungsträgers zu regeln.
+(7) Beitragsgrundlage für den Kalendertag ist für in der Unfallversicherung Selbstversicherte der durch die Satzung des Versicherungsträgers festgesetzte Betrag, der nicht niedriger als 12,28 € (Anm. 1) täglich und nicht höher als die Höchstbeitragsgrundlage gemäß § 45 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes sein darf; an die Stelle des satzungsmäßig festgesetzten Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag. Der Beitragssatz wird durch die Satzung des Versicherungsträgers im Rahmen des Erforderlichen festgesetzt.
+(______________________
+Anm. 1: gemäß BGBl. II Nr. 398/2011 für 2012: 15,60 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 16,04 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 16,39 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 16,83 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 17,23 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 17,64 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 18,15 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 18,51 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 19,08 €)
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40125264","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -3682,7 +3699,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (2) Geschäftsjahr ist das Kalenderjahr. Der der Gebarungsvorschau zu Grunde zu legende Planungszeitraum sind die dem jeweiligen Geschäftsjahr nächstfolgenden zwei Geschäftsjahre.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40055186","since":"2005-01-01","amended_by":"BGBl. I Nr. 105/2004"} -->
+<!-- {"label":"§ 204","id":"NOR40137710","since":"2012-07-01"} -->
 
 **Rechnungsabschluß und Nachweisungen**
 § 204. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Rechnungsabschluss, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss, und einen Geschäftsbericht zu verfassen und dem Bundesministerium für Gesundheit und Frauen, soweit es sich jedoch um Angelegenheiten der Pensionsversicherung handelt, dem Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz vorzulegen.
@@ -3690,7 +3707,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (3) In der Kranken-, Unfall- und Pensionsversicherung hat der Versicherungsträger für jede dieser Versicherungen die Erfolgsrechnung und die statistischen Nachweisungen getrennt zu erstellen. Gemeinsame Erträge und Aufwendungen sind auf die genannten Versicherungen nach den Bestimmungen der Rechnungsvorschriften aufzuteilen.
 (4) Die Bundesministerin für Gesundheit und Frauen hat nach Anhörung des Hauptverbandes im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz Weisungen für die Rechnungsführung, Rechnungslegung, die Erstellung des Jahresvoranschlages sowie des Jahresberichtes (Abs. 1) zu erlassen. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nach Anhörung des Hauptverbandes im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen Weisungen für die statistischen Nachweisungen (Abs. 2) zu erlassen.
 (5) Der Versicherungsträger hat die von der Generalversammlung beschlossene Erfolgsrechnung binnen vier Monaten nach der Beschlußfassung im Internet zu verlautbaren.
-(6) Der Versicherungsträger ist ermächtigt, aus der allgemeinen Rücklage der Unfallversicherung jährlich Mittel in die allgemeine Rücklage der Krankenversicherung zu übertragen.
+(6) Der Versicherungsträger ist ermächtigt, aus der allgemeinen Rücklage der Unfallversicherung jährlich Mittel in die allgemeine Rücklage der Krankenversicherung oder aus der allgemeinen Rücklage der Krankenversicherung jährlich Mittel in die allgemeine Rücklage der Unfallversicherung zu übertragen.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40134386","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
