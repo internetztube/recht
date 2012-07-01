@@ -1,0 +1,100 @@
+---
+title: "Medienkooperations- und -förderungs-Transparenzgesetz"
+short: "MedKF-TG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 125/2011"
+source_id: "20007610"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Medienkooperations- und -förderungs-Transparenzgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40134522","since":"2012-07-01"} -->
+
+**Zielbestimmung**
+§ 1. Dieses Bundesgesetz dient der Förderung der Transparenz bei Medienkooperationen sowie bei der Erteilung von Werbeaufträgen und der Vergabe von Förderungen an Medieninhaber eines periodischen Druckwerks gemäß § 1 Abs. Z 5 des Mediengesetzes – MedienG, BGBl. Nr. 314/1981, oder eines periodischen elektronischen Mediums gemäß § 1 Z 5a MedienG.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40134523","since":"2012-07-01"} -->
+
+**Bekanntgabepflicht bei Aufträgen**
+§ 2. (1) Zu dem in § 1 genannten Zweck haben die in Art. 126b Abs. 1, 2 und 3, Art. 126c, Art. 127 Abs. 1, 3 und 4, Art. 127a Abs. 1, 3, 4 und 9 und Art. 127b Abs. 1 des Bundes-Verfassungsgesetzes – BVG, BGBl. Nr. 1/1930, angeführten sowie sonstige durch Gesetz der Rechnungshofkontrolle unterworfene Rechtsträger für sämtliche entweder direkt oder unter Vermittlung über Dritte erteilten Aufträge
+- 1. über (audiovisuelle) kommerzielle Kommunikation gemäß § 1a Z 6 des ORF-Gesetzes – ORFG, BGBl. I Nr. 83/2001, § 2 Z 2 des Audiovisuelle Mediendienste-Gesetzes – AMDG, BGBl. I Nr. 84/2001, und Werbung und Patronanz gemäß § 19 Abs. 1 und 5 des Privatradiogesetzes – PrRG, BGBl. I Nr. 20/2001, sowie über Beiträge im Dienste der Öffentlichkeit im Inhaltsangebot des ORF (§ 14 Abs. 9 ORF-G) oder in Hörfunkprogrammen nach dem PrR-G oder in audiovisuellen Mediendiensten nach dem AMD-G und
+- 2. über entgeltliche Veröffentlichungen gemäß § 26 MedienG an Medieninhaber eines periodischen Druckwerks oder sonst an Medieninhaber eines periodischen elektronischen Mediums
+den Namen des jeweiligen periodischen Mediums, in dem - mit Ausnahme der Fälle des Abs 4 -Veröffentlichungen vorgenommen wurden, sowie die Gesamthöhe des jeweils innerhalb für die innerhalb eines Quartals erfolgten Veröffentlichungen (Z 1 und 2) zu leistenden Entgelts nach Maßgabe der folgenden Bestimmungen bekanntzugeben. Für die nach Z 2 erfassten periodischen Druckwerke bezieht sich die Bekanntgabepflicht auch auf entgeltliche Veröffentlichungen in den dem periodischen Druckwerk angefügten Beilagen oder Sondertitel.
+(2) Abs. 1 gilt nicht für Aufträge, deren Zweck die Erfüllung einer bundes- oder landesgesetzlich geregelten oder sonst verwaltungsbehördlich oder gerichtlich angeordneten Veröffentlichungsverpflichtung oder deren Zweck die Veröffentlichung von Stellenangeboten, Ausschreibungen oder von mit diesen vergleichbaren Bekanntmachungen von eingeschränktem öffentlichen Interesse ist.
+(3) Die Bekanntgabe des Auftraggebers, des Namens des periodischen Mediums und der Gesamthöhe des geleisteten Entgelts für Veröffentlichungen in dem jeweiligen periodischen Medium hat durch die dazu Verpflichteten elektronisch im Wege einer Webschnittstelle (Web-Interfaces) an die KommAustria zu erfolgen. Die Bekanntgabe hat quartalsweise jeweils innerhalb von zwei Wochen gerechnet ab dem Ende eines Quartals zu erfolgen. Die Veröffentlichung dieser Daten durch die KommAustria bestimmt sich nach § 3 Abs. 3.
+(4) Wurden für einen Rechtsträger keine Aufträge im Sinne des Abs. 1 im jeweils maßgeblichen Quartal durchgeführt oder beträgt die Gesamthöhe des Entgelts der von einem Medieninhaber eines periodischen Mediums durchgeführten Aufträge nicht mehr als 5000 Euro im jeweiligen Quartal, so ist dies im Wege der Webschnittstelle (Abs. 3) innerhalb der in Abs. 3 genannten Frist gesondert bekanntzugeben. Die Veröffentlichung dieser Information durch die KommAustria richtet sich nach § 3 Abs. 3.
+(5) Das geleistete Entgelt ist jeweils als Nettoentgelt anzugeben. Bei Tausch- oder tauschähnlichen Geschäften ist der gemeine Wert anzugeben. Für die Bekanntgabepflicht maßgeblich ist jeweils der Zeitpunkt der Leistungserbringung.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40134524","since":"2012-07-01"} -->
+
+**Verfahren und Details zur Veröffentlichung**
+§ 3. (1) Jeweils bis zum 30. April, 31. Juli, 31. Oktober und 31. Jänner hat die KommAustria anhand der nach § 2 Abs. 3 und 4 erfolgten Bekanntgaben in farblich eindeutig unterscheidbarer Weise auf der Website der KommAustria in zwei Rubriken auszuweisen, welche Rechtsträger fristgerecht der sie betreffenden Bekanntgabepflicht nachgekommen sind oder nicht nachgekommen sind.
+(2) Wird innerhalb der in § 2 Abs. 3 genannten Frist von einem Rechtsträger weder eine Bekanntgabe über erteilte Aufträge vorgenommen noch eine Bekanntgabe veranlasst, dass keine Bekanntgabepflicht besteht, so ist dem betreffenden Rechtsträger von der KommAustria eine Nachfrist von vier Wochen zu setzen.
+(3) Eine Veröffentlichung der gemeldeten Daten oder einer Mitteilung, dass auf Grund der Gesamthöhe des geleisteten Entgelts keine Bekanntgabepflicht des Rechtsträgers besteht, hat bei Vorliegen aller Bekanntgaben, für das betreffende Quartal, spätestens aber am 15. März, 15. Juni, 15. September und 15. Dezember für das jeweils diesen Tagen vorangehende Quartal zu erfolgen.
+(4) Bei der Veröffentlichung gemäß Abs. 3 hat eine Aufschlüsselung hinsichtlich des Auftraggebers zu erfolgen. Für die den Bund treffenden Bekanntgabepflichten hat darüber hinaus eine Aufschlüsselung auch nach den Wirkungsbereichen der einzelnen Bundesministerien zu erfolgen.
+(5) Durch eine entsprechende Trennung im Zuge der Veröffentlichung ist für eine klare Unterscheidbarkeit zwischen den Bekanntgaben nach § 2 und den Bekanntgaben nach § 4 Sorge zu tragen. Andere gesetzlich geregelte Veröffentlichungspflichten bleiben unberührt.
+(6) Die veröffentlichten Daten eines Kalenderjahres sind von der KommAustria jeweils zwei Jahre nach deren erstmaliger Veröffentlichung von der Website zu löschen. Stellt ein Rechtsträger fest, dass die ihn betreffenden Angaben unrichtig sind, so hat er dies der KommAustria unverzüglich in elektronischer Form mitzuteilen. Die KommAustria hat gegebenenfalls die Richtigstellung zu veranlassen.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40134525","since":"2012-07-01"} -->
+
+**Inhaltliche Anforderungen**
+§ 3a. (1) Audiovisuelle Kommunikation und entgeltliche Veröffentlichungen von in Art. 126b Abs. 1 und 3, Art. 126c, Art. 127 Abs. 1 und 4 und Art. 127a Abs. 1 und 4 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, angeführten Rechtsträgern haben ausschließlich der Deckung eines konkreten Informationsbedürfnisses der Allgemeinheit zu dienen, das in einem inhaltlichen Zusammenhang mit dem Wirkungsbereich des jeweiligen Rechtsträgers steht. Darunter fallen insbesondere Informationen zur Rechtslage sowie Handlungs- oder Verhaltensempfehlungen und Sachinformationen. Audiovisuelle Kommunikation oder entgeltliche Veröffentlichungen, die keinen konkreten Bezug zur Deckung eines Informationsbedürfnisses aufweisen und ausschließlich oder teilweise lediglich der Vermarktung der Tätigkeit des Rechtsträgers dienen, sind unzulässig.
+(2) Zur näheren Festlegung der in Abs. 1 genannten Grundsätze hat die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates sowie die jeweilige Landesregierung Richtlinien über die inhaltliche Gestaltung audiovisueller kommerzieller Kommunikation und entgeltlicher Veröffentlichungen (§ 2 Z 1 und 2) zu erlassen. Die Bundesregierung sowie die jeweilige Landesregierung haben vor Erlassung eine anerkannte Einrichtung zur Selbstkontrolle im Bereich der kommerziellen Kommunikation in Medien anzuhören. Die jeweiligen Richtlinien haben nähere Bestimmungen zu enthalten über:
+- 1. die Sicherstellung der eindeutigen Unterscheidbarkeit von redaktionellen Beiträgen,
+- 2. die formalen und inhaltlichen Kriterien für die Feststellung eines Bezugs zur Tätigkeit eines Rechtsträgers wie insbesondere auch Anforderungen bei der Bezugnahme auf vergangene, gegenwärtige oder aktuell zukünftige Tätigkeit,
+- 3. positive und negative Abgrenzungskriterien zur Beurteilung, inwieweit es sich bei der vermittelten Information um einen Beitrag zur Deckung des Informationsbedürfnisses handelt, indem Sachinformationen bereitgestellt werden, aus denen die Allgemeinheit oder auch nur eine anhand genereller Kriterien bestimmbare Personengruppe einen gewissen Vorteil ziehen kann, indem insbesondere auf ein gemeinnütziges Angebot hingewiesen wird oder Verhaltensweisen nahegelegt werden, deren Einhaltung der Allgemeinheit oder den beschriebenen Personengruppen in irgendeiner Weise mittelbar oder unmittelbar zum Vorteil gereichen soll.
+(3) Abs. 1 und 2 finden auf die in Art. 126b Abs. 2, Art. 127 Abs. 3 und Art. 127a Abs. 3 B-VG angeführten sowie sonstige durch Gesetz der Rechnungshofkontrolle unterworfenen Rechtsträger Anwendung, die weit überwiegend Leistungen für die Verwaltung des Bundes, der Länder, der Gemeinden oder Gemeindeverbände erbringen.
+(4) Einrichtungen gemäß Art. 126b Abs. 1 und 2, Art. 126c, Art. 127 Abs. 1 und 3 und Art. 127a Abs. 1 und 3 B-VG ist es untersagt, in audiovisueller kommerzieller Kommunikation oder entgeltlichen Veröffentlichungen auf oberste Organe im Sinne von Art. 19 B-VG hinzuweisen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40134526","since":"2012-07-01"} -->
+
+**Bekanntgabepflicht und Veröffentlichung von Förderungen und Programmentgelt**
+§ 4. (1) Zusätzlich zu den Bekanntgabepflichten nach § 2 Abs. 1 haben die dort angeführten Rechtsträger für an Medieninhaber eines periodischen Mediums gewährte Förderungen
+- 1. aus den Fonds gemäß § 29 und § 30 des KommAustria-Gesetzes – KOG, BGBl. I Nr. 32/2001,
+- 2. nach dem Presseförderungsgesetz 2004 – PresseFG 2004, BGBl. I Nr. 136/2003,
+- 3. nach Abschnitt II des Publizistikförderungsgesetzes 1984 – PubFG, BGBl. Nr. 369/1984, sowie
+- 4. die mit den in Z 1 bis 3 angeführten Fördermaßnahmen insofern inhaltlich vergleichbar sind, als insbesondere die inhaltliche Gestaltung, Herstellung oder Verbreitung eines periodischen Druckwerks oder die inhaltliche Gestaltung und Ausstrahlung oder Abrufbarkeit eines periodischen elektronischen Mediums gefördert werden,
+den Namen des Förderungsempfängers und die Gesamtsumme der jeweils innerhalb eines Quartals gewährten Förderungen bekanntzugeben. Maßgeblich ist die Zusage der Förderung, wobei nachträgliche Änderungen nicht zu berücksichtigen sind. § 2 Abs. 3 und 4 sowie § 3 sind sinngemäß anzuwenden.
+(2) Wurden von einem Rechtsträger keine Förderungen im Sinne des Abs. 1 im jeweils maßgeblichen Zeitraum vergeben oder beträgt die Gesamthöhe der Förderung an einen Medieninhaber nicht mehr als 5 000 Euro im entsprechenden Quartal, so ist dies im Wege der Webschnittstelle (§ 2 Abs. 3) gesondert bekanntzugeben.
+(3) In einer weiteren Rubrik ist die vom ORF bekanntgegebene Höhe des dem ORF innerhalb des jeweiligen Quartals zugekommenen Programmentgelts (§ 31 Abs. 1 ORF-G) sowie der Abgeltung nach § 31 Abs. 11 ORF-G zu veröffentlichen.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40134527","since":"2012-07-01"} -->
+
+**Bericht über die Anwendung der Bestimmungen zur Bekanntgabepflicht**
+§ 4a. Die KommAustria hat über die Anwendung der §§ 2, 3 und 4 in dem in § 19 Abs. 2 KOG vorgesehenen Tätigkeitsbericht zu berichten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40134528","since":"2012-07-01"} -->
+
+**Verwaltungsstrafe**
+§ 5. (1) Wer seiner Bekanntgabepflicht gemäß § 2 oder § 4 bis zu dem in § 2 Abs. 3 genannten Zeitpunkt nicht nachkommt und auch die Nachfrist gemäß § 3 Abs. 2 ungenutzt verstreichen lässt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(2) Weiters begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 60 000 Euro, zu bestrafen, wer eine Bekanntgabe veranlasst, deren Unvollständigkeit oder Unrichtigkeit offensichtlich ist oder von der KommAustria aus Anlass einer Mitteilung des Rechnungshofes im Zuge der Gebarungskontrolle eines Rechtsträgers festgestellt wurde.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40134529","since":"2012-07-01"} -->
+
+**Verweisungen**
+§ 6. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40134530","since":"2012-07-01"} -->
+
+**Inkrafttreten und Übergangsbestimmungen**
+§ 7. (1) Dieses Bundesgesetz tritt am 1. Juli 2012 in Kraft und findet auf Sachverhalte Anwendung, die sich nach seinem Inkrafttreten ereignet haben.
+(2) Für Aufträge gemäß § 2 Abs. 1, die bereits vor dem Inkrafttreten dieses Bundesgesetzes erteilt wurden, aber auch eine nach dem Inkrafttreten dieses Bundesgesetzes zu veranlassende entgeltliche Veröffentlichung oder (audiovisuelle) kommerzielle Kommunikation beinhalten, besteht die in § 2 nähere geregelte Bekanntgabepflicht für jenes Quartal, in dem die Veröffentlichung, Ausstrahlung oder Verbreitung stattfindet.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40134531","since":"2012-07-01"} -->
+
+**Vollziehung**
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
