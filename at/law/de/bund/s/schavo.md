@@ -13,14 +13,14 @@ language_status: "official"
 # Schifffahrtsanlagenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40101363","since":"2008-08-28"} -->
+<!-- {"label":"§ 1","id":"NOR40140594","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **1. TEIL**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Die Bestimmungen dieser Verordnung gelten für die im § 1 Abs. 1 des Schifffahrtsgesetzes genannten Gewässer.
 (2) Auf sonstigen schiffbaren Privatgewässern gelten die Bestimmungen dieser Verordnung nur für Schifffahrtsanlagen, die der gewerbsmäßigen Schifffahrt, der Vermietung oder Schulungszwecken dienen.
-(3) Hinsichtlich des Arbeitnehmerschutzes gelten die Bestimmungen dieser Verordnung für alle Betriebe, Einrichtungen und Anlagen, die gemäß den Bestimmungen des Bundesgesetzes über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, in den Wirkungskreis des Verkehrs-Arbeitsinspektorates fallen.
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 215/2012)
 (4) Die Bestimmungen dieser Verordnung gelten nicht für Schifffahrtsanlagen, die bei einem Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a, b oder c des Wehrgesetzes 2001, BGBl. I Nr. 146/2001 in der geltenden Fassung, oder dessen Vorbereitung verwendet werden; sie gelten auch nicht für die in den §§ 66 und 67 des Schifffahrtsgesetzes angeführten sonstigen Anlagen und Arbeiten bei einem derartigen Einsatz des Bundesheeres oder dessen Vorbereitung. Die Sicherheit der Schifffahrt und von Personen darf jedoch nicht beeinträchtigt werden.
 
 ## § 2
@@ -460,88 +460,6 @@ anzuwenden.
 (5) Anlagen, die für den Aufenthalt von mehr als 12 Personen zugelassen sind, müssen über zwei getrennte Zugangsmöglichkeiten von Land verfügen. Mindestens einer dieser Zugänge ist gemäß den Bestimmungen des § 17 Abs. 2 bis 6 auszuführen. Der zweite Zugang ist als Fluchtweg zu kennzeichnen.
 (6) Die Anlagen sind so auszuführen, dass sie gegen Wellenschlag vorbeifahrender Fahrzeuge gesichert sind und Fahrzeuge der gewerbsmäßigen Schifffahrt nicht gezwungen werden, ihren Kurs oder ihre Geschwindigkeit zu ändern.
 
-## § 31
-<!-- {"label":"§ 31","id":"NOR40101393","since":"2008-08-28"} -->
-
-**4. TEIL**
-**Maßnahmen zum Schutz des Lebens und der Gesundheit von Arbeitnehmern**
-**Allgemeines**
-§ 31. (1) Arbeiten im Sinne dieser Verordnung sind alle Tätigkeiten, die im Bereich von Schifffahrtsanlagen oder schwimmenden Anlagen im Zusammenhang mit dem Schiffumschlag oder dem Betrieb, der Instandhaltung oder der Reparatur von Fahrzeugen oder Schwimmkörpern durchgeführt werden.
-(2) Der Neubau von Fahrzeugen oder Schwimmkörpern im Betrieb einer Schiffswerft bleibt unberührt.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR40101394","since":"2008-08-28"} -->
-
-**Sicherung der Arbeitsplätze und der Zugänge**
-§ 32. (1) Arbeitsplätze an Land sowie Zugänge zu Arbeitsplätzen an Land oder an Bord, die von Arbeitnehmern regelmäßig benützt werden, müssen unter Bedachtnahme auf die zu verrichtenden Tätigkeiten und Arbeitsvorgänge gestaltet, eingerichtet und in Stand gehalten werden.
-(2) Arbeitsplätze an Land und auf schwimmenden Anlagen sowie Verkehrswege und Zugänge zu Arbeitsplätzen vom nächstgelegenen öffentlichen Weg her müssen ausreichend beleuchtet sein.
-(3) Verkehrswege und Zugänge zu Fahrzeugen müssen von allen Hindernissen freigehalten werden.
-(4) Verkehrswege am Ufer im Bereich von Länden oder Umschlagsplätzen müssen mindestens 1,20 m breit und entsprechend den durchzuführenden Tätigkeiten gestaltet sein.
-(5) Gefahrenstellen auf Schifffahrtsanlagen, Arbeitsplätzen oder Zugängen (zB Bodenöffnungen, zurückspringende Kaimauern) sind gemäß den Arbeitnehmerschutzvorschriften zu kennzeichnen, ausreichend zu beleuchten und, soweit möglich, durch Geländer, Fußleisten usw. gegen Absturz von Personen und Herabfallen von Gegenständen zu sichern.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR40101395","since":"2008-08-28"} -->
-
-**Zugänge zu Fahrzeugen**
-§ 33. (1) Liegt ein Fahrzeug zur Durchführung von Arbeiten am Ufer oder Bord an Bord an einem anderen Fahrzeug, so müssen erforderlichenfalls sichere Verbindungseinrichtungen zum Ufer und zwischen den Fahrzeugen (zB Stegladen, Leiter, Landsteg) vorhanden sein.
-(2) Verbindungseinrichtungen müssen fest, sicher begehbar und so gesichert sein, dass sie ihre Lage nicht verändern können. Stegladen müssen mindestens 0,40 m breit und erforderlichenfalls auf einer Seite über die ganze Länge mit einem Geländer ausgestattet sein, das den Arbeitnehmerschutzvorschriften entspricht. Die Neigung von Stegladen und Landstegen muss so gering sein, dass beim Begehen, auch bei Nässe oder schlechter Witterung, keine Gefahr des Ab- oder Ausrutschens besteht; Die Oberfläche muss rutschfest sein.
-(3) Leitern müssen genügend lang und gegen Wegrutschen gesichert aufgestellt sein.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR40101396","since":"2008-08-28"} -->
-
-**Beförderung von Arbeitnehmern mit Fahrzeugen**
-§ 34. Werden bei Arbeiten Arbeitnehmer mit Fahrzeugen befördert, so muss für jeden Arbeitnehmer ein Einzelrettungsmittel an Bord sein.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR40101397","since":"2008-08-28"} -->
-
-**Sicherung der Ladeluken und sonstiger Öffnungen**
-§ 35. (1) Solange Verladearbeiten an Bord von Fahrzeugen durchgeführt werden, müssen alle zugänglichen Ladeluken zuverlässig verschlossen oder durch ein standfestes Geländer von mindestens 1 m Höhe gesichert sein. Dies gilt nicht für Ladeluken mit einem Süll von mindestens 0,75 m Höhe, für Ladeluken, die unmittelbar für das Verladen benützt werden, und nicht für nur kurze Unterbrechungen der Verladearbeiten, wenn sichergestellt ist, dass Unbefugte nicht in den Gefahrenbereich gelangen können.
-(2) Sonstige für Arbeitnehmer gefährliche Öffnungen oder Vertiefungen sind soweit wie möglich zu verschließen oder mit einer ausreichend tragfähigen Abdeckung zu versehen.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR40101398","since":"2008-08-28"} -->
-
-**Beleuchtung der Arbeitsplätze an Bord**
-§ 36. Während der Vorbereitung und Durchführung von Arbeiten sind alle Zugänge, Arbeitsplätze, Verkehrswege oder sonstige Stellen oder Bereiche, die Arbeitnehmer während ihrer Tätigkeit betreten müssen, ausreichend sowie möglichst gleichmäßig und blendfrei zu beleuchten.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR40101399","since":"2008-08-28"} -->
-
-**Lukendeckel**
-§ 37. (1) Das Versetzen von Lukendeckeln hat so zu erfolgen, dass Gefahren für Arbeitnehmer vermieden und Beschädigungen der Lukendeckel verhindert werden.
-(2) Vor Aufnahme der Arbeit an einer Luke sind die Lukenabdeckungen zu entfernen oder gegen Lageveränderung zu sichern.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40101400","since":"2008-08-28"} -->
-
-**Hebe- und Fördereinrichtungen und Zubehör**
-§ 38. (1) Trag- und Anschlagmittel und Zubehör von Hebe- und Fördereinrichtungen (zB Ketten, Seile, Ringe, Schäkel) sind in Abständen von höchstens 3 Monaten wiederkehrend zu überprüfen. Die Prüfung ist zu dokumentieren.
-(2) Ketten dürfen nicht durch Knoten verkürzt, nicht über scharfe Kanten gezogen und nicht durch Reiben an harten oder scharfkantigen Gegenständen beschädigt werden.
-(3) Bei Augspleißungen oder Kauschen von Drahtseilen müssen die ganzen Litzen mindestens dreimal und die auf die Hälfte verjüngten Litzen dann noch mindestens zweimal miteinander verspleißt werden; andere Spleißungen dürfen nur verwendet werden, wenn sie mindestens ebenso wirksam sind.
-
-## § 39
-<!-- {"label":"§ 39","id":"NOR40101401","since":"2008-08-28"} -->
-
-**Bedienung von Hebe- und Fördereinrichtungen**
-§ 39. Zur Führung von Hebe- und Fördereinrichtungen sowie zur Abgabe von Signalen und zur Erteilung von Weisungen an die mit der Führung solcher Einrichtungen oder Betriebsmittel oder mit der Überwachung von Hubseilen an Trommeln oder Winden Beschäftigten dürfen nur verlässliche, geeignete Personen herangezogen werden.
-
-## § 40
-<!-- {"label":"§ 40","id":"NOR40101402","since":"2008-08-28"} -->
-
-**Sicherheitsmaßnahmen beim Umschlag**
-§ 40. (1) An Hebezeugen dürfen Lasten nur dann und nur solange schwebend belassen werden, als der Gefahrenbereich von der mit der Führung des Hebezeuges beauftragten Person (§ 39) ständig überwacht wird und diese Person im Gefahrenfall unverzüglich Warnsignale oder notwendige Bewegungen der Last bewirken kann.
-(2) Soweit es die Sicherheit der Arbeitnehmer erfordert, ist bei den Arbeiten ein Signalposten einzusetzen.
-(3) Durch geeignete Maßnahmen muss sichergestellt werden, dass die Sicht an den Arbeitsstellen und -plätzen nicht durch Staub oder Dämpfe in einem für Arbeitnehmer gefährlichen Ausmaß beeinträchtigt wird.
-(4) Durch geeignete Maßnahmen ist dafür zu sorgen, dass gefährliche Vorgangsweisen oder Verfahren beim Stapeln oder Stauen von Ladegut vermieden werden.
-(5) Bei Arbeiten mit Schüttgütern oder mit gefährlichen Gütern ist durch geeignete Maßnahmen dafür zu sorgen, dass die Arbeitnehmer im Gefahrenfall Schiffsräume und Decks sicher und rasch verlassen können.
-(6) Ladebühnen dürfen nur verwendet werden, wenn sie ausreichend tragfähig und fest sowie gut und sicher befestigt sind.
-(7) Für die Güterbeförderung zwischen Fahrzeugen und dem Land dürfen Handkarren nur verwendet werden, wenn für die Arbeitnehmer die Gefahr des Ab- oder Ausgleitens nicht besteht und durch Art, Neigung, Abmessungen oder Zustand der Verbindungseinrichtungen keine anderen Gefahren für die Arbeitnehmer hervorgerufen werden können.
-(8) Stegladen und Landebrücken, die zum Be- oder Entladen dienen, müssen ausreichend breit und so fest oder so unterstützt sein, dass bei ihrer Benützung ein Brechen, Kippen, Abgleiten oder stärkeres Schwanken ausgeschlossen ist; sind sie weniger als 1,20 m breit, müssen sie an beiden Seiten mit Geländern ausgestattet sein, die den Arbeitnehmerschutzvorschriften entsprechen.
-(9) Haken dürfen, außer zum Aufbrechen der Ladung, nicht an Bändern oder Verschnürungen von Stückgütern oder Verpackungen befestigt werden.
-(10) Fasshaken dürfen nur verwendet werden, wenn durch die besondere Bauart oder Beschaffenheit der Fässer oder der Haken Gefahren vermieden werden.
-
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40101403","since":"2008-08-28"} -->
 
@@ -675,12 +593,12 @@ heranzuziehen. Für die Verzinsung der Errichtungskosten sind bei Fremdfinanzier
 § 55. Auf den in der Anlage 3 angeführten Teilen der Wasserstraße Donau (Beschränkungsbereiche) ist die Errichtung, Wiederverwendung oder wesentliche Änderung von Sportanlagen mit einer geringeren Aufnahmefähigkeit als für zehn Sportfahrzeuge untersagt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40101418","since":"2008-08-28"} -->
+<!-- {"label":"§ 56","id":"NOR40140595","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **8. TEIL**
 **Überwachung**
 § 56. (1) Die Überwachung der Einhaltung der Bestimmungen dieser Verordnung, ausgenommen der 4. Teil, obliegt den Organen gemäß § 38 Abs. 2 des Schifffahrtsgesetzes.
-(2) Die Überwachung der Einhaltung der Bestimmungen des 4. Teiles obliegt den Organen des Verkehrs-Arbeitsinspektorates; darüber hinausgehende Überwachungsbefugnisse dieser Organe bleiben unberührt.
+(2) (Anm.: aufgehoben durch BGBl. II Nr. 215/2012)
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40101419","since":"2008-08-28"} -->

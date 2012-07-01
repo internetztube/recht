@@ -183,7 +183,7 @@ Eine ergänzende theoretische Ausbildung ist nicht erforderlich. Zusätzliche pr
 (5) Wenn ein Originalzeugnis in Verlust geraten ist, hat die Ausbildungseinrichtung über von ihr ausgestellte Zeugnisse ein Duplikat auszustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40086276","since":"2007-02-01"} -->
+<!-- {"label":"§ 12","id":"NOR40140558","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Ausbildung im Ausland**
 § 12. (1) Eine gemäß § 14 ermächtigte Ausbildungseinrichtung, die als öffentlich-rechtliche Körperschaft eingerichtet ist, muss auf Antrag an Staatsangehörige eines Mitgliedstaates der Europäischen Union ohne Absolvierung einer Ausbildung und Ablegung einer Prüfung nach dieser Verordnung ein Zeugnis gemäß § 11 Abs. 1 Z 2 ausstellen, wenn diese Person nachweist einen entsprechenden Befähigungs- oder Ausbildungsnachweis zu besitzen, der in einem anderen Mitgliedstaat erforderlich ist, um in dessen Hoheitsgebiet die Erlaubnis zur Aufnahme oder Ausübung dieses Berufs zu erhalten.
@@ -195,14 +195,14 @@ nachweist.
 (4) Befähigungs- oder Ausbildungsnachweise, die außerhalb der Europäischen Union oder den in Abs. 3 genannten Staaten erworben wurden und bereits in einem Mitgliedstaat der Europäischen Union nach der Richtlinie über die Anerkennung von Berufsqualifikationen 2005/36/EG anerkannt worden sind, gelten als Nachweis der Fachkenntnisse und sind durch die Ausbildungseinrichtung (Abs. 1) auf Antrag durch Zeugnisausstellung gemäß § 11 Abs. 1 Z 2 anzuerkennen. Wurden solche Befähigungs- oder Ausbildungsnachweise noch nicht in einem Mitgliedstaat der Europäischen Union anerkannt, haben Ausbildungseinrichtungen (Abs. 1) auf Antrag solche Nachweise durch Zeugnisausstellung gemäß § 11 als Nachweis der Fachkenntnisse nach dieser Verordnung anzuerkennen, wenn die Gewähr dafür gegeben ist, dass Fachkenntnisse im Sinn dieser Verordnung vorliegen. Ist auf Grund der vorgelegten Nachweise nicht eindeutig feststellbar, dass zumindest Fachkenntnisse vorliegen, die den Fachkenntnissen nach dieser Verordnung entsprechen, hat sich die Ausbildungseinrichtung vom Vorliegen ausreichender Fachkenntnisse durch eine theoretische und/oder praktische Prüfung zu überzeugen.
 (5) Antragsberechtigt ist jene Person, die über einen Befähigungs- oder Ausbildungsnachweis oder im Fall des Abs. 2 über eine nachweisliche einschlägige Berufserfahrung verfügt, oder deren Arbeitgeber/in im Inland.
 (6) Eine ermächtigte Ausbildungseinrichtung nach Abs. 1 gilt als zuständige benannte Stelle gemäß Artikel 56 Abs. 3 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen im Anwendungsbereich dieser Verordnung. Sie hat dem/der Antragsteller/in binnen eines Monats den Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Sie hat über Anträge ohne unnötigen Verzug, spätestens aber binnen drei Monaten nach Einreichung der vollständigen Unterlagen, zu entscheiden.
-(7) Gegen Entscheidungen der ermächtigten Ausbildungseinrichtung ist eine Berufung an den Bundesminister für Wirtschaft und Arbeit, unterliegt die Ausbildungseinrichtung oder deren Betreiber/in der Aufsicht der Verkehrs-Arbeitsinspektion, an den Bundesminister für Verkehr, Innovation und Technologie, zulässig.
+(7) Gegen Entscheidungen der ermächtigten Ausbildungseinrichtung ist eine Berufung an den Bundesminister für Wirtschaft und Arbeit zulässig.
 (8) Sind die Voraussetzungen gemäß Abs. 1 bis 5 nicht erfüllt, ist zur Erlangung eines Zeugnisses gemäß § 11 die Absolvierung einer Ausbildung und erfolgreiche Ablegung einer Prüfung nach dieser Verordnung erforderlich.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40086277","since":"2007-02-01"} -->
+<!-- {"label":"§ 13","id":"NOR40140559","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Melde- und Auskunftspflichten**
-§ 13. (1) Die Ausbildungseinrichtung hat dem Bundesministerium für Wirtschaft und Arbeit, unterliegt die Ausbildungseinrichtung oder deren Betreiber/in der Aufsicht der Verkehrs-Arbeitsinspektion, dem Bundesministerium für Verkehr, Innovation und Technologie, unverzüglich zu melden:
+§ 13. (1) Die Ausbildungseinrichtung hat dem Bundesministerium für Wirtschaft und Arbeit unverzüglich zu melden:
 - 1. jede Änderung des Ausbildungsplans und der Prüfungsordnung,
 - 2. jede Änderung der Ausbildungsleitung,
 - 3. jede wesentliche Änderung der Voraussetzungen gemäß § 9 Abs. 2 und 3.
@@ -215,10 +215,10 @@ nachweist.
 (4) Auf Verlangen der in Abs. 1 genannten Bundesministerien sind die in der Ausbildung verwendeten Lehrmittel, insbesondere Skripten und Unterlagen zum Selbststudium, und das Prüfungsprotokoll zur Einsichtnahme zu übermitteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40086278","since":"2007-02-01"} -->
+<!-- {"label":"§ 14","id":"NOR40140560","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **Ermächtigung von Ausbildungseinrichtungen**
-§ 14. (1) Auf Antrag des Betreibers/der Betreiberin der Ausbildungseinrichtung hat der Bundesminister für Wirtschaft und Arbeit, unterliegt die Ausbildungseinrichtung oder deren Betreiber/in der Aufsicht der Verkehrs-Arbeitsinspektion, der Bundesminister für Verkehr, Innovation und Technologie, die Ermächtigung zur Ausstellung von Zeugnissen gemäß § 63 Abs. 1 ASchG zu erteilen, wenn
+§ 14. (1) Auf Antrag des Betreibers/der Betreiberin der Ausbildungseinrichtung hat der Bundesminister für Wirtschaft und Arbeit die Ermächtigung zur Ausstellung von Zeugnissen gemäß § 63 Abs. 1 ASchG zu erteilen, wenn
 - 1. die vorgesehene Ausbildung §§ 5 bis 8 sowie dem Anhang entspricht,
 - 2. die notwendigen Voraussetzungen gemäß §§ 9f vorliegen und
 - 3. die vorgesehenen Prüfungen und Zeugnisse §§ 10 und 11, bei einer als öffentlich-rechtlichen Körperschaft eingerichteten Ausbildungseinrichtung weiters § 12 Abs. 1 bis 4, entsprechen.
