@@ -1193,6 +1193,11 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (3) Die Landesregierung besteht aus dem Landeshauptmann, der erforderlichen Zahl von Stellvertretern und weiteren Mitgliedern.
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
+## Art. 101a
+<!-- {"label":"Art. 101a","id":"NOR40139714","since":"2012-07-01"} -->
+
+Artikel 101a. Die Kundmachung der im Landesgesetzblatt zu verlautbarenden Rechtsvorschriften kann im Rahmen des Rechtsinformationssystems des Bundes erfolgen.
+
 ## Art. 102
 <!-- {"label":"Art. 102","id":"NOR40139682","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
