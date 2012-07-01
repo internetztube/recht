@@ -564,21 +564,19 @@ RDG.
 § 32. Wer Heimarbeit vergibt, hat in den Ausgabe-, Ablieferungs- oder Auszahlungsräumen einen Abdruck dieses Bundesgesetzes an geeigneter, für die Heimarbeiterin leicht zugänglicher Stelle zur Einsichtnahme aufzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40052580","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 35","id":"NOR40137998","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Abschnitt 11**
 **Gemeinsame Vorschriften und Schlußbestimmungen**
 **Behördenzuständigkeit und Verfahrensvorschriften**
-§ 35. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den Betrieben, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, unterliegen, vom Verkehrs-Arbeitsinspektorat, in den anderen vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden wahrzunehmen.
+§ 35. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden wahrzunehmen.
 (2) Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu befristen. Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu widerrufen oder abzuändern, wenn die Voraussetzungen nicht mehr vorliegen. Über Berufungen gegen Bescheide der Arbeitsinspektion entscheidet der Bundesminister für Arbeit und Soziales, Berufungen gegen Bescheide gemäß § 4 Abs. 2 Z 9, Abs. 4 und 5, § 5 Abs. 4 und § 9 Abs. 3 kommt keine aufschiebende Wirkung zu.
 (3) Zeugnisse gemäß § 3 Abs. 3, Bestätigungen gemäß den §§ 4a Abs. 1, 15f Abs. 3, 15j Abs. 8 sowie Amtshandlungen gemäß § 3 Abs. 3 und § 31 Abs. 2 letzter Satz sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40022385","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 36","id":"NOR40137999","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
-§ 36. Zuständige Verwaltungsbehörde im Sinne des § 5 Abs. 4 und § 9 Abs. 3 und 4 ist
-- 1. für die dem Arbeitsinspektionsgesetz 1993 unterliegenden Betriebe und für Privathaushalte die Bezirksverwaltungsbehörde;
-- 2. für Betriebe, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, die gemäß § 22 des genannten Bundesgesetzes zuständige Behörde.
+§ 36. Zuständige Verwaltungsbehörde im Sinne des § 5 Abs. 4 und § 9 Abs. 3 und 4 ist für die dem Arbeitsinspektionsgesetz 1993 unterliegenden Betriebe und für Privathaushalte die Bezirksverwaltungsbehörde.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40052581","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
@@ -622,21 +620,18 @@ RDG.
 (4) Vor dem 1. Jänner 2002 bescheidmäßig festgelegte Teilzeitbeschäftigungen nach den Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 bleiben aufrecht, soweit nicht auf Antrag der Beamtin durch Bescheid eine Abänderung verfügt wird.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40022387","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 39","id":"NOR40138000","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Inkrafttreten und Vollziehung**
 § 39. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. für Dienstverhältnisse zum Bund der Bundeskanzler, soweit jedoch der Wirkungsbereich der Arbeitsinspektion betroffen ist, im Einvernehmen mit dem Bundesminister für soziale Verwaltung; in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, soweit jedoch der Wirkungsbereich der Arbeitsinspektion betroffen ist, im Einvernehmen mit dem Bundesminister für soziale Verwaltung; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen;
-- 2. für Dienstverhältnisse zu den Ländern, Gemeinden und Gemeindeverbänden, soweit es sich um Bedienstete handelt, die in Betrieben tätig sind, der Bundesminister für soziale Verwaltung; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen;
+- 1. für Dienstverhältnisse zum Bund der Bundeskanzler, soweit jedoch der Wirkungsbereich der Arbeitsinspektion betroffen ist, im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz; in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, soweit jedoch der Wirkungsbereich der Arbeitsinspektion betroffen ist, im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen;
+- 2. für Dienstverhältnisse zu den Ländern, Gemeinden und Gemeindeverbänden, soweit es sich um Bedienstete handelt, die in Betrieben tätig sind, der Bundesminister für Arbeit, Soziales und Konsumentenschutz; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen;
 - 3. für Dienstverhältnisse der Lehrer und Erzieher für die in Art. 14a Abs. 2 lit. a bis d B-VG genannten Einrichtungen der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen;
-- 4. für sonstige Dienstverhältnisse:
-  - a) soweit es sich um Arbeitnehmer in Betrieben, die in den Wirkungsbereich der Arbeitsinspektion fallen, handelt, der Bundesminister für soziale Verwaltung;
-  - b) soweit es sich um Arbeitnehmer in Betrieben handelt, die in den Wirkungsbereich der Verkehrs-Arbeitsinspektion fallen, der Bundesminister für Verkehr im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
-  - c) im übrigen der Bundesminister für soziale Verwaltung.
+- 4. für sonstige Dienstverhältnisse der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 (2) Für Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG) sowie der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14a Abs. 3 B-VG), obliegt die Vollziehung dieses Bundesgesetzes, soweit nicht die Erlassung von Durchführungsverordnungen dem Bund vorbehalten ist, den Ländern.
 (3) Verordnungen auf Grund dieses Bundesgesetzes sind für die Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG) vom Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundeskanzler, für die Dienstverhältnisse der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14a Abs. 3 B-VG), vom Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler zu erlassen; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
 (4) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte ist der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundeskanzler betraut. Mit der Wahrnehmung der dem Bund gemäß Art. 14a Abs. 6 B-VG zustehenden Rechte ist für die im Art. 14a Abs. 3 lit. b B-VG genannten Personen der Bundesminister für Land- und Forstwirtschaft betraut.
-(5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
+(5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40138001","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
