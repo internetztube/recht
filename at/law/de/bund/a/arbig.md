@@ -13,14 +13,14 @@ language_status: "official"
 # Arbeitsinspektionsgesetz 1993
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12116982","since":"1999-01-20","amended_by":"BGBl. I Nr. 38/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40137970","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Geltungsbereich**
 § 1. (1) Der Wirkungsbereich der Arbeitsinspektion erstreckt sich auf Betriebsstätten und Arbeitsstellen aller Art.
 (2) Vom Wirkungsbereich der Arbeitsinspektion sind ausgenommen:
 - 1. die der Aufsicht der Land- und Forstwirtschaftsinspektionen unterstehenden Betriebsstätten und Arbeitsstellen,
 (Anm.: Z 2 aufgehoben durch BGBl. I Nr. 38/1999)
-- 3. die der Aufsicht der Verkehrs-Arbeitsinspektion unterstehenden Betriebsstätten und Arbeitsstellen,
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 35/2012)
 - 4. die öffentlichen Unterrichts- und Erziehungsanstalten,
 - 5. die Kultusanstalten der gesetzlich anerkannten Kirchen und Religionsgesellschaften und
 - 6. die privaten Haushalte.
@@ -52,12 +52,12 @@ language_status: "official"
 (6) Die Arbeitsinspektion darf für andere als die in diesem Bundesgesetz genannten Aufgaben nicht in Anspruch genommen werden, soweit nicht in anderen gesetzlichen Vorschriften für die Arbeitsinspektion ausdrücklich anderes angeordnet wird. Die Arbeitsinspektion darf insbesondere für Zwecke der Finanzverwaltung nicht in Anspruch genommen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40026101","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40137971","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Betreten und Besichtigen von Betriebsstätten und Arbeitsstellen**
 § 4. (1) Die Organe der Arbeitsinspektion sind zur Durchführung ihrer Aufgaben berechtigt, Betriebsstätten und Arbeitsstellen sowie die von Arbeitgebern/Arbeitgeberinnen den Arbeitnehmern/Arbeitnehmerinnen zur Verfügung gestellten Wohnräume und Unterkünfte sowie Wohlfahrtseinrichtungen jederzeit zu betreten und zu besichtigen. Dies gilt auch dann, wenn im Zeitpunkt der Besichtigung in der Betriebsstätte oder auf der Arbeitsstelle keine Arbeitnehmer/innen beschäftigt werden.
-(2) Die Organe der Arbeitsinspektion sind berechtigt, zum Zweck des Erreichens der Betriebsstätten und Arbeitsstellen sowie sonstiger Einrichtungen nach Abs. 1 Privatstraßen zu befahren. Sofern es zur Durchführung ihrer Aufgaben, insbesondere zur Durchführung von Messungen und Untersuchungen erforderlich ist, sind die Arbeitsinspektionsorgane auch zum Befahren des Betriebsgeländes berechtigt. Zum Zweck der Beweissicherung sind Arbeitsinspektionsorgane insbesondere auch berechtigt, in Betriebsstätten und auf Arbeitsstellen Fotos anzufertigen.
-(3) Die Arbeitgeber/innen haben dafür zu sorgen, daß die in Abs. 1 angeführten Räumlichkeiten und Stellen sowie die Betriebseinrichtungen und Betriebsmittel den Arbeitsinspektionsorganen jederzeit zugänglich sind. Soweit dies für eine wirksame Überwachung erforderlich ist, sind auf Verlangen des Arbeitsinspektionsorgans Betriebseinrichtungen und Betriebsmittel in Betrieb zu setzen. Dies gilt nicht, wenn eine für die Inbetriebnahme erforderliche fachkundige Person nicht anwesend ist oder eine Inbetriebnahme aus betrieblichen oder wirtschaftlichen Gründen nicht zumutbar ist.
+(2) Die Organe der Arbeitsinspektion sind berechtigt, zum Zweck des Erreichens der Betriebsstätten und Arbeitsstellen sowie sonstiger Einrichtungen nach Abs. 1 Privatstraßen und Treppelwege zu befahren. Sofern es zur Durchführung ihrer Aufgaben, insbesondere zur Durchführung von Messungen und Untersuchungen erforderlich ist, sind die Arbeitsinspektionsorgane auch zum Befahren des Betriebsgeländes, insbesondere auch von Flughäfen, berechtigt. Zum Zweck der Beweissicherung sind Arbeitsinspektionsorgane insbesondere auch berechtigt, in Betriebsstätten und auf Arbeitsstellen sowie auf dem Betriebsgelände Filmaufnahmen und Fotos anzufertigen.
+(3) Die Arbeitgeber/innen haben dafür zu sorgen, daß die in Abs. 1 angeführten Räumlichkeiten und Stellen sowie die Betriebseinrichtungen und Betriebsmittel den Arbeitsinspektionsorganen jederzeit zugänglich sind. Soweit dies für eine wirksame Überwachung erforderlich ist, sind auf Verlangen des Arbeitsinspektionsorgans Betriebseinrichtungen und Betriebsmittel in Betrieb zu setzen. Dies gilt nicht, wenn eine für die Inbetriebnahme erforderliche fachkundige Person nicht anwesend ist oder eine Inbetriebnahme aus betrieblichen oder wirtschaftlichen Gründen nicht zumutbar ist. In Ausübung des Aufsichtsrechts haben die Arbeitsinspektionsorgane Anspruch auf freie Fahrt auf Eisenbahn-, Straßenbahn-, Kraftfahr- und Schifffahrtslinien.
 (4) Die Organe der Arbeitsinspektion sind bei Verdacht auf Vorliegen einer unmittelbar drohenden Gefahr für Leben oder Gesundheit von Arbeitnehmern/Arbeitnehmerinnen zur Durchführung ihrer Aufgaben berechtigt, sich zu den in Abs. 1 angeführten Räumlichkeiten und Stellen unter Wahrung der Verhältnismäßigkeit der eingesetzten Mittel Zutritt zu verschaffen, wenn dieser nicht freiwillig gewährt wird. Zur Beseitigung eines ihnen entgegengestellten Widerstandes können die Arbeitsinspektionsorgane die Unterstützung der Organe des öffentlichen Sicherheitsdienstes unmittelbar in Anspruch nehmen.
 (5) Die Arbeitgeber/innen haben dafür zu sorgen, daß bei ihrer Abwesenheit von der Betriebsstätte oder von der Arbeitsstelle eine dort anwesende Person den Arbeitsinspektionsorganen die Besichtigung ermöglicht, sie auf deren Verlangen begleitet, die erforderlichen Auskünfte (§ 7) erteilt sowie Einsicht in Unterlagen (§ 8) gewährt.
 (6) Die Arbeitsinspektionsorgane haben nach ihrem Eintreffen in der Betriebsstätte oder auf der Arbeitsstelle zu verlangen, daß der Arbeitgeber/die Arbeitgeberin oder die nach Abs. 5 beauftragte Person von ihrer Anwesenheit verständigt wird. Dies hat jedoch zu unterbleiben, wenn dadurch nach Ansicht des Arbeitsinspektionsorgans die Wirksamkeit der Amtshandlung beeinträchtigt werden könnte. Auf Verlangen hat sich das Arbeitsinspektionsorgan mit Dienstausweis der Arbeitsinspektion auszuweisen, der vom zuständigen Bundesminister auszustellen ist.
@@ -96,12 +96,14 @@ language_status: "official"
 (5) Arbeitgeber/innen, Arbeitnehmer/innen und die gemäß § 4 Abs. 5 und 7 beauftragten Personen sind verpflichtet, den Arbeitsinspektionsorganen die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen. Die Aussage darf aus den in § 49 Abs. 1 und 2 AVG genannten Gründen verweigert werden, wobei aber der Weigerungsgrund wegen Gefahr eines Vermögensnachteiles sowie eines Betriebs- oder Geschäftsgeheimnisses nicht gilt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12106830","since":"1993-04-01"} -->
+<!-- {"label":"§ 8","id":"NOR40137972","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Unterlagen**
-§ 8. (1) Arbeitgeber/innen und die gemäß § 4 Abs. 5 und 7 beauftragten Personen sind verpflichtet, den Arbeitsinspektionsorganen auf Verlangen alle Unterlagen zur Einsicht vorzulegen, die mit dem Arbeitnehmerschutz im Zusammenhang stehen. Dies gilt insbesondere für Unterlagen über die Betriebsräumlichkeiten, Betriebseinrichtungen, sonstigen mechanischen Einrichtungen, Betriebsmittel, Arbeitsvorgänge, Arbeitsverfahren und Arbeitsstoffe samt den dazugehörigen Plänen, Zeichnungen, Beschreibungen und Betriebsvorschriften. Dies gilt auch für Kollektivverträge, Betriebsvereinbarungen, Arbeitsverträge, Lehrverträge, Lohn-, Gehalts- und Urlaubslisten sowie insbesondere auch für alle Verzeichnisse, Vormerke oder Aufstellungen, die auf Grund von Arbeitnehmerschutzvorschriften oder von Regelungen für die Heimarbeit zu führen sind.
+§ 8. (1) Arbeitgeber/innen und die gemäß § 4 Abs. 5 und 7 beauftragten Personen sind verpflichtet, den Arbeitsinspektionsorganen auf Verlangen alle Unterlagen zur Einsicht vorzulegen, die mit dem Arbeitnehmerschutz im Zusammenhang stehen. Dies gilt insbesondere für Unterlagen über die Betriebsräumlichkeiten, Betriebseinrichtungen, sonstigen mechanischen Einrichtungen, Betriebsmittel, beigestellten Wohnräume oder Unterkünfte, Arbeitsvorgänge, Arbeitsverfahren und Arbeitsstoffe samt den dazugehörigen Plänen, Zeichnungen, Beschreibungen und Betriebsvorschriften. Dies gilt auch für Kollektivverträge, Betriebsvereinbarungen, Arbeitsverträge, Lehrverträge, Lohn-, Gehalts- und Urlaubslisten sowie insbesondere auch für alle Verzeichnisse, Vormerke oder Aufstellungen, die auf Grund von Arbeitnehmerschutzvorschriften oder von Regelungen für die Heimarbeit zu führen sind.
 (2) Die Arbeitsinspektionsorgane sind befugt, Ablichtungen, Abschriften oder Auszüge von Unterlagen gemäß Abs. 1 anzufertigen.
 (3) Arbeitgeber/innen haben dem Arbeitsinspektorat auf Verlangen die in Abs. 1 genannten Unterlagen oder Ablichtungen, Abschriften sowie Auszüge dieser Unterlagen zu übermitteln. Für die Ablichtung und Übermittlung gebührt kein Ersatz der Aufwendungen.
+(4) Die Reeder/innen von Seeschiffen, auf die dieses Bundesgesetz Anwendung findet, sind verpflichtet, alle Arbeitsunfälle auf diesen Schiffen unverzüglich dem Zentral-Arbeitsinspektorat zu melden.
+(5) Sofern keine Meldeverpflichtung von Arbeitsunfällen gemäß § 363 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung besteht, sind Arbeitgeber/innen verpflichtet, Arbeitsunfälle ihrer Arbeitnehmer/innen, durch die ein/e Arbeitnehmer/in mehr als drei Tage völlig oder teilweise arbeitsunfähig geworden ist, dem Arbeitsinspektorat mit einem von diesem aufzulegenden Vordruck zu melden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40122540","since":"2010-11-01","amended_by":"BGBl. I Nr. 93/2010"} -->
@@ -116,12 +118,12 @@ language_status: "official"
 (5) Wenn die Übertretung von einem Organ einer Gebietskörperschaft oder eines Gemeindeverbandes begangen wurde, hat das Arbeitsinspektorat anstelle einer Anzeige gemäß Abs. 2 und 3 bei Organen des Bundes oder eines Landes Anzeige an das oberste Organ, dem das der Übertretung verdächtige Organ untersteht (Artikel 20 Abs. 1 erster Satz B-VG), in allen anderen Fällen Aufsichtsbeschwerde an die Aufsichtsbehörde zu erstatten. Die obersten Organe und die Aufsichtsbehörden haben das Arbeitsinspektorat ohne Verzug über das Veranlaßte in Kenntnis zu setzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40026105","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40137973","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Anträge und Verfügungen**
 § 10. (1) Ist das Arbeitsinspektorat der Ansicht, daß in einer Betriebsstätte oder auf einer Arbeitsstelle Vorkehrungen zum Schutz des Lebens, der Gesundheit und der Sittlichkeit der Arbeitnehmer/innen zu treffen sind, so hat es im Rahmen der Arbeitnehmerschutzvorschriften bei der zuständigen Behörde die Vorschreibung der erforderlichen Maßnahmen zu beantragen. Eine Ablichtung des Antrages ist dem Arbeitgeber/der Arbeitgeberin und den Organen der Arbeitnehmerschaft zur Kenntnis zu übersenden.
 (2) Die zuständige Behörde hat über Anträge des Arbeitsinspektorates gemäß Abs. 1 ohne Verzug, längstens jedoch binnen zwei Wochen, das Ermittlungsverfahren einzuleiten und dieses beschleunigt abzuschließen.
-(3) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Arbeitnehmern/Arbeitnehmerinnen hat das Arbeitsinspektorat mit Bescheid die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen zu untersagen oder die gänzliche oder teilweise Schließung der Betriebsstätte oder der Arbeitsstelle, die Stillegung von Maschinen oder sonstige die Betriebsstätte oder die Arbeitsstelle betreffende Sicherheitsmaßnahmen zu verfügen. Wird der Bescheid mündlich erlassen, so hat das Arbeitsinspektorat ohne Verzug eine schriftliche Ausfertigung dem Arbeitgeber/der Arbeitgeberin zuzustellen sowie den Organen der Arbeitnehmerschaft zur Kenntnis zu übersenden.
+(3) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Arbeitnehmern/Arbeitnehmerinnen hat das Arbeitsinspektorat mit Bescheid die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen zu untersagen oder die gänzliche oder teilweise Schließung der Betriebsstätte oder der Arbeitsstelle, die Stillegung von Maschinen sowie Verkehrsmitteln oder sonstige die Betriebsstätte oder die Arbeitsstelle betreffende Sicherheitsmaßnahmen zu verfügen. Wird der Bescheid mündlich erlassen, so hat das Arbeitsinspektorat ohne Verzug eine schriftliche Ausfertigung dem Arbeitgeber/der Arbeitgeberin zuzustellen sowie den Organen der Arbeitnehmerschaft zur Kenntnis zu übersenden.
 (4) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Arbeitnehmern/Arbeitnehmerinnen hat das Arbeitsinspektionsorgan erforderlichenfalls auch vor Erlassung eines Bescheides zur Gefahrenabwehr Sofortmaßnahmen an Ort und Stelle zu verfügen und deren Durchführung zu veranlassen. Zur Beseitigung eines ihm entgegengestellten Widerstandes kann das Arbeitsinspektionsorgan die Unterstützung der Organe des öffentlichen Sicherheitsdienstes unmittelbar in Anspruch nehmen. Der Arbeitgeber/die Arbeitgeberin ist vom Arbeitsinspektionsorgan nach Möglichkeit vor, jedenfalls aber unverzüglich nach Durchführung der verfügten Maßnahme zu verständigen.
 (5) Über Maßnahmen nach Abs. 4 ist binnen zwei Wochen ein schriftlicher Bescheid zu erlassen, widrigenfalls die getroffene Maßnahme als aufgehoben gilt. Eine Ausfertigung des Bescheides ist dem Arbeitgeber/der Arbeitgeberin zuzustellen sowie den Organen der Arbeitnehmerschaft und der Bezirksverwaltungsbehörde zur Kenntnis zu übersenden.
 (6) Liegen die Voraussetzungen für die gemäß Abs. 3 und 5 getroffenen Maßnahmen nicht mehr vor, so hat die Bezirksverwaltungsbehörde auf Antrag des Arbeitgebers/der Arbeitgeberin den Bescheid aufzuheben.
@@ -152,6 +154,14 @@ language_status: "official"
 
 **Beschwerde an den Verwaltungsgerichtshof**
 § 13. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist bei Verfahren gemäß §§ 11 und 12 berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, sowie gegen Entscheidungen der unabhängigen Verwaltungssenate Beschwerde an den Verwaltungsgerichtshof zu erheben.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40137977","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Verfahrensrechtliche Sonderbestimmungen**
+§ 13a. (1) Bestehen aufgrund gesetzlicher Bestimmungen oder geltender Dienstvorschriften für die Untersuchung von Unfällen in bestimmten Bereichen, zB der Luftfahrt oder bei Eisenbahnen, besondere Einrichtungen oder Kommissionen, so ist, sofern von diesen Unfällen Arbeitnehmer/innen betroffen sind, dem zuständigen Arbeitsinspektorat Einsicht in alle diesbezüglichen Unterlagen zu gewähren, sofern es nicht unmittelbar an den Ermittlungen oder Untersuchungen teilnimmt.
+(2) Schifffahrtsunternehmen mit Sitz im Ausland, deren Fahrzeuge auf österreichischen Wasserstraßen verkehren, kann im Wege des Schiffführers/der Schiffführerin eines Fahrzeuges des Unternehmens wirksam zugestellt werden.
+(3) Eisenbahnunternehmen mit Sitz im Ausland, deren Fahrzeuge auf dem österreichischen Schienennetz verkehren, kann im Wege des Triebfahrzeugführers/der Triebfahrzeugführerin oder des Personals eines Fahrzeuges des Unternehmens wirksam zugestellt werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12106836","since":"1993-04-01"} -->
@@ -218,13 +228,13 @@ language_status: "official"
 (2) Die Arbeitsinspektorate können vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz zur Erstattung von Gutachten und Vorschlägen in Angelegenheiten des Arbeitnehmerschutzes herangezogen werden. Solche Gutachten und Vorschläge können die Arbeitsinspektorate auch ohne besondere Aufforderung erstatten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40130059","since":"2012-04-01","amended_by":"BGBl. I Nr. 51/2011"} -->
+<!-- {"label":"§ 20","id":"NOR40137974","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Rechtshilfe**
 § 20. (1) Alle Behörden und öffentlich-rechtlichen Körperschaften, insbesondere die gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer, haben im Rahmen ihres Wirkungsbereiches die Arbeitsinspektion bei der Erfüllung ihrer Aufgaben zu unterstützen.
-(2) Die Gewerbebehörden haben das zuständige Arbeitsinspektorat von der Neuerrichtung von Betriebsanlagen sowie von Änderungen in Betriebsanlagen zu verständigen. Alle Behörden haben dem zuständigen Arbeitsinspektorat die ihnen zur Kenntnis gelangte Errichtung von sonstigen Betriebsstätten und von Änderungen in solchen Betriebsstätten mitzuteilen.
+(2) Die Gewerbebehörden und die sonst zuständigen Genehmigungsbehörden haben das zuständige Arbeitsinspektorat von der Neuerrichtung von Betriebsanlagen sowie von Änderungen in Betriebsanlagen zu verständigen. Alle Behörden haben dem zuständigen Arbeitsinspektorat die ihnen zur Kenntnis gelangte Errichtung von sonstigen Betriebsstätten und von Änderungen in solchen Betriebsstätten mitzuteilen.
 (3) Die Sicherheitsbehörden haben jeden ihnen zur Kenntnis gelangten Arbeitsunfall in Betriebsstätten oder auf Arbeitsstellen, bei dem ein Arbeitnehmer/eine Arbeitnehmerin getötet oder erheblich verletzt worden ist, dem zuständigen Arbeitsinspektorat ohne Verzug zu melden.
-(4) Die Arbeitsinspektorate sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, dass eine Übertretung von Vorschriften des Arbeits- oder Sozialversicherungsrechts, des Gewerbe-, Mineralrohstoff-, Elektrotechnik- oder Kesselrechts, des Gesundheits- oder Umweltschutzrechts oder des Schieß- und Sprengmittelrechts vorliegt. Bei begründetem Verdacht, dass in der Betriebsstätte bereitgestelltes Trinkwasser oder an die Arbeitnehmer/innen verabreichte Lebensmittel die Gesundheit gefährden, hat das Arbeitsinspektorat Anzeige an die zuständige Behörde zu erstatten.
+(4) Die Arbeitsinspektorate sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, dass eine Übertretung von Vorschriften des Arbeits- oder Sozialversicherungsrechts, des Gewerbe-, Mineralrohstoff-, Elektrotechnik- oder Kesselrechts, des Gesundheits- oder Umweltschutzrechts, des Verkehrsrechts oder des Schieß- und Sprengmittelrechts vorliegt. Bei begründetem Verdacht, dass in der Betriebsstätte bereitgestelltes Trinkwasser oder an die Arbeitnehmer/innen verabreichte Lebensmittel die Gesundheit gefährden, hat das Arbeitsinspektorat Anzeige an die zuständige Behörde zu erstatten.
 (5) Die Arbeitsinspektorate sind berechtigt ihnen bekanntgewordene Daten über gefährliche Arbeitsstoffe, die im Hinblick auf den Schutz des Lebens und der Gesundheit von Menschen von Bedeutung sind, dem für Angelegenheiten des Verkehrs mit den betreffenden gefährlichen Arbeitsstoffen zuständigen Bundesminister zur Kenntnis zu bringen.
 (6) Die Organe des öffentlichen Sicherheitsdienstes haben den Arbeitsinspektionsorganen über deren Ersuchen zur Sicherung der Ausübung ihrer Aufgaben und Befugnisse gemäß §§ 4 Abs. 4, 5 Abs. 1 und 10 Abs. 4 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (7) Die Arbeitsinspektorate sind im Rahmen der Erfüllung der ihnen gesetzlich übertragenen Aufgaben berechtigt, auf automationsunterstütztem Weg Einsicht in die vom Bundesministerium für Finanzen hinsichtlich der Kontrolle illegaler Arbeitnehmerbeschäftigung (KIAB) geführte Datenbank zu nehmen, wobei die Befugnis zur Einsichtnahme folgende Daten über die Entsendung von Arbeitnehmer/innen umfasst:
@@ -234,6 +244,7 @@ language_status: "official"
   - d. Daten der beauftragten Person (weisungsberechtigt gegenüber dem/der entsandten Arbeitnehmer/in).
 (8) Die Arbeitsinspektion ist berechtigt, zur Erstellung von Webanwendungen für elektronische Meldungen im Sinn des § 97 Abs. 8 des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994 in der geltenden Fassung, und elektronische Vorankündigungen im Sinn des § 6 Abs. 2 letzter Satz des Bauarbeitenkoordinationsgesetzes – BauKG, BGBl. I Nr. 37/1999 in der geltenden Fassung, die Bauarbeiter-Urlaubs- und Abfertigungskasse (§ 14 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972 in der geltenden Fassung) in Anspruch zu nehmen. Die Arbeitsinspektion ist auch berechtigt, die Bauarbeiter-Urlaubs- und Abfertigungskasse zum Betreiben dieser Webanwendungen sowie zur Verarbeitung der Daten aus diesen Meldungen und Vorankündigungen in Anspruch zu nehmen.
 (9) Die Arbeitsinspektorate haben nach Maßgabe der innerstaatlichen Vorschriften mit Behörden anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes, die für die Kontrolle der Einhaltung arbeitnehmerschutzrechtlicher Vorschriften zuständig sind oder Auskünfte geben können, ob ein/e Arbeitgeber/in die Arbeitnehmerschutzvorschriften einhält, zusammenzuarbeiten und sind berechtigt, Auskünfte bei begründeten Anfragen von Behörden anderer Mitgliedstaaten zu geben. Die Gewährung von Amtshilfe an diese Behörden erfolgt unentgeltlich. Die Arbeitsinspektorate sind berechtigt, die zuständigen Arbeitsaufsichtsbehörden anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes zu verständigen, wenn Arbeitgeber/innen mit Sitz in diesen Mitgliedstaaten die Arbeitnehmerschutzvorschriften in Österreich nicht einhalten.
+(10) Die Arbeitsinspektorate sind berechtigt, in Fällen, in denen Arbeitgeber/innen, die der Aufsicht der Arbeitsinspektion unterliegen, Förderungen aus Bundesmitteln gewährt werden sollen, den die Förderungsmittel vergebenden Stellen auf deren Verlangen Auskunft über festgestellte grobe Verstöße gegen Arbeitnehmerschutzvorschriften zu geben.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40115086","since":"2010-01-01","amended_by":"BGBl. I Nr. 150/2009"} -->
@@ -303,7 +314,7 @@ language_status: "official"
 (7) § 1 Abs. 2, § 4 Abs. 2 und 3, § 8 Abs. 1, 4 und 5, § 10 Abs. 3, § 13a samt Überschrift, § 20 Abs. 2, 4 und 10 und § 26 Abs. 7 und 8 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit 1. Juli 2012 in Kraft. Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, können bereits vor diesem Zeitpunkt erlassen werden, treten jedoch frühestens mit diesem Zeitpunkt in Kraft.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12106848","since":"1993-04-01"} -->
+<!-- {"label":"§ 26","id":"NOR40137976","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Übergangsbestimmungen**
 § 26. (1) Das Arbeitsinspektionsgesetz 1974, BGBl. Nr. 143, ist auf Sachverhalte, die sich nach Ablauf des 31. März 1993 ereignen, nicht mehr anzuwenden, soweit im folgenden nichts anderes bestimmt ist.
@@ -312,6 +323,8 @@ language_status: "official"
 (4) Eine vor dem 1. April 1993 erfolgte Bestellung von Arbeitnehmern/Arbeitnehmerinnen zu verantwortlichen Beauftragten gemäß § 9 Abs. 2 bis 4 VStG gilt unbeschadet der Mitteilung gemäß Abs. 3 nicht für Übertretungen, die nach diesem Zeitpunkt begangen werden, sofern es sich bei diesen Arbeitnehmern/Arbeitnehmerinnen nicht um leitende Angestellte gemäß § 23 Abs. 2 handelt.
 (5) Bestellungen von Arbeitsinspektoren/Arbeitsinspektorinnen für besondere Aufgaben gemäß § 13 ArbIG 1974 gelten als Bestellung gemäß § 17 dieses Bundesgesetzes.
 (6) Gemäß § 3 ArbIG 1974 ausgestellte Dienstausweise gelten als Dienstausweis gemäß § 4 dieses Bundesgesetzes.
+(7) Die Parteistellung des Verkehrs-Arbeitsinspektorates in Verwaltungsstrafverfahren und Verwaltungsverfahren, die im Zeitpunkt des Inkrafttretens des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, anhängig sind, ist ab 1. Juli 2012 von der Arbeitsinspektion wahrzunehmen. In den beim Verwaltungsgerichtshof mit Ablauf des 30. Juni 2012 gemäß § 16 VAIG 1994 anhängigen Verfahren tritt der Bundesminister für Arbeit, Soziales und Konsumentenschutz an die Stelle der Bundesministerin für Verkehr, Innovation und Technologie.
+(8) Hinsichtlich jener Betriebsstätten und Arbeitsstellen, die bis zum Ablauf des 30. Juni 2012 gemäß § 1 VAIG 1994 in den Wirkungsbereich des Verkehrs-Arbeitsinspektorates gefallen sind, obliegen abweichend von § 16 bis zur Neuregelung des Gegenstandes durch eine Verordnung nach § 14 Abs. 4 die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse dem Zentral-Arbeitsinspektorat.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40115089","since":"2009-12-31","amended_by":"BGBl. I Nr. 150/2009"} -->
