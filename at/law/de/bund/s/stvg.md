@@ -217,11 +217,11 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 § 11h. Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, und des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, jeweils in der geltenden Fassung, über die Entscheidungsdokumentation Justiz und die allgemeine Zugänglichkeit von Entscheidungen auch auf rechtskräftige Entscheidungen der Vollzugskammern, soweit sie von allgemeinem, über den Einzelfall hinausgehenden Interesse sind, sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40114278","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40135068","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
 **Vollzugsoberbehörde**
 § 12. (1) Vollzugsoberbehörde ist die Direktion für den Vollzug freiheitsentziehender Maßnahmen (Vollzugsdirektion); diese ist dem Bundesministerium für Justiz unmittelbar nachgeordnet.
-(2) Der Vollzugsdirektion obliegen die operative Durchführung des Straf- und Maßnahmenvollzuges nach den Bestimmungen dieses Bundesgesetzes einschließlich der Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen, die Planstellenbewirtschaftung und das operative Controlling. Die Vollzugsdirektion hat für den gesetzmäßigen Betrieb dieser Anstalten und, insbesondere auch durch Ziel- und Leistungsvereinbarungen mit den einzelnen Anstalten, für einen an den Vollzugszwecken und den Grundsätzen der Menschenwürde und Wiedereingliederung der Strafgefangenen und Untergebrachten orientierten, möglichst hohen Vollzugsstandard unter Bedachtnahme auf Sicherheit und Ordnung zu sorgen. Die Vollzugsdirektion führt nach Maßgabe dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und trifft die in den §§ 10 Abs. 1, 18 Abs. 8, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 84 Abs. 1, 84 Abs. 3, 101 Abs. 2 und 3, 121 Abs. 5, 134, 135 Abs. 2 sowie 161 vorgesehenen Verfügungen und Entscheidungen. Der Vollzugsdirektion ist die Bildungseinrichtung für den Straf- und Maßnahmenvollzug als eigene Organisationseinheit unterstellt.
+(2) Der Vollzugsdirektion obliegen die operative Durchführung des Straf- und Maßnahmenvollzuges nach den Bestimmungen dieses Bundesgesetzes einschließlich der Errichtung, Erhaltung und Erneuerung der Anstalten zum Vollzug von Freiheitsstrafen, die Planstellenbewirtschaftung und das operative Controlling. Die Vollzugsdirektion hat für den gesetzmäßigen Betrieb dieser Anstalten und, insbesondere auch durch Ziel- und Leistungsvereinbarungen mit den einzelnen Anstalten, für einen an den Vollzugszwecken und den Grundsätzen der Menschenwürde und Wiedereingliederung der Strafgefangenen und Untergebrachten orientierten, möglichst hohen Vollzugsstandard unter Bedachtnahme auf Sicherheit und Ordnung zu sorgen. Die Vollzugsdirektion führt nach Maßgabe dieses Bundesgesetzes die Aufsicht über den gesamten Vollzug und trifft die in den §§ 10 Abs. 1, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 84 Abs. 1, 84 Abs. 3, 101 Abs. 2 und 3, 121 Abs. 5, 134, 135 Abs. 2 sowie 161 vorgesehenen Verfügungen und Entscheidungen. Der Vollzugsdirektion ist die Bildungseinrichtung für den Straf- und Maßnahmenvollzug als eigene Organisationseinheit unterstellt.
 (3) Die personelle Ausstattung der Vollzugsdirektion hat auf die für ihre operativen Führungsaufgaben im Vollzug erforderlichen rechtlichen, exekutivdienstlichen, psychosozialen, betriebswirtschaftlichen und sonstigen Kenntnisse, Fähigkeiten und Eignungen sowie auf hinreichende Erfahrungen in der Vollzugspraxis Bedacht zu nehmen.
 (4) Auf die Ausschreibung der Funktion der Leitung der Vollzugsdirektion und der Stellvertretung der Leitung ist das Ausschreibungsgesetz 1989, BGBl. Nr. 85, anzuwenden, wobei eine Bestellung jeweils nach Einholung eines Gutachtens nach den Abschnitten II bis V von der Bundesministerin für Justiz für eine Funktionsperiode von fünf Jahren erfolgt. Dem Gutachten hat jeweils eine Ausschreibung zur allgemeinen Bewerbung durch das Bundesministerium für Justiz voranzugehen.
 (5) Auf Funktionen nach Abs. 4 sind die §§ 141 und 145d des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sowie § 68 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, ungeachtet der in den genannten Bestimmungen geforderten Mindestbewertungen anzuwenden.
@@ -229,11 +229,11 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (7) Die Kompetenz, fest- bzw. klarzustellen, welche Angelegenheiten der Fachaufsicht im Sinne des Abs. 2 von der Vollzugsdirektion wahrzunehmen sind, kommt der Bundesministerin für Justiz zu.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40106083","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40135069","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
 **Oberste Vollzugsbehörde**
 § 13. (1) Oberste Vollzugsbehörde ist das Bundesministerium für Justiz.
-(2) Dem Bundesministerium für Justiz obliegen die strategische Planung und Steuerung sowie die oberste Leitung des Straf- und Maßnahmenvollzuges, das strategische Controlling, die innere Revision, die Wahrnehmung internationaler Angelegenheiten, die Grundsätze der Öffentlichkeitsarbeit sowie alle sonst der Zentralstelle eines Ressorts vorbehaltenen Aufgaben. Schließlich trifft das Bundesministerium für Justiz die in den §§ 9 Abs. 5, 11b Abs. 1, 11c Abs. 3, 11d Abs. 2, 15a Abs. 2, 18 Abs. 3, 18 Abs. 9, 52 Abs. 2, 69 Abs. 1, 78 Abs. 1, 97, 121 Abs. 5 und 179a Abs. 3 vorgesehenen Verfügungen und Entscheidungen.
+(2) Dem Bundesministerium für Justiz obliegen die strategische Planung und Steuerung sowie die oberste Leitung des Straf- und Maßnahmenvollzuges, das strategische Controlling, die innere Revision, die Wahrnehmung internationaler Angelegenheiten, die Grundsätze der Öffentlichkeitsarbeit sowie alle sonst der Zentralstelle eines Ressorts vorbehaltenen Aufgaben. Schließlich trifft das Bundesministerium für Justiz die in den §§ 9 Abs. 5, 11b Abs. 1, 11c Abs. 3, 11d Abs. 2, 15a Abs. 2, 52 Abs. 2, 69 Abs. 1, 78 Abs. 1, 97, 121 Abs. 5 und 179a Abs. 3 vorgesehenen Verfügungen und Entscheidungen.
 (3) Das Bundesministerium für Justiz hat in Fragen des Strafvollzugswesens, zu deren Beantwortung es besonderer Sachkunde bedarf, einen Sachverständigen zu hören.
 
 ## § 13a
@@ -243,13 +243,13 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 § 13a. Die Justizwache ist als Wachkörper den Vollzugsbehörden beigegeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40078623","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40135070","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
 **Aufsicht über den Strafvollzug**
 § 14. (1) Die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Vorschriften und Anordnungen ist von den Leitern der Anstalten zum Vollzug innerhalb des Bereiches der ihnen unterstellten Einrichtungen und im ganzen Bundesgebiet durch die Vollzugsdirektion und das Bundesministerium für Justiz zu überwachen.
 (2) Die Vollzugsbehörden haben sich von dem gesamten Verwaltungs- und Vollzugsbetrieb in den von ihnen zu beaufsichtigenden Einrichtungen durch eigene Wahrnehmung Kenntnis zu verschaffen.
 (3) Über Missstände, die im eigenen Wirkungsbereich nicht abgestellt werden können, haben die Leiter der Justizanstalten der Vollzugsdirektion und diese dem Bundesministerium für Justiz zu berichten.
-(4) Inwieweit die Vollzugskommissionen an der Aufsicht über den Vollzug mitzuwirken haben, ist in § 18 bestimmt.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 1/2012)
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40078624","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
@@ -328,19 +328,10 @@ hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberla
 (5) Die Beschwerde gegen die Bewilligung einer der im § 16 Abs. 2 Z 1 bis 3a, 6, 9, 10 und 12 bezeichneten Maßnahmen hat aufschiebende Wirkung, es sei denn, sie richte sich gegen die Nichteinrechnung einer Zeit in die Strafzeit und wäre offenbar aussichtslos.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40078626","since":"2007-01-01","amended_by":"BGBl. I Nr. 102/2006"} -->
+<!-- {"label":"§ 18","id":"NOR40268792","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
 **Vierter Unterabschnitt**
-**Vollzugskommission**
-§ 18. (1) Am Sitz jedes in Strafsachen tätigen Landesgerichtes einer Landeshauptstadt, im Land Vorarlberg am Sitz des Landesgerichtes Feldkirch, ist eine Kommission zu bestellen, die sich von der genauen Beobachtung der Vorschriften über den Strafvollzug, insbesondere über die Behandlung der Strafgefangenen, zu überzeugen hat. Im Land Niederösterreich wird diese Aufgabe von zwei Kommissionen wahrgenommen, die ihren Sitz in Sankt Pölten haben und von denen eine für die in den Sprengeln der Landesgerichte Sankt Pölten und Wiener Neustadt und die andere für die in den Sprengeln der Landesgerichte Krems und Korneuburg gelegenen Anstalten zum Vollzug von Freiheitsstrafen zu bestellen ist.
-(2) Die Kommission besteht aus sieben Vertrauenspersonen, die aus ihrer Mitte für jedes Jahr ihrer Tätigkeit einen Vorsitzenden und einen Stellvertreter des Vorsitzenden zu wählen haben.
-(3) Zur Vertrauensperson darf nur bestellt werden, wer fähig ist, das Amt eines Geschwornen oder Schöffen auszuüben. Vier Vertrauenspersonen, von denen mindestens zwei nicht im öffentlichen Dienst stehen dürfen und mindestens eine eine Frau sein muß, hat das Bundesministerium für Justiz auf Vorschlag des Landeshauptmannes des Bundeslandes, in dem die Kommission ihren Sitz hat, und je eine auf Vorschlag der Bundesministerien für Handel, Gewerbe und Industrie und für soziale Verwaltung zu bestellen; eine Vertrauensperson ist aus dem Verwaltungsbereich des Bundesministeriums für Justiz zu bestellen. Bei der Bestellung der Vertrauenspersonen ist besonders auf Personen Bedacht zu nehmen, die Verständnis für den Vollzug der Freiheitsstrafen erwarten lassen. Die Bestellung erstreckt sich jeweils auf fünf Jahre.
-(4) Die Kommission kann nur in Anwesenheit des Vorsitzenden und von mindestens drei weiteren Mitgliedern tätig werden.
-(5) Die Kommission hat einmal in jedem Jahr die in dem Bundesland, in dem die Kommission ihren Sitz hat, gelegenen Anstalten zum Vollzug von Freiheitsstrafen unangemeldet zu besuchen. Es steht den Kommissionen frei, darüber hinaus weitere Besuche durchzuführen. Die Anstalten haben der Kommission auf Verlangen die erforderlichen Auskünfte über die Strafgefangenen zu erteilen und Einsicht in die Vollzugsunterlagen zu gewähren.
-(6) Die Kommission hat dem Bundesministerium für Justiz und der Vollzugsdirektion alljährlich innerhalb des ersten Vierteljahres über ihre Tätigkeit im Vorjahr schriftlich zu berichten und, wenn sie es für nötig hält, Anregungen zu geben.
-(7) Bei Wahrnehmung ihrer Aufgaben stehen die Vertrauenspersonen Beamten im Sinn des § 74 Z. 4 des Strafgesetzbuches gleich. Sie sind, außer wenn sie eine amtliche Mitteilung zu machen haben, jedermann gegenüber zur Verschwiegenheit über die in Ausübung ihrer Tätigkeit gemachten, im Interesse eines Beteiligten geheimzuhaltenden Wahrnehmungen verpflichtet. Die Verletzung dieser Pflicht ist nach § 301 des Strafgesetzbuches zu bestrafen.
-(8) Die Vertrauenspersonen sind ehrenamtlich tätig. Für die Vergütung ihrer Reisekosten gelten die Bestimmungen der Reisegebührenvorschrift für Bundesbedienstete sinngemäß mit der Maßgabe, daß ihnen die Reisezulage in der Gebührenstufe 3 gebührt. Die Entscheidung über den Anspruch steht der Vollzugsdirektion zu.
-(9) Vertrauenspersonen, die ihr Amt mißbrauchen, sind vom Bundesministerium für Justiz zu entheben.
+(Anm.: § 18 aufgehoben durch BGBl. I Nr. 1/2012)
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12028179","since":"1970-01-01"} -->
