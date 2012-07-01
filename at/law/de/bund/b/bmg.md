@@ -529,7 +529,7 @@ Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für europ�
 Angelegenheiten der Entwicklungszusammenarbeit sowie Koordination der internationalen Entwicklungspolitik. Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.
 
 ## Anl. 2C
-<!-- {"label":"Anl. 2C","id":"NOR40103939","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2C","id":"NOR40137558","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **C. Bundesministerium für Arbeit, Soziales und Konsumentenschutz**
 - 1. Angelegenheiten des Arbeitsrechts, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Justiz fallen.
@@ -543,7 +543,7 @@ hingegen nicht arbeitsvertragsrechtliche Regelungen, bei denen andere Gegenstän
 Dazu gehören insbesondere auch:
 Arbeitsmedizinische Angelegenheiten des Arbeitnehmerschutzes;
 Angelegenheiten des Lehrlingsschutzes und des Heimarbeitsschutzes;
-Arbeitsinspektorate mit Ausnahme des Verkehrs-Arbeitsinspektorates.
+Arbeitsinspektorate.
   - c) Arbeits- und Betriebsverfassungsrecht.
 Dazu gehören insbesondere auch:
 Gesetzliche Interessenvertretungen der Arbeitnehmer;
@@ -812,7 +812,7 @@ Dazu gehören insbesondere auch Angelegenheiten der Ersatzvornahme bei Abfällen
 - 8. Angelegenheiten der schulischen, kulturellen und kirchlichen Stiftungen und Fonds.
 
 ## Anl. 2K
-<!-- {"label":"Anl. 2K","id":"NOR40103952","since":"2009-02-01","amended_by":"BGBl. I Nr. 3/2009"} -->
+<!-- {"label":"Anl. 2K","id":"NOR40137559","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Anlage zu § 2**
 **K. Bundesministerium für Verkehr, Innovation und Technologie**
@@ -836,8 +836,7 @@ Die Verwaltung der Anteilsrechte des Bundes an der Autobahnen- und Schnellstraß
 - 7. Angelegenheiten des gewerblichen Personen- und Güterverkehrs einschließlich der gewerblichen Beförderung von Gütern in Rohrleitungen mit Ausnahme der Wasserleitungsangelegenheiten.
 - 8. Angelegenheiten der Beförderung von Personen und Gütern im Werksverkehr.
 - 9. Angelegenheiten der Österreichischen Bundesbahnen einschließlich der Errichtung und Verwaltung von Bauten und Liegenschaften des Bundes, die Zwecken der Österreichischen Bundesbahnen gewidmet sind; Angelegenheiten der Verwaltung der Anteilsrechte des Bundes an sonstigen Eisenbahnunternehmungen und an der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH; Angelegenheiten von Gesellschaften, die für Belange der Schieneninfrastruktur bestehen, solange der Bund Gesellschafter ist.
-- 10. Angelegenheiten des Arbeitnehmerschutzes für Arbeitnehmer der Verkehrsbetriebe.
-Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspektorates.
+- 10. (Anm.: aufgehoben durch BGBl. I Nr. 35/2012)
 - 11. Die Regulierung des Post- und Telekommunikationswesens. Dazu gehören insbesondere auch die fernmeldetechnischen Angelegenheiten des Hörfunks und des Fernsehens.
 - 12. Angelegenheiten der Schwerpunktsetzung in den nationalen Forschungsprogrammen durch einen Rat für Forschung und Technologieentwicklung.
 - 13. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wissenschaft und Forschung oder des Bundesministeriums für Wirtschaft, Familie und Jugend fallen. Dazu gehören insbesondere auch die Angelegenheiten der Österreichischen Forschungsförderungsgesellschaft mbH und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung, und zwar jeweils im Einvernehmen mit dem Bundesministerium für Wirtschaft, Familie und Jugend.
