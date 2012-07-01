@@ -102,11 +102,11 @@ language_status: "official"
 (3) Der Beamte, dessen Übertritt in den Ruhestand aufgeschoben worden ist, rückt nach dem Ablauf des Jahres, in dem er das 65. Lebensjahr vollendet hat, nicht mehr vor, wenn er die Anwartschaft auf den vollen Ruhegenuß bereits erlangt hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40125606","since":"2009-08-19","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40137654","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Hemmung der Vorrückung**
 § 10. (1) Die Vorrückung wird gehemmt
-- 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Länge des Beurteilungszeitraumes, für den diese bescheidmäßige Feststellung gilt, und endet jedenfalls mit einer Versetzung nach § 38 Abs. 3 Z 3 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, oder einer Verwendungsänderung nach § 82 Abs. 3 BDG 1979; der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
+- 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Länge des Beurteilungszeitraumes, für den diese bescheidmäßige Feststellung gilt, und endet jedenfalls mit einer Versetzung nach § 38 Abs. 3 Z 4 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, oder einer Verwendungsänderung nach § 82 Abs. 3 BDG 1979; der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnisses im Sinne des § 87 Abs. 2 BDG 1979 gleichzuhalten;
 - 2. durch Nichtablegung einer für die dienstrechtliche Stellung des Beamten maßgebenden Prüfung innerhalb der hiefür festgesetzten Frist vom Zeitpunkt des fruchtlosen Ablaufes der Frist bis zum Nachholen der Prüfung; wird jedoch der Beamte wegen Nichtablegens der Prüfung in eine niedrigere Verwendungsgruppe überstellt, so gilt für diese Verwendungsgruppe die Hemmung als nicht eingetreten;
 - 3. durch Antritt eines Karenzurlaubes, soweit nicht gemäß § 75a des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75a des Richter- und Staatsanwaltschaftsdienstgesetzes (RStDG), BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch während einer Karenz nach dem Mutterschutzgesetz - MSchG 1979, BGBl. Nr. 221, oder nach dem Väter-Karenzgesetz - VKG, BGBl. Nr. 651/1989, nicht ein.
 (2) Die Zeit der Hemmung ist für den Lauf der Vorrückungsfrist (§ 8 Abs. 1) nicht zu berücksichtigen.
@@ -243,7 +243,7 @@ erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungssti
 (8) Bei Überstellungen nach den Abs. 3, 4, 6 und 7 und bei einer Änderung der besoldungsrechtlichen Stellung nach Abs. 5 ist die in der höchsten Gehaltsstufe einer Besoldungs- oder Verwendungsgruppe oder einer Dienstklasse, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, verbrachte Zeit bis zum Ausmaß von vier Jahren für die Vorrückung und den Anfall der Dienstalterszulage zu berücksichtigen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40093409","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 12b","id":"NOR40137655","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Ergänzungszulage aus Anlaß einer Überstellung**
 § 12b. (1) Ist nach einer Überstellung das jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als das Gehalt, das dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine ruhegenußfähige Ergänzungszulage auf dieses Gehalt.
@@ -253,9 +253,10 @@ erst nach seiner Einstufung in diese Verwendungsgruppe, ist sein Vorrückungssti
 (3) Bei der Ermittlung der Ergänzungszulage sind ruhegenußfähige Zulagen dem Gehalt zuzurechnen. Nicht zuzurechnen sind jedoch
 - 1. die Verwendungszulage,
 - 2. die Funktionszulage,
-- 3. die Dienstzulagen nach den §§ 44, 49a, 105 und 160 und
+- 3. die Dienstzulagen nach den §§ 49a, 105 und 160 und
 - 4. die Dienstzulagen nach den §§ 68 und 169 RStDG.
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
+(5) Nach einer Überstellung von Amts wegen ist die Beamtin oder der Beamte zumindest so zu stellen, als wäre eine von ihr oder ihm nicht selbst zu vertretende Verwendungsänderung innerhalb ihrer oder seiner Verwendungsgruppe erfolgt.
 
 ## § 12c
 <!-- {"label":"§ 12c","id":"NOR40133913","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -492,10 +493,10 @@ der Grundvergütung.
 (9) Der Zuschlag nach Abs. 4 Z 2 gebührt nicht, wenn bei gleitender Dienstzeit die Wochendienstzeit innerhalb des Kalendervierteljahres im Durchschnitt nicht überschritten wird.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40114973","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 16a","id":"NOR40137656","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Pauschalvergütung für verlängerten Dienstplan**
-§ 16a. (1) Beamten, für die ein Dienstplan gemäß § 48 Abs. 6 des Beamten-Dienstrechtsgesetz 1979 gilt, gebührt für die über die im § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung.
+§ 16a. (1) Beamten, für die ein Dienstplan gemäß § 48 Abs. 6 des Beamten-Dienstrechtsgesetz 1979 gilt, gebührt für die über die im § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung. Dies gilt nicht für Beamtinnen und Beamte, deren Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht durch ein Fixgehalt oder eine Zulage als abgegolten gelten.
 (2) Bei der Festsetzung der Pauschalvergütung ist auf das Ausmaß und die Intensität der Inanspruchnahme Bedacht zu nehmen. Eine einheitliche Festsetzung der Höhe der Pauschalvergütung für Beamte gleicher Verwendungsgruppen ist zulässig.
 (3) Die Festsetzung der Pauschalvergütung bedarf der Zustimmung des Bundeskanzlers.
 (4) Auf die Pauschalvergütung ist § 15 Abs. 2 letzter Satz und Abs. 3 bis 6 anzuwenden.
@@ -3557,26 +3558,6 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. B
 (5) Übersteigt der sich aus Abs. 3 Z 2 ergebende Betrag den sich aus Abs. 3 Z 1 ergebenden Betrag, vermindert sich eine allfällige Ergänzungszulage nach Abs. 2 um 6/7 der Differenz zwischen den Beträgen, die sich aus Abs. 3 Z 1 und 2 ergeben. Übersteigt der sich aus Abs. 2 Z 2 ergebende Betrag den sich aus Abs. 2 Z 1 ergebenden Betrag, vermindert sich ein allfälliger Differenzausgleich nach Abs. 3 um 7/6 der Differenz zwischen den Beträgen, die sich aus Abs. 2 Z 1 und 2 ergeben.
 (6) Der Anspruch auf Ergänzungszulage und Differenzausgleich nach Abs. 1 erlischt, wenn die Höhe des jeweiligen Monatsbezuges samt Nebengebühren gemäß den §§ 18, 19a, 19b und Art. XII der 47. GehG-Novelle, Vergütungen und Abgeltungen, die dem Beamten in der neuen Verwendung gebühren, die Höhe des Betrages erreicht, der dem Monatsbezug samt Vergütungen und Nebengebühren gemäß Abs. 2 Z 1 und Abs. 3 Z 1, auf die der Beamte vor seiner Überstellung Anspruch gehabt hat, entspricht.
 (7) § 83a ist auf Beamte, die gemäß Abs. 1 von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden sind, im Falle ihrer Versetzung in den Ruhestand wegen dauernder Dienstunfähigkeit mit der Maßgabe weiter anzuwenden, dass die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit spätestens mit dem Tag vor der Wirksamkeit der Überstellung endet.
-
-## § 113h
-<!-- {"label":"§ 113h","id":"NOR40115387","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
-
-**Maßnahmen betreffend die Zusammenlegung der Wachkörper im Bereich des Bundesministeriums für Inneres und die Bundesheerreform 2010**
-§ 113h. (1) Wird in Folge der Zusammenführung der Wachkörper im Bereich des Bundesministeriums für Inneres ein Beamter des Exekutivdienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes der Sicherheitsverwaltung gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm ein Differenzausgleich und nach Ablauf der Frist des § 113e Abs. 2 an Stelle der Zulagen nach § 36 und § 77 eine ruhegenussfähige Ergänzungszulage.
-(1a) Wird in Folge der Bundesheerreform 2010 im Bereich des Bundesministeriums für Landesverteidigung und Sport ein Beamter des Militärischen Dienstes oder ein Beamter des Allgemeinen Verwaltungsdienstes gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen, oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihm
-- 1. ein Differenzausgleich und
-- 2. wenn der Beamte des Militärischen Dienstes nicht mehr in einem Bereich, der der Einsatzorganisation zugeordnet ist, tätig ist, an Stelle der Zulage nach § 98 für die Dauer von 6 Jahren eine ruhegenussfähige Ergänzungszulage.
-§ 113e ist mit der Maßgabe anzuwenden, dass abweichend von § 113e Abs. 2 der Zeitraum des möglichen Fortbezuges der bisherigen Funktionszulage spätestens nach sechs Jahren endet.
-(2) Die Höhe der Ergänzungszulage nach Abs. 1 ergibt sich aus dem Unterschied zwischen der jeweiligen neuen Funktionszulage des Beamten und der für seine bisherige Funktion vorgesehenen Funktionszulage. Die Ergänzungszulage endet spätestens nach Ablauf von drei Jahren.
-(3) Die Höhe des Differenzausgleiches nach Abs. 1 und 1a Z 1 ergibt sich aus dem Unterschied zwischen
-- 1. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, auf die der Beamte vor der Versetzung oder Verwendungsänderung unmittelbar Anspruch gehabt hat, und
-- 2. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 82, 82a, 83 und Art. XII der 47. GehG-Novelle, die dem Beamten nach der Versetzung oder Verwendungsänderung auf dem neuen Arbeitsplatz gebühren,
-solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. Der Differenzausgleich endet spätestens nach Ablauf von sechs Jahren.
-(4) Auf den nach Abs. 3 gebührenden Differenzausgleich sind anzuwenden:
-- 1. § 15 Abs. 4 und 5 und
-- 2. § 15a Abs. 2.
-(5) Die Abs. 1, 2, 3 und 4 sind nur auf jene Beamten des Bundesministeriums für Inneres anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 31. März 2006 erfolgt ist.
-(6) Die Abs. 1a bis 4 sind nur auf jene Beamten des Bundesministeriums für Landesverteidigung und Sport anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 1. Jänner 2011 erfolgt.
 
 ## § 113i
 <!-- {"label":"§ 113i","id":"NOR40103696","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
