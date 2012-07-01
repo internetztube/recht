@@ -672,10 +672,10 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 77. Den Vorstandsmitgliedern kann für ihre Tätigkeit eine Beteiligung am Gewinn gewährt werden, die in einem Anteil am Jahresüberschuß zu bestehen hat.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40119922","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 78","id":"NOR40137565","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Grundsätze für die Bezüge der Vorstandsmitglieder**
-§ 78. (1) Der Aufsichtsrat hat dafür zu sorgen, daß die Gesamtbezüge der Vorstandsmitglieder (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art) in einem angemessenen Verhältnis zu den Aufgaben des einzelnen Vorstandsmitglieds und zur Lage der Gesellschaft stehen. Dies gilt sinngemäß für Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art.
+§ 78. (1) Der Aufsichtsrat hat dafür zu sorgen, dass die Gesamtbezüge der Vorstandsmitglieder (Gehälter, Gewinnbeteiligungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen, anreizorientierte Vergütungszusagen und Nebenleistungen jeder Art) in einem angemessenen Verhältnis zu den Aufgaben und Leistungen des einzelnen Vorstandsmitglieds, zur Lage der Gesellschaft und zu der üblichen Vergütung stehen und langfristige Verhaltensanreize zur nachhaltigen Unternehmensentwicklung setzen. Dies gilt sinngemäß für Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art.
 (2) Wird über das Vermögen der Gesellschaft das Insolvenzverfahren eröffnet und der Anstellungsvertrag eines Vorstandsmitglieds gemäß § 25 IO aufgelöst, so kann dieses Ersatz für den ihm durch die Aufhebung des Dienstverhältnisses entstehenden Schaden nur für zwei Jahre seit dem Ablauf des Dienstverhältnisses verlangen.
 
 ## § 79
@@ -740,7 +740,7 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 85. Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertreter.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40109223","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 86","id":"NOR40137566","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **ZWEITER ABSCHNITT**
 **Aufsichtsrat**
@@ -751,16 +751,19 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 - 2. gesetzlicher Vertreter eines Tochterunternehmens (§ 228 Abs. 3 UGB) der Gesellschaft ist oder
 - 3. gesetzlicher Vertreter einer anderen Kapitalgesellschaft ist, deren Aufsichtsrat ein Vorstandsmitglied der Gesellschaft angehört, es sei denn, eine der Gesellschaften ist mit der anderen konzernmäßig verbunden oder an ihr unternehmerisch beteiligt (§ 228 Abs. 1 UGB).
 (3) Auf die Höchstzahlen nach Abs. 2 Z 1 sind bis zu zehn Sitze in Aufsichtsräten, in die das Mitglied gewählt oder entsandt ist, um die wirtschaftlichen Interessen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder eines mit der Gesellschaft konzernmäßig verbundenen oder an ihr unternehmerisch beteiligten Unternehmens (§ 228 Abs. 1 UGB) zu wahren, nicht anzurechnen.
-(4) Mitglied des Aufsichtsrats einer börsenotierten Gesellschaft kann nicht sein, wer bereits in acht börsenotierten Gesellschaften Aufsichtsratsmitglied ist, wobei die Tätigkeit als Vorsitzender doppelt auf diese Höchstzahl anzurechnen ist.
+(4) Mitglied des Aufsichtsrats einer börsenotierten Gesellschaft kann nicht sein, wer
+- 1. bereits in acht börsenotierten Gesellschaften Aufsichtsratsmitglied ist, wobei die Tätigkeit als Vorsitzender doppelt auf diese Höchstzahl anzurechnen ist, oder
+- 2. in den letzten zwei Jahren Vorstandsmitglied dieser Gesellschaft war, es sei denn, seine Wahl erfolgt auf Vorschlag von Aktionären, die mehr als 25 vom Hundert der Stimmrechte an der Gesellschaft halten. Dem Aufsichtsrat darf jedoch nicht mehr als ein ehemaliges Vorstandsmitglied angehören, für das die zweijährige Frist noch nicht abgelaufen ist.
 (5) Der Tätigkeit als Aufsichtsratsmitglied ist die Tätigkeit als Verwaltungsratsmitglied (§§ 38 ff SEG) gleichzuhalten.
 (6) Hat eine Person bereits so viele oder mehr Sitze in Aufsichtsräten inne, als gesetzlich zulässig ist, so kann sie in den Aufsichtsrat einer Gesellschaft erst berufen werden, sobald hiedurch die gesetzliche Höchstzahl nicht mehr überschritten wird.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40130139","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 87","id":"NOR40137567","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Wahl und Abberufung**
 § 87. (1) Die Aufsichtsratsmitglieder werden von der Hauptversammlung gewählt. Wenn ein Aktionär oder der Aufsichtsrat beantragt, die Mitgliederzahl im Rahmen der durch die Satzung gezogenen Grenzen zu erhöhen oder zu verringern, ist darüber vor der Wahl abzustimmen; im Übrigen bleibt § 119 Abs. 3 unberührt.
 (2) Vor der Wahl haben die vorgeschlagenen Personen der Hauptversammlung ihre fachliche Qualifikation, ihre beruflichen oder vergleichbare Funktionen sowie alle Umstände darzulegen, die die Besorgnis einer Befangenheit begründen könnten.
+(2a) Bei der Wahl von Aufsichtsratsmitgliedern hat die Hauptversammlung auf die fachliche und persönliche Qualifikation der Mitglieder sowie auf eine im Hinblick auf die Struktur und das Geschäftsfeld der Gesellschaft fachlich ausgewogene Zusammensetzung des Aufsichtsrats zu achten. Weiters sind Aspekte der Diversität des Aufsichtsrats im Hinblick auf die Vertretung beider Geschlechter und die Altersstruktur sowie bei börsenotierten Gesellschaften auch im Hinblick auf die Internationalität der Mitglieder angemessen zu berücksichtigen. Es ist auch darauf zu achten, dass niemand zum Aufsichtsratsmitglied gewählt wird, der rechtskräftig wegen einer gerichtlich strafbaren Handlung verurteilt worden ist, die seine berufliche Zuverlässigkeit in Frage stellt.
 (3) Wenn dieselbe Hauptversammlung zwei oder mehr Aufsichtsratsmitglieder zu wählen hat, muss über jede zu besetzende Stelle gesondert abgestimmt werden. Eine Reihung oder Zuordnung der zur Wahl vorgeschlagenen Personen zu den einzelnen Stellen durch denjenigen, der sie vorschlägt, ist zu beachten. Bei einer nicht börsenotierten Gesellschaft ist eine Verbindung zu einem einheitlichen Abstimmungsvorgang zulässig, wenn sich kein Aktionär dagegen ausspricht.
 (4) Wenn dieselbe Hauptversammlung wenigstens drei Aufsichtsratsmitglieder zu wählen hat und sich vor der Abstimmung über die letzte zu besetzende Stelle ergibt, dass wenigstens ein Drittel aller abgegebenen Stimmen bei allen vorangegangenen Wahlen zugunsten derselben Person, aber ohne Erfolg abgegeben wurde, muss diese Person ohne weitere Abstimmung als für die letzte Stelle gewählt erklärt werden, sofern sie auch für diese Stelle kandidiert. Diese Bestimmung ist so lange nicht anzuwenden, als sich im Aufsichtsrat ein Mitglied befindet, das auf diese Art durch die Minderheit gewählt wurde.
 (5) Von den Bestimmungen der Abs. 3 und 4 kann die Satzung nur abweichen, indem sie für die Wahl von Mitgliedern des Aufsichtsrats durch die Hauptversammlung eine Verhältniswahl vorsieht.
@@ -801,10 +804,11 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 § 91. Der Vorstand hat jeden Wechsel der Aufsichtsratsmitglieder unverzüglich zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40109229","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 92","id":"NOR40137569","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Innere Ordnung des Aufsichtsrats**
 § 92. (1) Der Aufsichtsrat hat nach näherer Bestimmung der Satzung aus seiner Mitte einen Vorsitzenden und mindestens einen Stellvertreter zu wählen. Der Vorstand hat zum Firmenbuch anzumelden, wer gewählt ist.
+(1a) Ein Mitglied des Aufsichtsrats einer börsenotierten Gesellschaft, das in den letzten zwei Jahren Vorstandsmitglied dieser Gesellschaft war, kann nicht zum Vorsitzenden des Aufsichtsrats gewählt werden.
 (2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 (3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht. Dasselbe gilt für fernmündliche oder andere vergleichbare Formen der Beschlussfassung des Aufsichtsrats und seiner Ausschüsse.
 (4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Die gemäß § 110 ArbVG, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds sowie auf Einräumung von Optionen auf Aktien der Gesellschaft.

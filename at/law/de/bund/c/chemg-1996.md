@@ -640,7 +640,7 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 § 56. Personen, denen Geschäfts- oder Betriebsgeheimnisse im Sinne des § 55 Abs. 1 ausschließlich aus ihrer beruflichen Tätigkeit bekannt geworden sind, sind zur Wahrung der Vertraulichkeit dieser Daten verpflichtet.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40136318","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 57","id":"NOR40138015","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **V. Abschnitt**
 **Überwachung, besondere Verfahrensvorschriften**
@@ -654,7 +654,7 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 - 6. EU-OzonV und
 - 7. Art. 1 der EU-QuecksilberV.
 (2) Der Landeshauptmann hat sich bei der Überwachung fachlich befähigter Personen als Organe zu bedienen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung nähere Vorschriften über die fachliche Befähigung dieser Organe erlassen.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat den Bundesminister für Arbeit, Soziales und Konsumentenschutz von Mitteilungen gemäß § 21 Abs. 4 unverzüglich in Kenntnis zu setzen, soweit dies zur Wahrnehmung des Arbeitnehmerschutzes durch die Arbeitsinspektion erforderlich ist. Soweit es zur Wahrnehmung des Arbeitnehmerschutzes durch die Verkehrs-Arbeitsinspektion erforderlich ist, ist auch der Bundesminister für Verkehr, Innovation und Technologie hievon in Kenntnis zu setzen.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat den Bundesminister für Arbeit, Soziales und Konsumentenschutz von Mitteilungen gemäß § 21 Abs. 4 unverzüglich in Kenntnis zu setzen, soweit dies zur Wahrnehmung des Arbeitnehmerschutzes durch die Arbeitsinspektion erforderlich ist.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 98/2004)
 
 ## § 58

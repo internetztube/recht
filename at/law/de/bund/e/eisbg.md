@@ -2598,12 +2598,12 @@ schriftliche Auskunft über die im Bescheinigungs-Register enthaltenen Daten und
 (3) Die Kosten der Verwaltung sind vom Eisenbahnunternehmen zu tragen. Die Bestellung eines Verwalters schließt die Verhängung von Strafen nicht aus. Die Verwaltung ist aufzuheben, wenn eine ordentliche Verwaltung durch die Organe des Eisenbahnunternehmens gewährleistet ist.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR40117186","since":"2010-04-23","amended_by":"BGBl. I Nr. 25/2010"} -->
+<!-- {"label":"§ 169","id":"NOR40138020","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **2. Hauptstück**
 **Verhältnis zu anderen Rechtsvorschriften, Verweisungen**
 **Verhältnis zu anderen Rechtsvorschriften**
-§ 169. Die Aufgaben und Befugnisse des Verkehrs-Arbeitsinspektorates nach dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, insbesondere die Überwachung der Einhaltung der zum Schutz der Arbeitnehmer erlassenen Rechtsvorschriften und behördlichen Verfügungen, erstrecken sich auch auf Zugangsberechtigte mit Sitz im Ausland, insoweit Tätigkeiten nach diesem Bundesgesetz in Österreich ausgeübt werden.
+§ 169. Die Aufgaben und Befugnisse der Arbeitsinspektion nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27/1993, insbesondere die Überwachung der Einhaltung der zum Schutz der Arbeitnehmer erlassenen Rechtsvorschriften und behördlichen Verfügungen, erstrecken sich auch auf Zugangsberechtigte mit Sitz im Ausland, insoweit Tätigkeiten nach diesem Bundesgesetz in Österreich ausgeübt werden.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR40134621","since":"2011-12-28","amended_by":"BGBl. I Nr. 124/2011"} -->

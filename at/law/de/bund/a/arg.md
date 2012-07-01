@@ -525,12 +525,12 @@ zu bestrafen.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40115237","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40137997","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Vollziehung**
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektorat unterstehen;
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 35/2012);
 - 3. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 4;
 - 4. im übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. der Bundesminister für Arbeit, Soziales und Konsumentenschutz hinsichtlich aller anderen Arbeitnehmer.

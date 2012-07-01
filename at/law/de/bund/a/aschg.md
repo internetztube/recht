@@ -28,12 +28,12 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 38/1999)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40026117","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40137979","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Arbeitnehmer im Sinne dieses Bundesgesetzes sind alle Personen, die im Rahmen eines Beschäftigungs- oder Ausbildungsverhältnisses tätig sind. Geistliche Amtsträger gesetzlich anerkannter Kirchen und Religionsgesellschaften sind keine Arbeitnehmer im Sinne dieses Bundesgesetzes. Arbeitgeber im Sinne dieses Bundesgesetzes ist jede natürliche oder juristische Person, Personengesellschaft des Handelsrechts oder eingetragene Erwerbsgesellschaft, die als Vertragspartei des Beschäftigungs- oder Ausbildungsverhältnisses mit dem Arbeitnehmer die Verantwortung für das Unternehmen oder den Betrieb trägt.
 (2) Belegschaftsorgane im Sinne dieses Bundesgesetzes sind die nach dem Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, errichteten Organe der Arbeitnehmerschaft sowie die nach bundes- oder landesgesetzlichen Vorschriften oder nach sonstigen Vorschriften errichteten Organe der Personalvertretung.
-(3) Arbeitsstätten im Sinne dieses Bundesgesetzes sind Arbeitsstätten in Gebäuden und Arbeitsstätten im Freien. Mehrere auf einem Betriebsgelände gelegene oder sonst im räumlichen Zusammenhang stehende Gebäude eines Arbeitgebers zählen zusammen als eine Arbeitsstätte. Baustellen im Sinne dieses Bundesgesetzes sind zeitlich begrenzte oder ortsveränderliche Baustellen, an denen Hoch- und Tiefbauarbeiten durchgeführt werden. Dazu zählen insbesondere folgende Arbeiten: Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltungs-, Maler- und Reinigungsarbeiten, Sanierung. Auswärtige Arbeitsstellen im Sinne dieses Bundesgesetzes sind alle Orte außerhalb von Arbeitsstätten, an denen andere Arbeiten als Bauarbeiten durchgeführt werden.
+(3) Arbeitsstätten im Sinne dieses Bundesgesetzes sind Arbeitsstätten in Gebäuden und Arbeitsstätten im Freien. Mehrere auf einem Betriebsgelände gelegene oder sonst im räumlichen Zusammenhang stehende Gebäude eines Arbeitgebers zählen zusammen als eine Arbeitsstätte. Baustellen im Sinne dieses Bundesgesetzes sind zeitlich begrenzte oder ortsveränderliche Baustellen, an denen Hoch- und Tiefbauarbeiten durchgeführt werden. Dazu zählen insbesondere folgende Arbeiten: Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltungs-, Maler- und Reinigungsarbeiten, Sanierung. Auswärtige Arbeitsstellen im Sinne dieses Bundesgesetzes sind alle Orte außerhalb von Arbeitsstätten, an denen andere Arbeiten als Bauarbeiten durchgeführt werden insbesondere auch die Stellen in Verkehrsmitteln, auf denen Arbeiten ausgeführt werden.
 (4) Arbeitsplatz im Sinne dieses Bundesgesetzes ist der räumliche Bereich, in dem sich Arbeitnehmer bei der von ihnen auszuübenden Tätigkeit aufhalten.
 (5) Arbeitsmittel im Sinne dieses Bundesgesetzes sind alle Maschinen, Apparate, Werkzeuge, Geräte und Anlagen, die zur Benutzung durch Arbeitnehmer vorgesehen sind. Zu den Arbeitsmitteln gehören insbesondere auch Beförderungsmittel zur Beförderung von Personen oder Gütern, Aufzüge, Leitern, Gerüste, Dampfkessel, Druckbehälter, Feuerungsanlagen, Behälter, Silos, Förderleitungen, kraftbetriebene Türen und Tore sowie Hub-, Kipp- und Rolltore.
 (6) Arbeitsstoffe im Sinne dieses Bundesgesetzes sind alle Stoffe, Zubereitungen und biologischen Agenzien, die bei der Arbeit verwendet werden. Als „Verwenden” gilt auch das Gewinnen, Erzeugen, Anfallen, Entstehen, Gebrauchen, Verbrauchen, Bearbeiten, Verarbeiten, Abfüllen, Umfüllen, Mischen, Beseitigen, Lagern, Aufbewahren, Bereithalten zur Verwendung und das innerbetriebliche Befördern.
@@ -427,14 +427,14 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (5) Einrichtungen nach Abs. 1 und 2 sind gegebenenfalls behindertengerecht zu gestalten, soweit die Art und Zweckbestimmung der Einrichtung dem nicht entgegenstehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12113623","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 32","id":"NOR40137980","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Verordnungen über Arbeitsstätten und Baustellen**
 § 32. (1) Der Bundesminister für Arbeit und Soziales hat in Durchführung des 2. Abschnittes durch Verordnung näher zu regeln:
 - 1. die behindertengerechte Gestaltung von Arbeitsstätten in Gebäuden,
 - 2. die Bestellung von für Brandbekämpfung und Evakuierung zuständigen Personen sowie die Brandschutzgruppe und
 - 3. die Bereitschaftsräume.
-(2) Für die unter den Geltungsbereich des Bundesgesetzes über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, fallenden Einrichtungen hat der Bundesminister für Wissenschaft, Verkehr und Kunst durch Verordnung nähere Durchführungsbestimmungen zu § 31 zu erlassen.
+(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung nähere Durchführungsbestimmungen zu § 31 erlassen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12108930","since":"1995-01-01"} -->
@@ -524,7 +524,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (2) Bei Arbeitsmitteln mit Wartungsbuch sind die Eintragungen stets auf dem neuesten Stand zu halten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12108936","since":"1995-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40137981","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Verordnungen über Arbeitsmittel**
 § 39. (1) Der Bundesminister für Arbeit und Soziales hat in Durchführung des 3. Abschnittes durch Verordnung näher zu regeln:
@@ -532,7 +532,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 2. eine Liste der gefährlichen Arbeitsmittel,
 - 3. die Prüfung von Arbeitsmitteln.
 (2) Der Bundesminister für Arbeit und Soziales kann unter Berücksichtigung der Gefahren für die Sicherheit und Gesundheit der Arbeitnehmer und unter Bedachtnahme auf Rechtsvorschriften über das Inverkehrbringen sowie auf internationale Übereinkommen durch Verordnung Arbeitsmittel bezeichnen, für die ein Wartungsbuch zu führen ist.
-(3) Für Arbeitsmittel, die in Betrieben verwendet werden, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen und auf die die Gewerbeordnung 1994, BGBl. Nr. 194, nicht anzuwenden ist, kann der Bundesminister für öffentliche Wirtschaft und Verkehr durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für öffentliche Wirtschaft und Verkehr getroffen werden.
+(3) Für Arbeitsmittel, auf die die Gewerbeordnung 1994, BGBl. Nr. 194/1994, nicht anzuwenden ist, kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für Arbeit, Soziales und Konsumentenschutz getroffen werden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40026459","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
@@ -861,10 +861,10 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (8) Arbeitgeber haben ein Verzeichnis jener Arbeitnehmer zu führen, die Tätigkeiten im Sinne des Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40026464","since":"2007-02-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 63","id":"NOR40137982","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Nachweis der Fachkenntnisse**
-§ 63. (1) Der Nachweis der Fachkenntnisse gemäß § 62 ist durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder durch ein Zeugnis einer anderen Einrichtung zu erbringen, die hiezu vom Bundesminister für Arbeit, Gesundheit und Soziales oder, wenn diese Einrichtung oder deren Betreiber der Aufsicht der Verkehrs-Arbeitsinspektion unterliegt, vom Bundesminister für Wissenschaft und Verkehr ermächtigt wurde.
+§ 63. (1) Der Nachweis der Fachkenntnisse gemäß § 62 ist durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt oder durch ein Zeugnis einer anderen Einrichtung zu erbringen, die hiezu vom Bundesminister für Arbeit, Soziales und Konsumentenschutz ermächtigt wurde.
 (2) Die Ermächtigung ist zu erteilen, wenn die Gewähr dafür gegeben ist, daß die notwendigen Fachkenntnisse in entsprechender Weise vermittelt werden. Die Ermächtigung ist unter Auflagen zu erteilen, wenn dies zur Gewährleistung einer ordnungsgemäßen Vermittlung der Fachkenntnisse erforderlich ist. Die Ermächtigung ist zu widerrufen, wenn gegen die Bestimmungen dieses Bundesgesetzes oder der dazu erlassenen Verordnungen über die Vermittlung der Fachkenntnisse verstoßen wurde, die Auflagen nicht eingehalten werden, oder wenn die Voraussetzungen für die Ermächtigung nicht mehr vorliegen.
 (3) Zur Vermittlung der Fachkenntnisse zur Durchführung von Sprengarbeiten sind von der Unterrichtsanstalt oder ermächtigten Einrichtung nur Auszubildende zuzulassen, die eine Bescheinigung der Bundespolizeidirektion oder, außerhalb des örtlichen Wirkungsbereiches der Bundespolizeidirektionen, der Bezirksverwaltungsbehörde über ihre Verläßlichkeit beibringen. Zur Beurteilung der Verläßlichkeit nach diesem Bundesgesetz ist sinngemäß § 8 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, heranzuziehen, wobei auch entsprechend schwerwiegende Verwaltungsübertretungen zu berücksichtigen sind.
 (4) Der Nachweis der Fachkenntnisse ist von der zuständigen Behörde zu entziehen, wenn die betreffende Person zur Durchführung der betreffenden Arbeiten geistig oder körperlich nicht mehr geeignet ist. Gleiches gilt, wenn auf Grund besonderer Vorkommnisse, zB eines Fehlverhaltens, das zu einem Unfall geführt hat, eine sichere Durchführung der Arbeiten durch die betreffende Person nicht mehr gewährleistet ist. Der Entzug des Nachweises ist dem Arbeitgeber, dem zuständigen Arbeitsinspektorat sowie jener Unterrichtsanstalt oder Einrichtung, die den Nachweis ausgestellt hat, bekanntzugeben.
@@ -980,7 +980,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 (2) Wenn die Art der Tätigkeit zum Schutz der Arbeitnehmer eine bestimmte Arbeitskleidung erfordert oder wenn die Arbeitskleidung durch gesundheitsgefährdende oder ekelerregende Arbeitsstoffe verunreinigt wird, sind die Arbeitgeber verpflichtet, auf ihre Kosten den Arbeitnehmern geeignete Arbeitskleidung zur Verfügung zu stellen und für eine ausreichende Reinigung dieser Arbeitskleidung zu sorgen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12108969","since":"1995-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40137983","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Verordnungen über Arbeitsvorgänge und Arbeitsplätze**
 § 72. (1) Der Bundesminister für Arbeit und Soziales hat in Durchführung des 6. Abschnittes durch Verordnung näher zu regeln:
@@ -990,7 +990,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 - 4. für sonstige physikalische Einwirkungen Grenzwerte (Auslöseschwellen), sobald gesicherte wissenschaftliche Erkenntnisse oder Normen für die Festlegung solcher Werte vorliegen, auf das Ausmaß dieser Einwirkungen abgestimmte geeignete Maßnahmen zur Verringerung oder Beseitigung der Gefahren sowie die Ermittlungen und Messungen betreffend diese physikalischen Einwirkungen
 - 5. die Tätigkeiten und Bedingungen, bei denen bestimmte persönliche Schutzausrüstungen zur Verfügung zu stellen sind, sowie die Benutzung von persönlichen Schutzausrüstungen,
 - 6. die Tätigkeiten und Bedingungen, bei denen Arbeitskleidung zur Verfügung gestellt werden muß.
-(2) Für persönliche Schutzausrüstungen, die in Betrieben verwendet werden, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen und auf die die Gewerbeordnung 1994, BGBl. Nr. 194, nicht anzuwenden ist, kann der Bundesminister für öffentliche Wirtschaft und Verkehr durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für öffentliche Wirtschaft und Verkehr getroffen werden.
+(2) Für persönliche Schutzausrüstungen, auf die die Gewerbeordnung 1994, BGBl. Nr. 194/1994, nicht anzuwenden ist, kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für Arbeit, Soziales und Konsumentenschutz getroffen werden.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR40079667","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
@@ -1105,7 +1105,7 @@ Zu diesen Maßnahmen zählen insbesondere:
 (4) Die Arbeitgeber haben die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, von ihrer Absicht, für eine Arbeitsstätte ein Präventionszentrum in Anspruch zu nehmen oder die sicherheitstechnische Betreuung selbst durchzuführen, zu informieren und mit ihnen darüber zu beraten.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40026470","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 78a","id":"NOR40137984","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Präventionszentren der Unfallversicherungsträger**
 § 78a. (1) Für die sicherheitstechnische und arbeitsmedizinische Betreuung der Arbeitnehmer in Arbeitsstätten mit bis zu 50 Arbeitnehmern hat der zuständige Träger der Unfallversicherung Präventionszentren einzurichten. Diesen Präventionszentren müssen Sicherheitsfachkräfte mit den Fachkenntnissen nach § 74 und Arbeitsmediziner mit der Ausbildung nach § 79 Abs. 2, das erforderliche Fach- und Hilfspersonal und die zur arbeitsmedizinischen und sicherheitstechnischen Betreuung erforderlichen Einrichtungen, Geräte und Mittel zur Verfügung stehen. Der zuständige Träger der Unfallversicherung hat sich dabei vorrangig externer Präventivfachkräfte und sicherheitstechnischer und arbeitsmedizinischer Zentren zu bedienen, die die Betreuungsleistungen in seinem Auftrag zu erbringen haben.
@@ -1113,16 +1113,16 @@ Zu diesen Maßnahmen zählen insbesondere:
 (3) Nimmt der Arbeitgeber ein Präventionszentrum in Anspruch, sind die Sicherheitsvertrauenspersonen und die Belegschaftsorgane, sind weder Sicherheitsvertrauenspersonen bestellt noch Belegschaftsorgane errichtet, alle Arbeitnehmer, berechtigt, direkt beim zuständigen Unfallversicherungsträger Auskunftserteilung, Beratung und Zusammenarbeit und erforderlichenfalls Begehungen durch ein Präventionszentrum zu verlangen. Die Präventionszentren haben die Quelle solcher Verlangen als vertraulich zu behandeln. Abs. 2 erster Halbsatz gilt sinngemäß.
 (4) Die §§ 76 Abs. 1 bis 3, 81 Abs. 1 bis 3, 84 Abs. 1 und 4, 85 Abs. 1 und § 86 gelten sinngemäß. Weiters gilt § 85 Abs. 3 sinngemäß mit der Maßgabe, daß die Sicherheitsvertrauenspersonen und Belegschaftsorgane auch beizuziehen sind, wenn die Begehungen nicht gemeinsam erfolgen.
 (5) Das Präventionszentrum hat nach jeder Begehung dem Arbeitgeber die Begehungsergebnisse und allfällige Vorschläge zur Verbesserung der Arbeitsbedingungen in bezug auf Sicherheit und Gesundheitsschutz, allenfalls unter Bekanntgabe einer Dringlichkeitsreihung, schriftlich bekanntzugeben. Der Arbeitgeber hat diese Verbesserungsvorschläge sowie sonstige vom Präventionszentrum übermittelte Informationen und Unterlagen den Belegschaftsorganen und den Sicherheitsvertrauenspersonen zu übermitteln. Wenn keine Sicherheitsvertrauenspersonen bestellt sind, sind die Verbesserungsvorschläge des Präventionszentrums sowie allfällige sonstige Informationen und Unterlagen an geeigneter Stelle zur Einsichtnahme durch die Arbeitnehmer aufzulegen. Der Arbeitgeber hat die Verbesserungsvorschläge bei der Festlegung von Maßnahmen nach § 4 Abs. 3 und Abs. 4 zu berücksichtigen.
-(6) Die zuständigen Arbeitsinspektorate und das Bundesministerium für Wissenschaft und Verkehr sind verpflichtet, dem zuständigen Träger der Unfallversicherung für die Erfüllung der durch dieses Bundesgesetz übertragenen Aufgaben mindestens einmal pro Kalenderjahr folgende Daten der von ihnen im jeweiligen Zuständigkeitsbereich erfaßten Arbeitsstätten mit bis zu 50 Arbeitnehmern zu übermitteln:
+(6) Die zuständigen Arbeitsinspektorate sind verpflichtet, dem zuständigen Träger der Unfallversicherung für die Erfüllung der durch dieses Bundesgesetz übertragenen Aufgaben mindestens einmal pro Kalenderjahr folgende Daten der von ihnen im jeweiligen Zuständigkeitsbereich erfaßten Arbeitsstätten mit bis zu 50 Arbeitnehmern zu übermitteln:
 - 1. Namen oder sonstige Bezeichnung der Arbeitgeber,
 - 2. Wirtschaftszweigklassifikationen gemäß ÖNACE 1995,
 - 3. Anschriften der Arbeitsstätten.
-(7) Der zuständige Träger der Unfallversicherung ist verpflichtet, dem Bundesministerium für Wirtschaft und Arbeit und dem Bundesministerium für Verkehr, Innovation und Technologie mindestens einmal jährlich oder auf Verlangen folgende Daten der von ihm erfassten Arbeitsstätten mit bis zu 50 Arbeitnehmern, für die ein Präventionszentrum in Anspruch genommen wird, zu übermitteln, soweit diese Arbeitsstätten in deren jeweiligen Zuständigkeitsbereich fallen:
+(7) Der zuständige Träger der Unfallversicherung ist verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz mindestens einmal jährlich oder auf Verlangen folgende Daten der von ihm erfassten Arbeitsstätten mit bis zu 50 Arbeitnehmern, für die ein Präventionszentrum in Anspruch genommen wird, zu übermitteln, soweit diese Arbeitsstätten in deren jeweiligen Zuständigkeitsbereich fallen:
 - 1. Namen oder sonstige Bezeichnung der Arbeitgeber,
 - 2. Wirtschaftszweigklassifikationen gemäß ÖNACE 1995,
 - 3. Anschriften der Arbeitsstätten und
 - 4. Angabe des Datums von Besichtigungen der Arbeitsstätten.
-(8) Des Weiteren hat der zuständige Träger der Unfallversicherung dem Bundesministerium für Wirtschaft und Arbeit und dem Bundesministerium für Verkehr, Innovation und Technologie unter Berücksichtigung des jeweiligen Zuständigkeitsbereiches einmal jährlich oder auf Verlangen Namen und Anschriften jener externen Präventivfachkräfte und sicherheitstechnischen und arbeitsmedizinischen Zentren, die mit der Durchführung von Betreuungsleistungen gemäß Abs. 1 beauftragt wurden, zu übermitteln.
+(8) Des Weiteren hat der zuständige Träger der Unfallversicherung dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz einmal jährlich oder auf Verlangen Namen und Anschriften jener externen Präventivfachkräfte und sicherheitstechnischen und arbeitsmedizinischen Zentren, die mit der Durchführung von Betreuungsleistungen gemäß Abs. 1 beauftragt wurden, zu übermitteln.
 
 ## § 78b
 <!-- {"label":"§ 78b","id":"NOR12116698","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
@@ -1338,12 +1338,12 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 (7) § 88 Abs. 6 und Abs. 7 sowie Abs. 8 erster, dritter und vierter Satz sind anzuwenden.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12116703","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 89","id":"NOR40137985","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Zentren der Unfallversicherungsträger**
-§ 89. (1) Der Bundesminister für Arbeit und Soziales kann durch Verordnung die Allgemeine Unfallversicherungsanstalt beauftragen, sicherheitstechnische Zentren und arbeitsmedizinische Zentren einzurichten und zu betreiben, wenn dies für eine ausreichende sicherheitstechnische und arbeitsmedizinische Betreuung geboten ist.
+§ 89. (1) Der Bundesminister für Arbeit und Soziales kann durch Verordnung die Allgemeine Unfallversicherungsanstalt oder die Versicherungsanstalt für Eisenbahnen und Bergbau für deren Zuständigkeitsbereich beauftragen, sicherheitstechnische Zentren und arbeitsmedizinische Zentren einzurichten und zu betreiben, wenn dies für eine ausreichende sicherheitstechnische und arbeitsmedizinische Betreuung geboten ist.
 (2) Für sicherheitstechnische Zentren gemäß Abs. 1 gilt § 75 Abs. 1. Arbeitsmedizinische Zentren gemäß Abs. 1 müssen die Anforderungen des § 80 Abs. 1 erfüllen.
-(3) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann durch Verordnung die Versicherungsanstalt der österreichischen Eisenbahnen für ihren Zuständigkeitsbereich beauftragen, sicherheitstechnische Zentren oder arbeitsmedizinische Zentren einzurichten und zu betreiben. Abs. 1 und 2 ist sinngemäß anzuwenden.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 35/2012)
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40079661","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
@@ -1354,14 +1354,14 @@ Bei der Berechnung der jährlichen Präventionszeit für die jeweilige Arbeitsst
 - 2. die Voraussetzungen für sicherheitstechnische und arbeitsmedizinische Zentren.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR12116705","since":"1999-01-01","amended_by":"BGBl. I Nr. 12/1999"} -->
+<!-- {"label":"§ 91","id":"NOR40137986","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **8. Abschnitt**
 **Behörden und Verfahren**
 **Arbeitnehmerschutzbeirat**
 § 91. (1) Zur Beratung des Bundesministers für Arbeit, Gesundheit und Soziales in grundsätzlichen Fragen der Sicherheit und des Gesundheitsschutzes bei der Arbeit und zu seiner Information über Organisation und Tätigkeit der Präventionszentren der Träger der Unfallversicherung ist ein Arbeitnehmerschutzbeirat einzurichten.
 (2) Dem Arbeitnehmerschutzbeirat gehören neben dem Zentral-Arbeitsinspektor bzw. bei Verhinderung dessen Vertretung an:
-- 1. ein Vertreter des Verkehrs-Arbeitsinspektorates,
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 35/2012),
 - 2. zwei Vertreter der Bundesarbeitskammer,
 - 3. zwei Vertreter der Bundeswirtschaftskammer,
 - 4. zwei Vertreter des Österreichischen Gewerkschaftsbundes,
@@ -1458,6 +1458,13 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (6) Abs. 1 und 2 ist auf Arbeitsstätten, für die auf Grund gesetzlicher Vorschriften eine Betriebspflicht besteht, nicht anzuwenden.
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 38/1999)
 
+## § 96a
+<!-- {"label":"§ 96a","id":"NOR40137992","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Sonderbestimmungen für die Zustellung**
+§ 96a. (1) Schifffahrtsunternehmen mit Sitz im Ausland, deren Fahrzeuge auf österreichischen Wasserstraßen verkehren, kann im Wege des Schiffführers eines Fahrzeuges des Unternehmens wirksam zugestellt werden.
+(2) Eisenbahnunternehmen mit Sitz im Ausland, deren Fahrzeuge auf dem österreichischen Schienennetz verkehren, kann im Wege des Triebfahrzeugführers oder des Personals eines Fahrzeuges des Unternehmens wirksam zugestellt werden.
+
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40130050","since":"2012-04-01","amended_by":"BGBl. I Nr. 51/2011"} -->
 
@@ -1480,13 +1487,11 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (3) Arbeitgeber sind verpflichtet, dem zuständigen Arbeitsinspektorat Arbeiten, die mit einer besonderen Gefahr für die damit beschäftigten Arbeitnehmer verbunden sind, zu melden, sofern dies in einer Verordnung nach diesem Bundesgesetz festgelegt ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40026489","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 99","id":"NOR40137987","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Behördenzuständigkeit**
-§ 99. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Befugnisse stehen hinsichtlich der vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Tätigkeiten folgenden Behörden zu:
-- 1. hinsichtlich der unter den Geltungsbereich des Bundesgesetzes über die Verkehrs-Arbeitsinspektion fallenden Tätigkeiten der Verkehrs-Arbeitsinspektion,
-(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 38/1999)
-(2) Über Berufungen gegen die nach diesem Bundesgesetz erlassenen Bescheide des Arbeitsinspektorates entscheidet der Bundesminister für Wirtschaft und Arbeit.
+§ 99. (1) (Anm,.: aufgehoben durch BGBl. I Nr.35 /2012)
+(2) Über Berufungen gegen die nach diesem Bundesgesetz erlassenen Bescheide des Arbeitsinspektorates entscheidet der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 (3) Soweit in diesem Bundesgesetz auf die „zuständige Behörde” verwiesen wird, ist darunter zu verstehen:
 - 1. bei nach der Gewerbeordnung 1994 genehmigungspflichtigen Betriebsanlagen die nach der Gewerbeordnung 1994 in erster Instanz zuständige Genehmigungsbehörde, bei sonstigen der Gewerbeordnung 1994 unterliegenden Tätigkeiten die Bezirksverwaltungsbehörde,
 - 2. bei den in § 93 Abs. 1 Z 2 bis 9 angeführten Arbeitsstätten die nach den angeführten Bestimmungen in erster Instanz zuständige Genehmigungsbehörde,
@@ -1494,7 +1499,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 - 3a. bei Kuranstalten, deren Errichtung und Betrieb nach den in Ausführung des Bundesgesetzes über natürliche Heilvorkommen und Kurorte, BGBl. Nr. 272/1958, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
 - 4. bei Theater- oder Kinobetrieben sowie sonstigen Veranstaltungsstätten, deren Errichtung und Betrieb nach landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
 - 5. bei Anlagen zur Erzeugung elektrischer Energie, deren Errichtung nach den in Ausführung des Elektrizitätswirtschaftsgesetzes, BGBl. Nr. 260/1975, ergangenen landesgesetzlichen Bestimmungen einer Genehmigung durch die Landesregierung bedarf, der Landeshauptmann,
-- 6. bei der Telekom Austria AG, der Österreichischen Post AG und den Fernmeldebehörden der Bundesminister für Verkehr, Innovation und Technologie,
+- 6. (Am,.: aufgehoben durch BGBl. I Nr. 35/2012),
 - 7. für die unter das Mineralrohstoffgesetz fallenden Tätigkeiten die nach dem Mineralrohstoffgesetz dafür zuständige Behörde,
 - 8. in allen übrigen Fällen die Bezirksverwaltungsbehörde.
 (4) Der Instanzenzug richtet sich bei den in § 93 Abs. 1 angeführten Arbeitsstätten nach den jeweiligen für die Arbeitsstätte geltenden Genehmigungsvorschriften. In den in Abs. 3 Z 3 bis 5 genannten Fällen ist Berufungsbehörde der Bundesminister für Arbeit und Soziales, in den Fällen des Abs. 3 Z 8 der Landeshauptmann.
@@ -1507,7 +1512,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (2) In Fällen unmittelbar drohender oder eingetretener Gefährdung des Lebens und der Gesundheit der Arbeitnehmer sind von diesem Bundesgesetz und den dazu erlassenen Verordnungen abweichende Anordnungen soweit zulässig, als dies im Interesse des Schutzes des Lebens und der Gesundheit der Arbeitnehmer geboten erscheint, um die Gefährdung abzuwenden oder zu beseitigen.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40026492","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 101","id":"NOR40137988","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Verordnungen über Behörden und Verfahren**
 § 101. (1) Der Bundesminister für Arbeit und Soziales hat in Durchführung des 8. Abschnittes durch Verordnung näher zu regeln:
@@ -1517,6 +1522,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 - 4. Arbeiten im Sinne des § 98 Abs. 3 sowie den Inhalt der Meldung.
 (2) Der Bundesminister für Arbeit und Soziales kann durch Verordnung weitere bundesgesetzliche Bewilligungsverfahren den in § 93 Abs. 1 angeführten Verfahren gleichstellen, wenn gewährleistet ist, daß in diesen Verfahren die Arbeitnehmerschutzbelange in gleicher Weise berücksichtigt werden wie in einem Arbeitsstättenbewilligungsverfahren. Eine solche Verordnung darf nur im Einvernehmen mit dem für dieses bundesgesetzliche Bewilligungsverfahren zuständigen Bundesminister erlassen werden.
 (3) Abs. 2 gilt für die Gleichstellung weiterer bundesgesetzlicher Bewilligungsverfahren mit den in § 94 Abs. 1 angeführten Verfahren sinngemäß mit der Maßgabe, daß eine Gleichstellung zu erfolgen hat, wenn im Hinblick auf den Verfahrensgegenstand Auswirkungen auf den Arbeitnehmerschutz zu erwarten sind und das Verfahren zur Berücksichtigung des Arbeitnehmerschutzes geeignet ist.
+(4) Sehen gesetzliche Bestimmungen vor, dass im Genehmigungsverfahren Gutachten oder öffentliche Urkunden beizugeben sind, kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung festlegen, in welcher Weise die Erfordernisse des Arbeitnehmerschutzes in den Gutachten oder öffentlichen Urkunden zu berücksichtigen sind und deren Einhaltung nachzuweisen ist. Darüber hinaus kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung auch festlegen, in welcher Weise die Erfordernisse des Arbeitnehmerschutzes in Verwaltungsverfahren zu berücksichtigen sind und deren Einhaltung nachzuweisen ist. § 12 des Arbeitsinspektionsgesetzes 1993 (ArbIG), BGBl. Nr. 27/1993, bleibt unberührt.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12113640","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
@@ -1622,7 +1628,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (5) Für die Gesundheitsüberwachung bei Druckluft- und Taucherarbeiten gilt § 119.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40026513","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 113","id":"NOR40137989","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Fachkenntnisse**
 § 113. (1) §§ 62 und 63 Abs. 1 und 2 treten erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über den Nachweis der Fachkenntnisse in Kraft, soweit im folgenden nicht anderes bestimmt wird.
@@ -1633,6 +1639,7 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter des Verbandes der Ele
 (4) Zeugnisse über den Nachweis der Fachkenntnisse nach den in Abs. 2 angeführten Bestimmungen, Bescheide gemäß Abs. 3 sowie Bescheide gemäß § 10 Abs. 2 der Verordnung BGBl. Nr. 441/1975 und § 8 Abs. 2 der Verordnung BGBl. Nr. 10/1982 gelten als Nachweis der Fachkenntnisse gemäß § 62 dieses Bundesgesetzes. Für den Entzug dieser Nachweise gilt § 63 Abs. 4 bis 6.
 (4a) Arbeitnehmer, die bereits vor dem 15. Februar 1976 gemäß § 15 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, beschäftigt wurden, dürfen ohne Nachweis der Fachkenntnisse weiter beschäftigt werden. Zeugnisse oder sonstige Bescheinigungen gemäß § 15 Abs. 3 der Verordnung BGBl. Nr. 441/1975 gelten als Nachweis der Fachkenntnisse im Sinne dieses Bundesgesetzes.
 (5) Für die Fachkenntnisse bei Taucherarbeiten gilt § 119 dieses Bundesgesetzes, bei Arbeiten in Steinbrüchen, Lehm-, Ton-, Sand- und Kiesgruben sowie beim Anlegen und Abtragen von Halden gilt § 123 Abs. 2 dieses Bundesgesetzes.
+(6) Die vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 63 Abs. 1 dieses Bundesgesetzes vor dem 1. Juli 2012 erteilten Ermächtigungen zur Ausstellung von Zeugnissen zum Nachweis der Fachkenntnisse bleiben bis zu einem allfälligen Widerruf gemäß § 14 Abs. 4 der Fachkenntnisnachweis-Verordnung – FKV, BGBl. II Nr. 13/2007, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz unberührt.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40026514","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
@@ -1829,6 +1836,12 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 - 2. die Ermächtigung eines arbeitsmedizinischen Zentrums gemäß § 22c des Arbeitnehmerschutzgesetzes zum Gegenstand haben.
 (2) Abs. 1 gilt sinngemäß für die zum Zeitpunkt des Inkrafttretens einer Verordnung nach diesem Bundesgesetz anhängigen Verfahren.
 
+## § 127a
+<!-- {"label":"§ 127a","id":"NOR40137993","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+**Verkehrswesen**
+§ 127a. Die Verordnung über die Berücksichtigung der Erfordernisse des Arbeitnehmerschutzes und über den Nachweis der Einhaltung in Genehmigungsverfahren des Verkehrswesens (Arbeitnehmerschutzverordnung Verkehr 2011 – AVO Verkehr 2011), BGBl. II Nr. 17/2012, gilt als Verordnung gemäß § 101 Abs. 4 dieses Bundesgesetzes.
+
 ## § 128
 <!-- {"label":"§ 128","id":"NOR12109025","since":"1995-01-01"} -->
 
@@ -1920,12 +1933,10 @@ Der 4. Teil der Schiffahrtsanlagenverordnung, BGBl. Nr. 334/1991, gilt bis zum I
 (10) § 63 Abs. 3 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40026526","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 132","id":"NOR40137991","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Vollziehung**
-§ 132. (1) Der Bundesminister für Verkehr, Innovation und Technologie hat in Durchführung dieses Bundesgesetzes durch Verordnung besondere Regelungen für Betriebe und Tätigkeiten zu erlassen, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, soweit Abweichungen von den nach diesem Bundesgesetz erlassenen Verordnungen des Bundesministers für Wirtschaft und Arbeit oder spezifische Regelungen erforderlich sind.
-(2) Im Übrigen ist mit der Vollziehung dieses Bundesgesetzes betraut:
-- 1. soweit es sich um Betriebe oder Tätigkeiten handelt, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, der Bundesminister für Verkehr, Innovation und Technologie,
-- 2. zur Vollziehung des § 123 Abs. 4 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
-- 3. zur Vollziehung des § 63 Abs. 3, soweit er sich auf die Bescheinigung über die Verlässlichkeit bezieht, und des § 63 Abs. 5 der Bundesminister für Inneres,
-- 4. im Übrigen der Bundesminister für Wirtschaft und Arbeit.
+§ 132. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
+- 1. hinsichtlich des § 123 Abs. 4 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
+- 2. hinsichtlich des § 63 Abs. 3, soweit er sich auf die Bescheinigung über die Verlässlichkeit bezieht, und des § 63 Abs. 5 der Bundesminister für Inneres,
+- 3. im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.

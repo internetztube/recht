@@ -677,7 +677,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40146934","since":"2011-07-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40146935","since":"2012-07-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -1875,15 +1875,6 @@ An die Stelle der Beträge von 11 492,50 € und 17 323,58 € treten ab 1. Jän
 - 1. Wird im Bericht der Kommission eine Abweichung bei den Annahmen in Bezug auf die periodenbezogene Lebenserwartung und daraus resultierende Mehraufwendungen für das Pensionssystem festgestellt (§ 108e Abs. 9 Z 4), so hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz der Bundesregierung Vorschläge zur Sicherung der Nachhaltigkeit der Finanzierung zu erstatten. Dabei ist auf eine gleichmäßige Verteilung der Maßnahmen auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ zu achten.
 - 2. Wird im Bericht der Kommission eine Abweichung bei den – den Langfristszenarien zugrunde liegenden – sonstigen demographischen und wirtschaftlichen Annahmen festgestellt (§ 108e Abs. 9 Z 5), so hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz Maßnahmen zur Sicherung der langfristigen Finanzierung vorzuschlagen. Dabei ist auf eine gleichmäßige Verteilung der Maßnahmen auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ zu achten.
 (3) Die Bundesregierung hat auf der Grundlage der Berichte nach Abs. 2 dem Nationalrat einen „Bericht über die finanzielle Lage des Pensionssystems und die zu seiner Sicherung dienenden Maßnahmen“ vorzulegen.
-
-## § 79b
-<!-- {"label":"§ 79b","id":"NOR40060026","since":"2005-01-01"} -->
-
-**Teilversicherungs-, Ersatzzeiten- und Wanderversicherungsbericht**
-§ 79b. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jedes dritte Kalenderjahr, beginnend mit dem Kalenderjahr 2006, jeweils bis zum 30. November, der Bundesregierung einen Bericht vorzulegen über
-- 1. das Ausmaß der im abgelaufenen Kalenderjahr erworbenen Versicherungszeiten nach den §§ 8 Abs. 1 Z 2 lit. a bis g und 225 Abs. 1 Z 8 dieses Bundesgesetzes, nach § 3 Abs. 3 GSVG und nach § 4a BSVG samt den zugrunde liegenden Beitragsleistungen;
-- 2. das Ausmaß der Aufwendungen der Pensionsversicherungsträger für die Anrechnung der Versicherungszeiten nach Z 1 und der entsprechenden Ersatzzeiten bei Pensionsneuzuerkennungen im abgelaufenen Kalenderjahr;
-- 3. die beitrags- und leistungsrechtlichen Auswirkungen der Wanderversicherung nach § 251a dieses Bundesgesetzes, nach § 129 GSVG und nach § 120 BSVG.
 
 ## § 79c
 <!-- {"label":"§ 79c","id":"NOR40134252","since":"2011-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
@@ -6040,14 +6031,14 @@ eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherung
 (3) Ist eine Klage auf Zuerkennung einer Pension nach Abs. 2 zurückgezogen worden und wird vor Ablauf von neun Monaten nach dem Zeitpunkt der Klagszurückziehung der Antrag auf Zuerkennung einer Pension nach Abs. 2 neuerlich eingebracht, ohne dass eine wesentliche Änderung der zuletzt festgestellten Minderung der Arbeitsfähigkeit glaubhaft bescheinigt oder innerhalb einer vom Versicherungsträger gesetzten angemessenen Frist bescheinigt wird, so ist der Antrag zurückzuweisen.
 
 ## § 363
-<!-- {"label":"§ 363","id":"NOR40121056","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 363","id":"NOR40137767","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Unfallmeldung**
 § 363. (1) Die Dienstgeber und die sonstigen meldepflichtigen Personen oder Stellen (§§ 33 bis 37, 39) haben jeden Arbeitsunfall, durch den eine unfallversicherte Person getötet oder mehr als drei Tage völlig oder teilweise arbeitsunfähig geworden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung auf einem von diesem aufzulegenden Vordruck in dreifacher Ausfertigung zu melden. Auf die gleiche Weise haben die meldepflichtigen Personen (Stellen) die Berufskrankheit eines Unfallversicherten binnen fünf Tagen nach dem Beginn der Krankheit (§ 120 Z. 1) dem zuständigen Träger der Unfallversicherung zu melden. Im Falle einer Arbeitskräfteüberlassung obliegen diese Meldepflichten dem/der Beschäftiger/Beschäftigerin nach § 3 Abs. 3 des Arbeitskräfteüberlassungsgesetzes.
 (2) Der Arzt, der bei einem Versicherten eine Berufskrankheit oder Krankheitserscheinungen feststellt, die den begründeten Verdacht einer solchen Krankheit rechtfertigen, hat diese Feststellung dem zuständigen Träger der Unfallversicherung binnen fünf Tagen auf einem von diesem aufzulegenden Vordruck in dreifacher Ausfertigung zu melden. Der Versicherungsträger hat dem Arzt hiefür eine Vergütung von 5,81 € zu leisten. Ein Arzt, welcher der ihm obliegenden Verpflichtung zur Erstattung der Meldung nicht oder nicht rechtzeitig nachkommt, begeht eine Verwaltungsübertretung und ist, wenn er nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geld bis zu 440 €, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen zu bestrafen.
 (3) Der Träger der Unfallversicherung hat eine der bei ihm eingelangten Ausfertigungen der Meldung eines Arbeitsunfalles oder einer Berufskrankheit unverzüglich weiterzuleiten
 - 1. an das zuständige Arbeitsinspektorat, wenn der Unfall (die Berufskrankheit) den Dienstnehmer eines Betriebes betraf, der nach dem Arbeitsinspektionsgesetz 1993, BGBl. Nr. 27, in der jeweils geltenden Fassung dem Wirkungsbereich der Arbeitsinspektion unterliegt;
-- 2. an das Verkehrs-Arbeitsinspektorat, wenn der Unfall (die Berufskrankheit) den Dienstnehmer eines Betriebes betraf, der nach dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, in der jeweils geltenden Fassung dem Wirkungsbereich des Verkehrs-Arbeitsinspektorates unterliegt;
+(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 35/2012)
 - 3. an die zuständige Land- und Forstwirtschaftsinspektion, wenn der Unfall (die Berufskrankheit) den Dienstnehmer eines Betriebes betraf, der nach dem Landarbeitsgesetz 1984, BGBl. Nr. 287, in der jeweils geltenden Fassung dem Wirkungsbereich der Land- und Forstwirtschaftsinspektion unterliegt.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 1/2002)
 Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der Unfallversicherung dem Arbeitsinspektionsarzt beim Zentralarbeitsinspektorat unverzüglich zu übersenden.
@@ -6060,12 +6051,12 @@ Eine weitere Ausfertigung der Meldung einer Berufskrankheit hat der Träger der 
 § 364. Der Unfallversicherungsträger läßt nach Einlangen einer Unfallmeldung unverzüglich die Tatsachen feststellen, welche für die Ermittlung, ob und in welcher Höhe eine Entschädigung in Betracht kommt, erforderlich sind.
 
 ## § 365
-<!-- {"label":"§ 365","id":"NOR40083114","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2006"} -->
+<!-- {"label":"§ 365","id":"NOR40137768","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Behördliche Erhebung von Arbeitsunfällen.**
 § 365. (1) Ein Arbeitsunfall ist behördlich zu erheben, wenn es der Träger der Unfallversicherung bei der nach dem Unfallorte zuständigen Bezirksverwaltungsbehörde, sofern es sich aber um Betriebe handelt, die der Aufsicht der Bergbehörde unterstehen, beim Bundesministerium für Wirtschaft und Arbeit beantragt.
-(2) Unfallserhebungen sind nach Einlangen des Antrages ohne Verzug und in der Regel an Ort und Stelle vorzunehmen. Der Erhebung ist nach Möglichkeit der Versehrte beizuziehen. Außerdem sind von der Vornahme der Erhebung der Träger der Unfallversicherung, das zuständige Arbeitsinspektorat (Verkehrs-Arbeitsinspektorat, Land- und Forstwirtschaftsinspektion) sowie, wenn der Unfall einen Dienstnehmer betroffen hat, der Dienstgeber und der Betriebsrat (die Vertrauensmänner) des Betriebes zu verständigen. Diese Stellen können sich durch Vertreter an der Erhebung beteiligen. Das Ergebnis der Erhebungen ist dem Unfallversicherungsträger sobald wie möglich mitzuteilen.
-(3) § 21 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27, und § 21 des Bundesgesetzes über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, beide in der jeweils geltenden Fassung, sowie die auf Grund des § 92 des Landarbeitsgesetzes 1984, BGBl. Nr. 287, in der jeweils geltenden Fassung erlassenen Ausführungsbestimmungen werden durch die Abs. 1 und 2 nicht berührt.
+(2) Unfallserhebungen sind nach Einlangen des Antrages ohne Verzug und in der Regel an Ort und Stelle vorzunehmen. Der Erhebung ist nach Möglichkeit der Versehrte beizuziehen. Außerdem sind von der Vornahme der Erhebung der Träger der Unfallversicherung, das zuständige Arbeitsinspektorat (Land- und Forstwirtschaftsinspektion) sowie, wenn der Unfall einen Dienstnehmer betroffen hat, der Dienstgeber und der Betriebsrat (die Vertrauensmänner) des Betriebes zu verständigen. Diese Stellen können sich durch Vertreter an der Erhebung beteiligen. Das Ergebnis der Erhebungen ist dem Unfallversicherungsträger sobald wie möglich mitzuteilen.
+(3) § 21 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27/1993, und die auf Grund des § 92 des Landarbeitsgesetzes 1984, BGBl. Nr. 287/1984, erlassenen Ausführungsbestimmungen werden durch die Abs. 1 und 2 nicht berührt.
 
 ## § 366
 <!-- {"label":"§ 366","id":"NOR12093915","since":"1956-01-01"} -->

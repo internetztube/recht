@@ -1676,7 +1676,7 @@ ferner Name, Sitz und Rechtsform der Unternehmen, deren unbeschränkt haftender 
 - 9. das Bestehen einer wechselseitigen Beteiligung (§ 228 Abs. 1) unter Angabe des beteiligten Unternehmens.
 
 ## § 241
-<!-- {"label":"§ 241","id":"NOR40069946","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 241","id":"NOR40137583","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Unterlassen von Angaben**
 § 241. (1) Die Berichterstattung kann ausnahmsweise unterbleiben, soweit es die nationale Sicherheit des Bundes oder das wirtschaftliche Wohl des Bundes, der Länder, der Gemeinden oder Gemeindeverbände erfordert.
@@ -1685,7 +1685,7 @@ ferner Name, Sitz und Rechtsform der Unternehmen, deren unbeschränkt haftender 
 - 2. nach vernünftiger unternehmerischer Beurteilung geeignet sind, dem Unternehmen oder dem anderen Unternehmen einen erheblichen Nachteil zuzufügen.
 Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn das Unternehmen, über das gemäß § 238 Z 2 zu berichten ist, seinen Jahresabschluß nicht offenzulegen hat und das berichtende Unternehmen weniger als die Hälfte der Anteile besitzt. Die Anwendung der Ausnahmeregelung gemäß Z 2 ist im Anhang anzugeben.
 (3) Bei der Berichterstattung gemäß § 238 Z 3 brauchen Einzelheiten nicht angegeben zu werden, soweit die Angaben nach vernünftiger kaufmännischer Beurteilung geeignet sind, dem Unternehmen oder einem verbundenen Unternehmen einen erheblichen Nachteil zuzufügen. Die Anwendung der Ausnahmeregelung ist im Anhang anzugeben.
-(4) Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 3 und 4 weniger als drei Personen, so kann sie unterbleiben.
+(4) Betrifft die Aufschlüsselung gemäß § 239 Abs. 1 Z 3 und 4 weniger als drei Personen, so kann sie außer in den Fällen des § 243b Abs. 2 Z 3 unterbleiben.
 
 ## § 242
 <!-- {"label":"§ 242","id":"NOR40098005","since":"2008-06-01","amended_by":"BGBl. I Nr. 70/2008"} -->
@@ -1727,7 +1727,7 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (2) Eine Gesellschaft, deren Aktien oder andere von ihr ausgegebene Wertpapiere zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind, hat im Lagebericht darüber hinaus die wichtigsten Merkmale des internen Kontroll- und des Risikomanagementsystems im Hinblick auf den Rechnungslegungsprozess zu beschreiben.
 
 ## § 243b
-<!-- {"label":"§ 243b","id":"NOR40109005","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 243b","id":"NOR40137584","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Corporate Governance-Bericht**
 § 243b. (1) Eine Aktiengesellschaft, deren Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind oder die ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und deren Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinn des § 1 Z 9 WAG 2007 gehandelt werden, hat einen Corporate Governance-Bericht aufzustellen, der zumindest die folgenden Angaben enthält:
@@ -1737,7 +1737,8 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 - 4. wenn sie beschließt, keinem Kodex im Sinn der Z 1 zu entsprechen, eine Begründung hiefür.
 (2) In diesem Bericht sind anzugeben:
 - 1. die Zusammensetzung und die Arbeitsweise des Vorstands und des Aufsichtsrats sowie seiner Ausschüsse;
-- 2. welche Maßnahmen zur Förderung von Frauen im Vorstand, im Aufsichtsrat und in leitenden Stellungen (§ 80 AktG) der Gesellschaft gesetzt wurden.
+- 2. welche Maßnahmen zur Förderung von Frauen im Vorstand, im Aufsichtsrat und in leitenden Stellungen (§ 80 AktG) der Gesellschaft gesetzt wurden;
+- 3. die Gesamtbezüge der einzelnen Vorstandsmitglieder (§ 239 Abs. 1 Z 4 lit. a) und die Grundsätze der Vergütungspolitik.
 
 ## § 244
 <!-- {"label":"§ 244","id":"NOR40109006","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->

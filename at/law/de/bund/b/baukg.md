@@ -185,13 +185,9 @@ Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie in Art. II des 
 (6) § 12 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40026541","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40138007","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Vollziehung**
-§ 12. (1) Für die Überwachung der Einhaltung dieses Bundesgesetzes ist zuständig:
-- 1. die Verkehrs-Arbeitsinspektion, soweit es sich um Betriebe oder Tätigkeiten handelt, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion (VAIG 1994), BGBl. Nr. 650/1994, unterliegen,
-- 2. im übrigen die Arbeitsinspektion.
-(2) Das Bundesgesetz über die Arbeitsinspektion (Arbeitsinspektionsgesetz 1993 - ArbIG), BGBl. Nr. 27, und das VAIG 1994 sind anzuwenden. Dies gilt mit der Maßgabe, daß die Aufgaben und Befugnisse, die der Arbeitsinspektion und der Verkehrs-Arbeitsinspektion nach dem ArbIG und dem VAIG 1994 gegenüber Arbeitgebern obliegen, auch gegenüber Bauherren, Projektleitern und Koordinatoren für Sicherheit und Gesundheitsschutz gelten und daß die im ArbIG und im VAIG 1994 für Arbeitgeber vorgesehenen Pflichten auch für Bauherren, Projektleiter und Koordinatoren für Sicherheit und Gesundheitsschutz gelten.
-(3) Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. soweit es sich um Betriebe oder Tätigkeiten handelt, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, der Bundesminister für Verkehr, Innovation und Technologie,
-- 2. im übrigen der Bundesminister für Wirtschaft und Arbeit.
+§ 12. (1) Für die Überwachung der Einhaltung dieses Bundesgesetzes ist die Arbeitsinspektion zuständig.
+(2) Das Bundesgesetz über die Arbeitsinspektion (Arbeitsinspektionsgesetz 1993 – ArbIG) ist anzuwenden. Dies gilt mit der Maßgabe, dass die Aufgaben und Befugnisse, die der Arbeitsinspektion nach dem ArbIG gegenüber Arbeitgebern obliegen, auch gegenüber Bauherren, Projektleitern und Koordinatoren für Sicherheit und Gesundheitsschutz und die im ArbIG vorgesehenen Arbeitgeberpflichten auch für Bauherren, Projektleiter und Koordinatoren für Sicherheit und Gesundheitsschutz gelten.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
