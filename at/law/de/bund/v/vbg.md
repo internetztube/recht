@@ -81,7 +81,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 
 **Aufnahme**
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
-  - 1. a) bei Verwendungen gemäß § 6c die österreichische Staatsbürgerschaft,
+  - 1. a) bei Verwendungen gemäß § 6c Abs. 1 die österreichische Staatsbürgerschaft,
   - b) bei sonstigen Verwendungen die österreichische Staatsbürgerschaft oder unbeschränkter Zugang zum österreichischen Arbeitsmarkt,
 - 2. die volle Handlungsfähigkeit, ausgenommen ihre Beschränkung wegen Minderjährigkeit,
 - 3. die persönliche und fachliche Eignung für die Erfüllung der Aufgaben, die mit der vorgesehenen Verwendung verbunden sind, sowie die Erfüllung der in besonderen Vorschriften festgesetzten Bedingungen, und
@@ -1124,7 +1124,7 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 - f) wenn der Vertragsbedienstete sich eine im § 27g Abs. 2 angeführte Bescheinigung arglistig beschafft oder mißbräuchlich verwendet.
 (3) Ist ein strafgerichtliches Urteil gegen einen Vertragsbediensteten ergangen, das nach den bestehenden gesetzlichen Vorschriften den Verlust jedes öffentlichen Amtes unmittelbar zur Folge hat, so gilt das Dienstverhältnis mit dem Zeitpunkt der Rechtskraft des Urteiles als aufgelöst und jeder Anspruch des Vertragsbediensteten aus dem Dienstvertrag als erloschen.
 (4) Das gleiche gilt
-- 1. bei Vertragsbediensteten in einer gemäß § 6c Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
+- 1. bei Vertragsbediensteten in einer gemäß § 6c Abs. 1 Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
 - 2. bei anderen Vertragsbediensteten für den Fall des Wegfalls der Erfüllung der Aufnahmeerfordernisse gemäß § 3 Abs. 1 Z 1 lit. b, wenn nicht die Nachsicht nach § 3 Abs. 2 vor dem Wegfall erteilt worden ist.
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
