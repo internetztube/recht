@@ -92,7 +92,7 @@ Artikel 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihr
 (4) Wer die Erfüllung der Wehrpflicht aus Gewissensgründen verweigert und hievon befreit wird, hat die Pflicht, einen Ersatzdienst (Zivildienst) zu leisten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40136979","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"Art. 10","id":"NOR40139503","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung; Verfassungsgerichtsbarkeit; Verwaltungsgerichtsbarkeit;
@@ -121,7 +121,7 @@ Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgende
 (6) (Anm.: aufgehoben durch BGBl. Nr. 1013/1994)
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40060448","since":"2005-01-01","amended_by":"BGBl. I Nr. 118/2004"} -->
+<!-- {"label":"Art. 11","id":"NOR40139504","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft;
@@ -194,7 +194,7 @@ Artikel 14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Geb
 (11) (Anm.: Aufgehoben durch Art. I Z 2 BVG, BGBl. Nr. 316/1975.)
 
 ## Art. 14a
-<!-- {"label":"Art. 14a","id":"NOR40064336","since":"2005-06-10","amended_by":"BGBl. I Nr. 31/2005"} -->
+<!-- {"label":"Art. 14a","id":"NOR40139506","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 14a. (1) Auf dem Gebiet des land- und forstwirtschaftlichen Schulwesens sowie auf dem Gebiet des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime, ferner in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer und Erzieher an den unter diesen Artikel fallenden Schulen und Schülerheimen sind Gesetzgebung und Vollziehung Landessache, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Angelegenheiten des Hochschulwesens gehören nicht zum land- und forstwirtschaftlichen Schulwesen.
 (2) Bundessache ist die Gesetzgebung und Vollziehung in folgenden Angelegenheiten:
@@ -220,7 +220,7 @@ In den auf Grund der Bestimmungen unter lit. b ergehenden Bundesgesetzen kann di
 (8) Art. 14 Abs. 10 gilt sinngemäß.
 
 ## Art. 14b
-<!-- {"label":"Art. 14b","id":"NOR40031753","since":"2003-01-01","amended_by":"BGBl. I Nr. 99/2002"} -->
+<!-- {"label":"Art. 14b","id":"NOR40139507","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 14b. (1) Bundessache ist die Gesetzgebung in den Angelegenheiten des öffentlichen Auftragswesens, soweit diese nicht unter Abs. 3 fallen.
 (2) Die Vollziehung in den Angelegenheiten des Abs. 1 ist
@@ -252,7 +252,7 @@ Gemeinden gelten unabhängig von der Zahl ihrer Einwohner als Rechtsträger, die
 (6) Die für die Durchführung der Nachprüfungsverfahren zuständigen Verwaltungsbehörden können gesetzlich auch zur Kontrolle der in Art. 19 Abs. 1 bezeichneten obersten Organe der Vollziehung, der Gemeinden und der Gemeindeverbände und von Privaten berufen werden.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR40129739","since":"2011-10-01","amended_by":"BGBl. I Nr. 60/2011"} -->
+<!-- {"label":"Art. 15","id":"NOR40139659","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Art. 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
@@ -290,7 +290,7 @@ Artikel 16. (1) Die Länder können in Angelegenheiten, die in ihren selbständi
 Artikel 17. Durch die Bestimmungen der Art. 10 bis 15 über die Zuständigkeit in Gesetzgebung und Vollziehung wird die Stellung des Bundes und der Länder als Träger von Privatrechten in keiner Weise berührt.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"NOR40045745","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 18","id":"NOR40139660","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 18. (1) Die gesamte staatliche Verwaltung darf nur auf Grund der Gesetze ausgeübt werden.
 (2) Jede Verwaltungsbehörde kann auf Grund der Gesetze innerhalb ihres Wirkungsbereiches Verordnungen erlassen.
@@ -336,7 +336,7 @@ Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Ang
 (6) In den Fällen des Abs. 5 besteht kein Anspruch auf eine gleichwertige Verwendung.
 
 ## Art. 22
-<!-- {"label":"Art. 22","id":"NOR12002696","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 22","id":"NOR40139663","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 22. Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzmäßigen Wirkungsbereiches zur wechselseitigen Hilfeleistung verpflichtet.
 
@@ -396,7 +396,7 @@ ausdrücklich und so rechtzeitig zu unterrichten, dass dem Nationalrat und dem B
 (4) Hat der Bundesrat eine Stellungnahme zu einem Vorhaben erstattet, das auf die Erlassung eines verbindlichen Rechtsaktes gerichtet ist, der entweder die Erlassung bundesverfassungsgesetzlicher Bestimmungen erfordern würde, durch die die Zuständigkeit der Länder in Gesetzgebung oder Vollziehung gemäß Art. 44 Abs. 2 eingeschränkt wird, oder Regelungen enthält, die nur durch solche Bestimmungen getroffen werden könnten, so darf der zuständige Bundesminister bei Verhandlungen und Abstimmungen in der Europäischen Union nur aus zwingenden integrations- und außenpolitischen Gründen von dieser Stellungnahme abweichen. Eine Abweichung ist jedenfalls nur zulässig, wenn ihr der Bundesrat innerhalb angemessener Frist nicht widerspricht. Der zuständige Bundesminister hat dem Bundesrat nach der Abstimmung in der Europäischen Union unverzüglich Bericht zu erstatten und ihm gegebenenfalls die Gründe mitzuteilen, aus denen er von der Stellungnahme abgewichen ist.
 
 ## Art. 23f
-<!-- {"label":"Art. 23f","id":"NOR40119806","since":"2010-08-01","amended_by":"BGBl. I Nr. 57/2010"} -->
+<!-- {"label":"Art. 23f","id":"NOR40139664","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 23f. (1) Der Nationalrat und der Bundesrat üben die im Vertrag über die Europäische Union, im Vertrag über die Arbeitsweise der Europäischen Union und in den diesen Verträgen beigegebenen Protokollen in der jeweils geltenden Fassung vorgesehenen Zuständigkeiten der nationalen Parlamente aus.
 (2) Jeder Bundesminister berichtet dem Nationalrat und dem Bundesrat zu Beginn jedes Jahres über die in diesem Jahr zu erwartenden Vorhaben des Rates und der Kommission sowie über die voraussichtliche österreichische Position zu diesen Vorhaben.
@@ -591,7 +591,7 @@ Artikel 42. (1) Jeder Gesetzesbeschluss des Nationalrates ist unverzüglich von 
 (5) Insoweit Gesetzesbeschlüsse des Nationalrates die Geschäftsordnung des Nationalrates, die Auflösung des Nationalrates, ein Bundesgesetz, mit dem nähere Bestimmungen über die Erstellung des Bundesfinanzrahmengesetzes, des Bundesfinanzgesetzes und über die sonstige Haushaltsführung des Bundes getroffen werden, ein Bundesfinanzrahmengesetz, ein Bundesfinanzgesetz, eine vorläufige Vorsorge im Sinne von Art. 51a Abs. 4 oder eine Verfügung über Bundesvermögen, die Übernahme oder Umwandlung einer Haftung des Bundes, das Eingehen oder die Umwandlung einer Finanzschuld des Bundes oder die Genehmigung eines Bundesrechnungsabschlusses betreffen, steht dem Bundesrat keine Mitwirkung zu.
 
 ## Art. 43
-<!-- {"label":"Art. 43","id":"NOR40045766","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 43","id":"NOR40139665","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 43. Einer Volksabstimmung ist jeder Gesetzesbeschluss des Nationalrates nach Beendigung des Verfahrens gemäß Art. 42, jedoch vor seiner Beurkundung durch den Bundespräsidenten, zu unterziehen, wenn der Nationalrat es beschließt oder die Mehrheit der Mitglieder des Nationalrates es verlangt.
 
@@ -628,7 +628,7 @@ Artikel 47. (1) Das verfassungsmäßige Zustandekommen der Bundesgesetze wird du
 Artikel 48. Bundesgesetze und gemäß Art. 50 Abs. 1 genehmigte Staatsverträge werden mit Berufung auf den Beschluss des Nationalrates, Bundesgesetze, die auf einer Volksabstimmung beruhen, mit Berufung auf das Ergebnis der Volksabstimmung kundgemacht.
 
 ## Art. 49
-<!-- {"label":"Art. 49","id":"NOR40045881","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 49","id":"NOR40152501","since":"2012-07-01","amended_by":"BGBl. I Nr. 114/2013"} -->
 
 Artikel 49. (1) Die Bundesgesetze sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Soweit nicht ausdrücklich anderes bestimmt ist, treten sie mit Ablauf des Tages ihrer Kundmachung in Kraft und gelten für das gesamte Bundesgebiet.
 (2) Die gemäß Art. 50 Abs. 1 genehmigten Staatsverträge sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Anlässlich der Genehmigung eines in Art. 50 bezeichneten Staatsvertrages kann der Nationalrat beschließen, auf welche andere Weise die Kundmachung des Staatsvertrages oder einzelner genau zu bezeichnender Teile desselben zu erfolgen hat; solche Beschlüsse des Nationalrates sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Soweit nicht ausdrücklich anderes bestimmt ist, treten gemäß Art. 50 Abs. 1 genehmigte Staatsverträge mit Ablauf des Tages ihrer Kundmachung - im Fall des zweiten Satzes mit Ablauf des Tages der Kundmachung des Beschlusses des Nationalrates - in Kraft und gelten für das gesamte Bundesgebiet; dies gilt nicht für Staatsverträge, die durch Erlassung von Gesetzen zu erfüllen sind (Art. 50 Abs. 2).
@@ -656,7 +656,7 @@ Artikel 49b. (1) Eine Volksbefragung über eine Angelegenheit von grundsätzlich
 (3) Volksbefragungen sind unter sinngemäßer Anwendung von Art. 45 und 46 durchzuführen. Stimmberechtigt bei Volksbefragungen ist, wer am Befragungstag das Wahlrecht zum Nationalrat besitzt. Die Bundeswahlbehörde hat das Ergebnis einer Volksbefragung dem Nationalrat sowie der Bundesregierung vorzulegen.
 
 ## Art. 50
-<!-- {"label":"Art. 50","id":"NOR40094601","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 50","id":"NOR40139667","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **E. Mitwirkung des Nationalrates und des Bundesrates an der Vollziehung des Bundes**
 Artikel 50. (1) Der Abschluss von
@@ -1154,7 +1154,7 @@ Artikel 96. (1) Die Mitglieder des Landtages genießen die gleiche Immunität wi
 (3) Durch Landesgesetz kann für Mitglieder des Landtages, die aus Anlass ihrer Wahl in den Bundesrat oder in die Landesregierung auf ihr Mandat verzichten, eine dem Art. 56 Abs. 2 bis 4 entsprechende Regelung getroffen werden.
 
 ## Art. 97
-<!-- {"label":"Art. 97","id":"NOR40045809","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 97","id":"NOR40139680","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 97. (1) Zu einem Landesgesetz sind der Beschluss des Landtages, die Beurkundung und Gegenzeichnung nach den Bestimmungen der Landesverfassung und die Kundmachung durch den Landeshauptmann im Landesgesetzblatt erforderlich.
 (2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muss hiezu die Zustimmung der Bundesregierung eingeholt werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen von dem Tage, an dem der Gesetzesbeschluss beim Bundeskanzleramt eingelangt ist, dem Landeshauptmann mitgeteilt hat, dass die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
@@ -1162,7 +1162,7 @@ Artikel 97. (1) Zu einem Landesgesetz sind der Beschluss des Landtages, die Beur
 (4) Die im Abs. 3 bezeichneten Verordnungen dürfen jedenfalls nicht eine Abänderung landesverfassungsgesetzlicher Bestimmungen bedeuten und weder eine dauernde finanzielle Belastung des Landes, noch eine finanzielle Belastung des Bundes oder der Gemeinden, noch finanzielle Verpflichtungen der Staatsbürger, noch eine Veräußerung von Staatsgut, noch Maßnahmen in den im Art. 12 Abs. 1 Z 6 bezeichneten Angelegenheiten, noch endlich solche in Angelegenheiten der Kammern für Arbeiter und Angestellte auf land- und forstwirtschaftlichem Gebiet zum Gegenstand haben.
 
 ## Art. 98
-<!-- {"label":"Art. 98","id":"NOR40045810","since":"2004-01-01"} -->
+<!-- {"label":"Art. 98","id":"NOR40211954","since":"2019-02-01","amended_by":"BGBl. I Nr. 14/2019"} -->
 
 Artikel 98. (1) Alle Gesetzesbeschlüsse der Landtage sind unmittelbar nach der Beschlussfassung des Landtages vor ihrer Kundmachung vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben.
 (2) Wegen Gefährdung von Bundesinteressen kann die Bundesregierung gegen den Gesetzesbeschluss eines Landtages binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluss beim Bundeskanzleramt eingelangt ist, einen mit Gründen versehenen Einspruch erheben. Wenn dem Bund vor Einleitung des Gesetzgebungsverfahrens über den Gesetzesbeschluss Gelegenheit zur Stellungnahme zum zugrunde liegenden Entwurf gegeben worden ist, darf sich der Einspruch nur auf einen behaupteten Eingriff in die Zuständigkeit des Bundes gründen. Im Falle eines Einspruches darf der Gesetzesbeschluss nur kundgemacht werden, wenn ihn der Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder wiederholt.
@@ -1190,7 +1190,7 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR40130505","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"Art. 102","id":"NOR40139682","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeidirektionen, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Art. 20 Abs. 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Abs. 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden besorgt werden:
@@ -1282,7 +1282,7 @@ Artikel 116a. (1) Zur Besorgung ihrer Angelegenheiten können sich Gemeinden dur
 Artikel 116b. Gemeinden eines Landes können untereinander Vereinbarungen über ihren jeweiligen Wirkungsbereich abschließen, wenn die Landesgesetzgebung dies vorsieht. Die Landesgesetzgebung hat dabei auch Regelungen über die Kundmachung derartiger Vereinbarungen sowie über die Entscheidung von Meinungsverschiedenheiten zu treffen. Für Vereinbarungen von Gemeinden verschiedener Länder gilt Art. 116a Abs. 6 sinngemäß.
 
 ## Art. 117
-<!-- {"label":"Art. 117","id":"NOR40087994","since":"2007-07-01","amended_by":"BGBl. I Nr. 27/2007"} -->
+<!-- {"label":"Art. 117","id":"NOR40139687","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 117. (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
   - a) der Gemeinderat, das ist ein von den Wahlberechtigten der Gemeinde zu wählender allgemeiner Vertretungskörper;
@@ -1297,7 +1297,7 @@ Artikel 117. (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
 (8) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann der Landesgesetzgeber die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
 ## Art. 118
-<!-- {"label":"Art. 118","id":"NOR40045824","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 118","id":"NOR40139688","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 118. (1) Der Wirkungsbereich der Gemeinde ist ein eigener und ein vom Bund oder vom Land übertragener.
 (2) Der eigene Wirkungsbereich umfasst neben den im Art. 116 Abs. 2 angeführten Angelegenheiten alle Angelegenheiten, die im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet sind, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden. Die Gesetze haben derartige Angelegenheiten ausdrücklich als solche des eigenen Wirkungsbereiches der Gemeinde zu bezeichnen.
@@ -1481,7 +1481,7 @@ Artikel 127b. (1) Der Rechnungshof ist befugt, die Gebarung der gesetzlichen ber
 (4) Der Rechnungshof hat das Ergebnis seiner Überprüfung dem Vorsitzenden des satzungsgebenden Organs (Vertretungskörpers) der gesetzlichen beruflichen Vertretung bekanntzugeben. Dieser hat das Ergebnis der Überprüfung samt einer allfälligen Stellungnahme dazu dem satzungsgebenden Organ (Vertretungskörper) der gesetzlichen beruflichen Vertretung vorzulegen. Der Rechnungshof hat das Ergebnis der Überprüfung gleichzeitig auch der zur obersten Aufsicht über die gesetzliche berufliche Vertretung zuständigen Behörde mitzuteilen. Die Berichte des Rechnungshofes sind nach Vorlage an das satzungsgebende Organ (den Vertretungskörper) zu veröffentlichen.
 
 ## Art. 127c
-<!-- {"label":"Art. 127c","id":"NOR40123316","since":"2011-01-01","amended_by":"BGBl. I Nr. 98/2010"} -->
+<!-- {"label":"Art. 127c","id":"NOR40139690","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 127c. Ist in einem Land ein Landesrechnungshof eingerichtet, können durch Landesverfassungsgesetz folgende Regelungen getroffen werden:
 - 1. eine dem Art. 126a erster Satz entsprechende Bestimmung mit der Maßgabe, dass Art. 126a zweiter Satz auch in diesem Fall gilt;
@@ -1562,7 +1562,7 @@ behauptet wird. Der Verwaltungsgerichtshof erkennt außerdem über Beschwerden g
 (2) Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehörde absieht und die Bestimmung dieses Verhaltens der Behörde selbst überlässt, die Behörde aber von diesem freien Ermessen im Sinne des Gesetzes Gebrauch gemacht hat.
 
 ## Art. 131
-<!-- {"label":"Art. 131","id":"NOR40045843","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 131","id":"NOR40139693","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
 - 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet, nach Erschöpfung des Instanzenzuges;
@@ -1592,7 +1592,7 @@ Artikel 133. Ausgeschlossen von der Zuständigkeit des Verwaltungsgerichtshofes 
 - 4. die Angelegenheiten, über die in oberster Instanz die Entscheidung einer Kollegialbehörde zusteht, wenn nach dem die Einrichtung dieser Behörde regelnden Bundes- oder Landesgesetz unter den Mitgliedern sich wenigstens ein Richter befindet, auch die übrigen Mitglieder in Ausübung dieses Amtes an keine Weisungen gebunden sind, die Bescheide der Behörde nicht der Aufhebung oder Abänderung im Verwaltungsweg unterliegen und nicht, ungeachtet des Zutreffens dieser Bedingungen, die Anrufung des Verwaltungsgerichtshofes ausdrücklich für zulässig erklärt ist.
 
 ## Art. 134
-<!-- {"label":"Art. 134","id":"NOR40094815","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 134","id":"NOR40139696","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 134. (1) Der Verwaltungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten und der erforderlichen Zahl von sonstigen Mitgliedern (Senatspräsidenten und Räten).
 (2) Den Präsidenten, den Vizepräsidenten und die übrigen Mitglieder des Verwaltungsgerichtshofes ernennt der Bundespräsident auf Vorschlag der Bundesregierung. Die Bundesregierung erstattet ihre Vorschläge, soweit es sich nicht um die Stelle des Präsidenten oder des Vizepräsidenten handelt, auf Grund von Dreiervorschlägen der Vollversammlung des Verwaltungsgerichtshofes.
@@ -1666,7 +1666,7 @@ Artikel 140. (1) Der Verfassungsgerichtshof erkennt über Verfassungswidrigkeit 
 (7) Ist ein Gesetz wegen Verfassungswidrigkeit aufgehoben worden oder hat der Verfassungsgerichtshof gemäß Abs. 4 ausgesprochen, dass ein Gesetz verfassungswidrig war, so sind alle Gerichte und Verwaltungsbehörden an den Spruch des Verfassungsgerichtshofes gebunden. Auf die vor der Aufhebung verwirklichten Tatbestände mit Ausnahme des Anlassfalles ist jedoch das Gesetz weiterhin anzuwenden, sofern der Verfassungsgerichtshof nicht in seinem aufhebenden Erkenntnis anderes ausspricht. Hat der Verfassungsgerichtshof in seinem aufhebenden Erkenntnis eine Frist gemäß Abs. 5 gesetzt, so ist das Gesetz auf alle bis zum Ablauf dieser Frist verwirklichten Tatbestände mit Ausnahme des Anlassfalles anzuwenden.
 
 ## Art. 140a
-<!-- {"label":"Art. 140a","id":"NOR40045850","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 140a","id":"NOR40139704","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 140a. (1) Der Verfassungsgerichtshof erkennt über die Rechtswidrigkeit von Staatsverträgen. Dabei ist auf die mit Genehmigung des Nationalrates gemäß Art. 50 abgeschlossenen Staatsverträge und die gesetzändernden oder gesetzesergänzenden Staatsverträge gemäß Art. 16 Abs. 1 der Art. 140, auf alle anderen Staatsverträge der Art. 139 mit der Maßgabe anzuwenden, dass Staatsverträge, deren Gesetz- oder Verfassungswidrigkeit der Verfassungsgerichtshof feststellt, mit Ablauf des Tages der Kundmachung des Erkenntnisses von den zu ihrer Vollziehung berufenen Organen nicht anzuwenden sind, wenn der Verfassungsgerichtshof nicht eine Frist bestimmt, innerhalb welcher ein solcher Staatsvertrag weiter anzuwenden ist. Diese Frist darf bei den in Art. 50 bezeichneten Staatsverträgen und bei den Staatsverträgen gemäß Art. 16 Abs. 1, die gesetzändernd oder gesetzesergänzend sind, zwei Jahre, bei allen anderen Staatsverträgen ein Jahr nicht überschreiten.
 (2) Stellt der Verfassungsgerichtshof die Gesetz- oder Verfassungswidrigkeit eines Staatsvertrages fest, so tritt mit Ablauf des Tages der Kundmachung des Erkenntnisses eine diesen Staatsvertrag betreffende Anordnung des Bundespräsidenten nach Art. 65 Abs. 1 zweiter Satz oder ein Beschluss des Nationalrates nach Art. 50 Abs. 2 außer Kraft.
@@ -1732,7 +1732,7 @@ Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes nac
 (2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Art. 67.
 
 ## Art. 147
-<!-- {"label":"Art. 147","id":"NOR40094816","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 147","id":"NOR40139707","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
 (2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder und Ersatzmitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Vorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte des Dienststandes, die zu Mitgliedern oder Ersatzmitgliedern ernannt werden, sind unter Entfall ihrer Bezüge außer Dienst zu stellen. Dies gilt nicht für zum Ersatzmitglied ernannte Verwaltungsbeamte, die von allen weisungsgebundenen Tätigkeiten befreit worden sind, für die Dauer dieser Befreiung.
@@ -1748,7 +1748,7 @@ Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, eine
 Artikel 148. Die näheren Bestimmungen über die Organisation und das Verfahren des Verfassungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine vom Verfassungsgerichtshof zu beschließende Geschäftsordnung geregelt.
 
 ## Art. 148a
-<!-- {"label":"Art. 148a","id":"NOR40094648","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 148a","id":"NOR40139708","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 **Achtes Hauptstück**
 **Volksanwaltschaft**
@@ -1759,20 +1759,21 @@ Artikel 148a. (1) Jedermann kann sich bei der Volksanwaltschaft wegen behauptete
 (5) Die Volksanwaltschaft ist in Ausübung ihres Amtes unabhängig.
 
 ## Art. 148b
-<!-- {"label":"Art. 148b","id":"NOR40045860","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 148b","id":"NOR40139709","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 148b. (1) Alle Organe des Bundes, der Länder und der Gemeinden haben die Volksanwaltschaft bei der Besorgung ihrer Aufgaben zu unterstützen, ihr Akteneinsicht zu gewähren und auf Verlangen die erforderlichen Auskünfte zu erteilen. Amtsverschwiegenheit besteht nicht gegenüber der Volksanwaltschaft.
 (2) Die Volksanwaltschaft unterliegt der Amtsverschwiegenheit im gleichen Umfang wie das Organ, an das die Volksanwaltschaft in Erfüllung ihrer Aufgaben herangetreten ist. Bei der Erstattung der Berichte an den Nationalrat ist die Volksanwaltschaft zur Wahrung der Amtsverschwiegenheit aber nur insoweit verpflichtet, als dies im Interesse der Parteien oder der nationalen Sicherheit geboten ist.
 
 ## Art. 148c
-<!-- {"label":"Art. 148c","id":"NOR40094649","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 148c","id":"NOR40135022","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
-Artikel 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschäften des Bundes betrauten Organen Empfehlungen für die in einem bestimmten Fall oder aus Anlass eines bestimmten Falles zu treffenden Maßnahmen erteilen. In Angelegenheiten der Selbstverwaltung oder der Verwaltung durch weisungsfreie Behörden kann die Volksanwaltschaft dem zuständigen Organ der Selbstverwaltung oder der weisungsfreien Behörde Empfehlungen erteilen; derartige Empfehlungen sind auch dem obersten Verwaltungsorgan des Bundes zur Kenntnis zu bringen. Das betreffende Organ hat binnen einer bundesgesetzlich zu bestimmenden Frist entweder diesen Empfehlungen zu entsprechen und dies der Volksanwaltschaft mitzuteilen oder schriftlich zu begründen, warum der Empfehlung nicht entsprochen wurde. Die Volksanwaltschaft kann in einem bestimmten Fall oder aus Anlass eines bestimmten Falles einen auf die Beseitigung der Säumnis eines Gerichtes (Art. 148a Abs. 3) gerichteten Fristsetzungsantrag stellen sowie Maßnahmen der Dienstaufsicht anregen.
+Artikel 148c. Die Volksanwaltschaft kann den mit den obersten Verwaltungsgeschäften des Bundes betrauten Organen Empfehlungen für die in einem bestimmten Fall oder aus Anlass eines bestimmten Falles zu treffenden Maßnahmen erteilen. In Angelegenheiten der Selbstverwaltung oder der Verwaltung durch weisungsfreie Behörden kann die Volksanwaltschaft dem zuständigen Organ der Selbstverwaltung oder der weisungsfreien Behörde Empfehlungen erteilen; derartige Empfehlungen sind auch dem obersten Verwaltungsorgan des Bundes zur Kenntnis zu bringen. Das betreffende Organ hat binnen einer bundesgesetzlich zu bestimmenden Frist entweder diesen Empfehlungen zu entsprechen und dies der Volksanwaltschaft mitzuteilen oder schriftlich zu begründen, warum der Empfehlung nicht entsprochen wurde. Die Volksanwaltschaft kann in einem bestimmten Fall oder aus Anlass eines bestimmten Falles einen auf die Beseitigung der Säumnis eines Gerichtes (Art. 148a Abs. 4) gerichteten Fristsetzungsantrag stellen sowie Maßnahmen der Dienstaufsicht anregen.
 
 ## Art. 148d
-<!-- {"label":"Art. 148d","id":"NOR40094650","since":"2009-01-01","amended_by":"BGBl. I Nr. 1/2008"} -->
+<!-- {"label":"Art. 148d","id":"NOR40135023","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
-Artikel 148d. Die Volksanwaltschaft hat dem Nationalrat und dem Bundesrat jährlich über ihre Tätigkeit zu berichten. Die Mitglieder der Volksanwaltschaft haben das Recht, an den Verhandlungen über die Berichte der Volksanwaltschaft im Nationalrat und im Bundesrat sowie in deren Ausschüssen (Unterausschüssen) teilzunehmen und auf ihr Verlangen jedes Mal gehört zu werden. Dieses Recht steht den Mitgliedern der Volksanwaltschaft auch hinsichtlich der Verhandlungen über die die Volksanwaltschaft betreffenden Untergliederungen des Entwurfes des Bundesfinanzgesetzes im Nationalrat und in seinen Ausschüssen (Unterausschüssen) zu. Näheres bestimmen das Bundesgesetz über die Geschäftsordnung des Nationalrates und die Geschäftsordnung des Bundesrates.
+Artikel 148d. (1) Die Volksanwaltschaft hat dem Nationalrat und dem Bundesrat jährlich über ihre Tätigkeit zu berichten. Überdies kann die Volksanwaltschaft über einzelne Wahrnehmungen jederzeit an den Nationalrat und den Bundesrat berichten. Die Berichte der Volksanwaltschaft sind nach Vorlage an den Nationalrat und den Bundesrat zu veröffentlichen.
+(2) Die Mitglieder der Volksanwaltschaft haben das Recht, an den Verhandlungen über die Berichte der Volksanwaltschaft im Nationalrat und im Bundesrat sowie in deren Ausschüssen (Unterausschüssen) teilzunehmen und auf ihr Verlangen jedes Mal gehört zu werden. Dieses Recht steht den Mitgliedern der Volksanwaltschaft auch hinsichtlich der Verhandlungen über die die Volksanwaltschaft betreffenden Untergliederungen des Entwurfes des Bundesfinanzgesetzes im Nationalrat und in seinen Ausschüssen (Unterausschüssen) zu. Näheres bestimmen das Bundesgesetz über die Geschäftsordnung des Nationalrates und die Geschäftsordnung des Bundesrates.
 
 ## Art. 148e
 <!-- {"label":"Art. 148e","id":"NOR40045863","since":"2004-01-01"} -->
@@ -1785,26 +1786,28 @@ Artikel 148e. Auf Antrag der Volksanwaltschaft erkennt der Verfassungsgerichtsho
 Artikel 148f. Entstehen zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, so entscheidet auf Antrag der Bundesregierung oder der Volksanwaltschaft der Verfassungsgerichtshof in nichtöffentlicher Verhandlung.
 
 ## Art. 148g
-<!-- {"label":"Art. 148g","id":"NOR40045865","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 148g","id":"NOR40135024","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
 Artikel 148g. (1) Die Volksanwaltschaft hat ihren Sitz in Wien. Sie besteht aus drei Mitgliedern, von denen jeweils eines den Vorsitz ausübt. Die Funktionsperiode beträgt sechs Jahre. Eine mehr als einmalige Wiederwahl der Mitglieder der Volksanwaltschaft ist unzulässig.
-(2) Die Mitglieder der Volksanwaltschaft werden vom Nationalrat auf Grund eines Gesamtvorschlages des Hauptausschusses gewählt. Der Hauptausschuss erstellt seinen Gesamtvorschlag bei Anwesenheit von mindestens der Hälfte seiner Mitglieder, wobei die drei mandatsstärksten Parteien des Nationalrates das Recht haben, je ein Mitglied für diesen Gesamtvorschlag namhaft zu machen. Die Mitglieder der Volksanwaltschaft leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung.
-(3) Der Vorsitz in der Volksanwaltschaft wechselt jährlich zwischen den Mitgliedern in der Reihenfolge der Mandatsstärke der die Mitglieder namhaft machenden Parteien. Diese Reihenfolge wird während der Funktionsperiode der Volksanwaltschaft unverändert beibehalten.
-(4) Im Falle des vorzeitigen Ausscheidens eines Mitgliedes der Volksanwaltschaft hat jene im Nationalrat vertretene Partei, die dieses Mitglied namhaft gemacht hat, ein neues Mitglied namhaft zu machen. Die Neuwahl für den Rest der Funktionsperiode ist gemäß Abs. 2 durchzuführen.
-(5) Die Mitglieder der Volksanwaltschaft müssen zum Nationalrat wählbar sein; sie dürfen während ihrer Amtstätigkeit weder der Bundesregierung noch einer Landesregierung noch einem allgemeinen Vertretungskörper angehören und keinen anderen Beruf ausüben.
+(2) Die Mitglieder der Volksanwaltschaft werden vom Nationalrat auf Grund eines Gesamtvorschlages des Hauptausschusses gewählt. Der Hauptausschuss erstellt seinen Gesamtvorschlag bei Anwesenheit von mindestens der Hälfte seiner Mitglieder, wobei die drei mandatsstärksten Parteien des Nationalrates das Recht haben, je ein Mitglied für diesen Gesamtvorschlag namhaft zu machen. Bei Mandatsgleichheit gibt die Zahl der bei der letzten Nationalratswahl abgegebenen Stimmen den Ausschlag. Die Mitglieder der Volksanwaltschaft leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung.
+(3) Der Vorsitz in der Volksanwaltschaft wechselt jährlich zwischen den Mitgliedern in der Reihenfolge der Mandatsstärke, bei Mandatsgleichheit der Stimmenstärke, der die Mitglieder namhaft machenden Parteien. Diese Reihenfolge wird während der Funktionsperiode der Volksanwaltschaft unverändert beibehalten.
+(4) Im Falle des vorzeitigen Ausscheidens eines Mitgliedes der Volksanwaltschaft hat jene im Nationalrat vertretene Partei, die dieses Mitglied namhaft gemacht hat, ein neues Mitglied namhaft zu machen. Die Neuwahl für den Rest der Funktionsperiode ist gemäß Abs. 2 durchzuführen. Bis zur allfälligen Erlassung einer neuen Geschäftsverteilung ist die geltende Geschäftsverteilung auf das neue Mitglied sinngemäß anzuwenden.
+(5) Die Mitglieder der Volksanwaltschaft müssen zum Nationalrat wählbar sein und über Kenntnisse der Organisation und Funktionsweise der Verwaltung und Kenntnisse auf dem Gebiet der Menschenrechte verfügen. Sie dürfen während ihrer Amtstätigkeit weder einem allgemeinen Vertretungskörper noch dem Europäischen Parlament angehören, nicht Mitglied der Bundesregierung oder einer Landesregierung sein und keinen anderen Beruf ausüben.
 
 ## Art. 148h
-<!-- {"label":"Art. 148h","id":"NOR40045866","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 148h","id":"NOR40135025","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
 Artikel 148h. (1) Die Beamten der Volksanwaltschaft ernennt auf Vorschlag und unter Gegenzeichnung des Vorsitzenden der Volksanwaltschaft der Bundespräsident; das Gleiche gilt für die Verleihung von Amtstiteln. Der Bundespräsident kann jedoch den Vorsitzenden der Volksanwaltschaft ermächtigen, Beamte bestimmter Kategorien zu ernennen. Die Hilfskräfte ernennt der Vorsitzende der Volksanwaltschaft. Der Vorsitzende der Volksanwaltschaft ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
 (2) Die Diensthoheit des Bundes gegenüber den bei der Volksanwaltschaft Bediensteten wird vom Vorsitzenden der Volksanwaltschaft ausgeübt.
-(3) Die Volksanwaltschaft gibt sich eine Geschäftsordnung sowie eine Geschäftsverteilung, in der zu bestimmen ist, welche Aufgaben von den Mitgliedern der Volksanwaltschaft selbständig wahrzunehmen sind. Die Beschlussfassung über die Geschäftsordnung und die Geschäftsverteilung erfordert Einstimmigkeit der Mitglieder der Volksanwaltschaft.
+(3) Zur Besorgung der Aufgaben nach Art. 148a Abs. 3 hat die Volksanwaltschaft Kommissionen einzusetzen und einen Menschenrechtsbeirat zu ihrer Beratung einzurichten. Der Menschenrechtsbeirat besteht aus einem Vorsitzenden, einem stellvertretenden Vorsitzenden und sonstigen Mitgliedern und Ersatzmitgliedern, die von der Volksanwaltschaft ernannt werden. Inwieweit die Volksanwaltschaft bei der Ernennung der Mitglieder und Ersatzmitglieder des Menschenrechtsbeirats an Vorschläge anderer Stellen gebunden ist, wird bundesgesetzlich bestimmt. Der Vorsitzende, der stellvertretende Vorsitzende und die sonstigen Mitglieder des Menschenrechtsbeirats sind in Ausübung ihrer Tätigkeit an keine Weisungen gebunden.
+(4) Die Volksanwaltschaft beschließt eine Geschäftsordnung und eine Geschäftsverteilung, in der insbesondere zu bestimmen ist, welche Aufgaben von den Mitgliedern der Volksanwaltschaft selbständig wahrzunehmen sind. Die Beschlussfassung über die Geschäftsordnung und die Geschäftsverteilung erfordert Einstimmigkeit der Mitglieder der Volksanwaltschaft.
 
 ## Art. 148i
-<!-- {"label":"Art. 148i","id":"NOR40045867","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 148i","id":"NOR40135026","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
 
 Artikel 148i. (1) Durch Landesverfassungsgesetz können die Länder die Volksanwaltschaft auch für den Bereich der Verwaltung des betreffenden Landes für zuständig erklären. In diesem Falle sind die Art. 148e und 148f sinngemäß anzuwenden.
 (2) Schaffen die Länder für den Bereich der Landesverwaltung Einrichtungen mit gleichartigen Aufgaben wie die Volksanwaltschaft, so kann durch Landesverfassungsgesetz eine den Art. 148e und 148f entsprechende Regelung getroffen werden.
+(3) Ein Land, das hinsichtlich der Aufgaben nach Art. 148a Abs. 3 von der Ermächtigung des Abs. 1 nicht Gebrauch macht, hat durch Landesverfassungsgesetz eine Einrichtung mit den Aufgaben nach Art. 148a Abs. 3 gleichartigen Aufgaben für den Bereich der Landesverwaltung zu schaffen und zur Besorgung dieser Aufgaben den Art. 148c und Art. 148d entsprechende Regelungen zu treffen.
 
 ## Art. 148j
 <!-- {"label":"Art. 148j","id":"NOR40045868","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
