@@ -805,14 +805,14 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (7) Der Dienstgeber hat ein Verzeichnis jener Bediensteten zu führen, die Tätigkeiten im Sinne der Abs. 2 bis 5 durchführen. Dieses Verzeichnis muß auch Angaben über den Nachweis der Fachkenntnisse enthalten. Das Verzeichnis ist stets auf dem aktuellen Stand zu halten.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40078481","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 63","id":"NOR40138017","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Nachweis der Fachkenntnisse**
 § 63. (1) Der Nachweis der Fachkenntnisse gemäß § 62 ist
 - 1. durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt,
-- 2. durch ein Zeugnis einer anderen Einrichtung, die hiezu vom Bundesminister für Wirtschaft und Arbeit gemäß § 63 Abs. 2 ASchG ermächtigt wurde,
-- 3. durch ein Zeugnis einer anderen Einrichtung, die hiezu vom Bundesminister für Verkehr, Innovation und Technologie ermächtigt wurde, wenn diese Einrichtung oder deren Betreiber der Aufsicht der Verkehrs-Arbeitsinspektion unterliegt oder
-- 4. im Bereich der Bundesministerien für Landesverteidigung und für Inneres durch erfolgreiche Absolvierung einer ressortinternen Ausbildung, die der Ausbildung einer der Einrichtungen nach Z 1 bis 3 gleichwertig ist,
+- 2. durch ein Zeugnis einer anderen Einrichtung, die hiezu vom Bundesminister für Arbeit, Soziales und Konsumentenschutz oder gemäß § 63 Abs. 2 ASchG ermächtigt wurde,
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 35/2012)
+- 4. im Bereich der Bundesministerien für Landesverteidigung und Sport und für Inneres durch erfolgreiche Absolvierung einer ressortinternen Ausbildung, die der Ausbildung einer der Einrichtungen nach Z 1 und 2 gleichwertig ist.
 zu erbringen.
 (2) Bei der Beurteilung der Verläßlichkeit nach diesem Bundesgesetz ist § 8 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, anzuwenden, wobei auch entsprechend schwerwiegende Verwaltungsübertretungen zu berücksichtigen sind.
 (3) Der Nachweis der Fachkenntnisse ist vom Leiter der Zentralstelle mit Bescheid zu entziehen, wenn die betreffende Person zur Durchführung der betreffenden Arbeiten nicht mehr geeignet ist. Gleiches gilt, wenn auf Grund besonderer Vorkommnisse, zB eines Fehlverhaltens, das zu einem Unfall geführt hat, eine sichere Durchführung der Arbeiten durch die betreffende Person nicht mehr gewährleistet ist. Der Entzug des Nachweises ist dem zuständigen Arbeitsinspektorat sowie jener Unterrichtsanstalt oder Einrichtung, die den Nachweis ausgestellt hat, bekanntzugeben.
@@ -1323,7 +1323,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (4) Die Verordnung der Bundesregierung über den Schutz von Bundesbediensteten in Dienststellen des Bundes in Tropenländern (Tropentauglichkeitsverordnung), BGBl. Nr. 630/1983, gilt als Verordnung zu § 59 dieses Bundesgesetzes.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40048818","since":"2004-01-01","amended_by":"BGBl. I Nr. 131/2003"} -->
+<!-- {"label":"§ 101","id":"NOR40138018","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Arbeitsvorgänge und Arbeitsplätze**
 § 101. (1) Auf den Nachweis der erforderlichen Fachkenntnisse gemäß § 62 Abs. 1 Z 2 ist § 113 ASchG anzuwenden.
@@ -1338,6 +1338,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 5. § 16 Abs. 1 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die § 66 Abs. 2 näher durchführt,
 - 6. §§ 66 bis 72 AAV mit der Maßgabe, dass in §§ 70 Abs. 1 erster Halbsatz und 71 Abs. 1 erster Halbsatz jeweils die Wortfolge “infektiöse,” entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über persönliche Schutzausrüstungen,
 - 7. § 73 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 71 Abs. 1 die Arbeitskleidung regelt.
+(6) Die vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 63 Abs. 1 Z 3 dieses Bundesgesetzes vor dem 1. Juli 2012 erteilten Ermächtigungen zur Ausstellung von Zeugnissen zum Nachweis der Fachkenntnisse bleiben bis zu einem allfälligen Widerruf gemäß § 14 Abs. 4 der Fachkenntnisnachweis-Verordnung – FKV, BGBl. II Nr. 13/2007, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz unberührt.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40089115","since":"2007-09-01","amended_by":"BGBl. I Nr. 53/2007"} -->
