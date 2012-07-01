@@ -286,11 +286,10 @@ Für diese Aufgaben besteht Betriebspflicht, die unter dem Grundsatz der Gleichm
 § 29. Der Gesellschaft kommt Kollektivvertragsfähigkeit gemäß § 7 ArbVG zu.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40061862","since":"2004-12-31"} -->
+<!-- {"label":"§ 30","id":"NOR40138022","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
-**Verweisungen und Beziehungen zu anderen Rechtsvorschriften**
-§ 30. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Auf die Gesellschaft sind die Bestimmungen des § 1 Abs. 2 Z 1 lit. j des Bundesgesetzes über die Verkehrs-Arbeitsinspektion – VAIG, BGBl. Nr. 650/1994, anzuwenden.
+**Verweisungen**
+§ 30. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40061863","since":"2004-12-31"} -->
