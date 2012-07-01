@@ -13,15 +13,15 @@ language_status: "official"
 # Schifffahrt-ArbeitnehmerInnenschutzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40109434","since":"2009-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40140580","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. (1) Diese Verordnung gilt für Betriebe und Tätigkeiten, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, im Bereich der Binnenschifffahrt.
-(2) Die Bestimmungen der Arbeitsstättenverordnung, BGBl. II Nr. 368/1998, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit diese Verordnung keine Abweichungen festlegt.
-(3) Die Bestimmungen der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit diese Verordnung keine Abweichungen festlegt.
-(4) Die Bestimmungen der Kennzeichnungsverordnung, BGBl. II Nr. 101/1997, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit diese Verordnung keine Abweichungen festlegt.
+§ 1. (1) Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern und Arbeitnehmerinnen im Bereich der Binnenschifffahrt.
+(2) Die Bestimmungen der Arbeitsstättenverordnung, BGBl. II Nr. 368/1998, gelten soweit diese Verordnung keine Abweichungen festlegt.
+(3) Die Bestimmungen der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, gelten soweit diese Verordnung keine Abweichungen festlegt.
+(4) Die Bestimmungen der Kennzeichnungsverordnung, BGBl. II Nr. 101/1997, gelten soweit diese Verordnung keine Abweichungen festlegt.
 (5) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (beispielsweise Arbeitgeber, Arbeitnehmer) gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
@@ -340,12 +340,94 @@ language_status: "official"
 § 45. Die Ergebnisse der Abnahmeprüfungen (§ 43) und der wiederkehrenden Prüfungen (§ 44) sind in einem Prüfbefund gemäß § 11 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000, festzuhalten.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40109479","since":"2009-09-01"} -->
+<!-- {"label":"§ 46","id":"NOR40140583","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
 
 **4. Abschnitt**
+**Schifffahrtsanlagen**
+**Geltungsbereich**
+§ 46. (1) Dieser Abschnitt gilt für alle Tätigkeiten, die im Bereich von Schifffahrtsanlagen oder schwimmenden Anlagen im Zusammenhang mit dem Schiffumschlag oder dem Betrieb, der Instandhaltung oder der Reparatur von Fahrzeugen oder Schwimmkörpern durchgeführt werden.
+(2) Der Neubau von Fahrzeugen oder Schwimmkörpern im Betrieb einer Schiffswerft bleibt unberührt.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40140584","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**Sicherung der Arbeitsplätze und der Zugänge**
+§ 47. (1) Arbeitsplätze an Land sowie Zugänge zu Arbeitsplätzen an Land oder an Bord, die von Arbeitnehmern regelmäßig benützt werden, müssen unter Bedachtnahme auf die zu verrichtenden Tätigkeiten und Arbeitsvorgänge gestaltet, eingerichtet und in Stand gehalten werden.
+(2) Arbeitsplätze an Land und auf schwimmenden Anlagen sowie Verkehrswege und Zugänge zu Arbeitsplätzen vom nächstgelegenen öffentlichen Weg her müssen ausreichend beleuchtet sein.
+(3) Verkehrswege und Zugänge zu Fahrzeugen müssen von allen Hindernissen freigehalten werden.
+(4) Verkehrswege am Ufer im Bereich von Länden oder Umschlagsplätzen müssen mindestens 1,20 m breit und entsprechend den durchzuführenden Tätigkeiten gestaltet sein.
+(5) Gefahrenstellen auf Schifffahrtsanlagen, Arbeitsplätzen oder Zugängen (zB Bodenöffnungen, zurückspringende Kaimauern) sind gemäß den Arbeitnehmerschutzvorschriften zu kennzeichnen, ausreichend zu beleuchten und, soweit möglich, durch Geländer, Fußleisten usw. gegen Absturz von Personen und Herabfallen von Gegenständen zu sichern.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40140585","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**Zugänge zu Fahrzeugen**
+§ 48. (1) Liegt ein Fahrzeug zur Durchführung von Arbeiten am Ufer oder Bord an Bord an einem anderen Fahrzeug, so müssen erforderlichenfalls sichere Verbindungseinrichtungen zum Ufer und zwischen den Fahrzeugen (zB Stegladen, Leiter, Landsteg) vorhanden sein.
+(2) Verbindungseinrichtungen müssen fest, sicher begehbar und so gesichert sein, dass sie ihre Lage nicht verändern können. Stegladen müssen mindestens 0,40 m breit und erforderlichenfalls auf einer Seite über die ganze Länge mit einem Geländer ausgestattet sein, das den Arbeitnehmerschutzvorschriften entspricht. Die Neigung von Stegladen und Landstegen muss so gering sein, dass beim Begehen, auch bei Nässe oder schlechter Witterung, keine Gefahr des Ab- oder Ausrutschens besteht. Die Oberfläche muss rutschfest sein.
+(3) Leitern müssen genügend lang und gegen Wegrutschen gesichert aufgestellt sein.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR40140586","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**Beförderung von Arbeitnehmern mit Fahrzeugen**
+§ 49. Werden bei Arbeiten Arbeitnehmer mit Fahrzeugen befördert, so muss für jeden Arbeitnehmer ein Einzelrettungsmittel an Bord sein.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40140587","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**Sicherung der Ladeluken und sonstiger Öffnungen**
+§ 50. (1) Solange Verladearbeiten an Bord von Fahrzeugen durchgeführt werden, müssen alle zugänglichen Ladeluken zuverlässig verschlossen oder durch ein standfestes Geländer von mindestens 1 m Höhe gesichert sein. Dies gilt nicht für Ladeluken mit einem Süll von mindestens 0,75 m Höhe, für Ladeluken, die unmittelbar für das Verladen benützt werden, und nicht für nur kurze Unterbrechungen der Verladearbeiten, wenn sichergestellt ist, dass Unbefugte nicht in den Gefahrenbereich gelangen können.
+(2) Sonstige für Arbeitnehmer gefährliche Öffnungen oder Vertiefungen sind soweit wie möglich zu verschließen oder mit einer ausreichend tragfähigen Abdeckung zu versehen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40140588","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**Beleuchtung der Arbeitsplätze an Bord**
+§ 51. Während der Vorbereitung und Durchführung von Arbeiten sind alle Zugänge, Arbeitsplätze, Verkehrswege oder sonstige Stellen oder Bereiche, die Arbeitnehmer während ihrer Tätigkeit betreten müssen, ausreichend sowie möglichst gleichmäßig und blendfrei zu beleuchten.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR40140589","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**Lukendeckel**
+§ 52. (1) Das Versetzen von Lukendeckeln hat so zu erfolgen, dass Gefahren für Arbeitnehmer vermieden und Beschädigungen der Lukendeckel verhindert werden.
+(2) Vor Aufnahme der Arbeit an einer Luke sind die Lukenabdeckungen zu entfernen oder gegen Lageveränderung zu sichern.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR40140590","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**Hebe- und Fördereinrichtungen und Zubehör**
+§ 53. (1) Trag- und Anschlagmittel und Zubehör von Hebe- und Fördereinrichtungen (zB Ketten, Seile, Ringe, Schäkel) sind in Abständen von höchstens 3 Monaten wiederkehrend zu überprüfen. Die Prüfung ist zu dokumentieren.
+(2) Ketten dürfen nicht durch Knoten verkürzt, nicht über scharfe Kanten gezogen und nicht durch Reiben an harten oder scharfkantigen Gegenständen beschädigt werden.
+(3) Bei Augspleißungen oder Kauschen von Drahtseilen müssen die ganzen Litzen mindestens dreimal und die auf die Hälfte verjüngten Litzen dann noch mindestens zweimal miteinander verspleißt werden; andere Spleißungen dürfen nur verwendet werden, wenn sie mindestens ebenso wirksam sind.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR40140591","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**Bedienung von Hebe- und Fördereinrichtungen**
+§ 54. Zur Führung von Hebe- und Fördereinrichtungen sowie zur Abgabe von Signalen und zur Erteilung von Weisungen an die mit der Führung solcher Einrichtungen oder Betriebsmittel oder mit der Überwachung von Hubseilen an Trommeln oder Winden Beschäftigten dürfen nur verlässliche, geeignete Personen herangezogen werden.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR40140592","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**Sicherheitsmaßnahmen beim Umschlag**
+§ 55. (1) An Hebezeugen dürfen Lasten nur dann und nur solange schwebend belassen werden, als der Gefahrenbereich von der mit der Führung des Hebezeuges beauftragten Person (§ 54) ständig überwacht wird und diese Person im Gefahrenfall unverzüglich Warnsignale oder notwendige Bewegungen der Last bewirken kann.
+(2) Soweit es die Sicherheit der Arbeitnehmer erfordert, ist bei den Arbeiten ein Signalposten einzusetzen.
+(3) Durch geeignete Maßnahmen muss sichergestellt werden, dass die Sicht an den Arbeitsstellen und -plätzen nicht durch Staub oder Dämpfe in einem für Arbeitnehmer gefährlichen Ausmaß beeinträchtigt wird.
+(4) Durch geeignete Maßnahmen ist dafür zu sorgen, dass gefährliche Vorgangsweisen oder Verfahren beim Stapeln oder Stauen von Ladegut vermieden werden.
+(5) Bei Arbeiten mit Schüttgütern oder mit gefährlichen Gütern ist durch geeignete Maßnahmen dafür zu sorgen, dass die Arbeitnehmer im Gefahrenfall Schiffsräume und Decks sicher und rasch verlassen können.
+(6) Ladebühnen dürfen nur verwendet werden, wenn sie ausreichend tragfähig und fest sowie gut und sicher befestigt sind.
+(7) Für die Güterbeförderung zwischen Fahrzeugen und dem Land dürfen Handkarren nur verwendet werden, wenn für die Arbeitnehmer die Gefahr des Ab- oder Ausgleitens nicht besteht und durch Art, Neigung, Abmessungen oder Zustand der Verbindungseinrichtungen keine anderen Gefahren für die Arbeitnehmer hervorgerufen werden können.
+(8) Stegladen und Landebrücken, die zum Be- oder Entladen dienen, müssen ausreichend breit und so fest oder so unterstützt sein, dass bei ihrer Benützung ein Brechen, Kippen, Abgleiten oder stärkeres Schwanken ausgeschlossen ist; sind sie weniger als 1,20 m breit, müssen sie an beiden Seiten mit Geländern ausgestattet sein, die den Arbeitnehmerschutzvorschriften entsprechen.
+(9) Haken dürfen, außer zum Aufbrechen der Ladung, nicht an Bändern oder Verschnürungen von Stückgütern oder Verpackungen befestigt werden.
+(10) Fasshaken dürfen nur verwendet werden, wenn durch die besondere Bauart oder Beschaffenheit der Fässer oder der Haken Gefahren vermieden werden.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40140581","since":"2012-07-01","amended_by":"BGBl. II Nr. 215/2012"} -->
+
+**5. Abschnitt**
 **Schlussbestimmungen**
 **Übergangsbestimmungen**
-§ 46. (1) Fahrzeuge auf Binnengewässern, für die vor dem 1. Jänner 2009 die Zulassung gemäß § 102 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997, erteilt wurde, müssen § 5 ab 1. Jänner 2012 entsprechen.
+§ 56. (1) Fahrzeuge auf Binnengewässern, für die vor dem 1. Jänner 2009 die Zulassung gemäß § 102 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997, erteilt wurde, müssen § 5 ab 1. Jänner 2012 entsprechen.
 (2) §§ 28 Abs. 1 und 29 dieser Verordnung gelten nicht für schwimmende Geräte auf Binnengewässern, für die vor dem 1. Jänner 2009 die Zulassung gemäß § 102 des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997, erteilt wurde.
 (3) Abs. 1 und 2 gelten nicht für Fahrzeuge und schwimmende Geräte, die den Bestimmungen dieser Verordnung bereits entsprechen.
 
