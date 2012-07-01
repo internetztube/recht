@@ -191,14 +191,10 @@ zu eröffnen. Der Bundesminister für Finanzen ist ermächtigt, die bei den Ans�
 (6) Art. XV in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35, tritt mit 1. Juli 2012 in Kraft.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12099785","since":"1981-07-01"} -->
+<!-- {"label":"Art. 15","id":"NOR40137926","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **ARTIKEL XV**
 **Vollziehung**
-(1) Mit der Vollziehung der Art. III, VII, VIII und XIII sind betraut:
-- a) hinsichtlich der Arbeitnehmer in Betrieben, die der bergbehördlichen Aufsicht unterstehen, der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für soziale Verwaltung,
-- b) hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektionsgesetz unterliegen, der Bundesminister für Verkehr im Einvernehmen mit dem Bundesminister für soziale Verwaltung,
-- c) hinsichtlich aller anderen Arbeitnehmer der Bundesminister für soziale Verwaltung.
-(2) Mit der Vollziehung des Art. XI Abs. 5 ist der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-(3) Mit der Vollziehung des Art. XIII Abs. 7 ist der Bundesminister für Finanzen betraut.
-(4) Mit der Vollziehung aller übrigen Bestimmungen ist der Bundesminister für soziale Verwaltung betraut.
+(1) Mit der Vollziehung des Art. XI Abs. 5 ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Finanzen betraut.
+(2) Mit der Vollziehung des Art. XIII Abs. 7 ist die Bundesministerin für Finanzen betraut.
+(3) Mit der Vollziehung aller übrigen Bestimmungen ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
