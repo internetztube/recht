@@ -293,10 +293,10 @@ beschäftigt sind.
 (4) Umfaßt ein Unternehmen nur einen Betrieb und sind in diesem Betrieb bis zu zwei Vertrauenspersonenausschußmitglieder zu wählen, so ist die Wahl des Vertrauenspersonenausschusses in einem vereinfachten Wahlverfahren durchzuführen. Für dieses vereinfachte Wahlverfahren gilt § 58 Arbeitsverfassungsgesetz sinngemäß.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12111794","since":"1996-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR40138072","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Mitteilung des Wahlergebnisses**
-§ 30. Die Ergebnisse der Wahl der Vertrauenspersonenausschüsse sind dem zuständigen Personalausschuß, die Ergebnisse der Wahl der Personalausschüsse dem Zentralausschuß unverzüglich mitzuteilen. Das Gesamtergebnis der Wahl ist im Betrieb unverzüglich in geeigneter Weise kundzumachen und dem Betriebsinhaber (Leitung der dem Wirkungsbereich des Personalausschusses entsprechenden Einheit, Unternehmensleitung), dem zuständigen (Verkehrs)Arbeitsinspektorat, der zuständigen freiwilligen Berufsvereinigung und der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer mitzuteilen.
+§ 30. Die Ergebnisse der Wahl der Vertrauenspersonenausschüsse sind dem zuständigen Personalausschuß, die Ergebnisse der Wahl der Personalausschüsse dem Zentralausschuß unverzüglich mitzuteilen. Das Gesamtergebnis der Wahl ist im Betrieb unverzüglich in geeigneter Weise kundzumachen und dem Betriebsinhaber (Leitung der dem Wirkungsbereich des Personalausschusses entsprechenden Einheit, Unternehmensleitung), dem zuständigen Arbeitsinspektorat, der zuständigen freiwilligen Berufsvereinigung und der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer mitzuteilen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12111795","since":"1996-07-01"} -->
@@ -384,7 +384,7 @@ beschäftigt sind.
 (3) Nach Erschöpfung eines Wahlvorschlages wird das Mandat einer von der betreffenden wahlwerbenden Gruppe zu bestimmenden Person, die für das jeweilige Personalvertretungsorgan passiv wahlberechtigt sein muß, zugeteilt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12111805","since":"1996-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40138074","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Konstituierung der Personalvertretungsorgane**
 § 41. (1) Das an Lebensjahren älteste Mitglied des Personalvertretungsorgans hat nach Durchführung der Wahl die Einberufung der gewählten Mitglieder zur Wahl der Organe des Personalvertretungsorgans (konstituierende Sitzung) binnen zwei Wochen vorzunehmen. Die Einberufung hat die konstituierende Sitzung innerhalb von sechs Wochen nach Durchführung der Personalvertretungswahl vorzusehen. Kommt das älteste Mitglied dieser Pflicht nicht nach, so kann jedes Mitglied des Personalvertretungsorgans, das an erster Stelle eines Wahlvorschlages zu diesem Pesonalvertretungsorgan gereiht war, die Einberufung vornehmen. Im Falle mehrerer Einberufungen gilt die Einberufung desjenigen Personalvertretungsmitgliedes, das auf dem Wahlvorschlag mit der größeren Anzahl der gültigen Stimmen gewählt wurde.
@@ -396,7 +396,7 @@ beschäftigt sind.
 - 3. die Mitgliedschaft eines Funktionärs zum Personalvertretungsorgan erlischt.
 Der Beschluß bedarf im Fall der Z 1 der Mehrheit der Stimmen aller Mitglieder des Personalvertretungsorgans.
 (5) Bei Stimmengleichheit gilt jenes für die Vorsitzendenstelle vorgeschlagene Mitglied des Personalvertretungsorgans als gewählt, das auf jenem Wahlvorschlag kandidiert hat, der bei der Wahl des Personalvertretungsorgans die meisten Stimmen auf sich vereinigt hat. Liegt auch hier Stimmengleichheit vor, so entscheidet das Los. In diesem Fall ist der Vorsitzendenstellvertreter jener wahlwerbenden Gruppe zu entnehmen, die auf Grund des Losentscheides nicht den Vorsitzenden stellt. Im Fall der Stimmengleichheit bei der Wahl der übrigen Funktionäre findet § 43 Abs. 2 sinngemäß Anwendung.
-(6) Der Vorsitzende hat unmittelbar nach Beendigung der konstituierenden Sitzung das Ergebnis der Wahl der Personalvertretungsfunktionäre sowie die Reihenfolge der Ersatzmitglieder dem Betriebsinhaber (Leitung der dem Wirkungsbereich des Personalausschusses entsprechenden Einheit, Unternehmensleitung), dem zuständigen Personalausschuß und dem Zentralausschuß anzuzeigen. Die Wahlergebnisse der Personalausschüsse und des Zentralausschusses sind weiters den jeweils nachgeordneten Personalvertretungsorganen anzuzeigen. Der Zentralausschuß hat die Wahlergebnisse aller Personalvertretungsorgane der zuständigen freiwilligen Berufsvereinigung, der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer sowie dem zuständigen (Verkehrs)Arbeitsinspektorat anzuzeigen. Alle Wahlergebnisse sind im Betrieb in geeigneter Weise kundzumachen.
+(6) Der Vorsitzende hat unmittelbar nach Beendigung der konstituierenden Sitzung das Ergebnis der Wahl der Personalvertretungsfunktionäre sowie die Reihenfolge der Ersatzmitglieder dem Betriebsinhaber (Leitung der dem Wirkungsbereich des Personalausschusses entsprechenden Einheit, Unternehmensleitung), dem zuständigen Personalausschuß und dem Zentralausschuß anzuzeigen. Die Wahlergebnisse der Personalausschüsse und des Zentralausschusses sind weiters den jeweils nachgeordneten Personalvertretungsorganen anzuzeigen. Der Zentralausschuß hat die Wahlergebnisse aller Personalvertretungsorgane der zuständigen freiwilligen Berufsvereinigung, der zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer sowie dem zuständigen Arbeitsinspektorat anzuzeigen. Alle Wahlergebnisse sind im Betrieb in geeigneter Weise kundzumachen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40123147","since":"2011-01-01","amended_by":"BGBl. I Nr. 101/2010"} -->
