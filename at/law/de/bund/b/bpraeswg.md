@@ -321,7 +321,8 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40140709","since":"2012-07-05","amended_by":"BGBl. I Nr. 59/2012"} -->
 
-§ 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a Abs. 4, 7 Abs. 4 und 6 und des Hinweises der Anlage 6 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 10 Abs. 3 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut. Die Vollziehung des § 24 fällt in die Zuständigkeit des Bundesministers für Finanzen.
+§ 27. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a Abs. 4, 7 Abs. 4 und 6 und des Hinweises der Anlage 6 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 10 Abs. 3 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut. Die Vollziehung des § 24 fällt in die Zuständigkeit des Bundesministers für Finanzen. Mit der Vollziehung des § 24a Abs. 1 bis 8 ist der Bundeskanzler betraut.
+(2) (Verfassungsbestimmung) Mit der Vollziehung des § 24a Abs. 9 bis 15 ist die Bundesregierung betraut.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40137007","since":"2012-03-27","amended_by":"BGBl. I Nr. 12/2012"} -->
