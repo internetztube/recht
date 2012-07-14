@@ -46,13 +46,13 @@ Bei Überschneidungen von Funktionsbeeinträchtigungen ist grundsätzlich vom h�
 (2)Das Gutachten hat neben den persönlichen Daten die Anamnese, den Untersuchungsbefund, die Diagnosen, die Einschätzung des Grades der Behinderung, eine Begründung für die Einschätzung des Grades der Behinderung innerhalb eines Rahmensatzes sowie die Erstellung des Gesamtgrades der Behinderung und dessen Begründung zu enthalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40121293","since":"2010-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40141062","since":"2012-07-14","amended_by":"BGBl. II Nr. 251/2012"} -->
 
 **Inkrafttreten**
-§ 5. Diese Verordnung tritt mit 1. September 2010 in Kraft.
+Die Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40121295","since":"2010-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40141063","since":"2012-07-14","amended_by":"BGBl. II Nr. 251/2012"} -->
 
 **Anlage zur Einschätzungsverordnung**
-(Anm.: Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage samt Änderung als PDF dokumentiert)
