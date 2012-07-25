@@ -68,31 +68,39 @@ language_status: "official"
 (2) In diesen Fällen darf bei Reisepässen mit einer Gültigkeitsdauer von nicht mehr als sechs Monaten die Beschriftung der maschinenlesbaren Zone entfallen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40113334","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40140381","since":"2012-07-25","amended_by":"BGBl. I Nr. 60/2012"} -->
 
 **Dienstpässe**
 § 5. (1) Dienstpässe sind auszustellen für
 - 1. Mitglieder des Nationalrates, des Bundesrates und der Landtage,
 - 2. Mitglieder der Landesregierungen,
+- 2a. die Präsidenten und die Vizepräsidenten der Höchstgerichte,
+- 2b. den Präsidenten des Rechnungshofes,
+- 2c. die Mitglieder der Volksanwaltschaft,
 - 3. Beamte und Vertragsbedienstete des Bundes und der Länder, wenn das für ihre Dienstrechtsangelegenheiten zuständige oberste Verwaltungsorgan bestätigt, daß die Ausstellung eines Dienstpasses aus dienstlichen Gründen geboten ist,
 - 4. Beamte, Vertragsbedienstete und andere Personen, die zur Besorgung von Angelegenheiten des Bundes, der Länder oder sonstiger öffentlich-rechtlicher Körperschaften bei österreichischen Berufsvertretungsbehörden in dienstlicher Verwendung stehen, sowie deren Ehegatten oder eingetragene Partner und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben, und
 - 5. die für die Republik Österreich tätigen Honorarkonsuln sowie deren Ehegatten oder eingetragene Partner und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben und keine Erwerbstätigkeit ausüben.
 (2) Für andere Personen sind Dienstpässe auszustellen, wenn sie zur Besorgung von Angelegenheiten des Bundes, der Länder oder sonstiger öffentlich-rechtlicher Körperschaften in das Ausland reisen und der nach dem Reisezweck zuständige Bundesminister, oder wenn die Reise in Angelegenheiten eines Landes unternommen wird, die Landesregierung bestätigt, daß die Ausstellung eines Dienstpasses geboten ist.
+(3) Der Passinhaber hat den Dienstpass nach Beendigung der für die Ausstellung des Dienstpasses maßgeblichen Funktion unverzüglich der ausstellenden Behörde zur Entwertung zurückzustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40113335","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40140382","since":"2012-07-25","amended_by":"BGBl. I Nr. 60/2012"} -->
 
 **Diplomatenpässe**
 § 6. (1) Diplomatenpässe sind auszustellen für
 - 1. den Bundespräsidenten,
 - 2. die Präsidenten des Nationalrates, den Präsidenten sowie die Vizepräsidenten des Bundesrates,
 - 3. die Mitglieder der Bundesregierung und die Staatssekretäre,
-- 4. die Präsidenten und die Vizepräsidenten der Höchstgerichte,
-- 5. den Präsidenten des Rechnungshofes,
-- 6. die Mitglieder der Volksanwaltschaft,
-- 7. die Beamten des höheren auswärtigen Dienstes sowie deren Ehegatten oder eingetragene Partner und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben und
-- 8. Vertragsbedienstete des höheren auswärtigen Dienstes nach erfolgreich abgelegter Dienstprüfung sowie deren Ehegatten oder eingetragene Partner und minderjährige Kinder, wenn sie mit diesen im gemeinsamen Haushalt leben.
-(2) Für andere Personen sind Diplomatenpässe auszustellen, wenn die Ausstellung eines solchen Passes den internationalen Gepflogenheiten entspricht.
+- 4. Mitglieder des außenpolitischen Ausschusses des Nationalrates sowie die in Österreich gewählten Mitglieder des Europäischen Parlaments,
+- 5. leitende Bedienstete des Bundesministeriums für europäische und internationale Angelegenheiten,
+- 6. sonstige Beamte des höheren auswärtigen Dienstes mit Ausnahme von Beamten im Ruhestand,
+- 7. sonstige Vertragsbedienstete des höheren auswärtigen Dienstes nach erfolgreich abgelegter Dienstprüfung,
+- 8. Mitglieder des diplomatischen Personals österreichischer Berufsvertretungsbehörden,
+- 9. die Leiter von Koordinationsbüros der Österreichischen Gesellschaft für Entwicklungszusammenarbeit und deren Stellvertreter,
+- 10. andere Personen, die von der Republik Österreich in diplomatischer oder konsularischer Funktion im Ausland eingesetzt werden,
+- 11. Personen, die in leitender Funktion im Rahmen internationaler Organisationen und Einrichtungen tätig sind, wenn diese Tätigkeit im außenpolitischen Interesse der Republik Österreich liegt, und
+- 12. die Ehegatten oder eingetragenen Partner der in Z 1, 8 und 9 genannten Personen, die minderjährigen Kinder der in Z 8 und 9 genannten Personen, wenn sie mit diesen im gemeinsamen Haushalt leben, sowie sonstige im gemeinsamen Haushalt lebende Familienangehörige der in Z 8 und 9 genannten Personen.
+(2) Mit Beendigung der für die Ausstellung eines Diplomatenpasses maßgeblichen Funktion erlischt der Anspruch auf einen Diplomatenpass. Der Passinhaber hat den Diplomatenpass unverzüglich der ausstellenden Behörde zur Entwertung zurückzustellen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40076269","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
@@ -198,7 +206,7 @@ language_status: "official"
 (4) Allein das Vorliegen eines voraussichtlich länger als drei Monate dauernden Hinderungsgrundes für die Abnahme von Papillarlinienabdrücken der Finger einer oder beider Hände steht der Ausstellung eines gewöhnlichen Reisepasses oder eines Dienst- oder Diplomatenpasses nicht entgegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40104179","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40140383","since":"2012-07-25","amended_by":"BGBl. I Nr. 60/2012"} -->
 
 **Paßentziehung**
 § 15. (1) Ein Reisepaß, dessen Gültigkeitsdauer nicht länger als fünf Jahre abgelaufen ist, ist zu entziehen, wenn nachträglich Tatsachen bekannt werden oder eintreten, die die Versagung der Ausstellung des Reisepasses rechtfertigen.
@@ -209,7 +217,7 @@ language_status: "official"
 - 4. der Reisepaß verfälscht, nicht mehr vollständig (§ 3 Abs. 2) oder aus sonstigen Gründen unbrauchbar ist.
 (2a) Dienst- oder Diplomatenpässe sind zu entziehen, wenn die Voraussetzungen für eine Ausstellung nicht mehr vorliegen.
 (3) Unbeschadet der Abs. 1, 2 und 2a ist ein nicht zur Entwertung vorgelegter Reisepass (§ 10a) zu entziehen.
-(4) Besitzt der Paßinhaber nicht mehr die Staatsbürgerschaft oder liegen die Fälle des Abs. 2 vor, so bedarf es keines Bescheides, wenn der Reisepaß der Behörde ohne weiteres zur Entwertung oder - in den Fällen des Abs. 2 Z 1 und 2 - zur Änderung vorgelegt wird.
+(4) Besitzt der Paßinhaber nicht mehr die Staatsbürgerschaft oder liegen die Fälle des Abs. 2 und 2a vor, so bedarf es keines Bescheides, wenn der Reisepaß der Behörde ohne weiteres zur Entwertung oder - in den Fällen des Abs. 2 Z 1 und 2 - zur Änderung vorgelegt wird.
 (5) Vollstreckbar entzogene Reisepässe sind der Paßbehörde unverzüglich vorzulegen. Sie stellen keine gültigen Reisedokumente dar und sind von der Behörde zu entwerten.
 
 ## § 15a
@@ -356,17 +364,18 @@ Zweck dieser Verarbeitung ist die Feststellung der Identität von Personen und d
 § 23. Für die Ausstellung von Dienstpässen und Diplomatenpässen werden keine Bundes-Verwaltungsabgaben eingehoben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40021157","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40140384","since":"2012-07-25","amended_by":"BGBl. I Nr. 60/2012"} -->
 
 **Strafbestimmungen**
 § 24. (1) Wer
-- 1. rechtswidrig ein- oder ausreist (§ 2) oder
-- 2. seinen als verloren oder entfremdet gemeldeten Reisepaß zum Grenzübertritt verwendet,
+- 1. rechtswidrig ein- oder ausreist (§ 2),
+- 2. seinen als verloren oder entfremdet gemeldeten Reisepaß zum Grenzübertritt verwendet oder
+- 3. trotz Aufforderung der Behörde der Verpflichtung gemäß § 5 Abs. 3 oder § 6 Abs. 2, den Pass zur Entwertung zurückzustellen, nicht nachkommt,
 begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 180 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Wiederholungsfall sind bei Vorliegen erschwerender Umstände Geldstrafe und Freiheitsstrafe nebeneinander zu verhängen.
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40138836","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 25","id":"NOR40140385","since":"2012-07-25","amended_by":"BGBl. I Nr. 60/2012"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft. Die §§ 3, 4a, 5, 6, 9, 10a, 11a, 13, 14, 15, 15a, 16, 19, 20, 22, 22a, 22b, 22c, 24, 25, 25a und 25b in der Fassung des Bundesgesetzes BGBl. Nr. 507/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -385,6 +394,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (13) In § 15a entfallen mit Ablauf des 14. Juni 2012 in Abs. 1 die Z 2 und in Abs. 2 Z 2 der erste Halbsatz; zu diesem Zeitpunkt bestehende Miteintragungen werden ungültig.
 (14) Die §§ 5 Abs. 1 Z 4 und 5, 6 Abs. 1 Z 7 und 8 sowie 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009, treten mit 1. Jänner 2010 in Kraft.
 (15) Der Titel, § 16 Abs. 1 Z 1, § 19 Abs. 5, § 22 Abs. 2 und § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
+(15) Die §§ 5 Abs. 1 und 3, 6, 15 Abs. 4 und 24 Abs. 1 Z 1 bis Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2012 treten mit Ablauf des Tages ihrer Kundmachung in Kraft. Diplomatenpässe, die vor Inkrafttreten dieses Bundesgesetzes ausgestellt wurden und bei denen die Voraussetzungen für eine Ausstellung nach § 6 in der Fassung dieses Bundesgesetzes nicht mehr vorliegen, verlieren mit Ablauf von drei Monaten nach diesem Zeitpunkt ihre Gültigkeit.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12065323","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
