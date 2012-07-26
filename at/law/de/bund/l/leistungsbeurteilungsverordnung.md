@@ -419,7 +419,7 @@ Nicht zufriedenstellend.
 (Anm.: § 23 samt Überschrift ist mit Ablauf des 31. August 1997 außer Kraft getreten (vgl. § 25))
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40140161","since":"2012-05-31","amended_by":"BGBl. II Nr. 185/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40141473","since":"2012-07-26","amended_by":"BGBl. II Nr. 255/2012"} -->
 
 **7. ABSCHNITT**
 **SCHLUSSBESTIMMUNGEN**
@@ -431,6 +431,7 @@ Nicht zufriedenstellend.
 - 2. § 5 Abs. 11 lit. c, § 8 Abs. 11 lit. c, § 12 Abs. 1 Z 1 lit. b und Z 2 sowie Z 2 lit. b und § 22 Abs. 5 lit. a sublit. bb mit 1. September 1997 und
 - 3. § 15 Abs. 1 mit 1. September 1998.
 (4) § 5 Abs. 11, § 8 Abs. 11, § 11 Abs. 3b, § 11 Abs. 9, § 12 Abs. 1 Z 2, § 13 samt Überschrift, § 14 Abs. 7, § 14a samt Überschrift sowie § 22 Abs. 5 lit. a sublit. bb dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 185/2012 treten mit 1. September 2012 in Kraft.
+(5) § 7 Abs. 8a in der Fassung der Verordnung BGBl. II Nr. 255/2012 tritt mit 1. September 2012 in Kraft.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12161667","since":"1997-02-01"} -->
