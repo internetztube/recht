@@ -1133,7 +1133,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 § 74. Die Bestimmungen der Genfer Flüchtlingskonvention bleiben unberührt.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40128916","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 75","id":"NOR40141429","since":"2012-07-26","amended_by":"BGBl. I Nr. 67/2012"} -->
 
 **Übergangsbestimmungen**
 § 75. (1) Alle am 31. Dezember 2005 anhängigen Verfahren sind nach den Bestimmungen des Asylgesetzes 1997 mit der Maßgabe zu Ende zu führen, dass in Verfahren, die nach dem 31. März 2009 beim Bundesasylamt anhängig sind oder werden, § 10 in der Fassung BGBl. I Nr. 29/2009 mit der Maßgabe anzuwenden ist, dass eine Abweisung des Asylantrages, wenn unter einem festgestellt wurde, dass die Zurückweisung, Zurückschiebung oder Abschiebung des Asylwerbers in seinen Herkunftsstaat zulässig ist, oder eine Zurückweisung des Asylantrages als Entscheidung nach dem Asylgesetz 2005 gilt. § 44 AsylG 1997 gilt. Die §§ 24, 26, 54 bis 57 und 60 dieses Bundesgesetzes sind auf diese Verfahren anzuwenden. § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass das Bundesasylamt oder der Asylgerichtshof zur Erlassung einer Ausweisung zuständig ist und der Sachverhalt, der zur Einleitung des Ausweisungsverfahrens führen würde, nach dem 31. Dezember 2005 verwirklicht wurde. § 57 Abs. 5 und 6 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass nur Sachverhalte, die nach dem 31. Dezember 2005 verwirklicht wurden, zur Anwendung dieser Bestimmungen führen.
@@ -1158,7 +1158,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 - 3. deren Asylantrag ab dem 1. Mai 2004 gestellt wurde,
 nicht anzuwenden mit der Maßgabe, dass die Verfahren der Familienangehörigen dennoch unter einem zu führen und zu entscheiden sind.
 (15) § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 ist auf alle am 30. September 2011 beim Bundesasylamt anhängigen Verfahren mit der Maßgabe, dass sie nach dem 01. Oktober 2011 entschieden werden, anzuwenden.
-(16) Asylwerber, deren Beschwerdeverfahren vor dem Asylgerichtshof gegen eine zurück- oder abweisende Entscheidung auf Grund eines Antrages auf internationalen Schutz, der kein Folgeantrag ist, am 30. September 2011 anhängig ist, können bis spätestens 31. Oktober 2011 das amtswegige zur Seite stellen eines Rechtsberaters gemäß § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 beim Asylgerichtshof beantragen. Über diesen Antrag entscheidet ein Einzelrichter mit Verfahrensanordnung. Darüber hinaus gilt dies auch für am 30. September 2011 anhängige Verfahren nach den Bestimmungen des Asylgesetzes 1997.
+(16) Asylwerber, deren Beschwerdeverfahren vor dem Asylgerichtshof gegen eine zurück- oder abweisende Entscheidung auf Grund eines Antrages auf internationalen Schutz, der kein Folgeantrag ist, am 30. September 2011 anhängig ist, können das amtswegige zur Seite stellen eines Rechtsberaters gemäß § 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 beim Asylgerichtshof beantragen. Über diesen Antrag entscheidet ein Einzelrichter mit Verfahrensanordnung. Darüber hinaus gilt dies auch für am 30. September 2011 anhängige Verfahren nach den Bestimmungen des Asylgesetzes 1997.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40112966","since":"2009-12-31"} -->
