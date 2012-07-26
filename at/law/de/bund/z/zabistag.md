@@ -50,6 +50,6 @@ erfolgen.
 § 4. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40118380","since":"2010-06-12","amended_by":"BGBl. I Nr. 31/2010"} -->
+<!-- {"label":"§ 4a","id":"NOR40140918","since":"2012-07-26","amended_by":"BGBl. I Nr. 65/2012"} -->
 
-§ 4a. Der Bundesminister für Finanzen hat dem Hauptausschuss jeweils binnen einem Monat nach Ablauf des Kalendervierteljahres einen Bericht, in dem sämtliche Maßnahmen, die nach diesem Bundesgesetz ergriffen wurden, beschrieben und erläutert werden, vorzulegen.
+§ 4a. Der Bundesminister für Finanzen hat dem mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuss jeweils binnen einem Monat nach Ablauf des Kalendervierteljahres einen Bericht, in dem sämtliche Maßnahmen, die nach diesem Bundesgesetz ergriffen wurden, beschrieben und erläutert werden, vorzulegen.
