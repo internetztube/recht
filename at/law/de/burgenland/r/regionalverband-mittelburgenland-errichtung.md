@@ -13,25 +13,29 @@ language_status: "official"
 # Regionalverband Mittelburgenland, Errichtung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12005744","since":"1995-08-03"} -->
+<!-- {"label":"§ 1","id":"LBG40013656","since":"2012-08-02","amended_by":"LGBl. Nr. 60/2012"} -->
 
-§ 1. Im Interesse der Förderung des Tourismus wird der Regionalverband Mittelburgenland errichtet.
+**§ 1**
+Im Interesse der Förderung des Tourismus wird der Regionalverband Blaufränkisch Mittelburgenland errichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40003449","since":"2003-02-14","amended_by":"LGBl. Nr. 13/2003"} -->
+<!-- {"label":"§ 2","id":"LBG40013657","since":"2012-08-02","amended_by":"LGBl. Nr. 60/2012"} -->
 
-§ 2. Diesem Regionalverband gehören die örtlichen Tourismusverbände der folgenden Gemeinden an:
+**§ 2**
+Dem Regionalverband Blaufränkisch Mittelburgenland gehören die örtlichen Tourismusverbände folgender Gemeinden an:
 Deutschkreutz
-Frankenau-Unterpullendorrf
+Draßmarkt
+Frankenau-Unterpullendorf
 Horitschon
 Kobersdorf
 Lackenbach
 Lockenhaus
 Lutzmannsburg
 Markt St. Martin
-Neckmarkt
+Neckenmarkt
 Neutal
 Oberpullendorf
 Piringsdorf
+Raiding
 Steinberg-Dörfl
 Stoob
