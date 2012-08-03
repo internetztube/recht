@@ -984,7 +984,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40134235","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 60","id":"NOR40141317","since":"2012-08-03","amended_by":"BGBl. I Nr. 76/2012"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1010,6 +1010,7 @@ der Vollpension nicht überschreiten.
 (11a) § 639 ASVG ist sinngemäß anzuwenden.
 (12) § 638 Abs. 1 bis 3 und 5 ASVG ist sinngemäß anzuwenden.
 (13) Die §§ 14 und 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2011 sowie die Aufhebung des § 11 lit. a durch das Bundesgesetz BGBl. I Nr. 140/2011 gelten auch für Personen, die zum Zeitpunkt des In-Kraft-Tretens dieser Bestimmungen Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
+(14) § 667 ASVG ist sinngemäß anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
@@ -1022,7 +1023,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40137734","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 62","id":"NOR40141318","since":"2012-08-03","amended_by":"BGBl. I Nr. 76/2012"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1078,6 +1079,7 @@ der Vollpension nicht überschreiten.
 - 1. § 5 Abs. 3 mit Ablauf des Tages der Kundmachung,
 - 2. §§ 2b Abs. 1, § 5 Abs. 2 letzter Satz, § 14c Abs. 1 und § 65c samt Überschrift mit 1. Jänner 2013,
 - 3. § 1 Abs. 12, § 66 Abs. 3 und Abschnitt XIII mit 1. Jänner 2014.
+(28) § 16 Abs. 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2012 tritt mit 1. Juni 2012 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40020668","since":"2000-10-01"} -->
