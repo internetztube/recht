@@ -1382,7 +1382,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40138392","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 82","id":"NOR40141365","since":"2012-08-03","amended_by":"BGBl. I Nr. 73/2012"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1442,15 +1442,15 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 - 3. § 12 Abs. 1 vorletzter Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (5m) § 3 Abs. 3 sowie § 23 Abs. 1a und 1c dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2008 treten mit 1. Jänner 2008 in Kraft.
 (5n) § 17 Abs. 1a, § 19 Abs. 2a und § 42 Abs. 6 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2008 treten mit 1. September 2008 in Kraft. § 19 Abs. 2b tritt mit Ablauf des 31. August 2008 außer Kraft.
-(5o) § 23 Abs. 1a, die Überschrift des 8. Abschnitts und Abschnitt 8a (§§ 42a bis 42j) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2009 treten mit 1. September 2013 in Kraft und finden (mit Ausnahme des § 23 Abs. 1a) auf Reifeprüfungen ab dem Haupttermin 2014 Anwendung. § 11 Abs. 3a, § 36 Abs. 3, § 37 Abs. 2, § 64 Abs. 2 Z 1 lit. m, § 71 Abs. 2 lit. f und § 78b samt Überschrift in der Fassung des genannten Bundesgesetzes treten mit 1. September 2009 in Kraft.
+(5o) § 23 Abs. 1a, die Überschrift der Abschnitte 8 und 8a sowie die §§ 42a bis 42i dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2009 treten nicht in Kraft. § 11 Abs. 3a, § 36 Abs. 3, § 37 Abs. 2, § 64 Abs. 2 Z 1 lit. m, § 71 Abs. 2 lit. f und § 78b samt Überschrift in der Fassung des genannten Bundesgesetzes treten mit 1. September 2009 in Kraft. § 42j samt Überschrift tritt mit 1. September 2013 in Kraft und findet auf Reifeprüfungen ab dem Haupttermin 2014 Anwendung.
 (5p) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010, § 36 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012, treten wie folgt in Kraft und außer Kraft:
 - 1. § 14 Abs. 2 und 5, § 15 Abs. 1 und 5, § 51 Abs. 2, § 78b Abs. 1 und § 82b samt Überschrift treten mit 1. September 2010 in Kraft,
 - 2. die Überschrift des Abschnittes 8 sowie die §§ 34 bis 36, 36a und 37 bis 41 sowie § 71 Abs. 2 lit. f treten mit 1. September 2010 in Kraft und finden abweichend von diesem Zeitpunkt
-  - a) hinsichtlich der allgemein bildenden höheren Schulen (ausgenommen dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik) auf Reifeprüfungen mit Haupttermin ab 2014 und
-  - b) hinsichtlich der berufsbildenden mittleren und höheren Schulen, der höheren Anstalten der Lehrerbildung und der Erzieherbildung, dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik auf abschließende Prüfungen mit Haupttermin ab 2015
+  - a) hinsichtlich der allgemein bildenden höheren Schulen (ausgenommen dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik) auf Reifeprüfungen mit Haupttermin ab 2015 und
+  - b) hinsichtlich der berufsbildenden mittleren und höheren Schulen, der höheren Anstalten der Lehrerbildung und der Erzieherbildung, dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik auf abschließende Prüfungen mit Haupttermin ab 2016
 Anwendung,
-- 3. § 23 Abs. 1a und § 41a samt Überschrift treten mit 1. September 2013 in Kraft,
-- 4. die Überschrift des Abschnitts 8a sowie die §§ 42a bis 42i jeweils samt Überschrift treten mit Ablauf des 31. August 2010 außer Kraft.
+- 3. § 41a samt Überschrift tritt hinsichtlich seiner Bezeichnung und Vorreihung mit 1. September 2013 in Kraft.
+- 4. § 23 Abs. 1a tritt mit 1. September 2014 in Kraft.
 (5q) § 28 Abs. 3 und § 56 Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2011 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Zum gleichen Zeitpunkt tritt § 28 Abs. 2 außer Kraft.
 (5r) § 2b Abs. 3, § 9 Abs. 5, § 12a Abs. 1 Z 1 lit. a und Abs. 3, § 44a, § 47 Abs. 1, § 55b samt Überschrift sowie § 62 Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2011 treten mit 1. September 2011 in Kraft.
 (5s) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 9/2012 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmung sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
@@ -1463,10 +1463,11 @@ Anwendung,
 - 7. § 29 Abs. 2a tritt hinsichtlich der 11. Schulstufe von mittleren und höheren Schulen mit 1. September 2018, hinsichtlich der 12. Schulstufe von mittleren und höheren Schulen mit 1. September 2019 und hinsichtlich der 13. Schulstufe von höheren Schulen mit 1. September 2020 in Kraft,
 - 8. § 36 Abs. 3 sowie § 36a Abs. 1 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010 treten hinsichtlich dreijähriger mittlerer Schulen mit 1. September 2018, hinsichtlich vierjähriger mittlerer und höherer Schulen mit 1. September 2019 und hinsichtlich fünfjähriger höherer Schulen mit 1. September 2020 in Kraft; gleichzeitig und in gleichem Umfang tritt § 23 Abs. 1a letzter Satz in der Fassung BGBl. I Nr. 52/2010 außer Kraft,
 - 9. § 42 Abs. 3 zweiter Satz sowie Abs. 9 tritt mit 1. September 2012 in Kraft und findet hinsichtlich Externistenprüfungen, die einer abschließenden Prüfung entsprechen, abweichend von diesem Zeitpunkt
-  - a) hinsichtlich der allgemein bildenden höheren Schulen (ausgenommen dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik) auf Reifeprüfungen mit Haupttermin ab 2014 und
-  - b) hinsichtlich der berufsbildenden mittleren und höheren Schulen, der höheren Anstalten der Lehrerbildung und der Erzieherbildung, dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik auf abschließende Prüfungen mit Haupttermin ab 2015
+  - a) hinsichtlich der allgemein bildenden höheren Schulen (ausgenommen dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik) auf Reifeprüfungen mit Haupttermin ab 2015 und
+  - b) hinsichtlich der berufsbildenden mittleren und höheren Schulen, der höheren Anstalten der Lehrerbildung und der Erzieherbildung, dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik auf abschließende Prüfungen mit Haupttermin ab 2016
 Anwendung.
 (5t) § 12 Abs. 6a und 7, § 13b Abs. 1, § 17 Abs. 1b, § 18 Abs. 2 und 2a, § 19 Abs. 1a, 2, 3b und 8, § 20 Abs. 6a, § 22 Abs. 1a und 2 lit. d und f bis h, § 23 Abs. 3, § 26a Abs. 2, § 28 Abs. 1, 3, 4 und 6, § 29 Abs. 1, 5 und 7, § 30b samt Überschrift, § 31a samt Überschrift, § 31e Abs. 2, § 32 Abs. 2a und 7, § 57 Abs. 4, § 59 Abs. 2 Z 2, § 63 Abs. 4 und § 63a Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten mit 1. September 2012 in Kraft.
+(5u) § 78b samt Überschrift und § 82c samt Überschrift dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012 treten mit 1. September 2012 in Kraft.
 (6) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
 
 ## § 82a
