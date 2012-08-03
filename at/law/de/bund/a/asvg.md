@@ -10248,6 +10248,16 @@ vermindert wird.
 (4) § 255 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 2012 liegt, und zwar so, dass an die Stelle des vollendeten 60. Lebensjahres in den Kalenderjahren 2013 und 2014 das vollendete 58. Lebensjahr und in den Kalenderjahren 2015 und 2016 das vollendete 59. Lebensjahr tritt.
 (5) Abweichend von § 292 Abs. 8 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 gilt für die Ermittlung der Ausgleichszulage als monatliches Einkommen im Jahr 2015 ein Betrag von 14 % des jeweiligen Richtsatzes.
 
+## § 667
+<!-- {"label":"§ 667","id":"NOR40141584","since":"2012-08-03","amended_by":"BGBl. I Nr. 76/2012"} -->
+
+**Besondere Pensionsanpassung**
+§ 667. Alle Pensionen, die am 1. Oktober 2012 bezogen werden, sind zu diesem Zeitpunkt mit dem Faktor 1,011 zu vervielfachen, wenn
+- 1. ihr Stichtag (§ 223 Abs. 2) vor dem 1. Jänner 2007 liegt,
+- 2. ihre Höhe am 1. Jänner 2008 den Betrag von 747 € nicht erreicht hat und
+- 3. sie für das Jahr 2008 nur mit dem Anpassungsfaktor vervielfacht wurden.
+Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
