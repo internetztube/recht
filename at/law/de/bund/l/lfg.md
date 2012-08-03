@@ -1548,7 +1548,7 @@ und für Zivilluftfahrzeuge des Bundes, die zur Aufrechterhaltung der öffentlic
 (4) Besondere Verfahren zur Durchführung des militärischen operationellen Flugverkehrs sind in einem Übereinkommen des Bundesministers für Landesverteidigung mit dem Bundesminister für Verkehr, Innovation und Technologie festzulegen.
 
 ## § 145b
-<!-- {"label":"§ 145b","id":"NOR40081281","since":"2006-09-01","amended_by":"BGBl. I Nr. 149/2006"} -->
+<!-- {"label":"§ 145b","id":"NOR40141165","since":"2012-08-03","amended_by":"BGBl. I Nr. 77/2012"} -->
 
 **Vorhaben gemäß dem Umweltverträglichkeitsprüfungsgesetz**
 § 145b. (1) Für Vorhaben, die Flughäfen (§ 64) betreffen und die einer Genehmigung nach dem Umweltverträglichkeitsprüfungsgesetz 2000 (UVP-G 2000), BGBl. Nr. 697/1993, bedürfen, gelten ergänzend zu den Bestimmungen des UVP-G 2000 die nachstehenden Bestimmungen.
@@ -1556,6 +1556,7 @@ und für Zivilluftfahrzeuge des Bundes, die zur Aufrechterhaltung der öffentlic
 (3) Für die Beurteilung von durch das Vorhaben bedingtem Fluglärm hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach Maßgabe der Erfordernisse des Lärmschutzes mit Verordnung Immissionsschwellenwerte und die Art und Weise der Berechnung dieser Lärmindizes festzulegen. Werden diese Immissionsschwellenwerte überschritten, sind geeignete objektseitige Maßnahmen bei jenen Wohneinheiten zu setzen, für die im Zeitpunkt der Kundmachung gemäß § 9 UVP-G 2000 eine rechtskräftige Baubewilligung vorliegt.
 (4) Geeignete objektseitige Maßnahmen im Sinne des Abs. 3 sind Schallschutzmaßnahmen für Räumlichkeiten, die zumindest überwiegend Wohn- und Schlafzwecken dienen. Diese Maßnahmen sind mit Verordnung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach Maßgabe der Erfordernisse des Lärmschutzes festzulegen.
 (5) Für die Berechnung der Immissionen sind der genehmigte Ist-Zustand zum Prognosezeitpunkt (Nullszenario) und der durch das Vorhaben geänderte Zustand zum Prognosezeitpunkt (Planszenario) heranzuziehen. Diesen Szenarien ist der Betrieb im Prognosezeitpunkt zugrunde zu legen, wobei mittel- und langfristige technische und betriebliche Entwicklungen zu berücksichtigen sind. Der Prognosezeitpunkt muss mindestens 10 Jahre nach Antragstellung liegen.
+(6) Für Vorhaben nach Abs. 1 kann ergänzend zu § 97 lit. a für die Errichtung oder Änderung von Flughäfen samt den zugehörigen Bodeneinrichtungen das Eigentum an Liegenschaften sowie die dauernde oder zeitweilige Einräumung, Einschränkung und Aufhebung von dinglichen oder obligatorischen Rechten (insbesondere Nutzungs- und Bestandrechten) an solchen im Wege der Enteignung in Anspruch genommen werden. Insbesondere können zu diesen Zwecken durch Enteignung auch die für die Anlage von Ablagerungsplätzen, Zufahrten sowie die zur Aufrechterhaltung der Verkehrsbeziehungen erforderlichen Grundstücke erworben werden. Die §§ 98 und 99 sind anzuwenden.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40078304","since":"2006-07-01","amended_by":"BGBl. I Nr. 88/2006"} -->
@@ -1822,7 +1823,7 @@ Auf Verlangen haben sich die Organe welche die Zwangsmaßnahmen durchführen, ü
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann durch Verordnung im Interesse der sicheren, geordneten und flüssigen Abwicklung des Flugverkehrs die Bekanntmachung von Anordnungen durch Lichtsignale und Bodensignale udgl. festlegen.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40125591","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 173","id":"NOR40141166","since":"2012-08-03","amended_by":"BGBl. I Nr. 77/2012"} -->
 
 **In- und Außerkrafttreten**
 § 173. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1958 in Kraft.
@@ -1861,6 +1862,7 @@ Abs. 1, 130 Abs. 2, 131 Abs. 1 und 2, 132 Abs. 1 und 2, 133 Abs. 2, 134 Abs. 1, 
 (32) Alle vor dem Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 83/2008, erteilten Anerkennungen von Organisationen gemäß Art. 3 und Zertifizierungen von Flugsicherungsorganisationen gemäß Art. 7 der Flugsicherungsdienste-Verordnung bleiben, unbeschadet der Bestimmungen des § 120d Abs. 1 letzter Satz und Abs. 2 letzter Satz, unberührt.
 (33) Verordnungen auf Grund dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2008, dürfen bereits vor dem 1. Juli 2008 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 (34) § 134a, § 140d sowie § 169 Abs. 1, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(35) § 145b Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2012 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und gilt für Vorhaben, die bis spätestens 31.12.2022 eingereicht werden.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40044263","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
