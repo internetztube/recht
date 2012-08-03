@@ -367,7 +367,7 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 § 29. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40122581","since":"2010-11-18","amended_by":"BGBl. I Nr. 92/2010"} -->
+<!-- {"label":"§ 30","id":"NOR40141587","since":"2012-08-03","amended_by":"BGBl. I Nr. 71/2012"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -375,6 +375,7 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 (3) § 18 Abs. 1 in der Fassung BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 (4) Es treten mit 1. Jänner 2008 § 1, § 3 Abs. 1, § 4, § 16 Abs. 1, § 17 Abs. 1, 3, 5 bis 8, § 18 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2008 in Kraft. Diese Bestimmungen gelten für die Kalenderjahre ab 2008. Die gemäß § 7 Abs. 1 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 bestellten Mitglieder gelten als vom Österreichischen Gewerkschaftsbund bestellt. Die derzeitigen Kurien nehmen die Aufgaben bis zur Konstituierung der Kurien gemäß § 11 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2008 wahr, wobei die neu zu entsendenden Mitglieder auf die Restdauer der derzeitigen Funktionsperiode zu bestellen sind. Bei der Feststellung der Voraussetzungen für die nachträgliche Auszahlung des Beitragszuschusses gemäß § 21 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2008 sind die Kalenderjahre mit zu berücksichtigen, in denen vor dem 1. Jänner 2008 die Untergrenze der Einkünfte aus künstlerischer Tätigkeit nicht erreicht oder die Obergrenze der Einkünfte überschritten wurde.
 (5) Die §§ 4 und 22a samt Überschrift treten mit 1. Jänner 2011 in Kraft.
+(6) § 17 Abs. 7 tritt mit Beginn des 1. Jänner 2008 außer Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40097173","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
