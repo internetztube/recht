@@ -114,15 +114,15 @@ zusammenhängenden Dienstleistungen, wie beispielsweise Planungs-, Transport- un
 (4) Die Befragung kann je nach Zweckmäßigkeit schriftlich oder mündlich erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40088375","since":"2007-06-28"} -->
+<!-- {"label":"§ 7","id":"NOR40141596","since":"2012-08-04","amended_by":"BGBl. II Nr. 263/2012"} -->
 
 **Auswahl der Erhebungseinheiten; Stichprobe**
 § 7. (1) Die Bundesanstalt hat jene Erhebungseinheiten sowie Sachgüter und unternehmensnahe Dienstleistungen für die Erhebung auszuwählen, die als repräsentativ gelten (Prinzip der repräsentativen Auswahl).
 (2) Als repräsentativ gelten
-- 1. Erhebungseinheiten, wenn sie branchenspezifisch eine solche Umsatzbedeutung aufweisen, dass sie aller Voraussicht nach die Preisentwicklung der repräsentierten Branche und
+- 1. Erhebungseinheiten, wenn sie branchenspezifisch eine solche Umsatzbedeutung aufweisen, dass sie, erforderlichenfalls ergänzt durch mittels schichtspezifischer Zufallsstichprobe ausgewählter Erhebungseinheiten, aller Voraussicht nach die Preisentwicklung der repräsentierten Branche und
 - 2. Sachgüter und unternehmensnahe Dienstleistungen, wenn sie am Produktionswert, dem Umsatz der Branche bzw. dem Investitionswert einen solchen Anteil aufweisen, dass davon ausgegangen werden kann, dass sie die Preisentwicklung der erzeugten, gehandelten bzw. investierten Sachgüter und erbrachten unternehmensnahen Dienstleistungen ausreichend zuverlässig abbilden.
 (3) Bei der Befragung gemäß § 6 Abs. 2 Z 2 sind je Bundesland jedenfalls neun fachliche Einheiten auf örtlicher Ebene auszuwählen.
-(4) Die Bundesanstalt hat die Erhebungseinheiten auf Grundlage der Daten des Unternehmensregisters gemäß § 25 des Bundesstatistikgesetzes 2000 auszuwählen.
+(4) Die Bundesanstalt hat die Erhebungseinheiten auf Grundlage der Daten des Registers der statistischen Einheiten gemäß § 25a des Bundesstatistikgesetzes 2000 auszuwählen.
 (5) Die Bundesanstalt hat bei der konkreten Auswahl der zu befragenden Erhebungseinheiten auf den Grundsatz der Respondentenentlastung im Sinne des § 7 Abs. 3 des Bundesstatistikgesetzes 2000 und für die Preiserhebungen gemäß § 1 Z 1 bis 3 auf den Aspekt der Bereitschaft zur Auskunftserteilung Bedacht zu nehmen.
 
 ## § 8
@@ -209,22 +209,16 @@ der Bundesanstalt an die in der Erhebungsunterlage angegebene Adresse zu übermi
 (6) Die Veröffentlichungstermine für alle in § 1 genannten Indizes sind bis 31. Dezember des der Veröffentlichung des Indizes vorangehenden Jahres der Öffentlichkeit bekannt zu geben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40104218","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40141597","since":"2012-08-04","amended_by":"BGBl. II Nr. 263/2012"} -->
 
 **Kostenersatz**
-§ 16. (1) Der Bundesanstalt gebührt ein zusätzlicher jährlicher Kostenersatz in folgender Höhe:
-- 1. im Jahr 2007: 276 835 Euro
-- 2. im Jahr 2008: 285 140 Euro
-- 3. im Jahr 2009: 293 694 Euro
-- 4. im Jahr 2010: 302 505 Euro
-(2) Im Jahr 2009 sind die Kosten für die Durchführung der Statistik nach dieser Verordnung einer Evaluierung zu unterziehen und für die Erhebungsjahre ab 2011 neu festzulegen.
+§ 16. (1) Für die Erhebungsjahre 2011 und 2012 gebührt der Bundesanstalt ein zusätzlicher jährlicher Kostenersatz in Höhe von je 425.248 Euro.
+(2) Im Jahr 2012 sind die Kosten für die Durchführung der Statistik nach dieser Verordnung einer Evaluierung zu unterziehen und für die dem Erhebungsjahr 2012 folgenden Erhebungsjahre festzulegen. Sollte eine derartige Festlegung nicht zeitgerecht erfolgen, gelten die Beträge des Jahres 2012 bis zu deren Neufestsetzung für die nachfolgenden Erhebungsjahre.
 (3) Die Bundesanstalt ist verpflichtet, bei der Europäischen Union alle möglichen Zuwendungen für die Durchführung der Statistiken nach dieser Verordnung in Anspruch zu nehmen. Der Kostenersatz reduziert sich jeweils um den Betrag, den die Bundesanstalt von der Europäischen Union erhält.
-(4) Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesministerium für Wirtschaft und Arbeit (BMWA), dem Bundesministerium für Verkehr, Innovation und Technologie (BMVIT), dem Bundesministerium für Justiz (BMJ) sowie dem Bundeskanzleramt (BKA) in folgender Höhe:
-BMWA BMVIT BMJ BKA
-2007 179 472 Euro 83 992 Euro 13 371 Euro
-2008 184 857 Euro 86 511 Euro 13 772 Euro
-2009 188 502 Euro 89 107 Euro 14 185 Euro 1 900 Euro
-2010 194 157 Euro 91 780 Euro 14 611 Euro 1 957 Euro
+(4) Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesministerium für Wirtschaft, Familie und Jugend (BMWFJ), dem Bundesministerium für Verkehr, Innovation und Technologie (BMVIT), dem Bundesministerium für Justiz (BMJ) sowie dem Bundeskanzleramt (BKA) für die Erhebungsjahre 2011 und 2012 jeweils in folgender Höhe:
+| BMWFJ | BMVIT | BMJ | BKA |
+| 2011 | 277.221 Euro | 124.356 Euro | 20.863 Euro | 2.808 Euro |
+| 2012 | 277.221 Euro | 124.356 Euro | 20.863 Euro | 2.808 Euro |
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40088385","since":"2007-06-28"} -->
@@ -233,19 +227,18 @@ BMWA BMVIT BMJ BKA
 § 17. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40104219","since":"2009-02-14","amended_by":"BGBl. II Nr. 36/2009"} -->
+<!-- {"label":"§ 18","id":"NOR40141598","since":"2012-08-04","amended_by":"BGBl. II Nr. 263/2012"} -->
 
 **Verweisungen**
 § 18. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
-- 1. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1, in der Fassung der Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik, ABl. Nr. L 393 vom 30.12.2006 S. 1;
-- 2. Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30.11.1996 S. 1, in der Fassung der Verordnung (EG) Nr. 1267/2003, ABl. Nr. L 180 vom 18.07.2003 S. 1;
-- 3. Verordnung (EG) Nr. 588/2001 zur Durchführung der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken: Definition der Variablen, ABl. Nr. L 86 vom 27.03.2001 S. 18, in der Fassung der Verordnung (EG) Nr. 1503/2006, ABl. Nr. L 281 vom 12.10.2006 S. 15;
-- 4. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 S. 1 vom 30.03.1993, in der Fassung der Verordnung (EG) Nr. 1882/2003, ABl. Nr. L 284 vom 31.10.2003 S. 1;
-- 5. Verordnung (EG) Nr. 451/2008 zur Schaffung einer neuen statistischen Güterklassifikation in Verbindung mit den Wirtschaftszweigen (CPA) und zur Aufhebung der Verordnung (EWG) Nr. 3696/93, ABl. Nr. L 145 vom 04.06.2008 S. 65;
-- 6. Körperschaftsteuergesetz 1988, BGBl. Nr. 401, in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2008;
-- 7. Verordnung über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, in der Fassung der Verordnung BGBl. II Nr. 315/2007;
-- 8. Verordnung über die Konjunkturstatistik im Dienstleistungsbereich, BGBl. II Nr. 233/2003, in der Fassung der Verordnung BGBl. II Nr. 49/2005;
-- 9. Leistungs- und Strukturstatistik-Verordnung, BGBl. II Nr. 428/2003, in der Fassung der Kundmachung BGBl. II Nr. 131/2008.
+- 1. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1, zuletzt geändert durch Verordnung (EG) Nr. 596/2009, ABl. Nr. L 188 vom 18.07.2009 S. 14;
+- 2. Verordnung (EG) Nr. 2223/96 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Gemeinschaft, ABl. Nr. L 310 vom 30.11.1996 S. 1, zuletzt geändert durch Verordnung (EU) Nr. 715/2010, ABl. Nr. L 210 vom 11.08.2010 S. 1;
+- 3. Verordnung (EG) Nr. 1503/2006 zur Durchführung und Änderung der Verordnung (EG) Nr. 1165/98 des Rates über Konjunkturstatistiken im Hinblick auf die Definition der Variablen, die Liste der Variablen und die Häufigkeit der Datenerstellung, ABl. Nr. L 281 vom 12.10.2006 S. 15, zuletzt geändert durch Verordnung (EG) Nr. 1178/2008, ABl. Nr. L 319 vom 29.11.2008 S. 16;
+- 4. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
+- 5. Körperschaftsteuergesetz 1988, BGBl. Nr. 401, in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2012;
+- 6. Verordnung über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, in der Fassung der Verordnung BGBl. II Nr. 315/2007;
+- 7. Verordnung über die Konjunkturstatistik im Dienstleistungsbereich, BGBl. II Nr. 233/2003, in der Fassung der Verordnung BGBl. II Nr. 30/2009;
+- 8. Leistungs- und Strukturstatistik-Verordnung, BGBl. II Nr. 428/2003, in der Fassung der Verordnung BGBl. II Nr. 226/2009.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40088387","since":"2007-06-28"} -->
