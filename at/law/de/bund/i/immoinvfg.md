@@ -430,7 +430,7 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 § 43. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 37 der Bundesminister für Justiz betraut, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40137828","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 44","id":"NOR40141300","since":"2012-08-15","amended_by":"BGBl. I Nr. 83/2012"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
@@ -441,6 +441,7 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 (6) § 40 und § 42 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. April 2012 in Kraft. Davon abweichend gilt § 40 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, erstmals für nach dem 31. Dezember 2010 angeschaffte Anteilscheine; für bis zum 31. Dezember 2010 angeschaffte Anteilscheine gilt weiterhin § 40 Abs. 3 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010. § 42 Abs. 2 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, ist letztmalig bei der Veranlagung 2012 insoweit anzuwenden, als Ausschüttungen oder ausschüttungsgleiche Erträge vor dem 1. April 2012 zufließen oder als zugeflossen gelten. Abweichend von § 40 Abs. 2 Z 2 in der Fassung vor dem Budgetbegleitgesetz 2011, BGBl. I Nr. 111/2010, kann der Nachweis der ausschüttungsgleichen Erträge ab dem 1. Jänner 2012 ausschließlich durch einen steuerlichen Vertreter erbracht werden. Als steuerlicher Vertreter kann nur ein inländischer Wirtschaftstreuhänder oder eine Person bestellt werden, die vergleichbare fachliche Qualifikationen nachweist.
 (7) § 3 Abs. 2 und 3 Z 1, § 6 Abs. 6, § 11 Abs. 4, § 32 Abs. 1 Z 3 und Abs. 2, § 33 Abs. 3 Z 1, § 34 Abs. 2 Z 8 und Abs. 5 und § 38 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2010 treten mit 1. September 2011 in Kraft.
 (8) § 38 Abs. 1 und 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Mai 2012 in Kraft.
+(9) § 35 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2012 tritt mit 1. Juli 2012 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40130323","since":"2011-08-02"} -->
