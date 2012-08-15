@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010410","since":"2005-12-07","amended_by":"LGBl. Nr. 94/2005"} -->
+<!-- {"label":"§ 1","id":"LBG40013695","since":"2012-08-15","amended_by":"LGBl. Nr. 63/2012"} -->
 
 **A. Im Bezirk Neusiedl am See**
 Bahnhöfe
@@ -64,13 +64,10 @@ Von der Gemeindestraße Lackendorf-Raiding bis zum Gütermagazin des Bahnhofes L
 - 4. (aufgelassen gem. der Verordnung LGBl. Nr. 53/1982)
 - 5. (aufgelassen gem. der Verordnung LGBl. Nr. 62/1987 und außer Kraft mit 62/1987)
 - 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 106/2002)
-- 7. Oberpullendorf:
-Von der Rabnitzer Bezirksstraße bis zum Gütermagazin des Bahnhofes
-Oberpullendorf, 200 Meter.
+- 7. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 63/2012)
 - 8. Oberloisdorf:
 Von der Steinberg-Mannersdorfer Gemeindestraße bis zum Gütermagazin des Bahnhofes Oberloisdorf, 350 Meter.
-- 9. Rattersdorf-Liebing:
-Von der Tatzmannsdorfer Bundesstraße, Günser Ast, bis zum Güterschuppen des Bahnhofes Rattersdorf-Liebing, 90. Meter.
+- 9. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 63/2012)
 - 10. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 11. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 - 12. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
@@ -88,10 +85,8 @@ Bahnhöfe
 - 9. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
 **F. Zum Bezirk Güssing.**
 Bahnhöfe
-- 1. Strem:
-Vom Ortsausgang bis zum Bahnhofvorplatz, 247 Meter.
-- 2. Urbersdorf:
-Von der Gemeinde Urbersdorf bis zum Bahnhofvorplatz, 76 Meter.
+- 1. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 63/2012)
+- 2. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 63/2012)
 - 3. (aufgehoben gem. der Verordnung LGBl. Nr. 7/1969)
 **G. Im Bezirk Jennersdorf**
 Bahnhof
