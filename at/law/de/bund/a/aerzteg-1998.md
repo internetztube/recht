@@ -701,19 +701,20 @@ aufgenommen werden.
 (2) Die Tätigkeit gemäß Abs. 1 darf sich längstens über sechs Monate erstrecken. Eine Verlängerung ist nicht zulässig. Nach Beendigung einer solchen Tätigkeit kann von einer weiteren Einladung im Sinne des Abs. 1 erst nach Ablauf eines Jahres Gebrauch gemacht werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40120371","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 43","id":"NOR40141307","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
 
 **Berufsbezeichnungen**
-§ 43. (1) Ärztliche Berufsbezeichnungen dürfen - unbeschadet der besonderen Vorschriften über die Führung solcher Berufsbezeichnungen als Amtstitel - nur nach Maßgabe der nachfolgenden Bestimmungen geführt werden.
-(2) Die Berufsbezeichnungen “Arzt für Allgemeinmedizin”, “approbierter Arzt”, “Facharzt” oder “Turnusarzt” sowie sonstige Berufsbezeichnungen dürfen nur nach Erfüllung der hiefür geltenden Voraussetzungen (§§ 4, 27, 32, 33 und 44) geführt werden.
+§ 43. (1) Ärztliche Berufsbezeichnungen dürfen unbeschadet der besonderen Vorschriften über die Führung solcher Berufsbezeichnungen als Amtstitel nur nach Maßgabe der nachfolgenden Bestimmungen geführt werden.
+(2) Die Berufsbezeichnungen „Arzt für Allgemeinmedizin“, „approbierter Arzt“, „Facharzt“ oder „Turnusarzt“ sowie sonstige Berufsbezeichnungen dürfen nur nach Erfüllung der hiefür geltenden Voraussetzungen (§§ 4, 27, 32, 33 und 44) geführt werden.
 (3) Jede Bezeichnung oder Titelführung im allgemeinen Verkehr, die geeignet ist, die Berechtigung zur Ausübung des ärztlichen Berufes oder einzelner Zweige dieses Berufes vorzutäuschen, ist verboten.
 (4) Der Bezeichnung der ärztlichen Berufstätigkeit dürfen neben den amtlich verliehenen Titeln nur nachstehende, der Wahrheit entsprechende Zusätze beigefügt werden:
 - 1. auf die gegenwärtige Verwendung hinweisende Zusätze,
 - 2. auf eine Ausbildung in einem Additivfach hinweisende Zusätze,
 - 3. von der Österreichischen Ärztekammer verliehene oder anerkannte Diplome über die erfolgreiche Absolvierung einer fachlichen Fortbildung,
-- 4. in- und ausländische Titel und Würden, sofern sie zur Verwechslung mit inländischen Amts- oder Berufstiteln geeignet sind, jedoch nur mit Bewilligung des zuständigen Bundesministers oder in der von diesem festgelegten Form.
+- 4. in- und ausländische Titel und Würden, sofern sie zur Verwechslung mit inländischen Amts- oder Berufstiteln geeignet sind, jedoch nur mit Bewilligung des zuständigen Bundesministers oder in der von diesem festgelegten Form,
+- 5. Hinweise gemäß § 4 Abs. 9 des Bundesgesetzes über die Durchführung von ästhetischen Behandlungen und Operationen (ÄsthOpG), BGBl. I Nr. 80/2012.
 (5) Die Abs. 1 und 2 gelten nicht für im Ausland zur Ausübung des ärztlichen Berufes Berechtigte, die sich nur vorübergehend und nicht zum Zweck der Ausübung des ärztlichen Berufes im Inland aufhalten.
-(6) Die Berufsbezeichnung “Primararzt” oder “Primarius” dürfen nur Fachärzte unter der Voraussetzung führen, daß sie in Krankenanstalten dauernd mit der ärztlichen Leitung einer Krankenabteilung, die mindestens 15 systemisierte Betten aufweist, betraut sind, und ihnen mindestens ein Arzt unterstellt ist. Zur Führung der genannten Berufsbezeichnung sind auch die mit der dauernden Leitung eines im Rahmen einer Krankenanstalt geführten Instituts oder eines selbständigen Ambulatoriums betrauten Fachärzte berechtigt, denen mindestens zwei zur selbständigen Berufsausübung berechtigte, hauptberuflich tätige Ärzte unterstellt sind.
+(6) Die Berufsbezeichnung „Primararzt“ oder „Primarius“ dürfen nur Fachärzte unter der Voraussetzung führen, daß sie in Krankenanstalten dauernd mit der ärztlichen Leitung einer Krankenabteilung, die mindestens 15 systemisierte Betten aufweist, betraut sind, und ihnen mindestens ein Arzt unterstellt ist. Zur Führung der genannten Berufsbezeichnung sind auch die mit der dauernden Leitung eines im Rahmen einer Krankenanstalt geführten Instituts oder eines selbständigen Ambulatoriums betrauten Fachärzte berechtigt, denen mindestens zwei zur selbständigen Berufsausübung berechtigte, hauptberuflich tätige Ärzte unterstellt sind.
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 44
@@ -1476,10 +1477,10 @@ vorzulegen. Zur Unterstützung im Zusammenhang mit der Einhebung der Kammerumlag
 Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstgrenzen der zulässigen Ausgaben, wobei für jeden Monat ein Zwölftel dieser Ausgabenansätze als Grundlage dient. Die zur Erfüllung von Verpflichtungen erforderlichen Ausgaben sind jedoch nach Maßgabe ihrer Fälligkeit zu leisten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40120376","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 91","id":"NOR40141308","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
 
 § 91. (1) Zur Bestreitung des Sachaufwandes, des Aufwandes für die Organe, des Personalaufwandes und der anderen finanziellen Erfordernisse für die Durchführung der den Ärztekammern übertragenen Aufgaben (§ 84), ausgenommen für den Wohlfahrtsfonds, sowie zur Erfüllung der gegenüber der Österreichischen Ärztekammer bestehenden Umlageverpflichtung heben die Ärztekammern von sämtlichen Kammerangehörigen die Kammerumlage ein.
-(2) Die Kurienversammlung kann zur Bestreitung der finanziellen Erfordernisse für kurienspezifische Maßnahmen eine Kurienumlage von den Kurienmitgliedern einheben.
+(2) Die Kurienversammlung kann zur Bestreitung der finanziellen Erfordernisse für kurienspezifische Maßnahmen eine Kurienumlage von den Kurienmitgliedern einheben. Zur Unterstützung im Zusammenhang mit der Einhebung der Kurienumlage kann sich die Kurienversammlung eines Dritten bedienen. Die Betrauung eines Dritten ist in der Umlagenordnung zu regeln.
 (3) Die Umlagen sind unter Bedachtnahme auf die
 - 1. wirtschaftliche Leistungsfähigkeit anhand der Einnahmen (Umsätze) und/oder Einkünfte sowie
 - 2. Art der Berufsausübung
@@ -1783,7 +1784,7 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
 (2) Der Wirkungskreis gemäß Abs. 1 gliedert sich in einen eigenen und einen übertragenen Wirkungsbereich.
 
 ## § 117b
-<!-- {"label":"§ 117b","id":"NOR40120378","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 117b","id":"NOR40141309","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
 
 **Eigener Wirkungsbereich**
 § 117b. (1) Die Österreichische Ärztekammer ist berufen, im eigenen Wirkungsbereich insbesondere folgende Aufgaben wahrzunehmen:
@@ -1816,8 +1817,9 @@ Für jeden Rechnungsprüfer ist ein Stellvertreter zu wählen.
   - d) Einrichtung, Organisation und Durchführung von strukturierten Weiterbildungen;
 hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Akademie der Ärzte bedienen,
 - 22. Qualitätssicherung der ärztlichen Berufsausübung durch Durchführung qualitätssichernder Maßnahmen, soweit diese im überwiegenden Interesse der Ärzte gelegen sind (Selbstevaluierung gemäß § 49 Abs. 2a), wobei sich die Österreichische Ärztekammer bei der Aufgabenerfüllung hilfsweise der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH (ÖQMed) bedienen kann,
-- 22a. Abschluss von für die jeweiligen Versicherungsverträge verbindlichen Rahmenbedingungen für Haftpflichtversicherungen gemäß § 52d mit dem Fachverband der Versicherungsunternehmen, sowie
-- 23. disziplinäre Verfolgung von Verletzungen der ärztlichen Berufspflichten und von Beeinträchtigungen des Ansehens der Ärzteschaft durch Ärzte einschließlich der Führung eines Disziplinarregisters, in das jede in Rechtskraft erwachsene Disziplinarstrafe unter Angabe der Personaldaten des betroffenen Arztes sowie der Daten des verurteilenden Erkenntnisses einzutragen sind.
+- 22a. Abschluss von für die jeweiligen Versicherungsverträge verbindlichen Rahmenbedingungen für Haftpflichtversicherungen gemäß § 52d mit dem Fachverband der Versicherungsunternehmen,
+- 23. disziplinäre Verfolgung von Verletzungen der ärztlichen Berufspflichten und von Beeinträchtigungen des Ansehens der Ärzteschaft durch Ärzte einschließlich der Führung eines Disziplinarregisters, in das jede in Rechtskraft erwachsene Disziplinarstrafe unter Angabe der Personaldaten des betroffenen Arztes sowie der Daten des verurteilenden Erkenntnisses einzutragen sind, sowie
+- 24. Verlautbarungen gemäß § 4 Abs. 6 ÄsthOpG.
 (2) Im eigenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung insbesondere nachfolgender Verordnungen und sonstiger genereller Beschlüsse:
 - 1. Satzung,
 - 2. Geschäftsordnung,
@@ -1841,7 +1843,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40120379","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 117c","id":"NOR40141310","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
@@ -1854,7 +1856,8 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
   - b) Qualitätsevaluierung mit Ausnahme der Selbstevaluierung gemäß § 49 Abs. 2a,
   - c) Qualitätskontrolle sowie
   - d) Führung eines Qualitätsregisters.
-Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen.
+Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen;
+- 6. Durchführung von Verfahren gemäß § 4 Abs. 3 Z 3 ÄsthOpG.
 (2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
 - 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 9 bis 11, 13, 32, 33, 35 und 37 und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß §§ 32, 33 oder 35,
 - 2. Verordnung über die für die Ausbildungsfächer in der Ausbildung zum Arzt für Allgemeinmedizin, für die Hauptfächer der Sonderfächer und für die Additivfächer erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten und über die nähere Ausgestaltung der Nebenfächer der Sonderfächer (§ 24 Abs. 2),
@@ -1863,8 +1866,9 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 - 5. Ärzteliste-Verordnung (§ 29 Abs. 3) hinsichtlich Personen mit Bewilligungen gemäß §§ 32, 33 oder 35 und Dienstleistungserbringer gemäß § 37,
 - 6. Verordnung über die Eignungsprüfung gemäß § 37 Abs. 11,
 - 7. Verordnung über die Ausgestaltung der ärztlichen Berufspflichten, insbesondere der Aufklärungs- und Dokumentationspflicht,
-- 8. Verordnung über die ärztliche Qualitätssicherung (§ 118c); zur Erarbeitung von Empfehlungen für die Gestaltung und regelmäßige Anpassung der Verordnung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen; sowie
-- 9. Verordnung über die Visitationen (§ 128a Abs. 5 Z 3).
+- 8. Verordnung über die ärztliche Qualitätssicherung (§ 118c); zur Erarbeitung von Empfehlungen für die Gestaltung und regelmäßige Anpassung der Verordnung kann sich die Österreichische Ärztekammer hilfsweise der ÖQMed bedienen;
+- 9. Verordnung über die Visitationen (§ 128a Abs. 5 Z 3) sowie
+- 10. Verordnung über Qualifikationen und einen Operationspass für ästhetische Operationen (§ 4 Abs. 5 und § 9 ÄsthOpG).
 
 ## § 117d
 <!-- {"label":"§ 117d","id":"NOR40114470","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
@@ -2044,7 +2048,7 @@ durchzuführen (spezifische Evaluierung). Zur Teilnahme am Besuch von Ordination
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 156/2005)
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40120383","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 122","id":"NOR40141311","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
 
 § 122. Der Vollversammlung obliegt
 - 1. die Wahl des Präsidenten, des ersten Vizepräsidenten, des Finanzreferenten und des stellvertretenden Finanzreferenten, jeweils aus dem Kreis der Präsidenten der Ärztekammern,
@@ -2052,7 +2056,7 @@ durchzuführen (spezifische Evaluierung). Zur Teilnahme am Besuch von Ordination
 - 3. die Festsetzung einer Schlichtungsordnung,
 - 4. die Festsetzung der Satzung, einer Geschäftsordnung, einer Umlagenordnung sowie einer Dienstordnung für das Personal der Österreichischen Ärztekammer,
 - 5. die Festsetzung einer Diäten- und Reisegebührenordnung (Tag- und Nächtigungsgelder, Fahrtkostenersatz) einschließlich Gebühren (feste Aufwandsentschädigungen, Sitzungsgelder, Bearbeitungsgebühren) für Funktionäre, Referenten und sonstige Beauftragte der Österreichischen Ärztekammer sowie für die nach diesem Bundesgesetz bestellten Disziplinarorgane,
-- 6. die Beschlussfassung über die Verordnungen gemäß § 117b Abs. 2 Z 4 bis 11 und § 117c Abs. 2 Z 1 bis 9,
+- 6. die Beschlussfassung über die Verordnungen gemäß § 117b Abs. 2 Z 4 bis 11 und § 117c Abs. 2 Z 1 bis 10,
 - 7. die Beschlussfassung in allen Angelegenheiten, die in die Zuständigkeit des Vorstandes gemäß § 123 Abs. 3 fallen und deren Entscheidung sich die Vollversammlung vorbehalten hat, oder die der Kammervorstand der Vollversammlung auf Grund ihrer besonderen Wichtigkeit vorlegt.
 
 ## § 123
@@ -2076,13 +2080,13 @@ durchzuführen (spezifische Evaluierung). Zur Teilnahme am Besuch von Ordination
 (3) Für mit der Prüfung der Vertrauenswürdigkeit (§ 4 Abs. 2 Z 3 in Verbindung mit § 59) zusammenhängende Fragen kann vom Vorstand ein beratender Ausschuss (Ehrenrat) eingerichtet werden. Die Mitglieder und Ersatzmitglieder werden vom Vorstand nominiert. Nähere Vorschriften über die Struktur und Aufgaben des Ehrenrates sind durch die Satzung festzulegen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40114458","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 125","id":"NOR40141312","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
 
 **Präsident und Vizepräsidenten**
 § 125. (1) Der Präsident vertritt die Österreichische Ärztekammer nach außen. Er hat die Einheit des Standes, insbesondere durch Koordinierung der Bundeskurien, zu wahren. Ihm obliegt, unbeschadet der Zuständigkeit der Bundeskurien, die Durchführung der Beschlüsse der Organe der Österreichischen Ärztekammer.
 (2) Der Präsident, ein Vizepräsident sowie der Finanzreferent und sein Stellvertreter werden von der Vollversammlung aus dem Kreis der Präsidenten der Ärztekammern in je einem Wahlgang für die Dauer von fünf Jahren gewählt. Hiebei sind der Präsident, ein Vizepräsident, der Finanzreferent und dessen Stellvertreter in getrennten Wahlgängen mit absoluter Mehrheit der abgegebenen gültigen Stimmen zu wählen. Wird bei der ersten Wahl des Präsidenten, des zu wählenden Vizepräsidenten, des Finanzreferenten und dessen Stellvertreters keine absolute Mehrheit der gültigen Stimmen erzielt, so findet eine engere Wahl statt. In diese kommen jene beiden Personen, die bei der ersten Wahl die meisten Stimmen erhalten haben. Soweit bei der ersten Wahl mehrere Personen gleich viele Stimmen erhalten haben, entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so hat ebenfalls das Los zu entscheiden.
 (3) Die Obmänner der Bundeskurien sind Vizepräsidenten.
-(4) Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Er entscheidet mit Bescheid als erste und letzte Instanz in den Verfahren gemäß § 15 Abs. 6, § 27 Abs. 10 und 11 sowie § 59 Abs. 3. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei der Finanzreferent beratend beizuziehen ist. Sofern der Präsident und der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
+(4) Der Präsident leitet die Geschäfte und fertigt die Geschäftsstücke. Er entscheidet mit Bescheid als erste und letzte Instanz in den Verfahren gemäß § 15 Abs. 6, § 27 Abs. 10 und 11 und § 59 Abs. 3 ÄrzteG 1998 sowie gemäß § 4 Abs. 3 Z 3 ÄsthOpG. Die Vertretung der Österreichischen Ärztekammer in Gesellschaften und sonstigen Einrichtungen, an denen diese beteiligt ist, erfolgt durch den Präsidenten auf Grundlage der Beschlüsse der zuständigen Organe, wobei der Finanzreferent beratend beizuziehen ist. Sofern der Präsident und der Finanzreferent derselben Kurie angehören, muss zusätzlich zu diesen ein Mitglied der anderen Kurie beratend beigezogen werden.
 (5) Geschäftsstücke der Bundeskurien sind vom Präsidenten gegenzuzeichnen. Der Präsident kann die Gegenzeichnung nur ablehnen, wenn der dem Geschäftsstück zu Grunde liegende Beschluss
 - 1. die Kurienkompetenzen übersteigt,
 - 2. rechtswidrig zustande gekommen ist oder
@@ -3085,6 +3089,12 @@ in Kraft.
 (6) § 2 des Wirtschaftskammergesetzes 1998, BGBl. I Nr. 103, ist für den Geltungsbereich dieses Bundesgesetzes nicht anzuwenden.
 (7) Ausfertigungen von Organen der Österreichischen Ärztekammer sowie der Ärztekammern in den Bundesländern, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen als durch das Organ genehmigt, von dem die Ausfertigung stammt. Die Bestimmung gilt auch für die vor ihrem Inkrafttreten hergestellten Ausfertigungen.
 (8) Der Bundesminister für Gesundheit hat die Auswirkungen der Verpflichtung zum Abschluss einer Berufshaftpflichtversicherung bis zum Ablauf des Jahres 2012 zu evaluieren und dem Nationalrat darüber zu berichten. Die Österreichische Ärztekammer und der Fachverband der Versicherungsunternehmen sind verpflichtet, dem Bundesminister für Gesundheit die dafür notwendigen Daten bekannt zu geben, wobei der Fachverband der Versicherungsunternehmen auch die Entwicklung auf dem Gebiet der Erbringung zahnärztlicher Leistungen und auf dem Gebiet der Krankenanstalten zu berücksichtigen hat.
+
+## § 231
+<!-- {"label":"§ 231","id":"NOR40141314","since":"2012-08-15","amended_by":"BGBl. I Nr. 80/2012"} -->
+
+**Schlussbestimmung zur Ärztegesetz-Novelle BGBl. I Nr. 80/2012**
+§ 231. § 130 Abs. 1 in der Fassung der Ärztegesetz-Novelle BGBl. I Nr. 80/2012 tritt mit 1. April 2012 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
