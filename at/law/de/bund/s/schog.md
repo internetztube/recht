@@ -217,7 +217,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und – unbeschadet des § 8a Abs. 3 sowie unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote – eine klassen-, schulstufen-, schul- oder schulartenübergreifende Tagesbetreuung jedenfalls ab 15, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung jedenfalls ab 12 angemeldeten Schülern zu führen ist.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40138547","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 8e","id":"NOR40140977","since":"2012-08-15","amended_by":"BGBl. I Nr. 79/2012"} -->
 
 **Sprachförderkurse**
 § 8e. (1) In den Schuljahren 2010/11 und 2011/12 können Sprachförderkurse eingerichtet werden, die die Aufgabe haben, Schülern von Volksschulen, Hauptschulen, Polytechnischen Schulen sowie der Unterstufe der allgemein bildenden höheren Schulen, die gemäß § 4 Abs. 2 lit. a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommen wurden, jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen. Sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch einzelne Schüler auch nach kürzerer Dauer beendet werden.
@@ -225,7 +225,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 - 1. in der Volksschule an Stelle der in § 10 Abs. 1, Abs. 2 lit. a und Abs. 3 Z 1 genannten Pflichtgegenstände der Lehrplan-Zusatz „Deutsch für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“,
 - 2. in der Hauptschule an Stelle der in § 16 Abs. 1 Z 1 genannten Pflichtgegenstände der Pflichtgegenstand „Deutsch“ unter Zugrundelegung der für Deutsch als Zweitsprache vorgesehenen besonderen didaktischen Grundsätze und
 - 3. in der Polytechnischen Schule an Stelle der in § 29 Abs. 1 lit. a und b genannten Pflichtgegenstände der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“ Anwendung. Sprachförderkurse können auch integrativ im Unterricht der in Z 1 bis 3 genannten Pflichtgegenstände stattfinden.
-(3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2010/11 und 2011/12 Sprachförderkurse jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens zwei Unterrichtsjahre und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
+(3) (Grundsatzbestimmung) An öffentlichen Volksschulen, Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2012/13 und 2013/14 Sprachförderkurse jedenfalls ab einer Schülerzahl von acht Schülern eingerichtet werden. Sie dauern höchstens zwei Unterrichtsjahre und können auch schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Für Sprachförderkurse sind die erforderlichen Lehrer zu bestellen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40100878","since":"2008-09-01","amended_by":"BGBl. I Nr. 116/2008"} -->
@@ -1235,7 +1235,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 erster Satz gelten für Pflichtschulen, ausgenommen Praxisschulen gemäß § 33a Abs. 1, als Grundsatzbestimmung.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40138344","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 131","id":"NOR40140978","since":"2012-08-15","amended_by":"BGBl. I Nr. 79/2012"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1356,6 +1356,7 @@ Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können 
 (26) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten wie folgt in Kraft:
 - 1. § 3 Abs. 4 Z 2 und 2a, § 3 Abs. 6 Z 1, § 7 Abs. 7, § 7a samt Überschrift, § 8 lit. m und o, § 8e Abs. 1 und 2 Z 2, § 10 Abs. 3, II. Hauptstück, Teil A, Abschnitt I, 2a. Unterabschnitt hinsichtlich der §§ 21a bis 21c (nach Maßgabe des § 130a), § 22, § 23, § 33a Abs. 1, § 39 Abs. 2, § 40 Abs. 2a und 3a, § 55 Abs. 1a, § 68 Abs. 1 und Abs. 1 Z 3 und Z 4, § 97 Abs. 1a, § 105 Abs. 1a, sowie § 130a samt Überschrift treten mit 1. September 2012 in Kraft,
 - 2. (Grundsatzbestimmung) § 8e Abs. 3, § 12 Abs. 2a Z 2, II. Hauptstück, Teil A, Abschnitt I, 2a. Unterabschnitt hinsichtlich der §§ 21d bis 21h (nach Maßgabe des § 130a), § 24 Abs. 3, § 25 Abs. 1 lit. b, Abs. 3, 4 und 6 sowie § 31 Z 2 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. September 2012 in Kraft zu setzen.
+(27) (Grundsatzbestimmung hinsichtlich § 8e Abs. 3) § 8e Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2012 tritt mit 2. September 2012 in Kraft. § 8e Abs. 3 in der Fassung des genannten Bundesgesetzes tritt gegenüber den Ländern mit Ablauf des der Kundmachung folgenden Tages in Kraft; die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 2. September 2012 in Kraft zu setzen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12118548","since":"1962-08-09"} -->
