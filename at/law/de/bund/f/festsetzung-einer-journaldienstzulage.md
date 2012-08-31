@@ -72,11 +72,12 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 (2) Für Bruchteile von Stunden gebührt dem Beamten der verhältnismäßige Teil der Journaldienstzulage.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40065656","since":"2005-07-01","amended_by":"BGBl. II Nr. 198/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40142195","since":"2012-08-31","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 1975 in Kraft.
 (2) Die Verordnung des Bundesministers für Inneres vom 17. April 1973, BGBl. Nr. 254, tritt mit Ablauf des 31. Dezember 1974 außer Kraft.
 (3) § 1 in der Fassung der Verordnung BGBl. II Nr. 198/2005 tritt mit 1. Juli 2005 in Kraft.
+(4) Der Titel sowie § 1 in der Fassung der Verordnung BGBl. II Nr. 287/2012 treten mit 1. September 2012 in Kraft.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40065657","since":"2005-07-01","amended_by":"BGBl. II Nr. 198/2005"} -->
