@@ -30,7 +30,8 @@ language_status: "official"
 § 3. Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen gelten für weibliche und männliche Bedienstete gleichermaßen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40065637","since":"2005-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40142167","since":"2012-08-31","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Juli 2005 in Kraft.
 (2) Gleichzeitig tritt die Verordnung des Bundesministers für Inneres über die Bemessung der Vergütung für besondere Gefährdung der Beamten des Exekutivdienstes, BGBl. Nr. 536/1992, zuletzt geändert durch die Verordnung BGBl. II Nr. 89/1998, außer Kraft.
+(3) § 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 287/2012 tritt mit 1. September 2012 in Kraft.
