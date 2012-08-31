@@ -61,11 +61,12 @@ language_status: "official"
 (5) Übermittlungen nach Abs. 1 können im Wege des automationsunterstützten Datenverkehrs erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40114926","since":"2010-01-02","amended_by":"BGBl. II Nr. 2/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40142156","since":"2012-08-31","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Inkrafttreten**
 § 4. (1) Diese Verordnung tritt am 1. Jänner 1998 in Kraft.
 (2) Die §§ 1 Abs. 1 und 2, 2 Abs. 1 Z 4 sowie 3 Abs. 1, Abs. 2 Z 3 und Abs. 3 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 2/2010 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(3) § 3 Abs. 1 Z 5 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 287/2012 treten mit 1. September 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40114927","since":"2010-01-02","amended_by":"BGBl. II Nr. 2/2010"} -->
