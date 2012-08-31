@@ -171,10 +171,11 @@ Der Nachweis der Mitwirkung nach Z 2 oder 3 ist in Form einer schriftlichen Best
 § 12. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40114825","since":"2010-01-04"} -->
+<!-- {"label":"§ 13","id":"NOR40142164","since":"2012-08-31","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Inkrafttreten**
-§ 13. Diese Verordnung tritt am 4. Jänner 2010 in Kraft.
+§ 13. (1) Diese Verordnung tritt am 4. Jänner 2010 in Kraft.
+(2) Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 287/2012 tritt mit 1. September 2012 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40114826","since":"2010-01-04"} -->
