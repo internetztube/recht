@@ -73,12 +73,12 @@ language_status: "official"
 (9) Der Senatsvorsitzende kann einer Partei auf deren Antrag die Befugnis zusprechen, die rechtskräftige Entscheidung über eine Verhaltensweise gemäß §§ 1 und 2 binnen einer bestimmten Frist auf Kosten des Gegners zu veröffentlichen. Umfang und Art der Veröffentlichung sind im Beschluß zu bestimmen. Der Senatsvorsitzende hat auf Antrag mit Beschluß die Kosten der Veröffentlichung festzusetzen und dem Gegner den Ersatz aufzuerlegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40060665","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40138837","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Strafbestimmungen**
 § 8. (1) Wer den Bestimmungen des § 5 Abs. 1 oder 2 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 2 180 € zu bestrafen. Hiebei ist § 370 der Gewerbeordnung 1973 anzuwenden.
 (2) Wiederholte Zuwiderhandlungen gegen § 5 Abs. 1 und 2 sind Übertretungen im Sinne des § 87 Abs. 1 Z 2 lit. a der Gewerbeordnung 1973.
-(3) Die Bundespolizei, in Orten, in denen Bundespolizeibehörden bestehen, die Organe des öffentlichen Sicherheitsdienstes dieser Behörden, haben bei der Vollziehung des § 5 als Organe der Bezirksverwaltungsbehörde durch Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen nach § 8 Abs. 1 sowie durch Maßnahmen, die für die Einleitung und Durchführung der betreffenden Verwaltungsstrafverfahren erforderlich sind, mitzuwirken.
+(3) Die Organe des öffentlichen Sicherheitsdienstes haben bei der Vollziehung des § 5 als Organe der Bezirksverwaltungsbehörde durch Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen nach § 8 Abs. 1 sowie durch Maßnahmen, die für die Einleitung und Durchführung der betreffenden Verwaltungsstrafverfahren erforderlich sind, mitzuwirken.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12031199","since":"1977-10-01"} -->
