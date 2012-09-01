@@ -143,13 +143,13 @@ language_status: "official"
 In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeber Namen und Geburtsdatum des Unterkunftnehmers mitteilt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40016973","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40138783","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **2. ABSCHNITT:**
 **Meldebehörden, Melderegister und Verwenden der Meldedaten**
 **Meldebehörden**
 § 13. (1) Meldebehörden sind die Bürgermeister.
-(2) Über Berufungen gegen Bescheide der Meldebehörden hat in letzter Instanz die Sicherheitsdirektion zu entscheiden.
+(2) Über Berufungen gegen Bescheide der Meldebehörden hat in letzter Instanz die Landespolizeidirektion zu entscheiden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40075449","since":"2006-03-17","amended_by":"BGBl. I Nr. 33/2006"} -->
@@ -162,7 +162,7 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (4) Die im Melderegister evident gehaltenen Meldedaten sind von der Meldebehörde nach Ablauf von 30 Jahren ab der Abmeldung zu löschen. Personenbezogene Daten, die darüber hinaus gemäß Abs. 1 und 2 verarbeitet wurden, sind zu löschen, sobald sie für die Erfüllung der Aufgabe, für die sie verwendet worden sind, nicht mehr benötigt werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12064746","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 15","id":"NOR40138784","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Berichtigung des Melderegisters**
 § 15. (1) Erhält die Meldebehörde vom Tod eines angemeldeten Menschen oder davon Kenntnis, daß eine Meldung entgegen den Bestimmungen dieses Bundesgesetzes vorgenommen oder unterlassen wurde, so hat sie die An- oder Abmeldung, in den Fällen des § 11 Abs. 1 auch die Ummeldung von Amts wegen vorzunehmen. Im übrigen hat sie das Melderegister, soweit es unrichtige oder unvollständige Meldedaten enthält, zu berichtigen. Die Berichtigung der Wohnsitzqualität einer Unterkunft (§ 1 Abs. 6 oder 7) ist nur nach einem Verfahren gemäß § 15 Abs. 7 oder nach einem Reklamationsverfahren (§ 17) zulässig; sie hat unter ausdrücklicher Bezugnahme auf die Weisung oder den Bescheid zu erfolgen.
@@ -171,7 +171,7 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (4) Die Meldebehörde, die eine Um- oder Anmeldung von Amts wegen vornimmt, hat dem Meldepflichtigen zwei von ihr ausgefertigte und mit dem Anmeldevermerk versehene Meldezettel auszufolgen. Erfolgte die amtliche Anmeldung deshalb, weil sich der Unterkunftgeber zu Unrecht weigert, die Meldezettel zu unterschreiben (§ 8 Abs. 1), so hat die Meldebehörde das Beziehen der Unterkunft auf dem Meldezettel zu bestätigen.
 (5) Meldebehörden, die ohne Zusammenhang mit einem Reklamationsverfahren (§ 17) Grund zur Annahme haben, daß ein bei ihnen mit Hauptwohnsitz angemeldeter Mensch dort keinen Mittelpunkt seiner Lebensbeziehungen hat, haben dies dem Bürgermeister mitzuteilen.
 (6) Zur Vorbereitung und Durchführung eines Reklamationsverfahrens sind die Bürgermeister ermächtigt, für die Feststellung, ob der Betroffene In der Gemeinde einen Mittelpunkt seiner Lebensbeziehungen hat, alle von der Meldebehörde ermittelten Daten sowie all jene Daten zu verarbeiten, die sie selbst in Vollziehung eines Bundes- oder Landesgesetzes ermittelt haben.
-(7) Ist ein Mensch mehr als einmal mit Hauptwohnsitz gemeldet, so hat er seinen Hauptwohnsitz an jener Unterkunft, an der er sich zuletzt mit Hauptwohnsitz angemeldet hat. An den anderen Unterkünften ist er durch den Sicherheitsdirektor, sofern die betroffenen Gemeinden nicht im selben Bundesland liegen, durch den Bundesminister für Inneres von Amts wegen umzumelden; Abs. 2 gilt mit der Maßgabe, daß die Weisung an die betroffene Meldebehörde, ihr Melderegister zu berichtigen, zugleich mit der Verständigung des Betroffenen zu ergehen hat. Gegen den Bescheid des Sicherheitsdirektors ist eine Berufung nicht zulässig.
+(7) Ist ein Mensch mehr als einmal mit Hauptwohnsitz gemeldet, so hat er seinen Hauptwohnsitz an jener Unterkunft, an der er sich zuletzt mit Hauptwohnsitz angemeldet hat. An den anderen Unterkünften ist er durch den Landespolizeidirektor, sofern die betroffenen Gemeinden nicht im selben Bundesland liegen, durch den Bundesminister für Inneres von Amts wegen umzumelden; Abs. 2 gilt mit der Maßgabe, daß die Weisung an die betroffene Meldebehörde, ihr Melderegister zu berichtigen, zugleich mit der Verständigung des Betroffenen zu ergehen hat. Gegen den Bescheid des Landespolizeidirektors ist eine Berufung nicht zulässig.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40016937","since":"2001-04-01","amended_by":"BGBl. I Nr. 28/2001"} -->
@@ -281,16 +281,16 @@ In den Fällen der Z 1 ist die Auskunftspflicht erfüllt, wenn der Unterkunftgeb
 (5) § 9 gilt für Hauptwohnsitzbestätigungen entsprechend.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40017051","since":"2002-03-01","amended_by":"BGBl. I Nr. 28/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40138785","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Sonstige Übermittlungen**
 § 20. (1) Sofern die Meldebehörde die Adresse als Auswahlkriterium für das Melderegister einsetzt, hat sie dem Eigentümer eines Hauses auf sein Verlangen bei Nachweis des Eigentums Namen und Adresse aller in dem Haus, einer Stiege oder einer Wohnung angemeldeten Menschen aus dem Melderegister bekanntzugeben. § 18 Abs. 5 gilt mit der Maßgabe, daß im Falle einer Auskunftssperre
 - 1. die Nennung dieses Menschen unterbleibt aber
 - 2. die Auskunft auch erteilt wird, wenn der Antragsteller nachweist, daß er mit der Auskunft eine rechtliche Verpflichtung im Zusammenhang mit der betreffenden Wohnung geltend machen kann.
-Die Auskunft ist mit dem Satz: „Die Auskunftspflicht bezieht sich auf folgende Hausbewohner” einzuleiten. Der Hauseigentümer darf die ihm übermittelten Meldedaten nur benützen, um ihm durch dieses Bundesgesetz auferlegte Pflichten zu erfüllen und um Rechte gegen Hausbewohner geltend zu machen.
+Die Auskunft ist mit dem Satz: „Die Auskunftspflicht bezieht sich auf folgende Hausbewohner“ einzuleiten. Der Hauseigentümer darf die ihm übermittelten Meldedaten nur benützen, um ihm durch dieses Bundesgesetz auferlegte Pflichten zu erfüllen und um Rechte gegen Hausbewohner geltend zu machen.
 [Anm.: Abs. 2 tritt mit dem Zeitpunkt der Aufnahme des Echtbetriebes des Zentralen Melderegisters außer Kraft (vgl. § 23 Abs. 5 iVm § 16b Abs. 4 idF Art. I BGBl. I Nr. 28/2001).]
 (3) Organen der Gebietskörperschaften sind auf Verlangen die im Melderegister oder im Zentralen Melderegister enthaltenen Meldedaten zu übermitteln, sofern diese für den Empfänger zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden; Übermittlungen auf Grund von Verknüpfungsanfragen (§ 16a Abs. 3) sind überdies nur zulässig, wenn die Verhältnismäßigkeit zum Anlaß und zum angestrebten Erfolg gewahrt bleibt. Die Bürgermeister sind ermächtigt, die in ihrem Melderegister enthaltenen oder ihnen gemäß Abs. 2 übermittelten Meldedaten zu verwenden, sofern diese zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden. (Anm. 1)
-(4) Bei einer den Bezirksverwaltungsbehörden oder Bundespolizeibehörden gemäß § 16a Abs. 4 eingeräumten Abfrageberechtigung ist für fremdenpolizeiliche Zwecke die Auswählbarkeit aller in ihrem örtlichen Wirkungsbereich mit nicht österreichischer Staatsbürgerschaft Angemeldeten vorzusehen.
+(4) Bei einer den Bezirksverwaltungsbehörden oder Landespolizeidirektionen gemäß § 16a Abs. 4 eingeräumten Abfrageberechtigung ist für fremdenpolizeiliche Zwecke die Auswählbarkeit aller in ihrem örtlichen Wirkungsbereich mit nicht österreichischer Staatsbürgerschaft Angemeldeten vorzusehen.
 (5) Bei einer dem Militärkommando jedes Landes gemäß § 16a Abs. 4 eingeräumten Abfrageberechtigung ist die Auswählbarkeit aller in ihrem örtlichen Wirkungsbereich angemeldeten Wehrpflichtigen, die das 50. Lebensjahr noch nicht vollendet haben, vorzusehen.
 (6) Die Meldebehörden sind verpflichtet, die auf Grund eines Personenhinweises (§ 14 Abs. 2) gebotene Verständigung einer Verwaltungsbehörde vorzunehmen; hiebei ist auf den Anlaß hinzuweisen.
 (7) Die Bürgermeister sind verpflichtet, den gesetzlich anerkannten Religionsgesellschaften auf Verlangen die Meldedaten all jener in der Gemeinde angemeldeten Menschen zu übermitteln, die sich zu diesen Religionsgesellschaften bekannt haben. Eine Verknüpfungsanfrage nach einem bestimmten Religionsbekenntnis darf nur auf Grund eines entsprechenden Verlangens verarbeitet werden.
