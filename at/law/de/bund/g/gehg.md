@@ -1302,20 +1302,20 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40133930","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 40a","id":"NOR40138965","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Exekutivdienstliche Tätigkeiten**
 § 40a. (1) Eine ruhegenußfähige Exekutivdienstzulage von 99,2 € gebührt dem Beamten
-- 1. des Höheren Dienstes bei den Bundespolizeibehörden, bei den Sicherheitsdirektionen und an Justizanstalten,
-- 2. des rechtskundigen Dienstes beim Bundesministerium für Inneres, welcher gemäß § 5 Abs. 2 Z 5 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt ist,
-- 3. des rechtskundigen Dienstes beim Bundesasylamt, welcher gemäß § 37 Abs. 7 des Asylgesetzes, BGBl. I Nr. 76/1997, zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt ist,
+- 1. des Höheren Dienstes bei den Landespolizeidirektionen und an Justizanstalten,
+- 2. des rechtskundigen Dienstes beim Bundesministerium für Inneres, welcher gemäß § 5 Abs. 2 Z 3 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt ist,
+- 3. des rechtskundigen Dienstes beim Bundesasylamt, welcher gemäß §°58 Abs. 7 des Asylgesetzes 2005, BGBl. I Nr. 100, zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt ist,
 solange er im Exekutivdienst oder im wissenschaftlichen oder amtsärztlichen Dienst verwendet wird oder mit Aufgaben der Wirtschaftspolizei betraut ist. Die Exekutivdienstzulage gebührt ebenso, wenn ein solcher Beamter infolge eines in seinem Dienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
 (2) Von der Exekutivdienstzulage und dem der Exekutivdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 (3) Für die mit der dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung gebührt
 - 1. dem Beamten des Höheren Dienstes, der ständig im Bereich einer Justizanstalt (mit Ausnahme der Justizwachschule) leitenden Vollzugsdienst versieht,
 - 2. dem Beamten, der ständig als Erzieher an Justizanstalten unmittelbaren Gefangenenaufsichtsdienst versieht,
-- 3. dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und Sicherheitsdirektionen,
-- 4. dem Beamten des amtsärztlichen Dienstes bei den Bundespolizeibehörden und Sicherheitsdirektionen,
+- 3. dem Beamten des rechtskundigen Dienstes bei den Landespolizeidirektionen,
+- 4. dem Beamten des amtsärztlichen Dienstes bei den Landespolizeidirektionen,
 - 5. dem Beamten, der als Erzieher an Justizanstalten unmittelbaren Gefangenenaufsichtsdienst versieht, aber nicht unter Z 2 fällt,
 an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung.
 (4) Die Vergütung beträgt
@@ -1323,7 +1323,7 @@ an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung.
 - 2. für die unter Abs. 3 Z 3 angeführten Beamten 7,48%,
 - 3. für die unter Abs. 3 Z 4 und 5 angeführten Beamten 7,30%
 des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
-(5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Wachebeamte geltenden Bestimmungen des § 82 Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, daß für die im Abs. 3 Z 3 und 4 angeführten Beamten die Bestimmungen für die Wachebeamten des Sicherheitswachdienstes gelten.
+(5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Beamte des Exekutivdienstes geltenden Bestimmungen des § 82 Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, dass für die im Abs. 3 Z 3 und 4 angeführten Beamten die Bestimmungen für die Beamten der Bundespolizei gelten.
 
 ## § 40b
 <!-- {"label":"§ 40b","id":"NOR40133931","since":"2012-02-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -1852,7 +1852,7 @@ Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage
 (6) (Anm.: aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR40139630","since":"2012-06-15","amended_by":"BGBl. I Nr. 55/2012"} -->
+<!-- {"label":"§ 59b","id":"NOR40145394","since":"2012-09-01","amended_by":"BGBl. I Nr. 120/2012"} -->
 
 § 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
@@ -2603,7 +2603,7 @@ eine ruhegenußfähige Wachdienstzulage.
 (4) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40133962","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 82","id":"NOR40138966","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Vergütung für besondere Gefährdung**
 § 82. (1) Dem exekutivdienstfähigen Beamten des Exekutivdienstes gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 7,30% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
@@ -2612,7 +2612,7 @@ eine ruhegenußfähige Wachdienstzulage.
 - 1. jene Verwendungen zu bestimmen, mit deren Ausübung ein höherer Grad an Gefährdung verbunden ist, und hiefür unter Berücksichtigung des zeitlichen Ausmaßes dieser Gefährdung an Stelle des in Abs. 1 genannten Betrages einen entsprechend höheren Vergütungsbetrag festzusetzen und
 - 2. den nach Abs. 2 der Bemessung zugrunde zu legenden Zeitanteil einer außerhalb des Dienstplanes erbrachten Dienstleistung zu bestimmen.
 Die Verordnung bedarf der Zustimmung des Bundeskanzlers.
-(4) Abweichend vom Abs. 2 beträgt die Erhöhung der Vergütung für die Beamten des Sicherheitswachdienstes, des Gendarmeriedienstes und des Kriminaldienstes für jede zu berücksichtigende Stunde, die durch Freizeit ausgeglichen wird, 0,1% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V abzüglich 1/173,2 der sich aus Abs. 1 oder Abs. 3 Z 1 ergebenden Vergütung.
+(4) Abweichend vom Abs. 2 beträgt die Erhöhung der Vergütung für die Beamten der Bundespolizei für jede zu berücksichtigende Stunde, die durch Freizeit ausgeglichen wird, 0,1% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V abzüglich 1/173,2 der sich aus Abs. 1 oder Abs. 3 Z 1 ergebenden Vergütung.
 (5) Ergeben sich bei Berechnung der nach den Abs. 2 und 4 der Bemessung zugrunde zu legenden Stunden Bruchteile von Stunden, so gebührt der verhältnismäßige Teil der Vergütung.
 (6) Auf die nach Abs. 1 und Abs. 3 Z 1 gebührende Vergütung sind anzuwenden:
 - 1. § 15 Abs. 1 letzter Satz,
