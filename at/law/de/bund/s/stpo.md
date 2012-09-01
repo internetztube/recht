@@ -169,7 +169,7 @@ language_status: "official"
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40138162","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
+<!-- {"label":"§ 20a","id":"NOR40142544","since":"2012-09-01","amended_by":"BGBl. I Nr. 29/2012"} -->
 
 **Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
 § 20a. (1) Der WKStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
@@ -735,10 +735,11 @@ language_status: "official"
 (3) Im Fall einer Sicherstellung nach § 110 Abs. 1 Z 2 hat die Staatsanwaltschaft die Rückgabe des Gegenstandes an das Opfer anzuordnen, wenn eine Beschlagnahme aus Beweisgründen nicht erforderlich ist und in die Rechte Dritter dadurch nicht eingegriffen wird.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40114309","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 70","id":"NOR40137601","since":"2012-09-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Recht auf Information**
 § 70. (1) Sobald ein Ermittlungsverfahren gegen einen bestimmten Beschuldigten geführt wird, hat die Kriminalpolizei oder die Staatsanwaltschaft Opfer über ihre wesentlichen Rechte (§§ 66 und 67) zu informieren. Dies darf nur solange unterbleiben, als dadurch der Zweck der Ermittlungen gefährdet wäre. Opfer im Sinn des § 65 Z 1 lit. a oder b sind spätestens vor ihrer ersten Befragung über die Voraussetzungen der Prozessbegleitung zu informieren. Opfer von Gewalt in Wohnungen (§ 38a SPG) oder Opfer im Sinn des § 65 Z 1 lit. a sind überdies spätestens im Zeitpunkt ihrer Vernehmung im Sinne des § 177 Abs. 5 sowie darüber zu informieren, dass sie berechtigt sind, auf Antrag unverzüglich vom ersten unbewachten Verlassen der Anstalt oder von der bevorstehenden oder erfolgten Entlassung des Strafgefangenen verständigt zu werden (§ 149 Abs. 5 StVG).
+(1a) Nach erfolgter Belehrung kann das Opfer in jeder Lage des Verfahrens erklären, auf weitere Verständigungen und Ladungen zu verzichten, in welchem Fall von einer weiteren Beteiligung des Opfers am Verfahren Abstand zu nehmen ist.
 (2) Opfer, die in ihrer sexuellen Integrität verletzt worden sein könnten, sind spätestens vor ihrer ersten Befragung überdies über die folgenden, ihnen zustehenden Rechte zu informieren:
 - 1. zu verlangen, im Ermittlungsverfahren nach Möglichkeit von einer Person des gleichen Geschlechts vernommen zu werden,
 - 2. die Beantwortung von Fragen nach Umständen aus ihrem höchstpersönlichen Lebensbereich oder nach Einzelheiten der Straftat, deren Schilderung sie für unzumutbar halten, zu verweigern (§ 158 Abs. 1 Z 2),
@@ -1270,11 +1271,18 @@ erforderlich scheint.
 (2) Kann nach Rechtskraft des Beschlusses auf Verwertung über den Verfall oder den erweiterten Verfall entschieden werden, so ist nach den §§ 443 bis 446 vorzugehen. Im Übrigen gilt § 444 Abs. 2 sinngemäß.
 (3) Ein Ersatz für zu Gunsten des Bundes verwertete Vermögenswerte (§ 115a Abs. 1) ist nur in Geld zu leisten. Der Bund ist dabei wie ein redlicher Besitzer zu behandeln (§ 330 ABGB).
 
+## § 115e
+<!-- {"label":"§ 115e","id":"NOR40137605","since":"2012-09-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+§ 115e. (1) Unterliegen sichergestellte (§ 110 Abs. 1 Z 3) oder beschlagnahmte (§ 115 Abs. 1 Z 3) Gegenstände oder Vermögenswerte einem raschem Verderben oder einer erheblichen Wertminderung oder lassen sie sich nur mit unverhältnismäßigen Kosten aufbewahren, so kann das Gericht diese auf Antrag der Staatsanwaltschaft auf die im § 377 angeordnete Weise veräußern. Die Verwertung hat jedoch solange zu unterbleiben, als die Gegenstände für Beweiszwecke benötigt werden (§ 110 Abs. 4).
+(2) Personen, die von der Veräußerung betroffen sind, sind vor der Verwertung, gegebenenfalls unter sinngemäßer Anwendung des § 83 Abs. 5 zu verständigen. Der Erlös tritt an die Stelle der veräußerten Gegenstände. Die Verwertung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird.
+(3) Über die Verwertung hat das Gericht auf Antrag der Staatsanwaltschaft, gegebenenfalls zugleich mit der Beschlagnahme zu entscheiden.
+
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40138544","since":"2012-06-01","amended_by":"BGBl. I Nr. 29/2012"} -->
+<!-- {"label":"§ 116","id":"NOR40138629","since":"2012-09-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Auskunft über Bankkonten und Bankgeschäfte**
-§ 116. (1) Auskunft über Bankkonten und Bankgeschäfte ist zulässig, wenn sie zur Aufklärung einer vorsätzlich begangenen Straftat oder eines Vergehens, das in die Zuständigkeit des Landesgerichts fällt (§ 31 Abs. 2 bis 4), erforderlich erscheint.
+§ 116. (1) Auskunft über Bankkonten und Bankgeschäfte ist zulässig, wenn sie zur Aufklärung einer vorsätzlich begangenen Straftat oder eines Vergehens, das in die Zuständigkeit des Landesgerichts fällt (§ 31 Abs. 2 bis 4), oder zur Aufklärung der Voraussetzungen einer Anordnung auf Auskunft nach Abs. 2 Z 2 in Verfahren wegen einer vorsätzlich begangenen Straftat, für die im Hauptverfahren das Landesgericht zuständig wäre (§ 31 Abs. 2 bis 4) erforderlich erscheint.
 (2) Auskunft über Bankkonten und Bankgeschäfte nach § 109 Z 3 lit. b ist darüber hinaus nur zulässig, wenn auf Grund bestimmter Tatsachen anzunehmen ist,
 - 1. dass dadurch Gegenstände, Urkunden oder andere Unterlagen über eine Geschäftsverbindung oder damit im Zusammenhang stehende Transaktionen sichergestellt werden können, soweit dies für die Aufklärung der Straftat erforderlich ist,
 - 2. dass Gegenstände oder andere Vermögenswerte zur Sicherung der Konfiskation (§ 19a StGB), des Verfalls (§ 20 StGB), des erweiterten Verfalls (§ 20b StGB), der Einziehung (§ 26 StGB), oder einer anderen gesetzlich vorgesehenen vermögensrechtlichen Anordnung gemäß § 109 Z 1 lit. b sichergestellt werden können, oder
@@ -1918,7 +1926,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (4) Eine Beschwerde des Beschuldigten gegen die Verhängung der Untersuchungshaft löst die Haftfrist nach § 175 Abs. 2 Z 2 aus. Ein darauf ergehender Beschluss des Oberlandesgerichts auf Fortsetzung der Untersuchungshaft löst die nächste Haftfrist aus; Abs. 3 Z 1 bis 5 gilt sinngemäß.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40050634","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 175","id":"NOR40137603","since":"2012-09-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Haftfristen**
 § 175. (1) Ein Beschluss, mit dem die Untersuchungshaft verhängt oder fortgesetzt wird, ist längstens für einen bestimmten Zeitraum wirksam (Haftfrist); der Ablauftag ist im Beschluss anzuführen. Vor Ablauf der Haftfrist ist eine Haftverhandlung durchzuführen oder der Beschuldigte zu enthaften.
@@ -1927,7 +1935,7 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 - 2. einen Monat ab erstmaliger Fortsetzung der Untersuchungshaft,
 - 3. zwei Monate ab weiterer Fortsetzung der Untersuchungshaft.
 (3) Ist die Durchführung der Haftverhandlung vor Ablauf der Haftfrist wegen eines unvorhersehbaren oder unabwendbaren Ereignisses unmöglich, so kann die Haftverhandlung auf einen der drei dem Fristablauf folgenden Arbeitstage verlegt werden; in diesem Fall verlängert sich die Haftfrist entsprechend.
-(4) Haben bereits zwei Haftverhandlungen stattgefunden, so kann der Beschuldigte auf die Durchführung einer bevorstehenden weiteren Haftverhandlung verzichten. In diesem Fall kann der Beschluss über die Aufhebung oder Fortsetzung der Untersuchungshaft (§ 176 Abs. 4) ohne vorangegangene mündliche Verhandlung schriftlich ergehen.
+(4) Der Beschuldigte kann durch seinen Verteidiger auf die Durchführung einer bevorstehenden Haftverhandlung verzichten. In diesem Fall kann der Beschluss über die Aufhebung oder Fortsetzung der Untersuchungshaft (§ 176 Abs. 4) ohne vorangegangene mündliche Verhandlung schriftlich ergehen.
 (5) Nach Einbringen der Anklage ist die Wirksamkeit eines Beschlusses auf Verhängung oder Fortsetzung der Untersuchungshaft durch die Haftfrist nicht mehr begrenzt; Haftverhandlungen finden nach diesem Zeitpunkt nur statt, wenn der Beschuldigte seine Enthaftung beantragt und darüber nicht ohne Verzug in einer Hauptverhandlung entschieden werden kann.
 
 ## § 176
@@ -3848,6 +3856,12 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (4) Die Entrichtung einer Geldstrafe oder eines Geldbetrages nach § 20 StGB in Teilbeträgen darf nur mit der Maßgabe gestattet werden, daß alle noch aushaftenden Teilbeträge sofort fällig werden, wenn der Zahlungspflichtige mit mindestens zwei Ratenzahlungen in Verzug ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 93/2007)
 
+## § 409b
+<!-- {"label":"§ 409b","id":"NOR40137606","since":"2012-09-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+
+§ 409b. (1) Geldstrafen, verfallene Geldbeträge und Veräußerungserlöse (§§ 115e, 377) fließen dem Bund zu.
+(2) 20 vH der nach §§ 20, 20b StGB für verfallen erklärten Vermögenswerte fließen dem Bundesministerium für Inneres zu.
+
 ## § 410
 <!-- {"label":"§ 410","id":"NOR40123726","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
 
@@ -4384,7 +4398,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (6) Der Verurteilte kann auch vor Beendigung der Hemmung die Freiheitsstrafe antreten oder die Geldstrafe zahlen.
 
 ## § 511
-<!-- {"label":"§ 511","id":"NOR12036505","since":"1993-12-01","amended_by":"BGBl. Nr. 816/1993"} -->
+<!-- {"label":"§ 511","id":"NOR40139146","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 511. (1) Eine vom Bundespräsidenten ausgesprochene Begnadigung ist dem Verurteilten durch den Bundesminister für Justiz mitzuteilen. Dieser hat überdies den Gesuchsteller, das Gericht, das in erster Instanz erkannt hat, die Bundespolizeidirektion Wien (§ 1 Abs. 2 Strafregistergesetz) und, wenn der Verurteilte in einer Justizanstalt angehalten wird, den Leiter dieser Anstalt zu verständigen.
 (2) Bleibt ein Gnadengesuch erfolglos, so hat der Bundesminister für Justiz davon den Verurteilten, den Gesuchsteller und das Gericht, das in erster Instanz erkannt hat, zu verständigen.
