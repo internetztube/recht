@@ -911,7 +911,7 @@ erkennungsdienstlich zu behandeln.
 - 3. in erster Instanz - wenn auch nicht rechtskräftig - der Antrag auf internationalen Schutz zurück- oder sowohl in Hinblick auf die Zuerkennung des Status des Asylberechtigten als auch den Status des subsidiär Schutzberechtigten abgewiesen wurde. Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40112487","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 58","id":"NOR40138702","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **8. Hauptstück**
 **Österreichische und internationale Behörden, Rechtsberatung**
@@ -923,7 +923,7 @@ erkennungsdienstlich zu behandeln.
 (3) Die Zahl der Organisationseinheiten und die Aufteilung der Geschäfte auf sie ist in einer vom Direktor zu erlassenden Geschäftseinteilung festzusetzen.
 (4) Der Direktor des Bundesasylamtes kann unter Berücksichtigung der Zahl der Asylwerber, die sich in den einzelnen Verwaltungsbezirken in der Regel aufhalten, Außenstellen des Bundesasylamtes errichten, um alle anfallenden Verfahren in verwaltungsökonomischer Weise und ohne unnötigen Verzug durchführen und abschließen zu können.
 (5) Der Direktor hat durch Ausbildung und berufsbegleitende Fortbildung der Mitarbeiter des Bundesasylamtes deren Qualifikation sicherzustellen.
-(6) Dem Bundesasylamt sind zur Besorgung der ihm übertragenen Aufgaben Organe des öffentlichen Sicherheitsdienstes beigegeben, unterstellt oder zugeteilt. Diese sind ermächtigt, im Rahmen der Wahrnehmung ihrer Aufgaben nach diesem Bundesgesetz die keinen Aufschub duldenden sicherheitsbehördlichen Maßnahmen zu setzen; sie schreiten dabei für die örtlich zuständige Bundespolizeidirektion oder Bezirksverwaltungsbehörde ein und haben diese unverzüglich von den getroffenen Maßnahmen in Kenntnis zu setzen. Die Organe des öffentlichen Sicherheitsdienstes haben das Bundesasylamt darüber hinaus bei der Erfüllung seiner Aufgaben in der Erstaufnahmestelle zu unterstützen.
+(6) Dem Bundesasylamt sind zur Besorgung der ihm übertragenen Aufgaben Organe des öffentlichen Sicherheitsdienstes beigegeben, unterstellt oder zugeteilt. Diese sind ermächtigt, im Rahmen der Wahrnehmung ihrer Aufgaben nach diesem Bundesgesetz die keinen Aufschub duldenden sicherheitsbehördlichen Maßnahmen zu setzen; sie schreiten dabei für die örtlich zuständige Landespolizeidirektion, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz ist, oder Bezirksverwaltungsbehörde ein und haben diese unverzüglich von den getroffenen Maßnahmen in Kenntnis zu setzen. Die Organe des öffentlichen Sicherheitsdienstes haben das Bundesasylamt darüber hinaus bei der Erfüllung seiner Aufgaben in der Erstaufnahmestelle zu unterstützen.
 (7) Der Direktor des Bundesasylamtes kann Bedienstete, die nicht Organe des öffentlichen Sicherheitsdienstes sind, zur Ausübung von nach § 44 Abs. 2 bis 5 vorgesehener Befehls- und Zwangsgewalt ermächtigen, sofern diese hiefür geeignet und besonders geschult sind.
 
 ## § 59
