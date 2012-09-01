@@ -25,9 +25,9 @@ language_status: "official"
 § 2. Zeitgerecht vor Ende der Anmeldefrist (§ 3 Abs. 1) sind in den Schulen auf geeignete Weise Informationen über die jeweilige Schule sowie über das Verfahren zur Aufnahme (insbesondere das Ende der Anmeldefrist) bereitzustellen und zugänglich zu machen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40091710","since":"2007-10-31","amended_by":"BGBl. II Nr. 297/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40140183","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
-**Verfahren zur Aufnahme in die 1. Klasse der Hauptschule und der Allgemein bildenden höheren Schule**
+**Verfahren zur Aufnahme in die 1. Klasse der Hauptschule, der Neuen Mittelschule und der Allgemein bildenden höheren Schule**
 § 3. (1) Der Antrag auf Aufnahme ist bei der Schule, deren Besuch in Aussicht genommen wird, so zeitgereicht zu stellen, dass er bis spätestens am 2. Freitag nach den Semesterferien bei der Schulleitung dieser Schule eingelangt ist. Nach diesem Zeitpunkt einlangende Anträge auf Aufnahme sind nach Maßgabe des Zeitpunktes des Einlangens sowie der organisatorischen Gegebenheiten nach Möglichkeit dennoch zu berücksichtigen oder, wenn dies nicht möglich ist, der Aufnahmsbewerberin oder dem Aufnahmsbewerber unverzüglich und nachweislich rückzuübermitteln.
 (2) Gleichzeitig mit dem Antrag auf Aufnahme
 - 1. sind die Bekanntgaben zu machen, die von der betreffenden Schule als für die Durchführung des Verfahrens erforderlich verlangt werden,
@@ -37,8 +37,8 @@ language_status: "official"
 Der Antrag auf Aufnahme ist am Original der Schulnachricht der zum Zeitpunkt der Antragstellung besuchten Schule zu bestätigen. Wird zum Zeitpunkt der Antragstellung keine Schule besucht oder wurde keine Schulnachricht ausgestellt, so tritt an die Stelle der Schulnachricht das von der zuletzt besuchten Schule ausgestellte Zeugnis.
 (3) Die Anträge (Abs. 1) sind, sofern auf Grund der verfügbaren Schulplätze und der Zahl der Anträge auf Aufnahme nicht allen Antragstellern ein Schulplatz vorläufig zugewiesen werden kann sowie weiters unter Bedachtnahme auf landesrechtliche Bestimmungen über Schulsprengel für öffentliche Pflichtschulen, nach den Kriterien des § 5 zu reihen. Den Schulbehörden erster Instanz ist bis spätestens am 5. Montag nach den Semesterferien mitzuteilen, wie viele Schulplätze unter Bedachtnahme auf die vorzunehmenden vorläufigen Schulplatzzuweisungen an der betreffenden Schule weiterhin verfügbar bleiben.
 (4) Nach Maßgabe der verfügbaren Plätze sowie unter Bedachtnahme auf landesrechtliche Bestimmungen über Schulsprengel für öffentliche Pflichtschulen ist den nach der Reihung geeigneteren Aufnahmsbewerberinnen und Aufnahmsbewerbern bis spätestens am 7. Montag nach den Semesterferien ein Schulplatz vorläufig zuzuweisen. Bei der Bestimmung der verfügbaren Plätze durch den Leiter oder die Leiterin der Schule sind jene Plätze, deren Verfügbarkeit im Hinblick auf die Durchführung von Aufnahms- und Wiederholungsprüfungen, auf Anträge von Aufnahmsbewerberinnen und Aufnahmsbewerbern aus anderen Bundesländern sowie aus anderen erfahrungsgemäßen Gründen zu einem späteren Zeitpunkt gewährleistet zu sein hat, auszuschließen. Die vorläufige Zuweisung eines Schulplatzes hat nicht zu erfolgen, wenn
-  - 1. die Schulnachricht bzw. das zuletzt ausgestellte Zeugnis in den Pflichtgegenständen „Deutsch, Lesen, Schreiben“ oder „Mathematik“ eine schlechtere Beurteilung als „Gut“ aufweist oder
-  - 2. nach den Vermerken am Original der Schulnachricht bzw. des Zeugnisses bereits zuvor ein Antrag auf Aufnahme bei einer oder mehreren anderen Schulen gestellt wurde.
+- 1. die Schulnachricht bzw. das zuletzt ausgestellte Zeugnis in den Pflichtgegenständen „Deutsch, Lesen, Schreiben“ oder „Mathematik“ eine schlechtere Beurteilung als „Gut“ aufweist oder
+- 2. nach den Vermerken am Original der Schulnachricht bzw. des Zeugnisses bereits zuvor ein Antrag auf Aufnahme bei einer oder mehreren anderen Schulen gestellt wurde.
 Ein vorläufig zugewiesener Schulplatz gilt unter der Bedingung, dass zum Zeitpunkt der Aufnahme die gesetzlichen Aufnahmsvoraussetzungen erfüllt werden, als verbindlich. Die Nichtannahme eines vorläufig zugewiesenen Schulplatzes ist nur gegenüber der ausstellenden Schule zulässig und von dieser der Schulbehörde erster Instanz zur Kenntnis zu bringen.
 (5) Gleichzeitig mit der vorläufigen Zuweisung eines Schulplatzes (Abs. 4)
 - 1. ist die Schulbehörde erster Instanz über die vorläufige Schulplatzzuweisung zu informieren und
@@ -97,10 +97,10 @@ bis spätestens Donnerstag oder Freitag der letzten Woche des Unterrichtsjahres 
 (3) Wenn unter Bedachtnahme auf Abs. 2 nicht alle Aufnahmsbewerberinnen bzw. Aufnahmsbewerber in eine Schule, für die kein Schulsprengel besteht, aufgenommen werden können, sind alle Aufnahmsbewerberinnen bzw. Aufnahmsbewerber nach ihrer Eignung (§ 5 Abs. 2) zu reihen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40091715","since":"2007-10-31","amended_by":"BGBl. II Nr. 297/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40140184","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Schulautonome Reihungskriterien**
-§ 7. Für Schulen, für die kein Schulsprengel besteht, kann der Schulgemeinschaftsausschuss, an Praxishauptschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, das Schulforum, unter Bedachtnahme auf die Aufgabe der betreffenden Schulart (Schulform, Fachrichtung) sowie weiters unter Zugrundelegung eines allfälligen regionalen Konzeptes (§ 6 Abs. 1) und allenfalls bestehender Schulprogramme, schulautonomer Schwerpunktsetzungen und Profilbildungen oder Schulkooperationen nähere Bestimmungen über die Reihung festlegen.
+§ 7. Für Schulen, für die kein Schulsprengel besteht, kann der Schulgemeinschaftsausschuss, an Praxishauptschulen und Neuen Praxismittelschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, das Schulforum, unter Bedachtnahme auf die Aufgabe der betreffenden Schulart (Schulform, Fachrichtung) sowie weiters unter Zugrundelegung eines allfälligen regionalen Konzeptes (§ 6 Abs. 1) und allenfalls bestehender Schulprogramme, schulautonomer Schwerpunktsetzungen und Profilbildungen oder Schulkooperationen nähere Bestimmungen über die Reihung festlegen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40091716","since":"2007-10-31","amended_by":"BGBl. II Nr. 297/2007"} -->
