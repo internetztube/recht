@@ -35,10 +35,10 @@ Ein Halbtag im Sinne der vorstehenden Bestimmungen ist dann gegeben, wenn die Ve
 (8) Ergeben sich bei der Ermittlung der Beträge gemäß Abs. 7 Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden (“kaufmännische Rundung”). Der Berechnung einer allfälligen Erhöhung sind jedoch die ungerundeten Beträge zugrunde zu legen.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40091602","since":"2007-10-01","amended_by":"BGBl. I Nr. 71/2007"} -->
+<!-- {"label":"§ 1a","id":"NOR40136217","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 § 1a. (1) Werden
-- 1. an Schulen für Berufstätige nach § 4 Ziffer 4 des Schulunterrichtsgesetzes für Berufstätige, BGBl. I Nr. 33/1997,
+- 1. an Schulen für Berufstätige nach § 4 Ziffer 4 des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge, BGBl. I Nr. 33/1997,
 - 2. an Pädagogischen Hochschulen nach § 37 des Hochschulgesetzes 2005 oder
 - 3. in der Ausschreibung einer Fortbildungsveranstaltung an den Pädagogischen Hochschulen
 Formen des Fernunterrichtes oder des Fernstudiums einbezogen, sind die im Lehr- oder Studienplan oder die in der Ausschreibung von Lehrveranstaltungen festgelegten Zeiträume der Individualphase des Fernunterrichts bzw. Fernstudiums (Abs. 2 letzter Satz) für Lehrbeauftragte im vollen Ausmaß gemäß § 1 Abs. 4 Z 1 bis 3 zu vergüten.
