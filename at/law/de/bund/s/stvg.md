@@ -1368,7 +1368,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (3) Weibliche Verurteilte, denen das Recht auf die Pflege und Erziehung ihrer Kinder zusteht, dürfen diese nach Maßgabe des § 74 Abs. 2 bei sich behalten. § 74 Abs. 3 gilt auch für diese Fälle.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40114289","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 132","id":"NOR40139150","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 132. (1) Die Aufnahme ist in den dafür besonders vorgesehenen Räumen durchzuführen. Die Strafgefangenen haben sich dabei zu entkleiden und sind zu durchsuchen; die Bestimmungen des § 102 Abs. 2 über Durchsuchungen sind dem Sinne nach anzuwenden. Nach der Durchsuchung haben die Strafgefangenen ein Bad (§ 42 Abs. 3) zu nehmen und, soweit sie darüber nicht verfügen oder dies wünschen, Anstaltskleidung, Leibwäsche und die zur einfachen Körperpflege erforderlichen Gegenstände zu erhalten.
 (2) Gegenstände, die die Strafgefangenen mitbringen, sind ihnen nach Maßgabe der räumlichen Verhältnisse, insbesondere unter Bedachtnahme auf den Platzbedarf Mitgefangener, so weit zu belassen, als kein Mißbrauch zu befürchten und die erforderliche Überwachung möglich ist. Erinnerungsstücke von persönlichem Wert und Gegenstände, die der Körperpflege dienen, soweit sie ungefährlich sind, Lichtbilder ihnen nahestehender Personen, der Ehering, eine Armband- oder Taschenuhr, eigene Wäsche nach Maßgabe des § 39 Abs. 1 sowie Gegenstände zur Ausschmückung des Haftraums im Sinne des § 40 Abs. 2 sind den Strafgefangenen jedenfalls zu belassen. Ebenso sind den Strafgefangenen die grundlegende Schrift sowie ein Andachtsbuch und Andachtsgegenstände ihres Glaubensbekenntnisses zu belassen. Im § 24 Abs. 3 genannte Gegenstände können den Strafgefangenen nur als Vergünstigung überlassen werden. Die Überlassung von Nahrungs- und Genussmitteln ist nur in den in den §§ 30, 34 und 38 bestimmten Fällen gestattet.
@@ -1376,7 +1376,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (4) Bei der Aufnahme oder soweit dies sonst zu erkennungsdienstlichen Zwecken notwendig ist, dürfen auch gegen den Willen der Strafgefangenen von ihnen Lichtbilder und Fingerabdrücke aufgenommen und Messungen an ihnen vorgenommen werden. Im übrigen ist den Sicherheitsbehörden die erkennungsdienstliche Behandlung der Strafgefangenen nach Maßgabe der Bestimmungen des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, in der jeweils geltenden Fassung zu ermöglichen.
 (5) Die Strafgefangenen sind bei der Aufnahme oder alsbald danach ärztlich zu untersuchen. Ist nach dem Ergebnis der Untersuchung anzunehmen, daß der Strafvollzug nachträglich aufzuschieben sei (§ 133), so ist davon das Vollzugsgericht zu verständigen.
 (6) Die aufgenommenen Strafgefangenen sind bis zur Entscheidung, wie die über sie verhängte Strafe an ihnen vollzogen werden soll (§ 134), so zu verwahren, daß ein schädlicher Einfluß auf sie durch Mitgefangene sowie ein schädlicher Einfluß durch sie auf Mitgefangene ausgeschlossen werden kann.
-(7) Von jeder Aufnahme eines Strafgefangenen ist die Sicherheitsdirektion des Bundeslandes, in dem sich die Anstalt befindet, in Wien die Bundespolizeidirektion, unter Anschluß von Ausfertigungen der nach Abs. 4 gewonnenen Unterlagen und einer Handschriftenprobe (§ 135 Abs. 2) zu verständigen.
+(7) Von jeder Aufnahme eines Strafgefangenen ist die Landespolizeidirektion des Bundeslandes, in dem sich die Anstalt befindet, unter Anschluß von Ausfertigungen der nach Abs. 4 gewonnenen Unterlagen und einer Handschriftenprobe (§ 135 Abs. 2) zu verständigen.
 
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12037146","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1779,7 +1779,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (4) Davon, daß eine bedingte Entlassung endgültig geworden ist, ist die Sicherheitsbehörde des Aufenthaltsortes des Entlassenen zu benachrichtigen.
 
 ## § 180a
-<!-- {"label":"§ 180a","id":"NOR40114298","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 180a","id":"NOR40139151","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Sechster Teil**
 **Unerlaubter Verkehr mit Gefangenen**
@@ -1789,7 +1789,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (2) Der Versuch ist strafbar.
 (3) Die Strafvollzugsbediensteten sind zur Feststellung der Identität einer bei einer Verwaltungsübertretung nach Abs. 1 auf frischer Tat betretenen Person ermächtigt. Die Bestimmungen des § 35 Abs. 2 und 3 des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, gelten sinngemäß.
 (4) Ist die Identität einer bei einer Verwaltungsübertretung nach Abs. 1 auf frischer Tat betretenen Person nicht feststellbar, so dürfen die Strafvollzugsbediensteten die Person zum Zweck ihrer unverzüglichen Vorführung vor die Behörde (Abs. 5) festnehmen, soweit diese Maßnahme zu Art und Gewicht der Verwaltungsübertretung nicht außer Verhältnis steht.
-(5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde aber dieser zu.
+(5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber der Landespolizeidirektion zu.
 
 ## § 181
 <!-- {"label":"§ 181","id":"NOR40139152","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
