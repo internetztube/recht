@@ -94,9 +94,9 @@ language_status: "official"
 (2) Die Anordnung sowie ihre Abänderung oder Aufhebung sind unverzüglich in jener Zeitung kundzumachen, in der amtliche Verlautbarungen der Behörde, die die Anordnung erlassen hat, erfolgen, erforderlichenfalls auch in einer anderen Zeitung, die Ankündigungen gegen Entgelt aufnimmt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12058559","since":"1950-05-14"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40139302","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 14. (1) Wer einer auf Grund des § 10 oder des § 11 erlassenen Anordnung zuwiderhandelt, wird, sofern die Tat nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, im Amtsbereich einer Bundespolizeibehörde, von dieser, mit Geldstrafe bis zu 3000 S oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können beide Strafen nebeneinander verhängt werden.
+§ 14. (1) Wer einer auf Grund des § 10 oder des § 11 erlassenen Anordnung zuwiderhandelt, wird, sofern die Tat nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 3000 S oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können beide Strafen nebeneinander verhängt werden.
 (2) Im Straferkenntnis können die Stücke des Druckwerkes, auf die sich die strafbare Handlung bezieht, für verfallen erklärt werden, sofern sie dem Täter oder einem Mitschuldigen gehören oder ihnen vom Verfügungsberechtigten überlassen worden sind.
 
 ## Art. 3 § 15

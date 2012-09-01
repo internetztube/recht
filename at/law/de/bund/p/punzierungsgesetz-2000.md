@@ -341,10 +341,10 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Die Punzierungskontrollorgane können an Stelle der Beschlagnahme den Erlag eines Geldbetrages anordnen, der dem Werte der der Beschlagnahme unterliegenden Sache entspricht. Abs. 2 zweiter Satz ist sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40017036","since":"2001-04-01"} -->
+<!-- {"label":"§ 27","id":"NOR40138841","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 27. (1) Für die Verfolgung und Bestrafung der in den §§ 23 bis 25 bezeichneten Verwaltungsübertretungen gelten, soweit in diesem Bundesgesetz nichts Anderes bestimmt ist, die Bestimmungen des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52/1991.
-(2) Die Strafbefugnis kommt in erster Instanz der Bezirksverwaltungsbehörde - im örtlichen Zuständigkeitsbereich einer Bundespolizeibehörde dieser - zu. Die Punzierungskontrollorgane sind befugt, Geldstrafen durch Strafverfügung gemäß § 47 VStG festzusetzen. Wird in einem Einspruch gegen eine Strafverfügung ausdrücklich nur das Ausmaß der verhängten Strafe oder die Entscheidung über die Kosten angefochten, hat darüber entgegen der Bestimmung des § 49 Abs. 2 VStG die Bezirksverwaltungsbehörde - im örtlichen Zuständigkeitsbereich einer Bundespolizeibehörde diese - zu entscheiden.
+(2) Die Strafbefugnis kommt in erster Instanz der Bezirksverwaltungsbehörde - im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion - zu. Die Punzierungskontrollorgane sind befugt, Geldstrafen durch Strafverfügung gemäß § 47 VStG festzusetzen. Wird in einem Einspruch gegen eine Strafverfügung ausdrücklich nur das Ausmaß der verhängten Strafe oder die Entscheidung über die Kosten angefochten, hat darüber entgegen der Bestimmung des § 49 Abs. 2 VStG die Bezirksverwaltungsbehörde - im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion - zu entscheiden.
 (3) Als Verjährungsfrist tritt an die Stelle der in § 31 Abs. 2 VStG vorgesehenen Frist eine Frist von 18 Monaten, an die Stelle der in § 31 Abs. 3 VStG vorgesehenen Fristen jeweils eine Frist von fünf Jahren.
 (4) Die nach den Vorschriften dieses Bundesgesetzes verhängten Geldstrafen fließen dem Bund zu.
 
