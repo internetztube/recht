@@ -650,11 +650,11 @@ und der Vollzug der Freiheitsstrafe geboten erscheint, um den Verurteilten von d
 (4) Die vom Bund zu übernehmenden Kosten hat das Gericht, das im Fall des § 35 im Ermittlungsverfahren zuständig wäre, das Strafverfahren nach § 37 vorläufig eingestellt, die Weisung im Sinne des Abs. 1 oder nach § 173 Abs. 5 Z 9 StPO erteilt oder den Strafvollzug nach § 39 aufgeschoben hat, mit Beschluss zu bestimmen und anzuweisen. Gegen diesen Beschluss steht dem Beschuldigten (Verurteilten), der Staatsanwaltschaft und der Einrichtung oder Vereinigung die binnen 14 Tagen einzubringende Beschwerde an das übergeordnete Gericht zu.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40128106","since":"2011-04-29","amended_by":"BGBl. I Nr. 21/2011"} -->
+<!-- {"label":"§ 42","id":"NOR40139153","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Auskunftsbeschränkung**
 § 42. (1) Wird ein Rechtsbrecher, der Suchtmittel missbraucht hat, nach § 27 oder § 30 zu einer sechs Monate nicht übersteigenden Freiheitsstrafe verurteilt, so unterliegt die Verurteilung mit ihrer Rechtskraft der Beschränkung der Auskunft im Sinne des § 6 Abs. 1 und 2 des Tilgungsgesetzes 1972, BGBl. Nr. 68. § 6 Abs. 4 bis 6 des genannten Bundesgesetzes ist anzuwenden.
-(2) Liegen die Voraussetzungen des Abs. 1 vor, so hat das Gericht dies im Urteil festzustellen und der Bundespolizeidirektion Wien mittels Strafkarte (§ 3 Strafregistergesetz 1968, BGBl. Nr. 277) mitzuteilen.
+(2) Liegen die Voraussetzungen des Abs. 1 vor, so hat das Gericht dies im Urteil festzustellen und der Landespolizeidirektion Wien mittels Strafkarte (§ 3 Strafregistergesetz 1968, BGBl. Nr. 277) mitzuteilen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40093203","since":"2008-01-01","amended_by":"BGBl. I Nr. 110/2007"} -->
