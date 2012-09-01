@@ -67,10 +67,10 @@ language_status: "official"
 zu verstehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40134826","since":"2012-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40138874","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Strafbestimmung**
-§ 5. Wer seinen in § 3 Abs. 3 bis 5 oder § 6 Abs. 3 normierten Meldeverpflichtungen nicht vollständig oder fristgerecht nachkommt, oder wer wissentlich unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde - im Amtsbereich einer Bundespolizeidirektion von dieser - mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
+§ 5. Wer seinen in § 3 Abs. 3 bis 5 oder § 6 Abs. 3 normierten Meldeverpflichtungen nicht vollständig oder fristgerecht nachkommt, oder wer wissentlich unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde – im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion – mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40134827","since":"2012-01-01"} -->
