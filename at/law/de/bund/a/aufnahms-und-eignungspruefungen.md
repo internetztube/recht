@@ -13,12 +13,12 @@ language_status: "official"
 # Aufnahms- und Eignungsprüfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12127018","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 1","id":"NOR40140168","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten höheren Anstalten der Lehrerbildung und der Erzieherbildung, berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Hauptschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
+§ 1. Diese Verordnung gilt für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten höheren Anstalten der Lehrerbildung und der Erzieherbildung, berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen, Schulen für Berufstätige sowie an den Sonderformen der Hauptschule, der Neuen Mittelschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12127019","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
@@ -38,7 +38,7 @@ language_status: "official"
 - 3. nach Maßgabe des § 5 Abs. 2 mündliche Prüfungen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40084820","since":"2006-11-22","amended_by":"BGBl. II Nr. 440/2006"} -->
+<!-- {"label":"§ 5","id":"NOR40140169","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Prüfungsgebiete der Eignungsprüfungen an den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik**
 § 5. (1) Im Rahmen der Eignungsprüfung ist eine praktische Prüfung abzulegen. Die praktische Prüfung ist an jener Schule abzulegen, an welcher die Aufnahme angestrebt wird und dient der Feststellung, ob der Aufnahmsbewerber für die Anforderungen der zu vermittelnden berufsspezifischen Ausbildungsinhalte hinsichtlich
@@ -52,7 +52,10 @@ geeignet ist. Die Arbeitszeit darf insgesamt vier Stunden nicht überschreiten.
 - 2. in Lebender Fremdsprache,
 - 3. in Mathematik.
 Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
-(3) Die schriftlichen Prüfungen in Deutsch, Lebender Fremdsprache und Mathematik entfallen, wenn diese Pflichtgegenstände in der 4. Klasse der allgemein bildenden höheren Schule oder in der I. Leistungsgruppe der Hauptschule zumindest mit „Genügend“ oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut“ beurteilt worden sind oder in der II. Leistungsgruppe der Hauptschule mit „Befriedigend“ beurteilt worden sind und die Klassenkonferenz der Hauptschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird.
+(3) Die schriftlichen Prüfungen in Deutsch, Lebender Fremdsprache und Mathematik entfallen, wenn diese Pflichtgegenstände
+- 1. in der 4. Klasse der allgemein bildenden höheren Schule oder
+- 2. in der I. Leistungsgruppe der Hauptschule zumindest mit „Genügend“ oder in der II. Leistungsgruppe der Hauptschule zumindest mit „Gut“ beurteilt worden sind oder in der II. Leistungsgruppe der Hauptschule mit „Befriedigend“ beurteilt worden sind und die Klassenkonferenz der Hauptschule feststellt, dass der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird oder
+- 3. in der Neuen Mittelschule nach dem Bildungsziel der Vertiefung beurteilt worden sind oder, sofern dies auf (nur) einen dieser Gegenstände nicht zutrifft, die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler mit großer Wahrscheinlichkeit den Anforderungen einer höheren Schule genügen wird.
 (4) Die Termine für
 - 1. die praktische Prüfung,
 - 2. die schriftlichen Prüfungen sowie
@@ -146,12 +149,12 @@ werden nach den organisatorischen Erfordernissen des Aufnahmsverfahrens durch di
 § 14b. Die erfolgreiche Ablegung einer Eignungsprüfung gemäß § 4 und § 5 an einer Bildungsanstalt für Kindergartenpädagogik sowie einer Bildungsanstalt für Sozialpädagogik gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen sowie in die 5. Klasse einer allgemein bildenden höheren Schule.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12127024","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 15","id":"NOR40140170","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **3. ABSCHNITT**
 **Aufnahmsprüfung in die 1. Klasse einer berufsbildenden mittleren Schule (mit Ausnahme der Forstfachschule) und in den I. Jahrgang einer berufsbildenden höheren Schule**
 **Umfang der Aufnahmsprüfung**
-§ 15. Die Aufnahmsprüfungen gemäß § 55 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der geltenden Fassung, für die 1. Klasse einer berufsbildenden mittleren Schule mit Ausnahme der Forstfachschule und gemäß § 68 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, und § 12 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, in der geltenden Fassung, für den I. Jahrgang einer berufsbildenden höheren Schule hat zu umfassen:
+§ 15. Die Aufnahmsprüfungen gemäß § 55 Abs. 1 und § 55 Abs. 1a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der geltenden Fassung, für die 1. Klasse einer berufsbildenden mittleren Schule mit Ausnahme der Forstfachschule und gemäß § 68 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, und § 12 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, in der geltenden Fassung, für den I. Jahrgang einer berufsbildenden höheren Schule hat zu umfassen:
 - 1. schriftliche Prüfungen,
 - 2. mündliche Prüfungen.
 
@@ -357,10 +360,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 § 40. Die erfolgreiche Ablegung einer Aufnahmsprüfung gemäß § 30 und § 31 Abs. 1 gilt als Aufnahmsprüfung im entsprechenden Prüfungsgebiet für alle berufsbildenden mittleren (einschließlich der Forstfachschule) und höheren Schulen sowie als Eignungsprüfung im entsprechenden Prüfungsgebiet an den höheren Anstalten der Lehrerbildung und der Erzieherbildung.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12119929","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 41","id":"NOR40140171","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **7. ABSCHNITT**
-**Eignungsprüfung an allgemeinbildenden höheren Schulen und Hauptschulen unter besonderer Berücksichtigung der musischen Ausbildung**
+**Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen und Hauptschulen unter besonderer Berücksichtigung der musischen Ausbildung**
 **Zweck der Eignungsprüfung**
 § 41. (1) Die Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die erforderliche Eignung im Hinblick auf die besonderen Aufgaben der Sonderform mit musischer Ausbildung besitzt.
 (2) Die Eignungsprüfung für die Aufnahme in eine Sonderform der allgemeinbildenden höheren Schule für Studierende der Musik wird durch den Nachweis der bestandenen Aufnahmsprüfung an der Hochschule für Musik und darstellende Kunst oder an dem Konservatorium mit Öffentlichkeitsrecht ersetzt, an der/dem der Aufnahmsbewerber einen Vorbereitungs- oder Ausbildungslehrgang besucht.
@@ -400,10 +403,10 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12119934","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+<!-- {"label":"§ 46","id":"NOR40140172","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **8. ABSCHNITT**
-**Eignungsprüfung an allgemeinbildenden höheren Schulen und Hauptschulen unter besonderer Berücksichtigung der sportlichen Ausbildung (einschließlich der Schihauptschulen)**
+**Eignungsprüfung an allgemeinbildenden höheren Schulen, Neuen Mittelschulen und Hauptschulen unter besonderer Berücksichtigung der sportlichen Ausbildung (einschließlich der Neuen Skimittelschulen und Skihauptschulen)**
 **Zweck der Eignungsprüfung**
 § 46. Die Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die erforderliche körperliche Eignung im Hinblick auf die besonderen Aufgaben der Sonderform mit sportlicher Ausbildung besitzt.
 
@@ -482,14 +485,14 @@ Thorax (Cor und Pulmo)
 - 2. mündliche Prüfungen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12127037","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 53","id":"NOR40140173","since":"2012-09-01"} -->
 
 **Prüfungsgebiete der Aufnahmsprüfung**
 § 53. (1) Im Rahmen der Aufnahmsprüfung in die Forstfachschule ist eine schriftliche Prüfung abzulegen:
 - 1. in Deutsch,
 - 2. in Rechnen.
 Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist im jeweiligen Prüfungsgebiet eine mündliche Prüfung abzulegen.
-(2) Die schriftliche Prüfung in Deutsch und die schriftliche Prüfung in Rechnen sind nicht abzulegen, wenn der Aufnahmsbewerber die Polytechnische Schule in der 9. Schulstufe oder die Unterrichtsgegenstände Deutsch und Mathematik in der 4. Klasse der Hauptschule in der I. oder II. Leistungsgruppe oder in der 4. Klasse der allgemeinbildenden höheren Schule erfolgreich besucht hat.
+(2) Die schriftliche Prüfung in Deutsch und die schriftliche Prüfung in Rechnen sind nicht abzulegen, wenn der Aufnahmsbewerber die Polytechnische Schule in der 9. Schulstufe oder die Unterrichtsgegenstände Deutsch und Mathematik in der 4. Klasse der Hauptschule in der I. oder II. Leistungsgruppe, in der 8. Schulstufe der Neuen Mittelschule oder in der 4. Klasse der allgemeinbildenden höheren Schule erfolgreich besucht hat.
 (3) Die schriftliche Prüfung in Deutsch besteht aus einem Aufsatz mit berufsbezogener Themenstellung. Sie dient der Feststellung, ob der Aufnahmsbewerber über berufsadäquate Interessen, Einstellungen, Motivationen und Einfallsreichtum verfügt. Die Arbeitszeit hat eine Stunde zu betragen.
 (4) Die schriftliche Prüfung in Rechnen hat zwei bis vier voneinander unabhängige Aufgaben zu umfassen. Sie dient bei jeweils berufsbezogener Aufgabenstellung der Feststellung der Fähigkeit, mathematische Gesetzmäßigkeiten (von Zahlen und Raumgebilden) zu erkennen, und der Feststellung der Sicherheit und Geläufigkeit im Zahlenrechnen. Die Arbeitszeit hat eine Stunde zu betragen.
 (5) Die mündliche Prüfung in Deutsch und die mündliche Prüfung in Rechnen dient der ergänzenden Beurteilung der bei der schriftlichen Prüfung festzustellenden Fähigkeiten.
