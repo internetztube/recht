@@ -13,9 +13,9 @@ language_status: "official"
 # Festsetzung einer Journaldienstzulage
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40065655","since":"2005-07-01","amended_by":"BGBl. II Nr. 198/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40142194","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
-§ 1. Den Beamten, die bei der Zentralleitung oder den besonderen Einrichtungen des Bundesministeriums für Inneres, bei den Sicherheitsdirektionen und Bundespolizeibehörden sowie bei den Dienststellen des Wachkörpers Bundespolizei zu einem Journaldienst herangezogen werden, gebührt eine Journaldienstzulage nach Maßgabe der §§ 2 bis 5.
+§ 1. Den Beamten und Vertragsbediensteten, die im Bereich des Bundesministeriums für Inneres zu einem Journaldienst herangezogen werden, gebührt eine Journaldienstzulage nach Maßgabe der §§ 2 bis 5.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12112417","since":"1997-02-05","amended_by":"BGBl. II Nr. 37/1997"} -->
