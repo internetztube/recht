@@ -512,6 +512,13 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 **Übertritt von Schülern allgemeinbildender höherer Schulen in eine andere Form**
 § 30a. Für den Übertritt von Schülern allgemeinbildender höherer Schulen in die nächsthöhere Stufe einer anderen Form gilt § 29 mit der Maßgabe, daß bei der Anwendung des Abs. 5 Freigegenstände Pflichtgegenständen gleichgestellt sind und eine Aufnahmsprüfung in Werkerziehung (einschließlich Technisches Werken und Textiles Werken) dann entfällt, wenn keiner dieser Pflichtgegenstände in einer höheren Stufe der angestrebten Form als Pflichtgegenstand zu besuchen ist.
 
+## § 30b
+<!-- {"label":"§ 30b","id":"NOR40138383","since":"2012-09-01"} -->
+
+**Übertritt von Schülern der Neuen Mittelschule in einen anderen Schwerpunktbereich oder in allgemein bildende höhere Schulen**
+§ 30b. (1) Für den Übertritt von Schülern Neuer Mittelschulen in die nächsthöhere Stufe eines anderen Schwerpunktbereiches gilt § 29 mit der Maßgabe, dass bei der Anwendung des Abs. 5 Freigegenstände Pflichtgegenständen gleichgestellt sind.
+(2) Auf den Übertritt von Schülern der Neuen Mittelschule in eine allgemein bildende höhere Schule ist § 40 Abs. 2a und 3a des Schulorganisationsgesetzes anzuwenden, wobei für die allenfalls abzulegende Aufnahmsprüfung § 29 Abs. 5, 5a und 6 gilt.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40067435","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
 
@@ -1365,9 +1372,10 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 ## § 78b
 <!-- {"label":"§ 78b","id":"NOR40141364","since":"2012-09-01"} -->
 
-**Schulversuche zur teilzentralen Reifeprüfung, gesetzliche Verankerung standardisierter Prüfungsformen**
-§ 78b. (1) An allgemein bildenden höheren Schulen sind in den Schuljahren 2009/10 bis 2012/13 neue Formen der Reifeprüfung gemäß dem Abschnitt 8 zu erproben. Auf solche Schulversuche findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
-(2) An berufsbildenden höheren Schulen sowie an höheren Anstalten der Lehrer- und Erzieherbildung sind in den Schuljahren 2010/11 bis 2013/14 neue Formen der Reife- und Diplomprüfung gemäß dem Abschnitt 8 zu erproben. Auf solche Schulversuche findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht. Die Bestimmungen des Abschnitts 8 und deren Anwendung auf Teilprüfungen der Berufsreifeprüfung an anerkannten Lehrgängen gemäß § 8 des Bundesgesetzes über die Berufsreifeprüfung, welche ab 1. April 2016 abgelegt werden, sind der Anerkennung von Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung zu Grunde zu legen.
+**Schulversuche zur teilzentralen Reifeprüfung; gesetzliche Verankerung standardisierter Prüfungsformen**
+§ 78b. (1) An allgemein bildenden höheren Schulen (ausgenommen dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik) können in den Schuljahren 2012/13 und 2013/14 neue Formen der Reifeprüfung gemäß dem Abschnitt 8 in Verbindung mit § 23 Abs. 1a erprobt werden. § 7 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, findet mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
+(2) An berufsbildenden höheren Schulen, an höheren Anstalten der Lehrer- und Erzieherbildung, am Werkschulheim und am Realgymnasium sowie am Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik können in den Schuljahren 2012/13 bis 2014/15 neue Formen der Reife- und Diplomprüfung gemäß dem Abschnitt 8 in Verbindung mit § 23 Abs. 1a erprobt werden. Abs. 1 letzter Satz findet Anwendung.
+(3) Die Bestimmungen des Abschnitts 8 und deren Anwendung auf Teilprüfungen der Berufsreifeprüfung an anerkannten Lehrgängen gemäß § 8 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, welche ab 1. April 2016 abgelegt werden, sind der Anerkennung von Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung zu Grunde zu legen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12121799","since":"1986-09-06"} -->
