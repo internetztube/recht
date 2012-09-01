@@ -1097,8 +1097,8 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 **Aufbau der Bildungsanstalten für Kindergartenpädagogik**
 § 95. (1) Die Bildungsanstalten für Kindergartenpädagogik schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe), wobei jeder Schulstufe eine Klasse zu entsprechen hat.
 (2) Jeder Bildungsanstalt für Kindergartenpädagogik ist ein Übungskindergarten, allenfalls auch ein Übungshort einzugliedern. Darüber hinaus sind geeignete Kindergärten, allenfalls auch Horte, als Besuchskindergärten bzw. Besuchshorte vorzusehen.
-(3) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Lehrgänge für Sonderkindergartenpädagogik eingerichtet werden. Diese Lehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
-(3a) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zum beruflichen Bildungsziel der Bildungsanstalt für Kindergartenpädagogik gemäß § 94 Abs. 1 zu führen. Diese Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
+(3) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Lehrgänge für Sonderkindergartenpädagogik eingerichtet werden. Diese Lehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und in Modulen zu organisieren.
+(3a) An Bildungsanstalten für Kindergartenpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zum beruflichen Bildungsziel der Bildungsanstalt für Kindergartenpädagogik gemäß § 94 Abs. 1 zu führen. Diese Kollegs können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden. Kollegs sowie Kollegs für Berufstätige sind in Modulen zu organisieren.
 (4) Die Bildungsanstalten für Kindergartenpädagogik sind höhere Schulen.
 
 ## § 96
@@ -1117,6 +1117,7 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 
 **Aufnahmsvoraussetzungen**
 § 97. (1) Die Aufnahme in eine Bildungsanstalt für Kindergartenpädagogik setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
+(1a) Aufnahmsbewerber der Neuen Mittelschule haben darüber hinaus die Berechtigung zum Übertritt in eine höhere Schule vorzuweisen. Diese liegt vor, wenn das Jahreszeugnis ausweist, dass der Schüler in allen differenzierten Pflichtgegenständen das Bildungsziel der Vertiefung erreicht hat oder – sofern dies auf (nur) einen differenzierten Pflichtgegenstand nicht zutrifft – die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler mit großer Wahrscheinlichkeit den Anforderungen einer höheren Schule genügen wird. Dabei hat die Klassenkonferenz die Beurteilungen in den übrigen Unterrichtsgegenständen sowie die ergänzende differenzierende Leistungsbeschreibung (gemäß § 22 Abs. 1a des Schulunterrichtsgesetzes) zu berücksichtigen. Aufnahmsbewerber, die die Berechtigung zum Übertritt in eine höhere Schule nicht aufweisen, haben aus jenen differenzierten Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen.
 (2) Die Aufnahme in Lehrgänge für Sonderkindergartenpädagogik (§ 95 Abs. 3) setzt die Befähigung zur Ausübung des Berufes der Kindergärtnerin bzw. des Kindergärtners voraus.
 (3) Die Aufnahme in ein Kolleg (§ 95 Abs. 3a) setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule anderer Art und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
 
@@ -1134,7 +1135,7 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 <!-- {"label":"§ 99","id":"NOR40136126","since":"2012-09-01"} -->
 
 **Lehrer**
-§ 99. (1) Der Unterricht in den Klassen der Bildungsanstalten für Kindergartenpädagogik und in den Modulen der Lehrgänge und Kollegs für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
+§ 99. (1) Der Unterricht in den Klassen der Bildungsanstalten für Kindergartenpädagogik und in den Modulen der Lehrgänge für Berufstätige, Kollegs sowie Kollegs für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
 (2) Für jede Bildungsanstalt für Kindergartenpädagogik sind ein Leiter, ein Abteilungsvorstand für den Übungskindergarten und den Übungshort und die erforderlichen weiteren Lehrer, für einen eingegliederten Übungskindergarten die erforderlichen Übungskindergärtner und für einen allenfalls eingegliederten Übungshort die erforderlichen Übungshorterzieher zu bestellen.
 (3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können bei Bedarf Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 
@@ -1165,7 +1166,7 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 **Aufbau der Bildungsanstalten für Sozialpädagogik**
 § 103. (1) Die Bildungsanstalten für Sozialpädagogik schließen an die 8. Schulstufe an und umfassen fünf Schulstufen (9. bis 13. Schulstufe), wobei jeder Schulstufe eine Klasse zu entsprechen hat.
 (2) Für jede Bildungsanstalt für Sozialpädagogik sind geeignete Einrichtungen zum Zwecke der praktischen Einführung in die Berufstätigkeit vorzusehen.
-(3) An Bildungsanstalten für Sozialpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zu Erziehern auszubilden. Ferner können nach Bedarf Lehrgänge zur Ausbildung von Erziehern zu Sondererziehern eingerichtet werden. Die Kollegs und Lehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und bei modularer Unterrichtsorganisation in Modulen zu organisieren.
+(3) An Bildungsanstalten für Sozialpädagogik können nach Bedarf Kollegs eingerichtet werden, welche die Aufgabe haben, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zu Erziehern auszubilden. Ferner können nach Bedarf Lehrgänge zur Ausbildung von Erziehern zu Sondererziehern eingerichtet werden. Die Kollegs und Lehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden. Lehrgänge für Berufstätige, Kollegs sowie Kollegs für Berufstätige sind in Modulen zu organisieren.
 (4) Bildungsanstalten für Sozialpädagogik, welche außer den im § 102 angeführten Aufgaben auch Aufgaben einer Tatsachenforschung auf dem Gebiete der Erziehung in Schülerheimen, Horten und Tagesheimstätten sowie in der außerschulischen Jugendarbeit übernehmen sowie Lehrgänge zur Ausbildung von Sondererziehern durchführen, sind als „Institut für Sozialpädagogik“ zu bezeichnen.
 (5) Die Bildungsanstalten für Sozialpädagogik sind höhere Schulen.
 
@@ -1185,6 +1186,7 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 
 **Aufnahmsvoraussetzungen**
 § 105. (1) Die Aufnahme in eine Bildungsanstalt für Sozialpädagogik setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
+(1a) Aufnahmsbewerber der Neuen Mittelschule haben darüber hinaus die Berechtigung zum Übertritt in eine höhere Schule vorzuweisen. Diese liegt vor, wenn das Jahreszeugnis ausweist, dass der Schüler in allen differenzierten Pflichtgegenständen das Bildungsziel der Vertiefung erreicht hat oder – sofern dies auf (nur) einen differenzierten Pflichtgegenstand nicht zutrifft – die Klassenkonferenz der Neuen Mittelschule feststellt, dass der Schüler mit großer Wahrscheinlichkeit den Anforderungen einer höheren Schule genügen wird. Dabei hat die Klassenkonferenz die Beurteilungen in den übrigen Unterrichtsgegenständen sowie die ergänzende differenzierende Leistungsbeschreibung (gemäß § 22 Abs. 1a des Schulunterrichtsgesetzes) zu berücksichtigen. Aufnahmsbewerber, die die Berechtigung zum Übertritt in eine höhere Schule nicht aufweisen, haben aus jenen differenzierten Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen.
 (2) Die Aufnahme in ein Kolleg (§ 103 Abs. 3) setzt die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule anderer Art und die erfolgreiche Ablegung einer Eignungsprüfung voraus.
 (3) Die Aufnahme in Lehrgänge zur Ausbildung von Sondererziehern (§ 103 Abs. 3) setzt die Befähigung zur Ausübung des Berufes des Erziehers voraus.
 
@@ -1202,7 +1204,7 @@ Höhere Bundeslehranstalt für wirtschaftliche Berufe.
 <!-- {"label":"§ 107","id":"NOR40136129","since":"2012-09-01"} -->
 
 **§ 107. Lehrer.**
-(1) Der Unterricht in den Klassen der Bildungsanstalten für Sozialpädagogik und in den Modulen der Kollegs und Lehrgänge für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
+(1) Der Unterricht in den Klassen der Bildungsanstalten für Sozialpädagogik und in den Modulen der Lehrgänge für Berufstätige, Kollegs sowie Kollegs für Berufstätige mit modularer Unterrichtsorganisation ist durch Fachlehrer zu erteilen.
 (2) Für jede Bildungsanstalt für Sozialpädagogik sind ein Leiter und die erforderlichen weiteren Lehrer und Erzieher zu bestellen. An Bildungsanstalten für Sozialpädagogik, denen ein Übungsschülerheim oder ein Übungshort eingegliedert ist, ist ein Abteilungsvorstand zu bestellen, dem im Falle eines angeschlossenen Schülerheimes für Schüler der Bildungsanstalt auch die Unterstützung des Schulleiters in den Angelegenheiten dieses Schülerheimes obliegt.
 (3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können bei Bedarf Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
 
