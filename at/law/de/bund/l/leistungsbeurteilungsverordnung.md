@@ -70,7 +70,7 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (3) Aufzeichnungen über diese Leistungen sind so oft und so eingehend vorzunehmen, wie dies für die Leistungsbeurteilung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12126767","since":"1997-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40140154","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Mündliche Prüfungen**
 § 5. (1) Mündliche Prüfungen bestehen aus mindestens zwei voneinander möglichst unabhängigen an einen bestimmten Schüler gerichteten Fragen, die dem Schüler die Möglichkeit bieten, seine Kenntnisse auf einem oder mehreren Stoffgebieten darzulegen oder anzuwenden.
@@ -86,11 +86,11 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (11) Mündliche Prüfungen sind unzulässig:
 - a) in der Volksschule
   - aa) in der 1. bis 4. Schulstufe in allen Unterrichtsgegenständen,
-  - bb) in der 5. bis 8. Schulstufe in Bildnerischer Erziehung, Leibesübungen, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
-- b) in der Hauptschule in Bildnerischer Erziehung, Schreiben, Geometrischem Zeichnen, Leibesübungen, Werkerziehung (Technisches Werken, Textiles Werken), Maschinschreiben und Kurzschrift,
-- c) in der Polytechnischen Schule in Leibesübungen, Technischem Zeichnen, Werkerziehung, Stenotypie, Maschinschreiben und Kurzschrift,
-- d) in den allgemeinbildenden höheren Schulen in Geometrischem Zeichnen, Leibesübungen und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der Unterstufe in Bildnerischer Erziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist), Kurzschrift, Maschinschreiben, Bildnerisches Gestalten und Werkerziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist),
-- e) in den berufsbildenden Schulen in Leibesübungen und
+  - bb) in der 5. bis 8. Schulstufe in Bildnerischer Erziehung, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
+- b) in der Hauptschule und in der Neuen Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken), Maschinschreiben und Kurzschrift,
+- c) in der Polytechnischen Schule in Bewegung und Sport, Technischem Zeichnen, Werkerziehung, Stenotypie, Maschinschreiben und Kurzschrift,
+- d) in den allgemeinbildenden höheren Schulen in Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der Unterstufe in Bildnerischer Erziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist), Kurzschrift, Maschinschreiben, Bildnerisches Gestalten und Werkerziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist),
+- e) in den berufsbildenden Schulen in Bewegung und Sport und
 - f) in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik in Kindergartenpraxis, Hortpraxis und Heimpraxis.
 (12) Für Sonderschulen finden die Bestimmungen des Abs. 11 lit. a und b sinngemäß Anwendung. Soweit mündliche Prüfungen danach zulässig wären, dürfen sie nur unter Bedachtnahme auf die jeweiligen physischen oder psychischen Behinderungen der Schüler durchgeführt werden.
 
@@ -104,7 +104,7 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (4) Die mündliche Übung eines Schülers soll in den allgemeinbildenden Pflichtschulen sowie in der Unterstufe der allgemeinbildenden höheren Schulen nicht länger als 10 Minuten, ansonsten nicht länger als 15 Minuten dauern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12126781","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 7","id":"NOR40141472","since":"2012-09-01","amended_by":"BGBl. II Nr. 255/2012"} -->
 
 **Schularbeiten**
 § 7. (1) Schularbeiten sind im Lehrplan vorgesehene schriftliche Arbeiten zum Zwecke der Leistungsfeststellung in der Dauer von einer Unterrichtsstunde, sofern im Lehrplan nicht anderes bestimmt ist.
@@ -125,14 +125,14 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (11) Wenn die Leistungen von mehr als der Hälfte der Schüler bei einer Schularbeit mit „Nicht genügend“ zu beurteilen sind, so ist die Schularbeit mit neuer Aufgabenstellung aus demselben Lehrstoffgebiet einmal zu wiederholen. Als Grundlage für die Beurteilung ist in diesem Fall jene Schularbeit heranzuziehen, bei der der Schüler die bessere Leistung erbracht hat. Die Wiederholung der Schularbeit ist innerhalb von zwei Wochen, in lehrgangsmäßigen Berufsschulen innerhalb einer Woche, nach Rückgabe der Schularbeit durch den Lehrer durchzuführen; diese Frist verlängert sich um die in diese Frist fallenden unmittelbar aufeinanderfolgenden schulfreien Tage. Der Termin der neuerlichen Schularbeit ist bei der Rückgabe der zu wiederholenden Schularbeit bekanntzugeben und im Klassenbuch zu vermerken.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12126769","since":"1997-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 8","id":"NOR40140155","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Schriftliche Überprüfungen**
 § 8. (1) Schriftliche Überprüfungen umfassen ein in sich abgeschlossenes kleineres Stoffgebiet. Folgende Formen schriftlicher Überprüfungen sind zulässig:
 - a) Tests,
 - b) Diktate in der Unterrichtssprache, in den lebenden Fremdsprachen, in Musikerziehung, in Kurzschrift, in Maschinschreiben, in Stenotypie, in Stenotypie und Phonotypie, in Stenotypie und Textverarbeitung sowie in (computerunterstützter) Textverarbeitung.
 (2) Die schriftlichen Überprüfungen sind dem Schüler spätestens zwei Unterrichtstage vorher, in ganzjährigen oder saisonmäßigen Berufsschulen jedoch spätestens am letzten Unterrichtstag der vorhergehenden Woche bekanntzugeben.
-(3) (Anm.: aufgehoben durch BGBl. Nr. 492/1992)
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 492/1992)
 (4) Die Arbeitszeit einer schriftlichen Überprüfung darf in den allgemeinbildenden Pflichtschulen und in der Unterstufe der allgemeinbildenden höheren Schulen 15 Minuten, in der Oberstufe der allgemeinbildenden höheren Schulen 20 Minuten, ansonsten 25 Minuten nicht überschreiten.
 (5) Die Gesamtarbeitszeit aller schriftlichen Überprüfungen darf in jedem Unterrichtsgegenstand und in jedem Semester folgendes Höchstausmaß nicht überschreiten:
 - a) in allgemeinbildenden Pflichtschulen 30 Minuten,
@@ -147,12 +147,12 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (9) Die Aufgabenstellungen nach Abs. 1 lit. a sind jedem Schüler in vervielfältigter Form vorzulegen.
 (10) Die schriftlichen Überprüfungen sind den Schülern innerhalb einer Woche korrigiert und beurteilt zurückzugeben. Den Erziehungsberechtigten ist Gelegenheit zur Einsichtnahme zu geben, sofern nicht die Wohnorte der Erziehungsberechtigten einerseits und des Schülers andererseits getrennt sind oder es sich nicht bereits um eigenberechtigte Schüler handelt.
 (11) Schriftliche Überprüfungen sind unzulässig:
-- a) in der Volksschule in Bildnerischer Erziehung, Leibesübungen, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
-- b) in der Hauptschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Leibesübungen und Werkerziehung (Technisches Werken, Textiles Werken),
-- c) in der Polytechnischen Schule in Leibesübungen, Technischem Zeichnen und Werkerziehung,
-- d) in den allgemeinbildenden höheren Schulen in Darstellender Geometrie, Fremdsprachlicher Konversation, Geometrischem Zeichnen, Leibesübungen und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der 1. bis 5. Klasse in Bildnerischer Erziehung,
-- e) in Berufsschulen in Leibesübungen und Praktischer Arbeit und
-- f) in den berufsbildenden mittleren und höheren Schulen in Leibesübungen.
+- a) in der Volksschule in Bildnerischer Erziehung, Bewegung und Sport, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
+- b) in der Hauptschule und in der Neuen Mittelschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches Werken, Textiles Werken),
+- c) in der Polytechnischen Schule in Bewegung und Sport, Technischem Zeichnen und Werkerziehung,
+- d) in den allgemeinbildenden höheren Schulen in Darstellender Geometrie, Fremdsprachlicher Konversation, Geometrischem Zeichnen, Bewegung und Sport und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der 1. bis 5. Klasse in Bildnerischer Erziehung,
+- e) in Berufsschulen in Bewegung und Sport und Praktischer Arbeit und
+- f) in den berufsbildenden mittleren und höheren Schulen in Bewegung und Sport.
 (12) Für Sonderschulen finden die Bestimmungen des Abs. 11 lit. a und b sinngemäß Anwendung. Soweit schriftliche Überprüfungen danach zulässig sind, dürfen sie nur unter Bedachtnahme auf die jeweiligen physischen oder psychischen Behinderungen der Schüler durchgeführt werden.
 (13) Tests sind in Unterrichtsgegenständen, in denen mehr als eine Schularbeit je Semester vorgesehen ist, unzulässig. An allgemeinbildenden höheren Schulen und an Berufsschulen sind Tests in Unterrichtsgegenständen, in denen Schularbeiten durchgeführt werden, unzulässig.
 (14) § 7 Abs. 11 ist sinngemäß anzuwenden. Ist die Wiederholung einer schriftlichen Überprüfung aus inhaltlichen Gründen nicht möglich, so gilt sie als Informationsfeststellung (§ 1 Abs. 2) und ist als Grundlage für die Leistungsbeurteilung nicht heranzuziehen.
@@ -175,7 +175,7 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 § 10. Graphische Leistungsfeststellungen in mathematischen, naturwissenschaftlichen und technisch-fachtheoretischen Unterrichtsgegenständen sind wie schriftliche Leistungsfeststellungen, graphische Leistungsfeststellungen in den übrigen Unterrichtsgegenständen sind wie praktische Leistungsfeststellungen zu behandeln. § 8 Abs. 14 ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12119638","since":"1992-09-01","amended_by":"BGBl. Nr. 492/1992"} -->
+<!-- {"label":"§ 11","id":"NOR40140156","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **3. ABSCHNITT**
 **LEISTUNGSBEURTEILUNG**
@@ -184,18 +184,19 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (2) Der Lehrer hat die Leistungen der Schüler sachlich und gerecht zu beurteilen, dabei die verschiedenen fachlichen Aspekte und Beurteilungskriterien der Leistung zu berücksichtigen und so eine größtmögliche Objektivierung der Leistungsbeurteilung anzustreben.
 (3) Bei Leistungsfeststellungen gemäß § 3 Abs. 1 lit. c ist dem Schüler die Beurteilung spätestens bei der Rückgabe der Arbeit, bei Leistungsfeststellungen gemäß § 3 Abs. 1 lit. b ist dem Schüler die Beurteilung spätestens am Ende der Unterrichtsstunde, in der diese Leistungsfeststellung stattfindet, bei Leistungsfeststellungen gemäß § 3 Abs. 1 lit. d ist dem Schüler die Beurteilung am nächsten Unterrichtstag, an dem der betreffende Unterrichtsgegenstand wieder unterrichtet wird, bekanntzugeben. Die für die Beurteilung maßgeblichen Vorzüge und Mängel seiner Leistung sind dem Schüler mit der Beurteilung bekanntzugeben, ohne ihn jedoch zu entmutigen oder seine Selbstachtung zu beeinträchtigen.
 (3a) Eine Information über den Leistungsstand des Schülers hat auf Wunsch des Schülers oder seiner Erziehungsberechtigten zu erfolgen.
+(3b) An der Neuen Mittelschule sind darüber hinaus regelmäßige Gespräche zwischen Lehrer, Erziehungsberechtigten und Schüler vorzusehen, in denen die Leistungsstärken und der Leistungsstand des Schülers, auf der 7. und 8. Schulstufe insbesondere auch in Hinblick auf das Bildungsziel der vertieften Allgemeinbildung, gemeinsam zu erörtern sind. Wenn die Leistungen eines Schülers in der 7. und 8. Schulstufe in der Vertiefung eines differenzierten Pflichtgegenstandes in dem Ausmaß nachlassen, dass er am Ende des Jahres nur mehr nach den Anforderungen der grundlegenden Allgemeinbildung zu beurteilen wäre, ist dies den Erziehungsberechtigten unverzüglich mitzuteilen und dem Schüler sowie den Erziehungsberechtigten vom Klassenvorstand oder vom unterrichtenden Lehrer Gelegenheit zu einem beratenden Gespräch über die Fördermöglichkeiten im Sinne des § 19 Abs. 3a des Schulunterrichtsgesetzes zu geben.
 (4) Vorgetäuschte Leistungen sind nicht zu beurteilen. Wenn infolge vorgetäuschter Leistungen die Beurteilung eines Schülers für das 1. oder 2. Semester, in lehrgangsmäßigen und saisonmäßigen Berufsschulen für die gesamte Schulstufe in einem Unterrichtsgegenstand nicht möglich ist, hat der Lehrer eine Prüfung über den Lehrstoff dieses Semesters durchzuführen, von der der Schüler eine Woche vorher, in lehrgangsmäßigen und saisonmäßigen Berufsschulen spätestens zwei Unterrichtstage vorher, zu verständigen ist. Versäumt der Schüler eine solche Prüfung am Ende des 1. Semesters, so hat er diese Prüfung über den Lehrstoff des 1. Semesters im Laufe des 2. Semesters abzulegen; er gilt bis zur Ablegung dieser Prüfung als „nicht beurteilt“, auch wenn eine solche Prüfung aus Termingründen nicht mehr angesetzt werden kann. Versäumt der Schüler diese Prüfung über das 1. Semester auch im 2. Semester oder entzieht sich der Schüler einer solchen Prüfung am Ende des 2. Semesters, so ist er in diesem Unterrichtsgegenstand nicht zu beurteilen, sofern nicht § 20 Abs. 2 oder 3 des Schulunterrichtsgesetzes in Betracht kommt. Schularbeiten, die zufolge einer vorgetäuschten Leistung nicht beurteilt werden, sind wie versäumte Schularbeiten (§ 7 Abs. 9) zu behandeln. Unerlaubte Hilfsmittel, deren sich der Schüler bedienen könnte, sind ihm abzunehmen und nach durchgeführter Leistungsfeststellung zurückzugeben.
 (5) Das Verhalten des Schülers in der Schule und in der Öffentlichkeit darf in die Leistungsbeurteilung nicht einbezogen werden.
 (6) Die äußere Form der Arbeit ist nur in den im § 12 geregelten Fällen bei der Leistungsbeurteilung mit zu berücksichtigen.
 (7) Sachlich vertretbare Meinungsäußerungen des Schülers haben die Beurteilung auch dann nicht zu beeinflussen, wenn sie von der Meinung des Lehrers abweichen.
 (8) Schüler, bei denen hinsichtlich der Leistungsfeststellung § 2 Abs. 4 anzuwenden ist, sind entsprechend den Forderungen des Lehrplanes unter Bedachtnahme auf den wegen der körperlichen Behinderung bzw. auf die gesundheitliche Gefährdung erreichbaren Stand des Unterrichtes zu beurteilen, soweit die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird.
-(9) Bei der Beurteilung der Leistungen eines Schülers in Bildnerischer Erziehung, Leibeserziehung, Leibesübungen, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken) sind mangelnde Anlagen und mangelnde körperliche Fähigkeiten bei erwiesenem Leistungswillen zugunsten des Schülers zu berücksichtigen, soweit § 13 nicht anderes bestimmt.
+(9) Bei der Beurteilung der Leistungen eines Schülers in Bildnerischer Erziehung, Bewegung und Sport, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken) sind mangelnde Anlagen und mangelnde körperliche Fähigkeiten bei erwiesenem Leistungswillen zugunsten des Schülers zu berücksichtigen, soweit § 13 nicht anderes bestimmt.
 (10) Wenn der Unterricht in Unterrichtsgegenständen von mehreren Lehrern zu erteilen ist, ist die Leistungsbeurteilung einvernehmlich festzulegen. Kommt eine Einigung nicht zustande, so hat der Schulleiter, sofern jedoch ein Abteilungsvorstand oder Fachvorstand vorhanden ist, dieser zu entscheiden.
 (11) Die Leistungsbeurteilung aus Kindergartenpraxis, Hortpraxis und Heimpraxis obliegt dem praxisbetreuenden Lehrer; dieser hat dazu die Stellungnahme der Übungskindergärtnerinnen, Übungshorterzieherinnen bzw. Übungsheimerzieher(innen) einzuholen. Hiebei ist die Leistungsfeststellung der Außenpraxis einzubeziehen, gegebenenfalls nach Überprüfung der Leistungsfeststellung im Übungskindergarten bzw. Übungshort bzw. Übungsheim.
 (12) Die Leistungsbeurteilung in den Praktika während des Unterrichtsjahres, aber außerhalb des Unterrichtes obliegt dem praxisbetreuenden Lehrer; dieser hat dazu die Stellungnahme der betreffenden Praxiseinrichtung einzuholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12126772","since":"1997-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40140157","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Äußere Form der Arbeit als Bestandteil der Leistung**
 § 12. (1) Die äußere Form der Arbeit ist als ein wesentlicher Bestandteil der Leistung bei der Leistungsbeurteilung für die nachstehenden Unterrichtsgegenstände mit zu berücksichtigen, soweit Abs. 2 nicht anderes bestimmt, und zwar
@@ -207,7 +208,7 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
   - e) Schreiben,
   - f) Werkerziehung (Technisches Werken, Textiles Werken),
   - g) Geometrischem Zeichnen;
-- 2. in der Hauptschule und in der Polytechnischen Schule in
+- 2. in der Hauptschule, in der Neuen Mittelschule und in der Polytechnischen Schule in
   - a) Geometrischem Zeichnen bzw. Technischem Zeichnen,
   - b) Ernährung und Haushalt, Hauswirtschaft und Kinderpflege,
   - c) Kurzschrift,
@@ -230,22 +231,22 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (2) Für Sonderschulen finden die Bestimmungen des Abs. 1 Z 1 und 2 sinngemäß Anwendung. In Sonderschulen für blinde und körperbehinderte Kinder entfällt die Berücksichtigung der äußeren Form der Arbeit bei der Leistungsbeurteilung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12126773","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40140158","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
-**Schularten, für deren Aufgabe Bildnerische Erziehung, Werkerziehung (Technisches Werken, Textiles Werken), Leibeserziehung, Leibesübungen und Musikerziehung von besonderer Bedeutung sind**
-§ 13. Bei der Beurteilung der Leistungen in Bildnerischer Erziehung, Leibeserziehung, Leibesübungen, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken) ist § 11 Abs. 9 in folgenden Fällen nicht anzuwenden:
-- a) in den Hauptschulen unter besonderer Berücksichtigung der musischen in Musikerziehung,
-- b) in den Hauptschulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Leibesübungen,
+**Schularten, für deren Aufgabe Bildnerische Erziehung, Werkerziehung (Technisches Werken, Textiles Werken), Bewegung und Sport sowie Musikerziehung von besonderer Bedeutung sind**
+§ 13. Bei der Beurteilung der Leistungen in Bildnerischer Erziehung, Bewegung und Sport, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken) ist § 11 Abs. 9 in folgenden Fällen nicht anzuwenden:
+- a) in den Hauptschulen und in den Neuen Mittelschulen unter besonderer Berücksichtigung der musischen Ausbildung in Musikerziehung,
+- b) in den Hauptschulen und in den Neuen Mittelschulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Bewegung und Sport,
 - c) im Wirtschaftskundlichen Realgymnasium in Werkerziehung (Technisches Werken, Textiles Werken),
 - d) im Oberstufenrealgymnasium mit Instrumentalmusik in Musikerziehung und Instrumentalunterricht,
 - e) im Oberstufenrealgymnasium mit Bildnerischem Gestalten und Werkerziehung in Bildnerischer Erziehung und Werkerziehung,
 - f) in Werkschulheimen in Werkerziehung (Technisches Werken, Textiles Werken),
-- g) in den allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Leibesübungen,
+- g) in den allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der sportlichen Ausbildung in Bewegung und Sport,
 - h) in den allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung in Bildnerischer Erziehung, Musikerziehung und Werkerziehung (Technisches Werken, Textiles Werken), soweit diese Unterrichtsgegenstände schwerpunktbildend sind,
-- i) in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik in Bildnerischer Erziehung, Leibeserziehung, Musikerziehung sowie Werkerziehung.
+- i) in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik in Bildnerischer Erziehung, Bewegung und Sport, Musikerziehung sowie Werkerziehung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12119641","since":"1974-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR40140159","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Beurteilungsstufen (Noten)**
 § 14. (1) Für die Beurteilung der Leistungen der Schüler bestehen folgende Beurteilungsstufen (Noten):
@@ -259,6 +260,7 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (4) Mit „Befriedigend“ sind Leistungen zu beurteilen, mit denen der Schüler die nach Maßgabe des Lehrplanes gestellten Anforderungen in der Erfassung und in der Anwendung des Lehrstoffes sowie in der Durchführung der Aufgaben in den wesentlichen Bereichen zur Gänze erfüllt; dabei werden Mängel in der Durchführung durch merkliche Ansätze zur Eigenständigkeit ausgeglichen.
 (5) Mit „Genügend“ sind Leistungen zu beurteilen, mit denen der Schüler die nach Maßgabe des Lehrplanes gestellten Anforderungen in der Erfassung und in der Anwendung des Lehrstoffes sowie in der Durchführung der Aufgaben in den wesentlichen Bereichen überwiegend erfüllt.
 (6) Mit „Nicht genügend“ sind Leistungen zu beurteilen, mit denen der Schüler nicht einmal alle Erfordernisse für die Beurteilung mit „Genügend“ (Abs. 5) erfüllt.
+(7) In der Volksschule, der Sonderschule und an der Neuen Mittelschule kann das Klassenforum oder das Schulforum beschließen, dass der Beurteilung der Leistungen durch Noten eine schriftliche Erläuterung hinzuzufügen ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12126774","since":"1998-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
@@ -379,7 +381,7 @@ Nicht zufriedenstellend.
 (11) Die Wiederholung einer Feststellungsprüfung ist nicht zulässig. Auf Antrag des Schülers ist dieser zu einer einmaligen Wiederholung der Nachtragsprüfung innerhalb von zwei Wochen zuzulassen; die Abs. 1 bis 9 finden Anwendung.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12126778","since":"1997-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 22","id":"NOR40140160","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Durchführung von Wiederholungsprüfungen**
 § 22. (1) Wiederholungsprüfungen bestehen nach Maßgabe des Lehrplanes
@@ -394,7 +396,7 @@ Nicht zufriedenstellend.
 (5) Die Wiederholungsprüfung besteht
 - a) in den allgemeinbildenden Pflichtschulen
   - aa) aus einer schriftlichen und einer mündlichen Teilprüfung in Deutsch, Lebender Fremdsprache und Mathematik,
-  - bb) aus einer praktischen Teilprüfung in Bildnerischer Erziehung, Geometrischem Zeichnen, Ernährung und Haushalt, Hauswirtschaft und Kinderpflege, Leibesübungen, Maschinschreiben, Schreiben sowie Werkerziehung (Technisches Werken, Textiles Werken),
+  - bb) aus einer praktischen Teilprüfung in Bildnerischer Erziehung, Geometrischem Zeichnen, Ernährung und Haushalt, Bewegung und Sport, Maschinschreiben, Schreiben sowie Werkerziehung (Technisches Werken, Textiles Werken),
   - cc) aus einer mündlichen und praktischen Teilprüfung in Musikerziehung und Technischem Zeichnen,
   - dd) aus einer mündlichen Teilprüfung in allen übrigen Unterrichtsgegenständen;
 - b) in den allgemeinbildenden höheren Schulen, den berufsbildenden Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik
