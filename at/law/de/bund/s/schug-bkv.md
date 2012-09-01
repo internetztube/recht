@@ -13,18 +13,18 @@ language_status: "official"
 # Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12126927","since":"1997-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR40136187","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. Dieses Bundesgesetz gilt für die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten Schulen für Berufstätige.
+§ 1. Dieses Bundesgesetz gilt für die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten in Semester gegliederten Sonderformen der in diesem Bundesgesetz geregelten Schularten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12126928","since":"1997-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR40136188","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Erfüllung der Aufgabe der österreichischen Schule**
-§ 2. Zur Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes regelt dieses Bundesgesetz die innere Ordnung der Schulen für Berufstätige als Grundlage für das Zusammenwirken von Lehrern und Studierenden als Schulgemeinschaft.
+§ 2. Zur Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes regelt dieses Bundesgesetz die innere Ordnung der vom Geltungsbereich (§ 1) umfassten Schulen (Sonderformen) als Grundlage für das Zusammenwirken von Lehrern und Studierenden als Schulgemeinschaft.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12126929","since":"1997-03-01"} -->
@@ -147,12 +147,12 @@ Eine Befreiung gemäß Z 1 ist nur zulässig, wenn die Bildungsziele einschließ
 (2) Sofern ein Förderunterricht vorgesehen ist, können sich Studierende nach Feststellung der Förderungsbedüftigkeit durch den das betreffende Modul unterrichtenden Lehrer zur Teilnahme am Förderunterricht anmelden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40119687","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40136191","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Schulveranstaltungen**
 § 15. (1) Schulveranstaltungen dienen der Ergänzung des lehrplanmäßigen Unterrichtes durch unmittelbaren und anschaulichen Kontakt zum beruflichen, wirtschaftlichen, gesellschaftlichen und kulturellen Leben, durch die Förderung der musischen Anlagen der Studierenden und durch die körperliche Ertüchtigung.
 (2) Für die Durchführung von Schulveranstaltungen stehen fünf Tage pro Halbjahr, am Realgymnasium für Berufstätige an der Theresianischen Militärakademie jedoch zehn Tage pro Halbjahr zur Verfügung, welche nach der Anzahl der Halbjahre zusammengefasst und während der gesamten Ausbildung beliebig konsumiert werden können.
-(3) Die näheren Festlegungen (Art, Dauer, Durchführungsbestimmungen, Entscheidungskompetenzen) werden durch den Schulgemeinschaftsausschuß getroffen. Hiebei ist auf die Gewährleistung der Sicherheit der Studierenden und auf die Berufstätigkeit der Studierenden Bedacht zu nehmen.
+(3) Die näheren Festlegungen (Art, Dauer, Durchführungsbestimmungen, Entscheidungskompetenzen) werden durch den Schulgemeinschaftsausschuß getroffen. Hiebei ist auf die Gewährleistung der Sicherheit der Studierenden und auf eine allfällige Berufstätigkeit der Studierenden Bedacht zu nehmen.
 (4) An Schulveranstaltungen können auch andere geeignete Begleitpersonen, die nicht in einem Dienstverhältnis zum Bund stehen, teilnehmen.
 (5) Schulveranstaltungen dürfen nicht durchgeführt werden, wenn
 - 1. sie nicht der Ergänzung des lehrplanmäßigen Unterrichtes dienen,
@@ -184,12 +184,12 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Abs. 3 findet auf Privatschulen mit der Maßgabe Anwendung, daß das Ansuchen vom Privatschulerhalter zu stellen ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40119690","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40136192","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **5. ABSCHNITT**
 **Unterrichtsarbeit und Studierendenbeurteilung**
 **Unterrichts- und Bildungsarbeit**
-§ 18. (1) Der Lehrer hat in eigenständiger und verantwortlicher Unterrichts- und Bildungsarbeit die Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) zu erfüllen. Er hat den Unterricht erwachsenengerecht und der Berufstätigkeit der Studierenden entsprechend zu gestalten.
+§ 18. (1) Der Lehrer hat in eigenständiger und verantwortlicher Unterrichts- und Bildungsarbeit die Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) zu erfüllen. Er hat den Unterricht dem Alter und einer allfälligen Berufstätigkeit der Studierenden entsprechend zu gestalten.
 (2) Im Sinne des Abs. 1 sowie in Entsprechung mit dem Lehrplan hat er insbesondere
 - 1. den Lehrstoff des Unterrichtsgegenstandes dem Stand der Wissenschaft und Technik entsprechend zu vermitteln,
 - 2. eine gemeinsame Bildungswirkung aller Unterrichtsgegenstände anzustreben,
@@ -291,14 +291,12 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (3) § 24 Abs. 2 Z 1 bis 3 und 9 sowie Abs. 4 finden Anwendung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40119697","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 26","id":"NOR40136193","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **6. ABSCHNITT**
 **Aufsteigen, Erfolgreicher Abschluss, Wiederholen, Anrechnungen**
 **Aufsteigen**
-§ 26. (1) Ein Studierender ist zum Aufsteigen in das nächste Semester berechtigt. Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie ist ein Studierender nicht zum Aufsteigen berechtigt, wenn er
-- 1. über Pflichtgegenstände, in denen er im unmittelbar vorangegangenen Semester nicht oder mit „Nicht genügend“ beurteilt worden ist, keinen positiven Abschluss eines Kolloquiums nachweisen kann und
-- 2. an allgemein bildenden höheren Schulen für Berufstätige außerdem in mehr als drei Pflichtgegenständen nicht oder mit „Nicht genügend“ beurteilt wurde.
+§ 26. (1) Ein Studierender ist zum Aufsteigen in das nächste Semester berechtigt. Am Realgymnasium für Berufstätige an der Theresianischen Militärakademie ist ein Studierender nicht zum Aufsteigen berechtigt, wenn er über Pflichtgegenstände, in denen er im unmittelbar vorangegangenen Semester nicht oder mit „Nicht genügend“ beurteilt worden ist, keinen positiven Abschluss eines Kolloquiums nachweisen kann oder in mehr als drei Pflichtgegenständen nicht oder mit „Nicht genügend“ beurteilt wurde.
 (2) Über die Nichtberechtigung zum Aufsteigen hat der Schulleiter schriftlich zu entscheiden.
 
 ## § 27
@@ -463,15 +461,22 @@ Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leist
 (2) Personen, die eine Reifeprüfung, eine Reife- und Diplomprüfung oder eine Reife- und Befähigungsprüfung einer höheren Schule bereits erfolgreich abgelegt haben, sind auf ihr Ansuchen vom Schulleiter einer in Betracht kommenden höheren Schule zur Ablegung von Zusatzprüfungen zur Reifeprüfung zuzulassen. Eine solche Zusatzprüfung kann auch außerhalb der Termine für die abschließende Prüfung der betreffenden Schule stattfinden.
 (3) Die §§ 34 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40136199","since":"2012-09-01"} -->
+
+**Schulversuche zur teilzentralen standardisierten Reifeprüfung**
+§ 41a. An von diesem Bundesgesetz umfassten mittleren und höheren Schulen (einschließlich deren Sonderformen), welche mit einer abschließenden Prüfung beendet werden, sind ab dem Schuljahr 2012/13 unter sinngemäßer Anwendung des Abschnittes 8 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in der Fassung der Bundesgesetze BGBl. I Nr. 52/2010 und BGBl. I Nr. 9/2012, neue Formen der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung und der Abschlussprüfung zu erproben. Auf solche Schulversuche findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
+
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40119708","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
+<!-- {"label":"§ 42","id":"NOR40136196","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Externistenprüfungen**
-§ 42. (1) Sofern vergleichbare Lehrpläne entsprechender Tagesformen nicht bestehen, können Externistenprüfungen abgelegt werden
+§ 42. (1) Externistenprüfungen können abgelegt werden
 - 1. über den Lehrstoff einzelner oder aller Module von Unterrichtsgegenständen,
 - 2. über einzelne Semester,
-- 3. über eine Ausbildung, sofern nicht Z 3 in Betracht kommt, oder
+- 3. über eine Ausbildung, sofern nicht Z 4 in Betracht kommt, oder
 - 4. als Prüfungen, die einer abschließenden Prüfung entsprechen.
+An Schulen und an Sonderformen für Berufstätige können Externistenprüfungen nur dann abgelegt werden, wenn vergleichbare Lehrpläne entsprechender Tagesformen nicht bestehen.
 (2) Externistenprüfungen gemäß Abs. 1 Z 1 umfassen den gesamten Lehrstoff des bzw. der Module des betreffenden Unterrichtsgegenstandes.
 (3) Externistenprüfungen gemäß Abs. 1 Z 2 umfassen den gesamten Lehrstoff aller Module über Pflichtgegenstände der jeweiligen Ausbildung im betreffenden Semester.
 (4) Externistenprüfungen gemäß Abs. 1 Z 3 umfassen den Lehrstoff aller Module über Pflichtgegenstände der betreffenden Ausbildung.
@@ -500,10 +505,10 @@ abzulegen.
 (4) Der Vertrag über die Aufnahme in die Privatschule (§ 7 Abs. 3) kann von den Abs. 1 bis 3 abweichende oder zusätzliche Bestimmungen enthalten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12126970","since":"1997-03-01"} -->
+<!-- {"label":"§ 44","id":"NOR40136197","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Hausordnung**
-§ 44. (1) Der Schulgemeinschaftsausschuß kann, soweit es die besonderen Verhältnisse erfordern, durch eine Hausordnung nähere Festlegungen über das Verhalten und die Gewährleistung der Sicherheit der Studierenden sowie zur Ermöglichung eines ordnungsgemäßen Schulbetriebes treffen. Bei der Gestaltung der Hausordnung ist auf das Alter und die Berufstätigkeit der Studierenden sowie auf die der betreffenden Schule obliegenden Aufgaben Bedacht zu nehmen.
+§ 44. (1) Der Schulgemeinschaftsausschuß kann, soweit es die besonderen Verhältnisse erfordern, durch eine Hausordnung nähere Festlegungen über das Verhalten und die Gewährleistung der Sicherheit der Studierenden sowie zur Ermöglichung eines ordnungsgemäßen Schulbetriebes treffen. Bei der Gestaltung der Hausordnung ist auf das Alter und eine allfällige Berufstätigkeit der Studierenden sowie auf die der betreffenden Schule obliegenden Aufgaben Bedacht zu nehmen.
 (2) Die Hausordnung ist durch Anschlag in der Schule kundzumachen.
 
 ## § 45
