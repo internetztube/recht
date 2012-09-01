@@ -834,7 +834,7 @@ Eine Beschwerde nach Z 2 ist nur zulässig, wenn das Wissen des Betroffenen um d
 (7) (Verfassungsbestimmung) Eine Einschränkung der Befugnisse, Rechte und Pflichten des Rechtsschutzbeauftragten kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40010980","since":"2002-01-01"} -->
+<!-- {"label":"§ 58","id":"NOR40138789","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **5. Teil**
 **Straf- und Schlussbestimmungen**
@@ -848,7 +848,7 @@ Eine Beschwerde nach Z 2 ist nur zulässig, wenn das Wissen des Betroffenen um d
 - 6. der Mitteilungspflicht nach § 45 Abs. 2 nicht oder nicht rechtzeitig nachkommt,
 begeht eine Verwaltungsübertretung. Diese Person ist zu bestrafen im Fall der Z 1 mit Geldstrafe bis zu 210 €, in den Fällen der Z 2, 3 und 6 mit Geldstrafe bis zu 2 180 € und in den Fällen der Z 4 und 5 mit Geldstrafe bis zu 7 260 €. In den Fällen der Z 4 und 5 ist auch die Verhängung einer Freiheitsstrafe bis zu sechs Wochen zulässig. Überwiegen bei diesen Delikten erschwerende Umstände, so dürfen Geld- und Freiheitsstrafen auch nebeneinander verhängt werden.
 (2) Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach Abs. 1 einen gerichtlich strafbaren Tatbestand darstellt.
-(3) Die Zuständigkeit zur Durchführung der Verwaltungsstrafverfahren obliegt in erster Instanz den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeibehörde jedoch dieser Behörde.
+(3) Die Zuständigkeit zur Durchführung der Verwaltungsstrafverfahren obliegt in erster Instanz den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, jedoch der Landespolizeidirektion.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40010981","since":"2001-07-01"} -->
