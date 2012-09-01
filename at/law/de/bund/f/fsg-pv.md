@@ -153,26 +153,26 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
 (14) Der Fahrprüfer hat dem Kandidaten im Fall der bestandenen Fahrprüfung ein Kostenblatt gemäß Anlage 3 auszuhändigen, wobei der Zahlschein auch im oberen Drittel des Kostenblattes enthalten sein kann. Der Kandidat ist darüber in Kenntnis zu setzen, dass die auf dem Kostenblatt ausgewiesenen Gebühren unter Angabe der Antragsnummer zu entrichten sind. Mit der Inanspruchnahme der jeweiligen behördlichen Leistung wird die Gebühr fällig, sie ist jedoch erst nach erfolgreichem Absolvieren der praktischen Fahrprüfung für diese oder eine andere Klasse zu entrichten. Wurden mehrere Lenkberechtigungsklassen beantragt, aber nicht alle bestanden (Abs. 11 dritter Satz), so werden die Gebühren bis zum Erwerb aller beantragter Lenkberechtigungsklassen, höchstens aber 18 Monate gestundet, wenn der Kandidat keine sofortige Ausstellung eines Führerscheines wünscht. Spätestens 18 Monate nach der letzten Fahrprüfung sind alle noch nicht beglichenen Gebühren mit Bescheid vorzuschreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40110607","since":"2009-09-25","amended_by":"BGBl. II Nr. 307/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40140895","since":"2012-09-01","amended_by":"BGBl. II Nr. 244/2012"} -->
 
 **Prüfungsfahrzeuge**
 § 7. (1) Legt der Bewerber um eine Lenkberechtigung die praktische Fahrprüfung auf einem Kraftfahrzeug mit automatischer Kraftübertragung ab, so ist die Lenkberechtigung auf das Lenken solcher Fahrzeuge einzuschränken. Dies gilt nicht für Bewerber um eine Lenkberechtigung für die Klassen C und D, sofern die praktische Fahrprüfung für die Klasse B von diesen Personen auf einem Kraftfahrzeug mit einem mechanisch schaltbaren Getriebe abgelegt wurde. Unter einem Kraftfahrzeug mit automatischer Kraftübertragung ist ein Kraftfahrzeug zu verstehen, das kein Kupplungspedal (bzw. keinen Schalthebel bei Fahrzeugen der Klasse A oder A1) besitzt.
 (2) Fahrzeuge, auf denen die Fahrprüfung abgelegt wird, müssen den nachstehenden Mindesterfordernissen genügen:
-1. Klasse A:
-1.1. Vorstufe A: Krafträder ohne Beiwagen mit
-- a) einem Hubraum von mehr als 120 ccm,
-- b) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
-- c) einer Bauartgeschwindigkeit von mindestens 100 km/h und
-- d) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
-1.2. direkter Zugang: Krafträder ohne Beiwagen mit
-- a) einer Motorleistung von mindestens 35 kW,
-- b) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
-- c) einem Hubraum von mindestens 485 ccm;
-1.3. bei Motorrädern mit Beiwagen muss der Beiwagen mit Vorrichtungen ausgerüstet sein, mit denen der im Beiwagen Sitzende die auf das Hinterrad wirkende Bremse betätigen kann;
-2. Klasse B: vierrädrige Fahrzeuge der Klasse B, mit einer Bauartgeschwindigkeit von mindestens 100 km/h und mindestens einer Zugangstüre in der Sitzreihe, in der der Fahrprüfer Platz nimmt;
-2.1. Klasse B+E: Fahrzeugkombinationen, bestehend aus
-- a) einem Prüfungsfahrzeug der Klasse B gemäß Z 2 und
-- b) einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1 000 kg, wobei die Gesamtmasse jedoch mindestens 800 kg betragen muss. Der Anhänger hat aus einem geschlossenen Körper zu bestehen, mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist und darf überdies nicht vom Berechtigungsumfang des jeweiligen Prüfungsfahrzeuges der Klasse B umfasst sein;
+- 1. Klasse A:
+- 1.1. Vorstufe A: Krafträder ohne Beiwagen mit
+  - a) einem Hubraum von mehr als 120 ccm,
+  - b) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
+  - c) einer Bauartgeschwindigkeit von mindestens 100 km/h und
+  - d) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
+- 1.2. direkter Zugang: Krafträder ohne Beiwagen mit
+  - a) einer Motorleistung von mindestens 35 kW,
+  - b) (Anm.: aufgehoben durch BGBl. II Nr. 46/2008)
+  - c) einem Hubraum von mindestens 485 ccm;
+- 1.3. bei Motorrädern mit Beiwagen muss der Beiwagen mit Vorrichtungen ausgerüstet sein, mit denen der im Beiwagen Sitzende die auf das Hinterrad wirkende Bremse betätigen kann;
+- 2. Klasse B: vierrädrige Fahrzeuge der Klasse B, mit einer Bauartgeschwindigkeit von mindestens 100 km/h und mindestens einer Zugangstüre in der Sitzreihe, in der der Fahrprüfer Platz nimmt;
+- 2.1. Klasse B+E: Fahrzeugkombinationen, bestehend aus
+  - a) einem Prüfungsfahrzeug der Klasse B gemäß Z 2 und
+  - b) einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1 000 kg, wobei die Gesamtmasse jedoch mindestens 800 kg betragen muss. Der Anhänger hat aus einem geschlossenen Körper zu bestehen, mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist und darf überdies nicht vom Berechtigungsumfang des jeweiligen Prüfungsfahrzeuges der Klasse B umfasst sein;
 - 3. Klasse C: Fahrzeuge der Klasse C mit
   - a) einer höchsten zulässigen Gesamtmasse von mindestens 12 000 kg,
   - b) einer Gesamtmasse von mindestens 10 000 kg,
@@ -184,37 +184,37 @@ Die praktische Fahrprüfung hat in der in Z 1 bis 4 genannten Reihenfolge abzula
   - h) mindestens zwei Plätzen für zu befördernde Personen,
   - i) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist und
   - j) einer Bauartgeschwindigkeit von mindestens 80 km/h;
-3.1. Klasse C+E: entweder Sattelkraftfahrzeuge oder Kombinationen aus einem Prüfungsfahrzeug der Klasse C gemäß Z 3 und einem Anhänger mit einer Länge von mindestens 7,5 m, die
-- a) eine höchste zulässige Gesamtmasse von mindestens 20 000 kg und eine Gesamtmasse von mindestens 15 000 kg haben,
-- b) eine Gesamtlänge von mindestens 14 m aufweisen,
-- c) eine Breite von mindestens 2,4 m aufweisen,
-- d) eine Bauartgeschwindigkeit von mindestens 80 km/h aufweisen,
-- e) mit einem mehrstufigen Gruppengetriebe mit mindestens 8 Vorwärtsgängen,
-- f) einem Antiblockiersystem,
-- g) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff ausgestattet sind und
-- h) einen Frachtraum aufweisen, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
-3.2. Unterklasse C1: Fahrzeuge der Unterklasse C1 mit
-- a) einer höchsten zulässigen Gesamtmasse von mindestens 4 000 kg,
-- b) einer Länge von mindestens 5 m,
-- c) einer Bauartgeschwindigkeit von mindestens 80 km/h,
-- d) einem Antiblockiersystem,
-- e) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff und
-- f) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
-3.3. Unterklasse C1+E: Kombinationen aus einem Prüfungsfahrzeug der Unterklasse C1 gemäß Z 3.2. und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von 800 kg und
-- a) einer Gesamtlänge von mindestens 8 m,
-- b) einer Bauartgeschwindigkeit von mindestens 80 km/h und
-- c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
+- 3.1. Klasse C+E: entweder Sattelkraftfahrzeuge oder Kombinationen aus einem Prüfungsfahrzeug der Klasse C gemäß Z 3 und einem Anhänger mit einer Länge von mindestens 7,5 m, die
+  - a) eine höchste zulässige Gesamtmasse von mindestens 20 000 kg und eine Gesamtmasse von mindestens 15 000 kg haben,
+  - b) eine Gesamtlänge von mindestens 14 m aufweisen,
+  - c) eine Breite von mindestens 2,4 m aufweisen,
+  - d) eine Bauartgeschwindigkeit von mindestens 80 km/h aufweisen,
+  - e) mit einem mehrstufigen Gruppengetriebe mit mindestens 8 Vorwärtsgängen,
+  - f) einem Antiblockiersystem,
+  - g) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff ausgestattet sind und
+  - h) einen Frachtraum aufweisen, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
+- 3.2. Unterklasse C1: Fahrzeuge der Unterklasse C1 mit
+  - a) einer höchsten zulässigen Gesamtmasse von mindestens 4 000 kg,
+  - b) einer Länge von mindestens 5 m,
+  - c) einer Bauartgeschwindigkeit von mindestens 80 km/h,
+  - d) einem Antiblockiersystem,
+  - e) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff und
+  - f) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
+- 3.3. Unterklasse C1+E: Kombinationen aus einem Prüfungsfahrzeug der Unterklasse C1 gemäß Z 3.2. und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von 800 kg und
+  - a) einer Gesamtlänge von mindestens 8 m,
+  - b) einer Bauartgeschwindigkeit von mindestens 80 km/h und
+  - c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens so breit und so hoch wie die Führerkabine ist und mit dem sichergestellt ist, dass die Sicht nach hinten nur über die Außenspiegel des Zugfahrzeuges möglich ist;
 - 4. Klasse D: Fahrzeuge der Klasse D mit
   - a) einer Länge von mindestens 10 m,
   - b) einer Breite von mindestens 2,4 m,
   - c) einem Antiblockiersystem,
   - d) einem Kontrollgerät entsprechend der Verordnung (EWG) Nr. 3821/85 des Rates vom 20. Dezember 1985 über das Kontrollgerät im Straßenverkehr, ABl. Nr. L 370 vom 31. Dezember 1985, S. 1 ff und
   - e) einer Bauartgeschwindigkeit von mindestens 80 km/h;
-4.1. Klasse D+E: Kombinationen aus einem Prüfungsfahrzeug der Klasse D gemäß Z 4 und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von 800 kg und
-- a) einer Breite von mindestens 2,4 m,
-- b) einer Bauartgeschwindigkeit von mindestens 80 km/h und
-- c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens 2 m breit und 2 m hoch ist.
-(3) Praktische Prüfungen für die Klasse F sind sowohl auf Zugmaschinen allein als auch mit Anhänger abzunehmen, dessen Gesamtmasse mindestens 1000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist; die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein.
+- 4.1. Klasse D+E: Kombinationen aus einem Prüfungsfahrzeug der Klasse D gemäß Z 4 und einem Anhänger mit einer höchsten zulässigen Gesamtmasse von mindestens 1250 kg, einer Gesamtmasse von 800 kg und
+  - a) einer Breite von mindestens 2,4 m,
+  - b) einer Bauartgeschwindigkeit von mindestens 80 km/h und
+  - c) einem Frachtraum, der aus einem geschlossenen Körper besteht, der mindestens 2 m breit und 2 m hoch ist.
+(3) Praktische Fahrprüfungen für die Klasse F sind sowohl auf Zugmaschinen allein als auch mit einem zum Verkehr zugelassenem Anhänger abzunehmen, dessen Gesamtmasse mindestens 1000 kg beträgt und der eine Bremsanlage gemäß § 6 Abs. 10 erster Satz KFG 1967 aufweist. Die Zugmaschinen müssen nicht mit Rückfahrscheinwerfern ausgerüstet sein. Falls der Fahrprüfer nicht am Prüfungsfahrzeug mitfährt, ist eine Funkverbindung zwischen Kandidat und Fahrprüfer zu verwenden.
 (4) Bei Fahrprüfungen für die Klasse A gemäß Abs. 2 Z 1 muss eine Funkverbindung verwendet werden, mit der der Fahrprüfer während der Prüfungsfahrt dem Kandidaten die jeweils zu fahrende Strecke mitteilt.
 
 ## § 8
