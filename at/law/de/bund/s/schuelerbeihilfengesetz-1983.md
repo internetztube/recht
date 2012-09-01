@@ -50,7 +50,7 @@ Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowi
 - 4. Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955.
 
 ## Art. 2 § 1b
-<!-- {"label":"Art. 2 § 1b","id":"NOR40119276","since":"2010-09-01","amended_by":"BGBl. I Nr. 46/2010"} -->
+<!-- {"label":"Art. 2 § 1b","id":"NOR40136204","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Begriffsbestimmungen**
 § 1b. (1) Als Polytechnische Schulen, mittlere Schulen und höhere Schulen im Sinne dieses Bundesgesetzes gelten
@@ -64,9 +64,9 @@ jeweils unter der Voraussetzung, dass sie entweder in einem Unterrichtsjahr mind
 - 1. erstmals um das Öffentlichkeitsrecht angesucht wurde oder
 - 2. im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen und nicht gemäß § 16 Abs. 1 des Privatschulgesetzes entzogen worden ist sowie für das laufende Schuljahr um die Verleihung des Öffentlichkeitsrechtes angesucht wurde,
 ist sie bei der Anwendung dieses Bundesgesetzes so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
-(3) Sofern in diesem Bundesgesetz von Schülern die Rede ist, sind darunter auch Studierende an Schulen für Berufstätige zu verstehen.
-(3a) An in Semester gegliederten Schulen (Schularten, Schulformen), ausgenommen an Schulen für Berufstätige mit modularer Unterrichtsorganisation, entspricht ein Semester einer Schulstufe im Sinne dieses Bundesgesetzes.
-(3b) An Schulen für Berufstätige mit modularer Unterrichtsorganisation entsprechen Module über Pflichtgegenstände und verbindliche Übungen in einem Gesamtausmaß, wie es der durchschnittlichen Gesamtwochenstundenzahl von Pflichtgegenständen und verbindlichen Übungen eines Semesters der Ausbildung entspricht, einer Schulstufe im Sinne dieses Bundesgesetzes. Jede innerhalb der Gesamtwochenstundenzahl der Ausbildung erfolgte tatsächliche Über- oder Unterschreitung der durchschnittlichen Gesamtwochenstundenzahl in einem Halbjahr bildet die Grundlage für das prozentuelle Ausmaß der Gewährung der Beihilfe.
+(3) Sofern in diesem Bundesgesetz von Schülern die Rede ist, sind darunter auch Studierende an in Semester gegliederten Sonderformen zu verstehen.
+(3a) An in Semester gegliederten Schulen (Schularten, Schulformen) entspricht ein Semester einer Schulstufe im Sinne dieses Bundesgesetzes.
+(3b) An in Semester gegliederten Sonderformen mit modularer Unterrichtsorganisation entsprechen Module über Pflichtgegenstände und verbindliche Übungen in einem Gesamtausmaß, wie es der durchschnittlichen Gesamtwochenstundenzahl von Pflichtgegenständen und verbindlichen Übungen eines Semesters der Ausbildung entspricht, einer Schulstufe im Sinne dieses Bundesgesetzes. Jede innerhalb der Gesamtwochenstundenzahl der Ausbildung erfolgte tatsächliche Über- oder Unterschreitung der durchschnittlichen Gesamtwochenstundenzahl in einem Halbjahr bildet die Grundlage für das prozentuelle Ausmaß der Gewährung der Beihilfe.
 (4) Schüler, die nur wegen mangelnder Kenntnis der Unterrichtssprache (§ 3 Abs. 1 lit. b des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, oder gleichartige Bestimmung) oder wegen Zulassung zur Ablegung einer Einstufungsprüfung (§ 3 Abs. 6 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§ 29 Abs. 5 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) als außerordentliche Schüler aufgenommen wurden, sind ordentlichen Schülern gleichgestellt. Ferner sind jene außerordentlichen Schüler ordentlichen Schülern gleichgestellt, die alle Pflichtgegenstände besuchen, ausgenommen jene, deren Besuch in Folge einer Behinderung ausgeschlossen ist, sofern die besuchten Pflichtgegenstände beurteilt werden und das Ausmaß dieser Pflichtgegenstände die in Abs. 1 angeführte Mindestzahl an Wochen- bzw. Unterrichtsstunden erreicht.
 
 ## Art. 2 § 2
@@ -140,14 +140,14 @@ des Schülers, seiner Eltern und seines Ehegatten.
 - 3. bei Einkünften aus selbständiger Arbeit oder Gewerbebetrieb 10 Prozent dieser Einkünfte.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40119277","since":"2010-09-01","amended_by":"BGBl. I Nr. 46/2010"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40136205","since":"2012-09-01"} -->
 
 **Günstiger Schulerfolg**
 § 8. (1) Der günstige Schulerfolg ist gegeben:
 - 1. für die Schulbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 2,9 hat,
 - 2. für die Heimbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 3,1 hat.
-(2) Beim Besuch einer Schule für Berufstätige ist der günstige Schulerfolg für das erste Semester gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs. 1 entspricht.
-(3) Abweichend von Abs. 1 erfolgt an Schulen für Berufstätige mit modularer Unterrichtsorganisation der Nachweis des günstigen Schulerfolges durch Zeugnisse über Module und bezieht sich der Notendurchschnitt auf die Module über Pflichtgegenstände.
+(2) Beim Besuch von in Semester gegliederten Sonderformen ist der günstige Schulerfolg für das erste Semester gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs. 1 entspricht.
+(3) Abweichend von Abs. 1 erfolgt an in Semester gegliederten Sonderformen mit modularer Unterrichtsorganisation der Nachweis des günstigen Schulerfolges durch Zeugnisse über Module und bezieht sich der Notendurchschnitt auf die Module über Pflichtgegenstände.
 (4) An den Schulen für den medizinisch-technischen Fachdienst ist der Nachweis des günstigen Schulerfolges zu erbringen:
 - 1. im ersten Jahr der Ausbildung durch Vorlage eines Jahreszeugnisses über die neunte Schulstufe, das den Bestimmungen des Abs. 1 entspricht;
 - 2. im zweiten bzw. dritten Jahr der Ausbildung durch Vorlage einer Bestätigung der Schulleitung über die jeweils im vorangegangenen Jahr der Ausbildung abgelegten Einzelprüfungen, deren Notendurchschnitt
@@ -167,10 +167,10 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 (5) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Schulbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Reife- und Diplom-, Diplom- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40119278","since":"2010-07-16","amended_by":"BGBl. I Nr. 46/2010"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40136206","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Besondere Schulbeihilfe für Schüler höherer Schulen für Berufstätige im Prüfungsstadium**
-§ 10. (1) Besondere Schulbeihilfe gebührt Studierenden an höheren Schulen für Berufstätige, die sich zum Zweck der Vorbereitung auf die abschließende Prüfung gegen Entfall der Bezüge beurlauben lassen oder jede Berufstätigkeit nachweislich einstellen, sofern sie sich durch eine zumindest einjährige Berufstätigkeit selbst erhalten haben.
+§ 10. (1) Besondere Schulbeihilfe gebührt Studierenden an höheren Schulen (einschließlich deren Sonderformen) für Berufstätige, die sich zum Zweck der Vorbereitung auf die abschließende Prüfung gegen Entfall der Bezüge beurlauben lassen oder jede Berufstätigkeit nachweislich einstellen, sofern sie sich durch eine zumindest einjährige Berufstätigkeit selbst erhalten haben.
 (1a) Die besondere Schulbeihilfe beträgt 715 € monatlich. Sie erhöht sich bei verheirateten oder in eingetragener Partnerschaft lebenden Schülern, wenn der Ehepartner oder eingetragene Partner keine Einkünfte im Sinne dieses Bundesgesetzes bezieht, um 335 €, ferner für jedes Kind, für das der Schüler auf Grund einer gesetzlichen Verpflichtung Unterhalt leistet, um 127 €.
 (1b) Die besondere Schulbeihilfe gebührt für sechs Monate, während derer keine Berufstätigkeit ausgeübt wird.
 (2) Die Berechnung der besonderen Schulbeihilfe nach Wochen ist zulässig, wobei 4,3 Wochen als Monat zählen.
@@ -202,14 +202,14 @@ An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines El
 (2) § 11 Abs. 6 findet Anwendung.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40119279","since":"2010-07-16","amended_by":"BGBl. I Nr. 46/2010"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40136207","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Erhöhung und Verminderung der Grundbeträge für die Schulbeihilfe und die Heimbeihilfe**
 § 12. (1) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen oder vermindern sich nach Maßgabe der Abs. 2 bis 8; steht nur die Schulbeihilfe oder nur die Heimbeihilfe zu, erhöht bzw. vermindert sich der jeweilige Grundbetrag nur um die Hälfte der sich aus den Abs. 2 bis 8 ergebenden Beträge.
 (2) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich um insgesamt 1 172 €, wenn
 - 1. die leiblichen Eltern (Wahleltern) des Schülers verstorben sind oder
 - 2. der Schüler eine unter § 9 Abs. 1 bzw. unter § 11 Abs. 1 fallende Schule besucht und sich vor der ersten Zuerkennung einer Schul- oder Heimbeihilfe durch eigene Einkünfte im Sinne dieses Bundesgesetzes vier Jahre zur Gänze selbst erhalten hat, oder
-- 3. der Studierende eine Schule für Berufstätige besucht und sich durch eigene Einkünfte im Sinne dieses Bundesgesetzes zur Gänze selbst erhält oder einen Präsenz-, Ausbildungs- oder Zivildienst leistet oder
+- 3. der Studierende eine in Semester gegliederte Sonderform besucht und sich durch eigene Einkünfte im Sinne dieses Bundesgesetzes zur Gänze selbst erhält oder einen Präsenz-, Ausbildungs- oder Zivildienst leistet oder
 - 4. der Schüler verheiratet ist oder in eingetragener Partnerschaft lebt und weder mit einem leiblichen Elternteil (Wahlelternteil) noch mit einem leiblichen Elternteil (Wahlelternteil) seines Ehepartners oder eingetragenen Partners im gemeinsamen Haushalt lebt.
 Zeiten eines Präsenz-, Ausbildungs- oder Zivildienstes sind für die Dauer des Selbsterhaltes gemäß Z 2 und 3 jedenfalls zu berücksichtigen.
 (3) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um insgesamt 1 298 €, sofern es sich beim Schüler um ein erheblich behindertes Kind im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, handelt.
@@ -280,10 +280,10 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung gilt für die in § 13 angeführten Behörden sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40019357","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40136208","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Besondere Verfahrensvorschriften**
-§ 16. (1) Die Beihilfen gemäß §§ 9 und 11 sind jeweils für ein Schuljahr, an Schulen für Berufstätige für ein Halbjahr, zu gewähren. Bei den Schulen für den medizinisch-technischen Fachdienst gilt ein Jahr der Ausbildung als Schuljahr.
+§ 16. (1) Die Beihilfen gemäß §§ 9 und 11 sind jeweils für ein Schuljahr, an in Semester gegliederten Sonderformen für ein Halbjahr, zu gewähren. Bei den Schulen für den medizinisch-technischen Fachdienst gilt ein Jahr der Ausbildung als Schuljahr.
 (2) Die Anwendung des § 57 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 ist auch ohne Vorliegen der dort angeführten Voraussetzungen auf Verfahren auf Grund dieses Bundesgesetzes zulässig.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 75/2001)
 (4) Berufungen gegen Bescheide, in denen das Erlöschen und das Sinken des Anspruches auf Beihilfe bei geänderter Bedürftigkeit festgestellt wird, haben keine aufschiebende Wirkung.
@@ -298,12 +298,12 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 (2) Im Falle eines Anspruches auf Erhöhung der Beihilfe gebührt je ein zehntel der erhöhten Beihilfe für jeden auf den Eintritt des maßgeblichen Ereignisses folgenden Monat, wobei Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen sind. Für den betreffenden Zeitraum bereits gewährte Beihilfen gleicher Art sind anzurechnen.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40087597","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40136209","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Auszahlung und Ausmaß der Beihilfen**
-§ 18. (1) Die Beihilfen sind in der für das Schuljahr gebührenden Höhe (an Schulen für Berufstätige für ein Halbjahr im halben Ausmaß der für ein Schuljahr gebührenden Höhe) unverzüglich nach ihrer Zuerkennung zu überweisen.
-(2) Die Beihilfen gemäß §§ 9, 11 und 11a gebühren bei Ableben des Schülers, Abbruch des einen Beihilfenanspruchs begründenden Schulbesuches sowie bei Wegfall der Voraussetzung des § 1a nur bis zum Ablauf jenes Monats, in dem eines der erwähnten Ereignisse eintritt. In gleicher Weise erlischt der Anspruch auf Heimbeihilfe (einschließlich der Fahrtkostenbeihilfe) bei Wegfall der Voraussetzungen des § 11 Abs. 1. In den angeführten Fällen gebührt für jeden Monat ein Zehntel der für das Schuljahr bzw. an Schulen für Berufstätige für jeden Monat ein Fünftel der für das Halbjahr zugestandenen Beihilfe gemäß §§ 9, 11 und 11a.
-(3) Die Beihilfen gemäß §§ 9, 11 und 11a gebühren im vollen Ausmaß bzw. gemäß Abs. 2 in dem dort genannten Ausmaß, sofern der Antrag bis zum Ende des auf den Beginn des Unterrichtsjahres folgenden Dezember bzw. an Schulen für Berufstätige bis zum Ende des auf den Beginn des Halbjahres folgenden Dezember oder Mai eingebracht wird. In den anderen Fällen entfällt der anteilsmäßige Anspruch für die vor der Einbringung des Antrages liegenden Monate.
+§ 18. (1) Die Beihilfen sind in der für das Schuljahr gebührenden Höhe (an in Semester gegliederten Sonderformen für ein Halbjahr im halben Ausmaß der für ein Schuljahr gebührenden Höhe) unverzüglich nach ihrer Zuerkennung zu überweisen.
+(2) Die Beihilfen gemäß §§ 9, 11 und 11a gebühren bei Ableben des Schülers, Abbruch des einen Beihilfenanspruchs begründenden Schulbesuches sowie bei Wegfall der Voraussetzung des § 1a nur bis zum Ablauf jenes Monats, in dem eines der erwähnten Ereignisse eintritt. In gleicher Weise erlischt der Anspruch auf Heimbeihilfe (einschließlich der Fahrtkostenbeihilfe) bei Wegfall der Voraussetzungen des § 11 Abs. 1. In den angeführten Fällen gebührt für jeden Monat ein Zehntel der für das Schuljahr bzw. an in Semester gegliederten Sonderformen für jeden Monat ein Fünftel der für das Halbjahr zugestandenen Beihilfe gemäß §§ 9, 11 und 11a.
+(3) Die Beihilfen gemäß §§ 9, 11 und 11a gebühren im vollen Ausmaß bzw. gemäß Abs. 2 in dem dort genannten Ausmaß, sofern der Antrag bis zum Ende des auf den Beginn des Unterrichtsjahres folgenden Dezember bzw. an in Semester gegliederten Sonderformen bis zum Ende des auf den Beginn des Halbjahres folgenden Dezember oder Mai eingebracht wird. In den anderen Fällen entfällt der anteilsmäßige Anspruch für die vor der Einbringung des Antrages liegenden Monate.
 (4) Die besondere Schulbeihilfe gemäß § 10 ist möglichst in dem Monat auszuzahlen, ab dem sie gebührt.
 (5) Die einem minderjährigen Schüler gebührenden Beihilfen sind dem Erziehungsberechtigten auszuzahlen, zu dessen Haushalt der Schüler gehört; mit der schriftlichen Zustimmung dieses Erziehungsberechtigten sind sie dem Schüler selbst oder der natürlichen oder juristischen Person auszuzahlen, bei der der Schüler wohnt.
 
@@ -360,6 +360,12 @@ Die abgabenrechtliche Geheimhaltungspflicht des § 48a der Bundesabgabenordnung 
 
 **Übergangsbestimmung**
 § 23a. Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1988 in der Höhe bis zu 620 € sowie steuerfreie Zulagen und Zuschläge gemäß § 68 EStG 1988 gelten nicht als Einkünfte im Sinne dieses Bundesgesetzes.
+
+## Art. 2 § 23b
+<!-- {"label":"Art. 2 § 23b","id":"NOR40136212","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+
+**Schulversuche zur neuen Oberstufe**
+§ 23b. Auf Schulversuche zur neuen Oberstufe gemäß § 132 des Schulorganisationsgesetzes, § 38 des Land- und forstwirtschaftlichen Bundesschulgesetzes und § 78c des Schulunterrichtsgesetzes finden die Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 Anwendung.
 
 ## Art. 2 § 24
 <!-- {"label":"Art. 2 § 24","id":"NOR12121108","since":"1989-09-01","amended_by":"BGBl. Nr. 373/1989"} -->
