@@ -194,6 +194,14 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Gemäß den lehrplanmäßigen Anforderungen haben in den Prüfungsgebieten „Lebende Fremdsprache (sechsjährig)“, „Lebende Fremdsprache (vierjährig)“ und „Lebende Fremdsprache (dreijährig)“ der Arbeitsumfang des Aufgabenbereiches „Schreibkompetenz“ zirka 400 Wörter (in den nicht standardisierten Fremdsprachen „Kroatisch“, „Slowenisch“, „Ungarisch“ und „Russisch“ zirka 350 Wörter) und die Arbeitszeit 270 Minuten zu betragen, wobei 60 Minuten auf den Aufgabenbereich „Leseverstehen“, 40 Minuten auf den Aufgabenbereich „Hörverstehen“, 45 Minuten auf den Aufgabenbereich „Sprachverwendung im Kontext“ und 125 Minuten auf den Aufgabenbereich „Schreibkompetenz“ zu entfallen haben.
 (4) In den standardisierten Fremdsprachen ist die Verwendung von Hilfsmitteln nicht zulässig. In nicht standardisierten Fremdsprachen ist die Verwendung eines (elektronischen) Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR40141679","since":"2012-09-01","amended_by":"BGBl. II Nr. 264/2012"} -->
+
+**Inhalt und Umfang der Klausurarbeit in den Prüfungsgebieten „Latein“ und „Griechisch“**
+§ 17. (1) Im Rahmen der Klausurarbeit in den Prüfungsgebieten „Latein“ und „Griechisch“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit zwei voneinander unabhängigen Aufgaben, die in Teilaufgaben gegliedert sein können, schriftlich vorzulegen. Eine der beiden Aufgaben hat den Kompetenzbereich „Übersetzung“, die andere den Kompetenzbereich „Interpretation“ zu betreffen. Der Kompetenzbereich „Übersetzung“ hat eine Übersetzung aus einem lateinischen bzw. griechischen Originaltext zu beinhalten (Produktion eines in Inhalt, Sinn und Funktion äquivalenten Textes, der die Textnormen der Zielsprache berücksichtigt). Der Kompetenzbereich „Interpretation“ hat eine von einem lateinischen bzw. griechischen Originaltext ausgehende, zehn Teilaufgaben umfassende Analyse und Interpretation (mit Bezug auf Vergleichsmaterialien sowie unter Einbeziehung des textbezogenen Umfeldes) zu beinhalten. Im Prüfungsgebiet „Latein“ sind bei der Erstellung der Aufgaben und der Auswahl der Texte die unterschiedlichen Anforderungsprofile von vier- und sechsjährigem Latein zu berücksichtigen.
+(2) Der Arbeitsumfang beider Aufgaben hat in den Prüfungsgebieten „Latein“ (sechsjährig) und „Griechisch“ bis zu 220 Wörter, davon mindestens 120 Wörter im Übersetzungsteil und mindestens 80 Wörter im Interpretationsteil, zu betragen. Der Arbeitsumfang beider Aufgaben hat im Prüfungsgebiet „Latein“ (vierjährig) bis zu 210 Wörter, davon mindestens 110 Wörter im Übersetzungsteil und mindestens 80 Wörter im Interpretationsteil, zu betragen. Die Arbeitszeit hat 270 Minuten zu betragen.
+(3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40139974","since":"2012-09-01"} -->
 
@@ -261,6 +269,58 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 § 26. (1) Im Falle der negativen Beurteilung von Klausurarbeiten durch die Prüfungskommission kann die Prüfungskandidatin oder der Prüfungskandidat bis spätestens drei Tage nach der Bekanntgabe der negativen Beurteilung beantragen, eine mündliche Kompensationsprüfung abzulegen.
 (2) Für die Aufgabenstellungen gelten die Bestimmungen der Klausurprüfung gemäß §§ 13 und 14 sinngemäß.
 (3) Für die Durchführung gilt § 30 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40141680","since":"2012-09-01","amended_by":"BGBl. II Nr. 264/2012"} -->
+
+**3. Unterabschnitt**
+**Mündliche Prüfung**
+**Prüfungsgebiete der mündlichen Prüfung**
+§ 27. (1) Im Rahmen der mündlichen Prüfung können nach Maßgabe der Abs. 2 und 3 mündliche Teilprüfungen aus folgenden Prüfungsgebieten gewählt werden:
+- 1. „Religion“,
+- 2. „Deutsch“,
+- 3. „Slowenisch“,
+- 4. „Kroatisch“,
+- 5. „Ungarisch“,
+- 6. „Lebende Fremdsprache (achtjährig)“,
+- 7. „Lebende Fremdsprache (sechsjährig)“,
+- 8. „Lebende Fremdsprache (vierjährig)“,
+- 9. „Lebende Fremdsprache (dreijährig)“,
+- 10. „Wahlpflichtgegenstand lebende Fremdsprache“ im Ausmaß von mindestens sechs Wochenstunden in der Oberstufe,
+- 11. „Latein (vier- oder sechsjährig)“,
+- 12. „Griechisch“,
+- 13. „Geschichte und Sozialkunde/Politische Bildung“,
+- 14. „Geographie und Wirtschaftskunde“,
+- 15. „Mathematik“,
+- 16. „Darstellende Geometrie“,
+- 17. „Biologie und Umweltkunde“,
+- 18. „Chemie“,
+- 19. „Physik“,
+- 20. „Psychologie und Philosophie“,
+- 21. „Musikerziehung“ (vierjährig in der Oberstufe),
+- 22. „Bildnerische Erziehung“ (vierjährig in der Oberstufe),
+- 23. „Sportkunde“,
+- 24. Prüfungsgebiet entsprechend einem (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand, welcher in der Oberstufe im Ausmaß von mindestens vier Stunden bis mindestens zur vorletzten Schulstufe besucht wurde,
+- 25. „Musikkunde“,
+- 26. „Instrumentalunterricht“,
+- 27. „Bildnerisches Gestalten und Werkerziehung“.
+(2) Die mündliche Prüfung hat je nach gewählter Prüfungsform gemäß § 2 Abs. 3 letzter Satz nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei oder zwei mündliche Teilprüfungen aus inhaltlich und fachlich unterschiedlichen Prüfungsgebieten gemäß Abs. 1 Z 1 bis 27 zu umfassen. Es können nur solche Prüfungsgebiete gewählt werden, deren entsprechende Unterrichtsgegenstände bei drei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens 15 Wochenstunden und bei zwei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens zehn Wochenstunden besucht wurden. Dabei kann der einem Prüfungsgebiet entsprechende Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt werden.
+(3) Das Prüfungsgebiet „Religion“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest in der letzten lehrplanmäßig vorgesehenen Schulstufe besucht wurde und über allenfalls nicht besuchte Schulstufen die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
+(4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 bis 3 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis 15. Jänner der letzten Schulstufe zu erfolgen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40141681","since":"2012-09-01","amended_by":"BGBl. II Nr. 264/2012"} -->
+
+**Themenbereiche der mündlichen Teilprüfungen**
+§ 28. (1) Die Schulleiterin oder der Schulleiter hat für jedes Prüfungsgebiet der mündlichen Prüfung die jeweiligen Fachlehrerinnen und -lehrer und erforderlichenfalls weitere fachkundige Lehrerinnen und Lehrer zu einer Konferenz einzuberufen. Diese Lehrerinnen- und Lehrerkonferenz hat für jede Abschlussklasse oder -gruppe für jedes Prüfungsgebiet gemäß § 27 Abs. 1 pro Wochenstunde in der Oberstufe drei, jedoch insgesamt höchstens 24 Themenbereiche festzulegen und bis spätestens Ende November der letzten Schulstufe gemäß § 79 des Schulunterrichtsgesetzes kund zu machen.
+(2) Abweichend von Abs. 1 ist durch die Lehrerinnen- und Lehrerkonferenz für die angeführten Prüfungsgebiete folgende Anzahl an Themenbereichen festzulegen:
+- 1. für „Instrumentalunterricht“ sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
+- 2. für den „Zur Vertiefung und Erweiterung vom Schüler bzw. von der Schülerin besuchter Pflichtgegenstände“ Wahlpflichtgegenstand „Bildnerische Erziehung“ und „Musikerziehung“ zehn Themenbereiche,
+- 3. für „Lebende Fremdsprache (dreijährig)“ sowie für den ergänzenden Wahlpflichtgegenstand „Informatik“ je 12 Themenbereiche (bei jeder weiteren Wochenstunde in der Oberstufe zusätzlich zwei Themenbereiche),
+- 4. für „Lebende Fremdsprache (vierjährig)“, „Latein“ (vierjährig), „Griechisch“ sowie „Musikerziehung“ (bei sieben Wochenstunden) und „Bildnerische Erziehung“ (bei sieben Wochenstunden) je 18 Themenbereiche und
+- 5. für „Musikerziehung“ und „Bildnerische Erziehung“ (bei je acht Wochenstunden) je 20 Themenbereiche.
+Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt, so ist die Anzahl der Themenbereiche aliquot zu den Stunden des Unterrichtsgegenstandes und des Wahlpflichtgegenstandes festzulegen.
+(3) Die Vorlage aller Themenbereiche zur Ziehung von zwei Themenbereichen durch die Prüfungskandidatin oder den Prüfungskandidaten hat durch die Vorsitzende oder den Vorsitzenden der Prüfungskommission so zu erfolgen, dass der Prüfungskandidatin oder dem Prüfungskandidaten bei der Ziehung nicht bekannt ist, welche beiden Themenbereiche sie oder er zieht. Einer der beiden gezogenen Themenbereiche ist von der Prüfungskandidatin oder vom Prüfungskandidaten für die mündliche Teilprüfung zu wählen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40139985","since":"2012-09-01"} -->
@@ -335,3 +395,26 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
   - e) „Lebende Fremdsprache (dreijährig)“ und
 - 3. „Mathematik“ (standardisiert).
 Bei vier Klausurarbeiten hat die Klausurprüfung eine weitere schriftliche Klausurarbeit nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten aus einem noch nicht gewählten Prüfungsgebiet gemäß Z 2 zu umfassen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40141682","since":"2012-09-01","amended_by":"BGBl. II Nr. 264/2012"} -->
+
+**5. Abschnitt**
+**Schlussbestimmungen**
+**Übergangsbestimmungen**
+§ 34. (1) Die Verordnung über die Reifeprüfung in den allgemein bildenden höheren Schulen, BGBl. Nr. 432/1990, in der Fassung der Verordnung BGBl. II Nr. 211/2008, ist auf Reifeprüfungen bis zum Wirksamwerden dieser Verordnung gemäß § 35 Abs. 1 sowie auf die Wiederholung von solchen Reifeprüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin anzuwenden.
+(2) Abweichend von § 8 Abs. 1 hat die Themenfestlegung der vorwissenschaftlichen Arbeit hinsichtlich jener Prüfungskandidatinnen und Prüfungskandidaten, welche
+- 1. an Sonderformen gemäß § 36 Abs. 1 Z 1 im Schuljahr 2015/16 die letzte Schulstufe wiederholen, bis Ende September 2015 und
+- 2. an den übrigen Formen der allgemein bildenden höheren Schulen im Schuljahr 2014/15 die letzte Schulstufe wiederholen, bis Ende September 2014
+zu erfolgen.
+(3) Abweichend von § 18 Abs. 3 sind bei Klausurarbeiten im Prüfungsgebiet „Mathematik“ bis zum Haupttermin 2017 sowie bei allfälligen Wiederholungen dieser Klausurarbeit über diesen Termin hinaus bei der Bearbeitung beider Aufgabenbereiche der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40141683","since":"2012-09-01","amended_by":"BGBl. II Nr. 264/2012"} -->
+
+**Inkrafttreten, Außerkrafttreten**
+§ 35. (1) Diese Verordnung, die §§ 17 Abs. 1, 27 Abs. 1 Z 11, 28 Abs. 2 Z 3 und 4 sowie 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 264/2012, tritt mit 1. September 2012 in Kraft und ist abweichend von diesem Zeitpunkt
+- 1. hinsichtlich des Werkschulheimes und des Realgymnasiums sowie des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik auf Reifeprüfungen mit Haupttermin ab 2016 und
+- 2. hinsichtlich der übrigen Formen der allgemein bildenden höheren Schulen auf Reifeprüfungen mit Haupttermin ab 2015
+anzuwenden.
+(2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht, Kunst und Sport über die Reifeprüfung in den allgemein bildenden höheren Schulen, BGBl. Nr. 432/1990, in der Fassung der Verordnungen BGBl. Nr. 789/1992, BGBl. II Nr. 232/1998, BGBl. II Nr. 96/2000, BGBl. II Nr. 270/2004, BGBl. II Nr. 123/2007 und BGBl. II Nr. 211/2008, außer Kraft.
