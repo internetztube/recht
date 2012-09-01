@@ -64,13 +64,13 @@ Diese Verordnung gilt als kundgemacht mit Ablauf des Tages, an dem sie an der Am
 (3) Die zuständigen militärischen Dienststellen nach § 3 Abs. 5 können anderen Personen nach Maßgabe militärischer Interessen das Fotografieren, Filmen sowie die zeichnerische Darstellung eines Sperrgebietes oder eines Teiles eines solchen oder einer in einem Sperrgebiet befindlichen militärischen Einrichtung erlauben. Diese Erlaubnis kann aus militärischen Rücksichten oder Gründen der Sicherheit mit Bedingungen oder Auflagen verbunden werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40027948","since":"2002-03-01"} -->
+<!-- {"label":"§ 5","id":"NOR40139029","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 5. (1) Wer
 - 1. unbefugt ein Sperrgebiet betritt oder befährt oder
 - 2. unbefugt ein Sperrgebiet oder einen Teil eines solchen oder eine in einem Sperrgebiet befindliche militärische Einrichtung fotografiert oder filmt oder zeichnerisch darstellt oder
 - 3. gegen eine mit einer Erlaubnis nach § 3 Abs. 4 oder § 4 Abs. 3 verbundene Bedingung oder Auflage verstößt,
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde von dieser Behörde, mit Geldstrafe bis zu 2 200 € oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände, so sind Geld- und Freiheitsstrafen nebeneinander zu verhängen.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 2 200 € oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände, so sind Geld- und Freiheitsstrafen nebeneinander zu verhängen.
 (2) Der Versuch ist strafbar.
 (3) Unbefugt hergestellte Fotografien, Filme und zeichnerische Darstellungen sind für verfallen zu erklären. Liegen erschwerende Umstände vor, so sind auch die Geräte für verfallen zu erklären, mit denen die Fotografien oder Filme oder zeichnerischen Darstellungen unbefugt hergestellt worden sind oder hergestellt werden sollten.
 

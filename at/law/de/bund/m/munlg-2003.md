@@ -211,7 +211,7 @@ den Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbrin
 (2) Zuständiges Gericht nach § 12 Abs. 2 und 3 ist jenes Gericht, in dessen Sprengel das Munitionslager errichtet wird. Sofern sich das Munitionslager auf die Sprengel mehrerer Gerichte erstreckt, ist von diesen Gerichten jenes zuständig, bei dem ein Antrag auf Feststellung der Entschädigung zuerst eingebracht wurde.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40039960","since":"2003-03-12"} -->
+<!-- {"label":"§ 15","id":"NOR40138791","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **5. Abschnitt**
 **Straf-, Sonder- und Schlussbestimmungen**
@@ -220,7 +220,7 @@ den Antrag auf Feststellung der Entschädigung beim zuständigen Gericht einbrin
 - 1. einem Bescheid nach § 8 betreffend Anordnungen zur Gefahrenabwehr oder
 - 2. dem § 9 betreffend die Beschränkungen im Gefährdungsbereich oder einem nach dieser Bestimmung erlassenen Bescheid oder
 - 3. einem Bescheid nach § 10 betreffend Anordnungen zur Wiederherstellung der Sicherheit
-zuwiderhandelt, begeht, sofern die Tat nicht einen gerichtlich strafbaren Tatbestand darstellt, eine Verwaltungsübertretung. Er ist hiefür von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde von dieser Behörde, mit Geldstrafe bis zu 7 300 € oder mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Überwiegen erschwerende Umstände, können Geld- und Freiheitsstrafen auch nebeneinander verhängt werden.
+zuwiderhandelt, begeht, sofern die Tat nicht einen gerichtlich strafbaren Tatbestand darstellt, eine Verwaltungsübertretung. Er ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 7 300 € oder mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Überwiegen erschwerende Umstände, können Geld- und Freiheitsstrafen auch nebeneinander verhängt werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40109924","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->

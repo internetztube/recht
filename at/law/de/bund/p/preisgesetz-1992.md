@@ -86,7 +86,7 @@ Eine solche Preisbestimmung ist nur während der Geltungsdauer einer Verordnung 
 § 7. Entfallen in den Preisen von Sachgütern oder Leistungen enthaltene Steuern, Abgaben oder Zollbeträge sowie Ausgleichsabgabebeträge für landwirtschaftliche Erzeugnisse und deren Verarbeitungsprodukte ganz oder teilweise, so sind die Preise um diese Beträge herabzusetzen.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40060609","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40139201","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Behörden**
 § 8. (1) Für die Bestimmung volkswirtschaftlich gerechtfertigter Preise und für die Anordnung eines Preisstopps ist der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich der Arzneimittel im Sinne des Arzneimittelgesetzes der Bundesminister für Gesundheit, Sport und Konsumentenschutz zuständig.
@@ -96,7 +96,7 @@ Eine solche Preisbestimmung ist nur während der Geltungsdauer einer Verordnung 
 - 2. Sachgüter und Leistungen, deren Preis aus Finanzmitteln des Bundes gestützt wird oder bei denen zweckgebundene Einnahmen des Bundes eingehoben werden, im Einvernehmen mit dem Bundesminister für Finanzen
 zu erfolgen.
 (4) Die Überwachung der Einhaltung der auf Grund dieses Bundesgesetzes bestimmten Preise und eines auf Grund dieses Bundesgesetzes angeordneten Preisstopps sowie die Durchführung von Verwaltungsstrafverfahren nach diesem Bundesgesetz obliegen den Bezirksverwaltungsbehörden.
-(5) Die Bundespolizei, in Orten, in denen Bundespolizeibehörden bestehen, die Sicherheitsorgane dieser Behörden, haben als Organe der Bezirksverwaltungsbehörde bei im Abs. 4 genannten Maßnahmen, soweit diese sich auf gemäß § 2 bestimmte Preise oder auf einen Preisstopp beziehen, mitzuwirken.
+(5) Die Organe des öffentlichen Sicherheitsdienstes haben als Organe der Bezirksverwaltungsbehörde bei im Abs. 4 genannten Maßnahmen, soweit diese sich auf gemäß § 2 bestimmte Preise oder auf einen Preisstopp beziehen, mitzuwirken.
 
 ## Art. 2 § 9
 <!-- {"label":"Art. 2 § 9","id":"NOR12078373","since":"1992-06-01"} -->
