@@ -143,7 +143,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 (3) Wird Kriegsmaterial entsprechend den zollrechtlichen Vorschriften zum Grenzzollamt verbracht und diesem ordnungsgemäß gestellt und erklärt, so tritt die Strafbarkeit nach Abs. 1 oder 2 erst ein, wenn das Kriegsmaterial trotz Fehlens der erforderlichen Bewilligung in einer für die Ein-, Aus- oder Durchfuhr vorgesehenen Art des Zollverfahrens abgefertigt worden ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40129944","since":"2012-06-30","amended_by":"BGBl. I Nr. 72/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40138774","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verwaltungsübertretungen**
 § 8. (1) Wer
@@ -153,7 +153,7 @@ ist, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroh
 - 4. Meldepflichten gemäß § 4 Abs. 3 nicht erfüllt oder
 - 5. seinen Pflichten gegenüber den Sicherheitsbehörden, den Organen des öffentlichen Sicherheitsdienstes sowie den Zollbehörden und ihren Organen gemäß § 4 Abs. 5 nicht nachkommt oder
 - 6. in einem Verfahren nach diesem Bundesgesetz unrichtige oder unvollständige Angaben macht, Erklärungen abgibt oder Nachweise erbringt,
-begeht, sofern das Verhalten keinen gerichtlich strafbaren Tatbestand erfüllt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion von dieser, mit Geldstrafe bis zu 40 000 Euro oder mit einer Freiheitsstrafe bis zu sechs Wochen, im Falle einer fahrlässigen Tatbegehung mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
+begeht, sofern das Verhalten keinen gerichtlich strafbaren Tatbestand erfüllt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 40 000 Euro oder mit einer Freiheitsstrafe bis zu sechs Wochen, im Falle einer fahrlässigen Tatbegehung mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben an der Vollziehung dieses Bundesgesetzes durch
 - 1. Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen,
