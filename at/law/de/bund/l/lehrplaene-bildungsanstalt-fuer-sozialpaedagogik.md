@@ -73,7 +73,7 @@ Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen ni
 Die in den Anlagen I bis III jeweils unter Abschnitt V wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekanntgemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40079641","since":"2006-09-01","amended_by":"BGBl. II Nr. 256/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40141678","since":"2012-09-01"} -->
 
 **Anlage I**
 **LEHRPLAN DER BILDUNGSANSTALT FÜR SOZIALPÄDAGOGIK**
@@ -82,66 +82,66 @@ Die in den Anlagen I bis III jeweils unter Abschnitt V wiedergegebenen Lehrplän
 Der Lehrplan der Bildungsanstalt für Sozialpädagogik ist ein Lehrplan mit Rahmencharakter, der die unterrichtlichen Ziele, Inhalte und Verfahren für die Planung und Realisierung von Lernprozessen angibt und die eigenständige und verantwortliche Unterrichtsarbeit des Lehrers gemäß den Bestimmungen des § 17 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der jeweils geltenden Fassung ermöglicht, aber zugleich in ihrem Ausmaß begrenzt.
 Anordnung, Gliederung und Akzentuierung des im Lehrplan der einzelnen Klassen angeführten Jahresstoffes einschließlich der Auswahl der Beispiele sind der verantwortlichen Entscheidung des Lehrers überlassen. Die angegebene Reihenfolge der Sachgebiete bedeutet, wo sie sich nicht zwingend aus dem Zusammenhang des Stoffes ergibt, eine Empfehlung. Bei der Stoffauswahl ist neben dem sachlogischen Aufbau auch die Möglichkeit und Notwendigkeit exemplarischer Behandlung zu beachten.
 Die Mitwirkungsrechte der Schüler sowie der Erziehungsberechtigten gemäß dem Schulunterrichtsgesetz sind zu beachten. Der Lehrplan umfaßt
-- - die allgemeinen Bestimmungen,
-- - das allgemeine Bildungsziel,
-- - die allgemeinen didaktischen Grundsätze,
-- - die Stundentafel und
-- - die Lehrpläne der einzelnen Unterrichtsgegenstände, jeweils Bildungs- und Lehraufgabe, Lehrstoff (nach Klassen gegliedert) und Didaktische Grundsätze des Unterrichtsgegenstandes.
+- – die allgemeinen Bestimmungen,
+- – das allgemeine Bildungsziel,
+- – die allgemeinen didaktischen Grundsätze,
+- – die Stundentafel und
+- – die Lehrpläne der einzelnen Unterrichtsgegenstände, jeweils Bildungs- und Lehraufgabe, Lehrstoff (nach Klassen gegliedert) und Didaktische Grundsätze des Unterrichtsgegenstandes.
 Die Zielorientiertheit des Lehrplans soll in Wechselwirkung mit der Schülerorientiertheit des Unterrichts den Bildungsauftrag der Schule sichern und Gesichtspunkte zur Orientierung der Unterrichtsarbeit bieten.
 **2. Unterrichtsprinzipien**
 Der Schule sind viele Bildungs- und Erziehungsaufgaben gestellt, die nicht einem Unterrichtsgegenstand oder wenigen Unterrichtsgegenständen zugeordnet werden können, sondern nur fächerübergreifend im Zusammenwirken vieler oder aller Unterrichtsgegenstände zu bewältigen sind. Kennzeichnend für diese Bildungs- und Erziehungsaufgaben ist, daß sie in besonderer Weise die allgemeinen didaktischen Grundsätze der Persönlichkeitsbildung und Wissensintegration, der Aktivierung und Motivierung sowie der Lebensbezogenheit des Unterrichts berücksichtigen; kennzeichnend für sie ist ferner, daß sie nicht durch Lehrstoffangaben allein beschrieben werden können, sondern als Kombination stofflicher, methodischer und erzieherischer Anforderungen zu verstehen sind; und schließlich, daß sie unter Wahrung ihres interdisziplinären Charakters jeweils in bestimmten Unterrichtsgegenständen oder Teilen von Unterrichtsgegenständen einen stofflichen Schwerpunkt besitzen. Als solche Bildungs- und Erziehungsaufgaben (Unterrichtsprinzipien) sind aufzufassen:
-- - Gesundheitserziehung
-- - Interkulturelles Lernen
-- - Leseerziehung
-- - Medienerziehung
-- - Musische Erziehung
-- - Politische Bildung (einschließlich Staatsbürgerliche Erziehung und Friedenserziehung)
-- - Sexualerziehung (einschließlich Erziehung zu partnerschaftlichem Verhalten zwischen den Geschlechtern)
-- - Sprecherziehung
-- - Umwelterziehung
-- - Verkehrserziehung
-- - Vorbereitung auf die Arbeits- und Berufswelt
-- - Vorbereitung auf die Anwendung neuer Techniken, insbesondere der Informations- und Kommunikationstechniken
-- - Wirtschaftserziehung (einschließlich Sparerziehung und Kosumentenerziehung).
+- – Gesundheitserziehung
+- – Interkulturelles Lernen
+- – Leseerziehung
+- – Medienerziehung
+- – Musische Erziehung
+- – Politische Bildung (einschließlich Staatsbürgerliche Erziehung und Friedenserziehung)
+- – Sexualerziehung (einschließlich Erziehung zu partnerschaftlichem Verhalten zwischen den Geschlechtern)
+- – Sprecherziehung
+- – Umwelterziehung
+- – Verkehrserziehung
+- – Vorbereitung auf die Arbeits- und Berufswelt
+- – Vorbereitung auf die Anwendung neuer Techniken, insbesondere der Informations- und Kommunikationstechniken
+- – Wirtschaftserziehung (einschließlich Sparerziehung und Kosumentenerziehung).
 Die Umsetzung der Unterrichtsprinzipien im Schulalltag erfordert eine wirksame Koordination der Unterrichtsgegenstände und der Ausnützung ihrer Querverbindungen, den Einsatz geeigneter zusätzlicher Unterrichtsmittel und allenfalls die gelegentliche Heranziehung außerschulischer Fachleute. Für diese Umsetzung bieten sich vor allem projektorientierter Unterricht und Projekte an. Die Koordination insbesondere im Hinblick auf die Anwendung in der zukünftigen Berufsarbeit der Schüler wird schwerpunktmäßig von Didaktik, allenfalls Pädagogik, wahrzunehmen sein. Die Unterrichtsprinzipien sollen jedoch nicht eine Vermehrung des Lehrstoffes bewirken, sondern zu einer besseren Durchdringung und überlegter Auswahl des im Lehrplan beschriebenen Lehrstoffs beitragen. Unterrichtsprinzipien bleiben auch gleich bedeutend, wenn in bestimmten Schulstufen zur selben Thematik eigene Unterrichtsgegenstände geführt werden.
 **3. Unterrichtsplanung**
 Der Lehrer hat seine Unterrichts- und Erziehungsarbeit auf der Grundlage des Lehrplans eigenständig und verantwortlich zu planen (§ 17 Abs. 1 des Schulunterrichtsgesetzes). Die Entscheidungsfreiräume im Rahmenlehrplan erfordern vom Lehrer
-- - die Konkretisierung des allgemeinen Bildungsziels, der Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und der fachübergreifenden Lernbereiche (Unterrichtsprinzipien),
-- - die Auswahl der Lehrstoffe,
-- - die zeitliche Verteilung und Gewichtung der Ziele und Lehrstoffe sowie
-- - die Festlegung der Methoden und Medien des Unterrichts.
+- – die Konkretisierung des allgemeinen Bildungsziels, der Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und der fachübergreifenden Lernbereiche (Unterrichtsprinzipien),
+- – die Auswahl der Lehrstoffe,
+- – die zeitliche Verteilung und Gewichtung der Ziele und Lehrstoffe sowie
+- – die Festlegung der Methoden und Medien des Unterrichts.
 Die Unterrichtsplanung hat einerseits den Forderungen des Lehrplans bezogen auf eine Schulstufe zu entsprechen und andererseits pädagogisch und didaktisch angemessen auf die Fähigkeiten, Bedürfnisse und Interessen der Schüler sowie auf aktuelle Ereignisse einzugehen.
 Um diesen verschiedenen Anforderungen gerecht werden zu können, erfolgt die Planung in zwei Stufen: Jahresplanung und mittelfristige Planungen.
 In der Jahresplanung, die in den ersten Wochen des Schuljahres zu erstellen ist, erfolgt eine erste zeitliche Anordnung der wesentlichsten Ziele und Stoffbereiche auf der Grundlage des Lehrplans. Die Reihung geschieht nach sachlogischen bzw. lehrgangsmäßigen Gesichtspunkten. Wo dies nicht sinnvoll bzw. notwendig ist, orientiert sich die Anordnung an jahreszeitlichen Gegebenheiten, Querverbindungen der Unterrichtsgegenstände, Schulveranstaltungen, Erfahrungen der Schüler und ähnlichem. Ungefähre Zeitrichtwerte sollen festgelegt werden, wobei auf genügend Freiräume für aktuelle Anlässe, Wiederholungen, Übungen, Differenzierungen und ähnliches zu achten ist.
 Es wird empfohlen, die Jahresplanung während des Schuljahres durch mittelfristige Planungen zu ergänzen. Nun können die in der Jahresplanung festgelegten Planungsabsichten auf die jeweiligen unterrichtlichen Gegebenheiten und Lernvoraussetzungen der Schüler abgestimmt und konkretisiert werden. Mittelfristige Planungen enthalten neben den Zielen und Inhalten eine vorläufige Festlegung der Methoden und Medien.
 Bei der Jahresplanung und den mittelfristigen Planungen sind entsprechend ihren Erfordernissen zu berücksichtigen:
-- - geographische, soziale, wirtschaftliche und kulturelle Bedingungen einer Region bzw. Hinweise auf besondere örtliche Gegebenheiten;
-- - die Lernvoraussetzungen der Schüler durch entsprechende Maßnahmen der inneren Differenzierung;
-- - die Einplanung von Lernzeiten, die dem Schüler ausreichend Raum zur Wiederholung, Festigung und Einübung sichern;
-- - die Beteiligung der Schüler in einem ihrer Reife entsprechenden Ausmaß;
-- - die Einordnung des Lehrbuches und anderer Unterrichtsmedien.
+- – geographische, soziale, wirtschaftliche und kulturelle Bedingungen einer Region bzw. Hinweise auf besondere örtliche Gegebenheiten;
+- – die Lernvoraussetzungen der Schüler durch entsprechende Maßnahmen der inneren Differenzierung;
+- – die Einplanung von Lernzeiten, die dem Schüler ausreichend Raum zur Wiederholung, Festigung und Einübung sichern;
+- – die Beteiligung der Schüler in einem ihrer Reife entsprechenden Ausmaß;
+- – die Einordnung des Lehrbuches und anderer Unterrichtsmedien.
 In allen Unterrichtsgegenständen können in der Unterrichtsplanung berücksichtigt werden:
-- - fachbezogener und fächerübergreifender Projektunterricht,
-- - die Gestaltung von Festen und Feiern,
-- - Formen der inneren Differenzierung,
-- - Schulveranstaltungen,
-- - die Einbeziehung von Eltern und Experten in den Unterricht.
+- – fachbezogener und fächerübergreifender Projektunterricht,
+- – die Gestaltung von Festen und Feiern,
+- – Formen der inneren Differenzierung,
+- – Schulveranstaltungen,
+- – die Einbeziehung von Eltern und Experten in den Unterricht.
 Gemeinsame Planung mit Lehrern des eigenen Unterrichtsgegenstandes oder anderer Unterrichtsgegenstände sind wünschenswert.
 **4. Schulautonome Lehrplanbestimmungen**
 **4.1 Allgemeine Bestimmungen**
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in der Stundentafel Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der verbindlichen Übungen, der Freigegenstände, der unverbindlichen Übungen sowie des Förderunterrichts, der Lern- und Arbeitsformen sowie der Lernorganisation.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in der Stundentafel Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der verbindlichen Übungen, der Freigegenstände, der unverbindlichen Übungen sowie des Förderunterrichts, der Lern- und Arbeitsformen sowie der Lernorganisation.
 Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einen bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
 Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 **4.2 Schulautonome Abweichungen von der Stundentafel**
 In der Stundentafel ist für die einzelnen Klassen im Bereich der Pflichtgegenstände und verbindlichen Übungen die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände und verbindlichen Übungen in den einzelnen Klassen innerhalb des in der Stundentafel für diese Klasse vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird.
 Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf pädagogische Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenaufteilung das allgemeine Bildungsziel des Lehrplans und die Erhaltung der Übertrittsmöglichkeiten zu beachten.
 Die in der Stundentafel festgelegte Verteilung der Wochenstunden aller Pflichtgegenstände und verbindlichen Übungen kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
-- 1. Der Pflichtgegenstand “Religion” ist von der schulautonomen Gestaltung ausgenommen,
-- 2. ein Pflichtgegenstand mit bis zu vier Gesamtwochenstunden (Summe der einzelnen Klassen) darf um höchstens eine Wochenstunde, ein Pflichtgegenstand mit mehr als vier Gesamtwochenstunden (Summe der einzelnen Klassen) um höchstens zwei Wochenstunden, der Pflichtgegenstand “Hort- und Heimpraxis” um höchstens drei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf.
+- 1. Der Pflichtgegenstand „Religion“ ist von der schulautonomen Gestaltung ausgenommen,
+- 2. ein Pflichtgegenstand mit bis zu vier Gesamtwochenstunden (Summe der einzelnen Klassen) darf um höchstens eine Wochenstunde, ein Pflichtgegenstand mit mehr als vier Gesamtwochenstunden (Summe der einzelnen Klassen) um höchstens zwei Wochenstunden, der Pflichtgegenstand „Hort- und Heimpraxis“ um höchstens drei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf.
 Die in der Stundentafel festgelegte Verteilung der Wochenstunden aller Pflichtgegenstände auf die einzelnen Klassen kann schulautonom abgeändert werden; Unterrichtsgegenstände mit nur einer Gesamtwochenstundenzahl sind zu vermeiden.
 Wird das Wochenstundenausmaß von Pflichtgegenständen abgeändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu ändern.
 Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 5. Klasse) festzulegen und über den gesamten Ausbildungsgang beizubehalten.
-Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand “Instrumentalunterricht” zusätzlich zu den vom Schulleiter festgelegten Instrumenten als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
+Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand „Instrumentalunterricht“ zusätzlich zu den vom Schulleiter festgelegten Instrumenten als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
 Durch schulautonome Lehrplanbestimmungen kann die Praxis darüber hinaus unter Berücksichtigung der regionalen Gegebenheiten und der zur Verfügung stehenden Praxis- und Besuchsstätten zum Teil geblockt werden.
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden. Der Förderunterricht kann in allen Pflichtgegenständen auch geblockt angeboten werden.
 Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände und verbindlichen Übungen vorgenommen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten.
@@ -151,7 +151,7 @@ Als Experten des Erziehens primär für den Bereich des Pflichtschul- und Jugend
 In diesem Sinne sollen alle Unterrichtsgegenstände über die Vermittlung der fachspezifischen Lerninhalte hinaus ihren Beitrag zur Förderung der Erlebnisfähigkeit und des Problembewußtseins, des selbständigen Denkens, der allseitigen sprachlichen Bildung, der Kreativität, Emotionalität und Innovationsfähigkeit und damit der intellektuellen, sittlichen und sozialen Mündigkeit leisten. Dadurch werden die Schüler einerseits zur kompetenten Berufsausübung und andererseits zur Studierfähigkeit geführt.
 **III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
 Um das allgemeine Bildungsziel zu erreichen, sind für die Unterrichtsarbeit an den Bildungsanstalten für Sozialpädagogik die folgenden zehn didaktischen Grundsätze, also allgemeine Leit- bzw. Richtlinien, Normen, Anweisungen, Anleitungen und Regeln, zu berücksichtigen:
-**1. Jugendgemäßheit - Wissenschaftsorientierung - Soziales Lernen**
+**1. Jugendgemäßheit – Wissenschaftsorientierung – Soziales Lernen**
 Der Unterricht ist im dreifachen Beziehungsgefüge von Personhaftigkeit des jungen Menschen, von Sachlichkeit und von Mitmenschlichkeit zu planen und durchzuführen:
 Zum ersten hat er die Ansprüche der Jugend auf Verständnis und Vertrauen, auf Wohlwollen und Gerechtigkeit, auf Geltung und Anerkennung, auf Sicherheit, Zugehörigkeit und Geborgenheit, auf Wertfindung, Wertorientierung und Wertbindung sowie auf Selbständigkeit zwischen Selbständigseinwollen und Selbständigseinkönnen zu berücksichtigen. Dadurch kann vor allem auch ein gesundes Selbstwertgefühl aufgebaut bzw. vertieft werden. Dementsprechend sind den Schülern dort Möglichkeiten bei der Vorbereitung, Durchführung und Nachbereitung des Unterrichts wie bei der Gestaltung des Schullebens einzuräumen, wo dies pädagogisch sinnvoll erscheint.
 Zum zweiten sollen insbesondere die unmittelbar berufsrelevanten Lehrstoffe den jeweiligen wissenschaftlichen Erkenntnisstand berücksichtigen. Die Schüler sollen Verständnis für komplexe Sachzusammenhänge erwerben sowie unterschiedliche Methoden kritisch beurteilen lernen, was vor allem auch Offenheit für die Veränderung des Erkenntnisstandes einschließt.
@@ -179,7 +179,7 @@ Die Unterschiedlichkeiten der Schüler betreffen im einzelnen ihr Lerntempo, ihr
 Der Unterricht ist so zu führen, daß die Schüler verschiedene Formen des Wissens- und Könnenserwerbs erfahren und erproben können: das gebundene und das freie Lernen, das informierende und experimentierende, das projektorientierte und entdeckende Lernen, das wiederholende und übende Lernen sowie das Lernen im Gespräch. Durch dieses vielfältige Angebot von Möglichkeiten der Informationsaufnahme und Informationsverarbeitung sollen auch jene grundlegenden Denk- und Arbeitsmethoden erworben werden, die sowohl für das Berufsfeld des Erziehers (Hort, Heim, außerschulische Jugendarbeit) und für die ständige Fortbildung als auch für das erfolgreiche Aufnehmen eines Studiums von Bedeutung sind. Jedenfalls bedarf das geleitete Lernen der Ergänzung durch selbständiges Lernen.
 **10. Sicherung und Kontrolle des Unterrichtsertrags**
 Um die Lern- bzw. Leistungsbereitschaft und -fähigkeit der Schüler zu erhalten und womöglich zu steigern, werden die Lehrenden versuchen, ihnen Erfolgserlebnisse im Lernen und Leisten zu ermöglichen. Dazu werden sie trachten, den Lernertrag zu sichern und zu bewahren, und zwar einerseits durch kontinuierliches, abwechslungsreiches und sinnvolles Zusammenfassen und Üben bzw. Wiederholenlassen des Wesentlichen, andererseits durch das Anknüpfen an bereits Gelerntes, das Herstellen von Querverbindungen und durch das Anwendenlassen des Gelernten in andersartigen Aufgabenstellungen und in verschiedenen Zusammenhängen.
-Zur Sicherung des Lernertrags eignen sich auch mündliche und schriftliche nachbereitende Hausaufgaben. Diese sind gemäß § 17 Abs. 2 des Schulunterrichtsgesetzes so vorzubereiten, daß sie von den Schülern ohne die Hilfe anderer durchgeführt werden können. Auf die Belastbarkeit der Schüler ist - auch unter Berücksichtigung der anderen Unterrichtsgegenstände - besonders Bedacht zu nehmen.
+Zur Sicherung des Lernertrags eignen sich auch mündliche und schriftliche nachbereitende Hausaufgaben. Diese sind gemäß § 17 Abs. 2 des Schulunterrichtsgesetzes so vorzubereiten, daß sie von den Schülern ohne die Hilfe anderer durchgeführt werden können. Auf die Belastbarkeit der Schüler ist – auch unter Berücksichtigung der anderen Unterrichtsgegenstände – besonders Bedacht zu nehmen.
 Die Lernkontrolle und die Beobachtung der Schülerleistungen geben den Lehrenden Hinweise auf die Wirksamkeit ihrer Unterrichtsarbeit und auf Maßnahmen zu deren Verbesserung. Die Kontrolle des Unterrichtsertrags dient aber auch der Motivation der Schüler und informiert diese und deren Erziehungsberechtigte über den Leistungsstand und über Lernfortschritte. Mit den Erziehungsberechtigten hat der Lehrer auch in dieser Hinsicht die erforderlichen Kontakte zu pflegen.
 **IV. STUNDENTAFEL**
 **(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)**
@@ -187,73 +187,73 @@ Die Lernkontrolle und die Beobachtung der Schülerleistungen geben den Lehrenden
 | Klasse |
 | 1. | 2. | 3. | 4. | 5. |
 | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
-| Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie) | - | 2 | 3 | 3 | 3 | II |
-| Heil- und Sonderpädagogik | - | - | - | 1 | 2 | II |
-| Didaktik (insbesondere Didaktik der Hort- und Heimerziehung) | /Dokumente/Bundesnormen/NOR40079641/image001.png | 2 | 2 | 3 | 3 | 3 | II |
+| Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie) | – | 2 | 3 | 3 | 3 | II |
+| Heil- und Sonderpädagogik | – | – | – | 1 | 2 | II |
+| Didaktik (insbesondere Didaktik der Hort- und Heimerziehung) | /Dokumente/Bundesnormen/NOR40141678/image001.png | 2 | 2 | 3 | 3 | 3 | II |
 | Hort- und Heimpraxis 1) 6) | 2 | 5 | 5 | 4 | III III |
 | Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur) | 4 | 3 | 3 | 3 | 3 | I |
 | Lebende Fremdsprache | 3 | 3 | 2 | 2 | 3 | (I) |
 | Geschichte und Sozialkunde | 2 | 2 | 1 | 1 | 1 | (III) |
 | Geographie und Wirtschaftskunde | 2 | 2 | 1 | 1 | 1 | (III) |
-| Rechtskunde und Politische Bildung | - | - | - | - | 2 | III |
-| Mathematik | 3 | 2 | 2 | 2 | 2 | (II) |
-| Physik | - | - | 2 | 1 | 2 | (III) |
-| Chemie | - | 2 | 2 | - | - | (III) |
+| Rechtskunde und Politische Bildung | – | – | – | – | 2 | III |
+| Angewandte Mathematik | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
+| Physik | – | – | 2 | 1 | 2 | (III) |
+| Chemie | – | 2 | 2 | – | – | (III) |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 1 | 1 | III |
-| Gesundheitslehre | - | - | - | 1 | - | (III) |
+| Gesundheitslehre | – | – | – | 1 | – | (III) |
 | Musikerziehung | 2 | 2 | 1 | 2 | 2 | (IVa) |
 | Instrumentalunterricht |
 | 1. Instrument 3) |
-| (Gitarre/Klavier) 2) | 2 | 1 | 1 | 0/1 | - | IV |
+| (Gitarre/Klavier) 2) | 2 | 1 | 1 | 0/1 | – | IV |
 | 2. Instrument 3) |
-| (Flöte/Akkordeon/Violine) 2) | - | 1 | 1 | 1/0 | - | IV |
-| Rhythmisch-musikalische Erziehung | - | 1 | 1 | - | - | IV |
+| (Flöte/Akkordeon/Violine) 2) | – | 1 | 1 | 1/0 | – | IV |
+| Rhythmisch-musikalische Erziehung | – | 1 | 1 | – | – | IV |
 | Bildnerische Erziehung 3) | 2 | 2 | 2 | 2 | 0/2 | (IVa) |
 | Werkerziehung 3) | 4 | 2 | 2 | 2 | 2/0 | (IV) |
 | Leibeserziehung | 3 | 2 | 2 | 3 | 2 | (IVa) |
 | B. Verbindliche Übungen 6) |
-| Ergänzende berufskundliche Unterrichtsveranstaltungen Verkehrserziehung | 1 | - | - | - | - | 1 | IV |
-| Informatik | 2 | - | - | - | - | 2 | II |
-| Hauswirtschaftlich-gesundheitlicher Bereich | - | 2 | - | - | - | 2 | V |
-| Lernhilfe für die Grundschule | - | 1 | - | - | - | 1 | III |
-| Kommunikationstechniken und Gruppendynamik | - | - | - | 1 | - | 1 | III |
-| Buchhhaltung | - | - | - | - | 1 | 1 | III |
+| Ergänzende berufskundliche Unterrichtsveranstaltungen Verkehrserziehung | 1 | – | – | – | – | 1 | IV |
+| Informatik | 2 | – | – | – | – | 2 | II |
+| Hauswirtschaftlich-gesundheitlicher Bereich | – | 2 | – | – | – | 2 | V |
+| Lernhilfe für die Grundschule | – | 1 | – | – | – | 1 | III |
+| Kommunikationstechniken und Gruppendynamik | – | – | – | 1 | – | 1 | III |
+| Buchhhaltung | – | – | – | – | 1 | 1 | III |
 | Gesamtwochenstundenzahl | 33-36 | 35-38 | 34-37 | 34-37 | 34-36 | 174 6a) |
 | c) Freigegenstände 6) 7) | Wochenstundenzahl | Summe | Lehrver-pflich-tungs-gruppe8) |
 | Klasse |
 | 1. | 2. | 3. | 4. | 5. |
-| Stenotypie 4) 5) | (2) | (2) | (2) | - | - | 2 | (V) |
+| Stenotypie 4) 5) | (2) | (2) | (2) | – | – | 2 | (V) |
 | Instrumentenbau 4) 5) | (2) | (2) | (2) | (V) |
-| Rhythmisch-musikalische Erziehung 3) | - | - | - | 1 | 1 | 2 | IV |
+| Rhythmisch-musikalische Erziehung 3) | – | – | – | 1 | 1 | 2 | IV |
 | Instrumentalunterricht |
-| Gitarre/Flöte/ Akkordeon/Violine | - | - | - | - | 1 | 1 | IV |
+| Gitarre/Flöte/ Akkordeon/Violine | – | – | – | – | 1 | 1 | IV |
 | Klavier | 1 | 1 | 1 | 1 | 1 | 5 | IV |
 | Französisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | Italienisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | d) Unverbindliche Übungen 6) 7) |
 | Chorgesang 4) | 1 | 1 | 1 | 1 | 1 | 5 | (V) |
-| Spielmusik | - | 1 | 1 | 1 | - | 3 | V |
-| Interkulturelle Erziehung 4) 5) | - | - | - | (2) | (2) | 2 | III |
-| Darstellendes Spiel | 2 | 2 | 2 | - | - | 6 | V |
-| Sprecherziehung 4) 5) | - | (2) | (2) | - | - | 6 | IV |
-| Literaturpflege | - | - | - | 1 | 1 | 2 | (III) |
-| Biologische Übungen 4) 5) | (2) | (2) | (2) | - | - | 2 | III |
-| Fest- und Feiergestaltung, Brauchtumspflege sowie Volkstanzen | - | - | - | 2 | - | 2 | V |
-| Fototechnik 4) 5) | (2) | (2) | - | - | - | 2 | V |
-| Informatik 4) | - | 2 | 2 | - | - | 4 | II |
-| Medienkunde | - | - | - | 2 | 2 | 4 | III |
+| Spielmusik | – | 1 | 1 | 1 | – | 3 | V |
+| Interkulturelle Erziehung 4) 5) | – | – | – | (2) | (2) | 2 | III |
+| Darstellendes Spiel | 2 | 2 | 2 | – | – | 6 | V |
+| Sprecherziehung 4) 5) | – | (2) | (2) | – | – | 6 | IV |
+| Literaturpflege | – | – | – | 1 | 1 | 2 | (III) |
+| Biologische Übungen 4) 5) | (2) | (2) | (2) | – | – | 2 | III |
+| Fest- und Feiergestaltung, Brauchtumspflege sowie Volkstanzen | – | – | – | 2 | – | 2 | V |
+| Fototechnik 4) 5) | (2) | (2) | – | – | – | 2 | V |
+| Informatik 4) | – | 2 | 2 | – | – | 4 | II |
+| Medienkunde | – | – | – | 2 | 2 | 4 | III |
 | Leibeserziehung | 2 | 2 | 2 | 2 | 2 | 10 | (IVa) |
-| Selbsterfahrungsseminar | - | - | - | 2 | 2 | 4 | V |
-| Einführung in die Praxis des wissenschaftlichen Arbeitens 4) | - | - | 2 | 2 | 2 | 6 | III |
+| Selbsterfahrungsseminar | – | – | – | 2 | 2 | 4 | V |
+| Einführung in die Praxis des wissenschaftlichen Arbeitens 4) | – | – | 2 | 2 | 2 | 6 | III |
 | e) Förderunterricht 6) 7) |
 | Deutsch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 | Mathematik | 2 | 2 | 2 | 2 | 2 | 10 | (II) |
 | Lebende Fremdsprache | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
-| Musikerziehung | 2 | 2 | - | - | - | 4 | (IVa) |
+| Musikerziehung | 2 | 2 | – | – | – | 4 | (IVa) |
 _______________________
 1) Praxiswochen: Acht Wochen, auf die einzelnen Klassen laut Lehrplan verteilt. Dazu drei Wochen Ferialpraktikum in der 3. Klasse und drei Wochen Ferialpraktikum in der 4.Klasse.
 2) Der Schulleiter hat eines der in Klammer vorgesehenen Instrumente festzulegen.
-3) In der 4. Klasse das „1. Instrument” oder das „2. Instrument” und in der 5. Klasse Bildnerische Erziehung oder Werkerziehung nach Wahl der Schüler.
+3) In der 4. Klasse das „1. Instrument“ oder das „2. Instrument“ und in der 5. Klasse Bildnerische Erziehung oder Werkerziehung nach Wahl der Schüler.
 4) Kann auch als Mehrklassenkurs geführt werden.
 5) Kann nur einmal im Rahmen der Ausbildung besucht werden.
 6) Zur Erlassung schulautonomer Lehrplanbestimmungen siehe Abschnitt I Z 4.
@@ -266,17 +266,17 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 **a) Katholischer Religionsunterricht**
 **BILDUNGSZIELE UND LEHRAUFGABEN:**
 1. Der Religionsunterricht hat folgende Ziele zu verfolgen:
-- - Er hat die Frage nach Gott, Welt und Leben zu wecken, zu reflektieren und dabei die Antwort aus Offenbarung und Kirche verstehbar zu machen.
-- - Er hat insbesondere mit der Wirklichkeit des Glaubens und der Botschaft, die ihm zugrunde liegt, vertraut zu machen.
-- - Er muß in der Auseinandersetzung mit anderen Weltanschauungen und Ideologien zur persönlichen Entscheidung befähigen und zugleich Verständnis und Toleranz wecken.
-- - Er soll versuchen, die Schüler zu einem religiösen Leben zu motivieren und aus dem Glauben zum verantwortlichen Handeln in Kirche und Gesellschaft zu ermutigen.
-- - Der Religionsunterricht soll die unterschiedlichen Voraussetzungen und Erwartungen, die der Schüler für diesen Unterrichtsgegenstand mitbringt, berücksichtigen.
+- – Er hat die Frage nach Gott, Welt und Leben zu wecken, zu reflektieren und dabei die Antwort aus Offenbarung und Kirche verstehbar zu machen.
+- – Er hat insbesondere mit der Wirklichkeit des Glaubens und der Botschaft, die ihm zugrunde liegt, vertraut zu machen.
+- – Er muß in der Auseinandersetzung mit anderen Weltanschauungen und Ideologien zur persönlichen Entscheidung befähigen und zugleich Verständnis und Toleranz wecken.
+- – Er soll versuchen, die Schüler zu einem religiösen Leben zu motivieren und aus dem Glauben zum verantwortlichen Handeln in Kirche und Gesellschaft zu ermutigen.
+- – Der Religionsunterricht soll die unterschiedlichen Voraussetzungen und Erwartungen, die der Schüler für diesen Unterrichtsgegenstand mitbringt, berücksichtigen.
 Das bedeutet:
 Er muß dem gläubigen Schüler helfen, sich bewußter für seinen Glauben zu entscheiden;
 dem suchenden und im Glauben angefochtenen Schüler die Möglichkeiten geben, die Antworten der Kirche auf seine Fragen kennenzulernen und sich mit ihnen auseinanderzusetzen;
 dem sich als ungläubig betrachtenden Schüler Gelegenheit geben, den eigenen Standort klarer zu erkennen oder auch zu revidieren.
 (vgl. dazu Österreichisches Katechetisches Direktorium, S. 23)
-- - Er soll - soweit es der zeitliche Rahmen zuläßt - die berufsbezogene Qualifikation für die religionspädagogische Tätigkeit als Kindergarten- und Horterzieher gewährleisten.
+- – Er soll – soweit es der zeitliche Rahmen zuläßt – die berufsbezogene Qualifikation für die religionspädagogische Tätigkeit als Kindergarten- und Horterzieher gewährleisten.
 2. Aus dieser allgemeinen Aufgaben- und Zielbeschreibung (Globalziele) wurden für den vorliegenden Lehrplan folgende Richtziele formuliert:
 Der Religionsunterricht soll den Schüler befähigen:
 (theologischer Gesichtspunkt)
@@ -304,25 +304,25 @@ Sie darf daher auch nicht auf jene Themenfelder beschränkt werden, wo sie schwe
 - 1.4. Christliche Grundhaltungen als Antwort und Nachahmung der Liebe Gottes zur Welt:
 Alle Themen sollen unter diesem Gesichtspunkt unterrichtet werden. Er besagt, daß Liebe Motor und Motiv christlichen Handelns ist und daß jedem menschlichen Handeln in Liebe das Liebesangebot Gottes zuvorgeht.
 - 1.5. Das Prinzip der ökumenischen Dimension:
-„Die Katechese darf von dieser ökumenischen Dimension nicht absehen; denn alle Gläubigen sind aufgerufen, sich je nach ihrer Fähigkeit und Stellung in der Kirche in die Bewegung zur Einheit einzureihen.” (Catechesi tradendae 32).
+„Die Katechese darf von dieser ökumenischen Dimension nicht absehen; denn alle Gläubigen sind aufgerufen, sich je nach ihrer Fähigkeit und Stellung in der Kirche in die Bewegung zur Einheit einzureihen.“ (Catechesi tradendae 32).
 - 1.6. Das Prinzip der Integration der Einzelthemen in eine Gesamtschau:
-Der Religionsunterricht soll erreichen, daß die Einzelkenntnisse, die er vermittelt, nicht unverbunden für den Schüler nebeneinander stehen. Er soll sie in sein Leben, aber auch in eine der Hierarchie der Wahrheiten (Oek. 11.) entsprechende Gesamtschau integrieren. Nach Catechesi tradendae sind die „Glaubensbekenntnisse” (beachte: Plural) geglückte Synthesen einer solchen Gesamtschau. Die in den Glaubensbekenntnissen gegebenen Formulierungen der Glaubensinhalte sind gleichsam das „Gefäß”, in das der Schüler die Erfahrung und die Erkenntnis dieser Glaubensinhalte einbringen und festhalten kann. Die Systematik der Glaubensbekenntnisse wird dabei im Lehrplan nicht als Form der Anordnung des Lehrstoffes oder der Lehrgänge gesehen, sondern - der ursprünglichen christlichen Tradition entsprechend - als Endpunkt, in den Einzelthemen münden.
+Der Religionsunterricht soll erreichen, daß die Einzelkenntnisse, die er vermittelt, nicht unverbunden für den Schüler nebeneinander stehen. Er soll sie in sein Leben, aber auch in eine der Hierarchie der Wahrheiten (Oek. 11.) entsprechende Gesamtschau integrieren. Nach Catechesi tradendae sind die „Glaubensbekenntnisse“ (beachte: Plural) geglückte Synthesen einer solchen Gesamtschau. Die in den Glaubensbekenntnissen gegebenen Formulierungen der Glaubensinhalte sind gleichsam das „Gefäß“, in das der Schüler die Erfahrung und die Erkenntnis dieser Glaubensinhalte einbringen und festhalten kann. Die Systematik der Glaubensbekenntnisse wird dabei im Lehrplan nicht als Form der Anordnung des Lehrstoffes oder der Lehrgänge gesehen, sondern – der ursprünglichen christlichen Tradition entsprechend – als Endpunkt, in den Einzelthemen münden.
 **2. Religionspädagogische Unterrichtsprinzipien**
 - 2.1. Das Prinzip der Symbolerschließung:
 Menschliches Leben braucht sinnvoll erfahrbare Zeichen. Sie repräsentieren Wirklichkeit und stiften Gemeinschaft. Sie stellen Entscheidendes dar und sind als Geschehen wirksam. Für die religionspädagogische Arbeit erschließen Symbole elementare Glaubensinhalte, wie die Geheimnisse des Glaubens. Der künftige Erzieher soll Symbole entdecken und erschließen können, für sein eigenes Leben und für die Kinder und Jugendlichen, die seiner erzieherischen Verantwortung anvertraut sind.
 - 2.2. Das Prinzip der ganzheitlichen Erziehung:
 Erziehung ist das Geschehen, das den Menschen in seiner Ganzheit betrifft. Menschsein verwirklicht sich in der dauernden Bezogenheit von leiblichen, gefühlsmäßigen und geistigen Vorgängen. Der Heranwachsende nimmt sich und diese Beziehungen zu anderen Personen als Ganzheit wahr und darf deshalb nicht spezialisiert und eindimensional (zB nur Wissensvermittlung) erzogen und gebildet werden. Der künftige Erzieher soll diesen Ansatz einer ganzheitlichen Erziehung und Bildung für sich beanspruchen und anwenden können. Er legt damit die Basis, ganzheitliche Erziehungsprozesse gestalten zu können.
-- 2.3. Das Prinzip der Schulung religiöser Grundfähigkeiten („Kräfteschulung”):
-Die im Menschen grundgelegten Kräfte (im Sinne von Anlagen, Fähigkeiten, Tugenden), wie zB ehrfürchtiges Handeln, Danken, staunen können, Meditationsfähigkeit usw. brauchen, damit sie wirksam werden, Entfaltung und Schulung. Dabei geht es nicht nur um das „passive” Training einer Kraft. Im Rahmen verschiedenster Begegnungen und Erlebnisse soll eigenes Verhalten aufgebaut werden und damit die Fähigkeit gefordert werden, einzelne Kräfte selbständig in Gebrauch zu nehmen.
+- 2.3. Das Prinzip der Schulung religiöser Grundfähigkeiten („Kräfteschulung“):
+Die im Menschen grundgelegten Kräfte (im Sinne von Anlagen, Fähigkeiten, Tugenden), wie zB ehrfürchtiges Handeln, Danken, staunen können, Meditationsfähigkeit usw. brauchen, damit sie wirksam werden, Entfaltung und Schulung. Dabei geht es nicht nur um das „passive“ Training einer Kraft. Im Rahmen verschiedenster Begegnungen und Erlebnisse soll eigenes Verhalten aufgebaut werden und damit die Fähigkeit gefordert werden, einzelne Kräfte selbständig in Gebrauch zu nehmen.
 - 2.4. Das Prinzip der situationsorientierten Erziehung:
-Lebenssituation der Lernenden und zu Erziehenden stehen im Mittelpunkt jedes Erziehungs- und Lernvorganges. Dieser Ansatz braucht das Wissen um den Entwicklungsstand, die Kenntnis von der jeweiligen Lebenssituation des Schülers, bzw. des Kindes. Tradition und erlernbare Inhalte verlieren nicht an Bedeutung. Sie werden zum „Sinn” für den Menschen, indem sie aus der und in die Situation des zu Erziehenden gedeutet und damit angemessen bewältigt werden. Vorgegebene Situationen werden interpretiert, fehlende Situationen müssen ermöglicht werden und zwar in der Art, daß sich Schüler und Kinder darin selbst wiederfinden können („echte Situationen”).
+Lebenssituation der Lernenden und zu Erziehenden stehen im Mittelpunkt jedes Erziehungs- und Lernvorganges. Dieser Ansatz braucht das Wissen um den Entwicklungsstand, die Kenntnis von der jeweiligen Lebenssituation des Schülers, bzw. des Kindes. Tradition und erlernbare Inhalte verlieren nicht an Bedeutung. Sie werden zum „Sinn“ für den Menschen, indem sie aus der und in die Situation des zu Erziehenden gedeutet und damit angemessen bewältigt werden. Vorgegebene Situationen werden interpretiert, fehlende Situationen müssen ermöglicht werden und zwar in der Art, daß sich Schüler und Kinder darin selbst wiederfinden können („echte Situationen“).
 - 2.5. Das Prinzip der Elternbildung aus der Sicht der erzieherischen Verantwortung:
 Eltern sind die ersten Erziehungsberechtigten ihres Kindes. Dieses Recht gilt auch dann, wenn das Kind anderen Erziehern, bzw. Erziehungsverantwortlichen (Hort und Heim, Schule) überantwortet wird. Eltern bejahen mit ihrer Wahl einer Erziehungsstätte deren Erziehungskonzept und -ziel, dürfen aber auch von dieser Respekt vor der Erziehungskompetenz erwarten. Der Religionsunterricht soll diese Kompetenzverteilung ernstnehmen, das wechselseitige Einwirken aller an der Erziehung des Kindes beteiligten Personen ansprechen, zur Kooperation und zur Lösung der damit verbundenen Probleme anregen.
 - 2.6. Das Prinzip der Zeugnisgabe durch den Erzieher:
 Die Glaubensüberzeugung des Erziehers hat Vorbildfunktion. Der Religionsunterricht soll diesen Grundvorgang im erzieherischen Bemühen theologisch und pädagogisch transparent machen. Der künftige Erzieher soll sich bewußt werden, daß jede Qualität der Lebensdeutung auf die Handlungsmuster der Kinder und Jugendlichen Einfluß nimmt.
 **3. Anthropologische Unterrichtsprinzipien**
 - 3.1. Das Prinzip der Beachtung der individuellen und sozialen Beziehungen:
-Die Treue zum Menschen verlangt die Beachtung der jeweiligen Reifestufe des Schülers. Noch mehr als in anderen Unterrichtsgegenständen muß dieses Prinzip die konkrete Arbeit in den einzelnen Klassen bestimmen. Es schließt nicht nur das Bemühen um einen partnerschaftlichen Unterrichtsstil ein, es ist auch Fundament für andere anthropologische (zB Schülergemäßheit) und schulisch - didaktische (zB Schülerselbsttätigkeit) Unterrichtsprinzipien.
+Die Treue zum Menschen verlangt die Beachtung der jeweiligen Reifestufe des Schülers. Noch mehr als in anderen Unterrichtsgegenständen muß dieses Prinzip die konkrete Arbeit in den einzelnen Klassen bestimmen. Es schließt nicht nur das Bemühen um einen partnerschaftlichen Unterrichtsstil ein, es ist auch Fundament für andere anthropologische (zB Schülergemäßheit) und schulisch – didaktische (zB Schülerselbsttätigkeit) Unterrichtsprinzipien.
 - 3.2. Das Prinzip der Schülergemäßheit:
 Wie das gesamte katechetische Wirken der Kirche ist auch der Religionsunterricht Dienst am Menschen (Österreichisches Katechetisches Direktorium 1.1.) Die Beachtung des Schülers, seiner Anliegen, Fragen, Nöte, Sehnsüchte, seiner Bedürfnisse und seines Bedarfes müssen daher die Arbeitsweisen und das Ausmaß der Intensität einzelner Themen mitbestimmen. Die Aufmerksamkeit des Religionslehrers muß jedem einzelnen Schüler gelten. Jeder sollte sich angesprochen fühlen und seine Anliegen einbringen können. Der Schüler ist nach der Bischofssynode 1977 nicht Objekt, sonder Subjekt der Katechese.
 - 3.3. Das Prinzip der Lehrergemäßheit:
@@ -335,34 +335,34 @@ Als geschichtliche Religion wird christlicher Glaube in Worten und Sprachgestalt
 Christlicher Glaube realisiert sich nicht nur im privaten Bereich. Er nimmt auch im gesellschaftlichen Bereich einen großen Raum ein. Wo immer dies möglich ist, soll auf einschlägige Probleme und Fragen der Gesellschaft und der künftigen Verantwortungen des Schülers gegenüber der Gesellschaft Bezug genommen werden.
 - 3.7. Das Prinzip des geschichtlichen Denkens:
 Christentums ist eine historisch gewordene und wachsende Religion. Christliches Leben schließt darum wesentlich das Gedächtnis an das Heilswirken Gottes in der Geschichte (Abamnese) ein. Soweit möglich, sollten die Themen aus ihrem Gewordensein heraus verständlich werden. Daher können Teilabschnitte und Anliegen der Kirchengeschichte bei anderen Themen eingebracht werden. Da Zukunft immer auch Herkunft ist (Heidegger), umfaßt das Prinzip des geschichtlichen Denkens neben dem kritischen Blick auf die Vergangenheit immer auch den planenden Blick auf die Zukunft.
-- 3.8. Elternarbeit - Familienbezogenheit:
+- 3.8. Elternarbeit – Familienbezogenheit:
 Nach soziologischen Untersuchungen urteilen und handeln junge Menschen gerade im religiösen Bereich stark familienkonform (L. A. Vaskovics). Deshalb ist bei jedem Themenfeld auch die Familie des Schülers zu beachten. Unter Beachtung der psychischen Situation des jungen Menschen, seiner fortschreitenden Selbständigkeit und seiner Religionsmündigkeit ist eine Zusammenarbeit des Religionsunterrichtes mit den Familien und Eltern zu suchen. Dem jungen Menschen sollen sowohl Hilfen zur Selbständigkeit wie auch zur Wahrnehmung seiner Aufgaben in der eigenen gegenwärtigen Familie und in seiner zukünftigen Familie angeboten werden. Bewährt haben sich gemeinsame Veranstaltungen von Schülern und Eltern (Seminare, Feiern, Aktionen). Die Sprechstunde und der Elternsprechtag behalten als Mittel der Kooperation von Religionsunterricht und Elternhaus ihre Bedeutung und sind gewissenhaft vorzubereiten und durchzuführen.
 **4. Schulisch-didaktische Unterrichtsprinzipien**
 - 4.1. Das Prinzip der Lebensnähe:
-Der Religionsunterricht soll „vom Leben her” und „zum Leben hin” erziehen. Dabei sind nicht nur das individuelle Leben des Schülers und die Klassengemeinschaft zu sehen, sondern die Gesamtheit des Lebens in der modernen Welt mit ihren Strukturen, Problemen, Möglichkeiten und Aufgaben (vgl. auch § 2 des Schulorganisationsgesetzes).
+Der Religionsunterricht soll „vom Leben her“ und „zum Leben hin“ erziehen. Dabei sind nicht nur das individuelle Leben des Schülers und die Klassengemeinschaft zu sehen, sondern die Gesamtheit des Lebens in der modernen Welt mit ihren Strukturen, Problemen, Möglichkeiten und Aufgaben (vgl. auch § 2 des Schulorganisationsgesetzes).
 - 4.2. Das Prinzip der Anschaulichkeit:
-Im traditionellen Verständnis fordert dieses Prinzip eine konkrete Unterrichtsgestaltung, die Einbeziehung von Veranschaulichungshilfen, der Erfahrungen aus der Hort- und Heimpraxis und der berufsbezogenen Gegenstände. Im Religionsunterricht ist darüber hinaus zu beachten, daß es neben der äußeren Anschauung, neben sinnenhaft Faßbarem und neben der konkreten Vorstellungswelt auch das breite Gebiet der „inneren Anschauung” (Erfahrung, Meditation, Innerlichkeit), der geistig-geistlichen Anschaulichkeit und Veranschaulichung gibt. Der Schüler höherer Schulstufen ist zwar zu abstrakten Denkleistungen fähig und fordert sie auch in vielen Bereichen.
+Im traditionellen Verständnis fordert dieses Prinzip eine konkrete Unterrichtsgestaltung, die Einbeziehung von Veranschaulichungshilfen, der Erfahrungen aus der Hort- und Heimpraxis und der berufsbezogenen Gegenstände. Im Religionsunterricht ist darüber hinaus zu beachten, daß es neben der äußeren Anschauung, neben sinnenhaft Faßbarem und neben der konkreten Vorstellungswelt auch das breite Gebiet der „inneren Anschauung“ (Erfahrung, Meditation, Innerlichkeit), der geistig-geistlichen Anschaulichkeit und Veranschaulichung gibt. Der Schüler höherer Schulstufen ist zwar zu abstrakten Denkleistungen fähig und fordert sie auch in vielen Bereichen.
 Dennoch sollte das Anliegen des Konkreten und der Konkretisierung auch dort ernstgenommen werden.
 - 4.3. Das Prinzip der Schülerselbsttätigkeit:
-In allen Schulstufen hat das „Lernen durch Tun” seine große Berechtigung. In der Oberstufe fordert die zunehmende Selbständigkeit und Selbstverantwortung und die Religionsmündigkeit ein spezifisches Beachten dieses Unterrichtsprinzips. Formen der Wahrung dieses Prinzips sind nicht nur die Arbeitsweisen und Methoden der Schülerselbsttätigkeit. Soweit möglich, sind die Schüler auch bei der Wahl der Methoden, bei der Erarbeitung der Themenreihung ua. heranzuziehen. Das Bemühen um größtmögliche Schülerselbständigkeit innerhalb des Unterrichts steht im Dienst der Hilfe zu Selbständigkeit in Glaube und Leben. Vom Religionslehrer erfordert die Beachtung dieses Prinzips das Ernstnehmen der Schüler und den damit verbundenen Takt, aber auch das Bewußtsein, daß er nur bezeugen, appellieren, anbieten kann, da die letzten religiösen und ethischen Entscheidungen aber nicht in seine Hand gegeben sind.
+In allen Schulstufen hat das „Lernen durch Tun“ seine große Berechtigung. In der Oberstufe fordert die zunehmende Selbständigkeit und Selbstverantwortung und die Religionsmündigkeit ein spezifisches Beachten dieses Unterrichtsprinzips. Formen der Wahrung dieses Prinzips sind nicht nur die Arbeitsweisen und Methoden der Schülerselbsttätigkeit. Soweit möglich, sind die Schüler auch bei der Wahl der Methoden, bei der Erarbeitung der Themenreihung ua. heranzuziehen. Das Bemühen um größtmögliche Schülerselbständigkeit innerhalb des Unterrichts steht im Dienst der Hilfe zu Selbständigkeit in Glaube und Leben. Vom Religionslehrer erfordert die Beachtung dieses Prinzips das Ernstnehmen der Schüler und den damit verbundenen Takt, aber auch das Bewußtsein, daß er nur bezeugen, appellieren, anbieten kann, da die letzten religiösen und ethischen Entscheidungen aber nicht in seine Hand gegeben sind.
 - 4.4. Das Prinzip des exemplarischen und orientierenden Lernens:
 Religionsunterricht kann und will nicht die gesamte Theologie vermitteln. Unbeschadet der Forderung nach einer Gesamtschau macht es die Situation der Schüler und der Klassen notwendig, das Prinzip des Exemplarischen zu beachten. Was etwa am Beispiel eines Sakramentes erschlossen wurde, kann man auf andere Sakramente beziehen. Viele Anliegen können auf Grund der zur Verfügung stehenden Zeit nur in exemplarischer Auswahl behandelt werden. Die Auswahl muß immer im Blick auf die Gesamtheit des Stoffbereiches und die Situation des Schülers erfolgen. Zu beachten ist, welche Einzelinhalte und Einzelziele in der zur Verfügung stehenden Zeit behandelt werden können. Die Auswahl ist immer auch fachspezifisch zu rechtfertigen. Orientierendes Lernen verhilft dem Schüler dazu, sich in einem Thema selbst zurechtzufinden. Es bietet Hilfen zu eigenem Weiterdenken und Weiterlernen an.
 - 4.5. Das Prinzip der Methodenvielfalt:
 Grundsätzlich ist jeder Religionslehrer in der Methode frei. Die gewählte Methode muß jedoch dem Inhalt, dem Schüler, dem Ziel und dem Lehrer entsprechen. Zu beachten ist der sinnvolle Einsatz verschiedener Methoden (Abwechslung). Dies kommt vor allem den unterschiedlichen Persönlichkeiten bei den Schülern (vgl. visuelle, auditive und kinästhetische Typen) entgegen.
 - 4.6. Das Prinzip der Fächerverbindung und der Kooperation:
-Wo immer es möglich ist, sollten Querverbindungen und Kontakte zu den anderen Unterrichtsgegenständen gesucht und hergestellt werden, ohne aber das eigenständige Ziel des Religionsunterrichtes aus dem Auge zu verlieren. Für den Religionsunterricht an den Bildungsanstalten ist gerade im berufsbezogenen Teil (Religionspädagogik) Kooperation mit den berufsbildenden Fächern, wie zB Pädagogik, Praxis, Didaktik notwendig. Die Zusammenarbeit von Vertretern verschiedener Unterrichtsgegenstände ist gerade in diesem Schultyp geboten, dh. eigentlich Anliegen aller Lehrpersonen. An möglichen Maßnahmen sind beispielhaft zu nennen: Kooperation im geplanten fächerübergreifenden Unterricht, Beratung und Ergänzung in „Grenzgebieten”, Beteiligung an Klassenkonferenzen.
+Wo immer es möglich ist, sollten Querverbindungen und Kontakte zu den anderen Unterrichtsgegenständen gesucht und hergestellt werden, ohne aber das eigenständige Ziel des Religionsunterrichtes aus dem Auge zu verlieren. Für den Religionsunterricht an den Bildungsanstalten ist gerade im berufsbezogenen Teil (Religionspädagogik) Kooperation mit den berufsbildenden Fächern, wie zB Pädagogik, Praxis, Didaktik notwendig. Die Zusammenarbeit von Vertretern verschiedener Unterrichtsgegenstände ist gerade in diesem Schultyp geboten, dh. eigentlich Anliegen aller Lehrpersonen. An möglichen Maßnahmen sind beispielhaft zu nennen: Kooperation im geplanten fächerübergreifenden Unterricht, Beratung und Ergänzung in „Grenzgebieten“, Beteiligung an Klassenkonferenzen.
 - 4.7. Das Prinzip der Festigung des Unterrichts- und Erziehungsertrages:
 Neben der Motivation und der Anleitung zur eigenen außerschulischen Arbeit des Schülers dienen diesem Anliegen Wiederholungen und das Prinzip der Themenwiederkehr: Zentrale Anliegen kehren unter unterschiedlichem Aspekt in mehreren Schuljahren wieder.
 **5. Erziehungsanliegen**
 - 5.1. Als integrierender Teil der österreichischen Schule hat der Religionsunterricht seine spezifischen Beiträge zu den Erziehungs- und Bildungsaufgaben der österreichischen Schule zu leisten. Vor allem trifft dies für folgende Bereiche zu:
-- - Medienerziehung
-- - Politische Bildung
-- - Sexualerziehung
-- - Erziehung zur Partner- und Elternschaft
-- - Gewissensbildung
-- - Friedenserziehung
-- - Erziehung zu verantworteter Haltung im Beruf
-- - Erziehung zu einem integrativen Lebensstil
+- – Medienerziehung
+- – Politische Bildung
+- – Sexualerziehung
+- – Erziehung zur Partner- und Elternschaft
+- – Gewissensbildung
+- – Friedenserziehung
+- – Erziehung zu verantworteter Haltung im Beruf
+- – Erziehung zu einem integrativen Lebensstil
 - 5.2. Die religionspädagogische Zielsetzung erfordert ua. eine besondere Beachtung der Gebetserziehung und der liturgischen Bildung (im Sinne der Eigenerfahrung des Schülers und künftigen Erziehers).
 **Lehrinhalte:**
 Verbindliches Minimum an Lehrinhalt stellen die Themenfelder der einzelnen Klassen dar. Diese Themenfelder müssen in den Klassen, wo sie vorgesehen sind, zur Sprache kommen. Das Ausmaß und die Intensität wird durch die Situation der Schüler (Vorwissen, Aufnahmebereitschaft ua.) bestimmt. Es ist möglich, einzelne Aspekte eines Themas oder ein Themenfeld zur Gänze im Rahmen der übrigen Themen einzubringen.
@@ -370,27 +370,27 @@ Bei begründeten Raffungen (Stundenentfall) wird der Minimallehrplan erfüllt, w
 Diese Beschränkung bietet dem Religionslehrer die Möglichkeit, neben dem verpflichtenden Lehrstoff auf andere Anliegen einzugehen, die die Schüler bewegen oder brauchen. Dabei werden in den meisten Fällen Inhalte aufgegriffen werden, die im Lehrplan an anderer Stelle oder in anderem Zusammenhang genannt sind.
 Die Summe des bei den Lehrinhalten angegebenen Kernstoffes und des Erweiterungsstoffes ergibt einen Maximallehrplan, der zur Gänze nicht durchgeführt werden kann. Die im Erweiterungsstoff angegebenen Inhalte sind mögliche Erweiterungen, aus denen der Religionslehrer je nach Situation der Klasse eine Auswahl treffen kann.
 Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. Ein Teil dieser Inhalte ist für den Schüler eine Wiederholung aus früheren Schulstufen. Der Kernstoff umfaßt auch das erwartete Maturawissen im Sinne einer dem Schüler zumutbaren Gesamtschau.
-**1. KLASSE: „GEMEINSAM UNTERWEGS”**
+**1. KLASSE: „GEMEINSAM UNTERWEGS“**
 | 1.1 RELIGIONSUNTERRICHT UND RELIGIÖSE ERZIEHUNG |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Schule: Lebens- und Arbeitsraum des Schülers | 11. Die Kirche als Bildungsträger und Träger von Erziehungseinrichtungen (Bedeutung der Kirche für Bildungsarbeit, Leistung für Kultur, für die Erziehung, für die Schulen usw.) |
 | 2. Religion als Unterrichtsthema und Religion als Lebensvollzug |
 | 3. Aufgaben und Gestaltung des Religionsunterrichtes an der Bildungsanstalt |
-| 4. Religiöse Erziehung im Kindesalter - Thema des Religionsunterrichtes an der Bildungsanstalt (Überblick) |
+| 4. Religiöse Erziehung im Kindesalter – Thema des Religionsunterrichtes an der Bildungsanstalt (Überblick) |
 | 1.2. DER MENSCH AUF DER SUCHE NACH GLÜCK UND SINN |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Der Jugendliche in der Umbruchsituation | 11. Zeichen und Symbole für das Glück |
 | 2. Die Suche des Menschen (des Kindes) nach Glück und Sinn | 12. Zukunftserwartungen und Sinnfrage des Menschen |
 | 3. Der Zusammenhang von Glück und Lebenssinn | 13. Scheinantworten auf die Sinnfrage |
 | 14. Beispiele menschlicher Sinnfindung (biblische Texte, Geschichten, Märchen, Bilder |
-| 4. Gott - Urheber des Glücks |
+| 4. Gott – Urheber des Glücks |
 | 1.3. BERUFUNG ZUM LEBEN AUS DEM GLAUBEN |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
-| 1. Leben als Ruf und Antwort, als Gabe und Aufgabe | 11. Beispiele von gläubigen Menschen aus Geschichte und Gegenwart - Heilige |
+| 1. Leben als Ruf und Antwort, als Gabe und Aufgabe | 11. Beispiele von gläubigen Menschen aus Geschichte und Gegenwart – Heilige |
 | 2. Vorfelder des Glaubens (Vertrauen, Zuwendung Geborgenheit, Aufbruch, Hören, Miteinander sprechen usw.) | 12. Die Bedeutung des Vorbildes für die Entwicklung des Glaubens |
-| 3. Glaube - Glaubensschwierigkeiten - Zweifel - Unglaube |
+| 3. Glaube – Glaubensschwierigkeiten – Zweifel – Unglaube |
 | 4. Verständnis von und Beispiele für Glauben aus der Bibel |
-| 5. Glaubenszeugnis - Glaubensfeier - Glaubenstat |
+| 5. Glaubenszeugnis – Glaubensfeier – Glaubenstat |
 | 1.4. LEBEN MIT LEID UND TOD |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Lebensverlust und Lebensgewinn (Erhebung von Erfahrungen) | 11. Verdrängung und Bearbeitung von Leid und Tod |
@@ -404,14 +404,14 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Gottesvorstellungen junger Menschen | 11. Das Verhältnis von Glaube und Wissen |
 | 2. Möglichkeiten der Gotteserfahrung | 12. Gotteserfahrungen in Kunst und Literatur |
-| 3. Gott im Mitmenschen begegnen - Zeugen der Gotteserfahrung | 13. Das Gottesbild in Kinderbüchern |
-| 4. Gotteserfahrungen in verschiedenen Entwicklungs- und Altersstufen des Kindes; „Spuren Gottes” in der kindlichen Welt |
+| 3. Gott im Mitmenschen begegnen – Zeugen der Gotteserfahrung | 13. Das Gottesbild in Kinderbüchern |
+| 4. Gotteserfahrungen in verschiedenen Entwicklungs- und Altersstufen des Kindes; „Spuren Gottes“ in der kindlichen Welt |
 | 1.6. GOTTESERFAHRUNGEN IN DER BIBEL |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
-| 1. Beispiele der Gotteserfahrung im Alten Testament | 11. Die Schöpfung - der schaffende Gott |
+| 1. Beispiele der Gotteserfahrung im Alten Testament | 11. Die Schöpfung – der schaffende Gott |
 | 12. Vaterbild und Gottesbild |
-| 2. Jesu Gottesbild und Gottesbeziehung | 13. Der Monotheismus - das erste Gebot |
-| 3. Gott, der befreit und mitgeht: (Dtn. 6, 20 - 25; Lk. 1, 46 - 55; ...) |
+| 2. Jesu Gottesbild und Gottesbeziehung | 13. Der Monotheismus – das erste Gebot |
+| 3. Gott, der befreit und mitgeht: (Dtn. 6, 20 – 25; Lk. 1, 46 – 55; ...) |
 | 4. Der nahe und der ferne Gott (zB Ps. 22) |
 | 5. Biblische Vorstellungen über Gott in kindgemäßer Form |
 | 1.7. GLAUBE UND GOTTESBILD IN DEN KONFESSIONEN UND RELIGIONEN |
@@ -434,8 +434,8 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 1. Bedeutung und Aufgaben von Gemeinschaften: Familie, Schule, Kirche, Staat | 11. Kirchliche Jugendgemeinschaften |
 | 12. Kirchliche Erneuerungsbewegungen |
 | 13. Die Gemeinschaft der Heiligen |
-| 2. Das Verhältnis von Individuum und Gemeinschaft | 14. Das „ausgeschlossene” Kind |
-| 3. Die Gemeinschaft der Glaubenden - Kirche |
+| 2. Das Verhältnis von Individuum und Gemeinschaft | 14. Das „ausgeschlossene“ Kind |
+| 3. Die Gemeinschaft der Glaubenden – Kirche |
 | 4. Probleme, die in und durch die Gemeinschaft entstehen und deren Bewältigung |
 | 5. Die Bedeutung und die Möglichkeiten gemeinschaftlichen Lebens im Hort und Heim |
 | 1.10. GESTALT DES CHRISTLICHEN LEBENS |
@@ -446,7 +446,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Feste des katholischen Glaubens und das Kirchenjahr |
 | 5. Kirchliche Feste feiern im Hort und Heim |
 | 6. Möglichkeiten christlichen Lebens für das Kind |
-**2. KLASSE: „FREIHEIT UND SINNVOLLE BINDUNG”**
+**2. KLASSE: „FREIHEIT UND SINNVOLLE BINDUNG“**
 | 2.1 FREIHEIT UND VERANTWORTUNG |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Freiheit als Wesensmerkmal des Menschen | 11. Jesus Christus und seine Freiheit bewirkende Botschaft |
@@ -461,7 +461,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 2. Jugendkultur als Protest gegen Erstarrung in der Gesellschaft | 12. Das Engagement der Jugend für den Frieden |
 | 3. Aufbruch und Protest Jesu gegen verschiedene Strömungen und Verhaltensweisen seiner Zeit |
 | 4. Flucht in die Sucht: Drogen, Alkohol, Medikamente |
-| 5. Die „Eigenart” des Kindes im religiösen Verhalten |
+| 5. Die „Eigenart“ des Kindes im religiösen Verhalten |
 | 2.3. SEKTEN UND RELIGIÖSE BEWEGUNGEN |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Sekten: Eine Herausforderung für die großen Kirchen | 11. Der Unterschied zwischen kirchlichem und sektiererischem Umgang mit der Bibel |
@@ -485,7 +485,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 3. Das allgemeine Priestertum als Berufung zu verschiedenen Diensten in und an der Kirche, in und an der Welt | 14. Berufungsgeschichten in der Bibel |
 | 4. Das Weihesakrament als Berufung zum Dienst |
 | 5. Leben nach evangelischen Raten |
-| 6. Laientheologen - Form des kirchlichen Dienstes |
+| 6. Laientheologen – Form des kirchlichen Dienstes |
 | 2.6. SINN UND BEDEUTUNG VON FREUNDSCHAFT |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Freundschaft als Weg der Selbstfindung und Glückserfahrung | 11. Beispiele für Freundschaft in der Bibel |
@@ -496,7 +496,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Nahe und Distanz des Hort- und Heimerziehers zum Kind |
 | 2.7. FAMILIE UND GRUPPE ALS ORTE SOZIALEN LERNENS |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
-| 1. Die Familie - die erste soziale Erfahrung im menschlichen Leben | 11. Gefährdung der Familie in der heutigen Zeit |
+| 1. Die Familie – die erste soziale Erfahrung im menschlichen Leben | 11. Gefährdung der Familie in der heutigen Zeit |
 | 12. Kommunikationsformen in Gruppe und Familie |
 | 2. Vermittlung von Werten durch die Familie |
 | 3. Familie und Gruppe als Orte der Identitätsfindung | 13. Sicht und Ernstnahme familienbedingter Probleme im Leben eines Kindes (Hilfestellung aus christlichen Überlegungen) |
@@ -522,9 +522,9 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Gruppierungen und Parteien im Judentum zur Zeit Jesu und deren Messiaserwartungen |
 | 5. Die Religionskritik Jesu |
 | 6. Palästina zur Zeit Jesu |
-| 2.10. JESUS CHRISTUS - DER ERLÖSER |
+| 2.10. JESUS CHRISTUS – DER ERLÖSER |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
-| 1. Jesus Christus - Gottes Sohn | 11. Christen in der Nachfolge Jesu |
+| 1. Jesus Christus – Gottes Sohn | 11. Christen in der Nachfolge Jesu |
 | 2. Menschen begegnen Jesus und finden in ihm Christus | 12. Das Jesusbild in den Evangelien |
 | 13. Der Christusglaube in Geschichte und Gegenwart |
 | 3. Leben, Sterben und Auferstehung als Erlösungsgeschehen |
@@ -541,17 +541,17 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 5. Die Bedeutung der Bibel im kirchlichen Leben und im Leben einzelner Menschen |
 | 14. Christen leben mit und nach der Schrift (Beispiele und Formen) |
 | 6. Biblische Inhalte für Kinder und Jugendliche |
-**3. KLASSE: „DEN GLAUBEN LEBEN - HANDELN AUS DEM GLAUBEN”**
-| 3.1. ZUM GLAUBEN KOMMEN - TAUFE |
+**3. KLASSE: „DEN GLAUBEN LEBEN – HANDELN AUS DEM GLAUBEN“**
+| 3.1. ZUM GLAUBEN KOMMEN – TAUFE |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
-| 1. Wege zum Glauben | 11. Urvertrauen - Urangst |
+| 1. Wege zum Glauben | 11. Urvertrauen – Urangst |
 | 2. Die religiöse Entwicklung des Kindes | 12. Das ungetaufte Kind in der Hort-/ Heimgruppe |
 | 3. Vermittlungsprozesse von Glauben an das Kind |
 | 13. Taufe und Ökumene |
 | 4. Die erste Glaubensentscheidung: Die Taufe | 14. Das Patenamt |
 | 5. Jesus Christus: Grund des Glaubens | 15. Die Kindertaufe |
 | 16. Markante Glaubensgestalten für das Kleinkind |
-| 3.2. GLAUBE ALS HALTUNG UND TAT - FIRMUNG |
+| 3.2. GLAUBE ALS HALTUNG UND TAT – FIRMUNG |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Gelebter Glaube | 11. Firmung und Pfarre |
 | 2. Die Glaubensfähigkeit des Kindes | 12. Symbole aus der Firmliturgie |
@@ -566,7 +566,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 1. Die Bedeutung der vollen Wirklichkeitserfassung fur den Glauben | 11. Kräfte (= Grundfähigkeiten), die für Glaubensverhalten von Bedeutung sind |
 | 2. Die Bedeutung des Handelns für den Glauben |
 | 3. Die Bedeutsamkeit religiöser Grundfähigkeiten (zB Ehrfurcht haben, Toleranz zeigen ...) für den Glauben. |
-| 4. Die „Kräfteschulung” als Weg zur Glaubenserfahrung |
+| 4. Die „Kräfteschulung“ als Weg zur Glaubenserfahrung |
 | 5. Methoden der Kräfteschulung |
 | 3.4. SYMBOLERZIEHUNG |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
@@ -581,7 +581,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 2. Kindgemäße Inhalte aus den Evangelien (Auswahl, Ausmaß und Kriterien) | 12. Gleichnisse und Wunder für den Glauben des Christen |
 | 3. Möglichkeiten des persönlichen Umgangs mit der Bibel | 13. Die Herausforderung von Kreuz und Auferstehung für den Glauben |
 | 4. Lernen am Verhalten Jesu |
-| 5. Christlicher Glaube - Begegnung mit Jesus |
+| 5. Christlicher Glaube – Begegnung mit Jesus |
 | 3.6. MENSCHENWÜRDE UND MENSCHENRECHTE |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Anthropologische Begründung: Rechte und Pflichten des Menschen | 11. Verbriefte Menschenrechte |
@@ -599,7 +599,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Gewissensfunktion und Gewissensentscheidung | 14. Die Bedeutung des Vorbildes für das Kind |
 | 15. Moralisches Lernen (Piaget-Kohlberg) |
 | 16. Die Frage der Strafe |
-| 3.8. GOTT BEFREIT ZUR LIEBE - DEKALOG UND BERGPREDIGT |
+| 3.8. GOTT BEFREIT ZUR LIEBE – DEKALOG UND BERGPREDIGT |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Menschliche Sehnsucht nach Befreiung und Liebe | 11. Möglichkeiten befreiender Erlebnisse und Schritte in Hort und Heim |
 | 2. Das biblische Modell dieser Sehnsucht und deren Erfüllung | 12. Bibelwissenschaftliche Ergebnisse zu den Dokumenten der Bergpredigt und des Dekalogs |
@@ -619,14 +619,14 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Formen der Schuldbewältigung |
 | 5. Bewältigung von Schuld aus dem Geist des Evangeliums (aus der Praxis Jesu und der Kirche) |
 | 6. Das Bußsakrament |
-| 7. Kindliche Bewältigung von „Schuld” und Fähigkeit zur Umkehr |
+| 7. Kindliche Bewältigung von „Schuld“ und Fähigkeit zur Umkehr |
 | 3.10. FESTE UND FEIERN |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Die Fähigkeit zu feiern im Menschen und deren religiöse Dimension | 11. Der religiöse Ursprung des Festes |
 | 12. Das Leben Jesu im Kirchenjahr |
 | 2. Anlässe und Bedingungen für das Feiern in der Hort-/Heimgruppe | 13. Funktionen des Festes für den Glauben |
 | 3. Prinzipien der religiös orientierten Festgestaltung |
-| 4. Der kirchliche Festkalender - seine Berücksichtigung in Hort und Heim |
+| 4. Der kirchliche Festkalender – seine Berücksichtigung in Hort und Heim |
 | 5. Werden und Gestaltung eines Festes |
 | 6. Bedeutung von Brauchtum, Ritual und Form im Leben eines Menschen, besonders im Leben eines Kindes |
 | 3.11. EUCHARISTIE |
@@ -638,7 +638,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Kinderliturgie | 14. Leben mit der Eucharistie |
 | 5. Gestaltung von Kindermessen |
 | 6. Der Sonntag |
-**4. KLASSE: „DER EINZELNE UND DIE GESELLSCHAFT”**
+**4. KLASSE: „DER EINZELNE UND DIE GESELLSCHAFT“**
 | 4.1. PARTNERSCHAFT ALS CHRISTLICHES ANLIEGEN |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Charakteristika menschlicher Partnerschaft (Solidarität, Toleranz, Gleichwertigkeit, gegenseitige Anerkennung ...) | 11. Gefährdungen der Partnerschaft |
@@ -647,7 +647,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 2. Theologische Begründung von Partnerschaft |
 | 3. Partnerschaft als christliches Anliegen in Hort und Heim | 14. Die Bedeutung des Gesprächs für die Partnerschaft |
 | 4. Partnerschaft in der Kirche |
-| 5. Kind als „Partner” in der kirchlichen Gemeinschaft |
+| 5. Kind als „Partner“ in der kirchlichen Gemeinschaft |
 | 4.2. SINN DER GESCHLECHTLICHKEIT |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Menschliche Geschlechtlichkeit aus christlicher Sicht | 11. Aufklärungsliteratur für das Kind und deren Bewertung |
@@ -673,7 +673,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Die Bedeutung des elterlichen Vorbildes und der elterlichen Glaubensgeschichte für das Leben des Kindes |
 | 5. Wesen der religiösen Erziehung in der Familie |
 | 6. Elternarbeit in Zusammenhang mit religiöser Erziehung |
-| 4.5. BERUF - ARBEIT - FREIZEIT |
+| 4.5. BERUF – ARBEIT – FREIZEIT |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Situation und Probleme der heutigen Berufswelt | 11. Freizeit als freie Zeit für andere |
 | 12. Erholung des ganzen Menschen: Anliegen und Möglichkeiten |
@@ -698,29 +698,29 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Inhalt und Anliegen des 7. Gebotes | 14. Auseinandersetzung mit den Sozialismen dieser Zeit |
 | 5. Einüben sozialen Verhaltens in Hort und Heim |
 | 15. Caritas als Lebenshaltung |
-| 4.8. FRIEDE - GRUNDLAGE MENSCHLICHER GEMEINSCHAFT |
+| 4.8. FRIEDE – GRUNDLAGE MENSCHLICHER GEMEINSCHAFT |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
-| 1. Der Wille zum Frieden als persönliche Grundhaltung | 11. Persönlichkeiten - für den Frieden engagiert |
+| 1. Der Wille zum Frieden als persönliche Grundhaltung | 11. Persönlichkeiten – für den Frieden engagiert |
 | 12. Aktuelle Themen, wie: Gerechter Krieg, Landesverteidigung, Atomwaffe |
 | 2. Das Wesen der christlichen Friedensbotschaft |
 | 3. Christliche Konfliktlösungsvorschläge | 13. Christliche Dokumente zum Thema |
 | 4. Friedenserziehung mit dem Kind (Streitlösung, Versöhnung, Abbau von Aggressionen) |
 | 4.9. IDEOLOGIEN UND WELTANSCHAUUNGEN |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
-| 1. Begriffe: Weltanschauung - Weltbild-Ideologie | 11. Glaube und Wissenschaften (in Beispielen, Unterschiede, Konflikte) |
+| 1. Begriffe: Weltanschauung – Weltbild-Ideologie | 11. Glaube und Wissenschaften (in Beispielen, Unterschiede, Konflikte) |
 | 2. Weltanschauliche Strömungen der Gegenwart und deren Beziehung zum Christentum | 12. Verschiedene Erziehungsansätze und deren Beziehung zu Religion (zB Montessoripädagogik, emanzipatorische Pädagogik) |
 | 3. Das christliche Weltbild |
 | 4. Aufbau eines christlichen Weltbildes im Kind und Jugendlichen |
 | 13. Der durch Weltanschauungen herausgeforderte Glaube |
-| 4.10. KIRCHE - GEMEINSCHAFT DER GETAUFTEN |
+| 4.10. KIRCHE – GEMEINSCHAFT DER GETAUFTEN |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Erfahrungen mit kirchlicher Gemeinschaft | 11. Reich-Gottes-Gleichnisse |
-| 2. Kirche als gesellschaftliche Institution | 12. Eine Kirche - viele Kirchen |
+| 2. Kirche als gesellschaftliche Institution | 12. Eine Kirche – viele Kirchen |
 | 3. Biblische und lehramtliche Aussagen | 13. Das Kirchenbild im Wandel der Geschichte |
 | 4. Kindliches Erleben von Kirche | 14. Kind und Pfarrgemeinde |
 | 5. Heimerziehung als Anliegen der Kirche | 15. Erleben der Kirche im Gottesdienst |
-**5. KLASSE: „LEBEN IN CHRISTLICHER VERANTWORTUNG”**
-| 5.1. RELIGIÖSE ERZIEHUNG - INHALTE UND WEGE |
+**5. KLASSE: „LEBEN IN CHRISTLICHER VERANTWORTUNG“**
+| 5.1. RELIGIÖSE ERZIEHUNG – INHALTE UND WEGE |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Verständnis und Ziele der religiösen Erziehung | 11. Das Glaubenszeugnis des Erziehers |
 | 12. Religiöse Weiterbildung |
@@ -745,15 +745,15 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Methoden der Bibelarbeit, Erzählen, Elementarisieren, Spiel ...) | 13. Elternbildung zum Thema (Bibel in der Familie) |
 | 5. Biblische Texte in Feiern |
 | 6. Gottesverkündigung durch biblische Texte und Inhalte |
-| 5.4. CREDO - BEZEUGUNG DES GLAUBENS |
+| 5.4. CREDO – BEZEUGUNG DES GLAUBENS |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Grundstrukturen und -aussagen des katholischen Credo | 11. Credoformen des jungen Menschen in der heutigen Zeit (Beispiele und Einübung) |
-| 2. Die Bedeutung des Glaubenszeugnisses für das eigene Leben und das der Umwelt | 12. Ursprung und Entwicklung christlicher Konfessionen - im Überblick |
+| 2. Die Bedeutung des Glaubenszeugnisses für das eigene Leben und das der Umwelt | 12. Ursprung und Entwicklung christlicher Konfessionen – im Überblick |
 | 3. Persönlicher und kirchlicher Glaube | 13. Der Glaube an den Schöpfergott |
 | 4. Das Glaubensbekenntnis der großen christlichen Kirchen | 14. Die Ökumene |
 | 15. Die Verschiedengläubigkeit der Kinder/ Jugend im Hort und Heim als erzieherische Aufgabe |
 | 5. Möglichkeiten eines kindgemäßen Glaubensbekenntnisses |
-| 5.5. SAKRAMENTE - BEZEUGUNG DES GLAUBENS IM FEIERN |
+| 5.5. SAKRAMENTE – BEZEUGUNG DES GLAUBENS IM FEIERN |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Sakramente als kirchlicher Lebensvollzug | 11. Heilige Zeichen und Riten in anderen Religionen |
 | 2. Der heilsanzeigende und -schaffende Charakter der Sakramente |
@@ -762,7 +762,7 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 4. Das Feiern von Festen |
 | 5. Sakramentale Erziehung |
 | 6. Inkarnatorische Grundstruktur des Heils: Christus-Kirche-Sakramente |
-| 5.6. DIAKONIE - BEZEUGUNG DES GLAUBENS IN DER TAT |
+| 5.6. DIAKONIE – BEZEUGUNG DES GLAUBENS IN DER TAT |
 | KERNSTOFF: | ERWEITERUNGSSTOFF: |
 | 1. Menschsein in Mitmenschlichkeit | 11. Diakonie als individuelle und gemeindliche Verwirklichung von Glaube, Hoffnung und Liebe |
 | 2. Christsein in brüderlich-schwesterlicher Liebe: Diakonie |
@@ -780,16 +780,16 @@ Die beim Kernstoff angegebenen Inhalte sind nicht mit Stundenthemen identisch. E
 | 5. Ehe und Familie | 13. Persönliches Engagement in der Kirche |
 | 14. Das Problem der Arbeitslosigkeit |
 **VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN (KLASSEN), DIDAKTISCHE GRUNDSÄTZE**
-A. PFLICHTGEGENSTÄNDE
-PÄDAGOGIK
+**A. PFLICHTGEGENSTÄNDE**
+**PÄDAGOGIK**
 **(einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)**
 **Bildungs- und Lehraufgabe:**
 Ziel des Unterrichtes ist es, die Schüler mit den pädagogischen Aussagesystemen, Begriffen und Methoden soweit vertraut zu machen, daß sie die für die Erziehung und Bildung des Heranwachsenden relevanten Problemkreise erkennen, beurteilen und handlungstheoretisch bewältigen können, wobei sowohl fachspezifische als auch fächerübergreifende Aspekte zu berücksichtigen sind.
 Die humanwissenschaftlichen Grundlagen der Erziehung und Bildung, besonders jene der Pädagogischen Psychologie und Pädagogischen Soziologie, sind den künftigen Erziehern so zu vermitteln, daß diese das individuelle Verhalten von Personen, die dynamischen Prozesse innerhalb von Gruppen verschiedenster Altersstufen und Zielsetzungen sowie die Abhängigkeit des pädagogischen Geschehens von anthropogenen Grundlagen, kommunikativen Regulationen sowie soziokulturellen Strukturen verstehen.
 Die Schüler sollen grundlegende Voraussetzungen für folgende Handlungs- und Denkebenen erwerben:
-- - Zielsetzungs-, Begründungs- und Entscheidungskompetenz in unterschiedlichen pädagogischen Situationen;
-- - Fähigkeit zur Reflexion über die Wirksamkeit von pädagogischen Maßnahmen, über den Einsatz von Erziehungs- und Bildungsmittel sowie über den Aufbau pädagogischer Planungen;
-- - Möglichkeit der Realitätsabschätzung von pädagogischen Konzepten insbesondere von Projekten und Programmen im Bereich der Hort- und Heimerziehung mit besonderer Akzentuierung der Führung Jugendlicher.
+- – Zielsetzungs-, Begründungs- und Entscheidungskompetenz in unterschiedlichen pädagogischen Situationen;
+- – Fähigkeit zur Reflexion über die Wirksamkeit von pädagogischen Maßnahmen, über den Einsatz von Erziehungs- und Bildungsmittel sowie über den Aufbau pädagogischer Planungen;
+- – Möglichkeit der Realitätsabschätzung von pädagogischen Konzepten insbesondere von Projekten und Programmen im Bereich der Hort- und Heimerziehung mit besonderer Akzentuierung der Führung Jugendlicher.
 Im Bereich der Philosophie sind die Schüler mit den wesentlichen Problemen des Denkens und Wertens und deren vielfältigen Lösungsversuchen unter besonderer Berücksichtigung ihrer Relevanz für pädagogische Fragestellungen und Zielsetzungen bekannt zu machen. Die Logik soll die Schüler soweit mit den allgemeinen Denkformen vertraut werden lassen, daß sie bewußter denken, die Richtigkeit von Behauptungen beurteilen und sachliche Argumentationsebenen selbständig finden können.
 Durch Kenntnisse der Kulturanthropologie und der Geschichte der Pädagogik angeregt, sollen die Schüler in kritischer Auseinandersetzung mit Wertsystemen und Normen verschiedener Kulturen und Epochen zu einem selbständig strukturierten Welt- und Menschenbild, zu persönlichen Standpunkten innerhalb der pluralen Welt und zur Reflexion ihrer aktuellen beruflichen Situation gelangen.
 Einblicke in humanwissenschaftliche Fachliteratur sollen die Schüler zu vertiefter Auseinandersetzung mit wissenschaftlichen Ergebnissen und zu selbständigem Bildungswerb befähigen.
@@ -810,9 +810,9 @@ Eine einstündige Schularbeit je Semester.
 Entwicklungspsychologie des Kindes bis zum Ende des Grundschulalters; Verlauf und Bedeutung der Entwicklung als Voraussetzungswissen für pädagogisches Handeln und Verstehen; die Dimensionen der Entwicklung; prä-, peri- und postnatale Fakten, die Bedeutung des Säuglingsalters und der frühestens Kindheit; Auswirkungen frühkindlicher Deprivation.
 Biologische Grundlagen des menschlichen Verhaltens und der menschlichen Entwicklung; grundlegende Begriffe der Ethologie.
 Erziehung und Bildung in der frühen Kindheit:
-- - Beziehung, Prozesse und Probleme in der Familie und in den Institutionen der Fremdversorgung;
-- - die wichtigsten Fragenkreise der Kleinkindpädagogik;
-- - Verhaltensauffälligkeiten im Kleinkindalter.
+- – Beziehung, Prozesse und Probleme in der Familie und in den Institutionen der Fremdversorgung;
+- – die wichtigsten Fragenkreise der Kleinkindpädagogik;
+- – Verhaltensauffälligkeiten im Kleinkindalter.
 Erziehung und Bildung des Grundschulkindes: Schulfähigkeit, Hort- und Heimfähigkeit; Eigenart der Gruppenbildung und der Spielsituationen; Einblick in die Lehrpläne und die Methoden der Grundschule.
 Die Situation des Grundschulkindes in Hort und Heim: Spiel, Arbeit, Leistung; emotionales, soziales und schulisches Lernen, Wertetraining; Freizeit, Medien, Konsum, Sexualität, Kreativität, Politische Bildung ua. Verhaltensauffälligkeiten im Grundschulalter.
 Intentionen und Möglichkeiten der Elternarbeit.
@@ -846,7 +846,7 @@ Drei Schularbeiten im Unterrichtsjahr, davon zwei zweistündig und eine dreistü
 **Didaktische Grundsätze:**
 Der Unterricht in Pädagogik an der Bildungsanstalt für Sozialpädagogik soll die Schüler befähigen, die gewonnenen Einsichten und das erworbene Wissen in erzieherisches Tun umzusetzen. Daher muß der Unterricht stets sowohl den schülerzentrierten Ansatz, als auch die konkrete Dimension pädagogischer Situationen berücksichtigen. Diese erfahrungsorientierten Grundlagen sollen die Schüler auch dazu führen, pädagogisches Geschehen im Hinblick auf seine Struktur und seine Gesetzmäßigkeiten durchschauen zu können.
 Daher streben Auswahl und Aufbau des Lehrstoffes, vor allem in den unteren Klassen, keine strenge Systematisierung an, sondern orientieren sich am Erlebnishintergrund und an den konkreten Erfahrungen der Schüler. Dabei sind die jeweiligen Gegebenheiten der Klassengemeinschaft im Hinblick auf soziales Lernen zu berücksichtigen und entsprechende Hilfen zur Aufarbeitung von Konflikten zu geben.
-Die methodische Gestaltung des Unterrichtes hat auf das Abstraktionsniveau der Schüler und auf fächerübergreifende Themenkreise Rücksicht zu nehmen. Um die notwendige Konzentration der Pflichtgegenstände Pädagogik, Didaktik - allenfalls Heil- und Sonderpädagogik - sowie Hort- und Heimpraxis zu gewährleisten, sind nachweislich Besprechungen der zuständigen Lehrer abzuhalten. Gegebenenfalls ist auch mit den Lehren anderer Unterrichtsgegenstände sowie mit den Praxisstätten Kontakt aufzunehmen.
+Die methodische Gestaltung des Unterrichtes hat auf das Abstraktionsniveau der Schüler und auf fächerübergreifende Themenkreise Rücksicht zu nehmen. Um die notwendige Konzentration der Pflichtgegenstände Pädagogik, Didaktik – allenfalls Heil- und Sonderpädagogik – sowie Hort- und Heimpraxis zu gewährleisten, sind nachweislich Besprechungen der zuständigen Lehrer abzuhalten. Gegebenenfalls ist auch mit den Lehren anderer Unterrichtsgegenstände sowie mit den Praxisstätten Kontakt aufzunehmen.
 Wiederholungen von Stoffeinheiten erklären sich aus der Tatsache, daß der Unterrichtsgegenstand Pädagogik als aufbauendes Fach zu betrachten ist; daher sind bestimmte Stoffgebiete fortschreitend auf einer jeweils höheren Ebene zu erläutern. Dabei ist repräsentative Fachliteratur heranzuziehen und kritisch auszuwerten. Auf den Aufbau von Leseinteresse, Lesegewohnheiten und einer individuellen humanwissenschaftlichen wie berufsrelevanten Bibliographie ist Bedacht zu nehmen.
 Die Konkretisierung des Pädagogikunterrichtes ist fallweise durch einschlägige Lehrausgänge und Hospitationen zu sichern.
 Die Unterrichtseinheiten, die der Philosophie gewidmet sind, haben die Aufgaben, Anregungen aus dem Erfahrungskreis der Schüler aufzunehmen und darauf aufbauend, soweit als möglich an das Philosophieren heranzuführen. Wichtig ist nicht sosehr die Anhäufung von Kenntnissen, sondern die Weckung und das Wachhalten des Interesses an der Philosophie. Durch das philosophische Fragen soll die Fähigkeit zur Reflexion entwickelt und die Fähigkeit zur Zusammenschau gefördert werden. Die Lehrabschnitte der Logik sind lebensorientiert und altersadäquat zu gestalten. Dabei ist zu Klarheit und Sachlichkeit auch in Diskussion und Teamarbeit zu erziehen. Systematische Philosophiegeschichte wird nicht gelehrt. Der problemgeschichtliche Aspekt gibt die Möglichkeit auf bedeutende Denker, insbesondere auf deren pädagogische Ansätze hinzuweisen.
@@ -861,11 +861,11 @@ Im Hinblick auf den Lehrstoff sind die 3. und 4. Klasse als didaktische Einheit 
 In der 4. Klasse ist besonderer Wert auf das integrative Verstehen komplexer Prozesse aus der Sicht verschiedener Fachrichtungen zu legen. Darauf aufbauend sollen sich die Schüler darin üben, ursächliche Zusammenhänge im Verhalten der Menschen bzw. in der Sachlogik pädagogischen Geschehens aufzufinden sowie die Möglichkeiten und Grenzen erzieherischer Maßnahmen zu erkennen.
 Für das Sammeln von Informationen und als Hilfe für selbständiges Arbeiten und kritisches Auseinandersetzen ist die Verwendung einschlägiger Fachliteratur zu forcieren.
 Der Unterricht in der 5. Klasse hat die Aufgabe, das erworbene Wissen der Schüler zusammenzufassen. Dies geschieht
-- - durch seminaristische Arbeiten (Partner- und Gruppenarbeiten unter Betonung der Selbständigkeit und Eigenständigkeit der Schüler) und in individuellen Arbeiten;
-- - durch aktuelle Problemstellungen; in differenzierter Auseinandersetzung sollten originäre Problemlösungen entwickelt werden können (dabei ist den Schülern die Effektivität von gruppendynamischen Vorgängen sowie die Rolle des Gruppenleiters für die Bewältigung von Konflikten bewußt zu machen);
-- - durch Zusammenschau der gesamten Wirklichkeit der Hort- und Heimerziehung;
-- - durch Projektaufgaben unter Ausnützung der Konzentration des Unterrichtes mehrerer Unterrichtsgegenstände (dabei ist auf die Motivierung der Schüler zu späterer selbstverantwortlicher Weiterbildung hinzuarbeiten).
-HEIL- UND SONDERPÄDAGOGIK
+- – durch seminaristische Arbeiten (Partner- und Gruppenarbeiten unter Betonung der Selbständigkeit und Eigenständigkeit der Schüler) und in individuellen Arbeiten;
+- – durch aktuelle Problemstellungen; in differenzierter Auseinandersetzung sollten originäre Problemlösungen entwickelt werden können (dabei ist den Schülern die Effektivität von gruppendynamischen Vorgängen sowie die Rolle des Gruppenleiters für die Bewältigung von Konflikten bewußt zu machen);
+- – durch Zusammenschau der gesamten Wirklichkeit der Hort- und Heimerziehung;
+- – durch Projektaufgaben unter Ausnützung der Konzentration des Unterrichtes mehrerer Unterrichtsgegenstände (dabei ist auf die Motivierung der Schüler zu späterer selbstverantwortlicher Weiterbildung hinzuarbeiten).
+**HEIL- UND SONDERPÄDAGOGIK**
 **Bildungs- und Lehraufgabe:**
 Ziel des Unterrichtes ist es, die Schüler mit den Grundtatsachen der Heil- und Sonderpädagogik vertraut zu machen, um eine offene und tolerante Haltung Behinderten gegenüber sowie Interesse für deren Bedürfnisse und Probleme zu wecken.
 Die biologischen, psychologischen und soziologischen Voraussetzungen der Entstehung von Behinderungen sind in ihren Grundzügen so zu vermitteln, daß die Schüler die Bedeutung nicht nur der einzelnen Faktoren, sondern auch des Zusammenwirkens mehrerer Faktoren (multifaktorielle Bedingtheit) im Hinblick auf den Umfang und die Schwere der Beeinträchtigung erkennen.
@@ -883,20 +883,20 @@ Sprachstörungen; Beurteilung der Aussagen von Kindern; Differentialdiagnose von
 Kenntnis der wichtigsten heilpädagogischen Institutionen in Österreich und deren Aufgabenbereich.
 **Didaktische Grundsätze:**
 Zu den Unterrichtsgegenständen Pädagogik, Didaktik, Hort- und Heimpraxis, Biologie und Umweltkunde sowie Gesundheitslehre sind Querverbindungen herzustellen, um den Schülern die meist nur graduellen und nicht prinzipiellen Unterschiede zwischen normaler und auffälliger Entwicklung bewußt zu machen. Dadurch soll auch die Gefahr vermieden werden, daß das einschlägige Fachwissen zu vorschnellen, eigenmächtigen Diagnosestellungen verleitet und Vorurteile hervorruft.
-Der Unterricht soll Demonstrationen mit Fallbesprechungen (unter Einbeziehung der Medien) gemäß dem Prinzip des Individualisierens miteinschließen. Bei der Beschreibung der Zustandsbilder sind jeweils spezielle Ursachen, Erscheinungsformen und entsprechende Möglichkeiten heilpädagogischer Behandlung aufzuzeigen, dabei ist der Standpunkt zu betonen, daß in erster Linie das Kind und nicht die Behinderung Beachtung verdient. Durch das Sachwissen soll auch eine emotionale sowie ethisch-sittliche Haltung des Respektes und der Toleranz gegenüber „anderen” geübt und gefestigt werden.
+Der Unterricht soll Demonstrationen mit Fallbesprechungen (unter Einbeziehung der Medien) gemäß dem Prinzip des Individualisierens miteinschließen. Bei der Beschreibung der Zustandsbilder sind jeweils spezielle Ursachen, Erscheinungsformen und entsprechende Möglichkeiten heilpädagogischer Behandlung aufzuzeigen, dabei ist der Standpunkt zu betonen, daß in erster Linie das Kind und nicht die Behinderung Beachtung verdient. Durch das Sachwissen soll auch eine emotionale sowie ethisch-sittliche Haltung des Respektes und der Toleranz gegenüber „anderen“ geübt und gefestigt werden.
 Für manche Schüler kann der Unterricht in Heil- und Sonderpädagogik Entscheidungshilfe bieten und Motivation sein für eine weitere Ausbildung zum Sondererzieher.
-DIDAKTIK
+**DIDAKTIK**
 **(insbesondere Didaktik der Hort- und Heimerziehung)**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht soll die künftigen Erzieher dazu befähigen, die Erziehungs- und Bildungsarbeit in Horten und Heimen für Kinder und Jugendliche sowie in der außerschulischen Jugendarbeit auf Grund ihres Wissens um die Ziele, Einflußfaktoren und konkreten Realisierungsmöglichkeiten eigenverantwortlich zu planen, geeignete Methoden zu entwickeln und diese auf ihre Wirksamkeit zu reflektieren. Dazu gehören unter anderem:
-- - Überblick über das gesamte sozialpädagogische Berufsfeld unter besonderer Berücksichtigung der institutionellen Pädagogik;
-- - Wissen um die Möglichkeiten bzw. Grenzen und aktuellen Probleme institutioneller Pädagogik;
-- - Einsicht in die Komplexität des Lebensraumes „Heim” als einem vernetzten System;
-- - Befähigung zur Umsetzung humanwissenschaftlicher Erkenntnisse in berufspraktisches Handeln; Verringerung des Theorie-Praxis-Gefälles;
-- - Befähigung zur Planung der Erziehungs- und Bildungsarbeit, zur Motivation von Kindern und Jugendlichen zur Auslösung und Begleitung von Lernprozessen, zur Persönlichkeitsbildung in allen ihren Teilbereichen, zur Entwicklung spezieller Stütz- und Fördermaßnahmen ua.;
-- - Befähigung zur Arbeit in einem Team, zur Steuerung von Gruppenprozessen, zur Gesprächsführung und Kontaktlösung;
-- - Kenntnis berufsbezogener Fachliteratur sowie geeigneter Bildungsmittel und Materialien für die praktische Arbeit;
-- - Reflexion, Analyse und Aufarbeitung der in der Hort- und Heimpraxis gewonnenen Erfahrungen.
+- – Überblick über das gesamte sozialpädagogische Berufsfeld unter besonderer Berücksichtigung der institutionellen Pädagogik;
+- – Wissen um die Möglichkeiten bzw. Grenzen und aktuellen Probleme institutioneller Pädagogik;
+- – Einsicht in die Komplexität des Lebensraumes „Heim“ als einem vernetzten System;
+- – Befähigung zur Umsetzung humanwissenschaftlicher Erkenntnisse in berufspraktisches Handeln; Verringerung des Theorie-Praxis-Gefälles;
+- – Befähigung zur Planung der Erziehungs- und Bildungsarbeit, zur Motivation von Kindern und Jugendlichen zur Auslösung und Begleitung von Lernprozessen, zur Persönlichkeitsbildung in allen ihren Teilbereichen, zur Entwicklung spezieller Stütz- und Fördermaßnahmen ua.;
+- – Befähigung zur Arbeit in einem Team, zur Steuerung von Gruppenprozessen, zur Gesprächsführung und Kontaktlösung;
+- – Kenntnis berufsbezogener Fachliteratur sowie geeigneter Bildungsmittel und Materialien für die praktische Arbeit;
+- – Reflexion, Analyse und Aufarbeitung der in der Hort- und Heimpraxis gewonnenen Erfahrungen.
 **Lehrstoff:**
 1. Klasse (in Verbindung mit Hort- und Heimpraxis):
 Überblick über die Spiel- und Beschäftigungsformen für Kinder und Jugendliche mit ausgewählten praktischen Übungen.
@@ -916,7 +916,7 @@ Fortführung und Erweiterung fachspezifischer Sammlungen von Materialien und Spi
 Schriftliche Arbeiten:
 Eine einstündige Schularbeit pro Semester.
 3. Klasse:
-Auseinandersetzung mit Grundkenntnisse der Gruppendynamik und Gruppenpädagogik, um Gruppenphänomene besser erkennen und Gruppenprozesse gezielter steuern zu können: Gruppe als sozialer Lebens- und Lernraum - Eingliederung.
+Auseinandersetzung mit Grundkenntnisse der Gruppendynamik und Gruppenpädagogik, um Gruppenphänomene besser erkennen und Gruppenprozesse gezielter steuern zu können: Gruppe als sozialer Lebens- und Lernraum – Eingliederung.
 Kenntnis verschiedener administrativer und organisatorischer Voraussetzungen für die Sicherung eines effektiven Erziehungs- und Bildungsprozesses.
 Einführung in Methoden der Verhaltensbeobachtung und Verhaltensbeschreibung als Voraussetzung verantwortlichen pädagogischen Handelns.
 Vertiefte und weiterführende Auseinandersetzungen mit den Faktoren und Maßnahmen, die die Erziehung beeinflussen, deren Wirksamkeit, ihren konkreten Anwendungsmöglichkeiten und Grenzen.
@@ -943,7 +943,7 @@ Zwei einstündige Schularbeiten im 1. Semester.
 Eine zweistündige Schularbeiten im 2. Semester.
 5. Klasse:
 Positive Möglichkeiten und Grenzen der Hort- und Heimerziehung; Möglichkeiten zur Vermeidung bzw. Verringerung systemimmanenter Gefahren.
-Grundlagen demokratischer Prinzipien und deren Umsetzungsmöglichkeiten bei Kindern und Jugendlichen in sozialpädagogischen Einrichtungen bzw im Berufsfeld.
+Grundlagen demokratischer Prinzipien und deren Umsetzungsmöglichkeiten bei Kindern und Jugendlichen in sozialpädagogischen Einrichtungen bzw. im Berufsfeld.
 Interdisziplinäre Zusammenarbeit mit anderen Institutionen und Fachexperten (Sozialarbeitern, Therapeuten, Ärzten, Kliniken ua).
 Methoden zur kompensatorischen Förderung einzelner Kinder.
 Überblick über charakteristische Erziehungssituationen in sozialpädagogischen Einrichtungen: Möglichkeiten der Vorbereitung der jungen Menschen auf die spätere Lebensführung; Beendigung des Heimaufenthaltes, Entlassung und Nachbetreuung.
@@ -958,7 +958,7 @@ Die Fähigkeit zur Reflexion soll durch Überprüfung der Angemessenheit und Eff
 Für das Sammeln von Informationen und als Hilfe für eigenständiges Arbeiten und die kritische Auseinandersetzung mit verschiedenen didaktisch-methodischen Modellen ist die Verwendung einschlägiger Fachliteratur in allen Klassen notwendig. Anleitungen zur mündlichen und schriftlichen Auseinandersetzung mit berufsbezogenen Themen sollen angeboten und fachorientierte Lehrausgänge durchgeführt werden.
 Querverbindungen zu allen Unterrichtsgegenständen, die den sachlogischen Aufbau des Bildungsgutes lehren, sind herzustellen. Insbesondere ist eine enge Verbindung zu den Unterrichtsgegenständen Hort- und Heimpraxis, Pädagogik, Heil- und Sonderpädagogik sowie den musischen Ausbildungsbereichen zu sichern.
 Der Lehrer soll den Schülern seine Wahl entsprechender Methoden transparent machen, dabei soll er sowohl das Prinzip der Methodenfreiheit als auch das der Methodengerechtheit beispielhaft vertreten.
-HORT- UND HEIMPRAXIS
+**HORT- UND HEIMPRAXIS**
 **Bildungs- und Lehraufgabe:**
 Zentrales Anliegen des Unterrichts ist es, die Schüler zu befähigen, die Erziehungs- und Bildungsarbeit in Horten, Heimen und anderen sozialpädagogischen Einrichtungen für Kinder und Jugendliche sowie in der außerschulischen Jugendarbeit dem jeweiligen Stand der Didaktik entsprechend zu gestalten, sowie die sonstigen Berufsaufgaben eines Erziehers zu bewältigen. Im Hinblick darauf müssen jedenfalls alle Bereiche des Lehrstoffes erarbeitet werden, die für diese umfassende Erziehungs- und Bildungsarbeit erforderlich sind.
 Praktische Erfahrungen und anschauliche Informationen über die verschiedenen Bereiche sozialpädagogischer Tätigkeit sollen den Schülern Gelegenheit zur Orientierung über die mannigfachen Arbeitsbereiche des Erziehers bieten und sie zu einer vertieften Auseinandersetzung mit Erziehertätigkeit sensibilisieren.
@@ -991,45 +991,45 @@ Gezielter Einsatz von Bildungs- und Arbeitsmitteln und anderer Medien.
 Die Schüler sollen die unterschiedlichen Erwartungen und Forderungen von Familie und Schule an den Hort, die Tagesheimstätte und das Heim kritisch überprüfen lernen. Vor allem sollen sie deren Auswirkungen auf die pädagogische Arbeit in der Praxis in Planung und Durchführung grundsätzlich berücksichtigen.
 Einübung wünschenswerten Erzieherverhaltens. Einblick in verschiedene Berufsaufgaben des Erziehers sowie diverse administrative Arbeiten. Nach Möglichkeit Teilnahme an Arbeitsbesprechungen des Leiters mit den Erziehern und an Vorhaben der Zusammenarbeit mit Eltern und Lehrern. Fallweises Hospitieren mit konkreter Aufgabenstellung und schriftlichen bzw. mündlichen Berichten als Grundlage einschlägiger Praxisanalysen. Dabei vertieftes Kennenlernen der Zielsetzungen in Horten, Heimen und ähnlichen sozialpädagogischen Institutionen sowie eingehendes Erleben ihrer Arbeitsweisen und praktischen Arbeit. Auswertung bzw. Vorbereitung der Ferialpraxis.
 Drei Praxiswochen im Heim.
-Drei Wochen Ferialpraxis in Tagesheimstätten, Ferienlagern, - heimen oder ähnlichen sozialpädagogischen Institutionen.
+Drei Wochen Ferialpraxis in Tagesheimstätten, Ferienlagern, – heimen oder ähnlichen sozialpädagogischen Institutionen.
 5. Klasse:
 Kennenlernen ausgewählter sozialpädagogischer Arbeitsbereiche; fallweises Hospitieren mit dem Ziel einer vertieften Einsicht und Zusammenschau hinsichtlich methodisch-didaktischer Aspekte einerseits und des Ablaufes von Gruppenprozessen andererseits.
 Weitgehend selbständiges Praktizieren bei Kindern und Jugendlichen in verschiedenen sozialpädagogischen Institutionen insbesondere Horten und Heimen, praktische Erprobung der erworbenen theoretischen und methodisch-didaktischen Kenntnisse anhand ausgewählter berufspraktischer Aufgabenstellungen und Problemsituationen. Vertiefe Auseinandersetzung mit verschiedenen Formen der schriftlichen Planung und deren Realisierung; Durchführung und Auswertung von komplexeren Gruppenunternehmungen und Freizeitprojekten.
 Durchführung eigenständiger, planmäßiger Beobachtung und pädagogisch wertvoller, zweckmäßiger Aufzeichnungen für die Reflexion; spezielle Kasuistik; Befähigung zur gezielten kompensatorischen Förderung bzw. zur Integration einzelner Kinder insbesondere verhaltensauffälliger oder leicht behinderter Kinder, Kinder mit Entwicklungsrückständen oder mit Spezialbegabungen in die Gruppe.
-Übungen zur Gesprächsführung; Sensibilisierungstraining; Kontakttraining; Kreativitätstraining ua. Nach Möglichkeit Einbeziehung in die Besprechungen des „Erzieherteams”; Mitwirken bei der Zusammenarbeit mit Eltern und Vertretern der Schule.
+Übungen zur Gesprächsführung; Sensibilisierungstraining; Kontakttraining; Kreativitätstraining ua. Nach Möglichkeit Einbeziehung in die Besprechungen des „Erzieherteams“; Mitwirken bei der Zusammenarbeit mit Eltern und Vertretern der Schule.
 Zwei Praxiswochen im 1. Semester mit dem Ziel selbständiger Arbeitsplanung und Arbeitsgestaltung.
 **Didaktische Grundsätze:**
 Der Unterricht in Hort- und Heimpraxis soll von den individuellen Beobachtungen und Erfahrungen der Schüler ausgehen. Regelmäßige und kritische Analysen der Beobachtung vorbildlich gestalteter Gruppenarbeit in Horten und Heimen und des eigenen Tuns stellen eine wesentliche Lernvoraussetzung dar.
 Um von Anfang an die besonders enge Wechselbeziehung zwischen Theorie und Praxis zu gewährleisten, sollen die Unterrichtsgegenstände Didaktik sowie Hort- und Heimpraxis in der 1. Klasse von einem Lehrer unterrichtet werden. Das Blocken von Unterrichtsstunden aus didaktischen Gründen ist in der 1. und 2. Klasse wünschenswert.
 Besprechung der Vorbereitung, regelmäßige Betreuung der Praxisversuche und individuelle Nachbesprechung sowie Niederschriften über die speziellen Aufgaben sollten den Unterrichtsertrag sichern helfen.
-Durch praktische Übungen im Verhaltenstraining - auch unter Verwendung audio-visueller Medien - soll wünschenswertes Erzieherverhalten angestrebt bzw. eingeübt werden.
+Durch praktische Übungen im Verhaltenstraining – auch unter Verwendung audio-visueller Medien – soll wünschenswertes Erzieherverhalten angestrebt bzw. eingeübt werden.
 Die vorgesehenen Praxiswochen sind so vorzubereiten und durchzuführen, daß ihre pädagogische und didaktische Effektivität gewährleistet ist. Insbesondere ist auf eine gewissenhafte begleitende Kontrolle zu achten.
 Um die notwendige Kooperation und Konzentration der Pflichtgegenstände Hort- und Heimpraxis, Didaktik und Pädagogik, allenfalls Heil- und Sonderpädagogik, zu erreichen, sind Besprechungen der zuständigen Lehrer und Erzieher abzuhalten. Im Hinblick auf die speziellen didaktischen Fragen sollten auch Kontakte mit den Lehrern aller übrigen Unterrichtsgegenstände gepflogen werden.
-DEUTSCH
+**DEUTSCH**
 **(einschließlich Sprecherziehung, Kinder- und Jugendliteratur)**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht in Deutsch soll sowohl unter fachspezifischen als auch fächerübergreifenden Aspekten zur Sicherheit und Gewandtheit im mündlichen und schriftlichen Gebrauch der Sprache führen. Er soll befähigen, Erlebtes, Erfahrenes und eigene Gedankengänge klar darzustellen. Dabei sind folgende Lernziele zu berücksichtigen:
-- - kritische Sprachbetrachtung
-- - Pflege berufsspezifischer Kommunikationsformen
-- - standortsprachliche Kompetenz beim Lesen und Schreiben
-- - sinnerfassendes und sinnvermittelndes Lesen
-- - Kenntnisse der Textgrammatik
-- - Förderung der Schreibrichtigkeit
-- - Erkennen sprachlicher Strukturen und ihrer Funktion
-- - Lektüre fiktionaler und nichtfiktionaler, deutschsprachiger und fremdsprachiger Texte
-- - Überblick über die zeitbezogene Einordnung von Texten, unter vorrangiger Behandlung österreichischer Texte
-- - Förderung des Verständnisses für den ästhetischen Wert von Texten
-- - selbständiges Auseinandersetzen mit Texten durch die den Schüler zur kritischen Stellungnahme - auch im Hinblick auf die Erteilung der Lernhilfe
-- - Kenntnis von ausgewählten Werken der Kinder- und Jugendliteratur
-- - Vermittlung von Kriterien zur Beurteilung von Kinder- und Jugendliteratur
-- - Einsicht in die Bedeutung von Hort und Heim für die Verbreitung von adäquater Kinder- und Jugendliteratur (auch im Wege der Elternberatung)
-- - Bewußtmachen der Mitverantwortung des Hortes und Heimes für die sprachliche und somit sozio-kulturelle Entwicklung der Kinder
-- - Analyse und Beurteilung sprachlicher Äußerungen
-- - Vorbereitung auf gezielte Lernhilfe im Bereich der deutschen Sprache bei Kindern und Jugendlichen.
+- – kritische Sprachbetrachtung
+- – Pflege berufsspezifischer Kommunikationsformen
+- – standortsprachliche Kompetenz beim Lesen und Schreiben
+- – sinnerfassendes und sinnvermittelndes Lesen
+- – Kenntnisse der Textgrammatik
+- – Förderung der Schreibrichtigkeit
+- – Erkennen sprachlicher Strukturen und ihrer Funktion
+- – Lektüre fiktionaler und nichtfiktionaler, deutschsprachiger und fremdsprachiger Texte
+- – Überblick über die zeitbezogene Einordnung von Texten, unter vorrangiger Behandlung österreichischer Texte
+- – Förderung des Verständnisses für den ästhetischen Wert von Texten
+- – selbständiges Auseinandersetzen mit Texten durch die den Schüler zur kritischen Stellungnahme – auch im Hinblick auf die Erteilung der Lernhilfe
+- – Kenntnis von ausgewählten Werken der Kinder- und Jugendliteratur
+- – Vermittlung von Kriterien zur Beurteilung von Kinder- und Jugendliteratur
+- – Einsicht in die Bedeutung von Hort und Heim für die Verbreitung von adäquater Kinder- und Jugendliteratur (auch im Wege der Elternberatung)
+- – Bewußtmachen der Mitverantwortung des Hortes und Heimes für die sprachliche und somit sozio-kulturelle Entwicklung der Kinder
+- – Analyse und Beurteilung sprachlicher Äußerungen
+- – Vorbereitung auf gezielte Lernhilfe im Bereich der deutschen Sprache bei Kindern und Jugendlichen.
 **Lehrstoff:**
 1. Klasse:
 Sprachpflege und Sprecherziehung:
-Grundlage der Sprech- und Vortragstechnik. Üben des dialektfreien Sprechens, des Vorlesens und Erzählens. Vortragen - zum Teil auch auswendig gelernter - Textstellen in Prosa und Versen (Kinderreime, Märchen, phantastische Geschichten usw.)
+Grundlage der Sprech- und Vortragstechnik. Üben des dialektfreien Sprechens, des Vorlesens und Erzählens. Vortragen – zum Teil auch auswendig gelernter – Textstellen in Prosa und Versen (Kinderreime, Märchen, phantastische Geschichten usw.)
 Vorübungen zu Referaten und zu Diskussionen. Erproben verschiedener Gesprächsformen.
 Kinder- und Jugendliteratur:
 Einige Werke aus der dem Alter der Schüler gemäßen Jugendliteratur (unter Berücksichtigung der wichtigsten Gattungen) als Ausgangspunkt für eine kritische Stellungnahme. Das Kinderbuch in seinen Formen und Themenkreisen; Märchen, Sage. Sammeln von Reimen und Geschichten.
@@ -1088,7 +1088,7 @@ Tendenz der modernen Kinder- und Jugendliteratur. Kinder- und Jugendliteratur in
 Jugendzeitschriften. Brückenliteratur. Themen- und Gattungsvergleiche zwischen Kinder- und Jugendliteratur und Erwachsenenliteratur.
 Lektüre und Textbetrachtung:
 Textbeispiele von 1848 bis zum Ersten Weltkrieg als Spiegelbild der Zeit (Realismus, Naturalismus, Impressionismus, Expressionismus usw.) unter besonderer Berücksichtigung des österreichischen Beitrages zum deutschsprachigen Schrifttum. Werke der zeitgenössischen Literatur.
-Randbereiche der Literatur (Unterhaltungsliteratur, Reiseromane, Kriminalromane) - Kriterien zur Beurteilung von Kitsch und Schund.
+Randbereiche der Literatur (Unterhaltungsliteratur, Reiseromane, Kriminalromane) – Kriterien zur Beurteilung von Kitsch und Schund.
 Sprach- und Stilkunde, Rechtschreibung:
 Wechselwirkung zwischen Sprach- und Gesellschaftsform, Herkunftssprache, Sprache des Kindes. Sprachstörungen, Sprachspiele.
 Wirkungsanalyse und Konsumgewohnheiten im Rahmen der Massenmedien.
@@ -1130,10 +1130,10 @@ Die Erscheinungsformen der Kinder- und Jugendliteratur in den verschiedenen Medi
 Sprach- und Stilkunde, Rechtschreibung:
 Sprachlehre soll die Reflexion grammatischer Phänomene, dem persönlichen Sprachgebrauch sowie der Analyse und Beurteilung sprachlicher Äußerung dienen. Auch bei der Interpretation soll eine grammatisch-stilistische Betrachtungsweise und ihre kommunikative Intention zum Tragen kommen. Sprachlehre und Rechtschreibung sollen den Deutschunterricht ganzheitlich durchdringen. Partnerarbeit soll die Einübung in die Lernhilfe fördern.
 Bei Lehraufgaben, die sowohl Gegenstand des Deutschunterrichtes als auch des Unterrichtes in Didaktik sowie Hort- und Heimpraxis sind, ist enge Zusammenarbeit der betreffenden Lehrer erforderlich.
-LEBENDE FREMDSPRACHE
-(Englisch)
+**LEBENDE FREMDSPRACHE**
+**(Englisch)**
 **Bildungs- und Lehraufgabe:**
-Wichtigstes Ziel des Englischunterrichtes an Bildungsanstalten - neben fachspezifischen und fächerübergreifenden Aspekten - ist der Aufbau einer entsprechenden Kommunikationsfähigkeit, der die Fertigkeiten des Hörverstehens, des Sprechens, des Leseverstehens und des schriftlichen Ausdruckes zu Grunde liegen. Dadurch sollen die Schüler in die Lage versetzt werden, in der Fremdsprache situationsgerecht zu handeln, das heißt Gehörtes und Gelesenes zu verstehen und sich mündlich und schriftlich richtig auszudrücken.
+Wichtigstes Ziel des Englischunterrichtes an Bildungsanstalten – neben fachspezifischen und fächerübergreifenden Aspekten – ist der Aufbau einer entsprechenden Kommunikationsfähigkeit, der die Fertigkeiten des Hörverstehens, des Sprechens, des Leseverstehens und des schriftlichen Ausdruckes zu Grunde liegen. Dadurch sollen die Schüler in die Lage versetzt werden, in der Fremdsprache situationsgerecht zu handeln, das heißt Gehörtes und Gelesenes zu verstehen und sich mündlich und schriftlich richtig auszudrücken.
 Hörverstehen:
 Die Schüler sollen imstande sein, gesprochene Sprache vor allem in direktem Kontakt zu verstehen.
 Sprechen:
@@ -1225,14 +1225,14 @@ Der richtigen Lautbildung, Tonführung und dem Sprechrhythmus (zB Schwachtonform
 Die Schüler sollen den Wortschatz und die Kenntnis idiomatischer Wendungen im Unterrichtsgespräch und bei der Lektüre erwerben. Durch Beschäftigung mit verschiedenen Themenbereichen muß der Grundwortschatz stetig und konzentrisch erweitert werden. Der zu aktivierende Wortschatz ist vom Lehrer auszuwählen und durch ständiges, abwechslungsreiches Wiederholen und anwenden in lebensnahen Gesprächssituationen im Gedächtnis der Schüler zu verankern. Nach Bedarf können Wörter, Wortgruppen und Redewendungen nach verschiedenen Gesichtspunkten, wie Sachgebiete und Wortfelder, sinnverwandte Wörter, Gegensatzpaare, assoziatives Zuordnen von Wörtern zu einem Grundwort ua. geordnet werden. Das Erarbeiten unbekannter Wörter erfolgt weitgehend durch Erklärung und Umschreibung, wozu ein methodisch geeignetes einsprachiges Wörterbuch unentbehrlich ist.
 Zum Hör- und Leseverstehen:
 Zur Unterstützung des Hörverstehens sollten entsprechende Methoden berücksichtigt werden:
-- 1. In der Vorentlastungsphase: Bildimpuls; „brainstorming”;
-„advance organizers” (Leitfragen) - „pre-questions”;
-„key-words” mit deren Hilfe eine Geschichte vor dem Hören oder Lesen erraten werden soll.
-- 2. Während des Hörens: „multiple-choice” - Fragen (auch nach dem Hören möglich); „gap-textes” - Lückentexte (zB Lieder); „note-taking”.
-- 3. Nach dem Hören: (mündlich oder schriftlich möglich): zB bei „open-ended texts” einen Schluß finden; einen anderen Schluß finden als den, der vorgegeben ist; „summary”.
+- 1. In der Vorentlastungsphase: Bildimpuls; „brainstorming“;
+„advance organizers“ (Leitfragen) – „pre-questions“;
+„key-words“ mit deren Hilfe eine Geschichte vor dem Hören oder Lesen erraten werden soll.
+- 2. Während des Hörens: „multiple-choice“ – Fragen (auch nach dem Hören möglich); „gap-textes“ – Lückentexte (zB Lieder); „note-taking“.
+- 3. Nach dem Hören: (mündlich oder schriftlich möglich): zB bei „open-ended texts“ einen Schluß finden; einen anderen Schluß finden als den, der vorgegeben ist; „summary“.
 Ausgehend von Zielvorstellungen, wonach erworbene Sprachkenntnisse für den zukünftigen Benützer der Fremdsprache von praktischem Nutzen sein soll, werden gezielte Übungen zur Entwicklung des selbständigen Hör- und Leseverstehens einen festen Platz in der Unterrichtsplanung finden müssen.
 Hiezu bieten sich auch vom Lehrbuch unabhängige kürzere humorvolle oder spannende Texte an, deren Inhalte geeignet sind die Aufmerksamkeit der Schüler zu erregen zB vereinfachte Werke, Kinder- und Jugendbücher, Märchen. Ziel der Übungen zum Hör- und Leseverstehen ist es, die Schüler zu befähigen, sich selbständig mit der fremden Sprache zu beschäftigen, Theateraufführungen zu besuchen, Filme anzuschauen, Bücher zu lesen und fremdsprachige Sendungen zu hören. Dieser selbständige Spracherwerb ist gelegentlich in den Unterricht einzubeziehen bzw. zu überprüfen.
-Übungen zum Erfassen wesentlicher Tatsachen „intensive reading” oder überfliegendes Lesen (zB skimming, scanning) oder Informationen durch wiederholtes Lesen bzw. Hören eines der Lernstufe in Länge und Schwierigkeitsgrad angemessenen Textes; herausfinden des Handlungsfadens durch Notieren bzw. Unterstreichen der für die Handlung wichtigen Wörter bzw. Wortgruppen als Vorbereitung für Wiedergaben und Interpretationen; Hinlenken der Aufmerksamkeit auf ein bestimmtes Detail zum Üben selektiven Hörens und Lesens; Ausfüllen von Diagrammen anhand gehörter oder gelesener Texte; alle Arten von Zuordnungs-, Einsetz- und Ergänzungsübungen.
+Übungen zum Erfassen wesentlicher Tatsachen „intensive reading“ oder überfliegendes Lesen (zB skimming, scanning) oder Informationen durch wiederholtes Lesen bzw. Hören eines der Lernstufe in Länge und Schwierigkeitsgrad angemessenen Textes; herausfinden des Handlungsfadens durch Notieren bzw. Unterstreichen der für die Handlung wichtigen Wörter bzw. Wortgruppen als Vorbereitung für Wiedergaben und Interpretationen; Hinlenken der Aufmerksamkeit auf ein bestimmtes Detail zum Üben selektiven Hörens und Lesens; Ausfüllen von Diagrammen anhand gehörter oder gelesener Texte; alle Arten von Zuordnungs-, Einsetz- und Ergänzungsübungen.
 Zur Grammatik:
 Auch im Bereich Sprachlehre hat der praktische Aspekt der Spracherlernung Vorrang. Obwohl grammatische Korrektheit im Ausdruck auch eines der Ziele im Fremdsprachunterricht ist, darf der Erwerb von Grammatikkenntnissen nicht zum Hauptanliegen werden. Daher werden auch grammatische Erscheinungen in solchen Lebensnahen Situationen dargeboten und geübt, die diese Formen tatsächlich verlangen. Nur in den Phasen des Erklärens, der Regelfindung und in bestimmten Übungsphasen wird die zu erlernende Struktur aus dem Kontakt herausgehoben. Beginnend mit stärker gelenkten, über weniger gesteuerte bis hin zu freien Übungen sollen die Schüler zur praktischen Sprachanwendung gelangen. Geeignete Übungsformen, wie Analogieübungen, Einsetzübungen, Ergänzungsübungen, Zuordnungsübungen, Umformungsübungen ua., sowie das Erarbeiten von Gesetzmäßigkeiten werden zunächst durch visuelle Lernhilfen, wie Skizzen, Zeichnungen, Bilder, Folien, Schriftkarten, Diagramme, Schemata, Symbole, Signale, übersichtliche Tafelbilder ua. unterstützt. Beim Umformen ist darauf zu achten, daß die umgeformten Sätze sprachlich und inhaltlich genauso stimmen, dh. kontextualisierbar sind, wie die vorgegebenen. Je geübter die Schüler werden, desto mehr können die Einsichtnahme rein verbal und das Üben unter Rücknahme der Hilfestellung erfolgen. Auch die Gegenüberstellung deutscher und englischer Strukturen wird dort notwendig sein, wo es zu Interferenzerscheinungen zwischen Muttersprache und Fremdsprache kommt.
 Zu den schriftlichen Übungen:
@@ -1240,17 +1240,17 @@ Die schriftlichen Übungen sollen organisch aus dem Unterrichtsgeschehen erwachs
 Als schriftliche Übungsformen eignen sich: Nacherzählungen deren Schluß der Phantasie der Schüler überlassen wird; das Umwandeln dramatischer Texte in eine oder mehrere Erzählungen in der Form, daß einzelne handelnde Personen herausgegriffen werden und über die betreffenden Sachverhalte berichten oder dazu Stellung nehmen; das Dramatisieren von Erzähltexten, wo die entsprechenden idiomatischen Voraussetzungen bereits vorhanden sind. Die meisten dieser Übungen sind auch in Briefform möglich, wie ja Berichten und Briefschreiben überhaupt ein fester Bestandteil der schriftlichen Übungen sein sollte. Schriftliche Übungen sollen auch die Grundlage für Schularbeiten bilden. Übersetzungsübungen dürfen bei Schularbeiten nicht gefordert werden.
 Von den angeführten didaktischen Möglichkeiten ist in angemessener Form und Intensität Gebrauch zu machen. Jegliche einseitige Behandlung von Lehrstoffen ist zu vermeiden, eine Integration verschiedener Lehraufgaben und methodischer Prinzipien ist anzustreben. Die Lehrer sollen dadurch zur Methodenvielfalt angehalten werden.
 Zur Lernhilfe:
-Die künftigen Erzieher sollen im eigenen Unterricht didaktisch-methodisch gezielten Fremdsprachenunterricht erleben und „Lernhilfe” zunächst als Partnerarbeit in der eigenen Klasse üben. Weiters sind sie während aller Klassen in schulorientierte Verhaltensweisen, wie Gespräche mit dem Kind über seine Lernprobleme, Ausschöpfen aller Möglichkeiten zur Gruppen- und Partnerarbeit, Ausnützen aller Hilfsmittel zur Erklärung und Rücksichtnahme auf besondere Lernbedürfnisse des einzelnen Schülers als unentbehrliche Voraussetzung für erfolgreiches Lernen einzuführen.
-Geeignete Übungsformen (auf der Grundlage die Lehrpläne „Englisch” in den Schulen im Pflichtschulalter) sind ua:
+Die künftigen Erzieher sollen im eigenen Unterricht didaktisch-methodisch gezielten Fremdsprachenunterricht erleben und „Lernhilfe“ zunächst als Partnerarbeit in der eigenen Klasse üben. Weiters sind sie während aller Klassen in schulorientierte Verhaltensweisen, wie Gespräche mit dem Kind über seine Lernprobleme, Ausschöpfen aller Möglichkeiten zur Gruppen- und Partnerarbeit, Ausnützen aller Hilfsmittel zur Erklärung und Rücksichtnahme auf besondere Lernbedürfnisse des einzelnen Schülers als unentbehrliche Voraussetzung für erfolgreiches Lernen einzuführen.
+Geeignete Übungsformen (auf der Grundlage die Lehrpläne „Englisch“ in den Schulen im Pflichtschulalter) sind ua:
 Übungen im Erkennen und Korrigieren von Aussprachefehlern;
 Übungen im Herstellen von einfachen Skizzen, Symbolen, Tabellen; Übersichten ua. als Grundlage zur Erklärung grammatischer Erscheinungen und Strukturen oder zum Ableiten von Regeln;
 Übungen im Erkennen von Lernzielen aus vorgegebenen Hausaufgaben;
 Übungen im Erkennen und Durchführen verschiedener Übungsformen, wie Bilden von Sätzen anhand eines Mustersatzes zum Einüben von Strukturen; Zuordnungsübungen, Einsetz-, Ergänzungs- und Umformungsübungen;
 Übungen im Korrigieren und Überprüfen fremder Arbeitsergebnisse;
-Übungen im Durchnehmen einer Lehrbucheinheit (Darbieten - Üben - Bewußtmachen - Anwenden);
+Übungen im Durchnehmen einer Lehrbucheinheit (Darbieten – Üben – Bewußtmachen – Anwenden);
 Übungen im Erkennen der für eine Zusammenfassung wichtigen Textstellen in einem Lehrbuchtext;
 Übungen im vereinfachten Erzählen eines Lehrbuchtextes.
-GESCHICHTE UND SOZIALKUNDE
+**GESCHICHTE UND SOZIALKUNDE**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht hat einen gegenwartsbezogenen Überblick über den Verlauf des Weltgeschehens zu vermitteln, wobei Ursachen, Anlässe und Zusammenhänge zu verdeutlichen sind. Aus den Einsichten in die politischen, rechtlichen, sozialen, wirtschaftlichen und kulturellen Wechselbeziehungen soll der künftige Erzieher politisches Bewußtsein als Grundlage für die eigene Lebensgestaltung und für die Lösung gesellschaftlicher Probleme im Sinne der Demokratie und des Rechtsstaates entwickeln.
 Die Kenntnis der Geschichte Österreichs soll zur Achtung vor den Leistungen der Vergangenheit sowie zur Aufgeschlossenheit für die Aufgaben der Gegenwart und Zukunft führen. Die Vermittlung von sozialkundlichen Bildungsstoffen unter besonderer Berücksichtigung der Stellung des Kindes, der Frau und der Familie in Vergangenheit und Gegenwart soll die Bereitschaft zu einer von Toleranz und Humanität geprägten Lebensführung fördern.
@@ -1258,178 +1258,177 @@ Die Kenntnis der Geschichte Österreichs soll zur Achtung vor den Leistungen der
 1. Klasse:
 1. Entwicklung von Primärgesellschaften zu frühen Hochkulturen
 Lernziele:
-- - Einblick gewinnen in die Aufgaben und Methoden des Faches
-- - Kennenlernen der für die Entwicklung der Menschheit bestimmenden naturräumlichen und sozialen Faktoren
-- - Erkennen der wesentlichen Merkmale von Hochkulturen
+- – Einblick gewinnen in die Aufgaben und Methoden des Faches
+- – Kennenlernen der für die Entwicklung der Menschheit bestimmenden naturräumlichen und sozialen Faktoren
+- – Erkennen der wesentlichen Merkmale von Hochkulturen
 Lerninhalte:
-- - Grundbegriffe der Geschichts- und Sozialwissenschaft
-- - Die Entwickungsstufen (Anm.: richtig: Entwicklungsstufen) menschlicher Zivilisation und Kultur in urgeschichtlicher Zeit, insbesondere in Österreich
-- - Arbeitsteilung und geschlechtsspezifisches Rollenbild; die Bedeutung der Familie
-- - Die Entwicklung einer differenzierten Wirtschafts- und Gesellschaftsordnung in den frühen Hochkulturen
+- – Grundbegriffe der Geschichts- und Sozialwissenschaft
+- – Die Entwickungsstufen (Anm.: richtig: Entwicklungsstufen) menschlicher Zivilisation und Kultur in urgeschichtlicher Zeit, insbesondere in Österreich
+- – Arbeitsteilung und geschlechtsspezifisches Rollenbild; die Bedeutung der Familie
+- – Die Entwicklung einer differenzierten Wirtschafts- und Gesellschaftsordnung in den frühen Hochkulturen
 2. Politische Organisationsformen und kulturprägende Kräfte in der antiken Welt
 Lernziele:
-- - Gewinnen eines Überblicks über die Entwicklung von Staaten und Staatsformen; Verstehen der Wechselwirkungen von Staat und Kultur in der Antike
-- - Erkennen der Problematik der politischen Organisation von Großreichen und von deren Einfluß auf Gesellschaft, Wirtschaft und Kultur
-- - Verstehen der Hellenisierung und Romanisierung als rechtschaffende und kulturverschmelzende Kräfte
-- - Erkennen der Auswirkungen des Christentums auf das gesellschaftliche und kulturelle Leben
+- – Gewinnen eines Überblicks über die Entwicklung von Staaten und Staatsformen; Verstehen der Wechselwirkungen von Staat und Kultur in der Antike
+- – Erkennen der Problematik der politischen Organisation von Großreichen und von deren Einfluß auf Gesellschaft, Wirtschaft und Kultur
+- – Verstehen der Hellenisierung und Romanisierung als rechtschaffende und kulturverschmelzende Kräfte
+- – Erkennen der Auswirkungen des Christentums auf das gesellschaftliche und kulturelle Leben
 Lerninhalte:
-- - Polis und Res pulica; gesellschaftliche Auseinandersetzungen in Athen und Rom, ihre Ursachen und Folgen; die Entwicklung und Funktion der Sklaverei; antike und moderne Demokratie; Sparta als antagonistisches Modell
-- - Die Bedeutung griechischer Philosophie und Wissenschaft; die hellenistische Kultur
-- - Die Entwicklung Roms zum Weltreich; der römische Rechtsbegriff und seine Auswirkungen; die Romanisierung - besonders am Beispiel Österreichs
-- - Das Christentum als neuer religiöser, politischer und kultureller Faktor; das unterschiedliche Menschenbild der Antike und des Christentums (Wertschätzung der Arbeit, Personalität der Frau)
+- – Polis und Res pulica; gesellschaftliche Auseinandersetzungen in Athen und Rom, ihre Ursachen und Folgen; die Entwicklung und Funktion der Sklaverei; antike und moderne Demokratie; Sparta als antagonistisches Modell
+- – Die Bedeutung griechischer Philosophie und Wissenschaft; die hellenistische Kultur
+- – Die Entwicklung Roms zum Weltreich; der römische Rechtsbegriff und seine Auswirkungen; die Romanisierung – besonders am Beispiel Österreichs
+- – Das Christentum als neuer religiöser, politischer und kultureller Faktor; das unterschiedliche Menschenbild der Antike und des Christentums (Wertschätzung der Arbeit, Personalität der Frau)
 3. Von der Antike ins Mittelalter
 Lernziele:
-- - Erfassen von Kontinuität und Wandel in neu entstehenden Kulturkreisen
-- - Verstehen der Feudalordnung im mittelalterlichen Europa
+- – Erfassen von Kontinuität und Wandel in neu entstehenden Kulturkreisen
+- – Verstehen der Feudalordnung im mittelalterlichen Europa
 Lerninhalte:
-- - Die Auswirkungen der germanischen Völkerwanderung in Europa
-- - Der Islam als politische und kulturformende Kraft; das arabische Weltreich
-- - Neuordnung Europas durch das Frankenreich, Entwicklung von Lehenswesen und Grundherrschaft
+- – Die Auswirkungen der germanischen Völkerwanderung in Europa
+- – Der Islam als politische und kulturformende Kraft; das arabische Weltreich
+- – Neuordnung Europas durch das Frankenreich, Entwicklung von Lehenswesen und Grundherrschaft
 2. Klasse:
 1. Europa im Mittelalter
 Lernziele:
-- - Verstehen des abendländischen Dualismus von Kaisertum und Papsttum
-- - Gewinnen eines chronologischen und thematischen Überblicks über Das Werden Österreichs im Mittelalter und die Kunststile dieser Zeit
-- - Erkennen der wirtschaftlichen Veränderungen im Spätmittelalter und deren Auswirkungen auf Staat und Gesellschaft
+- – Verstehen des abendländischen Dualismus von Kaisertum und Papsttum
+- – Gewinnen eines chronologischen und thematischen Überblicks über Das Werden Österreichs im Mittelalter und die Kunststile dieser Zeit
+- – Erkennen der wirtschaftlichen Veränderungen im Spätmittelalter und deren Auswirkungen auf Staat und Gesellschaft
 Lerninhalte:
-- - Die universalen Mächte Kaisertum und Papsttum, ihr Zusammenwirken und ihre Rivalität
-- - Die Entwicklung der österreichischen Länder; Landesfürstentum, Hausmachtpolitik; Romanik und Gotik
-- - Verfall der Feudalherrschaft im Spätmittelalter und Aufstieg des Bürgertums
+- – Die universalen Mächte Kaisertum und Papsttum, ihr Zusammenwirken und ihre Rivalität
+- – Die Entwicklung der österreichischen Länder; Landesfürstentum, Hausmachtpolitik; Romanik und Gotik
+- – Verfall der Feudalherrschaft im Spätmittelalter und Aufstieg des Bürgertums
 2. Renaissance, Humanismus, religiöse Reformbestrebungen und Konflikte
 Lernziele:
-- - Erfassen des Erkenntnisfortschrittes am Beginn der Neuzeit
-- - Erkennen der Bedeutung der überseeischen Expansion europäischer Staaten
-- - Verstehen der religiösen Auseinandersetzungen in Reformation und Gegenreformation sowie ihres Zusammenhanges mit sozialem Wandel und politischem Machtkampf
+- – Erfassen des Erkenntnisfortschrittes am Beginn der Neuzeit
+- – Erkennen der Bedeutung der überseeischen Expansion europäischer Staaten
+- – Verstehen der religiösen Auseinandersetzungen in Reformation und Gegenreformation sowie ihres Zusammenhanges mit sozialem Wandel und politischem Machtkampf
 Lerninhalte:
-- - Humanismus und Renaissance als Ausdruck des neuen Selbst- und Weltverständnisses; Fortschritte der Wissenschaft, Erfindungen, Entdeckungen und Auswirkungen der kolonialen Expansion, Frühkapitalismus
-- - Reformation und katholische Erneuerung in der Spannung von religiösen Anliegen und weltlicher Machtpolitik; der Dreißigjährige
-Krieg
+- – Humanismus und Renaissance als Ausdruck des neuen Selbst- und Weltverständnisses; Fortschritte der Wissenschaft, Erfindungen, Entdeckungen und Auswirkungen der kolonialen Expansion, Frühkapitalismus
+- – Reformation und katholische Erneuerung in der Spannung von religiösen Anliegen und weltlicher Machtpolitik; der Dreißigjährige Krieg
 3. Absolutismus und Aufklärung
 Lernziele:
-- - Erfassen der Wesensmerkmale des Absolutismus, seiner Wirkungen und Folgen
-- - Gewinnen eines Überblicks über die Entwicklung Österreichs zur Großmacht
-- - Verstehen des Barock als Ausdruck eines veränderten Lebensgefühles
-- - Erkennen der Grundideen der Aufklärung und ihres Fortwirkens bis zur Gegenwart
+- – Erfassen der Wesensmerkmale des Absolutismus, seiner Wirkungen und Folgen
+- – Gewinnen eines Überblicks über die Entwicklung Österreichs zur Großmacht
+- – Verstehen des Barock als Ausdruck eines veränderten Lebensgefühles
+- – Erkennen der Grundideen der Aufklärung und ihres Fortwirkens bis zur Gegenwart
 Lerninhalte:
-- - Das System des höfischen Absolutismus am Beispiel Frankreichs
-- - Der Aufstieg Habsburgs in der Auseinandersetzung mit Frankreich und dem Osmanischen Reich. Die Kunst des österreichischen Barock
-- - Ideen der Aufklärung; ihre Auswirkungen auf Gesellschaft, Religion, Staat und Wirtschaft
-- - Der aufgeklärte Absolutismus in Österreich unter Maria Theresia und Josef II.
+- – Das System des höfischen Absolutismus am Beispiel Frankreichs
+- – Der Aufstieg Habsburgs in der Auseinandersetzung mit Frankreich und dem Osmanischen Reich. Die Kunst des österreichischen Barock
+- – Ideen der Aufklärung; ihre Auswirkungen auf Gesellschaft, Religion, Staat und Wirtschaft
+- – Der aufgeklärte Absolutismus in Österreich unter Maria Theresia und Josef II.
 4. Revolutionäre Prozesse am Ende des 18. Jahrhunderts und restaurative Gegenbewegungen
 Lernziele:
-- - Erfassen der Ursachen von Freiheitsbewegungen und revolutionären Prozessen sowie der Möglichkeiten ihrer Durchsetzung
-- - Erkennen der Gefahr totalitärer Machtansprüche bei Revolution, Gegenrevolution und Restauration
+- – Erfassen der Ursachen von Freiheitsbewegungen und revolutionären Prozessen sowie der Möglichkeiten ihrer Durchsetzung
+- – Erkennen der Gefahr totalitärer Machtansprüche bei Revolution, Gegenrevolution und Restauration
 Lerninhalte:
-- - Das Werden einer modernen Demokratie in den USA
-- - Die Französische Revolution
-- - Das napoleonische Hegemonialsystem; nationale Freiheitsbewegungen in Europa
-- - Der Wiener Kongreß und die Restauration; Vormärz und Biedermeier in Österreich
+- – Das Werden einer modernen Demokratie in den USA
+- – Die Französische Revolution
+- – Das napoleonische Hegemonialsystem; nationale Freiheitsbewegungen in Europa
+- – Der Wiener Kongreß und die Restauration; Vormärz und Biedermeier in Österreich
 3. Klasse:
 1. Gestaltende Kräfte des 19. Jahrhunderts in Wirtschaft, Gesellschaft und Staat
 Lernziele:
-- - Erkennen der Wechselwirkungen zwischen wissenschaftlichen, technologischen und politischen Entwicklungen
-- - Kennenlernen verschiedener Lösungsversuche für die Bewältigung der sozialen Spannungen und Krisen des Industriezeitalters
-- - Erfassen des Liberalismus und Nationalismus als gesellschaftsformende und staatsbildende Kräfte im 19. Jahrhundert
-- - Erkennen der Grundlagen, Formen und Auswirkungen imperialistischer Politik
+- – Erkennen der Wechselwirkungen zwischen wissenschaftlichen, technologischen und politischen Entwicklungen
+- – Kennenlernen verschiedener Lösungsversuche für die Bewältigung der sozialen Spannungen und Krisen des Industriezeitalters
+- – Erfassen des Liberalismus und Nationalismus als gesellschaftsformende und staatsbildende Kräfte im 19. Jahrhundert
+- – Erkennen der Grundlagen, Formen und Auswirkungen imperialistischer Politik
 Lerninhalte:
-- - Die erste Industrielle Revolution und die damit verbundene Veränderung der Wirtschafts- und Gesellschaftsstruktur; ihre Auswirkungen auf die Familie
-- - Frau und Kind in den verschiedenen Gesellschaftsschichten des 19. Jahrhunderts
-- - Entstehung und Weiterentwicklung sozialistischer Theorien und christlicher Soziallehren
-- - Liberalismus und Nationalismus, ihr Durchbruch in den Revolutionen von 1848
-- - Nationale Einigungsbewegungen und Entstehen neuer Nationalstaaten
-- - Imperialistische Politik der Weltmächte bis 1914
+- – Die erste Industrielle Revolution und die damit verbundene Veränderung der Wirtschafts- und Gesellschaftsstruktur; ihre Auswirkungen auf die Familie
+- – Frau und Kind in den verschiedenen Gesellschaftsschichten des 19. Jahrhunderts
+- – Entstehung und Weiterentwicklung sozialistischer Theorien und christlicher Soziallehren
+- – Liberalismus und Nationalismus, ihr Durchbruch in den Revolutionen von 1848
+- – Nationale Einigungsbewegungen und Entstehen neuer Nationalstaaten
+- – Imperialistische Politik der Weltmächte bis 1914
 2. Österreich 1848 bis 1914
 Lernziele:
-- - Verstehen der Probleme eines Vielvölkerstaates
-- - Erkennen von Zusammenhängen zwischen außenpolitischen Vorgängen und innenpolitischen Entwicklungen
-- - Erfassen des Wandels vom Untertanen zum Staatsbürger durch die Einführung von Verfassung und Wahlrecht
-- - Begreifen der Kunst als Spiegel gesellschaftlicher Zustände
+- – Verstehen der Probleme eines Vielvölkerstaates
+- – Erkennen von Zusammenhängen zwischen außenpolitischen Vorgängen und innenpolitischen Entwicklungen
+- – Erfassen des Wandels vom Untertanen zum Staatsbürger durch die Einführung von Verfassung und Wahlrecht
+- – Begreifen der Kunst als Spiegel gesellschaftlicher Zustände
 Lerninhalte:
-- - Die Nationalitätenfrage, der Ausgleich mit Ungarn, die Entwicklung der Verfassung
-- - Die außenpolitische Entwicklung; Balkan- und Bündnispolitik
-- - Wirtschaftliche und soziale Probleme; Entwicklung des Wahlrechts; Entstehung der politischen Parteien und der Interessensverbände
-- - Die Kunst des Fin de siecle zwischen Epigonentum und Aufbruch
+- – Die Nationalitätenfrage, der Ausgleich mit Ungarn, die Entwicklung der Verfassung
+- – Die außenpolitische Entwicklung; Balkan- und Bündnispolitik
+- – Wirtschaftliche und soziale Probleme; Entwicklung des Wahlrechts; Entstehung der politischen Parteien und der Interessensverbände
+- – Die Kunst des Fin de siecle zwischen Epigonentum und Aufbruch
 4. Klasse:
 1. Erster Weltkrieg und Zwischenkriegszeit
 Lernziele:
-- - Erkennen der Ursachen für die Erschütterung der Vorrangstellung Europas
-- - Erfahren der katastrophalen Auswirkungen eines weltweiten Vernichtungskrieges mit moderner Kriegstechnik
-- - Verstehen der krisenhaften Erscheinungen im wirtschaftlichen, sozialen und politischen Bereich während der Zwischenkriegszeit
-- - Erkennen der Ursachen für die Entwicklung autoritärer und totalitärer Ideologien und Herrschaftssysteme
+- – Erkennen der Ursachen für die Erschütterung der Vorrangstellung Europas
+- – Erfahren der katastrophalen Auswirkungen eines weltweiten Vernichtungskrieges mit moderner Kriegstechnik
+- – Verstehen der krisenhaften Erscheinungen im wirtschaftlichen, sozialen und politischen Bereich während der Zwischenkriegszeit
+- – Erkennen der Ursachen für die Entwicklung autoritärer und totalitärer Ideologien und Herrschaftssysteme
 Lerninhalte:
-- - Der Erste Weltkrieg, seine Auswirkungen auf europäische Staatsgebiete, Herrschaftsformen, Wirtschafts- und Sozialstrukturen
-- - Oktoberrevolution und Sieg des Kommunismus in Rußland; Stalinismus in der Sowjetunion
-- - Die Wirtschaftsmacht USA; die Weltwirtschaftskrise und ihre Auswirkungen
-- - Faschismus in Italien; Nationalsozialismus in Deutschland
-2. Österreich von 1918 - 1938
+- – Der Erste Weltkrieg, seine Auswirkungen auf europäische Staatsgebiete, Herrschaftsformen, Wirtschafts- und Sozialstrukturen
+- – Oktoberrevolution und Sieg des Kommunismus in Rußland; Stalinismus in der Sowjetunion
+- – Die Wirtschaftsmacht USA; die Weltwirtschaftskrise und ihre Auswirkungen
+- – Faschismus in Italien; Nationalsozialismus in Deutschland
+2. Österreich von 1918 – 1938
 Lernziel:
-- - Erkennen der Bedeutung weltanschaulicher Gegensätze und politischen Machtstrebens für die Entwicklung des Staatswesens
-- - Erfassen der Ursachen für das Fehlen des Staatsbewußtseins und für die Abhängigkeit vom Ausland
+- – Erkennen der Bedeutung weltanschaulicher Gegensätze und politischen Machtstrebens für die Entwicklung des Staatswesens
+- – Erfassen der Ursachen für das Fehlen des Staatsbewußtseins und für die Abhängigkeit vom Ausland
 Lerninhalte:
-- - Auflösung der Donaumonarchie und Kampf um das Staatsgebiet
-- - Das Entstehen der demokratischen Republik und die neue Verfassung
-- - Die politischen Parteien; Wirtschaftsprobleme; Radikalisierung des politischen Lebens; Austromarxismus und Austrofaschismus; Bürgerkrieg; Ständestaat
-- - Kultur der Zwischenkriegszeit
-- - Der Untergang Österreichs
+- – Auflösung der Donaumonarchie und Kampf um das Staatsgebiet
+- – Das Entstehen der demokratischen Republik und die neue Verfassung
+- – Die politischen Parteien; Wirtschaftsprobleme; Radikalisierung des politischen Lebens; Austromarxismus und Austrofaschismus; Bürgerkrieg; Ständestaat
+- – Kultur der Zwischenkriegszeit
+- – Der Untergang Österreichs
 3. Der Zweite Weltkrieg
 Lernziel:
-- - Erfassen der Ursachen und Auswirkungen des Zweiten Weltkrieges
-- - Betroffenheit über die Massenvernichtung in Konzentrationslagern und im Bombenkrieg und über die Zwangsdeportation von Millionen Menschen
+- – Erfassen der Ursachen und Auswirkungen des Zweiten Weltkrieges
+- – Betroffenheit über die Massenvernichtung in Konzentrationslagern und im Bombenkrieg und über die Zwangsdeportation von Millionen Menschen
 Lerninhalte:
-- - Ursachen des Zweiten Weltkrieges
-- - Verfolgungen und Massenvernichtungen; Freiheits- und Widerstandsbewegungen
+- – Ursachen des Zweiten Weltkrieges
+- – Verfolgungen und Massenvernichtungen; Freiheits- und Widerstandsbewegungen
 4. Weltpolitik und Staatenwelt seit 1945
 Lernziele:
-- - Gewinnen von Einsichten in die Wechselbeziehungen der Völker und Staaten und in die permanenten Veränderungen im weltpolitischen System
-- - Erkennen der Gründe für die Krisenanfälligkeit der gegenwärtigen Welt
-- - Erkennen des Interessenkonfliktes zwischen Entwicklungsländern und Industriestaaten
-- - Kennenlernen der Integrationsbestrebungen europäischer Staaten
+- – Gewinnen von Einsichten in die Wechselbeziehungen der Völker und Staaten und in die permanenten Veränderungen im weltpolitischen System
+- – Erkennen der Gründe für die Krisenanfälligkeit der gegenwärtigen Welt
+- – Erkennen des Interessenkonfliktes zwischen Entwicklungsländern und Industriestaaten
+- – Kennenlernen der Integrationsbestrebungen europäischer Staaten
 Lerninhalte:
-- - Die Weltsituation im Jahr 1945; die Teilung Europas; der Kalte Krieg; Politik der Koexistenz und Entspannung; die Umwälzungen im Ostblock 1989 und ihre Folgen
-- - Schwerwiegende zwischenstaatliche Konflikte seit 1945, friedliche Lösungsstrategien oder kriegerische Gewaltakte
-- - Die Vereinten Nationen und andere internationale Organisationen
-- - Entkolonisierung in Asien und Afrika; wirtschaftliche und politische Probleme der Entwicklungsländer; der Nord-Süd-Konflikt; der Einfluß des religiösen Fundamentalismus auf die Politik
-- - Politische und wirtschaftliche Integrationsbestrebungen Europas
+- – Die Weltsituation im Jahr 1945; die Teilung Europas; der Kalte Krieg; Politik der Koexistenz und Entspannung; die Umwälzungen im Ostblock 1989 und ihre Folgen
+- – Schwerwiegende zwischenstaatliche Konflikte seit 1945, friedliche Lösungsstrategien oder kriegerische Gewaltakte
+- – Die Vereinten Nationen und andere internationale Organisationen
+- – Entkolonisierung in Asien und Afrika; wirtschaftliche und politische Probleme der Entwicklungsländer; der Nord-Süd-Konflikt; der Einfluß des religiösen Fundamentalismus auf die Politik
+- – Politische und wirtschaftliche Integrationsbestrebungen Europas
 5. Klasse:
 1. Österreich: die Zweite Republik
 Lernziele:
-- - Erfassen der Entwicklung eines Österreichbewußtseins
-- - Erkennen der Vor- und Nachteile von Koalitions- und Alleinregierungen
-- - Erkennen der Bedeutung des Staatsvertrages und der österreichischen Neutralität
-- - Begreifen der gegenwärtigen Aufgaben und der Stellung Österreichs in Europa und in der Welt
+- – Erfassen der Entwicklung eines Österreichbewußtseins
+- – Erkennen der Vor- und Nachteile von Koalitions- und Alleinregierungen
+- – Erkennen der Bedeutung des Staatsvertrages und der österreichischen Neutralität
+- – Begreifen der gegenwärtigen Aufgaben und der Stellung Österreichs in Europa und in der Welt
 Lerninhalte:
-- - Die Wiedererrichtung des österreichischen Staates und die geistige Neuorientierung
-- - Besetzung und Ringen um den Staatsvertrag; der wirtschaftliche Wiederaufbau
-- - Die Entwicklung der politischen Parteien und ihrer Programme; Koalitionen und Alleinregierungen
-- - Die österreichische Neutralität und die umfassende Landesverteidigung
-- - Die Brückenfunktion Österreichs in der gegenwärtigen Weltpolitik
+- – Die Wiedererrichtung des österreichischen Staates und die geistige Neuorientierung
+- – Besetzung und Ringen um den Staatsvertrag; der wirtschaftliche Wiederaufbau
+- – Die Entwicklung der politischen Parteien und ihrer Programme; Koalitionen und Alleinregierungen
+- – Die österreichische Neutralität und die umfassende Landesverteidigung
+- – Die Brückenfunktion Österreichs in der gegenwärtigen Weltpolitik
 2. Politische und gesellschaftliche Probleme unserer Zeit
 Lernziele:
-- - Erkennen der Notwendigkeit politischer Mitwirkung und Mitverantwortung
-- - Gewinnen von Einsichten in die Bedingungen der Friedenssicherung
-- - Sensibel werden für die Probleme von Minderheiten, sozial Schwachen, Frauen und Kindern
-- - Erfassen der Auswirkungen der zweiten Industriellen Revolution und der Fortschrittsideologie
-- - Erfassen der Zusammenhänge aktueller politischer Ereignisse
+- – Erkennen der Notwendigkeit politischer Mitwirkung und Mitverantwortung
+- – Gewinnen von Einsichten in die Bedingungen der Friedenssicherung
+- – Sensibel werden für die Probleme von Minderheiten, sozial Schwachen, Frauen und Kindern
+- – Erfassen der Auswirkungen der zweiten Industriellen Revolution und der Fortschrittsideologie
+- – Erfassen der Zusammenhänge aktueller politischer Ereignisse
 Lerninhalte:
-- - Politische Mitwirkungsmöglichkeiten in der rechtsstaatlichen Demokratie; Verhältnis von Gruppeninteressen und Gesamtinteresse; Gefährdung der Demokratie durch extremistische Gruppen
-- - Möglichkeiten des Abbaues von Gewalt zwischen Einzelmenschen, Gruppen, Völkern und Staaten; Rüstungskontrolle und Friedensbewegungen
-- - Menschen- und Bürgerrechte und die Probleme ihrer Durchsetzung aufgrund verschiedener Rechtsvorstellungen und Sozialstrukturen
-- - Die Rolle der Frau in verschiedenen Epochen und Kulturen; bedeutende Frauenpersönlichkeiten in der Geschichte; das Streben nach Gleichberechtigung; Frauenprobleme der Gegenwart
-- - Kinderarbeit in Vergangenheit und Gegenwart; Erziehung und Bildungspolitik im historischen Wandel
-- - Einblick in die Geschichte institutioneller Kinderbetreuung und -erziehung in Österreich
-- - Die zweite Industrielle Revolution; Ambivalenz der wissenschaftlichen und technischen Entwicklung; Arbeitswelt und Freizeit; Verantwortung für die Umwelt
-- - Transparentmachung des tagespolitischen Geschehens
+- – Politische Mitwirkungsmöglichkeiten in der rechtsstaatlichen Demokratie; Verhältnis von Gruppeninteressen und Gesamtinteresse; Gefährdung der Demokratie durch extremistische Gruppen
+- – Möglichkeiten des Abbaues von Gewalt zwischen Einzelmenschen, Gruppen, Völkern und Staaten; Rüstungskontrolle und Friedensbewegungen
+- – Menschen- und Bürgerrechte und die Probleme ihrer Durchsetzung aufgrund verschiedener Rechtsvorstellungen und Sozialstrukturen
+- – Die Rolle der Frau in verschiedenen Epochen und Kulturen; bedeutende Frauenpersönlichkeiten in der Geschichte; das Streben nach Gleichberechtigung; Frauenprobleme der Gegenwart
+- – Kinderarbeit in Vergangenheit und Gegenwart; Erziehung und Bildungspolitik im historischen Wandel
+- – Einblick in die Geschichte institutioneller Kinderbetreuung und -erziehung in Österreich
+- – Die zweite Industrielle Revolution; Ambivalenz der wissenschaftlichen und technischen Entwicklung; Arbeitswelt und Freizeit; Verantwortung für die Umwelt
+- – Transparentmachung des tagespolitischen Geschehens
 **Didaktische Grundsätze:**
-Der Geschichts- und Sozialkundeunterricht soll durch Setzung von Schwerpunkten unter Anwendung des exemplarischen Prinzips die Stellung des Menschen in der Gesellschaft während verschiedener Epochen unter Beachtung der jeweils dominierenden politischen, wirtschaftlichen, religiösen und kulturellen Kräfte zeigen; Beispiele aus der Geschichte Österreichs sind - wo immer möglich - vorzuziehen.
+Der Geschichts- und Sozialkundeunterricht soll durch Setzung von Schwerpunkten unter Anwendung des exemplarischen Prinzips die Stellung des Menschen in der Gesellschaft während verschiedener Epochen unter Beachtung der jeweils dominierenden politischen, wirtschaftlichen, religiösen und kulturellen Kräfte zeigen; Beispiele aus der Geschichte Österreichs sind – wo immer möglich – vorzuziehen.
 Probleme des Zeitgeschehens sollen bei allen sich bietenden Anlässen in objektiver Weise behandelt und Möglichkeiten der Erziehung zu demokratischer Gesinnung genützt werden. Sozialkundliche Bildungsstoffe sind nicht isoliert zu behandeln, sondern anhand konkreter historischer oder aktueller Situationen zu gewinnen. Für die Erarbeitung und wiederholende Zusammenfassung der Geschichte der Frau und des Kindes in der obersten Klasse ist die Möglichkeit eines projektorientierten Unterrichts gegeben.
 Die Themenkreise in den einzelnen Klassen sind in Lernziele und Lerninhalte gegliedert. Dem Lehrer bleibt es überlassen, diese zu gewichten, die für die Erreichung der Lernziele vorgegebenen Lerninhalte auszuwählen und allenfalls, soweit es die Unterrichtszeit erlaubt, zusätzliche Lerninhalte einzubringen.
 Audiovisuelle Unterrichtsmittel, Quellenlektüre und Quellenauswertung, Referate und Diskussionen sind zur Verlebendigung des Unterrichts in geeigneter Weise einzusetzen. Exkursionen zu historischen Stätten sowie der Besuch von Ausstellungen und Museen dienen darüber hinaus einem vertieften Verständnis einzelner historischer Epochen. Wiederholungen in Längs- und Querschnitten sollen zu einem umfassenden Unterrichtserfolg beitragen.
-GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+**GEOGRAPHIE UND WIRTSCHAFTSKUNDE**
 **Bildungs- und Lehraufgabe:**
 Das Ziel einer ganzheitlichen geographisch/wirtschaftskundlichen Erziehung ist der Erwerb von Haltungen, Fähigkeiten und Kenntnissen.
-„Haltungen” meint: verantwortungsvolles, sachgemäßes und solidarisches Verhalten zum künftigen Wohle von Natur und Mensch.
-„Fähigkeiten” bedeutet: geographische/wirtschaftskundliche Informationen finden, interpretieren und für die Lösung von Fragen anwenden können.
-„Kenntnisse” umfaßt: das Wissen um räumliche Muster, raumwirksame und wirtschaftliche Prozesse zur Bewältigung des zukünftigen Lebens.
+„Haltungen“ meint: verantwortungsvolles, sachgemäßes und solidarisches Verhalten zum künftigen Wohle von Natur und Mensch.
+„Fähigkeiten“ bedeutet: geographische/wirtschaftskundliche Informationen finden, interpretieren und für die Lösung von Fragen anwenden können.
+„Kenntnisse“ umfaßt: das Wissen um räumliche Muster, raumwirksame und wirtschaftliche Prozesse zur Bewältigung des zukünftigen Lebens.
 Der Unterricht in Geographie und Wirtschaftskunde soll zum erreichen folgender Ziele beitragen, die sowohl fachspezifische als auch fächerübergreifende Aspekte enthalten:
 Entwicklung der Fähigkeit, erworbenes Wissen und gewonnene Einsichten im privaten, beruflichen und öffentlichen Leben bei räumlichen, wirtschaftlichen und politischen Entscheidungen anzuwenden.
 Einsicht in das Wirkungsgefüge und die Dynamik des Raumes, der Wirtschaft und der Gesellschaft vermitteln.
@@ -1450,137 +1449,137 @@ Die persönliche Rolle als Konsument kritisch durchleuchten und die volkswirtsch
 Auseinandersetzung des Menschen mit seiner natürlichen und sozialen Umwelt
 1. Die Erde und ihre Darstellungsmöglichkeiten
 Lernziele:
-- - Die Gestalt der Erde und ihre Bewegungen beschreiben und deren Folgewirkungen erklären
-- - Geographische Darstellungsmöglichkeiten erkennen und interpretieren
-- - Hilfsmittel zur Orientierung anwenden
+- – Die Gestalt der Erde und ihre Bewegungen beschreiben und deren Folgewirkungen erklären
+- – Geographische Darstellungsmöglichkeiten erkennen und interpretieren
+- – Hilfsmittel zur Orientierung anwenden
 Lerninhalte:
 Geoid, Revolution, Rotation, Ekliptik.
 Beleuchtungsverhältnisse; Globus, Karte, Bilder, Graphiken, Tabellen; Gradnetz, Zeitzonen, Orientierung im Gelände.
 2. Die landschaftsökologischen Zonen der Erde
 Lernziele:
-- - Die Verbreitung der natürlichen Landschaftskomponenten (Geofaktoren) analysieren und erklären
-- - Wechselbeziehung von Relief, Klima, Boden und Vegetation beispielhaft aufzeigen
-- - Landschaftsökologische Zonen der Erde als natürliche Lebensräume sehen und bewerten
+- – Die Verbreitung der natürlichen Landschaftskomponenten (Geofaktoren) analysieren und erklären
+- – Wechselbeziehung von Relief, Klima, Boden und Vegetation beispielhaft aufzeigen
+- – Landschaftsökologische Zonen der Erde als natürliche Lebensräume sehen und bewerten
 Lerninhalte:
 Formen des Reliefs und ihre Entstehung; Erklärung der Temperatur- und Niederschlagsverteilung der Erde; Klima- und Vegetationszonen der Erde; Wechselbeziehungen zwischen Boden, Klima, Relief und Vegetation; Charakterisierung und Verbreitung der landschaftsökologischen Zonen.
 3. Der Mensch und seine wirtschaftlichen Bedürfnisse
 Lernziele:
-- - Bedürfnisbefriedigung und Güterknappheit als Ursachen wirtschaftlicher Aktivitäten des Menschen erfassen
-- - Antriebskräfte der Entwicklung einer Volkswirtschaft kennen
+- – Bedürfnisbefriedigung und Güterknappheit als Ursachen wirtschaftlicher Aktivitäten des Menschen erfassen
+- – Antriebskräfte der Entwicklung einer Volkswirtschaft kennen
 Lerninhalte:
 Der Mensch und seine materiellen Bedürfnisse, das ökonomische Prinzip, Wirtschaften als Folge von Knappheiten, Arbeitsteilung und Geldwirtschaft als Kennzeichen volkswirtschaftlicher Entwicklung, der Einsatz von Produktionsfaktoren
 4. Bevölkerungsstrukturen, ihre Entwicklungen und Veränderungen
 Lernziele:
-- - Die räumliche Verteilung der Erdbevölkerung beschreiben
-- - Die Ursachen, Formen und Folgen demographischer Prozesse erklären
+- – Die räumliche Verteilung der Erdbevölkerung beschreiben
+- – Die Ursachen, Formen und Folgen demographischer Prozesse erklären
 Lerninhalte:
 Topographische Verteilungsmuster der Weltbevölkerung, Kennziffern demographischer Prozesse, Regelhaftigkeiten und Entwicklungstendenzen der Bevölkerung, Bevölkerungswanderungen an Staatenbeispielen, regionale Beispiele zur Bevölkerungsentwicklung bei unterschiedlichen ökonomischen und gesellschaftlichen Voraussetzungen.
 5. Regionale Differenzierung nach kulturellen und sozio-ökonomischen Merkmalen
 Lernziele:
-- - Prägende Kulturfaktoren und grundlegende sozioökonomische Indikatoren kennen
-- - Die Gliederung der Erde nach kulturellen und sozioökonomischen Gesichtspunkten begründen
+- – Prägende Kulturfaktoren und grundlegende sozioökonomische Indikatoren kennen
+- – Die Gliederung der Erde nach kulturellen und sozioökonomischen Gesichtspunkten begründen
 Lerninhalte:
 Die großen Sprachengruppen, die Verbreitung der Weltreligionen, unterschiedliche Lebensformen (mit besonderer Berücksichtigung der Lebensbedingungen von Kindern und Jugendlichen); Gliederung der Erde unter Einbeziehung kultureller Merkmale; wichtige soziale und wirtschaftliche Kennzahlen, Gliederung der Erde nach sozioökonomischen Kriterien.
 2. Klasse:
 Wirtschaftsformen und städtische Lebensweisen
 1. Nutzung der natürlichen Ressourcen und ihre Folgen
 Lernziele:
-- - Agrarsoziale Strukturen und agrare Nutzungsformen und -zonen der Erde beschreiben und erklären
-- - Vorkommen und Begrenztheit mineralischer und fossiler Rohstoffe erkennen
+- – Agrarsoziale Strukturen und agrare Nutzungsformen und -zonen der Erde beschreiben und erklären
+- – Vorkommen und Begrenztheit mineralischer und fossiler Rohstoffe erkennen
 Lerninhalte:
 Soziale und ökonomische Strukturen der Landwirtschaft, Verteilung, Produktion und weltwirtschaftliche Bedeutung wichtiger Rohstoffe; Verkehrserschließung, Landschaftsveränderung und Wertwandel von Naturräumen durch den wirtschaftenden Menschen, Nutzung ökologischer Grenzräume und Neulandgewinnung, Entstehung und Auflösung von Landnutzungszonen.
 2. Prozesse der Industrialisierung
 Lernziele:
-- - Die Unterschiede zwischen Modellen und realen Erscheinungsformen von Wirtschaftssystemen erkennen
-- - Die Ausbreitung der industriellen Entwicklung über die Erde aufzeigen und deren Rahmenbedingungen und Antriebskräfte an Beispielen darstellen
-- - Industrielle Denkweisen und Arbeitsformen erkennen und deren Übergreifen auf andere Wirtschaftsbereiche erfassen
+- – Die Unterschiede zwischen Modellen und realen Erscheinungsformen von Wirtschaftssystemen erkennen
+- – Die Ausbreitung der industriellen Entwicklung über die Erde aufzeigen und deren Rahmenbedingungen und Antriebskräfte an Beispielen darstellen
+- – Industrielle Denkweisen und Arbeitsformen erkennen und deren Übergreifen auf andere Wirtschaftsbereiche erfassen
 Lerninhalte:
 Komponenten von Wirtschaftssystemen, ökonomische Modellvorstellungen, Konkretisierung an Staatenbeispielen. Soziale, politische und wirtschaftliche Voraussetzungen und Interessen, das räumliche Potential, externe Bedingungen. Alte und neue Industrieregionen der Erde, Industrialisierungsgrad und materieller Lebensstandart; Kapitaleinsatz, Massenproduktion, Formen der Rationalisierung und der Automation, Spezialisierung, Konzentrationserscheinungen und Marktstrategien; Auswirkungen auf andere Wirtschaftsbereiche.
 3. Unternehmen und Betriebe
 Lernziele:
-- - Innerbetriebliche Organisation kennenlernen
-- - Einsicht in grundsätzliche unternehmerische Entscheidungen gewinnen
-- - Die gesamtwirtschaftliche Bedeutung von Unternehmen verstehen
+- – Innerbetriebliche Organisation kennenlernen
+- – Einsicht in grundsätzliche unternehmerische Entscheidungen gewinnen
+- – Die gesamtwirtschaftliche Bedeutung von Unternehmen verstehen
 Lerninhalte:
 Unternehmerische Grundentscheidungen und ihre Faktoren: Forschung und Entwicklung, Produkt, Produktionsprozeß, Absatzmarkt, Finanzierung und Investition, Marketing, Unternehmensführung, Materialwirtschaft, Bilanz. Beispiele von Unternehmensformen und rechtlichen Rahmenbedingungen für unternehmerische Tätigkeit.
 4. Industrie und Umwelt
 Lernziele:
-- - Einsicht gewinnen in die Spannungsverhältnisse zwischen wirtschaftlichen und ökologischen Interessen
-- - Die Notwendigkeit internationaler umweltpolitischer Maßnahmen als Folge der fortschreitenden technologisch-wirtschaftlichen Entwicklung verstehen
+- – Einsicht gewinnen in die Spannungsverhältnisse zwischen wirtschaftlichen und ökologischen Interessen
+- – Die Notwendigkeit internationaler umweltpolitischer Maßnahmen als Folge der fortschreitenden technologisch-wirtschaftlichen Entwicklung verstehen
 Lerninhalte:
 Aktuelle Fallstudie von Umweltproblemen, die sich überregional auswirken.
 5. Die Stadt als Ausdruck wirtschaftlicher und gesellschaftlicher Entwicklungen
 Lernziele:
-- - Den weltweiten Vorgang der Verstädterung in seinen Ursachen, Abläufen und Auswirkungen beschreiben und seine unterschiedlichen Ausprägungen erläutern
-- - Struktur und funktionale Gliederung von Städten in verschiedenen Kluturkreisen (Anm.: richtig: Kulturkreisen) vergleichen
-- - Die Qualität des urbanen Lebensraumes bewerten
+- – Den weltweiten Vorgang der Verstädterung in seinen Ursachen, Abläufen und Auswirkungen beschreiben und seine unterschiedlichen Ausprägungen erläutern
+- – Struktur und funktionale Gliederung von Städten in verschiedenen Kluturkreisen (Anm.: richtig: Kulturkreisen) vergleichen
+- – Die Qualität des urbanen Lebensraumes bewerten
 Lerninhalte:
 Der Verstädterungsprozeß in einzelnen Regionen der Erde, Pushund (Anm.: richtig: Push- und) Pullfaktoren der Verstädterung, Satellitenstädte, Marginalsiedlungen, Besonderheiten der Verstädterung in Entwicklungsländern. Die Stadt als wirtschaftlicher und kultureller Mittelpunkt. Städtische Funktionen als Ausdruck wirtschaftlicher, sozialer und gesellschaftlicher Strukturen und Entwicklungen. Stadtbilder, gewachsene und geplante Städte, urbanes Leben: ökologische und soziale Umweltprobleme einer Großstadt; Stadt-Umland-Beziehungen.
 6. Regionale Disparitäten
 Lernziele:
-- - Räumliche Differenzierung in Aktiv- und Passivräume aufzeigen
+- – Räumliche Differenzierung in Aktiv- und Passivräume aufzeigen
 Lerninhalte:
 Beispiele aus verschiedenen Regionen der Erde, Kriterien der Abgrenzung, Mechanismen, die zur Herausbildung von Aktiv- und Passivräumen führen.
 3. Klasse:
 Raum, Gesellschaft und Wirtschaft Österreichs
 1. Lagebeziehungen und Naturraumpotential
 Lernziele:
-- - Die Bedeutung der Lagebeziehungen für Österreich erfassen
-- - Die unterschiedlichen naturräumlichen Voraussetzungen österreichischer Landschaften für die ökonomischen Tätigkeiten erkennen
+- – Die Bedeutung der Lagebeziehungen für Österreich erfassen
+- – Die unterschiedlichen naturräumlichen Voraussetzungen österreichischer Landschaften für die ökonomischen Tätigkeiten erkennen
 Lerninhalte:
 Veränderungen der Lagebeziehung und deren Auswirkungen; landschaftsökologische Grundlagen, naturräumliche Gliederung, politisch-administrative Einheiten.
 2. Demographische und gesellschaftliche Entwicklungen
 Lernziele:
-- - Kenntnis charakteristischer demographischer Strukturen und Prozesse
-- - Ursachen und Auswirkungen des sozioökonomischen Strukturwandels der Gegenwart analysieren
+- – Kenntnis charakteristischer demographischer Strukturen und Prozesse
+- – Ursachen und Auswirkungen des sozioökonomischen Strukturwandels der Gegenwart analysieren
 Lerninhalte:
 Strukturen, Entwicklung und Verteilung der österreichischen Bevölkerung, Bevölkerungsprognosen, Auswirkungen des demographischen Wandels, die Veränderungen der Erwerbsstruktur, nicht bezahlte Dienstleistungen, soziale und berufliche Mobilität, Arbeitsmarkt, Einkommens- und Vermögensverteilung.
 3. Gesamtwirtschaftliche Leistungen und Probleme
 Lernziele:
-- - Leistungen und Strukturmerkmale der österreichischen Volkswirtschaft und deren Veränderungen anhand wesentlicher ökonomischer Daten erfassen
-- - Die außenwirtschaftlichen Verflechtungen Österreichs in ihrer Bedeutung für die Gesamtwirtschaft erkennen und beurteilen
+- – Leistungen und Strukturmerkmale der österreichischen Volkswirtschaft und deren Veränderungen anhand wesentlicher ökonomischer Daten erfassen
+- – Die außenwirtschaftlichen Verflechtungen Österreichs in ihrer Bedeutung für die Gesamtwirtschaft erkennen und beurteilen
 Lerninhalte:
 Volkswirtschaftliche Kennzahlen und Strukturdaten, volkswirtschaftliche Gesamtrechnung, sektorale Gliederung der Wirtschaft, die volkswirtschaftliche Bedeutung des Fremdenverkehrs, Handels- und Kapitalverflechtungen mit dem Ausland, Zahlungsbilanz, Österreichs Stellung in der Weltwirtschaft.
 4. Wirtschafts- und Sozialpolitik
 Lernziele:
-- - Die österreichische Wirtschaftsordnungen, deren Träger, Ziele und Instrumente kennenlernen
-- - Maßnahmen zur Umsetzung konkreter wirtschafts- und sozialpolitischer Ziele kennen und deren politische und ökonomische Effizienz einschätzen
+- – Die österreichische Wirtschaftsordnungen, deren Träger, Ziele und Instrumente kennenlernen
+- – Maßnahmen zur Umsetzung konkreter wirtschafts- und sozialpolitischer Ziele kennen und deren politische und ökonomische Effizienz einschätzen
 Lerninhalte:
 Träger, Instrumente und Ziele der Wirtschafts- und Sozialpolitik, die Praxis der sozialen Marktwirtschaft in Österreich, Eigentumsverhältnisse in der österrichischen (Anm.: richtig: österreichischen) Wirtschaft, Wirtschaftsverbände und Sozialpartnerschaft, öffentliche Haushalte und Budgetpolitik. Zielkonflikte anhand konkreter Beispiele aus der Tagespolitik, Wechselbeziehungen zwischen Konsumverhalten und Wirtschaft.
 5. Regionale Disparitäten
 Lernziele:
-- - Regionale Unterschiede der wirtschaftlichen und demographischen Dynamik und ihre Konsequenzen für Raum und Bevölkerung beobachten und einschätzen
-- - Verständnis für die Notwendigkeit von räumlichen Ordnungsmaßnahmen zur Sicherung von Lebens- und Wirtschaftsraum
+- – Regionale Unterschiede der wirtschaftlichen und demographischen Dynamik und ihre Konsequenzen für Raum und Bevölkerung beobachten und einschätzen
+- – Verständnis für die Notwendigkeit von räumlichen Ordnungsmaßnahmen zur Sicherung von Lebens- und Wirtschaftsraum
 Lerninhalte:
 Raumtypen anhand von Beispielen, zentrale Orte und ihre Bedeutung für den ländlichen Raum, der Agglomerationsprozeß und seine Folgen, Zentralräume und Stadtregionen, Merkmale des stadtnahen und des stadtfernen Raumes, Funktionswandel eines ausgewählten Raumes, kommunalpolitische Probleme anhand eines konkreten Beispiels, Instrumente und Institutionen der Raumordnung in Österreich
 6. Ökologie- und Umweltprobleme
 Lernziele:
-- - Wirtschaftliche, politische und gesellschaftliche Interessen als Ursachen ökologischer Probleme erkennen
-- - Fähigkeiten zur verantwortungsvoller Mitgestaltung des Lebensraumes erwerben
-- - Maßnahmen zur Pflege von Siedlungs- und Landschaftsbild beurteilen
+- – Wirtschaftliche, politische und gesellschaftliche Interessen als Ursachen ökologischer Probleme erkennen
+- – Fähigkeiten zur verantwortungsvoller Mitgestaltung des Lebensraumes erwerben
+- – Maßnahmen zur Pflege von Siedlungs- und Landschaftsbild beurteilen
 Lerninhalte:
 Nutzungskonflikte anhand konkreter Beispiele, Instrumente der Umweltpolitik, Möglichkeiten der persönlichen Mitwirkung bei umweltpolitischen Maßnahmen, Landschaftsschutz, Dorferneuerung, Stadtsanierung.
 5. Klasse:
 Kraftfelder der Weltwirtschaft und Weltpolitik
 1. Fragen der europäischen Integration
 Lernziele:
-- - Integrationsbestrebungen in Europa analysieren
-- - Die Auswirkungen der europäischen Integration auf Österreich anhand von Beispielen aufzeigen
+- – Integrationsbestrebungen in Europa analysieren
+- – Die Auswirkungen der europäischen Integration auf Österreich anhand von Beispielen aufzeigen
 Lerninhalte:
 Wirtschaftliche und politische Motive und Zielsetzungen, konkurrierende nationale und regionale Interessen; Auswirkungen supranationaler Organisationen; politische und wirtschaftliche Anpassungsprobleme.
 2. Fragen der Weltwirtschaft
 Lernziele:
-- - Handelspolitische Intentionen in Theorie und Praxis vergleichen
-- - Ziele und Funktionen internationaler Wirtschaftsorganisationen beschreiben
-- - Die Waren- und Zahlungsströme in ihren Grundzügen kennen
+- – Handelspolitische Intentionen in Theorie und Praxis vergleichen
+- – Ziele und Funktionen internationaler Wirtschaftsorganisationen beschreiben
+- – Die Waren- und Zahlungsströme in ihren Grundzügen kennen
 Lerninhalte:
 Beispiele für Liberalisierung und Protektionismus, internationale Wirtschaftsorganisationen, Währung, Wechselkurs, Märkte und Börsen, internationale Arbeitsteilung, transnationale Konzerne.
 3. Globale Disparitäten und Wahrnehmungen von Völkern und Staaten
 Lernziele:
-- - Erkennen, wie unterschiedliche Vorstellungen über Völker, Länder und Orte zustande kommen
-- - Unterschiedliche Vorstellungen und Wertungen des Entwicklungsbegriffes diskutieren
-- - Ursachen unterschiedlicher Entwicklung an regionalen Beispielen aufzeigen
-- - Die Problematik der Entwicklungspolitik durchleuchten
+- – Erkennen, wie unterschiedliche Vorstellungen über Völker, Länder und Orte zustande kommen
+- – Unterschiedliche Vorstellungen und Wertungen des Entwicklungsbegriffes diskutieren
+- – Ursachen unterschiedlicher Entwicklung an regionalen Beispielen aufzeigen
+- – Die Problematik der Entwicklungspolitik durchleuchten
 Lerninhalte:
 Unterschiedliche Informationsquellen, gesteuerte oder zufällige Wahrnehmung, unterschiedliche Wertvorstellungen. Leitbilder und Wertvorstellungen für Entwicklung, Lebensqualität und Entwicklung, Problematik sozioökonomischer Indikation, endogene und exogene Ursachen und deren Verflechtung, Motive, Träger und Instrumente der Entwicklungspolitik, Zusammenarbeit von Industrie- und Entwicklungsländern, Vorstellungen über eine neue Weltwirtschaftsordnung.
 **Didaktische Grundsätze:**
@@ -1596,9 +1595,9 @@ Der Unterricht soll darauf ausgerichtet sein, die Schüler in die Lage zu verset
 Alle Sozial- und Aktionsformen haben ihre Berechtigung im Unterricht, solange ihr Einsatz gründlich überlegt wird und zum Erwerb bestimmter Qualifikationen führt. Besondere Bedeutung kommt dem projektorientierten und dem fächerübergreifenden Unterricht zu, da beide die Zusammenschau der Fächer fördern.
 Der Unterricht in Geographie und Wirtschaftskunde muß sich auch vermehrt der realen Umwelt zuwenden. In Lehrausgängen und Betriebserkundungen können Schüler unmittelbar räumliche und wirtschaftliche Situationen und Prozesse beobachten und erleben.
 Das Fach Geographie und Wirtschaftskunde ist eines der medienintensivsten Fächer. Der regelmäßige Einsatz von Medien aller Art ermöglicht die Selbsttätigkeit der Schüler und fördert individuelles, wie soziales Lernen und Üben.
-RECHTSKUNDE UND POLITISCHE BILDUNG
+**RECHTSKUNDE UND POLITISCHE BILDUNG**
 **Bildungs- und Lehraufgabe:**
-Ziel des Unterrichtes ist es - auch unter Berücksichtigung fächerübergreifender Aspekte - die Kenntnis jener wichtigsten Gesetze und Verordnung sowie der daraus folgenden entsprechenden Verhaltensweisen zu vermitteln, die für die berufliche Tätigkeit im sozialpädagogischen Berufsfeld erforderlich sind. Weiters soll die Fähigkeit, einfache Eingaben an Gerichte und Behörden zu verfassen, erworben werden.
+Ziel des Unterrichtes ist es – auch unter Berücksichtigung fächerübergreifender Aspekte – die Kenntnis jener wichtigsten Gesetze und Verordnung sowie der daraus folgenden entsprechenden Verhaltensweisen zu vermitteln, die für die berufliche Tätigkeit im sozialpädagogischen Berufsfeld erforderlich sind. Weiters soll die Fähigkeit, einfache Eingaben an Gerichte und Behörden zu verfassen, erworben werden.
 **Lehrstoff:**
 5. Klasse:
 Aus den nachstehenden Stoffangaben ist unter Beachtung der Berufsbezogenheit eine entsprechende Auswahl zu treffen:
@@ -1618,113 +1617,185 @@ Der Unterricht soll nicht nur das nötige Wissen in Rechtskunde vermitteln, sond
 Aus den angegebenen Rechtsgebieten sind vor allem jene Kapitel auszuwählen und eingehend zu behandeln, die als Grundlage für eine richtige Beurteilung verschiedener Situationen des beruflichen und persönlichen Lebens notwendig sind.
 Im Gegenstand Rechtskunde und Politische Bildung sind Querverbindungen zu allen Unterrichtsgegenständen (insbesondere Geschichte und Sozialkunde, Geographie und Wirtschaftskunde) nach Möglichkeit auf Grund einer gemeinsamen Planung mit Lehrern anderer Unterrichtsgegenstände herzustellen.
 Die einzelnen Stoffgebiete sollen, soweit dies möglich ist, von konkreten Fällen ausgehend so behandelt werden, daß ein systematischer Aufbau gewährleistet ist.
-MATHEMATIK
+**ANGEWANDTE MATHEMATIK**
 **Bildungs- und Lehraufgabe:**
-Der Unterricht in Mathematik soll zum Erreichen der folgenden Ziele beitragen, die sowohl fachspezifische wie fächerübergreifende Aspekte enthalten: Mathematisches Wissen und Können. Die Schüler sollen
-- - grundlegende Kenntnisse, Fertigkeiten, Fähigkeiten und Einsichten in den Stoffgebieten Algebra, Geometrie, Analysis, Differential- und Integralrechnung sowie Stochastik erwerben und verwenden können,
-- - mit mathematischen Methoden und Denkweisen vertraut werden, auch im Hinblick auf mathematisch orientierte Lernspiele,
-- - mit der Verwendung geeigneter mathematischer Texte und Arbeitsmittel, insbesondere elektronischer Rechengeräte, vertraut werden.
-Anwenden von Mathematik.
-Die Schüler sollen
-- - ihr mathematisches Wissen und Können in verschiedenen Bereichen, insbesondere in solchen, die zu ihrer Lebens- und Wissenwelt (Anm.: richtig: Wissenswelt) Bezug haben, anwenden können,
-- - Mathematik als nützliches Werkzeug zur Lösung von Alltagsproblemen erkennen,
-- - wesentliche Erkenntnisse für mathematische Früherziehung und Lernhilfe nützen können.
-Allgemeine mathematische Fähigkeiten.
-Im Zusammenhang mit dem Erwerb von mathematischem Wissen und Können und dem Anwenden von Mathematik sind folgende Lernziele anzustreben:
-- - Argumentieren und exaktes Arbeiten.
-Insbesondere: präzises Beschreiben von Sachverhalten, Eigenschaften und Begriffen (Definieren); Arbeiten unter bewußter Verwendung von Regeln; Begründen; Vollständigkeit einer Argumentation überblicken; Rechtfertigen von Entscheidungen (etwa der Wahl eines Lösungsweges oder einer Darstellungsform).
-- - Darstellen und Interpretieren.
-Insbesondere: verbales, formales und graphisches Darstellen von Sachverhalten; Deuten von formalen Begriffen durch Belegen mit Vorstellungen und Inhalten; Wechseln von Darstellungsformen; Herauslesen von Eigenschaften und Beziehungen aus Darstellungen.
-- - Produktives geistiges Arbeiten.
-Insbesondere: Kombinieren von vertrauten Methoden; Analysieren von Problemen, Begründungen, Darstellungen oder mathematischen Objekten; Anwenden bekannter Verfahren in teilweise neuartigen inner- oder außermathematischen Situationen; Abstrahieren und Konkretisieren, Verallgemeinern und Spezialisieren, Analogisieren und Kontrastieren.
-- - Kritisches Denken.
-Insbesondere: Überprüfung von Vermutungen, von Ergebnissen; Erkennen von Mängeln in Darstellungen oder Begründungen; Erkennen der beschränkten Gültigkeit von Aussagen, Feststellen von Voraussetzungen; Erkennen von Unzulänglichkeiten mathematischer Modelle.
-Persönlichkeits- und Sozialentwicklung.
-Die Schüler sollen befähigt werden
-- - sorgfältig, konzentriert, planmäßig und überlegt zu arbeiten,
-- - gesetzmäßig zu denken, klare Begriffe zu bilden, sinnvolle Fragen zu stellen sowie kontrolliert zu abstrahieren und zu verallgemeinern,
-- - Informationsquellen sachgerecht zu nutzen,
-- - selbständig Wissen zu erwerben,
-- - Darstellungsformen, die zur Beschreibung konkreter wie abstrakter Sach- und Denkverhalte erforderlich sind, zu verwenden oder zu erarbeiten,
-- - kritisches Denken zu entwickeln und gegenüber verschiedenen Standpunkten und Sichtweise offen zu sein,
-- - ihre Kommunikationsfähigkeit zu entwickeln,
-- - sowohl selbständig als auch kooperativ zu arbeiten,
-- - Freude an kreativem Verhalten und intellektuellen Leistungen zu gewinnen.
+Die Schülerinnen und Schüler erreichen folgende Lernziele:
+- – Übersetzen von Problemstellungen in die mathematische Symbolsprache,
+- – exaktes Arbeiten und Argumentieren,
+- – planmäßiges und konsequentes Vorgehen beim Lösen von Aufgaben,
+- – präzise Darstellung von Ergebnissen,
+- – Herstellen des Transfers von bereits gelernten Fertigkeiten und Methoden auf neue Aufgabenstellungen,
+- – zweckmäßiges Umgehen mit technischen Hilfsmitteln,
+- – korrektes Anwenden der Rechengesetze,
+- – exakte graphische Darstellung von mathematischen Zusammenhängen,
+- – Überprüfen und Abzuschätzen von Ergebnissen auf ihre Richtigkeit,
+- – Entwickeln von logischen Denkstrukturen durch Lösen mathematischer Probleme,
+- – Erwerb von Wissen über die Entwicklung mathematischen Verständnisses (Grundsätze und Prinzipien des frühpädagogischen Handelns in Bezug auf mathematische Vorläuferfertigkeiten),
+- – Herstellen von Zusammenhängen zwischen mathematischen Strukturen und den ihnen zugrunde liegenden frühen Grundkompetenzen,
+- – Vertraut sein mit den Inhaltsdimensionen Zahlen und Maße, Algebra und Geometrie, Funktionale Zusammenhänge, Analysis und Stochastik und den Handlungsdimensionen Argumentieren und Kommunizieren, Operieren und Technologieeinsatz (Mindestanforderung ist ein grafikfähiger Taschenrechner), Interpretieren und Dokumentieren, Modellieren und Transferieren.
+Die Schülerinnen und Schüler entwickeln die folgenden Einsichten:
+- – Wesentliche Erkenntnisse für mathematische Früherziehung und Lernhilfe nutzen können,
+- – die Erkenntnis, dass Argumentieren und Kommunizieren in Angewandter Mathematik charakteristisch sind,
+- – die Erfahrung, dass das Lösen von Aufgaben Freude und Selbstvertrauen bringen kann,
+- – das Bewusstsein, dass mathematisches Denken und mathematische Erkenntnisse in den unterschiedlichen Lebens-, Wissens- und Berufsbereichen angewendet werden können.
 **Lehrstoff:**
-1. Klasse:
-Fundamentale Idee: Elementare Algebra (Wiederholen und Vertiefen) Zahlenmengen (Mengentheoretische Begriffe, Vergleichen und Verknüpfen von Mengen an den erforderlichen Lehrstoffstellen und in einem für das Verständnis des jeweiligen Sachverhaltes notwendigen Umfang, keine Wahrheitstafeln, Primat der Anschauung). Kennen von Eigenschaften und Arbeiten mit Rechengesetzen (Zahlengefühl). Erarbeitete Rechengesetze beim Umformen von linearen Gleichungen, Bruchgleichungen und Ungleichungen (einfache Textaufgaben) anwenden können, Beherrschen von Probetechniken, Vertrautmachen mit unterschiedlichen Schreibweisen der Naturwissenschaften.
-Potenzen mit Exponenten aus N und Z
-Fundamentale Idee: Koordinatenungebundene Geometrie, Flächen und Körper: Grundbegriffe der Geometrie, Dreieck, Viereck, Kreis und Kreisteile (ohne Segment), Lehrsatz des Pythagoras.
-Kongruenzabbildung - Symmetrie (Ornamente und Fliesenmuster), Strahlensatz - Vergrößern und Verkleinern.
-Volumen und Oberfläche von Körpern. Allenfalls: Rißleseübungen zur Förderung der Raumanschauung.
-Schriftliche Arbeiten: Fünf einstündige Schularbeiten (zwei oder drei im 1. Semester).
-2. Klasse:
-Fundamentale Idee: Einbindung der Geometrie in ein rechtwinkeliges Koordinatensystem, Beherrschung des rechtwinkeligen Koordinatensystems im R2; Punkte einzeichnen, herauslesen können, Entfernungen von Punkten, Mittelpunkt von Strecken, Länge von Strecken.
-Vektor: Koordinatendarstellung, Addition, Subtraktion, Multiplikation mit einer Zahl, Betrag.
-Analytische Geometrie: Einfache Fragestellungen (Merkwürdige Punkte im Dreieck - ohne Inkreismittelpunkt).
-Funktion - Mengendiagramm, Funktionsgleichung, Wertetabelle, Funktionsgraph. Lineare Funktion: Interpretation (Anstieg, ua.). Allenfalls: Gleichungen zur Beschreibung von Modellen, Geradengleichung über Parameterdarstellung.
-Fundamentale Idee: Funktionsbegriff (Entwicklung aus der Anschauung). Lineare Gleichungen mit zwei Variablen (Schnittpunkte als Nichtrasterpunkte), Zusammenhang linearen Gleichung mit zwei Variablen Graphische Darstellung, praxisnahe Textbeispiele.
-Potenzen mit Exponenten aus Q, Wurzeln, Zusammenhang Wurzel - Potenz, Abschätzen von Wurzeln.
-Lösung von quadratischen Gleichungen mit einer Variablen in R, Satz von Vieta.
-Potenzfunktion: Symmetrie, Umkehrfunktion, Monotonie, Stetigkeit (im Sinne von durchzeichenbaren Funktionen).
-Allenfalls: Beschränktheit, Interpretation der Funktionsgraphen.
-Anwendungsorientierte Beispiele
-Schriftliche Arbeiten:
-Vier einstündige Schularbeiten (zwei je Semester).
-3. Klasse:
-Fundamentale Idee: Vertiefung und Präzisierung des Funktionsbegriffes. Elemente der Differential- und Integralrechnung. Folgen: Anschauliche Einführung des Grenzwertbegriffes, (Graphische Darstellung: Nullfolge), Monotonie, Beschränktheit, Konvergenz Divergenz, arithmetische Folge - lineare Funktion. Allenfalls: arithmetisches und geometrisches Mittel.
-Winkelfunktionen: Sinus- und Cosinusfunktion als Beispiele periodischer Funktionen, Darstellung als Funktionsgraph, Auflösen von Dreiecken im Rahmen anwendungsorientierter Aufgaben.
-Exponential- und Logarithmusfunktion: Anwendungsbeispiele, Erkennen der umfassenden Bedeutung (auch gesellschaftspolitische Fragen), Anwendungen: Bevölkerungswachstum, Waldsterben, Ausbreitung von Seuchen, ua.
-Ganzrationale Funktionen, Gleichungen höheren Grades in einer Variablen in R, Graphische Darstellung von Polynomfunktionen, Abspalten eines Linearfaktors (wenn Lösung ganzzahlig), Stetigkeit und Grenzwert (orientiert am Funktionsgraphen aus der Anschauung). Allenfalls: Herleitung des Differenzen(Differential)quotienten.
-Schriftliche Arbeiten: Vier einstündige Schularbeiten, je zwei im Semester.
-4. Klasse:
-Fundamentale Idee: Präzisierung und Anwendung der Differentialund Integralrechnung. Grenzwert und Stetigkeit von reellen Funktionen, Differentialquotient, Ableitungsfunktionen, Kurvendiskussionen (Polynomfunktionen) und Extremwertaufgaben. Bestimmtes und unbestimmtes Integral, Hauptsatz der Differential- und Integralrechnung, Anwendungen der Integralrechnung anhand praxisorientierter Beispiele (Flächen- und Volumsberechnungen).
-Schriftliche Arbeiten: Vier Schularbeiten, zwei je Semester, davon insgesamt zwei einstündige und zwei zweistündige.
-5. Klasse:
-Analytische Darstellung des Kreises, Schnittpunkt von Kreis und Gerade, Kreistangenten. Kegelschnitte (einfachste Lage im Koordinatensystem), Schnittpunkte mit Geraden, einfache Aufgaben aus der Differential- und Integralrechnung.
-Fundamentale Idee: Modellierung der Wirklichkeit mit Hilfe der Stochastik.
-Wahrscheinlichkeitsrechnung und Statistik: Elemente der beschreibenden Statistik: absolute und relative Häufigkeit, Mittelwert, Median, Varianz, Standardabweichung. Allenfalls: Korrelationskoeffizient.
-Elemente der Wahrscheinlichkeitsrechnung: Beziehung Wahrscheinlichkeit - relative Häufigkeit als zentrale Idee, Zufallsexperiment (symmetrisch, unsymmetrisch), Additions- und Multiplikationsregel, (abgekürztes) Baumdiagramm.
-Allenfalls: Normalverteilung, Elemente der beurteilenden Statistik Praxisrelevante Beispiele. Zusammenfassende Wiederholung und Vertiefung des gesamten Lehrstoffes.
-Schriftliche Arbeiten: Drei Schularbeiten, im 1. Semester zwei zweistündige, im 2. Semester eine dreistündige Schularbeit.
-**Didaktische Grundsätze:**
-Planung und Durchführung des Unterrichts erfordert eine Reihe von Überlegungen und Entscheidungen, wozu im folgenden wichtige Gesichtspunkte genannt sind.
-Aktivierung der Schüler:
-Die Ziele des Mathematikunterrichts beziehen sich vor allem auf die Entwicklung von Fähigkeiten, die sich darin äußern, daß die Schüler entsprechende Handlungen durchführen können. Dementsprechend sind beim Lehrstoff die Lernziele der einzelnen Klassen durch Tätigkeiten der Schüler beschrieben, die von diesen im Unterricht durchgeführt und beherrscht werden sollen. Dazu sind geeignete Aufgabenstellungen notwendig.
-Die Anweisungen zur Lernhilfe sollen - möglichst von praktischen Beispielen ausgehend - bereits im Zusammenhang mit dem jeweils angebotenen Lehrstoff gegeben werden. Dabei sollen - auch im Zusammenwirken mit der Hort- und Heimpraxis - die häufigsten Fehlerquellen im mathematischen Denken und Arbeiten der Schüler und die wichtigsten gedächtnismäßigen Stützen zur Sicherung des erarbeiteten Lehrgutes aufgezeigt werden.
-Die Schüler sollen nicht nur mathematisches Wissen und Können reproduzieren, sondern sie sollen auch lernen, Wissen zu rekonstruieren oder selbstständig zu entwickeln sowie vielfältig anzuwenden. Um selbständiges Arbeiten und Schüleraktivitäten zu ermöglichen, werden vielfach gezielte Informationen und Anleitungen notwendig sein.
-Wahl passender Sozialformen des Unterrichts:
-Der Einsatz passender Sozialformen des Unterrichts soll auf die angestrebten Lernziele, die Eigenart des Stoffes und auf das Vorverständnis der Schüler abgestimmt werden:
-- - Lehrervortrag für rasche und klare Information, Hilfestellungen, Erklärungen und zum Hervorheben wichtiger Aspekte.
-- - Fragend-entwickelnder Unterricht für Denkanstöße und zur Feststellung von Schwierigkeiten bzw. von Verständnis bei einzelnen Schülern.
-- - Lösen von Aufgaben durch Schüler an der Tafel zur Demonstration von Lösungswegen oder zur Beobachtung einzelner. Einzel- oder Partnerarbeit zur Förderung von selbständigen Denken und von Eigenaktivitäten der Schüler, zum Erkennen von unterschiedlichen Schwierigkeiten einzelner und für differenzierte Hilfestellungen im Sinne von Lernhilfe.
-- - Partner- und Gruppenarbeit zum selbständigen Arbeiten, zum sozialen Lernen und zum Anstreben allgemeiner Lernziele (zB Argumentieren, kritisches Denken).
-- - Mitwirken der Schüler bei der Organisation von Projektarbeit.
-Im Rahmen der verschiedenen Sozialformen sollen die Schüler auch planmäßig dazu angeleitet werden, Texte und sonstige Informationen für ihre Arbeit zu verwenden.
-Motivierung der Schüler:
-Motivierung kann vielseitige erfolgen:
-- - durch fachbezogene Aspekte (etwa durch Beziehungshaltigkeit, Anwendungs- oder Problemorientierung, durch theoretische Aspekte zur Gewinnung von Einsicht und Übersicht, durch Verfahrensaspekte, die Sicherheit vermitteln, durch eine Entwicklung des Stoffes, die die Bedeutung, die Zweckmäßigkeit oder den Sinn erkennen läßt),
-- - vom Unterrichtsstil und von Unterrichtsformen her (etwa durch persönliche Autorität und Engagement des Lehrers, durch Kooperationsbereitschaft, gut überlegten Vortrag, Schülerselbsttätigkeit),
-- - im Hinblick auf die Einzelpersönlichkeit (etwa durch Beachtung von Vorerfahrungen, Vorkenntnissen und Interessen, durch Erfolgserlebnisse, durch Gespräche über den Sinn mathematischer Tätigkeiten im Unterricht, durch persönliche Beziehungen zum Lehrer),
-- - durch Förderung der Einsicht, daß Erfolge im Mathematikunterricht persönliche Anstregungen (Anm.: richtig: Anstrengungen) erfordern, daß damit aber wertvolle und nachhaltige Qualifikationen erarbeitet werden können
-- - mit ihren möglichen Transferwirkungen auf andere Bereiche der Schule (zB auch der Tatsachenforschung), des späteren Lebens, Berufs und Studiums,
-- - durch Aufzeigen der Berufsbezogenheit und Erwerben der Fähigkeit, Kindern und Jugendlichen verschiedener Gruppen (Horte und Heimtypen) Lernhilfe zu geben sowie Erarbeiten von Möglichkeiten zur Bekämpfung mathematischer Fehler.
-Produktives geistiges Arbeiten:
-Um produktives geistiges Arbeiten zu ermöglichen, muß den Schülern die Gelegenheit geboten werden, zu experimentieren, Probleme zu entdecken und zu formulieren, zu erkennen, ob Daten fehlen oder überflüssig sind, Vermutung und Plausibilitätsbetrachtungen anzustellen, selbständig Problemlösungsversuche durchzuführen. Gute Gelegenheit dazu bietet auch der projektorientierte Unterricht.
-Die Schüler sollen sich gegebenenfalls mit mehreren Lösungsmöglichkeiten eines Problems auseinandersetzen, ein Festlegen auf einen bestimmten Lösungswegs soll nicht immer angestrebt werden. Zur Schulung des Problemlösens können auch Aufgaben gestellt werden, bei denen die Schüler nur den Lösungsweg beschreiben. Im Laufe der Zeit sollen sie mit mathematischen Problemlösestrategien vertraut werden, die sie bewußt einsetzen. Für selbständiges und produktives Arbeiten ist die Vermeidung von Zeitdruck wesentlich. Dazu sind sorgfältige Überlegungen notwendig, in welchem Ausmaß und auf welchem Niveau einzelne Inhalte behandelt und welche Aufgaben gestellt werden.
-Entwicklung von Verständnis für mathematiche (Anm.: richtig: mathematische) Begriffe:
-Das Verständnis für einen Begriff kann sich darin äußern, daß man verschiedene Darstellungen (verbal, symbolisch, bildhaft) geben kann, daß man inner- und außermathematische Vorstellungen mit dem Begriff verbinden kann, daß man theoretische Beziehungen zu anderen mathematischen Begriffen herstellen kann, daß man formale Operationen, Argumentationen sowie Anwendungen durchführen kann und daß man Angaben zu Sinn und Zweck eines Begriffes machen kann. Dies setzt eine überlegte Entwicklung von Begriffen im Unterricht voraus. Ein Präzisieren und ein verbindliches Festlegen von Begriffen in Form von Definitionen sollte im allgemeinen angestrebt werden, muß aber nicht am Anfang stehen.
-Anwendungen eines Begriffes sollten schon bei dessen Entwicklung mitberücksichtigt werden. Es muß keineswegs immer die Theorie den Anwendungen vorangehen.
-Ein umfangreiches Begriffsverständnis wird vielfach durch ein Lernen in Phasen, die auch durch längere Zeitabschnitte getrennt sein können, erreicht werden. Das Arbeiten mit einem Begriff kann auf verschiedenen Exaktheitsniveau erfolgen; die Wahl eines passenden Niveaus hängt vor allem vom Kontext und den zu behandelnen Aufgabenstellungen ab.
-Sicherung des Unterrichtsertrages:
-Im Unterricht ist eine angemessene Zeit für das Üben einzuplanen, insbesondere für den Erwerb grundlegender Kenntnisse und Fertigkeiten. Den Schülern sollen aber auch Übungsaufgaben zur Schulung von mathematischen Grundtätigkeiten (Argumentieren und exaktes Arbeiten, Darstellen und Interpretieren, produktives geistiges Arbeiten, kritisches Denken), gestellt werden. Eine Festigung des Gelernten tritt auch durch dessen Anwendungen in verschiedenen, teils neuartigen Zusammenhängen ein.
-Die Schüler sollen Gedanken, die zum Erwerb mathematischen Wissens geführt haben, wiederholen und dabei lernen, erworbenes Wissen zu rekonstruieren und auch zu begründen. Ein Beschreiben der eigenen mathematischen Tätigkeiten, etwa des Lösens von Problemen, kann zu einem Bewußtmachen und Festigen des Wissens - auch im Hinblick auf die didaktische Weitergabe in der Lernhilfe - führen. Zusammenfassen, Einordnen in Bekanntes, Herstellen von Beziehungsnetzen, überblicksartiges Betrachten und Auseinandersetzen mit aufgetreten Fehlern sollen bei möglichst hoher Aktivität der Schüler zur Festigung und Vertiefung führen.
-Durch eine innere Differenzierung, etwa dadurch, daß unterschiedliche Aufgabenstellungen (in der Anzahl oder im Schwierigkeitsgrad) gegeben oder daß leistungsstärkere anderen Schülern helfen, können individuelle Unterschiede im Lerntempo berücksichtigt werden.
-Der Lehrer soll sich laufend über den Lernerfolg der Schüler informieren, etwa durch schriftliche Informationsfeststellungen, durch Beobachtung bei Einzelarbeit oder durch persönliche Gespräche. Hausübungen sind regelmäßig in geeigneter Form zu korrigieren.
-Mündliche Prüfungen und Schularbeiten sollen sich möglichst auf unterschiedliche Lernziele beziehen. Es sollen sich daher nicht alle Aufgaben in numerische Berechnungen, algebraischen Umformungen oder geometrischen Konstruktionen erschöpfen, sondern es sollen auch Aufgaben oder Aufgabenteile zum Argumentieren und exakten Arbeiten, zum Darstellen und Interpretieren sowie in eingeschränktem Maß zum produktiven Arbeiten gestellt werden. Die Aufgaben werden somit vielfach weder quantitativ noch qualitativ gleichwertig sein können.
-Einsatz von Rechengeräten und anderen Hilfsmitteln:
-Rechengeräte und andere Hilfsmittel (insbesondere Formelsammlungen, Tabellen) sind in einer den Zielen und den übrigen didaktischen Grundsätzen des Lehrplanes angemessenen Form als Arbeitsmittel einzusetzen. Die Wahl dieser Arbeitsmittel (zB Taschenrechner, auch programmierbare Personalcomputer) obliegt dem Lehrer. Die Einbettung neuer Techniken (anwendungsorientierte Software, zB Computeralgebrasysteme) ist wünschenswert, darüber hinaus auch Querverbindungen zu anderen Unterrichtsgegenständen.
-PHYSIK
+1. Klasse
+Kompetenzbereich „Zahlen und Maße“
+Rechnen mit Zahlen und Zahlenmengen:
+- – Die Zahlenbereiche der natürlichen, ganzen, rationalen, reellen und komplexen Zahlen kennen und ihren Zusammenhang argumentieren können;
+- – Zahlen und Intervalle auf der Zahlengeraden darstellen;
+- – Zahlen im Dezimalsystem in Fest- und Gleitkommadarstellung ausdrücken und damit grundlegende Rechenoperationen durchführen können;
+- – Zahlenangaben in Prozent verstehen und anwenden können;
+- – Runden und Überschlagsrechnen beherrschen.
+Rechnen mit Maßen:
+- – Zahlen als Maßzahlen von Größen verstehen, die Maßzahlen zwischen verschiedenen Einheiten umrechnen;
+- – Vielfache und Teile von Einheiten mit den entsprechenden Zehnerpotenzen darstellen können.
+Kompetenzbereich „Algebra und Geometrie“
+Variablen und Terme
+- – Mit Variablen und Termen (Klammern, Binomischen Formeln und Brüchen) rechnen können;
+- – Potenzgesetze mit ganzzahligen Exponenten verstehen, sie begründen und anwenden können.
+Gleichungen und Formeln
+- – Lineare Gleichungen und Ungleichungen in einer Variablen auflösen und die Lösungsmenge interpretieren können;
+- – Formeln nach einer ihrer Variablen umformen können;
+- – Probleme aus unterschiedlichen Anwendungsbereichen in Form einer Gleichung modellieren und die Ergebnisse in Bezug auf die Problemstellung interpretieren und dokumentieren können.
+Lineare Gleichungssysteme
+- – Gleichungssysteme anwendungsbezogen aufstellen und lösen können;
+- – die Bedingungen für die Lösbarkeit von linearen Gleichungssystemen mit zwei Variablen argumentieren, grafisch veranschaulichen und interpretieren können.
+Kompetenzbereich „Funktionale Zusammenhänge“
+Funktionen
+- – Die Definitionen der Funktion und Relation kennen und argumentieren können;
+- – Funktionen als Modelle zur Beschreibung der Abhängigkeit zwischen zwei Größen verstehen und interpretieren können.
+Lineare Funktionen
+- – Die Funktionsgleichung für die lineare Funktion (f(x) = k x +d) kennen, den Graphen im Koordinatensystem darstellen und den Anstieg k sowie den Ordinatenabschnitt d rechnerisch und grafisch ermitteln können;
+- – den Begriff der Umkehrfunktion kennen und die Gleichung der Umkehrfunktion rechnerisch und grafisch ermitteln können;
+- – die Nullstelle der linearen Funktion berechnen, grafisch bestimmen und als Lösung einer linearen Gleichung interpretieren können;
+- – den Schnittpunkt zweier linearer Funktionen grafisch bestimmen und berechnen können.
+Schulartenspezifischer Kompetenzbereich
+Empirische Funktionen
+- – aus berufsfeldbezogenen Untersuchungen grafisch darstellen können;
+- – grafische Darstellungen von empirischen berufsfeldbezogenen Funktionen interpretieren und argumentieren können.
+Mengen
+- – Verknüpfungen von Mengen (Durchschnitt, Vereinigung und Differenz) ermitteln, grafisch darstellen und interpretieren können; Mengendiagramme anwenden und interpretieren können.
+Modelle für mathematische Lernhilfe in der Volksschule
+Die Schülerinnen und Schüler erarbeiten an ausgewählten Beispielen Modelle für die Lernbegleitung und erstellen mathematisch orientierte Lernspiele und Anschauungsmaterial für die Entwicklung des Zählens, der Zählstrategien, zur Zahlenverarbeitung und für die mathematische Kompetenzentwicklung in der Volksschule sowie Lernhilfen zum Erwerb des Ziffern- und des Zahlbegriffs, Lernhilfen zum Erfassen des Mengenbegriffs, Lernhilfen beim Rechnen mit Maßen und bei Fertigkeiten des Wägens, Messens und Vergleichens.
+Schularbeiten: zwei einstündige Schularbeiten
+Portfolio zur mathematischen Lernhilfe
+2. Klasse
+Kompetenzbereich „Zahlen und Maße“
+Komplexe Zahlen
+- – in der Gauß’schen Ebene darstellen können und die Addition bzw. Subtraktion durchführen und veranschaulichen können.
+Kompetenzbereich „Algebra und Geometrie“
+Gleichungen
+- – Quadratische Gleichungen aufstellen, lösen und die verschiedenen reellen und komplexen Lösungsfälle argumentieren können;
+- – Formeln der elementaren Geometrie anwenden und umformen können;
+- – zur Lösung von Gleichungen höheren Grades Technologie angemessen einzusetzen wissen.
+Potenzgesetze
+- – Potenzgesetze mit rationalen Exponenten verstehen, sie begründen und in Beispielen veranschaulichen und anwenden können;
+- – Potenz- und Wurzelschreibweise ineinander überführen können.
+Kompetenzbereich „Funktionale Zusammenhänge“
+Funktionen
+- – Quadratische Funktionen, Potenzfunktionen (vom Typ f(x) = xn mit ganzzahligem n) und die Wurzelfunktion (f(x) = x1/2) darstellen sowie ihre Eigenschaften interpretieren können;
+- – Schnittpunkte zweier Funktionen grafisch bestimmen und berechnen können.
+Kompetenzbereich „Stochastik“
+Beschreibende Statistik
+- – Häufigkeiten (absolut, relativ und prozentuell) grafisch darstellen und interpretieren und die Auswahl einer bestimmten Darstellungsweise in Anwendungsaufgaben argumentieren können;
+- – Mittelwerte und Streuungsmaße berechnen und interpretieren können (Arithmetisches Mittel, Median, Modus, Standardabweichung, Spannweite, Quartile und Quartilsabstand);
+- – Regression und Korrelation von zweidimensionalen Datenmengen anschaulich erklären, mit Technologieeinsatz bestimmen und die Ergebnisse interpretieren können.
+Schulartenspezifischer Kompetenzbereich
+Statistik:
+- – Daten erheben können und den Unterschied bei der Bearbeitung von qualitativen und quantitativen Merkmalen kennen;
+- – Datenmanipulierbarkeit argumentieren können;
+- – die beschreibende Statistik auf berufsfeldbezogene Untersuchungen anwenden können.
+Modelle für mathematische Lernhilfen in der Volksschule
+An ausgewählten Beispielen erarbeiten die Schülerinnen und Schüler Modelle, Lernhilfen und Anschauungsmaterial für die Lernbegleitung zum Verständnis von Raumorientierung, Raumvorstellung, Vergleich von Flächen, Form, Größe, Symmetrien, Muster und Strukturen und von allgemeinen geometrischen Begriffen.
+Schularbeiten: zwei einstündige Schularbeiten
+Portfolio zur mathematischen Lernhilfe
+3. Klasse
+Kompetenzbereich „Algebra und Geometrie“
+Vektoren und Matrizen
+- – Die Definitionen von Vektor und Matrix kennen;
+- – zweidimensionale Vektoren im Koordinatensystem darstellen können;
+- – Addition, Subtraktion, Multiplikation mit einem Skalar sowie Skalarprodukt von zweidimensionalen Vektoren geometrisch interpretieren und in praktischen Aufgabenstellungen anwenden können;
+- – Gleichungssysteme in Matrixform darstellen und mittels Technologieeinsatzes lösen können.
+Exponentialgleichungen und Logarithmen
+- – Exponentialgleichungen (vom Typ a x = b bzw. e λx = c, wobei a, b, λ, c reelle Zahlen sind) mit Logarithmieren lösen können;
+- – logarithmische Rechengesetze kennen und anwenden können;
+- – für das Lösen von komplexeren Exponentialgleichungen Technologie adäquat einsetzen können.
+Trigonometrie
+- – Sinus, Kosinus und Tangens eines Winkels im rechtwinkeligen Dreieck als Seitenverhältnisse interpretieren können;
+- – rechtwinklige Dreiecke auflösen können;
+- – Gleichungen mit trigonometrischen Funktionen mit Einsatz von Technologie lösen können.
+Kompetenzbereich „Funktionale Zusammenhänge“
+Exponentialfunktion und Logarithmusfunktion
+- – Graphen von Exponentialfunktionen (vom Typ f(x) = a · bx; b ist eine positive reelle Zahl) mit ihren charakteristischen Eigenschaften kennen und im Kontext deuten können;
+- – die Begriffe „Halbwertszeit“ und „Verdoppelungszeit“ kennen, ermitteln und im Kontext deuten können;
+- – die Logarithmusfunktion als Umkehrfunktion der Exponentialfunktion kennen.
+Folgen und Reihen
+- – Das Bildungsgesetz von arithmetischen und geometrischen Folgen kennen und anwenden können;
+- – die Definition der Reihe wissen.
+Schulartenspezifischer Kompetenzbereich
+Modelle für Zu- und Abnahmeprozesse
+- – Lineare Funktionen und Exponentialfunktionen als Modelle für die Beschreibung von Zu- und Abnahmeprozessen vergleichen und sinnvoll einsetzen können;
+- – den Zusammenhang von linearen Funktionen mit arithmetischen Folgen und von Exponentialfunktionen mit geometrischen Folgen bei der Beschreibung von Zu- und Abnahmevorgängen argumentieren können;
+- – Berechnungen von praxisrelevanten Zu- und Abnahmeprozessen durchführen und die Ergebnisse dokumentieren und interpretieren können.
+Modelle für mathematische Lernhilfen beim Übergang von der Volkschule in die Sekundarstufe 1
+An ausgewählten Beispielen erarbeiten die Schülerinnen und Schüler die mathematische Lernbegleitung und erstellen mathematisch orientierte Lernspiele und Anschauungsmaterial für die Verarbeitung von Zahlen und von Relationen: „größer, kleiner, gleich“, für die grundlegende Rechenfertigkeit mit Zahlen und für das Verständnis der elementaren Geometrie.
+Schularbeiten: zwei Schularbeiten, mindestens eine davon zweistündig
+Portfolio zur mathematischen Lernhilfe
+4. Klasse
+Kompetenzbereich „Algebra und Geometrie“
+Trigonometrie
+- – Einfache Aufgabenstellungen mit Sinus- und Kosinussatz lösen und die Ergebnisse interpretieren können.
+Kompetenzbereich „Funktionale Zusammenhänge“
+Trigonometrische Funktionen
+- – Trigonometrische Funktionen (Grad- und Bogenmaß) darstellen und an Hand des Einheitskreises argumentieren können.
+Kompetenzbereich „Analysis“
+Differenzialrechnung
+- – Über einen intuitiven Grenzwertbegriff und einen intuitiven Stetigkeitsbegriff einer Funktion verfügen,
+- – Monotonie und Polstellen der Funktion diskutieren können;
+- – die Begriffe Differenzenquotient (mittlere Änderungsrate) und Differentialquotient („momentane“ Änderungsrate) verstehen und zur Lösung von Aufgaben einsetzen können;
+- – den Begriff der Ableitungsfunktion kennen;
+- – Potenz-, Polynom- und einfache Exponentialfunktionen differenzieren und das Ergebnis interpretieren können;
+- – Ableitung von zusammengesetzten Potenz-, Polynom- und einfachen Exponentialfunktionen mit Hilfe der Ableitungsregeln (Summe-, Faktor-, Produkt- und Kettenregel) berechnen können;
+- – lokale Extrema, Krümmungsverhalten, Wendepunkte von Potenz- und Polynomfunktionen mit Hilfe der Ableitung(sfunktion) berechnen und beschreiben können;
+- – Funktionsgleichungen aus anwendungsbezogenen Kontexten aufstellen können (Umkehraufgaben).
+Kompetenzbereich „Stochastik“
+Wahrscheinlichkeitsrechnung
+- – Den klassischen und statistischen Wahrscheinlichkeitsbegriff verwenden und deuten können;
+- – die Additions- und Multiplikationsregel auf einander ausschließende bzw. unabhängige Ereignisse anwenden;
+- – bedingte Wahrscheinlichkeiten für einfache Sachverhalte über Baumdiagramme darstellen und berechnen können;
+- – den Begriff der Zufallsvariablen kennen und anwenden, die Verteilungsfunktion und die Kenngrößen (Erwartungswert und Varianz) einer Zufallsvariablen bestimmen und argumentieren können.
+Schulartenspezifischer Kompetenzbereich
+Extremwertprobleme
+- – Extremwertprobleme modellieren und transferieren, Rechnungen durchführen und Ergebnisse argumentieren können (Nebenbedingungen: Text, Ähnlichkeit und Pythagoreischer Lehrsatz).
+Modelle für mathematische Lernhilfen beim Übergang von der Sekundarstufe 1 in die Sekundarstufe 2
+An ausgewählten Beispielen erarbeiten die Schülerinnen und Schüler die mathematische Lernbegleitung und erstellen mathematisch orientierte Lernspiele und Anschauungsmaterial im Bereich von Zahlen, von geometrischen Formen und von einfachen Funktionen und Relationen.
+Schularbeiten: zwei zweistündige Schularbeiten
+Portfolio zur mathematischen Lernhilfe
+5. Klasse
+Kompetenzbereich „Analysis“
+Integralrechnung
+- – Den Begriff Stammfunktion kennen sowie den Zusammenhang zwischen Funktion und Stammfunktion in deren grafischer Darstellung erkennen und beschreiben können;
+- – Stammfunktionen von Potenz- und Polynomfunktionen berechnen können;
+- – den Begriff des bestimmten Integrals auf der Grundlage eines intuitiven Grenzwertbegriffes als Grenzwert einer Ober- und Untersumme deuten können;
+- – das bestimmte Integral als orientierten Flächeninhalt deuten können;
+- – das bestimmte Integral von Potenz- und Polynomfunktionen zur Berechnung des Flächeninhalts nutzen.
+Kompetenzbereich „Stochastik“
+Wahrscheinlichkeitsrechnung
+- – Die Binomialverteilung kennen und im Kontext nutzen und interpretieren können;
+- – Zufallsexperimente mit Hilfe der Binomialverteilung modellieren, Wahrscheinlichkeiten berechnen, graphisch darstellen und die Ergebnisse interpretieren können.
+Schulartenspezifischer Kompetenzbereich
+Stetige Wahrscheinlichkeitsverteilung
+- – Die Normalverteilung kennen und im Kontext nutzen und interpretieren können;
+- – die Bedeutung von Erwartungswert und Standardabweichung in Bezug auf die Normalverteilungskurve kennen und veranschaulichen können;
+- – Situationen erkennen und beschreiben können, in denen mit Binomialverteilung bzw. mit Normalverteilung modelliert werden kann;
+- – die Wahrscheinlichkeitsrechnung auf berufsbezogene Problemstellungen anwenden können.
+Modelle für mathematische Lernhilfen in der Sekundarstufe 2
+An ausgewählten Beispielen erarbeiten die Schülerinnen und Schüler die allgemeine mathematische Lernbegleitung und erstellen passende mathematisch orientierte Lernspiele und Anschauungsmaterial, wobei zu beachten ist, dass das mengen- und zahlenbezogene Vorwissen Einfluss auf die späteren Leistungen im Mathematikunterricht hat. Jugendliche mit Rechenschwierigkeiten haben häufig Unsicherheiten in den pränumerischen Grundlagen aus dem Kleinkind- und Vorschulalter.
+Wiederholung aller Themengebiete
+Schularbeiten: zwei zwei- bis dreistündige Schularbeiten
+Portfolio zur mathematischen Lernhilfe.
+**PHYSIK**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht in Physik soll zum Erreichen der folgenden Ziele beitragen, die sowohl fachspezifische als auch fächerübergreifende Aspekte enthalten.
 Fächerübergreifende Ziele:
@@ -1752,19 +1823,19 @@ Elemente der Halbleiterphysik.
 Der elektrische Schwingkreis. Elektromagnetische Wellen. Prinzipien von Rundfunk und Fernsehen.
 Hülle und Kerns des Atoms im Überblick. Strahlenschutz.
 **Didaktische Grundsätze:**
-Der Physikunterricht soll im allgemeinen von den Beobachtungen der Naturerscheinungen ausgehen und sie in überschaubaren Experimenten reproduzieren. Mit den Hilfsmitteln der Mathematik sollen anhand praktischer, altersgemäßer Beispiele die theoretischen Grundlagen verdeutlicht werden. Zur Veranschaulichung helfen Experimente - insbesondere das Schülerexperiment - Modelle, audiovisuelle Medien, Diagramme und Tabellen.
+Der Physikunterricht soll im allgemeinen von den Beobachtungen der Naturerscheinungen ausgehen und sie in überschaubaren Experimenten reproduzieren. Mit den Hilfsmitteln der Mathematik sollen anhand praktischer, altersgemäßer Beispiele die theoretischen Grundlagen verdeutlicht werden. Zur Veranschaulichung helfen Experimente – insbesondere das Schülerexperiment – Modelle, audiovisuelle Medien, Diagramme und Tabellen.
 Allgemeine physikalische Abläufe sollen in typischen Einzelmodellen exemplarisch studiert werden, wobei besonderes Augenmerk auf solche Lerninhalte zu richten ist, die fächerübergreifende Funktion besitzen.
 Die aktive Mitarbeit der Schüler ist durch das Schülerexperiment und durch Bildung von Arbeitsgruppen zu intensivieren. Auf die sich in Horten und Heimen ergebenden physikalischen Probleme des Alltags sollen die Schüler vorbereitet werden. Beispiele berufsspezifischer physikalischer Fragen zur Umwelt sollen an Einzelbeispielen erläutert werden, um auch so den Praxisbezug herzustellen.
-CHEMIE
+**CHEMIE**
 **Bildungs- und Lehraufgabe:**
 Der Chemieunterricht soll das Verständnis für die chemischen Vorgänge im Alltag, in Natur und Technik wecken.
 Die Schüler sollen die Stellung der Chemie im modernen Weltbild, sowie Aufgaben und gesellschaftlich-zivilisatorische Bedeutung chemischer Forschung und Technik erkennen. Die Vermittlung grundlegender Kenntnisse aus allen Bereichen der Chemie soll die Schüler nicht nur zu verantwortungsbewußter Verwendung chemischer Substanzen in allen Lebensbereichen, sondern auch zu Stellungnahmen zu aktuellen Problemen der Chemie in bezug auf die Umwelt befähigen. Im Hinblick auf die Bedeutung der zukünftigen Berufsarbeit kommt der Behandlung von Umwelteinflüssen überragende Bedeutung zu; ein durchgehendes Unterrichtsprinzip stellt die Wechselwirkung von Ökologie und Ökonomie dar.
 Dazu sind notwendig:
 1. Die Kenntnis der Stoffeigenschaft, die bezüglich ihrer Anwendung im täglichen Leben und ihrer Auswirkungen auf den menschlischen (Anm.: richtig: menschlichen) Organismus und die Umwelt von Bedeutung sind.
 Voraussetzung dafür ist das Kennenlernen
-- - des Aufbaues der Materie und der damit im Zusammenhang stehenden Gesetzmäßigkeiten,
-- - stofflicher Veränderungen und der dafür notwendigen Bedingungen,
-- - einfacher Arbeitsmethoden, um Zusammenhänge zwischen Eigenschaft und Aufbau von Stoffen zu erfassen.
+- – des Aufbaues der Materie und der damit im Zusammenhang stehenden Gesetzmäßigkeiten,
+- – stofflicher Veränderungen und der dafür notwendigen Bedingungen,
+- – einfacher Arbeitsmethoden, um Zusammenhänge zwischen Eigenschaft und Aufbau von Stoffen zu erfassen.
 2. Die Anwendung ausgewählter Arbeitsmethoden auf einfache chemische Problemstellungen im Demonstration- und Schülerexperiment.
 3. Das Wecken und Festigen des Sicherheitsbewußtseins beim Umgang mit Chemiekalien und Geräten im Labor und im Alltag.
 4. Das Umsetzen von chemischen Sachverhalten in die chemische Fachsprache.
@@ -1776,15 +1847,15 @@ Die Schüler sollen zu verantwortungsbewußter Haltung beim Einsatz technischer 
 2. Klasse:
 1. Chemie vermittelt Kenntnisse von den Stoffen unserer Umwelt und ihrer praktischen Bedeutung. Gewinnung von Einsichten durch Beispiele aus dem Alltag: Umweltschutzmaßnahmen; Gewinnung und Wiederverwertung von Rohstoffen.
 Aufgabenbereiche:
-- - Charakterisierung von Stoffen und stofflichen Veränderungen
-- - Beispiele für Trennmethoden
-- - Beispiele für die Bestimmung von Stoffeigenschaften
-- - Beispiele für chemische Vorgänge im Alltag
-- - Berücksichtigung der Gesichtspunkte Sicherheit und Umwelt
+- – Charakterisierung von Stoffen und stofflichen Veränderungen
+- – Beispiele für Trennmethoden
+- – Beispiele für die Bestimmung von Stoffeigenschaften
+- – Beispiele für chemische Vorgänge im Alltag
+- – Berücksichtigung der Gesichtspunkte Sicherheit und Umwelt
 2. Bausteine der Stoffe
 Erkennen des Zusammenhanges zwischen:
-- - Atombau und Periodensystem
-- - Atombau und chemischen Eigenschaften der Elemente
+- – Atombau und Periodensystem
+- – Atombau und chemischen Eigenschaften der Elemente
 - a) Kleinste Teilchen
 Bausteine von Atomen: Proton, Neutron, Elektron. Charakterisierung der Atome durch: chemische Symbole, Protonenzahl, Massenzahl, Atommasse
 - b) Elektronen ändern ihre Energiezustände innerhalb eines Atoms
@@ -1793,41 +1864,41 @@ Modellvorstellung zur Deutung dieser Phänomene: Orbitalmodell (Orbitale als Auf
 - c) Die Ordnung der Elemente
 Aufbauprinzip der Elektronenhülle
 Einteilung des Periodensystems:
-  - - Haupt- und Nebengruppenelemente (s-, p-, d- und f-Block)
-  - - 18-Gruppen-Periodensystem
-  - - Verteilung von Metallen und Nichtmetallen,
+  - – Haupt- und Nebengruppenelemente (s-, p-, d- und f-Block)
+  - – 18-Gruppen-Periodensystem
+  - – Verteilung von Metallen und Nichtmetallen,
 Ableitung physikalischer und chemischer Eigenschaften von Elementen aus ihrer Stellung im Periodensystem (Alkalimetalle, Halogene, Edelgase oder auch andere Gruppen).
-Querverbindungen - zB Physik: Elemente und Isotope, Modellbild vom Aufbau der Materie, Emission und Absorption, Spektralanalyse, Elektronenhülle des Atoms, Periodensystem.
-3. Die chemische Bindung - Der Zusammenhalt der Teilchen und die Eigenschaften der Stoffe.
+Querverbindungen – zB Physik: Elemente und Isotope, Modellbild vom Aufbau der Materie, Emission und Absorption, Spektralanalyse, Elektronenhülle des Atoms, Periodensystem.
+3. Die chemische Bindung – Der Zusammenhalt der Teilchen und die Eigenschaften der Stoffe.
 - a) Aus Elementen entstehen Verbindungen: Formel, chemische Reaktion, chemische Gleichung
 - b) Stoffklassen und Bindungstypen
 Beispiele für Stoffklassen aus Alltag, Technik und Umwelt; Elektronegativität als Grundlage für verschiedene Bindungstypen
-- c) Ionenbildung - Salze
+- c) Ionenbildung – Salze
 Elektronenabgabe und -aufnahme, Kationen und Anionen, Ionenwertigkeit
 Oxidation und Reduktion als Begriffe
 Ionengitter
 Charakteristische Ionenverbindungen
-- d) Atombindung - Molekulare Stoffe
+- d) Atombindung – Molekulare Stoffe
 Bindung gleichartiger und ungleichartiger Nichtmetallatome
 Charakteristische Eigenschaften polarer und unpolarer Moleküle
 Atomgitter und Molekulargitter
-- e) Metallbindung - Metalle
+- e) Metallbindung – Metalle
 Charakteristische Metalleigenschaften Elektronengasmodell.
 Atome treten in den meisten Fällen nicht frei auf, sondern in Atomverbänden bzw. Verbindungen vereinigt. Die Art der Atome und die chemische Bindung bestimmen die Eigenschaften der Atomverbände bzw. Verbindungen. Daraus ergeben sich die Möglichkeiten der experimentellen Darstellung und praktischen Gewinnung wichtiger Elemente und Verbindungen.
 Didaktischer Hinweis:
 Die dazu notwendigen Sicherheitsaspekte sind zu beachten und zu besprechen, die Probleme der Beeinflussung der Umwelt aufzuzeigen und die Bedeutung einer verantwortungsbewußten Haltung beim Einsatz technischer Hilfsmittel zu betonen.
-4. Chemische Vorgänge - Energieumsatz bei chemischen Reaktionen und ihre praktische Bedeutung
+4. Chemische Vorgänge – Energieumsatz bei chemischen Reaktionen und ihre praktische Bedeutung
 - a) Energieumsatz bei chemischen Reaktionen (einfache Beispiele)
 - b) Chemisches Gleichgewicht (Prinzip des kleinsten Zwanges)
 - c) Protolysen (Säure-Base-Reaktionen) pH-Wert/Indikatoren
 - d) Redox-Reaktionen Elektrochemische Reaktionen, Galvanische Zellen (Akkumulator, Batterie, Umwelt).
 5. Der Mensch im Spannungsfeld zwischen Umwelt und Technik
 Ausgewählte Themen und technologische Prozesse
-- - Rohstoffbeschaffung
-- - Rückgewinnung von Rohstoffen (Recycling)
-- - Energieausnützung
-- - Nebenprodukte bei chemischen Prozessen
-- - Umweltbelastung
+- – Rohstoffbeschaffung
+- – Rückgewinnung von Rohstoffen (Recycling)
+- – Energieausnützung
+- – Nebenprodukte bei chemischen Prozessen
+- – Umweltbelastung
 Aus folgenden Beispielen kann eine Auswahl getroffen werden:
 | Wasser: | Lösungsmittel, Wasserhärte |
 | Kochsalz: | Elektrolyse und Solvayverfahren (Natronlauge, Soda, Chlor, Halogene, Abraumsalze) |
@@ -1861,12 +1932,12 @@ Zur Veranschaulichung von unterschiedlichen Strukturen sind Molekülbaukästen z
 7. Herstellung organischer Verbindungen aus fossilen Rohstoffen
 Erdgas, Erdöl und Kohle sind Energieträger und Syntheserohstoffe. Ihr Einsatz als Primärenergieträger ist mit Umweltproblemen verbunden. Die Verwendung dieser Stoffe als Syntheserohstoffe führt zu den Reaktionstypen Substitution, Addition, Elimination, Umlagerung
 und Polymerisation
-- a) Erdgas - Erdöle - Kohle
+- a) Erdgas – Erdöle – Kohle
 Unterschiede in der Zusammensetzung
 Bedeutung:
-  - - Rohstoff
-  - - Energieträger
-- b) Aliphate - Aromate
+  - – Rohstoff
+  - – Energieträger
+- b) Aliphate – Aromate
 Basisprodukte industrieller Synthesen.
 Didaktischer Hinweis:
 Einhaltung der notwendigen Sicherheitsvorkehrungen, bei Versuchen zur Löslichkeit, Brennbarkeit und Reaktionsfähigkeit unter Beachtung der Sicherheitsdatenblätter.
@@ -1875,18 +1946,18 @@ Bedeutung funktioneller Gruppen für die Eigenschaften organischer Verbindungen.
 - a) Halogenverbindungen
 Aliphatische und aromatische Halogenkohlenwasserstoffe
 Lösungsmittel, Schädlingsbekämpfungsmittel, Kühl- und Treibmittel
-- b) Hydroxyverbindungen - Alkohole und Phenole
+- b) Hydroxyverbindungen – Alkohole und Phenole
 Ein- und mehrwertige Hydroxyverbindungen Oxidierbarkeit von Alkoholen
 Alkoholische Getränke, Lösungsmittel, Frostschutzmittel, Treibmittel
 - c) Aldehyde und Ketone
 Syntheserohstoffe, Lösungsmittel, Aromastoffe
 - d) Carbonsäuren
-Carbonsäuren als Synthese- und Naturprodukte (zB Methansäure, Ethansäure-Essig, Milchsäure, höhere Fettsäuren), Chirale Verbindungen - optische Aktivität
+Carbonsäuren als Synthese- und Naturprodukte (zB Methansäure, Ethansäure-Essig, Milchsäure, höhere Fettsäuren), Chirale Verbindungen – optische Aktivität
 - e) Ester
 Prinzip der Veresterung und ihrer Umkehrung (Hydrolyse bzw. Verseifung), Bedeutung der Ester als Lösungsmittel und Aromastoffe
 - f) Stickstoffverbindungen
 Aufbau von Aminen und Säureamiden
-Aminosäuren - prinzipieller Aufbau natürlicher Aminosäuren, Nitroverbindungen.
+Aminosäuren – prinzipieller Aufbau natürlicher Aminosäuren, Nitroverbindungen.
 Didaktischer Hinweis:
 Mit Hilfe einfacher Reaktionen sollen die Schüler nach Möglichkeit in selbst durchgeführten Experimenten an Produkten aus dem Alltag deren Eigenschaften und Inhaltstoffe (Anm.: richtig: Inhaltsstoffe) erkennen.
 9. Ausgewählte organische Verbindungen
@@ -1924,29 +1995,29 @@ Durch das Erkennen von Gesetzmäßigkeiten soll das Verständnis für Vorgänge 
 Schülerexperimente, Lehrausgänge und Exkursionen sollen nach Möglichkeit zur Vertiefung der Praxisbezogenheit durchgeführt werden.
 Diskussionen über aktuelle Anlässe und Probleme fördern die Entwicklung eigenständiger Gedankengänge und Lösungsmöglichkeiten. Dabei sollen Querverbindungen zu den anderen Naturwissenschaften und zur Didaktik hergestellt werden.
 Das Interesse der Schüler kann durch Bildung von Arbeitsgruppen oder Durchführung von Projektunterricht verstärkt werden. Gruppenarbeit fördert die Selbstätigkeit (Anm.: richtig: Selbsttätigkeit) beim
-- - Durchführen von Experimenten
-- - Abschätzen von Gefahrenmomenten
-- - Entwickeln eines Sicherheitsbewußtseins
-- - Beobachten
-- - Auswerten
-- - Protokollieren
-- - Erfassen neuer Zusammenhänge und
-- - Entwickeln neuer Ideen.
+- – Durchführen von Experimenten
+- – Abschätzen von Gefahrenmomenten
+- – Entwickeln eines Sicherheitsbewußtseins
+- – Beobachten
+- – Auswerten
+- – Protokollieren
+- – Erfassen neuer Zusammenhänge und
+- – Entwickeln neuer Ideen.
 Die Diskussion über die Ergebnisse einer Gruppenarbeit fördert die Entwicklung eigenständiger Gedankengänge und Lösungsmöglichkeiten. Durch die Formulierung der Ergebnisse wird die Ausdurcksweise (Anm.: richtig: Ausdrucksweise) inhaltlich und sprachliche geformt.
-BIOLOGIE UND UMWELTKUNDE
+**BIOLOGIE UND UMWELTKUNDE**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht in Biologie und Umweltkunde soll, unter Berücksichtigung sowohl fachspezifischer als auch fächerübergreifender Aspekte, jungen Menschen die Mannigfaltigkeit der biologischen Umwelt und die Vorgänge in der Natur verständlich machen sowie folgende Bildungsziele beachten:
 Die Schüler sollen befähigt werden,
-- - die Zusammenhänge zwischen Bau- und Lebensvorgängen bei Pflanzen und Tieren sowie deren Beziehung zur Umwelt zu erkennen;
-- - den Menschen in seiner Individualität aber auch seinem Eingefügtsein in die Gesellschaft und die Gesamtheit der Natur zu erkennen;
-- - die vielfältigen Möglichkeiten, die Natur im Interesse des Menschen verantwortungsbewußt zu nützen, aber auch Einblick zu gewinnen, daß Eingriffe in biologisch-ökologische Systeme nur nach verantwortungsvoller Prüfung erfolgen dürfen;
-- - durch grundlegende Informationen über die der Natur innewohnenden Gesetzmäßigkeiten und die Schulung des kritischen Beobachtens im künftigen Erzieherberuf, Fragen der Kinder und Jugendlichen aus dem Bereich der Biologie und Umweltkunde richtig zu beantworten und Beobachtungsfreude zu wecken.
+- – die Zusammenhänge zwischen Bau- und Lebensvorgängen bei Pflanzen und Tieren sowie deren Beziehung zur Umwelt zu erkennen;
+- – den Menschen in seiner Individualität aber auch seinem Eingefügtsein in die Gesellschaft und die Gesamtheit der Natur zu erkennen;
+- – die vielfältigen Möglichkeiten, die Natur im Interesse des Menschen verantwortungsbewußt zu nützen, aber auch Einblick zu gewinnen, daß Eingriffe in biologisch-ökologische Systeme nur nach verantwortungsvoller Prüfung erfolgen dürfen;
+- – durch grundlegende Informationen über die der Natur innewohnenden Gesetzmäßigkeiten und die Schulung des kritischen Beobachtens im künftigen Erzieherberuf, Fragen der Kinder und Jugendlichen aus dem Bereich der Biologie und Umweltkunde richtig zu beantworten und Beobachtungsfreude zu wecken.
 Die Schüler sollen
-- - mit dem Bau und der Funktion des menschlichen Körpers vertraut werden, wobei der körperlichen Entwicklung des Kindes und Jugendlichen besondere Bedeutung zukommt;
-- - Einblick in die Gesetze der Fortpflanzungsbiologie des Menschen unter Berücksichtigung der Sexualethik und der Familienplanung gewinnen;
-- - Einblick in den Anteil der Biologie am naturwissenschaftlichen Weltbild der Gegenwart erhalten;
-- - zu Achtung vor dem Leben und Verantwortungsbewußtsein gegenüber Mitwelt, Umwelt und Nachwelt gelangen.
-Ziel ist der verantwortungsbewußte Mensch, der aufgrund der gewonnenen Erkenntnisse und seiner Einsicht in die biologischen Zusammenhänge in seinem späteren Wirkungsbereich - insbesondere in Horten oder Heimen - Entscheidungen so zu treffen vermag, daß die Gesunderhaltung der ihm anvertrauten Kinder und Jugendlichen im weiteren Sinne die Erhaltung der Natur und des Lebens in einem für ihn physisch und psychisch optimalen Ausmaß gewährleistet ist.
+- – mit dem Bau und der Funktion des menschlichen Körpers vertraut werden, wobei der körperlichen Entwicklung des Kindes und Jugendlichen besondere Bedeutung zukommt;
+- – Einblick in die Gesetze der Fortpflanzungsbiologie des Menschen unter Berücksichtigung der Sexualethik und der Familienplanung gewinnen;
+- – Einblick in den Anteil der Biologie am naturwissenschaftlichen Weltbild der Gegenwart erhalten;
+- – zu Achtung vor dem Leben und Verantwortungsbewußtsein gegenüber Mitwelt, Umwelt und Nachwelt gelangen.
+Ziel ist der verantwortungsbewußte Mensch, der aufgrund der gewonnenen Erkenntnisse und seiner Einsicht in die biologischen Zusammenhänge in seinem späteren Wirkungsbereich – insbesondere in Horten oder Heimen – Entscheidungen so zu treffen vermag, daß die Gesunderhaltung der ihm anvertrauten Kinder und Jugendlichen im weiteren Sinne die Erhaltung der Natur und des Lebens in einem für ihn physisch und psychisch optimalen Ausmaß gewährleistet ist.
 **Lehrstoff:**
 1. Klasse:
 Die Zelle als lebende Einheit. Zellaufbau und Zellfunktionen.
@@ -1957,7 +2028,7 @@ Reizreaktionen der Pflanzen.
 Überblick über das System der Tiere. Baupläne unter Berücksichtigung bedeutender Vertreter sowie geschützter Tiere. Funktionssysteme (Bewegung, Kreislauf, Stoffwechsel, Empfindungs- und Steuerungssysteme, Fortpflanzung).
 2. Klasse:
 Stellung der Erde im Weltall. Entstehung und Aufbau der Erde. Schalenbau. Struktur und Entstehung wichtiger Gesteine. Kreislauf der Gesteinsbildung. Berücksichtigung von Mineralen und Gesteinen, die für die Wirtschaft von Bedeutung sind; Energieträger. Bodenbildung.
-Ökologie: Grundbegriffe (Biosphäre, Ökosystem, Biotop, Biozönose): Abiotische und biotische Umweltfaktoren; Anpassung von Tieren an jahreszeitliche Abläufe; Biorhythmen; Beziehung der Tiere zur Umwelt-Anpassungen an verschiedene Lebensräume; Nahrungsketten; Nahrungskreisläufe; Staatenbildung; Symbiose; Parasitismus. Naturnahe und naturferne Ökosysteme - ausgewählte Beispiele heimischer Lebensräume (Tümpel, Bach, Wald, Boden, Stadt, ua.).
+Ökologie: Grundbegriffe (Biosphäre, Ökosystem, Biotop, Biozönose): Abiotische und biotische Umweltfaktoren; Anpassung von Tieren an jahreszeitliche Abläufe; Biorhythmen; Beziehung der Tiere zur Umwelt-Anpassungen an verschiedene Lebensräume; Nahrungsketten; Nahrungskreisläufe; Staatenbildung; Symbiose; Parasitismus. Naturnahe und naturferne Ökosysteme – ausgewählte Beispiele heimischer Lebensräume (Tümpel, Bach, Wald, Boden, Stadt, ua.).
 Das biologische Gleichgewicht, Störfaktoren und Möglichkeiten der Abhilfe: Wasser (Wasseraufbereitung, Kläranlagen), Boden (Erosion, Düngung, Verdichtung, Humus), Luft (Luftverschmutzung, Luftreinhaltung), Abfall (Vermeidung und Beseitigung, Recycling). Gefährdung des Menschen durch Umweltfaktoren: Chemikalien und Gifte, Lärm, Streß. Naturschutz; Arten- und Biotopschutz.
 3. Klasse:
 Bau, Funktion und Entwicklung der menschlichen Organsysteme unter dem besonderen Aspekt der Gesunderhaltung; Pflege des Dentalapparates. Ausgewählte Regelsysteme: Aufbau und Entwicklung des aktiven und passiven Bewegungsapparates. Bedeutung der richtigen Ernährung, insbesondere für Kinder und Jugendliche. Organe des Stoffwechsels (Verdauung, Enzyme, Atmung, Blut- und Kreislaufapparat, Immunsystem, Ausscheidung).
@@ -1969,7 +2040,7 @@ Richtige Haltung von Nutz- und Haustieren.
 Humanethologie: Typisch menschliche Verhaltensweisen; Gebrauch und Mißbrauch in verschiedenen Lebensbereichen (Werbung, Kindchenschema, ua.)
 5. Klasse:
 Genetik: Klassische Vererbungslehre; Mutation und Modifikation; Molekulargenetik. Angewandte Genetik: Tier- und Pflanzenzucht; Humangenetik (Erbkrankheiten, Eugenische Maßnahmen); Gentechnik.
-Evolution: Abiotische und biotische Evolution; Evolution der zellulären Organisation - molekularbiologische und biochemische Aspekte der Zellfunktionen. Evolutionstheorien. Beweise der Evolution. Stammesgeschichte des Menschen.
+Evolution: Abiotische und biotische Evolution; Evolution der zellulären Organisation – molekularbiologische und biochemische Aspekte der Zellfunktionen. Evolutionstheorien. Beweise der Evolution. Stammesgeschichte des Menschen.
 Ausgewählte Beispiele der Biotechnologie.
 **Didaktische Grundsätze:**
 Die Überlastung mit bloßem Gedächtniswissen ist zu vermeiden. Umfangreiche systematische Betrachtungen müssen zugunsten wesentlicher allgemeinbiologischer und ökologischer Inhalte zurücktreten. Bei der Behandlung des Lehrstoffes sind Aktualität, Lebensnähe sowie Praxisbezug sehr wichtig. Neue Erkenntnisse der Wissenschaft sind in die Unterrichtsarbeit miteinzubeziehen. Auf eine ausreichende Artenkenntnis der heimischen Fauna und Flora ist hinzuarbeiten. Querverbindungen zu anderen Unterrichtsgegenständen (insbesondere zu Geographie und Wirtschaftskunde, Chemie, Physik, Pädagogik, Heil- und Sonderpädagogik, Didaktik, Praxis, Leibeserziehung) sollen nach Möglichkeit wahrgenommen werden.
@@ -1977,15 +2048,15 @@ Von besonderer Bedeutung ist die Erziehung zu exaktem Beobachten und sprachlich 
 Der Unterricht ist durch Verwendung von Naturobjekten, womöglich aus der engeren Heimat und durch intensive Ausnützung der audiovisuellen Unterrichtsmittel wirklichkeitsnahe zu gestalten.
 Kleine physiologische und ökologische Versuche sowie das Beobachten der Natur im jahreszeitlichen Wechsel sind durchzuführen. Die Schüler sollen dabei selbst aktiv werden, etwa durch Versuchsplanung, Protokollführung, Darstellung und Auswertung der Ergebnisse.
 Einschlägige Schulveranstaltungen wie Exkursionen, Lehrausgänge und Projektwochen sind im Rahmen der gegebenen Möglichkeiten unter Berücksichtigung der örtlichen Gegebenheiten einzuplanen.
-GESUNDHEITSLEHRE
+**GESUNDHEITSLEHRE**
 **Bildungs- und Lehraufgabe:**
-Unmittelbares Anliegen des Unterrichtes ist es, den jungen Menschen einen Einblick in die vielfältigen Aufgabenbereiche der Hygiene in der Gegenwart zu gewähren. Sie sollen über hygienische Maßnahmen in Horten und Heimen - einschließlich Küchenhygiene informiert werden, aber auch gezielte Förderungsmaßnahmen zum Schutze der Gesundheit und des Wohlbefindens der Menschen kennenlernen, um das Rüstzeug für eine gesunde, ausgeglichene Lebensführung zu erhalten. Die aus dem Unterricht - unter Einbeziehung fächerübergreifender Aspekte - gewonnenen Erkenntnisse sollen die Schülern zu verantwortungsbewußtem Verhalten hinsichtlich der Verhütung von Krankheiten und Unfällen erziehen.
+Unmittelbares Anliegen des Unterrichtes ist es, den jungen Menschen einen Einblick in die vielfältigen Aufgabenbereiche der Hygiene in der Gegenwart zu gewähren. Sie sollen über hygienische Maßnahmen in Horten und Heimen – einschließlich Küchenhygiene informiert werden, aber auch gezielte Förderungsmaßnahmen zum Schutze der Gesundheit und des Wohlbefindens der Menschen kennenlernen, um das Rüstzeug für eine gesunde, ausgeglichene Lebensführung zu erhalten. Die aus dem Unterricht – unter Einbeziehung fächerübergreifender Aspekte – gewonnenen Erkenntnisse sollen die Schülern zu verantwortungsbewußtem Verhalten hinsichtlich der Verhütung von Krankheiten und Unfällen erziehen.
 Ziel ist es, im jungen Menschen eine entsprechende Einstellung zu seiner Gesundheit zu wecken und ihn dazu anzuregen, durch sinnvolle Pflege von Körper und Geist seine körperliche und geistige Leistungsfähigkeit zu steigern und optimal zu erhalten.
 **Lehrstoff:**
 4. Klasse:
 Die Bedeutung des Zusammenwirkens einzelner Organsysteme für die Erhaltung der Leistungsfähigkeit des Körpers anhand ausgewählter Beispiele: Zivilisationskrankheiten; Einfluß von Genußmitteln und Suchtgiften; Psychopharmaka; Umgang mit Arzneimitteln.
 Umgehen mit gesundheitlich belasteten Kindern (beispielsweise Diabetiker, Epileptiker, Allergiker, an Neurodermitis erkrankte Kinder, ...).
-Gesunderhaltung des menschlichen Körpers, gesunde Lebensführung und Hygiene unter Bedachtnahme auf die zukünftige Berufstätigkeit anhand ausgewählter Beispiele: Ganzheitskosmetik. Zahnhygiene. Förderung des kindlichen Bewegungsapparates; Haltungsfehler und Haltungsschäden; Bewegungserziehung; Ergonomie. Parasiten im und am menschlichen Körper und deren Bekämpfung. Wichtige Infektionskrankheiten insbesondere des Kindes - Wesen, Entstehung, Verlauf, Maßnahmen zu ihrer Verhütung; Impfpaß. Hygiene in Horten und Heimen einschließlich Küchenhygiene. Psychohygiene.
+Gesunderhaltung des menschlichen Körpers, gesunde Lebensführung und Hygiene unter Bedachtnahme auf die zukünftige Berufstätigkeit anhand ausgewählter Beispiele: Ganzheitskosmetik. Zahnhygiene. Förderung des kindlichen Bewegungsapparates; Haltungsfehler und Haltungsschäden; Bewegungserziehung; Ergonomie. Parasiten im und am menschlichen Körper und deren Bekämpfung. Wichtige Infektionskrankheiten insbesondere des Kindes – Wesen, Entstehung, Verlauf, Maßnahmen zu ihrer Verhütung; Impfpaß. Hygiene in Horten und Heimen einschließlich Küchenhygiene. Psychohygiene.
 Öffentliche Gesundheitsvorsorge.
 Unfallverhütung sowie richtiges Verhalten bei Unfällen und in Krankheitsfällen im Hort und Heim.
 Hausapotheke.
@@ -2011,11 +2082,11 @@ Musikkunde:
 Hilfestellung zur eigenen Standortbestimmung im Bereich der Musik. Übersicht über die vielfältigen Erscheinungsformen von Musik; Einfluß und Stellenwert in der heutigen Gesellschaft. Technische Mittler von Musik. Physikaliche (Anm.: richtig: Physikalische) Grundlagen der Schallerzeugung.
 Notenkunde:
 Erarbeiten und Festigen der Grundbegriffe der Musiklehre im Hinblick auf rhythmische, tonale und formale Elemente: Metrum, Takt, Rhythmus, Tonräume, Melodietypien, Intervalle, Dreiklänge, Dominantseptakkord, einfache Kadenzen, Motiv, Thema, Halbsatz, Periode, einfache Liedform.
-Bewußtmachen gestaltender Prinzipien in der Musik: Wiederholung, Variation, Steigerung, Symmetrie - Asymmetrie, Spannung - Lösung, Kontrast.
+Bewußtmachen gestaltender Prinzipien in der Musik: Wiederholung, Variation, Steigerung, Symmetrie – Asymmetrie, Spannung – Lösung, Kontrast.
 Die menschliche Stimme: Funktion, Pflege.
 2. Klasse:
 Singen, Musizieren, Gestalten:
-Fortsetzung der Stimm- und Gehörbildung - auch am Lied; Schulung der Treffsicherheit und des rhythmischen Empfindens bei gesteigerter Anforderung beim Singen und Musizieren. Fortsetzen der vokalen und instrumentalen Musikpflege. Ein- und mehrstimmige Lieder mit gesteigerten Anforderungen. Einfaches polyphones Singen, schwierigere Kanons.
+Fortsetzung der Stimm- und Gehörbildung – auch am Lied; Schulung der Treffsicherheit und des rhythmischen Empfindens bei gesteigerter Anforderung beim Singen und Musizieren. Fortsetzen der vokalen und instrumentalen Musikpflege. Ein- und mehrstimmige Lieder mit gesteigerten Anforderungen. Einfaches polyphones Singen, schwierigere Kanons.
 Übungen im Blattsingen. Tonfolgen, die über die Melodik einfacher Volkslieder hinausgehen. Übungen im zweistimmigen Singen.
 Gestaltungsversuche mit Klängen und Geräuschen unter Einbeziehung der Sprache und von Erscheinungsformen aus der zeitgenössischen Musik.
 Verklanglichen von Geschichten oder Bildern (Querverbindung zu Deutsch und Bildnerischer Erziehung).
@@ -2062,7 +2133,7 @@ Die einzelnen Teilgebiete der Musikerziehung sind im Unterricht nie streng vonei
 Im Hinblick auf das künftige Berufsfeld der Schüler in Horten, Heimen sowie in der außerschulischen Jugenderziehung sollte ausgehend von methodisch-didaktischen Prinzipien der Hort- und Heimpädagogik exemplarisch aufgezeigt werden, wie vom Ganzheitlichen zur Differenzierung gefunden wird. Auch sind die Lernprozesse sowie die Gesichtspunkte des didaktischen Aufbaues den Schülern so durchschaubar zu machen, daß sie mit austauschbaren Inhalten auf andere Altersstufen übertragen werden können. Durch beispielhaftes Erarbeiten von Lied- und Spielgut für Hort, Heim und außerschulische Jugendarbeit sind Auswahl- und Beurteilungskriterien bewußt zu machen. In diesem Sinne ist auch mit den Lehrern der Didaktik sowie der Hort- und Heimpraxis in geeigneter Weise zusammenzuarbeiten, um die Übertragung der Methoden zu sichern.
 Beim Singen-Musizieren-Gestalten sind drei Ebenen zu beachten:
 - 1. Singen von Liedern. Die Liedauswahl nach Inhalt und musikalischer Gestaltung soll den Bedürfnissen der Schüler unter Berücksichtigung der Altersgemäßheit angepaßt sein.
-- 2. Funktionales Singen (Singen zur Stimmbildung oder zur Erarbeitung musikkundlicher Grundbegriffe). Entsprechend dem ganzheitlichen Prinzip wäre in der Stimmbildung vom Experiment, der Erprobung der eigenen Möglichkeiten ausgehend zum Singen nach Gehör und Noten überzugehen. Singen darf jedoch nicht nur als Mittel zur Stimmbildung und Musikkunde eingesetzt werden, vielmehr soll die Freude am Singen (das zweckfreie Singen) vor jeder Verschulung des Singens stehen und Singen im geselligen Kreis so oft als möglich gepflegt werden. Es sollte eine bewußte Trennung zwischen „Singen an sich” und der „Arbeit am Lied” erfolgen. Mutanten sollten vom Singen nicht ausgeschlossen werden, doch darf ihnen nur der Tonraum zugemutet werden, den sie mühelos bewältigen können (wo immer möglich, sind sie zum Instrumentalmusizieren heranzuziehen).
+- 2. Funktionales Singen (Singen zur Stimmbildung oder zur Erarbeitung musikkundlicher Grundbegriffe). Entsprechend dem ganzheitlichen Prinzip wäre in der Stimmbildung vom Experiment, der Erprobung der eigenen Möglichkeiten ausgehend zum Singen nach Gehör und Noten überzugehen. Singen darf jedoch nicht nur als Mittel zur Stimmbildung und Musikkunde eingesetzt werden, vielmehr soll die Freude am Singen (das zweckfreie Singen) vor jeder Verschulung des Singens stehen und Singen im geselligen Kreis so oft als möglich gepflegt werden. Es sollte eine bewußte Trennung zwischen „Singen an sich“ und der „Arbeit am Lied“ erfolgen. Mutanten sollten vom Singen nicht ausgeschlossen werden, doch darf ihnen nur der Tonraum zugemutet werden, den sie mühelos bewältigen können (wo immer möglich, sind sie zum Instrumentalmusizieren heranzuziehen).
 - 3. Singen als Vorführung. Die Arbeit am Lied erfolgt mit dem Ziel einer besonderen musikalischen Leistung, zB in der Fest- und Feiergestaltung.
 Auch für das instrumentale Musizieren ist das Prinzip der drei Ebenen anwendbar:
 - 1. Erfahrung sammeln. Freies spontanes Gestalten sowohl mit Geräuschen und Klängen als auch mit vorgegebenen musikalischen Strukturen.
@@ -2073,17 +2144,17 @@ Den Schülern sollte bewußt gemacht werden, daß das instrumentale Musizieren n
 Die Musikkunde sollte ebenso wie die Instrumentenkunde an praktisches Erleben anschließen bzw. eine Systematisierung der im elementaren Singen und Musizieren gewonnenen Erfahrungen bringen. Das Erwerben und Erweitern von musikkundlichen Kenntnissen ist aber nicht als übergeordnetes Lernziel anzusehen, sondern hat einerseits dem Vertiefen der musikalischen Wahrnehmungsfähigkeit zu dienen, andererseits die nötigen Grundlagen für das Vermitteln und Umsetzen von Musik im Beruf zu liefern. Die ausgewählten Hörbeispiele sollen aus Meisterwerken verschiedener Epochen stammen, wobei auch die zeitgenössische Musik zu berücksichtigen ist. In der 1. bis 3. Klasse sollen die Schüler die Werke zunächst von Funktion, Bedeutung und musikalischer Form her erfassen lernen. In der 4. und 5. Klasse sind Musikgeschichte und Stilkunde schwerpunktmäßig zu berücksichtigen, dabei ist eine Beschränkung auf Höhepunkte geboten. Bei der Besprechung einzelner Beispiele sind, wo immer möglich, die Zusammenhänge zwischen der Musik weit zurückliegender Zeiträume und der Musik der Gegenwart bzw. der jüngeren Vergangenheit herzustellen. Biographische Hinweise haben nur dem Verständnis der Werke zu dienen.
 Im Unterricht sind solche Werke vorzuziehen, die von den Schülern oder vom Lehrer musiziert werden können, doch ist auch der Einsatz der technischen Mittler unentbehrlich. Neben der Kenntnis der Funktion sollte die Befähigung zum Umgang mit Tonträgern und Wiedergabegeräten sowie deren Einsatz in Freizeit und Beruf vermittelt werden. In der Werkbetrachtung sind die Möglichkeiten eines fächerübergreifenden Unterrichtes wahrzunehmen.
 Methodische Fragen im Hinblick auf die Musikerziehung in Hort-, Heim- und Jugendgruppe sind, falls erforderlich, sofort in den Unterricht miteinzubeziehen. Dabei sind auch die unterschiedlichen Formen der Fest- und Feiergestaltung zu berücksichtigen. Bei geeigneten Gelegenheiten sollte der Lehrer von der Möglichkeit der Diskussion zur Verlebendigung des Unterrichts Gebrauch machen.
-INSTRUMENTALUNTERRICHT
+**INSTRUMENTALUNTERRICHT**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht soll sowohl unter fachspezifischen als auch fächerübergreifenden Aspekten zu musikalischer Erlebnisfähigkeit führen sowie Kenntnisse und Fertigkeiten vermitteln. Aufgrund dessen sollen die angehenden Erzieher befähigt werden, den beruflichen Anforderungen zu entsprechen. Innerhalb dieser Bildungsaufgaben sind folgende Lernziele zu berücksichtigen:
-- - Erwerb instrumentaltechnischer Fertigkeiten in Verbindung mit musikalischer Ausdrucksfähigkeit
-- - Aneignung musikkundlicher Kenntnisse in ständiger Verbindung mit Musikerziehung
-- - Kreativer und improvisatorischer Einsatz des Instrumentes
-- - Eigenständiges Musizieren im Solo- und Ensemblespiel
-- - Praxisbezogene Verwendung des Instrumentes
-- - Erwerb didaktischer Grundlagen der musikalischen Früh- und Jugenderziehung
+- – Erwerb instrumentaltechnischer Fertigkeiten in Verbindung mit musikalischer Ausdrucksfähigkeit
+- – Aneignung musikkundlicher Kenntnisse in ständiger Verbindung mit Musikerziehung
+- – Kreativer und improvisatorischer Einsatz des Instrumentes
+- – Eigenständiges Musizieren im Solo- und Ensemblespiel
+- – Praxisbezogene Verwendung des Instrumentes
+- – Erwerb didaktischer Grundlagen der musikalischen Früh- und Jugenderziehung
 Alle genannten Lernziele sollen der persönlichen musikalischen Entfaltungsmöglichkeit dienen und den sichern Umgang mit dem Instrument in der beruflichen Tätigkeit gewährleisten.
-Gitarre
+**Gitarre**
 **Lehrstoff:**
 1. Klasse:
 Haltung und Stimmen des Instrumentes, Körperhaltung.
@@ -2094,7 +2165,7 @@ Tonleitern.
 Daumenschlag, Dämpftechnik.
 Übung im zwei- und mehrstimmigen Zusammenspiel innerhalb der Gruppe.
 Rhythmische und melodische Improvisationsübungen auch unter Zuhilfenahme von Stimme, Körper- und Rhythmusinstrumenten.
-Gleichzeitiges Singen und Spielen einstimmiger Melodien - zweistimmiges Spiel mit leeren und gegriffenen Seiten.
+Gleichzeitiges Singen und Spielen einstimmiger Melodien – zweistimmiges Spiel mit leeren und gegriffenen Seiten.
 Blattleseübungen.
 Akkordanschlag, Zerlegungen, einfache Schlagtechnik.
 Einfache Kadenzen in Dur und Moll.
@@ -2161,7 +2232,7 @@ Transponieren.
 Gestalten von Vor-, Zwischen- und Nachspielen.
 Improvisation und kreatives Gestalten im Hinblick auf die musikalische Untermalung von Reimen, Geschichten und Bilderbüchern.
 Solistischer Einsatz des Instrumentes in der außerschulischen Kinder- und Jugendarbeit.
-Klavier
+**Klavier**
 **Lehrstoff:**
 1. Klasse:
 Körperhaltung, Hand- und Fingerhaltung. Anleitung zu einer effizienten Spieltechnik. Fingerübungen (Tonleitern, Akkorde). Anschlagtechnik. Erziehung zur Selbständigkeit beider Hände. Artikulation und Phrasierung.
@@ -2193,9 +2264,9 @@ Das Klavier als Solo-, Kammermusik- und Begleitinstrument im Rahmen von Fest- un
 Gelegentlich Hörbeispiele ausgewählter Werke für Klavier, die in der beruflichen Praxis verwendbar sind.
 Improvisationsübungen. Klanggeschichten.
 Erweiterung der Liedsammlung in Zusammenarbeit mit Musikerziehung und Didaktik.
-Flöte
+**Flöte**
 **(Blockflöte oder Bambusflöte oder Querflöte)**
-A. Blockflöte
+**A. Blockflöte**
 **Lehrstoff:**
 2. Klasse:
 Übungen zur Haltung, Atmung, Tonbildung und Artikulation. Erarbeiten sämtlicher spielbarer Töne auf der Sopran- oder Altflöte.
@@ -2239,7 +2310,7 @@ Didaktische Aspekte des Instrumentalspieles für die berufliche Praxis:
 Variieren und Transponieren von Liedern für Kinder und Jugendliche, auch aus dem Popularmusikbereich anhand der Liedsammlung.
 Improvisation und kreatives Gestalten.
 Solistischer Einsatz des Instrumentes in der außerschulischen Kinder- und Jugendarbeit.
-B. Bambusflöte
+**B. Bambusflöte**
 **Lehrstoff:**
 2. Klasse:
 Bau einer Sopran- oder Altbambusflöte oder Weiterverwendung bzw. Fertigstellung der im Freigegenstand Instrumentenbau gebauten Bambusflöte.
@@ -2291,7 +2362,7 @@ Ensemblespiel auch in chorischer Besetzung und mit anderen Instrumenten.
 Didaktische Aspekte des Instrumentalspieles für die berufliche Praxis:
 Variieren und Transponieren von Liedern für Kinder und Jugendliche, auch aus dem Popularmusikbereich, anhand der Liedsammlung. Improvisation und kreatives Gestalten.
 Solistischer Einsatz des Instrumentes in der außerschulischen Kinder- und Jugendarbeit.
-C. Querflöte
+**C. Querflöte**
 **Lehrstoff:**
 2. Klasse:
 Übungen zur Haltung, Atmung, Tonbildung und Artikulation. Erarbeiten sämtlicher spielbarer Töne (Tonbereich drei Oktaven c1-c4).
@@ -2333,114 +2404,114 @@ Didaktische Aspekte des Instrumentalspiels für die berufliche Praxis.
 Variieren und Transponieren von Liedern für Kinder und Jugendliche, auch aus dem Popularmusikbereich anhand der Liedsammlung.
 Improvisation und kreatives Gestalten.
 Solistischer Einsatz des Instruments im Berufsfeld.
-Akkordeon
+**Akkordeon**
 **Lehrstoff:**
 2. Klasse:
 Einführung auf das Instrument
-- - Sitzhaltung, Haltung des Instrumentes, Hand-, Fingerhaltung
-- - Vorübungen zur Balgführung, zum Spiel auf der Baß- wie Diskontseite
+- – Sitzhaltung, Haltung des Instrumentes, Hand-, Fingerhaltung
+- – Vorübungen zur Balgführung, zum Spiel auf der Baß- wie Diskontseite
 Beidhändiges Spiel im Fünftonraum
-- - Beidhändiges Spiel mit ganzen, halben und Viertelnoten im 4/4- wie 3/4 Takt
-- - Einführung des Haltebogens
-- - Spiel mit punktierten Noten
-- - Spiel mit Pausen in der rechten und linken Hand
-- - Spiel mit Achtelnoten
+- – Beidhändiges Spiel mit ganzen, halben und Viertelnoten im 4/4- wie 3/4 Takt
+- – Einführung des Haltebogens
+- – Spiel mit punktierten Noten
+- – Spiel mit Pausen in der rechten und linken Hand
+- – Spiel mit Achtelnoten
 Erweiterung des Tonraumes bis zur Oktave und darüber hinaus
-- - Spiel im 6-, 7-, 8- und Mehrtonraum,
-- - Intervallsprünge bis zur Terz
-- - Vorübungen zum Dehnen der Finger, Übergreifen, Untersetzten
-- - Stummer Fingerwechsel
+- – Spiel im 6-, 7-, 8- und Mehrtonraum,
+- – Intervallsprünge bis zur Terz
+- – Vorübungen zum Dehnen der Finger, Übergreifen, Untersetzten
+- – Stummer Fingerwechsel
 Einführung in das mehrstimmige Spiel im Diskant
-- - Spiel in Terzen und Sexten
+- – Spiel in Terzen und Sexten
 Grundlagen des Baßspieles
-- - Treffübungen auf der Grundbaßreihe
-- - Grundbässe in Verbindung mit Durakkorden, Mollakkorden und Septakkorden
-- - Wechselbaß mit Dur- und Septakkorden
+- – Treffübungen auf der Grundbaßreihe
+- – Grundbässe in Verbindung mit Durakkorden, Mollakkorden und Septakkorden
+- – Wechselbaß mit Dur- und Septakkorden
 Didaktische Aspekte des Instrumentalspieles für die berufliche Praxis:
 Erarbeiten eines Spielrepertoires für Hort und Heim
-- - Kinder- und Volkslieder österreichischer Tradition mit verschiedenen Baßbegleitungen
-- - Transponierübungen einfachster Art: Sekund-, Oktav- und Terzabstände
-- - Selbständiges Finden richtiger Baßbegleitungen
-- - Liedgut für den Jahresfestkreis: St. Nikolaus, St. Martin, Advent-,Weihnachtsliedgut ua.
+- – Kinder- und Volkslieder österreichischer Tradition mit verschiedenen Baßbegleitungen
+- – Transponierübungen einfachster Art: Sekund-, Oktav- und Terzabstände
+- – Selbständiges Finden richtiger Baßbegleitungen
+- – Liedgut für den Jahresfestkreis: St. Nikolaus, St. Martin, Advent-,Weihnachtsliedgut ua.
 Theoretisches Fachwissen
-- - Übersicht über die Handzungeninstrumente
-- - Beschreibung des Instrumentes
+- – Übersicht über die Handzungeninstrumente
+- – Beschreibung des Instrumentes
 3. Klasse:
 Erweiterung des Tonraumes über zwei Oktaven hinaus
-- - Vertiefung der Diskanttechnik des Tonleiterspieles
-- - Intervallsprünge bis zu einer Oktave
+- – Vertiefung der Diskanttechnik des Tonleiterspieles
+- – Intervallsprünge bis zu einer Oktave
 Erweiterung des Baßspieles
-- - Wechselbaß mit Dur-, Moll- und Septakkorden
-- - Erarbeiten gängiger Baßfiguren
-- - Artikulationsübungen: staccato, legato, portato
-- - Rhythmische Übungen der Baßbegleitung
-- - Einführung des Terzbasses
+- – Wechselbaß mit Dur-, Moll- und Septakkorden
+- – Erarbeiten gängiger Baßfiguren
+- – Artikulationsübungen: staccato, legato, portato
+- – Rhythmische Übungen der Baßbegleitung
+- – Einführung des Terzbasses
 Instrumentenspezifische Phrasierungstechniken
-- - Übungen zur Dynamik (p, mf, f, cresc., decresc.)
-- - Vorübungen zur Artikulation: legato, staccato, portato
-- - Einfache Verzierungen: Vorschlag, Pralltriller, Mordent
+- – Übungen zur Dynamik (p, mf, f, cresc., decresc.)
+- – Vorübungen zur Artikulation: legato, staccato, portato
+- – Einfache Verzierungen: Vorschlag, Pralltriller, Mordent
 Einführung in die Orginalliteratur (Anm.: richtig: Originalliteratur)
-- - Erarbeitung einfacher Konzertstücke unter Berücksichtigung der richtigen Dynamik und Phrasierung bezüglich der Balgführung
-- - Hörbeispiele klassischer Akkordeonmusik
+- – Erarbeitung einfacher Konzertstücke unter Berücksichtigung der richtigen Dynamik und Phrasierung bezüglich der Balgführung
+- – Hörbeispiele klassischer Akkordeonmusik
 Einführung in das Zusammenspiel
-- - Duospiel unter Anleitung des Lehrers
-- - Selbsttätiges Einüben von Duostücken
+- – Duospiel unter Anleitung des Lehrers
+- – Selbsttätiges Einüben von Duostücken
 Didaktische Aspekte des Instrumentalspiels für die berufliche Praxis:
 Erarbeitung eines Spielrepertoires für Hort und Heim
-- - Kinder- und Volkslieder der österreichischen Tradition mit höherer Spielanforderung
-- - Internationale Folklore
-- - Primavistaspiel
-- - Transponieren höherer Anforderungen
-- - Spiel im Bereich von 3 Kreuz - 3b
-- - Finden von Baßbegleitungen zu vorgegebenen Melodien
-- - Finden einer zweiten Stimme
-- - Liedbegleitung
+- – Kinder- und Volkslieder der österreichischen Tradition mit höherer Spielanforderung
+- – Internationale Folklore
+- – Primavistaspiel
+- – Transponieren höherer Anforderungen
+- – Spiel im Bereich von 3 Kreuz – 3b
+- – Finden von Baßbegleitungen zu vorgegebenen Melodien
+- – Finden einer zweiten Stimme
+- – Liedbegleitung
 Erweiterung des mehrstimmigen Spieles im Diskant
-- - Verstärktes zweistimmiges Spiel in Sexten
-- - Akkordspiel
-- - Spiel mit gefesselten Fingern
+- – Verstärktes zweistimmiges Spiel in Sexten
+- – Akkordspiel
+- – Spiel mit gefesselten Fingern
 Theoretisches Fachwissen
-- - Einführung in die Originalliteratur (Solo, Duo, Ensemble, Orchester) mit Hilfe von Hörproben
-- - Geschichte und Entwicklung des Akkordeons
-- - Das Prinzip der freischwingenden Durchschlagzunge (Tonerzeugung)
-- - Registrierung
+- – Einführung in die Originalliteratur (Solo, Duo, Ensemble, Orchester) mit Hilfe von Hörproben
+- – Geschichte und Entwicklung des Akkordeons
+- – Das Prinzip der freischwingenden Durchschlagzunge (Tonerzeugung)
+- – Registrierung
 4. Klasse:
 Spiel über den gesamten Diskanttonraum
-- - Einstimmiges Spiel höherer technischer wie rhythmischer Anforderung
-- - Polyphone Spielstücke
-- - Spiel mit Synkopen, Umgang und Einsatz der Register, Spiel bis 4 Kreuz und 4b
-- - Spiel einfacher Kadenzen
+- – Einstimmiges Spiel höherer technischer wie rhythmischer Anforderung
+- – Polyphone Spielstücke
+- – Spiel mit Synkopen, Umgang und Einsatz der Register, Spiel bis 4 Kreuz und 4b
+- – Spiel einfacher Kadenzen
 Sicherung der instrumentenspezifischen Phrasierungstechniken
-- - Vertiefende Übungen zur Dynamik und Artikulation
-- - Verzierungen höheren Schwierigkeitsgrades: Triller, Vibrato, Arpeggio, Glissandi, ...
+- – Vertiefende Übungen zur Dynamik und Artikulation
+- – Verzierungen höheren Schwierigkeitsgrades: Triller, Vibrato, Arpeggio, Glissandi, ...
 Vertiefung des Baßspieles
-- - Sextakkord in Dur und Moll
-- - Quartsextakkord in Dur und Moll
-- - Versuche zeitgenössischer Balgtechniken wie Bellow shake
-- - Einführung in das Melodiebaßspiel
+- – Sextakkord in Dur und Moll
+- – Quartsextakkord in Dur und Moll
+- – Versuche zeitgenössischer Balgtechniken wie Bellow shake
+- – Einführung in das Melodiebaßspiel
 Erarbeitung von Originalliteratur
-- - Erarbeitung eines zyklischen Werkes
-- - Erarbeitung eines polyphonen Stückes im Stile Bach
-- - Einführung in zeitgenössische Werke seriellen Charakters
-- - Hörspiele der verschiedenen Richtungen
+- – Erarbeitung eines zyklischen Werkes
+- – Erarbeitung eines polyphonen Stückes im Stile Bach
+- – Einführung in zeitgenössische Werke seriellen Charakters
+- – Hörspiele der verschiedenen Richtungen
 Didaktische Aspekte des Instrumentalspieles für die berufliche Praxis:
 Führung einer Spielgruppe
-- - Selbsttätiges Ensemblespiel in Orginalbesetzung (Anm.: richtig: Originalbesetzung)
-- - Aufbau und Leitung einer Spielgruppe
-- - Einführen von Zusatzinstrumenten: Basso, Elektronium
-- - Zusammenspiel mit anderen Instrumenten
-- - Beispiele konzertanter Ensemble-, Orchesterwerke
+- – Selbsttätiges Ensemblespiel in Orginalbesetzung (Anm.: richtig: Originalbesetzung)
+- – Aufbau und Leitung einer Spielgruppe
+- – Einführen von Zusatzinstrumenten: Basso, Elektronium
+- – Zusammenspiel mit anderen Instrumenten
+- – Beispiele konzertanter Ensemble-, Orchesterwerke
 Erarbeiten eines Spielrepertoires für Hort und Heim
-- - Einstudieren von Chorliedern mit Hilfe des Akkordeons
-- - Finden von Vor-, Nach-, Zwischenspielen
-- - Improvisationsübungen: Vertonen von Reimen, Geschichten, ua.
-- - Spiel zur Unterhaltung und zum Tanz
+- – Einstudieren von Chorliedern mit Hilfe des Akkordeons
+- – Finden von Vor-, Nach-, Zwischenspielen
+- – Improvisationsübungen: Vertonen von Reimen, Geschichten, ua.
+- – Spiel zur Unterhaltung und zum Tanz
 Einführung in die Reparaturkunde
-- - Behebung kleiner Schäden
+- – Behebung kleiner Schäden
 Theoretische Grundlagen
-- - Überblick über die Orginalliteratur (Anm.: richtig: Originalliteratur)
-- - Aufbau eines Akkordeonensembles, -Orchesters
-- - Zusatzinstrumente und ihre Einsatzmöglichkeiten im Akkordeonorchester/Ensemble
+- – Überblick über die Orginalliteratur (Anm.: richtig: Originalliteratur)
+- – Aufbau eines Akkordeonensembles, -Orchesters
+- – Zusatzinstrumente und ihre Einsatzmöglichkeiten im Akkordeonorchester/Ensemble
 **Didaktische Grundsätze:**
 Der Gruppenunterricht stellt den Instrumentallehrer vor Aufgaben, die besondere didaktische Vorbereitungen erfordern, damit alle Schüler der Gruppe ständig am Unterrichtsgeschehen aktiv Anteil nehmen können. Grundsätzlich ist zu vermeiden, daß der Gruppenunterricht als eine verkürzte Form des Einzelunterrichts verstanden wird.
 Da das Leistungsniveau bei den einzelnen Schülern einer Gruppe nach Maßgabe der Musikalität, der manuellen Geschicklichkeit und der Übungsmöglichkeit meist sehr unterschiedlich ist, sollten möglichst Schüler annähernd gleicher Leistungsstufen in einer Gruppe zusammengefaßt werden. Von Anfang an sind kreatives Gestalten, Improvisation, Gehörbildung, rhythmisches Empfinden und notationsfreies Spiel in Verbindung mit Atmen, Singen und Bewegen zu pflegen.
@@ -2449,7 +2520,7 @@ Des Erlernte soll im Musikunterricht sowie im Rahmen der Fest- und Feiergestaltu
 Die künstlerischen und technischen Möglichkeiten des Instruments sind durch gelegentliches Vorspiel von Werken aus alter und neuer Zeit, auch unter Einsatz technischer Mittler, aufzuzeigen.
 Im Interesse eines künstlerisch orientierten Unterrichts und im Hinblick auf die Anforderungen aus der Hort- und Heimpraxis ist ein koordiniertes Vorgehen, insbesondere mit den Unterrichtsgegenständen Musikerziehung, Rhythmisch-musikalische Erziehung, Didaktik, Hort- und Heimpraxis, Instrumentenbau, Spielmusik und Chorgesang erforderlich. Besprechungen zur gemeinsamen Unterrichtsplanung sind wünschenswert.
 Alle genannten didaktischen Grundsätze sollen es den Schülern ermöglichen, das Instrument sowohl berufsspezifisch, als auch zur persönlichen Bereicherung einsetzen zu können.
-Violine
+**Violine**
 **Lehrstoff:**
 2. Klasse (aufbauend auf Vorkenntnissen):
 Kinder- und Tanzlieder in den ersten 3 Lagen (auswendig).
@@ -2472,17 +2543,17 @@ Fortsetzung der technischen Übungen.
 Festigung und Erweiterung des Repertoires, insbesondere für die berufliche Praxis.
 Werke (Solo- und Kammermusik aus Musikepochen), die im Unterricht in Musikerziehung durchgenommen werden.
 Fortsetzung der technischen Übungen.
-RHYTHMISCH-MUSIKALISCHE ERZIEHUNG
+**RHYTHMISCH-MUSIKALISCHE ERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht in Rhythmisch-musikalische Erziehung hat das Erleben und Erkennen der Wechselbeziehung von Musik und Bewegung zum Ziel. Aufbauend auf Eigenerfahrung soll er das Verständnis für die erzieherische Bedeutung von Musik und Bewegung vermitteln. Dabei sind folgende Lernziele zu berücksichtigen:
-- - Primärerfahrungen mit Musik und Bewegung als Mittel der Persönlichkeitsentwicklung im kognitiven, affektiven, sozialen und motorischen Bereich
-- - Sensibilisierung der Sinne und Körpererfahrung
-- - Verfeinerung der Aufnahme-, Verarbeitungs- und Reaktionsfähigkeit
-- - Entfaltung des schöpferischen Umgangs mit Musik und Bewegung im persönlichen und beruflichen Bereich
-- - Verständnis für Einzelsituationen, Partnerbeziehung und Gruppe
-- - Einsicht in psychosomatische Vorgänge und deren Beachtung im persönlichen und beruflichen Leben
-- - Erwerb didaktischer Umsetzungsmöglichkeiten im Beruf
-- - Erwerben der theoretischen und praktischen fachlichen Grundlagen sowie der Fähigkeit, die Rhythmisch-musikalische Erziehung in die pädagogische Arbeit mit Kindern und Jugendlichen einzubeziehen.
+- – Primärerfahrungen mit Musik und Bewegung als Mittel der Persönlichkeitsentwicklung im kognitiven, affektiven, sozialen und motorischen Bereich
+- – Sensibilisierung der Sinne und Körpererfahrung
+- – Verfeinerung der Aufnahme-, Verarbeitungs- und Reaktionsfähigkeit
+- – Entfaltung des schöpferischen Umgangs mit Musik und Bewegung im persönlichen und beruflichen Bereich
+- – Verständnis für Einzelsituationen, Partnerbeziehung und Gruppe
+- – Einsicht in psychosomatische Vorgänge und deren Beachtung im persönlichen und beruflichen Leben
+- – Erwerb didaktischer Umsetzungsmöglichkeiten im Beruf
+- – Erwerben der theoretischen und praktischen fachlichen Grundlagen sowie der Fähigkeit, die Rhythmisch-musikalische Erziehung in die pädagogische Arbeit mit Kindern und Jugendlichen einzubeziehen.
 **Lehrstoff:**
 2. Klasse:
 Sensibilisierung der Wahrnehmungsbereiche (auditiv, taktil, visuell, kinästhetisch) in Verbindung mit Körpererfahrung. Differenzierung von Eindrücken über die einzelnen Sinneskanäle zur Förderung der Aufmerksamkeit, der Konzentrations- und Merkfähigkeit. Steigerung der Aufnahmebereitschaft und Fähigkeit zur angemessenen flexiblen Verarbeitung von wechselnden Ansprüchen der Umwelt.
@@ -2497,18 +2568,18 @@ Fortführung der Körperbildung, Haltungsschulung und Korrektur der Körperaufri
 Improvisation mit Musikinstrumenten, Sprache, Stimme unter Einbeziehung von Spielmaterialien und Bewegung. Bedeutung der Singstimme für die Arbeit mit Kindern und Jugendlichen. Einfache musikalische Formmodelle wie Liedformen, Rondo, Kanon, Variation.
 Anwendung und Auswertung der verschiedenen Materialien unter neuen Aspekten (wie Spiel, Kommunikation, sensomotorisches Training, Gestaltung).
 Vertiefte Einsicht in die Auswirkung von Musik und Bewegung auf die sozialen Beziehungen; Umsetzung dieser Erfahrungen auf das soziale Lernen, insbesondere auch bei Kindern und Jugendlichen. Gemeinschaftsfördernde Übungen mit Hilfe von Musik und Bewegung (Singen, Tanzen, Musizieren; Gestalten von Liedern, Sprüchen, Tanzstücken, szenischem Spiel).
-Bedeutung und Geschichte der „Rhythmisch-musikalischen Erziehung”.
+Bedeutung und Geschichte der „Rhythmisch-musikalischen Erziehung“.
 Erweiterte Einsicht in die Bedeutung von Musik und Bewegung als Erziehungshilfe, Hinführen zu deren Einsatz in der eigenen pädagogischen Arbeit. (Ausarbeiten von Themen für die Übernahme von Übungseinheiten in der Kleingruppe). Vermitteln der methodisch-didaktischen Grundsätze der Rhythmisch-musikalischen Erziehung. Rhythmisch-musikalische Erziehung als Lernhilfe (Mengenlehre, Sprachförderung, Schreibförderung, logisches Denken ua.). Kenntnis der einschlägigen Fachliteratur. Nachbesprechung und Analyse von selbständig durchgeführten Übungsabläufen mit Kindern und Jugendlichen verschiedener Altersstufen im Rahmen der Hort- und Heimpraxis.
 **Didaktische Grundsätze:**
 Im Hinblick auf die allgemeine Bildungs- und Lehraufgabe wird die individuell angemessene Entwicklung der körperlichen, geistigen und emotionalen Kräfte angestrebt. Das Erfahren und Erkennen ihrer Wechselbeziehung im Sinne einer ganzheitlichen Erziehung und Bildung soll auch den Sozialbezug miteinschließen. Erkenntnisse und Haltungen, die durch den Unterricht in Rhythmisch-musikalischer Erziehung erworben werden, müssen auf Eigenerfahrungen aufbauen und durch Analyse sowie Reflexion bewußt gemacht werden. Einschlägige Literatur dient als Anregung und Vertiefung des Verständnisses. Die Zusammenarbeit mit Didaktik sowie Hort- und Heimpraxis ist wahrzunehmen.
-BILDNERISCHE ERZIEHUNG
+**BILDNERISCHE ERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht in Bildnerischer Erziehung soll zum Erreichen folgender Ziele beitragen, die sowohl fachspezifische als auch fächerübergreifende Apsekte (Anm.: richtig: Aspekte) enthalten.
 Generelles Ziel ist es, die in den vorangegangenen Bildungsgängen erworbenen fachtypischen Kenntnisse, Fertigkeiten, Einsichten und Haltungen zu erweitern, zu differenzieren und zu vertiefen. Insbesondere sollen die Schüler dazu geführt werden, ihr bildnerisches Darstellungsvermögen weiter zu entwickeln und es in zunehmendem Maße bewußt und zielorientiert einsetzen zu können:
-- - für persönlichen Ausdruck
-- - für visuelle Verständigung
-- - für die Arbeit in Horten und Heimen sowie der außerschulischen Jugendarbeit
-- - zur Verfeinerung der Wahrnehmungsfähgikeit (Anm.: richtig: Wahrnehmungsfähigkeit)
+- – für persönlichen Ausdruck
+- – für visuelle Verständigung
+- – für die Arbeit in Horten und Heimen sowie der außerschulischen Jugendarbeit
+- – zur Verfeinerung der Wahrnehmungsfähgikeit (Anm.: richtig: Wahrnehmungsfähigkeit)
 Darüber hinaus sollen die Schüler elementare Sach- und Methodenkenntnisse für eine Auseinandersetzung mit Kunst und visuellen Medien erwerben und zu einer sinnvollen Nutzung des ästhetischen Angebots sowie zu einer fundierten Werthaltung gegenüber diesen Bereichen der Kultur geführt werden.
 Insbesondere sollen die Schüler befähigt werden, für ihre künftige Arbeit in Horten und Heimen sowie der außerschulischen Jugendarbeit bildnerische Tätigkeiten bei Kindern und Jugendlichen anzuregen, entsprechende Gestaltungs- und Verfahrensweisen, Materialien und Medien auszuwählen und kreatives Verhalten zu fördern.
 Damit soll die Bildnerische Erziehung einen wesentlichen Beitrag zu berufsspezifischer Ausbildung, zur Allgemeinbildung und zur Persönlichkeitsbildung leisten.
@@ -2521,72 +2592,72 @@ Praktische Arbeit
 Bildnerisches Gestalten:
 Lernziele:
 Die Schüler sollen:
-- - ihre Erfahrungen mit verschiedenen Materialien, Bildformaten, Darstellungs- und Gestaltungsmitteln erweitern, sowie unter Berücksichtigung individueller Ausdrucksmöglichkeiten Einsicht in deren Zusammenhänge vorwiegend anhand gegenständlicher Aufgabenstellungen gewinnen,
-- - ihre Sachkenntnis und Kenntnisse verschiedener Arbeitsverfahren erweitern und zielorientiert einsetzen lernen,
-- - Probleme bildnerischen Gestaltens hinsichtlich Entwurfs-, Planungs- und Arbeitsprozessen erkennen und entsprechende Lösungen finden,
-- - zunehmend befähigt werden, Arbeitsschritte zu organisieren und auszuführen, allein aber auch in der Gruppe,
-- - lernen, bildnerisches Gestalten zu einer verfügbaren Methode der Verfeinerung sinnlicher Erfahrungen, visueller Mitteilung, persönlichen Ausdrucks und schöpferischen Handelns zu gebrauchen.
+- – ihre Erfahrungen mit verschiedenen Materialien, Bildformaten, Darstellungs- und Gestaltungsmitteln erweitern, sowie unter Berücksichtigung individueller Ausdrucksmöglichkeiten Einsicht in deren Zusammenhänge vorwiegend anhand gegenständlicher Aufgabenstellungen gewinnen,
+- – ihre Sachkenntnis und Kenntnisse verschiedener Arbeitsverfahren erweitern und zielorientiert einsetzen lernen,
+- – Probleme bildnerischen Gestaltens hinsichtlich Entwurfs-, Planungs- und Arbeitsprozessen erkennen und entsprechende Lösungen finden,
+- – zunehmend befähigt werden, Arbeitsschritte zu organisieren und auszuführen, allein aber auch in der Gruppe,
+- – lernen, bildnerisches Gestalten zu einer verfügbaren Methode der Verfeinerung sinnlicher Erfahrungen, visueller Mitteilung, persönlichen Ausdrucks und schöpferischen Handelns zu gebrauchen.
 Teilbereich Farbe:
 Die Schüler sollen:
-- - aufbauend auf den Lehrstoff der vorhergegangenen Bildung sich mit Farbe auseinandersetzen lernen (Ordnungsprinzipien, Grundfarben, Mischfarben, Farbfamilien, Farbqualitäten, Farbwirkungen, Farbkontraste ua.),
-- - Einsatzmöglichkeiten der Farbe als Gegenstandsfarbe, Erscheinungsfarbe, Symbolfarbe und Farbe als Ausdrucksträger kennenlernen und anwenden können.
+- – aufbauend auf den Lehrstoff der vorhergegangenen Bildung sich mit Farbe auseinandersetzen lernen (Ordnungsprinzipien, Grundfarben, Mischfarben, Farbfamilien, Farbqualitäten, Farbwirkungen, Farbkontraste ua.),
+- – Einsatzmöglichkeiten der Farbe als Gegenstandsfarbe, Erscheinungsfarbe, Symbolfarbe und Farbe als Ausdrucksträger kennenlernen und anwenden können.
 Teilbereich Grafik (Handzeichnung und Drucktechniken):
 Die Schüler sollen:
-- - die verschiedenen Verfahren in ihrer Wirkungsweise und Einsatzmöglichkeit kennenlernen,
-- - die Druckgrafik als Medium der Vervielfältigung, der Information und als künstlerisches Ausdrucksmittel kennenlernen und für schulische, berufsbezogene und persönliche Zwecke einsetzen können.
+- – die verschiedenen Verfahren in ihrer Wirkungsweise und Einsatzmöglichkeit kennenlernen,
+- – die Druckgrafik als Medium der Vervielfältigung, der Information und als künstlerisches Ausdrucksmittel kennenlernen und für schulische, berufsbezogene und persönliche Zwecke einsetzen können.
 Lerninhalte:
-- - Deckende und lasierende Malweise.
-- - Unterschiedliche Farbmaterialien (Deckfarben und Dispersionsfarben, Aquarellfarben, farbige Beizen ua.) und entsprechende Werkzeuge (Haar- und Borstenpinsel, Spachtel ua.) und geeignete Malgründe, (Papier, Textilien, Pappe, Faserplatten, Holz ua.).
-- - Farbdifferenzierung und Farbmodulation.
-- - Möglichkeiten der körperhaften und räumlichen Gestaltung mittels Farbe.
-- - Farbkontrast.
-- - Lineares, flächiges und körperhaft-räumliches Gestalten, Umriß- und Binnenzeichnung, Textur, Schraffur.
-- - Verschiedene graphische Materialien (Grafik, Kreiden, Kohle, Feder, Pinsel ua.) und entsprechende Bildgründe (Zeichenpapier, Tonpapier, Packpapier ua.).
-- - Hochdrucktechniken (zB Stempeldruck, Kordeldruck, Materialdruck, Linolschnitt) Schablonendruck, Siebdruck, Tiefdruck.
+- – Deckende und lasierende Malweise.
+- – Unterschiedliche Farbmaterialien (Deckfarben und Dispersionsfarben, Aquarellfarben, farbige Beizen ua.) und entsprechende Werkzeuge (Haar- und Borstenpinsel, Spachtel ua.) und geeignete Malgründe, (Papier, Textilien, Pappe, Faserplatten, Holz ua.).
+- – Farbdifferenzierung und Farbmodulation.
+- – Möglichkeiten der körperhaften und räumlichen Gestaltung mittels Farbe.
+- – Farbkontrast.
+- – Lineares, flächiges und körperhaft-räumliches Gestalten, Umriß- und Binnenzeichnung, Textur, Schraffur.
+- – Verschiedene graphische Materialien (Grafik, Kreiden, Kohle, Feder, Pinsel ua.) und entsprechende Bildgründe (Zeichenpapier, Tonpapier, Packpapier ua.).
+- – Hochdrucktechniken (zB Stempeldruck, Kordeldruck, Materialdruck, Linolschnitt) Schablonendruck, Siebdruck, Tiefdruck.
 Ornament:
 Lernziele:
 Die Schüler sollen:
-- - Grundprinzipien der ornamentalen Gestaltung kennen und
-- - insbesondere berufsbezogen anwenden lernen.
+- – Grundprinzipien der ornamentalen Gestaltung kennen und
+- – insbesondere berufsbezogen anwenden lernen.
 Lerninhalte:
-- - Freies und angewandtes Ornament, Grundprinzipien wie Spiegelung, Streuung, Reihung, Flächenfüllung mit geeigneten Werkzeugen und Materialien.
+- – Freies und angewandtes Ornament, Grundprinzipien wie Spiegelung, Streuung, Reihung, Flächenfüllung mit geeigneten Werkzeugen und Materialien.
 Schrift und Typografie:
 Lernziele:
 Die Schüler sollen:
-- - Sicherheit in der Ausformung der Buchstaben und Gestaltung von Schriftbildern gewinnen,
-- - Schrift anwenden lernen, unter Beachtung des flächenübergreifenden Prinzips auch für schulische und berufsbezogene Aufgaben.
+- – Sicherheit in der Ausformung der Buchstaben und Gestaltung von Schriftbildern gewinnen,
+- – Schrift anwenden lernen, unter Beachtung des flächenübergreifenden Prinzips auch für schulische und berufsbezogene Aufgaben.
 Lerninhalte:
-- - Wiederholendes Üben der Schreib- und Blockschrift, rhythmisches Schreiben und Gestalten von Schriftfeldern mit verschiedenen Werkzeugen.
-- - Allenfalls: Anfertigen von Schriftschablonen, Verwendung von vorgefertigen (Anm.: richtig: vorgefertigten) Buchstaben.
-Werkbetrachtung - Kunstbetrachtung
+- – Wiederholendes Üben der Schreib- und Blockschrift, rhythmisches Schreiben und Gestalten von Schriftfeldern mit verschiedenen Werkzeugen.
+- – Allenfalls: Anfertigen von Schriftschablonen, Verwendung von vorgefertigen (Anm.: richtig: vorgefertigten) Buchstaben.
+Werkbetrachtung – Kunstbetrachtung
 Lernziele:
 Die Schüler sollen:
-- - Begriffe und Fachausdrücke erarbeiten und anwenden lernen,
-- - Einblicke gewinnen in das Wesen der Kunstgattungen,
-- - die Werkstruktur analysieren,
-- - die inhaltliche Bedeutung von Werken erkennen,
-- - das Verhältnis von Wirklichkeit und Darstellung klären,
-- - die Frage nach Entstehungsbedingungen von Werken stellen,
-- - Einsichten gewinnen in künstlerische Schaffensprozesse und zu einer fundierten Werthaltung gegenüber den Produkten der Kunst gelangen,
-- - in der Lage sein, signifikante Kunstwerke in das Gesamtbild einer Kultur einzuordnen und elementare stilgeschichtliche Zusammenhänge herzustellen.
+- – Begriffe und Fachausdrücke erarbeiten und anwenden lernen,
+- – Einblicke gewinnen in das Wesen der Kunstgattungen,
+- – die Werkstruktur analysieren,
+- – die inhaltliche Bedeutung von Werken erkennen,
+- – das Verhältnis von Wirklichkeit und Darstellung klären,
+- – die Frage nach Entstehungsbedingungen von Werken stellen,
+- – Einsichten gewinnen in künstlerische Schaffensprozesse und zu einer fundierten Werthaltung gegenüber den Produkten der Kunst gelangen,
+- – in der Lage sein, signifikante Kunstwerke in das Gesamtbild einer Kultur einzuordnen und elementare stilgeschichtliche Zusammenhänge herzustellen.
 Lerninhalte:
-- - Exemplarische Werke aus den Bereichen Malerei, Graphik und Ornament
-- - womöglich ausgehend von den Erfahrungen der praktischen Arbeit,
-- - einfache Analysen und Interpretationsversuche.
+- – Exemplarische Werke aus den Bereichen Malerei, Graphik und Ornament
+- – womöglich ausgehend von den Erfahrungen der praktischen Arbeit,
+- – einfache Analysen und Interpretationsversuche.
 Didaktik
 Lernziele (1. bis 5. Klasse):
 Die Schüler sollen:
-- - Planung, Gestaltung und Methodik des Unterrichtsgeschehens bewußt erleben und im Hinblick auf spätere fachbezogene Aktivitäten in Horten, Heimen und der außerschulischen Jugendarbeit reflektieren lernen,
-- - das im Unterricht erworbene Bildungsgut nicht nur für sich selbst, sondern unter Beachtung fächerübergreifender Aspekte in der außerschulischen Jugendarbeit sinnvoll nutzen, gezielt einsetzen lernen und in selbständiger, eigenverantwortlicher pädagogischer Arbeit die entsprechende Auswahl für die Tätigkeit mit Kindern und Jugendlichen treffen lernen,
-- - Kenntnisse und Fertigkeiten erwerben, die sie im Hinblick auf die Arbeit im Hort befähigen, den entsprechenden Lehrplaninhalten der 5. bis 9. Schulstufe gerecht zu werden,
-- - durch Einblicke in die Entwicklungsstufen der bildnerischen Gestaltungsweisen der Kinder und Jugendlichen, bildnerische Tätigkeiten anregen und entsprechende Materialien, Verfahrensweisen, Medien ua. auswählen können,
-- - erkennen, daß bildnerisches Gestalten einen sinnvollen Beitrag zur Freizeitgestaltung leisten kann und für die Integration von Kindern mit unterschiedlichen Verhaltensweisen und Begabungen von wesentlicher Bedeutung ist,
-- - befähigt werden, für ihre Arbeit in Hort und Heim unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeitsgrad) zu erstellen,
-- - ihre in „Kunstbetrachtung” erworbenen Kenntnisse sinnvoll nutzen und einsetzen lernen, um für ihre Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
+- – Planung, Gestaltung und Methodik des Unterrichtsgeschehens bewußt erleben und im Hinblick auf spätere fachbezogene Aktivitäten in Horten, Heimen und der außerschulischen Jugendarbeit reflektieren lernen,
+- – das im Unterricht erworbene Bildungsgut nicht nur für sich selbst, sondern unter Beachtung fächerübergreifender Aspekte in der außerschulischen Jugendarbeit sinnvoll nutzen, gezielt einsetzen lernen und in selbständiger, eigenverantwortlicher pädagogischer Arbeit die entsprechende Auswahl für die Tätigkeit mit Kindern und Jugendlichen treffen lernen,
+- – Kenntnisse und Fertigkeiten erwerben, die sie im Hinblick auf die Arbeit im Hort befähigen, den entsprechenden Lehrplaninhalten der 5. bis 9. Schulstufe gerecht zu werden,
+- – durch Einblicke in die Entwicklungsstufen der bildnerischen Gestaltungsweisen der Kinder und Jugendlichen, bildnerische Tätigkeiten anregen und entsprechende Materialien, Verfahrensweisen, Medien ua. auswählen können,
+- – erkennen, daß bildnerisches Gestalten einen sinnvollen Beitrag zur Freizeitgestaltung leisten kann und für die Integration von Kindern mit unterschiedlichen Verhaltensweisen und Begabungen von wesentlicher Bedeutung ist,
+- – befähigt werden, für ihre Arbeit in Hort und Heim unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeitsgrad) zu erstellen,
+- – ihre in „Kunstbetrachtung“ erworbenen Kenntnisse sinnvoll nutzen und einsetzen lernen, um für ihre Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
 Lerninhalte:
-- - Erläutern der Verwendung von Materialien, Bildgründen und Arbeitsverfahren, die für das Bildnerische Gestalten mit Kindern und Jugendlichen geeignet sind. Erörten (Anm.: richtig: Erörtern) von motivierenden Aufgabenstellungen für Hortkinder und Jugendliche.
-- - Auseinandersetzung mit Drucktechniken und Malverfahren, die für den Hort und die außerschulische Jugendarbeit geeignet und mit einfachen Mitteln durchführbar sind.
-- - Einsatz von Drucktechniken, Schrift und Schriftgestaltung für Fest- und Feiergestaltung, im Rahmen der Elternarbeit und als Mittel der Information.
+- – Erläutern der Verwendung von Materialien, Bildgründen und Arbeitsverfahren, die für das Bildnerische Gestalten mit Kindern und Jugendlichen geeignet sind. Erörten (Anm.: richtig: Erörtern) von motivierenden Aufgabenstellungen für Hortkinder und Jugendliche.
+- – Auseinandersetzung mit Drucktechniken und Malverfahren, die für den Hort und die außerschulische Jugendarbeit geeignet und mit einfachen Mitteln durchführbar sind.
+- – Einsatz von Drucktechniken, Schrift und Schriftgestaltung für Fest- und Feiergestaltung, im Rahmen der Elternarbeit und als Mittel der Information.
 3. und 4. Klasse:
 Praktische Arbeit
 | Bereiche | Bildnerisches Gestalten (Farbe, Grafik) |
@@ -2598,71 +2669,71 @@ Lernziele:
 Siehe 1. und 2. Klasse, darüber hinaus:
 Planzeichnen:
 Die Schüler sollen:
-- - grundlegende gebundene Abbildungsverfahren (Schnitte, Risse, Pläne ua.) anfertigen und angemessen einsetzen können.
+- – grundlegende gebundene Abbildungsverfahren (Schnitte, Risse, Pläne ua.) anfertigen und angemessen einsetzen können.
 Apparative Medien:
 Die Schüler sollen:
-- - im Umgang mit apparativen Medien vertraut werden,
-- - erfahren, daß auch Foto, Film, Video und andere Geräte (Computer, Kopiergerät ua.) geeignete Medien für bildnerisches Gestalten, zur Dokumentation und Interpretation von Realität sowie zur Kommunikation sind.
+- – im Umgang mit apparativen Medien vertraut werden,
+- – erfahren, daß auch Foto, Film, Video und andere Geräte (Computer, Kopiergerät ua.) geeignete Medien für bildnerisches Gestalten, zur Dokumentation und Interpretation von Realität sowie zur Kommunikation sind.
 Lerninhalte:
 Bildnerisches Gestalten:
-- - Freies Gestalten,
-- - Erweitern der Gestaltungsfähigkeiten bei Studien vor dem Objekt im Hinblick auf das Erfassen wesentlicher Proportionen, Richtungsbezüge, Bau und Gliederung, Oberflächenbeschaffenheit sowie plastischer und räumlicher Sachverhalte an einfachen Gegenständen,
-- - Anfertigen von Sachzeichnungen zur Verwendung in Hort und Heim,
-- - Perspektive; Zusammenhang von Raumgegebenheiten und Dekorationskonzepten,
-- - großformatiges Zeichnen zur Erläuterung und Illustration bestimmter Sachverhalte,
-- - Farbe in Bezug auf Thema und Aussage, als optisches Signal und Symbol,
-- - Bildfolgen (Comics) zur Darstellung einfacher Handlungsabläufe, - das Bilderbuch, das Kinder- und Jugendbuch.
+- – Freies Gestalten,
+- – Erweitern der Gestaltungsfähigkeiten bei Studien vor dem Objekt im Hinblick auf das Erfassen wesentlicher Proportionen, Richtungsbezüge, Bau und Gliederung, Oberflächenbeschaffenheit sowie plastischer und räumlicher Sachverhalte an einfachen Gegenständen,
+- – Anfertigen von Sachzeichnungen zur Verwendung in Hort und Heim,
+- – Perspektive; Zusammenhang von Raumgegebenheiten und Dekorationskonzepten,
+- – großformatiges Zeichnen zur Erläuterung und Illustration bestimmter Sachverhalte,
+- – Farbe in Bezug auf Thema und Aussage, als optisches Signal und Symbol,
+- – Bildfolgen (Comics) zur Darstellung einfacher Handlungsabläufe, – das Bilderbuch, das Kinder- und Jugendbuch.
 Schrift und Typografie:
-- - Einsatz von Schriftarten, vorgefertigte Buchstaben, von Computer und Kopiergerät ua.
+- – Einsatz von Schriftarten, vorgefertigte Buchstaben, von Computer und Kopiergerät ua.
 Ornament:
-- - Lerninhalte der 1. und 2. Klasse mit gesteigerten, gestalterischen und technischen Anforderungen, allenfalls auch mit Hilfe apparativer Medien (Foto, Computer).
+- – Lerninhalte der 1. und 2. Klasse mit gesteigerten, gestalterischen und technischen Anforderungen, allenfalls auch mit Hilfe apparativer Medien (Foto, Computer).
 Planzeichnen:
-- - Entwurf, Dokumentation und anschauliche Mitteilung von einfachen baulichen, räumlichen und gegenständlichen Gegebenheiten,
-- - Lesen, Besprechen, Entwerfen und Zeichnen von Plänen aus dem Lebensbereich und der künftigen Berufswelt der Schüler.
+- – Entwurf, Dokumentation und anschauliche Mitteilung von einfachen baulichen, räumlichen und gegenständlichen Gegebenheiten,
+- – Lesen, Besprechen, Entwerfen und Zeichnen von Plänen aus dem Lebensbereich und der künftigen Berufswelt der Schüler.
 Apparative Medien:
-- - Praktische Übungen und Aufzeigen grundlegender Gestaltungsmöglichkeiten.
+- – Praktische Übungen und Aufzeigen grundlegender Gestaltungsmöglichkeiten.
 Kunstbetrachtung
 Lernziele:
 Siehe 1. und 2. Klasse
 Lerninhalte:
-- - Die Kinderzeichnung: Aufzeigen von Gestaltungsprinzipien und Gesetzmäßigkeiten anhand von geeigneten Beispielen. Bedeutung der Kinderzeichnung für die Kunst des 20. Jahrhunderts.
-- - Das Bilderbuch: Erarbeiten von Bewertungskriterien (zB Aussagewert, künstlerische Gestaltung); historische Entwicklung des Kinder- und Jugendbuches.
-- - Naturstudien in Malerei und Grafik (Skizze, Entwurf, Studie);
-- - Gebrauchsgrafik (Plakat, Schrift, Typografie ua.);
-- - Erscheinungsformen der Perspektive in der bildenden Kunst;
-- - Exemplarische Werke der Architektur, Grundriß, Aufbau, Material, Konstruktion, Lichtführung. Konstruktive und dekorative Bauelemente.
-- - Vergleich von Werken aus verschiedenen Kunstepochen.
+- – Die Kinderzeichnung: Aufzeigen von Gestaltungsprinzipien und Gesetzmäßigkeiten anhand von geeigneten Beispielen. Bedeutung der Kinderzeichnung für die Kunst des 20. Jahrhunderts.
+- – Das Bilderbuch: Erarbeiten von Bewertungskriterien (zB Aussagewert, künstlerische Gestaltung); historische Entwicklung des Kinder- und Jugendbuches.
+- – Naturstudien in Malerei und Grafik (Skizze, Entwurf, Studie);
+- – Gebrauchsgrafik (Plakat, Schrift, Typografie ua.);
+- – Erscheinungsformen der Perspektive in der bildenden Kunst;
+- – Exemplarische Werke der Architektur, Grundriß, Aufbau, Material, Konstruktion, Lichtführung. Konstruktive und dekorative Bauelemente.
+- – Vergleich von Werken aus verschiedenen Kunstepochen.
 Didaktik
 Lernziele:
 Siehe 1. bis 5. Klasse.
 Lerninhalte:
-- - Entwicklung der bildnerischen Gestaltungsweise des Kindes (Gründe für die kindliche Farbwahl, Formgebung ua.),
-- - Hinführung zu differenzierter Farb- und Formgebung,
-- - Technik und Aussage von Illustrationen in Kinder- und Jugendbüchern, Bildgeschichten, Comic-strips und Trickfilmen,
-- - Erarbeiten von Beurteilungskriterien für die optische Gestaltung,
-- - Anbahnen eines Qualitätsempfindens,
-- - Methoden der Kunst- und Werkbetrachtung mit Kindern und Jugendlichen anhand von Reproduktionen und Originalen,
-- - Gestaltung der beruflichen Umwelt: Einsatz von Sachzeichnen, Raum- und Dekorationskonzepten.
+- – Entwicklung der bildnerischen Gestaltungsweise des Kindes (Gründe für die kindliche Farbwahl, Formgebung ua.),
+- – Hinführung zu differenzierter Farb- und Formgebung,
+- – Technik und Aussage von Illustrationen in Kinder- und Jugendbüchern, Bildgeschichten, Comic-strips und Trickfilmen,
+- – Erarbeiten von Beurteilungskriterien für die optische Gestaltung,
+- – Anbahnen eines Qualitätsempfindens,
+- – Methoden der Kunst- und Werkbetrachtung mit Kindern und Jugendlichen anhand von Reproduktionen und Originalen,
+- – Gestaltung der beruflichen Umwelt: Einsatz von Sachzeichnen, Raum- und Dekorationskonzepten.
 5. Klasse:
 Praktische Arbeit
 Bildnerisches Gestalten (grafischer und farbiger Bereich sowie Bereich apparativer Medien).
 Lernziele:
 Siehe 1. bis 4. Klasse.
 Lerninhalte:
-- - Selbstgewählte Aufgaben zur Entfaltung der persönlichen Ausdrucksfähigkeit.
+- – Selbstgewählte Aufgaben zur Entfaltung der persönlichen Ausdrucksfähigkeit.
 Kunstbetrachtung
 Lernziele:
 Siehe 1. bis 4. Klasse.
 Lerninhalte:
-- - Stilgeschichtliche und kunsthistorische Zusammenhänge in den wesentlichen Kunstepochen und den Bereichen Architektur, Plastik, Malerei und Grafik,
-- - Aufzeigen grundlegender Gestaltungsmöglichkeiten in den Bereichen der apparativen Medien.
+- – Stilgeschichtliche und kunsthistorische Zusammenhänge in den wesentlichen Kunstepochen und den Bereichen Architektur, Plastik, Malerei und Grafik,
+- – Aufzeigen grundlegender Gestaltungsmöglichkeiten in den Bereichen der apparativen Medien.
 Didaktik
 Lernziele:
 Siehe 1. bis 5. Klasse.
 Lerninhalte:
-- - Auseinandersetzung mit Aufbaureihen im Hinblick auf die zunehmende Differenzierung von Bildformen und Gestaltungstypen sowie Bereicherung der Bildgestaltung,
-- - Schaffung von räumlichen und materiellen Bedingungen für die bildnerische Arbeit; Motivitation zu bildnerischem Gestalten;
-- - die Bedeutung des bildnerischen Gestaltens für Kinder und Jugendliche.
+- – Auseinandersetzung mit Aufbaureihen im Hinblick auf die zunehmende Differenzierung von Bildformen und Gestaltungstypen sowie Bereicherung der Bildgestaltung,
+- – Schaffung von räumlichen und materiellen Bedingungen für die bildnerische Arbeit; Motivitation zu bildnerischem Gestalten;
+- – die Bedeutung des bildnerischen Gestaltens für Kinder und Jugendliche.
 **Didaktische Grundsätze:**
 Allgemeines:
 Zur Durchführung des Unterrichtes sind mehrstündige Unterrichtseinheiten eine unerläßliche Voraussetzung.
@@ -2678,17 +2749,17 @@ Planzeichnen darf nicht als Selbstzweck betrieben werden. Komplizierte Verfahren
 Im Bereich der apparativen Medien soll der Ausbildungsschwerpunkt bei Darstellungsprinzipien und Anwendungsmöglichkeiten liegen und nicht im Technischen. Zahlreiche Anwendungsmöglichkeiten in fast allen Unterrichtsgegenständen, bei Unterrichtsprojekten, im Berufsalltag, auch als Mittel der Dokumentation, im Dienste von Schulveranstaltungen ua. sollen dargelegt und Querverbindungen zu anderen Unterrichtsgegenständen, insbesondere Didaktik, Hort- und Heimpraxis sowie Pädagogik, wahrgenommen werden.
 Das Ornament wird insbesondere im Rahmen des Textilen Gestaltens, des Werkens, der Raum- und Bühnengestaltung und facherübergreifend bei der Gestaltung von Festen und Feiern sinnvoll und berufsbezogen Anwendung finden.
 Grundprinzipien ornamentaler Gestaltung können ua. im Rahmen der Kunstbetrachtung sowie des Studiums vor dem Objekt erarbeitet werden.
-Kunstbetrachtung - Werkbetrachtung
+Kunstbetrachtung – Werkbetrachtung
 Bei der Kunst- und Werkbetrachtung soll von der praktischen Erfahrung der Schüler ausgegangen werden. Auch in diesem Bereich sollen sie aktiv an der Unterrichtsgestaltung mitwirken. Sie sind anzuregen, Bildmaterial und Texte zu beschaffen, Problemstellungen vorzutragen und das Angebot von Fachliteratur, Museen, Ausstellungen, Hörfunk, Fernsehen, Zeitschriften ua. selbständig zu nutzen. Die Werke sollen so ausgewählt werden, daß sie den angestrebten Aspekt exemplarisch veranschaulichen. Auf angemessene Präsentation ist zu achten. Die herangezogenen Bildbeispiele müssen genügende Größe aufweisen, für alle gut sichtbar sein und ausreichende technische Qualität besitzen (Nutzung der verschiedenen AV-Medien). Die Begegnung mit dem Original ist anzustreben (Museumsbesuche, Lehrausgänge).
 Didaktik
 Den Schülern ist die Möglichkeit zu einer späteren Erweiterung des Berufsfeldes über Hort- und Heimerziehung hinaus in Richtung außerschulischer Jugendarbeit durch entsprechende Planungen der Unterrichtsarbeit ab der 1. Klasse zu sichern.
 Die didaktische Gestaltung der Unterrichtsarbeit soll jedem Schüler bewußtgemacht werden, sodaß die Möglichkeit des Transfers im Hinblick auf die Arbeit mit Kindern und Jugendlichen gegeben ist, zB Einsatz und Handhabung von Geräten, Werkzeugen und Materialien, Organisation von Arbeitsschritten, Vermeidung von Fehlerquellen ua.
 Die Berücksichtigung der Altersgemäßheit bei der Wahl der Methode, der Materialien und Werkzeuge sowie bei der Auswahl des Schwierigkeitsgrades und des Arbeitsumfanges ist den Schülern auch bei den einzelnen Arbeitsschritten bewußtzumachen.
-WERKERZIEHUNG
+**WERKERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht in Werkerziehung soll zum Erreichen folgender Ziele beitragen, die sowohl fachspezifische als auch fächerübergreifende Aspekte enthalten.
 Die Werkerziehung soll die Schüler befähigen,
-- - fachtypische und didaktische Kenntnisse und Fertigkeiten, Einsichten und Haltungen für eigene Werktätigkeit, aber auch bei der Berufstätigkeit in Hort und Heim sowie der außerschulischen Jugendarbeit systematisch, gegenstandsgerecht und planvoll einzusetzen.
+- – fachtypische und didaktische Kenntnisse und Fertigkeiten, Einsichten und Haltungen für eigene Werktätigkeit, aber auch bei der Berufstätigkeit in Hort und Heim sowie der außerschulischen Jugendarbeit systematisch, gegenstandsgerecht und planvoll einzusetzen.
 Darüber hinaus sollen die Schüler mit exemplarischen Problemen der Produkt- und Umweltgestaltung vertraut werden, insbesondere die ökologische Problematik dieses Bereiches in Gegenwart und Zukunft erkennen und zu einer differenzierten und begründeten Werthaltung hingeführt werden.
 Damit soll die Werkerziehung einen wesentlichen Beitrag zu berufsspezifischer Ausbildung, zur Allgemeinbildung und zur Persönlichkeitsfindung leisten.
 **Lehrstoff:**
@@ -2700,11 +2771,11 @@ Damit soll die Werkerziehung einen wesentlichen Beitrag zu berufsspezifischer Au
 Praktische Arbeit
 Lernziele (1. bis 5. Klasse):
 Die Schüler sollen:
-- - ihre werktechnischen und gestalterischen Fertigkeiten und Erfahrungen ständig erweitern und festigen,
-- - bei der Gestaltung von Werkstücken die Arbeitsmittel, Werkstoffe und Arbeitsverfahren sachgerecht und ökonomisch einsetzen lernen,
-- - Werkstoffe, Werkzeuge und Verfahren richtig benennen können,
-- - Probleme bei der Gestaltung von Werkstücken hinsichtlich Entwurfs-, Planungs- und Arbeitsprozessen erkennen und lösen können,
-- - erkennen, daß bei der Gestaltung von Werkstücken (Produkten) Funktion, Material (Werkstoffe) und Form in Einklang zu bringen sind.
+- – ihre werktechnischen und gestalterischen Fertigkeiten und Erfahrungen ständig erweitern und festigen,
+- – bei der Gestaltung von Werkstücken die Arbeitsmittel, Werkstoffe und Arbeitsverfahren sachgerecht und ökonomisch einsetzen lernen,
+- – Werkstoffe, Werkzeuge und Verfahren richtig benennen können,
+- – Probleme bei der Gestaltung von Werkstücken hinsichtlich Entwurfs-, Planungs- und Arbeitsprozessen erkennen und lösen können,
+- – erkennen, daß bei der Gestaltung von Werkstücken (Produkten) Funktion, Material (Werkstoffe) und Form in Einklang zu bringen sind.
 Lerninhalte (1. und 2. Klasse):
 **Werken:**
 Körperhaftes und räumliches Gestalten:
@@ -2749,9 +2820,9 @@ Werkbetrachtung
 Lernziele (1. bis 5. Klasse):
 **Werken/Textiles Gestalten:**
 Die Schüler sollen:
-- - bei der Beurteilung von Werkstücken sachgemäße Kriterien anlegen lernen,
-- - Einsichten gewinnen in das Zusammenwirken von Funktion, Material und Verfahren anhand von Werken aus verschiedenen Kulturkreisen, Vergangenheit und Gegenwart und auch der Volkskunst,
-- - bei Bewertung von Produkten aus Gegenwart und Vergangenheit zu verfeinertem Qualitätsempfinden und fundierten Werthaltungen geführt werden.
+- – bei der Beurteilung von Werkstücken sachgemäße Kriterien anlegen lernen,
+- – Einsichten gewinnen in das Zusammenwirken von Funktion, Material und Verfahren anhand von Werken aus verschiedenen Kulturkreisen, Vergangenheit und Gegenwart und auch der Volkskunst,
+- – bei Bewertung von Produkten aus Gegenwart und Vergangenheit zu verfeinertem Qualitätsempfinden und fundierten Werthaltungen geführt werden.
 Lerninhalte (1. und 2. Klasse):
 **Werken:**
 Spielzeug
@@ -2775,18 +2846,18 @@ Bekleidungsgeschichte, erläutert an wenigen exemplarischen Beispielen.
 Mode und Modetrends.
 Kritisches Konsumverhalten.
 Lerninhalte (5. Klasse):
-Exemplarische Auseinandersetzung mit Werken aus den Bereichen „Körperhaftes und räumliches Gestalten”, „Produktgestaltung”, „Textiles Gestalten” unter Berücksichtigung der europäischen Kunst, einschließlich Volkskunst und Brauchtum, allenfalls auch außereuropäischer Kulturkreise.
+Exemplarische Auseinandersetzung mit Werken aus den Bereichen „Körperhaftes und räumliches Gestalten“, „Produktgestaltung“, „Textiles Gestalten“ unter Berücksichtigung der europäischen Kunst, einschließlich Volkskunst und Brauchtum, allenfalls auch außereuropäischer Kulturkreise.
 Zusammenhang von Material, Form, Funktion und Ausdruck. Stilprobleme.
 Didaktik
 Lernziele (1. bis 5. Klasse).
 Die Schüler sollen:
-- - Planung, Gestaltung und Methodik des Unterrichtsgeschehens bewußt erleben und im Hinblick auf spätere fachbezogene Aktivitäten in Hort, Heim und außerschulischer Jugendarbeit reflektieren lernen,
-- - das im Unterricht erworbene Bildungsgut nicht nur für sich selbst, sondern unter Beachtung fächerübergreifender Aspekte in Kinder- und Jugendarbeit sinnvoll nutzen und gezielt einsetzen sowie in selbständiger, eigenverantwortlicher, pädagogischer Arbeit die entsprechende Auswahl für die Tätigkeit in Hort, Heim und außerschulischer Jugendarbeit treffen lernen,
-- - Kenntnisse und Fertigkeiten erwerben, die sie im Hinblick auf die Arbeit in Hort und Heim befähigen, den entsprechenden Lehrplaninhalten der Schule der 6- bis 14-jährigen gerecht zu werden,
-- - durch Einblicke in die Entwicklungsstufen und Gestaltungsweisen von Kindern und Jugendlichen, gestalterische Tätigkeiten anregen und entsprechende Materialien, Verfahrensweisen, Medien ua. auswählen können,
-- - erkennen, daß Werken und Textiles Gestalten einen sinnvollen Beitrag zur Freizeitgestaltung leisten kann und für die Integration von Kindern und Jugendlichen mit unterschiedlichen Verhaltensweisen, Begabungen und Behinderungen von wesentlicher Bedeutung ist,
-- - befähigt werden, für die Arbeit in Hort und Heim unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeiten und Materialien) zu erstellen,
-- - die in „Werkbetrachtung” erworbenen Kenntnisse sinnvoll nutzen und einsetzen lernen, um für die Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
+- – Planung, Gestaltung und Methodik des Unterrichtsgeschehens bewußt erleben und im Hinblick auf spätere fachbezogene Aktivitäten in Hort, Heim und außerschulischer Jugendarbeit reflektieren lernen,
+- – das im Unterricht erworbene Bildungsgut nicht nur für sich selbst, sondern unter Beachtung fächerübergreifender Aspekte in Kinder- und Jugendarbeit sinnvoll nutzen und gezielt einsetzen sowie in selbständiger, eigenverantwortlicher, pädagogischer Arbeit die entsprechende Auswahl für die Tätigkeit in Hort, Heim und außerschulischer Jugendarbeit treffen lernen,
+- – Kenntnisse und Fertigkeiten erwerben, die sie im Hinblick auf die Arbeit in Hort und Heim befähigen, den entsprechenden Lehrplaninhalten der Schule der 6- bis 14-jährigen gerecht zu werden,
+- – durch Einblicke in die Entwicklungsstufen und Gestaltungsweisen von Kindern und Jugendlichen, gestalterische Tätigkeiten anregen und entsprechende Materialien, Verfahrensweisen, Medien ua. auswählen können,
+- – erkennen, daß Werken und Textiles Gestalten einen sinnvollen Beitrag zur Freizeitgestaltung leisten kann und für die Integration von Kindern und Jugendlichen mit unterschiedlichen Verhaltensweisen, Begabungen und Behinderungen von wesentlicher Bedeutung ist,
+- – befähigt werden, für die Arbeit in Hort und Heim unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeiten und Materialien) zu erstellen,
+- – die in „Werkbetrachtung“ erworbenen Kenntnisse sinnvoll nutzen und einsetzen lernen, um für die Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
 Lerninhalte (1. und 2. Klasse):
 **Werken/Textiles Gestalten:**
 Organisation von Arbeitsschritten,
@@ -2810,7 +2881,7 @@ Beim Werken und beim Textilen Gestalten stehen sowohl bei der praktischen Tätig
 Zur Durchführung des Unterrichtes sind mehrstündige Unterrichtseinheiten eine unerläßliche Voraussetzung.
 Die im Lehrplan angeführte Reihenfolge der Bereiche ist nicht bindend, eine ausreichende Berücksichtigung jedes einzelnen Bereiches ist jedoch zu gewährleisten. Um einen angemessenen Unterrichtsertrag in den Bereichen sicherzustellen, sind diese in der Jahresplanung der Schulstufen schwerpunktmäßig anzuordnen und aufbauend zu behandeln.
 Querverbindungen zwischen den Bereichen, aber auch zu anderen Unterrichtsgegenständen (wie Bildnerische Erziehung, Didaktik, Pädagogik, Hort- und Heimpraxis) werden empfohlen und sollen wahrgenommen werden. Themen, die sich aus aktuellen Anlässen (insbesondere in Übungs- und Besuchspraxisstätten) anbieten, sind wegen ihres hohen Motivationscharakters und ihrer Berufsbezogenheit nach Möglichkeit in den Unterricht einzubeziehen.
-Zur Sicherung des Unterrichtsertrages werden gemeinsam erarbeitete Zusammenfassungen und kurze, eigene Notizen der Schüler empfohlen. Als Arbeitsmappe für den künftigen Beruf soll eine Zusammenstellung von Proben der verschiedenen Techniken, von Arbeitsanweisungen, fachspezifischen, pädagogisch-didaktischen Hinweisen, Ausschnitten aus Zeitungen und Zeitschriften, Kunstkarten, Fotographien ua. angelegt werden. Hinweise auf die Umsetzung der gelernten Techniken und Arbeitsweisen in die Gegebenheiten von Hort, Heim und außerschulischer Jugendarbeit, sollen - eventuell in Beispielsreihen - gegeben werden.
+Zur Sicherung des Unterrichtsertrages werden gemeinsam erarbeitete Zusammenfassungen und kurze, eigene Notizen der Schüler empfohlen. Als Arbeitsmappe für den künftigen Beruf soll eine Zusammenstellung von Proben der verschiedenen Techniken, von Arbeitsanweisungen, fachspezifischen, pädagogisch-didaktischen Hinweisen, Ausschnitten aus Zeitungen und Zeitschriften, Kunstkarten, Fotographien ua. angelegt werden. Hinweise auf die Umsetzung der gelernten Techniken und Arbeitsweisen in die Gegebenheiten von Hort, Heim und außerschulischer Jugendarbeit, sollen – eventuell in Beispielsreihen – gegeben werden.
 Schwerpunktsetzungen von Bereichen in den einzelnen Klassen, dies schließt ihre Behandlung in anderen Klassen nicht aus.
 **Werken/Textiles Gestalten:**
 Praktische Arbeit:
@@ -2824,57 +2895,57 @@ Didaktik:
 Die Erweiterung des Berufsfeldes im Hinblick auf außerschulische Jugendarbeit soll den Schülern durch entsprechende Planung der Unterrichtsarbeit ab der 1. Klasse gesichert werden.
 Die didaktische Gestaltung der Unterrichtsarbeit soll den Schülern transparent gemacht werden, sodaß die Möglichkeit des Transfers im Hinblick auf die Arbeit mit Kindern und Jugendlichen gegeben ist. Besondere Hinweise scheinen beim Einsatz und der Handhabung von Geräten, Werkzeugen und Materialien sowie bei der Organisation von Arbeitsschritten angebracht.
 Bei der Wahl der Methode, der Materialien und Werkzeuge sowie der Auswahl des Schwierigkeitsgrades ua. ist auf Altersgemäßheit zu achten.
-LEIBESERZIEHUNG
+**LEIBESERZIEHUNG**
 Der Unterrichtsgegenstand Leibeserziehung an den Bildungsanstalten für Sozialpädagogik hat
-- - einerseits die Fähigkeit der Schüler zum Bewegen, Spielen, Leisten und zu gesunder Lebensführung durch entsprechende Zielsetzungen weiterzuentwickeln und festzulegen,
-- - andererseits ist im didaktisch-methodischen Bereich die berufsspezifische Ausbildung für die sportliche Freizeitgestaltung in Horten, Heimen und Tagesheimstätten für Kinder und Jugendliche sowie in der außerschulischen Jugendarbeit zu berücksichtigen.
-Für den ersten Bereich ist der „Lehrplan für Leibesübungen an Polytechnischen Lehrgängen, allgemeinbildenden höheren Schulen, berufsbildenden mittleren und höheren Schulen sowie höheren land- und forstwirtschaftlichen Lehranstalten” (BGBl. Nr. 37/1989 in der jeweils geltenden Fassung) vollinhaltlich heranzuziehen.
+- – einerseits die Fähigkeit der Schüler zum Bewegen, Spielen, Leisten und zu gesunder Lebensführung durch entsprechende Zielsetzungen weiterzuentwickeln und festzulegen,
+- – andererseits ist im didaktisch-methodischen Bereich die berufsspezifische Ausbildung für die sportliche Freizeitgestaltung in Horten, Heimen und Tagesheimstätten für Kinder und Jugendliche sowie in der außerschulischen Jugendarbeit zu berücksichtigen.
+Für den ersten Bereich ist der „Lehrplan für Leibesübungen an Polytechnischen Lehrgängen, allgemeinbildenden höheren Schulen, berufsbildenden mittleren und höheren Schulen sowie höheren land- und forstwirtschaftlichen Lehranstalten“ (BGBl. Nr. 37/1989 in der jeweils geltenden Fassung) vollinhaltlich heranzuziehen.
 Die didaktisch-methodische Ausbildung, umfaßt eine Ergänzung und Erweiterung des schon genannten Lehrplanes für Leibesübungen. Sie ist in allen Klassen in engem Zusammenhang mit der praktischen Ausbildung zu vermitteln.
 Didaktisch-methodische Ausbildung
 Die didaktisch-methodische Ausbildung ist in allen Klassen anknüpfend an Gelegenheiten, die sich in der praktischen Ausbildung ergeben, in verstärktem Ausmaß in der 3. bis 5. Klasse zu berücksichtigen. Im folgenden sind auch die für die berufsspezifische Ausbildung wichtigen Zielsetzungen der allgemeinen und speziellen Methodik der Leibesübungen, der Bewegungslehre, Sortpsychologie (Anm: richtig: Sportpsychologie), Sportsoziologie und Sportbiologie exemplarisch enthalten. Einzelne Bereiche der didaktischmethodischen Ausbildung sind ab der 4. Klasse nach Möglichkeit im Rahmen der Hort- und Heimpraxis zu erarbeiten.
 1. Begriffserklärungen:
-- - Einführung in Fachsprache und Fachliteratur; Gerätekunde
-- - Kenntnis der Funktion und der Inhalte einer Systematik der Leibesübungen.
-- - Kenntnis der Bildungs- und Lehraufgaben der Unterrichtsgegenstandes Leibesübungen.
-- - Wissen um Verknüpfung von Sport, Politik und Wirtschaft, zB anhand von internationalen Sportereignissen oder einzelnen Sportarten.
+- – Einführung in Fachsprache und Fachliteratur; Gerätekunde
+- – Kenntnis der Funktion und der Inhalte einer Systematik der Leibesübungen.
+- – Kenntnis der Bildungs- und Lehraufgaben der Unterrichtsgegenstandes Leibesübungen.
+- – Wissen um Verknüpfung von Sport, Politik und Wirtschaft, zB anhand von internationalen Sportereignissen oder einzelnen Sportarten.
 2. Der Übungsbedarf und die Belastungsfähigkeit der Kinder und Jugendlichen in den verschiedenen Entwicklungsstufen:
-- - Wissen um den Übungsbedarf und die Belastungsfähigkeit der Kinder und Jugendlichen jeden Alters und Geschlechts.
-- - Sammlung von altersspezifischen Übungs- und Spielgut.
+- – Wissen um den Übungsbedarf und die Belastungsfähigkeit der Kinder und Jugendlichen jeden Alters und Geschlechts.
+- – Sammlung von altersspezifischen Übungs- und Spielgut.
 3. Die Bedeutung des Sports für behinderte Kinder und Jugendliche:
-- - Wissen um den Übungsbedarf und die Belastungsfähigkeit von Behinderten, zB bei einfachen Spielen, Schwimmen, rhythmische Bewegungsschulung usw.
+- – Wissen um den Übungsbedarf und die Belastungsfähigkeit von Behinderten, zB bei einfachen Spielen, Schwimmen, rhythmische Bewegungsschulung usw.
 4. Grundelemente des motorischen Lehr- und Lernprozesses:
-- - Kenntnis der Lehr- und Lernstufen mit Erarbeitung von praktischen Beispielen aus verschiedenen Sportarten.
+- – Kenntnis der Lehr- und Lernstufen mit Erarbeitung von praktischen Beispielen aus verschiedenen Sportarten.
 5. Methodische Reihen und ihre Anwendungsmöglichkeiten:
-- - Kenntnis der Struktur von methodischen Reihen.
-- - Sammlung und Anwendung von methodischen Übungs- und Spielreihen.
+- – Kenntnis der Struktur von methodischen Reihen.
+- – Sammlung und Anwendung von methodischen Übungs- und Spielreihen.
 6. Mittel der Planung und Organisation von Übungseinheiten mit besonderer Berücksichtigung eines zweckmäßigen Ordnungsrahmens:
-- - Vorbereitung von Übungseinheiten und deren aufbauende Planung auf längere Sicht.
-- - Kenntnis der verschiedenen Organisationsformen.
+- – Vorbereitung von Übungseinheiten und deren aufbauende Planung auf längere Sicht.
+- – Kenntnis der verschiedenen Organisationsformen.
 7. Intensivierungsmöglichkeiten von Übungen:
-- - Kenntnis von verschiedenen Intensivierungsmaßnahmen, wie Zusatzaufgabe, Stationsbetrieb, Gerätebahn, Circuit-Training ua.
-- - Kenntnis von Trainingsmethoden zur Verbesserung der motorischen Grundlagen.
+- – Kenntnis von verschiedenen Intensivierungsmaßnahmen, wie Zusatzaufgabe, Stationsbetrieb, Gerätebahn, Circuit-Training ua.
+- – Kenntnis von Trainingsmethoden zur Verbesserung der motorischen Grundlagen.
 8. Gesundheitserziehung:
-- - Körperliche Leistungsfähigkeit und Gesundheit.
-- - Haltungsschwächen - Haltungsschäden - Ausgleichsfunktion der Leibesübungen.
-- - Umweltbedingungen und Hygiene.
-- - Ernährung und Gesundheit.
-- - Alkohol-, Nikotin-, Drogenmißbrauch.
-- - Leibesübungen und geistige Gesundheit.
+- – Körperliche Leistungsfähigkeit und Gesundheit.
+- – Haltungsschwächen – Haltungsschäden – Ausgleichsfunktion der Leibesübungen.
+- – Umweltbedingungen und Hygiene.
+- – Ernährung und Gesundheit.
+- – Alkohol-, Nikotin-, Drogenmißbrauch.
+- – Leibesübungen und geistige Gesundheit.
 9. Sicherheitsmaßnahmen:
-- - Wissen um die Unfall- und Verletzungsgefahr.
-- - Kenntnis der wichtigsten Sicherheitsmaßnahmen. Beherrschung von Sicherungs- und Hilfegriffen, Geräteüberprüfung, Verwendung von Matten, Ordnungsrahmen ua.
-- - Kenntnis der Baderegeln, Pistenregeln, Sicherheitsbestimmungen bei Wandertagen und Skikursen, Schulsportwochen usw.
-- - Beachtung der Sicherheitsmaßnahmen unter erschwerten Rahmenbedingungen.
-- - Verhaltensweisen bei Unfällen.
+- – Wissen um die Unfall- und Verletzungsgefahr.
+- – Kenntnis der wichtigsten Sicherheitsmaßnahmen. Beherrschung von Sicherungs- und Hilfegriffen, Geräteüberprüfung, Verwendung von Matten, Ordnungsrahmen ua.
+- – Kenntnis der Baderegeln, Pistenregeln, Sicherheitsbestimmungen bei Wandertagen und Skikursen, Schulsportwochen usw.
+- – Beachtung der Sicherheitsmaßnahmen unter erschwerten Rahmenbedingungen.
+- – Verhaltensweisen bei Unfällen.
 10. Bedeutung von Wettkampf und Wettspielen:
-- - Kenntnis der wichtigsten Spiel- und Wettkampfregeln, Schiedsrichter-, Kampfrichter- und Spielleitertätigkeit.
-- - Kenntnis der wichtigsten Organisationsformen: zB Planung und Durchführung eines Sportfestes, Anwendung der verschiedenen Austragungsarten von Wettspielen usw.
+- – Kenntnis der wichtigsten Spiel- und Wettkampfregeln, Schiedsrichter-, Kampfrichter- und Spielleitertätigkeit.
+- – Kenntnis der wichtigsten Organisationsformen: zB Planung und Durchführung eines Sportfestes, Anwendung der verschiedenen Austragungsarten von Wettspielen usw.
 11. Organisationsformen des österreichischen Sports:
-- - Kenntnis der Struktur und Funktionsweisen des Sports: Verbandstruktur, Vereinssport, Schulsport, Fitness-Sport usw.
+- – Kenntnis der Struktur und Funktionsweisen des Sports: Verbandstruktur, Vereinssport, Schulsport, Fitness-Sport usw.
 12. Sportbiologische Grundkenntnisse:
-- - Kenntnisse über die Auswirkungen des sportlichen Trainings auf das Herz-Kreislauf-System.
-- - Erleben und Erkennen der Leistungsfähigkeit des eigenen Herz-Kreislauf-Systems bei verschiedenen Belastungsformen.
-- - Kenntnisse über die Arbeitsweise und Trainierbarkeit der Muskulatur.
+- – Kenntnisse über die Auswirkungen des sportlichen Trainings auf das Herz-Kreislauf-System.
+- – Erleben und Erkennen der Leistungsfähigkeit des eigenen Herz-Kreislauf-Systems bei verschiedenen Belastungsformen.
+- – Kenntnisse über die Arbeitsweise und Trainierbarkeit der Muskulatur.
 **Didaktische Grundsätze:**
 Die Erweiterung und Verbesserung des motorischen Eigenkönnens der Schüler ist anzustreben; die Inhalte der didaktisch-methodischen Ausbildung sind eng an das praktische Handeln anzuknüpfen und vorrangig von diesem ausgehend zu vermitteln.
 Die angesprochenen Lernziele sollen alle als Prinzipien den Verlauf des Unterrichts und die damit verbundene Reflexion über das Unterrichtsgeschehen schon ab der 1. Klasse mitbestimmen.
@@ -2884,36 +2955,36 @@ Wenn möglich sollen im Rahmen der schulorganisatorischen Gegebenheiten (Schulve
 Das Erreichen eines für die beruflichen Erfordernisse ausreichenden Schwimmkönnens (Erarbeiten der für den Helferschein geltenden Leistungen) ist von wesentlicher Bedeutung.
 Die Schüler sind von Anfang an zur Mitgestaltung der Übungsstunden (zB Üben, Trainieren, Versuchen, Experimentieren) anzuregen.
 Durch Arbeitsaufträge (zB schriftliche Vorbereitungen zur Durchführung von Bewegungsangeboten, Übungsheinheiten (Anm.: richtig: Übungseinheiten) sind Selbständigkeit und Eigenverantwortung bei der Planung und Organisation der Sporterziehung von Kindern und Jugendlichen zu fördern.
-B. VERBINDLICHE ÜBUNGEN
-ERGÄNZENDE BERUFSKUNDLICHE UNTERRICHTSVERANSTALTUNGEN
+**B. VERBINDLICHE ÜBUNGEN**
+**ERGÄNZENDE BERUFSKUNDLICHE UNTERRICHTSVERANSTALTUNGEN**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht in den ergänzenden berufskundlichen Unterrichtsveranstaltungen soll zur Erreichung der folgenden Bildungsziele, die sowohl fachspezifische als auch fächerübergreifende Aspekte enthalten, beitragen:
 Die Schüler sollen
-- - ergänzende Fähigkeiten und Fertigkeiten, die zur Bewältigung verschiedener spezieller Aufgaben im Rahmen einer verantwortungsbewußten Erziehertätigkeit erforderlich sind, erwerben und einüben.
+- – ergänzende Fähigkeiten und Fertigkeiten, die zur Bewältigung verschiedener spezieller Aufgaben im Rahmen einer verantwortungsbewußten Erziehertätigkeit erforderlich sind, erwerben und einüben.
 Sie sollen insbesondere
-- - befähigt werden, Sofortmaßnahmen, zur Sicherheit und in der Ersten Hilfe zu setzen, als Multiplikatoren, Aufgaben der Verkehrserziehung wahrzunehmen sowie durch Erwerb von Grundlagen in den neuen Technologien diese im künftigen Wirkungsbereich zu nützen; dabei sollen die Schüler - ausgehend vom gegenwärtigen Stand der Informatik, insbesondere deren Denk- und Arbeitsweisen, Möglichkeiten ihrer Anwendung und Perspektiven ihrer möglichen Weiterentwicklung kennenlernen;
-- - grundlegende Erfahrungen mit hauswirtschaftlichen Arbeiten im Hinblick auf Erfordernisse im künftigen Beruf erlangen sowie Lernhilfe in der Grundschule insbesondere in Deutsch, Lesen, Schreiben und Mathematik einüben;
-- - in den letzten Klassen Sensibilität für Gruppenprozesse erwerben,
-- - Einblick in aktuelle einschlägige Arbeits- und Forschungsprojekte gewinnen;
-- - Kenntnisse und Fertigkeiten zur Bewältigung der einfachen Arbeiten des Rechnungswesens, sowie Kenntnis der Rechtsgrundlagen des Rechnungswesens und der Folgen von Mängeln erwerben; Vertrautheit mit der einfachen Buchhaltung insbesondere Budgetplanung, Kontoführung, Rechnungsführung, Material- und Inventarverwaltung und Einblick in Personalverrechnung gewinnen.
+- – befähigt werden, Sofortmaßnahmen, zur Sicherheit und in der Ersten Hilfe zu setzen, als Multiplikatoren, Aufgaben der Verkehrserziehung wahrzunehmen sowie durch Erwerb von Grundlagen in den neuen Technologien diese im künftigen Wirkungsbereich zu nützen; dabei sollen die Schüler – ausgehend vom gegenwärtigen Stand der Informatik, insbesondere deren Denk- und Arbeitsweisen, Möglichkeiten ihrer Anwendung und Perspektiven ihrer möglichen Weiterentwicklung kennenlernen;
+- – grundlegende Erfahrungen mit hauswirtschaftlichen Arbeiten im Hinblick auf Erfordernisse im künftigen Beruf erlangen sowie Lernhilfe in der Grundschule insbesondere in Deutsch, Lesen, Schreiben und Mathematik einüben;
+- – in den letzten Klassen Sensibilität für Gruppenprozesse erwerben,
+- – Einblick in aktuelle einschlägige Arbeits- und Forschungsprojekte gewinnen;
+- – Kenntnisse und Fertigkeiten zur Bewältigung der einfachen Arbeiten des Rechnungswesens, sowie Kenntnis der Rechtsgrundlagen des Rechnungswesens und der Folgen von Mängeln erwerben; Vertrautheit mit der einfachen Buchhaltung insbesondere Budgetplanung, Kontoführung, Rechnungsführung, Material- und Inventarverwaltung und Einblick in Personalverrechnung gewinnen.
 **Lehrstoff:**
 1. Klasse:
 Verkehrserziehung:
 Einführung in die Ziele und Aufgaben der Verkehrserziehung bei Kindern und Jugendlichen.
 Dazu gehört zB
-- - Festigung von verkehrsgerechtem Verhalten und Aufbau einer kritischen verantwortungsbewußten Einstellung zum Straßenverkehr;
-- - Übungen zur Verbesserung der eigenen Leistung und der Erfassung, Analyse und Bewertung von Verkehrssituationen aus eigener und fremder Sicht;
-- - Festigung eigenverantwortlichen Handelns und partnerschaftlichen defensiven Verhaltens.
+- – Festigung von verkehrsgerechtem Verhalten und Aufbau einer kritischen verantwortungsbewußten Einstellung zum Straßenverkehr;
+- – Übungen zur Verbesserung der eigenen Leistung und der Erfassung, Analyse und Bewertung von Verkehrssituationen aus eigener und fremder Sicht;
+- – Festigung eigenverantwortlichen Handelns und partnerschaftlichen defensiven Verhaltens.
 Sicherung der für die Arbeit mit Kindern und Jugendlichen notwendigen fachlichen Voraussetzungen. Diese sind
-- - Kenntnis der sozialpsychologischen Grundlagen und der adäquaten Lehrpläne zur schulischen Verkehrserziehung;
-- - Möglichkeiten für eine ergänzende Verkehrserziehung in Horten und Heimen, aufbauend auf die schulische Verkehrserziehung;
-- - Bedeutung der Übungen in der Verkehrsrealität und Möglichkeiten der Umsetzung;
-- - Kenntnis der für die jeweilige Altersstufe wichtigen Verkehrsregeln und -zeichen sowie der Zusammenhänge zwischen Straßenbeschaffenheit, Verkehrs- und Witterungseinflüsse, Fahrzeugart und Verkehrsteilnehmer.
+- – Kenntnis der sozialpsychologischen Grundlagen und der adäquaten Lehrpläne zur schulischen Verkehrserziehung;
+- – Möglichkeiten für eine ergänzende Verkehrserziehung in Horten und Heimen, aufbauend auf die schulische Verkehrserziehung;
+- – Bedeutung der Übungen in der Verkehrsrealität und Möglichkeiten der Umsetzung;
+- – Kenntnis der für die jeweilige Altersstufe wichtigen Verkehrsregeln und -zeichen sowie der Zusammenhänge zwischen Straßenbeschaffenheit, Verkehrs- und Witterungseinflüsse, Fahrzeugart und Verkehrsteilnehmer.
 Planung der Verkehrserziehung im Hort und Heim. Dabei ist zu berücksichtigen
-- - die Anwendung didaktischer Modelle in Ergänzung der jeweiligen schulischen Verkehrserziehung;
-- - der Einsatz geeigneter Methoden;
-- - die Entwicklung konkreter Beispiele kurz-, mittel- und langfristiger Planung;
-- - die Zusammenarbeit mit Eltern und Exekutive.
+- – die Anwendung didaktischer Modelle in Ergänzung der jeweiligen schulischen Verkehrserziehung;
+- – der Einsatz geeigneter Methoden;
+- – die Entwicklung konkreter Beispiele kurz-, mittel- und langfristiger Planung;
+- – die Zusammenarbeit mit Eltern und Exekutive.
 Beachtung von Sicherheitsmaßnahmen im Erzieherdienst.
 Sofortmaßnahmen zur Ersten Hilfe (insbesondere Behandlung von Wunden, Stillen von Blutung, Anlegen von Verbänden. Richtige Maßnahmen bei plötzlichen Erkrankungen und Unfällen verschiedenster Art). Gesamtkörperpflege bei Kindern und Jugendlichen.
 Informatik:
@@ -2937,12 +3008,12 @@ Pflege der gebräuchlichen Zimmer- und Gartenpflanzen;
 Grundbegriffe des Blumenarrangierens.
 Lernhilfe für die Grundschule:
 Didaktische Hinweise zur gezielten Lernhilfe für Grundschulkinder auf der Basis des einschlägigen Lehrplans. Dabei geht es darum,
-- - den richtigen Sprachgebrauch im mündlichen und schriftlichen Bereich zu üben und zu festigen;
-- - beim Verfassen von Texten zur Selbständigkeit im Schreiben zu motivieren;
-- - das Rechtschreibkönnen kontinuierlich zu erweitern;
-- - durch erhöhte Lesefertigkeit vielfältige Begegnung und Auseinandersetzung mit Texten zu ermöglichen;
-- - Sachverhalte der Umwelt mit Hilfe von Zahlen, Größen und Operationen zu durchdringen sowie räumliche Vorstellungen aufzubauen (Gewinnen von Zahlbegriffen, handlungsorientiertes Darstellen, Durchgliederung und operatives Durchforschen des jeweiligen Zahlenraumes);
-- - grundlegende mathematische Techniken sowie praktische mathematische Fertigkeiten zu erwerben.
+- – den richtigen Sprachgebrauch im mündlichen und schriftlichen Bereich zu üben und zu festigen;
+- – beim Verfassen von Texten zur Selbständigkeit im Schreiben zu motivieren;
+- – das Rechtschreibkönnen kontinuierlich zu erweitern;
+- – durch erhöhte Lesefertigkeit vielfältige Begegnung und Auseinandersetzung mit Texten zu ermöglichen;
+- – Sachverhalte der Umwelt mit Hilfe von Zahlen, Größen und Operationen zu durchdringen sowie räumliche Vorstellungen aufzubauen (Gewinnen von Zahlbegriffen, handlungsorientiertes Darstellen, Durchgliederung und operatives Durchforschen des jeweiligen Zahlenraumes);
+- – grundlegende mathematische Techniken sowie praktische mathematische Fertigkeiten zu erwerben.
 4. Klasse:
 Kommunikationstechniken und Gruppendynamik:
 Gruppendynamische Spiele und Übungen. Reflexion des eigenen Gesprächsverhaltens; Einübung personzentrierter Gesprächsführung insbesondere mit Erwachsenen.
@@ -2951,14 +3022,14 @@ Aufbau, Ziele und Bedeutung der Erwachsenenbildung unter Darstellung einzelner s
 Aktuelle Arbeits- und Forschungsgebiete, abgestimmt auf die besonderen Bedürfnisse von Kindern und Jugendlichen auf sozialpädagogische Belange.
 5. Klasse:
 Buchhaltung:
-Begriff, Gliederung und Teilgebiete des Rechnungswesens; Interessenten am Rechnungswesen; gesetzliche Bestimmungen, Systeme der Buchführung, Abrechnungssysteme in Horten und Heimen sowie Wohngemeinschaften; Belege, Belegbearbeitung, Ausstellung von Rechnungen, Buchführungspflicht - Aufzeichnungspflicht; Kassabuch und Bankbuch (Brutto-Verbuchung); die Umsatzsteuer, Kassabuch-Nettoverbuchung; allenfalls Verwendung von Buchhaltungs-Software.
+Begriff, Gliederung und Teilgebiete des Rechnungswesens; Interessenten am Rechnungswesen; gesetzliche Bestimmungen, Systeme der Buchführung, Abrechnungssysteme in Horten und Heimen sowie Wohngemeinschaften; Belege, Belegbearbeitung, Ausstellung von Rechnungen, Buchführungspflicht – Aufzeichnungspflicht; Kassabuch und Bankbuch (Brutto-Verbuchung); die Umsatzsteuer, Kassabuch-Nettoverbuchung; allenfalls Verwendung von Buchhaltungs-Software.
 **Didaktische Grundsätze:**
 Der Unterricht der verbindlichen Übungen ist von Fachkräften, allenfalls außerschulischen Experten der betreffenden Sachgebiete, zu halten. Der Unterrichtsertrag ist durch entsprechende Maßnahmen zu sichern.
 Die methodische Gestaltung des Unterrichts soll vorrangig die Selbständigkeit der Schüler gewährleisten, um den Aufbau von Fähigkeiten und Fertigkeiten in einzelnen berufsbezogenen Sachbereich zu sichern.
 Weiters soll durch das Prinzip der Selbsterfahrung das Verantwortungsbewußtsein der Schüler gefördert werden. Dadurch soll der Transfer für die praktische Arbeit in Horten, Heimen sowie der außerschulischen Jugendarbeit sichergestellt werden.
 Die Blockung der Unterrichtsstunden ist aus didaktischen Gründen zum Teil erforderlich. Für den Bereich der Verkehrserziehung sind acht bis zehn Stunden vorzusehen.
-C. FREIGEGENSTÄNDE
-STENOTYPIE
+**C. FREIGEGENSTÄNDE**
+**STENOTYPIE**
 **Bildungs- und Lehraufgabe:**
 Ziel des Unterrichtes ist die Fähigkeit, ein Diktat mit einer Geschwindigkeit von mindestens 60 Silben in der Minute nach dem System der Deutschen Einheitskurzschrift (Wiener Urkunde), Verordnung des Bundesministers für Unterricht, BGBl. Nr. 171/1969, aufzunehmen, sicher zu lesen und wortgetreu in Langschrift wiederzugeben; Erziehung zur Wendigkeit im Erfassen des gesprochenen Wortes und zur Genauigkeit.
 Ein weiteres Ziel ist die Beherrschung der Schreibmaschine im Zehn-Finger-Blindschreiben sowie aller Einrichtungen der Schreibmaschine zur rationellen Anfertigung sauberer Schriftstücke mit und ohne Aufstellung; der Gewandtheit im möglichst fehlerfreien und sauberen Abschreiben und im Schreiben nach Diktat und Band allenfalls bis zu einer Geschwindigkeit von 80 Anschlägen in der Minute.
@@ -2968,7 +3039,7 @@ Kurzschrift:
 Die Verkehrskurzschrift, bei entsprechenden Vorkenntnissen allenfalls Einführung in die Eilschrift.
 Maschinschreiben:
 Richtige Körper- und Handhaltung.
-Bearbeiten des Griffeldes im Zehn-Finger-Blindschreiben (Grundstellung asdfjklö); möglichst fehlerfreies und sauberes Abschreiben und Schreiben nach Diktat bzw. Band - allenfalls bis zu einer Geschwindigkeit von 80 Anschlägen in der Minute. Richtige Anwendung der Hervorhebungsarten (Unterstreichen, Sperrschrift, Mittestellen, Großschreiben) sowie der Zahlen und Zeichen. Erarbeiten praktischer Beispiele (Briefe, Tabellen ua.), Kenntnis einiger Vervielfältigungsverfahren.
+Bearbeiten des Griffeldes im Zehn-Finger-Blindschreiben (Grundstellung asdfjklö); möglichst fehlerfreies und sauberes Abschreiben und Schreiben nach Diktat bzw. Band – allenfalls bis zu einer Geschwindigkeit von 80 Anschlägen in der Minute. Richtige Anwendung der Hervorhebungsarten (Unterstreichen, Sperrschrift, Mittestellen, Großschreiben) sowie der Zahlen und Zeichen. Erarbeiten praktischer Beispiele (Briefe, Tabellen ua.), Kenntnis einiger Vervielfältigungsverfahren.
 Bedienung aller Einrichtungen der Schreibmaschine, die zur Anfertigung obiger Arbeiten nötig sind. Richtige Pflege der Schreibmaschine. Allenfalls Kennenlernen einfacher Textverarbeitung.
 **Didaktische Grundsätze:**
 1. Auf graphische und systematische Korrektheit im Schreiben und
@@ -2977,14 +3048,14 @@ Das Ausmaß der Kürzungslehre sowie die Schreibfertigkeit sind dem Aufnahmeverm
 Die Ansage- und Abschreibübungen sind der Umwelt der Schüler und den Stoffgebieten anderer Unterrichtsgegenstände zu entnehmen, sodaß die kurzschriftliche Praxis für die einzelnen möglichst umfassend wird.
 2. Im Maschinschreibunterricht ist das Hauptaugenmerk auf die Brauchbarkeit aller angefertigten Schriftstücke zu lenken. Darüberhinaus sollen die Schüler mit verschiedenen in der zukünftigen Berufspraxis vorkommenden geläufigen Aufgaben vertraut gemacht werden.
 Die maschinschriftlichen Reinschriften sind auf losen Blättern durchzuführen und in Mappen zu ordnen.
-INSTRUMENTENBAU
+**INSTRUMENTENBAU**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht in Instrumentenbau soll sowohl unter fachspezifischen, als auch fächerübergreifenden Aspekten zu musikalischer Erlebnisfähigkeit führen sowie Kenntnisse und Fertigkeiten vermitteln. Auf Grund dessen sollen die angehenden Erzieher befähigt werden, den beruflichen Anforderungen zu entsprechen. Innerhalb dieser Bildungsaufgaben sind folgende Lernziele zu berücksichtigen:
-- - Bau einfacher Musikinstrumente,
-- - Erwerb instrumentaltechnischer Fertigkeiten,
-- - kreativer und improvisatorischer Einsatz der Instrumente,
-- - Erwerb der Fähigkeit, einfache Musikinstrumente mit Kindern und Jugendlichen - entsprechend der jeweiligen Entwicklungsstufe herzustellen,
-- - praxisbezogene Verwendung der Instrumente.
+- – Bau einfacher Musikinstrumente,
+- – Erwerb instrumentaltechnischer Fertigkeiten,
+- – kreativer und improvisatorischer Einsatz der Instrumente,
+- – Erwerb der Fähigkeit, einfache Musikinstrumente mit Kindern und Jugendlichen – entsprechend der jeweiligen Entwicklungsstufe herzustellen,
+- – praxisbezogene Verwendung der Instrumente.
 Durch das eigenständige Herstellen des Instrumentariums soll dem Schüler ein besonderer Zugang zu den Instrumenten und zum Musizieren eröffnet werden.
 Die Verbindung von herkömmlichem und selbstgefertigtem Instrumentarium soll dem Schüler erweiterte Klang- und Gestaltungsmöglichkeiten für die Berufspraxis eröffnen.
 **Lehrstoff:**
@@ -2996,7 +3067,7 @@ Praktische Anwendung durch Experimentieren und Improvisieren mit Geräuschen, Kl
 Beim Bau der Instrumente ist auf handwerkliche und klangliche Qualität sowie auf materialgerechte Verarbeitung größter Wert zu legen. Besondere Bedeutung kommt ständiger Gehörschulung zu. Beim Experimentieren und Improvisieren soll rhythmisches Empfinden geweckt und gefördert werden. Unter Einbezug der Fest- und Feiergestaltung ist gemeinsames Musizieren mit selbstgebauten Instrumenten zu fördern.
 Im Interesse eines praxisorientierten Unterrichts und im Hinblick auf die Anforderungen aus der Hort- und Heimpraxis ist ein koordiniertes Vorgehen insbesondere mit den Unterrichtsgegenständen Musikerziehung, Instrumentalunterricht, Didaktik, Hort- und Heimpraxis, Spielmusik und Chorgesang erforderlich. Besprechungen zur gemeinsamen Unterrichtsplanung sind wünschenswert.
 Alle genannten didaktischen Grundsätze sollen es den Schülern ermöglichen, die Instrumente sowohl berufsspezifisch, als auch zur persönlichen Bereicherung einzusetzen.
-RHYTHMISCH-MUSIKALISCHE ERZIEHUNG
+**RHYTHMISCH-MUSIKALISCHE ERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
 (siehe Pflichtgegenstand)
 **Lehrstoff:**
@@ -3008,10 +3079,10 @@ Rhythmisch-musikalische Erziehung als Hilfe zum angemessenen Umgang mit Aggressi
 Aufbau von Übungseinheiten und Übungsabfolgen. Vorbereitung praktischer Arbeit in kleinen Übungseinheiten mit Kindern und Jugendlichen verschiedener Altersstufen; Nachbesprechung und Analyse von Erfahrungen in der Praxis. Ausarbeiten von Themenkreisen. Möglichkeiten der Rhythmisch-musikalischen Erziehung im Tages- und Jahresablauf, in Horten und Heimen; insbesondere bei der Gestaltung von Festen, Feiern, Meditionen (Anm.: richtig: Meditationen) ua.
 **Didaktische Grundsätze:**
 (siehe Pflichtgegenstand)
-INSTRUMENTALUNTERRICHT
+**INSTRUMENTALUNTERRICHT**
 **Bildungs- und Lehraufgabe:**
 (siehe Pflichtgegenstand)
-Gitarre
+**Gitarre**
 **Lehrstoff:**
 5. Klasse:
 Technische Übungen im Hinblick auf die Solo- und Ensembleliteratur.
@@ -3022,7 +3093,7 @@ Begleitung von Liedern für Kinder und Jugendliche.
 Gestalten von Vor-, Zwischen- und Nachspielen.
 Transponieren von Melodie und Begleitung.
 Improvisation und kreatives Gestalten im Hinblick auf die musikalische Untermalung von Reimen, Geschichten und Bilderbüchern, auch in Verbindung mit dem Orff-Instrumentarium. Solistischer Einsatz des Instrumentes in Horten, Heimen und der außerschulischen Jugendarabeit (Anm.: richtig: Jugendarbeit).
-Blockflöte
+**Blockflöte**
 **Lehrstoff:**
 5. Klasse:
 Technische Übungen im Hinblick auf die Solo- und Esembleliteratur (Anm.: richtig: Ensembleliteratur). Stilgerechte Verzierungen. Sololiteratur aus verschiedenen Epochen und Stilbereichen.
@@ -3033,7 +3104,7 @@ Erfinden einer 2. Stimme.
 Transponieren.
 Gestalten von Vor-, Zwischen- und Nachspiel.
 Improvisation und kreatives Gestalten, im Hinblick auf die musikalische Untermalung von Reimen, Geschichten und Bilderbüchern sowie zur Bewegungsbegleitung, auch in Verbindung mit dem Orff-Instrumentarium.
-Bambusflöte
+**Bambusflöte**
 **Lehrstoff:**
 5. Klasse:
 Technische Übungen im Hinblick auf die Solo- und Ensembleliteratur.
@@ -3045,7 +3116,7 @@ Spielen und Singen von Liedern für Kinder und Jugendliche. Erfinden einer 2. St
 Transponieren.
 Gestalten von Vor-, Zwischen- und Nachspielen.
 Improvisation und kreatives Gestalten im Hinblick auf die musikalische Untermalung von Reimen, Geschichten und Bilderbüchern, sowie zur Bewegungsbegleitung, auch in Verbindung mit dem Orff-Instrumentarium.
-Akkordeon
+**Akkordeon**
 **Lehrstoff:**
 5. Klasse:
 Technische Übungen im Hinblick auf die Solo- und Ensembleliteratur.
@@ -3058,7 +3129,7 @@ Kreatives Gestalten im Hinblick auf die musikalische Untermalung von literarisch
 Solistischer Einsatz des Instrumentes in Horten, Heimen und der außerschulischen Jugendarbeit.
 **Didaktische Grundsätze:**
 (siehe Pflichtgegenstand)
-Klavier
+**Klavier**
 **Bildungs- und Lehraufgabe:**
 (siehe Pflichtgegenstand Instrumentalunterricht)
 **Lehrstoff:**
@@ -3095,7 +3166,7 @@ Einsatzmöglichkeiten des Klaviers im Zusammenspiel mit anderen Instrumenten in 
 (siehe Pflichtgegenstand Instrumentalunterricht)
 Im Freigegenstand Klavier ist der Schüler aufgrund des Gutachtens eines Fachlehrers seinem Können entsprechend in ein bestimmtes Kursjahr einzureihen. Während der Studienzeit ist eine Versetzung in ein anderes Kursjahr möglich.
 Durch die Einführung des Freigegenstandes Instrumentalunterricht (Klavier) soll nicht der außerschulische Instrumentalunterricht ersetzt, sondern auf die speziellen Anforderungen des Einsatzes im Beruf hingearbeitet werden.
-Violine
+**Violine**
 **Lehrstoff:**
 5. Klasse:
 Festigung des im Pflichtgegenstand angeführten Lehrstoffes.
@@ -3105,7 +3176,7 @@ Zusammenspiel mit anderen Instrumenten.
 Repertoireerweiterung im Hinblick auf den Einsatz im künftigen Berufsfeld.
 Förderung des selbständigen kreativen Gestaltens.
 Anleitung zu selbsttätigem Musizieren und eigenständiger Arbeit auf dem Instrument.
-FRANZÖSISCH
+**FRANZÖSISCH**
 **Bildungs- und Lehraufgabe:**
 Befähigung der Schüler, sich mündlich und schriftlich so auszudrücken wie es der Alltag und das Berufsleben erfordern.
 Vermittlung sprachlicher Grundkenntnisse in den Sachgebieten der persönlichen Umwelt. Vermittlung der berufsspezifischen Sprachkenntnisse, die für eine Tätigkeit mit Kindern und Jugendlichen erforderlich sind.
@@ -3187,7 +3258,7 @@ Verschiedene Möglichkeiten, den Schülern die französische Lebensweise zu vera
 Die Schulung in der Grammatik hat ausschließlich der Richtigkeit der Ausdrucksweise zu dienen und daher in organischem Zusammenhang mit dem übrigen Unterrichtsgeschehen zu stehen.
 Als Lesestoff können neben dem approbierten Lehrbuch auch Klassenlesetexte und altersgemäße Zeitungs- und Zeitschriftenartikel verwendet werden.
 Auf fächerübergreifende Aspekte und projektorientierte Vorgangsweise ist Bedacht zu nehmen.
-ITALIENISCH
+**ITALIENISCH**
 **Bildungs- und Lehraufgabe:**
 Befähigung der Schüler, sich mündlich und schriftlich so auszudrücken, wie es der Alltag und das Berufsleben erfordern.
 Vermittlung sprachlicher Grundkenntnisse in den Sachgebieten der persönlichen Umwelt, Vermittlung der berufsspezifischen Sprachkenntnisse, die für eine Tätigkeit mit Kindern und Jugendlichen
@@ -3214,7 +3285,7 @@ Erweiterung des Tagesablaufes (Geschäfte, Markt, Warenhaus), Kleidung, Mode, Ma
 Sprachpflege:
 Aussprache- und Sprechübungen: Verbesserung der Aussprache unter besonderer Berücksichtigung der Satzmelodie, Bildbeschreibungen, Auflösung geeigneter Lesestoffe in Fragen und Antworten, Umformungen, Alltagsdialoge, Verwendung von Tonbändern.
 Sprachlehre und Rechtschreibung:
-Zukunft; Befehlsform; regelmäßige und unregelmäßige Steigerung des Eigenschaftswortes; die betonten und unbetonten persönlichen Fürwörter; Zeitwort; imperfetto - passato prossimo - trapassato prossimo.
+Zukunft; Befehlsform; regelmäßige und unregelmäßige Steigerung des Eigenschaftswortes; die betonten und unbetonten persönlichen Fürwörter; Zeitwort; imperfetto – passato prossimo – trapassato prossimo.
 Lektüre:
 Wie in der 1. Klasse mit gesteigerten Anforderungen; leichte Textproben aus Kinder- und Jugendbüchern.
 Schriftliche Arbeiten:
@@ -3273,11 +3344,11 @@ CHORGESANG
 Ziele des Unterrichtes in Chorgesang sind das Kennenlernen von Chorliteratur als Weg zu besserem Musikverständnis und der Gebrauch der Stimme als selbstverständliches Mittel musikalischer Äußerung.
 Dabei sollen den Schülern vielfältige Möglichkeiten des gemeinsamen Singens eröffnet werden, die sie zur aktiven Teilnahme am Musikleben befähigen, zu ihrer Persönlichkeitsbildung beitragen und die künftige musikalische Arbeit im Beruf erleichtern helfen.
 Im Besonderen sind zu fördern:
-- - richtige Atmung und Körpergefühl,
-- - klangvolles Singen und Sprechen,
-- - reine Intonation,
-- - ökonomischer Gebrauch der Stimme und Aufbau einer stimmlichen Kondition im Hinblick auf die berufliche Belastbarkeit,
-- - grundlegende Fähigkeiten der Chorleitung.
+- – richtige Atmung und Körpergefühl,
+- – klangvolles Singen und Sprechen,
+- – reine Intonation,
+- – ökonomischer Gebrauch der Stimme und Aufbau einer stimmlichen Kondition im Hinblick auf die berufliche Belastbarkeit,
+- – grundlegende Fähigkeiten der Chorleitung.
 **Lehrstoff:**
 1. bis 5. Klasse:
 Lockerungsübungen.
@@ -3291,7 +3362,7 @@ Chorsätze sind nach den jeweiligen schulischen Gegebenheiten auszuwählen und e
 Besonders interessierten und begabten Schülern sind solistische Aufgaben zu ermöglichen.
 Vielfältige Auftritte des Chores, zB bei Gottesdiensten, Festen, Feieren und Wettbewerben, sind einzuplanen.
 Alle Möglichkeiten der Zusammenarbeit mit anderen Unterrichtsgegenständen sind zu nutzen.
-SPIELMUSIK
+**SPIELMUSIK**
 **Bildungs- und Lehraufgabe:**
 Ziele des Unterrichtes in Spielmusik sind das Kennenlernen von Instrumentalliteratur in Original und Bearbeitung als Weg zu besserem Musikverständnis und die Fähigkeit zum gemeinsamen Musizieren durch Konzentration und Rücksichtnahme.
 Dabei sollen den Schülern vielfältige Möglichkeiten des gemeinsamen Musizierens eröffnet werden, die sie zur aktiven Teilnahme am Musikleben befähigen, zu ihrer Persönlichkeitsbildung beitragen und die künftige musikalische Arbeit im Beruf erleichtern helfen.
@@ -3313,59 +3384,59 @@ Arrangements sind nach vorhandenen Instrumenten (auch Elektrophone und selbst ge
 Besonders Interessierten und Begabten sind solistische Aufgaben zu ermöglichen.
 Vielfältige Auftritte der Spielmusikgruppe, zB bei Gottesdiensten, Festen und Feieren sind einzuplanen.
 Alle Möglichkeiten der Zusammenarbeit mit anderen Unterrichtsgegenständen sind zu nützen.
-INTERKULTURELLE ERZIEHUNG
+**INTERKULTURELLE ERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
-Der Unterricht hat zum Ziel, in einer Zeit zunehmender Migration in allen Teilen der Welt die Probleme bewußt zu machen, die daraus sowohl für die Migranten als auch für die Population des jeweiligen Immigrationslandes entstehen. Ferner muß er jene Probleme, die sich aus der Zugehörigkeit der bodenständigen Volksgruppen zB. der Slowenen, Kroaten und Ungarn zur österreichischen Bevölkerung ergeben, sowie Probleme, die aufgrund der zunehmend stärker werdenden wirtschaftlichen, wissenschaftlichen und medialen Vernetzung Europas und der Welt entstehen, aufgreifen und erörtern. Aus solcher Bewußtheit - im kognitiven wie auch im emotionalen Bereich - sollen jene sozialen Einstellungen, Haltungen und Verhaltensweisen entwickelt bzw. gefördert werden, die das Zusammenleben von Menschen aus verschiedenen Kulturen nicht nur möglich machen, sondern zur Quelle positiver kreativer Lebensformen werden lassen.
+Der Unterricht hat zum Ziel, in einer Zeit zunehmender Migration in allen Teilen der Welt die Probleme bewußt zu machen, die daraus sowohl für die Migranten als auch für die Population des jeweiligen Immigrationslandes entstehen. Ferner muß er jene Probleme, die sich aus der Zugehörigkeit der bodenständigen Volksgruppen zB. der Slowenen, Kroaten und Ungarn zur österreichischen Bevölkerung ergeben, sowie Probleme, die aufgrund der zunehmend stärker werdenden wirtschaftlichen, wissenschaftlichen und medialen Vernetzung Europas und der Welt entstehen, aufgreifen und erörtern. Aus solcher Bewußtheit – im kognitiven wie auch im emotionalen Bereich – sollen jene sozialen Einstellungen, Haltungen und Verhaltensweisen entwickelt bzw. gefördert werden, die das Zusammenleben von Menschen aus verschiedenen Kulturen nicht nur möglich machen, sondern zur Quelle positiver kreativer Lebensformen werden lassen.
 Die Schüler sollen lernen zu erkennen, daß viele Bedürfnisse, Eigenschaften, Merkmale, Fähigkeiten und Fertigkeiten allen Menschen zueigen sein können, wenngleich die Art ihrer Ausprägung, das heißt die kulturelle Identität der Menschen aus verschiedenen Ländern, sehr unterschiedlich sein kann, gemäß den unterschiedlichen Bedingungen in verschiedenen Lebensräumen zu verschiedenen Zeiten der geschichtlichen Entwicklung. Das bessere Verständnis der eigenen kulturellen Herkunft und Eigenart sowie derjenigen von Menschen aus anderen Kulturräumen soll helfen, etwaig bestehende Vorurteile abzubauen und die notwendigerweise entstehenden, gegenseitigen Mißverständnisse zu ertragen.
 Die zukünftigen Erzieher sollen befähigt werden, mit Integrationsproblemen (Sprachbarrieren, Ausgrenzungen und der gleichen) in der Kindergruppe möglichst adäquat umzugehen.
 **Lehrstoff:**
 4. und/oder 5. Klasse:
 Mögliche Zielperspektiven für die Arbeit im Hort und im Heim:
 Erfahrungsbereich kulturelle Identität, basierend auf intra- und interpersonellen Erfahrungen und Einsichten
-- - Bewußtwerdung von Vorurteilen, Stereotypen und Klischees,
-- - Sensibilisierung für gefühlsmäßiges Angemutetsein von „fremd” und „vertraut”,
-- - Bewußtmachung von Konfliktpotentialen inhärent in interkulturellen Begegnungen,
-- - Integration dieser Bewußtseinsinhalte in die eigene Identität, um den Umgang mit Integrationsproblemen (Sprachbarrieren, Ausgrenzungen und dgl.) in der Kindergruppe möglichst adäquat zu gestalten.
+- – Bewußtwerdung von Vorurteilen, Stereotypen und Klischees,
+- – Sensibilisierung für gefühlsmäßiges Angemutetsein von „fremd“ und „vertraut“,
+- – Bewußtmachung von Konfliktpotentialen inhärent in interkulturellen Begegnungen,
+- – Integration dieser Bewußtseinsinhalte in die eigene Identität, um den Umgang mit Integrationsproblemen (Sprachbarrieren, Ausgrenzungen und dgl.) in der Kindergruppe möglichst adäquat zu gestalten.
 Erfahrungsbereich Strukturierung und Organisation (Rahmenbedingungen, Raum, Zeit)
-- - spezielle räumliche Vorkehrungen,
-- - spezielle materielle Ausstattung,
-- - spezielle Rahmenbedingungen hinsichtlich Personal, Anzahl der Kinder pro Gruppe und Altersstruktur der Gruppe,
-- - spezielle Planung (lang-, mittel- und kurzfristige Zielsetzungen) im Hinblick auf die Möglichkeiten der Integration von interkulturellem Lernen und interkulturellen Bildungsinhalten in die Arbeit im Hort und im Heim.
+- – spezielle räumliche Vorkehrungen,
+- – spezielle materielle Ausstattung,
+- – spezielle Rahmenbedingungen hinsichtlich Personal, Anzahl der Kinder pro Gruppe und Altersstruktur der Gruppe,
+- – spezielle Planung (lang-, mittel- und kurzfristige Zielsetzungen) im Hinblick auf die Möglichkeiten der Integration von interkulturellem Lernen und interkulturellen Bildungsinhalten in die Arbeit im Hort und im Heim.
 Erfahrungsbereich Erziehungs- und Bildungsarbeit
-- - Verschiedenheit der Vorerfahrungen von Kindern, daher unterschiedliche Ausgangssituationen bei der Eingewöhnung,
-- - Umgang mit Muttersprache und Zweitsprache,
-- - das Spiel als Medium interkulturellen Lernens (Gleichheiten bzw. Unterschiede der Spielformen, der Spielregeln),
-- - Möglichkeiten der Mitarbeit von mit der jeweiligen Muttersprache und Kultur vertrauten Personen im Kindergarten bzw. im Hort,
-- - Möglichkeit, das Gruppenprofil (Gruppierungen innerhalb der Kindergruppe) zu beobachten, zu beeinflussen bzw. zu lenken,
-- - Vermittlung von Alltagskultur in Erwachsenen/Kind und Kind/Kind Begegnung („small talk”, Kleidung, Essen, Einkaufen, Sitten und Gebräuche und dgl.),
-- - Spezielle Probleme der Zusammarbeit mit der Familie bzw. der Schule.
+- – Verschiedenheit der Vorerfahrungen von Kindern, daher unterschiedliche Ausgangssituationen bei der Eingewöhnung,
+- – Umgang mit Muttersprache und Zweitsprache,
+- – das Spiel als Medium interkulturellen Lernens (Gleichheiten bzw. Unterschiede der Spielformen, der Spielregeln),
+- – Möglichkeiten der Mitarbeit von mit der jeweiligen Muttersprache und Kultur vertrauten Personen im Kindergarten bzw. im Hort,
+- – Möglichkeit, das Gruppenprofil (Gruppierungen innerhalb der Kindergruppe) zu beobachten, zu beeinflussen bzw. zu lenken,
+- – Vermittlung von Alltagskultur in Erwachsenen/Kind und Kind/Kind Begegnung („small talk“, Kleidung, Essen, Einkaufen, Sitten und Gebräuche und dgl.),
+- – Spezielle Probleme der Zusammarbeit mit der Familie bzw. der Schule.
 **Didaktische Grundsätze:**
 Das bevorzugte didaktische Vorgehen der unverbindlichen Übung Interkulturelle Erziehung ist die Selbsterfahrung, möglichst im Rahmen von kulturell heterogenen Gruppen. Vermittlungsebene ist die Alltagskultur, und zwar sowohl die landesübliche als auch die fremder Länder. Es geht dabei um die Werte, Sitten und Traditionen, die in bestimmten Gesetzen, religiösen Vorschriften, Normen sowie in Gewohnheiten, Regeln und Bräuchen ihren Ausdruck finden. Sie sind Orientierungshilfen für das individuelle Verhalten des Menschen sowie für das Zusammenleben des Menschen im Rahmen (s)einer bestimmten Kulturzugehörigkeit.
-Es geht dabei um das erzieherische Bemühen, neben der als natürlich empfundenen, selbstverständlichen (im eigentlichen Sinn des Wortes!) Alltagskultur auch andere kennenzulernen und als gleichwertig anzuerkennen. Solche Kenntnis kann den Erfahrungshorizont im Sinne von Multikulturalität erweitern helfen und so den friedlichen Umgang der Menschen untereinander fördern. Interkulturelle Orientierung in der Bildungsarbeit soll verhindern helfen, daß Kinder anderer kultureller Provenienz um jeden Preis - auch den des Verlustes der eigenen Identität - in unsere Kultur integriert werden, aber auch, daß die eigene, österreichische Kultur verwässert, verallgemeinert, angeglichen wird, weil das gleichermaßen den Verlust der eigenen Identität zur Folge hätte. Die Verteidigung der Unterschiede wie auch der Gleichheiten der jeweiligen Identität gegenüber autoritärer und/oder totalitärer Versuchung ist ein wesentliches Ziel dieser Arbeit.
-Daraus entwickeln sich Spannungen und Konflikte, deren Opfer zumeist die Angehörigen der „fremden” Kultur sind. Diese Thesen sollten als Grundlage des Unterrichtes dienen.
+Es geht dabei um das erzieherische Bemühen, neben der als natürlich empfundenen, selbstverständlichen (im eigentlichen Sinn des Wortes!) Alltagskultur auch andere kennenzulernen und als gleichwertig anzuerkennen. Solche Kenntnis kann den Erfahrungshorizont im Sinne von Multikulturalität erweitern helfen und so den friedlichen Umgang der Menschen untereinander fördern. Interkulturelle Orientierung in der Bildungsarbeit soll verhindern helfen, daß Kinder anderer kultureller Provenienz um jeden Preis – auch den des Verlustes der eigenen Identität – in unsere Kultur integriert werden, aber auch, daß die eigene, österreichische Kultur verwässert, verallgemeinert, angeglichen wird, weil das gleichermaßen den Verlust der eigenen Identität zur Folge hätte. Die Verteidigung der Unterschiede wie auch der Gleichheiten der jeweiligen Identität gegenüber autoritärer und/oder totalitärer Versuchung ist ein wesentliches Ziel dieser Arbeit.
+Daraus entwickeln sich Spannungen und Konflikte, deren Opfer zumeist die Angehörigen der „fremden“ Kultur sind. Diese Thesen sollten als Grundlage des Unterrichtes dienen.
 Interkulturelle Orientierung der Bildungsarbeit kann nicht in der bedingungslosen Integration von Kindern anderer Kulturräume in unser Wertsystem münden. Die Verteidigung der Unterschiede und Identitäten gegenüber jeglicher totalitärer und autoritärer Versuchung ist ein wesentliches Ziel dieser pädagogischen Arbeit. Demnach soll Interkulturelle Erziehung im Hort und Heim sowie der außerschulischen Jugendarbeit auch keine schleichende Landnahme durch fremde Kulturen, sondern eine Bereicherung unseres kulturellen Lebens sein.
 Der Unterricht ist von Fachkräften zu gestalten, die eine Koordination mit der Didaktik sowie der Hort- und Heimpraxis durchführen können. Der Unterrichtsertrag ist durch fundierte Vor- und Nachbesprechungen sowie Führung einfacher Protokolle zu sichern. In der praktischen Arbeit sollen die Schüler persönliche Möglichkeiten entfalten können.
 Die Blockung der Unterrichtsstunden aus didaktischen Gründen ist möglich.
-DARSTELLENDES SPIEL
+**DARSTELLENDES SPIEL**
 **Bildungs- und Lehraufgabe:**
 Ziel des Unterrichtes ist
-- - eine Sensibilisierung im Hinblick auf Selbsterfahrung, Partnererfahrung und Raumwahrnehmung;
-- - die Erziehung zur kritischen Wahrnehmung von Kommunikationssignalen;
-- - die Förderung von Fähigkeiten und Fertigkeiten in der Handhabung und Darbietung szenischen Materials;
-- - die Bedachtnahme auf die beruflichen Erfordernisse im Hinblick auf die Auswahl der Spielformen und Stoffe.
+- – eine Sensibilisierung im Hinblick auf Selbsterfahrung, Partnererfahrung und Raumwahrnehmung;
+- – die Erziehung zur kritischen Wahrnehmung von Kommunikationssignalen;
+- – die Förderung von Fähigkeiten und Fertigkeiten in der Handhabung und Darbietung szenischen Materials;
+- – die Bedachtnahme auf die beruflichen Erfordernisse im Hinblick auf die Auswahl der Spielformen und Stoffe.
 Die Schüler sollen
-- - soziale Interaktionsfähigkeit auf der Basis darstellender Spiele erwerben;
-- - eigene Kreativität bei verbalen und nonverbalen Kommunikationsformen innerhalb der Gruppe kennenlernen und entfalten;
-- - szenisches Spiel in seiner gesellschaftlichen und erzieherischen Funktion durchschauen;
-- - kreativen Einsatz der sprachlichen, mimischen und körperlichen Ausdrucksfähigkeit bei szenischen Aktivitäten aller Art erproben;
-- - dramaturgische Problemlösungen in allen Bereichen des szenischen Spieles planen und durchführen.
+- – soziale Interaktionsfähigkeit auf der Basis darstellender Spiele erwerben;
+- – eigene Kreativität bei verbalen und nonverbalen Kommunikationsformen innerhalb der Gruppe kennenlernen und entfalten;
+- – szenisches Spiel in seiner gesellschaftlichen und erzieherischen Funktion durchschauen;
+- – kreativen Einsatz der sprachlichen, mimischen und körperlichen Ausdrucksfähigkeit bei szenischen Aktivitäten aller Art erproben;
+- – dramaturgische Problemlösungen in allen Bereichen des szenischen Spieles planen und durchführen.
 **Lehrstoff:**
 1. bis 3. Klasse:
 Von einfachen zu schwierigen Aufgaben fortschreitend Übungen im Rezitieren und Darstellen (verbal und nonverbal) ausgewählter, der Altersstufe angemessener Werke; Spielformen wie Stegreifspiel, Situationsspiel, Entscheidungsspiel, Planspiel (Debatte, Verhandlung), selbsterarbeitetes Spiel, Pantomime, Maskenspiel, Menschenschattenspiel, Figurenschattenspiel, Puppenspiel. Anleitung zur weitgehend selbständigen Ausführung aller damit verbundenen künstlerischen und technischen Arbeiten. Vertrautwerden mit dem Theaterbetrieb. Anlegen einer Spielkartei oder einer Spielsammlung.
 **Didaktische Grundsätze:**
 Die bei den darstellenden Spielen gebotenen Möglichkeiten zur Persönlichkeitsbildung, Gemeinschaftserziehung und Teamarbeit sind auszunützen. Die Umsetzung auf die spätere berufliche Arbeit in Horten, Heimen und ähnlichen Institutionen und der außerschulischen Jugendarbeit sowie die Anwendung bei der Fest- und Feiergestaltung ist speziell zu berücksichtigen.
 Zusammenarbeit mit den Unterrichtsgegenständen Pädagogik, Deutsch, Didaktik, Hort- und Heimpraxis, Rhythmisch-musikalische Erziehung, Leibeserziehung, Musikerziehung, Instrumentenbau, Spielmusik, Bildnerische Erziehung und Werkerziehung.
-SPRECHERZIEHUNG
+**SPRECHERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
 Ziel des Unterrichtes ist die Verbesserung der für den künftigen Beruf erforderlichen Sprechweisen und Sprechtechniken sowie der Fähigkeit, persönlich gestaltete und frei gehaltene Rede- und Gesprächsführung im Beruf einsetzen zu können.
 **Lehrstoff:**
@@ -3377,8 +3448,8 @@ Erproben von Möglichkeiten in der Vortragstechnik.
 Möglichkeiten zum Erkennen und Hilfen zum Abbau geringfügiger Sprachfehler bei Kindern in Horten und Heimen.
 **Didaktische Grundsätze:**
 Die erarbeiteten Grundlagen bilden die Voraussetzung für die verschiedensten Sprechsituationen, die im angewandten Sprechen (erzieherischen Sprechen) ihren Niederschlag finden, wobei das vorbildliche Sprechverhalten des Lehrers und die Zuhilfenahme audiovisueller Mittel die Voraussetzung zur Erreichung dieses Zieles bilden soll. Werden Teilbereiche des Sprechaktes zeitweise isoliert geübt, so müssen sie immer wieder in den gesamten Sprechablauf einmünden.
-Dieses Angebot sollte insbesondere denjenigen Schülern empfohlen werden, für die - über die im Pflichtgegenstand Deutsch der ersten Klasse angebotene Sprecherziehung hinaus - eine spezielle Förderung im Hinblick auf die künftige Berufstätigkeit zweckmäßig erscheint.
-LITERATURPFLEGE
+Dieses Angebot sollte insbesondere denjenigen Schülern empfohlen werden, für die – über die im Pflichtgegenstand Deutsch der ersten Klasse angebotene Sprecherziehung hinaus – eine spezielle Förderung im Hinblick auf die künftige Berufstätigkeit zweckmäßig erscheint.
+**LITERATURPFLEGE**
 **Bildungs- und Lehraufgabe:**
 Ziel des Unterrichtes ist es, das Verständnis für Dichtung zu vertiefen sowie das Interesse an der Lektüre, an wertvollen Theater- und Filmaufführungen bzw. Hör- und Fernsehspielen zu fördern.
 **Lehrstoff:**
@@ -3388,23 +3459,23 @@ Eingehen auf besondere literarische Interessen der Schüler.
 **Didaktische Grundsätze:**
 Literaturpflege ist keine Erweiterung der dem Pflichtgegenstand Deutsch zugemessenen Unterrichtsstunden.
 Hauptaufgabe dieser Übungen ist es, durch lebendige Auseinandersetzung die Schüler zu weiterer und selbständiger Beschäftigung mit literarischen Werken zu führen.
-BIOLOGISCHE ÜBUNGEN
+**BIOLOGISCHE ÜBUNGEN**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht baut auf dem Unterricht des Pflichtgegenstandes Biologie und Umweltkunde auf und orientiert sich an dessen Lernzielen und -inhalten, soll diese aber insbesondere auf dem praktischen Sektor erweitern und vertiefen sowie die Schüler zum selbständigen Arbeiten anleiten und hinführen.
 **Lehrstoff:**
 1. oder 2. oder 3. Klasse:
 Kennenlernen und Einüben der wichtigsten in der Biologie und Umweltkunde gebräuchlichen Arbeitsmethoden und Arbeitstechniken. Schulung der Beobachtung und der Fähigkeit, das Beobachtete in adäquater Weise richtig wiederzugeben und darzustellen. Darüber hinaus sollten die Schüler speziell die Fähigkeit erwerben:
-- - zur sachgerechten Verwendung von Arbeitsgeräten,
-- - zur Einrichtung und Betreuung einer permanenten Ausstellung von verschiedenen Naturobjekten,
-- - zum selbständigen Anlegen von Sammlungen,
-- - zur eigenständigen Betreuung von Zimmerpflanzen und Kulturen,
-- - zur Einrichtung und Pflege von Aquarien, Terrarien, Kleinbiotopen,
-- - zum exemplarischen Beobachten von Tieren (unter Einhaltung und Berücksichtigung der einschlägigen gesetzlichen Bestimmungen),
-- - zum eingehenden Studium von Naturobjekten mit Hinweisen auf Methoden wissenschaftlicher Forschung.
+- – zur sachgerechten Verwendung von Arbeitsgeräten,
+- – zur Einrichtung und Betreuung einer permanenten Ausstellung von verschiedenen Naturobjekten,
+- – zum selbständigen Anlegen von Sammlungen,
+- – zur eigenständigen Betreuung von Zimmerpflanzen und Kulturen,
+- – zur Einrichtung und Pflege von Aquarien, Terrarien, Kleinbiotopen,
+- – zum exemplarischen Beobachten von Tieren (unter Einhaltung und Berücksichtigung der einschlägigen gesetzlichen Bestimmungen),
+- – zum eingehenden Studium von Naturobjekten mit Hinweisen auf Methoden wissenschaftlicher Forschung.
 **Didaktische Grundsätze:**
 Diese Vertiefung sollte in Einzel- und in Gruppenarbeit erfolgen. Die Schüler sollten durch die eigene Betätigung Zusammenhänge des Naturgeschehens besser erfassen und eine auf Verständnis beruhende verantwortungsvolle Einstellung zur Natur gewinnen, um sie Kindern und Jugendlichen vermitteln zu können. Durch die eigene Betätigung sollen die Schüler wertvolle Impulse für die Berufsarbeit gewinnen.
 Auf Genauigkeit bei der Durchführung der Beobachtungen und Versuche ist stets Wert zu legen. Das Führen von Protokollen ist zweckmäßig. Die gültigen Sicherheitsbestimmungen sind zu beachten.
-FEST- UND FEIERGESTALTUNG, BRAUCHTUMSPFLEGE SOWIE VOLKSTANZEN
+**FEST- UND FEIERGESTALTUNG, BRAUCHTUMSPFLEGE SOWIE VOLKSTANZEN**
 **Bildungs- und Lehraufgabe:**
 Die Schüler sollen befähigt werden, verschiedene Formen der Fest- und Feiergestaltung sowie der Brauchtumspflege, die im Lebensraum Hort und Heim sowie in ähnlichen Institutionen möglich und sinnvoll sind, im Eigenerleben zu erproben, um sie in der Berufspraxis an junge Menschen weitergeben zu können.
 **Lehrstoff:**
@@ -3414,7 +3485,7 @@ Erprobung und Einübung verschiedener Gestaltungselemente bei Festen und Feiern:
 Kritische Auseinandersetzung mit Sinn und Formen des Brauchtums. Pflege erziehlich wertvoller Bräuche und Traditionen bei verschiedenen Anlässen des Heimlebens. Vermittlung von einfachen Tanzschritten für Gruppentänze sowie von Grundschritten und -figuren des Volkstanzes.
 **Didaktische Grundsätze:**
 Die Schüler sollen die Planungs- und Vorbereitungsarbeiten für die einzelnen Aktivitäten weitgehend selbst mitgestalten, um so aus der Erfahrung zu lernen. Sie sollen möglichst selbständig aktiv werden können und lernen, Verantwortung zu übernehmen. Im Rahmen der Auswertung der einzelnen Aktivitäten sind im Sinne des Transfer auf die Erziehertätigkeit methodische Hinweise zu geben, auch in Zusammenarbeit mit Didaktik sowie Hort- und Heimpraxis.
-FOTOTECHNIK
+**FOTOTECHNIK**
 **Bildungs- und Lehraufgabe:**
 Sicherheit in der Bewältigung fototechnischer Aufgaben wie Aufnahmetechnik und Ausarbeitung zur Anwendung in einer zeitgemäßen und sinnvollen Freizeitgestaltung insbesondere mit Kindern und Jugendlichen.
 **Lehrstoff:**
@@ -3426,7 +3497,7 @@ Möglichkeit der Auswertung des erworbenen Wissens und Könnens im Dienste der H
 **Didaktische Grundsätze:**
 Für den Unterricht in Fototechnik sind Experten des betreffenden Sachgebietes heranzuziehen.
 Durch geeignete Aufgabenstellung im Hinblick auf das Umsetzen und Anwenden des Lehrstoffes in die künftige Erzieherpraxis ist der Ertrag in dieser unverbindlichen Übung zu sichern.
-INFORMATIK
+**INFORMATIK**
 **Bildungs- und Lehraufgabe:**
 Die Schüler sollen befähigt werden, einfache Problemlösungsstrategien selbst zu entwickeln, sie in geeigneter Weise mit Mitteln der Informatik umzusetzen und in geeigneter Form zu
 beschreiben. Sie sollen lernen, für ihr Handeln den Computer als Werkzeug einzusetzen, aber dabei auch Möglichkeiten und Grenzen der Mikroelektronik zu erkennen. Sie sollen ihr Wissen auf dem Hardware- und Softwaresektor festigen und vertiefen.
@@ -3436,8 +3507,8 @@ Vertiefung der Kenntnisse in einer bereits bekannten Programmierungssprache Vert
 Umsetzen von Daten in Graphik.
 Vertiefung der Kenntnisse über die Textverarbeitung. Unterrichtsprojekte mit fächerübergreifender Thematik insbesondere im Bereich der Lernhilfe.
 **Didaktische Grundsätze:**
-Die didaktischen Hinweise bei der verbindlichen Übung „Informatik” sind sinngemäß anzuwenden.
-MEDIENKUNDE
+Die didaktischen Hinweise bei der verbindlichen Übung „Informatik“ sind sinngemäß anzuwenden.
+**MEDIENKUNDE**
 **Bildungs- und Lehraufgabe:**
 Der Unterricht soll Grundkenntnisse über Kommunikationsphänomene vermitteln.
 Die Schüler sollen die erzieherische Bedeutung erkennen, die Massenmedien wie Spielfilm, Hörfunk, Fernsehen ebenso wie die Printmedien oder das Theater, ausüben.
@@ -3452,7 +3523,7 @@ Kritische Beobachtung und Analyse von Medienprodukten, Einübung in den Umgang m
 Übung im Einsatz der Geräte und in der Gerätebedienung.
 **Didaktische Grundsatze:**
 Die Schüler sollen durch den aktiven Umgang mit Medien, durch Eigenerleben und gezielte Anregungen, eine Fertigkeit beim Einsatz von Medien im Beruf, insbesondere auch in der Elternarbeit, erwerben können.
-LEIBESERZIEHUNG
+**LEIBESERZIEHUNG**
 **Bildungs- und Lehraufgabe:**
 Die unverbindlichen Übungen sollen einerseits die im Pflichtgegenstand behandelten Übungsbereiche vertiefen (Bildung von Neigungsgruppen, zB Basketball, Geräteturnen, Leichtathletik, Volkstanz, Schwimmen, Wandern), andererseits sie aber auch ergänzen. Sie dienen sowohl der Verbesserung und Erweiterung des Eigenkönnens wie auch einer vertieften Einsicht in die didaktischen und leibeserziehlichen Anliegen und Aufgaben (siehe auch Pflichtgegenstand).
 **Lehrstoff:**
@@ -3466,9 +3537,9 @@ Die unverbindlichen Übungen können als Klassen-, als Mehrklassen-, aber auch a
 Da die Lehrstoffangaben im Lehrplan die einzelnen Übungsbereiche nur andeuten bzw. manche Ergänzungsstoffe überhaupt nicht nennen, ist für jede unverbindliche Übung eine eigene Lehrstoffverteilung auszuarbeiten. Bei der Erteilung des Unterrichtes wird die Verwendung des Kurssystems in einzelnen Bereichen besonders vorteilhaft sein.
 Das Prinzip der aktiven Mitgestaltung durch die Schüler (Übernahme von Organisationsaufgaben, Vorbereitung von Wettkämpfen ua.) ist zu beachten.
 Diese didaktischen Grundsätze sind unter Wahrung der relevanten Punkte in den didaktischen Grundsätzen des Pflichtgegenstandes Leibeserziehung zu berücksichtigen.
-SELBSTERFAHRUNGSSEMINAR
+**SELBSTERFAHRUNGSSEMINAR**
 **Bildungs- und Lehraufgabe:**
-Den zukünftigen Erziehern soll bewußt gemacht werden, daß die eigene Person das wesentlich „Instrument” ihres beruflichen Handelns darstellt. Sie sollen erkennen, daß Lernen nicht nur durch verstandesmäßige Einsicht (kognitive Ebene) erfolgt, sondern auch dasgefühlsmäßige Erleben (emotionale Ebene) einschließt. Daher sollen die Schüler angeleitet werden, ihr Verhalten in der Gruppe selbst zu diagnostizieren sowie selbständig Verhaltensziele zu erarbeiten, die ihren Fähigkeiten und der jeweiligen Situation angemessen sind.
+Den zukünftigen Erziehern soll bewußt gemacht werden, daß die eigene Person das wesentlich „Instrument“ ihres beruflichen Handelns darstellt. Sie sollen erkennen, daß Lernen nicht nur durch verstandesmäßige Einsicht (kognitive Ebene) erfolgt, sondern auch dasgefühlsmäßige Erleben (emotionale Ebene) einschließt. Daher sollen die Schüler angeleitet werden, ihr Verhalten in der Gruppe selbst zu diagnostizieren sowie selbständig Verhaltensziele zu erarbeiten, die ihren Fähigkeiten und der jeweiligen Situation angemessen sind.
 **Lehrstoff:**
 4. und 5. Klasse:
 Theorie der Gruppe.
@@ -3483,18 +3554,18 @@ Kommunikation,
 Wahrnehmung und Übermittlung von Information,
 Sprache und Zuhören,
 Dimensionen der Kooperation.
-EINFÜHRUNG IN DIE PRAXIS DES WISSENSCHAFTLICHEN ARBEITENS
+**EINFÜHRUNG IN DIE PRAXIS DES WISSENSCHAFTLICHEN ARBEITENS**
 3. bis 5. Klasse:
 **Bildungs- und Lehraufgabe, Lehrstoff, Didaktische Grundsätze:**
 Die Schüler sollen anhand angemessener Aufgabenstellungen und auch als Beitrag zu Forschungsprojekten des Bundesinstitutes für Sozialpädagogik:
-- - Sachverhalte und Probleme schwerpunktartig in ihrer Vielschichtigkeit, ihren Ursachen, Zusammenhängen, Folgen und Verbindungen erkennen, exakt beobachten und wahrnehmen,
-- - mit logischem und kritischem Denken, klarer Begriffsbildung, sinnvoller Fragestellung, kontrollierter Abstraktion und Verallgemeinerung zu sachgerechten Urteilen und Einstellungen gelangen,
-- - mit differenziertem schriftlichem Ausdrucksvermögen Darstellungsformen zur Beschreibung und Begründung konkreter wie abstrakter Sach- und Denkverhalte anwenden können;
-- - sie sollen zum Aufsuchen geeigneter Informationsquellen und ihrer sachgerechten Nutzung,
-- - zum Anwenden grundlegender Lern- und Arbeitstechniken und Hilfsmittel, zum Auswählen von Informationen, zum intentionsgerechten Argumentieren und zum Erkennen von Manipulationen,
-- - zum systematischen und planvollen Arbeiten sowie, zumindest in Ansätzen, zum Anwenden von Einsichten in grundlegende wissenschaftliche Verfahrensweisen und Denkvorstellungen angeregt und angeleitet werden.
+- – Sachverhalte und Probleme schwerpunktartig in ihrer Vielschichtigkeit, ihren Ursachen, Zusammenhängen, Folgen und Verbindungen erkennen, exakt beobachten und wahrnehmen,
+- – mit logischem und kritischem Denken, klarer Begriffsbildung, sinnvoller Fragestellung, kontrollierter Abstraktion und Verallgemeinerung zu sachgerechten Urteilen und Einstellungen gelangen,
+- – mit differenziertem schriftlichem Ausdrucksvermögen Darstellungsformen zur Beschreibung und Begründung konkreter wie abstrakter Sach- und Denkverhalte anwenden können;
+- – sie sollen zum Aufsuchen geeigneter Informationsquellen und ihrer sachgerechten Nutzung,
+- – zum Anwenden grundlegender Lern- und Arbeitstechniken und Hilfsmittel, zum Auswählen von Informationen, zum intentionsgerechten Argumentieren und zum Erkennen von Manipulationen,
+- – zum systematischen und planvollen Arbeiten sowie, zumindest in Ansätzen, zum Anwenden von Einsichten in grundlegende wissenschaftliche Verfahrensweisen und Denkvorstellungen angeregt und angeleitet werden.
 Dies schließt auch die Eigenständigkeit und Verantwortlichkeit des Arbeitens, die angemessene Zitierung der benützten Hilfsmittel und einwandfreie sprachliche und äußere Form der Arbeit ein.
-E. FÖRDERUNTERRICHT
+**E. FÖRDERUNTERRICHT**
 **Bildungs- und Lehraufgabe, Lehrstoff, Didaktische Grundsätze:**
 Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes in der jeweiligen Klassen durchgenommenen Lehrstoffs für die Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichts in dem betreffenden Pflichtgegenstand verwendet werden.
 
