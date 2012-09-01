@@ -13,12 +13,12 @@ language_status: "official"
 # Schulunterrichtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40079570","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40136221","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **1. ABSCHNITT**
 **ALLGEMEINE BESTIMMUNGEN**
 **Geltungsbereich**
-§ 1. (1) Dieses Bundesgesetz gilt für die öffentlichen und die mit dem Öffentlichkeitsrecht ausgestatteten Schulen der im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten Schularten; ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind jedoch die Schulen für Berufstätige.
+§ 1. (1) Dieses Bundesgesetz gilt für die öffentlichen und die mit dem Öffentlichkeitsrecht ausgestatteten Schulen der im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten Schularten mit Ausnahme deren in Semester gegliederte Sonderformen.
 (2) Dieses Bundesgesetz gilt ferner für die öffentlichen und die mit dem Öffentlichkeitsrecht ausgestatteten höheren land- und forstwirtschaftlichen Lehranstalten im Sinne des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, die land- und forstwirtschaftlichen Fachschulen des Bundes im Sinne des Art. 14a Abs. 2 lit. c des Bundes-Verfassungsgesetzes in der Fassung von 1929 sowie die Forstfachschule im Sinne des Forstgesetzes 1975, BGBl. Nr. 440. Diese Schulen gelten im Sinne dieses Bundesgesetzes als höhere bzw. mittlere berufsbildende Schulen.
 
 ## § 2
@@ -34,11 +34,11 @@ language_status: "official"
 § 2a. Personenbezogene Bezeichnungen in diesem Bundesgesetz gelten jeweils auch in ihrer weiblichen Form.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40130082","since":"2011-09-01","amended_by":"BGBl. I Nr. 73/2011"} -->
+<!-- {"label":"§ 2b","id":"NOR40136222","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Begriffsbestimmungen**
 § 2b. (1) Im Sinne dieses Bundesgesetzes ist unter abschließender Prüfung die Reifeprüfung, die Reife- und Diplomprüfung, die Diplomprüfung und die Abschlussprüfung zu verstehen.
-(2) Die auf eine Jahresgliederung von Schularten (Klassen, Jahrgänge) abstellenden Bestimmungen dieses Bundesgesetzes finden für in Semester gegliederte Sonderformen sinngemäß Anwendung.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 9/2012)
 (3) Im Sinne dieses Bundesgesetzes sind unter Freizeitpädagogen Erzieher für die Freizeit an ganztägigen Schulformen gemäß § 8 lit. m des Schulorganisationsgesetzes zu verstehen.
 
 ## § 3
@@ -161,7 +161,7 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
 (10) Macht ein Schüler glaubhaft, daß er ein vorgeschriebenes Pflichtpraktikum oder Praktikum nicht zurücklegen kann, weil keine derartige Praxismöglichkeit bestand, oder weist er nach, daß er an der Zurücklegung aus unvorhersehbaren oder unabwendbaren Gründen verhindert war, so entfällt für ihn die Verpflichtung zur Zurücklegung des Pflichtpraktikums bzw. Praktikums.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40079572","since":"2006-09-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40138346","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Freigegenstände, unverbindliche Übungen und Förderunterricht**
 § 12. (1) Die Schüler können sich zur Teilnahme an Freigegenständen und unverbindlichen Übungen anmelden. Die Anmeldung hat (ausgenommen an Berufsschulen) anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen und gilt nur für das nächstfolgende Unterrichtsjahr; nach dieser Frist ist eine Anmeldung zulässig, wenn sie keine Teilung der Unterrichtsveranstaltung zur Folge hat.
@@ -221,7 +221,7 @@ Zuständig für die Annahme der Anmeldung und für die Untersagung ist der Schul
 (3) Schüler, die zur Teilnahme an der schulbezogenen Veranstaltung angemeldet sind und deren Teilnahme nicht untersagt worden ist, sind zur Teilnahme verpflichtet, sofern kein Grund für das Fernbleiben im Sinne der Vorschriften über das Fernbleiben von der Schule (§ 45) gegeben ist. Sofern die Anmeldung für eine Reihe von Veranstaltungen erfolgt ist, darf sich der Schüler frühestens nach der ersten Veranstaltung, spätestens jedoch vier Wochen vor einer weiteren abmelden.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40059765","since":"2005-01-01","amended_by":"BGBl. I Nr. 172/2004"} -->
+<!-- {"label":"§ 13b","id":"NOR40138347","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Individuelle Berufs(bildungs)orientierung**
 § 13b. (1) Schülern der 8. Klasse der Volksschule, der 4. Klasse der Hauptschule, der 8. und der 9. Klasse der Sonderschule, der Polytechnischen Schule sowie der 4. Klasse der allgemein bildenden höheren Schule kann auf ihr Ansuchen die Erlaubnis erteilt werden, zum Zweck der individuellen Berufs(bildungs)orientierung an bis zu fünf Tagen dem Unterricht fern zu bleiben. Die Erlaubnis zum Fernbleiben ist vom Klassenvorstand nach einer Interessenabwägung von schulischem Fortkommen und beruflicher bzw. berufsbildender Orientierung zu erteilen.
@@ -269,7 +269,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (3) Darüber hinaus kann die Schulbehörde erster Instanz auf Antrag des Schulleiters, bei Privatschulen auf Antrag des Schulerhalters, die Verwendung einer lebenden Fremdsprache als Unterrichtssprache (Arbeitssprache) anordnen, wenn dies wegen der Zahl von fremdsprachigen Personen, die sich in Österreich aufhalten, oder zur besseren Ausbildung in Fremdsprachen zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit der einzelnen Formen und Fachrichtungen der Schularten nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Zwischenstaatliche Vereinbarungen bleiben davon unberührt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40100897","since":"2008-09-01","amended_by":"BGBl. I Nr. 117/2008"} -->
+<!-- {"label":"§ 17","id":"NOR40138348","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **5. ABSCHNITT**
 **UNTERRICHTSARBEIT UND SCHÜLERBEURTEILUNG**
@@ -285,7 +285,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (5) Innerhalb der Grundstufe I der Volksschule und der nach dem Lehrplan der Volksschule geführten Sonderschule sowie weiters innerhalb der ersten drei Schulstufen der Allgemeinen Sonderschule sind die Schüler berechtigt, während des Unterrichtsjahres in die nächsthöhere oder nächstniedrigere Schulstufe zu wechseln, wenn dadurch der Lernsituation des Schülers eher entsprochen wird und eine Unter- oder Überforderung in körperlicher oder geistiger Hinsicht nicht zu befürchten ist. Über den Wechsel von Schulstufen während des Unterrichtsjahres hat die Schulkonferenz auf Antrag der Erziehungsberechtigten oder des Klassenlehrers zu entscheiden. Diese Entscheidung ist den Erziehungsberechtigten unverzüglich unter Angabe der Gründe und der Rechtsmittelbelehrung bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40067428","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 18","id":"NOR40138349","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Leistungsbeurteilung**
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
@@ -303,7 +303,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (13) Pflichtpraktika und Praktika außerhalb des schulischen Unterrichtes, verbindliche und unverbindliche Übungen sowie therapeutische und funktionelle Übungen sowie Kurse im Zusammenhang mit der Feststellung des sonderpädagogischen Förderbedarfes (§ 8 Abs. 2 und 3 des Schulpflichtgesetzes 1985) sind nicht zu beurteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40136224","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40173916","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Information der Erziehungsberechtigten und der Lehrberechtigten**
 § 19. (1) Die Erziehungsberechtigten sind von der Beurteilung der Leistungen des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten - ausgenommen an Berufsschulen - durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
@@ -320,7 +320,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (9) Ist ein Fernbleiben des Schülers vom Unterricht in besonderer Weise gegeben, ist mit den Erziehungsberechtigten Verbindung aufzunehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40074696","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 20","id":"NOR40138350","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Leistungsbeurteilung für eine Schulstufe**
 § 20. (1) Der Beurteilung der Leistungen eines Schülers in einem Unterrichtsgegenstand auf einer ganzen Schulstufe hat der Lehrer alle in dem betreffenden Unterrichtsjahr erbrachten Leistungen (§ 18) zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
@@ -343,7 +343,7 @@ Bei der Entscheidung gemäß lit. a und b ist anzustreben, daß der Schüler die
 (4) Die Beurteilung ist durch die Klassenkonferenz auf Antrag des Klassenvorstandes zu beschließen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40136226","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 22","id":"NOR40138353","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Jahreszeugnis, Abschlußzeugnis, Schulbesuchsbestätigung**
 § 22. (1) Am Ende des Unterrichtsjahres, ausgenommen der 10. bis 13. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen, bei lehrgangs- und saisonmäßigen Berufsschulen am Ende des Lehrganges, ist für jeden Schüler ein Jahreszeugnis über die betreffende Schulstufe auszustellen. Am Ende der 10. bis 13. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen ist nach Maßgabe der Bestimmungen des § 22a ein Semesterzeugnis über das betreffende Sommersemester auszustellen.
@@ -382,7 +382,7 @@ an Berufsschulen ist ein „Befriedigend” in einem Pflichtgegenstand mit erwei
 (11) Schulpflichtigen außerordentlichen Schülern ist im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbestätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr auszustellen, die die Beurteilung ihrer Leistungen in den einzelnen Pflichtgegenständen enthält. Hiebei ist eine Leistungsbeurteilung in den Fällen des § 4 Abs. 2 lit. a insoweit nicht aufzunehmen, als der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40096098","since":"2008-01-01","amended_by":"BGBl. I Nr. 27/2008"} -->
+<!-- {"label":"§ 23","id":"NOR40138354","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Wiederholungsprüfung**
 § 23. (1) Ein Schüler darf - ausgenommen in der Grundschule sowie in Sonderschulen mit Klassenlehrersystem - in einem Pflichtgegenstand oder in zwei Pflichtgegenständen eine Wiederholungsprüfung ablegen, wenn im Jahreszeugnis
@@ -430,16 +430,16 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit “Nicht genügend” gemäß
 (9) Bei der Entscheidung über das Aufsteigen in die nächsthöhere Schulstufe gilt ein nachgewiesener mindestens fünfmonatiger und längstens einjähriger fremdsprachiger Schulbesuch im Ausland als erfolgreicher Schulbesuch in Österreich.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12127415","since":"1998-09-01","amended_by":"BGBl. I Nr. 133/1998"} -->
+<!-- {"label":"§ 26","id":"NOR40136229","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
-**Überspringen von Schulstufen**
+**Begabungsförderung – Überspringen von Schulstufen**
 § 26. (1) Ein Schüler, der auf Grund seiner außergewöhnlichen Leistungen und Begabungen die geistige Reife besitzt, am Unterricht der übernächsten Schulstufe teilzunehmen, ist auf sein Ansuchen in die übernächste Stufe der betreffenden Schulart aufzunehmen. Die Aufnahme in die übernächste Schulstufe ist nur zulässig, wenn eine Überforderung in körperlicher und geistiger Hinsicht nicht zu befürchten ist. Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer schulpsychologischen und (oder) schulärztlichen Untersuchung zu unterziehen. Schüler der Grundschule dürfen nur dann in die übernächste Schulstufe aufgenommen werden, wenn dadurch die Gesamtdauer des Grundschulbesuches nicht weniger als drei Schuljahre beträgt.
 (2) An Schularten mit Leistungsgruppen muß der Schüler in allen leistungsdifferenzierten Pflichtgegenständen die höchste Leistungsgruppe besuchen und muß die erfolgreiche Teilnahme am Unterricht der jeweils höchsten Leistungsgruppe in der übernächsten Stufe zu erwarten sein.
 (3) Zur Entscheidung gemäß Abs. 1 ist die Schulkonferenz, an Schulen mit Abteilungsgliederung die Abteilungskonferenz zuständig. Wenn der Schüler bei einer Aufnahme in die übernächste Schulstufe jünger wäre, als der Schulstufe (auch unter Bedachtnahme auf eine etwaige vorzeitige Aufnahme in die Grundschule) entspricht, so hat die Schulbehörde erster Instanz die Aufnahme zu bewilligen, wenn der Schüler auf Grund einer Einstufungsprüfung vor einer von der entscheidenden Behörde zu bestellenden Prüfungskommission außergewöhnlich geeignet erscheint; ein derartiges Überspringen ist je ein Mal in der Grundschule, nach der Grundschule bis einschließlich der 8. Schulstufe und nach der 8. Schulstufe zulässig.
 (4) Stellt sich nach der Aufnahme in die übernächste Schulstufe (Abs. 1) heraus, daß die Voraussetzungen für den Besuch der betreffenden Schulstufe doch nicht gegeben sind, so hat der Schulleiter mit Zustimmung des Schülers dessen Aufnahme in die übernächste Schulstufe zu widerrufen und gleichzeitig seine Aufnahme in die nächste Schulstufe auszusprechen. Der Widerruf bzw. die Aufnahme in die nächste Schulstufe ist jedoch nur bis zum Ende des Kalenderjahres der Aufnahme in die übernächste Schulstufe zulässig.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40074700","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 26a","id":"NOR40138360","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Überspringen an den „Nahtstellen“**
 § 26a. (1) Auf die Aufnahme in eine höhere Stufe einer Schulart, als es dem Alter des Aufnahmsbewerbers entspricht, findet § 3 Abs. 6 lit. b auf Ansuchen des Schülers dann nicht Anwendung, wenn
@@ -455,16 +455,16 @@ Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer 
 (3) Entscheidungen über Ansuchen auf Grund der Abs. 1 und 2 sind den Schülern unverzüglich unter Angabe der Gründe und, sofern dem Ansuchen nicht vollinhaltlich stattgegeben wurde, der Rechtsmittelbelehrung bekannt zu geben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12128669","since":"1999-09-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 27","id":"NOR40136231","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Wiederholen von Schulstufen**
 § 27. (1) Wenn ein Schüler zum Aufsteigen in die nächsthöhere Schulstufe (§ 25) nicht berechtigt ist oder gemäß § 25 Abs. 9 zum Aufsteigen berechtigt ist, darf er die betreffende Schulstufe wiederholen, soweit in den nachstehenden Absätzen nicht anderes bestimmt ist. Das gleiche gilt, wenn der Schüler die lehrplanmäßig letzte Schulstufe einer Schulart nicht erfolgreich abgeschlossen hat.
-(2) Auf Ansuchen des Schülers hat die Klassenkonferenz die Wiederholung einer Schulstufe durch einen Schüler, der zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist (§ 25), zu bewilligen, wenn die Aufholung eines Leistungsrückstandes, der aus entwicklungs- oder milieubedingten oder aus gesundheitlichen Gründen eingetreten ist, ermöglicht werden soll und die Einordnung des Schülers in die neue Klassengemeinschaft zu erwarten ist und Abs. 3 nicht entgegensteht. Eine Wiederholung der letzten Stufe einer Schulart im Sinne dieses Absatzes - ausgenommen der 4. Stufe der Volksschule sowie der letzten Stufe einer Sonderschule - ist unzulässig. Eine freiwillige Wiederholung ist während des gesamten Bildungsganges nur ein Mal zulässig; hievon ist der Schüler nachweislich in Kenntnis zu setzen. Er ist berechtigt, trotz einer Bewilligung zur freiwilligen Wiederholung in die nächsthöhere Schulstufe aufzusteigen. Dem Schüler ist über die wiederholte Schulstufe ein Jahreszeugnis (§ 22 Abs. 1) auszustellen. Die Berechtigung des Schülers zum Aufsteigen richtet sich nach diesem Jahreszeugnis, es sei denn, daß das vor der Wiederholung der Schulstufe für ihn günstiger ist.
+(2) Auf Ansuchen des Schülers hat die Klassenkonferenz die Wiederholung einer Schulstufe durch einen Schüler, der zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist (§ 25), zu bewilligen, wenn die Aufholung eines Leistungsrückstandes, der aus entwicklungs- oder milieubedingten oder aus gesundheitlichen Gründen eingetreten ist, ermöglicht werden soll und die Einordnung des Schülers in die neue Klassengemeinschaft zu erwarten ist und Abs. 3 nicht entgegensteht. Eine Wiederholung der letzten Stufe einer Schulart im Sinne dieses Absatzes ausgenommen der 4. Stufe der Volksschule sowie der letzten Stufe einer Sonderschule ist unzulässig. Eine freiwillige Wiederholung ist während des gesamten Bildungsganges nur ein Mal zulässig; hievon ist der Schüler nachweislich in Kenntnis zu setzen. Er ist berechtigt, trotz einer Bewilligung zur freiwilligen Wiederholung in die nächsthöhere Schulstufe aufzusteigen. Dem Schüler ist über die wiederholte Schulstufe ein Jahreszeugnis (§ 22 Abs. 1) auszustellen. Sofern sich die Berechtigung zum Aufsteigen nach dem Jahreszeugnis richtet, ist das für den Schüler günstigere Jahreszeugnis zu Grunde zu legen.
 (3) Wenn ein Schüler im Falle der Wiederholung der Schulstufe die nach § 32 zulässige Höchstdauer des Schulbesuches überschreiten würde oder wenn der Schulbesuch gemäß § 33 Abs. 2 lit. f zu beenden ist, darf er die betreffende Schulstufe nicht wiederholen.
 (4) Erfolgreich abgeschlossene Pflichtgegenstände, die Prüfungsgebiet einer verpflichtend vorgesehenen Vorprüfung waren, sind im Rahmen einer allfälligen Wiederholung der Schulstufe grundsätzlich nicht zu besuchen. Im Ausmaß der dadurch entfallenen Unterrichtsstunden ist der Schüler mit Zustimmung des Schulleiters jedoch berechtigt, den Unterricht im betreffenden Unterrichtsgegenstand oder in anderen Unterrichtsgegenständen der betreffenden Schulstufe zu besuchen, sofern dadurch keine Klassenteilung erforderlich ist. Die im Rahmen des Unterrichtes im Sinne des zweiten Satzes erbrachten Leistungen sind nicht zu beurteilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40128603","since":"2011-05-21","amended_by":"BGBl. I Nr. 29/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40138364","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Aufnahme in die 1. Stufe einer Hauptschule, einer mittleren oder einer höheren Schule**
 § 28. (1) Der erfolgreiche Abschluß der 4. Stufe der Volksschule als Voraussetzung für die Aufnahme in die 1. Stufe einer Hauptschule oder einer allgemeinbildenden höheren Schule ist gegeben, wenn das Zeugnis über die 4. Stufe der Volksschule in allen Pflichtgegenständen eine Beurteilung aufweist und in keinem Pflichtgegenstand die Note „Nicht genügend“ enthält. Darüber hinaus gilt für die Aufnahme in die erste Klasse einer allgemeinbildenden höheren Schule § 40 Abs. 1 des Schulorganisationsgesetzes. Die vorstehenden Bestimmungen finden keine Anwendung bei Aufnahme eines Schülers mit sonderpädagogischem Förderbedarf in eine Hauptschule oder die Unterstufe einer allgemeinbildenden höheren Schule auf Grund des § 8a Abs. 1 des Schulpflichtgesetzes 1985.
@@ -478,7 +478,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (6) Für die Aufnahme in die erste Stufe einer Hauptschule, einer mittleren oder einer höheren Schule findet § 25 Abs. 1 letzter Satz Anwendung.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40019412","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40138365","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Übertritt in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart**
 § 29. (1) Für den Übertritt in eine höhere, gleiche oder niedrigere Schulstufe einer anderen Schulart oder eine andere Form oder Fachrichtung einer Schulart gelten, soweit es sich nicht um die Polytechnische Schule oder um die 1. Stufe einer Hauptschule, einer mittleren oder einer höheren Schule oder um den Übertritt von Hauptschülern in allgemeinbildende höhere Schulen im Sinne des § 30 handelt, die folgenden Absätze.
@@ -539,7 +539,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (BGBl. Nr. 367/1982, Art. I Z 31)
 
 ## § 31e
-<!-- {"label":"§ 31e","id":"NOR40074701","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 31e","id":"NOR40138386","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **7. Abschnitt**
 **Mindest- und Höchstdauer sowie Beendigung des Schulbesuches**
@@ -550,7 +550,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (4) Die Abs. 2 und 3 finden nicht Anwendung auf in Semester gegliederte Sonderformen der genannten Schularten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40074703","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 32","id":"NOR40138387","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Höchstdauer des Schulbesuches**
 § 32. (1) Der Besuch einer allgemeinbildenden Pflichtschule ist längstens bis zum Ende des Unterrichtsjahres des auf die Erfüllung der allgemeinen Schulpflicht folgenden Schuljahres zulässig, soweit in den nachstehenden Absätzen nicht anderes bestimmt ist.
@@ -709,7 +709,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (3) Die §§ 35 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40136237","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 42","id":"NOR40136260","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Externistenprüfungen**
 § 42. (1) Die mit dem Zeugnis über den erfolgreichen Besuch einer Schulstufe oder einer Schulart (Form bzw. Fachrichtung einer Schulart) sowie die mit der erfolgreichen Ablegung einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlußprüfung verbundenen Berechtigungen können auch ohne vorhergegangenen Schulbesuch durch die erfolgreiche Ablegung einer entsprechenden Externistenprüfung erworben werden.
@@ -898,7 +898,7 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (8) An ganztägigen Schulformen, in denen ein Lehrer oder Erzieher zur Unterstützung des Schulleiters bezüglich des Betreuungsteiles bestellt wird (Leiter des Betreuungsteiles), obliegt ihm die Wahrnehmung jener Verwaltungsaufgaben, die in engem Zusammenhang mit diesem Bereich der Schule stehen; die diesem Lehrer einzeln obliegenden Pflichten können generell durch Dienstanweisung des zuständigen Bundesministers oder im Einzelfall durch den Schulleiter festgelegt werden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40074706","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 57","id":"NOR40138388","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Lehrerkonferenzen**
 § 57. (1) Lehrerkonferenzen sind zur Erfüllung der ihnen durch die Rechtsvorschriften übertragenen Aufgaben und zur Beratung gemeinsamer Fragen insbesondere der Planungs-, Unterrichts-, Erziehungs- und Bildungsarbeit, der Evaluation oder der beruflichen Fortbildung der Lehrer durchzuführen. In den Lehrerkonferenzen sind jedenfalls jene Angelegenheiten zu beraten, deren Behandlung von einem Drittel der für die Teilnahme an den Lehrerkonferenzen jeweils in Betracht kommenden Lehrer verlangt wird.
@@ -939,7 +939,7 @@ Die in Z 1 lit. d und Z 2 genannten Rechte stehen erst ab der 9. Schulstufe zu.
 (5) Die Schulleiter haben die Tätigkeit der Schülervertreter zu unterstützen und zu fördern.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12128682","since":"1999-09-01","amended_by":"BGBl. I Nr. 98/1999"} -->
+<!-- {"label":"§ 59","id":"NOR40138389","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Schülervertreter; Versammlung der Schülervertreter**
 § 59. (1) Zur Interessenvertretung (§ 58 Abs. 2) und zur Mitgestaltung des Schullebens (§ 58 Abs. 3) sind an allen Schulen, ausgenommen die Grundschule der Volksschule sowie die Grundstufen der Sonderschule, Schülervertreter zu bestellen. Werden an einer Schule mehrere Schularten geführt, so ist nur eine Schülervertretung zu bestellen, deren Tätigkeitsbereich sich auf die gesamte Schule erstreckt.
@@ -1028,7 +1028,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (3) An ganztägigen Schulformen haben auch die Erzieher und Freizeitpädagogen eine möglichst enge Zusammenarbeit mit den Erziehungsberechtigten in allen Fragen der Erziehung der zum Betreuungsteil angemeldeten Schüler zu pflegen. Diesem Zweck können Einzelaussprachen und gemeinsame Beratungen zwischen Erziehern und Freizeitpädagogen sowie Erziehungsberechtigten dienen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12127803","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
+<!-- {"label":"§ 63","id":"NOR40138390","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Elternvereine**
 § 63. (1) Die Schulleiter haben die Errichtung und die Tätigkeit von Elternvereinen zu fördern, die satzungsgemäß allen Erziehungsberechtigten von Schülern der betreffenden Schule zugänglich sind.
@@ -1037,7 +1037,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (4) Die Rechte gemäß den Abs. 1 und 2 stehen nur zu, wenn an einer Schule nur ein Elternverein errichtet werden soll oder besteht und sich dessen Wirkungsbereich nur auf diese Schule bezieht; sie stehen ferner zu, wenn sich der Wirkungsbereich des Elternvereines auf mehrere in einem engen örtlichen Zusammenhang stehende Schulen oder der Wirkungsbereich des Elternvereines einer Volks-, Haupt- oder Sonderschule auch auf eine Polytechnische Schule bezieht.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40074708","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 63a","id":"NOR40138391","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **13. ABSCHNITT**
 **LEHRER, SCHÜLER UND ERZIEHUNGSBERECHTIGTE**
@@ -1229,10 +1229,10 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 - f) die Rechtsmittelbelehrung, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40119637","since":"2010-09-01","amended_by":"BGBl. I Nr. 52/2010"} -->
+<!-- {"label":"§ 71","id":"NOR40136245","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
 
 **Berufung**
-§ 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (nach Maßgabe der technischen Möglichkeiten auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
+§ 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
 (2) Gegen die Entscheidung,
 - a) daß die Einstufungs-, Aufnahms- oder Eignungsprüfung nicht bestanden worden ist (§§ 3, 8, 28 bis 31),
 - b) betreffend den Wechsel von Schulstufen in der Grundstufe I der Volksschule (§ 17 Abs. 5),
@@ -1241,7 +1241,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 - e) daß der Schüler auf der nächsten Schulstufe eine niedrigere Leistungsgruppe zu besuchen hat oder daß sein Antrag auf Umstufung in die höhere Leistungsgruppe für die nächste Schulstufe abgelehnt wird (§ 31c Abs. 6),
 - f) daß eine Reifeprüfung, eine Reife- und Diplomprüfung, eine Diplomprüfung, eine Abschlußprüfung, eine Zusatzprüfung oder eine Externistenprüfung nicht bestanden worden ist (§§ 38, 41, 42),
 - g) dass dem Ansuchen gemäß § 26a nicht vollinhaltlich stattgegeben wurde,
-ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (nach Maßgabe der technischen Möglichkeiten auch telegrafisch, fernschriftlich, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter (der Vorsitzende der Prüfungskommission) hat die Berufung unter Anschluß einer Stellungnahme der Lehrer (Prüfer), auf deren Beurteilungen sich die Entscheidung gründet, sowie unter Anschluß aller sonstigen Beweismittel unverzüglich der Schulbehörde erster Instanz vorzulegen.
+ist die Berufung an die Schulbehörde erster Instanz zulässig. Die Berufung ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter (der Vorsitzende der Prüfungskommission) hat die Berufung unter Anschluß einer Stellungnahme der Lehrer (Prüfer), auf deren Beurteilungen sich die Entscheidung gründet, sowie unter Anschluß aller sonstigen Beweismittel unverzüglich der Schulbehörde erster Instanz vorzulegen.
 (3) Die Frist für die Einbringung der Berufung beginnt im Falle der mündlichen Verkündung der Entscheidung mit dieser, im Falle der schriftlichen Ausfertigung der Entscheidung jedoch mit der Zustellung.
 (4) Die Schulbehörde erster Instanz hat in den Fällen des Abs. 2, insoweit sich die Berufung auf behauptete unrichtige Beurteilungen mit „Nicht genügend” stützt, diese zu überprüfen. Wenn die Unterlagen nicht zur Feststellung, daß eine auf „Nicht genügend” lautende Beurteilung unrichtig oder richtig war, ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einer kommissionellen Prüfung (Abs. 5) zuzulassen. Die Überprüfung der Beurteilungen bzw. die Zulassung zur kommissionellen Prüfung hat auch dann zu erfolgen, wenn deren Ergebnis keine Grundlage für eine Änderung der angefochtenen Entscheidung gibt.
 (5) Für die Durchführung der kommissionellen Prüfung gelten die Bestimmungen über die Wiederholungsprüfung (§ 23 Abs. 6) mit der Maßgabe, dass
@@ -1339,7 +1339,7 @@ Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen vom zuständ
 (2) Auf Schulversuche gemäß Abs. 1 findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, daß die Anzahl der Klassen an öffentlichen Schulen, an denen diese Schulversuche durchgeführt werden, 25% der Anzahl der Klassen an öffentlichen Schulen im Bundesgebiet nicht übersteigen.
 
 ## § 78b
-<!-- {"label":"§ 78b","id":"NOR40136246","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 78b","id":"NOR40141364","since":"2012-09-01"} -->
 
 **Schulversuche zur teilzentralen Reifeprüfung, gesetzliche Verankerung standardisierter Prüfungsformen**
 § 78b. (1) An allgemein bildenden höheren Schulen sind in den Schuljahren 2009/10 bis 2012/13 neue Formen der Reifeprüfung gemäß dem Abschnitt 8 zu erproben. Auf solche Schulversuche findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
