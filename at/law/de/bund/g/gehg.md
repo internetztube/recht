@@ -1871,6 +1871,17 @@ Schülergruppen zu koordinieren haben,
 leistungsdifferenzierter Unterricht erteilt wird,
 - 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossener Polytechnischer Schule und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 30,1 €.
 Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsgruppen vorangeht.
+(1a) An Neuen Mittelschulen gebührt den Lehrpersonen der Verwendungsgruppen L 2a für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
+- 1. Lehrpersonen in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
+  - a) 59,6 €, wenn sie einen dieser Gegenstände in einer Klasse im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
+  - b) 74,2 €, wenn sie denselben Gegenstand in mehreren Klassen oder mehrere dieser Gegenstände in einer Klasse oder in mehreren Klassen jeweils im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
+- 2. Koordinatorinnen bzw. Koordinatoren
+  - a) 74,2 €, wenn die Neue Mittelschule bis zu zwölf Klassen aufweist,
+  - b) 89,4 €, wenn die Neue Mittelschule mehr als zwölf Klassen aufweist,
+- 3. Leiterinnen und Leitern
+  - a) 59,6 €, wenn die Neue Mittelschule bis zu acht Klassen aufweist,
+  - b) 74,2 €, wenn die Neue Mittelschule mehr als acht Klassen aufweist.
+Es dürfen bis zu drei Koordinatorinnen oder Koordinatoren gemäß Z 2 pro Schule bestellt werden; einer Lehrperson gebührt höchstens eine Dienstzulage gemäß Z 2. An Schulen, an denen im Zeitraum vom 1. September 2012 bis 31. August 2018 sowohl Hauptschulklassen als auch Klassen der Neuen Mittelschulen geführt werden, findet dieser Absatz anstelle des Abs. 1 Z 1 bis 3 Anwendung. Bei der Anwendung der Z 1 zählen Leistungsgruppen als Klassen. Für die an Neuen Mittelschulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzten Lehrpersonen gilt Z 1 mit folgender Maßgabe: die Zulage gemäß lit. a gebührt auch dann, wenn sie in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache insgesamt mindestens drei Wochenstunden unterrichten; die Zulage gemäß lit. b gebührt auch dann, wenn sie in den genannten Gegenständen mindestens insgesamt sechs Wochenstunden unterrichten.
 (2) An Berufsschulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer für die leistungsdifferenzierten Pflichtgegenstände im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichts
   - a) 59,6 €, wenn sie in einer oder zwei,
@@ -3558,6 +3569,19 @@ solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. B
 (5) Übersteigt der sich aus Abs. 3 Z 2 ergebende Betrag den sich aus Abs. 3 Z 1 ergebenden Betrag, vermindert sich eine allfällige Ergänzungszulage nach Abs. 2 um 6/7 der Differenz zwischen den Beträgen, die sich aus Abs. 3 Z 1 und 2 ergeben. Übersteigt der sich aus Abs. 2 Z 2 ergebende Betrag den sich aus Abs. 2 Z 1 ergebenden Betrag, vermindert sich ein allfälliger Differenzausgleich nach Abs. 3 um 7/6 der Differenz zwischen den Beträgen, die sich aus Abs. 2 Z 1 und 2 ergeben.
 (6) Der Anspruch auf Ergänzungszulage und Differenzausgleich nach Abs. 1 erlischt, wenn die Höhe des jeweiligen Monatsbezuges samt Nebengebühren gemäß den §§ 18, 19a, 19b und Art. XII der 47. GehG-Novelle, Vergütungen und Abgeltungen, die dem Beamten in der neuen Verwendung gebühren, die Höhe des Betrages erreicht, der dem Monatsbezug samt Vergütungen und Nebengebühren gemäß Abs. 2 Z 1 und Abs. 3 Z 1, auf die der Beamte vor seiner Überstellung Anspruch gehabt hat, entspricht.
 (7) § 83a ist auf Beamte, die gemäß Abs. 1 von der Besoldungsgruppe des Exekutivdienstes oder der Besoldungsgruppe der Wachebeamten in die Besoldungsgruppe des Allgemeinen Verwaltungsdienstes überstellt worden sind, im Falle ihrer Versetzung in den Ruhestand wegen dauernder Dienstunfähigkeit mit der Maßgabe weiter anzuwenden, dass die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit spätestens mit dem Tag vor der Wirksamkeit der Überstellung endet.
+
+## § 113h
+<!-- {"label":"§ 113h","id":"NOR40145405","since":"2012-09-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+
+**Maßnahmen betreffend die Behördenreform im Bereich des Bundesministeriums für Inneres**
+§ 113h. (1) Wird in Folge der Behördenreform Zusammenführung der Sicherheitsdirektionen, der Landespolizeikommanden und der Bundespolizeidirektionen in die Landespolizeidirektionen im Bereich des Bundesministeriums für Inneres eine Beamtin oder ein Beamter des Exekutivdienstes oder eine Beamtin oder ein Beamter des Allgemeinen Verwaltungsdienstes der Sicherheitsverwaltung gemäß § 38 BDG 1979 versetzt oder gemäß § 40 Abs. 2 BDG 1979 einer Verwendungsänderung unterzogen oder ihr oder sein Arbeitsplatz einer niedrigeren Funktionsgruppe derselben Verwendungsgruppe zugeordnet, so gebührt ihr oder ihm ein Differenzausgleich und nach Ablauf der Frist des § 113e Abs. 2 an Stelle der Zulagen nach § 36 und § 77 eine ruhegenussfähige Ergänzungszulage.
+(2) Die Höhe der Ergänzungszulage nach Abs. 1 ergibt sich aus dem Unterschied zwischen der jeweiligen neuen Funktionszulage der Beamtin oder des Beamten und der für ihre oder seine bisherige Funktion vorgesehenen Funktionszulage. Die Ergänzungszulage endet spätestens nach Ablauf von drei Jahren.
+(3) Die Höhe des Differenzausgleiches nach Abs. 1 ergibt sich aus dem Unterschied zwischen
+- 1. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 40a, 82, 82a und 83, auf die die Beamtin oder der Beamte vor der Versetzung oder Verwendungsänderung unmittelbar Anspruch gehabt hat, und
+- 2. der Summe der Nebengebühren gemäß den §§ 18, 19a, 19b, 40a, 82, 82a und 83, die der Beamtin oder dem Beamten nach der Versetzung oder Verwendungsänderung auf dem neuen Arbeitsplatz gebühren,
+solange die in Z 1 angeführte Summe die in Z 2 angeführte Summe übersteigt. Der Differenzausgleich endet spätestens nach Ablauf von sechs Jahren.
+(4) Auf den nach Abs. 3 gebührenden Differenzausgleich sind § 15 Abs. 4 und 5 und § 15a Abs. 2 anzuwenden.
+(5) Die Abs. 1 bis 4 sind nur auf jene Beamtinnen und Beamte anzuwenden, deren Versetzung oder Verwendungsänderung bis zum 30. Juni 2013 erfolgt ist.
 
 ## § 113i
 <!-- {"label":"§ 113i","id":"NOR40103696","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
