@@ -371,7 +371,7 @@ Zweck dieser Verarbeitung ist die Feststellung der Identität von Personen und d
 - 2. seinen als verloren oder entfremdet gemeldeten Reisepaß zum Grenzübertritt verwendet oder
 - 3. trotz Aufforderung der Behörde der Verpflichtung gemäß § 5 Abs. 3 oder § 6 Abs. 2, den Pass zur Entwertung zurückzustellen, nicht nachkommt,
 begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 180 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Im Wiederholungsfall sind bei Vorliegen erschwerender Umstände Geldstrafe und Freiheitsstrafe nebeneinander zu verhängen.
-(2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
+(2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40140385","since":"2012-07-25","amended_by":"BGBl. I Nr. 60/2012"} -->
