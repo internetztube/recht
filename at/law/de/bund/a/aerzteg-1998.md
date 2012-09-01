@@ -682,11 +682,11 @@ aufgenommen werden.
 (9) Der „Leitende Notarzt“ ist gegenüber den am Einsatz beteiligten Ärzten und Sanitätspersonen weisungsbefugt und hat zur Kennzeichnung Schutzkleidung mit der Aufschrift „Leitender Notarzt“ zu tragen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40120370","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 41","id":"NOR40139264","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Amtsärzte, Polizeiärzte, Militärärzte**
 § 41. (1) Amtsärzte sind die bei den Sanitätsbehörden hauptberuflich tätigen Ärzte, die behördliche Aufgaben zu vollziehen haben. Als Amtsärzte gelten auch die Arbeitsinspektionsärzte gemäß § 17 Abs. 1 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27.
-(2) Polizeiärzte sind Amtsärzte, die für eine Bundespolizeidirektion, eine Sicherheitsdirektion oder das Bundesministerium für Inneres auf Grund einer vertraglichen Vereinbarung oder eines öffentlichen rechtlichen Dienstverhältnisses tätig werden.
+(2) Polizeiärzte sind Amtsärzte, die für eine Landespolizeidirektion oder das Bundesministerium für Inneres auf Grund einer vertraglichen Vereinbarung oder eines öffentlichen rechtlichen Dienstverhältnisses tätig werden.
 (3) Militärärzte sind die als Offiziere des militärmedizinischen Dienstes sowie die auf Grund eines Vertrages oder auf Grund einer Einberufung zum Präsenz- oder Ausbildungsdienst beim Bundesheer tätigen Ärzte.
 (4) Dieses Bundesgesetz ist auf Amtsärzte hinsichtlich ihrer amtsärztlichen Tätigkeit nicht anzuwenden. Dies gilt nicht für Polizeiärzte in Ausübung kurativer Tätigkeiten für die Dienstbehörde.
 (5) Übt ein Amtsarzt neben seinem amtsärztlichen Beruf eine ärztliche Tätigkeit als Arzt für Allgemeinmedizin, approbierter Arzt oder Facharzt aus, so unterliegt er hinsichtlich dieser Tätigkeit diesem Bundesgesetz.
