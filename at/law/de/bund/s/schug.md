@@ -1508,6 +1508,12 @@ Anwendung.
 (2) § 36 Abs. 2 Z 2 der Fassung vor der Novelle BGBl. I Nr. 52/2010 lautet für den in Abs. 1 genannten Anwendungszeitraum wie folgt:
 - „2. im Übrigen innerhalb der ersten sieben Wochen des Schuljahres, innerhalb von sieben Wochen nach den Weihnachtsferien und innerhalb der letzten neuen Wochen des Unterrichtsjahres.“
 
+## § 82c
+<!-- {"label":"§ 82c","id":"NOR40141366","since":"2012-09-01","amended_by":"BGBl. I Nr. 73/2012"} -->
+
+**Optionenmodell „Neue Reifeprüfung“ bzw. „Neue Reife- und Diplomprüfung“**
+§ 82c. (1) Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmungen über die teilzentrale standardisierte Reifeprüfung bzw. Reife- und Diplomprüfung bereits ein Schuljahr vor dem Inkrafttreten bzw. Wirksamwerden gemäß § 82 Abs. 5p Z 2 und Z 4 sowie Abs. 5s Z 9 zur Anwendung gelangen. Eine solche Zustimmungserklärung bedarf der besonderen Beschlusserfordernisse gemäß § 64 Abs. 11 letzter Satz und ist bis spätestens zum Ende des ersten Semesters des Schuljahres 2012/13 (hinsichtlich der in § 82 Abs. 5p Z 2 lit. a genannten Schulen) bzw. 2013/14 (hinsichtlich der in § 82 Abs. 5p Z 2 lit. b genannten Schulen) der zuständigen Schulbehörde erster Instanz gegenüber vorzulegen, welche die vorgezogene Anwendung der für die Durchführung der teilzentralen standardisierten Reifeprüfung bzw. Reife- und Diplomprüfung relevanten Bestimmungen gemäß § 79 kundzumachen hat.
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40136248","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
 
