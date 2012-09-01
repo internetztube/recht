@@ -234,11 +234,11 @@ oder
 - 2. im Fall des Abs. 1 Z 3 die Entwertung vorzunehmen und sodann unverzüglich den Reisepass seinem Besitzer wieder auszufolgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40104180","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40138832","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Behörden**
 § 16. (1) Amtshandlungen obliegen im Zusammenhang mit
-- 1. gewöhnlichen Reisepässen im Inland den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dem Bürgermeister, im Ausland den Vertretungsbehörden;
+- 1. gewöhnlichen Reisepässen im Inland den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, dem Bürgermeister, im Ausland den Vertretungsbehörden;
 - 2. Dienstpässen dem Bundesminister für Inneres;
 - 3. Diplomatenpässen dem Bundesminister für europäische und internationale Angelegenheiten.
 (2) Die örtliche Zuständigkeit richtet sich im Inland nach dem Hauptwohnsitz und in Ermangelung eines solchen nach dem Aufenthalt im Bundesgebiet. Beantragt eine Person eine passbehördliche Amtshandlung bei einer sachlich zuständigen Inlandsbehörde, in deren Sprengel sie sich aufhält, obliegt dieser die Amtshandlung.
@@ -263,17 +263,16 @@ oder
 (2) Der Bundesminister für Inneres kann überdies durch Verordnung amtlich ausgestellte Ausweise, aus denen die Identität und die Staatsbürgerschaft des Inhabers zu ersehen sind, als Paßersatz anerkennen, wenn gewährleistet ist, daß bei der Ausstellung die Bestimmungen der §§ 8 und 14 sinngemäß angewendet werden und der Ausweis entzogen wird, wenn nachträglich Tatsachen bekannt werden oder eintreten, die die Versagung der Ausstellung des Ausweises gerechtfertigt hätten oder rechtfertigen würden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40104182","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40138833","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Personalausweise**
 § 19. (1) Der Besitz eines Reisepasses schließt die Ausstellung eines Personalausweises, der Besitz eines Personalausweises die Ausstellung eines Reisepasses nicht aus.
 (2) Auf die Ausstellung, die Gültigkeitsdauer und ihre Einschränkung, die Vorlagepflicht, die Versagung und die Entziehung von Personal ausweisen, sowie auf die Abnahme von Personalausweisen sind die diesbezüglichen, die gewöhnlichen Reisepässe betreffenden Bestimmungen dieses Bundesgesetzes einschließlich der §§ 9 Abs. 7 und 15 Abs. 5 mit der Maßgabe anzuwenden, daß Entziehungsverfahren auf gültige Personalausweise beschränkt sind.
 (3) In einer Verordnung gemäß § 3 Abs. 2 ist vorzusehen, dass sich Personalausweise für Minderjährige, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet haben, farblich von anderen Personalausweisen unterscheiden.
 (4) Der Geltungsbereich der Personalausweise erstreckt sich auf jene Staaten, die Staatsbürgern die Einreise mit dem Personalausweis gestatten. Diese Staaten werden, wenn die Aufhebung der Paßpflicht auf einer zwischenstaatlichen Vereinbarung beruht, mit der Verlautbarung der zwischenstaatlichen Vereinbarung im Bundesgesetzblatt, in allen anderen Fällen durch Verlautbarung des Bundesministers für Inneres in der „Wiener Zeitung” bekanntgegeben.
-(5) Die Ausstellung, die Entziehung und die Einschränkung von Personalausweisen sowie die Miteintragung von Kindern und die Ungültigerklärung einer Miteintragung obliegt den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dem Bürgermeister; die Ausstellung, die Entziehung, die Einschränkung der Gültigkeitsdauer sowie die Ungültigerklärung einer Miteintragung auch den Vertretungsbehörden.
+(5) Die Ausstellung, die Entziehung und die Einschränkung von Personalausweisen sowie die Miteintragung von Kindern und die Ungültigerklärung einer Miteintragung obliegt den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, dem Bürgermeister; die Ausstellung, die Entziehung, die Einschränkung der Gültigkeitsdauer sowie die Ungültigerklärung einer Miteintragung auch den Vertretungsbehörden.
 (6) Für die örtliche Zuständigkeit gelten die Regelungen des § 16 Abs. 2 bis 4.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 6/2009)
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 6/2009)
+(Anm.: Abs. 7 und 8 aufgehoben durch BGBl. I Nr. 6/2009)
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12063613","since":"1993-01-01"} -->
@@ -284,11 +283,11 @@ oder
 (3) Die Vertretungsbehörde hat die Gültigkeitsdauer in dem zur Rückstellung erforderlichen Ausmaß festzusetzen und für die Einreise einen. bestimmten Grenzübergang vorzuschreiben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40076283","since":"2006-06-16","amended_by":"BGBl. I Nr. 44/2006"} -->
+<!-- {"label":"§ 22","id":"NOR40138834","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verfahrensbestimmungen für die Vertretungsbehörden; Instanzenzug**
 § 22. (1) Die Vertretungsbehörden haben bei den im § 16 Abs. 1 sowie im § 19 Abs. 5 genannten Amtshandlungen das AVG mit Ausnahme der §§ 76 bis 78 anzuwenden. § 17 gilt. Über die Berufung gegen einen Bescheid, der auf Grund dieser Bestimmungen von einer Vertretungsbehörde erlassen worden ist, entscheidet der Bundesminister für Inneres. Dieser ist für diesen Bereich auch die sachlich in Betracht kommende Oberbehörde im Sinne des AVG.
-(2) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde und des Bürgermeisters entscheidet die Sicherheitsdirektion in zweiter und letzter Instanz.
+(2) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde und des Bürgermeisters entscheidet die Landespolizeidirektion in zweiter und letzter Instanz.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40104183","since":"2009-03-30","amended_by":"BGBl. I Nr. 6/2009"} -->
@@ -364,7 +363,7 @@ Zweck dieser Verarbeitung ist die Feststellung der Identität von Personen und d
 § 23. Für die Ausstellung von Dienstpässen und Diplomatenpässen werden keine Bundes-Verwaltungsabgaben eingehoben.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40140384","since":"2012-07-25","amended_by":"BGBl. I Nr. 60/2012"} -->
+<!-- {"label":"§ 24","id":"NOR40142326","since":"2012-09-01","amended_by":"BGBl. I Nr. 60/2012"} -->
 
 **Strafbestimmungen**
 § 24. (1) Wer
