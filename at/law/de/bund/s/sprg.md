@@ -445,15 +445,15 @@ berechtigt sein.
 (2) Mischladegeräte müssen im Zusammenwirken von zwei Personen gemäß Abs. 1 bedient werden. Die Bedienung durch eine Person ist zulässig bei Mischladegeräten, die mit einer automatischen Abschaltung des Ladevorgangs ausgerüstet sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40112222","since":"2010-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40139057","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **7. Hauptstück**
 **Behörden, Verfahren und Befugnisse**
 **1. Abschnitt**
 **Behörden und Verfahren**
 **Behörden und Verfahren**
-§ 38. (1) Soweit es sich um Verfahren im Zusammenhang mit Schieß- und Sprengmittelscheinen (§§ 22 bis 28) handelt, ist die Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion diese, zuständig. In allen anderen Angelegenheiten ist die Sicherheitsdirektion in erster Instanz zuständig.
-(2) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörden und Bundespolizeidirektionen hat die Sicherheitsdirektion in zweiter und letzter Instanz zu entscheiden. Über Berufungen gegen Bescheide der Sicherheitsdirektion als erste Instanz entscheidet der Unabhängige Verwaltungssenat in den Ländern in letzter Instanz.
+§ 38. (1) Soweit es sich um Verfahren im Zusammenhang mit Schieß- und Sprengmittelscheinen (§§ 22 bis 28) handelt, ist die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, zuständig. In allen anderen Angelegenheiten ist die Landespolizeidirektion in erster Instanz zuständig.
+(2) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörden und Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, hat die Landespolizeidirektion in zweiter und letzter Instanz zu entscheiden. Über Berufungen gegen Bescheide der Landespolizeidirektion als erste Instanz gemäß Abs. 1 letzter Satz entscheidet der Unabhängige Verwaltungssenat in den Ländern in letzter Instanz.
 (3) Die örtliche Zuständigkeit richtet sich, sofern nicht anderes bestimmt ist, nach dem Hauptwohnsitz des Betroffenen, in Ermangelung eines Hauptwohnsitzes nach seinem Wohnsitz. Bei juristischen Personen und eingetragenen Personengesellschaften richtet sich die örtliche Zuständigkeit nach ihrem Sitz oder ihrer Niederlassung im Inland.
 
 ## § 39
@@ -507,7 +507,7 @@ ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu
 (3) Gemäß Abs. 2 übergebene oder auf Grund der Bekanntgabe sichergestellte Schieß- und Sprengmittel gelten als verfallen. § 42 Abs. 3 gilt mit der Maßgabe, dass keine Entschädigung gebührt, wenn sie demjenigen zustehen würde, der das tatbestandsmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40112228","since":"2010-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40139058","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verwaltungsübertretungen**
 § 44. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet, begeht eine Verwaltungsübertretung, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
@@ -524,7 +524,7 @@ ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu
 - 11. keine oder eine nicht den Bestimmungen dieses Bundesgesetzes entsprechende eindeutige Kennzeichnung an den Schieß- und Sprengmitteln anbringt,
 - 12. Unterlagen, Informationen und Proben zur Durchführung der Marktüberwachung nicht bereitstellt (§ 10 Abs. 3), oder
 - 13. entgegen den §§ 24 Abs. 4, 29 Abs. 7, 30 Abs. 6, 31 Abs. 3 und 32 Abs. 3 nicht die erforderlichen Bewilligungen mitführt oder diese nicht aushändigt
-und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion von dieser mit einer Geldstrafe bis 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit einer Geldstrafe bis 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (2) Der Versuch ist strafbar.
 
 ## § 45

@@ -1216,7 +1216,7 @@ begeht ein Finanzvergehen und ist von der Finanzstrafbehörde mit Geldstrafe bis
 § 86. Hat jemand durch dieselbe Tat Finanzvergehen gemäß § 85 und geringfügige Finanzvergehen im Sinne von § 146 FinStrG begangen, so kann mit Zustimmung des Beschuldigten über alle Finanzvergehen mit vereinfachter Strafverfügung gemäß § 146 FinStrG erkannt werden. Das im § 146 Abs. 1 FinStrG vorgesehene Höchstausmaß der Geldstrafe kann dabei um die Hälfte überschritten werden.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40128046","since":"2011-10-01"} -->
+<!-- {"label":"§ 87","id":"NOR40138706","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 87. (1) Wer vorsätzlich
@@ -1243,7 +1243,7 @@ begeht ein Finanzvergehen und ist von der Finanzstrafbehörde mit Geldstrafe bis
 begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 Euro zu bestrafen.
 (3) Wer vorsätzlich der in § 76 Abs. 1 festgelegten Aufbewahrungspflicht zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (4) In den Fällen des Abs. 1 sowie des Abs. 2 Z 2 und 3 ist auch der Versuch strafbar.
-(5) In den Fällen der Abs. 1 bis 4 ist zur Durchführung der Verwaltungsstrafverfahren in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde jedoch diese, zuständig.
+(5) In den Fällen der Abs. 1 bis 4 ist zur Durchführung der Verwaltungsstrafverfahren in erster Instanz die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, jedoch die Landespolizeidirektion, zuständig.
 (6) Eine Verwaltungsübertretung gemäß den Abs. 1 bis 4 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 
 ## § 88
