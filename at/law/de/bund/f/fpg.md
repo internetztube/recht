@@ -63,7 +63,7 @@ language_status: "official"
 - 4. erkennungsdienstliche Daten: Lichtbilder, Papillarlinienabdrücke der Finger, äußerliche körperliche Merkmale und die Unterschrift.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40067807","since":"2006-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40139082","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **2. Hauptstück**
 **Zuständigkeit und besondere Verfahrensregeln**
@@ -76,7 +76,7 @@ language_status: "official"
 (4) In Fällen, in denen die örtlich zuständige Fremdenpolizeibehörde die notwendigen Maßnahmen nicht rechtzeitig setzen kann, dürfen die örtlich nicht zuständigen Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Fremdenpolizeibehörde, der sie beigegeben, zugeteilt oder unterstellt sind, fremdenpolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Fremdenpolizeibehörde erster Instanz; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40067808","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40139083","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Gemeindewachkörper**
 § 4. Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers zur Überwachung der Einhaltung dieses Bundesgesetzes der Fremdenpolizeibehörde mit deren Zustimmung unterstellt werden. Sie schreiten bei der Vollziehung dieser Aufgaben für die Fremdenpolizeibehörde ein und können sich der Befugnisse nach diesem Bundesgesetz bedienen. Die Unterstellung erfolgt mit Verordnung des Sicherheitsdirektors. Die Unterstellung ist
@@ -138,12 +138,12 @@ den Vertretungsbehörden.
 (2) Hat der Fremde einen Wohnsitz im Bundesgebiet, richtet sich die örtliche Zuständigkeit im Ausland nach dem Aufenthalt des Fremden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40133358","since":"2011-12-08","amended_by":"BGBl. I Nr. 112/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40139080","since":"2012-09-01","amended_by":"BGBl. I Nr. 49/2012"} -->
 
 **Berufungen**
 § 9. (1) (Verfassungsbestimmung) Über Berufungen gegen Entscheidungen nach diesem Bundesgesetz entscheiden, sofern nicht anderes bestimmt ist,
 - 1. im Fall von EWR-Bürgern, Schweizer Bürgern und begünstigten Drittstaatsangehörigen die unabhängigen Verwaltungssenate in den Ländern und
-- 2. in allen anderen Fällen die Sicherheitsdirektionen in letzter Instanz.
+- 2. in allen anderen Fällen die Landespolizeidirektionen in letzter Instanz.
 (1a) Über Berufungen gegen Rückkehrentscheidungen entscheiden die unabhängigen Verwaltungssenate in den Ländern. Wurde eine Rückkehrentscheidung gemäß §§ 52 iVm 53 Abs. 2 Z 2, 4, 5, 7 bis 9 oder Abs. 3 erlassen, hat der unabhängige Verwaltungssenat über die Berufung binnen drei Monaten zu entscheiden.
 (2) Gegen die Versagung, die Bewilligung und den Widerruf eines Durchsetzungsaufschubes ist eine Berufung nicht zulässig. Gegen die Anordnung der Schubhaft ist weder eine Vorstellung noch eine Berufung zulässig. Gegen die Versagung der Ausstellung einer Unbedenklichkeitsbescheinigung und einer Identitätskarte für Fremde sowie gegen den Entzug einer Karte für Geduldete und einer Identitätskarte für Fremde ist eine Berufung nicht zulässig.
 (3) Gegen Entscheidungen über Anträge auf Erteilung von Einreisetiteln (§ 2 Abs. 1) an andere als begünstigte Drittstaatsangehörige (Abs. 4) ist eine Berufung nicht zulässig.
@@ -153,7 +153,7 @@ den Vertretungsbehörden.
 (7) Ist der Berufungswerber nicht zur Einreise nach Österreich berechtigt, kann eine mündliche Verhandlung durch den unabhängigen Verwaltungssenat unterbleiben, wenn der Sachverhalt abschließend feststeht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40128821","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40139084","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Amtsbeschwerde**
 § 10. Gegen Entscheidungen der unabhängigen Verwaltungssenate gemäß §§ 9, 55a und 83 stehen dem Bundesminister für Inneres dem Sicherheitsdirektor sowie der Bescheid erlassenden Behörde erster Instanz das Recht zu, zum Vorteil und zum Nachteil des Betroffenen beim Verwaltungsgerichtshof binnen sechs Wochen nach Zustellung der Entscheidung an die Behörde erster Instanz Amtsbeschwerde zu erheben. Ebenso können der Bundesminister für Inneres und der Sicherheitsdirektor gegen Entscheidungen des unabhängigen Verwaltungssenates über Berufungen gegen Verwaltungsstrafverfahren nach diesem Bundesgesetz (Art. 129a Abs. 1 Z 1 B-VG) oder gegen Entscheidungen des unabhängigen Verwaltungssenates über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt nach diesem Bundesgesetz in ihren Rechten verletzt zu sein (Art. 129a Abs. 1 Z 2 B-VG), binnen sechs Wochen nach Zustellung der Entscheidung an die zuständige Fremdenpolizeibehörde Amtsbeschwerde beim Verwaltungsgerichtshof erheben.
@@ -201,7 +201,7 @@ den Vertretungsbehörden.
 (5) Die Organe des öffentlichen Sicherheitsdienstes dürfen physische Gewalt gegen Sachen anwenden, wenn dies für die Ausübung einer Befugnis unerlässlich ist. Hiebei haben sie alles daran zu setzen, dass eine Gefährdung von Menschen unterbleibt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40067818","since":"2006-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40139085","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verständigungspflicht durch Organe des öffentlichen Sicherheitsdienstes**
 § 14. (1) Greifen Organe des öffentlichen Sicherheitsdienstes bei der Besorgung von Aufgaben nach diesem Bundesgesetz in Rechte von Personen ein, so ist dies, abgesehen von gesonderten Verständigungspflichten nach diesem Bundesgesetz, der zuständigen Fremdenpolizeibehörde erster Instanz ohne unnötigen Aufschub mitzuteilen.
@@ -1639,7 +1639,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (10) Der Versuch in den Fällen der Abs. 2 und 3 ist strafbar.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40128883","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 121","id":"NOR40139086","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Sonstige Übertretungen**
 § 121. (1) Wer Auflagen, die ihm die Behörde gemäß § 46a Abs. 1a, 54 Abs. 4, 56, 63 Abs. 4 oder 71 erteilt hat, missachtet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 100 Euro bis zu 1 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen. Wer wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen. Dies gilt nicht, wenn ein Fall des §§ 54 Abs. 5, 56 Abs. 3, 63 Abs. 5 oder 71 Abs. 3 vorliegt.
