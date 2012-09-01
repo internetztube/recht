@@ -124,7 +124,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | für den schriftlichen, graphischen oder praktischen Teil ……………….……….……… | 2,1 |
 | fachkundiger Beisitzer als Schriftführer ……………………………….…………..……. | 1,1 |
 | II. | Allgemein bildende höhere Schulen sowie die entsprechenden Schulen für Berufstätige |
-| 1. Hauptprüfung der Reifeprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-B): |
+| 1. Hauptprüfung der Reifeprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 | Vorsitzender …………………………………………………………………….….…… | 4,1 |
 | Schulleiter ………………………………………………………………………….…… | 3,5 |
 | Klassenvorstand ……………………………………………………………………..….. | 2,1 |
@@ -136,7 +136,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | für den mündlichen Teil (mit ergänzender Schwerpunktprüfung) ……………...….….... | 7,0 |
 | für den mündlichen Teil (mit fächerübergreifender Schwerpunktprüfung) (pro Fach) .... | 7,0 |
 | für den mündlichen Teil (mit Frage der Fachbereichsarbeit) …………………..……..… | 7,0 |
-| 2. Vorprüfung der Reifeprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-B): |
+| 2. Vorprüfung der Reifeprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 | Vorsitzender …………………………………………………………………………….. | 2,8 |
 | Schriftführer …………………………………………………………………………….. | 2,1 |
 | Prüfer: |
@@ -148,7 +148,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Für die pflichtige Vorprüfung: |
 | für den mündlichen Teil ………………………………………..…………..………… | 3,5 |
 | für den schriftlichen, graphischen oder praktischen Teil ……………..……..……….. | 6,3 |
-| 3. Externistenreifeprüfung (§ 42 SchUG bzw. § 42 SchUG-B): |
+| 3. Externistenreifeprüfung (§ 42 SchUG bzw. § 42 SchUG-BKV): |
 | a) Hauptprüfung: |
 | Vorsitzender ………………………………………………………..…………..…….. | 4,1 |
 | Schulleiter …………………………………………………………..…………..……. | 4,1 |
@@ -171,33 +171,33 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | für den mündlichen oder praktischen Teil ……………….……………………...…… | 2,1 |
 | für den schriftlichen Teil ………………………………...……………………..…….. | 2,8 |
 | Schriftführer in der Funktion des Klassenvorstandes ………………………..…..…... | 1,1 |
-| 4. Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-B): |
+| 4. Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-BKV): |
 | Vorsitzender ……………………………………………………………………….……. | 1,1 |
 | Prüfer: |
 | für den mündlichen oder praktischen Teil ………………………...………………..…… | 2,1 |
 | für den schriftlichen Teil ………………………………………………………….…….. | 2,8 |
 | fachkundiger Beisitzer als Schriftführer …………………………………………..…….. | 1,1 |
-| 5. Aufnahmsprüfungen und Einstufungsprüfungen (§ 3 Abs. 6, §§ 6 ff, § 26 Abs. 3, § 29 Abs. 5 und § 30 SchUG bzw. § 5 Abs. 3, §§ 9 ff und § 13 Abs. 2 SchUGB): |
+| 5. Aufnahmsprüfungen und Einstufungsprüfungen (§ 3 Abs. 6, §§ 6 ff, § 26 Abs. 3, § 29 Abs. 5 und § 30 SchUG bzw. § 5 Abs. 3, §§ 9 ff und § 13 Abs. 2 SchUG-BKV): |
 | Vorsitzender …………………………………………………………………………….. | 0,7 |
 | Prüfer: |
 | für den mündlichen oder praktischen Teil ………………………………………………. | 1,4 |
 | für den schriftlichen Teil …………………………………………………………...…… | 2,1 |
 | 6 Prüfungen für die Nostrifikation ausländischer Zeugnisse (§ 75 Abs. 4 SchUG): |
 | wie Z 4 |
-| 7. Zusatzprüfungen zur Reifeprüfung, die nicht im Rahmen der Reifeprüfung abgelegt werden (§ 41 SchUG bzw. § 41 SchUG-B): |
+| 7. Zusatzprüfungen zur Reifeprüfung, die nicht im Rahmen der Reifeprüfung abgelegt werden (§ 41 SchUG bzw. § 41 SchUG-BKV): |
 | wie Z 1 |
 | 8. Kolloquien an Gymnasien, Realgymnasien und Wirtschaftskundlichen Realgymnasien für Berufstätige: |
 | Prüfer: |
 | für die mündliche Prüfung ………………………………..……………….…………….. | 1,4 |
 | für die schriftliche, graphische oder praktische Prüfung ……………………...………… | 2,1 |
-| 9. Kommissionelle Prüfung (§ 71 Abs. 5 SchUG), Kolloquien an Schulen für Berufstätige (§ 62 Abs. 3 SchUG-B): |
+| 9. Kommissionelle Prüfung (§ 71 Abs. 5 SchUG), Kolloquien an Schulen für Berufstätige (§ 62 Abs. 3 SchUG-BKV): |
 | Vorsitzender …………………………………………………..………………………… | 1,4 |
 | Prüfer: |
 | für den mündlichen oder praktischen Teil ……………………………...……………….. | 1,4 |
 | für den schriftlichen Teil ……………………………………………..…………………. | 2,1 |
 | fachkundiger Beisitzer als Schriftführer ………………………………...………………. | 1,1 |
 | III. | Berufsbildende mittlere und höhere Schulen einschließlich der land- und forstwirtschaftlichen Schulen sowie der entsprechenden Schulen für Berufstätige: |
-| 1. Reife- und Diplomprüfung, Diplomprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-B): |
+| 1. Reife- und Diplomprüfung, Diplomprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 | Vorsitzender …………………………………………………………..………………… | 4,1 |
 | Schulleiter oder Abteilungsvorstand …………………………………………..………... | 3,5 |
 | Jahrgangsvorstand ………………….…………………………………………..……….. | 3,5 |
@@ -217,12 +217,12 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Prüfer: |
 | für den mündlichen Teil ……………………………………………………………..….. | 3,5 |
 | für den schriftlichen, graphischen oder praktischen Teil …………………………..…… | 6,3 |
-| 2a. Diplomarbeit (§ 34 Abs. 3 SchUG bzw. § 33 Abs. 3 SchUG-B): |
+| 2a. Diplomarbeit (§ 34 Abs. 3 SchUG bzw. § 33 Abs. 3 SchUG-BKV): |
 | Prüfer: |
 | a) für die Betreuung je Schüler (bis höchstens fünf Schüler je Prüfer) …………..…….. | 68,1 |
 | b) für die Korrektur und Beurteilung der Ergebnisse ……………………………...……. | 8,4 |
 | Bei mehreren Prüfern sind die Prüfungstaxen gemäß lit. a und b zu teilen. |
-| 2b. Abschlussarbeit (§ 34 Abs. 3 SchUG bzw. § 33 Abs. 3 SchUG-B): |
+| 2b. Abschlussarbeit (§ 34 Abs. 3 SchUG bzw. § 33 Abs. 3 SchUG-BKV): |
 | Prüfer: |
 | a) für die Betreuung je Schüler (bis höchstens fünf Schüler je Prüfer) ……………..….. | 55,9 |
 | b) für die Korrektur und Beurteilung der Ergebnisse………………………………..…... | 8,4 |
@@ -252,19 +252,19 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Prüfer: |
 | für den mündlichen Teil …………………………………………………..………….. | 2,1 |
 | für den schriftlichen, graphischen oder praktischen Teil ……………………..……… | 2,8 |
-| 4. Aufnahmsprüfungen und Einstufungsprüfungen (§ 3 Abs. 6, §§ 6 ff, § 26 Abs. 3 SchUG bzw. § 5 Abs. 3, §§ 9 ff und § 13 Abs. 2 SchUGB): |
+| 4. Aufnahmsprüfungen und Einstufungsprüfungen (§ 3 Abs. 6, §§ 6 ff, § 26 Abs. 3 SchUG bzw. § 5 Abs. 3, §§ 9 ff und § 13 Abs. 2 SchUG-BKV): |
 | Vorsitzender ……………………………………..……………………………………… | 0,7 |
 | Prüfer: |
 | für den mündlichen Teil ……………………………………………………..………….. | 1,4 |
 | für den schriftlichen, graphischen oder praktischen Teil ……………………………..… | 2,1 |
-| 5 Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-B): |
+| 5 Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-BKV): |
 | Vorsitzender ………………………………………………………………………..…… | 1,1 |
 | Prüfer: |
 | für den mündlichen Teil ……………………………………………………………..….. | 2,1 |
 | für den schriftlichen, graphischen oder |
 | praktischen Teil ……………………………………………………………………….… | 2,8 |
 | fachkundiger Beisitzer als Schriftführer ……………………………………………..….. | 1,1 |
-| 6. Abschlussprüfung (§ 34 Abs. 3 SchUG bzw. § 33 Abs. 3 SchUG-B): |
+| 6. Abschlussprüfung (§ 34 Abs. 3 SchUG bzw. § 33 Abs. 3 SchUG-BKV): |
 | Vorsitzender ……………………………………………………………………….……. | 4,1 |
 | Schulleiter oder Abteilungsvorstand ……………………………………………….…… | 3,5 |
 | Fachvorstand oder Werkstättenleiter ………………………..……………………...…… | 2,1 |
@@ -274,7 +274,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | für das gesamte Prüfungsgebiet "Projekt" für die ersten 10 Stunden …………………… | 11,1 |
 | (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt") für jede weitere Stunde ………………………………………………………………….. | 1,1 |
 | (bei mehreren Prüfern gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes "Projekt") für den mündlichen Teil ………………………………………………………………… | 3,5 |
-| 7. Externistenabschlussprüfung (§§ 42 ff SchUG bzw. §§ 42 ff SchUG-B): |
+| 7. Externistenabschlussprüfung (§§ 42 ff SchUG bzw. §§ 42 ff SchUG-BKV): |
 | a) Hauptprüfung: |
 | Vorsitzender …………………………………………………………………….……. | 4,1 |
 | Schulleiter oder Abteilungsvorstand …………………………………………….…… | 4,1 |
@@ -290,7 +290,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | Prüfer: |
 | für den mündlichen Teil ………………………………………………….……….….. | 2,1 |
 | für den schriftlichen, graphischen oder praktischen Teil ………………….…………. | 2,8 |
-| 8. Kommissionelle Prüfung (§ 71 Abs. 5 SchUG), Kolloquien an Schulen für Berufstätige (§ 62 Abs. 3 SchUG-B): |
+| 8. Kommissionelle Prüfung (§ 71 Abs. 5 SchUG), Kolloquien an Schulen für Berufstätige (§ 62 Abs. 3 SchUG-BKV): |
 | Vorsitzender …………………………………………………………………………….. | 1,4 |
 | Prüfer: |
 | für den mündlichen Teil ………………………………………………………………… | 1,4 |
@@ -303,7 +303,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | für die mündliche Prüfung ……………………………………………………...……….. | 1,4 |
 | für die schriftliche, graphische oder praktische Prüfung …………………………...…… | 2,1 |
 | IV. | Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik: |
-| 1. a) Reife- und Diplomprüfung sowie Diplomprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUGB): |
+| 1. a) Reife- und Diplomprüfung sowie Diplomprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 | Vorsitzender ……………………………………………………………………..…… | 4,1 |
 | Schulleiter ……………………………………………………………………….…… | 3,5 |
 | Klassenvorstand ……………………………………………………………………… | 2,1 |
@@ -311,21 +311,21 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | für den mündlichen Teil …………………………………………………………..….. | 3,5 |
 | für den schriftlichen Teil ………………………………………………………….…. | 6,3 |
 | für den praktischen Teil ……………………………………………………………… | 4,1 |
-| b) Vorprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-B): |
+| b) Vorprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 | Vorsitzender …………………………………………………………………….……. | 2,8 |
 | Prüfer der (mündlichen) Prüfung ………………………………………………….…. | 3,5 |
-| c) Diplomarbeit (§ 34 Abs. 3 SchUG bzw. § 33 Abs. 3 SchUG-B): |
+| c) Diplomarbeit (§ 34 Abs. 3 SchUG bzw. § 33 Abs. 3 SchUG-BKV): |
 | Prüfer: |
 | aa) für die Betreuung je Schüler (bis höchstens fünf Schüler je Prüfer) …….……… | 68,1 |
 | bb) für die Korrektur und Beurteilung der Ergebnisse ……………………….……… | 8,4 |
 | Bei mehreren Prüfern sind die Prüfungstaxen gemäß sublit. aa und bb zu teilen. |
-| 2. Eignungsprüfungen und Einstufungsprüfungen (§ 3 Abs. 6, §§ 6 ff, § 26 Abs. 3 SchUG bzw. § 5 Abs. 3, §§ 9 ff und § 13 Abs. 2 SchUG-B): |
+| 2. Eignungsprüfungen und Einstufungsprüfungen (§ 3 Abs. 6, §§ 6 ff, § 26 Abs. 3 SchUG bzw. § 5 Abs. 3, §§ 9 ff und § 13 Abs. 2 SchUG-BKV): |
 | Vorsitzender …………………………………………………………………………….. | 0,7 |
 | Prüfer: |
 | für den mündlichen Teil oder praktischen Teil ………………………………....…….… | 1,4 |
 | (sofern im praktischen Teil der Eignungsprüfung mehrere Prüfer beteiligt sind, gebührt dieser Betrag jedem Prüfer) |
 | für den schriftlichen Teil ………………………………………………………………... | 2,1 |
-| 3. Externistenreife- und Diplomprüfung sowie Externistendiplomprüfung (§ 42 SchUG bzw. § 42 SchUG-B): |
+| 3. Externistenreife- und Diplomprüfung sowie Externistendiplomprüfung (§ 42 SchUG bzw. § 42 SchUG-BKV): |
 | Hauptprüfung: |
 | Vorsitzender ……………………………………………………………………….……. | 4,1 |
 | Schulleiter ………………………………………………………………………………. | 4,1 |
@@ -343,7 +343,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | für den mündlichen Teil ……………………………………………………...…………. | 2,1 |
 | für den schriftlichen Teil ……………………………………………………...………… | 2,8 |
 | für den praktischen Teil …………………………………………………………………. | 2,1 |
-| 4. Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-B): |
+| 4. Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-BKV): |
 | Vorsitzender …………………………………………………………..………………… | 1,1 |
 | Prüfer: |
 | für den mündlichen oder praktischen Teil ………………………………………………. | 2,1 |
@@ -351,7 +351,7 @@ Für die Abgeltung von Prüfungen von Studierenden, die ein Lehramtsstudium an e
 | fachkundiger Beisitzer als Schriftführer ………………………………………………… | 1,1 |
 | 5. Prüfungen für Nostrifikationen von ausländischen Zeugnissen § 75 Abs. 4 SchUG: |
 | wie Z 4 |
-| 6. Kommissionelle Prüfungen (§ 71 Abs. 5 SchUG), Kolloquien an Schulen für Berufstätige (§§ 23 und 62 Abs. 3 SchUG-B): |
+| 6. Kommissionelle Prüfungen (§ 71 Abs. 5 SchUG), Kolloquien an Schulen für Berufstätige (§§ 23 und 62 Abs. 3 SchUG-BKV): |
 | Vorsitzender …………………………………………………………..………………… | 1,4 |
 | Prüfer: |
 | für den mündlichen oder praktischen Teil ……………………………...……………….. | 1,4 |
