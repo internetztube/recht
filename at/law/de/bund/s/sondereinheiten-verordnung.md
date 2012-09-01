@@ -46,14 +46,14 @@ language_status: "official"
 (3) Sondereinheiten nach § 1 Z 1, 4 und 5 können eine Amtshandlung jederzeit und in jedem Umfang einer anderen örtlich zuständigen Sicherheitsbehörde abgeben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12066590","since":"1998-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40142182","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
-§ 9. Die Bundespolizeidirektionen, Bezirksverwaltungsbehörden und Sicherheitsdirektionen haben die Generaldirektion für die öffentliche Sicherheit (Sondereinheit) über Sachverhalte in Kenntnis zu setzen, die für die Erfüllung der Aufgaben der Sondereinheit maßgeblich sein können.
+§ 9. Die Bezirksverwaltungsbehörden und Landespolizeidirektionen haben die Generaldirektion für die öffentliche Sicherheit (Sondereinheit) über Sachverhalte in Kenntnis zu setzen, die für die Erfüllung der Aufgaben der Sondereinheit maßgeblich sein können.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12066591","since":"1998-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40142183","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
-§ 10. Die Sondereinheiten haben von ihrem Einschreiten die örtlich zuständige Sicherheitsdirektion zu verständigen, soweit dies erforderlich ist, um die Erfüllung der Aufgabe sicherzustellen und um Doppelgleisigkeiten zu vermeiden.
+§ 10. Die Sondereinheiten haben von ihrem Einschreiten die örtlich zuständige Landespolizeidirektion zu verständigen, soweit dies erforderlich ist, um die Erfüllung der Aufgabe sicherzustellen und um Doppelgleisigkeiten zu vermeiden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40142184","since":"2012-08-31","amended_by":"BGBl. II Nr. 287/2012"} -->
