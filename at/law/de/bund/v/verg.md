@@ -92,11 +92,11 @@ language_status: "official"
 (2) Die Statuten haben die Zusammensetzung und die Art der Bestellung der Mitglieder der Schlichtungseinrichtung unter Bedachtnahme auf deren Unbefangenheit zu regeln. Den Streitparteien ist beiderseitiges Gehör zu gewähren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40029820","since":"2002-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40139163","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Vereinsbehörden, Verfahren**
-§ 9. (1) Vereinsbehörde im Sinne dieses Bundesgesetzes ist in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese.
-(2) Über Berufungen gegen Bescheide nach diesem Bundesgesetz entscheidet die Sicherheitsdirektion in letzter Instanz.
+§ 9. (1) Vereinsbehörde im Sinne dieses Bundesgesetzes ist in erster Instanz die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion.
+(2) Über Berufungen gegen Bescheide nach diesem Bundesgesetz entscheidet die Landespolizeidirektion in letzter Instanz.
 (3) Die örtliche Zuständigkeit richtet sich, sofern nicht anderes bestimmt ist (§ 19 Abs. 2), nach dem in den Statuten angegebenen Vereinssitz.
 
 ## § 10
@@ -147,7 +147,7 @@ language_status: "official"
 § 15. Personenbezogene Daten gemäß § 16 Abs. 1 dürfen die Vereinsbehörden im Interesse der Offenlegung der für den Rechtsverkehr bedeutsamen Tatsachen sowie im Interesse der Ausschließlichkeit der Vereinsnamen (§ 4 Abs. 1) auch dann verwenden, wenn es sich im Hinblick auf den aus seinem Namen erschließbaren Zweck eines Vereins (§ 4 Abs. 1) um besonders schutzwürdige Daten im Sinne von § 4 Z 2 DSG 2000, BGBl. I Nr. 165/1999, handelt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40029827","since":"2002-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40139164","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Lokales Vereinsregister**
 § 16. (1) Die Vereinsbehörden erster Instanz haben für die in ihrem örtlichen Wirkungsbereich ansässigen Vereine folgende Vereinsdaten in einem Register evident zu halten:
@@ -171,7 +171,7 @@ language_status: "official"
 (2) Die Vereinsbehörde hat ihr bekannt gewordene Änderungen eingetragener Tatsachen gemäß Abs. 1 im Register entsprechend ersichtlich zu machen, im Fall der Unzulässigkeit hat sie die betreffende Eintragung zu löschen. Ersetzte oder gelöschte Eintragungen werden dadurch zu historischen Eintragungen. Mit der Eintragung einer Vereinsauflösung gemäß Abs. 1 Z 12, im Fall einer Abwicklung mit der Eintragung ihrer Beendigung gemäß Abs. 1 Z 16, endet die Rechtspersönlichkeit des Vereins (§ 27) und werden alle eingetragenen Tatsachen zu historischen Eintragungen. Historische Eintragungen sind zu kennzeichnen, sie müssen lesbar und abfragbar bleiben.
 (3) Nach Ablauf von zehn Jahren ab dem Ende der Rechtsfähigkeit eines Vereins hat die Vereinsbehörde alle im Vereinsregister verarbeiteten Daten endgültig zu löschen.
 (4) Schreibfehler oder diesen gleichzuhaltende, offenbar auf einem Versehen oder offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhende Unrichtigkeiten einer Eintragung sind auf Antrag oder von Amts wegen zu berichtigen.
-(5) Bei den Sicherheitsdirektionen geführte Evidenzen beziehungsweise Datenanwendungen dürfen solange weitergeführt werden, bis das Zentrale Vereinsregister seinen Betrieb aufnimmt. Die Sicherheitsdirektionen sind ermächtigt, bei In-Kraft-Treten dieses Bundesgesetzes verarbeitete Registerdaten im Sinne des Abs. 1 an die Vereinsbehörden erster Instanz - soweit technisch möglich und sinnvoll - zu übermitteln. Die Vereinsbehörden erster Instanz sind ermächtigt, ihnen übermittelte Daten für Zwecke ihres Lokalen Vereinsregisters zu verwenden.
+(5) Bei den Landespolizeidirektionen geführte Evidenzen beziehungsweise Datenanwendungen dürfen solange weitergeführt werden, bis das Zentrale Vereinsregister seinen Betrieb aufnimmt. Die Landespolizeidirektionen sind ermächtigt, bei In-Kraft-Treten dieses Bundesgesetzes verarbeitete Registerdaten im Sinne des Abs. 1 an die Vereinsbehörden erster Instanz - soweit technisch möglich und sinnvoll - zu übermitteln. Die Vereinsbehörden erster Instanz sind ermächtigt, ihnen übermittelte Daten für Zwecke ihres Lokalen Vereinsregisters zu verwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40096500","since":"2008-07-01","amended_by":"BGBl. I Nr. 45/2008"} -->
@@ -330,7 +330,7 @@ haben.
 (6) Stellt sich nach Beendigung des Vereins (§ 27) heraus, dass (noch weitere) Abwicklungsmaßnahmen erforderlich sind, so ist gemäß §§ 29 Abs. 3 und 4 sowie 30 Abs. 1 bis 5 vorzugehen. Für die Zeit der Nachabwicklung lebt der Verein vorübergehend wieder auf. Die entsprechenden Eintragungen im Vereinsregister sind vorzunehmen; für die Eintragung der Beendigung der Nachabwicklung gilt Abs. 5 letzter Satz sinngemäß.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40050272","since":"2006-04-01","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 31","id":"NOR40139165","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **7. Abschnitt**
 **Straf-, Übergangs- und Schlussbestimmungen**
@@ -346,7 +346,7 @@ haben.
   - d) die Mitteilung der Beendigung der Abwicklung nach freiwilliger Auflösung des Vereins unterlässt (§ 30 Abs. 5 in Verbindung mit § 28 Abs. 2) oder
   - e) die ZVR-Zahl nicht gemäß § 18 Abs. 3 letzter Satz verwendet oder
 - 5. als Abwickler die Mitteilung der Beendigung der Abwicklung nach freiwilliger Auflösung des Vereins unterlässt (§ 30 Abs. 5)
-begeht - wenn die Tat nicht von den Strafgerichten zu verfolgen ist - eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion von dieser, mit Geldstrafe bis zu 218 Euro, im Wiederholungsfall mit Geldstrafe bis zu 726 Euro zu bestrafen.
+begeht – wenn die Tat nicht von den Strafgerichten zu verfolgen ist – eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 218 Euro, im Wiederholungsfall mit Geldstrafe bis zu 726 Euro zu bestrafen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40029843","since":"2002-07-01"} -->

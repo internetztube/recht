@@ -101,11 +101,11 @@ language_status: "official"
 § 15. Die Anordnungen der §§ 13 und 14 gelten auch für öffentliche Aufzüge.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12015841","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 16","id":"NOR40139169","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 16. Unter der in diesem Gesetz erwähnten Behörde ist in der Regel zu verstehen:
-- a) an Orten, die zum Wirkungsbereich einer Bundespolizeibehörde gehören, diese Behörde;
-- b) am Sitze des Landeshauptmannes, wenn sich dort keine Bundespolizeibehörde befindet, die Sicherheitsdirektion;
+- a) an Orten, die zum Gebiet einer Gemeinde gehören, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion;
+- b) am Sitze des Landeshauptmannes, wenn es sich dabei nicht um das Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, handelt, die Landespolizeidirektion;
 - c) an allen anderen Orten die Bezirksverwaltungsbehörde.
 
 ## § 17
@@ -114,14 +114,14 @@ language_status: "official"
 § 17. Bei dringender Gefahr für die öffentliche Ordnung und Sicherheit ist jedoch auch jede andere Behörde, die für deren Aufrechterhaltung zu sorgen hat, berechtigt, eine Versammlung, die gegen die Vorschriften dieses Gesetzes veranstaltet oder abgehalten wird, zu untersagen oder aufzulösen, wovon die nach § 16 zuständige Behörde immer sogleich zu verständigen ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12015842","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 18","id":"NOR40139170","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 18. Über Berufungen gegen Verfügungen der Bezirksverwaltungsbehörden und Bundespolizeidirektionen entscheidet die Sicherheitsdirektion in letzter Instanz. Über Berufungen gegen Verfügungen der Sicherheitsdirektionen gemäß § 16 lit. b entscheidet der Bundesminister für Inneres.
+§ 18. Über Berufungen gegen Verfügungen der Bezirksverwaltungsbehörden und Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, entscheidet die Landespolizeidirektion in letzter Instanz. Über Berufungen gegen Verfügungen der Landespolizeidirektionen gemäß § 16 lit. b entscheidet der Bundesminister für Inneres.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40034325","since":"2002-09-01","amended_by":"BGBl. I Nr. 127/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40139171","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 19. Übertretungen dieses Gesetzes sind, insofern darauf das allgemeine Strafgesetz keine Anwendung findet, von der Bezirksverwaltungsbehörde, im Amtsgebiet einer Bundespolizeibehörde aber von dieser Behörde, mit Arrest bis zu sechs Wochen oder mit Geldstrafe bis zu 720 Euro zu ahnden.
+§ 19. Übertretungen dieses Gesetzes sind, insofern darauf das allgemeine Strafgesetz keine Anwendung findet, von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber von der Landespolizeidirektion, mit Arrest bis zu sechs Wochen oder mit Geldstrafe bis zu 720 Euro zu ahnden.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40034326","since":"2002-09-01","amended_by":"BGBl. I Nr. 127/2002"} -->
