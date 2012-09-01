@@ -13,9 +13,9 @@ language_status: "official"
 # Festsetzung einer pauschalierten Aufwandsentschädigung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12096467","since":"1973-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40142191","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
-§ 1. Den Wachebeamten des Gendarmeriedienstes, des Sicherheitswachdienstes, des Wachdienstes in Polizeigefangenenhäusern, des Kriminaldienstes und des Kriminal-Vorbereitungsdienstes sowie den Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden gebührt für jede dienstliche Tätigkeit während der Nachtstunden (22.00 bis 06.00 Uhr) eine Aufwandsentschädigung.
+§ 1. Den Beamten des rechtskundigen Dienstes bei den Landespolizeidirektionen gebührt für jede dienstliche Tätigkeit während der Nachtstunden (22.00 bis 06.00 Uhr) eine Aufwandsentschädigung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40024951","since":"2002-01-01","amended_by":"BGBl. II Nr. 389/2001"} -->
