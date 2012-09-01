@@ -141,14 +141,14 @@ In diesem Fall ist lediglich die Zahl der Fahrgäste anzugeben.
 § 12. Die Kontrollorgane haben Zuwiderhandlungen, die auf dem Gebiet der Republik Österreich von einem Verkehrsunternehmer mit Niederlassung im Gebiet einer anderen Vertragspartei oder dessen Lenker begangen werden, der zuständigen österreichischen Behörde bekanntzugeben. Der Bundesminister für öffentliche Wirtschaft und Verkehr hat die zuständigen Stellen der betreffenden Vertragspartei hievon sowie gegebenenfalls auch über die getroffenen Maßnahmen zu unterrichten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12150985","since":"1988-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40138700","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Abschnitt 8**
 **Behördenzuständigkeit**
 § 13. (1) Für die auf Grund dieses Bundesgesetzes durchzuführenden Amtshandlungen und für die Durchführung der Verwaltungsstrafverfahren wegen Übertretungen im Sinne des § 11 ist, sofern in diesem Bundesgesetz nicht anderes bestimmt ist,
 - 1. in erster Instanz
   - a) die Bezirksverwaltungsbehörde,
-  - b) im örtlichen Wirkungsbereich einer Bundespolizeibehörde diese,
+  - b) im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion,
 - 2. in zweiter Instanz der Landeshauptmann zuständig.
 (2) An der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörde und den Landeshauptmann haben die Organe der Zollämter und der Zollwache sowie die Organe der Straßenaufsicht (§ 97 Abs. 1 StVO 1960) mitzuwirken. Diese Organe haben
 - 1. die Einhaltung der Vorschriften dieses Bundesgesetzes sowie des ASOR nach Maßgabe dieses Bundesgesetzes auf Straßen mit öffentlichem Verkehr zu überwachen und
