@@ -16,7 +16,7 @@ language_status: "official"
 <!-- {"label":"Art. 1","id":"NOR40148194","since":"2012-09-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Artikel I**
-(1) Die Verwaltungsverfahrensgesetze (Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, Verwaltungsstrafgesetz 1991 - VStG und Verwaltungsvollstreckungsgesetz 1991 - VVG) regeln das Verfahren der nachstehend bezeichneten Verwaltungsorgane, soweit sie behördliche Aufgaben besorgen und im Folgenden nicht anderes bestimmt ist.
+(1) Die Verwaltungsverfahrensgesetze (Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, Verwaltungsstrafgesetz 1991 – VStG und Verwaltungsvollstreckungsgesetz 1991 – VVG) regeln das Verfahren der nachstehend bezeichneten Verwaltungsorgane, soweit sie behördliche Aufgaben besorgen und im Folgenden nicht anderes bestimmt ist.
 (2) Von den Verwaltungsverfahrensgesetzen sind anzuwenden:
 A. das AVG und das VStG – unbeschadet der lit. F – auf das behördliche Verfahren
 - 1. der Behörden der allgemeinen staatlichen Verwaltung in den Ländern;
@@ -24,12 +24,12 @@ A. das AVG und das VStG – unbeschadet der lit. F – auf das behördliche Verf
 - 3. der Organe der Städte mit eigenem Statut;
 - 4. der Organe der Bundesanstalt „Statistik Österreich“;
 - 5. des Österreichischen Staatsarchives;
-- 6. der Bundespolizeidirektionen;
-- 7. der Sicherheitsdirektionen;
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 50/2012)
+- 7. der Landespolizeidirektionen;
 - 8. der Landes- und Bezirksschulräte;
 - 9. des Bundesdenkmalamtes;
 - 10. des Bundeseinigungsamtes und der Schlichtungsstellen (§§ 141 und 144 ArbVG);
-- 11. der Entgeltberechnungsausschüsse und der Berufungskommission für Heimarbeit;
+- 11. (Anm.: aufgehoben durch BGBl. I Nr. 50/2012)
 - 12. der Zollämter, der Finanzämter und des unabhängigen Finanzsenates;
 - 13. des Berufungssenates nach § 64 Abs. 2 Börsegesetz 1989, BGBl. Nr. 555;
 - 14. der Einigungs- und der Obereinigungskommissionen;
@@ -59,12 +59,12 @@ C. das AVG auf das behördliche Verfahren
 - 36. der Datenschutzkommission;
 - 37. des Bundesvergabeamtes;
 D. das AVG, dessen § 64 jedoch nur, wenn nicht anderes ausdrücklich bestimmt ist, auf das behördliche Verfahren
-- 38. der Landesgeschäftsstellen und der regionalen Geschäftsstellen des Arbeitsmarktservice, des Bundesamtes für Sozial- und Behindertenwesen und der Bundesberufungskommission für Sozialentschädigungs- und Behindertenangelegenheiten;
+- 38. der Landesgeschäftsstellen und der regionalen Geschäftsstellen des Arbeitsmarktservice, des Bundesamtes für Soziales und Behindertenwesen und der Bundesberufungskommission für Sozialentschädigungs- und Behindertenangelegenheiten;
 - 39. der Arbeitsinspektorate;
 - 40. der Land- und Forstwirtschaftsinspektionen;
 E. das VStG auf das Verwaltungsstrafverfahren
 - 41. der Agrarbehörden;
-- 42. der Landesgeschäftsstellen und der regionalen Geschäftsstellen des Arbeitsmarktservice und des Bundesamtes für Sozial- und Behindertenwesen;
+- 42. der Landesgeschäftsstellen und der regionalen Geschäftsstellen des Arbeitsmarktservice und des Bundesamtes für Soziales und Behindertenwesen;
 F. das VVG auf das behördliche Verfahren der unter den Z 1, 3, 6 und 7 genannten Organe in den Angelegenheiten der Verwaltungsvollstreckung.
 (3) Das AVG, das VStG und das VVG sind auf das behördliche Verfahren der Bundesminister in allen Fällen anzuwenden, in denen sie als erste Instanz einschreiten, sowie in allen jenen Fällen, in denen sie sachlich in Betracht kommende Oberbehörde oder im Instanzenzug übergeordnete Behörde sind und das unmittelbar untergeordnete Verwaltungsorgan nach einem der Verwaltungsverfahrensgesetze vorzugehen hatte.
 (4) Soweit nicht ausdrücklich anderes bestimmt ist, sind die Verwaltungsverfahrensgesetze nicht anzuwenden:
