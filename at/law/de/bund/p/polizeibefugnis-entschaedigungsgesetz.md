@@ -125,11 +125,11 @@ Schäden im Sinne des § 1 verursacht worden sind, hat der Bund im Umfang und un
 (3) Im übrigen gelten hiefür die Bestimmungen dieses Bundesgesetzes mit der Maßgabe, daß an die Stelle des Bundesministers für Inneres im Rahmen ihrer Zuständigkeit die Bundesminister für Justiz und für Finanzen zu treten haben. Sie können mit der Feststellung des maßgeblichen Sachverhaltes ihnen nachgeordnete Behörden beauftragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40021165","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40138839","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-| IV. ABSCHNITT |
+**IV. ABSCHNITT**
 **Straf- und Schlußbestimmungen**
-§ 16. (1) Wer der Meldepflicht nach § 4 Abs. 2 nicht fristgerecht nachkommt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
+§ 16. (1) Wer der Meldepflicht nach § 4 Abs. 2 nicht fristgerecht nachkommt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 (2) Bei der Bemessung der Strafe ist insbesondere auf die Schwere des den Täter treffenden Vorwurfes und auf die Höhe der nicht mitgeteilten Versicherungsleistung Bedacht zu nehmen.
 
 ## § 17
