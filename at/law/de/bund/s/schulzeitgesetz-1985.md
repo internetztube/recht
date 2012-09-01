@@ -55,13 +55,13 @@ language_status: "official"
 (2) Der Unterricht darf in der Regel nicht vor 8.00 Uhr beginnen. Eine Vorverlegung des Unterrichtsbeginnes auf frühestens 7.00 Uhr durch den Schulgemeinschaftsausschuß oder das Schulforum oder das Klassenforum ist zulässig, wenn dies mit Rücksicht auf Fahrschüler oder aus anderen wichtigen Gründen, die durch die Stundenplangestaltung nicht beseitigt werden können, notwendig ist. Der Unterricht darf nicht länger als bis 18.00 Uhr, ab der 9. Schulstufe nicht länger als bis 19.00 Uhr dauern. Am Samstag darf der Unterricht längstens bis 12.45 Uhr dauern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40067229","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 4","id":"NOR40138419","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **Unterrichtstunden und Pausen**
 § 4. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Aus zwingenden Gründen - insbesondere wegen der Erreichung von fahrplanmäßigen Verkehrsmitteln durch eine überwiegende Zahl von Schülern - kann die Schulbehörde erster Instanz die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen durch Verordnung mit 45 Minuten festsetzen.
 (2) Zwischen den einzelnen Unterrichtsstunden sind ausreichende Pausen in der Dauer von mindestens fünf Minuten vorzusehen. In der Mittagszeit ist eine ausreichende Pause zur Einnahme eines Mittagessens und zur Vermeidung von Überanstrengung der Schüler festzusetzen. Wenn es die Art des Unterrichtsgegenstandes oder die Stundenplangestaltung erfordern, können bis zur 8. Schulstufe höchstens zwei, ab der 9. Schulstufe höchstens drei Unterrichtsstunden ohne Pause aneinander anschließen.
 (3) Unterrichtsstunden, in denen Schüler praktisch tätig sind, können in dem nach der Art des Unterrichtsgegenstandes notwendigen Ausmaß aneinander anschließen, wobei den Schülern die erforderlichen Ruhepausen entsprechend dem Arbeitsablauf einzeln oder in Gruppen zu gewähren sind.
-(4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule oder der Polytechnischen Schule geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche dem im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
+(4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche dem im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40096108","since":"2008-01-01","amended_by":"BGBl. I Nr. 29/2008"} -->
