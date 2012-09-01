@@ -102,6 +102,12 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 (3) Im Rahmen der Betreuung sind von der Prüferin oder vom Prüfer die für die Dokumentation der Arbeit erforderlichen Aufzeichnungen, insbesondere Vermerke über die Durchführung von Gesprächen im Zuge der Betreuung der Arbeit, zu führen. Die Aufzeichnungen sind dem Prüfungsprotokoll anzuschließen.
 (4) Die Dauer der Präsentation und der Diskussion hat höchstens 15 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40141684","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Prüfungstermine der Diplomarbeit**
+§ 10. Die erstmalige Abgabe der schriftlichen Diplomarbeit hat bis spätestens vier Wochen vor Beginn der Klausurprüfung sowohl in digitaler als auch in zweifach ausgedruckter Form zu erfolgen. Die Zeiträume für die Abgabe der schriftlichen Arbeit im Falle der Wiederholung der Diplomarbeit sind die erste Unterrichtswoche, die ersten fünf Unterrichtstage im Dezember und die letzten fünf Unterrichtstage im März.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40140004","since":"2012-09-01"} -->
 
@@ -222,6 +228,18 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 **Diplomarbeit**
 § 24. Das Prüfungsgebiet „Diplomarbeit“ umfasst die fachtheoretischen und die fachpraktischen Pflichtgegenstände der jeweiligen Fachrichtung oder des jeweiligen Ausbildungszweiges oder des jeweiligen Ausbildungsschwerpunktes.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR40141685","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 25. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Deutsch“ gemäß § 12 Abs. 1 Z 1 oder
+  - b) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
+- 3. eine 300 Minuten dauernde schriftliche Klausurarbeit im Prüfungsgebiet „Fachtheorie“.
+(2) Das Prüfungsgebiet „Fachtheorie“ gemäß Abs. 1 Z 3 umfasst einen oder zwei fachtheoretische Pflichtgegenstände (Zuteilungsgegenstände) im Gesamtausmaß von mindestens vier Wochenstunden in der vorletzten und letzten Schulstufe, die von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe durch Anschlag in der Schule bekannt zu machen sind.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40140019","since":"2012-09-01"} -->
 
@@ -251,6 +269,19 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 - 1. Den gewählten Ausbildungsschwerpunkt oder
 - 2. den gewählten Ausbildungsschwerpunkt und den Pflichtgegenstand „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“ oder
 - 3. höchstens zwei Pflichtgegenstände des Stammbereiches „Produktentwicklung und Produktion“ und einen weiteren Pflichtgegenstand.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40141686","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 28. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen“ und die Lehrstoffbereiche „Kaufvertrag“, „Personalwesen und Mitarbeiterführung“, „Unternehmensführung inkl. rechtliche Grundlagen“, „Gewerbe“, „Finanzierung und Investition“, „Kreditinstitute“, „Wertpapiere“, „Vertriebscontrolling“ und „Marketing“ des Pflichtgegenstandes „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40140022","since":"2012-09-01"} -->
@@ -287,6 +318,19 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 **Reife- und Diplomprüfung an der Höheren Lehranstalt für künstlerische Gestaltung**
 **Diplomarbeit**
 § 30. Das Prüfungsgebiet „Diplomarbeit“ umfasst den gewählten Ausbildungsschwerpunkt.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40141687","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 31. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen“ und die Lehrstoffbereiche „Kaufvertrag“, „Personalwesen und Mitarbeiterführung“, „Unternehmensführung inkl. rechtliche Grundlagen“, „Gewerbe“, „Finanzierung und Investition“, „Kreditinstitute“ und „Bausteine des Businessplanes“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40140025","since":"2012-09-01"} -->
@@ -329,6 +373,19 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
   - a) „Betriebs- und Volkswirtschaft“ oder
   - b) „Tourismusgeografie und Reisewirtschaft“ oder
   - c) „Tourismus, Marketing und Reisebüro“.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40141688","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 35. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch“ oder „Weitere lebende Fremdsprache(n) (mit Bezeichnung der Fremdsprache)“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die Lehrstoffbereiche „Kaufvertrag“, „Unternehmensführung inkl. Personalmanagement“, „Unternehmen“, „Finanzierung und Investition“ und „Inner- und außerbetriebliche Kontrollinstrumente“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40140029","since":"2012-09-01"} -->
@@ -387,6 +444,19 @@ wobei die zur Klausurarbeit gemäß § 35 Abs. 1 Z 2 lit. a bzw. zur mündlichen
   - a) „Betriebs- und Volkswirtschaft“ oder
   - b) „Ernährung“.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR40141689","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 39. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch“ oder „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die Lehrstoffbereiche „Kaufvertrag“, „Unternehmensführung inkl. rechtliche Grundlagen“, „Rechtsformen der Unternehmung“, „Personalentwicklung“, „Kreditinstitute“, „Wertpapiere“, „Investition und Finanzierung“, „Marketing“ und „Außenhandel“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40140033","since":"2012-09-01"} -->
 
@@ -437,6 +507,19 @@ wobei die zur Klausurarbeit gemäß § 39 Abs. 1 Z 2 lit. a bzw. zur mündlichen
   - h) „Politische Bildung und Recht“ oder
   - i) „Food Beverage Cateringmanagement“.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR40141690","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 42. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch“ oder „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die Lehrstoffbereiche „Kaufvertrag“, „Unternehmensführung inkl. rechtliche Grundlagen“, „Rechtsformen der Unternehmung“, „Personalentwicklung“, „Kreditinstitute“, „Wertpapiere“, „Investition und Finanzierung“, „Marketing“ und „Außenhandel“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40140036","since":"2012-09-01"} -->
 
@@ -479,6 +562,19 @@ wobei die zur Klausurarbeit gemäß § 42 Abs. 1 Z 2 lit. a bzw. zur mündlichen
 - 5. „Umwelttechnologien und Innovation“ oder
 - 6. „Lebensraumgestaltung und Raumplanung“.
 
+## § 45
+<!-- {"label":"§ 45","id":"NOR40141691","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 45. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die Lehrstoffbereiche „Kaufvertrag“, „Unternehmensführung inkl. rechtliche Grundlagen“, „Rechtsformen der Unternehmung“, „Personalentwicklung“, „Kreditinstitute“, „Wertpapiere“, „Investition und Finanzierung“, „Marketing“ und „Außenhandel“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40140039","since":"2012-09-01"} -->
 
@@ -513,6 +609,23 @@ wobei die zur Klausurarbeit gemäß § 42 Abs. 1 Z 2 lit. a bzw. zur mündlichen
 - 1. Die Pflichtgegenstände „Betriebswirtschaft“ sowie „Rechnungswesen und Controlling“ und
 - 2. den gewählten Ausbildungsschwerpunkt oder die gewählte Fachrichtung.
 (2) Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten umfasst das Prüfungsgebiet „Diplomarbeit“ zusätzlich zu Abs. 1 einen Pflichtgegenstand des Stammbereiches (ausgenommen den Pflichtgegenstand „Bewegung und Sport“).
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR40141692","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 48. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
+- 3. eine Klausurarbeit im Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ (360 Minuten, schriftlich).
+An der Zweisprachigen Bundeshandelsakademie in Klagenfurt umfasst die Klausurprüfung abweichend von Z 1 nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß Abs. 1 z 1 lit. a oder im Prüfungsgebiet „Slowenisch“ (standardisiert, 300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch einschließlich Wirtschaftssprache“ oder „Lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“.
+(3) Das Prüfungsgebiet „Angewandte Mathematik“ gemäß Abs. 1 Z 2 lit. b umfasst den Pflichtgegenstand „Mathematik und Angewandte Mathematik“.
+(4) Das Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ gemäß Abs. 1 Z 3 umfasst
+- 1. die Pflichtgegenstände „Betriebswirtschaft“ sowie „Rechnungswesen und Controlling“ und
+- 2. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Businesstraining, Projekt- und Qualitätsmanagement, Übungsfirma und Case Studies“.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40140042","since":"2012-09-01"} -->
@@ -560,6 +673,32 @@ wobei die zur Klausurarbeit gemäß § 42 Abs. 1 Z 2 lit. a bzw. zur mündlichen
 **Diplomarbeit**
 § 50. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände oder den Freigegenstandsbereich „Früherziehung“.
 (2) Für die Kombination von Unterrichtsgegenständen bzw. -bereichen gemäß Abs. 1 hat die Schulleiterin oder der Schulleiter innerhalb der ersten acht Wochen der letzten Schulstufe geeignete Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40141693","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 51. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+  - a) zwei Klausurarbeiten in den Prüfungsgebieten
+    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
+    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
+eine Klausurarbeit im Prüfungsgebiet
+    - cc) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
+    - dd) „Didaktik“ oder
+  - b) eine Klausurarbeit im Prüfungsgebiet
+    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
+eine Klausurarbeit im Prüfungsgebiet
+    - cc) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
+    - dd) „Didaktik“ oder
+  - c) zwei Klausurarbeiten in den Prüfungsgebieten
+    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
+    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3.
+(2) Das Prüfungsgebiet „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ gemäß Abs. 1 Z 2 darf nur gewählt werden, wenn der vom Prüfungsgebiet umfasste Pflichtgegenstand nicht bereits gemäß § 50 zur Diplomarbeit gewählt wurde.
+(3) Das Prüfungsgebiet „Didaktik“ gemäß Abs. 1 Z 2 darf nur gewählt werden, wenn der vom Prüfungsgebiet umfasste Pflichtgegenstand nicht bereits gemäß § 50 zur Diplomarbeit gewählt wurde.
+(4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 Z 2 lit. c ist nur dann zulässig, wenn zumindest ein einem Prüfungsgebiet gemäß § 52 Abs. 1 Z 2 korrespondierender Pflichtgegenstand gemäß § 50 zur Diplomarbeit gewählt wurde.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40140045","since":"2012-09-01"} -->
@@ -653,6 +792,32 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
 **Diplomarbeit**
 § 56. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände.
 (2) Für die Kombination von Pflichtgegenständen gemäß Abs. 1 hat die Schulleiterin oder der Schulleiter innerhalb der ersten acht Wochen der letzten Schulstufe geeignete Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40141694","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 57. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+  - a) zwei Klausurarbeiten in den Prüfungsgebieten
+    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
+    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
+eine Klausurarbeit im Prüfungsgebiet
+    - cc) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
+    - dd) „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ oder
+  - b) eine Klausurarbeit im Prüfungsgebiet
+    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
+eine Klausurarbeit im Prüfungsgebiet
+    - cc) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
+    - dd) „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ oder
+  - c) zwei Klausurarbeiten in den Prüfungsgebieten
+    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
+    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3.
+(2) Das Prüfungsgebiet „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ gemäß Abs. 1 Z 2 darf nur gewählt werden, wenn der vom Prüfungsgebiet umfasste Pflichtgegenstand nicht bereits gemäß § 56 zur Diplomarbeit gewählt wurde.
+(3) Das Prüfungsgebiet „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ gemäß Abs. 1 Z 2 darf nur gewählt werden, wenn der vom Prüfungsgebiet umfasste Pflichtgegenstand nicht bereits gemäß § 56 zur Diplomarbeit gewählt wurde.
+(4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 Z 2 lit. c ist nur dann zulässig, wenn zumindest ein einem Prüfungsgebiet gemäß § 58 Abs. 1 Z 2 korrespondierender Pflichtgegenstand gemäß § 56 zur Diplomarbeit gewählt wurde.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40140051","since":"2012-09-01"} -->
@@ -777,6 +942,20 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
 **Diplomarbeit**
 § 65. Das Prüfungsgebiet „Diplomarbeit“ umfasst die fachtheoretischen Pflichtgegenstände der jeweiligen Fachrichtung oder des jeweiligen Ausbildungsschwerpunktes sowie die Einbeziehung von Laboratorien.
 
+## § 66
+<!-- {"label":"§ 66","id":"NOR40141695","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Klausurprüfung**
+§ 66. (1) Die Klausurprüfung umfasst:
+- 1. Eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
+- 3. eine Klausurarbeit im Prüfungsgebiet „Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 3 umfasst
+- 1. den Pflichtgegenstand „Betriebswirtschaft und Rechnungswesen“ oder
+- 2. bei schulautonomer Zusammenfassung mit anderen Pflichtgegenständen die Teilbereiche „Betriebswirtschaft“ und „Rechnungswesen“ dieses schulautonomen Pflichtgegenstandes.
+
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40140060","since":"2012-09-01"} -->
 
@@ -816,3 +995,9 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
 - 1. über die abschließenden Prüfungen in den berufsbildenden mittleren und höheren Schulen, BGBl. II 70/2000, in der Fassung der Verordnung BGBl. II Nr. 58/2008, und
 - 2. über die abschließenden Prüfungen in der Bildungsanstalt für Kindergartenpädagogik und der Bildungsanstalt für Sozialpädagogik, BGBl. II Nr. 58/2000, in der Fassung der Verordnung BGBl. II Nr. 172/2009,
 finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gemäß § 69 sowie auf die Wiederholung von solchen abschließenden Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin Anwendung.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR40141696","since":"2012-09-01","amended_by":"BGBl. II Nr. 265/2012"} -->
+
+**Inkrafttreten**
+§ 69. Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
