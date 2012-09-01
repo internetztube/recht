@@ -192,12 +192,12 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (6) Die Feststellung der den einzelnen konfessionellen Schulen zukommenden Lehrerdienstposten wird mit Beginn des auf die Einbringung des Antrages gemäß Abs. 2 und die Änderung der maßgeblichen Voraussetzungen folgenden Monatsersten wirksam, sofern der Antrag jedoch für ein bevorstehendes Schuljahr oder einen bevorstehenden Teil eines Schuljahres vorgelegt wird, frühestens mit Beginn des Schuljahres beziehungsweise des Teiles des Schuljahres.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12118600","since":"1971-09-01","amended_by":"BGBl. Nr. 290/1972"} -->
+<!-- {"label":"§ 19","id":"NOR40138442","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **§ 19. Art der Subventionierung.**
 (1) Die Subventionen zum Personalaufwand sind nach Maßgabe der Bestimmungen dieses Abschnittes zu gewähren:
 - a) durch Zuweisung von Bundeslehrern oder Bundesvertragslehrern durch den Bund als lebende Subventionen an die Schule, soweit es sich nicht um eine in lit. b genannte Schule handelt, oder
-- b) durch Zuweisung von Landeslehrern oder Landesvertragslehrern durch das Land als lebende Subventionen an Volks-, Haupt- und Sonderschulen, polytechnische Lehrgänge und Berufsschulen.
+- b) durch Zuweisung von Landeslehrern oder Landesvertragslehrern durch das Land als lebende Subventionen an Volks- und Hauptschulen, Neuen Mittelschulen, Sonderschulen, Polytechnische Schulen und Berufsschulen.
 (2) Die Kosten der Subventionen zum Personalaufwand sind auch in den Fällen des Abs. 1 lit. b vom Bund zu tragen.
 (3) Ist die Zuweisung eines Lehrers nach Abs. 1 nicht möglich, so hat der Bund für den unterrichtenden Lehrer eine Vergütung in der Höhe der Entlohnung zu leisten, die diesem Lehrer zustehen würde, wenn er entsprechend der Art der betreffenden Schule entweder Bundes- oder Landesvertragslehrer wäre. Erfüllt dieser Lehrer die Anstellungserfordernisse nicht, ist die Vergütung in der Höhe der Entlohnung festzusetzen, die in gleichartigen Fällen in der Regel Bundes(Landes)vertragslehrern gegeben wird. Der Bund hat auch die für einen solchen Lehrer für den Dienstgeber auf Grund gesetzlicher Vorschriften anfallenden Leistungen bis zu der der Vergütung entsprechenden Höhe zu ersetzen. Durch die Zahlung der Vergütung wird ein Dienstverhältnis zum Bund nicht begründet.
 (4) Die Vergütung gemäß Abs. 3 ist an den unterrichtenden Lehrer auszuzahlen. Sofern der Lehrer jedoch Angehöriger eines Ordens oder einer Kongregation der katholischen Kirche ist und die Schule, an der er unterrichtet, von diesem Orden oder dieser Kongregation erhalten wird, ist die Vergütung an den Schulerhalter zu zahlen.
@@ -211,7 +211,7 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (2) Die Zuweisung ist aufzuheben, wenn der Lehrer dies beantragt oder wenn die zuständige kirchliche (religionsgesellschaftliche) Oberbehörde die weitere Verwendung des Lehrers an der betreffenden Schule aus religiösen Gründen für untragbar erklärt und aus diesem Grunde die Aufhebung der Zuweisung bei der zuständigen Dienstbehörde beantragt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12118602","since":"1962-11-01"} -->
+<!-- {"label":"§ 21","id":"NOR40138443","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **B. Subventionierung sonstiger Privatschulen.**
 **§ 21. Voraussetzungen.**
@@ -220,7 +220,7 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 - b) mit der Führung der Schule nicht die Erzielung eines Gewinnes bezweckt wird,
 - c) für die Aufnahme der Schüler nur die für öffentliche Schulen geltenden Aufnahmsbedingungen maßgebend sind und
 - d) die Schülerzahl in den einzelnen Klassen nicht unter den an öffentlichen Schulen gleicher Art und gleicher örtlicher Lage üblichen Klassenschülerzahlen liegt.
-(2) Ein Bedarf im Sinne des Abs. 1 lit. a ist bei privaten Volks- und Hauptschulen jedenfalls nicht gegeben, wenn dadurch die Organisationshöhe einer öffentlichen Volks- oder Hauptschule, in deren Sprengel die Privatschule liegt, gemindert wird.
+(2) Ein Bedarf im Sinne des Abs. 1 lit. a ist bei privaten Volksschulen, Hauptschulen oder Neuen Mittelschulen jedenfalls nicht gegeben, wenn dadurch die Organisationshöhe einer öffentlichen Volksschule, Hauptschule oder Neuen Mittelschule, in deren Sprengel die Privatschule liegt, gemindert wird.
 (3) Die Art der Subventionierung für die im Abs. 1 genannten Schulen richtet sich nach § 19 Abs. 1. Vor Zuweisung eines Lehrers als lebende Subvention ist der Schulerhalter zu hören.
 
 ## § 22
@@ -233,7 +233,7 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (2) Die Aufsicht über private Schülerheime erstreckt sich auf die im § 10 Abs. 2 vorgesehenen Maßnahmen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40098896","since":"2008-06-05","amended_by":"BGBl. I Nr. 71/2008"} -->
+<!-- {"label":"§ 23","id":"NOR40138444","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **§ 23. Behördenzuständigkeit.**
 (1) Zuständige Schulbehörde erster Instanz im Sinne dieses Bundesgesetzes ist der örtlich zuständige Landesschulrat, soweit im folgenden nicht anderes bestimmt ist.
@@ -241,7 +241,7 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 - a) für die Angelegenheiten der in private Pädagogische Hochschulen eingegliederten Praxisschulen,
 - b) für die Verleihung und den Entzug des Öffentlichkeitsrechtes,
 - c) für die Subventionierung von Privatschulen gemäß § 21 mit Ausnahme der nach Abs. 5 zu beurteilenden Zuständigkeiten für die einzelne Zuweisung von Lehrern.
-(3) Bei privaten Volks-, Haupt- und Sonderschulen und Polytechnischen Lehrgängen sowie bei privaten Schülerheimen, soweit sie ausschließlich oder vorwiegend von Schülern derartiger öffentlicher oder privater Schulen besucht werden, sind die nach diesem Bundesgesetz in Betracht kommenden Anzeigen und Ansuchen (ausgenommen in Angelegenheiten der Subventionierung von konfessionellen Privatschulen) beim örtlich zuständigen Bezirksschulrat einzubringen, welcher sie mit seiner Stellungnahme dem Landesschulrat vorzulegen hat. Für diese Schulen ist der örtlich zuständige Bezirksschulrat zuständige Schulbehörde im Sinne des § 16 Abs. 2 zweiter Satz.
+(3) Bei privaten Volks- und Hauptschulen, Neuen Mittelschulen, Sonderschulen und Polytechnischen Schulen sowie bei privaten Schülerheimen, soweit sie ausschließlich oder vorwiegend von Schülern derartiger öffentlicher oder privater Schulen besucht werden, sind die nach diesem Bundesgesetz in Betracht kommenden Anzeigen und Ansuchen (ausgenommen in Angelegenheiten der Subventionierung von konfessionellen Privatschulen) beim örtlich zuständigen Bezirksschulrat einzubringen, welcher sie mit seiner Stellungnahme dem Landesschulrat vorzulegen hat. Für diese Schulen ist der örtlich zuständige Bezirksschulrat zuständige Schulbehörde im Sinne des § 16 Abs. 2 zweiter Satz.
 (4) Ansuchen um Verleihung des Öffentlichkeitsrechtes sind beim örtlich zuständigen Landesschulrat einzubringen, soweit es sich nicht um Schulen nach Abs. 2 lit. a handelt oder Abs. 3 anzuwenden ist. Der Landesschulrat hat derartige bei ihm eingebrachte oder ihm gemäß Abs. 3 vom Bezirksschulrat vorgelegte Ansuchen mit seiner Stellungnahme dem Bundesminister für Unterricht, Kunst und Kultur vorzulegen. Ansuchen dieser Art für die im Abs. 2 lit. a genannten Schulen sind unmittelbar beim Bundesminister für Unterricht, Kunst und Kultur einzubringen.
 (5) Die Zuständigkeit für die im Rahmen der gewährten Subventionen zum Personalaufwand zu erfolgende Zuweisung der einzelnen Lehrer (§ 19 Abs. 1) richtet sich nach den für die Zuweisung von Lehrern an gleichartigen öffentlichen Schulen geltenden Zuständigkeitsbestimmungen.
 (6) Im übrigen richtet sich die Zuständigkeit zur Schulaufsicht und in den Angelegenheiten, die in gleicher Weise öffentliche und private Schulen betreffen, nach den allgemeinen schulrechtlichen Vorschriften.
@@ -281,11 +281,12 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 (2) Die im Abs. 1 genannten Schulen gelten als mit dem Öffentlichkeitsrecht im Sinne dieses Bundesgesetzes ausgestattet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12118608","since":"1962-11-01"} -->
+<!-- {"label":"§ 27","id":"NOR40138445","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 **§ 27.**
 (1) Bereits vor Inkrafttreten dieses Bundesgesetzes vom Bund an Privatschulen gewährte Subventionen zum Personalaufwand, die in diesem Zeitpunkt noch aufrecht sind, sowie im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Verträge über die Subventionierung von Privatschulen werden durch dieses Bundesgesetz nicht berührt. Diese Subventionen sind jedoch auf Subventionen nach diesem Bundesgesetz anzurechnen.
 (2) Für das Öffentliche Gymnasium der Stiftung „Theresianische Akademie“ in Wien hat der Bund als Subvention weiterhin den gesamten Personalaufwand für Lehrer einschließlich des Direktors durch Zuweisung von Bundeslehrern oder Bundesvertragslehrern an diese Schule unter Bedachtnahme auf die Bestimmung des § 21 Abs. 3 zweiter Satz zu gewähren.
+(3) Bei Führung einer privaten Hauptschule als private Neue Mittelschule ist vom Fortbestand der Schule auszugehen. Für diese private Hauptschule bestehende Bescheide und Bewilligungen erstrecken sich auf die private Neue Mittelschule.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12118609","since":"1962-11-01"} -->
