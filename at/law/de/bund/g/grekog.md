@@ -38,16 +38,16 @@ language_status: "official"
 § 2. An den Zufahrten zur Bundesgrenze sowie in den Flugplätzen und Häfen, sofern diese Bestandteil der Außengrenzen sind, ist in geeigneter Weise durch Schilder auf die Zugehörigkeit Österreichs, gegebenenfalls auch des Nachbarstaates zur Europäischen Union hinzuweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12065615","since":"1996-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40138989","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Grenzübergangsstelle**
 § 3. (1) Grenzübergangsstellen sind vom Bundesminister für Inneres durch Verordnung festzulegen. In der Verordnung ist die Stelle oder das Gebiet zu bezeichnen; außerdem sind
 - 1. die Verkehrszeiten und
 - 2. der Benützungsumfang, insbesondere Beschränkungen der Zulässigkeit des Grenzübertritts auf bestimmte Menschen, Menschengruppen, Verkehrsarten oder örtliche Bereiche, wie Touristenzonen oder Wanderwege
-festzusetzen. Mit der Verordnung kann die Sicherheitsdirektion ermächtigt werden, bei Grenzübergangsstellen für den Verkehr zu Lande oder zu Wasser ihrerseits die Verkehrszeiten innerhalb eines vorgegebenen Rahmens mit Verordnung festzusetzen, soweit dies deshalb zweckmäßig ist, weil die Grenzübergangsstelle je nach Jahreszeit, Wochentag und Witterung unterschiedlich in Anspruch genommen wird.
+festzusetzen. Mit der Verordnung kann die Landespolizeidirektion ermächtigt werden, bei Grenzübergangsstellen für den Verkehr zu Lande oder zu Wasser ihrerseits die Verkehrszeiten innerhalb eines vorgegebenen Rahmens mit Verordnung festzusetzen, soweit dies deshalb zweckmäßig ist, weil die Grenzübergangsstelle je nach Jahreszeit, Wochentag und Witterung unterschiedlich in Anspruch genommen wird.
 (2) Sofern mit Verordnungen gemäß Abs. 1 Grenzübergangsstellen im Eisenbahn-, Schiffs- oder Luftverkehr festgelegt werden, bedürfen sie des Einvernehmens mit dem Bundesminister für Wissenschaft, Verkehr und Kunst.
-(3) Die Sicherheitsdirektion ist ermächtigt, durch Verordnung vorübergehend Grenzübergangsstellen festzulegen, wenn dies für die zweckmäßige Durchführung kurz dauernder grenzüberschreitender Vorhaben, wie etwa Katastrophenübungen, Sportveranstaltungen, Verkehrsumleitungsmaßnahmen oder land- und forstwirtschaftliche Arbeiten erforderlich ist. Die Verkehrszeiten und der Benützungsumfang sind entsprechend dem Bedarf festzulegen. Soweit sich solche Verordnungen auf Flugplätze beziehen, ist ihre Geltung auf vier Wochen nach Inkrafttreten beschränkt.
-(4) Außerdem ist die Sicherheitsdirektion ermächtigt, aus den in Abs. 3 genannten Gründen die Verkehrszeiten und den Benützungsumfang einer gemäß Abs. 1 festgelegten Grenzübergangsstelle mit Verordnung einzuschränken oder zu erweitern; Abs. 3 vorletzter und letzter Satz gilt. Solche Verordnungen dürfen nur mit Zustimmung des Bundesministers für Inneres kundgemacht werden.
+(3) Die Landespolizeidirektion ist ermächtigt, durch Verordnung vorübergehend Grenzübergangsstellen festzulegen, wenn dies für die zweckmäßige Durchführung kurz dauernder grenzüberschreitender Vorhaben, wie etwa Katastrophenübungen, Sportveranstaltungen, Verkehrsumleitungsmaßnahmen oder land- und forstwirtschaftliche Arbeiten erforderlich ist. Die Verkehrszeiten und der Benützungsumfang sind entsprechend dem Bedarf festzulegen. Soweit sich solche Verordnungen auf Flugplätze beziehen, ist ihre Geltung auf vier Wochen nach Inkrafttreten beschränkt.
+(4) Außerdem ist die Landespolizeidirektion ermächtigt, aus den in Abs. 3 genannten Gründen die Verkehrszeiten und den Benützungsumfang einer gemäß Abs. 1 festgelegten Grenzübergangsstelle mit Verordnung einzuschränken oder zu erweitern; Abs. 3 vorletzter und letzter Satz gilt. Solche Verordnungen dürfen nur mit Zustimmung des Bundesministers für Inneres kundgemacht werden.
 (5) Bei Erlassung dieser Verordnungen (Abs. 1 bis 4) ist neben der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit auf die wirtschaftliche und verkehrspolitische Bedeutung, die voraussichtliche Dichte des Grenzverkehrs sowie die Möglichkeit, mit den vorhandenen personellen Ressourcen den gebotenen Grenzkontrollstandard zu sichern, die Zulässigkeit des Grenzverkehrs nach zoll- oder luftfahrtrechtlichen Bestimmungen, die Interessen der militärischen Landesverteidigung, die Beziehungen zum Nachbarstaat sowie bestehende zwischenstaatliche Vereinbarungen Bedacht zu nehmen.
 (6) Ist in Verordnungen nach Abs. 1 oder 3 sowie zwischenstaatlichen Vereinbarungen nach § 14 Abs. 1 der Grenzübertritt auf einen bestimmten örtlichen Bereich zu beschränken, so kann dieser auch dadurch festgelegt werden, daß in der Umschreibung auf Wegmarkierungen oder andere geeignete Zeichen im Gelände Bezug genommen wird.
 
@@ -91,21 +91,21 @@ festzusetzen. Mit der Verordnung kann die Sicherheitsdirektion ermächtigt werde
 (4) In Nachbarstaaten sind die nach den betreffenden zwischenstaatlichen Vereinbarungen zur Vornahme der österreichischen Grenzkontrolle bestimmten örtlichen Bereiche Grenzkontrollbereiche. Ein solcher Grenzkontrollbereich gilt, soweit dies nach den betreffenden zwischenstaatlichen Vereinbarungen zulässig ist, hinsichtlich der dort vorzunehmenden Amtshandlungen oder begangenen Verwaltungsübertretungen als im örtlichen Wirkungsbereich jener österreichischen Behörde gelegen, in deren örtlichen Wirkungsbereich sich die Grenzübergangsstelle befindet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12065620","since":"1996-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40138990","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **3. ABSCHNITT**
 **Behörden und Organe des öffentlichen Sicherheitsdienstes**
 **Behördenzuständigkeit**
-§ 8. (1) Behörde im Sinne dieses Bundesgesetzes ist, sofern nicht anderes bestimmt ist, die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese. Der Bundesminister für Inneres und die Sicherheitsdirektionen sind ermächtigt, die Einhaltung der Bestimmungen des 4. Abschnittes zusätzlich zu überwachen.
-(2) Die Sicherheitsdirektion kann die Überwachung der Einhaltung der Bestimmungen des 4. Abschnittes für einen bestimmten Zeitraum durch Verordnung von den nachgeordneten Behörden ganz oder teilweise an sich ziehen, solange dies aus besonderem sicherheitspolizeilichen Anlaß, insbesondere zur Verstärkung von Fahndungsmaßnahmen oder zur Vorbeugung gefährlicher Angriffe dringend geboten erscheint, und Maßnahmen gemäß Abs. 3 hiefür nicht genügen. Die Verordnung darf nur mit Zustimmung des Bundesministers für Inneres kundgemacht werden; hiefür gilt § 4.
-(3) Den Sicherheitsdirektionen obliegt darüber hinaus die unverzügliche Information des zuständigen Militärkommandos im Falle militärischer Grenzverletzungen, die Koordinierung der Grenzkontrollbehörden im Lande sowie die Anordnung von Maßnahmen verstärkter Überwachung der Bundesgrenze, wie etwa von Schwerpunktaktionen. Soweit sich staatsvertraglich nichts anderes ergibt, obliegt den Sicherheitsdirektionen außerdem die Herstellung der Kontakte mit den Behörden von Nachbarstaaten in Grenzkontrollangelegenheiten und die Untersuchung von Grenzzwischenfällen im Zusammenwirken mit den Behörden des Nachbarstaates sowie die Veranlassung der notwendigen Maßnahmen.
+§ 8. (1) Behörde im Sinne dieses Bundesgesetzes ist, sofern nicht anderes bestimmt ist, die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion. Der Bundesminister für Inneres und die Landespolizeidirektionen sind ermächtigt, die Einhaltung der Bestimmungen des 4. Abschnittes zusätzlich zu überwachen.
+(2) Die Landespolizeidirektion kann die Überwachung der Einhaltung der Bestimmungen des 4. Abschnittes für einen bestimmten Zeitraum durch Verordnung von den nachgeordneten Behörden ganz oder teilweise an sich ziehen, solange dies aus besonderem sicherheitspolizeilichen Anlaß, insbesondere zur Verstärkung von Fahndungsmaßnahmen oder zur Vorbeugung gefährlicher Angriffe dringend geboten erscheint, und Maßnahmen gemäß Abs. 3 hiefür nicht genügen. Die Verordnung darf nur mit Zustimmung des Bundesministers für Inneres kundgemacht werden; hiefür gilt § 4.
+(3) Den Landespolizeidirektionen obliegt darüber hinaus die unverzügliche Information des zuständigen Militärkommandos im Falle militärischer Grenzverletzungen, die Koordinierung der Grenzkontrollbehörden im Lande sowie die Anordnung von Maßnahmen verstärkter Überwachung der Bundesgrenze, wie etwa von Schwerpunktaktionen. Soweit sich staatsvertraglich nichts anderes ergibt, obliegt den Landespolizeidirektionen außerdem die Herstellung der Kontakte mit den Behörden von Nachbarstaaten in Grenzkontrollangelegenheiten und die Untersuchung von Grenzzwischenfällen im Zusammenwirken mit den Behörden des Nachbarstaates sowie die Veranlassung der notwendigen Maßnahmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40060722","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40138991","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Organe des öffentlichen Sicherheitsdienstes**
 § 9. (1) Die für die Überwachung der Einhaltung der Bestimmungen des 4. Abschnittes zuständigen Behörden können hiefür die ihnen beigegebenen und zugeteilten, die Bezirksverwaltungsbehörden auch die ihnen unmittelbar unterstellten Organe des öffentlichen Sicherheitsdienstes einsetzen.
-(2) Die Sicherheitsdirektion darf für die Überwachung der Einhaltung der Bestimmungen des 4. Abschnittes
+(2) Die Landespolizeidirektion darf für die Überwachung der Einhaltung der Bestimmungen des 4. Abschnittes
 - 1. unter besonderen Verhältnissen auch die ihr unmittelbar unterstellten Organe der Bundespolizei heranziehen;
 - 2. in den Fällen des § 8 Abs. 2 alle für die nachgeordneten Behörden Exekutivdienst versehenden Organe des öffentlichen Sicherheitsdienstes, die ihr selbst beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes sowie die ihr unmittelbar unterstellten Organe der Bundespolizei heranziehen.
 (3) Wenn ein Grenzkontrollbereich im örtlichen Wirkungsbereich mehrerer Behörden liegt, kann der Bundesminister für Inneres unter Bedachtnahme auf die möglichst zweckmäßige, einfache und kostensparende Gestaltung des Exekutivdienstes durch Verordnung die Organe des öffentlichen Sicherheitsdienstes einer der beteiligten Behörden zur Handhabung des Exekutivdienstes auch im örtlichen Wirkungsbereich anderer Behörden ermächtigen; sie werden dann als Organe der jeweils örtlich zuständigen Behörde tätig. Solche Verordnungen sind durch Anschlag an den Amtstafeln der beteiligten Behörden und der zugehörigen Grenzübergangsstelle kundzumachen, sofern diese im Inland gelegen ist. Der Anschlag ist vier Wochen auszuhängen.
@@ -144,7 +144,7 @@ festzusetzen. Mit der Verordnung kann die Sicherheitsdirektion ermächtigt werde
 (6) An Grenzübergangsstellen, die nicht dem allgemeinen Grenzverkehr, sondern ausschließlich oder überwiegend den Interessen weniger dienen, ist die Grenzkontrolle von der Behörde mit Bescheid anzuordnen. Im übrigen gelten die §§ 5a und 5b SPG mit der Maßgabe, daß die Verpflichtung zur Entrichtung der Überwachungsgebühren jene trifft, deren Interessen die Grenzübergangsstelle dient.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12065625","since":"1996-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40138992","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Durchgangsverkehr**
 § 13. (1) Menschen, die die Bundesgrenze im Luftverkehr überqueren, unterliegen nicht der Grenzkontrollpflicht, wenn sie
@@ -155,7 +155,7 @@ festzusetzen. Mit der Verordnung kann die Sicherheitsdirektion ermächtigt werde
 - 2. sich die Transiträume im Grenzkontrollbereich befinden und nach ihrer Lage und Einrichtung als solche geeignet sind und
 - 3. die erforderliche Überwachung dieser Räume gewährleistet ist.
 (3) Eine gemäß Abs. 2 ergangene Erklärung ist aufzuheben, wenn der Verfügungsberechtigte dies beantragt oder eine der sonstigen Voraussetzungen für den Bescheid nicht mehr vorliegt.
-(4) Über Berufungen gegen Bescheide der Behörde entscheidet die Sicherheitsdirektion in letzter Instanz.
+(4) Über Berufungen gegen Bescheide der Behörde entscheidet die Landespolizeidirektion in letzter Instanz.
 (5) Der Durchgangsverkehr zu Wasser und zu Lande unterliegt diesem Bundesgesetz, soweit zwischenstaatliche Vereinbarungen nicht anderes bestimmen.
 
 ## § 14
@@ -178,7 +178,7 @@ festzusetzen. Mit der Verordnung kann die Sicherheitsdirektion ermächtigt werde
 (3) Unbeschadet der Abs. 1 und 2 sind personenbezogene Daten, die gemäß § 12 Abs. 1a ermittelt wurden, längstens nach 48 Stunden zu löschen. Im Übrigen sind die Daten (Abs. 1) zu löschen, sobald sie für Zwecke der Grenzkontrolle nicht mehr benötigt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40021145","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40138993","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **5. ABSCHNITT**
 **Straf-, Übergangs- und Schlußbestimmungen**
@@ -190,7 +190,7 @@ festzusetzen. Mit der Verordnung kann die Sicherheitsdirektion ermächtigt werde
 - 4. einen der Grenzkontrolle unterliegenden Grenzübertritt vornehmen will oder vorgenommen hat und die für den Grenzübertritt vorgesehenen Verkehrswege nicht einhält oder
 - 5. sich trotz Abmahnung weigert, darüber Auskunft zu erteilen, ob er einen Grenzübertritt vorgenommen hat oder vornehmen will oder diese Auskunft wahrheitswidrig erteilt oder
 - 6. eine gemäß § 11 Abs. 2 Z 3 getroffene Anordnung trotz Abmahnung mißachtet und hierdurch eine Störung der Grenzkontrolle oder eine Verspätung eines nach Fahrplan verkehrenden Verkehrsmittels verschuldet,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Rechtsvorschrift mit einer strengeren oder gleich strengen Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Der Versuch ist außer in den Fällen der Z 5 und 6 strafbar.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Rechtsvorschrift mit einer strengeren oder gleich strengen Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 2 180 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Der Versuch ist außer in den Fällen der Z 5 und 6 strafbar.
 (2) Abs. 1 Z 5 gilt nicht, wenn der Auskunftspflichtige deswegen die Auskunft verweigert oder wahrheitswidrig erteilt, weil er sich sonst selbst einer strafbaren Handlung beschuldigen würde.
 
 ## § 17
