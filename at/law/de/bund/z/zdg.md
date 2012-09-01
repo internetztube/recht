@@ -69,7 +69,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40122074","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40139143","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Abschnitt II**
 **Befreiung von der Wehrpflicht und Widerruf der Befreiung**
@@ -79,8 +79,8 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 - 3. die Behörde, bei der die Zivildiensterklärung einzubringen ist.
 (2) Die Zivildiensterklärung ist in unmittelbarem Anschluß an das Stellungsverfahren bei der Stellungskommission, sonst bei dem nach dem Hauptwohnsitz des Wehrpflichtigen zuständigen Militärkommando schriftlich einzubringen oder mündlich zu Protokoll zu geben. Wird eine Zivildiensterklärung innerhalb der Frist des § 1 Abs. 2 bei der Zivildienstserviceagentur eingebracht, so gilt dies als rechtzeitige Einbringung. Mit dem Eintritt der Zivildienstpflicht wird eine bestehende Einberufung unwirksam. Ab dem Zeitpunkt der Abgabe der Zivildiensterklärung kann ein Wunsch auf Zuweisung zu einer bestimmten gemäß § 4 anerkannten Einrichtung geäußert werden. Dieser Wunsch ist nach Maßgabe der Erfordernisse des Zivildienstes zu berücksichtigen.
 (3) Die Einbringungsbehörde hat die Zivildiensterklärung unverzüglich an die Zivildienstserviceagentur weiterzuleiten und mitzuteilen, ob der Wehrpflichtige einberufen ist. In den Fällen, in denen die Zivildiensterklärung erst nach Ablauf eines Jahres wirksam wird, darf ein Wehrpflichtiger, der eine mängelfreie Zivildiensterklärung abgegeben hat, nur zu Einsatzpräsenzdienst oder zu außerordentlichen Übungen einberufen werden. Die Einbringungsbehörde hat solche Zivildiensterklärungen erst mit Eintritt der Wirksamkeit an die Zivildienstserviceagentur weiterzuleiten. In beiden Fällen hat die Einbringungsbehörde den Stammdatensatz (§ 57a Abs. 2) des Zivildienstwerbers sowie sein Religionsbekenntnis, die Vornamen seiner Eltern, seine Schulbildung, seinen Beruf sowie seine besonderen Kenntnisse, das Ergebnis des Stellungsverfahrens und die in diesem Verfahren festgestellten Untersuchungsergebnisse (§ 17 Abs. 2 WG 2001) zu übermitteln. In diesen Fällen ist § 17 Abs. 7 Z 1 und 2 WG 2001 über die Weitergabe und Verwendung der dort angeführten Unterlagen auch auf Zivildienstpflichtige anzuwenden.
-(4) Die Zivildienstserviceagentur hat ohne unnötigen Aufschub mit Bescheid festzustellen, ob Zivildienstpflicht eingetreten ist. Für Formgebrechen der Erklärung oder fehlende Angaben zum Lebenslauf gilt § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51. Der Feststellungsbescheid ist innerhalb von zwei Wochen nach Erlassung unter Angabe des Rechtskraftdatums dem Militärkommando (Abs. 2) zur Kenntnis zu bringen.
-(5) Zivildienstpflichtigen, für die nach dem 30. September 2005 eine Feststellung gemäß Abs. 4 getroffen wird, sind der Erwerb und der Besitz von verbotenen Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen sowie das Führen von Schusswaffen für die Dauer von 15 Jahren untersagt. Die Frist beginnt mit Eintritt der Zivildienstpflicht. Für Zwecke der Ausübung der Jagd, für Angehörige traditioneller Schützenvereinigungen sowie für Sportschützen können von der Sicherheitsdirektion auf Antrag des Zivildienstpflichtigen in begründeten Fällen mit Bescheid Ausnahmen vom Verbot des Erwerbes und Besitzes genehmigungspflichtiger Waffen und vom Verbot des Führens von Schusswaffen erteilt werden.
+(4) Die Zivildienstserviceagentur hat ohne unnötigen Aufschub mit Bescheid festzustellen, ob Zivildienstpflicht eingetreten ist. Für Formgebrechen der Erklärung oder fehlende Angaben zum Lebenslauf gilt § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 ~ AVG, BGBl. Nr. 51. Der Feststellungsbescheid ist innerhalb von zwei Wochen nach Erlassung unter Angabe des Rechtskraftdatums dem Militärkommando (Abs. 2) zur Kenntnis zu bringen.
+(5) Zivildienstpflichtigen, für die nach dem 30. September 2005 eine Feststellung gemäß Abs. 4 getroffen wird, sind der Erwerb und der Besitz von verbotenen Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen sowie das Führen von Schusswaffen für die Dauer von 15 Jahren untersagt. Die Frist beginnt mit Eintritt der Zivildienstpflicht. Für Zwecke der Ausübung der Jagd, für Angehörige traditioneller Schützenvereinigungen sowie für Sportschützen können von der Landespolizeidirektion auf Antrag des Zivildienstpflichtigen in begründeten Fällen mit Bescheid Ausnahmen vom Verbot des Erwerbes und Besitzes genehmigungspflichtiger Waffen und vom Verbot des Führens von Schusswaffen erteilt werden.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40068146","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
@@ -803,7 +803,7 @@ zu wählen.
 (2) Der Bundesminister für Inneres hat dem Nationalrat erstmals im Jahre 1993 und in der Folge jeweils nach drei Jahren über den Zivildienst und die mit ihm zusammenhängende finanzielle Gebarung in den abgelaufenen drei Kalenderjahren Bericht zu erstatten. Dieser Bericht ist bis spätestens 15. April des dem Berichtszeitraum folgenden Jahres vorzulegen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40124647","since":"2011-06-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 57a","id":"NOR40139144","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Abschnitt IXa**
 **Verwendung personenbezogener Daten**
@@ -811,7 +811,7 @@ zu wählen.
 (2) Die Zivildienstserviceagentur ist ermächtigt, an die in Abs. 3 genannten Empfänger folgende Daten zu übermitteln, soweit dies für die Erfüllung der diesen Empfängern jeweils übertragenen Aufgaben erforderlich ist: Name, Geburtsdatum, Sozialversicherungsnummer, Telefonnummer, E-Mailadresse, Geburtsort und Adresse des Zivildienstwerbers und des Zivildienstpflichtigen (Stammdatensatz), Daten des Bescheides gemäß § 5 Abs. 4 sowie des Zuweisungsbescheides, Dauer des Zivildienstes und Art der vom Zivildienstleistenden zu erbringenden Tätigkeiten, Bezeichnung und Adresse von Rechtsträgern und Einrichtungen.
 (3) Die Empfänger der Daten sind:
 - 1. die Rechtsträger und ihre Einrichtungen;
-- 2. die Landeshauptmänner, Bezirksverwaltungsbehörden und Bundespolizeidirektionen;
+- 2. die Landeshauptmänner, Bezirksverwaltungsbehörden und Landespolizeidirektionen;
 - 3. die Unabhängigen Verwaltungssenate in den Ländern, soweit sie als Berufungsbehörde tätig werden;
 - 4. die Militärkommanden;
 - 5. der Zivildienstbeschwerderat;
