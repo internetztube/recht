@@ -55,9 +55,9 @@ language_status: "official"
 (2) Die durch dieses Bundesgesetz veranlaßten Eingaben, Beilagen und Zeugnisse sind von den Stempel- und den Rechtsgebühren, den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12118674","since":"1964-08-19"} -->
+<!-- {"label":"§ 9","id":"NOR40138820","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 9. Wer den Bestimmungen des § 6 zuwiderhandelt oder die Medaille in einer ihre Bedeutung herabwürdigenden Weise verwendet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser mit einer Geldstrafe bis zu 3000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen zu bestrafen.
+§ 9. Wer den Bestimmungen des § 6 zuwiderhandelt oder die Medaille in einer ihre Bedeutung herabwürdigenden Weise verwendet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit einer Geldstrafe bis zu 3000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen zu bestrafen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12118675","since":"1964-08-19"} -->
