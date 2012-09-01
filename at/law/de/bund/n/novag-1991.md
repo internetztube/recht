@@ -87,7 +87,7 @@ wobei jeweils der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 198
 (6) Die Steuer erhöht sich in jenen Fällen, in denen die Normverbrauchsabgabe nicht Teil der Bemessungsgrundlage für die Umsatzsteuer ist, um 20%.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40124281","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 6a","id":"NOR40143928","since":"2012-09-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 § 6a. (1) Die § 6 Abs. 2 bis 5 errechnete Steuer ändert sich auf Grund der folgenden Regelungen:
 - 1. Für Fahrzeuge, deren Ausstoß an CO2 geringer als 120 g/km ist, vermindert sich die Steuerschuld um höchstens 300 Euro.
@@ -102,7 +102,7 @@ wobei jeweils der Gesamtverbrauch gemäß MVEG-Zyklus nach der EU-Richtlinie 198
   - b) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 170 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 170 g/km übersteigenden CO2Ausstoß.
   - c) Darüber hinaus erhöht sich die Steuerschuld für Fahrzeuge, deren CO2Ausstoß größer als 210 g/km ist, um weitere 25 Euro je g/km CO2 für den die Grenze von 210 g/km übersteigenden CO2Ausstoß.
 - 3. Für Fahrzeuge mit Benzinantrieb, die die Schadstoffgrenze von 60 mg/km NOx bzw. für Fahrzeuge mit Dieselantrieb, die die Schadstoffgrenze von 80 mg/km NOx einhalten und bei denen die partikelförmigen Luftverunreinigungen nicht mehr als 0,005 g/km betragen, vermindert sich die Steuerschuld um höchstens 200 Euro.
-- 4. Für Fahrzeuge mit umweltfreundlichem Antriebsmotor (Hybridantrieb; Verwendung von Kraftstoff der Spezifikation E 85, von Methan in Form von Erdgas/Biogas, Flüssiggas oder Wasserstoff) vermindert sich die Steuerschuld bis zum Ablauf des 31. August 2012 um höchstens 500 Euro.
+- 4. Für Fahrzeuge mit umweltfreundlichem Antriebsmotor (Hybridantrieb; Verwendung von Kraftstoff der Spezifikation E 85, von Methan in Form von Erdgas/Biogas, Flüssiggas oder Wasserstoff) vermindert sich die Steuerschuld bis zum Ablauf des 31. Dezember 2014 um höchstens 500 Euro.
 (2) Die Summe der Steuerverminderungen gemäß Abs. 1 darf den Betrag von 500 Euro nicht übersteigen. Die Berechnung kann zu keiner Gutschrift an Steuer führen.
 (3) Bei Fahrzeugen im Sinne des § 2 Z 2, für die kein CO2-Emissionswert vorliegt, gilt Folgendes:
 - 1. Liegt nur der Kraftstoffverbrauchswert gemäß § 6 Abs. 4 vor, dann gilt
