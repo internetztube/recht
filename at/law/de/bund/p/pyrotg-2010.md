@@ -86,12 +86,12 @@ insoweit sie im Rahmen dieser Tätigkeit mit pyrotechnischen Gegenständen oder 
 - 17. Sonstige pyrotechnische Gegenstände sind alle pyrotechnischen Gegenstände, die keine Feuerwerkskörper und keine pyrotechnischen Gegenstände für Bühne und Theater sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40113760","since":"2010-01-04"} -->
+<!-- {"label":"§ 5","id":"NOR40139205","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **2. Abschnitt**
 **Zuständigkeit und Instanzenzug**
 **Zuständigkeit**
-§ 5. (1) Behörde im Sinne dieses Bundesgesetzes ist die Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeidirektion diese.
+§ 5. (1) Behörde im Sinne dieses Bundesgesetzes ist die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion.
 (2) Die örtliche Zuständigkeit richtet sich
 - 1. bei
   - a) natürlichen Personen nach dem Hauptwohnsitz, in Ermangelung eines solchen nach einem sonstigen Wohnsitz, sonst nach dem Aufenthalt,
@@ -100,13 +100,13 @@ insoweit sie im Rahmen dieser Tätigkeit mit pyrotechnischen Gegenständen oder 
 - 3. sonst nach dem Anlass des behördlichen Einschreitens.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40113761","since":"2010-01-04"} -->
+<!-- {"label":"§ 6","id":"NOR40139206","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Instanzenzug**
-§ 6. (1) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörden und Bundespolizeidirektionen entscheidet
-- 1. die Sicherheitsdirektion,
+§ 6. (1) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörden und Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, entscheidet
+- 1. die Landespolizeidirektion,
 - 2. in Verwaltungsstrafverfahren der Unabhängige Verwaltungssenat.
-(2) Gegen Entscheidungen der Sicherheitsdirektion ist keine Berufung zulässig.
+(2) Gegen Entscheidungen der Landespolizeidirektion gemäß Abs. 1 Z 1 ist keine Berufung zulässig.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40113762","since":"2010-01-04"} -->
