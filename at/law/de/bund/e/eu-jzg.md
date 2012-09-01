@@ -903,13 +903,13 @@ Keine Geldsanktionen sind vermögensrechtliche Anordnungen, die nach österreich
 - 11. wenn objektive Anhaltspunkte dafür vorliegen, dass die Entscheidung unter Verletzung von Grundrechten oder wesentlicher Rechtsgrundsätze im Sinne von Art. 6 des Vertrags über die Europäische Union zustande gekommen ist, insbesondere die Geldsanktion zum Zwecke der Bestrafung des Betroffenen aus Gründen seines Geschlechts, seiner Rasse, Religion, ethnischen Herkunft, Staatsangehörigkeit, Sprache, politischen Überzeugung oder sexuellen Ausrichtung verhängt worden ist, und der Betroffene keine Möglichkeit hatte, diese Umstände vor dem Europäischen Gerichtshof für Menschenrechte oder vor dem Gerichtshof der Europäischen Gemeinschaften geltend zu machen.
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40134710","since":"2012-01-01","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 53b","id":"NOR40138714","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Zuständigkeit**
 § 53b. (1) Zur Entscheidung über die Vollstreckung einer Entscheidung, mit der eine Geldsanktion ausgesprochen worden ist, ist das Landesgericht sachlich zuständig.
 (2) Die örtliche Zuständigkeit richtet sich nach dem Wohnsitz oder Aufenthalt der Person, gegen die die Geldsanktion ausgesprochen worden ist; handelt es sich um einen Verband (§ 1 Abs. 2 und 3 VbVG), nach dessen Sitz oder nach dem Ort dessen Betriebes oder dessen Niederlassung. Können diese Orte nicht festgestellt werden, so ist der Ort maßgebend, an dem sich Vermögen befindet, in das die Entscheidung vollstreckt werden soll. Ist nach diesen Bestimmungen die Zuständigkeit eines bestimmten Gerichtes nicht feststellbar, so ist das Landesgericht für Strafsachen Wien zuständig.
 (3) Ist das Gericht, das mit der Vollstreckung befasst worden ist, nicht zuständig, so tritt es die Sache an das zuständige Gericht ab.
-(4) Ist die Entscheidung, mit der eine Geldsanktion ausgesprochen worden ist, keine Entscheidung im Sinn von § 53 Abs. 1 oder 2, so ist die Sache der zuständigen Bezirksverwaltungsbehörde oder Bundespolizeidirektion abzutreten.
+(4) Ist die Entscheidung, mit der eine Geldsanktion ausgesprochen worden ist, keine Entscheidung im Sinn von § 53 Abs. 1 oder 2, so ist die Sache der zuständigen Bezirksverwaltungsbehörde oder – im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist – Landespolizeidirektion abzutreten.
 
 ## § 53c
 <!-- {"label":"§ 53c","id":"NOR40088432","since":"2007-07-01","amended_by":"BGBl. I Nr. 38/2007"} -->
@@ -969,11 +969,11 @@ so ist die Behörde des Entscheidungsstaates um Nachreichung, Vervollständigung
 § 53h. Teilt die zuständige Behörde des Entscheidungsstaates mit, dass die Entscheidung, mit der die Geldsanktion ausgesprochen wurde, oder ihre Vollstreckbarkeit aufgehoben worden ist oder dass die Vollstreckung aus anderen Gründen nicht mehr begehrt werde, so ist die Vollstreckung einzustellen.
 
 ## § 53i
-<!-- {"label":"§ 53i","id":"NOR40088443","since":"2007-07-01","amended_by":"BGBl. I Nr. 38/2007"} -->
+<!-- {"label":"§ 53i","id":"NOR40138715","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verständigung des Entscheidungsstaates**
 § 53i. Das Gericht hat die zuständige Behörde des Entscheidungsstaates unverzüglich davon in Kenntnis zu setzen, wenn
-- 1. es die Sache an das zuständige Gericht oder die zuständige Bezirksverwaltungsbehörde oder Bundespolizeidirektion abgibt (§ 53b Abs. 3 und 4),
+- 1. es die Sache an das zuständige Gericht oder die zuständige Bezirksverwaltungsbehörde oder – im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist – Landespolizeidirektion abgibt (§ 53b Abs. 3 und 4),
 - 2. der zu vollstreckende Betrag niedriger als mit dem in der Entscheidung ausgesprochenen Betrag festgesetzt wird (§ 53d Abs. 2),
 - 3. eine Ersatzfreiheitsstrafe festgesetzt und ihr Vollzug angeordnet wird (§ 53g),
 - 4. die Entscheidung vollstreckt worden ist,
@@ -1260,10 +1260,10 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (3) Wenn Mitgliedstaaten Ersuchen um Übermittlung einer Strafregisterauskunft auch in anderen als ihren eigenen Amtssprachen akzeptieren, hat die Bundesministerin für Justiz dies durch Verordnung zu verlautbaren.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40134740","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 79","id":"NOR40138716","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Geschäftsweg**
-§ 79. (1) Ersuchen um Übermittlung einer Strafregisterauskunft nach diesem Bundesgesetz sind im Wege des Strafregisteramts der Bundespolizeidirektion Wien zu übermitteln.
+§ 79. (1) Ersuchen um Übermittlung einer Strafregisterauskunft nach diesem Bundesgesetz sind im Wege des Strafregisteramts der Landespolizeidirektion Wien zu übermitteln.
 (2) Art. 13 in Verbindung mit Art. 15 des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20.4.1959, BGBl Nr. 41/1969, bleibt unberührt.
 
 ## § 80
