@@ -252,7 +252,7 @@ Gemeinden gelten unabhängig von der Zahl ihrer Einwohner als Rechtsträger, die
 (6) Die für die Durchführung der Nachprüfungsverfahren zuständigen Verwaltungsbehörden können gesetzlich auch zur Kontrolle der in Art. 19 Abs. 1 bezeichneten obersten Organe der Vollziehung, der Gemeinden und der Gemeindeverbände und von Privaten berufen werden.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR40139659","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 15","id":"NOR40139658","since":"2012-09-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
 (2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Art. 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
@@ -962,31 +962,30 @@ Artikel 78. (1) In besonderen Fällen können Bundesminister auch ohne gleichzei
 (3) Der Bundesminister kann den Staatssekretär mit dessen Zustimmung auch mit der Besorgung bestimmter Aufgaben betrauen. Der Staatssekretär ist dem Bundesminister auch bei Erfüllung dieser Aufgaben unterstellt und an seine Weisungen gebunden.
 
 ## Art. 78a
-<!-- {"label":"Art. 78a","id":"NOR40045871","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 78a","id":"NOR40139074","since":"2012-09-01","amended_by":"BGBl. I Nr. 49/2012"} -->
 
 **3. Sicherheitsbehörden des Bundes**
-Artikel 78a. (1) Oberste Sicherheitsbehörde ist der Bundesminister für Inneres. Ihm sind die Sicherheitsdirektionen, ihnen nachgeordnet die Bezirksverwaltungsbehörden und die Bundespolizeidirektionen als Sicherheitsbehörden nachgeordnet.
+Artikel 78a. (1) Oberste Sicherheitsbehörde ist der Bundesminister für Inneres. Ihm sind die Landespolizeidirektionen, ihnen wiederum die Bezirksverwaltungsbehörden als Sicherheitsbehörden nachgeordnet.
 (2) Sind Leben, Gesundheit, Freiheit oder Eigentum von Menschen gegenwärtig gefährdet oder steht eine solche Gefährdung unmittelbar bevor, so sind die Sicherheitsbehörden, ungeachtet der Zuständigkeit einer anderen Behörde zur Abwehr der Gefahr, bis zum Einschreiten der jeweils zuständigen Behörde zur ersten allgemeinen Hilfeleistung zuständig.
 (3) Inwieweit Organe der Gemeinden als Sicherheitsbehörden einzuschreiten haben, bestimmen die Bundesgesetze.
 
 ## Art. 78b
-<!-- {"label":"Art. 78b","id":"NOR40045872","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 78b","id":"NOR40139075","since":"2012-09-01","amended_by":"BGBl. I Nr. 49/2012"} -->
 
-Artikel 78b. (1) Für jedes Land besteht eine Sicherheitsdirektion. An ihrer Spitze steht der Sicherheitsdirektor. Für Wien ist die Bundespolizeidirektion zugleich Sicherheitsdirektion, der Polizeipräsident auch Sicherheitsdirektor.
-(2) Der Bundesminister für Inneres bestellt den Sicherheitsdirektor im Einvernehmen mit dem Landeshauptmann.
-(3) Der Bundesminister für Inneres hat jede staatspolitisch wichtige oder für die Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit im gesamten Land maßgebliche Weisung, die er einem Sicherheitsdirektor erteilt, dem Landeshauptmann mitzuteilen.
+Artikel 78b. (1) Für jedes Land besteht eine Landespolizeidirektion. An ihrer Spitze steht der Landespolizeidirektor. Der Landespolizeidirektor der Landespolizeidirektion Wien trägt die Funktionsbezeichnung „Landespolizeipräsident“.
+(2) Der Bundesminister für Inneres bestellt den Landespolizeidirektor im Einvernehmen mit dem Landeshauptmann.
+(3) Der Bundesminister für Inneres hat jede staatspolitisch wichtige oder für die Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit im gesamten Land maßgebliche Weisung, die er einem Landespolizeidirektor erteilt, dem Landeshauptmann mitzuteilen.
 
 ## Art. 78c
-<!-- {"label":"Art. 78c","id":"NOR40045873","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 78c","id":"NOR40139076","since":"2012-09-01","amended_by":"BGBl. I Nr. 49/2012"} -->
 
-Artikel 78c. (1) An der Spitze einer Bundespolizeidirektion steht der Polizeidirektor, an der Spitze der Bundespolizeidirektion Wien der Polizeipräsident.
-(2) Die Errichtung von Bundespolizeidirektionen und die Festsetzung ihres örtlichen Wirkungsbereiches erfolgen durch Verordnung der Bundesregierung.
+Artikel 78c. Inwieweit für das Gebiet einer Gemeinde die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, wird durch Bundesgesetz geregelt. Für Wien ist die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz.
 
 ## Art. 78d
-<!-- {"label":"Art. 78d","id":"NOR40094611","since":"2008-07-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 78d","id":"NOR40139077","since":"2012-09-01","amended_by":"BGBl. I Nr. 49/2012"} -->
 
 Artikel 78d. (1) Wachkörper sind bewaffnete oder uniformierte oder sonst nach militärischem Muster eingerichtete Formationen, denen Aufgaben polizeilichen Charakters übertragen sind. Zu den Wachkörpern sind insbesondere nicht zu zählen: Das zum Schutz einzelner Zweige der Landeskultur, wie der Land- und Forstwirtschaft (Feld-, Flur- und Forstschutz), des Bergbaues, der Jagd, der Fischerei oder anderer Wasserberechtigungen aufgestellte Wachpersonal, die Organe der Marktaufsicht, der Feuerwehr.
-(2) Im örtlichen Wirkungsbereich einer Bundespolizeidirektion darf von einer anderen Gebietskörperschaft ein Wachkörper nicht errichtet werden.
+(2) Für das Gebiet einer Gemeinde, in der die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, darf von einer anderen Gebietskörperschaft ein Wachkörper nicht errichtet werden.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40045797","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -1199,7 +1198,7 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 Artikel 101a. Die Kundmachung der im Landesgesetzblatt zu verlautbarenden Rechtsvorschriften kann im Rahmen des Rechtsinformationssystems des Bundes erfolgen.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR40139682","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 102","id":"NOR40139681","since":"2012-09-01","amended_by":"BGBl. I Nr. 51/2012"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeidirektionen, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Art. 20 Abs. 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Abs. 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden besorgt werden:
