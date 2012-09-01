@@ -151,7 +151,7 @@ language_status: "official"
 (4) In den Verzeichnissen dürfen außer dem Tag und dem Ort des Ereignisses (Geburt, Eheschließung, Begründung einer eingetragenen Partnerschaft, Tod) nur die Familien- oder Nachnamen und Vornamen der Personen, auf die sich die Eintragung bezieht (Kind, Ehegatten, eingetragene Partner, Verstorbener), und deren Wohngemeinde (letzte Wohngemeinde des Verstorbenen) angegeben werden; die Anführung der Eltern des Kindes und der Wohnanschrift ist unzulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40115985","since":"2010-01-02","amended_by":"BGBl. II Nr. 1/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40142158","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Zu § 38**
 § 17. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat die Geburt mitzuteilen:
@@ -165,7 +165,7 @@ language_status: "official"
 - 3. der Personenstandsbehörde, die das Ehebuch der letzten Vorehe führt;
 - 3a. der Bezirksverwaltungsbehörde, die das Partnerschaftsbuch der letzten eingetragenen Partnerschaft führt;
 - 4. der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
-- 5. der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien, wenn sich der Familienname des Mannes geändert hat;
+- 5. der örtlich zuständigen Landespolizeidirektion, wenn sich der Familienname des Mannes geändert hat;
 - 6. dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist und sich sein Familienname geändert hat;
 - 7. der Bundesanstalt “Statistik Österreich”;
 - 8. dem Hauptverband der österreichischen Sozialversicherungsträger.
@@ -190,7 +190,7 @@ language_status: "official"
 (4) Totgeburten sind von der in Abs. 3 genannten Personenstandsbehörde der Bundesanstalt “Statistik Österreich” mitzuteilen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40115986","since":"2010-01-02","amended_by":"BGBl. II Nr. 1/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40142159","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 § 18. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat mitzuteilen
 - 1. die Anerkennung der Vaterschaft zu einem minderjährigen Kind
@@ -221,7 +221,7 @@ language_status: "official"
   - c) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familien- oder Nachname des Wahlkindes, das österreichischer Staatsbürger ist, geändert hat;
   - d) dem Hauptverband der österreichschen Sozialversicherungsträger;
 - 7. die Änderung des Familien- oder Nachnamens einer Person als Wirkung eines Vorgangs nach Z 3 bis 6
-  - a) der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien, wenn die Person das 14. Lebensjahr vollendet hat;
+  - a) der örtlich zuständigen Landespolizeidirektion, wenn die Person das 14. Lebensjahr vollendet hat;
   - b) der Staatsbürgerschaftsevidenzstelle, wenn die Person österreichischer Staatsbürger ist und die Änderung des Familien- oder Nachnamens nicht bereits bei Mitteilung der Legitimation (Z 3 lit. c) oder der Ehelicherklärung (Z 4 lit. c) bekanntgegeben wurde;
   - c) dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist;
   - d) dem Hauptverband der österreichischen Sozialversicherungsträger;
@@ -229,11 +229,11 @@ language_status: "official"
 (2) Die Personenstandsbehörde, die das Ehebuch führt, hat mitzuteilen:
 - 1. die Nichtigerklärung der Ehe und die Feststellung des Nichtbestehens der Ehe
   - a) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des früheren Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
-  - b) der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien, wenn sich der Familienname des früheren Ehegatten geändert hat;
+  - b) der örtlich zuständigen Landespolizeidirektion, wenn sich der Familienname des früheren Ehegatten geändert hat;
   - c) dem Hauptverband der österreichschen Sozialversicherungsträger;
 - 2. Die Wiederannahme eines (des) früheren Familiennamens
   - a) der Staatsbürgerschaftsevidenzstelle, wenn die Person, deren Familienname sich geändert hat, österreichischer Staatsbürger ist;
-  - b) der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien;
+  - b) der örtlich zuständigen Landespolizeidirektion;
   - c) der Wählerevidenz, wenn die Person, deren Familienname sich geändert hat, österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat;
   - c) dem Militärkommando, wenn die Person, deren Familienname sich geändert hat, männlichen Geschlechts und österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem sie das 65. Lebensjahr vollendet, noch nicht abgelaufen ist;
   - d) dem Hauptverband der österreichschen Sozialversicherungsträger.
@@ -242,7 +242,7 @@ language_status: "official"
 - 1. den für die Eintragung eines Vermerks in Betracht kommenden Personenstandsbehörden;
 - 2. der Staatsbürgerschaftsevidenzstelle des Antragstellers, des Ehegatten und der minderjährigen Kinder;
 - 3. dem Jugendwohlfahrtsträger, wenn die Eintragung einen Minderjährigen betrifft;
-- 4. der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien; bei Kindern nur, wenn sie das 14. Lebensjahr vollendet haben;
+- 4. der örtlich zuständigen Landespolizeidirektion; bei Kindern nur, wenn sie das 14. Lebensjahr vollendet haben;
 - 5. dem Militärkommando, wenn der Antragsteller, der Ehegatte oder das minderjährige Kind männlichen Geschlechts und österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist.
 
 ## § 18a
@@ -471,10 +471,11 @@ Zu § 55
 (Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40116021","since":"2010-01-02","amended_by":"BGBl. II Nr. 1/2010"} -->
+<!-- {"label":"Anl. 6","id":"NOR40142161","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Anlage 6**
-(Anm.: Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage ist als PDF dokumentiert.
+Die Novellierungsanweisung in Artikel 4 Z 2 der Novelle BGBl. II Nr. 287/2012 konnte nicht eingearbeitet werden und lautet: „2. In den Anlagen 6, 16 und 17 wird jeweils die Wortfolge „Sicherheitsdirektion, in Wien an die Bundespolizeidirektion Wien“ durch das Wort „Landespolizeidirektion“ ersetzt.“.)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40116022","since":"2010-01-02","amended_by":"BGBl. II Nr. 1/2010"} -->
@@ -586,16 +587,18 @@ Eine sorgfältige Vorbereitung der Todesfallsaufnahme vereinfacht das Verlassens
 (Anm.: Anlage ist als PDF dokumentiert.)
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR40116074","since":"2010-01-02","amended_by":"BGBl. II Nr. 1/2010"} -->
+<!-- {"label":"Anl. 16","id":"NOR40142162","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Anlage 16**
-(Anm.: Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage ist als PDF dokumentiert.
+Die Novellierungsanweisung in Artikel 4 Z 2 der Novelle BGBl. II Nr. 287/2012 konnte nicht eingearbeitet werden und lautet: „2. In den Anlagen 6, 16 und 17 wird jeweils die Wortfolge „Sicherheitsdirektion, in Wien an die Bundespolizeidirektion Wien“ durch das Wort „Landespolizeidirektion“ ersetzt.“.)
 
 ## Anl. 17
-<!-- {"label":"Anl. 17","id":"NOR40116075","since":"2010-01-02","amended_by":"BGBl. II Nr. 1/2010"} -->
+<!-- {"label":"Anl. 17","id":"NOR40142163","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Anlage 17**
-(Anm.: Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage ist als PDF dokumentiert.
+Die Novellierungsanweisung in Artikel 4 Z 2 der Novelle BGBl. II Nr. 287/2012 konnte nicht eingearbeitet werden und lautet: „2. In den Anlagen 6, 16 und 17 wird jeweils die Wortfolge „Sicherheitsdirektion, in Wien an die Bundespolizeidirektion Wien“ durch das Wort „Landespolizeidirektion“ ersetzt.“.)
 
 ## Anl. 18
 <!-- {"label":"Anl. 18","id":"NOR40116076","since":"2010-01-02","amended_by":"BGBl. II Nr. 1/2010"} -->
