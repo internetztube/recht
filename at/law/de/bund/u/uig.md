@@ -175,10 +175,10 @@ oder
 (3) Die Koordinierungsstelle ist berechtigt, die bei ihr vorhandenen Umweltinformationen der Öffentlichkeit in geeigneter Form zugänglich zu machen. Die Bestimmungen über Mitteilungsschranken und Ablehnungsgründe (§ 6) sind sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40062563","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40139158","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Übermittlungspflicht**
-§ 11. Auf Verlangen haben die informationspflichtigen Stellen Umweltinformationen, über die sie in Wahrnehmung bundesgesetzlich übertragener Aufgaben im Bereich des Umweltschutzes verfügen, den Organen des Bundes, der Länder oder der Gemeinden zur Wahrnehmung von gesetzlich übertragenen Aufgaben im Bereich des Umweltschutzes kostenlos zu übermitteln. Davon ausgenommen sind die Bundespolizeidirektionen hinsichtlich jener Umweltinformationen, die sie von anderen Organen der Verwaltung erhalten haben.
+§ 11. Auf Verlangen haben die informationspflichtigen Stellen Umweltinformationen, über die sie in Wahrnehmung bundesgesetzlich übertragener Aufgaben im Bereich des Umweltschutzes verfügen, den Organen des Bundes, der Länder oder der Gemeinden zur Wahrnehmung von gesetzlich übertragenen Aufgaben im Bereich des Umweltschutzes kostenlos zu übermitteln. Davon ausgenommen sind die Landespolizeidirektionen hinsichtlich jener Umweltinformationen, die sie von anderen Organen der Verwaltung erhalten haben.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40062564","since":"2005-02-14","amended_by":"BGBl. I Nr. 6/2005"} -->

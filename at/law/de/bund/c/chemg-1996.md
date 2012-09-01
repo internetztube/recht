@@ -540,10 +540,10 @@ In dieser Verordnung können Ausnahmen von bestimmten Schutzmaßnahmen und Erlei
 (2) Letztverbraucher, die Gifte von zur Abgabe Berechtigten im Einzelhandel bezogen haben, sind berechtigt, die zu beseitigenden Gifte ohne Anspruch auf Entgelt dem Abgeber zurückzugeben. Der Abgeber ist zur kostenlosen Rücknahme der Gifte einschließlich ihrer Verpackungen verpflichtet, sofern die Rückgabe der Gifte in deren Originalverpackungen ohne weitere Beigabe anderer Stoffe, Gemische oder Erzeugnisse erfolgt und der Letztverbraucher dem Abgeber über dessen Verlangen seine Identität nachgewiesen hat.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40136311","since":"2012-02-15","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 48","id":"NOR40138894","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Besondere Meldepflicht**
-§ 48. Jeder, der Gifte gemäß § 35 Z 1 herstellt, in Verkehr bringt, erwirbt, verwendet oder als Abfall behandelt, hat den Verlust oder die irrtümliche Abgabe solcher Gifte unverzüglich der Bezirksverwaltungsbehörde oder der Bundespolizeibehörde zu melden. Sofern es die Umstände erfordern, hat die Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde diese, die Bevölkerung über die von den Giften ausgehenden Gefahren zu informieren.
+§ 48. Jeder, der Gifte gemäß § 35 Z 1 herstellt, in Verkehr bringt, erwirbt, verwendet oder als Abfall behandelt, hat den Verlust oder die irrtümliche Abgabe solcher Gifte unverzüglich der Bezirksverwaltungsbehörde oder im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion zu melden. Sofern es die Umstände erfordern, hat die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, die Bevölkerung über die von den Giften ausgehenden Gefahren zu informieren.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40136312","since":"2012-03-01"} -->
@@ -688,10 +688,10 @@ Die Bestimmungen der §§ 58 Abs. 2 und 4, 61, 62 und 63 sind sinngemäß anzuwe
 (6) Der Landeshauptmann hat unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle jeweils für das folgende Kalenderjahr Richtlinien für die Überwachung der Einhaltung der nach den Bestimmungen dieses Bundesgesetzes, darauf beruhender Verwaltungsakte oder einschlägiger Verordnungen der Europäischen Union bestehenden Verpflichtungen sowie Beschränkungen und Verbote für bestimmte Stoffe, Gemische und Erzeugnisse zu erstellen (Proben- und Revisionsplan) und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mitzuteilen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40136321","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->
+<!-- {"label":"§ 62","id":"NOR40138895","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 62. (1) Die Geschäfts- oder Betriebsinhaber sowie ihre hiezu Bevollmächtigten sind verpflichtet, den gemäß §§ 58 und 60 zur Überwachung befugten Organen und Sachverständigen auf schriftliche oder mündliche Anfrage Auskünfte zu erteilen und Einsicht in alle Aufzeichnungen und Unterlagen zu gewähren, aus denen sich Anhaltspunkte für die Einhaltung oder Nichteinhaltung der Vorschriften dieses Bundesgesetzes, der darauf beruhenden Verwaltungsakte sowie der Verordnungen der Europäischen Union ergeben können. Sie haben die Überwachungsmaßnahmen gemäß §§ 58 bis 61 zu dulden, die erforderliche Unterstützung zu leisten und alle zur Überwachung erforderlichen Auskünfte zu erteilen.
-(2) Weigert sich der Geschäfts- oder Betriebsinhaber oder sein Bevollmächtigter, die nach diesem Bundesgesetz vorgesehenen Überwachungsmaßnahmen zu dulden, so können diese erzwungen werden. Dabei haben die Bundespolizei und die Bundespolizeibehörden den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+(2) Weigert sich der Geschäfts- oder Betriebsinhaber oder sein Bevollmächtigter, die nach diesem Bundesgesetz vorgesehenen Überwachungsmaßnahmen zu dulden, so können diese erzwungen werden. Dabei haben die Organe des öffentlichen Sicherheitsdienstes den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40136322","since":"2012-03-01","amended_by":"BGBl. I Nr. 7/2012"} -->

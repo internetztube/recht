@@ -339,10 +339,10 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 § 26. Ankündigungen, Empfehlungen sowie sonstige Beiträge und Berichte, für deren Veröffentlichung ein Entgelt geleistet wird, müssen in periodischen Medien als „Anzeige“, „entgeltliche Einschaltung“ oder „Werbung“ gekennzeichnet sein, es sei denn, daß Zweifel über die Entgeltlichkeit durch Gestaltung oder Anordnung ausgeschlossen werden können.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40134354","since":"2012-07-01","amended_by":"BGBl. I Nr. 131/2011"} -->
+<!-- {"label":"§ 27","id":"NOR40139211","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verwaltungsübertretung**
-§ 27. (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 20 000 Euro zu bestrafen, wer
+§ 27. (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 20 000 Euro zu bestrafen, wer
 - 1. der ihm obliegenden Pflicht zur Veröffentlichung eines Impressums oder der im § 25 Abs. 2 und 3 bezeichneten Angaben nicht oder nicht rechtzeitig nachkommt oder bei Veröffentlichung unrichtige oder unvollständige Angaben macht oder seine Auskunftspflicht verletzt;
 - 2. als Medieninhaber oder verantwortlicher Beauftragter bewirkt, daß Ankündigungen, Empfehlungen, sonstige Beiträge und Berichte entgegen den Vorschriften des § 26 veröffentlicht werden.
 (2) Für die örtliche Zuständigkeit ist im Fall der Verletzung des § 24 der Herstellungsort, sonst der Sitz des Medienunternehmens, wenn aber das Medium nicht von einem Medienunternehmen verbreitet wird, der Verlagsort maßgeblich.
@@ -566,16 +566,16 @@ so gilt Abs. 5 mit der Maßgabe, dass der Medieninhaber die Österreichische Nat
 (8) Der Kostenersatzanspruch gemäß Abs. 5, 6 und 7 ist vor den ordentlichen Gerichten geltend zu machen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40104333","since":"2009-03-01","amended_by":"BGBl. I Nr. 8/2009"} -->
+<!-- {"label":"§ 45","id":"NOR40139212","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Durchsetzung**
 § 45. (1) Werden Bibliotheksstücke oder Medieninhalte gemäß § 43b nicht rechtzeitig abgeliefert oder angeboten oder wird dem Verlangen auf Übermittlung der angebotenen Stücke nicht rechtzeitig entsprochen, so können die empfangsberechtigten Stellen zur Durchsetzung ihres Anspruches die Erlassung eines Bescheides durch die im Abs. 2 bezeichneten Behörden begehren, in dem die Ablieferung dem nach § 43, § 43a oder § 43b dazu Verpflichteten aufgetragen wird.
-(2) Wer der ihm nach § 43, § 43a oder aufgrund eines nach Abs. 1 erlassenen Bescheides obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
-(3) Wenn eine Bibliothek eine Sammlung nach § 43b Abs. 1 oder 2 entgegen den gesetzlichen Bestimmungen durchführt oder den Ausschluss von der Benutzung oder die Nutzungsbeschränkungen gemäß § 43d gegenüber den Bibliotheksbenutzern nicht durchsetzt, so ist sie von der nach dem Sitz der Bibliothek örtlich zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
+(2) Wer der ihm nach § 43, § 43a oder aufgrund eines nach Abs. 1 erlassenen Bescheides obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
+(3) Wenn eine Bibliothek eine Sammlung nach § 43b Abs. 1 oder 2 entgegen den gesetzlichen Bestimmungen durchführt oder den Ausschluss von der Benutzung oder die Nutzungsbeschränkungen gemäß § 43d gegenüber den Bibliotheksbenutzern nicht durchsetzt, so ist sie von der nach dem Sitz der Bibliothek örtlich zuständigen Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 (4) Eine Strafbarkeit nach Abs. 2 oder 3 besteht nicht, wenn die Tat mit gerichtlicher Strafe bedroht ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40065035","since":"2005-07-01","amended_by":"BGBl. I Nr. 49/2005"} -->
+<!-- {"label":"§ 46","id":"NOR40139213","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Siebenter Abschnitt**
 **Veröffentlichung von Anordnungen und Entscheidungen**
@@ -586,7 +586,7 @@ so gilt Abs. 5 mit der Maßgabe, dass der Medieninhaber die Österreichische Nat
 in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes veröffentlicht werden.
 (2) In den Programmen des Rundfunks sind nur solche gerichtliche Entscheidungen zu veröffentlichen, die sich auf eine Veröffentlichung in einer Sendung des betreffenden Programms beziehen. Soweit die bundesgesetzlichen Vorschriften, auf Grund deren auf die Veröffentlichung erkannt wird, nicht anderes bestimmen, hat die Veröffentlichung binnen acht Tagen nach Einsendung an das Medienunternehmen durch Verlesung des Textes zu geschehen. § 5 Abs. 2 des Bundesgesetzes BGBl. Nr. 397/1974 bleibt unberührt.
 (3) Die Veröffentlichung gerichtlicher Entscheidungen hat ohne Einschaltungen und Weglassungen zu geschehen. Ein Zusatz hat sich von ihr deutlich abzuheben. § 26 gilt für solche Veröffentlichungen nicht. Der Medieninhaber hat die erfolgte Veröffentlichung binnen acht Tagen von dem Zeitpunkt an, bis zu dem sie nach Abs. 1 oder 2 zu geschehen hat, dem Gericht nachzuweisen, das in erster Instanz erkannt hat.
-(4) Der Medieninhaber, der der Veröffentlichungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Sitz des Medienunternehmens oder dem Verlagsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
+(4) Der Medieninhaber, der der Veröffentlichungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Sitz des Medienunternehmens oder dem Verlagsort zuständigen Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12011871","since":"1987-05-30","amended_by":"BGBl. Nr. 211/1987"} -->
@@ -599,16 +599,16 @@ in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes ve
 (3) Auf jeder Nummer eines periodischen Druckwerkes, das zum Verkauf an öffentlichen Orten bestimmt ist, muß ihr Preis deutlich vermerkt sein.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12010128","since":"1982-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40139214","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Anschlagen von Druckwerken**
-§ 48. Zum Anschlagen, Aushängen und Auflegen eines Druckwerkes an einem öffentlichen Ort bedarf es keiner behördlichen Bewilligung. Doch kann die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde diese, zur Aufrechterhaltung der öffentlichen Ordnung durch Verordnung anordnen, daß das Anschlagen nur an bestimmten Plätzen erfolgen darf.
+§ 48. Zum Anschlagen, Aushängen und Auflegen eines Druckwerkes an einem öffentlichen Ort bedarf es keiner behördlichen Bewilligung. Doch kann die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion, zur Aufrechterhaltung der öffentlichen Ordnung durch Verordnung anordnen, daß das Anschlagen nur an bestimmten Plätzen erfolgen darf.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40104334","since":"2009-02-24","amended_by":"BGBl. I Nr. 8/2009"} -->
+<!-- {"label":"§ 49","id":"NOR40139215","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verwaltungsübertretung**
-§ 49. Wer der Bestimmung des § 47 oder einer Verordnung nach § 48 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
+§ 49. Wer der Bestimmung des § 47 oder einer Verordnung nach § 48 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40104335","since":"2009-03-01","amended_by":"BGBl. I Nr. 8/2009"} -->

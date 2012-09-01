@@ -13,7 +13,7 @@ language_status: "official"
 # Verwaltungsvollstreckungsgesetz 1991
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40095508","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40148238","since":"2012-09-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Allgemeine Grundsätze**
 § 1. (1) Vorbehaltlich des § 3 Abs. 3 obliegt den Bezirksverwaltungsbehörden
@@ -84,7 +84,7 @@ language_status: "official"
 (3) Unter den gesetzlichen Voraussetzungen kann die Vollstreckungsbehörde nötigenfalls auch die Mitwirkung des Bundesheeres in Anspruch nehmen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40132456","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40139127","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verfahren**
 § 10. (1) Auf das Vollstreckungsverfahren sind, soweit sich aus diesem Bundesgesetz nicht anderes ergibt, der I. Teil, hinsichtlich der Rechtsmittelbelehrung die §§ 58 Abs. 1 und 61, § 61a und der IV. Teil mit Ausnahme der §§ 67a bis 67h des AVG sinngemäß anzuwenden. Im Verfahren vor dem unabhängigen Verwaltungssenat sind ferner die §§ 51 bis 51i VStG und, soweit sich aus dem VStG nicht anderes ergibt, die für dieses Verfahren geltenden Bestimmungen des AVG anzuwenden.
@@ -93,7 +93,7 @@ language_status: "official"
 - 2. die Vollstreckungsverfügung mit dem zu vollstreckenden Bescheid nicht übereinstimmt oder
 - 3. die angeordneten oder angewendeten Zwangsmittel im Gesetz nicht zugelassen sind oder mit § 2 im Widerspruch stehen.
 (3) Die Berufung hat keine aufschiebende Wirkung. Sie geht
-- 1. in einer Angelegenheit der Sicherheitsverwaltung an die Sicherheitsdirektion,
+- 1. in einer Angelegenheit der Sicherheitsverwaltung an die Landespolizeidirektion,
 - 2. in einer sonstigen Angelegenheit der Bundesverwaltung an den Landeshauptmann und
 - 3. in einer Angelegenheit der Landesverwaltung an die Landesregierung,
 - 4. im Verfahren wegen Verwaltungsübertretungen jedoch an den unabhängigen Verwaltungssenat (§ 51 VStG).

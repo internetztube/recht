@@ -36,15 +36,15 @@ language_status: "official"
 § 3. Die Sicherheitspolizei besteht aus der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, ausgenommen die örtliche Sicherheitspolizei (Art. 10 Abs. 1 Z 7 B-VG), und aus der ersten allgemeinen Hilfeleistungspflicht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40032738","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40139176","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Sicherheitsbehörden**
 § 4. (1) Oberste Sicherheitsbehörde ist der Bundesminister für Inneres.
-(2) Dem Bundesminister für Inneres unmittelbar unterstellt besorgen Sicherheitsdirektionen, ihnen nachgeordnet Bezirksverwaltungsbehörden und Bundespolizeidirektionen, die Sicherheitsverwaltung in den Ländern.
+(2) Dem Bundesminister für Inneres unmittelbar unterstellt besorgen Landespolizeidirektionen, ihnen nachgeordnet Bezirksverwaltungsbehörden die Sicherheitsverwaltung in den Ländern.
 (3) Der Bürgermeister ist Fundbehörde nach den Bestimmungen dieses Bundesgesetzes. Inwieweit Organe der Gemeinde sonst als Sicherheitsbehörden einzuschreiten haben, bestimmen andere Bundesgesetze.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40060680","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 5","id":"NOR40139177","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Besorgung des Exekutivdienstes**
 § 5. (1) Die Organe des öffentlichen Sicherheitsdienstes versehen für die Sicherheitsbehörden den Exekutivdienst.
@@ -53,8 +53,9 @@ language_status: "official"
 - 2. der Gemeindewachkörper und
 - 3. des rechtskundigen Dienstes bei Sicherheitsbehörden, wenn diese Organe zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt sind.
 (3) Der sicherheitspolizeiliche Exekutivdienst besteht aus dem Streifen- und Überwachungsdienst, der Ausübung der ersten allgemeinen Hilfeleistungspflicht und der Gefahrenabwehr mit den Befugnissen nach dem 3. Teil sowie aus dem Ermittlungs- und dem Erkennungsdienst.
-(4) Der Streifendienst ist im Rahmen der Sprengel der Bundespolizeidirektionen und Bezirksverwaltungsbehörden sowie sprengelübergreifend innerhalb des Landes zu besorgen. Für den Funkstreifendienst sind die notwendigen Einsatzzentralen zu unterhalten, die rund um die Uhr über das öffentliche Fernsprechnetz zum Ortstarif für Notrufe erreichbar sind.
+(4) Der Streifendienst ist im Rahmen der Sprengel der Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, und Bezirksverwaltungsbehörden sowie sprengelübergreifend innerhalb des Landes zu besorgen. Für den Funkstreifendienst sind die notwendigen Einsatzzentralen zu unterhalten, die rund um die Uhr über das öffentliche Fernsprechnetz zum Ortstarif für Notrufe erreichbar sind.
 (5) Die Sicherheitsexekutive besteht aus den Sicherheitsbehörden und den diesen beigegebenen oder unterstellten Wachkörpern.
+(6) Der Wachkörper Bundespolizei besteht aus den Bediensteten der Besoldungsgruppen Exekutivdienst und Wachebeamte sowie allen in vertraglicher Verwendung stehenden Exekutivbediensteten, unbeschadet der Zugehörigkeit zu einer bestimmten Dienststelle.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40060681","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
@@ -75,61 +76,54 @@ language_status: "official"
 (3) Die Verpflichtung zur Entrichtung von Überwachungsgebühren trifft denjenigen, der das Vorhaben, dessen Überwachung bewilligt oder angeordnet wurde, durchführt. Wurde die Überwachung von einer anderen Person beantragt oder durch das Verschulden einer anderen Person verursacht, so sind die Überwachungsgebühren von dieser zu tragen. Treffen die Voraussetzungen auf mehrere Beteiligte zu, so trifft alle die Verpflichtung zur Entrichtung zu ungeteilter Hand.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40108482","since":"2010-01-01","amended_by":"BGBl. I Nr. 72/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40139178","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Bundesminister für Inneres**
-§ 6. (1) Die Organisationseinheiten des Bundesministeriums für Inneres, die Angelegenheiten der Sicherheitsverwaltung besorgen, bilden die Generaldirektion für die öffentliche Sicherheit. Die Einrichtung und Regelung der Organisation des Bundeskriminalamtes als Organisationseinheit der Generaldirektion für die öffentliche Sicherheit sowie des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung erfolgt durch besonderes Bundesgesetz.
+§ 6. (1) Die Organisationseinheiten des Bundesministeriums für Inneres, die Angelegenheiten der Sicherheitsverwaltung besorgen, sowie der Chefärztliche Dienst bilden die Generaldirektion für die öffentliche Sicherheit. Die Einrichtung und Regelung der Organisation des Bundeskriminalamtes als Organisationseinheit der Generaldirektion für die öffentliche Sicherheit sowie des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung erfolgt durch besonderes Bundesgesetz.
 (2) Die dem Bundesminister für Inneres beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes versehen für den Bundesminister für Inneres Exekutivdienst.
 (3) Der Bundesminister für Inneres kann im Einvernehmen mit dem Hauptausschuß des Nationalrates mit Verordnung für Zwecke einer wirksameren Bekämpfung krimineller Verbindungen oder, wenn wegen der hiezu gegen Menschen oder Sachen allenfalls erforderlichen Zwangsgewalt eine besondere Ausbildung erforderlich ist, zur Beendigung gefährlicher Angriffe aus Organen gemäß Abs. 2 Sondereinheiten bilden und ihnen die ausschließliche oder schwerpunktmäßige Wahrnehmung dieser Aufgaben im gesamten Bundesgebiet auftragen. Dies gilt nicht für Sondereinheiten, die am 1. Juli 1997 bereits bestanden haben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40060682","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 7","id":"NOR40139179","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-**Sicherheitsdirektionen**
-§ 7. (1) Für jedes Bundesland besteht eine Sicherheitsdirektion mit dem Sitz in der Landeshauptstadt.
-(2) An der Spitze einer Sicherheitsdirektion steht der Sicherheitsdirektor. Bei Besorgung der Sicherheitsverwaltung sind ihm das Landespolizeikommando und dessen hiefür bestimmten inneren Gliederungen unmittelbar unterstellt.
-(3) Den Sicherheitsdirektor hat der Bundesminister für Inneres im Einvernehmen mit dem Landeshauptmann zu bestellen.
-(4) Dem Sicherheitsdirektor ist zur Besorgung der ihm übertragenen Aufgaben das erforderliche Personal beigegeben. Den Exekutivdienst versehen der Sicherheitsdirektor sowie die ihm beigegebenen, zugeteilten oder unmittelbar unterstellten Organe des öffentlichen Sicherheitsdienstes.
-(4a) Die Angelegenheiten des inneren Dienstes der Sicherheitsdirektionen werden von diesen selbst besorgt. Darüber hinaus obliegt ihnen die Besorgung der personellen und dienstrechtlichen Angelegenheiten der in ihrem örtlichen Zuständigkeitsbereich eingerichteten Bundespolizeidirektionen. Sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für Inneres derartige Angelegenheiten den Bundespolizeidirektionen mit Verordnung zur selbständigen Besorgung übertragen.
-(5) In Wien ist die Bundespolizeidirektion zugleich Sicherheitsdirektion, der Polizeipräsident auch Sicherheitsdirektor.
-(6) Der Bundesminister für Inneres hat jede staatspolitisch wichtige oder für die öffentliche Sicherheit im gesamten Lande maßgebliche Weisung, die er einem Sicherheitsdirektor erteilt, dem Landeshauptmann mitzuteilen.
+**Landespolizeidirektionen**
+§ 7. (1) Für jedes Bundesland besteht eine Landespolizeidirektion mit dem Sitz in der Landeshauptstadt. An der Spitze einer Landespolizeidirektion steht der Landespolizeidirektor. In Wien trägt der Landespolizeidirektor die Funktionsbezeichnung „Landespolizeipräsident“. Der Landespolizeidirektor ist vom Bundesminister für Inneres im Einvernehmen mit dem Landeshauptmann zu bestellen. Zum Landespolizeidirektor kann nur bestellt werden, wer eine abgeschlossene akademische Ausbildung aufweist. Stellvertreter des Landespolizeidirektors werden nach Anhörung des jeweiligen Landeshauptmannes bestellt.
+(2) Den Exekutivdienst versehen der Landespolizeidirektor sowie die ihm beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes.
+(3) Die Angelegenheiten des inneren Dienstes werden vom Landespolizeidirektor besorgt.
+(4) Soweit ein ärztlicher Dienst eingerichtet ist, hat dieser an der Feststellung der geistigen und körperlichen Eignung von Aufnahmewerbern in den Exekutivdienst und von Bewerbern für bestimmte Verwendungen, unbeschadet der Mitwirkungsbefugnisse des Bundeskanzleramtes nach dem Ausschreibungsgesetz 1989 (AusG), BGBl. Nr. 85, mitzuwirken. Zu diesem Zweck dürfen unter Einbindung von Polizeiärzten als medizinische Sachverständige zur Feststellung der geistigen und körperlichen Eignung auch Gesundheitsdaten im Sinne des § 4 Z 2 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, verarbeitet werden, soweit diese zur Beurteilung der Eignung für den Exekutivdienst erforderlich sind. Die näheren Bestimmungen über die Durchführung der Eignungsprüfung und die Erstellung und Auswertung der Tests sind durch Verordnung des Bundesministers für Inneres festzusetzen.
+(5) Der Bundesminister für Inneres hat jede staatspolitisch wichtige oder für die öffentliche Sicherheit im gesamten Land maßgebliche Weisung, die er einem Landespolizeidirektor erteilt, dem Landeshauptmann mitzuteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40060683","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40139180","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-**Bundespolizeidirektionen**
-§ 8. (1) An der Spitze einer Bundespolizeidirektion steht der Polizeidirektor, an der Spitze der Bundespolizeidirektion Wien der Polizeipräsident. Die Bezirks- oder Stadtpolizeikommanden und deren Polizeiinspektionen sind den Bundespolizeidirektionen außer Wien bei der Besorgung der Sicherheitsverwaltung unterstellt. Den Exekutivdienst versehen der Polizeidirektor (Polizeipräsident) und die ihm beigegebenen, zugeteilten oder unmittelbar unterstellten Organe des öffentlichen Sicherheitsdienstes.
-(2) Die Angelegenheiten des inneren Dienstes der Bundespolizeidirektionen werden mit Ausnahme der in § 7 Abs. 4a geregelten Angelegenheiten von diesen selbst besorgt.
+**Landespolizeidirektion als Sicherheitsbehörde erster Instanz für das Gebiet einer Gemeinde**
+§ 8. Die jeweilige Landespolizeidirektion ist zugleich Sicherheitsbehörde erster Instanz:
+- 1. für das Gebiet der Gemeinden Eisenstadt und Rust;
+- 2. für das Gebiet der Gemeinden Graz und Leoben;
+- 3. für das Gebiet der Gemeinde Innsbruck;
+- 4. für das Gebiet der Gemeinden Klagenfurt am Wörthersee und Villach;
+- 5. für das Gebiet der Gemeinden Linz, Steyr und Wels;
+- 6. für das Gebiet der Gemeinde Salzburg;
+- 7. für das Gebiet der Gemeinden Sankt Pölten, Wiener Neustadt, Schwechat und die im Gebiet der Gemeinden Fischamend, Klein-Neusiedl und Schwadorf gelegenen Teile des Flughafens Wien-Schwechat;
+- 8. für das Gebiet der Gemeinde Wien.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40060684","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 9","id":"NOR40139181","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Bezirksverwaltungsbehörden**
-§ 9. (1) Außerhalb des örtlichen Wirkungsbereiches der Bundespolizeidirektionen obliegt die Sicherheitsverwaltung den Bezirksverwaltungsbehörden. Die Bezirks- oder Stadtpolizeikommanden und deren Polizeiinspektionen sind diesen bei der Besorgung der Sicherheitsverwaltung unterstellt.
+§ 9. (1) Außerhalb des Gebietes jener Gemeinden, in dem eine Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, obliegt die Sicherheitsverwaltung den Bezirksverwaltungsbehörden. Die Bezirks- und Stadtpolizeikommanden und deren Polizeiinspektionen sind diesen bei der Besorgung der Sicherheitsverwaltung unterstellt.
 (2) Für die Bezirksverwaltungsbehörde versehen die ihnen unterstellten oder beigegebenen Organe des öffentlichen Sicherheitsdienstes den Exekutivdienst.
-(3) Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers der Bezirksverwaltungsbehörde mit deren Zustimmung unterstellt werden, um sicherheitspolizeilichen Exekutivdienst (§ 5 Abs. 3) zu versehen. Die Unterstellung erfolgt mit Verordnung des Sicherheitsdirektors und hat unter Bedachtnahme auf die Leistungsfähigkeit des Wachkörpers den Umfang der übertragenen Aufgaben (§§ 19 bis 27a) im einzelnen festzulegen. Die Unterstellung ist vom Sicherheitsdirektor auf Antrag der Bezirksverwaltungsbehörde einzuschränken oder aufzuheben, soweit der Gemeindewachkörper die ihm übertragenen Aufgaben nicht erfüllt.
+(3) Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers der Bezirksverwaltungsbehörde mit deren Zustimmung unterstellt werden, um sicherheitspolizeilichen Exekutivdienst (§ 5 Abs. 3) zu versehen. Die Unterstellung erfolgt mit Verordnung des Landespolizeidirektors und hat unter Bedachtnahme auf die Leistungsfähigkeit des Wachkörpers den Umfang der übertragenen Aufgaben (§§ 19 bis 27a) im einzelnen festzulegen. Die Unterstellung ist vom Landespolizeidirektor auf Antrag der Bezirksverwaltungsbehörde einzuschränken oder aufzuheben, soweit der Gemeindewachkörper die ihm übertragenen Aufgaben nicht erfüllt.
 (4) Die Angehörigen des Gemeindewachkörpers versehen hiebei den Exekutivdienst, soweit er darin besteht, die erste allgemeine Hilfeleistungspflicht (§ 19) zu erfüllen, gefährlichen Angriffen durch Maßnahmen, die keinen Aufschub dulden, ein Ende zu setzen (§ 21 Abs. 2), hilflose Menschen und gewahrsamsfreie Sachen vorbeugend zu schützen (§ 22 Abs. 1 Z 1 und 4), wahrscheinlichen gefährlichen Angriffen bei Gewalt in Wohnungen vorzubeugen oder Streitfälle zu schlichten (§ 26) unmittelbar für die Bezirksverwaltungsbehörde. Dies gilt nicht, soweit bei der Erfüllung solcher Aufgaben das Gebiet der Gemeinde zu überschreiten oder aus anderem Grunde ein Zusammenwirken mit Angehörigen der Bundespolizei geboten ist; in solchen Amtshandlungen oder im Rahmen der Erfüllung anderer mit Verordnung gemäß Abs. 3 zugewiesener Aufgaben unterstehen die Angehörigen der Gemeindewachkörper dem Bezirks- oder Stadtpolizeikommando und haben es unverzüglich von der Amtshandlung in Kenntnis zu setzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40136939","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40139182","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Polizeikommanden**
-§ 10. (1) Für jedes Bundesland ist ein Landespolizeikommando, dem Bezirks- und Stadtpolizeikommanden sowie deren Polizeiinspektionen untergeordnet sind, eingerichtet.
-(2) Die Angelegenheiten des inneren Dienstes, insbesondere
-- 1. die Festlegung und Errichtung von Dienststellen und Organisationseinheiten, ihre Systemisierung einschließlich die leistungsorientierte Steuerung des Exekutivdienstes,
-- 2. die Organisation und Führung des allgemeinen Streifen- und Überwachungsdienstes,
-- 3. auf der Grundlage behördlicher Aufträge oder sonstiger übertragener Aufgaben die Durchführung von Schwerpunkt- und Sondereinsätzen sowie sonstiger Überwachungsmaßnahmen,
-- 4. die Festlegung der Dienstzeit,
-- 5. die Mitwirkung an der Aus- und Fortbildung,
-- 5a. die Mitwirkung an der Feststellung der geistigen und körperlichen Eignung von Aufnahmewerbern in den Exekutivdienst und von Bewerbern für bestimmte Verwendungen, unbeschadet der Mitwirkungsbefugnisse des Bundeskanzleramtes nach dem Ausschreibungsgesetz 1989 (AusG), BGBl. Nr. 85,
-- 6. die personellen und dienstrechtlichen Angelegenheiten und
-- 7. die Angelegenheiten des Budgets, der Logistik und Infrastruktur
-werden von den Landespolizeikommanden in unmittelbarer Unterstellung unter den Bundesminister für Inneres besorgt.“
-(3) In Wien obliegt die Besorgung der in Abs. 2 Z 6 und 7 angeführten Angelegenheiten dem Polizeipräsidenten (§ 7 Abs. 5).
-(4) Sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für Inneres Angelegenheiten des inneren Dienstes mit Ausnahme der in Abs. 2 Z 1 genannten den Bezirks- und Stadtpolizeikommanden mit Verordnung zur selbständigen Besorgung oder zur gemeinsamen Besorgung mit dem jeweiligen Landespolizeikommando übertragen; darüber hinaus kann er dem Landespolizeikommando Wien Angelegenheiten des Abs. 2 Z 6 und 7 zur selbständigen Besorgung übertragen.
-(5) Die Besorgung der Angelegenheiten des inneren Dienstes hat nach Maßgabe der den Sicherheitsbehörden obliegenden Anordnungsbefugnis im Rahmen der Besorgung der Sicherheitsverwaltung zu erfolgen und darf dieser nicht entgegenstehen.
-(6) Soweit für den inneren Dienst automationsunterstützt Daten verwendet werden, ist das jeweilige Polizeikommando Auftraggeber (§ 4 Z 4 DSG 2000).
-(7) Für die Zwecke des Abs. 2 Z 5a dürfen unter Einbindung von Polizeiärzten als medizinische Sachverständige zur Feststellung der geistigen und körperlichen Eignung auch Gesundheitsdaten im Sinne des § 4 Z 2 des DSG 2000, BGBl. I Nr. 165/1999, verarbeitet werden, soweit diese zur Beurteilung der Eignung für den Exekutivdienst erforderlich sind. Die näheren Bestimmungen über die Durchführung der Eignungsprüfung und die Erstellung und Auswertung der Tests sind durch Verordnung des Bundeministers für Inneres festzusetzen.
+§ 10. (1) Im Bereich jeder Landespolizeidirektion hat der Bundesminister für Inneres Bezirks- oder Stadtpolizeikommanden samt deren Polizeiinspektionen einzurichten.
+(2) Sofern dies für die bezirksüberschreitende Besorgung des Exekutivdienstes im Bereich einer Landespolizeidirektion erforderlich ist, kann der Bundesminister für Inneres auch unmittelbar der Landespolizeidirektion untergeordnete Polizeiinspektionen einrichten.
+(3) Die Besorgung der Angelegenheiten des inneren Dienstes der Bezirks- oder Stadtpolizeikommanden und Polizeiinspektionen hat nach Maßgabe der den Bezirksverwaltungsbehörden obliegenden Anordnungsbefugnis im Rahmen der Besorgung der Sicherheitsverwaltung zu erfolgen und darf dieser nicht entgegenstehen.
+(4) Organisatorische Maßnahmen im Bereich von Bezirks- oder Stadtpolizeikommanden sowie Polizeiinspektionen obliegen dem Landespolizeidirektor im Einvernehmen mit dem Landeshauptmann, soweit sie die Betrauung mit, die Abberufung von der Leitung eines Bezirks- oder Stadtpolizeikommandos oder einer Polizeiinspektion oder Versetzung ohne Änderung der dienstrechtlichen Stellung zum Gegenstand haben. Soweit die genannten Maßnahmen jedoch über den örtlichen Bereich eines Bundeslandes hinausgehen oder den Landespolizeidirektor betreffen, werden sie vom Bundesminister für Inneres getroffen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40093223","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
@@ -153,43 +147,45 @@ werden von den Landespolizeikommanden in unmittelbarer Unterstellung unter den B
 - 5. Erlassung von Verordnungen nach Abs. 2 und 4.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12063314","since":"1993-05-01"} -->
+<!-- {"label":"§ 12","id":"NOR40139183","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-**Geschäftseinteilung und Geschäftsordnung der Sicherheits- und Bundespolizeidirektionen**
-§ 12. (1) Der Sicherheits- und der Polizeidirektor (Polizeipräsident) haben im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung die Angelegenheiten des sachlichen Wirkungsbereiches der Behörde auf deren Abteilungen und sonstige Organisationseinheiten aufzuteilen (Geschäftseinteilung).
-(2) Der Sicherheits- und der Polizeidirektor (Polizeipräsident) haben festzulegen, wem die Genehmigung von Entscheidungen im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten die Genehmigung dem Behördenleiter vorbehalten ist und wem die Genehmigung im Falle der Verhinderung obliegt (Geschäftsordnung). Hiebei kann im Interesse einer raschen Geschäftsbehandlung auch vorgesehen werden, daß der von der Geschäftsordnung Ermächtigte andere besonders geeignete Bedienstete mit der Genehmigung bestimmter Angelegenheiten betrauen kann.
-(3) Die Geschäftseinteilung und die Geschäftsordnung der Sicherheits- und Bundespolizeidirektionen sind dem Bundesminister für Inneres mitzuteilen.
+**Geschäftseinteilung und Geschäftsordnung der Landespolizeidirektionen**
+§ 12. (1) Der Landespolizeidirektor hat im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung die Angelegenheiten des sachlichen Wirkungsbereiches der Landespolizeidirektionen auf deren Abteilungen und sonstige Organisationseinheiten aufzuteilen (Geschäftseinteilung).
+(2) Der Landespolizeidirektor hat festzulegen, wem die Genehmigung von Entscheidungen im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten die Genehmigung dem Behördenleiter vorbehalten ist und wem die Genehmigung im Falle der Verhinderung obliegt (Geschäftsordnung). Hierbei kann im Interesse einer raschen Geschäftsbehandlung auch vorgesehen werden, dass der von der Geschäftsordnung Ermächtigte andere besonders geeignete Bedienstete mit der Genehmigung bestimmter Angelegenheiten betrauen kann.
+(3) Die Geschäftseinteilung und die Geschäftsordnung der Landespolizeidirektionen bedürfen der Zustimmung des Bundesministers für Inneres.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40060687","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40139185","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Kanzleiordnung**
-§ 13. (1) Die formale Behandlung der von den Sicherheitsdirektionen, den Bundespolizeidirektionen und den Polizeikommanden (§ 10) zu besorgenden Geschäfte ist vom Bundesminister für Inneres jeweils in einer einheitlichen Kanzleiordnung festzulegen. Für die Bundespolizeidirektion Wien können, soweit dies wegen der Größe dieser Behörde erforderlich ist, Abweichungen von der sonst für die Bundespolizeidirektionen geltenden Kanzleiordnung vorgesehen werden.
-(2) Der Bundesminister für Inneres, die Sicherheitsdirektionen, Bundespolizeidirektionen und Polizeikommanden sind ermächtigt, sich bei der Wahrnehmung gesetzlich übertragener Aufgaben für die Dokumentation von Amtshandlungen und die Verwaltung von Dienststücken der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesen Zwecken dürfen sie Daten über natürliche und juristische Personen sowie Sachen verwenden, auf die sich der zu protokollierende Vorgang bezieht, wie insbesondere Datum, Zeit und Ort, Fahrzeugdaten, Betreff und Aktenzeichen samt Bearbeitungs- und Ablagevermerken sowie Namen, Rolle des Betroffenen, Geschlecht, frühere Namen, Aliasdaten, Staatsangehörigkeit, Geburtsdatum, Geburtsort, Wohnanschrift und andere zur Erreichbarkeit des Menschen dienende Daten. Soweit es erforderlich ist, dürfen auch sensible Daten (§ 4 Z 2 DSG 2000) sowie Daten im Sinne des § 8 Abs. 4 DSG 2000 verwendet werden. Die Auswählbarkeit von Daten aus der Gesamtmenge der gespeicherten Daten nur nach dem Namen und nach sensiblen Daten darf nicht vorgesehen sein, vielmehr ist für die Auswahl ein auf den protokollierten Sachverhalt bezogenes weiteres Datum anzugeben.
+§ 13. (1) Die formale Behandlung der von den Landespolizeidirektionen zu besorgenden Geschäfte ist vom Bundesminister für Inneres jeweils in einer einheitlichen Kanzleiordnung festzulegen. Für die Landespolizeidirektion Wien können, soweit dies wegen der Größe dieser Behörde erforderlich ist, Abweichungen von der sonst für die Landespolizeidirektionen geltenden Kanzleiordnung vorgesehen werden.
+(2) Der Bundesminister für Inneresund die Landespolizeidirektionen sind ermächtigt, sich bei der Wahrnehmung gesetzlich übertragener Aufgaben für die Dokumentation von Amtshandlungen und die Verwaltung von Dienststücken der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesen Zwecken dürfen sie Daten über natürliche und juristische Personen sowie Sachen verwenden, auf die sich der zu protokollierende Vorgang bezieht, wie insbesondere Datum, Zeit und Ort, Fahrzeugdaten, Betreff und Aktenzeichen samt Bearbeitungs- und Ablagevermerken sowie Namen, Rolle des Betroffenen, Geschlecht, frühere Namen, Aliasdaten, Staatsangehörigkeit, Geburtsdatum, Geburtsort, Wohnanschrift und andere zur Erreichbarkeit des Menschen dienende Daten. Soweit es erforderlich ist, dürfen auch sensible Daten (§ 4 Z 2 DSG 2000) sowie Daten im Sinne des § 8 Abs. 4 DSG 2000 verwendet werden. Die Auswählbarkeit von Daten aus der Gesamtmenge der gespeicherten Daten nur nach dem Namen und nach sensiblen Daten darf nicht vorgesehen sein, vielmehr ist für die Auswahl ein auf den protokollierten Sachverhalt bezogenes weiteres Datum anzugeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40060688","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40139186","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Örtlicher Wirkungsbereich der Sicherheitsbehörden in Angelegenheiten der Sicherheitspolizei**
-§ 14. (1) Den Sicherheitsbehörden obliegt die Ausübung der Sicherheitspolizei (§ 3) innerhalb ihres örtlichen Wirkungsbereiches. Behält sich der Bundesminister für Inneres oder der Sicherheitsdirektor eine von einer nachgeordneten Sicherheitsbehörde geführte Amtshandlung durch Weisung vor, so hat der Angewiesene dies aktenkundig zu machen und dem übergeordneten Organ unverzüglich eine Gleichschrift zu übermitteln. Die nachgeordnete Behörde darf in dieser Angelegenheit nur mehr auf Grund neuerlicher Weisung des Bundesministers für Inneres oder des Sicherheitsdirektors tätig werden.
-(2) Der Bundesminister für Inneres kann sich oder der Sicherheitsdirektion für das Gebiet eines Bundeslandes bestimmte Angelegenheiten, insbesondere im Bereich der Vorbeugung, vorbehalten. Vor Festlegung eines Aufgabenvorbehaltes für eine Sicherheitsdirektion ist der Landesregierung Gelegenheit zur Äußerung zu geben.
-(3) In Fällen, in denen keine örtlich zuständige Behörde die notwendigen Maßnahmen rechtzeitig setzen kann, dürfen die zu sicherheitspolizeilichem Exekutivdienst ermächtigten Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Behörde, der sie beigegeben, zugeteilt oder unterstellt sind, sicherheitspolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Bundespolizeidirektion oder Bezirksverwaltungsbehörde; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
+§ 14. (1) Den Sicherheitsbehörden obliegt die Ausübung der Sicherheitspolizei (§ 3) innerhalb ihres örtlichen Wirkungsbereiches. Behält sich der Bundesminister für Inneres oder der Landespolizeidirektor eine von einer nachgeordneten Sicherheitsbehörde geführte Amtshandlung durch Weisung vor, so hat der Angewiesene dies aktenkundig zu machen und dem übergeordneten Organ unverzüglich eine Gleichschrift zu übermitteln. Die nachgeordnete Behörde darf in dieser Angelegenheit nur mehr auf Grund neuerlicher Weisung des Bundesministers für Inneres oder des Landespolizeidirektors tätig werden.
+(2) Der Bundesminister für Inneres kann sich oder der Landespolizeidirektion für das Gebiet eines Bundeslandes bestimmte Angelegenheiten, insbesondere im Bereich der Vorbeugung, vorbehalten. Vor Festlegung eines Aufgabenvorbehaltes für eine Landespolizeidirektion ist der Landesregierung Gelegenheit zur Äußerung zu geben.
+(3) In Fällen, in denen keine örtlich zuständige Behörde die notwendigen Maßnahmen rechtzeitig setzen kann, dürfen die zu sicherheitspolizeilichem Exekutivdienst ermächtigten Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Behörde, der sie beigegeben, zugeteilt oder unterstellt sind, sicherheitspolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Landespolizeidirektion für das Gebiet einer Gemeinde, in dem sie zugleich Sicherheitsbehörde erster Instanz ist, oder Bezirksverwaltungsbehörde; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
 (4) Die Angehörigen eines Gemeindewachkörpers, die der Bezirksverwaltungsbehörde unterstellt sind, um sicherheitspolizeilichen Exekutivdienst zu versehen, dürfen für diese im Rahmen der Übertragungsverordnung außerhalb des Gebietes der Gemeinde sicherheitspolizeiliche Amtshandlungen führen, sofern sonst die notwendigen Maßnahmen nicht rechtzeitig gesetzt werden können. Von solchen Amtshandlungen ist das Bezirkspolizeikommando unverzüglich in Kenntnis zu setzen.
 (5) Der Bürgermeister ist Fundbehörde für alle verlorenen oder vergessenen Sachen, die in seinem örtlichen Wirkungsbereich aufgefunden werden.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40032743","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 14a","id":"NOR40139187","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Instanzenzug in Angelegenheiten der Sicherheitspolizei**
-§ 14a. (1) Über Berufungen gegen sicherheitspolizeiliche Bescheide der Bezirksverwaltungsbehörden und Bundespolizeidirektionen entscheidet die Sicherheitsdirektion in letzter Instanz; im übrigen entscheidet über Berufungen in solchen Angelegenheiten der Bundesminister für Inneres.
-(2) Über Berufungen gegen Bescheide des Bürgermeisters als Fundbehörde entscheidet die Bezirksverwaltungsbehörde, in Orten, für die eine Bundespolizeibehörde besteht, diese in letzter Instanz.
+§ 14a. (1) Die Landespolizeidirektion entscheidet in letzter Instanz über Berufungen gegen
+- 1. sicherheitspolizeiliche Bescheide der Bezirksverwaltungsbehörden und
+- 2. sicherheitspolizeiliche Bescheide der Landespolizeidirektion als Sicherheitsbehörde erster Instanz (§ 8).
+(2) Über Berufungen gegen Bescheide des Bürgermeisters als Fundbehörde entscheidet die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, in dem die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion in letzter Instanz. Nimmt jedoch der Bürgermeister zugleich die Funktion der Bezirksverwaltungsbehörde wahr, ist die zuständige Landespolizeidirektion in letzter Instanz zur Entscheidung über Berufungen gegen Bescheide des Bürgermeisters als Fundbehörde berufen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12063317","since":"1993-05-01"} -->
+<!-- {"label":"§ 15","id":"NOR40139188","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Sicherheitspolizeiliche Informationspflicht**
-§ 15. (1) Die Bezirksverwaltungsbehörden und die Bundespolizeidirektionen haben den Sicherheitsdirektor über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß lokaler Bedeutung zu informieren.
-(2) Die Sicherheitsdirektoren haben den Bundesminister für Inneres über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß regionaler Bedeutung zu informieren.
+§ 15. (1) Die Bezirksverwaltungsbehörden haben den Landespolizeidirektor über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß lokaler Bedeutung zu informieren.
+(2) Die Landespolizeidirektoren haben den Bundesminister für Inneres über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß regionaler Bedeutung zu informieren.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40136941","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
@@ -434,17 +430,17 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben Menschen, deren Identität festgestellt werden soll, hievon in Kenntnis zu setzen. Jeder Betroffene ist verpflichtet, an der Feststellung seiner Identität mitzuwirken und die unmittelbare Durchsetzung der Identitätsfeststellung zu dulden.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40010888","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
+<!-- {"label":"§ 35a","id":"NOR40139189","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Identitätsausweis**
-§ 35a. (1) Auf Antrag haben Bundespolizeidirektionen und - außerhalb deren örtlichen Wirkungsbereiches - Bezirksverwaltungsbehörden Staatsbürgern, die ihren Hauptwohnsitz (Art. 6 Abs. 3 B-VG) in ihrem Sprengel haben, einen Identitätsausweis auszustellen, der deren Namen, Geschlecht, Geburtsdatum und Geburtsort (Identitätsdaten) sowie Lichtbild, Körpergröße, Farbe der Augen, Unterschrift und den Ort des Hauptwohnsitzes zum Zeitpunkt der Ausstellung des Ausweises enthält. Die nähere Gestaltung dieses Identitätsausweises hat der Bundesminister für Inneres durch Verordnung zu regeln.
+§ 35a. (1) Auf Antrag haben Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, und außerhalb deren örtlichen Wirkungsbereiches Bezirksverwaltungsbehörden Staatsbürgern, die ihren Hauptwohnsitz (Art. 6 Abs. 3 B-VG) in ihrem Sprengel haben, einen Identitätsausweis auszustellen, der deren Namen, Geschlecht, Geburtsdatum und Geburtsort (Identitätsdaten) sowie Lichtbild, Körpergröße, Farbe der Augen, Unterschrift und den Ort des Hauptwohnsitzes zum Zeitpunkt der Ausstellung des Ausweises enthält. Die nähere Gestaltung dieses Identitätsausweises hat der Bundesminister für Inneres durch Verordnung zu regeln.
 (2) Der Inhaber eines Identitätsausweises ist verpflichtet, diesen unverzüglich der Behörde abzuliefern, wenn
 - 1. im Ausweis die behördlichen Eintragungen, Unterschriften oder Stempel unkenntlich geworden sind,
 - 2. das Lichtbild fehlt oder den Inhaber nicht mehr einwandfrei erkennen läßt oder
 - 3. sich Name oder Geschlecht des Inhabers geändert haben.
-(3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, ihnen vorgewiesene Identitätsausweise dem Inhaber abzunehmen, wenn der Identitätsausweis gemäß Abs. 2 abzuliefern ist oder ein Identitätsdatum (Abs. 1) offenkundig falsch wiedergibt; das Dokument ist unverzüglich der Bundespolizeidirektion oder Bezirksverwaltungsbehörde vorzulegen, in deren Sprengel das Organ eingeschritten ist.
+(3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, ihnen vorgewiesene Identitätsausweise dem Inhaber abzunehmen, wenn der Identitätsausweis gemäß Abs. 2 abzuliefern ist oder ein Identitätsdatum (Abs. 1) offenkundig falsch wiedergibt; das Dokument ist unverzüglich der Landespolizeidirektion, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz ist, oder Bezirksverwaltungsbehörde vorzulegen, in deren Sprengel das Organ eingeschritten ist.
 (4) Sofern ein von einer Abnahme nach Abs. 3 Betroffener nach den Umständen dringend einen Identitätsausweis benötigt und die nach Abs. 1 erforderlichen Daten feststehen, kann mit Zustimmung der örtlich zuständigen Behörde ein Identitätsausweis von jeder anderen Behörde nach Abs. 1 ausgestellt werden.
-(5) Die Bundespolizeidirektionen und Bezirksverwaltungsbehörden sowie von diesen herangezogene Dienstleister sind ermächtigt, bei Verfahren zur Ausstellung des Identitätsausweises personenbezogene Daten automationsunterstützt zu verarbeiten. Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens aber fünf Jahre nach Eintritt der Rechtskraft der Entscheidung oder Erledigung eines Antrages.
+(5) Die Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, und Bezirksverwaltungsbehörden sowie von diesen herangezogene Dienstleister sind ermächtigt, bei Verfahren zur Ausstellung des Identitätsausweises personenbezogene Daten automationsunterstützt zu verarbeiten. Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens aber fünf Jahre nach Eintritt der Rechtskraft der Entscheidung oder Erledigung eines Antrages.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12063338","since":"1993-05-01"} -->
@@ -909,12 +905,12 @@ Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. W
 10. Abschnitt des Strafgesetzbuches sind auf jenen Personenkreis einzuschränken, der mit der Bearbeitung dieser strafbaren Handlungen befasst ist. Die Daten sind nach 18 Monaten zu löschen.
 
 ## § 58b
-<!-- {"label":"§ 58b","id":"NOR40113672","since":"2010-01-01","amended_by":"BGBl. I Nr. 131/2009"} -->
+<!-- {"label":"§ 58b","id":"NOR40139190","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Vollzugsverwaltung**
-§ 58b. (1) Die Sicherheitsbehörden sind ermächtigt, sich für die Administration des Vollzugs und die Evidenthaltung der in Hafträumen der Bundespolizeidirektionen oder Bezirksverwaltungsbehörden angehaltenen Menschen der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesen Zwecken dürfen die zuständigen Stellen auch Daten über angehaltene Menschen einschließlich eines anlässlich der Aufnahme anzufertigenden Lichtbildes in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem automationsunterstützt verwenden, soweit sie sich auf strafbare Handlungen oder auch für den Vollzug relevante Lebensumstände einschließlich ihres Gesundheitszustandes und ihrer ethnischen oder religiösen Zugehörigkeit beziehen.
+§ 58b. (1) Die Sicherheitsbehörden sind ermächtigt, sich für die Administration des Vollzugs und die Evidenthaltung der in Hafträumen der Landespolizeidirektionen oder Bezirksverwaltungsbehörden angehaltenen Menschen der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesen Zwecken dürfen die zuständigen Stellen auch Daten über angehaltene Menschen einschließlich eines anlässlich der Aufnahme anzufertigenden Lichtbildes in einem vom Bundesminister für Inneres betriebenen Informationsverbundsystem automationsunterstützt verwenden, soweit sie sich auf strafbare Handlungen oder auch für den Vollzug relevante Lebensumstände einschließlich ihres Gesundheitszustandes und ihrer ethnischen oder religiösen Zugehörigkeit beziehen.
 (2) Die Übermittlung von Daten ist an das Bundesasylamt und den Asylgerichtshof zur Durchführung von Asylverfahren, an Fremdenpolizeibehörden zur Durchführung fremdenpolizeilicher Verfahren, an Sicherheitsbehörden für Aufgaben der Sicherheitspolizei und im Dienste der Strafjustiz, an Staatsanwaltschaften und Gerichte für Zwecke der Strafrechtspflege und an Justizanstalten nach Maßgabe des Strafvollzugsgesetzes oder der sonst für Anhaltung in der Justizanstalt maßgeblichen gesetzlichen Bestimmungen zulässig. Anderen Behörden ist Auskunft zu erteilen, ob sich ein bestimmter Mensch in Haft befindet, wenn dies eine wesentliche Voraussetzung für die Wahrnehmung einer diesen gesetzlich übertragenen Aufgabe ist. Nahen Angehörigen und Lebensgefährten, die persönlich vorsprechen und ihre Identität nachweisen, ist neben der Tatsache der Anhaltung auch der Betrag einer allenfalls ausständigen Geldstrafe bekanntzugeben; im Übrigen sind Übermittlungen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
-(3) Bei der Überstellung eines Menschen von einer Justizanstalt in einen Haftraum der Bundespolizeidirektion oder Bezirksverwaltungsbehörde hat die Justizanstalt den Sicherheitsbehörden alle Daten zu übermitteln, die für den Vollzug benötigt werden.
+(3) Bei der Überstellung eines Menschen von einer Justizanstalt in einen Haftraum der Landespolizeidirektion oder Bezirksverwaltungsbehörde hat die Justizanstalt den Sicherheitsbehörden alle Daten zu übermitteln, die für den Vollzug benötigt werden.
 (4) Lichtbilder sind bei Entlassung des Betroffenen zu löschen. Daten von Häftlingen, die nach dem Verwaltungsstrafgesetz oder wegen eines Finanzvergehens angehalten werden, sind nach Ablauf von zwei Jahren ab Entlassung des Betroffenen zu löschen. Alle anderen Daten sind nach Ablauf von drei Jahren ab Entlassung für Zugriffe der Behörden zu sperren. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen.
 
 ## § 58c
@@ -958,11 +954,11 @@ Darüber hinaus dürfen tat- und fallbezogene Daten inklusive Spuren, Beziehungs
 (3) Erweisen sich aus der Zentralen Informationssammlung und den übrigen Informationsverbundsystemen übermittelte personenbezogene Daten im Nachhinein als unvollständig oder unrichtig, so ist die Richtigstellung oder Aktualisierung in allen Auskünften, die nach der Richtigstellung oder Aktualisierung erfolgen, zu kennzeichnen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12063362","since":"1993-05-01"} -->
+<!-- {"label":"§ 60","id":"NOR40139191","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verwaltungsstrafevidenz**
-§ 60. (1) Die Sicherheitsdirektionen haben für Zwecke der Aufrechterhaltung der öffentlichen Sicherheit und der öffentlichen Ordnung eine Evidenz der wegen Übertretungen nach den §§ 81 bis 84 verhängten Strafen zu führen und hiefür die ihnen gemäß Abs. 2 übermittelten personenbezogenen Daten zu verarbeiten.
-(2) Bezirksverwaltungsbehörden und Bundespolizeidirektionen, die in erster Instanz ein Verwaltungsstrafverfahren wegen Verdachtes einer Übertretung nach den §§ 81 bis 84 geführt haben, sind im Falle einer rechtskräftigen Bestrafung ermächtigt, folgende Daten zu ermitteln und sie der ihnen übergeordneten Sicherheitsdirektion zu übermitteln:
+§ 60. (1) Die Landespolizeidirektionen haben für Zwecke der Aufrechterhaltung der öffentlichen Sicherheit und der öffentlichen Ordnung eine Evidenz der wegen Übertretungen nach den §§ 81 bis 84 verhängten Strafen zu führen und hiefür die ihnen gemäß Abs. 2 übermittelten personenbezogenen Daten zu verarbeiten.
+(2) Bezirksverwaltungsbehörden und Landespolizeidirektionen, die in erster Instanz ein Verwaltungsstrafverfahren wegen Verdachtes einer Übertretung nach den §§ 81 bis 84 geführt haben, sind im Falle einer rechtskräftigen Bestrafung ermächtigt, folgende Daten zu ermitteln und diese für eine Verarbeitung gemäß Abs. 1 zu übermitteln:
 Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschrift des Bestraften; Aktenzeichen, Übertretungsnorm, Strafart und Strafausmaß, entscheidende Behörde, Datum der Strafverfügung oder des Straferkenntnisses sowie Datum des Eintrittes der Rechtskraft.
 (3) Personenbezogene Daten, die gemäß Abs. 1 verarbeitet werden, sind fünf Jahre nach Eintritt der Rechtskraft zu löschen.
 
@@ -1110,15 +1106,15 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Die Sicherheitsbehörden sind ermächtigt, die von ihnen in der Zentralen erkennungsdienstlichen Evidenz gespeicherten Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Behörden für Zwecke der Sicherheitspolizei, der Strafrechtspflege und in anderen Aufgabenbereichen der Sicherheitsverwaltung, soweit dies für Zwecke der Wiedererkennung erforderlich ist, zulässig. Im Übrigen sind Übermittlungen zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40136958","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 76","id":"NOR40139192","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Besondere Behördenzuständigkeit**
-§ 76. (1) Erkennungsdienstliche Maßnahmen über Antrag (§ 68 Abs. 1) sind von der Bezirksverwaltungsbehörde, innerhalb ihres örtlichen Wirkungsbereiches von der Bundespolizeidirektion vorzunehmen, an die sich der Einschreiter wendet.
-(2) Erkennungsdienstliche Maßnahmen mit Zustimmung des Betroffenen (§ 68 Abs. 3 und 4) sind von der Bezirksverwaltungsbehörde, innerhalb ihres örtlichen Wirkungsbereiches von der Bundespolizeidirektion vorzunehmen, in deren Sprengel die Person ihren Hauptwohnsitz hat oder der für ihre Gefährdung maßgeblichen Tätigkeit nachgeht.
+§ 76. (1) Erkennungsdienstliche Maßnahmen über Antrag (§ 68 Abs. 1) sind von der Bezirksverwaltungsbehörde, innerhalb ihres örtlichen Wirkungsbereiches von der Landespolizeidirektion als Sicherheitsbehörde erster Instanz (§ 8) vorzunehmen, an die sich der Einschreiter wendet.
+(2) Erkennungsdienstliche Maßnahmen mit Zustimmung des Betroffenen (§ 68 Abs. 3 und 4) sind von der Bezirksverwaltungsbehörde, innerhalb ihres örtlichen Wirkungsbereiches von der Landespolizeidirektion als Sicherheitsbehörde erster Instanz (§ 8) vorzunehmen, in deren Sprengel die Person ihren Hauptwohnsitz hat oder der für ihre Gefährdung maßgeblichen Tätigkeit nachgeht.
 (3) Die Übermittlung erkennungsdienstlicher Daten obliegt im Falle des § 72 dem Bundesminister für Inneres, in den Fällen des § 71 Abs. 4 und 5 jener Sicherheitsbehörde, von der die maßgebliche Amtshandlung geführt wird.
 (4) Die Verständigung gemäß § 73 Abs. 3 obliegt jener Sicherheitsbehörde, bei der die erkennungsdienstlichen Daten gemäß § 70 verarbeitet werden. Die Verständigung von der Löschung der Daten aus der Zentralen Erkennungsdienstlichen Evidenz obliegt jener Behörde, die sie dieser übermittelt hat.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 104/2002)
-(6) Die Löschung erkennungsdienstlicher Daten über Antrag des Betroffenen (§ 74) ist von der Sicherheitsdirektion zu veranlassen, in deren Wirkungsbereich die Daten verarbeitet werden. Diesen Behörden obliegt die Mitteilung nach § 27 Abs. 4 DSG 2000. Erfolgt die Verarbeitung im Auftrag des Bundesministers für Inneres, so obliegt diesem die Behandlung des Antrags nach § 74 und die Mitteilung nach § 27 Abs. 4 DSG 2000.
+(6) Die Löschung erkennungsdienstlicher Daten über Antrag des Betroffenen (§ 74) ist von der Landespolizeidirektion zu veranlassen, in deren Wirkungsbereich die Daten verarbeitet werden. Diesen Behörden obliegt die Mitteilung nach § 27 Abs. 4 DSG 2000. Erfolgt die Verarbeitung im Auftrag des Bundesministers für Inneres, so obliegt diesem die Behandlung des Antrags nach § 74 und die Mitteilung nach § 27 Abs. 4 DSG 2000.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 13/2012)
 
 ## § 77
@@ -1144,11 +1140,11 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Hinsichtlich der verarbeiteten erkennungsdienstlichen Daten besteht außerhalb der im Abs. 1 genannten Verfahren kein Recht auf Akteneinsicht.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40136959","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 80","id":"NOR40139193","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Auskunftsrecht**
 § 80. (1) Für das Recht auf Auskunft über erkennungsdienstliche Daten gilt § 26 Datenschutzgesetz 2000 mit der Maßgabe, dass die Sicherheitsbehörde für die Auskunft einen pauschalierten Kostenersatz verlangen darf. Der Bundesminister für Inneres hat die Höhe des Kostenersatzes mit Verordnung gemäß dem durchschnittlichen Aufwand der Sicherheitsbehörde für Erteilung der Auskunft festzusetzen.
-(2) Die Auskunft ist von jener Sicherheitsdirektion zu erteilen, in deren Wirkungsbereich die erkennungsdienstlichen Daten verarbeitet werden, wurden die Daten vom Bundesminister für Inneres verarbeitet, von diesem.
+(2) Die Auskunft ist von jener Landespolizeidirektion zu erteilen, in deren Wirkungsbereich die erkennungsdienstlichen Daten verarbeitet werden, wurden die Daten vom Bundesminister für Inneres verarbeitet, von diesem.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40136960","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
@@ -1217,11 +1213,11 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im F
 § 85. Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach den §§ 81 bis 84 den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40136965","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 86","id":"NOR40139194","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verwaltungsstrafbehörden erster Instanz**
-§ 86. (1) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
-(2) Organe des öffentlichen Sicherheitsdienstes, die für den Bundesminister für Inneres oder die Sicherheitsdirektion Exekutivdienst versehen, sind ermächtigt, Maßnahmen zur Verhinderung von Verwaltungsübertretungen nach diesem Teil oder zur Einleitung von Verwaltungsstrafverfahren zu setzen; sie schreiten hiebei als Organe der zuständigen Bezirksverwaltungsbehörde oder Bundespolizeidirektion ein.
+§ 86. (1) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Landespolizeidirektion als Sicherheitsbehörde erster Instanz (§ 8) dieser.
+(2) Organe des öffentlichen Sicherheitsdienstes, die für den Bundesminister für Inneres oder die Landespolizeidirektion Exekutivdienst versehen, sind ermächtigt, Maßnahmen zur Verhinderung von Verwaltungsübertretungen nach diesem Teil oder zur Einleitung von Verwaltungsstrafverfahren zu setzen; sie schreiten hiebei als Organe der zuständigen Bezirksverwaltungsbehörde oder Landespolizeidirektion, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz ist, ein.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40071714","since":"2005-12-31","amended_by":"BGBl. I Nr. 158/2005"} -->
@@ -1318,11 +1314,11 @@ sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswi
 Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit Entschädigungsansprüchen richten sich nach dem Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1988.
 
 ## § 92a
-<!-- {"label":"§ 92a","id":"NOR12065565","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 92a","id":"NOR40139195","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Kostenersatzpflicht**
 § 92a. (1) Wird durch eine technische Alarmeinrichtung zur Sicherung von Eigentum oder Vermögen das Einschreiten der Organe des öffentlichen Sicherheitsdienstes verursacht, ohne daß eine Gefahr bestanden hat, so gebührt als Ersatz der Aufwendungen des Bundes ein Pauschalbetrag, der nach Maßgabe der durchschnittlichen Aufwendungen mit Verordnung des Bundesministers für Inneres festgesetzt wird. Die Verpflichtung zu seiner Entrichtung trifft denjenigen, dessen Eigentum oder Vermögen geschützt wird.
-(2) Die Gebühren sind, soferne sie nicht ohne weiteres entrichtet werden, von den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion von dieser vorzuschreiben.
+(2) Die Gebühren sind, soferne sie nicht ohne weiteres entrichtet werden, von den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Landespolizeidirektion als Sicherheitsbehörde erster Instanz (§ 8), von dieser vorzuschreiben.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40135066","since":"2012-07-01","amended_by":"BGBl. I Nr. 1/2012"} -->
@@ -1334,11 +1330,11 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden, der Sicherheitsakademie und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, das Ergebnis der stichprobenweise vorgenommenen Überprüfung der Gesetzmäßigkeit einzelner DNA-Untersuchungen (§ 67), statistische Angaben über die in diesem Jahr gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht. Des Weiteren enthält der Sicherheitsbericht einen Bericht über die Tätigkeiten und Wahrnehmungen des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR40136969","since":"2012-04-01","amended_by":"BGBl. I Nr. 13/2012"} -->
+<!-- {"label":"§ 93a","id":"NOR40139196","since":"2012-09-01"} -->
 
 **Information verfassungsmäßiger Einrichtungen**
 § 93a. (1) Der Bundesminister für Inneres hat die anderen Mitglieder der Bundesregierung, den Bundespräsidenten sowie des Präsidenten des Nationalrates und den Vorsitzenden des Bundesrates von Umständen zu unterrichten, die für die Wahrnehmung der gesetzlichen Aufgaben in deren Zuständigkeitsbereich oder für die Wahrung des Ansehens der Bundesregierung, des Bundespräsidenten, des Nationalrates oder des Bundesrates von Bedeutung sind; dies gilt nicht für Umstände aus dem Vollziehungsbereich des Bundesministers für Landesverteidigung.
-(2) Die Sicherheitsdirektion hat den Landeshauptmann von Umständen zu unterrichten, die für die Wahrnehmung der gesetzlichen Aufgaben des Landeshauptmannes oder der Landesregierung oder für die Wahrung von deren Ansehen von Bedeutung sind.
+(2) Die Landespolizeidirektion hat den Landeshauptmann von Umständen zu unterrichten, die für die Wahrnehmung der gesetzlichen Aufgaben des Landeshauptmannes oder der Landesregierung oder für die Wahrung von deren Ansehen von Bedeutung sind.
 (3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
@@ -1394,7 +1390,7 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 § 95. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40093251","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
+<!-- {"label":"§ 96","id":"NOR40139198","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Übergangsbestimmungen**
 § 96. (1) Daten, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aus früheren Ermittlungen bei den Sicherheitsbehörden aufbewahrt werden und die nach den Bestimmungen dieses Bundesgesetzes nicht hätten ermittelt werden dürfen, sind spätestens ein Jahr nach dem Inkrafttreten dieses Bundesgesetzes zu löschen.
@@ -1404,6 +1400,8 @@ Das Verfahren sowie die Bestimmung der Verjährungsfristen im Zusammenhang mit E
 (3) Die Durchführung der Grundausbildung von Bundesbediensteten der Sicherheitsexekutive sowie der sonstigen Bediensteten des Bundesministeriums für Inneres und des Bundesasylamtes darf auch nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 104/2002 nach Maßgabe des § 19 des Verwaltungsakademiegesetzes, BGBl. Nr. 122/1975, erfolgen.
 (4) § 42a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2002 gilt nicht, wenn der Finder die verlorene oder vergessene Sache vor In-Kraft-Treten dieses Bundesgesetzes entdeckt und an sich genommen hat.
 (5) Die nach § 36b in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2005 ausgesprochenen Betretungsverbote gelten als nach diesem Bundesgesetz ausgesprochen.
+(6) Mit dem 1. September 2012 werden die behördlichen Aufgaben und Befugnisse sowie alle darüber hinaus bestehenden gesetzlichen und vertraglichen Verpflichtungen und Ansprüche der Sicherheitsdirektion, der Bundespolizeidirektionen sowie des Landespolizeikommandos auf die Landespolizeidirektion des betreffenden Bundeslandes übertragen. Alle zu diesem Zeitpunkt bei den genannten Behörden anhängigen Verfahren werden von der Landespolizeidirektion des betreffenden Bundeslandes weitergeführt. Bei den Bundespolizeidirektionen anhängige Verfahren werden dabei von der Landespolizeidirektion als Sicherheitsbehörde erster Instanz weitergeführt.
+(7) Die jeweilige Landespolizeidirektion übernimmt als Rechtsnachfolgerin die Funktion als Auftraggeber gemäß § 4 Z 4 Datenschutzgesetz 2000 für alle registrierten Meldungen und nicht meldepflichtigen Datenanwendungen der Sicherheitsdirektionen, Bundespolizeidirektionen und Polizeikommanden des zugehörigen Bundeslandes. Alle registrierten Meldungen werden unter der Registernummer der Sicherheitsdirektion, in Wien aber unter der Registernummer der Bundespolizeidirektion weitergeführt. Neumeldungen der bereits registrierten Meldungen der Rechtsvorgänger an die Datenschutzkommission sind nicht erforderlich. Die sich aus der Rechtsnachfolge ergebenden notwendigen Berichtigungen im Datenverarbeitungsregister sind von der Datenschutzkommission vorzunehmen.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40060711","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->

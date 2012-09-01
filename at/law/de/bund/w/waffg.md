@@ -301,10 +301,13 @@ ist verpflichtet, diese Dokumente unverzüglich der Behörde abzuliefern. Die Be
 (4) Der Meldepflichtige hat sich dem Gewerbetreibenden oder dessen Beauftragten mit einem amtlichen Lichtbildausweis auszuweisen. Er hat außerdem den Staat innerhalb der Europäischen Union nachzuweisen, in dem er den Mittelpunkt seiner Lebensbeziehungen hat, oder den Nachweis darüber zu führen, daß dieser außerhalb der Europäischen Union liegt.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40119239","since":"2010-10-01"} -->
+<!-- {"label":"§ 31","id":"NOR40139131","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-**Schusswaffen der Kategorie D**
-§ 31. Schusswaffen der Kategorie D sind alle Schusswaffen mit glattem Lauf, soweit es sich nicht um verbotene Schusswaffen (§ 17) oder Kriegsmaterial oder Schusswaffen der Kategorie B handelt.
+**Entgegennahme einer Meldung**
+§ 31. (1) Jeder einschlägige Gewerbetreibende ist verpflichtet, Meldungen gemäß § 30 entgegenzunehmen; ihm gebührt hierfür angemessenes Entgelt. Der Gewerbetreibende hat die Entgegennahme der Meldung abzulehnen, wenn er keine Gewißheit darüber besitzt, daß die Schußwaffe der Meldepflicht unterliegt.
+(2) Meldungen gemäß § 30 von Menschen, die den Mittelpunkt ihrer Lebensbeziehungen zwar in der Europäischen Union aber nicht im Bundesgebiet haben, sind von den Gewerbetreibenden an die Landespolizeidirektion zu übermitteln; gegebenenfalls überreichte schriftliche Erklärungen, die Waffe nur im Bundesgebiet besitzen zu wollen, sind anzuschließen. Die Landespolizeidirektion leitet Meldungen, denen keine solche Erklärung angeschlossen ist, dem Bundesminister für Inneres weiter, der den Wohnsitzstaat des Betreffenden über den Erwerb der Waffen in Kenntnis setzt.
+(3) Jeder Gewerbetreibende ist verpflichtet, von sämtlichen von ihm über eine Meldung gemäß § 30 ausgestellten Bestätigungen durch sieben Jahre eine Gleichschrift (Kopie) aufzubewahren und den Sicherheitsbehörden auf Verlangen Einsicht in diese Unterlagen zu gewähren und Auskünfte aus ihnen zu erteilen. Er darf die ihm ausschließlich in Wahrnehmung dieser Aufgaben bekanntgewordenen personenbezogenen Daten nur auf Grund gesetzlicher Ermächtigung übermitteln.
+(4) Die Sicherheitsbehörden sind verpflichtet, den nach dem Sitz des Gewerbetreibenden zuständigen Landeshauptmann unverzüglich von Verstößen in Kenntnis zu setzen, die sie bei Gewerbetreibenden gemäß Abs. 1 im Zusammenhang mit den diesen obliegenden waffen- und sicherheitspolizeilichen Pflichten wahrgenommen haben.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12066069","since":"1997-07-01"} -->
@@ -495,19 +498,19 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 (5) Der Bundesminister für Inneres ist ermächtigt, durch Verordnung Ausnahmebestimmungen für die Einfuhr, den Besitz und das Führen von Schusswaffen durch Organe ausländischer Sicherheitsbehörden in Fällen festzusetzen, in denen glaubhaft gemacht wird, dass sie diese im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes benötigen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12066085","since":"1997-07-01"} -->
+<!-- {"label":"§ 48","id":"NOR40139134","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **9. Abschnitt**
 **Behörden und Verfahren**
 **Zuständigkeit**
-§ 48. (1) Behörde im Sinne dieses Bundesgesetzes ist die Bezirksverwaltungsbehörde, in Orten, für die eine Bundespolizeidirektion besteht, diese.
+§ 48. (1) Behörde im Sinne dieses Bundesgesetzes ist die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion.
 (2) Die örtliche Zuständigkeit richtet sich, sofern nicht anderes bestimmt ist, nach dem Hauptwohnsitz des Betroffenen, in Ermangelung eines Hauptwohnsitzes nach seinem Wohnsitz.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12066086","since":"1997-07-01"} -->
+<!-- {"label":"§ 49","id":"NOR40139133","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Instanzenzug**
-§ 49. Über Berufungen gegen Bescheide der Behörde hat die Sicherheitsdirektion in letzter Instanz zu entscheiden. Gegen andere Entscheidungen der Sicherheitsdirektion ist keine Berufung zulässig.
+§ 49. Über Berufungen gegen Bescheide der Behörde hat die Landespolizeidirektion in letzter Instanz zu entscheiden. Gegen andere Entscheidungen der Landespolizeidirektion ist keine Berufung zulässig.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40033888","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->

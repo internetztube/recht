@@ -125,7 +125,7 @@ festzulegen.
 (7) Für weitere Betriebsstätten gelten die Bestimmungen der §§ 46 bis 48 GewO 1994 mit den Maßgaben, dass der Konzessionsinhaber in der Gemeinde der weiteren Betriebsstätte oder einer daran unmittelbar angrenzenden Gemeinde über die für die dort betriebenen Kraftfahrzeuge erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen hat und dass an die Stelle der Bezirksverwaltungsbehörde die Konzessionsbehörde tritt. Werden die erforderlichen Abstellplätze nicht nachgewiesen, so hat die Behörde die Ausübung des Gewerbes in der weiteren Betriebstätte zu untersagen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40073496","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 11","id":"NOR40138970","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verkehr über die Grenze**
 § 11. (1) Die gewerbsmäßige Beförderung von Personen mit Kraftfahrzeugen von Orten, die außerhalb des Bundesgebietes liegen, in das Bundesgebiet oder durch das Bundesgebiet hindurch, oder von innerhalb des Bundesgebietes liegenden Orten in das Ausland, ist außer den nach §§ 2 und 7 berechtigten Personen auch Unternehmern gestattet, die nach den im Staat des Standortes ihres Unternehmens geltenden gesetzlichen Vorschriften zur Beförderung von Personen befugt sind und Inhaber einer
@@ -137,7 +137,7 @@ festzulegen.
 sind oder eine genehmigungsfreie Gelegenheitsfahrt gemäß einer in Z 4 und 5 genannten Rechtsvorschrift oder aufgrund des Bundesgesetzes vom 1. Oktober 1987 zur Durchführung des Übereinkommens über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Kraftomnibussen, BGBl. Nr. 17/1987 (ASOR-Durchführungsgesetz), BGBl. Nr. 521/1987, durchführen.
 (2) Eine Genehmigung nach Abs. 1 Z 2 wird für Einzelfahrten oder auf Zeit erteilt. Die Genehmigung ist zu versagen, wenn (insbesondere auch im Hinblick auf die im Bundesgebiet bereits bestehenden Verkehrseinrichtungen) ein Bedürfnis für die beantragte Personenbeförderung nicht besteht oder der Genehmigungswerber bereits wegen eines schweren Verstoßes oder wiederholter geringfügiger Verstöße gegen die Vorschriften dieses Gesetzes oder des Kraftfahrliniengesetzes, BGBl. I Nr. 203/1999 rechtskräftig bestraft wurde. Eine Genehmigung ist jedoch nicht erforderlich, wenn eine anderslautende Anordnung nach Abs. 4 ergangen ist.
 (3) Nachweise über die Erteilung der Bewilligung nach Abs. 1 sind bei jeder Personenbeförderung über die Grenze mitzuführen und den Organen der Straßenaufsicht (§ 97 Abs. 1 der Straßenverkehrsordnung 1960, BGBl. Nr. 159) und den Zollorganen auf Verlangen vorzuweisen.
-(4) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem jeweils zuständigen Bundesminister nachgeordnete Behörden, insbesondere auch Bundespolizeibehörden, oder Zollstellen, gegebenenfalls unter Beschränkung hinsichtlich Zahl oder Umfang der zu erteilenden Genehmigung, ermächtigen, in seinem Namen und Auftrag die Genehmigung nach Abs. 1 Z 2 auszugeben. Die Ermächtigung kann die Einhebung einer Gebühr zur Abdeckung des zusätzlichen Verwaltungsaufwandes umfassen.
+(4) Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem jeweils zuständigen Bundesminister nachgeordnete Behörden, insbesondere auch Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind,, oder Zollstellen, gegebenenfalls unter Beschränkung hinsichtlich Zahl oder Umfang der zu erteilenden Genehmigung, ermächtigen, in seinem Namen und Auftrag die Genehmigung nach Abs. 1 Z 2 auszugeben. Die Ermächtigung kann die Einhebung einer Gebühr zur Abdeckung des zusätzlichen Verwaltungsaufwandes umfassen.
 (5) Der Bundesminister für Verkehr, Innovation und Technologie kann anordnen, dass die gewerbsmäßige Beförderung von Personen nach, durch oder aus Österreich durch ausländische Unternehmer ohne die in Abs. 1 Z 2 vorgeschriebene Genehmigung gestattet ist, wenn und insoweit der betreffende ausländische Staat in dieser Hinsicht Gegenseitigkeit einräumt oder wenn wirtschaftliche Interessen Österreichs dies rechtfertigen; die Aufnahme neuer Fahrgäste durch ausländische Unternehmen im Bundesgebiet bedarf aber jedenfalls der in Abs. 1 Z 2 vorgeschriebenen Genehmigung.
 
 ## § 12
@@ -262,7 +262,7 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 § 15a. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Personenverkehr mit Kraftfahrzeugen (§§ 11 und 12) oder einer Zuwiderhandlung gemäß § 15 Abs. 1 Z 3, sowie Z 6 bis 8 ein Betrag bis zu 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40073502","since":"2006-02-17","amended_by":"BGBl. I Nr. 24/2006"} -->
+<!-- {"label":"§ 16","id":"NOR40138971","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Behörden**
 § 16. (1) Der Landeshauptmann ist zuständig für die Erteilung der Konzessionen für den Betrieb des Ausflugswagen-(Stadtrundfahrten)Gewerbes (§ 3 Abs. 1 Z 1) und des Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2) sowie für die Ausstellung und Entziehung der diesen Konzessionen zuzuordnenden Gemeinschaftslizenzen gemäß Art. 3a der Verordnung (EWG) Nr. 684/92 zur Einführung gemeinsamer Regeln für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen, ABl. Nr. L 74 vom 20. März 1992 S 1, in der Fassung der Verordnung (EG) Nr. 11/98, ABl. Nr. L 4 vom 8. Jänner 1998, S 1.
@@ -276,7 +276,7 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 - 6. die Feststellung vom Vorliegen der fachlichen Eignung des überlebenden Ehegatten gemäß § 8;
 - 7. die Vollziehung der §§ 41 bis 48 der Gewerbeordnung 1994.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 24/2006)
-(5) Den Bundespolizeibehörden kommt in ihrem örtlichen Zuständigkeitsbereich die Handhabung der zur gewerbepolizeilichen Regelung auf Grund des § 13 Abs. 1 bis 4 dieses Bundesgesetzes erlassenen Vorschriften für die diesem Bundesgesetz unterliegenden Gewerbe und die Bestrafung der Übertretungen dieser Vorschriften zu.
+(5) Den Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, kommt in ihrem örtlichen Zuständigkeitsbereich die Handhabung der zur gewerbepolizeilichen Regelung auf Grund des § 13 Abs. 1 bis 4 dieses Bundesgesetzes erlassenen Vorschriften für die diesem Bundesgesetz unterliegenden Gewerbe und die Bestrafung der Übertretungen dieser Vorschriften zu.
 (6) In den Fällen, in denen gegen den Bescheid des Landeshauptmannes eine Berufung zulässig ist, entscheiden über die Berufungen in Angelegenheiten dieses Bundesgesetzes die unabhängigen Verwaltungssenate in den Ländern.
 (7) Zuständige Behörde nach § 17 ist jene Behörde, die das zugrundeliegende Verfahren in erster Instanz geführt hat.
 

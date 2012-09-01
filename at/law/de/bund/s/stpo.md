@@ -4400,7 +4400,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 ## § 511
 <!-- {"label":"§ 511","id":"NOR40139146","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 511. (1) Eine vom Bundespräsidenten ausgesprochene Begnadigung ist dem Verurteilten durch den Bundesminister für Justiz mitzuteilen. Dieser hat überdies den Gesuchsteller, das Gericht, das in erster Instanz erkannt hat, die Bundespolizeidirektion Wien (§ 1 Abs. 2 Strafregistergesetz) und, wenn der Verurteilte in einer Justizanstalt angehalten wird, den Leiter dieser Anstalt zu verständigen.
+§ 511. (1) Eine vom Bundespräsidenten ausgesprochene Begnadigung ist dem Verurteilten durch den Bundesminister für Justiz mitzuteilen. Dieser hat überdies den Gesuchsteller, das Gericht, das in erster Instanz erkannt hat, die Landespolizeidirektion Wien (§ 1 Abs. 2 Strafregistergesetz) und, wenn der Verurteilte in einer Justizanstalt angehalten wird, den Leiter dieser Anstalt zu verständigen.
 (2) Bleibt ein Gnadengesuch erfolglos, so hat der Bundesminister für Justiz davon den Verurteilten, den Gesuchsteller und das Gericht, das in erster Instanz erkannt hat, zu verständigen.
 
 ## § 512

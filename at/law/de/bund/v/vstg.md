@@ -109,12 +109,12 @@ language_status: "official"
 (2) Mit dem Tod des Bestraften erlischt die Vollstreckbarkeit der Geldstrafe.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40095488","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+<!-- {"label":"§ 15","id":"NOR40139119","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Widmung von Geldstrafen**
 § 15. Geldstrafen sowie der Erlös verfallener Sachen fließen, sofern die Verwaltungsvorschriften nicht anderes bestimmen,
 - 1. dem Land für Zwecke der Sozialhilfe, bestehen aber Sozialhilfeverbände, dem Sozialhilfeverband, in dessen Gebiet die Strafe verhängt wurde, zu;
-- 2. dem Bund zu, sofern ein Bundesgesetz im Wirkungsbereich einer Bundespolizeidirektion vollzogen wurde.
+- 2. dem Bund zu, sofern ein Bundesgesetz im Wirkungsbereich einer Landespolizeidirektion vollzogen wurde.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12063098","since":"1991-02-01"} -->
@@ -196,7 +196,7 @@ erlitten hat.
 (2) Die der Entlastung des Beschuldigten dienlichen Umstände sind in gleicher Weise zu berücksichtigen wie die belastenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40112954","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40147710","since":"2012-09-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Zuständigkeit**
 § 26. (1) Den Bezirksverwaltungsbehörden steht in erster Instanz die Untersuchung und Bestrafung aller Übertretungen zu, deren Ahndung nicht anderen Verwaltungsbehörden zugewiesen ist.
@@ -226,9 +226,9 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (2) Das Strafverfahren gegen alle diese Personen ist womöglich gleichzeitig durchzuführen. Die Behörde kann jedoch aus Zweckmäßigkeitsgründen, insbesondere zur Beschleunigung des Verfahrens, von der gemeinsamen Durchführung absehen und das Verfahren gegen einzelne Mitbeschuldigte abgesondert zum Abschluß bringen.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR40095491","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+<!-- {"label":"§ 29a","id":"NOR40139121","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 29a. Wenn hiedurch das Verfahren wesentlich vereinfacht oder beschleunigt wird, kann die zuständige Behörde das Strafverfahren oder den Strafvollzug an die sachlich zuständige Behörde übertragen, in deren Sprengel der Beschuldigte seinen Hauptwohnsitz oder Aufenthalt hat. Das Strafverfahren darf nur an eine Behörde im selben Bundesland, der Strafvollzug nur an eine Bezirksverwaltungsbehörde oder Bundespolizeidirektion übertragen werden.
+§ 29a. Wenn hiedurch das Verfahren wesentlich vereinfacht oder beschleunigt wird, kann die zuständige Behörde das Strafverfahren oder den Strafvollzug an die sachlich zuständige Behörde übertragen, in deren Sprengel der Beschuldigte seinen Hauptwohnsitz oder Aufenthalt hat. Das Strafverfahren darf nur an eine Behörde im selben Bundesland, der Strafvollzug nur an eine Bezirksverwaltungsbehörde oder Landespolizeidirektion, insoweit diese zugleich Sicherheitsbehörde erster Instanz ist, übertragen werden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12063114","since":"1991-02-01"} -->
@@ -571,11 +571,11 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 § 52b. § 73 AVG ist nur in Privatanklagesachen anzuwenden. Örtlich zuständig ist der unabhängige Verwaltungssenat des Landes, in dem die Unterbehörde ihren Sitz hat.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40095498","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+<!-- {"label":"§ 53","id":"NOR40139123","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **III. Teil: Strafvollstreckung**
 **Vollzug von Freiheitsstrafen**
-§ 53. (1) Die Freiheitsstrafe ist im Haftraum der Behörde zu vollziehen, die in erster Instanz entschieden hat oder der der Strafvollzug gemäß § 29a übertragen worden ist. Können diese Behörden die Strafe nicht vollziehen oder verlangt es der Bestrafte, so ist die dem ständigen Aufenthalt des Bestraften nächstgelegene Bezirksverwaltungsbehörde oder Bundespolizeidirektion um den Strafvollzug zu ersuchen, wenn sie über einen Haftraum verfügt. Kann auch diese Behörde die Strafe nicht vollziehen, so ist der Leiter des gerichtlichen Gefangenenhauses, in dessen Sprengel der Bestrafte seinen ständigen Aufenthalt hat, um den Strafvollzug zu ersuchen. Dieser hat dem Ersuchen zu entsprechen, soweit dies ohne Beeinträchtigung anderer gesetzlicher Aufgaben möglich ist.
+§ 53. (1) Die Freiheitsstrafe ist im Haftraum der Behörde zu vollziehen, die in erster Instanz entschieden hat oder der der Strafvollzug gemäß § 29a übertragen worden ist. Können diese Behörden die Strafe nicht vollziehen oder verlangt es der Bestrafte, so ist die dem ständigen Aufenthalt des Bestraften nächstgelegene Bezirksverwaltungsbehörde oder Landespolizeidirektion um den Strafvollzug zu ersuchen, wenn sie über einen Haftraum verfügt. Kann auch diese Behörde die Strafe nicht vollziehen, so ist der Leiter des gerichtlichen Gefangenenhauses, in dessen Sprengel der Bestrafte seinen ständigen Aufenthalt hat, um den Strafvollzug zu ersuchen. Dieser hat dem Ersuchen zu entsprechen, soweit dies ohne Beeinträchtigung anderer gesetzlicher Aufgaben möglich ist.
 (2) Im unmittelbaren Anschluß an eine gerichtliche Freiheitsstrafe, oder wenn andernfalls die Untersuchungshaft zu verhängen wäre, darf die von der Verwaltungsbehörde verhängte Freiheitsstrafe auch sonst in einem gerichtlichen Gefangenenhaus vollzogen werden; mit Zustimmung des Bestraften ist der Anschlußvollzug auch in einer Strafvollzugsanstalt zulässig.
 
 ## § 53a
@@ -592,7 +592,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (2) Kommt der Bestrafte der Aufforderung zum Strafantritt nicht nach, so ist er zwangsweise vorzuführen. Dies ist ohne vorherige Aufforderung sofort zu veranlassen, wenn die begründete Sorge besteht, daß er sich durch Flucht dem Vollzug der Freiheitsstrafe entziehen werde. Solange eine solche Sorge nicht besteht, ist mit dem Vollzug bis zur Erledigung einer vor dem Verfassungsgerichtshof oder dem Verwaltungsgerichtshof in der Sache anhängigen Beschwerde zuzuwarten. § 36 Abs. 1 zweiter Satz und § 36 Abs. 3 sind anzuwenden.
 
 ## § 53c
-<!-- {"label":"§ 53c","id":"NOR40095499","since":"2008-01-05","amended_by":"BGBl. I Nr. 3/2008"} -->
+<!-- {"label":"§ 53c","id":"NOR40139124","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Durchführung des Strafvollzuges**
 § 53c. (1) Häftlinge dürfen ihre eigene Kleidung tragen und sich, ohne dazu verpflichtet zu sein, angemessen beschäftigen. Sie dürfen sich selbst verköstigen, wenn dies nach den verfügbaren Einrichtungen weder die Aufsicht und Ordnung beeinträchtigt noch unverhältnismäßigen Verwaltungsmehraufwand verursacht. Sie sind tunlichst von Häftlingen, die nach anderen Bestimmungen als nach diesem Bundesgesetz angehalten werden, männliche Häftlinge jedenfalls von weiblichen Häftlingen getrennt zu halten.
@@ -600,7 +600,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (3) Ihr Briefverkehr darf nicht beschränkt, sondern nur durch Stichproben überwacht werden. Schriftstücke, die offenbar der Vorbereitung oder Weiterführung strafbarer Handlungen oder deren Verschleierung dienen, sind zurückzuhalten. Geld- oder Paketsendungen sind frei. Pakete sind in Gegenwart des Häftlings zu öffnen. Sachen, die die Sicherheit und Ordnung gefährden können, sind ihm jedoch erst bei der Entlassung auszufolgen, sofern sie nicht wegen ihrer Beschaffenheit vernichtet werden müssen.
 (4) Häftlinge dürfen innerhalb der Amtsstunden Besuche empfangen, soweit dies unter Berücksichtigung der erforderlichen Überwachung ohne Gefährdung der Sicherheit und Ordnung sowie ohne Beeinträchtigung des Dienstbetriebes möglich ist.
 (5) Der Brief- und Besuchsverkehr von Häftlingen mit inländischen Behörden und Rechtsbeiständen sowie mit Organen, die durch für Österreich verbindliche internationale Übereinkommen zum Schutz der Menschenrechte eingerichtet sind, darf weder beschränkt noch inhaltlich überwacht werden. Das gleiche gilt für den Verkehr ausländischer Häftlinge mit diplomatischen und konsularischen Vertretern ihres Heimatstaates.
-(6) Die obersten Behörden haben für den Strafvollzug in den Hafträumen der Bezirksverwaltungsbehörden oder Bundespolizeidirektionen eine Hausordnung zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter sinngemäßer Berücksichtigung der sich aus dem Strafvollzugsgesetz ergebenden Grundsätze des Strafvollzuges und der räumlichen und personellen Gegebenheiten zu regeln. Für diese Häftlinge gelten die §§ 76 ff. des Strafvollzugsgesetzes über die Unfallfürsorge sinngemäß. Über die gebührenden Leistungen entscheidet die oberste Behörde.
+(6) Die obersten Behörden haben für den Strafvollzug in den Hafträumen der Bezirksverwaltungsbehörden oder Landespolizeidirektionen eine Hausordnung zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter sinngemäßer Berücksichtigung der sich aus dem Strafvollzugsgesetz ergebenden Grundsätze des Strafvollzuges und der räumlichen und personellen Gegebenheiten zu regeln. Für diese Häftlinge gelten die §§ 76 ff. des Strafvollzugsgesetzes über die Unfallfürsorge sinngemäß. Über die gebührenden Leistungen entscheidet die oberste Behörde.
 
 ## § 53d
 <!-- {"label":"§ 53d","id":"NOR40014494","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->

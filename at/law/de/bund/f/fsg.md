@@ -959,13 +959,13 @@ zu bestellen. Die Sachverständigen sind auf die Dauer von höchstens fünf Jahr
 - 7. die Kosten einer verkehrspsychologischen Untersuchung gemäß § 8 oder § 28.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40129871","since":"2011-07-30","amended_by":"BGBl. I Nr. 61/2011"} -->
+<!-- {"label":"§ 35","id":"NOR40138959","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Behörden und Organe**
-§ 35. (1) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern darin nichts anderes bestimmt ist, in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde diese zuständig. Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde oder Bundespolizeibehörde entscheiden die unabhängigen Verwaltungssenate in den Ländern. Die Behörde kann gegen Bescheide des unabhängigen Verwaltungssenates Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
-(2) An der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörden, die Bundespolizeibehörden und den Landeshauptmann haben mitzuwirken:
+§ 35. (1) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern darin nichts anderes bestimmt ist, in erster Instanz die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion zuständig. Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde oder Landespolizeidirektion entscheiden die unabhängigen Verwaltungssenate in den Ländern. Die Behörde kann gegen Bescheide des unabhängigen Verwaltungssenates Beschwerde wegen Rechtswidrigkeit an den Verwaltungsgerichtshof erheben.
+(2) An der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörden, die Landespolizeidirektionen und den Landeshauptmann haben mitzuwirken:
 - 1. die Organe der Bundespolizei,
-- 2. die Organe der Bundessicherheitswachekorps (Anm.: richtig: Bundespolizei),
+- 2. (Anm.: aufgehoben durch BGBl. I Nr. 50/2012)
 - 3. die Organe der Gemeindewachen und,
 - 4. sonstige Straßenaufsichtsorgane.
 (3) Die in Abs. 2 genannten Organe haben
