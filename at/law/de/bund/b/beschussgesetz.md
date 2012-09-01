@@ -124,10 +124,10 @@ language_status: "official"
 (2) Die den Gegenstand der strafbaren Handlung bildenden Gegenstände können ohne Rücksicht darauf, wem sie gehören, für verfallen erklärt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12145419","since":"1951-08-01"} -->
+<!-- {"label":"§ 19","id":"NOR40138708","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 19. (1) Die Beschußämter sind befugt, die Einhaltung der in den §§ 1, 3, 8, 9 und 12 enthaltenen Bestimmungen zu überwachen.
-(2) Im Wirkungsbereich von Bundespolizeibehörden kommt diese Befugnis auch deren Organen, ansonsten den Organen der Bezirksverwaltungsbehörde zu.
+(2) Im Gebiet einer Gemeinde, für das eine Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, kommt diese Befugnis auch den Organen der Landespolizeidirektion der Bezirksverwaltungsbehörde zu.
 (3) Den einschreitenden Organgen dieser Behörden sind alle der Erprobungspflicht unterliegenden Gegenstände vorzulegen und alle zweckdienlichen Auskünfte zu erteilen. Auch ist ihnen das Betreten jener Räumlichkeiten zu ermöglichen, in denen der Erprobungspflicht unterliegende Gegenstände erzeugt werden oder gelagert sind.
 
 ## § 20
