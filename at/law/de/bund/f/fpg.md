@@ -71,7 +71,7 @@ language_status: "official"
 **Zuständigkeit**
 **Fremdenpolizeibehörden und Organe des öffentlichen Sicherheitsdienstes**
 § 3. (1) Im Rahmen dieses Bundesgesetzes werden die Organe des öffentlichen Sicherheitsdienstes (§ 5 des Bundesgesetzes über die Organisation der Sicherheitsverwaltung und die Ausübung der Sicherheitspolizei - SPG, BGBl. Nr. 566/1991) für die Fremdenpolizeibehörden (§ 4 SPG) über deren Auftrag oder aus Eigenem tätig.
-(2) Zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes können der Bundesminister für Inneres und der Sicherheitsdirektor die ihnen beigegebenen, unterstellten oder zugeteilten Organe des öffentlichen Sicherheitsdienstes einsetzen. Soweit die Organe hierbei im Rahmen der Zuständigkeit einer Fremdenpolizeibehörde tätig werden, schreiten sie als deren Organe ein.
+(2) Zur Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes können der Bundesminister für Inneres und der Landespolizeidirektor die ihnen beigegebenen, unterstellten oder zugeteilten Organe des öffentlichen Sicherheitsdienstes einsetzen. Soweit die Organe hierbei im Rahmen der Zuständigkeit einer Fremdenpolizeibehörde tätig werden, schreiten sie als deren Organe ein.
 (3) Organe des öffentlichen Sicherheitsdienstes, die bei der Erfüllung von Aufgaben nach diesem Bundesgesetz den Sprengel ihrer Fremdenpolizeibehörde überschreiten, gelten bei dieser Amtshandlung als Organe der örtlich zuständigen Fremdenpolizeibehörde; sie haben diese unverzüglich von ihrem Einschreiten in Kenntnis zu setzen und sind an deren Weisungen und Aufträge gebunden.
 (4) In Fällen, in denen die örtlich zuständige Fremdenpolizeibehörde die notwendigen Maßnahmen nicht rechtzeitig setzen kann, dürfen die örtlich nicht zuständigen Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Fremdenpolizeibehörde, der sie beigegeben, zugeteilt oder unterstellt sind, fremdenpolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Fremdenpolizeibehörde erster Instanz; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
 
@@ -79,10 +79,10 @@ language_status: "official"
 <!-- {"label":"§ 4","id":"NOR40139083","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Gemeindewachkörper**
-§ 4. Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers zur Überwachung der Einhaltung dieses Bundesgesetzes der Fremdenpolizeibehörde mit deren Zustimmung unterstellt werden. Sie schreiten bei der Vollziehung dieser Aufgaben für die Fremdenpolizeibehörde ein und können sich der Befugnisse nach diesem Bundesgesetz bedienen. Die Unterstellung erfolgt mit Verordnung des Sicherheitsdirektors. Die Unterstellung ist
+§ 4. Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers zur Überwachung der Einhaltung dieses Bundesgesetzes der Fremdenpolizeibehörde mit deren Zustimmung unterstellt werden. Sie schreiten bei der Vollziehung dieser Aufgaben für die Fremdenpolizeibehörde ein und können sich der Befugnisse nach diesem Bundesgesetz bedienen. Die Unterstellung erfolgt mit Verordnung des Landespolizeidirektors. Die Unterstellung ist
 - 1. auf Antrag der Gemeinde aufzuheben oder
 - 2. auf Antrag der Fremdenpolizeibehörde erster Instanz aufzuheben, wenn der Gemeindewachkörper die ihm übertragenen Aufgaben nicht erfüllt.
-Die Aufhebung der Ermächtigung erfolgt mit Verordnung des Sicherheitsdirektors.
+Die Aufhebung der Ermächtigung erfolgt mit Verordnung des Landespolizeidirektors.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40128818","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
@@ -156,7 +156,7 @@ den Vertretungsbehörden.
 <!-- {"label":"§ 10","id":"NOR40139084","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Amtsbeschwerde**
-§ 10. Gegen Entscheidungen der unabhängigen Verwaltungssenate gemäß §§ 9, 55a und 83 stehen dem Bundesminister für Inneres dem Sicherheitsdirektor sowie der Bescheid erlassenden Behörde erster Instanz das Recht zu, zum Vorteil und zum Nachteil des Betroffenen beim Verwaltungsgerichtshof binnen sechs Wochen nach Zustellung der Entscheidung an die Behörde erster Instanz Amtsbeschwerde zu erheben. Ebenso können der Bundesminister für Inneres und der Sicherheitsdirektor gegen Entscheidungen des unabhängigen Verwaltungssenates über Berufungen gegen Verwaltungsstrafverfahren nach diesem Bundesgesetz (Art. 129a Abs. 1 Z 1 B-VG) oder gegen Entscheidungen des unabhängigen Verwaltungssenates über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt nach diesem Bundesgesetz in ihren Rechten verletzt zu sein (Art. 129a Abs. 1 Z 2 B-VG), binnen sechs Wochen nach Zustellung der Entscheidung an die zuständige Fremdenpolizeibehörde Amtsbeschwerde beim Verwaltungsgerichtshof erheben.
+§ 10. Gegen Entscheidungen der unabhängigen Verwaltungssenate gemäß §§ 9, 55a und 83 stehen dem Bundesminister für Inneres dem Landespolizeidirektor sowie der Bescheid erlassenden Behörde erster Instanz das Recht zu, zum Vorteil und zum Nachteil des Betroffenen beim Verwaltungsgerichtshof binnen sechs Wochen nach Zustellung der Entscheidung an die Behörde erster Instanz Amtsbeschwerde zu erheben. Ebenso können der Bundesminister für Inneres und der Landespolizeidirektor gegen Entscheidungen des unabhängigen Verwaltungssenates über Berufungen gegen Verwaltungsstrafverfahren nach diesem Bundesgesetz (Art. 129a Abs. 1 Z 1 B-VG) oder gegen Entscheidungen des unabhängigen Verwaltungssenates über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt nach diesem Bundesgesetz in ihren Rechten verletzt zu sein (Art. 129a Abs. 1 Z 2 B-VG), binnen sechs Wochen nach Zustellung der Entscheidung an die zuständige Fremdenpolizeibehörde Amtsbeschwerde beim Verwaltungsgerichtshof erheben.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40067815","since":"2006-01-01"} -->
@@ -205,7 +205,7 @@ den Vertretungsbehörden.
 
 **Verständigungspflicht durch Organe des öffentlichen Sicherheitsdienstes**
 § 14. (1) Greifen Organe des öffentlichen Sicherheitsdienstes bei der Besorgung von Aufgaben nach diesem Bundesgesetz in Rechte von Personen ein, so ist dies, abgesehen von gesonderten Verständigungspflichten nach diesem Bundesgesetz, der zuständigen Fremdenpolizeibehörde erster Instanz ohne unnötigen Aufschub mitzuteilen.
-(2) Organe, die dem Bundesminister für Inneres oder dem Sicherheitsdirektor beigegeben, unterstellt oder zugeteilt sind, haben die Behörde zu verständigen, der sie beigegeben, unterstellt oder zugeteilt sind. Für diese Organe gilt darüber hinaus Abs. 1 insoweit, als sie im Rahmen der Zuständigkeit einer Fremdenpolizeibehörde erster Instanz tätig werden.
+(2) Organe, die dem Bundesminister für Inneres oder dem Landespolizeidirektor beigegeben, unterstellt oder zugeteilt sind, haben die Behörde zu verständigen, der sie beigegeben, unterstellt oder zugeteilt sind. Für diese Organe gilt darüber hinaus Abs. 1 insoweit, als sie im Rahmen der Zuständigkeit einer Fremdenpolizeibehörde erster Instanz tätig werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40128823","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
@@ -1656,7 +1656,7 @@ erteilt hat, missachtet oder
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 250 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu einer Woche, zu bestrafen.
 (4) Wer Organen des öffentlichen Sicherheitsdienstes als Verantwortlicher nicht gemäß § 36 Abs. 1 Zutritt zu Grundstücken, Betriebsstellen, Arbeitsstellen, Räumen oder Fahrzeugen gewährt oder das Nachschauhalten in Behältnissen gemäß § 36 Abs. 1a verhindert, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen.
 (5) Wer eine Tat nach Abs. 4 begeht, obwohl er wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 5 000 Euro bis zu 15 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
-(6) Nach Abs. 1, 2, 3, 4 oder 5 oder § 120 Abs. 1, 2, 3 oder 4 verhängte Strafen sind samt den erforderlichen personenbezogenen Daten in der Verwaltungsstrafevidenz der Sicherheitsdirektion (§ 60 SPG) zu verarbeiten. § 60 Abs. 2 und 3 SPG gilt.
+(6) Nach Abs. 1, 2, 3, 4 oder 5 oder § 120 Abs. 1, 2, 3 oder 4 verhängte Strafen sind samt den erforderlichen personenbezogenen Daten in der Verwaltungsstrafevidenz der Landespolizeidirektion (§ 60 SPG) zu verarbeiten. § 60 Abs. 2 und 3 SPG gilt.
 (7) Beim Verdacht des Vorliegens einer Verwaltungsübertretung gemäß §§ 120 oder 121 Abs. 1, 2 oder 4 können Organe des öffentlichen Sicherheitsdienstes eine vorläufige Sicherheit bis zu einem Betrag von 1 000 Euro festsetzen und einheben, im Wiederholungsfall bis zu einem Betrag von 5 000 Euro.
 
 ## § 122
