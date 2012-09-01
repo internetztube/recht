@@ -13,11 +13,11 @@ language_status: "official"
 # Religionsunterrichtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12118061","since":"1988-09-01","amended_by":"BGBl. Nr. 329/1988"} -->
+<!-- {"label":"§ 1","id":"NOR40138480","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
 
 § 1. (1) Für alle Schüler, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, ist der Religionsunterricht ihres Bekenntnisses Pflichtgegenstand an den öffentlichen und den mit dem Öffentlichkeitsrecht ausgestatteten
-- a) Volks-, Haupt- und Sonderschulen,
-- b) Polytechnischen Lehrgängen,
+- a) Volks- und Hauptschulen, Neue Mittelschulen und Sonderschulen,
+- b) Polytechnischen Schulen,
 - c) allgemeinbildenden höheren Schulen,
 - d) berufsbildenden mittleren und höheren Schulen (einschließlich der land- und forstwirtschaftlichen Schulen),
 - e) Berufsschulen in den Bundesländern Tirol und Vorarlberg sowie land- und forstwirtschaftlichen Berufsschulen im gesamten Bundesgebiet,
