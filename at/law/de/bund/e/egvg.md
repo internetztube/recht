@@ -13,7 +13,7 @@ language_status: "official"
 # Einführungsgesetz zu den Verwaltungsverfahrensgesetzen 2008
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40138079","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"Art. 1","id":"NOR40148194","since":"2012-09-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
 **Artikel I**
 (1) Die Verwaltungsverfahrensgesetze (Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, Verwaltungsstrafgesetz 1991 - VStG und Verwaltungsvollstreckungsgesetz 1991 - VVG) regeln das Verfahren der nachstehend bezeichneten Verwaltungsorgane, soweit sie behördliche Aufgaben besorgen und im Folgenden nicht anderes bestimmt ist.
@@ -84,19 +84,19 @@ F. das VVG auf das behördliche Verfahren der unter den Z 1, 3, 6 und 7 genannte
 (3) Verwaltungsübertretungen im Sinne des VStG sind die von den im Abs. 1 bezeichneten Behörden zu ahndenden Übertretungen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40099730","since":"2008-07-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40138944","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Artikel III**
 (1) Wer
 - 1. in Angelegenheiten, in denen er nicht zur berufsmäßigen Parteienvertretung befugt ist, gewerbsmäßig für den Gebrauch vor inländischen oder ausländischen Gerichten oder Verwaltungsbehörden schriftliche Anbringen oder Urkunden verfasst, einschlägige Auskünfte erteilt, vor inländischen Gerichten oder Verwaltungsbehörden Parteien vertritt oder sich zu einer dieser Tätigkeiten in schriftlichen oder mündlichen Kundgebungen anbietet (Winkelschreiberei) oder
 - 2. sich außer in den Fällen einer mit gerichtlicher Strafe bedrohten Handlung die Beförderung durch eine dem öffentlichen Verkehr dienende Einrichtung verschafft, ohne das nach den Tarifbestimmungen und Beförderungsbedingungen dieser Einrichtungen festgesetzte Entgelt ordnungsgemäß zu entrichten, oder
-- 3. Personen allein auf Grund ihrer Rasse, ihrer Hautfarbe, ihrer nationalen oder ethnischen Herkunft, ihres religiösen Bekenntnisses oder einer Behinderung ungerechtfertigt benachteiligt oder sie hindert, Orte zu betreten oder Dienstleistungen in Anspruch zu nehmen, die für den allgemeinen öffentlichen Gebrauch bestimmt sind, oder
+- 3. einen anderen aus dem Grund der Rasse, der Hautfarbe, der nationalen oder ethnischen Herkunft, des religiösen Bekenntnisses oder einer Behinderung diskriminiert oder ihn hindert, Orte zu betreten oder Dienstleistungen in Anspruch zu nehmen, die für den allgemeinen öffentlichen Gebrauch bestimmt sind, oder
 - 4. nationalsozialistisches Gedankengut im Sinne des Verbotsgesetzes, StGBl. Nr. 13/1945, in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 25/1947, verbreitet,
-begeht, hinsichtlich der Tat nach Z 4 dann, wenn sie nicht gerichtlich strafbar ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion in den Fällen der Z 2 und 4 von dieser, mit Geldstrafe bis zu 218 Euro, im Fall der Z 3 mit einer Geldstrafe bis zu 1 090 Euro und im Fall der Z 4 mit einer Geldstrafe bis zu 2 180 Euro und mit dem Verfall der Gegenstände, mit denen die strafbare Handlung begangen wurde, zu bestrafen. Im Fall der Z 4 ist der Versuch strafbar.
+begeht, in den Fällen der Z 3 oder 4 dann, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, für das Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, in den Fällen der Z 2 und 4 von der Landespolizeidirektion, mit Geldstrafe bis zu 218 Euro, im Fall der Z 3 mit einer Geldstrafe bis zu 1 090 Euro und im Fall der Z 4 mit einer Geldstrafe bis zu 2 180 Euro und mit dem Verfall der Gegenstände, mit denen die strafbare Handlung begangen wurde, zu bestrafen. Im Fall der Z 4 ist der Versuch strafbar.
 (2) Die Organe der Bundespolizei haben bei der Vollziehung des Abs. 1 als Hilfsorgane der zuständigen Bezirksverwaltungsbehörde einzuschreiten.
 (3) Abs. 1 Z 1 ist nicht anzuwenden, soweit besondere Vorschriften gegen die unbefugte Parteienvertretung bestehen.
 (4) Die Tat nach Abs. 1 Z 2 wird straflos, wenn der Täter bei der Betretung, wenngleich auf Aufforderung, den Fahrpreis und einen in den Tarifbestimmungen oder Beförderungsbedingungen etwa vorgesehenen Zuschlag unverzüglich zahlt. Dies gilt auch, wenn der Täter den Fahrpreis und einen in den Tarifbestimmungen oder Beförderungsbedingungen etwa vorgesehenen Zuschlag innerhalb von drei Tagen zahlt, sofern er sich bei der Zahlungsaufforderung im Beförderungsmittel durch eine mit einem Lichtbild ausgestattete öffentliche Urkunde ausweist.
-(5) Wird die Anzeige wegen einer Tat nach Abs. 1 Z 4 vom öffentlichen Ankläger zurückgelegt oder ein gerichtliches Verfahren wegen einer solchen Tat rechtskräftig ohne Schuldspruch des Angezeigten beendet, so ist dies der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dieser, mitzuteilen. Die Mitteilung obliegt bei Zurücklegung der Anzeige dem öffentlichen Ankläger, in allen anderen Fällen dem Gericht.
+(5) Wird die Anzeige wegen einer Tat nach Abs. 1 Z 4 vom öffentlichen Ankläger zurückgelegt oder ein gerichtliches Verfahren wegen einer solchen Tat rechtskräftig ohne Schuldspruch des Angezeigten beendet, so ist dies der Bezirksverwaltungsbehörde, für das Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion, mitzuteilen. Die Mitteilung obliegt bei Zurücklegung der Anzeige dem öffentlichen Ankläger, in allen anderen Fällen dem Gericht.
 (6) Die Zeit von der Erstattung der Anzeige wegen einer Tat nach Abs. 1 Z 4 bis zum Einlangen der in Abs. 5 genannten Mitteilung bei der zuständigen Verwaltungsbehörde ist in die Verjährungsfrist (§ 31 Abs. 2 VStG) nicht einzurechnen.
 
 ## Art. 4
