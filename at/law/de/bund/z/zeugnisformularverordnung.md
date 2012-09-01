@@ -20,14 +20,14 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40000145","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40140163","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 § 2. (1) Die Zeugnisformulare für Jahreszeugnisse, Lehrgangszeugnisse Abschlußzeugnisse, Reifeprüfungszeugnisse, Diplomprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse (einschließlich der Zeugnisse für Vorprüfungen und Zusatzprüfungen zur Reifeprüfung) und Abschlußprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 14 zu gestalten; Anlage 5 findet auf Diplomprüfungszeugnisse mit der Maßgabe Anwendung, daß an die Stelle der Worte „Reife- und Diplomprüfungszeugnis/Reifeprüfungszeugnis” und „Reife- und Diplomprüfung/Reifeprüfung” die Worte „Diplomprüfungszeugnis” und „Diplomprüfung” treten.
 (2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
 (3) In dem für die Bezeichnung der Schule und des Standortes vorgesehenen Raum ist bei Privatschulen mit Öffentlichkeitsrecht ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
 (4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen zu vermerken.
 (5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)”, „(Zweite lebende Fremdsprache)” bzw. „(Dritte lebende Fremdsprache)” anzuführen.
-(6) Beurteilung der Leistungen ist in den Abschlusszeugnissen, Reifeprüfungszeugnissen, Reife- und Diplomprüfungszeugnissen, Diplomprüfungszeugnissen und Abschlussprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern, bei Vorliegen der Voraussetzungen des § 18 Abs. 2 des Schulunterrichtsgesetzes unter Hinzufügen einer Leistungsbeschreibung, zu schreiben. Wenn der Unterricht in Leistungsgruppen erfolgt, ist bei der Beurteilung die vom Schüler besuchte Leistungsgruppe anzugeben; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
+(6) Die Beurteilung der Leistungen ist in den Abschlusszeugnissen, Reifeprüfungszeugnissen, Reife- und Diplomprüfungszeugnissen, Diplomprüfungszeugnissen und Abschlussprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern zu schreiben. Bei Vorliegen der Voraussetzungen des § 18 Abs. 2 des Schulunterrichtsgesetzes ist eine schriftliche Erläuterung hinzuzufügen. Wenn der Unterricht in Leistungsgruppen erfolgt, ist bei der Beurteilung die vom Schüler besuchte Leistungsgruppe anzugeben; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. In der 7. und 8. Schulstufe der Neuen Mittelschule sind in den differenzierten Pflichtgegenständern die Beurteilungen mit einem entsprechenden Zusatz der grundlegenden oder der vertieften Allgemeinbildung anzuführen. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
 (7) Sofern ein Pflichtgegenstand oder ein Freigegenstand besucht wurde, jedoch nicht beurteilt werden konnte, ist statt der Beurteilung der Vermerk „nicht beurteilt” aufzunehmen; trifft die Voraussetzung bei mehreren im Zeugnisformular nacheinander stehenden Pflichtgegenständen oder Freigegenständen zu, kann ein Vermerk für diese gemeinsam gesetzt werden.
 (8) Die in den §§ 3 bis 8 vorgesehenen Zeugnisvermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach den Unterschriften gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen. Vermerke können auf den Zeugnisformularen vorgedruckt werden, sind jedoch in diesem Falle bei Nichtzutreffen zu streichen.
 (9) Freie Stellen der Zeugnisformulare in dem für die Leistungsbeurteilung, für Teilnahmevermerke und sonstige Vermerke vorgesehenen Raum sind durchzustreichen.
@@ -35,7 +35,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40104999","since":"2009-03-26","amended_by":"BGBl. II Nr. 81/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40140164","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
@@ -43,7 +43,7 @@ language_status: "official"
 „Er/Sie hat gemäß § 22 Abs. 2 lit. g des Schulunterrichtsgesetzes die/den . . . Klasse/Jahrgang (. . . Schulstufe) mit ausgezeichnetem Erfolg abgeschlossen.“;
 - 1a. wenn der Schüler die betreffende Schulstufe gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes mit gutem Erfolg abgeschlossen hat:
 „Er/Sie hat gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang (...Schulstufe) mit gutem Erfolg abgeschlossen.“;
-- 1b. wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe der Volksschule oder der 3. Klasse der Hauptschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat:
+- 1b. wenn der Schüler nach erfolgreichem Abschluß der 7. Schulstufe der Volksschule oder der 3. Klasse der Hauptschule, der 3. Klasse der Neuen Mittelschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat:
 „Er/Sie hat die 8. Schulstufe gemäß § 28 Abs. 3 des Schulunterrichtsgesetzes erfolgreich abgeschlossen.“;
 - 2. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die nächsthöhere Schulstufe
   - a) berechtig ist:
@@ -72,8 +72,16 @@ language_status: "official"
 „Er/Sie erfüllt die Voraussetzungen für die Aufnahme in die 5. Klasse der allgemein bildenden höheren Schule.“;
 - 8b. wenn die Klassenkonferenz gemäß § 68 Abs. 1 Z 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung leistungsdifferenzierter Pflichtgegenstände in der mittleren Leistungsgruppe mit „Befriedigend“ auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der berufsbildenden höheren Schule genügen wird:
 „Er/Sie erfüllt die Voraussetzungen für die Aufnahme in den I. Jahrgang einer berufsbildenden höheren Schule.“;
-- 8c. wenn die Klassenkonferenz gemäß § 5 Abs. 2 der Verordnung über die Aufnahms- und Eignungsprüfungen, BGBl. Nr. 271/1975, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung leistungsdifferenzierter Pflichtgegenstände in der mittleren Leistungsgruppe mit „Befriedigend“ auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird:
+- 8c. wenn die Klassenkonferenz gemäß § 5 Abs. 3 Z 2 der Verordnung über die Aufnahms- und Eignungsprüfungen, BGBl. Nr. 291/1975, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung leistungsdifferenzierter Pflichtgegenstände in der mittleren Leistungsgruppe mit „Befriedigend“ auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird:
 „Er/Sie erfüllt hinsichtlich des/der Pflichtgegenstandes/Pflichtgegenstände ......................... die Aufnahmsvoraussetzungen in die 1. Klasse einer höheren Anstalt der Lehrerbildung und der Erzieherbildung.“;
+- 8d. wenn die Klassenkonferenz gemäß § 40 Abs. 3a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung eines differenzierten Pflichtgegenstandes nach dem Bildungsziel der grundlegenden Allgemeinbildung auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der Oberstufe der allgemein bildenden höheren Schule genügen wird:
+- „ Er/Sie erfüllt die Voraussetzungen für die Aufnahme in die 5. Klasse der allgemein bildenden höheren Schule.“;
+- 8e. wenn die Klassenkonferenz gemäß § 55 Abs. 1a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung eines differenzierten Pflichtgegenstandes nach dem Bildungsziel der grundlegenden Allgemeinbildung mit „Genügend“ auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen einer mindestens dreijährigen berufsbildenden mittleren Schule genügen wird:
+- „ Er/Sie erfüllt die Voraussetzungen für die Aufnahme in die 1. Klasse einer mindestens dreijährigen berufsbildenden mittleren Schule.“;
+- 8f. wenn die Klassenkonferenz gemäß § 68 Abs. 1 Z 4 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung eines differenzierten Pflichtgegenstandes nach dem Bildungsziel der grundlegenden Allgemeinbildung auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der berufsbildenden höheren Schule genügen wird:
+- „ Er/Sie erfüllt die Voraussetzungen für die Aufnahme in den I. Jahrgang einer berufsbildenden höheren Schule.“;
+- 8g. wenn die Klassenkonferenz gemäß § 5 Abs. 3 Z 3 der Verordnung über die Aufnahms- und Eignungsprüfungen, BGBl. Nr. 291/1975, in der jeweils geltenden Fassung, feststellt, dass der Schüler trotz Beurteilung eines differenzierten Pflichtgegenstandes nach dem Bildungsziel der grundlegenden Allgemeinbildung auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der höheren Anstalten der Lehrerbildung und der Erzieherbildung genügen wird:
+- „ Er/Sie erfüllt die Voraussetzungen für die Aufnahme in die 1. Klasse einer höheren Anstalt der Lehrerbildung und der Erzieherbildung.“;
 - 9. bei Beendigung der allgemeinen Schulpflicht gemäß § 3 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der jeweils geltenden Fassung:
 „Er/Sie hat die allgemeine Schulpflicht gemäß § 3 des Schulpflichtgesetzes 1985 mit Ende des Schuljahres . . . . / . . beendet.“;
 - 10. wenn die Beurteilung des Schülers in einem Pflichtgegenstand wegen Befreiung von der Teilnahme an diesem Pfichtgegenstand gemäß § 11 Abs. 6 oder 7 des Schulunterrichtsgesetzes oder gemäß § 23 des Schulpflichtgesetzes 1985 nicht möglich war:
@@ -134,19 +142,20 @@ language_status: "official"
 § 4. Für die Lehrgangszeugnisse sind die Bestimmungen über die Jahres- und Semesterzeugnisse sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12127149","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40140165","since":"2012-09-01","amended_by":"BGBl. II Nr. 185/2012"} -->
 
 **Abschlußzeugnis**
 § 5. (1) Das Abschlußzeugnis ist jeweils mit dem Jahreszeugnis über die letzte Schulstufe zu verbinden.
-(2) In das Abschlußzeugnis sind - ausgenommen das Abschlußzeugnis an Berufsschulen - mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
+(2) In das Abschlußzeugnis sind – ausgenommen das Abschlußzeugnis an Berufsschulen – mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
 - 1. bei berufsbildenden mittleren und höheren Schulen sowie bei Werkschulheimen und beim Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte zutreffendenfalls entsprechende Vermerke über durch den Schulbesuch erworbene Berechtigungen auf Grund von Bestimmungen des Gewerbe- und Berufsausbildungsrechtes. Hiebei ist die Verordnung, auf Grund derer diese Berechtigungen bestehen, zu zitieren. Die Berechtigungen können durch den Hinweis auf die betreffende Verordnung allgemein umschrieben oder auch unter Nennung der Berufe und des Ausmaßes der Berechtigung einzeln angeführt werden;
 - 2. bei berufsbildenden mittleren und höheren Schulen sowie bei Werkschulheimen und beim Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte die Angabe des Regellehrplanes, nach dem unterrichtet worden ist, unter Zitierung der Bundesgesetzblattnummer(n) sowie die Wiedergabe der Stundentafel einschließlich eines Hinweises auf allfällige Änderungen durch schulautonome Lehrplanbestimmungen;
-- 3. bei berufsbildenden mittleren und höheren Schulen zutreffendenfalls ein Vermerk über die Absolvierung und die Gesamtdauer einer im Lehrplan vorgesehenen freiwilligen praktischen Ausbildung.
+- 3. bei berufsbildenden mittleren und höheren Schulen zutreffendenfalls ein Vermerk über die Absolvierung und die Gesamtdauer einer im Lehrplan vorgesehenen freiwilligen praktischen Ausbildung,
+- 4. bei Neuen Mittelschulen zutreffendenfalls der Vermerk über die Berechtigung zum Übertritt in eine mittlere und/oder höhere Schule nach der 8. Schulstufe.
 (3) In das Abschlußzeugnis an Berufsschulen sind mit der erforderlichen Ergänzung folgende Vermerke aufzunehmen:
 - 1. wenn ein Lehrling die letzte Schulstufe der Berufsschule vor Beendigung des Lehrverhältnisses erfolgreich abgeschlossen hat:
-„Er/Sie hat das Bildungsziel der Berufsschule für den Lehrberuf ……………………… erreicht und damit die Berufsschulpflicht in diesem Lehrberuf erfüllt.“ ;
+„Er/Sie hat das Bildungsziel der Berufsschule für den Lehrberuf ……………………… erreicht und damit die Berufsschulpflicht in diesem Lehrberuf erfüllt.“;
 - 2. wenn ein Lehrling in zwei Lehrberufen gemäß § 5 Abs. 6 des Berufsausbildungsgesetzes gleichzeitig ausgebildet wird und die letzte Schulstufe der Berufsschule für einen Lehrberuf erfolgreich abgeschlossen hat:
-„Er/Sie hat das Bildungsziel der Berufsschule für den Lehrberuf ………………………. erreicht und damit die Berufsschulpflicht in diesem Lehrberuf erfüllt. Für den Lehrberuf ………………………..besteht weiterhin Berufsschulpflicht.“ ;
+„Er/Sie hat das Bildungsziel der Berufsschule für den Lehrberuf ………………………. erreicht und damit die Berufsschulpflicht in diesem Lehrberuf erfüllt. Für den Lehrberuf ………………………..besteht weiterhin Berufsschulpflicht.“;
 - 3. wenn ein Lehrling in zwei Lehrberufen gemäß § 5 Abs. 6 des Berufsausbildungsgesetzes gleichzeitig ausgebildet wird und die letzte Schulstufe in beiden Fachklassen oder die letzte Schulstufe der Fachklasse für beide Lehrberufe erfolgreich abgeschlossen hat:
 „Er/Sie hat das Bildungsziel der Berufsschule für die Lehrberufe …………………..…. erreicht und damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.“ .
 
@@ -239,6 +248,12 @@ language_status: "official"
 
 **Anlage 2**
 (Anm.: Das Jahreszeugnis und die Änderung, BGBl. II Nr. 187/2002, sind als PDF dokumentiert.)
+
+## Anl. 2a
+<!-- {"label":"Anl. 2a","id":"NOR40140167","since":"2012-09-01"} -->
+
+**Anlage 2a**
+(Anm.: Anlage 2a Zeugnisformularverordnung ist als PDF dokumentiert.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40084818","since":"2006-11-22","amended_by":"BGBl. II Nr. 439/2006"} -->
