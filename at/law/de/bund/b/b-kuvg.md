@@ -68,7 +68,7 @@ solange sie ihren Wohnsitz im Inland haben;
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40071319","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40146678","since":"2012-09-01","amended_by":"BGBl. I Nr. 123/2012"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet Abs. 2 – jeweils nur hinsichtlich der, von den folgenden Ausnahmetatbeständen umfassten Tätigkeiten ausgenommen:
@@ -86,11 +86,10 @@ Krankenfürsorgeanstalt für Beamte des Magistrates Steyr,
 Krankenfürsorge für die Beamten der Stadt Wels,
 Krankenfürsorgeanstalt für die Beamten der Landeshauptstadt Graz,
 Krankenfürsorgeanstalt der Beamten der Stadt Villach,
-Krankenfürsorgeanstalt der Magistratsbeamten der Landeshauptstadt Salzburg,
+Krankenfürsorgeanstalt der Magistratsbediensteten der Landeshauptstadt Salzburg,
 Kranken- und Unfallfürsorge der Tiroler Landeslehrer,
 Kranken- und Unfallfürsorge der Tiroler Landesbeamten,
 Kranken- und Unfallfürsorge der Tiroler Gemeindebeamten,
-Krankenfürsorgeanstalt der Beamten der Landeshauptstadt Bregenz,
 Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
 - 4. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
