@@ -65,9 +65,9 @@ zu erlassen.
 (2) Eingaben um Verleihung der Verwundetenmedaille und Zeugnisse, die zum Zwecke der Geltendmachung des Anspruches auf Verleihung der Verwundetenmedaille ausgestellt werden, sind von den Stempelgebühren, den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40011327","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40139129","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 6. Wer den Bestimmungen des § 4 Abs. 3, 5 oder 6 oder einer nach § 4 Abs. 4 erlassenen Verordnung zuwiderhandelt oder die Verwundetenmedaille in einer ihre Bedeutung herabwürdigenden Weise verwendet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Wirkungsbereich einer Bundespolizeibehörde von dieser, mit einer Geldstrafe bis zu 220 €, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen, zu bestrafen.
+§ 6. Wer den Bestimmungen des § 4 Abs. 3, 5 oder 6 oder einer nach § 4 Abs. 4 erlassenen Verordnung zuwiderhandelt oder die Verwundetenmedaille in einer ihre Bedeutung herabwürdigenden Weise verwendet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe bis zu 220 €, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen, zu bestrafen.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40139130","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->
