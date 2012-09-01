@@ -36,7 +36,7 @@ language_status: "official"
 (2) Die Behörde hat die Vorlage weiterer Nachweise zu verlangen, wenn dies zur Feststellung des maßgebenden Sachverhaltes erforderlich ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40114925","since":"2010-01-02","amended_by":"BGBl. II Nr. 2/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40142155","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Mitteilungen**
 § 3. (1) Jede Änderung des Familien- oder Nachnamens oder Vornamens einer Person auf Grund einer Bewilligung ist jedenfalls unter Verwendung der Anlage mitzuteilen:
@@ -45,7 +45,7 @@ language_status: "official"
 - 2a. der Bezirksverwaltungsbehörde, in deren Partnerschaftsbuch die Begründung der eingetragenen Partnerschaft beurkundet ist;
 - 3. der Staatsbürgerschaftsevidenzstelle;
 - 4. der Meldebehörde des Hauptwohnsitzes;
-- 5. der örtlich zuständigen Sicherheitsdirektion, in Wien der Bundespolizeidirektion Wien, wenn die Änderung eine Person betrifft, die das 14. Lebensjahr vollendet hat;
+- 5. der örtlich zuständigen Landespolizeidirektion, wenn die Änderung eine Person betrifft, die das 14. Lebensjahr vollendet hat;
 - 6. dem für den Hauptwohnsitz zuständigen Militärkommando, wenn die Änderung einen österreichischen Staatsbürger betrifft, der das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet hat, noch nicht abgelaufen ist;
 - 7. dem Gericht, wenn die Änderung eine unter Pflegschaft (Sachwalterschaft) stehende Person betrifft;
 - 8. der österreichischen Notariatskammer;
@@ -69,7 +69,7 @@ language_status: "official"
 (3) § 3 Abs. 1 Z 5 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 287/2012 treten mit 1. September 2012 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40114927","since":"2010-01-02","amended_by":"BGBl. II Nr. 2/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40142157","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Anlage**
 **MITTEILUNG EINER NAMENSÄNDERUNG**
@@ -88,7 +88,7 @@ Ergeht an:
 ◻ Mitteilung an das Ehebuch ( § 3 Abs. 1 Z 2 NÄV)
 ◻ Mitteilung an das Partnerschaftsbuch ( § 3 Abs. 1 Z 2a NÄV)
 ◻ Mitteilung an die Staatsbürgerschaftsevidenzstelle ( § 3 Abs. 1 Z 3 NÄV)
-◻ Mitteilung an die örtlich zuständige Sicherheitsdirektion, in Wien an die Bundespolizeidirektion Wien (§ 3 Abs. 1 Z 5 NÄV)
+◻ Mitteilung an die örtlich zuständige Landespolizeidirektion (§ 3 Abs. 1 Z 5 NÄV)
 ◻ Mitteilung an das Militärkommando (§ 3 Abs. 1 Z 6 NÄV)
 ◻ Mitteilung an das Gericht bei Vorliegen einer Sachwalterschaft (§ 3 Abs. 1 Z 7 NÄV)
 ◻ Mitteilung an die österreichische Notariatskammer (§ 3 Abs. 1 Z 8 NÄV)
