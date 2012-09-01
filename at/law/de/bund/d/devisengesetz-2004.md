@@ -110,23 +110,23 @@ Dieses Recht umfasst auch die Befugnis, Unterlagen einzuholen, in Bücher, Schri
 § 7. Anstelle der Durchführung eigener Datenerhebungen gemäß § 44 Nationalbankgesetz 1984, BGBl. Nr. 50, ist die Oesterreichische Nationalbank berechtigt, die bereits gemäß § 6 Abs. 2 und 6 erhobenen Daten in unanonymisierter Form zu diesem Zweck heranzuziehen, sofern dadurch eine Belastung der Auskunftspflichtigen verringert wird. Die Daten dürfen nur nach Maßgabe des § 44 Nationalbankgesetz verarbeitet und übermittelt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40118637","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40138897","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Strafbestimmungen**
 **Verwaltungsstrafbestimmungen**
-§ 8. (1) Wer entgegen den gemäß § 4 Abs. 1 erlassenen Verordnungen oder Bescheiden oder entgegen gemäß Art. 64 bis 66, 75 und 215 AEUV erlassenem unmittelbar anwendbarem Recht der Europäischen Union Rechtsgeschäfte oder Handlungen gemäß § 4 Abs. 4 vornimmt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde - im Amtsbereich einer Bundespolizeibehörde von dieser - mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
+§ 8. (1) Wer entgegen den gemäß § 4 Abs. 1 erlassenen Verordnungen oder Bescheiden oder entgegen gemäß Art. 64 bis 66, 75 und 215 AEUV erlassenem unmittelbar anwendbarem Recht der Europäischen Union Rechtsgeschäfte oder Handlungen gemäß § 4 Abs. 4 vornimmt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
 (3) Die im Abs. 1 bezeichneten Rechtsgeschäfte und Handlungen sind auch dann strafbar, wenn sie von einem Inländer im Ausland begangen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40118638","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40138898","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 9. Wer eine Bewilligung, die auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung oder eines Bescheides oder auf Grund einer gemäß erlassenen unmittelbar Art. 64 bis 66, 75 und 215 AEUVanwendbarer Rechtsvorschriften der Europäischen Union erforderlich ist, durch unrichtige oder unvollständige Angaben erschleicht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde - im Amtsbereich einer Bundespolizeibehörde von dieser - mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
+§ 9. Wer eine Bewilligung, die auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung oder eines Bescheides oder auf Grund einer gemäß erlassenen unmittelbar Art. 64 bis 66, 75 und 215 AEUVanwendbarer Rechtsvorschriften der Europäischen Union erforderlich ist, durch unrichtige oder unvollständige Angaben erschleicht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40047020","since":"2004-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40138899","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 10. Wer seinen in § 5 Abs. 2 und § 6 Abs. 2 normierten Verpflichtungen zur Erteilung von Auskünften, zur Bekanntgabe von Daten, zur Vorlage von Unterlagen und Nachweisen oder zur Einsichtgewährung nicht vollständig und fristgerecht nachkommt, oder wer wissentlich unvollständige oder unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde - im Amtsbereich einer Bundespolizeibehörde von dieser - mit Geldstrafe bis zu 5 000 Euro zu bestrafen.
+§ 10. Wer seinen in § 5 Abs. 2 und § 6 Abs. 2 normierten Verpflichtungen zur Erteilung von Auskünften, zur Bekanntgabe von Daten, zur Vorlage von Unterlagen und Nachweisen oder zur Einsichtgewährung nicht vollständig und fristgerecht nachkommt, oder wer wissentlich unvollständige oder unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion mit Geldstrafe bis zu 5 000 Euro zu bestrafen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40118639","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
