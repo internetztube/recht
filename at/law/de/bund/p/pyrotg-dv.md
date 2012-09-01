@@ -214,10 +214,11 @@ Der Nachweis der Mitwirkung nach Z 2 oder 3 ist in Form einer schriftlichen Best
 | Gesamt-Unterrichtseinheiten | 36 UE |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40114830","since":"2010-01-04"} -->
+<!-- {"label":"Anl. 2","id":"NOR40142165","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Anlage II**
-(Anm.: Anlage II ist als PDF dokumentiert.)
+(Anm.: Anlage II ist als PDF dokumentiert.
+Die Novellierungsanweisung in Artikel 5 Z 1 der Novelle BGBl. II Nr. 287/2012 konnte nicht eingearbeitet werden und lautet: „1. In der Anlage 2 wird jeweils das Wort „Bundespolizeidirektion“ durch das Wort „Landespolizeidirektion“ ersetzt.“.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40114828","since":"2010-01-04"} -->
