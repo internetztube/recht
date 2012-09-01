@@ -63,9 +63,9 @@ language_status: "official"
 (2) Die durch dieses Bundesgesetz veranlaßten Eingaben, Beilagen und Zeugnisse sind von den Stempel- und Rechtsgebühren, den Bundesverwaltungsabgaben sowie den Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12060084","since":"1976-02-25"} -->
+<!-- {"label":"§ 10","id":"NOR40138830","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 10. Wer den Bestimmungen des § 6 zuwiderhandelt oder das Befreiungs-Ehrenzeichen in einer seine Bedeutung herabwürdigenden Weise verwendet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit einer Geldstrafe bis 3000 S, im Fall der Uneinbringlichkeit mit Arrest bis zu zwei Wochen zu bestrafen.
+§ 10. Wer den Bestimmungen des § 6 zuwiderhandelt oder das Befreiungs-Ehrenzeichen in einer seine Bedeutung herabwürdigenden Weise verwendet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit einer Geldstrafe bis 3000 S, im Fall der Uneinbringlichkeit mit Arrest bis zu zwei Wochen zu bestrafen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40138831","since":"2012-05-24","amended_by":"BGBl. I Nr. 50/2012"} -->

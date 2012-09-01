@@ -58,19 +58,19 @@ language_status: "official"
 (4) Gegen die Entscheidung des Gerichtes erster Instanz steht dem Beschuldigten (Angeklagten) und dem öffentlichen Ankläger die Beschwerde an den übergeordneten Gerichtshof offen; sie ist binnen vierzehn Tagen einzubringen und hat keine aufschiebende Wirkung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12038015","since":"1995-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40138718","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Verfahren bei Strafnachsicht**
 § 5. (1) Der öffentliche Ankläger und der Verurteilte können bei dem Gericht, das in erster Instanz erkannt hat, die Feststellung beantragen, daß eine Verurteilung die im § 2 angeführten Voraussetzungen einer Strafnachsicht erfüllt.
 (2) Der öffentliche Ankläger kann bei dem Gericht, das in erster Instanz erkannt hat, die Feststellung begehren, daß eine Verurteilung nicht die Voraussetzungen des § 2 erfüllt.
 (3) Das Gericht entscheidet über Anträge nach Abs. 1 und 2 mit Beschluß. Gegen einen solchen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die Beschwerde an den übergeordneten Gerichtshof zu; sie ist binnen vierzehn Tagen einzubringen und hat keine aufschiebende Wirkung.
 (4) Wird eine der im § 2 bezeichneten Strafen zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes vollzogen oder hat das Gericht Maßnahmen zu setzen, die auf die Einleitung oder Fortsetzung des Vollzuges der Strafe abzielen, so ist der Beschluß nach Abs. 3 von Amts wegen zu fassen. Eine bereits erfolgte Anordnung des Vollzuges der Freiheitsstrafe oder eine Erlassung des Zahlungsauftrages ist zugleich mit dem Beschluß zu widerrufen und erforderlichenfalls die Enthaftung des Verurteilten anzuordnen.
-(5) Von der Entscheidung nach Abs. 3 und 4 ist nach Rechtskraft das Strafregisteramt der Bundespolizeidirektion Wien zu verständigen.
+(5) Von der Entscheidung nach Abs. 3 und 4 ist nach Rechtskraft das Strafregisteramt der Landespolizeidirektion Wien zu verständigen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12038016","since":"1995-06-01"} -->
+<!-- {"label":"§ 6","id":"NOR40138719","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 6. (1) Die Bundespolizeidirektion Wien (Strafregisteramt) hat jene Verurteilungen zu erfassen auf die § 2 zur Anwendung kommt und bei denen noch keine Entscheidung des Gerichtes nach § 5 ergangen ist, ihnen im Strafregister den Tag des Inkrafttretens dieses Bundesgesetzes als Beginn der Tilgungsfrist zuzuordnen und sie dem Gericht, das in erster Instanz erkannt hat, spätestens bis zum 1. Juni 1996 unter Angabe der Personaldaten des Verurteilten mitzuteilen.
+§ 6. (1) Die Landespolizeidirektion Wien (Strafregisteramt) hat jene Verurteilungen zu erfassen auf die § 2 zur Anwendung kommt und bei denen noch keine Entscheidung des Gerichtes nach § 5 ergangen ist, ihnen im Strafregister den Tag des Inkrafttretens dieses Bundesgesetzes als Beginn der Tilgungsfrist zuzuordnen und sie dem Gericht, das in erster Instanz erkannt hat, spätestens bis zum 1. Juni 1996 unter Angabe der Personaldaten des Verurteilten mitzuteilen.
 (2) Das Gericht hat nach Anhörung des öffentlichen Anklägers den Verurteilten nach Möglichkeit von der Strafnachsicht in Kenntnis zu setzen, sofern § 2 anzuwenden ist. Andernfalls hat das Gericht das Strafregisteramt davon zu verständigen, daß die Voraussetzungen nach § 2 nicht vorliegen, und die Berichtigung des Strafregisters zu veranlassen.
 
 ## § 7
