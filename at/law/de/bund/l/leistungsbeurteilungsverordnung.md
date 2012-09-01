@@ -263,6 +263,14 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (6) Mit „Nicht genügend“ sind Leistungen zu beurteilen, mit denen der Schüler nicht einmal alle Erfordernisse für die Beurteilung mit „Genügend“ (Abs. 5) erfüllt.
 (7) In der Volksschule, der Sonderschule und an der Neuen Mittelschule kann das Klassenforum oder das Schulforum beschließen, dass der Beurteilung der Leistungen durch Noten eine schriftliche Erläuterung hinzuzufügen ist.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40140162","since":"2012-09-01"} -->
+
+**Besondere Bestimmungen über die Leistungsfeststellung und -beurteilung in der Neuen Mittelschule**
+§ 14a. (1) In der 7. und 8. Schulstufe der Neuen Mittelschule haben Leistungsfeststellungen und beurteilungen in den differenzierten Pflichtgegenständen nach den Anforderungen des Lehrplans nach grundlegenden und vertieften Gesichtspunkten zu erfolgen. Leistungsfeststellungen haben die Beurteilung nach den Anforderungen der grundlegenden oder der vertieften Allgemeinbildung auszuweisen.
+(2) Wenn die Erfüllung der Anforderungen im Bereich der grundlegenden Allgemeinbildung mindestens mit „Gut“ zu beurteilen wäre, so hat eine Beurteilung nach den Anforderungen der vertieften Allgemeinbildung zu erfolgen, wobei je nach Erfüllung der Anforderungen die Beurteilungsstufen „Sehr gut“ bis „Genügend“ erreicht werden können.
+(3) Werden die Anforderungen gemäß Abs. 2 nicht erfüllt, so hat lediglich eine Beurteilung nach den Anforderungen der grundlegenden Allgemeinbildung zu erfolgen.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12126774","since":"1998-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
