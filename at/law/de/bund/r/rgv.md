@@ -533,21 +533,16 @@ zwischen seinem ausländischen Dienst- und Wohnort und Österreich. Bei geteilte
 § 38. Die anweisende Dienststelle hat die Reiserechnung zu überprüfen und die Auszahlung des dem Rechnungsleger gebührenden Betrages zu veranlassen. Wird von den Angaben des Beamten abgewichen, ist ihm dies mitzuteilen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40125144","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40138997","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-**Organe des Wachkörpers Bundespolizei sowie rechtskundige Organe bei den Bundespolizeidirektionen**
+**Organe des Wachkörpers Bundespolizei sowie rechtskundige Organe bei den Landespolizeidirektionen**
 § 39. (1) Angehörigen des Wachkörpers Bundespolizei der Bezirks- und Stadtpolizeikommanden, Polizeiinspektionen und deren Außenstellen, Fachinspektionen und Außenstellen der Verkehrsabteilungen gebührt für die mit dem Exekutivdienst zusammenhängenden
 - 1. Dienstzuteilungen bis zu 24 Stunden und Dienstreisen, jeweils im politischen Bezirk, wenn jedoch ein über den politischen Bezirk hinausgehender Überwachungsrayon festgesetzt ist, im Überwachungsrayon oder
 - 2. Dienstverrichtungen im Dienstort
 an Stelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
-(1a) Abs. 1 ist auf die Angehörigen des Wachkörpers Bundespolizei
-- 1. der Landespolizeikommanden,
-- 2. der Landesämter für Verfassungsschutz und Terrorismusbekämpfung,
-- 3. im Büro für besondere Ermittlungen und
-- 4. im Referat Kraftfahrwesen, Waffen, Ausrüstung des Büros für Budget, Logistik und Infrastruktur
-die innerhalb ihres Dienstortes überwiegend im mit dem Exekutivdienst im Zusammenhang stehenden Außendienst verwendet werden, anzuwenden.
+(1a) Abs. 1 ist auf die Angehörigen des Wachkörpers Bundespolizei der Landespolizeidirektionen, die innerhalb ihres Dienstortes überwiegend im mit dem Exekutivdienst im Zusammenhang stehenden Außendienst verwendet werden, anzuwenden.
 (2) Die Pauschalvergütung nach Abs. 1 und Abs. 1a beträgt
-| 1. für die Landes-, Bezirks- und Stadtpolizeikommandantinnen und -kommandanten und deren Referatsleiter, Beamten der Außenstellen der Verkehrsabteilungen und Beamte der Grenzdienststellen, die eine die Bundesgrenze überschreitende Grenzkontrolle in Zügen durchführen …………………………………………...… | 91,6 Euro, |
+| 1. für die Bezirkspolizeikommandantinnen und kommandanten und deren Referatsleiter, Beamten der Außenstellen der Verkehrsabteilungen und Beamte der Grenzdienststellen, die eine die Bundesgrenze überschreitende Grenzkontrolle in Zügen durchführen …………………………………………...… | 91,6 Euro, |
 | 2. für alle übrigen Beamten ………………………………………………………..…. | 45,8 Euro. |
 (3) Die Pauschalvergütung nach Abs. 1 und Abs. 1a entfällt für Zeiten, für die ein Exekutivbeamter Gebühren nach den §§ 22 und 34 erhält. Werden die Gebühren nach den §§ 22 und 34 nur für einen Teil des Monates bezogen, gebührt für den restlichen Teil des Monates je Tag der verhältnismäßige Teil der Pauschalvergütung. Im Übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung § 15 Abs. 5 und § 15a Abs. 2 des Gehaltsgesetzes 1956 anzuwenden.
 
@@ -562,16 +557,16 @@ die innerhalb ihres Dienstortes überwiegend im mit dem Exekutivdienst im Zusamm
 § 41. Abweichend von §§ 7 und 8 haben Beamtinnen und Beamte des Wachkörpers Bundespolizei, die bei einer Einlieferung oder Vorführung die Eisenbahn oder ein Schiff zu benützen haben, dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach der Einlieferung oder Vorführung hat nach §§ 7 und 8 zu erfolgen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40134064","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 42","id":"NOR40138998","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
-§ 42. Bei Teilnahme an einem Grundausbildungslehrgang der Verwendungsgruppe E 2c für den Exekutivdienst an einem Bildungszentrum oder bei einem Landespolizeikommando gebührt einem ohne Haushaltsmitglieder lebenden Beamten nur die Reisekostenvergütung und die Reisezulage für die Reise vom Wohnort in den Schulort und für die Reise nach Abschluss des Grundausbildungslehrganges vom Schulort in einen neuen Dienstort.
+§ 42. Bei Teilnahme an einem Grundausbildungslehrgang der Verwendungsgruppe E 2c für den Exekutivdienst an einem Bildungszentrum oder bei einer Landespolizeidirektion gebührt einem ohne Haushaltsmitglieder lebenden Beamten nur die Reisekostenvergütung und die Reisezulage für die Reise vom Wohnort in den Schulort und für die Reise nach Abschluss des Grundausbildungslehrganges vom Schulort in einen neuen Dienstort.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40115771","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 43","id":"NOR40138999","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 43. Dienstverrichtungen im Dienstort begründen
 - 1. bei Beamtinnen und Beamten des Wachkörpers Bundespolizei, ausgenommen jene Beamtinnen und Beamten, die eine monatliche Pauschalvergütung gemäß § 39 erhalten, sowie
-- 2. bei den rechtskundigen Beamten der Bundespolizeibehörden, die gemeinsam mit Beamten gemäß Z 1 eingesetzt werden,
+- 2. bei den rechtskundigen Beamten der Landespolizeidirektionen, die gemeinsam mit Beamten gemäß Z 1 eingesetzt werden,
 keinen Anspruch auf Reisezulage.
 
 ## § 44a
