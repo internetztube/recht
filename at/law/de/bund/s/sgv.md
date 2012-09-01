@@ -31,10 +31,10 @@ language_status: "official"
 § 3. Der Berechnung der Überwachungsgebühr ist nur die Dauer der Überwachung selbst, nicht aber der Zeitaufwand für den Hin- und Rückweg zum Ort des Vorhabens zugrunde zu legen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40024983","since":"2002-01-01","amended_by":"BGBl. II Nr. 399/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40142172","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
-§ 4. (1) Der Ersatz jener Aufwendungen des Bundes, die durch eine technische Alarmanlage zur Sicherung von Eigentum oder Vermögen verursacht wurden, ohne daß eine Gefahr bestanden hat, beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizei- oder Gendarmeriedienststelle ausgestattet sind, sowie bei Telefonwählgeräten 181,68 €, bei sonstigen Anlagen 72,67 €.
-(2) Der Aufwandsersatz beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizei- oder Gendarmeriedienststelle ausgestattet sind, sowie bei Telefonwählgeräten 109,01 €, sofern die Alarmanlage der nächsten Polizei- oder Gendarmeriedienststelle gemeldet wurde und, sofern die Behörde eine automationsunterstützte Verarbeitung personenbezogener Daten für Verständigungen im Alarmfall beabsichtigt, der zu Verständigende und derjenige, dessen Eigentum oder Vermögen geschützt wird, einer solchen Verarbeitung zustimmen.
+§ 4. (1) Der Ersatz jener Aufwendungen des Bundes, die durch eine technische Alarmanlage zur Sicherung von Eigentum oder Vermögen verursacht wurden, ohne daß eine Gefahr bestanden hat, beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 181,68 €, bei sonstigen Anlagen 72,67 €.
+(2) Der Aufwandsersatz beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 109,01 €, sofern die Alarmanlage der nächsten Polizeidienststelle gemeldet wurde und, sofern die Behörde eine automationsunterstützte Verarbeitung personenbezogener Daten für Verständigungen im Alarmfall beabsichtigt, der zu Verständigende und derjenige, dessen Eigentum oder Vermögen geschützt wird, einer solchen Verarbeitung zustimmen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40024984","since":"2002-01-01","amended_by":"BGBl. II Nr. 399/2001"} -->

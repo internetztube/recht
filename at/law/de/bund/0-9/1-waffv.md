@@ -13,13 +13,13 @@ language_status: "official"
 # 1. Waffengesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12066100","since":"1997-06-21"} -->
+<!-- {"label":"§ 1","id":"NOR40142185","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
 **Begutachtungsstellen**
 § 1. (1) Gutachten darüber, ob ein Mensch dazu neigt, insbesondere unter psychischer Belastung mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden, werden vom Kuratorium für Verkehrssicherheit erstellt. Voraussetzung hiefür ist, daß es sich dem Bundesminister für Inneres gegenüber zur Einhaltung der Bestimmungen der §§ 3 und 4 verpflichtet.
 (2) Der Bundesminister für Inneres führt ein Register jener Einrichtungen, die darüber hinaus geeignet sind, Gutachten gemäß Abs. 1 zu erstellen. Als Einrichtung gilt auch die vertraglich gesicherte Kooperation mehrerer Sachverständiger.
 (3) Eine Liste der vom Kuratorium für Verkehrssicherheit herangezogenen Begutachtungsstellen sowie der im Register geführten Begutachtungsstellen ist bei den Waffenbehörden I. Instanz zur Einsicht bereitzuhalten.
-(4) Neueintragungen und sonstige Änderungen der Liste sind der Sicherheitsdirektion des Landes mitzuteilen, in der die Einrichtung ihren Sitz hat. Die Sicherheitsdirektion hat sie den ihr nachgeordneten Waffenbehörden I. Instanz bekanntzugeben; diese haben die bei ihnen aufliegenden Listen entsprechend zu korrigieren.
+(4) Neueintragungen und sonstige Änderungen der Liste sind der Landespolizeidirektion des Landes mitzuteilen, in der die Einrichtung ihren Sitz hat. Die Landespolizeidirektion hat sie den ihr nachgeordneten Waffenbehörden I. Instanz bekanntzugeben; diese haben die bei ihnen aufliegenden Listen entsprechend zu korrigieren.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12066101","since":"1997-06-21"} -->
@@ -75,9 +75,9 @@ language_status: "official"
 (2) Auf Fremde mit einem Mittelpunkt der Lebensbeziehungen im Bundesgebiet, die nachweisen, daß ihnen im Rahmen eines Dienstverhältnisses zu einem anderen Staat eine genehmigungspflichtige Schußwaffe als Dienstwaffe zugeteilt worden ist, haben - sofern Gegenseitigkeit besteht - ein Gutachten gemäß § 8 Abs. 7 WaffG nur beizubringen, wenn Anhaltspunkte dafür vorliegen, der Betroffene könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht mehr verläßlich sein, insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40045205","since":"2003-10-01","amended_by":"BGBl. II Nr. 459/2003"} -->
+<!-- {"label":"§ 8a","id":"NOR40142186","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
 
-Ausnahmebestimmungen für Organe ausländischer Sicherheitsbehörden
+**Ausnahmebestimmungen für Organe ausländischer Sicherheitsbehörden**
 § 8a. (1) Die Einfuhr, der Besitz und das Führen von Schusswaffen, die nicht Kriegsmaterial sind, ist Organen ausländischer Sicherheitsbehörden (§ 2 Abs. 3 PolKG, BGBl. I Nr. 104/1997), unbeschadet der Bestimmungen des § 47 Abs. 1 Z 2 lit. c WaffG im Falle
 - 1. der Teilnahme an Übungen und Ausbildungsmaßnahmen;
 - 2. der Teilnahme an wissenschaftlichen oder sportlichen Veranstaltungen;
@@ -95,7 +95,7 @@ Ausnahmebestimmungen für Organe ausländischer Sicherheitsbehörden
 - 14. der Teilnahme an sonstigen Friedensoperationen im Rahmen einer internationalen Organisation entsprechend den Grundsätzen der Satzung der Vereinten Nationen, wie etwa an Maßnahmen zur Abwendung einer humanitären Katastrophe oder zur Unterbindung schwerer und systematischer Menschenrechtsverletzungen oder
 - 15. der Zusammenarbeit zwischen inländischen und ausländischen Organen der Sicherheitsbehörden
 gestattet, wenn der Waffenbehörde durch die ausländische Sicherheitsbehörde glaubhaft gemacht wird, dass deren Organe diese Schusswaffen im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes benötigen. Die Berechtigung zum Führen der Schusswaffen erstreckt sich nur auf den für die Dienstverrichtung unbedingt nötigen Zeitraum. § 8 Abs. 1 bleibt unberührt.
-(2) Die Glaubhaftmachung hat bei der Bezirksverwaltungsbehörde, in Orten, für die eine Bundespolizeidirektion besteht, bei dieser zu erfolgen. Die örtliche Zuständigkeit richtet sich nach dem Einsatz- oder Veranstaltungsort, in Ermangelung eines solchen, sowie in den übrigen Fällen, nach dem im Amtssprengel der Waffenbehörde gelegenen Ort der Grenzübertrittsstelle.
+(2) Die Glaubhaftmachung hat bei der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, bei der Landespolizeidirektion zu erfolgen. Die örtliche Zuständigkeit richtet sich nach dem Einsatz- oder Veranstaltungsort, in Ermangelung eines solchen, sowie in den übrigen Fällen, nach dem im Amtssprengel der Waffenbehörde gelegenen Ort der Grenzübertrittsstelle.
 (3) Der ausländischen Sicherheitsbehörde ist von der nach Abs. 2 zuständigen Waffenbehörde die Glaubhaftmachung der Voraussetzungen nach Abs. 1 Z 1 bis 15 zu bestätigen. Die Organe der ausländischen Sicherheitsbehörde haben diese Bestätigung bei Einfuhr, Besitz und Führen der Schusswaffen bei sich zu führen und den Organen des öffentlichen Sicherheitsdienstes auf Verlangen auszuhändigen.
 
 ## § 9
