@@ -162,10 +162,10 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
 § 14. Soweit dies völkerrechtlich vorgesehen ist, dürfen nach Maßgabe der folgenden Bestimmungen Organe des öffentlichen Sicherheitsdienstes auf fremdem Hoheitsgebiet und Organe ausländischer Sicherheitsbehörden im Bundesgebiet einschreiten, wenn dies der Erfüllung von Aufgaben nach § 1 Abs. 1 dient. Der Regelungsbereich des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, bleibt unberührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40060608","since":"2005-07-01","amended_by":"BGBl. I Nr. 151/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40139259","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Einschreiten auf fremdem Hoheitsgebiet**
-§ 15. (1) Das Handeln von Organen des öffentlichen Sicherheitsdienstes im Ausland ist der Sicherheitsbehörde zuzurechnen, der sie beigegeben, zugeteilt oder unterstellt sind. Das Handeln von Zollorganen ist der Sicherheitsdirektion jenes Landes zuzurechnen, von dem aus die Zollorgane die Grenze überschritten haben.
+§ 15. (1) Das Handeln von Organen des öffentlichen Sicherheitsdienstes im Ausland ist der Sicherheitsbehörde zuzurechnen, der sie beigegeben, zugeteilt oder unterstellt sind. Das Handeln von Zollorganen ist der Landespolizeidirektion jenes Landes zuzurechnen, von dem aus die Zollorgane die Grenze überschritten haben.
 (2) Eingriffe in Rechte Betroffener dürfen von Organen des öffentlichen Sicherheitsdienstes im Ausland nur gesetzt werden, wenn sie sowohl nach österreichischem Recht als auch nach dem Recht des Staates, in dem die Organe des öffentlichen Sicherheitsdienstes einschreiten, zulässig sind.
 (3) Die Organe des öffentlichen Sicherheitsdienstes dürfen im Ausland keine Handlungen setzen, die Anordnungen einer zuständigen ausländischen Behörde widersprechen.
 (4) Die Organe des öffentlichen Sicherheitsdienstes haben auch beim Einschreiten im Ausland jene Vorschriften zu beachten, die zur Organisation und Führung der Bundespolizei erlassen sind.
@@ -179,12 +179,12 @@ hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterb
 (3) Im Falle des Einschreitens der Organe ausländischer Sicherheitsbehörden nach Abs. 1 sind auf das Führen, den Besitz, die Einfuhr und die Ausfuhr ihrer Dienstwaffen die Bestimmungen des Waffengesetzes und des Kriegsmaterialgesetzes nicht anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12066135","since":"1997-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR40139260","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 **Besonderer Rechtsschutz**
 § 17. (1) Auf Beschwerden von Menschen, die behaupten, durch das Einschreiten der Organe des öffentlichen Sicherheitsdienstes im Ausland in ihren Rechten verletzt worden zu sein, finden die §§ 88, 90 und 91 SPG mit der Maßgabe Anwendung, daß örtlich zuständig der unabhängige Verwaltungssenat jenes Landes ist, von dem aus die Organe des öffentlichen Sicherheitsdienstes die Grenze überschritten haben.
 (2) Die unabhängigen Verwaltungssenate erkennen außerdem über Beschwerden von Menschen, die behaupten, durch die Tätigkeit von Organen ausländischer Sicherheitsbehörden im Bundesgebiet in ihren Rechten verletzt zu sein, sofern nicht nach völkerrechtlichen Vereinbarungen ein anderes Beschwerderecht besteht. Die §§ 88, 90 und 91 SPG gelten.
-(3) Ist das Einschreiten der Organe der ausländischen Sicherheitsbehörden, gegen das sich die Beschwerde richtet, sonst keiner Behörde zurechenbar, so findet im Umfang der Beschwerde eine Zurechnung zur Sicherheitsdirektion jenes Landes statt, in dem eingeschritten worden ist. Gleiches gilt für die Geltendmachung von Schadenersatzansprüchen gegenüber dem Bund.
+(3) Ist das Einschreiten der Organe der ausländischen Sicherheitsbehörden, gegen das sich die Beschwerde richtet, sonst keiner Behörde zurechenbar, so findet im Umfang der Beschwerde eine Zurechnung zur Landespolizeidirektion jenes Landes statt, in dem eingeschritten worden ist. Gleiches gilt für die Geltendmachung von Schadenersatzansprüchen gegenüber dem Bund.
 (4) Der Beschwerdeführer kann sich in einer Beschwerde nach den Abs. 1 oder 2 nicht auf ausländisches Recht berufen.
 
 ## § 18
