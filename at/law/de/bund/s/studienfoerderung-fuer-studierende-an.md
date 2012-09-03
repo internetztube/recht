@@ -54,7 +54,7 @@ language_status: "official"
 § 5. Z 7 der Anlage in der Fassung der Z 9 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2011/12 außer Kraft. Z 8 der Anlage in der Fassung der Z 11 der Verordnung BGBl. II Nr. 9/2011 tritt mit Ablauf des Schuljahres 2012/13 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40132748","since":"2011-11-04","amended_by":"BGBl. II Nr. 349/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40132749","since":"2012-09-03","amended_by":"BGBl. II Nr. 349/2011"} -->
 
 **Anlage**
 **Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:**
@@ -237,7 +237,6 @@ language_status: "official"
 | Modern Dance | 8 |
 | Operette | 8 |
 | Oper | 8 |
-| Schauspiel | 8 |
 | Sprechen | 6 |
 | Jazz-Klavier | 8 |
 | Jazz-Gitarre | 8 |
