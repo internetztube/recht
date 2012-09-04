@@ -204,3 +204,9 @@ und örtlich für ganz Wien zuständig.
 § 12. (1) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 319/2011 tritt hinsichtlich des neuen Inhaltes der lit. f und g sowie hinsichtlich der neuen Bezeichnung ab der lit. h mit 11. Oktober 2011 in Kraft.
 (2) § 3 Z 6 lit. j und k in der Fassung der Verordnung BGBl. II Nr. 396/2011 tritt mit 1. Jänner 2012 in Kraft.
 (3) § 3 Z 3 in der Fassung der Verordnung BGBl. II Nr. 319/2011 tritt mit 1. Juni 2012 in Kraft.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40142277","since":"2012-09-04","amended_by":"BGBl. II Nr. 291/2012"} -->
+
+§ 13. (1) § 4 Abs. 2 Z 4, 7 und 7a in der Fassung der Verordnung BGBl. II Nr. 291/2012 tritt mit 29. Oktober 2012 in Kraft.
+(2) § 4 Abs. 2 Z 1, 3 und 5a in der Fassung der Verordnung BGBl. II Nr. 291/2012 tritt mit 26. November 2012 in Kraft.
