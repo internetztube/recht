@@ -122,6 +122,46 @@ Angaben über gestickte Teile, deren Anteil weniger als 10% der Oberfläche des 
 **Übergangsbestimmungen**
 § 7. Textilprodukte, die bis zum Ablauf des 30. September 2010 gemäß den Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 44/2008 gekennzeichnet und in Verkehr gebracht worden sind, dürfen bis zum Abbau der Bestände verkauft oder abgegeben werden.
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40142282","since":"2012-09-06","amended_by":"BGBl. II Nr. 296/2012"} -->
+
+**Artikel 1**
+**Kennzeichnung gem. Verordnung (EU) Nr. 1007/2011**
+(1) Textilerzeugnisse samt Textilfasern gem. der Verordnung (EU) Nr. 1007/2011 über die Bezeichnungen von Textilfasern und die damit zusammenhängende Etikettierung und Kennzeichnung der Faserzusammensetzung von Textilerzeugnissen und zur Aufhebung der Richtlinie 73/44/EWG des Rates und der Richtlinien 96/73/EG und 2008/121/EG des Europäischen Parlaments und des Rates, ABL Nr. L 272 vom 18.10.2011 S. 1, dürfen im Inland nur auf dem Markt bereitgestellt oder in Verkehr gebracht werden, wenn deren Kennzeichnung den Bestimmungen der Verordnung (EU) Nr. 1007/2011 entspricht.
+(2) Mit dieser Bestimmung wird die sich aus Art. 18 der Verordnung (EU) Nr. 1007/2011 ergebende unionsrechtliche Verpflichtung zur Sicherstellung der für dessen Durchsetzung erforderlichen Maßnahmen erfüllt.
+
+## Art. 2 § 1
+<!-- {"label":"Art. 2 § 1","id":"NOR40142279","since":"2012-09-06","amended_by":"BGBl. II Nr. 296/2012"} -->
+
+**Artikel 2**
+**Kennzeichnungspflicht**
+§ 1. (1) Textilerzeugnisse sind, sofern sie im Inland gewerbsmäßig feilgehalten oder sonst in Verkehr gesetzt werden, nach den Bestimmungen dieser Verordnung zu kennzeichnen. Die Kennzeichnungspflicht erstreckt sich weiters auf Muster, Proben, einen Hinweis auf mögliche Bestellungen enthaltende Abbildungen oder Beschreibungen von Textilerzeugnissen sowie Kataloge und Prospekte mit derartigen Abbildungen oder Beschreibungen, sofern sie gewerbsmäßig Letztverbrauchern gezeigt oder überlassen werden.
+(2) Bei Textilerzeugnissen, die zum Zweck ihrer gewerbsmäßigen Bearbeitung, Verarbeitung oder Weiterveräußerung in Verkehr gesetzt werden, sowie bei Textilerzeugnissen, die auf Grund von Ausschreibungen einer Gebietskörperschaft oder einer sonstigen juristischen Person des öffentlichen Rechts geliefert werden, dürfen Art und Gewichtsanteil der verwendeten textilen Rohstoffe im Lieferschein, in der Rechnung, oder in anderen Handelsdokumenten angegeben werden. Die Verwendung von Abkürzungen ist nicht zulässig. Verschlüsselungen dürfen verwendet werden, wenn ihre Bedeutung in demselben Dokument erläutert wird.
+(3) Diese Verordnung ist nicht anzuwenden
+- 1. auf Textilerzeugnisse, die anläßlich einer Bearbeitung durch Heimarbeiter oder durch sonstige im Lohnauftrag arbeitende Gewerbebetreibende diesen Personen oder von ihnen ihren Auftraggebern übergeben werden,
+- 2. auf Textilerzeugnisse, die als Einzelanfertigungen an Letztverbraucher abgegeben werden, und
+- 3. auf Textilerzeugnisse und zu deren Herstellung bestimmte Vorerzeugnisse, die
+  - a) ausgeführt oder sonst aus dem Geltungsbereich dieser Verordnung verbracht werden,
+  - b) zum Zweck der Durchfuhr in den Geltungsbereich dieser Verordnung gebracht werden,
+  - c) zur Lagerung in Freihäfen, Zollgutlagern oder Zollaufschublagern eingeführt werden,
+  - d) zur Veredelung unter zollamtlicher Überwachung und Wiederausfuhr eingeführt oder sonst in den Geltungsbereich dieser Verordnung verbracht werden.
+(4) Die in der Anlage 1 angeführten Textilerzeugnisse und die für ihre Herstellung bestimmten Vorerzeugnisse unterliegen nicht der Kennzeichnungspflicht nach dieser Verordnung. Werden solche Waren jedoch mit einer Angabe über die Art der verwendeten textilen Rohstoffe gewerbsmäßig feilgehalten oder sonst in Verkehr gesetzt, so hat die Kennzeichnung nach den Bestimmungen dieser Verordnung zu erfolgen.
+(5) Textilerzeugnisse im Sinne dieser Verordnung sind
+- 1. einen Gewichtsanteil von mindestens 80% an textilen Rohstoffen aufweisende
+  - a) Waren,
+  - b) Bezugsstoffe auf Möbeln, Möbelteilen und Schirmen,
+  - c) Teile von Matratzen, Campingartikeln und mehrschichtigen Fußbodenbelägen,
+  - d) der Wärmehaltung dienende Futterstoffe von Schuhen und Handschuhen und
+- 2. Warenbestandteile aus textilen Rohstoffen, sofern ihre Zusammensetzung angegeben ist.
+(6) Textile Rohstoffe sind Fasern einschließlich Haare, die sich verspinnen oder zu textilen Flächengebilden verarbeiten lassen, sowie flexible Bänder und Schläuche mit einer Normalbreite von höchstens 5 mm, die aus den in der Anlage 2 Z 16 bis 38 genannten Fasern hergestellt werden; die Normalbreite ist die Breite des Bandes oder des Schlauches in gefalteter, abgeflachter, gepreßter oder gedrehter Form oder, bei nicht einheitlicher Breite, die Durchschnittsbreite.
+(7) Das Nettotextilgewicht ist das Gesamtgewicht der in einem Textilerzeugnis, im Falle des § 3 Z 12 in den einzelnen Teilen, enthaltenen textilen Rohstoffe, vermindert um das darin enthaltene Gewicht von
+- 1. ausschließlich der Verzierung dienenden oder wegen ihrer antistatischen Wirkung zugesetzten sichtbaren und mechanisch trennbaren Fasern, sofern deren Anteil 7 %, bei antistatischen Fasern (zB Metallfasern) 2%, des Gesamtgewichtes der textilen Rohstoffe nicht übersteigt; bei den im § 3 Z 6 angeführten Erzeugnissen ist der Anteil nicht auf das Gesamtgewicht der textilen Rohstoffe, sondern jeweils getrennt auf das Gewicht der Kett- und Schußfäden zu beziehen;
+- 2. Versteifungen, Verstärkungen, Einlage- und Füllstoffen, Verbindungsfäden, Nähmitteln, Webkanten, Etiketten, Markendarstellungen, Bordüren sowie Verzierungen, die nicht Bestandteile des Erzeugnisses sind; ferner von Bezügen und ähnlichen Teilen von Knöpfen, Schnallen und Schmuckbesatz und sonstigem Zubehör, eingearbeiteten Gummifäden und Bändern sowie Futterstoffen, außer Hauptfutter (zB Rumpffutter);
+- 3. Bindeketten und -schüssen für Decken sowie Doppelgewebe, Binde- und Füllketten und Binde- und Füllschüssen für textile Fußbodenbeläge und Möbelbezugsstoffe;
+- 4. Grundschichten von Samten und Plüschen sowie mehrschichtigen Fußbodenbelägen, sofern sie nicht den gleichen textilen Rohstoffgehalt wie die Nutzschicht haben;
+- 5. Fettstoffen, Bindemitteln, Beschwerungen und sonstigen Mitteln technischer Ausrüstung sowie Färbe- und Druckhilfsmitteln.
+(8) Das Nettotextilgewicht ist unter Anwendung der in der Anlage 3 vorgesehenen Feuchtigkeitszuschläge auf die Trockenmasse der Fasern zu berechnen. Das gleiche gilt für die Berechnung des Gewichtsanteiles gemäß Abs. 5 und des Gesamtgewichtes gemäß § 3 Z 12.
+
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR40142327","since":"2012-09-06"} -->
 
@@ -181,6 +221,29 @@ Angaben über gestickte Teile, deren Anteil weniger als 10% der Oberfläche des 
 **Methoden zur quantitativen Analyse von binären und ternären Textilfasergemischen**
 § 5. (1) Zur Bestimmung der Zusammensetzung von auf den Markt gebrachten Textilerzeugnissen aus binären Fasergemischen, für die diese Verordnung anzuwenden ist, sind die in den Anlagen 5 und 6 festgelegten Methoden über die Vorbereitung der Vorproben und der Analysenproben sowie zur quantitativen Analyse für bestimmte binäre Textilfasergemische anzuwenden. Ist in diesen Anlagen für ein bestimmtes binäres Gemisch keine Analysenmethode enthalten, so ist die Zusammensetzung dieses Gemisches mit Hilfe einer zur Verfügung stehenden geeigneten Methode zu bestimmen und in dem Analysebericht das erzielte Ergebnis und die bei der Methode gegebene Genauigkeit, soweit sie bekannt ist, anzugeben.
 (2) Zur Bestimmung der Zusammensetzung von auf den Markt gebrachten Textilerzeugnissen aus ternären Fasergemischen, für die diese Verordnung anzuwenden ist, sind die in den Anlagen 5 und 7 bis 9 (Anm.: Anlage 9 nicht darstellbar) festgelegten Methoden über die Vorbereitung der Vorproben und der Analysenproben sowie zur quantitativen Analyse von ternären Textilfasergemischen anzuwenden.
+
+## Art. 2 § 6
+<!-- {"label":"Art. 2 § 6","id":"NOR40142280","since":"2012-09-06","amended_by":"BGBl. II Nr. 296/2012"} -->
+
+**Bezugnahme auf das Gemeinschaftsrecht**
+§ 6. Durch diese Verordnung werden die in den folgenden Richtlinien verankerten Kennzeichnungspflichten in österreichisches Recht umgesetzt:
+- 1. Richtlinie 2004/34/EG zur Anpassung der Anhänge I und II der Richtlinie 96/74/EG zur Bezeichnung von Textilerzeugnissen an den technischen Fortschritt, ABl. Nr. L 89 vom 26.03.2004 S. 35
+- 2. Richtlinie 2006/2/EG zur Anpassung des Anhangs II der Richtlinie 96/73/EG über bestimmte Methoden der quantitativen Analyse von binären Textilfasergemischen an den technischen Fortschritt, ABl. Nr. L 5 vom 10.01.2006 S. 10
+- 3. Richtlinie 2006/3/EG zur Anpassung der Anhänge I und II der Richtlinie 96/74/EG zur Bezeichnung von Textilerzeugnissen an den technischen Fortschritt, ABl. Nr. L 5 vom 10.01.2006 S. 14
+- 4. Richtlinie 2007/3/EG zur Anpassung der Anhänge I und II der Richtlinie 96/74/EG zur Bezeichnung von Textilerzeugnissen an den technischen Fortschritt, ABl. Nr. L 28 vom 03.02.2007 S. 12
+- 5. Richtlinie 2007/4/EG zur Anpassung des Anhangs II der Richtlinie 96/73/EG über bestimmte Methoden der quantitativen Analyse von binären Textilfasergemischen an den technischen Fortschritt, ABl. Nr. L 28 vom 03.02.2007, S. 14
+- 6. Richtlinie 2009/121/EG zur Änderung der Anhänge I und V der Richtlinie 2008/121/EG zur Bezeichnung von Textilerzeugnissen zwecks ihrer Anpassung an den technischen Fortschritt, ABl. Nr. L 242 vom 15.09.2009, S. 13
+- 7. Richtlinie 2009/122/EG zur Anpassung des Anhangs II der Richtlinie 96/73/EG über bestimmte Methoden der quantitativen Analyse von binären Textilfasergemischen an den technischen Fortschritt, ABl. Nr. L 242 vom 15.09.2009, S. 14
+- 8. Richtlinie 2011/73/EU zur Änderung der Anhänge I und V der Richtlinie 2008/121/EG zur Bezeichnung von Textilerzeugnissen zwecks ihrer Anpassung an den technischen Fortschritt, ABl. Nr. L 198 vom 30.07.2011 S. 30
+- 9. Richtlinie 2011/74/EU zur Anpassung von Anhang II der Richtlinie 96/73/EG über bestimmte Methoden der quantitativen Analyse von binären Textilfasergemischen an den technischen Fortschritt, ABl. Nr. L 198 vom 30.07.2011 S. 32.
+
+## Art. 2 § 7
+<!-- {"label":"Art. 2 § 7","id":"NOR40142281","since":"2012-09-06","amended_by":"BGBl. II Nr. 296/2012"} -->
+
+**Übergangsbestimmungen**
+§ 7. (1) Textilprodukte, die bis zum Ablauf des 30. September 2010 gemäß den Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 44/2008 gekennzeichnet und in Verkehr gebracht worden sind, dürfen bis zum Abbau der Bestände verkauft oder abgegeben werden.
+(2) Textilprodukte, die der Umsetzung der Richtlinie 2008/121/EG zur Bezeichnung von Textilerzeugnissen, ABl. Nr. L 19 vom 23.01.2009 S. 29, zuletzt geändert durch die Richtlinie 2011/73/EU, ABl. Nr. L 198 vom 30.07.2011 S. 30, in nationales Recht entsprechen und bis zum Inkrafttreten der Verordnung (EU) Nr. 1007/2011 in Verkehr gebracht worden sind, dürfen bis zum Ablauf des 9. Novembers 2014 weiterhin auf dem Markt bereitgestellt werden.
+(3) Art. 2 tritt mit Ablauf des 9. Novembers 2014 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12036515","since":"1994-01-01"} -->
@@ -337,7 +400,9 @@ für Fasern, die durch die Interaktion von zwei oder mehreren chemisch verschied
 - 40. „Elastolefin“
 für Fasern aus mindestens 95 Gewichtsprozent Makromolekülen, zum Teil quervernetzt, zusammengesetzt aus Ethylen und wenigstens einem anderen Olefin, und die, unter Einwirkung einer Zugkraft um die anderthalbfache ursprüngliche Länge gedehnt, nach Entlastung sofort wieder nahezu in ihre Ausgangslage zurückkehren
 - 41. „Melamin“
-für Fasern, die zu mindestens 85 Gewichtsprozent aus vernetzten Makromolekülen aus Melaminderivaten bestehen.
+für Fasern, die zu mindestens 85 Gewichtsprozent aus vernetzten Makromolekülen aus Melaminderivaten bestehen
+- 42. „Polypropylen/Polyamid-Bikomponentenfaser”
+für Bikomponentenfasern, die zu 10 bis 25 Masseprozent aus in eine Polypropylenmatrix eingebetteten Polyamidfibrillen bestehen.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40142284","since":"2012-09-06","amended_by":"BGBl. II Nr. 296/2012"} -->
@@ -347,69 +412,70 @@ für Fasern, die zu mindestens 85 Gewichtsprozent aus vernetzten Makromolekülen
 **Feuchtigkeitszuschläge**
 | Nummer der Faser in Anlage 2 | Faserart |
 | 1 – 2 | Wolle und Haare: |
-| gekämmte Fasern .....…..……. | 18,25 |
-| gekrempelte Fasern .……..….. | 17,00 *) |
+| gekämmte Fasern .....…..…….................................... | 18,25 |
+| gekrempelte Fasern .……..…..................................... | 17,00 *) |
 | 3 | Haare: |
-| gekämmte Fasern ………..…... | 18,25 |
-| gekrempelte Fasern ……...…... | 17,00 *) |
+| gekämmte Fasern ………..…..................................... | 18,25 |
+| gekrempelte Fasern ……...…..................................... | 17,00 *) |
 | Schweif- und Mähnenhaare: |
-| gekämmte Fasern …………….. | 16,00 |
+| gekämmte Fasern …………….................................... | 16,00 |
 | gekrempelte Fasern …………... | 15,00 |
-| 4 | Seide ……………………………... | 11,00 |
+| 4 | Seide ……………………………..................................... | 11,00 |
 | 5 | Baumwolle: |
-| übliche Fasern ………………... | 8,50 |
-| merzerisierte Fasern …………. | 10,50 |
-| 6 | Kapok ……………………………. | 10,90 |
-| 7 | Flachs oder Leinen ………………. | 12,00 |
-| 8 | Hanf ……………………………… | 12,00 |
-| 9 | Jute ………………………………. | 17,00 |
-| 10 | Manila …………………………… | 14,00 |
-| 11 | Alfa ……………………………… | 14,00 |
-| 12 | Kokos ……………………………. | 13,00 |
-| 13 | Ginster …………………………… | 14,00 |
-| 14 | Ramie (entfettete Fasern) ………... | 8,50 |
-| 15 | Sisal ……………………………… | 14,00 |
-| 15a | Sunn ……………………………... | 12,00 |
-| 15b | Henequen ………………………... | 14,00 |
-| 15c | Maguey ………………………….. | 14,00 |
-| 16 | Acetat ……………………………. | 9,00 |
-| 17 | Alginat …………………………… | 20,00 |
-| 18 | Cupro …………………………….. | 13,00 |
-| 19 | Modal ……………………………. | 13,00 |
-| 20 | Regenerierte Proteinfaser …….….. | 17,00 |
-| 21 | Triacetat …………………………. | 7,00 |
-| 22 | Viskose ………………………….. | 13,00 |
-| 23 | Polyacryl ………………………… | 2,00 |
-| 24 | Polychlorid ………………………. | 2,00 |
-| 25 | Fluorfaser ………………………... | 0,00 |
-| 26 | Modacryl ………………………… | 2,00 |
+| übliche Fasern ………………..................................... | 8,50 |
+| merzerisierte Fasern ………….................................... | 10,50 |
+| 6 | Kapok …………………………….................................... | 10,90 |
+| 7 | Flachs oder Leinen ……………….................................... | 12,00 |
+| 8 | Hanf ……………………………….................................. | 12,00 |
+| 9 | Jute ……………………………….................................... | 17,00 |
+| 10 | Manila ……………………………................................... | 14,00 |
+| 11 | Alfa ………………………………................................... | 14,00 |
+| 12 | Kokos …………………………….................................... | 13,00 |
+| 13 | Ginster ……………………………................................... | 14,00 |
+| 14 | Ramie (entfettete Fasern) ………...................................... | 8,50 |
+| 15 | Sisal ………………………………................................... | 14,00 |
+| 15a | Sunn ……………………………....................................... | 12,00 |
+| 15b | Henequen ………………………....................................... | 14,00 |
+| 15c | Maguey …………………………...................................... | 14,00 |
+| 16 | Acetat ……………………………..................................... | 9,00 |
+| 17 | Alginat ……………………………................................... | 20,00 |
+| 18 | Cupro ……………………………..................................... | 13,00 |
+| 19 | Modal …………………………….................................... | 13,00 |
+| 20 | Regenerierte Proteinfaser …….…..................................... | 17,00 |
+| 21 | Triacetat ………………………….................................... | 7,00 |
+| 22 | Viskose …………………………..................................... | 13,00 |
+| 23 | Polyacryl …………………………................................... | 2,00 |
+| 24 | Polychlorid ……………………….................................... | 2,00 |
+| 25 | Fluorfaser ………………………...................................... | 0,00 |
+| 26 | Modacryl …………………………................................... | 2,00 |
 | 27 | Polyamid oder Nylon: |
-| Spinnfaser ……………………. | 6,25 |
-| Endlosfaser …………………… | 5,75 |
-| 27a | Aramid ………………………….... | 8,00 |
-| 27b | Polyimid …………………………. | 3,50 |
-| 27c | Lyocell …………………………... | 13,00 |
-| 27d | Polylactid ………………………... | 1,50 |
-| 28 | Polyester …………………………. | 1,50 |
-| 29 | Polyäthylen ……………………… | 1,50 |
-| 30 | Polypropylen …………………….. | 2,00 |
-| 31 | Polyharnstoff …………………….. | 2,00 |
+| Spinnfaser ……………………................................... | 6,25 |
+| Endlosfaser ……………………................................. | 5,75 |
+| 27a | Aramid …………………………...................................... | 8,00 |
+| 27b | Polyimid …………………………................................... | 3,50 |
+| 27c | Lyocell …………………………..................................... | 13,00 |
+| 27d | Polylactid ………………………..................................... | 1,50 |
+| 28 | Polyester ………………………….................................. | 1,50 |
+| 29 | Polyäthylen ……………………….................................. | 1,50 |
+| 30 | Polypropylen …………………….................................... | 2,00 |
+| 31 | Polyharnstoff …………………….................................... | 2,00 |
 | 32 | Polyurethan: |
-| Spinnfaser ……………………. | 3,50 |
-| Endlosfaser …………………… | 3,00 |
-| 33 | Vinylal ………………………….… | 5,00 |
-| 34 | Trivinyl …………………………... | 3,00 |
-| 35 | Elastodien ……………………….... | 1,00 |
-| 36 | Elasthan …………………………... | 1,50 |
+| Spinnfaser ……………………................................... | 3,50 |
+| Endlosfaser ……………………................................. | 3,00 |
+| 33 | Vinylal ………………………….…................................ | 5,00 |
+| 34 | Trivinyl ………………………….................................... | 3,00 |
+| 35 | Elastodien ……………………….................................... | 1,00 |
+| 36 | Elasthan …………………………................................... | 1,50 |
 | 37 | Glasfaser: |
-| mit einem Durchmesser von über 5 mym …………………... | 2.00 |
-| mit einem Durchmesser von 5 mym oder weniger ………...…. | 3,00 |
-| 38 | Metallfaser …………………….…. | 2,00 |
-| Metallisierte Faser …………….….. | 2,00 |
-| Papiergarn ………………….…….. | 13,75 |
-| 39 | Elastomultiester ……………….…. | 1,50 |
-| 40 | Elastolefin ………………….…….. | 1,50 |
-| 41 | Melamin | 7,00 |
+| mit einem Durchmesser von über 5 mym …………. | 2.00 |
+| mit einem Durchmesser von 5 mym oder weniger ... | 3,00 |
+| 38 | Metallfaser …………………….…................................. | 2,00 |
+| Metallisierte Faser …………….…................................. | 2,00 |
+| Papiergarn ………………….…….................................. | 13,75 |
+| 39 | Elastomultiester ……………….…................................. | 1,50 |
+| 40 | Elastolefin ………………….…….................................. | 1,50 |
+| 41 | Melamin .......................................................................... | 7,00 |
+| 42 | Polypropylen/Polyamid-Bikomponentenfaser ............... | 1,00 |
 ________________________
 *) Der Zuschlag von 17,00% wird auch angewendet, wenn es nicht möglich ist festzustellen, ob das Textilerzeugnis, das Wolle und/oder Haare enthält, aus gekämmten oder gekrempelten Fasern besteht.
 
@@ -550,7 +616,7 @@ Diese Korrekturfaktoren gelten nur für normale Fasern, und weitere Korrekturfak
 | I.8. | Berechnung und Ergebnisdarstellung |
 | Das Gewicht des unlöslichen Bestandteils wird als Prozentsatz des Gesamtgewichts der im Gemisch enthaltenen Fasern ausgedrückt. Der Prozentsatz des löslichen Faseranteils ergibt sich aus der Differenz. Die Ergebnisberechnung erfolgt auf der Basis der Trockengewichte der reinen Fasern, wobei einmal Feuchtigkeitszuschläge, zum anderen Berichtigungsfaktoren zur Berücksichtigung der Verluste bei der Vorbehandlung und der Analyse angewendet werden. Diese Berechnungen erfolgen nach der unter Punkt I.8.2 angegebenen Formel. |
 | I.8.1. | Berechnung des prozentualen Gewichtsanteils der trockenen und reinen unlöslichen Bestandteile ohne Berücksichtigung des Gewichtsverlusts der Fasern bei der Vorbehandlung: |
-| /Dokumente/Bundesnormen/NOR40122135/image001.jpg |
+| /Dokumente/Bundesnormen/NOR40142286/image001.png |
 | P1 | ist der Prozentsatz des trockenen, reinen unlöslichen Faseranteils, |
 | m | ist die Trockenmasse der Probe nach der Vorbehandlung, |
 | r | ist die Masse des trockenen Rückstands, |
@@ -558,7 +624,7 @@ Diese Korrekturfaktoren gelten nur für normale Fasern, und weitere Korrekturfak
 | Geeignete Werte für „d” sind im entsprechenden Textteil der einzelnen Methoden anzugeben. |
 | Selbstverständlich gelten die im Normalfall anwendbaren „d”-Werte nicht für chemisch angegriffene Fasern. |
 | I.8.2. | Berechnung des Prozentsatzes der unlöslichen Komponente nach Anwendung der üblichen Feuchtigkeitszuschläge und etwaiger Berichtigungsfaktoren zur Berücksichtigung des Gewichtsverlusts durch die Vorbehandlung |
-| /Dokumente/Bundesnormen/NOR40122135/image002.jpg |
+| /Dokumente/Bundesnormen/NOR40142286/image002.png |
 | P1A % | ist der Prozentsatz des unlöslichen Faseranteils unter Berücksichtigung des konventionellen Feuchtigkeitszuschlags und des Gewichtsverlusts durch die Vorbehandlung. |
 | P1 | ist der Prozentsatz des unlöslichen, trockenen und reinen Faseranteils, errechnet aus der Formel nach I.8.1, |
 | a1 | ist der konventionelle Feuchtigkeitszuschlag für den unlöslichen Anteil (vgl. Anlage 3), |
@@ -598,7 +664,7 @@ Diese Korrekturfaktoren gelten nur für normale Fasern, und weitere Korrekturfak
 | II.9. | Berechnung und Ergebnisdarstellung |
 | Das Gewicht jedes Bestandteils wird als Prozentsatz des Gesamtgewichts der im Gemisch enthaltenen Fasern ausgedrückt. Die Berechnung erfolgt auf der Basis des Trockengewichts der reinen Fasern unter Anwendung von Feuchtigkeitszuschlägen sowie von Berichtigungsfaktoren zur Berücksichtigung der während der Vorbehandlung aufgetretenen Gewichtsverluste. |
 | II.9.1. | Berechnung des Prozentsatzes der reinen Trockengewichte ohne Berücksichtigung des Gewichtsverlusts der Fasern durch die Vorbehandlung. |
-| /Dokumente/Bundesnormen/NOR40122135/image003.jpg |
+| /Dokumente/Bundesnormen/NOR40142286/image003.png |
 | P1 | ist der Prozentsatz des trockenen und reinen ersten Faseranteils, |
 | m1 | ist die reine Trockenmasse des ersten Faseranteils, |
 | m2 | ist die reine Trockenmasse des zweiten Faseranteils. |
@@ -612,25 +678,26 @@ Diese Korrekturfaktoren gelten nur für normale Fasern, und weitere Korrekturfak
 | III.2.1. | Angabe, ob die Analyse nach dem hier beschriebenen Verfahren durchgeführt worden ist. |
 | III.2.2. | Detaillierte Angaben über etwaige Spezial-Vorbehandlungen (siehe Punkt 1.6). |
 | III.2.3. | Angabe der Einzelergebnisse sowie des arithmetischen Mittels auf eine Dezimalstelle genau. |
-**2. EINZELVERFAHREN – ÜBERSICHTSTABELLE**
-| Verfahren | Anwendungsbereich | Reagenz |
+| 2. EINZELVERFAHREN – ÜBERSICHTSTABELLE |
+| Verfahren | Anwendungsbereich (1) | Reagenz |
 | Löslicher Bestandteil | Unlöslicher Bestandteil |
 | Nr. 1 | Acetat | Bestimmte andere Fasern | Aceton |
 | Nr. 2 | Bestimmte Eiweißfasern | Bestimmte andere Fasern | Hypochlorit |
-| Nr. 3 | Cupro, Viskose und gewisse Typen von Modal | Baumwolle, Elastolefin oder Melamin | Ameisensäure und Zinkchlorid |
-| Nr. 4 | Polyamid oder Nylon | Bestimmte andere Fasern | 80%ige Ameisensäure |
-| Nr. 5 | Acetat | Triacetat, Elastolefin oder Melamin | Benzylalkohol |
+| Nr. 3 | Cupro, Viskose und gewisse Typen von Modal | Bestimmte andere Fasern | Ameisensäure und Zinkchlorid |
+| Nr. 4 | Polyamid oder Nylon | Bestimmte andere Fasern | 80 %ige Ameisensäure |
+| Nr. 5 | Acetat | Bestimmte andere Fasern | Benzylalkohol |
 | Nr. 6 | Triacetat oder Polylactid | Bestimmte andere Fasern | Dichlormethan |
-| Nr. 7 | Bestimmte Zellulosefasern | Polyester, Elastomultiester oder Elastolefin | 75%ige Schwefelsäure |
+| Nr. 7 | Bestimmte Zellulosefasern | Bestimmte andere Fasern | 75 %ige Schwefelsäure |
 | Nr. 8 | Polyacrylfasern, bestimmte Modacrylfasern oder bestimmte Polychloridfasern | Bestimmte andere Fasern | Dimethylformamid |
 | Nr. 9 | Bestimmte Polychloridfasern | Bestimmte andere Fasern | Schwefelkohlenstoff/Aceton (55,5/44,5) |
-| Nr. 10 | Acetat | Bestimmte Polychloridfasern, Elastolefin oder Melamin | Eisessig |
-| Nr. 11 | Seide | Wolle, Tierhaare, Elastolefin oder Melamin | 75%ige Schwefelsäure |
+| Nr. 10 | Acetat | Bestimmte andere Fasern | Essigsäure |
+| Nr. 11 | Seide, Polyamid oder Nylon | Bestimmte andere Fasern | 75 %ige Schwefelsäure |
 | Nr. 12 | Jute | Bestimmte Fasern tierischen Ursprungs | Stickstoffbestimmungsverfahren |
 | Nr. 13 | Polypropylen | Bestimmte andere Fasern | Xylol |
-| Nr. 14 | Bestimmte andere Fasern | Polychloridfasern (auf Homopolymerbasis von Vinylchlorid), Elastolefin oder Melamin | Konzentrierte Schwefelsäure |
+| Nr. 14 | Bestimmte Fasern | Bestimmte andere Fasern | Konzentrierte Schwefelsäure |
 | Nr. 15 | Polychloridfasern, bestimmte Modacryle, bestimmte Elastane, Acetate, Triacetate | Bestimmte andere Fasern | Cyclohexanon |
-| Nr. 16 | Melamin | Baumwolle oder Aramid | 90 %ige heiße Ameisensäure |
+| Nr. 16 | Melamin | Bestimmte andere Fasern | 90 %ige heiße Ameisensäure |
+| (1) Die Fasern sind unter der jeweiligen Methode genau aufgelistet. |
 **VERFAHREN Nr. 1**
 **ACETAT- UND BESTIMMTE ANDERE FASERN**
 **(Aceton-Verfahren)**
@@ -638,8 +705,8 @@ Diese Korrekturfaktoren gelten nur für normale Fasern, und weitere Korrekturfak
 Das Verfahren eignet sich nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. Acetat (16)
 mit
-- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Flachs oder Leinen (7), Hanf (8), Jute (9), Abaca (10), Alfa (11) Kokosfasern (12), Ginster (13) Ramie (14) Sisal (15), Cupro (18), Modal (19), regenerierten Proteinfasern (20), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28), Elastomultiester (39), Elastolefin (40) und Melamin (41).
-Selbstverständlich ist diese Vorschrift nicht auf oberflächen-entacetylierte Acetatfasern anwendbar.
+- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Flachs oder Leinen (7), Hanf (8), Jute (9), Abaca (10), Alfa (11) Kokosfasern (12), Ginster (13), Ramie (14), Sisal (15), Cupro (18), Modal (19), regenerierten Proteinfasern (20), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28), Elastomultiester (39), Elastolefin (40), Melamin (41) und Polypropylen/Polyamid-Bikomponentenfasern (42).
+Diese Vorschrift ist nicht auf oberflächen-entacetylierte Acetatfasern anwendbar.
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Acetatfasern werden mittels Aceton aus einer bekannten Trockenmasse herausgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen, seine - erforderlichenfalls berichtigte - Masse wird in Prozentsätzen der Trockenmasse einer Mischung ausgedrückt. Der Anteil an trockenen Acetatfasern wird durch Differenzbildung ermittelt.
 - 3. GERÄTE UND REAGENZIEN (neben den im Allgemeinen Teil genannten)
@@ -663,7 +730,7 @@ Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach 
 Das Verfahren eignet sich nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. bestimmten Eiweißfasern wie: Wolle (1), Tierhaare (2 und 3), Seide (4), regenerierte Proteinfasern (20)
 mit
-- 2. Baumwolle (5), Cupro (18), Viskose (22), Polyacryl (23), Polychlorid (24), Polyamid oder Nylon (27), Polyester (28), Polypropylen (30), Elasthan (36), Glasfasern (37), Elastomultiester (39), Elastolefin (40) und Melamin (41).
+- 2. Baumwolle (5), Cupro (18), Viskose (22), Polyacryl (23), Polychlorid (24), Polyamid oder Nylon (27), Polyester (28), Polypropylen (30), Elasthan (36), Glasfasern (37), Elastomultiester (39), Elastolefin (40), Melamin (41) und Polypropylen/Polyamid- Bikomponentenfasern (42).
 Sind unterschiedliche Eiweißfasern vorhanden, so liefert das Verfahren deren Gesamtmenge, jedoch nicht die prozentualen Anteile.
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Eiweißfasern werden mit einer Hypochloritlösung aus einer bekannten Trockenmasse herausgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen, seine - erforderlichenfalls berichtigte - Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenen Eiweißfasern wird durch Differenzbildung ermittelt.
@@ -692,14 +759,14 @@ Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechn
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-1 mit einer statistischen Sicherheit von 95%.
 **VERFAHREN Nr. 3**
-**CUPRO, VISKOSE ODER GEWISSE TYPEN VON MODAL UND BAUMWOLLE**
-**(Ameisensäure/Zinkchlorid)**
+**VISKOSE, CUPRO ODER GEWISSE TYPEN VON MODAL UND BESTIMMTE ANDERE FASERN**
+**(Verfahren mit Ameisensäure und Zinkchlorid)**
 - 1. ANWENDUNGSBEREICH
 Diese Methode gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. Cupro (18) oder Viskose (22) sowie bestimmten Modalfasern (19) mit
-- 2. Baumwolle (5), Elastolefin (40) und Melamin (41).
+- 2. Baumwolle (5), Polypropylen (30), Elastolefin (40) und Melamin (41).
 Wird die Anwesenheit von Modalfasern festgestellt, so ist ein Vorversuch auszuführen, um zu untersuchen, ob diese im Reagenz löslich sind.
-Das Verfahren gilt nicht für Mischungen, bei denen die Baumwolle durch übermäßigen chemischen Angriff verändert worden ist oder die Viskose- oder Cuprofasern durch Anwesenheit bestimmter Farbstoffe, Reagenzien oder Appreturmittel, die nicht vollständig entfernt werden können, nicht mehr vollständig löslich sind.
+Das Verfahren gilt nicht für Mischungen, bei denen die Baumwolle durch übermäßigen chemischen Angriff verändert worden ist oder die Viskose- oder Cuprofasern durch das Vorhandensein bestimmter Farbstoffe, Reagenzien oder Appreturmittel, die nicht vollständig entfernt werden können, nicht mehr vollständig löslich sind.
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Viskose, Cupro- oder Modalfasern werden aus einer bekannten Trockenmasse mit einem Reagenz aus Ameisensäure und Zinkchlorid herausgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen, seine - erforderlichenfalls berichtigte - Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenen Viskose-, Cupro- oder Modalfasern wird durch Differenzbildung ermittelt.
 - 3. GERÄTE UND REAGENZIEN (neben den im Allgemeinen Teil genannten)
@@ -715,7 +782,7 @@ Es ist der im Allgemeinen Teil beschriebene Analysengang zu befolgen und folgend
 Man wäscht Filtertiegel und Rückstand mit Wasser von 40 ºC. Danach spült man den Faserrückstand mit ca. 100 ml kalter Ammoniaklösung (3.2 (ii)), wobei sichergestellt werden muß, daß dieser Rückstand 10 Minuten lang vollständig in der Lösung eingetaucht bleibt3); danach spült man gründlich mit kaltem Wasser.
 Keinen Unterdruck anwenden, solange die Spülflüssigkeit nicht von selbst vollständig durchgelaufen ist. Zum Schluß wird der noch verbleibende Flüssigkeitsüberschuß durch Absaugen entfernt und Tiegel und Rückstand getrocknet, abgekühlt und gewogen.
 - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren ermittelt. Der Berichtigungsfaktor „d“ für Baumwolle beträgt 1,02, für Melamin 1.01 und jener für Elastolefin 1,00.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren ermittelt. Der Berichtigungsfaktor „d“ hat den Wert 1,00; nur für Baumwolle beträgt er 1,02 und für Melamin 1,01.
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-2 mit einer statistischen Sicherheit von 95%.
 **VERFAHREN Nr. 4**
@@ -744,13 +811,13 @@ Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfah
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-1 mit einer statistischen Sicherheit von 95%.
 **VERFAHREN Nr. 5**
-**ACETATFASERN UND TRIACETATFASERN**
+**ACETATFASERN UND BESTIMMTE ANDERE FASERN**
 **(Benzylalkohol-Verfahren)**
 - 1. ANWENDUNGSBEREICH
 Das Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. Acetatfasern (16)
 mit
-- 2. Triacetatfasern (21), Elastolefin (40) und Melamin (41).
+- 2. Triacetfasern (21), Polypropylen (30), Elastofin (40), Melamin (41) und Polypropylen/Polyamid-Bikomponentenfasern (42).
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Acetatfasern werden aus einer bekannten Trockenmasse des Gemischs mit Hilfe von Benzylalkohol von 52+-2 ºC herausgelöst. Der Rückstand ,wird gesammelt, gewaschen, getrocknet und gewogen; seine Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenem Acetat wird durch Differenzbildung ermittelt.
 - 3. GERÄTE UND REAGENZIEN (neben den im Allgemeinen Teil genannten)
@@ -773,14 +840,13 @@ Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfah
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei homogenem Textilfasergemisch liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-1 mit einer statistischen Sicherheit von 95%.
 **VERFAHREN Nr. 6**
-**TRIACETATFASERN UND BESTIMMTE ANDERE FASERN**
+**TRICETAT- ODER POLYLACTIDFASERN UND BESTIMMTE ANDERE FASERN**
 **(Dichlormethan-Verfahren)**
 - 1. ANWENDUNGSBEREICH
 Dieses Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. Triacetatfasern (21) und Polylactidfasern (27d) mit
-- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28), Glasfasern (37), Elastomultiester (39), Elastolefin (40) und Melamin (41).
-Anmerkung:
-Triacetatfasern, die durch besondere Behandlung partiell verseift sind, sind im Reagenz nicht mehr voll löslich. In diesem Fall ist das Verfahren nicht anwendbar.
+- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28), Polypropylen (30), Glasfasern (37), Elastomultiester (39), Elastolefin (40), Melamin (41) und Polypropylen/Polyamid- Bikomponentenfasern (42).
+Anmerkung: Triacetatfasern, die durch besondere Behandlung partiell verseift sind, sind im Reagenz nicht mehr voll löslich. In diesem Fall ist das Verfahren nicht anwendbar.
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Triacetat- oder Polylactidfasern werden aus einer bekannten Trockenmasse mit Hilfe von Dichlormethan herausgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen; seine – erforderlichenfalls berichtigte – Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenem Triacetat oder Polylactid wird durch Differenzbildung erreicht.
 - 3. GERÄTE UND REAGENZIEN (neben den im Allgemeinen Teil genannten)
@@ -797,13 +863,13 @@ Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfah
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-1 mit einer statistischen Sicherheit von 95%.
 **VERFAHREN Nr. 7**
-**BESTIMMTE ZELLULOSEFASERN UND POLYESTERFASERN**
+**BESTIMMTE ZELLULOSEFASERN UND BESTIMMTE ANDERE FASERN**
 **(Verfahren mit 75%iger Schwefelsäure)**
 - 1. ANWENDUNGSBEREICH
 Das Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. Baumwolle (5), Flachs oder Leinen (7), Hanf (8), Ramie (14), Cupro (18), Modal (19) und Viskose (22)
 mit
-- 2. Polyester (28), Elastomultiester (39) und Elastolefin (40).
+- 2. Polyester (28), Polypropylen (30), Elastomultiester (39), Elastolefin (40) und Polypropylen/Polyamid-Bikomponentenfasern (42).
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Zellulosefasern werden aus einer bekannten Trockenmasse mit Hilfe 75iger Schwefelsäure herausgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen; seine Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenen Zellulosefasern wird durch Differenzbildung ermittelt.
 - 3. GERÄTE UND REAGENZIEN (neben den im Allgemeinen Teil genannten)
@@ -819,7 +885,7 @@ Herstellung in der Weise, daß 700 ml Schwefelsäure, Dichte bei 20 ºC: 1,84 vo
 Es ist nach den im Allgemeinen Teil gegebenen Anweisungen zu arbeiten und folgendermaßen vorzugehen:
 Die in einem 500-ml-Erlenmeyerkolben mit Schliffstopfen befindliche Probe wird mit 200 ml 75iger Schwefelsäure je Gramm Probe versetzt, der Kolben wird mit dem Stopfen verschlossen und vorsichtig geschüttelt, um die Probe vollständig zu benetzen. Der Kolben wird eine Stunde lang auf einer Temperatur von 50 +- 5 ºC gehalten und in Abständen von etwa 10 Minuten geschüttelt. Danach wird der Inhalt des Kolbens unter Absaugen durch einen Filtertiegel filtriert. Etwa zurückgebliebene Fasern werden durch Spülen des Kolbens mit etwa 75%iger Schwefelsäure in den Glasfiltertiegel überführt. Der Glasfiltertiegel wird durch Absaugen geleert und der auf dem Filter verbliebene Rückstand durch erneute Zugabe von 75%iger Schwefelsäure ein erstes Mal ausgewaschen. Es ist erst abzusaugen, nachdem die Flüssigkeit ohne Absaugen hindurchgelaufen ist. Der Rückstand wird nacheinander mehrmals mit kaltem Wasser, zweimal mit verdünnter Ammoniaklösung und dann gründlich mit kaltem Wasser gewaschen, wobei nach jeder Flüssigkeitszugabe abzusaugen ist, jedoch jedesmal erst, nachdem die Flüssigkeit ohne Absaugen hindurchgelaufen ist. Schließlich wird der Tiegel durch Absaugen entleert, zusammen mit dem Rückstand getrocknet, abgekühlt und gewogen.
 - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren berechnet. Der Berichtigungsfaktor „d” hat den Wert 1,00.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren ermittelt. Der Berichtigungsfaktor „d“ hat den Wert 1,00, nur für Polypropylen/Polyamid-Bikomponentenfasern beträgt er 1,01.
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-1 mit einer statistischen Sicherheit von 95%.
 **VERFAHREN Nr. 8**
@@ -828,7 +894,7 @@ Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach 
 - 1. ANWENDUNGSBEREICH
 Dieses Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. Polyacrylfasern (23), bestimmten Polychloridfasern (24)4) oder bestimmten Modacrylfasern (26) mit
-- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyamid oder Nylon (27), Polyester (28), Elastomultiester (39), Elastolefin (40) und Melamin (41).
+- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyamid oder Nylon (27), Polyester (28), Polypropylen (30), Elastomultiester (39), Elastolefin (40), Melamin (41) und Polypropylen/Polyamid-Bikomponentenfasern (42).
 Es gilt ferner für Polyacryl- und bestimmte Modacrylfasern, die mit vormetallisierten Farbstoffen, jedoch nicht mit Nachchromierfarbstoffen behandelt sind.
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Polyacrylfasern, bestimmte Polychloridfasern oder bestimmte Modacrylfasern werden aus einer bekannten Trockenmasse mittels Dimethylformamid im kochenden Wasserbad herausgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen, seine - erforderlichenfalls berichtigte - Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenen Polyacrylfasern, Polychloridfasern oder Modacrylfasern wird durch Differenzbildung ermittelt.
@@ -855,9 +921,9 @@ Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach 
 Das Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. bestimmten Polychloridfasern (24), dh. bestimmten, auch nachchlorierten Polyvinylchloridfasern5).
 mit
-- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28), Glasfasern (37), Elastomultiester (39) und Melamin (41).
+- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacrylfasern (23), Polyamid oder Nylon (27), Polyester (28), Polypropylen (30), Glasfasern (37), Elastomultiester (39), Melamin (41) und Polypropylen/Polyamid-Bikomponentenfasern (42).
 Ist der Gehalt an Wolle oder Seide in der Mischung größer als 25%, so ist das Verfahren Nr. 2 anzuwenden.
-Ist der Gehalt an Polyamid oder Nylon in der Mischung größer als 25%, so wird das Verfahren Nr. 4 angewendet.
+Ist der Gehalt an Polyamid oder Nylon in der Mischung größer als 25%, so ist das Verfahren Nr. 4 anzuwenden.
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Polychloridfasern werden aus einer bekannten Trockenmasse mit Hilfe einer aseotropischen Mischung von Schwefelkohlenstoff und Aceton herausgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen, seine - erforderlichenfalls berichtigte - Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenen Polychloridfasern wird durch Differenzbildung ermittelt.
 - 3. GERÄTE UND REAGENZIEN (neben den im Allgemeinen Teil genannten)
@@ -878,13 +944,13 @@ Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechn
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-1 mit einer statistischen Sicherheit von 95%.
 **VERFAHREN Nr. 10**
-**ACETAT- UND BESTIMMTE POLYCHLORIDFASERN**
+**ACETAFASERN UND BESTIMMTE ANDERE FASERN**
 **(Essigsäure-Verfahren)**
 - 1. ANWENDUNGSBEREICH
 Dieses Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. Acetatfasern (16)
 mit
-- 2. bestimmten Polychloridfasern (24) und zwar Polyvinylchloridfasern, auch nachchloriert, sowie Elastolefin (40) und Melamin (41).
+- 2. bestimmten Polychloridfasern (24) und zwar Polyvinylchloridfasern, auch nachchloriert, sowie Polypropylen (30), Elastolefin (40), Melamin (41) und Polypropylen/Polyamid- Bikomponentenfasern (42).
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Acetatfasern werden aus einer bekannten Trockenmasse mittels Essigsäure aufgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen; seine - erforderlichenfalls berichtigte - Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenen Acetatfasern wird durch Differenzbildung ermittelt.
 - 3. GERÄTE UND REAGENZIEN (neben den im Allgemeinen Teil genannten)
@@ -901,16 +967,16 @@ Die Ergebnisse werden in der im Allgemeinen Teil angegebenen Weise berechnet. De
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-1 mit einer statistischen Sicherheit von 95%.
 **VERFAHREN Nr. 11**
-**SEIDE UND WOLLE ODER TIERHAARE**
-**(Verfahren mit 75%iger Schwefelsäure)**
+**SEIDE ODER POLYAMID UND BESTIMMTE ANDERE FASERN**
+**(Verfahren mit 75 %iger Schwefelsäure)**
 - 1. ANWENDUNGSBEREICH
 Dieses Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
-- 1. Seide (4)
+- 1. Seide (4) oder Polyamid oder Nylon (27)
 mit
-- 2. Wolle (1), Tierhaaren (2 und 3), Elastolefin (40) und Melamin (41).
+- 2. Wolle (1), Tierhaaren (2 und 3), Polypropylen (30), Elastolefin (40), Melamin (41) und Polypropylen/Polyamid-Bikomponentenfasern (42).
 - 2. GRUNDLAGE DES VERFAHRENS
-Die Seide wird aus einer bekannten Trockenmasse mit 75gewichtsprozentiger Schwefelsäure herausgelöst 6).
-Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen. Seine - erforderlichenfalls berichtigte - Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockener Seide wird durch Differenzbildung ermittelt.
+Die Seidenfasern bzw. Polyamid- oder Nylonfasern werden aus einer bekannten Trockenmasse mit 75-gewichtsprozentiger Schwefelsäure herausgelöst.
+Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen. Seine — erforderlichenfalls berichtigte — Masse wird in Prozentsätzen der Trockenmasse des Gemischs ausgedrückt. Der Anteil an trockener Seide bzw. trockenem Polyamid oder Nylon wird durch Differenzbildung ermittelt.
 - 3. GERÄTE UND REAGENZIEN (neben den im Allgemeinen Teil genannten)
 - 3.1. Gerät
 200-ml-Erlenmeyerkolben mit Schliffstopfen
@@ -922,12 +988,13 @@ Herstellungsweise: 700 ml Schwefelsäure, Dichte 1,84, werden vorsichtig zu 350 
   - iii) Verdünntes Ammoniak:
 200 ml konzentriertes Ammoniak (0,880 Dichte bei 20 ºC) werden mit destilliertem Wasser auf 1 000 ml aufgefüllt.
 - 4. DURCHFÜHRUNG
-Es ist der im Allgemeinen Teil beschriebene Analysengang zu befolgen und folgendermaßen vorzugehen:
-Die in einem 200-ml-Erlenmeyerkolben mit Schliffstopfen befindliche Probe wird mit 100 ml 75prozentiger Schwefelsäure je Gramm Probe versetzt. Der Kolben wird verschlossen, kräftig geschüttelt und 30 Minuten bei Raumtemperatur stehengelassen. Erneut schütteln, 30 Minuten stehenlassen. Ein letztes Mal schütteln und den Inhalt des Kolbens in den gewogenen Glasfiltertiegel überführen. Etwa im Kolben zurückbleibende Fasern werden mit 75prozentiger Schwefelsäure nachgespült. Der Rückstand wird im Filtertiegel nacheinander mit 50 ml verdünnter Schwefelsäure, 50 ml Wasser und 50 ml verdünntem Ammoniak ausgewaschen. Die Fasern müssen etwa 10 Minuten lang mit der Flüssigkeit in Kontakt bleiben, bevor abgesaugt wird. Schließlich wird mit Wasser nachgewaschen, wobei die Fasern 30 Minuten im Wasser verbleiben. Die Restflüssigkeit wird unter Absaugen entfernt. Tiegel und Rückstand werden getrocknet, abgekühlt und gewogen.
+Es ist der im allgemeinen Teil beschriebene Analysengang zu befolgen und folgendermaßen vorzugehen:
+Die in einem 200-ml-Erlenmeyerkolben mit Schliffstopfen befindliche Probe wird mit 100 ml 75 %iger Schwefelsäure je Gramm Probe versetzt. Der Kolben wird verschlossen, kräftig geschüttelt und 30 Minuten bei Raumtemperatur stehen gelassen. Erneut schütteln, 30 Minuten stehen lassen. Ein letztes Mal schütteln und den Inhalt des Kolbens in den gewogenen Glasfiltertiegel überführen. Etwa im Kolben zurückbleibende Fasern werden mit 75 %iger Schwefelsäure nachgespült. Der Rückstand wird im Filtertiegel nacheinander mit 50 ml verdünnter Schwefelsäure, 50 ml Wasser und 50 ml verdünntem Ammoniak ausgewaschen. Die Fasern müssen etwa 10 Minuten lang mit der Flüssigkeit in Kontakt bleiben, bevor abgesaugt wird. Schließlich wird mit Wasser nachgewaschen, wobei die Fasern 30 Minuten im Wasser verbleiben. Die Restflüssigkeit wird unter Absaugen entfernt. Tiegel und Rückstand werden getrocknet, abgekühlt und gewogen.
+Im Fall von binären Gemischen von Polyamid mit Polypropylen/Polyamid-Bikomponentenfasern ist nach dem Überführen der Fasern in den gewogenen Glasfiltertiegel und vor Anwendung des beschriebenen Waschverfahrens der Rückstand im Filtertiegel zweimal jeweils mit 50 ml 75%iger Schwefelsäure auszuwaschen.
 - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
-Die Ergebnisse werden in der im Allgemeinen Teil beschriebenen Weise berechnet. Der Faktor „d“ hat den Wert 0,985 für Wolle, 1,00 für Elastolefin und 1,01 für Melamin.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren ermittelt. Der Berichtigungsfaktor „d“ hat den Wert 1,00, nur für Wolle beträgt er 0,985, für Polypropylen/Polyamid-Bikomponentenfasern beträgt er 1,005 und für Melamin 1,01.
 - 6. GENAUIGKEIT DES VERFAHRENS
-Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-1 mit einer statistischen Sicherheit von 95%).
+Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der Ergebnisse dieses Verfahrens bei maximal ± 1 mit einer statistischen Sicherheit von 95 %; nur bei binären Gemischen von Polyamid mit Polypropylen/Polyamid-Bikomponentenfasern liegen die Zuverlässigkeitsgrenzen bei maximal ± 2.
 **VERFAHREN Nr. 12**
 **JUTE UND BESTIMMTE FASERN TIERISCHEN URSPRUNGS**
 **(Verfahren mittels Stickstoffbestimmung)**
@@ -969,14 +1036,14 @@ Die beiden Destillate werden getrennt mit 0,02-N-Schwefelsäure unter Verwendung
 Es wird ein Blindversuch durchgeführt, wobei die Zersetzung und Destillation lediglich unter Verwendung der Reagenzien erfolgt.
 - 6. BERECHNUNG UND ERGEBNISDARSTELLUNG
 - 6.1. Der prozentuale Anteil des Stickstoffs in der trockenen Probe wird folgendermaßen berechnet:
-| /Dokumente/Bundesnormen/NOR40122135/image004.jpg |
+| /Dokumente/Bundesnormen/NOR40142286/image004.png |
 | A% = | Prozentsatz Stickstoff im reinen Trockengewicht der Probe |
 | V = | Gesamtvolumen in ml der Standardschwefelsäure für die Bestimmung |
 | b = | Gesamtvolumen in ml der Standardschwefelsäure beim Blindversuch |
 | N = | tatsächlicher Titel der Standardschwefelsäure |
 | W = | Trockenmasse (g) der Testprobe. |
 - 6.2. Bei Verwendung des Wertes 0,22% für den Stickstoffgehalt der Jute bzw. 16,2% für den Stickstoffgehalt der tierischen Fasern - beide Werte auf die Trockenmasse bezogen - berechnet sich die Zusammensetzung der Mischung nach folgender Formel:
-| /Dokumente/Bundesnormen/NOR40122135/image005.jpg |
+| /Dokumente/Bundesnormen/NOR40142286/image005.png |
 | PA%= | Prozentsatz der tierischen Faser im reinen Trockengewicht der Probe |
 - 7. GENAUIGKEIT DES VERFAHRENS
 Bei homogenen Textilfasergemischen liegen die Zuverlässigkeitsgrenzen der nach diesem Verfahren ermittelten Ergebnisse bei maximal +-1 mit einer statistischen Sicherheit von 95%.
@@ -1010,16 +1077,16 @@ Die Ergebnisse werden in der im Allgemeinen Teil beschriebenen Weise berechnet. 
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei Anwendung dieses Verfahrens auf eine homogene Mischung von Textilstoffen liegt der Zuverlässigkeitsbereich der nach diesem Verfahren ermittelten Ergebnisse innerhalb von höchstens ±1 bei einer Zuverlässigkeitsschwelle von 95%.
 **VERFAHREN Nr. 14**
-**POLYCHLORIDFASERN (AUF HOMOPOLYMERBASIS VON VINYLCHLORID) UND BESTIMMTE ANDERE FASERN**
+**BESTIMMTE FASERN UND BESTIMMTE ANDERE FASERN**
 **(Verfahren mit konzentrierter Schwefelsäure)**
 - 1. ANWENDUNGSBEREICH
 Diese Methode ist nach Abtrennung der nichtfaserigen Bestandteile auf binäre Textilmischungen anwendbar:
 - 1. Baumwolle (5), Acetat (16), Cupro (18), Modal (19), Triacetat (21), Viskose (22), bestimmte Polyacryl- (23) und Modacryl- (26) Fasern, Polyamid oder Nylon (27), Polyester (28) und Elastomultiester (39) mit
-- 2. Polychloridfasern (24) auf Homopolymerbasis von Vinylchlorid (nachchloriert oder nicht), sowie Elastolefin (40) und Melamin (41).
+- 2. Polychloridfasern (24) auf Homopolymerbasis von Vinylchlorid (auch nachchloriert), sowie Polypropylen (30), Elastolefin (40), Melamin (41) und Polypropylen/Polyamid- Bikomponentenfasern (42).
 Die betreffenden Modacrylfasern sind diejenigen, die bei Behandlung in konzentrierter Schwefelsäure (d20 = 1,84 g/ml) eine klare Lösung ergeben.
-Diese Methode kann insbesondere anstelle der Methoden Nr. 8 und 9 angewendet werden.
+Diese Methode kann insbesondere anstelle der Verfahren Nr. 8 und 9 angewendet werden.
 - 2. GRUNDLAGE DES VERFAHRENS
-Alle Bestandteile außer den Polychlorid- und Elastolefinfasern oder Melamin (d.h. die unter 1.1. genannten Fasern) werden aus einer bekannten Trockenmasse durch Auflösen in konzentrierter Schwefelsäure (relative Dichte 1,84 bei 20 °C) abgetrennt. Der aus Polychloridfaser, Elastolefin oder Melamin bestehende Rückstand wird gesammelt, gewaschen, getrocknet und gewogen; seine - erforderlichenfalls berichtigte - Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil der anderen Bestandteile wird durch Differenzbildung ermittelt.
+Alle Bestandteile außer den Polychloridfasern, Polypropylen, Elastolefin, Melamin oder Polypropylen/Polyamid- Bikomponentenfasern (d.h. die unter 1.1. genannten Fasern) werden aus einer bekannten Trockenmasse durch Auflösen in konzentrierter Schwefelsäure (d20 = 1,84 g/ml) abgetrennt. Der aus Polychloridfasern, Polypropylen, Elastolefin, Melamin oder Polypropylen/Polyamid-Bikomponentenfasern bestehende Rückstand wird gesammelt, gewaschen, getrocknet und gewogen; seine — erforderlichenfalls berichtigte — Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil der anderen Bestandteile wird durch Differenzbildung ermittelt.
 - 3. GERÄTE UND REAGENZIEN (soweit nicht im Allgemeinen Teil aufgeführt)
 - 3.1. Geräte
   - i) Erlenmeyerkolben, Mindestinhalt 200 ml, mit Schliffstopfen;
@@ -1034,7 +1101,7 @@ Um dieses Reagenz herzustellen, werden vorsichtig und unter Kühlung 400 ml Schw
 Es ist der im Allgemeinen Teil beschriebene Analysengang zu befolgen und folgendermaßen vorzugehen:
 Zu der in den Erlenmeyerkolben (3.1 i)) eingegebenen Probe werden 100 ml Schwefelsäure (3.2 i)) pro Gramm Probe hinzugegeben. 10 Minuten lang bei Zimmertemperatur unter öfterem Umrühren der Probenlösung mit dem Glasstab stehenlassen. Wenn es sich um ein Gewebe oder um gewirkte Ware handelt, so drückt man das Probestück leicht gegen die Kolbenwand, um auf diese Weise die durch die Schwefelsäure ausgelösten Bestandteile abzutrennen. Die Flüssigkeit wird über den tarierten Glasfrittetiegel dekantiert. Dann werden erneut 100 ml Schwefelsäure (3.2 i)) in den Kolben gegeben und der Vorgang wiederholt. Den Inhalt des Kolbens über dem Tiegel entleeren und hierbei den faserigen Rückstand mit dem Glasstab abtrennen. Erforderlichenfalls etwas konzentrierte Schwefelsäure (3.2 i)) in den Kolben nachgeben, um die an den Wänden hängenbleibenden Faserreste zu erhalten. Den Tiegel durch Absaugen entleeren; das Filtrat des Kolbens völlig entfernen oder den Kolben auswechseln, dann den Rückstand im Tiegel nacheinander mit der 50igen Schwefelsäure (3.2. ii)), destilliertem oder entionisiertem Wasser (I.3.2.3 Allgemeiner Teil) und der Ammoniaklösung (3.2. iii)) und schließlich gründlich mit destilliertem oder entionisiertem Wasser auswaschen, wobei der Tiegel durch Absaugen nach jeder Zugabe vollständig entleert wird (während des Waschvorgangs ist nicht abzusaugen, sondern erst, nachdem die Flüssigkeit durch ihr Eigengewicht abgelaufen ist). Den Tiegel und den Rückstand trocknen, abkühlen und wiegen.
 - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
-Die Ergebnisse werden in der im Allgemeinen Teil angegebenen Berechnungsweise ermittelt; der Wert „d“ beträgt 1,00, ausgenommen für Melamin: 1,01.
+Die Ergebnisse werden in der im Allgemeinen Teil angegebenen Berechnungsweise ermittelt. Der Berichtigungsfaktor „d“ hat den Wert 1,00; nur für Melamin und Polypropylen/Polyamid- Bikomponentenfasern beträgt er 1,01.
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei Anwendung der Methode auf eine homogene Mischung von Textilstoffen liegt der Zuverlässigkeitsbereich der durch diese Methode erhaltenen Ergebnisse innerhalb von höchstens ±1 bei einer Zuverlässigkeitsschwelle von 95%.
 **VERFAHREN Nr. 15**
@@ -1073,7 +1140,7 @@ Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechn
 - 6. GENAUIGKEIT DES VERFAHRENS
 Bei homogenen Textilgemischen liegen die Zuverlässigkeitsgrenzen der Ergebnisse dieses Verfahrens bei höchstens +-1, wobei die statistische Sicherheit 95% beträgt.
 | Skizze, die auf den Punkt 3.1 i) der Methode no 15 abgezielt wurde |
-/Dokumente/Bundesnormen/NOR40122135/image006.jpg
+/Dokumente/Bundesnormen/NOR40142286/image006.png
 **VERFAHREN Nr. 16**
 **MELAMIN UND BESTIMMTE ANDERE FASERN**
 **(Verfahren mit heißer Ameisensäure)**
@@ -1081,7 +1148,7 @@ Bei homogenen Textilgemischen liegen die Zuverlässigkeitsgrenzen der Ergebnisse
 Dieses Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 - 1. Melamin (41)
 mit
-- 2. Baumwolle (5) und Aramid (27a).
+- 2. Baumwolle (5), Aramid (27a) und Polypropylen (30).
 - 2. GRUNDLAGE DES VERFAHRENS
 Die Melaminfasern werden aus einer bekannten Trockenmasse der Mischung mit Hilfe heißer Ameisensäure (90 % Massengehalt) herausgelöst.
 Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen; seine Masse wird, gegebenenfalls nach Berichtigung, als Prozentsatz der Trockenmasse der Mischung ausgedrückt. Der Anteil der anderen Bestandteile wird durch Differenzbildung ermittelt.
