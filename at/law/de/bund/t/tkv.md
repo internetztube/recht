@@ -131,11 +131,56 @@ Angaben über gestickte Teile, deren Anteil weniger als 10% der Oberfläche des 
 (3) Die Kennzeichnung von zur Abgabe an Letztverbraucher bestimmten Textilerzeugnissen hat unbeschadet des Abs. 4 in deutscher Sprache zu erfolgen; bei der Kennzeichnung dürfen zusätzliche fremdsprachige Ausdrücke verwendet werden. Die Verwendung von Abkürzungen ist nicht zulässig.
 (4) Bei Nähgarn, Stopfgarn oder Stickgarn, die auf Spulen, Fadenrollen, in Strähnen, Knäueln oder in einer sonstigen kleinen Einheit angeboten werden, dürfen die Einzelpackungen statt in deutscher Sprache in jeder Amtssprache der Vertragspartner des Abkommens über den Europäischen Wirtschaftsraum gekennzeichnet sein.
 
+## Art. 2 § 3
+<!-- {"label":"Art. 2 § 3","id":"NOR40142328","since":"2012-09-06","amended_by":"BGBl. Nr. 494/1995"} -->
+
+**Kennzeichnungselemente**
+§ 3. Kennzeichnungselemente sind:
+- 1. die Bezeichnung der textilen Rohstoffe nach der Anlage 2;
+textile Rohstoffe, die in der Anlage 2 nicht angeführt sind, sind nach dem Rohstoff, aus dem sie bestehen, zu bezeichnen;
+- 2. die Angabe der Nettotextilgewichtsanteile der in einem Textilerzeugnis enthaltenen textilen Rohstoffe; die Nettotextilgewichtsanteile sind in Prozenten anzugeben, und zwar bei Textilerzeugnissen aus mehreren Fasern in absteigender Reihenfolge der Anteile; technisch oder technologisch bedingte Abweichungen zwischen den angegebenen und den tatsächlichen Nettotextilgewichtsanteilen dürfen nicht mehr als 3% des Nettotextilgewichts betragen (Mischungstoleranz); ein Anteil bis zu 2% an Fasern, die in der Angabe des textilen Rohstoffes nicht genannt sind, ist zulässig, wenn dies herstellungstechnisch bedingt und nicht Ergebnis einer systematischen Hinzufügung ist (Fremdfasertoleranz); bei im Streichverfahren hergestellten Textilerzeugnissen beträgt dieser Satz 5%; bei Erzeugnissen, deren Angabe des textilen Rohstoffes die Bezeichnung „Schurwolle“ enthält, beträgt dieser Satz 0,3%, auch wenn sie im Streichverfahren hergestellt worden sind; für die Mischungstoleranz und für die Fremdfasertoleranz mit Ausnahme der Fremdfasertoleranz für „Schurwolle“ gilt:
+  - a) bei der Analyse der Toleranzen sind die Mischungstoleranz und die Fremdfasertoleranz getrennt zu berechnen; ein Zusammenzählen ist nur dann zulässig, wenn feststeht, daß die bei der Anwendung der Fremdfasertoleranz durch die Analyse festgestellten Fremdfasern von der gleichen chemischen Art sind wie eine oder mehrere der in der Rohstoffgehaltsangabe angeführten Fasern;
+  - b) höhere als die vorstehend angeführten Toleranzen sind nur dann und insoweit für besondere Produkte zulässig, wenn deren Herstellungsverfahren diese höheren Toleranzen erfordern und der Nachweis für das Vorliegen eines derartigen Ausnahmefalles durch den Hersteller erbracht ist;
+- 3. statt der Angabe aller Nettotextilgewichtsanteile in Prozenten genügt bei einem Textilerzeugnis, das aus mehreren Fasern besteht, von denen
+  - a) eine 85% des Nettotextilgewichts erreicht, die Bezeichnung dieser Faser unter der Angabe ihres Nettotextilgewichtsanteils in Prozenten oder unter der Angabe „85% Mindestgehalt“;
+  - b) keine 85% des Nettotextilgewichts erreicht, neben jeder vorherrschenden Faser, deren Nettotextilgewichtsanteil in Prozenten anzugeben ist, die Aufzählung der weiteren Fasern in absteigender Reihenfolge ihres Anteils ohne Angabe von Prozentsätzen;
+- 4. als „sonstige Fasern“ dürfen textile Rohstoffe bezeichnet werden, deren jeweilige Nettotextilgewichtsanteile unter 10% liegen; der Gesamtanteil der als „sonstige Fasern“ bezeichneten textilen Rohstoffe ist anzugeben; falls die Bezeichnung eines textilen Rohstoffes angegeben wird, dessen Anteil unter 10% liegt, sind die Nettotextilgewichtsanteile aller verwendeten textilen Rohstoffe in Prozentsätzen anzugeben;
+- 5. statt der Angabe des Gewichtsanteiles eines textilen Rohstoffes mit 100% darf der Bezeichnung des Rohstoffes der Zusatz „rein“ oder „ganz“ hinzugefügt werden; die Verwendung ähnlicher Zusätze ist nicht zulässig;
+- 6. Erzeugnisse mit einer Kette aus reiner Baumwolle und einem Schuß aus reinem Leinen, bei denen der Anteil des Leinens nicht weniger als 40% des Gesamtgewichts des entschlichteten Gewebes ausmacht, dürfen als „Halbleinen“ bezeichnet werden, wobei die Angabe „Kette reine Baumwolle - Schuß reines Leinen“ hinzugefügt werden muß;
+- 7. die Bezeichnungen „diverse Faserarten“ oder „Erzeugnis unbestimmter Zusammensetzung“ dürfen für Textilerzeugnisse verwendet werden, deren textiler Rohstoffgehalt zum Zeitpunkt der Herstellung nur mit Schwierigkeiten bestimmbar ist;
+- 8. Die Bezeichnungen „Schurwolle“, „laine vierge“, „laine de tonte“, „lana vergine“, „lana di tosa“, „scheerwol“, „fleece wool“ oder „virgin wool“, „Friskklippet uld“, „(Anm.: Zeichen nicht darstellbar)“, „lana virgen“, „la virgem“, „uusi villa“, „ny ull“, „ren ull“ und „kamull“ dürfen für ein Wollerzeugnis nur dann verwendet werden, wenn dieses ausschließlich aus einer Faser besteht, die niemals in einem Fertigerzeugnis enthalten war und die weder einem anderen als dem zur Herstellung des Erzeugnisses erforderlichen Spinn- oder Filzprozeß noch einer faserschädigenden Behandlung oder Benutzung ausgesetzt war; für die in einer Fasermischung enthaltene Wolle dürfen die vorgenannten Bezeichnungen nur dann verwendet werden, wenn
+  - a) die gesamte in der Fasermischung enthaltene Wolle den genannten Voraussetzungen entspricht,
+  - b) der Anteil dieser Wolle am Nettotextilgewicht der Fasermischung mindestens 25% beträgt,
+  - c) die Wolle im Falle einer mechanisch nicht trennbaren Fasermischung nur mit einer einzigen anderen Faser gemischt ist und
+  - d) die Nettotextilgewichtsanteile aller verwendeten textilen Rohstoffe in Prozentsätzen angegeben werden;
+- 9. bei Stickereien als Meterware dürfen Grundgewebe und Stickgarne gesondert gekennzeichnet werden;
+- 10. bei Samten, Plüschen, mehrschichtigen textilen Fußbodenbelägen und Möbelbezugsstoffen ist anzugeben, daß sich die Angabe des textilen Rohstoffes nur auf die Nutzschicht bezieht, es sei denn, daß alle Schichten den gleichen textilen Rohstoff aufweisen;
+- 11. die Bezeichnung „Seide“ ist alleinstehend oder in Wortverbindungen für die Kennzeichnung der Form oder der besonderen Aufmachung von textilen Rohstoffen als Endlosfasern unzulässig;
+- 12. bei Textilerzeugnissen, die aus mehreren Teilen mit unterschiedlichem textilem Rohstoffgehalt zusammengesetzt sind, ist der textile Rohstoffgehalt der einzelnen Teile jeweils gesondert anzugeben; Angaben über Teile, deren Anteil am Gesamtgewicht des Textilerzeugnisses weniger als 30% beträgt, dürfen unterbleiben, jedoch ist der textile Rohstoffgehalt von Hauptfutterstoffen auch anzugeben, wenn deren Anteil am Gesamtgewicht des Textilerzeugnisses weniger als 30% beträgt; die Angabe des textilen Rohstoffes muß erkennen lassen, auf welche Teile sie sich bezieht;
+- 13. bilden mehrere Textilerzeugnisse ihrer Bestimmung nach eine Einheit, so muß nur eines von ihnen mit einer Angabe des textilen Rohstoffes versehen werden; weisen diese Textilerzeugnisse einen unterschiedlichen textilen Rohstoffgehalt auf, so ist dieser gesondert anzugeben; die Angabe des textilen Rohstoffgehaltes muß erkennen lassen, auf welche Teile sie sich bezieht;
+- 14. bei folgenden Textilerzeugnissen darf der Rohstoffgehalt des Gesamterzeugnisses oder der jeweils angeführten einzelnen Teile bzw. Bestandteile angegeben werden:
+  - a) Miederwaren; Angaben über Teile, deren Anteil am Gesamtgewicht weniger als 10% beträgt, dürfen unterbleiben, jedoch ist der Rohstoffgehalt folgender Teile auch dann anzugeben, wenn sie weniger als 10% ausmachen:
+    - aa) äußeres und inneres Gewebe der Schalen und des Rückenteils von Büstenhaltern sowie Einteilern (Korsetts und Korseletts),
+    - bb) Vorderteil, Rückenteil und Seitenteile von Unterteilen (Hüfthalter und Miederhöschen) sowie Einteilern;
+  - b) ausgebrannte Textilerzeugnisse (Grundmaterial und der Ausbrennung unterworfene Teile);
+  - c) Stickerei-Textilerzeugnisse (Grundmaterial und Stickereifäden);
+Angaben über gestickte Teile, deren Anteil weniger als 10% der Oberfläche des Erzeugnisses ausmacht, dürfen unterbleiben;
+  - d) Garne mit einem Kern und einer Umspinnung aus verschiedenen Faserarten, die dem Letztverbraucher als solche zum Verkauf angeboten werden (Kern und Umspinnung);
+  - e) Textilerzeugnisse aus Samt, Plüsch oder ähnlichen Stoffen, bei denen Grund- und Nutzschicht nicht den gleichen Rohstoffgehalt haben (Grund- und Nutzschicht);
+  - f) Fußbodenbeläge und Teppiche, bei denen Grund- und Nutzschicht nicht den gleichen Rohstoffgehalt haben; bei diesen Textilerzeugnissen muß die Zusammensetzung nur für die Nutzschicht angegeben werden.
+
 ## Art. 2 § 4
 <!-- {"label":"Art. 2 § 4","id":"NOR40142329","since":"2012-09-06"} -->
 
 **Verantwortlichkeit**
 § 4. Für die Richtigkeit und Vollständigkeit der Kennzeichnungsangaben auf Grund dieser Verordnung ist der Unternehmer, in dessen Betrieb oder in dessen Auftrag die Kennzeichnung erfolgt ist, bei Importware der Importeur verantwortlich.
+
+## Art. 2 § 5
+<!-- {"label":"Art. 2 § 5","id":"NOR40142330","since":"2012-09-06","amended_by":"BGBl. Nr. 494/1995"} -->
+
+**Methoden zur quantitativen Analyse von binären und ternären Textilfasergemischen**
+§ 5. (1) Zur Bestimmung der Zusammensetzung von auf den Markt gebrachten Textilerzeugnissen aus binären Fasergemischen, für die diese Verordnung anzuwenden ist, sind die in den Anlagen 5 und 6 festgelegten Methoden über die Vorbereitung der Vorproben und der Analysenproben sowie zur quantitativen Analyse für bestimmte binäre Textilfasergemische anzuwenden. Ist in diesen Anlagen für ein bestimmtes binäres Gemisch keine Analysenmethode enthalten, so ist die Zusammensetzung dieses Gemisches mit Hilfe einer zur Verfügung stehenden geeigneten Methode zu bestimmen und in dem Analysebericht das erzielte Ergebnis und die bei der Methode gegebene Genauigkeit, soweit sie bekannt ist, anzugeben.
+(2) Zur Bestimmung der Zusammensetzung von auf den Markt gebrachten Textilerzeugnissen aus ternären Fasergemischen, für die diese Verordnung anzuwenden ist, sind die in den Anlagen 5 und 7 bis 9 (Anm.: Anlage 9 nicht darstellbar) festgelegten Methoden über die Vorbereitung der Vorproben und der Analysenproben sowie zur quantitativen Analyse von ternären Textilfasergemischen anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12036515","since":"1994-01-01"} -->
