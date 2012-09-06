@@ -53,7 +53,7 @@ language_status: "official"
 (4) Bei Nähgarn, Stopfgarn oder Stickgarn, die auf Spulen, Fadenrollen, in Strähnen, Knäueln oder in einer sonstigen kleinen Einheit angeboten werden, dürfen die Einzelpackungen statt in deutscher Sprache in jeder Amtssprache der Vertragspartner des Abkommens über den Europäischen Wirtschaftsraum gekennzeichnet sein.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12038028","since":"1995-08-01","amended_by":"BGBl. Nr. 494/1995"} -->
+<!-- {"label":"§ 3","id":"NOR12036512","since":"1994-01-01"} -->
 
 **Kennzeichnungselemente**
 § 3. Kennzeichnungselemente sind:
@@ -97,14 +97,14 @@ Angaben über gestickte Teile, deren Anteil weniger als 10% der Oberfläche des 
 § 4. Für die Richtigkeit und Vollständigkeit der Kennzeichnungsangaben auf Grund dieser Verordnung ist der Unternehmer, in dessen Betrieb oder in dessen Auftrag die Kennzeichnung erfolgt ist, bei Importware der Importeur verantwortlich.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12038029","since":"1995-08-01","amended_by":"BGBl. Nr. 494/1995"} -->
+<!-- {"label":"§ 5","id":"NOR12036514","since":"1994-01-01"} -->
 
 **Methoden zur quantitativen Analyse von binären und ternären Textilfasergemischen**
 § 5. (1) Zur Bestimmung der Zusammensetzung von auf den Markt gebrachten Textilerzeugnissen aus binären Fasergemischen, für die diese Verordnung anzuwenden ist, sind die in den Anlagen 5 und 6 festgelegten Methoden über die Vorbereitung der Vorproben und der Analysenproben sowie zur quantitativen Analyse für bestimmte binäre Textilfasergemische anzuwenden. Ist in diesen Anlagen für ein bestimmtes binäres Gemisch keine Analysenmethode enthalten, so ist die Zusammensetzung dieses Gemisches mit Hilfe einer zur Verfügung stehenden geeigneten Methode zu bestimmen und in dem Analysebericht das erzielte Ergebnis und die bei der Methode gegebene Genauigkeit, soweit sie bekannt ist, anzugeben.
 (2) Zur Bestimmung der Zusammensetzung von auf den Markt gebrachten Textilerzeugnissen aus ternären Fasergemischen, für die diese Verordnung anzuwenden ist, sind die in den Anlagen 5 und 7 bis 9 (Anm.: Anlage 9 nicht darstellbar) festgelegten Methoden über die Vorbereitung der Vorproben und der Analysenproben sowie zur quantitativen Analyse von ternären Textilfasergemischen anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40122061","since":"2010-10-01","amended_by":"BGBl. II Nr. 313/2010"} -->
+<!-- {"label":"§ 6","id":"NOR12038030","since":"1995-08-01","amended_by":"BGBl. Nr. 494/1995"} -->
 
 **Bezugnahme auf das Gemeinschaftsrecht**
 § 6. Durch diese Verordnung werden die in den folgenden Richtlinien verankerten Kennzeichnungspflichten in österreichisches Recht umgesetzt:
@@ -117,10 +117,25 @@ Angaben über gestickte Teile, deren Anteil weniger als 10% der Oberfläche des 
 - 7. Richtlinie 2009/122/EG zur Anpassung des Anhangs II der Richtlinie 96/73/EG über bestimmte Methoden der quantitativen Analyse von binären Textilfasergemischen an den technischen Fortschritt, ABl. Nr. L 242 vom 15.09.2009, S. 14
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40122062","since":"2010-10-01","amended_by":"BGBl. II Nr. 313/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40095409","since":"2008-02-02","amended_by":"BGBl. II Nr. 44/2008"} -->
 
 **Übergangsbestimmungen**
 § 7. Textilprodukte, die bis zum Ablauf des 30. September 2010 gemäß den Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 44/2008 gekennzeichnet und in Verkehr gebracht worden sind, dürfen bis zum Abbau der Bestände verkauft oder abgegeben werden.
+
+## Art. 2 § 2
+<!-- {"label":"Art. 2 § 2","id":"NOR40142327","since":"2012-09-06"} -->
+
+**Kennzeichnung**
+§ 2. (1) Die Kennzeichnung hat deutlich sichtbar und lesbar am oder im Textilerzeugnis zu erfolgen und muß ein einheitliches Schriftbild aufweisen. Bei Textilerzeugnissen, die Letztverbrauchern gegenüber in für die Abgabe an diese bestimmten Verpackungen feilgehalten werden, darf die Kennzeichnung auf der Verpackung erfolgen. Bei Meterware ist die Kennzeichnung am Ballen (Rolle, Stück usw.) anzubringen und auf Verlangen des Käufers beim Kauf überdies auf der Rechnung anzuführen. Bei der zollamtlichen Eingangsabfertigung von Meterware genügt die Kennzeichnung auf der Faktura.
+(2) Bei zur Abgabe an Letztverbraucher bestimmten Textilerzeugnissen gemäß der Anlage 4 muß die Kennzeichnung nicht am oder im Textilerzeugnis angebracht werden, wenn die Kennzeichnungselemente bei der Abgabe auf andere Weise (etwa an Regalen) kenntlich gemacht werden. Werden Textilerzeugnisse gemäß der Anlage 4 an Letztverbraucher versendet, so genügt die Kennzeichnung auf Mustern, Proben, auf Abbildungen oder in Beschreibungen von Textilerzeugnissen gemäß der Anlage 4 sowie in Katalogen oder Prospekten mit derartigen Beschreibungen, die bei der Entgegennahme oder beim Aufsuchen von Bestellungen gezeigt werden.
+(3) Die Kennzeichnung von zur Abgabe an Letztverbraucher bestimmten Textilerzeugnissen hat unbeschadet des Abs. 4 in deutscher Sprache zu erfolgen; bei der Kennzeichnung dürfen zusätzliche fremdsprachige Ausdrücke verwendet werden. Die Verwendung von Abkürzungen ist nicht zulässig.
+(4) Bei Nähgarn, Stopfgarn oder Stickgarn, die auf Spulen, Fadenrollen, in Strähnen, Knäueln oder in einer sonstigen kleinen Einheit angeboten werden, dürfen die Einzelpackungen statt in deutscher Sprache in jeder Amtssprache der Vertragspartner des Abkommens über den Europäischen Wirtschaftsraum gekennzeichnet sein.
+
+## Art. 2 § 4
+<!-- {"label":"Art. 2 § 4","id":"NOR40142329","since":"2012-09-06"} -->
+
+**Verantwortlichkeit**
+§ 4. Für die Richtigkeit und Vollständigkeit der Kennzeichnungsangaben auf Grund dieser Verordnung ist der Unternehmer, in dessen Betrieb oder in dessen Auftrag die Kennzeichnung erfolgt ist, bei Importware der Importeur verantwortlich.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12036515","since":"1994-01-01"} -->
@@ -175,7 +190,7 @@ Angaben über gestickte Teile, deren Anteil weniger als 10% der Oberfläche des 
 - 43. Fahnen und Banner
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40122070","since":"2010-10-01","amended_by":"BGBl. II Nr. 313/2010"} -->
+<!-- {"label":"Anl. 2","id":"NOR40142283","since":"2012-09-06","amended_by":"BGBl. II Nr. 296/2012"} -->
 
 **Anlage 2**
 **(§§ 1 Abs. 6 und 3 Z 1)**
@@ -280,7 +295,7 @@ für Fasern aus mindestens 95 Gewichtsprozent Makromolekülen, zum Teil quervern
 für Fasern, die zu mindestens 85 Gewichtsprozent aus vernetzten Makromolekülen aus Melaminderivaten bestehen.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40122071","since":"2010-10-01","amended_by":"BGBl. II Nr. 313/2010"} -->
+<!-- {"label":"Anl. 3","id":"NOR40142284","since":"2012-09-06","amended_by":"BGBl. II Nr. 296/2012"} -->
 
 **Anlage 3**
 **(§ 1 Abs. 8)**
@@ -424,7 +439,7 @@ ______________
 5) Bei Verwendung in einer geeigneten Haspel können mehrere Hülsen gleichzeitig aufgewunden werden.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40122135","since":"2010-10-01","amended_by":"BGBl. II Nr. 313/2010"} -->
+<!-- {"label":"Anl. 6","id":"NOR40142286","since":"2012-09-06","amended_by":"BGBl. II Nr. 296/2012"} -->
 
 **Anlage 6**
 **(§ 5 Abs. 1)**
