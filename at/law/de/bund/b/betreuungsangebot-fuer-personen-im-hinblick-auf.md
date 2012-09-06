@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40131125","since":"2011-08-11","amended_by":"BGBl. II Nr. 255/2011"} -->
+<!-- {"label":"Art. 1","id":"NOR40142278","since":"2012-09-06","amended_by":"BGBl. II Nr. 298/2012"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -50,42 +50,36 @@ language_status: "official"
 | Arbeitsvereinigung der Sozialhilfeverbände (AvS) |
 | Psychosoziales Beratungszentrum |
 | Fischlstraße 40 |
-| 9021 Klagenfurt |
+| 9021 Klagenfurt am Wörthersee |
 | Arbeitsvereinigung der Sozialhilfeverbände (AvS) |
 | Psychosozialer Dienst |
 | Bräuhausgasse 23 |
 | 9300 St. Veit/Glan |
 | Arbeitsvereinigung der Sozialhilfeverbände (AvS) |
 | Psychosozialer Dienst - Roots |
-| Gerbergasse 6/3 |
+| Jakob-Ghon-Allee 4 |
 | 9500 Villach |
 | Drogenambulanz/Beratungsstelle Viva |
 | Magistrat Klagenfurt |
 | Rudolfsbahngürtel 30 |
-| 9020 Klagenfurt |
+| 9020 Klagenfurt am Wörthersee |
 | Oikos |
 | Verein für Suchtkranke - Beratungsstelle |
-| Pischldorferstraße 7 |
-| 9020 Klagenfurt |
+| Pischeldorferstraße 7 |
+| 9020 Klagenfurt am Wörthersee |
 | Stationäres Betreuungsangebot |
-| Allgemein öffentliches |
 | Klinikum – Klagenfurt am Wörthersee |
 | Abteilung für Neurologie und Psychiatrie des Kindes- und Jugendalters |
-| St. Veiter-Straße 47 |
-| 9020 Klagenfurt |
-| Allgemein öffentliches |
+| Feschnigstraße 11 |
+| 9020 Klagenfurt am Wörthersee |
 | Klinikum – Klagenfurt am Wörthersee |
 | Abteilung für Psychiatrie und Psychotherapie |
-| St. Veiter-Straße 47 |
-| 9020 Klagenfurt |
-| Landeskrankenhaus Villach |
-| Neurologie und Psychosomatik |
-| Nikolaigasse 43 |
-| 9500 Villach |
-| Oikos |
-| Verein für Suchtkranke „Haus 10“ |
+| Feschnigstraße 11 |
+| 9020 Klagenfurt am Wörthersee |
+| Oikos Therapie gem. GmbH |
+| „Haus 10“ |
 | Ludwiggasse 10 |
-| 9020 Klagenfurt |
+| 9020 Klagenfurt am Wörthersee |
 - 3. in Niederösterreich:
 | Ambulantes Betreuungsangebot |
 | Psychosoziale Zentren GmbH |
@@ -123,6 +117,9 @@ language_status: "official"
 | Suchtberatung Baden des Anton-Proksch-Instituts |
 | Helenenstraße 40/4/41 |
 | 2500 Baden |
+| Suchtberatung Mödling des Anton-Proksch-Instituts |
+| Sr. Maria Restituta Gasse 33 |
+| 2340 Mödling |
 | Suchtberatung Neunkirchen des Anton-Proksch-Instituts |
 | Eltzgasse 9 |
 | 2620 Neunkirchen |
@@ -133,7 +130,8 @@ language_status: "official"
 | Psychosozialer Dienst Amstetten |
 | Hauptplatz 37 |
 | 3300 Amstetten |
-| Suchtberatung der Caritas Psychosozialer Dienst Krems |
+| Suchtberatung der Caritas |
+| Psychosozialer Dienst Krems |
 | Bahnzeile 1 |
 | 3500 Krems |
 | Suchtberatung der Caritas |
@@ -149,7 +147,8 @@ language_status: "official"
 | Landstraße 29 |
 | 3910 Zwettl |
 | Stationäres Betreuungsangebot |
-| Anton-Proksch-Institut Langzeittherapiestation Mödling |
+| Anton-Proksch-Institut |
+| Langzeittherapiestation Mödling |
 | Husarentempelgasse 3 |
 | 2340 Mödling |
 | Landesklinikum Mostviertel Amstetten/Mauer |
@@ -188,20 +187,20 @@ language_status: "official"
 | Drogenberatungsstelle Circle |
 | Richard-Wagner-Straße 3 |
 | 4600 Wels |
-| Ego |
-| Beratungsstelle für Jugend-, Drogen- und Alkoholprobleme |
+| Ego Braunau |
+| Beratungsstelle für Drogen- und Alkoholprobleme |
 | Ringstraße 45 |
 | 5280 Braunau |
 | Ikarus |
-| Beratungsstelle für Jugend- und Suchtfragen |
-| Dr. Alois-Scherer-Straße 17/1 |
+| Beratungsstelle für Suchtfragen |
+| Industriestraße 19 |
 | 4840 Vöcklabruck |
 | Point |
 | Beratungsstelle für Suchtfragen |
 | Figulystraße 32 |
 | 4020 Linz |
 | X-Dream |
-| Beratungsstelle für Jugendliche und Suchtfragen |
+| Beratungsstelle für Suchtfragen |
 | Bahnhofstraße 8/2 |
 | 4400 Steyr |
 | Oberösterreichische Landesnervenklinik Wagner-Jauregg |
@@ -226,10 +225,6 @@ language_status: "official"
 | Drogenberatung Salzburg |
 | St. Julien-Straße 9a |
 | 5020 Salzburg |
-| Landesverband für Psychohygiene |
-| Substitutionsstelle für Opiatabhängige |
-| Auerspergstraße 46 |
-| 5020 Salzburg |
 | Sozialmedizinischer Dienst – Drogenberatung des |
 | Amtes der Salzburger Landesregierung |
 | Fanny-von-Lehnert-Strasse 1 |
@@ -246,7 +241,7 @@ language_status: "official"
 | 8020 Graz |
 | BAS – Betrifft Alkohol und Sucht |
 | Beratungsstelle Hartberg |
-| Rotkreuzplatz 1 |
+| Rotkreuzplatz 2 |
 | 8230 Hartberg |
 | BAS – Betrifft Alkohol und Sucht |
 | Beratungsstelle Mürzzuschlag |
@@ -269,7 +264,7 @@ language_status: "official"
 | 8330 Feldbach |
 | Hilfswerk Steiermark GmbH |
 | Psychosozialer Dienst |
-| Burgenlandstraße 1 |
+| Bahnhofstraße 13c |
 | 8280 Fürstenfeld |
 | Hilfswerk Steiermark GmbH |
 | Drogenberatungsstelle |
@@ -280,22 +275,22 @@ language_status: "official"
 | Abteilung für Abhängigkeitserkrankungen |
 | Wagner Jauregg - Platz 13 |
 | 8053 Graz |
+| PSN Psychosoziales Netzwerk gemeinnützige GmbH |
+| Drogen- und Suchtberatungsstelle Judenburg |
+| Liechtensteingasse 1 |
+| 8750 Judenburg |
+| PSN Psychosoziales Netzwerk gemeinnützige GmbH |
+| Drogen- und Suchtberatungsstelle Knittelfeld |
+| Bahnstraße 4 |
+| 8720 Knittelfeld |
+| PSN Psychosoziales Netzwerk gemeinnützige GmbH |
+| Drogen- und Suchtberatungsstelle Murau |
+| Anna Neumannstraße 16 |
+| 8850 Murau |
 | Sozialmedizinisches Zentrum Liebenau |
 | Verein für praktische Sozialmedizin |
 | Liebenauer Hauptstraße 102 – 104a |
 | 8041 Graz |
-| Verein für psychische und soziale Lebensberatung |
-| Drogenberatung |
-| Liechtensteingasse 1 |
-| 8750 Judenburg |
-| Verein für psychische und soziale Lebensberatung |
-| Drogenberatung |
-| Bahnstraße 4 |
-| 8720 Knittelfeld |
-| Verein für psychische und soziale Lebensberatung |
-| Drogen- und Suchtberatungsstelle Murau |
-| Anna Neumannstraße 16 |
-| 8850 Murau |
 | Stationäres Betreuungsangebot |
 | Landesnervenklinik Sigmund Freud |
 | Abteilung für Abhängigkeitserkrankungen |
@@ -323,38 +318,37 @@ language_status: "official"
 | Stationäres Betreuungsangebot |
 | Haus am Seespitz |
 | Kurzzeittherapie für Drogenabhängige |
-| 6212 Maurach Nr. 124 |
-| Psychiatrisches Krankenhaus des Landes Tirol |
-| Drogenentzugsstation B3 |
-| Thurnfeldgasse 14 |
-| 6060 Hall in Tirol“ |
+| Pertisauer Straße 32 |
+| 6212 Maurach |
+| Landeskrankenhaus Hall |
+| Abteilung für Psychiatrie und Psychotherapie B |
+| Station für Drogentherapie B3 |
+| Milser Straße 10 |
+| 6060 Hall in Tirol |
 - 8. in Vorarlberg:
-Ambulantes Betreuungsangebot
-Clean Bludenz
-Kasernplatz 5
-6700 Bludenz
-Clean Bregenz
-Bergstraße 8
-6900 Bregenz
-Clean Feldkirch
-Schießstätte 12/8
-6800 Feldkirch
-Die Faehre
-Ihre kompetente Partnerin in Drogenfragen
-Frühlingstraße 11/1.OG
-6850 Dornbirn
-Suchtberatung Team Mika
-Montfortstraße 3/2
-6900 Bregenz
-Stationäres Betreuungsangebot
-Therapiestation Carina
-der Stiftung Maria Ebene
-Pater-Grimm-Weg 12
-6807 Feldkirch-Tisis
-Therapiestation Lukasfeld
-der Stiftung Maria Ebene
-Herrengasse 41
-6812 Meiningen
+| Ambulantes Betreuungsangebot |
+| Clean Bludenz |
+| Kasernplatz 5 |
+| 6700 Bludenz |
+| Clean Bregenz |
+| Montfortstraße 3/3. OG |
+| 6900 Bregenz |
+| Clean Feldkirch |
+| Schießstätte 2/8 |
+| 6800 Feldkirch |
+| Die Faehre |
+| Ihre kompetente Partnerin in Drogenfragen |
+| Frühlingstraße 11/1. OG |
+| 6850 Dornbirn |
+| Stationäres Betreuungsangebot |
+| Therapiestation Carina |
+| der Stiftung Maria Ebene |
+| Pater-Grimm-Weg 12 |
+| 6807 Feldkirch-Tisis |
+| Therapiestation Lukasfeld |
+| der Stiftung Maria Ebene |
+| Herrengasse 41 |
+| 6812 Meiningen |
 - 9. in Wien:
 | Ambulantes Betreuungsangebot |
 | Allgemeines Krankenhaus der Stadt Wien - |
