@@ -111,9 +111,10 @@ gestattet, wenn der Waffenbehörde durch die ausländische Sicherheitsbehörde g
 § 10. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Inneres vom 29. Mai 1981, mit der die Einfuhr und die entgeltliche Überlassung bestimmter Munitionsarten verboten werden, BGBl. Nr. 275/1981, außer Kraft.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40142187","since":"2012-08-31","amended_by":"BGBl. II Nr. 287/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40142334","since":"2012-09-12","amended_by":"BGBl. II Nr. 301/2012"} -->
 
 **In-Kraft-Treten**
 § 11. (1) § 4 in der Fassung der Verordnung BGBl. II Nr. 400/2001 tritt mti 1. Jänner 2002 in Kraft.
 (2) § 8a in der Fassung der Verordnung BGBl. II Nr. 459/2003 tritt mit 1. Oktober 2003 in Kraft.
 (3) § 1 Abs. 4 und § 8a Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 287/2012 treten mit 1. September 2012 in Kraft.
+(3) Die §§ 3 Abs. 2, 2a, 3 und 4, 4, 8 Abs. 2 und 9a in der Fassung der Verordnung BGBl. II Nr. 301/2012 treten am 1. Oktober 2012 in Kraft.
