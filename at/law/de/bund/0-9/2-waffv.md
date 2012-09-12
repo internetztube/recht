@@ -72,10 +72,11 @@ language_status: "official"
 § 7. (1) Übergibt der Eigentümer einer genehmigungspflichtigen Schußwaffe, deren Erwerb seinerzeit angezeigt wurde, diese Waffe der Behörde und erklärt er schriftlich und unwiderruflich auf sein Eigentum zugunsten der Republik Österreich zu verzichten, so hat die Behörde die Waffe zu übernehmen und hierüber dem bisherigen Eigentümer unverzüglich eine Bestätigung auszufolgen.
 (2) Die Verzichtserklärung ist jener Behörde zur Kenntnis zu bringen, die den Waffenpaß oder die Waffenbesitzkarte ausgestellt hat; dies gilt als Meldung gemäß § 28 Abs. 7 WaffG.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR12066897","since":"1998-09-12"} -->
+## § 16
+<!-- {"label":"§ 16","id":"NOR40142338","since":"2012-09-12","amended_by":"BGBl. II Nr. 301/2012"} -->
 
 **Inkrafttreten**
-§ 8. (1) § 1 tritt für Bundespolizeidirektionen mit 1. Jänner 1999 in Kraft.
+§ 16. (1) § 1 tritt für Bundespolizeidirektionen mit 1. Jänner 1999 in Kraft.
 (2) Für andere Behörden tritt § 1 in Kraft, sobald der zuständige Landeshauptmann dem Bundesminister für Inneres mitteilt, daß für diese Behörden die technischen Voraussetzungen zur Verarbeitung der Daten gemäß § 1 Abs. 1 im zentralen Waffenregister des Bundesministers für Inneres geschaffen wurden, spätestens jedoch am 1. Jänner 2000.
 (3) § 5 tritt am 1. Jänner 1999 in Kraft.
+(4) Der Zeitpunkt gemäß § 58 Abs. 1 WaffG, ab dem die Registrierungspflicht gemäß § 33 Abs. 1 WaffG eintritt, ist der 1. Oktober 2012; die §§ 3 Abs. 3, 7 Abs. 1 und 8 bis 15 sowie die Anlagen 1 bis 10 in der Fassung der Verordnung BGBl. II Nr. 301/2012, treten zu diesem Zeitpunkt in Kraft.
