@@ -1,0 +1,28 @@
+---
+title: "Gemeinsame Technische Spezifikationen für In-vitro-Diagnostika"
+short: "Gemeinsame Technische Spezifikationen für In-vitro-Diagnostika"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 304/2012"
+source_id: "20007990"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gemeinsame Technische Spezifikationen für In-vitro-Diagnostika
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40142390","since":"2012-09-15"} -->
+
+§ 1. Für die im Anhang II Liste A der Richtlinie 98/79/EG über In-vitro-Diagnostika, ABl. Nr. L 331 vom 07. 12. 1998 S. 1, zuletzt geändert durch die Richtlinie 2011/100/EU, ABl. Nr. L 341 vom 22.12.2011 S. 50, genannten In-vitro-Diagnostika gelten die im Anhang der Entscheidung 2002/364/EG über Gemeinsame Technische Spezifikationen für In-vitro-Diagnostika, ABl. Nr. L 131 vom 16.05.2002 S. 17, zuletzt geändert durch den Beschluss 2011/869/EU, ABl. Nr. L 341 vom 22.12.2011 S. 63, angeführten Technischen Spezifikationen als Gemeinsame Technische Spezifikationen im Sinne des Medizinproduktegesetzes.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40142391","since":"2012-09-15"} -->
+
+§ 2. Durch diese Verordnung wird der Beschluss der Kommission 2011/869/EU umgesetzt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40142392","since":"2012-09-15"} -->
+
+§ 3. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Gesundheit über Gemeinsame Technische Spezifikationen für In-vitro-Diagnostika, BGBl. II Nr. 128/2009, zuletzt geändert durch BGBl. II Nr. 368/2010, außer Kraft.
