@@ -13,21 +13,21 @@ language_status: "official"
 # ÖAeC-Zuständigkeitsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40117905","since":"2010-05-25","amended_by":"BGBl. II Nr. 145/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40141592","since":"2012-09-15","amended_by":"BGBl. II Nr. 261/2012"} -->
 
 § 1. (1) Die Zuständigkeit für die Durchführung von Verwaltungsverfahren einschließlich der Entscheidungsbefugnis für die
 - 1. Ausstellung von Flugschülerausweisen (§ 1 der Zivilluftfahrt-Personalverordnung – ZLPV 2006),
-- 2. Ausstellung von Scheinen (Grundberechtigungen sowie Erweiterungen der Grundberechtigungen und besondere Berechtigungen, Beurkundungen gemäß § 65 Abs. 3 ZLPV 2006) für Segelflieger, Fallschirmspringer, Freiballonfahrer und Piloten für Hänge- beziehungsweise Paragleiter (§ 1 ZLPV 2006) sowie Widerruf und Untersagung in Bezug auf diese Scheine (§ 43 des Luftfahrtgesetzes – LFG),
+- 2. Ausstellung von Scheinen (einschließlich Erteilung von mit solchen Scheinen verbundenen Berechtigungen sowie Durchführung von Beurkundungen) für Ultraleichtpiloten, Segelflieger, Fallschirmspringer, Freiballonfahrer und Piloten von Hänge- beziehungsweise Paragleitern und von motorisierten Hänge- beziehungsweise Paragleitern (§ 1 ZLPV 2006) sowie Widerrufe und Untersagungen in Bezug auf diese Scheine (§ 43 des Luftfahrtgesetzes – LFG),
 - 3. Ausstellung von Tauglichkeitszeugnissen gemäß § 35 Abs. 2 LFG für die in Z 2 genannten Kategorien,
-- 4. Festlegung und Kundmachung von Ausbildungsinhalten und Lehrplänen gemäß § 44 Abs. 3 LFG für die in Z 2 genannten Kategorien,
+- 4. Festlegung und Kundmachung von Veröffentlichungen in Bezug auf die in Z 2 genannten Scheine einschließlich der Festlegung und Kundmachung von Ausbildungsinhalten und Lehrplänen gemäß § 44 Abs. 3 LFG sowie von Zivilluftfahrtpersonal-Hinweisen (ZPH) und Zivilluftfahrtpersonal-Anweisungen (ZPA) gemäß § 1b ZLPV 2006,
 - 5. Anerkennung ausländischer Scheine für die in Z 2 genannten Kategorien (§ 40 LFG),
 - 6. Verlängerung von Scheinen und mit solchen verbundenen Berechtigungen für die in Z 2 genannten Kategorien (§ 9 ZLPV 2006),
 - 7. Erneuerung ruhender Berechtigungen für die in Z 2 genannten Kategorien (§ 11 ZLPV 2006),
 - 8. Ausstellung der Lehrberechtigung für die in Z 2 genannten Kategorien,
 - 9. Bildung der Prüfungskommissionen und Ernennung der Prüfer für die in den Z 2 und 8 genannten Kategorien (§§ 37 und 38 LFG),
-- 10. Erteilung der Genehmigung für Zivilluftfahrerschulen gemäß § 119 ZLPV 2006, Untersagung des Ausbildungsbetriebes (§ 47 LFG) und Widerruf der Genehmigung (§ 48 LFG) jeweils für Zivilluftfahrerschulen für Segelflieger, Piloten für Hänge- und Paragleiter, Fallschirmspringer und Freiballonfahrer,
+- 10. Erteilung der Genehmigung für Zivilluftfahrerschulen gemäß § 119 ZLPV 2006, Untersagung des Ausbildungsbetriebes (§ 47 LFG) und Widerruf der Genehmigung (§ 48 LFG) jeweils für Zivilluftfahrerschulen für Ultraleichtpiloten, Segelflieger, Piloten für Hänge- und Paragleiter, Fallschirmspringer und Freiballonfahrer,
 - 11. Führung des Luftfahrzeugregisters für Segelflugzeuge, Freiballone, Ultraleichtflugzeuge und motorisierte Hänge- und Paragleiter (§ 16 LFG),
-- 12. Beurkundung der Lufttüchtigkeit für motorisierte Hänge- und Paragleiter (§ 68 der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung 2010 – ZLLV 2010) und Ausstellung des Lärmzeugnisses für motorisierte Hänge- und Paragleiter (§ 4 der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung 2005 - ZLZV 2005),
+- 12. Beurkundung der Lufttüchtigkeit für motorisierte Hänge- und Paragleiter (§ 68 der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung 2010 – ZLLV 2010) und Ausstellung des Lärmzeugnisses für motorisierte Hänge- und Paragleiter (§ 4 der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung 2005 – ZLZV 2005),
 - 13. Nachprüfung von motorisierten Hänge- und Paragleitern und Festlegung von kürzeren Abständen für die periodische Nachprüfung (§ 69 ZLLV 2010),
 - 14. Anerkennung ausländischer Bestätigungen der zulässigen Verwendung im Fluge, Widerruf dieser Anerkennung (§§ 18 Abs. 2 und 19 Abs. 2 LFG) sowie Bewilligung der Fristverlängerung gemäß § 15 Abs. 4 LFG für motorisierte Hänge- und Paragleiter,
 - 15. Feststellung der mangelnden Voraussetzung für die Verwendung im Fluge (§ 70 ZLLV 2010) für motorisierte Hänge- und Paragleiter,
