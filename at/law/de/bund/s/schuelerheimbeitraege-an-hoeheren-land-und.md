@@ -36,13 +36,15 @@ language_status: "official"
 § 4. Werden in einzelnen Fällen Lern- und Arbeitsmittelbeiträge eingehoben, so haben diese kostendeckend zu sein.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40131723","since":"2011-09-07","amended_by":"BGBl. II Nr. 296/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40142395","since":"2012-09-18","amended_by":"BGBl. II Nr. 305/2012"} -->
 
-**Punktewert, Inkrafttreten**
-§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Beitrages entspricht einem Betrag von 1,265 Euro.
+**Punktewert**
+§ 5. (1) Ein Punkt des in dieser Verordnung festgesetzten Schülerheimbeitrages entspricht einem Betrag von 1,316 Euro.
 (2) Ergeben sich bei der Berechnung durch die Punktewerte Centbeträge, so sind Beträge auf volle 10-Cent-Beträge auf- oder abzurunden. Hierbei werden Beträge bis 4 Cent abgerundet, Beträge ab 5 Cent aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40131724","since":"2011-09-07","amended_by":"BGBl. II Nr. 296/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40142396","since":"2012-09-18","amended_by":"BGBl. II Nr. 305/2012"} -->
 
-§ 6. § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 296/2011 tritt mit dem der Verlautbarung im Bundesgesetzblatt folgenden Tag in Kraft.
+**Inkrafttreten**
+§ 6. (1) § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 296/2011 tritt mit dem der Verlautbarung im Bundesgesetzblatt folgenden Tag in Kraft.
+(2) Der Titel, die Überschrift zu § 5, § 5 Abs. 1, die Überschrift zu § 6 und die Absatzbezeichnung des § 6 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 305/2012 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
