@@ -1,0 +1,153 @@
+---
+title: "Medizinische Assistenzberufe-Gesetz"
+short: "MABG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 89/2012"
+source_id: "20007997"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Medizinische Assistenzberufe-Gesetz
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40142500","since":"2012-09-26"} -->
+
+**3. Hauptstück**
+**Tätigkeit in der Trainingstherapie durch Sportwissenschafter/innen**
+**Trainingstherapie**
+§ 27. (1) Die Trainingstherapie durch Sportwissenschafter/innen umfasst die strukturelle Verbesserung der Bewegungsabläufe und der Organsysteme mit dem Ziel, die Koordination, Kraft, Ausdauer und das Gleichgewicht durch systematisches Training, aufbauend auf der Stabilisierung der Primärerkrankung und zur ergänzenden Behandlung von Sekundärerkrankungen, zu stärken. Übergeordnetes Ziel ist die Vermeidung des Wiedereintritts von Krankheiten sowie des Entstehens von Folgekrankheiten, Maladaptionen und Chronifizierungen.
+(2) Die Trainingstherapie durch Sportwissenschafter/innen hat nach ärztlicher Anordnung und unter Aufsicht zu erfolgen. Nach Maßgabe der ärztlichen Anordnung kann
+- 1. die Aufsicht durch einen/eine Physiotherapeuten/-in erfolgen oder
+- 2. der/die Physiotherapeut/in die angeordnete Tätigkeit im Einzelfall an Sportwissenschafter/innen weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
+(3) Sportwissenschafter/innen, die zur Ausübung der Trainingstherapie berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Kapillare zur Lactatmessung abzunehmen.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40142501","since":"2012-09-26"} -->
+
+**Berechtigung zur Ausübung der Trainingstherapie**
+§ 28. (1) Personen, die
+- 1. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit (§ 14 Abs. 1 Z 1 und 2) besitzen,
+- 2. über für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache (§ 14 Abs. 1 Z 3) verfügen,
+- 3. über einen Qualifikationsnachweis gemäß § 30 verfügen und
+- 4. in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen eingetragen sind,
+sind berechtigt, die Trainingstherapie gemäß § 27 auszuüben und die Berufsbezeichnung „Trainingstherapeut“/„Trainingstherapeutin“ zu führen.
+(2) Der/Die Bundesminister/in für Gesundheit hat nach Anhörung des Trainingstherapiebeirats (§ 31) die Berechtigung zur Ausübung der Trainingstherapie zu entziehen, wenn die Voraussetzungen gemäß Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
+(3) Anlässlich der Entziehung der Berechtigung gemäß Abs. 2 ist der/die Sportwissenschafter/in aus der Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen zu streichen.
+(4) Wenn
+- 1. die Voraussetzungen gemäß Abs. 1 vorliegen und
+- 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
+ist die Berechtigung zur Ausübung der Trainingstherapie auf Antrag der Person, der die Berechtigung gemäß Abs. 2 entzogen wurde, durch den/die Bundesminister/in für Gesundheit wieder zu erteilen und der/die Betreffende in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen einzutragen.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40142502","since":"2012-09-26"} -->
+
+**Ausübung der Trainingstherapie**
+§ 29. (1) Die Ausübung der Trainingstherapie darf nur im Dienstverhältnis zu
+- 1. dem Rechtsträger einer Krankenanstalt oder
+- 2. dem Rechtsträger einer sonstigen unter ärztlicher Leitung oder Aufsicht stehenden Einrichtung, die der Vorbeugung, Feststellung oder Heilung von Krankheiten dient, oder
+- 3. einem/einer freiberuflich tätigen Arzt/Ärztin oder einer ärztlichen Gruppenpraxis oder
+- 4. einem/einer freiberuflich tätigen Physiotherapeuten/-in
+erfolgen.
+(2) Personen, die die Trainingstherapie ausüben, unterliegen den Berufspflichten gemäß § 13.
+(3) Im Rahmen der praktischen Ausbildung sind die Auszubildenden berechtigt, Tätigkeiten in der Trainingstherapie gemäß § 27 nach Anordnung und unter Anleitung und Aufsicht durchzuführen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40142503","since":"2012-09-26"} -->
+
+**Qualifikationsnachweis – generelle und individuelle Akkreditierung**
+§ 30. (1) Als Qualifikationsnachweis gilt
+- 1. ein an einer österreichischen Universität abgeschlossenes oder nostrifiziertes Universitätsstudium „Sportwissenschaften“, das durch Verordnung des/der Bundesministers/-in für Gesundheit gemäß § 34 Z 3 anerkannt ist (generelle Akkreditierung) oder
+- 2. ein Bescheid des/der Bundesministers/-in für Gesundheit, mit dem festgestellt wird, dass die für die Ausübung der Trainingstherapie erforderliche Ausbildung gemäß der Verordnung des/der Bundesministers/-in für Gesundheit gemäß § 34 Z 1 und 2 nachgewiesen ist (individuelle Akkreditierung).
+(2) Dem/Der Bundesminister/in für Gesundheit sind
+- 1. Studienpläne von Universitätsstudien „Sportwissenschaften“, die für eine generelle Akkreditierung geeignet erscheinen, sowie
+- 2. Änderungen von Studienplänen, die bereits generell akkreditiert sind,
+vorzulegen.
+(3) Um einen Qualifikationsnachweis gemäß Abs. 1 Z 2 zu erlangen, sind Personen, deren Universitätsstudium „Sportwissenschaften“ nicht generell akkreditiert ist, berechtigt, die Anerkennung des von ihnen absolvierten Universitätsstudiums „Sportwissenschaften“ als Voraussetzung für die Ausübung der Trainingstherapie beim/bei der Bundesminister/in für Gesundheit zu beantragen.
+(4) Der/Die Antragsteller/in hat folgende Unterlagen im Original oder in beglaubigter Abschrift vorzulegen:
+- 1. Nachweis über den erfolgreichen Abschluss des Universitätsstudiums „Sportwissenschaften“ oder die Nostrifikation eines entsprechenden ausländischen Universitätsstudiums und
+- 2. Nachweis über allfällige Zusatzausbildungen.
+(5) Der/Die Bundesminister/in für Gesundheit hat bei Anträgen gemäß Abs. 3 zur Beurteilung des Vorliegens der festgelegten Mindestanforderungen an die Ausbildung ein Gutachten des Trainingstherapiebeirats (§ 31) einzuholen.
+(6) Der Trainingstherapiebeirat hat ein Gutachten darüber zu verfassen, ob seitens des/der Antragstellers/-in die Mindestanforderungen an die Ausbildung nachgewiesen sind oder ob theoretische und/oder praktische Ausbildungsinhalte im Rahmen einer ergänzenden tertiären Ausbildung nachzuholen sind.
+(7) Hat der/die Antragsteller/in fehlende Ausbildungsinhalte nachzuholen, ist er/sie berechtigt, bis zum Nachholen der fehlenden Ausbildungsinhalte ein Aussetzen des Verfahrens zu beantragen. Wurden die fehlenden Ausbildungsinhalte nachgeholt, ist das Verfahren auf Antrag fortzusetzen und erforderlichenfalls nach neuerlicher Anhörung des Trainingstherapiebeirats bescheidmäßig abzuschließen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR40142504","since":"2012-09-26"} -->
+
+**Trainingstherapiebeirat**
+§ 31. (1) Beim Bundesministerium für Gesundheit ist ein Trainingstherapiebeirat einzurichten, der insbesondere folgende Aufgaben wahrnimmt:
+- 1. Überprüfung von Universitätsstudien „Sportwissenschaften“ auf ihre Übereinstimmung mit den durch Verordnung gemäß § 34 festgelegten Mindestanforderungen zur generellen Akkreditierung,
+- 2. Überprüfung von Anträgen auf Anerkennung von Universitätsstudien „Sportwissenschaften“ zur individuellen Akkreditierung,
+- 3. Stellungnahme im Verfahren zur Entziehung der Berufsberechtigung gemäß § 28 Abs. 2,
+- 4. die Eintragung in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen.
+(2) Mitglieder des Trainingstherapiebeirats sind:
+- 1. ein/e rechtskundige/r Vertreter/in des Bundesministeriums für Gesundheit als Vorsitzende/r,
+- 2. ein/e weitere/r Vertreter/in des Bundesministeriums für Gesundheit,
+- 3. ein/e Angehörige/r des physiotherapeutischen Dienstes, der/die auf Grund seiner/ihrer beruflichen und wissenschaftlichen Qualifikation besonders für diese Tätigkeit geeignet ist,
+- 4. ein/e Sportwissenschafter/in, der/die auf Grund seiner/ihrer beruflichen und wissenschaftlichen Qualifikation besonders für diese Tätigkeit geeignet ist, und
+- 5. ein/e von der Österreichischen Ärztekammer nominierte/r Arzt/Ärztin, der/die auf Grund seiner/ihrer beruflichen und wissenschaftlichen Qualifikation besonders für diese Tätigkeit geeignet ist.
+(3) Die Mitglieder gemäß Abs. 2 Z 3 bis 5 und je ein/e Stellvertreter/in sind vom/von der Bundesminister/in für Gesundheit für einen Zeitraum von fünf Jahren zu ernennen. Eine Wiederernennung ist möglich.
+(4) Der Trainingstherapiebeirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt. Die Geschäftsordnung hat nähere Bestimmungen insbesondere über die Einberufung, den Ablauf, die Anwesenheit, die Vertretung und die Beschlussfassung zu beinhalten und bedarf für ihre Wirksamkeit der Genehmigung durch den/die Bundesminister/in für Gesundheit.
+(5) Die Mitglieder des Trainingstherapiebeirats üben ihre Aufgaben gemäß Abs. 1 ehrenamtlich aus.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40142505","since":"2012-09-26"} -->
+
+**Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen**
+§ 32. (1) Der/Die Bundesminister/in für Gesundheit hat zur Wahrung des öffentlichen Interesses an einer geordneten Erfassung eine elektronische Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen zu führen, die folgende Daten zu enthalten hat:
+- 1. Eintragungsnummer,
+- 2. Vor- und Familien- bzw. Nachnamen, gegebenenfalls Geburtsname,
+- 3. akademischer Grad,
+- 4. Geburtsdatum und Geburtsort,
+- 5. Staatsangehörigkeit,
+- 6. Qualifikationsnachweis,
+- 7. Hauptwohnsitz bzw. gewöhnlicher Aufenthalt,
+- 8. Telefonnummer und Emailadresse,
+- 9. Dienstgeber einschließlich Adresse,
+- 10. Beginn der Berufsausübung in der Trainingstherapie,
+- 11. Fachbereich(e) bei Personen gemäß § 40,
+- 12. Beendigung der Berufsausübung in der Trainingstherapie.
+(2) Die gemäß Abs. 1 Z 1 bis 3, 10 bis 12 angeführten Daten sind öffentlich und in geeigneter Weise im Internet allgemein zugänglich kundzumachen.
+(3) Sportwissenschafter/innen, die Tätigkeiten in der Trainingstherapie ausüben, haben sich vor Aufnahme der Tätigkeit beim/bei der Bundesminister/in für Gesundheit zur Eintragung in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen anzumelden und die erforderlichen Nachweise gemäß § 28 Abs. 1 Z 1 bis 3 vorzulegen.
+(3) Der Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch Vorlage einer Strafregisterauskunft zu erbringen. Das ärztliche Zeugnis und die Strafregisterauskunft dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
+(4) Wer die Voraussetzungen des § 28 Abs. 1 Z 1 bis 3 erfüllt, ist vom/von der Bundesminister/in für Gesundheit in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter einzutragen. Personen, die sich gemäß Abs. 2 zur Eintragung angemeldet haben und diese Voraussetzungen nicht erfüllen, ist die Eintragung durch den/die Bundesminister/in für Gesundheit mit Bescheid zu versagen.
+(5) Die Aufnahme der Tätigkeiten in der Trainingstherapie darf erst nach Eintragung in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen aufgenommen werden.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40142506","since":"2012-09-26"} -->
+
+**Änderungsmeldungen**
+§ 33. (1) Sportwissenschafter/innen, die in die Liste eingetragen sind, haben folgende schriftliche Meldungen samt den entsprechenden Nachweisen, binnen eines Monats zu erstatten:
+- 1. Namensänderung,
+- 2. Änderung oder Erwerb von akademischen Graden,
+- 3. Änderung der Staatsangehörigkeit,
+- 4. Änderung des Hauptwohnsitzes oder des gewöhnlichen Aufenthalts,
+- 5. Dienstgeberwechsel,
+- 6. Beendigung der Berufsausübung in der Trainingstherapie.
+(2) Der/Die Bundesminister/in für Gesundheit hat die erforderlichen Änderungen und Ergänzungen in der Liste vorzunehmen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40142507","since":"2012-09-26"} -->
+
+**Trainingstherapieverordnung**
+§ 34. Der/Die Bundesminister/in für Gesundheit hat durch Verordnung
+- 1. die für die Ausübung der Trainingstherapie erforderlichen Mindestanforderungen an die Ausbildung,
+- 2. die für die Ausübung der Trainingstherapie zu erwerbenden Qualifikationen,
+- 3. Universitätsstudien, die gemäß § 30 Abs. 1 Z 1 generell akkreditiert sind,
+festzulegen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40142513","since":"2012-09-26"} -->
+
+**Sportwissenschafter/innen**
+§ 40. (1) Personen, die ein Studium der Sportwissenschaften absolviert haben und in den letzten fünf Jahren vor Inkrafttreten dieses Bundesgesetzes mindestens 36 Monate vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigungen Tätigkeiten in der Trainingstherapie als Hilfsperson (§ 49 Abs. 2 ÄrzteG 1998) ausgeübt haben, sind berechtigt, diese Tätigkeiten im gleichen Fachbereich der Trainingstherapie nach den Bestimmungen dieses Bundesgesetzes weiterhin auszuüben.
+(2) Der/Die Bundesminister/in für Gesundheit hat Personen gemäß Abs. 1 auf Grund der nachgewiesenen Tätigkeit auf Antrag in die Liste gemäß § 32 einzutragen und den jeweiligen Fachbereich zu vermerken.
+(3) Anträge gemäß Abs. 2 sind bis spätestens 30. Juni 2014 beim/bei der Bundesminister/in für Gesundheit einzubringen. Dem Antrag ist
+- 1. der Nachweis eines an einer österreichischen Universität abgeschlossenen oder nostrifizierten Universitätsstudiums „Sportwissenschaften“,
+- 2. der Nachweis der Tätigkeit im jeweiligen Fachbereich gemäß Abs. 1,
+- 3. der Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung und
+- 4. der Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit
+anzuschließen.
+(4) Personen, die ein Studium der Sportwissenschaften absolviert haben und zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Tätigkeiten in der Trainingstherapie ausüben, jedoch die Voraussetzungen des Abs. 1 nicht erfüllen, dürfen Tätigkeiten in der Trainingstherapie gemäß § 27 bis zum Ablauf des 31. Dezember 2015 weiterhin ausüben. Nach diesem Zeitpunkt erlischt die Berechtigung.
