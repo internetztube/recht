@@ -27,15 +27,15 @@ language_status: "official"
 - 7. der orthoptische Dienst.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40049882","since":"2004-02-17","amended_by":"BGBl. I Nr. 7/2004"} -->
+<!-- {"label":"§ 2","id":"NOR40141368","since":"2012-09-26"} -->
 
 **Berufsbild**
 § 2. (1) Der physiotherapeutische Dienst umfaßt die eigenverantwortliche Anwendung aller physiotherapeutischen Maßnahmen nach ärztlicher Anordnung im intra- und extramuralen Bereich, unter besonderer Berücksichtigung funktioneller Zusammenhänge auf den Gebieten der Gesundheitserziehung, Prophylaxe, Therapie und Rehabilitation. Hiezu gehören insbesondere mechanotherapeutische Maßnahmen, wie alle Arten von Bewegungstherapie, Perzeption, manuelle Therapie der Gelenke, Atemtherapie, alle Arten von Heilmassagen, Reflexzonentherapien, Lymphdrainagen, Ultraschalltherapie, weiters alle elektro-, thermo-, photo-, hydro- und balneotherapeutischen Maßnahmen sowie berufsspezifische Befundungsverfahren und die Mitwirkung bei elektrodiagnostischen Untersuchungen. Weiters umfaßt er ohne ärztliche Anordnung die Beratung und Erziehung Gesunder in den genannten Gebieten.
 (2) Der medizinisch-technische Laboratoriumsdienst umfaßt die eigenverantwortliche Ausführung aller Laboratoriumsmethoden nach ärztlicher Anordnung, die im Rahmen des medizinischen Untersuchungs-, Behandlungs- und Forschungsbetriebes erforderlich sind. Hiezu gehören insbesondere klinisch-chemische, hämatologische, immunhämatologische, histologische, zytologische, mikrobiologische, parasitologische, mykologische, serologische und nuklearmedizinische Untersuchungen sowie die Mitwirkung bei Untersuchungen auf dem Gebiet der Elektro-Neuro-Funktionsdiagnostik und der Kardio-Pulmonalen-Funktionsdiagnostik.
-(3) Der radiologisch-technische Dienst umfaßt die eigenverantwortliche Ausführung aller radiologisch-technischen Methoden nach ärztlicher Anordnung bei der Anwendung von ionisierenden Strahlen wie diagnostische Radiologie, Strahlentherapie, Nuklearmedizin und anderer bildgebender Verfahren wie Ultraschall und Kernspinresonanztomographie zur Untersuchung und Behandlung von Menschen sowie zur Forschung auf dem Gebiet des Gesundheitswesens. Weiters umfasst der radiologisch-technische Dienst die Anwendung von Kontrastmitteln nach ärztlicher Anordnung und nur in Zusammenarbeit mit Ärzten (Ärztinnen).
+(3) Der radiologisch-technische Dienst umfaßt die eigenverantwortliche Ausführung aller radiologisch-technischen Methoden nach ärztlicher Anordnung bei der Anwendung von ionisierenden Strahlen wie diagnostische Radiologie, Strahlentherapie, Nuklearmedizin und anderer bildgebender Verfahren wie Ultraschall und Kernspinresonanztomographie zur Untersuchung und Behandlung von Menschen sowie zur Forschung auf dem Gebiet des Gesundheitswesens. Weiters umfasst der radiologisch-technische Dienst die Anwendung von Kontrastmitteln und Radiopharmazeutika nach ärztlicher Anordnung und nur in Zusammenarbeit mit Ärzten (Ärztinnen).
 (4) Der Diätdienst und ernährungsmedizinische Beratungsdienst umfaßt die eigenverantwortliche Auswahl, Zusammenstellung und Berechnung sowie die Anleitung und Überwachung der Zubereitung besonderer Kostformen zur Ernährung Kranker oder krankheitsverdächtiger Personen nach ärztlicher Anordnung einschließlich der Beratung der Kranken oder ihrer Angehörigen über die praktische Durchführung ärztlicher Diätverordnungen innerhalb und außerhalb einer Krankenanstalt; ohne ärztliche Anordnung die Auswahl, Zusammenstellung und Berechnung der Kost für gesunde Personen und Personengruppen oder Personen und Personengruppen unter besonderen Belastungen (zB Schwangerschaft, Sport) einschließlich der Beratung dieser Personenkreise über Ernährung.
 (5) Der ergotherapeutische Dienst umfaßt die eigenverantwortliche Behandlung von Kranken und Behinderten nach ärztlicher Anordnung durch handwerkliche und gestalterische Tätigkeiten, das Training der Selbsthilfe und die Herstellung, den Einsatz und die Unterweisung im Gebrauch von Hilfsmitteln einschließlich Schienen zu Zwecken der Prophylaxe, Therapie und Rehabilitation; ohne ärztliche Anordnung die Beratungs- und Schulungstätigkeit sowohl auf dem Gebiet der Ergonomie als auch auf dem Gebiet des allgemeinen Gelenkschutzes an Gesunden.
-(6) Der logopädisch-phoniatrisch-audiologische Dienst umfaßt die eigenverantwortliche logopädische Befunderhebung und Behandlung von Sprach-, Sprech-, Stimm- und Hörstörungen sowie audiometrische Untersuchungen nach ärztlicher Anordnung.
+(6) Der logopädisch-phoniatrisch-audiologische Dienst umfaßt die eigenverantwortliche logopädische Befunderhebung und Behandlung von Sprach-, Sprech-, Stimm-, Schluck- und Hörstörungen sowie audiometrische Untersuchungen nach ärztlicher oder zahnärztlicher Anordnung.
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
@@ -79,7 +79,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 § 5. Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, ist über Antrag von der auf Grund des Hauptwohnsitzes zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§ 10) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40120603","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 6b","id":"NOR40141370","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Zulassung zur Berufsausübung - EWR**
 § 6b. (1) Qualifikationsnachweise in den gehobenen medizinisch-technischen Diensten, die einem (einer) Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
@@ -88,8 +88,9 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er (sie) drei Jahre den entsprechenden gehobenen medizinisch-technischen Dienst im Hoheitsgebiet dieses Staates rechtmäßig ausgeübt hat.
 (3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
 - 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen oder
-- 2. als Angehörige von gemeinschaftsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern(-innen) zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
+- 2. als Angehörige von unionsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern(-innen) zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
 - 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines (einer) Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines (einer) subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben,
+- 4. über einen Aufenthaltstitel „Blaue Karte EU“ gemäß § 42 NAG verfügen,
 sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
 (4) Der (Die) Bundesminister(in) für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, der einem Diplom gemäß Artikel 11 lit. c, d oder e der Richtlinie 2005/36/EG entspricht, auf Antrag die Zulassung zur Berufsausübung im entsprechenden gehobenen medizinisch-technischen Dienst zu erteilen.
 (5) Die Zulassung zur Berufsausübung ist an die Bedingung der erfolgreichen Absolvierung eines höchstens dreijährigen Anpassungslehrgangs (§ 6c) oder einer Eignungsprüfung (§ 6d) zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung steht dem (der) Antragsteller(in) zu.
@@ -146,7 +147,7 @@ zu beurteilen. Ein Anpassungslehrgang oder eine Eignungsprüfung, der bzw. die m
 (3) Der (Die) Direktor(in) der medizinisch-technischen Akademie oder an Fachhochschulen bzw. Einrichtungen zur Durchführung von Fachhochschul-Bachelorstudiengängen das jeweilige Kollegium hat jährlich spätestens bis zum 15. März des jeweils folgenden Kalenderjahrs einen Bericht an den (die) Bundesminister(in) für Gesundheit, Familie und Jugend über die Anzahl der erfolgreich bzw. nicht erfolgreich absolvierten Anpassungslehrgänge und Eignungsprüfungen zu erstatten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40120604","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40141371","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Berufsausübung**
 § 7. (1) Eine Berufsausübung darf freiberuflich oder
@@ -162,6 +163,7 @@ erfolgen.
 - 2. im Dienstverhältnis zu Privatpersonen ausgeübt werden,
 sofern dieser Tätigkeit eine Meldung gemäß § 7a Abs. 2 zugrunde liegt.
 (4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
+(5) Der logopädisch-phoniatrisch-audiologische Dienst darf auch im Dienstverhältnis zu freiberuflich tätigen Zahnärzten (Zahnärztinnen) ausgeübt werden.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40078427","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
@@ -707,15 +709,16 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 betraut.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40120605","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 35a","id":"NOR40141372","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
 
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 35a. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikel 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
+- 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 134/2002, in der Fassung des Beschlusses Nr. 2/2011 des Gemischten Ausschusses EU-Schweiz vom 30. September 2011 über die Änderung von Anhang III (Gegenseitige Anerkennung von Berufsqualifikationen) dieses Abkommens (2011/702/EU), ABl. Nr. L 277 vom 22.10.2011 S. 20;
 - 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
 - 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
 - 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
+- 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
 in österreichisches Recht umgesetzt.
 
 ## § 35b
@@ -737,7 +740,7 @@ in österreichisches Recht umgesetzt.
 nicht berührt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40130005","since":"2011-07-30","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 36","id":"NOR40141374","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -758,3 +761,4 @@ in Kraft.
 Ergänzungsausbildung und -prüfung“ außer Kraft.
 (11) § 7 Abs. 1 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2008 tritt mit 1. Jänner 2009 in Kraft.
 (12) § 3 Abs. 4 (Anm.: richtig: § 3 Abs. 6), § 6c Abs. 1 Z 3, § 6c Abs. 2, § 6c Abs. 4 Z 2, § 6d Abs. 1, § 6e Abs. 2 und 3 in der Fassung des Qualitätssicherungsrahmengesetzes, BGBl. I Nr. 74/2011, treten mit 1. März 2012 in Kraft.
+(13) § 4 Abs. 3 und 4 und § 35b Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 treten mit 1. Jänner 2013 in Kraft.
