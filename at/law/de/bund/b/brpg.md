@@ -177,7 +177,7 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 § 11c. Prüfungskandidaten, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 bereits zur Berufsreifeprüfung zugelassen wurden, sind hinsichtlich des § 3 Abs. 1a berechtigt, die Berufsreifeprüfung nach der zum Zeitpunkt der Zulassung geltenden Rechtslage zu absolvieren oder im Wege über den Vorsitzenden der zulassenden Prüfungskommission eine neuerliche Zulassung nach Maßgabe der Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2011 zu begehren. Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 noch nicht zugelassene Prüfungskandidaten sind berechtigt, bis zum Ablauf des 31. Dezember 2011 den Antrag zu stellen, die Berufsreifeprüfung nach der am 1. Jänner 2011 geltenden Rechtslage zu absolvieren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40136203","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40141390","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -191,6 +191,7 @@ Der zuständige Bundesminister kann, wenn es im Hinblick auf die Gleichwertigkei
 - 2. § 6 Abs. 1 sowie § 8a Abs. 3, 4, 4a und 4b treten mit 1. April 2016 in Kraft,
 - 3. § 3 Abs. 1a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (8) § 8 Abs. 1a und § 8b Abs. 2 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. § 1 Abs. 1 Z 10 in der genannten Fassung tritt mit 1. September 2013 in Kraft.
+(9) § 1 Abs. 1 Z 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 tritt mit 1. Jänner 2013 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40119275","since":"2010-07-16","amended_by":"BGBl. I Nr. 45/2010"} -->
