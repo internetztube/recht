@@ -82,7 +82,8 @@ language_status: "official"
 § 4. Soweit in dieser Verordnung geschlechtsspezifische Ausdrücke verwendet werden, beziehen sich diese auf Frauen wie Männer gleichermaßen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40113677","since":"2009-12-19","amended_by":"BGBl. II Nr. 458/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40142542","since":"2012-09-26","amended_by":"BGBl. II Nr. 315/2012"} -->
 
 § 5. (1) Diese Verordnung tritt am 2. Juli 2005 in Kraft.
 (2) § 1 Abs. 1a und 2a in der Fassung der Verordnung BGBl. II Nr. 458/2009 tritt mit 1. Jänner 2010 in Kraft.
+(3) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 315/2012 tritt mit 1. Oktober 2012 in Kraft.
