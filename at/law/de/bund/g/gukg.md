@@ -31,15 +31,16 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40113495","since":"2009-12-31","amended_by":"BGBl. I Nr. 130/2009"} -->
+<!-- {"label":"§ 2a","id":"NOR40141356","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
 
-**Umsetzung von Gemeinschaftsrecht**
+**Umsetzung von Unionsrecht**
 § 2a. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle, ABl. Nr. L 311 vom 21.11.2008 S. 1;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89 vom 28.03.2006 S. 30, BGBl. III Nr. 162/2006;
 - 3. die Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 16 vom 23.01.2004 S. 44;
 - 4. die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der berichtigten Fassung, ABl. Nr. L 229 vom 29.06.2004 S. 35;
 - 5. die Richtlinie 2004/83/EG über Mindestnormen für die Anerkennung und den Status von Drittstaatsangehörigen oder Staatenlosen als Flüchtlinge oder als Personen, die anderweitig internationalen Schutz benötigen, und über den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 304 vom 30.09.2004 S. 12, in der berichtigten Fassung, ABl. Nr. L 204 vom 05.08.2005 S 24;
+- 6. die Richtlinie 2009/50/EG über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
 in österreichisches Recht umgesetzt.
 
 ## § 3
@@ -505,7 +506,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 zu enthalten.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40120582","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 28a","id":"NOR40141359","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **EWR-Berufszulassung**
 § 28a. (1) Qualifikationsnachweise im gehobenen Dienst für Gesundheits- und Krankenpflege, die einem Staatsangehörigen eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen.
@@ -514,8 +515,9 @@ zu enthalten.
 - 2. eine Bescheinigung des Staates gemäß Z 1 darüber vorlegt, dass er drei Jahre den entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege im Hoheitsgebiet dieses Staates ausgeübt hat.
 (3) Personen, die nicht Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft sind (Drittstaatsangehörige) und
 - 1. über einen Aufenthaltstitel mit einem Recht auf Niederlassung gemäß §§ 45 bzw. 49 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen,
-- 2. als Angehörige von gemeinschaftsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
+- 2. als Angehörige von unionsrechtlich aufenthaltsberechtigten Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft oder Österreichern zum Aufenthalt berechtigt sind und über eine Aufenthaltskarte gemäß § 54 NAG oder eine Daueraufenthaltskarte gemäß § 54a NAG verfügen oder
 - 3. durch eine österreichische Asylbehörde oder den Asylgerichtshof den Status eines Asylberechtigten gemäß § 3 Asylgesetz 2005, BGBl. I Nr. 100, oder den Status eines subsidiär Schutzberechtigten gemäß § 8 Asylgesetz 2005 oder einen entsprechenden Status nach den vor Inkrafttreten des Asylgesetzes 2005 geltenden asylrechtlichen Bestimmungen zuerkannt erhalten haben,
+- 4. über einen Aufenthaltstitel „Blaue Karte EU“ gemäß § 42 NAG verfügen.
 sind Staatsangehörigen eines EWR-Vertragsstaats in Bezug auf die Anwendung der Richtlinie 2005/36/EG gleichgestellt.
 (4) Der Bundesminister für Gesundheit, Familie und Jugend hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft und Drittstaatsangehörigen gemäß Abs. 3, denen ein Qualifikationsnachweis gemäß §§ 29 oder 30 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege zu erteilen.
 (5) Der Antragsteller hat
@@ -1838,7 +1840,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 § 116a. Die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 6/2004 anhängigen Verfahren gemäß § 10 sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzuschließen.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40130007","since":"2011-07-30","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 117","id":"NOR40141362","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1858,6 +1860,8 @@ in Kraft.
 (10) Die §§ 35 Abs. 1 Z 5 bis 7 und 90 Abs. 1 Z 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2008 treten mit 1. Jänner 2009 in Kraft.
 (11) § 28a Abs. 8 und § 87 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2009 sind auf Bescheide anzuwenden, die nach dem 31. Dezember 2009 erlassen werden.
 (12) § 28 Abs. 4 in der Fassung des Qualitätssicherungsrahmengesetzes, BGBl. I Nr. 74/2011, tritt mit 1. März 2012 in Kraft.
+(13) § 65a Abs. 1 Z 5 und § 65b Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 treten mit 1. März 2012 in Kraft.
+(14) § 3 Abs. 4 und § 15 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 treten mit 1. Jänner 2013 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
