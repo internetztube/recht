@@ -61,6 +61,11 @@ jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nac
 
 § 2e. § 1 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2005 tritt mit 1. Jänner 2006 in Kraft.
 
+## § 2f
+<!-- {"label":"§ 2f","id":"NOR40141380","since":"2012-09-26","amended_by":"BGBl. I Nr. 89/2012"} -->
+
+§ 2f. § 1 Abs. 1 Z 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2012 tritt mit 1. Jänner 2013 in Kraft.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12139626","since":"1996-08-01"} -->
 
