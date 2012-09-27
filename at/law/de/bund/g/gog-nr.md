@@ -195,8 +195,13 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 
 § 20b. Die zuständigen Ausschüsse des Nationalrates sind befugt, die Anwesenheit des Leiters eines gemäß Art. 20 Abs. 2 B-VG weisungsfreien Organs in den Sitzungen der Ausschüsse zu verlangen und diesen zu allen Gegenständen der Geschäftsführung zu befragen.
 
+## § 20c
+<!-- {"label":"§ 20c","id":"NOR40141047","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 20c. Das stellvertretende österreichische Mitglied des Gouverneursrats des Europäischen Stabilitätsmechanismus, das österreichische Mitglied im Direktorium des Europäischen Stabilitätsmechanismus und dessen Stellvertreter sind zur Teilnahme an den Verhandlungen der Ständigen Unterausschüsse in Angelegenheiten des Europäischen Stabilitätsmechanismus gemäß § 32f berechtigt. Sie können in den Debatten auch wiederholte Male, jedoch ohne Unterbrechung eines Redners, das Wort nehmen.
+
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40133173","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
+<!-- {"label":"§ 21","id":"NOR40141040","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
 
 **V. Gegenstände der Verhandlung**
 **§ 21**
@@ -204,6 +209,7 @@ Die Ordner unterstützen den Präsidenten bei der Leitung der Verhandlungen und 
 Selbständige Anträge von Abgeordneten;
 Vorlagen der Bundesregierung;
 Vorlagen über Initiativen und Beschlüsse des Europäischen Rates und des Rates gemäß Art. 23i Abs. 1, 3 und 4 B-VG sowie Art. 23j Abs. 1 B-VG;
+Vorlagen über Vorschläge für Beschlüsse des Europäischen Stabilitätsmechanismus gemäß Art. 50b B-VG;
 Berichte und Anträge des Hauptausschusses gemäß § 31d Abs. 5 und von dessen Ständigem Unterausschuss in Angelegenheiten der Europäischen Union gemäß § 31e Abs. 1;
 Anträge von Abgeordneten auf Erhebung einer Klage gemäß § 26a beim Gerichtshof der Europäischen Union;
 Anträge von Abgeordneten auf Ablehnung einer Initiative oder eines Vorschlags gemäß Art. 23i Abs. 2 B-VG gemäß § 26b;
@@ -225,6 +231,7 @@ Selbständige Anträge von Ausschüssen;
 Berichte von Untersuchungsausschüssen;
 Berichte des Ständigen Unterausschusses des Rechnungshofausschusses (§ 32e Abs. 4);
 Berichte des Hauptausschusses gemäß den besonderen gesetzlichen Bestimmungen.
+Berichte und Anträge des Ständigen Unterausschusses des Budgetausschusses in Angelegenheiten des Europäischen Stabilitätsmechanismus.
 (3) Ferner sind Gegenstände der Verhandlung des Nationalrates:
 Berichte von Enquete-Kommissionen;
 Anfragen und Anfragebeantwortungen;
@@ -241,12 +248,12 @@ Berichte der Bundesregierung und ihrer Mitglieder im Sinne des § 28b Abs. 1 bis
 § 22. Die im § 21 angeführten Gegenstände der Verhandlung mit Ausnahme der Petitionen und Bürgerinitiativen gelten als Bestandteile der Verhandlungen in den öffentlichen Sitzungen des Nationalrates (Art. 33 B-VG). Dasselbe gilt für die Berichte der Ausschüsse beziehungsweise die Minderheitsberichte gemäß § 42 Abs. 4 und die Stellungnahmen gemäß § 42 Abs. 5.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40133174","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
+<!-- {"label":"§ 23","id":"NOR40141041","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
 
 **§ 23**
 (1) Nach Einlangen von Vorlagen der Bundesregierung, Vorlagen über Initiativen und Beschlüsse des Europäischen Rates und des Rates gemäß Art. 23i Abs. 1, 3 und 4 B-VG sowie Art. 23j Abs. 1 B-VG, Gesetzesanträgen des Bundesrates, Volksbegehren, Einsprüchen des Bundesrates, Stenographischen Protokollen über parlamentarische Enqueten, Berichten von Enquete-Kommissionen, Berichten der Bundesregierung und ihrer Mitglieder, Berichten des Rechnungshofes beziehungsweise Bundesrechnungsabschlüssen, Berichten der Volksanwaltschaft sowie schriftlichen Anfragen und schriftlichen Anfragebeantwortungen verfügt der Präsident deren Vervielfältigung sowie Verteilung an die Abgeordneten. Die Vervielfältigung und Verteilung von Berichten der vom Nationalrat oder von Nationalrat und Bundesrat in internationale parlamentarische Organisationen entsendeten Delegierten sowie der an Veranstaltungen der Interparlamentarischen Union teilnehmenden Mitglieder des Nationalrates und des Bundesrates verfügt der Präsident nach Rücksprache mit den Mitgliedern der Präsidialkonferenz zu einem geeignet erscheinenden Zeitpunkt.
 (2) Der Präsident kann von der Vervielfältigung von Verhandlungsgegenständen beziehungsweise von Teilen von Verhandlungsgegenständen nach Rücksprache mit den Mitgliedern der Präsidialkonferenz ausnahmsweise absehen, wenn dies die gebotene Rücksicht auf eine sparsame und zweckmäßige Verwaltung notwendig erscheinen läßt. Er hat jedoch in jedem dieser Fälle zu verfügen, daß die gesamte Vorlage in der Parlamentsdirektion zur Einsichtnahme aufliegt.
-(3) Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und Mitteilungen von Behörden gemäß § 10 Abs. 5, Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates sowie Zuschriften über die Ernennung von Mitgliedern der Bundesregierung und von Staatssekretären werden nicht vervielfältigt und verteilt. Die Vervielfältigung und Verteilung von dem Nationalrat zu übermittelnden Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen in Zusammenhang mit Art. 23c, 23e, 23f Abs. 1 und 3, 23g Abs. 1 und 2, 23h, 23i und 23j B-VG richten sich nach § 31b, jene von Petitionen und Bürgerinitiativen nach § 100 Abs. 5.
+(3) Ersuchen um Zustimmung zur behördlichen Verfolgung von Abgeordneten gemäß § 10 Abs. 2 und Abs. 3 erster Satz, Ersuchen um Entscheidung über das Vorliegen eines Zusammenhanges im Sinne des § 10 Abs. 3 und Mitteilungen von Behörden gemäß § 10 Abs. 5, Anträge von Behörden gemäß Art. 63 Abs. 2 B-VG, Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Nationalrates sowie Zuschriften über die Ernennung von Mitgliedern der Bundesregierung und von Staatssekretären werden nicht vervielfältigt und verteilt. Die Vervielfältigung und Verteilung von dem Nationalrat zu übermittelnden Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen in Zusammenhang mit Art. 23c, 23e, 23f Abs. 1 und 3, 23g Abs. 1 und 2, 23h, 23i und 23j B-VG richten sich nach § 31b, jene von dem Nationalrat zu übermittelnden Vorlagen Dokumente, Berichte, Informationen und Mitteilungen im Zusammenhang mit Art. 50b, 50c und 50d B-VG nach § 74f, jene von Petitionen und Bürgerinitiativen nach § 100 Abs. 5.
 (4) Die schriftlich eingelangten Verhandlungsgegenstände und deren Zuweisungen — mit Ausnahme der Selbständigen Anträge von Ausschüssen sowie der Berichte von Untersuchungsausschüssen und des Hauptausschusses — sind in den Sitzungen des Nationalrates mitzuteilen bzw. vorzunehmen. Dies kann auch durch einen Hinweis auf eine schriftliche, im Sitzungssaal verteilte Unterlage geschehen. Die Mitteilungen über eingelangte Verhandlungsgegenstände (§ 49 Abs. 1 oder 2) haben bei den gemäß Abs. 1 beziehungsweise § 26 Abs. 6 zu vervielfältigenden und zu verteilenden Verhandlungsgegenständen in der auf die Verteilung nächstfolgenden Sitzung, bei den im Abs. 3 aufgezählten Verhandlungsgegenständen in der auf das Einlangen folgenden Sitzung zu erfolgen.
 
 ## § 24
@@ -430,12 +437,12 @@ Wenn der Hauptausschuss nichts anderes beschließt, sind Stellungnahmen und Besc
 (4) Ein verhindertes Ausschußmitglied kann statt durch ein Ersatzmitglied auch durch einen anderen Abgeordneten desselben Klubs nach schriftlicher Meldung beim Obmann des Ausschusses vertreten werden.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40115893","since":"2010-02-12","amended_by":"BGBl. I Nr. 11/2010"} -->
+<!-- {"label":"§ 32a","id":"NOR40141044","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
 
-§ 32a
+**§ 32a**
 (1) Dem insbesondere mit der Vorberatung des Bundesfinanzrahmengesetzes sowie des Bundesfinanzgesetzes betrauten Ausschuss obliegt auch die Mitwirkung an der Haushaltsführung gemäß Art. 51b und 51c Abs. 2 B-VG sowie die Vorberatung der Bundesrechnungsabschlüsse; er kann — bis auf Widerruf — bestimmte Aufgaben einem gemäß § 31 gewählten Ständigen Unterausschuß übertragen, dem auch die Mitwirkung an der Haushaltsführung gemäß Art. 51b und 51c Abs. 2 B-VG obliegt, wenn der Nationalrat vom Bundespräsidenten nach Art. 29 Abs. 1 B-VG aufgelöst wird.
 (2) Die Verhandlungen des Ständigen Unterausschusses sind, soweit er nicht anderes beschließt, vertraulich.
-(3) Der Ausschuß beziehungsweise sein Ständiger Unterausschuß sind auch außerhalb der Tagungen des Nationalrates (§ 46) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
+(3) Der Ausschuß beziehungsweise seine Ständigen Unterausschüsse gemäß Abs. 1 und § 32f sind auch außerhalb der Tagungen des Nationalrates (§ 46) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
 (4) Vorlagen im Sinne des Art. 51b und 51c Abs. 2 B-VG hat der Präsident unmittelbar dem Ausschuß beziehungsweise dem Ständigen Unterausschuß zuzuweisen. Die Frist gemäß Art. 51b Abs. 2 letzter Satz B-VG beginnt mit der Zuweisung des Verhandlungsgegenstandes.
 (5) Bei Vorberatung eines Entwurfes des Bundesfinanzgesetzes kann jeder in der Sitzung des Budgetausschusses stimmberechtigte Abgeordnete an die anwesenden Mitglieder der Bundesregierung kurze und konkrete schriftliche Anfragen stellen, die mit dem Verhandlungsgegenstand in inhaltlichem Zusammenhang stehen. Diese sind vom Obmann bekanntzugeben und dem Amtlichen Protokoll in Kopie beizulegen. Der Befragte hat jedenfalls jedem Fragesteller bis zu fünf Anfragen innerhalb von vier Arbeitstagen nach Übergabe der Anfragen schriftlich zu beantworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Nach Einlangen der schriftlichen Beantwortung beim Präsidenten verfügt dieser die Vervielfältigung sowie die Verteilung an den Fragesteller, die Mitglieder des Budgetausschusses sowie an alle parlamentarischen Klubs.
 
@@ -468,6 +475,59 @@ Wenn der Hauptausschuss nichts anderes beschließt, sind Stellungnahmen und Besc
 (3) Ein Verlangen gemäß Abs. 2 letzter Satz ist unzulässig, wenn zu diesem Gegenstand bereits ein Prüfungsverfahren beim Rechnungshof anhängig ist. Darüber hinaus darf ein solches Verlangen nicht gestellt werden, solange noch ein früheres Verlangen in Durchführung begriffen ist. Werden mehrere Verlangen von Abgeordneten verschiedener Klubs gestellt, hat der Präsident auf angemessene Abwechslung zu achten.
 (4) Der Unterausschuß hat innerhalb von vier Wochen nach Fassung eines Beschlusses gemäß Abs. 2 erster Satz oder nach Einlangen eines Verlangens gemäß Abs. 2 zweiter Satz beim Präsidenten des Nationalrates die Beratung aufzunehmen und innerhalb von weiteren sechs Monaten einen Bericht an den Rechnungshofausschuß zu erstatten. Der Rechnungshofausschuß kann beschließen, diesen Bericht als Verhandlungsgegenstand dem Nationalrat vorzulegen.
 (5) Für diesen Unterausschuß gelten die Bestimmungen über Organisation und Verfahren der Unterausschüsse sowie die Bestimmungen des § 32b Abs. 2.
+
+## § 32f
+<!-- {"label":"§ 32f","id":"NOR40143200","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 32f. (1) Der Budgetausschuss wählt gemäß Art. 50d Abs. 3 B-VG
+(Anm.: Z 1 tritt in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind.)
+- 2. einen ständigen Unterausschuss, der mit der Mitwirkung in allen anderen, nach diesem Bundesgesetz geregelten Angelegenheiten des Europäischen Stabilitätsmechanismus und der Vorberatung von Vorlagen gemäß § 74d Abs. 1 (Ständiger Unterausschuss in ESM-Angelegenheiten)
+betraut ist. Jedem Unterausschuss muss mindestens ein Mitglied jeder im Hauptausschuss des Nationalrates vertretenen Partei angehören. Für die Ständigen Unterausschüsse gelten die Bestimmungen über die Organisation und Verfahren der Unterausschüsse, sofern in den folgenden Absätzen und in den §§ 32g bis 32k nichts anderes bestimmt ist. Eine Unterbrechung der Sitzung ist abweichend von § 34 Abs. 4 jedoch nur im Rahmen der für die Beschlussfassung auf der Ebene des Europäischen Stabilitätsmechanismus maßgeblichen Fristvorgaben zulässig.
+(2) Die Verhandlungen der Ständigen Unterausschüsse sind abgesehen von der Vorberatung von Vorlagen gemäß § 74d Abs. 1 und soweit diese nicht anderes beschließen, vertraulich. Sie sind jedenfalls vertraulich, wenn dies gemäß § 74g Abs. 1 erforderlich ist.
+(Anm.: Abs. 3 tritt in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind.)
+
+## § 32g
+<!-- {"label":"§ 32g","id":"NOR40141049","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 32g. (1) Ein Ständiger Unterausschuss gemäß § 32f ist vom Vorsitzenden so einzuberufen, dass er in angemessener Frist zusammentreten kann, wenn dies der zuständige Bundesminister oder 20 Mitglieder des Nationalrates verlangen, wobei jeder Abgeordnete ein solches Verlangen nur einmal im Jahr unterstützen darf. Dabei berücksichtigt der Vorsitzende die für die Beschlussfassung auf der Ebene des Europäischen Stabilitätsmechanismus maßgeblichen Fristvorgaben. Wenn der Vorsitzende die Einberufung nicht fristgerecht vornimmt, ist diese vom Präsidenten vorzunehmen.
+(2) Abgesehen von § 34 Abs. 4 ist eine Vorlage gemäß § 74e auf die Tagesordnung eines Ständigen Unterausschusses gemäß § 32f zu setzen, wenn dies
+- 1. der zuständige Bundesminister oder
+- 2. 20 Mitglieder des Nationalrates
+verlangt bzw. verlangen. Abgeordnete desselben Klubs können nur ein solches Verlangen stellen.
+(3) Eine Wortmeldung eines Abgeordneten in Verhandlungen eines Ständigen Unterausschusses gemäß § 32f darf 20 Minuten nicht übersteigen, sofern ein Ständiger Unterausschuss gemäß § 32f nicht anderes beschließt.
+
+## § 32h
+<!-- {"label":"§ 32h","id":"NOR40141050","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 32h. (1) Der Ständige Unterausschuss in ESM-Angelegenheiten kann aufgrund einer Vorlage gemäß § 74e Abs. 1 Z 1 und 2 den österreichischen Vertreter im Europäischen Stabilitätsmechanismus ermächtigen,
+- 1. einer Veränderung des genehmigten Stammkapitals und einer Anpassung des maximalen Darlehensvolumens des Europäischen Stabilitätsmechanismus nach Art. 10 Abs. 1 Vertrag zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag),
+- 2. einem Abruf von genehmigtem nicht eingezahlten Stammkapital nach Art. 9 Abs. 1 ESM-Vertrag,
+- 3. wesentlichen Änderungen der Regelungen und Bedingungen für Kapitalabrufe nach Art. 9 Abs. 4 ESM-Vertrag,
+- 4. einer Annahme einer Vereinbarung über die Finanzhilfefazilität nach Art. 13 Abs. 3 Satz 3 ESM-Vertrag und einer entsprechenden Absichtserklärung (Memorandum of Understanding) nach Art. 13 Abs. 4 ESM-Vertrag und
+- 5. einer Entscheidung über die Bereitstellung zusätzlicher Instrumente ohne Änderung des Gesamtfinanzierungsvolumens einer bestehenden Finanzhilfefazilität sowie wesentlichen Änderungen der Bedingungen der Finanzhilfefazilität
+zuzustimmen oder sich bei der Beschlussfassung zu enthalten. Ohne eine solche Ermächtigung muss der österreichische Vertreter den Vorschlag für einen Beschluss ablehnen.
+(2) Erfordert die besondere Dringlichkeit eine unverzügliche Beschlussfassung gemäß Abs. 1 Z 4 und 5, so hat der zuständige Bundesminister in der diesbezüglichen Vorlage ausdrücklich darauf hinzuweisen und die Gründe für die besondere Dringlichkeit sowie die maßgeblichen Fristvorgaben auf Ebene des Europäischen Stabilitätsmechanismus für dessen Behandlung anzugeben.
+(3) Der Vorsitzende hat den Ständigen Unterausschuss in ESM-Angelegenheiten in den Fällen des Abs. 2 unverzüglich gemäß § 32g Abs. 1 einzuberufen und die Vorlage auf die Tagesordnung zu stellen.
+(4) In einer auf die Annahme eines Beschlusses gemäß Abs. 1 Z 4 und 5 in den Organen des ESM folgenden Sitzung des Nationalrates findet eine ESM-Erklärung von Mitgliedern der Bundesregierung gemäß § 74d Abs. 4 statt.
+
+## § 32i
+<!-- {"label":"§ 32i","id":"NOR40141051","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 32i. (1) Der Ständige Unterausschuss in ESM-Angelegenheiten kann zu Vorlagen gemäß § 74d Abs. 1 und § 74e Abs. 1 Z 1 und 2 sowie zu Vorlagen, Dokumenten und Vorschlägen für Beschlüsse gemäß § 1 ESM-Informationsordnung auch wiederholt Stellungnahmen gemäß Art. 50c Abs. 1 B-VG abgeben.
+(2) Im Fall der Erstattung einer Stellungnahme gemäß Abs. 1 hat der österreichische Vertreter im Europäischen Stabilitätsmechanismus diese bei Verhandlungen und Abstimmungen zu berücksichtigen. Der zuständige Bundesminister hat dem Ständigen Unterausschuss in ESM-Angelegenheiten nach der Abstimmung unverzüglich Bericht zu erstatten und ihm gegebenenfalls die Gründe mitzuteilen, aus denen der österreichische Vertreter die Stellungnahme nicht berücksichtigt hat.
+(3) Der Ständige Unterausschuss in ESM-Angelegenheiten kann Berichte gemäß Abs. 2 zur Kenntnis nehmen oder die Kenntnisnahme verweigern.
+
+## § 32j
+<!-- {"label":"§ 32j","id":"NOR40141052","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 32j. (1) Vor Eingang in die Debatte über eine Vorlage gemäß § 74d Abs. 1 und § 74e Abs. 1 kann der Vorsitzende dem zuständigen Bundesminister bzw. dem österreichischen Vertreter im Europäischen Stabilitätsmechanismus gemäß § 20c das Wort zu einem einleitenden Bericht über die Vorlage und dessen Haltung dazu erteilen.
+(2) Nach Eröffnung der Debatte kann jedes Mitglied des Ständigen Unterausschusses in ESM-Angelegenheiten schriftlich Anträge auf Stellungnahme gemäß § 32i einbringen.
+(3) Der Präsident des Nationalrates hat
+- 1. Beschlüsse gemäß § 32h unverzüglich an die Mitglieder der Bundesregierung, und
+- 2. Stellungnahmen gemäß § 32i unverzüglich an den zuständigen Bundesminister
+zu übermitteln. Sofern der Ständige Unterausschuss in ESM-Angelegenheiten nichts anderes beschließt, sind Beschlüsse gemäß § 32h und Stellungnahmen gemäß § 32i gemäß § 39 Abs. 1 zu verlautbaren.
+(4) Sofern die Beratungen und die Beschlussfassung des Ständigen Unterausschusses in ESM-Angelegenheiten vertraulich sind, hat eine Verteilung oder eine Verlautbarung gemäß Abs. 3 solange zu unterbleiben, bis die Gründe für die Vertraulichkeit entfallen sind. Über den Zeitpunkt einer solchen Verlautbarung entscheidet der Ständige Unterausschuss mit Beschluss.
+(5) Der Ständige Unterausschuss in ESM-Angelegenheiten kann mit Ausnahme der Dringlichkeitsfälle gemäß § 32h Abs. 2 beschließen, dass eine Vorlage gemäß § 32h Z 1 bis 5 bzw. § 32i vom Nationalrat verhandelt wird. In diesem Fall hat der Ständige Unterausschuss einen Bericht zu erstatten, der Beschlussempfehlungen gemäß § 32h und Anträge gemäß Abs. 2 sowie Anträge gemäß § 27 Abs. 3 enthalten kann.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40133183","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
@@ -955,6 +1015,48 @@ gewidmet. § 31d Abs. 5 bleibt unberührt.
 (3) EU-Erklärungen von Mitgliedern der Bundesregierung finden zweimal pro Jahr in zeitlicher Nähe zu einer Tagung des Europäischen Rates statt. Sie dienen der Information des Nationalrates über Themen des Europäischen Rates, deren Auswirkungen auf Österreich und die Positionen der Österreichischen Bundesregierung dazu.
 (4) EU-Erklärungen sollen insgesamt nicht länger als 25 Minuten dauern. Jedem Redner kommt in der darauf folgenden Debatte eine Redezeit von zehn Minuten und jedem Klub eine Gesamtredezeit von insgesamt 25 Minuten zu.
 (5) In der Debatte über eine EU-Erklärung dürfen nur Entschließungsanträge gestellt werden.
+
+## § 74c
+<!-- {"label":"§ 74c","id":"NOR40141054","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+**Xc. Besondere Bestimmungen für die Mitwirkung des Nationalrates in Angelegenheiten des Europäischen Stabilitätsmechanismus**
+§ 74c. Der Nationalrat wirkt in Angelegenheiten des Europäischen Stabilitätsmechanismus gemäß Art. 50b, 50c und 50d Abs. 2 B-VG mit.
+
+## § 74d
+<!-- {"label":"§ 74d","id":"NOR40141055","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 74d. (1) Der Nationalrat kann aufgrund einer Vorlage der Bundesregierung den österreichischen Vertreter im Europäischen Stabilitätsmechanismus gemäß Art. 50b B-VG ermächtigen,
+- 1. einem Vorschlag für einen Beschluss, einem Mitgliedstaat grundsätzlich Finanzhilfe zu gewähren und
+- 2. Änderungen der Finanzhilfeinstrumente
+zuzustimmen oder sich bei der Beschlussfassung zu enthalten. Ohne Ermächtigung des Nationalrates muss der österreichische Vertreter den Beschlussvorschlag ablehnen.
+(2) Erfordert die besondere Dringlichkeit eine unverzügliche Beschlussfassung gemäß Abs. 1 Z 1, so kann der zuständige Bundesminister den Nationalrat unverzüglich befassen. Im Vorschlag für einen Beschluss gemäß Abs. 1 Z 1 sind die Gründe für die besondere Dringlichkeit und die maßgeblichen Fristvorgaben auf Ebene des Europäischen Stabilitätsmechanismus für dessen Behandlung anzugeben. Der Präsident weist eine solche Vorlage sofort nach Einlangen dem Ständigen Unterausschuss in ESM-Angelegenheiten gemäß § 32f Abs. 1 Z 2 zu.
+(3) Der Vorsitzende hat den Ständigen Unterausschuss in ESM-Angelegenheiten in den Fällen des Abs. 2 unverzüglich gemäß § 32g Abs. 1 einzuberufen und die Vorlage auf die Tagesordnung zu stellen. Auf Vorschlag des Vorsitzenden oder auf Antrag eines Abgeordneten kann der Ständige Unterausschuss beschließen, dass er aufgrund der besonderen Dringlichkeit die nach diesem Bundesgesetz dem Nationalrat zustehenden Befugnisse wahrnimmt. Ein solcher Beschluss ist gemeinsam mit dem Beschluss gemäß Abs. 1 Z 1 unverzüglich gemäß § 39 Abs. 1 zu verlautbaren.
+(4) In der auf die Beschlussfassung gemäß Abs. 3 folgenden Sitzung des Nationalrates findet eine ESM-Erklärung von Mitgliedern der Bundesregierung mit anschließender Debatte statt. Sie dient der Information des Nationalrates über den Beschluss, die Gründe für dessen Dringlichkeit und die Auswirkungen auf Österreich. In der Debatte über einen solchen Beschluss dürfen nur Entschließungsanträge gestellt werden.
+
+## § 74e
+<!-- {"label":"§ 74e","id":"NOR40143201","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 74e. (1) Gegenstände der Verhandlungen des Ständigen Unterausschusses in ESM-Angelegenheiten gemäß § 32f Abs. 1 Z 2 sind
+- 1. Vorlagen betreffend Beschlüsse gemäß Art. 50b Z 2 B-VG,
+- 2. Vorlagen des zuständigen Bundesministers betreffend Beschlüsse im Rahmen des Europäischen Stabilitätsmechanismus gemäß § 32h Abs. 1 Z 3 bis 5,
+- 3. Informationen, Dokumente und Vorschläge für Beschlüsse gemäß den Bestimmungen der ESM-Informationsordnung sowie alle von Organen des Europäischen Stabilitätsmechanismus den nationalen Parlamenten direkt zugeleiteten Dokumente und
+- 4. Berichte des zuständigen Bundesministers gemäß § 32i Abs. 2.
+(Anm.: Abs. 2 tritt in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind.)
+
+## § 74f
+<!-- {"label":"§ 74f","id":"NOR40143202","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 74f. (1) Nach Einlangen von Vorlagen gemäß § 74d Abs. 1 und 2 verfügt der Präsident deren unverzügliche Vervielfältigung und Verteilung an die Abgeordneten. Er weist Vorlagen gemäß § 74d Abs. 1 dem Ständigen Unterausschuss in ESM-Angelegenheiten zur Vorberatung zu.
+(2) Nach Einlangen von Vorlagen gemäß § 74e Abs. 1 verfügt der Präsident deren unverzügliche Vervielfältigung und Verteilung an die Mitglieder des Ständigen Unterausschusses in ESM-Angelegenheiten und weist diese unmittelbar diesem zu.
+(3) Berichte des zuständigen Bundesministers gemäß Art. 50c Abs. 3 B-VG in Verbindung mit § 6 ESM-Informationsordnung werden vom Präsidenten dem Budgetausschuss zur Enderledigung zugewiesen. Die Bestimmungen über die Behandlung von Berichten der Bundesregierung und ihrer Mitglieder gemäß § 28b Abs. 2 und 4 finden keine Anwendung.
+(Anm.: Abs. 4 tritt in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind.)
+(5) Die Bundesregierung bzw. der zuständige Bundesminister können Vorlagen und Berichte gemäß § 74d Abs. 1 und 2 sowie § 74e bis zum Beginn der Abstimmung in einem Ständigen Unterausschuss gemäß § 32f ändern oder zurückziehen. § 25 gilt unter Maßgabe von Abs. 2 und 4 sinngemäß.
+
+## § 74g
+<!-- {"label":"§ 74g","id":"NOR40141058","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+§ 74g. (1) Die Mitglieder der Bundesregierung und der Nationalrat beachten die Sicherheitseinstufung der Organe des Europäischen Stabilitätsmechanismus über eine besondere Vertraulichkeit der Vorlagen, Dokumente, Berichte und Vorschläge für Beschlüsse im Rahmen des Europäischen Stabilitätsmechanismus.
+(2) Für die Unterrichtung über weitere Vorlagen und Dokumente zu Maßnahmen im Rahmen des Europäischen Stabilitätsmechanismus und den Umgang mit diesen gelten die „Bestimmungen für die Unterrichtung und den Umgang mit Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen im Rahmen des Europäischen Stabilitätsmechanismus“ (ESM-Informationsordnung), die als Anlage 3 zu diesem Bundesgesetz einen Bestandteil desselben bilden.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40133185","since":"2012-01-01","amended_by":"BGBl. I Nr. 114/2011"} -->
@@ -1450,3 +1552,52 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 § 7. (1) Der Präsident des Nationalrates kann Vorschriften über die bei der Übermittlung und Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union zu beachtenden technischen Anforderungen sowie deren Kennzeichnung zur Wahrung der Vertraulichkeit erlassen.
 (2) Der Präsident des Nationalrates kann im Einzelfall nach Beratung in der Präsidialkonferenz von § 3 Z 2 bis 6 abweichende Regelungen hinsichtlich des Umganges mit und der Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union erlassen.
 § 8. Der Parlamentsdirektion obliegt die Erteilung von Auskünften über den Zugang der Öffentlichkeit zu Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union.
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40143203","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+
+**Anlage 3 zum GOG**
+**Bestimmungen für die Unterrichtung und den Umgang mit Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen im Rahmen des Europäischen Stabilitätsmechanismus**
+**(ESM-Informationsordnung)**
+§ 1. Der zuständige Bundesminister hat den Nationalrat unverzüglich über alle Maßnahmen im Rahmen des Europäischen Stabilitätsmechanismus zu unterrichten, die die Haushaltsführung des Bundes berühren. Die Unterrichtung erfolgt insbesondere durch Informationen, Dokumente und Vorschläge für Beschlüsse betreffend
+- 1. die Auflösung des Notfallreservefonds gemäß Art. 4 Abs. 4 Vertrag zur Einrichtung des Europäischen Stabilitätsmechanismus (ESM-Vertrag),
+- 2. Schlussfolgerungen von Europäischer Kommission und EZB gemäß Art. 4 Abs. 4 ESM-Vertrag,
+- 3. Kapitalabrufe gemäß Art. 9 Abs. 1 und 2 sowie Regeln für Kapitalabrufe gemäß Art. 9 Abs. 4 ESM-Vertrag,
+- 4. Veränderungen des genehmigten Stammkapitals und Anpassung des maximalen Darlehensvolumens gemäß Art. 10 Abs. 1 ESM-Vertrag,
+- 5. Regeln für Kapitalveränderungen gemäß Art. 10 Abs. 2 ESM-Vertrag
+- 6. Anträgen und Analysen gemäß Art. 13 Abs. 1 ESM-Vertrag,
+- 7. die grundsätzliche Gewährung von Stabilitätshilfe durch den ESM gemäß Art. 13 Abs. 2 ESM-Vertrag,
+- 8. die Annahme einer Vereinbarung über die Finanzhilfefazilität nach Art. 13 Abs. 3 ESM-Vertrag,
+- 9. Absichtserklärungen (Memorandum of Understanding) nach Art. 13 Abs. 3 ESM-Vertrag,
+- 10. Berichte nach Art. 13 Abs. 7 ESM-Vertrag,
+- 11. Leitlinien gemäß Art. 14. Abs. 4, Art. 15 Abs. 4, Art. 16 Abs. 4, Art. 17 Abs. 4, Art. 18 Abs. 5 ESM-Vertrag,
+- 12. Beibehaltung der Kreditlinien gemäß Art. 14 Abs. 5 ESM-Vertrag,
+- 13. Untersuchungen gemäß Art. 14 Abs. 6 ESM-Vertrag,
+- 14. Auszahlungen gemäß Art. 15 Abs. 5, Art. 16 Abs. 5, Art. 17 Abs. 5 ESM-Vertrag,
+(Anm.: Z 15 tritt in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind.)
+- 16. Preisgestaltungsleitlinien gemäß Art. 20 Abs. 2 ESM-Vertrag,
+- 17. die Dividendenausschüttung und Dividendenleitlinien gemäß Art. 23 ESM-Vertrag
+- 18. Leitlinien und Vorschriften für Reservefonds gemäß Art. 24 Abs. 3 und 4 ESM-Vertrag,
+- 19. die Feststellung des Jahresabschlusses gemäß Art. 27 Abs. 1 ESM-Vertrag,
+- 20. Quartalsabschlüsse gemäß Art. 27 Abs. 2 ESM-Vertrag,
+- 21. die Übertragung der EFSF-Hilfen gemäß Art. 40 Abs. 1 und 2 ESM-Vertrag und
+- 22. Anträge auf Beitritt zum Europäischen Stabilitätsmechanismus gemäß Art. 44 ESM-Vertrag.
+§ 2. Der zuständige Bundesminister unterrichtet den Nationalrat weiters nach erfolgter Beschlussfassung in den Organen des Europäischen Stabilitätsmechanismus über
+- 1. die Bestellung des Vorsitzenden des Gouverneursrates gemäß Art. 5 Abs. 2 ESM-Vertrag,
+- 2. die Übertragung von Aufgaben gemäß Art. 5 Abs. 6 lit. m ESM-Vertrag,
+- 3. die Annahme der Satzung und Geschäftsordnungen gemäß Art. 5 Abs. 7 lit. c ESM-Vertrag,
+- 4. die Ernennung und Beendigung der Amtszeit des Geschäftsführenden Direktors gemäß Art. 7 ESM-Vertrag,
+- 5. Maßnahmen zur Beitreibung einer Schuld gemäß Art. 25 Abs. 2 und 3 ESM-Vertrag,
+- 6. die Ernennung der Mitglieder des Prüfungsausschusses gemäß Art. 30 Abs. 1 ESM-Vertrag,
+- 7. die Aufhebung der Immunität der österreichischen Vertreter in den Organen des Europäischen Stabilitätsmechanismus gemäß Art. 35 Abs. 2 ESM-Vertrag,
+- 8. die Anhängigmachung von Streitigkeiten beim Gerichtshof der Europäischen Union gemäß Art. 37 Abs. 3 ESM-Vertrag und
+- 9. Anpassungen gemäß Art. 44 ESM-Vertrag.
+§ 3. (1) Sobald feststeht, dass eine Vorlage gemäß § 74d Abs. 1 Z 1 Geschäftsordnungsgesetz betreffend einen Vorschlag für einen Beschluss einem Mitgliedstaat grundsätzlich Finanzhilfe zu gewähren in einer Sitzung des Ständigen Unterausschusses in ESM-Angelegenheiten als Tagesordnungspunkt behandelt werden soll, hat der zuständige Bundesminister dem Nationalrat im Wege des Präsidenten eine schriftliche Information mit einer Einschätzung des Antrags aus österreichischer Sicht zu übermitteln.
+(2) Die Übermittlung hat spätestens zwei Tage vor der geplanten Behandlung im Ständigen Unterausschuss in ESM-Angelegenheiten zu erfolgen.
+§ 4. Gleichzeitig mit dem jeweiligen Dokument gemäß § 1 und 2 sind Angaben zum Datum und Status des Dokuments sowie zur Sicherheitseinstufung durch Organe des Europäischen Stabilitätsmechanismus zu übermitteln.
+§ 5. (1) Nach Einlangen von Dokumenten gemäß § 1 bis 3 verfügt der Präsident deren unverzügliche Vervielfältigung und Verteilung an die Mitglieder des Ständigen Unterausschusses in ESM-Angelegenheiten sowie an jeweils eine von den Klubs namhaft gemachte Person, für die die Nennung einer Vertretung zulässig ist.
+(Anm.: Abs. 2 tritt in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind.)
+§ 6. Der zuständige Bundesminister hat dem Nationalrat gemäß Art. 50c Abs. 3 B-VG jeweils binnen einem Monat nach Ablauf des Kalendervierteljahres einen Bericht über die im Rahmen des Europäischen Stabilitätsmechanismus getroffenen Maßnahmen vorzulegen, in dem diese beschrieben und erläutert werden.
+§ 7. Vorlagen und Berichte gemäß § 74e Abs. 1 und 2 Geschäftsordnungsgesetz sowie Berichte gemäß Art. 50c Abs. 3 B-VG werden auch an jeweils eine von den Klubs namhaft gemachte Person, für die die Nennung einer Vertretung zulässig ist, verteilt.
+§ 8. Die gemäß § 5 und 7 von den Klubs namhaft gemachten Personen sowie die zuständigen Bediensteten der Parlamentsdirektion sind vom Präsidenten über die Wahrung der Vertraulichkeit zu belehren.
+§ 9. Informationen, Dokumente und Vorschläge für Beschlüsse gemäß § 1 und 2, die gemäß der Sicherheitseinstufung durch Organe des Europäischen Stabilitätsmechanismus nicht der Öffentlichkeit zugänglich sind, können der Öffentlichkeit zur Verfügung gestellt werden, wenn die Gründe für die Vertraulichkeit entfallen sind. Über den Zeitpunkt einer solchen Verlautbarung entscheiden die zuständigen Ständigen Unterausschüsse gemäß § 32f Geschäftsordnungsgesetz mit Beschluss.
