@@ -683,6 +683,34 @@ erfolgt.
 (4) Staatsverträge gemäß Abs. 1 Z 2 dürfen unbeschadet des Art. 44 Abs. 3 nur mit Genehmigung des Nationalrates und mit Zustimmung des Bundesrates abgeschlossen werden. Diese Beschlüsse bedürfen jeweils der Anwesenheit von mindestens der Hälfte der Mitglieder und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
 (5) Der Nationalrat und der Bundesrat sind von der Aufnahme von Verhandlungen über einen Staatsvertrag gemäß Abs. 1 unverzüglich zu unterrichten.
 
+## Art. 50a
+<!-- {"label":"Art. 50a","id":"NOR40140920","since":"2012-09-27","amended_by":"BGBl. I Nr. 65/2012"} -->
+
+Artikel 50a. Der Nationalrat wirkt in Angelegenheiten des Europäischen Stabilitätsmechanismus mit.
+
+## Art. 50b
+<!-- {"label":"Art. 50b","id":"NOR40140921","since":"2012-09-27","amended_by":"BGBl. I Nr. 65/2012"} -->
+
+Artikel 50b. Ein österreichischer Vertreter im Europäischen Stabilitätsmechanismus darf
+- 1. einem Vorschlag für einen Beschluss, einem Mitgliedstaat grundsätzlich Stabilitätshilfe zu gewähren,
+- 2. einer Veränderung des genehmigten Stammkapitals und einer Anpassung des maximalen Darlehensvolumens des Europäischen Stabilitätsmechanismus sowie einem Abruf von genehmigtem nicht eingezahlten Stammkapital und
+- 3. Änderungen der Finanzhilfeinstrumente
+nur zustimmen oder sich bei der Beschlussfassung enthalten, wenn ihn der Nationalrat auf Grund eines Vorschlages der Bundesregierung dazu ermächtigt hat. In Fällen besonderer Dringlichkeit kann der zuständige Bundesminister den Nationalrat befassen. Ohne Ermächtigung des Nationalrates muss der österreichische Vertreter den Vorschlag für einen solchen Beschluss ablehnen.
+
+## Art. 50c
+<!-- {"label":"Art. 50c","id":"NOR40140922","since":"2012-09-27","amended_by":"BGBl. I Nr. 65/2012"} -->
+
+Artikel 50c. (1) Der zuständige Bundesminister hat den Nationalrat unverzüglich in Angelegenheiten des Europäischen Stabilitätsmechanismus gemäß den Bestimmungen des Bundesgesetzes über die Geschäftsordnung des Nationalrates zu unterrichten. Durch das Bundesgesetz über die Geschäftsordnung des Nationalrates sind Stellungnahmerechte des Nationalrates vorzusehen.
+(2) Hat der Nationalrat rechtzeitig eine Stellungnahme in Angelegenheiten des Europäischen Stabilitätsmechanismus erstattet, so hat der österreichische Vertreter im Europäischen Stabilitätsmechanismus diese bei Verhandlungen und Abstimmungen zu berücksichtigen. Der zuständige Bundesminister hat dem Nationalrat nach der Abstimmung unverzüglich Bericht zu erstatten und ihm gegebenenfalls die Gründe mitzuteilen, aus denen der österreichische Vertreter die Stellungnahme nicht berücksichtigt hat.
+(3) Der zuständige Bundesminister berichtet dem Nationalrat regelmäßig über die im Rahmen des Europäischen Stabilitätsmechanismus getroffenen Maßnahmen.
+
+## Art. 50d
+<!-- {"label":"Art. 50d","id":"NOR40140923","since":"2012-09-27","amended_by":"BGBl. I Nr. 65/2012"} -->
+
+Artikel 50d. (1) Das Nähere zu den Art. 50b und 50c Abs. 2 und 3 bestimmt das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+(2) Durch das Bundesgesetz über die Geschäftsordnung des Nationalrates können weitere Zuständigkeiten des Nationalrates zur Mitwirkung an der Ausübung des Stimmrechtes durch österreichische Vertreter im Europäischen Stabilitätsmechanismus vorgesehen werden.
+(3) Zur Mitwirkung in Angelegenheiten des Europäischen Stabilitätsmechanismus wählt der mit der Vorberatung von Bundesfinanzgesetzen betraute Ausschuss des Nationalrates ständige Unterausschüsse. Jedem dieser ständigen Unterausschüsse muss mindestens ein Mitglied jeder im Hauptausschuss des Nationalrates vertretenen Partei angehören. Zuständigkeiten des Nationalrates nach Abs. 2, Art. 50b und 50c können durch das Bundesgesetz über die Geschäftsordnung des Nationalrates diesen ständigen Unterausschüssen übertragen werden. Das Bundesgesetz über die Geschäftsordnung des Nationalrates hat Vorsorge zu treffen, dass die ständigen Unterausschüsse jederzeit einberufen werden und zusammentreten können. Wird der Nationalrat nach Art. 29 Abs. 1 vom Bundespräsidenten aufgelöst, so obliegt den ständigen Unterausschüssen die Mitwirkung in Angelegenheiten des Europäischen Stabilitätsmechanismus.
+
 ## Art. 51
 <!-- {"label":"Art. 51","id":"NOR40094602","since":"2009-01-01","amended_by":"BGBl. I Nr. 1/2008"} -->
 
