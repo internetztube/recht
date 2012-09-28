@@ -18,11 +18,12 @@ language_status: "official"
 § 1. Bei den im § 2 angeführten Umsätzen wird die Steuer vom Leistungsempfänger geschuldet, wenn dieser Unternehmer ist. Der leistende Unternehmer haftet für diese Steuer.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40087859","since":"2007-06-16"} -->
+<!-- {"label":"§ 2","id":"NOR40142548","since":"2012-09-28","amended_by":"BGBl. II Nr. 320/2012"} -->
 
 § 2. Es handelt sich um folgende Umsätze:
 - 1. Die Lieferung der in der Anlage aufgezählten Gegenstände.
-- 2. Die sonstigen Leistungen in Form des Sortierens, Zerschneidens, Zerteilens (einschließlich der Demontage) und des Pressens der in der Anlage zu Z 1 genannten Gegenstände.
+- 2. Die sonstigen Leistungen in Form des Sortierens, Zerschneidens, Zerteilens (einschließlich der Demontage) und des Pressens der in der Z 3 sowie in der Anlage zu Z 1 genannten Gegenstände.
+- 3. Die Lieferung von Bruchgold, das offensichtlich nicht mehr dem ursprünglichen Zweck entsprechend wieder verwendet werden soll, sowie die Lieferung von aus solchem Bruchgold hergestellten Barren oder Granulaten. Dies gilt sinngemäß auch für andere Edelmetalle. Unter Bruchgold ist jeglicher Goldschmuck sowie sonstige Objekte aus Gold, die zerbrochen, zerstört oder beschädigt sind und somit nicht mehr für ihren ursprünglichen Zweck verwendet werden können, zu verstehen, wie beispielsweise alte Ketten, Ringe und andere nicht mehr getragene Schmuckgegenstände, Besteck, Münzen, goldene Federspitzen, defekte Goldbarren, aber auch Zahngoldabfälle (Dentallegierungen) oder sonstige Edelmetallreste in jeder Form.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40087860","since":"2007-06-16"} -->
@@ -30,9 +31,10 @@ language_status: "official"
 § 3. Unter § 2 Z 1 fällt auch die Lieferung von Zusammensetzungen (Mischungen) aus den in der Anlage zu § 2 Z 1 genannten Gegenständen oder in Verbindung mit anderen Gegenständen (zB Verbundstoffe), wenn das Entgelt überwiegend für die in der Anlage zu § 2 Z 1 genannten Gegenstände geleistet wird. Dasselbe gilt für die Lieferung der genannten Gegenstände, nachdem sie gereinigt, sortiert, geschnitten, fragmentiert oder gepresst wurden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40087861","since":"2007-06-16"} -->
+<!-- {"label":"§ 4","id":"NOR40142549","since":"2012-09-28","amended_by":"BGBl. II Nr. 320/2012"} -->
 
-§ 4. Die Verordnung ist auf Umsätze anzuwenden, die nach dem 30. Juni 2007 ausgeführt werden.
+§ 4. (1) Die Verordnung ist auf Umsätze anzuwenden, die nach dem 30. Juni 2007 ausgeführt werden.
+(2) § 2 Z 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 320/2012 ist auf Umsätze anzuwenden, die nach dem 30. September 2012 ausgeführt werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40087862","since":"2007-06-16"} -->
