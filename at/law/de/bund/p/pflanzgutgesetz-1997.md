@@ -13,7 +13,7 @@ language_status: "official"
 # Pflanzgutgesetz 1997
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40009051","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40109961","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz gilt für das Inverkehrbringen von
 - 1. Pflanzgut von Zierpflanzen, das zur Gewinnung von Erzeugnissen für Zierzwecke bestimmt ist, auch wenn es unter die Z 2 und 3 dieses Absatzes sowie Abs. 2 Z 1 bis 3 fällt,
 - 2. Pflanzgut von Gemüsearten der im Anhang II der Richtlinie 92/33/EWG angeführten Gattungen und Arten sowie deren Hybriden,
-- 3. Pflanzgut von Obstarten zur Fruchterzeugung der im Anhang II der Richtlinie 92/34/EWG angeführten Gattungen und Arten sowie deren Hybriden.
+- 3. Pflanzgut von Obstarten zur Fruchterzeugung der im Anhang I der Richtlinie 2008/90/EG angeführten Gattungen und Arten sowie deren Hybriden sowie für Unterlagen und andere Pflanzenteile von anderen als den in Anhang I der Richtlinie 2008/90/EG angeführten Gattungen und Arten oder deren Hybriden, wenn sie Edelreiser der in Anhang I der Richtlinie 2008/90/EG angeführten Gattungen und Arten oder deren Hybriden tragen oder tragen sollen.
 (2) Dieses Bundesgesetz ist nicht anzuwenden auf
 - 1. Saatgut landwirtschaftlicher Pflanzen (Betarüben, Futterpflanzen, Getreide, Pflanzkartoffel, Öl- und Faserpflanzen sowie Gemüsearten),
 - 2. forstliches Vermehrungsgut,
@@ -32,7 +32,7 @@ language_status: "official"
 - 2. für Tests, wissenschaftliche Zwecke, Zuchtzwecke oder für Maßnahmen zur Erhaltung der Artenvielfalt verwendet wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40009059","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40109962","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist:
@@ -42,7 +42,7 @@ language_status: "official"
   - b) Pflanzenteile und jegliches Pflanzenmaterial einschließlich Unterlagen zur Vermehrung und Erzeugung von Gemüsepflanzen,
   - c) Saatgut, Pflanzenteile und jegliches Pflanzenmaterial einschließlich der Unterlagen zur Vermehrung und Erzeugung von Pflanzen von Obstarten;
 - 3. Anpflanzungsmaterial:
-  - a) Pflanzenteile und ganze Pflanzen - bei veredelten Pflanzen einschließlich der veredelten Komponenten - die zur Gemüseerzeugung gepflanzt werden sollen und
+  - a) Pflanzenteile und ganze Pflanzen – bei veredelten Pflanzen einschließlich der veredelten Komponenten – die zur Gemüseerzeugung gepflanzt werden sollen und
   - b) Pflanzen von Obstarten, die nach dem Inverkehrbringen gepflanzt oder wiederausgepflanzt werden sollen;
 - 4. Versorger: natürliche oder juristische Person oder Personengesellschaft, die erwerbsmäßig Pflanzgut in Verkehr bringt;
 - 5. Inverkehrbringen: das Vorrätighalten zum Verkauf, Feilhalten, Verkaufen und jedes sonstige Überlassen oder Einführen im geschäftlichen Verkehr;
@@ -56,42 +56,62 @@ language_status: "official"
 - 10. Mitgliedstaaten: Mitgliedstaaten der Europäischen Gemeinschaft (EG);
 - 11. Vertragsstaaten: Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR);
 - 12. Drittländer: Staaten, die weder Vertragsstaaten noch Mitgliedstaaten sind.
-- 13. Nicht erwerbsmäßig in der Pflanzenproduktion tätiger Verbraucher: natürliche oder juristische Person oder Personengesellschaft, die Pflanzgut weder zur erwerbsmäßigen Produktion von Pflanzen oder Pflanzenerzeugnissen verwendet noch in Verkehr bringt.
+- 13. Nicht erwerbsmäßig in der Pflanzenproduktion tätiger Verbraucher: natürliche oder juristische Person oder Personengesellschaft, die Pflanzgut weder zur erwerbsmäßigen Produktion von Pflanzen oder Pflanzenerzeugnissen verwendet noch in Verkehr bringt;
+- 14. Klon: die genetisch einheitliche vegetative Nachkommenschaft einer einzigen Pflanze.
 (2) Bei Pflanzgut von Obstarten zur Fruchterzeugung ist:
 - 1. Vorstufenmaterial: Vermehrungsmaterial, das
   - a) nach allgemein anerkannten Verfahren im Hinblick auf die Erhaltung der Sortenechtheit einschließlich der einschlägigen Merkmale des pomologischen Wertes sowie die Verhütung von Pflanzenkrankheiten gewonnen wurde,
-  - b) zur Erzeugung von Basismaterial bestimmt ist,
-  - c) die Anforderungen gemäß § 6 Z 3 lit. b, c und d erfüllt und
-  - d) gemäß § 13 amtlich anerkannt wurde;
+  - b) zur Erzeugung von Basismaterial oder von zertifiziertem Material von anderen Pflanzen als Pflanzen von Obstarten bestimmt ist,
+  - c) die Anforderungen gemäß § 6 Z 3 lit. b und c erfüllt und
+  - d) dies gemäß einer amtlichen Prüfung im Sinne des § 11 Abs. 5 erfüllt wird.
 - 2. Basismaterial: Vermehrungsmaterial, das
   - a) unmittelbar oder in einer begrenzten Anzahl von Stufen vegetativ aus Vorstufenmaterial nach allgemein anerkannten Verfahren im Hinblick auf die Erhaltung der Sortenechtheit einschließlich der einschlägigen Merkmale ihres pomologischen Wertes sowie die Verhütung von Pflanzenkrankheiten gewonnen wurde,
   - b) zur Erzeugung von Zertifiziertem Material bestimmt ist,
-  - c) die Anforderungen gemäß § 6 Z 3 lit. b, c und d erfüllt und
-  - d) gemäß § 13 amtlich anerkannt wurde;
+  - c) die Anforderungen gemäß § 6 Z 3 lit. b und c erfüllt und
+  - d) dies gemäß einer amtlichen Prüfung im Sinne des § 11 Abs. 5 erfüllt wird;
 - 3. Zertifiziertes Material: Pflanzgut, das
-  - a) unmittelbar oder in einer begrenzten Anzahl von Stufen vegetativ aus Basismaterial gewonnen wurde,
-  - b) die Anforderungen gemäß § 6 Z 3 lit. b, c und d erfüllt und
-  - c) gemäß § 13 amtlich anerkannt wurde;
+  - a) als Vermehrungsmaterial
+    - aa) unmittelbar vegetativ aus Basismaterial oder Vorstufenmaterial oder, wenn es für die Erzeugung von Unterlagen bestimmt ist, aus zertifiziertem Saatgut von Basis- oder zertifiziertem Material von Unterlagen gewonnen wurde,
+    - bb) für die Erzeugung von Pflanzen von Obstarten bestimmt ist,
+    - cc) die Anforderungen gemäß § 6 Z 3 lit. b und c erfüllt und
+    - dd) dies gemäß einer amtlichen Prüfung im Sinne des § 11 Abs. 5 erfüllt wird;
+  - b) als Pflanzen von Obstarten
+    - aa) unmittelbar aus zertifiziertem Basis- oder Vorstufenvermehrungsmaterial gewonnen wurde,
+    - bb) für die Erzeugung von Obst bestimmt ist,
+    - cc) die Anforderungen gemäß § 6 Z 3 lit. b und c erfüllt und
+    - dd) dies gemäß einer amtlichen Prüfung im Sinne des § 11 Abs. 5 erfüllt wird.
 - 4. CAC (Conformitas Agraria Communitatis)-Material: Pflanzgut, das
-  - a) bestimmte Mindestanforderungen gemäß § 6 Z 3 lit. a erfüllt, jedoch
-  - b) nicht einer amtlichen Anerkennung (§ 13) unterliegt.
+  - a) sortenecht und ausreichend sortenrein ist,
+  - b) für folgende Zwecke bestimmt ist:
+    - aa) die Erzeugung von Vermehrungsmaterial,
+    - bb) die Erzeugung von Pflanzen von Obstarten oder
+    - cc) die Erzeugung von Obst,
+und
+  - c) die Anforderungen gemäß § 6 Z 3 lit. a erfüllt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40009060","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40109963","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **2. Abschnitt**
 **Inverkehrbringen**
 **Allgemeine Voraussetzungen**
-§ 3. (1) Pflanzgut darf nur in Verkehr gebracht werden:
+§ 3. (1) Pflanzgut gemäß § 1 Abs. 1 Z 1 und 2 darf nur in Verkehr gebracht werden:
 - 1. in Partien, die ausreichend homogen sind,
-- 2. von einem Versorger, der in einem Vertrags- oder Mitgliedstaat zugelassen ist,
+- 2. von einem in einem Vertrags- oder Mitgliedstaat amtlich registrierten Versorger,
 - 3. wenn es gemäß § 5 verpackt und gekennzeichnet ist und
-- 4. wenn es ansonsten den Anforderungen gemäß § 6 entspricht.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung - insbesondere für die Erzeugung und den Verkauf von Pflanzgut, das nicht für den erwerbsmäßig in der Pflanzenproduktion tätigen Verbraucher bestimmt ist - allgemein oder für Einzelfälle Ausnahmen von der Anwendbarkeit bestimmter Bestimmungen dieses Bundesgesetzes und die Voraussetzungen für die Gewährung der Ausnahmen festzulegen.
-(3) Analysen, die dem Versorger die Qualitätsüberwachung ermöglichen, dürfen nur von zugelassenen Labors durchgeführt werden.
+- 4. wenn es den Anforderungen gemäß § 6 entspricht.
+(2) Pflanzgut gemäß § 1 Abs.1 Z 3 darf nur in Verkehr gebracht werden:
+- 1. wenn das Vermehrungsmaterial amtlich als Vorstufenmaterial, Basismaterial oder zertifiziertes Material zertifiziert worden ist oder die Bedingungen für die Einstufung als CAC- Material erfüllt,
+- 2. wenn Pflanzen von Obstarten amtlich als zertifiziertes Material zertifiziert worden sind oder die Bedingungen für die Einstufung von CAC- Material erfüllen,
+- 3. in ausreichend homogenen Partien und gemäß § 5 verpackt und gekennzeichnet und
+- 4. wenn es die Anforderungen gemäß § 6 erfüllt.
+(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann durch Verordnung
+- 1. für Pflanzgut – insbesondere für die Erzeugung und den Verkauf von Pflanzgut, das nicht für den erwerbsmäßig in der Pflanzenproduktion tätigen Verbraucher bestimmt ist – allgemein oder für Einzelfälle Ausnahmen von der Anwendbarkeit bestimmter Bestimmungen dieses Bundesgesetzes und die Voraussetzungen für die Gewährung der Ausnahmen,
+- 2. Auflagen für Vermehrungsmaterial oder Pflanzen von Obstarten hinsichtlich der Kennzeichnung oder Plombierung und Verpackung
+festlegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40033509","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40109964","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **Besondere Voraussetzungen**
 § 4. (1) Pflanzgut von Zierpflanzen darf nur dann mit einem Hinweis auf die Sorte oder die Pflanzengruppe in Verkehr gebracht werden, wenn folgende Voraussetzungen erfüllt sind:
@@ -106,14 +126,11 @@ language_status: "official"
 - 1. in mindestens einem Vertragsstaat gemäß der Richtlinie 70/458/EWG (ABl. Nr. L 225 vom 12. 10. 1970, S 7) oder
 - 2. in mindestens einem Vertragsstaat amtlich
 zugelassenen ist. Für das Zulassungsverfahren gemäß Z 2 beim Bundesamt für Ernährungssicherheit sind die Bestimmungen des ersten bis dritten Hauptstückes des vierten Teiles des Saatgutgesetzes 1997, BGBl. I Nr. 72, anzuwenden, jedoch mit der Maßgabe, dass anstelle des Begriffes Saatgut der Begriff Pflanzgut tritt und dass die Anhörung der Sortenzulassungskommission vor der Zulassung nicht erforderlich ist.
-(3) Pflanzgut von Obstarten darf nur mit einem Hinweis auf die Sorte in Verkehr gebracht werden, wobei folgende Voraussetzungen erfüllt sein müssen:
-- 1. bei einer Einstufung als „CAC-Material” muß
-  - a) die genannte Sorte entweder allgemein bekannt und in einem der Register gemäß § 12 Abs. 1 Z 1 und 2 oder in einem Verzeichnis gemäß § 12 Abs. 1 Z 4 eingetragen sein und
-  - b) das Pflanzgut die Anforderungen gemäß § 6 Z 3 lit. a erfüllen;
-- 2. bei einer Einstufung als „Vorstufenmaterial”, „Basismaterial” oder „Zertifiziertes Material” muß
-  - a) die Sorte in einem Register gemäß § 12 Abs. 1 Z 1 bis 3 eingetragen sein und
-  - b) das Pflanzgut die Anforderungen gemäß § 6 Z 3 lit. b, c und d erfüllen.
-Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art oder auf die betreffende interspezifische Hybride zu verweisen.
+(3) Pflanzgut von Obstarten zur Fruchterzeugung darf nur mit einem Hinweis auf die Sorte oder, soweit im Falle von Unterlagen das Material keiner Sorte angehört, unter Hinweis auf die betreffende Art oder die betreffende interspezifische Hybride in Verkehr gebracht werden, wobei die Sorte
+- 1. gemäß § 12 Abs. 1 sortenschutzrechtlich geschützt,
+- 2. gemäß § 12 Abs. 2 amtlich eingetragen oder
+- 3. gemäß § 12 Abs. 3 allgemein bekannt
+zu sein hat. Der Hinweis auf die Sorte kann auch bei einer Sorte erfolgen, die an sich ohne Wert für den Anbau zu gewerblichen Zwecken ist, sofern zu der betreffenden Sorte eine amtliche Beschreibung vorliegt und das Pflanzgut als CAC-Material im Bundesgebiet in Verkehr gebracht werden und durch einen Hinweis darauf auf dem Etikett oder Begleitdokument gekennzeichnet ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40009062","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
@@ -128,7 +145,7 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
 - 3. Ausnahmen im Hinblick auf die Erfordernisse des Abs. 1, insbesondere hinsichtlich Pflanzgut, das für den Verbraucher bestimmt ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40009070","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40109965","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **Anforderungen an das Pflanzgut**
 § 6. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat zur Umsetzung von Rechtsvorschriften der Europäischen Gemeinschaft durch Verordnung festzulegen:
@@ -140,10 +157,10 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
   - b) die Anforderungen, denen Vermehrungsmaterial genügen muß, und zwar insbesondere betreffend das angewandte Vermehrungssystem, die Reinheit der Aufwüchse und gegebenenfalls die Sortenmerkmale und
   - c) die Bedingungen, denen gattungs- oder artfremde Unterlagen entsprechen müssen, sofern sie mit Pflanzgut der betreffenden Gattung oder Art veredelt worden sind oder werden sollen;
 - 3. für Pflanzgut von Obstarten
-  - a) die Bedingungen, denen CAC-Material hinsichtlich der Qualität und der Pflanzengesundheit entsprechen muß, insbesondere im Zusammenhang mit dem angewandten Vermehrungssystem, der Reinheit der Aufwüchse und - außer bei Unterlagen, deren Material keiner Sorte angehört - dem Sortenaspekt,
-  - b) die Bedingungen, denen Vorstufenmaterial, Basismaterial und zertifiziertes Material entsprechen müssen, und zwar hinsichtlich der Qualität, der Pflanzengesundheit, der angewandten Prüfverfahren, des angewandten Vermehrungssystems bzw. der angewandten Vermehrungssysteme und - außer bei Unterlagen, deren Material keiner Sorte angehört - des Sortenaspektes,
-  - c) die Bedingungen, denen gattungs- oder artfremde Unterlagen und sonstige Pflanzenteile entsprechen müssen, sofern sie mit Pflanzgut der betreffenden Gattung oder Art veredelt worden sind oder werden sollen und
-  - d) die Merkmale „virusfrei” oder „virusgetestet” sowie die betreffenden Viren oder virusartigen Schaderreger.
+  - a) die Bedingungen, denen CAC-Material hinsichtlich der Qualität und der Pflanzengesundheit entsprechen muß, insbesondere im Zusammenhang mit dem angewandten Vermehrungssystem, der Reinheit der Aufwüchse und – außer bei Unterlagen, deren Material keiner Sorte angehört – dem Sortenaspekt,
+  - b) die Bedingungen, denen Vorstufenmaterial, Basismaterial und zertifiziertes Material entsprechen müssen, und zwar hinsichtlich der Qualität, der Pflanzengesundheit, der angewandten Prüfverfahren, des angewandten Vermehrungssystems bzw. der angewandten Vermehrungssysteme und – außer bei Unterlagen, deren Material keiner Sorte angehört – des Sortenaspektes,
+  - c) die Bedingungen, denen gattungs- oder artfremde Unterlagen und sonstige Pflanzenteile entsprechen müssen, sofern sie mit Pflanzgut der betreffenden Gattung oder Art veredelt worden sind oder werden sollen.
+(Anm.: lit. daufgehoben durch BGBl. I Nr. 86/2009)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12140509","since":"1997-12-01"} -->
@@ -152,41 +169,27 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
 § 7. Zur Behebung von vorübergehenden, mindestens in einem Mitgliedstaat auftretenden und innerhalb der Europäischen Gemeinschaft nicht zu beseitigenden Schwierigkeiten in der allgemeinen Versorgung mit Pflanzgut darf Pflanzgut einer bestimmten Kategorie, das weniger strengen Anforderungen unterworfen ist, auf Grund einer Ermächtigung der Kommission der Europäischen Gemeinschaften für einen bestimmten Zeitraum in Verkehr gebracht werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40033510","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40109966","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
-**Zulassung von Versorgern und Labors**
-§ 8. (1) Die Zulassung von Versorgern mit Sitz oder Wohnsitz im Inland ist beim Landeshauptmann zu beantragen. Der Landeshauptmann hat Versorger mit Bescheid zuzulassen, wenn die Voraussetzungen gemäß Abs. 5 Z 1 vorliegen. Soweit dies zur Sicherung der Einhaltung der Vorschriften dieses Bundesgesetzes erforderlich ist, sind Bedingungen und Auflagen vorzuschreiben.
-(2) Die Zulassung von Labors mit Sitz im Inland ist beim Bundesamt für Ernährungssicherheit zu beantragen. Das Bundesamt für Ernährungssicherheit hat Labors mit Bescheid zuzulassen, wenn die Voraussetzungen gemäß Abs. 5 Z 2 vorliegen. Soweit dies zur Sicherung der Einhaltung der Vorschriften dieses Bundesgesetzes erforderlich ist, sind Bedingungen und Auflagen vorzuschreiben.
-(3) Als zugelassene Labors gelten
-- 1. folgende Einrichtungen:
-  - a) Bundesämter und Bundesanstalten nach dem Bundesgesetz über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994;
-  - b) das Bundesamt für Ernährungssicherheit;
-  - c) die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH;
-- 2. folgende Landesanstalten:
-  - a) Lebensmitteluntersuchungsanstalt Kärnten;
-  - b) Landwirtschaftliches Versuchszentrum Steiermark;
-  - c) Landesanstalt für Pflanzenzucht und Samenprüfung (Rinn);
-  - d) Lebensmitteluntersuchungsanstalt des Landes Vorarlberg;
-- 3. Labors in anderen Vertrags- oder Mitgliedstaaten, wenn es sich um amtliche oder amtlich zugelassene Labors handelt.
-(4) Der Antrag hat mindestens zu enthalten:
+**Registrierung von Versorgern und Zulassung von Labors**
+§ 8. (1) Versorger mit Sitz oder Wohnsitz im Inland haben beim Landeshauptmann die Aufnahme in ein amtliches Register zu beantragen. Der Landeshauptmann hat Versorger mit Bescheid zu registrieren, wenn die Voraussetzungen gemäß Abs. 4 vorliegen. Soweit dies zur Sicherung der Einhaltung der Vorschriften dieses Bundesgesetzes erforderlich ist, sind Bedingungen und Auflagen vorzuschreiben.
+(2) Die Zulassung von Labors mit Sitz im Inland ist beim Bundesamt für Ernährungssicherheit zu beantragen. Das Bundesamt für Ernährungssicherheit hat Labors mit Bescheid zuzulassen, wenn die Voraussetzungen gemäß Abs. 5 vorliegen. Soweit dies zur Sicherung der Einhaltung der Vorschriften dieses Bundesgesetzes erforderlich ist, sind Bedingungen und Auflagen vorzuschreiben. Als zugelassene Labors gelten Labors in Vertrags- oder Mitgliedstaaten, sofern es sich um amtliche oder amtlich zugelassene Labors handelt und diese nach der ISO-Norm 17025 akkreditiert sind oder zumindest Nachweise anhand anerkannter EPPO-Standards durchführen.
+(3) Der Antrag hat mindestens zu enthalten:
 - 1. den Namen oder die Firma und die Anschrift des Antragstellers,
-- 2. Art und Umfang der Tätigkeiten, für die der Antragsteller die Zulassung anstrebt,
+- 2. Art und Umfang der Tätigkeiten, für die der Antragsteller die Zulassung oder die Eintragung in das amtliche Register anstrebt,
 - 3. gegebenenfalls die Registriernummer nach dem Pflanzenschutzgesetz 1995, BGBl. Nr. 532.
-(5) Dem Antrag sind alle Unterlagen anzuschließen, mit denen
-- 1. ein Versorger glaubhaft machen kann, daß seine Erzeugungsverfahren und sein Betrieb den Bestimmungen dieses Bundesgesetzes hinsichtlich der Art der von ihm durchgeführten Tätigkeit entsprechen;
-- 2. ein Labor glaubhaft machen kann, daß die von seinem Personal angewandten technischen Verfahren und Methoden geeignet sind, die nach diesem Bundesgesetz erforderlichen Untersuchungen durchzuführen, und es über eine technische Mindestausstattung verfügt, die dem aktuellen Stand der Labortechnik entspricht.
-(6) Beabsichtigt ein Versorger oder ein Labor, eine andere Tätigkeit als jene auszuüben, für die die Zulassung erteilt wurde, so ist ein neuerlicher Antrag auf Zulassung zu stellen.
-(7) Einem zugelassenen Versorger oder Labor ist von der für die Zulassung zuständigen Behörde eine Registriernummer zuzuweisen, die die Identifizierung des Betriebes ermöglicht. Die Registriernummer ist in ein amtliches Verzeichnis aufzunehmen. Ist ein Versorger bereits in das amtliche Verzeichnis gemäß § 14 des Pflanzenschutzgesetzes 1995 aufgenommen worden, so kann die ihm gemäß § 14 Abs. 5 des Pflanzenschutzgesetzes 1995 zugewiesene Registriernummer verwendet werden.
-(8) Ein Versorger kann die in Abs. 5 Z 1 festgelegte Glaubhaftmachung anhand geeigneter Unterlagen bereits durch den Nachweis über die Aufnahme in das amtliche Verzeichnis gemäß § 14 des Pflanzenschutzgesetzes 1995 erbringen.
+(4) Dem Antrag sind alle für die Darlegung der Art der vom Versorger durchzuführenden Tätigkeit erforderlichen Unterlagen anzuschließen. Beabsichtigt ein Versorger, eine andere Tätigkeit als jene auszuüben, für die der Antrag auf Aufnahme in das amtliche Register gestellt wurde, hat der Versorger dies der zuständigen Behörde unter Anschluss der erforderlichen Unterlagen zu melden.
+(5) Dem Antrag sind alle Unterlagen anzuschließen, mit denen ein Labor glaubhaft machen kann, dass die von seinem Personal angewandten technischen Verfahren und Methoden geeignet sind, die nach diesem Bundesgesetz erforderlichen Untersuchungen durchzuführen, und es über eine technische Mindestausstattung verfügt, die dem aktuellen Stand der Labortechnik entspricht. Beabsichtigt ein Labor, eine andere Tätigkeit als jene auszuüben, für die die Zulassung erteilt wurde, so ist ein neuerlicher Antrag auf Zulassung zu stellen.
+(6) Einem registrierten Versorger oder zugelassenen Labor ist von der für die Registrierung oder Zulassung zuständigen Behörde eine Registriernummer zuzuweisen, die die Identifizierung des Betriebes ermöglicht. Die Registriernummer ist in ein amtliches Verzeichnis aufzunehmen. Ist ein Versorger bereits in das amtliche Verzeichnis gemäß § 14 des Pflanzenschutzgesetzes 1995 aufgenommen worden, so kann die ihm gemäß § 14 Abs. 5 des Pflanzenschutzgesetzes 1995 zugewiesene Registriernummer verwendet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12140511","since":"1997-12-01"} -->
+<!-- {"label":"§ 9","id":"NOR40109967","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
-**Aberkennung der Zulassung**
-§ 9. (1) Die für die Zulassung zuständige Behörde hat die Behebung von Mängeln binnen angemessener Frist aufzutragen, wenn
-- 1. eine der Zulassungsvoraussetzungen gemäß § 8 nicht oder nicht mehr vorliegt oder
+**Aberkennung der Zulassung und Löschung aus dem amtlichen Register**
+§ 9. (1) Die für die Registrierung oder Zulassung jeweils zuständige Behörde hat die Behebung von Mängeln binnen angemessener Frist aufzutragen, wenn
+- 1. eine der Voraussetzungen gemäß § 8 Abs. 4 oder 5 nicht oder nicht mehr vorliegt, oder
 - 2. den Pflichten gemäß § 10 nicht oder nicht mehr nachgekommen wird.
-(2) Erfolgt diese Mängelbehebung nicht, so ist die Zulassung mit Bescheid aufzuheben.
+(2) Erfolgt die Mängelbehebung gemäß Abs. 1 nicht, so ist die Zulassung des Labors mit Bescheid aufzuheben oder ist der Versorger mit Bescheid aus dem Register zu löschen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40009072","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
@@ -203,7 +206,7 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat weiters mit Verordnung die vom Versorger routinemäßig zu kontrollierenden kritischen Punkte im Erzeugungsverfahren, den Inhalt und den Umfang der Aufzeichnungen sowie den Umfang und die Methoden der Probenahme festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40109970","since":"2009-08-19","amended_by":"BGBl. I Nr. 86/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40109971","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
 **Befugnisse und Pflichten der Behörden**
 § 11. (1) Die Organe der jeweils zuständigen Behörden sind befugt, während der Betriebszeiten alle für die Überprüfung der Einhaltung der Bestimmungen dieses Bundesgesetzes maßgeblichen Nachforschungen anzustellen, die entsprechenden Betriebsräume, Lager- und Erzeugungsstätten zu betreten und Proben einschließlich solcher für Gemeinschaftsprüfungen und -tests unentgeltlich im für die Probenahme unbedingt erforderlichen Ausmaß zu entnehmen. Versorger und Labors sind von der jeweils zuständigen Behörde regelmäßig - insbesondere im Hinblick auf die Einhaltung der Pflichten gemäß § 10 - zu überwachen. Anlässlich der Probenahme ist vom Kontrollorgan eine Niederschrift anzufertigen und der für die Untersuchung und Begutachtung gezogenen Probe beizulegen. Eine Ausfertigung der Niederschrift ist dem Betrieb auszufolgen.
@@ -215,43 +218,40 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
 (7) Einzelheiten über die Methodik der Diagnose bei Probenahme und Untersuchung von Proben sind vom Bundesamt für Ernährungssicherheit festzulegen und in den „Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit“ kundzumachen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40033512","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40109968","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
-**Registrierung von Sorten von Zierpflanzenarten und Obstarten**
+**Sorten von Zierpflanzenarten und Obstarten**
 § 12. (1) Die Registrierung einer Sorte hat zu erfolgen durch Eintragung in
-- 1. das Sortenschutzregister gemäß Sortenschutzgesetz, BGBl. Nr. 108/1993,
-- 2. das Register gemäß Art. 87 der Verordnung (EG) Nr. 2100/94 des Rates (ABl. Nr. L 227 vom 1. 9. 1994, S 1),
-- 3. ein bis zur Erstellung eines gemeinschaftlichen Obstsortenregisters gültiges Register für Sorten von Obstarten, das vom Bundesamt für Ernährungssicherheit zu führen ist, wenn
-  - a) eine Eintragung in ein Register gemäß Z 1 oder 2 oder eine Eintragung gemäß Abs. 3 nicht vorliegt,
-  - b) für die betreffende Sorte eine amtliche Beschreibung erfolgt ist und
-  - c) diese Sorte bereits vor dem 1. Jänner 1993 in Verkehr gebracht wurde oder
-- 4. ein vom Versorger geführtes Verzeichnis, das dem Landeshauptmann und dem Bundesamt für Ernährungssicherheit zugänglich sein und diesen auf Verlangen auch unentgeltlich zur Verfügung gestellt werden muß.
-(2) Die Eintragung in das Register gemäß Abs. 1 Z 3 ist rechtzeitig, mindestens jedoch zwei Monate vor der Anerkennung beim Bundesamt für Ernährungssicherheit zu beantragen.
-(3) Die Befristung der Sorteneintragung gemäß Abs. 1 Z 3 erlischt, wenn zwischenzeitlich in mindestens zwei Mitgliedstaaten eine Eintragung der betreffenden Sorte in ein amtliches Register erfolgt ist und diese Sorte von der Europäischen Gemeinschaft nach dem Verfahren des Art. 21 der Richtlinie 92/34/EWG bestätigt wurde.
-(4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat zur Umsetzung von Rechtsvorschriften der Europäischen Gemeinschaft durch Verordnung festzulegen:
-- 1. die Angaben, die die Verzeichnisse gemäß Abs. 1 Z 4 zu enthalten haben, und
-- 2. die Anforderungen, denen die Verzeichnisse gemäß Abs. 1 Z 4 zu entsprechen haben.
+- 1. das Sortenschutzregister gemäß Sortenschutzgesetz 2001, BGBl. I Nr. 109, oder
+- 2. das Register gemäß Art. 87 der Verordnung (EG) Nr. 2100/94 über den gemeinschaftlichen Sortenschutz (ABl. Nr. L 227 vom 1.9.1994 S 1).
+(2) Die amtliche Eintragung einer Sorte durch das Bundesamt für Ernährungssicherheit hat zu erfolgen, wenn
+- 1. die Sorte bestimmte, vom Bundesamt für Ernährungssicherheit durch Verordnung festgelegte Bedingungen erfüllt,
+- 2. eine amtliche Beschreibung vorliegt, oder
+- 3. das Sortenmaterial bereits vor dem 30. September 2012 im Bundesgebiet in Verkehr gebracht wurde und dazu eine amtlich anerkannte Beschreibung vorliegt.
+(3) Allgemein bekannte Sorten dürfen in Verkehr gebracht werden, wenn
+- 1. sie in einem anderen Mitgliedstaat amtlich eingetragen sind,
+- 2. in einem Mitgliedstaat ein Antrag auf amtliche Eintragung oder ein Antrag auf Sortenschutz gemäß Abs.1 gestellt wurde, oder
+- 3. sie bereits vor dem 30. September 2012 im Bundesgebiet oder im Hoheitsgebiet eines anderen Mitgliedstaates in Verkehr gebracht wurden und eine amtlich anerkannte Beschreibung der betreffenden Sorte vorliegt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40033513","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40109969","since":"2012-09-30","amended_by":"BGBl. I Nr. 86/2009"} -->
 
-**Anerkennung von Pflanzgut von Obstarten**
-§ 13. (1) Die Anerkennung von Pflanzgut von Obstarten ist vom Versorger beim Bundesamt für Ernährungssicherheit zu beantragen.
+**Zertifizierung von Pflanzgut von Obstarten**
+§ 13. (1) Die Zertifizierung von Pflanzgut von Obstarten ist vom Versorger beim Bundesamt für Ernährungssicherheit zu beantragen.
 (2) Der Antrag hat insbesondere folgende Angaben zu enthalten:
 - 1. Name (Firma) und Anschrift des Antragstellers;
 - 2. Sortenbezeichnung und Vermehrungsstufe;
-- 3. einen Nachweis über die Eintragung in eine Sortenliste gemäß § 12 Abs. 1 Z 1 bis 3;
+- 3. einen Nachweis über die Eintragung in eine Sortenliste gemäß § 12 Abs. 1 bis 3;
 - 4. Sortenbeschreibung (Unterscheidungsmerkmale);
 - 5. Verwendungszweck;
-- 6. Angaben zur phytosanitären Prüfung (§ 4 Abs. 3 Z 2 lit. b);
+- 6. Angaben zur phytosanitären Prüfung (§ 6 Z 3);
 - 7. allfällige Hinweise auf besondere, für den Anbau wichtige Eigenschaften (wie Boden, Klima oder Erziehungssystem);
 - 8. Nachweise über Art und Menge des Ausgangsmaterials.
-(3) Das Bundesamt für Ernährungssicherheit hat über die Anerkennung von Pflanzgut eine Bescheinigung auszustellen, wenn die Voraussetzungen gemäß § 4 Abs. 3 Z 2 erfüllt sind, wobei die Erfüllung der Voraussetzung gemäß § 4 Abs. 3 Z 2 lit. b durch ein Labor oder durch Vorlage entsprechender Begleitdokumente (§ 5 Abs. 3) bestätigt sein muß. Ansonsten ist der Antrag mit Bescheid abzuweisen.
+(3) Das Bundesamt für Ernährungssicherheit hat dem Antrag stattzugeben, sofern die Voraussetzungen gemäß § 6 Z 3 erfüllt sind. Sofern dies die Biologie von Schadorganismen erfordert, ist dem Antrag unter Vorschreibung von Bedingungen und Auflagen stattzugeben. Die Erfüllung der Voraussetzung gemäß § 6 Z 3 ist durch eine Untersuchung in einem zugelassenen Labor nachzuweisen. Ansonsten ist der Antrag abzuweisen. Die Zertifizierung ist vom Bundesamt für Ernährungssicherheit aufzuheben, wenn eine der Voraussetzungen für die Zertifizierung nicht oder nicht mehr erfüllt ist.
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat nach dem Stand der Wissenschaft und Technik durch Verordnung festzulegen:
 - 1. die Merkmale, auf welche sich die Untersuchungen mindestens zu erstrecken haben;
 - 2. die Mindestanforderungen für die Durchführung der Untersuchungen;
 - 3. weitere Erfordernisse für die Antragstellung, insbesondere Zeitpunkt.
-(5) Die Anerkennung ist vom Bundesamt für Ernährungssicherheit mit Bescheid aufzuheben, wenn eine der Voraussetzungen gemäß Abs. 3 nicht oder nicht mehr erfüllt ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40009075","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
