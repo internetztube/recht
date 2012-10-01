@@ -186,6 +186,12 @@ In allen diesen Fällen sind die Beiträge in der zum Zeitpunkt der Antragstellu
 
 § 20b. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 20g
+<!-- {"label":"§ 20g","id":"NOR40146624","since":"2012-10-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+
+**Datenübermittlung**
+§ 20g. Die Bundeskammer der Architekten und Ingenieurkonsulenten sowie die Länderkammern (§ 1 ZTKG) sind verpflichtet, der Sozialversicherungsanstalt der gewerblichen Wirtschaft die in den Feststellungsbescheiden nach den §§ 33 und 36 des Statuts der Wohlfahrtseinrichtungen enthaltenen Daten sowie die folgenden personenbezogenen Daten der in den §§ 2 Abs. 1 Z 3, 20c und 20d genannten Personen zu übermitteln: Namen, akademische Titel, Geschlecht, Sozialversicherungsnummer, Geburtsdatum, Adressen (Berufssitz und Wohnadresse), Beginn und Status der Kammermitgliedschaft (aktiv, ruhend, ausgeschieden) sowie Datum der letzten Statusänderung, Daten über den Bezug einer Eigenpension nach dem Statut der Wohlfahrtseinrichtungen und über die Selbständigenvorsorge nach dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz, BGBl. I Nr. 100/2002, sowie über die Zugehörigkeit zu einer Krankenvorsorgeeinrichtung (Gruppenvertrag). Die Sozialversicherungsanstalt der gewerblichen Wirtschaft ist berechtigt, die übermittelten Daten im Zuge der Erfüllung ihrer gesetzlichen Aufgaben zu verwenden.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12098459","since":"1991-12-28","amended_by":"BGBl. Nr. 680/1991"} -->
 
