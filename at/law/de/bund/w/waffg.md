@@ -548,6 +548,7 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 **Zuständigkeit**
 § 48. (1) Behörde im Sinne dieses Bundesgesetzes ist die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion.
 (2) Die örtliche Zuständigkeit richtet sich, sofern nicht anderes bestimmt ist, nach dem Hauptwohnsitz des Betroffenen, in Ermangelung eines Hauptwohnsitzes nach seinem Wohnsitz.
+(3) Die örtliche Zuständigkeit für einschlägige Gewerbetreibende im Rahmen ihrer Geschäftstätigkeit richtet sich nach dem Sitz oder in Ermangelung eines solchen nach dem Standort.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40139133","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
