@@ -110,13 +110,13 @@ language_status: "official"
 (4) Die Justizverwaltungssachen sind in der Geschäftsabteilung des Gerichtsvorstehers zu bearbeiten, auch wenn sie durch Senate oder Kommissionen zu erledigen sind. Auch in diesen Fällen hat der Gerichtsvorsteher die Verfügungen zu treffen, die zur Vorbereitung der Beschlußfassung oder zur Durchführung der gefaßten Beschlüsse nötig sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40103349","since":"2009-01-01","amended_by":"BGBl. II Nr. 452/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40141599","since":"2012-10-01","amended_by":"BGBl. II Nr. 262/2012"} -->
 
 **Justizverwaltungssachen**
 § 11. (1) Die Justizverwaltungssachen werden in folgende Geschäftsgruppen zusammengefasst:
 - 1. allgemeine Weisungen, Verfügungen und Belehrungen (§ 518);
 - 2. Gutachten in Sachen der Gesetzgebung und Justizverwaltung, sonstige Angelegenheiten der Gesetzgebung, Vorschläge für Änderungen in der Einrichtung oder Besetzung der Gerichte oder in den Dienstvorschriften;
-- 3. Angelegenheiten der Gerichtsorganisation; Amts- und Gerichtstage;
+- 3. Angelegenheiten der Gerichtsorganisation; Amtstage;
 - 4. Personal- und Besoldungsangelegenheiten der Richter, Staatsanwälte, Richteramtsanwärter, Rechtspfleger, Bezirksanwälte und sonstigen Beamten, einschließlich der mit dem Ausscheiden aus dem Dienstverhältnis oder dem Aktivstand verbundenen Angelegenheiten; Besetzungsvorschläge sowie das Amtskleid betreffende Angelegenheiten;
 - 5. Angelegenheiten der fachmännischen und fachkundigen Laienrichter und Beisitzer, der allgemein beeideten und gerichtlich zertifizierten Sachverständigen und Dolmetscher, der Legalisatoren in Tirol und Vorarlberg sowie die Beeidigung der Börsenschiedsrichter;
 - 6. Personal- und Besoldungsangelegenheiten der Vertragsbediensteten und der sonstigen privatrechtlichen Bediensteten, soweit sie nicht in eine andere Gruppe fallen, einschließlich der mit dem Ausscheiden aus dem Dienstverhältnis oder dem Aktivstand verbundenen Angelegenheiten;
@@ -786,36 +786,10 @@ Für die Richtigkeit der Ausfertigung der Leiter der Geschäftsabteilung:
 (3) Bei Bestellung und Verwahrung von Gerichtssiegeln und Stampiglien sind die gebotenen Vorsichten zu beachten, um Mißbräuche, insbesondere die Verwendung durch unberufene Personen, auszuschließen. Das im Abs. 2 genannte Siegel hat ein Richter oder der Vorsteher der Geschäftsstelle der ein von ihm bestimmter Beamter besonders sorgfältig zu verwahren. Der allfällige Verlust eines Gerichtssiegels ist unverzüglich dem Bundesministerium für Justiz zu berichten. Das Ersatzsiegel muß sich in seiner Ausführung von dem verlorenen deutlich unterscheiden.
 (4) Bei jedem Gericht ist eine vollständige Sammlung der Abdrücke aller in Verwendung stehenden Siegel zu führen und jährlich zu erneuern; hiebei ist anzugeben, von welchen Bediensteten das Gerichtssiegel geführt wird.
 
-## § 69
-<!-- {"label":"§ 69","id":"NOR12017159","since":"1999-04-01"} -->
-
-**10. Kapitel.**
-**Auswärtige Amtshandlungen.**
-**§ 69. Anordnung und Bekanntmachung der Gerichtstage.**
-(1) Wenn ein Gerichtstag außerhalb des Sitzes eines Bezirksgerichtes eingeführt wird (§ 29 Abs. 1 GOG.), bestimmt das Bundesministerium für Justiz, in welcher Ortsgemeinde, für welches Gebiet und wie oft der Gerichtstag abzuhalten ist. Die näheren Anordnungen hinsichtlich des Amtsraumes trifft der Oberlandesgerichtspräsident.
-(2) Für den Gerichtstag ist ein- für allemal ein bestimmter Wochentag zu wählen. Die Stunde des Beginnes und des Endes des Gerichtstages sind unter Berücksichtigung der örtlichen und der Verkehrsverhältnisse sowie des zu erwartenden Geschäftsumfanges vom Gerichtsvorsteher festzusetzen. Mit Genehmigung des Präsidenten des Gerichtshofes I. Instanz können im Bedarfsfalle auch außerordentliche Gerichtstage abgehalten werden.
-(3) Zeit und Ort des Gerichtstages sind vom Gerichtsvorsteher nach Vorschrift des § 29 Abs. 2 GOG. bekanntzumachen. Fällt der Gerichtstag auf einen Feiertag, so ist er vom Gerichtsvorsteher nach Tunlichkeit auf einen Tag der nämlichen Woche zu verlegen. Dies ist auf dem letztvorangehenden Gerichtstage zu verlautbaren. Im übrigen können die über einen Gerichtstag ergangenen Anordnungen nur von der Stelle abgeändert werden, die sie erlassen hat.
-
-## § 70
-<!-- {"label":"§ 70","id":"NOR40103359","since":"2009-01-01"} -->
-
-**§ 70. Abhaltung des Gerichtstages.**
-(1) Der Gerichtstag wird vom Vorsteher oder einem anderen Richter des Bezirksgerichtes abgehalten. Zur Unterstützung des Richters und Besorgung des Schriftführerdienstes ist ein Hilfsrichter, Richteramtsanwärter oder eine der zur Gerichtspraxis zugelassenen oder in der Geschäftsstelle verwendeten Personen beizugeben. Die Reisegebühren sind, soweit ihre Berichtigung nicht von einer Ortsgemeinde übernommen wurde, vom Bundesschatze zu tragen (§ 73 Abs. 2).
-(2) Auf einem Gerichtstage können sämtliche gerichtlichen Geschäfte vorgenommen werden. Mündliche Streitverhandlungen und Hauptverhandlungen in Strafsachen dürfen auf Gerichtstagen nur abgehalten werden, wenn es nach dem Wohnorte der zu ladenden Personen zweckmäßig ist und wenn hiedurch die sonstigen Geschäfte des Gerichtstages nicht beeinträchtigt werden. Hauptverhandlungen in Strafsachen, die vom öffentlichen Ankläger zu verfolgen sind, dürfen nur abgehalten werden, wenn die Beiziehung eines Bezirksanwalts nicht unverhältnismäßige Kosten verursacht. Die Ladung für den Gerichtstag besitzt die gleiche Rechtswirkung wie die Ladung vor das Gericht selbst (§ 29 Abs. 4 GOG.).
-(3) Den Parteien steht es frei, auf dem Gerichtstag Eingaben zu überreichen und, soweit mündliches Anbringen überhaupt zulässig ist, solches zu Protokoll zu geben. Auf den Eingaben ist der Tag der Übernahme zu vermerken, verschlossene Eingaben sind zu diesem Zwecke zu öffnen. Geld und Wertgegenstände dürfen am Gerichtstage nur übernommen werden, wenn sich ausnahmsweise die Übernahme durch den Richter (§ 289 Z 4) nicht umgehen läßt.
-
-## § 71
-<!-- {"label":"§ 71","id":"NOR12003916","since":"1953-01-01"} -->
-
-**§ 71. Behandlung der Gerichtstagsakten.**
-(1) Die Akten, in denen Ladungen für den Gerichtstag ergangen sind, oder die sonst beim Gerichtstage benötigt werden sind vor der Abreise zum Gerichtstag in ein Verzeichnis einzutragen und samt diesem Verzeichnisse mitzunehmen. Am Gerichtstag überreichte Eingaben sind bei der Übernahme, Protokolle bei ihrer Errichtung in das Verzeichnis einzutragen, wenn sie eine im Verzeichnisse noch nicht eingetragene Sache betreffen.
-(2) Die während des Gerichtstages aufgenommenen Protokolle, die Grundbuchsstücke sind, und alle während des Gerichtstages übernommenen Eingaben sind unverzüglich nach der Rückkehr zum Gerichte der Einlaufstelle zu übergeben. Die übrigen Geschäftsstücke sind unmittelbar der zur weiteren Bearbeitung berufenen Abteilung zu übergeben. Das in Abs. 1 genannte Verzeichnis ist, nachdem der Bedienstete der Einlaufstelle die Übernahme der Grundbuchsstücke und Eingaben durch Beisetzung des Eingangsvermerkes bestätigt hat, dem Gerichtsvorsteher vorzulegen und bei den Justizverwaltungsakten aufzubewahren.
-(3) Um am Gerichtstage Beglaubigungen in der sonst üblichen Form durchführen zu können, ist der besondere Abschnitt des G-Registers (§ 426 Abs. 2) zum Gerichtstage mitzunehmen. Muß am Gerichtstage ein Geschäftsstück ausgefertigt werden, das mangels der Register nicht mit der sonst vorgeschriebenen Geschäftszahl versehen werden kann, so ist am Geschäftsstück der Ort, wo das Gericht amtshandelt, anzuführen.
-
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12003917","since":"1953-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40141600","since":"2012-10-01","amended_by":"BGBl. II Nr. 262/2012"} -->
 
-**§ 72. Sonstige Amtshandlungen außerhalb des Gerichtsgebäudes.**
+**§ 72. Amtshandlungen außerhalb des Gerichtsgebäudes.**
 (1) Amtshandlungen außerhalb des Gerichtsgebäudes dürfen nur vorgenommen werden, wenn es das Gesetz oder überwiegende Zweckmäßigkeit notwendig erscheinen läßt. Auswärtige Amtshandlungen sind, soweit nicht ihre Beschaffenheit (Abs. 3) oder ihre Dringlichkeit anderes gebieten, derart miteinander zu verbinden, daß auf einer Reise (einem Gange - Rundgange) eine möglichst große Zahl von Amtshandlungen vorgenommen wird. Insbesondere sind Amtshandlungen, in denen die Gebühr voraussichtlich dem Bundesschatze zur Last fallen wird, tunlichst mit anderen Amtshandlungen zu verbinden, in denen die Gebühren von Parteien eingebracht werden können. Die Abwesenheit vom Amte darf den für die Amtshandlung notwendigen Zeitraum nicht überschreiten.
 (2) Von auswärtigen Amtshandlungen mit Ausnahme der zehr- oder ganggeldpflichtigen Amtshandlungen ist, wenn es die Umstände nicht unmöglich machen, dem Gerichtsvorsteher vorher Anzeige zu erstatten.
 (3) Amtshandlungen außerhalb des Gerichtshauses sind in der Regel von dem nach der Geschäftsverteilung sonst zu diesen Geschäften berufenen Richter vorzunehmen. Geschäfte, die am Gerichtsorte regelmäßig durch Beamte des gehobenen Fachdienstes, des Fachdienstes oder des Kanzleidienstes besorgt werden, sind ihnen, auch wenn sie außerhalb des Gerichtsortes vorgenommen werden müssen, zu übertragen, soweit nicht etwas anderes nach § 33 Abs. 5 geboten ist.
@@ -957,10 +931,10 @@ Für die Richtigkeit der Ausfertigung der Leiter der Geschäftsabteilung:
 (2) Alle anderen verschlossenen Eingaben sind in der Einlaufstelle unverzüglich ohne Verletzung der Siegel zu öffnen. Dabei hat der Bedienstete der Einlaufstelle vom Inhalte der Schriftstücke soweit Kenntnis zu nehmen, um sie richtig zuteilen und um feststellen zu können, ob sich unter ihnen offensichtlich dringliche oder Grundbuchsstücke befinden.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40026195","since":"2002-01-01","amended_by":"BGBl. II Nr. 496/2001"} -->
+<!-- {"label":"§ 102","id":"NOR40141601","since":"2012-10-01","amended_by":"BGBl. II Nr. 262/2012"} -->
 
 **Eingangsvermerk.**
-§ 102. (1) In der Einlaufstelle sind alle Schriftstücke und sämtliche Gleichschriften und Halbschriften sogleich nach der Übernahme und, wenn es die Partei verlangt, in ihrer Gegenwart durch deutlichen Stampiglienaufdruck mit dem Eingangsvermerke zu versehen. Der Eingangsvermerk enthält die Bezeichnung des Gerichtes sowie Tag, Monat und Jahr des Einlangens. Auch wenn der Einlaufstelle zur Anbringung des Eingangsvermerkes ein Geschäftsstück übergeben wird, das bei der Post abgeholt oder vom Postboten überbracht wurde, vom Gerichtsvorsteher (§ 99 Abs. 1) oder auf einem Gerichtstage (§ 70) übernommen oder bei Gericht errichtet wurde (§ 449 Abs. 1), ist im Eingangsvermerke stets die Zeit des Einlangens in der Einlaufstelle zu beurkunden.
+§ 102. (1) In der Einlaufstelle sind alle Schriftstücke und sämtliche Gleichschriften und Halbschriften sogleich nach der Übernahme und, wenn es die Partei verlangt, in ihrer Gegenwart durch deutlichen Stampiglienaufdruck mit dem Eingangsvermerke zu versehen. Der Eingangsvermerk enthält die Bezeichnung des Gerichtes sowie Tag, Monat und Jahr des Einlangens. Auch wenn der Einlaufstelle zur Anbringung des Eingangsvermerkes ein Geschäftsstück übergeben wird, das bei der Post abgeholt oder vom Postboten überbracht wurde, von der Gerichtsvorsteherin oder vom Gerichtsvorsteher übernommen (§ 99 Abs. 1) oder bei Gericht errichtet wurde (§ 449 Abs. 1), ist im Eingangsvermerke stets die Zeit des Einlangens in der Einlaufstelle zu beurkunden.
 (2) Wird ein Stück in mehreren Gleichschriften überreicht, so ist auf dem für den Gerichtsakt bestimmten Stück (dem Gerichtsstück) im Eingangsvermerk ersichtlich zu machen, in wieviel Gleichschriften das Stück eingelangt ist; ebenso ist die Zahl der angeschlossenen Halbschriften und Beilagen anzugeben. Als Gerichtsstück ist die Gleichschrift zu behandeln, die durch Anbringung eines Beleges über die Entrichtung der Gerichtsgebühr als die für den Gerichtsakt bestimmte Ausfertigung gekennzeichnet ist; sonst kann ein beliebiges Stück als Gerichtsstück ausgewählt werden.
 (3) Zustellausweise und Beilagen sind nicht mit dem Eingangsvermerke zu versehen, ebensowenig Gesetz- und Amtsblätter sowie Zeitschriften, wohl aber Vollmachten und Kostenverzeichnisse, die nachträglich einlangen (§ 99 Abs. 2), Fehlberichte und gerichtliche Sendungen, die nach postamtlicher Hinterlegung als unbehoben zurückgelangen, und alle Anmeldungsbogen.
 
@@ -3676,10 +3650,10 @@ Anmeldungen zur Neueintragung eines Schiffes sind zunächst in einem besonderen 
 (5) (Anm.: aufgehoben durch Art. I Z 1 lit. b, BGBl. Nr. 423/1991)
 
 ## § 449
-<!-- {"label":"§ 449","id":"NOR12004294","since":"1953-01-01"} -->
+<!-- {"label":"§ 449","id":"NOR40141602","since":"2012-10-01","amended_by":"BGBl. II Nr. 262/2012"} -->
 
 **§ 449. Eingangsvermerk in Grundbuchssachen.**
-(1) Alle Grundbuchsstücke müssen in der Einlaufstelle mit dem Eingangsvermerk (§ 103) versehen werden, wobei außer dem Tag, Monat und Jahr des Einlangens auch die Stunde und die Minute des Einlangens anzugeben ist. Zu diesem Zwecke sind Protokolle und Amtsberichte, die Grundbuchsstücke sind, nach ihrer Errichtung, Beschlüsse dieser Art vor Abgabe zur Ausfertigung in Urschrift unverweilt der Einlaufstelle zu übergeben. Ist die Einlaufstelle zur Zeit der Aufnahme solcher Protokolle (Amtsberichte) oder zur Zeit der Rückkehr des Richters, der am Gerichtstage Grundbuchsstücke übernommen hat, geschlossen, so ist dafür zu sorgen, daß die Grundbuchsstücke der Einlaufstelle bei der nächsten Eröffnung übergeben werden.
+(1) Alle Grundbuchsstücke müssen in der Einlaufstelle mit dem Eingangsvermerk (§ 103) versehen werden, wobei außer dem Tag, Monat und Jahr des Einlangens auch die Stunde und die Minute des Einlangens anzugeben ist. Zu diesem Zwecke sind Protokolle und Amtsberichte, die Grundbuchsstücke sind, nach ihrer Errichtung, Beschlüsse dieser Art vor Abgabe zur Ausfertigung in Urschrift unverweilt der Einlaufstelle zu übergeben. Ist die Einlaufstelle zur Zeit der Aufnahme solcher Protokolle (Amtsberichte), geschlossen, so ist dafür zu sorgen, daß die Grundbuchsstücke der Einlaufstelle bei der nächsten Eröffnung übergeben werden.
 (2) Gelangen mehrere Stücke, die sich auf denselben Grundbuchskörper beziehen, gleichzeitig in die Einlaufstelle, so ist bei jedem dieser Stücke im Eingangsvermerk auf die übrigen gleichzeitig eingelangten Grundbuchsstücke hinzuweisen, zum Beispiel “gleichzeitig mit der Eingabe des N. N. wegen Eigentumseinverleibung”.
 (3) Gleichzeitig eingelangt sind alle Stücke, die gleichzeitig in die Einlaufstelle überbracht werden, ferner die Stücke, die bei Eröffnung der Einlaufstelle vom Gerichtsbediensteten im Einlaufkasten gefunden werden.
 
@@ -4939,9 +4913,9 @@ Für die Verwahrung und Ausfolgung der von der Verwahrungsstelle übernommenen G
 § 644. Die besonderen Bestimmungen, welche die Vorschriften über bedingte Verurteilung, bedingte Entlassung und bedingte Begnadigung sowie die zur Durchführung des Jugendgerichtsgesetzes erlassenen Vorschriften über Gegenstände dieser Geschäftsordnung enthalten, bleiben, soweit sie nicht schon früher außer Wirksamkeit getreten sind (Art. II B Z 3, 4, 5 der Einführungsbestimmungen zur Verordnung BGBl. Nr. 74/1930) oder hierüber in dieser Verordnung Vorschriften enthalten sind, unberührt.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12159999","since":"1991-09-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40141606","since":"2012-10-01"} -->
 
-**Artikel II**
-**Inkrafttreten, Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 423/1991, zu den §§ 448, 450 bis 467, 571 bis 574, 576, 577, 581 584 und 586, BGBl. Nr. 264/1951)**
-§ 2. Der Art. 1 gilt nur für das umgestellte Grundbuch (§ 1 Abs. 2 Grundbuchsumstellungsgesetz, BGBl. Nr. 550/1980).
+**Artikel 2**
+**Inkrafttreten**
+**(Anm.: aus BGBl. I Nr. 262/2012, zu den §§ 11, 69, 70, 71, 72, 102 und 449, BGBl. Nr. 264/1951)**
+Diese Verordnung tritt mit 1. Oktober 2012 mit der Maßgabe in Kraft, dass die §§ 11 Abs. 1 Z 3, 69, 70, 71, 72, 102 Abs. 1 und 449 Abs. 1 Geo. in der bis zum Ablauf des 30. September 2012 geltenden Fassung für die nach Anlage 2 der Vereinbarung gemäß Art. 15a BVG zwischen dem Bund und dem Land Niederösterreich über die bezirksgerichtliche Organisation im Land Niederösterreich, BGBl. Nr. 585/1991, vorgesehenen Gerichtstage weiterhin auslaufend anzuwenden sind.
