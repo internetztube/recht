@@ -828,7 +828,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 (2) Die Aufgliederung der vorgesehenen Unterrichtseinheiten auf unterrichtliche Betreuung und Selbststudium, das Lehrangebot und die vorgesehenen Lernmaterialien sind den Studierenden vor Beginn der Fernstudieneinheit in geeigneter Weise bekannt zu machen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40109724","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 54","id":"NOR40109748","since":"2012-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
 **2. Abschnitt**
 **Studien**
@@ -844,7 +844,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 - 8. Theologische Studien;
 - 9. Medizinische Studien;
 - 10. Lehramtsstudien.
-(2) Neu einzurichtende Studien dürfen grundsätzlich nur als Bachelor- und Masterstudien eingerichtet werden. Die am 31. Dezember 2003 in der Anlage 1 zum Universitäts-Studiengesetz (UniStG), BGBl. I Nr. 48/1997, genannten Studien dürfen als Diplomstudien neu eingerichtet werden. Lehramtsstudien und Humanmedizinische Studien sowie Zahnmedizinische Studien dürfen nur in Form von Diplomstudien angeboten werden. Für die Diplomstudien sind jeweils die in der Anlage 1 zum UniStG genannten akademischen Grade festzulegen.
+(2) Neu einzurichtende Studien dürfen nur als Bachelor-, Master- oder Doktoratsstudien eingerichtet werden.
 (3) Der Arbeitsaufwand für Bachelorstudien hat 180 ECTS-Anrechnungspunkte und für Masterstudien mindestens 120 ECTS-Anrechnungspunkte zu betragen. Der Arbeitsaufwand für ein Bachelorstudium kann in Ausnahmefällen, wenn dies zur Erlangung der Beschäftigungsfähigkeit zwingend erforderlich ist und diese Studiendauer international vergleichbar ist, bis zu 240 ECTS-Anrechnungspunkte betragen. Zur Beschäftigungsfähigkeit ist die Vorlage eines nach international anerkannten wissenschaftlichen Kriterien erstellten Gutachtens erforderlich. In den Humanmedizinischen und Zahnmedizinischen Studien kann der Arbeitsaufwand für das Bachelor- und das Masterstudium insgesamt 360 ECTS-Anrechnungspunkte betragen. Die Berufsberechtigung für den Beruf der Ärztin oder des Arztes und der Zahnärztin oder des Zahnarztes bzw. für sonstige Gesundheitsberufe richtet sich ausschließlich nach den jeweiligen berufsrechtlichen Regelungen, insbesondere nach der Richtlinie des Europäischen Parlaments und des Rates über die Anerkennung von Berufsqualifikationen vom 7. September 2005, 2005/36/EG.
 (3a) Die Curricula für Bachelorstudien haben ein Qualifikationsprofil (§ 51 Abs. 2 Z 29) zu enthalten. Bei der Gestaltung der Curricula für Bachelorstudien ist überdies sicherzustellen, dass Auslandsstudien ohne Verlust von Studienzeiten möglich sind.
 (4) Die Dauer von Doktoratsstudien beträgt mindestens drei Jahre. Das Studium darf als „Doctor of Philosophy“-Doktoratsstudium bezeichnet und der akademische Grad „Doctor of Philosophy“, abgekürzt „PhD“, verliehen werden.
