@@ -240,10 +240,10 @@ Beschlüsse.
 (2) Diese Mitteilung hat von dem während der folgenden Amtsdauer zu erwartenden Anfall und der Geschäftsverteilung auszugehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12014410","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 19","id":"NOR40137608","since":"2012-10-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Aktives Wahlrecht**
-§ 19. (1) Die gesetzlichen beruflichen Vertretungen (§§ 20 und 21 Abs. 1 bis 3) sowie die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz, BGBl. Nr. 133/1967, und die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, haben die fachkundigen Laienrichter durch die vorgesehenen Wahlkörper zu wählen.
+§ 19. (1) Die gesetzlichen beruflichen Vertretungen (§§ 20 und 21 Abs. 1 bis 3) sowie die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz, BGBl. Nr. 133/1967, und die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat, haben die fachkundigen Laienrichter durch die vorgesehenen Wahlkörper zu wählen.
 (2) Die Wahlkörper der gesetzlichen beruflichen Vertretungen auf Bundesebene sind zur Wahl der fachkundigen Laienrichter für die Oberlandesgerichte und den Obersten Gerichtshof, diejenigen auf Landesebene zur Wahl der fachkundigen Laienrichter für die jeweiligen Landesgerichte berufen.
 (3) Soweit Wahlkörper von gesetzlichen beruflichen Vertretungen auf Landesebene nicht vorgesehen sind, sind die Wahlkörper auf Bundesebene auch zur Wahl der fachkundigen Laienrichter für die Landesgerichte berufen.
 (4) Es sind zur Wahl der fachkundigen Laienrichter für den Obersten Gerichtshof sowie für diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind, berufen:
@@ -252,7 +252,7 @@ Beschlüsse.
 - 3. in den übrigen Ländern die Vollversammlung der jeweiligen Landwirtschaftskammer;
 - 4. in Niederösterreich, Oberösterreich, Salzburg, Kärnten und Steiermark die Vollversammlung der jeweiligen Landarbeiterkammer;
 - 5. im Burgenland und in Wien die Vollversammlung der jeweiligen Kammer für Arbeiter und Angestellte.
-(5) Die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sind - mit Ausnahme der Zentralausschüsse der Landeslehrer - zur Wahl der fachkundigen Laienrichter für sämtliche Gerichtshöfe berufen, die Zentralausschüsse der Landeslehrer nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, für den Obersten Gerichtshof und diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind.
+(5) Die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sind – mit Ausnahme der Zentralausschüsse der Landeslehrer – zur Wahl der fachkundigen Laienrichter für sämtliche Gerichtshöfe berufen, die Zentralausschüsse der Landeslehrer nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat, für den Obersten Gerichtshof und diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40105085","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
@@ -283,7 +283,7 @@ Beschlüsse.
 - 3. in den übrigen Ländern die Vollversammlung der jeweiligen Landwirtschaftskammer.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12015030","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 21","id":"NOR40137609","since":"2012-10-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 **Wahlkörper der Arbeitnehmer**
 § 21. (1) Wahlkörper der Arbeitnehmer auf Bundesebene für die in der Anlage 1 genannten Berufsgruppen 5 bis 7 ist die Hauptversammlung der Bundeskammer für Arbeiter und Angestellte.
@@ -293,7 +293,7 @@ Beschlüsse.
 - 2. in Tirol die Kammerversammlung der Landarbeiterkammer,
 - 3. in Vorarlberg die Sektionsversammlung der land- und forstwirtschaftlichen Dienstnehmer in der Landwirtschaftskammer,
 - 4. in den übrigen Ländern die Vollversammlung der jeweiligen Landarbeiterkammer.
-(4) Wahlkörper für die Arbeitnehmer der Berufsgruppe 9 sind für die im § 19 Abs. 5 genannten Bereiche die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält.
+(4) Wahlkörper für die Arbeitnehmer der Berufsgruppe 9 sind für die im § 19 Abs. 5 genannten Bereiche die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12011282","since":"1987-01-01"} -->
@@ -424,23 +424,6 @@ oder
 
 **Ablehnung von fachkundigen Laienrichtern**
 § 34. Fachkundige Laienrichter können auch deshalb abgelehnt werden, weil sie im Zeitpunkt ihrer Wahl (Entsendung) oder danach vom passiven Wahlrecht nach § 24 Abs. 1 Z 2 bis 4 ausgeschlossen waren (die diesbezüglichen Entsendungsvoraussetzungen nach § 25 Abs. 2 nicht erfüllt haben) oder weil Umstände vorliegen, mit denen das Amt eines fachkundigen Laienrichters unvereinbar ist.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12015035","since":"1995-01-01"} -->
-
-**IV. Abschnitt - Gerichtstage, Orte der Berufungsverhandlungen**
-§ 35. (1) Der Bundesminister für Justiz hat die Abhaltung regelmäßiger Gerichtstage in Arbeits- und Sozialrechtssachen am Sitz eines Bezirksgerichts durch Verordnung anzuordnen, wenn
-- 1. für die Personen, die sich im Sprengel dieses oder eines benachbarten Bezirksgerichts aufhalten, das Erscheinen vor dem Landesgericht mit Schwierigkeiten verbunden wäre und
-- 2. der aus dem Bezirksgerichtssprengel sowie allenfalls aus seinen benachbarten Bezirksgerichtssprengeln zu erwartende Geschäftsanfall es für zweckmäßig erscheinen läßt.
-(2) Die Bezirksgerichtssprengel, auf die sich die Gerichtstage erstrecken (Gerichtstagsbereich), die Anzahl der Gerichtstage und die Wochentage, an denen diese abzuhalten sind, sind unter Bedachtnahme auf den jeweiligen Bedarf festzusetzen.
-(3) Vor Erlassung der Verordnung ist den in den §§ 20, 21 Abs. 1 bis 3 genannten gesetzlichen beruflichen Vertretungen Gelegenheit zur Stellungnahme zu geben.
-(4) Die genaue Zeit, während der die regelmäßigen Gerichtstage abzuhalten sind, ist vom Präsidenten des Oberlandesgerichts zu bestimmen; sie ist vor Ablauf jeden Jahres für das nächstfolgende Jahr durch Anschläge an den Gerichtstafeln des Landesgerichts und derjenigen Bezirksgerichte, deren Sprengel im Gerichtstagsbereich liegen, zu verlautbaren und außerdem in allen Gemeinden dieser Bezirksgerichtssprengel in ortsüblicher Weise kundzumachen.
-(5) Im Fall eines vorübergehenden zusätzlichen Bedarfs kann der Bundesminister für Justiz für diesen Zeitraum die Abhaltung außerordentlicher Gerichtstage am Sitz eines Bezirksgerichts durch Verordnung anordnen. Die Abs. 1, 2 und 4 sind sinngemäß anzuwenden.
-(6) Die angeordneten Gerichtstage sind von denjenigen Vorsitzenden oder Senaten durchzuführen, die mit Arbeits- und Sozialrechtssachen betraut sind.
-(7) Liegt der für die örtliche Zuständigkeit maßgebende Ort in einem Gerichtstagsbereich, so ist die Rechtsstreitigkeit ausschließlich im Rahmen angeordneter Gerichtstage zu verhandeln. Kommen mehr Orte für die örtliche Zuständigkeit in Betracht und liegen diese in verschiedenen Gerichtstagsbereichen oder einzelne in Bezirksgerichtssprengeln, für die keine Gerichtstage angeordnet sind, so richtet sich der Verhandlungsort nach der vom Kläger in der Klage getroffenen Wahl; hat er eine solche nicht getroffen, so ist für den Verhandlungsort jener Ort maßgebend, der von den gegebenen in der Reihenfolge der §§ 4 bis 6 oder 7 an erster Stelle steht. Die Bestimmungen dieses Absatzes sind nicht anzuwenden, wenn die Parteien Gegenteiliges beantragen.
-(8) Auch beim Bezirksgericht des maßgebenden Gerichtstagsorts können Schriftsätze angebracht oder Anträge zu Protokoll erklärt werden. Diese sind unverzüglich an das zuständige Landesgericht als Arbeits- und Sozialgericht weiterzuleiten.
-(9) Befinden sich die Sitze des Gerichtshofs erster Instanz und des Berufungsgerichts nicht am selben Ort, so ist auf Antrag einer Partei die Berufungsverhandlung am Sitz des Gerichtshofs erster Instanz durchzuführen, wenn dadurch weder das Verfahren verzögert noch der Kostenaufwand erhöht wird.
-(10) Eine Verletzung der Abs. 7 und 9 kann durch ein Rechtsmittel nicht geltend gemacht werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12014413","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
@@ -646,9 +629,9 @@ oder
 (4) Im übrigen sind die Bestimmungen über den Kostenersatz (§§ 40 bis 55 und 528 Abs. 2 Z 3 ZPO) sinngemäß anzuwenden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40030105","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 59","id":"NOR40137610","since":"2012-10-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
-**2. Unterabschnitt - Verfahren erster Instanz Verfahrensvereinfachungen**
+**2. Unterabschnitt – Verfahren erster Instanz Verfahrensvereinfachungen**
 § 59. (1) Anzuwenden sind die Bestimmungen über
 - 1. den Vergleichsversuch (§ 433 ZPO); ihn hat der Vorsitzende durchzuführen;
 - 2. den Entfall einer Klagebeantwortung (§ 440 Abs. 2 ZPO) und die Beschränkung der vorbereitenden Tagsatzung nach § 440 Abs. 1
@@ -657,7 +640,7 @@ ZPO;
 - 4. die Versäumungsurteile und die Widersprüche gegen diese (§§ 442, 442a ZPO);
 - 5. die Belehrung über den Vertretungszwang in Rechsmittelverfahren (§ 447 ZPO) mit der Maßgabe, daß sich die Parteien im Verfahren vor der zweiten Instanz außer eines Rechtsanwaltes auch einer anderen qualifizierten Person bedienen können und
 - 6. die Besitzstörungsklagen (§§ 454 bis 459 ZPO).
-(2) Bezirksgerichte, in deren Sprengel ein Landesgericht seinen Sitz hat oder für deren Sprengel es als Arbeits- und Sozialgericht Gerichtstage abhält, haben nur nach Belehrung der Partei über diesen Umstand und auf Grund eines dennoch von ihr gestellten Antrags Ladungen zum Vergleichsversuch vorzunehmen.
+(2) Bezirksgerichte, in deren Sprengel ein Landesgericht seinen Sitz hat, haben nur nach Belehrung der Partei über diesen Umstand und auf Grund eines dennoch von ihr gestellten Antrags Ladungen zum Vergleichsversuch vorzunehmen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12011320","since":"1987-01-01"} -->
