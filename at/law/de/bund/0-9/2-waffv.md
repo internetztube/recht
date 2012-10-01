@@ -32,16 +32,16 @@ language_status: "official"
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben die Behörde, für die sie Exekutivdienst versehen, von Zweifeln an der waffenrechtlichen Verläßlichkeit des Inhabers einer waffenrechtlichen Bewilligung unverzüglich in Kenntnis zu setzen; als solche gelten insbesondere Umstände, die auf eine erhöhte Gewaltbereitschaft schließen lassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12066892","since":"1998-09-12"} -->
+<!-- {"label":"§ 3","id":"NOR40142336","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
 
 **Sichere Verwahrung**
-§ 3. (1) Eine Schußwaffe ist sicher verwahrt, wenn ihr Besitzer sie in zumutbarer Weise vor unberechtigtem - auf Aneignung oder unbefugte Verwendung gerichteten - Zugriff schützt.
+§ 3. (1) Eine Schußwaffe ist sicher verwahrt, wenn ihr Besitzer sie in zumutbarer Weise vor unberechtigtem – auf Aneignung oder unbefugte Verwendung gerichteten – Zugriff schützt.
 (2) Für die Beurteilung der Sicherheit der Verwahrung von Waffen und Munition sind insbesondere folgende Umstände maßgeblich:
 - 1. Verwahrung der Waffe an einem mit der Rechtfertigung oder dem Bedarf in Zusammenhang stehenden Ort, in davon nicht betroffenen Wohnräumen oder in Dritträumen (zB Banksafe);
 - 2. Schutz vor fremdem Zugriff durch Gewalt gegen Sachen, insbesondere eine der Anzahl und der Gefährlichkeit von Waffen und Munition entsprechende Ein- oder Aufbruchsicherheit des Behältnisses oder der Räumlichkeit;
 - 3. Schutz von Waffen und Munition vor dem Zugriff von Mitbewohnern, die zu deren Verwendung nicht befugt sind;
 - 4. Schutz von Waffen und Munition vor Zufallszugriffen rechtmäßig Anwesender.
-(3) Verwahrt der Besitzer einer genehmigungspflichtigen Schußwaffe diese entsprechend der Information jenes Gewerbetreibenden, bei dem er die Waffe erworben hat, so ist ihm dies gegebenenfalls nur dann als seine Verläßlichkeit beeinträchtigend anzulasten, wenn die Mangelhaftigkeit für einen um die sichere Verwahrung besorgten Waffenbesitzer deutlich erkennbar ist.
+(3) Verwahrt der Besitzer einer Schusswaffe der Kategorie B diese entsprechend der Information jenes Gewerbetreibenden, bei dem er die Waffe erworben hat, so ist ihm dies gegebenenfalls nur dann als seine Verläßlichkeit beeinträchtigend anzulasten, wenn die Mangelhaftigkeit für einen um die sichere Verwahrung besorgten Waffenbesitzer deutlich erkennbar ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12066893","since":"1998-09-12"} -->
@@ -66,11 +66,81 @@ language_status: "official"
 § 6. Das der Behörde in § 21 Abs. 2 WaffG eingeräumte Ermessen darf nur im Rahmen privater Interessen geübt werden, die einem Bedarf (§ 22 Abs. 2 WaffG) nahekommen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12066896","since":"1998-09-12"} -->
+<!-- {"label":"§ 7","id":"NOR40142337","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
 
 **Verzicht auf genehmigungspflichtige Schußwaffen**
-§ 7. (1) Übergibt der Eigentümer einer genehmigungspflichtigen Schußwaffe, deren Erwerb seinerzeit angezeigt wurde, diese Waffe der Behörde und erklärt er schriftlich und unwiderruflich auf sein Eigentum zugunsten der Republik Österreich zu verzichten, so hat die Behörde die Waffe zu übernehmen und hierüber dem bisherigen Eigentümer unverzüglich eine Bestätigung auszufolgen.
+§ 7. (1) Übergibt der Eigentümer einer Schusswaffe der Kategorie B, deren Erwerb seinerzeit angezeigt wurde, diese Waffe der Behörde und erklärt er schriftlich und unwiderruflich auf sein Eigentum zugunsten der Republik Österreich zu verzichten, so hat die Behörde die Waffe zu übernehmen und hierüber dem bisherigen Eigentümer unverzüglich eine Bestätigung auszufolgen.
 (2) Die Verzichtserklärung ist jener Behörde zur Kenntnis zu bringen, die den Waffenpaß oder die Waffenbesitzkarte ausgestellt hat; dies gilt als Meldung gemäß § 28 Abs. 7 WaffG.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40142339","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Pflichten ermächtigter Gewerbetreibender**
+§ 8. (1) Gemäß § 32 Abs. 1 WaffG ermächtigte Gewerbetreibende sind verpflichtet, dem Bundesminister für Inneres unverzüglich die Endigung, das Ruhen, die Zurücklegung oder die Entziehung der Gewerbeberechtigung bekannt zu geben.
+(2) Der gemäß § 32 Abs. 1 WaffG ermächtigte Gewerbetreibende darf für die Vornahme der Registrierung nur solche Mitarbeiter als Benutzer heranziehen, die sich ihm gegenüber zur Einhaltung des Datengeheimnisses gemäß § 15 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, verpflichtet haben. Benutzer sind von der weiteren Benutzung auf Dauer oder für eine bestimmte Zeit von der Ausübung ihrer Zugriffsberechtigung auszuschließen, wenn
+- 1. sie diese zur weiteren Erfüllung der ihnen übertragenen Aufgaben nicht mehr benötigen oder
+- 2. sie die Daten nicht entsprechend den für den Betrieb des ZWR (Zentrales Waffenregister) maßgeblichen Bestimmungen verwenden.
+(3) Benutzer haben vor einer Eingabe ins ZWR einen Bezug zu einem bestimmten Registrierungsvorgang anzugeben. Bei jedem Zugriff auf das ZWR durch Benutzer sind die Daten des Lichtbildausweises des Betroffenen (Art, Nummer, ausstellende Behörde) in das System einzugeben.
+(4) Der Gewerbetreibende hat sicherzustellen, dass Zugriffe auf das ZWR nur erfolgen, wenn die Benutzer über die Bestimmungen gemäß § 15 DSG 2000 und den Inhalt dieser Verordnung belehrt wurden.
+(5) Über die getroffenen Datensicherheitsmaßnahmen sind Aufzeichnungen zu führen, die, sofern gesetzlich nichts anderes angeordnet ist, mindestens drei Jahre aufzubewahren sind.
+(6) Der Gewerbetreibende trägt – sofern dies nach der Art der Dienstleistung in Frage kommt – für die technischen und organisatorischen Voraussetzungen Vorsorge, dass die Waffenbehörden und der Betreiber sämtliche Auskunfts-, Richtigstellungs- und Löschungspflichten nach dem DSG 2000 innerhalb der gesetzlichen Fristen jederzeit erfüllen können.
+(7) Der Gewerbetreibende darf weitere Dienstleister nur mit Billigung des Betreibers und der Waffenbehörden heranziehen und hat deshalb den Betreiber und die Waffenbehörden von der beabsichtigten Heranziehung eines weiteren Dienstleisters so rechtzeitig zu verständigen, dass diese dies allenfalls untersagen können.
+(8) Der Gewerbetreibende wird den Waffenbehörden und dem Betreiber auf deren Verlangen jederzeit jene Informationen zur Verfügung stellen, die zur Kontrolle der Einhaltung der in dieser Verordnung genannten Verpflichtungen notwendig sind.
+(9) Findet in Räumen mit einer Zugriffsmöglichkeit auf das ZWR Geschäftsverkehr statt, ist jedenfalls sicherzustellen, dass eine Einsichtnahme in die Daten des ZWR durch Dritte nicht möglich ist.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40142340","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Zutritt zu Räumen**
+§ 9. Mitgliedern der Datenschutzkommission und des Datenschutzrates, den Organen der Waffenbehörden sowie Mitarbeitern des Betreibers ist nach erfolgter Ausweisleistung der Zutritt zu Räumen mit einer Zugriffsmöglichkeit auf das ZWR zu gewähren, sofern diese im dienstlichen Auftrag tätig werden. Auf Verlangen sind für deren Aufgabenerfüllung erforderliche Auskünfte zu erteilen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40142341","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Technische Vorkehrungen**
+§ 10. (1) Für den Verbindungsaufbau zum ZWR ist von den Gewerbetreibenden das Unternehmensserviceportal nach dem Unternehmensserviceportalgesetz – USPG, BGBl. I Nr. 52/2009, in Anspruch zu nehmen. Es dürfen nur Geräte zum Einsatz kommen, die über ein nach Maßgabe des jeweiligen Standes der Technik anerkanntes Protokoll kommunizieren.
+(2) Für die Authentifizierung der Benutzer ist in der Spezifikation zur Durchlaufstelle das Unternehmensserviceportal vorzusehen, das der Sicherheitsklasse 3, Version 2.1.0 vom 8. Februar 2008, abrufbar unter „http://reference.e-government.gv.at/uploads/media/SecClass_2-1-0_2007-12-14.pdf“ sowie der Portalverbundvereinbarung, Version 1.0 vom 21. November 2002, abrufbar unter „http://reference.e-government.gv.at/uploads/media/pvv1.0-21112002.pdf“, entspricht.
+(3) Der Zugriff auf das ZWR ist nur nach geeigneter Identifikation des Benutzers durch die Funktion Bürgerkarte (Chipkarte oder Handysignatur) möglich. Sämtliche Zugangsdaten (z. B. TID, BENID, PIN, TAN) sind geheim zu halten. Es ist sicherzustellen, dass unbefugte Dritte keinen Zugriff auf die Zugangsdaten und etwaige erforderliche Hilfsmittel wie Chipkarte oder Handy-SIM-Karte haben.
+(4) Es ist sicherzustellen, dass nach den Vorgaben des Betreibers geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um eine Vernichtung oder Veränderung der Daten sowie eine Abfrage aus dem ZWR durch Zugriffe unberechtigter Menschen oder Systeme zu verhindern.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40142342","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Kontrolle durch den Betreiber**
+§ 11. Der Betreiber kann im Zusammenwirken mit der Waffenbehörde durch Stichproben überprüfen, ob die Verwendung der Daten des ZWR im dortigen Bereich den einschlägigen Bestimmungen entsprechend erfolgt und die erforderlichen Datensicherheitsmaßnahmen ergriffen worden sind.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40142343","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Verwenden des Zentralen Melderegisters**
+§ 12. (1) Zur Identifizierung eines Betroffenen gemäß § 55 Abs. 8 WaffG darf eine Abfrage im Zentralen Melderegister nur erfolgen, wenn der Betroffene durch Vor- und Nach- oder Familienname sowie das Geburtsdatum und allenfalls auch einen bisherigen Wohnsitz eindeutig bestimmt werden kann.
+(2) Die Bestimmungen der Meldegesetz-Durchführungsverordnung, BGBl. II Nr. 66/2002, in der geltenden Fassung, gelten sinngemäß für gemäß § 32 Abs. 1 WaffG ermächtigte Gewerbetreibende.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40142344","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Waffenbesitzkarte und Waffenpass**
+§ 13. (1) Die Waffenbesitzkarte und der Waffenpass sind als Karten auf Kunststoffbasis nach den Mustern der Anlagen 1 und 2 auszustellen.
+(2) Für die Herstellung von Waffenbesitzkarten und Waffenpässen sind Verfahren zu wählen, wie sie in der Europäischen Union für die fälschungssichere Gestaltung von Dokumenten vorgesehen werden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40142345","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Europäischer Feuerwaffenpass**
+§ 14. (1) Der Europäische Feuerwaffenpass (§ 36 WaffG) ist nach dem Muster der Anlage 3 auszustellen. Dieser hat im geöffneten Zustand eine Größe von 210 Millimeter x 148 Millimeter, und im geschlossenen Zustand eine Größe von 105 Millimeter x 148 Millimeter aufzuweisen.
+(2) Für die Herstellung ist ein Sicherheitspapier mit einer Grammatur von 95 g/m2, dem Wasserzeichen „Krawatte“ sowie blauen und gelben UV-fluoreszierenden Melierfasern zu verwenden.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40142346","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Sonstige waffenrechtliche Dokumente und Formulare**
+§ 15. (1) Die Bescheinigung der vorherigen Einwilligung gemäß § 28 Abs. 6 WaffG ist nach dem Muster der Anlage 4 auszustellen.
+(2) Die Registrierungsbestätigung (§ 33 Abs. 1 WaffG) hat inhaltlich dem Muster der Anlage 5 zu entsprechen.
+(3) Die Waffenregisterbescheinigung (§ 33 Abs. 10 WaffG) hat inhaltlich dem Muster der Anlage 6 zu entsprechen.
+(4) Der Erlaubnisschein (§ 37 Abs. 1 WaffG) ist nach dem Muster der Anlage 7 auszustellen.
+(5) Das Formular gemäß § 37 Abs. 2 WaffG hat dem Muster der Anlage 8 zu entsprechen.
+(6) Die Einwilligungserklärung gemäß § 37 Abs. 3 WaffG hat dem Muster der Anlage 9 zu entsprechen.
+(7) Eine Bescheinigung gemäß §§ 39 und 40 WaffG hat inhaltlich dem Muster der Anlage 10 zu entsprechen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40142338","since":"2012-09-12","amended_by":"BGBl. II Nr. 301/2012"} -->
@@ -80,3 +150,105 @@ language_status: "official"
 (2) Für andere Behörden tritt § 1 in Kraft, sobald der zuständige Landeshauptmann dem Bundesminister für Inneres mitteilt, daß für diese Behörden die technischen Voraussetzungen zur Verarbeitung der Daten gemäß § 1 Abs. 1 im zentralen Waffenregister des Bundesministers für Inneres geschaffen wurden, spätestens jedoch am 1. Jänner 2000.
 (3) § 5 tritt am 1. Jänner 1999 in Kraft.
 (4) Der Zeitpunkt gemäß § 58 Abs. 1 WaffG, ab dem die Registrierungspflicht gemäß § 33 Abs. 1 WaffG eintritt, ist der 1. Oktober 2012; die §§ 3 Abs. 3, 7 Abs. 1 und 8 bis 15 sowie die Anlagen 1 bis 10 in der Fassung der Verordnung BGBl. II Nr. 301/2012, treten zu diesem Zeitpunkt in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40142347","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 1**
+/Dokumente/Bundesnormen/NOR40142347/image001.png
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40142348","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 2**
+/Dokumente/Bundesnormen/NOR40142348/image001.png
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40142349","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 3**
+/Dokumente/Bundesnormen/NOR40142349/image001.png
+/Dokumente/Bundesnormen/NOR40142349/image002.png
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40142350","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 4**
+/Dokumente/Bundesnormen/NOR40142350/hauptdokument.img1is.png
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40142351","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 5**
+**Name Waffenfachhändler**
+**Straße WFH**
+**PLZ WFH, Ort WFH**
+**Registrierungsbestätigung gemäß § 33 Abs. 5 WaffG**
+Registrierungsnummer:
+| akad. Grad |
+| Name(n) |
+| Vorname(n) |
+| Geburtsdatum |
+| Anschrift Hauptwohnsitz | PLZ | Ort |
+| Straße | Haus Nr. | Stg. | Tür Nr. |
+hat folgende Schusswaffe gemäß § 33 Abs. 5 WaffG registrieren lassen:
+| Kategorie |
+| Art |
+| Hersteller/Marke |
+| Modell |
+| Kaliber |
+| Nummer(n) |
+registriert am:
+| Datum | Unterschrift Waffenfachhändler |
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40142353","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 6**
+**BEHÖRDE**
+| STRASSE |
+| PLZ ORT |
+| Tel:/Fax: |
+| Email: |
+| An | DVR: |
+| Titel Nachname Vorname | Bearbeiter: |
+| Strasse |
+| PLZ Ort |
+| DATUM |
+**Waffenregisterbescheinigung gemäß § 33 Abs. 10 WaffG**
+Auf Ihren Antrag hin wird bestätigt, dass aktuell folgende Schusswaffen im Zentralen Waffenregister auf Sie registriert sind:
+Waffennummer:
+Fabrikant:
+Modell:
+Kaliber:
+Art:
+Kategorie:
+Registriert am:
+| Für den Behördenleiter: |
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40142354","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 7**
+/Dokumente/Bundesnormen/NOR40142354/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40142354/hauptdokument.img2is.png
+
+## Anl. 8
+<!-- {"label":"Anl. 8","id":"NOR40142355","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 8**
+/Dokumente/Bundesnormen/NOR40142355/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40142355/hauptdokument.img2is.png
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR40142356","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 9**
+/Dokumente/Bundesnormen/NOR40142356/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40142356/hauptdokument.img2is.png
+
+## Anl. 10
+<!-- {"label":"Anl. 10","id":"NOR40142357","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Anlage 10**
+/Dokumente/Bundesnormen/NOR40142357/hauptdokument.img1is.png
