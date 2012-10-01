@@ -33,19 +33,25 @@ language_status: "official"
 (3) Die Einhaltung der in Abs. 1 und 2 festgelegten Bedingungen ist auf Verlangen nachzuweisen. Ist das Kuratorium für Verkehrssicherheit oder eine Einrichtung nicht mehr willens oder in der Lage, die erforderlichen Bedingungen zu erfüllen oder deren Erfüllung nachzuweisen, ist diese Einrichtung von der Liste zu streichen und verliert damit die Eignung, Gutachten zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12066102","since":"1997-06-21"} -->
+<!-- {"label":"§ 3","id":"NOR40142331","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
 
 **Gutachten**
 § 3. (1) Das Gutachten muß unter Bezeichnung des angewendeten Tests Aufschluß darüber geben, ob der Betroffene dazu neigt, insbesondere unter psychischer Belastung mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
-(2) Das Gutachten ist auf Grund eines Mehrfachwahltests, und zwar des „Minnesota Multiphasic Personality Inventory - Kurzform (MMPI-K)“ samt Streßverarbeitungsfragebogens (S-V-F) oder des „Verläßlichkeitsbezogenen Persönlichkeitstests - Version 3 (VPT.3)“ samt Fragebogen für Risikobereitschaftsfaktoren (F-R-F) und einer allenfalls erforderlichen weitergehenderen Untersuchung des Betroffenen zu erstellen.
-(3) Gelangt die Begutachtungsstelle bereits auf der Grundlage eines Tests gemäß Abs. 2 zum Ergebnis, daß keine Anzeichen dafür bestehen, daß der Betroffene dazu neigt, insbesondere unter psychischer Belastung mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden, ist das Gutachten auf Grund dieses Tests zu erstellen.
-(4) Kann auf Grund des Tests eine Neigung des Betroffenen nicht ausgeschlossen werden, unter psychischer Belastung mit Waffen unvorsichtig oder leichtfertig umzugehen, ist mit einer weitergehenderen Untersuchung nach den allgemein anerkannten Regeln und dem jeweiligen Stand der Wissenschaft vorzugehen.
+(2) Das Gutachten ist auf Grund eines Mehrfachwahltests, und zwar des „Minnesota Multiphasic Personality Inventory 2, Basisskalen (MMPI-2, Basisskalen)“ samt Streßverarbeitungsfragebogens (S-V-F) oder des „Verläßlichkeitsbezogenen Persönlichkeitstests – Version 3 (VPT.3)“ samt Fragebogen für Risikobereitschaftsfaktoren (F-R-F) und einer allenfalls erforderlichen weitergehenderen Untersuchung des Betroffenen zu erstellen.
+(2a) An Stelle des „MMPI-2, Basisskalen“ kann auch das „Eppendorfer Schizophrenie-Inventar (ESI)“ gemeinsam mit dem „Kurzfragebogen zur Erfassung von Aggressivitätsfaktoren (K-FAF)“, dem „Fragebogen zu Kontrollüberzeugungen (IPC)“ und dem S-V-F verbunden mit
+- 1. „Persönlichkeits-Stil- und Störungs- Inventar (PSSI)“ oder
+- 2. „Inventar Klinischer Persönlichkeitsakzentuierungen (IKP)“ oder
+- 3. „NEO-Fünf-Faktoren-Inventar (NEO-FFI)“ oder
+- 4. „Big Five Plus One Persönlichkeitsinventar (B5PO)“
+Verwendung finden. Im Falle der Anwendung des NEO-FFI oder des B5PO sind diese jeweils mit einer „Allgemeinen Depressionsskala (ADS)“ oder „Beck-Depressions-Inventar Revision (BDI-II)“ zu verbinden. An Stelle des S-V-F kann auch der Mehrfachwahltest „Coping Inventory for Stressful Situations (CISS)“ oder „Differentielles Stressinventar (DSIHR)“ eingesetzt werden.
+(3) Gelangt die Begutachtungsstelle bereits auf der Grundlage eines Tests gemäß Abs. 2 oder 2a zum Ergebnis, daß keine Anzeichen dafür bestehen, daß der Betroffene dazu neigt, insbesondere unter psychischer Belastung mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden, ist das Gutachten auf Grund dieses Tests zu erstellen.
+(4) Kann auf Grund des Tests eine Neigung des Betroffenen nicht ausgeschlossen werden, unter psychischer Belastung mit Waffen unvorsichtig oder leichtfertig umzugehen, ist auf Verlangen des Betroffenen mit einer weitergehenderen Untersuchung nach den allgemein anerkannten Regeln und dem jeweiligen Stand der Wissenschaft vorzugehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40024979","since":"2002-01-01","amended_by":"BGBl. II Nr. 400/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40142332","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
 
 **Kosten**
-§ 4. Für die Erstellung eines Gutachtens gemäß § 3 Abs. 3 gebührt ein - im vorhinein zu entrichtendes - Entgelt in der Höhe von 181,68 € incl. USt.
+§ 4. Für die Durchführung des Tests samt Erstellung des Gutachtens gemäß § 3 Abs. 3 gebührt ein im Vorhinein zu entrichtendes Entgelt in der Höhe von 236 € exkl. USt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12066104","since":"1997-06-21"} -->
@@ -68,11 +74,11 @@ language_status: "official"
 § 7. Für das Verbringen von Schußwaffen (§ 37 WaffG) der Kategorien B, C und D sowie von Munition für diese Schußwaffen aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet benötigen Gewerbetreibende, die zum Handel mit nichtmilitärischen Schußwaffen berechtigt sind, keine vorherige Einwilligungserklärung der zuständigen Behörde; für andere Menschen gilt dies nur hinsichtlich des Verbringens der in § 45 genannten Schußwaffen sowie der Munition für diese Schußwaffen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12066151","since":"1997-08-30","amended_by":"BGBl. II Nr. 244/1997"} -->
+<!-- {"label":"§ 8","id":"NOR40142333","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
 
 **Dienstwaffen**
 § 8. (1) Faustfeuerwaffen, die Staatsoberhäuptern oder Regierungsmitgliedern eines Mitgliedstaates der Europäischen Union als Dienstwaffen zur Verfügung stehen, oder die vergleichbaren Persönlichkeiten oder den Begleitpersonen all dieser Menschen auf Grund ihres Amtes oder Dienstes für einen Mitgliedstaat der Europäischen Union zur Verfügung stehen, dürfen, soweit es sich dabei nicht um Kriegsmaterial handelt, vom Berechtigten im Rahmen seines Amtes oder Dienstes ohne weiteres nach Österreich mitgebracht und hier geführt werden.
-(2) Auf Fremde mit einem Mittelpunkt der Lebensbeziehungen im Bundesgebiet, die nachweisen, daß ihnen im Rahmen eines Dienstverhältnisses zu einem anderen Staat eine genehmigungspflichtige Schußwaffe als Dienstwaffe zugeteilt worden ist, haben - sofern Gegenseitigkeit besteht - ein Gutachten gemäß § 8 Abs. 7 WaffG nur beizubringen, wenn Anhaltspunkte dafür vorliegen, der Betroffene könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht mehr verläßlich sein, insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
+(2) Auf Fremde mit einem Mittelpunkt der Lebensbeziehungen im Bundesgebiet, die nachweisen, daß ihnen im Rahmen eines Dienstverhältnisses zu einem anderen Staat eine Schusswaffe der Kategorie B als Dienstwaffe zugeteilt worden ist, haben – sofern Gegenseitigkeit besteht – ein Gutachten gemäß § 8 Abs. 7 WaffG nur beizubringen, wenn Anhaltspunkte dafür vorliegen, der Betroffene könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht mehr verläßlich sein, insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40142186","since":"2012-09-01","amended_by":"BGBl. II Nr. 287/2012"} -->
@@ -103,6 +109,13 @@ gestattet, wenn der Waffenbehörde durch die ausländische Sicherheitsbehörde g
 
 **Erweiterung bestehender Berechtigungen**
 § 9. Sollen Berechtigungen, die durch Ausstellung von Waffenpässen und Waffenbesitzkarten nach dem Waffengesetz 1986 erteilt wurden, erweitert werden, so erfolgt dies durch Ausstellung entsprechender Dokumente nach diesem Bundesgesetz.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40142335","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
+
+**Übergangsbestimmungen**
+§ 9a. (1) Mehrfachwahltests gemäß § 3 Abs. 2 in der Fassung vor Inkrafttreten der Verordnung BGBl. II Nr. 301/2012, dürfen bis zum Ablauf des 31. März 2013 zur Erstellung des Gutachtens gemäß § 3 in der Fassung dieser Verordnung verwendet werden.
+(2) Gutachten, die aufgrund eines Mehrfachwahltests gemäß § 3 Abs. 2 in der Fassung vor Inkrafttreten der Verordnung BGBl. II Nr. 301/2012 erstellt wurden, gelten als Gutachten in der Fassung dieser Verordnung.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12066109","since":"1997-06-21"} -->
