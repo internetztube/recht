@@ -58,10 +58,10 @@ language_status: "official"
 (6) War ein Beamter zum Zeitpunkt des Inkrafttretens dieser Verordnung zur Führung des Amtstitels „Oberinspektor“ berechtigt, führt der Beamte diesen Amtstitel als Dienstgrad so lange weiter, bis nach den Bestimmungen dieser Verordnung ein allfälliger höherer Dienstgrad erworben wird. Abs. 3 gilt sinngemäß.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40065667","since":"2005-07-02"} -->
+<!-- {"label":"§ 2","id":"NOR40142541","since":"2012-10-01","amended_by":"BGBl. II Nr. 315/2012"} -->
 
-§ 2. (1) Anlässlich der Versetzung oder des Übertrittes in den Ruhestand, kann den Beamten des Exekutivdienstes der Verwendungsgruppen E1, E2a und E2b anstelle ihres Dienstgrades der für ihre Verwendungsgruppe vorgesehene nächsthöhere Dienstgrad verliehen werden, ohne dass daran Rechtsfolgen in dienst- oder besoldungsrechtlicher Hinsicht geknüpft sind.
-(2) Die Exekutivbeamten des Ruhestandes sind berechtigt, den Dienstgrad zu führen, zu dessen Führung sie im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand berechtigt waren. Sie haben dabei dem Dienstgrad den Zusatz “im Ruhestand” (“i.R.”) hinzuzufügen.
+§ 2. (1) Anlässlich des Übertrittes in den Ruhestand, kann den Beamten des Exekutivdienstes der Verwendungsgruppen E1, E2a und E2b anstelle ihres Dienstgrades der für ihre Verwendungsgruppe vorgesehene nächsthöhere Dienstgrad verliehen werden, ohne dass daran Rechtsfolgen in dienst- oder besoldungsrechtlicher Hinsicht geknüpft sind.
+(2) Die Exekutivbeamten des Ruhestandes sind berechtigt, den Dienstgrad zu führen, zu dessen Führung sie im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand berechtigt waren. Sie haben dabei dem Dienstgrad den Zusatz „im Ruhestand“ („i.R.“) hinzuzufügen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40065668","since":"2005-07-02"} -->
