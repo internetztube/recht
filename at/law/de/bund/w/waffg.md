@@ -26,12 +26,12 @@ language_status: "official"
 <!-- {"label":"§ 2","id":"NOR40140647","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
 
 **Schußwaffen**
-§ 2. (1) Schußwaffen sind Waffen, mit denen feste Körper (Geschosse) durch einen Lauf in eine bestimmbare Richtung verschossen werden können; es sind dies:
-- 1. verbotene Schußwaffen und Schußwaffen, die Kriegsmaterial sind (Kategorie A, §§ 17 und 18);
-- 2. genehmigungspflichtige Schußwaffen (Kategorie B, §§ 19 bis 23);
-- 3. meldepflichtige Schußwaffen (Kategorie C, §§ 30 bis 32);
-- 4. sonstige Schußwaffen (Kategorie D, § 33).
-(2) Die Bestimmungen über Schußwaffen gelten auch für Lauf, Trommel, Verschluß und andere diesen entsprechende Teile von Schußwaffen - auch wenn sie Bestandteil eines anderen Gegenstandes geworden sind -, sofern sie verwendungsfähig und nicht Kriegsmaterial sind. Sie gelten jedoch nicht für Einsteckläufe mit Kaliber unter 5,7 mm.
+§ 2. (1) Schusswaffen sind Waffen, mit denen feste Körper (Geschosse) durch einen Lauf in eine bestimmbare Richtung verschossen werden können; es sind dies Schusswaffen
+- 1. der Kategorie A (§§ 17 und 18);
+- 2. der Kategorie B (§§ 19 bis 23);
+- 3. der Kategorien C und D (§§ 30 bis 35).
+(2) Die Bestimmungen über Schußwaffen gelten auch für Lauf, Trommel, Verschluß und andere diesen entsprechende Teile von Schußwaffen auch wenn sie Bestandteil eines anderen Gegenstandes geworden sind , sofern sie verwendungsfähig und nicht Kriegsmaterial sind. Sie gelten jedoch nicht für Einsteckläufe mit Kaliber unter 5,7 mm.
+(3) Schusswaffen, einschließlich der als Kriegsmaterial gemäß § 1 Art. I Z 1 lit. a und b der Verordnung der Bundesregierung vom 22. November 1977 betreffend Kriegsmaterial, BGBl. Nr. 624/1977, anzusehenden Schusswaffen, die jeweils gemäß § 42b deaktiviert worden sind, sind keine Waffen im Sinne dieses Bundesgesetzes.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12066040","since":"1997-07-01"} -->
@@ -49,7 +49,10 @@ language_status: "official"
 <!-- {"label":"§ 5","id":"NOR40140677","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
 
 **Kriegsmaterial**
-§ 5. Kriegsmaterial sind die auf Grund des § 2 des Bundesgesetzes über die Ein-, Aus- und Durchfuhr von Kriegsmaterial, BGBl. Nr. 540/1977, durch Verordnung bestimmten Waffen, Munitions- und Ausrüstungsgegenstände.
+§ 5. (1) Kriegsmaterial sind die auf Grund des § 2 des Bundesgesetzes über die Ein-, Aus- und Durchfuhr von Kriegsmaterial, BGBl. Nr. 540/1977, durch Verordnung bestimmten Waffen, Munitions- und Ausrüstungsgegenstände.
+(2) Abweichend von Abs. 1 sind nicht Kriegsmaterial im Sinne dieses Bundesgesetzes
+- 1. Kartuschen verschossener Munition und
+- 2. Läufe und Verschlüsse gemäß § 1 Art. I Z 1 lit. c der Verordnung betreffend Kriegsmaterial, die jeweils gemäß § 42b deaktiviert worden sind.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40119222","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -93,8 +96,9 @@ language_status: "official"
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40140648","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
 
-**EWR-Bürger**
-§ 9. EWR-Bürger sind Fremde, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
+**EWR-Bürger, Schweiz und Liechtenstein**
+§ 9. (1) EWR-Bürger sind Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen).
+(2) Soweit dieses Bundesgesetz auf Mitgliedstaaten der Europäischen Union Bezug nimmt, gelten diese Bestimmungen auch für die Schweiz und Liechtenstein.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12066047","since":"1997-07-01"} -->
@@ -466,6 +470,24 @@ vgl. BGBl. I Nr. 90/2026).
 (2) Waffen und Kriegsmaterial, dessen Eigentum nach diesem Bundesgesetz auf den Bund übergegangen ist und die in wissenschaftlicher oder geschichtlicher Beziehung oder in sonstiger Fachtätigkeit von Interesse sind, können den hiefür in Österreich bestehenden staatlichen Einrichtungen oder Sammlungen zur Verfügung gestellt werden. Für alle sonstigen Waffen und Kriegsmaterial gilt Abs. 3, sofern sie nicht einer öffentlichen Versteigerung zugeführt werden können.
 (3) Durch Verordnung gemäß Abs. 1 bestimmtes Kriegsmaterial und sonstige Waffen des Bundesheeres sowie Waffen und Kriegsmaterial gemäß Abs. 2, das nicht staatlichen Einrichtungen oder Sammlungen zur Verfügung gestellt wurde, hat der Bundesminister für Landesverteidigung und Sport zu vernichten.
 
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40140680","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
+
+**Deaktivierung von Schusswaffen oder Kriegsmaterial**
+§ 42b. (1) Schusswaffen, einschließlich der als Kriegsmaterial gemäß § 1 Art. I Z 1 lit. a und b der Verordnung der Bundesregierung vom 22. November 1977 betreffend Kriegsmaterial, BGBl. Nr. 624/1977, anzusehenden Schusswaffen sowie Läufe und Verschlüsse gemäß § 1 Art. I Z 1 lit. c dieser Verordnung sind deaktiviert, wenn
+- 1. alle wesentlichen Bestandteile dieser Gegenstände irreversibel unbrauchbar sind und nicht mehr entfernt oder ausgetauscht oder in einer Weise umgebaut werden können, die jeweils eine Wiederverwendbarkeit als Waffe ermöglicht, und
+- 2. diese Gegenstände als deaktiviert gekennzeichnet sind.
+(2) Durch Verordnung sind die technischen Anforderungen und Spezifikationen der Maßnahmen festzulegen, die die jeweilige Wiederverwendbarkeit von Gegenständen gemäß Abs. 1 ausschließen, sowie die Art und Form der Kennzeichnung als deaktivierter Gegenstand. Die Erlassung dieser Verordnung obliegt hinsichtlich des Kriegsmaterials dem Bundesminister für Landesverteidigung und Sport im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der anderen Schusswaffen dem Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport.
+(3) Im Bundesgebiet niedergelassene Gewerbetreibende, die zur Ausübung des Waffengewerbes gemäß § 139 Abs. 1 Z 1 lit. a der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194, berechtigt sind, sind auf Antrag zu ermächtigen, Schusswaffen und, sofern sie auch über die Berechtigung gemäß § 139 Abs. 1 Z 2 lit. a GewO 1994 verfügen, auch Schusswaffen, Läufe und Verschlüsse, die jeweils Kriegsmaterial sind, als deaktiviert zu kennzeichnen, wenn die Voraussetzungen gemäß Abs. 1 Z 1 hiefür vorliegen. Die Ermächtigung obliegt hinsichtlich des Kriegsmaterials dem Bundesminister für Landesverteidigung und Sport und hinsichtlich der anderen Schusswaffen dem Bundesminister für Inneres. Eine Ermächtigung des Bundesministers für Landesverteidigung und Sport gilt auch als Ermächtigung des Bundesministers für Inneres. Hinsichtlich ehemaligen Heeresgutes kann diese Kennzeichnung auch durch besonders geschulte Fachorgane aus dem Vollziehungsbereich des Bundesministers für Landesverteidigung und Sport erfolgen.
+(4) Gemäß Abs. 3 ermächtigte Gewerbetreibende sind bei der Erfüllung ihrer Aufgaben hinsichtlich der Deaktivierung von Schusswaffen oder Kriegsmaterial an die Weisungen des jeweils zuständigen Bundesministers gebunden. Ermächtigte Gewerbetreibende sind verpflichtet, dem jeweils zuständigen Bundesminister unverzüglich die Endigung oder das Ruhen oder die Zurücklegung oder die Entziehung der Gewerbeberechtigung bekannt zu geben.
+(5) Der jeweils zuständige Bundesminister hat die Ermächtigung gemäß Abs. 3 durch Bescheid zu entziehen, wenn,
+- 1. nachträglich Tatsachen bekannt werden oder eintreten, die die Versagung der Ermächtigung rechtfertigen, oder
+- 2. der Gewerbetreibende trotz Abmahnung Weisungen nicht befolgt oder
+- 3. der Gewerbetreibende von seiner Ermächtigung auf andere Weise nicht rechtskonform Gebrauch macht.
+Über eine erfolgte Entziehung sind die gemäß § 333 GewO 1994 zuständige Gewerbebehörde und der jeweils andere Bundesminister zu verständigen.
+(6) Die gemäß Abs. 3 ermächtigten Gewerbetreibenden haben binnen sechs Wochen ab Kennzeichnung diese der gemäß § 48 Abs. 3 zuständigen Waffenbehörde und, soweit es sich um Kriegsmaterial handelt, auch dem Bundesminister für Landesverteidigung und Sport zu melden. Diese Meldung hat Namen und Anschrift des Besitzers, Marke, Type, Kaliber und Herstellungsnummer sowie das Datum der Kennzeichnung zu umfassen.
+(7) Ermächtigten Gewerbetreibenden gebührt vom Besitzer des gekennzeichneten Gegenstandes für ihre Tätigkeit gemäß Abs. 3 ein angemessenes Entgelt.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40119250","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
 
@@ -570,11 +592,13 @@ ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu
 - 3. Waffen oder Munition besitzt, obwohl ihm dies gemäß § 13 Abs. 4 verboten ist;
 - 4. Waffen (ausgenommen Kriegsmaterial) einführt oder anderen Menschen überläßt;
 - 5. Munition anderen Menschen überläßt;
-- 6. gegen Auflagen verstößt, die gemäß §§ 17 Abs. 2 oder 18 Abs. 3 erteilt worden sind;
-- 7. eine gemäß § 30 erforderliche Meldung unterläßt;
-- 8. eine gemäß § 41 Abs. 1 erforderliche Meldung unterläßt oder einem mit Bescheid erlassenen Verwahrungsverbot (§ 41 Abs. 3) zuwiderhandelt.
+- 6. gegen Auflagen verstößt, die gemäß §§ 17 Abs. 3 oder 18 Abs. 3 erteilt worden sind;
+- 7. eine gemäß § 33 erforderliche Registrierung unterlässt;
+- 8. eine gemäß § 41 Abs. 1 erforderliche Meldung unterlässt oder einem mit Bescheid erlassenen Verwahrungsverbot (§ 41 Abs. 3) zuwiderhandelt;
+- 9. Schusswaffen nicht gemäß § 16a sicher verwahrt;
+- 10. es unterlässt, eine Kennzeichnung gemäß § 58 Abs. 6 durchführen zu lassen.
 Der Versuch ist strafbar.
-(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 360 Euro zu bestrafen, wer gegen dieses Bundesgesetz verstößt, sofern das Verhalten nicht nach den §§ 50 oder 51 Abs. 1 zu ahnden oder § 31 Abs. 4 anzuwenden ist.
+(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 360 Euro zu bestrafen, wer gegen dieses Bundesgesetz verstößt, sofern das Verhalten nicht nach den §§ 50 oder 51 Abs. 1 zu ahnden oder § 32 Abs. 3 anzuwenden ist.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40119258","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -606,11 +630,25 @@ Der Versuch ist strafbar.
 <!-- {"label":"§ 55","id":"NOR40140650","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
 
 **Zentrale Informationssammlung**
-§ 55. (1) Die Waffenbehörden dürfen Namen, Geschlecht, frühere Namen, Geburtsdatum, Geburtsort und Wohnanschrift, Staatsangehörigkeit, Namen der Eltern und Aliasdaten (Grunddatensatz) einer Person ermitteln und im Rahmen einer Zentralen Informationssammlung samt jenen personenbezogenen Daten des Betroffenen verarbeiten, die für dessen Berechtigung, Waffen, Munition oder Kriegsmaterial zu erwerben, einzuführen, zu besitzen oder zu führen maßgeblich sind. Personenbezogene Daten Dritter dürfen nur verarbeitet werden, wenn bei Fahndungsabfragen deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist.
-(2) Die Waffenbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten personenbezogenen Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden, an das Bundesasylamt und den Asylgerichtshof, Jagdbehörden und an österreichische Vertretungsbehörden im Ausland in Angelegenheiten der Sicherheitsverwaltung zulässig. Im übrigen sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
-(3) Personenbezogene Daten, die gemäß Abs. 1 evident gehalten werden, sind für Zugriffe der Waffenbehörden als Auftraggeber zu sperren, sobald die Voraussetzungen für die Speicherung weggefallen sind oder die Daten sonst nicht mehr benötigt werden. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. Während dieser Zeit kann die Sperre für Zwecke der Kontrolle der Richtigkeit einer beabsichtigten anderen Speicherung gemäß Abs. 1 aufgehoben werden.
-(4) In Auskünften gemäß § 11 des Datenschutzgesetzes, BGBl. Nr. 565/1978, die aus der Datenverarbeitung gemäß Abs. 1 verlangt werden, haben die Waffenbehörden auch jede andere Behörde zu nennen, die gemäß Abs. 1 Daten des Antragstellers, auf die der Zugriff (Abs. 3) nicht gesperrt ist, in der Zentralen Informationssammlung verarbeitet. Davon kann Abstand genommen werden, wenn dieser Umstand dem Antragsteller bekannt ist.
-(5) Die Behörden sind als Auftraggeber verpflichtet, unbefristete Personendatensätze, auf die der Zugriff nicht gesperrt ist und die drei Jahre unverändert geblieben sind, daraufhin zu überprüfen, ob nicht die in Abs. 3 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Datensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 3 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, daß der für die Speicherung maßgebliche Grund weiterhin besteht.
+§ 55. (1) Die Waffenbehörden dürfen zum Betroffenen
+- 1. Namen,
+- 2. Geschlecht,
+- 3. frühere Namen,
+- 4. Geburtsdatum und -ort,
+- 5. Wohnanschrift,
+- 6. Staatsangehörigkeit,
+- 7. Namen der Eltern,
+- 8. Aliasdaten und
+- 9. Daten, die für dessen Berechtigung, Waffen, Munition oder Kriegsmaterial zu erwerben, einzuführen, zu besitzen oder zu führen sowie für die Verwahrung gemäß § 41 maßgeblich sind, wie insbesondere die Begründung, die Rechtfertigung oder den Bedarf,
+ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeiten. Personenbezogene Daten Dritter dürfen nur verarbeitet werden, wenn bei Fahndungsabfragen deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist.
+(2) Datenschutzrechtlicher Auftraggeber der Zentralen Informationssammlung sind die Waffenbehörden. Die Zentrale Informationssammlung wird als Informationsverbundsystem (§ 4 Z 13 DSG 2000) geführt, wobei das Bundesministerium für Inneres sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch eines Dienstleisters dieser Datenanwendung ausübt.
+(3) Gewerbetreibende, die zum Handel mit nichtmilitärischen Schusswaffen berechtigt und gemäß § 32 ermächtigt sind, Registrierungen für die jeweils zuständige Waffenbehörde im Wege des Datenfernverkehrs vorzunehmen, werden insoweit als Dienstleister im Sinne § 4 Z 5 DSG 2000 tätig. Für die Durchführung der Registrierung dürfen ihnen die Daten gemäß Abs. 1 Z 1 bis 7 überlassen sowie allenfalls vorhandene Informationen über Waffenverbote übermittelt werden.
+(4) Die Waffenbehörden sind ermächtigt, die von ihnen in der Zentralen Informationssammlung gespeicherten personenbezogenen Daten zu benützen. Übermittlungen der gemäß Abs. 1 verarbeiteten Daten sind an Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an Sicherheitsbehörden, Asylbehörden, Jagdbehörden und an österreichische Vertretungsbehörden im Ausland in Angelegenheiten der Sicherheitsverwaltung sowie an militärische Organe und Behörden zum Zweck der Vollziehung des Wehrgesetzes 2001 - WG 2001, BGBl. I Nr. 146/2001, und des Bundesgesetzes über Aufgaben und Befugnisse im Rahmen der militärischen Landesverteidigung (Militärbefugnisgesetz - MBG), BGBl. I Nr. 86/2000 zulässig. Im Übrigen sind Übermittlungen nur zulässig, wenn hierfür eine ausdrückliche gesetzliche Ermächtigung besteht.
+(5) Personenbezogene Daten, die gemäß Abs. 1 evident gehalten werden, sind für Zugriffe der Waffenbehörden als Auftraggeber zu sperren, sobald die Voraussetzungen für die Speicherung weggefallen sind oder die Daten sonst nicht mehr benötigt werden. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. Während dieser Zeit kann die Sperre für Zwecke der Kontrolle der Richtigkeit einer beabsichtigten anderen Speicherung gemäß Abs. 1 aufgehoben werden.
+(6) In Auskünften gemäß § 26 DSG 2000, die aus der Datenverarbeitung gemäß Abs. 1 verlangt werden, haben die Waffenbehörden auch jede andere Behörde zu nennen, die gemäß Abs. 1 Daten des Antragstellers, auf die der Zugriff (Abs. 5) nicht gesperrt ist, in der Zentralen Informationssammlung verarbeitet. Davon kann Abstand genommen werden, wenn dieser Umstand dem Antragsteller bekannt ist.
+(7) Die Behörden sind als Auftraggeber verpflichtet, unbefristete Personendatensätze, auf die der Zugriff nicht gesperrt ist und die drei Jahre unverändert geblieben sind, daraufhin zu überprüfen, ob nicht die in Abs. 5 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Datensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 5 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, dass der für die Speicherung maßgebliche Grund weiterhin besteht.
+(8) Die Sicherheitsbehörden sind ermächtigt die in der Zentralen Informationssammlung verarbeiteten Daten zum Wohnsitz des Betroffenen durch regelmäßigen und automatischen Abgleich mit den im Zentralen Melderegister verarbeiteten Daten zu aktualisieren. Darüber hinaus dürfen den gemäß § 32 ermächtigten Gewerbetreibenden, soweit dies für eine eindeutige Identifizierung des Betroffenen notwendig ist, auch Daten aus dem Zentralen Melderegister zur Verfügung gestellt werden.
+(9) Bei jedem Zugriff von Gewerbetreibenden auf die Zentrale Informationssammlung habe diese die Daten des Lichtbildausweises des Betroffenen (Art, Nummer, ausstellende Behörde) in das System einzugeben; diese Informationen sind jedenfalls Bestandteil der Protokolldaten im Sinne des § 14 Abs. 4 DSG 2000. Durch technische Vorkehrungen ist sicher zu stellen, dass die Übermittlung oder Überlassung von Informationen ausgeschlossen ist, wenn der bezughabenden Eingabeaufforderung nicht entsprochen wurde.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40119261","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -638,13 +676,16 @@ Der Versuch ist strafbar.
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40140651","since":"2012-10-01","amended_by":"BGBl. I Nr. 63/2012"} -->
 
-**Sonstige Übergangsbestimmungen**
+**Übergangsbestimmungen**
 § 58. (1) Der Bundesminister für Inneres legt durch Verordnung den Zeitpunkt fest, ab dem die Registrierungspflicht gemäß § 33 eintritt.
-(2) Menschen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes zwar im Besitz von Repetierflinten oder halbautomatischen Schußwaffen, aber nicht im Besitz eines Waffenpasses oder einer Waffenbesitzkarte sind, haben dies der Behörde binnen eines Jahres ab Inkrafttreten anzuzeigen. Die Behörde hat dem Betroffenen, sofern er das 21. Lebensjahr vollendet hat und verläßlich ist, die Ausstellung eines Waffenpasses jedoch nicht in Betracht kommt, auf Grund der Anzeige die Bewilligung zum Besitz der genehmigungspflichtigen Waffen durch die Ausstellung einer Waffenbesitzkarte zu erteilen. Ist er zwar Inhaber eines Waffenpasses oder einer Waffenbesitzkarte, aber wird durch die nunmehr genehmigungspflichtigen Waffen die Anzahl der Waffen überschritten, die er besitzen darf, so gilt die Anzeige als Antrag auf Erweiterung der Anzahl der erlaubten Waffen. Jedenfalls gilt der bisherige Besitz als Rechtfertigung für vier dieser Waffen. Kann der Besitzer für eine darüber hinaus gehende Anzahl solcher Waffen keine Rechtfertigung anführen, so ist ihm der Besitz dieser Waffen dennoch zu bewilligen, aber auf diese Waffen zu beschränken. Innerhalb dieses Jahres oder bis zur Rechtskraft der Entscheidung ist der Betroffene zum Besitz oder Führen dieser Waffen in dem Umfang berechtigt, in dem er dies vor Inkrafttreten dieses Bundesgesetzes war.
-(3) Abs. 2 gilt für Menschen, die das 18. Lebensjahr vollendet haben mit der Maßgabe, daß die Behörde diesfalls die Befugnis zum Besitz durch einen Vermerk in der Waffenbesitzkarte so zu beschränken hat, daß der Inhaber Faustfeuerwaffen bis zur Vollendung des 21. Lebensjahres nicht besitzen darf.
-(4) Menschen, für die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits eine Waffenbesitzkarte ausgestellt worden ist, haben für den weiteren Besitz ihrer genehmigungspflichtigen Waffen bis zur nächsten sie betreffenden Überprüfung gemäß § 25 gegenüber der Behörde eine Rechtfertigung (§ 22) abzugeben. Vermögen sie für den weiteren Besitz - trotz entsprechender Aufforderung - keine Rechtfertigung vorzubringen, so hat die Behörde die Waffenbesitzkarte zu entziehen. Die Bestimmungen des § 25 Abs. 4 und 5 gelten.
-(5) Menschen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits im Besitz einer Waffensammlung im Sinne des § 41 sind, haben die Behörde binnen eines Jahres ab diesem Zeitpunkt darüber in Kenntnis zu setzen und ihr mitzuteilen, durch welche Maßnahmen für eine sichere Verwahrung und für Schutz vor unberechtigtem Zugriff Sorge getragen ist. § 41 Abs. 2 und 3 gilt.
-(6) In den Fällen der Abs. 2 und 3 hat die Behörde bei erstmaliger Prüfung der Verläßlichkeit nur dann gemäß § 8 Abs. 7 vorzugehen, wenn Anhaltspunkte dafür vorliegen, der Betroffene könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht verläßlich sein oder insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
+(2) Menschen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2010 bereits im Besitz von Schusswaffen der Kategorie C sind, haben diese Waffen bis zum 30. Juni 2014 gemäß § 32 registrieren zu lassen, wobei die Registrierungspflicht als erfüllt anzusehen ist, sobald die geforderten Daten dem Gewerbetreibenden nachweislich bekannt gegeben wurden. Diese Registrierung kann auch mittels der Bürgerkarte im Sinne des § 2 Z 10 des E- Government-Gesetzes – E-GovG, BGBl. I Nr. 10/2004, im elektronischen Verkehr erfolgen. Jedenfalls gilt der bisherige Besitz als Begründung für den Besitz dieser Waffen.
+(3) Menschen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 43/2010 bereits im Besitz einer Schusswaffe der Kategorie D sind, trifft die Registrierungspflicht gemäß § 33 nicht. Werden diese Schusswaffen einem Dritten überlassen, ist der Erwerber verpflichtet, diese registrieren zu lassen; eine freiwillige Registrierung gemäß Abs. 2 ist zulässig.
+(4) Waffenrechtliche Bewilligungen, die auf Grund der vor dem Inkrafttreten dieses Bundesgesetzes in Geltung gewesenen Bestimmungen erteilt worden sind, bleiben unberührt.
+(5) Abweichend von § 42b Abs. 1 und 2 gilt eine Schusswaffe, die nicht Kriegsmaterial ist, und die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 63/2012 verwendungsunfähig gemacht worden ist, als gemäß § 42b deaktiviert, wenn glaubhaft gemacht werden kann, dass ein Rückbau der Schusswaffe einen Aufwand bedeutet, der einer Neuanfertigung entspricht.
+(6) Menschen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/2012 bereits im Besitz von als Kriegsmaterial gemäß § 1 Art. I Z 1 lit. a und b der Verordnung betreffend Kriegsmaterial anzusehenden Schusswaffen sowie von Läufen und Verschlüssen gemäß § 1 Art. I Z 1 lit. c dieser Verordnung sind, die nach anderen Kriterien als nach den in § 42b genannten dauernd unbrauchbar gemacht wurden und denen keine Ausnahmebewilligung nach § 18 Abs. 2 erteilt wurde, haben binnen zwölf Monaten ab Inkrafttreten durch einen gemäß § 42b Abs. 3 ermächtigten Gewerbetreibenden eine Kennzeichnung gemäß § 42b Abs. 1 vornehmen zu lassen.
+(7) Erfüllt das gemäß Abs. 6 einem gemäß § 42b Abs. 3 ermächtigten Gewerbetreibenden vorgelegte Kriegsmaterial nicht die Voraussetzungen für eine Kennzeichnung als deaktivierter Gegenstand, so hat der Besitzer binnen vier Wochen ab Vorliegen des Prüfungsergebnisses entweder eine Deaktivierung gemäß § 42b vornehmen zu lassen oder einen Antrag auf Erteilung einer Ausnahmebewilligung gemäß § 18 Abs. 2 zu stellen oder das Kriegsmaterial bei der Behörde abzuliefern oder einem zum Besitz Berechtigten zu überlassen und dies jeweils dem Bundesminister für Landesverteidigung und Sport nachzuweisen.
+(8) Abweichend von § 18 Abs. 1 gilt der Besitz von Kriegsmaterial gemäß Abs. 6 bis zum Ablauf der jeweiligen Fristen nach Abs. 6 und 7 oder bis zur erfolgten Kennzeichnung durch ermächtigte Gewerbetreibende oder Fachorgane gemäß § 42b Abs. 3 oder bis zur rechtskräftigen Beendigung des Verfahrens zur Erteilung einer Ausnahmebewilligung als erlaubt, sofern dieser Besitz vor dem Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/2012 begründet wurde.
+(9) Wird in den Fällen des Abs. 7 das betreffende Kriegsmaterial bei der Behörde abgeliefert, so geht das Eigentum daran auf den Bund über. Dem ehemaligen Besitzer ist dabei vom Bundesminister für Landesverteidigung und Sport eine angemessene Entschädigung zu leisten, wenn dies binnen sechs Monaten ab Eigentumsübergang verlangt wird.
 
 ## § 58a
 <!-- {"label":"§ 58a","id":"NOR40119269","since":"2012-10-01","amended_by":"BGBl. I Nr. 43/2010"} -->
@@ -674,15 +715,17 @@ Der Versuch ist strafbar.
 § 61. Mit der Vollziehung ist betraut hinsichtlich
 - 1. des § 16 Abs. 1 die Bundesregierung;
 - 2. der §§ 11 Abs. 4 und 50 Abs. 1 bis 3 der Bundesminister für Justiz;
-- 3. der §§ 5 und 18 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres;
-- 3a. des § 42a der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Finanzen;
+- 3. der §§ 5 und 18 der Bundesminister für Landesverteidigung und Sport im Einvernehmen mit dem Bundesminister für Inneres;
+- 3a. des § 42a der Bundesminister für Landesverteidigung und Sport im Einvernehmen mit dem Bundesminister für Finanzen;
+- 3b. (Anm.: tritt mit 1.1.2013 in Kraft)
+- 3c. der §§ 42b und 58 Abs. 6 bis 9 der Bundesminister für Landesverteidigung und Sport soweit Kriegsmaterial betroffen ist;
 - 4. der übrigen Bestimmungen der Bundesminister für Inneres, und zwar hinsichtlich
-  - a) der §§ 17 Abs. 3, 30, 31 und 34 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
+  - a) der §§ 17 Abs. 3, 30, 32 bis 34 im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend;
   - b) des § 39 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen;
-  - c) des § 39 Abs. 2 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten;
-  - d) des § 42 im Einvernehmen mit dem Bundesminister für Justiz und - soweit Kriegsmaterial betroffen ist - mit dem Bundesminister für Landesverteidigung;
-  - e) des § 43 im Einvernehmen mit dem Bundesminister für Landesverteidigung, sofern Kriegsmaterial betroffen ist;
-  - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für wirtschaftliche Angelegenheiten und für auswärtige Angelegenheiten.
+  - c) des § 39 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten;
+  - d) des § 42 – soweit nicht die Vollziehung nach Z 3b dem Bundesminister für Landesverteidigung und Sport obliegt – im Einvernehmen mit dem Bundesminister für Justiz und - soweit Kriegsmaterial betroffen ist - mit dem Bundesminister für Landesverteidigung und Sport;
+  - e) des § 43 im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport, sofern Kriegsmaterial betroffen ist;
+  - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für Wirtschaft, Familie und Jugend und europäische und internationale Angelegenheiten.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40140679","since":"2012-07-26","amended_by":"BGBl. I Nr. 63/2012"} -->
