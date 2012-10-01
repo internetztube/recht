@@ -270,15 +270,6 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 
 § 28a. Die Gültigkeit von Amtshandlungen wird durch einen Verstoß gegen die Geschäftsverteilung nicht beeinträchtigt; § 260 Abs. 4 der Zivilprozeßordnung, RGBl. Nr. 113/1895, sowie die §§ 281 Abs. 1 Z 1 und 345 Abs. 1 Z 1 der Strafprozeßordnung 1975, BGBl. Nr. 631, bleiben unberührt.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR40134431","since":"2012-01-01","amended_by":"BGBl. I Nr. 136/2011"} -->
-
-§ 29. (1) Der Bundesminister für Justiz kann die Abhaltung regelmäßiger Gerichtstage zur Vornahme gerichtlicher Geschäfte außerhalb des Gerichtssitzes anordnen, wobei er den Gerichtstagsort, den Gerichtstagsbereich, die Anzahl der Gerichtstage und die Arbeitstage, an denen die Gerichtstage abzuhalten sind, unter Bedachtnahme auf den jeweiligen Bedarf festzusetzen hat. Diese Anordnung ist im „Amtsblatt der österreichischen Justizverwaltung“ kundzumachen.
-(2) Die genaue Zeit, während der die regelmäßigen Gerichtstage abzuhalten sind, ist vom Präsidenten des Oberlandesgerichtes zu bestimmen; sie ist vor Ablauf des Geschäftsverteilungsjahres für das nächstfolgende Geschäftsverteilungsjahr an der Gerichtstafel des Bezirksgerichtes zu verlautbaren und außerdem in allen Gemeinden des Gerichtstagsbereiches in ortsüblicher Weise kundzumachen.
-(3) Der Gerichtstagsort gilt für die dort vorzunehmenden Geschäfte als Amtssitz des Bezirksgerichtes.
-(4) Die Einteilung der Richter zu den Gerichtstagen hat der Personalsenat im Rahmen der Geschäftsverteilung nach § 26 Abs. 1 vorzunehmen.
-(5) Bei der Organisation und Abwicklung der Gerichtstage können Voranmeldesysteme mit der Maßgabe eingesetzt werden, dass ohne entsprechende zeitgerechte Voranmeldung die Abhaltung des jeweiligen Gerichtstags zum betreffenden Termin unterbleibt.
-
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12017348","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
@@ -775,7 +766,7 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 (2) Die nähere Vorgangsweise bei der elektronischen Übermittlung von Eingaben, Beilagen und Erledigungen ist durch Verordnung des Bundesministers für Justiz zu regeln. Dazu gehören insbesondere die zulässigen elektronischen Formate und Signaturen, die Regelungen für die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur der Justiz (§ 89c Abs. 3) und deren Überprüfung (§ 89c Abs. 4). In der Regelung kann vorgeschrieben werden, dass sich der Einbringer einer Übermittlungsstelle zu bedienen hat.
 
 ## § 89c
-<!-- {"label":"§ 89c","id":"NOR40137950","since":"2012-05-01","amended_by":"BGBl. I Nr. 26/2012"} -->
+<!-- {"label":"§ 89c","id":"NOR40137958","since":"2012-10-01","amended_by":"BGBl. I Nr. 26/2012"} -->
 
 § 89c. (1) Für Eingaben im elektronischen Rechtsverkehr gelten die Bestimmungen über den Inhalt schriftlicher Eingaben; sie bedürfen keiner Gleichschriften und Rubriken. Soweit solche benötigt werden, hat das Gericht die entsprechenden Ausdrucke herzustellen. Eingaben im elektronischen Rechtsverkehr entfalten auch die Rechtswirkungen der Schriftlichkeit im Sinne des § 886 ABGB; § 4 Abs. 2 SigG ist insoweit nicht anzuwenden.
 (2) Soweit dies in der Verordnung nach § 89b Abs. 2 angeordnet ist,
