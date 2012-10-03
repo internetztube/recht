@@ -22,7 +22,7 @@ language_status: "official"
 (2) Die Verordnung ist grundsätzlich auf alle Rinderbestände in Österreich anzuwenden. Vom Anwendungsbereich dieser Verordnung ausgenommen sind nur solche Rinderbestände in Österreich, die Rinder ausschließlich zur Schlachtung in Verkehr bringen, sofern in diesen Beständen keine Rinder vorhanden sind, welche zur Nachzucht verwendet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40124876","since":"2010-12-18","amended_by":"BGBl. II Nr. 439/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40142750","since":"2012-10-03","amended_by":"BGBl. II Nr. 333/2012"} -->
 
 **Begriffsbestimmungen und Verweisungen**
 § 2. (1) Im Sinne dieser Verordnung bedeuten:
@@ -30,11 +30,10 @@ language_status: "official"
 - 2. amtlich anerkannt BVD-virusfreier Bestand: ein Bestand, in dem nach Abschluss der Grunduntersuchung oder durch eine Kontrolluntersuchung sichergestellt ist, dass sich kein Antigen-positives Rind und keine Antigen-positive, ungeborene Frucht eines Rindes im Bestand befindet, und in dem keine klinischen Anzeichen auf BVD feststellbar sind und nachweislich die Bestimmungen gemäß dieser Verordnung eingehalten werden, insbesondere, dass seit Beginn der Grunduntersuchung kein Rind des Bestandes Kontakt mit einem verdächtigen Rind hatte.
 - 3. verdächtiger Bestand: ein Bestand, bei dem die Tankmilchuntersuchung oder Milchuntersuchungen oder Blutuntersuchungen oder klinische Symptome Hinweise auf die Anwesenheit des Erregers geben oder ein Bestand, welcher noch nicht amtlich anerkannt BVD-virusfrei ist.
 - 4. BVD-virusfreie Rinder:
-  - a) alle nicht trächtigen Rinder aus einem amtlich anerkannt BVD-virusfreien Bestand;
+  - a) alle nicht trächtigen Rinder aus einem amtlich anerkannt BVD-virusfreien Bestand, für welche bei einer Einzeltieruntersuchung auf BVD mit einer geeigneten Methode sichergestellt ist, dass dieses Rind nicht persistent infiziert ist, oder die zum Zeitpunkt der Grunduntersuchung oder der letzten Kontrolluntersuchung seit mindestens sechs Monaten im betreffenden Bestand gehalten worden sind;
   - b) alle nicht trächtigen Rinder aus verdächtigen Beständen, für welche bei einer Einzeltieruntersuchung auf BVD mit einer geeigneten Methode sichergestellt ist, dass dieses Rind nicht persistent infiziert ist;
   - c) trächtige Rinder aus einem amtlich anerkannt BVD-virusfreien Bestand, welche bei einer Einzeltieruntersuchung auf BVD-Antikörper ein negatives Ergebnis zeigen oder trächtige Rinder aus einem Bestand, bei dem die Grunduntersuchung oder die letzte Kontrolluntersuchung längstens drei Monate zurückliegt und ein negatives Ergebnis erbracht hat und das betreffende Rind zum Zeitpunkt der Untersuchung seit mindestens sechs Monaten im betreffenden Bestand gehalten worden ist;
-  - d) trächtige Rinder aus verdächtigen Beständen, welche bei einer Einzeltieruntersuchung auf BVD-Antikörper und BVD-Antigen ein negatives Ergebnis zeigen, wobei die Entnahme der Einzelblutprobe nicht vor dem
-    - 150. Trächtigkeitstag erfolgt sein darf.
+  - d) trächtige Rinder aus verdächtigen Beständen, welche bei einer Einzeltieruntersuchung auf BVD-Antikörper und BVD-Antigen ein negatives Ergebnis zeigen, wobei die Entnahme der Einzelblutprobe nicht vor dem 150. Trächtigkeitstag erfolgt sein darf.
 - 5. verdächtiges Rind: jedes nicht nachweislich BVD-virusfreie Rind.
 - 6. persistent infiziertes Rind (PI): Rind, bei dem bei der BVD-Untersuchung mit geeigneter Methode unter Berücksichtigung der epidemiologischen Situation des Bestandes Virusausscheidung nachgewiesen wurde.
 - 7. Grunduntersuchung: eine der Kontrolluntersuchung vorausgehende Untersuchung von Beständen zur Erhebung des BVD-Status.
@@ -48,12 +47,10 @@ language_status: "official"
 (2) Soweit in dieser Verordnung auf Bestimmungen in anderen Bundesgesetzen oder in anderen Verordnungen der Bundesministerin für Gesundheit, Familie und Jugend verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40090414","since":"2007-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40142751","since":"2012-10-03","amended_by":"BGBl. II Nr. 333/2012"} -->
 
 **2. Abschnitt**
-**Untersuchung und Probenentnahme**
-**Untersuchungsorgane und Probenentnahme im Rahmen der amtlichen**
-**Kennzeichnung**
+**Untersuchung, Probenentnahme und elektronische Übermittlung von Bestands- und Tierdaten**
 § 3. (1) Sofern mit den Amtstierärzten nicht das Auslangen gefunden werden kann, sind mit der Durchführung der in dieser Verordnung vorgesehenen Untersuchungen vom Landeshauptmann
 - 1. besonders geschulte und nachweislich qualifizierte Tierärzte,
 - 2. für die Entnahme von Proben auch andere geeignete Personen, soweit es sich nicht um den Tierärzten vorbehaltene Tätigkeiten gemäß § 12 des Tierärztegesetzes, BGBl. Nr. 16/1975, handelt und
@@ -64,6 +61,7 @@ mit Bescheid zu beauftragen.
 - 1. Der Bestand ist amtlich anerkannt BVD-virusfrei.
 - 2. Der Tierbesitzer hat im Rahmen seiner Mitgliedschaft im Tiergesundheitsdienst des Landes an einer Ausbildung im Rahmen eines Tiergesundheitsdienst-Programmes teilgenommen, in welchem ihm nachweislich die für die ordnungsgemäße und tierschutzgerechte Probenentnahme (einschließlich der ordnungsgemäßen Verpackung und Einsendung der Probe) erforderlichen Fertigkeiten und Kenntnisse vom Betreuungstierarzt so vermittelt wurden, dass er in der Lage ist, diese Tätigkeiten fachgerecht durchzuführen. Der vorgenannten Schulung im Rahmen eines Tiergesundheitsdienst Programmes gleichzusetzen ist eine vom Landeshauptmann zu organisierende, vom Tiergesundheitsdienst unabhängige Schulung, in der dieselben Fertigkeiten und Kenntnisse durch einen amtlichen Tierarzt nachweislich erfolgreich vermittelt werden.
 - 3. Die entnommene Probe ist spätestens am nächstfolgenden Werktag unter Angabe, dass die Probenentnahme durch den Tierbesitzer erfolgte, welcher die erforderliche Schulung erfolgreich absolviert hat, nachweislich an eine vom Landeshauptmann festzusetzende und gemäß § 4 zugelassene Untersuchungsstelle einzusenden oder per Boten überbringen zu lassen.
+(4) Der Landeshauptmann ist verpflichtet, die Registrierungsnummern aller amtlich anerkannt BVD-virusfreien Bestände einschließlich des Datums der Grund- oder letzten Kontrolluntersuchung entweder unter Nutzung bereits bestehender Datenbanken zumindest wöchentlich über eine Schnittstelle ins VIS zu übermitteln oder direkt im VIS einzutragen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40124877","since":"2010-12-18","amended_by":"BGBl. II Nr. 439/2010"} -->
@@ -221,23 +219,37 @@ vorzunehmen. Bei Untersuchungen gemäß Z 4 sind alle Rinder, die innerhalb eine
 § 13. Wurde ein Verdacht auf BVD/MD angezeigt, so hat die Bezirksverwaltungsbehörde die nötigen Erhebungen und Untersuchungen zu veranlassen. Bei einem anzeigepflichtigen Verdacht auf BVD sind Untersuchungen auf das Vorliegen eines aktuellen BVD-Geschehens im Bestand sowie gegebenenfalls in Kontaktbeständen durchzuführen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40124883","since":"2010-12-18","amended_by":"BGBl. II Nr. 439/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40142752","since":"2012-10-03","amended_by":"BGBl. II Nr. 333/2012"} -->
 
 **5. Abschnitt**
 **Inverkehrbringen von Rindern**
 **Inverkehrbringen von Rindern**
-§ 14. (1) Ein nicht trächtiges Rind aus einem amtlich anerkannt BVD-virusfreien Bestand darf nur dann in Verkehr gebracht werden, wenn durch eine Einzeltieruntersuchung sichergestellt ist, dass das Rind nicht persistent infiziert ist. Eine Einzeltieruntersuchung für Rinder aus solchen Beständen entfällt bis zu einem Alter von sechs Monaten, sofern die Bedingungen gemäß Abs. 6 erfüllt sind und ab einem Alter von sechs Monaten, wenn
-- 1. die Grunduntersuchung oder die letzte Kontrolluntersuchung nicht länger als drei Monate zurückliegt oder
-- 2. das betreffende Rind zum Zeitpunkt der letzten Kontrolluntersuchung bereits zumindest sechs Monate im betreffenden Bestand gehalten worden ist.
+§ 14. (1) Ein nicht trächtiges Rind aus einem amtlich anerkannt BVD-virusfreien Bestand darf nur dann in Verkehr gebracht werden, wenn durch eine Einzeltieruntersuchung sichergestellt ist, dass das Rind nicht persistent infiziert ist. Eine Einzeltieruntersuchung entfällt
+- 1. für Rinder aus solchen Beständen bis zu einem Alter von sechs Monaten, sofern die Bedingungen gemäß Abs. 6 Z 1 erfüllt sind, und ab einem Alter von sechs Monaten, wenn
+  - a) die Grund- oder letzte Kontrolluntersuchung nicht länger als drei Monate zurückliegt oder
+  - b) das betreffende Rind zum Zeitpunkt der Grund- oder letzten Kontrolluntersuchung bereits zumindest sechs Monate im betreffenden Bestand gehalten worden ist;
+- 2. für alle nicht trächtigen Rinder bis zu einem Alter von 14 Monaten, sofern die Bedingungen gemäß Abs. 6 Z 2 erfüllt sind, und das betreffende Rind
+  - a) von einem Rind geboren wurde, welches zum Zeitpunkt der Grund- oder letzten Kontrolluntersuchung bereits zumindest sechs Monate in diesem Bestand gehalten wurde oder
+  - b) zum Zeitpunkt der Grund- oder letzten Kontrolluntersuchung bereits zumindest sechs Monate im betreffenden Bestand gehalten worden ist.
 (2) Ein nicht trächtiges Rind aus einem verdächtigen Bestand darf nur dann in Verkehr gebracht werden, wenn sichergestellt ist, dass das Rind nicht persistent infiziert ist.
-(3) Ein trächtiges Rind aus einem amtlich anerkannt BVD-virusfreien Bestand darf nur dann in Verkehr gebracht werden, wenn sichergestellt ist, dass das Rind nicht persistent infiziert ist, und wenn es längstens drei Monate vor dem Zeitpunkt des Inverkehrbringens einer Einzeltieruntersuchung mit BVD-Antikörper-negativem Ergebnis unterzogen wurde. Die Einzeltieruntersuchung entfällt, wenn die Grunduntersuchung oder die letzte Kontrolluntersuchung vor längstens drei Monaten durchgeführt wurde und das betreffende Rind zum Zeitpunkt der letzten Untersuchung bereits zumindest sechs Monate im betreffenden Bestand gehalten worden ist. Die Einzeltieruntersuchung auf BVD-Antikörper entfällt ebenfalls für ein trächtiges Rind aus einem amtlich anerkannt BVD-virusfreien Bestand, der gemäß § 9 Abs. 8 oder § 10 Abs. 2 amtlich anerkannt BVD-virusfrei ist, wenn das Rind auf Gemeinschaftsweiden aufgetrieben werden soll, sofern sichergestellt ist, dass das Rind nicht persistent infiziert ist und nicht zu erwarten ist, dass das Rind auf der Gemeinschaftsweide abkalbt.
+(3) Ein trächtiges Rind aus einem amtlich anerkannt BVD-virusfreien Bestand darf nur dann in Verkehr gebracht werden, wenn sichergestellt ist, dass das Rind nicht persistent infiziert ist, und wenn es längstens drei Monate vor dem Zeitpunkt des Inverkehrbringens einer Einzeltieruntersuchung mit BVD-Antikörper-negativem Ergebnis unterzogen wurde. Diese Einzeltieruntersuchung entfällt, wenn
+- 1. die Grund- oder letzte Kontrolluntersuchung vor längstens drei Monaten durchgeführt wurde und das betreffende Rind zum Zeitpunkt der letzten Untersuchung bereits zumindest sechs Monate im betreffenden Bestand gehalten worden ist, oder
+- 2. die Bedingungen gemäß Abs. 6 Z 2 erfüllt sind, sofern das betreffende Rind zum Zeitpunkt der Grund- oder letzten Kontrolluntersuchung bereits zumindest sechs Monate im betreffenden Bestand gehalten worden ist, oder
+- 3. bei einem Rind aus einem gemäß § 9 Abs. 8 oder § 10 Abs. 2 amtlich anerkannt BVD-virusfreien Bestand, welches auf eine Gemeinschaftsweide aufgetrieben werden soll, sichergestellt ist, dass es nicht persistent infiziert ist und nicht zu erwarten ist, dass es auf der Gemeinschaftsweide abkalbt.
 (4) Ein trächtiges Rind aus einem verdächtigen Bestand darf nur dann in Verkehr gebracht werden, wenn sichergestellt ist, dass das Rind nicht persistent infiziert ist, und wenn es einer Einzeltieruntersuchung mit BVD-Antikörper-negativem Ergebnis unterzogen wurde. Die Entnahme der Einzeltierblutprobe für die Untersuchung auf BVD-Antikörper darf nicht vor dem 150. Trächtigkeitstag erfolgen.
 (5) Ein trächtiges Rind darf nur dann in Verkehr gebracht werden, wenn der Nachweis von BVD-Antikörpern nach dem neunten Lebensmonat und vor der Belegung erfolgt ist und das Rind nicht gegen BVD schutzgeimpft wurde.
-(6) Ist in einem Gebiet auf Grund der Beurteilung der Untersuchungsergebnisse mit hoher Wahrscheinlichkeit mit keinem BVD-Geschehen zu rechnen, kann der Bundesminister für Gesundheit unter Berücksichtigung der regionalen epidemiologischen Verhältnisse eine jeweils auf zwölf Monate befristete Ausnahme von der verpflichtenden Einzeltieruntersuchung für Rinder aus einem amtlich anerkannt BVD-virusfreien Bestand bis zu einem Alter von sechs Monaten gemäß Abs. 1 erlassen, sofern
-- 1. der Nachweis über die BVD-Bekämpfungsfortschritte in diesem Gebiet erbracht wurde,
-- 2. die Anzahl der Neuausbrüche konstant niedrig ist und
-- 3. die Grund- oder letzte Kontrolluntersuchung nicht länger als drei Monate zurückliegt.
-Solche Gebiete sowie Beginn und Ende der Ausnahmeregelung sind vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ kundzumachen. Die Ausnahme von der verpflichtenden Einzeltieruntersuchung gemäß Abs. 1 gilt nur für ein Verbringen innerhalb eines kundgemachten Gebietes, zwischen den kundgemachten Gebieten oder für ein Verbringen gemäß Abs. 8 Z 4. Anstelle des Verzichts auf die angeführten Untersuchungen kann alternativ jedoch auch die Untersuchung von Ohrgewebsproben gemäß § 3 Abs. 3 durchgeführt werden.
+(6) Ist in einem Gebiet auf Grund der Beurteilung der Untersuchungsergebnisse mit hoher Wahrscheinlichkeit mit keinem BVD-Geschehen zu rechnen, kann der Bundesminister für Gesundheit unter Berücksichtigung der aktuellen regionalen epidemiologischen Verhältnisse eine jeweils auf zwölf Monate befristete Ausnahme von der verpflichtenden Einzeltieruntersuchung für Rinder aus einem amtlich anerkannt BVD-virusfreien Bestand
+- 1. bis zu einem Alter von sechs Monaten gemäß Abs. 1 Z 1 erlassen, sofern innerhalb des vorangegangenen Kalenderjahres
+  - a) der Nachweis über die BVD-Bekämpfungsfortschritte in diesem Gebiet erbracht wurde,
+  - b) die Anzahl der Neuausbrüche konstant niedrig ist und
+  - c) die Grund- oder letzte Kontrolluntersuchung nicht länger als drei Monate zurückliegt, oder
+- 2. bis zu einem Alter von 14 Monaten gemäß Abs. 1 Z 2 und für trächtige Rinder gemäß Abs. 3 Z 2 erlassen, sofern innerhalb des vorangegangenen Kalenderjahres
+  - a) der Nachweis über die BVD-Bekämpfungsfortschritte in diesem Gebiet erbracht wurde,
+  - b) in weniger als 0,025% der Bestände gemäß § 1 Abs. 2 Neuausbrüche festgestellt wurden,
+  - c) die Anzahl von amtlich anerkannt BVD-virusfreien Betrieben mindestens 95% beträgt und
+  - d) die Grund- oder letzte Kontrolluntersuchung nicht länger als 14 Monate zurückliegt,
+gewähren.
+Solche Gebiete sowie Beginn und Ende der Ausnahmeregelung sind vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ kundzumachen. Die Ausnahme von der verpflichtenden Einzeltieruntersuchung gemäß Abs. 1 gilt nur für ein Verbringen innerhalb eines kundgemachten Gebietes sowie zwischen den kundgemachten Gebieten. Anstelle des Verzichts auf die angeführten Untersuchungen kann alternativ jedoch auch die Untersuchung von Ohrgewebsproben gemäß § 3 Abs. 3 durchgeführt werden.
 (7) Als Inverkehrbringen im Sinne des § 14 gilt das Verbringen eines Rindes aus dem Tierhaltungsbetrieb
 - 1. auf einen Markt, eine Auktion, eine Ausstellung oder eine Tierschau oder
 - 2. in einen anderen Bestand oder zum Deckgeschäft oder
@@ -251,24 +263,25 @@ Für Rinder, welche gemäß Z 1 bis 4 verbracht werden, entfällt die Untersuchu
 (9) Nicht trächtige Rinder aus einem amtlich anerkannt BVD-virusfreien Bestand können abweichend von den Bestimmungen des Abs. 1 und Abs. 7 Z 1 auf einen Markt, auf eine Auktion, in Handelsstallungen oder auf Sammelstellen verbracht werden, sofern sichergestellt ist, dass die verbrachten Rinder am Markt, auf der Auktion, im Handelsstall oder auf der Sammelstelle sowie im Bestimmungsbetrieb in einem eigenen Stall so lange räumlich getrennt von trächtigen Rindern aufgestallt werden, bis ein Untersuchungsergebnis vorliegt, aus dem hervorgeht, dass die Rinder nicht persistent infiziert sind. Diese Rinder dürfen nur getrennt von trächtigen Rindern transportiert werden. Die Trennung dieser Rinder von trächtigen Rindern während des Transportes, des Marktes, der Auktion, im Handelsstall oder auf der Sammelstelle hat der jeweils über das Rind Verfügungsberechtigte sicherzustellen. Die Behörde hat Märkte, Auktionen, Handelsstallungen und Sammelstellen sowie stichprobenartig Transporte und Bestimmungsbetriebe bezüglich der Einhaltung dieser Bestimmungen zu kontrollieren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40124884","since":"2010-12-18","amended_by":"BGBl. II Nr. 439/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40142753","since":"2012-10-03","amended_by":"BGBl. II Nr. 333/2012"} -->
 
 **Bescheinigungen**
 § 15. (1) Der Tierbesitzer hat dafür zu sorgen, dass für Rinder, die innerstaatlich in Verkehr gebracht werden, entsprechende veterinärbehördliche Gesundheitsbescheinigungen ausgestellt werden. Diesen Bescheinigungen muss zu entnehmen sein, dass die Rinder
-- 1. aus einem amtlich anerkannt BVD-virusfreien Bestand stammen, dessen letzte Grund- oder Kontrolluntersuchung nicht länger als drei Monate zurückliegt oder
-- 2. einer Einzeltieruntersuchung gemäß § 14 unterzogen worden sind.
-Das Datum der letzten Grund- oder Kontrolluntersuchung, das Zugangsdatum des Tieres und bei Einzeltieruntersuchungen das Untersuchungsergebnis sind anzugeben.
+- 1. aus einem amtlich anerkannt BVD-virusfreien Bestand stammen, dessen letzte Grund- oder Kontrolluntersuchung nicht länger als drei Monate zurückliegt, sofern die Rinder gemäß § 14 Abs. 1 Z 1 oder § 14 Abs. 3 Z 1 in Verkehr gebracht werden, oder
+- 2. aus einem amtlich anerkannt BVD-virusfreien Bestand stammen, dessen letzte Grund- oder Kontrolluntersuchung nicht länger als vierzehn Monate zurückliegt, sofern die Rinder gemäß § 14 Abs. 1 Z 2 oder § 14 Abs. 3 Z 2 in Verkehr gebracht werden, oder
+- 3. einer Einzeltieruntersuchung gemäß § 14 unterzogen worden sind, oder
+- 4. zum Zeitpunkt der letzten Grund- oder Kontrolluntersuchung länger als 6 Monate im betreffenden Bestand gehalten worden sind.
 (2) Die Gesundheitsbescheinigung hat den Hinweis zu enthalten, ob das Untersuchungsergebnis auch die Verbringung eines trächtigen Rindes ermöglicht und hat diesfalls auch den BVD-Status (amtlich anerkannt BVD-virusfrei oder verdächtig) des Herkunftsbetriebes des trächtigen Tieres auszuweisen.
 (3) Die Ausstellung der Gesundheitsbescheinigung gemäß Abs. 1 und 2 obliegt dem Amtstierarzt beziehungsweise den vom Landeshauptmann beauftragten Stellen. Die Bescheinigung ist für jedes Rind auszustellen. Prüfberichte, die gemäß EN/ISO 17025 erstellt wurden, können als Gesundheitsbescheinigung für eine Einzeltieruntersuchung verwendet werden, sofern ein Verweis auf die Trächtigkeit enthalten ist.
 (4) Die Gesundheitsbescheinigungen gemäß Abs. 1 haben das Rind zu begleiten und sind vom Empfänger mindestens fünf Jahre aufzubewahren und der Behörde auf Verlangen zur Kontrolle vorzulegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40090427","since":"2007-08-01"} -->
+<!-- {"label":"§ 16","id":"NOR40142754","since":"2012-10-03","amended_by":"BGBl. II Nr. 333/2012"} -->
 
 **Einbringen von Rindern in Bestände und Gebiete**
 § 16. (1) In Bestände, welche dieser Verordnung unterliegen, dürfen nur Rinder eingebracht werden, die gemäß den Bestimmungen der §§ 14 und 15 dieser Verordnung in Verkehr gesetzt wurden.
-(2) Rinder aus Gebieten gemäß § 14 Abs. 8 dürfen nur in andere Gebiete des Bundesgebietes eingebracht werden, wenn nachweislich alle übrigen Bestimmungen für das Inverkehrbringen gemäß § 14 eingehalten werden.
-(3) Rinder aus Drittstaaten oder Mitgliedstaaten der Europäischen Gemeinschaft (EG) oder aus Gebieten gemäß § 14 Abs. 8 dürfen nur dann in einen Bestand eingebracht werden, wenn diese vor der Einbringung nachweislich einer Einzeltieruntersuchung unterzogen worden sind, die sicherstellt, dass die Rinder nicht persistent infiziert sind. Bei trächtigen Rindern ist zusätzlich die Untersuchung der Einzeltierblutprobe auf BVD-Antikörper mit negativem Ergebnis erforderlich, wobei die Blutprobenentnahme nicht vor dem 150. Trächtigkeitstag erfolgt sein darf. Das Ergebnis der Untersuchung auf Antikörper darf nicht länger als drei Monate zurückliegen.
+(2) Rinder aus Gebieten gemäß § 14 Abs. 6 dürfen nur in andere Gebiete des Bundesgebietes eingebracht werden, wenn nachweislich alle übrigen Bestimmungen für das Inverkehrbringen gemäß § 14 eingehalten werden.
+(3) Rinder aus Drittstaaten oder Mitgliedstaaten der Europäischen Gemeinschaft (EG) oder aus Gebieten gemäß § 14 Abs. 6 dürfen nur dann in einen Bestand eingebracht werden, wenn diese vor der Einbringung nachweislich einer Einzeltieruntersuchung unterzogen worden sind, die sicherstellt, dass die Rinder nicht persistent infiziert sind. Bei trächtigen Rindern ist zusätzlich die Untersuchung der Einzeltierblutprobe auf BVD-Antikörper mit negativem Ergebnis erforderlich, wobei die Blutprobenentnahme nicht vor dem 150. Trächtigkeitstag erfolgt sein darf. Das Ergebnis der Untersuchung auf Antikörper darf nicht länger als drei Monate zurückliegen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40090428","since":"2007-08-01"} -->
@@ -282,17 +295,18 @@ Das Datum der letzten Grund- oder Kontrolluntersuchung, das Zugangsdatum des Tie
 - 5. dafür zu sorgen, dass Rinder nicht gegen die BVD/MD geimpft werden, es sei denn, dass diese getrennt von den übrigen Rindern der Herde aufgestallt und unmittelbar darauffolgendend direkt in andere EU-Mitgliedstaaten oder in Drittstaaten verbracht werden; diesfalls ist die beabsichtigte Impfung wenigstens drei Tage vorher der Bezirksverwaltungsbehörde zu melden und kann von dieser aus veterinärpolizeilichen Gründen untersagt werden. Bei der Beförderung ist darauf zu achten, dass sichergestellt ist, dass im Zuge der Verbringung bzw. der Ausfuhr der Kontakt mit innerhalb von Österreich verbrachten und dieser Verordnung unterliegenden Rindern ausgeschlossen ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40090429","since":"2007-08-01"} -->
+<!-- {"label":"§ 18","id":"NOR40142755","since":"2012-10-03","amended_by":"BGBl. II Nr. 333/2012"} -->
 
 **6. Abschnitt**
 **Finanzielle Bestimmungen**
-Kosten für Untersuchungen und Probenentnahmen, Ausmerzentschädigung
+**Kosten für Untersuchungen und Probenentnahmen, Ausmerzentschädigung**
 § 18. (1) Die Kosten für die erforderlichen Untersuchungen gemäß der vorliegenden Verordnung (Tierärzte- und Laborkosten) sind gemäß § 7 Abs. 1 TGG vom Tierbesitzer und bei Besamungsstationen und Embryotransfereinrichtungen vom Betriebsinhaber zu tragen.
-(2) Für die Vornahme der Blut- und Milchprobenentnahmen (ausgenommen Tankmilchproben) im Rahmen der Grunduntersuchung gemäß § 2 Z 7, der Kontrolluntersuchung gemäß § 2 Z 8, der Nachuntersuchung gemäß § 2 Z 13 und der Wiederholungsuntersuchung gemäß § 2 Z 14 werden folgende Gebühren pro Bestand festgelegt:
-- 1. bis zu 5 Tieren (Grundgebühr) € 25,00
-- 2. ab dem 6. Tier € 5,00 pro Tier
-- 3. bei Tieren, die für die Untersuchung nicht auf eine Weise bereitgestellt sind, dass eine Probenentnahme bei fünf Tieren innerhalb einer halben Stunde möglich ist, gilt abweichend von
-Z 1 und 2 anstelle der Stückgebühr eine Zeitgebühr von € 25,00 je angefangener halber Stunde.
+(2) Für die Vornahme der Blut- und Milchprobenentnahmen (ausgenommen Tankmilchproben) im Rahmen der Grunduntersuchung gemäß § 2 Z 7, der Kontrolluntersuchung gemäß § 2 Z 8, der Nachuntersuchung gemäß § 2 Z 13 und der Wiederholungsuntersuchung gemäß § 2 Z 14 werden folgende Gebühren festgelegt:
+- 1. Pro Bestand und Untersuchung gilt eine Gebühr von 36,00 €, die eine bis einschließlich vier Proben beinhaltet,
+- 2. für fünf und mehr Proben gilt neben der Gebühr ein Tarif von 6,00 € pro Probe.
+- 3. Bei Tieren, die für die Untersuchung nicht auf eine Weise bereitgestellt sind, dass eine Probenentnahme bei fünf Tieren innerhalb einer halben Stunde möglich ist, gilt abweichend von Z 1 und 2 anstelle der Stückgebühr eine Zeitgebühr von 25,00 € je angefangener Viertelstunde.
+Durch diese Gebühren sind alle Kosten für die Untersuchung, auch allfällig abzuführende Steuern, erfasst.
+Für Gebiete, die aufgrund der geografisch-topografischen Verhältnisse vom Tierarzt schwer erreichbar sind, kann vom zuständigen Landeshauptmann zur Gewährleistung der Kostendeckung der Tarife ein Zuschlag festgelegt werden.
 (3) Für persistent infizierte Rinder bis zum vollendeten sechsten Lebensmonat gebührt dem Tierbesitzer eine Ausmerzentschädigung von € 75,00 pro Rind, für ältere Rinder € 207,60. Für Zuchtrinder wird ein Zuschlag von € 70,00 gewährt. Als Stichtag für die Berechnung der Ausmerzentschädigung gilt das Alter des Rindes zum Zeitpunkt des ersten Virusnachweises.
 (4) Die Entschädigung gemäß Abs. 3 gebührt nicht, wenn die Bestimmungen dieser Verordnung nicht eingehalten wurden.
 
