@@ -87,7 +87,7 @@ language_status: "official"
 (3) Die Kommission erstattet einen jährlichen Tätigkeitsbericht an den Bundeskanzler.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40019017","since":"2001-06-30"} -->
+<!-- {"label":"§ 10","id":"NOR40142769","since":"2012-10-05","amended_by":"BGBl. II Nr. 335/2012"} -->
 
-**Geschäftsordnung**
-§ 10. Nähere Regelungen betreffend die Führung der Geschäfte kann die Kommission in einer Geschäftsordnung festlegen. Sie bedarf der Genehmigung des Bundeskanzlers.
+**Inkrafttreten, Übergangsbestimmungen**
+§ 10. §§ 2 bis 9, in der Fassung BGBl. II Nr. 335/2012, treten mit 1. Oktober 2013 in Kraft. Die nächste Funktionsperiode der Kommission beginnt mit 1. Oktober 2013.
