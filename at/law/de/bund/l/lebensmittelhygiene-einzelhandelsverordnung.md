@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Diese Verordnung regelt spezifische Hygieneanforderungen an Lebensmittel tierischen Ursprungs für Einzelhandelsbetriebe, die gemäß Artikel 1 Abs. 5 lit. a oder b nicht in den Anwendungsbereich der Verordnung (EG) Nr. 853/2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. Nr. L 139 vom 30. April 2004, zuletzt berichtigt durch ABl. Nr. L 46 vom 21. Februar 2008, fallen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40099294","since":"2008-06-21","amended_by":"BGBl. II Nr. 213/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40142942","since":"2012-10-19","amended_by":"BGBl. II Nr. 349/2012"} -->
 
 **Fleisch**
 § 2. (1) Zur Deckung des Bedarfs eines anderen Betriebes ausgeübte Einzelhandelstätigkeiten von Betrieben, die Fleisch im Sinne der Verordnung (EG) Nr. 853/2004 be- oder verarbeiten oder die Verarbeitungsprodukte weiterverarbeiten, stellen nur dann eine nebensächliche Tätigkeit auf lokaler Ebene von beschränktem Umfang im Sinne des Artikels 1 Abs. 5 lit. b sublit. ii der genannten Verordnung dar,
@@ -29,7 +29,7 @@ language_status: "official"
   - b) eine eventuelle weitere Be- oder Verarbeitung im Sinne der genannten Verordnung nur auf direkten Wunsch des Endverbrauchers erfolgt oder
   - c) das Erzeugnis zu Zubereitungen weiterverarbeitet wird, die nicht dem Regelungsbereich der Verordnung (EG) Nr. 853/2004 unterliegen.
 (2) Einzelhandelsbetriebe im Sinne des Abs. 1 haben die Anforderungen folgender Bestimmungen der Verordnung (EG) Nr. 853/2004 zu erfüllen:
-- 1. Anhang III, Abschnitt I, Kapitel V, Z 2 lit. a, b bezüglich der Innentemperatur des Fleisches und der Nebenprodukte und Z 3 sowie Kapitel VII, Z 1 lit. a bezüglich der Temperaturen;
+- 1. Anhang III, Abschnitt I, Kapitel V, Z 2 lit. a, b bezüglich der Innentemperatur des Fleisches und der Nebenprodukte der Schlachtung und Z 3 sowie Kapitel VII, Z 1 lit. a bezüglich der Temperaturen und Z 3;
 - 2. Anhang III, Abschnitt II, Kapitel V, Z 1 lit. a, b bezüglich der Innentemperatur des Fleisches und Z 2;
 - 3. Anhang III, Abschnitt III mit der Maßgabe, dass nur Abschnitt I, Kapitel V, Z 2 lit. a, b bezüglich der Innentemperatur des Fleisches und der Nebenprodukte und c sowie Z 3 anzuwenden sind;
 - 4. Anhang III, Abschnitt V, Kapitel II und III, ausgenommen Kapitel III, Z 2 lit. c in den Fällen des Abs. 1 Z 2 lit. a und b. In diesen Fällen ist eine Abkühlung auf +4°C oder weniger einzuhalten;
